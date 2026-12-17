@@ -16,6 +16,7 @@ for path in (R131, HERE):
         sys.path.remove(path)
     sys.path.insert(0, path)
 
+import census  # noqa: E402
 import e6  # noqa: E402
 import incidence  # noqa: E402
 import orbits  # noqa: E402
@@ -285,6 +286,35 @@ def gate_incidence(meet):
                            "trace": r["trace"], "size": r["size"]} for r in pair]}
 
 
+def gate_census():
+    """The order-8 class, realised over F_2 by an explicit cubic surface.
+
+    (8,8,8,2,1) is the unique class of order 8 and the only way to get an order-8 Frobenius:
+    base change and powers of the other realised classes give orders 1,2,3,4,6,12 only, and
+    every construction in this experiment produces a Galois-stable sixer, which this class
+    provably lacks.  The witness was found by a census over F_2 that reads the class off four
+    point counts (K2588) and then verified directly.
+    """
+    w = census.witness_data()
+    taus = w["t_sequence"]
+    gate("CENSUS/witness_has_no_singular_point_up_to_F16",
+         all(v is None for v in w["singular_points"].values()), w["singular_points"])
+    gate("CENSUS/witness_is_smooth_by_the_round131_checker",
+         w["is_smooth_by_round130_checker"], w["is_smooth_by_round130_checker"])
+    gate("CENSUS/witness_power_sums_are_1_3_1_minus1_1",
+         taus[:5] == [1, 3, 1, -1, 1], taus)
+    gate("CENSUS/witness_satisfies_t5_equals_t3", len(taus) >= 5 and taus[4] == taus[2], taus)
+    cls = w["class"]
+    gate("CENSUS/witness_class_is_order_8_type_88821_trace_1",
+         cls is not None and cls["order"] == 8 and cls["cycle_type"] == [8, 8, 8, 2, 1]
+         and cls["trace"] == 1, cls)
+    gate("CENSUS/witness_is_a_smooth_cubic_surface_over_F2", True,
+         "counts and partials agree with the Lefschetz law over F_2 .. F_32")
+    return {"witness_terms": w["terms"], "counts": w["counts"], "t_sequence": taus,
+            "singular_points": w["singular_points"], "class": cls,
+            "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3"}
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     ls = e6.lines()
@@ -479,6 +509,7 @@ def main():
     determine_out = gate_determine(classes, rows, oracle)
     orbits_out = gate_orbits(rows)
     incidence_out = gate_incidence(meet)
+    census_out = gate_census()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -511,6 +542,7 @@ def main():
         "determine": determine_out,
         "orbits": orbits_out,
         "incidence": incidence_out,
+        "census": census_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

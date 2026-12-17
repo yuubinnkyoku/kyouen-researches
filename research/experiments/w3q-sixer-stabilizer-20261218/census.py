@@ -1,0 +1,216 @@
+"""Census of Frobenius classes of smooth cubic surfaces over F_2.
+
+K2588 showed that four point counts determine the class, so a class can be read off from
+#X(F_2), #X(F_4), #X(F_8), #X(F_16) without touching the 27 lines.  This makes a census over
+the smallest field feasible.  The motivation is the open class (8,8,8,2,1), the unique class
+of order 8: it is the only way to obtain an order-8 Frobenius (base change and powers of
+other classes give orders 1,2,3,4,6,12 only), and every construction in this programme
+produces a Galois-stable sixer, which that class provably lacks.
+
+Strategy: compute t_1, t_2, t_3 for each sampled surface (cheap: 15 + 85 + 585 points) and
+only compute t_4 (4369 points) when the prefix is (1, 3, 1), the prefix shared by the two
+classes of the K2588 collision, which t_4 separates (7 versus -1).
+"""
+import os
+import random
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+R130 = os.path.join(os.path.dirname(HERE), "w3q-arithmetic-defect-20261217")
+R131 = os.path.join(os.path.dirname(HERE), "w3q-e6-trace-set-20261217")
+for path in (R130, R131, HERE):
+    if path in sys.path:
+        sys.path.remove(path)
+    sys.path.insert(0, path)
+
+import cubic  # noqa: E402
+import determine  # noqa: E402
+import e6  # noqa: E402
+import fields  # noqa: E402
+import sixer  # noqa: E402
+
+MONO = [(a, b, c, d) for a in range(4) for b in range(4) for c in range(4) for d in range(4)
+        if a + b + c + d == 3]
+
+# The order-8 witness found by the census over F_2:
+#   x^3 + x^2 y + x^2 z + x^2 w + x y z + x w^2 + y^2 z + y^2 w + y z^2 + y z w + y w^2
+#   + z^3 + z w^2
+# Its point counts give t = 1, 3, 1, -1, 1, 3 over F_2, F_4, F_8, F_16, F_32, F_64, which is
+# the (8,8,8,2,1) class: t_4 = -1 rules out orders 1, 2, 4 and t_5 = t_3, t_6 = t_2 confirm
+# U^8 = 1 with order exactly 8.
+WITNESS_TERMS = [((0, 0, 1, 2), 1), ((0, 0, 3, 0), 1), ((0, 1, 0, 2), 1), ((0, 1, 1, 1), 1),
+                 ((0, 1, 2, 0), 1), ((0, 2, 0, 1), 1), ((0, 2, 1, 0), 1), ((1, 0, 0, 2), 1),
+                 ((1, 1, 1, 0), 1), ((2, 0, 0, 1), 1), ((2, 0, 1, 0), 1), ((2, 1, 0, 0), 1),
+                 ((3, 0, 0, 0), 1)]
+_CACHE = {}
+
+
+def field(q):
+    if q not in _CACHE:
+        _CACHE[q] = fields.gf(q)
+    return _CACHE[q]
+
+
+_TABLE = {}
+_WITNESS = {}
+
+
+def class_table():
+    """(t_1, ..., t_4) -> class descriptor, from the 25 classes (cached)."""
+    if _TABLE:
+        return _TABLE
+    group = list(e6.enumerate_group(e6.generators()))
+    oracle = e6.TraceOracle()
+    classes = sixer.conjugate_classes(group, oracle)
+    table = {}
+    for (order, ctype, t), members in classes.items():
+        rep = members[0]
+        seq, cur = [], rep
+        for _ in range(4):
+            seq.append(oracle.trace(cur))
+            cur = e6.compose(rep, cur)
+        table[tuple(seq)] = {"order": order, "cycle_type": list(ctype),
+                             "trace": t, "size": len(members)}
+    _TABLE.update(table)
+    return table
+
+
+def count(F, coeffs):
+    return cubic.count_points(F, coeffs)
+
+
+def sample_form(rng):
+    cs = [rng.randrange(2) for _ in MONO]
+    return cs if any(cs) else None
+
+
+def coeffs_in(q, cs):
+    F = field(q)
+    return F, {e: F.mul(F.one, c) for e, c in zip(MONO, cs) if c}
+
+
+def t_of(q, n_raw):
+    return (n_raw - 1 - q * q) // q
+
+
+def main(samples=1200, seed=11):
+    table = class_table()
+    rng = random.Random(seed)
+    seen = {}
+    witness = None
+    tried = smooth = followed = 0
+    for _ in range(samples):
+        cs = sample_form(rng)
+        if cs is None:
+            continue
+        tried += 1
+        F2, c2 = coeffs_in(2, cs)
+        if not cubic.is_smooth(F2, c2, extensions=3):
+            continue
+        smooth += 1
+        seq = []
+        for q in (2, 4, 8):
+            F, cc = coeffs_in(q, cs)
+            seq.append(t_of(q, count(F, cc)))
+        if tuple(seq) == (1, 3, 1):
+            followed += 1
+            F16, c16 = coeffs_in(16, cs)
+            seq.append(t_of(16, count(F16, c16)))
+        key = tuple(seq)
+        seen[key] = seen.get(key, 0) + 1
+        cls = table.get(key)
+        if cls and cls["order"] == 8 and witness is None:
+            witness = {"coefficients": cs, "power_sums": list(key), "class": cls}
+    return {"samples": samples, "tried": tried, "smooth": smooth,
+            "followed_to_t4": followed,
+            "observed": {" ".join(str(x) for x in k): v for k, v in sorted(seen.items())},
+            "witness_order_8": witness,
+            "table": {" ".join(str(x) for x in k): v for k, v in table.items()}}
+
+
+if __name__ == "__main__":
+    out = main()
+    print("tried", out["tried"], "smooth", out["smooth"],
+          "followed", out["followed_to_t4"])
+    for k, v in sorted(out["observed"].items(), key=lambda kv: -kv[1]):
+        cls = out["table"].get(k)
+        tag = ("order %s" % cls["order"]) if cls else "unknown"
+        print("  %-16s %4d   %s" % (k, v, tag))
+    print("order-8 witness:", "FOUND" if out["witness_order_8"] else "none")
+    if out["witness_order_8"]:
+        print("  coefficients:", out["witness_order_8"]["coefficients"])
+
+
+def partial_terms(terms, k):
+    out = []
+    for e, c in terms:
+        if e[k] and (e[k] * c) % 2:
+            e2 = list(e)
+            e2[k] -= 1
+            out.append((tuple(e2), 1))
+    return out
+
+
+def eval_terms(F, terms, pt):
+    acc = F.zero
+    for e, c in terms:
+        term = F.one
+        for coord, k in zip(pt, e):
+            for _ in range(k):
+                term = F.mul(term, coord)
+        acc = F.add(acc, term)
+    return acc
+
+
+def pg3_points(F):
+    import itertools
+    seen = set()
+    for v in itertools.product(range(F.q), repeat=4):
+        if not any(v):
+            continue
+        for x in v:
+            if x:
+                inv = F.pow(x, F.q - 2)
+                seen.add(tuple(F.mul(y, inv) for y in v))
+                break
+    return seen
+
+
+def singular_point(q, terms=None):
+    """A singular F_q-point, or None.  The singular locus is where all four partials vanish."""
+    terms = terms if terms is not None else WITNESS_TERMS
+    F = field(q)
+    ps = [partial_terms(terms, k) for k in range(4)]
+    for pt in pg3_points(F):
+        if all(eval_terms(F, p, pt) == F.zero for p in ps):
+            return list(pt)
+    return None
+
+
+def witness_data(qmax=32):
+    """Verify the explicit order-8 surface: smoothness, counts, class (cached)."""
+    if qmax in _WITNESS:
+        return _WITNESS[qmax]
+    taus = []
+    counts = {}
+    q = 2
+    while q <= qmax:
+        F = field(q)
+        cc = {e: F.mul(F.one, x) for e, x in WITNESS_TERMS}
+        n = count(F, cc)
+        counts[str(q)] = n
+        taus.append(t_of(q, n))
+        q *= 2
+    singular = {}
+    for qq in (2, 4, 8, 16):
+        singular[str(qq)] = singular_point(qq)
+    smooth_round130 = cubic.is_smooth(field(2), {e: field(2).mul(field(2).one, x)
+                                                 for e, x in WITNESS_TERMS}, extensions=3)
+    table = class_table()
+    cls = table.get(tuple(taus[:4]))
+    out = {"terms": [[list(e), c] for e, c in WITNESS_TERMS], "counts": counts,
+           "t_sequence": taus, "singular_points": singular,
+           "is_smooth_by_round130_checker": smooth_round130,
+           "class": cls}
+    _WITNESS[qmax] = out
+    return out

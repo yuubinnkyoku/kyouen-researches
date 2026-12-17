@@ -8,7 +8,7 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-FILES = ("run.py", "sixer.py", "shapes.py", "orbits.py", "determine.py", "incidence.py", "test_sixer.py")
+FILES = ("run.py", "sixer.py", "shapes.py", "orbits.py", "determine.py", "incidence.py", "census.py", "test_sixer.py")
 
 MUTANTS = [
     # NOTE: "meet == 1" (inverting skewness) turns the sixers into 6-cliques of the meet
@@ -40,6 +40,11 @@ MUTANTS = [
      "                if meet[i][k] == 0 and meet[j][k] == 0:"),
     ("fixed object test uses any instead of all", "incidence.py",
      "        if all(perm[x] in o for x in o):", "        if any(perm[x] in o for x in o):"),
+    ("the order-8 witness drops its z^3 term", "census.py",
+     "((0, 0, 3, 0), 1), ((0, 1, 0, 2), 1)", "((0, 1, 0, 2), 1)"),
+    ("singular test uses any of the partials instead of all", "census.py",
+     "        if all(eval_terms(F, p, pt) == F.zero for p in ps):",
+     "        if any(eval_terms(F, p, pt) == F.zero for p in ps):"),
 ]
 
 

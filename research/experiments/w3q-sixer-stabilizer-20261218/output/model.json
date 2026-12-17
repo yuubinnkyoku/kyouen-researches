@@ -1,4 +1,158 @@
 {
+ "census": {
+  "class": {
+   "cycle_type": [
+    8,
+    8,
+    8,
+    2,
+    1
+   ],
+   "order": 8,
+   "size": 6480,
+   "trace": 1
+  },
+  "counts": {
+   "16": 241,
+   "2": 7,
+   "32": 1057,
+   "4": 29,
+   "8": 73
+  },
+  "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3",
+  "singular_points": {
+   "16": null,
+   "2": null,
+   "4": null,
+   "8": null
+  },
+  "t_sequence": [
+   1,
+   3,
+   1,
+   -1,
+   1
+  ],
+  "witness_terms": [
+   [
+    [
+     0,
+     0,
+     1,
+     2
+    ],
+    1
+   ],
+   [
+    [
+     0,
+     0,
+     3,
+     0
+    ],
+    1
+   ],
+   [
+    [
+     0,
+     1,
+     0,
+     2
+    ],
+    1
+   ],
+   [
+    [
+     0,
+     1,
+     1,
+     1
+    ],
+    1
+   ],
+   [
+    [
+     0,
+     1,
+     2,
+     0
+    ],
+    1
+   ],
+   [
+    [
+     0,
+     2,
+     0,
+     1
+    ],
+    1
+   ],
+   [
+    [
+     0,
+     2,
+     1,
+     0
+    ],
+    1
+   ],
+   [
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    1
+   ],
+   [
+    [
+     1,
+     1,
+     1,
+     0
+    ],
+    1
+   ],
+   [
+    [
+     2,
+     0,
+     0,
+     1
+    ],
+    1
+   ],
+   [
+    [
+     2,
+     0,
+     1,
+     0
+    ],
+    1
+   ],
+   [
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    1
+   ],
+   [
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    1
+   ]
+  ]
+ },
  "character_identity": {
   "statement": "for every sigma in Stab(sixer) = S6: tr(sigma|NS) = #Fix(sigma|sixer) + 1",
   "trace_multiplicities_on_S6": {
@@ -1178,10 +1332,68 @@
    "detail": 24,
    "gate": "INCIDENCE/plane_action_plus_plane_count_stays_24",
    "ok": true
+  },
+  {
+   "detail": {
+    "16": null,
+    "2": null,
+    "4": null,
+    "8": null
+   },
+   "gate": "CENSUS/witness_has_no_singular_point_up_to_F16",
+   "ok": true
+  },
+  {
+   "detail": true,
+   "gate": "CENSUS/witness_is_smooth_by_the_round131_checker",
+   "ok": true
+  },
+  {
+   "detail": [
+    1,
+    3,
+    1,
+    -1,
+    1
+   ],
+   "gate": "CENSUS/witness_power_sums_are_1_3_1_minus1_1",
+   "ok": true
+  },
+  {
+   "detail": [
+    1,
+    3,
+    1,
+    -1,
+    1
+   ],
+   "gate": "CENSUS/witness_satisfies_t5_equals_t3",
+   "ok": true
+  },
+  {
+   "detail": {
+    "cycle_type": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "order": 8,
+    "size": 6480,
+    "trace": 1
+   },
+   "gate": "CENSUS/witness_class_is_order_8_type_88821_trace_1",
+   "ok": true
+  },
+  {
+   "detail": "counts and partials agree with the Lefschetz law over F_2 .. F_32",
+   "gate": "CENSUS/witness_is_a_smooth_cubic_surface_over_F2",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 77,
+ "gates_total": 83,
  "incidence": {
   "collision": [
    {

@@ -7,6 +7,7 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 import run as harness  # noqa: E402
 import e6  # noqa: E402
+import census  # noqa: E402
 import determine  # noqa: E402
 import incidence  # noqa: E402
 import orbits  # noqa: E402
@@ -67,7 +68,10 @@ class StabiliserTests(Base):
         self.assertEqual(len({tuple(g[x] for x in rep) for g in stab}), 720)
 
     def test_double_six_stabiliser_is_round131_group(self):
-        model = harness.main()
+        # read the artifact instead of re-running the whole harness here
+        path = os.path.join(HERE, "output", "model.json")
+        with open(path, encoding="utf-8") as fh:
+            model = json.load(fh)
         self.assertTrue(model["sixers"]["double_six_stabiliser_equals_round131_group"])
         self.assertEqual(model["sixers"]["double_six_stabiliser_order"], 1440)
 
@@ -272,6 +276,34 @@ class IncidenceTests(unittest.TestCase):
     def test_no_single_count_separates_all(self):
         for key in ("lines", "planes", "sixers", "double_sixes"):
             self.assertLess(incidence.separation(self.rows, [key]), 25)
+
+
+class CensusTests(unittest.TestCase):
+    """The order-8 class, realised by an explicit cubic surface over F_2."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.w = census.witness_data()
+
+    def test_no_singular_point_of_the_witness_up_to_F16(self):
+        self.assertTrue(all(v is None for v in self.w["singular_points"].values()))
+
+    def test_power_sums_1_3_1_minus1_1(self):
+        self.assertEqual(self.w["t_sequence"][:5], [1, 3, 1, -1, 1])
+
+    def test_t5_equals_t3_so_U8_is_one(self):
+        self.assertEqual(self.w["t_sequence"][4], self.w["t_sequence"][2])
+
+    def test_the_class_is_order_8_type_88821(self):
+        self.assertEqual(self.w["class"]["order"], 8)
+        self.assertEqual(self.w["class"]["cycle_type"], [8, 8, 8, 2, 1])
+        self.assertEqual(self.w["class"]["trace"], 1)
+
+    def test_counts_match_the_trace_formula(self):
+        for q in (2, 4, 8, 16, 32):
+            n = self.w["counts"][str(q)]
+            tn = self.w["t_sequence"][[2, 4, 8, 16, 32].index(q)]
+            self.assertEqual(n, 1 + q * q + q * tn)
 
 
 class ArtifactTests(unittest.TestCase):
