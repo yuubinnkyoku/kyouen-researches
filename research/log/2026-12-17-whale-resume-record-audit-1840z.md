@@ -58,6 +58,18 @@
 - 進捗pushはread_fileページ分割（~64KB・行境界）→連結→push_filesで完全出版
   （1720z教訓の再実施・whale record 178KB/174KBを完全出版・fetch-back blob SHA照合済み）。
 
+## 成果④: canon-slice65のslice並列grindの厳密検証（kit circle-65-slice-parallel-1840z-20261217）
+
+- 公刊エンジンに `--only` （slice filter）2 hunkを追加した canon65par.js で
+  「phase A: 純split展開（--only 空ファイル）→ phase B: pending全葉のN分割 →
+  並列worker → merge」が逐次実行と厳密一致することをrep 273223で完走検証:
+  **per-slice done record 121/121 byte-identical・merge後会計が逐次と全フィールド一致**
+  （leaves=129,174,020・closed=1,492,808・closedMultSum=1,492,808・cyclic=0・不変式OK）。
+- sliceはprefixの純関数（runCaseCanon forcePrefix）という構造性による全称主張。
+  production recipe（partition/merge/verify utility slice_partition.js同梱）を出版。
+- **critical path rep 269329（~91日/1プロセス）がN coreで≈91/N日になる**。
+  24スレッド級端末で4-8並列なら11-23日。複数レーン分担も同じ枠組みで厳密merge可能。
+
 ## 引き継ぎ
 
 1. whale 269412/269414: kit READMEのresume手順どおり継続（grind継続中なら再起動不要・
@@ -66,3 +78,6 @@
    96597の1430z record（1.1MB）は取得手段の上限超え・監査未実施。
 3. 269442: 1500zの主張は実質放棄（recordなし・レーン停止）。再取得自由。
 4. 1500z kitのtruncate 4ファイルは証明値を含まないため放置可（resumeにも使えない）。
+5. whale grindの並列化はkit circle-65-slice-parallel-1840z-20261217のrecipeで
+   N core化できる（269329の~91日→≈91/N日）。単一レーンの2コア枠を超える
+   本格並列は所有者PC等のリソースで。

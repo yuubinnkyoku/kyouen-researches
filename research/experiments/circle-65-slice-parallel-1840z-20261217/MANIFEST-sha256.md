@@ -1,0 +1,15 @@
+# MANIFEST-sha256 — circle-65-slice-parallel-1840z-20261217
+
+| file | bytes | sha256 |
+|---|---|---|
+| README.md | 5,522 | 0f4369dfb25823abd0e8fd7840d80c670ef9c929ae2e15f338636c1ec2586067 |
+| scripts/canon65par.patch | 1,203 | 864f7a79713f050e0aacb54ba7b7f6c1d4059f0c1460dc88e83cc430feb929f3 |
+| scripts/canon65par.js | 113,910 | df9bf4617f09fd7c86c4b03bde0944fa8d5297217080b3515838c59e58ef6efc |
+| scripts/slice_partition.js | 5,544 | 82af74cf682e5c71972e7dc9918a17bd4550638415216343092bcdeb282882d1 |
+| output/parallel-verification.json | 4,087 | 1ed13c0a3852bacef72974dc565b302a7d5add4dc48fe824ecfd66b7613cf3d7 |
+| output/phaseA.jsonl | 122,924 | 51939c21dc4436760a56354ffde808fda0f7a1201be2d532ca5781104485ee42 |
+| output/par-merged.jsonl | 183,523 | 92843dbd4974d3c1c242b30458aad12f2e7ba3d6dc9410d3b18a54808aa8b8d4 |
+
+参照（読み取り専用）: 逐次参照record gate-273223.jsonl（sha256 8f2ca366…・1720z kit公刊値・
+本セッションで第7レーン再現済み）。worker中間ファイル（par-w0/w1.jsonl・only-w0/w1.txt）は
+par-merged.jsonlとparallel-verification.jsonで完全に記述されるためkit外。

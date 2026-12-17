@@ -1,0 +1,19 @@
+--- canon65.js	2026-12-17 18:42:45.519599131 +0000
++++ canon65par.js	2026-12-17 19:00:37.184455380 +0000
+@@ -2108,6 +2108,8 @@
+   const oi = args.indexOf('--out'); const outf = oi >= 0 ? args[oi + 1] : null;
+   if (!outf) throw new Error('--out required (resume records)');
+   const ti = args.indexOf('--thresh'); const thresh = ti >= 0 ? BigInt(args[ti + 1]) : 1000000000n;
++  const oi2 = args.indexOf('--only'); const onlyFile = oi2 >= 0 ? args[oi2 + 1] : null;
++  const onlySet = onlyFile ? new Set(fs.readFileSync(onlyFile, 'utf8').split('\n').map(s => s.trim()).filter(s => s.length > 0)) : null;
+   const mi = args.indexOf('--maxnodes'); const maxNodes = mi >= 0 ? +args[mi + 1] : 2.5e9;
+   const bgi = args.indexOf('--budget-ms'); const budgetMs = bgi >= 0 ? +args[bgi + 1] : 240000;
+   let row = null;
+@@ -2159,6 +2161,7 @@
+     const w = worklist.pop();
+     if (doneSet.has(w.s) || splitMap.has(w.s)) continue;
+     if (w.c <= thresh) {
++      if (onlySet && !onlySet.has(w.s)) continue;
+       const prefix = w.s === '' ? [] : w.s.split('').map(Number);
+       const r = runCaseCanon(65, 65, k, extras, DOM65B, { recordCyclic: true, forcePrefix: prefix, maxNodes });
+       if (r.complete) {
