@@ -41,3 +41,34 @@
 
 - 11×11 空盤は **UNKNOWN のまま**。maxCircle(65)<=64 は open。verdicts 不消費。
 - 完了軌道のみ証明値として集計。途中結果から勝敗は断定しない。
+
+## セッション後半（16:26Z以降）: 環境リセット・全再構築・grind再開
+
+- 16:26Z tier5 grind開始（4 worker × `canon-slice65 --thresh 1e9 --budget-ms 270000`・driver_tier5.js）。
+  直後に driver の spawn `--out` が `tier4low-records/` のまま残っていたバグを発見・修正
+  （部分record 4件を `tier5-records/` へ移設・完了判定と出力先を一致させた）。
+- ~16:36Z 実行環境リセットで work dir 消失。tier5 部分スライスrecord（4軌道・各~2窓ぶん）を喪失。
+  agg（完走record）は空だったため**証明値の損失はゼロ**（kit規約「最大損失=1軌道ぶん」の範囲内）。
+- 同時に判明: 最初の push（commit 4b26c07b）で**日本語3ファイル**（両kit README・本ログ）が
+  base64転写起因の内容破損だった（ASCIIファイルは全て git blob SHA 一致・日本語ファイルのみ不一致。
+  push時のJS文字数は正しいのにblobが不一致→転写の長さ保存破損と特定）。
+  → sandbox内 `file_system.bash`（同一環境）による**転写なし直接読み**で再push（commit 2deeb1d1）し、
+  git blob SHA 照合で3ファイルとも完全一致を確認。
+- 全環境を公刊blobから再構築（すべて sha256/git blob 一致を機械検証）:
+  grind65_precompute.js（blob e697ced8・72,487B）+ canon_section.js（blob dbfad7a8・42,378B）
+  → canon65.js sha256 451556e1…、census65on65 565,278行 8df102ba…、plan65 71,571軌道 08ae539a…。
+  driver_tier5.js・summarize_tier5.js は公刊 driver_t4low.js（blob 5c71e8ca）から再生成
+  （tier5-plan・tier5-records・agg-t5-w・t5-driver-w への置換 + spawn out-path 修正 + ROOT更新）。
+- ~16:52Z grind再開（4 worker・同パラメータ）。進捗は agg-t5-w*.jsonl → summarize_tier5.js →
+  tier5 kit `output/tier5-records.jsonl` へ出版。
+- driver_tier5.js・summarize_tier5.js を tier5 kit `scripts/` に出版（次回セッションは
+  公刊から直接取得可能・再導出不要）。
+
+### 運用の教訓（次回以降のレーンへ）
+
+- **pushは必ず file_system.bash でファイルを読み、手転写しない**（base64手転写は長さ保存の
+  静かな破損を起こす。日本語ファイルで実被害）。fetch-back は git blob SHA
+  （`printf "blob %d\0" $(wc -c < f) | cat - f | sha1sum`）で行う。
+- get_file_contents の本文は `result.content[1].resource.text`（content[0].text はSHAラッパーのみ）。
+- 長時間grindは環境リセットで消える。完走recordは agg に落とし、数軌道ごとに push して
+  証明値をrepoへ退避する。
