@@ -39,11 +39,12 @@
   "verifiedOrbits": [
    "269412",
    "269414",
-   "269410"
+   "269410",
+   "269416"
   ],
-  "method": "per-slice comparison of phase A records (same thresh 1e10, --only empty); 269410 seeded from the 1645z lane published record (cross-lane)",
-  "result": "pairwise identical: 1203/1203 split slices in every pair, c0/c1 byte-identical, 0 mismatches, 0 one-sided slices (269412 vs 269414, 269412 vs 269410)",
+  "method": "per-slice comparison of phase A records (same thresh 1e10, --only empty); 269410 seeded from the 1645z lane published record (cross-lane); 269416 started from an EMPTY record (fresh-start phase A works without any prior grinding)",
+  "result": "pairwise identical vs 269412 reference: 1203/1203 split slices, c0/c1 byte-identical, 0 mismatches, 0 one-sided (269414, 269410, 269416). ALL FOUR cluster-5 orbits verified.",
   "priorEvidence": "cluster 3 (269466 vs 269468) 461/461, kit B",
-  "note": "269416 remains unverified (no phase A record yet). leaves/closed accounting stays orbit-specific (kit B cluster-3 finding); only the DP split values are shared."
+  "note": "269416 fresh-start phase A: 0 dones, pendSlices=1204, pendC=e, invariant OK. 269416 is now grind-ready (partition basis regenerable in seconds). leaves/closed accounting stays orbit-specific (kit B); only the DP split values are shared."
  }
 }

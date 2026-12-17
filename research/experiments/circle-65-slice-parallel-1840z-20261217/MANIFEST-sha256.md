@@ -35,3 +35,10 @@ phase A record（pa-269412/269414.jsonl）は出版whale recordからrecipeで�
 269410検証の再現手順: 1645z kitの公刊 `output/whale-269410.jsonl` を取得→
 phase A（thresh 1e10・`--only` 空ファイル）→ pa-269412.jsonl（本kitのrecipeで
 whale-269412.jsonlから再生）とslice→c0/c1写像を比較。
+
+## 追記2（269416 fresh-start検証・同一commit）
+
+| file | bytes | sha256 |
+|---|---|---|
+| README.md | 9,777 | cd648fedca0f539c934338d96ddb8fa132c07b89d40d5d521e10ba87e2e84380 |
+| output/phaseA-whale-summary.json | 1,908 | 0d1ca85992f2088e386288a6d2e7093d027f1fe994ad13c8911adf7924b98ea2 |
