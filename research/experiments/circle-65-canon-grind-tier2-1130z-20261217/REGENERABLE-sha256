@@ -1,0 +1,6 @@
+# kit外の再生成可能な大ファイル（公刊エンジンから決定的に再生可能・sha256参照）
+0ab7505716524c5329ed4390b58b1591404d53d516e805b99f91b78091893a83  run65-out.jsonl (12,527,018 bytes, 70,541 records: tier-1 69,329 + tier-2 1,212, all complete, prefix='')
+8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44  census65on65-full.jsonl (16MB, 565,278 rows, matches K2564 published census)
+08ae539ac507d76317e77e52f31edf83def361a594157b9e529cddae24f4b6c3  plan65.jsonl (11MB, 71,571 orbits, matches K2565 published plan stats)
+451556e152272cab4927d44b26fcf7960b75f7e49780d7b17018cd4eddd0f48c  canon65.js (113,635 bytes, built from published blobs grind65_precompute.js e697ced8... + canon_section.js dbfad7a8...)
+47e2561ae4ea500df37b52e36e8732e12e279bdaa224a4ea61024add57cc6bb8  canon65t2.js (119,399 bytes, canon65.js + spot2_section.js + det_section.js dispatch, build_det.js)
