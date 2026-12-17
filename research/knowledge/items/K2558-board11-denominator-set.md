@@ -17,6 +17,7 @@ aliases:
 - per-denominator winning-circle counts on the standard 11x11 board (first obtained): q0=1: 514 (m 5..12), q0=2: 1320 (m 5..12), q0=4: 108 (m 5..6), q0=6: 132 (m 5..6); m distribution 5:612, 6:916, 7:76, 8:413, 9:4, 10:28, 11:4, 12:21; full 2074-circle list published as kit artifact
 - independent census reproduces published n=11 counts exactly (total circles 167,539; m>=5 circles 2,074; non-half-integer m>=5 circles 240 = 108+132)
 - neighbor boards certified simultaneously: n<=12 set {1,2,3,4,6}, n<=13 set +{14}, n<=15 set +{10}
+- addendum: per-board denominator sets certified continuously for every n=16..41 (config_enum_all.js sweep s=15..40); each new denominator q0 appears exactly at board n=first(q0), independently re-deriving the 20 published first values with first(q0) in [11,41] via a different enumeration path; the s=40 set (24 values) reproduces the 0130z published s=40 batch exactly
 relations:
 - type: uses
   target: K2554
@@ -49,8 +50,17 @@ artifacts:
 - path: research/experiments/first-ext-81-100-0230z-20261217/outputs/denom-set-s14.json
   role: data
   note: n≤15 の分母集合 {1,2,3,4,6,10,14}
+- path: research/experiments/first-ext-81-100-0230z-20261217/outputs/denom-set-s15.json
+  role: data
+  note: アドエンダム。n≤16 の分母集合（s=15..40 スイープ 26 本の初段。s15..s40 は n=16..41 の盤別分母集合を連続確定）
+- path: research/experiments/first-ext-81-100-0230z-20261217/outputs/denom-set-s40.json
+  role: data
+  note: アドエンダム。n≤41 の分母集合（24 値・0130z 出版 s=40 一括と完全一致の独立再現）
+- path: research/experiments/first-ext-81-100-0230z-20261217/outputs/denom-sweep-consistency.json
+  role: verification
+  note: アドエンダム。スイープの初出盤と出版 first 値の整合（first∈[11,41] の 20 本全て一致・q0>100 の混入なし・s40 集合一致）
 scope: 任意の 11×11 整数格子盤（平行移動同値）上の >=5 格子点を含む円（勝利円）。分母の上限・M の上限を仮定しない全称定理。11×11 空盤の勝敗は UNKNOWN 不変・verdicts 不消費（本項は構造入力のみ）
-evidence: complete_config_enumeration_span10_universal_denominator_set_independent_triple_census_exact_agreement_published_census_counts_reproduced_167539_2074_240_neighbor_boards_certified_s11_s12_s14
+evidence: complete_config_enumeration_span10_universal_denominator_set_independent_triple_census_exact_agreement_published_census_counts_reproduced_167539_2074_240_neighbor_boards_certified_s11_s12_s14_addendum_per_board_sets_n16_41_sweep_s15_40_new_denominators_appear_exactly_at_n_first_q0_20_published_first_values_independently_rederived_s40_set_reproduced
 ---
 
 # 11×11 盤の勝利円の中心分母集合
@@ -91,6 +101,15 @@ q0=4: 108・q0=6: 132。出版センサス（2010z xcheck kit census-log.json）
   （first(3)=12）。
 - 近傍盤も同時に確定: n≤12 は {1,2,3,4,6}、n≤13 は +{14}、
   n≤15 は +{10}。
+- **アドエンダム（盤別確定 n=16..41）**: s=15..40 スイープで
+  n=16..41 の各盤の分母集合を連続確定。新出分母はすべて
+  n = first(q0) で出現:
+  n=17: {8}、n=19: {7}、n=22: {5,22}、n=25: {18,34}、n=26: {26}、
+  n=28: {11,38}、n=33: {16}、n=34: {9,13}、n=36: {46}、n=38: {19}、
+  n=39: {17}、n=41: {12,62}。それ以外の盤（16,18,20,21,23,24,27,
+  29..32,35,37,40）に新出なし。first∈[11,41] の出版値 20 本が
+  異なる列挙経路（全分母一括 vs q0 別標的実行）から独立に再派生。
+  s=40 の 24 値集合は 0130z 出版と完全一致。
 - 11×11 の m の最大は 12（21 円・すべて q0 ≤ 2）。
 
 ## エピステミック状態
@@ -106,5 +125,5 @@ check.py/build.py は未実施（repo checkout なし環境の慣例開示）。
    検証器の入力として使う（D4・平行移動で割った同値類はさらに小さい）。
 2. 分母 4・6 の 240 円の幾何学的特徴づけ（K2543 残課題の
    「分母 3/6 円の特徴づけ」の 11×11 版）。
-3. n=16..41 の分母集合の s=15..40 一括での連続確定
-   （n≤41 は s=40 で既に完全・個別盤の集合は未取得）。
+3. ~~n=16..41 の分母集合の s=15..40 一括での連続確定~~
+   （アドエンダムで完了・上記の盤別表と denom-set-s15..s40 を参照）。

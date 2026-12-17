@@ -16,6 +16,7 @@ aliases:
 - doubling dichotomy (finite fact over certified values, q0<=50, 50/50 pairs): q0 odd => first(2q0) < first(q0) (25/25), q0 even => first(2q0) > first(q0) (25/25); mean ratio first(2q)/first(q) = 0.723 for odd q (close to 1/sqrt(2)); the minimum of each doubling chain {m,2m,4m,...} sits at v2=1 for all 25 odd m; universal form is a conjecture
 - REDUCE analogue for first is FALSE: unlike minq (K2544 REDUCE), q0'|q0 does not imply first(q0') <= first(q0); 24 certified counterexamples (3|6: 12>9, 5|10: 22>15, 21|42: 82>63, 41|82: 86>66, ...); since first=ncut* (K2554), ncut* has no REDUCE-type monotonicity either
 - growth fit (heuristic, not a theorem): log first ~ 1.373 + 0.795 log q0 over q0=3..100, R2=0.687; the doubling dichotomy splits the data into two regimes
+- doubling mechanism lead (addendum, heuristic): for odd m with witness M, the classes of 2M mod 2m carry min ncut5 < first(m) in 6/6 probes (3/6 exactly first(2m)); geometric mechanism identified: M odd => every representation of 2M is (1+i)z with |z|^2=M, so 2m-class points are the image of m-class points under the similarity z -> (1+i)/2 * z (ratio 1/sqrt(2), rotation 45 deg), shrinking circle radius R -> R/sqrt(2), matching the observed mean ratio 0.723 ~ 1/sqrt(2); rigorous proof (integrality, >=5 points in one 2m-class) is open
 relations:
 - type: extends
   target: K2554
@@ -60,6 +61,9 @@ artifacts:
 - path: research/experiments/first-ext-81-100-0230z-20261217/outputs/determinism-sha256.txt
   role: verification
   note: q0=98 s=150・q0=87 s=211 を 3 回ずつ再実行し JSON byte-identical
+- path: research/experiments/first-ext-81-100-0230z-20261217/outputs/doubling-mechanism-probe.txt
+  role: data
+  note: アドエンダム。M→2M 構成の機構プローブ（6/6 で ncut5(2M mod 2m) < first(m)・3/6 が first(2m) と一致）。(1+i)/2 相似変換機構の記録
 - path: research/experiments/first-ext-81-100-0230z-20261217/README.md
   role: documentation
   note: 完全表・11×11 分母集合定理（K2558 で項目化）・検証 8 項・エピステミック状態・再現手順
@@ -107,8 +111,12 @@ K2554 の構成列挙・1回確定補題を q0=81..100 に適用。s=150 プロ�
 - 倍加チェーン {m, 2m, 4m, ...}（奇数 m・q0≤100）の最小値は
   **常に v₂=1 に位置**: 25/25。
 
-機構は未解明（ witness クラスの変換としての構成が見つかっていない）。
-q0=3→6（M 325→650=2·325）のような M 倍加例はあるが、一般則の証明は
+機構のリード（アドエンダム・heuristic）: 奇数 m の witness M（M は
+奇数）に対し 2M mod 2m の剰余類を独立類解析すると、6/6 で
+ncut5 最小値が first(m) 未満（3/6 は first(2m) と一致: m=3,5,11）。
+幾何機構: M 奇数なら 2M の表現はすべて (1+i)z（|z|²=M・両座標奇数・
+全単射）で、類点は P' = ((1+i)/2)P の相似変換（比 1/√2・45° 回転）。
+円半径は R → R/√2。観測比 0.723 ≈ 1/√2 と整合。一般則の証明は
 今後の課題。
 
 ### 3. first 版 REDUCE の否定（反例付き全称否定）
@@ -151,6 +159,7 @@ check.py/build.py は未実施（repo checkout なし環境の慣例開示）。
 
 1. q0=101.. の拡張（first が大きい奇数帯は s=300+ の big 実行が
    必要。q0=99 型の多段エスカレーションが常态化する見込み）。
-2. 倍加二分法の機構の解明（奇数 q0 の witness クラスから
-   分母 2q0 の構成への写像があるか）。
+2. 倍加二分法の機構の厳密化（アドエンダムの M→2M 構成:
+   (1+i)/2 相似の積分性・サブクラス分割・1 つの 2m 類への 5 点確保
+   で奇数側 first(2m) < first(m) の証明を目指す）。
 3. nfull*−ncut* ギャップ ≥2 の条件（K2549 次課題3・未解決のまま）。
