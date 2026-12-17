@@ -1,0 +1,52 @@
+{
+ "mode": "phaseA-cluster0",
+ "cluster": 0,
+ "members": [
+  {
+   "rep": 96597,
+   "k": 3,
+   "size": 4,
+   "h": 2,
+   "fresh": true,
+   "doneCfrac": 0,
+   "pendSlices": 3873,
+   "pendC": "1343013188128",
+   "invariant": "OK"
+  },
+  {
+   "rep": 96599,
+   "k": 3,
+   "size": 2,
+   "h": 4,
+   "fresh": false,
+   "seed": "1430z whale-96599.jsonl (+LF)",
+   "doneCfrac": 34.65,
+   "pendSlices": 3873,
+   "pendC": "877534295371",
+   "invariant": "OK"
+  }
+ ],
+ "e": "1343013188128",
+ "thresh": 1000000000,
+ "splitTreeIdentity": {
+  "a": "pa-96597.jsonl",
+  "b": "pa-96599.jsonl",
+  "splitsA": 3872,
+  "splitsB": 3872,
+  "commonSplits": 3872,
+  "mismatch": 0,
+  "onlyA": 0,
+  "onlyB": 0,
+  "identical": true
+ },
+ "k2596": "cluster 0 verified: identical DP split tree (3872/3872 splits, c0/c1 byte-identical, mismatch 0). 5th same-e cluster verified (after 5, 2, 1-partial, and 269442-269443). leaves/closed are orbit-specific by construction.",
+ "files": {
+  "pa-96599.jsonl": {
+   "sha256": "c8b9f3495adfdedb51394cb73de75f64cfbacaccc2d66f3db35eb9679ff2b211"
+  },
+  "pa-96597.jsonl": {
+   "sha256": "2c978873b696b5713b440318b98e3daaabe32539734ad40f13d2b222bb634cdc"
+  }
+ },
+ "regenerable": "pa-*.jsonl are pure-DP phase A products, regenerable in seconds via canon65par.js canon-slice65 --only empty (seed=record for 96599, fresh for 96597)"
+}
