@@ -19,6 +19,9 @@ relations:
 - type: related
   target: K2552
   note: K2552 は第 4 実装（クラス状態プロファイル計数）による検証。本項は第 5 の vantage として E 側全定義域計数（XCOUNT）をセンサスと構造粒度で和解させ、K2551 検査の vantage を 5 に拡大
+- type: related
+  target: K2550
+  note: 0045z が commit 64250259 で出版した n=67..62 方向窓定数テーブル（n≤65 ドメイン不完全性の拡張表修正版）を、本エンジンの PRIM2（rmax=26・len²≤676 完全）から定数のみ再導出して 115/115 項目一致（NP 416/504/592/680/800・cutoff 205/265/305/362/410・全定数・N66 サブケース 279/394/569）。N65 サブケース数 865/1205/1721（nAssigns 96,554/172,775/295,949）は本項の新規導出値。依存チェーン 67→66→{65,64}→{63,62} の定数基盤の独立交叉検証
 artifacts:
 - path: research/experiments/circle-67-xcount-0145z-20261217/scripts/n67_precompute.js
   role: verifier
