@@ -1,0 +1,46 @@
+{
+ "mode": "ts3-whale-slice-verification",
+ "vantage": "third-runtime TypeScript port of published xr65_verify.py closure_indep (algorithm-identical, independent implementation; NOT an independent mathematical derivation)",
+ "runtime": "sandboxed TS (V8), 2s compute window per call, batches planned from published per-slice node counts",
+ "case153": {
+  "k": 3, "extras": [],
+  "batches": [
+   {"slices": "0-111+chain", "n": 113, "match": 113, "nodeMatch": 113, "leaves": 2720019, "closed": 25800, "cyclic": 0, "nodes": 9649365},
+   {"slices": "112-123", "n": 12, "match": 12, "nodeMatch": 12, "leaves": 11342018, "closed": 119646, "cyclic": 0, "nodes": 37324550},
+   {"slices": "124-128", "n": 5, "match": 5, "nodeMatch": 5, "leaves": 17091529, "closed": 180037, "cyclic": 0, "nodes": 55908765},
+   {"slices": "129-131", "n": 3, "match": 3, "nodeMatch": 3, "leaves": 30802265, "closed": 327335, "cyclic": 0, "nodes": 99103677},
+   {"slices": "132-135+142-149", "n": 12, "match": 12, "nodeMatch": 12, "leaves": 27874665, "closed": 304843, "cyclic": 0, "nodes": 89040890},
+   {"slices": "136-141", "n": 6, "match": 6, "nodeMatch": 6, "leaves": 29923262, "closed": 361939, "cyclic": 0, "nodes": 95239518}
+  ],
+  "total": {"slices": 151, "match": 151, "nodeMatch": 151, "leaves": 119753758, "closed": 1319600, "cyclic": 0, "nodes": 386266765},
+  "sumsMatchPublishedTable": true
+ },
+ "case421": {
+  "k": 2, "extras": [],
+  "batches": [
+   {"slices": "0-111+chain", "n": 113, "match": 113, "nodeMatch": 113, "leaves": 24965976, "closed": 276064, "cyclic": 0, "nodes": 84857903},
+   {"slices": "112-117", "n": 6, "match": 6, "nodeMatch": 6, "leaves": 29815414, "closed": 325028, "cyclic": 0, "nodes": 98026462},
+   {"slices": "118-121", "n": 4, "match": 4, "nodeMatch": 4, "leaves": 29314342, "closed": 311500, "cyclic": 0, "nodes": 97163200},
+   {"slices": "122-123+142-149", "n": 10, "match": 10, "nodeMatch": 10, "leaves": 21193382, "closed": 233120, "cyclic": 0, "nodes": 69882838},
+   {"slices": "124-127", "n": 4, "match": 4, "nodeMatch": 4, "leaves": 35809326, "closed": 396377, "cyclic": 0, "nodes": 118885624}
+  ],
+  "covered": {"slices": 137, "match": 137, "nodeMatch": 137, "leaves": 141098440, "closed": 1542089, "cyclic": 0},
+  "uncovered": {
+   "slices": [128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141],
+   "reason": "single 2s compute window too small; left to the existing two vantages (engine/verifier per-slice agreement already published)",
+   "d128_second_deviation_partition": {
+    "design": "slice d=128 partitioned by first included position e in 129..150 plus sub-chain (23 pieces), each ~15-20M nodes, fits single windows",
+    "piecesCompleted": 5,
+    "pieces": [
+     {"e": 129, "leaves": 5715260, "closed": 61438, "cyclic": 0, "nodes": 19000461},
+     {"e": 130, "leaves": 4275372, "closed": 46233, "cyclic": 0, "nodes": 14534021},
+     {"e": 131, "leaves": 5600626, "closed": 61315, "cyclic": 0, "nodes": 18224147},
+     {"e": 132, "leaves": 4688012, "closed": 55053, "cyclic": 0, "nodes": 15276297},
+     {"e": 133, "leaves": 5905020, "closed": 71153, "cyclic": 0, "nodes": 18663365}
+    ],
+    "piecesSums": {"leaves": 26184290, "closed": 295192, "cyclic": 0, "nodes": 85698291},
+    "remaining": "e=134..150 + sub-chain (18 pieces, ~4 windows) - next session"
+   }
+  }
+ }
+}
