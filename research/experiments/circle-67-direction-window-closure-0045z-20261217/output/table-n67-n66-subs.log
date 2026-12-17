@@ -1,0 +1,56 @@
+=== N67 ===
+P(66): 250208252914966
+P(67): 256039204809811
+P(68): 261870156704656
+P(69): 267701108599501
+P(70): 273532060494346
+BUD_2: 262828431372549
+BUD_3: 262242647058823
+BUD_4: 261656862745098
+budget-window m>n (need m-closure): 68
+first m excluded by budget: 69 (margin 4872677226952)
+window k4: 5617657935287
+window k3: 6203442249012
+window k2: 6789226562738
+Lmax = BUD_2 - P(66): 12620178457583
+table rmax: 14 (ext primitives: 512)
+cutoff len^2: 157
+flo12(cutoff): 12529964086141
+next existing len^2 above cutoff: 169
+flo12(next existing): 13000000000000
+PASS flo12(next existing) > Lmax: true
+PASS domain inverse-closed: true
+domain size: 304
+csize: 237
+TOT: 2536104900126924
+k=4: 77 subcases (0 vacuous), 1948 assignments
+k=3: 117 subcases (1 vacuous), 3643 assignments
+k=2: 169 subcases (1 vacuous), 6979 assignments
+=== N66 ===
+P(65): 244377301020121
+P(66): 250208252914966
+P(67): 256039204809811
+P(68): 261870156704656
+P(69): 267701108599501
+BUD_2: 258828431372549
+BUD_3: 258242647058823
+BUD_4: 257656862745098
+budget-window m>n (need m-closure): 67
+first m excluded by budget: 68 (margin 3041725332107)
+window k4: 7448609830132
+window k3: 8034394143857
+window k2: 8620178457583
+Lmax = BUD_2 - P(65): 14451130352428
+table rmax: 16 (ext primitives: 640)
+cutoff len^2: 205
+flo12(cutoff): 14317821063276
+next existing len^2 above cutoff: 218
+flo12(next existing): 14764823060233
+PASS flo12(next existing) > Lmax: true
+PASS domain inverse-closed: true
+domain size: 416
+csize: 350
+TOT: 4063567290781308
+k=4: 279 subcases (4 vacuous), 14645 assignments
+k=3: 394 subcases (8 vacuous), 27032 assignments
+k=2: 569 subcases (12 vacuous), 48120 assignments

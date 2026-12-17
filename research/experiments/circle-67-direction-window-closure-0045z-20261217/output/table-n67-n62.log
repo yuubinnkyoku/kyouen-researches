@@ -1,0 +1,168 @@
+=== N67 ===
+P(66): 250208252914966
+P(67): 256039204809811
+P(68): 261870156704656
+P(69): 267701108599501
+P(70): 273532060494346
+BUD_2: 262828431372549
+BUD_3: 262242647058823
+BUD_4: 261656862745098
+budget-window m>n (need m-closure): 68
+first m excluded by budget: 69 (margin 4872677226952)
+window k4: 5617657935287
+window k3: 6203442249012
+window k2: 6789226562738
+Lmax = BUD_2 - P(66): 12620178457583
+table rmax: 14 (ext primitives: 512)
+cutoff len^2: 157
+flo12(cutoff): 12529964086141
+next existing len^2 above cutoff: 169
+flo12(next existing): 13000000000000
+PASS flo12(next existing) > Lmax: true
+PASS domain inverse-closed: true
+domain size: 304
+csize: 237
+TOT: 2536104900126924
+k=4: subs skipped (--nosubs)
+k=3: subs skipped (--nosubs)
+k=2: subs skipped (--nosubs)
+=== N66 ===
+P(65): 244377301020121
+P(66): 250208252914966
+P(67): 256039204809811
+P(68): 261870156704656
+P(69): 267701108599501
+BUD_2: 258828431372549
+BUD_3: 258242647058823
+BUD_4: 257656862745098
+budget-window m>n (need m-closure): 67
+first m excluded by budget: 68 (margin 3041725332107)
+window k4: 7448609830132
+window k3: 8034394143857
+window k2: 8620178457583
+Lmax = BUD_2 - P(65): 14451130352428
+table rmax: 16 (ext primitives: 640)
+cutoff len^2: 205
+flo12(cutoff): 14317821063276
+next existing len^2 above cutoff: 218
+flo12(next existing): 14764823060233
+PASS flo12(next existing) > Lmax: true
+PASS domain inverse-closed: true
+domain size: 416
+csize: 350
+TOT: 4063567290781308
+k=4: subs skipped (--nosubs)
+k=3: subs skipped (--nosubs)
+k=2: subs skipped (--nosubs)
+=== N65 ===
+P(64): 238546349125276
+P(65): 244377301020121
+P(66): 250208252914966
+P(67): 256039204809811
+P(68): 261870156704656
+BUD_2: 254828431372549
+BUD_3: 254242647058823
+BUD_4: 253656862745098
+budget-window m>n (need m-closure): 66
+first m excluded by budget: 67 (margin 1210773437262)
+window k4: 9279561724977
+window k3: 9865346038702
+window k2: 10451130352428
+Lmax = BUD_2 - P(64): 16282082247273
+table rmax: 18 (ext primitives: 816)
+cutoff len^2: 265
+flo12(cutoff): 16278820596099
+next existing len^2 above cutoff: 269
+flo12(next existing): 16401219466856
+PASS flo12(next existing) > Lmax: true
+PASS domain inverse-closed: true
+domain size: 504
+csize: 439
+TOT: 5422381403879828
+k=4: subs skipped (--nosubs)
+k=3: subs skipped (--nosubs)
+k=2: subs skipped (--nosubs)
+=== N64 ===
+P(63): 233161184318142
+P(64): 238546349125276
+P(65): 244377301020121
+P(66): 250208252914966
+P(67): 256039204809811
+BUD_2: 250828431372549
+BUD_3: 250242647058823
+BUD_4: 249656862745098
+budget-window m>n (need m-closure): 65,66
+first m excluded by budget: 67 (margin 5210773437262)
+window k4: 11110513619822
+window k3: 11696297933547
+window k2: 12282082247273
+Lmax = BUD_2 - P(63): 17667247054407
+table rmax: 19 (ext primitives: 960)
+cutoff len^2: 305
+flo12(cutoff): 17464249196572
+next existing len^2 above cutoff: 313
+flo12(next existing): 17691806012954
+PASS flo12(next existing) > Lmax: true
+PASS domain inverse-closed: true
+domain size: 592
+csize: 528
+TOT: 6916203218365316
+k=4: subs skipped (--nosubs)
+k=3: subs skipped (--nosubs)
+k=2: subs skipped (--nosubs)
+=== N63 ===
+P(62): 227776019511008
+P(63): 233161184318142
+P(64): 238546349125276
+P(65): 244377301020121
+P(66): 250208252914966
+BUD_2: 246828431372549
+BUD_3: 246242647058823
+BUD_4: 245656862745098
+budget-window m>n (need m-closure): 64,65
+first m excluded by budget: 66 (margin 3379821542417)
+window k4: 12495678426956
+window k3: 13081462740681
+window k2: 13667247054407
+Lmax = BUD_2 - P(62): 19052411861541
+table rmax: 21 (ext primitives: 1120)
+cutoff len^2: 362
+flo12(cutoff): 19026297590440
+next existing len^2 above cutoff: 365
+flo12(next existing): 19104973174542
+PASS flo12(next existing) > Lmax: true
+PASS domain inverse-closed: true
+domain size: 680
+csize: 617
+TOT: 8525094438677812
+k=4: subs skipped (--nosubs)
+k=3: subs skipped (--nosubs)
+k=2: subs skipped (--nosubs)
+=== N62 ===
+P(61): 222390854703874
+P(62): 227776019511008
+P(63): 233161184318142
+P(64): 238546349125276
+P(65): 244377301020121
+BUD_2: 242828431372549
+BUD_3: 242242647058823
+BUD_4: 241656862745098
+budget-window m>n (need m-closure): 63,64
+first m excluded by budget: 65 (margin 1548869647572)
+window k4: 13880843234090
+window k3: 14466627547815
+window k2: 15052411861541
+Lmax = BUD_2 - P(61): 20437576668675
+table rmax: 22 (ext primitives: 1200)
+cutoff len^2: 410
+flo12(cutoff): 20248456731316
+next existing len^2 above cutoff: 421
+flo12(next existing): 20518284528683
+PASS flo12(next existing) > Lmax: true
+PASS domain inverse-closed: true
+domain size: 800
+csize: 738
+TOT: 10882828855106568
+k=4: subs skipped (--nosubs)
+k=3: subs skipped (--nosubs)
+k=2: subs skipped (--nosubs)

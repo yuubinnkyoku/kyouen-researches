@@ -117,6 +117,18 @@ function buildContext(name) {
   } else if (name === 'N70') {
     nBoard = 70; M = 70;
     domFilter = v => v[2] <= 50;
+  } else if (/^N(5[6-9]|6[0-6])$/.test(name)) {
+    // generic small-n direction-window context (groundwork tables n=56..66).
+    // Same structure as N67: forced floor cutoff = BUD_2(n) - P(n-1).
+    // NOTE: for n<67 the budget window P(m) <= BUD_2(n) may contain several
+    // m>n values; each such m needs the corresponding m-closure (partial-board
+    // argument). TABLE mode reports the exact dependency set per n.
+    const n = Number(name.slice(1));
+    nBoard = n; M = n;
+    const bud2 = bfloor(n, 2);
+    const lmax = bud2 - PLO12[n - 1];
+    const cut = cutoffFor(lmax);
+    domFilter = v => v[2] <= cut && isqrt24(v[2]) <= lmax;
   } else if (name === 'C1') {
     nBoard = 4; M = 8;
     domFilter = v => v[2] <= 2;
@@ -678,6 +690,76 @@ function main() {
       const segs = segmentList(c.ctx, t1);
       const segs2 = prefixList(c.ctx, t1, 2);
       console.log(`  t1 viable first elements: ${segs.length} (depth-2 prefixes: ${segs2.length})`);
+    }
+    return;
+  }
+
+  if (mode === 'TABLE') {
+    // TABLE [--n 66,65,...] : direction-window constant tables for smaller n.
+    // Deterministic. Per n: budgets, P values, budget-window membership for
+    // m>n (each such m needs the m-closure via the partial-board argument),
+    // windows, Lmax, cutoff, domain, subcase counts per k.
+    const ns = (opts.n || '66,65,64,63,62').split(',').map(Number);
+    const nosubs = !!opts.nosubs; // subcase expansion OOMs for n<=64 k<=3 here
+    // Extended primitive table per n: the global PRIM (rmax=14) covers the
+    // n=67 domain (cutoff len^2=157), but smaller n have wider Lmax and need
+    // larger coordinates (e.g. N62 needs len^2 up to ~417, i.e. rmax>=21).
+    // Domain constants MUST use the extended table; P(m) values stay on the
+    // global table (the m shortest primitives are all short, len^2<=~34).
+    const tableFor = (n) => {
+      const bud2 = bfloor(n, 2);
+      const lmax = bud2 - PLO12[n - 1];
+      const rmax = Math.ceil(lmax / 1e12) + 1;
+      const ext = buildPrimitives(rmax);
+      const dom = ext.filter(v => isqrt24(v[2]) <= lmax);
+      const cut = dom.reduce((m, v) => Math.max(m, v[2]), 0);
+      const nexts = ext.filter(v => v[2] > cut);
+      const inv = dom.reduce((a, v) => [a[0] + v[0], a[1] + v[1]], [0, 0]);
+      const tot = dom.reduce((a, v) => a + isqrt24(v[2]), 0);
+      return { bud2, lmax, rmax, ext, dom, cut, nexts, inv, tot };
+    };
+    for (const n of ns) {
+      const t = tableFor(n);
+      const ctx = buildContext('N' + n);
+      const bud = { 2: t.bud2, 3: bfloor(n, 3), 4: bfloor(n, 4) };
+      const lmax = t.lmax;
+      const cut = t.cut;
+      console.log(`=== N${n} ===`);
+      console.log(`P(${n - 1}): ${PLO12[n - 1]}`);
+      console.log(`P(${n}): ${PLO12[n]}`);
+      for (let m = n + 1; m <= n + 3; m++) console.log(`P(${m}): ${PLO12[m]}`);
+      console.log(`BUD_2: ${bud[2]}`);
+      console.log(`BUD_3: ${bud[3]}`);
+      console.log(`BUD_4: ${bud[4]}`);
+      const deps = [];
+      for (let m = n + 1; m <= 70 && PLO12[m] <= bud[2]; m++) deps.push(m);
+      console.log(`budget-window m>n (need m-closure): ${deps.length ? deps.join(',') : 'none'}`);
+      let firstExcl = null;
+      for (let m = n + 1; m <= 71; m++) if (PLO12[m] > bud[2]) { firstExcl = m; break; }
+      console.log(`first m excluded by budget: ${firstExcl} (margin ${PLO12[firstExcl] - bud[2]})`);
+      console.log(`window k4: ${bud[4] - PLO12[n]}`);
+      console.log(`window k3: ${bud[3] - PLO12[n]}`);
+      console.log(`window k2: ${bud[2] - PLO12[n]}`);
+      console.log(`Lmax = BUD_2 - P(${n - 1}): ${lmax}`);
+      console.log(`table rmax: ${t.rmax} (ext primitives: ${t.ext.length})`);
+      console.log(`cutoff len^2: ${cut}`);
+      console.log(`flo12(cutoff): ${isqrt24(cut)}`);
+      const nexts = t.nexts;
+      console.log(`next existing len^2 above cutoff: ${nexts.length ? nexts[0][2] : null}`);
+      console.log(`flo12(next existing): ${nexts.length ? isqrt24(nexts[0][2]) : null}`);
+      console.log(`PASS flo12(next existing) > Lmax: ${nexts.length === 0 || isqrt24(nexts[0][2]) > lmax}`);
+      console.log(`PASS domain inverse-closed: ${t.inv[0] === 0 && t.inv[1] === 0}`);
+      console.log(`domain size: ${t.dom.length}`);
+      console.log(`csize: ${t.dom.length - n}`);
+      console.log(`TOT: ${t.tot}`);
+      for (const k of [4, 3, 2]) {
+        if (nosubs) { console.log(`k=${k}: subs skipped (--nosubs)`); continue; }
+        if (ctx.NP !== t.dom.length) { console.log(`k=${k}: subs deferred (global-PRIM domain ${ctx.NP} != extended domain ${t.dom.length})`); continue; }
+        const subs = subcaseContexts(ctx, k);
+        const cases = subs.reduce((a, s) => a + s.nAssigns, 0);
+        const vac = subs.filter(s => s.vacuous).length;
+        console.log(`k=${k}: ${subs.length} subcases (${vac} vacuous), ${cases} assignments`);
+      }
     }
     return;
   }
