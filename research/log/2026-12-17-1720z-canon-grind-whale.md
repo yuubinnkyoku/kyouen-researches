@@ -80,3 +80,22 @@
 - whale帯46軌道のsame-eクラスタ分解（31クラスタ）を output/whale-clusters.tsv として出版。
   cluster 5（269410/12/14/16）で3軌道のDP分割木一致（431/431）を確認済み。
   READMEに次回セッションへのresume手順と269416（cluster 5残り・未主張）を明記。
+
+## 構造検証の拡張: cluster 1（混成プロファイル）でも分割木一致
+
+- 1430z公刊の269443 record（s8h1・thresh1e9・1窓park・166,808B完全出版）と
+  本セッションの269442構造probe（s4h2・thresh1e9・budget90秒・464 splits）を比較:
+  **共通464 split全节点でc0/c1完全一致（不一致0）**。
+- same-eクラスタのDP分割木一致は(size,h)プロファイル混成でも成立
+  （cluster 5に続き2クラスタ目・計4軌道・3レーンのrecordで確認）。
+- 269442のgrind主張は1500zが維持。本probeは構造解析のみで、probe recordは出版しない
+  （1500zのthresh1e10 record体系との混雑を避ける）。
+
+## 第5回push（18:05Z）: 進捗10.59%/8.27%
+
+- 269412 doneCfrac 10.59%（34 done slices・leaves=11,953,312,418・closed=184,934,650・
+  closedMultSum=184,934,650・cyclic 0・不変式OK・累計レート約1.02e8 c/s）。
+- 269414 doneCfrac 8.27%（26 done slices・leaves=10,331,892,451・closed=159,893,229・
+  closedMultSum=159,893,229・cyclic 0・不変式OK・累計レート約8.0e7 c/s）。
+- 両レーンともcyclic 0維持。完了 slice はすべて正準列挙による証明値候補
+  （軌道完走時に全スライス集計が証明値となる）。

@@ -52,3 +52,14 @@
 
 - 完了軌道のみ証明値として集計。途中結果から勝敗は断定しない。
 - 11×11 空盤 UNKNOWN・verdicts 不消費・check.py/build.py 未実施（repo checkoutなし・慣例開示）。
+
+## 環境リセット（17:43Z）と復元
+
+- 17:43Zに実行環境リセットでwork dir消失。grindは17:10Z進捗push 1時点
+  （rep19 6.03%・rep269410 4.72%）まで巻き戻り。損失は約33分ぶん（各rep約10%・
+  証明値の損失はゼロ: 完了recordはすべてpush済み）。
+- 復元手順（すべて公刊blob・公刊recordから・SHA照合済み）: engine 2件（git blob一致）→
+  canon65.js sha256 451556e1一致 → census 8df102ba一致（173秒）→ plan65 08ae539a一致 →
+  whale-19.jsonl（blob 38cd13f6一致）・whale-269410.jsonl（blob b9c9fbd3一致）を
+  kit outputから取得してresume証書として使用 → driver再起動（17:46Z・両engine生存確認）。
+- 教訓: 進捗pushの間隔がリセット時の損失上限を決める。以後15〜20分ごとにpushする。
