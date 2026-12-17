@@ -135,3 +135,22 @@ q0=29 の minM と一致。
 は {9, 46, 53}）。loophole 発生の算術的条件（どの minM 構造が
 first を達成しないか）は引き続き未解決だが、探索は K2560 の族 F に
 制限できる。
+
+## アドエンダム 2（0430z 追加・witness の大域最小性確定と valley 構造）
+
+kit `loophole-minwitness-0430z-20261217`（K2561）により、loophole 8 分母の
+witness は**すべて大域最小**（M\* = witnessM）であることが確定した。
+F ∩ [minM, witnessM] の昇順全列挙（1,048,205 メンバー・3 vantage 完全一致）
+で、ncut5min = first を満たす M は各区間で witness ただ 1 つ。
+
+- **中間 carrier 4 件の発見**（いずれも新規・原始 ≥5 類を持つが first を
+  達成しない）: q0=25 の 1,723,189（ncut5min = 101 = nfull\*）・
+  q0=41 の 3,806,725（94 = nfull\*）・q0=47 の 6,569,225（108）・
+  q0=53 の 10,960,325（122）。
+- **ncut5min > nfull\* の実例 2 件**: q0=47（108 > 103）・q0=53（122 > 108）。
+  ncut5min は M について単調でなく、minM の類が最もコンパクトとは
+  限らない（gap の有限計算・nfull\* 再計算は 8 分母とも出版値一致）。
+- dichotomy は 3 vantage（Node window 法・Python combinations 法・出版
+  brute-force）で 64/64 再確認（INTERMEDIATE 0）。
+- q0=9 の手計算候補 {27,898, 28,250, 28,561, 28,730, 31,117, 31,450} は
+  すべて first(9)=34 を達成しない（原始 ≥5 類なし）ことも確定。
