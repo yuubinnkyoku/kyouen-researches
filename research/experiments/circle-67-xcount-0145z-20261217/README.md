@@ -67,7 +67,9 @@ delta が l² 依存で小さい構造（L41x2〜L25x2）は、ピン自身の f
 
 ## ファイル
 
+- `scripts/n67_precompute.js`: XCOUNT エンジン本体（E 側サフィックス表クラスカウンタ、ピン除去修正済み）。モード: LIST67 / XCHECK68 / XCHECK69 / RUNX68 / PROJ67 / PROJ / N70 / N69 / CONTROL / LIST。
 - `scripts/cross67.js`: 依存なしの集計・検証スクリプト。K2551 の `output/workload67.jsonl`（JSON 配列 pretty 形式にも JSONL にも対応）を読み、12,570 割当を 361 t-structure に集計し、構造ラベルを導出（u=1, d=2, q=5 は接尾辞直結、L{N} は `L{N}x` 形式、suffix = c+1）、16 項目を検証して `structure-table.json` を出力する。`--proj67 <proj67.json>` で XCOUNT 表との 361 構造交叉検証を行い `census-crosscheck.json` を出力する。
+- `output/proj67.json`: 修正済み XCOUNT per-structure 表（PROJ67 モードの成果物、361 サブケース）。
 - `output/structure-table.json`: 361 構造表（k, label, nAssigns, perAssign, sum）。センサス側から独立に再生成可能。
 - `output/census-crosscheck.json`: 361/361 交叉検証結果サマリ。
 
@@ -88,6 +90,6 @@ delta が l² 依存で小さい構造（L41x2〜L25x2）は、ピン自身の f
 ## 備考
 
 - **11×11 空盤は UNKNOWN のまま**。本 kit は m=67 列挙の計数整合性に関するもので、勝敗判定を含まない。verdicts は不消費。
-- XCOUNT エンジン本体（`n67_precompute.js`）は本 kit に含めない（次回セッションで公開予定）。本 kit の数値は K2551 出版センサス + `cross67.js` から独立に再生成・検証可能であり、エンジン不在でも検証可能性は保たれる。
+- XCOUNT エンジン本体は `scripts/n67_precompute.js`、その成果物が `output/proj67.json`（ピン除去修正済み表）。再現手順: `node scripts/n67_precompute.js XCHECK68` / `XCHECK69` / `RUNX68` で回帰検証（94/94・26/26・9/9）後、`node scripts/n67_precompute.js PROJ67` で表を再生成（決定的・タイムスタンプ以外 byte-identical）、`node scripts/cross67.js <K2551 workload67.jsonl> --proj67 output/proj67.json` で 361/361 交叉検証。注意: PROJ67 が print する grand enumerated は per-assignment 非加重和（2,146,422,120,214）であり、総計 3,213,690,216,312 は enumerated × nAssigns の加重和である。
 - `check.py` / `build.py` は未実施（本環境に repo checkout がないため、慣例に従い開示）。
 - セッションログ: `research/log/2026-12-17-0145z-xcount-pinfix.md`
