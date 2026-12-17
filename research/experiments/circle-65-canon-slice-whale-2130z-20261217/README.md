@@ -54,6 +54,12 @@
   出版: `output/inc3-269412.jsonl`（inc2時点snapshot以降の新規record 33件・18,797B・
   sha256 `83fea819f08d30e16b5479f2e12fbf88a4d52b969494544a92b03511517b509d`）。
   ※inc3はinc2と互いに素（抽出のprevMergedにinc2時点snapshotを使用・再構成時の重複なし）。
+- 第4回push（22:27Z）: **269412 doneCfrac 47.86%**（395 done slices・doneC=939,103,651,443・
+  pendC=1,022,857,017,237・**cyclic 0**・不変式OK・leaves=60,637,962,116・closed=834,168,961・
+  nodes=228,636,772,349）。inc3起点から+10.32pp（1,241s）・実測合計~1.63e8 c/s。
+  完走見積り: 残り52.13%に対し約1.75時間（~00:08Z）。
+  出版: `output/inc4-269412.jsonl`（inc3時点以降の新規record 48件・27,278B・
+  sha256 `c97a461073c01ca1988ef80916ec52c21a31f112e24ad53198646403cbfe5d4d`・inc3と素）。
 
 ## 出版形式
 
