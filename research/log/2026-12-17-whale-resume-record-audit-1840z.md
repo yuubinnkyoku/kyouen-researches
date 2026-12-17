@@ -1,0 +1,83 @@
+# 2026-12-17 長期レーン 1840z: whale 269412+269414 resume継続 + whale帯全出版record監査（1500z truncate機械確定・h=8ゲートrecord復元）
+
+## セッション概要
+
+- 18:39Z開始。最新main（HEAD 3d4387b3）・AGENTS.md・knowledge README・1720z kitを確認。
+  並走: 1800z（band3+tier4x攻略中）・1645z（rep 19・269410 grind中）。1720zは終了済みで
+  whale 269412/269414のresumeが手つずりだったため本セッションが取得。
+- 11×11空盤はUNKNOWN不変・maxCircle(65)<=64はopen・verdicts不消費・check.py/build.py未実施
+  （repo checkoutなし・慣例開示）。
+
+## 成果①: whale 269412+269414のresume継続（kit circle-65-canon-slice-whale-1840z-20261217）
+
+- 1720z kit READMEのresume手順どおり再構築: canon65.js sha256 451556e1…（公刊値一致）・
+  census65on65 565,278行 8df102ba…（K2564一致・2分割並列）・plan65 71,571軌道 08ae539a…
+  （K2565一致）。ゲート rep 273223: 公刊recordと全フィールド一致・record sha256 8f2ca366…
+  が1720z公刊値とbyte-identical（第7レーン再現）。
+- 1720z出版record（168,563B/161,575B・13.92%/12.07%）を取得してdriver再起動
+  （18:46Z・thresh 1e10・budget-ms 270000・setsid nohup・1呼び出し1起動）。
+- 第1回進捗push時点（19:05Z snapshot）: 269412 16.44%（54 done・closed=277,732,968・
+  cyclic 0・不変式OK）・269414 14.70%（49 done・closed=265,752,901・cyclic 0・不変式OK）。
+  両軌道とも未完。実測レートは1720z実績（1.03e8/8.9e7 c/s）と整合。
+
+## 成果②: whale帯全出版recordの完全性監査（kit circle-65-whale-record-audit-1840z-20261217）
+
+- 1720zが指摘した1500z kit truncate可能性を機械確定: **1500z kitの全4ファイル
+  （whale-96597/96599.jsonl・slice-val-1000/98822.jsonl）が~64KB truncate prefixで
+  done sliceゼロ**。96599（1430z record 2,018行の294行strict prefix・全行一致）・
+  1000（1430z slice-gate-1000.jsonl 547行の298行prefix）・98822（本セッション再生成
+  553行の297行prefix）の3件はprefix一致まで確認。
+- **1500z READMEの進捗主張（96599 39.29%・80 slices等）はrepo上のどのファイルからも
+  検証不能**。1500zレーンはpush 1回で停止しており「96599完走recordの再出版」は
+  実行不可能（完走の事実自体が出版されていない）。96599の最良出版状態は1430z record
+  34.65%。証明値への影響なし（未完進捗は証明値でない）。
+- 他キット（1430z・1530z・1645z）の出版record 7件はすべて完全出版・不変式OK・
+  split不変式違反0・cyclic 0。1430z whale-96597.jsonl（1,096,424B）は
+  get_file_contents表示上限超えで今回の独立監査対象外（1430z fetch-back実績のみ。
+  35.98%はpush 2 commit主張値）。
+- **whale帯46軌道の完走は0**。全46軌道の主張・最良record・進捗・cyclicの全数表を出版
+  （whale-campaign-status.tsv）。次のresume最良候補は96599（34.65%）と96597（35.98%主張）・
+  いずれも1430z record・thresh 1e9でresumeする必要がある（1500zのthresh 1e10境界と非互換）。
+
+## 成果③: h=8ゲート（rep 98822）完全record復元
+
+- 1500z kitでtruncateされていたrep 98822（k3・h4・size2・e=1,220,395,944）のゲートを
+  完走再生成: 121 done slices・leaves=17,389,347・closed=176,961・closedMultSum=1,415,688・
+  cyclic=0・nodes=58,139,688 — 1500z README公刊値と全フィールド完全一致。
+  決定性byte-identical・完全record（181,872B・sha256 cb688492…）を出版。
+  h=8層のslice65一致の完全record化（1500z truncate分の復元）。
+
+## 技術メモ
+
+- GitHub→sandboxのファイル転送は run_typescript 内で github_app.get_file_contents →
+  file_system.write_file の直結で可能（内容をcontextに通さず）。ただし
+  get_file_contentsには~1MB弱の表示上限がある（1,096,424Bで"too large to display"）。
+  read_resourceのrepo:// URI・web_search.open_url（32,793 charsで切断）は代替にならず。
+- file_system connector（read_file/write_file/bash）とtop-level bash toolは同一
+  filesystemを共有（本環境で確認済み）。
+- 進捗pushはread_fileページ分割（~64KB・行境界）→連結→push_filesで完全出版
+  （1720z教訓の再実施・whale record 178KB/174KBを完全出版・fetch-back blob SHA照合済み）。
+
+## 成果④: canon-slice65のslice並列grindの厳密検証（kit circle-65-slice-parallel-1840z-20261217）
+
+- 公刊エンジンに `--only` （slice filter）2 hunkを追加した canon65par.js で
+  「phase A: 純split展開（--only 空ファイル）→ phase B: pending全葉のN分割 →
+  並列worker → merge」が逐次実行と厳密一致することをrep 273223で完走検証:
+  **per-slice done record 121/121 byte-identical・merge後会計が逐次と全フィールド一致**
+  （leaves=129,174,020・closed=1,492,808・closedMultSum=1,492,808・cyclic=0・不変式OK）。
+- sliceはprefixの純関数（runCaseCanon forcePrefix）という構造性による全称主張。
+  production recipe（partition/merge/verify utility slice_partition.js同梱）を出版。
+- **critical path rep 269329（~91日/1プロセス）がN coreで≈91/N日になる**。
+  24スレッド級端末で4-8並列なら11-23日。複数レーン分担も同じ枠組みで厳密merge可能。
+
+## 引き継ぎ
+
+1. whale 269412/269414: kit READMEのresume手順どおり継続（grind継続中なら再起動不要・
+   プロセス確認を先に）。269416が次の未主張whale（cluster 5・同一e）。
+2. 96599・96597: 1430z record（thresh 1e9）からのresumeが最良。
+   96597の1430z record（1.1MB）は取得手段の上限超え・監査未実施。
+3. 269442: 1500zの主張は実質放棄（recordなし・レーン停止）。再取得自由。
+4. 1500z kitのtruncate 4ファイルは証明値を含まないため放置可（resumeにも使えない）。
+5. whale grindの並列化はkit circle-65-slice-parallel-1840z-20261217のrecipeで
+   N core化できる（269329の~91日→≈91/N日）。単一レーンの2コア枠を超える
+   本格並列は所有者PC等のリソースで。
