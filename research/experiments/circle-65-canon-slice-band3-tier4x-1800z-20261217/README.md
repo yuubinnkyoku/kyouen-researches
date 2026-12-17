@@ -71,7 +71,28 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
 
 ## 進捗（このセクションはprogress pushごとに更新）
 
-- 第1回push（claim・18:1xZ）: grind起動直後。完了軌道なし。
+- 第1回push（claim・18:16Z・commit 0ea4a386）: grind起動直前。完了軌道なし。
+- 第2回push（18:26Z）: **band3 77/125軌道完了・全cyclic 0**
+  （公刊基線67 + 本セッション新規10。sumLeaves=40,842,968,246・sumClosed=486,108,949・
+  sumClosedMultSum=528,299,799・sumNodes=139,323,070,988・byH h1=66/h2=9/h4=1/h8=1・
+  byK k2=51/k3=19/k4=7）。実測約0.9軌道/分（2レーン）。
+  `output/band3-records.jsonl`（77件・merge_records.shで公刊基線と統合・重複0・帯外0・
+  不変式全PASS）を出版。tier4xは未着手（12/79のまま）。
+- **same-eクラスタDP分割木交叉検証（`scripts/xcheck_same_e.js`・中間）**:
+  workload内のsame-eクラスタ（size>1）は25個（h/size混合クラスタを含む。
+  例: b3 e=7,540,495,916は{k3h1s8, k3h2s4}×2の混成・t4x e=93,627,716,840は
+  h∈{1,2,4}の3値混合）。完了10軌道時点で3クラスタ・17ペア・
+  **共通split 7,241节点すべてc0/c1完全一致（不一致0）**。done sliceのleavesは
+  軌道固有（共通1,586 done slice中 非ゼロ一致は30件のみ・c=0の両側ゼロ一致282件は
+  自明）。1720z観察（2クラスタ・4軌道・895 split）の大規模拡張として整合。
+- 第3回push（18:46Z）: **band3 100/125軌道完了・全cyclic 0**
+  （新規33。sumLeaves=55,131,472,327・sumClosed=654,368,347・
+  sumClosedMultSum=713,149,717・sumNodes=188,365,271,363・byH h1=85/h2=13/h4=1/h8=1・
+  byK k2=58/k3=25/k4=17）。実測約1.1軌道/分（2レーン）・残り25軌道。
+  same-eクラスタ交叉検証: **9クラスタ・54ペア・共通split 23,003节点すべてc0/c1完全一致
+  （不一致0）**・leavesは軌道固有（共通7,526 done slice中 非ゼロ一致201件・
+  両側ゼロは自明一致）。h/size混合クラスタ（b3 e=7,540,495,916・7,540,495,944など）でも
+  split木完全一致を確認（1720z観察の拡張）。
 
 ## 開示
 
