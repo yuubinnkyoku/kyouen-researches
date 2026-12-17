@@ -1,0 +1,58 @@
+== (1) first unequal k in template_check.json vs k*(p)
+ p= 2207 first_unequal=None k*(p)=41
+ p= 3251 first_unequal=None k*(p)=49
+ p= 2531 first_unequal=None k*(p)=44
+ p= 2003 first_unequal=39 k*(p)=39
+ p= 2011 first_unequal=39 k*(p)=39
+ p= 1511 first_unequal=34 k*(p)=34
+ p= 1019 first_unequal=28 k*(p)=28
+ p=  787 first_unequal=24 k*(p)=24
+ p=  503 first_unequal=19 k*(p)=19
+
+== (2) direct recomputation of window clause-set equality at boundary
+ p=2207 k=40 W=14 |actual|=542 |model|=542 only_model=0 only_actual=0
+ p=2207 k=41 W=15 |actual|=670 |model|=674 only_model=4 only_actual=0
+ p=2207 k=42 W=15 |actual|=670 |model|=672 only_model=2 only_actual=0
+ p=3251 k=48 W=17 |actual|=992 |model|=992 only_model=0 only_actual=0
+ p=3251 k=49 W=17 |actual|=990 |model|=992 only_model=2 only_actual=0
+ p=3251 k=50 W=18 |actual|=1182 |model|=1186 only_model=4 only_actual=0
+
+== (3) no-carry check W(W+1) vs (2k+1)^2/3 for k=4..40
+ k= 4 W= 5 W(W+1)= 30 (2k+1)^2/3=   27.00 ok=False
+ k= 5 W= 6 W(W+1)= 42 (2k+1)^2/3=   40.33 ok=False
+ k= 6 W= 5 W(W+1)= 30 (2k+1)^2/3=   56.33 ok=True
+ k= 7 W= 5 W(W+1)= 30 (2k+1)^2/3=   75.00 ok=True
+ k= 8 W= 5 W(W+1)= 30 (2k+1)^2/3=   96.33 ok=True
+ k= 9 W= 6 W(W+1)= 42 (2k+1)^2/3=  120.33 ok=True
+ k=10 W= 6 W(W+1)= 42 (2k+1)^2/3=  147.00 ok=True
+ k=11 W= 6 W(W+1)= 42 (2k+1)^2/3=  176.33 ok=True
+ k=12 W= 6 W(W+1)= 42 (2k+1)^2/3=  208.33 ok=True
+ k=13 W= 6 W(W+1)= 42 (2k+1)^2/3=  243.00 ok=True
+ k=14 W= 6 W(W+1)= 42 (2k+1)^2/3=  280.33 ok=True
+ k=15 W= 7 W(W+1)= 56 (2k+1)^2/3=  320.33 ok=True
+ k=16 W= 6 W(W+1)= 42 (2k+1)^2/3=  363.00 ok=True
+ k=17 W= 7 W(W+1)= 56 (2k+1)^2/3=  408.33 ok=True
+ k=18 W= 7 W(W+1)= 56 (2k+1)^2/3=  456.33 ok=True
+ k=19 W= 7 W(W+1)= 56 (2k+1)^2/3=  507.00 ok=True
+ k=20 W= 8 W(W+1)= 72 (2k+1)^2/3=  560.33 ok=True
+ k=21 W= 8 W(W+1)= 72 (2k+1)^2/3=  616.33 ok=True
+ k=22 W= 8 W(W+1)= 72 (2k+1)^2/3=  675.00 ok=True
+ k=23 W= 9 W(W+1)= 90 (2k+1)^2/3=  736.33 ok=True
+ k=24 W= 9 W(W+1)= 90 (2k+1)^2/3=  800.33 ok=True
+ k=25 W= 9 W(W+1)= 90 (2k+1)^2/3=  867.00 ok=True
+ k=26 W=10 W(W+1)=110 (2k+1)^2/3=  936.33 ok=True
+ k=27 W=10 W(W+1)=110 (2k+1)^2/3= 1008.33 ok=True
+ k=28 W=10 W(W+1)=110 (2k+1)^2/3= 1083.00 ok=True
+ k=29 W=11 W(W+1)=132 (2k+1)^2/3= 1160.33 ok=True
+ k=30 W=11 W(W+1)=132 (2k+1)^2/3= 1240.33 ok=True
+ k=31 W=11 W(W+1)=132 (2k+1)^2/3= 1323.00 ok=True
+ k=32 W=12 W(W+1)=156 (2k+1)^2/3= 1408.33 ok=True
+ k=33 W=12 W(W+1)=156 (2k+1)^2/3= 1496.33 ok=True
+ k=34 W=12 W(W+1)=156 (2k+1)^2/3= 1587.00 ok=True
+ k=35 W=13 W(W+1)=182 (2k+1)^2/3= 1680.33 ok=True
+ k=36 W=13 W(W+1)=182 (2k+1)^2/3= 1776.33 ok=True
+ k=37 W=13 W(W+1)=182 (2k+1)^2/3= 1875.00 ok=True
+ k=38 W=14 W(W+1)=210 (2k+1)^2/3= 1976.33 ok=True
+ k=39 W=14 W(W+1)=210 (2k+1)^2/3= 2080.33 ok=True
+ k=40 W=14 W(W+1)=210 (2k+1)^2/3= 2187.00 ok=True
+all ok: False
