@@ -2076,10 +2076,52 @@
    },
    "gate": "SINGULARITY/checking_Fq_alone_would_miss_some",
    "ok": true
+  },
+  {
+   "detail": {
+    "lambda (2, 1, 1, 1, 1)": {
+     "singular_points": {
+      "16": null,
+      "2": null,
+      "4": null,
+      "8": null
+     },
+     "smooth_through_F16": true
+    },
+    "lambda (2, 2, 2)": {
+     "singular_points": {
+      "16": null,
+      "2": null,
+      "4": null,
+      "8": null
+     },
+     "smooth_through_F16": true
+    },
+    "order-8 witness": {
+     "singular_points": {
+      "16": null,
+      "2": null,
+      "4": null,
+      "8": null
+     },
+     "smooth_through_F16": true
+    }
+   },
+   "gate": "SMOOTH4/every_explicit_surface_is_smooth_through_F16",
+   "ok": true
+  },
+  {
+   "detail": [
+    "lambda (2, 2, 2)",
+    "lambda (2, 1, 1, 1, 1)",
+    "order-8 witness"
+   ],
+   "gate": "SMOOTH4/three_surfaces_checked",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 126,
+ "gates_total": 128,
  "incidence": {
   "collision": [
    {
@@ -4035,6 +4077,35 @@
   "orbit": 72,
   "stabiliser_kind": "S6 acting faithfully on the 6 lines",
   "stabiliser_order": 720
+ },
+ "smooth_through_F16": {
+  "lambda (2, 1, 1, 1, 1)": {
+   "singular_points": {
+    "16": null,
+    "2": null,
+    "4": null,
+    "8": null
+   },
+   "smooth_through_F16": true
+  },
+  "lambda (2, 2, 2)": {
+   "singular_points": {
+    "16": null,
+    "2": null,
+    "4": null,
+    "8": null
+   },
+   "smooth_through_F16": true
+  },
+  "order-8 witness": {
+   "singular_points": {
+    "16": null,
+    "2": null,
+    "4": null,
+    "8": null
+   },
+   "smooth_through_F16": true
+  }
  },
  "sweep": {
   "hits": [],

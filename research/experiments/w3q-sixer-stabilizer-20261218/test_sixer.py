@@ -507,6 +507,25 @@ class SingularityTests(unittest.TestCase):
         self.assertTrue(all(k in ("1", "2", "3", "4") for k in self.data["first_level"]))
 
 
+class SmoothFourLevelTests(unittest.TestCase):
+    """The explicit surfaces are smooth through F_16, the bound proved in K2596."""
+
+    @classmethod
+    def setUpClass(cls):
+        import construct
+        import singularity
+        cls.construct = construct
+        cls.singularity = singularity
+
+    def test_constructed_cubics_are_smooth_through_F16(self):
+        for lam in ((2, 2, 2), (2, 1, 1, 1, 1)):
+            rec = self.construct.construct(lam, seed=3)
+            terms = [(tuple(e), c) for e, c in rec["cubic"]]
+            for q in (2, 8, 16):
+                self.assertIsNone(self.singularity.singular_over(q, terms),
+                                  "%s singular over F_%d" % (lam, q))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

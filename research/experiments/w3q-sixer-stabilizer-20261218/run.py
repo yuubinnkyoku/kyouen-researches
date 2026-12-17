@@ -242,6 +242,43 @@ def gate_singularity_levels():
             "fraction_needing_level_2": round(levels.get("2", 0) / max(singular, 1), 3)}
 
 
+def gate_smooth4():
+    """Rigorous smoothness (all four levels of K2596) for the explicit surfaces.
+
+    K2596 proves that scanning F_q, F_{q^2}, F_{q^3}, F_{q^4} finds every singular point of a
+    cubic surface.  At q=2 the fourth level is F_16 with 4,369 points, so the check is cheap and
+    upgrades the earlier `extensions=3` claims to the proven bound.
+    """
+    import construct
+    import census as _c
+    import singularity
+    import json
+
+    out = {}
+    surfaces = {}
+    for lam in ((2, 2, 2), (2, 1, 1, 1, 1)):
+        rec = construct.construct(lam, seed=3)
+        if rec and "cubic" in rec:
+            surfaces["lambda %s" % (lam,)] = [(tuple(e), c) for e, c in rec["cubic"]]
+    with open(os.path.join(OUT, "census_f2.json"), encoding="utf-8") as fh:
+        data = json.load(fh)
+    w = data["witnesses"].get(str((8, (8, 8, 8, 2, 1), 1)))
+    if w:
+        surfaces["order-8 witness"] = [(tuple(e), c) for e, c in
+                                       zip(census.MONO, w["coefficients"]) if c]
+    ok = True
+    for name, terms in surfaces.items():
+        found = {}
+        for q in (2, 4, 8, 16):
+            found[str(q)] = singularity.singular_over(q, terms)
+        clean = all(v is None for v in found.values())
+        ok = ok and clean
+        out[name] = {"singular_points": found, "smooth_through_F16": clean}
+    gate("SMOOTH4/every_explicit_surface_is_smooth_through_F16", ok, out)
+    gate("SMOOTH4/three_surfaces_checked", len(surfaces) == 3, list(surfaces))
+    return out
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -734,6 +771,7 @@ def main():
     sweep_out = gate_sweep()
     search3_out = gate_search_f3()
     singularity_out = gate_singularity_levels()
+    smooth4_out = gate_smooth4()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -773,6 +811,7 @@ def main():
         "sweep": sweep_out,
         "search_f3": search3_out,
         "singularity": singularity_out,
+        "smooth_through_F16": smooth4_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
