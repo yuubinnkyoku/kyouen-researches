@@ -103,3 +103,35 @@ q0≤100 の完全表で独立に実施済み（R²=0.687）であり、本セ�
    ncut5 の関係から「minM が first を達成する条件」を予想→証明）。
 2. subset 型の一般則（フル bbox と最小 5 点部分集合の差の理論化）。
 3. nfull* の q0=65..100 拡張（nfull_audit.py の移植・gap 表の延長）。
+
+## アドエンダム（0315z 追加・loophole 集合の訂正 8/62 と dichotomy）
+
+**訂正**: minM（K2544 完全表）の原始類の ncut5 を直接計算すると、
+loophole（minM が first を達成しない）は **8 分母
+{9, 21, 25, 41, 46, 47, 53, 63}**（発生率 8/62）。
+本文の 6 分母は witnessM 記録ベースの分類で、first 表に witnessM の
+記録がなかった q0=9・46 が unknown に分類されていた。両分母とも
+witness M > minM を認証（q0=9: M=32,045 > 27,625・
+q0=46: M=791,282 > 772,850・config_enum s=first 実行 +
+出版 class_check.py で ncut5 = first を再現）。
+
+**dichotomy 法則（62/62・全称形は予想）**: minM の原始類の
+ncut5 最小値はすべての q0 ∈ [3, 64] で {first(q0), nfull*(q0)} の
+いずれかちょうど（中間値なし）。loophole ⟺ 最小値 = nfull* > first、
+すなわち minM の最良 5 点部分集合が argmin 類のフル bbox と一致し
+部分集合の緩みがゼロ。
+
+**loophole 8 分母の witness**（kit
+`loophole-support-0315z-20261217`・outputs/loophole-witnesses.json）:
+比 witnessM/minM ∈ [1.024, 1.244]。minM・witness とも素因数は
+すべて ≡ 1 mod 4（q0=46 は +単一の 2）で、これは K2560 の支持族
+定理により全称的に必然。5/8 は大きな共通核を共有
+（q0=63: 5·13·37·109 共通・173→197 交換・q0=9/21: 5·13·17・
+q0=25: 17·29·37・q0=53: 5·13·29）。q0=21 の witness 1,022,125 は
+q0=29 の minM と一致。
+
+機序分類の更新: subset(minM) 型 10 件・loophole 型 8 件（gap≥2 は
+15 = subset 10 + loophole {21, 25, 41, 47, 63}・gap=1 の loophole
+は {9, 46, 53}）。loophole 発生の算術的条件（どの minM 構造が
+first を達成しないか）は引き続き未解決だが、探索は K2560 の族 F に
+制限できる。

@@ -103,3 +103,50 @@
 - repo checkout なし環境（慣例開示）。check.py/build.py 未実施。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。
 - push 前に最新 main を再取得し K2559 の空きを再確認。
+
+## アドエンダム: loophole 直接確定 8/62 と first witness 支持族定理（K2560）
+
+出版後に実行時間が残っていたため、K2559 次課題1（loophole の算術的
+特徴づけ）に着手し、2 本の追加成果を得た。
+
+1. **loophole 集合の訂正（K2559 アドエンダム）**: minM の原始類の
+   ncut5 を 2250z 監査データに対して独立再計算（62/62 で類集合・
+   点集合が完全一致）したところ、loophole は 6 ではなく **8 分母
+   {9, 21, 25, 41, 46, 47, 53, 63}**（8/62）。q0=9・46 は witnessM
+   記録なしのため旧分類で unknown だった。6 分母は config_enum_big.js
+   （出版版）の s=first 実行で witness M を認証（9: 32,045・
+   21: 1,022,125・25: 1,769,377・41: 4,119,025・46: 791,282・
+   47: 7,193,425・すべて witness M > minM・比 1.02〜1.24）。
+   53・63 の記録済み witness も含め 8 件すべて出版 class_check.py
+   で ncut5 = first を再現。
+2. **dichotomy 法則（62/62・予想）**: minM の原始類の ncut5 最小値
+   は {first, nfull*} のいずれかちょうど。loophole ⟺ nfull* 側。
+3. **K2560: first 達成 witness の支持族定理（全称・初等証明）**:
+   first(q0) を達成する任意の M は 2^s·m（s∈{0,1}・m の素因数は
+   すべて ≡ 1 mod 4）。loophole 分析で witness・minM の素因数が
+   すべて 1mod4 であることに気づき、K2544 INERT/TWO を first 達成
+   側に拡張して証明した。中核は支配公式
+   ncut5min(p²M') = p·ncut5min(M') − (p−1)（p≡3mod4・gcd(p,q0)=1・
+   残差全単射・原始性保存・スパン p 倍）と p|q0/4|M の非原始性。
+   系として first witness 探索は FIRSTHIT 族に制限できる
+   （K2544 FIRSTHIT の first 側対応）。v₂=1 扇区は (1+i) 回転で
+   支配されず、倍加二分法（K2557）の舞台と一致。
+4. **機械検証**: 支配公式 133/133・p|q0 非原始 12/12・4|M 支配
+   8/8+31/31・支持族（witness 76 件・minM 62 件）違反 0・dichotomy
+   62/62・決定性 3x byte-identical（sha256 729d42bb…）。
+   kit `loophole-support-0315z-20261217`（15 ファイル）。
+
+算術観察（ヒューリスティック）: loophole 8 分母の witness は minM の
+1.02〜1.24 倍に集中。5/8 は大きな共通核（q0=63 は 5·13·37·109 共通・
+最終素因子 173→197 交換・q0=21 の witness は q0=29 の minM と一致）。
+
+エピステミック状態: K2560 は全称定理（手証明 + 有限機械検証の整合
+確認）。loophole 集合・dichotomy は有限計算（dichotomy 全称形は
+予想）。共通核観察はヒューリスティック。11×11 空盤は UNKNOWN 不変・
+verdicts 不消費・check.py/build.py 未実施（慣例開示）。
+
+次回への引き継ぎ:
+- loophole witness の族 F 内直接探索（K2560 次課題1）。
+- (1+i) 回転下のスパン変換の理論化（倍加二分法の厳密化と合流・
+  K2557 次課題2）。
+- dichotomy の全称形の証明または反例探し。
