@@ -1016,6 +1016,14 @@
    }
   ]
  },
+ "exact_smooth": {
+  "degree5_witnesses": 2,
+  "surfaces": {
+   "lambda (2, 1, 1, 1, 1)": true,
+   "lambda (2, 2, 2)": true,
+   "order-8 witness": true
+  }
+ },
  "gates": [
   {
    "detail": 51840,
@@ -2257,10 +2265,24 @@
    ],
    "gate": "STATS/the_large_counts_are_far_from_poisson_noise",
    "ok": true
+  },
+  {
+   "detail": {
+    "lambda (2, 1, 1, 1, 1)": true,
+    "lambda (2, 2, 2)": true,
+    "order-8 witness": true
+   },
+   "gate": "EXACT_SMOOTH/three_explicit_surfaces_are_smooth",
+   "ok": true
+  },
+  {
+   "detail": 2,
+   "gate": "K2596/degree_five_witnesses_are_recorded",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 136,
+ "gates_total": 138,
  "incidence": {
   "collision": [
    {

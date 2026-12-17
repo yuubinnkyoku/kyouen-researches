@@ -319,6 +319,40 @@ def gate_stats():
             "traces": out["traces"], "rows": out["rows"]}
 
 
+def gate_exact_smooth():
+    """Exact smoothness (algebraic, not a point scan) for the three explicit surfaces.
+
+    K2596 is corrected: singular points of degree five exist over F_3, so a four-level point
+    scan is only a necessary condition.  These checks use the validated per-chart unit-ideal
+    test from exact_smooth.py.
+    """
+    import construct
+    import exact_smooth
+    import json
+
+    def form_of(terms):
+        d = {}
+        for e, c in terms:
+            d[tuple(e)] = d.get(tuple(e), 0) + c
+        return {k: v for k, v in d.items() if v}
+
+    out = {}
+    for lam in ((2, 2, 2), (2, 1, 1, 1, 1)):
+        rec = construct.construct(lam, seed=3)
+        f = form_of([(tuple(e), c) for e, c in rec["cubic"]])
+        out["lambda %s" % (lam,)] = exact_smooth.is_smooth(f, 2)
+    with open(os.path.join(OUT, "census_f2.json"), encoding="utf-8") as fh:
+        data = json.load(fh)
+    w = data["witnesses"][str((8, (8, 8, 8, 2, 1), 1))]
+    f = form_of([(tuple(e), c) for e, c in zip(census.MONO, w["coefficients"]) if c])
+    out["order-8 witness"] = exact_smooth.is_smooth(f, 2)
+    gate("EXACT_SMOOTH/three_explicit_surfaces_are_smooth", all(out.values()), out)
+    witness = exact_smooth.DEGREE5_WITNESSES
+    # two point-witnesses are embedded (the third example, #19, is the symbolic quintic one)
+    gate("K2596/degree_five_witnesses_are_recorded", len(witness) >= 2, len(witness))
+    return {"surfaces": out, "degree5_witnesses": len(witness)}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -814,6 +848,7 @@ def main():
     smooth4_out = gate_smooth4()
     inconsistent_out = gate_inconsistent_levels()
     stats_out = gate_stats()
+    exact_out = gate_exact_smooth()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -856,6 +891,7 @@ def main():
         "smooth_through_F16": smooth4_out,
         "inconsistent_levels": inconsistent_out,
         "stats": stats_out,
+        "exact_smooth": exact_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
