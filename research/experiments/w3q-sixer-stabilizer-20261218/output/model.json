@@ -283,12 +283,9 @@
   ]
  },
  "char3": {
-  "fermat_smooth_F2": true,
-  "fermat_smooth_F5": true,
-  "seconds": 55.2,
-  "smooth_over_F3": 0,
-  "structured_all_singular": null,
-  "tried": 2000
+  "agree_in_char_not_3": true,
+  "counterexample_corrected": true,
+  "counterexample_partials_only": false
  },
  "character_identity": {
   "statement": "for every sigma in Stab(sixer) = S6: tr(sigma|NS) = #Fix(sigma|sixer) + 1",
@@ -2289,31 +2286,18 @@
    "ok": true
   },
   {
-   "detail": {
-    "fermat_smooth_F2": true,
-    "fermat_smooth_F5": true,
-    "seconds": 55.2,
-    "smooth_over_F3": 0,
-    "structured_all_singular": null,
-    "tried": 2000
-   },
-   "gate": "CHAR3/two_thousand_random_F3_cubics_are_all_singular",
+   "detail": true,
+   "gate": "K2602/the_counterexample_is_smooth_once_F_is_included",
    "ok": true
   },
   {
-   "detail": {
-    "smooth_at_101": 58,
-    "smooth_mod_3": 0
-   },
-   "gate": "CHAR3/smooth_char0_cubics_all_degenerate_mod_3",
+   "detail": false,
+   "gate": "K2602/the_partials_only_test_misclassifies_it",
    "ok": true
   },
   {
-   "detail": {
-    "F2": true,
-    "F5": true
-   },
-   "gate": "CHAR3/the_test_can_still_say_smooth_elsewhere",
+   "detail": true,
+   "gate": "K2602/the_two_criteria_agree_in_characteristic_not_3",
    "ok": true
   }
  ],

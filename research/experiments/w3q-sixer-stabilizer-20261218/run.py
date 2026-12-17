@@ -354,25 +354,36 @@ def gate_exact_smooth():
 
 
 def gate_char3():
-    """Every cubic surface over F_3 in our sample is singular (K2602)."""
-    import json
-    path = os.path.join(OUT, "char3_observation.json")
-    with open(path, encoding="utf-8") as fh:
-        data = json.load(fh)
-    gate("CHAR3/two_thousand_random_F3_cubics_are_all_singular",
-         data["tried"] == 2000 and data["smooth_over_F3"] == 0, data)
-    import json as _json
-    rpath = os.path.join(OUT, "char3_reduction.json")
-    if os.path.exists(rpath):
-        with open(rpath, encoding="utf-8") as fh:
-            red = _json.load(fh)
-        gate("CHAR3/smooth_char0_cubics_all_degenerate_mod_3",
-             red["smooth_over_proxy"] >= 20 and red["smooth_mod_3"] == 0,
-             {"smooth_at_101": red["smooth_over_proxy"], "smooth_mod_3": red["smooth_mod_3"]})
-    gate("CHAR3/the_test_can_still_say_smooth_elsewhere",
-         data["fermat_smooth_F2"] and data["fermat_smooth_F5"],
-         {"F2": data["fermat_smooth_F2"], "F5": data["fermat_smooth_F5"]})
-    return dict(data)
+    """K2602 retraction: the partials-only smoothness test is wrong in characteristic 3.
+
+    In characteristic 3 Euler's relation degenerates, so a common zero of the partials can lie
+    off the surface; the surface equation must be added to the ideal.  The model's
+    counterexample is smooth under the corrected test and (wrongly) singular under the old one.
+    """
+    import exact_smooth
+    import smooth_on_surface
+    counter = {}
+    for e in census.MONO:
+        s = sorted(e)
+        if s == [0, 0, 0, 3] or s == [0, 1, 1, 1]:
+            counter[tuple(e)] = 1
+    old = exact_smooth.is_smooth(counter, 3)
+    new = smooth_on_surface.is_smooth_on_surface(counter, 3)
+    gate("K2602/the_counterexample_is_smooth_once_F_is_included", new is True, new)
+    gate("K2602/the_partials_only_test_misclassifies_it", old is False, old)
+    # in characteristic != 3 adding F changes nothing (Euler forces F = 0 at common zeros)
+    same = True
+    for q in (2, 5):
+        for _ in range(3):
+            f = {tuple(e): (i % q) for i, e in enumerate(census.MONO)
+                 if (i % q)}
+            if not f:
+                continue
+            if exact_smooth.is_smooth(f, q) != smooth_on_surface.is_smooth_on_surface(f, q):
+                same = False
+    gate("K2602/the_two_criteria_agree_in_characteristic_not_3", same, same)
+    return {"counterexample_partials_only": old, "counterexample_corrected": new,
+            "agree_in_char_not_3": same}
 
 
 def gate_shapes():
