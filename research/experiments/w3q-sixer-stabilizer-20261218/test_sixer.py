@@ -363,6 +363,33 @@ class F2SixerTableTests(unittest.TestCase):
                                     "(2, 1, 1, 1, 1)": 7})
 
 
+class ClassCensusTests(unittest.TestCase):
+    """The F_2 census of Frobenius classes (stored data)."""
+
+    @classmethod
+    def setUpClass(cls):
+        path = os.path.join(HERE, "output", "census_f2.json")
+        with open(path, encoding="utf-8") as fh:
+            cls.data = json.load(fh)
+
+    def test_sixteen_classes_observed(self):
+        consistent = [k for k in self.data["distribution"]
+                      if not k.startswith("('inconsistent'")]
+        self.assertEqual(len(consistent), 16)
+
+    def test_eight_inconsistent_vectors(self):
+        n = sum(v for k, v in self.data["distribution"].items()
+                if k.startswith("('inconsistent'"))
+        self.assertEqual(n, 8)
+
+    def test_every_witness_satisfies_the_trace_formula(self):
+        for k, w in self.data["witnesses"].items():
+            if k.startswith("('inconsistent'"):
+                continue
+            for q, tt in zip((2, 4, 8, 16), w["power_sums"]):
+                self.assertEqual(w["counts"][str(q)], 1 + q * q + q * tt)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

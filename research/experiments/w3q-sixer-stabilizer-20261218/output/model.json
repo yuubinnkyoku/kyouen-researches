@@ -295,6 +295,33 @@
   "violations": 0,
   "why": "E6 (x) Q = (A5 + A1) (x) Q with index 2; S6 acts on A5 as perm - trivial and trivially on A1 = Q(2l - sum e), so tr(sigma|E6) = (#Fix - 1) + 1 = #Fix, and tr(sigma|NS) = 1 + #Fix"
  },
+ "class_census": {
+  "classes": 16,
+  "distribution": {
+   "('inconsistent', (1, 3, 1, 3))": 8,
+   "(10, (10, 5, 5, 5, 2), 0)": 44,
+   "(12, (12, 12, 3), 0)": 96,
+   "(12, (12, 6, 4, 4, 1), 2)": 45,
+   "(3, (3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1), 4)": 5,
+   "(3, (3, 3, 3, 3, 3, 3, 3, 3, 3), -2)": 1,
+   "(4, (4, 4, 4, 4, 4, 2, 1, 1, 1, 1, 1), 3)": 27,
+   "(4, (4, 4, 4, 4, 4, 2, 2, 2, 1), -1)": 1,
+   "(5, (5, 5, 5, 5, 5, 1, 1), 2)": 95,
+   "(6, (6, 3, 3, 3, 3, 2, 2, 2, 1, 1, 1), 2)": 2,
+   "(6, (6, 6, 3, 3, 2, 2, 2, 2, 1), 0)": 21,
+   "(6, (6, 6, 3, 3, 3, 3, 3), -1)": 21,
+   "(6, (6, 6, 6, 2, 2, 2, 1, 1, 1), 2)": 45,
+   "(6, (6, 6, 6, 6, 3), 1)": 25,
+   "(6, (6, 6, 6, 6, 3), 2)": 3,
+   "(8, (8, 8, 8, 2, 1), 1)": 148,
+   "(9, (9, 9, 9), 1)": 75
+  },
+  "inconsistent": 8,
+  "inside_s6": 5,
+  "outside_s6": 11,
+  "samples": 2200,
+  "smooth": 662
+ },
  "classes": [
   {
    "cycle_type": [
@@ -1651,10 +1678,38 @@
    },
    "gate": "CENSUS/f2_the_4_2_exclusion_is_exhaustive_not_sampled",
    "ok": true
+  },
+  {
+   "detail": 16,
+   "gate": "CENSUS/class_census_sixteen_classes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "inside_s6": 5,
+    "outside_s6": 11
+   },
+   "gate": "CENSUS/class_census_five_inside_s6_and_eleven_outside",
+   "ok": true
+  },
+  {
+   "detail": 8,
+   "gate": "CENSUS/class_census_eight_inconsistent_vectors",
+   "ok": true
+  },
+  {
+   "detail": "16 witnesses x 4 fields",
+   "gate": "CENSUS/class_census_every_witness_satisfies_the_trace_formula",
+   "ok": true
+  },
+  {
+   "detail": "5 of the 7 exhaustive S6 classes appear in the sample",
+   "gate": "CENSUS/class_census_two_known_s6_classes_are_not_sampled",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 99,
+ "gates_total": 104,
  "incidence": {
   "collision": [
    {

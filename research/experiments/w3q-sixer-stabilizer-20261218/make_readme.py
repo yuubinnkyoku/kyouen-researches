@@ -123,6 +123,20 @@ if model.get("census"):
     add("`t = 1,3,1,−1,1` は `t₅ = t₃` で `U⁸ = 1`、`t₄ = −1` で位数が 4 でも 2 でもないことを示す。")
     add("特異点は `F_2..F_16` の全数走査で無し。類は位数 8・周期型 `(8,8,8,2,1)`・`t₁ = 1`。")
     add()
+if model.get("class_census"):
+    cc = model["class_census"]
+    add("## F_2 の Frobenius 類の国勢調査")
+    add()
+    add("標本 %d（滑らか %d）で **%d 類**を観測。S₆ の中が %d 類、外が %d 類。"
+        % (cc["samples"], cc["smooth"], cc["classes"], cc["inside_s6"], cc["outside_s6"]))
+    add("点数が類に一致しない曲面が %d 個あり、それらは F_16 などで特異（点数は滑らかさの鋭い判定）。"
+        % cc["inconsistent"])
+    add()
+    add("| 位数・周期型・t | 標本数 |")
+    add("|---|---|")
+    for k, v in list(cc["distribution"].items())[:18]:
+        add("| `%s` | %d |" % (k, v))
+    add()
 if model.get("census", {}).get("minimal_field"):
     mf = model["census"]["minimal_field"]
     add("## 最小の体（S₆ の 11 型）")

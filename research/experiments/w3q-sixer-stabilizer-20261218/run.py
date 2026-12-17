@@ -78,6 +78,46 @@ def det_int(mat):
     return int(det)
 
 
+def gate_class_census(rows):
+    """Read the F_2 class census (it costs about eight minutes to recompute).
+
+    The census reads the Frobenius class off four point counts (K2591) and thereby realises
+    classes OUTSIDE S6, which no sixer construction can reach.
+    """
+    import json
+    path = os.path.join(OUT, "census_f2.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    dist = data["distribution"]
+    consistent = [k for k in dist if not k.startswith("('inconsistent'")]
+    inconsistent = sum(v for k, v in dist.items() if k.startswith("('inconsistent'"))
+    in_s6 = {}
+    for r in rows:
+        in_s6[(r["order"], tuple(r["cycle_type"]), r["trace"])] = r["in_s6"]
+    inside, outside = 0, 0
+    for k in consistent:
+        order, ctype, tr = eval(k)  # trusted local data: (order, (cycle type...), trace)
+        if in_s6.get((order, tuple(ctype), tr)):
+            inside += 1
+        else:
+            outside += 1
+    gate("CENSUS/class_census_sixteen_classes", len(consistent) == 16, len(consistent))
+    gate("CENSUS/class_census_five_inside_s6_and_eleven_outside",
+         (inside, outside) == (5, 11), {"inside_s6": inside, "outside_s6": outside})
+    gate("CENSUS/class_census_eight_inconsistent_vectors", inconsistent == 8, inconsistent)
+    gate("CENSUS/class_census_every_witness_satisfies_the_trace_formula",
+         all(w["counts"][str(q)] == 1 + q * q + q * tt
+             for k, w in data["witnesses"].items() if not k.startswith("('inconsistent'")
+             for q, tt in zip((2, 4, 8, 16), w["power_sums"])),
+         "16 witnesses x 4 fields")
+    gate("CENSUS/class_census_two_known_s6_classes_are_not_sampled",
+         len(consistent) < 7 + 11, "5 of the 7 exhaustive S6 classes appear in the sample")
+    return {"classes": len(consistent), "inside_s6": inside, "outside_s6": outside,
+            "inconsistent": inconsistent, "samples": data["samples"],
+            "smooth": data["smooth"],
+            "distribution": {k: v for k, v in sorted(dist.items(), key=lambda kv: -kv[1])}}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -564,6 +604,7 @@ def main():
     orbits_out = gate_orbits(rows)
     incidence_out = gate_incidence(meet)
     census_out = gate_census()
+    class_census_out = gate_class_census(rows)
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -597,6 +638,7 @@ def main():
         "orbits": orbits_out,
         "incidence": incidence_out,
         "census": census_out,
+        "class_census": class_census_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

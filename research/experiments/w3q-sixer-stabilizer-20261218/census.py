@@ -428,3 +428,62 @@ def minimal_field_table():
             out[key] = None
     return {"minimal_q": out,
             "counts": {str(k): sum(1 for v in out.values() if v == k) for k in (2, 3, 4)}}
+
+
+# ---- census of Frobenius classes over F_2 -------------------------------------------
+# K2591: four point counts determine the class, so a class can be read off from
+# #X(F_2), #X(F_4), #X(F_8), #X(F_16) without touching the 27 lines.  This makes a census
+# of ALL classes (including the ones outside S6, which cannot come from a sixer) feasible.
+
+def class_of_counts(seq):
+    """(t_1,...,t_4) -> class descriptor, or None."""
+    return class_table().get(tuple(seq))
+
+
+def census_f2(samples=1000, seed=101, want=()):
+    """Sample cubic surfaces over F_2 and tabulate the observed Frobenius classes.
+
+    Returns the distribution over the 25 classes plus one witness (coefficients and counts)
+    per observed class.  `want` restricts the return to specific (order, trace) pairs but the
+    whole census is always computed.
+    """
+    rng = random.Random(seed)
+    table = class_table()
+    dist = {}
+    witnesses = {}
+    tried = smooth = 0
+    for _ in range(samples):
+        cs = sample_form(rng)
+        if cs is None:
+            continue
+        tried += 1
+        F2, c2 = coeffs_in(2, cs)
+        if not cubic.is_smooth(F2, c2, extensions=3):
+            continue
+        smooth += 1
+        seq = []
+        counts = {}
+        for q in (2, 4, 8, 16):
+            F, cc = coeffs_in(q, cs)
+            n = count(F, cc)
+            counts[str(q)] = n
+            seq.append(t_of(q, n))
+        cls = table.get(tuple(seq))
+        # A smooth surface must have a class vector; anything else is singular over some
+        # extension (the partial check only reaches F_8).  This makes the four-count test a
+        # sharper smoothness detector than the partial scan.
+        # (order, trace) is NOT a class invariant -- e.g. two classes share (6,2) -- so key by
+        # the full (order, cycle type, trace), which K2591 proves is injective.
+        key = ((cls["order"], tuple(cls["cycle_type"]), cls["trace"]) if cls
+               else ("inconsistent", tuple(seq)))
+        dist[key] = dist.get(key, 0) + 1
+        if key not in witnesses:
+            witnesses[key] = {"coefficients": cs, "counts": counts,
+                              "power_sums": seq,
+                              "class": cls}
+    inconsistent = sum(v for k, v in dist.items() if k[0] == "inconsistent")
+    return {"samples": samples, "tried": tried, "smooth": smooth,
+            "inconsistent_vectors": inconsistent,
+            "consistent": smooth - inconsistent,
+            "distribution": {"%s" % (k,): v for k, v in dist.items()},
+            "witnesses": {"%s" % (k,): v for k, v in witnesses.items()}}
