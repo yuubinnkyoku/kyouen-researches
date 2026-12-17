@@ -31,16 +31,18 @@ sandbox時計ドリフトあり。時刻はGitHub commit時刻基準（sandbox�
 - 復旧: 公刊blob再fetch（全SHA一致）→census/plan再生成（SHA一致）→gate再現（byte-identical・2回目）→
   **51.46%地点を全桁一致で再構成**（seed+LF+increment+phase A・doneC=691,186,233,523・
   pendC=651,826,954,605・不変式OK・サンプル再実行16/16 byte一致）→
-  残り48.53%（作業葉1,472・736/736）を2 workerで再grind（20:29Z起動）→完走・全フィールド1回目と一致
-  （本logの初回push時点で再grind進行中・完了後に追記）。
+  残り48.53%（作業葉1,472・736/736）を2 workerで再grind（20:29Z〜21:07Z・約38分）→完走。
+  **全フィールド1回目と一致（progress65・独立Python総和・16/16 byte交叉検証で機械確認）**。
   **sliceがprefixの純関数であるため再grindは同一証明値を再生**（再構成手順の実証を兼ねる）。
-- merge: merge-dedup.js（後述own-bug②対応の本kit拡張）でconflict 0・splitMismatch 0・不変式OK。
+- merge: merge-dedup.js（後述own-bug②対応の本kit拡張）でconflict 0・splitMismatch 0
+  （seedDones 2,201・newDones 1,472・dedupIdentical 4,402・mergedRecords 7,545）・不変式OK。
 - 交叉検証（completion-verification.json）: (a) fresh再実行16/16 byte一致 (b) 独立Python総和一致
   (c) gate byte-identical（リセット前後2回） (d) 全3,872 splitでc0+c1==c違反0
   (e) 51.46%再構成の全桁一致 (f) rebuildProcedure記載。
-- 出版: increment2（extract-inc2.js・48.53%分）+ completion-verification.json + フルrecord
-  （3層出版: フルrecordは~1MB超のためsandboxレーンfetch不能・fetch可能部品から
-  seed+increment+increment2+phase Aで再構成しprogress65で検証）。
+- 出版: increment2（extract-inc2.js・48.53%分・1,472 done・782,452B）+ completion-verification.json
+  + フルrecord（3,772,027B・sha256 5a939da1…。3層出版: フルrecordは~1MB超のため
+  sandboxレーンfetch不能・fetch可能部品からseed+increment+increment2+phase Aで再構成し
+  progress65で検証）。
 - 1500z truncate分は本完走でsupersede。whaleキャンペーン1/46完走。
 
 ## 成果②: K2596 whale帯全域機械検証（same-e ⟹ 同一DP分割木）
