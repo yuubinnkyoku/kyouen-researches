@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# gen_pairs.py â build the (q0,m) sample pair list for dump_classes.js / verify_winners.py
+# gen_pairs.py — build the (q0,m) sample pair list for dump_classes.js / verify_winners.py
 # 1. all per-q0 census winner pairs (from census.json)
 # 2. 300 uniform random pairs (q0 in [1,200], m in [2,50000]), fixed seed
 # 3. zerohit pairs: q0 in {168,176} x m in [2,20000]  (M <= 4e8, the published

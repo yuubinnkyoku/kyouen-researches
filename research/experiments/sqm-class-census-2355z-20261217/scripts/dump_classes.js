@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 'use strict';
-// dump_classes.js â re-run reps+grouping for a given list of (q0,m) pairs and dump
+// dump_classes.js — re-run reps+grouping for a given list of (q0,m) pairs and dump
 // ALL residue classes with >=5 reps (primitive AND non-primitive), so the Python
 // verifier can cross-check reps generation, residue grouping, primitivity filter
 // and span machinery independently (Python uses brute x-scan reps + brute C(k,5)
