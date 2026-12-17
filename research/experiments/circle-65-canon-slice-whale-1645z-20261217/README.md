@@ -51,6 +51,13 @@ rep 269410（k=2 h=1）はゲートrep 273223と同一プロファイル。
   実測レート（開始から平均）: rep 19約8.2e7 c/s・rep 269410約9.2e7 c/s
   （1プロセスずつ・2コア）。完走見積り: rep 19約21:25Z・rep 269410約22:45Z。
 
+- 第3回push（18:05Z）: 17:43Z環境リセット（work dir消失）→公刊blob・公刊recordから
+  全復元（engine git blob 2件・canon65 sha256・census 8df102ba・plan65 08ae539a・
+  whale record 2件とも公刊blob SHA一致）して17:46Zにgrind再開。損失は17:10Z push時点まで
+  約33分ぶん（証明値の損失ゼロ）。再開後: **rep 19 doneCfrac 10.91%**
+  （closed=136,322,135・**cyclic 0**・不変式OK）・**rep 269410 9.92%**
+  （closed=173,044,325・**cyclic 0**・不変式OK）。以後の進捗push間隔を15〜20分に短縮。
+
 ## 開示
 
 - 11×11 空盤は **UNKNOWN のまま**。maxCircle(65)<=64 は open。本キットは
