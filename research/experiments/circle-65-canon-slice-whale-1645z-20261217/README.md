@@ -44,8 +44,12 @@ rep 269410（k=2 h=1）はゲートrep 273223と同一プロファイル。
 - 第1回push（claim・16:55Z）: grind起動直後。rep 19 doneCfrac 0.61%
   （1 slice・leaves=405,356,539・closed=6,959,055・cyclic 0・不変式OK）・
   rep 269410 0 slice（初回窓のDP計数とDFS進行中）。
-- 実測レートは初回push時点で未確定（k4h1は1215zスポットから約2.4e8 c/s・
-  k2h1は約1.27e8 c/sの予測・進捗push 2で実測値を記録する）。
+- 第2回push（17:10Z）: **rep 19 doneCfrac 6.03%**（12 slices・leaves=5,396,999,236・
+  closed=81,026,837・closedMultSum=81,026,837・**cyclic 0**・不変式OK）・
+  **rep 269410 doneCfrac 4.72%**（15 slices・leaves=5,692,221,504・closed=92,479,845・
+  closedMultSum=92,479,845・**cyclic 0**・不変式OK）。
+  実測レート（開始から平均）: rep 19約8.2e7 c/s・rep 269410約9.2e7 c/s
+  （1プロセスずつ・2コア）。完走見積り: rep 19約21:25Z・rep 269410約22:45Z。
 
 ## 開示
 
