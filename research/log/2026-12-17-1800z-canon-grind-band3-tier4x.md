@@ -37,7 +37,11 @@
   完了record（未push）と進行中3軌道ぶんの窓を喪失。証明値の損失ゼロ
   （100軌道分は出版済み）。公刊blobから全再構築（engine/census/plan全SHA一致）し
   19:14Zに2レーンgrind再開（band3残り25+tier4x残り67）。
-- 19:15Z: 復旧記録push。
+- 19:15Z: 復旧記録push（commit 07698d0f）。
+- 19:40Z: **band3完走・125/125軌道・全cyclic 0（帯閉鎖）**。進捗push 5。
+  sumClosed=855,333,000・sumClosedMultSum=922,196,645・sumLeaves=71,899,452,792。
+  same-e検証: 復旧後sliceで4クラスタ130ペア・共通split 55,388全一致（16軌道クラスタで120ペア）。
+  tier4x（残り67軌道）grind継続中。
 
 ## エピステミック状態
 
