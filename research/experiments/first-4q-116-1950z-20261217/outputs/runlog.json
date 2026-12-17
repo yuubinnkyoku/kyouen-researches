@@ -1,0 +1,28 @@
+{
+ "purpose": "execution timeline (UTC 2026-12-17, q116 continuation after environment reset)",
+ "runs": [
+  {
+   "log": "scan-q116.log (pre-reset, lost in reset)",
+   "note": "minM=79909085 bestNcut5=150 nPrimGe5=884, 70.1s with pre-built corn cache; JSON lost in the 19:45Z environment reset, values recorded in session log"
+  },
+  {
+   "log": "scan-q116.log (post-reset)",
+   "note": "corn-4e8.bin rebuilt (~100s), scan 314.6s total, identical values"
+  },
+  {
+   "log": "driverH.log",
+   "note": "main s=149 CONFIG_FOUND (pairs 1012175300, survivors 17209028, circles5 17, minSpan5 149, dupConflicts 0, uvOnCircleFails 0) + bracket s=148 NO_CONFIG (circles5 11, minSpan5OverCircles 149, dupConflicts 0)"
+  },
+  {
+   "log": "verify-q116.log (stdout)",
+   "note": "independent Python: 17/17 configs OK (s=149); s=148 file has ok:false which is the verifier's 0-config artifact (no configs to check; NO_CONFIG evidence is the JS bracket + circle-set consistency)"
+  }
+ ],
+ "incidents": [
+  {
+   "type": "environment reset",
+   "time": "19:45Z",
+   "impact": "local work dir first4q-1845z lost mid-driverG; all published work safe (fetch-back verified); q116 rebuilt from the published kit scripts"
+  }
+ ]
+}
