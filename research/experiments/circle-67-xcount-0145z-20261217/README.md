@@ -72,6 +72,8 @@ delta が l² 依存で小さい構造（L41x2〜L25x2）は、ピン自身の f
 - `output/proj67.json`: 修正済み XCOUNT per-structure 表（PROJ67 モードの成果物、361 サブケース）。
 - `output/structure-table.json`: 361 構造表（k, label, nAssigns, perAssign, sum）。センサス側から独立に再生成可能。
 - `output/census-crosscheck.json`: 361/361 交叉検証結果サマリ。
+- `scripts/proj_consts.js`: 0045z TABLE 交叉検証ドライバ（後述）。
+- `output/proj-consts.json` / `output/proj-consts-crosscheck.json`: 同ドライバの成果物。
 
 ## 検証（cross67.js、全 16 項目 PASS）
 
@@ -86,6 +88,18 @@ delta が l² 依存で小さい構造（L41x2〜L25x2）は、ピン自身の f
 9. 交叉検証: 修正済み XCOUNT 表と 361/361 一致、mismatch 0
 
 追加で、修正済み XCOUNT は XCHECK68 94/94、XCHECK69 26/26（n69 表 22 + n70 4、出版値完全再現）、RUNX68 9/9 を維持している（ピン除去は n ≤ 68 では値を変えないため、旧検証は全てそのまま成立）。出力は決定的（タイムスタンプを除き 3 回 byte-identical）。
+
+## 追記: 0045z TABLE (n=66..62) 定数の独立交叉検証 — 115/115
+
+0045z が commit 64250259 で出版した n=67..62 方向窓定数テーブル（n≤65 のドメイン不完全性を拡張原始ベクトル表で修正した版）について、本 kit の XCOUNT エンジン内部から定数のみを再導出し、参照値埋込みで 115 項目を交叉検証した。**全項目一致**:
+
+- ドメインサイズ NP: N66=416 / N65=504 / N64=592 / N63=680 / N62=800。0045z の修正値を独立実装で確認。本エンジンは元から PRIM2（rmax=26・len²≤676 完全）で投影コンテキストを構築しているため、n≤65 の旧不完全ドメイン（464/488/504/512）の影響は受けていない。
+- cutoff len²: 205/265/305/362/410。全 n で flo12(next existing) > Lmax が PASS（ドメイン境界 exact）。
+- P(m)・BUD_k・窓幅・Lmax・csize・TOT・firstExcluded とマージン: 全一致。
+- N66 サブケース数（vacuous 込み）: k4/k3/k2 = 279/394/569（0045z README の値と一致）。
+- 新規導出値（0045z 表には存在しない）: N65 サブケース数 k4/k3/k2 = 865/1205/1721（live+vacuous、nAssigns = 96,554/172,775/295,949）。N64 以下はサブケース構築がドライバのメモリ上限を超えるため未導出（0045z TABLE も --nosubs でサブケース計数なし）。
+
+`scripts/proj_consts.js` はエンジンをモジュールとしてロードして定数のみを再導出する。決定的（タイムスタンプ除き byte-identical・kit レイアウトで再現確認済み）。この結果は依存チェーン 67→66→{65,64}→{63,62} の定数基盤についての独立実装による交叉検証であり、n=66 へ降りる段の定数の信頼性を両レーンの独立実装で裏付ける。
 
 ## 備考
 
