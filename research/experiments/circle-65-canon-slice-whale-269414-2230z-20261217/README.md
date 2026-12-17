@@ -48,7 +48,8 @@
 
 ## 進捗（progress pushごとに更新）
 
-- 第1回push（claim）: 再構築・ゲート完了・phase A・worker起動直前。
+- 第1回push（claim・8d7b645a）: 再構築・ゲート完了・phase A（1,203 split・cluster 5完全木・269412の1840z公刊record 500 splitと500/500 byte一致・mismatch 0）・worker 2本起動直前（22:38Z）。
+- 第2回push（22:48Z・進捗push 1）: **269414 doneCfrac 26.20%**（96 done slices・doneC=514,097,433,874・pendC=1,447,863,234,806・**cyclic 0**・不変式OK・leaves=33,366,276,324・closed=475,292,201・closedMultSum同値・nodes=123,868,678,052）。seed起点から+5.04pp（約9.5分）・実測合計~1.73e8 c/s（2 worker/1コアquota・2130zレーンの269412実測1.63e8と整合）。完走見積り: 残り73.79%に対し約2.3時間（~01:07Z）。出版: output/inc1-269414.jsonl（seedに含まれないrecord 48件〔split 25・done 23〕・25,621B・sha256 9247ff33…）。
 
 ## 開示
 
