@@ -144,7 +144,10 @@ K2554（同一性定理・構成列挙・q0=1..80 完全表）の次課題1（q0
   xcheck-q98-s120-baseline.json・det-q98/q87-run{1,2,3}.json・
   denom-set-s{10..14}.json・board11-m5-circles.json（2,074 円）・
   structure-observations.json・first-table-q0-1-80.json（K2554 出版の
-  q0=1..80 表・blob 382ff4c7 一致・structure_analysis.py の依存）
+  q0=1..80 表・blob 382ff4c7 一致・structure_analysis.py の依存）・
+  denom-set-s{15..40}.json（アドエンダム・n=16..41 盤別分母集合）・
+  denom-sweep-consistency.json（アドエンダム・初出盤=first 整合 20/20）・
+  doubling-mechanism-probe.txt（アドエンダム・M→2M 機構プローブ 6/6）
 
 ## 再現手順（Node 22+・Python 3.12+）
 
