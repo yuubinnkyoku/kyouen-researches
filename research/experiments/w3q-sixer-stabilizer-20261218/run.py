@@ -223,6 +223,25 @@ def gate_search_f3():
                     "cannot discriminate there; smoothness is the decisive test."}
 
 
+def gate_singularity_levels():
+    """Scanning only F_q misses about one singular surface in eight (measured at q=3)."""
+    import json
+    path = os.path.join(OUT, "singularity_levels.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    levels = data["first_level"]
+    singular = sum(levels.values())
+    gate("SINGULARITY/level_two_cases_exist", levels.get("2", 0) > 0, levels)
+    gate("SINGULARITY/everything_found_within_four_levels",
+         all(k in ("1", "2", "3", "4") for k in levels), levels)
+    gate("SINGULARITY/checking_Fq_alone_would_miss_some",
+         levels.get("2", 0) >= 10, {"missing": levels.get("2", 0),
+                                     "singular": singular})
+    return {"q": data["q"], "samples": data["samples"], "first_level": levels,
+            "singular": singular,
+            "fraction_needing_level_2": round(levels.get("2", 0) / max(singular, 1), 3)}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -714,6 +733,7 @@ def main():
     ledger_out = gate_ledger()
     sweep_out = gate_sweep()
     search3_out = gate_search_f3()
+    singularity_out = gate_singularity_levels()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -752,6 +772,7 @@ def main():
         "ledger": ledger_out,
         "sweep": sweep_out,
         "search_f3": search3_out,
+        "singularity": singularity_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

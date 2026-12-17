@@ -123,6 +123,16 @@ if model.get("census"):
     add("`t = 1,3,1,−1,1` は `t₅ = t₃` で `U⁸ = 1`、`t₄ = −1` で位数が 4 でも 2 でもないことを示す。")
     add("特異点は `F_2..F_16` の全数走査で無し。類は位数 8・周期型 `(8,8,8,2,1)`・`t₁ = 1`。")
     add()
+if model.get("singularity"):
+    sg = model["singularity"]
+    add("## 特異点走査は 4 段で足りる")
+    add()
+    add("三次曲面の特異点集合は Galois 安定な直線か高々 4 点なので、F_q..F_{q^4} の 4 段で全部見つかる。")
+    add("q=3 の実測（%d 標本）: level 1 が %d、level 2 が %d（F_q だけでは %d 個を取り逃す）。"
+        % (sg["samples"], sg["first_level"].get("1", 0), sg["first_level"].get("2", 0),
+           sg["first_level"].get("2", 0)))
+    add("F_2 の国勢調査で見つかった『F_16 でのみ特異』は段 4 の実例で、bound が tight である。")
+    add()
 if model.get("sweep"):
     sw = model["sweep"]
     add("## 全数掃査: 残る 3 類は F_2 に不在")

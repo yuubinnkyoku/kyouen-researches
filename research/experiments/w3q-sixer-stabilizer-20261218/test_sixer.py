@@ -491,6 +491,22 @@ class SearchF3Tests(unittest.TestCase):
         self.assertEqual(self.data["smooth_hits"], 0)
 
 
+class SingularityTests(unittest.TestCase):
+    """Four extension levels suffice; one level is not enough."""
+
+    @classmethod
+    def setUpClass(cls):
+        path = os.path.join(HERE, "output", "singularity_levels.json")
+        with open(path, encoding="utf-8") as fh:
+            cls.data = json.load(fh)
+
+    def test_some_singular_surfaces_need_level_two(self):
+        self.assertGreater(self.data["first_level"].get("2", 0), 0)
+
+    def test_nothing_needs_more_than_four_levels(self):
+        self.assertTrue(all(k in ("1", "2", "3", "4") for k in self.data["first_level"]))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
