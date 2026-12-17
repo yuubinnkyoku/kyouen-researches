@@ -43,8 +43,16 @@ sumE=2,065,395,675,857,104。最大単独whale rep 269329が全体の約50%。
 
 ## 進捗（このセクションはprogress pushごとに更新）
 
-- whale-96597.jsonl / whale-96599.jsonl: 進行中（未完）。完了時は
-  complete=true の集計（closed・closedMultSum・cyclic）をここに記載する。
+- **96599は1500z長期レーンセッションに譲渡**（同セッションが完走を主張・
+  14:56Z push）。本セッションの96599レコード（796 done slices・進捗push 1時点）
+  は `output/whale-96599.jsonl` に公開済みで、1500z側のレコードとmerge可能
+  （done/split recordは決定的で同一sliceの重複は冪等）。
+- **96597**: 進行中 35.98%（827 done slices・doneC=483,225,911,493・cyclic 0・
+  closed=186,763,357・closedMultSum=373,526,714・不変式OK）。
+- **96603**: 進行中 16.85%（381 done slices・cyclic 0・不変式OK）。
+- **269443**: 1窓のみ実施（1.68%・41 done slices・cyclic 0）でpark。
+  レコードはresume証書として公開（k=2 h=1はレートがk=3 h=2の約1/3で
+  単独完走に約4時間・将来セッション向け）。
 
 ## 実行コマンド（再現・resume）
 
