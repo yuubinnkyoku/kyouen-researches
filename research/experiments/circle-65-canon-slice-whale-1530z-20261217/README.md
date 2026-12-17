@@ -28,10 +28,12 @@ rep 269466・269468（ともに k=2・size=8・h=1・e=1,343,022,689,364）を�
 
 ## 進捗（このセクションはprogress pushごとに更新）
 
-- whale-269466.jsonl: 進行中。第2回push時点 doneCfrac=16.91%（33 slices・leaves=12,772,345,190・
-  closed=193,379,922・closedMultSum=193,379,922・cyclic=0・不変式OK）。
-- whale-269468.jsonl: 進行中。第2回push時点 doneCfrac=12.89%（25 slices・leaves=10,902,858,535・
-  closed=164,585,578・closedMultSum=164,585,578・cyclic=0・不変式OK）。
+- whale-269466.jsonl: 進行中。第3回push時点 doneCfrac=23.21%（49 slices・leaves=18,599,754,184・
+  closed=271,932,773・closedMultSum=271,932,773・cyclic=0・不変式OK）。
+- whale-269468.jsonl: 進行中。第3回push時点 doneCfrac=19.61%（39 slices・leaves=16,639,249,329・
+  closed=242,193,623・closedMultSum=242,193,623・cyclic=0・不変式OK）。
+- 16:05Z環境リセット（本日6回目）でローカル喪失も、第2回pushのresume記録から復旧
+  （損失~7分分）。以降も~30分間隔でpushし損失上限を管理する。
 - thresh=1e10・budget-ms 235,000・grind_driver.shによる自動resumeループ（2プロセス並列）。
 - 実測レート（k=2 h=1）: ~1.2e8 c/s/プロセス・スライスあたりc=4e9〜9.4e9・40〜75秒。
   完走見込み約3.5〜4.5時間/体（2体並列）。
