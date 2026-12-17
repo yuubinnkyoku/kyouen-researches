@@ -298,6 +298,27 @@ def gate_inconsistent_levels():
             "points": [r["first"]["point"] for r in data["rows"]]}
 
 
+def gate_stats():
+    """How far the F_2 class distribution is from size-proportional."""
+    import stats
+    out = stats.analyse()
+    traces = {r["trace"]: r for r in out["traces"]}
+    gate("STATS/trace_one_is_near_its_expected_value",
+         0.9 <= traces[1]["ratio"] <= 1.2, traces[1]["ratio"])
+    gate("STATS/trace_minus_one_is_about_half",
+         0.4 <= traces[-1]["ratio"] <= 0.65, traces[-1]["ratio"])
+    same = [r for r in out["rows"] if r["order"] == 6 and r["trace"] == 2]
+    gate("STATS/the_three_order_6_trace_2_classes_are_split_widely",
+         len(same) == 3 and max(r["ratio"] for r in same) / min(r["ratio"] for r in same) > 10,
+         [(r["size"], r["observed"], r["ratio"]) for r in same])
+    gate("STATS/the_large_counts_are_far_from_poisson_noise",
+         all(r["observed"] >= 40 for r in out["rows"] if r["ratio"] > 1.7),
+         [(r["order"], r["trace"], r["observed"], r["ratio"])
+          for r in out["rows"] if r["ratio"] > 1.7])
+    return {"samples": out["samples"], "consistent": out["consistent"],
+            "traces": out["traces"], "rows": out["rows"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -792,6 +813,7 @@ def main():
     singularity_out = gate_singularity_levels()
     smooth4_out = gate_smooth4()
     inconsistent_out = gate_inconsistent_levels()
+    stats_out = gate_stats()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -833,6 +855,7 @@ def main():
         "singularity": singularity_out,
         "smooth_through_F16": smooth4_out,
         "inconsistent_levels": inconsistent_out,
+        "stats": stats_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -543,6 +543,29 @@ class InconsistentLevelTests(unittest.TestCase):
         self.assertEqual(len(pts), 5)
 
 
+class StatsTests(unittest.TestCase):
+    """Trace-level near-proportionality, class-level skew."""
+
+    @classmethod
+    def setUpClass(cls):
+        import stats
+        cls.out = stats.analyse()
+
+    def test_trace_minus_one_is_about_half(self):
+        tr = {r["trace"]: r for r in self.out["traces"]}
+        self.assertGreater(tr[-1]["ratio"], 0.4)
+        self.assertLess(tr[-1]["ratio"], 0.65)
+
+    def test_trace_one_is_near_expected(self):
+        tr = {r["trace"]: r for r in self.out["traces"]}
+        self.assertGreater(tr[1]["ratio"], 0.9)
+        self.assertLess(tr[1]["ratio"], 1.2)
+
+    def test_three_classes_share_order_6_trace_2(self):
+        same = [r for r in self.out["rows"] if r["order"] == 6 and r["trace"] == 2]
+        self.assertEqual(len(same), 3)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

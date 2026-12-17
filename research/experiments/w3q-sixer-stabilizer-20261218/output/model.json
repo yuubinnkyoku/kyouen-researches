@@ -2202,10 +2202,65 @@
    ],
    "gate": "K2596/their_singular_points_are_distinct",
    "ok": true
+  },
+  {
+   "detail": 0.94,
+   "gate": "STATS/trace_one_is_near_its_expected_value",
+   "ok": true
+  },
+  {
+   "detail": 0.5,
+   "gate": "STATS/trace_minus_one_is_about_half",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1440,
+     45,
+     2.48
+    ],
+    [
+     720,
+     3,
+     0.33
+    ],
+    [
+     1440,
+     2,
+     0.11
+    ]
+   ],
+   "gate": "STATS/the_three_order_6_trace_2_classes_are_split_widely",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     8,
+     1,
+     148,
+     1.81
+    ],
+    [
+     12,
+     0,
+     96,
+     1.76
+    ],
+    [
+     6,
+     2,
+     45,
+     2.48
+    ]
+   ],
+   "gate": "STATS/the_large_counts_are_far_from_poisson_noise",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 132,
+ "gates_total": 136,
  "incidence": {
   "collision": [
    {
@@ -4228,6 +4283,191 @@
    },
    "smooth_through_F16": true
   }
+ },
+ "stats": {
+  "consistent": 654,
+  "rows": [
+   {
+    "expected_if_uniform": 81.75,
+    "observed": 148,
+    "order": 8,
+    "ratio": 1.81,
+    "size": 6480,
+    "trace": 1
+   },
+   {
+    "expected_if_uniform": 54.5,
+    "observed": 96,
+    "order": 12,
+    "ratio": 1.76,
+    "size": 4320,
+    "trace": 0
+   },
+   {
+    "expected_if_uniform": 65.4,
+    "observed": 95,
+    "order": 5,
+    "ratio": 1.45,
+    "size": 5184,
+    "trace": 2
+   },
+   {
+    "expected_if_uniform": 72.67,
+    "observed": 75,
+    "order": 9,
+    "ratio": 1.03,
+    "size": 5760,
+    "trace": 1
+   },
+   {
+    "expected_if_uniform": 54.5,
+    "observed": 45,
+    "order": 12,
+    "ratio": 0.83,
+    "size": 4320,
+    "trace": 2
+   },
+   {
+    "expected_if_uniform": 18.17,
+    "observed": 45,
+    "order": 6,
+    "ratio": 2.48,
+    "size": 1440,
+    "trace": 2
+   },
+   {
+    "expected_if_uniform": 65.4,
+    "observed": 44,
+    "order": 10,
+    "ratio": 0.67,
+    "size": 5184,
+    "trace": 0
+   },
+   {
+    "expected_if_uniform": 20.44,
+    "observed": 27,
+    "order": 4,
+    "ratio": 1.32,
+    "size": 1620,
+    "trace": 3
+   },
+   {
+    "expected_if_uniform": 54.5,
+    "observed": 25,
+    "order": 6,
+    "ratio": 0.46,
+    "size": 4320,
+    "trace": 1
+   },
+   {
+    "expected_if_uniform": 27.25,
+    "observed": 21,
+    "order": 6,
+    "ratio": 0.77,
+    "size": 2160,
+    "trace": 0
+   },
+   {
+    "expected_if_uniform": 18.17,
+    "observed": 21,
+    "order": 6,
+    "ratio": 1.16,
+    "size": 1440,
+    "trace": -1
+   },
+   {
+    "expected_if_uniform": 3.03,
+    "observed": 5,
+    "order": 3,
+    "ratio": 1.65,
+    "size": 240,
+    "trace": 4
+   },
+   {
+    "expected_if_uniform": 9.08,
+    "observed": 3,
+    "order": 6,
+    "ratio": 0.33,
+    "size": 720,
+    "trace": 2
+   },
+   {
+    "expected_if_uniform": 18.17,
+    "observed": 2,
+    "order": 6,
+    "ratio": 0.11,
+    "size": 1440,
+    "trace": 2
+   },
+   {
+    "expected_if_uniform": 1.01,
+    "observed": 1,
+    "order": 3,
+    "ratio": 0.99,
+    "size": 80,
+    "trace": -2
+   },
+   {
+    "expected_if_uniform": 6.81,
+    "observed": 1,
+    "order": 4,
+    "ratio": 0.15,
+    "size": 540,
+    "trace": -1
+   }
+  ],
+  "samples": 2200,
+  "traces": [
+   {
+    "class_mass": 20820,
+    "expected_if_uniform": 262.66,
+    "observed": 248,
+    "ratio": 0.94,
+    "trace": 1
+   },
+   {
+    "class_mass": 13104,
+    "expected_if_uniform": 165.32,
+    "observed": 190,
+    "ratio": 1.15,
+    "trace": 2
+   },
+   {
+    "class_mass": 11664,
+    "expected_if_uniform": 147.15,
+    "observed": 161,
+    "ratio": 1.09,
+    "trace": 0
+   },
+   {
+    "class_mass": 2430,
+    "expected_if_uniform": 30.66,
+    "observed": 27,
+    "ratio": 0.88,
+    "trace": 3
+   },
+   {
+    "class_mass": 3465,
+    "expected_if_uniform": 43.71,
+    "observed": 22,
+    "ratio": 0.5,
+    "trace": -1
+   },
+   {
+    "class_mass": 240,
+    "expected_if_uniform": 3.03,
+    "observed": 5,
+    "ratio": 1.65,
+    "trace": 4
+   },
+   {
+    "class_mass": 80,
+    "expected_if_uniform": 1.01,
+    "observed": 1,
+    "ratio": 0.99,
+    "trace": -2
+   }
+  ]
  },
  "sweep": {
   "hits": [],
