@@ -1,0 +1,154 @@
+"""Tests for the sixer-stabiliser round."""
+import json
+import os
+import unittest
+from collections import Counter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+import run as harness  # noqa: E402
+import e6  # noqa: E402
+import sixer  # noqa: E402
+
+
+class Base(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.ls = e6.lines()
+        cls.meet = e6.meet_matrix()
+        cls.oracle = e6.TraceOracle()
+        cls.group = list(e6.enumerate_group(e6.generators()))
+        cls.sixes = sixer.sixers(cls.meet)
+        cls.doubles = sixer.double_sixes(cls.sixes, cls.meet)
+
+
+class SixerTests(Base):
+    def test_counts(self):
+        self.assertEqual(len(self.sixes), 72)
+        self.assertEqual(len(self.doubles), 36)
+
+    def test_every_pairwise_skew_six_is_half_of_a_double_six(self):
+        seen = set()
+        for a, b in self.doubles:
+            seen.add(a)
+            seen.add(b)
+        self.assertEqual(seen, set(self.sixes))
+
+    def test_partner_of_the_exceptional_sixer_is_the_conic_sixer(self):
+        partner = None
+        for a, b in self.doubles:
+            if a == tuple(range(6)):
+                partner = b
+        self.assertEqual(partner, tuple(range(21, 27)))
+
+    def test_each_line_meets_ten_others(self):
+        for i in range(27):
+            self.assertEqual(sum(1 for j in range(27) if i != j and self.meet[i][j] == 1), 10)
+
+    def test_double_six_matching_is_a_perfect_matching(self):
+        for a, b in self.doubles:
+            missed = []
+            for x in a:
+                zeros = [y for y in b if self.meet[x][y] == 0]
+                self.assertEqual(len(zeros), 1)
+                missed.append(zeros[0])
+            self.assertEqual(len(set(missed)), 6)
+
+
+class StabiliserTests(Base):
+    def test_orbit_and_stabiliser(self):
+        rep = self.sixes[0]
+        self.assertEqual(sixer.orbit_size(self.group, rep), 72)
+        stab = sixer.stabiliser(self.group, rep)
+        self.assertEqual(len(stab), 720)
+        self.assertEqual(len({tuple(g[x] for x in rep) for g in stab}), 720)
+
+    def test_double_six_stabiliser_is_round131_group(self):
+        model = harness.main()
+        self.assertTrue(model["sixers"]["double_six_stabiliser_equals_round131_group"])
+        self.assertEqual(model["sixers"]["double_six_stabiliser_order"], 1440)
+
+
+class CharacterTests(Base):
+    def test_t_equals_fixed_plus_one(self):
+        rep = self.sixes[0]
+        stab = sixer.stabiliser(self.group, rep)
+        for g in stab:
+            fixed = sum(1 for x in rep if g[x] == x)
+            self.assertEqual(self.oracle.trace(g), fixed + 1)
+
+    def test_trace_set_on_s6(self):
+        rep = self.sixes[0]
+        stab = sixer.stabiliser(self.group, rep)
+        self.assertEqual(sorted(Counter(self.oracle.trace(g) for g in stab)),
+                         [1, 2, 3, 4, 5, 7])
+
+    def test_lattice_index_two(self):
+        a5 = harness.a5_basis()
+        a1 = list(harness.a1_vector())
+        self.assertEqual(abs(harness.det_int(harness.gram(a5))), 6)
+        self.assertEqual(abs(harness.det_int(harness.gram([a1]))), 2)
+        self.assertTrue(all(e6.dot(a, a1) == 0 for a in a5))
+        sub = a5 + [a1]
+        self.assertEqual(abs(harness.det_int(harness.gram(sub))), 12)
+        self.assertEqual((abs(harness.det_int(harness.gram(sub))) / 3) ** 0.5, 2.0)
+
+
+class ClassTests(Base):
+    def test_twenty_five_classes_and_eleven_meet_s6(self):
+        classes = sixer.conjugate_classes(self.group, self.oracle)
+        self.assertEqual(len(classes), 25)
+        meeting = 0
+        for (order, ctype, t), members in classes.items():
+            if any(sixer.fixes(members[0], s) for s in self.sixes):
+                meeting += 1
+        self.assertEqual(meeting, 11)
+
+    def test_six_classes_never_have_trace_zero_or_negative(self):
+        classes = sixer.conjugate_classes(self.group, self.oracle)
+        for (order, ctype, t), members in classes.items():
+            if any(sixer.fixes(members[0], s) for s in self.sixes):
+                self.assertNotIn(t, (0, -1, -2))
+
+    def test_cycle_type_does_not_determine_the_trace(self):
+        classes = sixer.conjugate_classes(self.group, self.oracle)
+        by_type = {}
+        for (order, ctype, t), members in classes.items():
+            by_type.setdefault(tuple(ctype), set()).add(t)
+        collisions = {k: v for k, v in by_type.items() if len(v) > 1}
+        self.assertGreaterEqual(len(collisions), 3)
+        self.assertEqual(collisions[(3,) * 9], {1, -2})
+
+    def test_t_minus_2_admits_no_stable_sixer(self):
+        classes = sixer.conjugate_classes(self.group, self.oracle)
+        key = (3, (3,) * 9, -2)
+        self.assertIn(key, classes)
+        rep = classes[key][0]
+        self.assertEqual([s for s in self.sixes if sixer.fixes(rep, s)], [])
+
+    def test_four_witnesses_three_inside_s6(self):
+        classes = sixer.conjugate_classes(self.group, self.oracle)
+        keys = [
+            (1, (1,) * 27, 7),
+            (2, (2,) * 12 + (1,) * 3, 1),
+            (6, (6, 6, 6, 6, 3), 1),
+            (3, (3,) * 9, -2),
+        ]
+        inside = []
+        for key in keys:
+            self.assertIn(key, classes)
+            rep = classes[key][0]
+            inside.append(any(sixer.fixes(rep, s) for s in self.sixes))
+        self.assertEqual(inside, [True, True, True, False])
+
+
+class ArtifactTests(unittest.TestCase):
+    def test_artifact_has_no_failed_gate(self):
+        path = os.path.join(HERE, "output", "model.json")
+        with open(path, encoding="utf-8") as fh:
+            model = json.load(fh)
+        self.assertEqual(model["gates_failed"], 0)
+        self.assertGreaterEqual(model["gates_total"], 30)
+
+
+if __name__ == "__main__":
+    unittest.main()

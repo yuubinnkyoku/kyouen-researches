@@ -1,0 +1,793 @@
+{
+ "character_identity": {
+  "statement": "for every sigma in Stab(sixer) = S6: tr(sigma|NS) = #Fix(sigma|sixer) + 1",
+  "trace_multiplicities_on_S6": {
+   "1": 265,
+   "2": 264,
+   "3": 135,
+   "4": 40,
+   "5": 15,
+   "7": 1
+  },
+  "violations": 0,
+  "why": "E6 (x) Q = (A5 + A1) (x) Q with index 2; S6 acts on A5 as perm - trivial and trivially on A1 = Q(2l - sum e), so tr(sigma|E6) = (#Fix - 1) + 1 = #Fix, and tr(sigma|NS) = 1 + #Fix"
+ },
+ "classes": [
+  {
+   "cycle_type": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "order": 1,
+   "sixers_fixed": 72,
+   "size": 1,
+   "trace": 7
+  },
+  {
+   "cycle_type": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "order": 2,
+   "sixers_fixed": 30,
+   "size": 36,
+   "trace": 5
+  },
+  {
+   "cycle_type": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "order": 3,
+   "sixers_fixed": 12,
+   "size": 240,
+   "trace": 4
+  },
+  {
+   "cycle_type": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "order": 2,
+   "sixers_fixed": 12,
+   "size": 270,
+   "trace": 3
+  },
+  {
+   "cycle_type": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "order": 4,
+   "sixers_fixed": 4,
+   "size": 1620,
+   "trace": 3
+  },
+  {
+   "cycle_type": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1
+   ],
+   "in_s6": false,
+   "order": 4,
+   "sixers_fixed": 0,
+   "size": 540,
+   "trace": 3
+  },
+  {
+   "cycle_type": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "order": 5,
+   "sixers_fixed": 2,
+   "size": 5184,
+   "trace": 2
+  },
+  {
+   "cycle_type": [
+    6,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "order": 6,
+   "sixers_fixed": 6,
+   "size": 1440,
+   "trace": 2
+  },
+  {
+   "cycle_type": [
+    6,
+    6,
+    6,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "in_s6": false,
+   "order": 6,
+   "sixers_fixed": 0,
+   "size": 1440,
+   "trace": 2
+  },
+  {
+   "cycle_type": [
+    6,
+    6,
+    6,
+    6,
+    3
+   ],
+   "in_s6": false,
+   "order": 6,
+   "sixers_fixed": 0,
+   "size": 720,
+   "trace": 2
+  },
+  {
+   "cycle_type": [
+    12,
+    6,
+    4,
+    4,
+    1
+   ],
+   "in_s6": false,
+   "order": 12,
+   "sixers_fixed": 0,
+   "size": 4320,
+   "trace": 2
+  },
+  {
+   "cycle_type": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "order": 2,
+   "sixers_fixed": 2,
+   "size": 540,
+   "trace": 1
+  },
+  {
+   "cycle_type": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "in_s6": true,
+   "order": 3,
+   "sixers_fixed": 6,
+   "size": 480,
+   "trace": 1
+  },
+  {
+   "cycle_type": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    1
+   ],
+   "in_s6": true,
+   "order": 4,
+   "sixers_fixed": 2,
+   "size": 3240,
+   "trace": 1
+  },
+  {
+   "cycle_type": [
+    6,
+    6,
+    6,
+    6,
+    3
+   ],
+   "in_s6": true,
+   "order": 6,
+   "sixers_fixed": 2,
+   "size": 4320,
+   "trace": 1
+  },
+  {
+   "cycle_type": [
+    8,
+    8,
+    8,
+    2,
+    1
+   ],
+   "in_s6": false,
+   "order": 8,
+   "sixers_fixed": 0,
+   "size": 6480,
+   "trace": 1
+  },
+  {
+   "cycle_type": [
+    9,
+    9,
+    9
+   ],
+   "in_s6": false,
+   "order": 9,
+   "sixers_fixed": 0,
+   "size": 5760,
+   "trace": 1
+  },
+  {
+   "cycle_type": [
+    6,
+    6,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "in_s6": false,
+   "order": 6,
+   "sixers_fixed": 0,
+   "size": 2160,
+   "trace": 0
+  },
+  {
+   "cycle_type": [
+    10,
+    5,
+    5,
+    5,
+    2
+   ],
+   "in_s6": false,
+   "order": 10,
+   "sixers_fixed": 0,
+   "size": 5184,
+   "trace": 0
+  },
+  {
+   "cycle_type": [
+    12,
+    12,
+    3
+   ],
+   "in_s6": false,
+   "order": 12,
+   "sixers_fixed": 0,
+   "size": 4320,
+   "trace": 0
+  },
+  {
+   "cycle_type": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "in_s6": false,
+   "order": 2,
+   "sixers_fixed": 0,
+   "size": 45,
+   "trace": -1
+  },
+  {
+   "cycle_type": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    1
+   ],
+   "in_s6": false,
+   "order": 4,
+   "sixers_fixed": 0,
+   "size": 540,
+   "trace": -1
+  },
+  {
+   "cycle_type": [
+    6,
+    6,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "in_s6": false,
+   "order": 6,
+   "sixers_fixed": 0,
+   "size": 1440,
+   "trace": -1
+  },
+  {
+   "cycle_type": [
+    6,
+    6,
+    6,
+    6,
+    3
+   ],
+   "in_s6": false,
+   "order": 6,
+   "sixers_fixed": 0,
+   "size": 1440,
+   "trace": -1
+  },
+  {
+   "cycle_type": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "in_s6": false,
+   "order": 3,
+   "sixers_fixed": 0,
+   "size": 80,
+   "trace": -2
+  }
+ ],
+ "cycle_type_collisions": {
+  "(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1)": [
+   1,
+   -1
+  ],
+  "(3, 3, 3, 3, 3, 3, 3, 3, 3)": [
+   1,
+   -2
+  ],
+  "(4, 4, 4, 4, 4, 2, 2, 2, 1)": [
+   1,
+   -1
+  ],
+  "(6, 6, 6, 6, 3)": [
+   2,
+   1,
+   -1
+  ]
+ },
+ "gates": [
+  {
+   "detail": 51840,
+   "gate": "GROUP/order_is_51840",
+   "ok": true
+  },
+  {
+   "detail": 72,
+   "gate": "SIXER/count_is_72",
+   "ok": true
+  },
+  {
+   "detail": 36,
+   "gate": "SIXER/double_six_count_is_36",
+   "ok": true
+  },
+  {
+   "detail": 72,
+   "gate": "SIXER/every_pairwise_skew_6set_is_half_of_a_double_six",
+   "ok": true
+  },
+  {
+   "detail": 72,
+   "gate": "SIXER/orbit_is_72",
+   "ok": true
+  },
+  {
+   "detail": 720,
+   "gate": "SIXER/stabiliser_order_is_720",
+   "ok": true
+  },
+  {
+   "detail": 720,
+   "gate": "SIXER/stabiliser_is_S6_faithful_on_the_sixer",
+   "ok": true
+  },
+  {
+   "detail": 1440,
+   "gate": "DOUBLE/stabiliser_order_is_1440",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "DOUBLE/sixer_stabiliser_sits_inside",
+   "ok": true
+  },
+  {
+   "detail": 1440,
+   "gate": "DOUBLE/round131_accidental_group_order_is_1440",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "DOUBLE/round131_accidental_group_is_the_double_six_stabiliser",
+   "ok": true
+  },
+  {
+   "detail": 0,
+   "gate": "CHARACTER/t_equals_fixed_plus_one_on_all_720",
+   "ok": true
+  },
+  {
+   "detail": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "gate": "CHARACTER/trace_set_on_S6_is_1_2_3_4_5_7",
+   "ok": true
+  },
+  {
+   "detail": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "gate": "CHARACTER/no_element_of_S6_has_trace_6",
+   "ok": true
+  },
+  {
+   "detail": -6,
+   "gate": "LATTICE/A5_discriminant_is_6",
+   "ok": true
+  },
+  {
+   "detail": -2,
+   "gate": "LATTICE/A1_discriminant_is_2",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "LATTICE/A5_perp_A1",
+   "ok": true
+  },
+  {
+   "detail": 12,
+   "gate": "LATTICE/sub_lattice_has_discriminant_12",
+   "ok": true
+  },
+  {
+   "detail": 2.0,
+   "gate": "LATTICE/A5_plus_A1_has_index_2_in_E6",
+   "ok": true
+  },
+  {
+   "detail": "2l - sum e_i",
+   "gate": "LATTICE/A1_vector_is_symmetric_in_the_e_i",
+   "ok": true
+  },
+  {
+   "detail": "reflection in e_i - e_{i+1} swaps E_i and E_{i+1}",
+   "gate": "LATTICE/S6_generators_act_as_the_point_permutations",
+   "ok": true
+  },
+  {
+   "detail": 25,
+   "gate": "CLASSES/count_is_25",
+   "ok": true
+  },
+  {
+   "detail": 11,
+   "gate": "CLASSES/exactly_11_classes_meet_the_sixer_stabiliser",
+   "ok": true
+  },
+  {
+   "detail": [
+    7,
+    5,
+    4,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "gate": "CLASSES/the_11_are_exactly_the_classes_of_S6",
+   "ok": true
+  },
+  {
+   "detail": 51840,
+   "gate": "CLASSES/double_counting_gives_72_times_720",
+   "ok": true
+  },
+  {
+   "detail": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "gate": "CLASSES/no_class_meeting_S6_has_trace_0_minus1_minus2",
+   "ok": true
+  },
+  {
+   "detail": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+   ],
+   "gate": "CLASSES/traces_off_S6_include_0_minus1_minus2",
+   "ok": true
+  },
+  {
+   "detail": 4,
+   "gate": "CLASSES/cycle_type_does_not_determine_the_trace",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "WITNESS/identity_is_a_class",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "WITNESS/Fermat_involution_over_F_5_is_a_class",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "WITNESS/K2584_Y_over_F_5_is_a_class",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "gate": "WITNESS/9/16_point_surfaces_is_a_class",
+   "ok": true
+  },
+  {
+   "detail": 4,
+   "gate": "WITNESS/four_explicit_surfaces_sit_in_identified_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "identity (Fermat over F_4)",
+     true
+    ],
+    [
+     "Fermat involution over F_5",
+     true
+    ],
+    [
+     "K2584 Y over F_5 (order 6)",
+     true
+    ],
+    [
+     "9/16 point surfaces",
+     false
+    ]
+   ],
+   "gate": "WITNESS/three_are_sixer_realisable_and_one_is_not",
+   "ok": true
+  }
+ ],
+ "gates_failed": 0,
+ "gates_total": 34,
+ "lattice": {
+  "A1_disc": -2,
+  "A5_disc": -6,
+  "E6_disc": 3,
+  "index": 2.0,
+  "sub_disc": 12
+ },
+ "setting": {
+  "excluded": "characteristic 3",
+  "lattice": "NS = Z^7, form diag(1,-1^6), h = 3H - sum e_i (h.h = 3)",
+  "reuse": "e6.py from research/experiments/w3q-e6-trace-set-20261217 (round 131)",
+  "what": "stabilisers of sixers and double sixes in W(E6), and the character identity behind the K2530 sixer law t = m + 1"
+ },
+ "sixers": {
+  "count": 72,
+  "double_six_stabiliser_equals_round131_group": true,
+  "double_six_stabiliser_order": 1440,
+  "double_sixes": 36,
+  "orbit": 72,
+  "stabiliser_kind": "S6 acting faithfully on the 6 lines",
+  "stabiliser_order": 720
+ },
+ "witnesses": [
+  {
+   "in_s6": true,
+   "name": "identity (Fermat over F_4)",
+   "order": 1,
+   "size": 1,
+   "source": "K2536/K2537",
+   "trace": 7
+  },
+  {
+   "in_s6": true,
+   "name": "Fermat involution over F_5",
+   "order": 2,
+   "size": 540,
+   "source": "K2583",
+   "trace": 1
+  },
+  {
+   "in_s6": true,
+   "name": "K2584 Y over F_5 (order 6)",
+   "order": 6,
+   "size": 4320,
+   "source": "K2584",
+   "trace": 1
+  },
+  {
+   "in_s6": false,
+   "name": "9/16 point surfaces",
+   "order": 3,
+   "size": 80,
+   "source": "K2536/K2537",
+   "trace": -2
+  }
+ ]
+}

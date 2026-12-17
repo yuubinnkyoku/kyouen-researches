@@ -1,0 +1,38 @@
+{
+ "control_passed": true,
+ "count": 6,
+ "killed": 6,
+ "mutants": [
+  {
+   "detail": "ERROR: test_t_equals_fixed_plus_one (test_sixer.CharacterTests.test_t_equals_fixed_plus_one)",
+   "name": "skewness test inverted",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: test_double_six_stabiliser_is_round131_group (test_sixer.StabiliserTests.test_double_six_stabiliser_is_round131_group)",
+   "name": "double six matching rule uses 'exactly one' instead of 'all but one'",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_t_equals_fixed_plus_one (test_sixer.CharacterTests.test_t_equals_fixed_plus_one)",
+   "name": "fixes() always agrees",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_lattice_index_two (test_sixer.CharacterTests.test_lattice_index_two)",
+   "name": "A5 basis vector breaks the sum-zero condition",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_four_witnesses_three_inside_s6 (test_sixer.ClassTests.test_four_witnesses_three_inside_s6)",
+   "name": "element order forced to one",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: test_cycle_type_does_not_determine_the_trace (test_sixer.ClassTests.test_cycle_type_does_not_determine_the_trace)",
+   "name": "class key forgets the trace",
+   "verdict": "killed"
+  }
+ ],
+ "survived": 0
+}
