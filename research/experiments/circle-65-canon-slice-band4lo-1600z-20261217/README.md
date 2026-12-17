@@ -90,6 +90,12 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
   lane{A,B}-resume.reps（85+84=169軌道）から2レーンgrindを再起動（17:11Z・
   リセット時進行中だった270773/270774から再開）。実損失=両レーンの進行中軌道ぶん
   （各1-2窓・やり直しのみ）。
+- 第7回push（17:30Z）: **49/208軌道完了・全cyclic 0**（sumClosed=490,324,217・
+  sumClosedMultSum=590,431,422・sumLeaves=4.085e10・sumNodes=1.402e11・
+  byK k2=31/k3=15/k4=3・byH h1=33/h2=16）。復旧後の会計修正:
+  `merge_records.sh`/`band_summary.js` はリセット越えで公刊record（39軌道）を
+  入力に含めるよう修正（`records-published.jsonl` をmerge基線に追加・dedupはrep単位）。
+  交叉検証14/14一致維持。
 
 ## 開示
 
