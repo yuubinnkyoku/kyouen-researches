@@ -113,6 +113,39 @@ first(2q0) ≤ first(q0)−3 への残された経路:
 first レベルの有限裏付けは 24/24（奇数 q0=3..49 で
 first(q0)−first(2q0) ≥ 3、等号は q0=3 のみ）。
 
+### R9. 最適類の対称性クロス集計（batch 2・probe_opt_sym.js）
+
+392 witness 類の内訳: **非対称 264 類（67%）・最小 slack 14**
+（最小例は q0=11・M=27625・w0=(6,1)・n=30・d=42）、
+対称 128 類（c: 54・d: 54・a: 10・b: 10）・最小 slack 4（M=325）。
+「最適類 ⟹ slack ≥ 4」の両分岐（非対称 ⟹ ≥ 6〔予想〕・
+対称 ⟹ ≥ 4）が witness 全データで余裕をもって成立。
+非対称最適類の実測最小 14 は予想の 6 よりさらに強い。
+
+### R10. dgap ≤ 0 の完全分類（batch 2・probe_dgap0.js）
+
+広域コーパス（奇数+偶数・225,024 類）で dgap = ndiagMin−ncut5 ≤ 0
+の類は**ちょうど 28 類・7つの M 値**で、**すべて type c または d**
+（軸平行対称・中心が x=0 または y=0 上）:
+42025 = 205²・168100 = 4·205²・319225 = 565²・672400 = 16·205²・
+900601 = 949²・574925 = 5²·13·29·61・908905 = 5·17³·37。
+うち 5 つは平方数または 4×平方数（軸上の点 (m,0),(0,m) を含む
+水平コード構造）。
+
+**機構（代数・verify_extremal.py の sym 検証と /tmp mech 検証で確認）**:
+鏡映の (u,v) = (x−y, x+y) 座標への作用は
+- type a: ペアは u を共有（u 保存・v ↦ 2−v）
+- type b: ペアは v を共有（v 保存・u ↦ −u）
+- type c: (u,v) ↦ (−v,−u)（交換）
+- type d: (u,v) ↦ (v,u)（交換）
+
+a/b は対角座標を 1 つ保存するため対角スプレッドが**強制的に上がる**
+（slack 0/2・偶数 −2 は a/b のみ）。c/d は u と v を交換するため
+ペアごとの符号選択が符号圧縮として働き、**両レンジを圧縮できる**
+（dgap < 0 が実現）が slack < 4 には届かない。
+この非対称性が K2569 センサスの type 分離
+（a/b が slack 0/−2・c/d が 4 どまり）を説明する。
+
 ## エピステミック状態
 
 - R1〜R4 は反例による反証（有限・2 実装で数値一致・決定性確認済み）。
@@ -132,12 +165,16 @@ first(q0)−first(2q0) ≥ 3、等号は q0=3 のみ）。
 | `scripts/probe_symtab2.js` | 最終センサス（恒等式全類検証・対称性クロス集計・偶数低slack） |
 | `scripts/probe_smallscan.js` | 小走査（M ≤ 20000・1,124 類）の最小 slack 4 再現（R5） |
 | `scripts/probe_witness_slack.js` | 49 witness 全 392 類の slack（R8） |
+| `scripts/probe_opt_sym.js` | 最適類の対称性クロス集計（R9） |
+| `scripts/probe_dgap0.js` | dgap ≤ 0 の完全分類（R10） |
 | `scripts/verify_extremal.py` | 独立 Python 検証（反例 6 円 + M=40885 + M=325・対称写像検証つき） |
 | `data/witness-table.json` | witness 表（0530z 出版 outputs-verify.json から抜粋・q0=3..99 奇数 49 本） |
 | `outputs/probe-diaggap.json` | センサス v2 出力 |
 | `outputs/probe-symtab2.json` | 最終センサス出力 |
 | `outputs/smallscan.json` | 小走査出力 |
 | `outputs/witness-slack.json` | witness slack 出力 |
+| `outputs/opt-sym.json` | 最適類対称性クロス集計出力 |
+| `outputs/dgap0.json` | dgap ≤ 0 分類出力（28 類・素因数分解つき） |
 | `outputs/extremal-python.json` | 独立 Python 検証出力 |
 | `MANIFEST-sha256` | 全ファイル SHA-256 |
 
@@ -148,6 +185,8 @@ node scripts/probe_diaggap.js      # ~40s: センサス
 node scripts/probe_symtab2.js      # ~90s: 恒等式+対称性
 node scripts/probe_smallscan.js    # ~2s
 node scripts/probe_witness_slack.js # ~10s
+node scripts/probe_opt_sym.js      # ~10s
+node scripts/probe_dgap0.js        # ~90s
 python3 scripts/verify_extremal.py # ~20s
 ```
 

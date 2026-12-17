@@ -13,6 +13,8 @@ aliases:
 - conjecture: if a primitive class C (odd M, q0>=3 odd) has slack(C) <= 4, i.e. ndiagMin(C) >= 2*ncut5(C)-8, then C has a lattice-preserving reflection symmetry; equivalently every asymmetric class satisfies ndiagMin <= 2n-10 (slack >= 6). Census: 125,888 odd classes, all 76 with slack<=4 are symmetric (0 asymmetric counterexamples), asymmetric minimum slack 6 at M=40885, q0=9, w0=(5,6) (5 points, n=36, d=62)
 - conjecture (even side): all 24 even-M classes with slack <= 4 (including the 12 slack -2 L4 violations) are symmetric (types a/b only). 0 counterexamples in 99,136 even classes
 - symmetry types: a: w0x+w0y=q0 (center on x+y=1, rho(x,y)=(1-y,1-x)), b: w0x=w0y (center on x=y, rho(x,y)=(y,x)), c: w0x=0 (center on x=0, rho(x,y)=(-x,y)), d: w0y=0 (center on y=0, rho(x,y)=(x,-y)). Types a/b reach slack 0/2 (odd) and -2 (even); types c/d stop at slack 4 in the corpus. All extremal classes of K2567 are symmetric; the reflection maps were verified to preserve the actual point sets (verify_extremal.py symVerified all true)
+- mechanism (algebra + machine check): the action of each reflection on (u,v)=(x-y,x+y): type a pairs SHARE u (u preserved, v -> 2-v), type b pairs SHARE v (v preserved, u -> -u), types c/d SWAP u and v ((u,v)->(-v,-u) resp. (v,u)). a/b force diagonal spread UP (all slack 0/2/-2 classes are a/b); c/d give per-pair sign-code compression of both ranges (all 28 classes with dgap<=0 in the wide corpus are type c or d, at exactly 7 M values: 205^2, 4*205^2, 565^2, 16*205^2, 949^2, 5^2*13*29*61, 5*17^3*37) but never reach slack < 4
+- optimal-class cross-tab: among the 392 witness classes, 264 (67%) are ASYMMETRIC with minimum slack 14 (>= the conjectured 6 with margin), 128 are symmetric (c/d: 108, a/b: 20) with minimum slack 4 (M=325). Both branches of "optimal => slack >= 4" hold on all witness data
 - mechanism: L4's proof already forces a reflection from the tight configuration (square bbox + diagonal corner pair); the conjecture is the natural extension that near-tight configurations force the CENTER onto a lattice line (w0x, w0y in {0, q0/2-ish positions: w0x=w0y, w0x+w0y=q0, w0x=0, or w0y=0})
 relations:
 - type: related
@@ -25,12 +27,24 @@ artifacts:
 - path: research/experiments/l4-tightness-refutation-0730z-20261217/scripts/probe_symtab2.js
   role: verifier
   note: 対称性クロス集計センサス（slack ≤ 4 の全類の対称タイプ・非対称最小 slack・偶数低 slack）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/scripts/probe_opt_sym.js
+  role: verifier
+  note: 最適類（witness 392 類）の対称性クロス集計（非対称 264・最小 slack 14・対称 128・最小 4）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/scripts/probe_dgap0.js
+  role: verifier
+  note: dgap ≤ 0 の完全分類（28 類・7 M 値・すべて type c/d・素因数分解つき）
 - path: research/experiments/l4-tightness-refutation-0730z-20261217/scripts/verify_extremal.py
   role: verifier
   note: 鏡映写像が実際の点集合を保存するかの独立検証（symVerified 全 true）
 - path: research/experiments/l4-tightness-refutation-0730z-20261217/outputs/probe-symtab2.json
   role: data
   note: センサス出力（lowSlack 76 類の対称タイプ明細・非対称最小 slack 6 の実例）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/outputs/opt-sym.json
+  role: data
+  note: 最適類対称性クロス集計出力
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/outputs/dgap0.json
+  role: data
+  note: dgap ≤ 0 分類出力（28 類の明細）
 scope: 予想（未証明）。支持データは有限センサス（125,888 奇数 + 99,136 偶数類・q0=3..33・M ≤ 1e6）と反例類の独立検証。全称主張ではない。11×11 空盤は UNKNOWN 不変・verdicts 不消費
 evidence: finite_census_225024_classes_zero_asymmetric_counterexamples_at_slack_le_4_asymmetric_min_slack_6_at_M40885_q0_9_reflection_maps_verified_to_preserve_point_sets_determinism_3x_byte_identical
 ---
@@ -76,6 +90,36 @@ evidence: finite_census_225024_classes_zero_asymmetric_counterexamples_at_slack_
 - q0=3 への集中は、w0 ∈ [0,3)² で 4 条件を満たす w0 が
   (0,1),(0,2),(1,0),(2,0),(1,1),(1,2),(2,1),(2,2) の 8/9 と
   圧倒的に多いことで説明可能（一般の q0 では ~4q0/q0² = 4/q0）。
+
+## 機構（u,v 座標への作用・代数+機械検証）
+
+鏡映の (u,v) = (x−y, x+y) 座標への作用:
+
+| type | ペアの作用 | 効果 |
+|---|---|---|
+| a | u 保存・v ↦ 2−v | 対角スプレッドが**強制的に上昇** |
+| b | v 保存・u ↦ −u | 同上 |
+| c | (u,v) ↦ (−v,−u) | u,v **交換**: 符号圧縮が可能 |
+| d | (u,v) ↦ (v,u) | 同上 |
+
+- slack 0/2（奇数）・slack −2（偶数）の類はすべて a/b:
+  ペアが対角座標を 1 つ共有するため、5 点部分集合は
+  ≥ 3 本の u 線（または v 線）から取らざるを得ず、
+  対角スプレッドが押し上げられる。
+- **dgap ≤ 0 の類はすべて c/d**（28 類・7 M 値・完全分類）:
+  交換作用によりペアごとの符号選択が符号圧縮（バイナリコード）
+  として働き、u・v 両レンジを圧縮して dgap < 0 に到達できる。
+  ただし slack < 4 には届かない（c/d の最小 slack は 4）。
+- 作用の機械検証: type a/b の保存性は M=883745 の 2 类
+  （各 8 ペア）で、c の交換性は M=42025（4 ペア+不動点 1）で確認。
+
+## 最適類の対称性クロス集計
+
+392 witness 類の内訳: **非対称 264 類（67%）・最小 slack 14**
+（q0=11・M=27625・w0=(6,1)）、対称 128 類（c: 54・d: 54・a: 10・b: 10）・
+最小 slack 4（M=325）。「最適類 ⟹ slack ≥ 4」の両分岐が
+witness 全データで余裕をもって成立し、非対称分岐の実測最小 14 は
+予想の 6 を大きく上回る。
 
 ## 証明の見通し（未遂・次課題）
 
