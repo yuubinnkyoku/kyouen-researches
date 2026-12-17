@@ -130,3 +130,24 @@
   (a) progress65: 不変式OK・crashなし (b) engine resume: 正常再開・2 slices完了。
 - 損失はbounded re-work（飛行中1 sliceまで）。毎時resume手順は事前検査なしで
   grind_driver.sh再開でよいことをkit A READMEに明記。
+
+## 成果⑧: 269416 fresh-start検証でcluster 5全4軌道の分割木同一性を確定
+
+- 未主張whale 269416（recordなし）に空recordからのfresh-start phase A
+  （thresh 1e10・DPのみ・数秒）を適用: 269412と**1203/1203でc0/c1全一致**
+  （不一致0・missing 0・extra 0）。0 done・pendSlices=1204・pendC=e・不変式OK。
+- **cluster 5全4軌道（269410/269412/269414/269416）のDP分割木同一性が確定**。
+  269416は即grind可能（partition基盤は数秒で再生）。同一性の証拠は
+  別クラスタ・別レーン公刊record・空record出発の3種類の独立ソース。
+- K2596の「269416未検証」を解消（title・aliases・本文・未解決を更新）。
+  kit C README追記2・phaseA-whale-summary.json更新
+  （sha256 0d1ca859…・1,908B・verifiedOrbits 4軌道）。
+
+## 成果⑨（セッション締め）: 進捗push 4・ETA分析
+
+- 第4回push: 269412 doneCfrac **22.82%**（81 slices・closed=396,489,355・cyclic 0・
+  不変式OK）・269414 **21.16%**（73 slices・closed=381,856,880・cyclic 0・不変式OK）。
+  resume起点（13.92%/12.07%）から+8.90pp/+9.09pp。
+- ETA（測定ベース）: 無競合レート約1.0e8/9e7 c/sで残り各4.5〜5.5時間のgrind。
+  毎時レーンのresumeで数セッション分割。kit C recipeのN並列でETA/N。
+- snapshot sha256: 269412 `8a1860eb…`（205,632B）・269414 `ebe0ec25…`（198,579B）。

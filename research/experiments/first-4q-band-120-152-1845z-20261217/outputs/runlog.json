@@ -1,0 +1,98 @@
+{
+ "purpose": "execution timeline (UTC 2026-12-17), from driverA-F logs and scan logs",
+ "runs": [
+  {
+   "log": "scan-9t-4e8.log",
+   "lines": []
+  },
+  {
+   "log": "scan-anchor.log",
+   "lines": []
+  },
+  {
+   "log": "driverA.log",
+   "lines": [
+    "Killed",
+    "Error: ENOENT: no such file or directory, open 'outputs/main-q120-s292.json'",
+    "code: 'ENOENT',",
+    "Killed",
+    "Error: ENOENT: no such file or directory, open 'outputs/main-q140-s280.json'",
+    "code: 'ENOENT',",
+    "Killed",
+    "Error: ENOENT: no such file or directory, open 'outputs/main-q132-s230.json'",
+    "code: 'ENOENT',",
+    "DRIVER_A_DONE"
+   ]
+  },
+  {
+   "log": "driverB.log",
+   "lines": [
+    "1: 0xe48c12 node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]",
+    "2: 0x1249780 v8::Utils::ReportOOMFailure(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [node]",
+    "3: 0x1249a57 v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [node]",
+    "Error: ENOENT: no such file or directory, open 'outputs/main-q144-s225.json'",
+    "code: 'ENOENT',",
+    "{\"q0\":152,\"s\":175,\"uxlo\":1,\"uxhi\":175,\"blocks\":8,\"pairs\":1918570142,\"survivors\":31695892,\"uniqueGLocalSum\":17875969,\"denomExactScans\":843517,\"circles\":14,\"uvFails\":0,\"secs\":42.5}",
+    "{\"q0\":152,\"s\":175,\"coverageOK\":true,\"pairs\":1918570142,\"survivors\":31695892,\"dupKeys\":0,\"dupConflicts\":0,\"circles5\":14,\"configs\":14,\"minSpan5\":175,\"verdict\":\"CONFIG_FOUND\"}",
+    "{\"q0\":128,\"s\":167,\"uxlo\":1,\"uxhi\":167,\"blocks\":8,\"pairs\":1592777246,\"survivors\":26397852,\"uniqueGLocalSum\":14611613,\"denomExactScans\":878831,\"circles\":27,\"uvFails\":0,\"secs\":36.6}",
+    "{\"q0\":128,\"s\":167,\"coverageOK\":true,\"pairs\":1592777246,\"survivors\":26397852,\"dupKeys\":0,\"dupConflicts\":0,\"circles5\":27,\"configs\":17,\"minSpan5\":167,\"verdict\":\"CONFIG_FOUND\"}",
+    "DRIVER_B_DONE"
+   ]
+  },
+  {
+   "log": "driverC.log",
+   "lines": [
+    "{\"q0\":136,\"s\":163,\"uxlo\":1,\"uxhi\":163,\"blocks\":8,\"pairs\":1446397478,\"survivors\":25877702,\"uniqueGLocalSum\":14375634,\"denomExactScans\":634661,\"circles\":19,\"uvFails\":0,\"secs\":91.5}",
+    "{\"q0\":136,\"s\":163,\"coverageOK\":true,\"pairs\":1446397478,\"survivors\":25877702,\"dupKeys\":0,\"dupConflicts\":0,\"circles5\":19,\"configs\":15,\"minSpan5\":163,\"verdict\":\"CONFIG_FOUND\"}",
+    "{\"q0\":148,\"s\":141,\"uxlo\":1,\"uxhi\":141,\"blocks\":8,\"pairs\":812883188,\"survivors\":14638931,\"uniqueGLocalSum\":7892562,\"denomExactScans\":444966,\"circles\":21,\"uvFails\":0,\"secs\":39.4}",
+    "{\"q0\":148,\"s\":141,\"coverageOK\":true,\"pairs\":812883188,\"survivors\":14638931,\"dupKeys\":0,\"dupConflicts\":0,\"circles5\":21,\"configs\":15,\"minSpan5\":141,\"verdict\":\"CONFIG_FOUND\"}",
+    "{\"q0\":124,\"s\":135,\"uxlo\":1,\"uxhi\":135,\"blocks\":8,\"pairs\":683938206,\"survivors\":13493426,\"uniqueGLocalSum\":7285051,\"denomExactScans\":454482,\"circles\":23,\"uvFails\":0,\"secs\":33.3}",
+    "{\"q0\":124,\"s\":135,\"coverageOK\":true,\"pairs\":683938206,\"survivors\":13493426,\"dupKeys\":0,\"dupConflicts\":0,\"circles5\":23,\"configs\":14,\"minSpan5\":135,\"verdict\":\"CONFIG_FOUND\"}",
+    "DRIVER_C_DONE"
+   ]
+  },
+  {
+   "log": "driverD.log",
+   "lines": [
+    "{\"q0\":132,\"s\":230,\"uxlo\":1,\"uxhi\":57,\"blocks\":8,\"pairs\":363307276,\"survivors\":13259521,\"uniqueGLocalSum\":6698449,\"denomExactScans\":107705,\"circles\":2,\"uvFails\":0,\"secs\":12.4}",
+    "{\"q0\":132,\"s\":230,\"uxlo\":58,\"uxhi\":115,\"blocks\":8,\"pairs\":1078417058,\"survivors\":19245713,\"uniqueGLocalSum\":10738851,\"denomExactScans\":201122,\"circles\":2,\"uvFails\":0,\"secs\":65.6}",
+    "{\"q0\":132,\"s\":230,\"uxlo\":116,\"uxhi\":172,\"blocks\":8,\"pairs\":1756353706,\"survivors\":21834460,\"uniqueGLocalSum\":12960909,\"denomExactScans\":252955,\"circles\":9,\"uvFails\":0,\"secs\":118.5}",
+    "{\"q0\":132,\"s\":230,\"uxlo\":173,\"uxhi\":230,\"blocks\":8,\"pairs\":2495912846,\"survivors\":24084902,\"uniqueGLocalSum\":15251867,\"denomExactScans\":293049,\"circles\":15,\"uvFails\":0,\"secs\":192.5}",
+    "{\"q0\":132,\"s\":230,\"coverageOK\":true,\"pairs\":5693990886,\"survivors\":78424596,\"dupKeys\":4,\"dupConflicts\":0,\"circles5\":24,\"configs\":17,\"minSpan5\":230,\"verdict\":\"CONFIG_FOUND\"}",
+    "{\"q0\":144,\"s\":225,\"uxlo\":1,\"uxhi\":56,\"blocks\":8,\"pairs\":335918672,\"survivors\":13475240,\"uniqueGLocalSum\":6851136,\"denomExactScans\":117788,\"circles\":4,\"uvFails\":0,\"secs\":25.4}",
+    "{\"q0\":144,\"s\":225,\"uxlo\":57,\"uxhi\":112,\"blocks\":8,\"pairs\":973763500,\"survivors\":19285905,\"uniqueGLocalSum\":10805152,\"denomExactScans\":219453,\"circles\":7,\"uvFails\":0,\"secs\":75.5}",
+    "{\"q0\":144,\"s\":225,\"uxlo\":113,\"uxhi\":168,\"blocks\":8,\"pairs\":1611622900,\"survivors\":22073145,\"uniqueGLocalSum\":13141531,\"denomExactScans\":277964,\"circles\":8,\"uvFails\":0,\"secs\":104}",
+    "{\"q0\":144,\"s\":225,\"uxlo\":169,\"uxhi\":225,\"blocks\":8,\"pairs\":2295441804,\"survivors\":24739325,\"uniqueGLocalSum\":15702279,\"denomExactScans\":326553,\"circles\":17,\"uvFails\":0,\"secs\":118.3}",
+    "{\"q0\":144,\"s\":225,\"coverageOK\":true,\"pairs\":5216746876,\"survivors\":79573615,\"dupKeys\":6,\"dupConflicts\":0,\"circles5\":30,\"configs\":14,\"minSpan5\":225,\"verdict\":\"CONFIG_FOUND\"}",
+    "DRIVER_D_DONE"
+   ]
+  },
+  {
+   "log": "driverE.log",
+   "lines": [
+    "{\"q0\":120,\"s\":292,\"uxlo\":1,\"uxhi\":73,\"blocks\":8,\"pairs\":949158180,\"survivors\":27046391,\"uniqueGLocalSum\":13474016,\"denomExactScans\":128824,\"circles\":4,\"uvFails\":0,\"secs\":78.3}",
+    "{\"q0\":120,\"s\":292,\"uxlo\":74,\"uxhi\":146,\"blocks\":8,\"pairs\":2772838892,\"survivors\":38259049,\"uniqueGLocalSum\":21000684,\"denomExactScans\":228878,\"circles\":8,\"uvFails\":0,\"secs\":156.2}",
+    "{\"q0\":120,\"s\":292,\"uxlo\":147,\"uxhi\":219,\"blocks\":8,\"pairs\":4596546572,\"survivors\":43258425,\"uniqueGLocalSum\":25321163,\"denomExactScans\":282339,\"circles\":9,\"uvFails\":0,\"secs\":261.2}",
+    "{\"q0\":120,\"s\":292,\"uxlo\":220,\"uxhi\":292,\"blocks\":8,\"pairs\":6420240836,\"survivors\":47591179,\"uniqueGLocalSum\":29810827,\"denomExactScans\":336526,\"circles\":22,\"uvFails\":0,\"secs\":259.1}",
+    "{\"q0\":120,\"s\":292,\"coverageOK\":true,\"pairs\":14738784480,\"survivors\":156155044,\"dupKeys\":7,\"dupConflicts\":0,\"circles5\":36,\"configs\":8,\"minSpan5\":292,\"verdict\":\"CONFIG_FOUND\"}",
+    "{\"q0\":140,\"s\":280,\"uxlo\":1,\"uxhi\":70,\"blocks\":8,\"pairs\":803952180,\"survivors\":22381110,\"uniqueGLocalSum\":11252003,\"denomExactScans\":173051,\"circles\":17,\"uvFails\":0,\"secs\":19.8}",
+    "{\"q0\":140,\"s\":280,\"uxlo\":71,\"uxhi\":140,\"blocks\":8,\"pairs\":2346052476,\"survivors\":31608148,\"uniqueGLocalSum\":17516904,\"denomExactScans\":307716,\"circles\":21,\"uvFails\":0,\"secs\":48.7}",
+    "{\"q0\":140,\"s\":280,\"uxlo\":141,\"uxhi\":210,\"blocks\":8,\"pairs\":3888174144,\"survivors\":36306877,\"uniqueGLocalSum\":21421147,\"denomExactScans\":384164,\"circles\":33,\"uvFails\":0,\"secs\":78.1}",
+    "{\"q0\":140,\"s\":280,\"uxlo\":211,\"uxhi\":280,\"blocks\":8,\"pairs\":5430290416,\"survivors\":39234007,\"uniqueGLocalSum\":24753695,\"denomExactScans\":447823,\"circles\":50,\"uvFails\":0,\"secs\":103.1}",
+    "{\"q0\":140,\"s\":280,\"coverageOK\":true,\"pairs\":12468469216,\"survivors\":129530142,\"dupKeys\":22,\"dupConflicts\":0,\"circles5\":99,\"configs\":47,\"minSpan5\":280,\"verdict\":\"CONFIG_FOUND\"}",
+    "DRIVER_E_DONE"
+   ]
+  },
+  {
+   "log": "driverF.log",
+   "lines": [
+    "{\"q0\":124,\"s\":134,\"uxlo\":1,\"uxhi\":134,\"blocks\":8,\"pairs\":664040230,\"survivors\":13166801,\"uniqueGLocalSum\":7111621,\"denomExactScans\":444662,\"circles\":17,\"uvFails\":0,\"secs\":15.1}",
+    "{\"q0\":124,\"s\":134,\"coverageOK\":true,\"pairs\":664040230,\"survivors\":13166801,\"dupKeys\":0,\"dupConflicts\":0,\"circles5\":17,\"configs\":0,\"minSpan5\":135,\"verdict\":\"NO_CONFIG\"}",
+    "{\"q0\":128,\"s\":166,\"uxlo\":1,\"uxhi\":166,\"blocks\":8,\"pairs\":1555185206,\"survivors\":26169267,\"uniqueGLocalSum\":14477189,\"denomExactScans\":869689,\"circles\":20,\"uvFails\":0,\"secs\":35.2}",
+    "{\"q0\":128,\"s\":166,\"coverageOK\":true,\"pairs\":1555185206,\"survivors\":26169267,\"dupKeys\":0,\"dupConflicts\":0,\"circles5\":20,\"configs\":0,\"minSpan5\":167,\"verdict\":\"NO_CONFIG\"}",
+    "{\"q0\":136,\"s\":162,\"uxlo\":1,\"uxhi\":162,\"blocks\":8,\"pairs\":1411434950,\"survivors\":25640298,\"uniqueGLocalSum\":14235185,\"denomExactScans\":627830,\"circles\":14,\"uvFails\":0,\"secs\":32.4}",
+    "{\"q0\":136,\"s\":162,\"coverageOK\":true,\"pairs\":1411434950,\"survivors\":25640298,\"dupKeys\":0,\"dupConflicts\":0,\"circles5\":14,\"configs\":0,\"minSpan5\":163,\"verdict\":\"NO_CONFIG\"}"
+   ]
+  }
+ ]
+}
