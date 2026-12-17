@@ -50,6 +50,7 @@
 
 - 第1回push（claim・8d7b645a）: 再構築・ゲート完了・phase A（1,203 split・cluster 5完全木・269412の1840z公刊record 500 splitと500/500 byte一致・mismatch 0）・worker 2本起動直前（22:38Z）。
 - 第2回push（22:48Z・進捗push 1）: **269414 doneCfrac 26.20%**（96 done slices・doneC=514,097,433,874・pendC=1,447,863,234,806・**cyclic 0**・不変式OK・leaves=33,366,276,324・closed=475,292,201・closedMultSum同値・nodes=123,868,678,052）。seed起点から+5.04pp（約9.5分）・実測合計~1.73e8 c/s（2 worker/1コアquota・2130zレーンの269412実測1.63e8と整合）。完走見積り: 残り73.79%に対し約2.3時間（~01:07Z）。出版: output/inc1-269414.jsonl（seedに含まれないrecord 48件〔split 25・done 23〕・25,621B・sha256 9247ff33…）。
+- 第3回push（23:08Z・進捗push 2）: **269414 doneCfrac 36.46%**（142 done slices・doneC=715,494,786,030・pendC=1,246,465,882,650・**cyclic 0**・不変式OK・leaves=47,471,869,540・closed=658,567,283・closedMultSum同値・nodes=178,440,644,850）。inc1起点から+10.26pp（約21分）・実測合計~1.59e8 c/s。完走見積り: 残り63.53%に対し約2.2時間（~01:20Z）。出版: output/inc2-269414.jsonl（inc1時点snapshot以降の新規record 92件〔split 46・done 46〕・49,215B・sha256 f4cae392…・inc1と素）。
 
 ## 開示
 
