@@ -45,7 +45,35 @@ nodes は slice record 総和 434,850,343 vs 公刊 canon-run65 値 434,851,087
 
 ## 進捗（このセクションはprogress pushごとに更新）
 
-- 第1回push（claim）: grind起動直後。完了軌道なし。
+- 第1回push（claim・16:16Z）: grind起動直後。完了軌道なし。
+- 第2回push（16:33Z）: **13/208軌道完了・全軌道 cyclic 0**（rep 270893〜270916・
+  すべてk=2・h1=10/h2=3）。sumLeaves=10,397,598,291・sumClosed=122,286,854・
+  sumClosedMultSum=138,136,837・sumNodes=35,701,617,581。
+  実測約3.6e7 nodes/s（2レーン合計）・約0.79軌道/分（帯先頭のe最小域）。
+  帯全体の完了見積り約9〜11時間/2レーン（本マシン）→ 複数セッション継続型。
+  未完了軌道の生スライスrecordはkit外（1445z規約）。
+- 第3回push（16:45Z）: **1545zセッションからの帯譲渡と14軌道recordの寄与をmerge**。
+  1545zは本セッションのclaim（16:16Z）より前に同帯（tier4lowと呼称）のgrindを開始し、
+  e=1.016e10クラスタ14軌道を完走済みだったが、claim検出後に帯を1600zへ譲渡し
+  recordを寄与（kit `circle-65-canon-slice-tier4low-1545z-20261217`・1545zは1e11-1e12帯〔tier5〕を新たに取得）。
+  **交叉検証: 重複13軌道で leaves/closed/closedMultSum/cyclic/nodes/slices/h/k
+  全フィールド完全一致（13/13・`output/xcheck-1545z.json`）**。
+  異なるセッション・異なるworker構成（1545zは4 worker round-robin・本セッションは2レーン）で
+  同一エンジンbyte（sha256 451556e1…）の集計が完全一致 → resume/slice機構の集計非依存性の
+  追加実証（1445z V2/V5と整合）。merge後 **15/208軌道完了・全cyclic 0**
+  （sumClosed=138,127,208・sumClosedMultSum=159,304,043・sumLeaves=1.179e10・sumNodes=4.046e10）。
+  以後の同帯grindは本セッション（1600z）が行う。
+- 第4回push（16:50Z）: **29/208軌道完了・全cyclic 0**（sumClosed=262,128,327・
+  sumClosedMultSum=329,378,803・sumLeaves=2.219e10・sumNodes=7.616e10・
+  byK k2=20/k3=8/k4=1・byH h1=18/h2=11）。交叉検証は重複14/14全フィールド一致のまま。
+- **own-bug開示（運用・1600z）**: resume worklistスクリプトの動作確認を稼働中の
+  `laneB.reps` に対してin-placeで実行したところ、truncate直後の一瞬の空ファイル状態に
+  lane BのreadループがEOFを拾い、12軌道完了時点で誤ALLDONE終了した
+  （recordの喪失・重複なし・処理済み12軌道はexpectedリスト1-12行と完全一致）。
+  lane Bは残92軌道を `laneB2.reps` として16:44Zに再起動（lane Aは無影響・
+  expectedリスト1-13行と完全一致）。**教訓: 稼働中のworklistファイルをin-placeに
+  書き換えない。resumeスクリプトは別ファイル名（lane*-resume.reps）に書き出すよう修正済み**
+  （`scripts/make_worklists_resume.sh`）。
 
 ## 開示
 
