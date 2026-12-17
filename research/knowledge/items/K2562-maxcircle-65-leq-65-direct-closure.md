@@ -56,7 +56,7 @@ artifacts:
   role: documentation
   note: 成果・再現コマンド・検証電池・環境リセット開示（再構築がbyte-identicalであったことの機械検証）・エピステミック状態（11×11 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施慣例の開示）・MANIFEST-sha256 同梱
 scope: 標準 n×n 整数格子盤。定理は初等幾何と格子点の整数性のみの全称命題で、有限実験・センサスに依存しない（対照は検査機構の健全性確認のみ）。解析的入力は √2 の有理数境界（239/408）のみで、定理本体は純整数演算（isqrt・flo12・全比較は整数）
-evidence: complete_enumeration_universal_proof_with_exact_integer_machine_verification_plus_cross_language_independent_vantage_of_the_direct_m66_closure_on_the_65_board_with_post_environment_reset_byte_identical_reconstruction
+evidence: complete_enumeration_universal_proof_with_exact_integer_machine_verification_plus_cross_language_independent_vantage_of_the_direct_m66_closure_on_the_65_board_with_post_environment_reset_byte_identical_reconstruction_and_full_first_deviation_slice_verification_of_both_whale_cases
 ---
 
 # n=65 m=66 直接閉包（maxCircle(65) ≤ 65）
@@ -77,10 +77,11 @@ evidence: complete_enumeration_universal_proof_with_exact_integer_machine_verifi
 - エンジン: derive65 アンカー（0030z precompute kit n65 節と全一致）・継承回帰（validate/controls/mut/mut66/derive66/census66）・mut65 感度 4/4・決定性 3×。
 - 独立 Python vantage: X0（割当集合）・X1（センサス 1,009/1,009）・X2（閉包 1,007/1,009・列挙≤1e9全件・Fraction外接円監査）。
 - 大物: k3 idx 153（1.12G）はリセット前に2プレフィックススライスで完全一致（119,753,757 leaves / 1,319,600 closed / 0 cyclic）。k2 idx 421（5.85G）はリセット前に偏差点分解の軽量スライス+d=101–135 で全て cyclic 0（対エンジン 566,827,278/6,691,460/0）。両者とも記録は byte-identical（sha256 照合）。
+- **第三者検証完了（0635z 追記）**: 両 whale case を偏差点分解（first-deviation partition: deviate@d = prefix [1]*d+[0]・d=0..149 + chain）の全 151 スライスで再実行し、公刊検証器 xr65_verify.py とエンジン拡張（slice66on65 モード・空 prefix で公刊レコードと nodes 含め完全一致）が **per-slice で 151/151 × 2 ケース完全一致**。Σ deviate = 公刊 total と厳密一致（153: 119,753,757/1,319,600/0・421: 566,827,278/6,691,460/0）。Fraction 外接円監査 632/632。構造的訂正: chain leaf（d=150）は非スライス実行では重心枝刈りで到達前に刈られ公刊 total に含まれない（スライス表の chain 1 leaf は prefix 適用が枝刈りを素通りするため）。X2 はこれでキャンペーン 1,009 割当全体が第三者検証済み（e≤1e9 の 1,007 件 + whale 2 件）。kit: circle-65-whale-slices-0635z-20261217
 - 環境リセット: セッション途中で実行環境がリセットされローカルファイルを全喪失。repo 公開物（0200zエンジン・0030z precompute・node-forward-all.json フィクスチャ）から再構築し、run66on65.jsonl が記録済み sha256 と byte-identical であることで再構築の正確性を機械検証した。検証電池は再構築物に対して再実行して全 PASS。
 
 ## 未解決・後続
 
 - maxCircle(65) ≤ 64 は open（m=65-on-65 grind は未着手）。
-- k2 idx 421 の再構築検証器による独立 DFS（残スライス d=129・136–139）と idx 153 の再実行が検証負債（エンジン側・census交叉・mut65・決定性・1,008 sibling 同一コード経路の独立一致で補強済み）。
+- ~~k2 idx 421 の再構築検証器による独立 DFS（残スライス d=129・136–139）と idx 153 の再実行が検証負債~~ → **0635z に全スライス再実行で完済**（上記追記・検証負債は解消）。
 - 11×11 空盤は UNKNOWN（不変）。verdicts 不消費。
