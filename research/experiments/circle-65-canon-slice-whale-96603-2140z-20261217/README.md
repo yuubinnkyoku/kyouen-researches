@@ -50,3 +50,8 @@
 - **11×11空盤はUNKNOWNのまま**。maxCircle(65)≤64 open。本キットは証明基盤のgrind進捗記録であり
   勝敗の断定要素を含まない。verdicts不消費。
 - 未完のwhaleレコードは証明値でない。完了時のみ集計（closed・closedMultSum・cyclic）を証明値として扱う。
+
+- 第3回push（22:2xZ・進捗push 2）: **96603 doneCfrac 54.40%**（+20.91pp from seed・2,328 done・
+  doneC=730,722,089,056・pendC=612,303,019,280・**cyclic 0**・不変式OK）。
+  newdones-96603.jsonl 更新（1,659 done・888,236B・push 1版をsupersede）。
+  実測平均~1.6e8 c/s（2 worker/1コアquota）。完走見積り残り約70分。
