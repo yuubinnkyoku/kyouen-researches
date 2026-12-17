@@ -62,6 +62,18 @@ e=1,961,960,668,680）を本セッションが引き継いでgrind継続する**
   thresh 1e10）を適用し、**cluster 5 DP分割木同一性（269412 vs 269414・1203/1203 slice・
   c0/c1 byte一致・不一致0）を機械確定**した（詳細はkit C addendum・
   `circle-65-slice-parallel-1840z-20261217/output/phaseA-whale-summary.json`）。
+- 第4回push（セッション締め・sandbox時計リセット後）: **269412 doneCfrac 22.82%**
+  （81 done slices・leaves=27,098,667,291・closed=396,489,355・closedMultSum=396,489,355・
+  **cyclic 0**・不変式OK）・**269414 doneCfrac 21.16%**（73 done slices・
+  leaves=26,230,549,408・closed=381,856,880・closedMultSum=381,856,880・**cyclic 0**・不変式OK）。
+  snapshot: whale-269412.jsonl 205,632B sha256 `8a1860ebd012290fc68417ff857ac46fb59b349d42c21f7a8adf98d6fc89bfd7`・
+  whale-269414.jsonl 198,579B sha256 `ebe0ec2569d48360b26d688ad141134faf443e0ce738a8caabefd4a60a950c42`。
+  resume起点から+8.90pp/+9.09pp。
+- **ETA（測定ベース・参考値）**: 無競合時の実測レートは約1.0e8 c/s（269412）・
+  約9e7 c/s（269414）。残り77.17%/78.83%に対し単純積算で**各4.5〜5.5時間の
+  grind**（毎時レーンのresumeで数セッション分割）。検証作業（phase A等）との
+  CPU競合下では5-6割に低下するため、実測値は変動する。並列化（kit C recipe）で
+  N coreならETA/N。
 
 ## 次回セッションへのresume手順
 

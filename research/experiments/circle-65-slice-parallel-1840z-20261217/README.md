@@ -125,3 +125,19 @@ c0/c1が全てbyte-identical（不一致0・片側のみ0・追加sliceも0）**
 - `output/phaseA-whale-summary.json` はこの追記を反映済み（sha256
   `7a458edd2d71f5ab95e5df0f555c79c74a1bf3c75c478cf2832130792860ef3c`・1,703B）。
   知識化は K2596（research/knowledge/items/）。
+
+### 追記2: 269416（未主張・空recordから）でも同一性確認 — cluster 5全4軌道確定
+
+未主張whale 269416（cluster 5・同一e・recordなし）に対し、**空recordからの
+fresh-start phase A**（`--out` 新規ファイル・thresh 1e10・`--only` 空ファイル・
+DPのみ・数秒）を適用した結果、**269412の分割木と1203/1203 sliceでc0/c1が全て
+byte-identical（不一致0・片側のみ0）**。これでcluster 5の全4軌道
+（269410・269412・269414・269416）のDP分割木同一性が確定。
+
+- 269416 fresh-start phase A後: 0 done・pendSlices=1204・pendC=e・不変式OK。
+  **269416は即grind可能な状態**（partition基盤は数秒で再生可能）。
+- fresh-start phase Aは事前grind不要なので、未着手のsame-e軌道は
+  「分割木の計算・検証」を一切共有元のgrindと独立に用意できる。
+- `output/phaseA-whale-summary.json` 更新（sha256
+  `0d1ca85992f2088e386288a6d2e7093d027f1fe994ad13c8911adf7924b98ea2`・1,908B）。
+  K2596の「269416未検証」は本追記で解消。
