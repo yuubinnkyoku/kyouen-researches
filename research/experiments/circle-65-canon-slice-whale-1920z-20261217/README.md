@@ -155,3 +155,14 @@ resume手順の標準化: 「公刊record取得 → 末尾LF確認 → なけれ
   m=65-on-65 grindの1軌道ぶんの確定値であり勝敗の断定要素を含まない。verdicts 不消費。
 - 未完のwhaleレコードは証明値でない（本キットの96599は完走済みのため証明値扱い）。
   resume記録（whale-*.jsonl）は生のままでpushする（1530z規約）。
+
+## 追加軌道着手: 269416（cluster 5・k2h1・e=1,961,960,668,680・fresh-start）
+
+- 96599完走・検証・出版後の同一セッション後半で着手。K2596の含意どおり
+  **fresh-start phase A（thresh 1e10・空record）で分割木1,203/1,203を即時生成**
+  （cluster 5の検証済み分割木と同数・e一致・`output/progress-269416.json`）。
+- 実行構成: phase A → partition 2分割（1,028作業葉・514/514）→ 2 worker
+  （`scripts/driver-269416.sh`・budget-ms 270000・1起動1呼び出し）。
+- 本キットのresume checkpoint出版規約どおり、経過に応じてrecord（<1MBなら全体・
+  超えるならdone increment）をpushする。threshは1840z系k2 whaleと同じ **1e10**。
+- 11×11空盤UNKNOWN不変・verdicts不消費。

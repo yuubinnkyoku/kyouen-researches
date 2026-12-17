@@ -110,3 +110,9 @@ sandbox時計ドリフトあり。時刻はGitHub commit時刻基準（sandbox�
   96599の完走recordが正確な残作業c値表として機能するため、96597のgrindは
   96599のrecordを--only分割の参考にできる（done被覆は転移しない）。
 - 64KB超ファイルのpushはread_fileページ分割連結が必須（own-bug③参照）。
+
+## 成果④: 269416着手（21:16Z・96599完走後の同一セッション）
+
+- cluster 5最後の未着手whale・分割木検証済み（K2596）・fresh-start。
+  phase A: split木1,203・e=1,961,960,668,680一致・作業葉1,028（514/514で2 worker起動）。
+  thresh 1e10（1840z系k2 whale規約）。
