@@ -338,10 +338,18 @@ def gate_census():
     gate("CENSUS/f2_three_three_is_excluded_by_the_conic_condition",
          full["(3, 3)"]["no_three_collinear"] == 28 and
          full["(3, 3)"]["general_position"] == 0, full["(3, 3)"])
+    f4 = census.f4_witnesses()
+    gate("CENSUS/f4_all_eleven_types_have_a_witness",
+         all(f4.values()) and len(f4) == 11,
+         {k: v for k, v in f4.items() if not v} or "all 11")
+    gate("CENSUS/f4_contrasts_with_f2_where_four_are_missing",
+         sum(1 for v in full.values() if v["general_position"] > 0) == 7 and all(f4.values()),
+         {"f2_realisable": 7, "f4_realisable": 11})
     gate("CENSUS/f2_the_4_2_exclusion_is_exhaustive_not_sampled",
          types["(4, 2)"]["sets"] == 441 and types["(4, 2)"]["no_three_collinear"] == 84,
          types["(4, 2)"])
     return {"f2_sixer_table_full": full, "f2_sixer_table": table,
+            "f4_witnesses_all_eleven": f4,
             "witness_terms": w["terms"], "counts": w["counts"], "t_sequence": taus,
             "singular_points": w["singular_points"], "class": cls,
             "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3"}

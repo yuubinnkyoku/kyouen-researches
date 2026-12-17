@@ -342,3 +342,13 @@ def sixer_table_f2_full():
         out[str(lam)] = {"sets": total, "no_three_collinear": nocoll, "general_position": gp}
     _FULL_TABLE.update(out)
     return out
+
+
+def f4_witnesses(q=4):
+    """A general-position configuration for every S6 type over F_4 (existence only)."""
+    import orbits as orbmod
+    out = {}
+    for lam in S6_TYPES:
+        rec = orbmod.realise(lam, q=q, seed=9)
+        out[str(lam)] = bool(rec)
+    return out

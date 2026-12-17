@@ -115,6 +115,19 @@
     "sets": 679
    }
   },
+  "f4_witnesses_all_eleven": {
+   "(1, 1, 1, 1, 1, 1)": true,
+   "(2, 1, 1, 1, 1)": true,
+   "(2, 2, 1, 1)": true,
+   "(2, 2, 2)": true,
+   "(3, 1, 1, 1)": true,
+   "(3, 2, 1)": true,
+   "(3, 3)": true,
+   "(4, 1, 1)": true,
+   "(4, 2)": true,
+   "(5, 1)": true,
+   "(6,)": true
+  },
   "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3",
   "singular_points": {
    "16": null,
@@ -1568,6 +1581,19 @@
    "ok": true
   },
   {
+   "detail": "all 11",
+   "gate": "CENSUS/f4_all_eleven_types_have_a_witness",
+   "ok": true
+  },
+  {
+   "detail": {
+    "f2_realisable": 7,
+    "f4_realisable": 11
+   },
+   "gate": "CENSUS/f4_contrasts_with_f2_where_four_are_missing",
+   "ok": true
+  },
+  {
    "detail": {
     "general_position": 0,
     "no_three_collinear": 84,
@@ -1578,7 +1604,7 @@
   }
  ],
  "gates_failed": 0,
- "gates_total": 93,
+ "gates_total": 95,
  "incidence": {
   "collision": [
    {

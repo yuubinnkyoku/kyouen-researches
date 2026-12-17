@@ -342,6 +342,11 @@ class F2SixerTableTests(unittest.TestCase):
         self.assertEqual(full["(3, 3)"]["no_three_collinear"], 28)
         self.assertEqual(full["(3, 3)"]["general_position"], 0)
 
+    def test_every_type_has_a_witness_over_F4(self):
+        w = census.f4_witnesses()
+        self.assertEqual(len(w), 11)
+        self.assertTrue(all(w.values()), {k: v for k, v in w.items() if not v})
+
     def test_three_types_do_admit_general_position(self):
         positive = {k: v["general_position"] for k, v in self.t.items()
                     if v["general_position"] > 0}
