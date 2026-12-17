@@ -73,6 +73,9 @@ artifacts:
 - path: research/experiments/circle-65-canon-grind-tier2-1130z-20261217/REGENERABLE-sha256
   role: data
   note: run65-out.jsonl（70,541行・sha256 0ab75057...）ほかkit外再生成ファイルのsha256参照
+- path: research/experiments/circle-65-canon-grind-tier2-xcheck-1100z-20261217/README.md
+  role: documentation
+  note: 並走1100zセッションによる第三者交叉検証kit（run65-out.jsonl sha256一致・compact2全行同一36,740/36,740・独立選択スポット12/12・別rep決定性3/3・MANIFEST-sha256付き・scripts 2・output 7）
 scope: 標準65×65整数格子盤のm=65-on-65 direction-pinned閉包ワークロードのうちXR2計数e≤1e9の割当（D4軌道代表で70,541/71,571軌道）。tier-3+（e>1e9・1,030軌道・whale 46軌道含む）は未着手。maxCircle(65)<=64 は open、11×11空盤は UNKNOWN 不変
 evidence: deterministic_resume_from_published_certificate_with_prefix_check_12_case_stratified_spot_battery_direct_vs_canonical_agreement_and_byte_identical_determinism_spots
 ---
@@ -126,3 +129,31 @@ whale>1e12: 46。低域（1e9-2e9）は275秒窓で継続可能（次frontier re
 e=1,042,012,900）。高域・whaleはcanon-slice65（DP計数駆動適応スライス）または
 構造的改善が先決（sumE比でtier-1の約2万倍）。
 **11×11空盤は UNKNOWN 不変**。maxCircle(65)≤64 は open。
+
+## 第三者交叉検証（1100zセッション・並走）
+
+1100z長期レーンセッションが同じ0930z公刊resume証書から独立にgrindを再開し、
+tier-2残り506軌道を8窓（275秒・attempted 99/91/75/65/55/50/50/21・ABORT 0）で
+完走した結果、本item（1130z）と完全に一致した。1130zのresume証書・compact2が
+正本であり、1100zの成果は第三者交叉検証として位置づける（0315z慣例。
+1100zが採番しかけた新規K item草案は破棄）。
+
+1. **run65-out.jsonl（70,541行）がbyte-identical**: sha256
+   `0ab7505716524c5329ed4390b58b1591404d53d516e805b99f91b78091893a83` が
+   REGENERABLE-sha256記載値と一致。506軌道の新規レコード（leaves・nodes含む
+   全フィールド）が両実行で同一。
+2. **compact表全行同一**: 公刊grindcompact2（36,740行）と「0930z compact
+   36,234行 + 1100z delta 506行」のunionが36,740/36,740行で {i,c,m,l}
+   完全一致（allIdentical true・valueDiffs 0）。集計一致
+   （sumClosed 623,673,145・sumClosedMultSum 651,560,467・cyclic 0）。
+3. **直接対正準スポット12/12**: 選択基準は本itemのcanon-spot65t2（e階層
+   ストローク）と独立（tier-2 e最小10件 + LCG無作為2件）。direct
+   runCasePruned の closed が正準 closedMultSum と厳密一致・cyclic一致。
+4. **決定性スポット3/3 byte-identical**: 1100zは rep 275362/274136/273495
+   （本itemは 101233/274355/992 で別rep）。独立再実行でrecord全フィールド一致。
+
+検証キット: research/experiments/circle-65-canon-grind-tier2-xcheck-1100z-20261217/
+（README・MANIFEST-sha256・scripts 2・output 7）。回帰ゲートも独立に再確認
+（canon-validate66on65 1009/1009・sumClosedMultSum 10,994,600・census再生成
+sha256一致・plan再生成71,571軌道一致・resume再構築 attempted=0）。
+11×11空盤は UNKNOWN 不変。maxCircle(65)≤64 は open。
