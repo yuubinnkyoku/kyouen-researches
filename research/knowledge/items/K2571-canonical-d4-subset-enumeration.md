@@ -45,7 +45,7 @@ artifacts:
 - path: research/experiments/circle-65-canon-enum-0830z-20261217/output/canon-bench.json
   role: measurement
   note: 測定値（決定性対象外）。net 4.56x/4.65x/4.38x・closedAgree全true
-scope: 標準65×65整数格子盤のdirection-pinned閉包ワークロード（m=66-on-65全1,009割当での全検証、m=65-on-65用道具群実装）。grind本体（軌道代表処理）は未着手。maxCircle(65)<=64 は open、11×11空盤は UNKNOWN 不変
+scope: 標準65×65整数格子盤のdirection-pinned閉包ワークロード（m=66-on-65全1,009割当での全検証、m=65-on-65用道具群実装）。grind本体はtier 1（e≤1e8・69,329軌道）が0915zセッションで完走（K2574）、tier 2/3は未着手。maxCircle(65)<=64 は open、11×11空盤は UNKNOWN 不変
 evidence: full_implementation_with_four_gate_validation_selftest_seteq_mut_battery_1009_row_exact_match_against_published_table_and_measured_net_speedup
 ---
 
@@ -99,5 +99,5 @@ selftest/mut/validate は2回実行で byte-identical（決定性確認済み）
 旧実装（2026-12-17 0830z セッション前半）は検証途中でサンドボックスリセット
 （プロジェクト史上4回目）により喪失した。本項は仕様とバグ知識を引き継いだ
 再実装であり、検証電池は同等以上の強度で再構成した。ベンチ net は旧実測 3.43x
-を上回る 4.38〜4.65x。grind 本体は未着手（maxCircle(65)<=64 は open）。
+を上回る 4.38〜4.65x。grind 本体は tier 1（e≤1e8・69,329軌道・cyclic 0）が 0915z セッションで完走（K2574・0830z喪失実績の数値完全一致再現）。tier 2/3 は未着手（maxCircle(65)<=64 は open）。
 **11×11 空盤は UNKNOWN 不変**。
