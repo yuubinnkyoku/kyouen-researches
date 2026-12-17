@@ -1,7 +1,7 @@
 rep	k	size	h	e	claim	bestRecordKit	doneCfrac	cyclic	orbitComplete	note
 96597	3	4	2	1343013188128	1430z	1430z	35.98*	0	NO	* per 1430z push2 commit claim; 1,096,424B record exceeds get_file_contents display limit this session, not independently re-audited
-96599	3	2	4	1343013188128	1500z(claim)/1430z(record)	1430z	34.65	0	NO	
-269442	2	4	2	1343020270392	1500z(claim only, never started)					no published record (1500z claim never started)
+96599	3	2	4	1343013188128	1920z (verified)	1920z	100	0	YES	completed from 1430z seed resume (34.65%); full record 3,772,027B sha256 5a939da17f49211a0f302eb0d62d4f11a8ecbe080ccba771caa799d43b815293; 16/16 byte xcheck + independent sum (1920z completion-verification.json); supersedes 1500z truncate claim
+269442	2	4	2	1343020270392	1500z(claim only, never started)					no published record (1500z claim never started); fresh phase-A split tree generated 1920z (890 splits, cluster-1 same-e identity verified) — ready for immediate grind
 269443	2	8	1	1343020270392	1430z	1430z	1.68	0	NO	
 269445	2	4	2	1343020270392	unclaimed					
 269450	2	8	1	1343020270392	unclaimed					
