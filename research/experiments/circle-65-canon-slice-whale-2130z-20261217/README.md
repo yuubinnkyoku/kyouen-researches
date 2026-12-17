@@ -60,6 +60,17 @@
   完走見積り: 残り52.13%に対し約1.75時間（~00:08Z）。
   出版: `output/inc4-269412.jsonl`（inc3時点以降の新規record 48件・27,278B・
   sha256 `c97a461073c01ca1988ef80916ec52c21a31f112e24ad53198646403cbfe5d4d`・inc3と素）。
+- 第5回push（22:58Z）: **環境リセット発生と復旧**（~22:35Z・作業dir喪失・9回目のリセット）。
+  公刊blob（seed+inc1..inc4）から再構築: engine/census/plan65全SHA一致（census 8df102ba…・
+  plan65 08ae539a…）・merged record 1,603 records・**progress65全桁リセット前snap4と一致**
+  （395 done・47.86%・pendC 1,022,857,017,237・cyclic 0・不変式OK）。
+  **証明値損失ゼロ**（損失=未出版grind約9分分のみ）。worker 2本を22:41Zに再起動
+  （partition 638葉→319/319）。復旧後実測~1.66e8 c/s。
+  **269412 doneCfrac 56.51%**（433 done slices・doneC=1,108,835,159,761・pendC=853,125,508,919・
+  **cyclic 0**・不変式OK・leaves=71,346,278,942・closed=974,765,739・nodes=269,644,034,209）。
+  完走見積り: 残り43.48%に対し約1.4時間（~00:23Z）。
+  出版: `output/inc5-269412.jsonl`（inc4時点以降の新規record 38件・21,499B・
+  sha256 `b1e62a343a9f49d1c10dfa7946fc64cf280632566cc51072f294e2d1fa49b183`・inc4と素）。
 
 ## 出版形式
 
