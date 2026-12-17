@@ -82,3 +82,21 @@ e=1,961,960,668,680）を本セッションが引き継いでgrind継続する**
   証明値として扱う。
 - resume記録（whale-*.jsonl）は生のままでpushする（1530z規約・compact化は
   progress65.jsのsplitMap会計と非互換のため不採用）。
+
+## アドエンダム: 部分書き込み（crash）に対するresume安全性の機械検証
+
+環境リセットでプロセスがrecord追記途中に死んでも、resume経路が壊れないことを
+コード精査+実機確認で確定した（本日7回の環境リセット発生を受けた運転上の重要性）。
+
+- engine（canon65.js canon-slice65）のrecord読み込みは `try { JSON.parse } catch { continue }`
+  で、途中で切れた最終行を安全にskipし該当sliceを再計算する（dpCountは決定的）。
+- progress65.jsも同じtry/catch skipで、部分行があっても誤ったVIOLATIONを出さない
+  （欠落sliceはpending側に計上され doneC+pendC==e は常にOK）。
+- 実機検証: 実recordの100KB prefix + 途中切断done行に対し
+  (a) progress65: 不変式OK・crashなし (b) engine resume（budget 3s）: 正常再開・
+  2 slices完了・crashなし。
+- 損失はbounded re-work（飛行中の1 sliceまで）。理論上の残余リスクは
+  「部分行+次の追記が連結して1行になり両recordが失われる」場合のみで、
+  これも同様にbounded（会計の誤りは生じない・parse失敗行は集計から除外される）。
+- したがって毎時セッションのresume手順は、record末尾の完全性を事前検査せずに
+  そのまま `grind_driver.sh` で再開してよい（progress65の不変式検査は推奨どおり実施）。

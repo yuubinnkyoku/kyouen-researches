@@ -119,3 +119,14 @@
   候補・同一e⟹同一t-structureの形式的証明はopenと明記。
 - kit C README・MANIFESTに追記、phaseA-whale-summary.json更新
   （sha256 7a458edd…・1,703B・verifiedOrbits 3軌道）。
+
+## 成果⑦: crash（部分書き込み）に対するresume安全性の機械検証
+
+- 環境リセット（本日7回発生・1800zレーン報告）でプロセスがrecord追記途中に死んだ
+  場合のresume安全性をコード精査+実機確認で確定:
+  engine・progress65ともrecord読み込みはtry/catch skipで部分行に安全。
+  欠落sliceはpending側に計上され不変式は常にOK・誤ったVIOLATIONを出さない。
+- 実機検証: 100KB prefix+途中切断done行のrecordで
+  (a) progress65: 不変式OK・crashなし (b) engine resume: 正常再開・2 slices完了。
+- 損失はbounded re-work（飛行中1 sliceまで）。毎時resume手順は事前検査なしで
+  grind_driver.sh再開でよいことをkit A READMEに明記。
