@@ -88,3 +88,26 @@ K2576 番号の被りなし（全 repo 検索で 0 件）。
 
 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
 （repo checkout なし・慣例開示）・PC 到達不可（scheduled task）。
+
+## 続報（1030z 後半・runF）: 2||q0≤98 完全化 + 偶数帯新 loophole 3 本
+
+Phase 1 出版（パート1..3/3・dc236840）後、runF で補完走査を実施:
+
+- 残り 4 分母 {70, 86, 90, 98} はすべて非 loophole
+  （minM == witness == 2·minM(k)・ncut5==first）。2||q0 ≤ 98 の
+  分類が 25/25 機械確定（非 loophole 21・loophole {46,78,82}・
+  minM 例外 {30}・倍加最小性 24/25）。
+- 偶数帯の予算内 7 本 {102, 106, 110, 114, 118, 122, 134} の
+  loophole 判定で **新 loophole 3 本 {102, 106, 122}** を発見
+  （非 loophole 4 本）。3 本とも倍加最小性は成立（minM=2·minM(k)）
+  だが倍加像類が first 不達成で、より大きい源類の像が勝つ:
+  102 は源 51 の落ちこぼれ類の像（39→78 型の第 2 例）・
+  106 は loophole 源 53 の第 3 類の像（M* の像も敗北）・
+  122 は源 61 の同点 2 witness の像の優劣分離。
+- 倍加最小性の支持は 31/32 に強化。
+- キットに runF_completion.py + outF-completion-{small,band}.json を
+  追加し README にアドエンダム、K2576 に ADDENDUM alias +
+  アドエンダム本文を追記して再出版。
+
+残り 18 本の偶数帯（winM 5.7e7..4.9e8）は次回候補（走査の
+分割実行か高速化が必要）。
