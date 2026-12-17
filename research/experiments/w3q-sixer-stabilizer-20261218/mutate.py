@@ -8,7 +8,10 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-FILES = ("run.py", "sixer.py", "shapes.py", "orbits.py", "determine.py", "incidence.py", "census.py", "test_sixer.py")
+FILES = ("run.py", "sixer.py", "shapes.py", "orbits.py", "determine.py", "incidence.py",
+         "census.py", "construct.py", "exact_smooth.py", "smooth_on_surface.py",
+         "singularity.py", "stats.py", "ledger.py", "targeted.py", "char3_reduction.py",
+         "sweep_f2.py", "test_sixer.py")
 
 MUTANTS = [
     # NOTE: "meet == 1" (inverting skewness) turns the sixers into 6-cliques of the meet
@@ -68,8 +71,8 @@ def main():
     try:
         for name in FILES:
             shutil.copy2(os.path.join(HERE, name), os.path.join(control_dir, name))
-        os.makedirs(os.path.join(control_dir, "output"), exist_ok=True)
-        shutil.copy2(os.path.join(OUT, "model.json"), os.path.join(control_dir, "output", "model.json"))
+        
+        shutil.copytree(OUT, os.path.join(control_dir, "output"))
         ok, out = run_suite(control_dir)
         control_passed = ok
         print("control passed:", control_passed)
@@ -87,8 +90,8 @@ def main():
         try:
             for f in FILES:
                 shutil.copy2(os.path.join(HERE, f), os.path.join(work, f))
-            os.makedirs(os.path.join(work, "output"), exist_ok=True)
-            shutil.copy2(os.path.join(OUT, "model.json"), os.path.join(work, "output", "model.json"))
+            
+            shutil.copytree(OUT, os.path.join(work, "output"))
             path = os.path.join(work, fname)
             with open(path, encoding="utf-8") as fh:
                 text = fh.read()
