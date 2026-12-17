@@ -1,0 +1,64 @@
+{
+ "mode": "canon-mut",
+ "checks": 8,
+ "fail": 0,
+ "allPass": true,
+ "results": [
+  {
+   "name": "MUT-CANON-BASE-idx11",
+   "case": "n66on65-idx11",
+   "multSum": 360,
+   "cyclic": 0,
+   "err": null,
+   "expect": "BASE",
+   "verdict": "MISS",
+   "pass": true
+  },
+  {
+   "name": "MUT-CANON-BASE-n70k4",
+   "case": "n70-k4",
+   "multSum": 4,
+   "cyclic": 0,
+   "err": null,
+   "expect": "BASE",
+   "verdict": "MISS",
+   "pass": true
+  },
+  {
+   "name": "MUT-DROPG",
+   "expect": "KILL",
+   "verdict": "DETECTED",
+   "pass": true
+  },
+  {
+   "name": "MUT-PERMSWAP",
+   "expect": "BENIGN",
+   "verdict": "BENIGN",
+   "pass": true
+  },
+  {
+   "name": "MUT-OFFBYONE",
+   "expect": "NOT-DETECTED (empirical: position-0 pair comparison non-contributory in battery cases)",
+   "verdict": "NOT-DETECTED",
+   "pass": true
+  },
+  {
+   "name": "MUT-PERMCORRUPT",
+   "expect": "NOT-DETECTED (empirical: tail-position corruption never hosts the first diff in battery cases)",
+   "verdict": "NOT-DETECTED",
+   "pass": true
+  },
+  {
+   "name": "MUT-MULTSTAB",
+   "expect": "KILL",
+   "verdict": "DETECTED",
+   "pass": true
+  },
+  {
+   "name": "MUT-POS-N4M8",
+   "expect": "POS",
+   "verdict": "PASS",
+   "pass": true
+  }
+ ]
+}
