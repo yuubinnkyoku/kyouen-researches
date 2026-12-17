@@ -1,11 +1,11 @@
 {
  "control_passed": true,
- "count": 8,
- "killed": 8,
+ "count": 10,
+ "killed": 10,
  "mutants": [
   {
    "detail": "ERROR: test_t_equals_fixed_plus_one (test_sixer.CharacterTests.test_t_equals_fixed_plus_one)",
-   "name": "skewness test inverted",
+   "name": "skewness test never matches",
    "verdict": "killed"
   },
   {
@@ -41,6 +41,16 @@
   {
    "detail": "ERROR: setUpClass (test_sixer.DetermineTests)",
    "name": "power sums stop after three terms",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: setUpClass (test_sixer.IncidenceTests)",
+   "name": "tritangent planes use skew instead of meeting pairs",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_all_four_counts_leave_exactly_one_pair (test_sixer.IncidenceTests.test_all_four_counts_leave_exactly_one_pair)",
+   "name": "fixed object test uses any instead of all",
    "verdict": "killed"
   }
  ],

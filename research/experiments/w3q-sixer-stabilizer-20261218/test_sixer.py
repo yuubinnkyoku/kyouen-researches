@@ -8,6 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 import run as harness  # noqa: E402
 import e6  # noqa: E402
 import determine  # noqa: E402
+import incidence  # noqa: E402
 import orbits  # noqa: E402
 import shapes  # noqa: E402
 import sixer  # noqa: E402
@@ -214,6 +215,63 @@ class DetermineTests(unittest.TestCase):
         pair = self.out["three_term_collision"]["classes"]
         self.assertEqual(len(pair), 2)
         self.assertEqual(sorted(c["t4"] for c in pair), [-1, 7])
+
+
+class IncidenceTests(unittest.TestCase):
+    """The classical counts are class functions, but they do not pin the class."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = incidence.analyse()
+        cls.rows = cls.data["rows"]
+
+    def test_totals_of_the_combinatorial_structures(self):
+        self.assertEqual(self.data["planes_total"], 45)
+        self.assertEqual(self.data["sixers_total"], 72)
+        self.assertEqual(self.data["double_sixes_total"], 36)
+
+    def test_identity_fixes_every_structure(self):
+        ident = [r for r in self.rows if r["order"] == 1][0]
+        self.assertEqual((ident["lines"], ident["planes"], ident["sixers"],
+                          ident["double_sixes"]), (27, 45, 72, 36))
+
+    def test_plane_count_is_finer_than_the_point_count(self):
+        self.assertGreater(len({r["planes"] for r in self.rows}),
+                           len({r["trace"] for r in self.rows}))
+
+    def test_all_four_counts_leave_exactly_one_pair(self):
+        groups = {}
+        for r in self.rows:
+            groups.setdefault((r["lines"], r["planes"], r["sixers"],
+                               r["double_sixes"]), []).append(r)
+        coll = [g for g in groups.values() if len(g) > 1]
+        self.assertEqual(len(coll), 1)
+        self.assertEqual(sorted(r["order"] for r in coll[0]), [6, 12])
+        self.assertEqual(sorted(r["trace"] for r in coll[0]), [0, 2])
+
+    def test_plane_action_alone_leaves_a_different_pair(self):
+        pa = incidence.separation_multi(self.rows, ["plane_cycle_type"])
+        self.assertEqual(pa, 24)
+        groups = {}
+        for r in self.rows:
+            groups.setdefault(tuple(r["plane_cycle_type"]), []).append(r)
+        coll = [g for g in groups.values() if len(g) > 1]
+        self.assertEqual(len(coll), 1)
+        self.assertEqual(sorted(r["trace"] for r in coll[0]), [-1, 3])
+
+    def test_plane_action_plus_the_line_count_separates_all(self):
+        self.assertEqual(
+            incidence.separation_multi(self.rows, ["plane_cycle_type", "lines"]), 25)
+        self.assertEqual(
+            incidence.separation_multi(self.rows, ["plane_cycle_type", "double_sixes"]), 25)
+
+    def test_plane_action_plus_the_plane_count_is_still_short(self):
+        self.assertEqual(
+            incidence.separation_multi(self.rows, ["plane_cycle_type", "planes"]), 24)
+
+    def test_no_single_count_separates_all(self):
+        for key in ("lines", "planes", "sixers", "double_sixes"):
+            self.assertLess(incidence.separation(self.rows, [key]), 25)
 
 
 class ArtifactTests(unittest.TestCase):

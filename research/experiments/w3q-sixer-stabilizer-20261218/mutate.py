@@ -8,11 +8,14 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
-FILES = ("run.py", "sixer.py", "shapes.py", "orbits.py", "determine.py", "test_sixer.py")
+FILES = ("run.py", "sixer.py", "shapes.py", "orbits.py", "determine.py", "incidence.py", "test_sixer.py")
 
 MUTANTS = [
-    ("skewness test inverted", "sixer.py",
-     "    return meet[i][j] == 0", "    return meet[i][j] == 1"),
+    # NOTE: "meet == 1" (inverting skewness) turns the sixers into 6-cliques of the meet
+    # graph and makes double_sixes quadratic in a large set, so the suite runs for many
+    # minutes.  "meet == 2" is the same idea (no pair is skew) and stays cheap.
+    ("skewness test never matches", "sixer.py",
+     "    return meet[i][j] == 0", "    return meet[i][j] == 2"),
     # this is the bug that actually happened while building the round: the classical
     # double six meets all but one, not exactly one, so the wrong rule gives 0 double sixes
     ("double six matching rule uses 'exactly one' instead of 'all but one'", "sixer.py",
@@ -32,6 +35,11 @@ MUTANTS = [
      "    return shapes.normalise(F, tuple(F.pow(c, F.q) for c in P))"),
     ("power sums stop after three terms", "determine.py",
      "        ps = power_sums(rep, 7, oracle)", "        ps = power_sums(rep, 3, oracle)"),
+    ("tritangent planes use skew instead of meeting pairs", "incidence.py",
+     "                if meet[i][k] == 1 and meet[j][k] == 1:",
+     "                if meet[i][k] == 0 and meet[j][k] == 0:"),
+    ("fixed object test uses any instead of all", "incidence.py",
+     "        if all(perm[x] in o for x in o):", "        if any(perm[x] in o for x in o):"),
 ]
 
 

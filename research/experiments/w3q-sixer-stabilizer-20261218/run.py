@@ -17,6 +17,7 @@ for path in (R131, HERE):
     sys.path.insert(0, path)
 
 import e6  # noqa: E402
+import incidence  # noqa: E402
 import orbits  # noqa: E402
 import shapes  # noqa: E402
 import sixer  # noqa: E402
@@ -200,6 +201,88 @@ def gate_orbits(rows):
                     "cycle_type_on_27_lines": r["cycle_type_on_27_lines"],
                     "points": r["points"]})
     return out
+
+
+def gate_incidence(meet):
+    """Do the classical enumerative counts see the Frobenius class?
+
+    The 27 lines, 45 tritangent planes (= GQ(2,4) lines), 72 sixers and 36 double sixes are
+    combinatorial structures on the same 27 points; the fixed-object counts are the rational
+    counts of a surface with that class.  The answer is quantitatively negative.
+    """
+    data = incidence.analyse()
+    rows = data["rows"]
+    planes = incidence.tritangent_planes(meet)
+    gate("INCIDENCE/fortyfive_tritangent_planes", len(planes) == 45, len(planes))
+    per_line = [sum(1 for pl in planes if i in pl) for i in range(27)]
+    gate("INCIDENCE/each_line_lies_in_five_planes", set(per_line) == {5}, sorted(set(per_line)))
+    per_edge = {}
+    for pl in planes:
+        for a in pl:
+            for b in pl:
+                if a < b:
+                    per_edge[(a, b)] = per_edge.get((a, b), 0) + 1
+    gate("INCIDENCE/every_meeting_pair_lies_in_one_plane",
+         set(per_edge.values()) == {1}, sorted(set(per_edge.values())))
+    gate("INCIDENCE/seventy_two_sixers_and_thirty_six_double_sixes",
+         data["sixers_total"] == 72 and data["double_sixes_total"] == 36,
+         (data["sixers_total"], data["double_sixes_total"]))
+    ident = [r for r in rows if r["order"] == 1][0]
+    gate("INCIDENCE/identity_fixes_everything",
+         (ident["lines"], ident["planes"], ident["sixers"], ident["double_sixes"]) ==
+         (27, 45, 72, 36), ident)
+    n_planes = len({r["planes"] for r in rows})
+    n_trace = len({r["trace"] for r in rows})
+    gate("INCIDENCE/plane_count_sees_more_than_the_point_count",
+         n_planes > n_trace, {"distinct_planes": n_planes, "distinct_t": n_trace})
+    singles = max(incidence.separation(rows, [k])
+                  for k in ("lines", "planes", "sixers", "double_sixes"))
+    gate("INCIDENCE/no_single_count_separates_all_25", singles < 25, singles)
+    best = incidence.separation(rows, ("lines", "planes", "sixers", "double_sixes"))
+    gate("INCIDENCE/all_four_counts_still_separate_only_24", best == 24, best)
+    three = incidence.separation(rows, ("lines", "planes", "double_sixes"))
+    gate("INCIDENCE/double_sixes_add_nothing_to_lines_and_planes", three == best,
+         {"three": three, "four": best})
+    groups = {}
+    for r in rows:
+        key = (r["lines"], r["planes"], r["sixers"], r["double_sixes"])
+        groups.setdefault(key, []).append(r)
+    coll = [g for g in groups.values() if len(g) > 1]
+    gate("INCIDENCE/one_collision_survives_all_counts", len(coll) == 1 and len(coll[0]) == 2,
+         [len(g) for g in coll])
+    pair = sorted(coll[0], key=lambda r: r["order"]) if coll else []
+    gate("INCIDENCE/collision_is_order_6_versus_order_12",
+         [r["order"] for r in pair] == [6, 12] and [r["trace"] for r in pair] == [2, 0],
+         [(r["order"], r["trace"], r["size"]) for r in pair])
+    pa = incidence.separation_multi(rows, ["plane_cycle_type"])
+    gate("INCIDENCE/plane_action_alone_separates_24", pa == 24, pa)
+    action_groups = {}
+    for r in rows:
+        action_groups.setdefault(tuple(r["plane_cycle_type"]), []).append(r)
+    action_coll = [g for g in action_groups.values() if len(g) > 1]
+    gate("INCIDENCE/plane_action_collision_is_two_order_4_classes",
+         len(action_coll) == 1 and [x["order"] for x in action_coll[0]] == [4, 4] and
+         sorted(x["trace"] for x in action_coll[0]) == [-1, 3],
+         [(x["order"], x["trace"]) for x in action_coll[0]] if action_coll else [])
+    count_pairs = {(r["order"], r["trace"]) for g in coll for r in g}
+    action_pairs = {(r["order"], r["trace"]) for g in action_coll for r in g}
+    gate("INCIDENCE/the_two_invariants_collide_on_different_pairs",
+         not (count_pairs & action_pairs), {"counts": sorted(count_pairs),
+                                            "action": sorted(action_pairs)})
+    plus_lines = incidence.separation_multi(rows, ["plane_cycle_type", "lines"])
+    plus_dbl = incidence.separation_multi(rows, ["plane_cycle_type", "double_sixes"])
+    plus_planes = incidence.separation_multi(rows, ["plane_cycle_type", "planes"])
+    gate("INCIDENCE/plane_action_plus_lines_separates_all_25", plus_lines == 25, plus_lines)
+    gate("INCIDENCE/plane_action_plus_double_sixes_separates_all_25", plus_dbl == 25, plus_dbl)
+    gate("INCIDENCE/plane_action_plus_plane_count_stays_24", plus_planes == 24, plus_planes)
+    return {"plane_action_separation": pa,
+            "plane_action_collision": [{"order": x["order"], "trace": x["trace"],
+                                        "size": x["size"]} for g in action_coll for x in g],
+            "totals": {"planes": data["planes_total"], "sixers": data["sixers_total"],
+                       "double_sixes": data["double_sixes_total"]},
+            "rows": rows, "separation": incidence.separation_table(rows),
+            "collision": [{"order": r["order"], "cycle_type": r["cycle_type"],
+                           "trace": r["trace"], "size": r["size"]} for r in pair]}
 
 
 def main():
@@ -395,6 +478,7 @@ def main():
     shapes_out = gate_shapes()
     determine_out = gate_determine(classes, rows, oracle)
     orbits_out = gate_orbits(rows)
+    incidence_out = gate_incidence(meet)
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -426,6 +510,7 @@ def main():
         "shapes": shapes_out,
         "determine": determine_out,
         "orbits": orbits_out,
+        "incidence": incidence_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

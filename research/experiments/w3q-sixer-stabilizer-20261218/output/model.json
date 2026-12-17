@@ -953,10 +953,1353 @@
    ],
    "gate": "ORBITS/certified_traces_are_1_2_3_4_5_7",
    "ok": true
+  },
+  {
+   "detail": 45,
+   "gate": "INCIDENCE/fortyfive_tritangent_planes",
+   "ok": true
+  },
+  {
+   "detail": [
+    5
+   ],
+   "gate": "INCIDENCE/each_line_lies_in_five_planes",
+   "ok": true
+  },
+  {
+   "detail": [
+    1
+   ],
+   "gate": "INCIDENCE/every_meeting_pair_lies_in_one_plane",
+   "ok": true
+  },
+  {
+   "detail": [
+    72,
+    36
+   ],
+   "gate": "INCIDENCE/seventy_two_sixers_and_thirty_six_double_sixes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "cycle_type": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 36,
+    "lines": 27,
+    "order": 1,
+    "plane_cycle_type": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 45,
+    "sixers": 72,
+    "size": 1,
+    "trace": 7
+   },
+   "gate": "INCIDENCE/identity_fixes_everything",
+   "ok": true
+  },
+  {
+   "detail": {
+    "distinct_planes": 12,
+    "distinct_t": 9
+   },
+   "gate": "INCIDENCE/plane_count_sees_more_than_the_point_count",
+   "ok": true
+  },
+  {
+   "detail": 12,
+   "gate": "INCIDENCE/no_single_count_separates_all_25",
+   "ok": true
+  },
+  {
+   "detail": 24,
+   "gate": "INCIDENCE/all_four_counts_still_separate_only_24",
+   "ok": true
+  },
+  {
+   "detail": {
+    "four": 24,
+    "three": 24
+   },
+   "gate": "INCIDENCE/double_sixes_add_nothing_to_lines_and_planes",
+   "ok": true
+  },
+  {
+   "detail": [
+    2
+   ],
+   "gate": "INCIDENCE/one_collision_survives_all_counts",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     6,
+     2,
+     720
+    ],
+    [
+     12,
+     0,
+     4320
+    ]
+   ],
+   "gate": "INCIDENCE/collision_is_order_6_versus_order_12",
+   "ok": true
+  },
+  {
+   "detail": 24,
+   "gate": "INCIDENCE/plane_action_alone_separates_24",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     -1
+    ]
+   ],
+   "gate": "INCIDENCE/plane_action_collision_is_two_order_4_classes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "action": [
+     [
+      4,
+      -1
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "counts": [
+     [
+      6,
+      2
+     ],
+     [
+      12,
+      0
+     ]
+    ]
+   },
+   "gate": "INCIDENCE/the_two_invariants_collide_on_different_pairs",
+   "ok": true
+  },
+  {
+   "detail": 25,
+   "gate": "INCIDENCE/plane_action_plus_lines_separates_all_25",
+   "ok": true
+  },
+  {
+   "detail": 25,
+   "gate": "INCIDENCE/plane_action_plus_double_sixes_separates_all_25",
+   "ok": true
+  },
+  {
+   "detail": 24,
+   "gate": "INCIDENCE/plane_action_plus_plane_count_stays_24",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 60,
+ "gates_total": 77,
+ "incidence": {
+  "collision": [
+   {
+    "cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "order": 6,
+    "size": 720,
+    "trace": 2
+   },
+   {
+    "cycle_type": [
+     12,
+     12,
+     3
+    ],
+    "order": 12,
+    "size": 4320,
+    "trace": 0
+   }
+  ],
+  "plane_action_collision": [
+   {
+    "order": 4,
+    "size": 1620,
+    "trace": 3
+   },
+   {
+    "order": 4,
+    "size": 540,
+    "trace": -1
+   }
+  ],
+  "plane_action_separation": 24,
+  "rows": [
+   {
+    "cycle_type": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 36,
+    "lines": 27,
+    "order": 1,
+    "plane_cycle_type": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 45,
+    "sixers": 72,
+    "size": 1,
+    "trace": 7
+   },
+   {
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 16,
+    "lines": 15,
+    "order": 2,
+    "plane_cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 15,
+    "sixers": 30,
+    "size": 36,
+    "trace": 5
+   },
+   {
+    "cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 6,
+    "lines": 9,
+    "order": 3,
+    "plane_cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 6,
+    "sixers": 12,
+    "size": 240,
+    "trace": 4
+   },
+   {
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 8,
+    "lines": 7,
+    "order": 2,
+    "plane_cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 5,
+    "sixers": 12,
+    "size": 270,
+    "trace": 3
+   },
+   {
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 2,
+    "lines": 5,
+    "order": 4,
+    "plane_cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1
+    ],
+    "planes": 3,
+    "sixers": 4,
+    "size": 1620,
+    "trace": 3
+   },
+   {
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 0,
+    "lines": 3,
+    "order": 4,
+    "plane_cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "planes": 1,
+    "sixers": 0,
+    "size": 540,
+    "trace": 3
+   },
+   {
+    "cycle_type": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     1,
+     1
+    ],
+    "double_sixes": 1,
+    "lines": 2,
+    "order": 5,
+    "plane_cycle_type": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "planes": 0,
+    "sixers": 2,
+    "size": 5184,
+    "trace": 2
+   },
+   {
+    "cycle_type": [
+     6,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 4,
+    "lines": 3,
+    "order": 6,
+    "plane_cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2
+    ],
+    "planes": 0,
+    "sixers": 6,
+    "size": 1440,
+    "trace": 2
+   },
+   {
+    "cycle_type": [
+     6,
+     6,
+     6,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 0,
+    "lines": 3,
+    "order": 6,
+    "plane_cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     3,
+     3,
+     3,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 4,
+    "sixers": 0,
+    "size": 1440,
+    "trace": 2
+   },
+   {
+    "cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "double_sixes": 0,
+    "lines": 0,
+    "order": 6,
+    "plane_cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "planes": 1,
+    "sixers": 0,
+    "size": 720,
+    "trace": 2
+   },
+   {
+    "cycle_type": [
+     12,
+     6,
+     4,
+     4,
+     1
+    ],
+    "double_sixes": 0,
+    "lines": 1,
+    "order": 12,
+    "plane_cycle_type": [
+     12,
+     12,
+     12,
+     4,
+     3,
+     2
+    ],
+    "planes": 0,
+    "sixers": 0,
+    "size": 4320,
+    "trace": 2
+   },
+   {
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 4,
+    "lines": 3,
+    "order": 2,
+    "plane_cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 7,
+    "sixers": 2,
+    "size": 540,
+    "trace": 1
+   },
+   {
+    "cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "double_sixes": 3,
+    "lines": 0,
+    "order": 3,
+    "plane_cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1
+    ],
+    "planes": 3,
+    "sixers": 6,
+    "size": 480,
+    "trace": 1
+   },
+   {
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1
+    ],
+    "double_sixes": 2,
+    "lines": 1,
+    "order": 4,
+    "plane_cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     1
+    ],
+    "planes": 1,
+    "sixers": 2,
+    "size": 3240,
+    "trace": 1
+   },
+   {
+    "cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "double_sixes": 1,
+    "lines": 0,
+    "order": 6,
+    "plane_cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     3,
+     3,
+     2,
+     1
+    ],
+    "planes": 1,
+    "sixers": 2,
+    "size": 4320,
+    "trace": 1
+   },
+   {
+    "cycle_type": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "double_sixes": 0,
+    "lines": 1,
+    "order": 8,
+    "plane_cycle_type": [
+     8,
+     8,
+     8,
+     8,
+     4,
+     4,
+     4,
+     1
+    ],
+    "planes": 1,
+    "sixers": 0,
+    "size": 6480,
+    "trace": 1
+   },
+   {
+    "cycle_type": [
+     9,
+     9,
+     9
+    ],
+    "double_sixes": 0,
+    "lines": 0,
+    "order": 9,
+    "plane_cycle_type": [
+     9,
+     9,
+     9,
+     9,
+     3,
+     3,
+     3
+    ],
+    "planes": 0,
+    "sixers": 0,
+    "size": 5760,
+    "trace": 1
+   },
+   {
+    "cycle_type": [
+     6,
+     6,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "double_sixes": 2,
+    "lines": 1,
+    "order": 6,
+    "plane_cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "planes": 2,
+    "sixers": 0,
+    "size": 2160,
+    "trace": 0
+   },
+   {
+    "cycle_type": [
+     10,
+     5,
+     5,
+     5,
+     2
+    ],
+    "double_sixes": 1,
+    "lines": 0,
+    "order": 10,
+    "plane_cycle_type": [
+     10,
+     10,
+     10,
+     5,
+     5,
+     5
+    ],
+    "planes": 0,
+    "sixers": 0,
+    "size": 5184,
+    "trace": 0
+   },
+   {
+    "cycle_type": [
+     12,
+     12,
+     3
+    ],
+    "double_sixes": 0,
+    "lines": 0,
+    "order": 12,
+    "plane_cycle_type": [
+     12,
+     12,
+     6,
+     6,
+     4,
+     4,
+     1
+    ],
+    "planes": 1,
+    "sixers": 0,
+    "size": 4320,
+    "trace": 0
+   },
+   {
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "double_sixes": 12,
+    "lines": 3,
+    "order": 2,
+    "plane_cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 13,
+    "sixers": 0,
+    "size": 45,
+    "trace": -1
+   },
+   {
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1
+    ],
+    "double_sixes": 6,
+    "lines": 1,
+    "order": 4,
+    "plane_cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1
+    ],
+    "planes": 3,
+    "sixers": 0,
+    "size": 540,
+    "trace": -1
+   },
+   {
+    "cycle_type": [
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "double_sixes": 1,
+    "lines": 0,
+    "order": 6,
+    "plane_cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1
+    ],
+    "planes": 3,
+    "sixers": 0,
+    "size": 1440,
+    "trace": -1
+   },
+   {
+    "cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "double_sixes": 3,
+    "lines": 0,
+    "order": 6,
+    "plane_cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     2,
+     1
+    ],
+    "planes": 1,
+    "sixers": 0,
+    "size": 1440,
+    "trace": -1
+   },
+   {
+    "cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "double_sixes": 0,
+    "lines": 0,
+    "order": 3,
+    "plane_cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "planes": 9,
+    "sixers": 0,
+    "size": 80,
+    "trace": -2
+   }
+  ],
+  "separation": [
+   {
+    "fields": [
+     "lines",
+     "planes",
+     "double_sixes"
+    ],
+    "separates": 24
+   },
+   {
+    "fields": [
+     "lines",
+     "planes",
+     "sixers",
+     "double_sixes"
+    ],
+    "separates": 24
+   },
+   {
+    "fields": [
+     "lines",
+     "planes",
+     "sixers"
+    ],
+    "separates": 22
+   },
+   {
+    "fields": [
+     "planes",
+     "sixers",
+     "double_sixes"
+    ],
+    "separates": 21
+   },
+   {
+    "fields": [
+     "planes",
+     "double_sixes"
+    ],
+    "separates": 20
+   },
+   {
+    "fields": [
+     "lines",
+     "planes"
+    ],
+    "separates": 19
+   },
+   {
+    "fields": [
+     "lines",
+     "sixers",
+     "double_sixes"
+    ],
+    "separates": 19
+   },
+   {
+    "fields": [
+     "planes",
+     "sixers"
+    ],
+    "separates": 17
+   },
+   {
+    "fields": [
+     "sixers",
+     "double_sixes"
+    ],
+    "separates": 16
+   },
+   {
+    "fields": [
+     "lines",
+     "double_sixes"
+    ],
+    "separates": 15
+   },
+   {
+    "fields": [
+     "lines",
+     "sixers"
+    ],
+    "separates": 14
+   },
+   {
+    "fields": [
+     "planes"
+    ],
+    "separates": 12
+   },
+   {
+    "fields": [
+     "double_sixes"
+    ],
+    "separates": 10
+   },
+   {
+    "fields": [
+     "lines"
+    ],
+    "separates": 9
+   },
+   {
+    "fields": [
+     "sixers"
+    ],
+    "separates": 7
+   }
+  ],
+  "totals": {
+   "double_sixes": 36,
+   "planes": 45,
+   "sixers": 72
+  }
+ },
  "lattice": {
   "A1_disc": -2,
   "A5_disc": -6,

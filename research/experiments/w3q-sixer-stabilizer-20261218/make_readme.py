@@ -92,6 +92,23 @@ if model.get("determine"):
     add()
     add("4 個で 25 類が全部分かれる（3 個では 1 組残る）。有理直線の本数 `m` は 2 個で決まる。")
     add()
+if model.get("incidence"):
+    inc = model["incidence"]
+    add("## 古典的な数え上げは類を決めない")
+    add()
+    add("| 使う数え上げ | 分離される類の数 |")
+    add("|---|---|")
+    for row in inc["separation"]:
+        if row["separates"] >= 19 or len(row["fields"]) <= 1:
+            add("| %s | %d |" % ("+".join(row["fields"]), row["separates"]))
+    add()
+    add("4 つ全部でも 24/25。残る 1 対は両方 (直線, 平面, sixer, double six) = (0, 1, 0, 0) で、")
+    add("位数 6 の `t=2` と位数 12 の `t=0`。点数では区別できるのに古典的な数え上げでは区別できない。")
+    add()
+    add("固定個数を捨てて 45 平面上の置換の周期型を取ると、これも 24/25 だが残る対は別")
+    add("（位数 4 の `t=3` と `t=−1`）。2 つの残る対は互いに素なので、周期型に有理直線の本数を")
+    add("足すと 25 類すべてが分かれる（有理 double six 数でも同じ、有理平面の数では 24 のまま）。")
+    add()
 add("## 検証")
 add()
 add("- ゲート %d 個、失敗 %d 個（`run.py`）。" % (model["gates_total"], model["gates_failed"]))
