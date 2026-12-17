@@ -2384,10 +2384,69 @@
    },
    "gate": "K2602/the_second_f3_witness_has_the_target_counts",
    "ok": true
+  },
+  {
+   "detail": 1,
+   "gate": "K2594/exactly_one_class_squares_to_the_last_target",
+   "ok": true
+  },
+  {
+   "detail": [
+    4,
+    [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     1,
+     1,
+     1
+    ],
+    3
+   ],
+   "gate": "K2594/the_preimage_is_the_class_realised_over_F3",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "class": {
+      "class": [
+       4,
+       [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1
+       ],
+       3
+      ],
+      "size": 540
+     },
+     "realised_over": "F_3"
+    }
+   ],
+   "gate": "K2594/that_preimage_is_realised",
+   "ok": true
+  },
+  {
+   "detail": {
+    "81": 7129,
+    "9": 73
+   },
+   "gate": "K2594/base_changed_counts_match_the_target",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 148,
+ "gates_total": 152,
  "incidence": {
   "collision": [
    {
@@ -3543,6 +3602,56 @@
    ]
   ],
   "total": 5
+ },
+ "last_class": {
+  "preimages": [
+   {
+    "class": [
+     4,
+     [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     3
+    ],
+    "size": 540
+   }
+  ],
+  "realised_preimages": [
+   {
+    "class": {
+     "class": [
+      4,
+      [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       1,
+       1,
+       1
+      ],
+      3
+     ],
+     "size": 540
+    },
+    "realised_over": "F_3"
+   }
+  ],
+  "target": [
+   "2",
+   "(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1)",
+   "-1"
+  ]
  },
  "lattice": {
   "A1_disc": -2,

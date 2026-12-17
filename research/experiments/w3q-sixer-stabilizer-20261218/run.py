@@ -435,6 +435,27 @@ def gate_f3_witness2():
     return {"class": w["class"], "counts": counts, "smooth": smooth}
 
 
+def gate_last_class():
+    """The last missing class, by base change: only one class squares to it."""
+    import json
+    import squaring
+    out = squaring.main()
+    gate("K2594/exactly_one_class_squares_to_the_last_target",
+         len(out["preimages"]) == 1, len(out["preimages"]))
+    pre = out["preimages"][0]["class"]
+    gate("K2594/the_preimage_is_the_class_realised_over_F3",
+         pre[0] == 4 and pre[2] == 3 and list(pre[1]) == [4] * 6 + [1] * 3, pre)
+    gate("K2594/that_preimage_is_realised",
+         len(out["realised_preimages"]) == 1, out["realised_preimages"])
+    path = os.path.join(OUT, "last_class_by_base_change.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("K2594/base_changed_counts_match_the_target",
+         data["check_counts_over_F9"] == data["expected_over_F9"],
+         data["check_counts_over_F9"])
+    return out
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -934,6 +955,7 @@ def main():
     char3_out = gate_char3()
     f3wit_out = gate_f3_witness()
     f3wit2_out = gate_f3_witness2()
+    last_out = gate_last_class()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -980,6 +1002,7 @@ def main():
         "char3": char3_out,
         "f3_witness": f3wit_out,
         "f3_witness_6_4_3": f3wit2_out,
+        "last_class": last_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
