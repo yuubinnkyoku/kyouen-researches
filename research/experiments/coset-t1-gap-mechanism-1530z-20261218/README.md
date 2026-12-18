@@ -10,6 +10,7 @@
 | コセット T-代数 A1–A5（$\rho(B)=A$, $T^2(B)=2A$, $W(T(B))=D(B)$, $D(T(B))=2W(B)$, $T^4(B)=4B$） | **proved**（初等） | K2623 補題 0 |
 | T-側弦二分法 C1（$T(B)$ の全弦差 $\equiv 0 \bmod 8$・軸点なし・偶数サイズ） | **proved**（初等） | K2623 補題 0 |
 | **定理 T1（コセット版）**: $D(B) \not\equiv 0 \pmod 8 \Rightarrow D(B) \le 2W(B) - 2$。系: $T(B)$（$2m^2$ type-a コセット）は $D \not\equiv 0 \bmod 8$ で非 failure | **proved**（全称・初等） | K2615（witness-window・全称）, A3, A4 |
+| **定理 T2（no-chord）**: $T(B)$ は等 $u$ 対も等 $v$ 対も含まない（等 $v$ 対はスワップ対、等 $u$ 対はスワップ否定対の引き戻しで、type c/d はいずれも排除）。よって $T(B)$ は**全称で非 failure**、$D(B) \le 2W(B) - 2$ 無条件。**K2624 §5 のコセット open 問題を完全解決**（$D \equiv 0 \bmod 8$ の 1043 クラスも含む）。境界は tight（$m=5$ で $D = 2W-2 = 14$） | **proved**（全称・初等・2 通り） | K2615（witness-window）, A3, A4 |
 | 補題 M（$B$ の点は $y \equiv \pm m \pmod 8$）と系 M1 | **proved**（初等） | K2623 補題 0 |
 | 補題 P（同符号隣接 rung ⟹ $k$ 奇・$W' \equiv 2 \bmod 4$・$4m^2 = (4k^2+1)(W'^2+16)$・Pell 族） | **proved**（初等） | M1 |
 | 命題 G1（W-最適トップクラスターの $\delta = 2a+b-m \equiv 0 \bmod 8$） | **proved**（初等） | M |
@@ -38,12 +39,21 @@
    帰着。**「最下位 rung」予想は m=20905 と m=77285 で反例が出て廃棄**されたが、
    m=77285 では D-達成構成が Type E そのもの（$D = W' + 4$）であり、予想が
    $W' - W = 2454$ の余裕で生き残る、という精密な実例が得られた。
+4. **定理 T2（no-chord）によるコセット open 問題の完全解決**。K2624 は点集合
+   レベルの T1'（$X_{2m^2}$ は非 failure）を証明したが、コセットレベルの類似
+   （$D(B) < 2W(B)$）を open として残した（ι/σ 固有点がパリティ論法を破る）。
+   T2 は弦の差のパリティではなく弦の**非存在**を示す: 等 $v$（等 $u$）対は
+   $T$ の引き戻しでスワップ（スワップ否定）対になり、type c/d の座標パリティ
+   がこれを排除する。witness-window（K2615）と合わせて $T(B)$・$T(A)$ は
+   全称で非 failure、$D \le 2W - 2$ 無条件。点集合レベルで固有点解析が
+   必要だったのと対照的に、コセットレベルでは数行で崩壊する。
 
 ## 再現
 
 ```bash
 cd scripts
 python3 talgebra_coset.py     # A1-A5 検証、m<=3000、~10s
+python3 nochord_t2.py         # 定理T2: no-chord・非failureの全コセット検証、m<=200000、~4分
 python3 t1_census.py          # m<=200000 センサスから T1・両側境界の集計、~4分
 python3 adjacent_rungs.py     # 同符号隣接 rung の Pell 検証、m<=200000、~4分
 python3 threatzone.py        # 脅威ゾーン全列挙、m<=20000、~2分
@@ -56,6 +66,7 @@ python3 census.py 20000       # センサス再生成（t1_census.py は census-
 - `proof.md` — 手証明（A1–A5, C1, T1, M, P, G1, 脅威分析）とエピステミック状態
 - `scripts/kyouen_lib.py` — 格子点列挙（Gaussian 因数分解）・コセット・W/D 計算
 - `scripts/talgebra_coset.py` → `outputs/talgebra-coset.json`
+- `scripts/nochord_t2.py` → `outputs/nochord-t2.json`（定理 T2: スワップ排除・u/v 全 distinct・T-恒等式・直接非 failure、142282 コセット）
 - `scripts/t1_census.py` → `outputs/t1-census-200000-summary.json`, `outputs/census-w2fail-200000.json`
 - `scripts/adjacent_rungs.py` → `outputs/adjacent-rungs-200000.json`
 - `scripts/threatzone.py` → `outputs/threatzone-20000.json`, `outputs/threatzone-configs-20000.csv`
@@ -65,9 +76,9 @@ python3 census.py 20000       # センサス再生成（t1_census.py は census-
 ## エピステミック状態（要約）
 
 - 全称主張は手証明のみで成立。機械検証は有限区間での反例ハント・構造確認
-  （T1: 71141 クラス 0 違反、Pell: 12/12、脅威ゾーン: 1358 構成 0 脅威、
-  Type E 完全不在: 必要条件 5 対 + 5 クラス全列挙 0 構成）。
-- gap-8 予想・$D \equiv 0 \bmod 8$ コセットの $T(B)$ 非 failure・span > W の
-  top/edge 窄間・arc/other 理論は open。
+  （T1: 71141 クラス 0 違反、T2: 142282 コセット 0 違反、Pell: 12/12、
+  脅威ゾーン: 1358 構成 0 脅威、Type E 完全不在: 必要条件 5 対 + 5 クラス全列挙 0 構成）。
+- gap-8 予想・span > W の top/edge 窄間・arc/other 理論は open。
+  $D \equiv 0 \bmod 8$ コセットの $T(B)$ 非 failure は**定理 T2 で解決済み**。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。実行環境は scheduled task（PC 非到達）。
