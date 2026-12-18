@@ -1,6 +1,6 @@
 ---
 id: K2619
-title: "スプリットrestスケーリング予想の反証 — 「m = ℓ·p² (ℓ ≡ 1 mod 4) が failure ⟺ p² が failure」は偽（両方向の反例: m=845=5·13² は failure だが 13² は非failure・2969² は failure だが 5·2969²=44,074,805 は非failure）。Lemma R（位相分解・全称）: failure(ℓ^h·p²) は (α_ℓ, α_p) ∈ (0°,45°)² のみの関数で F(45°−α_ℓ, α_p)=F(α_ℓ, α_p)。W(X_{ℓp²}) < ℓ·W(X_{p²}) が 3,357/3,357 クラスで厳密成立。ℓ-type マップ: type A（p² failure と完全反相関）= α_ℓ∈[14.04°,32.74°] の 23/23・type C（完全相関）は α_ℓ∈(8.53°,9.46°] の帯 (37/173/409)"
+title: "スプリットrestスケーリング予想の反証 — 「m = ℓ·p² (ℓ ≡ 1 mod 4) が failure ⟺ p² が failure」は偽（両方向の反例: m=845=5·13² は failure だが 13² は非failure・2969² は failure だが 5·2969²=44,074,805 は非failure）。Lemma R（位相分解・全称）: failure(ℓ^h·p²) は (α_ℓ, α_p) ∈ (0°,45°)² のみの関数で F(45°−α_ℓ, α_p)=F(α_ℓ, α_p)。W(X_{ℓp²}) < ℓ·W(X_{p²}) が 3,357/3,357 クラスで厳密成立。ℓ-type マップ: type A（p² failure と完全反相関）= α_ℓ∈[14.04°,32.74°] の 23/23・type C（完全相関）は帯。鏡映C帯 (35.5°,36.5°) の予言は56/56で実証・真のC帯は [8.0558°,9.6984°]∪[35.3017°,36.9442°]（連続マップ K2621）"
 kind: proposition
 status: refuted
 topics:
@@ -14,8 +14,8 @@ aliases:
 - W strict sub-multiplicativity (finite, 3,357 classes): W(X_{l*p^2}) < l*W(X_{p^2}) strictly for all 1,680 l*p^2 classes (also l^2*p^2, l1*l2*p^2, 2l*p^2 vs their scale): 0 equalities, 0 violations of the subset upper bound W <= scale*W(p^2). The scaled copy scale*X_{p^2} is always beaten by mixing phases
 - empirical map (finite observation): l*p^2 failure counts per 210 published primes: l=5: 1, 13: 9, 17: 16, 29: 38, 37: 13, 41: 20, 53: 19, 61: 14; l^2*p^2: 37/630, l1*l2*p^2: 32/627, 2l*p^2 (inert control): 10/420 with fail(2l*p^2) = fail(l*p^2) in 420/420 pairs (Lemma S numeric confirmation). All 209 split-rest failures have a witness window containing the top-axis point (0,m) — support for the eps=1 conjecture of K2616
 - anticorrelation stress test (addendum, same session): the 100% anticorrelation observed for l in {5,17,29,53} (l*p^2 fails iff p^2 does not fail) holds with ZERO violations over ALL p = 1 mod 4 primes p <= 1e5 (4,782 classes per l; l=29: 805 failures all on non-failing p^2); l = 37 shows the OPPOSITE perfect correlation (all 300 l*p^2 failures sit on failing p^2, lFailOnly = 0). l-type map over ALL 44 split primes l <= 500 x p <= 3e4: type A (anticorrelated, both = 0) is exactly alpha_l in [14.036, 32.735] degrees (23/23 primes in range, zero violations over ~37,000 classes); type C (perfectly correlated, lFailOnly = 0) is a BAND alpha_l in (8.531, 9.462] degrees (l = 37, 173, 409), not a single prime; all other alpha_l are type M (mixed), with 433 (35.218) nearly C (both=98, lFailOnly=4)
-- alpha -> 45 - alpha invariance (universal, immediate corollary of Lemma R, PROVED): the phase set theta = 2k*alpha_l + 2e'*alpha_p with k in {-1,0,1}, e' in {-2..2} symmetric, so F(45-alpha_l, alpha_p) = F(alpha_l, alpha_p) and F(alpha_l, 45-alpha_p) = F(alpha_l, alpha_p) (2k(45-alpha_l) = -2k*alpha_l mod 90 degrees, re-index k -> -k). Consequences: the l-type is symmetric about alpha_l = 22.5 degrees, and the mirror of the type-C band (35.5, 36.5) must also be type C — a falsifiable prediction (no prime with alpha_l in that range exists for l <= 500; next candidates untested, open)
-- open problem: characterize the failure region F_h = {(alpha_l, alpha_p) in (0,45)^2 : X_{l^h p^2} fails}; in particular whether the observed perfect anticorrelation with the p^2-failure bands (0, 7.2388] and [37.7612, 45) degrees holds universally for l in {5,17,29,53}
+- alpha -> 45 - alpha invariance (universal, immediate corollary of Lemma R, PROVED): the phase set theta = 2k*alpha_l + 2e'*alpha_p with k in {-1,0,1}, e' in {-2..2} symmetric, so F(45-alpha_l, alpha_p) = F(alpha_l, alpha_p) and F(alpha_l, 45-alpha_p) = F(alpha_l, alpha_p) (2k(45-alpha_l) = -2k*alpha_l mod 90 degrees, re-index k -> -k). Consequences: the l-type is symmetric about alpha_l = 22.5 degrees, and the mirror of the type-C band (35.5, 36.5) must also be type C — a falsifiable prediction — VERIFIED (addendum-2): all 56 split primes with alpha_l in (35.5, 36.5) degrees, l <= 50000, are type C (lFailOnly = 0 over all 1,611 primes p <= 3e4); the continuous extension (K2621) pins the true C bands at [8.0558, 9.6984] and [35.30165, 36.94423] degrees
+- open problem: characterize the failure region F_h = {(alpha_l, alpha_p) in (0,45)^2 : X_{l^h p^2} fails}; in particular whether the observed perfect anticorrelation with the p^2-failure bands (0, 7.2388] and [37.7612, 45) degrees holds universally for l in {5,17,29,53}; addendum-2 (K2621) maps the full l-type structure continuously: M (0,8.0558) | C [8.0558,9.6984] | M (9.6984,11.6789) | A [11.6789,33.3211] | M (33.3211,35.3017) | C [35.3017,36.9442] | M (36.9442,45) degrees, family-2 cusp on the curve 4*alpha_p = 45 + alpha_l
 relations:
 - type: depends_on
   target: K2572
@@ -35,6 +35,9 @@ relations:
 - type: related
   target: K2618
   note: 同一の観測（rest·p² スケーリング）の両側: 不活性側は K2618 が全称肯定、スプリット側は本項が反証
+- type: related
+  target: K2621
+  note: 鏡映C帯の予言実証 (56/56) と連続タイプマップによる帯境界の精密化は K2621 に記録
 artifacts:
 - path: research/experiments/fam20-scaling-density-1110z-20261218/proof.md
   role: proof
@@ -69,8 +72,17 @@ artifacts:
 - path: research/experiments/fam20-scaling-density-1110z-20261218/outputs/out-ell-sweep-30000-500.json
   role: data
   note: ℓ-type マップ (44素数・type A は α_ℓ∈[14.04°,32.74°] の23/23・type C 帯 (8.53°,9.46°])
-scope: status refuted はスケーリング予想（有限反例による反証）について。Lemma R と α→45°−α 不変性は全称・初等手証明（本項本文・kit proof.md §3/§7.3）。per-ℓ マップ・反相関 (type A: p≤10⁵ で違反 0)・ℓ-type マップ (ℓ≤500)・ε=1 支持 209/209・W 非乗法性 3,357/3,357 は有限観測であり全称主張ではない。type A 境界・type C 帯の理論的特徴づけと鏡映 C 帯の予言検証は open
-evidence: finite_refutation_both_directions_m_845_5_times_13sq_fail_W_D_246_13sq_nonfail_m_44074805_5_times_2969sq_nonfail_2969sq_fail_W_D_2735040_all_8_l_kill_for_p_2969_lemma_R_universal_hand_proof_phase_decomposition_failure_is_function_of_alpha_l_alpha_p_in_0_45_squared_alpha_reflection_invariance_F_45_minus_alpha_l_equals_F_alpha_l_w_strict_submultiplicativity_3357_of_3357_zero_equalities_zero_subset_bound_violations_witness_window_criterion_agreement_3357_plus_3220_classes_bruteforce_recheck_700_mismatch_classes_C60_5_C100_5_zero_mismatch_assembly_vs_scan_94_classes_census_reverify_1115_failures_independent_code_path_zero_mismatch_control_3913_nonfailures_both_directions_zero_mismatch_anticorrelation_stress_test_p_le_1e5_all_4783_primes_zero_violations_for_l_in_5_17_29_53_l_29_805_failures_all_on_nonfailing_p2_l_37_opposite_perfect_correlation_300_of_300_l_type_map_all_44_split_primes_l_le_500_type_A_exactly_alpha_l_in_14_036_32_735_degrees_23_of_23_type_C_band_alpha_l_in_8_531_9_462_degrees_primes_37_173_409_mirror_C_band_prediction_35_5_36_5_open_eps1_top_axis_support_209_of_209
+- path: research/experiments/fam20-scaling-density-1110z-20261218/scripts/mirror_band.js
+  role: verifier
+  note: 追加実験2: 鏡映C帯予言試験 (α_ℓ∈(35,37) の全素数・帯内56/56 type C)
+- path: research/experiments/fam20-scaling-density-1110z-20261218/scripts/boundary_map.js
+  role: verifier
+  note: 追加実験2: 連続拡張 F̂ (有理角近似 + BigInt W/D・素数クラス 8,051/0 検証)
+- path: research/experiments/fam20-scaling-density-1110z-20261218/outputs/out-mirror-band-30000.json
+  role: data
+  note: 鏡映C帯 115 素数の type 分類全記録 (56/56 type C・境界層の単調構造)
+scope: status refuted はスケーリング予想（有限反例による反証）について。Lemma R と α→45°−α 不変性は全称・初等手証明（本項本文・kit proof.md §3/§7.3）。per-ℓ マップ・反相関 (type A: p≤10⁵ で違反 0)・ℓ-type マップ (ℓ≤500)・ε=1 支持 209/209・W 非乗法性 3,357/3,357 は有限観測であり全称主張ではない。type A/C 帯の数値境界は K2621 の連続マップで決定済み (理論的特徴づけは open)。鏡映 C 帯の予言は実証済み (56/56)
+evidence: finite_refutation_both_directions_m_845_5_times_13sq_fail_W_D_246_13sq_nonfail_m_44074805_5_times_2969sq_nonfail_2969sq_fail_W_D_2735040_all_8_l_kill_for_p_2969_lemma_R_universal_hand_proof_phase_decomposition_failure_is_function_of_alpha_l_alpha_p_in_0_45_squared_alpha_reflection_invariance_F_45_minus_alpha_l_equals_F_alpha_l_w_strict_submultiplicativity_3357_of_3357_zero_equalities_zero_subset_bound_violations_witness_window_criterion_agreement_3357_plus_3220_classes_bruteforce_recheck_700_mismatch_classes_C60_5_C100_5_zero_mismatch_assembly_vs_scan_94_classes_census_reverify_1115_failures_independent_code_path_zero_mismatch_control_3913_nonfailures_both_directions_zero_mismatch_anticorrelation_stress_test_p_le_1e5_all_4783_primes_zero_violations_for_l_in_5_17_29_53_l_29_805_failures_all_on_nonfailing_p2_l_37_opposite_perfect_correlation_300_of_300_l_type_map_all_44_split_primes_l_le_500_type_A_exactly_alpha_l_in_14_036_32_735_degrees_23_of_23_type_C_band_alpha_l_in_8_531_9_462_degrees_primes_37_173_409_mirror_C_band_prediction_35_5_36_5_open_eps1_top_axis_support_209_of_209_mirror_C_band_verified_56_of_56_true_C_bands_8_0558_9_6984_and_35_30165_36_94423_degrees_via_K2621
 ---
 
 # スプリットrestスケーリング予想の反証 (K2619)
@@ -122,17 +134,23 @@ W(m·Y) = m·W(Y) により、failure(ℓ^h p²) は位相 (α_ℓ, α_p) ∈
   (違反 0・約 37,000 クラス)。type C (完全相関) は α_ℓ ∈ (8.531°, 9.462°]
   の 3 素数 (37/173/409) からなる**帯**。それ以外は type M
   (433 は α=35.218° で both=98/lFailOnly=4 の C 手前の M)。
+  真の帯境界は連続マップ (K2621) で C = [8.0558°, 9.6984°] ∪
+  [35.3017°, 36.9442°]・A = [11.6789°, 33.3211°] と決定
+  (有限標本括弧は解像度制約)。
 - **α → 45°−α 不変性 (全称・Lemma R の系)**: 位相集合
   θ = 2kα_ℓ + 2e'α_p (k∈{−1,0,1}, e'∈{−2..2}) の対称性から
   F(45°−α_ℓ, α_p) = F(α_ℓ, α_p)。ℓ-type は 22.5° について対称で、
   type C 帯の鏡映 (35.5°, 36.5°) にも type C があるはず
-  （検証可能な予言・ℓ ≤ 500 に該当素数なし・open）。
+  （**予言実証済み**: α_ℓ ∈ (35.5°, 36.5°) のスプリット素数 56 個
+  (ℓ ≤ 50,000) はすべて type C。真の C 帯は連続拡張 F̂ (K2621) で
+  [35.3017°, 36.9442°]・鏡映 [8.0558°, 9.6984°] と決定）。
 
 ## Open problem
 
 F_h = {(α_ℓ, α_p) ∈ (0°,45°)² : X_{ℓ^h p²} fails} の特徴づけ。
 特に (1) type A の反相関の全称性（境界は下側 (10.784°, 14.036°) に挟まれる）、
-(2) type C 帯 (8.53°, 9.46°] の理論的意味（中心 ≈ 9.0°）、
-(3) 鏡映 C 帯 (35.5°, 36.5°) の予言検証。
+(2) type C 帯の境界定数の理論的意味 (数値境界は K2621: 交点 35.30165°・
+  cusp 36.94423° は曲線 4α_p = 45°+α_ℓ 上)、
+(3) 鏡映 C 帯の予言は実証済み (56/56・addendum-2)。
 Lemma R により各 ℓ の failure 密度（p に関する）は well-defined な
 定数になるはずで、その値の理論的決定も open。
