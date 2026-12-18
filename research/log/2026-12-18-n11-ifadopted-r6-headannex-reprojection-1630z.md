@@ -140,3 +140,41 @@ exact.
 Next-session resume update: the measurement queue targets are now
 published key-level (`next-bracket-children-r6-u56.csv`); start at
 priority 1 (the two 2-class keys) or at 5343's 46 keys.
+
+## Addendum 2 (same session, commits 9dd5eac6 + 577e4b1a, fetch-back 19/19)
+
+**Class-5343 battery: the r6 viable head has a WIN cost child.**
+`n11-5343-battery-1730z-20261218` -- direct measurement of the published
+r6 worklist's queue head (5343@46), protocol unchanged (k18cal bracket
+reproduced byte-exactly on both engine pins before the battery).
+
+- **key 199719 (1152921504606846977:4228, legal 94): WIN(1)** by the full
+  two-implementation protocol: gate 4/4 fresh-cold passes node-exact
+  @14,097,048 nodes (15M cap); third A/B pair-identical WIN @16,784,271
+  nodes, clean, at the 30M escalation cap (third @15M was INDET at
+  7,672,398 nodes -- disclosed; the third implementation needs more
+  nodes than the gate on this key, like the 1500z winchild row).
+- **Class-level projection (adoption-pending)**: 5343 has a WIN cost
+  child -> excluded_now under measurement adoption; the class cannot
+  close as free regardless of the other 45 children (each serves only
+  5343). Battery halted 1/46 per stop-at-first-WIN. The r6 fail-closed
+  queue head moves to **13342@50**.
+- Partial 199720 state disclosed (legal 96 probe-verified, gate pp1
+  INDET @15M, 15,000,000 nodes).
+- **Parallel-claim collision, recorded not forced**: the 1800z session
+  pushed a claim for the same 46-key battery (7d674ced, 17:23:19Z)
+  while this battery was already in flight (k18cal 17:17Z, key done
+  17:24:41Z; last main check before start ~17:14Z, claim not yet
+  visible). The kit README cross-references the claim; the claim's own
+  outcome semantics (any WIN -> excluded, stop-at-first-WIN) are what
+  this kit delivers. The claim is the 1800z session's to close; the
+  residual value of their in-flight battery is the node-exact
+  cross-check of this kit's rows.
+- Also noted from main: the parallel 1700z session (1babdf3d)
+  independently field-verified this lane's r6 kit (viable 619x14, 0
+  mismatches) after cancelling its own redundant reprojection; the
+  1800z session published a shared-key/marginal-cost analysis kit on
+  top of the r6 outputs (6ae72a0f..9d419dbc).
+
+11x11 UNKNOWN. Verdicts not consumed. The 5343 exclusion is a
+projection conditional on the chain owner adopting this measurement.
