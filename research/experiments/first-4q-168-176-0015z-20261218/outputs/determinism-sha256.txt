@@ -1,0 +1,9 @@
+# determinism check: re-run of chunk r0 for both main enumerations, byte-identical
+# (run twice across the environment reset ~00:37Z; all three copies identical)
+b67b38d11d73706fe05c43bdc78d3a588f984ef09a5eb7a19318b0efd7d6fc5f  chunks/q168m-r0.json (original)
+b67b38d11d73706fe05c43bdc78d3a588f984ef09a5eb7a19318b0efd7d6fc5f  /tmp/orig-q168m-r0.json (re-run 1)
+b67b38d11d73706fe05c43bdc78d3a588f984ef09a5eb7a19318b0efd7d6fc5f  /tmp/det-q168m-r0.json (re-run 2)
+70fee643aa128c1621c25ce6dfc7fc4bb56549bbe4acccedc90c9fbaabd2d40b  chunks/q176m-r0.json (original)
+70fee643aa128c1621c25ce6dfc7fc4bb56549bbe4acccedc90c9fbaabd2d40b  /tmp/orig-q176m-r0.json (re-run 1)
+70fee643aa128c1621c25ce6dfc7fc4bb56549bbe4acccedc90c9fbaabd2d40b  /tmp/det-q176m-r0.json (re-run 2)
+# verdict: 2/2 byte-identical
