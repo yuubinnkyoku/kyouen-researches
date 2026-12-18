@@ -136,6 +136,23 @@ Each is a single S5 position: 5 direct df-pn measurements (or recovery
 of the missing cache source) close all four classes under the
 ifadopted projection.
 
+### Addendum-2: residual children are outside the completed lanes (verified)
+
+`scripts/check_residual_against_lanes.py` checks the 5 keys against
+the published completed-lane rows of their classes (staged in
+`input-lane-check/` from public main): the 11779/19299/20417
+results-gate CSVs and the 23482 probe-worklist extract. Result
+(`output/residual-children-lane-check.csv`, all PASS):
+
+- lane row counts equal the class-health rows_total exactly
+  (59 / 58 / 58 / 53);
+- **none of the 5 residual keys appears in any lane row.**
+
+So the residual children were never part of the completed lanes: a
+census-lane rerun cannot close them. Closing the 4 classes requires
+directly measuring the 5 published keys (or recovering the missing
+cache source that excluded them from the worklists).
+
 ### Ranked closure table composition (public-algorithm disclosure)
 
 `output/closure-classes-ifadopted.csv` ranks the best class per
@@ -175,6 +192,8 @@ monotonicity (free 32 <= 34 <= 35, newly free 3, newly excluded
   cross-check (4 `False` rows = the coverage-gap classes)
 - `output/residual-children-nearfree.csv` -- the 5 residual child
   keys of the 4 near-free classes (addendum)
+- `output/residual-children-lane-check.csv` -- lane-row absence check
+  for the 5 keys (addendum-2; inputs in `input-lane-check/`)
 - `output/audit-log.txt` -- 13 audit lines
 
 CSVs are published with LF endings (csv.writer CRLF normalized).

@@ -96,4 +96,16 @@ chain-owner のみ。check.py / build.py 未実施（graphは公開build script
   次回セッションはこの5keyの測定可能性判定（現行census worklist
   到達性・mount側probe-worklist 202992f5での所在）から。
 
+## Addendum-2（同セッション・追記コミット2）
+
+- **残り5子は完了済みレーン行に不在を機械確認**: 公開mainの各class
+  完了レーン成果物（11779/19299/20417のresults-gate CSV・23482は
+  probe-worklist抽出csv-23482.txt）を取得し、5keyの不在と
+  「レーン行数==class-health rows_total（59/58/58/53）」を
+  `check_residual_against_lanes.py`で検証（全PASS・
+  `output/residual-children-lane-check.csv`）。
+  **census laneの再実行では4classは閉じない**。閉じるには出版済み
+  5keyの直接測定か、worklist構築時に5子を除外したcache源の回収が
+  必要。
+
 11x11 空盤は UNKNOWN のまま。全19二石rootも UNKNOWN。
