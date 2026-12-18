@@ -46,6 +46,9 @@ artifacts:
 - path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/k2verify.py
   role: verification
   note: S10b の部分集合支配検証（658 ユニット×252 部分集合・型別対応表）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/k2dverify.py
+  role: verification
+  note: 追記1: D2 支配側検証（span_rot(S) >= min(delta1,delta2)・658 ユニット×252 型・0 失敗・型別最小マージン表）
 - path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/outputs/census-1e7-agg.json
   role: data
   note: 10⁷ 集計（posHist・gapMod8w2・rHist・nmHist 短縮版・スライス別統計）
@@ -115,3 +118,13 @@ S10: 241 クラス（m ≤ 20000）+ 50 例の独立ブルート（p ≤ 3.1e5�
   （完全版は merged-summary.json から再生成可）。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。
+
+## 追記 1（2100z 同セッション末尾・2026-12-18）
+
+D2 の**支配側**を機械検証した: `scripts/k2dverify.py` が回転 10 点の全
+C(10,5)=252 部分集合について span_rot(S) ≥ min(δ1,δ2) を p ≤ 5000・
+658 ユニット（× u ∈ {1,3}）で検証し **0 失敗**。型別最小マージン表を
+同梱（margin 0 のタイト型は 7 型のみ・すべて第 2 ペア 2a/2b を 2 個以上
+含む・残り 245 型は margin ≥ 8）。これで D2 は両方向とも有限機械検証済み
+（上界: witness 241+50、下界: 658 ユニット × 252 型）。全称証明は
+7 タイト型の順序確認に帰着する見通し（次回課題・resume ①）。
