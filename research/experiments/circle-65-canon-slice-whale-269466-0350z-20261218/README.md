@@ -12,21 +12,50 @@
   269410（1645z打ち切り15.4%・cluster 5）・96597/96599/96603/269412完走済み。
 - thresh 1e10（1530z seed・2330zレーンと同一）。
 
-## 既知の出版chainの問題（0220zレーンerratumの再確認と新規検出）
+## inc1切詰めの機械確定（erratum・2330zレーンの出版に対して）
 
-- 2330z kitのphaseA-269466.jsonl/phaseA-269468.jsonlは~64KB truncate prefix
-  （0220zレーン検出済み・README記載349,500Bに対し63,859B）。
-- **inc1-269466.jsonlも切詰めの疑い**（2330z README記載は559 record・280,542B・sha256 8b63eb1d…だが
-  mainのファイルは63,560B）。本レーンの再構築で機械確定して開示する。
-- いずれも行境界truncateのためchainは健全（不正recordなし）・欠損doneは再grindで回復
-  （0110zレーンinc5/inc6事例と同一構造）。
+- **2330z kit inc1-269466.jsonlは~64KB truncate prefix**: 2330z README記載は
+  「559 record〔split 432・done 127〕・280,542B・sha256 8b63eb1d…」だがmainのファイルは
+  **63,560B・128 record（すべてsplit・done 0）**（sha256 6760dc27…）。127 done recordと
+  304 splitが出版chainから欠落（0110zレーンinc5/inc6・2330z phaseAと同一のsandbox file read
+  切詰め。行境界truncateのためchainは健全・不正recordなし）。
+- 欠落splitはphase Aで再生（決定的・5.2s）。欠落done（~2.57ppぶん）は再grindで回復。
+- seed（172,157B・519 record・sha256 da6b452a…）・inc2（45,847B・83 record・sha256 2322d184…
+  =2330z README公刊値一致）は無傷。
 
-## 再構築・検証（claim後に実施し進捗pushで報告）
+## 再構築・検証（04:36-04:40Z・すべて公刊blobから）
 
-- engine/census/plan65/gate: 269412完走に使用したものと同一（全SHA公刊値一致済み・本セッション内）。
-- seed chain: 1530z kit whale-269466.jsonl（172,157B・519 record）+ 2330z inc1（切詰め疑い）+ inc2（45,847B）。
-- phase A（thresh 1e10・fresh）で全分割木を再生（cluster 3は890 split・2330z/0220z両レーン再現済み）。
-- merge-dedup → progress65 → 復旧基準点を確定後にworker起動。
+- engine/census/plan65/gate: 本セッションで269412完走に使用したものと同一
+  （engine sha256 df9bf461…・census 8df102ba…・plan65 08ae539a…・gate rep 273223
+  byte-identical第16レーン・すべて公刊値一致済み）。
+- **phase A全木再生**: fresh・thresh 1e10・--only空・5.2s・**890 split・sha256 6432d2d9…**
+  （2330z README公刊値と完全一致・mainの切詰めphaseAファイル63,859Bは本ファイルのprefix）。
+- merge-dedup（seed + inc1切詰め + inc2 + phaseA）: **1,030 records**（splits 900・dones 130・
+  dedupIdentical 590・splitMismatch 0・doneConflict 0）。progress65: **復旧基準点 30.38%**
+  （doneSlices 130・doneC=408,112,814,386・pendC=934,909,874,978・**cyclic 0**・不変式OK・
+  leaves=25,614,034,864・closed=357,917,608・nodes=94,533,721,900）。
+  （2330zローカル到達の32.95%との差2.57pp = inc1切詰めで失われた127 doneぶん・整合。）
+- partition: pending葉（c>0）**571葉** → 2 worker × 286/285（round-robin・disjoint）。
+- worker 2本起動（04:40Z・setsid nohup・thresh 1e10・budget-ms 270000）。
+
+## 進捗（progress pushごとに更新）
+
+- 第1回push（claim・c6767102）: 再構築・phase A再生・merge検証完了・worker起動直前。
+- 第2回push（04:47Z・進捗push 1）: **269466 doneCfrac 30.81%**（183 done slices・
+  doneC=413,880,361,138・pendC=929,142,328,226・**cyclic 0**・不変式OK・
+  leaves=26,108,876,476・closed=363,164,087・closedMultSum同値・nodes=96,226,410,415）。
+  復旧基準点30.38%から+0.43pp（約7分・浅層小slice帯で低速出だし）。
+  出版: output/inc1-269466-part1..4（355 record〔split 302・done 53〕・175,602B全体・
+  4分割行境界出版・REASSEMBLE-IDENTICAL検証済み・全体sha256 c142590a…）。
+  **本pushでphase A全木890 splitと2330z inc1切詰めgapを出版chain上で解消**
+  （以後のresumeは本kit inc1をmergeするだけで完全木を直接持てる）。
+
+## 出版形式
+
+1530z seed + 2330z inc1（切詰めprefix）+ 2330z inc2 + 本kitの output/incN-269466-partM.jsonl
+（出版chainのすべてに含まれないrecord・行境界分割で60KB未満）から scripts/merge-dedup.js
+（0050z kitとverbatim）でフルrecordを再構成する。抽出は scripts/increment-extract2.js。
+分割は scripts/split-parts.js（REASSEMBLE-IDENTICAL検証つき）。
 
 ## 開示
 
@@ -34,3 +63,5 @@
   勝敗の断定要素を含まない。verdicts不消費。
 - 未完のwhaleレコードは証明値でない。完了時のみ集計（closed・closedMultSum・cyclic）を証明値として扱う。
 - 未完了軌道の生スライスrecord（worker別ファイル）はkit外（歴代規約）。
+- 他レーンが存命中だった場合の重複grindについては、決定的エンジンによるbyte-identical recordである
+  ためmerge-dedupで安全に統合できる（dedupIdenticalで吸収）。
