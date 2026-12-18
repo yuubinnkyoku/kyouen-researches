@@ -1,0 +1,117 @@
+---
+id: K2636
+title: "10⁷ 全クラスセンサス（(★) 直接検査 0/694,874・修正予想 10⁷ 再確認・nm=4 の発見で (★★) 否定・pos ≤ 2 で (P3) 提起）+ 定理 S6（k=1 閉形式・全称）+ 定理 S10a/S10b（k=2 rung パラメータ化と W 閉形式・全称）+ 予想 D2（k=2 の D）+ k=2 族 (★) 走査 p ≤ 10⁷（m 非有界・0 違反）+ 52,284 個の明示的無限 failure 族"
+kind: theorem
+status: proved
+topics:
+- rational-center
+- circle-lattice-points
+- class-invariant
+- number-theory
+- eps1
+aliases:
+- THEOREM S6 (universal, hand proof + machine check): |B| = 6 iff m = p*u (p = A^2+B^2 prime 1 mod 4, u a 3-mod-4-smooth odd number). Exact closed forms W = u*max(2A^2, 4AB), D = u*(4AB + 2A^2 - 2B^2); gap = 2uB(2A-B) if A >= 2B else 2u(A^2-B^2); w2 iff A odd and A >= 2B; W/2 is NEVER a rung height (the (star) conjecture holds universally for k=1); k=1 classes never fail; k=1 w2 gap >= 32; k=1 gap not in {8,10,12}; nm = 2B^2u for A >= 2B with W/2 equidistant (B^2u) from both rung heights. Machine-verified: 4607 classes at m <= 20000 (independent Python reimplementation) and 2,148,281 classes at m <= 1e7 (0 mismatches)
+- THEOREM S10a/S10b (universal, hand proof + machine check): |B| = 10 iff m = p^2*u. Rungs: x = 0 (height M = p^2 u), x1 = 2ABpu (height h1 = (A^2-B^2)pu), x2 = 4AB(A^2-B^2)u (height h2 = |A^4-6A^2B^2+B^4|u). W = min of 8 explicit candidates C1..C9 (proof.md witness table; domination by subset-type case analysis, machine-cross-checked: 241 classes m <= 20000, 50 independent brute at p <= 3.1e5 / m <= 2.8e12, per-subset domination 658 units x 252 subsets, 0 failures)
+- CONJECTURE D2: for k=2, D = min(delta1, delta2) with delta1 = max(x1-h1, x2-h2) + max(M, x1+h1, x2+h2) and delta2 = 2*max(M, x2+h2). Upper bounds proved by witnesses; equality verified on 241 + 50 classes; universal proof open (rotated 10-point = 5 antipodal pairs case analysis)
+- k=2 FAMILY (star) SCAN (finite, decisive, u-unbounded coverage): for all (A,B) with p = A^2+B^2 prime <= 1e7 (217,866 primes, 29,272 w2 units): 0 (star) violations. Since W/2-in-heights and w2 are u-independent (all quantities u-homogeneous), this covers ALL k=2 classes with p <= 1e7 at UNBOUNDED m. Additionally the (star) property is UNIVERSALLY PROVED for k=2 classes whose W-winner is an M+h_i type candidate (C1/C2/C3/C8/C9): 2h_j = M + h_i reduces to 2t^2-5t+1 = 0 or s^2-sr+2r^2 = 0, both with non-square discriminants 17 and -7
+- 52,284 EXPLICIT INFINITE FAILURE FAMILIES (new; rigorous, independent of D2): 52,284 (A,B) pairs with p <= 1e7 have gap1 = min(delta1,delta2) - W1 = 0, which forces D = W by the proved delta upper bounds plus R0 (D >= W). By u-scaling, m = p^2*u FAILS (W = D) for every odd 3-mod-4-smooth u. Examples: (6,1,37): m = 37^2*u with W = D = 1680u (m = 1369, 4107 confirmed directly in the census), (10,1,101): 7920u, (13,2,173): 34320u. All have W = 0 mod 8, consistent with K2623's necessary condition. Mechanism: C4 = 2*max(x1,x2) wins W and delta1 drops to the same value
+- 1e7 CENSUS (finite, decisive): 3,756,630 classes, 694,874 w2. (star) direct test 0 violations (500x the 1900z range); modified conjecture (w2 => gap >= 4) holds at 1e7 (10x the 1530z range); gap = 8 still only {425, 1105, 15665}; gap = 4 only m = 7125677 (independent reproduction of the known family-A first counterexample from 1330z, NOT a new discovery); nm = 4 EXISTS (m = 1825, 438005, 4750633), refuting the (star-star) guess that nm >= 8: W/2 can come within distance 2 of a rung height; pos = #{heights < W/2} in {0,1,2} for ALL w2 classes (0: 29,598 / 1: 594,718 / 2: 70,558) -> CONJECTURE (P3): W/2 <= h_(2) (third-smallest rung height); failure classes 181,968, ALL with W = 0 mod 8 (K2623 verified at 1e7); gapMod8w2 all even {0:563791, 2:38103, 4:55505, 6:37475}; rung-height avg-collisions in 2,683 w2 classes, never at W/2
+- VERIFICATION: independent Python reimplementation (xcheck.py) agrees on all 6762 classes m <= 20000 (W/D/gap/w2/rungs, 0 mismatches); brute C(n,5) third opinion on 4891 classes (n <= 14); spot checks 36 classes incl. all special ones; determinism byte-check on a rerun slice; published-value consistency with 1900z (6762/1207/237) and 1530z (66982 w2, gap8 list) exact
+relations:
+- type: depends_on
+  target: K2634
+  note: 定理 T・系 T'（(★) ⟹ 修正予想の全称含意）を (★) の動機と意味論として引用。R0（D ≥ W）を S10e の failure 確定に使用
+- type: depends_on
+  target: K2623
+  note: 補題 0（B の点はすべて x ≡ 0 mod 4）= 補題 E4、failure ⟹ W ≡ 0 mod 8 の必要条件を 10⁷ で再検証
+- type: depends_on
+  target: K2633
+  note: rung・Family V・(★)（W/2 rung 非実現）の意味論を引用。m = 7125677 は 1330z 公表の族A 反例の再現
+- type: generalizes
+  target: K2630
+  note: 10⁶ センサス（1530z）を 10⁷ に 10 倍延伸し、(★) 直接検査を 1900z の m ≤ 20000 から 500 倍延伸
+artifacts:
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/proof.md
+  role: proof
+  note: 定理 S6・S10a/S10b・系 S10d/S10e・予想 D2/(★)/(P3)/(★★) の手証明とエピステミック状態表
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/sweep.js
+  role: enumeration
+  note: 10⁷ センサス本体（SPF 篩+ガウス表+候補二分探索・決定的）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/xcheck.py
+  role: verification
+  note: 独立 Python 再実装（X1/X3・総当たり第三意見・k=1 公式・(★) 再計算）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/k2scan.py
+  role: enumeration
+  note: k=2 族 (A,B) 走査（p ≤ 10⁷・(★) 0 違反・failure 族 52,284・勝者型統計）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/k2verify.py
+  role: verification
+  note: S10b の部分集合支配検証（658 ユニット×252 部分集合・型別対応表）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/outputs/census-1e7-agg.json
+  role: data
+  note: 10⁷ 集計（posHist・gapMod8w2・rHist・nmHist 短縮版・スライス別統計）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/outputs/census-1e7-recs.json
+  role: data
+  note: 特殊クラス記録（violations=7125677・gap8・nm4・nearmiss top200・fail sample）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/outputs/k2scan-1e7.log
+  role: data
+  note: k=2 走査結果（52,284 failure 族の先頭例・勝者型分布）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/outputs/k2-large-brute.log
+  role: data
+  note: 大型 p 独立ブルート 50/50（S10b・D2）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/outputs/k2verify-domination.log
+  role: data
+  note: S10b 部分集合支配 658/658・51 型すべて支配候補付き
+- path: research/log/2026-12-18-1e7-census-k1k2-closedform-2100z.md
+  role: log
+  note: セッション記録（s11 高速レーン・検証プロトコル・次回レジューム）
+---
+
+## 命題
+
+1. **定理 S6**（全称・手証明）: |B| = 6 ⟺ m = p·u（p ≡ 1 mod 4 素数、
+   u は 3 mod 4 素数のみからなる奇数）。このとき
+   W = u·max(2A², 4AB)、D = u·(4AB+2A²−2B²)、
+   gap = 2uB(2A−B)（A ≥ 2B）または 2u(A²−B²)、w2 ⟺ A 奇 ∧ A ≥ 2B、
+   W/2 は決して rung 高さでない、k=1 は決して failure、
+   w2 なら gap ≥ 32、gap ∉ {8,10,12}、A ≥ 2B で nm = 2B²u。
+2. **定理 S10a/S10b**（全称・手証明）: |B| = 10 ⟺ m = p²·u。rung は
+   x = 0, x₁ = 2ABpu, x₂ = 4AB(A²−B²)u の 3 本（高さ M, h₁, h₂ は
+   proof.md の明示式）で、W = min(C1,C2,C3,C4,C5a,C5c,C8,C9)
+   （8 候補・witness 表つき）。
+3. **系 S10d**（全称部分 + 有限部分）: k=2 で W の勝者が M+h_i 型なら
+   (★) は全称成立（判別式 17/−7）。勝者が C5 型の危険型は p ≤ 10⁷ で 0 件
+   （u 非依存ゆえ m 非有界の有限結果）。
+4. **系 S10e**（全称・厳密）: gap₁ = 0 となる 52,284 個の (A,B)（p ≤ 10⁷）に
+   対し m = p²·u はすべての u で failure（D = W）。明示的無限 failure 族。
+5. **10⁷ センサス**（有限・決定的）: (★) 直接検査 0/694,874、修正予想成立、
+   gap = 8 は {425,1105,15665} のみ、gap = 4 は 7125677 のみ（既知反例の再現）、
+   nm = 4 が存在（(★★) 否定）、pos ≤ 2（(P3) 提起）、
+   failure 181,968 すべて W ≡ 0 mod 8。
+
+## 対象範囲
+
+1–4 はすべての奇数 m の type c コセット B について全称（量化に上限なし。
+4 の 52,284 という数は p ≤ 10⁷ の走査範囲の話で、族それぞれは u 無限）。
+3 の危険型 0 件は p ≤ 10⁷・m 非有界の有限決定的計算。
+5 は m ≤ 10⁷ の有限決定的計算。
+
+## 現在の根拠
+
+1–2、3 の全称部、4 は proof.md の手証明（witness 構成 + 場合分け +
+Diophantine 判別式論証）。機械検証（すべて決定的）:
+S6: 4607 クラス（m ≤ 20000・独立 Python）+ 2,148,281 クラス（m ≤ 10⁷）。
+S10: 241 クラス（m ≤ 20000）+ 50 例の独立ブルート（p ≤ 3.1e5・m ≤ 2.8e12）+
+部分集合支配 658 ユニット×252 部分集合 0 失敗。
+5 は決定的 Node 実装（決定性バイト検証済み）+ 独立 Python 再実装
+（m ≤ 20000 全クラス一致）+ 総当たり第三意見（4891 クラス）+ スポット 36 クラス。
+
+## 限界
+
+- 予想 D2（k=2 の D = min(δ1,δ2)）は未証明（241+50 例の有限支持のみ）。
+  S10e の failure 確定は D2 に依存しない（δ 上界 + R0 で十分）が、
+  k=2 の「gap ≤ 2 脅威 0 件」の非発見主張は D2 に条件付き。
+- (★) 全体・(P3) は予想（10⁷ 直接 + k=1 全称 + k=2 部分全称の支持）。
+- センサスの nmHist は公開ファイルで nm/4 ≤ 64 + テール統計に短縮
+  （完全版は merged-summary.json から再生成可）。
+- 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
+  （repo checkout なし・慣例開示）。
