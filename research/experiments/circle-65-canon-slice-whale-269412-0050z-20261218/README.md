@@ -65,6 +65,13 @@
   完走見積り: 残り27.89%に対し約2時間（~03:05Z）。
   出版: `output/inc7-269412.jsonl`（snap0時点chainに含まれないrecord 90件〔split 5・done 85〕・
   49,143B・sha256 `e3f40edc64feda61a3dee7d6e110bd673b82015658752ad8644f47b1f48fdee7`・chainと素）。
+- 第3回push（01:17Z・進捗push 2）: **269412 doneCfrac 76.59%**（678 done slices・doneC=1,502,684,330,643・
+  pendC=459,276,338,037・**cyclic 0**・不変式OK・leaves=99,094,077,541・closed=1,318,019,151・
+  closedMultSum同値・nodes=372,972,665,282）。snap2起点から+4.49pp（約10分）・
+  実測合計~1.46e8 c/s（laneBのabort混在期を脱し2130z実測1.66e8に並ぶ）。
+  完走見積り: 残り23.40%に対し約55分（~02:10Z）。
+  出版: `output/inc8-269412.jsonl`（snap2時点に含まれないrecord 91件〔split 3・done 88〕・
+  50,017B・sha256 `dd7273b4c6224c65ae8c80272ccfe50d61c52221aba05fdb37a51494afea9ab2`・inc7と素）。
 
 ## 出版形式
 
