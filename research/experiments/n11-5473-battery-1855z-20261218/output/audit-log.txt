@@ -1,0 +1,46 @@
+# audit-log: n11-5473-battery-1855z-20261218 (generated 2026-12-18T19:14:01Z)
+# A1 engine sha pins (fail-closed, enforced in-driver)
+A1 jsreplay.js 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df expect 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df
+A1 third_impl.js 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998 expect 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+# A2 k18cal bracket: gate 2 passes x (START,END) node-exact pin 88,0,15000000,2,2794769; third pin third,k18cal,5,88,88,2,3206199,1825665
+A2 k18cal gate rows matching pin: 4 (expect 4 = 2 passes x START+END)
+A2 k18cal third rows matching pin: 2 (expect 2 = START+END)
+# A3 per-key gate: 4/4 fresh-cold passes node-exact (result+nodes+legal identical); verdict from result field
+A3 key 203520 passes=4 unique(legal,result,nodes)=1 verdict=2 nodes=2865539 legal=88
+A3 key 203521 passes=4 unique(legal,result,nodes)=1 verdict=2 nodes=3530882 legal=92
+A3 key 203522 passes=4 unique(legal,result,nodes)=1 verdict=2 nodes=4461674 legal=87
+A3 key 203504 passes=4 unique(legal,result,nodes)=1 verdict=2 nodes=2486526 legal=91
+A3 key 203506 passes=4 unique(legal,result,nodes)=1 verdict=2 nodes=2018368 legal=91
+A3 key 203529 passes=4 unique(legal,result,nodes)=1 verdict=1 nodes=5004259 legal=76
+A3 key 203533 passes=4 unique(legal,result,nodes)=1 verdict=2 nodes=6874017 legal=89
+A3 gate node-exact 4/4 per key: fail=0 (expect 0)
+# A4 third A/B pair node-identical on fields 1-8,10- (wallS field 9 excluded)
+A4 key 203520 third A==B identical (third,203520,5,88,88,2,3252123,1892869,1152921504606846977,1168,clean,quads=95670)
+A4 key 203521 third A==B identical (third,203521,5,92,92,2,4025506,2313104,1152921504606846978,1168,clean,quads=95670)
+A4 key 203522 third A==B identical (third,203522,5,87,87,2,5111770,2887153,1152921504606846980,1168,clean,quads=95670)
+A4 key 203504 third A==B identical (third,203504,5,91,91,2,2825279,1633378,1152921504606846984,1168,clean,quads=95670)
+A4 key 203506 third A==B identical (third,203506,5,91,91,2,2272099,1389046,1152921504606846992,1168,clean,quads=95670)
+A4 key 203529 third A==B identical (third,203529,5,76,76,1,5717892,3399672,1152921504606847008,1168,clean,quads=95670)
+A4 key 203533 third A==B identical (third,203533,5,89,89,2,7908354,4383807,1152921504606849024,1168,clean,quads=95670)
+A4 third pair identity: fail=0 (expect 0)
+# A5 legal probe derived == worklist expected (fail-closed)
+A5 key 203520 legal 88 == worklist 88 OK
+A5 key 203521 legal 92 == worklist 92 OK
+A5 key 203522 legal 87 == worklist 87 OK
+A5 key 203504 legal 91 == worklist 91 OK
+A5 key 203506 legal 91 == worklist 91 OK
+A5 key 203529 legal 76 == worklist 76 OK
+A5 key 203533 legal 89 == worklist 89 OK
+A5 legal match: fail=0 (expect 0)
+# A6 two-impl agreement: gate verdict == third verdict per key
+A6 key 203520 gate=2 third=2 agree
+A6 key 203521 gate=2 third=2 agree
+A6 key 203522 gate=2 third=2 agree
+A6 key 203504 gate=2 third=2 agree
+A6 key 203506 gate=2 third=2 agree
+A6 key 203529 gate=1 third=1 agree
+A6 key 203533 gate=2 third=2 agree
+A6 two-impl agreement: fail=0 (expect 0)
+# A7 done markers
+A7 done markers: 7 (expect 7)
+# AUDIT_PASS (all checks above expect-values met)
