@@ -1,6 +1,6 @@
 ---
 id: K2600
-title: "first(160)=251・minM(160)=513,931,301（両側全称確定・非 loophole・M\*(160)=minM）で 4|q0 センサス [20,164] 完全完了（37 点）+ 倍加対 (80,160) の像遮断機構（K2598 第 10 ペア: 8 勝者類の 16 像すべて原始・2+3 分裂・すべて 5 点未満・first(2k)>first(k) 11/11）+ 2e9 スラブ走査の確立（corn 589MB 延長・visitedF=141,337,578）+ 4|q0 完全センサス growth fit β=0.7328・R²=0.8101"
+title: "first(160)=251・minM(160)=513,931,301（両側全称確定・非 loophole・M\*(160)=minM）で 4|q0 センサス [20,164] 完全完了（37 点）+ 倍加対 (80,160) の像遮断機構（K2598 第 10 ペア: 8 勝者類の 16 像すべて原始・2+3 分裂・すべて 5 点未満・first(2k)>first(k) 11/11）+ 2e9 スラブ走査の確立（corn 589MB 延長・visitedF=141,337,578）+ 4|q0 完全センサス growth fit β=0.7328・R²=0.8101 + 4|q0 センサス [20,176] 40 点拡張 growth fit β=0.7439・R²=0.8282（0120z アドエンダム）"
 kind: proposition
 status: proved
 topics:
@@ -16,6 +16,7 @@ aliases:
 - minM(160)=513,931,301=13*17^2*29*53*89 (all prime factors 1 mod 4, odd, FIRSTHIT family); non-loophole with ncut5min(minM)=251=first, so the first witness M equals minM and M*(160)=513,931,301 (no smaller M has any primitive >=5 class)
 - 4|q0 census [20,164] is now COMPLETE (37 points): the last two gaps 116 (K2597 addendum, 150) and 160 (this item, 251) are filled; the complete-census growth fit is beta=0.7328, R2=0.8101 (heuristic, not a theorem), slightly tighter than the 35-point provisional fit
 - doubling pair (80,160) extends K2598's image-blocking mechanism to the 10th pair: all 8 winner classes of first(80)=147 at M=37,922,053 have both (1+i)-image residues primitive mod 160, point counts split 2+3 by (x-y) parity, all 16 images below 5 points; first(160)>first(80) holds (dichotomy 11/11, k=60..80), ratio 251/147=1.707 near the low end of the 9-pair range [1.54,3.85]
+- 4|q0 census extended to [20,176] (40 points, COMPLETE: 168/176 by K2604, 172 by K2599; loopholes only at 120 and 164): the 40-point complete-census fit is beta=0.7439, R2=0.8282 (0120z addendum, growth_fit_update3.py, deterministic; the [20,164] 37-point subset exactly reproduces the published beta=0.7328, R2=0.8101); first(168)=279 is the new family maximum and a strong upward outlier (164:191, 172:220, 176:230), short-range [160,176] fit collapses to R2=0.0014 (in-family oscillation dominates)
 - the (4e8,2e9] slab scan is established for 4|Q members with minM>4e8: segmented corn cache append (38,442,053 new primes, 589,315,920 bytes total), slab visitedF=141,337,578 (target-independent DFS anchor for parallel slab scans), no gap against the [1,4e8] scan (mlo=400000001 continuous with mhi=400000000, both parities covered)
 relations:
 - type: extends
@@ -39,6 +40,9 @@ relations:
 - type: related
   target: K2588
   note: 156 で確立したスラブ走査手法（(4e8,5.18e8]）の 2e9 帯への拡張。corn_build_seg.js（1945z）の append モードを初めて本番使用し [5,4e8] 再構築が出版値と完全一致
+- type: related
+  target: K2604
+  note: 168/176 の first 確定（+172 は K2599）で 4|q0 センサスは [20,176] 40 点まで拡張・完全。40 点 growth fit は 0120z kit で決定的再現
 artifacts:
 - path: research/experiments/first-4q-160-2037z-20261217/README.md
   role: proof
@@ -94,6 +98,9 @@ artifacts:
 - path: research/experiments/first-4q-160-2037z-20261217/outputs/growth-fit-update2.json
   role: data
   note: 37 点完全センサス growth fit（β=0.7328・R²=0.8101）
+- path: research/experiments/minm-168-176-slab-0120z-20261218/outputs/growth-fit-update3.json
+  role: data
+  note: 40 点拡張センサス [20,176] growth fit（β=0.7439・R²=0.8282・0120z アドエンダム・[20,164] 部分集合は本項の 37 点フィットを厳密再現）
 - path: research/experiments/first-4q-160-2037z-20261217/outputs/mut-m2-merged.json
   role: verification
   note: 変異 m2（span+1）KILL（configs 16→0・NO_CONFIG）
@@ -101,7 +108,7 @@ artifacts:
   role: manifest
   note: 全 29 ファイルの SHA-256
 scope: first(160)=251 は有限完全列挙（M 上界なし・1 回確定補題 + 明示括弧 s=249 NO_CONFIG + 独立 Python 再検証 + 出版アンカー q112 全配列一致 + 決定性 + 変異 2/2 KILL）で両側全称確定。minM(160)=513,931,301 は F 網羅走査 [1,2e9]（2 段・隙間なし・K2560+スケーリング補題）で確定。M\*(160)=513,931,301 は witness=minM から確定（それ未満の M は原始≥5類ゼロ）。loophole 判定（非）は独立類解析で確定。倍加 (80,160) の 2+3 分裂は有限観察（K2598 と同一機構の第 10 ペア）。growth fit はヒューリスティック。11×11 空盤は UNKNOWN 不変・verdicts 不消費
-evidence: first_160_251_both_sides_finite_complete_enumeration_one_run_determination_lemma_explicit_bracket_s249_no_config_boundary_exact_minM_160_513931301_slab_scan_4e8_to_2e9_no_gap_nPrimGe5_zero_below_4e8_non_loophole_ncut5min_251_equals_first_witness_M_equals_minM_Mstar_160_determined_4q0_census_20_164_complete_37_points_growth_fit_beta_07328_R2_08101_doubling_pair_80_160_10th_pair_16_images_all_primitive_2_plus_3_split_all_below_5_points_dichotomy_11_over_11_scan_anchors_78_82_112_164_published_values_exact_visitedF_29390799_anchor_match_enumeration_anchor_q112_s141_configs_array_identical_to_published_1830z_independent_python_reverification_16_configs_all_ok_loophole_independent_class_analysis_determinism_chunk_rerun_byte_identical_mutations_2_over_2_KILL_m2_configs_16_to_0_m3_circles_4_to_93_corn_rebuild_entry_count_byte_size_published_match_no_prior_claims_first_160_minM_160_search_verified
+evidence: first_160_251_both_sides_finite_complete_enumeration_one_run_determination_lemma_explicit_bracket_s249_no_config_boundary_exact_minM_160_513931301_slab_scan_4e8_to_2e9_no_gap_nPrimGe5_zero_below_4e8_non_loophole_ncut5min_251_equals_first_witness_M_equals_minM_Mstar_160_determined_4q0_census_20_164_complete_37_points_growth_fit_beta_07328_R2_08101_doubling_pair_80_160_10th_pair_16_images_all_primitive_2_plus_3_split_all_below_5_points_dichotomy_11_over_11_scan_anchors_78_82_112_164_published_values_exact_visitedF_29390799_anchor_match_enumeration_anchor_q112_s141_configs_array_identical_to_published_1830z_independent_python_reverification_16_configs_all_ok_loophole_independent_class_analysis_determinism_chunk_rerun_byte_identical_mutations_2_over_2_KILL_m2_configs_16_to_0_m3_circles_4_to_93_corn_rebuild_entry_count_byte_size_published_match_no_prior_claims_first_160_minM_160_search_verified_4q0_census_20_176_40_points_growth_fit_beta_07439_R2_08282_0120z_addendum
 ---
 
 # first(160)=251・minM(160)=513,931,301・4|q0 センサス完了（2037z）
@@ -133,6 +140,19 @@ loophole 独立類解析・決定性 byte-identical・変異 2/2 KILL
 （m2: configs 16→0・m3: 円 4→93）・uvFails=0・dupConflicts=0・
 coverageOK=true。own-bug 1 件（verify_configs.py 転写の 1 文字落ちを
 sha256 比較で即検出・出版前修正・開示済み）。
+
+## アドエンダム（0120z・40 点拡張）
+
+- first(168)=279（K2604）・first(172)=220（K2599）・first(176)=230（K2604）
+  が埋まり、**4|q0 センサスは [20,176] の 40 全メンバーで完全**
+  （loophole は 120・164 の 2 本のみ・不変）。
+- 40 点完全センサス growth fit: **β=0.7439・R²=0.8282**（37 点
+  β=0.7328・R²=0.8101 から微増・ヒューリスティック）。[20,164] の
+  37 点部分集合は本項の出版値を厳密再現（決定的スクリプット
+  growth_fit_update3.py・0120z kit）。
+- first(168)=279 は族の新最大で [20,164] フィットに対する強い上向き
+  外れ値（164:191・172:220・176:230）。短距離 [160,176]（5 点）は
+  R²=0.0014 で族内振動が支配。
 
 ## エピステミック状態
 

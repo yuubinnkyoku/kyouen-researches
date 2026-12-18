@@ -1,0 +1,4 @@
+slab-3t-665082925 vs r2 (secs stripped): BYTE-EQUIVALENT (all fields identical)
+scan-4t-4e8 vs r2 (secs stripped): BYTE-EQUIVALENT (all fields identical)
+mut-a (mhi 665082925->665082924): 168 minM=None (expected null, witness excluded) -> KILL; 176 minM=417529445 (unchanged); 160 minM=513931301 (unchanged); visitedF=48254488
+mut-b (minprod 5->73): 160 minM=None, 168 minM=None, 176 minM=619910525 (all three published values not reproduced -> KILL 3/3; 176 shifted to 619,910,525 whose prod>=73)
