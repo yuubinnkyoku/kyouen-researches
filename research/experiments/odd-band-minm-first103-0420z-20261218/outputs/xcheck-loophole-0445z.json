@@ -1,0 +1,272 @@
+{
+ "cases": [
+  {
+   "q0": 113,
+   "minM": 187697425,
+   "factorization": {
+    "5": 2,
+    "17": 1,
+    "29": 1,
+    "97": 1,
+    "157": 1
+   },
+   "nReps": 192,
+   "nPrimitiveGe5": 4,
+   "ncut5min": 227,
+   "firstPublished": 227,
+   "ncut5minEqualsFirst": true,
+   "verdict": "non-loophole (M*=minM)",
+   "classes": [
+    {
+     "residue": [
+      0,
+      40
+     ],
+     "nPoints": 6,
+     "ncut5": 227
+    },
+    {
+     "residue": [
+      0,
+      73
+     ],
+     "nPoints": 6,
+     "ncut5": 227
+    },
+    {
+     "residue": [
+      40,
+      0
+     ],
+     "nPoints": 6,
+     "ncut5": 227
+    },
+    {
+     "residue": [
+      73,
+      0
+     ],
+     "nPoints": 6,
+     "ncut5": 227
+    }
+   ]
+  },
+  {
+   "q0": 119,
+   "minM": 214476025,
+   "factorization": {
+    "5": 2,
+    "29": 2,
+    "101": 2
+   },
+   "nReps": 108,
+   "nPrimitiveGe5": 4,
+   "ncut5min": 247,
+   "firstPublished": 247,
+   "ncut5minEqualsFirst": true,
+   "verdict": "non-loophole (M*=minM)",
+   "classes": [
+    {
+     "residue": [
+      0,
+      8
+     ],
+     "nPoints": 5,
+     "ncut5": 247
+    },
+    {
+     "residue": [
+      0,
+      111
+     ],
+     "nPoints": 5,
+     "ncut5": 247
+    },
+    {
+     "residue": [
+      8,
+      0
+     ],
+     "nPoints": 5,
+     "ncut5": 247
+    },
+    {
+     "residue": [
+      111,
+      0
+     ],
+     "nPoints": 5,
+     "ncut5": 247
+    }
+   ]
+  },
+  {
+   "q0": 127,
+   "minM": 162109025,
+   "factorization": {
+    "5": 2,
+    "13": 2,
+    "17": 1,
+    "37": 1,
+    "61": 1
+   },
+   "nReps": 288,
+   "nPrimitiveGe5": 8,
+   "ncut5min": 182,
+   "firstPublished": 182,
+   "ncut5minEqualsFirst": true,
+   "verdict": "non-loophole (M*=minM)",
+   "classes": [
+    {
+     "residue": [
+      24,
+      51
+     ],
+     "nPoints": 5,
+     "ncut5": 182
+    },
+    {
+     "residue": [
+      24,
+      76
+     ],
+     "nPoints": 5,
+     "ncut5": 182
+    },
+    {
+     "residue": [
+      51,
+      24
+     ],
+     "nPoints": 5,
+     "ncut5": 182
+    },
+    {
+     "residue": [
+      51,
+      103
+     ],
+     "nPoints": 5,
+     "ncut5": 182
+    },
+    {
+     "residue": [
+      76,
+      24
+     ],
+     "nPoints": 5,
+     "ncut5": 182
+    },
+    {
+     "residue": [
+      76,
+      103
+     ],
+     "nPoints": 5,
+     "ncut5": 182
+    },
+    {
+     "residue": [
+      103,
+      51
+     ],
+     "nPoints": 5,
+     "ncut5": 182
+    },
+    {
+     "residue": [
+      103,
+      76
+     ],
+     "nPoints": 5,
+     "ncut5": 182
+    }
+   ]
+  },
+  {
+   "q0": 137,
+   "minM": 314201225,
+   "factorization": {
+    "5": 2,
+    "13": 1,
+    "17": 1,
+    "29": 1,
+    "37": 1,
+    "53": 1
+   },
+   "nReps": 384,
+   "nPrimitiveGe5": 8,
+   "ncut5min": 258,
+   "firstPublished": 258,
+   "ncut5minEqualsFirst": true,
+   "verdict": "non-loophole (M*=minM)",
+   "classes": [
+    {
+     "residue": [
+      8,
+      44
+     ],
+     "nPoints": 5,
+     "ncut5": 258
+    },
+    {
+     "residue": [
+      8,
+      93
+     ],
+     "nPoints": 5,
+     "ncut5": 258
+    },
+    {
+     "residue": [
+      44,
+      8
+     ],
+     "nPoints": 5,
+     "ncut5": 258
+    },
+    {
+     "residue": [
+      44,
+      129
+     ],
+     "nPoints": 5,
+     "ncut5": 258
+    },
+    {
+     "residue": [
+      93,
+      8
+     ],
+     "nPoints": 5,
+     "ncut5": 258
+    },
+    {
+     "residue": [
+      93,
+      129
+     ],
+     "nPoints": 5,
+     "ncut5": 258
+    },
+    {
+     "residue": [
+      129,
+      44
+     ],
+     "nPoints": 5,
+     "ncut5": 258
+    },
+    {
+     "residue": [
+      129,
+      93
+     ],
+     "nPoints": 5,
+     "ncut5": 258
+    }
+   ]
+  }
+ ],
+ "verdict": "ALL-MATCH"
+}

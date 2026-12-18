@@ -1,0 +1,36 @@
+{
+  "purpose": "Mutation battery on chunk r0 (q0=103, s=278, ux[1,34], blocks=8) to prove the pipeline detects injected bugs (both mutants must KILL).",
+  "original": {
+    "file": "chunks/q103m-r0.json",
+    "sha256": "6a349e7c8d0d3895cbe065f4ab34cbe4fbe3cdf061a11c27d386203977140461",
+    "denomExactScans": 152183,
+    "nCircles": 44,
+    "minSpan5": 159,
+    "minM": 85399925,
+    "pairs": 195078114
+  },
+  "mutant_m2": {
+    "desc": "span5 computed as max-min+1 instead of max-min (off-by-one on every circle)",
+    "file": "chunks/q103m-r0-mut2.json",
+    "sha256": "23431c15b16827a372f9ea56707a0581ff047c6c2c4441b1cfd4e10359684ff4",
+    "denomExactScans": 152183,
+    "nCircles": 44,
+    "minSpan5": 160,
+    "minM": 85399925,
+    "pairs": 195078114
+  },
+  "mutant_m3odd": {
+    "desc": "denominator-exactness scan disabled (accept all denominators, not only exact ones)",
+    "file": "chunks/q103m-r0-mut3.json (53.4 MB, not published; summary only)",
+    "sha256": "ba1eecd661dcff8a967f1c5a432fdb5eb18f08f20db8fc48a9b3d164de5c979a",
+    "denomExactScans": 555452,
+    "nCircles": 87829,
+    "minSpan5": 4,
+    "minM": 53045,
+    "pairs": 195078114
+  },
+  "verdicts": {
+    "m2": "KILL (minSpan5 159->160 on the same 152183 g-set; the true winner g=(-4423,8114) would be misreported)",
+    "m3odd": "KILL (denomExactScans 152183->555452, circles 44->87829, minSpan5 159->4: inexact denominators admitted, e.g. M=53045 circle with span 4)"
+  }
+}

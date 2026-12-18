@@ -1,0 +1,93 @@
+{
+ "mine": {
+  "file": "outputs/scan-oddband-4e8.json",
+  "visitedF": 29390799,
+  "visitedProc": 6878455,
+  "secs": 2115.4,
+  "targets": 54,
+  "scanMetaNote": "single process, 54 targets (50 odd + 4 even anchors)"
+ },
+ "ref": {
+  "file": "research/experiments/odd-band-minm-slab-firsts-0445z-20261218/outputs/odd-band-table-4e8.json",
+  "scanMeta": [
+   {
+    "mlo": 1,
+    "mhi": 400000000,
+    "visitedF": 29390799,
+    "visitedProc": 6878455,
+    "secs": 2359.5
+   },
+   {
+    "mlo": 1,
+    "mhi": 400000000,
+    "visitedF": 29390799,
+    "visitedProc": 6878455,
+    "secs": 2445.4
+   }
+  ]
+ },
+ "oddBand": {
+  "checked": 50,
+  "match": 50,
+  "mismatch": 0
+ },
+ "evenAnchors": [
+  {
+   "q0": 78,
+   "ok": true,
+   "mine": {
+    "minM": 16492010,
+    "bestNcut5": 94
+   },
+   "ref": {
+    "minM": 16492010,
+    "bestNcut5": 94
+   }
+  },
+  {
+   "q0": 82,
+   "ok": true,
+   "mine": {
+    "minM": 7577410,
+    "bestNcut5": 66
+   },
+   "ref": {
+    "minM": 7577410,
+    "bestNcut5": 66
+   }
+  },
+  {
+   "q0": 112,
+   "ok": true,
+   "mine": {
+    "minM": 62856485,
+    "bestNcut5": 142
+   },
+   "ref": {
+    "minM": 62856485,
+    "bestNcut5": 142
+   }
+  },
+  {
+   "q0": 164,
+   "ok": true,
+   "mine": {
+    "minM": 267990125,
+    "bestNcut5": 194
+   },
+   "ref": {
+    "minM": 267990125,
+    "bestNcut5": 194
+   }
+  }
+ ],
+ "metaCheck": {
+  "visitedF_29390799": true,
+  "visitedProc_6878455": true,
+  "ok": true
+ },
+ "verdict": "ALL-MATCH",
+ "nMatch": 55,
+ "nMismatch": 0,
+ "mismatches": []
+}
