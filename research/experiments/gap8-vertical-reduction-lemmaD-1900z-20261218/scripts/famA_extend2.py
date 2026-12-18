@@ -317,6 +317,36 @@ def main():
         print("bigexact pass done", flush=True)
         return
 
+    if mode == "bigexact2":
+        # addendum-2: exact W/D for ALL remaining decided classes with big |B|
+        # (including non-alarm ge-side classes whose gap is NOT determined by
+        # decisions alone -- the 26 open-only-via-FamilyV classes).
+        donee = load_done([OUTE])
+        exe = open(OUTE, "a")
+        for line in open(OUT):
+            if time.time() - t0 > CHECKPOINT_S:
+                print("checkpoint stop (bigexact2)", flush=True)
+                return
+            try:
+                r = json.loads(line)
+            except Exception:
+                continue
+            if r.get("status") != "decided":
+                continue
+            if "W" in r or str(r["m"]) in donee:
+                continue
+            if r.get("n", 0) <= 810:
+                continue
+            rec = dict(r)
+            rec = decide_class2_bigexact(rec, int(r["m"]), r["k"], int(r["w"]))
+            exe.write(json.dumps(rec) + "\n")
+            exe.flush()
+            print(f"[bigexact2] m={rec['m'][:24]} k={rec['k']} W={rec.get('W')} "
+                  f"D={rec.get('D')} gap={rec.get('gap')} el={time.time()-t0:.0f}s",
+                  flush=True)
+        print("bigexact2 pass done", flush=True)
+        return
+
     if mode in ("all", "exact"):
         donee = load_done([OUTE])
         cols = {kk: (ss, aa) for (kk, ss, aa) in list(COLUMNS) + NEW_COLUMNS}
