@@ -1,0 +1,43 @@
+{
+ "mutation": "m3odd: denomExact filter relaxed (odd q0)",
+ "spotChunk": "q101m-r3 ux[62,82] s=165 q0=101",
+ "pairs": 167924092,
+ "pairsOriginal": 167924092,
+ "circlesMutated": 39609,
+ "circlesOriginal": 0,
+ "denomExactViolations": 39609,
+ "minSpan5MinMutated": 19,
+ "minSpanViolatingSamples": [
+  {
+   "g": [
+    2828,
+    2929
+   ],
+   "M": 16576625,
+   "nPoints": 32,
+   "minSpan5": 19,
+   "denomExactOK": false
+  },
+  {
+   "g": [
+    2929,
+    2828
+   ],
+   "M": 16576625,
+   "nPoints": 32,
+   "minSpan5": 19,
+   "denomExactOK": false
+  },
+  {
+   "g": [
+    3535,
+    -2020
+   ],
+   "M": 16576625,
+   "nPoints": 32,
+   "minSpan5": 19,
+   "denomExactOK": false
+  }
+ ],
+ "kill": "verify_configs.py check#1 (denomExact) fails on every exploded circle; explosion 39609 vs 0 detectable at merge/verify"
+}

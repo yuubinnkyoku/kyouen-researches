@@ -1,6 +1,6 @@
 # odd-band-minm-slab-firsts-0445z-20261218 — 奇数帯 minM FIRSTHIT 走査 [1,4e8] 完走（独立交叉検証）+ 113/119/127/137 の非 loophole・M*=minM 即決 + スラブ (4e8,2e9] + first(101)/first(109)/first(107)/first(131) 確定キャンペーン
 
-高速レーン s11 (0445z) セッション。**状態: クレーム（part1）— 走査完了・スラブ・列挙実行中**。
+高速レーン s11 (0445z) セッション。**状態: part2 — first 4 値両側全称確定・出版済み。スラブ走査 (4e8,1e9] 実行中**。
 
 ## 着手の判断・並走検出（開示）
 
@@ -27,6 +27,10 @@
   - first(103) は 0420z レーンがクレーム済みのため本セッションでは実施しない
     （参考: 本走査は 103 の witness として minM=85,399,925・span 159 を
     認証した。0420z の K2603 sqMin witness span 278 より大幅に安い）。
+- part2 時点の並走状況: 0235z レーンが first 未確定 10 分母
+  {105,111,115,117,121,123,125,129,133,139} の一括確定をクレーム
+  （04:31Z・本キットの 4 分母 {101,107,109,131} と重複なし）。
+  161/167 は 0015z 第 4 弾、191/199 は 0235z レーンが確定済み。
 
 ## 主結果① FIRSTHIT 走査 [1,4e8]（完了・2 プロセス独立走査）
 
@@ -57,7 +61,7 @@
 - **sqMin null 6 分母に初の first 上界**: 105≤316・115≤232・123≤284・
   125≤251・133≤267・139≤262（K2603 は上界なし・本走査で初認証）。
 
-## 主結果② 113/119/127/137 の非 loophole・M\*=minM（独立 Python 類解析）
+## 主結果② 113/119/127/137 の非 loophole・M*=minM（独立 Python 類解析）
 
 loophole_check.py（出版 sha256 a47e0d8a…・列挙/走査コードと非共有）で
 minM の全原始≥5 類を再構築し ncut5min を独立計算:
@@ -74,27 +78,66 @@ minM の全原始≥5 類を再構築し ncut5min を独立計算:
 loophole 判定も全再現（81 gap 20・89 gap 1・78/82/164 loophole・
 75/85/87/91/93/95/97/99/112 非）。
 
-## 計画（part2 以降・実行中）
+## 主結果③ first(101)=166・first(109)=163・first(107)=196・first(131)=205（両側全称確定・part2）
 
-1. **スラブ走査 (4e8,2e9]**: 31 分母（corn 1e9 延長→2e9 延長・2 段階）。
-   minM(151)≤444,215,525（0015z 第3弾 witness）の確定と
-   161/167/191/199 の minM（first は 0015z 第4弾（クレーム中）・
-   0235z レーン（191/199 確定済み）が担当・本レーンは minM 側を補完）を含む。
-2. **first(101)/first(109)/first(107)/first(131)**: 構成列挙 s=165/162/195/204
-   （1 回確定補題・8 分割 ux チャンク・merge）→ first=minSpan5+1・
-   括弧 s=minSpan5−1・verify_configs.py 独立再検証・決定性・変異電池
-   （m2/m3odd・奇数帯は m3odd）。
-3. minM 確定 19 分母のうち first 未確定分母（105,111,115,117,121,123,125,
-   129,133,139）は witness span 231..315 で後続セッション候補
-   （111 は ncut5min(minM)=306 > best 300 で loophole の可能性あり・
-   first(111) 確定時に判定）。
+1 回確定補題（first(q0)=minSpan5+1・minSpan5 は全≥5点円の 5 点部分集合の
+最小 span）に基づく両側確定。main 列挙を witness span s=165/162/195/204 で
+8 分割 ux チャンク（b(i)=floor(i·s/8) 境界・coverageOK・dupConflicts=0）で
+完全列挙し、括弧を s=minSpan5−1 で実行:
 
-## エピステミック状態（part1 時点）
+| q0 | main s | minSpan5 | configs | pairs | bracket s | bracket pairs | 括弧判定 | **first(q0)** |
+|---|---|---|---|---|---|---|---|---|
+| 101 | 165 | 165 | 17 | 1,518,263,140 | 164 | 1,482,004,208 | NO_CONFIG | **166** |
+| 109 | 162 | 162 | 17 | 1,411,434,950 | 161 | 1,377,112,332 | NO_CONFIG | **163** |
+| 107 | 195 | 195 | 14 | 2,951,008,582 | 194 | 2,891,238,950 | NO_CONFIG | **196** |
+| 131 | 204 | 204 | 17 | 3,531,575,296 | 203 | 3,463,165,094 | NO_CONFIG | **205** |
+
+- 4 分母とも witness M = minM（**非 loophole・M\*=minM**・first は minM の円
+  で直接達成）: 独立 Python 類解析 ncut5min(minM)=166/163/196/205 が
+  JS 列挙の first と完全一致（loophole-0445z.json・2 つの完全独立コード
+  経路の一致）。part1 の witness 上界 4 本はすべて tight だった。
+- **検証電池（全 PASS）**:
+  - verify_configs.py（独立 Python・列挙コードと非共有・全 box 直接再走査
+    +C(n,5) 全探索）: 4 main merge とも all_ok（minSpan5 再導出
+    165/162/195/204・M・points・subset 全一致）。
+  - witness 電池 verify_witness_0445z.js: 4 witness とも 11/11 PASS
+    （span・M 因子分解・≥5点・box 内・denomExact・ncut5 一致）。
+  - **決定性**: q101m-r0 チャンク再実行が byte-identical（JSON 全フィールド
+    完全一致）。
+  - **変異電池 m2**（同一 g 集合で全 minSpan5 ちょうど +1）: スポット
+    q101m-r7 で g 集合・pairs 完全同一・minSpan5 165→166/202→203 を確認後、
+    全 8 チャンク変異 merge で minSpan5=166・NO_CONFIG となり
+    verify_configs.py が all_ok=false（minSpan5_global_mismatch）で **KILL**。
+  - **変異電池 m3odd**（denomExact フィルタ緩和）: スポット q101m-r3 で
+    39,609 円爆発（原本 0 円）・全円 denomExact 違反・最小 span 19 の違反円
+    を確認（verify_configs.py check#1 で即 **KILL**・サマリー出版）。
+- **リセット越え再現**: 本セッションは環境リセット 2 回を跨いだ。
+  リセット前（04:28–04:35Z）とリセット後再実行（04:42–04:49Z）の
+  2 回の完全独立ドライバ実行で、全 12 merge（4 main + 8 bracket）の
+  pairs・survivors・configs・minSpan5・verdict が完全一致
+  （q101m 1,518,263,140・q109m 1,411,434,950・q107m 2,951,008,582・
+  q131m 3,531,575,296・括弧 4 本とも NO_CONFIG）。
+
+## 計画（part3 以降・実行中）
+
+1. **スラブ走査 (4e8,1e9]**: 31 分母の minM>4e8 を埋める（corn 1e9 延長
+   完了: 25,423,491 素数・305,081,892B・append 287.3s）。2 プロセス分割
+   （T1: 135..169 奇数 15 分母 + 112・T2: 171..199 奇数 15 分母）。
+   minM(151)≤444,215,525（0015z 第3弾 witness）の確定見込み。
+2. **スラブ走査 (1e9,2e9]**: 残り null 分母（corn 2e9=589MB・単一
+   プロセスのみ・メモリ制約）。
+3. 151 の loophole 判定（minM 確定後）・minM 表更新・K2610 item・
+   session log。
+
+## エピステミック状態（part2 時点）
 
 - minM 19 値・minM>4e8 31 認証は F 網羅走査 [1,4e8]（K2560+スケーリング
-  補題で走査完全性）による全称。first 上界は witness 付き認証。
-  113/119/127/137 の非 loophole・M\*=minM は独立 Python 類解析で確定
-  （first 値自体は既出版の両側全称確定値を参照）。
-- アンカー 14/14・visitedF/visitedProc プロセス間一致。
+  補題で走査完全性）による全称。
+- **first 4 値（166/163/196/205）は両側全称確定**: main 列挙の完全性
+  （span≤s の≥5点円は ux チャンク分割で重複なく全列挙・coverageOK）と
+  括弧 NO_CONFIG（s−1 で存在しない）の合わせ技。非 loophole・M\*=minM は
+  独立 Python 類解析で確定。
+- アンカー 14/14・visitedF/visitedProc プロセス間一致・検証電池全 PASS・
+  リセット越え 2 回実行の完全再現。
 - **11×11 空盤は UNKNOWN 不変**・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）・PC 到達不可（scheduled task）。
