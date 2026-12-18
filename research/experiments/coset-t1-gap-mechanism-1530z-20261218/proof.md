@@ -205,6 +205,48 @@ $\delta = 2a + b - m \equiv 0 + 0 = 0 \pmod 8$（$2a \equiv 0 \pmod 8$）。∎
 機械検証: 脅威ゾーン・センサス（$m \le 20000$）で W-最適トップクラスター 1006 構成、
 すべて $\delta \equiv 0 \pmod 8$、$\min \delta = 32$。
 
+## 6.5 命題 G2: top-cluster 脅威の構造的不可能性（全称）
+
+> **命題 G2**. $W(B) \equiv 2 \pmod 4$ のクラスでは、いかなる top-cluster
+> 5 点部分集合 $\{(\pm a, \pm b), (0, m)\}$ も $\mathrm{span\_rot} \le W + 6$
+> を満たさない。すなわち **top-cluster 経由の gap-8 反例は全称で不可能**。
+
+証明。top-cluster の $\mathrm{span\_rot} = 2a + 2b$（$m < a + b$（斜辺 < 直角和）
+より $m + a + b < 2a + 2b$）、$\mathrm{span} = \max(2a,\ m + b)$。
+脅威は $\mathrm{span\_rot} \le W + 6$ と $W \le \mathrm{span}$ を要求する。
+
+**ケース B（$\mathrm{span} = 2a \ge m + b$）**: $2a + 2b \le W + 6 \le 2a + 6$
+より $2b \le 6$、$b$ 奇より $b \in \{1, 3\}$。$b = 1$ は
+$m^2 - a^2 = 1$、すなわち $(m-a)(m+a) = 1$ で退化のみ。$b = 3$ は
+$(m-a)(m+a) = 9$ で $(m, a) = (5, 4)$ のみ。このクラスは $W = 8 \equiv 0 \pmod 4$
+で予想のスコープ外。
+
+**ケース A（$\mathrm{span} = m + b \ge 2a$）**: $2a + 2b \le W + 6 \le m + b + 6$
+より $\delta := 2a + b - m \le 6$。$a \equiv 0 \pmod 4$（$2a \equiv 0 \pmod 8$）
+と補題 M（$b \equiv \pm m \pmod 8$）より
+$\delta \equiv b - m \equiv 0, 2, 6 \pmod 8$、よって $\delta \in \{0, 2, 6\}$
+（$\delta \ge 0$ は K2615 補題 1）。各場合を $a^2 + b^2 = m^2$ に代入:
+- $\delta = 0$（$m = 2a+b$）: $a^2 + b^2 = (2a+b)^2$ より $a(3a + 4b) = 0$:
+  退化のみ。
+- $\delta = 2$（$m = 2a+b-2$）: $4b(a-1) = -3a^2 + 8a - 4$。$a \ge 4$ で
+  右辺 < 0（$a = 4$ で $-20$）、$b > 0$ と矛盾。$a = 0$ は $m = -1$ で無効。
+- $\delta = 6$（$m = 2a+b-6$）: $4b(a-3) = -3a^2 + 24a - 36$。
+  $a = 4$ のみ正で $b = 3$、$m = 5$（スコープ外）。$a \ge 8$ で右辺 < 0。
+
+いずれの場合もスコープ内の解は存在しない。∎
+
+**帰結**: K2626 が open として残した top-cluster の窄間
+（異符号 $b$ で span = W+2・$\delta = 2$）は**未観測ではなく構造的に不可能**。
+W-最適に限定した G1 の脅威排除を、非最適（span = W+2, W+4, W+6）まで含む
+全 top-cluster に拡張する。これにより gap-8 反例の候補構造は
+edge-cluster（+arc/other）に限定される。
+
+機械検証（`scripts/g2_verify.py` → `outputs/g2-topcluster-200000.json`）:
+$m \le 200000$・W ≡ 2 mod 4 gap クラス 12952 件の top-cluster 61570 構成で
+$\mathrm{span\_rot} \le W + 6$ は 0 個。$\min(\mathrm{span\_rot} - W) = 32$
+（$m = 29$, $a = 20$, $b = 21$）。脅威ゾーン・センサス（§7）の min top δ = 32
+と一致。
+
 ## 7. gap-8 予想の脅威分析（条件付き帰着）
 
 **gap-8 予想（K2623 で open として記録）**: $W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$。
@@ -301,18 +343,28 @@ rung 下）は構造的には排除されない。ただし Pell 族 + rung 下�
 （$m = 20905, 77285$）では $y_b - y_a = 2904, 2134$ であり、
 Pell 対の直下に高さ差 2 の rung が来る組合せは $m \le 200000$ で未観測。
 
+**補題 E1′（E1 の強化・全称）**: E1 の場合分けで隣接性は使われていない。
+垂直対を rung $r$、シングルを rung $s$（**間隔任意**）に含む 5 点構成も
+$\mathrm{range}_y \ge y(r) + y(s)$。よって span ≤ W+2 の任意の edge 構成は
+ペア rung とシングル rung の高さ和 ≤ W+2 を要求する（非隣接も含む）。
+ただし上の S2 センサスは隣接対のみを数えたため、非隣接シングルの
+span ≤ W+2 edge 構成の不在は $m \le 20000$ の全列挙でのみ確認済み
+（$m \le 200000$ では open）。
+
 ## 8. エピステミック状態
 
 - 証明済み（全称・初等）: A1–A5、C1、定理 T1 と系、**定理 T2（no-chord・
-  $D(B) \\le 2W(B) - 2$ 無条件・T(B)/T(A) は全称で非 failure・K2624 §5 完全解決）**、
-  補題 M・M1、補題 P、命題 G1、補題 E1。
+  $D(B) \le 2W(B) - 2$ 無条件・T(B)/T(A) は全称で非 failure・K2624 §5 完全解決）**、
+  補題 M・M1、補題 P、命題 G1、**命題 G2（top-cluster 脅威の全称不可能性）**、
+  補題 E1・**E1′（隣接性不要の強化）**。
 - 有限機械結果（全称の一部ではない）: T1 センサス 0 違反、$D = 2W$ 不在、
   両側境界、隣接 rung 12 対、脅威ゾーン 1358 構成 0 脅威、最下位 rung 反例 2 件、
   キリング構成上界 2 実例、S2 センサス 5 対 + 5 クラス全列挙 0 構成
   （Type E 完全不在 $m \le 200000$）、高さ差 2 対の存在（$m = 85$・無限族
   $m = t^2 + 1$）。
 - open のまま: gap-8 予想そのもの（$W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$）、
-  span > W の top/edge 構成の窄間、arc/other の一般理論。
-  （$D \equiv 0 \pmod 8$ コセットの $T(B)$ 非 failure は定理 T2 で解決済み。）
+  非隣接シングルの edge 構成（span ≤ W+2・m > 20000）、arc/other の一般理論。
+  （top-cluster 窄間は命題 G2 で閉鎖、$D \equiv 0 \pmod 8$ コセットの $T(B)$
+  非 failure は定理 T2 で解決済み。）
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費。check.py/build.py は未実施
   （repo checkout なし。慣例開示）。実行環境は scheduled task のため PC 非到達。

@@ -16,6 +16,8 @@
 | 命題 G1（W-最適トップクラスターの $\delta = 2a+b-m \equiv 0 \bmod 8$） | **proved**（初等） | M |
 | gap-8 予想の脅威局在化（Type E 経由の反例は Pell 族 + rung 下存在 + $W' - W \in \{0,2\}$ に限る） | 条件付き帰着（証明済み部分と有限観測からなる） | P, M1, 有限センサス |
 | **補題 E1**: 垂直対 + 隣接 rung シングル構成の span ≤ W+2 は隣接対の高さ和 ≤ W+2 を強制 | **proved**（全称・初等・場合分け） | — |
+| **命題 G2**: W ≡ 2 mod 4 クラスのいかなる top-cluster も span_rot ≤ W+6 不可（Diophantine: δ ∈ {0,2,6} が円方程式と矛盾、δ=6 の唯一解 m=5 は W ≡ 0 mod 4 でスコープ外）。**top-cluster 窄間（異符号 b・span=W+2・δ=2）は構造的に不可能** | **proved**（全称・初等） | M, K2615 補題1 |
+| **補題 E1′**: E1 は隣接性不要（垂直対 rung r + シングル rung s・間隔任意で range_y ≥ y(r)+y(s)）。span ≤ W+2 の全 edge 構成はペア/シングル rung 高さ和 ≤ W+2 を要求。非隣接シングルの不在は m ≤ 20000 全列挙のみ（200000 は open） | **proved**（全称・初等） | — |
 | Type E（single-adjacent-to-pair）構成の完全不在（$m \le 200000$・両符号）: 必要条件を満たす隣接対は 5 対のみ（425, 1105, 19805, 19825, 25877）、5 クラス全列挙で構成 0 | 有限・決定的（E1 + センサス + 全列挙） | E1 |
 | 高さ差 2 の rung 対は**存在する**（$m = 85$: 隣接 rung 36/40 に 77/75、無限族 $m = t^2+1$・$t$ 偶数）: セッション内仮説「高さ差 2 なし」は検索バグと判明し廃棄 | **proved**（無限族の初等証明） | — |
 | gap-8 予想そのもの（$W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$） | **open**（K2623 から不変） | — |
@@ -58,6 +60,7 @@ python3 t1_census.py          # m<=200000 センサスから T1・両側境界�
 python3 adjacent_rungs.py     # 同符号隣接 rung の Pell 検証、m<=200000、~4分
 python3 threatzone.py        # 脅威ゾーン全列挙、m<=20000、~2分
 python3 typee_census.py      # Type E 完全不在: 必要条件センサス + 5クラス全列挙、m<=200000、~5分
+python3 g2_verify.py         # 命題G2: top-cluster脅威不在、m<=200000、~4分
 python3 census.py 20000       # センサス再生成（t1_census.py は census-*.json がなければ自力計算）
 ```
 
@@ -71,6 +74,7 @@ python3 census.py 20000       # センサス再生成（t1_census.py は census-
 - `scripts/adjacent_rungs.py` → `outputs/adjacent-rungs-200000.json`
 - `scripts/threatzone.py` → `outputs/threatzone-20000.json`, `outputs/threatzone-configs-20000.csv`
 - `scripts/typee_census.py` → `outputs/typee-adjacent-200000.json`（補題 E1 必要条件センサス・5 対・5 クラス全列挙・高さ差 2 訂正データ）
+- `scripts/g2_verify.py` → `outputs/g2-topcluster-200000.json`（命題 G2: 12952 クラス 61570 構成・脅威 0・min(span_rot−W)=32）
 - `scripts/census.py` — センサス生成器（census-<LIMIT>.json）
 
 ## エピステミック状態（要約）
@@ -78,7 +82,8 @@ python3 census.py 20000       # センサス再生成（t1_census.py は census-
 - 全称主張は手証明のみで成立。機械検証は有限区間での反例ハント・構造確認
   （T1: 71141 クラス 0 違反、T2: 142282 コセット 0 違反、Pell: 12/12、
   脅威ゾーン: 1358 構成 0 脅威、Type E 完全不在: 必要条件 5 対 + 5 クラス全列挙 0 構成）。
-- gap-8 予想・span > W の top/edge 窄間・arc/other 理論は open。
+- gap-8 予想・arc/other 理論・非隣接シングル edge 構成（span ≤ W+2・
+  m > 20000）は open。top-cluster 窄間は**命題 G2 で閉鎖**、
   $D \equiv 0 \bmod 8$ コセットの $T(B)$ 非 failure は**定理 T2 で解決済み**。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。実行環境は scheduled task（PC 非到達）。
