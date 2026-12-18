@@ -151,3 +151,30 @@ Inputs are the sha-pinned published artifacts listed in the summary
 checkpoint pickle stays outside the repo), then run
 `scripts/ifadopted_frontier_refresh_r5.py` from a checkout root. All
 audits are fail-closed; any drift aborts.
+
+## Addendum (same session): next-bracket key worklist
+
+`scripts/extract_next_bracket_r5.py` (7 sha-pinned inputs, audits
+A0-A6 in `output/audit-log-next-bracket.txt`, 7/7 PASS) enumerates the
+unknown cost children of every still-unknown viable class under
+ifadopted_r5 with unknown <= 56, as canonical S5 keys, deduplicated
+across classes and ranked by cross-class coverage:
+
+- bracket: **32 classes** (unknown 47-56), head 20421@47, 16757@48,
+  23963@48, 16371@49, 30345@50, 10324@51, 12264@51, 5473@51, 23101@52.
+- **1,712 distinct keys** (1,718 key-class pairs; only 6 keys serve 2
+  classes, none serve 3+). Output:
+  `output/next-bracket-children-r5-u56.csv` (priority, s5_index, key,
+  legal, serves_count, serves_classes), summary:
+  `output/next-bracket-summary-r5-u56.json`.
+- fail-closed checks: every key re-derived from the graph + all four
+  verdict sources (unknown in each), canonical-safe, in-universe at
+  its s5_index, not quarantined, and regenerated as a Board child of
+  every class it serves (1,718/1,718 pairs, 0 misses).
+- **Strategic reading**: the near-free well is dry. After the 1300z
+  5-key measurement, the cheapest remaining class closure costs ~47
+  measurements of ~92-legal positions (mean legal 91.6 across the
+  bracket; the 5 measured keys had 74-84). Projection-level free-class
+  gains now cost ~50 exact S5 verdicts each, so further frontier
+  movement needs either sustained measurement volume, structural
+  solver gains, or chain-owner adoption of the pending sources.
