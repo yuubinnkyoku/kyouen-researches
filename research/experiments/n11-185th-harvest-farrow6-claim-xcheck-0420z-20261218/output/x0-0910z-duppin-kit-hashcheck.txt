@@ -1,0 +1,44 @@
+X0 hash check (addendum): research/experiments/n11-r26286-duppin-side-0910z-20261216/ (22 files + MANIFEST)
+Session: 0420z long-lane, 2026-12-18 (addendum, same session). Same method as the other X0
+legs (fresh GitHub API fetch, independent pure-JS SHA-256, kit MANIFEST-sha256 as expected).
+Result: 22/22 MATCH, 0 BAD.
+
+expected-sha256 (kit MANIFEST)                          path                                        status   chars
+5d0c7a5392f08b5e1d9864bf7567570a4126db33827612267beef4207c8dbe62  ./README.md                       MATCH   3800
+6e829e673a69eb3d279c184d7c25861615cbdcf7c621cf26ef59028109c6f4b7  ./evidence/pin-comparison.txt     MATCH    939
+59f37e45fa3ffbe2b0e5f2c409b90fb428ce1dc9d46b7142d7eac4f1c994d647  ./evidence/walk-index-0930z.txt    MATCH 336889
+69a69bdcf99c9ae6410bd159c31160a2554c1c3a9a4437c6d6867f0379c3afa8  ./output/input.csv               MATCH     46
+3e028eaace71423b33129a3570c83a55bff3d14d10fbbe285898ccef767fd309  ./output/measure.log             MATCH    284
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./output/r26286.15000000.pp1.err  MATCH      0
+4b5631637168ff45d27716ccd09b3e0d6b0512630cddd47f60b1cfe5fe5d22c1  ./output/r26286.15000000.pp1.out  MATCH    270
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./output/r26286.15000000.pp2.err  MATCH      0
+4b5631637168ff45d27716ccd09b3e0d6b0512630cddd47f60b1cfe5fe5d22c1  ./output/r26286.15000000.pp2.out  MATCH    270
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./output/r26286.15000000.pp3.err  MATCH      0
+4b5631637168ff45d27716ccd09b3e0d6b0512630cddd47f60b1cfe5fe5d22c1  ./output/r26286.15000000.pp3.out  MATCH    270
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./output/r26286.15000000.pp4.err  MATCH      0
+4b5631637168ff45d27716ccd09b3e0d6b0512630cddd47f60b1cfe5fe5d22c1  ./output/r26286.15000000.pp4.out  MATCH    270
+c2065d9b6581f9eddc05d29ebc1ed22741e752e68302b90262205f648d07c57b  ./output/r26286.done              MATCH     19
+7d49ddd9d55345b55bbc2bbc4f41c6e29f428791c1278659a03f0f45e93050d7  ./output/r26286.third.A.15000000  MATCH    117
+570098aad380bbc878fe9bc1b2665d474abd8464adb7438829f06e33f68a68f9  ./output/r26286.third.B.15000000  MATCH    117
+cf46add3b0580e1bf4b3137bec49876bb166f624852e2ff251ed4ef8c62944aa  ./output/r26286.third.done        MATCH     34
+f96f7e586f52ed067eaa1e967ae1e9b528e097cc7c366ba9c4fd39d23fafbbbf  ./output/x5empty_run1.log         MATCH   1058
+f96f7e586f52ed067eaa1e967ae1e9b528e097cc7c366ba9c4fd39d23fafbbbf  ./output/x5empty_run2.log         MATCH   1058
+f96f7e586f52ed067eaa1e967ae1e9b528e097cc7c366ba9c4fd39d23fafbbbf  ./output/x5empty_run3.log         MATCH   1058
+367a04bac0d666ba49820fbff71ad19ce9cb914afa6d9c6a99034aa511d05647  ./scripts/r26286_battery.sh       MATCH   2846
+0f903671a9ff614ff2ea204045b9c98a6431152f5043a63b72b8399d9341b1fa  ./scripts/x5_empty_closeout.py    MATCH  10292
+
+SUMMARY: 22/22 MATCH, 0 BAD.
+
+Observations (public-data comparison vs the 0840z remeasure kit):
+- third.A/B parse node-identical to the 0840z remeasure (result=2, expansions=4,296,829,
+  inner=2,345,023, quads=95670, ttOverwrites=454819, memoPower=22, clean) but with distinct
+  wall times (12.62/12.91 here vs 12.61/12.86 there), and measure.log differs: the two kits
+  are genuinely separate deterministic runs, not copies.
+- Gate .out/.err, r26286.done, input.csv and the x5empty_run*.log are byte-identical across
+  the two kits (same sha256), consistent with deterministic node-exact outputs whose integer
+  wall seconds coincided (7/7/6/7 s).
+- evidence/walk-index-0930z.txt (336,889 chars) hashes to 59f37e45..., exactly the value the
+  0840z kit's walk-index reconstruction evidence asserted; the loop on that X5 claim is now
+  closed from public data.
+- The r26286 side of the r3293/r26286 duppin pin is now verified at two independent published
+  measurements (0910z battery, 0840z remeasure) plus the 185th lane r3293 raws.

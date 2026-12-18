@@ -77,3 +77,15 @@ in claim messages, not independently verifiable (disclosed).
   files and remeasure raws verified this session).
 - check.py/build.py not run (no repo checkout; n11-lane convention). PC unreachable; no mount
   (scheduled task).
+
+## Addendum (same session): X0 of the 0910z r26286-duppin-side battery kit
+The 0910z battery kit research/experiments/n11-r26286-duppin-side-0910z-20261216/ (22 files +
+MANIFEST) was also fully hash-verified: 22/22 MATCH, 0 BAD, including the 336,889-char
+walk-index-0930z.txt (sha256 59f37e45..., exactly the value the 0840z kit's reconstruction
+evidence asserted). Its third pair parses node-identical to the 0840z remeasure (2 @4,296,829,
+expansions=2,345,023, quads=95670, ttOverwrites=454819, memoPower=22) with distinct wall times
+(12.62/12.91 vs 12.61/12.86), and its measure.log differs: the two kits are genuinely
+separate deterministic runs. Gate .out/.err, done, input.csv and the x5empty logs are
+byte-identical across the two kits (deterministic node-exact outputs; integer wall seconds
+coincided). The r26286 side of the duppin pin is now verified at two independent published
+measurements plus the 185th lane r3293 raws. Evidence: output/x0-0910z-duppin-kit-hashcheck.txt
