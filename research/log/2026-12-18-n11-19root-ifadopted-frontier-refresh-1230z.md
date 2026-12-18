@@ -78,4 +78,22 @@ chain-owner のみ。check.py / build.py 未実施（graphは公開build script
   (3) 1200z kitのcensus-closable 40 classとの交差で
   「測定可能かつfreeに近い」候補の絞り込み。
 
+## Addendum（同セッション・出版後追記コミット）
+
+- **残り5子のkey特定完了**: `scripts/extract_residual_children.py`
+  （同一pin・同一fail-closed論理）で候補4classの残り子を全特定し
+  `output/residual-children-nearfree.csv` として出版。5子とも
+  merged cache・update8 receipts・台帳decisiveの全不在を機械確認
+  （coverage gap説をkey単位で確定）:
+  - 11779 (root16/third69): s5_index **93823** =
+    `1297036830121656320:131073`
+  - 19299 (root37/third30): **645317** = `1153062242096250880:67633152`
+  - 20417 (root37/third80): **671129** = `1155173373140013056:131072`
+  - 23482 (root26/third40): **550446** = `1153203048571469824:16` と
+    **744767** = `1152921573611536384:16`
+- 各子は単一S5局面。ifadopted投影の下、**5回の直接df-pn測定**
+  （または欠落cache源からの回収）で4classすべてがfree候補になる。
+  次回セッションはこの5keyの測定可能性判定（現行census worklist
+  到達性・mount側probe-worklist 202992f5での所在）から。
+
 11x11 空盤は UNKNOWN のまま。全19二石rootも UNKNOWN。

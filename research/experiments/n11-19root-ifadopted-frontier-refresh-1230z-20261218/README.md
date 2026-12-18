@@ -116,6 +116,26 @@ re-covered from that source or re-measured. The remaining 3 of the 7
 here. X4 total: 785/789 consistent, the 4 rows flagged
 `consistent=False` in `output/ledger-class-xcheck.csv`.
 
+### Addendum: the 5 residual children identified (same session)
+
+`scripts/extract_residual_children.py` (same pins, same fail-closed
+logic) extracts the exact residual children; all 5 are confirmed
+absent from the merged cache, update8 receipts AND the ledger
+decisive set (machine-checked), and are published in
+`output/residual-children-nearfree.csv`:
+
+| class | serves (first, third) | child s5_index | canonical key |
+|---|---|---:|---|
+| 11779 | (16, 69) | 93823 | `1297036830121656320:131073` |
+| 19299 | (37, 30) | 645317 | `1153062242096250880:67633152` |
+| 20417 | (37, 80) | 671129 | `1155173373140013056:131072` |
+| 23482 | (26, 40) | 550446 | `1153203048571469824:16` |
+| 23482 | (26, 40) | 744767 | `1152921573611536384:16` |
+
+Each is a single S5 position: 5 direct df-pn measurements (or recovery
+of the missing cache source) close all four classes under the
+ifadopted projection.
+
 ### Ranked closure table composition (public-algorithm disclosure)
 
 `output/closure-classes-ifadopted.csv` ranks the best class per
@@ -153,6 +173,8 @@ monotonicity (free 32 <= 34 <= 35, newly free 3, newly excluded
   (3 newly free, 1,380 newly excluded)
 - `output/ledger-class-xcheck.csv` -- 789-class ledger-vs-graph
   cross-check (4 `False` rows = the coverage-gap classes)
+- `output/residual-children-nearfree.csv` -- the 5 residual child
+  keys of the 4 near-free classes (addendum)
 - `output/audit-log.txt` -- 13 audit lines
 
 CSVs are published with LF endings (csv.writer CRLF normalized).
