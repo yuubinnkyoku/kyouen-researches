@@ -103,6 +103,21 @@ phase Aは公刊engine+censusから決定的に再生可能のため切詰めフ
   〔split 4・done 107〕・60,811B・sha256
   `b3cfe4b98d85e9762ad3fefc3dd37754279c901945648430e088315493f0669a`・
   cat partaa partab > inc2-269468.jsonl でREASSEMBLE-IDENTICAL検証済み）。
+- 第4回push（02:57Z・環境リセット復旧）: **02:50Zにsandbox環境リセット発生**
+  （Koyeb remote command失敗後 /home/user/work 喪失・worker 2本消滅）。
+  **出版chainからの完全復旧を実測**: 1530z seed + inc1（5分割）+ inc2（2分割）を
+  GitHubから再取得（全13ファイルbyte数一致・seed sha256 de7cb3a1…・inc1再結合
+  d8e29adf…・inc2再結合 b3cfe4b9…）→ engine（df9bf461…・113,910B・get_file_contents
+  は64KB切詰め無しを今回実測）→ census再生成167s（8df102ba…一致）→
+  plan65再生成（08ae539a…一致・71,571行）→ merge-dedup 1130 record
+  （splitMismatch 0・doneConflict 0・dedupIdentical 0）→ progress65
+  **doneCfrac 25.87%・全フィールドcur-snap2と一致**。
+  partition再実行: pending 477葉 → laneA2 239 / laneB2 238
+  （sumC=995,524,894,386=pendC完全一致・sumA=501,342,067,615/
+  sumB=494,182,826,771・旧657葉から180葉閉鎖分を反映）。
+  worker 2本を02:55Zに再起動（laneA2/laneB2・--outはmerged-r1コピー起点）。
+  **多層出版chainのクラッシュリカバリ経路が実地検証された**
+  （incrementの行境界分割出版規約が復旧を可能にした）。
 
 ## 出版形式
 
