@@ -151,6 +151,13 @@ phase Aは公刊engine+censusから決定的に再生可能のため切詰めフ
   〔すべてdone〕・20,241B・sha256
   `d9ac2c8bf3593c0927059109783ee6ac58ce5e173402c62cdb0b5801847cb125`・
   単一ファイル出版）。
+- 第9回push（03:49Z・進捗push 7）: **269468 doneCfrac 56.62%**（426 done slices・
+  doneC=760,522,825,463・pendC=582,499,863,901・**cyclic 0**・不変式OK・
+  leaves=52,475,083,484・closed=680,469,621・closedMultSum同値・
+  nodes=193,358,964,850）。push 6起点+6.59pp/約10分（実測 doneC 約8.9e9/min）。
+  出版: `output/inc7-269468.jsonl`（30 record〔すべてdone〕・16,909B・sha256
+  `7812963c5b196aef09b5abe7dc8d738de726509a9f5fac8a191dce577bb522a2`・
+  単一ファイル出版）。
 
 ## 出版形式
 
