@@ -1,0 +1,208 @@
+# コセット T-代数と T1 のコセット版（q0=2）: 手証明メモ
+
+*fast lane 2026-12-18 1530z セッション。機械検証は `scripts/`（Python・有限区間）。
+依存: K2572（W・D・failure の定義）、K2615（witness-window 定理・全称・円不要）、
+K2622（type c/d 転置対定理）、K2623（補題 0・S5・向き二分法）。*
+
+## 0. 設定
+
+- $m$ は奇数。$C_m = \{(x,y)\in\mathbb{Z}^2 : x^2+y^2 = m^2\}$。
+- **B（type c コセット）**: $B = \{(x,y)\in C_m : x \equiv 0 \pmod 4,\ y \text{ 奇}\}$。
+  K2623 補題 0 より type c の点はすべて $x \equiv 0 \pmod 4$（$x$ 偶、$y$ 奇）。
+- **A（type d コセット）**: $A = \{(x,y)\in C_m : x \text{ 奇},\ y \equiv 0 \pmod 4\}$。
+- $W(X) = \min_{|Q|=5} \max(\mathrm{range}_x, \mathrm{range}_y)$、
+  $D(X) = \min_{|Q|=5} \max(\mathrm{range}(x{-}y), \mathrm{range}(x{+}y))$、
+  failure $\iff W = D$（K2572/K2615 と同じ定義）。
+- $T(x,y) = (x{-}y,\, x{+}y)$（45° 回転・スケール付き）、$\rho(x,y) = (-y, x)$（90° 回転）。
+- $|B| \ge 5$ のときのみ $W(B), D(B)$ が定義される（以下既定）。
+
+## 1. コセット T-代数（補題 A1–A5、全て初等）
+
+**A1** $\rho(B) = A$。
+証明: $B \ni (x,y)$ のとき $(-y)^2 + x^2 = m^2$ なので $\rho(x,y) \in C_m$。
+$x \equiv 0 \pmod 4$, $y$ 奇より $\rho(x,y)$ の第 1 座標 $-y$ は奇、第 2 座標 $x \equiv 0 \pmod 4$。
+よって $\rho(B) \subseteq A$。 $\rho$ は全単射で $\rho^{-1} = \rho^3$ も同様の座標検査で
+$A$ を $B$ に写すので $\rho(B) = A$。∎
+
+**A2** $T^2(x,y) = (-2y, 2x)$、したがって $T^2(B) = 2\rho(B) = 2A$。∎（直接計算）
+
+**A3** $W(T(B)) = D(B)$。
+証明: $T: B \to T(B)$ は全単射で、5 点部分集合 $Q \subseteq B$ と $T(Q) \subseteq T(B)$ は
+一対対応。$\mathrm{range}_u(T(Q)) = \mathrm{range}(x{-}y)(Q)$、
+$\mathrm{range}_v(T(Q)) = \mathrm{range}(x{+}y)(Q)$。定義の min は同一の有限集合族にわたる。∎
+
+**A4** $D(T(B)) = 2W(B)$。
+証明: $D(T(B)) = W(T^2(B))$［A3 を集合 $T(B)$ に適用］$= W(2A)$［A2］
+$= 2W(A)$［相似スケール］$= 2W(B)$［A1 と回転不変性〕。∎
+
+**A5** $T^4(B) = 4B$。証明: $T^4 = -4\,\mathrm{id}$（点ごと）で、$B$ は中心対称
+（$(x,y) \in B \iff (-x,-y) \in B$、$C_m$ の中心対称性と座標条件の保存）。∎
+
+機械検証: $m \le 3000$ の奇数 953 クラスで A1–A5 全チェック 0 違反
+（`outputs/talgebra-coset.json`）。
+
+## 2. T(B) の弦パリティ（補題 C1）
+
+$T(B)$ の点は $u = x{-}y,\ v = x{+}y$ と書くと $u, v$ は奇数で
+$$u + v = 2x \equiv 0 \pmod 8. \tag{2.1}$$
+
+**(a) すべての弦の座標差は $\equiv 0 \pmod 8$。**
+等 $v$ の 2 点 $(u_1, v), (u_2, v)$: (2.1) より $u_1 \equiv u_2 \equiv -v \pmod 8$ なので
+$|u_1 - u_2| \equiv 0 \pmod 8$。等 $u$ の 2 点も同様。∎
+
+**(b) $T(B)$ に軸点はない。** $u = 0 \iff x = -y$ は $x \equiv 0 \pmod 4$（偶）と $y$ 奇で
+不可能。$v = 0 \iff x = y$ も同様。∎
+
+**(c) $|T(B)| = |B|$ は偶数。** $B$ は鏡映対 $(x, \pm y)$ の合併で $y$ 奇ゆえ $y \ne 0$、
+軸点なし。∎
+
+## 3. 定理 T1（コセット版）
+
+> **定理 T1**. $m$ 奇、$|B| \ge 5$ とする。このとき常に $D(B) \le 2W(B)$ であり、
+> $D(B) \not\equiv 0 \pmod 8$ ならば $D(B) < 2W(B)$、すなわち $D(B) \le 2W(B) - 2$。
+
+証明。K2615 補題 1（任意の有限集合で $W \le D$）を $T(B)$ に適用すると
+$W(T(B)) \le D(T(B))$、A3・A4 より $D(B) \le 2W(B)$。
+等号 $D(B) = 2W(B)$ は $W(T(B)) = D(T(B))$、すなわち $T(B)$ の failure と同値。
+K2615 witness-window 定理（任意有限 $X \subset \mathbb{R}^2$・円不要）により、
+failure ならば座標差 $= W(T(B)) = D(B)$ の witness 弦（等 $v$ または等 $u$ 対）が
+$T(B)$ 内に存在する。補題 C1(a) よりその差は $\equiv 0 \pmod 8$。
+ゆえに $D(B) = 2W(B) \Rightarrow D(B) \equiv 0 \pmod 8$。対偶が主張。
+$D(B)$ は偶数（$u, v$ 奇なので range は偶）なので $D(B) \le 2W(B) - 2$。∎
+
+> **系 T1'**. $D(B) \not\equiv 0 \pmod 8$ なら $T(B)$（$2m^2$ 円の type-a コセット）は
+> failure しない。K2624 §5 が open として残したコセットレベル問題
+> （$2m^2$ の type-a coset $T(B), T(A)$ の非 failure）は、$D \equiv 0 \pmod 8$ の
+> 部分族にまで帰着された。
+
+> **系（gap 双対性）**. $\mathrm{gap}(T(B)) = D(T(B)) - W(T(B)) = 2W(B) - D(B)$。
+> 経験的両側境界 $W + 8 \le D \le 2W - 18$（$m \le 200000$、$\min(2W - D) = 18$、
+> 違反 0）は「$B$ の gap 予想成立かつ $\mathrm{gap}(T(B)) \ge 18$」を意味する。
+
+機械検証: $m \le 200000$・71141 クラス（全 W mod 4）で T1 違反 0、$D = 2W$ の
+クラス 0（`outputs/t1-census-200000-summary.json`）。W ≡ 2 mod 4 の非 failure
+12952 クラスの $(W \bmod 8, D \bmod 8)$ ヒストグラム:
+$(2,2): 5624$, $(6,6): 5397$, $(6,0): 544$, $(2,0): 499$, $(2,6): 353$,
+$(6,2): 341$, $(6,4): 99$, $(2,4): 95$。$D \equiv 2 \pmod 4$（T1 の適用外にならない
+$D \not\equiv 0 \bmod 8$ そのもの）が 90.5%。
+
+## 4. mod-8 補題（補題 M）
+
+> **補題 M**. $B$ の各点 $(x,y)$ は $y \equiv \pm m \pmod 8$。
+
+証明。$x \equiv 0 \pmod 4$ より $x^2 \equiv 0 \pmod{16}$。円の式から
+$y^2 \equiv m^2 \pmod{16}$。奇数の平方 mod 16 は $1$（$\equiv \pm 1 \pmod 8$）か
+$9$（$\equiv \pm 3 \pmod 8$）で、$y^2 \equiv m^2 \pmod{16} \iff y \equiv \pm m \pmod 8$。∎
+
+> **系 M1**. rung の高さ $y_b, y_c$（正値）について、$y_b \equiv y_c \pmod 8$（同符号）
+> $\iff y_b + y_c \equiv \pm 2m \equiv 2 \pmod 4$。異符号なら $y_b + y_c \equiv 0 \pmod 8$、
+> $y_b - y_c \equiv \pm 2m \pmod 8$。
+
+## 5. 隣接 rung の Pell 補題（補題 P）
+
+> **補題 P**. $B$ が rung $x_b$ と $x_c = x_b + 4$（隣接 rung）に点を持ち、高さが
+> 同符号（$y_c - y_b = 8k$, $k \ge 1$）とする。$W' = y_b + y_c$ とおくと:
+> (i) $x_b + x_c = -2kW'$（左縁側。右縁側の鏡像は $+2kW'$）。
+> (ii) $k$ は奇数、$W' \equiv 2 \pmod 4$、$4m^2 = (4k^2+1)(W'^2 + 16)$。
+> (iii) 同値な形: $m^2 = (4k^2+1)(w^2 + 4)$、$w = W'/2$ は奇数。
+
+証明。円の式の差 $(x_c^2 - x_b^2) = -(y_c^2 - y_b^2)$ より
+$(x_c - x_b)(x_c + x_b) = -(y_c - y_b)(y_c + y_b) = -8kW'$。$x_c - x_b = 4$ より (i)。
+(i) より $x_b = -kW' - 2$、$y_b = (W' - 8k)/2$。$m^2 = x_b^2 + y_b^2$ に代入:
+$$4m^2 = (2kW' + 4)^2 + (W' - 8k)^2 = (4k^2 + 1)W'^2 + 16(4k^2 + 1) = (4k^2+1)(W'^2 + 16).$$
+$W' \equiv 2 \pmod 4$ は系 M1（同符号）による。$W' = 2w$（$w$ 奇）とおくと
+$4m^2 = (4k^2+1)\cdot 4(w^2 + 4)$ より (iii)。
+$k$ 奇: (ii) を mod 32 で読む。$m$ 奇より $m^2 \equiv 1 \pmod 8$、$4m^2 \equiv 4 \pmod{32}$。
+$W' \equiv 2 \pmod 4$ より $W'^2 = 16j(j+1) + 4 \equiv 4 \pmod{32}$（$j(j+1)$ 偶）で
+$W'^2 + 16 \equiv 20 \pmod{32}$。ゆえに $20(4k^2+1) \equiv 4 \pmod{32}$、
+両辺 4 倍まで割ると $5(4k^2+1) \equiv 1 \pmod 8$、$20k^2 \equiv -4 \equiv 4 \pmod 8$、
+$4k^2 \equiv 4 \pmod 8$、$k$ 奇。∎
+
+機械検証: $m \le 200000$ で同符号隣接 rung 対は 12 対のみ。弦等式 (i)・Pell 等式
+(ii)・$k$ 奒・$W' \equiv 2 \bmod 4$ の違反はすべて 0。$k \in \{1, 9, 19\}$、
+$m \in \{25, 65, 445, 1165, 7085, 7565, 7985, 19805, 20905, 77285, 135745, 143285\}$
+（`outputs/adjacent-rungs-200000.json`）。
+
+**族の構造（系）**: (iii) より各奇数 $k$ ごとに Pell 型方程式が定まる。
+$4k^2+1 = s t^2$（$s$ squarefree）とおくと $m^2 = s t^2 (w^2 + 4)$ より
+$w^2 + 4 = s q^2$、$m = s t q$、すなわち $c^2 - s q^2 = -4$ 型（$k=1$: $s=5$、
+$c^2 - 5m'^2 = -4$、$m = 5m'$）。
+
+## 6. トップクラスターの gap 合同（命題 G1）
+
+設定: $\{(\pm a, \pm b)\} \cup \{(0, m)\} \subseteq B$（$a \equiv 0 \pmod 4$、$b$ 奇、
+$a^2 + b^2 = m^2$）を**トップクラスター構成**と呼ぶ。
+$\mathrm{span} = \max(2a,\ m + b)$、$\mathrm{span\_rot} = 2a + 2b$
+（$m < a + b$ なので $v$-range は $2a + 2b$）。
+
+> **命題 G1**. トップクラスター構成が $W \equiv 2 \pmod 4$ のクラスで W-最適なら、
+> $\mathrm{span} = m + b$ かつ $\delta = \mathrm{span\_rot} - \mathrm{span} = 2a + b - m \equiv 0 \pmod 8$。
+
+証明。$\mathrm{span} = W \equiv 2 \pmod 4$。$\mathrm{span} = 2a$ だと $2a \equiv 0 \pmod 8$
+で矛盾。ゆえ $\mathrm{span} = m + b \equiv 2 \pmod 4$。補題 M より $b \equiv \pm m \pmod 8$。
+$b \equiv -m$ なら $m + b \equiv 0 \pmod 8$ で矛盾。ゆえ $b \equiv m \pmod 8$ で
+$\delta = 2a + b - m \equiv 0 + 0 = 0 \pmod 8$（$2a \equiv 0 \pmod 8$）。∎
+
+機械検証: 脅威ゾーン・センサス（$m \le 20000$）で W-最適トップクラスター 1006 構成、
+すべて $\delta \equiv 0 \pmod 8$、$\min \delta = 32$。
+
+## 7. gap-8 予想の脅威分析（条件付き帰着）
+
+**gap-8 予想（K2623 で open として記録）**: $W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$。
+反例は $\mathrm{span\_rot} \le W + 6$ の 5 点部分集合を要求し、そのとき
+$\mathrm{span} \le W + 6$（$\mathrm{span} \le \mathrm{span\_rot}$、K2615 補題 1）。
+
+**脅威ゾーン・センサス（$m \le 20000$、W ≡ 2 mod 4 の 1207 クラス）**:
+$\mathrm{span} \le W + 6$ の 5 点部分集合は 1358 個（span = W が 1350、W+2 が 4、
+W+6 が 4）。$\mathrm{span\_rot} \le W + 6$ のものは **0 個**。
+タイプ別 $\delta = \mathrm{span\_rot} - \mathrm{span}$ の最小値:
+edge-cluster 8、top-cluster 32、arc 184、other 342
+（`outputs/threatzone-20000.json`、全構成一覧 `outputs/threatzone-configs-20000.csv`）。
+
+タイプ別の帰着:
+
+- **top-cluster（W-最適）**: G1 より $\delta \equiv 0 \pmod 8$。脅威（$\delta \le 6$）は
+  W-最適では不可能。span > W の top-cluster は観測範囲では脅威ゾーンに出現しない
+  （異符号 $b$ で span = W+2・$\delta = 2$ の可能性は G1 では排除されない: 未解決の窄間）。
+- **edge-cluster（2 鏡映対 + シングル、rung 間隔 4 のシングル = Type E）**:
+  rung の x 間隔は $\equiv 0 \pmod 4$ なので $\delta \equiv 0 \pmod 4$。
+  $\delta = 4$ かつ span = W なら、$\mathrm{span} = y_{p_2} + y_s \equiv 2 \pmod 4$ から
+  同符号（系 M1）→ 補題 P → クラスは Pell 族上にあり $W' = W$。
+  $\delta = 4$ かつ span = W+2（異符号）は Pell 崩壊なし: 未解決の窄間。
+- **arc / other**: 理論なし。有限観測では $\delta \ge 184$。
+
+**「最下位 rung」予想の反例（有限・決定的）**: 同符号隣接 rung 対の外側 rung が
+常に最下位 rung であるという自然な予想は偽。$m = 20905$（$k=1$）と
+$m = 77285$（$k=9$）では対の下に rung が存在し、Type E 構成が実在する
+（span = $W'$、span_rot = $W' + 4$、両者機械検証済み）。特に $m = 77285$ では
+**D-達成構成がまさにこの Type E 構成**（$D = 8578 = W' + 4$）だが、
+$W' - W = 2454$ のため予想は成立（gap = 2458 ≥ 8）。
+
+**キリング構成による上界（手論法・両実例で機械検証）**: rung $a < x_b$ が対の下に
+存在するとき、5 点構成 $\{(a, \pm y_a), (b, y_b), (c, y_c)\}$ は
+$\mathrm{span} = \max(c - a,\ y_a + y_c) \le \max(c - a,\ W' - (y_b - y_a))$ を持ち、
+$W$ はこれ以下。同じ rung $a$ が同符号なら $y_b - y_a \equiv 0 \pmod 8$、$\ge 8$ なので
+$c - a \le y_a + y_c$ の限り $W \le W' - 8$ で脅威は消える。異符号でも
+$y_b - y_a \equiv \pm 2m \pmod 8$、$\ge 2$ なので $W \le W' - 2$。
+$m = 20905$: 直下 rung $a = -19888$（同符号）、$W \le 15794$（実際 $W = 5566$）。
+$m = 77285$: 直下 rung $a = -77256$（異符号、$y_b - y_a = 2134$）、$W \le 6440$
+（実際 $W = 6120$）。
+
+**残存脅威の局在化（条件付き命題）**: Type E（間隔 4）経由の反例は、
+(a) $m$ が補題 P の Pell 族上、(b) 対の下に rung が存在、
+(c) すべての下側 rung で $y_b - y_a \le 2$ を要するキリング上界との整合、
+(d) $W' - W \in \{0, 2\}$、を同時に満たす必要がある。
+$m \le 200000$ では (b) を満たすのは 2 クラスのみで、いずれも $W' - W \ge 2454$。
+脅威ゾーン・センサス（$m \le 20000$）でも span ≤ W+2 の Type E 構成は 0 個。
+
+## 8. エピステミック状態
+
+- 証明済み（全称・初等）: A1–A5、C1、定理 T1 と系、補題 M・M1、補題 P、命題 G1。
+- 有限機械結果（全称の一部ではない）: T1 センサス 0 違反、$D = 2W$ 不在、
+  両側境界、隣接 rung 12 対、脅威ゾーン 1358 構成 0 脅威、最下位 rung 反例 2 件、
+  キリング構成上界 2 実例。
+- open のまま: gap-8 予想そのもの（$W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$）、
+  $D \equiv 0 \pmod 8$ のコセットでの $T(B)$ 非 failure、span > W の
+  top/edge 構成の窄間、arc/other の一般理論。
+- 11×11 空盤 UNKNOWN 不変・verdicts 不消費。check.py/build.py は未実施
+  （repo checkout なし。慣例開示）。実行環境は scheduled task のため PC 非到達。
