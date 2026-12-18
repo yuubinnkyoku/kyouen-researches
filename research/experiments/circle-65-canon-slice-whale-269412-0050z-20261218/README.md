@@ -52,7 +52,6 @@
 - **完走判定はpendC==0**（workerのcomplete=trueは自分のリストの完了のみ・
   maxNodes abort反復に注意・歴代知見継承）。pendC>0なら再partition反復。
 - 進捗は環境リセットに備えてincrementを随時出版（increment-extract2.js・2130z方式）。
-- 完走見積り: 残り30.58%（pendC 6.0e11）に対し2130z実測~1.66e8 c/sで約1時間（~01:55Z）。
 
 ## 進捗（progress pushごとに更新）
 
@@ -62,27 +61,23 @@
   closedMultSum同値・nodes=351,092,561,628）。snap0起点から+2.69pp（約11.4分）・
   実測合計~7.7e7 c/s（2130z実測1.66e8を下回る・laneBがmaxNodes abort-split 6件で
   ビッグスライスの完了前中断が効いている・abort childrenは再partition反復で回収）。
-  完走見積り: 残り27.89%に対し約2時間（~03:05Z）。
   出版: `output/inc7-269412.jsonl`（snap0時点chainに含まれないrecord 90件〔split 5・done 85〕・
   49,143B・sha256 `e3f40edc64feda61a3dee7d6e110bd673b82015658752ad8644f47b1f48fdee7`・chainと素）。
 - 第3回push（01:17Z・進捗push 2）: **269412 doneCfrac 76.59%**（678 done slices・doneC=1,502,684,330,643・
   pendC=459,276,338,037・**cyclic 0**・不変式OK・leaves=99,094,077,541・closed=1,318,019,151・
   closedMultSum同値・nodes=372,972,665,282）。snap2起点から+4.49pp（約10分）・
   実測合計~1.46e8 c/s（laneBのabort混在期を脱し2130z実測1.66e8に並ぶ）。
-  完走見積り: 残り23.40%に対し約55分（~02:10Z）。
   出版: `output/inc8-269412.jsonl`（snap2時点に含まれないrecord 91件〔split 3・done 88〕・
   50,017B・sha256 `dd7273b4c6224c65ae8c80272ccfe50d61c52221aba05fdb37a51494afea9ab2`・inc7と素）。
 - 第4回push（01:27Z・進捗push 3）: **269412 doneCfrac 80.68%**（735 done slices・doneC=1,582,981,492,860・
   pendC=378,979,175,820・**cyclic 0**・不変式OK・leaves=104,474,659,430・closed=1,382,909,004・
   closedMultSum同値・nodes=392,866,484,491）。snap3起点から+4.09pp（約10分）・
-  実測合計~1.33e8 c/s。完走見積り: 残り19.31%に対し約47分（~02:13Z）。
-  出版: `output/inc9-269412.jsonl`（snap3時点に含まれないrecord 59件〔split 2・done 57〕・
+  実測合計~1.33e8 c/s。出版: `output/inc9-269412.jsonl`（snap3時点に含まれないrecord 59件〔split 2・done 57〕・
   32,603B・sha256 `a182b5985a560064226f6bb4aebeae1fb6eabc83d9ae3b6117062e016852edf7`・inc8と素）。
 - 第5回push（01:37Z・進捗push 4）: **269412 doneCfrac 84.96%**（785 done slices・doneC=1,666,979,095,597・
   pendC=294,981,573,083・**cyclic 0**・不変式OK・leaves=110,935,487,432・closed=1,463,081,912・
   closedMultSum同値・nodes=416,519,866,575）。snap4起点から+4.28pp（約10分）・
-  実測合計~1.39e8 c/s。完走見積り: 残り15.03%に対し約35分（~02:11Z）。
-  出版: `output/inc10-269412.jsonl`（snap4時点に含まれないrecord 51件〔split 1・done 50〕・
+  実測合計~1.39e8 c/s。出版: `output/inc10-269412.jsonl`（snap4時点に含まれないrecord 51件〔split 1・done 50〕・
   28,317B・sha256 `d2ac1eb5febcffb2cda381d98e24f8ded47141d9991cd4ecff983096aaaf1929`・inc9と素）。
 - 第6回push（01:47Z・進捗push 5）: **269412 doneCfrac 90.59%**（821 done slices・doneC=1,777,447,471,007・
   pendC=184,513,197,673・**cyclic 0**・不変式OK・leaves=118,490,707,927・closed=1,556,370,126・
@@ -90,6 +85,14 @@
   実測合計~1.84e8 c/s（小粒スライス帯で加速）。完走見積り: 残り9.40%に対し約17分（~02:04Z）。
   出版: `output/inc11-269412.jsonl`（snap5時点に含まれないrecord 36件〔done 36〕・
   sha256 `e00ba6fbc69ff7e16ee20c99d980805f3295a6fb8846700ad3dda738e1d0e9ba`・inc10と素）。
+- **~01:48Z環境リセット発生（本セッション1回目）→復旧（証明値損失ゼロ）**:
+  作業dir喪失。公刊blob（seed chain + 本kit inc7..inc11）から再構築:
+  engine sha256 df9bf461…一致・merge-dedup 2,040 records（dedupIdentical 0・
+  splitMismatch 0・doneConflict 0）で **90.59%全桁再現**
+  （doneC=1,777,447,471,007・pendC=184,513,197,673・cyclic 0・不変式OK・
+  leaves=118,490,707,927・closed=1,556,370,126・nodes=444,073,166,405）。
+  損失=snap6（01:46Z出版）からリセットまでの約2分のgrind分（~1pp未満）のみ。
+  census/plan65再生成・gate再実行ののちworker 2本を再起動する。
 
 ## 出版形式
 
