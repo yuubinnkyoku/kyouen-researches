@@ -1,6 +1,6 @@
 ---
 id: K2619
-title: "スプリットrestスケーリング予想の反証 — 「m = ℓ·p² (ℓ ≡ 1 mod 4) が failure ⟺ p² が failure」は偽（両方向の反例: m=845=5·13² は failure だが 13² は非failure・2969² は failure だが 5·2969²=44,074,805 は非failure）。Lemma R（位相分解・全称）: failure(ℓ^h·p²) は (α_ℓ, α_p) ∈ (0°,45°)² のみの関数。W(X_{ℓp²}) < ℓ·W(X_{p²}) が 3,357/3,357 クラスで厳密成立（W はスプリット倍で決して乗法的でない）"
+title: "スプリットrestスケーリング予想の反証 — 「m = ℓ·p² (ℓ ≡ 1 mod 4) が failure ⟺ p² が failure」は偽（両方向の反例: m=845=5·13² は failure だが 13² は非failure・2969² は failure だが 5·2969²=44,074,805 は非failure）。Lemma R（位相分解・全称）: failure(ℓ^h·p²) は (α_ℓ, α_p) ∈ (0°,45°)² のみの関数で F(45°−α_ℓ, α_p)=F(α_ℓ, α_p)。W(X_{ℓp²}) < ℓ·W(X_{p²}) が 3,357/3,357 クラスで厳密成立。ℓ-type マップ: type A（p² failure と完全反相関）= α_ℓ∈[14.04°,32.74°] の 23/23・type C（完全相関）は α_ℓ∈(8.53°,9.46°] の帯 (37/173/409)"
 kind: proposition
 status: refuted
 topics:
@@ -12,7 +12,9 @@ aliases:
 - split-rest scaling conjecture REFUTED (finite counterexamples, both directions): the conjecture "X_{rest*p^2} fails iff X_{p^2} fails" (natural extrapolation of the 0900z census observation, recorded in K2616's scope note) is FALSE when rest contains a split prime l = 1 mod 4. Smallest counterexample m = 845 = 5*13^2 (W = D = 246, failure) while 13^2 = 169 is NOT a failure (W = 156, D = 222); this was already present in the 0900z census as the smallest size-60 failure. Reverse direction: 2969^2 = 8,814,961 fails (W = D = 2,735,040) but 5*2969^2 = 44,074,805 does not fail; for p = 2969 ALL l in {5,13,17,29,37,41,53,61} give non-failing l*p^2
 - Lemma R (universal, elementary, PROVED within this item; the refuted status refers only to the scaling conjecture): X_{l^h * p^2} = (l^h p^2) * {unit * e^{i(2(e-2)alpha_p + 2(j-h)alpha_l)} : e in 0..4, j in 0..2h}, where alpha_l = arg(u_l + i v_l) in (0,45) for l = u_l^2 + v_l^2. Since W(m*Y) = m*W(Y), the failure status and normalized W/D of X_{l^h p^2} depend only on the phase set, i.e. on (alpha_l, alpha_p) in (0,45)^2 — this explains why the l*p^2 failure rate over the 211 published primes varies from 1/210 (l=5) to 38/210 (l=29) while p^2 alone fails 63/211, and why fail(l*p^2) vs fail(p*l^2) is asymmetric (56 ordered pairs within the 8 split primes: both = 2, exactly-one = 8, neither = 46)
 - W strict sub-multiplicativity (finite, 3,357 classes): W(X_{l*p^2}) < l*W(X_{p^2}) strictly for all 1,680 l*p^2 classes (also l^2*p^2, l1*l2*p^2, 2l*p^2 vs their scale): 0 equalities, 0 violations of the subset upper bound W <= scale*W(p^2). The scaled copy scale*X_{p^2} is always beaten by mixing phases
-- empirical map (finite observation, 3,357 classes, m up to ~5.4e9, M = m^2 up to ~2.9e19): l*p^2 failure counts per 210 p: l=5: 1, 13: 9, 17: 16, 29: 38, 37: 13, 41: 20, 53: 19, 61: 14; l^2*p^2: 37/630, l1*l2*p^2: 32/627, 2l*p^2 (inert control): 10/420 with fail(2l*p^2) = fail(l*p^2) in 420/420 pairs (Lemma S numeric confirmation). For l in {5,17,29,53}: l*p^2 failure implies p^2 non-failure AND p^2 failure implies l*p^2 non-failure in all 210 samples (100% anticorrelation); for l = 37 all 13 l*p^2 failures occur on failing p^2. All 209 split-rest failures have a witness window containing the top-axis point (0,m) — new 209/209 support for the eps=1 conjecture of K2616
+- empirical map (finite observation): l*p^2 failure counts per 210 published primes: l=5: 1, 13: 9, 17: 16, 29: 38, 37: 13, 41: 20, 53: 19, 61: 14; l^2*p^2: 37/630, l1*l2*p^2: 32/627, 2l*p^2 (inert control): 10/420 with fail(2l*p^2) = fail(l*p^2) in 420/420 pairs (Lemma S numeric confirmation). All 209 split-rest failures have a witness window containing the top-axis point (0,m) — support for the eps=1 conjecture of K2616
+- anticorrelation stress test (addendum, same session): the 100% anticorrelation observed for l in {5,17,29,53} (l*p^2 fails iff p^2 does not fail) holds with ZERO violations over ALL p = 1 mod 4 primes p <= 1e5 (4,782 classes per l; l=29: 805 failures all on non-failing p^2); l = 37 shows the OPPOSITE perfect correlation (all 300 l*p^2 failures sit on failing p^2, lFailOnly = 0). l-type map over ALL 44 split primes l <= 500 x p <= 3e4: type A (anticorrelated, both = 0) is exactly alpha_l in [14.036, 32.735] degrees (23/23 primes in range, zero violations over ~37,000 classes); type C (perfectly correlated, lFailOnly = 0) is a BAND alpha_l in (8.531, 9.462] degrees (l = 37, 173, 409), not a single prime; all other alpha_l are type M (mixed), with 433 (35.218) nearly C (both=98, lFailOnly=4)
+- alpha -> 45 - alpha invariance (universal, immediate corollary of Lemma R, PROVED): the phase set theta = 2k*alpha_l + 2e'*alpha_p with k in {-1,0,1}, e' in {-2..2} symmetric, so F(45-alpha_l, alpha_p) = F(alpha_l, alpha_p) and F(alpha_l, 45-alpha_p) = F(alpha_l, alpha_p) (2k(45-alpha_l) = -2k*alpha_l mod 90 degrees, re-index k -> -k). Consequences: the l-type is symmetric about alpha_l = 22.5 degrees, and the mirror of the type-C band (35.5, 36.5) must also be type C — a falsifiable prediction (no prime with alpha_l in that range exists for l <= 500; next candidates untested, open)
 - open problem: characterize the failure region F_h = {(alpha_l, alpha_p) in (0,45)^2 : X_{l^h p^2} fails}; in particular whether the observed perfect anticorrelation with the p^2-failure bands (0, 7.2388] and [37.7612, 45) degrees holds universally for l in {5,17,29,53}
 relations:
 - type: depends_on
@@ -55,8 +57,20 @@ artifacts:
 - path: research/experiments/fam20-scaling-density-1110z-20261218/outputs/out-census-reverify.json
   role: data
   note: センサス再検証 1,115/0・対照 3,913/0
-scope: status refuted はスケーリング予想（有限反例による反証）について。Lemma R は全称・初等手証明（本項本文・kit proof.md §3）。per-ℓ マップ・反相関・ε=1 支持 209/209・W 非乗法性 3,357/3,357 は有限観測（p ≤ 3000 の 211 出版素数・ℓ ≤ 61・m ≤ ~5.4×10⁹）であり全称主張ではない。実験範囲外の ℓ・p への外挿は open problem（F_h の特徴づけ）に残す
-evidence: finite_refutation_both_directions_m_845_5_times_13sq_fail_W_D_246_13sq_nonfail_m_44074805_5_times_2969sq_nonfail_2969sq_fail_W_D_2735040_all_8_l_kill_for_p_2969_lemma_R_universal_hand_proof_phase_decomposition_failure_is_function_of_alpha_l_alpha_p_in_0_45_squared_w_strict_submultiplicativity_3357_of_3357_zero_equalities_zero_subset_bound_violations_witness_window_criterion_agreement_3357_classes_bruteforce_recheck_700_mismatch_classes_C60_5_C100_5_zero_mismatch_assembly_vs_scan_94_classes_fast_vs_brute_4_classes_including_one_100pt_census_reverify_1115_failures_independent_code_path_zero_mismatch_control_3913_nonfailures_both_directions_zero_mismatch_per_l_map_anticorrelation_l_in_5_17_29_53_swap_asymmetry_56_ordered_pairs_both_2_exactly_one_8_eps1_top_axis_support_209_of_209
+- path: research/experiments/fam20-scaling-density-1110z-20261218/scripts/anticorr_stress.js
+  role: verifier
+  note: 追加実験: 反相関の耐圧試験 (ℓ∈{5,17,29,53,37} × p≤10⁵ の全素数・違反 0)
+- path: research/experiments/fam20-scaling-density-1110z-20261218/scripts/ell_sweep.js
+  role: verifier
+  note: 追加実験: ℓ-type マップ (ℓ≤500 全44スプリット素数 × p≤3×10⁴・type A/C/M 分類)
+- path: research/experiments/fam20-scaling-density-1110z-20261218/outputs/out-anticorr-100000.json
+  role: data
+  note: 耐圧試験結果 (4,782クラス/ℓ・both=0 for A・lFailOnly=0 for 37)
+- path: research/experiments/fam20-scaling-density-1110z-20261218/outputs/out-ell-sweep-30000-500.json
+  role: data
+  note: ℓ-type マップ (44素数・type A は α_ℓ∈[14.04°,32.74°] の23/23・type C 帯 (8.53°,9.46°])
+scope: status refuted はスケーリング予想（有限反例による反証）について。Lemma R と α→45°−α 不変性は全称・初等手証明（本項本文・kit proof.md §3/§7.3）。per-ℓ マップ・反相関 (type A: p≤10⁵ で違反 0)・ℓ-type マップ (ℓ≤500)・ε=1 支持 209/209・W 非乗法性 3,357/3,357 は有限観測であり全称主張ではない。type A 境界・type C 帯の理論的特徴づけと鏡映 C 帯の予言検証は open
+evidence: finite_refutation_both_directions_m_845_5_times_13sq_fail_W_D_246_13sq_nonfail_m_44074805_5_times_2969sq_nonfail_2969sq_fail_W_D_2735040_all_8_l_kill_for_p_2969_lemma_R_universal_hand_proof_phase_decomposition_failure_is_function_of_alpha_l_alpha_p_in_0_45_squared_alpha_reflection_invariance_F_45_minus_alpha_l_equals_F_alpha_l_w_strict_submultiplicativity_3357_of_3357_zero_equalities_zero_subset_bound_violations_witness_window_criterion_agreement_3357_plus_3220_classes_bruteforce_recheck_700_mismatch_classes_C60_5_C100_5_zero_mismatch_assembly_vs_scan_94_classes_census_reverify_1115_failures_independent_code_path_zero_mismatch_control_3913_nonfailures_both_directions_zero_mismatch_anticorrelation_stress_test_p_le_1e5_all_4783_primes_zero_violations_for_l_in_5_17_29_53_l_29_805_failures_all_on_nonfailing_p2_l_37_opposite_perfect_correlation_300_of_300_l_type_map_all_44_split_primes_l_le_500_type_A_exactly_alpha_l_in_14_036_32_735_degrees_23_of_23_type_C_band_alpha_l_in_8_531_9_462_degrees_primes_37_173_409_mirror_C_band_prediction_35_5_36_5_open_eps1_top_axis_support_209_of_209
 ---
 
 # スプリットrestスケーリング予想の反証 (K2619)
@@ -97,14 +111,28 @@ W(m·Y) = m·W(Y) により、failure(ℓ^h p²) は位相 (α_ℓ, α_p) ∈
 
 - W(X_{ℓp²}) < ℓ·W(X_{p²}) が 3,357/3,357 で厳密成立
   （W はスプリット倍で決して乗法的でない）。
-- ℓ ∈ {5,17,29,53}: ℓp² failure ⟺ p² 非 failure が 210 標本で
-  100% 反相関。ℓ = 37 は逆（13/13 が p² failure 上）。
 - スプリットrest failure 209 件すべての witness 窓が上軸点 (0,m) を含む
   （K2616 の ε=1 予想への新支持 209/209）。
+- **反相関の耐圧試験 (追加実験)**: ℓ ∈ {5,17,29,53} の「ℓp² fails ⟺
+  p² 非 fails」が p ≤ 10⁵ の全 4,783 素数で違反 0 (4,782 クラス/ℓ)。
+  ℓ=29 は 805 failure すべてが非 failure の p² 上。ℓ=37 は逆の完全相関
+  (300/300 が p² failure 上・lFailOnly=0)。
+- **ℓ-type マップ (追加実験)**: ℓ ≤ 500 の全 44 スプリット素数 ×
+  p ≤ 3×10⁴。type A (反相関) = α_ℓ ∈ [14.036°, 32.735°] の 23/23
+  (違反 0・約 37,000 クラス)。type C (完全相関) は α_ℓ ∈ (8.531°, 9.462°]
+  の 3 素数 (37/173/409) からなる**帯**。それ以外は type M
+  (433 は α=35.218° で both=98/lFailOnly=4 の C 手前の M)。
+- **α → 45°−α 不変性 (全称・Lemma R の系)**: 位相集合
+  θ = 2kα_ℓ + 2e'α_p (k∈{−1,0,1}, e'∈{−2..2}) の対称性から
+  F(45°−α_ℓ, α_p) = F(α_ℓ, α_p)。ℓ-type は 22.5° について対称で、
+  type C 帯の鏡映 (35.5°, 36.5°) にも type C があるはず
+  （検証可能な予言・ℓ ≤ 500 に該当素数なし・open）。
 
 ## Open problem
 
 F_h = {(α_ℓ, α_p) ∈ (0°,45°)² : X_{ℓ^h p²} fails} の特徴づけ。
-特に ℓ ∈ {5,17,29,53} の p² failure 帯との完全反相関が全称か。
+特に (1) type A の反相関の全称性（境界は下側 (10.784°, 14.036°) に挟まれる）、
+(2) type C 帯 (8.53°, 9.46°] の理論的意味（中心 ≈ 9.0°）、
+(3) 鏡映 C 帯 (35.5°, 36.5°) の予言検証。
 Lemma R により各 ℓ の failure 密度（p に関する）は well-defined な
 定数になるはずで、その値の理論的決定も open。
