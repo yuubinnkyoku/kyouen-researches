@@ -84,6 +84,12 @@
   実測合計~1.39e8 c/s。完走見積り: 残り15.03%に対し約35分（~02:11Z）。
   出版: `output/inc10-269412.jsonl`（snap4時点に含まれないrecord 51件〔split 1・done 50〕・
   28,317B・sha256 `d2ac1eb5febcffb2cda381d98e24f8ded47141d9991cd4ecff983096aaaf1929`・inc9と素）。
+- 第6回push（01:47Z・進捗push 5）: **269412 doneCfrac 90.59%**（821 done slices・doneC=1,777,447,471,007・
+  pendC=184,513,197,673・**cyclic 0**・不変式OK・leaves=118,490,707,927・closed=1,556,370,126・
+  closedMultSum同値・nodes=444,073,166,405）。snap5起点から+5.63pp（約10分）・
+  実測合計~1.84e8 c/s（小粒スライス帯で加速）。完走見積り: 残り9.40%に対し約17分（~02:04Z）。
+  出版: `output/inc11-269412.jsonl`（snap5時点に含まれないrecord 36件〔done 36〕・
+  sha256 `e00ba6fbc69ff7e16ee20c99d980805f3295a6fb8846700ad3dda738e1d0e9ba`・inc10と素）。
 
 ## 出版形式
 
