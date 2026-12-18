@@ -98,3 +98,12 @@ winner-parity（0250z）の「4|q0 ⟹ odd 達成者」観察と同じ 2進的�
 機械検証: scripts/verify_parity_lemma.py が C1–C6 すべて PASS
 （outputs/parity-lemma-check.json・exit 0）。README にアドエンダム節・
 MANIFEST 更新・このログ追記を同コミットで反映。
+
+### 追記（0305z・watchlist）: B = 2m²−2m+1 は一度も素数にならない
+
+次課題候補の素因数パターン調査の結果: 鏡像対を除く 266 一意構成すべてで
+B = 2m²−2m+1 が合成数（0/266 素数）。粗い約数個数境界（点数 ≤ r2(M) = 4d、
+B 素数なら d = 2·d_F ≤ 4√F）では 77/266 が排除されず、不在は幾何・組合せ
+機構の候補（Gaussian 表示 a+bi = (Q−ti)(m+(m−1)i)、B 素数 ⟹ β が
+Gaussian 素数）。機構は open。ヒットの m は [67, 4235] に限定。
+README の watchlist 節に記録し、範囲延長時のチェック項目とした。
