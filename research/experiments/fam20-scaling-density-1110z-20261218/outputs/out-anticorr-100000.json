@@ -1,0 +1,69 @@
+{
+ "PMAX": 100000,
+ "LS": [
+  5,
+  17,
+  29,
+  53,
+  37
+ ],
+ "nPrimes": 4783,
+ "stats": {
+  "5": {
+   "n": 4782,
+   "lFail": 22,
+   "p2Fail": 1537,
+   "both": 0,
+   "lFailOnly": 22,
+   "p2FailOnly": 1537,
+   "neither": 3223,
+   "lFailDensity": 0.004600585529067336,
+   "anticorrViolations": []
+  },
+  "17": {
+   "n": 4782,
+   "lFail": 378,
+   "p2Fail": 1537,
+   "both": 0,
+   "lFailOnly": 378,
+   "p2FailOnly": 1537,
+   "neither": 2867,
+   "lFailDensity": 0.07904642409033877,
+   "anticorrViolations": []
+  },
+  "29": {
+   "n": 4782,
+   "lFail": 805,
+   "p2Fail": 1537,
+   "both": 0,
+   "lFailOnly": 805,
+   "p2FailOnly": 1537,
+   "neither": 2440,
+   "lFailDensity": 0.1683396068590548,
+   "anticorrViolations": []
+  },
+  "37": {
+   "n": 4782,
+   "lFail": 300,
+   "p2Fail": 1537,
+   "both": 300,
+   "lFailOnly": 0,
+   "p2FailOnly": 1237,
+   "neither": 3245,
+   "lFailDensity": 0.06273525721455459,
+   "anticorrViolations": []
+  },
+  "53": {
+   "n": 4782,
+   "lFail": 407,
+   "p2Fail": 1537,
+   "both": 0,
+   "lFailOnly": 407,
+   "p2FailOnly": 1537,
+   "neither": 2838,
+   "lFailDensity": 0.08511083228774571,
+   "anticorrViolations": []
+  }
+ },
+ "elapsedMs": 38276
+}

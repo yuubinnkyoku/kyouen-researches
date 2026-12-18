@@ -97,3 +97,33 @@ node density_bands.js 100000000  # 密度 10⁸ (約37秒)
   ユーザーPC 到達不可 (scheduled task 実行)。
 - own-bug 4件 (expW 簿記・h=E 誤配・アンカーフィールド名・scanCircleClass
   の (±m,0)) は proof.md §6 に開示。最終実行はすべて修正後。
+
+## 追加実験 (addendum・同セッション後半): 反相関の耐圧試験と ℓ-type マップ
+
+K2619 の観測「ℓ ∈ {5,17,29,53} は p² failure と 100% 反相関」を追加試験:
+
+1. **耐圧試験** (anticorr_stress.js): p ≤ 10⁵ の全 4,783 素数で
+   反相関違反 0 (both=0・4,782 クラス/ℓ)。ℓ=37 は逆の完全相関
+   (300/300 が p² failure 上)。
+2. **ℓ-type マップ** (ell_sweep.js): ℓ ≤ 500 の全 44 スプリット素数 ×
+   p ≤ 30,000。type A (反相関) は α_ℓ ∈ [14.04°, 32.74°] の 23/23、
+   type C (完全相関) は α_ℓ ∈ (8.53°, 9.46°] の 3 素数 (37/173/409) で
+   **帯**、それ以外は type M。
+3. **α → 45°−α 不変性** (Lemma R からの系・全称・proof.md §7.3):
+   F(45°−α_ℓ, α_p) = F(α_ℓ, α_p)。ℓ-type は 22.5° 対称で、
+   type C 帯の鏡映 (35.5°, 36.5°) に type C があるはずという
+   検証可能な予言を生成 (ℓ ≤ 500 に該当素数なし・次候補で検証待ち)。
+4. witness-window 基準 (K2615) は追加 3,220 クラス (372 failure) でも
+   W=D 判定と一致 (不一致 0)。
+
+追加ファイル:
+```
+scripts/anticorr_stress.js   反相関耐圧試験 (ℓ∈{5,17,29,53,37} × p≤10⁵)
+scripts/ell_sweep.js         ℓ-type マップ (ℓ≤LMAX × p≤PMAX)
+outputs/out-anticorr-100000.json
+outputs/out-ell-sweep-30000-150.json
+outputs/out-ell-sweep-30000-500.json
+```
+
+再現: `node anticorr_stress.js 100000` (約38秒)・
+`node ell_sweep.js 30000 150` (約40秒)・`node ell_sweep.js 30000 500` (約113秒)
