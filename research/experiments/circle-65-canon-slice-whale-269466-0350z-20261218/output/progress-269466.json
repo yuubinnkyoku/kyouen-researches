@@ -15,6 +15,6 @@
  "cyclic": "0",
  "nodes": "105137693898",
  "lane": "0350z",
- "ts": "2026-12-18T04:52Z",
- "note": "progress push 2. +2.65pp from push 1 (30.81%) in ~13 min. inc2: 85 records (2 new splits + 83 dones), 46371B."
+ "ts": "2026-12-18T04:56Z",
+ "note": "recovery base after 04:47Z sandbox reset. Identical to progress push 2 (8da84fe0, commit 04:40:36Z) in all digits: full chain rebuilt from published blobs (all sha256 verified), zero record loss. Lost window = ~7 min of grind (04:40-04:47Z), to be recovered by re-grind. Workers restarted 04:56Z (partition 439 pending c>0 leaves -> 220/219). ts erratum: earlier progress JSONs carried estimated timestamps (04:47Z/04:52Z); correct times are the commit times 04:34:16Z (push 1) and 04:40:36Z (push 2)."
 }

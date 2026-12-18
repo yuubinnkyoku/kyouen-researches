@@ -9,7 +9,7 @@
 **を最後に終了**（以降のcommitなし・未出版進行分は喪失と推定）。
 - 他レーンと重ならない: 269414（0110zレーン稼働中・78.51%超）・269416（0110zレーンclaim済み）・
   269468（0220zレーン稼働中・50.03%超・同一cluster 3で別軌道）・
-  269410（1645z打ち切り15.4%・cluster 5）・96597/96599/96603/269412完走済み。
+  269410（1645z打ち切り15.4%・cluster 5・本レーン第3ターゲットとしてresume）・96597/96599/96603/269412完走済み。
 - thresh 1e10（1530z seed・2330zレーンと同一）。
 
 ## inc1切詰めの機械確定（erratum・2330zレーンの出版に対して）
@@ -36,24 +36,35 @@
   leaves=25,614,034,864・closed=357,917,608・nodes=94,533,721,900）。
   （2330zローカル到達の32.95%との差2.57pp = inc1切詰めで失われた127 doneぶん・整合。）
 - partition: pending葉（c>0）**571葉** → 2 worker × 286/285（round-robin・disjoint）。
-- worker 2本起動（04:40Z・setsid nohup・thresh 1e10・budget-ms 270000）。
+- worker 2本起動（04:29Z実績・setsid nohup・thresh 1e10・budget-ms 270000）。
 
 ## 進捗（progress pushごとに更新）
 
-- 第1回push（claim・c6767102）: 再構築・phase A再生・merge検証完了・worker起動直前。
-- 第2回push（04:47Z・進捗push 1・e5741c25）: **269466 doneCfrac 30.81%**（183 done slices・
+- 第1回push（claim・c6767102・04:29Z）: 再構築・phase A再生・merge検証完了・worker起動直前。
+- 第2回push（進捗push 1・e5741c25・commit 04:34:16Z）: **269466 doneCfrac 30.81%**（183 done slices・
   doneC=413,880,361,138・pendC=929,142,328,226・**cyclic 0**・不変式OK・
   leaves=26,108,876,476・closed=363,164,087・closedMultSum同値・nodes=96,226,410,415）。
-  復旧基準点30.38%から+0.43pp（約7分・浅層小slice帯で低速出だし）。
+  復旧基準点30.38%から+0.43pp（約5分・浅層小slice帯で低速出だし）。
   出版: output/inc1-269466-part1..4（355 record〔split 302・done 53〕・175,602B全体・
-  4分割行境界出版・REASSEMBLE-IDENTICAL検証済み・全体sha256 c142590a…）。
+  4分割行境界出版・REASSEMBLE-IDENTICAL検証済み・全体sha256 c142590a…・
+  **04:44Zにmainからの読み戻しで4 partともbyte一致を再検証済み**）。
   **本pushでphase A全木890 splitと2330z inc1切詰めgapを出版chain上で解消**
   （以後のresumeは本kit inc1をmergeするだけで完全木を直接持てる）。
-- 第3回push（04:52Z・進捗push 2）: **269466 doneCfrac 33.46%**（266 done slices・
+- 第3回push（進捗push 2・8da84fe0・commit 04:40:36Z）: **269466 doneCfrac 33.46%**（266 done slices・
   doneC=449,439,510,614・pendC=893,583,178,750・**cyclic 0**・不変式OK・
   leaves=28,584,606,274・closed=393,755,305・closedMultSum同値・nodes=105,137,693,898）。
-  進捗push 1起点+2.65pp/約13分（中層帯でレート上昇）。
-  出版: output/inc2-269466.jsonl（85 record〔新規split 2・done 83〕・46,371B・60KB未満のため分割不要）。
+  進捗push 1起点+2.65pp/約6分。出版: output/inc2-269466.jsonl（85 record〔新規split 2・done 83〕・
+  46,371B・sha256 72e92ff8…・60KB未満のため分割不要・読み戻しbyte一致検証済み）。
+- **ts erratum**: 第2回/第3回pushの進捗JSONに記載した ts（04:47Z/04:52Z）は推定値の誤り。
+  正しい時刻はcommit時刻（04:34:16Z/04:40:36Z）。進捗数値・集計への影響なし。
+- 第4回push（04:47Z環境リセット復旧・本commit）: **04:47Zにsandbox環境リセット**
+  （work dir消失・worker 2本死亡・損失=進捗push 2以降約7分のgrind窓のみ・
+  出版済みrecordの損失ゼロ）。**公刊blobから全復元**（engine df9bf461…・census 8df102ba…
+  再生成2m40s・plan65 08ae539a…・seed da6b452a…・2330z inc1 6760dc27…・inc2 2322d184…・
+  本kit inc1 c142590a…・inc2 72e92ff8…・全sha256公刊値一致）。merge-dedup 1,170 records・
+  progress65 **33.46%全桁一致**（266 done・cyclic 0・不変式OK）で**リセット前の最高水準に復帰**。
+  partition 439葉→220/219・worker 2本再起動（04:56Z）。以後のincrementは
+  出版chain全体（seed+inc1切詰め+inc2+inc1-mine+inc2-mine）を基線に抽出。
 
 ## 出版形式
 
