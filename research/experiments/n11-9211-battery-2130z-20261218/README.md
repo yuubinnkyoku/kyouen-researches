@@ -1,0 +1,75 @@
+# n11 class-9211 battery (2130z, 2026-12-18): IN-PROGRESS snapshot 1 -- the
+# highest-priority unclaimed r6 fail-closed queue item 9211@56, 10/56 unknown
+# cost children measured so far, ALL LOSS(2) two-impl (no WIN child yet;
+# battery continues in later sessions from done markers)
+
+## Epistemic state (read first)
+
+- **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
+- **Verdicts are NOT consumed.** All rows adoption-pending scratch; WIN/LOSS
+  adjudication chain-owner only. Nothing here is a class-level closure yet.
+- check.py / build.py not run (no repo checkout; n11-lane convention).
+  PC unreachable (scheduled task).
+
+## What this is
+
+Direct measurement of the unknown cost children of class 9211 (viable_rank 9
+under ifadopted_r6/r6w, unknown_now 56, groups_served 4) -- the
+highest-priority UNCLAIMED item of the r6 fail-closed queue after the
+WIN-excluded 5343/13342/15601/5473/16957, 8816 (r6w-excluded), 3392 (claimed
+2050z, in flight, 10/56 banked), 6547 (1915z, in flight) and 25487+26776
+(2010z, in flight). Claim pushed before the battery
+(`research/claims/2026-12-18-2130z-9211-battery-claim.md`, commit f0d2ce77).
+
+Targets: the 56 worklist rows of
+`n11-next-bracket-r6-worklist-1700z-20261218` (next-bracket-children-r6-u56.csv,
+sha256 a32ab854c826b918f8f6d2c216ee929d56fcb7dd878a8556bc82e03e06458a38)
+where serves_classes contains 9211. **All 56 keys are serves_count 1** (no
+dual-service keys, nothing banked by other batteries), worklist priorities
+1083..1201, mean legal 96.1 (min 79, max 104).
+
+Protocol unchanged (see the 2050z 3392 kit / 1910z 15601 kit for the full
+statement): gate jsreplay.js (sha256 845856175d3c793a...) 4 fresh-cold passes
+@15M node-exact, 4/4 INDET -> 30M battery (4 passes); third third_impl.js
+(sha256 08ea958ff59c3234...) A/B pair at the resolving cap, node-identical
+(wallS excluded); k18cal pins gate `88,0,15000000,2,2794769` / third
+`third,k18cal,5,88,88,2,3206199,1825665` (ttOverwrites=66792) -- START
+bracket reproduced byte-exactly at 21:34Z; the END bracket runs when the
+battery completes (resume-safe across sessions; later sessions re-pin k18cal
+at resume if desired -- the published START raw stays).
+
+## Snapshot-1 results (21:34-22:12Z, 10 keys, all LOSS(2) two-impl)
+
+`output/costchild-verdict-9211.csv` (gate 4/4 node-exact each; third A/B
+pair-identical each; nodes gate/third):
+
+- 274236 5764607591753711616:65537 legal 100 @5,816,863 / @6,795,927
+- 251988 5764607591753711616:65538 legal 100 @3,345,119 / @3,858,629
+- 320646 5764607591753711617:65536 legal 95  @3,636,039 / @4,210,691
+- 320614 5764607591753711618:65536 legal 104 @4,217,992 / @4,908,909
+- 320579 5764607591753711620:65536 legal 97  @2,727,843 / @3,133,777
+- 318884 5764607591753711624:65536 legal 92  15M 4/4 INDET -> 30M 4/4 LOSS
+  @18,952,876 / third @22,512,675 (the only INDET escalation so far)
+- 314072 5764607591753711632:65536 legal 103 @2,274,133 / @2,585,032
+- 311395 5764607591753711648:65536 legal 99  @2,849,762 / @3,276,177
+- 303108 5764607591753711680:65536 legal 97  @4,461,267 / @5,166,243
+- 291702 5764607591753711744:65536 legal 102 @8,817,941 / @10,318,504
+
+All legal probes matched the worklist legal (fail-closed, 0 mismatches).
+All 10 keys share the lo=5764607591753711616..320 neighborhood prefix
+(worklist priorities 1083-1093 all do).
+
+## Bank status (adoption-pending)
+
+9211: **10/56 banked, 0 WIN children so far**. If all 56 keys measure
+LOSS, 9211 becomes a free-closure candidate under ifadopted_r6. Any WIN ->
+excluded_now (stop-at-first-WIN halt).
+
+## Resume
+
+- 46 unknown keys remain; next unmeasured in priority order: 277195
+  (5764607591753711872:65536, legal 104). The driver
+  `scripts/measure_9211.sh` is resume-safe (per-key done markers; per-pass
+  skip); run in foreground slices with a wall budget. Partial snapshots are
+  publishable as-is.
+- Engine pins and keys file are in the kit; verify shas before resuming.
