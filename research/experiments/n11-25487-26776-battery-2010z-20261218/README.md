@@ -1,8 +1,9 @@
 # n11 class-25487 + class-26776 battery (2010z, 2026-12-18): the SECOND
 # 2-class dual-service key pair of the r6 u56 worklist -- in-progress
-# snapshot 2 (24/111 keys measured, ALL LOSS(2) two-impl; the dual
+# snapshot 3 (33/111 keys measured, ALL LOSS(2) two-impl; the dual
 # key 800305 is LOSS, so neither class is excluded yet and the battery
-# continues through 25487's list)
+# continues through 25487's list; one host env reset occurred after
+# snapshot 2 -- restored from this kit, resume-safe)
 (long-lane; incremental publication per the 1745z lesson -- raw files
 accumulate, this README is refreshed at each snapshot push)
 
@@ -50,16 +51,17 @@ Protocol unchanged from the 1730z/1745z/1910z kits:
   reproduced byte-exactly at START (raw-k18cal-gate.txt /
   raw-k18cal-third.txt).
 
-## Measured so far (snapshot 2: 24/111, all LOSS(2) two-impl)
+## Measured so far (snapshot 3: 33/111, all LOSS(2) two-impl)
 
 All keys resolve WITHIN the 15M cap (no 30M battery needed so far);
-gate 4/4 fresh-cold node-exact (25/25 gate groups uniform, machine-checked);
-third A/B pair-identical on fields 1-8,10- (24/24, machine-checked); legal
+gate 4/4 fresh-cold node-exact (34/34 gate groups uniform, machine-checked);
+third A/B pair-identical on fields 1-8,10- (33/33, machine-checked); legal
 probe matches the worklist legal on every key (fail-closed, 0 mismatches).
-The 24 done keys are the first 24 of class 25487's worklist order
+The 33 done keys are the first 33 of class 25487's worklist order
 (800305 dual, 800296, 772286, 775123, 780643, 783255, 785800, 788183,
 790508, 792657, 794851, 798961, 799007, 354484, 799139, 799166, 799233,
-799272, 799516, 799616, 714945, 724490, 799638, 799543). Full per-key
+799272, 799516, 799616, 714945, 724490, 799638, 799543, 799440, 799335,
+799986, 603577, 256729, 615715, 800004, 799920, 799829). Full per-key
 rows: output/raw/raw-gate-passes.txt + output/raw/raw-third.txt
 (append-only transcripts). A consolidated verdict CSV is published at
 battery completion (or next snapshot).
