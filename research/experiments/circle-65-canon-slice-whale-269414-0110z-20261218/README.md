@@ -61,3 +61,28 @@ e=1,961,960,668,680・cluster 5）のresume grindを本セッションが取得*
 - 第2回push（進捗push 1・01:23Z）: **269414 doneCfrac 58.05%**（308 done slices・doneC=1,139,064,985,839・pendC=822,895,682,841・**cyclic 0**・不変式OK・leaves=76,246,731,053・closed=1,024,806,616・closedMultSum同値・nodes=288,492,912,370）。resume起点から+0.24pp（約5.5分・開始直後のmaxNodes abort 2件〔c=9,912,228,495・各~53s〕と深い1-heavy領域の小slice群で低速出だし）。出版: `output/inc5-269414.jsonl`（出版chain〔seed+inc1..4〕に含まれないrecord 610件〔split 542〔phase A完全木540+abort 2〕・done 68〕・298,556B・sha256 0b337f1e…）— **本pushで2230zレーンのphase A split未出版gapを解消**（出版chainが完全木1,205 splitを直接持つ）。cluster 5分割木の269412出版chain（1,216 split・76.59%）との交叉検証: 1,203/1,203 c0/c1完全一致・mismatch 0・onlyInB 13（269412のgrind中abort split）。
 - 第3回push（進捗push 2・01:50Z）: **269414 doneCfrac 65.28%**（615 done slices・doneC=1,280,795,068,833・pendC=681,165,599,847・**cyclic 0**・不変式OK・leaves=86,044,396,726・closed=1,144,538,414・closedMultSum同値・nodes=323,983,003,589）。進捗push 1起点から+7.23pp（約27分・実測~9.8e7 c/sに向上・big葉領域に入りレート回復）。完走見積: 残り34.71%に対し~1.5-2時間（~03:15Z）。出版: `output/inc6-269414.jsonl`（inc5時点以降の新規record 315件〔split 8・done 307〕・171,443B・sha256 f6d28907…・inc5と素）。
 - 第4回push（進捗push 3・02:09Z）: **269414 doneCfrac 73.11%**（709 done slices・doneC=1,434,427,067,407・pendC=527,533,601,273・**cyclic 0**・不変式OK・leaves=97,135,232,108・closed=1,275,962,515・closedMultSum同値・nodes=364,804,023,585）。進捗push 2起点から+7.83pp（約21分・実測~1.2e8 c/sで安定）。完走見積: 残り26.88%に対し~73分（~03:22Z）。出版: `output/inc7-269414.jsonl`（inc6時点以降の新規record 98件〔split 4・done 94〕・54,287B・sha256 e3eae79a…・inc5/inc6と素）。
+
+## erratum + 復旧（02:13Z環境リセット2回目・inc5/inc6出版切詰めの発見）
+
+- ~02:13Zに環境リセットが発生（本セッション1回目・本whaleで2レーン連続のリセット）。
+  worker 2本とローカル作業dirを喪失。公刊blobから復旧中に以下を機械確定した。
+- **inc5/inc6の出版ファイルが切り詰められていた**: 出版inc5=63,814B（130 record・意図は610 record・298,556B）・
+  出版inc6=63,670B（118 record・意図は315 record・171,443B）。**根因: push contentの構成に使った
+  sandboxのfile readが~64KBで切り詰める**（1.89MBのcensusファイルで63,993文字しか返さないことを実測）。
+  push時にfetch-backした「文字列完全一致」検証は、切り詰められた出版物と同じ切り詰め読みを比較して
+  いたため素通りした（検証の穴・本erratumの主眼）。
+- 影響範囲の機械確定: seed（198,579B・sha ebe0ec25…一致）・inc1..inc4（sha 9247ff33/f4cae392/
+  d0441ffb/b8f30a6c…全一致）・inc7（54,287B・sha e3eae79a…一致）・calkit全ファイル（<4KB）は無傷。
+  0050zレーンの269412 chain（inc7..inc12・最大54,564B）も全ファイル<64KBで無傷。
+- 切詰めは行境界で、出版inc5/inc6の全行は正当なJSONで真のincrementの部分集合（欠損・破損recordなし）。
+  したがってchainは健全のままrecord欠損のみ。
+- **出版chainから復旧可能な状態（merge-dedup・全record検証済み）: doneCfrac 62.43%**
+  （444 done・doneC=1,225,034,587,365・pendC=736,926,081,315・cyclic 0・不変式OK・
+  leaves=89,169,010,131・closed=1,177,743,789・nodes=335,899,486,740）。
+  損失=inc5の68 done + inc6の197 done + inc7出版（02:09Z）からリセット（02:13Z）までの窓
+  ≈10.7pp分のgrind（決定的エンジンなので再grindで完全回復・splitはphase Aで数秒再生）。
+- **対策（全レーンへ公開）**: (1) incrementの出版ファイルは<60KBに分割（incN-partM形式）する。
+  (2) push後検証は「出版byte数 vs ローカルファイルサイズ」の比較に変更（文字列比較は同じ切詰め読みを
+  使うと素通りする）。(3) 大きいcontentの構成はoffset/limitの分割読みで行う。
+  本kitの以後のincrement（inc8以降）は出版chain全体（seed+inc1..inc7）を基線に抽出する
+  （多層出版規約・increment-extract2.js seed=merged-pub prevMerged=-）。
