@@ -77,6 +77,12 @@
   進捗push 3起点から+4.95pp（約14分・中層帯でレート上昇）。
   出版: output/inc4-269466.jsonl（54 record〔新規split 2・done 52〕・29,985B・
   sha256 8951bb55…・分割不要）。
+- 第7回push（進捗push 5・05:37Z）: **269466 doneCfrac 45.89%**（369 done slices・
+  doneC=616,328,700,716・pendC=726,693,988,648・**cyclic 0**・不変式OK・
+  leaves=39,872,770,860・closed=535,931,865・closedMultSum同値・nodes=146,939,811,757）。
+  進捗push 4起点から+5.10pp（約15分）。
+  出版: output/inc5-269466.jsonl（30 record〔新規split 0・done 30〕・16,832B・
+  sha256 fe273477…・分割不要）。
 
 ## 出版形式
 
