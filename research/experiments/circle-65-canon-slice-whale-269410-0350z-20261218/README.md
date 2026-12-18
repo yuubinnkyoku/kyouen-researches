@@ -70,6 +70,12 @@ K2596 addendum（e34011b3）のとおり、269412完走recordのDP-type部分集
   進捗push 1起点から+3.23pp（約14分）。
   出版: output/inc2-269410-part1..2.jsonl（126 record〔新規split 2・done 124〕・
   68,408B全体・2分割行境界出版・REASSEMBLE-IDENTICAL検証済み・全体sha256 ec48a3ad…）。
+- 第5回push（進捗push 3・05:37Z）: **269410 doneCfrac 22.74%**（399 done slices・
+  doneC=446,325,100,202・pendC=1,515,635,568,478・**cyclic 0**・不変式OK・
+  leaves=26,394,959,689・closed=374,387,873・closedMultSum同値・nodes=95,536,785,047）。
+  進捗push 2起点から+3.67pp（約15分）。
+  出版: output/inc3-269410-part1..2.jsonl（107 record〔新規split 1・done 106〕・
+  58,731B全体・2分割行境界出版・REASSEMBLE-IDENTICAL検証済み・全体sha256 0b0a014d…）。
 
 ## 出版形式
 
