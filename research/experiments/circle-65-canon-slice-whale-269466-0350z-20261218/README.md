@@ -41,7 +41,7 @@
 ## 進捗（progress pushごとに更新）
 
 - 第1回push（claim・c6767102）: 再構築・phase A再生・merge検証完了・worker起動直前。
-- 第2回push（04:47Z・進捗push 1）: **269466 doneCfrac 30.81%**（183 done slices・
+- 第2回push（04:47Z・進捗push 1・e5741c25）: **269466 doneCfrac 30.81%**（183 done slices・
   doneC=413,880,361,138・pendC=929,142,328,226・**cyclic 0**・不変式OK・
   leaves=26,108,876,476・closed=363,164,087・closedMultSum同値・nodes=96,226,410,415）。
   復旧基準点30.38%から+0.43pp（約7分・浅層小slice帯で低速出だし）。
@@ -49,6 +49,11 @@
   4分割行境界出版・REASSEMBLE-IDENTICAL検証済み・全体sha256 c142590a…）。
   **本pushでphase A全木890 splitと2330z inc1切詰めgapを出版chain上で解消**
   （以後のresumeは本kit inc1をmergeするだけで完全木を直接持てる）。
+- 第3回push（04:52Z・進捗push 2）: **269466 doneCfrac 33.46%**（266 done slices・
+  doneC=449,439,510,614・pendC=893,583,178,750・**cyclic 0**・不変式OK・
+  leaves=28,584,606,274・closed=393,755,305・closedMultSum同値・nodes=105,137,693,898）。
+  進捗push 1起点+2.65pp/約13分（中層帯でレート上昇）。
+  出版: output/inc2-269466.jsonl（85 record〔新規split 2・done 83〕・46,371B・60KB未満のため分割不要）。
 
 ## 出版形式
 
