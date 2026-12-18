@@ -1,6 +1,6 @@
 ---
 id: K2616
-title: "q0 ∈ {1,2} 領域ギャップ — 未探索分母の failure センサス (0,4e7]（13,948,423 類・1,245 failure・全て平方M）・最小 failure M=25（偶数サイズ12・witness 窓 = 弦2+鏡映対1+上軸点1 の5点）・サイズ12族定理（m = rest·p の failure ⟺ p+a ≥ 2b ⟺ 2v ≤ u ≤ 3v・W = min(2B, m+A)）・T-代数 r-交代（q0=1: m² fail ⟹ 2m² 非 fail ⟹ 4m² fail・全称）・サイズ20族（m = p²）完全列挙 p ≤ 3000（63 failure・条件は open）・ε=1 予想（failure ⟹ witness 窓が上軸点を含む ⟹ M 平方）"
+title: "q0 ∈ {1,2} 領域ギャップ — 未探索分母の failure センサス (0,4e7]（13,948,423 類・1,245 failure・全て平方M）・最小 failure M=25（偶数サイズ12・witness 窓 = 弦2+鏡映対1+上軸点1 の5点）・サイズ12族定理（m = rest·p の failure ⟺ p+a ≥ 2b ⟺ 2v ≤ u ≤ 3v・W = min(2B, m+A)）・T-代数 r-交代（q0=1: m² fail ⟹ 2m² 非 fail ⟹ 4m² fail・全称）・サイズ20族（m = p²）完全列挙 p ≤ 3000（63 failure・条件は open）・ε=1 予想（failure ⟹ witness 窓が上軸点を含む ⟹ M 平方。q0=1 平方M 側は K2622 で全称証明・残りは非平方M と q0=2 向き残差）"
 kind: proposition
 status: proved
 topics:
@@ -15,7 +15,7 @@ aliases:
 - size-12 family theorem (universal, hand proof + full-domain machine verification): for m = rest*p with p = 1 mod 4 prime to the first power and rest = 2^a * (3 mod 4 primes), the full-circle class X_m (q0=1, size 12) has W(X_m) = min(2B, m+A) where (A,B) = (rest*a, rest*b) and (a,b) is the Pythagorean pair of p^2, and X_m fails iff p + a >= 2b iff 2v <= u <= 3v where p = u^2+v^2 = |u+iv|^2, u > v > 0. Verified both directions on all 2,896 family members with m^2 <= 4e7 (963 failures, 0 mismatches); the 963 census size-12 failures are exactly the family failures. Examples: p = 5 (2+i), 29 (5+2i), 73 (8+3i), 97 (9+4i) fail; 13 (3+2i), 17 (4+i) do not; m = 25 = 5^2 leaves the family (size 20)
 - T-algebra / r-alternation for q0=1 (universal, elementary): every representation of 2m^2 is (1+i)w with |w|^2 = m^2, so the class of 2m^2 is exactly T(Y_m) with T(x,y) = (x-y, x+y), and the class of 4m^2 is 2*Y_m; since W(T(Y)) = D(Y), D(T(Y)) = W(T^2(Y)) = 2W(Y) (T^2 = 2*rot90), W(2Y) = 2W(Y), D(2Y) = 2D(Y): if Y_m fails then the class of 2m^2 never fails (W = D(Y), D = 2W(Y)) and the class of 4m^2 fails; inductively m^2*4^k fails for all k >= 0 and m^2*2*4^k never fails. Census check: 560/560 (4M side) and 790/790 (2M side), 0 violations. Since 2m^2 is never a square, the eps=1 conjecture predicts D(Y) = 2W(Y) never holds for full circles (0 occurrences in all 2,896 family members)
 - size-20 family (m = p^2, p = 1 mod 4 prime): complete enumeration of all 211 primes p <= 3000 by full C(20,5) brute force (M = p^4 up to 7.8e13, far beyond the census range): 63 failures; every failure has the SAME universal witness window {(0,m), (±A,T), (±B,S)} with (A,T) = p*(min(|u^2-v^2|, 2uv), max(...)) and (B,S) = (4uv|u^2-v^2|, |u^4-6u^2v^2+v^4|) = (|Im pi^4|, |Re pi^4|), achieving W = D = 2B as both the W- and D-minimizer. The complete failure criterion (inequality system on (u,v)) is OPEN: the failure set is not a simple ratio band (e.g. (5,4) fail / (3,2) not / (10,1) fail / (6,1) not / (17,2) fail / (7,2) not / (41,4) fail / (25,4) not), and a 16-candidate window list fails to capture W for non-failures (59/80 mismatch, documented negative result). Scaling: m = rest*p^2 fails iff p^2 fails (census size-20 failures = rest*41^2 for rest in {1,2,3} and rest*61^2 for rest = 1). Four large failures (p = 101, 181, 197, 293; M up to 7.4e9) re-verified by independent Python brute force
-- eps=1 conjecture (refinement of the square-M observation; CONJECTURE, not proved): every failure has a witness window containing the (top) axis point, hence M = m^2. Finite evidence: 1245/1245 census failures, 948 published witness records (404 distinct), 63/63 size-20 family. Mechanism (elementary, z-coords): the top axis point (0,m) always lies in the L1 window of a centered horizontal witness chord (m <= b + t2 from b^2+t^2 = m^2), the bottom (0,-m) never does (m + t2 > b). Unifies the square-M observation and the even-size-absence failure mode: even-size failures exist exactly in both-axis classes (q0 in {1,2}) where eps = 1 is compatible with even size
+- eps=1 conjecture (refinement of the square-M observation; q0=1 square-M side PROVED by K2622, remainder open): every failure has a witness window containing the (top) axis point, hence M = m^2. K2622 (axis-point witness theorem, 2026-12-18 1245z) proves the q0=1 square-M side universally: a full-circle class X_m is rho-invariant and contains (0,m), so failure(X_m) implies a horizontal witness chord (+/-b, t2) with t2 > 0 whose window contains (0,m) — independent of the factorization of m, covering fam20 / inert rest / split rest / size-12 family and any future q0=1 square-M failure by one argument (the 1110z split-side proof task is closed as a corollary). K2622 corollary 2: for q0=1, eps=1 <==> (failure ==> M square), so the remaining content of eps=1 for q0=1 is exactly the square-M conjecture (non-square M never fails). For q0=2 the K2622 transpose pairing theorem is universal (W/D/failure identical on the type c/d cosets) and a type c failure with a horizontal witness chord satisfies eps=1 by the K2622 axis-point identity; the orientation residual (can a type c failure have vertical-only witness chords, window needing >= 6 points; observed 0/65 census pairs + 0/14 published-record re-verification) remains open. Finite evidence: 1245/1245 census failures, 948 published witness records (404 distinct), 63/63 size-20 family. Mechanism (elementary, z-coords; now the engine of the K2622 proof): the top axis point (0,m) always lies in the L1 window of a centered horizontal witness chord (m <= b + t2 from b^2+t^2 = m^2), the bottom (0,-m) never does (m + t2 > b). Unifies the square-M observation and the even-size-absence failure mode: even-size failures exist exactly in both-axis classes (q0 in {1,2}) where eps = 1 is compatible with even size
 - verification (finite machine support): all 1,245 failure records independently rebuilt in Python (independent class-point enumeration + C(n,5) brute force for n <= 40, exact candidate sweep for n > 40; the 15 records with n > 40 additionally full-brute-forced, size 84 in JS), 0 mismatches on size/W/D/failure predicate/5-point window structure; full independent re-enumeration of (0,1e5] (40,834 classes, 61 failures) and (1.9e6,2e6] (36,613 classes, 9 failures) with exact class-count and failure-set match; witness criterion 0 mismatches on all 13,948,423 classes; determinism byte-identical except elapsedMs; mutation battery: relaxing the witness window from >= 5 to >= 4 points explodes critTrue from 61 to 19,610 (19,549 mismatches) on (0,1e5]
 relations:
 - type: depends_on
@@ -30,6 +30,9 @@ relations:
 - type: corrects
   target: K2573
   note: Lemma 2「failure ⟹ type c/d」も q0 ∈ {1,2} では不成立（q0=1 は全類 type a・1,115 failure、q0=2 type a（M ≡ 2 mod 4 全クラス）からは failure 0 件という非対称も記録）。旧ドメイン（q0 odd ≥ 3）では Lemma 2 の観測は不変
+- type: related
+  target: K2622
+  note: ε=1 予想の q0=1 平方M 側は K2622（軸点 witness 定理）で全称証明。q0=1 では ε=1 ⟺ square-M 予想に帰着（K2622 系2）。q0=2 は転置対定理（K2622 定理B）で type c/d の W・D・failure 対応が全称化され、向き残差（type c 垂直のみ witness）のみが残る
 artifacts:
 - path: research/experiments/failure-q012-gap-0900z-20261218/README.md
   role: report
@@ -52,8 +55,8 @@ artifacts:
 - path: research/experiments/failure-q012-gap-0900z-20261218/outputs/summary-q012-0-40000000.json
   role: data
   note: 全 1,245 failure 一覧と集計（サイズ分布・q0 別）
-scope: 補題A・サイズ12族定理・T-代数（r-交代）は全称・初等証明。センサス・Python 交叉検証・変異電池・サイズ20族列挙は有限機械結果で全称の一部ではない。ε=1 予想は予想（証明未遂）として明示。サイズ20族の完全 failure 条件は open。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
-evidence: domain_gap_q012_never_enumerated_before_full_census_0_4e7_13948423_classes_1245_failures_all_square_M_witness_criterion_zero_mismatch_min_failure_M25_even_size_failures_exist_both_axis_lemma_universal_size12_family_theorem_hand_proof_full_domain_machine_verification_2896_members_963_failures_T_algebra_r_alternation_universal_q0_1_census_560_560_790_790_zero_violations_size20_family_complete_enumeration_p_le_3000_63_failures_open_criterion_eps1_conjecture_all_1245_plus_948_plus_63_python_independent_partA_1245_records_partB_two_subranges_exact_match_determinism_mutation_battery
+scope: 補題A・サイズ12族定理・T-代数（r-交代）は全称・初等証明。センサス・Python 交叉検証・変異電池・サイズ20族列挙は有限機械結果で全称の一部ではない。ε=1 予想は q0=1 平方M 側が K2622 で全称証明済み・残り（非平方M の square-M 予想・q0=2 向き残差）は予想として明示。サイズ20族の完全 failure 条件は open。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
+evidence: domain_gap_q012_never_enumerated_before_full_census_0_4e7_13948423_classes_1245_failures_all_square_M_witness_criterion_zero_mismatch_min_failure_M25_even_size_failures_exist_both_axis_lemma_universal_size12_family_theorem_hand_proof_full_domain_machine_verification_2896_members_963_failures_T_algebra_r_alternation_universal_q0_1_census_560_560_790_790_zero_violations_size20_family_complete_enumeration_p_le_3000_63_failures_open_criterion_eps1_conjecture_all_1245_plus_948_plus_63_python_independent_partA_1245_records_partB_two_subranges_exact_match_determinism_mutation_battery_q0_1_square_M_side_proved_by_K2622_axis_point_witness_theorem
 ---
 
 # q0 ∈ {1,2} 領域ギャップ: failure センサスと新定理
@@ -108,19 +111,30 @@ p ≤ 3000 の全 211 素数を C(20,5) 総当たりで判定: **63 failure**
 16 候補窓リストでは非 failure の W を取り逃す、fam20fit.js に Negative result 記録）。
 大きい方の 4 failure は Python 独立再計算で確認。
 
-## ε=1 予想（予想）
+## ε=1 予想（q0=1 平方M 側は K2622 で全称証明・残りは予想）
 
 failure ⟹ witness 窓が上軸点を含む（⟹ M = m²）。
 上軸点 (0,m) は中心付き水平 witness 弦の L1 窓に常に含まれ（m ≤ b + t2）、
 下軸点 (0,−m) は決して含まれない（m + t2 > b）。
-有限根拠: 1,245/1,245 + 948 witness レコード + 63/63。
 「平方M」観測と「偶数サイズ不在」の失敗形を統一する。
-証明は open。
+
+**K2622（軸点 witness 定理・2026-12-18 1245z）で解決した部分**:
+q0=1 平方M クラス（full circle X_m）は ρ 不変かつ (0,m) ∈ X_m なので、
+failure ⟹ 水平 witness 弦 (±b, t2)（t2 > 0）の窓が (0,m) を含む。
+因数分解ケースワークなしで fam20・不活性・スプリット・サイズ12族に一律適用
+（1110z resume 項目③「スプリット側証明」は系として閉じた）。
+q0=1 では ε=1 ⟺ failure ⟹ M 平方（K2622 系2）となり、
+ε=1 の残り全内容は square-M 予想（非平方 M は failure しない）に帰着。
+q0=2 は転置対定理（K2622 定理B）で type c/d の W・D・failure が完全一致すると
+全称化され、type c failure が水平 witness 弦を持てば ε=1 が従う。
+**残る open**: ①非平方 M の非 failure（square-M 予想）②q0=2 向き残差
+（type c が垂直のみ witness を持ち得るか・観測 0/65+0/14+0/4）。
 
 ## 検証と制限
 
 README.md の検証セクション参照（Part A 1,245/1,245・Part B 2 サブレンジ完全一致・
 witness criterion 全クラス 0 不一致・決定性・変異電池）。
-センサスは有限（(0,4×10⁷]）。全称主張は補題A・サイズ12族定理・T-代数のみ。
+センサスは有限（(0,4×10⁷]）。全称主張は補題A・サイズ12族定理・T-代数のみ
+（ε=1 の q0=1 平方M 側は K2622 で全称証明）。
 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
 （repo checkout なし・慣例開示）。
