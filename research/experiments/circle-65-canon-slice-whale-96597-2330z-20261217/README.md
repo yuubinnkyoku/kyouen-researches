@@ -97,6 +97,20 @@
   がsnap5（00:24Z出版分）と全桁一致。損失=未出版grind約14分分（snap5→snap6窓・推定~250 done）のみ。
   残り601葉を2分割（301/300）し00:46Zにworker 2本再起動。完走見積~01:04Z。
 
+- **完走（01:04:53Z・第7回push）: whale 96597 COMPLETE — whale帯3個目の完走・cluster 0閉鎖（96597+96599）**。
+  doneC==e==1,343,013,188,128（100%）・pendC==0・**cyclic 0**・不変式OK。
+  証明値: leaves=47,275,089,500・closed=604,453,242・closedMultSum=1,208,906,484・nodes=175,126,712,416。
+  7,545 record（3,872 split+3,673 done）・フルrecord 3,791,916B・sha256 `98b73a1d…`・5分割出版
+  （REASSEMBLE-IDENTICAL検証済み）。
+  検証電池: ①progress65最終（doneC==e・pendC==0）②独立jq集計が全証明値一致（第2実装）
+  ③決定性スポット16/16 byte-identical（新規out fileで再実行・sorted比較）
+  ④最終record vs 96599完走recordの分割木3,872/3,872 c0/c1一致
+  ⑤**done集合同一性: 96597と96599で3,673/3,673 done sliceキーが完全一致**
+  （cluster 0共有木のc>0葉集合が両軌道で同一であることを本番完走データで確定・K2596の含意の実証）
+  ⑥多層再構成（seed push3版+inc1..inc6生連結）が完走全桁を再現。
+  出版: `output/inc6-96597.jsonl`（resume時点以降の新規record 601件〔done 601〕・309,543B・
+  sha256 `729c2659…`・inc5と素）+ `output/progress-complete.json` + フルrecord5分割。
+
 ## 出版形式
 
 1430z push 3版seed + 本kitの `output/inc1-96597.part{1,2}of2.jsonl`（catで連結）・`inc2-…`（seed・
@@ -104,6 +118,9 @@
 同機能: identical重複吸収・splitMismatch/doneConflict検出）でフルrecordを再構成する
 （多層出版・歴代規約）。抽出は `scripts/increment-extract2.js`（2130z kitとverbatim）。
 inc1はphase Aの新規split 2,620件を含む（seed 1,252 split + inc1 2,620 split = 完全木3,872 split）。
+完走後の権威あるフルrecordは `output/whale-96597-complete.part1of5.jsonl`..`part5of5`
+（cat part1..part5 > whale-96597-complete.jsonl で3,791,916B・sha256 `98b73a1d…`・
+REASSEMBLE-IDENTICAL検証済み・7,545 record）。seed+incの多層再構成とフルrecordは同一内容。
 
 ## 開示
 
