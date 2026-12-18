@@ -94,6 +94,15 @@ phase Aは公刊engine+censusから決定的に再生可能のため切詰めフ
   〔split 438・done 80〕・257,882B・sha256
   `d8e29adfc518ef315bfb11d68576f8a26c9920ca9120df0b19a0038afa09a661`・
   cat part1..5 > inc1-269468.jsonl でREASSEMBLE-IDENTICAL検証済み）。
+- 第3回push（02:49Z・進捗push 2）: **269468 doneCfrac 25.87%**（227 done slices・
+  doneC=347,497,794,978・pendC=995,524,894,386・**cyclic 0**・不変式OK・
+  leaves=22,839,594,001・closed=315,828,430・closedMultSum同値・nodes=83,615,836,051）。
+  push 1起点+5.45pp（約11分・実測レート doneC 約6.7e9/min・このままのレートで
+  残り約150分・ETA目安05:15Z前後）。出版: `output/inc2-269468-partaa.jsonl` +
+  `inc2-269468-partab.jsonl`（前回snapshotに含まれないrecord 111件
+  〔split 4・done 107〕・60,811B・sha256
+  `b3cfe4b98d85e9762ad3fefc3dd37754279c901945648430e088315493f0669a`・
+  cat partaa partab > inc2-269468.jsonl でREASSEMBLE-IDENTICAL検証済み）。
 
 ## 出版形式
 
