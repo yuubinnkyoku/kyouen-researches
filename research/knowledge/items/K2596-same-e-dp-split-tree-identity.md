@@ -1,6 +1,6 @@
 ---
 id: K2596
-title: "同一e軌道のDP分割木共有: canon-slice65（runCaseCanon forcePrefix）のslice→(c0,c1)写像は同一eクラスタ内の軌道間で完全一致する。機械検証: whale帯マルチメンバクラスタ11/11すべて（26軌道・21 pairwise・38,758 split node比較・不一致0・片側のみ0）— cluster 0（96597 vs 96599・e=1,343,013,188,128・3,872/3,872・混成s4h2/s2h4・k3）+ cluster 3（461/461）+ cluster 5全4軌道（1,203/1,203×6 pair）+ 8クラスタ掃引（cluster 1=890×6 pair・6=1,251・9=1,970・11=1,970・13=2,220・17=2,795・19=4,236・23=7,425・thresh 1e10 fresh-start）。leaves/closed会計は軌道固有のまま（分割木のみ共有）。完走時のdone集合（c>0葉の全集合）は同一threshクラスタ内で軌道間で同一: cluster 0で96597/96599両完走recordのdone sliceキーが3,673/3,673完全一致（2026-12-18・独立grind・35.98%起点seed vs 34.65%起点seed）。含意: (1) same-eクラスタのpending葉分割基盤は軌道間で再利用可能 (2) phase A（純split展開・DPのみ）は同一e軌道で1回計算すればよい (3) 未着手軌道は空recordからfresh-start phase Aで数秒で分割木を用意できる（269416・269442で実証・即grind可能）。機構は未証明（eとc0/c1がともに(k, t-structure)の関数というK2564アドエンダムの構造と整合するが、同一e⟹同一t-structureの形式的証明は未実施）"
+title: "同一e軌道のDP分割木共有: canon-slice65（runCaseCanon forcePrefix）のslice→(c0,c1)写像は同一eクラスタ内の軌道間で完全一致する。機械検証: whale帯マルチメンバクラスタ11/11すべて（26軌道・21 pairwise・38,758 split node比較・不一致0・片側のみ0）— cluster 0（96597 vs 96599・e=1,343,013,188,128・3,872/3,872・混成s4h2/s2h4・k3）+ cluster 3（461/461）+ cluster 5全4軌道（1,203/1,203×6 pair）+ 8クラスタ掃引（cluster 1=890×6 pair・6=1,251・9=1,970・11=1,970・13=2,220・17=2,795・19=4,236・23=7,425・thresh 1e10 fresh-start）。leaves/closed会計は軌道固有のまま（分割木のみ共有）。完走時のdone集合（c>0葉の全集合）は同一threshクラスタ内で軌道間で同一: cluster 0で96597/96599両完走recordのdone sliceキーが3,673/3,673完全一致（2026-12-18・独立grind・35.98%起点seed vs 34.65%起点seed）。含意: (1) same-eクラスタのpending葉分割基盤は軌道間で再利用可能 (2) phase A（純split展開・DPのみ）は同一e軌道で1回計算すればよい (3) 未着手軌道は空recordからfresh-start phase Aで数秒で分割木を用意できる（269416・269442で実証・即grind可能）。完走production record（269412・cluster 5初・0350zレーン）でもDP-type部分集合1,203/1,203が269414 snapshotと完全一致・maxNodes abort-splitは軌道固有（269412:26件・269414snapshot:16件・共通node不一致0・3/3でcross-orbit c-sum厳密一致）。機構は未証明（eとc0/c1がともに(k, t-structure)の関数というK2564アドエンダムの構造と整合するが、同一e⟹同一t-structureの形式的証明は未実施）"
 kind: observation
 status: machine-verified
 topics:
@@ -13,6 +13,7 @@ aliases:
 - same-e orbits share the canon-slice65 DP split tree (slice prefix -> (c0,c1) map); machine-verified on ALL 11 multi-member whale-band clusters / 26 orbits / 21 pairwise comparisons / 38,758 split-node comparisons, 0 mismatch
 - cluster 0: 96597 vs 96599 (e=1,343,013,188,128, mixed profile s4h2/s2h4, k=3), 3,872/3,872 splits byte-identical at thresh 1e9; 96597 fresh-start vs 96599 resume-seed (34.65% done) phase A (kit circle-65-canon-slice-whale-1920z-20261217)
 - cluster 0 done-set identity (2026-12-18): BOTH orbits now COMPLETE (pendC==0, doneC==e); done slice-key sets identical 3,673/3,673 across independently-ground records (96597: 2330z lane from 35.98% seed kit circle-65-canon-slice-whale-96597-2330z-20261217; 96599: 1920z lane from 34.65% seed). Completion makes done set = all c>0 leaves of the shared tree, so identity is a K2596 corollary, here confirmed end-to-end on the full production records
+- complete-record DP-tree cross-check + abort-split orbit-specificity (2026-12-18, 0350z lane): 269412 is the FIRST cluster-5 orbit completed by production grind (pendC==0, cyclic 0, leaves=132,435,521,896, closed=1,725,566,844, nodes=494,745,764,336, 1,054 done slices, kit circle-65-canon-slice-whale-269412-0350z-20261218). Production records contain (a) the shared DP tree — exactly the splits with c0+c1 > thresh, 1,203 for cluster 5 at 1e10 — plus (b) orbit-specific maxNodes abort-splits (c0+c1 <= thresh; DFS node count is orbit-specific, so a c<=1e10 slice can exceed maxNodes=2.5e9 in one orbit and complete in another). Cross-checks on the complete record: vs 269410 (1645z lane, 15.4% partial record) 475/475 common splits, 0 mismatch, 0 one-sided-in-269410; vs 269414 (0110z lane published chain, 78.51% reconstructed all-digits) 1,215 common splits 0 mismatch, DP-type subsets 1,203/1,203 identical with 0 one-sided, all one-sided splits abort-type, and on 3/3 shared nodes where 269414 abort-split a slice that 269412 completed, c0+c1 equals the 269412 tree c exactly. Tree identity holds strictly for (a); (b) never creates mismatches on shared nodes
 - cluster 3: 269466 vs 269468 (e=1,343,022,689,364), 461/461 slices byte-identical on partial records (kit circle-65-whale-record-audit-1840z-20261217); EXTENDED to the FULL 1e10 tree 2026-12-18: fresh phase A on both reps (890 splits each, budgetStop=false, 5.2s) gives 890/890 c0/c1 identical, 0 mismatch, 0 one-sided (kit circle-65-canon-slice-whale-269466-2330z-20261218 output/xcheck-269466-269468-fulltree.json)
 - cluster 5: 269410/269412/269414/269416 (e=1,961,960,668,680) all 6 pairs 1,203/1,203 byte-identical at thresh 1e10, incl. cross-lane (269410) and fresh-start from an EMPTY record (269416) (kits circle-65-slice-parallel-1840z-20261217, 1645z record)
 - 8-cluster sweep (fresh-start phase A, thresh 1e10, budget-uncapped): cluster 1 (269442/269443/269445/269450) 6 pairs x 890/890; cluster 6 (9/11) 1,251; cluster 9 (96581/96583) 1,970; cluster 11 (269386/269388) 1,970; cluster 13 (269372/269374) 2,220; cluster 17 (96563/96565) 2,795; cluster 19 (269356/269358) 4,236; cluster 23 (269338/269340) 7,425 — all identical, 0 mismatch, 0 one-sided (kit circle-65-canon-slice-whale-1920z-20261217 sweep)
@@ -51,6 +52,9 @@ artifacts:
 - path: research/experiments/circle-65-canon-slice-whale-269466-2330z-20261218/output/xcheck-269466-269468-fulltree.json
   role: data
   note: cluster 3の全1e10木同一性（890/890・2026-12-18拡張）の機械検証結果。同kit output/phaseA-269466.jsonl・phaseA-269468.jsonlが両全木の原文
+- path: research/experiments/circle-65-canon-slice-whale-269412-0350z-20261218/output/xcheck-269410-269412-completetree.json
+  role: data
+  note: cluster 5初の完走production record（269412・0350zレーン）と269410部分record・269414出版chain（78.51%全桁再現）のDP木交叉検証・abort-split軌道固有性の機械検証結果（同kit scripts/xcheck-tree.js・2026-12-18）
 ---
 
 # 同一e軌道のDP分割木共有（K2596）
@@ -119,6 +123,33 @@ K2596の直接の帰結（共有分割木 + pendC==0 ⟹ done集合 = c>0葉の�
   限るのが安全である。
 - threshが異なる木（cluster 3の96603=1e9 vs 269466/269468=1e10）間では
   葉のキーが異なるため転移できない。
+
+## 完走production recordのDP木再現とabort-splitの軌道固有性（cluster 5・2026-12-18追記）
+
+269412（0350zレーン・出版chain resumeから完走・cluster 5で最初のproduction完走）の
+完走recordで、production recordが2種類のsplitからなることを機械確定した:
+
+- **(a) 共有DP分割木**: c0+c1 > thresh（1e10）となるsplitの全体。cluster 5では
+  ちょうど1,203 nodeで、phase A全木（既検証）と完全に一致する。
+  269414（0110zレーン・出版chain 78.51%全桁再現）のDP-type部分集合とも
+  **1,203/1,203完全一致（不一致0・片側0）**。269410（1645zレーン・15.4%部分record）の
+  split 475件もすべて共通でc0/c1不一致0。
+- **(b) 軌道固有のmaxNodes abort-split**: c0+c1 ≤ thresh だが DFS node数が
+  maxNodes=2.5e9を超過して分裂したもの。**DFS node数は軌道固有**（extrasが軌道ごとに
+  異なるため）で、同一sliceでも一方の軌道では完走し他方ではabortする。
+  269412完走recordは26件・269414の78.51%snapshotは16件。片側splitはすべて
+  このabort-typeで、共通nodeでのc0/c1不一致は皆無。269414がabort-splitしたsliceのうち
+  269412で完走済みの3件は c0+c1 が269412木のcと厳密一致（cross-orbit DP count一致性の
+  直接確認）。
+
+含意: 完走済み軌道のrecordは（a）によって未完のsame-e軌道の正確な残作業c値表として
+そのまま使える（269410・269414・269416のresume見積りに直結）。（b）は軌道固有のため
+転移しないが、（b）の分裂nodeもc0+c1は共有DP関数由来なので会計（doneC+pendC=e）は
+常に厳密に保たれる。
+
+完走時集計（269412・証明値）: leaves=132,435,521,896・closed=1,725,566,844・
+closedMultSum=1,725,566,844・cyclic=0・nodes=494,745,764,336・doneSlices=1,054
+（完走前の部分値 269412 closed=319,555,963 は1720z時点の途中会計であり完走値が確定値）。
 
 ## 軌道固有のままの量
 
