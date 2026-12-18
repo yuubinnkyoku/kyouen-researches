@@ -71,6 +71,12 @@
   復旧基準点33.46%から+2.38pp（約10分・2コア4プロセス構成）。
   出版: output/inc3-269466.jsonl（24 record〔新規split 3・done 21〕・13,169B・
   sha256 e7fb344c…・分割不要）。
+- 第6回push（進捗push 4・05:21Z）: **269466 doneCfrac 40.79%**（339 done slices・
+  doneC=547,929,014,551・pendC=795,093,674,813・**cyclic 0**・不変式OK・
+  leaves=34,701,524,924・closed=472,349,090・closedMultSum同値・nodes=127,825,684,221）。
+  進捗push 3起点から+4.95pp（約14分・中層帯でレート上昇）。
+  出版: output/inc4-269466.jsonl（54 record〔新規split 2・done 52〕・29,985B・
+  sha256 8951bb55…・分割不要）。
 
 ## 出版形式
 
