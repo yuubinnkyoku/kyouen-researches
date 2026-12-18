@@ -1,0 +1,31 @@
+{
+ "session": "s11-1900z",
+ "records": 72,
+ "by_source": {
+  "k19": 7,
+  "newcols": 36,
+  "beyond": 29
+ },
+ "sides": {
+  "lt+le": 18,
+  "ge": 52,
+  "lt": 2
+ },
+ "alarm_D_le_2wp2": 17,
+ "counterexamples": 0,
+ "W_eq_2w_exact": 0,
+ "exact_records": 45,
+ "exact_gap_min": 2706024412,
+ "exact_gap_min_m": "1459000305513745",
+ "decision_only_records": 27,
+ "notes": [
+  "all 72 new classes: CE=0, W=2w=0, gap>=4 (45 exact incl. all alarm",
+  "classes hardened by exact W/D; 1 lt non-alarm proved from decisions",
+  "alone via Lemma P1; 26 ge-side decision-only classes are open only",
+  "via Family V realization, to which Theorem T reduces the whole",
+  "revised conjecture).",
+  "three latest columns (s=293,365,445) contribute 0 classes here:",
+  "their first orbit class sits at m ~ 2.2e24 / 2.0e25 / 1.5e26,",
+  "beyond CAP2 = 1e24."
+ ]
+}
