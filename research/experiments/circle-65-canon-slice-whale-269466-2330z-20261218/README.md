@@ -58,6 +58,17 @@
 ## 進捗（progress pushごとに更新）
 
 - claim時点（01:26Z）: 再構築・ゲート・phase A全木・seed検証・base統合完了・worker 2本起動直後。
+- 第1回push（01:42Z・進捗push 1）: **269466 doneCfrac 25.78%**（176 done slices・doneC=346,233,204,814・
+  pendC=996,789,484,550・**cyclic 0**・不変式OK・leaves=21,013,057,839・closed=301,000,607・
+  closedMultSum=301,000,607・nodes=77,571,916,004）。seed起点から+2.57pp（約15分）。
+  実測: w0=103.6e6 c/s（59 slice・159s窓・depth 375-424で浅層と同等のレートを維持）。
+  合計~2e8 c/s・完走見積~03:00Z。
+  出版: `output/inc1-269466.jsonl`（seedに含まれないrecord 559件〔split 432・done 127〕・
+  280,542B・sha256 `8b63eb1d…`）+ `output/phaseA-269466.jsonl`（全木890 split・349,500B・
+  sha256 `6432d2d9…`）+ `output/phaseA-269468.jsonl`（349,500B・sha256 `60ca67f7…`）+
+  `output/xcheck-269466-269468-fulltree.json`（890/890完全一致の機械検証結果）。
+  計測lesson: errログのelapsedは**エンジン起動からの累積値**（スライス単位でない）。
+  per-slice時間は連続done行の差分で取る（resume境界で負差分が出るので除外）。
 
 ## 開示
 
