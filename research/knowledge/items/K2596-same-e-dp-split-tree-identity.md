@@ -1,6 +1,6 @@
 ---
 id: K2596
-title: "同一e軌道のDP分割木共有: canon-slice65（runCaseCanon forcePrefix）のslice→(c0,c1)写像は同一eクラスタ内の軌道間で完全一致する。機械検証: whale帯マルチメンバクラスタ11/11すべて（26軌道・21 pairwise・38,758 split node比較・不一致0・片側のみ0）— cluster 0（96597 vs 96599・e=1,343,013,188,128・3,872/3,872・混成s4h2/s2h4・k3）+ cluster 3（461/461）+ cluster 5全4軌道（1,203/1,203×6 pair）+ 8クラスタ掃引（cluster 1=890×6 pair・6=1,251・9=1,970・11=1,970・13=2,220・17=2,795・19=4,236・23=7,425・thresh 1e10 fresh-start）。leaves/closed会計は軌道固有のまま（分割木のみ共有）。含意: (1) same-eクラスタのpending葉分割基盤は軌道間で再利用可能 (2) phase A（純split展開・DPのみ）は同一e軌道で1回計算すればよい (3) 未着手軌道は空recordからfresh-start phase Aで数秒で分割木を用意できる（269416・269442で実証・即grind可能）。機構は未証明（eとc0/c1がともに(k, t-structure)の関数というK2564アドエンダムの構造と整合するが、同一e⟹同一t-structureの形式的証明は未実施）"
+title: "同一e軌道のDP分割木共有: canon-slice65（runCaseCanon forcePrefix）のslice→(c0,c1)写像は同一eクラスタ内の軌道間で完全一致する。機械検証: whale帯マルチメンバクラスタ11/11すべて（26軌道・21 pairwise・38,758 split node比較・不一致0・片側のみ0）— cluster 0（96597 vs 96599・e=1,343,013,188,128・3,872/3,872・混成s4h2/s2h4・k3）+ cluster 3（461/461）+ cluster 5全4軌道（1,203/1,203×6 pair）+ 8クラスタ掃引（cluster 1=890×6 pair・6=1,251・9=1,970・11=1,970・13=2,220・17=2,795・19=4,236・23=7,425・thresh 1e10 fresh-start）。leaves/closed会計は軌道固有のまま（分割木のみ共有）。完走時のdone集合（c>0葉の全集合）は同一threshクラスタ内で軌道間で同一: cluster 0で96597/96599両完走recordのdone sliceキーが3,673/3,673完全一致（2026-12-18・独立grind・35.98%起点seed vs 34.65%起点seed）。含意: (1) same-eクラスタのpending葉分割基盤は軌道間で再利用可能 (2) phase A（純split展開・DPのみ）は同一e軌道で1回計算すればよい (3) 未着手軌道は空recordからfresh-start phase Aで数秒で分割木を用意できる（269416・269442で実証・即grind可能）。機構は未証明（eとc0/c1がともに(k, t-structure)の関数というK2564アドエンダムの構造と整合するが、同一e⟹同一t-structureの形式的証明は未実施）"
 kind: observation
 status: machine-verified
 topics:
@@ -12,6 +12,7 @@ topics:
 aliases:
 - same-e orbits share the canon-slice65 DP split tree (slice prefix -> (c0,c1) map); machine-verified on ALL 11 multi-member whale-band clusters / 26 orbits / 21 pairwise comparisons / 38,758 split-node comparisons, 0 mismatch
 - cluster 0: 96597 vs 96599 (e=1,343,013,188,128, mixed profile s4h2/s2h4, k=3), 3,872/3,872 splits byte-identical at thresh 1e9; 96597 fresh-start vs 96599 resume-seed (34.65% done) phase A (kit circle-65-canon-slice-whale-1920z-20261217)
+- cluster 0 done-set identity (2026-12-18): BOTH orbits now COMPLETE (pendC==0, doneC==e); done slice-key sets identical 3,673/3,673 across independently-ground records (96597: 2330z lane from 35.98% seed kit circle-65-canon-slice-whale-96597-2330z-20261217; 96599: 1920z lane from 34.65% seed). Completion makes done set = all c>0 leaves of the shared tree, so identity is a K2596 corollary, here confirmed end-to-end on the full production records
 - cluster 3: 269466 vs 269468 (e=1,343,022,689,364), 461/461 slices byte-identical (kit circle-65-whale-record-audit-1840z-20261217)
 - cluster 5: 269410/269412/269414/269416 (e=1,961,960,668,680) all 6 pairs 1,203/1,203 byte-identical at thresh 1e10, incl. cross-lane (269410) and fresh-start from an EMPTY record (269416) (kits circle-65-slice-parallel-1840z-20261217, 1645z record)
 - 8-cluster sweep (fresh-start phase A, thresh 1e10, budget-uncapped): cluster 1 (269442/269443/269445/269450) 6 pairs x 890/890; cluster 6 (9/11) 1,251; cluster 9 (96581/96583) 1,970; cluster 11 (269386/269388) 1,970; cluster 13 (269372/269374) 2,220; cluster 17 (96563/96565) 2,795; cluster 19 (269356/269358) 4,236; cluster 23 (269338/269340) 7,425 — all identical, 0 mismatch, 0 one-sided (kit circle-65-canon-slice-whale-1920z-20261217 sweep)
@@ -44,6 +45,9 @@ artifacts:
 - path: research/experiments/circle-65-whale-record-audit-1840z-20261217/README.md
   role: verifier-note
   note: cluster 3（269466 vs 269468・461/461）の交叉検証・leaves/closed軌道固有性の元証拠
+- path: research/experiments/circle-65-canon-slice-whale-96597-2330z-20261217/output/xcheck-96597-96599-tree.json
+  role: data
+  note: cluster 0完走時のdone集合同一性（3,673/3,673）・分割木一致（3,872/3,872）の機械検証結果
 ---
 
 # 同一e軌道のDP分割木共有（K2596）
@@ -86,6 +90,30 @@ phase Aを60秒budgetで実行すると大規模クラスタ（13/17/19/23）で
 **不完全展開は不一致を生まない（共通部分は正しい）が、one-sided差として
 検出できる**。完全性判定には budgetStop フラグ（engine summary）を使う。
 900秒budgetで再実行し全クラスタを閉じた（sweep-retry.sh）。
+
+## 完走時のdone集合同一性（cluster 0・2026-12-18追記）
+
+96597（2330zレーン・35.98%起点seedからgrind・2026-12-18完走）と96599
+（1920zレーン・34.65%起点seedからgrind・完走済み）の両完走recordで、
+done sliceキー集合が**3,673/3,673完全一致**した（kit
+circle-65-canon-slice-whale-96597-2330z-20261217 の検証電池⑤・独立jq集計）。
+両軌道は別レーン・別時刻・別seed進捗起点の独立grindであり、この一致は
+K2596の直接の帰結（共有分割木 + pendC==0 ⟹ done集合 = c>0葉の全集合）
+を本番規模で端から端まで確認したもの。
+
+含意（ただし機構は未証明のため検証標準は独立grindのまま）:
+
+- 同一e・同一threshクラスタでは、完走済み軌道のdone集合は未完軌道の
+  resume seedとして転移可能な形をしている（cluster 5の4軌道・cluster 1の
+  4軌道などが該当候補）。計算量的には代表1軌道のgrindで他軌道が即完走
+  になり得る。
+- ただしK2596の機構（同一e ⟹ 同一t-structure）は形式的には未証明であり、
+  転移による完走は「K2596が正しいことへの依存証明」になる。96597/96599
+  の両完走は独立再現としての価値を持ち、今後も**主張済み軌道の完走は
+  独立grindを標準**とし、転移seedは進捗の加速（実験・予備計算）用途に
+  限るのが安全である。
+- threshが異なる木（cluster 3の96603=1e9 vs 269466/269468=1e10）間では
+  葉のキーが異なるため転移できない。
 
 ## 軌道固有のままの量
 
