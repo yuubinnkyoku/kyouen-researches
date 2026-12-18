@@ -84,13 +84,40 @@ adjudication は chain-owner のみ。check.py / build.py 未実施
   **台帳全体から INDET 行が消滅**。
 - per-root・dup-key・delta-vs-160th は 1300z 出版物と不変。
 
+## 第 2 弾: 1015z 台帳の独立実装クロス検証（16/16 PASS）
+
+- 1300z 第 2 弾出版の独立検証器
+  （`n11-ledger-1300z-independent-xcheck-20261218`・
+  `public_ledger_refresh.py` とコード非共有・csv.DictReader・
+  線形 range contain・明示的 per-field fold）を 1015z ターゲットに
+  適用。**ロジック変更 0 行**・ターゲット定数差し替えのみ
+  （docstring セッション・出力パス 3・pin 3・coverage-summary
+  path・ソース/MANIFEST 数記載）。
+- **16/16 PASS・0 FAIL**: X0 pin 3/3（ledger `47ae3ad9...` /
+  class-health `b006b196...` / per-root `3293c539...`）・
+  X1 69 ソース sha256 vs kit MANIFEST bad=[] ・
+  X2 行集合一致 3,224 ・ X3 15 フィールド × 3,224 行 0 ミスマッチ
+  （indef26 決着 32 行の sources タグ含む）・
+  X4a WIN698/LOSS2526/INDET0・X4b 3,015・X4c 203・X4d 203・
+  X4e 0・X4f two_impl 2,447・X4g hi0 650・X4h INDET 行 0・
+  X5 class-health 789 クラス × 10 フィールド 0 ミスマッチ・
+  X6 per-root 19 根 × 8 フィールド 0 ミスマッチ。
+  3 回実行 byte-identical。
+- **own-bug 1 件（開示済み・出版前修正）**: 検証器適応時に
+  PINS 辞書の class-health pin（`8f0d57d6...`）の差し替えを
+  漏らし、初回実行が X0 FAIL を正しく報告（got `b006b196...`
+  = 1015z の真値）。pin 差し替え後に再実行し 15/16 → 16/16。
+  失敗した初回実行は実験事実として記録。
+- kit `research/experiments/n11-ledger-1015z-independent-xcheck-20261218/`。
+
 ## 次回に回す事項
 
 - 台帳上の INDET 行は 0 になった。残る未計測 657 class の
   行は mount 側 probe-worklist（sha `202992f5...`）の key のみ
   で、rows-facts 出版待ち。次の台帳進展は mount 復帰時の
   key付き公開証拠か新規 lane 測定待ち。
-- 1015z 台帳の独立実装クロス検証（1300z 第2弾パターン）は
-  本セッション第 2 弾として実施予定。
+- 1015z 台帳は独立実装クロス検証済みの統合 baseline
+  （次回 refresh は 1015z 以降に出版された results-gate CSV
+  のみ追加でよい）。
 - coordinator 入力は class-health 不変（win_hit 71 /
   all_loss_full 7 / all_loss_partial 54 / unmeasured 657）。
