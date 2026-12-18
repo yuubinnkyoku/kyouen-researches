@@ -1,0 +1,113 @@
+# 2026-12-18 n11 ifadopted r6 head-annex re-projection (1630z long-lane session)
+
+## Context
+
+- Resume: the 1600z session log named "full frontier re-projection with
+  the November head as a fifth source" as the natural next kit. This
+  session built and ran it: `n11-ifadopted-r6-headannex-reprojection-1630z-20261218`
+  (9 variants, whole 19-root frontier, fail-closed, with the 1500z 8816
+  WIN child as a further conditional layer r6w).
+- Session-start HEAD moved during the session (1600z kit + log
+  publication, 20421 claim closure, n9 ge19 lane declaration); all 18
+  pinned inputs were staged from main and sha256-verified (A0 18/18).
+- Epistemic: 11x11 empty board UNKNOWN; everything below is
+  adoption-pending projection; verdicts NOT consumed; WIN/LOSS
+  adjudication is chain-owner only.
+
+## What was done
+
+**Item 1: reproduce-then-extend kit construction.** Graph rebuilt from
+the published builder unmodified (53 s, counts exact: 34,949 S4 classes /
+962,525-key S5 cost universe / 20 roots). The published r5 script was
+dry-run end-to-end FIRST (4m22s, 19/19 PASS, all published r5 headline
+values reproduced), then patched mechanically and additively
+(A10-A15 ingestion, 9-variant spec, X8-X11 audits, r6 outputs); the r5
+code path up to the variant machinery is unchanged.
+
+**Item 2: r6 run + determinism.** 3-slice checkpointed run plus a 2-slice
+rerun from an independent checkpoint: audit 30/30 PASS, 8/8 output files
+byte-identical across different slicings.
+
+**Item 3: headline results (all PROJECTIONS, adoption-pending).**
+
+- ifadopted_r5 -> ifadopted_r6 (head annex): free 39 -> 46 (new: 8730,
+  8784, 10324, 10661, 10687, 12457, 23963), excluded_now 1,403 -> 1,528
+  (+125), worklist 60,125 -> 58,791 (-1,334), viable 634 -> 619 rows,
+  new viable head **5343@46**, +24 free thirds per root (root16 +6,
+  root38 +5, root5 +4, root24 +4, root14 +2, root2 +2, root26 +1).
+- joint greedy 32,733 -> 35,816 (+3,083) disclosed as-is: shared-key
+  cascade re-selection (unique_groups 2,116 -> 2,092) because 132 classes
+  changed status at once; planning heuristic, not a proof metric.
+- ifhead (head alone): free 32 -> 39 with EXACTLY the same 7 classes --
+  fully disjoint from the 7 ledger/residual5-driven free classes
+  (1016/10237/10968/11779/19299/20417/23482). Head and ledger are
+  complementary independent free sources; head alone is NOT a ledger
+  substitute (joint greedy 43,163, excluded_now 186).
+- ifadopted_r6w: the 1500z 8816 WIN cost child excludes **three** viable
+  classes (8816, 8820, 9030), broader than the 1500z single-class
+  declaration -- new information for the chain owner.
+- A13 (global): head vs update8 receipts share **0 indices at all**
+  (1,084 head keys in universe, 5,844 outside) -- the 1600z kit's
+  disclosed non-bracket theoretical hole is closed unconditionally.
+- X10: the 1600z bracket-scoped projection is reproduced **32/32
+  classes** by this independent full fail-closed re-projection. X8: the
+  published 1300z r5 values reproduced exactly. X11: 8816 unknown@55
+  under r6, excluded_now under r6w.
+
+**Item 4: publication + fetch-back.** Kit pushed in 4 commits (12 files,
+~382KB): 6e45ae0b (docs+scripts), e8afab63 (outputs front), 06e96a8f
+(outputs back), a01969da (MANIFEST). Fetch-back verification 12/12
+byte-exact via git blob SHA: local blob shas computed with
+`printf "blob %d\0" size | cat - file | sha1sum` matched the
+connector-reported SHA for every file, including the 84KB unknown-delta.
+
+## Own-bug disclosure
+
+- The r5 dry-run overwrote the staged published 1300z r5 summary
+  (efbf8f8c) with its own output; caught by the sha pin check,
+  re-fetched from main and restored before the r6 run. No effect on
+  final results (A0 re-verified all 18 pins at run start).
+- The first MANIFEST-sha256 generation included
+  `scripts/__pycache__/*.pyc`; removed and regenerated before push.
+
+## Parallel activity recorded
+
+- 1615z claim (16757) and 1630z claim (23963) batteries in flight; their
+  measurement rows are NOT in this kit. Both classes' r6 status is
+  already determined under head adoption (16757 excluded, 23963 free);
+  their residual value is the node-exact cross-check of head rows when
+  published.
+- 20421 claim closure (0eb65088, battery halted 3/47, all 47 children
+  already in head, 6 WIN) observed on main after staging; consistent
+  with this kit's r6 exclusion of 20421.
+- n9 ge19 lane continuation declaration (0238a4fc) -- different lane, no
+  interaction.
+
+## Lessons
+
+- Reproduce-then-extend: dry-running the published r5 script end-to-end
+  before patching caught the pin-overwrite bug early and made the r6
+  patch purely additive and auditable.
+- Fetch-back via locally computed git blob SHA is a cheap byte-exact
+  verification that avoids re-downloading and re-hashing large files
+  through content strings.
+- MANIFEST generation must exclude `__pycache__` (generate from a
+  cleaned tree).
+
+## Next (resume for the next session)
+
+1. Chain-owner annex decision on the November head (k20) -- it gates the
+   7 free + 125 excluded determinations, the r6 worklist (-1,334) and the
+   viable head 5343@46.
+2. If the annex is deferred, the fail-closed measurement queue starts at
+   5343@46, then 13342@50, 5473/16957@51, 34911@53, 15601/30131@54,
+   then the 56-band. Avoid determined/in-flight classes
+   (20421/16757/23963/16371/30345/12264/23101/8816/8820/9030).
+3. Cross-check harvest: when the 1615z/1630z batteries publish, join
+   their rows against the head (expect node-exact; any mismatch is a
+   red-flag fact for the annex decision).
+4. r6w consequence for the chain owner: adopting the 1500z 8816 WIN
+   child excludes three viable classes (8816/8820/9030), not one.
+
+11x11 UNKNOWN. Verdicts not consumed. All r6/r6w statements are
+projections conditional on the chain owner's annex/adoption decisions.
