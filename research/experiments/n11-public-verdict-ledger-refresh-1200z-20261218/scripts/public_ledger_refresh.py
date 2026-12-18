@@ -28,7 +28,7 @@ import json
 import os
 import sys
 
-IN = "/home/user/work/in2"
+IN = "/home/user/work/in3"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "/home/user/work/out-run1"
 os.makedirs(OUT, exist_ok=True)
 
@@ -369,7 +369,7 @@ hi0 = sum(1 for m in ledger.values() if m["key"].endswith(":0"))
 summary = {
     "kit": "n11-public-verdict-ledger-refresh-1200z-20261218",
     "baseline": "n11-verdict-consolidation-ledger-one-hundred-sixtieth-host (snapshot 2026-12-07T01:40Z)",
-    "snapshot_utc": "2026-12-18T08:0xZ (fetch time)",
+    "snapshot_utc": "2026-12-18T07:5xZ (fetch time)",
     "worklist_rows": 63758,
     "worklist_distinct_keys": 59962,
     "worklist_sha256_pin": "202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa",

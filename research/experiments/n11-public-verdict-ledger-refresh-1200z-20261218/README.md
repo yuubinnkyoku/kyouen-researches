@@ -1,88 +1,123 @@
-# n11 public verdict ledger refresh 1200z: 0800z+0900z+1000z+1100z kits consumed; measured rows 3,197 -> 3,224, class 5160 win_hit, 14165 all_loss_partial -> win_hit, 0 conflicts (1200z long-lane, 2026-12-18)
+# n11 public verdict ledger refresh 1200z: 9 new results-gate sources consumed; measured rows 3,197 -> 3,224, class 5160 and 14165 win_hit, 0 conflicts (1200z long-lane, 2026-12-18)
 
 ## Epistemic state (read first)
 
 - **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
-- **Verdicts are NOT consumed.** All 3,224 ledger rows are
-  adoption-pending scratch. WIN/LOSS adjudication is chain-owner only.
-- `verdict` values (1/2/0) are **per-row df-pn engine results at a
-  cap**, NOT board verdicts. `nodes` are df-pn bookkeeping, not depth
-  or distance.
-- **No new measurements.** Joins + consolidation only, from sources
-  already published on public main. check.py / build.py NOT run (no
+- **Verdicts are NOT consumed.** All 3,224 rows are adoption-pending
+  scratch. WIN/LOSS adjudication is chain-owner only.
+- `verdict` values (1/2/0) are **per-row df-pn engine results at a cap**,
+  NOT board verdicts. 1 = WIN, 2 = LOSS, 0 = INDET at cap.
+- **No new measurements.** Joins only. check.py / build.py NOT run (no
   repo checkout; convention disclosure). PC unreachable (scheduled
-  task): no mount, no bank, no measurement runs.
+  task): no mount, no bank.
 
 ## What this is
 
-The third public-main verdict-consolidation ledger refresh (0520z:
-1,143 -> 3,132; 0700z: 3,132 -> 3,197; this kit: **3,197 -> 3,224**).
-It consumes the 9 results-gate CSVs published by the four assembly
-kits that appeared after the 0700z refresh:
+Third full cross-source consolidation of every per-row verdict source
+published on public main, successor to the 0700z refresh (commits
+285c0772 + 739e8f54). Same script (public_ledger_refresh.py), same
+160th-host baseline, same methodology; the only differences vs the
+0700z publication are (a) nine NEW sources consumed and (b) the
+coverage-summary metadata lines (kit name / snapshot time) updated for
+this kit -- disclosed in full below.
 
-- 0800z kit: results-gate-5160.csv (1 row)
-- 0900z kit: results-gate-14165.csv (5), results-gate-14170.csv (5)
-- 1000z kit: results-gate-14161.csv (5), results-gate-14171.csv (4),
-  results-gate-34197.csv (1)
-- 1100z kit: results-gate-14171.csv (1: r2777),
-  results-gate-34197.csv (1: r3058), results-gate-18683.csv (4:
-  r6675/r6701/r6717/r6723)
+New sources since the 0700z refresh (all dup-rows / stragglers
+assemblies published by the 0800z, 0900z, 1000z and 1100z long-lane
+sessions):
 
-on top of the full 0700z source set (58 CSVs, re-fetched and re-sha-
-verified against the 0700z kit's x0-inputs.txt pins: 58/58 MATCH) and
-the 160th-host baseline. Total **67 CSV sources + 57 kit
-MANIFEST-sha256 files + baseline (class-health.csv, measured-rows.csv)
-= 128 inputs**, all X0-verified (x0_bad=0, 67/67 MATCH).
+1. `n11-5160-duprows-assembly-0800z-20261218/output/results-gate-5160.csv`
+   (1 row, r1415)
+2. `n11-14165-14170-duprows-assembly-0900z-20261218/output/results-gate-14165.csv`
+   (5 rows)
+3. `n11-14165-14170-duprows-assembly-0900z-20261218/output/results-gate-14170.csv`
+   (5 rows)
+4. `n11-14161-14171-34197-duprows-assembly-1000z-20261218/output/results-gate-14161.csv`
+   (5 rows)
+5. `n11-14161-14171-34197-duprows-assembly-1000z-20261218/output/results-gate-14171.csv`
+   (4 rows)
+6. `n11-14161-14171-34197-duprows-assembly-1000z-20261218/output/results-gate-34197.csv`
+   (1 row)
+7. `n11-closedgroups-stragglers-assembly-1100z-20261218/output/results-gate-14171.csv`
+   (1 row, r2777)
+8. `n11-closedgroups-stragglers-assembly-1100z-20261218/output/results-gate-34197.csv`
+   (1 row, r3058)
+9. `n11-closedgroups-stragglers-assembly-1100z-20261218/output/results-gate-18683.csv`
+   (4 rows)
+
+Total: 67 results-gate CSV sources across 59 kits, every source
+sha256-verified against its kit MANIFEST (X0: 67/67 MATCH, 0 MISMATCH,
+0 NO-MANIFEST -- all 58 sources carried over from the 0700z run
+re-verified byte-exact against the 0700z x0 pins before staging).
 
 ## Headline results
 
-- **measured rows: 3,197 -> 3,224 (+27)** (5160: +1, 0900z: +10,
-  1000z: +10, 1100z: +6), keys 3,015, WIN 685 / LOSS 2,513 / INDET 26
-- **two_impl agree: 2,413 rows**; dup-key groups 203, all 203
-  decisive-agree
-- **conflicts: 0 (all kinds: ROW_KEY/LEGAL/VERDICT/NODE/THIRD,
-  BASELINE, KEY-level WIN/LOSS, RANGE, BASE_CLASS)**; x0_bad=0
-- class-health now: win_hit 71, all_loss_full 7, all_loss_partial 54,
-  unmeasured 657 (base: 44/2/62/681); status changes 32 vs 160th
-  baseline
-- **class 5160: unmeasured -> win_hit (1/55, 1W/0L)**
-- **class 14165: all_loss_partial -> win_hit (7/58, 2W/5L)**
-- 14161 7/58 (4W/3L), 14170 7/58 (2W/5L), 14171 7/56 (4W/3L), 34197
-  4/56 (2W/2L), 18683 6/58 (1W/5L): all win_hit, exactly as the four
-  kits projected (machine-checked projections now realized)
-- INDET 26 rows unchanged (cap-dependent; cap-raise is mount-side
-  work)
+- measured rows: **3,197 -> 3,224 (+27)** (exactly the nine new
+  sources; 0 rows changed, 0 rows removed -- the 0700z ledger is a
+  strict row-level prefix of this one)
+- distinct keys: 3,009 -> **3,015** (+6; 21 of the 27 new rows are
+  duplicate keys already measured, consistent with the dup-rows
+  assembly design of all nine sources)
+- verdicts: WIN 676 -> **685** (+9), LOSS 2,495 -> **2,513** (+18),
+  INDET **26** (unchanged)
+- two_impl agreement rows: 2,388 -> **2,413** (+25)
+- dup-key groups: 182 -> **203** (+21), all decisive-consistent
+- **conflicts 0 in every category** (row key/legal/verdict/node/third,
+  baseline, key-level WIN/LOSS, probe-range class ownership)
+- class-health: win_hit 69 -> **71**, all_loss_full 7, all_loss_partial
+  55 -> **54**, unmeasured 658 -> **657**
+- **status changes vs the 160th baseline: 32** (0700z: 30). The two new
+  ones vs 0700z: **class 5160: unmeasured -> win_hit (1/55, W1 L0)**,
+  **class 14165: all_loss_partial -> win_hit (7/58, W2 L5)**.
+- per-class row gains (classes already win_hit at 0700z, rows only):
+  14165 2 -> 7/58, 14170 2 -> 7/58, 14161 2 -> 7/58, 14171 2 -> 7/56,
+  34197 2 -> 4/56, 18683 2 -> 6/58 -- each exactly matching the
+  projection published in the corresponding assembly kit.
 
-## Method / determinism
+## Determinism
 
-Same script lineage as 0520z/0700z (`public_ledger_refresh.py`, 0700z
-edition with the two coverage-summary metadata lines updated for this
-kit). Every consumed input re-fetched from public main and sha256-
-verified twice: locally against the 0700z kit's x0-inputs.txt pins
-(58/58) and inside the script against each kit's MANIFEST-sha256
-(X0). **3 consecutive runs byte-identical (diff -r).** Deterministic;
-no time/random inputs.
+Three full runs byte-identical (diff -r on all outputs). The script is
+the 0700z publication with exactly these diffs (no logic change):
 
-## Files
+- docstring session line (0700z -> 1200z, with a note)
+- `IN` staging path constant
+- coverage-summary `kit` and `snapshot_utc` metadata strings
 
-- `scripts/public_ledger_refresh.py` -- the refresh script (1200z
-  edition)
-- `output/ledger-measured-rows.csv` -- the refreshed ledger (3,224
-  rows, sha256 4b242a733c0d202d268753a871e845bfa4f8e6ed6f15e3294b61349db44804c7)
-- `output/class-health-refresh.csv` -- per-class measured/win/loss/
-  indef + status_base/status_now
-- `output/per-root-refresh.csv`, `output/coverage-summary.json`,
-  `output/conflicts.txt` (empty = zero conflicts),
-  `output/dup-key-groups.tsv` (203 groups), `output/delta-vs-160th.txt`
-  (vs baseline), `output/x0-inputs.txt` (67 MATCH lines),
-  `output/source-inventory.csv` (67 sources)
+## Kit contents
 
-## Resume notes
+- `scripts/public_ledger_refresh.py` -- the consolidation script
+  (stdlib only, deterministic).
+- `output/ledger-measured-rows.csv` -- 3,224 rows, the refreshed
+  public ledger (canonical join of all 67 sources + 160th baseline).
+- `output/class-health-refresh.csv` -- per-class health (789 classes).
+- `output/per-root-refresh.csv` -- per-root (19 roots) rollup.
+- `output/coverage-summary.json` -- machine-readable headline numbers.
+- `output/conflicts.txt` -- all conflict lists (empty: 0 everywhere).
+- `output/dup-key-groups.tsv` -- 203 duplicate-key groups.
+- `output/delta-vs-160th.txt` -- delta vs the 160th baseline.
+- `output/source-inventory.csv` -- the 67 consumed sources.
+- `output/x0-inputs.txt` -- X0 sha256 verification transcript (67/67
+  MATCH).
 
-- The closed-groups assembly lane is EXHAUSTED (1100z kit survey);
-  all 158 registry rows are now consolidated: the ledger carries every
-  verifiable row reachable from public main.
-- Next levers: (a) mount-side key-bearing evidence (probe-worklist
-  202992f5... is not public), (b) INDET 26 cap-raises, (c) remaining
-  unmeasured classes (657) need new lane measurements.
-- 11x11 empty board: UNKNOWN.
+## Reproduction
+
+Stage the 67 source CSVs + 59 kit MANIFESTs + the 160th baseline
+(class-health.csv, measured-rows.csv) with "/" -> "__" naming (see
+source-inventory.csv for the list), then:
+
+```
+python3 scripts/public_ledger_refresh.py <input_dir> <output_dir>
+```
+
+## Notes
+
+- The INDET 26 rows are unchanged (cap-dependent; the r7784 third-cap
+  raise remains a mount-recovery candidate).
+- The closed-groups-derived assembly lane is EXHAUSTED (1100z survey:
+  132 ledger + 20 published-CSV + 6 assembled = 158/158 disjoint
+  partition). The remaining unmeasured rows of completed lanes have
+  worklist-unique keys only in the mount-side probe-worklist; a
+  rows-facts publication from a mount-access session closes them.
+- This refreshed class-health (71 win_hit / 7 all_loss_full /
+  54 all_loss_partial / 657 unmeasured) is the coordinator input for
+  certificate-candidate selection (win_hit classes are re-selection
+  currency).

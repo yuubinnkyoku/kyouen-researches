@@ -1,63 +1,66 @@
-# 2026-12-18 n11 public verdict ledger refresh 1200z (long-lane)
+# 2026-12-18 n11 public verdict ledger refresh 1200z (long-lane session)
 
-## Session context
+Third full public-ledger refresh, consuming the nine new results-gate
+sources published since the 0700z refresh (5160 dup-rows 0800z kit;
+14165+14170 dup-rows 0900z kit; 14161+14171+34197 dup-rows 1000z kit;
+closed-groups stragglers 1100z kit). This was the top resume priority
+recorded by the 1100z session.
 
-- 11x11 空盤: **UNKNOWN 不変**。verdicts は不消費 (adoption-pending
-  scratch、WIN/LOSS adjudication は chain-owner only)。
-- PC 到達不能 (scheduled task): mount / bank / 実測なし。public main の
-  データのみで joins + consolidation。
-- 同セッション前半: 1100z kit (closed-groups stragglers 6行組立・
-  commit 58a56814) 出版済み・fetch-back 10/10 MATCH。
+## Session flow
 
-## 今回の成果: 第3回 ledger refresh 出版
+1. Latest main re-checked at session start: HEAD 58a56814 (1100z
+   stragglers kit). Commits since the 0700z refresh inspected via
+   get_commit: exactly four long-lane kits added results-gate CSVs
+   (3b16adce / 18f094a9 / e9a139cc / 58a56814); the fast-lane push
+   5053f2c3 added none. No parallel refresh found.
+2. Source list rebuilt from the 0700z x0-inputs pins (58 sources,
+   re-verified byte-exact on fetch against those pins) + 9 new = 67
+   sources across 59 kits; 128 files fetched from public main
+   (67 CSVs, 59 MANIFEST-sha256, 2 baseline files of the 160th kit),
+   staged with "/" -> "__" naming. Fetch driver resumed across 60s
+   budget stops by re-listing the staging dir (no loss, no refetch
+   of completed files); one transient 502 retried successfully.
+3. public_ledger_refresh.py (0700z edition, 4 metadata lines updated)
+   run 3 times: byte-identical on all outputs. X0 67/67 MATCH
+   (0 MISMATCH, 0 NO-MANIFEST).
+4. Strict-prefix audit vs the published 0700z ledger: 0 rows changed,
+   0 removed, +27 new (exactly the nine new sources' rows: r1415,
+   r2742/r2771/r2775/r2777/r2779, r3054/r3058, r5755/r5786/r5791/
+   r5793/r5794, r5813/r5844/r5850/r5851/r5853, r5929/r5960/r5964/
+   r5967/r5969, r6675/r6701/r6717/r6723).
 
-`research/experiments/n11-public-verdict-ledger-refresh-1200z-20261218/`
-(commit は出版時のものを参照)
+## Results
 
-- **measured rows 3,197 -> 3,224 (+27)**。0700z refresh 後に出版された
-  4 assembly kit の CSV 9本を消費: 0800z 5160 (+1)、0900z 14165/14170
-  (+10)、1000z 14161/14171/34197 (+10)、1100z 14171/34197/18683 (+6)。
-- 入力 128ファイル (67 CSV + 57 MANIFEST + baseline 2 + x0 list等) を
-  GitHub API で再取得。旧58 CSVは0700z kitのx0-inputs.txt pinと
-  ローカル照合 58/58 MATCH、新9 CSVは各kit MANIFESTでX0検証。
-- **conflicts 全種別 0** (ROW_KEY/LEGAL/VERDICT/NODE/THIRD・BASELINE・
-  KEY-level WIN/LOSS・RANGE・BASE_CLASS)・x0_bad=0・dup-key groups 203
-  全 decisive-agree・two_impl 2,413行。
-- class-health: **5160 unmeasured→win_hit (1/55)・14165
-  all_loss_partial→win_hit (7/58・2W/5L)**。14161 7/58 (4W/3L)・14170
-  7/58 (2W/5L)・14171 7/56 (4W/3L)・34197 4/56 (2W/2L)・18683 6/58
-  (1W/5L)・全win_hit・**4 kitの投影どおり機械実現**。
-- WIN 685 / LOSS 2,513 / INDET 26 (INDET不変・cap-raiseはmount側)。
-  win_hit 71・all_loss_full 7・all_loss_partial 54・unmeasured 657。
-- 決定性: 3回連続実行 byte-identical (diff -r)。スクリプトは
-  0700z edition の coverage-summary metadata 2行のみ更新 (0520z→0700z
-  と同じ手順・READMEで開示)。
-- ledger CSV (543,539 bytes・sha256 4b242a73…) は単独commitで出版、
-  それ以外の kit 12ファイルを先行commitで分割 push。
+- measured rows 3,197 -> 3,224 (+27); keys 3,009 -> 3,015
+- WIN 676 -> 685 (+9), LOSS 2,495 -> 2,513 (+18), INDET 26 unchanged
+- two_impl 2,388 -> 2,413; dup groups 182 -> 203, all decisive-consistent
+- conflicts 0 in every category; X0 67/67
+- class-health: win_hit 69 -> 71 (new: 5160 win_hit 1/55 W1 L0;
+  14165 all_loss_partial -> win_hit 7/58 W2 L5); all_loss_partial
+  55 -> 54; unmeasured 658 -> 657
+- status changes vs 160th baseline: 32 (0700z: 30)
+- per-class row gains match the assembly kits' projections exactly:
+  14165 7/58, 14170 7/58, 14161 7/58, 14171 7/56, 34197 4/56,
+  18683 6/58
 
-## 教訓・備考
+## Epistemic state
 
-- 118ファイルの取得は run_typescript 60s予算で約11ファイル/回が上限
-  (get+writeで約4.5s/ファイル)。バッチ境界で1ファイル (14743) が
-  落ち、x0-inputs照合で検出→再取得。**大量取得後は必ず全数照合**。
-- in2 の mangled 名は `/`→`__` (二重アンダースコア)。単 `_` 変換で
-  照合すると全ファイル not found になる (初回58全MISMATCHはこの
-  バグ。sha不一致ではない)。
-- coverage-summary.json の kit/snapshot_utc 2行はスクリプト埋込みの
-  ため、refresh kit を新設する際は必ず自kit名に更新する。
+11x11 empty board UNKNOWN (unchanged). Joins only, no new
+measurements. Verdicts not consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication chain-owner only. check.py / build.py
+not run (no repo checkout; convention disclosure). PC unreachable
+(scheduled task).
 
-## エピステミック状態
+## Next resume
 
-11x11空盤UNKNOWN（不変）。本キットはjoinsのみ（新測定なし）で勝敗を
-変更しない。verdicts不消費・全行adoption-pending scratch・WIN/LOSS
-adjudicationはchain-ownerのみ・check.py/build.py未実施（repo checkout
-なし・慣例開示）・PC到達不可（scheduled task）。
-
-## 次回への引き継ぎ
-
-- **closed-groups由來の組立可能行は全て台帳に統合済み**。公開mainから
-  到達可能な全verdict行が3,224行として確定。
-- 次の価値: (a) mount復帰時のkey付き公開証拠 (probe-worklist
-  202992f5…は非公開)、(b) INDET 26行のcap引き上げ測定、(c) unmeasured
-  657 classの新規lane測定、(d) coordinatorのcertificate候補選定への
-  最新class-health (win_hit 71) の利用。
+1. Coordinator input: this class-health (71 win_hit / 7 all_loss_full
+   / 54 all_loss_partial / 657 unmeasured) feeds certificate-candidate
+   selection.
+2. closed-groups-derived assembly lane is EXHAUSTED (1100z survey);
+   remaining unmeasured rows of completed lanes need a rows-facts
+   publication from a mount-access session (keys are mount-only).
+3. INDET 26 rows: cap-raise measurements need mount recovery
+   (incl. r7784's third at 30M).
+4. Next refresh consumes any results-gate CSVs published after
+   58a56814; the 1200z ledger is the new consolidation baseline
+   candidate for the next session (strict-prefix property holds).
