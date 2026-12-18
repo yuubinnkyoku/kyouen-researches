@@ -89,3 +89,10 @@ separate deterministic runs. Gate .out/.err, done, input.csv and the x5empty log
 byte-identical across the two kits (deterministic node-exact outputs; integer wall seconds
 coincided). The r26286 side of the duppin pin is now verified at two independent published
 measurements plus the 185th lane r3293 raws. Evidence: output/x0-0910z-duppin-kit-hashcheck.txt
+
+## Addendum 2 (same session): X0 of the 223rd lane harvest kit (10237)
+The 223rd kit research/experiments/n11-10237-lane-harvest-1420z-20261216/ (17 files + MANIFEST),
+the source of the farrow6 partner pins (XF leg), was fully hash-verified: 17/17 MATCH, 0 BAD.
+Its raw-gate-passes.txt and raw-third.txt were already hash-verified in the XF leg and are
+re-verified in this pass. The XF leg's partner-pin re-extraction therefore stands on a fully
+integrity-verified source kit. Evidence: output/x0-10237-kit-hashcheck.txt
