@@ -1,0 +1,218 @@
+== r735  key=1152921505162592256:32768 legal=95 class=31600 ledger=INDET(cap 30000000)
+  gate[170th] cap=100000000 passes=4 node_exact=True result=1 nodes=32945919 key_ok=True
+  third[170th] cap=100000000 pair_identical=True result=1 nodes=39376032 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 1@100000000 nodes=32945919 | third 1@100000000 nodes=39376032 | two_impl=YES
+
+== r750  key=1152921538966585856:2214592512 legal=95 class=31600 ledger=INDET(cap 30000000)
+  gate[170th] cap=100000000 passes=4 node_exact=True result=1 nodes=40378802 key_ok=True
+  third[170th] cap=100000000 pair_identical=True result=1 nodes=48250683 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 1@100000000 nodes=40378802 | third 1@100000000 nodes=48250683 | two_impl=YES
+
+== r818  key=1155454779397242882:131072 legal=97 class=16901 ledger=INDET(cap 30000000)
+  gate[197th] cap=100000000 passes=4 node_exact=True result=2 nodes=31239701 key_ok=True
+  third[197th] cap=100000000 pair_identical=True result=2 nodes=36984239 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 2@100000000 nodes=31239701 | third 2@100000000 nodes=36984239 | two_impl=YES
+
+== r847  key=1152922054362923008:288 legal=91 class=16901 ledger=INDET(cap 30000000)
+  gate[197th] cap=100000000 passes=4 node_exact=True result=1 nodes=33154651 key_ok=True
+  third[197th] cap=100000000 pair_identical=True result=1 nodes=38788872 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 1@100000000 nodes=33154651 | third 1@100000000 nodes=38788872 | two_impl=YES
+
+== r985  key=1152921504606983168:8 legal=91 class=25835 ledger=INDET(cap 30000000)
+  gate[170th] cap=100000000 passes=4 node_exact=True result=1 nodes=33210132 key_ok=True
+  gate[235th] cap=100000000 passes=4 node_exact=True result=1 nodes=33210132 key_ok=True
+  third[170th] cap=100000000 pair_identical=True result=1 nodes=39762602 key_ok=True legal_ok=True status=clean
+  third[235th] cap=100000000 pair_identical=True result=1 nodes=39762602 key_ok=True legal_ok=True status=clean
+  done[235th] r985.done: 91,0,100000000,1,33210132
+  done[235th] r985.third.done: 1 39762602 100000000 pair-identical
+  ASSEMBLED: gate 1@100000000 nodes=33210132 | third 1@100000000 nodes=39762602 | two_impl=YES
+
+== r1009  key=1161928703861723136:8 legal=92 class=25835 ledger=INDET(cap 30000000)
+  gate[235th] cap=100000000 passes=4 node_exact=True result=1 nodes=31555497 key_ok=True
+  third[235th] cap=100000000 pair_identical=True result=1 nodes=37256800 key_ok=True legal_ok=True status=clean
+  done[235th] r1009.done: 92,0,100000000,1,31555497
+  done[235th] r1009.third.done: 1 37256800 100000000 pair-identical
+  ASSEMBLED: gate 1@100000000 nodes=31555497 | third 1@100000000 nodes=37256800 | two_impl=YES
+
+== r1019  key=1152921504607928320:34359740416 legal=90 class=25835 ledger=INDET(cap 30000000)
+  gate[240th] cap=100000000 passes=4 node_exact=True result=1 nodes=32535891 key_ok=True
+  third[240th] cap=100000000 pair_identical=True result=1 nodes=39178595 key_ok=True legal_ok=True status=clean
+  done[240th] r1019.done: 90,0,100000000,1,32535891
+  done[240th] r1019.third.done: 1 39178595 100000000 pair-identical
+  ASSEMBLED: gate 1@100000000 nodes=32535891 | third 1@100000000 nodes=39178595 | two_impl=YES
+
+== r1079  key=1189513251579232260:2 legal=95 class=5690 ledger=INDET(cap 30000000)
+  gate[177th] cap=100000000 passes=4 node_exact=True result=2 nodes=38396204 key_ok=True
+  third[177th] cap=100000000 pair_identical=True result=2 nodes=45704905 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 2@100000000 nodes=38396204 | third 2@100000000 nodes=45704905 | two_impl=YES
+
+== r1112  key=1189513251579232256:18 legal=89 class=5690 ledger=INDET(cap 30000000)
+  gate[177th] cap=100000000 passes=4 node_exact=True result=2 nodes=31866257 key_ok=True
+  third[177th] cap=100000000 pair_identical=True result=2 nodes=38062933 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 2@100000000 nodes=31866257 | third 2@100000000 nodes=38062933 | two_impl=YES
+
+== r1119  key=1188950301625810952:130 legal=95 class=5690 ledger=INDET(cap 30000000)
+  gate[177th] cap=100000000 passes=4 node_exact=True result=2 nodes=34012801 key_ok=True
+  third[177th] cap=100000000 pair_identical=True result=2 nodes=40873188 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 2@100000000 nodes=34012801 | third 2@100000000 nodes=40873188 | two_impl=YES
+
+== r1254  key=1188950301626863648:0 legal=95 class=12857 ledger=INDET(cap 30000000)
+  gate[194th] cap=100000000 passes=4 node_exact=True result=1 nodes=40839599 key_ok=True
+  third[194th] cap=100000000 pair_identical=True result=1 nodes=48950725 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 1@100000000 nodes=40839599 | third 1@100000000 nodes=48950725 | two_impl=YES
+
+== r1572  key=1153202979583557896:16777216 legal=94 class=15453 ledger=INDET(cap 30000000)
+  gate[242nd] cap=100000000 passes=4 node_exact=True result=1 nodes=32567492 key_ok=True
+  third[242nd] cap=100000000 pair_identical=True result=1 nodes=38920541 key_ok=True legal_ok=True status=clean
+  done[242nd] r1572.done: 1 32567492 100000000
+  done[242nd] r1572.third.done: 1 38920541 100000000 pair-identical
+  ASSEMBLED: gate 1@100000000 nodes=32567492 | third 1@100000000 nodes=38920541 | two_impl=YES
+
+== r1690  key=1155877026222047232:0 legal=94 class=5535 ledger=INDET(cap 30000000)
+  gate[211th] cap=100000000 passes=4 node_exact=True result=2 nodes=30363350 key_ok=True
+  third[211th] cap=100000000 pair_identical=True result=2 nodes=36124445 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 2@100000000 nodes=30363350 | third 2@100000000 nodes=36124445 | two_impl=YES
+
+== r1764  key=1155314059088756736:128 legal=96 class=6040 ledger=INDET(cap 30000000)
+  gate[225th] cap=100000000 passes=4 node_exact=True result=2 nodes=32167265 key_ok=True
+  third[225th] cap=100000000 pair_identical=True result=2 nodes=38728057 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 2@100000000 nodes=32167265 | third 2@100000000 nodes=38728057 | two_impl=YES
+
+== r1816  key=1152921504606912512:34359742468 legal=99 class=11641 ledger=INDET(cap 30000000)
+  gate[221st-11641] cap=100000000 passes=4 node_exact=True result=1 nodes=33667673 key_ok=True
+  third[221st-11641] cap=100000000 pair_identical=True result=1 nodes=40052920 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 1@100000000 nodes=33667673 | third 1@100000000 nodes=40052920 | two_impl=YES
+
+== r2023  key=1152921504876335104:16 legal=101 class=22637 ledger=INDET(cap 30000000)
+  gate[221st-22637] cap=100000000 passes=4 node_exact=True result=2 nodes=38096570 key_ok=True
+  third[221st-22637] cap=100000000 pair_identical=True result=2 nodes=45180875 key_ok=True legal_ok=True status=clean
+  ASSEMBLED: gate 2@100000000 nodes=38096570 | third 2@100000000 nodes=45180875 | two_impl=YES
+
+== r2280  key=1729945206863696384:0 legal=94 class=4137 ledger=WIN(cap 30000000)
+  third[0840z] cap=60000000 pair_identical=True result=1 nodes=30786090 key_ok=True legal_ok=True status=clean
+  gate join from ledger: cap=30000000 verdict=1 nodes=25791918 (no new gate measurement)
+  ASSEMBLED: gate 1@30000000 nodes=25791918 | third 1@60000000 nodes=30786090 | two_impl=YES
+
+== r2281  key=1729945206863695876:0 legal=96 class=4137 ledger=INDET(cap 30000000)
+  gate[0900z] cap=60000000 passes=4 node_exact=True result=1 nodes=30929258 key_ok=True
+  third[0900z] cap=60000000 pair_identical=True result=1 nodes=36424190 key_ok=True legal_ok=True status=clean
+  done[0900z] r2281.esc.done: 1 30929258 60000000 esc
+  ASSEMBLED: gate 1@60000000 nodes=30929258 | third 1@60000000 nodes=36424190 | two_impl=YES
+
+== r2288  key=1729945206865793024:0 legal=98 class=4137 ledger=INDET(cap 30000000)
+  gate[1002z] cap=60000000 passes=4 node_exact=True result=1 nodes=43554336 key_ok=True
+  third[1002z] cap=60000000 pair_identical=True result=1 nodes=51729203 key_ok=True legal_ok=True status=clean
+  done[1002z] r2288.esc.done: 1 51729203 60000000 esc (gate 1/43554336)
+  ASSEMBLED: gate 1@60000000 nodes=43554336 | third 1@60000000 nodes=51729203 | two_impl=YES
+
+== r2289  key=1729945206863712256:0 legal=98 class=4137 ledger=LOSS(cap 30000000)
+  third[1002z] cap=60000000 pair_identical=True result=2 nodes=31412128 key_ok=True legal_ok=True status=clean
+  done[1002z] r2289.esc.done: 2 31412128 60000000 esc (gate 2/26342630)
+  gate join from ledger: cap=30000000 verdict=2 nodes=26342630 (no new gate measurement)
+  ASSEMBLED: gate 2@30000000 nodes=26342630 | third 2@60000000 nodes=31412128 | two_impl=YES
+
+== r2292  key=1729945206863826944:0 legal=95 class=4137 ledger=WIN(cap 30000000)
+  third[2155z] cap=60000000 pair_identical=True result=1 nodes=30758630 key_ok=True legal_ok=True status=clean
+  done[2155z] r2292.esc.done: 1 30758630 60000000 esc (gate 1/26006514)
+  done[2155z] r2292.done: 1 26006514 30000000
+  done[2155z] r2292.third.done: 0 30000001 30000000 indef
+  gate join from ledger: cap=30000000 verdict=1 nodes=26006514 (no new gate measurement)
+  ASSEMBLED: gate 1@30000000 nodes=26006514 | third 1@60000000 nodes=30758630 | two_impl=YES
+
+== r2301  key=1729949604910206976:0 legal=102 class=4137 ledger=INDET(cap 30000000)
+  gate[2155z] cap=60000000 passes=4 node_exact=True result=2 nodes=51649725 key_ok=True
+  third[2155z] cap=60000000 pair_identical=True result=0 nodes=60000001 key_ok=True legal_ok=True status=runlimit:cap
+  third[2155z] cap=90000000 pair_identical=True result=2 nodes=62108435 key_ok=True legal_ok=True status=clean
+  done[2155z] r2301.esc.done: 2 62108435 90000000 esc (gate 2/51649725)
+  done[2155z] r2301.done: 0 30000000 30000000 indef
+  done[2155z] r2301.third.done: 0 30000001 30000000 indef
+  ASSEMBLED: gate 2@60000000 nodes=51649725 | third 2@90000000 nodes=62108435 | two_impl=YES
+
+== r2302  key=1729947405886951424:0 legal=102 class=4137 ledger=INDET(cap 30000000)
+  gate[2155z] cap=60000000 passes=4 node_exact=True result=2 nodes=40008003 key_ok=True
+  third[2155z] cap=60000000 pair_identical=True result=2 nodes=48402489 key_ok=True legal_ok=True status=clean
+  done[2155z] r2302.esc.done: 2 48402489 60000000 esc (gate 2/40008003)
+  done[2155z] r2302.done: 0 30000000 30000000 indef
+  done[2155z] r2302.third.done: 0 30000001 30000000 indef
+  ASSEMBLED: gate 2@60000000 nodes=40008003 | third 2@60000000 nodes=48402489 | two_impl=YES
+
+== r2319  key=3459327463775010816:16 legal=101 class=4137 ledger=INDET(cap 30000000)
+  gate[1215z] cap=60000000 passes=4 node_exact=True result=2 nodes=32300440 key_ok=True
+  third[1215z] cap=60000000 pair_identical=True result=2 nodes=38412286 key_ok=True legal_ok=True status=clean
+  done[1215z] r2319.esc.done: 2 38412286 60000000 esc (gate 2/32300440)
+  done[1215z] r2319.done: 0 30000000 30000000 indef
+  done[1215z] r2319.third.done: 0 30000001 30000000 indef
+  ASSEMBLED: gate 2@60000000 nodes=32300440 | third 2@60000000 nodes=38412286 | two_impl=YES
+
+== r2321  key=3459327463775010816:34359738368 legal=97 class=4137 ledger=INDET(cap 30000000)
+  gate[1215z] cap=60000000 passes=4 node_exact=True result=1 nodes=30290031 key_ok=True
+  third[1215z] cap=60000000 pair_identical=True result=1 nodes=36529729 key_ok=True legal_ok=True status=clean
+  done[1215z] r2321.esc.done: 1 36529729 60000000 esc (gate 1/30290031)
+  done[1215z] r2321.done: 0 30000000 30000000 indef
+  done[1215z] r2321.third.done: 0 30000001 30000000 indef
+  ASSEMBLED: gate 1@60000000 nodes=30290031 | third 1@60000000 nodes=36529729 | two_impl=YES
+
+== r2324  key=3459327463775010816:8 legal=102 class=4137 ledger=INDET(cap 30000000)
+  gate[1215z] cap=60000000 passes=4 node_exact=True result=2 nodes=40075253 key_ok=True
+  third[1215z] cap=60000000 pair_identical=True result=2 nodes=47428870 key_ok=True legal_ok=True status=clean
+  done[1215z] r2324.esc.done: 2 47428870 60000000 esc (gate 2/40075253)
+  done[1215z] r2324.done: 0 30000000 30000000 indef
+  done[1215z] r2324.third.done: 0 30000001 30000000 indef
+  ASSEMBLED: gate 2@60000000 nodes=40075253 | third 2@60000000 nodes=47428870 | two_impl=YES
+
+== r2325  key=3459327463775010816:16384 legal=102 class=4137 ledger=INDET(cap 30000000)
+  gate[1215z] cap=60000000 passes=4 node_exact=True result=2 nodes=32636727 key_ok=True
+  third[1215z] cap=60000000 pair_identical=True result=2 nodes=38927061 key_ok=True legal_ok=True status=clean
+  done[1215z] r2325.esc.done: 2 38927061 60000000 esc (gate 2/32636727)
+  done[1215z] r2325.done: 0 30000000 30000000 indef
+  done[1215z] r2325.third.done: 0 30000001 30000000 indef
+  ASSEMBLED: gate 2@60000000 nodes=32636727 | third 2@60000000 nodes=38927061 | two_impl=YES
+
+== r2331  key=3459327463775010816:8192 legal=103 class=4137 ledger=LOSS(cap 30000000)
+  third[1215z] cap=60000000 pair_identical=True result=2 nodes=31465090 key_ok=True legal_ok=True status=clean
+  done[1215z] r2331.esc.done: 2 31465090 60000000 esc (gate 2/26347125)
+  done[1215z] r2331.done: 2 26347125 30000000
+  done[1215z] r2331.third.done: 0 30000001 30000000 indef
+  gate join from ledger: cap=30000000 verdict=2 nodes=26347125 (no new gate measurement)
+  ASSEMBLED: gate 2@30000000 nodes=26347125 | third 2@60000000 nodes=31465090 | two_impl=YES
+
+== r3294  key=1154328879490400290:0 legal=100 class=14102 ledger=LOSS(cap 30000000)
+  third[1155z] cap=40000000 pair_identical=True result=2 nodes=32051811 key_ok=True legal_ok=True status=clean
+  third[1230z] cap=40000000 pair_identical=True result=2 nodes=32051811 key_ok=True legal_ok=True status=clean
+  done[1155z] r3294.done: 2 26587382 30000000
+  done[1155z] r3294.third.done: 0 30000001 30000000 indef
+  done[1155z] r3294.third.esc.done: 2 32051811 40000000 pair-identical
+  gate join from ledger: cap=30000000 verdict=2 nodes=26587382 (no new gate measurement)
+  ASSEMBLED: gate 2@30000000 nodes=26587382 | third 2@40000000 nodes=32051811 | two_impl=YES
+
+== r3310  key=1154346471676444704:0 legal=91 class=14102 ledger=INDET(cap 30000000)
+  gate[1250z] cap=40000000 passes=4 node_exact=True result=1 nodes=35015097 key_ok=True
+  third[1155z] cap=40000000: incomplete pair (1 files)
+  third[1230z] cap=40000000: incomplete pair (1 files)
+  third[1155z] cap=60000000 pair_identical=True result=1 nodes=42089949 key_ok=True legal_ok=True status=clean
+  third[1230z] cap=60000000 pair_identical=True result=1 nodes=42089949 key_ok=True legal_ok=True status=clean
+  done[1250z] r3310.done: 0 30000000 30000000 indef
+  done[1155z] r3310.done: 0 30000000 30000000 indef
+  done[1155z] r3310.third.done: 0 30000001 30000000 indef
+  done[1155z] r3310.third.esc.done: 1 42089949 60000000 pair-identical
+  ASSEMBLED: gate 1@40000000 nodes=35015097 | third 1@60000000 nodes=42089949 | two_impl=YES
+
+== r3326  key=1189236174649032704:64 legal=99 class=14102 ledger=INDET(cap 30000000)
+  gate[1250z] cap=40000000 passes=4 node_exact=True result=2 nodes=30494320 key_ok=True
+  third[1155z] cap=40000000 pair_identical=True result=2 nodes=36263631 key_ok=True legal_ok=True status=clean
+  third[1230z] cap=40000000 pair_identical=True result=2 nodes=36263631 key_ok=True legal_ok=True status=clean
+  done[1250z] r3326.done: 0 30000000 30000000 indef
+  done[1155z] r3326.done: 0 30000000 30000000 indef
+  done[1155z] r3326.third.done: 0 30000001 30000000 indef
+  done[1155z] r3326.third.esc.done: 2 36263631 40000000 pair-identical
+  ASSEMBLED: gate 2@40000000 nodes=30494320 | third 2@40000000 nodes=36263631 | two_impl=YES
+
+== r3333  key=1189231776602522624:64 legal=87 class=14102 ledger=WIN(cap 30000000)
+  third[1155z] cap=40000000 pair_identical=True result=1 nodes=31324089 key_ok=True legal_ok=True status=clean
+  third[1230z] cap=40000000 pair_identical=True result=1 nodes=31324089 key_ok=True legal_ok=True status=clean
+  done[1155z] r3333.done: 1 26138845 30000000
+  done[1155z] r3333.third.done: 0 30000001 30000000 indef
+  done[1155z] r3333.third.esc.done: 1 31324089 40000000 pair-identical
+  gate join from ledger: cap=30000000 verdict=1 nodes=26138845 (no new gate measurement)
+  ASSEMBLED: gate 1@30000000 nodes=26138845 | third 1@40000000 nodes=31324089 | two_impl=YES
+

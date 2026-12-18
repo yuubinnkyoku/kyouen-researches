@@ -1,0 +1,55 @@
+# Evidence fetch notes (0935z long-lane session, 2026-12-18)
+
+## Method
+
+- 30 evidence kits' MANIFEST-sha256 files fetched via the GitHub
+  contents API (github_app.get_file_contents), which is byte-exact
+  (verified: fetched README.md of n11-1155z-kits-xcheck-1250z-20261216
+  hashes to its manifest pin feb7e7d2... exactly).
+- 639 manifest entries -> fetch list; every file fetched via the same
+  contents API (concurrency 4-6, retry on 502/503), written locally,
+  sha256-verified against the kit's own manifest pins.
+- Result: 637/639 byte-exact MATCH (output/pin-verification.txt).
+
+## Why not open_url / raw.githubusercontent
+
+open_url (web reader) post-processes plain-text pages and hard-wraps
+long lines at a session-dependent width (~78-100 chars). This silently
+corrupted manifest files (paths split mid-line, e.g.
+"evidence/lane-raws/r3333.\nthird.A.15000000") and any file with long
+lines (README prose). Files whose lines are naturally short happened to
+verify, which made the corruption look partial (369/456 "OK" in an
+early open_url-based pass). All open_url-fetched copies were discarded
+and everything re-fetched via the contents API. Lesson recorded for
+future sessions: NEVER use open_url for pin-verified evidence fetches;
+use the contents API and strip nothing (it adds no bytes; an earlier
+note about a leading newline applies to other tooling, not observed
+here on 637/639 files).
+
+## Documented exceptions (2, non-blocking)
+
+1. n11-4137-r2288-r2289-60m-esc-watcher-1002z-20261213/README.md
+   manifest pin b9b5c7edbac3522dd89555c54c6c8e5d22db57231f4605177827875a23bed83f
+   actual        8abf7195894608d899cab5a13f0f47e9cebefe55bb8063ca0257ea17f8fe1dcd
+   Pre-existing Finding B of the 1050z third-party xcheck ("README
+   edited after MANIFEST generation"), independently reproduced.
+   Git history: exactly one commit touched this README (470d0af6,
+   the kit publication), so the mismatch existed at publication.
+   Lane raws unaffected (all pin-verified).
+
+2. n11-indef-rows-100m-exploratory-battery-one-hundred-seventieth-host/session-log.md
+   manifest pin 8714acfcc947d0de549cd3e8a68d244a4976f0e70d9455fc419d79eb9bd1647b
+   The file does not exist on main and has no commit history (never
+   published; stale manifest entry). Raw outputs unaffected.
+
+## Operational notes
+
+- github_app.get_file_contents returns result.content[] with a
+  type:"resource" element whose .text is the file body; occasional
+  502/503 need retry; parallel calls are more failure-prone than
+  concurrency 4-6 with in-call retry.
+- The 243rd kit's manifest is named MANIFEST-pins-verified (a
+  verification record, not a sha256 manifest); its target kit is
+  n11-class34912-segment-1342-1395-battery-two-hundred-forty-third-host,
+  which is NOT needed for the INDET-26 assembly (class 34912 has no
+  INDET rows in the ledger).
