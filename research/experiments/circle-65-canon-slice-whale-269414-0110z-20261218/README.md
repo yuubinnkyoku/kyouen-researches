@@ -86,3 +86,22 @@ e=1,961,960,668,680・cluster 5）のresume grindを本セッションが取得*
   使うと素通りする）。(3) 大きいcontentの構成はoffset/limitの分割読みで行う。
   本kitの以後のincrement（inc8以降）は出版chain全体（seed+inc1..inc7）を基線に抽出する
   （多層出版規約・increment-extract2.js seed=merged-pub prevMerged=-）。
+
+## 復旧完了（02:23Z・worker 2本再開）
+
+- census65on65（565,278行・sha 8df102ba…一致）・plan65（71,571軌道・sha 08ae539a…一致）を再生成。
+- **gate rep 273223（thresh 1e8）完走・出力sha 8f2ca366…が1720z公刊recordとbyte-identical**
+  （リセット後の再現・決定性を再確認）。
+- **phase Aで全分割木を再生（1,215 split）し、erratumの復旧基準点を訂正**: 出版chainの444 done
+  recordのうち、切詰めで失われたsplitを祖先に持つものが不完全木（805 split）では会計上pendingに
+  落ちていた。全木再生後の正しい復旧基準点は **doneCfrac 67.18%**
+  （444 done・doneC=1,318,115,899,659・pendC=643,844,769,021・cyclic 0・不変式OK・
+  leaves=89,169,010,131・closed=1,177,743,789・nodes=335,899,486,740）。
+  erratum記載の62.43%は不完全木での過小評価（差93,081,312,294 c = 到達不能だったdone質量）。
+  なおprogress65の会計定義上、done recordはsplit木経由で到達可能になって初めてdoneCに計上される
+  （不完全chainでのprogress測定は過小評価になりうる教訓）。
+- 損失の確定値: inc7出版時点（73.11%）との差 = 116,311,167,748 c（5.93pp）+ 02:09Z以降リセットまでの
+  未出版窓（~4分・~1.5pp）≈ **7.4pp分を再grindで回復**（決定的エンジン・全record再生成可能）。
+- partition: pending 596葉 → 2 worker × 298（round-robin・disjoint）→ worker-driver.sh
+  （thresh 10000000000・budget-ms 270000）で02:23Zに再開。
+- 完走見積り: 残り32.81%に対し実測~1.2e8 c/sで約90分（~03:55Z）。
