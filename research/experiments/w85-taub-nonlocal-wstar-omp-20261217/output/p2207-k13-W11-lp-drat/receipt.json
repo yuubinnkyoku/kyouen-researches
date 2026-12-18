@@ -1,0 +1,22 @@
+{
+  "p": 2207,
+  "k": 13,
+  "W": 11,
+  "tau_B_wstar": true,
+  "encoding": "LP_W(d): V={h-W..h}\\{d}, labels L/H/N, #N<=3, kept quadruples in V",
+  "clauses_in_cnf": 386,
+  "variables": 51,
+  "pair_vars": 12,
+  "solver": "Cadical195",
+  "proof_lines": 1118,
+  "proof_bytes": 23859,
+  "proof_sha256": "114043a0bb7086ddfe32903888c42a6aa461feeb12d5c7bd7346c0184d072ca1",
+  "cnf_sha256": "026d02050524270de6e8c563596c8ab6c7f2bd104a54c4dc0025f343a5266fae",
+  "solve_seconds": 0.08,
+  "check_seconds": 1.5,
+  "check": {
+    "checker": "drat-trim",
+    "verdict": "VERIFIED",
+    "tail": "c verification time: 1.324 seconds"
+  }
+}

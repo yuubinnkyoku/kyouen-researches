@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 129, in <module>
+    main()
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 124, in main
+    run_k(k, sub)
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 88, in run_k
+    save_gz(gz, raw_proof)
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 57, in save_gz
+    raise OSError(f"write failed: {path}")
+OSError: write failed: /home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/output/p2207-k11-W1081-lp-drat/proof.drat.gz

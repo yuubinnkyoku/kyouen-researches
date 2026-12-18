@@ -1,0 +1,19 @@
+p=3251 edges=1379766 kept=60266 h=1625
+{"p": 3251, "k": 10, "W": 1488, "sat": false, "clauses": 63566, "pair_vars": 1488, "conflicts": 205979, "seconds": 51.7}
+{"p": 3251, "k": 10, "W": 1483, "sat": true, "clauses": 63489, "pair_vars": 1483, "conflicts": 136103, "seconds": 33.81}
+{"p": 3251, "k": 10, "W": 1485, "sat": true, "clauses": 63509, "pair_vars": 1485, "conflicts": 224913, "seconds": 56.01}
+{"p": 3251, "k": 10, "W": 1486, "sat": true, "clauses": 63530, "pair_vars": 1486, "conflicts": 146643, "seconds": 43.69}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w87-wstar-other-primes-omp-20261217/w87_scan.py", line 315, in <module>
+    main()
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w87-wstar-other-primes-omp-20261217/w87_scan.py", line 285, in main
+    wstar, maxsat = runner.find_wstar(k, hint=hint)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w87-wstar-other-primes-omp-20261217/w87_scan.py", line 206, in find_wstar
+    r = self.probe(k, mid)
+        ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w87-wstar-other-primes-omp-20261217/w87_scan.py", line 151, in probe
+    write_retry(self.cache_path, json.dumps(keep) + "\n", "a")
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w87-wstar-other-primes-omp-20261217/w87_scan.py", line 122, in write_retry
+    raise OSError(f"write failed after retries: {path}")
+OSError: write failed after retries: /home/hatch/workspace/kyouen-omp/full/research/experiments/w87-wstar-other-primes-omp-20261217/output/w87_cache_p3251_main.jsonl

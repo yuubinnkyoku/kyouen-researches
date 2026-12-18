@@ -1,0 +1,17 @@
+p=3251 edges=1379766 kept=60266 h=1625
+{"p": 3251, "k": 12, "W": 1474, "sat": false, "clauses": 62824, "pair_vars": 1474, "conflicts": 150691, "seconds": 12.44}
+{"p": 3251, "k": 12, "W": 1468, "sat": true, "clauses": 62494, "pair_vars": 1468, "conflicts": 103459, "seconds": 7.69}
+{"p": 3251, "k": 12, "W": 1471, "sat": false, "clauses": 62553, "pair_vars": 1471, "conflicts": 210805, "seconds": 15.63}
+{"p": 3251, "k": 12, "W": 1469, "sat": false, "clauses": 62515, "pair_vars": 1469, "conflicts": 220959, "seconds": 17.91}
+{"p": 3251, "k": 12, "W": 1468, "sat": true, "clauses": 62494, "pair_vars": 1468, "conflicts": 103459, "seconds": 7.77}
+ROW {"p": 3251, "k": 12, "h": 1625, "tau_B": 1469, "max_sat_W": 1468, "elapsed_seconds": 54.22, "verify": {"max_sat": true, "min_unsat": true, "sat_check": {"k": 12, "W": 1468, "empty_pairs": [1623, 1624, 1625], "n_empty": 3, "clauses_checked": 52242, "quad_clause_violations": 0, "cnf_clause_violations": 0, "model_sha": "c25021bf67676f08b89204e63ccf5daef103724e169165a82f4f8cffa868284d", "ok": true}, "witness_path": "witness/w87_lp_p3251_k12_W1468.json"}, "wstar_clauses": 62515, "wstar_pair_vars": 1469, "wstar_conflicts": 220959, "new_at_wstar": {"threshold_pair": 156, "added_clauses": 14, "all_added_contain_threshold_pair": true, "added_pairs_count": 21, "added_pairs": [156, 193, 276, 298, 496, 637, 772, 781, 822, 845, 927, 1044, 1079, 1204, 1277, 1322, 1393, 1396, 1470, 1533, 1615]}}
+{"p": 3251, "k": 13, "W": 60, "sat": false, "clauses": 24382, "pair_vars": 60, "conflicts": 563, "seconds": 0.03}
+{"p": 3251, "k": 13, "W": 29, "sat": false, "clauses": 5309, "pair_vars": 29, "conflicts": 518, "seconds": 0.01}
+{"p": 3251, "k": 13, "W": 14, "sat": false, "clauses": 614, "pair_vars": 14, "conflicts": 543, "seconds": 0.01}
+{"p": 3251, "k": 13, "W": 6, "sat": true, "clauses": 65, "pair_vars": 7, "conflicts": 0, "seconds": 0.0}
+{"p": 3251, "k": 13, "W": 10, "sat": true, "clauses": 293, "pair_vars": 11, "conflicts": 266, "seconds": 0.0}
+{"p": 3251, "k": 13, "W": 12, "sat": false, "clauses": 495, "pair_vars": 13, "conflicts": 568, "seconds": 0.01}
+{"p": 3251, "k": 13, "W": 11, "sat": false, "clauses": 386, "pair_vars": 12, "conflicts": 618, "seconds": 0.01}
+{"p": 3251, "k": 13, "W": 10, "sat": true, "clauses": 293, "pair_vars": 11, "conflicts": 266, "seconds": 0.0}
+ROW {"p": 3251, "k": 13, "h": 1625, "tau_B": 11, "max_sat_W": 10, "elapsed_seconds": 0.33, "verify": {"max_sat": true, "min_unsat": true, "sat_check": {"k": 13, "W": 10, "empty_pairs": [1617, 1622, 1623], "n_empty": 3, "clauses_checked": 240, "quad_clause_violations": 0, "cnf_clause_violations": 0, "model_sha": "bbe335e6a1aefd8fbc9e11b9455e5a5c68149c457aaa8fee3bc25e8a174d4486", "ok": true}, "witness_path": "witness/w87_lp_p3251_k13_W10.json"}, "wstar_clauses": 386, "wstar_pair_vars": 12, "wstar_conflicts": 618, "new_at_wstar": {"threshold_pair": 1614, "added_clauses": 86, "all_added_contain_threshold_pair": true, "added_pairs_count": 12, "added_pairs": [1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625]}}
+DONE

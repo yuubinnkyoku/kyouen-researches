@@ -1,0 +1,11 @@
+k=11: generated proof in 153.64s (237553179 bytes)
+Traceback (most recent call last):
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 142, in <module>
+    main()
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 137, in main
+    run_k(k, sub)
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 112, in run_k
+    write_retry(out / "drat-trim.log", log.encode())
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 47, in write_retry
+    raise OSError(f"write failed: {path}: {err!r}")
+OSError: write failed: /home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/output/p2207-k11-W1081-lp-drat/drat-trim.log: OSError(38, 'Function not implemented')
