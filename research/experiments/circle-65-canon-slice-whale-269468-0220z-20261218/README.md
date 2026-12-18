@@ -13,9 +13,9 @@ resume grindを本セッションが取得**した。
   （他レーン取得可）」と明記**（2330z kit README）。1530zレーン（2026-12-17）の
   着手後16:05Z環境リセットで喪失して以降、269468への着手主張はない。
   本レーンが出版chain（1530z seed）からresumeする。
-- **thresh 1e10**（1530z seedと同一・cluster 3のk2s8h1側の慣例・269466と同一構成）。
+- **thresh 1e10**（1530z seedと同一・cluster 3のk2s8h1側の慫例・269466と同一構成）。
 
-## 着手時点の検証（claim時点・2026-12-18 02:24-02:25Z）
+## 着手時点の再構築（全SHA一致・検証済み・2026-12-18 02:24-02:32Z）
 
 - エンジン: `canon65par.js` sha256
   `df9bf4617f09fd7c86c4b03bde0944fa8d5297217080b3515838c59e58ef6efc`
@@ -29,35 +29,77 @@ resume grindを本セッションが取得**した。
   1530z公刊 `progress-269468.json` と**全フィールド一致**。
   ※2330z kit READMEの「269468（19.61%起点）」は誤記（1530z公刊progress jsonは
   19.75%・本レーンの独立再現も19.75%）。
-- census65on65再生成・canon-plan65再生成・検証ゲート（rep 273223 --thresh 1e8・
-  1720z公刊recordとのbyte-identical比較）はclaim後に実施して進捗pushで報告する
-  （claimを先行させるため・歴代レーンはclaim時に完了済みだが本レーンは
-  0050zレーンの269412完走後の次ターゲット取得との競合防止を優先した）。
+- census65on65再生成: 565,278行・sha256
+  `8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44`
+  （K2564公刊値一致・単一プロセス167s・`census65on65 --from 0 --to 565278`）。
+- canon-plan65再生成: 71,571軌道・sha256
+  `08ae539ac507d76317e77e52f31edf83def361a594157b9e529cddae24f4b6c3`
+  （K2565公刊値一致・17s）。
+- 検証ゲート: rep 273223（k2h1・e=1,221,596,464）`canon-slice65 --thresh 1e8` 完走
+  （10.4s）・出力sha256
+  `8f2ca366fbbcd95e723207c529953cdaa928892df556c2b5f7ec3183960ef42b` が
+  1720z公刊recordと**byte-identical（cmp全バイト一致・第15レーン再現）**。
+- phase A（純split展開・thresh 1e10・--only 空ファイル・5.2s）: **890 split**・
+  出力sha256 `60ca67f75d9914d09caeffcfbd2d92211e4b707eaa39402842493b005320e742`
+  （349,500B）が**2330z kit README記載の公刊sha256と一致**（269466側も再生成し
+  `6432d2d9…` 349,500BでREADME記載値と一致・cluster 3両軌道の全木890/890を
+  本レーン環境で独立再現）。
+- merge-dedup（phaseA 890 + seed 461/40）: **936 record（splits 896・dones 40・
+  dedupIdentical 455・splitMismatch 0・doneConflict 0）**。`progress65`:
+  doneCfrac 19.75%・pendC=1,077,699,472,710（不変）・**cyclic 0**・不変式OK。
+
+## erratum（他レーン出版物の切詰め検出・02:30Z）
+
+**2330z kitの `output/phaseA-269466.jsonl`・`output/phaseA-269468.jsonl` は
+~64KB truncate prefixとして出版されていた**（両ファイルとも63,859B・293行で終端。
+README記載は349,500B・sha256 60ca67f7…/6432d2d9…）。0110zレーンのinc5/inc6切詰め
+（~64KB sandbox file readが原因）と同一の障害。**値への影響なし**: 本レーンが
+phase Aを独立再生成し両sha256ともREADME記載値と一致（上記）・xcheck
+890/890（`xcheck-269466-269468-fulltree.json`・527B・無傷）とも整合。
+phase Aは公刊engine+censusから決定的に再生可能のため切詰めファイルの再出版は
+必須でないが、本レーンのinc1が全木890 splitのうちseedにない438 splitを
+含むため出版chain上の全木は本kit経由で完全になる。
 
 ## 実行構成（歴代production recipeの踏襲）
 
-- phase A（純split展開・thresh 1e10・--only 空ファイル）: 2330zレーンが出版済みの
-  `phaseA-269468.jsonl`（890 split・K2596で269466全木と890/890一致検証済み）と
-  byte比較して同一性を確認のうえ基線に含める。
-- partition: pending葉（c>0）→ 2 worker（round-robin・disjoint）。
+- partition: `scripts/partition65.js`（本kit新規・merge-dedup済recordからpending葉
+  c>0を抽出しcost降順round-robinで2分割）: **657葉 → laneA 329 / laneB 328**
+  （disjoint・重複0・sumC=1,077,699,472,710=pendC完全一致・
+  sumA=540,752,100,665 / sumB=536,947,372,045）。
 - worker: `scripts/worker-driver468.sh`（2130z系driverのthresh 1e10・作業dir適応）で
   `canon-slice65 --thresh 1e10 --budget-ms 270000 --only` をcomplete=trueまで自動resume。
-  1呼び出し1起動・setsid nohup。
+  workerの --out はmerged seed（phaseA+seed統合）のコピー起点。
+  1呼び出し1起動・setsid nohup。02:31Zに2 worker起動。
+- cgroup CPU quota 1コア（`/sys/fs/cgroup/cpu.max` = `100000 100000`・歴代レーンと同一）。
+  2 worker並列は1コアを分割。
 - **完走判定はpendC==0**（workerのcomplete=trueは自分のリストの完了のみ・
   maxNodes abort反復に注意・歴代知見継承）。
 - 進捗は環境リセットに備えてincrementを随時出版（increment-extract2.js方式）。
-  **incrementファイルは60KB未満に分割出版**（0110zレーンのinc5/inc6切詰めerratum対策）。
+  **incrementファイルは~57KB単位の行境界分割出版**（0110zレーンのinc5/inc6切詰め
+  erratum対策・cat part1..N でbyte-identical再結合を検証済み）。
 
 ## 進捗（progress pushごとに更新）
 
-- claim時点（02:26Z）: engine SHA一致・seed検証（19.75%全桁再現・cyclic 0・不変式OK）。
-  census/plan65/gate/phase A/partition/worker起動は追ってpush。
+- claim時点（02:26Z・commit 6e45f6da）: engine SHA一致・seed検証（19.75%全桁再現・
+  cyclic 0・不変式OK）。census/plan65/gate/phase A検証は追ってpush。
+- 第2回push（02:38Z・進捗push 1）: 再構築完了（census 8df102ba…/plan65 08ae539a…/
+  gate byte-identical第15レーン/phase A 890 split sha一致・上記）・
+  partition 657葉→329/328・worker 2本起動（02:31Z）。
+  **269468 doneCfrac 20.42%**（120 done slices・doneC=274,275,105,290・
+  pendC=1,068,747,584,074・**cyclic 0**・不変式OK・leaves=17,511,911,320・
+  closed=251,842,860・closedMultSum同値・nodes=64,371,478,806）。
+  seed起点から+0.67pp（約6分・両workerとも最初のengine runがcost最大葉帯で
+  270s budget内・実測レートはbig-slice完了後の安定値を次回pushで報告）。
+  出版: `output/inc1-269468-part1..5.jsonl`（seedに含まれないrecord 518件
+  〔split 438・done 80〕・257,882B・sha256
+  `d8e29adfc518ef315bfb11d68576f8a26c9920ca9120df0b19a0038afa09a661`・
+  cat part1..5 > inc1-269468.jsonl でREASSEMBLE-IDENTICAL検証済み）。
 
 ## 出版形式
 
-1530z seed + 本kitの `output/incN-269468.jsonl`（seed・全過去incのすべてに含まれないrecord）
-から `scripts/merge-dedup.js` でフルrecordを再構成する（多層出版・歴代規約）。
-抽出は `scripts/increment-extract2.js`（2130z kitとverbatim）。
+1530z seed + 本kitの `output/incN-269468-part*.jsonl`（seed・全過去incのすべてに
+含まれないrecord・行境界分割）から `scripts/merge-dedup.js` でフルrecordを再構成する
+（多層出版・歴代規約）。抽出は `scripts/increment-extract2.js`（2130z kitとverbatim）。
 
 ## 開示
 
