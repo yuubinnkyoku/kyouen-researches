@@ -1,0 +1,59 @@
+{
+  "schema": "n9-ge19-sym-lexleader-1",
+  "date": "2026-12-18T12:05Z-12:40Z",
+  "lane": "n9-ge19-sym-lexleader-1200z-20261218",
+  "amendment": "research/log/2026-12-18-n9-ge19-sym-amendment-1200z.md",
+  "generator": "gen_sym_cnf.mjs (deterministic; base part byte-checked against gen_cnf_general.mjs output on every run)",
+  "sym_cnf": {
+    "n": 9, "K": 19,
+    "vars": 1977, "clauses": 37686,
+    "base_clauses": 34525, "ll_clauses": 3161, "ll_aux_vars": 528,
+    "bytes": 641429,
+    "fnv1a64": "e35e43e95257c46b",
+    "sha256": "7e52e5012ee951c4553053cd2d00a0f1e804dcd246b25810924c14d835112fcd",
+    "ll_per_sigma": {
+      "rot90": {"aux": 80, "clauses": 479},
+      "rot180": {"aux": 80, "clauses": 479},
+      "rot270": {"aux": 80, "clauses": 479},
+      "transpose": {"aux": 72, "clauses": 431},
+      "antitranspose": {"aux": 72, "clauses": 431},
+      "vflip": {"aux": 72, "clauses": 431},
+      "hflip": {"aux": 72, "clauses": 431}
+    }
+  },
+  "base_pin": { "fnv1a64": "e7dfa0c0c01cbf81", "bytes": 590502, "vars": 1449, "clauses": 34525, "F9": 29152 },
+  "battery": {
+    "result": "55/55 PASS",
+    "n4_exhaustive": {
+      "subsets": 65536, "quads_F": 194, "max_safe_size": 7,
+      "k_values_checked": "1..16 all, both solvers match ground truth",
+      "known_value_consistency": "K_4=7 matches K0029/K2026 (no new claim)"
+    },
+    "instances": [
+      { "instance": "n5_ge9_sym", "expected": "SAT", "cdcl2": {"verdict": "SAT", "conflicts": 584, "wall_s": 0.024}, "minicdcl": {"verdict": "SAT", "conflicts": 302, "wall_s": 0.029}, "model_checks": "safe+>=K+lexmin PASS" },
+      { "instance": "n5_ge10_sym", "expected": "UNSAT", "cdcl2": {"verdict": "UNSAT", "conflicts": 1526, "wall_s": 0.05}, "minicdcl": {"verdict": "UNSAT", "conflicts": 1361, "wall_s": 0.049} },
+      { "instance": "n7_ge14_sym", "expected": "SAT", "cdcl2": {"verdict": "SAT", "conflicts": 53772, "wall_s": 1.754}, "minicdcl": {"verdict": "SAT", "conflicts": 3976, "wall_s": 0.208}, "model_checks": "safe+>=K+lexmin PASS" },
+      { "instance": "n7_ge15_sym", "expected": "UNSAT", "cdcl2": {"verdict": "UNSAT", "conflicts": 319410, "wall_s": 14.051}, "minicdcl": {"verdict": "UNSAT", "conflicts": 263258, "wall_s": 26.824} },
+      { "instance": "n8_ge15_sym", "expected": "SAT", "cdcl2": {"verdict": "SAT", "conflicts": 123267, "wall_s": 5.294}, "minicdcl": {"verdict": "SAT", "conflicts": 170534, "wall_s": 15.855}, "model_checks": "safe+>=K+lexmin PASS" }
+    ],
+    "sym_cnf_pins": {
+      "n5_ge9_sym": {"fnv1a64": "7df64507e07589f4"},
+      "n5_ge10_sym": {"fnv1a64": "9ffcdfd94733e1bb"},
+      "n7_ge14_sym": {"fnv1a64": "93791c4e5f401e0b"},
+      "n7_ge15_sym": {"fnv1a64": "bfd182cb61579e61"},
+      "n8_ge15_sym": {"fnv1a64": "3ca4a7749237740b"}
+    }
+  },
+  "conflict_ratio_observations": {
+    "note": "controls only (not ge19); SAT-side speedups are instance-dependent",
+    "n5_ge10": {"plain_cdcl2_conflicts": 4366, "sym": 1526, "ratio": 2.9},
+    "n7_ge15": {"plain_cdcl2_conflicts": 645433, "sym": 319410, "ratio_conflicts": 2.0, "ratio_wall": 2.2},
+    "n7_ge14": {"plain_cdcl2_conflicts": 306800, "sym": 53772, "ratio": 5.7},
+    "n8_ge15": {"plain_cdcl2_conflicts": 29208, "sym": 123267, "note": "SAT discovery 4.2x slower on sym"}
+  },
+  "soundness_argument": "base projection onto cell vars (>=K true cells AND no forbidden quad) is D4-invariant; LL keeps the lex-min of each D4 orbit; hence safe K-set exists iff canonical safe K-set exists; UNSAT(sym) => K_n < K; SAT(sym) yields a directly valid witness; sym clause set is a superset of plain, so UNSAT(sym) => UNSAT(plain) given LL soundness",
+  "operational": {
+    "main_run_policy_after_amendment": "core1 = sym (fresh, checkpoint-chained), core2 = plain (continuation, ~11M conflicts banked), strong paused with checkpoint retained",
+    "cnf_in_repo": "not pushed (convention: FNV pin + regeneration)"
+  }
+}
