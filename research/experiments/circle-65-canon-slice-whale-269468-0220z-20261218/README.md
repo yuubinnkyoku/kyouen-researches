@@ -118,6 +118,16 @@ phase Aは公刊engine+censusから決定的に再生可能のため切詰めフ
   worker 2本を02:55Zに再起動（laneA2/laneB2・--outはmerged-r1コピー起点）。
   **多層出版chainのクラッシュリカバリ経路が実地検証された**
   （incrementの行境界分割出版規約が復旧を可能にした）。
+- 第5回push（03:07Z・進捗push 3・復旧後初）: **269468 doneCfrac 29.27%**（253 done
+  slices・doneC=393,151,246,705・pendC=949,871,442,659・**cyclic 0**・不変式OK・
+  leaves=26,329,638,725・closed=357,587,365・closedMultSum同値・
+  nodes=96,397,590,751）。復旧時点（25.87%）から+3.40pp/約12分
+  （実測 doneC 約4.2e9/min・push 2時点の6.7e9/minから低下・cost降順partitionで
+  大型葉帯に差し掛かったため・レートは葉サイズ分布に依存しETAは幅をもって
+  05:30-07:00Z目安）。出版: `output/inc3-269468.jsonl`（31 record
+  〔split 5・done 26〕・17,000B・sha256
+  `d84a0e9aee3fb9475b5e43a229e631656eb2396ca6ebbfd0832543c237470830`・
+  60KB未満のため単一ファイル出版）。
 
 ## 出版形式
 
