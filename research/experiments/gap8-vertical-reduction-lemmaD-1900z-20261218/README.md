@@ -28,7 +28,7 @@ rung 不在を mod 8 論証だけで Pell 面全体（族B 含む・w > 2k 不�
 | 6 | 厳密化の経路: アラーム17クラスは min_span / span_exact・残り27クラスは addendum-2 bigexact2（span_exact 二分探索）で厳密化。交差検証: span_exact vs min_span は 1840z 厳密センサス 40/40 + bigexact2 の \|B\| ≤ 3000 の18クラス 18/18（独立アルゴリズム）。決定フラグ（W_ge/W_le/D_le4/D_le2）との不整合は72クラス全体で 0 | 機械・決定的・有限 | famA-extend2-exact.jsonl + xcheck2-bigexact2.json + proof.md §5 |
 | 7 | **span_exact 交差検証**: 整数二分探索による span_exact は kyouen_lib.min_span（候補全列挙）と独立アルゴリズムで、1840z 厳密センサス40クラスと **40/40 完全一致** | 機械・決定的・有限 | famA_extend2.py xcheck |
 | 8 | verify_fp.py 総合検証: 補題 D 252 クラス 0 件・Family V 候補（高さ W/2 の rung）56 w2 厳密クラスで 0・m ≤ 20000 全 6762 クラス（w2 1207）ブルート再計算で定理 T 含意違反 0・w0 gap ≤ 2 は 237 クラスすべて rung 非存在（対称弧機構・系 S' と整合・定理 T の w2 スコープが本質的であることを独立確認） | 機械・決定的・有限 | fpp-verify.json |
-| 9 | **定理 D3**（addendum-1・全 mod 8 障害）: Pell 面 m² = (4k²+1)(w²+4)（k・w・m 奇）に高さ w の rung は**全称的に存在しない**。(n−kw)(n+kw) = 4k²+1 ≡ 5 (mod 8) → 2kw ≡ ±4 (mod 8) → w 偶で矛盾（w は奇）。補題 D（w > 2k が必要）を包含し族A/B 区別不要。**系 (f''-surface)**: Pell 面の任意のクラス（族B 含む）で W = 2w ⟹ D ≥ 2w+4。W = 2w に対する Family V 実現は Pell 面上で全称不在（1815z open (g)(h) の族B 側も W = 2w に限れば解決） | 全称・手証明・初等 | proof.md §7 + verify_d3.py（m ≤ 10⁶ 表面 45 クラス[族A 15・族B 30]・独立約数走査・rung 0 件・センサス 253 記録 0 件） |
+| 9 | **定理 D3**（addendum-1・全 mod 8 障害）: Pell 面 m² = (4k²+1)(w²+4)（k・w・m 奇）に高さ w の rung は**全称的に存在しない**。(n−kw)(n+kw) = 4k²+1 ≡ 5 (mod 8) → 2kw ≡ ±4 (mod 8) → w 偶で矛盾（w は奇）。補題 D（w > 2k が必要）を包含し族A/B 区別不要。**系 (f''-surface)**: Pell 面の任意のクラス（族B 含む）で W = 2w ⟹ D ≥ 2w+4。W = 2w に対する Family V 実現は Pell 面上で全称不在（1815z open (g)(h) の族B 側も W = 2w に限れば解決） | 全称・手証明・初等 | proof.md §7 + verify_d3.py（m ≤ 10⁶ 表面 45 クラス[族A 15・族B 30]・独立約数走査・rung 0 件・センサス 253 記録 0 件 + 並走 1915z の m ≤ 10¹² センサス 734 クラス[族A 79・族B 655] 交差検証 0 件） |
 
 ## 正誤（1840z キット README・ログの訂正）
 
@@ -51,6 +51,7 @@ python3 famA_extend2.py bigexact2 # addendum-2: 残り全決定クラスの厳�
 python3 famA_extend2.py xcheck   # span_exact vs min_span 40/40
 python3 verify_fp.py             # 主張 1/3/4/8 の機械検証
 python3 verify_d3.py             # 主張 9（定理 D3）の機械検証（D3CAP 環境変数で CAP 変更・既定 1e6）
+python3 verify_d3.py c1915       # 1915z case D センサス（m ≤ 1e12・734クラス）との交差検証（C1915_DIR でソース指定可）
 python3 summarize2.py            # census2-summary.json 再生成
 python3 probe1.py                # 新カラム（次の解）の導出来歴
 python3 probe2.py                # k=19 列 n=95..113 の素因数分解プローブ
@@ -74,6 +75,7 @@ jsonl は append 型チェックポイント設計（load_done で再実行時�
     CE 0・W=2w 0・厳密45・min gap 2706024412・決定のみ27）
   - `fpp-verify.json` — verify_fp.py の全検証結果（A–D）
   - `d3-verify.json` — 定理 D3 の検証（m ≤ 10⁶ 表面 45 クラス・rung 0 件）
+  - `d3-verify-c1915.json` — 1915z センサス（m ≤ 10¹²・734 クラス）との交差検証（0 件・PASS）
   - `xcheck2-bigexact2.json` — addendum-2 の18クラス（|B| ≤ 3000）min_span 交差検証 18/18
   - `famA-extend.jsonl` / `famA-extend-exact.jsonl` — 1840z キットのコピー
     （入力・xcheck 用・内容は 1840z キットが正本）

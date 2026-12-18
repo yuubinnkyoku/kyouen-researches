@@ -69,7 +69,55 @@ def surface_classes(m_max):
     return out
 
 
+def main_c1915():
+    """Cross-check D3 against the 1915z case-D census (m <= 1e12,
+    famA 79 + famB 655 classes, published by the parallel fast-lane
+    session in research/experiments/cased-census-1e12-1915z-20261218).
+    Source files are read from the sibling kit dir (repo layout) or
+    from the C1915_DIR environment variable."""
+    import glob
+    env = os.environ.get("C1915_DIR")
+    base = env if env else os.path.join(
+        HERE, "..", "..", "cased-census-1e12-1915z-20261218", "outputs")
+    files = sorted(glob.glob(os.path.join(base, "fam[AB]-1e12-classes.jsonl")))
+    assert files, "1915z census files not found: " + base
+    total = hits = surf_bad = w_even = 0
+    fams = {}
+    for p in files:
+        for line in open(p):
+            line = line.strip()
+            if not line:
+                continue
+            r = json.loads(line)
+            m, k, w = int(r["m"]), int(r["k"]), int(r["w"])
+            fams[r.get("fam", "?")] = fams.get(r.get("fam", "?"), 0) + 1
+            assert (4 * k * k + 1) * (w * w + 4) == m * m, (r["m"], "off-surface")
+            if w % 2 == 0:
+                w_even += 1
+            r2 = m * m - w * w
+            s = isqrt(r2)
+            if s * s == r2:
+                hits += 1
+            total += 1
+    res = {
+        "theorem": "D3",
+        "source": "research/experiments/cased-census-1e12-1915z-20261218/outputs/"
+                  "famA-1e12-classes.jsonl, famB-1e12-classes.jsonl (1915z session)",
+        "classes": total, "by_family": fams, "w_even": w_even,
+        "height_w_rung_hits": hits,
+        "verdict": "PASS" if hits == 0 and w_even == 0 else "FAIL",
+    }
+    outp = os.path.join(HERE, "..", "outputs", "d3-verify-c1915.json")
+    with open(outp, "w") as f:
+        json.dump(res, f, indent=1)
+        f.write("\n")
+    print(json.dumps(res, indent=1))
+
+
 def main():
+    import sys as _sys
+    if len(_sys.argv) > 1 and _sys.argv[1] == "c1915":
+        return main_c1915()
     # A: independent surface enumeration
     cls = surface_classes(CAP)
     hits = []
