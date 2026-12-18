@@ -13,7 +13,7 @@ aliases:
 - same-e orbits share the canon-slice65 DP split tree (slice prefix -> (c0,c1) map); machine-verified on ALL 11 multi-member whale-band clusters / 26 orbits / 21 pairwise comparisons / 38,758 split-node comparisons, 0 mismatch
 - cluster 0: 96597 vs 96599 (e=1,343,013,188,128, mixed profile s4h2/s2h4, k=3), 3,872/3,872 splits byte-identical at thresh 1e9; 96597 fresh-start vs 96599 resume-seed (34.65% done) phase A (kit circle-65-canon-slice-whale-1920z-20261217)
 - cluster 0 done-set identity (2026-12-18): BOTH orbits now COMPLETE (pendC==0, doneC==e); done slice-key sets identical 3,673/3,673 across independently-ground records (96597: 2330z lane from 35.98% seed kit circle-65-canon-slice-whale-96597-2330z-20261217; 96599: 1920z lane from 34.65% seed). Completion makes done set = all c>0 leaves of the shared tree, so identity is a K2596 corollary, here confirmed end-to-end on the full production records
-- cluster 3: 269466 vs 269468 (e=1,343,022,689,364), 461/461 slices byte-identical (kit circle-65-whale-record-audit-1840z-20261217)
+- cluster 3: 269466 vs 269468 (e=1,343,022,689,364), 461/461 slices byte-identical on partial records (kit circle-65-whale-record-audit-1840z-20261217); EXTENDED to the FULL 1e10 tree 2026-12-18: fresh phase A on both reps (890 splits each, budgetStop=false, 5.2s) gives 890/890 c0/c1 identical, 0 mismatch, 0 one-sided (kit circle-65-canon-slice-whale-269466-2330z-20261218 output/xcheck-269466-269468-fulltree.json)
 - cluster 5: 269410/269412/269414/269416 (e=1,961,960,668,680) all 6 pairs 1,203/1,203 byte-identical at thresh 1e10, incl. cross-lane (269410) and fresh-start from an EMPTY record (269416) (kits circle-65-slice-parallel-1840z-20261217, 1645z record)
 - 8-cluster sweep (fresh-start phase A, thresh 1e10, budget-uncapped): cluster 1 (269442/269443/269445/269450) 6 pairs x 890/890; cluster 6 (9/11) 1,251; cluster 9 (96581/96583) 1,970; cluster 11 (269386/269388) 1,970; cluster 13 (269372/269374) 2,220; cluster 17 (96563/96565) 2,795; cluster 19 (269356/269358) 4,236; cluster 23 (269338/269340) 7,425 — all identical, 0 mismatch, 0 one-sided (kit circle-65-canon-slice-whale-1920z-20261217 sweep)
 - caveat resolved: a 60s phase-A budget under CPU contention produced truncated (prefix) trees for clusters 13/17/19/23 with one-sided diffs but STILL 0 mismatch on common splits; full-budget re-run (900s) closed them completely
@@ -48,6 +48,9 @@ artifacts:
 - path: research/experiments/circle-65-canon-slice-whale-96597-2330z-20261217/output/xcheck-96597-96599-tree.json
   role: data
   note: cluster 0完走時のdone集合同一性（3,673/3,673）・分割木一致（3,872/3,872）の機械検証結果
+- path: research/experiments/circle-65-canon-slice-whale-269466-2330z-20261218/output/xcheck-269466-269468-fulltree.json
+  role: data
+  note: cluster 3の全1e10木同一性（890/890・2026-12-18拡張）の機械検証結果。同kit output/phaseA-269466.jsonl・phaseA-269468.jsonlが両全木の原文
 ---
 
 # 同一e軌道のDP分割木共有（K2596）
@@ -62,6 +65,8 @@ canon-slice65（runCaseCanon forcePrefix）のDP分割木は、slice prefix（�
 
 1. **cluster 3**: 269466 vs 269468（e=1,343,022,689,364）— 461/461 sliceで
    c0/c1がbyte-identical（kit circle-65-whale-record-audit-1840z-20261217）。
+   2026-12-18追記: 両repのfresh phase A全木（thresh 1e10・890 split・budgetStopなし）
+   でも**890/890完全一致**（2330z kit・部分record比較を全木規模へ拡張）。
 2. **cluster 5**: 269410/269412/269414/269416（e=1,961,960,668,680・thresh 1e10
    全展開）— 6 pairすべて1,203/1,203でbyte-identical・不一致0・片側のみ0。
    269410は1645zレーン公刊recordから・269416は空recordからのfresh-start。
