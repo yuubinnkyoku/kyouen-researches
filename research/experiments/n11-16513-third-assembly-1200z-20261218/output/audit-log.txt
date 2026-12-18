@@ -1,0 +1,11 @@
+PASS A1 source sha256 pins (8 files)
+PASS A2 raw A/B pair-identity (result=1, nodes, key, clean) :: nodes r660=32196566 r695=33618952
+PASS A3 batch-log PAIR_MATCH/RESOLVED consistency
+PASS A4a hardrows CSV vs raw records node-exact
+PASS A4b primary fields node-exact vs 16513 lane gate source :: r660: cap=30000000 verdict=1 nodes=26911874 r695: cap=30000000 verdict=1 nodes=27830628
+PASS A5 131st escalation history (15M/30M INDET) consistent with premeasure
+PASS A7 determinism (3 builds byte-identical)
+PASS A6 ledger projection (third columns + two_impl 0->1, verdict/class unchanged) :: r660: verdict 1 (unchanged), third '' -> 1@60000000 nodes=32196566 pair=identical, two_impl 0 -> 1; r695: verdict 1 (unchanged), third '' -> 1@60000000 nodes=33618952 pair=identical, two_impl 0 -> 1
+
+TOTAL PASS: 8 PASS / 0 FAIL
+output sha256: 61ab521b422ed234217ecdf96ef5e4db85d192ca9c253d34c921d2b7b301969b
