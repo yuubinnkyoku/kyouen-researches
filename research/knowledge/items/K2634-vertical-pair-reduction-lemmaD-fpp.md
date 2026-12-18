@@ -1,6 +1,6 @@
 ---
 id: K2634
-title: "定理 T（垂直ペア帰着: w2 で D ≤ W+2 ⟹ y 極値は同一 rung・高さ W/2）+ 系 T'（修正予想 ⟺ Family V 実現の不在・全称同値）+ 補題 D（族A Pell 面に高さ w の rung 不在）+ 系 (f'')（W = 2w ⟹ D ≥ 2w+4・1840z open (f'') 解決）+ (a') 第5反例探索なし（72 新クラス・m ≤ 1.6e25）"
+title: "定理 T（垂直ペア帰着: w2 で D ≤ W+2 ⟹ y 極値は同一 rung・高さ W/2）+ 系 T'（修正予想 ⟺ Family V 実現の不在・全称同値）+ 定理 D3（Pell 面に高さ w の rung は全称不在・mod 8 障害）+ 系 (f'')/f''-surface（W = 2w ⟹ D ≥ 2w+4・族B 含む全面・1840z open (f'') 解決）+ (a') 第5反例探索なし（72 新クラス・m ≤ 1.6e25）"
 kind: theorem
 status: proved
 topics:
@@ -12,8 +12,8 @@ topics:
 aliases:
 - THEOREM T, vertical pair reduction (universal, elementary hand proof): in a w2 class (W = 2 mod 4), D <= W+2 forces the y-extremes of the D-witness 5-set onto the SAME rung r with 2h(r) = W, i.e. r^2 + (W/2)^2 = m^2. Proof chain: R0 gives span(S) <= span_rot(S) <= W+2 <= W+6, so W2y (K2630, 1530z 10.1) applies and span(S) = range_y(S) with range_y = 2 mod 4; W's minimality and the mod-4 grid force span(S) = W exactly (W+2 excluded); XR (K2633 1840z 1) then gives delta = span_rot - span <= 2 >= |x(P+) - x(P-)|, and the mod-4 coset (K2623 Lemma 0) forces |x(P+) - x(P-)| = 0, so P+ and P- lie on one rung and 2h(r) = range_y = W. Machine-checked: 0 implication violations in the m <= 20000 brute re-verification (6762 classes, 1207 w2) and 0 Family-V candidates in the 56 w2 exact census classes
 - COROLLARY T' (universal reduction, closes the census-conditional gap in K2633 (f')): for every w2 class, gap <= 2 <=> the class realizes Family V (a 5-set containing (r, +-W/2) with span_rot <= W+2). K2633 (f')'s second disjunct (family A: W = 2w and D <= 2w+2) is universally EMPTY — Theorem T forces same-rung extremes, so adjacent-rung (family A) shapes have delta >= 4 from the start and only ever threaten gap = 4, not gap <= 2. The revised conjecture (w2 => gap >= 4) is now universally equivalent to "no w2 class realizes Family V with 2h = W"; the 1530z (S0) "2H = W" exclusion condition is thereby promoted from an edge-channel condition to an equivalent of the full conjecture across all channels
-- LEMMA D (universal, elementary): the family-A Pell surface m^2 = (4k^2+1)(w^2+4) with k odd and w > 2k admits NO rung of height w (no integer r with r^2 + w^2 = m^2). Proof: r = 2n gives (n-kw)(n+kw) = 4k^2+1, and n-kw >= 1 forces 2kw < n+kw <= 4k^2+1, so w <= 2k — contradiction. Not even the mod-4 coset condition is needed (no integer solution at all). Machine-checked on all 252 census classes (1840z 180 + 1900z 72): 0 hits
-- COROLLARY (f'') (universal; resolves 1840z open item (f'')): every family-A class with W = 2w has D >= 2w+4 = W+4, with no bound on k or m — infinitely many classes on the Pell surface satisfy the revised conjecture, and equality D = 2w+4 holds exactly when the family-A threat completes (the 4 known counterexamples re-verified 4/4). The proof uses only the Pell surface + w > 2k (not the family A/B split w > 4k vs w < 4k), so it also applies verbatim to family-B classes with 2k < w < 4k; only w <= 2k escapes Lemma D
+- LEMMA D (universal, elementary): the family-A Pell surface m^2 = (4k^2+1)(w^2+4) with k odd and w > 2k admits NO rung of height w (no integer r with r^2 + w^2 = m^2). Proof: r = 2n gives (n-kw)(n+kw) = 4k^2+1, and n-kw >= 1 forces 2kw < n+kw <= 4k^2+1, so w <= 2k — contradiction. Not even the mod-4 coset condition is needed (no integer solution at all). Machine-checked on all 252 census classes (1840z 180 + 1900z 72): 0 hits. SUPERSEDED WITHIN THE SESSION by THEOREM D3 (addendum-1, total mod-8 obstruction): the same conclusion holds for ALL odd w on the surface (no w > 2k, no family A/B split) — (n-kw)(n+kw) = 4k^2+1 = 5 (mod 8) forces the factor pair into (1,5),(5,1),(3,7),(7,3) (mod 8), so 2kw = +-4 (mod 8), so w is even (k odd), contradicting w odd (m odd forces w^2+4 odd). Machine-checked (verify_d3.py): all 45 surface classes with m <= 10^6 (family A 15, family B 30, found by an independent divisor scan of m^2) have no height-w rung; all 253 census records re-checked, 0 hits
+- COROLLARY (f'') (universal; resolves 1840z open item (f'')): every family-A class with W = 2w has D >= 2w+4 = W+4, with no bound on k or m — infinitely many classes on the Pell surface satisfy the revised conjecture, and equality D = 2w+4 holds exactly when the family-A threat completes (the 4 known counterexamples re-verified 4/4). By Theorem D3 the corollary extends to the WHOLE Pell surface (f''-surface): ANY surface class — family A (w > 4k) or family B (w < 4k), any w — with W = 2w has D >= 2w+4; a Family V realization with 2h = W = 2w is universally absent from the surface, which resolves the family-B side of 1815z open (g)(h) as far as W = 2w classes are concerned
 - (a') FIFTH counterexample search: NONE (machine, decisive, finite). 72 new classes, all CE = 0, W = 2w = 0, gap >= 4: (i) k=19 column Fibonacci indices n = 95..113 (7 classes, m = 85*F(n) up to 1.6e25; the 4 known counterexamples sit at n = 31, 41, 71); (ii) 10 NEW columns — the next negative-Pell solutions of (2k)^2 - s a^2 = -1 for s in {5,13,29,53,85,173,229,293,365,445}: k = 1970299 (a=1762289), 15174909 (8417525), 686105 (254813), 12057409, 108020871, 2794831741, 10000424565, 30579852059, 82699901011, 202650098049 — 36 classes up to 1e24, all ge-side; (iii) the 15 existing columns extended from 1e21 to 1e24 (29 classes). Gap >= 4 grounds: 45 classes with exact W/D (including all 17 D<=2w+2 alarm classes, min gap 2706024412), 1 lt-side non-alarm class proved from decisions alone (Lemma P1: W <= 2w-1 and D >= 2w+3), 26 ge-side decision-only classes open only via Family V (equivalent to the remaining conjecture by T')
 - span_exact cross-validation: an integer binary search for exact span agrees 40/40 with the independent candidate-enumeration min_span on the 1840z exact census (two disjoint algorithms)
 - verify_fp.py full verification (fpp-verify.json): Lemma D 252 classes 0 hits; rung-height-W/2 scan 0 in 56 w2 exact classes; m <= 20000 brute re-verification (independent of the family-A program) 0 Theorem-T violations; w0 contrast — 237 w0 classes with gap <= 2 all lack a height-W/2 rung (symmetric-arc mechanism, K2633 Lemma S / S'), confirming the w2 scope of Theorem T is essential
@@ -53,6 +53,12 @@ artifacts:
 - path: research/experiments/gap8-vertical-reduction-lemmaD-1900z-20261218/outputs/fpp-verify.json
   role: data
   note: verify_fp.py 全検証結果（補題 D 252 クラス 0 件・Family V 候補 0・ブルート違反 0・w0 対照 237）
+- path: research/experiments/gap8-vertical-reduction-lemmaD-1900z-20261218/scripts/verify_d3.py
+  role: verification
+  note: 定理 D3 の機械検証（addendum-1・独立約数走査による表面クラス特定・m ≤ 10⁶・決定的）
+- path: research/experiments/gap8-vertical-reduction-lemmaD-1900z-20261218/outputs/d3-verify.json
+  role: data
+  note: D3 検証結果（表面 45 クラス[族A 15・族B 30]・rung 0 件・センサス 253 記録 0 件・PASS）
 - path: research/log/2026-12-18-vertical-reduction-5th-ce-1900z.md
   role: log
   note: セッション記録（s11 高速レーン・1840z open (f'')/(a') の解決・open items）
@@ -64,9 +70,11 @@ artifacts:
    h(r) = W/2 を満たし、D を達成する 5 点集合の y 極値は (r, ±W/2)。
 2. **系 T'**（全称）: 修正予想「w2 ⟹ gap ≥ 4」⟺「w2 クラスに
    Family V 実現（2h = W・span_rot ≤ W+2）が存在しない」。
-3. **補題 D**（全称）: k 奇・w > 2k・m² = (4k²+1)(w²+4) なら
-   r² + w² = m² なる整数 r は存在しない。
-4. **系 (f'')**（全称）: 上の Pell 面のクラスで W = 2w ⟹ D ≥ 2w+4。
+3. **補題 D → 定理 D3**（全称）: k 奇・m 奇・m² = (4k²+1)(w²+4) なら
+   r² + w² = m² なる整数 r は存在しない（補題 D は w > 2k 仮定付き・
+   addendum-1 の D3 は mod 8 論証で全奇数 w に拡大・族A/B 区別不要）。
+4. **系 (f'')・(f''-surface)**（全称）: Pell 面のクラス（族A・族B とも）で
+   W = 2w ⟹ D ≥ 2w+4。
 5. **(a')**（有限・決定的）: 72 新クラス（k=19 列 n = 95..113・
    新カラム10本・既存15カラムの 1e21→1e24 延伸）に第5反例なし。
 
