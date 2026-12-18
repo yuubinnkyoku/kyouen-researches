@@ -1,0 +1,39 @@
+{
+  "meta": "mutation battery on axis m^2<=1e7 corpus (and M1 also on full (1e6,2e6]); M1 window radius b+1, M2 drop W=2b check, M3 window count >=4, M4 vertical chords disabled",
+  "baseline": {
+    "classes": 3608,
+    "failures": 140,
+    "critTrue": 140,
+    "mismatches": 0
+  },
+  "M1_axis": {
+    "classes": 3608,
+    "failures": 140,
+    "critTrue": 140,
+    "mismatches": 0
+  },
+  "M1_full": {
+    "classes": 280840,
+    "failures": 20,
+    "critTrue": 20,
+    "mismatches": 0
+  },
+  "M2": {
+    "classes": 3608,
+    "failures": 140,
+    "critTrue": 568,
+    "mismatches": 428
+  },
+  "M3": {
+    "classes": 3608,
+    "failures": 140,
+    "critTrue": 144,
+    "mismatches": 4
+  },
+  "M4": {
+    "classes": 3608,
+    "failures": 140,
+    "critTrue": 70,
+    "mismatches": 70
+  }
+}
