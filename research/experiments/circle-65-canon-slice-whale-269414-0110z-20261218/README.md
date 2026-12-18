@@ -105,3 +105,4 @@ e=1,961,960,668,680・cluster 5）のresume grindを本セッションが取得*
 - partition: pending 596葉 → 2 worker × 298（round-robin・disjoint）→ worker-driver.sh
   （thresh 10000000000・budget-ms 270000）で02:23Zに再開。
 - 完走見積り: 残り32.81%に対し実測~1.2e8 c/sで約90分（~03:55Z）。
+- 第5回push（進捗push 4・02:43Z）: **269414 doneCfrac 73.11%**（709 done slices・doneC=1,434,427,067,407・pendC=527,533,601,273・**cyclic 0**・不変式OK）。復旧基準点67.18%から+5.93pp（約20分・実測~1.2e8 c/s）で**リセット前の最高水準（inc7出版時点73.11%）に復帰**。出版: `output/inc8-part1..7-269414.jsonl`（出版chain〔seed+inc1..inc7〕に含まれないrecord 677件〔split 412〔phase A全木再生分〕・done 265〕・合計342,515B・全体sha256 e20a2f9d…・**54-55KB×7 partに分割出版**〔切詰め対策実施・連結で原文とbyte一致確認済み〕・part sha 6d764442/536f49c1/6b2fd7a9/19d693ff/1e2d9c1f/ea8f259c/10935b1c…）。以後のincrementは出版chain全体（seed+inc1..inc8全part）を基線に抽出。
