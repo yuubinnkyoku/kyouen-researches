@@ -194,3 +194,77 @@ gap-8 反例の候補構造は edge-cluster + arc/other に限定:
 - kit/scripts/g2_verify.py・kit/outputs/g2-topcluster-200000.json（新規）
 - kit/README.md（G2・E1′ 行・再現・ファイル・エピステミック状態）
 - K2628（G2・E1′・proved・K2626 の top 窄間閉鎖）
+
+## 追補 4（1740Z）: 列挙バグ開示・修正完全センサス（m ≤ 10⁶）・定理 Q・補題 M2
+
+第 4 成果。バグ発見・開示・修正と、gap-8 有限検証の 50 倍拡大、
+全称定理 2 本（定理 Q・補題 M2）、open item ① の決着。
+
+### 成果 0（バグ開示）: 出版済み脅威ゾーン列挙は不完全だった
+
+`threatzone.py`・`typee_census.py` full_enum の anchor box 列挙は、
+anchor を B の点に限定するため unanchored な構成（左側 edge・その鏡像も
+unanchored なもの）を丸ご取りこぼす。実証: m=25（W=40, Wl=46）で
+出版ロジック 23/70・witness S={(−24,±7),(−20,±15),(0,25)} を含む 47 個を
+取りこぼし（総当たりで実在確認）。影響: 脅威ゾーン計数 1358 は下界
+（修正 2840）、5 クラス全列挙計数 1–3 は下界（修正 4–8）。
+結論（0 脅威・Type E 不在）は修正列挙でも維持。g2_verify・t1_census・
+adjacent_rungs・talgebra・nochord は影響なし。
+
+### 成果 1: 修正完全センサスで gap-8 有限検証を m ≤ 10⁶ へ
+
+complete_inzone（min_x anchor の x-窓 + (min_y,max_y) 対分解・各 S は
+≤2 回列挙）を総当たり交叉検証（m=25 70/70・無作為 50 クラス・
+(200k, 10⁶] 25 クラス・20k/200k 共通 1207 クラス完全一致）の上で:
+- 脅威ゾーン完全列挙: 20k 2840 構成 / 200k 31374 / 10⁶ 165568、
+  **脅威 (span_rot ≤ W+6) は 3 範囲すべてで 0**。
+- W/D 直接計算（10⁶・全 364876 クラス）: T1 違反 0・D=2W 0・
+  w2 gap クラス 66982 個すべて gap ≥ 8（gap=8 は 425, 1105, 15665 のみ）。
+- **新観察: W ≡ 2 mod 4 の failure クラスは 10⁶ に 1 つも存在しない**
+  （予想の字義通りの成立）。
+
+### 成果 2: 定理 Q（象限恒等式・全称・初等・手証明）
+
+閉象限内 5 点部分集合: (i) x・y とも全相異（垂直対は y 符号を・水平対は
+x 符号をまたぐため象限内不可能）、(ii) R_x ≥ 16・R_y ≥ 8、
+(iii) 弧上の comonotone 単調性から span_rot = R_x + R_y、
+(iv) δ = min(R_x, R_y) ≥ 8。系: 象限内構成は gap-8 反例になり得ない。
+機械検証: m ≤ 3000 全 953 クラス 49800 象限構成 + w2 in-zone 10⁶ 28808 構成、
+0 違反。
+
+### 成果 3: 補題 M2（y 差 mod 8・全称・初等・手証明）
+
+x ≡ 0 mod 4 ⟹ x² ≡ 0 mod 16 ⟹ y₁² ≡ y₂² mod 16。奇数平方は
+y ≡ ±1 mod 8 で 1・y ≡ ±3 mod 8 で 9 (mod 16) の 2 値なので
+y₁ ≡ ±y₂ mod 8 が強制され、**y 差 ≡ 4 mod 8 は不可能**（差は 0, 2, 6）。
+機械検証: m ≤ 200000・100000 クラス・0 違反。
+
+### 成果 4: open item ① の決着（非隣接シングル edge 構成は「存在する」）
+
+span ≤ W+2 の非隣接シングル edge 構成: 200k で 546 クラス 2184 構成、
+**10⁶ で 3235 クラス 12940 構成存在**（span=W: 12932・W+2: 8・全て
+シングルは両ペアと非隣接・min δ=8）。隣接版（Type E）は完全列挙でも
+10⁶ まで 0（in-zone edge 12948 構成中 single-adjacent 0）。
+gap=8 の鋭さの構成（425, 1105, 15665・δ=8・12 構成）はまさにこの型。
+「不在」予想は「存在するが δ ≥ 8 で無害」へ決着。
+
+### 成果 5: double-top チャネルの有限閉鎖と全称 δ ≥ 8 の否定
+
+{(0,±m),(±a,y₁),(±b,y₂)} は一般クラスに実在（m=25 δ=4・m=65 δ=0・
+いずれも W ≡ 0 mod 4）だが w2 gap クラスの脅威ゾーンには 10⁶ まで 0。
+さらに「B の全 5 点部分集合で δ ≥ 8」は偽（m=65 edge δ=0・m=5 top δ=6・
+m=85 other δ=4・**反例はすべて W ≡ 0 mod 4 クラス**）。
+gap-8 の全称証明は W ≡ 2 mod 4 仮定を本質的に使う必要がある。
+
+### 反映
+
+- kit/scripts/a4_lib.py・a4_threatzone_complete.py・a4_m2_quadrant.py・
+  a4_w2_census_200k.py・a4_threatzone_complete_200k.py・a4_w2_census_1m.py（新規 6 本）
+- kit/outputs/a4-threatzone-20000.jsonl・a4-m2-quadrant.json・
+  a4-corrected-census-summary.json（新規 3 点・大容量 JSONL/CSV は
+  sha256 参照のみでローカル保持）
+- kit/proof.md §9（追補 4）・§8 相当のエピステミック状態更新
+- kit/README.md（主張表 5 行・再現・ファイル・エピステミック状態）・
+  kit/MANIFEST-sha256.txt 再生成
+- K2629（定理 Q・補題 M2・バグ開示・修正完全センサス 10⁶・
+  非隣接 edge 存在・double-top 有限閉鎖）

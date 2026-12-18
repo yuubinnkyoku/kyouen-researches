@@ -1,0 +1,587 @@
+{
+ "addendum": 4,
+ "session": "fast lane 1740z (2026-12-18), addendum-4 to coset-t1-gap-mechanism-1530z kit",
+ "bug_disclosure": {
+  "what": "published threatzone.py and typee_census.py full_enum anchor-box enumeration is INCOMPLETE: a 5-subset S is found only if some r in B has x_r <= min_x(S) and y_r <= min_y(S). Left-side edge configs and their unanchored mirrors are missed entirely.",
+  "witness": {
+   "m": 25,
+   "W": 40,
+   "Wl": 46,
+   "published_found": 23,
+   "complete": 70,
+   "missed": 47,
+   "missed_example": [
+    [
+     -24,
+     -7
+    ],
+    [
+     -24,
+     7
+    ],
+    [
+     -20,
+     -15
+    ],
+    [
+     -20,
+     15
+    ],
+    [
+     0,
+     25
+    ]
+   ],
+   "verified_by": "brute force C(10,5) enumeration, exact set equality"
+  },
+  "affected_published_claims": [
+   "threatzone-20000.json: 1358 in-zone configs was a LOWER BOUND (corrected: 2840)",
+   "typee S2 5-class full enumeration: 1-3 configs/class was a lower bound (corrected: 4-8)",
+   "conclusions that SURVIVE with complete enumeration: 0 threats, Type E (single-adjacent-to-pair) absence",
+   "unaffected scripts: g2_verify.py (direct top-cluster enumeration), t1_census.py, adjacent_rungs.py, talgebra_coset.py, nochord_t2.py (no anchor-box logic)"
+  ]
+ },
+ "corrected_complete_censuses": {
+  "m<=20000": {
+   "classes": 1207,
+   "inzone_configs": 2840,
+   "threats": 0,
+   "quadrant_configs": 332,
+   "q_identity_violations": 0,
+   "doubletop_inzone": 0,
+   "min_delta_by_type": {
+    "top": 32,
+    "edge": 8,
+    "arc": 184,
+    "other": 342
+   },
+   "edge_span_le_Wp2_configs": 160,
+   "edge_span_le_Wp2_classes": 40,
+   "published_found": 1358,
+   "published_missed": 1482,
+   "note_edge_stats": "edge span<=W+2 stats derived from the m<=200000 complete census records (the m<=20000 run predates the field)"
+  },
+  "m<=200000": {
+   "classes": 12952,
+   "inzone_configs": 31374,
+   "threats": 0,
+   "quadrant_configs": 4740,
+   "q_identity_violations": 0,
+   "doubletop_inzone": 0,
+   "min_delta_by_type": {
+    "top": 32,
+    "edge": 8,
+    "arc": 184,
+    "other": 342
+   },
+   "edge_span_le_Wp2_configs": 2184,
+   "edge_span_le_Wp2_classes": 546
+  },
+  "m<=1000000": {
+   "classes": 66982,
+   "inzone_configs": 165568,
+   "threats": 0,
+   "quadrant_configs": 28808,
+   "q_identity_violations": 0,
+   "doubletop_inzone": 0,
+   "min_delta_by_type": {
+    "top": 32,
+    "edge": 8,
+    "arc": 184,
+    "other": 342
+   },
+   "edge_span_le_Wp2_configs": 12940,
+   "edge_span_le_Wp2_classes": 3235
+  }
+ },
+ "wd_census_1000000": {
+  "classes_all": 364876,
+  "w2_gap_classes": 66982,
+  "min_gap": 8,
+  "gap8_classes": [
+   425,
+   1105,
+   15665
+  ],
+  "t1_violations": 0,
+  "D_eq_2W": 0,
+  "w2_failure_classes": 0,
+  "note": "gap-8 conjecture (W=2 mod 4 => D >= W+8) now verified COMPLETELY (exact W/D) to m <= 10^6; no W=2 mod 4 failure class exists up to 10^6, so the literal statement holds"
+ },
+ "theorem_Q_machine_support": {
+  "all_classes_m<=3000": {
+   "classes": 953,
+   "quadrant_subsets": 49800,
+   "violations": 0
+  },
+  "w2_gap_inzone_m<=1000000": {
+   "quadrant_configs": 28808,
+   "violations": 0
+  }
+ },
+ "lemma_M2_machine_support": {
+  "classes_m<=200000": 100000,
+  "violations": 0
+ },
+ "nonadjacent_edge_resolution": {
+  "finding": "E1' non-adjacent single edge configs with span <= W+2 EXIST abundantly (the published adjacent-only absence does NOT extend to non-adjacent)",
+  "m<=200000": {
+   "configs": 2184,
+   "classes": 546
+  },
+  "m<=1000000": {
+   "configs": 12940,
+   "classes": 3235,
+   "single_adjacent": 0,
+   "single_nonadjacent": 12940,
+   "span_minus_W_hist": {
+    "0": 12932,
+    "2": 8
+   },
+   "min_delta": 8
+  },
+  "delta8_configs": [
+   {
+    "m": 425,
+    "W": 206,
+    "span": 206,
+    "span_rot": 214,
+    "S": [
+     [
+      -420,
+      -65
+     ],
+     [
+      -420,
+      65
+     ],
+     [
+      -416,
+      -87
+     ],
+     [
+      -416,
+      87
+     ],
+     [
+      -408,
+      -119
+     ]
+    ]
+   },
+   {
+    "m": 425,
+    "W": 206,
+    "span": 206,
+    "span_rot": 214,
+    "S": [
+     [
+      -420,
+      -65
+     ],
+     [
+      -420,
+      65
+     ],
+     [
+      -416,
+      -87
+     ],
+     [
+      -416,
+      87
+     ],
+     [
+      -408,
+      119
+     ]
+    ]
+   },
+   {
+    "m": 425,
+    "W": 206,
+    "span": 206,
+    "span_rot": 214,
+    "S": [
+     [
+      408,
+      -119
+     ],
+     [
+      416,
+      -87
+     ],
+     [
+      416,
+      87
+     ],
+     [
+      420,
+      -65
+     ],
+     [
+      420,
+      65
+     ]
+    ]
+   },
+   {
+    "m": 425,
+    "W": 206,
+    "span": 206,
+    "span_rot": 214,
+    "S": [
+     [
+      408,
+      119
+     ],
+     [
+      416,
+      -87
+     ],
+     [
+      416,
+      87
+     ],
+     [
+      420,
+      -65
+     ],
+     [
+      420,
+      65
+     ]
+    ]
+   },
+   {
+    "m": 1105,
+    "W": 274,
+    "span": 274,
+    "span_rot": 282,
+    "S": [
+     [
+      1092,
+      -169
+     ],
+     [
+      1100,
+      -105
+     ],
+     [
+      1100,
+      105
+     ],
+     [
+      1104,
+      -47
+     ],
+     [
+      1104,
+      47
+     ]
+    ]
+   },
+   {
+    "m": 1105,
+    "W": 274,
+    "span": 274,
+    "span_rot": 282,
+    "S": [
+     [
+      -1104,
+      -47
+     ],
+     [
+      -1104,
+      47
+     ],
+     [
+      -1100,
+      -105
+     ],
+     [
+      -1100,
+      105
+     ],
+     [
+      -1092,
+      -169
+     ]
+    ]
+   },
+   {
+    "m": 1105,
+    "W": 274,
+    "span": 274,
+    "span_rot": 282,
+    "S": [
+     [
+      -1104,
+      -47
+     ],
+     [
+      -1104,
+      47
+     ],
+     [
+      -1100,
+      -105
+     ],
+     [
+      -1100,
+      105
+     ],
+     [
+      -1092,
+      169
+     ]
+    ]
+   },
+   {
+    "m": 1105,
+    "W": 274,
+    "span": 274,
+    "span_rot": 282,
+    "S": [
+     [
+      1092,
+      169
+     ],
+     [
+      1100,
+      -105
+     ],
+     [
+      1100,
+      105
+     ],
+     [
+      1104,
+      -47
+     ],
+     [
+      1104,
+      47
+     ]
+    ]
+   },
+   {
+    "m": 15665,
+    "W": 3886,
+    "span": 3886,
+    "span_rot": 3894,
+    "S": [
+     [
+      15540,
+      -1975
+     ],
+     [
+      15548,
+      -1911
+     ],
+     [
+      15548,
+      1911
+     ],
+     [
+      15664,
+      -177
+     ],
+     [
+      15664,
+      177
+     ]
+    ]
+   },
+   {
+    "m": 15665,
+    "W": 3886,
+    "span": 3886,
+    "span_rot": 3894,
+    "S": [
+     [
+      15540,
+      1975
+     ],
+     [
+      15548,
+      -1911
+     ],
+     [
+      15548,
+      1911
+     ],
+     [
+      15664,
+      -177
+     ],
+     [
+      15664,
+      177
+     ]
+    ]
+   },
+   {
+    "m": 15665,
+    "W": 3886,
+    "span": 3886,
+    "span_rot": 3894,
+    "S": [
+     [
+      -15664,
+      -177
+     ],
+     [
+      -15664,
+      177
+     ],
+     [
+      -15548,
+      -1911
+     ],
+     [
+      -15548,
+      1911
+     ],
+     [
+      -15540,
+      -1975
+     ]
+    ]
+   },
+   {
+    "m": 15665,
+    "W": 3886,
+    "span": 3886,
+    "span_rot": 3894,
+    "S": [
+     [
+      -15664,
+      -177
+     ],
+     [
+      -15664,
+      177
+     ],
+     [
+      -15548,
+      -1911
+     ],
+     [
+      -15548,
+      1911
+     ],
+     [
+      -15540,
+      1975
+     ]
+    ]
+   }
+  ],
+  "typeE_recheck_1M": {
+   "inzone_edge_configs": 12948,
+   "single_adjacent": 0,
+   "note": "Type E absence re-verified with COMPLETE enumeration to 10^6"
+  }
+ },
+ "doubletop_channel": {
+  "definition": "{(0,+-m), (+-a,y1), (+-b,y2)} (classified arc)",
+  "exists_in_general": {
+   "m": 25,
+   "delta": 4,
+   "W_mod4": 0,
+   "example": [
+    [
+     -20,
+     -15
+    ],
+    [
+     -20,
+     15
+    ],
+    [
+     -24,
+     -7
+    ],
+    [
+     -24,
+     7
+    ],
+    [
+     0,
+     25
+    ]
+   ]
+  },
+  "delta0_witness_general": {
+   "m": 65,
+   "delta": 0,
+   "W": 60,
+   "W_mod4": 0,
+   "example": [
+    [
+     -60,
+     -25
+    ],
+    [
+     -16,
+     -63
+    ],
+    [
+     0,
+     -65
+    ],
+    [
+     16,
+     -63
+    ],
+    [
+     60,
+     -25
+    ]
+   ]
+  },
+  "w2_gap_inzone_m<=1000000": 0,
+  "status": "closed at 10^6 (finite), universal theory open"
+ },
+ "universal_delta8_is_false": {
+  "counterexamples_all_in_W0mod4_classes": [
+   {
+    "m": 65,
+    "type": "edge",
+    "delta": 0,
+    "W": 60
+   },
+   {
+    "m": 65,
+    "type": "arc(doubletop)",
+    "delta": 0,
+    "W": 60
+   },
+   {
+    "m": 5,
+    "type": "top",
+    "delta": 6,
+    "W": 8
+   },
+   {
+    "m": 85,
+    "type": "other",
+    "delta": 4,
+    "W": 80,
+    "failure_class": true
+   }
+  ],
+  "implication": "any universal proof of gap-8 must use the W = 2 mod 4 hypothesis essentially; delta >= 8 is NOT a universal structural fact"
+ },
+ "raw_local_only_files_sha256": {
+  "a4-w2-200000.jsonl": "d656541e1468342aeac388c48e786a47073d93121ab378702d5d410da1b3aead",
+  "a4-threatzone-200000.jsonl": "94d64ceb26fdcab6b9eaf734c2d1dc44a09f2ff503a651527c0daaafa71b6f5a",
+  "a4-threatzone-configs-200000.jsonl": "63e7f536b9e243178aa04fadcfe8a71c17bf605b38bbe316ad5f67b8b26a0f46",
+  "a4-threatzone-configs-200000.csv": "0ccb4a3b9c7ad34b4726fa286cd2a4156b67a4651e7f3e6dd0f90dbc5c605a01",
+  "a4-w2-1000000.jsonl": "bf8f36555d7db3fb80a2490b3de1e127d19680e8fc24fa2e84f5c16b6070503a",
+  "a4-threatzone-1000000.jsonl": "55b6980643e119f467098a2843f73ebb52a89877736e031baa93cf9a7c5b7a76",
+  "a4-threatzone-configs-1000000.jsonl": "aa5030d8bd656c7a9ffe1042422ce622dd9a6234f8ac7f1c4e68837397c943b5",
+  "a4-threatzone-configs-1000000.csv": "dda42a7ebfd497c9f09efd872a0ff14b69e95e6df835b26fd702d89197587f47"
+ }
+}

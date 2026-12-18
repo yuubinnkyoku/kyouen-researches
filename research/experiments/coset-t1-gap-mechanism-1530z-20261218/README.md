@@ -20,7 +20,12 @@
 | **補題 E1′**: E1 は隣接性不要（垂直対 rung r + シングル rung s・間隔任意で range_y ≥ y(r)+y(s)）。span ≤ W+2 の全 edge 構成はペア/シングル rung 高さ和 ≤ W+2 を要求。非隣接シングルの不在は m ≤ 20000 全列挙のみ（200000 は open） | **proved**（全称・初等） | — |
 | Type E（single-adjacent-to-pair）構成の完全不在（$m \le 200000$・両符号）: 必要条件を満たす隣接対は 5 対のみ（425, 1105, 19805, 19825, 25877）、5 クラス全列挙で構成 0 | 有限・決定的（E1 + センサス + 全列挙） | E1 |
 | 高さ差 2 の rung 対は**存在する**（$m = 85$: 隣接 rung 36/40 に 77/75、無限族 $m = t^2+1$・$t$ 偶数）: セッション内仮説「高さ差 2 なし」は検索バグと判明し廃棄 | **proved**（無限族の初等証明） | — |
-| gap-8 予想そのもの（$W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$） | **open**（K2623 から不変） | — |
+| **定理 Q（追補 4）**: 閉象限内の 5 点部分集合は x・y とも全相異（$R_x \ge 16$, $R_y \ge 8$）で $\mathrm{span\_rot} = R_x + R_y$、$\delta = \min(R_x, R_y) \ge 8$。系: 象限内構成は gap-8 反例になり得ない | **proved**（全称・初等・comonotone 弧上の単調性） | K2623 補題 0 |
+| **補題 M2（追補 4）**: $B$ の 2 点の $y$ 座標差は $\equiv 0, 2, 6 \pmod 8$ で $\equiv 4$ は不可能（$x^2 \equiv 0 \bmod 16$ と奇数平方の 2 値性） | **proved**（全称・初等） | K2623 補題 0 |
+| 修正完全脅威ゾーン（追補 4・バグ開示後）: m ≤ 20000 で 2840 構成（出版 1358 は下界）・m ≤ 200000 で 31374・m ≤ 10⁶ で 165568、いずれも脅威 0。W/D 直接計算で 10⁶ まで gap ≥ 8（gap=8 は 425, 1105, 15665 のみ）・**w2 failure クラス 0** | 有限・決定的（完全列挙・総当たり交叉検証済み） | a4_lib |
+| 非隣接シングル edge 構成（span ≤ W+2）は**存在する**（m ≤ 10⁶ で 3235 クラス・12940 構成・全てシングル非隣接・min δ = 8・脅威 0）。Type E（隣接版）は完全列挙でも 10⁶ まで 0 | 有限・決定的（open item ① の決着: 存在するが無害） | E1′ |
+| double-top チャネル {(0,±m),(±a,y₁),(±b,y₂)}: 一般クラスには実在（m=25 δ=4・m=65 δ=0・いずれも W ≡ 0 mod 4）だが w2 gap クラスの脅威ゾーンには 10⁶ まで 0 | 有限・決定的（全称理論は open） | — |
+| gap-8 予想そのもの（$W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$） | **open**（K2623 から不変・有限検証は 10⁶ まで完了） | — |
 
 ## 何が新しいか
 
@@ -61,6 +66,13 @@ python3 adjacent_rungs.py     # 同符号隣接 rung の Pell 検証、m<=200000
 python3 threatzone.py        # 脅威ゾーン全列挙、m<=20000、~2分
 python3 typee_census.py      # Type E 完全不在: 必要条件センサス + 5クラス全列挙、m<=200000、~5分
 python3 g2_verify.py         # 命題G2: top-cluster脅威不在、m<=200000、~4分
+# --- 追補 4 (addendum-4) ---
+python3 a4_threatzone_complete.py   # 修正完全脅威ゾーン（m<=20000・バグ開示後の再列挙）、~1分
+python3 a4_m2_quadrant.py          # 補題M2 + 定理Q センサス（m<=200000 / 3000）、~2分
+python3 a4_w2_census_200k.py       # w2 gap クラス W/D リスト（m<=200000・チェックポイント付き）
+python3 a4_threatzone_complete_200k.py            # 完全脅威ゾーン m<=200000
+python3 a4_w2_census_1m.py         # W/D センサス m<=10^6（全クラス T1/D=2W チェック付き）、~40秒
+python3 a4_threatzone_complete_200k.py outputs/a4-w2-1000000.jsonl  # 完全脅威ゾーン m<=10^6
 python3 census.py 20000       # センサス再生成（t1_census.py は census-*.json がなければ自力計算）
 ```
 
@@ -76,14 +88,29 @@ python3 census.py 20000       # センサス再生成（t1_census.py は census-
 - `scripts/typee_census.py` → `outputs/typee-adjacent-200000.json`（補題 E1 必要条件センサス・5 対・5 クラス全列挙・高さ差 2 訂正データ）
 - `scripts/g2_verify.py` → `outputs/g2-topcluster-200000.json`（命題 G2: 12952 クラス 61570 構成・脅威 0・min(span_rot−W)=32）
 - `scripts/census.py` — センサス生成器（census-<LIMIT>.json）
+- `scripts/a4_lib.py` — 追補 4: 完全 in-zone 列挙（complete_inzone・バグの説明付き）・構成属性
+- `scripts/a4_threatzone_complete.py` → `outputs/a4-threatzone-20000.jsonl`（修正 20k 完全センサス・出版との差分記録付き）
+- `scripts/a4_m2_quadrant.py` → `outputs/a4-m2-quadrant.json`（M2: 100000 クラス 0 違反・Q: 953 クラス 49800 象限構成 0 違反）
+- `scripts/a4_w2_census_200k.py` → `outputs/a4-w2-200000.jsonl`（ローカルのみ・sha256 はサマリー参照）
+- `scripts/a4_threatzone_complete_200k.py` → `outputs/a4-threatzone-{200000,1000000}.*`（200k/10⁶ 完全センサス・構成 JSONL/CSV はローカルのみ）
+- `scripts/a4_w2_census_1m.py` → `outputs/a4-w2-1000000.jsonl`（ローカルのみ）
+- `outputs/a4-corrected-census-summary.json` — 追補 4 全成果の集計（バグ開示・3 範囲の修正センサス・10⁶ W/D・非隣接 edge・double-top・δ≥8 反例・ローカルファイルの sha256）
 
 ## エピステミック状態（要約）
 
 - 全称主張は手証明のみで成立。機械検証は有限区間での反例ハント・構造確認
   （T1: 71141 クラス 0 違反、T2: 142282 コセット 0 違反、Pell: 12/12、
-  脅威ゾーン: 1358 構成 0 脅威、Type E 完全不在: 必要条件 5 対 + 5 クラス全列挙 0 構成）。
-- gap-8 予想・arc/other 理論・非隣接シングル edge 構成（span ≤ W+2・
-  m > 20000）は open。top-cluster 窄間は**命題 G2 で閉鎖**、
+  脅威ゾーン: 修正完全列挙 2840/31374/165568 構成（20k/200k/10⁶）0 脅威、
+  Type E 完全不在: 完全列挙 10⁶ まで 0、Q: 78608 象限構成 0 違反、
+  M2: 100000 クラス 0 違反）。
+- 追補 4（バグ開示・修正）: 出版済み脅威ゾーン計数 1358 は下界（修正 2840）。
+  結論（0 脅威・Type E 不在）は完全列挙でも維持・10⁶ まで拡大。
+  非隣接シングル edge 構成は**存在する**（10⁶・12940 構成）が全て δ ≥ 8 で無害。
+  gap-8 予想の有限検証は **m ≤ 10⁶ まで完了**（66982 gap クラス・gap ≥ 8・
+  w2 failure 0）。top-cluster 窄間は**命題 G2 で閉鎖**、
   $D \equiv 0 \bmod 8$ コセットの $T(B)$ 非 failure は**定理 T2 で解決済み**。
+  象限構成は**定理 Q で全称排除**。
+- gap-8 予想本体・arc/other 理論・double-top の全称理論・w2 failure-free の
+  全称証明は open。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。実行環境は scheduled task（PC 非到達）。
