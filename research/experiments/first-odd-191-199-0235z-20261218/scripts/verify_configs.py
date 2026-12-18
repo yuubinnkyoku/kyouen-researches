@@ -110,7 +110,41 @@ def main():
         if d.get('verdict') is not None and d['verdict'] != rec['verdict_expected']:
             rec['verdict_mismatch'] = True; rec['ok'] = False; all_ok = False
         if d.get('minSpan5OverCircles') is not None and d['minSpan5OverCircles'] != gmin:
-            rec['minSpan5_global_mismatch'] = True; rec['ok'] = False; all_ok = False
+            # NO_CONFIG brackets report the min span over >=5-point circles
+            # regardless of the window; that value must exceed s (else a config
+            # would exist). CONFIG_FOUND mains must match the global rescan.
+            if rec['verdict_expected'] == 'NO_CONFIG':
+                if not (d['minSpan5OverCircles'] > s):
+                    rec['bracket_minSpan_le_s'] = True; rec['ok'] = False; all_ok = False
+                rec['bracket_minSpan5OverCircles'] = d['minSpan5OverCircles']
+            else:
+                rec['minSpan5_global_mismatch'] = True; rec['ok'] = False; all_ok = False
+        if rec['verdict_expected'] == 'NO_CONFIG':
+            rec['coverageOK'] = d.get('coverageOK')
+            if d.get('coverageOK') is not True:
+                rec['coverage_fail'] = True; rec['ok'] = False; all_ok = False
+            msc = d.get('minSpan5Circle')
+            if msc is not None:
+                # the reported >=5-point circle must be genuine: M=|g|^2,
+                # denomExact, and a box scan at s'=minSpan5 finds >=5 points
+                # whose min 5-span equals the reported value (and s' > s).
+                gx, gy = msc['g']
+                bok = True
+                if gx * gx + gy * gy != msc['M']:
+                    rec['bracket_circle_M_mismatch'] = True; bok = False
+                if not denom_exact(gx, gy, q0):
+                    rec['bracket_circle_denomExact_fail'] = True; bok = False
+                pts = box_scan(gx, gy, q0, msc['minSpan5'])
+                if len(pts) < 5:
+                    rec['bracket_circle_lt5'] = True; bok = False
+                sp, _ = min_span5(pts)
+                if sp != msc['minSpan5']:
+                    rec['bracket_circle_span_mismatch'] = True; bok = False
+                if not (msc['minSpan5'] > s):
+                    rec['bracket_circle_span_le_s'] = True; bok = False
+                rec['bracket_circle_check'] = {'g': msc['g'], 'nPoints_scan': len(pts), 'minSpan5_scan': sp, 'ok': bok}
+                if not bok:
+                    rec['ok'] = False; all_ok = False
         results.append(rec)
     out = {'all_ok': all_ok, 'results': results}
     if outpath:
