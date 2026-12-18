@@ -1,6 +1,6 @@
 ---
 id: K2622
-title: "軸点 witness 定理（全称・初等）: ρ 不変・上軸点を含む円集合の failure は上軸点を含む水平 witness 窓を持つ — ε=1 予想の q0=1 平方M 側を因数分解ケースワークなしで一律解決（fam20・不活性・スプリット・サイズ12族の個別証明プログラムを閉じる）+ 補題C 軸点恒等式（t2>0 の鏡映弦の窓は幾何軸点 (0,m) のみを厳密に内部に含む）+ q0=2 転置対定理（type c/d の W・D・failure が完全一致・センサス 65 対観測の全称化）+ 鋭敏性（ρ 不変性なしでは (0,m) ∈ X でも反例: X6 6点構成・m=325/493 の A∪{(0,±m)} は垂直のみ witness・m=85/255 は軸点追加で failure 破壊）"
+title: "è»¸ç¹ witness å®çï¼å¨ç§°ã»åç­ï¼: Ï ä¸å¤ã»ä¸è»¸ç¹ãå«ãåéåã® failure ã¯ä¸è»¸ç¹ãå«ãæ°´å¹³ witness çªãæã¤ â Îµ=1 äºæ³ã® q0=1 å¹³æ¹M å´ãå æ°åè§£ã±ã¼ã¹ã¯ã¼ã¯ãªãã§ä¸å¾è§£æ±ºï¼fam20ã»ä¸æ´»æ§ã»ã¹ããªããã»ãµã¤ãº12æã®åå¥è¨¼æãã­ã°ã©ã ãéããï¼+ è£é¡C è»¸ç¹æç­å¼ï¼t2>0 ã®é¡æ å¼¦ã®çªã¯å¹¾ä½è»¸ç¹ (0,m) ã®ã¿ãå³å¯ã«åé¨ã«å«ãï¼+ q0=2 è»¢ç½®å¯¾å®çï¼type c/d ã® Wã»Dã»failure ãå®å¨ä¸è´ã»ã»ã³ãµã¹ 65 å¯¾è¦³æ¸¬ã®å¨ç§°åï¼+ é­ææ§ï¼Ï ä¸å¤æ§ãªãã§ã¯ (0,m) â X ã§ãåä¾: X6 6ç¹æ§æã»m=325/493 ã® Aâª{(0,Â±m)} ã¯åç´ã®ã¿ witnessã»m=85/255 ã¯è»¸ç¹è¿½å ã§ failure ç ´å£ï¼ãq0=2 åãæ®å·®ã¯å¾ç¶ K2623ï¼åãäºåæ³å®çã»è£é¡0ã»S5ï¼ã§ééãã Îµ=1 ã¯ q0 â {1,2} ã§å®å¨å®çå"
 kind: proposition
 status: proved
 topics:
@@ -16,113 +16,123 @@ aliases:
 - corollary 2 (equivalence for q0=1): eps=1 <==> (failure ==> M square). The remaining open content of eps=1 for q0=1 is exactly the square-M conjecture (non-square M never fails)
 - lemma C (axis-point identity, geometric, universal): the window of a mirror chord (+/-b, t2) with t2 > 0 contains strictly inside exactly one of the four geometric axis points, namely (0,m), and excludes (0,-m) and (+/-m, 0) (m - t2 < b since b^2 = (m-t2)(m+t2) > (m-t2)^2; m + t2 > b; m + |t2| > b); t2 < 0 gives (0,-m) only; t2 = 0 windows intersect the circle in the 4 axis points only. The "top axis point" of eps=1 is geometrically forced
 - theorem B (q0=2 transpose pairing, universal, elementary): for m odd the two cosets A = {x odd, y even} (type d, w0 = (1,0)) and B = {x even, y odd} (type c, w0 = (0,1)) are exchanged by tau(x,y) = (y,x); W(tau Y) = W(Y) (range swap) and D(tau Y) = D(Y) (u = x-y maps to -u, v = x+y invariant), hence W(A) = W(B), D(A) = D(B), failure(A) <==> failure(B); witness chords correspond h <--> v with window point counts preserved; axis points (0,+/-m) in B correspond to (+/-m, 0) in A; also p_d(tau z) = tau(p_c(z)) so the statement is coordinate-system independent. Universalizes the census "type c/d pair" observation (65 pairs); if a type c failure has a horizontal witness chord then its window contains (0,m) (eps=1) by lemma C
-- sharpness (necessity of hypotheses; counterexamples are universal evidence that dropping an assumption falsifies the conclusion): (a) X6 = {(+/-4,-3), (+/-3,-4), (0,-5), (0,5)} subset C_5 is a failure (W = D = 8) with the only witness chord at t2 = -3 whose window does NOT contain (0,5); X6 is not rho-invariant; the y-mirror X6flip has its only chord at t2 = +3 with the window containing (0,5) — the 180-degree step is essential. (b) natural lattice examples m = 325, 493: X = A (type d coset) union {(0,+/-m)} remains a failure (W = D = 160 / 464) with vertical-only witness chords (x = +/-315 / +/-435, 5-point windows) and no window contains (0,m) — hypothesis (ii) alone does not suffice. (c) m = 85, 255: adding the axis point DESTROYS the failure (W = 77 < D = 80 / W = 231 < D = 240) — the axis point is not harmless
-- residual open problems after this item: (1) square-M conjecture (non-square M classes never fail; for q0=1 this is the entire remaining content of eps=1 by corollary 2); (2) q0=2 orientation residual: can a type c failure have vertical-only witness chords (window would need >= 6 points)? observed 0/65 census pairs + 0/14 published-record re-verification + 0/4 independent enumeration m <= 500; if impossible then eps=1 becomes a theorem for all q0 in {1,2} square M. The 0900z claim "eps=1 <==> square-M conjecture" is confirmed for q0=1 and remains one-directional (==>) for q0=2 pending this residual
+- sharpness (necessity of hypotheses; counterexamples are universal evidence that dropping an assumption falsifies the conclusion): (a) X6 = {(+/-4,-3), (+/-3,-4), (0,-5), (0,5)} subset C_5 is a failure (W = D = 8) with the only witness chord at t2 = -3 whose window does NOT contain (0,5); X6 is not rho-invariant; the y-mirror X6flip has its only chord at t2 = +3 with the window containing (0,5) â the 180-degree step is essential. (b) natural lattice examples m = 325, 493: X = A (type d coset) union {(0,+/-m)} remains a failure (W = D = 160 / 464) with vertical-only witness chords (x = +/-315 / +/-435, 5-point windows) and no window contains (0,m) â hypothesis (ii) alone does not suffice; NOTE these X are NOT pure cosets (x-coordinates odd + 0 mixed), which is exactly why the later K2623 S5 argument (needing the mod-4 separation of Lemma 0) does not apply to them. (c) m = 85, 255: adding the axis point DESTROYS the failure (W = 77 < D = 80 / W = 231 < D = 240) â the axis point is not harmless
+- residual open problems after this item: (1) square-M conjecture (non-square M classes never fail; for q0=1 this is the entire remaining content of eps=1 by corollary 2) â STILL OPEN; (2) q0=2 orientation residual: can a type c failure have vertical-only witness chords (window would need >= 6 points)? â CLOSED NEGATIVELY by the successor K2623 (orientation dichotomy theorem, 2026-12-18 1330z): Lemma 0 (all type c points have x = 0 mod 4) forces horizontal chord diffs = 0 mod 8 and vertical diffs = 2 mod 4, W = 4 mod 8 cannot fail at all, and W = 2 mod 4 failures are impossible by S5 (even window count >= 6, two extra mirror pairs at mod-4 distance >= 4 from the chord line give a 5-subset with span <= W-2, contradicting minimality); hence every type c failure has W = 0 mod 8 and a horizontal witness whose window contains exactly one axis point (0,m) â eps=1 is now a theorem for all q0 in {1,2}, and the 0900z claim "eps=1 <==> square-M conjecture" holds for q0=1 with the (<==) direction being exactly the open square-M conjecture
 - verification (finite machine support, all zero mismatch): P1 independent JS enumeration q0=1 m <= 500 (268 classes, exact sliding-window W/D): 90 failures exactly match the 0900z census (M <= 250,000 q0=1 subset), all 90 topWindow/identityAllHpos/rhoCorrespondence true, brute C(n,5) recomputation 116/0; P2 q0=2 odd m <= 500 (286 classes = 143 pairs): transposeMismatch = 0, the 4 failing pairs (m = 85, 255, 325, 493) match the census (W_p = 2 W_z), B topWindow / A rightWindow / tau correspondence all OK, zero vertical-only witnesses; P3/P3b hand constructions brute-verified; P4 published chunk records (358 records, 6 chunks): q1 top 330/0, type c top 14/0, type d right 14/0, transpose pair 14/14; P6 large fam20/split direct verification m = 845, 169, 1681, 2969^2 = 8,814,961, 5*2969^2 = 44,074,805 all matching published values with topWindow and brute OK; Python independent implementation xcheck.py (definition-first brute force) X1 m <= 100 / X2 q0=2 odd m <= 99 transpose 24 pairs / X3-X5 vs JS: ALL_OK; determinism byte-identical across two runs; two own-bugs found and fixed during development (discarded sorted copy in feasible(); double-transpose in P4 pairing), final run is post-fix only
 relations:
 - type: depends_on
   target: K2572
-  note: W・D・failure の定義は同項に依存
+  note: Wã»Dã»failure ã®å®ç¾©ã¯åé ã«ä¾å­
 - type: depends_on
   target: K2615
-  note: witness-window 定理（弦の存在）が証明のエンジン。水平化・正号化・軸点恒等式を追加
+  note: witness-window å®çï¼å¼¦ã®å­å¨ï¼ãè¨¼æã®ã¨ã³ã¸ã³ãæ°´å¹³åã»æ­£å·åã»è»¸ç¹æç­å¼ãè¿½å 
 - type: supports
   target: K2616
-  note: ε=1 予想の q0=1 平方M 側を全称証明（系1）。q0=1 では ε=1 ⟺ square-M 予想（系2）。
-    q0=2 は転置対定理で W・D・failure 対応を全称化し、向き残差（type c 垂直のみ witness）のみが残る
+  note: Îµ=1 äºæ³ã® q0=1 å¹³æ¹M å´ãå¨ç§°è¨¼æï¼ç³»1ï¼ãq0=1 ã§ã¯ Îµ=1 âº square-M äºæ³ï¼ç³»2ï¼ã
+    q0=2 ã¯è»¢ç½®å¯¾å®çã§ Wã»Dã»failure å¯¾å¿ãå¨ç§°å
+- type: related
+  target: K2623
+  note: å¾ç¶é ãæ¬é ã® residual (2)ï¼q0=2 åãæ®å·®ï¼ã K2623 ã®è£é¡0ã»æ¹åäºåæ³ã»S5 ã§
+    ééãÎµ=1 ã¯ q0 â {1,2} ã§å®å¨å®çåï¼æ®ãã¯ square-M äºæ³ã®ã¿ï¼ã
+    å®çBï¼è»¢ç½®å¯¾ï¼ã¯ K2623 ã® type d å´å¸°çã®éå·
 - type: related
   target: K2617
-  note: fam20 の witness 窓 {(0,m),(±A,T),(±B,S)} は定理A の具象インスタンス。
-    family 個別の ε=1 プログラムは一律引数で不要になった（完全 failure 条件は open のまま）
+  note: fam20 ã® witness çª {(0,m),(Â±A,T),(Â±B,S)} ã¯å®çA ã®å·è±¡ã¤ã³ã¹ã¿ã³ã¹ã
+    family åå¥ã® Îµ=1 ãã­ã°ã©ã ã¯ä¸å¾å¼æ°ã§ä¸è¦ã«ãªã£ãï¼å®å¨ failure æ¡ä»¶ã¯ open ã®ã¾ã¾ï¼
 - type: related
   target: K2618
-  note: 不活性 rest 側も系1 に一律包含
+  note: ä¸æ´»æ§ rest å´ãç³»1 ã«ä¸å¾åå«
 - type: related
   target: K2619
-  note: スプリット 209/209 観測は系1 の当然の帰結。F_h 特徴付けは独立に open
+  note: ã¹ããªãã 209/209 è¦³æ¸¬ã¯ç³»1 ã®å½ç¶ã®å¸°çµãF_h ç¹å¾´ä»ãã¯ç¬ç«ã« open
 artifacts:
 - path: research/experiments/eps1-axis-lemma-1245z-20261218/README.md
   role: report
-  note: 発見経緯・定理・鋭敏性・検証表（P1-P6・Python・決定性・own-bug 開示）・制限
+  note: çºè¦çµç·¯ã»å®çã»é­ææ§ã»æ¤è¨¼è¡¨ï¼P1-P6ã»Pythonã»æ±ºå®æ§ã»own-bug éç¤ºï¼ã»å¶é
 - path: research/experiments/eps1-axis-lemma-1245z-20261218/proof.md
   role: proof
-  note: 定理A・系1/2・補題C・定理B・鋭敏性 (a)(b)(c) の手証明全文と残る open・エピステミック状態
+  note: å®çAã»ç³»1/2ã»è£é¡Cã»å®çBã»é­ææ§ (a)(b)(c) ã®æè¨¼æå¨æã¨æ®ã openã»ã¨ãã¹ãããã¯ç¶æ
 - path: research/experiments/eps1-axis-lemma-1245z-20261218/scripts/eps1_axis_lemma_check.js
   role: verifier
-  note: P1/P2/P3/P3b/P4/P6 検証本体（CHUNKS 環境変数で chunk 指定・OUT で出力先）
+  note: P1/P2/P3/P3b/P4/P6 æ¤è¨¼æ¬ä½ï¼CHUNKS ç°å¢å¤æ°ã§ chunk æå®ã»OUT ã§åºååï¼
 - path: research/experiments/eps1-axis-lemma-1245z-20261218/scripts/eps1_axis_lemma_xcheck.py
   role: verifier
-  note: Python 独立実装（定義からの総当たり・X1-X5）
+  note: Python ç¬ç«å®è£ï¼å®ç¾©ããã®ç·å½ããã»X1-X5ï¼
 - path: research/experiments/eps1-axis-lemma-1245z-20261218/outputs/main-check.json
   role: data
-  note: 最新実行出力（P1-P6 全検証結果）
+  note: ææ°å®è¡åºåï¼P1-P6 å¨æ¤è¨¼çµæï¼
 - path: research/experiments/eps1-axis-lemma-1245z-20261218/outputs/main-check-run1.json
   role: data
-  note: 決定性比較用の第 1 回実行出力（byte-identical）
+  note: æ±ºå®æ§æ¯è¼ç¨ã®ç¬¬ 1 åå®è¡åºåï¼byte-identicalï¼
 - path: research/experiments/eps1-axis-lemma-1245z-20261218/outputs/xcheck-python.json
   role: data
-  note: Python 独立検証出力（ALL_OK）
-scope: 定理A・系1・系2・補題C・定理B は全称・初等・手証明（proof.md）。機械検証（P1-P6・Python・出版レコード照合・決定性）は有限支持で全称性の根拠ではない。鋭敏性 (a)(b)(c) は有限構成だが「仮定を外せば結論は偽」の全称的主張の反例による証拠。残る open は square-M 予想（q0=1 の ε=1 の残り全内容）と q0=2 向き残差。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
-evidence: axis_point_witness_theorem_universal_elementary_hand_proof_rho_invariant_top_axis_point_in_X_failure_implies_horizontal_witness_chord_t2_positive_window_contains_top_axis_point_identity_m_minus_t2_le_b_eps1_q0_1_square_M_universally_solved_no_factorization_casework_fam20_inert_split_size12_all_covered_1110z_resume_item3_closed_corollary2_equivalence_q0_1_eps1_iff_square_M_conjecture_lemma_C_axis_point_identity_strict_interior_exactly_one_geometric_axis_point_transpose_pairing_theorem_q0_2_type_c_d_W_D_failure_identical_65_pairs_universalized_sharpness_X6_not_rho_invariant_t2_sign_essential_m325_m493_axis_point_added_coset_failure_vertical_only_witness_m85_m255_axis_point_destroys_failure_P1_90_failures_census_match_P2_transposeMismatch_zero_P4_358_records_330_14_14_14_P6_large_fam20_split_python_xcheck_ALL_OK_determinism_byte_identical_two_own_bugs_fixed
+  note: Python ç¬ç«æ¤è¨¼åºåï¼ALL_OKï¼
+scope: å®çAã»ç³»1ã»ç³»2ã»è£é¡Cã»å®çB ã¯å¨ç§°ã»åç­ã»æè¨¼æï¼proof.mdï¼ãæ©æ¢°æ¤è¨¼ï¼P1-P6ã»Pythonã»åºçã¬ã³ã¼ãç§åã»æ±ºå®æ§ï¼ã¯æéæ¯æã§å¨ç§°æ§ã®æ ¹æ ã§ã¯ãªããé­ææ§ (a)(b)(c) ã¯æéæ§æã ããä»®å®ãå¤ãã°çµè«ã¯å½ãã®å¨ç§°çä¸»å¼µã®åä¾ã«ããè¨¼æ ãresidual (1) square-M äºæ³ï¼q0=1 ã® Îµ=1 ã®æ®ãå¨åå®¹ï¼ã¯ open ã®ã¾ã¾ãresidual (2) q0=2 åãæ®å·®ã¯å¾ç¶ K2623 ã§ééæ¸ã¿ï¼Îµ=1 ã¯ q0 â {1,2} ã§å®çåï¼ã11Ã11 ç©ºç¤ã¯ UNKNOWN ä¸å¤ã»verdicts ä¸æ¶è²»ã»check.py/build.py æªå®æ½ï¼repo checkout ãªãã»æ£ä¾éç¤ºï¼
+evidence: axis_point_witness_theorem_universal_elementary_hand_proof_rho_invariant_top_axis_point_in_X_failure_implies_horizontal_witness_chord_t2_positive_window_contains_top_axis_point_identity_m_minus_t2_le_b_eps1_q0_1_square_M_universally_solved_no_factorization_casework_fam20_inert_split_size12_all_covered_1110z_resume_item3_closed_corollary2_equivalence_q0_1_eps1_iff_square_M_conjecture_lemma_C_axis_point_identity_strict_interior_exactly_one_geometric_axis_point_transpose_pairing_theorem_q0_2_type_c_d_W_D_failure_identical_65_pairs_universalized_sharpness_X6_not_rho_invariant_t2_sign_essential_m325_m493_axis_point_added_coset_failure_vertical_only_witness_off_coset_examples_later_explained_by_K2623_lemma0_inapplicability_m85_m255_axis_point_destroys_failure_P1_90_failures_census_match_P2_transposeMismatch_zero_P4_358_records_330_14_14_14_P6_large_fam20_split_python_xcheck_ALL_OK_determinism_byte_identical_two_own_bugs_fixed_residual_2_orientation_closed_by_successor_K2623_S5_eps1_theoremized_q0_1_2
 ---
 
-# 軸点 witness 定理・q0=2 転置対定理・鋭敏性
+# è»¸ç¹ witness å®çã»q0=2 è»¢ç½®å¯¾å®çã»é­ææ§
 
-## 何が証明されたか
+## ä½ãè¨¼æãããã
 
-**定理A（軸点 witness 定理・全称・初等）.**
-X ⊂ C_m、|X| ≥ 5、ρX = X（90° 回転不変）、(0,m) ∈ X、failure(X)
-⟹ 水平 witness 弦 (±b, t2)（t2 > 0, 2b = W(X), b² + t2² = m²）が存在し、
-その窓が (0,m) を含む。
+**å®çAï¼è»¸ç¹ witness å®çã»å¨ç§°ã»åç­ï¼.**
+X â C_mã|X| â¥ 5ãÏX = Xï¼90Â° åè»¢ä¸å¤ï¼ã(0,m) â Xãfailure(X)
+â¹ æ°´å¹³ witness å¼¦ (Â±b, t2)ï¼t2 > 0, 2b = W(X), bÂ² + t2Â² = mÂ²ï¼ãå­å¨ãã
+ãã®çªã (0,m) ãå«ãã
 
-証明は 3 要素の合成: K2615 witness-window 定理（弦の存在）→ ρ による水平化・
-ρ² による正号化・t2 = 0 排除（窓∩円 = 4 軸点）→ 軸点恒等式
-m − t2 ≤ b（b² = (m−t2)(m+t2) ≥ (m−t2)²・一行）。
+è¨¼æã¯ 3 è¦ç´ ã®åæ: K2615 witness-window å®çï¼å¼¦ã®å­å¨ï¼â Ï ã«ããæ°´å¹³åã»
+ÏÂ² ã«ããæ­£å·åã»t2 = 0 æé¤ï¼çªâ©å = 4 è»¸ç¹ï¼â è»¸ç¹æç­å¼
+m â t2 â¤ bï¼bÂ² = (mât2)(m+t2) â¥ (mât2)Â²ã»ä¸è¡ï¼ã
 
-**系1.** M = m² の q0=1 full circle クラスは仮定をすべて満たすので
-failure ⟹ ε=1。**因数分解構造に依存しない**ので fam20・不活性 rest・
-スプリット rest・サイズ12族・任意の将来の q0=1 平方M failure に一律適用され、
-family 個別の ε=1 証明プログラム（1110z resume 項目③）は閉じた。
+**ç³»1.** M = mÂ² ã® q0=1 full circle ã¯ã©ã¹ã¯ä»®å®ããã¹ã¦æºããã®ã§
+failure â¹ Îµ=1ã**å æ°åè§£æ§é ã«ä¾å­ããªã**ã®ã§ fam20ã»ä¸æ´»æ§ restã»
+ã¹ããªãã restã»ãµã¤ãº12æã»ä»»æã®å°æ¥ã® q0=1 å¹³æ¹M failure ã«ä¸å¾é©ç¨ããã
+family åå¥ã® Îµ=1 è¨¼æãã­ã°ã©ã ï¼1110z resume é ç®â¢ï¼ã¯éããã
 
-**系2.** q0=1 では ε=1 ⟺ failure ⟹ M 平方。ε=1 の残り全内容は
-square-M 予想（非平方 M は failure しない）に帰着。
+**ç³»2.** q0=1 ã§ã¯ Îµ=1 âº failure â¹ M å¹³æ¹ãÎµ=1 ã®æ®ãå¨åå®¹ã¯
+square-M äºæ³ï¼éå¹³æ¹ M ã¯ failure ããªãï¼ã«å¸°çã
 
-**補題C.** t2 > 0 の鏡映対弦の窓は幾何軸点 (0,m) のみを厳密に内部に含む。
-ε=1 の「上軸点」指定は幾何的に強制される。
+**è£é¡C.** t2 > 0 ã®é¡æ å¯¾å¼¦ã®çªã¯å¹¾ä½è»¸ç¹ (0,m) ã®ã¿ãå³å¯ã«åé¨ã«å«ãã
+Îµ=1 ã®ãä¸è»¸ç¹ãæå®ã¯å¹¾ä½çã«å¼·å¶ãããã
 
-**定理B（q0=2 転置対定理）.** m 奇数の 2 コセット A（type d）/ B（type c）は
-τ(x,y) = (y,x) で対応し W(A) = W(B)、D(A) = D(B)、
-failure(A) ⟺ failure(B)。witness 弦は h ↔ v・窓点数保存・
-軸点 (0,±m) ∈ B ↔ (±m,0) ∈ A。センサス「type c/d 対」65 対観測の全称化。
-type c failure が水平 witness 弦を持てば補題C により ε=1。
+**å®çBï¼q0=2 è»¢ç½®å¯¾å®çï¼.** m å¥æ°ã® 2 ã³ã»ãã Aï¼type dï¼/ Bï¼type cï¼ã¯
+Ï(x,y) = (y,x) ã§å¯¾å¿ã W(A) = W(B)ãD(A) = D(B)ã
+failure(A) âº failure(B)ãwitness å¼¦ã¯ h â vã»çªç¹æ°ä¿å­ã»
+è»¸ç¹ (0,Â±m) â B â (Â±m,0) â Aãã»ã³ãµã¹ãtype c/d å¯¾ã65 å¯¾è¦³æ¸¬ã®å¨ç§°åã
+type c failure ãæ°´å¹³ witness å¼¦ãæã¦ã°è£é¡C ã«ãã Îµ=1ã
 
-**鋭敏性.** (a) X6 ⊂ C_5（ρ 不変でない）は failure だが (0,5) はどの窓にも
-入らない（唯一の弦は t2 = −3）。y-鏡映は t2 = +3 で入る。180° ステップが本質。
-(b) m = 325, 493 では A ∪ {(0,±m)} が failure のまま垂直のみ witness で
-(0,m) はどの窓にも入らない（仮定 (ii) があっても (i) が必要）。
-(c) m = 85, 255 では軸点追加が failure を破壊（W < D）。軸点は無害ではない。
+**é­ææ§.** (a) X6 â C_5ï¼Ï ä¸å¤ã§ãªãï¼ã¯ failure ã ã (0,5) ã¯ã©ã®çªã«ã
+å¥ããªãï¼å¯ä¸ã®å¼¦ã¯ t2 = â3ï¼ãy-é¡æ ã¯ t2 = +3 ã§å¥ãã180Â° ã¹ããããæ¬è³ªã
+(b) m = 325, 493 ã§ã¯ A âª {(0,Â±m)} ã failure ã®ã¾ã¾åç´ã®ã¿ witness ã§
+(0,m) ã¯ã©ã®çªã«ãå¥ããªãï¼ä»®å® (ii) ããã£ã¦ã (i) ãå¿è¦ã
+ãããã® X ã¯ç´ã³ã»ããã§ãªã x åº§æ¨ãå¥ã¨ 0 ã®æ··åã§ãããã¨ã
+å¾ç¶ K2623 ã® S5 ãé©ç¨ã§ããªãçç±ï¼ã
+(c) m = 85, 255 ã§ã¯è»¸ç¹è¿½å ã failure ãç ´å£ï¼W < Dï¼ãè»¸ç¹ã¯ç¡å®³ã§ã¯ãªãã
 
-## 残る open
+## æ®ã openï¼2026-12-18 1330z æç¹ï¼
 
-1. **square-M 予想**: 非平方 M のクラスは failure しない（q0=1 の ε=1 の残り全内容）。
-2. **q0=2 向き残差**: type c の failure が垂直のみ witness を持ち得るか
-   （窓は 6 点以上を要求）。観測 0/65 + 0/14 + 0/4。持てないなら ε=1 は
-   q0 ∈ {1,2} 平方M で完全に定理化される。
+1. **square-M äºæ³**: éå¹³æ¹ M ã®ã¯ã©ã¹ã¯ failure ããªã
+   ï¼q0=1 ã® Îµ=1 ã®æ®ãå¨åå®¹ã»q0 â {1,2} ã§ Îµ=1 ãå®çåãããå¾ã®
+   Îµ=1 ãã­ã°ã©ã ã®å¯ä¸ã® openï¼ã
+2. ~~q0=2 åãæ®å·®~~: **K2623 ã§éé**ãtype c ã® failure ã¯åç´ã®ã¿
+   witness ãæã¡å¾ãªãï¼è£é¡0 ã® mod 4 åé¢ã¨ S5 ã«ãã
+   W â¡ 2 (mod 4) ã® failure ã¯ä¸å¯è½ã»W â¡ 4 (mod 8) ãä¸å¯è½ï¼ã
+   type c failure ã¯ãã¹ã¦ W â¡ 0 (mod 8)ã»æ°´å¹³ witnessã»Îµ=1ã
 
-## 検証
+## æ¤è¨¼
 
-P1（q0=1 m ≤ 500 独立列挙・90 failure センサス完全一致・全 90 件
-topWindow/identityAllHpos/rhoCorrespondence）・P2（q0=2 m ≤ 500・
-transposeMismatch = 0・4 対センサス一致）・P3/P3b（手構成 brute）・
-P4（出版 358 レコード・330/14/14/14 全一致）・P6（m = 845/169/1681/
-2969²/5·2969² 出版値完全一致）・Python 独立実装 ALL_OK・決定性
-byte-identical・own-bug 2 件は開発中に発見・修正済み（最終実行は修正後のみ）。
+P1ï¼q0=1 m â¤ 500 ç¬ç«åæã»90 failure ã»ã³ãµã¹å®å¨ä¸è´ã»å¨ 90 ä»¶
+topWindow/identityAllHpos/rhoCorrespondenceï¼ã»P2ï¼q0=2 m â¤ 500ã»
+transposeMismatch = 0ã»4 å¯¾ã»ã³ãµã¹ä¸è´ï¼ã»P3/P3bï¼ææ§æ bruteï¼ã»
+P4ï¼åºç 358 ã¬ã³ã¼ãã»330/14/14/14 å¨ä¸è´ï¼ã»P6ï¼m = 845/169/1681/
+2969Â²/5Â·2969Â² åºçå¤å®å¨ä¸è´ï¼ã»Python ç¬ç«å®è£ ALL_OKã»æ±ºå®æ§
+byte-identicalã»own-bug 2 ä»¶ã¯éçºä¸­ã«çºè¦ã»ä¿®æ­£æ¸ã¿ï¼æçµå®è¡ã¯ä¿®æ­£å¾ã®ã¿ï¼ã
 
-詳細は research/experiments/eps1-axis-lemma-1245z-20261218/（README.md・
-proof.md・scripts・outputs・MANIFEST-sha256.txt）。
+è©³ç´°ã¯ research/experiments/eps1-axis-lemma-1245z-20261218/ï¼README.mdã»
+proof.mdã»scriptsã»outputsã»MANIFEST-sha256.txtï¼ã
 
-## エピステミック状態
+## ã¨ãã¹ãããã¯ç¶æ
 
-定理・系・補題は全称・初等・手証明。機械検証は有限支持。
-11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
-（repo checkout なし・慣例開示）。
+å®çã»ç³»ã»è£é¡ã¯å¨ç§°ã»åç­ã»æè¨¼æãæ©æ¢°æ¤è¨¼ã¯æéæ¯æã
+11Ã11 ç©ºç¤ã¯ UNKNOWN ä¸å¤ã»verdicts ä¸æ¶è²»ã»check.py/build.py æªå®æ½
+ï¼repo checkout ãªãã»æ£ä¾éç¤ºï¼ã
