@@ -1,0 +1,43 @@
+q0=180 g=(-87061,0) M=7579617721 m=87061
+  PASS M = m^2 [7579617721 vs 7579617721]
+  PASS denomExact [g mod q0 = (59,0)]
+  PASS nPoints = 5 (full plane scan in box) [n=5]
+  PASS origin on circle
+  PASS span [810 vs 810]
+  PASS sqMin-1 = span (K2603 sqMin=811)
+  PASS point set == translated census class
+  PASS m factors all 1 mod 4 [13*37*181]
+  points: [[-810,-357],[-810,357],[-90,-281],[-90,281],[0,0]]
+q0=180 g=(0,-87061) M=7579617721 m=87061
+  PASS M = m^2 [7579617721 vs 7579617721]
+  PASS denomExact [g mod q0 = (0,59)]
+  PASS nPoints = 5 (full plane scan in box) [n=5]
+  PASS origin on circle
+  PASS span [810 vs 810]
+  PASS sqMin-1 = span (K2603 sqMin=811)
+  PASS point set == translated census class
+  PASS m factors all 1 mod 4 [13*37*181]
+  points: [[-357,-810],[-281,-90],[0,0],[281,-90],[357,-810]]
+q0=180 g=(87061,0) M=7579617721 m=87061
+  PASS M = m^2 [7579617721 vs 7579617721]
+  PASS denomExact [g mod q0 = (121,0)]
+  PASS nPoints = 5 (full plane scan in box) [n=5]
+  PASS origin on circle
+  PASS span [810 vs 810]
+  PASS sqMin-1 = span (K2603 sqMin=811)
+  PASS point set == translated census class
+  PASS m factors all 1 mod 4 [13*37*181]
+  points: [[0,0],[90,-281],[90,281],[810,-357],[810,357]]
+q0=180 g=(0,87061) M=7579617721 m=87061
+  PASS M = m^2 [7579617721 vs 7579617721]
+  PASS denomExact [g mod q0 = (0,121)]
+  PASS nPoints = 5 (full plane scan in box) [n=5]
+  PASS origin on circle
+  PASS span [810 vs 810]
+  PASS sqMin-1 = span (K2603 sqMin=811)
+  PASS point set == translated census class
+  PASS m factors all 1 mod 4 [13*37*181]
+  points: [[-357,810],[-281,90],[0,0],[281,90],[357,810]]
+ALL WITNESS CHECKS PASS
+(node:366) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
