@@ -111,8 +111,15 @@
 
 - check.py / build.py は未実施（repo checkout なし・慣例開示）。
 - verdicts は不消費。11×11 空盤 UNKNOWN 不変。
-- 長期レーン（n11 battery）・戦略形式レーンとは独立（実験・K 番号・ログの
-  衝突なし。K2636 は本セッションが取得）。
+- 長期レーン（n11 battery）とは独立（実験・ログの衝突なし）。
+- 【2026-12-18 2240z 訂正】K 番号は戦略形式レーン 1930z
+  （コミット 1ccfb3b1・2026-12-18T20:59:34Z・K2636-fixed-pairing）と衝突していた
+  （本キットの push は 21:30:23Z・出版前の衝突確認は戦略レーンの出版を見落とし）。
+  AGENTS.md の統合規則により本キットの知識項目は K2636 → K2643 に再採番済み
+  （旧 `K2636-1e7-census-k1k2-closedform.md` は削除）。
+- 【2026-12-18 2240z】MANIFEST-sha256 を再生成（addendum 54cab5c1 が追加した
+  scripts/k2dverify.py・outputs/k2dverify-domination.log のエントリ欠落と、
+  addendum 編集後の README.md/proof.md ハッシュ陳腐化を修復）。
 
 ## 次回レジューム
 
