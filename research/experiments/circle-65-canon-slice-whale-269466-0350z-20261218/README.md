@@ -65,6 +65,12 @@
   progress65 **33.46%全桁一致**（266 done・cyclic 0・不変式OK）で**リセット前の最高水準に復帰**。
   partition 439葉→220/219・worker 2本再起動（04:56Z）。以後のincrementは
   出版chain全体（seed+inc1切詰め+inc2+inc1-mine+inc2-mine）を基線に抽出。
+- 第5回push（進捗push 3・05:07Z）: **269466 doneCfrac 35.84%**（287 done slices・
+  doneC=481,353,045,532・pendC=861,669,643,832・**cyclic 0**・不変式OK・
+  leaves=30,450,953,782・closed=417,709,835・closedMultSum同値・nodes=112,103,487,567）。
+  復旧基準点33.46%から+2.38pp（約10分・2コア4プロセス構成）。
+  出版: output/inc3-269466.jsonl（24 record〔新規split 3・done 21〕・13,169B・
+  sha256 e7fb344c…・分割不要）。
 
 ## 出版形式
 
