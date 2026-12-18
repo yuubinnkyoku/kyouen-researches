@@ -83,6 +83,12 @@
   実測合計~2.35e8 c/s。完走見積り: 残り29.59%に対し約28分（~00:44Z）。
   出版: `output/inc4-96597.jsonl`（inc3時点以降の新規record 170件〔done 170・split 0〕・94357B・
   sha256 `0b2b37d5…`・inc3と素）。
+- 第6回push（00:26Z・進捗push 5）: **96597 doneCfrac 81.84%**（3,072 done slices・doneC=1,099,164,427,907・
+  pendC=243,848,760,221・**cyclic 0**・不変式OK・leaves=36,781,237,350・closed=471,770,892・
+  closedMultSum=943,541,784・nodes=135,107,220,936）。inc4起点から+11.44pp（約9分）・
+  実測合計~2.4e8 c/s。完走見積り: 残り18.15%に対し約17分（~00:41Z）。
+  出版: `output/inc5-96597.jsonl`（inc4時点以降の新規record 295件〔done 295・split 0〕・162824B・
+  sha256 `a13335ea…`・inc4と素）。
 
 ## 出版形式
 
