@@ -359,46 +359,57 @@ class Solver {
   }
   // ---------- checkpoint ----------
   saveState(path) {
-    const parts = [];
+    // v2: streaming write (v1 built one giant string; OOM at ~177k restored
+    // clauses observed 2026-12-18 under a ~512MB V8 heap cap)
+    const fd = fs.openSync(path + ".tmp", "w");
+    let buf = "";
+    const flushIfBig = () => {
+      if (buf.length >= (1 << 20)) { fs.writeSync(fd, buf); buf = ""; }
+    };
     const hdr = {
       fmt: "cdcl2-ckpt-v1", n: this.n, varInc: this.varInc,
       conflicts: this.conflicts, decisions: this.decisions, props: this.props,
       restarts: this.restarts, reductions: this.reductions, nLearnt: this.nLearnt,
       learntLits: this.learntLits, rngState: this.rngState, randomDec: this.randomDec,
-      maxLearnts: this.maxLearntsCur || 0, restartIdx: this.restartIdxCur || 0,
-      nUnits: this.restoredUnits ? this.restoredUnits.length : 0
+      maxLearnts: this.maxLearntsCur || 0, restartIdx: this.restartIdxCur || 0
     };
-    parts.push(JSON.stringify(hdr));
-    parts.push(this.activity.join(","));
+    buf += JSON.stringify(hdr) + "\n";
+    buf += this.activity.join(",") + "\n";
+    flushIfBig();
     let ph = "";
     for (let v = 0; v < this.n; v++) ph += this.phase[v] ? "1" : "0";
-    parts.push(ph);
+    buf += ph + "\n";
+    flushIfBig();
     for (const ref of this.learnts) {
       if (this.deleted[ref]) continue;
       const sz = this.mem[ref];
       let line = this.mem[ref + 1] + ":";
       for (let i = 0; i < sz; i++) line += (i ? " " : "") + toDim(this.mem[ref + 2 + i]);
-      parts.push(line);
+      buf += line + "\n";
+      flushIfBig();
     }
-    const tmp = path + ".tmp";
-    fs.writeFileSync(tmp, parts.join("\n") + "\n");
-    fs.renameSync(tmp, path);
+    if (buf) { fs.writeSync(fd, buf); buf = ""; }
+    fs.closeSync(fd);
+    fs.renameSync(path + ".tmp", path);
   }
   loadState(path) {
     const text = fs.readFileSync(path, "utf8");
-    const lines = text.split("\n");
-    const hdr = JSON.parse(lines[0]);
-    const act = lines[1].split(",").map(Number);
+    // v2: cursor scan, no whole-file split array
+    let pos = 0;
+    const nl = () => { const i = text.indexOf("\n", pos); const s = text.slice(pos, i === -1 ? text.length : i); pos = i === -1 ? text.length : i + 1; return s; };
+    const hdr = JSON.parse(nl());
+    const act = nl().split(",").map(Number);
     for (let v = 0; v < this.n && v < act.length; v++) this.activity[v] = act[v];
-    const ph = lines[2];
+    const ph = nl();
     for (let v = 0; v < this.n && v < ph.length; v++) this.phase[v] = ph[v] === "1" ? 1 : 0;
     const units = [];
     let nClauses = 0;
-    for (let i = 3; i < lines.length; i++) {
-      if (lines[i].length === 0) continue;
-      const ci = lines[i].indexOf(":");
-      const glue = +lines[i].slice(0, ci);
-      const lits = lines[i].slice(ci + 1).trim().split(/\s+/).map(Number).map(toInt);
+    while (pos < text.length) {
+      const line = nl();
+      if (line.length === 0) continue;
+      const ci = line.indexOf(":");
+      const glue = +line.slice(0, ci);
+      const lits = line.slice(ci + 1).trim().split(/\s+/).map(Number).map(toInt);
       nClauses++;
       if (lits.length === 1) { units.push(lits[0]); continue; }
       const ref = this.newClause(lits);
@@ -422,7 +433,7 @@ class Solver {
     const maxConf = opts.maxconf || Infinity;
     const maxSec = opts.maxsec || Infinity;
     const t0 = Date.now();
-    let maxLearnts = this.maxLearntsCur || Math.max(4000, Math.floor(this.nOriginal / 3));
+    let maxLearnts = this.maxLearntsCur || Math.max(4000, Math.floor(this.nOriginal / 8));
     let conflictsSinceRestart = 0;
     let restartIdx = this.restartIdxCur || 0;
     let restartLimit = luby(restartIdx + 1) * 512;
@@ -488,7 +499,7 @@ class Solver {
         this.varInc /= this.varDecay;
         if (this.learnts.length > maxLearnts) {
           this.reduceDB();
-          maxLearnts = Math.ceil(maxLearnts * 1.1);
+          maxLearnts = Math.min(40000, Math.ceil(maxLearnts * 1.05));
         }
         this.maxLearntsCur = maxLearnts;
         this.restartIdxCur = restartIdx;

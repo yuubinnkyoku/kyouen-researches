@@ -48,3 +48,22 @@ SAT ⟹ 19石証人の復号・独立検証。判定は宣言の分岐表 A-D �
 - 11×11 空盤・19 roots は全時点 UNKNOWN・verdict 不消費。
 - check.py / build.py 未実行（repo checkout なし・慣例開示）。
 - 実行環境はユーザーのPCに非到達（scheduled task 実行）。
+
+## v2 修正（2026-12-18・grind 中に発見・verdict 観測前の開示）
+
+### 修正内容
+- v1 は学習節DB が大きくなると saveState の巨大文字列生成で V8 OOM（約177k 復元節・
+  ヒープ上限 512MB で発生）。
+- v2: (1) ストリーミング保存 + cursor ベースロード、(2) maxLearnts DB 縮約ポリシー
+  （開始 orig/8、×1.05 成長、ハードキャップ 40,000）、(3) 実行は --max-old-space-size=1200。
+- 併発インシデント: 実行環境リセット（約11:45Z・作業ディレクトリ全喪失・既知障害モード）。
+  v1 は本キット（コミット fcc27f36）から再取得し v2 パッチを再適用、制御電池を再実施した。
+- 注意: v2 の DB 縮約は探索経路を変える（v1 と同じ conflicts 数にはならない）。
+  verdict には影響しない。チェックポイントの連結は v2 同士のみ（v1 チェックポイントは
+  破棄済み）。DRAT も v2 セグメントのみを後段で連結する。
+
+### v2 再検証（2026-12-18 12:05Z・詳細は results/controls-20261218.json v2_reverification）
+- fuzz 200 インスタンス: fails=0
+- n5_ge9 SAT（900 conflicts）/ n5_ge10 UNSAT（4,366 conflicts）: v1 と同一
+- n7_ge15 UNSAT 645,433 conflicts / 30.4s（v1: 535,154 / 37.8s）
+- n8_ge15 SAT 29,208 conflicts / 1.1s（v1: 25,411 / 1.0s）

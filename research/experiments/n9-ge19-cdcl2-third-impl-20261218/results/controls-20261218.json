@@ -37,7 +37,26 @@
     "pin_match": true
   },
   "w9_control": {
-    "cells": [5, 6, 8, 9, 11, 18, 24, 31, 44, 47, 50, 52, 54, 55, 70, 73, 75, 79],
+    "cells": [
+      5,
+      6,
+      8,
+      9,
+      11,
+      18,
+      24,
+      31,
+      44,
+      47,
+      50,
+      52,
+      54,
+      55,
+      70,
+      73,
+      75,
+      79
+    ],
     "ge18_violated_clauses": 0,
     "det4x4_zero": 0,
     "det4x4_checked": 3060,
@@ -47,48 +66,188 @@
   "cdcl2_fuzz_final_binary": {
     "harness": "fuzz_cdcl2.js (adapted from fuzz_minicdcl.js, differential vs brute force + SAT model clause checks)",
     "batches": [
-      {"numVars": 14, "ratio": 4.2, "instances": 250, "SAT": 181, "UNSAT": 69, "fails": 0},
-      {"numVars": 16, "ratio": 5.0, "instances": 250, "SAT": 92, "UNSAT": 158, "fails": 0},
-      {"numVars": 10, "ratio": 6.0, "instances": 150, "SAT": 25, "UNSAT": 125, "fails": 0},
-      {"numVars": 15, "ratio": 4.4, "instances": 300, "SAT": 195, "UNSAT": 105, "fails": 0}
+      {
+        "numVars": 14,
+        "ratio": 4.2,
+        "instances": 250,
+        "SAT": 181,
+        "UNSAT": 69,
+        "fails": 0
+      },
+      {
+        "numVars": 16,
+        "ratio": 5,
+        "instances": 250,
+        "SAT": 92,
+        "UNSAT": 158,
+        "fails": 0
+      },
+      {
+        "numVars": 10,
+        "ratio": 6,
+        "instances": 150,
+        "SAT": 25,
+        "UNSAT": 125,
+        "fails": 0
+      },
+      {
+        "numVars": 15,
+        "ratio": 4.4,
+        "instances": 300,
+        "SAT": 195,
+        "UNSAT": 105,
+        "fails": 0
+      }
     ],
     "total_instances": 950,
     "total_fails": 0,
     "model_violations": 0
   },
   "pigeonhole": [
-    {"instance": "PHP(7,6)", "verdict": "UNSAT", "ok": true},
-    {"instance": "PHP(7,7)", "verdict": "SAT", "ok": true},
-    {"instance": "PHP(8,7)", "verdict": "UNSAT", "ok": true}
+    {
+      "instance": "PHP(7,6)",
+      "verdict": "UNSAT",
+      "ok": true
+    },
+    {
+      "instance": "PHP(7,7)",
+      "verdict": "SAT",
+      "ok": true
+    },
+    {
+      "instance": "PHP(8,7)",
+      "verdict": "UNSAT",
+      "ok": true
+    }
   ],
   "solver_controls": [
-    {"solver": "cdcl2", "instance": "n5_ge9", "verdict": "SAT", "conflicts": 900, "wall_s": 0.0},
-    {"solver": "cdcl2", "instance": "n5_ge10", "verdict": "UNSAT", "conflicts": 4366, "wall_s": 0.1},
-    {"solver": "cdcl2", "instance": "n7_ge14", "verdict": "SAT", "conflicts": 306800, "wall_s": 14.0},
-    {"solver": "cdcl2", "instance": "n7_ge15", "verdict": "UNSAT", "conflicts": 535154, "wall_s": 37.8,
-     "note": "minicdcl: 572840 conflicts / 97.2s (2026-12-08); fastsat: TIMEOUT 180s+ (2026-12-08)"},
-    {"solver": "cdcl2", "instance": "n8_ge15", "verdict": "SAT", "conflicts": 25411, "wall_s": 1.0,
-     "note": "minicdcl: 106853 conflicts / 7.5s (2026-12-08)"}
+    {
+      "solver": "cdcl2",
+      "instance": "n5_ge9",
+      "verdict": "SAT",
+      "conflicts": 900,
+      "wall_s": 0
+    },
+    {
+      "solver": "cdcl2",
+      "instance": "n5_ge10",
+      "verdict": "UNSAT",
+      "conflicts": 4366,
+      "wall_s": 0.1
+    },
+    {
+      "solver": "cdcl2",
+      "instance": "n7_ge14",
+      "verdict": "SAT",
+      "conflicts": 306800,
+      "wall_s": 14
+    },
+    {
+      "solver": "cdcl2",
+      "instance": "n7_ge15",
+      "verdict": "UNSAT",
+      "conflicts": 535154,
+      "wall_s": 37.8,
+      "note": "minicdcl: 572840 conflicts / 97.2s (2026-12-08); fastsat: TIMEOUT 180s+ (2026-12-08)"
+    },
+    {
+      "solver": "cdcl2",
+      "instance": "n8_ge15",
+      "verdict": "SAT",
+      "conflicts": 25411,
+      "wall_s": 1,
+      "note": "minicdcl: 106853 conflicts / 7.5s (2026-12-08)"
+    }
   ],
   "resume_controls": [
-    {"instance": "n7_ge15", "segment1": {"maxsec": 8, "conflicts": 213199, "wall_s": 8.1, "restoredClauses": 37237},
-     "segment2": {"load": true, "verdict": "UNSAT", "cumulativeConflicts": 540455, "wall_s": 26.9},
-     "note": "fresh single-shot run: UNSAT at 535154 conflicts / 37.8s; resume does not change the verdict"},
-    {"instance": "n8_ge15", "segment1": {"maxsec": 0.5, "conflicts": 12278, "restoredClauses": 6044},
-     "segment2": {"load": true, "verdict": "SAT", "note": "SAT found after resume"}}
+    {
+      "instance": "n7_ge15",
+      "segment1": {
+        "maxsec": 8,
+        "conflicts": 213199,
+        "wall_s": 8.1,
+        "restoredClauses": 37237
+      },
+      "segment2": {
+        "load": true,
+        "verdict": "UNSAT",
+        "cumulativeConflicts": 540455,
+        "wall_s": 26.9
+      },
+      "note": "fresh single-shot run: UNSAT at 535154 conflicts / 37.8s; resume does not change the verdict"
+    },
+    {
+      "instance": "n8_ge15",
+      "segment1": {
+        "maxsec": 0.5,
+        "conflicts": 12278,
+        "restoredClauses": 6044
+      },
+      "segment2": {
+        "load": true,
+        "verdict": "SAT",
+        "note": "SAT found after resume"
+      }
+    }
   ],
   "negative_observations": [
-    {"what": "search-based SAT finding on n9_ge18.cnf", "result": "cdcl2 INDET at 60s (phase=false), 60s (cellphase=true), 30s (phase=true); minicdcl INDET at 60s",
-     "conclusion": "positive control for ge18 is semantic (W9 direct clause check), matching the 20261115 lane convention"}
+    {
+      "what": "search-based SAT finding on n9_ge18.cnf",
+      "result": "cdcl2 INDET at 60s (phase=false), 60s (cellphase=true), 30s (phase=true); minicdcl INDET at 60s",
+      "conclusion": "positive control for ge18 is semantic (W9 direct clause check), matching the 20261115 lane convention"
+    }
   ],
   "calibration_planned": [
-    {"instance": "n8_ge16", "known": "UNSAT (K_8=15 established by K1169/K1229)", "purpose": "distance calibration only, no new claim",
-     "reference": "minicdcl TIMEOUT >1.6M conflicts at 270s (2026-12-08)"}
+    {
+      "instance": "n8_ge16",
+      "known": "UNSAT (K_8=15 established by K1169/K1229)",
+      "purpose": "distance calibration only, no new claim",
+      "reference": "minicdcl TIMEOUT >1.6M conflicts at 270s (2026-12-08)"
+    }
   ],
   "main_run_policy": {
     "core1": "plain n9_ge19.cnf, cdcl2, checkpoint-resume segments ~285s, per-segment DRAT",
     "core2": "strong n9_ge19_strong.cnf, cdcl2, checkpoint-resume segments ~285s, per-segment DRAT",
     "branch_table": "declaration A-D fixed before any ge19 verdict observation",
     "drat_join": "concatenate segment DRATs in chronological order (superset-DB forward checking; no deletions recorded, same convention as minicdcl)"
+  },
+  "v2_reverification": {
+    "date": "2026-12-18T12:05Z",
+    "trigger": "v1 OOM at ~177k restored clauses during grind (giant-string saveState + 512MB heap). v2: streaming save + cursor-based load, maxLearnts reduction (start orig/8, x1.05 growth, hard cap 40000), --max-old-space-size=1200. Concurrent environment-reset incident ~11:45Z destroyed local files; v1 recovered from kit commit fcc27f36 and v2 patch re-applied.",
+    "note": "v2 DB reduction changes the search path vs v1 (conflict counts differ); verdicts unchanged; checkpoints and DRAT chaining are within v2 only (v1 checkpoints discarded)",
+    "fuzz": {
+      "instances": 200,
+      "SAT": 164,
+      "UNSAT": 36,
+      "fails": 0
+    },
+    "solver_controls": [
+      {
+        "instance": "n5_ge9",
+        "verdict": "SAT",
+        "conflicts": 900,
+        "wall_s": 0.064
+      },
+      {
+        "instance": "n5_ge10",
+        "verdict": "UNSAT",
+        "conflicts": 4366,
+        "wall_s": 0.114
+      },
+      {
+        "instance": "n7_ge15",
+        "verdict": "UNSAT",
+        "conflicts": 645433,
+        "wall_s": 30.363,
+        "note": "v1 fresh run: 535154 conflicts / 37.8s"
+      },
+      {
+        "instance": "n8_ge15",
+        "verdict": "SAT",
+        "conflicts": 29208,
+        "wall_s": 1.056,
+        "note": "v1 fresh run: 25411 conflicts / 1.0s"
+      }
+    ]
   }
 }
