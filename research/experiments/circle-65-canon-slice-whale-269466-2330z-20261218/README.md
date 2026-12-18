@@ -51,24 +51,32 @@
 - partition: 完全木のpending葉 **650枚** → 2 worker × 325（round-robin・disjoint）。
 - worker: `scripts/worker-driver466.sh`（2130z系driverのthresh 1e10・作業dir適応）で
   `canon-slice65 --thresh 1e10 --budget-ms 270000 --only` をcomplete=trueまで自動resume。
-  01:26Zに2 worker起動（2コア環境・控えめ並列）。
+  01:13Zに2 worker起動（2コア環境・控えめ並列）〔claim push 01:13:34Zと同時〕。
 - **完走判定はpendC==0**（workerのcomplete=trueは自分のリストの完了のみ）。
 - 進捗は環境リセットに備えてincrementを随時出版（increment-extract2.js方式）。
 
 ## 進捗（progress pushごとに更新）
 
 - claim時点（01:26Z）: 再構築・ゲート・phase A全木・seed検証・base統合完了・worker 2本起動直後。
-- 第1回push（01:42Z・進捗push 1）: **269466 doneCfrac 25.78%**（176 done slices・doneC=346,233,204,814・
+- 第1回push（01:21Z・進捗push 1）: **269466 doneCfrac 25.78%**（176 done slices・doneC=346,233,204,814・
   pendC=996,789,484,550・**cyclic 0**・不変式OK・leaves=21,013,057,839・closed=301,000,607・
-  closedMultSum=301,000,607・nodes=77,571,916,004）。seed起点から+2.57pp（約15分）。
+  closedMultSum=301,000,607・nodes=77,571,916,004）。seed起点から+2.57pp（約7分）。
   実測: w0=103.6e6 c/s（59 slice・159s窓・depth 375-424で浅層と同等のレートを維持）。
-  合計~2e8 c/s・完走見積~03:00Z。
+  合計~1e8 c/s（実効doneCベース）・workerサイクル270s+起動3sで利用率98.8%。
   出版: `output/inc1-269466.jsonl`（seedに含まれないrecord 559件〔split 432・done 127〕・
   280,542B・sha256 `8b63eb1d…`）+ `output/phaseA-269466.jsonl`（全木890 split・349,500B・
   sha256 `6432d2d9…`）+ `output/phaseA-269468.jsonl`（349,500B・sha256 `60ca67f7…`）+
   `output/xcheck-269466-269468-fulltree.json`（890/890完全一致の機械検証結果）。
   計測lesson: errログのelapsedは**エンジン起動からの累積値**（スライス単位でない）。
   per-slice時間は連続done行の差分で取る（resume境界で負差分が出るので除外）。
+
+- 第2回push（01:34Z・進捗push 2）: **269466 doneCfrac 32.95%**（257 done slices・doneC=442,565,337,726・
+  pendC=900,457,351,638・**cyclic 0**・不変式OK・leaves=28,027,338,519・closed=386,985,442・
+  closedMultSum=386,985,442・nodes=103,142,115,141）。inc1起点から+7.17pp（約13分）・
+  実効~1.4e8 c/s（合成・スライスc増加で上昇）。完走見積~03:26Z。
+  出版: `output/inc2-269466.jsonl`（inc1時点以降の新規record 83件〔split 2・done 81〕・
+  45,847B・sha256 `2322d184…`・inc1と素）。**chain検証: seed+inc1+inc2のmergeが測定時点の
+  curと全証明値一致（doneCfrac 32.95両側・不変式OK）** — increment chainからの完全再構成を各pushで確認。
 
 ## 開示
 
