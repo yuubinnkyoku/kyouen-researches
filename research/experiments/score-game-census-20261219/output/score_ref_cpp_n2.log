@@ -1,0 +1,17 @@
+n=2 P=4 F=1 safe_positions=15 dfs_nodes=15 maxK=3 maxGrundy=1
+layer_positions: 1 4 6 4
+layer_terminals: 0 0 0 4
+layer_p_positions: 0 4 0 4
+terminal_size_histogram: 3:4
+s_n=3 K_n=3
+grundy_histogram_per_layer (k: g=count ...):
+  k=0: 1:1
+  k=1: 0:4
+  k=2: 1:6
+  k=3: 0:4
+g_empty=1 misere_empty=loses V_empty=3 W_empty=3
+R_empty_mod=1 R_empty_double=1.00000000000000000
+V_1stone_histogram: 3:4
+W_1stone_histogram: 3:4
+check: V_empty>=W_empty PASS, s_n<=V_empty<=K_n PASS, s_n<=W_empty<=K_n PASS
+(wall=3s)
