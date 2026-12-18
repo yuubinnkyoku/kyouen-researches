@@ -14,6 +14,9 @@
 | 補題 P（同符号隣接 rung ⟹ $k$ 奇・$W' \equiv 2 \bmod 4$・$4m^2 = (4k^2+1)(W'^2+16)$・Pell 族） | **proved**（初等） | M1 |
 | 命題 G1（W-最適トップクラスターの $\delta = 2a+b-m \equiv 0 \bmod 8$） | **proved**（初等） | M |
 | gap-8 予想の脅威局在化（Type E 経由の反例は Pell 族 + rung 下存在 + $W' - W \in \{0,2\}$ に限る） | 条件付き帰着（証明済み部分と有限観測からなる） | P, M1, 有限センサス |
+| **補題 E1**: 垂直対 + 隣接 rung シングル構成の span ≤ W+2 は隣接対の高さ和 ≤ W+2 を強制 | **proved**（全称・初等・場合分け） | — |
+| Type E（single-adjacent-to-pair）構成の完全不在（$m \le 200000$・両符号）: 必要条件を満たす隣接対は 5 対のみ（425, 1105, 19805, 19825, 25877）、5 クラス全列挙で構成 0 | 有限・決定的（E1 + センサス + 全列挙） | E1 |
+| 高さ差 2 の rung 対は**存在する**（$m = 85$: 隣接 rung 36/40 に 77/75、無限族 $m = t^2+1$・$t$ 偶数）: セッション内仮説「高さ差 2 なし」は検索バグと判明し廃棄 | **proved**（無限族の初等証明） | — |
 | gap-8 予想そのもの（$W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$） | **open**（K2623 から不変） | — |
 
 ## 何が新しいか
@@ -44,6 +47,7 @@ python3 talgebra_coset.py     # A1-A5 検証、m<=3000、~10s
 python3 t1_census.py          # m<=200000 センサスから T1・両側境界の集計、~4分
 python3 adjacent_rungs.py     # 同符号隣接 rung の Pell 検証、m<=200000、~4分
 python3 threatzone.py        # 脅威ゾーン全列挙、m<=20000、~2分
+python3 typee_census.py      # Type E 完全不在: 必要条件センサス + 5クラス全列挙、m<=200000、~5分
 python3 census.py 20000       # センサス再生成（t1_census.py は census-*.json がなければ自力計算）
 ```
 
@@ -55,12 +59,14 @@ python3 census.py 20000       # センサス再生成（t1_census.py は census-
 - `scripts/t1_census.py` → `outputs/t1-census-200000-summary.json`, `outputs/census-w2fail-200000.json`
 - `scripts/adjacent_rungs.py` → `outputs/adjacent-rungs-200000.json`
 - `scripts/threatzone.py` → `outputs/threatzone-20000.json`, `outputs/threatzone-configs-20000.csv`
+- `scripts/typee_census.py` → `outputs/typee-adjacent-200000.json`（補題 E1 必要条件センサス・5 対・5 クラス全列挙・高さ差 2 訂正データ）
 - `scripts/census.py` — センサス生成器（census-<LIMIT>.json）
 
 ## エピステミック状態（要約）
 
 - 全称主張は手証明のみで成立。機械検証は有限区間での反例ハント・構造確認
-  （T1: 71141 クラス 0 違反、Pell: 12/12、脅威ゾーン: 1358 構成 0 脅威）。
+  （T1: 71141 クラス 0 違反、Pell: 12/12、脅威ゾーン: 1358 構成 0 脅威、
+  Type E 完全不在: 必要条件 5 対 + 5 クラス全列挙 0 構成）。
 - gap-8 予想・$D \equiv 0 \bmod 8$ コセットの $T(B)$ 非 failure・span > W の
   top/edge 窄間・arc/other 理論は open。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施

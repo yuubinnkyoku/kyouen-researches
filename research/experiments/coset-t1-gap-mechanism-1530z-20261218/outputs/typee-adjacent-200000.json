@@ -1,0 +1,158 @@
+{
+ "limit": 200000,
+ "lemma_E1": "any 5-subset with a vertical pair at rung r and a single at adjacent rung r' has y-range >= y(r)+y(r'); span <= W+2 forces y(r)+y(r') <= W+2 (proved, case analysis in proof.md 7.5)",
+ "near_optimal_adjacent_pairs": [
+  {
+   "m": 425,
+   "W": 206,
+   "D": 214,
+   "gap": 8,
+   "x_inner": 416,
+   "y_inner": 87,
+   "x_outer": 420,
+   "y_outer": 65,
+   "dy": 22,
+   "dy_mod8": 6,
+   "same_sign": false,
+   "rung_below_outer_exists": false,
+   "full_enum": {
+    "n_configs_span_le_Wp6": 1,
+    "n_single_adjacent_to_pair": 0,
+    "n_single_adjacent_span_le_Wp2": 0,
+    "n_threats_srot_le_Wp6": 0,
+    "min_delta_among_threats": null
+   },
+   "typeE_config_exists": false
+  },
+  {
+   "m": 1105,
+   "W": 274,
+   "D": 282,
+   "gap": 8,
+   "x_inner": 1100,
+   "y_inner": 105,
+   "x_outer": 1104,
+   "y_outer": 47,
+   "dy": 58,
+   "dy_mod8": 2,
+   "same_sign": false,
+   "rung_below_outer_exists": false,
+   "full_enum": {
+    "n_configs_span_le_Wp6": 3,
+    "n_single_adjacent_to_pair": 0,
+    "n_single_adjacent_span_le_Wp2": 0,
+    "n_threats_srot_le_Wp6": 0,
+    "min_delta_among_threats": null
+   },
+   "typeE_config_exists": false
+  },
+  {
+   "m": 19805,
+   "W": 3626,
+   "D": 3850,
+   "gap": 224,
+   "x_inner": 19796,
+   "y_inner": 597,
+   "x_outer": 19800,
+   "y_outer": 445,
+   "dy": 152,
+   "dy_mod8": 0,
+   "same_sign": true,
+   "rung_below_outer_exists": false,
+   "full_enum": {
+    "n_configs_span_le_Wp6": 1,
+    "n_single_adjacent_to_pair": 0,
+    "n_single_adjacent_span_le_Wp2": 0,
+    "n_threats_srot_le_Wp6": 0,
+    "min_delta_among_threats": null
+   },
+   "typeE_config_exists": false
+  },
+  {
+   "m": 19825,
+   "W": 3538,
+   "D": 4392,
+   "gap": 854,
+   "x_inner": 19776,
+   "y_inner": 1393,
+   "x_outer": 19780,
+   "y_outer": 1335,
+   "dy": 58,
+   "dy_mod8": 2,
+   "same_sign": false,
+   "rung_below_outer_exists": false,
+   "full_enum": {
+    "n_configs_span_le_Wp6": 2,
+    "n_single_adjacent_to_pair": 0,
+    "n_single_adjacent_span_le_Wp2": 0,
+    "n_threats_srot_le_Wp6": 0,
+    "min_delta_among_threats": null
+   },
+   "typeE_config_exists": false
+  },
+  {
+   "m": 25877,
+   "W": 13470,
+   "D": 15266,
+   "gap": 1796,
+   "x_inner": 25648,
+   "y_inner": 3435,
+   "x_outer": 25652,
+   "y_outer": 3405,
+   "dy": 30,
+   "dy_mod8": 6,
+   "same_sign": false,
+   "rung_below_outer_exists": false,
+   "full_enum": {
+    "n_configs_span_le_Wp6": 1,
+    "n_single_adjacent_to_pair": 0,
+    "n_single_adjacent_span_le_Wp2": 0,
+    "n_threats_srot_le_Wp6": 0,
+    "min_delta_among_threats": null
+   },
+   "typeE_config_exists": false
+  }
+ ],
+ "n_pairs": 5,
+ "n_config_exists": 0,
+ "n_threats_total": 0,
+ "height_diff2_exists_examples": [
+  {
+   "m": 85,
+   "diff2_height_pairs": [
+    [
+     75,
+     77
+    ]
+   ]
+  },
+  {
+   "m": 5,
+   "diff2_height_pairs": [
+    [
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "m": 65,
+   "diff2_height_pairs": [
+    [
+     63,
+     65
+    ]
+   ]
+  },
+  {
+   "m": 1105,
+   "diff2_height_pairs": [
+    [
+     1071,
+     1073
+    ]
+   ]
+  }
+ ],
+ "height_diff2_family": "for every even t >= 2, m = t^2+1 has rungs 0 (height m) and 2t (height m-2): height difference 2, infinite family (proved: (2t)^2+(t^2-1)^2=(t^2+1)^2, 2t = 0 mod 4, t^2-1 odd). Session-internal hypothesis 'no diff-2 pairs' was a search bug (pairs checked only in one |x|-order) and is REFUTED."
+}
