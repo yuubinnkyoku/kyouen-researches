@@ -1,0 +1,75 @@
+# circle-65-canon-slice-whale-269412-0050z-20261218 — whale攻略第十三レーン（269412 resume継続・cluster 5）
+
+0050z長期レーンセッション（2026-12-18 00:47Z開始）。claim時点の最新main HEAD 5ff6efd1
+（2026-12-18T00:47:44Z・2330zレーン進捗push 6）で主張状況を確認し、
+**whale rep 269412（k=2・size=8・h=1・e=1,961,960,668,680・cluster 5）のresume grindを本セッションが取得**した。
+
+## claim（着手主張）
+
+- 他レーンと重ならない: 96597（2330zレーン・稼働中・00:46Z再開・完走見積~01:04Z）・
+  269414（2230zレーン・57.81%・存命可能性・~00:38Zリセットでworker喪失の可能性もmerge-dedupで安全）・
+  269416（1920zレーンclaim・phase Aのみ0%・進捗出版なし）・96599・96603（完走済み）。
+  **269412は2130zレーン（第八レーン）が69.41%までgrindし23:24Z push 6を最後に終了**
+  （以降のcommitなし・~00:38Z環境リセットで同レーンの未出版進行分は喪失）。
+  本レーンが出版chain（1840z seed + 2100z inc1 + 2130z inc2..inc6）からresumeする。
+- thresh 1e10（1840z/2100z/2130z系cluster 5レーンと同一）。
+
+## 着手時点の再構築（全SHA一致・検証済み・2026-12-18 00:49-00:55Z）
+
+- エンジン: `canon65par.js`（sha256 `df9bf4617f09fd7c86c4b03bde0944fa8d5297217080b3515838c59e58ef6efc`
+  一致・113,910B・1840z parallel kit公刊blob）。
+- census65on65再生成: 565,278行・sha256 `8df102ba26768a86a231d6d7689e4bc0cb3ee7421c4e43b37a01ebaccd9d4a44`
+  （K2564公刊値一致・単一プロセス・約5分・16,612,331B）。
+- canon-plan65再生成: 71,571軌道・sizeHist {1:14, 2:52, 4:1720, 8:69785}・
+  totalE 4,218,855,878,118,032・sumRepE 2,109,423,046,364,023・
+  sha256 `08ae539ac507d76317e77e52f31edf83def361a594157b9e529cddae24f4b6c3`（K2565公刊値一致）。
+- 検証ゲート: rep 273223（k2h1・e=1,221,596,464）`canon-slice65 --thresh 1e8` 完走・
+  出力sha256 `8f2ca366fbbcd95e723207c529953cdaa928892df556c2b5f7ec3183960ef42b` が1720z公刊recordと
+  **byte-identical（cmp全バイト一致・第13レーン再現）**。121 done・432 splits・
+  leaves 129,174,020・closed 1,492,808・cyclic 0。
+- seed chain取得（全sha256公刊値一致）: 1840z kit `output/whale-269412.jsonl`
+  （205,632B・`8a1860eb…`・末尾LF確認済み）+ 2100z kit `output/inc1-269412.jsonl`
+  （461,396B・`c504e5b7…`）+ 2130z kit `output/inc2..inc6-269412.jsonl`
+  （9,688B `452b236f…`・18,797B `83fea819…`・27,278B `c97a4610…`・
+  21,499B `b1e62a34…`・40,540B `43412a50…`・すべて末尾LF確認済み）。
+- merge-dedup: **1,713 records（splits 1,208・dones 505・dedupIdentical 0・
+  splitMismatch 0・doneConflict 0）**。`progress65` で2130z公刊snap6と**全桁一致**:
+  doneSlices 505・doneC=1,361,927,687,934・**doneCfrac 69.41%**・pendC=600,032,980,746・
+  **cyclic 0**・不変式OK・leaves=89,288,457,337・closed=1,196,988,265・nodes=337,216,763,815。
+  （splits 1,208 = cluster 5完全木1,203 + 完了済み葉直下の5 split。進行会計は全桁一致で影響なし。）
+- phase A（純split展開・thresh 1e10・--only 空ファイル）: **新規split 0件**
+  （merged recordが既に完全分割木・2130z phase Aと整合）。
+
+## 実行構成（2130zレーンproduction recipeの踏襲）
+
+- partition: pending葉（c>0）**528葉** → 2 worker × 264葉（round-robin・disjoint・重複0確認済み）。
+- worker: `worker-driver.sh`（2130z kitとverbatim・thresh 1e10）で
+  `canon-slice65 --thresh 1e10 --budget-ms 270000 --only` をcomplete=trueまで自動resume。
+  workerの --out はmerged seedのコピー起点（resume事前読込で分割木再構築コストなし）。
+  1呼び出し1起動・setsid nohup。00:55Zに2 worker起動。
+- cgroup CPU quota 1コア（`/sys/fs/cgroup/cpu.max` = `100000 100000`・2130zレーンと同一）。
+  2 worker並列は1コアを分割（合計スループットは単一プロセスと同程度）。
+- **完走判定はpendC==0**（workerのcomplete=trueは自分のリストの完了のみ・
+  maxNodes abort反復に注意・歴代知見継承）。pendC>0なら再partition反復。
+- 進捗は環境リセットに備えてincrementを随時出版（increment-extract2.js・2130z方式）。
+- 完走見積り: 残り30.58%（pendC 6.0e11）に対し2130z実測~1.66e8 c/sで約1時間（~01:55Z）。
+
+## 進捗（progress pushごとに更新）
+
+- 第1回push（claim・本commit）: 再構築・ゲート・phase A・merge検証完了・worker 2本起動直後（00:55Z）。
+
+## 出版形式
+
+1840z seed + 2100z inc1 + 2130z inc2..inc6 + 本kitの `output/incN-269412.jsonl`
+（seed・全過去incのすべてに含まれないrecord）から `scripts/merge-dedup.js` で
+フルrecordを再構成する（多層出版・歴代規約）。抽出は `scripts/increment-extract2.js`
+（2130z kitとverbatim・sha256照合済み）。
+
+## 開示
+
+- **11×11空盤はUNKNOWNのまま**。maxCircle(65)≤64 open。本キットは証明基盤のgrind進捗記録であり
+  勝敗の断定要素を含まない。verdicts不消費。
+- 未完のwhaleレコードは証明値でない。完了時のみ集計（closed・closedMultSum・cyclic）を証明値として扱う。
+- 未完了軌道の生スライスrecord（worker別ファイル）はkit外（歴代規約に同じ）。
+- 他レーンが存命中だった場合の重複grindについては、決定的エンジンによるbyte-identical recordである
+  ためmerge-dedupで安全に統合できる（dedupIdenticalで吸収）。
