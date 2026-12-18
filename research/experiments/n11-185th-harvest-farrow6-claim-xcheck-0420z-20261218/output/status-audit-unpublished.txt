@@ -1,0 +1,18 @@
+Status audit: unpublished items (public-data visibility only; 0420z session, 2026-12-18)
+
+- farrow6 harvest kit: NOT published (claim 0b8c0bc7 only, 2026-12-16 15:01:28Z). The 6 lane
+  rows (r4772/r11063/r12981/r17433/r18018/r63237), win=0 loss=6, two_impl 6/6, dup_pin_exact
+  6/6 and the pairings (r4772=r3073, r11063=r3064, r12981=r3065, r17433=r3067, r18018=r3101,
+  r63237=r3093) are claim-level only. Partner side verified this session (6/6); lane side
+  awaits kit publication.
+- r2378 battery kit: NOT published (claim a54d2975 only, 15:25:53Z). The k18cal pins cited in
+  the claim were cross-checked this session against the 185th kit raws (match).
+- post-farrow6 X5 re-derivation: never published. The 1605z postnote fixed the conditional
+  forecast: open set 0/0 only if the 8816 lane hasn't passed r2651/r2667; 1-2 qualifying rows
+  (r5494/r12397) would be 8816 birth, NOT farrow6 failure.
+- 8816/4725/6239 lanes: in-flight, invisible from public data.
+- Backward-side observation (outside the forward criterion): 18 dup groups with unmeasured
+  smaller-id members (r6, r24, r26, r55, r66, r73, r77, r140, r178, r299, ...) - future
+  worklist material.
+- Post-b33 pin-horizon forward-side obligation set: EMPTY (unchanged; certified by the
+  0840z kit, whose 23 files and remeasure raws this session verified from public data).
