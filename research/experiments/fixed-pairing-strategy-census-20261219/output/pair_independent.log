@@ -1,0 +1,13 @@
+# pair_independent.cpp, run 2026-12-18 ~21:08 UTC
+# counts perfect matchings in which no two matched pairs have a forbidden union {a, M(a), b, M(b)};
+# such matchings are a NECESSARY condition for a zero-danger (winning) fixed pairing, not a sufficient one.
+n=3 root=(0,0) pair-independent perfect matchings=56 nodes=202 seconds=0.00
+n=3 root=(1,0) pair-independent perfect matchings=56 nodes=215 seconds=0.00
+n=3 root=(2,0) pair-independent perfect matchings=56 nodes=200 seconds=0.00
+n=3 root=(0,1) pair-independent perfect matchings=56 nodes=211 seconds=0.00
+n=3 root=(1,1) pair-independent perfect matchings=48 nodes=201 seconds=0.00
+n=3 root=(2,1) pair-independent perfect matchings=56 nodes=207 seconds=0.00
+n=3 root=(0,2) pair-independent perfect matchings=56 nodes=205 seconds=0.00
+n=3 root=(1,2) pair-independent perfect matchings=56 nodes=202 seconds=0.00
+n=3 root=(2,2) pair-independent perfect matchings=56 nodes=204 seconds=0.00
+n=4 root=(-1,-1) pair-independent perfect matchings=68448 nodes=774727 seconds=2.33

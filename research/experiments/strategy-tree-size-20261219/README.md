@@ -68,7 +68,7 @@ n=6 の層別 (k = 石数):
 
 | 実装 | 起点 | 方法 |
 |---|---|---|
-| `treesize.cpp` | deepseek-v4.1-flash (opencode CLI) が Brief から作成 | 全安全局面を DFS で列挙・ハッシュ表化し、石数降順で DP。恒等式 T(S) = 1 + min T(S+{p}) を使用。多倍長整数は自作 |
+| `treesize.cpp` | muse-ember-1.1 (opencode CLI) が Brief から作成 | 全安全局面を DFS で列挙・ハッシュ表化し、石数降順で DP。恒等式 T(S) = 1 + min T(S+{p}) を使用。多倍長整数は自作 |
 | `treesize_ref.cpp` | オーケストレータ (定義のみから独立作成) | 同様に列挙・二分探索だが、**内側の和を孫局面について文字通り評価** |
 | `verify.py` | ワーカー作成の独立 Python 検証器 | n ≤ 4 で文字通りの漸化式を Python で再計算 |
 | `tree_ref.py` | オーケストレータの独立 Python (空盤から到達可能な局面のみ) | n ≤ 5 |
