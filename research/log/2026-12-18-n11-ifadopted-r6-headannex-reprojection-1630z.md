@@ -111,3 +111,32 @@ connector-reported SHA for every file, including the 84KB unknown-delta.
 
 11x11 UNKNOWN. Verdicts not consumed. All r6/r6w statements are
 projections conditional on the chain owner's annex/adoption decisions.
+
+## Addendum (same session, commits 92cb8e81 + b77dd71c, fetch-back 7/7)
+
+**Next-bracket r6 worklist** (`n11-next-bracket-r6-worklist-1700z-20261218`):
+the fail-closed measurement targets for the r6 u56 bracket, extracted with
+`extract_next_bracket_r6.py` (adapted from the 1300z r5 addendum script;
+additive: head ingestion, winchild flag, r6w projection audits). 11/11
+audits PASS, deterministic (4/4 byte-identical), fetch-back 7/7 blob-SHA
+exact.
+
+- 22 bracket classes (5343@46, 13342@50, 5473/16957@51, 15601@54, 8816@55,
+  then 16 at 56); **1,201 distinct keys** (1,203 pairs; 2 keys serve 2
+  classes: 1153484729438176257:0 -> 3392+6547,
+  1161928703862767616:65536 -> 25487+26776), all verified unmeasured in
+  every r6 source (cache/receipts/ledger/residual5/head), canonical,
+  in-universe, non-quarantine, Board-attributed (1,203/1,203), mean legal
+  93.9.
+- **Queue delta vs the 1600z r5-based reading (new fact)**: 34911 and
+  30131 are NOT group-best under r6 (both still unknown, 53/54), so the
+  r6 fail-closed queue is 5343 -> 13342 -> 5473/16957 -> 15601 -> (8816
+  under r6; excluded under r6w) -> the 56-band.
+- The 1500z winchild key is IN the worklist (r6-unknown) flagged
+  `is_1500z_winchild_key` at priority 1127 (serves 8816 only): the 5343
+  battery (46 keys) does not touch it. A8: per-class r6w projection
+  matches the published class-delta exactly.
+
+Next-session resume update: the measurement queue targets are now
+published key-level (`next-bracket-children-r6-u56.csv`); start at
+priority 1 (the two 2-class keys) or at 5343's 46 keys.
