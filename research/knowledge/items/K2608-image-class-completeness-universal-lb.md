@@ -1,6 +1,6 @@
 ---
 id: K2608
-title: "像類の完全性（定理D）と普遍下界（系D1）: 像類は (2M/g², 2q0/g, ρ'/g) の完全原始類（g = gcd(ρ', 2q0)）であり ncut5(像類) ≥ first(2q0/g) が K2554 同一性定理から全称導出される — K2606 の「可容像部分 nD ≥ first(2q0)」（24,960・有限観察）は g=1 の場合として全称定理に昇格・下界側機構は閉じた + 補題G（原始ソースで g=1 ⟺ M 奇・v₂=1 ⟹ g=2 ちょうど・非原始では g=3,5,6,7,… も出現）+ halving dictionary（v₂=1 類の像は同一パラメータ q0 の奇数 M/2 類）+ 奇数q0 で像は単一類（v₂=1・M 奇とも一行証明・K2563 L2 の別証明）+ tight 148 個（偶数側 36 は全て v₂=1・4|q0 のみ・ソース非winner、奇数側 112 = 倍加 winner 72 + halving 対応 40）"
+title: "像類の完全性（定理D）と普遍下界（系D1）: 像類は (2M/g², 2q0/g, ρ'/g) の完全原始類（g = gcd(ρ', 2q0)）であり ncut5(像類) ≥ first(2q0/g) が K2554 同一性定理から全称導出される — K2606 の「可容像部分 nD ≥ first(2q0)」（24,960・有限観察）は g=1 の場合として全称定理に昇格・下界側機構は閉じた + 補題G（原始ソースで g=1 ⟺ M 奇・v₂=1 ⟹ g=2 ちょうど・非原始では g=3,5,6,7,… も出現）+ halving dictionary（v₂=1 類の像は同一パラメータ q0 の奇数 M/2 類）+ 奇数q0 で像は単一類（v₂=1・M 奇とも一行証明・K2563 L2 の別証明）+ tight 148 個（偶数側 36 は全て v₂=1・4|q0 のみ・ソース非winner、奇数側 112 = 倍加 winner 72 + halving 対応 40）+ 追記0250z: Theorem H（halving fiber・前像写像のファイバー分解 {C, C+(q0/2,q0/2)}・|S(C)|=|C|+|C′|・像2パート=ファイバーのrepr持有類）+ Proposition T（tight ⟺ odd first達成者ファイバー・センサス36=36・tight分布は達成者パターンから導出）+ winner parity 拡張（両族あり12/12・q0=30 が2mod4の新例外・q0=46 winner 791282 はケース3反例Mと同一値）"
 kind: theorem
 status: proved
 topics:
@@ -19,6 +19,8 @@ aliases:
 - consequence 2 (new prediction, machine-verified): v2=1 sources give nD >= first(q0) (g=2) — 51,916 (even q0) + 56,044 (odd q0) admissible image parts, 0 violations; via the halving dictionary this is just "the image is a primitive class at q0"
 - consequence 3 (program): the even-side doubling dichotomy first(2k) > first(k) can be attacked neither via the L4 upper-bound route (dead: K2606's 58 case-2 counterexamples) nor via images undercutting first(2k) (impossible by D1); the remaining route is direct two-sided evaluation of ncut*(2k); the v2 winner pattern mechanism (k = 2 mod 4 => v2=1 winners 7/7) remains open, with the halving dictionary as a new structural tool (statements about odd classes at q0 translate to v2=1 classes at q0)
 - tight cases (finite observation, all 148 recorded in outputs): even-q0 36 = ALL v2=1 sources (g=2) whose image is the odd winner class at the same q0, only at q0 with 4|q0 ({4,8,12,16,20,24}), source NEVER a winner (0/36); smallest q0=4, M=650=2*325 => image = (325,4) class with nD = 9 = first(4), source ncut5 = 13. Odd-q0 112 = 72 odd-M (g=1) doubling winners (image achieves first(2q0); smallest q0=3, M=325 => nD = 9 = first(6); 20 of them have the source itself achieving first(q0)) + 40 v2=1 (g=2) halving counterparts (q0=3, M=650 => image = (325,3) class with nD = 12 = first(3)). Candidate mechanism for K2575's "winning M = 2*witnessM(q0) at q0 = 2 mod 4 (16/25)": the v2=1 class at 2M' has image = the odd winner at M'; why the SOURCE itself attains first(q0) at q0 = 2 mod 4 remains open (no tight case at q0 = 2 mod 4 in the M <= 1e6 census)
+- Theorem H (halving fiber, hand proof, universal; 0250z kit): class-level sharpening of the halving dictionary — for even q0 >= 4 and odd M, every primitive odd class C = (M, q0, rho") has a preimage S(C) = (2M, q0, (1-i)rho" mod q0), a primitive v2=1 class; S(C1) = S(C2) iff rho2 = rho1 or rho1 + (q0/2, q0/2) (kernel of rho -> (1-i)rho mod q0 is exactly {(0,0), (q0/2, q0/2)}), so the class map factors through fibers {C, C' = C + (q0/2, q0/2)} of size <= 2; rep identity |S(C)| = |C| + |C'| (w -> (1-i)w is a bijection from fiber reps to source reps); the two image parts of S(C) are exactly the fiber classes that have reps (part 2rho" = C, part 2rho" + (q0,q0) = C', point-set equal; part 2 empty iff C' has no reps). Proposition T: S(C) is tight iff some class in its fiber achieves first(q0); census: 36 tight = 36 odd achiever classes (M' <= 5e5), all achiever fibers singleton, per-q0 and per-M' exact match — the 4|q0-only tight distribution is DERIVED from the winner-parity achiever pattern
+- winner parity extension (finite observation, M <= 1e6, even q0 4..64; 0250z kit): where both families have census classes the winner parity pattern holds 12/12; the achiever pattern is stronger: at 4|q0 (4..32) first-achievers are odd-only, at q0 = 2 mod 4 (6..46) v2-only; NEW EXCEPTION q0=30 (2 mod 4): odd achiever M=811801 attains first(30)=61 and NO v2=1 class at all exists in the census — first finite counterexample to extending "2 mod 4 => v2 carries first" beyond K2606's k=60..88 witness range; q0=46's v2 winner 791282 = 2*629^2 coincides with one of K2606's 16 case-3 counterexample M values
 relations:
 - type: resolves
   target: K2606
@@ -57,7 +59,19 @@ artifacts:
 - path: research/experiments/image-lb-universal-0240z-20261218/outputs/mutation-summary.json
   role: verification
   note: 変異 3/3 KILL（MUT-A L3p +1 → 600 失敗・MUT-B PB 反転 → 14,476・MUT-C 原始性検査反転 → 3,700）+ 決定性バイト一致（sha256 abf770e9… / 2ba6542a…）
-scope: 定理D・補題G・halving dictionary・奇数q0 非分裂・系D1 は手証明の全称定理（M ≢ 0 mod 4・q0 ≥ 2・原始性は定理D で不要・系D1 は非原始ソースにも成立）。tight case の構造（148 個・4|q0 のみ・srcWinner 0/36 など）と K2575 2·witnessM 機構候補は有限観察（M ≤ 1e6・q0 ≤ 64/63）。v₂ winner パターンの機構は open。本キットは 0220z 版のサンドボックス喪失後の再構築（数学的内容は同一・数値は決定的に一致）。11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）・PC 到達不可（scheduled task）
+- path: research/experiments/winner-parity-0250z-20261218/README.md
+  role: proof
+  note: Theorem H (i)–(iv) と Proposition T の手証明全文・winner parity 拡張の分析（12/12・q0=30例外・達成者パターン）・tight分布の導出
+- path: research/experiments/winner-parity-0250z-20261218/scripts/verify_tight_achiever.py
+  role: verifier
+  note: Proposition T センサス一致（36=36・per-q0・per-M′）・達成者ファイバー単一（36/36）・Theorem H 逆方向（36達成者+サンプル25類・うち10類はパートナー実在でパート2直接検証）全PASS・exit 0
+- path: research/experiments/winner-parity-0250z-20261218/scripts/scan_winner_parity.js
+  role: experiment
+  note: 全偶数q0 4..64の族別最小ncut5・first達成者数・センサス類数スキャン（17秒）
+- path: research/experiments/winner-parity-0250z-20261218/outputs/tight-achiever-check.json
+  role: data
+  note: 検証出力（propositionT per-q0・beyond5e5 {28,30,32}・ファイバー単一・H逆方向サンプル25類）
+scope: 定理D・補題G・halving dictionary・奇数q0 非分裂・系D1 は手証明の全称定理（M ≢ 0 mod 4・q0 ≥ 2・原始性は定理D で不要・系D1 は非原始ソースにも成立）。tight case の構造（148 個・4|q0 のみ・srcWinner 0/36 など）と K2575 2·witnessM 機構候補は有限観察（M ≤ 1e6・q0 ≤ 64/63）。v₂ winner パターンの機構は open。本キットは 0220z 版のサンドボックス喪失後の再構築（数学的内容は同一・数値は決定的に一致）。11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）・PC 到達不可（scheduled task）。0250z 追記: Theorem H・Proposition T は手証明の全称定理。winner parity 拡張・達成者パターン・q0=30 例外は有限観察（M ≤ 1e6・q0 ≤ 64）
 ---
 
 # 本文
@@ -108,3 +122,21 @@ scope: 定理D・補題G・halving dictionary・奇数q0 非分裂・系D1 は�
   主張」に翻訳できる。tight 一般化（ソース自身が first を達成する条件）が
   次の着地点。センサス内では偶数q0 の tight は 4|q0 のみ・ソース非winner。
 - K2575 の 2·witnessM 構造の機構の全称化（16/25 の残り 9 本の説明）。
+
+## 追記（0250z・winner-parity キット）
+
+- **Theorem H（halving fiber・手証明）**: halving dictionary を類レベルに
+  精密化。前像写像 C ↦ S(C) = (2M, q0, (1−i)ρ″) はファイバー
+  {C, C′ = C+(q0/2,q0/2)}（≤2類）で分解（核はちょうど
+  {(0,0),(q0/2,q0/2)}）、|S(C)| = |C| + |C′|（repr全単射）、
+  S(C) の像2パートはファイバー内の repr 持有類ちょうど（点集合一致）。
+  機械検証: 36達成者類 + サンプル25類（10類はパートナー実在）全PASS。
+- **Proposition T**: tight ⟺ odd first達成者ファイバー。センサスで
+  36=36 完全一致（達成者ファイバーは全て単一・per-q0・per-M′）。
+  「tight は 4|q0 のみ」分布は達成者パターンの帰結として導出。
+- **winner parity 拡張**: 両族データあり12q0で12/12成立。
+  **q0=30 が新例外**（2 mod 4 で odd 達成者 811801・v₂族全体が
+  M ≤ 1e6 に不在）。q0=46 の v₂ winner 791282 = 2·629² は
+  K2606 ケース3反例Mと同一値。
+- 詳細・証明全文は winner-parity-0250z-20261218 キット README。
+
