@@ -1,6 +1,6 @@
 # odd-band-minm-slab-firsts-0445z-20261218 — 奇数帯 minM FIRSTHIT 走査 [1,4e8] 完走（独立交叉検証）+ 113/119/127/137 の非 loophole・M*=minM 即決 + スラブ (4e8,2e9] + first(101)/first(109)/first(107)/first(131) 確定キャンペーン
 
-高速レーン s11 (0445z) セッション。**状態: part2 — first 4 値両側全称確定・出版済み。スラブ走査 (4e8,1e9] 実行中**。
+高速レーン s11 (0445z) セッション。**状態: part2+addendum — first 4 値両側全称確定・111 loophole 確定・出版済み。スラブ走査 (4e8,1e9] 実行中**。
 
 ## 着手の判断・並走検出（開示）
 
@@ -118,7 +118,26 @@ loophole 判定も全再現（81 gap 20・89 gap 1・78/82/164 loophole・
   （q101m 1,518,263,140・q109m 1,411,434,950・q107m 2,951,008,582・
   q131m 3,531,575,296・括弧 4 本とも NO_CONFIG）。
 
-## 計画（part3 以降・実行中）
+## 主結果④ q0=111 は loophole（gap ≥ 6・first(111) の正確な値なしで確定・K2611）
+
+part1 では「111 は loophole の可能性あり・first(111) 確定時に判定」と
+していたが、**ncut5min(minM) > bestNcut5(走査) それ自体が loophole の
+確定に十分**であることが判明（bestNcut5 は明示 witness による first の
+上界なので）:
+
+- minM(111) = 318,934,025（F 走査 [1,4e8]・全称）の ncut5min = 306
+  （完全類解析・r2=192・16 類・loophole_check.py）
+- witness 円 M=345,153,125=5⁵·17·73·89（族 F・v2=0）・w0=(98,85)・
+  原始 5 点類 span 299・ncut5=300 → first(111) ≤ 300
+- **306 > first(111) → 111 は loophole・gap ≥ 6**（奇数帯 3 例目・
+  81 gap 20・89 gap 1 に続き・in-range 型で 164 の out-of-range 型と対照）
+- 独立検証 7/7 PASS（5 点が円上・denomExact・span 299・素因数すべて
+  1 mod 4・box 全走査でちょうど 5 点・minM は F 走査・ncut5min は類解析）
+- first(111) の正確な値は 0235z 一括キャンペーン（7823c561）に委任。
+  s=299 で minSpan5=299・括弧 s=298 NO_CONFIG なら first(111)=300・
+  gap ちょうど 6 の見込み。
+
+
 
 1. **スラブ走査 (4e8,1e9]**: 31 分母の minM>4e8 を埋める（corn 1e9 延長
    完了: 25,423,491 素数・305,081,892B・append 287.3s）。2 プロセス分割
@@ -129,7 +148,7 @@ loophole 判定も全再現（81 gap 20・89 gap 1・78/82/164 loophole・
 3. 151 の loophole 判定（minM 確定後）・minM 表更新・K2610 item・
    session log。
 
-## エピステミック状態（part2 時点）
+## エピステミック状態（part2+addendum 時点）
 
 - minM 19 値・minM>4e8 31 認証は F 網羅走査 [1,4e8]（K2560+スケーリング
   補題で走査完全性）による全称。
@@ -139,5 +158,8 @@ loophole 判定も全再現（81 gap 20・89 gap 1・78/82/164 loophole・
   独立 Python 類解析で確定。
 - アンカー 14/14・visitedF/visitedProc プロセス間一致・検証電池全 PASS・
   リセット越え 2 回実行の完全再現。
+- **111 loophole（主結果④）は全称**: minM（F 走査網羅性）と
+  ncut5min(minM)（完全類解析）と first 上界（明示 witness）がすべて
+  全称確定。first(111) の正確な値は委任中。
 - **11×11 空盤は UNKNOWN 不変**・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）・PC 到達不可（scheduled task）。
