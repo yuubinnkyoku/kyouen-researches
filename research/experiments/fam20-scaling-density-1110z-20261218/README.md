@@ -127,3 +127,69 @@ outputs/out-ell-sweep-30000-500.json
 
 再現: `node anticorr_stress.js 100000` (約38秒)・
 `node ell_sweep.js 30000 150` (約40秒)・`node ell_sweep.js 30000 500` (約113秒)
+
+## 追加実験 2 (addendum-2・同セッション続き): 鏡映C帯の予言実証と連続タイプマップ
+
+1. **鏡映C帯の予言実証 (mirror_band.js)**: α_ℓ ∈ (35.5°, 36.5°) の
+   スプリット素数は ℓ ≤ 50,000 に 56 個あり、**すべて type C**
+   (lFailOnly=0・p ≤ 3×10⁴ の 1,611 素数とそれぞれ比較)。
+   実測 type C 連続区間は [35.301°, 36.939°] (96 素数)。外側の type M は
+   境界層構造 (lFailOnly が帯端へ近づくほど下側 8→1 に単調減少・
+   上側 1→9 に単調増加) を示す。
+2. **境界層の位相構造 (fringe_pairs.js)**: 下側フリンジの違反 α_p は
+   すべて p² failure しきい値 θ₀/2 = 7.2388° 直上 (7.24°–7.35°) と
+   45° 鏡映 (37.66°–37.69°) に集中。上側フリンジは 20.47°–20.56° と
+   鏡映 24.41°–24.54° (22.5° 対称ペア) に集中。
+3. **連続拡張 F̂ (boundary_map.js)**: Lemma R の証明は (u,v) の素数性を
+   使わないため、assembled 60点集合の W/D/failure は任意の正整数対に
+   対しても (α_ℓ, α_p) のみの関数。有理角近似 (u,v ≤ B・角誤差
+   < 10⁻⁵°) + BigInt 厳密 W/D で素数格子の外を評価できる。
+   検証: 素数対 8,051 クラスで F̂(素数角) と直接判定が 0 不一致。
+4. **ℓ-type の完全連続マップ (境界 ±10⁻⁴°)**:
+   M (0°, 8.0558°) | C [8.0558°, 9.6984°] | M (9.6984°, 11.6789°) |
+   A [11.6789°, 33.3211°] | M (33.3211°, 35.3017°) | C [35.3017°,
+   36.9442°] | M (36.9442°, 45°)。
+   - C帯下端 35.30165° = family-1 窓の上端 w(α_ℓ) が p² failure
+     しきい値 θ₀/2 を上から横切る交点 (ε 外挿で収束)。
+   - C帯上端 36.94423° = family-2 窓の cusp で、**曲線
+     4α_p = 45° + α_ℓ 上にある** (2独立方法 + 鏡映 8.055773° =
+     45° − 36.944227° が完全一致・数値精度 10⁻⁵°)。
+   - A帯端 11.67886° = failure 帯窓 (45°−θ₀/2 锚付き) の閉じる cusp
+     (11.67886°, 37.98642°)。
+   - 帯内部の連続スキャン (0.02°–0.05°) で隠れ窓 0、A帯内部の
+     failure 帯細密スキャン (0.01°) でも 0。M 領域 (10.5°, 34.5°) は
+     両帯に窓を確認。
+5. **有限標本括弧の精密化**: 素数格子の C 括弧 (35.291°, 35.301°) は
+   真の交点 35.30165° のわずか下にあり、38917 (35.300999°) は連続的には
+   M (窓幅 ~0.0005° が素数標本密度 35.8/度 を下回る)。上側括弧
+   (36.939°, 36.948°) は cusp を含み、21433 で観測された単一違反 9437
+   (α_p = 20.4879°) は cusp 幾何から定量再現。
+
+追加ファイル:
+```
+scripts/mirror_band.js      鏡映C帯予言試験 (α_ℓ∈(35,37) の全素数 × p≤PMAX)
+scripts/fringe_pairs.js     フリンジM素数の違反 (α_ℓ, α_p) 対抽出
+scripts/boundary_map.js     連続拡張 F̂ (有理角近似 + BigInt W/D)
+scripts/edge_probe.js       両帯端の窓構造プローブ
+scripts/anchor_probe.js     family-1/family-2 窓の錨の精密化
+scripts/cusp_verify.js      交点と cusp-on-curve の検証
+scripts/aband_probe.js      A帯端の構造 + F̂ 検証 (8,051/0)
+scripts/aband_refine.js     A帯 cusp 精密化 + 鏡映 cusp 検証
+scripts/final_checks.js     A帯細密スキャン + M領域確認 + A帯端二分
+scripts/f1p_check.js        F1' 低側交点 (方向修正) + 帯端近傍スキャン
+outputs/out-mirror-band-30000.json
+outputs/out-fringe-pairs-30000.json
+outputs/out-edge-probe-4000.json
+outputs/out-anchor-probe-4000.json
+outputs/out-cusp-verify-4000.json
+outputs/out-aband-4000.json
+outputs/out-aband-refine-4000.json
+outputs/out-final-checks-2500.json
+outputs/out-f1p-4000.json
+```
+
+再現: `node mirror_band.js 30000` (約5分)・`node fringe_pairs.js`
+(約1分)・`node edge_probe.js 4000` / `anchor_probe.js 4000` /
+`cusp_verify.js 4000` / `aband_probe.js 4000` / `aband_refine.js 4000` /
+`final_checks.js 2500` / `f1p_check.js 4000` (各1〜4分)。
+boundary_map.js はライブラリ (node から require して使用)。
