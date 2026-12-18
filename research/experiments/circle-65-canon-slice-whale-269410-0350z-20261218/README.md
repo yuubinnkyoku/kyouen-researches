@@ -58,6 +58,12 @@ K2596 addendum（e34011b3）のとおり、269412完走recordのDP-type部分集
   1645z seed ad1cea1f…・本kit phaseA ef5df850…・全sha256公刊値一致）。merge-dedup 1,254 records・
   progress65 **15.40%全桁一致**（51 done・cyclic 0・不変式OK）で復帰。
   partition 977葉→489/488・worker 2本再起動（04:56Z・本レーン合計4プロセス）。
+- 第3回push（進捗push 1・05:07Z）: **269410 doneCfrac 15.84%**（169 done slices・
+  doneC=310,832,315,540・pendC=1,651,128,353,140・**cyclic 0**・不変式OK・
+  leaves=17,317,155,345・closed=262,014,843・closedMultSum同値・nodes=62,466,385,583）。
+  復旧基準点15.40%から+0.44pp（約10分・2コア4プロセス構成）。
+  出版: output/inc1-269410-part1..2.jsonl（122 record〔新規split 4・done 118〕・
+  65,525B全体・2分割行境界出版・REASSEMBLE-IDENTICAL検証済み・全体sha256 f63ebb62…）。
 
 ## 出版形式
 
