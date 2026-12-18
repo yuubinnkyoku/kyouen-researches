@@ -96,3 +96,9 @@ the source of the farrow6 partner pins (XF leg), was fully hash-verified: 17/17 
 Its raw-gate-passes.txt and raw-third.txt were already hash-verified in the XF leg and are
 re-verified in this pass. The XF leg's partner-pin re-extraction therefore stands on a fully
 integrity-verified source kit. Evidence: output/x0-10237-kit-hashcheck.txt
+## Addendum 3 (same session): X0 of the 1520z 10237/8247 harvest xcheck kit
+The 1520z xcheck kit research/experiments/n11-10237-8247-harvest-xcheck-1520z-20261216/
+(18 files) - the direct predecessor third-party verification of the 10237/8247 lane harvests -
+was fully hash-verified: 18/18 MATCH, 0 BAD. Together with addendum 2, the verification chain
+around the 10237 harvest (the XF leg's source) is now integrity-verified at two layers: the
+harvest kit itself and its prior xcheck kit. Evidence: output/x0-1520z-xcheck-kit-hashcheck.txt
