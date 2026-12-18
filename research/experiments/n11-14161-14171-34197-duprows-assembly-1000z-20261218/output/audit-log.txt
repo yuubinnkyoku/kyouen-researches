@@ -1,0 +1,147 @@
+AUDIT_OK 1: A0 input sha256 == pin: census-snapshot.part1of6 08547d4d7b414653...
+AUDIT_OK 2: A0 input sha256 == pin: census-snapshot.part2of6 e6cdfedd54ef839d...
+AUDIT_OK 3: A0 input sha256 == pin: census-snapshot.part3of6 17fb6869aaf55a21...
+AUDIT_OK 4: A0 input sha256 == pin: census-snapshot.part4of6 35ed211280dffbbb...
+AUDIT_OK 5: A0 input sha256 == pin: census-snapshot.part5of6 79b7bdf2447da6cb...
+AUDIT_OK 6: A0 input sha256 == pin: census-snapshot.part6of6 2ea80d0a4f262525...
+AUDIT_OK 7: A0 input sha256 == pin: class-health-refresh.csv 6308d881c14b1dc9...
+AUDIT_OK 8: A0 input sha256 == pin: closed-groups-0830z.csv b05ecb558bf1f4f7...
+AUDIT_OK 9: A0 input sha256 == pin: confirm-output-run2.txt 38a9954c5dbbdf1a...
+AUDIT_OK 10: A0 input sha256 == pin: confirm-output.txt 38a9954c5dbbdf1a...
+AUDIT_OK 11: A0 input sha256 == pin: ledger-measured-rows.csv 6a677b0602e2095b...
+AUDIT_OK 12: A0 input sha256 == pin: prereg-output.txt 340168208993fefd...
+AUDIT_OK 13: A0 input sha256 == pin: pv14161-extract.txt 381e3584d35b9808...
+AUDIT_OK 14: A0 input sha256 == pin: pv14171-extract.txt 9616135334de9807...
+AUDIT_OK 15: A0 input sha256 == pin: r5969-confirmed-README.md 64e451951e60669f...
+AUDIT_OK 16: A0 input sha256 == pin: results-gate-14165.csv 8ee29c89045131bb...
+AUDIT_OK 17: A0 input sha256 == pin: results-gate-14170.csv aa2df6d476f33928...
+AUDIT_OK 18: A0 input sha256 == pin: supplC-extract.txt 25c2aa1dd778f71f...
+AUDIT_OK 19: A0 input sha256 == pin: vdc1.sh f02cbc32f41b6bc5...
+AUDIT_OK 20: A0 input sha256 == pin: vdc4.sh 5853dd4ab737e950...
+AUDIT_OK 21: A1 census snapshot: 14161 lane section found
+AUDIT_OK 22: A1 census snapshot: 14171 lane section found
+AUDIT_OK 23: A1 census snapshot: 34197 lane section found
+AUDIT_OK 24: A1 census snapshot: 15601 lane section found
+AUDIT_OK 25: A1 census 14161: 58/58 gate + third .done markers, tile r5738-r5795 complete, no extras
+AUDIT_OK 26: A1 census 14171: 56/56 gate + third .done markers, tile r2724-r2779 complete, no extras
+AUDIT_OK 27: A1 census 34197: 56/56 gate + third .done markers, tile r3004-r3059 complete, no extras
+AUDIT_OK 28: A1 census 15601: 56/56 gate + third .done markers, tile r2780-r2835 complete, no extras
+AUDIT_OK 29: A2 closed-groups header ok, 158 data rows
+AUDIT_OK 30: A2 closed-groups r5755 (14161): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 31: A2 closed-groups r5755: partner r1272 present, gate node-exact identical
+AUDIT_OK 32: A2 closed-groups r5786 (14161): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 33: A2 closed-groups r5786: partner r5902 present, gate node-exact identical
+AUDIT_OK 34: A2 closed-groups r5791 (14161): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 35: A2 closed-groups r5791: partner r5844 present, gate node-exact identical
+AUDIT_OK 36: A2 closed-groups r5793 (14161): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 37: A2 closed-groups r5793: partner r2771 present, gate node-exact identical
+AUDIT_OK 38: A2 closed-groups r5794 (14161): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 39: A2 closed-groups r5794: partner r5960 present, gate node-exact identical
+AUDIT_OK 40: A2 closed-groups r2742 (14171): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 41: A2 closed-groups r2742: partner r1280 present, gate node-exact identical
+AUDIT_OK 42: A2 closed-groups r2771 (14171): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 43: A2 closed-groups r2771: partner r5793 present, gate node-exact identical
+AUDIT_OK 44: A2 closed-groups r2775 (14171): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 45: A2 closed-groups r2775: partner r5851 present, gate node-exact identical
+AUDIT_OK 46: A2 closed-groups r2779 (14171): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 47: A2 closed-groups r2779: partner r5969 present, gate node-exact identical
+AUDIT_OK 48: A2 closed-groups r3054 (34197): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 49: A2 closed-groups r3054: partner r1174 present, gate node-exact identical
+AUDIT_OK 50: A2 closed-groups r3013 (34197): status+gate+third values == assembled (PASS node-exact (gate+third))
+AUDIT_OK 51: A2 closed-groups r3013: partner r659 present, gate node-exact identical
+AUDIT_OK 52: A2 closed-groups r3014 (34197): status+gate+third values == assembled (PASS node-exact (gate))
+AUDIT_OK 53: A2 closed-groups r3014: partner r696 present, gate node-exact identical (partner gate-only)
+AUDIT_OK 54: A3 14161 preverify extract: PREVERIFY_OK=180 BAD=0
+AUDIT_OK 55: A3 preverify 14161 r5755: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 56: A3 preverify 14161 r5755: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 57: A3 preverify 14161 r5786: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 58: A3 preverify 14161 r5786: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 59: A3 preverify 14161 r5791: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 60: A3 preverify 14161 r5791: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 61: A3 preverify 14161 r5793: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 62: A3 preverify 14161 r5793: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 63: A3 preverify 14161 r5794: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 64: A3 preverify 14161 r5794: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 65: A3 14171 preverify extract: PREVERIFY_OK=171 BAD=0
+AUDIT_OK 66: A3 preverify 14171 r2742: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 67: A3 preverify 14171 r2742: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 68: A3 preverify 14171 r2771: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 69: A3 preverify 14171 r2771: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 70: A3 preverify 14171 r2775: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 71: A3 preverify 14171 r2775: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 72: A3 preverify 14171 r2779: S3 gate + S4 third node-exact == assembled
+AUDIT_OK 73: A3 preverify 14171 r2779: S5 two-impl agreement line matches assembled gate == third
+AUDIT_OK 74: A4 census 14161 r5755: gate (1, 9974293, 15000000) + third (1, 11769370, 15000000, 'identical') == assembled values
+AUDIT_OK 75: A4 census 14161 r5786: gate (2, 8010719, 15000000) + third (2, 9523143, 15000000, 'identical') == assembled values
+AUDIT_OK 76: A4 census 14161 r5791: gate (1, 14107041, 15000000) + third (1, 16848100, 30000000, 'identical') == assembled values
+AUDIT_OK 77: A4 census 14161 r5793: gate (1, 5365380, 15000000) + third (1, 6297761, 15000000, 'identical') == assembled values
+AUDIT_OK 78: A4 census 14161 r5794: gate (2, 11227634, 15000000) + third (2, 13241289, 15000000, 'identical') == assembled values
+AUDIT_OK 79: A4 census 14171 r2742: gate (2, 3829414, 15000000) + third (2, 4316276, 15000000, 'identical') == assembled values
+AUDIT_OK 80: A4 census 14171 r2771: gate (1, 5365380, 15000000) + third (1, 6297761, 15000000, 'identical') == assembled values
+AUDIT_OK 81: A4 census 14171 r2775: gate (1, 5114744, 15000000) + third (1, 5988723, 15000000, 'identical') == assembled values
+AUDIT_OK 82: A4 census 14171 r2779: gate (2, 7147849, 15000000) + third (2, 8417208, 15000000, 'identical') == assembled values
+AUDIT_OK 83: A4 census 34197 r3054: gate (2, 2853238, 15000000) + third (2, 3244254, 15000000, 'identical') == assembled values
+AUDIT_OK 84: A4 census 34197 r3013: gate (1, 6674221, 15000000) + third (1, 7828962, 15000000, 'identical') == assembled values
+AUDIT_OK 85: A4 census 34197 r3014: gate (1, 10959714, 15000000) + third (1, 13066851, 15000000, 'identical') == assembled values
+AUDIT_OK 86: A5 node-exact gate: 14161 r5755 == ledger r1272 (1, 9974293, 15000000) (key/legal/sc identical) -- zero conflict
+AUDIT_OK 87: A5 node-exact third: 14161 r5755 == ledger r1272 (1, 11769370, 15000000, 'identical')
+AUDIT_OK 88: A5 node-exact gate: 14161 r5786 == ledger r5902 (2, 8010719, 15000000) (key/legal/sc identical) -- zero conflict
+AUDIT_OK 89: A5 node-exact third: 14161 r5786 == ledger r5902 (2, 9523143, 15000000, 'identical')
+AUDIT_OK 90: A5 node-exact gate: 14171 r2742 == ledger r1280 (2, 3829414, 15000000) (key/legal/sc identical) -- zero conflict
+AUDIT_OK 91: A5 node-exact third: 14171 r2742 == ledger r1280 (2, 4316276, 15000000, 'identical')
+AUDIT_OK 92: A5 node-exact gate: 34197 r3054 == ledger r1174 (2, 2853238, 15000000) (key/legal/sc identical) -- zero conflict
+AUDIT_OK 93: A5 node-exact third: 34197 r3054 == ledger r1174 (2, 3244254, 15000000, 'identical')
+AUDIT_OK 94: A5 node-exact gate: 34197 r3013 == ledger r659 (1, 6674221, 15000000) (key/legal/sc identical) -- zero conflict
+AUDIT_OK 95: A5 node-exact third: 34197 r3013 == ledger r659 (1, 7828962, 15000000, 'identical')
+AUDIT_OK 96: A5 node-exact gate: 34197 r3014 == ledger r696 (1, 10959714, 15000000) (key/legal/sc identical) -- zero conflict
+AUDIT_OK 97: A5 node-exact third: 34197 r3014 == ledger r696 (1, 13066851, 15000000, 'identical')
+AUDIT_OK 98: A5 ledgered r3013: verdict-only baseline row (sc 34197, verdict 1 == census gate 1, no third in ledger, source 143rd-asm-16513) -- NOT re-assembled, no double count
+AUDIT_OK 99: A5 ledgered r3014: verdict-only baseline row (sc 34197, verdict 1 == census gate 1, no third in ledger, source 143rd-asm-16513) -- NOT re-assembled, no double count
+AUDIT_OK 100: A5 key 1152921504607895584:66 (14161 r5755): 1 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 101: A5 key 1152921504606847008:67108930 (14161 r5786): 1 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 102: A5 key 1152921504606847008:65602 (14161 r5791): 0 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 103: A5 key 1152921504606847008:70368744177730 (14161 r5793): 0 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 104: A5 key 1152921504606847008:68719476802 (14161 r5794): 0 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 105: A5 key 1152921504607895584:70368744177666 (14171 r2742): 1 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 106: A5 key 1152921504606847008:70368744177730 (14171 r2771): 0 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 107: A5 key 1152921504606847008:70368744243202 (14171 r2775): 0 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 108: A5 key 1152921504606847008:70437463654402 (14171 r2779): 0 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 109: A5 key 1152921505680592897:67108864 (34197 r3054): 1 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 110: A5 key 1153202980657299457:67108864 (34197 r3013): 2 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 111: A5 key 1152921505680588801:67109120 (34197 r3014): 2 ledger row(s) as expected (no intra-ledger conflict surface)
+AUDIT_OK 112: A6 kit4 node-exact: 14161 r5791 == 0900z kit results-gate-14165.csv r5844 (key/legal/gate/third identical) -- zero conflict
+AUDIT_OK 113: A6 kit4 node-exact: 14161 r5794 == 0900z kit results-gate-14170.csv r5960 (key/legal/gate/third identical) -- zero conflict
+AUDIT_OK 114: A6 kit4 node-exact: 14171 r2775 == 0900z kit results-gate-14165.csv r5851 (key/legal/gate/third identical) -- zero conflict
+AUDIT_OK 115: A6 kit4 node-exact: 14171 r2779 == 0900z kit results-gate-14170.csv r5969 (key/legal/gate/third identical) -- zero conflict
+AUDIT_OK 116: A6 supplC: r5786==r5902 key/legal pin (1152921504606847008:67108930, legal 104)
+AUDIT_OK 117: A6 supplC: r5786==r5902 FULLY-VERIFIED (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+AUDIT_OK 118: A6 supplC: r2771==r5793 key/legal pin (1152921504606847008:70368744177730, legal 98)
+AUDIT_OK 119: A6 supplC: r2771==r5793 FULLY-VERIFIED (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+AUDIT_OK 120: A6 supplC: r1280==r2742 key/legal pin (1152921504607895584:70368744177666, legal 84)
+AUDIT_OK 121: A6 supplC: r1280==r2742 FULLY-VERIFIED (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+AUDIT_OK 122: A6 supplC: r1174==r3054 key/legal pin (1152921505680592897:67108864, legal 84)
+AUDIT_OK 123: A6 supplC: r1174==r3054 FULLY-VERIFIED (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+AUDIT_OK 124: A6 supplC: r659==r3013 key/legal pin (1153202980657299457:67108864, legal 82)
+AUDIT_OK 125: A6 supplC: r659==r3013 FULLY-VERIFIED (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+AUDIT_OK 126: A6 supplC extract: SUPPC_OK=208 SUPPC_BAD=0
+AUDIT_OK 127: A6 vdc1.sh worklist-row pin: r5844 483900,...,65602,104 (key+legal for 14161 r5791 via partner)
+AUDIT_OK 128: A6 vdc4.sh worklist-row pin: r5851 483944,...,70368744243202,98 (key+legal for 14171 r2775 via partner)
+AUDIT_OK 129: A6 r5960 prereg-confirm: OK  C4a lane log has START r5960 | 09:40:31 START r5960 ke... (key/legal for 14161 r5794 via partner r5960)
+AUDIT_OK 130: A6 r5960 prereg-confirm: OK  C3a r5960.done == r5794.done (partner, 14161 lane)... (key/legal for 14161 r5794 via partner r5960)
+AUDIT_OK 131: A6 r5960 prereg-confirm: CONFIRM_OK=7 BAD=0... (key/legal for 14161 r5794 via partner r5960)
+AUDIT_OK 132: A6 r5960 prereg-confirm: run1 == run2 byte-identical (published 2-run determinism, MANIFEST-sha256 38a9954c...)
+AUDIT_OK 133: A6 r5969-confirmed README: key 1152921504606847008:70437463654402 legal 100 pin (key+legal for 14171 r2779 via partner)
+AUDIT_OK 134: A6 prereg: r5969 key=1152921504606847008:70437463654402 partners=[2779]...
+AUDIT_OK 135: A6 prereg: OK  E3 r2779.done byte-match | '2 7147849 15000000'...
+AUDIT_OK 136: A6 prereg: OK  E3 r2779.third.done byte-match | '2 8417208 15000000 pai...
+AUDIT_OK 137: A7 intra-kit pair: 14171 r2771 == 14161 r5793 key/gate/third node-exact identical (both sides assembled in this kit; supplC FULLY-VERIFIED)
+AUDIT_OK 138: A7 wrote output/results-gate-14161.csv (5 rows, standard schema)
+AUDIT_OK 139: A7 wrote output/results-gate-14171.csv (4 rows, standard schema)
+AUDIT_OK 140: A7 wrote output/results-gate-34197.csv (1 rows, standard schema)
+AUDIT_OK 141: A7 wrote output/row-evidence.txt (10 assembled rows + 2 already-ledgered 34197 rows for the record)
+AUDIT_OK 142: A7 wrote output/not-assemblable-disclosure.txt
+AUDIT_OK 143: A7 15601 disclosure machine check: closed-groups rows in tile r2780-r2835 = 0 (nothing assemblable)
+AUDIT_OK 144: A7 class-health projection: class 14161 2/58 (1W/1L, base==now) -> 7/58 (4W/3L), status win_hit -> win_hit
+AUDIT_OK 145: A7 class-health projection: class 14171 2/56 (2W/0L, base==now) -> 6/56 (4W/2L), status win_hit -> win_hit
+AUDIT_OK 146: A7 class-health projection: class 34197 2/56 (2W/0L, base==now) -> 3/56 (2W/1L), status win_hit -> win_hit
+SUMMARY: audits 146 PASS / 0 FAIL; assembled rows 10; projection 14161 7/58 (4W/3L), 14171 6/56 (4W/2L), 34197 3/56 (2W/1L), win_hit stays
