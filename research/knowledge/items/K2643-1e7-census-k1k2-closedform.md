@@ -1,6 +1,6 @@
 ---
 id: K2643
-title: "10⁷ 全クラスセンサス（(★) 直接検査 0/694,874・修正予想 10⁷ 再確認・nm=4 の発見で (★★) 否定・pos ≤ 2 で (P3) 提起）+ 定理 S6（k=1 閉形式・全称）+ 定理 S10a/S10b（k=2 rung パラメータ化と W 閉形式・全称）+ 定理 D2（k=2 の D・全称機械証明・2240z 確定）+ k=2 族 (★) 走査 p ≤ 10⁷（m 非有界・0 違反）+ 52,284 個の明示的無限 failure 族"
+title: "10⁷ 全クラスセンサス（(★) 直接検査 0/694,874・修正予想 10⁷ 再確認・nm=4 の発見で (★★) 否定・pos ≤ 2 で (P3) 提起）+ 定理 S6（k=1 閉形式・全称）+ 定理 S10a/S10b（k=2 rung パラメータ化と W 閉形式・全称）+ 定理 D2（k=2 の D・全称機械証明・2240z 確定）+ 定理 S10f（(★) の k=2 全称化・2240z 確定）+ k=2 族 (★) 走査 p ≤ 10⁷（m 非有界・0 違反）+ 52,284 個の明示的無限 failure 族"
 kind: theorem
 status: proved
 topics:
@@ -13,6 +13,7 @@ aliases:
 - THEOREM S6 (universal, hand proof + machine check): |B| = 6 iff m = p*u (p = A^2+B^2 prime 1 mod 4, u a 3-mod-4-smooth odd number). Exact closed forms W = u*max(2A^2, 4AB), D = u*(4AB + 2A^2 - 2B^2); gap = 2uB(2A-B) if A >= 2B else 2u(A^2-B^2); w2 iff A odd and A >= 2B; W/2 is NEVER a rung height (the (star) conjecture holds universally for k=1); k=1 classes never fail; k=1 w2 gap >= 32; k=1 gap not in {8,10,12}; nm = 2B^2u for A >= 2B with W/2 equidistant (B^2u) from both rung heights. Machine-verified: 4607 classes at m <= 20000 (independent Python reimplementation) and 2,148,281 classes at m <= 1e7 (0 mismatches)
 - THEOREM S10a/S10b (universal, hand proof + machine check): |B| = 10 iff m = p^2*u. Rungs: x = 0 (height M = p^2 u), x1 = 2ABpu (height h1 = (A^2-B^2)pu), x2 = 4AB(A^2-B^2)u (height h2 = |A^4-6A^2B^2+B^4|u). W = min of 8 explicit candidates C1..C9 (proof.md witness table; domination by subset-type case analysis, machine-cross-checked: 241 classes m <= 20000, 50 independent brute at p <= 3.1e5 / m <= 2.8e12, per-subset domination 658 units x 252 subsets, 0 failures)
 - THEOREM D2 (universal, machine proof, 2240z): for k=2, D = min(delta1, delta2) with delta1 = max(x1-h1, x2-h2) + max(M, x1+h1, x2+h2) and delta2 = 2*max(M, x2+h2). Proof: univariate reduction to t = A/B (all rotated coordinates = quartic polys x u*B^4), exact Sturm root isolation of all 183 atom polynomials, complete cell enumeration of (1, 1+sqrt2) and (1+sqrt2, inf) (31 + 34 rational samples + exact rational root t=2; boundary 1+sqrt2 separated by gcd root-identity), all 252 5-subset domination + witness upper bounds verified on every cell. Lemma L1 (delta > M on each region) analytic via delta-M = -2(t^2-1)(t^2-2t-1) (Rminus) / 4t(t^2-2t-1) (Rplus), coefficient identities machine-checked. Independent leg: d2xcheck.py, 658 units (p<=5000, u in {1,3}), coordinate identities + domination + witnesses + brute D == min(delta1,delta2), 0 failures. Consequence: the k=2 family 'no gap<=2 threat (p<=1e7, m unbounded)' claim is now unconditional
+- THEOREM S10f (universal, machine proof, 2240z): for every k=2 class, W is not in {2M, 2h1, 2h2}, i.e. W/2 is never a rung height ((star) holds universally for k=2, no bound on p, any u). Proof: W != 2M by hand lemma (M-x1=(t^2+1)(t-1)^2, M-x2=(t^2-2t-1)^2, M-h1=2t^2+2, M-h2=2(t^2-1)^2 (Rminus) / 8t^2 (Rplus), coefficient identities machine-checked, C1 < 2M); W != 2h1, 2h2 by expanding the 8 S10b candidates into 26 element expressions and deciding the violation condition as a Boolean combination of signs of atoms D_{e,k} = e - 2h_k (50 atoms per region, 2 identically zero, 19 regular polynomials per region) via exact Sturm root isolation + complete cell enumeration (Rminus 12 samples, Rplus 10 samples; all 19 polynomials have ZERO rational roots in (1, inf) by the rational root theorem, so no violation at rational breakpoints and none on any open cell). Independent legs: starxcheck.py 32,495 integer units 0 failures; starcheck_grid.py 83,334 Farey points 0 dangerous; scan_star.py 456,137 pairs (A<=1500, prime and composite p) 0 dangerous; deterministic byte-identical. Corollary (with Theorem T, K2634): the modified conjecture (w2 implies gap >= 4) is now universal for the k=2 family (m = p^2 u, ALL primes p, all u); combined with S6 (k=1), universal for the m = p*u and m = p^2 u families. S10d-2's finite scan and S10d-1's hand proof are subsumed
 - k=2 FAMILY (star) SCAN (finite, decisive, u-unbounded coverage): for all (A,B) with p = A^2+B^2 prime <= 1e7 (217,866 primes, 29,272 w2 units): 0 (star) violations. Since W/2-in-heights and w2 are u-independent (all quantities u-homogeneous), this covers ALL k=2 classes with p <= 1e7 at UNBOUNDED m. Additionally the (star) property is UNIVERSALLY PROVED for k=2 classes whose W-winner is an M+h_i type candidate (C1/C2/C3/C8/C9): 2h_j = M + h_i reduces to 2t^2-5t+1 = 0 or s^2-sr+2r^2 = 0, both with non-square discriminants 17 and -7
 - 52,284 EXPLICIT INFINITE FAILURE FAMILIES (new; rigorous, independent of D2): 52,284 (A,B) pairs with p <= 1e7 have gap1 = min(delta1,delta2) - W1 = 0, which forces D = W by the proved delta upper bounds plus R0 (D >= W). By u-scaling, m = p^2*u FAILS (W = D) for every odd 3-mod-4-smooth u. Examples: (6,1,37): m = 37^2*u with W = D = 1680u (m = 1369, 4107 confirmed directly in the census), (10,1,101): 7920u, (13,2,173): 34320u. All have W = 0 mod 8, consistent with K2623's necessary condition. Mechanism: C4 = 2*max(x1,x2) wins W and delta1 drops to the same value
 - 1e7 CENSUS (finite, decisive): 3,756,630 classes, 694,874 w2. (star) direct test 0 violations (500x the 1900z range); modified conjecture (w2 => gap >= 4) holds at 1e7 (10x the 1530z range); gap = 8 still only {425, 1105, 15665}; gap = 4 only m = 7125677 (independent reproduction of the known family-A first counterexample from 1330z, NOT a new discovery); nm = 4 EXISTS (m = 1825, 438005, 4750633), refuting the (star-star) guess that nm >= 8: W/2 can come within distance 2 of a rung height; pos = #{heights < W/2} in {0,1,2} for ALL w2 classes (0: 29,598 / 1: 594,718 / 2: 70,558) -> CONJECTURE (P3): W/2 <= h_(2) (third-smallest rung height); failure classes 181,968, ALL with W = 0 mod 8 (K2623 verified at 1e7); gapMod8w2 all even {0:563791, 2:38103, 4:55505, 6:37475}; rung-height avg-collisions in 2,683 w2 classes, never at W/2
@@ -76,6 +77,21 @@ artifacts:
 - path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/outputs/d2verify-universal.log
   role: data
   note: 追記2: D2 全称証明の実行ログ（両領域 PASS・L1 チェック・交差検証・タイト型 8 確定）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/starverify.py
+  role: proof
+  note: 追記3: S10f 全称機械証明本体（26 要素式展開・原子 D=e-2h_k・Sturm・セル完全列挙・W<2M 恒等式検証）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/starxcheck.py
+  role: verification
+  note: 追記3: S10f 整数算術交差検証（32,495 ユニット・0 失敗）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/starcheck_grid.py
+  role: verification
+  note: 追記3: S10f Farey グリッド直接評価（83,334 点・危険 0）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/scripts/scan_star.py
+  role: verification
+  note: 追記3: S10f 整数全走査（A<=1500・456,137 組・素数/合成数 p 両方・危険 0）
+- path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/outputs/starverify-universal.log
+  role: data
+  note: 追記3: S10f 全称証明の実行ログ（両領域 PASS・有理根 0・3 交差検証）
 - path: research/log/2026-12-18-1e7-census-k1k2-closedform-2100z.md
   role: log
   note: セッション記録（s11 高速レーン・検証プロトコル・次回レジューム・2240z 追記）
@@ -106,6 +122,13 @@ artifacts:
    D = min(δ1, δ2)。t = A/B 一変数還元 + 全 183 原子多項式の厳密 Sturm 根分離 +
    セル完全列挙（R⁻ 31 点・R⁺ 34 点・有理根 t = 2・境界 1+√2 は gcd 分離）で
    252 部分集合支配・witness 上界を全セル検証。独立 658 ユニット整數交差検証 0 失敗。
+7. **定理 S10f**（全称・機械証明・2026-12-18 2240z 追記 3）: すべての k=2 クラスで
+   W ∉ {2M, 2h₁, 2h₂}（(★) の k=2 全称化・p 上限なし）。手補題（W < 2M・
+   4 恒等式機械検証）+ 26 要素式展開の原子 D_{e,k} = e − 2h_k の符号決定
+   （Sturm + セル完全列挙・R⁻ 12 点・R⁺ 10 点・全 19 多項式は (1,∞) に有理根 0）。
+   独立検証 3 本（32,495 整数ユニット・Farey 83,334 点・456,137 組）0 失敗。
+   系: 定理 T（K2634）と合成し修正予想「w2 ⟹ gap ≥ 4」が k=2 族で全称成立
+   （S6 と合わせ m = p·u・m = p²u 族で全称確定・p ≤ 10⁷ 上限消滅）。
 
 ## 対象範囲
 
@@ -134,6 +157,11 @@ D2: 全称機械証明（d2verify.py・Sturm セル完全列挙・追記 2）+ 6
   （δ 上界 + R0 で十分）。D2 の機械証明は決定的厳密有理数演算だが
   Lean 等での形式化は未実施（セル被覆の健全性条件は d2verify.py 内で
   全件チェック実装済み）。
+- 【2026-12-18 2240z 追記 3】S10f で (★) の k=2 部分が全称確定し、
+  修正予想は m = p·u・m = p²u 族で全称成立（定理 T との合成・p 上限なし）。
+  (★) の残りは k ≥ 3 のみ。(P3) は予想のまま。S10f の機械証明も
+  Lean 形式化未実施（W ≠ 2h_k は有理 t に対する主張・実数 t では
+  無理点で W = 2h_k となり得る）。
 - (★) 全体・(P3) は予想（10⁷ 直接 + k=1 全称 + k=2 部分全称の支持）。
 - センサスの nmHist は公開ファイルで nm/4 ≤ 64 + テール統計に短縮
   （完全版は merged-summary.json から再生成可）。
@@ -177,8 +205,38 @@ k2dverify.py 5000 再実行（出版ログと byte-identical）で 8 型が正�
   (c) witness 上界 (d) brute D = min(δ1,δ2) を 0 失敗で確認。
   k2dverify.py 5000 再実行は出版ログと byte-identical。
 - **系**: k=2 族「gap ≤ 2 脅威 0 件（p ≤ 10⁷・m 非有界）」が非条件付きに。
-  k=2 の (★) 全称化に残るのは危険型（C5a/C5c 勝者）の Diophantine 不可能性のみ。
+  （追記 3 の S10f で危険型の Diophantine 不可能性も閉鎖され、
+  (★) の k=2 全称化が完成・p 上限消滅。）
 - アーティファクト: `scripts/poly.py`・`scripts/d2verify.py`・
   `scripts/d2xcheck.py`・`outputs/d2verify-universal.log`（kit に追加）。
+- 開示: check.py/build.py 未実施（repo checkout なし・慣例開示）・
+  verdicts 不消費・11×11 空盤 UNKNOWN 不変。
+
+## 追記 3（2026-12-18 高速レーン 2240z）: 定理 S10f（(★) の k=2 全称化）
+
+**すべての k=2 クラスで W ∉ {2M, 2h₁, 2h₂}**（(★) の k=2 全称確定・
+機械証明・kit proof.md Addendum 3・scripts/starverify.py）。
+
+- **W ≠ 2M（手補題）**: M − x₁ = (t²+1)(t−1)²、M − x₂ = (t²−2t−1)²、
+  M − h₁ = 2t²+2、M − h₂ = 2(t²−1)²（R⁻）/ 8t²（R⁺）（係数恒等式は
+  機械検証）⟹ C1 < 2M ⟹ W < 2M（すべての実数 t > 1）。
+- **W ≠ 2h₁, 2h₂（セル完全列挙）**: S10b の 8 候補を 26 要素式へ展開し、
+  違反条件を原子 D_{e,k} = e − 2h_k の符号の Boolean 組み合わせとして決定。
+  各領域 50 原子（恒等的にゼロ 2 個・正則 19 多項式）を厳密 Sturm 根分離 +
+  gcd クラスタリング + 境界 1+√2 分離 + セル完全列挙（R⁻ 12 点・R⁺ 10 点）
+  で全セル不成立。**全 19 多項式は (1, ∞) に有理根を 1 つも持たない**
+  （有理根定理・完全列挙）ため有理ブレークポイントでも違反なし。
+  D2 と同一機械（poly.py/d2verify.py）を流用。
+- **独立検証 3 本**: starxcheck.py（A ≤ 400・32,495 整数ユニット・
+  p 素性不要・座標恒等式/候補 max/W/違反式 0 失敗）・starcheck_grid.py
+  （Farey 83,334 点・直接厳密評価・危険 0）・scan_star.py（A ≤ 1500・
+  456,137 組・素数 p と合成数 p の両方・危険 0）。決定性 byte-identical。
+- **系（定理 T（K2634）との合成）**: 修正予想「w2 ⟹ gap ≥ 4」が k=2 族
+  （m = p²u・すべての p・u）で全称成立。S6 と合わせ m = p·u 族・
+  m = p²u 族で全称確定。S10d-2（p ≤ 10⁷ 走査）と S10d-1（手証明）は
+  本定理に帰着され、k=2 の (★) 全称化が完成。
+- アーティファクト: `scripts/starverify.py`・`scripts/starxcheck.py`・
+  `scripts/starcheck_grid.py`・`scripts/scan_star.py`・
+  `outputs/starverify-universal.log`（kit に追加）。
 - 開示: check.py/build.py 未実施（repo checkout なし・慣例開示）・
   verdicts 不消費・11×11 空盤 UNKNOWN 不変。
