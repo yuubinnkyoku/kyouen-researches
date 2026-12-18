@@ -49,3 +49,28 @@ not run (no repo checkout; convention disclosure). PC unreachable
 3. Remaining unmeasured rows of completed lanes still need a
    rows-facts publication from a mount-access session; INDET 26
    cap-raises likewise need mount.
+
+## Addendum (same session): source-set exhaustiveness audit
+
+GitHub code search for the results-gate header (extension:csv, 77
+hits) cross-checked against the 67 consumed sources:
+
+- 68 results-gate CSVs on main = 67 consumed + 1 dryrun strict-
+  subset copy (43/43 rows inside the 185th harvest 14102 source,
+  0 diffs) -- exclusion validated.
+- 9 non-gate header-compatible CSVs audited row-by-row against the
+  published ledger: all rows already consolidated; 7 fully
+  value-consistent; the 131st premeasure copies show benign
+  INDET-at-30M -> WIN escalation history.
+- Finding: the 133rd-host thirdimpl-60m WIN evidence for rows
+  660/695 (results-hardrows-660-695.csv, pair=identical) is not
+  reflected in the ledger third columns (two_impl 0 for both rows;
+  consuming it would make two_impl 2,413 -> 2,415, no verdict or
+  class-status change). Documented in the kit
+  (output/source-set-exhaustiveness.txt) as a future standard-schema
+  assembly candidate; its verdict column is third-impl results and
+  must be assembled into third_* fields only.
+
+Audit output published as
+n11-ledger-1200z-independent-xcheck-20261218/output/
+source-set-exhaustiveness.txt (MANIFEST updated).
