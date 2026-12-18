@@ -509,3 +509,119 @@ m = 25 で δ=4（W=40 ≡ 0 mod 4）、m = 65 で δ=0（W=60 ≡ 0 mod 4・
   「存在するが δ ≥ 8 で無害」へ修正。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。実行環境は scheduled task（PC 非到達）。
+
+## 10. 追補 5（addendum-5・1800Z）: 補題 W2y・補題 E2・edge チャネルの完全ケース分解
+
+本節は edge 構成（2 垂直対 + シングル）の脅威を**完全にパラメタ化**する。
+gap-8 予想（W ≡ 2 mod 4 ⟹ D ≥ W+8）に対する edge チャネルの寄与は、
+以下の 4 ケースのいずれかに帰着し、各ケースの δ が閉公式で与えられる。
+
+### 10.1 補題 W2y（in-zone 構成の y 支配・全称・初等）
+
+**補題 W2y**: W ≡ 2 mod 4 のクラスで span ≤ W+6 を満たす 5 点部分集合は
+span = range_y > range_x、かつ range_y ≡ 2 mod 4 を満たす。
+
+証明: span ≥ W（W の定義）と span ≤ W+6 より span ∈ {W, W+2, W+4, W+6}、
+いずれも ≡ 2 mod 4。一方 B の点はすべて x ≡ 0 mod 4（K2623 補題 0）なので
+range_x ≡ 0 mod 4。span = max(range_x, range_y) が ≡ 2 mod 4 であるには
+range_y > range_x かつ span = range_y が強制される（range_x = range_y は
+合同性から不可能）。∎
+
+機械検証: 追補 4 の完全脅威ゾーン（20k・全タイプ 2840 構成）および本追補の
+再列挙（edge 160 構成）で span = range_y・range_y ≡ 2 mod 4・0 違反。
+
+### 10.2 補題 E2（deep シングルの δ 公式・全称・初等）
+
+**設定**: edge 構成の 2 rung を x = p, q（高さ h_p, h_q > 0）、シングルを
+(s_x, s_y)、b = |s_y| とする。rung の u/v 区間 [x−h, x+h] が他方を含むとき
+**包含 rung** (c, H)（H = max(h_p, h_q)、|p−c| + h ≤ H）という。
+包含が成立しないものを **X (CROSS)** という（このとき 2 区間の u/v 範囲は
+max−min = |p−q| + h_p + h_q・両 rung から）。
+
+**補題 E2**: 包含 rung (c, H) を持ち、シングルが deep（b > H）で、
+span = range_y（w2 クラスの in-zone では補題 W2y により自動的）なら
+$$\mathrm{span\_rot} = b + H + |s_x - c|, \qquad \delta = |s_x - c|.$$
+
+証明: range_y = b + H（max y = H > h、min y = −b）。ペアの u/v 値は
+[c−H, c+H] に全て入る（包含）のでペアのみの range_u = range_v = 2H。
+y 鏡映（u ↔ v・span_rot 不変）で s_y = −b と仮定でき、
+u_s − c = a + b、v_s − c = a − b（a = s_x − c）。
+- a ∈ (H−b, b−H): u_s 上・v_s 下にはみ出し range_u = a+b+H、
+  range_v = b−a+H → span_rot = b+H+|a|。
+- a ≥ b−H（> 0）: u_s 上はみ出し range_u = a+b+H、v_s 箱内
+  （range_v = 2H）または上はみ出し（range_v = a−b+2H < a+b+H）。
+  いずれも span_rot = a+b+H。
+- a ≤ H−b（< 0）: 対称的に span_rot = b−a+H。
+全ケースで span_rot = b + H + |a|、δ = span_rot − span = |a|。∎
+
+**系 E2′**: w2 クラスの in-zone edge 構成（包含・deep）は δ = |s_x−c| ≡ 0
+mod 4（s_x ≡ c ≡ 0 mod 4）で、δ ≠ 0（s_x = c ならシングルがペア点に一致
+し矛盾）。よって **δ ≥ 8 ⟺ シングルが包含 rung の隣接 rung にない**。
+脅威（δ ≤ 6）は δ = 4、すなわち |s_x − c| = 4 かつ span = b+H ≤ W+2
+（b+H ∈ {W, W+2}）に限る。
+
+### 10.3 残りケースの閉公式（S0・S+・X）
+
+シングルが shallow（b ≤ H）のとき range_y = 2H なので（w2 では補題 W2y で
+span = 2H）:
+
+- **S0（shallow・箱内）**: u_s, v_s ∈ [c−H, c+H] ⟺ ダイヤ |s_x−c| + b ≤ H。
+  range_u = range_v = 2H → **span_rot = 2H、δ = 0**。
+  脅威 ⟺ 2H ≤ W+6（2H ≡ 2 mod 4 より 2H ∈ {W, W+4}。
+  2H = W は failure 構成）。
+- **S+（shallow・箱外）**: |s_x−c| + b > H。u_s または v_s が上にはみ出し
+  **span_rot = |s_x−c| + b + H、δ = |s_x−c| + b − H**（w2）。
+  脅威 ⟺ |s_x−c| + b ∈ (H, H+6] かつ 2H ≤ W+6。
+- **X（CROSS）**: span_rot ≥ |p−q| + h_p + h_q（ペアのみの下界）。
+  脅威には |p−q| + h_p + h_q ≤ span + 6 が必要。
+
+以上より、**w2 クラスで edge チャネルが脅威になる条件は 4 つの明示的な
+Diophantine 条件 (D) |s_x−c| = 4 ∧ b+H ∈ {W, W+2}、(S0) 2H ∈ {W, W+4}、
+(S+) |s_x−c|+b ∈ (H, H+6] ∧ 2H ∈ {W, W+2, W+4}、(X) 上記下界 ≤ W+6
+に完全に帰着**した（Diophantine 排除は open・§10.5）。
+
+### 10.4 機械検証（`scripts/a4_edge_e2_verify.py` → `outputs/a4-edge-e2.json`）
+
+- **(A) 20k 全数**: w2 クラス m ≤ 20000 の in-zone edge 構成 160 個は
+  **全てケース D（包含・deep・箱外）**・span = range_y（W2y）160/160・
+  δ = |s_x−c| 公式 160/160 厳密一致（E2）。min δ = 8（m=425）。
+- **(B) 20k 超サンプル**: (20000, 200000] 40 クラス + (200000, 10⁶] 20 クラス
+  （シード 20261218）の in-zone edge 構成 8 個、全てケース D・公式 8/8。
+- **(C) 広域ゾーン（span ≤ W+40・20k）**: X 264 個（min margin 8・m=29・
+  δ=24）、S0 8 個（全て m=425・margin 32）、**S+ 0 個**。
+  いずれのケースも in-zone（margin ≤ 6）には入らない。
+- **(D) W ≡ 0 mod 4 対照（m ≤ 2000）**: in-zone δ ≤ 6 edge 構成は 2 クラス
+  のみ: **m=5（W=8・ケース X・δ=4・span=W+2）** と
+  **m=1325（W=728・ケース D・|s_x−c|=4・δ=4・span=W）**。
+  m=1325 では構成 {(−1320,±115),(−1276,±357),(−1272,−371)} が
+  span = W の W-達成構成かつ span_rot = 732 = D（gap = 4）。
+  すなわち **ケース D の脅威条件 (|s_x−c| = 4) は W ≡ 0 mod 4 クラスで
+  実現する**。w2 では 10⁶ まで 0（追補 4 センサス）。
+- **(E) 全クラス公式検証（m ≤ 2000・zone W+40）**: X 下界 644/644
+  （tight 96）・S+ span_rot 公式 52/52・S0 span_rot = 2H 24/24・
+  D δ 公式 180/180（span = range_y のもの全て）・D 隣接 8 個すべて δ=4。
+
+### 10.5 残る open（edge チャネルの全称閉鎖に必要な排除）
+
+w2 クラスで edge チャネルを全称的に閉じるには、§10.3 の 4 条件を
+W ≡ 2 mod 4 の下で排除すればよい:
+- (D): b² − H² = 8(|c|−2)（隣接 rung・deep）で b+H = 2v ∈ {W, W+2}。
+  uv = 2(|c|−2)、v 奇数、u ≡ 4 mod 8 まで絞り込めたが W 側との衝突は open。
+- (S0): 2H = W（failure）または 2H = W+4 を含まないこと。
+- (S+): |s_x−c| + b ∈ (H, H+6]・2H ≤ W+6 を含まないこと。
+- (X): |p−q| + h_p + h_q ≤ W+6 を含まないこと。
+いずれも有限センサス（10⁶・脅威 0）と 20k 広域（X margin ≥ 8・S0 margin
+≥ 32・S+ 不在）で支持されるが、全称証明は open。
+m=1325（W ≡ 0）の実例は (D) の条件が W ≡ 0 で実現することを示し、
+**w2 仮定が edge チャネルでも本質的**であることを確定した。
+
+### 10.6 エピステミック状態（追補 5 時点）
+
+- 証明済み（全称・初等・手証明）: 補題 W2y・補題 E2・系 E2′（本追補）+
+  追補 4 以前の全定理（A1–A5・C1・T1・T2・M・M1・M2・P・G1・G2・E1・E1′・Q）。
+- 有限機械結果: §10.4 A–E（全て 0 違反）。m=1325 gap=4（W ≡ 0）は
+  §9.7 の反例リストへの追加（edge チャネル・in-zone・W-達成）。
+- open: §10.5 の 4 Diophantine 排除（edge チャネル全称閉鎖）・
+  arc/other チャネルの同種分解・gap-8 本体。
+- 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
+  （repo checkout なし・慣例開示）。実行環境は scheduled task（PC 非到達）。

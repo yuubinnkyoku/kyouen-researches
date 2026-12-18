@@ -25,6 +25,9 @@
 | 修正完全脅威ゾーン（追補 4・バグ開示後）: m ≤ 20000 で 2840 構成（出版 1358 は下界）・m ≤ 200000 で 31374・m ≤ 10⁶ で 165568、いずれも脅威 0。W/D 直接計算で 10⁶ まで gap ≥ 8（gap=8 は 425, 1105, 15665 のみ）・**w2 failure クラス 0** | 有限・決定的（完全列挙・総当たり交叉検証済み） | a4_lib |
 | 非隣接シングル edge 構成（span ≤ W+2）は**存在する**（m ≤ 10⁶ で 3235 クラス・12940 構成・全てシングル非隣接・min δ = 8・脅威 0）。Type E（隣接版）は完全列挙でも 10⁶ まで 0 | 有限・決定的（open item ① の決着: 存在するが無害） | E1′ |
 | double-top チャネル {(0,±m),(±a,y₁),(±b,y₂)}: 一般クラスには実在（m=25 δ=4・m=65 δ=0・いずれも W ≡ 0 mod 4）だが w2 gap クラスの脅威ゾーンには 10⁶ まで 0 | 有限・決定的（全称理論は open） | — |
+| **補題 W2y（追補 5）**: w2 クラスの in-zone 構成（span ≤ W+6）は span = range_y > range_x・range_y ≡ 2 mod 4（span ≡ 2 mod 4 と range_x ≡ 0 mod 4 から強制） | **proved**（全称・初等） | K2623 補題 0 |
+| **補題 E2（追補 5）**: edge 構成（包含 rung (c,H)・deep シングル b>H・span=range_y）は span_rot = b+H+|s_x−c|・**δ = \|s_x−c\|**。系 E2′: w2 in-zone では δ ≡ 0 mod 4・δ≠0・脅威は \|s_x−c\|=4 ∧ b+H ∈ {W,W+2} に限る | **proved**（全称・初等・場合分け） | W2y |
+| edge チャネルの完全ケース分解（追補 5）: 脅威は 4 Diophantine 条件 (D) \|s_x−c\|=4 ∧ b+H∈{W,W+2}、(S0) 2H∈{W,W+4}、(S+) \|s_x−c\|+b∈(H,H+6] ∧ 2H≤W+6、(X) \|p−q\|+h_p+h_q≤W+6 に完全帰着。in-zone w2 edge は 160/160 がケース D・δ=\|s_x−c\| 厳密一致（20k）+ サンプル 8/8。**m=1325（W≡0）は (D) を in-zone で実現（span=W・δ=4・gap=4）** → w2 仮定が edge チャネルでも本質的 | 分解は全称（手証明）・各条件の w2 排除は open・有限支持は 10⁶ | W2y, E2 |
 | gap-8 予想そのもの（$W \equiv 2 \pmod 4 \Rightarrow D \ge W + 8$） | **open**（K2623 から不変・有限検証は 10⁶ まで完了） | — |
 
 ## 何が新しいか
@@ -73,6 +76,8 @@ python3 a4_w2_census_200k.py       # w2 gap クラス W/D リスト（m<=200000�
 python3 a4_threatzone_complete_200k.py            # 完全脅威ゾーン m<=200000
 python3 a4_w2_census_1m.py         # W/D センサス m<=10^6（全クラス T1/D=2W チェック付き）、~40秒
 python3 a4_threatzone_complete_200k.py outputs/a4-w2-1000000.jsonl  # 完全脅威ゾーン m<=10^6
+# --- 追補 5 (addendum-5) ---
+python3 a4_edge_e2_verify.py      # 補題W2y/E2 検証 + edge 4ケース分解・公式検証・W0対照、~3分
 python3 census.py 20000       # センサス再生成（t1_census.py は census-*.json がなければ自力計算）
 ```
 
@@ -95,6 +100,7 @@ python3 census.py 20000       # センサス再生成（t1_census.py は census-
 - `scripts/a4_threatzone_complete_200k.py` → `outputs/a4-threatzone-{200000,1000000}.*`（200k/10⁶ 完全センサス・構成 JSONL/CSV はローカルのみ）
 - `scripts/a4_w2_census_1m.py` → `outputs/a4-w2-1000000.jsonl`（ローカルのみ）
 - `outputs/a4-corrected-census-summary.json` — 追補 4 全成果の集計（バグ開示・3 範囲の修正センサス・10⁶ W/D・非隣接 edge・double-top・δ≥8 反例・ローカルファイルの sha256）
+- `scripts/a4_edge_e2_verify.py` → `outputs/a4-edge-e2.json`（追補 5: W2y/E2 検証 160/160+8/8・広域ゾーン ケース別存在域・W≡0 対照 m=5/m=1325・全クラス公式検証 X 644/S+ 52/S0 24/D 180 全 ok）
 
 ## エピステミック状態（要約）
 
@@ -110,7 +116,11 @@ python3 census.py 20000       # センサス再生成（t1_census.py は census-
   w2 failure 0）。top-cluster 窄間は**命題 G2 で閉鎖**、
   $D \equiv 0 \bmod 8$ コセットの $T(B)$ 非 failure は**定理 T2 で解決済み**。
   象限構成は**定理 Q で全称排除**。
-- gap-8 予想本体・arc/other 理論・double-top の全称理論・w2 failure-free の
-  全称証明は open。
+- 追補 5（edge チャネル分解）: in-zone w2 edge 構成は全て δ = |s_x−c|（補題
+  E2・160/160+8/8 厳密一致）で脅威は 4 Diophantine 条件に完全帰着。
+  m=1325（W ≡ 0 mod 4・gap=4）は条件 (D) の in-zone 実例で、w2 仮定の
+  本質性を edge チャネルでも確定。arc/other の同種分解は open。
+- gap-8 予想本体・edge 4 条件の w2 排除・arc/other 理論・double-top の全称理論・
+  w2 failure-free の全称証明は open。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。実行環境は scheduled task（PC 非到達）。

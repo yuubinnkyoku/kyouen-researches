@@ -268,3 +268,46 @@ gap-8 の全称証明は W ≡ 2 mod 4 仮定を本質的に使う必要があ�
   kit/MANIFEST-sha256.txt 再生成
 - K2629（定理 Q・補題 M2・バグ開示・修正完全センサス 10⁶・
   非隣接 edge 存在・double-top 有限閉鎖）
+
+## 追補 5（1800Z）: 補題 W2y・補題 E2・edge チャネルの完全ケース分解・m=1325
+
+第 5 成果。追補 4 の「in-zone w2 edge 構成はすべて δ ≥ 8」観察を全称定理化し、
+edge チャネルの脅威条件を 4 つの明示的 Diophantine 条件に完全帰着した。
+
+### 成果 1: 補題 W2y（in-zone 構成の y 支配・全称・初等・手証明）
+
+w2 クラスの in-zone 構成（span ≤ W+6）は span ∈ {W,W+2,W+4,W+6} ≡ 2 mod 4、
+range_x ≡ 0 mod 4（K2623 補題 0）から span = range_y > range_x が強制。
+機械検証: in-zone w2 edge 160/160・全タイプ 2840 構成 0 違反。
+
+### 成果 2: 補題 E2（deep シングルの δ 公式・全称・初等・手証明）
+
+edge 構成（2 垂直対 + シングル）で rung の u/v 区間が包含（包含 rung
+(c, H)）しシングルが deep（b = |s_y| > H）のとき、span = range_y なら
+span_rot = b + H + |s_x − c|・**δ = |s_x − c|**。3 ケース場合分けで手証明。
+系 E2′: w2 in-zone では δ ≡ 0 mod 4・δ ≠ 0・脅威は |s_x−c| = 4 ∧
+b+H ∈ {W, W+2} に限る。これが追補 4 の「edge δ ≡ 0 mod 4・min δ = 8」
+観察の構造的理由。
+
+### 成果 3: 完全ケース分解（S0・S+・X の閉公式）
+
+shallow シングル（b ≤ H）では range_y = 2H で、S0（箱内）δ = 0・
+S+（箱外）δ = |s_x−c| + b − H・X（CROSS）span_rot ≥ |p−q| + h_p + h_q。
+w2 の edge チャネル脅威は (D)(S0)(S+)(X) の 4 Diophantine 条件に完全帰着。
+機械検証（a4_edge_e2_verify.py・違反 0）: (A) 20k in-zone edge 160/160
+ケース D・δ 公式厳密一致、(B) 10⁶ サンプル 8/8、(C) 広域 W+40: X margin
+≥ 8・S0 margin 32・S+ 0、(E) 全クラス公式 X 644/S+ 52/S0 24/D 180。
+
+### 成果 4: m=1325（W ≡ 0 mod 4）でケース D 脅威が in-zone に実現
+
+W ≡ 0 mod 4 対照（m ≤ 2000）で in-zone δ ≤ 6 edge 構成は m=5（X・δ=4）と
+**m=1325（W=728・D=732・gap=4・ケース D・|s_x−c|=4・span=W）** のみ。
+m=1325 の構成 {(−1320,±115),(−1276,±357),(−1272,−371)} は W-達成かつ
+span_rot = D = W+4 で、**脅威条件 (D) が W ≡ 0 クラスで実現することを示す**。
+w2 では 10⁶ まで 0・w2 仮定の本質性を edge チャネルでも確定。
+
+### 残る open
+
+4 Diophantine 条件の w2 排除（(D) は uv = 2(|c|−2)・v 奇数・u ≡ 4 mod 8
+まで絞り込み・W 側との衝突は open）。arc/other チャネルの同種分解。
+gap-8 本体。K2630 として knowledge へ昇格。
