@@ -93,6 +93,16 @@
   leaves=118,490,707,927・closed=1,556,370,126・nodes=444,073,166,405）。
   損失=snap6（01:46Z出版）からリセットまでの約2分のgrind分（~1pp未満）のみ。
   census/plan65再生成・gate再実行ののちworker 2本を再起動する。
+- 第7回push（01:57Z・復旧完了+進捗）: census（8df102ba…一致）・plan65（08ae539a…一致）再生成・
+  gate再実行byte-identical（リセット後2回目・第13レーン再々現）・
+  再partition（残り223葉→112/111）でworker 2本再開（01:56Z）。
+- 第8回push（02:12Z・進捗push 7）: **269412 doneCfrac 95.72%**（941 done slices・
+  doneC=1,878,067,641,438・pendC=83,893,027,242・**cyclic 0**・不変式OK・
+  leaves=125,971,999,984・closed=1,649,120,876・closedMultSum同値・nodes=471,460,236,319）。
+  復旧起点90.59%から+5.13pp（約15分）・実測~1.1e8 c/s（ビッグスライス帯・c~7.8e9が278s/枚）。
+  完走見積り: 残り4.27%に対し約10分（~02:21Z）。
+  出版: `output/inc12-269412.jsonl`（merged-r0時点に含まれないrecord 125件〔split 5・done 120〕・
+  sha256 `29fdbe9833a0e70961300ac35b6883eb8b928bd97fc12b6f4d7b1107c630178f`・inc11と素）。
 
 ## 出版形式
 
