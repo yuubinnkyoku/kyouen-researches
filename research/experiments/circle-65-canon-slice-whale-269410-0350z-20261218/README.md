@@ -8,7 +8,7 @@ claim時点の最新mainで主張状況を確認し、**whale rep 269410（k=2�
 - **269410は1645zレーン（第四レーン・2026-12-17）が15.40%**（第4回push 18:21Z・51 done・closed=254,080,725）
 **を最後に終了**（以降のcommitなし・recordは1645z kitに丸ごと出版済みのため損失ゼロ）。
 - 他レーンと重ならない: 269414（0110zレーン稼働中・78.51%超）・269416（0110zレーンclaim済み）・
-  269466（本レーン稼働中・30.81%）・269468（0220zレーン稼働中・56.62%超・cluster 3）・
+  269466（本レーン稼働中・33.46%）・269468（0220zレーン稼働中・56.62%超・cluster 3）・
   96597/96599/96603/269412完走済み。
 - thresh 1e10（1645zレーンと同一）。
 
@@ -49,7 +49,15 @@ K2596 addendum（e34011b3）のとおり、269412完走recordのDP-type部分集
 
 ## 進捗（progress pushごとに更新）
 
-- 第1回push（claim・04:39Z）: 再構築・交叉検証完了・worker起動直後。15.40%起点。
+- 第1回push（claim・6f03f7ff・04:39Z）: 再構築・交叉検証完了・worker起動直後。15.40%起点。
+  phase A全木は12分割（output/phaseA-269410-part1..12.jsonl・行境界・REASSEMBLE-IDENTICAL済み・
+  全体sha256 ef5df850…）で出版。**04:44Zにmainからの読み戻しで全12 part byte一致を検証済み**。
+- 第2回push（04:47Z環境リセット復旧・本commit）: **04:47Zにsandbox環境リセット**
+  （work dir消失・worker 2本死亡・損失=claim以降約10分のgrind窓のみ・証明recordの損失ゼロ）。
+  **公刊blobから全復元**（engine df9bf461…・census 8df102ba…再生成・plan65 08ae539a…・
+  1645z seed ad1cea1f…・本kit phaseA ef5df850…・全sha256公刊値一致）。merge-dedup 1,254 records・
+  progress65 **15.40%全桁一致**（51 done・cyclic 0・不変式OK）で復帰。
+  partition 977葉→489/488・worker 2本再起動（04:56Z・本レーン合計4プロセス）。
 
 ## 出版形式
 

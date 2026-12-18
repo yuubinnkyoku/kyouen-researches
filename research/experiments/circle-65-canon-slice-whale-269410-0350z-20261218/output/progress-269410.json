@@ -15,6 +15,6 @@
  "cyclic": "0",
  "nodes": "59971194155",
  "lane": "0350z",
- "ts": "2026-12-18T04:38Z",
- "note": "recovery base point = 1645z final published progress exactly (15.40%, zero loss: 1645z published its record file whole, no truncation). Resume base = 1645z whale-269410.jsonl + phaseA-269410.jsonl merged (1254 records, dedupIdentical 475, splitMismatch 0, doneConflict 0). Pending c>0 leaves: 977 -> 2 workers 489/488."
+ "ts": "2026-12-18T04:56Z",
+ "note": "recovery base after 04:47Z sandbox reset. Identical to claim state (15.40%) in all digits: full chain rebuilt from published blobs (1645z seed + this kit phaseA, all sha256 verified), zero record loss. Lost window = ~10 min of grind (04:37-04:47Z), to be recovered by re-grind. Workers restarted 04:56Z (partition 977 pending c>0 leaves -> 489/488)."
 }
