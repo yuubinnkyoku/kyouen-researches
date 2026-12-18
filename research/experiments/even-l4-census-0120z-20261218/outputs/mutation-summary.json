@@ -1,0 +1,70 @@
+{
+ "grid": "QMAX=16 MMAX=20000",
+ "baseline": {
+  "classes": 2080,
+  "l4even": [
+   1168,
+   0,
+   2
+  ],
+  "l4v2m1": [
+   912,
+   0,
+   3
+  ],
+  "e2pointSetMatch": [
+   1168,
+   1168
+  ],
+  "l3pFails": 0,
+  "sanityFails": 0,
+  "nEqFirst": 20
+ },
+ "MUT_A_ncut5_plus1": {
+  "classes": 2080,
+  "l4even": [
+   1168,
+   0,
+   4
+  ],
+  "l4v2m1": [
+   912,
+   0,
+   5
+  ],
+  "e2pointSetMatch": [
+   1168,
+   1168
+  ],
+  "l3pFails": 116,
+  "sanityFails": 0,
+  "nEqFirst": 0,
+  "killed": true,
+  "kill_evidence": "minSlack 2->4 / 3->5, nEqFirst 20->0, L3p fails 0->116 (ncut5(D)=ndPart/2+1 broken by the +1)"
+ },
+ "MUT_B_split_parity_flip": {
+  "killed": "internal E2 integrality invariant threw at first odd-M class (q=4, M=325): flipped parity makes (Px-Py)/2 non-integer -> crash before any output written"
+ },
+ "MUT_C_drop_primitivity": {
+  "classes": 2742,
+  "l4even": [
+   1548,
+   6,
+   -1
+  ],
+  "l4v2m1": [
+   1194,
+   6,
+   -2
+  ],
+  "e2pointSetMatch": [
+   1548,
+   1548
+  ],
+  "l3pFails": 0,
+  "sanityFails": 259,
+  "nEqFirst": 38,
+  "killed": true,
+  "kill_evidence": "classes 2080->2742, L4 violations 0->12 (6 odd-M minSlack -1 + 6 v2=1 minSlack -2), sanity fails 0->259 (n<first), e2 imgPrimFails 0->760"
+ }
+}
