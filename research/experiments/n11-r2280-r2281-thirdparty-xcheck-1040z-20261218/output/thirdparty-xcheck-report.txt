@@ -1,0 +1,10 @@
+PASS P0 raw sha256 vs evidence-kit MANIFEST :: 12 raws checked, bad=[]
+PASS P1 r2280 third A/B pair @60M (pair-identical, WIN, nodes 30,786,090, key/legal) :: A=1/30786090 B=1/30786090 pair_id=True
+PASS P2 r2280 ledger row (gate join 30M WIN 25,791,918 + third raw values + two_impl=1) :: ledger=['1729945206863696384', '0', '94', '4137', '1', 'WIN', '30000000', '25791918', '1', '30786090', '60000000', 'pair-identical', '1']
+PASS P3 r2281 gate 4-pass @60M node-exact (WIN, nodes 30,929,258, legal 96, key) :: results={1,1,1,1} nodes={30929258,30929258,30929258,30929258}
+PASS P4 r2281 third A/B pair @60M (pair-identical, WIN, nodes 36,424,190) :: A=1/36424190 B=1/36424190 pair_id=True
+PASS P5 r2281 esc.done corroboration (result/nodes/cap) :: done=1 30929258 60000000 esc
+PASS P6 r2281 esc.log 4 passes (legal,is_or,budget,result,nodes) :: n=4 uniq={'96,0,60000000,1,30929258'}
+PASS P7 r2281 ledger row == raw-derived (gate+third+two_impl=1) :: ledger=['1729945206863695876', '0', '96', '4137', '1', 'WIN', '60000000', '30929258', '1', '36424190', '60000000', 'pair-identical', '1']
+
+TOTAL PASS: 8 PASS / 0 FAIL

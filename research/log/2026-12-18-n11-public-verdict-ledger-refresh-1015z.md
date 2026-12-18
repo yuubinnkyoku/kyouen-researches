@@ -110,6 +110,27 @@ adjudication は chain-owner のみ。check.py / build.py 未実施
   失敗した初回実行は実験事実として記録。
 - kit `research/experiments/n11-ledger-1015z-independent-xcheck-20261218/`。
 
+## 第 3 弾: r2280/r2281 第三者 xcheck（8/8 PASS）
+
+- 0935z キット開示の「r2280/r2281 は第三者 xcheck transcript なし」
+  の隙間を埋める。INDET-26 組立 32 行のうち残る 2 行を別セッション
+  （本セッション）から独立再検証。
+- 証拠rawを公開mainから新規取得し、2証拠キット
+  （`n11-4137-r2280-winform-60m-third-battery-0840z-20261213`・
+  `n11-4137-r2281-winform-60m-escalation-0900z-20261213`）自体の
+  MANIFEST で sha256 検証（12 raws・bad=0）。
+  新規実装の検証器（`audit_indef26.py` と非共有）で再導出。
+- **8/8 PASS・0 FAIL・3 回実行 byte-identical**:
+  P1 r2280 third A/B pair-identical WIN@60M nodes 30,786,090・
+  P2 r2280 台帳行（gate join 30M WIN 25,791,918 + third + two_impl=1）・
+  P3 r2281 gate 4-pass node-exact WIN@60M nodes 30,929,258・
+  P4 r2281 third pair-identical WIN@60M nodes 36,424,190・
+  P5 esc.done 照合・P6 esc.log 4 pass 照合・
+  P7 r2281 台帳行 == raw 再導出値。
+- これにより **INDET-26 決着 32 行すべてに第三者 transcript が揃った**
+  （30 行は既存 SHV/reparse/xcheck、2 行は本キット）。
+- kit `research/experiments/n11-r2280-r2281-thirdparty-xcheck-1040z-20261218/`。
+
 ## 次回に回す事項
 
 - 台帳上の INDET 行は 0 になった。残る未計測 657 class の
