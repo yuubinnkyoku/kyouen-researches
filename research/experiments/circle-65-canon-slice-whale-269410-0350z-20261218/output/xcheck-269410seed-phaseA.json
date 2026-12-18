@@ -1,0 +1,14 @@
+{
+ "mode": "xcheck-tree",
+ "lane": "0350z",
+ "ts": "2026-12-18T04:38Z",
+ "A": "1645z published partial record whale-269410.jsonl (175994B, sha256 ad1cea1f... = 1645z MANIFEST exact match, 475 splits + 51 done)",
+ "B": "phaseA-269410.jsonl (fresh, 1203 splits)",
+ "splitsA": 475,
+ "splitsB": 1203,
+ "common": 475,
+ "mismatch": 0,
+ "onlyA": 0,
+ "onlyB": 728,
+ "verdict": "1645z partial record is a strict subset of the fresh full tree, 0 mismatch (reproduces K2596's 475/475 containment against the complete record from the fresh-phase-A side)"
+}
