@@ -56,7 +56,15 @@
 
 ## 進捗（progress pushごとに更新）
 
-- 第1回push（claim・本commit）: 再構築・ゲート・phase A・merge検証完了・worker 2本起動直後（00:55Z）。
+- 第1回push（claim・aaff9a10）: 再構築・ゲート・phase A・merge検証完了・worker 2本起動直後（00:55Z）。
+- 第2回push（01:07Z・進捗push 1）: **269412 doneCfrac 72.10%**（590 done slices・doneC=1,414,715,181,032・
+  pendC=547,245,487,648・**cyclic 0**・不変式OK・leaves=93,126,321,336・closed=1,244,007,932・
+  closedMultSum同値・nodes=351,092,561,628）。snap0起点から+2.69pp（約11.4分）・
+  実測合計~7.7e7 c/s（2130z実測1.66e8を下回る・laneBがmaxNodes abort-split 6件で
+  ビッグスライスの完了前中断が効いている・abort childrenは再partition反復で回収）。
+  完走見積り: 残り27.89%に対し約2時間（~03:05Z）。
+  出版: `output/inc7-269412.jsonl`（snap0時点chainに含まれないrecord 90件〔split 5・done 85〕・
+  49,143B・sha256 `e3f40edc64feda61a3dee7d6e110bd673b82015658752ad8644f47b1f48fdee7`・chainと素）。
 
 ## 出版形式
 
