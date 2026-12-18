@@ -69,3 +69,14 @@ minSpan5(points)=scan span・M 因数分解すべて 1 mod 4・M≤1e9）。
 - **first の正確な値は本キャンペーン完了まで open**（main 列挙 + 括弧で両側確定予定）。
 - **11×11 空盤は UNKNOWN 不変**・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）・PC 到達不可（scheduled task）。
+
+## part1.5 クレーム延長（06:40Z・残り 5 分母の追加クレーム）
+
+- batch1（10 分母）の列挙が順調に進行中のため、**残り 5 分母
+  {135,145,147,159,169} を本セッションの延長クレームに追加する**
+  （0445z 残課題 #4 の 13 分母のうち未クレーム残・span 338..405・
+  145 は loophole 確定済みで gap 368−first の確定値化が目的）。
+- witness 5 本は outputs/nonnull-1e9.json から機械取得し
+  verify_witness_0600z.js を 15 分母版に再生成（10+5 とも全項目 PASS）。
+- 他レーンのクレーム状況再確認（06:40Z・commit メッセージ）: 5 分母に
+  新規クレームなし。
