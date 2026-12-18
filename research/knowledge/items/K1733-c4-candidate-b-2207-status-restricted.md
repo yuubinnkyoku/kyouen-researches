@@ -19,6 +19,12 @@ relations:
   target: K1730
   note: 補題S・τ_B による局所 core の説明(偽陰性 k=7..12 を含む)
 - type: depends_on
+  target: K1959
+  note: k=10..12 の UNSAT は W*>1050 の非局所 core、k=13 は W*=11
+- type: depends_on
+  target: K1960
+  note: SAT 7 点の witness は空対 3 個の極大独立集合
+- type: depends_on
   target: K0974
   note: p=2207 equality CNF 全 d の DRAT 監査
 artifacts:
@@ -58,8 +64,23 @@ artifacts:
 - path: research/experiments/w74-c4-k44-sat-repro-omp-20261216/output/honest-unit-k44-d1059-cadical195-b1000000/witness_points.txt
   role: certificate
   note: k=44 witness 点集合(1102 点)
-scope: p=2207, h=1103, (x,c,e)=(1,1,3), size=1102, d=h-k、k=7..44 の candidate-B 符号化。100k conflict 掃引は 38 点全数、1M 追試は W65/W73/W74 の対象点。equality CNF は p=2207 の k=7..44(W47 監査)。C4(a) の多項式サイズ主張は未証明・未反証。
-evidence: "W64: 100k で UNSAT 28・UNKNOWN 10(k=7..12,41..44)・SAT 0、UNSAT 28 件は drat-trim で VERIFIED。W65: 1M Cadical195/Kissat で k=10..13 UNSAT、k=9,42 SAT(witness 独立検証)、k=7,8,41 UNKNOWN。W73: k=43,44 は Kissat 1M で UNKNOWN(1,000,002 / 1,000,000 conflicts)。W74: Cadical195 unit-clause 1M で k=7,8,41,43,44 が SAT(witness 1102 点、禁止四つ組 0、厳密行列式 forbidden=0、クラス (1,1,3))、k=44 は 165,015 conflicts で再現。equality CNF は k=7..44 全点 UNSAT(5M、DRAT VERIFIED)。W61 ドラフトには無く、W64/W65/W73/W74 の結果から新規作成。"
+- path: research/experiments/w76-c4-witness-island-omp-20261217/output/witness_analysis.json
+  role: data
+  note: p=2207 SAT 7 点の witness 構造(空対 3・補集合ブロック 1105/1105)
+- path: research/experiments/w76-c4-witness-island-omp-20261217/output/w82_tau_ext_p2207.json
+  role: data
+  note: k=10..12 の非局所 core(W=1050/1080 SAT、W=1103 UNSAT)
+- path: research/experiments/w76-c4-witness-island-omp-20261217/output/p2647-k7-d1316-b100000-drat/receipt.json
+  role: certificate
+  note: 他素数 p=2647 k=7 の 100k UNSAT DRAT VERIFIED の代表領収書
+- path: research/log/2026-12-17-c4-sat-witness-structure-omp.md
+  role: log
+  note: W76 の witness 構造・他素数 100k grid 33 点・制限版 C4 最終形
+- path: research/log/2026-12-17-c4-unknown-completion-omp.md
+  role: log
+  note: W82 の他素数 1M/2M 未回収(UNKNOWN)と τ_B 非局所 core の定量化
+scope: p=2207, h=1103, (x,c,e)=(1,1,3), size=1102, d=h-k、k=7..44 の candidate-B 符号化。100k conflict 掃引は 38 点全数、1M 追試は W65/W73/W74 の対象点。他素数は p=2531/2647/3251 の 100k grid 33 点と、p=2531 k=7,8,9(2M)・p=2531 k=44・p=3251 k=7,8,9(1M)の追試(receipt 未回収)。equality CNF は p=2207 の k=7..44(W47 監査)。C4(a) の多項式サイズ主張は未証明・未反証。
+evidence: "W64: 100k で UNSAT 28・UNKNOWN 10(k=7..12,41..44)・SAT 0、UNSAT 28 件は drat-trim で VERIFIED。W65: 1M Cadical195/Kissat で k=10..13 UNSAT、k=9,42 SAT(witness 独立検証)、k=7,8,41 UNKNOWN。W73: k=43,44 は Kissat 1M で UNKNOWN(1,000,002 / 1,000,000 conflicts)。W74: Cadical195 unit-clause 1M で k=7,8,41,43,44 が SAT(witness 1102 点、禁止四つ組 0、厳密行列式 forbidden=0、クラス (1,1,3))、k=44 は 165,015 conflicts で再現。equality CNF は k=7..44 全点 UNSAT(5M、DRAT VERIFIED)。W76: 他素数 100k grid 33/33 完了、SAT 0、UNSAT 26 点 DRAT VERIFIED、UNKNOWN 7 点(p=2531 k=7,8,9,44 と p=3251 k=7,8,9)。SAT 7 点の witness は空対 3 個の極大独立集合(K1960)。W82: p=2531 k=7,8,9 の 2M と p=2531 k=44・p=3251 k=7..9 の 1M は receipt なし(ENOSYS/SIGTERM/打ち切り)で UNKNOWN のまま。k=10..12 の UNSAT は W*>1050 の非局所 core(K1959)。"
 ---
 ## C4 の位置づけ(W47 §8)
 
@@ -102,6 +123,20 @@ C4 は「窓コアの符号化非依存性」を主張する。W64 は p=2207 �
   局所的に移れない。equality CNF は k=7..44 の全点で UNSAT(5M、DRAT VERIFIED)
   のままであり、形状クラスが異なるため矛盾ではない。
 
+## 他素数 100k grid と 1M/2M(W76/W82)
+
+- p=2531/2647/3251 の「k=7..13, 41..44」33 点を 100k で掃引:
+  UNSAT 26(全件 DRAT VERIFIED)、UNKNOWN 7、SAT 0。
+  - p=2531: k=10..13,41..43 UNSAT、k=7,8,9,44 UNKNOWN。
+  - p=2647: 11/11 UNSAT。
+  - p=3251: k=10..13,41..44 UNSAT、k=7,8,9 UNKNOWN。
+- p=2207 の SAT 辺境(k=7..9, 41..44)は他素数の 100k では再現しない。
+- p=2531 k=7,8,9 の 2M、p=2531 k=44、p=3251 k=7,8,9 の 1M は、
+  receipt 書き込みの OS エラー(ENOSYS)、SIGTERM、CPU 競合による打ち切りで
+  **receipt なし = UNKNOWN**。結果なしを UNSAT/SAT のどちらにも解釈しない。
+- k=10..12 の p=2207 UNSAT は W*>1,050 の非局所 core(K1959)を持つ。
+  k=13 は 4 素数共通の W*=11 の近傍 core で、τ_B と補題S の説明範囲内。
+
 ## 限界
 
 - 100k 運用基準の反証は p=2207 の candidate-B (1,1,3) size 1102 に対する
@@ -115,4 +150,7 @@ C4 は「窓コアの符号化非依存性」を主張する。W64 は p=2207 �
   同一条件での反証とは言わない。
 - 境界 (2k+1)²<3p は equality テンプレートの境界であり、candidate-B の
   下端 13 や SAT witness の空対構造を導くものではない。
-- W76(c4 witness island)は稼働中のため本項の範囲外・未統合。
+- 他素数の「SAT 不在」は 100k grid の 33 点に限る。1M/2M は未回収で、
+  他素数で SAT が存在しないことの証拠ではない。
+- witness 構造の一般性は p=2207 の 7 点のみ(K1960)。他素数で SAT が
+  得られていないため、素数横断の構造比較はできない。

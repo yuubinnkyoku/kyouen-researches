@@ -15,7 +15,16 @@ relations:
 - type: depends_on
   target: K0718
   note: B_d によるモデル集合の分割(補題S は F_d 単位で述べる)
+- type: supports
+  target: K1959
+  note: W≤20 の τ_B に加え、W85/W87 が全窓での W* を p=2207/2531/2647/3251 で決定
 artifacts:
+- path: research/experiments/w85-taub-nonlocal-wstar-omp-20261217/output/w85_tau_table.json
+  role: data
+  note: p=2207 の全窓 W* 表(k=9..13、W*=1081/11 を含む)
+- path: research/experiments/w87-wstar-other-primes-omp-20261217/output/w87_tau_p2647_main.json
+  role: data
+  note: p=2647 の k=10..13 W* スキャン(他素数比較)
 - path: research/experiments/parabola-p2207-no-equality-witness-20261107/output/w7-assump-2647-1322-full100k.json
   role: data
   note: τ_B の真陽性・偽陰性判定に使う candidate-B 掃引 1,323 レコード
@@ -28,7 +37,7 @@ artifacts:
 - path: research/log/2026-12-06-x1-x2-lemmas-omp.md
   role: log
   note: 補題S の証明と τ_B の実測・比較表(W58 §3.1, §5.2, §8)
-scope: 補題S は candidate-B 符号化の F_d 一般(証明)。τ_B は p=2207/2647/3251、W≤20、k≤51 の有限全探索(計算)。candidate-B の実測 UNSAT は p=2647・size=1322・(1,1,3)・100k/d 予算の掃引に限る。
+scope: 補題S は candidate-B 符号化の F_d 一般(証明)。τ_B は p=2207/2647/3251、W≤20、k≤51 の有限全探索(計算)。W≤20 を超える全窓の W* は W85/W87 で p=2207 k=9..13 と p=2531/2647/3251 k=10..13 を測定し、K1959 に記録する。candidate-B の実測 UNSAT は p=2647・size=1322・(1,1,3)・100k/d 予算の掃引に限る。
 evidence: 補題S は W58 §3.1 の証明(証明済み)。τ_B の表と被覆は W58 §5.2 の全探索(計算検証、外部 verifier 未使用)。candidate-B の UNSAT/UNKNOWN は K0717 の掃引記録で、単体の DRAT ではない(K0724)。W61 ドラフト K9001 を再採番したもの。
 ---
 ## 命題
@@ -88,3 +97,7 @@ solver 非依存の組合せ条件である。
   必要性(下界)は未証明(X1 未決)。X2 も未決。
 - 後続の C4 実験(W64/W65/W73/W74)で p=2207 candidate-B の 100k 判定地図は変わったが、
   本項の τ_B 被覆対象(p=2647 の K0717 掃引)はそのまま。
+- W≤20 の表で τ_B=∞ と書いた k は「窓幅 20 以下に core がない」の意味であり、
+  大域 core の不在を意味しない。W85/W87 は p=2207 の k=10..12 で W*=1081、
+  k=13 で W*=11 を DRAT VERIFIED で確定し、p=2531/2647/3251 でも k=10..12 は
+  約 1100–1490 の巨大窓、k=13 は 4 素数共通で W*=11 だった(K1959)。
