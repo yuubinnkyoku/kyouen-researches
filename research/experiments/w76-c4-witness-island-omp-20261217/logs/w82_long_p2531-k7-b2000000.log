@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w76-c4-witness-island-omp-20261217/w76_run.py", line 179, in <module>
+    "conflicts": receipt["conflicts"],
+   ^^^^^^
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w76-c4-witness-island-omp-20261217/w76_run.py", line 167, in main
+    tmp = out / "receipt.json.tmp"
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1049, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 38] Function not implemented: 'output/p2531-k7-d1258-b2000000/receipt.json.tmp'
