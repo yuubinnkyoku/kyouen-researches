@@ -90,6 +90,13 @@
   出版: `output/inc5-96597.jsonl`（inc4時点以降の新規record 295件〔done 295・split 0〕・162824B・
   sha256 `a13335ea…`・inc4と素）。
 
+- **~00:38Z環境リセット発生（本セッション1回目）→復旧完了（証明値損失ゼロ）**:
+  作業dir喪失。公刊blob（seed push3版・inc1..inc5）から再構築:
+  engine/census(8df102ba…)/plan65(08ae539a…)全SHA一致・merge-dedupで
+  resume record 6,944 record（3,072 done・81.84%・pendC 243,848,760,221・cyclic 0・不変式OK）
+  がsnap5（00:24Z出版分）と全桁一致。損失=未出版grind約14分分（snap5→snap6窓・推定~250 done）のみ。
+  残り601葉を2分割（301/300）し00:46Zにworker 2本再起動。完走見積~01:04Z。
+
 ## 出版形式
 
 1430z push 3版seed + 本kitの `output/inc1-96597.part{1,2}of2.jsonl`（catで連結）・`inc2-…`（seed・
