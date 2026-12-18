@@ -83,3 +83,21 @@ bracket under ifadopted_r5 is the <=52 band: 20421@47, 16757@48,
 conditional on chain-owner adoption of the 1015z ledger rows and the
 1300z residual-children measurement. No verdict consumed. All 19
 central-reply two-stone roots remain UNKNOWN.
+
+## Addendum (same session): next-bracket key worklist
+
+- `extract_next_bracket_r5.py` (kit scripts/, audits 7/7 PASS): for all
+  32 still-unknown viable classes under ifadopted_r5 with unknown <= 56,
+  the unknown cost children were enumerated as canonical S5 keys,
+  deduplicated and coverage-ranked. Result: **1,712 distinct keys**
+  (1,718 key-class pairs; 6 keys serve 2 classes, none 3+), mean legal
+  91.6. Output `output/next-bracket-children-r5-u56.csv`.
+- Fail-closed: keys unknown in all four verdict sources, canonical,
+  in-universe, not quarantined, Board child of every served class
+  (1,718/1,718).
+- **Strategic finding: the near-free well is dry.** The cheapest next
+  class closure (20421) costs ~47 exact S5 measurements of ~92-legal
+  positions. Projection-level free-class gains now cost ~50 verdicts
+  each. The lane's cheap wins are exhausted; further frontier movement
+  needs measurement volume, structural solver gains, or chain-owner
+  adoption of the pending sources (ledger + 1300z residual5).
