@@ -58,3 +58,4 @@ e=1,961,960,668,680・cluster 5）のresume grindを本セッションが取得*
 - 未完了軌道の生スライスrecord（worker別ファイル）はkit外（歴代規約に同じ）。
 - 2230zレーンが存命中だった場合の重複grindについては、決定的エンジンによるbyte-identical recordで
   あるためmerge-dedupで安全に統合できる（dedupIdenticalで吸収）。
+- 第2回push（進捗push 1・01:23Z）: **269414 doneCfrac 58.05%**（308 done slices・doneC=1,139,064,985,839・pendC=822,895,682,841・**cyclic 0**・不変式OK・leaves=76,246,731,053・closed=1,024,806,616・closedMultSum同値・nodes=288,492,912,370）。resume起点から+0.24pp（約5.5分・開始直後のmaxNodes abort 2件〔c=9,912,228,495・各~53s〕と深い1-heavy領域の小slice群で低速出だし）。出版: `output/inc5-269414.jsonl`（出版chain〔seed+inc1..4〕に含まれないrecord 610件〔split 542〔phase A完全木540+abort 2〕・done 68〕・298,556B・sha256 0b337f1e…）— **本pushで2230zレーンのphase A split未出版gapを解消**（出版chainが完全木1,205 splitを直接持つ）。cluster 5分割木の269412出版chain（1,216 split・76.59%）との交叉検証: 1,203/1,203 c0/c1完全一致・mismatch 0・onlyInB 13（269412のgrind中abort split）。
