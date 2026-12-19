@@ -47,30 +47,38 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS - checkpoint 1: 5/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 2: 7/57 banked, all LOSS(2) two-impl)
 
-- k18cal START bracket: PASS (gate 2 passes node-exact
+- k18cal START bracket (1200z): PASS (gate 2 passes node-exact
   `88,0,15000000,2,2794769`; third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- **Dual-key cross-checks: 2/2 node-exact PASS.** The two dual-service
-  keys were re-measured fresh-cold in this battery and reproduce the
-  published rows of the serving classes' batteries exactly:
-  - 348824 (`1152921504942456864:0`): gate 4/4 LOSS(2) @2,918,095 ==
-    the 10814 battery (0230z kit) row; third A/B pair-identical
-    LOSS(2) @3,319,858 (second field 1,932,900) == the 10814 row.
-  - 250635 (`1152921779820298272:0`): gate 4/4 LOSS(2) @4,631,100 ==
-    the 7948 battery (0215z kit) row; third A/B pair-identical
-    LOSS(2) @5,370,169 (second field 2,962,342, ttOverwrites field
-    consistent) == the 7948 row.
-  Independent-environment (post-11:14Z-reset sandbox) node-exact
-  reproduction of two other lanes' published measurements.
-- 5/57 keys measured, all LOSS(2) two-impl (verdict CSV 5 rows,
+- **Dual-key cross-checks (1200z): 2/2 node-exact PASS.** 348824
+  (`1152921504942456864:0`) reproduces the 10814 battery (0230z kit)
+  row (gate 4/4 LOSS(2) @2,918,095; third A/B pair-identical LOSS(2)
+  @3,319,858); 250635 (`1152921779820298272:0`) reproduces the 7948
+  battery (0215z kit) row (gate 4/4 LOSS(2) @4,631,100; third
+  pair-identical LOSS(2) @5,370,169).
+- **Resume (0000z, 2026-12-20)**: claim
+  `research/claims/2026-12-20-0000z-13469-resume-claim.md`. Audit-first
+  re-parse of the published raw before the claim (20 gate rows / 5
+  keys, 0 WIN, third pairs identical, verdict CSV match, k18cal START
+  pins byte-exact). Resume k18cal bracket PASS in the fresh
+  environment (`output/raw/raw-k18cal-resume-0000z.txt`: gate 2
+  passes node-exact `88,0,15000000,2,2794769`; third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+  Engines staged verbatim from this kit, sha pins re-verified
+  fail-closed.
+- 7/57 keys measured, all LOSS(2) two-impl (verdict CSV 7 rows,
   0 gate==third mismatches, 0 pair mismatches; all resolved @15M cap).
-  Other 3 keys: 464036 @2,921,481 / 464041 @2,883,914 / 420892
-  @4,679,569 (gate @15M).
-- Next key in flight: 425213. Battery continues in foreground slices
-  (resume-safe: per-key done markers + append-only raw transcripts;
-  every-checkpoint publication).
+  New this checkpoint: 425213 gate 4/4 @2,289,603 / third
+  pair-identical @2,611,309; 429427 gate 4/4 @4,554,669 / third
+  pair-identical @5,239,039.
+- 433351 mid-key at slice kill (gate 4/4 LOSS(2) @4,063,458 + third A
+  LOSS(2) @4,707,177 published; third B pending; resume-safe, no done
+  marker yet).
+- Battery continues in foreground slices (resume-safe: per-key done
+  markers + append-only raw transcripts; every-checkpoint
+  publication).
 
 ## Files
 
