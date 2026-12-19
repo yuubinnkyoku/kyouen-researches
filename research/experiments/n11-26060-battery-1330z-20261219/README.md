@@ -1,0 +1,84 @@
+# n11 class-26060 battery (1330z, 2026-12-19): direct df-pn measurement of
+the 57 unknown cost children of class 26060 - viable_rank 45 under
+ifadopted_r6/r6w, the next unclaimed r6 fail-closed queue item after 16635
+(1315z, COMPLETE); 22886 claimed by the parallel 1255z session (long-lane)
+
+## Epistemic state (read first)
+
+- **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
+- **Verdicts are NOT consumed.** Every row here is adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's only.
+- "26060 excluded_now" would be a PROJECTION conditional on measurement
+  adoption, not a class-level closure.
+- check.py / build.py not run (no repo checkout; n11-lane convention).
+  PC unreachable (scheduled task).
+
+## Target and keys
+
+Class 26060: viable_rank 45 in the u57 worklist kit
+(`n11-next-bracket-r6-u57-worklist-0530z-20261219`), unknown_now 57.
+Keys: the 57 class-26060 rows of
+`next-bracket-children-r6-u57.csv` (priorities 5..2626). **2
+dual-service keys disclosed**: 799516 (`1152956688995749888:0`, legal
+82, serves 25487+26060; 25487 in flight 2010z) and 534523
+(`1153238163972456448:0`, legal 80, serves 15831+26060; already
+measured LOSS(2) two-impl by the 1245z 15831 battery - re-measured
+fresh-cold here as a same-session node-exact cross-check). Priorities 5
+and 7, measured first. The other 55 keys are serves_count 1
+(class-exclusive; no 1500z winchild key). Machine cross-checked at
+staging: orderExact 57/57 on s5_index/key/legal (keys written directly
+from the CSV extraction; a first hand-transcribed attempt failed the
+orderExact check and was discarded); 0 key-level overlap against every
+other u57 row; 0 duplicate keys. Mean legal 95.8 (min 80, max 104).
+
+Claim pushed before the battery:
+`research/claims/2026-12-19-1330z-26060-battery-claim.md` (commit
+0569c68).
+
+## Protocol (n11 lane convention, unchanged)
+
+- k18cal bracket before and after; pins: gate
+  `88,0,15000000,2,2794769` (2 passes node-exact), third
+  `third,k18cal,5,88,88,2,3206199,1825665` (ttOverwrites=66792).
+  START bracket: PASS (both pins byte-exact). END bracket: run
+  manually at halt (known stop-exit gap).
+- gate: 4 fresh-cold passes @15M node budget, node-exact on replay
+  fields; 4/4 INDET -> 30M battery (4 passes).
+- third: pinned third_impl.js A/B pair at the resolving cap,
+  node-identical on fields 1-8,10- (wallS excluded); third INDET at the
+  gate's resolving cap -> A30/B30 escalation @30M (mechanized).
+- STOP_AT_WIN=1 only. Engines: same pins as all prior batteries
+  (jsreplay.js 845856175d3c..., third_impl.js 08ea958ff59c...), staged
+  from the published 1030z 7397 kit (6c49e0dd lineage), sha-verified
+  in-session before any measurement (byte-exact).
+
+## Status (checkpoint 1 - battery in progress, 5/57 done, all LOSS(2))
+
+- k18cal START bracket: PASS (both pins byte-exact).
+- 5/57 keys measured, all LOSS(2) two-impl (verdict CSV 5 rows, 0
+  gate==third mismatches, 0 pair mismatches; all resolved @15M cap):
+  799516 (dual, serves 25487+26060) LOSS(2) gate @3,542,244-scaled
+  nodes (third @3,542,244); **534523 (dual, serves 15831+26060)
+  LOSS(2) - same-session node-exact cross-check vs the 1245z 15831 kit
+  PASS (gate @2,100,457 / third @2,368,698 both exact)**; 816236
+  LOSS(2); 773011 LOSS(2); 775823 LOSS(2).
+- Legal probes 5/5 derived == expected.
+- Resume-safe: 1 host-timeout kill mid-key (816236 third B), re-used
+  via the per-pass skip grep.
+- Next key in flight: 778632. Checkpoint published per the
+  every-slice-batch discipline; the battery continues from this state.
+
+## Files
+
+- `scripts/measure_26060.sh` -- the 7397-lineage driver (class id and
+  header replaced; K26060 markers, NKEYS=57, keys-26060.txt);
+  resume-safe.
+- `scripts/jsreplay.js`, `scripts/third_impl.js` -- pinned engines
+  (sha256 in the MANIFEST; lane pins).
+- `scripts/build_verdict.py` -- verdict CSV builder (7397 lineage,
+  class id replaced).
+- `input/keys-26060.txt` -- the 57 keys in priority order.
+- `input/gate-*.csv`, `input/k18.csv` -- engine inputs.
+- `output/costchild-verdict-26060.csv` -- checkpoint verdict rows.
+- `output/raw/` -- append-only raw transcripts, done markers, legal
+  probes, k18cal brackets.
