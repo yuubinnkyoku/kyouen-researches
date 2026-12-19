@@ -52,7 +52,7 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (checkpoint 5 - battery in progress, 35/57 done, all LOSS(2))
+## Status (checkpoint 6 - battery in progress, 42/57 done, all LOSS(2))
 
 - k18cal START bracket: PASS (both pins byte-exact). Resume bracket
   (1700z session, post env-reset): PASS (`raw-k18cal-resume-1700z.txt`;
@@ -62,19 +62,24 @@ Claim pushed before the battery:
   env-reset): PASS (`raw-k18cal-resume-1815z.txt`; same pins,
   gate node-exact on both passes, third byte-exact,
   ttOverwrites=66792).
-- 35/57 keys measured, all LOSS(2) two-impl (verdict CSV 35 rows, 0
-  gate==third mismatches, 0 pair mismatches; all resolved @15M cap so
-  far): the 2 dual-service keys (799516 LOSS(2) - serves 25487+26060;
-  **534523 LOSS(2) - same-session node-exact cross-check vs the 1245z
-  15831 kit PASS: gate @2,100,457 / third @2,368,698 both exact**),
-  then 450281, 816236, 773011, 775823, 778632, 781340, 783988,
-  786441, 788842, 791095, 793299, 795514, 801480, 803421, 804979,
-  806161, 807886, 809586, 811142, 815408, 722488, 49538, 724961,
-  815600, 815527, 815474, 815927, 613086, 269239, 815934, 815849,
-  815753, 815665 - all LOSS(2). Heaviest key so far: 724961 (gate
-  @10,743,792 / third @12,592,438 nodes, still resolved @15M; one
-  host timeout kill mid third-B disclosed, resume-safe skip grep
-  completed the pair on relaunch).
+- 42/57 keys measured, all LOSS(2) two-impl (verdict CSV 42 rows, 0
+  gate==third mismatches, 0 pair mismatches): the 2 dual-service keys
+  (799516 LOSS(2) - serves 25487+26060; **534523 LOSS(2) -
+  same-session node-exact cross-check vs the 1245z 15831 kit PASS:
+  gate @2,100,457 / third @2,368,698 both exact**), then 450281,
+  816236, 773011, 775823, 778632, 781340, 783988, 786441, 788842,
+  791095, 793299, 795514, 801480, 803421, 804979, 806161, 807886,
+  809586, 811142, 815408, 722488, 49538, 724961, 815600, 815527,
+  815474, 815927, 613086, 269239, 815934, 815849, 815753, 815665,
+  163227, 537138, 669851, 816225, 816232, 763726, 672249 - all
+  LOSS(2). Heaviest key so far: 537138 (gate @14,125,805 / third
+  @16,768,842 nodes - **the first 30M-escalation key of this battery**:
+  third A/B INDET at the gate's 15M cap (runlimit, 15,000,001 nodes
+  both), mechanized A30/B30 escalation @30M resolved LOSS(2) with
+  A30==B30 node-identical; build_verdict NOTE row present). Prior
+  heaviest 724961 (gate @10,743,792 / third @12,592,438, resolved
+  @15M; one host timeout kill mid third-B disclosed, resume-safe
+  skip grep completed the pair on relaunch).
 - **Checkpoint-2 README list slip (disclosed in the 1700z resume
   claim, commit 5a591636)**: the checkpoint-2 status list named
   803421 among the 15 done keys, but at that point 803421 was
@@ -116,8 +121,8 @@ Claim pushed before the battery:
   byte-exact, ttOverwrites=66792). Fifth independent confirmation of
   the resume-safe protocol; every-checkpoint publication again meant
   zero loss of published measurements.
-- Legal probes 35/35 derived == expected.
-- Next key in flight: 163227. 22 keys remain. Checkpoint published per
+- Legal probes 42/42 derived == expected.
+- Next key in flight: 562301. 15 keys remain. Checkpoint published per
   the every-slice-batch discipline; the battery continues from this
   state.
 
