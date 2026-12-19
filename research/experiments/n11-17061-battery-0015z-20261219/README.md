@@ -1,0 +1,89 @@
+# n11 class-17061 battery (0015z, 2026-12-19): IN-PROGRESS snapshot 1 — the
+# next unclaimed r6 fail-closed queue item 17061@56, 5/56 unknown cost
+# children measured so far, ALL LOSS(2) two-impl (no WIN child yet; battery
+# continues in later sessions from done markers)
+
+## Epistemic state (read first)
+
+- **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
+- **Verdicts are NOT consumed.** All rows adoption-pending scratch; WIN/LOSS
+  adjudication chain-owner only. Nothing here is a class-level closure yet.
+- check.py / build.py not run (no repo checkout; n11-lane convention).
+  PC unreachable (scheduled task).
+
+## What this is
+
+Direct measurement of the unknown cost children of class 17061 (viable_rank
+12 under ifadopted_r6/r6w, unknown_now 56, groups_served 4) — the
+highest-priority UNCLAIMED item of the r6 fail-closed queue after the
+WIN-excluded 5343/13342/15601/5473/16957/11566/11602 (11566 at the FIRST
+key, 2315z; 11602 at the 13th key, 2330z), 8816 (r6w-excluded), and the
+in-flight 3392 (2050z+2335z) / 6547 (1915z+2230z) / 25487+26776 (2010z) /
+9211 (2130z). Claim pushed before the battery
+(`research/claims/2026-12-19-0015z-17061-battery-claim.md`, commit 40d17a1f).
+
+Targets: the 56 worklist rows of
+`n11-next-bracket-r6-worklist-1700z-20261218` (next-bracket-children-r6-u56.csv,
+sha256 a32ab854c826b918f8f6d2c216ee929d56fcb7dd878a8556bc82e03e06458a38)
+where serves_classes contains 17061. All 56 keys are serves_count 1 (no
+dual-service keys); machine cross-checked at staging against the published
+key files of every in-flight battery (3392/6547/9211/25487/26776): overlap 0.
+Worklist priorities 721..1073, mean legal 93.3 (min 76, max 102).
+
+## Snapshot-1 results (00:15-00:49Z, 5 keys, all LOSS(2) two-impl)
+
+`output/costchild-verdict-17061.csv` (gate node-exact each; third A/B
+pair-identical each; nodes gate/third):
+
+- 511351 1170935903116329024:68 legal 95 @5,939,262 / @6,889,167
+- 536316 1170935903116329024:72 legal 97 @5,913,796 / @7,033,932
+- 550003 1170935903116329024:80 legal 96 @13,046,932 / third @15,174,709
+  **at 30M** (see the protocol note below)
+- 557007 1170935903116329024:96 legal 91 @5,434,501 / @6,341,116
+- 507630 1170935903116329024:8256 legal 101 — 15M 4/4 INDET -> 30M 4/4 LOSS
+  @22,772,136 / third @27,773,420
+
+All legal probes matched the worklist legal (fail-closed, 0 mismatches).
+
+## Protocol note: first lane occurrence of "third INDET at the gate's
+resolving cap" (550003)
+
+Key 550003: gate 4/4 fresh-cold passes @15M node-exact LOSS @13,046,932 —
+but the pinned third implementation hit the 15M cap INDET
+(`runlimit:cap`, 15,000,001 nodes, A/B node-identical). The third search
+order needs ~16% more nodes than the gate on this key, exceeding the cap
+the gate resolved under. Handling (disclosed, append-only raw keeps BOTH
+pairs): the third A/B pair was re-run at 30M (`A30`/`B30` rows in
+raw-third.txt), resolving LOSS @15,174,709 node-identical — two-impl
+confirmed (gate@15M + third@30M). The verdict CSV records third_cap=30000000
+for this key. The published drivers (9211/3392/6545/11602/17061) do not
+escalate the third independently of the gate; later sessions resuming this
+or other batteries should re-check third rows for `runlimit:cap` at the
+resolving cap (build_verdict_17061.py does this mechanically and flags
+such rows with a NOTE).
+
+## Bank status (adoption-pending)
+
+17061: **5/56 banked, 0 WIN children so far**. If all 56 keys measure
+LOSS, 17061 becomes a free-closure candidate under ifadopted_r6. Any WIN ->
+excluded_now (stop-at-first-WIN halt).
+
+## Resume
+
+- 51 unknown keys remain; next unmeasured in priority order: 533963
+  (1170935903116329024:128, legal 97). The driver
+  `scripts/measure_17061.sh` is resume-safe (per-key done markers;
+  per-pass skip); run in foreground slices with a wall budget. Partial
+  snapshots are publishable as-is.
+- k18cal START bracket reproduced both pins byte-exactly at 00:15Z (gate
+  `88,0,15000000,2,2794769` 2 passes; third
+  `third,k18cal,5,88,88,2,3206199,1825665`, ttOverwrites=66792). The END
+  bracket runs when the battery completes (or manually at a
+  stop-at-first-WIN halt — the 2315z/2330z lesson about the driver's
+  END-block gap is recorded).
+- Engine pins and keys file are in the kit; verify shas before resuming.
+- Mid-session environment reset disclosed: the local staging of this
+  battery was rebuilt from the published 2330z 11602 kit (8bc9fe8b) after
+  the reset wiped /home/user/work; both engine pins re-verified byte-exact
+  before any measurement. The 2315z/2330z kits were already published +
+  fetch-back verified before the reset, so nothing was lost.
