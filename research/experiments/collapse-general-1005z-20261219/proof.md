@@ -163,6 +163,35 @@ the collapse schedule "collapse iff k >= 4" continuously from outside
 the open domain. Machine-checked k = 1..30 (mode published,
 `t1_boundary`).
 
+### Corollary F (TIE-factor roots are scheduled collapse points)
+
+Every root t > 1 of an elementary TIE factor, i.e. of Re((t+i)^n),
+Im((t+i)^n) or t*Im((t+i)^n), is a collapse point of the ladder at
+k = 2D(b) <= 4n, where b is the cot denominator of t.
+
+*Proof.* With t = cot(phi), Re((t+i)^n) = cos(n phi)/sin^n(phi) and
+Im((t+i)^n) = sin(n phi)/sin^n(phi) (cot lemma, K2656/K2657). Roots
+with t > 1 (phi < pi/4): cos(n phi) = 0 gives phi = (2j+1)pi/(2n),
+sin(n phi) = 0 gives phi = j*pi/n; in both cases t = cot(pi*a/b) with
+a/b < 1/4 in lowest terms and b <= 2n. By Theorem CG, t is a collapse
+point exactly from k = 2D(b), and 2D(b) <= 2b <= 4n. QED.
+
+Consequences (all previously published exchange/boundary
+identifications are instances):
+- k=6: sigma_6 = cot(pi/11) (K2657) collapses from k = 22;
+- k=7: cot(5pi/24), cot(3pi/22), cot(pi/13) (K2658) collapse from
+  k = 24, 22, 26;
+- k=9: cot(7pi/32), cot(3pi/28), cot(pi/17) (K2663) collapse from
+  k = 32, 28, 34;
+- k=4/5 map boundaries sqrt3 = cot(pi/6), 1+sqrt2 = cot(pi/8),
+  2+sqrt3 = cot(pi/12), sigma_1 = cot(3pi/16), tau = cot(pi/16)
+  collapse from k = 6, 8, 12, 16, 16.
+
+What REMAINS an observation (Remark 2) is the converse direction: that
+the failure-map boundaries and exchange points encountered so far are
+all TIE-factor roots (elementary). Corollary F only needs the root
+property, which is exact in every published case.
+
 ## 2. Remark 1 (winner-size-q generalization; machine-supported)
 
 For winner size q (W_q = min over q-subsets of max(xspan, yspan),
@@ -215,14 +244,13 @@ Cross-identifications with published maps (all exact):
   run) likewise: cot(7 pi/32) from k = 32, cot(3 pi/28) from k = 28,
   cot(pi/17) from k = 34.
 
-Observation (NOT a theorem): every published elementary special value
-of the k-ladder (TIE-factor roots, i.e. roots of Re/Im((t+i)^n), which
-are exactly cot(m pi/n)) is a scheduled collapse point at k = 2D of its
-cot denominator. The failure-map boundaries and exchange points and
-the collapse points draw from ONE countable pool {cot(pi a/b)} with
-the collapse schedule k = 2D(b). A structural theorem connecting the
-TIE-root structure of the failure maps to the collapse schedule is a
-long-lane question.
+The forward direction of the pool statement is now a theorem:
+Corollary F shows every TIE-factor root t > 1 is a scheduled collapse
+point (k = 2D(b) <= 4n). What remains an observation is that the
+failure-map boundaries and exchange points encountered so far are all
+TIE-factor roots (elementary), i.e. that the maps draw their special
+values from the same countable pool {cot(pi a/b)}; a structural
+theorem for that converse direction is a long-lane question.
 
 ## 4. Remark 3 (collapse set sizes; counting formula)
 
