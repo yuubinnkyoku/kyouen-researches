@@ -1,5 +1,5 @@
-# n11 class-10814 battery (0230z, 2026-12-19): IN-PROGRESS snapshot 1 —
-13/56 keys banked, all LOSS(2) two-impl, no WIN child yet
+# n11 class-10814 battery (0230z, 2026-12-19): IN-PROGRESS snapshot 2 —
+33/56 keys banked, all LOSS(2) two-impl, no WIN child yet
 
 ## Epistemic state (read first)
 
@@ -32,22 +32,22 @@ at staging against the published key files of every in-flight battery
 23426/29046 keys: key-level overlap 0, kid-level overlap 0. Worklist
 priorities 175..1199, mean legal 95.3 (min 80, max 104).
 
-## Progress (snapshot 1, 02:36-02:58Z): 13 keys, all LOSS(2) two-impl
+## Progress (snapshot 2, 02:36-03:42Z): 33 keys, all LOSS(2) two-impl
 
 - k18cal START bracket: both pins byte-exact (gate
   `88,0,15000000,2,2794769` 2 passes node-exact; third
   `third,k18cal,5,88,88,2,3206199,1825665`, ttOverwrites=66792, clean).
-- 13 keys measured in worklist priority order (380748, 380754, 380731,
-  326347, 331249, 336115, 340795, 345255, 348824, 351483, 355259, 359194,
-  365946): every key gate 4/4 fresh-cold passes @15M node-exact, result 2
+- 33 keys measured in worklist priority order (380748..380752 band first,
+  then the 1225049467388952576/1188950301961420800/1224979098980384768 lo
+  cohorts; see costchild-verdict-10814.csv for the full authoritative list):
+  every key gate 4/4 fresh-cold passes @15M node-exact, result 2
   (LOSS); third A/B pair @15M node-identical, result 2, clean. All 13
   resolved at the 15M cap (no 30M escalation needed so far). Legal probes
-  matched the worklist legal on all 13 (fail-closed, 0 mismatches).
-- Node counts (gate pp1 / third A): 380748 @1,436,027 / @1,622,235;
-  380754 @2,726,829 / @3,067,733; 380731 @3,352,525 / @3,797,191;
-  326347 @2,544,185 / @2,885,499; 331249 @5,893,916 / @6,697,205;
-  336115 @2,930,616 / @3,384,270; 340795 @4,595,582 / @5,316,389 (see
-  costchild-verdict-10814.csv for the authoritative values).
+  matched the worklist legal on all 33 (fail-closed, 0 mismatches).
+- Node counts (gate / third) range from @1,436,027 / @1,622,235 (380748) up
+  to @8,332,441 / @9,622,080 (380759); the costchild-verdict-10814.csv is
+  the authoritative per-key record (33 rows, gate==third verdict 0
+  mismatches, third_pair identical 33/33).
 - No WIN child yet. Stop-at-first-WIN armed (STOP_AT_WIN=1 only); if a WIN
   child is fully two-impl confirmed the battery halts as claimed and class
   10814 becomes excluded_now under measurement adoption (projection,
