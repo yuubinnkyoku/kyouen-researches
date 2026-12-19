@@ -23,6 +23,9 @@ relations:
 - type: related
   target: K2671
   note: k2map (k=2 の D(t) 全称記述、t ∈ (1, √3) で D = x₁+x₂−h₁+h₂) と本項目の s=2 結果は一致する見通し (2145z claim が K2671 還元による s=2 全称定理化を進行中。D(T) = M(1+sin4φ−cos4φ) = 2Msin2φ(sin2φ+cos2φ) の両表記も一致確認済み)
+- type: related
+  target: K2684
+  note: 残課題「s=2 の K2671 k2map による全称定理化 (2145z claim が進行中)」が K2684 で完了。定理 S24 の s=2 行 (D・勝者 q0 族 2 集合・D(T) 値の達成) が [COMPUTED 413 spot] から全称 [PROVED] に昇格。s=4 側の 3 分類は B <= 600 (73,469 spot) で再確認 (minimality は残課題)
 artifacts:
 - path: research/experiments/s24-structure-2135z-20261219/proof.md
   role: proof
