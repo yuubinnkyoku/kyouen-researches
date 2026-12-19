@@ -49,3 +49,12 @@ python3 star45.py 5   # outputs/star5-report.json・約 105 秒
 - K2653（(★)/(P3) k=4/k=5・定理）・K2654（CC4/CC5 センサス・命題）
 - 依存: K2650（C4 機械証明）・K2652（C5 機械証明）
 - 対応: K2647/K2648（k=3 の (★)/(P3)・CC3）
+
+## 追補（同セッション・POSSTRUCT）
+
+- `scripts/posstruct.py` + `outputs/posstruct-report.json` —
+  構造追補: CC4 共有多項式の ℚ 上既約性（mod-p 証明書）と
+  totally real 根配置、2 点の ℚ 共役性、(P0)₄/₅（rung 0 は
+  有効直線上のすべての実点で 2|H₀| > W・i=0 の一致点なし）、
+  pos=2 rung ペア census、|H₀| pointwise max の有限サンプル。
+  決定性確認済み（レポート byte 一致 ×2）。

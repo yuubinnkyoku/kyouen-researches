@@ -37,9 +37,15 @@ artifacts:
 - path: research/experiments/star45-proof-0440z-20261219/outputs/star5-report.json
   role: evidence
   note: CC5 の機械可読 census（内部 18 + 境界 σ₁・at_wboundary=13）
+- path: research/experiments/star45-proof-0440z-20261219/scripts/posstruct.py
+  role: proof
+  note: 追補（共有 poly の mod-p 既約証明書・Sturm 根配置・共役性の認証）・決定的
+- path: research/experiments/star45-proof-0440z-20261219/outputs/posstruct-report.json
+  role: evidence
+  note: 既約性証明書（mod 3/7/13/17/23）・実根 census の機械可読形
 - path: research/experiments/star45-proof-0440z-20261219/proof.md
   role: proof
-  note: 主張・方法（同一根テスト・重複排除）・検証・結果表・k=3/4/5 構造比較
+  note: 主張・方法（同一根テスト・重複排除）・検証・結果表・k=3/4/5 構造比較・付録 A
 ---
 
 ## 命題
@@ -59,6 +65,13 @@ W(σ₁) = 2H₁(σ₁)。両側 W-piece 8/9 の両 w から同一帰属
 10 点はすべて内部（「一致点は区分境界」予想の反例）。k=5 は
 両型共存し、唯一の境界一致は failure 区間内の勝者交代点 σ₁
 （tie した勝者値がちょうど rung 高さ 1 に一致）。
+
+**共役対（付録 A.1）**: CC4 の 2 点（1.7025・7.1796・とも
+i=4・符号逆）は同一の ℚ 上既約 8 次多項式
+1 + 4t − 28t² − 28t³ + 70t⁴ + 28t⁵ − 28t⁶ − 4t⁷ + t⁸
+の根（ℚ 共役・totally real・(1, ∞) の実根はちょうどこの
+2 本）。i=0 を帰属にもつ一致点は k=4/k=5 に存在しない
+（(P0)・K2653 付録 A.2）。
 
 ## 対象範囲
 
@@ -82,8 +95,10 @@ k=4/k=5 の有効直線（すべての W-piece 有効領域）の実点の完全
 ## 限界
 
 - 認証済み walk state（K2650/K2652）に条件づく。
-- minpoly 記録は zpoly の squarefree 部分（ℚ 上既約性は未判定・
-  CC4 の共有 poly の既約性も未判定）。
+- minpoly 記録は zpoly の squarefree 部分（点の真の最小多項式は
+  その因子上）。CC4 の 2 点の共有 poly は ℚ 上既約と確定済み
+  （mod-p 証明書つき・付録 A.1）で 2 点は ℚ 共役。他の census
+  点の minpoly の既約性は未判定。
 - 一致点の「なぜ 10 個/19 個か」への一般則は未提出（k=6 での
   個数は未調査）。Lean 形式化未実施。check.py/build.py 未実施
   （repo checkout なし・慣例開示）。verdicts 不消費。

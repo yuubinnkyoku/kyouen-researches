@@ -11,6 +11,8 @@ topics:
 - eps1
 aliases:
 - THEOREM (universal (star)/(P3) for k=4 and k=5, machine proof, 0440z): for every k=4 class (m = p^4*u) and every k=5 class (m = p^5*u) — equivalently every rational t = A/B > 1 — (star) W/2 is never a rung height: W(t) != 2*|H_i(t)| for all rung indices i (i = 0..4 resp. 0..5, T4a/T5a heights of K2649/K2651); (P3) pos = #{i : 2*|H_i(t)| < W(t)} <= 2, TIGHT (pos = 2 attained on 16 of 22 k=4 W-pieces and 28 of 40 k=5 W-pieces). The k=3 bound 2 (K2647) is invariant in k for k <= 5. Proof: on each W-piece (maximal run of map pieces sharing one W-claim w; k=4: 22 pieces from the 31-piece C4 map, k=5: 40 from the 52-piece C5 map) with valid region (Lambda_left, Lambda_right) between adjacent 'w'-boundary roots, the atoms w - 2*H_i and w + 2*H_i (10 resp. 12 per piece, 220 resp. 480 total) are root-isolated with the kit machinery (Sturm zones, shared-root merge, OVERLAPS coverage audit empty); (star) every rational root of every atom is enumerated exactly (internal rational-root splitting) and NONE lies in a valid region; (P3) pos is constant on the cells cut by the exact breakpoint list (left/right W-boundary zones + interior coincidence zones + rational 1 / Cauchy bound Bt at the outer ends), one exact representative per cell (midpoint, or Sturm bisection between the two chains when zones overlap the boundary-zone sliver), pos evaluated exactly in scaled integers; maxpos = 2 on all cells of both k. Spot brute verification (no claim map, full 5-subset enumeration): k=4 842 points, k=5 1002 points (Farey B<=24 + 120 random + targeted at 1e-6/7/8 off every 'w'-boundary and coincidence zone): 0 violations, maxpos_seen = 2. Reports byte-identical over 2 fresh runs
+- COROLLARY (P0 for k=4/k=5, same machine, appendix A.2): 2*|H_0(t)| > W(t) for every REAL t of the valid line (rationality not needed): no cell pos set contains rung 0 and no CC4/CC5 attribution has i = 0, so the i=0 atoms w - 2*H_0 and w + 2*H_0 have NO real root in any valid region; rung 0 never reaches W/2. Consistent with k=3 (K2647/K2648 maps + CC3 with i=2 only). Finite-support observation (not claimed universal): |H_0| is the pointwise maximum of the rung heights at 600 random rational samples
+- POS2 PAIR CENSUS (appendix A.3): the rung pairs attaining pos = 2 are k=3: {1,2},{1,3},{2,3} (K2648); k=4: {1,3},{1,4},{2,3},{3,4}; k=5: {1,3},{1,4},{2,3},{2,5},{3,4},{4,5}; {1,3} and {2,3} occur at all of k=3/4/5; no pair contains 0 (P0)
 - POS CELL MAPS (complete, cell-exact, machine readable in the kit reports): k=4 per-W-piece collapsed sequences 0:[2] 1:[2,1,2] 2-4:[2] 5:[2,1,0] 6:[0,1] 7-11:[1] 12:[1,2] 13:[2] 14:[2,1] 15:[1,2] 16-20:[2] 21:[2,1,0] (33 representatives); k=5: 0:[2] 1:[2,1] 2-4:[1] 5:[0,1,2] 6-9:[2] 10:[2,1] 11:[1,0] 12:[0,1,2] 13-17:[2] 18:[2,1] 19-26:[1] 27:[0,1,2] 28:[2] 29:[2,1] 30:[1,2] 31:[2] 32:[2,1] 33:[1,2] 34-37:[2] 38:[2,1] 39:[1,0] (59 representatives); unlike the k=3 map of K2648 (piece mid-samples) these are cell-exact: every cell between consecutive breakpoints has its own certified representative
 relations:
 - type: depends_on
@@ -41,6 +43,12 @@ artifacts:
 - path: research/experiments/star45-proof-0440z-20261219/proof.md
   role: proof
   note: 主張・方法・検証プロトコル・結果表
+- path: research/experiments/star45-proof-0440z-20261219/scripts/posstruct.py
+  role: proof
+  note: 構造追補（(P0) のセル/帰属認証・pos ペア census・|H₀| pointwise max サンプル）・決定的
+- path: research/experiments/star45-proof-0440z-20261219/outputs/posstruct-report.json
+  role: evidence
+  note: (P0) 認証・pos2 ペア census・H0 サンプル統計の機械可読形
 - path: research/experiments/star45-proof-0440z-20261219/MANIFEST-sha256.txt
   role: doc
   note: 全ファイル sha256（入力 walk state・core・poly は c4/c5 キットと一致）
@@ -59,6 +67,11 @@ k=4 クラス（m = p⁴u）・k=5 クラス（m = p⁵u）に対し
 
 k=3 で確定した上界 2（K2647）が k=4・k=5 でも破れない。
 (★)・(P3) は k ≤ 5 の全クラスで全称成立。
+
+**系 (P0)₄/₅**: 2|H₀(t)| > W(t) が有効直線上のすべての
+「実」点 t で成立（有理性不要）。全セルの pos 集合が 0 を含まず
+（付録 A.2・i=0 の原子は有効領域に実根なし）、CC4/CC5 の帰属に
+i=0 がないことによる。
 
 ## 対象範囲
 
