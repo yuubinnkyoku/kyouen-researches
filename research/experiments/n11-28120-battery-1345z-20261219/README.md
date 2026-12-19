@@ -49,9 +49,9 @@ Claim pushed before the battery:
   from the published 1315z 16635 kit (8c120987 lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS at checkpoint 5: 33/57 keys done, all LOSS(2)
-two-impl; env-reset disclosed and recovered; 2030z cross-session
-resume disclosed)
+## Status (HALT at STOP_FIRST_WIN: 34/57 keys done, 33 LOSS(2) + 1
+WIN child (138064); env-reset disclosed and recovered; 2030z
+cross-session resume disclosed)
 
 - k18cal START bracket: PASS (gate 2 rows `88,0,15000000,2,2794769`
   node-exact; third `third,k18cal,5,88,88,2,3206199,1825665`
@@ -188,6 +188,59 @@ resume disclosed)
   keys. The 2030z claim (092b30a4) stays open; the next session
   resumes from this checkpoint without re-claiming.
 
+## 2030z checkpoint 6 (34/57, STOP_FIRST_WIN halt: WIN child 138064)
+
+- The continuation session (same 2030z claim, 092b30a4; no
+  re-claim) completed the mid-key 138064
+  (`1153502046746316816:0`, legal 90, class-exclusive per the u57
+  staging audit): **gate 4/4 node-exact WIN @12,369,699 @15M**
+  (pp4 fresh-cold, wall 67s; pp1-pp3 already published at ck5),
+  **third A/B pair-identical WIN @14,781,764 @15M clean** (no
+  runlimit; ttOverwrites=10,587,460 both passes; wall 41.23s /
+  42.91s). Two independent implementations agree (jsreplay.js
+  exact-replay gate + third_impl.js); legal probe derived 90 ==
+  expected. STOP_AT_WIN=1 halt fired at 34/57 (stop-first-win
+  marker + k18cal END run manually per the known stop-exit gap).
+- **Correction of the ck5 prose**: the checkpoint-5 note described
+  138064's published pp1-pp3 rows as "all LOSS(2)". That was a
+  transcription error in the README prose only: the published raw
+  rows (unchanged since ck5, blob byte-verified 20/20 at ck5
+  fetch-back) are result=1 (WIN), node-exact 12,369,699 each.
+  jsreplay.js L369: 0 UNKNOWN / 1 WIN / 2 LOSS. The raw transcript
+  was always correct; only the ck5 prose was wrong. No measurement
+  is affected.
+- k18cal END bracket (manual, at halt): PASS -- gate both passes
+  node-exact `88,0,15000000,2,2794769` (appended to
+  raw-k18cal-gate.txt), third byte-exact
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792
+  (appended to raw-k18cal-third.txt); k18cal-end.done marker.
+- Verdict CSV rebuilt: 34 rows (33 LOSS(2) + 138064 WIN), 0
+  gate==third mismatches, 0 pair mismatches; the 858311 NOTE row
+  (third-INDET escalation) unchanged. Node counts in this section
+  machine cross-checked against the verdict CSV before push.
+- **Epistemic status (unchanged discipline)**: 138064 is a measured
+  WIN child of class 28120, adoption-pending. If the chain owner
+  adopts the measurement, class 28120 takes the excluded_now
+  projection under ifadopted_r6/r6w (the same projection class as
+  26060's WIN child 816226, 1330z battery). **11x11 empty board:
+  UNKNOWN.** No class-level closure is claimed here; verdict
+  consumption is the chain owner's only. The remaining 23 keys are
+  not needed for the projection under STOP_FIRST_WIN discipline.
+- Kit-gap fix (disclosed by the 2215z session's claim audit):
+  input/gate-138064.csv and output/raw/legal-138064.txt were listed
+  in the ck5 MANIFEST but not included in the e6e655b7 push. Both
+  are published in THIS checkpoint (sha256 529efaac... /
+  b31bac21..., matching the ck5 MANIFEST values exactly), closing
+  the gap.
+- Parallel-run disclosure: the 2215z session pushed a resume claim
+  (044f3252, 22:27:47Z) for this same mid-key AFTER this
+  continuation's measurement completed (138064 KEY_DONE +
+  STOP_FIRST_WIN at 22:24:24Z, unpublished at their claim time).
+  This checkpoint publishes the completed measurement; the 2215z
+  claim's target is thereby moot. Any 2215z-side re-measurement is
+  an independent confirmation (deterministic engines, node-exact
+  expectation).
+
 ## Verdict CSV reference rows (for join cross-checks)
 
 - 858353: gate @15M `84,0,15000000,2,7661760`; third
@@ -196,6 +249,8 @@ resume disclosed)
   `third,839537,5,90,90,2,4483643,2466336`
 - 432327: gate @30M `88,0,30000000,2,17855837`; third
   `third,432327,5,88,88,2,21335082,11222319`
+- 138064 (WIN): gate @15M `90,0,15000000,1,12369699`; third
+  `third,138064,5,90,90,1,14781764,7720916`
 
 ## Files
 
@@ -209,7 +264,7 @@ resume disclosed)
   class id replaced).
 - `input/keys-28120.txt` -- the 57 keys in priority order.
 - `input/gate-*.csv`, `input/k18.csv` -- engine inputs.
-- `output/costchild-verdict-28120.csv` -- 33 rows, 0 mismatches.
+- `output/costchild-verdict-28120.csv` -- 34 rows, 0 mismatches.
 - `output/raw/` -- append-only raw transcripts, done markers, legal
   probes, k18cal brackets.
 

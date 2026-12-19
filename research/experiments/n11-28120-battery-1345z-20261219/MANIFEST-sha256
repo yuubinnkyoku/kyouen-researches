@@ -1,6 +1,6 @@
 # MANIFEST-sha256 (n11-28120-battery-1345z-20261219)
-# every file in this kit, sha256, regenerated 2026-12-19T22:38:00Z (checkpoint 5, 2030z session end state; 138064 mid-key pp1-pp3 published)
-39eb17a96bf1d9a908ab541e243d061bce15a94f097b7bcfa63f1d7df0e61ba5  README.md
+# every file in this kit, sha256, regenerated 2026-12-19T22:41:00Z (checkpoint 6: STOP_FIRST_WIN halt, WIN child 138064, 34/57; supersedes the ck5 22:38:00Z manifest)
+b8aa882440b33176a545c26fbbe3dda27278f00764c1cdab79cccd7602737c5e  README.md
 529efaac54d7495ed7972abce9408f545c7791e44c06e350ce6af1d90f7706a1  input/gate-138064.csv
 43575344e142df83a53c4638a6bd2e69c2bd813ba106e1df559e5dcc34f23b1d  input/gate-23801.csv
 e07492cf624d6f794492b61729a79ec13d5e265c9b1d18dc7f027011004e4e05  input/gate-245370.csv
@@ -36,7 +36,8 @@ c25857561508c50e6ac45642e18a5554e31596d3d526835cca9204110ed3b1f3  input/gate-858
 c4b730e3298a0f1f9307a0b0e48a0baa19032640db04e61325876e03f25ea1ae  input/gate-858742.csv
 ece228430fce678e0e33cfd90fc827026ac6b64cb9b3ea85a506b76b5c8c8cac  input/k18.csv
 fe2c331fcf569d08e102bc831e5a314c985600018eeffeeeb4cf9e616d3fd920  input/keys-28120.txt
-88d69b6951f3afb9132a14e1151ad61c5486d496bbbf0afef640692e439176be  output/costchild-verdict-28120.csv
+10e19208e64dcc86c853c26cc5bd67f578dbefff6cf2b30aecb91e8874406249  output/costchild-verdict-28120.csv
+3d2696f11640b46d52c2f0753eb3887bfb55bcb5f80bb01f522a5d9bf79e058e  output/raw/done-138064.txt
 aca050ce63570ecf3a9808f66f04aaca0c189ff5d27960e24e29397b701a7437  output/raw/done-23801.txt
 3f1c50e3048bed67bbd8eda68f7aaa0ca9fd0c4a67704ad1d4223ced29b22c0e  output/raw/done-245370.txt
 64ebc087341f8832e44344d93154bae7059b9320d22a02d9259ea201166ee115  output/raw/done-344004.txt
@@ -70,6 +71,7 @@ ca74028bd6e422cc7f9273496d7c7b17edcdea46dd5c5458d560e464ed0d5cdf  output/raw/don
 2eb6f4251bbb181d321fe18affe75ef6953deb6286c211140cbb4499a6b4e750  output/raw/done-858623.txt
 935b7aecf32b4d3ea26dfb2c3cc04f12909bdcb0372559d95d92bf7ae9fe45bc  output/raw/done-858707.txt
 947fd7f20a5cec848ba5aaaa553a583b8b7eb2c2ff9758c998840696a8b2d889  output/raw/done-858742.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/raw/k18cal-end.done
 5b479cc43899edb17b3f89c8f3b128acf3165b0bc7b8968d32f17a4f26800f57  output/raw/k18cal-start.done
 b31bac21af933a93c26fd991603e8d9f8ad0f23c816ebda950f44d0b31119e40  output/raw/legal-138064.txt
 a83586e4ad36bfd1ae5fc72f6a4a426eab49c1cb626b0fd6c3c4267c49cb8040  output/raw/legal-23801.txt
@@ -105,13 +107,14 @@ ae424c40dc3fa96c92478b9c2b64f96536f72ebda15b1c2bab7dc7505cfd6692  output/raw/leg
 fa46a028f36cc6abef8f76bfdd0366435d84affe0e63ca74b8cf2f3527e72191  output/raw/legal-858623.txt
 f186e6d46a6550d721d804ee7f936051902203a0ef4f92626f39c8a4abc7b510  output/raw/legal-858707.txt
 3632e58bce1e25dc00dc276e82abc169b5fc921bfe3d665e69f4037bcaa2376d  output/raw/legal-858742.txt
-063c65dd31ac8dc75f216ff75436c75393c379b1b03aec912d4ca99cd8f38ed7  output/raw/raw-gate-passes.txt
-22ffba5d54769666630cdafb2d501eaf3aff37feb7bf6ad410130b241d974c9c  output/raw/raw-k18cal-gate.txt
+4a1b4ff9f478ba61886a587f8c401d0b90e50f75dc9b4d0ca6563c323bf2faf7  output/raw/raw-gate-passes.txt
+d119109e259f863847543a7d10303099cdf62b970d81115243b424049eaeda7f  output/raw/raw-k18cal-gate.txt
 b281f9e7fee77337784f9869db46818e173054d2294c141941ab245fa0c01810  output/raw/raw-k18cal-resume-1830z.txt
 edb9d89ccb501b205a14b24dabb0c9232768aa490cec2c96e67a127ef787a4fa  output/raw/raw-k18cal-resume-2030z-2.txt
 c25dbfc586cbdd6517ced7fb4bfb461358fbd871a4ea8c87b31c92ae8f692429  output/raw/raw-k18cal-resume-2030z.txt
-5a2d9a4ea3955301eda7916470a954bdbd6362d2208ad0df0078b666f58fdbf0  output/raw/raw-k18cal-third.txt
-62a0b7f0ce3e02237af37ba648630f451945bb9ac106d1eab05e695917dcbf44  output/raw/raw-third.txt
+1ac2064dc4393228670949f9a12640482df838edab201291526c429a73f7e626  output/raw/raw-k18cal-third.txt
+607ee60dcb0fbcb8f1bd3889fa8544453d2e119a26979aef428c0003ba3e0bfa  output/raw/raw-third.txt
+a991daf31f3ae356c41d5537351e10218f598a82903e982988bcaf287a594310  output/raw/stop-first-win.txt
 2f734d22d1aa24e10e29fed4c13bdabac6e64b748fa666dee0cbbee4c7db0d1d  scripts/build_verdict.py
 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df  scripts/jsreplay.js
 2a1b783b61b7e395ba08a5412f27c86e25f68d32a2dfc3377185104d616c8d4a  scripts/measure_28120.sh
