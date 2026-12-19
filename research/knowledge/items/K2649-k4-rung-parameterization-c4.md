@@ -1,6 +1,6 @@
 ---
 id: K2649
-title: "定理 T4a（k=4 クラスの構造: |B| = 18・rung 5 本の陽パラメータ化・全称・手証明+機械検証）+ 予想 C4（k=4 failure 判定式: t ∈ (1, β₄) ∪ (γ₄, δ₄)・β₄ ≈ 1.138890 は 6 次式の根・γ₄ = √((11+4√6)/5)・δ₄ = √((5+√17)/2)・2549 ユニット+Farey 2666 厳密点検証・境界は Sturm 認証済み）+ k=4 での (★)・(P3)・mod 8 支持"
+title: "定理 T4a（k=4 クラスの構造: |B| = 18・rung 5 本の陽パラメータ化・全称・手証明+機械検証）+ 予想 C4（k=4 failure 判定式: t ∈ (1, β₄) ∪ (γ₄, δ₄)・β₄ ≈ 1.138890 は 6 次式の根・γ₄ = √((11+4√6)/5)・δ₄ = √((5+√17)/2)・2549 ユニット+Farey 2666 厳密点検証・境界は Sturm 認証済み）+ 系 Tka（k 一般: |B| = 4k+2・rung k+1 本・全 k で手証明+機械検証）+ k=4 での (★)・(P3)・mod 8 支持"
 kind: theorem
 status: proved
 topics:
@@ -13,6 +13,7 @@ aliases:
 - THEOREM T4a (universal, hand proof + machine check, 0130z): for m = p^4*u (p = A^2+B^2 prime 1 mod 4, A > B >= 1, gcd 1, opposite parity, u a product of 3 mod 4 primes, odd), |B| = 18 with exactly 5 rungs {0, x1, x2, x3, x4}; rung 0 has 2 points (0, +/-H0), each other rung 4 points (+/-xj, +/-Hj); with c = A^2-B^2 (odd), d = 2AB (0 mod 4): x1 = 2ABp^3*u (H1 = c*p^3*u), x2 = 4ABcp^2*u (H2 = |A^4-6A^2B^2+B^4|*p^2*u), x3 = |2AB(3A^4-10A^2B^2+3B^4)|*p*u (H3 = |(A^2-B^2)(A^4-14A^2B^2+B^4)|*p*u), x4 = 8AB|A^2-B^2||A^4-6A^2B^2+B^4|*u (H4 = |A^8-28A^6B^2+70A^4B^4-28A^2B^6+B^8|*u), H0 = p^4*u; class representatives z_j = p^j*(c-di)^(4-j), j = 0..4 (label j = class number, NOT value order: x1 is largest near t = 1). Hand proof: Z[i] UFD, representations of p^8 = units x (A+iB)^j (A-iB)^(8-j), conjugate classes {j, 8-j} share a rung, j = 4 real class gives (0, +/-p^4); parity (Re odd, Im = 0 mod 4) selects exactly 2 of 4 unit multiples per class (x = 0 mod 4); 3 mod 4 primes of u divide both coordinates (u-reduction, homogeneity u = 3 spot-checked). Machine-verified: 2549 units (p <= 5e4), 0 mismatches
 - CONJECTURE C4 (k=4 failure criterion, VERIFIED but NOT YET PROVED, 0130z): a k=4 class FAILS (D = W) iff t = A/B in (1, beta4) union (gamma4, delta4), where beta4 = sqrt(s_beta), s_beta = the unique root in (1, 1.3) of 9s^3-53s^2+59s-7 (beta4 = 1.138890264606...), gamma4 = sqrt((11+4*sqrt(6)/5) = 2.039507733... (root of 5t^4-22t^2+5), delta4 = sqrt((5+sqrt(17))/2) = 2.135779206... (root of t^4-5t^2+2). Integer criterion: s = (A/B)^2, P = 9s^3-53s^2+59s-7, Q = 5s^2-22s+5, R = s^2-5s+2, failure iff (P > 0 and Q < 0) or (Q > 0 and R < 0). All three boundaries are W-side crossings (x1 = 2|x4|, x2 = 2|x4|, x2 = 2x3) with machine-derived crossing polynomials C_beta = 2t(9t^6-53t^4+59t^2-7), C_gamma = 4t(t^2-1)(5t^4-22t^2+5), C_delta = -8t(t^2+1)(t^4-5t^2+2), Sturm-certified: no rational roots, 1 < beta4 < gamma4 < 2.1112 < delta4, sign patterns of P/Q/R verified. On failure W = D = 2*x4 (interval 1) or 2*max(x3, x4) (interval 2), winner {-xa, -xb, 0, xb, xa} with {xa, xb} = {x2, x4} (interval 1) or {x3, x4} (interval 2), x3 = x4 switch at the root of 7t^6-35t^4+21t^2-1 (t = 2.0768..., interior of interval 2); the D-side winner is the same subset on both sides of each boundary. The third root of f_beta (t = 2.1112, s3 = 4.4573) is an x1 = 2|x4| crossing inside interval 2 and non-binding. CONTRAST: k=2 unbounded (t > 2+sqrt(5)), k=3 bounded 1 interval, k=4 bounded 2 intervals — first case where the failure region is disconnected
 - VERIFICATION (finite, decisive, 0 violations): census 1125 units p <= 2e4 (119 failures: 92 interval 1 + 27 interval 2) + out-of-sample 1424 units (2e4 < p <= 5e4, 155 failures), integer criterion 0 mismatches, W = 2x4 / 2max 0 mismatches; Farey sweep 2666 exact-integer points (B <= 48, t in (1, 3]: 1424 points, 170 failures; B <= 12, t in (3, 30]: 1242 points, 0 failures) with exact integer brute vs criterion 0 mismatches and winner-structure 0 violations (primality NOT required: the T4a integer formulas give 18 points on x^2+y^2 = p^8 for any coprime (A, B), so this tests the model-level statement at all rational t); float map finds no other failure region (t = 1.0001 fails, so interval 1 is open at 1)
+- COROLLARY Tka (universal structure for ALL k, hand proof + machine check, 0130z addendum): the Z[i] argument of T3a/T4a generalizes verbatim: for m = p^k*u (same hypotheses), |B(m)| = 4k+2 with exactly k+1 rungs; rung 0 has 2 points (0, +/-p^k*u), each other rung 4 points (+/-x_j, +/-H_j); class representatives z_j = p^j*(c-di)^(k-j), j = 0..k, rung value = |Im z_j|*u, height = |Re z_j|*u (proof: representations of p^(2k) are units x (A+iB)^j (A-iB)^(2k-j), j = 0..2k; conjugate classes {j, 2k-j} share a rung; the middle class j = k is real (rung 0); parity Re odd / Im = 0 mod 4 selects 2 of 4 unit multiples per class; inert 3 mod 4 primes of u divide both coordinates). This answers the "rung-count general rule" open question (k+1 rungs, NOT value-sorted labels); the k-specific explicit polynomial formulas and failure criteria (T3a/C3, T4a/C4) remain the hard part. Machine-verified: k = 2, 3, 4, 5 x 80 primes p <= 1000 (1 mod 4) x u in {1, 3}: point counts, rung counts, per-rung point counts, and rung/height values all match z_j formulas, 0 violations (k5check.py, K5CHECK OK)
 - SUPPORT (finite, 2549 units): (star) 0 violations and pos <= 2 ({0: 225, 1: 395, 2: 505}) in k=4, supporting both conjectures beyond the universally proved k <= 2 range (k=3: K2647/K2648); w2 (W = 2 mod 4, 62 units) gap >= 10486, modified conjecture holds; all 274 failures have W = 0 mod 8 (K2623 supported at k=4), W mod 16 in {0: 245, 8: 29} so the mod-16 strengthening does not extend to k=4 either (same as k=3)
 relations:
 - type: depends_on
@@ -64,6 +65,12 @@ artifacts:
 - path: research/experiments/k4-prelim-0130z-20261219/outputs/k4bounds-log.txt
   role: evidence
   note: Sturm 認証ログ（K4BOUNDS OK）
+- path: research/experiments/k4-prelim-0130z-20261219/scripts/k5check.py
+  role: verification
+  note: 系 Tka の機械検証（k = 2..5 × 80 素数 × u ∈ {1,3}・点数・rung 数・rung 内点数・rung/高さ値が z_j 式と全一致・K5CHECK OK）
+- path: research/experiments/k4-prelim-0130z-20261219/outputs/k5check-log.txt
+  role: evidence
+  note: k5check 実行ログ（K5CHECK OK）
 - path: research/experiments/k4-prelim-0130z-20261219/README.md
   role: doc
   note: キット概要・再現手順・エピステミックな位置づけ
@@ -114,6 +121,16 @@ x²+y² = p⁸ 上の 18 点を生成することを利用）・float 地図。
 W ≡ 0 mod 8（K2623 支持）。mod 16 強化は k=3 同様拡張しない
 （W ≡ 8 mod 16 の failure が存在）。w2 の gap ≥ 10486。
 
+### 系 Tka（k 一般の構造・0130z addendum）
+
+T3a/T4a の Z[i] 論法は一般 k にそのまま一般化する: m = p^k u のとき
+|B(m)| = 4k+2・rung ちょうど k+1 本（rung 0 は 2 点・他は各 4 点）・
+類代表 z_j = p^j(c−di)^{k−j}（j = 0..k）。これは「rung 本数の一般則」
+の開示問題（k+1 本・ラベルは類番号で値ソートではない）に答える。
+k 固有の陽多項式と failure 判定（T3a/C3・T4a/C4）が難所のまま。
+機械検証: k = 2..5 × 80 素数（p ≤ 1000）× u ∈ {1,3} で点数・rung 数・
+rung 内点数・rung/高さ値がすべて z_j 式と一致（k5check.py・K5CHECK OK）。
+
 ## 開示
 
 - C4 は予想（verified）であり全称定理ではない。本項目で
@@ -128,4 +145,7 @@ W ≡ 0 mod 8（K2623 支持）。mod 16 強化は k=3 同様拡張しない
 - PQ 族（m = pq）の 2 変数パラメータ化（K2645 予備観察:
   n=18・rung 5 本・failure 27/210）。
 - (★)(P3) の k=4 全称化（C4 機械証明の後・K2647/K2648 の枠組み）。
-- k=5（m = p⁵u）の構造: rung 本数の一般則（k+1 本?）の検証。
+- C5（k=5 failure 判定）: 構造は系 Tka で確定済み（22 点・rung 6 本）。
+  残るは z_j = p^j(c−di)^{5−j} の陽多項式と failure 領域の導出。
+  k=2 非有界 → k=3 有界 1 区間 → k=4 有界 2 区間の trend が
+  k=5 でどう続くか（3 区間? 領域個数の一般則?）。
