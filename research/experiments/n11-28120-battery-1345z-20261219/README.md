@@ -226,6 +226,25 @@ halt on WIN child 138064; 33 LOSS(2) two-impl + 1 WIN(1) two-impl;
 - Verdict CSV rebuilt: 34 rows, 0 gate==third mismatches, 0 pair
   mismatches (33 LOSS(2) + 138064 WIN(1), both two-impl; NOTE row for
   858311 third-INDET escalation unchanged).
+- **Parallel-publication disclosure (important)**: the 2030z session did
+  NOT end at its own "session end" checkpoint 5 - it continued,
+  completed 138064 independently at 22:24:24Z (its done marker,
+  published in its checkpoint 6, commit 2e52aa38 at 22:35:33Z), and
+  pushed its own ck6 + claim closure 35 seconds before this session's
+  ck6 (ae7b4ad9, 22:36:08Z), which then overwrote the kit files. The
+  two independent measurements agree **node-exact**: their pp4
+  @12,369,699 result=1 (wallS 67 vs this session's 68), their third
+  A/B @14,781,764 ttOverwrites=10,587,460 (wallS 41.23/42.91 vs
+  42.66/42.67) - a cross-session fresh-cold replication of the WIN
+  child by two independent sessions. Non-138064 rows byte-identical
+  (machine-diffed). This session's ck6 is a superset (adds rv1/rvA/
+  rvB independent re-verification rows and the 2215z bracket files);
+  the 2030z side's authoritative records are its commit 2e52aa38
+  (claim 092b30a4 CLOSED, log part-2), which remain untouched on
+  main. The 2215z claim (044f3252) was pushed at 22:27:47Z on the
+  visible main state (latest 28120 commit = ck5 "session end",
+  22:20:07Z; no in-flight indication) - post-measurement in fact, as
+  the 2030z ck6 message correctly notes.
 - **28120 takes the excluded_now projection under ifadopted_r6
   (adoption-pending)**: 34/57 measured, 1 WIN child, 23 unmeasured
   keys (all serves_count 1, class-exclusive; no dual-service key
