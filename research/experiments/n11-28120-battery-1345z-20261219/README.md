@@ -49,8 +49,8 @@ Claim pushed before the battery:
   from the published 1315z 16635 kit (8c120987 lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS at checkpoint 1: 6/57 keys done, all LOSS(2)
-two-impl)
+## Status (IN PROGRESS at checkpoint 2: 14/57 keys done, all LOSS(2)
+two-impl; env-reset disclosed and recovered)
 
 - k18cal START bracket: PASS (gate 2 rows `88,0,15000000,2,2794769`
   node-exact; third `third,k18cal,5,88,88,2,3206199,1825665`
@@ -73,6 +73,37 @@ two-impl)
   during 432327's 15M INDET passes and 30M battery); the resume-safe
   per-pass skip grep re-used all completed gate rows, no malformed raw
   lines, no re-measurement of any completed pass.
+- No WIN child yet; battery continues (STOP_AT_WIN=1 armed).
+
+## Env-reset disclosure (checkpoint 2, ~14:41Z)
+
+- A sandbox environment reset (Koyeb remote execution failure, the same
+  class as the 1215z/1330z sessions' resets) destroyed the local work
+  dir after checkpoint 1 was published; 6 keys measured post-checkpoint
+  (849066/850981/852816/854646/857864/857904, all LOSS(2) two-impl)
+  were lost unpublished.
+- Recovery: the kit was restaged from the published checkpoint 1
+  (commit 5dfbc26a; all 31 files sha256-verified against the published
+  MANIFEST, engine pins byte-exact) and the 6 lost keys were
+  re-measured fresh-cold post-reset. Zero published measurement was
+  lost (every-checkpoint discipline, 0625z/0648z lessons).
+- **Cross-environment reproducibility**: all 4 lost keys whose
+  pre-reset node counts were captured in the session transcript
+  (849066 @4,372,758; 850981 @3,549,838; 852816 @5,326,623; 854646
+  @7,871,347) reproduced **node-exact** post-reset (fresh-cold,
+  rebuilt environment). Independent confirmation of the 1910z
+  resume-safe protocol result.
+
+## Checkpoint 2 status (14/57)
+
+- 14 keys done, **all LOSS(2) two-impl** (verdict CSV 14 rows, 0
+  gate==third mismatches, 0 pair mismatches). 13 resolved @15M;
+  432327 via the 30M battery path (see checkpoint 1 rows).
+- New keys since checkpoint 1 (all LOSS(2) @15M): 849066 (legal 94)
+  @4,372,758; 850981 (95) @3,549,838; 852816 (103) @5,326,623; 854646
+  (98) @7,871,347; 857864 (91) @3,924,577; 857904 (93) @5,569,780;
+  783262 (94) @2,863,479; 344004 (90) @4,844,575.
+- Legal probe 14/14 derived == expected; 0 LEGAL_MISMATCH rows.
 - No WIN child yet; battery continues (STOP_AT_WIN=1 armed).
 
 ## Verdict CSV reference rows (for join cross-checks)
