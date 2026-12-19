@@ -49,8 +49,9 @@ Claim pushed before the battery:
   from the published 1315z 16635 kit (8c120987 lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS at checkpoint 2: 14/57 keys done, all LOSS(2)
-two-impl; env-reset disclosed and recovered)
+## Status (IN PROGRESS at checkpoint 3: 23/57 keys done, all LOSS(2)
+two-impl; env-reset disclosed and recovered; 2030z cross-session
+resume disclosed)
 
 - k18cal START bracket: PASS (gate 2 rows `88,0,15000000,2,2794769`
   node-exact; third `third,k18cal,5,88,88,2,3206199,1825665`
@@ -106,6 +107,46 @@ two-impl; env-reset disclosed and recovered)
 - Legal probe 14/14 derived == expected; 0 LEGAL_MISMATCH rows.
 - No WIN child yet; battery continues (STOP_AT_WIN=1 armed).
 
+## 2030z cross-session resume (checkpoint 3, 23/57)
+
+- The 1830z session resumed the battery (checkpoint 1 at 16/57,
+  ba4da18b: 857960 LOSS(2) @15M, 858015 LOSS(2) via 30M escalation
+  @15.4M nodes, both two-impl; resume k18cal bracket PASS) and ended
+  with 858111 mid-flight (4/4 gate passes published LOSS(2), third
+  pair pending). No 28120 activity on main between ba4da18b (18:35Z)
+  and this session's claim (092b30a4; HEAD at claim check 07279a07 -
+  the same session's own 26060 closure).
+- Audit-first re-parse of the published raw BEFORE the claim: 76 gate
+  replay rows = 17 keys (15 x 4 LOSS(2) passes + 432327/858015 with
+  4 INDET @15M + 4 LOSS(2) @30M), **0 WIN children**, 32 third rows
+  16 pairs, verdict CSV 16 rows 0 mismatches - no closure-by-audit
+  opportunity, measurement resume.
+- Staging: 62-file kit fetched via the github_app connector +
+  file_system bridge; the published 1345z MANIFEST is STALE (55
+  entries; the 1830z checkpoint-1 push did not regenerate it) - the
+  4 differing files (README, verdict CSV, raw-gate-passes,
+  raw-third) are the known checkpoint-modified files and were
+  integrity-verified by a build_verdict.py rebuild from the fetched
+  raw transcripts (byte-exact after the usual CRLF restore; sha256
+  11febb0253f04301afa9366702d9a49378ec6cf7935a4912e46d6589240bf77a).
+  Engine pins byte-exact before any measurement. This checkpoint
+  regenerates the MANIFEST (disclosed fix of the 1830z staleness).
+- k18cal resume bracket (2030z): PASS (`raw-k18cal-resume-2030z.txt`;
+  gate both passes node-exact `88,0,15000000,2,2794769`, third
+  byte-exact `third,k18cal,5,88,88,2,3206199,1825665`,
+  ttOverwrites=66792).
+- 7 keys measured this session, all LOSS(2) two-impl @15M: 858111
+  (mid-key completion: legal re-derived 85 == expected, third A/B
+  pair-identical @4,388,626), 858031 (gate @3,832,879 / third
+  @4,460,688), 858444 (gate @8,142,500 / third @9,713,860), 695208
+  (gate @3,563,621 / third @4,114,628), 23801 (gate @3,751,821 /
+  third @4,442,720), 858485 (gate @12,000,216 / third @14,349,301),
+  858375 (gate @6,575,545 / third @7,636,390). Verdict CSV 23 rows,
+  0 mismatches. Three foreground slice timeouts (295s host cap)
+  mid-key disclosed; the resume-safe skip grep completed 858444,
+  23801 and 858485 cleanly with zero re-measurement.
+- Next key in flight: 858311. 34 keys remain.
+
 ## Verdict CSV reference rows (for join cross-checks)
 
 - 858353: gate @15M `84,0,15000000,2,7661760`; third
@@ -127,7 +168,7 @@ two-impl; env-reset disclosed and recovered)
   class id replaced).
 - `input/keys-28120.txt` -- the 57 keys in priority order.
 - `input/gate-*.csv`, `input/k18.csv` -- engine inputs.
-- `output/costchild-verdict-28120.csv` -- 6 rows, 0 mismatches.
+- `output/costchild-verdict-28120.csv` -- 23 rows, 0 mismatches.
 - `output/raw/` -- append-only raw transcripts, done markers, legal
   probes, k18cal brackets.
 
