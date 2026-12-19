@@ -24,6 +24,10 @@ relations:
 - type: related
   target: K2649
   note: φ/π 無理性 (Conway–Jones) は等号強制ケース {m,n} = {3,2} の排除に引き続き使用 (s 非依存)
+- type: related
+  target: K2683
+  note: s24probe の「s ∈ {2,4} で 130/190 spot が D ≠ D(T)」観察は K2683 (2135z) で構造的に完全決定された (3 分類: s=4 は ep 符号で完全分離、s=2 は常に q0 族勝利。勝者閉形式 2M sin2φ・2Mcosφ(sin3φ−cos3φ) は手証明済み、190/190 一致)。SHARP-core の s >= 6 前提の下界が最適であることの構造的実証
+
 artifacts:
 - path: research/experiments/sharp-s6-2040z-20261219/proof.md
   role: proof

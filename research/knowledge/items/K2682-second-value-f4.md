@@ -24,6 +24,10 @@ relations:
 - type: related
   target: K2678
   note: minV = 2h_{p3} (TOP3) と V-EXCL により family spot では D = D(T) < minV < 残り全 box という順序の第 2 段目が本法則で埋まった
+- type: related
+  target: K2683
+  note: 第 2 値法則 second = min{minV, F4box} の s >= 6 境界が最適であることが K2683 (2135z) で確認された (s ∈ {2,4} では F4 族が存在せず、第 2 値は s=2・s=4 ep>0 で D(T) 値、s=4 ep<0 で minV。minV 値が達成されない初の実例)
+
 artifacts:
 - path: research/experiments/second-value-2130z-20261219/proof.md
   role: proof
