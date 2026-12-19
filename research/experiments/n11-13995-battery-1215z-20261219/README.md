@@ -52,22 +52,36 @@ affect this battery's target choice.
   from the published 1030z 7397 kit (6c49e0dd) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (checkpoint 1 - IN PROGRESS, 8/57 banked, all LOSS(2) two-impl)
+## Status (checkpoint 2 - IN PROGRESS, 16/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS (both pins byte-exact:
   `88,0,15000000,2,2794769` x2; third
   `third,k18cal,5,88,88,2,3206199,1825665`, ttOverwrites=66792).
-- 8/57 keys measured, **all LOSS(2) two-impl @15M cap** (verdict CSV 8
+- 16/57 keys measured, **all LOSS(2) two-impl @15M cap** (verdict CSV 16
   rows, 0 gate==third mismatches, 0 pair mismatches; no INDET
-  escalations so far): 479984, 479986, 479983, 479985, 479977, 216149,
-  479990, 479987 (worklist priority order). Gate node range
-  2,115,074 (479983) .. 11,657,386 (479990); third A/B pair-identical
-  on every key.
-- Two slices were killed by the host tool timeout mid-key (after
-  479990 gate pp4, and once more later): no malformed raw lines
-  (verified by field-count audit), completed passes re-used via the
-  skip check on resume (resume-safe design working as intended;
-  disclosed).
+  escalations so far). Gate node range 2,115,074 (479983) ..
+  11,657,386 (479990); third A/B pair-identical on every key.
+- **Environment reset disclosure (~12:52Z, after checkpoint 1)**: the
+  sandbox execution host failed (Koyeb remote) and the local work dir
+  was lost. Re-staged from the published checkpoint-1 kit (engine
+  sha256 pins re-verified byte-exact before any further measurement;
+  all 8 published done markers + raw transcripts restored from main).
+  Lost with the work dir: 15 unpublished keys (479988, 479989, 479991,
+  479978, 479979, 479980, 479981, 479982, 421882, 426155, 430446,
+  434213, 438085, 441613, 448419; all LOSS(2) at measurement time
+  pre-reset - pre-reset node counts were NOT published, so no
+  node-exact comparison is possible for these; the re-measurements are
+  the only rows of record). Re-measurement from scratch began at
+  12:58Z; the first re-measured keys (479988, 479989, 479991, 479978,
+  479979) all came out LOSS(2) two-impl again (fresh-cold,
+  post-reset measurements disclosed). Fourth independent confirmation
+  of the resume-safe protocol (cf. 1910z, 0648z, 1030z sessions);
+  every-checkpoint publication again meant zero loss of published
+  measurements.
+- Slices killed by the host tool timeout mid-key (3 times so far):
+  no malformed raw lines (verified by field-count audit), completed
+  passes re-used via the skip check on resume (resume-safe design
+  working as intended; disclosed).
 - Battery continues from `output/raw/` done markers (claim continues,
   no re-claim needed).
 
