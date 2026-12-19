@@ -36,3 +36,18 @@ crossing H_0+h_2 = 2x_2 at t = 2+sqrt(5)) is grid-verified only
 ## Status
 
 - IN PROGRESS as of 12:33Z.
+
+- CLOSED 2026-12-19 (1230z session): kit
+  `research/experiments/k2-trichotomy-1230z-20261219/` + K2671
+  (Theorem k2map, proved) + log
+  `research/log/2026-12-19-k2-trichotomy-1230z.md`. Plan steps 1-3 DONE
+  with a corrected statement: the K2670 W-formula turned out to be valid
+  only on [1+sqrt(2), inf) (not all of t > 1) and the K2670 D-formula
+  fails on (1, sqrt(3)) and (t_5, t_6); Theorem k2map is the corrected
+  universal account (W: 6 pieces, D: 5 pieces, failure iff t >= 2+sqrt(5);
+  Theorem F re-derived, gap region [2+sqrt(3), 2+sqrt(5)) theoremized).
+  The 12-class symmetry reduction was not needed (the walk handles all
+  252 subsets via 100/96 span classes). Machine-checked: 43 verified
+  sub-intervals, deterministic two-run byte-identical, independent
+  852-point validation 0 mismatches. Plan step 4 (census extension,
+  K2670 next-task (b)) NOT done, remains open.
