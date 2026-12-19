@@ -47,24 +47,21 @@ Claim pushed before the battery:
   from the published 0900z 34545 kit (5d79b6a4) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS - checkpoint 2: 11/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 3: 22/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS (gate 2 passes node-exact
   `88,0,15000000,2,2794769`; third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- 11/57 keys measured, all LOSS(2) two-impl (verdict CSV 11 rows,
+- 22/57 keys measured, all LOSS(2) two-impl (verdict CSV 22 rows,
   0 gate==third mismatches, 0 pair mismatches; all resolved @15M cap,
-  no INDET escalations so far). Node counts (gate @15M): 265110
-  3,944,428 / 265123 2,420,574 / 265092 2,265,955 / 265093 7,245,379 /
-  265097 4,276,007 / 221610 2,537,911 / 265129 3,586,465 / 225331
-  3,627,554 / 230628 4,817,756 / 235892 2,948,291 / 240864 4,253,135.
-  Third A/B pair-identical on every key (clean, ttOverwrites up to
-  4,223,741 on 265093).
+  no INDET escalations so far). Cumulative gate-node range
+  2,265,955 (265092) .. 7,245,379 (265093); third A/B pair-identical on
+  every key (clean).
 - One slice was killed by the host timeout mid-key 265097 (between gate
   pp4 and third A): no malformed raw lines (verified), gate rows
   complete, resume re-used them via the skip check (disclosed;
   resume-safe design worked as intended).
-- Next key in flight: 245731. Battery continues in foreground slices
+- Next key in flight: 265104. Battery continues in foreground slices
   (resume-safe: per-key done markers + append-only raw transcripts;
   every-checkpoint publication).
 
@@ -77,7 +74,7 @@ Claim pushed before the battery:
 - `scripts/build_verdict.py` - verdict CSV builder.
 - `input/keys-7397.txt` - the 57 keys in worklist priority order.
 - `input/k18.csv`, `input/gate-*.csv` - driver-written inputs.
-- `output/costchild-verdict-7397.csv` - verdict CSV (11 rows).
+- `output/costchild-verdict-7397.csv` - verdict CSV (22 rows).
 - `output/raw/` - append-only raw transcripts.
 
 ## Reproduce
