@@ -1,0 +1,173 @@
+{
+ "float_pins_j1": {
+  "1psqrt2": true,
+  "2psqrt3": true,
+  "sigma_1": true,
+  "sqrt25p10sqrt5_over_5": true,
+  "sqrt3": true,
+  "sqrt_5p2sqrt5": true,
+  "tau": true
+ },
+ "k7_sqrt3_structure": {
+  "class_0_3_6": [
+   0,
+   3,
+   6
+  ],
+  "generic_members": [
+   1,
+   2,
+   4,
+   5,
+   7
+  ],
+  "matches_K2658": true,
+  "max_mult": 5,
+  "real_rungs": [
+   3,
+   6
+  ],
+  "rung0": [
+   0
+  ],
+  "total": 30
+ },
+ "k8_1psqrt2_structure": {
+  "imag_rungs": [
+   2,
+   6
+  ],
+  "matches_expected": true,
+  "max_mult": 5,
+  "mult_at_0pmR": [
+   5,
+   5
+  ],
+  "real_rungs": [
+   4,
+   8
+  ],
+  "total": 34
+ },
+ "k=6": {
+  "collapse_ab": [
+   [
+    1,
+    6
+   ]
+  ]
+ },
+ "k=7": {
+  "collapse_ab": [
+   [
+    1,
+    6
+   ]
+  ]
+ },
+ "k=8": {
+  "collapse_ab": [
+   [
+    1,
+    6
+   ],
+   [
+    1,
+    8
+   ]
+  ]
+ },
+ "published_match": {
+  "k6_equals_sqrt3_only": true,
+  "k7_equals_sqrt3_only": true,
+  "k8_equals_sqrt3_and_1psqrt2": true
+ },
+ "radical_all_ok": true,
+ "radical_identifications": {
+  "1psqrt2_is_cot_pi_8": {
+   "P_b_root": true,
+   "minpoly_zero": true,
+   "order_detail": {
+    "p=2": true
+   },
+   "order_exactly_b": true
+  },
+  "cot_pi_10_is_sqrt_5p2sqrt5": {
+   "P_b_root": true,
+   "minpoly_zero": null,
+   "order_detail": {
+    "p=2": true,
+    "p=5": true
+   },
+   "order_exactly_b": true
+  },
+  "cot_pi_12_is_2psqrt3": {
+   "P_b_root": true,
+   "minpoly_zero": true,
+   "order_detail": {
+    "p=2": true,
+    "p=3": true
+   },
+   "order_exactly_b": true
+  },
+  "cot_pi_5_radical": {
+   "P_b_root": true,
+   "minpoly_zero": null,
+   "order_detail": {
+    "p=5": true
+   },
+   "order_exactly_b": true
+  },
+  "sigma_1_is_cot_3pi_16": {
+   "P_b_root": true,
+   "minpoly_zero": true,
+   "order_detail": {
+    "p=2": true
+   },
+   "order_exactly_b": true
+  },
+  "sqrt3_is_cot_pi_6": {
+   "P_b_root": true,
+   "minpoly_zero": true,
+   "order_detail": {
+    "p=2": true,
+    "p=3": true
+   },
+   "order_exactly_b": true
+  },
+  "tau_is_cot_pi_16": {
+   "P_b_root": true,
+   "minpoly_zero": true,
+   "order_detail": {
+    "p=2": true
+   },
+   "order_exactly_b": true
+  }
+ },
+ "t1_boundary": {
+  "k=5": {
+   "formula_k_plus_1": true,
+   "max_mult": 6,
+   "mult_at_0pmR": 5,
+   "mult_at_pmR0": 6
+  },
+  "k=6": {
+   "formula_k_plus_1": true,
+   "max_mult": 7,
+   "mult_at_0pmR": 7,
+   "mult_at_pmR0": 6
+  },
+  "k=7": {
+   "formula_k_plus_1": true,
+   "max_mult": 8,
+   "mult_at_0pmR": 7,
+   "mult_at_pmR0": 8
+  },
+  "k=8": {
+   "formula_k_plus_1": true,
+   "max_mult": 9,
+   "mult_at_0pmR": 9,
+   "mult_at_pmR0": 8
+  }
+ }
+}
