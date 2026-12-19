@@ -1,7 +1,8 @@
-# n11 class-17061 battery (0015z+1900z, 2026-12-19): IN-PROGRESS snapshot 2 —
-# r6 fail-closed queue item 17061@56, 7/56 unknown cost children measured so
-# far, ALL LOSS(2) two-impl (no WIN child yet; battery continues in later
-# sessions from done markers)
+# n11 class-17061 battery (0015z+1900z+2140z, 2026-12-19): COMPLETE — halted
+# at the first WIN child (stop-at-first-WIN protocol): 10/56 unknown cost
+# children measured, 9 LOSS(2) two-impl + WIN child 547154 two-impl -> class
+# 17061 excluded_now candidate under measurement adoption (adoption-pending;
+# verdicts NOT consumed)
 
 ## Epistemic state (read first)
 
@@ -138,3 +139,56 @@ next unmeasured in priority order: 503673 (1170935903116329024:16777280,
 legal 100). If all 56 keys measure LOSS, 17061 becomes a free-closure
 candidate under ifadopted_r6. Any WIN -> excluded_now (stop-at-first-WIN
 halt).
+
+
+## Snapshot-3 results (2140z resume, halt at the WIN child)
+
+Resume claim pushed before any measurement
+(`research/claims/2026-12-19-2140z-17061-resume-claim.md`, commit f8a6580b);
+audit-first re-parse of the published raw (160 gate rows / 7 keys / 0 WIN)
+done before the claim. Kit re-staged from the published kit itself (all 34
+files git-blob-SHA verified against main; the CRLF verdict CSV corrected to
+the published blob b1317f4d before any run), engine sha pins re-verified,
+resume k18cal bracket run in the fresh environment BEFORE measuring
+(raw-k18cal-resume-2140z.txt): gate pin `88,0,15000000,2,2794769` 2 passes
+node-exact, third pin `third,k18cal,5,88,88,2,3206199,1825665` node-exact
+(ttOverwrites=66792).
+
+New rows in `output/costchild-verdict-17061.csv` (now 10 rows; gate 4/4
+node-exact each; third A/B pair-identical each):
+
+- 503673 1170935903116329024:16777280 legal 100 — LOSS(2) two-impl @15M
+  (gate 4/4 @6,266,404 / third A/B @7,440,046)
+- 531376 1170935903116329024:33554496 legal 101 — 15M 4/4 INDET -> 30M
+  battery 4/4 LOSS @28,925,107; third A/B @30M hit the cap INDET
+  (runlimit:cap, 30,000,001) -> **first lane occurrence of a third-INDET at
+  a 30M resolving cap**: manual A60/B60 escalation at 60M, both LOSS(2)
+  @34,879,096 pair-identical (both pairs kept append-only; verdict CSV
+  records third_cap=60000000, NOTE third-INDET-at-gate-cap-escalated-60M;
+  build_verdict_17061.py extended with the 60M tier this session)
+- **547154 1170935903116329024:67108928 legal 94 — WIN(1) two-impl**
+  (gate 4/4 fresh-cold node-exact WIN @4,027,999 @15M; third A/B
+  pair-identical WIN @4,656,077, ttOverwrites=664,198) ->
+  STOP_FIRST_WIN halt at 10/56 (22:20:54Z)
+
+STOP_AT_WIN halt handling (2315z/2330z lesson): the driver's exit bypasses
+its k18cal END block, so the END bracket was run manually at halt
+(raw-k18cal-gate.txt / raw-k18cal-third.txt): gate pin
+`88,0,15000000,2,2794769` 2 passes node-exact, third pin
+`third,k18cal,5,88,88,2,3206199,1825665` node-exact. The WIN child was
+independently re-verified fresh-cold (raw-reverify-547154-2140z.txt):
+gate rv1 WIN @4,027,999 node-exact, third rvA/rvB WIN @4,656,077
+pair-identical node-exact (wallS excluded).
+
+All legal probes matched the worklist legal (fail-closed, 0 mismatches).
+Verdict CSV 10 rows, 0 gate-vs-third verdict mismatches, 0 pair mismatches,
+deterministic (two runs byte-identical, md5 a238ff951fa3b1ad75795cc49e51a247).
+
+## Bank status (adoption-pending, final)
+
+17061: **10/56 measured, 9 LOSS(2) two-impl + 1 WIN child (547154)
+two-impl -> excluded_now candidate under measurement adoption**. The
+remaining 46 keys are unmeasured (stop-at-first-WIN halt; they are
+serves_count 1 class-exclusive per the u56 worklist, so no other class's
+battery is affected). WIN/LOSS adjudication is chain-owner only; verdicts
+are NOT consumed.

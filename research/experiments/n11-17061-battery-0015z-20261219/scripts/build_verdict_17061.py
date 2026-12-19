@@ -61,6 +61,14 @@ for kid in done:
         if tA30 is not None:
             tA, tB, tcap = tA30, tB30, "30000000"
             note = "third-INDET-at-gate-cap-escalated-30M"
+    if tA is None or tA[5] == "0":
+        # 2140z tier: third INDET at a 30M resolving cap -> A60/B60 at 60M
+        # (first lane occurrence: 531376; both pairs kept append-only)
+        tA60 = third.get((kid, "60000000", "A60"))
+        tB60 = third.get((kid, "60000000", "B60"))
+        if tA60 is not None:
+            tA, tB, tcap = tA60, tB60, "60000000"
+            note = "third-INDET-at-gate-cap-escalated-60M"
     if tA is None or tB is None:
         print(f"ERROR: missing third pair for {kid}", file=sys.stderr)
         sys.exit(1)
