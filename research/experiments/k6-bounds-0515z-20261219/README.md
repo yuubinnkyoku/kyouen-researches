@@ -1,9 +1,15 @@
-# k6-bounds-0515z-20261219 — C6 境界の Sturm 厳密認証・σ₆ = cot(π/11) の認証・T6a 因数分解系譜
+# k6-bounds-0515z-20261219 — C6 境界の Sturm 厳密認証・σ₆ = cot(π/11) の認証・T6a 因数分解系譜・交差多項式の完全根目録
 
 共円ゲーム研究・高速レーン 0515z セッション。0511z セッション
 （K2655/K2656）が次課題№1として挙げた「C6 境界の Sturm 認証」を
 実行し、加えて 4 つの独立成果を確定した。詳細な主張・証明・検証
 プロトコルは proof.md を参照。
+
+**追補（同セッション第 2 成果・k6roots）**: 4 交差多項式の (1, ∞) の
+完全根目録（計 11 根 = 4 binding + 7 extra）と 7 extra 根すべての
+非拘束認証、境界直外での W 勝者 = 競合部分集合の厳密認証
+（binding-outside 検査）。この検査で C1L の第 3 点が −x₄H₄⁻
+（−x₃H₃⁻ ではない）と確定し、proof.md §1 を訂正した。
 
 ## 成果（すべて厳密計算・決定的・詳細は proof.md）
 
@@ -40,23 +46,32 @@
    index が 6 点に崩壊することを確認。並走 0511z セッションの
    追補 COLLAPSE（W = D = 0 ⟺ t = √3・0530z 出版）と同一結論に
    独立コードで到達（独立検証・優先権と iff 方向は K2655 追補）。
+7. **交差多項式の完全根目録と非拘束性検査（K6ROOTS OK・追補）**:
+   4 交差多項式の (1, ∞) の実根は計 11 本 = 4 binding（境界 a₁, b₁,
+   a₂, b₂）+ 7 extra。7 extra 根すべて非拘束と認証（両側非
+   failure・競合は W 勝者でない・brute 列挙交差検査・failure 区間の
+   外）。境界直外の 4 有理点で大域 W = 競合 span（C1L/C1R/C2）・
+   gap > 0 を厳密認証。k=5 と違い failure 区間内部の交差根は境界
+   4 本のみ → 完全 W/D ウォークの対象は境界 4 本 + σ₆ + √3 に限定。
 
 ## エピステミック状態
 
 C6 の全称（failure ⟺ 2 区間）は依然予想。本 kit は境界値の認証と
-有限電池の拡大であり、完全 W/D 地図（K2652 相当）が別途必要。
-追加根の非拘束性検査（k5roots 相当）も次課題。11×11 空盤 UNKNOWN
-不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・
-慣例開示）。
+有限電池の拡大であり、完全 W/D 地図（K2652 相当）が別途必要
+（追補 k6roots により扱うべき交差は境界 4 本 + σ₆ + √3 のみに
+限定済み）。11×11 空盤 UNKNOWN 不変・verdicts 不消費・
+check.py/build.py 未実施（repo checkout なし・慣例開示）。
 
 ## 構成
 
 - scripts/: poly.py（repo 正本 sha256 3f846651… と一致確認済み）,
   k6core.py（モデル・WD_fast・較正）, k6map.py（float 発見用）,
   k6bounds.py（Sturm 認証・√3 証明）, k6farey.py（拡大電池）,
-  k6check.py（Tka 検査）, k6factor.py（因数分解検証）
+  k6check.py（Tka 検査）, k6factor.py（因数分解検証）,
+  k6roots.py（完全根目録・非拘束認証・binding-outside 検査・追補）
 - outputs/: 各スクリプトのログ + k6bounds-zones.json
   （Fraction 端点の認証済み zone）+ k6farey-report.json
-  （95 failure 点・検査結果）
+  （95 failure 点・検査結果）+ k6roots-zones.json
+  （11 根の Fraction 端点 zone・非拘束認証データ・追補）
 - proof.md: 主張・方法・検証プロトコル・開示
 - MANIFEST-sha256.txt: 全ファイルの sha256

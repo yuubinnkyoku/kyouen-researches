@@ -13,7 +13,10 @@ at every Farey failure point by k6farey.py):
   S2 = {0, +-(x5,-H5), +-(x6,-H6)}   value 2*max(|x5|,|x6|)  (interval 2)
 
 Boundary structure (W-winner outside, D-winner inside; exact probes):
-  a1: W(C1L) = D(S1);  C1L = {x1H1+, x2H2-, -x3H3-, -x5H5+, x6H6+}
+  a1: W(C1L) = D(S1);  C1L = {x1H1+, x2H2-, -x4H4-, -x5H5+, x6H6+}
+      (CORRECTED in the k6roots addendum: third point is -x4H4-, not
+      -x3H3-; established by exact winner enumeration. The crossing
+      POLYNOMIAL f_a1 = (H6+H4)+2x6 was always correct.)
       W(C1L) = H6+H4 (y-span), D(S1) = -2*x6 (x6<0 near a1)
       f_a1 = (H6+H4) + 2*x6
   b1: W(C1R) = D(S1);  C1R = {x1H1+, x2H2-, -x4H4-, -x5H5+, -x6H6+}
