@@ -60,31 +60,31 @@ per-key done markers + append-only raw transcripts. Per the 0625z lesson
 pushed after every slice; the next session resumes from the published raw
 state (claim continues, no re-claim needed).
 
-## Status (checkpoint 2, pushed at 14/57 keys done)
+## Status (checkpoint 3, pushed at 25/57 keys done)
 
 - k18cal START: PASS (both pins byte-exact).
-- **14/57 keys done, all LOSS(2) two-impl** (gate 4/4 fresh-cold
-  node-exact @15M + third A/B pair-identical, clean; verdict CSV 14 rows,
-  0 gate==third mismatches, 0 pair mismatches):
-  - 222318 (`:128`, legal 80): gate @2,233,493, third @2,524,596.
-  - 322333 (`:262144`, legal 94): gate @4,040,722, third @4,729,762.
-  - 456497 (`:64`, legal 103): gate @9,013,003, third @10,588,363
-    (slowest so far; resumed across slice boundaries, per-pass skip
-    verified).
-  - 456498 (`:16`, legal 94): gate @3,317,065, third @3,835,732.
-  - 456499 (`:4`, legal 104): gate @2,703,794, third @3,100,325.
-  - 456500 (`:16777216`, legal 104): gate @4,798,924, third @5,663,749.
-  - 456501 (`:67108864`, legal 104): gate @3,389,613, third @3,896,987.
-  - 456506 (`:32`, legal 92): gate @5,804,223, third @6,795,719.
-  - 456511 (`:8`, legal 92): gate @2,894,910, third @3,314,795.
-  - 456512 (`:16384`, legal 101): gate @5,413,359, third @6,322,556.
-  - 456513 (`:32768`, legal 104): gate @4,520,409, third @5,298,385.
-  - 456514 (`:65536`, legal 103): gate @6,601,772, third @7,771,370.
-  - 456515 (`:8192`, legal 104): gate @5,118,523, third @6,012,044.
-  - 456516 (`:131072`, legal 99): gate @6,513,293, third @7,671,000.
-- Key 456502 (`:134217728`, legal 98) was in flight at checkpoint time
-  (pp1/pp2 banked, LOSS result 2 per pass so far); the battery continues
-  (stop-at-first-WIN armed). No WIN child yet.
+- **Environment reset at 08:08Z** (sandbox reset between slices; the
+  0625z lesson materialized once more). Local state lost at 22/57;
+  last published state was checkpoint 2 (14/57, commit 7df559f5).
+  Recovery: kit re-staged from the published checkpoint 2 (55 files,
+  engine sha256 re-verified), battery resumed from the published raw
+  state. The 8 un-published keys (456502/456503/456504/456505/416118/
+  420460/424744/428950) were re-measured fresh-cold.
+- **Cross-reset node-exact reproduction** (pre-reset vs post-reset, same
+  engine pins): 456502 pp1/pp2 pre-reset @4,608,613 -> post-reset
+  pp3/pp4 @4,608,613 (resume within key); 456504 @3,546,837; 416118
+  @2,987,544 (all 4 passes); 428950 @3,868,315. All four observed
+  pre-reset node counts reproduced exactly after the reset.
+- **25/57 keys done, all LOSS(2) two-impl** (gate 4/4 fresh-cold
+  node-exact @15M + third A/B pair-identical, clean; verdict CSV 25
+  rows, 0 gate==third mismatches, 0 pair mismatches). Full per-key
+  values in `output/costchild-verdict-13248.csv`; the hi-cohort
+  (`lo:hi`, hi=4..68719476736, 18 keys) and the first 7 lo-cohort
+  keys (416118/420460/424744/428950/433059/436721/440306-in-flight)
+  are all LOSS.
+- Key 440306 (`1152921506762723360:0`, legal 92) was in flight at
+  checkpoint time (pp4 banked @4,906,039, LOSS result 2); the battery
+  continues (stop-at-first-WIN armed). No WIN child yet.
 
 ## Files
 
