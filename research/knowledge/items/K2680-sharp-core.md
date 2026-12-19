@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K2649
   note: φ/π 無理性 (Conway–Jones) は等号強制ケース (3,2)/(2,3) で Q(σ₂,σ₃) = Δ となる β = π/4 境界の排除に使用 (f̃/g̃/β の distinct 性補題)
+- type: related
+  target: K2681
+  note: 本項目の前提「s 偶数 >= 18 (φ <= π/35)」は K2681 (2040z) で「s 偶数 >= 6 (φ <= π/11)」に緩和された。定理・系の内容は不変で有効域が拡大 (差し替えは機械不等式 4 本と C0/C1/C2/C5a/C5b のみ)
 artifacts:
 - path: research/experiments/sharp-core-1930z-20261219/proof.md
   role: proof
