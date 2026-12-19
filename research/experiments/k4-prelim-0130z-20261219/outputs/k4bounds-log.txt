@@ -1,0 +1,22 @@
+C_beta coeffs: [0, -7, 0, 59, 0, -53, 0, 9]
+C_gamma coeffs: [0, -5, 0, 27, 0, -27, 0, 5]
+C_delta coeffs: [0, 2, 0, -3, 0, -4, 0, 1]
+B1 crossing-polynomial derivations: OK
+   f_beta(t) = 9t^6-53t^4+59t^2-7 (up to positive factor 2t)
+   f_gamma(t) = 5t^4-22t^2+5 (up to positive factor 4t(t^2-1))
+   f_delta(t) = t^4-5t^2+2 (up to negative factor -8t(t^2+1))
+B2 f_beta roots in (0,30): [(0.3667835659450955, 0.3667844666375054), (1.1388895246717665, 1.1388904253641765), (2.111228413052029, 2.111229313744439)] rational: []
+   f_gamma roots in (0,30): [(0.49031381607055663, 0.4903144598007202), (2.0395071029663088, 2.039507746696472)] rational: []
+   f_delta roots in (0,30): [(0.6621530055999756, 0.6621537208557129), (2.1357786655426025, 2.13577938079834)] rational: []
+B3 beta4 zone: (1.1388895246717665, 1.1388904253641765)
+   gamma4 zone: (2.0395071029663088, 2.039507746696472)
+   delta4 zone: (2.1357786655426025, 2.13577938079834)
+   f_beta roots > 1: [(1.1388895246717665, 1.1388904253641765), (2.111228413052029, 2.111229313744439)]
+   s3-root zone (x1=2|x4| inside interval 2, non-binding): (2.111228413052029, 2.111229313744439)
+B4 ordering: 1 < beta4 < gamma4 < s3root < delta4 : OK
+B5 P roots: [(0.13453012042575413, 0.13453102111816406), (1.297070927090115, 1.297071827782525), (4.457287152608235, 4.457288053300646)] rat: []
+   Q roots: [(0.2404081106185913, 0.2404087543487549), (4.159591197967529, 4.159591841697693)] rat: []
+   R roots: [(0.4384467601776123, 0.4384474754333496), (4.5615527629852295, 4.561553478240967)] rat: []
+B6 sign patterns: P>0 on (1,s_beta); P<0 on (s_beta,s_3); Q<0 on (1,s_gamma); Q>0 beyond; R<0 before s_delta : OK
+   closed forms: s_gamma=(11+4*sqrt6)/5, s_delta=(5+sqrt17)/2 (quadratic; disc 384, 17 non-square -> irrational)
+K4BOUNDS OK
