@@ -47,17 +47,21 @@ ac0b3039).
   from the published 1030z 7397 kit (11abdce162) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS - checkpoint 2: 22/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 3: 41/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS (gate 2 passes node-exact
   `88,0,15000000,2,2794769`; third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- 22/57 keys measured, all LOSS(2) two-impl (verdict CSV 22 rows,
+- 41/57 keys measured, all LOSS(2) two-impl (verdict CSV 41 rows,
   0 gate==third mismatches, 0 pair mismatches; all resolved @15M cap,
   no INDET escalations so far). Cumulative gate-node range
   2,162,629 .. 7,483,079; third A/B pair-identical on every key
   (clean).
-- Next key in flight: 295037 (worklist priority order). Battery continues in foreground slices
+- Two host-timeout slice kills mid-key (237387 between gate pp4 and
+  third A; 258196 between third A and B): no malformed raw lines
+  (verified), resume re-used the completed passes via the skip check
+  (disclosed; resume-safe design worked as intended).
+- Next key in flight: 276515 (worklist priority order). Battery continues in foreground slices
   (resume-safe: per-key done markers + append-only raw transcripts;
   every-checkpoint publication).
 
@@ -70,7 +74,7 @@ ac0b3039).
 - `scripts/build_verdict.py` - verdict CSV builder.
 - `input/keys-8176.txt` - the 57 keys in worklist priority order.
 - `input/k18.csv`, `input/gate-*.csv` - driver-written inputs.
-- `output/costchild-verdict-8176.csv` - verdict CSV (22 rows).
+- `output/costchild-verdict-8176.csv` - verdict CSV (41 rows).
 - `output/raw/` - append-only raw transcripts.
 
 ## Reproduce
