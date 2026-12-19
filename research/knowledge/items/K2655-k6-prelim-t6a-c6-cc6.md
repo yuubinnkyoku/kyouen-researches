@@ -33,6 +33,7 @@ aliases:
 - CONJECTURE C6 (float discovery, NOT Sturm-certified, 0511z): for the k=6 model, failure (D = W) occurs exactly on 2 intervals: (approx 1.627219173, approx 1.861197181) and (approx 3.336379700, approx 3.497703053) (bisection endpoints, width ~1e-13); interval 1 does NOT touch t = 1 (k=5 type, not k=4 type). Failure value: interval 1 is 2|x6| throughout (no winner exchange) and CONTAINS t = sqrt(3) = cot(pi/6), a TRIPLE collision (rungs {0,3,6}/{1,4}/{2,5} coincide) at which W = D = 2|x6| = 0 collapses (5 points degenerate at (0,R); a phenomenon absent for k <= 5); interval 2 exchanges 2|x6| -> 2|x5| at the root of x5 + x6 = 0, which bisection gives as t = 3.405687238889... = cot(pi/11) (1e-12 match, direct verification of the TIE prediction: rung (5,6) collision, s = 11, Im((t+i)^11) = 0). t = 50..10000 non-failure. Boundaries are float-only (Sturm certification = next long-lane task, k5bounds analog).
 - CC6 ESTIMATE (float census, methodology-calibrated, 0511z): 22 crossing candidates, 0 tangency candidates (per-i: 1:3, 2:2, 3:3, 4:4, 5:4, 6:6), from t in (1,4] step 0.001 + (4,10] step 0.005 + (10,30] step 0.1 with per-i 45-step bisection. Methodology calibration: the same code at K = 5 reproduces CC5 exactly (18 crossings = the 18 interior points of K2654, plus 1 tangency at sigma_1 = 1.496605762665 -> 19 total). The +9 arithmetic progression of CC counts (k=3/4/5: 1/10/19) BREAKS at k=6 (22 = 19 + 3). Certified complete census (K2652-grade W/D map) still required.
 - FINITE SPOT BATTERY (exact integer arithmetic, 1,421 points, 0511z): Farey B <= 12 in (1,30] (1,368) + targeted 94 (CC candidates and collision cot values +-1e-6) + 3 deterministic random: (star)_6 violations 0 (W = 2|H_i| never), (P3)_6 maxpos = 2 (tight), (P0)_6 violations 0 (2|H0| > W also on all float grids, g0 max relative -1.63), gap >= 0 violations 0. pos = 2 rung-pair census (finite): {1,3},{1,4},{1,6},{2,5},{2,6},{3,4},{4,5},{5,6} (k=5's 6 pairs plus {1,6},{2,6},{5,6}; no pair containing i = 0, consistent with (P0)).
+- THEOREM COLLAPSE (exact, addendum same session 0511z, machine check k6collapse.py): for real t > 1, W(t) = D(t) = 0 iff t = sqrt(3). Point multiplicity >= 2 in the 26-entry model list iff phi is a lattice point; exact enumeration over the 20 lattice phi values gives max point multiplicity >= 5 iff phi = pi/6 (t = sqrt 3), where the list collapses to 6 distinct points (class {0,3,6} at (0,+-R) with multiplicity 5, class {1,2,4,5} with multiplicity 4); all other 19 lattice values have max multiplicity <= 3, so W > 0. Direct independent verification at t = sqrt(3) in Q(sqrt 3) exact arithmetic: all C(26,5) = 65,780 subsets give W = D = 0, gap = 0 (failure). Boundary t = 1 (phi = pi/4, outside the open domain): multiplicity 7 (rungs {0,2,4,6} at (0,+-R), {1,3,5} at (+-R,0)). CORRECTIONS established by the same enumeration: the k=6 collision lattice has 20 DISTINCT phi values (k6ang.json's 25 entries are (s,phi) pairs with phi repeated across s: 1/5, 1/6, 1/8, 1/10), and the t=1 degeneration is rungs {0,2,4,6}/{1,3,5} (the earlier {0,4}/{1,5}/{2,6}/{3} reading was wrong). The failure value 2|x6| = 2R|sin 12phi| has its kink at phi = pi/6 exactly (sin 12phi = sin 2pi = 0). The collapse is a model-only degeneracy: for rational t (the actual integer problem) Olmsted's corollary keeps all points distinct.
 artifacts:
 - path: research/experiments/k6-prelim-0511z-20261219/scripts/k6prelim.py
   role: proof
@@ -64,9 +65,15 @@ artifacts:
 - path: research/experiments/k6-prelim-0511z-20261219/proof.md
   role: proof
   note: 主張・方法・検証プロトコル・開示（README は同内容の日本語要約）
+- path: research/experiments/k6-prelim-0511z-20261219/scripts/k6collapse.py
+  role: proof
+  note: 追補本体（格子 20 φ 値の多重度完全列挙・ℚ(√3) における t=√3 の全 65,780 部分集合 W/D 直接評価・決定的）
+- path: research/experiments/k6-prelim-0511z-20261219/outputs/k6collapse.json
+  role: evidence
+  note: 追補機械可読報告（C1/C2/C3 OK・k6ang の 25 エントリの pair 類一致・t=1 境界構造）
 - path: research/experiments/k6-prelim-0511z-20261219/MANIFEST-sha256.txt
   role: doc
-  note: 全 26 ファイル sha256（自己エントリ除外済み）
+  note: 全 29 ファイル sha256（自己エントリ除外済み・追補込み）
 ---
 
 ## 命題
@@ -106,6 +113,18 @@ t = 50..10000 は非 failure。境界は float 二分のみで
 完全再現 + σ₁ tangency 1 = 19 完全一致（検出力・偽陽性の較正）。
 k=3/4/5 の 1/10/19 からの **+9 等差は k=6 で破れる**（22 = 19+3）。
 
+### 定理 COLLAPSE（追補・厳密・機械検証）
+
+実 t > 1 について **W(t) = D(t) = 0 ⟺ t = √3**。多重度 ≥ 2 ⟺
+φ が格子点（手証明）であり、20 個の格子 φ の完全列挙（整数演算）で
+多重度 ≥ 5 は φ = π/6 のみ。t = √3 では類 {0,3,6}（点 (0,±R)・
+多重度 5）と {1,2,4,5}（多重度 4）に崩壊（distinct 26 → 6）。
+独立経路として ℚ(√3) 厳密演算で全 65,780 部分集合の W/D を直接計算し
+W = D = 0・gap = 0 を確認。境界 t = 1 では多重度 7
+（rung {0,2,4,6}/{1,3,5}）。failure 値 2|x₆| の kink は
+sin 12φ = 0（φ = π/6）で厳密に説明される。実物の整数問題（有理 t）
+では Olmsted 系により点の重複は起きず、崩壊はモデル特有の退化。
+
 ### 有限スポット電池（厳密・有限支持）
 
 1,421 点（Farey B ≤ 12 の (1,30] 1,368 + 的定 94 + 決定的乱数 3）
@@ -138,7 +157,7 @@ float 発見であり全称主張ではない。Farey 電池は有限支持。
   近接対は排除しきれない。
 - (★)₆・(P3)₆・(P0)₆ は有限支持のみ（k ≤ 5 の全称証明 K2653 の
   k=6 拡張は未実施）。
-- √3 崩壊・√3 での failure 値の折れ（kink）は float 観察。
-  厳密化は TIE/cot 格子（K2656）で構造的に案内可能。
+- √3 崩壊は追補（k6collapse.py）で厳密化済み: W = D = 0 ⟺ t = √3
+  （全称・整数演算）。C6 の境界値・区間の端点は引き続き float。
 - Lean 形式化未実施。check.py/build.py 未実施（repo checkout
   なし・慣例開示）。verdicts 不消費。11×11 空盤 UNKNOWN 不変。

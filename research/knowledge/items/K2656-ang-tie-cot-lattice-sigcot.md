@@ -23,7 +23,7 @@ relations:
   target: K2655
   note: C6 の交代点 cot(π/11)（rung (5,6)・s = 11）と √3 三重衝突（rung {0,3,6}/{1,4}/{2,5}）は TIE/cot 格子の予測。k=6 境界の Sturm 認証は本構造で案内される
 aliases:
-- THEOREM ANG (angle parametrization, hand proof + machine check, 0511z): z_{j+1}(t-i) = z_j(t+i) (polynomial identity, j = 0..5), so consecutive rungs differ by the constant argument 2*phi with phi = arctan(1/t); x_r^2 + H_r^2 = (t^2+1)^(2k) for ALL rungs (k = 6: (t^2+1)^12), so every rung lies on the SAME circle of radius R = (t^2+1)^k and the model point set is an exact scaling of the equilateral rung family R*(sin 2r*phi, cos 2r*phi) with sign symmetry. Consequence (hand proof): W/R, D/R, 2|H_i|/R, pos, failure, CC are all functions of phi alone; t = cot(phi) is a bijection (1,inf) <-> (0,pi/4). k=6 collision (rung-direction coincidence) cot lattice: exactly 25 phi values in (0,pi/4), all with irrational t; at t = 1 rungs {0,4},{1,5},{2,6},{3} collapse.
+- THEOREM ANG (angle parametrization, hand proof + machine check, 0511z): z_{j+1}(t-i) = z_j(t+i) (polynomial identity, j = 0..5), so consecutive rungs differ by the constant argument 2*phi with phi = arctan(1/t); x_r^2 + H_r^2 = (t^2+1)^(2k) for ALL rungs (k = 6: (t^2+1)^12), so every rung lies on the SAME circle of radius R = (t^2+1)^k and the model point set is an exact scaling of the equilateral rung family R*(sin 2r*phi, cos 2r*phi) with sign symmetry. Consequence (hand proof): W/R, D/R, 2|H_i|/R, pos, failure, CC are all functions of phi alone; t = cot(phi) is a bijection (1,inf) <-> (0,pi/4). k=6 collision (rung-direction coincidence) cot lattice: exactly 20 DISTINCT phi values in (0,pi/4), all with irrational t (CORRECTED in the 0511z addendum: k6ang.json's 25 entries are (s,phi) pairs with phi repeated across s = 1/5, 1/6, 1/8, 1/10; independent enumeration in k6collapse.py gives the same 20); at t = 1 (phi = pi/4, outside the open domain) rungs {0,2,4,6} (points (0,+-R)) and {1,3,5} (points (+-R,0)) collapse (CORRECTED; the earlier {0,4}/{1,5}/{2,6}/{3} reading was wrong).
 - THEOREM TIE (tie trigonometry, machine-verified 144/144 exact polynomial identities, 0511z): for every rung pair (a,b) of k=5 and k=6 (including b = 0): x_a - x_b = -2(t^2+1)^(k-a) Re((t+i)^(a+b)) Im((t+i)^(a-b)); x_a + x_b = -2(t^2+1)^(k-a) Im((t+i)^(a+b)) Re((t+i)^(a-b)); H_a - H_b = -2(t^2+1)^(k-a) Im((t+i)^(a+b)) Im((t+i)^(a-b)); H_a + H_b = +2(t^2+1)^(k-a) Re((t+i)^(a+b)) Re((t+i)^(a-b)). Derivation: x_r = -R sin 2r*phi, H_r = R cos 2r*phi, product-to-sum. Consequence (universal, hand proof): every rung-pair tie (x_a = +-x_b with H_a = +-H_b) occurs only at t = cot((2m+1)pi/(2(a+b))) or cot(pi*m/(a+b)) — the COT LATTICE. This explains why K2652's certified crossing polynomials have this shape: O8 = t^8-28t^6+70t^4-28t^2+1 = Re((t+i)^8) (factor of x_5 - x_3 = -4t*O8, the sigma_1/tau polynomial), 9t^8-84t^6+126t^4-36t^2+1 = Im((t+i)^9) (factor of x_5 + x_4 = -2t*Im((t+i)^9), the sigma_2 polynomial); both K2652 identities machine-reproduced exactly.
 - COROLLARY (Olmsted, hand proof, 0511z): for rational t > 1 no tie and no collision ever occur (all 26 k=6 points always distinct). Collisions and ties require phi = pi*q with rational q, whence tan phi = 1/t rational; by Olmsted's theorem a rational multiple of pi with rational tangent has tangent in {0,+-1}, impossible for t > 1. So the (star) argument's premise is sound at k = 6 (and the same proof covers all k).
 - THEOREM SIGCOT (exact cot closed forms, 0511z): (1) NEW FACTORIZATION 9t^8-84t^6+126t^4-36t^2+1 = Im((t+i)^9) = (3t^2-1)(3t^6-27t^4+33t^2-1), exact. (2) Trigonometric identity (3t^2-1)^2 - 3t^2(t^2-3)^2 = -(3t^6-27t^4+33t^2-1) exact; tan 3*theta = sqrt(3) at theta = pi/9 gives, via the triple-angle formula with u = tan theta = 1/c, that c = cot(pi/9) is a root of the cubic (hand proof). (3) Sturm (Fraction): the cubic and the octic each have exactly ONE root in the K5BOUNDS-certified zone (a_2, b_2) = (739546201295/274877906944, 383846723015/137438953472). (4) Hence sigma_2 = cot(pi/9) = 2.7474774194546225... EXACTLY (conditional on K2652's certification of sigma_2 as the unique octic root in the zone). (5) sigma_1 = cot(3pi/16) and tau = cot(pi/16): exact Q(sqrt 2) certificates ((sqrt2-1)^2(4+2sqrt2) = 4-2sqrt2, (1+sqrt2)^2(4-2sqrt2) = 4+2sqrt2, double-angle from tan(3pi/8) = 1+sqrt2, tan(pi/8) = sqrt2-1) match K2652's closed forms; float agreement 1e-12. Interpretation: sigma_1 is the k=5 rung (3,5) collision point (phi = 3pi/16, s = 8, Re((t+i)^8) = 0), tau the other (3,5) collision point, sigma_2 the rung (4,5) collision point (phi = pi/9, s = 9, Im((t+i)^9) = 0); K2654's "winner ties x_3 = x_5 at sigma_1" is a direct consequence of the collision. The k=4 dual boundaries (K5FACTOR) not being collisions is consistent with k=4 having no rungs 5/6 (no (3,5)/(4,5) pairs); the k=4-side mechanism remains open.
@@ -43,9 +43,12 @@ artifacts:
 - path: research/experiments/k6-prelim-0511z-20261219/proof.md
   role: proof
   note: 主張・導出・検証プロトコル・開示
+- path: research/experiments/k6-prelim-0511z-20261219/scripts/k6collapse.py
+  role: evidence
+  note: 追補: 格子 φ の独立列挙（20 一致）・各 (s,φ) エントリの pair と類の一致検証・t=1 の類構造
 - path: research/experiments/k6-prelim-0511z-20261219/MANIFEST-sha256.txt
   role: doc
-  note: 全 26 ファイル sha256
+  note: 全 29 ファイル sha256（追補込み）
 ---
 
 ## 命題
@@ -66,8 +69,12 @@ k ≤ 5 の既知構造（K2650/K2652 の地図境界・K5FACTOR の双対境界
 
 **k=6 衝突 cot 格子**: rung a < b の 4 符号集合の一致は
 2(a+b)φ ≡ 0 (mod π) または 2(b−a)φ ≡ 0 (mod π) のみ。
-φ ∈ (0,π/4) で 25 個の φ 値（すべて t は無理数）。t = 1 では
-rung {0,4}・{1,5}・{2,6}・{3} が崩壊退化。
+φ ∈ (0,π/4) で **20 個の distinct φ 値**（すべて t は無理数。
+0511z 追補で訂正: k6ang.json の 25 は (s,φ) エントリ数で
+φ が重複する。k6collapse.py の独立列挙も 20 で一致）。
+t = 1（φ = π/4・開区間外）では rung {0,2,4,6}（点 (0,±R)）と
+{1,3,5}（点 (±R,0)）に崩壊退化（追補の類計算で確定・
+旧記述 {0,4}/{1,5}/{2,6}/{3} は誤り）。
 
 ### 定理 TIE（tie 三角法・144/144 機械検証）
 

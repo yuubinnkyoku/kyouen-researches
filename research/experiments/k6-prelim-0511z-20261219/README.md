@@ -18,7 +18,7 @@
   x_r² + H_r² = (t²+1)^{12}（r=0..6）・モデル点集合 = 半径 R = (t²+1)^6 の
   円上の等角 rung 族（偏角 2rφ・φ = arctan(1/t)）。帰結: W/D/CC/pos の
   構造は t を φ だけで見る。k=6 の衝突（rung 方向一致）cot 格子は
-  25 φ 値（すべて無理 t）。
+  20 φ 値（すべて無理 t。k6ang.json の 25 エントリは s 別で φ が重複）。
 - **TIE（tie 三角法・144/144 恒等式）**: 任意の rung 対 (a,b) について
   x_a ∓ x_b・H_a ∓ x_b 型 4 恒等式が
   (t²+1)^{k−a}·Re/Im((t+i)^{a+b})·Re/Im((t+i)^{a−b})
@@ -97,6 +97,9 @@ python3 k5cc.py cc              # k=5 方法論較正（18 crossing + 1 tangency
   Farey chunk・統合報告・k=5 較正）。
 - `outputs/k6run-*.log`, `outputs/k5xcc-run.log` — 実行ログ。
 - `proof.md` — 主張・方法・検証プロトコル・開示。
+- `k6collapse.py` / `k6collapse.json` — 追補（同セッション）: 格子 20
+  φ 値の多重度完全列挙（多重度 ≥ 5 ⟺ φ = π/6）+ t = √3 での
+  W = D = 0 直接厳密検証（ℚ(√3)・65,780 部分集合・全 C1/C2/C3 OK）。
 - `MANIFEST-sha256.txt` — 全ファイル sha256。
 
 ## 関連
