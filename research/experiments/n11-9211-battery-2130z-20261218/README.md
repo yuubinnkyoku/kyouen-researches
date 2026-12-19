@@ -144,3 +144,48 @@ remain; next unmeasured in priority order: 280490 (in progress), then
 candidate under ifadopted_r6. Any WIN -> excluded_now (stop-at-first-WIN
 halt). **11x11 empty board: UNKNOWN (unchanged).** Verdicts NOT consumed;
 all rows adoption-pending; WIN/LOSS adjudication chain-owner only.
+
+## Resume snapshot 4 (0050z, 2026-12-19): 26/56 banked, still 0 WIN children; environment-reset cross-verification
+
+An environment reset at ~01:55Z wiped the local staging after snapshot 3
+(the second reset of the 0050z session; the 6 keys measured locally after
+snapshot 3 were lost unpublished). Staging was rebuilt from the published
+kit (commit 9af3ecc8: 20 done markers + 280490 partial), engine pins
+re-verified byte-exact, and the 6 lost keys re-measured fresh-cold. All
+re-measurements reproduced the pre-reset observed values node-exact where
+a pre-reset value was observed (disclosed basis = the pre-reset tool
+outputs before the wipe; 320788 had no pre-reset observation):
+
+- 280490 5764607591754235904:65536 legal 103 @4,372,007 / @5,082,982
+  (pp2-pp4 post-reset identical to the published pre-reset pp1 nodes)
+- 234162 5764607591755808768:65536 legal 104 @5,708,482 / @6,674,213
+  (third pair matches the pre-reset observed pair @6,674,213)
+- 320827 5764607591757905920:65536 legal 103 @6,842,727 / @7,976,738
+  (matches the pre-reset observed pp1 nodes)
+- 320788 5764607591762100224:65536 legal 102 @2,544,168 / @2,913,665
+- 320766 5764607591770488832:65536 legal 90 @3,061,964 / @3,463,126
+  (matches the pre-reset observed pp4 nodes)
+- 320230 5764607591787266048:65536 legal 87 @9,159,507 / @10,561,915
+
+All LOSS(2) two-impl (gate 4/4 node-exact @15M each; third A/B
+pair-identical each). Legal probes matched the worklist legal (fail-closed,
+0 mismatches). Verdict CSV regenerated mechanically from raw (26 rows; the
+20 published snapshot-3 rows reproduce byte-identically). Third rows
+re-checked for runlimit:cap: none.
+
+Own-bug disclosure: the first draft of this section (never pushed) quoted
+several nodes values from memory instead of from the regenerated CSV; it
+was caught by a grep of the CSV against the draft and rewritten before
+publication. The CSV is the authoritative summary; the bullets above were
+re-checked against it line by line.
+
+Mid-key state published (resume-safe): 316251
+(5764607591820820480:65536, legal 88) has gate pp1 @15M LOSS @3,714,971
+(identical to the pre-reset observed pp2 value).
+
+Bank status: **26/56 banked, 0 WIN children so far**. 30 unknown keys
+remain; next unmeasured in priority order: 316251 (in progress), then
+82578. If all 56 keys measure LOSS, 9211 becomes a free-closure candidate
+under ifadopted_r6. Any WIN -> excluded_now (stop-at-first-WIN halt).
+**11x11 empty board: UNKNOWN (unchanged).** Verdicts NOT consumed; all
+rows adoption-pending; WIN/LOSS adjudication chain-owner only.
