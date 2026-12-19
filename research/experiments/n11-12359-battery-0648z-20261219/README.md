@@ -60,17 +60,24 @@ Per the 0625z lesson (sandbox reset lost 3.5 keys of unpublished raw), a
 checkpoint commit is pushed after every slice; the next session resumes
 from the published raw state (claim continues, no re-claim needed).
 
-## Status (checkpoint 1, pushed after slice 2)
+## Status (checkpoint 2, pushed after slice 5)
 
 - k18cal START: PASS (both pins byte-exact).
-- **3/57 keys done, all LOSS(2) two-impl** (gate 4/4 fresh-cold node-exact
-  @15M + third A/B pair-identical, clean):
+- **5/57 keys done, all LOSS(2) two-impl** (gate 4/4 fresh-cold node-exact
+  @15M + third A/B pair-identical, clean; one third-INDET-at-cap
+  escalation, disclosed per row):
   - 419365 (`1152921504606847522:4`, legal 104): gate @5,713,563,
     third @6,846,492 (ttOverwrites=2,656,397).
   - 419370 (`1152921504606847522:8`, legal 93): gate @5,153,031,
     third @6,041,514 (ttOverwrites=1,866,765).
   - 419366 (`1152921504606847522:16`, legal 99): gate @4,967,913,
     third @5,833,803 (ttOverwrites=1,670,753).
+  - 419367 (`1152921504606847522:32`, legal 95): gate @13,577,341,
+    third A/B INDET (runlimit:cap, pair-identical) @15M -> **A30/B30
+    escalation @30M: both LOSS(2) @16,099,838 pair-identical** (the
+    mechanized 0015z protocol note; ttOverwrites=11,905,534).
+  - 419369 (`1152921504606847522:64`, legal 103): gate @8,311,178,
+    third @9,729,983 (ttOverwrites=5,535,680).
 - No WIN child yet; battery continues (stop-at-first-WIN armed).
 
 ## Files
