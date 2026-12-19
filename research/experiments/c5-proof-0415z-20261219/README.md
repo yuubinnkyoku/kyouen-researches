@@ -22,6 +22,13 @@
   pairwise distinctness で全称証明・掃引 B ≤ 2000 で 0 不一致・
   直接 brute 交差検査済み）。proof.md 付録 3・
   outputs/k5intcrit-criterion.json。
+- 追補 2（同セッション）: **O8 因数分解と双子境界**（K5FACTOR OK）。
+  O8 = q₊·q₋（既約四次式の積・w = t−1/t で q±/t² = w²±4w−4）・
+  σ₁ = (√2−1)+√(4−2√2) と τ = (1+√2)+√(4+2√2) の閉形式（厳密）・
+  O8 の 2 根は k=4/k=5 両地図の境界（k=4: b7〔z=−2·O8〕/b27・
+  k=5: b13/b43〔z43 = q₋×五次〕）・構造センサスを gcd 認証に昇格
+  （51×8 ペア完全性つき）。proof.md 付録 4・
+  outputs/k5factor-report.json。
 
 ## エピステミック状態
 
@@ -39,11 +46,14 @@ proof.md           定理・方法・地図・検証・開示
 MANIFEST-sha256.txt 全ファイルの sha256
 scripts/           k5core2.py k5run.py k5verify.py k5table.py
                    k5intcrit.py (追補: 整数判定式)
+                   k5factor.py (追補2: O8分解・閉形式・センサス認証)
+                   c4walk-state.json (c4 kit verbatim・k5factor入力)
                    k5prelim_core.py (K2651 kit verbatim) poly.py (verbatim)
 outputs/           k5walk-state.json k5walk-log.txt
                    k5verify-report.json k5verify-report.txt k5verify-ck.json
                    k5table.json k5calibrate-log.txt
                    k5intcrit-criterion.json k5intcrit-log.txt (追補)
+                   k5factor-report.json k5factor-log.txt (追補2)
                    k5bounds-zones.json k5roots-zones.json (K2651 kit verbatim)
 ```
 
@@ -56,4 +66,5 @@ python3 k5run.py       # walk: 52 pieces / 51 zones / rats 0 (~11 min, checkpoin
 python3 k5verify.py    # K5VERIFY OK (~3 min)
 python3 k5table.py     # named 52-piece table -> k5table.json
 python3 k5intcrit.py 2000  # integer sign criterion: K5INTCRIT OK
+python3 k5factor.py        # O8 factorization + closed forms: K5FACTOR OK
 ```

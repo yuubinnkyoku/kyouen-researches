@@ -1,0 +1,93 @@
+{
+ "O8_factorization": {
+  "O8": [
+   1,
+   0,
+   -28,
+   0,
+   70,
+   0,
+   -28,
+   0,
+   1
+  ],
+  "qp": [
+   1,
+   -4,
+   -6,
+   4,
+   1
+  ],
+  "qm": [
+   1,
+   4,
+   -6,
+   -4,
+   1
+  ],
+  "w_identities": "qp/t^2 = w^2+4w-4, qm/t^2 = w^2-4w-4 with w = t-1/t",
+  "irreducible": true,
+  "roots_in_1_inf": {
+   "qp": 1,
+   "qm": 1
+  }
+ },
+ "closed_forms": {
+  "sigma1": {
+   "form": "(sqrt2-1)+sqrt(4-2*sqrt2)",
+   "float": "1.496605762665489",
+   "minimal_poly": "qp",
+   "boundary": 13
+  },
+  "b43": {
+   "form": "(1+sqrt2)+sqrt(4+2*sqrt2)",
+   "float": "5.027339492125848",
+   "minimal_poly": "qm",
+   "boundary": 43
+  }
+ },
+ "z43_factorization": {
+  "qm_times": [
+   0,
+   -4,
+   -8,
+   0,
+   -8,
+   4
+  ],
+  "cofactor_roots_in_1_inf": 1
+ },
+ "gcd_z13_qp": [
+  1,
+  -4,
+  -6,
+  4,
+  1
+ ],
+ "census_certified": {
+  "13": [
+   "qp",
+   "O8"
+  ],
+  "17": [
+   "sqrt3"
+  ],
+  "24": [
+   "sigma4_k4"
+  ],
+  "27": [
+   "1+sqrt2"
+  ],
+  "40": [
+   "2+sqrt3"
+  ],
+  "42": [
+   "2+sqrt7"
+  ],
+  "43": [
+   "qm",
+   "O8"
+  ]
+ },
+ "deterministic": true
+}

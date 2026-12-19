@@ -14,7 +14,8 @@ aliases:
 - REGION-COUNT RULE (now theorem for k<=5): the failure region keeps exactly 2 intervals at k=5 (k=2 unbounded, k=3 one interval, k=4 two, k=5 two) and interval 1 detaches from t=1 (k=3-type return; the c->0 degenerate failure end occurs ONLY at k=4); both intervals closed (k=4's interval 1 was (1,beta4] with the degenerate open end)
 - FAILURE VALUES (universal): W=D=2*x3 on (a1,sig1) (x3>x5>0), 2*x5 on (sig1,b1) and (a2,sig2) (x5>0, x4<0, x5>-x4 on the first, x3<x5 on the second), -2*x4 on (sig2,b2) (-x4>x5>0); sig1 = root in (1.4966...) of O8 = t^8-28t^6+70t^4-28t^2+1 (x5-x3 = -4t*O8, polynomial identity certified; O8 = k=4's H4, factor inheritance), sig2 = root of 9t^8-84t^6+126t^4-36t^2+1 (x5+x4 = -2t*(...), identity certified); winner subsets {0, +-(x3,-H3), +-(x5,+H5)} resp. {0, +-(x4,-H4), +-(x5,-H5)}, y same-sign (brute_winners) — exactly K2651's S1/S2
 - COMPLETE W/D MAP (k=5, machine, new): W(t), D(t) piecewise polynomial with exactly 52 pieces and 51 boundaries, ALL irrational (0 rational breakpoints), 0 OVERLAPS; ties at exactly {12,13,14,30,31,32} = {a1,sig1,b1,a2,sig2,b2} (gcd(wA-dA, zpoly) both sides; non-failure gap roots excluded piece-proper and claim-side half-zones by Sturm — the c4-style explicit no-tie certification)
-- STRUCTURAL BOUNDARY CENSUS (factor inheritance, new): b17 = sqrt(3), b27 = 1+sqrt(2), b40 = 2+sqrt(3) recur from the k=3/k=4 maps (rho5/rho8/rho12-type), b24 = sigma4(k=4) = root of 7t^6-35t^4+21t^2-1 (the k=4 interior switch appears as a k=5 boundary), b42 = 2+sqrt(7) (t^2-4t-3, new face), b13 = sig1 and b43 (~5.0273) are BOTH roots of O8 (O8 has 2 roots in (1,inf) and both are k=5 map boundaries)
+- STRUCTURAL BOUNDARY CENSUS (factor inheritance, new; CERTIFIED gcd-level by the same-session k5factor addendum): b17 = sqrt(3), b27 = 1+sqrt(2), b40 = 2+sqrt(3) recur from the k=3/k=4 maps (rho5/rho8/rho12-type), b24 = sigma4(k=4) = root of 7t^6-35t^4+21t^2-1 (the k=4 interior switch appears as a k=5 boundary), b42 = 2+sqrt(7) (t^2-4t-3, new face), b13 = sig1 and b43 (~5.0273) are BOTH roots of O8
+- O8 FACTORIZATION + CLOSED FORMS + TWIN BOUNDARIES (same-session addendum 2, K5FACTOR OK, all exact): O8 = qp*qm with qp = t^4+4t^3-6t^2-4t+1, qm = t^4-4t^3-6t^2+4t+1 (both irreducible over Z, qm(t) = qp(-t); w = t-1/t gives qp/t^2 = w^2+4w-4, qm/t^2 = w^2-4w-4); each has exactly ONE root in (1,inf) and they have CLOSED FORMS: sig1 = (sqrt2-1)+sqrt(4-2*sqrt2) ~ 1.496605762665489 (minimal polynomial qp, degree 4 — NOT the full octic; K2651/K2652's "sig1 is a root of O8" was correct but degree-coarse) and tau = (1+sqrt2)+sqrt(4+2*sqrt2) ~ 5.027339492125848 (minimal polynomial qm; = b43), both verified exactly by evaluation in the biquadratic field Q(sqrt2, sqrt(4-+2sqrt2)) plus float agreement < 1e-12 with Sturm-refined roots. INHERITANCE MECHANISM: z43 = qm*(4t^5-8t^4-8t^2-4t) EXACTLY (the b43 crossing factors through qm), z13 carries the full O8 factor; on the k=4 side boundary 7's crossing polynomial IS -2*O8 verbatim and boundary 27 carries the qm root. TWIN BOUNDARIES: the two O8 roots in (1,inf) are boundaries of BOTH the k=4 and k=5 W/D maps (k=4: b7 [z=-2*O8, W-side crossing] / b27; k=5: b13 [failure-value alternation] / b43), with byte-identical zones across kits. CENSUS UPGRADE: all 51x8 (boundary, structural poly) pairs certified (gcd share with root in zone = hit; no root in zone otherwise — completeness); certified census = {13: qp+O8, 17: sqrt3, 24: sigma4_k4, 27: 1+sqrt2, 40: 2+sqrt3, 42: 2+sqrt7, 43: qm+O8}; the k=4 map's 31 boundaries carry qp/qm/O8 roots ONLY at b7/b27 (O8 has 2 roots in (1,inf) and both are k=5 map boundaries)
 - MOD 8 UNCONDITIONAL (deduction, was conditional in K2651 appendix 2): k=5 failure => W = 2max(x3,x5) or 2max(x5,-x4), each argument == 0 mod 4 or == 0 mod 8 by the T5a closed forms (2AB factor, odd cofactor), so W = 0 mod 8 for the m = p^5*u family is now an unconditional theorem; mod 16 remains non-strengthenable
 - INTEGER SIGN CRITERION (same-session addendum, K5INTCRIT OK, corollary of the machine proof): for rational t = A/B (A > B >= 1, gcd 1) the class FAILS iff the sign vector (sgn F_a1, sgn F_b1, sgn F_a2, sgn F_b2) of the four HOMOGENIZED INTEGER forms (F_nm(A,B) = sum_i c_i A^i B^(deg-i), deg 9/9/10/10, coefficients = the crossing polys, low->high) equals one of exactly 3 vectors: (+,+,-,-) on (a1,e1), (+,+,+,-) on (e1,b1), (+,-,-,-) on (a2,b2), where e1 ~ 1.4827 is the non-binding f_a2 extra root inside failure interval 1. Proof: the 7 roots of f_a1..f_b2 in (1,inf) (K5ROOTS counts 1/2/3/1 in (1,30), none beyond, pairwise pgcd = 1) partition (1,inf) into 8 intervals; the 8 sign vectors are certified PAIRWISE DISTINCT by exact Fraction evaluation at interval samples, so vector equality characterizes interval membership; sgn f(A/B) = sgn F(A,B) since B^deg > 0. Unlike k=4's factored 3-form criterion (P>0 & Q<0)|(Q>0 & R<0) the k=5 forms do not factor through t; ALL FOUR polys are necessary (any 3-subset's failure vectors collide with non-failure intervals). Verified: sweep B <= 2000 (7,299,528 points, 190,336 failures) vs zone test 0 mismatches; B <= 24 sub-sweep reproduces V7 (1074/27); DIRECT brute cross-check (k5core2, no zone intermediary): all 186 points B <= 10 and all 27 criterion-positive points B <= 24 brute-verified; near-boundary and large-t edge cases exact; deterministic byte-identical x2
 - VERIFICATION (decisive): calibrate 8/8 (model 22 points x uB^10 = integer T5a points, u=1 W/D brute match; p=13 u=1 at t=3/2 in (a1,b1) reproduces W=D); Farey sweep 1074 exact points (B<=24, A<=7B): 27 failures, 0 mismatches (TRIPLE: exact brute vs piece-map claims vs K5BOUNDS zone interval test; failure count matches K2651's K5FAREY 2272-point sweep); determinism: walk state byte-identical over 2 fresh runs, verify-report.json byte-identical over 2 fresh runs (md5 16a8deac...); OVERLAPS audit empty; K5BOUNDS/K5ROOTS zone JSONs cross-checked (4 BINDING root-zone overlaps)
@@ -65,6 +66,15 @@ artifacts:
 - path: research/experiments/c5-proof-0415z-20261219/outputs/k5calibrate-log.txt
   role: evidence
   note: calibration 8/8
+- path: research/experiments/c5-proof-0415z-20261219/scripts/k5factor.py
+  role: proof
+  note: O8 因数分解・閉形式の体上厳密検証・双子境界・センサス gcd 認証（追補 2・K5FACTOR OK）
+- path: research/experiments/c5-proof-0415z-20261219/outputs/k5factor-report.json
+  role: evidence
+  note: O8 分解・閉形式・z43 分解・認証済みセンサスの機械可読形
+- path: research/experiments/c5-proof-0415z-20261219/scripts/c4walk-state.json
+  role: verification
+  note: c4 キットからの無変更転載（sha256 5e64eb7b… は c4 MANIFEST と一致）・k5factor の k=4 相互検査入力
 - path: research/experiments/c5-proof-0415z-20261219/scripts/k5intcrit.py
   role: proof
   note: 整数符号判定式（追補）: 斉次化形式・8 区間符号ベクトルの pairwise distinctness 認証・掃引・決定性
@@ -97,9 +107,19 @@ k=4 の (1, β₄] ∪ [γ₄, δ₄] と対照して、区間 1 の t = 1 端�
 ### 完全 W/D 地図（新規）
 
 52 ピース・51 境界・有理ブレークポイント 0（k=4 は 31/30）。
-tie はちょうと 6 境界 {a₁, σ₁, b₁, a₂, σ₂, b₂}。構造境界センサス:
+tie はちょうと 6 境界 {a₁, σ₁, b₁, a₂, σ₂, b₂}。構造境界センサス
+（同セッション追補 K5FACTOR により gcd レベルで認証済み・
+51 境界 × 8 構造多項式の全ペアを gcd 共有根で完全判定）:
 √3・1+√2・2+√3 は k=3/k=4 地図から再出現、σ₄(k=4) と O8 の 2 根
-（σ₁ と ≈5.0273）も境界として出現（因子継承の実証）、2+√7 は新顔。
+も境界として出現（因子継承の実証）、2+√7 は新顔。
+O8 の 2 根には閉形式がある（O8 = q₊·q₋ と既約分解される）:
+σ₁ = (√2−1)+√(4−2√2) ≈ 1.496605762665489（最小多項式は q₊・
+b13 = k=4 の b7 と一致）、τ = (1+√2)+√(4+2√2) ≈ 5.027339492125848
+（最小多項式は q₋・b43 = k=4 の b27 と一致）。この 2 根は
+**双子境界**: k=4 と k=5 の両方の W/D 地図の境界である
+（k=4 側では境界 7 の交差多項式が −2·O8 そのもの・境界 27 が q₋ の根を担持）。
+認証済みセンサス = {13: q₊+O8, 17: √3, 24: σ₄(k=4), 27: 1+√2,
+40: 2+√3, 42: 2+√7, 43: q₋+O8}、その他の全ペアは完全性 OK。
 
 ### 検証
 
