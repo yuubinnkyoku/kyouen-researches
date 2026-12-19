@@ -149,7 +149,6 @@ def main():
     # ---- assemble audit ----
     out = {
         "k": "z13_y>=6_uniform_full_grundy",
-        "python": sys.version.split()[0],
         "pid_absent": True,
         "counts": au.counts,
         "bad": au.bad,
