@@ -39,6 +39,13 @@ COLLAPSE8 (K2660) into one universal theorem over ALL k:
 
 ## Status
 
-- IN PROGRESS as of ~10:05Z. HEAD at claim time: 1dce20b9.
-- K number: K2663 (K2662 taken by pq-param closure 95bae44f; re-verify at
-  push time).
+- CLOSED 2026-12-19 ~10:2XZ: kit `collapse-general-1005z-20261219`
+  (script + 7 outputs + README/proof/MANIFEST) + K item + log pushed
+  (commits 653c794b and this one).
+- K number: K2664 (RENUMBERED: the parallel k9prelim run took K2663 at
+  b4893fdd before this push; K2664 verified free by commit + content
+  search at push time).
+- The k=9 prediction above was independently CONFIRMED by k9prelim
+  (K2663: COLLAPSE9 = {sqrt3, 1+sqrt2}; their sqrt3 structure, mult 7
+  on axis rungs {0,3,6,9}, matches the CG class formula
+  1 + 2*floor(9/3) = 7).
