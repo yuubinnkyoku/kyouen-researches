@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build costchild-verdict CSV for the 34297 battery from raw transcripts.
+"""Build costchild-verdict CSV for the 34513 battery from raw transcripts.
 
 Extraction rules (lane convention):
 - gate verdict/nodes: from the resolving-cap pass (pp1 when cap=15M, b1 when cap=30M).
@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "output", "raw")
 
 keys = {}
-with open(os.path.join(ROOT, "input", "keys-34297.txt")) as f:
+with open(os.path.join(ROOT, "input", "keys-34513.txt")) as f:
     for line in f:
         parts = line.split()
         if len(parts) == 3:
@@ -74,7 +74,7 @@ for kid in done:
     if note:
         notes.append((kid, note))
 
-out_path = os.path.join(ROOT, "output", "costchild-verdict-34297.csv")
+out_path = os.path.join(ROOT, "output", "costchild-verdict-34513.csv")
 with open(out_path, "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["row", "key", "legal", "cap", "verdict", "nodes", "third_verdict", "third_nodes", "third_cap", "third_pair"])
