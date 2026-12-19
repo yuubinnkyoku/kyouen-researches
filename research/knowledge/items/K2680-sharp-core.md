@@ -24,6 +24,10 @@ relations:
 - type: related
   target: K2681
   note: 本項目の前提「s 偶数 >= 18 (φ <= π/35)」は K2681 (2040z) で「s 偶数 >= 6 (φ <= π/11)」に緩和された。定理・系の内容は不変で有効域が拡大 (差し替えは機械不等式 4 本と C0/C1/C2/C5a/C5b のみ)
+- type: related
+  target: K2682
+  note: 本項目 §7 観察 3 の F4 族・第 2 値観察は K2682 (2130z) で厳密化された (581 spot 全数検証で second = min{minV, F4box}、F4 族 box の両 eps 分岐閉形式 [PROVED]、ep > 0 の閾値則 e/φ > τ_s [COMPUTED])。F4 族記述 {Pa@(s/2−2), Pa@p1, Pa@p2, Pa@p3, Pb@p1} は (u,v) 値表記として正しいことが確定 (idxOf 表記の達成 4 集合と σν 像で同族)
+
 artifacts:
 - path: research/experiments/sharp-core-1930z-20261219/proof.md
   role: proof
