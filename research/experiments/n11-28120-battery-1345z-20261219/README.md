@@ -49,7 +49,7 @@ Claim pushed before the battery:
   from the published 1315z 16635 kit (8c120987 lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS at checkpoint 4: 28/57 keys done, all LOSS(2)
+## Status (IN PROGRESS at checkpoint 5: 33/57 keys done, all LOSS(2)
 two-impl; env-reset disclosed and recovered; 2030z cross-session
 resume disclosed)
 
@@ -173,6 +173,21 @@ resume disclosed)
   (858181 at pp2); the skip grep completed it cleanly.
 - Next key in flight: 583818. 29 keys remain.
 
+## 2030z checkpoint 5 (33/57, session end state)
+
+- 5 keys measured since checkpoint 4, all LOSS(2) two-impl @15M:
+  583818 (gate @7,231,854 / third @8,653,995), 858707 (gate
+  @9,270,427 / third @10,864,544), 858623 (gate @4,195,430 / third
+  @4,868,791), 858539 (gate @6,089,245 / third @7,215,554), 508259
+  (gate @2,762,760 / third @3,194,196). Verdict CSV 33 rows, 0
+  mismatches. Node counts machine cross-checked against the verdict
+  CSV. Mid-key at session end: 138064 (gate pp1-pp3 published in
+  raw-gate-passes.txt, all LOSS(2); pp4 + third pair pending - the
+  next session's skip grep completes it).
+- Session ends IN PROGRESS at 33/57; 0 WIN children in 33 measured
+  keys. The 2030z claim (092b30a4) stays open; the next session
+  resumes from this checkpoint without re-claiming.
+
 ## Verdict CSV reference rows (for join cross-checks)
 
 - 858353: gate @15M `84,0,15000000,2,7661760`; third
@@ -194,7 +209,7 @@ resume disclosed)
   class id replaced).
 - `input/keys-28120.txt` -- the 57 keys in priority order.
 - `input/gate-*.csv`, `input/k18.csv` -- engine inputs.
-- `output/costchild-verdict-28120.csv` -- 28 rows, 0 mismatches.
+- `output/costchild-verdict-28120.csv` -- 33 rows, 0 mismatches.
 - `output/raw/` -- append-only raw transcripts, done markers, legal
   probes, k18cal brackets.
 
