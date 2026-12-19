@@ -1,0 +1,80 @@
+---
+id: K2651
+title: "定理 T5a（k=5 クラスの構造: |B| = 22・rung 6 本の陽パラメータ化・系 Tka の k=5 陽形・3 重機械検証）+ 予想 C5（k=5 failure 判定: t ∈ (a₁,b₁) ∪ (a₂,b₂)・2 区間で領域個数の増加が停止・区間 1 が t=1 に接さない・境界 4 つは交差多項式 Sturm 認証済み・Farey 2272 厳密点 0 不一致・全称機械証明は次セッション）"
+kind: theorem
+status: proved
+topics:
+- rational-center
+- circle-lattice-points
+- class-invariant
+- number-theory
+- eps1
+relations:
+- depends_on: K2649
+- related: K2650
+aliases:
+- THEOREM T5a (universal, hand proof via Corollary Tka + machine check, 0312z): for m = p^5*u (p = A^2+B^2 prime 1 mod 4, A > B >= 1, gcd 1, opposite parity, u a product of 3 mod 4 primes, odd), |B| = 22 with exactly 6 rungs {0, x1..x5}; rung 0 has 2 points, each other rung 4 points. Integer closed forms (c = A^2-B^2, d = 2AB): x1 = 2ABp^4*u (H1 = c*p^4*u), x2 = 4ABcp^3*u (H2 = |A^4-6A^2B^2+B^4|*p^3*u), x3 = 2AB|3A^4-10A^2B^2+3B^4|*p^2*u (H3 = |(A^2-B^2)(A^4-14A^2B^2+B^4)|*p^2*u), x4 = 8AB|c||A^4-6A^2B^2+B^4|*p*u (H4 = |A^8-28A^6B^2+70A^4B^4-28A^2B^6+B^8|*p*u), x5 = 2AB|5A^8-60A^6B^2+126A^4B^4-60A^2B^6+5B^8|*u (H5 = |(A^2-B^2)(A^8-44A^6B^2+166A^4B^4-44A^2B^6+B^8)|*u), H0 = p^5*u. t-normalized factored forms (scale uB^10, z_j = (t-i)^(10-j)(t+i)^j): x1^s = -2t(t^2+1)^4, H1^s = (t^2-1)(t^2+1)^4, x2^s = -4t(t^2-1)(t^2+1)^3, H2^s = (t^2+1)^3(t^4-6t^2+1), x3^s = -2t(t^2+1)^2(3t^2-1)(t^2-3), H3^s = (t^2-1)(t^2+1)^2(t^4-14t^2+1), x4^s = -8t(t^4-1)(t^4-6t^2+1), H4^s = (t^2+1)(t^8-28t^6+70t^4-28t^2+1), x5^s = -2t(5t^8-60t^6+126t^4-60t^2+5), H5^s = t^10-45t^8+210t^6-210t^4+45t^2-1, H0 = (t^2+1)^5. Machine check: (1) all 11 factorizations expand-identical to the model polynomials, (2) closed-form 22-point sets equal Z[i]-class generation for 12 primes x u in {1,3} (24 cases), (3) calibration 8/8 (model set = integer set, u=1 W/D brute match). Kit: research/experiments/k5-prelim-0312z-20261219/
+- CONJECTURE C5 (0312z, strongly verified, NOT yet a universal machine proof): failure iff t in (a1,b1) union (a2,b2), a1 = 1.464136777358..., b1 = 1.518197553614..., a2 = 2.690453407637..., b2 = 2.792852486589... (floats; exact = unique irrational roots of machine-derived crossing polynomials f_a1 = [-2,12,72,-16,-252,-56,168,-16,-18,12], f_b1 = [2,20,-40,-240,28,504,56,-240,-14,20], f_a2 = [2,-20,-30,240,28,-504,28,240,-30,-20,2], f_b2 = [0,-16,42,96,-224,0,196,-96,-48,16,2], all squarefree, no rational roots, Sturm-certified unique root in bracket, order a1<b1<a2<b2). Unlike k=4 the crossing polys do not factor through t (no clean integer criterion yet; interval test = comparison against Sturm-certified zones of width < 1e-9 with exact Fraction endpoints, outputs/k5bounds-zones.json). Failure value: 2*max(x3^s, x5^s) on interval 1 (subset S1 = {0, +-(x3,-H3), +-(x5,+H5)}, internal switch sigma_1 = 1.496605762665... where x3 = x5, x5^s-x3^s = -4t*(t^8-28t^6+70t^4-28t^2+1), the SAME octic as k=4's H4), 2*max(x5^s, -x4^s) on interval 2 (S2 = {0, +-(x4,-H4), +-(x5,-H5)}, switch sigma_2 = 2.747477419455... where x5 = -x4, x5^s+x4^s = -2t(9t^8-84t^6+126t^4-36t^2+1)). D-winner invariant across both boundaries of each interval (as in k=4); all 4 boundaries are W-side crossings. Verified: Farey sweep 2272 exact rational points (B<=24, t in (1,8]; B<=12, t in (8,30]), 27 failures, 0 mismatches vs interval criterion, 0 winner-structure violations; t -> 1+ non-failure exact up to t = 10001/10000 (gap > 0 decaying); large t non-failure exact to t = 30 (float to 100).
+---
+
+## 定理 T5a（k=5 rung パラメータ化・全称・手証明+3 重機械検証）
+
+系 Tka（K2649）で m = p⁵u の構造は全称決定済み（|B| = 22・
+rung 6 本・類代表 z_j = p^j(c−di)^{5−j}）。本項目は k 固有の
+**陽多項式**を与える（frontmatter の整数閉形式表と t 正規化
+因数表）。証明は二項展開による直接計算で、次の 3 重機械検証:
+
+1. 因数分解恒等式: t 正規化の 11 因数形が z_j から直接構築した
+   モデル多項式と係数完全一致。
+2. 整数閉形式: 閉形式表の 22 点集合が Z[i] 類生成
+   （i^s(A+iB)^j(A−iB)^{10−j}u・x ≡ 0 mod 4）と
+   12 素数 × u ∈ {1,3} の 24 ケースすべてで一致。
+3. calibration 8/8（k5core）: モデル = 整数点集合・
+   u=1 の 6 ケースで W/D brute も一致。
+
+**構造観察（k=4 との継承）**: z_j^{(5)} = z_j^{(4)}·(c−di) により
+k=4 の座標多項式が因子として再出現: H₂^s ∝ t⁴−6t²+1（k=4 H₂）、
+H₃^s ∝ t⁴−14t²+1（k=4 H₃）、H₄^s = (t²+1)·O8・
+O8 = t⁸−28t⁶+70t⁴−28t²+1（k=4 H₄ そのもの）。
+
+## 予想 C5（k=5 failure 判定・conjecture・強く検証済み）
+
+failure ⟺ t ∈ (a₁, b₁) ∪ (a₂, b₂)。k=4（K2650 で定理化）と
+対照して 3 つの新しい一般則の候補が立つ:
+
+1. **領域個数は 2 のまま**（3 区間にならない）。k=2 非有界 →
+   k=3 1 区間 → k=4 2 区間という単調増加は k=4 で停止。
+2. **区間 1 が t = 1 に接しない**。k=3/k=4 では区間 1 は (1, β) 型
+   （t → 1⁺ が failure 端）だったが、k=5 では t → 1⁺ は非 failure
+   （gap > 0 が 0 に減衰・t = 10001/10000 まで厳密確認）。
+   c → 0 退化端の failure が k=5 で初めて消える。
+3. failure 値は 2·max 型で D 側が境界の両側で不変（k=4 と同型）。
+   σ₁ は k=4 の H₄ と同じ八次式 O8 の根（因子継承の帰結）。
+
+整数判定式は未導出（交差多項式が t で因数分解されない・
+squarefree）。区間判定は Sturm 認証済み zone（幅 < 1e-9・
+Fraction 端点）との比較で厳密。
+
+検証: Farey 2272 厳密点（27 failure・0 不一致・勝者構造 0 違反）・
+K5BOUNDS OK（決定性: 2 回実行で byte 一致）・calibration 8/8・
+端の挙動（t → 1⁺ と大 t の非 failure を厳密確認）。
+キット: research/experiments/k5-prelim-0312z-20261219/
+（scripts 5・outputs 5・proof・README・MANIFEST-sha256）。
+
+## 開示
+
+- 本項目で全称を主張するのは T5a（構造+陽多項式）のみ。
+  **C5 は予想**。全称機械証明は次セッション（k4verify 方式の
+  k=5 版・完全ウォーク）。交差多項式の大域的有効性に注意:
+  f_a2 の競合構造は 2.6904 → 2.7 で変化（C2L → C2R 交代は
+  a₂ の前）で、区間 2 内部の符号合成判定は誤判定になる。
+- check.py / build.py 未実施（repo checkout なし・慣例開示）。
+  verdicts 不消費。11×11 空盤 UNKNOWN 不変。Lean 形式化未実施。
+
+## 次の課題
+
+- C5 の全称機械証明（次セッション第一優先）。
+- C5 整数判定式の導出（f_a1..f_b2 の大域根構造）。
+- (★)・(P3) の k=4/k=5 全称化（K2647/K2648 枠組み）。
+- 領域個数の一般則（k=6 で 3 区間になるか・t = 1 端の
+  failure 消滅の一般化）。
