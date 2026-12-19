@@ -16,6 +16,8 @@ failure 領域の完全記述（予想 C5）。詳細は proof.md。
   - `k5bounds.py` — 4 境界 + σ₁/σ₂ の交差多項式機械導出と
     Sturm 厳密認証・zone JSON 書き出し。
   - `k5farey.py` — Farey 掃引（zone ベース区間判定 vs 厳密 brute）。
+  - `k5roots.py` — 4 交差多項式の大域実根目録（Sturm・(1,30] の
+    全根を zone 化・t > 30 の根なし認証・追加根の非拘束チェック）。
 - `outputs/` — 実行ログ・zone JSON（byte 保存）。
   - `k5calibrate-log.txt` — CALIBRATE OK (8/8)。
   - `k5map-log.txt` — float 地図の遷移（発見用）。
@@ -24,6 +26,9 @@ failure 領域の完全記述（予想 C5）。詳細は proof.md。
   - `k5bounds-zones.json` — 4 zone の Fraction 端点
     （k5farey.py が読む）。
   - `k5farey-log.txt` — K5FAREY OK（2272 点・0 不一致）。
+  - `k5roots-log.txt` — K5ROOTS OK（7 根・うち 4 つ BINDING・
+    追加 3 根は非拘束・2 回実行で byte 一致）。
+  - `k5roots-zones.json` — 7 根の zone（Fraction 端点・拘束性タグ）。
 
 ## 再現手順
 
@@ -37,6 +42,7 @@ python3 k5core.py     > k5calibrate-log.txt   # CALIBRATE OK (8/8)
 python3 k5map.py      > k5map-log.txt          # 発現専用
 python3 k5bounds.py   > k5bounds-log.txt       # K5BOUNDS OK + zones JSON
 python3 k5farey.py    > k5farey-log.txt        # K5FAREY OK (約100秒)
+python3 k5roots.py    > k5roots-log.txt        # K5ROOTS OK
 ```
 
 依存: Python 3 標準ライブラリのみ（fractions・itertools）。

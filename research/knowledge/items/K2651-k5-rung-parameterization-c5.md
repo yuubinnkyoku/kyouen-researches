@@ -58,8 +58,14 @@ Fraction 端点）との比較で厳密。
 検証: Farey 2272 厳密点（27 failure・0 不一致・勝者構造 0 違反）・
 K5BOUNDS OK（決定性: 2 回実行で byte 一致）・calibration 8/8・
 端の挙動（t → 1⁺ と大 t の非 failure を厳密確認）。
+**交差多項式の大域根目録**（k5roots・K5ROOTS OK・同セッション第 3
+成果）: f_a1..f_b2 の (1, ∞) の実根は計 7 本（BINDING 4 本 =
+C5 境界 a₁/b₁/a₂/b₂・extra 3 本 ≈ 1.4827・3.3728・10.3374 は
+すべて非拘束）・t > 30 に根なし（Cauchy 境界まで Sturm 根数 0）・
+有理根 0。extra のうち 1.4827 は failure 区間 1 の内部
+（W = D・競合非勝者）。zone は outputs/k5roots-zones.json。
 キット: research/experiments/k5-prelim-0312z-20261219/
-（scripts 5・outputs 5・proof・README・MANIFEST-sha256）。
+（scripts 6・outputs 7・proof（付録つき）・README・MANIFEST-sha256）。
 
 ## 開示
 
