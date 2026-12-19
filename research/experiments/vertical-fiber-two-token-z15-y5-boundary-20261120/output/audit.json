@@ -17,17 +17,32 @@
   "repeat_runs": 2,
   "scope": {
     "anchor_R": "0 <= R <= x+22",
-    "anchor_x": [5,35],
+    "anchor_x": [
+      5,
+      35
+    ],
     "direct_R": "0 <= R <= x+22",
-    "direct_x": [5,35],
+    "direct_x": [
+      5,
+      35
+    ],
     "low_R": "0 <= R <= 16",
-    "low_x": [5,2000],
+    "low_x": [
+      5,
+      2000
+    ],
     "scatter_points": 10000,
     "scatter_seed": 20261120,
     "signature_R": "1 <= R <= x+20",
-    "signature_x": [5,2000],
+    "signature_x": [
+      5,
+      2000
+    ],
     "tail_R": "x+21 <= R <= x+24",
-    "tail_x": [5,5000],
+    "tail_x": [
+      5,
+      5000
+    ],
     "target": "H(R;(x,5);15), x>=5, R>=0"
   },
   "sha256_without_hash_field": "630be3c1f7a74c98bcdc275e86fe8b7b6c15a3f67d95be2da40e6b35b8802fc6",
