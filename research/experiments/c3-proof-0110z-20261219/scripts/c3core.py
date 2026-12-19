@@ -50,6 +50,8 @@ def build_model():
     return dict(COLS=COLS, YS=YS, PX=PX, PY=PY, U=U, V=V,
                 x1=x1, x2=x2, x3=x3, H0=H0, H1=H1, H2=H2, H3=H3)
 
+OVERLAPS = []  # audit log of overlapping zones
+
 M = build_model()
 COLS, YS, U, V = M['COLS'], M['YS'], M['U'], M['V']
 
@@ -158,6 +160,16 @@ def collect_breakpoints(atoms, a, b):
                     else:
                         z[0] = r0
                     changed = True
+    # COVERAGE AUDIT: zones must be pairwise disjoint, otherwise the cell
+    # sweep could leave an unchecked gap between two distinct irrational roots
+    # (same-root zones cannot occur here: they would share a nonconstant gcd).
+    # Each audit record: (l1, r1, l2, r2, gcd_nonconstant).
+    for i in range(len(zones)):
+        for j in range(i+1, len(zones)):
+            if zones[i][0] < zones[j][1] and zones[j][0] < zones[i][1]:
+                g = pgcd([Fr(c) for c in zones[i][3]], [Fr(c) for c in zones[j][3]])
+                OVERLAPS.append((zones[i][0], zones[i][1], zones[j][0], zones[j][1],
+                                 len(g) > 1))
     return rats, zones
 
 def zone_dyadics(z):
