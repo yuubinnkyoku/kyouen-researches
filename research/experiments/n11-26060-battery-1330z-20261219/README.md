@@ -52,7 +52,7 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (checkpoint 7 - battery in progress, 48/57 done, all LOSS(2))
+## Status (COMPLETE - 49/57 measured, WIN child 816226, stop-at-first-WIN halt)
 
 - k18cal START bracket: PASS (both pins byte-exact). Resume bracket
   (1700z session, post env-reset): PASS (`raw-k18cal-resume-1700z.txt`;
@@ -65,8 +65,9 @@ Claim pushed before the battery:
   cross-session resume after the 1900z session moved to class-17061):
   PASS (`raw-k18cal-resume-2030z.txt`; same pins, gate node-exact on
   both passes, third byte-exact, ttOverwrites=66792).
-- 48/57 keys measured, all LOSS(2) two-impl (verdict CSV 48 rows, 0
-  gate==third mismatches, 0 pair mismatches): the 2 dual-service keys
+- 49/57 keys measured, 48 LOSS(2) two-impl + **1 WIN child 816226**
+  (verdict CSV 49 rows, 0 gate==third mismatches, 0 pair
+  mismatches): the 2 dual-service keys
   (799516 LOSS(2) - serves 25487+26060; **534523 LOSS(2) -
   same-session node-exact cross-check vs the 1245z 15831 kit PASS:
   gate @2,100,457 / third @2,368,698 both exact**), then 450281,
@@ -76,7 +77,14 @@ Claim pushed before the battery:
   815474, 815927, 613086, 269239, 815934, 815849, 815753, 815665,
   163227, 537138, 669851, 816225, 816232, 763726, 672249, 562301,
   816234, 816233, 816229, 816228, 816227 - all
-  LOSS(2). Heaviest key so far: 537138 (gate @14,125,805 / third
+  LOSS(2). **WIN child 816226**
+  (`1161928704935460864:67108864`, legal 92, worklist priority 48):
+  gate 4/4 fresh-cold node-exact WIN(1) @5,989,235 @15M, third A/B
+  pair-identical WIN(1) @7,009,135 / 3,685,213,
+  ttOverwrites=2,816,849; independently re-verified in-session
+  (`raw-rv-816226.txt`: gate rv1 fresh-cold node-exact WIN
+  @5,989,235, third rvA/rvB node-exact on all fields except wallS)
+  -> STOP_AT_WIN halt at 49/57 (21:01:49Z). Heaviest key so far: 537138 (gate @14,125,805 / third
   @16,768,842 nodes - **the first 30M-escalation key of this battery**:
   third A/B INDET at the gate's 15M cap (runlimit, 15,000,001 nodes
   both), mechanized A30/B30 escalation @30M resolved LOSS(2) with
@@ -150,8 +158,19 @@ Claim pushed before the battery:
   (295s host cap) mid-key were disclosed: 816234 at pp3 and the first
   562301 slice; the resume-safe skip grep completed both keys
   cleanly on relaunch with zero re-measurement.
-- Legal probes 48/48 derived == expected.
-- Next key in flight: 816226. 9 keys remain. Checkpoint published per
+- Legal probes 49/49 derived == expected.
+- k18cal END bracket (manual, at halt, known stop-exit gap): PASS
+  (both gate passes node-exact `88,0,15000000,2,2794769`, third pin
+  `third,k18cal,5,88,88,2,3206199,1825665` byte-exact,
+  ttOverwrites=66792; `k18cal-end.done` present).
+- Battery halted at 49/57 by stop-at-first-WIN (816226). The 8
+  unmeasured keys (816231, 816230, 816030, 816235, 485542, 405886,
+  315101, 214682) are all serves_count 1 (class-exclusive) and carry
+  no frontier value under the WIN-child exclusion projection.
+  Outcome: **26060 excluded_now under measurement adoption**
+  (adoption-pending projection, NOT a class-level closure; verdicts
+  NOT consumed; WIN/LOSS adjudication is the chain owner's only).
+  Checkpoint published per
   the every-slice-batch discipline; the battery continues from this
   state.
 
@@ -166,6 +185,7 @@ Claim pushed before the battery:
   class id replaced).
 - `input/keys-26060.txt` -- the 57 keys in priority order.
 - `input/gate-*.csv`, `input/k18.csv` -- engine inputs.
-- `output/costchild-verdict-26060.csv` -- checkpoint verdict rows.
+- `output/costchild-verdict-26060.csv` -- final verdict rows (49).
 - `output/raw/` -- append-only raw transcripts, done markers, legal
-  probes, k18cal brackets.
+  probes, k18cal brackets, `raw-rv-816226.txt` (WIN-child independent
+  re-verification), `stop-first-win.txt`.
