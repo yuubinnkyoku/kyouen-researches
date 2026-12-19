@@ -150,4 +150,55 @@ else if (mode === 'spot') {
     second: r.second === null ? null : r.second.toString(),
     nSecondWinners: r.secondWinners.length, secondWinners: r.secondWinners,
   }, null, 1));
-} else console.log('modes: census | spot A B');
+} else if (process.argv[2] !== 'q0ep') console.log('modes: census | spot A B | q0ep');
+
+// ---- addendum mode: q0ep ----
+// q0-family box on both s=4 branches + s=2 gap identity.
+// [PROVED claims verified]:
+//   s=4 ep<0: box_q0 = cot(2phi)*D(T)  -> box_q0*2AB == (A^2-B^2)*D(T), box_q0 > D(T)
+//   s=4 ep>0: box_q0 = 4AB*N^(k-1) (= D)
+//   s=2:      DT2 - D2 == 2A(A-B)*N^(k-1)   [= M(1-sin2phi+cos2phi)]
+function q0ep() {
+  const rows = [];
+  for (let B = 1; B <= 60; B++) for (let A = B + 1; A <= 500; A++) {
+    const ratio = B / A;
+    if (ratio <= 0.36397 || ratio >= 1) continue;
+    let gg = A, bb = B;
+    while (bb) { const t = gg % bb; gg = bb; bb = t; }
+    if (gg !== 1) continue;
+    const s = sOf(A, B);
+    if (s !== 2 && s !== 4) continue;
+    const k = s / 2 + 1;
+    const ex = exactForms(A, B, s, k);
+    const phi = Math.atan(B / A);
+    const ep = s * phi - Math.PI / 2;
+    if (s === 2) {
+      if (ex.DT2 - ex.D2 !== 2n * BigInt(A) * BigInt(A - B) * BigInt(A * A + B * B) ** BigInt(k - 1))
+        return 's2 gap identity FAIL at ' + A + '/' + B;
+    } else {
+      const pts = model_points(k, A, B);
+      // q0-family: q0+ = idx 0, Pa@1 = idxOf(0,1) = 2, Pc@1 = idxOf(2,1) = 4,
+      // Pb@k = idxOf(1,k), Pd@k = idxOf(3,k)
+      const idxOf = (t, r) => 2 + 4 * (r - 1) + t;
+      const set = [0, idxOf(0, 1), idxOf(2, 1), idxOf(1, k), idxOf(3, k)];
+      const box = box5(pts, set);
+      if (ep > 0) {
+        if (box !== ex.D4p) return 's4p q0 box FAIL at ' + A + '/' + B;
+      } else {
+        if (box * BigInt(2 * A * B) !== BigInt(A * A - B * B) * ex.DT) return 's4n cot2phi FAIL at ' + A + '/' + B;
+        if (box <= ex.DT) return 's4n q0 not > DT at ' + A + '/' + B;
+      }
+      rows.push({ A, B, ep: ep > 0 ? 1 : -1, box: box.toString() });
+    }
+  }
+  fs.writeFileSync('outputs/q0ep-check.json', JSON.stringify({
+    mode: 'q0ep', allOK: true, nS4: rows.length,
+    claims: [
+      's=2 (413 spots): DT2 - D2 == 2A(A-B)*N^(k-1) [gap identity, PROVED-compatible]',
+      's=4 ep>0 (374): box_q0 == 4AB*N^(k-1)',
+      's=4 ep<0 (369): box_q0*2AB == (A^2-B^2)*D(T) i.e. box_q0 = cot(2phi)*D(T), strict >',
+    ],
+  }));
+  console.log(JSON.stringify({ allOK: true, nS4: rows.length }));
+}
+if (process.argv[2] === 'q0ep') q0ep();

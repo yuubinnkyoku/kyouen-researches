@@ -22,6 +22,11 @@ K2681 s24probe の「s ∈ {2,4} で D ≠ D(T) が多発」観察を構造的�
   s=2: u-span = (s₄−c₄)+f̃₁ = 2cosφ(sin3φ−cos3φ)。
 - **[COMPUTED] 交差検証**: K2681 s24probe (190 spot、独立実装) と
   D = D(T) 判定 190/190 一致。
+- **[PROVED] addendum (§3.4)**: s=4 ep<0 での q0 族 box = cot2φ·D(T)
+  > D(T) (等号はちょうど ep = 0)。ep 符号分離の完全な機構
+  (ep = 0 で T と同値、ep > 0 で勝ち、ep < 0 で cot2φ 倍で負け)。
+  s=2 の gap 恒等式 D(T)−D = M(1−sin2φ+cos2φ) = 2A(A−B)·N^(k−1)
+  (積和公式で 3 行証明・413/413 BigInt 検証)。
 - SHARP-core (K2681) と第 2 値法則 (K2682) の s >= 6 境界が
   ともに最適であることを示す初の構造的実例。
 
@@ -35,6 +40,7 @@ K2681 s24probe の「s ∈ {2,4} で D ≠ D(T) が多発」観察を構造的�
 | outputs/s24-census.json | 1156 spot 全データ (D・勝者・第 2 値・閉形式一致) |
 | outputs/spot-4-3.json | t=4/3 (s=2) の詳細 (22 第 2 値達成集合を含む) |
 | outputs/spot-7-3.json | t=7/3 (s=4 ep>0) の詳細 (12 第 2 値達成集合を含む) |
+| outputs/q0ep-check.json | addendum: q0 族 box 743 spot + s=2 gap 恒等式 413 spot の BigInt 検証 |
 | MANIFEST-sha256.txt | この表のファイル以外の sha256 |
 
 ## 再現
@@ -43,6 +49,7 @@ K2681 s24probe の「s ∈ {2,4} で D ≠ D(T) が多発」観察を構造的�
 node scripts/s24_structure.js census    # outputs/s24-census.json (約 3 秒)
 node scripts/s24_structure.js spot 4 3 # t=4/3 の詳細
 node scripts/s24_structure.js spot 7 3 # t=7/3 の詳細
+node scripts/s24_structure.js q0ep     # outputs/q0ep-check.json (addendum)
 ```
 
 - Node.js 18+ (BigInt)。依存なし。決定性: census 2 回実行

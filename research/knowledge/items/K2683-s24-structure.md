@@ -76,6 +76,20 @@ u-span = v-span (box は正方形)。
   min u = c₄−s₄ (s₄−c₄ >= 1、(s₄−c₄)−g̃₁ = −2cos3φ(cosφ−sinφ) > 0)、
   u-span = (s₄−c₄)+f̃₁ = 2cosφ(sin3φ−cos3φ)。
 
+### addendum: ep<0 での q0 族 box と交叉点 [PROVED]
+
+- **s=4 ep<0: box_q0 = cot2φ·D(T) > D(T)** (等号はちょうど ep = 0)。
+  導出: max u = s₃+c₃ (> 0 > f̃₁)、min u = −g̃₁ (恒等式
+  g̃₁−(s₃−c₃) = −2cos4φ·f̃₁ > 0)、
+  box = M(s₃+c₃+g̃₁) = 2Mcos2φ(sin4φ+cos4φ) = cot2φ·D(T)。
+  これが ep 符号分離の完全な機構: q0 族は ep = 0 で T と同値、
+  ep > 0 で勝ち、ep < 0 で cot2φ 倍で負ける。
+  機械検証: 369/369 で box_q0·2AB = (A²−B²)·D(T) (BigInt)。
+- **s=2 gap 恒等式: D(T)−D = M(1−sin2φ+cos2φ) = 2A(A−B)·N^(k−1)
+  > 0** (積和公式 2cosφsin3φ = sin4φ+sin2φ 等で sin4φ・cos4φ 項が
+  打ち消し 3 行証明)。413/413 BigInt 検証。2145z claim が予告した
+  式と同一。
+
 ### minV の不達成
 
 s=2: minV = 2M < D (413/413)。s=4 ep>0: D < minV < D(T)
@@ -91,7 +105,8 @@ D = D(T) 判定が 190/190 一致。
 ## 残課題
 
 - s=4 ep<0 の D = D(T) の証明 (K2680 型の s=4 適合)。
-- ep<0 での q0 族 box の一般式と T が勝つことの証明。
+- ~~ep<0 での q0 族 box の一般式~~ → addendum で解決
+  (box_q0 = cot2φ·D(T)、交叉点は ep = 0)。
 - s=2 の K2671 k2map による全称定理化 (2145z claim が進行中)。
 - 第 2 値達成集合 (22/12) の構造整理。
 
