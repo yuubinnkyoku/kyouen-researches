@@ -682,7 +682,7 @@ def run():
     phases = audit_phases(counts, failures)
     t0 = time.monotonic()
     while phase_index < len(phases):
-        if phase_index > 0 and time.monotonic() - t0 > 130:
+        if phase_index > 0 and time.monotonic() - t0 > 3600:
             break
         fn = phases[phase_index][1]
         fn()
