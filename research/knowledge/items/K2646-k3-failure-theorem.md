@@ -75,7 +75,7 @@ artifacts:
   note: 独立検証ログ（partA/B/C 全 PASS）
 - path: research/experiments/c3-indep-reproof-0040z-20261219/MANIFEST-sha256
   role: data
-  note: kit 全 25 ファイルの sha256
+  note: kit 全ファイルの sha256（0040z push 時点 25 ファイル→K2647 追加分を含め 28）
 - path: research/log/2026-12-19-c3-indep-reproof-0040z.md
   role: log
   note: 0040z セッション記録（並走 0110z との衝突と解決・独立再証明・相互検証・次回レジューム）

@@ -31,6 +31,7 @@
 - `scripts/k3prove.py` — 本体証明器（Sturm セル完全列挙・7 リージョン 62 セル）
 - `scripts/k3cross.py` — 0110z 証明との相互検証（X1/X2/X3）
 - `scripts/k3check.py` — 純整数独立検証器（partA 実現点キャリブレーション・partB セル再検証・partC Farey）
+- `scripts/k3pos.py` — 系: (★)・(P3) の k=3 全称化の認証（62 セル・pos 完全地図・K2647）
 - `scripts/k3probe.py` — 仮説スキャン（前提探索の記録）
 - `scripts/k3menu.py` — 稠密メニュー発見スキャン（前提探索の記録）
 - `scripts/poly.py` — 分数係数多項式機械（既存・無変更）
@@ -39,6 +40,7 @@
 - `outputs/winner_map.txt` — 勝者交代の t 順序列
 - `outputs/check_log.txt` — k3check ログ（partA/B/C 全 PASS）
 - `outputs/cross_log.txt` — k3cross ログ（X1/X2/X3 全 PASS）
+- `outputs/pos_log.txt` — (★)・(P3) 全称化ログ（max pos = 2・pos 地図）
 - `MANIFEST-sha256` — 全ファイル SHA-256
 
 ## 関連
@@ -46,3 +48,4 @@
 - K2646（定理 C3 の正本・0110z kit）: 本 kit は独立再証明・相互検証の証拠
 - K2645（定理 T3a・予想 C3 の提示）: 前提
 - K2644（定理 F・k=2）: 対照（k=2 は非有界 t > 2+√5、k=3 は有界 (α,β)）
+- K2647（(★)・(P3) の k=3 全称化・本 kit の 62 セル分解の系）
