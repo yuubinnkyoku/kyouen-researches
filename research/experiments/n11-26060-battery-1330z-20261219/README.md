@@ -52,14 +52,17 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (checkpoint 4 - battery in progress, 30/57 done, all LOSS(2))
+## Status (checkpoint 5 - battery in progress, 35/57 done, all LOSS(2))
 
 - k18cal START bracket: PASS (both pins byte-exact). Resume bracket
   (1700z session, post env-reset): PASS (`raw-k18cal-resume-1700z.txt`;
   gate pin `88,0,15000000,2,2794769` node-exact on both passes, third
   pin `third,k18cal,5,88,88,2,3206199,1825665` byte-exact,
+  ttOverwrites=66792). Second resume bracket (1815z, post second
+  env-reset): PASS (`raw-k18cal-resume-1815z.txt`; same pins,
+  gate node-exact on both passes, third byte-exact,
   ttOverwrites=66792).
-- 30/57 keys measured, all LOSS(2) two-impl (verdict CSV 30 rows, 0
+- 35/57 keys measured, all LOSS(2) two-impl (verdict CSV 35 rows, 0
   gate==third mismatches, 0 pair mismatches; all resolved @15M cap so
   far): the 2 dual-service keys (799516 LOSS(2) - serves 25487+26060;
   **534523 LOSS(2) - same-session node-exact cross-check vs the 1245z
@@ -67,10 +70,11 @@ Claim pushed before the battery:
   then 450281, 816236, 773011, 775823, 778632, 781340, 783988,
   786441, 788842, 791095, 793299, 795514, 801480, 803421, 804979,
   806161, 807886, 809586, 811142, 815408, 722488, 49538, 724961,
-  815600, 815527, 815474, 815927, 613086 - all LOSS(2). Heaviest key
-  so far: 724961 (gate @10,743,792 / third @12,592,438 nodes, still
-  resolved @15M; one host timeout kill mid third-B disclosed,
-  resume-safe skip grep completed the pair on relaunch).
+  815600, 815527, 815474, 815927, 613086, 269239, 815934, 815849,
+  815753, 815665 - all LOSS(2). Heaviest key so far: 724961 (gate
+  @10,743,792 / third @12,592,438 nodes, still resolved @15M; one
+  host timeout kill mid third-B disclosed, resume-safe skip grep
+  completed the pair on relaunch).
 - **Checkpoint-2 README list slip (disclosed in the 1700z resume
   claim, commit 5a591636)**: the checkpoint-2 status list named
   803421 among the 15 done keys, but at that point 803421 was
@@ -97,8 +101,23 @@ Claim pushed before the battery:
   independent confirmation of the resume-safe protocol (cf. 1910z,
   0648z, 1030z sessions); every-checkpoint publication again meant zero
   loss of published measurements.
-- Legal probes 30/30 derived == expected.
-- Next key in flight: 269239. 27 keys remain. Checkpoint published per
+- **Second environment reset disclosure (~18:11Z, post checkpoint 4)**:
+  the Koyeb remote host failed again and the local work dir was lost
+  (second reset this session). Re-staged from the published
+  checkpoint-4 kit (all 104 files MANIFEST sha256 ALL-VERIFIED; the
+  verdict CSV needed a CRLF restore after the fetch normalized it to
+  LF - caught by the sha check, fixed, re-verified). Lost with the
+  work dir: 2 unpublished keys (269239, 815934, both LOSS(2)
+  pre-reset) - **both re-measured post-reset from scratch**
+  (fresh-cold, both LOSS(2) two-impl again, node counts identical to
+  the pre-reset run: 3,073,488 / 3,120,442 gate). k18cal resume
+  bracket post-reset: PASS (`raw-k18cal-resume-1815z.txt`; gate pin
+  `88,0,15000000,2,2794769` node-exact on both passes, third pin
+  byte-exact, ttOverwrites=66792). Fifth independent confirmation of
+  the resume-safe protocol; every-checkpoint publication again meant
+  zero loss of published measurements.
+- Legal probes 35/35 derived == expected.
+- Next key in flight: 163227. 22 keys remain. Checkpoint published per
   the every-slice-batch discipline; the battery continues from this
   state.
 
