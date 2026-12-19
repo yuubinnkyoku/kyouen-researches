@@ -209,3 +209,22 @@ repo checkout なし (check.py/build.py 未実施)。PC 到達不可
 [COMPUTED] は有限範囲 (t ≤ 1808) の厳密検証で全称ではない。
 bigspot の D = D(T) は float 精度 (1e-14) で family 構成と gap は
 厳密 BigInt。手証明 (§2–5) は本ファイル全文。
+
+## 7bis. [OBSERVED] near-miss 全列挙 (競合空間の完全分類)
+
+outputs/nearmiss.json (mode nearmiss, float・枝刈り全列挙):
+(23,28) (n=94) と (13,14) (n=54) で box ≤ 1.02·D(T) の 5 点集合は
+**それぞれ 12 個のみ**:
+
+- 4 個 = TOP3 構成 T = {p1×2, p2×2, p3×1} の符号変形
+  (box = D(T) 厳密、D = D(T) と整合)。
+- 8 個 = 鏡像構造 {p3×2, p1×2, p2×1}・{p3×2, p1×1, p2×2} の符号変形
+  (box = minV = 2h_{p3})。
+
+すなわち family spot では **D と minV の間に box を持つ 5 点集合は
+存在せず**、2 番目に小さい box は minV である ([OBSERVED]、
+t=28・t=14 で確認)。SHARP 証明 (レジーム内 D ≥ D(T)) の戦略:
+u 値の並び (f₄, f₃, f₂, f₁, g₁, g₂, g₃, ...) で長さ < D(T) の窓が
+5 点を含むのは [f₂, g₃] 周辺のみであることを示し、そこでの
+v 窓のケース解析で box ≥ D(T) を閉じる。競合は T と鏡像の
+2 構造のみ。

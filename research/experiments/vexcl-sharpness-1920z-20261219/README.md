@@ -51,6 +51,8 @@ minV・D(T)・gap の閉形式法則を導出・機械照合した。
 | census | k=2..24 × t=2..40、P3 551 スポット | D=D(T) 224、D<D(T) 327、マージン最小 4.59e-4 (family) |
 | regime | 予測 floor(s/2)+1 ≤ k ≤ s−2 ⟹ D=D(T) | 551 スポット無違反 (含意片方向) |
 | kscan | t=14, k=12..24 | k ≤ 21 で D=D(T)・gap 同一、k=22=s で崩壊 |
+| nearmiss | box ≤ 1.02·D(T) の 5 点集合全列挙 (float, (23,28) と (13,14)) | 12 個のみ: T の符号変形 4 (box=D(T)) + 鏡像 8 (box=minV)。競合空間の完全分類 |
+| witness | (22..24,28) の D 達成帯の厳密抽出 (BigInt) | 3 スポットとも D = D(T) 厳密 (k=22 < s/2+1 でも一致 — レジーム下界は片方向) |
 
 実行: `node scripts/sharp_explore.js <mode> [args]`
 (K2678 kit の wtt_verify.js を読み込む。repo 内では相対パス

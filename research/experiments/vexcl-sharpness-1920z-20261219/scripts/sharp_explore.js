@@ -173,6 +173,8 @@ else if (mode === "census") modeCensus();
 else if (mode === "bigspot") modeBigspot();
 else if (mode === "kscan") modeKscan();
 else if (mode === "regime") modeRegime();
+else if (mode === "nearmiss") modeNearmiss();
+else if (mode === "witness") modeWitness();
 else console.log("usage: sharp_explore.js {law|sweep|witness} [mMax]");
 // (appended modes)
 function modePredict() {
@@ -280,4 +282,57 @@ function modeRegime() {
     if (pred === actual) agree++; else { disagree++; viol.push({ k, t, s, pred, actual }); }
   }
   console.log(JSON.stringify({ agree, disagree, violations: viol }, null, 1));
+}
+
+
+
+function modeNearmiss() {
+  // enumerate all 5-subsets with box <= thr*D(T) (float, pruned); classify by rung/sign structure
+  const spots = [[23, 28], [13, 14]];
+  const thr = 1.02;
+  const out = [];
+  for (const [k, t] of spots) {
+    const phi = Math.atan(1 / t);
+    const L = lawSpot(t);
+    const DT = 2 * Math.sin(2 * phi) * (Math.cos(L.e) + Math.sin(L.e));
+    const pts = [[0, 1, "r0"], [0, -1, "r0"]];
+    for (let r = 1; r <= k; r++) {
+      const ang = 2 * r * phi; const m = Math.round(ang / Math.PI);
+      const eps = Math.abs(ang - m * Math.PI);
+      const X = Math.sin(eps), h = Math.cos(eps);
+      pts.push([X, h, "r" + r + "++"], [X, -h, "r" + r + "+-"], [-X, h, "r" + r + "-+"]);
+      // note: (-X,-h) also exists; add for completeness
+      pts.push([-X, -h, "r" + r + "--"]);
+    }
+    const n = pts.length;
+    const U = pts.map(p => p[0] - p[1]), Vv = pts.map(p => p[0] + p[1]);
+    const idx = [...Array(n).keys()].sort((a, b) => (U[a] < U[b] ? -1 : U[a] > U[b] ? 1 : a - b));
+    const lim = thr * DT;
+    let cnt = 0; const structs = new Map();
+    for (let i = 0; i < n - 4; i++) { const a = idx[i];
+      for (let j = i + 1; j < n - 3; j++) { const b = idx[j];
+        if (U[b] - U[a] > lim) break;
+        for (let l = j + 1; l < n - 2; l++) { const c = idx[l];
+          if (U[c] - U[a] > lim) break;
+          for (let p = l + 1; p < n - 1; p++) { const d = idx[p];
+            if (U[d] - U[a] > lim) break;
+            for (let q = p + 1; q < n; q++) { const e = idx[q];
+              if (U[e] - U[a] > lim) break;
+              const s = [a, b, c, d, e];
+              let vlo = Vv[a], vhi = vlo;
+              for (const ii of s) { if (Vv[ii] < vlo) vlo = Vv[ii]; else if (Vv[ii] > vhi) vhi = Vv[ii]; }
+              const dd = Math.max(U[e] - U[a], vhi - vlo);
+              if (dd <= lim) {
+                cnt++;
+                const key = s.map(ii => pts[ii][2]).sort().join(",");
+                const rec = structs.get(key) || { n: 0, minDd: Infinity };
+                rec.n++; if (dd < rec.minDd) rec.minDd = dd;
+                structs.set(key, rec);
+              }
+            } } } } }
+    const top = [...structs.entries()].map(([key, v]) => ({ struct: key, count: v.n, minBox_relDT: v.minDd / DT }))
+      .sort((x, y) => x.minBox_relDT - y.minBox_relDT).slice(0, 25);
+    out.push({ k, t, n, thr, DT_float: DT, nNearmiss: cnt, nDistinctStructs: structs.size, smallest: top });
+  }
+  console.log(JSON.stringify(out, null, 1));
 }
