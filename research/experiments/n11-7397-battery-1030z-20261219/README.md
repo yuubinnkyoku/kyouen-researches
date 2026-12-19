@@ -47,15 +47,28 @@ Claim pushed before the battery:
   from the published 0900z 34545 kit (5d79b6a4) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS - checkpoint 4: 33/57 banked, all LOSS(2) two-impl)
+## Status (COMPLETE - battery halted 36/57 at stop-at-first-WIN)
 
-- k18cal START bracket: PASS (gate 2 passes node-exact
+- k18cal brackets: START and END both PASS (gate 2 passes node-exact
   `88,0,15000000,2,2794769`; third
-  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- 33/57 keys measured, all LOSS(2) two-impl (verdict CSV 33 rows,
-  0 gate==third mismatches, 0 pair mismatches; all resolved @15M cap,
-  no INDET escalations so far). Third A/B pair-identical on every key
-  (clean).
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792; END run
+  manually at halt - the known 2315z/2330z stop-exit gap).
+- **36/57 keys measured: 35 LOSS(2) + 1 WIN(1), all two-impl**
+  (verdict CSV 36 rows, 0 gate==third mismatches, 0 pair mismatches;
+  all resolved @15M cap, no INDET escalations on any key):
+  - **WIN child 265100** (`1441151897938427904:16386`, legal 94,
+    worklist priority 2481): gate 4/4 fresh-cold node-exact WIN(1)
+    @7,755,941 nodes @15M; third A/B pair-identical WIN(1) @9,117,516
+    clean (ttOverwrites=4,923,219). Stop-at-first-WIN armed halt
+    (`output/raw/stop-first-win.txt`).
+  - The other 35 measured keys: all LOSS(2) two-impl, gate node range
+    2,265,955 (265092) .. 7,755,941 (265100 is the WIN; max LOSS nodes
+    7,245,379 on 265093); third A/B pair-identical on every key.
+- **Projection (adoption-pending)**: under measurement adoption, class
+  7397 is excluded_now (a WIN cost child exists). NOT a class-level
+  closure; chain-owner adjudicates. The remaining 21 keys are all
+  serves_count 1 (class-exclusive), no frontier value for other
+  classes.
 - **Environment reset disclosure (11:14Z, post checkpoint 3)**: the
   sandbox execution host failed (Koyeb remote) and the local work dir
   was lost. Re-staged from the published checkpoint-3 kit (engine
@@ -73,9 +86,12 @@ Claim pushed before the battery:
   pp4 and third A): no malformed raw lines (verified), gate rows
   complete, resume re-used them via the skip check (disclosed;
   resume-safe design worked as intended).
-- Next key in flight: 76848. Battery continues in foreground slices
-  (resume-safe: per-key done markers + append-only raw transcripts;
-  every-checkpoint publication).
+- Cohort observation (no guarantee): the WIN child 265100 shares the
+  lo `1441151897938427904` with sibling 265118 (`...:16385` LOSS,
+  priority 2480, measured immediately before) - adjacent hi (16385 LOSS
+  vs 16386 WIN); the class's top-priority lo cohort
+  (`1152921779485032448:*`, 7 measured keys, priorities 886..892) was
+  all LOSS.
 
 ## Files
 
@@ -86,7 +102,7 @@ Claim pushed before the battery:
 - `scripts/build_verdict.py` - verdict CSV builder.
 - `input/keys-7397.txt` - the 57 keys in worklist priority order.
 - `input/k18.csv`, `input/gate-*.csv` - driver-written inputs.
-- `output/costchild-verdict-7397.csv` - verdict CSV (33 rows).
+- `output/costchild-verdict-7397.csv` - verdict CSV (36 rows).
 - `output/raw/` - append-only raw transcripts.
 
 ## Reproduce
