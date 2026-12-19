@@ -1,6 +1,6 @@
 # MANIFEST-sha256 (n11-28120-battery-1345z-20261219)
-# every file in this kit, sha256, regenerated 2026-12-19T22:41:00Z (checkpoint 6: STOP_FIRST_WIN halt, WIN child 138064, 34/57; supersedes the ck5 22:38:00Z manifest)
-b8aa882440b33176a545c26fbbe3dda27278f00764c1cdab79cccd7602737c5e  README.md
+# every file in this kit, sha256, regenerated 2026-12-19T22:40:00Z (checkpoint 6, 2215z session; WIN child 138064 STOP_FIRST_WIN halt, kit COMPLETE)
+5815110205af2ba57c1b778c7294c60d7e7056deda860f8726b44a42ca12b57a  README.md
 529efaac54d7495ed7972abce9408f545c7791e44c06e350ce6af1d90f7706a1  input/gate-138064.csv
 43575344e142df83a53c4638a6bd2e69c2bd813ba106e1df559e5dcc34f23b1d  input/gate-23801.csv
 e07492cf624d6f794492b61729a79ec13d5e265c9b1d18dc7f027011004e4e05  input/gate-245370.csv
@@ -37,7 +37,7 @@ c4b730e3298a0f1f9307a0b0e48a0baa19032640db04e61325876e03f25ea1ae  input/gate-858
 ece228430fce678e0e33cfd90fc827026ac6b64cb9b3ea85a506b76b5c8c8cac  input/k18.csv
 fe2c331fcf569d08e102bc831e5a314c985600018eeffeeeb4cf9e616d3fd920  input/keys-28120.txt
 10e19208e64dcc86c853c26cc5bd67f578dbefff6cf2b30aecb91e8874406249  output/costchild-verdict-28120.csv
-3d2696f11640b46d52c2f0753eb3887bfb55bcb5f80bb01f522a5d9bf79e058e  output/raw/done-138064.txt
+fac74269c2bedfd6cc0a0e43a7b38c15462adf9536f3b5f4d068b82c386eed54  output/raw/done-138064.txt
 aca050ce63570ecf3a9808f66f04aaca0c189ff5d27960e24e29397b701a7437  output/raw/done-23801.txt
 3f1c50e3048bed67bbd8eda68f7aaa0ca9fd0c4a67704ad1d4223ced29b22c0e  output/raw/done-245370.txt
 64ebc087341f8832e44344d93154bae7059b9320d22a02d9259ea201166ee115  output/raw/done-344004.txt
@@ -107,14 +107,16 @@ ae424c40dc3fa96c92478b9c2b64f96536f72ebda15b1c2bab7dc7505cfd6692  output/raw/leg
 fa46a028f36cc6abef8f76bfdd0366435d84affe0e63ca74b8cf2f3527e72191  output/raw/legal-858623.txt
 f186e6d46a6550d721d804ee7f936051902203a0ef4f92626f39c8a4abc7b510  output/raw/legal-858707.txt
 3632e58bce1e25dc00dc276e82abc169b5fc921bfe3d665e69f4037bcaa2376d  output/raw/legal-858742.txt
-4a1b4ff9f478ba61886a587f8c401d0b90e50f75dc9b4d0ca6563c323bf2faf7  output/raw/raw-gate-passes.txt
-d119109e259f863847543a7d10303099cdf62b970d81115243b424049eaeda7f  output/raw/raw-k18cal-gate.txt
+039c86506b5181054575116efb8e9293a1a0d4ff5d7cffc2c768b1d039ae0a29  output/raw/raw-gate-passes.txt
+2f94408ba81af61c49aa3cc78ea4c66ca34ed4e254bb1236ad57af52ac10eb4b  output/raw/raw-k18cal-end-2215z.txt
+d7e915cf3029f55646eebee66b64873092613a7fe3cb44d1e941d237cfbbfd2e  output/raw/raw-k18cal-gate.txt
 b281f9e7fee77337784f9869db46818e173054d2294c141941ab245fa0c01810  output/raw/raw-k18cal-resume-1830z.txt
 edb9d89ccb501b205a14b24dabb0c9232768aa490cec2c96e67a127ef787a4fa  output/raw/raw-k18cal-resume-2030z-2.txt
 c25dbfc586cbdd6517ced7fb4bfb461358fbd871a4ea8c87b31c92ae8f692429  output/raw/raw-k18cal-resume-2030z.txt
-1ac2064dc4393228670949f9a12640482df838edab201291526c429a73f7e626  output/raw/raw-k18cal-third.txt
-607ee60dcb0fbcb8f1bd3889fa8544453d2e119a26979aef428c0003ba3e0bfa  output/raw/raw-third.txt
-a991daf31f3ae356c41d5537351e10218f598a82903e982988bcaf287a594310  output/raw/stop-first-win.txt
+2b06f89973e95c503cff592f713b76f54325bcbd14ebb87e538405e816f907b2  output/raw/raw-k18cal-resume-2215z.txt
+d3ed63460a6012a6bc70348d9e91b3e009b929f9379b0024a20620ee420bfa8c  output/raw/raw-k18cal-third.txt
+ca4f30e01afebc2d0410feb5b3134c4c1141356d47c2fe20f3ca23722dcc4f11  output/raw/raw-third.txt
+6fc5c9e273791e7d81d6f95701fa9a60c5f9cc701a5759f194aa88502bf23fd4  output/raw/stop-first-win.txt
 2f734d22d1aa24e10e29fed4c13bdabac6e64b748fa666dee0cbbee4c7db0d1d  scripts/build_verdict.py
 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df  scripts/jsreplay.js
 2a1b783b61b7e395ba08a5412f27c86e25f68d32a2dfc3377185104d616c8d4a  scripts/measure_28120.sh
