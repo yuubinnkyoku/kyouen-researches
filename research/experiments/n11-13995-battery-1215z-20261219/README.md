@@ -52,13 +52,13 @@ affect this battery's target choice.
   from the published 1030z 7397 kit (6c49e0dd) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (checkpoint 2 - IN PROGRESS, 16/57 banked, all LOSS(2) two-impl)
+## Status (checkpoint 3 - IN PROGRESS, 35/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS (both pins byte-exact:
   `88,0,15000000,2,2794769` x2; third
   `third,k18cal,5,88,88,2,3206199,1825665`, ttOverwrites=66792).
-- 16/57 keys measured, **all LOSS(2) two-impl @15M cap** (verdict CSV 16
-  rows, 0 gate==third mismatches, 0 pair mismatches; no INDET
+- 35/57 keys measured, **all LOSS(2) two-impl @15M cap** (verdict CSV
+  35 rows, 0 gate==third mismatches, 0 pair mismatches; no INDET
   escalations so far). Gate node range 2,115,074 (479983) ..
   11,657,386 (479990); third A/B pair-identical on every key.
 - **Environment reset disclosure (~12:52Z, after checkpoint 1)**: the
