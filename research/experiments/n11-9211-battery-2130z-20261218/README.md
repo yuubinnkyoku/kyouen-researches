@@ -73,3 +73,39 @@ excluded_now (stop-at-first-WIN halt).
   skip); run in foreground slices with a wall budget. Partial snapshots are
   publishable as-is.
 - Engine pins and keys file are in the kit; verify shas before resuming.
+
+## Resume snapshot 2 (0050z, 2026-12-19): 12/56 banked, still 0 WIN children
+
+Resumed by the 0050z session from the published done markers after the
+2130z session ended without a closure (last 9211 activity on main 22:15Z;
+resume claim `research/claims/2026-12-19-0050z-9211-battery-resume-claim.md`,
+commit 96e2e528). Staging: all 39 published kit files re-fetched from main,
+both engine sha pins re-verified byte-exact locally (jsreplay.js
+845856175d3c793a..., third_impl.js 08ea958ff59c3234...). A resume k18cal
+bracket was run once at re-staging into
+`output/raw/raw-k18cal-resume-0050z.txt` — both pins reproduced byte-exact
+(gate `88,0,15000000,2,2794769` x2 passes; third
+`third,k18cal,5,88,88,2,3206199,1825665`, ttOverwrites=66792). The
+published START raw stays authoritative; the END bracket runs at battery
+completion.
+
+New keys this snapshot (gate 4/4 fresh-cold node-exact @15M each; third A/B
+pair-identical each; nodes gate/third):
+
+- 277195 5764607591753711872:65536 legal 104 @3,812,441 / @4,386,128
+- 255921 5764607591753712128:65536 legal 104 @3,505,720 / @4,042,194
+
+Both LOSS(2) two-impl. Legal probes matched the worklist legal (104/104,
+fail-closed). Verdict CSV updated to 12 rows.
+
+Mid-key state published (resume-safe, disclosed): key 228687
+(5764607591753712640:65536, legal 89) has gate pp1/pp2 @15M both INDET at
+the cap (nodes=15000000); pp3/pp4 and the possible 30M battery remain. The
+append-only raw keeps the partial passes; the driver skips them on resume.
+
+Bank status: **12/56 banked, 0 WIN children so far**. 44 unknown keys
+remain; next unmeasured in priority order: 228687 (in progress), then
+320745. If all 56 keys measure LOSS, 9211 becomes a free-closure candidate
+under ifadopted_r6. Any WIN -> excluded_now (stop-at-first-WIN halt).
+**11x11 empty board: UNKNOWN (unchanged).** Verdicts NOT consumed; all rows
+adoption-pending; WIN/LOSS adjudication chain-owner only.
