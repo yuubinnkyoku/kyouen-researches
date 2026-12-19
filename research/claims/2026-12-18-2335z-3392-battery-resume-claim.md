@@ -36,3 +36,21 @@
   17061/23426/29046@56 then below; avoiding 8816/8820/9030 under r6w,
   head-decided classes, and the WIN-excluded
   5343/13342/15601/5473/16957/11566).
+
+
+## Closure (session end, in-progress — battery NOT closed)
+
+- Published this session: snapshot 2 (commit 6a76e196, 19/55 done) and
+  snapshot 3 (commit c2e75aa7, 23/55 done), all rows LOSS(2) two-impl,
+  fetch-back verified. 3392 banks 24/56 with the 1745z dual key; 0 WIN
+  children. Session log: research/log/2026-12-19-n11-3392-battery-2335z.md
+  (commit 30a49a05).
+- Two environment losses: reset #3 (~00:35Z, recovered via kit re-stage +
+  post-reset k18cal + re-measurement, cross-reset node-exact) and a final
+  environment loss (~01:37Z) whose local scratch held 25 additional
+  post-snapshot-3 keys (all observed LOSS(2) at 15M, no WIN, no 30M
+  escalation) — unpublished, therefore NOT banked; next session re-measures
+  them from the snapshot 3 markers.
+- The claim stays open for the next resume (32 keys remain; 4603 is the
+  heaviest at ~11.6M nodes/pass). Stop-at-first-WIN unchanged. Verdicts NOT
+  consumed; **11x11 UNKNOWN**.
