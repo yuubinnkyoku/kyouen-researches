@@ -52,20 +52,29 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (checkpoint 1 - battery in progress, 5/57 done, all LOSS(2))
+## Status (checkpoint 2 - battery in progress, 15/57 done, all LOSS(2))
 
 - k18cal START bracket: PASS (both pins byte-exact).
-- 5/57 keys measured, all LOSS(2) two-impl (verdict CSV 5 rows, 0
-  gate==third mismatches, 0 pair mismatches; all resolved @15M cap):
-  799516 (dual, serves 25487+26060) LOSS(2) gate @3,542,244-scaled
-  nodes (third @3,542,244); **534523 (dual, serves 15831+26060)
-  LOSS(2) - same-session node-exact cross-check vs the 1245z 15831 kit
-  PASS (gate @2,100,457 / third @2,368,698 both exact)**; 816236
-  LOSS(2); 773011 LOSS(2); 775823 LOSS(2).
-- Legal probes 5/5 derived == expected.
-- Resume-safe: 1 host-timeout kill mid-key (816236 third B), re-used
-  via the per-pass skip grep.
-- Next key in flight: 778632. Checkpoint published per the
+- 15/57 keys measured, all LOSS(2) two-impl (verdict CSV 15 rows, 0
+  gate==third mismatches, 0 pair mismatches; all resolved @15M cap so
+  far): the 2 dual-service keys (799516 LOSS(2) - serves 25487+26060;
+  **534523 LOSS(2) - same-session node-exact cross-check vs the 1245z
+  15831 kit PASS: gate @2,100,457 / third @2,368,698 both exact**),
+  then 816236, 773011, 775823, 778632, 781340, 783988, 786441, 788842,
+  791095, 793299, 795514, 801480, 803421 - all LOSS(2).
+- **Environment reset disclosure (~13:21Z, post checkpoint 1)**: the
+  sandbox execution host failed (Koyeb remote) and the local work dir
+  was lost. Re-staged from the published checkpoint-1 kit (engine sha
+  pins re-verified byte-exact before any further measurement; 5 done
+  markers + all raw transcripts restored from main). Lost with the
+  work dir: 5 unpublished keys (778632, 781340, 783988, 786441, 788842,
+  all LOSS(2) pre-reset) - **all 5 re-measured post-reset from
+  scratch** (fresh-cold, all LOSS(2) two-impl again). Fourth
+  independent confirmation of the resume-safe protocol (cf. 1910z,
+  0648z, 1030z sessions); every-checkpoint publication again meant zero
+  loss of published measurements.
+- Legal probes 15/15 derived == expected.
+- Next key in flight: 804979. Checkpoint published per the
   every-slice-batch discipline; the battery continues from this state.
 
 ## Files
