@@ -2,8 +2,9 @@
 
 - claim_id: 2026-12-19-1920z-vexcl-sharpness-claim
 - session: 2026-12-19 ~19:20Z fast lane s11
-- status: OPEN
+- status: CLOSED
 - opened: 2026-12-19T19:20Z
+- closed: 2026-12-19 ~19:5xZ
 - scope: K2678 が無条件証明した minV > D (定理 V-EXCL) の鋭敏性。
   inf minV/D は 1 に迫れるか (一様マージンはあるか)。
   手法: K2678 の補題 SPEC (ψ スペクトル閉形式)・補題 TOP3
@@ -42,3 +43,24 @@
 - 1845z claim (winner-is-TT) は本体証明で、本 claim はその
   鋭敏性の定量評価であり重複しない。
 
+## 結果 (closure)
+
+すべての計画項目が完了:
+
+1. [PROVED] 恒等式 β・補題 FAM・法則 LAW・系 DENSITY
+   (inf minV/D(T) = 1)。proof.md §2–5 に手証明全文。
+2. [COMPUTED] family spot D = D(T): 39/39 厳密 (t ≤ 80)、
+   t=904/1808 float 1e-14 + gap 厳密 (法則と ≤ 9.1e-10)。
+3. [OBSERVED] レジーム REG: floor(s/2)+1 ≤ k ≤ s−2 ⟹ D = D(T)
+   が P3 551 スポット無違反。崩壊機構 (k = s の準退化 TT rung、
+   ε = 2e で (0,±M) 近複製) を特定。
+4. [CONJECTURE] SHARP: inf minV/D = 1。記録系列 t=28 → 729826
+   (gap 4.59e-4 → 6.48e-8、法則予測)。残る課題: レジーム内で
+   D ≥ D(T) の証明 (u/v 座標の 1 次元ギャップ構造への帰着が
+   有望 — K2679 未解決メモ)。
+5. 一様マージン不存在: minV − D は family で e → 0 とともに
+   消滅 (V-EXCL は一様には強化できないことの定量示唆)。
+
+K2679 として昇格 (status: proved — 法則と系が本体、予想 SHARP は
+明示的に [CONJECTURE] 分離)。kit 7 モード決定性 2 回バイト一致、
+MANIFEST-sha256 付き。
