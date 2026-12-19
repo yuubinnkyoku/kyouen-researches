@@ -78,3 +78,15 @@ repo checkout なし (check.py/build.py 未実施)。PC 到達不可
 (scheduled task)。11×11 空盤 UNKNOWN 不変・verdicts 不消費。
 [COMPUTED] は有限範囲 (t ≤ 1808) の厳密検証で全称ではない。
 bigspot の D = D(T) のみ float 精度 (1e-14)。手証明は proof.md 全文。
+
+## 追記 (closure 後、同一セッション内の追加成果)
+
+- **near-miss 全列挙** (mode nearmiss、addendum commit 9df0d056):
+  (23,28) と (13,14) で box ≤ 1.02·D(T) の 5 点集合は各 12 個のみ
+  — T の符号変形 4 個 (box = D(T)) と鏡像構造 {p3×2, p1×2, p2×1}・
+  {p3×2, p1×1, p2×2} の符号変形 8 個 (box = minV)。**D と minV の
+  間に box を持つ競合は存在しない**。SHARP 証明の戦略を proof.md
+  §7bis に記録 (u 値の窓分析 → 競合は T と鏡像の 2 構造のみ)。
+- **witness** (mode witness): (22,28), (23,28), (24,28) すべてで
+  D = D(T) 厳密。k=22 < s/2+1 = 23 でも一致 (レジーム下界は
+  十分条件でしかないことの確認)。
