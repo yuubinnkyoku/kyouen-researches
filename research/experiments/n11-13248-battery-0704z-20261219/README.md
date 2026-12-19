@@ -60,7 +60,7 @@ per-key done markers + append-only raw transcripts. Per the 0625z lesson
 pushed after every slice; the next session resumes from the published raw
 state (claim continues, no re-claim needed).
 
-## Status (checkpoint 3, pushed at 25/57 keys done)
+## Status (checkpoint 4, pushed at 40/57 keys done)
 
 - k18cal START: PASS (both pins byte-exact).
 - **Environment reset at 08:08Z** (sandbox reset between slices; the
@@ -75,15 +75,12 @@ state (claim continues, no re-claim needed).
   pp3/pp4 @4,608,613 (resume within key); 456504 @3,546,837; 416118
   @2,987,544 (all 4 passes); 428950 @3,868,315. All four observed
   pre-reset node counts reproduced exactly after the reset.
-- **25/57 keys done, all LOSS(2) two-impl** (gate 4/4 fresh-cold
-  node-exact @15M + third A/B pair-identical, clean; verdict CSV 25
-  rows, 0 gate==third mismatches, 0 pair mismatches). Full per-key
-  values in `output/costchild-verdict-13248.csv`; the hi-cohort
-  (`lo:hi`, hi=4..68719476736, 18 keys) and the first 7 lo-cohort
-  keys (416118/420460/424744/428950/433059/436721/440306-in-flight)
-  are all LOSS.
-- Key 440306 (`1152921506762723360:0`, legal 92) was in flight at
-  checkpoint time (pp4 banked @4,906,039, LOSS result 2); the battery
+- **40/57 keys done, all LOSS(2) two-impl** (gate 4/4 fresh-cold
+  node-exact @15M + third A/B pair-identical, clean; verdict CSV 40
+  rows, 0 gate==third mismatches, 0 pair mismatches). The full
+  hi-cohort (18 keys) and 22 lo-cohort keys are all LOSS; slowest key
+  456497 @9.0M/10.6M, lo-cohort keys resolve at 2-5M nodes.
+- Key 456507 (`1152956691134808096:0`, legal 90) is next; the battery
   continues (stop-at-first-WIN armed). No WIN child yet.
 
 ## Files
