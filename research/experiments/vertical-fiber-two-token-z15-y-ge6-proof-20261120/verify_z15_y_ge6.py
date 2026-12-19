@@ -353,8 +353,7 @@ counts["finite_audit_scope"] = {
     "scatter_seed": 20261120,
 }
 counts["verifier_sha256"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
-raw = json.dumps(counts, ensure_ascii=False, indent=2, sort_keys=True) + "
-"
+raw = json.dumps(counts, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
 out = Path(__file__).resolve().parent / "output" / "audit.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(raw, encoding="utf-8")
