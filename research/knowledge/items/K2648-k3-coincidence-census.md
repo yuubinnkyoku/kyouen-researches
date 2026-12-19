@@ -23,6 +23,9 @@ relations:
 - type: related
   target: K2643
   note: (★)・(P3) の定義と k ≤ 2 全称証明（S10f/S10g）。CC3 は (★) の鋭敏性を示す
+- type: related
+  target: K2654
+  note: k=4/k=5 への拡張（CC4 = 10 点すべて内部・CC5 = 19 点 = 内部 18 + 境界 σ₁）。「一致点は区分境界か」の種予想への回答を含む
 artifacts:
 - path: research/experiments/star3-proof-0110z-20261219/proof.md
   role: proof
@@ -113,3 +116,5 @@ star3_report.json の pos_sets と各原子の根。）
 - (★)(P3) の k ≥ 4・PQ 族への拡張（rung 高さ辞書の導出から）。
   k=3 の一致点が 2+√3（= 1+√3+1, ρ₁₂）である事実は、
   「一致点は区分境界か」などの一般予想の種になる。
+  → K2654 が k=4/k=5 で決定: k=4 は 10 点すべて内部（境界予想は反例）・
+  k=5 は内部 18 + 境界 σ₁（failure 区間内勝者交代点）の両型共存。
