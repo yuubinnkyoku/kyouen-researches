@@ -49,7 +49,7 @@ Claim pushed before the battery:
   from the published 1315z 16635 kit (8c120987 lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS at checkpoint 3: 23/57 keys done, all LOSS(2)
+## Status (IN PROGRESS at checkpoint 4: 28/57 keys done, all LOSS(2)
 two-impl; env-reset disclosed and recovered; 2030z cross-session
 resume disclosed)
 
@@ -147,6 +147,32 @@ resume disclosed)
   23801 and 858485 cleanly with zero re-measurement.
 - Next key in flight: 858311. 34 keys remain.
 
+## 2030z checkpoint 4 (28/57) + environment reset disclosure
+
+- **Environment reset (~21:44Z, post checkpoint 3)**: the Koyeb
+  remote host failed mid-slice and the local work dir was lost (the
+  lane's recurring reset class). Lost unpublished: the pre-reset
+  858311 gate passes only (the slice failed before filesystem sync).
+  Re-staged from the published checkpoint-3 kit (83 files MANIFEST
+  sha256 ALL-VERIFIED; verdict CSV CRLF-restored to the MANIFEST sha
+  exactly, confirmed again by a build_verdict.py rebuild;
+  engines byte-exact). Post-reset resume bracket PASS
+  (`raw-k18cal-resume-2030z-2.txt`; both pins byte-exact,
+  ttOverwrites=66792). 858311 re-measured fresh-cold from scratch.
+  Zero published measurements lost (every-checkpoint discipline).
+- 5 keys measured since checkpoint 3, all LOSS(2) two-impl: 858311
+  (heavy key: gate 4/4 @12,848,109 @15M; third A/B INDET at the 15M
+  cap (runlimit, 15,000,001 nodes both, pair-identical) ->
+  mechanized A30/B30 escalation @30M resolved LOSS(2) @15,027,059
+  node-identical, ttOverwrites=10,832,755; build_verdict NOTE row -
+  the first third-INDET escalation of this battery), 858181 (gate
+  @7,949,981 / third @9,366,859), 858742 (gate @5,363,088 / third
+  @6,323,319), 579566 (gate @3,972,912 / third @4,649,414), 245370
+  (gate @6,199,513 / third @7,311,860). Verdict CSV 28 rows, 0
+  mismatches. One foreground slice timeout mid-key disclosed
+  (858181 at pp2); the skip grep completed it cleanly.
+- Next key in flight: 583818. 29 keys remain.
+
 ## Verdict CSV reference rows (for join cross-checks)
 
 - 858353: gate @15M `84,0,15000000,2,7661760`; third
@@ -168,7 +194,7 @@ resume disclosed)
   class id replaced).
 - `input/keys-28120.txt` -- the 57 keys in priority order.
 - `input/gate-*.csv`, `input/k18.csv` -- engine inputs.
-- `output/costchild-verdict-28120.csv` -- 23 rows, 0 mismatches.
+- `output/costchild-verdict-28120.csv` -- 28 rows, 0 mismatches.
 - `output/raw/` -- append-only raw transcripts, done markers, legal
   probes, k18cal brackets.
 
