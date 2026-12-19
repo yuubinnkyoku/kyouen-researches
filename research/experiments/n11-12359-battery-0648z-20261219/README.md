@@ -60,21 +60,35 @@ Per the 0625z lesson (sandbox reset lost 3.5 keys of unpublished raw), a
 checkpoint commit is pushed after every slice; the next session resumes
 from the published raw state (claim continues, no re-claim needed).
 
-## Status (checkpoint 3, pushed after slice 11)
+## Status (COMPLETE - battery halted 12/57 at stop-at-first-WIN)
 
-- k18cal START: PASS (both pins byte-exact).
-- **10/57 keys done, all LOSS(2) two-impl** (gate node-exact at the
-  resolving cap + third A/B pair-identical, clean; verdict CSV 10 rows,
-  0 gate==third mismatches, 0 pair mismatches). Resolving-cap profile:
-  8 keys resolved @15M, 2 keys needed the 30M lane:
-  - 419367 (`...7522:32`): gate 4/4 LOSS @13,577,341 @15M, third A/B
-    INDET (runlimit:cap, pair-identical) @15M -> A30/B30 @30M both
-    LOSS(2) @16,099,838 (mechanized 0015z escalation).
-  - 419356 (`...7522:32768`): gate 4/4 INDET @15M -> 30M battery 4/4
-    LOSS(2) @18,522,031, third A/B @22,019,527 (ttOverwrites=17,825,223).
-  - Other 8: gate @4,267,311..8,311,178 nodes, third pair-identical
-    (see `output/costchild-verdict-12359.csv` for the full table).
-- No WIN child yet; battery continues (stop-at-first-WIN armed).
+- k18cal brackets: START and END both PASS (all pins byte-exact; the END
+  bracket was run manually at halt - the known 2315z/2330z stop-exit gap).
+- **12/57 keys measured: 11 LOSS(2) + 1 WIN(1), all two-impl** (gate
+  node-exact at the resolving cap + third A/B pair-identical; verdict CSV
+  12 rows, 0 gate==third mismatches, 0 pair mismatches).
+- **WIN child 324012** (`1152921504606847522:262144`, legal 92, worklist
+  priority 64): gate 4/4 fresh-cold node-exact WIN(1) @7,715,159 @15M;
+  third A/B pair-identical WIN(1) @9,157,823, clean
+  (ttOverwrites=4,963,535). 12th key measured; stop-at-first-WIN armed
+  halt (`output/raw/stop-first-win.txt`).
+- **Projection (adoption-pending)**: under measurement adoption, class
+  12359 is excluded_now (a WIN cost child exists). NOT a class-level
+  closure; chain-owner adjudicates. The remaining 45 keys are all
+  serves_count 1 (class-exclusive), so they carry no frontier value for
+  other classes.
+- Resolving-cap profile of the 12 keys: 10 resolved @15M; 419367 needed
+  the mechanized third A30/B30 escalation @30M (both LOSS(2)
+  @16,099,838); 419356 needed the 30M gate battery (4/4 LOSS(2)
+  @18,522,031, third @22,019,527).
+- Session incident (disclosed): a sandbox environment reset occurred
+  after slice 11 (10/57 banked, all published at checkpoint 3); the
+  battery was re-staged from the published kit (engines sha-verified
+  byte-exact again) and resumed with zero re-measurement - the 11th and
+  12th keys (419334 LOSS, 324012 WIN) were measured entirely
+  post-reset. This is the second independent confirmation of the
+  resume-safe protocol (after the 1910z session's cross-reset
+  reproduction).
 
 ## Files
 
