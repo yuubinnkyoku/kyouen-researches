@@ -27,4 +27,18 @@ the analogue of Theorem T3a (K2645) for two distinct split primes:
 
 ## Status
 
-- IN PROGRESS as of ~09:27Z. HEAD at claim time: 8f4c6c8e3e70ee1512b1a64bbece06363bb6ede0
+- COMPLETED 2026-12-19 ~12:10Z (fast lane 0930z session; closed after an
+  environment-reset rebuild that reproduced every statistic exactly).
+  All 4 task items done (K2662, kit research/experiments/pq-param-0930z-20261219/):
+  1. TPQ1 proved (hand proof, 210/210 machine check, u=3,7,21 scaling 9/9).
+  2. TPQ2 proved ((t1,t2) reduction; exact 210/210; t<->1/t invariant).
+  3. C(PQ) formulated + verified (210 census + 500 random rational + 14280
+     grid + 10731 extended census, 0 mismatches); failure-region boundary
+     curves identified: E1 tan(2phi_max)=3tan(2phi_min) (=2x4=x3, 17 slices),
+     E2 2x_min=x_max+x4, E3 2x_min=x3, crossover s1x with t^2=(3+8sqrt6)/25
+     (12-digit check), band tip 0.838921 (killer archetype without rung 0),
+     corner 2x3=x_max (4 slices), asymptotic tan-ratio in [3/2, 3].
+  4. mod 8: all 1635 extended-census failures W=0 mod 8 (mod 16: 0:805, 8:830);
+     witness pairs {3,4}:612 {2,4}:517 {1,4}:506; Theorem W (span_rot>=span
+     pointwise) proved; session log research/log/2026-12-19-pq-param-0930z.md.
+  HEAD at claim time: 8f4c6c8e3e70ee1512b1a64bbece06363bb6ede0

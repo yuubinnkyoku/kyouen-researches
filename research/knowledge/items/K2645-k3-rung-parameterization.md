@@ -14,7 +14,7 @@ aliases:
 - THEOREM C3 (k=3 failure criterion, exact verification on 2549/2549 units, PROVED 0110z by complete cell enumeration machine proof, see K2646): a k=3 class FAILS (D = W) iff 2*max(x2,x3) <= min(H0+H1, x1+x3), iff t = A/B in (alpha, beta), where alpha = the unique root in (1, 1.5) of t^5+6t^4+2t^3-20t^2+t+6 (squarefree, no rational roots, Sturm-verified; alpha = 1.342923...), beta = sqrt(1+2*sqrt(3)/3) = 1.467890... (from x1+x3 = 2x2, i.e. 3t^4-6t^2-1 = 0); the W-winner switches at x2 = x3 (t = sqrt(1+2*sqrt(5)/5) = 1.376382...); on failure W = D = 2*max(x2,x3) with winning 5-set {-xa,-xb,0,xb,xa}, {xa,xb} = {x2,x3}. CONTRAST with Theorem F (k=2): k=3 failures cluster in a BOUNDED interval around t = sqrt(2) (balanced Gaussian representations), not at unbalanced large t
 - COROLLARY (finite, decisive): among 1125 units p <= 2e4, 66 failures; out-of-sample 1424 units (2e4 < p <= 5e4), 82 failures; ALL checks pass on both sets (integer criterion, exact interval test via quintic numerator sign + 9(t^2-1)^2 vs 12, W = D = 2max, W = 0 mod 8, (star) 0 violations, pos <= 2, w2 gap >= 4). All 148 failures have W = 0 mod 8 (K2623 supported at k=3); W = 0 mod 16 holds only on the 2x2 side (t > mid, 47/47), the 2x3 side has W mod 16 in {0, 8} (8 units = 8 mod 16), so Corollary F1's mod-16 strengthening does NOT extend to k=3
 - SUPPORT (finite, 2549 units): (star) 0 violations (W/2 never a rung height) and (P3) pos = #{heights < W/2} <= 2 always in k=3, supporting both conjectures beyond the universally proved k <= 2 range; w2 gap >= 4 (min 9662), modified conjecture holds
-- PQ FAMILY (preliminary, 210 pairs p<q <= 200): m = p*q gives n = 18, rungs 5, failures 27/210 (all W = 0 mod 8), (star) 0, pos <= 2; a distinct family from p^3 (n=14) and p^2 (n=10); parameterization not yet derived
+- PQ FAMILY (preliminary, 210 pairs p<q <= 200): m = p*q gives n = 18, rungs 5, failures 27/210 (all W = 0 mod 8), (star) 0, pos <= 2; a distinct family from p^3 (n=14) and p^2 (n=10); parameterization not yet derived at 0930z claim time; DERIVED AND VERIFIED in K2662 (TPQ1/TPQ2 proved, C(PQ) verified conjecture, failure-region boundary curves E1/E2/E3/corner identified)
 relations:
 - type: depends_on
   target: K2643
@@ -28,6 +28,9 @@ relations:
 - type: related
   target: K2646
   note: 予想 C3 は 0110z に全称機械証明され定理化（K2646・kit c3-proof-0110z・k=3 の W/D 完全地図 14 区分つき）
+- type: related
+  target: K2662
+  note: PQ 族の予備観察は 0930z に昇格（TPQ1/TPQ2 証明・C(PQ) 検証済み予想・failure 領域境界曲線 E1/E2/E3/コーナーの特定・帯 tip と rung 0 を含まない killer アーキタイプ）
 artifacts:
 - path: research/experiments/k3-prelim-0010z-20261219/proof.md
   role: proof
@@ -120,6 +123,6 @@ PQ 族の観察は 210 対の有限計算。
   （S10f・S10g）。
 - T3a の機械検証は有限範囲だが、手証明が全称をカバー。
   Lean 形式化は未実施。
-- PQ 族は観察のみ（パラメータ化・判定式とも未導出）。
+- PQ 族のパラメータ化は 0930z に導出・検証済み（K2662・TPQ1/TPQ2 は証明、C(PQ) は 10731+560+14280 点検証の予想、境界曲線特定）。
 - 開示: check.py/build.py 未実施（repo checkout なし・慣例開示）・
   verdicts 不消費・11×11 空盤 UNKNOWN 不変。
