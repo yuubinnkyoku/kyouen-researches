@@ -1,7 +1,7 @@
-# n11 class-3392 battery (2050z+2335z, 2026-12-18): IN-PROGRESS snapshot 2 --
-# the highest-priority r6 fail-closed queue item 3392@56, 19/55 unknown cost
-# children measured (10 by this 2335z resume), ALL LOSS(2) two-impl (3392
-# banks 20/56 with the 1745z dual key; battery continues from done markers)
+# n11 class-3392 battery (2050z+2335z, 2026-12-18/19): IN-PROGRESS snapshot 3 --
+# the highest-priority r6 fail-closed queue item 3392@56, 23/55 unknown cost
+# children measured, ALL LOSS(2) two-impl (3392 banks 24/56 with the 1745z
+# dual key; battery continues from done markers; post-reset resume verified)
 
 ## Epistemic state (read first)
 
@@ -90,7 +90,41 @@ pair-identical on fields 1-8,10- (wallS excluded), legal probe == worklist
 legal, gate result == third result; the snapshot-1 rows reproduce the
 published CSV byte-exactly (19/19 keys, 0 failures).
 
-## Bank status (adoption-pending, after snapshot 2)
+## Snapshot-3 results (post-reset resume, 00:40-00:55Z, 4 new keys, all
+LOSS(2) two-impl)
+
+ENVIRONMENT RESET at ~00:35Z (3rd of the day): the local scratch holding
+the post-snapshot-2 measurements (116046..116004, 10 keys) was lost; the
+kit was re-staged from the published snapshot 2 (all 33+ files
+git-blob-SHA byte-exact), engine sha pins re-verified, and a POST-RESET
+k18cal bracket re-run before measuring
+(`output/raw/raw-k18cal-postreset-0040z.txt`): gate pin
+`88,0,15000000,2,2794769` 2 passes node-exact, third pin
+`third,k18cal,5,88,88,2,3206199,1825665` node-exact (ttOverwrites=66792).
+
+Re-measured keys reproduce the lost pre-reset runs node-exactly where
+both exist (e.g. 115309 gate @2,301,896 / third @2,661,225 -- cross-reset
+node-exact reproducibility, same observation as the 1910z 526945 case).
+New rows in `output/costchild-verdict-3392.csv` (now 23 rows):
+
+- 116046 1153484454560269313:274877906944  legal 100 @9,320,893 / @11,022,127
+- 116047 1153484454560269313:549755813888  legal 103 @8,541,028 / @10,205,433
+- 116048 1153484454560269313:1099511627776 legal 98 @4,529,857 / @5,241,243
+- 115202 1153484454560269317:0            legal 92  @4,116,402 / @4,776,940
+
+Machine verification before publication (same checks as snapshot 2):
+23/23 done keys, 0 failures; snapshot-1/2 rows reproduce the published CSV
+byte-exactly. 115309 is mid-key (gate 4/4 + third A in the raw transcript,
+third B pending at publication time).
+
+## Bank status (adoption-pending, after snapshot 3)
+
+3392: 1/56 (dual 116023, 1745z) + 23/56 = **24/56 banked, 0 WIN children
+so far**. 32 unknown keys remain; next unmeasured in priority order: 115309
+(:0, legal 93, mid-key), then 115422/116001/116002/116003/116004 (all
+measured pre-reset as LOSS but lost to the reset -- being re-measured).
+
+## Bank status (adoption-pending, snapshot 2)
 
 3392: 1/56 (dual 116023, 1745z) + 19/56 = **20/56 banked, 0 WIN children
 so far**. 36 unknown keys remain; next unmeasured in priority order: 116046
