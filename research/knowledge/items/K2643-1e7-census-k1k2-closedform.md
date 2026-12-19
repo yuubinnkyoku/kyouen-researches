@@ -1,6 +1,6 @@
 ---
 id: K2643
-title: "10⁷ 全クラスセンサス（(★) 直接検査 0/694,874・修正予想 10⁷ 再確認・nm=4 の発見で (★★) 否定・pos ≤ 2 で (P3) 提起）+ 定理 S6（k=1 閉形式・全称）+ 定理 S10a/S10b（k=2 rung パラメータ化と W 閉形式・全称）+ 定理 D2（k=2 の D・全称機械証明・2240z 確定）+ 定理 S10f（(★) の k=2 全称化）+ 系 S10g（(P3) の k ≤ 2 全称化・2240z 確定）+ k=2 族 (★) 走査 p ≤ 10⁷（m 非有界・0 違反）+ 52,284 個の明示的無限 failure 族"
+title: "10⁷ 全クラスセンサス（(★) 直接検査 0/694,874・修正予想 10⁷ 再確認・nm=4 の発見で (★★) 否定・pos ≤ 2 で (P3) 提起）+ 定理 S6（k=1 閉形式・全称）+ 定理 S10a/S10b（k=2 rung パラメータ化と W 閉形式・全称）+ 定理 D2（k=2 の D・全称機械証明・2240z 確定）+ 定理 S10f（(★) の k=2 全称化）+ 系 S10g（(P3) の k ≤ 2 全称化・2240z 確定）+ k=2 族 (★) 走査 p ≤ 10⁷（m 非有界・0 違反）+ 52,284 個の明示的無限 failure 族 + 定理 F（k=2 failure ⟺ A/B > 2+√5・2330z・K2644）+ エラッタ（k2scan-1e7 走査は A ≤ 2236 で打ち切り・完全列挙は 332,180 ユニット/98,079 failure）"
 kind: theorem
 status: proved
 topics:
@@ -18,6 +18,7 @@ aliases:
 - 52,284 EXPLICIT INFINITE FAILURE FAMILIES (new; rigorous, independent of D2): 52,284 (A,B) pairs with p <= 1e7 have gap1 = min(delta1,delta2) - W1 = 0, which forces D = W by the proved delta upper bounds plus R0 (D >= W). By u-scaling, m = p^2*u FAILS (W = D) for every odd 3-mod-4-smooth u. Examples: (6,1,37): m = 37^2*u with W = D = 1680u (m = 1369, 4107 confirmed directly in the census), (10,1,101): 7920u, (13,2,173): 34320u. All have W = 0 mod 8, consistent with K2623's necessary condition. Mechanism: C4 = 2*max(x1,x2) wins W and delta1 drops to the same value
 - 1e7 CENSUS (finite, decisive): 3,756,630 classes, 694,874 w2. (star) direct test 0 violations (500x the 1900z range); modified conjecture (w2 => gap >= 4) holds at 1e7 (10x the 1530z range); gap = 8 still only {425, 1105, 15665}; gap = 4 only m = 7125677 (independent reproduction of the known family-A first counterexample from 1330z, NOT a new discovery); nm = 4 EXISTS (m = 1825, 438005, 4750633), refuting the (star-star) guess that nm >= 8: W/2 can come within distance 2 of a rung height; pos = #{heights < W/2} in {0,1,2} for ALL w2 classes (0: 29,598 / 1: 594,718 / 2: 70,558) -> CONJECTURE (P3): W/2 <= h_(2) (third-smallest rung height); failure classes 181,968, ALL with W = 0 mod 8 (K2623 verified at 1e7); gapMod8w2 all even {0:563791, 2:38103, 4:55505, 6:37475}; rung-height avg-collisions in 2,683 w2 classes, never at W/2
 - VERIFICATION: independent Python reimplementation (xcheck.py) agrees on all 6762 classes m <= 20000 (W/D/gap/w2/rungs, 0 mismatches); brute C(n,5) third opinion on 4891 classes (n <= 14); spot checks 36 classes incl. all special ones; determinism byte-check on a rerun slice; published-value consistency with 1900z (6762/1207/237) and 1530z (66982 w2, gap8 list) exact
+- ERRATUM (confirmed, 2330z): the k2scan-1e7 sweep published numbers (217,866 primes / 52,284 failure families / 29,272 w2 units) were computed under the outer loop bound `while 2*A*A - 1 < Pmax + 2*A` which truncates at A = 2236, so the sweep covered only (A,B) with A <= 2236, NOT all p <= 1e7; the complete p <= 1e7 enumeration is 332,180 units / 98,079 failures. The 52,284 families each remain valid infinite failure families (list complete for p <= 4,999,696). Theorem F (K2644) completes the characterization: k=2 failure iff A^2-4AB-B^2 > 0 (t > 2+sqrt5), then W = D = 2x2 = 8AB(A^2-B^2)u; corollary F1: k=2 failure implies W = 0 mod 16 (hence non-w2)
 relations:
 - type: depends_on
   target: K2634
@@ -31,6 +32,9 @@ relations:
 - type: generalizes
   target: K2630
   note: 10⁶ センサス（1530z）を 10⁷ に 10 倍延伸し、(★) 直接検査を 1900z の m ≤ 20000 から 500 倍延伸
+- type: related
+  target: K2644
+  note: 追記 4 のエラッタ（k2scan-1e7 走査範囲）と定理 F による failure 特徴付けの正本は K2644（K2644 が本項目の S10b/D2/S10a に depends_on するため循環回避で related 接続）
 artifacts:
 - path: research/experiments/rung-census-1e7-k1k2-closedform-2100z-20261218/proof.md
   role: proof
@@ -94,7 +98,13 @@ artifacts:
   note: 追記3: S10f 全称証明の実行ログ（両領域 PASS・有理根 0・3 交差検証）
 - path: research/log/2026-12-18-1e7-census-k1k2-closedform-2100z.md
   role: log
-  note: セッション記録（s11 高速レーン・検証プロトコル・次回レジューム・2240z 追記）
+  note: セッション記録（s11 高速レーン・検証プロトコル・次回レジューム・2240z・2330z 追記）
+- path: research/experiments/k2-failure-characterization-2330z-20261218/proof.md
+  role: proof
+  note: 追記4: 定理 F の主張・証明構造・系 F1〜F4・エラッタ詳細（正本は K2644）
+- path: research/experiments/k2-failure-characterization-2330z-20261218/scripts/failcount2.py
+  role: verification
+  note: 追記4: k2scan ループ複製によるエラッタ診断（217,866/52,284・max A = 2236 再現）
 ---
 
 ## 命題
@@ -255,3 +265,42 @@ M − h₂ = 2(t²−1)²（R⁻）/ 8t²（R⁺）> 0 より M は常に最大�
 （h₍₂₎ = M）で、W < 2M（C1 < 2M）より W/2 < M = h₍₂₎。
 両恒等式は Addendum 3 で機械検証済み（新規計算不要）。
 (P3) の残りは k ≥ 3 のみ。resume の (P3) は k ≤ 2 部分が完了。
+
+## 追記 4（2026-12-18 高速レーン 2330z）: 定理 F による failure 特徴付け完了 + k2scan-1e7 走査範囲エラッタ
+
+**定理 F（全称・機械証明・正本 K2644）**: すべての k=2 クラスで
+failure ⟺ A²−4AB−B² > 0（⟺ t = A/B > 2+√5）。このとき
+W = D = 2x₂ = 8AB(A²−B²)u。resume ⑤「failure 族 52,284 の (A,B) 条件の
+特徴付け」が完了し、系 S10e の failure 族はこの単一の二次不等式で
+完全に説明される。系 F1（failure ⟹ W ≡ 0 mod 16・k=2 failure は
+すべて非 w2）・F2（S6 と合わせ k ≤ 2 の failure 完全決定）・
+F3（閾値直下セルで gap = 2u(A²−B²)|A²−4AB−B²|・負 Pell 方程式
+(A−2B)²−5B² = −1 の構造・最小例 (A,B) = (4,1)・p = 17・gap = 30u）・
+F4（p ≤ 10⁷ で 98,079/332,180 ≈ 29.5%）も K2644 に確定。
+
+**エラッタ（確定）**: 公表の k2scan-1e7 走査（217,866 素数・
+52,284 failure 族・29,272 w2 ユニット）は外側ループ
+`while 2*A*A - 1 < Pmax + 2*A` により **A ≤ 2236 で打ち切り**であり、
+p ≤ 10⁷ の完全列挙ではなかった。failcount2.py が k2scan のループ構造を
+正確に複製して 217,866/52,284・max A = 2236 を再現し、failcount.py の
+完全列挙（332,180 ユニット = p ≤ 10⁷ の 1 mod 4 素数全部・98,079
+failure・gap₁ = 0 ⟺ A²−4AB−B² > 0 は 332,180 全ユニットで 0 不一致）
+が対をなすことで診断確定。訂正事項:
+
+1. **52,284 族の各々は正当な無限 failure 族のまま**（gap₁ = 0 + R0 の
+   論法は不変・D2 非依存）。リストは p ≤ 2236² = 4,999,696 で完全
+   （failure は t > 2+√5 なので A > 2236 ⟹ p > A² > 5×10⁶）。
+2. 完全な p ≤ 10⁷ failure 総数は **98,079**。系 S10e の「52,284」は
+   A ≤ 2236 範囲の計数であり「p ≤ 10⁷ の全 failure 族」ではない。
+3. 系 S10d-2 の「危険型 0 件（p ≤ 10⁷）」の走査も同一の A ≤ 2236 に
+   基づくが、結論は S10f（全称機械証明）が代替済みで不変
+   （走査範囲の記載のみ訂正対象）。w2 ユニット 29,272 も A ≤ 2236 の値。
+4. 10⁷ センサス（m ≤ 10⁷・sweep.js・m ベース）は影響なし。
+   failure 181,968 は m 上限付きの正しい有限値。
+
+検証は 4 レッグ（failchar.py 機械証明 ALL CHECKS PASSED・failcount.py・
+failcount2.py・brutefail.py m ≤ 3×10⁵ 全 2902 クラスの C(10,5) = 252
+総当たり独立ブルート・failure 78/78 一致）すべて決定性 byte-identical。
+アーティファクト: research/experiments/k2-failure-characterization-2330z-20261218/。
+開示: check.py/build.py 未実施（repo checkout なし・慣例開示）・
+verdicts 不消費・11×11 空盤 UNKNOWN 不変。
