@@ -1,7 +1,7 @@
-# n11 class-17061 battery (0015z, 2026-12-19): IN-PROGRESS snapshot 1 — the
-# next unclaimed r6 fail-closed queue item 17061@56, 5/56 unknown cost
-# children measured so far, ALL LOSS(2) two-impl (no WIN child yet; battery
-# continues in later sessions from done markers)
+# n11 class-17061 battery (0015z+1900z, 2026-12-19): IN-PROGRESS snapshot 2 —
+# r6 fail-closed queue item 17061@56, 7/56 unknown cost children measured so
+# far, ALL LOSS(2) two-impl (no WIN child yet; battery continues in later
+# sessions from done markers)
 
 ## Epistemic state (read first)
 
@@ -70,8 +70,9 @@ excluded_now (stop-at-first-WIN halt).
 
 ## Resume
 
-- 51 unknown keys remain; next unmeasured in priority order: 533963
-  (1170935903116329024:128, legal 97). The driver
+- (snapshot-1 era; superseded by snapshot 2 below) 51 unknown keys
+  remained; next unmeasured: 533963 (key string/legal as corrected in the
+  snapshot-2 disclosures). The driver
   `scripts/measure_17061.sh` is resume-safe (per-key done markers;
   per-pass skip); run in foreground slices with a wall budget. Partial
   snapshots are publishable as-is.
@@ -87,3 +88,53 @@ excluded_now (stop-at-first-WIN halt).
   the reset wiped /home/user/work; both engine pins re-verified byte-exact
   before any measurement. The 2315z/2330z kits were already published +
   fetch-back verified before the reset, so nothing was lost.
+
+## Snapshot-2 results (1900z resume, 2 new keys, all LOSS(2) two-impl)
+
+Resume claim pushed before any measurement
+(`research/claims/2026-12-19-1900z-17061-resume-claim.md`, commit 99deda8b);
+audit-first re-parse of the published raw (24 gate rows / 5 keys / 0 WIN)
+done before the claim. Kit re-staged from the published kit itself, engine
+sha pins verified, resume k18cal bracket re-run in the fresh environment
+BEFORE measuring (raw-k18cal-resume-1900z.txt): gate pin
+`88,0,15000000,2,2794769` 2 passes node-exact, third pin
+`third,k18cal,5,88,88,2,3206199,1825665` node-exact (ttOverwrites=66792).
+Checkpoint 1 (5dfab72c) published the 533963 result; checkpoint 2 publishes
+556339 + this README/verdict-CSV update.
+
+New rows in `output/costchild-verdict-17061.csv` (now 7 rows; gate 4/4
+node-exact each; third A/B pair-identical each):
+
+- 533963 1170935903116329024:16448 legal 100 — 15M 4/4 INDET (cap rows,
+  81-82 wall_s/pass) -> 30M 4/4 LOSS @17,467,097 / third A/B @30M
+  @20,056,139 pair-identical (ttOverwrites=15,861,835)
+- 556339 1170935903116329024:65600 legal 94 — 15M 4/4 INDET -> 30M 4/4
+  LOSS @16,972,924 / third A/B @30M @20,489,626 pair-identical
+
+Both keys resolved via the 30M battery (the first 30M escalations of this
+battery since 507630). STOP_AT_WIN never triggered.
+
+Disclosures:
+- Mid-session environment reset (Koyeb remote failure) wiped the local
+  staging AFTER the first 533963 measurement but BEFORE its publication:
+  the pre-reset 533963 run (gate 4/4 @15M INDET + 30M b1/b2 LOSS
+  @17,467,097 + third A @20,056,139) is recorded as LOST, not as a
+  result. Recovery per the 13248 convention: kit re-staged from the
+  published state (byte-length + git-blob verified), engine pins
+  re-verified, 533963 re-measured fresh-cold — **node-exact cross-reset
+  reproduction** (gate @17,467,097 and third @20,056,139 identical
+  pre/post reset; the lane's 6th such observation).
+- Snapshot-1 README typo (this file, Resume section): the next-unmeasured
+  key was listed as "533963 (1170935903116329024:128, legal 97)"; the
+  authoritative input/keys-17061.txt row is 533963
+  1170935903116329024:16448 legal 100, and the legal probe matched 100
+  fail-closed. (Transcription slip only; the keys file was always
+  authoritative.)
+
+## Bank status (adoption-pending, snapshot 2)
+
+17061: **7/56 banked, 0 WIN children so far**. 49 unknown keys remain;
+next unmeasured in priority order: 503673 (1170935903116329024:16777280,
+legal 100). If all 56 keys measure LOSS, 17061 becomes a free-closure
+candidate under ifadopted_r6. Any WIN -> excluded_now (stop-at-first-WIN
+halt).
