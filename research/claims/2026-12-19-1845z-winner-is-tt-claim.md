@@ -2,8 +2,9 @@
 
 - claim_id: 2026-12-19-1845z-winner-is-tt-claim
 - session: 2026-12-19 ~18:42Z fast lane s11
-- status: OPEN
+- status: CLOSED
 - opened: 2026-12-19T18:42Z
+- closed: 2026-12-19 ~19:4xZ
 - scope: K2677 が open として残した V-EXCL（垂直型 failure の不在＝winner-is-TT
   の最後のギャップ）の完全解決。K2673/K2674/K2672 がともに open と明記した
   「非 TT failure の不可能性（D 側窓理論）」の完結を目指す。
@@ -44,3 +45,36 @@
 - 11x11 空盤 UNKNOWN 不変・verdicts 不消費。
 - 並走 1630z failgeo claim (OPEN) は大 t 側の census 枝刈りが主題で、本 claim
   は構造側 (V 側) であり重複しない。
+
+## 結果 (closure)
+
+**所期の scope を完全に達成し CLOSED。**
+
+- **定理 V-EXCL [PROVED]**: 有理 t > 1 の全 k-ladder スポットで
+  V-config が存在すれば minV > D。場合分け完備:
+  P ≥ 3 (補題 TOP3)、P=2 ∧ N ≥ 2 (補題 2P)、P=2 ∧ N=1 → k=3
+  (補題 K3V + 構成 VXC)、P=2 ∧ N=0 → k=2 (V-config 不可)、P ≤ 1
+  (V-config 不可)。K2677 の開放問題 V-EXCL を解決。
+- **定理 WTT [PROVED]**: winner-is-TT が有理 t > 1 で無条件証明された。
+  failure → D-winner は等号部分集合 (PC1) → V 型は V-EXCL で矛盾 →
+  H 型 → 定理 RED → W = D = minTT・TT クラスターが W/D 同時勝者。
+  K2673/K2674 open の「非 TT failure の不可能性 (D 側窓理論)」完結。
+- 追加成果: 補題 SPEC (ψ 閉形式)、命題 HPR/VPR (config rung 予測)、
+  系 VFR (V-only 領域は failure-free)、補題 C3X (C3 窓と V-only 領域の
+  交差なし、k=3 の H 型性の独立第 2 経路)。
+- 機械検証 (全数・厳密整数 BigInt・決定性 2 回バイト一致):
+  crosscheck (WD_core ≡ 全 C(n,5) 列挙 45 ペア・Pythagoras 429)、
+  anchors 8/8、grid 897 スポット all_ok (46 failure で tt_winner・
+  RED 証明書、572 vcfg スポットすべて minV > D、最接近 1.00046)、
+  vonly 4409 Farey 点 (region 述語両方向・VFR・領域外 vcfg 0)、
+  failures 518/518 (tt_winner・RED 証明書、k2 family 496 は vcfg 0、
+  sparse 22 はすべて P3)。1815z 出版値と完全一致。grid は sandbox JS と
+  native Node のクロス環境バイト一致 (djb2 = 2002840690)。
+- artifacts: kit `research/experiments/winner-is-tt-1845z-20261219/`
+  (scripts/wtt_verify.js、outputs/{crosscheck,anchors,grid,vonly,failures}.json、
+  proof.md、README.md、MANIFEST-sha256.txt)、
+  K item `research/knowledge/items/K2678-winner-is-tt-unconditional.md`
+  (K2678 は push 直前に 404 空き確認済み)、
+  log `research/log/2026-12-19-winner-is-tt-1845z.md`。
+- 慣例開示どおり repo checkout なし (check.py/build.py 未実施)、
+  PC 到達不可、11×11 空盤 UNKNOWN 不変・verdicts 不消費。
