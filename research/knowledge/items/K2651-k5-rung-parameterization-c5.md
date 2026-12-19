@@ -15,7 +15,7 @@ relations:
 - related: K2652
 aliases:
 - THEOREM T5a (universal, hand proof via Corollary Tka + machine check, 0312z): for m = p^5*u (p = A^2+B^2 prime 1 mod 4, A > B >= 1, gcd 1, opposite parity, u a product of 3 mod 4 primes, odd), |B| = 22 with exactly 6 rungs {0, x1..x5}; rung 0 has 2 points, each other rung 4 points. Integer closed forms (c = A^2-B^2, d = 2AB): x1 = 2ABp^4*u (H1 = c*p^4*u), x2 = 4ABcp^3*u (H2 = |A^4-6A^2B^2+B^4|*p^3*u), x3 = 2AB|3A^4-10A^2B^2+3B^4|*p^2*u (H3 = |(A^2-B^2)(A^4-14A^2B^2+B^4)|*p^2*u), x4 = 8AB|c||A^4-6A^2B^2+B^4|*p*u (H4 = |A^8-28A^6B^2+70A^4B^4-28A^2B^6+B^8|*p*u), x5 = 2AB|5A^8-60A^6B^2+126A^4B^4-60A^2B^6+5B^8|*u (H5 = |(A^2-B^2)(A^8-44A^6B^2+166A^4B^4-44A^2B^6+B^8)|*u), H0 = p^5*u. t-normalized factored forms (scale uB^10, z_j = (t-i)^(10-j)(t+i)^j): x1^s = -2t(t^2+1)^4, H1^s = (t^2-1)(t^2+1)^4, x2^s = -4t(t^2-1)(t^2+1)^3, H2^s = (t^2+1)^3(t^4-6t^2+1), x3^s = -2t(t^2+1)^2(3t^2-1)(t^2-3), H3^s = (t^2-1)(t^2+1)^2(t^4-14t^2+1), x4^s = -8t(t^4-1)(t^4-6t^2+1), H4^s = (t^2+1)(t^8-28t^6+70t^4-28t^2+1), x5^s = -2t(5t^8-60t^6+126t^4-60t^2+5), H5^s = t^10-45t^8+210t^6-210t^4+45t^2-1, H0 = (t^2+1)^5. Machine check: (1) all 11 factorizations expand-identical to the model polynomials, (2) closed-form 22-point sets equal Z[i]-class generation for 12 primes x u in {1,3} (24 cases), (3) calibration 8/8 (model set = integer set, u=1 W/D brute match). Kit: research/experiments/k5-prelim-0312z-20261219/
-- THEOREM C5 (PROMOTED 0415z, universal machine proof in K2652; was CONJECTURE C5 at 0312z): failure iff t in (a1,b1) union (a2,b2) for rational t (strict, open); over the reals the failure set is the CLOSED union [a1,b1] union [a2,b2] with ties (W = D) at exactly the 6 boundaries {a1, sig1, b1, a2, sig2, b2}, a1 = 1.464136777666..., b1 = 1.518197553632..., a2 = 2.690453407248..., b2 = 2.792852486766... (floats; exact = unique irrational roots of machine-derived crossing polynomials f_a1 = [-2,12,72,-16,-252,-56,168,-16,-18,12], f_b1 = [2,20,-40,-240,28,504,56,-240,-14,20], f_a2 = [2,-20,-30,240,28,-504,28,240,-30,-20,2], f_b2 = [0,-16,42,96,-224,0,196,-96,-48,16,2], all squarefree, no rational roots, Sturm-certified unique root in bracket, order a1<b1<a2<b2). Unlike k=4 the crossing polys do not factor through t (no clean integer criterion yet; interval test = comparison against Sturm-certified zones of width < 1e-9 with exact Fraction endpoints, outputs/k5bounds-zones.json). Failure value: 2*max(x3^s, x5^s) on interval 1 (subset S1 = {0, +-(x3,-H3), +-(x5,+H5)}, internal switch sigma_1 = 1.496605762665... where x3 = x5, x5^s-x3^s = -4t*(t^8-28t^6+70t^4-28t^2+1), the SAME octic as k=4's H4), 2*max(x5^s, -x4^s) on interval 2 (S2 = {0, +-(x4,-H4), +-(x5,-H5)}, switch sigma_2 = 2.747477419455... where x5 = -x4, x5^s+x4^s = -2t(9t^8-84t^6+126t^4-36t^2+1)). D-winner invariant across both boundaries of each interval (as in k=4); all 4 boundaries are W-side crossings. Verified at 0312z: Farey sweep 2272 exact rational points (B<=24, t in (1,8]; B<=12, t in (8,30]), 27 failures, 0 mismatches vs interval criterion, 0 winner-structure violations; t -> 1+ non-failure exact up to t = 10001/10000 (gap > 0 decaying); large t non-failure exact to t = 30 (float to 100). Full machine proof (52-piece complete W/D map, V1-V8): see K2652.
+- THEOREM C5 (PROMOTED 0415z, universal machine proof in K2652; was CONJECTURE C5 at 0312z): failure iff t in (a1,b1) union (a2,b2) for rational t (strict, open); over the reals the failure set is the CLOSED union [a1,b1] union [a2,b2] with ties (W = D) at exactly the 6 boundaries {a1, sig1, b1, a2, sig2, b2}, a1 = 1.464136777666..., b1 = 1.518197553632..., a2 = 2.690453407248..., b2 = 2.792852486766... (floats; exact = unique irrational roots of machine-derived crossing polynomials f_a1 = [-2,12,72,-16,-252,-56,168,-16,-18,12], f_b1 = [2,20,-40,-240,28,504,56,-240,-14,20], f_a2 = [2,-20,-30,240,28,-504,28,240,-30,-20,2], f_b2 = [0,-16,42,96,-224,0,196,-96,-48,16,2], all squarefree, no rational roots, Sturm-certified unique root in bracket, order a1<b1<a2<b2). Unlike k=4 the crossing polys do not factor through t (no factored integer criterion; the derived criterion, K2652 appendix 3, is a sign condition on the four HOMOGENIZED integer forms, all 4 necessary; interval test = comparison against Sturm-certified zones of width < 1e-9 with exact Fraction endpoints, outputs/k5bounds-zones.json). Failure value: 2*max(x3^s, x5^s) on interval 1 (subset S1 = {0, +-(x3,-H3), +-(x5,+H5)}, internal switch sigma_1 = 1.496605762665... where x3 = x5, x5^s-x3^s = -4t*(t^8-28t^6+70t^4-28t^2+1), the SAME octic as k=4's H4), 2*max(x5^s, -x4^s) on interval 2 (S2 = {0, +-(x4,-H4), +-(x5,-H5)}, switch sigma_2 = 2.747477419455... where x5 = -x4, x5^s+x4^s = -2t(9t^8-84t^6+126t^4-36t^2+1)). D-winner invariant across both boundaries of each interval (as in k=4); all 4 boundaries are W-side crossings. Verified at 0312z: Farey sweep 2272 exact rational points (B<=24, t in (1,8]; B<=12, t in (8,30]), 27 failures, 0 mismatches vs interval criterion, 0 winner-structure violations; t -> 1+ non-failure exact up to t = 10001/10000 (gap > 0 decaying); large t non-failure exact to t = 30 (float to 100). Full machine proof (52-piece complete W/D map, V1-V8): see K2652.
 ---
 
 ## 定理 T5a（k=5 rung パラメータ化・全称・手証明+3 重機械検証）
@@ -58,9 +58,10 @@ k=4（K2650 で定理化）と対照して 3 つの新しい一般則が
 3. failure 値は 2·max 型で D 側が境界の両側で不変（k=4 と同型）。
    σ₁ は k=4 の H₄ と同じ八次式 O8 の根（因子継承の帰結）。
 
-整数判定式は未導出（交差多項式が t で因数分解されない・
-squarefree）。区間判定は Sturm 認証済み zone（幅 < 1e-9・
-Fraction 端点）との比較で厳密。
+整数判定式は **K2652 付録 3 で導出済み**（斉次化整数形式 F_a1..F_b2
+の符号ベクトルが 3 値と一致するかどうか・k=4 型の因数分解形では
+ない）。区間判定は Sturm 認証済み zone（幅 < 1e-9・
+Fraction 端点）との比較でも同じく厳密。
 
 **mod 8 構造**（k5mod8・K5MOD8 OK・同セッション第 4 成果）:
 K2623 の必要条件「failure ⟹ W ≡ 0 mod 8」は m = p^k u 族では
@@ -95,8 +96,6 @@ C5 境界 a₁/b₁/a₂/b₂・extra 3 本 ≈ 1.4827・3.3728・10.3374 は
 
 ## 次の課題
 
-- C5 整数判定式の導出（f_a1..f_b2 の大域根構造・52 ピース地図は
-  K2652 で確定済み）。
 - (★)・(P3) の k=4/k=5 全称化（K2647/K2648 枠組み）。
 - 領域個数の一般則（k=6 で 3 区間になるか・t = 1 端の
   failure 消滅の一般化）。

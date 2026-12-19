@@ -16,6 +16,7 @@ aliases:
 - COMPLETE W/D MAP (k=5, machine, new): W(t), D(t) piecewise polynomial with exactly 52 pieces and 51 boundaries, ALL irrational (0 rational breakpoints), 0 OVERLAPS; ties at exactly {12,13,14,30,31,32} = {a1,sig1,b1,a2,sig2,b2} (gcd(wA-dA, zpoly) both sides; non-failure gap roots excluded piece-proper and claim-side half-zones by Sturm — the c4-style explicit no-tie certification)
 - STRUCTURAL BOUNDARY CENSUS (factor inheritance, new): b17 = sqrt(3), b27 = 1+sqrt(2), b40 = 2+sqrt(3) recur from the k=3/k=4 maps (rho5/rho8/rho12-type), b24 = sigma4(k=4) = root of 7t^6-35t^4+21t^2-1 (the k=4 interior switch appears as a k=5 boundary), b42 = 2+sqrt(7) (t^2-4t-3, new face), b13 = sig1 and b43 (~5.0273) are BOTH roots of O8 (O8 has 2 roots in (1,inf) and both are k=5 map boundaries)
 - MOD 8 UNCONDITIONAL (deduction, was conditional in K2651 appendix 2): k=5 failure => W = 2max(x3,x5) or 2max(x5,-x4), each argument == 0 mod 4 or == 0 mod 8 by the T5a closed forms (2AB factor, odd cofactor), so W = 0 mod 8 for the m = p^5*u family is now an unconditional theorem; mod 16 remains non-strengthenable
+- INTEGER SIGN CRITERION (same-session addendum, K5INTCRIT OK, corollary of the machine proof): for rational t = A/B (A > B >= 1, gcd 1) the class FAILS iff the sign vector (sgn F_a1, sgn F_b1, sgn F_a2, sgn F_b2) of the four HOMOGENIZED INTEGER forms (F_nm(A,B) = sum_i c_i A^i B^(deg-i), deg 9/9/10/10, coefficients = the crossing polys, low->high) equals one of exactly 3 vectors: (+,+,-,-) on (a1,e1), (+,+,+,-) on (e1,b1), (+,-,-,-) on (a2,b2), where e1 ~ 1.4827 is the non-binding f_a2 extra root inside failure interval 1. Proof: the 7 roots of f_a1..f_b2 in (1,inf) (K5ROOTS counts 1/2/3/1 in (1,30), none beyond, pairwise pgcd = 1) partition (1,inf) into 8 intervals; the 8 sign vectors are certified PAIRWISE DISTINCT by exact Fraction evaluation at interval samples, so vector equality characterizes interval membership; sgn f(A/B) = sgn F(A,B) since B^deg > 0. Unlike k=4's factored 3-form criterion (P>0 & Q<0)|(Q>0 & R<0) the k=5 forms do not factor through t; ALL FOUR polys are necessary (any 3-subset's failure vectors collide with non-failure intervals). Verified: sweep B <= 2000 (7,299,528 points, 190,336 failures) vs zone test 0 mismatches; B <= 24 sub-sweep reproduces V7 (1074/27); DIRECT brute cross-check (k5core2, no zone intermediary): all 186 points B <= 10 and all 27 criterion-positive points B <= 24 brute-verified; near-boundary and large-t edge cases exact; deterministic byte-identical x2
 - VERIFICATION (decisive): calibrate 8/8 (model 22 points x uB^10 = integer T5a points, u=1 W/D brute match; p=13 u=1 at t=3/2 in (a1,b1) reproduces W=D); Farey sweep 1074 exact points (B<=24, A<=7B): 27 failures, 0 mismatches (TRIPLE: exact brute vs piece-map claims vs K5BOUNDS zone interval test; failure count matches K2651's K5FAREY 2272-point sweep); determinism: walk state byte-identical over 2 fresh runs, verify-report.json byte-identical over 2 fresh runs (md5 16a8deac...); OVERLAPS audit empty; K5BOUNDS/K5ROOTS zone JSONs cross-checked (4 BINDING root-zone overlaps)
 relations:
 - type: depends_on
@@ -64,6 +65,15 @@ artifacts:
 - path: research/experiments/c5-proof-0415z-20261219/outputs/k5calibrate-log.txt
   role: evidence
   note: calibration 8/8
+- path: research/experiments/c5-proof-0415z-20261219/scripts/k5intcrit.py
+  role: proof
+  note: 整数符号判定式（追補）: 斉次化形式・8 区間符号ベクトルの pairwise distinctness 認証・掃引・決定性
+- path: research/experiments/c5-proof-0415z-20261219/outputs/k5intcrit-criterion.json
+  role: evidence
+  note: 判定式の機械可読形（斉次化形式の係数表・3 failure ベクトル・8 区間全ベクトル・掃引統計）
+- path: research/experiments/c5-proof-0415z-20261219/outputs/k5intcrit-log.txt
+  role: evidence
+  note: K5INTCRIT OK ログ（B ≤ 2000 掃引）
 - path: research/experiments/c5-proof-0415z-20261219/README.md
   role: doc
   note: キット概要・再現手順
@@ -102,6 +112,13 @@ K5BOUNDS/K5ROOTS zone JSON との交差検証（BINDING 4 根）。
 
 - **mod 8 無条件定理化**: m = p⁵u 族の failure ⟹ W ≡ 0 mod 8
   （K2651 付録 2 の条件つき導出の無条件化・mod 16 は不可のまま）。
+- **整数符号判定式（同セッション追補・K5INTCRIT OK）**: 有理
+  t = A/B の failure ⟺ 斉次化整数形式 F_a1/F_b1/F_a2/F_b2 の
+  符号ベクトルが 3 値 {(+,+,−,−), (+,+,+,−), (+,−,−,−)} の
+  いずれかと一致（8 区間の符号ベクトル pairwise distinctness で
+  全称・掃引 B ≤ 2000 で 0 不一致・直接 brute 交差検査済み）。
+  k=4 型の因数分解形は存在しない（f_a1..f_b2 は t で因数分解不可）
+  が、4 形式の符号条件としての整数判定は成立。
 - K5ROOTS の extra 根 3 本の所在が全称確定（3.3728 は p40 内・
   10.3374 は p50 内・1.4827 は failure 区間 1 内部で C2R 非勝者）。
 
@@ -109,9 +126,9 @@ K5BOUNDS/K5ROOTS zone JSON との交差検証（BINDING 4 根）。
 
 - C5 は全称機械証明により定理。T5a（モデル）は前提として引用
   （K2651 で手証明+3 重機械検証済み）。
-- 整数判定式（k=4 型）は未導出のまま（f_a1..f_b2 は t で因数分解
-  されない・squarefree）。有理 t の判定は K5BOUNDS zone（Fraction
-  端点）との比較で厳密。
+- **整数符号判定式は付録 3 で導出済み**（K2652 の系・4 斉次化形式
+  の符号条件・k=4 型の因数分解形ではない）。有理 t の判定は
+  K5BOUNDS zone（Fraction 端点）との比較でも同じく厳密。
 - check.py / build.py 未実施（repo checkout なし・慣例開示）。
   verdicts 不消費・11×11 空盤 UNKNOWN 不変・Lean 形式化未実施。
 
@@ -119,7 +136,6 @@ K5BOUNDS/K5ROOTS zone JSON との交差検証（BINDING 4 根）。
 
 - (★)(P3) の k=4/k=5 全称化（K2647/K2648 の k=3 枠組み・52 ピース
   地図確定で道が開いた）。
-- C5 整数判定式の導出（f_a1..f_b2 の大域根構造は確定済み）。
 - 領域個数の一般則: k=6（m = p⁶u・|B| = 26・rung 7 本・系 Tka）で
   2 区間のままか。c → 0 退化端の failure が k=4 のみで起こる理由の
   一般化。

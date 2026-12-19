@@ -1,0 +1,142 @@
+[1] K5ROOTS zones: 7 roots in (1, inf), ordered, disjoint:
+      f_a1:BINDING in (6288419575/4294967296, 50307356621/34359738368)  ~ 1.4641367775
+      f_a2:extra   in (25471822335/17179869184, 50943644699/34359738368)  ~ 1.4826551977
+      f_b1:BINDING in (130412176793/85899345920, 16301522107/10737418240)  ~ 1.5181975535
+      f_a2:BINDING in (92443275159/34359738368, 23110818797/8589934592)  ~ 2.6904534075
+      f_b2:BINDING in (95961680729/34359738368, 47980840379/17179869184)  ~ 2.7928524867
+      f_b1:extra   in (72429861377/21474836480, 289719445571/85899345920)  ~ 3.3727782492
+      f_a2:extra   in (177592866295/17179869184, 355185732619/34359738368)  ~ 10.3372653424
+[1b] Sturm re-certified: counts 1/2/3/1 in (1,30), 0 roots in (30, CB], no rational roots
+[1c] pairwise gcd(f_i, f_j) = 1 for all 6 pairs (no shared roots)
+[2] I0:(1,r1)        sample t = 10583386871/8589934592 -> V = -1 +1 -1 -1
+[2] I1:(r1,r2)       sample t = 101251001291/68719476736 -> V = +1 +1 -1 -1
+[2] I2:(r2,r3)       sample t = 515542577081/343597383680 -> V = +1 +1 +1 -1
+[2] I3:(r3,r4)       sample t = 723040729507/343597383680 -> V = +1 -1 +1 -1
+[2] I4:(r4,r5)       sample t = 188404955917/68719476736 -> V = +1 -1 -1 -1
+[2] I5:(r5,r6)       sample t = 529623647403/171798691840 -> V = +1 -1 -1 +1
+[2] I6:(r6,r7)       sample t = 588841888523/85899345920 -> V = +1 +1 -1 +1
+[2] I7:(r7,inf)      sample t = 31                     -> V = +1 +1 +1 +1
+[2b] 8 sign vectors pairwise DISTINCT (exact Fraction evaluation)
+[3] failure vectors (I1=(a1,e1), I2=(e1,b1), I4=(a2,b2)):
+      Vfail1 = +1 +1 -1 -1
+      Vfail2 = +1 +1 +1 -1
+      Vfail3 = +1 -1 -1 -1
+[3b] minimal sufficient poly subset: ['f_a1', 'f_b1', 'f_a2', 'f_b2'] (of ['f_a1', 'f_b1', 'f_a2', 'f_b2'])
+[4] f_a1: F(A,B) = -2 A^0 B^9 + +12 A^1 B^8 + +72 A^2 B^7 + -16 A^3 B^6 + -252 A^4 B^5 + -56 A^5 B^4 + +168 A^6 B^3 + -16 A^7 B^2 + -18 A^8 B^1 + +12 A^9 B^0   (deg 9)
+[4] f_b1: F(A,B) = +2 A^0 B^9 + +20 A^1 B^8 + -40 A^2 B^7 + -240 A^3 B^6 + +28 A^4 B^5 + +504 A^5 B^4 + +56 A^6 B^3 + -240 A^7 B^2 + -14 A^8 B^1 + +20 A^9 B^0   (deg 9)
+[4] f_a2: F(A,B) = +2 A^0 B^10 + -20 A^1 B^9 + -30 A^2 B^8 + +240 A^3 B^7 + +28 A^4 B^6 + -504 A^5 B^5 + +28 A^6 B^4 + +240 A^7 B^3 + -30 A^8 B^2 + -20 A^9 B^1 + +2 A^10 B^0   (deg 10)
+[4] f_b2: F(A,B) = -16 A^1 B^9 + +42 A^2 B^8 + +96 A^3 B^7 + -224 A^4 B^6 + +196 A^6 B^4 + -96 A^7 B^3 + -48 A^8 B^2 + +16 A^9 B^1 + +2 A^10 B^0   (deg 10)
+[4b] homogenization identity verified: sgn F(A,B) == sgn f(A/B) (exact)
+[5] B<=20: 768 pts, 18 fail, 0 bad
+[5] B<=40: 2940 pts, 75 fail, 0 bad
+[5] B<=60: 6612 pts, 173 fail, 0 bad
+[5] B<=80: 11796 pts, 306 fail, 0 bad
+[5] B<=100: 18264 pts, 475 fail, 0 bad
+[5] B<=120: 26316 pts, 686 fail, 0 bad
+[5] B<=140: 36000 pts, 940 fail, 0 bad
+[5] B<=160: 46836 pts, 1223 fail, 0 bad
+[5] B<=180: 59280 pts, 1542 fail, 0 bad
+[5] B<=200: 73392 pts, 1911 fail, 0 bad
+[5] B<=220: 88356 pts, 2303 fail, 0 bad
+[5] B<=240: 105264 pts, 2742 fail, 0 bad
+[5] B<=260: 123600 pts, 3221 fail, 0 bad
+[5] B<=280: 143160 pts, 3730 fail, 0 bad
+[5] B<=300: 164388 pts, 4280 fail, 0 bad
+[5] B<=320: 187392 pts, 4883 fail, 0 bad
+[5] B<=340: 211116 pts, 5503 fail, 0 bad
+[5] B<=360: 236724 pts, 6169 fail, 0 bad
+[5] B<=380: 263928 pts, 6887 fail, 0 bad
+[5] B<=400: 292068 pts, 7617 fail, 0 bad
+[5] B<=420: 321936 pts, 8391 fail, 0 bad
+[5] B<=440: 353844 pts, 9216 fail, 0 bad
+[5] B<=460: 386184 pts, 10059 fail, 0 bad
+[5] B<=480: 420720 pts, 10963 fail, 0 bad
+[5] B<=500: 456696 pts, 11908 fail, 0 bad
+[5] B<=520: 493320 pts, 12863 fail, 0 bad
+[5] B<=540: 531852 pts, 13868 fail, 0 bad
+[5] B<=560: 572652 pts, 14929 fail, 0 bad
+[5] B<=580: 614112 pts, 16010 fail, 0 bad
+[5] B<=600: 657000 pts, 17129 fail, 0 bad
+[5] B<=620: 702348 pts, 18309 fail, 0 bad
+[5] B<=640: 747228 pts, 19474 fail, 0 bad
+[5] B<=660: 795120 pts, 20731 fail, 0 bad
+[5] B<=680: 844380 pts, 22013 fail, 0 bad
+[5] B<=700: 894108 pts, 23311 fail, 0 bad
+[5] B<=720: 946164 pts, 24665 fail, 0 bad
+[5] B<=740: 1000080 pts, 26066 fail, 0 bad
+[5] B<=760: 1053900 pts, 27472 fail, 0 bad
+[5] B<=780: 1110312 pts, 28941 fail, 0 bad
+[5] B<=800: 1168500 pts, 30457 fail, 0 bad
+[5] B<=820: 1226256 pts, 31969 fail, 0 bad
+[5] B<=840: 1287528 pts, 33568 fail, 0 bad
+[5] B<=860: 1350540 pts, 35216 fail, 0 bad
+[5] B<=880: 1412880 pts, 36844 fail, 0 bad
+[5] B<=900: 1477956 pts, 38539 fail, 0 bad
+[5] B<=920: 1545144 pts, 40292 fail, 0 bad
+[5] B<=940: 1611864 pts, 42026 fail, 0 bad
+[5] B<=960: 1681200 pts, 43836 fail, 0 bad
+[5] B<=980: 1752960 pts, 45708 fail, 0 bad
+[5] B<=1000: 1825152 pts, 47588 fail, 0 bad
+[5] B<=1020: 1898400 pts, 49490 fail, 0 bad
+[5] B<=1040: 1974456 pts, 51475 fail, 0 bad
+[5] B<=1060: 2049876 pts, 53441 fail, 0 bad
+[5] B<=1080: 2127864 pts, 55479 fail, 0 bad
+[5] B<=1100: 2208708 pts, 57581 fail, 0 bad
+[5] B<=1120: 2288640 pts, 59665 fail, 0 bad
+[5] B<=1140: 2371368 pts, 61820 fail, 0 bad
+[5] B<=1160: 2455896 pts, 64026 fail, 0 bad
+[5] B<=1180: 2540028 pts, 66224 fail, 0 bad
+[5] B<=1200: 2626716 pts, 68491 fail, 0 bad
+[5] B<=1220: 2716656 pts, 70840 fail, 0 bad
+[5] B<=1240: 2805156 pts, 73144 fail, 0 bad
+[5] B<=1260: 2896608 pts, 75532 fail, 0 bad
+[5] B<=1280: 2990112 pts, 77972 fail, 0 bad
+[5] B<=1300: 3083064 pts, 80391 fail, 0 bad
+[5] B<=1320: 3178992 pts, 82896 fail, 0 bad
+[5] B<=1340: 3277032 pts, 85455 fail, 0 bad
+[5] B<=1360: 3373608 pts, 87971 fail, 0 bad
+[5] B<=1380: 3473496 pts, 90576 fail, 0 bad
+[5] B<=1400: 3576528 pts, 93261 fail, 0 bad
+[5] B<=1420: 3677976 pts, 95907 fail, 0 bad
+[5] B<=1440: 3783552 pts, 98659 fail, 0 bad
+[5] B<=1460: 3890700 pts, 101454 fail, 0 bad
+[5] B<=1480: 3995172 pts, 104180 fail, 0 bad
+[5] B<=1500: 4105092 pts, 107047 fail, 0 bad
+[5] B<=1520: 4215540 pts, 109920 fail, 0 bad
+[5] B<=1540: 4325796 pts, 112795 fail, 0 bad
+[5] B<=1560: 4440084 pts, 115774 fail, 0 bad
+[5] B<=1580: 4556100 pts, 118805 fail, 0 bad
+[5] B<=1600: 4669392 pts, 121757 fail, 0 bad
+[5] B<=1620: 4787712 pts, 124840 fail, 0 bad
+[5] B<=1640: 4908096 pts, 127979 fail, 0 bad
+[5] B<=1660: 5026536 pts, 131066 fail, 0 bad
+[5] B<=1680: 5148564 pts, 134251 fail, 0 bad
+[5] B<=1700: 5274552 pts, 137536 fail, 0 bad
+[5] B<=1720: 5396508 pts, 140722 fail, 0 bad
+[5] B<=1740: 5522964 pts, 144016 fail, 0 bad
+[5] B<=1760: 5652468 pts, 147390 fail, 0 bad
+[5] B<=1780: 5779548 pts, 150704 fail, 0 bad
+[5] B<=1800: 5910348 pts, 154117 fail, 0 bad
+[5] B<=1820: 6043332 pts, 157587 fail, 0 bad
+[5] B<=1840: 6175884 pts, 161041 fail, 0 bad
+[5] B<=1860: 6309852 pts, 164533 fail, 0 bad
+[5] B<=1880: 6450816 pts, 168214 fail, 0 bad
+[5] B<=1900: 6584748 pts, 171702 fail, 0 bad
+[5] B<=1920: 6725016 pts, 175361 fail, 0 bad
+[5] B<=1940: 6866460 pts, 179043 fail, 0 bad
+[5] B<=1960: 7006932 pts, 182705 fail, 0 bad
+[5] B<=1980: 7151196 pts, 186467 fail, 0 bad
+[5] B<=2000: 7299528 pts, 190336 fail, 0 bad
+[5] sweep B<=2000: 7299528 points, 190336 failures, 0 mismatches vs zone test
+[5b] B<=24 sub-sweep: 1074 points, 27 failures == k5verify V7 (1074/27) OK
+[6] edge t=10001/10000: criterion=False zone=False OK
+[6] edge t=31/1: criterion=False zone=False OK
+[6] edge t=100/1: criterion=False zone=False OK
+[6] edge t=1000/1: criterion=False zone=False OK
+[6] edge t=3/2: criterion=True zone=True OK
+[6] edge t=7/5: criterion=False zone=False OK
+[6] edge t=17/6: criterion=False zone=False OK
+[6] edge t=5/3: criterion=False zone=False OK
+[6b] near-boundary points: interval midpoints -> failure, zone-adjacent outsiders -> non-failure (exact)
+[7] wrote outputs/k5intcrit-criterion.json
+K5INTCRIT OK
