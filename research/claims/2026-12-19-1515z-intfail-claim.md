@@ -27,3 +27,12 @@ in the ladder (k=10, t in {2,3,6}, K2666). Plan:
 ## Status
 
 - IN PROGRESS as of 11:15Z.
+
+- CLOSED 2026-12-19 (1515z session): kit `research/experiments/intfail-1515z-20261219/`
+  + K2669 (Theorem TT: same-side pair-structure tie biconditional, proved) +
+  K2670 (census k<=48 t<=300 + k=2 structural account + K2666 record
+  correction, computed) + log `research/log/2026-12-19-intfail-1515z.md` +
+  K2666 correction relation. Census extended with 4 new sparse failures
+  ((43,27),(44,3),(44,14),(46,29)); Theorem TT proved (8,832-case machine
+  check, 0 mismatch); k=2 threshold 2+sqrt(5) re-derived exactly from
+  structure theory (staircase vs pair crossing H0+h2 = 2x2).
