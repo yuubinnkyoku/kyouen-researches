@@ -1,0 +1,182 @@
+---
+id: K2657
+title: "C6 境界の Sturm 厳密認証（4 交差多項式 f_a1..f_b2 の唯一根・符号検査・有理根なし・a₁=1.627219173218, b₁=1.861197180951, a₂=3.336379700634, b₂=3.497703052470）+ σ₆ = x₅+x₆ の (a₂,b₂) 内唯一根認証（無理・cot(π/11) 同定の確定）+ T6a 因数分解系譜（既約コアは k=4/k=5 由来 + 新コア N8 のみ・O8 = q₊q₊(−t) 反射分解）+ 拡大 Farey 電池 2,313 点（failure 部分集合 S1/S2 同定・0 不一致・mod 8）+ 系 Tka k=6 構造検査 80 素数 160 ケース + √3 縮退の独立検証（K2655 追補 COLLAPSE と一致）"
+kind: theorem
+status: proved
+topics:
+- rational-center
+- circle-lattice-points
+- class-invariant
+- eps1
+- k6-failure
+relations:
+- type: depends_on
+  target: K2655
+  note: 予想 C6 の float 発見と次課題№1（境界 Sturm 認証）を直接完了。境界値を float から認証済み代数的数に格上げ。√3 縮退は追補 COLLAPSE（W = D = 0 ⟺ t = √3）の独立検証（本項の計算は同時進行・優先権と iff 方向は K2655 追補にある）
+- type: depends_on
+  target: K2656
+  note: TIE 三角法の σ₆ = cot(π/11) 予測（rung (5,6) 衝突・s = 11）を x₅+x₆ の唯一根認証で代数的に確定。O8 反射分解 q₊(±t) = Re((1∓i)(t+i)⁴) は ANG 角度構造と整合
+- type: depends_on
+  target: K2649
+  note: 系 Tka（全称手証明済み）の k=6 モデル z_j = (t−i)^{12−j}(t+i)^j を使用。k6check で 80 素数 160 ケースに機械検証を拡大
+- type: related
+  target: K2652
+  note: C5 の全称機械証明（完全 W/D 地図）。C6 の全称証明は同方式の k=6 版が次課題（本項の競合構造 C1L/C1R/C2・S1/S2 と因数分解系譜が出発点）
+- type: related
+  target: K2653
+  note: (★)/(P3)/(P0) の定義。k=6 は 2,313 点電池で再確認（0 違反・max pos = 2）。全称化の k=6 拡張は次課題（√3 縮退 W = D = 0 が新しい境界ケース）
+- type: related
+  target: K2623
+  note: failure ⟹ W ≡ 0 mod 8 の必要条件。k=6 の 95 failure で再確認（mod 16 は {0:91, 8:4} で強化不可・k=5 と同様）
+aliases:
+- THEOREM (machine-certified, 0515z): the four boundaries of conjecture C6 (K2655) are certified as unique irrational roots of explicit integer crossing polynomials: f_a1 = (H6+H4)+2x6 (deg 12), f_b1 = (H6-H5)-2x6, f_a2 = (x5-x2)-2x6, f_b2 = (-x2-x6)+2x5 (deg 11 each), with unique-root-in-bracket Sturm counts, two-sided sign checks (f = W(competitor) - D(S) < 0 outside, > 0 inside), no rational roots in (1,40), ordering a1 < b1 < a2 < b2, and all roots in (1,40) recorded (f_a1: 3, f_b1: 3, f_a2: 3, f_b2: 2; none beyond 40 up to the Cauchy bound). Competitor structure: a1/b1 are y-span crossings of C1L = {x1H1+,x2H2-,-x3H3-,-x5H5+,x6H6+} / C1R = {x1H1+,x2H2-,-x4H4-,-x5H5+,-x6H6+} against D(S1); a2/b2 are x-span crossings of the SAME competitor C2 = {x1H1+,x2H2+,x4H4-,x5H5-,-x6H6-} against D(S2), with branch switches at sigma6. K2655's float endpoints are thereby upgraded to certified algebraic numbers.
+- THEOREM (machine-certified, 0515z): sigma6 = 3.405687238985... is the unique root of x5+x6 in (3.40,3.41) (Sturm, 1e-9 zone, Fraction endpoints), is irrational (no rational roots of x5+x6 in (1,40)), and lies strictly inside (a2,b2) — the internal exchange point of interval 2 (|x6| -> |x5|), confirming K2656's TIE prediction sigma6 = cot(pi/11) at the algebraic level.
+- THEOREM (machine-verified, 0515z): T6a factorization genealogy — every k=6 coordinate polynomial factors as {t, t^2-1, t^2+1} times k=4/k=5 cores (3t^4-10t^2+3, t^4-6t^2+1, t^4-14t^2+1, O8 = t^8-28t^6+70t^4-28t^2+1, 5t^8-60t^6+126t^4-60t^2+5, t^8-44t^6+166t^4-44t^2+1) times exactly ONE new core N8 = t^8-60t^6+134t^4-60t^2+1 (in H6^s = (t^4-6t^2+1)*N8; closed form H6^s = a(a^2-3b^2) with (t-i)^4 = a-ib). New reflection factorization O8 = q+(t)*q+(-t), q+(t) = t^4+4t^3-6t^2-4t+1 irreducible, q+(+-t) = Re((1-+i)(t+i)^4). All cores have no rational roots (consistent with K2656's Olmsted corollary).
+- FINITE BATTERY (exact, 2,313 points, 0515z): Farey B <= 24 in (1,8] + B <= 12 in (8,30] + boundary-adjacent 4/6/8-digit decimals on both sides of a1,b1,a2,b2,sigma6,sqrt(3) + large t. 95 failures (54 + 41), ZERO mismatches against the certified zones; at every failure the winner is exactly S1 = {0,11,13,22,24} (interval 1, value 2*max(|x3|,|x6|)) or S2 = {0,19,21,23,25} (interval 2, value 2*max(|x5|,|x6|)) with W = D = max(xspan,yspan) = max(uspan,vspan); (star)6 violations 0, (P3)6 maxpos = 2, (P0)6 violations 0; all failure W = 0 mod 8 (mod 16 split {0:91, 8:4}, no strengthening); pos=2 pair census matches K2655.
+- MACHINE CHECK (160/160, 0515z): Corollary Tka (K2649) k=6 structure verified for ALL 80 primes p <= 1000 with p = 1 mod 4 and u in {1,3}: |B| = 26, point set = model, 7 rungs, rung values = class representatives z_j = p^j(c-di)^{6-j} (both forms). Extends K2655's 8-case calibration.
+- INDEPENDENT VERIFICATION (concurrent, 0515z): exact Q(sqrt3) evaluation of ALL C(26,5) = 65,780 subsets at t = sqrt(3) gives W = D = 0, with the 26 indices collapsing to 6 distinct points ((0,+-4096) 5-fold each, (+-2048*sqrt3,+-2048) 4-fold each; H0 = H6 = -H3 = 4096, |x1|=|x2|=|x4|=|x5|=2048*sqrt3, |H1|=|H2|=|H4|=|H5|=2048), and sqrt(3) certified inside (a1,b1). Agrees with K2655's addendum COLLAPSE (published 0530z by the concurrent 0511z session, which additionally proved the iff direction W=D=0 ⟺ t=sqrt3 via the 20-lattice enumeration); independent codebase, same conclusion.
+artifacts:
+- path: research/experiments/k6-bounds-0515z-20261219/scripts/k6bounds.py
+  role: proof
+  note: 4 境界の Sturm 認証・交差多項式導出・√3 縮退の独立検証（ℚ(√3) 全部分集合）・σ₆ 認証
+- path: research/experiments/k6-bounds-0515z-20261219/scripts/k6farey.py
+  role: proof
+  note: 拡大 Farey 電池 2,313 点（zone 判定・勝者構造・(★)/(P3)/(P0)/mod）
+- path: research/experiments/k6-bounds-0515z-20261219/scripts/k6factor.py
+  role: proof
+  note: T6a 因数分解系譜の機械検証（再掛け算照合・有理根検査）
+- path: research/experiments/k6-bounds-0515z-20261219/scripts/k6check.py
+  role: proof
+  note: 系 Tka k=6 構造検査 80 素数 × u ∈ {1,3}
+- path: research/experiments/k6-bounds-0515z-20261219/scripts/k6core.py
+  role: proof
+  note: k=6 モデル（26 点・WD_fast・較正 10/10・K2655 の独立再検証）
+- path: research/experiments/k6-bounds-0515z-20261219/scripts/poly.py
+  role: proof
+  note: Sturm 機械（repo 正本 sha256 3f846651… と一致確認済み）
+- path: research/experiments/k6-bounds-0515z-20261219/scripts/k6map.py
+  role: evidence
+  note: float 発見用探針（証明書の役割なし）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6bounds-log.txt
+  role: evidence
+  note: K6BOUNDS OK（Sturm 認証・√3 独立検証・σ₆ 認証の全出力）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6bounds-zones.json
+  role: evidence
+  note: 認証済み zone（a1/b1/a2/b2/sigma6・Fraction 端点・幅 1e-9）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6farey-log.txt
+  role: evidence
+  note: K6FAREY OK（2,313 点・95 failure・0 不一致・検査結果）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6farey-report.json
+  role: evidence
+  note: 95 failure 点の全リスト・mod 16 分布・pos=2 census・spot 交差検査
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6check-log.txt
+  role: evidence
+  note: K6CHECK OK（160/160）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6factor-log.txt
+  role: evidence
+  note: K6FACTOR OK（因数分解形・有理根検査）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6core-log.txt
+  role: evidence
+  note: CALIBRATE OK 10/10（三方式 W/D 一致）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6map-log.txt
+  role: evidence
+  note: float 4 遷移（発見用）
+- path: research/experiments/k6-bounds-0515z-20261219/proof.md
+  role: proof
+  note: 主張・方法・検証プロトコル・エピステミック状態・次課題（README は同内容の日本語要約）
+- path: research/experiments/k6-bounds-0515z-20261219/MANIFEST-sha256.txt
+  role: doc
+  note: 全 17 ファイル sha256（自己エントリ除外）
+---
+
+## 命題
+
+### C6 境界の Sturm 厳密認証（機械認証・proved）
+
+K2655 の予想 C6（k=6 failure ⟺ 2 区間）の 4 端点は、次の明示的
+整数交差多項式の唯一根として認証された（f = W(競合) − D(S)・
+外側で f < 0・内側で f > 0）:
+
+| 境界 | 交差多項式（低次→高次） | 値 |
+|------|------------------------|----|
+| a₁ | f_a1 = (H₆+H₄)+2x₆（deg 12）= [1,12,−46,−220,255,792,−420,−792,255,220,−46,−12,1] | 1.627219173218 |
+| b₁ | f_b1 = (H₆−H₅)−2x₆（deg 11）= [1,−12,−55,220,330,−792,−462,792,165,−220,−11,12] | 1.861197180951 |
+| a₂ | f_a2 = (x₅−x₂)−2x₆（deg 11）= [0,−19,0,269,0,−862,0,730,0,−159,0,9] | 3.336379700634 |
+| b₂ | f_b2 = (−x₂−x₆)+2x₅（deg 11）= [0,9,0,−107,0,266,0,−134,0,−3,0,1] | 3.497703052470 |
+
+認証: bracket 内唯一根（Sturm 計数）・zone 幅 1e-9（Fraction 端点）・
+両側符号検査・(1,40) に有理根なし・順序 a₁ < b₁ < a₂ < b₂・
+(1,40) 内の全根を記録（3/3/3/2 本・t > 40 に根なし）。
+競合構造: a₁/b₁ は y-span 型（C1L/C1R・W = H₆+H₄ / H₆−H₅）、
+a₂/b₂ は同じ競合 C2 の x-span 型（W = max(x₅−x₂, −x₂−x₆)・σ₆ で枝交代）。
+K2655 の float 端点は認証済み代数的数に格上げされた。
+
+### σ₆ = cot(π/11) の認証（機械認証・proved）
+
+σ₆ = 3.405687238985… は x₅+x₆ の (3.40,3.41) 内唯一根（Sturm）・
+無理数（(1,40) 内に有理根なし）・(a₂,b₂) 内（区間 2 の内部交代点）。
+K2656 TIE 予測（rung (5,6) 衝突・s = 11・cot(π/11)）の代数的確定。
+
+### T6a 因数分解系譜（機械検証・proved）
+
+k=6 全座標多項式の既約コアは k=4/k=5 由来
+（3t⁴−10t²+3・t⁴−6t²+1・t⁴−14t²+1・O8・
+5t⁸−60t⁶+126t⁴−60t²+5・t⁸−44t⁶+166t⁴−44t²+1）に
+**新コア N8 = t⁸−60t⁶+134t⁴−60t²+1**（H₆^s = (t⁴−6t²+1)·N8・
+閉形式 H₆^s = a(a²−3b²), (t−i)⁴ = a−ib）を加えたもののみ。
+**O8 = q₊(t)·q₊(−t)**（q₊ = t⁴+4t³−6t²−4t+1・ℤ 上既約・
+q₊(±t) = Re((1∓i)(t+i)⁴)）の新反射分解。全コア有理根なし
+（Olmsted 系と整合）。
+
+### 拡大 Farey 電池（有限・厳密）
+
+2,313 点（B ≤ 24 in (1,8] + B ≤ 12 in (8,30] + 境界近傍両側小数 +
+大 t）で 95 failure（54+41）・認証済み zone との **0 不一致**。
+全 failure で勝者は S1 = {0,11,13,22,24}（区間 1・値 2max(|x₃|,|x₆|)）/
+S2 = {0,19,21,23,25}（区間 2・値 2max(|x₅|,|x₆|)）で
+W = D = max(xspan,yspan) = max(uspan,vspan)。(★)₆ 0 違反・
+(P3)₆ max pos = 2・(P0)₆ 0 違反・W ≡ 0 mod 8
+（mod 16 は {0:91, 8:4} で強化不可）。
+
+### 系 Tka の k=6 構造検査（機械検証・160/160）
+
+80 素数（p ≤ 1000, 1 mod 4）× u ∈ {1,3}: |B| = 26・点集合 = モデル・
+7 rung・rung 値 = 類代表 z_j = p^j(c−di)^{6−j}（両形式）。
+K2655 の 8 ケースから 80 素数へ拡大（Tka 自体は K2649 全称手証明済み）。
+
+### √3 縮退の独立検証（K2655 追補 COLLAPSE との一致）
+
+ℚ(√3) の順序付き比較で全 C(26,5) = 65,780 部分集合の W/D を計算し、
+t = √3 で W = D = 0・26 index → 6 点
+（(0,±4096) 各 5 重・(±2048√3,±2048) 各 4 重）を確認。
+√3 ∈ (a₁,b₁) も本項の zone で認証。並走 0511z セッションの追補
+COLLAPSE（0530z 出版・W = D = 0 ⟺ t = √3・20 格子完全列挙つき）と
+独立コードで同一結論に到達した。優先権と iff 方向は K2655 追補にある
+（本項は独立検証の証拠）。
+
+## 対象範囲
+
+本項の主張はすべて機械認証・有限全称・恒等式検証・独立検証の
+いずれか。C6 の全称（failure ⟺ 2 区間）は**含まない**
+（K2655 の予想のまま・完全 W/D 地図が別課題）。追加根の非拘束性も
+未検査。
+
+## 現在の根拠
+
+- Sturm 認証: 全演算 Fraction・repo 正本 poly.py（sha256 一致確認）。
+- √3 独立検証: ℚ(√3) 順序付き比較による 65,780 部分集合の完全列挙
+  （K2655 追補の k6collapse.py とは別コード）。
+- 決定性: 全スクリプト 2 回実行で byte 一致。
+- farey の zone 判定は幅 1e-9 の認証済み zone 中点との比較
+  （掃引点は境界から ≥ 1e-8 離れ・不確定帯内に掃引点なし）。
+
+## 限界
+
+- C6 全称には K2652 相当の完全 W/D 地図が必要（次課題）。
+  f_a1..f_b2 の (1,40) 内追加根（計 5 本）の非拘束性検査
+  （k5roots 相当）も未実施。
+- (★)₆/(P3)₆/(P0)₆ は有限支持のみ（K2653 の k=6 拡張は次課題・
+  √3 縮退が新しい境界ケース）。
+- CC6 の認証は本項の対象外。
+- Lean 形式化未実施。check.py/build.py 未実施（repo checkout なし・
+  慣例開示）。verdicts 不消費。11×11 空盤 UNKNOWN 不変。
