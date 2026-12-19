@@ -53,14 +53,24 @@
    外）。境界直外の 4 有理点で大域 W = 競合 span（C1L/C1R/C2）・
    gap > 0 を厳密認証。k=5 と違い failure 区間内部の交差根は境界
    4 本のみ → 完全 W/D ウォークの対象は境界 4 本 + σ₆ + √3 に限定。
+8. **σ₆ = cot(π/11) の厳密同定 + 交換点完全センサス（K6COT OK・
+   追補 2）**: TIE 恒等式 x₅+x₆ = −2t·Im((t+i)^{11})（独立機械検証）+
+   Sturm（D11 の (a₂,b₂) 内唯一根 = σ₆ zone と同一・有理根なし）+
+   手補題（根は cot(mπ/11)・(1,∞) 内は cot(π/11), cot(2π/11) のみ・
+   cot(2π/11) < √3 < a₂）により **σ₆ = cot(π/11) を証明**
+   （K2656 TIE 予測が閉じた）。rung 対 (3,6)/(5,6) の交換点
+   （x_a±x_b = 0 の根）の (1,40] 完全センサス: 計 10 根すべて
+   cot 格子上で同定。区間 1 内は √3 のみ（和差両方・崩壊点）・
+   区間 2 内は σ₆ のみ（和のみ）・有理交換点なし。
 
 ## エピステミック状態
 
 C6 の全称（failure ⟺ 2 区間）は依然予想。本 kit は境界値の認証と
 有限電池の拡大であり、完全 W/D 地図（K2652 相当）が別途必要
 （追補 k6roots により扱うべき交差は境界 4 本 + σ₆ + √3 のみに
-限定済み）。11×11 空盤 UNKNOWN 不変・verdicts 不消費・
-check.py/build.py 未実施（repo checkout なし・慣例開示）。
+限定済み・追補 2 により σ₆ = cot(π/11) が同定済み）。11×11 空盤
+UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
+（repo checkout なし・慣例開示）。
 
 ## 構成
 
@@ -68,10 +78,12 @@ check.py/build.py 未実施（repo checkout なし・慣例開示）。
   k6core.py（モデル・WD_fast・較正）, k6map.py（float 発見用）,
   k6bounds.py（Sturm 認証・√3 証明）, k6farey.py（拡大電池）,
   k6check.py（Tka 検査）, k6factor.py（因数分解検証）,
-  k6roots.py（完全根目録・非拘束認証・binding-outside 検査・追補）
+  k6roots.py（完全根目録・非拘束認証・binding-outside 検査・追補）,
+  k6cot.py（σ₆ = cot(π/11) 同定・交換点センサス・追補 2）
 - outputs/: 各スクリプトのログ + k6bounds-zones.json
   （Fraction 端点の認証済み zone）+ k6farey-report.json
   （95 failure 点・検査結果）+ k6roots-zones.json
   （11 根の Fraction 端点 zone・非拘束認証データ・追補）
+  + k6cot-zones.json（交換点 zone・σ₆ 同定データ・追補 2）
 - proof.md: 主張・方法・検証プロトコル・開示
 - MANIFEST-sha256.txt: 全ファイルの sha256

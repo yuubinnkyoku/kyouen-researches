@@ -1,6 +1,6 @@
 ---
 id: K2657
-title: "C6 境界の Sturm 厳密認証（4 交差多項式 f_a1..f_b2 の唯一根・符号検査・有理根なし・a₁=1.627219173218, b₁=1.861197180951, a₂=3.336379700634, b₂=3.497703052470）+ σ₆ = x₅+x₆ の (a₂,b₂) 内唯一根認証（無理・cot(π/11) 同定の確定）+ T6a 因数分解系譜（既約コアは k=4/k=5 由来 + 新コア N8 のみ・O8 = q₊q₊(−t) 反射分解）+ 拡大 Farey 電池 2,313 点（failure 部分集合 S1/S2 同定・0 不一致・mod 8）+ 系 Tka k=6 構造検査 80 素数 160 ケース + √3 縮退の独立検証（K2655 追補 COLLAPSE と一致）+ 交差多項式の完全根目録と非拘束性検査（k6roots・11 根 = 4 binding + 7 extra・全 extra 非拘束・binding-outside W-winner 認証）"
+title: "C6 境界の Sturm 厳密認証（4 交差多項式 f_a1..f_b2 の唯一根・符号検査・有理根なし・a₁=1.627219173218, b₁=1.861197180951, a₂=3.336379700634, b₂=3.497703052470）+ σ₆ = x₅+x₆ の (a₂,b₂) 内唯一根認証（無理・cot(π/11) 同定の確定）+ T6a 因数分解系譜（既約コアは k=4/k=5 由来 + 新コア N8 のみ・O8 = q₊q₊(−t) 反射分解）+ 拡大 Farey 電池 2,313 点（failure 部分集合 S1/S2 同定・0 不一致・mod 8）+ 系 Tka k=6 構造検査 80 素数 160 ケース + √3 縮退の独立検証（K2655 追補 COLLAPSE と一致）+ 交差多項式の完全根目録と非拘束性検査（k6roots・11 根 = 4 binding + 7 extra・全 extra 非拘束・binding-outside W-winner 認証）+ σ₆ = cot(π/11) の厳密同定と rung 対 (3,6)/(5,6) 交換点完全センサス（k6cot・追補 2・K2656 TIE 予測の閉包）"
 kind: theorem
 status: proved
 topics:
@@ -15,7 +15,7 @@ relations:
   note: 予想 C6 の float 発見と次課題№1（境界 Sturm 認証）を直接完了。境界値を float から認証済み代数的数に格上げ。√3 縮退は追補 COLLAPSE（W = D = 0 ⟺ t = √3）の独立検証（本項の計算は同時進行・優先権と iff 方向は K2655 追補にある）
 - type: depends_on
   target: K2656
-  note: TIE 三角法の σ₆ = cot(π/11) 予測（rung (5,6) 衝突・s = 11）を x₅+x₆ の唯一根認証で代数的に確定。O8 反射分解 q₊(±t) = Re((1∓i)(t+i)⁴) は ANG 角度構造と整合
+  note: TIE 三角法の σ₆ = cot(π/11) 予測（rung (5,6) 衝突・s = 11）を x₅+x₆ の唯一根認証で代数的に確定し、追補 2（k6cot）で厳密に同定して予測を定理として閉じた。O8 反射分解 q₊(±t) = Re((1∓i)(t+i)⁴) は ANG 角度構造と整合
 - type: depends_on
   target: K2649
   note: 系 Tka（全称手証明済み）の k=6 モデル z_j = (t−i)^{12−j}(t+i)^j を使用。k6check で 80 素数 160 ケースに機械検証を拡大
@@ -36,6 +36,8 @@ aliases:
 - MACHINE CHECK (160/160, 0515z): Corollary Tka (K2649) k=6 structure verified for ALL 80 primes p <= 1000 with p = 1 mod 4 and u in {1,3}: |B| = 26, point set = model, 7 rungs, rung values = class representatives z_j = p^j(c-di)^{6-j} (both forms). Extends K2655's 8-case calibration.
 - INDEPENDENT VERIFICATION (concurrent, 0515z): exact Q(sqrt3) evaluation of ALL C(26,5) = 65,780 subsets at t = sqrt(3) gives W = D = 0, with the 26 indices collapsing to 6 distinct points ((0,+-4096) 5-fold each, (+-2048*sqrt3,+-2048) 4-fold each; H0 = H6 = -H3 = 4096, |x1|=|x2|=|x4|=|x5|=2048*sqrt3, |H1|=|H2|=|H4|=|H5|=2048), and sqrt(3) certified inside (a1,b1). Agrees with K2655's addendum COLLAPSE (published 0530z by the concurrent 0511z session, which additionally proved the iff direction W=D=0 ⟺ t=sqrt3 via the 20-lattice enumeration); independent codebase, same conclusion.
 - THEOREM (machine-certified, addendum 0515z, k6roots): the complete real-root inventory of the four crossing polynomials on (1, +inf) is 11 roots = 4 binding (the certified boundaries a1,b1,a2,b2 — zones match the published k6bounds zones) + 7 extra: f_a1 has 2.875086683 and 14.086378879, f_b1 has 1.127524963 and 3.839140231, f_a2 has 1.071419023 and 2.225739382, f_b2 has 1.199265101 (each isolated by Sturm, 1e-9 zones, Fraction endpoints; no rational roots; no roots beyond 40 up to the Cauchy bounds). ALL 7 extra roots are certified NON-BINDING: at rational sample points zone_mid +- 1e-6 on both sides, the global W/D computation gives non-failure (gap > 0) on both sides, and the crossing competitor's span value strictly EXCEEDS the global W there (the competitor is not the W-winner, so the crossing cannot bound the failure region); WD_fast cross-checked against brute C(26,5) enumeration; all 7 extra roots lie OUTSIDE the certified failure intervals (unlike k=5, no extra root lies inside). Binding-outside W-winner check (new): at rational points just outside each boundary (a1-1e-4, b1+1e-4, a2-1e-4, b2+1e-4), the global W exactly equals the competitor's span (C1L left of a1 with y-span H6+H4, C1R right of b1 with H6-H5, C2 with x-span x5-x2 left of a2 and -x2-x6 right of b2) with gap > 0 — the competitor structure of the boundary table is thereby certified at rational sample points. Consequence: inside the failure intervals (a1,b1) and (a2,b2) the crossing polynomials have only the 4 boundary roots, so the complete W/D walk (universal proof of C6) needs only the 4 boundaries + sigma6 + the sqrt3 collapse.
+- THEOREM (machine+hand, addendum 2, 0515z, k6cot): sigma6 = cot(pi/11). Assembly: x5+x6 = -2t*Im((t+i)^11) [exact identity, independently machine-verified]; D11 := Im((t+i)^11) = 11t^10-165t^8+462t^6-330t^4+55t^2-1 has a unique root in (a2,b2) whose 1e-9 zone overlaps the published sigma6 zone, one more root in (1,a1), none in (a1,b1)/(b1,a2)/(b2,40], no rational roots [Sturm]; hand lemmas: (cot phi + i) = e^{i phi}/sin(phi) so the roots of D11 are exactly cot(m pi/11), m=1..10; cot(m pi/11) > 1 iff 4m < 11 so the roots in (1,inf) are exactly cot(pi/11) and cot(2pi/11); 2pi/11 > pi/6 so cot(2pi/11) < sqrt3 < b1 < a2 [sqrt3 placement and ordering certified in this item]. Hence the unique root of x5+x6 in (a2,b2) — sigma6 — is cot(pi/11). This closes K2656's TIE prediction (rung (5,6) collision, s = 11, 1e-12 float agreement) as a theorem, the k=6 analog of SIGCOT's sigma2 = cot(pi/9).
+- THEOREM (machine+hand, addendum 2, 0515z, k6cot): complete exchange-point census of the rung pairs (3,6), (5,6) on (1,40]. With the four exact identities x5+x6 = -2t*Im11, x6-x5 = -2*Re11, x3+x6 = -2*(t^3-3t)*Im9, x6-x3 = -2*(3t^2-1)*Re9 (Re/Im of (t+i)^s; independently machine-verified, 4 of K2656's 144 TIE identities), the roots are Sturm-censused (1e-9 zones, no rational roots, none beyond 40) and hand-labelled on the cot lattice: x5+x6 = 0 at cot(2pi/11) = 1.556030 (below a1) and cot(pi/11) = sigma6 (in (a2,b2)); x6-x5 = 0 at cot(5pi/22) = 1.154062 (below a1), cot(3pi/22) = 2.189695 (in (b1,a2)), cot(pi/22) = 6.955153 (above b2); x3+x6 = 0 at cot(2pi/9) = 1.191754 (below a1), sqrt3 = cot(pi/6) (in (a1,b1)), cot(pi/9) = 2.747477 (in (b1,a2)); x6-x3 = 0 at sqrt3 (in (a1,b1), via Re9's root cot(3pi/18) = cot(pi/6)) and cot(pi/18) = 5.671282 (above b2). Consequences (machine-certified): (i) the ONLY exchange point inside (a1,b1) is sqrt3, where BOTH x3+x6 and x6-x3 vanish (x3 = x6 = 0, the collapse point; zone overlap certified); (ii) the ONLY exchange point inside (a2,b2) is sigma6 = cot(pi/11) (sum only; x6-x5 has no root there); (iii) no exchange point is rational, so at rational t > 1 the pairs (3,6), (5,6) never exchange (consistent with K2656's Olmsted corollary).
 artifacts:
 - path: research/experiments/k6-bounds-0515z-20261219/scripts/k6bounds.py
   role: proof
@@ -61,6 +63,9 @@ artifacts:
 - path: research/experiments/k6-bounds-0515z-20261219/scripts/k6roots.py
   role: proof
   note: 追補: 4 交差多項式の (1,∞) 完全根目録（11 根）・7 extra 根の非拘束認証・binding-outside W-winner 検査（C1L 訂正の根拠）
+- path: research/experiments/k6-bounds-0515z-20261219/scripts/k6cot.py
+  role: proof
+  note: 追補 2: σ₆ = cot(π/11) の厳密同定（TIE 恒等式 + Sturm）・rung 対 (3,6)/(5,6) の交換点完全センサス
 - path: research/experiments/k6-bounds-0515z-20261219/outputs/k6bounds-log.txt
   role: evidence
   note: K6BOUNDS OK（Sturm 認証・√3 独立検証・σ₆ 認証の全出力）
@@ -91,12 +96,18 @@ artifacts:
 - path: research/experiments/k6-bounds-0515z-20261219/outputs/k6roots-zones.json
   role: evidence
   note: 追補: 11 根の Fraction 端点 zone・非拘束認証データ（W/D/gap/competitor）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6cot-log.txt
+  role: evidence
+  note: 追補 2: K6COT OK（4 恒等式・センサス 10 根・σ₆ 同定・√3 両消滅・2 回実行 byte 一致）
+- path: research/experiments/k6-bounds-0515z-20261219/outputs/k6cot-zones.json
+  role: evidence
+  note: 追補 2: 交換点 zone（Fraction 端点）・σ₆ 同定データ・ラベル
 - path: research/experiments/k6-bounds-0515z-20261219/proof.md
   role: proof
   note: 主張・方法・検証プロトコル・エピステミック状態・次課題（README は同内容の日本語要約）
 - path: research/experiments/k6-bounds-0515z-20261219/MANIFEST-sha256.txt
   role: doc
-  note: 全 20 ファイル sha256（自己エントリ除外）
+  note: 全 23 ファイル sha256（自己エントリ除外）
 ---
 
 ## 命題
@@ -181,13 +192,34 @@ t > 40 に根なし）。7 extra 根はすべて**非拘束**と認証: 中点 �
 交差根は境界 4 本のみ → C6 全称証明（完全 W/D ウォーク）の対象は
 境界 4 本 + σ₆ + √3 縮退に限定された。
 
+### σ₆ = cot(π/11) の厳密同定 + 交換点完全センサス（追補 2・k6cot）
+
+**定理 A**: σ₆ = cot(π/11)。x₅+x₆ = −2t·Im((t+i)^{11})（厳密恒等式・
+独立機械検証）・D11 = Im((t+i)^{11}) の (a₂,b₂) 内唯一根が σ₆ zone
+と同一（Sturm）・手補題（(cot φ+i) = e^{iφ}/sin φ により D11 の根は
+cot(mπ/11)・(1,∞) 内は cot(π/11), cot(2π/11) のみ・
+cot(2π/11) < √3 < a₂）により、(a₂,b₂) 内の唯一根は cot(π/11)。
+K2656 TIE 予測が定理として閉じた（k=5 の SIGCOT σ₂ = cot(π/9) の
+k=6 対応）。
+
+**定理 B**: rung 対 (3,6), (5,6) の交換点（x_a±x_b = 0 の根）の
+(1, 40] 完全センサス: 計 10 根を Sturm 列挙（有理根なし）し、
+4 恒等式（x₆−x₅ = −2Re((t+i)^{11})・x₃+x₆ = −2(t³−3t)Im((t+i)^9)・
+x₆−x₃ = −2(3t²−1)Re((t+i)^9) を含む）と手補題で cot 格子上に
+ラベル付け。帰結: (i) (a₁,b₁) 内の交換点は √3 のみで和差両方が
+消える（崩壊点・zone overlap 認証）、(ii) (a₂,b₂) 内は σ₆ = cot(π/11)
+のみ（和のみ）、(iii) 有理交換点なし（有理 t > 1 で (3,6), (5,6) は
+決して交換しない・Olmsted 系と整合）。
+
 ## 対象範囲
 
 本項の主張はすべて機械認証・有限全称・恒等式検証・独立検証の
-いずれか。C6 の全称（failure ⟺ 2 区間）は**含まない**
+いずれか（追補 2 の σ₆ 同定・交換点ラベルは初等三角法の手補題
+H1–H3 と機械認証の混合・手補題は (cot φ+i) = e^{iφ}/sin φ と
+整数比較のみ）。C6 の全称（failure ⟺ 2 区間）は**含まない**
 （K2655 の予想のまま・完全 W/D 地図が別課題）。追加根の非拘束性は
-追補（k6roots）で確定済み: (1, ∞) の完全根目録は計 11 根で、
-7 extra 根すべて非拘束・failure 区間の内部の交差根は境界 4 本のみ。
+追補（k6roots）で、σ₆ = cot(π/11) 同定と交換点センサスは
+追補 2（k6cot）で確定済み。
 
 ## 現在の根拠
 
@@ -203,6 +235,8 @@ t > 40 に根なし）。7 extra 根はすべて**非拘束**と認証: 中点 �
 - C6 全称には K2652 相当の完全 W/D 地図が必要（次課題）。
   追補（k6roots）により、交差多項式側で扱うべき根は境界 4 本のみ
   に限定済み（7 extra 根はすべて非拘束・区間外と認証）。
+  追補 2（k6cot）により、区間内の交代点は √3（区間 1・和差）と
+  σ₆ = cot(π/11)（区間 2・和のみ）に限定済み。
 - (★)₆/(P3)₆/(P0)₆ は有限支持のみ（K2653 の k=6 拡張は次課題・
   √3 縮退が新しい境界ケース）。
 - CC6 の認証は本項の対象外。
