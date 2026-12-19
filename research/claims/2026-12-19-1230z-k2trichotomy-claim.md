@@ -51,3 +51,20 @@ crossing H_0+h_2 = 2x_2 at t = 2+sqrt(5)) is grid-verified only
   sub-intervals, deterministic two-run byte-identical, independent
   852-point validation 0 mismatches. Plan step 4 (census extension,
   K2670 next-task (b)) NOT done, remains open.
+- ADDENDUM 2026-12-19 (1345z session): plan step 4 (K2670 next-task (b),
+  census extension) DONE by the 1345z session: kit
+  `research/experiments/intfail-census-k60t500-1345z-20261219/` + K2672
+  (computation) + log `research/log/2026-12-19-intfail-rays-1345z.md`.
+  Executed as a full exact census (no prefilter; exact WD on all 29,940
+  spots): 518 failures (k=2 family 496 + sparse 22, 4 new:
+  (50,16),(54,34),(57,36),(60,19)), all 518 TT winners; resonance-ray
+  discovery: (11,7)-step families A=(13+11m,8+7m) (verified m=0..20,
+  k up to 233) and B=(10+11m,6+7m) (m=0..11, k up to 131), plus the
+  k/t~pi family (tie {k/2,k}); 44/44 out-of-range predictions verified,
+  9/9 negative controls pass; exact R-label law via the sign of
+  Im((t+i)^(2k-1)) (44/44), family A flips R=k-1 -> R=k right after
+  (178,113) where (2k-1)/t = 355/113 (4th convergent of pi); window
+  proposition W proved (tie existence in pi < 2k phi < pi + 2 phi; NOT
+  failure); record correction to K2670 ("(46,29) first R < k" contradicts
+  its own census: (10,2) has R = 7).
+
