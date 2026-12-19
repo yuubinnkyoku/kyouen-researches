@@ -52,7 +52,7 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (checkpoint 6 - battery in progress, 42/57 done, all LOSS(2))
+## Status (checkpoint 7 - battery in progress, 48/57 done, all LOSS(2))
 
 - k18cal START bracket: PASS (both pins byte-exact). Resume bracket
   (1700z session, post env-reset): PASS (`raw-k18cal-resume-1700z.txt`;
@@ -61,8 +61,11 @@ Claim pushed before the battery:
   ttOverwrites=66792). Second resume bracket (1815z, post second
   env-reset): PASS (`raw-k18cal-resume-1815z.txt`; same pins,
   gate node-exact on both passes, third byte-exact,
-  ttOverwrites=66792).
-- 42/57 keys measured, all LOSS(2) two-impl (verdict CSV 42 rows, 0
+  ttOverwrites=66792). Third resume bracket (2030z session,
+  cross-session resume after the 1900z session moved to class-17061):
+  PASS (`raw-k18cal-resume-2030z.txt`; same pins, gate node-exact on
+  both passes, third byte-exact, ttOverwrites=66792).
+- 48/57 keys measured, all LOSS(2) two-impl (verdict CSV 48 rows, 0
   gate==third mismatches, 0 pair mismatches): the 2 dual-service keys
   (799516 LOSS(2) - serves 25487+26060; **534523 LOSS(2) -
   same-session node-exact cross-check vs the 1245z 15831 kit PASS:
@@ -71,7 +74,8 @@ Claim pushed before the battery:
   791095, 793299, 795514, 801480, 803421, 804979, 806161, 807886,
   809586, 811142, 815408, 722488, 49538, 724961, 815600, 815527,
   815474, 815927, 613086, 269239, 815934, 815849, 815753, 815665,
-  163227, 537138, 669851, 816225, 816232, 763726, 672249 - all
+  163227, 537138, 669851, 816225, 816232, 763726, 672249, 562301,
+  816234, 816233, 816229, 816228, 816227 - all
   LOSS(2). Heaviest key so far: 537138 (gate @14,125,805 / third
   @16,768,842 nodes - **the first 30M-escalation key of this battery**:
   third A/B INDET at the gate's 15M cap (runlimit, 15,000,001 nodes
@@ -121,8 +125,33 @@ Claim pushed before the battery:
   byte-exact, ttOverwrites=66792). Fifth independent confirmation of
   the resume-safe protocol; every-checkpoint publication again meant
   zero loss of published measurements.
-- Legal probes 42/42 derived == expected.
-- Next key in flight: 562301. 15 keys remain. Checkpoint published per
+- **2030z resume session (cross-session, this checkpoint)**: the
+  1900z session left the battery at 42/57 (checkpoint 6, 15ce04e4)
+  and moved to class-17061; the 1910z session was on class-12249.
+  Audit-first re-parse of the published raw BEFORE the claim: 168
+  gate replay rows = 42 keys x 4 passes, 0 WIN, 0 INDET, 86 third rows
+  all pair-identical (the 2 non-LOSS third rows are the known 537138
+  15M-INDET pair escalated A30/B30 @30M LOSS(2)), verdict CSV 42 rows
+  0 mismatches - no closure-by-audit opportunity, measurement
+  continues (claim
+  `research/claims/2026-12-19-2030z-26060-resume-claim.md`, commit
+  bb38aa9f). Kit re-staged from the published checkpoint-6 state (143
+  files MANIFEST sha256 ALL-VERIFIED; the verdict CSV again needed a
+  CRLF restore after the fetch normalized it to LF - caught by the
+  sha check, fixed, re-verified; engine sha pins byte-exact before
+  any measurement). Then 6 keys measured, all LOSS(2) two-impl @15M:
+  562301 (the mid-flight key of checkpoint 6, legal probe already
+  published; gate 4/4 node-exact @5,773,946 / third A/B
+  pair-identical @6,757,830, ttOverwrites=2,568,290), 816234
+  (gate @6,457,011 / third @7,507,127), 816233 (gate @4,435,463 /
+  third @5,163,887), 816229 (gate @4,691,671 / third @5,467,781),
+  816228 (gate @4,443,046 / third @5,169,346), 816227 (gate
+  @3,786,003 / third @4,370,561). Two foreground slice timeouts
+  (295s host cap) mid-key were disclosed: 816234 at pp3 and the first
+  562301 slice; the resume-safe skip grep completed both keys
+  cleanly on relaunch with zero re-measurement.
+- Legal probes 48/48 derived == expected.
+- Next key in flight: 816226. 9 keys remain. Checkpoint published per
   the every-slice-batch discipline; the battery continues from this
   state.
 
