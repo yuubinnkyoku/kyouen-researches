@@ -50,11 +50,15 @@ artifacts:
 - path: research/experiments/ktpi-shadow-1600z-20261219/outputs/validation-summary.txt
   role: certificate
   note: 検証コマンドと結果のまとめ
+- path: research/experiments/ktpi-shadow-1600z-20261219/outputs/spot-dips-1_3-family.jsonl
+  role: data
+  note: 1/3 族 dip 6 スポット (j=76,151,301,377,527,603・n=0,1,2) の診断。勝者窓 rung・一次法則予測値・deficit/φ²・j=76 の cos(2φ) 5 桁一致を含む。j=527/603 は証明書なし（本環境で k=11594 でパイプライン OOM・スイープの厳密窓のみ）
 - path: research/experiments/ktpi-shadow-1600z-20261219/README.md
   role: source
   note: 理論メモ（グリッド理論・シャドウ窓恒等式・帯 1 一意性・s 法則）・成果・エピステミック状態・再現手順
 aliases:
 - KTPI TERMINATION (computed, unconditional in [1,266]): the failure set of the ktpi ray k=22j, t=7j (tie {k/2, k}) is exactly j in [1,40]: j=1..40 CERT-FAIL (prior kits), j=41..266 all CERT-NOFAIL (90 prior + 136 new certificates this kit, lean pipeline). This answers the open question left by K2674 (which had only j=7..12, "no termination found") and closes the family K2673 listed as unresolved. Beyond 266 the claim is [CONJECTURE]: NAIVE INFINITE-BAND LAW REFUTED (computed): the first-order law "failure iff max(dist(s,Z),dist(2s,Z)) < sqrt(2)/4" with s = eps/(2phi) predicts failure bands at j ~ 147-153, 187-266, 299-306, 372-379, 412-492 (centers j ~ 226.2n); exact certificates (j<=266) and exact candidate-window sweep (j<=600, 560/560 NOFAIL) refute every one. SHADOW-WINDOW MECHANISM (proved identity + computed): at every integer dip s = n + s* (n>=1, s* small) the 5-point mixed window rungs {k-4n, k/2-3n, 2n, k/2+n, k} (top-side +x variants, offsets {2n-2s*, 2n-s*, 2n, 2n+s*, 2n+2s*} in units of 2phi) has xspan = 2m*cos(4n*phi)*sin(4s**phi) = minTT*cos(4n*phi) < minTT, an exact sum-to-product identity [PROVED]; minTT = 2m*sin(4s**phi) since the two smallest |x| are rungs k/2-n (offset s*·2phi) and k-2n (offset 2s*·2phi). Verified exactly: j=226 (n=1) ratio 0.99999680 = cos(4phi) to 8 digits; j=452 (n=2) = cos(8phi); j=147 (2/3-dip) ratio 0.99999486 = cos(2phi+eps). Consecutiveness holds for s* < 1/4. BAND-1 UNIQUENESS (proved at first order, exact edges computed): at n=0 the same formula degenerates - the five rungs collapse to {k, k/2, rung 0}, i.e. the TT cluster itself; the shadow window is BORN at n=1, and at n=0 the cluster (4s·phi·m) undercuts the diagonal window (sqrt(2)·phi·m) iff s < 0.1768 iff j < 39.95, matching the exact edge j=40/41. S-LAW: s_j = eps_j/(2phi_j), eps_j = 22j·arctan(1/(7j)) - pi; measured slope 0.00442875 on j=41..600. EPISTEMICS: certificates are unconditional per-member exact judgments (window machinery verbatim-equivalent to K2673's validated kit); full no-resumption for all j >= 41 is [CONJECTURE] (remaining: 1/3, 2/3 dips at all n, hump-region diagonal dominance for all j). 11x11 open-board UNKNOWN invariant; no verdicts consumed.
+- ONE-THIRD-FAMILY SHADOW-WINDOW UNIFIED LAW (computed, 6 spots n=0,1,2): at the 1/3 and 2/3 dips the winner window is uniformly the 5-point set at top-side offsets {0, d1, d2, 1-d2, 1-d1} (d1 = dist(s,Z), d2 = dist(2s,Z), units of 2phi; confirmed from rung labels at j=76/151/301/377/527/603). First-order ratio Xw/minTT = (1-min(d1,d2))/(2*max(d1,d2)), verified within 7e-6 at all five off-dip spots; the window beats minTT iff 2*max+min > 1, with equality exactly at the dips (d1=d2=1/3) AND IDENTICALLY on the whole n=0 region s in (1/3,1/2) (where {d1,d2}={s,1-2s} gives 2max+min=1): a first-order TIE REGION, decided by the second-order factor, measured at j=76 as ratio = 1 - 2.0000*phi^2 = cos(2phi) to 5 digits (the 1/3-family analogue of the integer dips' cos(4n*phi)). At n>=1 dips the nearest j sit delta ~ 1.2e-3..1.9e-3 off the dip so the linear margin (2max+min-1) dominates with the same sign (window wins). At j=527/603 the diagonal window is 1.054x/1.396x minTT (does not save); only the shadow window does. Follow-up computed after the kit's 4-commit publication (same session); j=527/603 have no certificate (pipeline OOM at k=11594 in this environment, exit 137; sweep exact windows only).
 ---
 
 # ktpi レイの終端とシャドウ窓 (k-ladder)
@@ -95,6 +99,23 @@ aliases:
    dist(s,ℤ), dist(2s,ℤ)）で minTT ≈ 4φ·max(d1,d2)·m。1/3, 2/3 dip は
    {1/3,1/3,2/3,2/3,1} 型窓、1/2 近傍は係数 2 勝ち、hump 領域
    (s* ∈ (0.18,0.32)∪(0.36,0.64)∪(0.68,0.82)) は対角窓支配。
+7. **1/3 族シャドウ窓の統一法則 [COMPUTED・6 スポット]**: 1/3・2/3
+   dip での勝者窓は一様に 5 点 {0, d1, d2, 1−d2, 1−d1}（d1 =
+   dist(s,ℤ), d2 = dist(2s,ℤ)・オフセット 2φ 単位）構造（rung
+   ラベルで j=76/151/301/377/527/603 全て確認）。一次比率は
+   Xw/minTT ≈ (1−min(d1,d2))/(2·max(d1,d2)) で、j=151 (2/3, n=0)・
+   301 (1/3, n=1)・377 (2/3, n=1)・527 (1/3, n=2)・603 (2/3, n=2) の
+   全てで 7e-6 以内で一致。窓が minTT に勝つ条件は
+   2·max(d1,d2)+min(d1,d2) > 1 で、dip 点 (d1=d2=1/3) で等号。
+   **n=0 の tie 領域の発見**: s ∈ (1/3, 1/2) では {d1,d2} = {s, 1−2s}
+   より 2max+min = 1 が恒等的に成立し（dip に限らず領域全体で一次
+   tie）、勝敗は二次項で決まる。j=76 (s=0.3354) で実測比率
+   0.999992933486 = 1 − 2.0000·φ²、すなわち cos(2φ) と 5 桁一致
+   （整数 dip の cos(4nφ) に対応する 1/3 族の二次決定因子）。
+   n ≥ 1 の dip では j が dip から δ ≈ 1.2e-3〜1.9e-3 外れるため
+   一次の線形マージン (2max+min−1) が支配し、同じ符号（窓の勝ち）。
+   j=527/603 では対角窓は minTT の 1.054 倍・1.396 倍で勝てず、
+   シャドウ窓のみが守る（dip 領域は対角支配でない領域の特定にも合致）。
 
 ## エピステミック状態
 
@@ -106,7 +127,11 @@ aliases:
   連続性条件は有限グリッドチェック。
 - [CONJECTURE]: 全 j ≥ 41 の no-resumption。残領域: 全 n での 1/3・
   2/3 dip の窓解析、hump 領域の対角支配の全称化。証明書は j ≤ 266、
-  厳密スイープは j ≤ 600 まで。
+  厳密スイープは j ≤ 600 まで。1/3・2/3 dip の窓解析は 6 スポット
+  (n=0,1,2) で統一法則 {0, d1, d2, 1−d2, 1−d1}・一次比率
+  (1−min)/(2·max) まで前進（上記 7.）。残る全称化は (a) n ≥ 3 の
+  dip、(b) dip 近傍の全 s での窓連続性の厳密化、(c) hump 領域の
+  対角支配の全称化。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費。窓/証明書機構は K2673
   検証済みキットと等価検証済みのため、従来の検証がそのまま引き継が
   れる。
