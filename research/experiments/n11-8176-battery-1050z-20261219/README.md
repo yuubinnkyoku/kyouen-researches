@@ -1,7 +1,7 @@
-# n11 class-8176 battery (1050z, 2026-12-19): direct df-pn measurement of
-the 57 unknown cost children of class 8176 - viable_rank 37 under
-ifadopted_r6/r6w, the next unclaimed r6 fail-closed queue item after 7397
-(1030z, in flight) (long-lane)
+# n11 class-8176 battery (1050z, 2026-12-19): COMPLETE - direct df-pn
+measurement of all 57 unknown cost children of class 8176 (viable_rank 37
+under ifadopted_r6/r6w): ALL 57 LOSS(2) two-impl, NO WIN child - class
+8176 becomes a free-closure candidate under measurement adoption (long-lane)
 
 ## Epistemic state (read first)
 
@@ -47,23 +47,33 @@ ac0b3039).
   from the published 1030z 7397 kit (11abdce162) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS - checkpoint 3: 41/57 banked, all LOSS(2) two-impl)
+## Status (COMPLETE - 57/57 measured, all LOSS(2) two-impl, no WIN child)
 
-- k18cal START bracket: PASS (gate 2 passes node-exact
-  `88,0,15000000,2,2794769`; third
-  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- 41/57 keys measured, all LOSS(2) two-impl (verdict CSV 41 rows,
-  0 gate==third mismatches, 0 pair mismatches; all resolved @15M cap,
-  no INDET escalations so far). Cumulative gate-node range
-  2,162,629 .. 7,483,079; third A/B pair-identical on every key
-  (clean).
-- Two host-timeout slice kills mid-key (237387 between gate pp4 and
-  third A; 258196 between third A and B): no malformed raw lines
-  (verified), resume re-used the completed passes via the skip check
-  (disclosed; resume-safe design worked as intended).
-- Next key in flight: 276515 (worklist priority order). Battery continues in foreground slices
-  (resume-safe: per-key done markers + append-only raw transcripts;
-  every-checkpoint publication).
+- k18cal brackets: START and END both PASS (gate 2 passes node-exact
+  `88,0,15000000,2,2794769` each; third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792 each).
+  The END bracket was run manually after the final slice (known
+  2315z/2330z stop-exit gap; the last slice was host-timeout-killed
+  right after the final key's third B, before the END block).
+- 57/57 keys measured, ALL LOSS(2) two-impl (verdict CSV 57 rows,
+  0 gate==third verdict mismatches, 0 pair mismatches, 0 legal
+  mismatches). Every key resolved @15M cap - no INDET, no 30M
+  escalations. Gate-node range 1,705,994 .. 8,399,842 (mean ~3.89M);
+  third-node range 1,928,957 .. 9,628,356; third A/B pair-identical on
+  every key (clean).
+- **Outcome (projection, adoption-pending): NO WIN cost child exists in
+  the class-8176 worklist. Under measurement adoption, class 8176
+  becomes a free-closure candidate under ifadopted_r6 (all 57 children
+  LOSS), NOT excluded_now.** This is the first all-LOSS battery of the
+  u57 band (every prior u57 battery found a WIN child within 1-13
+  keys). Adjudication is the chain owner's only.
+- Three host-timeout slice kills mid-key (237387 between gate pp4 and
+  third A; 258196 between third A and B; 295040 between gate pp3 and
+  pp4) and one Koyeb remote failure between slices: no malformed raw
+  lines (verified after each), resume re-used the completed passes via
+  the skip check (disclosed; resume-safe design worked as intended).
+- Checkpoints 1 (13/57), 2 (22/57), 3 (41/57) published during the
+  run (every-checkpoint publication discipline).
 
 ## Files
 
@@ -74,7 +84,7 @@ ac0b3039).
 - `scripts/build_verdict.py` - verdict CSV builder.
 - `input/keys-8176.txt` - the 57 keys in worklist priority order.
 - `input/k18.csv`, `input/gate-*.csv` - driver-written inputs.
-- `output/costchild-verdict-8176.csv` - verdict CSV (41 rows).
+- `output/costchild-verdict-8176.csv` - verdict CSV (57 rows, final).
 - `output/raw/` - append-only raw transcripts.
 
 ## Reproduce
