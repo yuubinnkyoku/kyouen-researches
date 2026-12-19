@@ -52,16 +52,36 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd lineage), sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (checkpoint 2 - battery in progress, 15/57 done, all LOSS(2))
+## Status (checkpoint 3 - battery in progress, 23/57 done, all LOSS(2))
 
-- k18cal START bracket: PASS (both pins byte-exact).
-- 15/57 keys measured, all LOSS(2) two-impl (verdict CSV 15 rows, 0
+- k18cal START bracket: PASS (both pins byte-exact). Resume bracket
+  (1700z session, post env-reset): PASS (`raw-k18cal-resume-1700z.txt`;
+  gate pin `88,0,15000000,2,2794769` node-exact on both passes, third
+  pin `third,k18cal,5,88,88,2,3206199,1825665` byte-exact,
+  ttOverwrites=66792).
+- 23/57 keys measured, all LOSS(2) two-impl (verdict CSV 23 rows, 0
   gate==third mismatches, 0 pair mismatches; all resolved @15M cap so
   far): the 2 dual-service keys (799516 LOSS(2) - serves 25487+26060;
   **534523 LOSS(2) - same-session node-exact cross-check vs the 1245z
   15831 kit PASS: gate @2,100,457 / third @2,368,698 both exact**),
-  then 816236, 773011, 775823, 778632, 781340, 783988, 786441, 788842,
-  791095, 793299, 795514, 801480, 803421 - all LOSS(2).
+  then 450281, 816236, 773011, 775823, 778632, 781340, 783988,
+  786441, 788842, 791095, 793299, 795514, 801480, 803421, 804979,
+  806161, 807886, 809586, 811142, 815408, 722488 - all LOSS(2).
+- **Checkpoint-2 README list slip (disclosed in the 1700z resume
+  claim, commit 5a591636)**: the checkpoint-2 status list named
+  803421 among the 15 done keys, but at that point 803421 was
+  mid-flight (pp1/pp2 only, no done marker) and 450281 was the
+  omitted 15th; the append-only raw transcripts and the verdict CSV
+  are authoritative. 803421 is now fully measured (LOSS(2) two-impl,
+  this checkpoint) and 450281 is restored to the list.
+- **1700z resume session**: kit re-staged from the published
+  checkpoint-2 state (MANIFEST sha256 ALL-VERIFIED byte-exact before
+  any measurement), then 8 keys measured: 803421 (pp3/pp4 + third
+  A/B completed the mid-flight key), 804979, 806161, 807886, 809586,
+  811142, 815408, 722488 - all LOSS(2) two-impl @15M. One background
+  driver launch was killed by the sandbox process-group cleanup
+  before any pass completed (disclosed; zero effect - the resume-safe
+  skip grep found no partial rows and re-ran the pass cleanly).
 - **Environment reset disclosure (~13:21Z, post checkpoint 1)**: the
   sandbox execution host failed (Koyeb remote) and the local work dir
   was lost. Re-staged from the published checkpoint-1 kit (engine sha
@@ -73,9 +93,10 @@ Claim pushed before the battery:
   independent confirmation of the resume-safe protocol (cf. 1910z,
   0648z, 1030z sessions); every-checkpoint publication again meant zero
   loss of published measurements.
-- Legal probes 15/15 derived == expected.
-- Next key in flight: 804979. Checkpoint published per the
-  every-slice-batch discipline; the battery continues from this state.
+- Legal probes 23/23 derived == expected.
+- Next key in flight: 49538. 34 keys remain. Checkpoint published per
+  the every-slice-batch discipline; the battery continues from this
+  state.
 
 ## Files
 
