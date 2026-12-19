@@ -109,3 +109,38 @@ remain; next unmeasured in priority order: 228687 (in progress), then
 under ifadopted_r6. Any WIN -> excluded_now (stop-at-first-WIN halt).
 **11x11 empty board: UNKNOWN (unchanged).** Verdicts NOT consumed; all rows
 adoption-pending; WIN/LOSS adjudication chain-owner only.
+
+## Resume snapshot 3 (0050z, 2026-12-19): 20/56 banked, still 0 WIN children
+
+Eight more keys measured this snapshot (gate 4/4 fresh-cold node-exact at
+the resolving cap each; third A/B pair-identical each; nodes gate/third):
+
+- 228687 5764607591753712640:65536 legal 89 — 15M 4/4 INDET at cap ->
+  30M 4/4 LOSS @22,772,300 / third @27,012,156 (the second INDET
+  escalation of this battery, after 318884)
+- 320745 5764607591753713664:65536 legal 101 @4,225,637 / @4,921,789
+- 320714 5764607591753715712:65536 legal 96 @4,528,670 / @5,196,750
+- 320692 5764607591753719808:65536 legal 103 @4,131,985 / @4,789,314
+- 315217 5764607591753744384:65536 legal 100 @4,374,778 / @5,083,327
+- 312699 5764607591753777152:65536 legal 97 @4,826,470 / @5,569,048
+- 305035 5764607591753842688:65536 legal 98 @4,877,596 / @5,620,402
+- 294152 5764607591753973760:65536 legal 90 @5,175,461 / @6,031,681
+
+All LOSS(2) two-impl. All legal probes matched the worklist legal
+(fail-closed, 0 mismatches). The verdict CSV was regenerated mechanically
+from the raw transcripts (awk over raw-gate-passes.txt + raw-third.txt;
+the 10 published 2130z rows reproduce byte-identically, 20 rows total).
+Third rows were re-checked for runlimit:cap at the resolving cap per the
+17061 protocol note: none hit the cap (228687's third resolved clean at
+30M).
+
+Mid-key state published (resume-safe, disclosed): key 280490
+(5764607591754235904:65536, legal 103) has gate pp1 @15M LOSS @4,372,007;
+pp2-pp4 and the third pair remain.
+
+Bank status: **20/56 banked, 0 WIN children so far**. 36 unknown keys
+remain; next unmeasured in priority order: 280490 (in progress), then
+234162. If all 56 keys measure LOSS, 9211 becomes a free-closure
+candidate under ifadopted_r6. Any WIN -> excluded_now (stop-at-first-WIN
+halt). **11x11 empty board: UNKNOWN (unchanged).** Verdicts NOT consumed;
+all rows adoption-pending; WIN/LOSS adjudication chain-owner only.
