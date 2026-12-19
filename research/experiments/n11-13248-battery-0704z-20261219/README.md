@@ -1,7 +1,7 @@
-# n11 class-13248 battery (0704z, 2026-12-19): direct df-pn measurement of
+# n11 class-13248 battery (0704z-1830z, 2026-12-19): direct df-pn measurement of
 the 57 unknown cost children of class 13248 - viable_rank 27 under
-ifadopted_r6/r6w, the next unclaimed r6 fail-closed queue item after 12359
-(0648z, in flight) and 12549 (0715z claim, in flight) (long-lane)
+ifadopted_r6/r6w - COMPLETE: 57/57 keys, all LOSS(2) two-impl, no WIN
+child (long-lane)
 
 ## Epistemic state (read first)
 
@@ -27,14 +27,18 @@ against the published u56 worklist and every other u57 row. Mean legal
 
 Claim pushed before the battery:
 `research/claims/2026-12-19-0704z-13248-battery-claim.md` (commit f0368e4).
+Resume claim (1630z session):
+`research/claims/2026-12-19-1630z-13248-resume-claim.md` (commit ccff71a8).
 
 ## Protocol (n11 lane convention, unchanged)
 
 - k18cal bracket before and after the battery; pins: gate
   `88,0,15000000,2,2794769` (2 passes node-exact), third
   `third,k18cal,5,88,88,2,3206199,1825665` (ttOverwrites=66792).
-  START bracket: PASS (both pins byte-exact, see
-  `output/raw/raw-k18cal-gate.txt`, `output/raw/raw-k18cal-third.txt`).
+  START bracket (0704z), resume bracket (1630z) and END bracket: all
+  PASS, both pins byte-exact (see `output/raw/raw-k18cal-gate.txt`,
+  `output/raw/raw-k18cal-third.txt`,
+  `output/raw/raw-k18cal-resume-1630z.txt`).
 - gate: 4 fresh-cold passes @15M node budget, node-exact on replay fields
   (legal,is_or,budget,result,nodes); 4/4 INDET -> 30M battery (4 passes).
 - third: pinned third_impl.js A/B pair at the resolving cap,
@@ -43,9 +47,10 @@ Claim pushed before the battery:
   driver, 0015z protocol note).
 - STOP_AT_WIN=1 only: halt once a key fully resolves WIN (gate 4/4
   node-exact result 1 at the resolving cap AND third A/B pair-identical).
+  **Never triggered: no WIN child exists in this battery.**
 - Engines (same pins as all prior batteries, staged from the published
   0648z 12359 kit 5ee0de3a, sha-verified in-session before any
-  measurement): jsreplay.js sha256
+  measurement, re-verified after each re-staging): jsreplay.js sha256
   845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df,
   third_impl.js sha256
   08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998.
@@ -60,28 +65,38 @@ per-key done markers + append-only raw transcripts. Per the 0625z lesson
 pushed after every slice; the next session resumes from the published raw
 state (claim continues, no re-claim needed).
 
-## Status (checkpoint 4, pushed at 40/57 keys done)
+## Status: COMPLETE (57/57 keys done, all LOSS(2) two-impl)
 
-- k18cal START: PASS (both pins byte-exact).
-- **Environment reset at 08:08Z** (sandbox reset between slices; the
-  0625z lesson materialized once more). Local state lost at 22/57;
-  last published state was checkpoint 2 (14/57, commit 7df559f5).
-  Recovery: kit re-staged from the published checkpoint 2 (55 files,
-  engine sha256 re-verified), battery resumed from the published raw
-  state. The 8 un-published keys (456502/456503/456504/456505/416118/
-  420460/424744/428950) were re-measured fresh-cold.
-- **Cross-reset node-exact reproduction** (pre-reset vs post-reset, same
-  engine pins): 456502 pp1/pp2 pre-reset @4,608,613 -> post-reset
-  pp3/pp4 @4,608,613 (resume within key); 456504 @3,546,837; 416118
-  @2,987,544 (all 4 passes); 428950 @3,868,315. All four observed
-  pre-reset node counts reproduced exactly after the reset.
-- **40/57 keys done, all LOSS(2) two-impl** (gate 4/4 fresh-cold
-  node-exact @15M + third A/B pair-identical, clean; verdict CSV 40
-  rows, 0 gate==third mismatches, 0 pair mismatches). The full
-  hi-cohort (18 keys) and 22 lo-cohort keys are all LOSS; slowest key
-  456497 @9.0M/10.6M, lo-cohort keys resolve at 2-5M nodes.
-- Key 456507 (`1152956691134808096:0`, legal 90) is next; the battery
-  continues (stop-at-first-WIN armed). No WIN child yet.
+- **57/57 keys done, all LOSS(2), all two-impl**: gate 4/4 fresh-cold
+  node-exact passes at the resolving cap (15M; key 456510 via the
+  mechanized A30/B30 30M escalation, pair-identical @16,144,379), third
+  A/B pair-identical at the same cap. Verdict CSV: 57 rows, 0 gate==third
+  verdict mismatches, 0 pair mismatches.
+- **0 WIN children** (no result=1 data row in any gate pass at any cap,
+  no third verdict 1). STOP_AT_WIN never triggered.
+- k18cal START (0704z), resume (1630z) and END brackets: all pins
+  byte-exact.
+- Session history: 0704z ran to checkpoint 4 (40/57) with one env-reset
+  recovery (disclosed in-kit; 8 keys re-measured fresh-cold, cross-reset
+  node-exact reproduction observed on 4 keys). The 1630z session resumed
+  the remaining 17 keys (claim ccff71a8), pushed checkpoints 1-3
+  (e5992aee 43/57, a4f70c90 44/57 with the 456510 heavy-key close and 2
+  disclosed mid-key host-timeout kills, 9f655de3 49/57), then hit a
+  **second environment reset at ~17:4xZ** which wiped all unpushed local
+  progress (completed keys 456485/456490/456491/360456/263276 and
+  partials of 456486/42981/156784 - recorded as lost, not as results).
+  Recovery: kit re-staged from the published checkpoint 3 (byte-length
+  and git-blob verified per file; raw-gate-passes.txt 69,936 bytes in
+  full), engine pins re-verified, remaining 8 keys measured fresh-cold
+  from the published raw state. Cross-reset within-key node-exact
+  reproduction observed on 456485 (published pre-reset pp1
+  @4,024,751 -> post-reset pp2/pp3/pp4 @4,024,751). Checkpoint 4
+  6577fd0d (51/57), then final slices to 57/57; k18cal END run by the
+  driver at completion (K18CAL_END 18:09:07Z).
+- **Projection (adoption-pending)**: with all 57 cost children LOSS(2)
+  under measurement, class 13248 becomes a **free-closure candidate**
+  under ifadopted_r6 - i.e. 13248 excluded_now IF the chain owner adopts
+  these measurements. Verdicts NOT consumed.
 
 ## Files
 
@@ -93,9 +108,9 @@ state (claim continues, no re-claim needed).
 - `input/k18.csv` - k18cal input (written by the driver).
 - `input/gate-*.csv` - per-key gate inputs (written by the driver).
 - `output/raw/` - append-only raw transcripts (gate passes, third runs,
-  legal probes, done markers, k18cal brackets).
-- `output/costchild-verdict-13248.csv` - verdict CSV (published at
-  checkpoints once >= 1 key done; rebuilt by `scripts/build_verdict.py`).
+  legal probes, done markers, k18cal brackets, resume bracket).
+- `output/costchild-verdict-13248.csv` - final verdict CSV (57 rows;
+  rebuilt by `scripts/build_verdict.py`).
 
 ## Reproduce
 
