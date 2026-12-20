@@ -404,3 +404,52 @@ finite-verified (j = 3, 5); interior-root absence after death is verified,
 not proved. k_death/k_off formulas are 2nd-order asymptotics.
 
 Files: fjepminus3.js, outputs/fjepminus3-results.txt.
+
+
+## Addendum 7 (same session): the THREE-RATIO theory — the whole ladder from one concavity lemma
+
+Every window end of every member r = j+s is 2*sqrt2*(P - Q) with an
+explicit product form, and its sign is governed by a ratio R with
+log R strictly concave and R(0) = 1. The slope at the origin alone
+determines the member's fate:
+
+    end                    ratio R                                        (log R)'(0)
+    ep+ theta_hi           sqrt2*cos((8j+4s+3)a/4)cos((4s-3)a/4-pi/4)/cos(5a/2)   (4s-3)/4
+    shared boundary        sqrt2*cos((2j+s+1)w/2)cos((s-1)w/2-pi/4)/cos(w)        (s-1)/2
+    ep- theta_lo           cos((8j+4s+5)u/4)cos((4s-5)u/4-pi/4)/                  (2s-3)/2
+                          [cos(7u/4)cos(u/4-pi/4)]
+
+Concavity (PROVED, rational bounds, clean regimes k > j + s/2 + O(1)):
+
+    (log R3)'' <= -(8j+4s+3)^2/16 - (4s-3)^2/16 + (25/4)(98/73)^2   < 0
+    (log R2)'' <= -(2j+s+1)^2/4  - (s-1)^2/4  + sec^2(pi/6)          < 0
+    (log R1)'' <= -(8j+4s+5)^2/16 - (4s-5)^2/16 + 49(1352/1231)^2/16 + 1/8 < 0
+
+(the R3 bound at s=1 is K2748's own bound -225/16 + (25/4)(98/73)^2,
+strengthened by the extra -(4s-3)^2/16 term; finite-difference minima
+-1.6e7 / -4.0e6 / -4.1e6 over j=1..30, s=1..6 — no near-zero danger.)
+
+**The s = 1 trichotomy is the slope column**: 1/4 (K2748's PROVED onset
+slope), 0 (permanence: concavity + zero slope forces R2 < 1 — the
+2cos((j+1)w)-2cos(w) identity re-derived), -1/2 (R1 < 1 always, so the
+s=1 member is NEVER ep- conditional at edge-sign level for j >= 1 —
+proved here; the j=0 flicker of addendum 6 is the degenerate boundary
+case where the shared end is identically 0). For s >= 2 all three
+slopes are positive: each end value crosses zero AT MOST once (PROVED,
+clean regime), so every member's lifetime is a union of at most
+[few] intervals cut by three single crossings — existence of the
+crossings is by endpoint checks (finite-verified; K2748 proved the
+s=1 theta_hi existence universally).
+
+**Edge-sign criterion: 100.00%.** Conditional (grid scan, 256 points)
+agrees EXACTLY with the window-end sign test h_lo < 0 < h_hi on
+j = 1..12, s = 2..6, k <= 600, BOTH windows: 70716/70716. There are no
+interior-only roots in this universe — the ladder is FULLY determined
+by the sign pattern of three explicit one-variable functions.
+
+**Net effect on K2748's open problem** ("s >= 2 crossing uniqueness,
+universal"): advanced to at-most-one-crossing at every window end for
+every member (PROVED in the clean regime via the three concavity
+bounds), with existence reduced to per-(j,s) endpoint checks.
+
+Files: fjepminus4.js, outputs/fjepminus4-results.txt.
