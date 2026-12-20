@@ -19,3 +19,13 @@ as 2*17^2-5 = 578; the correct value is 573 (the -5 was dropped in the prose
 preregistration; the in-script formula 2*K*K-5 computed 573 and the ladder
 law 2k^2-5 holds 13/13 at k=17). C(70,5) = 12,103,014 as preregistered was
 correct (xcheck totalSubsets guard passed on all 4 spots).
+
+CORRIGENDUM (same-commit repair, task 14 push d6dc1f02): the initial publication of
+outputs/prescan32.json in commit d6dc1f02 was truncated at 560,000 bytes (the
+11th split part prescan32-part-ak, 374 bytes, was dropped from the join),
+producing invalid JSON on main. This repair republishes the complete pretty
+form: 560,374 bytes, sha256 09a52ee36ef118402f78ca4e98cdbbc0e5f77e791583ae6093b55879a8991fe9
+(identical to the sha already recorded in MANIFEST-sha256.txt and above).
+No numeric result changes; all other kit files were unaffected. Same failure
+mode as the s20 kit incident (b3cd12f6), now caused by an incomplete part list
+rather than the 64KB read cap.
