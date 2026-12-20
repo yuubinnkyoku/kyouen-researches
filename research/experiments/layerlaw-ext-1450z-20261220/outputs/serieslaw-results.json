@@ -1,0 +1,515 @@
+{
+ "meta": {
+  "desc": "second-order series law of the 6 companion crossing equations (corrected v3)",
+  "t": "t = 4k-4",
+  "window": {
+   "ep-": "theta in (pi/(4k-3), pi/(4k-4)), w=0 outer / w=1 theta0",
+   "ep+": "theta in (pi/(4k-4), pi/(4k-5)), w=0 theta0 / w=1 outer"
+  },
+  "series": "D(w) = s2*[(pi/t)A(w) + (pi*B(w)+pi^2*C(w))/t^2] + O(t^-3), exact rational A,B,C",
+  "epStatus": "[COMPUTED] finite-k numerics + machine-verified asymptotic identity; the O(t^-3) uniform bound is elementary (finite trig-Taylor), so the survival criterion is a proof modulo that routine estimate"
+ },
+ "table": [
+  {
+   "id": "eq1",
+   "window": "ep-",
+   "form": "+2g{X-2}",
+   "layer": "L1",
+   "A": [
+    0,
+    -2,
+    0
+   ],
+   "B": [
+    0,
+    0,
+    0
+   ],
+   "C": [
+    1,
+    1,
+    0
+   ],
+   "purePair": true,
+   "sumD": 6,
+   "zeroOfA": null,
+   "zeroInClosedWindow": false,
+   "survival": "survives (root in window for all tested k up to 2560)"
+  },
+  {
+   "id": "eq2",
+   "window": "ep-",
+   "form": "+g{X-4}+g{X}",
+   "layer": "L1(24)",
+   "A": [
+    -0.5,
+    -1.5,
+    0
+   ],
+   "B": [
+    0.5,
+    -0.5,
+    0
+   ],
+   "C": [
+    6.875,
+    -0.75,
+    -0.125
+   ],
+   "purePair": false,
+   "zeroOfA": -0.3333333333333333,
+   "zeroInClosedWindow": false,
+   "survival": "extinct (finite k*)"
+  },
+  {
+   "id": "eq3",
+   "window": "ep-",
+   "form": "+g{X-4}+g{X}",
+   "layer": "L2(40)",
+   "A": [
+    -1,
+    -1,
+    0
+   ],
+   "B": [
+    1,
+    -1,
+    0
+   ],
+   "C": [
+    9,
+    -3,
+    0
+   ],
+   "purePair": false,
+   "zeroOfA": -1,
+   "zeroInClosedWindow": false,
+   "survival": "extinct (finite k*)"
+  },
+  {
+   "id": "eq4",
+   "window": "ep+",
+   "form": "+2f{X-2}",
+   "layer": "L1",
+   "A": [
+    -2,
+    2,
+    0
+   ],
+   "B": [
+    0,
+    0,
+    0
+   ],
+   "C": [
+    2,
+    -1,
+    0
+   ],
+   "purePair": true,
+   "sumD": 10,
+   "zeroOfA": 1,
+   "zeroInClosedWindow": true,
+   "survival": "survives (root in window for all tested k up to 2560)"
+  },
+  {
+   "id": "eq5",
+   "window": "ep+",
+   "form": "+f{X-4}+f{X}",
+   "layer": "L1(24)",
+   "A": [
+    -2,
+    2,
+    0
+   ],
+   "B": [
+    0,
+    0,
+    0
+   ],
+   "C": [
+    6,
+    -1,
+    0
+   ],
+   "purePair": true,
+   "sumD": 10,
+   "zeroOfA": 1,
+   "zeroInClosedWindow": true,
+   "survival": "survives (root in window for all tested k up to 2560)"
+  },
+  {
+   "id": "eq6",
+   "window": "ep+",
+   "form": "+f{X-4}+f{X}",
+   "layer": "L2(40)",
+   "A": [
+    -2,
+    1.5,
+    0
+   ],
+   "B": [
+    0,
+    -0.5,
+    0
+   ],
+   "C": [
+    6,
+    1,
+    -0.125
+   ],
+   "purePair": false,
+   "zeroOfA": 1.3333333333333333,
+   "zeroInClosedWindow": false,
+   "survival": "extinct (finite k*)"
+  }
+ ],
+ "seriesCheck": {
+  "eq1": [
+   {
+    "k": 8,
+    "residual": 0.0012537476076978915
+   },
+   {
+    "k": 15,
+    "residual": 0.00016168779300472502
+   },
+   {
+    "k": 22,
+    "residual": 0.00004838547959026829
+   },
+   {
+    "k": 40,
+    "residual": 0.000007622001849304227
+   },
+   {
+    "k": 80,
+    "residual": 9.218055165780004e-7
+   },
+   {
+    "k": 160,
+    "residual": 1.1335115246424721e-7
+   }
+  ],
+  "eq2": [
+   {
+    "k": 8,
+    "residual": 0.008105584571193522
+   },
+   {
+    "k": 15,
+    "residual": 0.0010920598146933608
+   },
+   {
+    "k": 22,
+    "residual": 0.00033099859526244946
+   },
+   {
+    "k": 40,
+    "residual": 0.0000527189851627502
+   },
+   {
+    "k": 80,
+    "residual": 0.000006415361220646343
+   },
+   {
+    "k": 160,
+    "residual": 7.911996100420232e-7
+   }
+  ],
+  "eq3": [
+   {
+    "k": 8,
+    "residual": 0.008105584571193522
+   },
+   {
+    "k": 15,
+    "residual": 0.0010920598146932498
+   },
+   {
+    "k": 22,
+    "residual": 0.0003309985952626715
+   },
+   {
+    "k": 40,
+    "residual": 0.000052718985162639176
+   },
+   {
+    "k": 80,
+    "residual": 0.000006415361220424298
+   },
+   {
+    "k": 160,
+    "residual": 7.911996100420232e-7
+   }
+  ],
+  "eq4": [
+   {
+    "k": 8,
+    "residual": 0.0012943793002615084
+   },
+   {
+    "k": 15,
+    "residual": 0.00016266642801207598
+   },
+   {
+    "k": 22,
+    "residual": 0.000048449813835033106
+   },
+   {
+    "k": 40,
+    "residual": 0.000007622001848860138
+   },
+   {
+    "k": 80,
+    "residual": 9.21805516800045e-7
+   },
+   {
+    "k": 160,
+    "residual": 1.13351152020158e-7
+   }
+  ],
+  "eq5": [
+   {
+    "k": 8,
+    "residual": 0.008105584571193189
+   },
+   {
+    "k": 15,
+    "residual": 0.0010920598146929167
+   },
+   {
+    "k": 22,
+    "residual": 0.00033099859526344866
+   },
+   {
+    "k": 40,
+    "residual": 0.00005271898516186202
+   },
+   {
+    "k": 80,
+    "residual": 0.000006415361220202254
+   },
+   {
+    "k": 160,
+    "residual": 7.911996094869117e-7
+   }
+  ],
+  "eq6": [
+   {
+    "k": 8,
+    "residual": 0.009821561569068157
+   },
+   {
+    "k": 15,
+    "residual": 0.0012668334870244435
+   },
+   {
+    "k": 22,
+    "residual": 0.00037826078476658597
+   },
+   {
+    "k": 40,
+    "residual": 0.000059411064449284116
+   },
+   {
+    "k": 80,
+    "residual": 0.000007169998172277484
+   },
+   {
+    "k": 160,
+    "residual": 8.806686930518635e-7
+   }
+  ]
+ },
+ "closedForm": {
+  "eq1": {
+   "expr": "w* = pi/(2t-pi)",
+   "rows": [
+    {
+     "k": 8,
+     "exact": 0.05866659031376771,
+     "closedForm": 0.059434114860881244,
+     "err": 0.0007675245471135336
+    },
+    {
+     "k": 15,
+     "exact": 0.028653876605045987,
+     "closedForm": 0.02885943980047943,
+     "err": 0.00020556319543344262
+    },
+    {
+     "k": 22,
+     "exact": 0.018963349826883365,
+     "closedForm": 0.019056308405239492,
+     "err": 0.0000929585783561275
+    },
+    {
+     "k": 40,
+     "exact": 0.010144299824153012,
+     "closedForm": 0.010171627447609796,
+     "err": 0.00002732762345678333
+    },
+    {
+     "k": 80,
+     "exact": 0.004988999063293054,
+     "closedForm": 0.004995707486596787,
+     "err": 0.000006708423303732579
+    },
+    {
+     "k": 160,
+     "exact": 0.0024742590237239225,
+     "closedForm": 0.002475920587672088,
+     "err": 0.0000016615639481655335
+    },
+    {
+     "k": 2560,
+     "exact": 0.00015347514330226695,
+     "closedForm": 0.00015348157630824463,
+     "err": 6.43300597768506e-9
+    }
+   ]
+  },
+  "eq4": {
+   "expr": "1-w* = pi/(2t-pi)",
+   "rows": [
+    {
+     "k": 8,
+     "exact": 0.06760032184372755,
+     "closedForm": 0.059434114860881244,
+     "err": 0.008166206982846307
+    },
+    {
+     "k": 15,
+     "exact": 0.030771427311215627,
+     "closedForm": 0.02885943980047943,
+     "err": 0.0019119875107361968
+    },
+    {
+     "k": 22,
+     "exact": 0.01988745688063398,
+     "closedForm": 0.019056308405239492,
+     "err": 0.000831148475394488
+    },
+    {
+     "k": 40,
+     "exact": 0.010407712860884821,
+     "closedForm": 0.010171627447609796,
+     "err": 0.00023608541327502577
+    },
+    {
+     "k": 80,
+     "exact": 0.005052548830366099,
+     "closedForm": 0.004995707486596787,
+     "err": 0.00005684134376931268
+    },
+    {
+     "k": 160,
+     "exact": 0.002489869228096131,
+     "closedForm": 0.002475920587672088,
+     "err": 0.000013948640424042962
+    },
+    {
+     "k": 2560,
+     "exact": 0.000153535129110427,
+     "closedForm": 0.00015348157630824463,
+     "err": 5.355280218236058e-8
+    }
+   ]
+  },
+  "eq5": {
+   "expr": "1-w* = 5pi/(2t-pi)",
+   "rows": [
+    {
+     "k": 8,
+     "exact": 0.34005662148077787,
+     "closedForm": 0.29717057430440624,
+     "err": 0.04288604717637162
+    },
+    {
+     "k": 15,
+     "exact": 0.15416101165086826,
+     "closedForm": 0.14429719900239715,
+     "err": 0.00986381264847111
+    },
+    {
+     "k": 22,
+     "exact": 0.09952977229529592,
+     "closedForm": 0.09528154202619746,
+     "err": 0.0042482302690984575
+    },
+    {
+     "k": 40,
+     "exact": 0.052053241990414056,
+     "closedForm": 0.05085813723804898,
+     "err": 0.0011951047523650754
+    },
+    {
+     "k": 80,
+     "exact": 0.0252645216226679,
+     "closedForm": 0.024978537432983932,
+     "err": 0.00028598418968396946
+    },
+    {
+     "k": 160,
+     "exact": 0.012449564692714299,
+     "closedForm": 0.01237960293836044,
+     "err": 0.00006996175435385922
+    },
+    {
+     "k": 2560,
+     "exact": 0.0007676756979790866,
+     "closedForm": 0.0007674078815412232,
+     "err": 2.6781643786347176e-7
+    }
+   ]
+  }
+ },
+ "limits": {
+  "eq1": {
+   "k": 2560,
+   "wt": 1.5709715668420046,
+   "limit": "pi/2"
+  },
+  "eq4": {
+   "k": 2560,
+   "omt": 1.5715855815743307,
+   "limit": "pi/2"
+  },
+  "eq5": {
+   "k": 2560,
+   "omt": 7.857928444513931,
+   "limit": "5pi/2"
+  }
+ },
+ "extinction": [
+  {
+   "id": "eq3",
+   "kStar": 8.51050809438738,
+   "exitBoundary": "w=0 (outer)",
+   "lastIntegerPresent": 8,
+   "firstIntegerMissing": 9,
+   "rootBelowNotAbove": true
+  },
+  {
+   "id": "eq2",
+   "kStar": 12.120718791277675,
+   "exitBoundary": "w=0 (outer)",
+   "lastIntegerPresent": 12,
+   "firstIntegerMissing": 13,
+   "rootBelowNotAbove": true
+  },
+  {
+   "id": "eq6",
+   "kStar": 12.62071879127775,
+   "exitBoundary": "w=1 (outer)",
+   "lastIntegerPresent": 12,
+   "firstIntegerMissing": 13,
+   "rootBelowNotAbove": true
+  }
+ ],
+ "continuationCheck": {
+  "maxDiffIntegerK": 0,
+  "ok": true
+ }
+}
