@@ -65,14 +65,21 @@ in-flight battery.
   the first 6 keys, so the calibration claim is unchanged; the
   ordering deviation is disclosed here rather than hidden.
 
-## Status (IN PROGRESS - checkpoint 5: 34/58 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 6: 38/58 banked, all LOSS(2) two-impl)
 
-- k18cal START bracket: PASS (both pins node-exact: gate 2 passes
-  `88,0,15000000,2,2794769`, third
+- k18cal START bracket (0520z): PASS (both pins node-exact: gate 2
+  passes `88,0,15000000,2,2794769`, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792) into
   `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (run
   after the first 6 keys; see the ordering disclosure above).
-- 34 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 34
+- k18cal re-calibration (0730z resume, new environment, post-reset
+  convention tags rp1/rp2 + third2): PASS, appended to the same
+  k18cal raws - gate rp1/rp2 both `88,0,15000000,2,2794769`
+  node-exact vs the START bracket, third2
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792
+  node-exact (wall 9.78s vs 9.57s, wall excluded per convention).
+  Run BEFORE any resume measurement (correct ordering).
+- 38 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 38
   rows, 0 gate==third verdict mismatches, 0 pair mismatches; node
   counts machine-generated from the verdict CSV):
   302939 gate 4/4 @3592184 / third pair-identical @4077405;
@@ -108,14 +115,39 @@ in-flight battery.
   320152 gate 4/4 @2190892 / third pair-identical @2500620;
   320768 gate 4/4 @1167826 / third pair-identical @1310407;
   321312 gate 4/4 @3655280 / third pair-identical @4194540;
-  322628 gate 4/4 @3760840 / third pair-identical @4312071.
+  322628 gate 4/4 @3760840 / third pair-identical @4312071;
+  315089 gate 4/4 @4733894 / third pair-identical @5468441;
+  316130 gate 4/4 @1373222 / third pair-identical @1538596;
+  317087 gate 4/4 @2249278 / third pair-identical @2518555;
+  318002 gate 4/4 @4268876 / third pair-identical @5008708.
 - 0 WIN children so far. 0 legal mismatches, 0 INDET escalations.
-- Environment-reset recovery (05:45Z): the sandbox reset lost the
-  unpublished slice state after checkpoint 1 (2 slices, ~5 keys);
-  the tree was re-staged from the published checkpoint-1 kit and
-  the lost keys re-measured deterministically (identical verdicts;
-  the per-key raw rows are byte-identical to the pre-reset values
-  on every overlapping field). Disclosed per the 0300z lane lesson.
-- Next unmeasured key: 315089 per keys-9330.txt priority order.
-  Claim continues (no re-claim needed); resume from published raw
-  state.
+- 0730z resume disclosure (takeover after 0520z stall): the 0520z
+  session went quiet after checkpoint 5 (last push 3996d6c9,
+  06:37:44Z; 2.4h stall). This session re-staged the kit from
+  published main (audit-first: scripts byte-exact vs MANIFEST-sha256,
+  engine sha pins verified before any measurement), reconstructed the
+  34 per-key raw files from the published merged raws by kid-prefix
+  split (round-trip byte-exact: re-merge reproduces the published
+  merged raws exactly; the rebuilt 34-row verdict CSV is
+  sha256-identical to the published one, f9ae4033...), synthesized
+  local done markers from the published verdict rows (functional
+  skip markers only, not republished), and resumed under claim
+  c7a01805 (08:57:14Z). Pre-stall partial disclosure: the published
+  merged raws already contained 315089 gate pass pp1 (res=2 @4733894,
+  published by 0520z before the stall despite the checkpoint-5 README
+  saying "next unmeasured 315089"); the resume measured pp2-pp4 and
+  the third pair, all node-identical to that pp1. In-flight partials
+  at this checkpoint (append-only, resume via skip-grep, no done
+  marker, not verdict rows): 176220 gate pp1-pp3 (all res=2,
+  node-identical @6682946), 311213 gate pp1-pp4 (all res=2,
+  node-identical @2538364, third A in flight when the slice was
+  killed).
+- Environment note (0730z): this host has 2 CPUs (not cgroup-limited),
+  so slices run maxpar=2 within the user's modest-parallelism
+  guidance. Sandbox background processes are killed at each shell
+  call boundary (nohup does not survive), so measurement runs in
+  foreground slices with a wall budget; killed in-flight passes
+  write no rows and are simply re-run (append-only ground truth).
+- Next unmeasured: 176220 (pp4 + third pair remaining), then 311213
+  (third pair remaining), then the remaining keys in keys-9330.txt
+  priority order. Claim continues (no re-claim needed).
