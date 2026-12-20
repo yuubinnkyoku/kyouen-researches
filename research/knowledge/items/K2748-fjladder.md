@@ -51,6 +51,12 @@ artifacts:
 - path: research/experiments/fjladder-2125z-20261220/outputs/fjproof-results.txt
   role: proof-verification-output
   note: 追補③実行の出力（ALL CHECKS PASS・onset 30 点・ブラケット内 30/30・j=21..30 検証 10/10）
+- path: research/experiments/fjladder-2125z-20261220/fpepisode.js
+  role: experiment-script
+  note: 追補④: 一般 s エピソード区間の直接走査と漸近式比較（96 エピソード・k_last 予言・梯子順序・s=1 崩壊確認）
+- path: research/experiments/fjladder-2125z-20261220/outputs/fpepisode-results.txt
+  role: experiment-output
+  note: 追補④実行の出力（96 エピソード区間表・k_off ±0.6 (s=2)・k_last 8/8・j=5 梯子構造）
 ---
 
 ## 概要
@@ -132,16 +138,31 @@ h_{j+1}(θ_lo) = 2cos((j+1)w)−2cos(w)。
    θ_lo 端の主要項 (s−1)w > 0 が大 k で正に転じエピソードが終わる
    （transit の正体）。すべての ladder member の条件付き窓は
    2 つの明示的一変数関数の符号パターンで決定される。
+7. **一般 s エピソード区間の閉形式** [ASYMPTOTIC 2次・96 エピソード検証]:
+   episode = [k_on(j,s), k_off(j,s)]、
+   k_on(j,s) ~ π[(8j+4s+3)²+(4s−3)²−100]/(32(4s−3))+5/4
+   （s=1 で K2748 の onset 漸近式と代数的に同一・diff 0・2式の統一）、
+   k_off(j,s) ~ π[(j+s)²+(j+1)²−2]/(4(s−1))+1
+   （新規・s=1 で発散=永久・エピソード型/永久型の二分が1式で表現）。
+   精度: 96 エピソード直接走査（j=1..12・s=2..10）で k_off は
+   −0.3..+4.7（s=2 は j=1..20 全域で ±0.6 以内・追補②の k_last
+   330..726 を 8/8 で ±0.6 以内で予言）、k_on は +0.9..+5.8
+   （s=2: +0.9..+1.8・s=3: +1.5..+2.4 の既知の系統的ずれを再現・
+   s とともに増大=3次項）。k_on・k_off とも s について単調減少
+   ⟹ エピソードは s 降順に配列し隣接エピソード間に gap
+   （漸近領域で k_off(j,s+1) < k_on(j,s)）— 梯子+gap 構造が
+   2つの閉形式で予言される。小 k の debut cluster 領域は
+   漸近レンジ外（wave 共鳴機構が支配）。
 
 ## 未解決（次課題）
 
 - ~~θ_hi 側の単一交叉の全称化~~ [追補③で PROVED・クローズ]。
   BigInt 区間認証（K2746 permd.js 流）は冗長性確認として残る
   upgrade path（README に明記済み・証明は初等不等式のみで完結）。
-- s ≥ 2 の transit onset k_on(j, s) の閉形式の精密化（両窓端は
-  追補③の一般 s 恒等式で明示済み・残るは θ_lo 端の符号反転点
-  w_off(j,s) と θ_hi 端 onset の組み合わせによる episode 区間の
-  閉形式化・系統的ずれ +1..+2 の高次項説明）。
+- s ≥ 2 の transit onset k_on(j, s) の閉形式の精密化
+  [追補④で漸近レベル完了: k_on・k_off の2次閉形式・96 エピソード
+  検証・s=1 統一・梯子順序+gap 予言]。残るは3次項（s とともに
+  増大するずれ +1..+6 の説明）と、s ≥ 2 の交叉の一意性の全称化。
 - ep− 側の同構造（本 kit は ep+ のみ）。
 - 11×11 接続: F_j の条件付きが k → ∞ で消えないことは、
   安定化長の下界評価に使える可能性（別レーンで検討）。

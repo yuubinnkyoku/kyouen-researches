@@ -230,3 +230,41 @@ transit. Every ladder member's conditional window is now determined by the
 sign pattern of two explicit one-variable functions.
 
 Files: fjproof.js, outputs/fjproof-results.txt.
+
+
+## Addendum 4 (same session): general-s EPISODE INTERVALS (open problem 2, asymptotic level)
+
+The addendum-3 identities make both window ends of every member explicit,
+which closes the episode-interval structure at second-order asymptotic
+level. Member r = j+s is ep+-conditional iff h_lo < 0 < h_hi, so its
+episode is [k_on(j,s), k_off(j,s)] with:
+
+- k_on(j,s) (theta_hi crossing h_hi = 0):
+      k_on(j,s) ~ pi*[(8j+4s+3)^2 + (4s-3)^2 - 100] / (32*(4s-3)) + 5/4
+  At s = 1 this is ALGEBRAICALLY IDENTICAL to the K2748 onset asymptotic
+  pi*(32j^2+56j-25)/16 + 5/4 (diff 0.00e+0) — the two formulas unify.
+
+- k_off(j,s) (theta_lo crossing h_lo = 0, NEW):
+      k_off(j,s) ~ pi*[(j+s)^2 + (j+1)^2 - 2] / (4*(s-1)) + 1
+  Diverges at s = 1 (eternal linger): the episodic-vs-eternal dichotomy
+  is now a one-formula statement.
+
+Accuracy (96 scanned episodes, j = 1..12, s = 2..10, k <= 4000):
+
+- k_off offsets -0.3..+4.7; for s = 2 within +-0.6 over ALL j = 1..20.
+- k_on offsets +0.9..+5.8; the previously recorded systematic offsets
+  (s=2: +0.9..+1.8, s=3: +1.5..+2.4) are reproduced and grow with s
+  (third-order terms).
+- Retrodiction: k_off(j,2) predicts the addendum-2 last-episode ends
+  k_last = 330, 377, 428, 481, 538, 597, 660, 726 (j = 13..20) to
+  within +-0.6 (8/8).
+
+Ladder ordering: both k_on(j,s) and k_off(j,s) decrease in s, so episodes
+are ordered s-descending in k, and consecutive episodes are separated by
+gaps (k_off(j,s+1) < k_on(j,s) in the asymptotic regime) — the observed
+ladder + gap structure is now predicted by two closed forms. The small-k
+debut-cluster region (e.g. j = 5: s = 5..8 simultaneously conditional at
+k = 27..29) lies outside the asymptotic regime; there the wave-resonance
+mechanism governs, not the individual-member picture.
+
+Files: fpepisode.js, outputs/fpepisode-results.txt.
