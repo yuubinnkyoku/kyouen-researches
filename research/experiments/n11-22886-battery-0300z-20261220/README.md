@@ -58,15 +58,22 @@ measuring this key cannot disturb any in-flight battery. No
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 4: 23/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 5: 29/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS (both pins node-exact: gate 2
   passes `88,0,15000000,2,2794769`, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792)
   into `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt`.
-- 23 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV
-  23 rows, 0 gate==third mismatches, 0 pair mismatches;
+- **Post-env-reset re-calibration (04:06Z)**: sandbox reset lost the
+  unpublished slice state (6 keys re-measured deterministically,
+  identical verdicts); k18cal re-run PASS in the fresh environment
+  (gate pp3/pp4 `88,0,15000000,2,2794769` node-exact, third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792;
+  rows tagged pp3/pp4/third2 in the k18cal raws).
+- 29 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV
+  29 rows, 0 gate==third mismatches, 0 pair mismatches;
   node counts below machine-generated from the verdict CSV):
+  63434 gate 4/4 @1252122 / third pair-identical @1403601;
   458995 gate 4/4 @2079982 / third pair-identical @2361048;
   682776 gate 4/4 @2268221 / third pair-identical @2611802;
   686013 gate 4/4 @3221681 / third pair-identical @3691162;
@@ -86,10 +93,15 @@ measuring this key cannot disturb any in-flight battery. No
   728970 gate 4/4 @3322440 / third pair-identical @3764997;
   731064 gate 4/4 @3245355 / third pair-identical @3720891;
   732964 gate 4/4 @4809227 / third pair-identical @5618573;
+  738479 gate 4/4 @3662250 / third pair-identical @4175434;
+  738594 gate 4/4 @2792051 / third pair-identical @3146512;
+  738688 gate 4/4 @1437777 / third pair-identical @1607135;
+  738735 gate 4/4 @2083334 / third pair-identical @2373162;
+  738776 gate 4/4 @4302888 / third pair-identical @4943851;
   739093 gate 4/4 @4499541 / third pair-identical @5170019;
   739692 gate 4/4 @3888840 / third pair-identical @4481178;
   739694 gate 4/4 @6353064 / third pair-identical @7390131;
   739698 gate 4/4 @2498454 / third pair-identical @2867068;
-- 0 WIN children so far. Next unmeasured key: 738479 per
+- 0 WIN children so far. Next unmeasured key: 633332 per
   keys-22886.txt priority order. Claim continues (no re-claim
-  needed); resume from published raw state. 34 keys remain.
+  needed); resume from published raw state. 28 keys remain.
