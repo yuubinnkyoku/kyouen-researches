@@ -1,0 +1,46 @@
+[0] derivative FD cross-check: max|FD-analytic| ep- = 2.76e-8, ep+ = 1.44e-8
+[1] M- numeric: min h_prime over ep- window grid = 5.5971 at j=12,k=15,r=14 (bound: 2k-2j-4 >= 2)
+[2] M- bound: min(h_prime-(2k-2j-4)) = 3.5971 at j=12,k=15,r=14; component violations: 0 (expect 0)
+[3] M+ numeric: min caseA(r<=k-j-3) = 13.2140 at j=12,k=16,r=1
+    min caseB(2r*thHi<=pi/4) = 10.8215 at j=3,k=6,r=2
+    min band(other) = -19.0708 at j=12,k=15,r=14; grid pts h_prime<=0 in band: 7274
+[4] edge-sign vs root-scan (j=0..6, k<=120, all r, both windows): conditionals=1071, mismatches=82 (j=0: 82, j>=1: 0 expect 0)
+    ep+ band conditionals: 1; examples: (j=0,r=2,k=3)
+[5] ordering k*_off < k*_death: 30/30; floor(k*_off)==measured: 12/12; floor(k*_death)==measured: 12/12
+    j=1: k*_off=10.291 k*_death=20.912 ordOK=true
+    j=2: k*_off=19.717 k*_death=40.545 ordOK=true
+    j=3: k*_off=32.284 k*_death=66.463 ordOK=true
+    j=4: k*_off=47.992 k*_death=98.664 ordOK=true
+    j=5: k*_off=66.842 k*_death=137.148 ordOK=true
+    j=6: k*_off=88.833 k*_death=181.916 ordOK=true
+    j=7: k*_off=113.966 k*_death=232.966 ordOK=true
+    j=8: k*_off=142.241 k*_death=290.300 ordOK=true
+    j=9: k*_off=173.657 k*_death=353.918 ordOK=true
+    j=10: k*_off=208.214 k*_death=423.818 ordOK=true
+    j=11: k*_off=245.913 k*_death=500.002 ordOK=true
+    j=12: k*_off=286.754 k*_death=582.468 ordOK=true
+[6] k_ra_end Taylor: max|h-(1.5u-C2u^2-C3u^3)|/u^4 = 1.225e+4 (C2=4j^2+14j+81/8, C3=4j^2+14j+189/16)
+[7] k_ra_end: asym within +-2.5: 12/12; determination == measured: 12/12; ratio -> 2/3 (j=12: 0.6798 = observed 0.680)
+    j=1: asym=15.48 det=16 ratio_asym=0.7592 meas=16 measRatio=0.800
+    j=2: asym=29.09 det=29 ratio_asym=0.7269 meas=29 measRatio=0.725
+    j=3: asym=46.89 det=47 ratio_asym=0.7112 meas=47 measRatio=0.712
+    j=4: asym=68.88 det=69 ratio_asym=0.7019 meas=69 measRatio=0.704
+    j=5: asym=95.06 det=95 ratio_asym=0.6958 meas=95 measRatio=0.693
+    j=6: asym=125.43 det=126 ratio_asym=0.6915 meas=126 measRatio=0.696
+    j=7: asym=159.99 det=160 ratio_asym=0.6883 meas=160 measRatio=0.690
+    j=8: asym=198.74 det=199 ratio_asym=0.6858 meas=199 measRatio=0.686
+    j=9: asym=241.67 det=242 ratio_asym=0.6839 meas=242 measRatio=0.686
+    j=10: asym=288.79 det=289 ratio_asym=0.6823 meas=289 measRatio=0.683
+    j=11: asym=340.11 det=340 ratio_asym=0.6809 meas=340 measRatio=0.680
+    j=12: asym=395.61 det=396 ratio_asym=0.6798 meas=396 measRatio=0.680
+    j=13: asym=455.30 det=455 ratio_asym=0.6788
+    j=14: asym=519.18 det=519 ratio_asym=0.6780
+    j=15: asym=587.25 det=587 ratio_asym=0.6773
+    j=16: asym=659.50 det=660 ratio_asym=0.6767
+    j=17: asym=735.95 det=736 ratio_asym=0.6761
+    j=18: asym=816.58 det=817 ratio_asym=0.6756
+    j=19: asym=901.41 det=902 ratio_asym=0.6751
+    j=20: asym=990.42 det=991 ratio_asym=0.6747
+[8] k_death Taylor: max|h-(u-Au^2-Du^3)|/u^4 = 1.155e+4; u^3 correction pi*D/(4A^2) max j=1..12 = 0.0252 (tiny)
+[9] extended band census (j=0..8, k<=600, r=k-c, c<=j+2): 1; examples: (j=0,r=2,k=3,c=1)
+[10] MIRROR lemma max|h_shared(k-c) - h_shared(c-1)| = 8.882e-16 (expect ~1e-15)
