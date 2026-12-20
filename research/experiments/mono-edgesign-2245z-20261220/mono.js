@@ -306,9 +306,7 @@ function main() {
   }
   log('[10] MIRROR lemma max|h_shared(k-c) - h_shared(c-1)| = ' + mir.toExponential(3) + ' (expect ~1e-15)');
 
-  const text = out.join('
-') + '
-';
+  const text = out.join('\n') + '\n';
   if (typeof require === 'function') {
     try {
       const fs = require('fs');
@@ -317,12 +315,10 @@ function main() {
       fs.mkdirSync(dir, { recursive: true });
       fs.writeFileSync(path.join(dir, 'mono-results.txt'), text, 'utf8');
       process.stdout.write(text);
-      process.stdout.write('[fs] wrote outputs/mono-results.txt (' + text.length + ' bytes)
-');
+      process.stdout.write('[fs] wrote outputs/mono-results.txt (' + text.length + ' bytes)\n');
     } catch (e) {
       process.stdout.write(text);
-      process.stdout.write('[fs] write failed: ' + e.message + '
-');
+      process.stdout.write('[fs] write failed: ' + e.message + '\n');
     }
   } else {
     return text;
