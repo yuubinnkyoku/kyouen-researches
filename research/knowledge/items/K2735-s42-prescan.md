@@ -47,6 +47,9 @@ relations:
 - type: related
   target: K2722
   note: 同一形式 dual-window 谷間形式の系列拡張 (k=20 −f6+g30 → k=21 −f6+g32 → k=22 −f6+g34 = g_{2K−10} で 3 点連続・ただし ep− dual は k=22 で消滅し非対称化)
+- type: related
+  target: K2736
+  note: 単原子達成則の達成側が K2736 (RUNG-WITNESS 定理) で全称証明された (各形式 6 witness・窓パターンは象限符号則から導出)。「k=20 ep+ 窓内遷移」の正体は K2736 系 2 で窓境界 cot(π/76) と判明 (387/16 は ep− 側 spot・窓ラベルの誤り)。n = k の正確性・below 分類は本項の有限列挙のまま
 artifacts:
 - path: research/experiments/s42-prescan-1355z-20261220/prescan42.js
   role: verification-script
@@ -203,9 +206,29 @@ prescan42.js を adapt.js で再生成 (同一 diff) し全 77 spot を再実行
 ## エピステミック状態
 
 [COMPUTED] (77 spot・k=22 有限 + 単原子則は k=6..23 有限 probe (18 連続 ladder 点))。
-MIN-FAMILY 全称化・単原子達成則全称化は [CONJECTURED]
-(k=20 ep+ 窓内遷移のグリッド外挙動は未探査・B 制限なし probe で
-次回以降の課題)。atlas k=22 行の out-of-sample 検証は k=23..30 の
+MIN-FAMILY 全称化は [CONJECTURED]。単原子達成則は達成側が
+K2736 (RUNG-WITNESS 定理) で全称証明済み (各形式 6 witness)・n = k の
+正確性と below 分類は有限列挙のまま。「k=20 ep+ 窓内遷移」は K2736
+系 2 で窓境界 cot(π/76) = 24.177770864938772 と判明 (窓ラベルの誤り・
+387/16 は ep− 側 spot)。atlas k=22 行の out-of-sample 検証は k=23..30 の
 atlas 予測の信頼性を高めるが atlas 自体は [COMPUTED]/[CONJECTURED]
 のまま。11×11 空盤 UNKNOWN (不変)。verdicts 不消費。
 check.py/build.py 未実施 (repo checkout なし・慣例開示)。
+
+
+## 追記 (1355z 第 3 タスク・K2736 による解決)
+
+出版後の同一セッション第 3 タスクで、本項の未解決事項「k=20 ep+
+窓内遷移の正体」が解決され、単原子達成則の達成側が全称証明された
+(K2736・kit research/experiments/rung-witness-1355z-20261220/)。
+
+- witness の正体: 各 rung r の 6 点集合 {両極} ∪ rung_r の 6 個の
+  5 点部分集合がすべて同一値 box5 = 2·M_r を達成 (drop 不変性)。
+  ep− では r ≤ k−1 → +2g_{2r}・r = k → +2f_{2k}、ep+ では
+  r ≤ k−2 → +2g_{2r}・r = k−1, k → +2f。+2g38 の witness は
+  S_19 の 6 subset すべて。
+- t* の正体: 窓境界 cot(π/76) = 24.177770864938772 (観測 bracket
+  (24.177768, 24.177772) 内・prescan38-remote.json の ep+ tRange
+  上端と厳密一致)。「窓内遷移」ではなく r = k−1 の象限境界。
+  387/16 (t = 24.1875) は ep− 側 spot であり「ep+ の G 層」は
+  窓ラベルの誤り。
