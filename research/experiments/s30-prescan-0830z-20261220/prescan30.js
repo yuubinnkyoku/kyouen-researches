@@ -248,7 +248,7 @@ function main() {
       famACore: ['+g6+f26', '+g24+f26'], // K2718 core law probe (g24 = g_{2K-8})
     };
     out.windows[wname] = {
-      tRange: [w.lo, w.hi], boxq0: wname === 'epminus' ? '+g2+g30' : '+f30+g30',
+      tRange: [w.lo, w.hi], boxq0: wname === 'epminus' ? '+g2+g32' : '+f32+g32',
       spots: spots.length,
       perSpot: per.map(r => ({
         A: r.A, B: r.B, t: r.t, rank: r.rank, q0count: r.q0count,
