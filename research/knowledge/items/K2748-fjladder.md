@@ -23,6 +23,9 @@ relations:
 - type: depends_on
   target: K2701
   note: 形式宇宙と命名規約（F_j = {+g_{2r}+f_{2k−4−2j}}・ep+ 窓と box の定義）
+- type: related
+  target: K2747
+  note: cond-migration 三分類の完成形: 通過型 (famB・K2747 PROVED)・永久型 (famD/famC・K2746 PROVED)・境界型/onset+永久型 (F_j s=1・K2748 PROVED) の3型がそれぞれ全称確定済み実例として揃った。全形式宇宙の3型分類は未解決（各型の実例確定のみ）
 artifacts:
 - path: research/experiments/fjladder-2125z-20261220/README.md
   role: writeup
