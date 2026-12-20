@@ -1,0 +1,15 @@
+prescan26.js run1 vs run2 (NSPOTS=999, elapsedMs excluded): BYTE-EQUAL
+stripped-form sha256 (both runs identical): 9d4d380c7378300ee99c09945eab31a1dd2536c3c8e4c447077f0ce2a4627b1a (234,878 bytes)
+raw run1 compact sha256 (incl. elapsedMs): c38b80f6c70eb9ce8a408cabc5170be4c6dbb15bfc809cc0004cab632f1479e3
+raw run2 compact sha256 (incl. elapsedMs): ea0b0c196dc26b76c247888fc3a496ba7fdae067e5ed9cf1c819baf489278c76
+(raw files differ only in perSpot.elapsedMs; stripped comparison removes that
+field and is byte-identical across all 84 spots and all aggregate fields)
+published outputs/prescan26.json = pretty-printed rendering (JSON.stringify indent 1) of run1.
+semantic equality compact vs pretty verified (JSON round-trip equality true).
+pretty-form sha256: a80e052bd72da88358a8ed374b181fcd73a415c8e6f4507ad28ada120ee38278 (383,862 bytes)
+outputs/xcheck26.json sha256: 6dd8bd44eff0913a18de589e6f4bd44c832400e2816e5ee5c8d5c2dcf54bff60
+note: pretty form published from the start (compact exceeds the 64KB file-read
+cap; s20 kit corrigendum b3cd12f6 practice). Kit scripts derived verbatim from
+the published s24-prescan kit scripts with the k=14 parameter edits (windows,
+atom indices, universe size, predictions incl. the K2718 migration probes,
+xcheck spots) disclosed in the kit README.
