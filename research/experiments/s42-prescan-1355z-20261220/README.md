@@ -123,6 +123,11 @@ bit 一致** (stripped merged-output sha256
    - 出版 outputs/prescan4x.json の perSpot は singleIdents 先頭 8 個
      しか持たないため、本則の全リスト確認には同梱の singleprobe.js
      を使う (outputs/singleprobe-1355z.json に実行記録)。
+   - **出版後 sweep (ladder-run.js・outputs/singleprobe-ladder-1355z.json)**:
+     本則は **k=6..23 (18 連続 ladder 点)・両窓・38+16 probe で違反 0**
+     に拡大確認済み (ep− 常に G・ep+ 常に F・n=k・+2f_{2k} 常達成)。
+     k=17..19 ep+ hi 境界近傍 (0.004 以内) に G 層なし — k=20 の G 層は
+     異常に厚い。**k=23 は事前登録予測** (ep− G・ep+ F・n=23・+2f46)。
 9. **事前登録予測との突合**: s40 log レジューム + 1355z claim +
    K2728 atlas k=22 行の全項目が的中 (famG 復帰・famE3 デビュー・
    −f6+g34 谷間 3 点目・famE ep+ 空洞 3 点目・always +49/+49 も

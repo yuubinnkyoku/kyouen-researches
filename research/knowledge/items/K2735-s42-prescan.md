@@ -1,6 +1,6 @@
 ---
 id: K2735
-title: "有限計算 S42-PRESCAN (s=42 両窓の q0 rank prescan + MIN-FAMILY 全窓検証 + 単原子達成則) [COMPUTED]: 90 点盤 (k=22) の C(90,5)=43,949,268 部分集合を両窓全既約有理 spot B<=20 (ep− 35 / ep+ 42・計 77 spot・33 億 8409 万評価) で BigInt 完全列挙 (SPOTSLICE/MERGE 分割実行モード・kit README 開示)。box_q0 pin (K2685 QG): ep− (t∈(cot(π/84),cot(π/85))) = +g2+g44、ep+ (t∈(cot(π/83),cot(π/84))) = +f44+g44 = 2Im(z^44)。q0count = 5322 (ep−・35/35) = 4·C(21,3)+2 / 2 (ep+・42/42) は窓内定数で k-ladder 第 18 点を全窓で確定。達成 distinct 値 = 963 = 2k²−5・963 形式が全 77 spot 不変 (4140 形式宇宙 (45 原子) で universeMiss 0・12 点目の拡張検証)。**MIN-FAMILY (K2714 R2) の全窓検証**: 全 77 spot で大域最小はちょうど 4 subset・ep− = −f40+f44・ep+ = +g40−g44・形式一意 (k=6..22 で不変・17 点)。**K2728 FAMDEBUT atlas k=22 行の out-of-sample 検証成立 (本項の中心的価値・2 点目)**: 条件付き 15 形式の形式名・below 数 (ep− 33/32/32/30/29/27/24/17/1・ep+ 35/30/29/29/27/9)・always 530/524・never 424/433・q0count・distinct・MIN-FAMILY が全件一致 — atom レベル below 分類 (約 1/1000 コスト) が 77 spot 全列挙を全数再現、atlas の k=23..30 予測の信頼性を外的検証で裏付け。**新規構造 7 件**: (1) **famE3 デビュー**: f_{2K−12} rung の条件付き形式は k=8..21 で一度も存在せず k=22 ep+ {+g20+f32 29/42, +g22+f32 30/42} が初出現 (atlas 予測どおり・watch 決着)。 (2) **famG 復帰の正体は always からの降格**: k=21 で「条件付き欠席」だった −f8+gX は k=20 で always に昇格しており k=22 で always → 条件付きに降格 (ep− {−f8+g12 32/35, −f8+g30 30/35}・ep+ −f8+g30 35/42 谷間)。always 喪失リストは famG 3 形 + −f6+g34 + (−f2+g38, −f4+g36) など構造情報が濃い。 (3) **−f6+g_{2K−10} 谷間 3 点連続かつ非対称化**: ep+ −f6+g34 9/42 谷間 (k=20 g30・k=21 g32 に続き 3 点目) だが k=21 にあった ep− 側 dual が k=22 で消滅。 (4) **famE ep+ 空洞 3 点連続** (f36 = f_{2K−8} の ep+ 条件付きなし)。 (5) **同時 cross +2 ジャンプ 4 点連続 (ep−)**: +g30+f34 と −f8+g12 が同一 bracket (26.7368, 26.75) で同時 cross・533 不現 (k=19/20/21/22)。**ep+ でも初の同時 +2**: +g20+f32 と +g4+f38 が同一 bracket (26.5, 26.5263) で同時 enter・529 不現。 (6) **always 増分 +49/+49** (ep− 481→530・ep+ 475→524・k=20→21 の +50/+50 から減速): 内訳 ep− +58 (新原子 f44/g44 系 38 + 昇格 20) − 喪失 9・ep+ +61 (38 + 23) − 喪失 12・新原子系 38 形は両窓で同数。 (7) **単原子達成則 (新規・singleprobe.js)**: 達成単原子形式 (±2 系のみ・各 spot ちょうど k 個) は ep− = {+2g_2r : r=1..k−1} ∪ {+2f_2k} (一様)、ep+ = {+2g_2r : r=1..k−2} ∪ {+2f_2k, +2f_2k−2} (k=21,22 一様) の閉形式 (k=20..22・窓端/中間 16 spot で確認)。**k=20 ep+ のみ窓内遷移**: t* ∈ (24.177768, 24.177772) で +2g38 ↔ +2f38 が入れ替わり (17 分割 probe・グリッド上単調)、B<=20 spot 格子は (24.176471, 24.1875) に spot を持たず出版済み s38 prescan は原理的にこの遷移を見えない (singleprobe.js は B 制限なし・コストは k のみ依存)。ep− 条件付き 9 (系列 1/1/4/7/4/4/7/10/6/4/4/8/10/7/9): すべて高 t 側・t 単調 (famD +f42+1 29/35・famE {+g8+f36 27/35, +g34+f36 24/35}・famE2 {+g12+f34 33/35, +g14+f34 1/35 (最終 spot のみの新規 1/35 形), +g30+f34 32/35}・famF −f6+g8 17/35・famG 2 形)。ep+ 条件付き 6 (系列 4→8→7→5→5→6): famE3 2 形・famA +g4+f38 29/42・famC +g42+1 27/42 谷間・famF −f6+g34 9/42 谷間・famG −f8+g30 35/42 谷間・**トリプル谷間 rank 形 528→527→528→530→529→528** (k=21 ダブルハンプから発展)。famA g6 コア no-return 確認。独立実装 xcheck 4 spot (ep− 294/11・188/7、ep+ 449/17・186/7) exact 一致・決定性 2 回 stripped byte 一致 (stripped merged-output sha256 3abef5c8…・実行環境リセットを跨いで同一 sha で再現)"
+title: "有限計算 S42-PRESCAN (s=42 両窓の q0 rank prescan + MIN-FAMILY 全窓検証 + 単原子達成則) [COMPUTED]: 90 点盤 (k=22) の C(90,5)=43,949,268 部分集合を両窓全既約有理 spot B<=20 (ep− 35 / ep+ 42・計 77 spot・33 億 8409 万評価) で BigInt 完全列挙 (SPOTSLICE/MERGE 分割実行モード・kit README 開示)。box_q0 pin (K2685 QG): ep− (t∈(cot(π/84),cot(π/85))) = +g2+g44、ep+ (t∈(cot(π/83),cot(π/84))) = +f44+g44 = 2Im(z^44)。q0count = 5322 (ep−・35/35) = 4·C(21,3)+2 / 2 (ep+・42/42) は窓内定数で k-ladder 第 18 点を全窓で確定。達成 distinct 値 = 963 = 2k²−5・963 形式が全 77 spot 不変 (4140 形式宇宙 (45 原子) で universeMiss 0・12 点目の拡張検証)。**MIN-FAMILY (K2714 R2) の全窓検証**: 全 77 spot で大域最小はちょうど 4 subset・ep− = −f40+f44・ep+ = +g40−g44・形式一意 (k=6..22 で不変・17 点)。**K2728 FAMDEBUT atlas k=22 行の out-of-sample 検証成立 (本項の中心的価値・2 点目)**: 条件付き 15 形式の形式名・below 数 (ep− 33/32/32/30/29/27/24/17/1・ep+ 35/30/29/29/27/9)・always 530/524・never 424/433・q0count・distinct・MIN-FAMILY が全件一致 — atom レベル below 分類 (約 1/1000 コスト) が 77 spot 全列挙を全数再現、atlas の k=23..30 予測の信頼性を外的検証で裏付け。**新規構造 7 件**: (1) **famE3 デビュー**: f_{2K−12} rung の条件付き形式は k=8..21 で一度も存在せず k=22 ep+ {+g20+f32 29/42, +g22+f32 30/42} が初出現 (atlas 予測どおり・watch 決着)。 (2) **famG 復帰の正体は always からの降格**: k=21 で「条件付き欠席」だった −f8+gX は k=20 で always に昇格しており k=22 で always → 条件付きに降格 (ep− {−f8+g12 32/35, −f8+g30 30/35}・ep+ −f8+g30 35/42 谷間)。always 喪失リストは famG 3 形 + −f6+g34 + (−f2+g38, −f4+g36) など構造情報が濃い。 (3) **−f6+g_{2K−10} 谷間 3 点連続かつ非対称化**: ep+ −f6+g34 9/42 谷間 (k=20 g30・k=21 g32 に続き 3 点目) だが k=21 にあった ep− 側 dual が k=22 で消滅。 (4) **famE ep+ 空洞 3 点連続** (f36 = f_{2K−8} の ep+ 条件付きなし)。 (5) **同時 cross +2 ジャンプ 4 点連続 (ep−)**: +g30+f34 と −f8+g12 が同一 bracket (26.7368, 26.75) で同時 cross・533 不現 (k=19/20/21/22)。**ep+ でも初の同時 +2**: +g20+f32 と +g4+f38 が同一 bracket (26.5, 26.5263) で同時 enter・529 不現。 (6) **always 増分 +49/+49** (ep− 481→530・ep+ 475→524・k=20→21 の +50/+50 から減速): 内訳 ep− +58 (新原子 f44/g44 系 38 + 昇格 20) − 喪失 9・ep+ +61 (38 + 23) − 喪失 12・新原子系 38 形は両窓で同数。 (7) **単原子達成則 (新規・singleprobe.js)**: 達成単原子形式 (±2 系のみ・各 spot ちょうど k 個) は ep− = {+2g_2r : r=1..k−1} ∪ {+2f_2k} (一様)、ep+ = {+2g_2r : r=1..k−2} ∪ {+2f_2k, +2f_2k−2} (k=21,22 一様) の閉形式 (出版後 sweep で **k=6..23・18 連続 ladder 点** (窓端/中間 54 probe・違反 0) に拡大)。**k=20 ep+ のみ窓内遷移**: t* ∈ (24.177768, 24.177772) で +2g38 ↔ +2f38 が入れ替わり (17 分割 probe・グリッド上単調)、B<=20 spot 格子は (24.176471, 24.1875) に spot を持たず出版済み s38 prescan は原理的にこの遷移を見えない (singleprobe.js は B 制限なし・コストは k のみ依存)。ep− 条件付き 9 (系列 1/1/4/7/4/4/7/10/6/4/4/8/10/7/9): すべて高 t 側・t 単調 (famD +f42+1 29/35・famE {+g8+f36 27/35, +g34+f36 24/35}・famE2 {+g12+f34 33/35, +g14+f34 1/35 (最終 spot のみの新規 1/35 形), +g30+f34 32/35}・famF −f6+g8 17/35・famG 2 形)。ep+ 条件付き 6 (系列 4→8→7→5→5→6): famE3 2 形・famA +g4+f38 29/42・famC +g42+1 27/42 谷間・famF −f6+g34 9/42 谷間・famG −f8+g30 35/42 谷間・**トリプル谷間 rank 形 528→527→528→530→529→528** (k=21 ダブルハンプから発展)。famA g6 コア no-return 確認。独立実装 xcheck 4 spot (ep− 294/11・188/7、ep+ 449/17・186/7) exact 一致・決定性 2 回 stripped byte 一致 (stripped merged-output sha256 3abef5c8…・実行環境リセットを跨いで同一 sha で再現)"
 kind: computation
 status: computed
 aliases: []
@@ -60,6 +60,12 @@ artifacts:
 - path: research/experiments/s42-prescan-1355z-20261220/singleprobe-run.js
   role: support-script
   note: singleprobe 一括ドライバ (SECTION=spots|bisect)・outputs/singleprobe-1355z.json の生成
+- path: research/experiments/s42-prescan-1355z-20261220/ladder-run.js
+  role: support-script
+  note: 単原子達成則の k=6..23 sweep ドライバ (出版後実施・38 probe・違反 0)。k=23 4 probe は s44 prescan (k-ladder 第 19 点) への事前登録予測
+- path: research/experiments/s42-prescan-1355z-20261220/outputs/singleprobe-ladder-1355z.json
+  role: verification-output
+  note: k=6..23 sweep の実行記録 (38 probe・ep- G / ep+ F・n=k・+2f_2k 常達成・違反 0。k=17..19 ep+ hi-near probe (境界 0.004 以内) では G 層なし — k=20 の G 層は異常に厚い)
 - path: research/experiments/s42-prescan-1355z-20261220/adapt.js
   role: support-script
   note: prescan40.js → prescan42.js 変換スクリプト (occurrence-count assert 付き・ヘッダ書き換え込み)。再現性の開示
@@ -96,7 +102,7 @@ s = 42 (k = 22)。盤面 model_points(22,A,B) の 90 点、
 C(90,5) = 43,949,268 部分集合。両窓の全既約有理 spot B ≤ 20
 (ep− 35 / ep+ 42・計 77 spot・3,384,092,636 box 評価) での完全列挙による
 **有限計算** ([COMPUTED])。全称主張は含まない。単原子達成則は
-k=20..22 の有限 probe ([COMPUTED]・全称化は [CONJECTURED])。
+k=6..23 の有限 probe ([COMPUTED]・全称化は [CONJECTURED])。
 
 ## 設定
 
@@ -196,7 +202,7 @@ prescan42.js を adapt.js で再生成 (同一 diff) し全 77 spot を再実行
 
 ## エピステミック状態
 
-[COMPUTED] (77 spot・k=22 有限 + 単原子則は k=20..22 有限 probe)。
+[COMPUTED] (77 spot・k=22 有限 + 単原子則は k=6..23 有限 probe (18 連続 ladder 点))。
 MIN-FAMILY 全称化・単原子達成則全称化は [CONJECTURED]
 (k=20 ep+ 窓内遷移のグリッド外挙動は未探査・B 制限なし probe で
 次回以降の課題)。atlas k=22 行の out-of-sample 検証は k=23..30 の
