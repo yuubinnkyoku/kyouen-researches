@@ -171,3 +171,18 @@ k=17 パラメータ編集版 (編集箇所は kit README に開示)。
 フェーズ終了 (k=14..16)・rank 非単調は恒常的でない (k=13..16 のみ)。
 11×11 空盤 UNKNOWN (不変)。verdicts 不消費。check.py/build.py 未実施
 (repo checkout なし・慣例開示)。
+
+## 追記 (2026-12-20 1920z セッション・kit ラベル誤記の開示と訂正)
+
+本項出版後の 1920z セッションで、kit の outputs/prescan32.json の
+`windows.epminus.boxq0`・`windows.epplus.boxq0` **ラベル文字列が誤記**
+(`+g2+g30` / `+f30+g30`・正しくは `+g2+g34` / `+f34+g34`) であることを
+発見し、訂正版を出版した (kit README「訂正・開示」参照)。
+**本項の全結果は影響を受けない**: 誤記は prescan32.js レポート部の
+ラベル 1 行のみで、計算は最初から正しい QG pin (boxq0Form
+{i:1,j:33} / {i:32,j:33} = +g2+g34 / +f34+g34) を使用していた。
+修正版での全 86 spot 再実行が出版済み JSON と **boxq0 ラベル 2 件 +
+elapsedMs 85 件以外の全フィールドで完全一致** (below/rank/q0count/
+min/achieved 系の全数値が再現) したことで、計算の正しさも独立に
+確認された。本項本文の記述 (ep− = +g2+g34・ep+ = +f34+g34 =
+2Im(z^34)) が正しい。

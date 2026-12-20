@@ -112,3 +112,24 @@ node xcheck32.js               # 独立実装 4 spot 再計算
 - `outputs/prescan32.json` (pretty 形で出版)
 - `outputs/xcheck32.json`・`outputs/determinism.txt`
 - `MANIFEST-sha256.txt`
+## 訂正・開示 (2026-12-20 1920z セッション・boxq0 ラベル誤記)
+
+出版済み outputs/prescan32.json の `windows.epminus.boxq0`・
+`windows.epplus.boxq0` ラベルが誤記 (`+g2+g30` / `+f30+g30`) だった
+ことを開示し、訂正版を出版した。**計算への影響はない**: prescan32.js
+の計算は最初から正しい QG pin (boxq0Form = {i:1, j:33} = +g2+g34 /
+{i:32, j:33} = +f34+g34・K2685 QG s≥6) を使用しており、誤記は
+レポート部のラベル文字列 (251 行目) のみ。k=18..21 の各 prescan
+(+g36/+g38/+g40/+g42 系) と同じ +g_{2k} 規約であり、K2724 本文の
+記述 (ep− = +g2+g34・ep+ = +f34+g34) が正しい。
+
+検証: ラベル 1 行を修正した prescan32.js を NSPOTS=999 で全 86 spot
+再実行し、出版済み JSON と全フィールドを再帰比較した結果、差分は
+**boxq0 ラベル 2 件 + elapsedMs 85 件のみ** (その他 0 件・
+below/rank/q0count/min/achieved 系の全数値が完全再現)。訂正版
+outputs/prescan32.json はこの再実行の出力 (pretty 形・出版版と
+同一フォーマット)。elapsedMs は今回の実行の値に置き換わる
+(決定性検証は elapsedMs 除き比較が慣例)。MANIFEST の
+prescan32.js・outputs/prescan32.json の sha256 を更新した。
+outputs/determinism.txt は元の 2 回実行の記録としてそのまま
+(元スクリプトの stripped sha256 9eb15fa4… の記録として有効)。
