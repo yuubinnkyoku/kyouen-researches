@@ -1,0 +1,28 @@
+prescan34.js run1 vs run2 (NSPOTS=999, elapsedMs excluded): BYTE-EQUAL
+stripped-form sha256 (both runs identical): 207d2d96412a105d5100d5d463530aae6ed136de24c34035a1c49199d76a0df4 (388,258 bytes)
+raw run1 compact sha256 (incl. elapsedMs): e20a612597188a864855839e398d6a2dc0a72adbe9502126d0816aca1b358987
+raw run2 compact sha256 (incl. elapsedMs): 22b91cc08379cec2d39740ea6d280f24a1e07d92d2a1792da2fd47214fd1d745
+(raw files differ only in perSpot.elapsedMs; stripped comparison removes that
+field and is byte-identical across all 87 spots and all aggregate fields)
+published outputs/prescan34.json = pretty-printed rendering (JSON.stringify indent 1) of run1.
+semantic equality compact vs pretty verified (JSON round-trip equality true).
+pretty-form sha256: 71f290c197839572d7336dcf0ccd88262d4a58f13b4ef56bd6e1bfb26cf2e4db (634,976 bytes)
+outputs/xcheck34.json sha256: 2b09b55e7ef6512fef89b5160e09bfc08042df3addce18fc3e80a7b34b795a8d
+note: pretty form published from the start (compact exceeds the 64KB file-read
+cap; s20 kit corrigendum b3cd12f6 practice). Kit scripts derived verbatim from
+the published s32-prescan kit scripts with the k=18 parameter edits (windows,
+atom indices, universe size, predictions incl. the famE member-turnover probes,
+the famF persistence probe, the famG conditional-debut watch and the
+post-core-break famA probes, xcheck spots) disclosed in the kit README.
+preregistration: predictions were registered in the K2724 claim Notes before
+this run (achieved 643, q0count(ep-) 2722 = 4*C(17,3)+2, q0count(ep+) 2,
+MIN-FAMILY g32-g36 / f36-f32 minCount 4, C(74,5) = 16,108,764 — all HIT with
+no arithmetic slip this time). The famE2 (f26 = f_{2K-10} family) 4-member
+simultaneous debut in ep+ conditionals and the ep+ rank re-non-monotonization
+were NOT preregistered and are reported as new structural observations.
+xcheck spot correction disclosure: the initial local xcheck34.js used ep+ spot
+238/11 (t = 21.6364), which lies above the ep+ window edge cot(pi/68) =
+21.62967 (i.e. in the ep- window); the error was caught by the script's own
+inWindow guard (allOK false, spot-not-found) and the spot was replaced with
+237/11 before publication. The published prescan34.js was unaffected (its
+spot picker uses the exact in-script window bounds).
