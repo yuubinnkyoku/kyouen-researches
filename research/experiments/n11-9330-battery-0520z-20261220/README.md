@@ -151,3 +151,47 @@ in-flight battery.
 - Next unmeasured: 176220 (pp4 + third pair remaining), then 311213
   (third pair remaining), then the remaining keys in keys-9330.txt
   priority order. Claim continues (no re-claim needed).
+
+## Status update (1100z takeover, checkpoint 7: 40/58 banked, all LOSS(2) two-impl)
+
+- 0730z second-task stall: last push ck6 09:19:40Z (38/58), ~2h
+  silence. 1100z takeover under claim
+  `research/claims/2026-12-20-1100z-9330-resume-claim.md`
+  (dc991691); the 0730z claim c7a01805 stays as the chain root.
+- Audit-first re-parse (all PASS): 132 published files fetched,
+  131 byte-exact vs MANIFEST-sha256 (the exception is the verdict
+  CSV, a CRLF-vs-LF transport artifact; content string-identical,
+  remote byte-exact CRLF per the 0300z lesson). 38 done keys
+  re-parsed from the merged raws: all LOSS(2) two-impl @15M, gate
+  4/4 node-exact, third A/B pair-identical, gate==third 38/38,
+  0 WIN, 0 INDET escalation. k18cal START pp1/pp2 + re-cal
+  rp1/rp2 and third + third2 all pin-exact.
+- MANIFEST gap repaired: input/gate-315089.csv and
+  output/raw/legal-315089.txt were listed in the published
+  MANIFEST-sha256 but absent from main (the 0730z ck6
+  markers/manifest push appears to have dropped the file contents
+  while updating the MANIFEST - the known push effects-cap failure
+  mode). Both regenerated deterministically and byte-exact vs
+  their MANIFEST sha256 entries (6d2a62a4..., a01b95b3...); the
+  315089 measurement rows were never missing (present in the
+  merged raws and the verdict CSV). Republished with this
+  checkpoint.
+- k18cal re-calibration (1100z, run BEFORE any resume
+  measurement): rp3/rp4 both `88,0,15000000,2,2794769`
+  node-exact, third3
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792,
+  appended to the k18cal raws.
+- Resume progress at this checkpoint: 176220 DONE - LOSS(2)
+  two-impl @15M (gate pp4 fresh + third A/B pair-identical
+  @7716230/4330666; the pre-stall pp1-pp3 partials from the
+  published merged raws and the fresh pp4 are node-identical
+  @6682946 across environments). 311213 DONE - LOSS(2) two-impl
+  @15M (third A/B re-run fresh after the 0730z in-flight kill;
+  pair-identical @2908723/1631167). 40/58 banked, 0 WIN, 0 legal
+  mismatch. In flight: 312543, 65200.
+- Environment note (1100z): this host's setsid-detached drivers
+  survive across shell calls, so the slice driver runs detached
+  (maxpar=2) and is polled. Per-key raw files were reconstructed
+  from the published merged raws by kid-prefix split (round-trip
+  byte-exact: merge_raw_9330.sh rebuild reproduced the published
+  merged raws exactly before the resume).
