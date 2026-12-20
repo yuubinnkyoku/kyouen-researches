@@ -39,3 +39,26 @@ K2701 (GEN-K-ATOMID)・K2685 (QG)・K2702 (prescan)・K2703/K2704 に依存。
 - 0730z task 9 (K2703/K2704) の直接の継続 (同セッション)。
 - 並走: 0740z 以降のセッションはこの claim を見たら ep+ formscan を
   skip すること。s=12 certify (別 claim OPEN) は本タスクと無関係。
+
+## Outcome (2026-12-20 0730z 実行)
+
+CLOSED。K2705 (定理 S12-EP+-FORMSCAN) + kit
+(s12-epplus-formscan-0730z-20261220) として main 反映。
+
+- **K2704 予言 完全的中**: m24div (at-t2 = cot(pi/24)) 8 形式が
+  予言の {−f2+g2, −f2+g10, −f2+f14, +g2+f10, +g2+g14, +f10+g10,
+  +f10+f14, +g10+g14} にちょうど一致 (missing 0・extras 0)。
+  **at-t0 (cot(pi/23)) 縮退は 0 形式** — K2703 と合わせ、s=12 両窓で
+  縮退は K2704 点 cot(pi/24) にちょうど 8 形式集中、他端 0。
+- **分類**: always 420 / never 58 / conditional 1 / identical 1。
+  479 形式中ちょうど 1 本 +2g12 が交差 (cross ∈ (7361541009022,
+  7361541009025)·10⁻¹²、低 t 側 below、無理点)。s=10 ep+ の +2g10
+  と平行 (+2·g_s 族)。−f2+g10 (s=10 の −f2+g8 対応) は K2704 縮退族
+  に吸収され always-below。
+- 有理一致排除: 479 形式とも開窓内有理根なし、below-somewhere 421
+  形式 88,410 ペア有理一致 0。
+- 有限突合: 158 spot (B≤40) × 480 = 75,840 exact 一致。
+  prescan always 37 ⊆ always 420、条件付き候補 0 と整合。
+  +2g12 は未達成と派生 (達成 below-set は always 37 + box で完結)。
+- 決定性 2 回 byte 一致 (timestamp 除く)。
+- 詳細は research/log/2026-12-20-s12-epplus-formscan-0730z.md。
