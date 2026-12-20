@@ -58,24 +58,34 @@ measuring this key cannot disturb any in-flight battery. No
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 7: 50/57 banked, all LOSS(2) two-impl)
+## Status (COMPLETE - all 57 keys measured, ALL LOSS(2) two-impl, 0 WIN)
 
 - k18cal START bracket: PASS (both pins node-exact: gate 2
   passes `88,0,15000000,2,2794769`, third
-  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792)
-  into `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt`.
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- k18cal END bracket (after the last key): PASS (gate pp1/pp2
+  node-exact `88,0,15000000,2,2794769`, third node-exact
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792;
+  k18cal-end.done written; no stop-first-win halt).
 - **Post-env-reset re-calibration (04:06Z)**: sandbox reset lost the
   unpublished slice state (6 keys re-measured deterministically,
   identical verdicts); k18cal re-run PASS in the fresh environment
   (gate pp3/pp4 `88,0,15000000,2,2794769` node-exact, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792;
   rows tagged pp3/pp4/third2 in the k18cal raws).
-- 50 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV
-  50 rows, 0 gate==third mismatches, 0 pair mismatches;
-  node counts below machine-generated from the verdict CSV):
+- **All 57 keys LOSS(2) two-impl @15M cap** (verdict CSV 57 rows,
+  0 gate==third verdict mismatches, 0 third pair mismatches,
+  0 legal mismatches, 0 INDET escalations to 30M - every key
+  resolved LOSS at the 15M gate cap; builder deterministic,
+  md5 039e1a568cf0598bc200d82ee5fd15e9 twice):
   63434 gate 4/4 @1252122 / third pair-identical @1403601;
+  106706 gate 4/4 @2838514 / third pair-identical @3233845;
   176021 gate 4/4 @2621984 / third pair-identical @2944936;
+  215764 gate 4/4 @2095382 / third pair-identical @2379262;
+  316125 gate 4/4 @2079982 / third pair-identical @2361048;
+  406878 gate 4/4 @4422253 / third pair-identical @5078771;
   458995 gate 4/4 @2079982 / third pair-identical @2361048;
+  486486 gate 4/4 @2078227 / third pair-identical @2356450;
   562139 gate 4/4 @4046405 / third pair-identical @4613379;
   633332 gate 4/4 @2290443 / third pair-identical @2579670;
   639853 gate 4/4 @2599407 / third pair-identical @2939708;
@@ -110,6 +120,7 @@ measuring this key cannot disturb any in-flight battery. No
   739093 gate 4/4 @4499541 / third pair-identical @5170019;
   739136 gate 4/4 @1639007 / third pair-identical @1855421;
   739198 gate 4/4 @2390847 / third pair-identical @2719466;
+  739288 gate 4/4 @4940262 / third pair-identical @5721886;
   739692 gate 4/4 @3888840 / third pair-identical @4481178;
   739693 gate 4/4 @1198312 / third pair-identical @1336682;
   739694 gate 4/4 @6353064 / third pair-identical @7390131;
@@ -123,6 +134,10 @@ measuring this key cannot disturb any in-flight battery. No
   739702 gate 4/4 @3752028 / third pair-identical @4317179;
   739703 gate 4/4 @5034125 / third pair-identical @5813316;
   739704 gate 4/4 @4114893 / third pair-identical @4759733;
-- 0 WIN children so far. Next unmeasured key: 739288 per
-  keys-22886.txt priority order. Claim continues (no re-claim
-  needed); resume from published raw state. 7 keys remain.
+  739705 gate 4/4 @1720230 / third pair-identical @1934886;
+- **0 WIN children.** Under the claimed projection semantics,
+  class 22886 becomes a free-closure candidate under ifadopted_r6
+  (adjudication chain-owner only; NOT a class-level closure by
+  this kit). The dual-service key 739093 (serving 22886 + the
+  already WIN-excluded 23426) measured LOSS(2) for 22886.
+- Gate node range: min 1198312, max 6848420.
