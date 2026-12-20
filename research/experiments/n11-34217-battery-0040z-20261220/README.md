@@ -1,1 +1,118 @@
-IyBuMTEgY2xhc3MtMzQyMTcgYmF0dGVyeSAoMDA0MHosIDIwMjYtMTItMjApOiBkaXJlY3QgZGYtcG4gbWVhc3VyZW1lbnQgb2YKdGhlIDU2IHVua25vd24gY29zdCBjaGlsZHJlbiBvZiBjbGFzcyAzNDIxNyAtIHZpYWJsZV9yYW5rIDIyIHVuZGVyCmlmYWRvcHRlZF9yNi9yNncsIGdyb3Vwc19zZXJ2ZWQgMSwgdGhlIHN0YWxsZWQgMDUxNXogY2xhaW0tb25seSBpdGVtCnJlc3RhcnRlZCBmcm9tIHNjcmF0Y2ggKG5vIHB1Ymxpc2hlZCByYXcgZXhpc3RlZCkgKGxvbmctbGFuZSkKCiMjIEVwaXN0ZW1pYyBzdGF0ZSAocmVhZCBmaXJzdCkKCi0gKioxMXgxMSBlbXB0eSBib2FyZDogVU5LTk9XTi4qKiBOb3RoaW5nIGluIHRoaXMga2l0IGNoYW5nZXMgdGhhdC4KLSAqKlZlcmRpY3RzIGFyZSBOT1QgY29uc3VtZWQuKiogRXZlcnkgcm93IGhlcmUgaXMgYWRvcHRpb24tcGVuZGluZwogIHNjcmF0Y2g7IFdJTi9MT1NTIGFkanVkaWNhdGlvbiBpcyB0aGUgY2hhaW4gb3duZXIncyBvbmx5LgotICIzNDIxNyBleGNsdWRlZF9ub3ciIHdvdWxkIGJlIGEgUFJPSkVDVElPTiBjb25kaXRpb25hbCBvbiBtZWFzdXJlbWVudAogIGFkb3B0aW9uLCBub3QgYSBjbGFzcy1sZXZlbCBjbG9zdXJlLgotIGNoZWNrLnB5IC8gYnVpbGQucHkgbm90IHJ1biAobm8gcmVwbyBjaGVja291dDsgbjExLWxhbmUgY29udmVudGlvbikuCiAgUEMgdW5yZWFjaGFibGUgKHNjaGVkdWxlZCB0YXNrKS4KCiMjIFRhcmdldCBhbmQga2V5cwoKQ2xhc3MgMzQyMTc6IHZpYWJsZV9yYW5rIDIyIHVuZGVyIGlmYWRvcHRlZF9yNi9yNncsIHVua25vd25fbm93IDU2LApncm91cHNfc2VydmVkIDEuIFRoZSAwNTE1eiBjbGFpbQooYHJlc2VhcmNoL2NsYWltcy8yMDI2LTEyLTE5LTA1MTV6LTM0MjE3LWJhdHRlcnktY2xhaW0ubWRgKSBzdGFsbGVkCmNsYWltLW9ubHk6IG5vIHJhdywgbm8ga2l0LCBubyBtZWFzdXJlbWVudCB3YXMgZXZlciBwdWJsaXNoZWQgKHNlYXJjaF9jb2RlCjAgaGl0cykuIFRoaXMgMDA0MHogc2Vzc2lvbiByZXN0YXJ0ZWQgdGhlIGJhdHRlcnkgZnJvbSBzY3JhdGNoIHVuZGVyIHRoZQpzYW1lIGNsYWltIHNlbWFudGljczsgcmVzdW1lIGNsYWltIHB1c2hlZCBiZWZvcmUgdGhlIGJhdHRlcnk6CmByZXNlYXJjaC9jbGFpbXMvMjAyNi0xMi0yMC0wMDQwei0zNDIxNy1yZXN1bWUtY2xhaW0ubWRgIChjb21taXQKMmE3MjgzYWMpLgoKS2V5czogdGhlIDU2IGNsYXNzLTM0MjE3IHJvd3Mgb2YKYG4xMS1uZXh0LWJyYWNrZXQtcjYtd29ya2xpc3QtMTcwMHotMjAyNjEyMTgvb3V0cHV0L25leHQtYnJhY2tldC1jaGlsZHJlbi1yNi11NTYuY3N2YAooc2hhMjU2IGEzMmFiODU0YzgyNi4uLiwgcmUtZmV0Y2hlZCBhbmQgc2hhLXZlcmlmaWVkIGluLXNlc3Npb24gYmVmb3JlCmV4dHJhY3Rpb24pLCAqKmFsbCA1NiBzZXJ2ZXNfY291bnQgMSoqIChubyBkdWFsLXNlcnZpY2Uga2V5cyksIHdvcmtsaXN0CnByaW9yaXRpZXMgMTcuLjEwMTQsIGxlZ2FsIG1lYW4gOTYuMSAobWluIDg0LCBtYXggMTA0KS4gMCBkdXBsaWNhdGUga2V5cwoobWFjaGluZS1jaGVja2VkIGF0IHN0YWdpbmcpLgoKIyMgUHJvdG9jb2wgKG4xMSBsYW5lIGNvbnZlbnRpb24sIHVuY2hhbmdlZCkKCi0gazE4Y2FsIGJyYWNrZXQgYmVmb3JlIGFuZCBhZnRlcjsgcGluczogZ2F0ZQogIGA4OCwwLDE1MDAwMDAwLDIsMjc5NDc2OWAgKDIgcGFzc2VzIG5vZGUtZXhhY3QpLCB0aGlyZAogIGB0aGlyZCxrMThjYWwsNSw4OCw4OCwyLDMyMDYxOTksMTgyNTY2NWAgKHR0T3ZlcndyaXRlcz02Njc5MikuCiAgU1RBUlQgYW5kIEVORCBicmFja2V0czogRU5EIHJ1biBtYW51YWxseSBhdCBoYWx0IChrbm93biAyMzE1ei8yMzMwegogIHN0b3AtZXhpdCBnYXApLgotIGdhdGU6IDQgZnJlc2gtY29sZCBwYXNzZXMgQDE1TSBub2RlIGJ1ZGdldCwgbm9kZS1leGFjdCBvbiByZXBsYXkKICBmaWVsZHM7IDQvNCBJTkRFVCAtPiAzME0gYmF0dGVyeSAoNCBwYXNzZXMpLgotIHRoaXJkOiBwaW5uZWQgdGhpcmRfaW1wbC5qcyBBL0IgcGFpciBhdCB0aGUgcmVzb2x2aW5nIGNhcCwKICBub2RlLWlkZW50aWNhbCBvbiBmaWVsZHMgMS04LDEwLSAod2FsbFMgZXhjbHVkZWQpOyB0aGlyZCBJTkRFVCBhdCB0aGUKICBnYXRlJ3MgcmVzb2x2aW5nIGNhcCAtPiBBMzAvQjMwIGVzY2FsYXRpb24gQDMwTSAobWVjaGFuaXplZCkuCi0gU1RPUF9BVF9XSU49MSBvbmx5LiBFbmdpbmVzOiBzYW1lIHBpbnMgYXMgYWxsIHByaW9yIGJhdHRlcmllcwogIChqc3JlcGxheS5qcyA4NDU4NTYxNzVkM2MuLi4sIHRoaXJkX2ltcGwuanMgMDhlYTk1OGZmNTljLi4uKSwgc3RhZ2VkCiAgZnJvbSB0aGUgcHVibGlzaGVkIDEzNDY5IGtpdCAoMTIwMHosIDIwMjYtMTItMTkpIGxpbmVhZ2UsIHNoYS12ZXJpZmllZAogIGluLXNlc3Npb24gYmVmb3JlIGFueSBtZWFzdXJlbWVudCAoYnl0ZS1leGFjdDogODQ1ODU2MTc1ZDNjNzkzYS4uLiwKICAwOGVhOTU4ZmY1OWMzMjM0Li4uIGNvbmZpcm1lZCBieSBzaGEyNTZzdW0pLgoKIyMgU3RhdHVzIChJTiBQUk9HUkVTUyAtIGNoZWNrcG9pbnQgMzogMzEvNTYgbWVhc3VyZWQsIDMxIExPU1MoMikpCgotIGsxOGNhbCBTVEFSVCBicmFja2V0ICgwMDQweik6IFBBU1MgKGdhdGUgMiBwYXNzZXMgbm9kZS1leGFjdAogIGA4OCwwLDE1MDAwMDAwLDIsMjc5NDc2OWA7IHRoaXJkCiAgYHRoaXJkLGsxOGNhbCw1LDg4LDg4LDIsMzIwNjE5OSwxODI1NjY1YCB0dE92ZXJ3cml0ZXM9NjY3OTIpLgotIEVudiByZXNldCB+MDE6NDRaIChLb3llYiByZW1vdGUgZmFpbHVyZSkgQUZURVIgY2hlY2twb2ludCAxIHdhcyBmdWxseQogIHB1Ymxpc2hlZCAoMTIvNTYgYmFua2VkLCAzOC8zOCBieXRlLWV4YWN0IGZldGNoLWJhY2spOiA4IHVucHVibGlzaGVkCiAga2V5cyBsb3N0IGxvY2FsbHksIGtpdCByZS1zdGFnZWQgdmVyYmF0aW0gZnJvbSBtYWluICgzMCByYXcgZmlsZXMsCiAgZW5naW5lIHNoYSBwaW5zIHJlLXZlcmlmaWVkIDg0NTguLi4vMDhlYS4uLiksIHBvc3QtcmVzZXQgcmVzdW1lIGsxOGNhbAogIGJyYWNrZXQgUEFTUyAoYG91dHB1dC9yYXcvcmF3LWsxOGNhbC1yZXN1bWUtMDA0MHoudHh0YDogZ2F0ZSAyIHBhc3NlcwogIG5vZGUtZXhhY3QgYDg4LDAsMTUwMDAwMDAsMiwyNzk0NzY5YCwgdGhpcmQKICBgdGhpcmQsazE4Y2FsLDUsODgsODgsMiwzMjA2MTk5LDE4MjU2NjVgIHR0T3ZlcndyaXRlcz02Njc5MikuIFRoZSA4CiAgbG9zdCBrZXlzIHdlcmUgcmUtbWVhc3VyZWQgZGV0ZXJtaW5pc3RpY2FsbHkgd2l0aCBpZGVudGljYWwgcmVzdWx0cwogIChmcmVzaC1jb2xkIHJlcHJvZHVjaWJpbGl0eSBjcm9zcy1jaGVjaywgZGlzY2xvc2VkKS4KLSAzMS81NiBrZXlzIG1lYXN1cmVkIGF0IGNoZWNrcG9pbnQgMywgKiphbGwgMzEgTE9TUygyKSB0d28taW1wbCoqCiAgKGdhdGUgNC80IGZyZXNoLWNvbGQgbm9kZS1leGFjdCBhdCB0aGUgcmVzb2x2aW5nIGNhcCArIHRoaXJkIEEvQgogIHBhaXItaWRlbnRpY2FsIExPU1MoMikpOiAzNTg3NjQsIDQ0MzczMiwgNTYyNjY3LCA2Nzk3MDcsIDcxNzc3NiwKICA3MjkxMjksIDc2OTg5OCwgODAxMzYzLCA4MDc3MzksIDgzNzY2MiwgODU5ODA0LCA4NjQyNjgsIDg4NTY0NiwKICA5MTcwODYsIDkyMDAyNCwgOTM5NjU5LCA5NDA1NjQsIDk0NTkxMywgOTUyMDY3LAogIDk1MjUwMSwgOTU1Mzk2LCA5NTU5MTEsIDk1NjI1NywgOTU2NTczLCA5NTY5MjgsIDk1NzI0NCwgOTU3NTA5LAogIDk1Nzc3NywgOTU3ODAwLCA5NTc4MDUsIDk1NzgwNi4gMCBsZWdhbCBtaXNtYXRjaGVzLCAwIGdhdGU9PXRoaXJkCiAgdmVyZGljdCBtaXNtYXRjaGVzLCAwIHBhaXIgbWlzbWF0Y2hlcy4gKioxIHRoaXJkLUlOREVULWF0LWdhdGUtY2FwCiAgZXNjYWxhdGlvbioqOiA5NTc4MDYgKGdhdGUgTE9TUygyKSBAMTMsMzA1LDI1NiBAMTVNOyB0aGlyZCBJTkRFVAogIHJ1bmxpbWl0OmNhcCBAMTVNOyBBMzAvQjMwIHBhaXItaWRlbnRpY2FsIExPU1MoMikgQDE1LDcwNSw0NDAgQDMwTTsKICA0NDA3MDkgcHJlY2VkZW50LCAxMzQ2OSBiYXR0ZXJ5KS4KLSBWZXJkaWN0IENTVjogMzEgcm93cyAoYG91dHB1dC9jb3N0Y2hpbGQtdmVyZGljdC0zNDIxNy5jc3ZgKS4KLSBObyBXSU4gY2hpbGQgZm91bmQgeWV0OyBiYXR0ZXJ5IGNvbnRpbnVlcyAoU1RPUF9BVF9XSU49MSkuCgojIyBGaWxlcwoKLSBgc2NyaXB0cy9tZWFzdXJlXzM0MjE3LnNoYCAtIGRyaXZlciAoMTM0NjktbGluZWFnZSB0ZW1wbGF0ZSwgY2xhc3MgaWQKICArIE5LRVlTIDU3LT41NiArIGtleXMgZmlsZW5hbWUgKyBoZWFkZXIgcmVwbGFjZWQ7IEszNDIxNyBtYXJrZXJzKS4KLSBgc2NyaXB0cy9qc3JlcGxheS5qc2AsIGBzY3JpcHRzL3RoaXJkX2ltcGwuanNgIC0gcGlubmVkIGVuZ2luZXMKICAoYnl0ZS1pZGVudGljYWwgdG8gdGhlIGxhbmUgcGlucykuCi0gYHNjcmlwdHMvYnVpbGRfdmVyZGljdC5weWAgLSB2ZXJkaWN0IENTViBidWlsZGVyICgxMzQ2OSBidWlsZGVyIHdpdGgKICBjbGFzcyBpZC9maWxlbmFtZXMgcmVwbGFjZWQpLgotIGBpbnB1dC9rZXlzLTM0MjE3LnR4dGAgLSB0aGUgNTYga2V5cyBpbiB3b3JrbGlzdCBwcmlvcml0eSBvcmRlci4KLSBgaW5wdXQvazE4LmNzdmAgLSBkcml2ZXItd3JpdHRlbiBjYWxpYnJhdGlvbiBpbnB1dC4KLSBgb3V0cHV0L2Nvc3RjaGlsZC12ZXJkaWN0LTM0MjE3LmNzdmAgLSB2ZXJkaWN0IENTViAoMzEgcm93cywKICBjaGVja3BvaW50IDMpLgotIGBvdXRwdXQvcmF3L2AgLSBhcHBlbmQtb25seSByYXcgdHJhbnNjcmlwdHMgKGsxOGNhbCBTVEFSVCwgZ2F0ZQogIHBhc3NlcywgdGhpcmQgcnVucywgbGVnYWwgcHJvYmVzLCBwZXIta2V5IGRvbmUgbWFya2VycykuCgojIyBSZXByb2R1Y2UKCmBgYHNoCiMgc3RhZ2UgdGhlIHBpbm5lZCBlbmdpbmVzIChieXRlLWV4YWN0LCBzaGEyNTYgYWJvdmUpLCB0aGVuOgpiYXNoIHNjcmlwdHMvbWVhc3VyZV8zNDIxNy5zaCBbYnVkZ2V0X3NlY29uZHNdCmBgYAo=
+# n11 class-34217 battery (0040z, 2026-12-20): direct df-pn measurement of
+the 56 unknown cost children of class 34217 - viable_rank 22 under
+ifadopted_r6/r6w, groups_served 1, the stalled 0515z claim-only item
+restarted from scratch (no published raw existed) (long-lane)
+
+## Epistemic state (read first)
+
+- **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
+- **Verdicts are NOT consumed.** Every row here is adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's only.
+- "34217 excluded_now" would be a PROJECTION conditional on measurement
+  adoption, not a class-level closure.
+- check.py / build.py not run (no repo checkout; n11-lane convention).
+  PC unreachable (scheduled task).
+
+## Target and keys
+
+Class 34217: viable_rank 22 under ifadopted_r6/r6w, unknown_now 56,
+groups_served 1. The 0515z claim
+(`research/claims/2026-12-19-0515z-34217-battery-claim.md`) stalled
+claim-only: no raw, no kit, no measurement was ever published (search_code
+0 hits). This 0040z session restarted the battery from scratch under the
+same claim semantics; resume claim pushed before the battery:
+`research/claims/2026-12-20-0040z-34217-resume-claim.md` (commit
+2a7283ac).
+
+Keys: the 56 class-34217 rows of
+`n11-next-bracket-r6-worklist-1700z-20261218/output/next-bracket-children-r6-u56.csv`
+(sha256 a32ab854c826..., re-fetched and sha-verified in-session before
+extraction), **all 56 serves_count 1** (no dual-service keys), worklist
+priorities 17..1014, legal mean 96.1 (min 84, max 104). 0 duplicate keys
+(machine-checked at staging).
+
+## Protocol (n11 lane convention, unchanged)
+
+- k18cal bracket before and after; pins: gate
+  `88,0,15000000,2,2794769` (2 passes node-exact), third
+  `third,k18cal,5,88,88,2,3206199,1825665` (ttOverwrites=66792).
+  START and END brackets: END run manually at halt (known 2315z/2330z
+  stop-exit gap).
+- gate: 4 fresh-cold passes @15M node budget, node-exact on replay
+  fields; 4/4 INDET -> 30M battery (4 passes).
+- third: pinned third_impl.js A/B pair at the resolving cap,
+  node-identical on fields 1-8,10- (wallS excluded); third INDET at the
+  gate's resolving cap -> A30/B30 escalation @30M (mechanized).
+- STOP_AT_WIN=1 only. Engines: same pins as all prior batteries
+  (jsreplay.js 845856175d3c..., third_impl.js 08ea958ff59c...), staged
+  from the published 13469 kit (1200z, 2026-12-19) lineage, sha-verified
+  in-session before any measurement (byte-exact: 845856175d3c793a...,
+  08ea958ff59c3234... confirmed by sha256sum).
+
+## Status (COMPLETE - 0900z takeover closure: 56/56 measured, ALL 56 LOSS(2) two-impl, 0 WIN)
+
+- k18cal START bracket (0040z): PASS (gate 2 passes node-exact
+  `88,0,15000000,2,2794769`; third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- Env reset ~01:44Z (Kyb remote failure) AFTER checkpoint 1 was fully
+  published (12/56 banked, 38/38 byte-exact fetch-back): 8 unpublished
+  keys lost locally, kit re-staged from main (30 raw files,
+  engine sha pins re-verified 8458.../08ea...), post-reset resume k18cal
+  bracket PASS (`output/raw/raw-k18cal-resume-0040z.txt`: gate 2 passes
+  node-exact `88,0,15000000,2,2794769`, third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792). The 8
+  lost keys were re-measured deterministically with identical results
+  (fresh-cold reproducibility cross-check, disclosed).
+- 0040z session banked 31/56 at checkpoint 3 (02:37:06Z) and stalled;
+  the 0900z long-lane session took the battery over (claim
+  `research/claims/2026-12-20-0900z-34217-resume-claim.md`, audit-first
+  re-parse of the published raw state: 31 verdict rows all LOSS(2)
+  two-impl, 124 gate replay rows all result=2 with node counts matching
+  the verdict CSV, 64 third rows, 1 disclosed third-INDET-at-gate-cap
+  escalation 957806 A30/B30 @30M pair-identical LOSS(2), 0 legal
+  mismatches, 0 WIN).
+- 0900z resume k18cal bracket (fresh environment, post-reset
+  convention): PASS (`output/raw/raw-k18cal-resume-0900z.txt`: gate
+  rp1/rp2 node-exact `88,0,15000000,2,2794769`, third2
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- 0900z measured the remaining 25 keys (checkpoints 1-3 published at
+  37/43/48 banked; all fetch-back byte-exact). Final state: **56/56
+  keys measured, ALL 56 LOSS(2) two-impl** (gate 4/4 fresh-cold
+  node-exact @15M + third A/B pair-identical LOSS(2); the single
+  third-INDET-at-gate-cap escalation 957806 resolved A30/B30 @30M
+  pair-identical LOSS(2) @15,705,440). 0 WIN, 0 unresolved INDET,
+  0 legal mismatches, 0 gate==third verdict mismatches, 0 pair
+  mismatches. Gate node range 1,856,201 (491938) .. 13,305,256
+  (957806); third node range 2,104,701 (491938) .. 15,705,440
+  (957806). Total gate nodes 266,621,081.
+- k18cal END bracket (0900z): PASS (gate 2 passes node-exact
+  `88,0,15000000,2,2794769`; third node-exact
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- Verdict CSV: 56 rows (`output/costchild-verdict-34217.csv`), builder
+  deterministic (md5 0e2355aa two runs identical).
+- **Projection (adjudication-pending, chain-owner only)**: 0 WIN
+  children -> class 34217 becomes a free-closure candidate under
+  ifadopted_r6 once the measurement rows are adopted. NOT a class-level
+  closure by itself; verdicts are NOT consumed by this kit.
+
+## Files
+
+- `scripts/measure_34217.sh` - driver (13469-lineage template, class id
+  + NKEYS 57->56 + keys filename + header replaced; K34217 markers).
+- `scripts/jsreplay.js`, `scripts/third_impl.js` - pinned engines
+  (byte-identical to the lane pins).
+- `scripts/build_verdict.py` - verdict CSV builder (13469 builder with
+  class id/filenames replaced).
+- `input/keys-34217.txt` - the 56 keys in worklist priority order.
+- `input/k18.csv` - driver-written calibration input.
+- `output/costchild-verdict-34217.csv` - verdict CSV (31 rows,
+  checkpoint 3).
+- `output/raw/` - append-only raw transcripts (k18cal START, gate
+  passes, third runs, legal probes, per-key done markers).
+
+## Reproduce
+
+```sh
+# stage the pinned engines (byte-exact, sha256 above), then:
+bash scripts/measure_34217.sh [budget_seconds]
+```
