@@ -1,0 +1,63 @@
+[1] product forms: max|h_lo direct-product| = 1.576e-15, max|h_hi direct-product| = 1.554e-15 (expect ~1e-15)
+[2] ep- linger death, j=13..20 (r=j+2, scan to 1500), predicted k_death ~ pi(4j^2+13j+8)/4+3/4:
+    j=13: ep- linger [331, 671], asym=670.7 (+0.3), gaps=0 OK
+    j=14: ep- linger [378, 766], asym=765.7 (+0.3), gaps=0 OK
+    j=15: ep- linger [429, 867], asym=867.0 (-0.0), gaps=0 OK
+    j=16: ep- linger [482, 975], asym=974.6 (+0.4), gaps=0 OK
+    j=17: ep- linger [539, 1089], asym=1088.5 (+0.5), gaps=0 OK
+    j=18: ep- linger [598, 1209], asym=1208.7 (+0.3), gaps=0 OK
+    j=19: ep- linger [661, 1335], asym=1335.1 (-0.1), gaps=0 OK
+    j=20: ep- linger [727, 1468], asym=1467.9 (+0.1), gaps=0 OK
+    all OK: true
+[3] general-s ep- episodes (j=1..12, s=2..6, k<=600): main interval vs theory:
+  j=1: s=2: ep- [11,20] ep+end=10 CONTIG k_death_asym=20.4 (-0.4) | s=3: ep- [10,11] ep+end=9 CONTIG k_death_asym=11.0 (+0.0) | s=4: ep- [10,11] ep+end=9 CONTIG k_death_asym=9.7 (+1.3) | s=5: ep- [11,11] ep+end=10 CONTIG k_death_asym=9.6 (+1.4) | s=6: ep- [11,11] ep+end=0 GAP:10 k_death_asym=9.9 (+1.1)
+  j=2: s=2: ep- [20,40] ep+end=19 CONTIG k_death_asym=40.0 (-0.0) | s=3: ep- [15,19] ep+end=14 CONTIG k_death_asym=18.6 (+0.4) | s=4: ep- [14,16] ep+end=13 CONTIG k_death_asym=14.9 (+1.1) | s=5: ep- [14,15] ep+end=0 GAP:13 k_death_asym=13.8 (+1.2) | s=6: ep- [15,15] ep+end=14 CONTIG k_death_asym=13.5 (+1.5)
+  j=3: s=2: ep- [33,66] ep+end=32 CONTIG k_death_asym=65.9 (+0.1) | s=3: ep- [22,29] ep+end=21 CONTIG k_death_asym=28.2 (+0.8) | s=4: ep- [20,22] ep+end=19 CONTIG k_death_asym=21.3 (+0.7) | s=5: ep- [19,20] ep+end=18 CONTIG k_death_asym=18.8 (+1.2) | s=6: ep- [19,20] ep+end=18 CONTIG k_death_asym=17.8 (+2.2)
+  j=4: s=2: ep- [48,98] ep+end=47 CONTIG k_death_asym=98.1 (-0.1) | s=3: ep- [31,41] ep+end=30 CONTIG k_death_asym=40.0 (+1.0) | s=4: ep- [26,30] ep+end=25 CONTIG k_death_asym=29.0 (+1.0) | s=5: ep- [24,26] ep+end=23 CONTIG k_death_asym=24.8 (+1.2) | s=6: ep- [23,25] ep+end=22 CONTIG k_death_asym=22.7 (+2.3)
+  j=5: s=2: ep- [67,137] ep+end=66 CONTIG k_death_asym=136.6 (+0.4) | s=3: ep- [41,55] ep+end=40 CONTIG k_death_asym=53.9 (+1.1) | s=4: ep- [33,39] ep+end=32 CONTIG k_death_asym=38.0 (+1.0) | s=5: ep- [30,33] ep+end=29 CONTIG k_death_asym=31.6 (+1.4) | s=6: ep- [28,31] ep+end=27 CONTIG k_death_asym=28.4 (+2.6)
+  j=6: s=2: ep- [89,181] ep+end=88 CONTIG k_death_asym=181.4 (-0.4) | s=3: ep- [53,71] ep+end=52 CONTIG k_death_asym=69.9 (+1.1) | s=4: ep- [42,49] ep+end=41 CONTIG k_death_asym=48.2 (+0.8) | s=5: ep- [37,41] ep+end=36 CONTIG k_death_asym=39.3 (+1.7) | s=6: ep- [34,37] ep+end=33 CONTIG k_death_asym=34.8 (+2.2)
+  j=7: s=2: ep- [114,232] ep+end=113 CONTIG k_death_asym=232.4 (-0.4) | s=3: ep- [66,89] ep+end=65 CONTIG k_death_asym=87.9 (+1.1) | s=4: ep- [51,61] ep+end=50 CONTIG k_death_asym=59.7 (+1.3) | s=5: ep- [44,50] ep+end=43 CONTIG k_death_asym=48.0 (+2.0) | s=6: ep- [41,44] ep+end=40 CONTIG k_death_asym=41.9 (+2.1)
+  j=8: s=2: ep- [143,290] ep+end=142 CONTIG k_death_asym=289.8 (+0.2) | s=3: ep- [81,109] ep+end=80 CONTIG k_death_asym=108.1 (+0.9) | s=4: ep- [62,74] ep+end=61 CONTIG k_death_asym=72.4 (+1.6) | s=5: ep- [53,59] ep+end=52 CONTIG k_death_asym=57.5 (+1.5) | s=6: ep- [48,52] ep+end=47 CONTIG k_death_asym=49.6 (+2.4)
+  j=9: s=2: ep- [174,353] ep+end=173 CONTIG k_death_asym=353.4 (-0.4) | s=3: ep- [98,131] ep+end=97 CONTIG k_death_asym=130.3 (+0.7) | s=4: ep- [73,88] ep+end=72 CONTIG k_death_asym=86.4 (+1.6) | s=5: ep- [62,70] ep+end=61 CONTIG k_death_asym=68.0 (+2.0) | s=6: ep- [55,60] ep+end=54 CONTIG k_death_asym=58.1 (+1.9)
+  j=10: s=2: ep- [209,423] ep+end=208 CONTIG k_death_asym=423.3 (-0.3) | s=3: ep- [116,155] ep+end=115 CONTIG k_death_asym=154.7 (+0.3) | s=4: ep- [86,103] ep+end=85 CONTIG k_death_asym=101.6 (+1.4) | s=5: ep- [71,81] ep+end=70 CONTIG k_death_asym=79.3 (+1.7) | s=6: ep- [63,70] ep+end=62 CONTIG k_death_asym=67.2 (+2.8)
+  j=11: s=2: ep- [246,500] ep+end=245 CONTIG k_death_asym=499.5 (+0.5) | s=3: ep- [136,182] ep+end=135 CONTIG k_death_asym=181.1 (+0.9) | s=4: ep- [99,119] ep+end=98 CONTIG k_death_asym=118.1 (+0.9) | s=5: ep- [82,93] ep+end=81 CONTIG k_death_asym=91.5 (+1.5) | s=6: ep- [72,80] ep+end=71 CONTIG k_death_asym=77.1 (+2.9)
+  j=12: s=2: ep- [287,582] ep+end=286 CONTIG k_death_asym=581.9 (+0.1) | s=3: ep- [157,210] ep+end=156 CONTIG k_death_asym=209.7 (+0.3) | s=4: ep- [114,137] ep+end=113 CONTIG k_death_asym=135.8 (+1.2) | s=5: ep- [94,107] ep+end=93 CONTIG k_death_asym=104.6 (+2.4) | s=6: ep- [82,90] ep+end=81 CONTIG k_death_asym=87.7 (+2.3)
+    contiguity + k_death(+-3): 58/60
+[4] j=0 anomaly: max|h_hi(r=1)| over k=4..2000 = 8.882e-16 (theory: identically 0 = 2cos(w)-2cos(w))
+[5] h_lo(r=j+2) single crossing, j=1..20, k=j+3..4000:
+    j=1: first sign=-1, sign changes=1 OK (k_death asym 20.4)
+    j=2: first sign=-1, sign changes=1 OK (k_death asym 40.0)
+    j=3: first sign=-1, sign changes=1 OK (k_death asym 65.9)
+    j=4: first sign=-1, sign changes=1 OK (k_death asym 98.1)
+    j=5: first sign=-1, sign changes=1 OK (k_death asym 136.6)
+    j=6: first sign=-1, sign changes=1 OK (k_death asym 181.4)
+    j=7: first sign=-1, sign changes=1 OK (k_death asym 232.4)
+    j=8: first sign=-1, sign changes=1 OK (k_death asym 289.8)
+    j=9: first sign=-1, sign changes=1 OK (k_death asym 353.4)
+    j=10: first sign=-1, sign changes=1 OK (k_death asym 423.3)
+    j=11: first sign=-1, sign changes=1 OK (k_death asym 499.5)
+    j=12: first sign=-1, sign changes=1 OK (k_death asym 581.9)
+    j=13: first sign=-1, sign changes=1 OK (k_death asym 670.7)
+    j=14: first sign=-1, sign changes=1 OK (k_death asym 765.7)
+    j=15: first sign=-1, sign changes=1 OK (k_death asym 867.0)
+    j=16: first sign=-1, sign changes=1 OK (k_death asym 974.6)
+    j=17: first sign=-1, sign changes=1 OK (k_death asym 1088.5)
+    j=18: first sign=-1, sign changes=1 OK (k_death asym 1208.7)
+    j=19: first sign=-1, sign changes=1 OK (k_death asym 1335.1)
+    j=20: first sign=-1, sign changes=1 OK (k_death asym 1467.9)
+    all single-crossing: true
+    endpoint h(k=j+3) < 0 for j=1..200: true
+[6] log R concavity (s=2 case), j=1..30, finite differences on the valid domain:
+    min over j=1..30 of (log R)'' on domain: -4109148.28 (all < 0: true)
+    rigorous bound: pair2 <= -C^2+2D^2 = -7/16; pair1 <= [-(8j+13)^2+49*(1352/1231)^2]/16 = -23.86835979182518 at j=1 (both < 0 => (log R)'' < 0)
+    R(0)=1, (log R)'(0)=C-D=1/2>0 => at most one crossing; endpoint<0 => exactly one [with [5]]
+[7] endpoint bound at k=j+3 (rigorous):
+    bound: P <= sin(5pi/52) = 0.2975, Q >= (1231/1352)(sqrt2/2) = 0.6438
+    actual: max P = 0.2448 (j=1..200), min Q = 0.6826 => P < Q always: true
+    bound gap positive: true => h_lo(k=j+3) < 0 PROVED for all j >= 1 (with [6]: exactly one crossing)
+[8] h_hi side (shared boundary), product form + concavity:
+    product form: max|direct-product| = 8.882e-16 (expect ~1e-15)
+    min (log R2)'' over j=1..30, s=1..6 (clean regime k > j+s/2+1.5): -4010612.28 (all < 0: true)
+    rigorous: (log R2)'' <= -(2j+s+1)^2/4 - (s-1)^2/4 + sec^2(pi/6) <= -2.666666666666667 at j=1,s=1 (worst) < 0
+    s=2 endpoint h_hi(k=j+3) = 1+sin(w)-3cos(w) < 0 for j=1..200: true (bound: -2+w+1.5w^2 <= -2+pi/6+1.5(pi/6)^2 = -1.065 < 0)
+    s=1: log R2 < 0 on whole domain (j=1..30) => h^{ep+}_lo(j+1) < 0 always: true [= K2748 permanence 2cos((j+1)w)-2cos(w) < 0, re-derived from slope 0 + concavity]

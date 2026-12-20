@@ -319,3 +319,88 @@ structure, open).
 
 Files: fjepminus.js, fjepminus2.js, outputs/fjepminus-results.txt,
 outputs/fjepminus2-results.txt.
+
+
+## Addendum 6 (same session): general-s ep- episodes, PROVED single-crossing lemmas, and the j=0 anomaly explained
+
+**General-r product forms (PROVED, elementary trig, machine 1.6e-15 /
+1.6e-15 / 8.9e-16).** Both ep- window ends collapse to products:
+
+    h_r(theta_lo)/sqrt2 = cos((4r+4j+5)u/4)*cos((4r-4j-5)u/4 - pi/4)
+                          - cos(7u/4)*cos(u/4 - pi/4)        (u = pi/(4k-3))
+    h_r(theta_hi) = 2*sqrt2*cos((r+j+1)w/2)*cos((r-j-1)w/2 - pi/4) - 2cos(w)
+                                                            (w = pi/(2k-2))
+
+The theta_hi form is the same function as the ep+ theta_lo end (shared
+boundary); for r = j+s it is 2*sqrt2*cos((2j+s+1)w/2)*cos((s-1)w/2-pi/4)
+- 2cos(w), which at s = 1 collapses to the K2748 permanence identity
+2cos((j+1)w) - 2cos(w).
+
+**Single-crossing lemmas (PROVED for all j >= 1, s = 2 member r = j+2).**
+Write each end value as 2*sqrt2*(P - Q) with P, Q > 0 on the valid domain;
+the sign is the sign of R = P/Q - 1.
+
+- theta_lo end: R1 = cos(Au)cos(Cu-pi/4)/[cos(Bu)cos(Du-pi/4)],
+  A = (8j+13)/4, B = 7/4, C = 3/4, D = 1/4. (log R1)'' =
+  -A^2 sec^2(Au) + B^2 sec^2(Bu) - C^2 sec^2(Cu-pi/4) + D^2 sec^2(Du-pi/4)
+  <= [-(8j+13)^2 + 49(1352/1231)^2]/16 - 7/16 < 0 (j-uniform, rational
+  bounds with pi < 22/7, sin x <= x, cos x >= 1-x^2/2). R1(0) = 1,
+  (log R1)'(0) = C - D = 1/2 > 0, and the domain endpoint k = j+3 has
+  P <= sin(5pi/52) = 0.2975 < 0.6438 = (1231/1352)(sqrt2/2) <= Q
+  (at k = j+3 the fast factor is cos(pi/2 - 5pi/(16j+36)) = sin(...)).
+  Hence h_lo has EXACTLY ONE zero: h_lo < 0 iff k < k_death(j).
+
+- theta_hi (shared-boundary) end: R2 =
+  sqrt2*cos((2j+3)w/2)*cos(w/2-pi/4)/cos(w). (log R2)'' <=
+  -(2j+3)^2/4 - 1/4 + sec^2(pi/6) <= -8/3 < 0 (w <= pi/(2j+4) <= pi/6).
+  R2(0) = 1, (log R2)'(0) = 1/2 > 0, endpoint k = j+3:
+  h_hi = 1 + sin(w) - 3cos(w) <= -2 + pi/6 + 1.5(pi/6)^2 = -1.065 < 0.
+  Hence h_hi has EXACTLY ONE zero: h_hi > 0 iff k > k_off(j,2).
+
+Consequences (edge-sign level, universal): the ep- linger of r = j+2 is
+exactly {k : k_off(j,2) < k <= k_death(j)} — both interval ends are unique
+crossings of explicit one-variable functions. Together with K2748's PROVED
+theta_hi (onset) side, the s=2 member's whole lifetime
+[k_on, k_off] + [k_off+1, k_death] is universal at the edge-sign level;
+the observed transit contiguity (now verified j = 1..20, 20/20) is its
+empirical manifestation.
+
+**The dichotomy in one lemma.** For general s, (log R2_s)'(0) = (s-1)/2:
+s = 1 gives slope 0, and strict concavity forces R2 < 1 on the whole
+domain — the K2748 permanence (h^{ep+}_lo(j+1) < 0 always) is RE-DERIVED
+as the slope-0 case of the same lemma. s >= 2 gives slope > 0: at most
+one crossing back below 1 (concavity bound
+-(2j+s+1)^2/4 - (s-1)^2/4 + 4/3 < 0 holds in the clean regime
+k > j + s/2 + 3/2 where the fast factor stays positive; finite-checked
+j <= 30, s <= 6). Eternal-vs-episodic is now literally the sign of the
+slope at 0.
+
+**General-s ep- episode closed form (ASYMPTOTIC, 58/60).** Member r = j+s
+(s >= 2) has ep- episode [k_off(j,s)+1, k_death(j,s)] with k_off from
+K2748 addendum-4 and the NEW death formula
+
+    k_death(j,s) ~ pi*[16(j+s)^2 + (4j+5)^2 - 25] / (32*(2s-3)) + 3/4
+
+which at s = 2 is algebraically identical to pi(4j^2+13j+8)/4+3/4.
+Verified: 58/60 (j=1..12, s=2..6) episodes land within +-3 of k_death AND
+are contiguous with their ep+ episode (ep- start = ep+ end + 1); the 2
+misses are tiny small-k episodes (j <= 2, s >= 5) outside the asymptotic
+regime. Deaths j = 13..20 were PREDICTED then hit by scan 8/8 (670.7,
+765.7, 867.0, 974.6, 1088.5, 1208.7, 1335.1, 1467.9 vs observed 671, 766,
+867, 975, 1089, 1209, 1335, 1468 — all +-0.5, linger intervals fully
+contiguous, starts = addendum-2 k_last + 1).
+
+**j = 0 anomaly EXPLAINED.** The scattered r = 1 hits are the s = 1
+member: its shared-boundary value is 2cos(w) - 2cos(w) = 0 IDENTICALLY
+(machine max 8.9e-16 over k = 4..2000). With one window end pinned at
+exactly 0, conditionality flickers with the interior sign of h — a
+degenerate boundary case, not a new structure.
+
+**Epistemic status.** Product forms and both s = 2 single-crossing lemmas
+PROVED (elementary inequalities only); general-s concavity proved in the
+clean regime with finite endpoint checks; deaths/transit verified
+j = 1..20 (s=2) and 58/60 (s = 2..6); post-death whole-family emptiness
+finite-verified (j = 3, 5); interior-root absence after death is verified,
+not proved. k_death/k_off formulas are 2nd-order asymptotics.
+
+Files: fjepminus3.js, outputs/fjepminus3-results.txt.
