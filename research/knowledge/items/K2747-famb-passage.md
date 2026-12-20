@@ -95,6 +95,6 @@ enum float 交叉確認（K2743 寿命表・K2719 メンバー行と完全一致
   の二重確認。
 - game-level 主張（11×11 空盤等）には言及しない。verdicts 不消費。
 - check.py/build.py 未実施（repo checkout なし・慣例開示）。
-- 次課題: K2744「+21 gap 常在機構」、famB の一般化
-  （m 奇数・固定ピース交換）、F_j ladder（K2748・2125z/2135z で
-  ep+ 構造と never-dies が確定済み）との窓横断比較。
+- 次課題: famB の一般化（m 奇数・固定ピース交換）、F_j ladder
+  （K2748・2125z/2135z で ep+ 構造と never-dies が確定済み）との
+  窓横断比較。K2744 (achieved-exchange) は 1820z/1920z レーン継続中。
