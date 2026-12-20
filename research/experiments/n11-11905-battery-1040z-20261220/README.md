@@ -86,6 +86,29 @@ measuring it for 11905 disturbs no in-flight battery.
 
 ## Status
 
-IN PROGRESS at publication of this README (checkpoint 1). See
-`research/log/2026-12-20-n11-11905-battery-1040z.md` for the session
-log and the MANIFEST-sha256 for content digests.
+COMPLETE (17/58 measured, STOP_AT_WIN halt). Session chain:
+1040z (from-scratch claim, 10 keys) -> 1430z takeover (audit-first
+re-parse, per-key parallel slice maxpar=2, +7 keys).
+
+- **WIN child: 75621** - fully resolved WIN(1) two-impl @15M:
+  gate 4/4 fresh-cold node-exact result=1 (nodes 9,963,876) +
+  third A/B pair-identical result=1 (nodes 11,758,803,
+  ttHits 6,095,522, clean). STOP_FIRST_WIN 14:52:27Z.
+- 16 LOSS(2) two-impl children: 188693, 404570 (30M battery,
+  third A30/B30), 405641, 407705, 408587, 409358, 409997,
+  410036, 410092, 410144, 410189 (30M battery), 410282, 410298,
+  410373 (30M battery), 410396, 410455.
+- 41 keys unmeasured (adoption-pending; not re-queued here).
+- k18cal brackets: start (rp3/rp4 + third5) and END (ep1/ep2 +
+  third6, run manually at the halt) both node-exact against the
+  pins (gate 2,794,769; third 3,206,199 / ttOverwrites 66,792).
+- verdict CSV: `output/costchild-verdict-11905.csv` (17 rows,
+  gate==third on all rows, 0 mismatches, all third pairs
+  identical).
+- **11x11 empty board: UNKNOWN.** "11905 WIN-excluded" is a
+  PROJECTION conditional on measurement adoption by the chain
+  owner; WIN/LOSS adjudication is the chain owner's only.
+
+See `research/log/2026-12-20-n11-11905-battery-1040z.md` and
+`research/log/2026-12-20-n11-11905-battery-1430z.md` for session
+logs and MANIFEST-sha256 for content digests.
