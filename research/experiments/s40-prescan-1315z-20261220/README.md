@@ -96,7 +96,7 @@ outputs/determinism.txt。
      **全件一致** (atlas の 1 spot/窓 atom 分類が 84 spot 全列挙で
      全数再現)。atlas の pinRank (ep− 486 @333/13・ep+ 530) も本実験の
      同 spot rank と一致。
-8. **k=22 (s=44) の事前登録 (atlas k=22 行・本 log で引用)**:
+8. **k=22 (s=42) の事前登録 (atlas k=22 行・本 log で引用)**:
    distinct = 963・q0count(ep−) = 4·C(21,3)+2 = **5322**・q0count(ep+) = 2・
    MIN-FAMILY ep− = −f40+f44 / ep+ = +g40−g44・C(90,5) = **43,949,268**・
    宇宙 45 原子 **4140 形式**・窓 ep− (cot(π/84), cot(π/85)) 35 spot・
