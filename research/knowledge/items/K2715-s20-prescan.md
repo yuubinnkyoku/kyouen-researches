@@ -47,6 +47,7 @@ artifacts:
 - path: research/experiments/s20-prescan-0830z-20261220/outputs/prescan20.json
   role: verification-output
   note: allOK true・79 spot 全録 (q0count・rank・below・always/conditional/never・MIN-FAMILY)・決定性 2 回 byte 一致
+  corrigendum: 0cecf924 では 64KB 読み取り上限で切断出版 (不正 JSON) だったのを b3cd12f6 で完全 pretty 形 (sha256 c0cf8db8…) に修復 (compact 形と意味等価・数値不変)
 - path: research/experiments/s20-prescan-0830z-20261220/outputs/xcheck20.json
   role: verification-output
   note: 4 spot exact 一致・allOK true
