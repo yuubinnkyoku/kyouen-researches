@@ -61,6 +61,16 @@ for kid in done:
         if tA30 is not None:
             tA, tB, tcap = tA30, tB30, "30000000"
             note = "third-INDET-at-gate-cap-escalated-30M"
+        # 1240z manual escalation: if still INDET at 30M, use the disclosed
+        # A60/B60 pair at 60M (recorded in raw-third.txt; only produced for
+        # the STOP_AT_WIN key 507785, whose gate resolved WIN @30M while the
+        # third needed 30,323,735 nodes > 30M)
+        if tA is not None and tA[5] == "0":
+            tA60 = third.get((kid, "60000000", "A60"))
+            tB60 = third.get((kid, "60000000", "B60"))
+            if tA60 is not None:
+                tA, tB, tcap = tA60, tB60, "60000000"
+                note = "third-INDET-at-30M-escalated-60M-manual"
     if tA is None or tB is None:
         print(f"ERROR: missing third pair for {kid}", file=sys.stderr)
         sys.exit(1)

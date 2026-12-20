@@ -66,6 +66,16 @@ another class, so it overlaps no in-flight kit.
 - Resume-safe: per-key done markers + append-only raw transcripts,
   skip-grep per pass, maxpar=1. Background slices via
   setsid+nohup with a wall budget; state survives across slices.
+- **1240z manual third escalation (disclosed)**: when the gate
+  resolves at 30M (capres=30M) and the third pair is INDET
+  (runlimit:cap) at 30M, the driver's mechanical A30/B30 branch
+  re-runs the same 30M cap (a no-op escalation). For the STOP_AT_WIN
+  key 507785 the third needed 30,323,735 nodes > 30M, so a manual
+  A60/B60 pair at 60M was run after the halt (rows
+  `507785,60000000,A60/B60` in raw-third.txt) and resolved WIN(1)
+  pair-identical, giving the two-impl WIN confirmation. The verdict
+  builder was extended mechanically to pick up A60/B60 when A30/B30
+  is also INDET (note third-INDET-at-30M-escalated-60M-manual).
 
 ## Layout
 
@@ -87,6 +97,20 @@ another class, so it overlaps no in-flight kit.
 
 ## Status
 
-IN PROGRESS at publication of this README (checkpoint 1: kit +
-first keys; see the session log published at closure and the
-MANIFEST-sha256 for content digests).
+**COMPLETE 5/58 STOP_AT_WIN** (closure at the first fully-resolved
+WIN, as claimed): class 17103 is a **WIN-excluded projection under
+ifadopted_r6** via WIN child **507785 two-impl** (gate 4/4 WIN(1)
+node-exact @30M, nodes 25,229,113; third A60/B60 @60M
+pair-identical WIN(1), nodes 30,323,735; A/B/A30/B30 @30M all
+runlimit:cap INDET). The other 4 measured keys (511504/550156 @15M
+both engines, 536466/557161 gate @15M + third A30/B30 @30M
+pair-identical) are all LOSS(2) two-impl. k18cal START and END
+brackets both PASS (pins node-exact). Verdict CSV: 5 rows, 0
+gate==third verdict mismatches, 0 pair mismatches, builder
+deterministic (md5 b52cd66c across rebuilds).
+
+This is a projection conditional on measurement adoption, NOT a
+class-level closure; WIN/LOSS adjudication is the chain owner's
+only. The 53 unmeasured keys remain unknown_now under the same
+projection convention as the other WIN-excluded classes (26776
+precedent).
