@@ -1,8 +1,8 @@
-# achieved-exchange (両窓 achieved 形式集合の窓間交換 + 未達成 gap 形式・k=23/24/25)
+# achieved-exchange (両窓 achieved 形式集合の窓間交換 + 未達成 gap 形式・k=22/23/24/25)
 
 fast lane s11, 2026-12-20 1820z セッションの追加分析 (K2738 出版後の
-第 2 成果)。K2738 結果 12 (k=23 の 7↔7 交換・初測定) を k=24/25 に
-拡張し、交換 14 形式と未達成 gap 形式が 3 点で添字パラメトリックに
+第 2 成果)。K2738 結果 12 (k=23 の 7↔7 交換・初測定) を k=22/24/25
+に拡張し、交換 14 形式と未達成 gap 形式が 4 点で添字パラメトリックに
 完全一致することを確立 (K2744)。
 
 ## 構成
@@ -18,12 +18,15 @@ fast lane s11, 2026-12-20 1820z セッションの追加分析 (K2738 出版後�
   sometimes-below 未達成) と両窓 achieved 集合の交換を特定・
   (4) 期待値 (K2740 結果 10・K2739 追記・k=23/25 からのパラメトリック
   予測) との交叉チェック。
-- `k25-spots.json` / `k24-spots.json`: 出版済み kit から抽出した全 spot
-  リスト (83 / 77 spot)。
+- `k25-spots.json` / `k24-spots.json` / `k22-spots.json`: 出版済み kit
+  から抽出した全 spot リスト (83 / 77 / 77 spot)。k=22 は K2735 kit
+  (s42 prescan) の prescan42.json から抽出。
+- `gapforms22x.js`: k=22 版 (EK 環境変数で K を明示指定する。詳細は
+  EK バグ開示セクション)。
 - k=23 の測定は s44 kit (K2738) の `gapforms44.js`
   (全 83 spot で achieved 不変を直接検証・outputs/gapforms44.json)。
 
-## 予測の事前宣言 (k=24・測定前)
+## 予測の事前宣言 (k=24・測定前・k=22・測定前)
 
 k=24 の gap 形式は k=23/25 の実測からのパラメトリック予測として
 gapforms24x.js に定数として書き込んでから実行した (全て的中):
@@ -36,26 +39,50 @@ gapforms24x.js に定数として書き込んでから実行した (全て的中
   −f42+g46, −f44+f48, −f44+g44}・ep+ のみ {+2f46, +f44+f48,
   +f48+g48, +f48−g48, +g44−g48, −f38+f44, −f42+f46}
 
+k=22 の gap 形式・交換 14 形式も 4 点パラメトリック族からの予測を
+gapforms22x.js に定数として書き込んでから実行した (全て的中):
+
+- ep− sometimes-below 未達成 = {+2f42, +21, +f42+g42}
+- ep+ never-below 未達成 = {+21, +f40+g40, +f42+g42}
+- ep+ sometimes-below 未達成 = {+2g42}
+- ep− never-below 未達成 = 空集合
+- 交換 = 7↔7・ep− のみ {+2g42, +f40+g40, +g40+g44, −f34+g44,
+  −f38+g42, −f40+f44, −f40+g40}・ep+ のみ {+2f42, +f40+f44,
+  +f44+g44, +f44−g44, +g40−g44, −f34+f40, −f38+f42}
+
 ## 結果 (allOK true・K2744 参照)
 
-1. **交換 7↔7 が 3 点 (k=23/24/25) で同一構造**: 共通 2k²−12 形式 +
+1. **交換 7↔7 が 4 点 (k=22/23/24/25) で同一構造**: 共通 2k²−12 形式 +
    ep− のみ 7 + ep+ のみ 7。14 形式すべてが添字シフト (+2 刻み) で
-   完全一致 (42/42)。パラメトリック表は K2744 結果 2。
-2. **gap 形式族の 3 点一致**: ep− sometimes {+2f_{2K−2}, +21,
+   完全一致 (56/56)。パラメトリック表は K2744 結果 2。k=22 は
+   共通 956 = 2·22²−12。
+2. **gap 形式族の 4 点一致**: ep− sometimes {+2f_{2K−2}, +21,
    +f_{2K−2}+g_{2K−2}}・ep+ never {+21, +f_{2K−4}+g_{2K−4},
-   +f_{2K−2}+g_{2K−2}}・ep+ sometimes は k=23 で空・k=24/25 で
+   +f_{2K−2}+g_{2K−2}}・ep+ sometimes は k=23 で空・k=22/24/25 で
    {+2g_{2K−2}} (+2g_{2K−2} は k=23 ep+ で always-below 未達成)。
 3. **K2740 結果 10 の独立再検証** (k=25): 全件一致。宇宙計数
    (neverUniverse 543/557・condUniverse 12/6) も atlas と一致。
 4. **K2739 追記の「k=24 ep+ 同型 3 形式」の実体初特定**:
    {+21, +f44+g44, +f46+g46}・宇宙計数 (neverUniverse 499/519・
    condUniverse 18/4) は K2739/K2728 記載と一致。
+5. **k=22 の宇宙計数は atlas k=22 行と全件一致** (neverUniverse
+   424/436・condUniverse 12/7・neverAchieved 424/433・
+   condAchieved 9/6・atlas 出所 famatlas-k22-24.json)。
+
+## EK バグ開示 (k=22 初回誤実行 → 修正済み)
+
+k=22 の初回実行で `extractK.js` に `EK` 環境変数を渡さず K=24
+デフォルトのまま achieved 集合を計算してしまった (交換 13↔13・共通
+1134 というありえない出力で即座に検出)。`EK=22` を明示指定して
+再実行し全予測が的中した。誤出力は未出版。`gapforms24x.js` は
+デフォルト K=24 が意図どおりのため影響なし。教訓: extractK.js
+呼び出し時は K パラメータを必ず明示すること。
 
 ## 検証の限界 (開示)
 
-- k=24/25 の achieved 集合の窓内不変は各窓 first/last 2 spot での
+- k=22/24/25 の achieved 集合の窓内不変は各窓 first/last 2 spot での
   直接検証 + 出版済み全 spot 計数 (alwaysBelow・conditionalCount・
-  neverBelowAchieved) との交叉検証 (gapforms24x/25x.js の
+  neverBelowAchieved) との交叉検証 (gapforms22x/24x/25x.js の
   crossCheck) による。k=23 と異なり全 spot の achieved リスト直接
   比較はしていない (出版 MERGE JSON に achievedForms 配列がなく
   raw JSONL が未出版のため。交叉検証は計数の完全一致を課すことで
@@ -65,7 +92,7 @@ gapforms24x.js に定数として書き込んでから実行した (全て的中
 
 ## エピステミック状態
 
-[COMPUTED] (k=23/24/25 有限)。パラメトリック族の全称化は
-[CONJECTURED]。k ≤ 22 (K2730/K2735 kit から同様に測定可能) と
+[COMPUTED] (k=22/23/24/25 有限)。パラメトリック族の全称化は
+[CONJECTURED]。k ≤ 21 (K2730/K2735 kit から同様に測定可能) と
 k ≥ 26 は未測定。11×11 空盤 UNKNOWN (不変)。verdicts 不消費。
 check.py/build.py 未実施 (repo checkout なし・慣例開示)。
