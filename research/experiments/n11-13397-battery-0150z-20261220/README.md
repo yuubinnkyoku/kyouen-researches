@@ -55,13 +55,13 @@ class, machine-checked at staging). Mean legal ~96.2 (min 84, max
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 3: 16/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 4: 18/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS at staging into
   `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (both
   pins node-exact: gate 2 passes `88,0,15000000,2,2794769`, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- 16 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 16
+- 18 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 18
   rows, 0 gate==third mismatches, 0 pair mismatches;
   machine-generated from the verdict CSV):
   222945 gate 4/4 @2727259 / third pair-identical @3114049;
@@ -72,6 +72,8 @@ class, machine-checked at staging). Mean legal ~96.2 (min 84, max
   436995 gate 4/4 @3214854 / third pair-identical @3705083;
   440589 gate 4/4 @4988496 / third pair-identical @5794154;
   443975 gate 4/4 @6799520 / third pair-identical @7958971;
+  447323 gate 4/4 @2207681 / third pair-identical @2490136;
+  450425 gate 4/4 @5625137 / third pair-identical @6557151;
   461620 gate 4/4 @4818118 / third pair-identical @5645006;
   461621 gate 4/4 @3284684 / third pair-identical @3793696;
   461622 gate 4/4 @6557416 / third pair-identical @7760159;
@@ -80,6 +82,6 @@ class, machine-checked at staging). Mean legal ~96.2 (min 84, max
   461632 gate 4/4 @5298469 / third pair-identical @6191341;
   461633 gate 4/4 @2765395 / third pair-identical @3173346;
   461634 gate 4/4 @4851725 / third pair-identical @5694083;
-- 0 WIN children so far. Next unmeasured key: 447323 per
+- 0 WIN children so far. Next unmeasured key: 348751 per
   keys-13397.txt priority order. Claim continues (no re-claim
-  needed); resume from published raw state. 41 keys remain.
+  needed); resume from published raw state. 39 keys remain.
