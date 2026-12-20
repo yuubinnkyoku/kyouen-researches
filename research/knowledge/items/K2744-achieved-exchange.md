@@ -1,6 +1,6 @@
 ---
 id: K2744
-title: "有限計算 ACHIEVED-EXCHANGE (両窓 achieved 形式集合の窓間交換と未達成 gap 形式の k=14..25 12 点測定) [COMPUTED]: 達成形式集合 (2k²−5 形式) は各窓内で全 spot 不変だが両窓間では一致せず、k=14・15・16・17・18・19・20・21・22・23・24・25 のいずれでも **7↔7 交換** (共通 2k²−12 形式 + ep− のみ 7 + ep+ のみ 7) であり、交換 14 形式が 12 点で添字パラメトリックに完全一致 (168/168): ep− のみ {+2g_{2K−2}, +f_{2K−4}+g_{2K−4}, +g_{2K−4}+g_{2K}, −f_{2K−10}+g_{2K}, −f_{2K−6}+g_{2K−2}, −f_{2K−4}+f_{2K} (ep− MIN-FAMILY 形式), −f_{2K−4}+g_{2K−4}}・ep+ のみ {+2f_{2K−2} (K2736 単原子則メンバ), +f_{2K−4}+f_{2K}, +f_{2K}+g_{2K} (ep+ pin), +f_{2K}−g_{2K}, +g_{2K−4}−g_{2K} (ep+ MIN-FAMILY 形式), −f_{2K−10}+f_{2K−4}, −f_{2K−6}+f_{2K−2}} (族は [CONJECTURED]・12 点一致・k=21/20/19/18/17/16/15/14 は下向き out-of-sample で全予測的中)。**未達成 gap 形式も 12 点でパラメトリック完全一致**: ep− sometimes-below 未達成 {+2f_{2K−2}, +21, +f_{2K−2}+g_{2K−2}} (below 数 k=14: 36/24/24・k=15: 33/21/21・k=16: 36/25/25・k=17: 36/25/25・k=18: 40/30/30・k=19: 33/28/28・k=20: 37/29/29・k=21: 36/31/31・k=22: 31/24/24・k=23: 41/32/32・k=24: 38/32/32・k=25: 38/31/32)・ep+ never-below 未達成 {+21, +f_{2K−4}+g_{2K−4}, +f_{2K−2}+g_{2K−2}}・ep+ sometimes-below 未達成は k=14 {+2g26 30/40}・k=15 {+2g28 30/40}・k=16 {+2g30 31/39}・k=17 {+2g32 36/44}・k=18 {+2g34 33/41}・k=19 {+2g36 33/42}・k=20 {+2g38 31/39}・k=21 {+2g40 35/43}・k=22 {+2g42 35/42}・k=23 空集合 (+2g44 は always-below 未達成)・k=24 {+2g46 29/35}・k=25 {+2g48 36/41} — **k=23 が k=14..25 で唯一の不在点** — **K2740 結果 10 (k=25 gap リスト) を手法完全独立で再検証し全件一致**・**K2739 追記の「k=24 ep+ 同型 3 形式」の実体を初特定** ({+21, +f44+g44, +f46+g46})・k=22/24 の gap 形式は k=23/25 から・**k=21・k=20・k=19・k=18・k=17・k=16・k=15・k=14 (1920z) は 5/6/7/8/9/10/11 点族から下向き out-of-sample として**パラメトリック予測を事前宣言し全て的中 (k=20・k=19・k=18・k=17・k=16・k=15・k=14 は同セッション続行で 2・3・4・5・6・7・8 つ目の下向き out-of-sample)。宇宙レベル計数 (neverUniverse ep− 178/203/232/260/287/317/354/389/424/499/543・ep+ 190/217/243/269/296/330/368/400/436/519/557・condUniverse ep− 10/13/9/7/7/11/13/10/12/18/12・ep+ 5/4/4/5/9/8/6/6/7/4/6 (k=14/15/16/17/18/19/20/21/22/24/25)) は K2728 atlas k=17/18/19/20/21/22/24/25 行 (famatlas-k17-21/k22-24/k25-27) および K2739/K2740 の記述と全件一致 (k=14/15/16 は famatlas に行が存在しないため宇宙計数は本測定が初出・atlas 交叉検証なし)。方法: achieved 集合を C(4k+2,5) 完全列挙 (BigInt) で窓端 spot から再構築 (k=23 は全 83 spot・k=22/24/25 は各窓の first/last 2 spot で窓内不変を検証 + 全 spot 出版計数 (alwaysBelow/conditionalCount/neverBelowAchieved) との交叉検証で全 spot 集合一致を制約・**k=21/k=20/k=19/k=18/k=17/k=16/k=15/k=14 は first/last 2 spot 直接検証 + K2730/K2727/K2726/K2725/K2724/K2723/K2722/K2721 出版分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) との集合完全一致 (877/795/717/643/573/507/445/387 形式全リスト比較)** )・宇宙 below 分類は出版済み prescan26/28/30/32/34/36/38/40/42/48/50.json の全 spot リストで独立再計算。+21 (2·'1') が両窓とも未達成で gap に常在する機構は未解明 (follow-up)"
+title: "æéè¨ç® ACHIEVED-EXCHANGE (ä¸¡çª achieved å½¢å¼éåã®çªéäº¤æã¨æªéæ gap å½¢å¼ã® k=13..25 13 ç¹æ¸¬å®) [COMPUTED]: éæå½¢å¼éå (2kÂ²â5 å½¢å¼) ã¯åçªåã§å¨ spot ä¸å¤ã ãä¸¡çªéã§ã¯ä¸è´ãããk=13ã»14ã»15ã»16ã»17ã»18ã»19ã»20ã»21ã»22ã»23ã»24ã»25 ã®ãããã§ã **7â7 äº¤æ** (å±é 2kÂ²â12 å½¢å¼ + epâ ã®ã¿ 7 + ep+ ã®ã¿ 7) ã§ãããäº¤æ 14 å½¢å¼ã 13 ç¹ã§æ·»å­ãã©ã¡ããªãã¯ã«å®å¨ä¸è´ (182/182): epâ ã®ã¿ {+2g_{2Kâ2}, +f_{2Kâ4}+g_{2Kâ4}, +g_{2Kâ4}+g_{2K}, âf_{2Kâ10}+g_{2K}, âf_{2Kâ6}+g_{2Kâ2}, âf_{2Kâ4}+f_{2K} (epâ MIN-FAMILY å½¢å¼), âf_{2Kâ4}+g_{2Kâ4}}ã»ep+ ã®ã¿ {+2f_{2Kâ2} (K2736 ååå­åã¡ã³ã), +f_{2Kâ4}+f_{2K}, +f_{2K}+g_{2K} (ep+ pin), +f_{2K}âg_{2K}, +g_{2Kâ4}âg_{2K} (ep+ MIN-FAMILY å½¢å¼), âf_{2Kâ10}+f_{2Kâ4}, âf_{2Kâ6}+f_{2Kâ2}} (æã¯ [CONJECTURED]ã»13 ç¹ä¸è´ã»k=21/20/19/18/17/16/15/14/13 ã¯ä¸åã out-of-sample ã§å¨äºæ¸¬çä¸­)ã**æªéæ gap å½¢å¼ã 13 ç¹ã§ãã©ã¡ããªãã¯å®å¨ä¸è´**: epâ sometimes-below æªéæ {+2f_{2Kâ2}, +21, +f_{2Kâ2}+g_{2Kâ2}} (below æ° k=13: 34/22/22ã»k=14: 36/24/24ã»k=15: 33/21/21ã»k=16: 36/25/25ã»k=17: 36/25/25ã»k=18: 40/30/30ã»k=19: 33/28/28ã»k=20: 37/29/29ã»k=21: 36/31/31ã»k=22: 31/24/24ã»k=23: 41/32/32ã»k=24: 38/32/32ã»k=25: 38/31/32)ã»ep+ never-below æªéæ {+21, +f_{2Kâ4}+g_{2Kâ4}, +f_{2Kâ2}+g_{2Kâ2}}ã»ep+ sometimes-below æªéæã¯ k=13 {+2g24 25/36}ã»k=14 {+2g26 30/40}ã»k=15 {+2g28 30/40}ã»k=16 {+2g30 31/39}ã»k=17 {+2g32 36/44}ã»k=18 {+2g34 33/41}ã»k=19 {+2g36 33/42}ã»k=20 {+2g38 31/39}ã»k=21 {+2g40 35/43}ã»k=22 {+2g42 35/42}ã»k=23 ç©ºéå (+2g44 ã¯ always-below æªéæ)ã»k=24 {+2g46 29/35}ã»k=25 {+2g48 36/41} â **k=23 ã k=13..25 ã§å¯ä¸ã®ä¸å¨ç¹** â **K2740 çµæ 10 (k=25 gap ãªã¹ã) ãææ³å®å¨ç¬ç«ã§åæ¤è¨¼ãå¨ä»¶ä¸è´**ã»**K2739 è¿½è¨ã®ãk=24 ep+ åå 3 å½¢å¼ãã®å®ä½ãåç¹å®** ({+21, +f44+g44, +f46+g46})ã»k=22/24 ã® gap å½¢å¼ã¯ k=23/25 ããã»**k=21ã»k=20ã»k=19ã»k=18ã»k=17ã»k=16ã»k=15ã»k=14ã»k=13 (1920z) ã¯ 5/6/7/8/9/10/11/12 ç¹æããä¸åã out-of-sample ã¨ãã¦**ãã©ã¡ããªãã¯äºæ¸¬ãäºåå®£è¨ãå¨ã¦çä¸­ (k=20ã»k=19ã»k=18ã»k=17ã»k=16ã»k=15ã»k=14ã»k=13 ã¯åã»ãã·ã§ã³ç¶è¡ã§ 2ã»3ã»4ã»5ã»6ã»7ã»8ã»9 ã¤ç®ã®ä¸åã out-of-sample)ãå®å®ã¬ãã«è¨æ° (neverUniverse epâ 156/178/203/232/260/287/317/354/389/424/499/543ã»ep+ 165/190/217/243/269/296/330/368/400/436/519/557ã»condUniverse epâ 7/10/13/9/7/7/11/13/10/12/18/12ã»ep+ 4/5/4/4/5/9/8/6/6/7/4/6 (k=13/14/15/16/17/18/19/20/21/22/24/25)) ã¯ K2728 atlas k=17/18/19/20/21/22/24/25 è¡ (famatlas-k17-21/k22-24/k25-27) ããã³ K2739/K2740 ã®è¨è¿°ã¨å¨ä»¶ä¸è´ (k=13/14/15/16 ã¯ famatlas ã«è¡ãå­å¨ããªãããå®å®è¨æ°ã¯æ¬æ¸¬å®ãååºã»atlas äº¤åæ¤è¨¼ãªã)ãæ¹æ³: achieved éåã C(4k+2,5) å®å¨åæ (BigInt) ã§çªç«¯ spot ããåæ§ç¯ (k=23 ã¯å¨ 83 spotã»k=22/24/25 ã¯åçªã® first/last 2 spot ã§çªåä¸å¤ãæ¤è¨¼ + å¨ spot åºçè¨æ° (alwaysBelow/conditionalCount/neverBelowAchieved) ã¨ã®äº¤åæ¤è¨¼ã§å¨ spot éåä¸è´ãå¶ç´ã»**k=21/k=20/k=19/k=18/k=17/k=16/k=15/k=14/k=13 ã¯ first/last 2 spot ç´æ¥æ¤è¨¼ + K2730/K2727/K2726/K2725/K2724/K2723/K2722/K2721/K2717 åºçåå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ã¨ã®éåå®å¨ä¸è´ (877/795/717/643/573/507/445/387/333 å½¢å¼å¨ãªã¹ãæ¯è¼)** )ã»å®å® below åé¡ã¯åºçæ¸ã¿ prescan26/28/30/32/34/36/38/40/42/48/50.json ã®å¨ spot ãªã¹ãã§ç¬ç«åè¨ç®ã+21 (2Â·'1') ãä¸¡çªã¨ãæªéæã§ gap ã«å¸¸å¨ããæ©æ§ã¯æªè§£æ (follow-up)"
 kind: computation
 status: computed
 aliases: []
@@ -16,525 +16,568 @@ topics:
 relations:
 - type: extends
   target: K2738
-  note: 結果 12 (両窓 achieved 集合の 7↔7 交換・k=23 初測定) の直接拡張。k=22/24/25 を追加測定し交換 14 形式のパラメトリック族 (4 点一致) を確立し、さらに k=21・k=20・k=19・k=18・k=17・k=16・k=15・k=14 (1920z) を下向き out-of-sample として追加し 12 点一致に拡張。K2738 の「k=21/22/24/25 の交換サイズは未測定」を全て解消
+  note: çµæ 12 (ä¸¡çª achieved éåã® 7â7 äº¤æã»k=23 åæ¸¬å®) ã®ç´æ¥æ¡å¼µãk=22/24/25 ãè¿½å æ¸¬å®ãäº¤æ 14 å½¢å¼ã®ãã©ã¡ããªãã¯æ (4 ç¹ä¸è´) ãç¢ºç«ããããã« k=21ã»k=20ã»k=19ã»k=18ã»k=17ã»k=16ã»k=15ã»k=14ã»k=13 (1920z) ãä¸åã out-of-sample ã¨ãã¦è¿½å ã 13 ç¹ä¸è´ã«æ¡å¼µãK2738 ã®ãk=21/22/24/25 ã®äº¤æãµã¤ãºã¯æªæ¸¬å®ããå¨ã¦è§£æ¶
 - type: related
   target: K2740
-  note: 結果 10 (gapforms50b・k=25 の never-below/sometimes-below 未達成形式リスト) を手法完全独立 (achieved 集合を C(102,5) 完全列挙で再構築 + 出版 spot リストで宇宙分類を再計算) で再検証し全件一致 (ep− sometimes {+2f48, +21, +f48+g48}・ep+ never {+21, +f46+g46, +f48+g48}・ep+ sometimes {+2g48})。K2740 で未測定だった k=25 の交換 7↔7 を新規計測
+  note: çµæ 10 (gapforms50bã»k=25 ã® never-below/sometimes-below æªéæå½¢å¼ãªã¹ã) ãææ³å®å¨ç¬ç« (achieved éåã C(102,5) å®å¨åæã§åæ§ç¯ + åºç spot ãªã¹ãã§å®å®åé¡ãåè¨ç®) ã§åæ¤è¨¼ãå¨ä»¶ä¸è´ (epâ sometimes {+2f48, +21, +f48+g48}ã»ep+ never {+21, +f46+g46, +f48+g48}ã»ep+ sometimes {+2g48})ãK2740 ã§æªæ¸¬å®ã ã£ã k=25 ã®äº¤æ 7â7 ãæ°è¦è¨æ¸¬
 - type: related
   target: K2739
-  note: 追記の「k=24 ep+ の同型 3 形式」の実体を初特定 ({+21, +f44+g44, +f46+g46})。k=24 ep− sometimes {+2f46, +21, +f46+g46} は本項の測定前に k=23/25 からのパラメトリック予測として宣言し的中 (予測の事前宣言は kit README に記録)
+  note: è¿½è¨ã®ãk=24 ep+ ã®åå 3 å½¢å¼ãã®å®ä½ãåç¹å® ({+21, +f44+g44, +f46+g46})ãk=24 epâ sometimes {+2f46, +21, +f46+g46} ã¯æ¬é ã®æ¸¬å®åã« k=23/25 ããã®ãã©ã¡ããªãã¯äºæ¸¬ã¨ãã¦å®£è¨ãçä¸­ (äºæ¸¬ã®äºåå®£è¨ã¯ kit README ã«è¨é²)
 - type: related
   target: K2736
-  note: 交換族の ep+ のみメンバ +2f_{2K−2} と ep− のみメンバ +2g_{2K−2} は RUNG-WITNESS 定理の窓別達成リスト (ep− G / ep+ F) の直接の帰結であり、交換が空でないことの全称的理由付け
+  note: äº¤ææã® ep+ ã®ã¿ã¡ã³ã +2f_{2Kâ2} ã¨ epâ ã®ã¿ã¡ã³ã +2g_{2Kâ2} ã¯ RUNG-WITNESS å®çã®çªå¥éæãªã¹ã (epâ G / ep+ F) ã®ç´æ¥ã®å¸°çµã§ãããäº¤æãç©ºã§ãªããã¨ã®å¨ç§°ççç±ä»ã
 - type: related
   target: K2714
-  note: 交換族に各窓の MIN-FAMILY 形式が含まれる (ep− のみ −f_{2K−4}+f_{2K}・ep+ のみ +g_{2K−4}−g_{2K})。MIN-FAMILY の窓別性と交換族の構造的関係は未解明
+  note: äº¤ææã«åçªã® MIN-FAMILY å½¢å¼ãå«ã¾ãã (epâ ã®ã¿ âf_{2Kâ4}+f_{2K}ã»ep+ ã®ã¿ +g_{2Kâ4}âg_{2K})ãMIN-FAMILY ã®çªå¥æ§ã¨äº¤ææã®æ§é çé¢ä¿ã¯æªè§£æ
 - type: depends_on
   target: K2685
-  note: box_q0 pin (ep− +g2+g_{2K}・ep+ +f_{2K}+g_{2K}) は定理 QG から適用。ep+ pin +f_{2K}+g_{2K} 自身が ep+ のみの達成形式 (交換族メンバ)
+  note: box_q0 pin (epâ +g2+g_{2K}ã»ep+ +f_{2K}+g_{2K}) ã¯å®ç QG ããé©ç¨ãep+ pin +f_{2K}+g_{2K} èªèº«ã ep+ ã®ã¿ã®éæå½¢å¼ (äº¤ææã¡ã³ã)
 - type: related
   target: K2735
-  note: k=22 (s42-prescan kit) の spot リスト・出版計数を本項の k=22 測定の入力として使用。交叉検証 (neverAchieved 424/433・condAchieved 9/6) 全件一致
+  note: k=22 (s42-prescan kit) ã® spot ãªã¹ãã»åºçè¨æ°ãæ¬é ã® k=22 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãäº¤åæ¤è¨¼ (neverAchieved 424/433ã»condAchieved 9/6) å¨ä»¶ä¸è´
 - type: related
   target: K2730
-  note: k=21 (s40-prescan kit) の spot リスト (prescan40.json perSpot 84 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=21 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=21・C(86,5) 完全列挙) が出版分割と集合完全一致 (877 形式)・交叉検証 (neverAchieved 389/397・condAchieved 7/5) 全件一致
+  note: k=21 (s40-prescan kit) ã® spot ãªã¹ã (prescan40.json perSpot 84 spot)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=21 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=21ã»C(86,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (877 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 389/397ã»condAchieved 7/5) å¨ä»¶ä¸è´
+- type: related
+  target: K2717
+  note: k=13 (s24-prescan kit) ã® spot ãªã¹ã (prescan24.json perSpot 78 spot)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=13 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=13ã»C(54,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (333 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 156/162ã»condAchieved 4/3) å¨ä»¶ä¸è´
 - type: related
   target: K2721
-  note: k=14 (s26-prescan kit) の spot リスト (prescan26.json perSpot 84 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=14 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=14・C(58,5) 完全列挙) が出版分割と集合完全一致 (387 形式)・交叉検証 (neverAchieved 178/187・condAchieved 7/4) 全件一致
+  note: k=14 (s26-prescan kit) ã® spot ãªã¹ã (prescan26.json perSpot 84 spot)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=14 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=14ã»C(58,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (387 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 178/187ã»condAchieved 7/4) å¨ä»¶ä¸è´
 - type: related
   target: K2722
-  note: k=15 (s28-prescan kit) の spot リスト (prescan28.json perSpot 80 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=15 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=15・C(62,5) 完全列挙) が出版分割と集合完全一致 (445 形式)・交叉検証 (neverAchieved 203/214・condAchieved 10/3) 全件一致
+  note: k=15 (s28-prescan kit) ã® spot ãªã¹ã (prescan28.json perSpot 80 spot)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=15 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=15ã»C(62,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (445 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 203/214ã»condAchieved 10/3) å¨ä»¶ä¸è´
 - type: related
   target: K2723
-  note: k=16 (s30-prescan kit) の spot リスト (prescan30.json perSpot 81 spot・訂正ラベル版)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=16 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=16・C(66,5) 完全列挙) が出版分割と集合完全一致 (507 形式)・交叉検証 (neverAchieved 232/240・condAchieved 6/3) 全件一致。なお prescan30.json の boxq0 ラベル誤記は 1920z に開示・訂正済み (計算は正しい QG pin を使用・本測定への影響なし)
+  note: k=16 (s30-prescan kit) ã® spot ãªã¹ã (prescan30.json perSpot 81 spotã»è¨æ­£ã©ãã«ç)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=16 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=16ã»C(66,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (507 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 232/240ã»condAchieved 6/3) å¨ä»¶ä¸è´ããªã prescan30.json ã® boxq0 ã©ãã«èª¤è¨ã¯ 1920z ã«éç¤ºã»è¨æ­£æ¸ã¿ (è¨ç®ã¯æ­£ãã QG pin ãä½¿ç¨ã»æ¬æ¸¬å®ã¸ã®å½±é¿ãªã)
 - type: related
   target: K2724
-  note: k=17 (s32-prescan kit) の spot リスト (prescan32.json perSpot 86 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=17 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=17・C(70,5) 完全列挙) が出版分割と集合完全一致 (573 形式)・交叉検証 (neverAchieved 260/266・condAchieved 4/4) 全件一致。なお prescan32.json の boxq0 ラベル誤記は 1920z に開示・訂正済み (計算は正しい QG pin を使用・本測定への影響なし)
+  note: k=17 (s32-prescan kit) ã® spot ãªã¹ã (prescan32.json perSpot 86 spot)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=17 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=17ã»C(70,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (573 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 260/266ã»condAchieved 4/4) å¨ä»¶ä¸è´ããªã prescan32.json ã® boxq0 ã©ãã«èª¤è¨ã¯ 1920z ã«éç¤ºã»è¨æ­£æ¸ã¿ (è¨ç®ã¯æ­£ãã QG pin ãä½¿ç¨ã»æ¬æ¸¬å®ã¸ã®å½±é¿ãªã)
 - type: related
   target: K2725
-  note: k=18 (s34-prescan kit) の spot リスト (prescan34.json perSpot 87 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=18 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=18・C(74,5) 完全列挙) が出版分割と集合完全一致 (643 形式)・交叉検証 (neverAchieved 287/293・condAchieved 4/8) 全件一致
+  note: k=18 (s34-prescan kit) ã® spot ãªã¹ã (prescan34.json perSpot 87 spot)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=18 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=18ã»C(74,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (643 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 287/293ã»condAchieved 4/8) å¨ä»¶ä¸è´
 - type: related
   target: K2726
-  note: k=19 (s36-prescan kit) の spot リスト (prescan36.json perSpot 81 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=19 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=19・C(78,5) 完全列挙) が出版分割と集合完全一致 (717 形式)・交叉検証 (neverAchieved 317/327・condAchieved 8/7) 全件一致
+  note: k=19 (s36-prescan kit) ã® spot ãªã¹ã (prescan36.json perSpot 81 spot)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=19 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=19ã»C(78,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (717 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 317/327ã»condAchieved 8/7) å¨ä»¶ä¸è´
 - type: related
   target: K2727
-  note: k=20 (s38-prescan kit) の spot リスト (prescan38.json perSpot 80 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=20 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=20・C(82,5) 完全列挙) が出版分割と集合完全一致 (795 形式)・交叉検証 (neverAchieved 354/365・condAchieved 10/5) 全件一致
+  note: k=20 (s38-prescan kit) ã® spot ãªã¹ã (prescan38.json perSpot 80 spot)ã»åºç achieved åå²ãªã¹ã (alwaysBelow/neverBelowAchieved/conditionalCandidates) ãæ¬é ã® k=20 æ¸¬å®ã®å¥åã¨ãã¦ä½¿ç¨ãåæ§ç¯ achieved éå (extractK.js EK=20ã»C(82,5) å®å¨åæ) ãåºçåå²ã¨éåå®å¨ä¸è´ (795 å½¢å¼)ã»äº¤åæ¤è¨¼ (neverAchieved 354/365ã»condAchieved 10/5) å¨ä»¶ä¸è´
 - type: related
   target: K2728
-  note: 本項の宇宙レベル計数 (neverUniverse・condUniverse) が atlas k=17/18/19/20/21/22/24/25 行 (famatlas-k22-24.json・famatlas-k25-27.json・K2739/K2740 経由の記載) と全件一致 — atlas の atom レベル分類と本項の BigInt 全 spot 再計算の相互検証
+  note: æ¬é ã®å®å®ã¬ãã«è¨æ° (neverUniverseã»condUniverse) ã atlas k=17/18/19/20/21/22/24/25 è¡ (famatlas-k22-24.jsonã»famatlas-k25-27.jsonã»K2739/K2740 çµç±ã®è¨è¼) ã¨å¨ä»¶ä¸è´ â atlas ã® atom ã¬ãã«åé¡ã¨æ¬é ã® BigInt å¨ spot åè¨ç®ã®ç¸äºæ¤è¨¼
 artifacts:
 - path: research/experiments/achieved-exchange-1820z-20261220/extract25.js
   role: verification-script
-  note: k=25 achieved 形式集合抽出 (C(102,5) 完全列挙・BigInt・spot 1 個から達成値集合を取得し 5304 形式宇宙で同定)
+  note: k=25 achieved å½¢å¼éåæ½åº (C(102,5) å®å¨åæã»BigIntã»spot 1 åããéæå¤éåãåå¾ã 5304 å½¢å¼å®å®ã§åå®)
 - path: research/experiments/achieved-exchange-1820z-20261220/extractK.js
   role: verification-script
-  note: k パラメータ化版 (EK 環境変数・k=24 で使用・C(98,5) = 67,910,864)
+  note: k ãã©ã¡ã¼ã¿åç (EK ç°å¢å¤æ°ã»k=24 ã§ä½¿ç¨ã»C(98,5) = 67,910,864)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms25x.js
   role: verification-script
-  note: k=25 の gap 形式 + 交換の測定 (achieved 集合を extract25.js で再構築・宇宙 below 分類を出版 spot リスト全 83 spot で再計算・K2740 結果 10 の期待値との交叉チェック込み)
+  note: k=25 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (achieved éåã extract25.js ã§åæ§ç¯ã»å®å® below åé¡ãåºç spot ãªã¹ãå¨ 83 spot ã§åè¨ç®ã»K2740 çµæ 10 ã®æå¾å¤ã¨ã®äº¤åãã§ãã¯è¾¼ã¿)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms24x.js
   role: verification-script
-  note: k=24 の gap 形式 + 交換の測定 (同構成・K2739 追記の「同型 3 形式」特定とパラメトリック予測の事前宣言込み)。extractK.js の K デフォルト (24) に依存 (k=24 では意図どおり・追記の EK 開示参照)
+  note: k=24 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (åæ§æã»K2739 è¿½è¨ã®ãåå 3 å½¢å¼ãç¹å®ã¨ãã©ã¡ããªãã¯äºæ¸¬ã®äºåå®£è¨è¾¼ã¿)ãextractK.js ã® K ããã©ã«ã (24) ã«ä¾å­ (k=24 ã§ã¯æå³ã©ããã»è¿½è¨ã® EK éç¤ºåç§)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms22x.js
   role: verification-script
-  note: k=22 の gap 形式 + 交換の測定 (同構成・EK 環境変数で K=22 を明示指定)。k=22 の 14 交換形式・gap 形式は k=23/24/25 からのパラメトリック予測として定数宣言後に実行し全て的中
+  note: k=22 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (åæ§æã»EK ç°å¢å¤æ°ã§ K=22 ãæç¤ºæå®)ãk=22 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ k=23/24/25 ããã®ãã©ã¡ããªãã¯äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/k22-spots.json
   role: support-data
-  note: k=22 両窓の全既約有理 spot リスト (出版済み prescan42.json (K2735 kit) から抽出・77 spot)
+  note: k=22 ä¸¡çªã®å¨æ¢ç´æç spot ãªã¹ã (åºçæ¸ã¿ prescan42.json (K2735 kit) ããæ½åºã»77 spot)
 - path: research/experiments/achieved-exchange-1820z-20261220/k25-spots.json
   role: support-data
-  note: k=25 両窓の全既約有理 spot リスト (出版済み prescan50.json (K2740 kit) から抽出・83 spot)
+  note: k=25 ä¸¡çªã®å¨æ¢ç´æç spot ãªã¹ã (åºçæ¸ã¿ prescan50.json (K2740 kit) ããæ½åºã»83 spot)
 - path: research/experiments/achieved-exchange-1820z-20261220/k24-spots.json
   role: support-data
-  note: k=24 両窓の全既約有理 spot リスト (出版済み prescan48.json (K2739 kit) から抽出・77 spot)
+  note: k=24 ä¸¡çªã®å¨æ¢ç´æç spot ãªã¹ã (åºçæ¸ã¿ prescan48.json (K2739 kit) ããæ½åºã»77 spot)
 - path: research/experiments/achieved-exchange-1820z-20261220/model.js
   role: support-script
-  note: model_points/cipow (既存 kit と verbatim・同一 sha256 56eaf81d…)
+  note: model_points/cipow (æ¢å­ kit ã¨ verbatimã»åä¸ sha256 56eaf81dâ¦)
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms25x.json
   role: verification-output
-  note: k=25 の測定結果 (allOK true・K2740 期待値全件一致・交換 1238+7+7)
+  note: k=25 ã®æ¸¬å®çµæ (allOK trueã»K2740 æå¾å¤å¨ä»¶ä¸è´ã»äº¤æ 1238+7+7)
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms24x.json
   role: verification-output
-  note: k=24 の測定結果 (allOK true・パラメトリック予測全件的中・交換 1140+7+7)
+  note: k=24 ã®æ¸¬å®çµæ (allOK trueã»ãã©ã¡ããªãã¯äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 1140+7+7)
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms22x.json
   role: verification-output
-  note: k=22 の測定結果 (allOK true・パラメトリック予測全件的中・交換 956+7+7・atlas k=22 行計数一致)
+  note: k=22 ã®æ¸¬å®çµæ (allOK trueã»ãã©ã¡ããªãã¯äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 956+7+7ã»atlas k=22 è¡è¨æ°ä¸è´)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms21x.js
   role: verification-script
-  note: k=21 の gap 形式 + 交換の測定 (1920z・EK=21 明示・spot リストは prescan40.json perSpot から直接読み込み)。k=21 の 14 交換形式・gap 形式は 5 点族からの下向き out-of-sample 予測として定数宣言後に実行し全て的中
+  note: k=21 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=21 æç¤ºã»spot ãªã¹ãã¯ prescan40.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=21 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 5 ç¹æããã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms21x.json
   role: verification-output
-  note: k=21 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 870+7+7・atlas k=21 行計数一致)
+  note: k=21 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 870+7+7ã»atlas k=21 è¡è¨æ°ä¸è´)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms20x.js
   role: verification-script
-  note: k=20 の gap 形式 + 交換の測定 (1920z・EK=20 明示・spot リストは prescan38.json perSpot から直接読み込み)。k=20 の 14 交換形式・gap 形式は 6 点族の添字規約から 2 つ目の下向き out-of-sample 予測として定数宣言後に実行し全て的中
+  note: k=20 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=20 æç¤ºã»spot ãªã¹ãã¯ prescan38.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=20 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 6 ç¹æã®æ·»å­è¦ç´ãã 2 ã¤ç®ã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms20x.json
   role: verification-output
-  note: k=20 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 788+7+7・atlas k=20 行計数一致)
+  note: k=20 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 788+7+7ã»atlas k=20 è¡è¨æ°ä¸è´)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms19x.js
   role: verification-script
-  note: k=19 の gap 形式 + 交換の測定 (1920z・EK=19 明示・spot リストは prescan36.json perSpot から直接読み込み)。k=19 の 14 交換形式・gap 形式は 7 点族の添字規約から 3 つ目の下向き out-of-sample 予測として定数宣言後に実行し全て的中
+  note: k=19 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=19 æç¤ºã»spot ãªã¹ãã¯ prescan36.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=19 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 7 ç¹æã®æ·»å­è¦ç´ãã 3 ã¤ç®ã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms19x.json
   role: verification-output
-  note: k=19 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 710+7+7・atlas k=19 行計数一致)
+  note: k=19 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 710+7+7ã»atlas k=19 è¡è¨æ°ä¸è´)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms18x.js
   role: verification-script
-  note: k=18 の gap 形式 + 交換の測定 (1920z・EK=18 明示・spot リストは prescan34.json perSpot から直接読み込み)。k=18 の 14 交換形式・gap 形式は 8 点族の添字規約から 4 つ目の下向き out-of-sample 予測として定数宣言後に実行し全て的中
+  note: k=18 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=18 æç¤ºã»spot ãªã¹ãã¯ prescan34.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=18 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 8 ç¹æã®æ·»å­è¦ç´ãã 4 ã¤ç®ã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms18x.json
   role: verification-output
-  note: k=18 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 636+7+7・atlas k=18 行計数一致)
+  note: k=18 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 636+7+7ã»atlas k=18 è¡è¨æ°ä¸è´)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms17x.js
   role: verification-script
-  note: k=17 の gap 形式 + 交換の測定 (1920z・EK=17 明示・spot リストは prescan32.json perSpot から直接読み込み)。k=17 の 14 交換形式・gap 形式は 9 点族の添字規約から 5 つ目の下向き out-of-sample 予測として定数宣言後に実行し全て的中
+  note: k=17 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=17 æç¤ºã»spot ãªã¹ãã¯ prescan32.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=17 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 9 ç¹æã®æ·»å­è¦ç´ãã 5 ã¤ç®ã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms17x.json
   role: verification-output
-  note: k=17 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 566+7+7・atlas k=17 行計数一致)
+  note: k=17 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 566+7+7ã»atlas k=17 è¡è¨æ°ä¸è´)
+- path: research/experiments/achieved-exchange-1820z-20261220/gapforms13x.js
+  role: verification-script
+  note: k=13 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=13 æç¤ºã»spot ãªã¹ãã¯ prescan24.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=13 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 13 ç¹æã®æ·»å­è¦ç´ãã 9 ã¤ç®ã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
+- path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms13x.json
+  role: verification-output
+  note: k=13 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 326+7+7ã»å®å®è¨æ°ã¯æ¬æ¸¬å®ãååºã§ atlas k=13 è¡ãªã)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms14x.js
   role: verification-script
-  note: k=14 の gap 形式 + 交換の測定 (1920z・EK=14 明示・spot リストは prescan26.json perSpot から直接読み込み)。k=14 の 14 交換形式・gap 形式は 12 点族の添字規約から 8 つ目の下向き out-of-sample 予測として定数宣言後に実行し全て的中
+  note: k=14 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=14 æç¤ºã»spot ãªã¹ãã¯ prescan26.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=14 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 12 ç¹æã®æ·»å­è¦ç´ãã 8 ã¤ç®ã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms14x.json
   role: verification-output
-  note: k=14 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 380+7+7・宇宙計数は本測定が初出で atlas k=14 行なし)
+  note: k=14 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 380+7+7ã»å®å®è¨æ°ã¯æ¬æ¸¬å®ãååºã§ atlas k=14 è¡ãªã)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms15x.js
   role: verification-script
-  note: k=15 の gap 形式 + 交換の測定 (1920z・EK=15 明示・spot リストは prescan28.json perSpot から直接読み込み)。k=15 の 14 交換形式・gap 形式は 11 点族の添字規約から 7 つ目の下向き out-of-sample 予測として定数宣言後に実行し全て的中
+  note: k=15 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=15 æç¤ºã»spot ãªã¹ãã¯ prescan28.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=15 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 11 ç¹æã®æ·»å­è¦ç´ãã 7 ã¤ç®ã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms15x.json
   role: verification-output
-  note: k=15 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 438+7+7・宇宙計数は本測定が初出で atlas k=15 行なし)
+  note: k=15 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 438+7+7ã»å®å®è¨æ°ã¯æ¬æ¸¬å®ãååºã§ atlas k=15 è¡ãªã)
 - path: research/experiments/achieved-exchange-1820z-20261220/gapforms16x.js
   role: verification-script
-  note: k=16 の gap 形式 + 交換の測定 (1920z・EK=16 明示・spot リストは prescan30.json perSpot から直接読み込み)。k=16 の 14 交換形式・gap 形式は 10 点族の添字規約から 6 つ目の下向き out-of-sample 予測として定数宣言後に実行し全て的中
+  note: k=16 ã® gap å½¢å¼ + äº¤æã®æ¸¬å® (1920zã»EK=16 æç¤ºã»spot ãªã¹ãã¯ prescan30.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿)ãk=16 ã® 14 äº¤æå½¢å¼ã»gap å½¢å¼ã¯ 10 ç¹æã®æ·»å­è¦ç´ãã 6 ã¤ç®ã®ä¸åã out-of-sample äºæ¸¬ã¨ãã¦å®æ°å®£è¨å¾ã«å®è¡ãå¨ã¦çä¸­
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms16x.json
   role: verification-output
-  note: k=16 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 500+7+7・宇宙計数は本測定が初出で atlas k=16 行なし)
+  note: k=16 ã®æ¸¬å®çµæ (allOK trueã»ä¸åã out-of-sample äºæ¸¬å¨ä»¶çä¸­ã»äº¤æ 500+7+7ã»å®å®è¨æ°ã¯æ¬æ¸¬å®ãååºã§ atlas k=16 è¡ãªã)
 - path: research/experiments/achieved-exchange-1820z-20261220/README.md
   role: experiment-readme
 - path: research/experiments/achieved-exchange-1820z-20261220/MANIFEST-sha256.txt
   role: manifest
 - path: research/experiments/s44-prescan-1545z-20261220/gapforms44.js
   role: verification-script
-  note: k=23 の交換・gap 測定 (同セッション・s44 kit に同梱・全 83 spot で achieved 不変を直接検証)
+  note: k=23 ã®äº¤æã»gap æ¸¬å® (åã»ãã·ã§ã³ã»s44 kit ã«åæ¢±ã»å¨ 83 spot ã§ achieved ä¸å¤ãç´æ¥æ¤è¨¼)
 - path: research/log/2026-12-20-s44-prescan-1820z.md
   role: session-log
-  note: 同セッション (1820z) の追加分析として実行・出版
+  note: åã»ãã·ã§ã³ (1820z) ã®è¿½å åæã¨ãã¦å®è¡ã»åºç
 ---
 
-# 有限計算 ACHIEVED-EXCHANGE (両窓 achieved 形式集合の窓間交換と未達成 gap 形式の k=14..25 12 点測定) [COMPUTED]
+# æéè¨ç® ACHIEVED-EXCHANGE (ä¸¡çª achieved å½¢å¼éåã®çªéäº¤æã¨æªéæ gap å½¢å¼ã® k=13..25 13 ç¹æ¸¬å®) [COMPUTED]
 
-## 主張の範囲
+## ä¸»å¼µã®ç¯å²
 
-k = 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 の 12 点における**有限計算** ([COMPUTED])。
-交換 14 形式・gap 形式のパラメトリック族の全称化は
-**[CONJECTURED]** (12 点一致・うち k=21/20/19/18/17/16/15/14 は下向き out-of-sample で
-全予測的中・k ≤ 13 と k ≥ 26 は未測定)。
-11×11 空盤への言及なし。
+k = 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 ã® 13 ç¹ã«ããã**æéè¨ç®** ([COMPUTED])ã
+äº¤æ 14 å½¢å¼ã»gap å½¢å¼ã®ãã©ã¡ããªãã¯æã®å¨ç§°åã¯
+**[CONJECTURED]** (13 ç¹ä¸è´ã»ãã¡ k=21/20/19/18/17/16/15/14/13 ã¯ä¸åã out-of-sample ã§
+å¨äºæ¸¬çä¸­ã»k â¤ 12 ã¨ k â¥ 26 ã¯æªæ¸¬å®)ã
+11Ã11 ç©ºç¤ã¸ã®è¨åãªãã
 
-## 設定
+## è¨­å®
 
-- 各 k の盤面 model_points(k,A,B) (4k+2 点) の C(4k+2,5) 完全列挙
-  (BigInt) で spot ごとの達成 box5 値集合を計算し、
-  有限形式宇宙 ((4k+1) 原子・単原子 {±1,±2} + pair 4 系) で
-  達成形式集合を同定 (k=14: 1740 形式 (29 原子宇宙)・k=15: 1984 形式 (31 原子宇宙)・k=16: 2244 形式 (33 原子宇宙)・k=17: 2520 形式 (35 原子宇宙)・k=18: 2812 (37 原子)・
-  k=19: 3120 (39 原子)・k=20: 3444 (41 原子)・k=21: 3784・k=22: 4140・
-  k=23: 4512・k=24: 4900・k=25: 5304)。
-- 達成形式集合は**各窓内で全 spot 不変** (k=23 は全 83 spot で直接検証・
-  k=22/24/25 は各窓の first/last spot (2/窓) で検証 + 出版済み全 spot
-  計数 (alwaysBelow・conditionalCount・neverBelowAchieved) との
-  交叉検証で全 spot の集合一致を制約・k=21/20/19/18/17/16/15/14 は first/last spot 直接検証 +
-  K2730/K2727/K2726/K2725/K2724/K2723/K2722/K2721 出版分割リストとの**集合完全一致**
-  (877/795/717/643/573/507/445/387 形式の全リスト比較))。
-- 宇宙レベル below 分類 (never/conditional/always) は出版済み
-  prescan26/28/30/32/34/36/38/40/42/48/50.json の**全 spot リスト**で BigInt 独立再計算
-  (atlas (K2728) とは独立)。
-- box_q0 pin (K2685): ep− = +g2+g_{2K}・ep+ = +f_{2K}+g_{2K}。
+- å k ã®ç¤é¢ model_points(k,A,B) (4k+2 ç¹) ã® C(4k+2,5) å®å¨åæ
+  (BigInt) ã§ spot ãã¨ã®éæ box5 å¤éåãè¨ç®ãã
+  æéå½¢å¼å®å® ((4k+1) åå­ã»ååå­ {Â±1,Â±2} + pair 4 ç³») ã§
+  éæå½¢å¼éåãåå® (k=13: 1512 å½¢å¼ (27 åå­å®å®)ã»k=14: 1740 å½¢å¼ (29 åå­å®å®)ã»k=15: 1984 å½¢å¼ (31 åå­å®å®)ã»k=16: 2244 å½¢å¼ (33 åå­å®å®)ã»k=17: 2520 å½¢å¼ (35 åå­å®å®)ã»k=18: 2812 (37 åå­)ã»
+  k=19: 3120 (39 åå­)ã»k=20: 3444 (41 åå­)ã»k=21: 3784ã»k=22: 4140ã»
+  k=23: 4512ã»k=24: 4900ã»k=25: 5304)ã
+- éæå½¢å¼éåã¯**åçªåã§å¨ spot ä¸å¤** (k=23 ã¯å¨ 83 spot ã§ç´æ¥æ¤è¨¼ã»
+  k=22/24/25 ã¯åçªã® first/last spot (2/çª) ã§æ¤è¨¼ + åºçæ¸ã¿å¨ spot
+  è¨æ° (alwaysBelowã»conditionalCountã»neverBelowAchieved) ã¨ã®
+  äº¤åæ¤è¨¼ã§å¨ spot ã®éåä¸è´ãå¶ç´ã»k=21/20/19/18/17/16/15/14/13 ã¯ first/last spot ç´æ¥æ¤è¨¼ +
+  K2730/K2727/K2726/K2725/K2724/K2723/K2722/K2721/K2717 åºçåå²ãªã¹ãã¨ã®**éåå®å¨ä¸è´**
+  (877/795/717/643/573/507/445/387/333 å½¢å¼ã®å¨ãªã¹ãæ¯è¼))ã
+- å®å®ã¬ãã« below åé¡ (never/conditional/always) ã¯åºçæ¸ã¿
+  prescan24/26/28/30/32/34/36/38/40/42/48/50.json ã®**å¨ spot ãªã¹ã**ã§ BigInt ç¬ç«åè¨ç®
+  (atlas (K2728) ã¨ã¯ç¬ç«)ã
+- box_q0 pin (K2685): epâ = +g2+g_{2K}ã»ep+ = +f_{2K}+g_{2K}ã
 
-## 結果
+## çµæ
 
-1. **両窓 achieved 集合の 7↔7 交換 (12 点)**: 達成 2k²−5 形式のうち
-   2k²−12 形式は両窓共通・7 形式ずつが窓固有 (k=14: 380+7+7・k=15: 438+7+7・k=16: 500+7+7・k=17: 566+7+7・
-   k=18: 636+7+7・k=19: 710+7+7・
-   k=20: 788+7+7・k=21: 870+7+7・
-   k=22: 956+7+7・k=23: 1046+7+7・k=24: 1140+7+7・k=25: 1238+7+7)。
-2. **交換 14 形式のパラメトリック族 (12 点一致・168/168)**:
-   | # | ep− のみ | ep+ のみ | 備考 |
+1. **ä¸¡çª achieved éåã® 7â7 äº¤æ (13 ç¹)**: éæ 2kÂ²â5 å½¢å¼ã®ãã¡
+   2kÂ²â12 å½¢å¼ã¯ä¸¡çªå±éã»7 å½¢å¼ãã¤ãçªåºæ (k=13: 326+7+7ã»k=14: 380+7+7ã»k=15: 438+7+7ã»k=16: 500+7+7ã»k=17: 566+7+7ã»
+   k=18: 636+7+7ã»k=19: 710+7+7ã»
+   k=20: 788+7+7ã»k=21: 870+7+7ã»
+   k=22: 956+7+7ã»k=23: 1046+7+7ã»k=24: 1140+7+7ã»k=25: 1238+7+7)ã
+2. **äº¤æ 14 å½¢å¼ã®ãã©ã¡ããªãã¯æ (13 ç¹ä¸è´ã»182/182)**:
+   | # | epâ ã®ã¿ | ep+ ã®ã¿ | åè |
    |---|---|---|---|
-   | 1 | +2g_{2K−2} | +2f_{2K−2} | K2736 単原子則メンバ (ep− G / ep+ F) |
-   | 2 | +f_{2K−4}+g_{2K−4} | +f_{2K−4}+f_{2K} | |
-   | 3 | +g_{2K−4}+g_{2K} | +f_{2K}+g_{2K} | ep+ pin が ep+ のみ達成 |
-   | 4 | −f_{2K−10}+g_{2K} | +f_{2K}−g_{2K} | |
-   | 5 | −f_{2K−6}+g_{2K−2} | +g_{2K−4}−g_{2K} | ep+ MIN-FAMILY 形式 |
-   | 6 | −f_{2K−4}+f_{2K} | −f_{2K−10}+f_{2K−4} | ep− MIN-FAMILY 形式 |
-   | 7 | −f_{2K−4}+g_{2K−4} | −f_{2K−6}+f_{2K−2} | |
-   (行は k=14..25 の実測リストを添字規約で整理したもの。
-   実測: k=23 ep− {+2g44, +f42+g42, +g42+g46, −f36+g46, −f40+g44,
-   −f42+f46, −f42+g42}・ep+ {+2f44, +f42+f46, +f46+g46, +f46−g46,
-   +g42−g46, −f36+f42, −f40+f44} ほか k=24/25 は +2/+4 シフトで
-   全 14 形式一致。)
-3. **未達成 gap 形式 (12 点一致)**:
-   - ep− sometimes-below 未達成 = {+2f_{2K−2}, +21, +f_{2K−2}+g_{2K−2}}
-     (below 数 k=14: 36/24/24・k=15: 33/21/21・k=16: 36/25/25・k=17: 36/25/25・k=18: 40/30/30・k=19: 33/28/28・
-     k=20: 37/29/29・k=21: 36/31/31・k=22: 31/24/24・k=23: 41/32/32・
-     k=24: 38/32/32・k=25: 38/31/32)。
-   - ep− never-below 未達成 = **空集合** (12 点とも neverUniverse =
-     neverAchieved・never-below 宇宙形式はすべて達成)。
-   - ep+ never-below 未達成 = {+21, +f_{2K−4}+g_{2K−4},
-     +f_{2K−2}+g_{2K−2}}。
-   - ep+ sometimes-below 未達成: k=14 = {+2g26 30/40}・k=15 = {+2g28 30/40}・k=16 = {+2g30 31/39}・k=17 = {+2g32 36/44}・k=18 = {+2g34 33/41}・k=19 = {+2g36 33/42}・k=20 = {+2g38 31/39}・k=21 = {+2g40 35/43}・k=22 =
-     {+2g42 35/42}・k=23 = 空 (+2g44 は 41/41 spot で pin 未満の
-     always-below 未達成)・k=24 = {+2g46 29/35}・k=25 = {+2g48 36/41} —
-     **k=23 が k=14..25 で唯一の不在点** (+2g_{2K−2} の ep+ below
-     状態の k 依存)。
-4. **K2740 結果 10 の独立再検証 (全件一致)**: k=25 の gap リスト
-   (ep− sometimes {+2f48, +21, +f48+g48}・ep+ never {+21, +f46+g46,
-   +f48+g48}・ep+ sometimes {+2g48}) が本項の手法 (achieved 集合を
-   C(102,5) 完全列挙で再構築 + 出版 spot リストで宇宙分類を再計算) で
-   完全再現。宇宙計数も atlas と一致 (neverUniverse 543/557・
-   condUniverse 12/6)。
-5. **K2739 追記「k=24 ep+ 同型 3 形式」の実体初特定**:
-   {+21, +f44+g44, +f46+g46}。k=24 ep− sometimes {+2f46 38/42,
-   +21 32/42, +f46+g46 32/42} は測定前に k=23/25 からの
-   パラメトリック予測として kit README に宣言したものがそのまま的中
-   (宇宙計数 neverUniverse 499/519・condUniverse 18/4 は K2739/K2728
-   記載と一致)。
-6. **k=14 (K2721 kit・1920z 追加点・8 つ目の下向き out-of-sample)**:
-   12 点族の添字規約 (2K=28) から事前宣言した 14 交換形式・gap 形式が
-   すべて的中 (ep− のみ {+2g26, +f24+g24, +g24+g28, −f18+g28,
-   −f22+g26, −f24+f28, −f24+g24}・ep+ のみ {+2f26, +f24+f28,
-   +f28+g28, +f28−g28, +g24−g28, −f18+f24, −f22+f26}・gap は
-   ep− sometimes {+2f26 36/44, +21 24/44, +f26+g26 24/44}・ep+ never
-   {+21, +f24+g24, +f26+g26}・ep+ sometimes {+2g26 30/40})。
-   achieved 集合 (extractK.js EK=14・C(58,5) = 4,187,606 完全列挙・
-   各窓 first/last 計 4 spot) は K2721 出版分割と**集合完全一致**
-   (387 形式)。宇宙計数 (neverUniverse 178/190・condUniverse 10/5・
-   alwaysUniverse 1552/1545) は**本測定が初出** (famatlas は k=17 以上
-   のみで k=14 行が存在せず atlas 交叉検証なし・開示)。
-7. **k=15 (K2722 kit・1920z 追加点・7 つ目の下向き out-of-sample)**:
-   11 点族の添字規約 (2K=30) から事前宣言した 14 交換形式・gap 形式が
-   すべて的中 (ep− のみ {+2g28, +f26+g26, +g26+g30, −f20+g30,
-   −f24+g28, −f26+f30, −f26+g26}・ep+ のみ {+2f28, +f26+f30,
-   +f30+g30, +f30−g30, +g26−g30, −f20+f26, −f24+f28}・gap は
-   ep− sometimes {+2f28 33/40, +21 21/40, +f28+g28 21/40}・ep+ never
-   {+21, +f26+g26, +f28+g28}・ep+ sometimes {+2g28 30/40})。
-   achieved 集合 (extractK.js EK=15・C(62,5) = 6,471,002 完全列挙・
-   各窓 first/last 計 4 spot) は K2722 出版分割と**集合完全一致**
-   (445 形式)。宇宙計数 (neverUniverse 203/217・condUniverse 13/4・
-   alwaysUniverse 1768/1763) は**本測定が初出** (famatlas は k=17 以上
-   のみで k=15 行が存在せず atlas 交叉検証なし・開示)。
-8. **k=16 (K2723 kit・1920z 追加点・6 つ目の下向き out-of-sample)**:
-   10 点族の添字規約 (2K=32) から事前宣言した 14 交換形式・gap 形式が
-   すべて的中 (ep− のみ {+2g30, +f28+g28, +g28+g32, −f22+g32,
-   −f26+g30, −f28+f32, −f28+g28}・ep+ のみ {+2f30, +f28+f32,
-   +f32+g32, +f32−g32, +g28−g32, −f22+f28, −f26+f30}・gap は
-   ep− sometimes {+2f30 36/42, +21 25/42, +f30+g30 25/42}・ep+ never
-   {+21, +f28+g28, +f30+g30}・ep+ sometimes {+2g30 31/39})。
-   achieved 集合 (extractK.js EK=16・C(66,5) = 8,936,928 完全列挙・
-   各窓 first/last 計 4 spot) は K2723 出版分割と**集合完全一致**
-   (507 形式)。宇宙計数 (neverUniverse 232/243・condUniverse 9/4・
-   alwaysUniverse 2003/1997) は**本測定が初出** (famatlas は k=17 以上
-   のみで k=16 行が存在せず atlas 交叉検証なし・開示)。
-9. **k=17 (K2724 kit・1920z 追加点・5 つ目の下向き out-of-sample)**:
-   9 点族の添字規約 (2K=34) から事前宣言した 14 交換形式・gap 形式が
-   すべて的中 (ep− のみ {+2g32, +f30+g30, +g30+g34, −f24+g34,
-   −f28+g32, −f30+f34, −f30+g30}・ep+ のみ {+2f32, +f30+f34,
-   +f34+g34, +f34−g34, +g30−g34, −f24+f30, −f28+f32}・gap は
-   ep− sometimes {+2f32 36/42, +21 25/42, +f32+g32 25/42}・ep+ never
-   {+21, +f30+g30, +f32+g32}・ep+ sometimes {+2g32 36/44})。
-   achieved 集合 (extractK.js EK=17・C(70,5) = 12,103,014 完全列挙・
-   各窓 first/last 計 4 spot) は K2724 出版分割と**集合完全一致**
-   (573 形式)。宇宙計数 (neverUniverse 260/269・condUniverse 7/5・
-   alwaysUniverse 2253/2246) は atlas k=17 行 (famatlas-k17-21.json)
-   と全件一致。
-10. **k=18 (K2725 kit・1920z 追加点・4 つ目の下向き out-of-sample)**:
-   8 点族の添字規約 (2K=36) から事前宣言した 14 交換形式・gap 形式が
-   すべて的中 (ep− のみ {+2g34, +f32+g32, +g32+g36, −f26+g36,
-   −f30+g34, −f32+f36, −f32+g32}・ep+ のみ {+2f34, +f32+f36,
-   +f36+g36, +f36−g36, +g32−g36, −f26+f32, −f30+f34}・gap は
-   ep− sometimes {+2f34 40/46, +21 30/46, +f34+g34 30/46}・ep+ never
-   {+21, +f32+g32, +f34+g34}・ep+ sometimes {+2g34 33/41})。
-   achieved 集合 (extractK.js EK=18・C(74,5) = 16,108,764 完全列挙・
-   各窓 first/last 計 4 spot) は K2725 出版分割と**集合完全一致**
-   (643 形式)。宇宙計数 (neverUniverse 287/296・condUniverse 7/9・
-   alwaysUniverse 2518/2507) は atlas k=18 行 (famatlas-k17-21.json)
-   と全件一致。
-11. **k=19 (K2726 kit・1920z 追加点・3 つ目の下向き out-of-sample)**:
-   7 点族の添字規約 (2K=38) から事前宣言した 14 交換形式・gap 形式が
-   すべて的中 (ep− のみ {+2g36, +f34+g34, +g34+g38, −f28+g38,
-   −f32+g36, −f34+f38, −f34+g34}・ep+ のみ {+2f36, +f34+f38,
-   +f38+g38, +f38−g38, +g34−g38, −f28+f34, −f32+f36}・gap は
-   ep− sometimes {+2f36 33/39, +21 28/39, +f36+g36 28/39}・ep+ never
-   {+21, +f34+g34, +f36+g36}・ep+ sometimes {+2g36 33/42})。
-   achieved 集合 (extractK.js EK=19・C(78,5) = 21,111,090 完全列挙・
-   各窓 first/last 計 4 spot) は K2726 出版分割と**集合完全一致**
-   (717 形式)。宇宙計数 (neverUniverse 317/330・condUniverse 11/8・
-   alwaysUniverse 2792/2782) は atlas k=19 行 (famatlas-k17-21.json)
-   と全件一致。
-12. **k=20 (K2727 kit・1920z 追加点・2 つ目の下向き out-of-sample)**:
-   6 点族の添字規約 (2K=40) から事前宣言した 14 交換形式・gap 形式が
-   すべて的中 (ep− のみ {+2g38, +f36+g36, +g36+g40, −f30+g40,
-   −f34+g38, −f36+f40, −f36+g36}・ep+ のみ {+2f38, +f36+f40,
-   +f40+g40, +f40−g40, +g36−g40, −f30+f36, −f34+f38}・gap は
-   ep− sometimes {+2f38 37/41, +21 29/41, +f38+g38 29/41}・ep+ never
-   {+21, +f36+g36, +f38+g38}・ep+ sometimes {+2g38 31/39})。
-   achieved 集合 (extractK.js EK=20・C(82,5) = 27,285,336 完全列挙・
-   各窓 first/last 計 4 spot) は K2727 出版分割と**集合完全一致**
-   (795 形式)。宇宙計数 (neverUniverse 354/368・condUniverse 13/6・
-   alwaysUniverse 3077/3070) は atlas k=20 行 (famatlas-k17-21.json)
-   と全件一致。
-13. **k=21 (K2730 kit・1920z 追加点・下向き out-of-sample)**:
-   5 点族の添字規約 (2K=42) から事前宣言した 14 交換形式・gap 形式が
-   すべて的中 (ep− のみ {+2g40, +f38+g38, +g38+g42, −f32+g42,
-   −f36+g40, −f38+f42, −f38+g38}・ep+ のみ {+2f40, +f38+f42,
-   +f42+g42, +f42−g42, +g38−g42, −f32+f38, −f36+f40}・gap は
-   ep− sometimes {+2f40 36/41, +21 31/41, +f40+g40 31/41}・ep+ never
-   {+21, +f38+g38, +f40+g40}・ep+ sometimes {+2g40 35/43})。
-   achieved 集合 (extractK.js EK=21・C(86,5) = 34,826,302 完全列挙・
-   各窓 first/last 計 4 spot) は K2730 出版分割と**集合完全一致**
-   (877 形式)。宇宙計数 (neverUniverse 389/400・condUniverse 10/6・
-   alwaysUniverse 3385/3378) は atlas k=21 行 (famatlas-k17-21.json)
-   と全件一致。
-14. **k=22 (K2735 kit・追加点)**: 交換 7↔7・14 形式すべて予測どおり
-   (ep− のみ {+2g42, +f40+g40, +g40+g44, −f34+g44, −f38+g42,
-   −f40+f44, −f40+g40}・ep+ のみ {+2f42, +f40+f44, +f44+g44,
-   +f44−g44, +g40−g44, −f34+f40, −f38+f42})・gap も
-   ep− sometimes {+2f42 31/35, +21 24/35, +f42+g42 24/35}・
-   ep+ never {+21, +f40+g40, +f42+g42}・ep+ sometimes {+2g42 35/42}
-   で族どおり。宇宙計数 (neverUniverse 424/436・condUniverse 12/7)
-   は atlas k=22 行 (famatlas-k22-24.json) と全件一致。
-15. **+21 (2·'1' 原子) の特異性**: 12 点とも両窓で未達成かつ
-   ep− では sometimes-below・ep+ では never-below。gap 両窓に常在
-   する唯一の形式。機構は未解明 (follow-up)。
+   | 1 | +2g_{2Kâ2} | +2f_{2Kâ2} | K2736 ååå­åã¡ã³ã (epâ G / ep+ F) |
+   | 2 | +f_{2Kâ4}+g_{2Kâ4} | +f_{2Kâ4}+f_{2K} | |
+   | 3 | +g_{2Kâ4}+g_{2K} | +f_{2K}+g_{2K} | ep+ pin ã ep+ ã®ã¿éæ |
+   | 4 | âf_{2Kâ10}+g_{2K} | +f_{2K}âg_{2K} | |
+   | 5 | âf_{2Kâ6}+g_{2Kâ2} | +g_{2Kâ4}âg_{2K} | ep+ MIN-FAMILY å½¢å¼ |
+   | 6 | âf_{2Kâ4}+f_{2K} | âf_{2Kâ10}+f_{2Kâ4} | epâ MIN-FAMILY å½¢å¼ |
+   | 7 | âf_{2Kâ4}+g_{2Kâ4} | âf_{2Kâ6}+f_{2Kâ2} | |
+   (è¡ã¯ k=13..25 ã®å®æ¸¬ãªã¹ããæ·»å­è¦ç´ã§æ´çãããã®ã
+   å®æ¸¬: k=23 epâ {+2g44, +f42+g42, +g42+g46, âf36+g46, âf40+g44,
+   âf42+f46, âf42+g42}ã»ep+ {+2f44, +f42+f46, +f46+g46, +f46âg46,
+   +g42âg46, âf36+f42, âf40+f44} ã»ã k=24/25 ã¯ +2/+4 ã·ããã§
+   å¨ 14 å½¢å¼ä¸è´ã)
+3. **æªéæ gap å½¢å¼ (13 ç¹ä¸è´)**:
+   - epâ sometimes-below æªéæ = {+2f_{2Kâ2}, +21, +f_{2Kâ2}+g_{2Kâ2}}
+     (below æ° k=13: 34/22/22ã»k=14: 36/24/24ã»k=15: 33/21/21ã»k=16: 36/25/25ã»k=17: 36/25/25ã»k=18: 40/30/30ã»k=19: 33/28/28ã»
+     k=20: 37/29/29ã»k=21: 36/31/31ã»k=22: 31/24/24ã»k=23: 41/32/32ã»
+     k=24: 38/32/32ã»k=25: 38/31/32)ã
+   - epâ never-below æªéæ = **ç©ºéå** (13 ç¹ã¨ã neverUniverse =
+     neverAchievedã»never-below å®å®å½¢å¼ã¯ãã¹ã¦éæ)ã
+   - ep+ never-below æªéæ = {+21, +f_{2Kâ4}+g_{2Kâ4},
+     +f_{2Kâ2}+g_{2Kâ2}}ã
+   - ep+ sometimes-below æªéæ: k=13 = {+2g24 25/36}ã»k=14 = {+2g26 30/40}ã»k=15 = {+2g28 30/40}ã»k=16 = {+2g30 31/39}ã»k=17 = {+2g32 36/44}ã»k=18 = {+2g34 33/41}ã»k=19 = {+2g36 33/42}ã»k=20 = {+2g38 31/39}ã»k=21 = {+2g40 35/43}ã»k=22 =
+     {+2g42 35/42}ã»k=23 = ç©º (+2g44 ã¯ 41/41 spot ã§ pin æªæºã®
+     always-below æªéæ)ã»k=24 = {+2g46 29/35}ã»k=25 = {+2g48 36/41} â
+     **k=23 ã k=13..25 ã§å¯ä¸ã®ä¸å¨ç¹** (+2g_{2Kâ2} ã® ep+ below
+     ç¶æã® k ä¾å­)ã
+4. **K2740 çµæ 10 ã®ç¬ç«åæ¤è¨¼ (å¨ä»¶ä¸è´)**: k=25 ã® gap ãªã¹ã
+   (epâ sometimes {+2f48, +21, +f48+g48}ã»ep+ never {+21, +f46+g46,
+   +f48+g48}ã»ep+ sometimes {+2g48}) ãæ¬é ã®ææ³ (achieved éåã
+   C(102,5) å®å¨åæã§åæ§ç¯ + åºç spot ãªã¹ãã§å®å®åé¡ãåè¨ç®) ã§
+   å®å¨åç¾ãå®å®è¨æ°ã atlas ã¨ä¸è´ (neverUniverse 543/557ã»
+   condUniverse 12/6)ã
+5. **K2739 è¿½è¨ãk=24 ep+ åå 3 å½¢å¼ãã®å®ä½åç¹å®**:
+   {+21, +f44+g44, +f46+g46}ãk=24 epâ sometimes {+2f46 38/42,
+   +21 32/42, +f46+g46 32/42} ã¯æ¸¬å®åã« k=23/25 ããã®
+   ãã©ã¡ããªãã¯äºæ¸¬ã¨ãã¦ kit README ã«å®£è¨ãããã®ããã®ã¾ã¾çä¸­
+   (å®å®è¨æ° neverUniverse 499/519ã»condUniverse 18/4 ã¯ K2739/K2728
+   è¨è¼ã¨ä¸è´)ã
+6. **k=13 (K2717 kitã»1920z è¿½å ç¹ã»9 ã¤ç®ã®ä¸åã out-of-sample)**:
+   13 ç¹æã®æ·»å­è¦ç´ (2K=26) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g24, +f22+g22, +g22+g26, âf16+g26,
+   âf20+g24, âf22+f26, âf22+g22}ã»ep+ ã®ã¿ {+2f24, +f22+f26,
+   +f26+g26, +f26âg26, +g22âg26, âf16+f22, âf20+f24}ã»gap ã¯
+   epâ sometimes {+2f24 34/42, +21 22/42, +f24+g24 22/42}ã»ep+ never
+   {+21, +f22+g22, +f24+g24}ã»ep+ sometimes {+2g24 25/36})ã
+   achieved éå (extractK.js EK=13ã»C(54,5) = 3,162,510 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2717 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (333 å½¢å¼)ãå®å®è¨æ° (neverUniverse 156/165ã»condUniverse 7/4ã»
+   alwaysUniverse 1349/1343) ã¯**æ¬æ¸¬å®ãååº** (famatlas ã¯ k=17 ä»¥ä¸
+   ã®ã¿ã§ k=13 è¡ãå­å¨ãã atlas äº¤åæ¤è¨¼ãªãã»éç¤º)ã
+7. **k=14 (K2721 kitã»1920z è¿½å ç¹ã»8 ã¤ç®ã®ä¸åã out-of-sample)**:
+   12 ç¹æã®æ·»å­è¦ç´ (2K=28) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g26, +f24+g24, +g24+g28, âf18+g28,
+   âf22+g26, âf24+f28, âf24+g24}ã»ep+ ã®ã¿ {+2f26, +f24+f28,
+   +f28+g28, +f28âg28, +g24âg28, âf18+f24, âf22+f26}ã»gap ã¯
+   epâ sometimes {+2f26 36/44, +21 24/44, +f26+g26 24/44}ã»ep+ never
+   {+21, +f24+g24, +f26+g26}ã»ep+ sometimes {+2g26 30/40})ã
+   achieved éå (extractK.js EK=14ã»C(58,5) = 4,187,606 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2721 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (387 å½¢å¼)ãå®å®è¨æ° (neverUniverse 178/190ã»condUniverse 10/5ã»
+   alwaysUniverse 1552/1545) ã¯**æ¬æ¸¬å®ãååº** (famatlas ã¯ k=17 ä»¥ä¸
+   ã®ã¿ã§ k=14 è¡ãå­å¨ãã atlas äº¤åæ¤è¨¼ãªãã»éç¤º)ã
+8. **k=15 (K2722 kitã»1920z è¿½å ç¹ã»7 ã¤ç®ã®ä¸åã out-of-sample)**:
+   11 ç¹æã®æ·»å­è¦ç´ (2K=30) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g28, +f26+g26, +g26+g30, âf20+g30,
+   âf24+g28, âf26+f30, âf26+g26}ã»ep+ ã®ã¿ {+2f28, +f26+f30,
+   +f30+g30, +f30âg30, +g26âg30, âf20+f26, âf24+f28}ã»gap ã¯
+   epâ sometimes {+2f28 33/40, +21 21/40, +f28+g28 21/40}ã»ep+ never
+   {+21, +f26+g26, +f28+g28}ã»ep+ sometimes {+2g28 30/40})ã
+   achieved éå (extractK.js EK=15ã»C(62,5) = 6,471,002 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2722 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (445 å½¢å¼)ãå®å®è¨æ° (neverUniverse 203/217ã»condUniverse 13/4ã»
+   alwaysUniverse 1768/1763) ã¯**æ¬æ¸¬å®ãååº** (famatlas ã¯ k=17 ä»¥ä¸
+   ã®ã¿ã§ k=15 è¡ãå­å¨ãã atlas äº¤åæ¤è¨¼ãªãã»éç¤º)ã
+9. **k=16 (K2723 kitã»1920z è¿½å ç¹ã»6 ã¤ç®ã®ä¸åã out-of-sample)**:
+   10 ç¹æã®æ·»å­è¦ç´ (2K=32) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g30, +f28+g28, +g28+g32, âf22+g32,
+   âf26+g30, âf28+f32, âf28+g28}ã»ep+ ã®ã¿ {+2f30, +f28+f32,
+   +f32+g32, +f32âg32, +g28âg32, âf22+f28, âf26+f30}ã»gap ã¯
+   epâ sometimes {+2f30 36/42, +21 25/42, +f30+g30 25/42}ã»ep+ never
+   {+21, +f28+g28, +f30+g30}ã»ep+ sometimes {+2g30 31/39})ã
+   achieved éå (extractK.js EK=16ã»C(66,5) = 8,936,928 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2723 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (507 å½¢å¼)ãå®å®è¨æ° (neverUniverse 232/243ã»condUniverse 9/4ã»
+   alwaysUniverse 2003/1997) ã¯**æ¬æ¸¬å®ãååº** (famatlas ã¯ k=17 ä»¥ä¸
+   ã®ã¿ã§ k=16 è¡ãå­å¨ãã atlas äº¤åæ¤è¨¼ãªãã»éç¤º)ã
+10. **k=17 (K2724 kitã»1920z è¿½å ç¹ã»5 ã¤ç®ã®ä¸åã out-of-sample)**:
+   9 ç¹æã®æ·»å­è¦ç´ (2K=34) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g32, +f30+g30, +g30+g34, âf24+g34,
+   âf28+g32, âf30+f34, âf30+g30}ã»ep+ ã®ã¿ {+2f32, +f30+f34,
+   +f34+g34, +f34âg34, +g30âg34, âf24+f30, âf28+f32}ã»gap ã¯
+   epâ sometimes {+2f32 36/42, +21 25/42, +f32+g32 25/42}ã»ep+ never
+   {+21, +f30+g30, +f32+g32}ã»ep+ sometimes {+2g32 36/44})ã
+   achieved éå (extractK.js EK=17ã»C(70,5) = 12,103,014 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2724 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (573 å½¢å¼)ãå®å®è¨æ° (neverUniverse 260/269ã»condUniverse 7/5ã»
+   alwaysUniverse 2253/2246) ã¯ atlas k=17 è¡ (famatlas-k17-21.json)
+   ã¨å¨ä»¶ä¸è´ã
+11. **k=18 (K2725 kitã»1920z è¿½å ç¹ã»4 ã¤ç®ã®ä¸åã out-of-sample)**:
+   8 ç¹æã®æ·»å­è¦ç´ (2K=36) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g34, +f32+g32, +g32+g36, âf26+g36,
+   âf30+g34, âf32+f36, âf32+g32}ã»ep+ ã®ã¿ {+2f34, +f32+f36,
+   +f36+g36, +f36âg36, +g32âg36, âf26+f32, âf30+f34}ã»gap ã¯
+   epâ sometimes {+2f34 40/46, +21 30/46, +f34+g34 30/46}ã»ep+ never
+   {+21, +f32+g32, +f34+g34}ã»ep+ sometimes {+2g34 33/41})ã
+   achieved éå (extractK.js EK=18ã»C(74,5) = 16,108,764 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2725 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (643 å½¢å¼)ãå®å®è¨æ° (neverUniverse 287/296ã»condUniverse 7/9ã»
+   alwaysUniverse 2518/2507) ã¯ atlas k=18 è¡ (famatlas-k17-21.json)
+   ã¨å¨ä»¶ä¸è´ã
+12. **k=19 (K2726 kitã»1920z è¿½å ç¹ã»3 ã¤ç®ã®ä¸åã out-of-sample)**:
+   7 ç¹æã®æ·»å­è¦ç´ (2K=38) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g36, +f34+g34, +g34+g38, âf28+g38,
+   âf32+g36, âf34+f38, âf34+g34}ã»ep+ ã®ã¿ {+2f36, +f34+f38,
+   +f38+g38, +f38âg38, +g34âg38, âf28+f34, âf32+f36}ã»gap ã¯
+   epâ sometimes {+2f36 33/39, +21 28/39, +f36+g36 28/39}ã»ep+ never
+   {+21, +f34+g34, +f36+g36}ã»ep+ sometimes {+2g36 33/42})ã
+   achieved éå (extractK.js EK=19ã»C(78,5) = 21,111,090 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2726 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (717 å½¢å¼)ãå®å®è¨æ° (neverUniverse 317/330ã»condUniverse 11/8ã»
+   alwaysUniverse 2792/2782) ã¯ atlas k=19 è¡ (famatlas-k17-21.json)
+   ã¨å¨ä»¶ä¸è´ã
+13. **k=20 (K2727 kitã»1920z è¿½å ç¹ã»2 ã¤ç®ã®ä¸åã out-of-sample)**:
+   6 ç¹æã®æ·»å­è¦ç´ (2K=40) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g38, +f36+g36, +g36+g40, âf30+g40,
+   âf34+g38, âf36+f40, âf36+g36}ã»ep+ ã®ã¿ {+2f38, +f36+f40,
+   +f40+g40, +f40âg40, +g36âg40, âf30+f36, âf34+f38}ã»gap ã¯
+   epâ sometimes {+2f38 37/41, +21 29/41, +f38+g38 29/41}ã»ep+ never
+   {+21, +f36+g36, +f38+g38}ã»ep+ sometimes {+2g38 31/39})ã
+   achieved éå (extractK.js EK=20ã»C(82,5) = 27,285,336 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2727 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (795 å½¢å¼)ãå®å®è¨æ° (neverUniverse 354/368ã»condUniverse 13/6ã»
+   alwaysUniverse 3077/3070) ã¯ atlas k=20 è¡ (famatlas-k17-21.json)
+   ã¨å¨ä»¶ä¸è´ã
+14. **k=21 (K2730 kitã»1920z è¿½å ç¹ã»ä¸åã out-of-sample)**:
+   5 ç¹æã®æ·»å­è¦ç´ (2K=42) ããäºåå®£è¨ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ã
+   ãã¹ã¦çä¸­ (epâ ã®ã¿ {+2g40, +f38+g38, +g38+g42, âf32+g42,
+   âf36+g40, âf38+f42, âf38+g38}ã»ep+ ã®ã¿ {+2f40, +f38+f42,
+   +f42+g42, +f42âg42, +g38âg42, âf32+f38, âf36+f40}ã»gap ã¯
+   epâ sometimes {+2f40 36/41, +21 31/41, +f40+g40 31/41}ã»ep+ never
+   {+21, +f38+g38, +f40+g40}ã»ep+ sometimes {+2g40 35/43})ã
+   achieved éå (extractK.js EK=21ã»C(86,5) = 34,826,302 å®å¨åæã»
+   åçª first/last è¨ 4 spot) ã¯ K2730 åºçåå²ã¨**éåå®å¨ä¸è´**
+   (877 å½¢å¼)ãå®å®è¨æ° (neverUniverse 389/400ã»condUniverse 10/6ã»
+   alwaysUniverse 3385/3378) ã¯ atlas k=21 è¡ (famatlas-k17-21.json)
+   ã¨å¨ä»¶ä¸è´ã
+15. **k=22 (K2735 kitã»è¿½å ç¹)**: äº¤æ 7â7ã»14 å½¢å¼ãã¹ã¦äºæ¸¬ã©ãã
+   (epâ ã®ã¿ {+2g42, +f40+g40, +g40+g44, âf34+g44, âf38+g42,
+   âf40+f44, âf40+g40}ã»ep+ ã®ã¿ {+2f42, +f40+f44, +f44+g44,
+   +f44âg44, +g40âg44, âf34+f40, âf38+f42})ã»gap ã
+   epâ sometimes {+2f42 31/35, +21 24/35, +f42+g42 24/35}ã»
+   ep+ never {+21, +f40+g40, +f42+g42}ã»ep+ sometimes {+2g42 35/42}
+   ã§æã©ãããå®å®è¨æ° (neverUniverse 424/436ã»condUniverse 12/7)
+   ã¯ atlas k=22 è¡ (famatlas-k22-24.json) ã¨å¨ä»¶ä¸è´ã
+16. **+21 (2Â·'1' åå­) ã®ç¹ç°æ§**: 13 ç¹ã¨ãä¸¡çªã§æªéæãã¤
+   epâ ã§ã¯ sometimes-belowã»ep+ ã§ã¯ never-belowãgap ä¸¡çªã«å¸¸å¨
+   ããå¯ä¸ã®å½¢å¼ãæ©æ§ã¯æªè§£æ (follow-up)ã
 
-## 実行方法・検証
+## å®è¡æ¹æ³ã»æ¤è¨¼
 
 kit README (research/experiments/achieved-exchange-1820z-20261220/)
-参照。k=23 の測定は s44 kit の gapforms44.js (全 83 spot の achieved
-不変を直接検証・outputs/gapforms44.json)。k=22/24/25 は
-extract25.js/extractK.js (spot 1 個の C(4k+2,5) 完全列挙・k=25 は
-83,291,018 subset・k=24 は 67,910,864・k=22 は 43,949,268) +
-gapforms22x/24x/25x.js (出版 spot リスト全 spot の宇宙 below 分類
-再計算 + 期待値交叉チェック allOK true)。k=21 は gapforms21x.js
-(EK=21・spot リストは prescan40.json perSpot から直接読み込み・
-2 回実行で byte 一致)・k=20 は gapforms20x.js (EK=20・spot リストは
-prescan38.json perSpot から直接読み込み・2 回実行で byte 一致)・
-k=19 は gapforms19x.js (EK=19・spot リストは prescan36.json perSpot
-から直接読み込み・2 回実行で byte 一致)・k=18 は gapforms18x.js
-(EK=18・spot リストは prescan34.json perSpot から直接読み込み・
-2 回実行で byte 一致)・k=14 は gapforms14x.js (EK=14・spot リストは
-prescan26.json perSpot から直接読み込み・2 回実行で byte 一致)・
-k=15 は gapforms15x.js (EK=15・spot リストは
-prescan28.json perSpot から直接読み込み・2 回実行で byte 一致)・
-k=16 は gapforms16x.js (EK=16・spot リストは
-prescan30.json perSpot から直接読み込み・2 回実行で byte 一致)・
-k=17 は gapforms17x.js (EK=17・spot リストは
-prescan32.json perSpot から直接読み込み・2 回実行で byte 一致)。
+åç§ãk=23 ã®æ¸¬å®ã¯ s44 kit ã® gapforms44.js (å¨ 83 spot ã® achieved
+ä¸å¤ãç´æ¥æ¤è¨¼ã»outputs/gapforms44.json)ãk=22/24/25 ã¯
+extract25.js/extractK.js (spot 1 åã® C(4k+2,5) å®å¨åæã»k=25 ã¯
+83,291,018 subsetã»k=24 ã¯ 67,910,864ã»k=22 ã¯ 43,949,268) +
+gapforms22x/24x/25x.js (åºç spot ãªã¹ãå¨ spot ã®å®å® below åé¡
+åè¨ç® + æå¾å¤äº¤åãã§ãã¯ allOK true)ãk=21 ã¯ gapforms21x.js
+(EK=21ã»spot ãªã¹ãã¯ prescan40.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿ã»
+2 åå®è¡ã§ byte ä¸è´)ã»k=20 ã¯ gapforms20x.js (EK=20ã»spot ãªã¹ãã¯
+prescan38.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿ã»2 åå®è¡ã§ byte ä¸è´)ã»
+k=19 ã¯ gapforms19x.js (EK=19ã»spot ãªã¹ãã¯ prescan36.json perSpot
+ããç´æ¥èª­ã¿è¾¼ã¿ã»2 åå®è¡ã§ byte ä¸è´)ã»k=18 ã¯ gapforms18x.js
+(EK=18ã»spot ãªã¹ãã¯ prescan34.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿ã»
+2 åå®è¡ã§ byte ä¸è´)ã»k=14 ã¯ gapforms14x.js (EK=14ã»spot ãªã¹ãã¯
+prescan26.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿ã»2 åå®è¡ã§ byte ä¸è´)ã»
+k=15 ã¯ gapforms15x.js (EK=15ã»spot ãªã¹ãã¯
+prescan28.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿ã»2 åå®è¡ã§ byte ä¸è´)ã»
+k=16 ã¯ gapforms16x.js (EK=16ã»spot ãªã¹ãã¯
+prescan30.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿ã»2 åå®è¡ã§ byte ä¸è´)ã»
+k=17 ã¯ gapforms17x.js (EK=17ã»spot ãªã¹ãã¯
+prescan32.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿ã»2 åå®è¡ã§ byte ä¸è´)ã»
+k=13 ã¯ gapforms13x.js (EK=13ã»spot ãªã¹ãã¯
+prescan24.json perSpot ããç´æ¥èª­ã¿è¾¼ã¿ã»2 åå®è¡ã§ byte ä¸è´)ã
 
-## エピステミック状態
+## ã¨ãã¹ãããã¯ç¶æ
 
-[COMPUTED] (k=14..25 有限)。交換族・gap 形式族の全称化は
-[CONJECTURED] (12 点パラメトリック一致・うち k=21/20/19/18/17/16/15/14 は下向き
-out-of-sample で全予測的中・k ≤ 13 と k ≥ 26 は未測定)。K2736 単原子則が交換の
-非空性を全称的に強制する点は定理帰結。
-11×11 空盤 UNKNOWN (不変)。verdicts 不消費。
-check.py/build.py 未実施 (repo checkout なし・慣例開示)。
+[COMPUTED] (k=13..25 æé)ãäº¤ææã»gap å½¢å¼æã®å¨ç§°åã¯
+[CONJECTURED] (13 ç¹ãã©ã¡ããªãã¯ä¸è´ã»ãã¡ k=21/20/19/18/17/16/15/14/13 ã¯ä¸åã
+out-of-sample ã§å¨äºæ¸¬çä¸­ã»k â¤ 12 ã¨ k â¥ 26 ã¯æªæ¸¬å®)ãK2736 ååå­åãäº¤æã®
+éç©ºæ§ãå¨ç§°çã«å¼·å¶ããç¹ã¯å®çå¸°çµã
+11Ã11 ç©ºç¤ UNKNOWN (ä¸å¤)ãverdicts ä¸æ¶è²»ã
+check.py/build.py æªå®æ½ (repo checkout ãªãã»æ£ä¾éç¤º)ã
 
-## 追記 (2026-12-20・同セッション第 2 版・k=22 追加点と実行開示)
+## è¿½è¨ (2026-12-20ã»åã»ãã·ã§ã³ç¬¬ 2 çã»k=22 è¿½å ç¹ã¨å®è¡éç¤º)
 
-初版 (k=23/24/25 3 点) の出版後、同セッションで k=22 (K2735 kit)
-を追加測定し 4 点目として本項を更新した (交換 7↔7・14 形式・gap
-形式すべてパラメトリック予測どおり・atlas k=22 行 (famatlas-k22-24.json)
-計数一致・ep+ sometimes {+2g42 35/42} で k=23 が k=22..25 で唯一の
-不在点と確定)。
+åç (k=23/24/25 3 ç¹) ã®åºçå¾ãåã»ãã·ã§ã³ã§ k=22 (K2735 kit)
+ãè¿½å æ¸¬å®ã 4 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãã (äº¤æ 7â7ã»14 å½¢å¼ã»gap
+å½¢å¼ãã¹ã¦ãã©ã¡ããªãã¯äºæ¸¬ã©ããã»atlas k=22 è¡ (famatlas-k22-24.json)
+è¨æ°ä¸è´ã»ep+ sometimes {+2g42 35/42} ã§ k=23 ã k=22..25 ã§å¯ä¸ã®
+ä¸å¨ç¹ã¨ç¢ºå®)ã
 
-**実行開示 (EK バグ)**: k=22 の初回実行で gapforms22x.js が
-extractK.js を呼ぶ際に K パラメータ (EK 環境変数) を渡さず、
-extractK.js のデフォルト K=24 で achieved 集合が計算されていた
-(交換が 13↔13・共通 1134 というありえない出力で即座に検出)。
-EK=22 を明示指定して再実行し正しい結果 (7↔7・共通 956) を得た。
-誤った初回出力は出版していない。gapforms24x.js はデフォルト K=24
-が意図どおりのため結果に影響なし (kit README に開示)。
+**å®è¡éç¤º (EK ãã°)**: k=22 ã®ååå®è¡ã§ gapforms22x.js ã
+extractK.js ãå¼ã¶éã« K ãã©ã¡ã¼ã¿ (EK ç°å¢å¤æ°) ãæ¸¡ããã
+extractK.js ã®ããã©ã«ã K=24 ã§ achieved éåãè¨ç®ããã¦ãã
+(äº¤æã 13â13ã»å±é 1134 ã¨ããããããªãåºåã§å³åº§ã«æ¤åº)ã
+EK=22 ãæç¤ºæå®ãã¦åå®è¡ãæ­£ããçµæ (7â7ã»å±é 956) ãå¾ãã
+èª¤ã£ãåååºåã¯åºçãã¦ããªããgapforms24x.js ã¯ããã©ã«ã K=24
+ãæå³ã©ããã®ããçµæã«å½±é¿ãªã (kit README ã«éç¤º)ã
 
-## 追記 2 (2026-12-20 1920z セッション・第 3 版・k=21 下向き out-of-sample)
+## è¿½è¨ 2 (2026-12-20 1920z ã»ãã·ã§ã³ã»ç¬¬ 3 çã»k=21 ä¸åã out-of-sample)
 
-第 2 版 (k=22..25 4 点) の出版後、別セッション (1920z) で k=21
-(K2730 kit) を追加測定し 5 点目として本項を更新した。k=21 は
-**測定済み範囲 (k=22..25) の下側の out-of-sample** であり、5 点族
-の添字規約から 14 交換形式・gap 形式を事前宣言して実行した結果
-すべて的中 (交換 870+7+7・gap 7 形式すべて予測どおり・atlas k=21 行
-(famatlas-k17-21.json) 宇宙計数全件一致・achieved 集合は K2730 出版
-分割と集合完全一致)。k=21 の ep+ sometimes {+2g40 35/43} の存在により
-**k=23 は k=21..25 全範囲で唯一の +2g_{2K−2} 不在点**と確定。
-実行環境のリセット (sandbox 停止) が発生したが、k=21 測定は全て
-リセット後の再取得ファイル (GitHub 出版版・sha256 検証済み kit) から
-実行しており結果への影響なし。EK=21 は全呼び出しで明示 (初回から
-全予測的中・EK バグの再発なし)。
+ç¬¬ 2 ç (k=22..25 4 ç¹) ã®åºçå¾ãå¥ã»ãã·ã§ã³ (1920z) ã§ k=21
+(K2730 kit) ãè¿½å æ¸¬å®ã 5 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=21 ã¯
+**æ¸¬å®æ¸ã¿ç¯å² (k=22..25) ã®ä¸å´ã® out-of-sample** ã§ããã5 ç¹æ
+ã®æ·»å­è¦ç´ãã 14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæ
+ãã¹ã¦çä¸­ (äº¤æ 870+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»atlas k=21 è¡
+(famatlas-k17-21.json) å®å®è¨æ°å¨ä»¶ä¸è´ã»achieved éåã¯ K2730 åºç
+åå²ã¨éåå®å¨ä¸è´)ãk=21 ã® ep+ sometimes {+2g40 35/43} ã®å­å¨ã«ãã
+**k=23 ã¯ k=21..25 å¨ç¯å²ã§å¯ä¸ã® +2g_{2Kâ2} ä¸å¨ç¹**ã¨ç¢ºå®ã
+å®è¡ç°å¢ã®ãªã»ãã (sandbox åæ­¢) ãçºçããããk=21 æ¸¬å®ã¯å¨ã¦
+ãªã»ããå¾ã®ååå¾ãã¡ã¤ã« (GitHub åºççã»sha256 æ¤è¨¼æ¸ã¿ kit) ãã
+å®è¡ãã¦ããçµæã¸ã®å½±é¿ãªããEK=21 ã¯å¨å¼ã³åºãã§æç¤º (ååãã
+å¨äºæ¸¬çä¸­ã»EK ãã°ã®åçºãªã)ã
 
-## 追記 3 (2026-12-20 1920z セッション続行・第 4 版・k=20 2 つ目の下向き out-of-sample)
+## è¿½è¨ 3 (2026-12-20 1920z ã»ãã·ã§ã³ç¶è¡ã»ç¬¬ 4 çã»k=20 2 ã¤ç®ã®ä¸åã out-of-sample)
 
-第 3 版 (k=21..25 5 点) の出版後、同 1920z セッションの続行で k=20
-(K2727 kit) を追加測定し 6 点目として本項を更新した。k=20 も
-**測定済み範囲 (k=21..25) の下側の out-of-sample** であり、6 点族の
-添字規約 (2K=40・2K−2=38・2K−4=36・2K−6=34・2K−10=30) から
-14 交換形式・gap 形式を事前宣言して実行した結果すべて的中
-(交換 788+7+7・gap 7 形式すべて予測どおり・atlas k=20 行
-(famatlas-k17-21.json) 宇宙計数全件一致・achieved 集合は K2727 出版
-分割と集合完全一致 (795 形式))。k=20 の ep+ sometimes {+2g38 31/39}
-の存在により **k=23 は k=20..25 全範囲で唯一の +2g_{2K−2} 不在点**
-が確定したまま変わらず。EK=20 は全呼び出しで明示 (EK バグなし・
-2 回実行で byte 一致)。6 点とも ep− never-below 未達成は空集合・
-+21 は両窓 gap 常在 (結果 9)。
+ç¬¬ 3 ç (k=21..25 5 ç¹) ã®åºçå¾ãå 1920z ã»ãã·ã§ã³ã®ç¶è¡ã§ k=20
+(K2727 kit) ãè¿½å æ¸¬å®ã 6 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=20 ã
+**æ¸¬å®æ¸ã¿ç¯å² (k=21..25) ã®ä¸å´ã® out-of-sample** ã§ããã6 ç¹æã®
+æ·»å­è¦ç´ (2K=40ã»2Kâ2=38ã»2Kâ4=36ã»2Kâ6=34ã»2Kâ10=30) ãã
+14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæãã¹ã¦çä¸­
+(äº¤æ 788+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»atlas k=20 è¡
+(famatlas-k17-21.json) å®å®è¨æ°å¨ä»¶ä¸è´ã»achieved éåã¯ K2727 åºç
+åå²ã¨éåå®å¨ä¸è´ (795 å½¢å¼))ãk=20 ã® ep+ sometimes {+2g38 31/39}
+ã®å­å¨ã«ãã **k=23 ã¯ k=20..25 å¨ç¯å²ã§å¯ä¸ã® +2g_{2Kâ2} ä¸å¨ç¹**
+ãç¢ºå®ããã¾ã¾å¤ããããEK=20 ã¯å¨å¼ã³åºãã§æç¤º (EK ãã°ãªãã»
+2 åå®è¡ã§ byte ä¸è´)ã6 ç¹ã¨ã epâ never-below æªéæã¯ç©ºéåã»
++21 ã¯ä¸¡çª gap å¸¸å¨ (çµæ 9)ã
 
-## 追記 4 (2026-12-20 1920z セッション続行・第 5 版・k=19 3 つ目の下向き out-of-sample)
+## è¿½è¨ 4 (2026-12-20 1920z ã»ãã·ã§ã³ç¶è¡ã»ç¬¬ 5 çã»k=19 3 ã¤ç®ã®ä¸åã out-of-sample)
 
-第 4 版 (k=20..25 6 点) の出版後、同 1920z セッションの続行で k=19
-(K2726 kit) を追加測定し 7 点目として本項を更新した。k=19 も
-**測定済み範囲 (k=20..25) の下側の out-of-sample** であり、7 点族の
-添字規約 (2K=38・2K−2=36・2K−4=34・2K−6=32・2K−10=28) から
-14 交換形式・gap 形式を事前宣言して実行した結果すべて的中
-(交換 710+7+7・gap 7 形式すべて予測どおり・atlas k=19 行
-(famatlas-k17-21.json) 宇宙計数全件一致・achieved 集合は K2726 出版
-分割と集合完全一致 (717 形式))。**2K−10 = 28 系 (最小添字族) まで
-7 点連続で下向き外挿が的中**。k=23 は k=19..25 全範囲で唯一の
-+2g_{2K−2} 不在点のまま。EK=19 は全呼び出しで明示 (バグなし・
-2 回実行で byte 一致)。7 点とも ep− never-below 未達成は空集合・
-+21 は両窓 gap 常在 (結果 10)。
-なお第 4 版の kit README では結果 7 (k=20) ブロックの挿入が編集上
-置換漏れしていた (測定・検証は完了しており結果への影響なし・
-第 5 版 kit README で結果 7/8 として補記し開示)。
+ç¬¬ 4 ç (k=20..25 6 ç¹) ã®åºçå¾ãå 1920z ã»ãã·ã§ã³ã®ç¶è¡ã§ k=19
+(K2726 kit) ãè¿½å æ¸¬å®ã 7 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=19 ã
+**æ¸¬å®æ¸ã¿ç¯å² (k=20..25) ã®ä¸å´ã® out-of-sample** ã§ããã7 ç¹æã®
+æ·»å­è¦ç´ (2K=38ã»2Kâ2=36ã»2Kâ4=34ã»2Kâ6=32ã»2Kâ10=28) ãã
+14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæãã¹ã¦çä¸­
+(äº¤æ 710+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»atlas k=19 è¡
+(famatlas-k17-21.json) å®å®è¨æ°å¨ä»¶ä¸è´ã»achieved éåã¯ K2726 åºç
+åå²ã¨éåå®å¨ä¸è´ (717 å½¢å¼))ã**2Kâ10 = 28 ç³» (æå°æ·»å­æ) ã¾ã§
+7 ç¹é£ç¶ã§ä¸åãå¤æ¿ãçä¸­**ãk=23 ã¯ k=19..25 å¨ç¯å²ã§å¯ä¸ã®
++2g_{2Kâ2} ä¸å¨ç¹ã®ã¾ã¾ãEK=19 ã¯å¨å¼ã³åºãã§æç¤º (ãã°ãªãã»
+2 åå®è¡ã§ byte ä¸è´)ã7 ç¹ã¨ã epâ never-below æªéæã¯ç©ºéåã»
++21 ã¯ä¸¡çª gap å¸¸å¨ (çµæ 10)ã
+ãªãç¬¬ 4 çã® kit README ã§ã¯çµæ 7 (k=20) ãã­ãã¯ã®æ¿å¥ãç·¨éä¸
+ç½®ææ¼ããã¦ãã (æ¸¬å®ã»æ¤è¨¼ã¯å®äºãã¦ããçµæã¸ã®å½±é¿ãªãã»
+ç¬¬ 5 ç kit README ã§çµæ 7/8 ã¨ãã¦è£è¨ãéç¤º)ã
 
-## 追記 5 (2026-12-20 1920z セッション続行・第 6 版・k=18 4 つ目の下向き out-of-sample)
+## è¿½è¨ 5 (2026-12-20 1920z ã»ãã·ã§ã³ç¶è¡ã»ç¬¬ 6 çã»k=18 4 ã¤ç®ã®ä¸åã out-of-sample)
 
-第 5 版 (k=19..25 7 点) の出版後、同 1920z セッションの続行で k=18
-(K2725 kit) を追加測定し 8 点目として本項を更新した。k=18 も
-**測定済み範囲 (k=19..25) の下側の out-of-sample** であり、8 点族の
-添字規約 (2K=36・2K−2=34・2K−4=32・2K−6=30・2K−10=26) から
-14 交換形式・gap 形式を事前宣言して実行した結果すべて的中
-(交換 636+7+7・gap 7 形式すべて予測どおり・atlas k=18 行
-(famatlas-k17-21.json) 宇宙計数全件一致・achieved 集合は K2725 出版
-分割と集合完全一致 (643 形式))。**2K−10 = 26 系まで 8 点連続で
-下向き外挿が的中**。k=23 は k=18..25 全範囲で唯一の +2g_{2K−2}
-不在点のまま。EK=18 は全呼び出しで明示 (バグなし・2 回実行で
-byte 一致)。8 点とも ep− never-below 未達成は空集合・+21 は両窓
-gap 常在 (結果 11)。
+ç¬¬ 5 ç (k=19..25 7 ç¹) ã®åºçå¾ãå 1920z ã»ãã·ã§ã³ã®ç¶è¡ã§ k=18
+(K2725 kit) ãè¿½å æ¸¬å®ã 8 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=18 ã
+**æ¸¬å®æ¸ã¿ç¯å² (k=19..25) ã®ä¸å´ã® out-of-sample** ã§ããã8 ç¹æã®
+æ·»å­è¦ç´ (2K=36ã»2Kâ2=34ã»2Kâ4=32ã»2Kâ6=30ã»2Kâ10=26) ãã
+14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæãã¹ã¦çä¸­
+(äº¤æ 636+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»atlas k=18 è¡
+(famatlas-k17-21.json) å®å®è¨æ°å¨ä»¶ä¸è´ã»achieved éåã¯ K2725 åºç
+åå²ã¨éåå®å¨ä¸è´ (643 å½¢å¼))ã**2Kâ10 = 26 ç³»ã¾ã§ 8 ç¹é£ç¶ã§
+ä¸åãå¤æ¿ãçä¸­**ãk=23 ã¯ k=18..25 å¨ç¯å²ã§å¯ä¸ã® +2g_{2Kâ2}
+ä¸å¨ç¹ã®ã¾ã¾ãEK=18 ã¯å¨å¼ã³åºãã§æç¤º (ãã°ãªãã»2 åå®è¡ã§
+byte ä¸è´)ã8 ç¹ã¨ã epâ never-below æªéæã¯ç©ºéåã»+21 ã¯ä¸¡çª
+gap å¸¸å¨ (çµæ 11)ã
 
-## 追記 6 (2026-12-20 1920z セッション続行・第 7 版・k=17 5 つ目の下向き out-of-sample)
+## è¿½è¨ 6 (2026-12-20 1920z ã»ãã·ã§ã³ç¶è¡ã»ç¬¬ 7 çã»k=17 5 ã¤ç®ã®ä¸åã out-of-sample)
 
-第 6 版 (k=18..25 8 点) の出版後、同 1920z セッションの続行で k=17
-(K2724 kit) を追加測定し 9 点目として本項を更新した。k=17 も
-**測定済み範囲 (k=18..25) の下側の out-of-sample** であり、9 点族の
-添字規約 (2K=34・2K−2=32・2K−4=30・2K−6=28・2K−10=24) から
-14 交換形式・gap 形式を事前宣言して実行した結果すべて的中
-(交換 566+7+7・gap 7 形式すべて予測どおり・atlas k=17 行
-(famatlas-k17-21.json) 宇宙計数全件一致・achieved 集合は K2724 出版
-分割と集合完全一致 (573 形式))。**2K−10 = 24 系まで 9 点連続で
-下向き外挿が的中**。k=23 は k=17..25 全範囲で唯一の +2g_{2K−2}
-不在点のまま (+2g32 は k=17 で存在・36/44)。EK=17 は全呼び出しで
-明示 (バグなし・2 回実行で byte 一致)。9 点とも ep− never-below
-未達成は空集合・+21 は両窓 gap 常在 (結果 12)。なお測定に先立ち
-K2724 kit の prescan32.json boxq0 ラベル誤記 (+g2+g30/+f30+g30 →
-+g2+g34/+f34+g34) を発見・開示・訂正した (計算は正しい QG pin を
-使用していたため本測定への影響なし・全 86 spot 再実行で出版 JSON と
-ラベル・elapsedMs 以外完全一致を確認)。
+ç¬¬ 6 ç (k=18..25 8 ç¹) ã®åºçå¾ãå 1920z ã»ãã·ã§ã³ã®ç¶è¡ã§ k=17
+(K2724 kit) ãè¿½å æ¸¬å®ã 9 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=17 ã
+**æ¸¬å®æ¸ã¿ç¯å² (k=18..25) ã®ä¸å´ã® out-of-sample** ã§ããã9 ç¹æã®
+æ·»å­è¦ç´ (2K=34ã»2Kâ2=32ã»2Kâ4=30ã»2Kâ6=28ã»2Kâ10=24) ãã
+14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæãã¹ã¦çä¸­
+(äº¤æ 566+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»atlas k=17 è¡
+(famatlas-k17-21.json) å®å®è¨æ°å¨ä»¶ä¸è´ã»achieved éåã¯ K2724 åºç
+åå²ã¨éåå®å¨ä¸è´ (573 å½¢å¼))ã**2Kâ10 = 24 ç³»ã¾ã§ 9 ç¹é£ç¶ã§
+ä¸åãå¤æ¿ãçä¸­**ãk=23 ã¯ k=17..25 å¨ç¯å²ã§å¯ä¸ã® +2g_{2Kâ2}
+ä¸å¨ç¹ã®ã¾ã¾ (+2g32 ã¯ k=17 ã§å­å¨ã»36/44)ãEK=17 ã¯å¨å¼ã³åºãã§
+æç¤º (ãã°ãªãã»2 åå®è¡ã§ byte ä¸è´)ã9 ç¹ã¨ã epâ never-below
+æªéæã¯ç©ºéåã»+21 ã¯ä¸¡çª gap å¸¸å¨ (çµæ 12)ããªãæ¸¬å®ã«åç«ã¡
+K2724 kit ã® prescan32.json boxq0 ã©ãã«èª¤è¨ (+g2+g30/+f30+g30 â
++g2+g34/+f34+g34) ãçºè¦ã»éç¤ºã»è¨æ­£ãã (è¨ç®ã¯æ­£ãã QG pin ã
+ä½¿ç¨ãã¦ããããæ¬æ¸¬å®ã¸ã®å½±é¿ãªãã»å¨ 86 spot åå®è¡ã§åºç JSON ã¨
+ã©ãã«ã»elapsedMs ä»¥å¤å®å¨ä¸è´ãç¢ºèª)ã
 
-## 追記 7 (2026-12-20 1920z セッション続行・第 8 版・k=16 6 つ目の下向き out-of-sample)
+## è¿½è¨ 7 (2026-12-20 1920z ã»ãã·ã§ã³ç¶è¡ã»ç¬¬ 8 çã»k=16 6 ã¤ç®ã®ä¸åã out-of-sample)
 
-第 7 版 (k=17..25 9 点) の出版後、同 1920z セッションの続行で k=16
-(K2723 kit) を追加測定し 10 点目として本項を更新した。k=16 も
-**測定済み範囲 (k=17..25) の下側の out-of-sample** であり、10 点族の
-添字規約 (2K=32・2K−2=30・2K−4=28・2K−6=26・2K−10=22) から
-14 交換形式・gap 形式を事前宣言して実行した結果すべて的中
-(交換 500+7+7・gap 7 形式すべて予測どおり・achieved 集合は K2723 出版
-分割と集合完全一致 (507 形式))。**2K−10 = 22 系まで 10 点連続で
-下向き外挿が的中**。k=23 は k=16..25 全範囲で唯一の +2g_{2K−2}
-不在点のまま (+2g30 は k=16 で存在・31/39)。EK=16 は全呼び出しで
-明示 (バグなし・2 回実行で byte 一致)。10 点とも ep− never-below
-未達成は空集合・+21 は両窓 gap 常在 (結果 13)。
-**k=16 の宇宙計数 (neverUniverse 232/243・condUniverse 9/4・
-alwaysUniverse 2003/1997) は本測定が初出**である (famatlas は
-k=17 以上のみで k=16 行が存在しないため atlas 交叉検証なし・
-achieved 分割との集合完全一致が主検証・開示)。なお測定に先立ち
-K2723 kit の prescan30.json boxq0 ラベル誤記 (+g2+g30/+f30+g30 →
-+g2+g32/+f32+g32) を発見・開示・訂正した (計算は正しい QG pin を
-使用していたため本測定への影響なし・全 81 spot 再実行で出版 JSON と
-ラベル・elapsedMs 以外完全一致を確認・s32 (K2724) と同種の誤記で
-s30 側が起源)。
+ç¬¬ 7 ç (k=17..25 9 ç¹) ã®åºçå¾ãå 1920z ã»ãã·ã§ã³ã®ç¶è¡ã§ k=16
+(K2723 kit) ãè¿½å æ¸¬å®ã 10 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=16 ã
+**æ¸¬å®æ¸ã¿ç¯å² (k=17..25) ã®ä¸å´ã® out-of-sample** ã§ããã10 ç¹æã®
+æ·»å­è¦ç´ (2K=32ã»2Kâ2=30ã»2Kâ4=28ã»2Kâ6=26ã»2Kâ10=22) ãã
+14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæãã¹ã¦çä¸­
+(äº¤æ 500+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»achieved éåã¯ K2723 åºç
+åå²ã¨éåå®å¨ä¸è´ (507 å½¢å¼))ã**2Kâ10 = 22 ç³»ã¾ã§ 10 ç¹é£ç¶ã§
+ä¸åãå¤æ¿ãçä¸­**ãk=23 ã¯ k=16..25 å¨ç¯å²ã§å¯ä¸ã® +2g_{2Kâ2}
+ä¸å¨ç¹ã®ã¾ã¾ (+2g30 ã¯ k=16 ã§å­å¨ã»31/39)ãEK=16 ã¯å¨å¼ã³åºãã§
+æç¤º (ãã°ãªãã»2 åå®è¡ã§ byte ä¸è´)ã10 ç¹ã¨ã epâ never-below
+æªéæã¯ç©ºéåã»+21 ã¯ä¸¡çª gap å¸¸å¨ (çµæ 13)ã
+**k=16 ã®å®å®è¨æ° (neverUniverse 232/243ã»condUniverse 9/4ã»
+alwaysUniverse 2003/1997) ã¯æ¬æ¸¬å®ãååº**ã§ãã (famatlas ã¯
+k=17 ä»¥ä¸ã®ã¿ã§ k=16 è¡ãå­å¨ããªããã atlas äº¤åæ¤è¨¼ãªãã»
+achieved åå²ã¨ã®éåå®å¨ä¸è´ãä¸»æ¤è¨¼ã»éç¤º)ããªãæ¸¬å®ã«åç«ã¡
+K2723 kit ã® prescan30.json boxq0 ã©ãã«èª¤è¨ (+g2+g30/+f30+g30 â
++g2+g32/+f32+g32) ãçºè¦ã»éç¤ºã»è¨æ­£ãã (è¨ç®ã¯æ­£ãã QG pin ã
+ä½¿ç¨ãã¦ããããæ¬æ¸¬å®ã¸ã®å½±é¿ãªãã»å¨ 81 spot åå®è¡ã§åºç JSON ã¨
+ã©ãã«ã»elapsedMs ä»¥å¤å®å¨ä¸è´ãç¢ºèªã»s32 (K2724) ã¨åç¨®ã®èª¤è¨ã§
+s30 å´ãèµ·æº)ã
 
-## 追記 8 (2026-12-20 1920z セッション続行・第 9 版・k=15 7 つ目の下向き out-of-sample)
+## è¿½è¨ 8 (2026-12-20 1920z ã»ãã·ã§ã³ç¶è¡ã»ç¬¬ 9 çã»k=15 7 ã¤ç®ã®ä¸åã out-of-sample)
 
-第 8 版 (k=16..25 10 点) の出版後、同 1920z セッションの続行で k=15
-(K2722 kit) を追加測定し 11 点目として本項を更新した。k=15 も
-**測定済み範囲 (k=16..25) の下側の out-of-sample** であり、11 点族の
-添字規約 (2K=30・2K−2=28・2K−4=26・2K−6=24・2K−10=20) から
-14 交換形式・gap 形式を事前宣言して実行した結果すべて的中
-(交換 438+7+7・gap 7 形式すべて予測どおり・achieved 集合は K2722 出版
-分割と集合完全一致 (445 形式))。**2K−10 = 20 系まで 11 点連続で
-下向き外挿が的中**。k=23 は k=15..25 全範囲で唯一の +2g_{2K−2}
-不在点のまま (+2g28 は k=15 で存在・30/40)。EK=15 は全呼び出しで
-明示 (バグなし・2 回実行で byte 一致)。11 点とも ep− never-below
-未達成は空集合・+21 は両窓 gap 常在 (結果 14)。
-**k=15 の宇宙計数 (neverUniverse 203/217・condUniverse 13/4・
-alwaysUniverse 1768/1763) は本測定が初出**である (famatlas は
-k=17 以上のみで k=15 行が存在しないため atlas 交叉検証なし・
-achieved 分割との集合完全一致が主検証・開示)。なお K2722 kit の
-prescan28.json boxq0 ラベル (+g2+g30/+f30+g30) は k=15 では 2K=30 の
-正しい QG pin であり誤記なし (s30/s32 kit のラベル誤記は k=16/17 で
-2K=32/34 となる箇所の書き損じ・k=15 では該当しない)。
+ç¬¬ 8 ç (k=16..25 10 ç¹) ã®åºçå¾ãå 1920z ã»ãã·ã§ã³ã®ç¶è¡ã§ k=15
+(K2722 kit) ãè¿½å æ¸¬å®ã 11 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=15 ã
+**æ¸¬å®æ¸ã¿ç¯å² (k=16..25) ã®ä¸å´ã® out-of-sample** ã§ããã11 ç¹æã®
+æ·»å­è¦ç´ (2K=30ã»2Kâ2=28ã»2Kâ4=26ã»2Kâ6=24ã»2Kâ10=20) ãã
+14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæãã¹ã¦çä¸­
+(äº¤æ 438+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»achieved éåã¯ K2722 åºç
+åå²ã¨éåå®å¨ä¸è´ (445 å½¢å¼))ã**2Kâ10 = 20 ç³»ã¾ã§ 11 ç¹é£ç¶ã§
+ä¸åãå¤æ¿ãçä¸­**ãk=23 ã¯ k=15..25 å¨ç¯å²ã§å¯ä¸ã® +2g_{2Kâ2}
+ä¸å¨ç¹ã®ã¾ã¾ (+2g28 ã¯ k=15 ã§å­å¨ã»30/40)ãEK=15 ã¯å¨å¼ã³åºãã§
+æç¤º (ãã°ãªãã»2 åå®è¡ã§ byte ä¸è´)ã11 ç¹ã¨ã epâ never-below
+æªéæã¯ç©ºéåã»+21 ã¯ä¸¡çª gap å¸¸å¨ (çµæ 14)ã
+**k=15 ã®å®å®è¨æ° (neverUniverse 203/217ã»condUniverse 13/4ã»
+alwaysUniverse 1768/1763) ã¯æ¬æ¸¬å®ãååº**ã§ãã (famatlas ã¯
+k=17 ä»¥ä¸ã®ã¿ã§ k=15 è¡ãå­å¨ããªããã atlas äº¤åæ¤è¨¼ãªãã»
+achieved åå²ã¨ã®éåå®å¨ä¸è´ãä¸»æ¤è¨¼ã»éç¤º)ããªã K2722 kit ã®
+prescan28.json boxq0 ã©ãã« (+g2+g30/+f30+g30) ã¯ k=15 ã§ã¯ 2K=30 ã®
+æ­£ãã QG pin ã§ããèª¤è¨ãªã (s30/s32 kit ã®ã©ãã«èª¤è¨ã¯ k=16/17 ã§
+2K=32/34 ã¨ãªãç®æã®æ¸ãæãã»k=15 ã§ã¯è©²å½ããªã)ã
 
-## 追記 9 (2026-12-20 1920z セッション続行・第 10 版・k=14 8 つ目の下向き out-of-sample)
+## è¿½è¨ 9 (2026-12-20 1920z ã»ãã·ã§ã³ç¶è¡ã»ç¬¬ 10 çã»k=14 8 ã¤ç®ã®ä¸åã out-of-sample)
 
-第 9 版 (k=15..25 11 点) の出版後、同 1920z セッションの続行で k=14
-(K2721 kit) を追加測定し 12 点目として本項を更新した。k=14 も
-**測定済み範囲 (k=15..25) の下側の out-of-sample** であり、12 点族の
-添字規約 (2K=28・2K−2=26・2K−4=24・2K−6=22・2K−10=18) から
-14 交換形式・gap 形式を事前宣言して実行した結果すべて的中
-(交換 380+7+7・gap 7 形式すべて予測どおり・achieved 集合は K2721 出版
-分割と集合完全一致 (387 形式))。**2K−10 = 18 系まで 12 点連続で
-下向き外挿が的中**。k=23 は k=14..25 全範囲で唯一の +2g_{2K−2}
-不在点のまま (+2g26 は k=14 で存在・30/40)。EK=14 は全呼び出しで
-明示 (バグなし・2 回実行で byte 一致)。12 点とも ep− never-below
-未達成は空集合・+21 は両窓 gap 常在 (結果 15)。
-**k=14 の宇宙計数 (neverUniverse 178/190・condUniverse 10/5・
-alwaysUniverse 1552/1545) は本測定が初出**である (famatlas は
-k=17 以上のみで k=14 行が存在しないため atlas 交叉検証なし・
-achieved 分割との集合完全一致が主検証・開示)。なお K2721 kit の
-prescan26.json boxq0 ラベル (+g2+g28/+f28+g28) は k=14 では 2K=28 の
-正しい QG pin であり誤記なし。
+ç¬¬ 9 ç (k=15..25 11 ç¹) ã®åºçå¾ãå 1920z ã»ãã·ã§ã³ã®ç¶è¡ã§ k=14
+(K2721 kit) ãè¿½å æ¸¬å®ã 12 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=14 ã
+**æ¸¬å®æ¸ã¿ç¯å² (k=15..25) ã®ä¸å´ã® out-of-sample** ã§ããã12 ç¹æã®
+æ·»å­è¦ç´ (2K=28ã»2Kâ2=26ã»2Kâ4=24ã»2Kâ6=22ã»2Kâ10=18) ãã
+14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæãã¹ã¦çä¸­
+(äº¤æ 380+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»achieved éåã¯ K2721 åºç
+åå²ã¨éåå®å¨ä¸è´ (387 å½¢å¼))ã**2Kâ10 = 18 ç³»ã¾ã§ 12 ç¹é£ç¶ã§
+ä¸åãå¤æ¿ãçä¸­**ãk=23 ã¯ k=14..25 å¨ç¯å²ã§å¯ä¸ã® +2g_{2Kâ2}
+ä¸å¨ç¹ã®ã¾ã¾ (+2g26 ã¯ k=14 ã§å­å¨ã»30/40)ãEK=14 ã¯å¨å¼ã³åºãã§
+æç¤º (ãã°ãªãã»2 åå®è¡ã§ byte ä¸è´)ã12 ç¹ã¨ã epâ never-below
+æªéæã¯ç©ºéåã»+21 ã¯ä¸¡çª gap å¸¸å¨ (çµæ 15)ã
+**k=14 ã®å®å®è¨æ° (neverUniverse 178/190ã»condUniverse 10/5ã»
+alwaysUniverse 1552/1545) ã¯æ¬æ¸¬å®ãååº**ã§ãã (famatlas ã¯
+k=17 ä»¥ä¸ã®ã¿ã§ k=14 è¡ãå­å¨ããªããã atlas äº¤åæ¤è¨¼ãªãã»
+achieved åå²ã¨ã®éåå®å¨ä¸è´ãä¸»æ¤è¨¼ã»éç¤º)ããªã K2721 kit ã®
+prescan26.json boxq0 ã©ãã« (+g2+g28/+f28+g28) ã¯ k=14 ã§ã¯ 2K=28 ã®
+æ­£ãã QG pin ã§ããèª¤è¨ãªãã
+
+## è¿½è¨ 10 (2026-12-20 1920z ã»ãã·ã§ã³ç¶è¡ã»ç¬¬ 11 çã»k=13 9 ã¤ç®ã®ä¸åã out-of-sample)
+
+ç¬¬ 10 ç (k=14..25 12 ç¹) ã®åºçå¾ãå 1920z ã»ãã·ã§ã³ã®ç¶è¡ã§ k=13
+(K2717 kit) ãè¿½å æ¸¬å®ã 13 ç¹ç®ã¨ãã¦æ¬é ãæ´æ°ãããk=13 ã
+**æ¸¬å®æ¸ã¿ç¯å² (k=14..25) ã®ä¸å´ã® out-of-sample** ã§ããã13 ç¹æã®
+æ·»å­è¦ç´ (2K=26ã»2Kâ2=24ã»2Kâ4=22ã»2Kâ6=20ã»2Kâ10=16) ãã
+14 äº¤æå½¢å¼ã»gap å½¢å¼ãäºåå®£è¨ãã¦å®è¡ããçµæãã¹ã¦çä¸­
+(äº¤æ 326+7+7ã»gap 7 å½¢å¼ãã¹ã¦äºæ¸¬ã©ããã»achieved éåã¯ K2717 åºç
+åå²ã¨éåå®å¨ä¸è´ (333 å½¢å¼))ã**2Kâ10 = 16 ç³»ã¾ã§ 13 ç¹é£ç¶ã§
+ä¸åãå¤æ¿ãçä¸­**ãk=23 ã¯ k=13..25 å¨ç¯å²ã§å¯ä¸ã® +2g_{2Kâ2}
+ä¸å¨ç¹ã®ã¾ã¾ (+2g24 ã¯ k=13 ã§å­å¨ã»25/36)ãEK=13 ã¯å¨å¼ã³åºãã§
+æç¤º (ãã°ãªãã»2 åå®è¡ã§ byte ä¸è´)ã13 ç¹ã¨ã epâ never-below
+æªéæã¯ç©ºéåã»+21 ã¯ä¸¡çª gap å¸¸å¨ (çµæ 16)ã
+**k=13 ã®å®å®è¨æ° (neverUniverse 156/165ã»condUniverse 7/4ã»
+alwaysUniverse 1349/1343) ã¯æ¬æ¸¬å®ãååº**ã§ãã (famatlas ã¯
+k=17 ä»¥ä¸ã®ã¿ã§ k=13 è¡ãå­å¨ããªããã atlas äº¤åæ¤è¨¼ãªãã»
+achieved åå²ã¨ã®éåå®å¨ä¸è´ãä¸»æ¤è¨¼ã»éç¤º)ããªã K2717 kit ã®
+prescan24.json boxq0 ã©ãã« (+g2+g26/+f26+g26) ã¯ k=13 ã§ã¯ 2K=26 ã®
+æ­£ãã QG pin ã§ããèª¤è¨ãªãã
