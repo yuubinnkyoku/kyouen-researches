@@ -66,6 +66,7 @@ on this host (`output/raw/raw-k18cal-gate.txt` 2 passes,
 
 ## Status
 
-IN PROGRESS (0/59 banked). This README is updated at checkpoints; the
-authoritative raw state is `output/raw/` (append-only) + per-key done
-markers.
+IN PROGRESS (3/59 banked, ck1: 198857/273896/224746 all LOSS(2) two-impl
+@15M, 0 WIN, 0 INDET escalation, 0 legal mismatch). This README is updated
+at checkpoints; the authoritative raw state is `output/raw/` (append-only)
++ per-key done markers.
