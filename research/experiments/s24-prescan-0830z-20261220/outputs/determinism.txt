@@ -1,0 +1,10 @@
+prescan24.js run1 vs run2 (NSPOTS=999, elapsedMs excluded): BYTE-EQUAL
+compact-form sha256 (run1, single-line): 9c7aa090edcee0372b8c0014fccfa6ee37f0fd5d1ba660d1fd19e6414fd1d70c
+published outputs/prescan24.json = pretty-printed rendering (JSON.stringify indent 1) of run1.
+semantic equality compact vs pretty verified (JSON round-trip equality true).
+pretty-form sha256: 1803635cffe866d93f00700a42d589ac230b3e04a638bda092028ebd12b32e96
+outputs/xcheck24.json sha256: 465c7fedb4a40b9b0e62bf09dd0fb5d23f34b63f4544d36c319b75571afaee5c
+note: pretty form published from the start (compact exceeds the 64KB file-read
+cap; s20 kit corrigendum b3cd12f6 practice). Kit scripts derived verbatim from
+the published s22-prescan kit scripts with the k=13 parameter edits (windows,
+atom indices, universe size, predictions) disclosed in the kit README.
