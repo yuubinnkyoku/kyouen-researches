@@ -9,8 +9,8 @@ raw (long-lane restart from scratch)
 - **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
 - **Verdicts are NOT consumed.** Every row here is adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's only.
-- "12549 excluded_now" would be a PROJECTION conditional on
-  measurement adoption, not a class-level closure.
+- "12549 excluded_now" is a PROJECTION conditional on measurement
+  adoption (WIN child found), not a class-level closure.
 - check.py / build.py not run (no repo checkout; n11-lane
   convention). PC unreachable (scheduled task).
 
@@ -19,18 +19,22 @@ raw (long-lane restart from scratch)
 Class 12549: viable_rank 26, unknown_now 57, u57 band. The 0715z
 session (2026-12-19) claimed this battery
 (`research/claims/2026-12-19-0715z-12549-battery-claim.md`) but
-stalled with no published raw (claim-only; verified at this
-session's start: no n11-12549 experiment dir, no 12549 raw on main,
-no newer 12549 claim). This session (the same 0000z long-lane session
-that closed 13469, second battery, slot label 0100z) restarts it from
-scratch under `research/claims/2026-12-20-0100z-12549-battery-claim.md`.
+stalled with no published raw (claim-only). The 0100z session
+(2026-12-20) restarted it from scratch under
+`research/claims/2026-12-20-0100z-12549-battery-claim.md` and banked
+9/57 keys before ending mid-battery. The 0300z session staked a
+resume (`research/claims/2026-12-20-0300z-12549-resume-claim.md`)
+but published nothing (claim-only). The 0730z session took over the
+resume (`research/claims/2026-12-20-0730z-12549-resume-claim.md`)
+and ran the battery to its stop-at-first-WIN halt.
 
 Keys: the 57 class-12549 rows of the published u57 worklist
 (`n11-next-bracket-r6-u57-worklist-0530z-20261219`,
 `output/next-bracket-children-r6-u57.csv`; worklist priorities
 37..2778). **All 57 keys are serves_count 1** (class-exclusive; no
-dual-service keys, no 1500z winchild key; 0 duplicate keys within the
-class, machine-checked at staging). Mean legal 97.5 (min 84, max 105).
+dual-service keys, no 1500z winchild key; 0 duplicate keys within
+the class, machine-checked at staging). Mean legal 97.5 (min 84,
+max 105).
 
 ## Protocol (n11 lane convention, unchanged)
 
@@ -53,43 +57,40 @@ class, machine-checked at staging). Mean legal 97.5 (min 84, max 105).
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 6: 32/57 banked, all LOSS(2) two-impl)
+## Status (HALTED at first WIN - 0730z 2026-12-20: 33/57 measured, 1 WIN, 32 LOSS)
 
-- k18cal START bracket: run at staging into
-  `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (pins
-  node-exact). 0730z takeover resume re-calibrated in a fresh
-  environment before measuring (post-reset convention): gate rows
-  appended under tags rp1/rp2, third row under tag third2 - both
-  pins node-exact again.
-- 32 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 32
-  rows, 0 gate==third mismatches, 0 pair mismatches). 0100z (9
-  keys, gate nodes; third pair-identical in all): 427902
-  @5,834,455; 427924 @2,831,709; 427917 @3,186,225; 427918
-  @2,242,817; 427919 @10,934,750; 223961 @6,289,253; 427901
-  @8,505,652; 427894 @6,542,877; 427897 @3,096,352. 0730z takeover
-  resume (claim
-  `research/claims/2026-12-20-0730z-12549-resume-claim.md`; the
-  0300z second-task stake was claim-only) +23 keys (gate nodes /
-  third nodes; all LOSS(2), third pair-identical): 427898
-  @3,974,679/@4,620,581; 427895 @3,350,311/@3,871,810; 427896
-  @2,809,278/@3,239,219; 339125 @3,578,737/@4,172,884; 427899
-  @3,690,874/@4,247,347; 427908 @3,635,359/@4,219,945; 427909
-  @7,569,891/@8,813,271; 427910 @3,419,656/@3,979,515; 427911
-  @3,997,684/@4,672,682; 18007 @3,244,183/@3,737,329; 427912
-  @7,951,540/@9,346,793; 427913 @3,408,881/@3,973,960; 427914
-  @3,200,501/@3,692,532; 427915 @2,846,562/@3,242,533; 427893
-  @3,830,399/@4,442,653; 240092 @7,440,723/@8,890,931; 427892
-  @7,793,256/@9,190,584; 427916 @3,456,039/@3,992,644; 427884
-  @3,088,339/@3,558,139; 427885 @3,564,458/@4,113,387; 427886
-  @6,870,424/@8,071,888; 132397 @4,186,861/@4,882,456; 427887
-  @3,808,958/@4,375,742. Three mid-slice tool-cap kills occurred
-  (295s cap; keys 427908/427910/427886 in flight) - recovered for
-  free by the driver's skip-grep resume, 0 lost rows, 0 partial
-  lines.
-- Battery continues in foreground slices (resume-safe: per-key done
-  markers + append-only raw transcripts; every-checkpoint
-  publication). Next unmeasured (priority order): 414415 onward per
-  input/keys-12549.txt.
+- **HALT: WIN child 414415** (key 1188950310215745536:8193, legal
+  88, serves_count 1 - class-exclusive, no dual-key propagation).
+  gate 4/4 INDET @15M (node-exact 15,000,000 nodes each) -> 30M
+  battery b1-b4 all WIN(1) node-exact @16,274,939; third A/B pair
+  at the 30M resolving cap WIN(1) node-identical @19,193,240.
+- Verdict CSV 33 rows: 32 LOSS(2) two-impl @15M + 414415 WIN(1)
+  two-impl @30M; 0 gate==third verdict mismatches, 0 pair
+  mismatches, 0 unresolved INDET. 0100z banked 9 keys (all LOSS(2));
+  the 0730z takeover resume banked 23 LOSS keys in published
+  checkpoints 3-6 and the WIN key 414415 at the halt.
+- Outcome (projection, adoption-pending): class 12549 WIN-excluded
+  under ifadopted_r6. NOT a class-level closure; WIN/LOSS
+  adjudication is the chain owner's only. Verdicts NOT consumed.
+  11x11 empty board UNKNOWN (unchanged).
+- k18cal brackets (all pins node-exact): START (0100z pp1/pp2 +
+  third), 0730z pre-reset re-cal (rp1/rp2 + third2), 0730z
+  post-reset re-cal (rp3/rp4 + third3), END at halt (re1/re2 +
+  third4).
+- Disclosures: (1) `output/raw/stop-first-win.txt` is a manual
+  write - the 295s tool-cap kill of the completing slice landed
+  between the KEY_DONE tee and the driver's stop check (resfin=1
+  verified by isolated re-run and a debug-copy reproduction; driver
+  resume-safety gap: done keys are not re-checked for WIN at loop
+  top - fix recommended for the next battery driver template). (2)
+  427888 has 3 post-halt partial gate rows (pp1-3, all LOSS(2), no
+  done marker) from the missed-stop race; inert append-only raws,
+  not counted in the verdict CSV. (3) after the ~08:30Z env reset
+  the local done markers were re-synthesized from the published
+  verdict rows (functional copies, never re-published); the loss
+  window was 414415's then-unpublished partial pp1-3 rows only
+  (~4 min compute, 0 done keys lost; deterministic re-measurement
+  reproduced identical rows).
 
 ## Files
 
@@ -101,7 +102,7 @@ class, machine-checked at staging). Mean legal 97.5 (min 84, max 105).
 - `scripts/build_verdict_12549.py` - verdict CSV builder.
 - `input/keys-12549.txt` - the 57 keys in worklist priority order
   (LF line endings; the worklist CSV is CRLF - 28604 lesson).
-- `output/costchild-verdict-12549.csv` - verdict CSV.
+- `output/costchild-verdict-12549.csv` - verdict CSV (33 rows).
 - `output/raw/` - append-only raw transcripts.
 
 ## Reproduce
