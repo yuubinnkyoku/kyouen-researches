@@ -53,26 +53,33 @@ class, machine-checked at staging). Mean legal 97.5 (min 84, max 105).
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 2: 9/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 3: 14/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: run at staging into
   `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (pins
-  node-exact).
-- 9 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 9
-  rows, 0 gate==third mismatches, 0 pair mismatches):
-  427902 gate 4/4 @5,834,455 / third pair-identical @7,020,648;
-  427924 gate 4/4 @2,831,709 / third pair-identical @3,238,233;
-  427917 gate 4/4 @3,186,225 / third pair-identical @3,651,105;
-  427918 gate 4/4 @2,242,817 / third pair-identical @2,542,358;
-  427919 gate 4/4 @10,934,750 / third pair-identical @12,722,550;
-  223961 gate 4/4 @6,289,253 / third pair-identical @7,292,839;
-  427901 gate 4/4 @8,505,652 / third pair-identical @10,005,789;
-  427894 gate 4/4 @6,542,877 / third pair-identical @7,721,394;
-  427897 gate 4/4 @3,096,352 / third pair-identical @3,551,608.
+  node-exact). 0730z takeover resume re-calibrated in a fresh
+  environment before measuring (post-reset convention): gate rows
+  appended under tags rp1/rp2, third row under tag third2 - both
+  pins node-exact again.
+- 14 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 14
+  rows, 0 gate==third mismatches, 0 pair mismatches). 0100z (9
+  keys, gate nodes; third pair-identical in all): 427902
+  @5,834,455; 427924 @2,831,709; 427917 @3,186,225; 427918
+  @2,242,817; 427919 @10,934,750; 223961 @6,289,253; 427901
+  @8,505,652; 427894 @6,542,877; 427897 @3,096,352. 0730z takeover
+  resume (claim
+  `research/claims/2026-12-20-0730z-12549-resume-claim.md`; the
+  0300z second-task stake was claim-only) +5 keys: 427898 gate 4/4
+  @3,974,679 / third pair-identical @4,620,581; 427895 @3,350,311 /
+  @3,871,810; 427896 @2,809,278 / @3,239,219; 339125 @3,578,737 /
+  @4,172,884; 427899 @3,690,874 / @4,247,347 - all LOSS(2).
+- 427908 in flight at this checkpoint (gate 4/4 @3,635,359 LOSS(2)
+  + third A @4,219,945 LOSS(2) published; third B pending; the
+  driver's skip-grep resume completes it for free).
 - Battery continues in foreground slices (resume-safe: per-key done
-  markers + append-only raw transcripts; every-checkpoint publication).
-  Next unmeasured (priority order): 427895 onward per
-  input/keys-12549.txt.
+  markers + append-only raw transcripts; every-checkpoint
+  publication). Next unmeasured (priority order): 427908 completion,
+  then 427909 onward per input/keys-12549.txt.
 
 ## Files
 
