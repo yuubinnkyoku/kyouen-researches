@@ -47,7 +47,7 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS - checkpoint 4: 19/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 5: 25/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket (1200z): PASS (gate 2 passes node-exact
   `88,0,15000000,2,2794769`; third
@@ -88,7 +88,15 @@ Claim pushed before the battery:
   461517 gate 4/4 @3,736,572 / third pair-identical @4,264,151;
   464030 gate 4/4 @5,465,986 / third pair-identical @6,380,295;
   464031 gate 4/4 @4,158,128 / third pair-identical @4,753,302.
-- Next unmeasured (priority order): 464032 onward per
+- 6 more keys since checkpoint 3, all LOSS(2) two-impl @15M cap:
+  464032 gate 4/4 @6,720,949 / third pair-identical @7,822,563;
+  464033 gate 4/4 @3,575,681 / third pair-identical @4,121,321;
+  464034 gate 4/4 @5,256,618 / third pair-identical @6,042,910;
+  464037 gate 4/4 @4,335,355 / third pair-identical @5,052,494;
+  464038 gate 4/4 @2,560,853 / third pair-identical @2,893,719;
+  464039 gate 4/4 @3,654,076 / third pair-identical @4,249,143.
+- 464040 mid-key at slice kill (gate 4/4 + third A published;
+  resume-safe, no done marker yet). Next after it: 143633 onward per
   input/keys-13469.txt.
 - Battery continues in foreground slices (resume-safe: per-key done
   markers + append-only raw transcripts; every-checkpoint
