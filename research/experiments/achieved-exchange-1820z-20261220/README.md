@@ -1,0 +1,71 @@
+# achieved-exchange (両窓 achieved 形式集合の窓間交換 + 未達成 gap 形式・k=23/24/25)
+
+fast lane s11, 2026-12-20 1820z セッションの追加分析 (K2738 出版後の
+第 2 成果)。K2738 結果 12 (k=23 の 7↔7 交換・初測定) を k=24/25 に
+拡張し、交換 14 形式と未達成 gap 形式が 3 点で添字パラメトリックに
+完全一致することを確立 (K2744)。
+
+## 構成
+
+- `extract25.js` / `extractK.js`: spot 1 個の C(4k+2,5) 完全列挙
+  (BigInt・5 重ループは prescan44.js (K2738 kit) と同一ロジック) で
+  達成 box5 値集合を計算し、有限形式宇宙で達成形式集合を同定。
+  k=25 は C(102,5) = 83,291,018・k=24 は C(98,5) = 67,910,864。
+- `gapforms25x.js` / `gapforms24x.js`: (1) 達成集合を extract で再構築
+  (各窓 first/last spot・窓内不変の検証)・(2) 出版済み prescan50.json
+  (K2740 kit) / prescan48.json (K2739 kit) の全 spot リストで宇宙レベル
+  below 分類を BigInt 独立再計算・(3) gap 形式 (never-below /
+  sometimes-below 未達成) と両窓 achieved 集合の交換を特定・
+  (4) 期待値 (K2740 結果 10・K2739 追記・k=23/25 からのパラメトリック
+  予測) との交叉チェック。
+- `k25-spots.json` / `k24-spots.json`: 出版済み kit から抽出した全 spot
+  リスト (83 / 77 spot)。
+- k=23 の測定は s44 kit (K2738) の `gapforms44.js`
+  (全 83 spot で achieved 不変を直接検証・outputs/gapforms44.json)。
+
+## 予測の事前宣言 (k=24・測定前)
+
+k=24 の gap 形式は k=23/25 の実測からのパラメトリック予測として
+gapforms24x.js に定数として書き込んでから実行した (全て的中):
+
+- ep− sometimes-below 未達成 = {+2f46, +21, +f46+g46}
+- ep+ never-below 未達成 = {+21, +f44+g44, +f46+g46}
+- ep+ sometimes-below 未達成 = {+2g46}
+- ep− never-below 未達成 = 空集合
+- 交換 = 7↔7・ep− のみ {+2g46, +f44+g44, +g44+g48, −f38+g48,
+  −f42+g46, −f44+f48, −f44+g44}・ep+ のみ {+2f46, +f44+f48,
+  +f48+g48, +f48−g48, +g44−g48, −f38+f44, −f42+f46}
+
+## 結果 (allOK true・K2744 参照)
+
+1. **交換 7↔7 が 3 点 (k=23/24/25) で同一構造**: 共通 2k²−12 形式 +
+   ep− のみ 7 + ep+ のみ 7。14 形式すべてが添字シフト (+2 刻み) で
+   完全一致 (42/42)。パラメトリック表は K2744 結果 2。
+2. **gap 形式族の 3 点一致**: ep− sometimes {+2f_{2K−2}, +21,
+   +f_{2K−2}+g_{2K−2}}・ep+ never {+21, +f_{2K−4}+g_{2K−4},
+   +f_{2K−2}+g_{2K−2}}・ep+ sometimes は k=23 で空・k=24/25 で
+   {+2g_{2K−2}} (+2g_{2K−2} は k=23 ep+ で always-below 未達成)。
+3. **K2740 結果 10 の独立再検証** (k=25): 全件一致。宇宙計数
+   (neverUniverse 543/557・condUniverse 12/6) も atlas と一致。
+4. **K2739 追記の「k=24 ep+ 同型 3 形式」の実体初特定**:
+   {+21, +f44+g44, +f46+g46}・宇宙計数 (neverUniverse 499/519・
+   condUniverse 18/4) は K2739/K2728 記載と一致。
+
+## 検証の限界 (開示)
+
+- k=24/25 の achieved 集合の窓内不変は各窓 first/last 2 spot での
+  直接検証 + 出版済み全 spot 計数 (alwaysBelow・conditionalCount・
+  neverBelowAchieved) との交叉検証 (gapforms24x/25x.js の
+  crossCheck) による。k=23 と異なり全 spot の achieved リスト直接
+  比較はしていない (出版 MERGE JSON に achievedForms 配列がなく
+  raw JSONL が未出版のため。交叉検証は計数の完全一致を課すことで
+  集合の一致を強く制約する)。
+- 宇宙 below 分類は atlas (K2728) とは独立の BigInt 再計算で、
+  計数が atlas k=24/25 行の記載と一致することで相互検証済み。
+
+## エピステミック状態
+
+[COMPUTED] (k=23/24/25 有限)。パラメトリック族の全称化は
+[CONJECTURED]。k ≤ 22 (K2730/K2735 kit から同様に測定可能) と
+k ≥ 26 は未測定。11×11 空盤 UNKNOWN (不変)。verdicts 不消費。
+check.py/build.py 未実施 (repo checkout なし・慣例開示)。
