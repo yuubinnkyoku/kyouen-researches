@@ -25,7 +25,7 @@ relations:
   note: 定理 QG により ep+ の box_q0 = +f12+g12 = 2·Im(z^12) を pin。全 155 spot で q0count>0 (prescan 確認済み)
 - type: related
   target: K2695
-  note: ep− 姉妹構造。ep− 側の同種の全形式 scan (formscan) は未実施で、ep+ が先行。rnorm バグ修正は K2695/K2696 の出力に無害 (再実行 byte 一致) だが、ep− 側で同種 scan を行う際は修正済み実装 (本 kit) を使うこと
+  note: ep− 姉妹構造。ep− 側の同種の全形式 scan (formscan) は K2698 (S10-EP--FORMSCAN) として実施済み (always-below 320 / never-below 37 / conditional 6・すべて高 t 側、うち新規 3 本 +2f10, +21, +f10+g10)。rnorm バグ修正は K2695/K2696 の出力に無害 (再実行 byte 一致)。K2698 は本 kit の修正済み実装を移植して使用
 artifacts:
 - path: research/experiments/s10epplus-formscan-0630z-20261220/formscan10p.js
   role: verification-script
