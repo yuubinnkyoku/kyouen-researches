@@ -46,7 +46,22 @@ for kid in done:
     key, legal = keys[kid]
     with open(os.path.join(RAW, f"done-{kid}.txt")) as f:
         dm = f.read()
-    cap = re.search(r"capres=(\d+)", dm).group(1)
+    m = re.search(r"capres=(\d+)", dm)
+    if m:
+        cap = m.group(1)
+    else:
+        # 0-byte done marker (2026-12-20 dual-driver incident): derive the
+        # resolving cap from the audited gate rows instead. res15==["0"] means
+        # all four 15M passes were INDET -> battery at 30M; otherwise 15M.
+        res15 = sorted({v[0] for (k, c, t), v in gate.items() if k == kid and c == "15000000"})
+        if res15 == ["0"]:
+            cap = "30000000"
+        elif res15 == ["2"] or res15 == ["1"]:
+            cap = "15000000"
+        else:
+            print(f"ERROR: ambiguous gate results for {kid}: {res15}", file=sys.stderr)
+            sys.exit(1)
+        notes.append((kid, "done-marker-0byte-capres-derived-from-gate"))
     gp = "b1" if cap == "30000000" else "pp1"
     gres, gnodes = gate[(kid, cap, gp)]
     # third at resolving cap
