@@ -58,14 +58,14 @@ measuring this key cannot disturb any in-flight battery. No
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 3: 16/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 4: 23/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS (both pins node-exact: gate 2
   passes `88,0,15000000,2,2794769`, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792)
   into `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt`.
-- 16 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV
-  16 rows, 0 gate==third mismatches, 0 pair mismatches;
+- 23 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV
+  23 rows, 0 gate==third mismatches, 0 pair mismatches;
   node counts below machine-generated from the verdict CSV):
   458995 gate 4/4 @2079982 / third pair-identical @2361048;
   682776 gate 4/4 @2268221 / third pair-identical @2611802;
@@ -79,10 +79,17 @@ measuring this key cannot disturb any in-flight battery. No
   707668 gate 4/4 @6848420 / third pair-identical @7945308;
   710440 gate 4/4 @4270618 / third pair-identical @4928460;
   715421 gate 4/4 @3321433 / third pair-identical @3806521;
+  717848 gate 4/4 @2268221 / third pair-identical @2611802;
+  722489 gate 4/4 @2990003 / third pair-identical @3414352;
+  724716 gate 4/4 @2524923 / third pair-identical @2870853;
+  726948 gate 4/4 @4722905 / third pair-identical @5532615;
+  728970 gate 4/4 @3322440 / third pair-identical @3764997;
+  731064 gate 4/4 @3245355 / third pair-identical @3720891;
+  732964 gate 4/4 @4809227 / third pair-identical @5618573;
   739093 gate 4/4 @4499541 / third pair-identical @5170019;
   739692 gate 4/4 @3888840 / third pair-identical @4481178;
   739694 gate 4/4 @6353064 / third pair-identical @7390131;
   739698 gate 4/4 @2498454 / third pair-identical @2867068;
-- 0 WIN children so far. Next unmeasured key: 717848 per
+- 0 WIN children so far. Next unmeasured key: 738479 per
   keys-22886.txt priority order. Claim continues (no re-claim
-  needed); resume from published raw state. 41 keys remain.
+  needed); resume from published raw state. 34 keys remain.
