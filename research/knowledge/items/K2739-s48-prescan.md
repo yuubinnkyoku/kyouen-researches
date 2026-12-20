@@ -205,3 +205,23 @@ atlas k=24 行の out-of-sample 検証は atlas の k=25..30 予測の信頼性�
 高めるが atlas 自体は [COMPUTED]/[CONJECTURED] のまま。
 11×11 空盤 UNKNOWN (不変)。verdicts 不消費。
 check.py/build.py 未実施 (repo checkout なし・慣例開示)。
+
+## 追記 (2026-12-20・K2740 出版時の訂正)
+
+K2740 (S50-PRESCAN・k=25) の解析で本項の 1 記述に誤りが判明したので
+訂正する (k=24 の計算自体は全件再検証済み・変更なし)。
+
+- **結果 4 と title の「never 499/516・atlas と全件一致」は ep+ 側で誤り**。
+  atlas (K2728) の neverUniverse (「値がどの spot でも pin を下回らない
+  宇宙形式」の総数・達成無関係) は k=24 で ep− 499 / **ep+ 519** であり、
+  本項の never 499/516 は achieved-never (達成形式のうち never-below)
+  の計数である。ep− 側 (499 = 499) は両計数が一致し正しいが、ep+ 側は
+  519 ≠ 516 で「全件一致」ではない。差 3 の実体は k=25 (K2740) の
+  gapforms50b.js 解析で同定された「never-below 未達成宇宙形式」
+  (k=25 ep+ では {+21, +f46+g46, +f48+g48} の 3 形式) と同じ構造で、
+  k=24 ep+ でも同型の 3 形式が存在する。conditionalUniverse 18/4 と
+  conditionalAchieved 15/3 の差 3/1 について本項に記した
+  「universe 条件付きだが未達成」という解釈は正しい。
+- 本項の always/conditional/q0count/distinct/MIN-FAMILY/pinRank・
+  条件付き 15+3 形式の形式名と below 数・rank 構造・単原子則 n=24 は
+  すべて再検証済みで変更なし。訂正は上記の計数対応の記述のみ。
