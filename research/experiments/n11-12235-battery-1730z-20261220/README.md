@@ -81,6 +81,9 @@ From-scratch start; claim pushed before measurement
   escalation, 0 legal mismatch, 0 WIN). Stale README entry in
   MANIFEST-sha256 repaired: MANIFEST regenerated from the actual kit
   files at this checkpoint.
+  ck5 (21:5xZ): +367688/414335/414345/414353/414358/413785/413955 =
+  32/59, all LOSS(2) two-impl @15M (gate 4/4 node-exact, third A/B
+  pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
