@@ -15,7 +15,7 @@ at y=10, transcribed from the published K1000/K1001/K1011 (z=8/9/10,
 y>=9) and K1065/K1077/K1087 (z=15/16/17, y>=6) uniform closed forms --
 the y>=9 lines specialise the K0999/K1002 uniform candidates; part 1
 deferred C1d to part 2), C2, C2b, C3, C4, C4t (clip tightness probe), C7,
-C8, C9, C11 (optional, see "run modes"), C12. The census rows file
+C8, C9, C11, C12. The census rows file
 (census_rows.py, double-recursion row extraction) is published alongside
 this machine as part 2. K1141 is promoted observed -> proved once this
 full machine passes and 3 byte-identical runs are recorded, per the same
@@ -23,7 +23,7 @@ procedure that promoted y=5..y=9 (K1023/K1099/K1104/K1112/K1126/K1127/
 K1131/K1135/K1138).
 
 Run modes:
-  python3 verify_y10_universal.py            # all checks except C11 (C1d included)
+  python3 verify_y10_universal.py            # all checks incl. C11 (matches committed audit.json)
   python3 verify_y10_universal.py C11        # census check only (slow)
   python3 verify_y10_universal.py C1 C2 ...  # explicit check list
 
@@ -1034,7 +1034,7 @@ def corollary(z, x, R, corr):
 def main():
     requested = set(sys.argv[1:])
     everything = {'C1', 'C1b', 'C1d', 'C2', 'C2b', 'C3', 'C4', 'C4t', 'C7', 'C8', 'C9', 'C11', 'C12'}
-    todo = requested & everything if requested else (everything - {'C11'})
+    todo = requested & everything if requested else everything
     audit = {'experiment': 'vertical-fiber-two-token-y10-parametric-allz-proof-20261120',
              'family': 'H(R;(x,10);z), z>=0, x>=10, R>=0',
              'stage': 'part2 (all check machines incl. C1d published-slice anchors and the C11 raw census anchor PASS; census_rows.py published alongside; promotion of K1141 observed->proved on this basis)',
