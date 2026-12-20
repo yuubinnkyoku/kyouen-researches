@@ -11,7 +11,11 @@ rank(box_q0) ∈ {16,17,18} は φ と 2 交差 (t₁ ≈ 5.174450, t₃ ≈ 5.2
 - `s8core.js` — 区間演算コア (2^256 scaled BigInt, Maclaurin 剰余, F4 体演算, exprMagAtPoint)。
 - `s8cert.js` — 全検証器 (selftest / polyid / enum / sweep / certify モード)。
 - `xcheck.js` — 独立 float 検証器 (X1-X6)。s8cert.js に依存しない別経路。
-- `outputs/s8-enum.json`, `outputs/s8-sweep.json`, `outputs/s8-certify.json`, `outputs/s8-xcheck.json` — 実行結果。
+- `tstar8.js` — addendum (T1/T3-IRR, T6-COINCIDENCE, P2-FACT): 交差 7 本の整数多項式化、
+  有理根除外、厳密二分、gcd による t6 同一根証明。
+- `addendum-tstar8.md` — addendum 証明メモ。
+- `outputs/s8-enum.json`, `outputs/s8-sweep.json`, `outputs/s8-certify.json`, `outputs/s8-xcheck.json`,
+  `outputs/s8-tstar8.json` — 実行結果。
 - `proof.md` — 証明メモ。
 - `MANIFEST-sha256.txt` — 全ファイル sha256。
 
@@ -24,6 +28,7 @@ node s8cert.js enum 40    # B=40 166 spot 完全列挙 (rank 16/17/18, below-set
 node s8cert.js sweep 60   # B=60 360 spot 族達成検査
 node s8cert.js certify    # 全区間認証 (~18 s, fail 0 期待)
 node xcheck.js            # 独立 float 検証 X1-X6 (ALL PASS 期待)
+node tstar8.js            # addendum: 交差多項式・有理根除外・厳密二分・t6 同一根 (allOK 期待)
 ```
 
 実行時間の目安: selftest/polyid 秒単位、enum 40 ~1 分、sweep 60 ~2 分、certify ~18 s、
