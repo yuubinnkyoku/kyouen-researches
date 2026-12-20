@@ -1,9 +1,9 @@
 # n11 class-25487 + class-26776 battery (2010z, 2026-12-18): the SECOND
-# 2-class dual-service key pair of the r6 u56 worklist -- in-progress
-# snapshot 3 (33/111 keys measured, ALL LOSS(2) two-impl; the dual
-# key 800305 is LOSS, so neither class is excluded yet and the battery
-# continues through 25487's list; one host env reset occurred after
-# snapshot 2 -- restored from this kit, resume-safe)
+# 2-class dual-service key pair of the r6 u56 worklist -- COMPLETE
+# (2026-12-20T10:40Z, 1030z takeover session; 57/111 keys measured,
+# STOP_AT_WIN: class 26776 EXCLUDED via measured WIN child 831029;
+# class 25487 all-56 LOSS(2) two-impl -> free-closure candidate,
+# adoption-pending, adjudication chain-owner only)
 (long-lane; incremental publication per the 1745z lesson -- raw files
 accumulate, this README is refreshed at each snapshot push)
 
@@ -23,8 +23,7 @@ Direct measurement of the unknown cost children of classes 25487 and
 26776 (viable_rank 19/20 under ifadopted_r6/r6w, both unknown_now 56,
 groups_served 3 each) -- the second 2-class dual-service pair of the r6
 fail-closed queue, after 5343/13342/5473/16957/15601 (all excluded via
-measured WIN children, 1730z-1910z kits) and with 3392/6547 in flight in
-the parallel 1925z/1915z sessions. Targets published by
+measured WIN children, 1730z-1910z kits). Targets published by
 `n11-next-bracket-r6-worklist-1700z-20261218`
 (next-bracket-children-r6-u56.csv, sha256
 a32ab854c826b918f8f6d2c216ee929d56fcb7dd878a8556bc82e03e06458a38,
@@ -34,6 +33,17 @@ exactly 1 shared -- the dual-service key 1161928703862767616:65536
 worklist's "measure these first" instruction. Claim pushed before the
 battery (`research/claims/2026-12-18-2010z-25487-26776-battery-claim.md`,
 commit 058badd0, claim-before-battery).
+
+Session lineage: 2010z claimed and banked 33/111 (snapshot 3, commit
+91ae5940) -> 0030z resumed, banked 16 more (49 done, stalled ~9h
+unclosed, claim CLOSED superseded) -> **1030z takeover (claim commit
+cc7b0edf) completed the battery**: audit-first re-parse of the
+published raw (200 gate replay rows / 49 distinct keys / 0 WIN / all
+result=2 / node-exact / third A/B pair-identical / legal 49/49 / k18cal
+pins byte-exact), then +8 keys in one detached slice: phase 1 class
+25487 completed (800302, 800094, 800294, 485388, 405719, 314934,
+214526 -- all LOSS(2) two-impl, 56/56, 0 WIN), phase 2 class 26776
+halted at its FIRST key 831029 = **WIN(1) two-impl** (STOP_AT_WIN).
 
 Protocol unchanged from the 1730z/1745z/1910z kits:
 
@@ -47,38 +57,41 @@ Protocol unchanged from the 1730z/1745z/1910z kits:
   excluded);
 - k18cal bracket: gate pin `88,0,15000000,2,2794769` (2 passes,
   node-exact) and third pin
-  `third,k18cal,5,88,88,2,3206199,1825665` (ttOverwrites=66792) -- BOTH
-  reproduced byte-exactly at START (raw-k18cal-gate.txt /
-  raw-k18cal-third.txt).
+  `third,k18cal,5,88,88,2,3206199,1825665` (ttOverwrites=66792) --
+  reproduced byte-exactly at START, at the 1030z resume
+  (raw-k18cal-resume-1030z.txt), and at END.
 
-## Measured so far (snapshot 3: 33/111, all LOSS(2) two-impl)
+## Outcome (battery COMPLETE, 57/111 measured, STOP_AT_WIN)
 
-All keys resolve WITHIN the 15M cap (no 30M battery needed so far);
-gate 4/4 fresh-cold node-exact (34/34 gate groups uniform, machine-checked);
-third A/B pair-identical on fields 1-8,10- (33/33, machine-checked); legal
-probe matches the worklist legal on every key (fail-closed, 0 mismatches).
-The 33 done keys are the first 33 of class 25487's worklist order
-(800305 dual, 800296, 772286, 775123, 780643, 783255, 785800, 788183,
-790508, 792657, 794851, 798961, 799007, 354484, 799139, 799166, 799233,
-799272, 799516, 799616, 714945, 724490, 799638, 799543, 799440, 799335,
-799986, 603577, 256729, 615715, 800004, 799920, 799829). Full per-key
-rows: output/raw/raw-gate-passes.txt + output/raw/raw-third.txt
-(append-only transcripts). A consolidated verdict CSV is published at
-battery completion (or next snapshot).
+All keys resolve WITHIN the 15M cap (no 30M battery needed); gate 4/4
+fresh-cold node-exact on every measured key; third A/B pair-identical
+on fields 1-8,10- (57/57, machine-checked); legal probe matches the
+worklist legal on every key (fail-closed, 0 mismatches); 0 gate==third
+verdict mismatches. Consolidated verdict CSV:
+`output/costchild-verdict-25487-26776.csv` (57 rows, builder
+`scripts/build_verdict.py`, deterministic from the raw transcripts).
 
-**Class-level projection (adoption-pending)**: the dual key 800305 is
-LOSS, so the 1-measurement double-exclusion path is closed; both classes
-remain unknown under r6 and the battery continues (stop-at-first-WIN per
-class). If every key of a class measures LOSS, that class becomes a
-free-closure candidate under ifadopted_r6 (adjudication chain-owner only).
+**Class-level projection (adoption-pending, adjudication chain-owner
+only)**:
+
+- **class 26776: EXCLUDED under ifadopted_r6** -- its first worklist
+  child 831029 (key 1152922604118475776:549755813896, legal 94)
+  measured **WIN(1)** two-impl: gate 4/4 fresh-cold node-exact
+  6,363,805 nodes @15M; third A/B pair-identical WIN(1) 7,487,661 /
+  3,973,418 nodes (ttOverwrites=3,294,558). Same pattern as
+  5343/13342/5473/16957/15601.
+- **class 25487: free-closure candidate under ifadopted_r6** -- all 56
+  children measured LOSS(2) two-impl, 0 WIN (dual key 800305 LOSS
+  closes the 1-measurement double-exclusion path).
+- 11x11 empty board UNKNOWN (unchanged).
 
 ## Engine / host disclosure
 
 - No C/C++ compiler in this sandbox: the PRIMARY gate engine is the
   published node-exact replica `jsreplay.js` of the cpp exact-replay path
   (pinned host bin sha256 36542394eb3f7ab0 unavailable here), k18-calibrated
-  against the same pins as every prior battery (both pins byte-exact at
-  START).
-- Resume-safe foreground slices (host kills background processes; 1300z
-  lesson); per-key done markers + append-only raw transcripts.
+  against the same pins as every prior battery (pins byte-exact at
+  START / resume / END).
+- Resume-safe per-key done markers + append-only raw transcripts; the
+  1030z slice ran detached (setsid nohup) with resume-safe re-entry.
 - Verdicts NOT consumed; all rows adoption-pending scratch; 11x11 UNKNOWN.
