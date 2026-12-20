@@ -50,6 +50,12 @@ artifacts:
 - path: research/experiments/fjladder-2125z-20261220/outputs/fjepminus4-results.txt
   role: proof-verification-output
   note: 追補②実行の出力（積形式 1.33e-15×2/1.67e-15・凹性 −1.6e7・傾き表一致・100.00%）
+- path: research/experiments/fjladder-2125z-20261220/fjepminus5.js
+  role: verification-script
+  note: 追補③: 右腕 member の特徴化（r = k−(j+3)・ep+/ep− 区間構造・O(1/k) 収束・共有境界値恒等式）
+- path: research/experiments/fjladder-2125z-20261220/outputs/fjepminus5-results.txt
+  role: verification-output
+  note: 追補③実行の出力（右腕区間 12/12・ep+ 末尾 12/12・恒等式 8.88e-16・k_ra_end/k_death → 0.68）
 ---
 
 ## 概要
@@ -151,6 +157,17 @@ ep− linger [k_off+1, k_death] → 死」と1本の root の窓横断として
    （j=1..12・s=2..6・k≤600・両窓）— 条件付きは窓端符号で完全決定
    され、内部のみの根はこの宇宙に存在しない。K2748 未解決
    「s ≥ 2 交叉の一意性」を「高々1回（PROVED）+ 存在は端点評価」へ前進。
+8. **右腕 member の特徴化** [PROVED 恒等式 + 検証 j=1..12・fjepminus5.js]:
+   右腕は **r = k−(j+3) が厳密**（c = j+3・定数。「ゆっくり増大」は
+   family 混在のアーティファクト）。**共有境界値恒等式**
+   h_shared(k−j−3) = h_shared(j+2) [PROVED・8.88e-16・rw = π/2−(j+2)w
+   の cos/sin 交換] — 両 member が共有境界を同時横切る理由。
+   ep+ では右腕は s=2 エピソードの末尾区間（k_off でちょうど終了・
+   12/12）、ep− では linger の前置区間 [k_off+1, k_ra_end]
+   （連続・区内の条件付きは {j+2, k−j−3} のみ・j ≥ 2 で追加 0）。
+   右腕の ep− θ_lo 端値は O(1/k) で 0+ に収束（k=10⁶ で 1.18e-6）し
+   k_ra_end で負から正へ交叉 = 右腕の死。k_ra_end/k_death → 0.68
+   （j=1..12・閉形式は未解決）。
 
 ## 未解決（次課題）
 
@@ -160,8 +177,10 @@ ep− linger [k_off+1, k_death] → 死」と1本の root の窓横断として
   (b) 死後の内部根の不在の全称化（全家走査は j=3,5 の有限検証）、
   (c) 一般 s ≥ 3 の端点評価の全称化（現状は有限チェック）]。
 - 3次項（k_death ずれ ±0.5・k_on ずれ +1..+6 と同種の系統的成分）。
-- 右腕 member（r ≈ k−c・c ゆっくり増大）の特徴化: ep− エピソードで
-  linger と同時条件付きになる観察。閉形式があるか。
+- ~~右腕 member の特徴化~~ [追補⑧でほぼ完了: r = k−(j+3) が厳密・
+  共有境界値恒等式 PROVED・ep+ 末尾区間/ep− 前置区間構造・O(1/k)
+  収束。残る: k_ra_end の閉形式（ra_end/k_death → 0.68 の定数の
+  導出・2変数極限）と j=1 の debut cluster 重なり]。
 - ~~j=0 の異常構造~~ [追補で解明: 退化境界ケース。flicker の完全な
   パターン（どの k で条件付きになるか）は未特徴化]。
 - s ≥ 3 member の ep− エピソードの区間閉形式

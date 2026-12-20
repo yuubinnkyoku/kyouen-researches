@@ -453,3 +453,36 @@ every member (PROVED in the clean regime via the three concavity
 bounds), with existence reduced to per-(j,s) endpoint checks.
 
 Files: fjepminus4.js, outputs/fjepminus4-results.txt.
+
+
+## Addendum 8 (same session): the RIGHT-ARM member characterized
+
+The previously-uncharacterized "right arm" (r ~ k - c, "c slowly growing")
+is now exact:
+
+- **The right arm is r = k - (j+3), c = j+3 CONSTANT** (not slowly
+  growing — that was an artifact of mixing families). Within a family
+  the member index is fixed relative to k.
+
+- **Identity (PROVED, machine 8.9e-16): the right arm's shared-boundary
+  value EQUALS the linger member's.** r = k-j-3 gives
+  rw = pi/2 - (j+2)w, and the cos/sin swap makes
+  h_shared(k-j-3) = h_shared(j+2) exactly. This is WHY both members
+  transit the shared boundary together (verified 12/12: the ep+ right
+  arm is a suffix of the s=2 ep+ episode ending exactly at k_off, and
+  the ep- right arm is a prefix of the linger).
+
+- **Episode structure (verified j = 1..12):** ep- conditional set on the
+  linger is exactly {j+2, k-j-3} on [k_off+1, k_ra_end] (contiguous,
+  0 extra members for j >= 2; j=1 has 3 extras from the debut-cluster
+  tail overlapping the linger start). Right arm then leaves; the linger
+  member continues alone to k_death.
+
+- **The right-arm death is a delicate O(1/k) balance:** its ep- theta_lo
+  end value tends to 0+ (limit 2*sqrt2*[cos(pi/4)cos(0)-cos(-pi/4)] = 0;
+  measured 1.18e-6 at k = 10^6), crossing from negative at k_ra_end.
+  Empirically k_ra_end/k_death -> 0.68 (j=1..12: 0.800, 0.725, 0.712,
+  0.704, 0.693, 0.696, 0.690, 0.686, 0.686, 0.683, 0.680, 0.680).
+  No closed form for k_ra_end yet (two-variable limit — next item).
+
+Files: fjepminus5.js, outputs/fjepminus5-results.txt.
