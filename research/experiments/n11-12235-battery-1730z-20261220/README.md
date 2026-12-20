@@ -48,14 +48,26 @@ From-scratch start; claim pushed before measurement
   (output/raw/raw-k18cal-gate.txt 2 passes node-exact, pin match;
   output/raw/raw-k18cal-third.txt pin match ttOverwrites=66792).
 - ck1 (17:52Z): 6/59 keys done (168159, 273896, 224783, 116048, 349754,
-  395501); ck2 (18:04Z): +397237/398807/400396/401803 = 10/59, all LOSS(2)
-  two-impl @15M (gate 4/4 fresh-cold node-exact,
-  third A/B pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
+  395501); ck2 (18:04Z): +397237/398807/400396/401803 = 10/59.
+  **Env-reset incident ~18:28Z** (third in the lane today; disclosed in the
+  claim addendum): the local post-ck2 raws were lost; re-run started
+  18:36:11Z from the published kit (66/66 MANIFEST entries sha-verified at
+  re-staging; 384805 gate pp1/pp2 recovered byte-identical from the
+  published merged raws, 22150-takeover precedent).
+  ck3 (19:10Z): +384805/387180/389454/391524/393614/370918/374023/376747/
+  382273/54372/379666 = 21/59, all LOSS(2) two-impl @15M (gate 4/4
+  fresh-cold node-exact, third A/B pair-identical, 0 INDET escalation,
+  0 legal mismatch, 0 WIN). The env-reset loss window is fully
+  re-established by the deterministic re-run (384805 pp1/pp2 node-exact
+  vs the recovered published rows).
   Dual-key cross-checks node-exact vs published rows: 273896 gate
   5,516,949 / third 6,494,553|3,435,696 (9478 ck1), 168159 gate 4,765,978
   consistent with the 6518 session-recorded LOSS(2) @15M, 224783 gate
   3,849,523 / third 4,486,143 (6547 kit verdict CSV), 116048 gate 4,529,857
   / third 5,241,243 (3392 kit verdict CSV).
+  ck2 MANIFEST stale entries (6 in-flight files listed but not pushed)
+  repaired at ck3: the MANIFEST is regenerated from the actual kit files
+  (done keys only) and no longer lists unpublished files.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
