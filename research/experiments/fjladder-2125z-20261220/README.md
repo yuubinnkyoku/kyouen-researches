@@ -268,3 +268,54 @@ k = 27..29) lies outside the asymptotic regime; there the wave-resonance
 mechanism governs, not the individual-member picture.
 
 Files: fpepisode.js, outputs/fpepisode-results.txt.
+
+
+## Addendum 5 (same session): F_j ep- LIFETIME STRUCTURE, DEATH, AND THE TRANSIT (open problem 3)
+
+The ep- window (famdrift convention) is theta in (pi/(4k-3), pi/(4k-4)) with
+box = g(2*theta) + g(2k*theta); it sits immediately BELOW the ep+ window, and
+the two share the boundary pi/(4k-4) (= ep+ theta_lo = ep- theta_hi).
+
+**Structure (scan j = 0..20, k <= 300).** F_j ep- has the same episode-ladder
+shape as ep+ (debut cluster -> s-ladder -> linger), but the linger member is
+r = j+2 (one step up from ep+'s r = j+1), and the linger is FINITE: it dies.
+
+**Identities (PROVED, elementary trig, machine-checked).** With
+u = pi/(4k-3):
+
+    h_r(theta_lo) = cos(2ru)+sin(2ru) + cos((4j+5)u/2)-sin((4j+5)u/2)
+                    - cos(2u)-sin(2u) + sin(3u/2)-cos(3u/2)     (1.44e-15)
+
+and at the shared boundary the ep- theta_hi value EQUALS the ep+ theta_lo
+value (same evaluation point pi/(4k-4), 4.44e-16) — the two windows are two
+sides of one point.
+
+**Death closed form (ASYMPTOTIC, verified 12/12).** For r = j+2 the
+theta_lo end expands as h ~ u - (4j^2+13j+8)u^2, so the linger dies at
+
+    k_death(j) ~ pi*(4j^2+13j+8)/4 + 3/4
+
+Observed deaths (last k with r = j+2 ep- conditional, scan to k = 700):
+j = 1..12 -> 20, 40, 66, 98, 137, 181, 232, 290, 353, 423, 500, 582, all
+within +-0.5 of the formula (j = 9..12 were predicted first, then hit by
+the scan). After death the whole family is ep-EMPTY (whole-family scans:
+j = 3, k = 67..300 and j = 5, k = 138..300: 0 conditional hits) — F_j ep-
+DIES, in contrast to the PROVED eternal ep+ linger of r = j+1 (K2748).
+
+**The transit mechanism (12/12 CONTIGUOUS).** The ep+ s=2 episode end plus
+one equals the ep- linger start (j = 1..12: 10->11, 19->20, 32->33, 47->48,
+66->67, 88->89, 113->114, 142->143, 173->174, 208->209, 245->246, 286->287).
+The root crosses the SHARED boundary pi/(4k-4) out of the ep+ window into
+the ep- window: the addendum-4 k_off(j,2) formula and the k_death formula
+are the two window-end crossings of the same member's root.
+
+**Epistemic status.** Identities PROVED (machine-checked); deaths, transit
+contiguity, and post-death emptiness are finite-scan verified (12/12 +
+whole-family spot checks), NOT universally proved; k_death is a 2nd-order
+asymptotic; the frequent right-arm members (r ~ k - c, c slowly growing)
+that appear alongside the linger in ep- episodes are observed but
+uncharacterized; j = 0 is anomalous (scattered r = 1 hits, different
+structure, open).
+
+Files: fjepminus.js, fjepminus2.js, outputs/fjepminus-results.txt,
+outputs/fjepminus2-results.txt.
