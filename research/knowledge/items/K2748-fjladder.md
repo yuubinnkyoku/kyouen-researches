@@ -26,6 +26,9 @@ relations:
 - type: related
   target: K2747
   note: cond-migration 三分類の完成形: 通過型 (famB・K2747 PROVED)・永久型 (famD/famC・K2746 PROVED)・境界型/onset+永久型 (F_j s=1・K2748 PROVED) の3型がそれぞれ全称確定済み実例として揃った。全形式宇宙の3型分類は未解決（各型の実例確定のみ）
+- type: related
+  target: K2749
+  note: ep− 側の対構造（K2749）: linger member は r=j+2 で有限生涯・死の閉形式・共有境界 π/(4k−4) を介した ep+→ep− transit 12/12。本 item の ep+ 永久 linger (r=j+1・PROVED) と対をなし、s=2 member の生涯が「ep+ エピソード → transit → ep− linger → 死」と1本の root の窓横断として繋がる
 artifacts:
 - path: research/experiments/fjladder-2125z-20261220/README.md
   role: writeup
@@ -166,6 +169,9 @@ h_{j+1}(θ_lo) = 2cos((j+1)w)−2cos(w)。
   [追補④で漸近レベル完了: k_on・k_off の2次閉形式・96 エピソード
   検証・s=1 統一・梯子順序+gap 予言]。残るは3次項（s とともに
   増大するずれ +1..+6 の説明）と、s ≥ 2 の交叉の一意性の全称化。
-- ep− 側の同構造（本 kit は ep+ のみ）。
+- ~~ep− 側の同構造~~ [K2749 で COMPUTED レベル完了: ep− 恒等式は PROVED
+  (1.44e-15)・死の閉形式 k_death(j) ~ π(4j²+13j+8)/4+3/4 は 12/12 ±0.5
+  検証・transit は 12/12 CONTIGUOUS・死後全家空。残るは死の普遍証明
+  (j ≥ 13・θ_lo 交叉の一意性)・3次項・右腕 member の特徴化・j=0 異常]。
 - 11×11 接続: F_j の条件付きが k → ∞ で消えないことは、
   安定化長の下界評価に使える可能性（別レーンで検討）。
