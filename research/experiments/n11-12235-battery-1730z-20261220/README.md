@@ -47,6 +47,12 @@ From-scratch start; claim pushed before measurement
 - IN PROGRESS (1730z session). k18cal START PASS at 17:31:33Z
   (output/raw/raw-k18cal-gate.txt 2 passes node-exact, pin match;
   output/raw/raw-k18cal-third.txt pin match ttOverwrites=66792).
+- ck1 (17:52Z): 6/59 keys done (168159, 273896, 224783, 116048, 349754,
+  395501), all LOSS(2) two-impl @15M (gate 4/4 fresh-cold node-exact,
+  third A/B pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
+  Dual-key cross-checks node-exact vs published rows: 273896 gate
+  5,516,949 / third 6,494,553|3,435,696 (9478 ck1), 168159 gate 4,765,978
+  consistent with the 6518 session-recorded LOSS(2) @15M.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
