@@ -114,3 +114,31 @@ limit convention, not for finite k.
    The exact criterion remains a single point evaluation per (k,j,s).
 
 Files: fjresurrect.js, outputs/fjresurrect-results.txt.
+
+
+## Addendum 2 (same session): onset verification extended to j=13..20 (20/20)
+
+For j >= 13 the s >= 2 ladder episodes extend well past k = 300 (their onsets
+follow the general-s formula), so the meaningful verification of the eternal
+linger is: the LAST pre-onset episode (carrier r = j+2, i.e. s=2, plus a
+right-arm member near r = k-j-3) ends at some k_last < k_on(j,1), the gap
+(k_last, k_on) is completely empty, and at k = k_on exactly the carrier
+r = j+1 appears (and only it).
+
+Direct full-member scan results (fjextend.js):
+
+- k_on(j,1) for j = 13..20: **1202, 1382, 1576, 1781, 2000, 2231, 2474, 2730**
+  (asymptotic pi*(32j^2+56j-25)/16 + 5/4 within +0.2..+1.0 — the offset
+  shrinks as j grows).
+- Last pre-onset episode ends at k = 330, 377, 428, 481, 538, 597, 660, 726;
+  gaps (331..1201 etc., up to ~2000 values of k) are CLEAN for all 8
+  families; at k_on the carrier is exactly [j+1] and only it. 8/8 OK.
+- With j=1..12 verified earlier, the eternal-linger onset is now a VERIFIED
+  fact for **j = 1..20 (20/20)**. j >= 21 remains prediction-only (the
+  asymptotic formula) until the universal single-crossing proof.
+- Bonus observation: at the end of the s=2 episode, TWO members are
+  simultaneously conditional — the left-arm member r = j+2 and a right-arm
+  member near r = k-j-3 (the m-side boundary of the wave). The window climbs
+  the left arm while the right arm simultaneously exits.
+
+Files: fjextend.js, outputs/fjextend-results.txt.
