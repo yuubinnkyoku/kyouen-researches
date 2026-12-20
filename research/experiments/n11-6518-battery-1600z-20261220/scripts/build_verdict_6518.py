@@ -5,7 +5,10 @@ Extraction rules (lane convention):
 - gate verdict/nodes: from the resolving-cap pass (pp1 when cap=15M, b1 when cap=30M).
 - third verdict/nodes: from the third A run at the resolving cap; if the third
   was INDET (runlimit:cap) at the gate's resolving cap, use the escalated 30M
-  A30/B30 pair (recorded in raw-third.txt) and set third_cap=30000000.
+  A30/B30 pair (recorded in raw-third.txt) and set third_cap=30000000; if the
+  pair is still INDET at 30M, use the manually escalated 60M A60/B60 pair
+  (17103 precedent, recorded in raw-third.txt by finish.sh) and set
+  third_cap=60000000.
 - third_pair: identical iff the A and B lines (at the same cap/tag) match on
   all fields except wallS.
 """
@@ -61,6 +64,12 @@ for kid in done:
         if tA30 is not None:
             tA, tB, tcap = tA30, tB30, "30000000"
             note = "third-INDET-at-gate-cap-escalated-30M"
+            if tA[5] == "0":  # still INDET at 30M -> manual 60M escalation
+                tA60 = third.get((kid, "60000000", "A60"))
+                tB60 = third.get((kid, "60000000", "B60"))
+                if tA60 is not None:
+                    tA, tB, tcap = tA60, tB60, "60000000"
+                    note = "third-INDET-at-30M-escalated-60M-manual"
     if tA is None or tB is None:
         print(f"ERROR: missing third pair for {kid}", file=sys.stderr)
         sys.exit(1)
