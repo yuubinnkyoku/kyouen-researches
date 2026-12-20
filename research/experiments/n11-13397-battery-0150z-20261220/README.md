@@ -1,0 +1,72 @@
+# n11 class-13397 battery (0150z, 2026-12-20): direct df-pn
+measurement of the 57 unknown cost children of class 13397 -
+viable_rank 28 under ifadopted_r6/r6w, the lowest viable_rank class
+of the r6 fail-closed queue with an unclosed claim and no published
+raw (long-lane restart from scratch)
+
+## Epistemic state (read first)
+
+- **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
+- **Verdicts are NOT consumed.** Every row here is adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's only.
+- "13397 excluded_now" would be a PROJECTION conditional on
+  measurement adoption, not a class-level closure.
+- check.py / build.py not run (no repo checkout; n11-lane
+  convention). PC unreachable (scheduled task).
+
+## Target and keys
+
+Class 13397: viable_rank 28, unknown_now 57, u57 band,
+groups_served 4, lo=1152921505177272352, hi=4. The 0730z session
+(2026-12-19) claimed this battery
+(`research/claims/2026-12-19-0730z-13397-battery-claim.md`) but
+stalled with no published raw (claim-only; verified at this
+session's start: no n11-13397 experiment dir, no 13397 raw on main,
+no newer 13397 claim). This session (0150z long-lane) restarts it
+from scratch under
+`research/claims/2026-12-20-0150z-13397-battery-claim.md`.
+
+Keys: the 57 class-13397 rows of the published u57 worklist
+(`n11-next-bracket-r6-u57-worklist-0530z-20261219`,
+`output/next-bracket-children-r6-u57.csv`; worklist priorities
+512..2779). **All 57 keys are serves_count 1** (class-exclusive; no
+dual-service keys, no 1500z winchild key; 0 duplicate keys within the
+class, machine-checked at staging). Mean legal ~96.2 (min 84, max
+104).
+
+## Protocol (n11 lane convention, unchanged)
+
+- k18cal bracket before and after; pins: gate
+  `88,0,15000000,2,2794769` (2 passes node-exact), third
+  `third,k18cal,5,88,88,2,3206199,1825665` (ttOverwrites=66792).
+  END bracket run manually at a stop-at-first-WIN halt (known
+  2315z/2330z stop-exit gap).
+- gate: 4 fresh-cold passes @15M node budget, node-exact on replay
+  fields; 4/4 INDET -> 30M battery (4 passes).
+- third: pinned third_impl.js A/B pair at the resolving cap,
+  node-identical on fields 1-8,10- (wallS excluded); third INDET at
+  the gate's resolving cap -> A30/B30 escalation @30M (mechanized
+  in-driver).
+- STOP_AT_WIN=1 only. Engines: same pins as all prior batteries
+  (jsreplay.js 845856175d3c793a..., third_impl.js 08ea958ff59c3234...),
+  staged from the published 12549 kit (0100z, 2026-12-20), sha-verified
+  in-session before any measurement.
+- Resume-safe: per-key done markers, append-only raw transcripts,
+  foreground slices with a wall budget; checkpoint commits pushed
+  every few keys. Partial completion is publishable as-is.
+
+## Status (IN PROGRESS - checkpoint 1: 3/57 banked, all LOSS(2) two-impl)
+
+- k18cal START bracket: PASS at staging into
+  `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (both
+  pins node-exact: gate 2 passes `88,0,15000000,2,2794769`, third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- 3 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 3
+  rows, 0 gate==third mismatches, 0 pair mismatches):
+  461622 gate 4/4 @6,557,416 / third pair-identical @7,760,159;
+  461632 gate 4/4 @5,298,469 / third pair-identical @6,191,341;
+  461621 gate 4/4 @3,284,684 / third pair-identical @3,793,696.
+- Key 461627 in flight at checkpoint time (gate 4/4 rows banked in
+  raw-gate-passes.txt; third pending; resume-safe via skip-grep).
+- 0 WIN children so far. Next unmeasured key: 461627 (third A/B),
+  then 461626 per keys-13397.txt priority order.
