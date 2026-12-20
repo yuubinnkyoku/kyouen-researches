@@ -39,9 +39,32 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- IN PROGRESS (1955z session). k18cal START PASS at 19:51:52Z
-  (output/raw/raw-k18cal-gate.txt 2 passes node-exact, pin match;
-  output/raw/raw-k18cal-third.txt pin match ttOverwrites=66792).
-- Verdicts are NOT consumed. Every row is adoption-pending scratch;
-  WIN/LOSS adjudication is the chain owner's only.
-- 11x11 empty board: UNKNOWN (unchanged).
+- **COMPLETE (1955z session): 4/59 keys measured, STOP_AT_WIN at the first
+  WIN key.** k18cal START PASS at 19:51:52Z and END PASS at 20:42:59Z
+  (both brackets: gate 2 passes node-exact pin
+  `88,0,15000000,2,2794769`, third pin
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- Measured keys (verdict CSV output/costchild-verdict-33511.csv, builder
+  deterministic, md5 identical on 2 runs):
+  - 384818 LOSS(2) two-impl @15M (gate 4/4 fresh-cold node-exact 7,260,115;
+    third A/B pair-identical 8,717,138, ttOverwrites=4,522,870)
+  - **467597 WIN(1) two-impl @30M** (gate 4/4 INDET @15M -> 30M battery
+    4/4 WIN node-exact 22,569,522; third A/B pair-identical WIN 27,092,936,
+    ttOverwrites=22,898,632) - first WIN -> STOP_FIRST_WIN 20:34:22Z
+  - **560171 WIN(1) two-impl @30M** (gate 4/4 INDET @15M -> 30M battery
+    4/4 WIN node-exact 16,343,142; third A/B pair-identical WIN 19,835,410,
+    ttOverwrites=15,641,106) - in-flight worker, completed after the stop
+    marker (independent second WIN key)
+  - 661126 LOSS(2) two-impl @15M (gate 9,405,652; third pair-identical
+    11,219,081, ttOverwrites=7,024,777) - in-flight worker, completed after
+    the stop marker
+- 0 gate==third verdict mismatches, 0 third pair mismatches, 0 legal
+  mismatches (legal-mismatch.log absent), 0 A30/B30 third escalations
+  (both WIN keys resolved at the 30M gate cap), 2 INDET gate escalations
+  @15M->30M (the two WIN keys).
+- **Class 33511 WIN-excluded projection via WIN children 467597 and
+  560171, both two-impl** (two independent WIN keys in the same class;
+  stronger than the single-WIN-child precedents). Verdicts are NOT
+  consumed; adoption of the projection is the chain owner's only.
+- 11x11 empty board: UNKNOWN (unchanged). No class-level WIN/LOSS claim is
+  made from these mid-battery results.
