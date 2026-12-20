@@ -93,6 +93,9 @@ From-scratch start; claim pushed before measurement
   ck6 (22:3xZ): +414103/414206/414280/324816/332984/412246 = 38/59,
   all LOSS(2) two-impl @15M (gate 4/4 node-exact, third A/B
   pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
+  ck7 (22:5xZ): +412664/413022/413328/413586/860/337952 = 44/59,
+  all LOSS(2) two-impl @15M (gate 4/4 node-exact, third A/B
+  pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
