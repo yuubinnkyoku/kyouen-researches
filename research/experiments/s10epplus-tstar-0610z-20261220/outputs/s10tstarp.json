@@ -1,0 +1,3193 @@
+{
+ "generated": "2026-12-20T06:24:43.048Z",
+ "script": "s10tstarp.js",
+ "allOK": true,
+ "checks": {
+  "polys": {
+   "p01": {
+    "h": "+g2+f6 - (-f4+g6)",
+    "deg": 12,
+    "onePt2Power": 3,
+    "reducedDeg": 6,
+    "reducedCoeffs": [
+     "0",
+     "-2",
+     "-26",
+     "4",
+     "36",
+     "6",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p02": {
+    "h": "+f12-g12 - (-f6+f10)",
+    "deg": 12,
+    "onePt2Power": 0,
+    "reducedDeg": 12,
+    "reducedCoeffs": [
+     "-2",
+     "-4",
+     "164",
+     "108",
+     "-1182",
+     "-168",
+     "1848",
+     "-168",
+     "-798",
+     "108",
+     "100",
+     "-4",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p03": {
+    "h": "-f4+g10 - (-f6+g6)",
+    "deg": 11,
+    "onePt2Power": 1,
+    "reducedDeg": 9,
+    "reducedCoeffs": [
+     "2",
+     "14",
+     "16",
+     "-112",
+     "-252",
+     "252",
+     "224",
+     "-128",
+     "-22",
+     "6"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p04": {
+    "h": "+g2+f6 - (-f2+g10)",
+    "deg": 12,
+    "onePt2Power": 1,
+    "reducedDeg": 10,
+    "reducedCoeffs": [
+     "2",
+     "0",
+     "-58",
+     "128",
+     "196",
+     "-256",
+     "-196",
+     "128",
+     "58",
+     "0",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p05": {
+    "h": "+g12+1 - (+g2+f6)",
+    "deg": 12,
+    "onePt2Power": 0,
+    "reducedDeg": 12,
+    "reducedCoeffs": [
+     "2",
+     "-20",
+     "-44",
+     "212",
+     "542",
+     "-776",
+     "-904",
+     "808",
+     "478",
+     "-228",
+     "-76",
+     "4",
+     "2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p06": {
+    "h": "-f2+g10 - (-f4+g6)",
+    "deg": 11,
+    "onePt2Power": 1,
+    "reducedDeg": 9,
+    "reducedCoeffs": [
+     "-2",
+     "-2",
+     "32",
+     "-128",
+     "-212",
+     "268",
+     "240",
+     "-112",
+     "-26",
+     "6"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p07": {
+    "h": "-f2+g10 - (-f4+g4)",
+    "deg": 11,
+    "onePt2Power": 1,
+    "reducedDeg": 9,
+    "reducedCoeffs": [
+     "-4",
+     "8",
+     "48",
+     "-128",
+     "-184",
+     "240",
+     "240",
+     "-128",
+     "-36",
+     "8"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p08": {
+    "h": "+g12+1 - (-f4+g6)",
+    "deg": 11,
+    "onePt2Power": 0,
+    "reducedDeg": 11,
+    "reducedCoeffs": [
+     "2",
+     "-22",
+     "-70",
+     "210",
+     "500",
+     "-764",
+     "-876",
+     "836",
+     "554",
+     "-206",
+     "-46",
+     "10"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p09": {
+    "h": "-f2+g8 - (+f12+g12)",
+    "deg": 12,
+    "onePt2Power": 0,
+    "reducedDeg": 12,
+    "reducedCoeffs": [
+     "0",
+     "14",
+     "-30",
+     "-410",
+     "10",
+     "1612",
+     "84",
+     "-1652",
+     "20",
+     "390",
+     "-22",
+     "-18",
+     "2"
+    ],
+    "publishedMatch": true,
+    "boxq0": true,
+    "boundary": false
+   },
+   "p10": {
+    "h": "+g12+1 - (-f4+g4)",
+    "deg": 11,
+    "onePt2Power": 0,
+    "reducedDeg": 11,
+    "reducedCoeffs": [
+     "0",
+     "-12",
+     "-56",
+     "220",
+     "544",
+     "-792",
+     "-848",
+     "792",
+     "544",
+     "-220",
+     "-56",
+     "12"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p11": {
+    "h": "+f4+g4 - (-f4+g10)",
+    "deg": 12,
+    "onePt2Power": 1,
+    "reducedDeg": 10,
+    "reducedCoeffs": [
+     "0",
+     "-22",
+     "-42",
+     "96",
+     "224",
+     "-252",
+     "-196",
+     "144",
+     "48",
+     "2",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p12": {
+    "h": "+f6+g6 - (-f2+g10)",
+    "deg": 12,
+    "onePt2Power": 1,
+    "reducedDeg": 10,
+    "reducedCoeffs": [
+     "2",
+     "4",
+     "-42",
+     "112",
+     "212",
+     "-296",
+     "-212",
+     "112",
+     "42",
+     "4",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p13": {
+    "h": "+g4+f6 - (-f2+g10)",
+    "deg": 12,
+    "onePt2Power": 1,
+    "reducedDeg": 10,
+    "reducedCoeffs": [
+     "4",
+     "-6",
+     "-58",
+     "112",
+     "184",
+     "-268",
+     "-212",
+     "128",
+     "52",
+     "2",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p14": {
+    "h": "+f6+g6 - (+g12+1)",
+    "deg": 12,
+    "onePt2Power": 0,
+    "reducedDeg": 12,
+    "reducedCoeffs": [
+     "-2",
+     "24",
+     "60",
+     "-224",
+     "-510",
+     "720",
+     "904",
+     "-864",
+     "-510",
+     "216",
+     "60",
+     "0",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p15": {
+    "h": "+g12+1 - (+g4+f6)",
+    "deg": 12,
+    "onePt2Power": 0,
+    "reducedDeg": 12,
+    "reducedCoeffs": [
+     "0",
+     "-14",
+     "-46",
+     "234",
+     "554",
+     "-748",
+     "-876",
+     "820",
+     "500",
+     "-230",
+     "-70",
+     "2",
+     "2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": false
+   },
+   "p16": {
+    "h": "+f6+g6 - (+g4+f6)",
+    "deg": 11,
+    "onePt2Power": 3,
+    "reducedDeg": 5,
+    "reducedCoeffs": [
+     "-2",
+     "10",
+     "20",
+     "-20",
+     "-10",
+     "2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": true
+   },
+   "p17": {
+    "h": "+g2+g12 - (-f2+g8)",
+    "deg": 11,
+    "onePt2Power": 0,
+    "reducedDeg": 11,
+    "reducedCoeffs": [
+     "0",
+     "0",
+     "-40",
+     "200",
+     "480",
+     "-800",
+     "-1008",
+     "880",
+     "480",
+     "-160",
+     "-40",
+     "8"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": true
+   },
+   "p18": {
+    "h": "+g2+g12 - (+f12+g12)",
+    "deg": 12,
+    "onePt2Power": 0,
+    "reducedDeg": 12,
+    "reducedCoeffs": [
+     "0",
+     "14",
+     "-70",
+     "-210",
+     "490",
+     "812",
+     "-924",
+     "-772",
+     "500",
+     "230",
+     "-62",
+     "-10",
+     "2"
+    ],
+    "publishedMatch": true,
+    "boxq0": true,
+    "boundary": true
+   },
+   "p19": {
+    "h": "+g12+1 - (-f2+f10)",
+    "deg": 12,
+    "onePt2Power": 0,
+    "reducedDeg": 12,
+    "reducedCoeffs": [
+     "2",
+     "-20",
+     "-12",
+     "340",
+     "350",
+     "-904",
+     "-904",
+     "680",
+     "670",
+     "-100",
+     "-108",
+     "4",
+     "2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": true
+   },
+   "p20": {
+    "h": "+g12+1 - (-f2+g10)",
+    "deg": 11,
+    "onePt2Power": 0,
+    "reducedDeg": 11,
+    "reducedCoeffs": [
+     "4",
+     "-20",
+     "-100",
+     "340",
+     "680",
+     "-904",
+     "-904",
+     "680",
+     "340",
+     "-100",
+     "-20",
+     "4"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": true
+   },
+   "p21": {
+    "h": "+g2+f6 - (-f4+f12)",
+    "deg": 10,
+    "onePt2Power": 0,
+    "reducedDeg": 10,
+    "reducedCoeffs": [
+     "0",
+     "16",
+     "-80",
+     "-224",
+     "480",
+     "768",
+     "-896",
+     "-800",
+     "544",
+     "240",
+     "-48"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": true
+   },
+   "p22": {
+    "h": "+g2+f6 - (-f4+g8)",
+    "deg": 12,
+    "onePt2Power": 2,
+    "reducedDeg": 8,
+    "reducedCoeffs": [
+     "-2",
+     "12",
+     "16",
+     "-68",
+     "-60",
+     "52",
+     "48",
+     "4",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": true
+   },
+   "p23": {
+    "h": "-f4+f10 - (-f4+g10)",
+    "deg": 12,
+    "onePt2Power": 1,
+    "reducedDeg": 10,
+    "reducedCoeffs": [
+     "2",
+     "0",
+     "-90",
+     "0",
+     "420",
+     "0",
+     "-420",
+     "0",
+     "90",
+     "0",
+     "-2"
+    ],
+    "publishedMatch": true,
+    "boxq0": false,
+    "boundary": true
+   }
+  },
+  "publishedReducedMatch": {
+   "expected": 23,
+   "matched": 23
+  },
+  "floatAgreement": {
+   "gridPoints": 201,
+   "maxRel": 6.169923513071884e-12
+  },
+  "spotAgreement": {
+   "spots": 155,
+   "pairChecks": 3565,
+   "mismatches": 0
+  },
+  "rationalRoots": [
+   {
+    "name": "p01",
+    "c0": "-2",
+    "cn": "-2",
+    "candidates": 8,
+    "rationalRoots": [
+     "0",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p02",
+    "c0": "-2",
+    "cn": "-2",
+    "candidates": 8,
+    "rationalRoots": [
+     "1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p03",
+    "c0": "2",
+    "cn": "6",
+    "candidates": 16,
+    "rationalRoots": [
+     "1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p04",
+    "c0": "2",
+    "cn": "-2",
+    "candidates": 8,
+    "rationalRoots": [
+     "1",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p05",
+    "c0": "2",
+    "cn": "2",
+    "candidates": 8,
+    "rationalRoots": [
+     "1",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p06",
+    "c0": "-2",
+    "cn": "6",
+    "candidates": 16,
+    "rationalRoots": [
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p07",
+    "c0": "-4",
+    "cn": "8",
+    "candidates": 24,
+    "rationalRoots": [],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p08",
+    "c0": "2",
+    "cn": "10",
+    "candidates": 16,
+    "rationalRoots": [
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p09",
+    "c0": "14",
+    "cn": "2",
+    "candidates": 16,
+    "rationalRoots": [
+     "0",
+     "1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p10",
+    "c0": "-12",
+    "cn": "12",
+    "candidates": 72,
+    "rationalRoots": [
+     "0"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p11",
+    "c0": "-22",
+    "cn": "-2",
+    "candidates": 16,
+    "rationalRoots": [
+     "0",
+     "1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p12",
+    "c0": "2",
+    "cn": "-2",
+    "candidates": 8,
+    "rationalRoots": [],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p13",
+    "c0": "4",
+    "cn": "-2",
+    "candidates": 12,
+    "rationalRoots": [
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p14",
+    "c0": "-2",
+    "cn": "-2",
+    "candidates": 8,
+    "rationalRoots": [],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p15",
+    "c0": "-14",
+    "cn": "2",
+    "candidates": 16,
+    "rationalRoots": [
+     "0",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p16",
+    "c0": "-2",
+    "cn": "2",
+    "candidates": 8,
+    "rationalRoots": [
+     "1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p17",
+    "c0": "-40",
+    "cn": "8",
+    "candidates": 64,
+    "rationalRoots": [
+     "0",
+     "0",
+     "1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p18",
+    "c0": "14",
+    "cn": "2",
+    "candidates": 16,
+    "rationalRoots": [
+     "0",
+     "1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p19",
+    "c0": "2",
+    "cn": "2",
+    "candidates": 8,
+    "rationalRoots": [
+     "1",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p20",
+    "c0": "4",
+    "cn": "4",
+    "candidates": 18,
+    "rationalRoots": [
+     "1",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p21",
+    "c0": "16",
+    "cn": "-48",
+    "candidates": 100,
+    "rationalRoots": [
+     "0",
+     "1",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p22",
+    "c0": "-2",
+    "cn": "-2",
+    "candidates": 8,
+    "rationalRoots": [
+     "1",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   },
+   {
+    "name": "p23",
+    "c0": "2",
+    "cn": "-2",
+    "candidates": 8,
+    "rationalRoots": [
+     "1",
+     "-1"
+    ],
+    "inWindowEnclosureW": [],
+    "inFullBracket": []
+   }
+  ],
+  "sturmCounts": [
+   {
+    "id": "p01",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 5
+   },
+   {
+    "id": "p02",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 12
+   },
+   {
+    "id": "p03",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 9
+   },
+   {
+    "id": "p04",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 10
+   },
+   {
+    "id": "p05",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 12
+   },
+   {
+    "id": "p06",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 9
+   },
+   {
+    "id": "p07",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 9
+   },
+   {
+    "id": "p08",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 11
+   },
+   {
+    "id": "p09",
+    "boundary": false,
+    "m4div": true,
+    "countL": 0,
+    "countW": 1,
+    "countR": 1,
+    "expected": [
+     0,
+     1,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 11
+   },
+   {
+    "id": "p10",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 10
+   },
+   {
+    "id": "p11",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 9
+   },
+   {
+    "id": "p12",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 10
+   },
+   {
+    "id": "p13",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 10
+   },
+   {
+    "id": "p14",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 12
+   },
+   {
+    "id": "p15",
+    "boundary": false,
+    "m4div": false,
+    "countL": 0,
+    "countW": 1,
+    "countR": 0,
+    "expected": [
+     0,
+     1,
+     0
+    ],
+    "ok": true,
+    "sqfreeDeg": 11
+   },
+   {
+    "id": "p16",
+    "boundary": true,
+    "m4div": true,
+    "countL": 0,
+    "countW": 0,
+    "countR": 1,
+    "expected": [
+     0,
+     0,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 5
+   },
+   {
+    "id": "p17",
+    "boundary": true,
+    "m4div": true,
+    "countL": 0,
+    "countW": 0,
+    "countR": 1,
+    "expected": [
+     0,
+     0,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 9
+   },
+   {
+    "id": "p18",
+    "boundary": true,
+    "m4div": true,
+    "countL": 0,
+    "countW": 0,
+    "countR": 1,
+    "expected": [
+     0,
+     0,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 11
+   },
+   {
+    "id": "p19",
+    "boundary": true,
+    "m4div": true,
+    "countL": 0,
+    "countW": 0,
+    "countR": 1,
+    "expected": [
+     0,
+     0,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 12
+   },
+   {
+    "id": "p20",
+    "boundary": true,
+    "m4div": true,
+    "countL": 0,
+    "countW": 0,
+    "countR": 1,
+    "expected": [
+     0,
+     0,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 10
+   },
+   {
+    "id": "p21",
+    "boundary": true,
+    "m4div": true,
+    "countL": 0,
+    "countW": 0,
+    "countR": 1,
+    "expected": [
+     0,
+     0,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 8
+   },
+   {
+    "id": "p22",
+    "boundary": true,
+    "m4div": true,
+    "countL": 0,
+    "countW": 0,
+    "countR": 1,
+    "expected": [
+     0,
+     0,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 8
+   },
+   {
+    "id": "p23",
+    "boundary": true,
+    "m4div": true,
+    "countL": 0,
+    "countW": 0,
+    "countR": 1,
+    "expected": [
+     0,
+     0,
+     1
+    ],
+    "ok": true,
+    "sqfreeDeg": 10
+   }
+  ],
+  "bisection": {
+   "p01": {
+    "lo": "5996370610634983",
+    "hi": "5996370610634984",
+    "exact": false
+   },
+   "p02": {
+    "lo": "6017986774807778",
+    "hi": "6017986774807779",
+    "exact": false
+   },
+   "p03": {
+    "lo": "6021716405142072",
+    "hi": "6021716405142073",
+    "exact": false
+   },
+   "p04": {
+    "lo": "6034352201412371",
+    "hi": "6034352201412372",
+    "exact": false
+   },
+   "p05": {
+    "lo": "6061500729051686",
+    "hi": "6061500729051687",
+    "exact": false
+   },
+   "p06": {
+    "lo": "6146268926049717",
+    "hi": "6146268926049718",
+    "exact": false
+   },
+   "p07": {
+    "lo": "6192406895910052",
+    "hi": "6192406895910053",
+    "exact": false
+   },
+   "p08": {
+    "lo": "6197125644667087",
+    "hi": "6197125644667088",
+    "exact": false
+   },
+   "p09": {
+    "lo": "6212146214304908",
+    "hi": "6212146214304909",
+    "exact": false
+   },
+   "p10": {
+    "lo": "6221595593664346",
+    "hi": "6221595593664347",
+    "exact": false
+   },
+   "p11": {
+    "lo": "6230580122918403",
+    "hi": "6230580122918404",
+    "exact": false
+   },
+   "p12": {
+    "lo": "6264088105132125",
+    "hi": "6264088105132126",
+    "exact": false
+   },
+   "p13": {
+    "lo": "6269116076533818",
+    "hi": "6269116076533819",
+    "exact": false
+   },
+   "p14": {
+    "lo": "6269849165368912",
+    "hi": "6269849165368913",
+    "exact": false
+   },
+   "p15": {
+    "lo": "6273824123537214",
+    "hi": "6273824123537215",
+    "exact": false
+   },
+   "p16": {
+    "lo": "6313751514675043",
+    "hi": "6313751514675044",
+    "exact": false
+   },
+   "p17": {
+    "lo": "6313751514675043",
+    "hi": "6313751514675044",
+    "exact": false
+   },
+   "p18": {
+    "lo": "6313751514675043",
+    "hi": "6313751514675044",
+    "exact": false
+   },
+   "p19": {
+    "lo": "6313751514675043",
+    "hi": "6313751514675044",
+    "exact": false
+   },
+   "p20": {
+    "lo": "6313751514675043",
+    "hi": "6313751514675044",
+    "exact": false
+   },
+   "p21": {
+    "lo": "6313751514675043",
+    "hi": "6313751514675044",
+    "exact": false
+   },
+   "p22": {
+    "lo": "6313751514675043",
+    "hi": "6313751514675044",
+    "exact": false
+   },
+   "p23": {
+    "lo": "6313751514675043",
+    "hi": "6313751514675044",
+    "exact": false
+   }
+  },
+  "boundaryMechanism": {
+   "tan5x_identity": "(Im-Re)((1+it)^5) === (t-1)*m4  [tan5x=1 numerator]",
+   "tan5x_equals": true,
+   "m4": [
+    "1",
+    "-4",
+    "-14",
+    "-4",
+    "1"
+   ],
+   "m4_rationalRoots": [],
+   "m4_irreducibleOverZ": true,
+   "m4_factorizationSearch": "(t^2+at±1)(t^2+bt±1), |a|,|b|<=20: none",
+   "t0_note": "t0 = cot(pi/20) = tan(81deg); 5*81 = 405 ≡ 45 (mod 180) => tan5x = 1 => m4(t0) = 0",
+   "m4_divides_Q10": true,
+   "m4_Q10_note": "Q10 := Re((t+i)^10); m4 | Q10 => Re(z^10) = 0 exactly at t0 (ep=0 point)",
+   "m4_sturmInR": 1,
+   "m4_bracketInR": [
+    "6313751514675043",
+    "6313751514675044"
+   ],
+   "boundaryPairsDivisibleByM4": [
+    {
+     "id": "p16",
+     "divisible": true,
+     "quotientDeg": 1
+    },
+    {
+     "id": "p17",
+     "divisible": true,
+     "quotientDeg": 7
+    },
+    {
+     "id": "p18",
+     "divisible": true,
+     "quotientDeg": 8
+    },
+    {
+     "id": "p19",
+     "divisible": true,
+     "quotientDeg": 8
+    },
+    {
+     "id": "p20",
+     "divisible": true,
+     "quotientDeg": 7
+    },
+    {
+     "id": "p21",
+     "divisible": true,
+     "quotientDeg": 6
+    },
+    {
+     "id": "p22",
+     "divisible": true,
+     "quotientDeg": 4
+    },
+    {
+     "id": "p23",
+     "divisible": true,
+     "quotientDeg": 6
+    }
+   ],
+   "m4DivisibilityAll": [
+    {
+     "id": "p01",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p02",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p03",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p04",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p05",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p06",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p07",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p08",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p09",
+     "boundary": false,
+     "m4div": true
+    },
+    {
+     "id": "p10",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p11",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p12",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p13",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p14",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p15",
+     "boundary": false,
+     "m4div": false
+    },
+    {
+     "id": "p16",
+     "boundary": true,
+     "m4div": true
+    },
+    {
+     "id": "p17",
+     "boundary": true,
+     "m4div": true
+    },
+    {
+     "id": "p18",
+     "boundary": true,
+     "m4div": true
+    },
+    {
+     "id": "p19",
+     "boundary": true,
+     "m4div": true
+    },
+    {
+     "id": "p20",
+     "boundary": true,
+     "m4div": true
+    },
+    {
+     "id": "p21",
+     "boundary": true,
+     "m4div": true
+    },
+    {
+     "id": "p22",
+     "boundary": true,
+     "m4div": true
+    },
+    {
+     "id": "p23",
+     "boundary": true,
+     "m4div": true
+    }
+   ],
+   "interiorPairsAlsoDegenerateAtT0": [
+    "p09"
+   ],
+   "interiorT0note": "interior pairs with m4 | P also degenerate at t0 (countR=1), but t0 lies OUTSIDE the open window, so their unique OPEN-WINDOW root (countW=1) is unaffected; the t0 degeneracy is an additional exact fact, not a window crossing",
+   "p16_reduced_equals_2m4tM1": true,
+   "p16_note": "p16 reduced poly === ±2*(t-1)*m4 (sign per cvec orientation; prescan dkey is sign-normalized)",
+   "conclusion": "every boundary pair P satisfies m4 | P, and m4 has exactly 1 root in R (namely t0); each boundary poly has exactly 1 root in R (Sturm) => all 8 boundary degeneracies vanish exactly at t0 = cot(pi/20), irrational [PROVED]; no boundary poly has any root in the OPEN window (countW = 0)"
+  },
+  "endpointExclusion": {
+   "Q10_note": "Re((t+i)^10) = 0 <=> cos(10*phi) = 0 (ep=0); rational t solutions:",
+   "Q10_rationalRoots": [
+    "1",
+    "-1"
+   ],
+   "Q10_allRationalRootsOutsideBracket": true,
+   "I19_note": "Im((t+i)^19) = 0 <=> sin(19*phi) = 0; cot(pi/19) is a root; rational roots:",
+   "I19_rationalRoots": [],
+   "I19_none": true,
+   "conclusion": "no rational point of the window sits at ep=0, and both window endpoints cot(pi/19), cot(pi/20) are irrational [PROVED]"
+  },
+  "pairwiseGcd": {
+   "entries": [
+    {
+     "pair": "p01&p04",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p05",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p06",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p08",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p09",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p10",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p11",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p13",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p15",
+     "deg": 2,
+     "coeffs": [
+      "0",
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p17",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p18",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p19",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p20",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p21",
+     "deg": 2,
+     "coeffs": [
+      "0",
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p22",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p01&p23",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p03",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p04",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p05",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p09",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p11",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p16",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p17",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p18",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p19",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p20",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p21",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p22",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p02&p23",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p04",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p05",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p09",
+     "deg": 3,
+     "coeffs": [
+      "1",
+      "3",
+      "-3",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p11",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p16",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p17",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p18",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p19",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p20",
+     "deg": 3,
+     "coeffs": [
+      "1",
+      "3",
+      "-3",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p21",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p22",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p03&p23",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p05",
+     "deg": 2,
+     "coeffs": [
+      "-1",
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p06",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p08",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p09",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p11",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p13",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p15",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p16",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p17",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p18",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p19",
+     "deg": 2,
+     "coeffs": [
+      "-1",
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p20",
+     "deg": 2,
+     "coeffs": [
+      "-1",
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p21",
+     "deg": 2,
+     "coeffs": [
+      "1",
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p22",
+     "deg": 2,
+     "coeffs": [
+      "-1",
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p04&p23",
+     "deg": 2,
+     "coeffs": [
+      "-1",
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p06",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p08",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p09",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p11",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p13",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p15",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p16",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p17",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p18",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p19",
+     "deg": 2,
+     "coeffs": [
+      "1",
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p20",
+     "deg": 2,
+     "coeffs": [
+      "1",
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p21",
+     "deg": 2,
+     "coeffs": [
+      "1",
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p22",
+     "deg": 2,
+     "coeffs": [
+      "1",
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p05&p23",
+     "deg": 2,
+     "coeffs": [
+      "1",
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p06&p08",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p06&p13",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p06&p15",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p06&p19",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p06&p20",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p06&p21",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p06&p22",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p06&p23",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p08&p13",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p08&p15",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p08&p19",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p08&p20",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p08&p21",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p08&p22",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p08&p23",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p10",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p11",
+     "deg": 2,
+     "coeffs": [
+      "0",
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p15",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p16",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p17",
+     "deg": 6,
+     "coeffs": [
+      "0",
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p18",
+     "deg": 6,
+     "coeffs": [
+      "0",
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p19",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p20",
+     "deg": 7,
+     "coeffs": [
+      "1",
+      "-1",
+      "-29",
+      "-35",
+      "35",
+      "29",
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p21",
+     "deg": 6,
+     "coeffs": [
+      "0",
+      "1",
+      "-5",
+      "-10",
+      "10",
+      "5",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p22",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p09&p23",
+     "deg": 5,
+     "coeffs": [
+      "1",
+      "-5",
+      "-10",
+      "10",
+      "5",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p10&p11",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p10&p15",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p10&p17",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p10&p18",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p10&p19",
+     "deg": 2,
+     "coeffs": [
+      "1",
+      "2",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p10&p21",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p15",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p16",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p17",
+     "deg": 2,
+     "coeffs": [
+      "0",
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p18",
+     "deg": 2,
+     "coeffs": [
+      "0",
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p19",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p20",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p21",
+     "deg": 2,
+     "coeffs": [
+      "0",
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p22",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p11&p23",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p13&p15",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p13&p19",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p13&p20",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p13&p21",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p13&p22",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p13&p23",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p15&p17",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p15&p18",
+     "deg": 1,
+     "coeffs": [
+      "0",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p15&p19",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p15&p20",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p15&p21",
+     "deg": 2,
+     "coeffs": [
+      "0",
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p15&p22",
+     "deg": 1,
+     "coeffs": [
+      "1",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p15&p23",
+     "deg": 1,
+     "coeffs": [
+      "-1",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p16&p17",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p16&p18",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p16&p19",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p16&p20",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p16&p21",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p16&p22",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p16&p23",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p17&p18",
+     "deg": 6,
+     "coeffs": [
+      "0",
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p17&p19",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p17&p20",
+     "deg": 5,
+     "coeffs": [
+      "1",
+      "-5",
+      "-10",
+      "10",
+      "5",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p17&p21",
+     "deg": 6,
+     "coeffs": [
+      "0",
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p17&p22",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p17&p23",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p18&p19",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p18&p20",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p18&p21",
+     "deg": 6,
+     "coeffs": [
+      "0",
+      "1",
+      "-5",
+      "-10",
+      "10",
+      "5",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p18&p22",
+     "deg": 5,
+     "coeffs": [
+      "1",
+      "-5",
+      "-10",
+      "10",
+      "5",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p18&p23",
+     "deg": 5,
+     "coeffs": [
+      "-1",
+      "5",
+      "10",
+      "-10",
+      "-5",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p19&p20",
+     "deg": 6,
+     "coeffs": [
+      "1",
+      "-4",
+      "-15",
+      "0",
+      "15",
+      "4",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p19&p21",
+     "deg": 6,
+     "coeffs": [
+      "1",
+      "-4",
+      "-15",
+      "0",
+      "15",
+      "4",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p19&p22",
+     "deg": 6,
+     "coeffs": [
+      "-1",
+      "4",
+      "15",
+      "0",
+      "-15",
+      "-4",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p19&p23",
+     "deg": 6,
+     "coeffs": [
+      "-1",
+      "4",
+      "15",
+      "0",
+      "-15",
+      "-4",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p20&p21",
+     "deg": 7,
+     "coeffs": [
+      "-1",
+      "5",
+      "11",
+      "-15",
+      "-15",
+      "11",
+      "5",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p20&p22",
+     "deg": 6,
+     "coeffs": [
+      "1",
+      "-4",
+      "-15",
+      "0",
+      "15",
+      "4",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p20&p23",
+     "deg": 6,
+     "coeffs": [
+      "-1",
+      "4",
+      "15",
+      "0",
+      "-15",
+      "-4",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p21&p22",
+     "deg": 6,
+     "coeffs": [
+      "1",
+      "-4",
+      "-15",
+      "0",
+      "15",
+      "4",
+      "-1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p21&p23",
+     "deg": 6,
+     "coeffs": [
+      "-1",
+      "4",
+      "15",
+      "0",
+      "-15",
+      "-4",
+      "1"
+     ],
+     "rootsInW": 0
+    },
+    {
+     "pair": "p22&p23",
+     "deg": 6,
+     "coeffs": [
+      "-1",
+      "4",
+      "15",
+      "0",
+      "-15",
+      "-4",
+      "1"
+     ],
+     "rootsInW": 0
+    }
+   ],
+   "conclusion": "every nontrivial pairwise gcd has ZERO roots in the window enclosure W => the 15 interior crossings are 15 pairwise-distinct irrational points [PROVED]; boundary crossings all sit at the single irrational point t0 outside the open window"
+  },
+  "rankDichotomy": {
+   "note": "boxq0 = +f12+g12 = 2*Im(z^12) (K2685 QG). The interior boxq0 crossing (p09) is unique in the window [PROVED, Sturm] and irrational [PROVED, rational roots]; exact signs at the rational flanks of W prove which side of the crossing the form is below boxq0. Rank values 23/24 and below-set completeness remain [COMPUTED] (prescan B<=40 full enumeration).",
+   "crossings": [
+    {
+     "id": "p09",
+     "form": "-f2+g8",
+     "boxq0": "+f12+g12",
+     "tRef": 6.212146214304912,
+     "boundary": false,
+     "signAtWLeft": 1,
+     "signAtWRight": -1,
+     "belowOnHighTSide": true,
+     "belowOnLowTSide": false
+    },
+    {
+     "id": "p18",
+     "form": "+g2+g12",
+     "boxq0": "+f12+g12",
+     "tRef": 6.313751514675042,
+     "boundary": true,
+     "signAtWLeft": -1,
+     "signAtWRight": -1,
+     "belowOnHighTSide": true,
+     "belowOnLowTSide": true
+    }
+   ]
+  },
+  "allSideSignsW": [
+   {
+    "id": "p01",
+    "boundary": false,
+    "signAtWLeft": 1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p02",
+    "boundary": false,
+    "signAtWLeft": 1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p03",
+    "boundary": false,
+    "signAtWLeft": -1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p04",
+    "boundary": false,
+    "signAtWLeft": 1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p05",
+    "boundary": false,
+    "signAtWLeft": -1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p06",
+    "boundary": false,
+    "signAtWLeft": -1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p07",
+    "boundary": false,
+    "signAtWLeft": -1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p08",
+    "boundary": false,
+    "signAtWLeft": -1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p09",
+    "boundary": false,
+    "signAtWLeft": 1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p10",
+    "boundary": false,
+    "signAtWLeft": -1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p11",
+    "boundary": false,
+    "signAtWLeft": 1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p12",
+    "boundary": false,
+    "signAtWLeft": 1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p13",
+    "boundary": false,
+    "signAtWLeft": 1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p14",
+    "boundary": false,
+    "signAtWLeft": 1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p15",
+    "boundary": false,
+    "signAtWLeft": -1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p16",
+    "boundary": true,
+    "signAtWLeft": -1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p17",
+    "boundary": true,
+    "signAtWLeft": -1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p18",
+    "boundary": true,
+    "signAtWLeft": -1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p19",
+    "boundary": true,
+    "signAtWLeft": -1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p20",
+    "boundary": true,
+    "signAtWLeft": -1,
+    "signAtWRight": -1
+   },
+   {
+    "id": "p21",
+    "boundary": true,
+    "signAtWLeft": 1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p22",
+    "boundary": true,
+    "signAtWLeft": 1,
+    "signAtWRight": 1
+   },
+   {
+    "id": "p23",
+    "boundary": true,
+    "signAtWLeft": 1,
+    "signAtWRight": 1
+   }
+  ]
+ },
+ "window": {
+  "tLo": 5.9926714585234935,
+  "tHi": 6.313751514675044,
+  "tLoExact": "cot(pi/19)",
+  "tHiExact": "cot(pi/20)",
+  "phiWin": "(pi/20, pi/19)"
+ }
+}
