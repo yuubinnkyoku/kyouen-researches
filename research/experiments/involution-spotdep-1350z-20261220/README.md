@@ -105,6 +105,33 @@ K2729 (θ₀-involution 機構) の未解決事項「successor map の k≥16 �
      (1576 エントリ・112 (k,窓,形式)) と区間グループ完全一致・
      (c) inv5 内部の整数達成判定 vs grid 区間包含判定完全一致。
    - **決定性**: outputs/inv5-results.json 2 回実行 byte 一致。
+8. **汚染層境界 = companion 形式の交差根 [COMPUTED k=8..15 両窓・32 層]**
+   (layerlaw): K2733 が導出した層構造 (grid 区間) の各層について、
+   境界が**形式レベルの単一交差方程式の根**であることを確立した:
+   - 各層の全部分集合は同一の恒等式 branch (形式 F) と同一の
+     **companion 形式 C** (非恒等式 branch の符号付き 2 原子 spread
+     表現・正準項順で層内完全一様・companionOk 全 32 層) を持つ。
+   - 層の達成区間の真の境界は F(θ) = C(θ) の窓内根。部分集合ごとの
+     独立二分法 (per-θ 極値) が全て同一根を返す (rootShared・
+     maxDiff = 0)。根 θ* で F(θ*) = C(θ*) が原子式の直接評価でも
+     成立 (eqAtRoot 全 true・layerlaw パイプライン外の独立 trig
+     評価でも ~1e−14)。走査は θ₀ 端点の退化 d=0 (K2732) を除外。
+   - **6 つの交差方程式は k 普遍** (ハイブリッド表記: g₄ のみ絶対・
+     他は X = 2k 相対・6/6 グループ UNIVERSAL):
+     ep− +2g{X−2}: f{X−2}+f{X} = 2g{X−2}・
+     ep− +g{X−4}+g{X} L1: g₄+f{X−4} = g{X−4}+g{X}・
+     ep− 同 L2: g{X−6}+f{X−4} = g{X−4}+g{X}・
+     ep+ +2f{X−2}: g{X−4}+g{X−2} = 2f{X−2}・
+     ep+ +f{X−4}+f{X} L1: g{X−6}+g{X} = f{X−4}+f{X}・
+     ep+ 同 L2: g₄+g{X} = f{X−4}+f{X}。
+   - **g₄ = sin(8θ+π/4) は層法則全体で唯一の k 非依存原子**。層の
+     順序は ep−/ep+ でスワップ (ep− は g₄ companion 層が広く・ep+ は
+     g{X−6} companion 層が広い)。companion 形式は GEN-K-ATOMID
+     宇宙 (support≤2・係数 ±1) 内の 2 原子形式。
+   - 閉形式例 (k=8 ep− L1・標準積和恒等式で厳密): F−C =
+     √2·cos(12θ) + 2·cos(10θ+π/4)·sin(6θ) = 0・根は
+     w* = 0.193684273263 (窓幅の有理倍数ではない)。
+   - 決定性: outputs/layerlaw-results.json 2 回実行 byte 一致。
 
 ## ファイル
 
@@ -136,6 +163,14 @@ K2729 (θ₀-involution 機構) の未解決事項「successor map の k≥16 �
   実行 `node inv5.js` (約 45 秒・自己完結・k ごとに漸進保存)。
 - `outputs/inv5-results.json` — 汚染構成的導出結果
   (sha256 6e5544b2…・2 回実行で byte 一致)。
+- `layerlaw.js` — 汚染層境界の companion 形式交差法則
+  (k=8..15 両窓・inv3 記録の全 32 検出層)。層ごとに (a) 層内
+  companion 一様性 (正準項順)・(b) 部分集合ごと独立二分法による
+  根共有検証・(c) 根での F=C 直接評価・(d) 交差方程式のハイブリッド
+  表記 k 普遍性を検証。outputs/inv3-results.json を読む。
+  実行 `node layerlaw.js` (1 秒未満・自己完結)。
+- `outputs/layerlaw-results.json` — 層法則結果
+  (sha256 0f0560ae…・2 回実行で byte 一致)。
 
 ## 再現
 
@@ -145,6 +180,7 @@ node inv3.js          # 約 25 秒 (k=8..15 両窓)
 node inv4.js          # 約 11 秒 (k=8..15 両窓)
 node patnorm.js       # 1 秒未満 (パターン k 普遍性)
 node inv5.js          # 約 45 秒 (k=8..15 両窓・5 spot)
+node layerlaw.js      # 1 秒未満 (層境界 companion 交差・inv3-results 必須)
 ```
 
 いずれも外部データに依存しない自己完結実行。results JSON は 2 回実行で
