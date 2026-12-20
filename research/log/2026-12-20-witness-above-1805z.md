@@ -47,6 +47,30 @@ research/experiments/witness-above-1805z-20261220/ に出版。
   (各 43,949,268 subset) を実行し、達成単原子形式 22 個が
   K2736 系1 の閉形式と完全一致することを確認。
 
+## 成果 (第 2 追加: out-of-sample バッテリー)
+
+K2741 出版後、並走セッションが出版済みの prescan データ
+(kits s12..s50・k=7..25・k=23 を除く 18 ファイル) を取得し、
+ooscheck.js・pincheck.js の 2 検証器でバッテリーを実行:
+
+- **never-below 違反 0** (1,419 spot・両窓・belowForms 完全リスト):
+  K2741 の予測が、定理の事前知識なしに生成された全出版データで
+  out-of-sample 成立。k=24 (s48)・k=25 (s50・83 spot) を含む。
+- **K2736 達成整合** (singleAtomAchieved = k・サンプル ⊆ パターン):
+  全ファイル・全 spot で true。
+- **pin 整合**: 全 belowForms 形式の BigInt 値が真の box_q0 pin
+  (K2685 QG) 未満。**副産物の data-quality 発見**: prescan30 (k=16)・
+  prescan32 (k=17) の boxq0 ラベルは "+g2+g30" だが真の pin は
+  +g2+g32 / +g2+g34。ただし belowForms データ自体は真の pin と
+  完全整合 (ラベルのみの誤り・値は正しい)。s30/s32 kit への
+  corrigendum 注意として記録。
+- **注意**: kit 名と k の対応は世代で一貫しない (s12 kit は k=7・
+  s50 kit は k=25)。k はファイルの k フィールドが権威。
+  早期 kit (s12) の window レベル neverBelowAchieved リストは意味論が
+  異なり (k=7 ep− の +2g12 が per-spot データ上達成かつ never-below
+  なのに含まれない)、per-spot belowForms が権威。
+- **決定性**: runbattery.js 2 回実行で byte 一致。
+
 ## 教訓
 
 - **観測方向の再確認は全称化の前に必須**: K2736 に記録された

@@ -189,10 +189,31 @@ K2736 への追記は本項の relation に従う (項目本文は変更しな�
 - **決定性**: witabove.js は 2 回実行で outputs byte 一致
   (sha256 970b372f…)。
 
+## 7b. out-of-sample バッテリー (出版 prescan データ・ooscheck.js/pincheck.js)
+
+K2741 より前に他セッションが生成・出版した prescan データ
+(kits s12..s50・k=7..25・k=23 を除く 18 ファイル・1,419 spot) に対して:
+
+- **never-below (本命)**: 全 spot の belowForms (完全リスト) に窓パターン形式が
+  1 個も現れない。違反 0 (18 ファイル・両窓・1,419 spot)。k=25 (s50・83 spot)・
+  k=24 (s48・77 spot) を含むため、本定理の予測は新しい k でも out-of-sample で
+  完全成立。
+- **達成整合**: singleAtomAchieved 計数 = k・singleIdents サンプル ⊆ パターン
+  (全ファイル・全 spot)。
+- **pin 整合 (pincheck.js)**: belowForms の全形式の BigInt 値が真の box_q0 pin
+  (K2685 QG) 未満であることを直接検査し、全 18 ファイルで整合。
+  副産物: prescan30 (k=16)・prescan32 (k=17) の boxq0 ラベル (+g2+g30) は
+  真の pin (+g2+g32 / +g2+g34) と異なるが、データ自体は真の pin と整合
+  (ラベルのみの誤り)。
+- **決定性**: runbattery.js 2 回実行で両 battery 出力 byte 一致
+  (oos-battery sha256 293ae79b…・pincheck-battery sha256 0f993f55…)。
+
 ## 8. エピステミック状態
 
 - 定理 (ep+ 2 行証明)・定理 (ep−: I1/I3/I2/内点/I4)・補題 W・系は
   **[PROVED]** (手証明・閉形式・機械区間認証に依存しない)。
 - sweep/grid/proofcheck/singleatom は独立確認 [COMPUTED]。
+- out-of-sample バッテリー (出版 18 ファイル・1,419 spot) は独立確認
+  [COMPUTED] (入力データは他セッション生成・本定理の事前知識なし)。
 - 11×11 空盤 UNKNOWN (不変)。verdicts 不消費。
 - check.py/build.py は repo checkout なしのため未実施 (慣例開示)。

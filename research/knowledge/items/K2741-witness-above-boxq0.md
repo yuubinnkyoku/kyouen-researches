@@ -50,6 +50,21 @@ artifacts:
 - path: research/experiments/witness-above-1805z-20261220/outputs/singleatom-achieved-2spots.json
   role: verification-output
   note: k=22 ep− 294/11・ep+ 449/17 の達成単原子形式 22 個 (K2736 系1 と完全一致)
+- path: research/experiments/witness-above-1805z-20261220/ooscheck.js
+  role: verification-script
+  note: out-of-sample 検証器。出版 prescan データ (s12..s50 kits) の全 spot で窓パターン形式が belowForms に現れないこと (never-below) と K2736 達成整合を検査。k はファイルの k フィールドから読む
+- path: research/experiments/witness-above-1805z-20261220/pincheck.js
+  role: verification-script
+  note: 出版 belowForms データが真の box_q0 pin (K2685 QG) と BigInt 整合するかを検査。prescan30/32 の boxq0 ラベル異常がラベルのみ (値は正しい) であることの診断
+- path: research/experiments/witness-above-1805z-20261220/runbattery.js
+  role: support-script
+  note: ooscheck/pincheck を全 18 出版 prescan ファイルで走らせるドライバ (決定性 2 回実行 byte 一致)
+- path: research/experiments/witness-above-1805z-20261220/outputs/oos-battery.json
+  role: verification-output
+  note: out-of-sample バッテリー: 18 ファイル (k=7..25・23 を除く)・1,419 spot・never-below 違反 0・達成整合すべて true (sha256 293ae79b…)
+- path: research/experiments/witness-above-1805z-20261220/outputs/pincheck-battery.json
+  role: verification-output
+  note: pin 整合バッテリー: 全 18 ファイル allOK・prescan30 (k=16)/prescan32 (k=17) は boxq0 ラベル (+g2+g30) が真の pin (+g2+g32/+g2+g34) と異なるがデータは真の pin と整合 (sha256 0f993f55…)
 - path: research/experiments/witness-above-1805z-20261220/README.md
   role: experiment-readme
 - path: research/experiments/witness-above-1805z-20261220/MANIFEST-sha256.txt
@@ -142,6 +157,25 @@ belowDistinct/rank・prescan belowForms) と BigInt 直接比較の両方で
   閉形式と完全一致 (「達成」と「above」の両方の独立根拠)。
 - **決定性**: 2 回実行で outputs byte 一致 (sha256 970b372f…)。
 
+## out-of-sample バッテリー (出版 prescan データ)
+
+K2741 より前に他セッションが生成・出版した prescan データ
+(kits s12..s50・k=7..25・k=23 を除く 18 ファイル・1,419 spot) に
+ooscheck.js を適用し:
+
+- **never-below 違反 0** (18 ファイル・両窓・全 1,419 spot の belowForms
+  完全リストに窓パターン形式が 1 個も現れない)。k=24 (s48)・k=25 (s50)
+  を含むため、本定理の予測は新しい k でも out-of-sample で完全成立。
+- **達成整合**: singleAtomAchieved = k・singleIdents サンプル ⊆ パターン
+  (全ファイル・全 spot)。
+- **pin 整合** (pincheck.js): belowForms の全形式の BigInt 値が真の
+  box_q0 pin 未満であることを直接検査し全 18 ファイルで整合。
+  副産物: prescan30 (k=16)・prescan32 (k=17) の boxq0 ラベル (+g2+g30)
+  は真の pin (+g2+g32 / +g2+g34) と異なるが、データ自体は真の pin と
+  整合 (ラベルのみの誤り・s30/s32 kit への corrigendum 注意)。
+- **決定性**: runbattery.js 2 回実行で byte 一致
+  (oos-battery sha256 293ae79b…・pincheck-battery sha256 0f993f55…)。
+
 ## 意義と接続
 
 - K2736 (達成側の構成的全称証明) と本項 (値の全順序の全称証明) で
@@ -155,7 +189,9 @@ belowDistinct/rank・prescan belowForms) と BigInt 直接比較の両方で
 ## 限界・未解決
 
 - n = k の正確性 (単原子形式の完全性・K2736 未解決 (1)) は
-  有限列挙のまま (k=6..25)。
+  有限列挙のまま (k=6..25)。out-of-sample バッテリーは k=7..25
+  (k=23 を除く) を cover (k=23 は s44 prescan が並走実行中・
+  出版後に ooscheck.js で検証可能)。
 - 窓外 spot の below 分類は本項の範囲外 (象限則 (K2736 定理 2) は
   窓外でも witness 値を与えるが box_q0 との順序は未解析)。
 - 11×11 空盤 UNKNOWN (不変)。verdicts 不消費。

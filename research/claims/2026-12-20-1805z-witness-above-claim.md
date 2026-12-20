@@ -50,6 +50,24 @@ witness 値 k 個 (2M_r = 2N^k(|cos 2rθ|+|sin 2rθ|)) はすべて box_q0
   (294/11 ep− 11 形式 + 449/17 ep+ 11 形式)。
 - 決定性: 2 回実行 byte 一致 (sha256 970b372f…)。
 
+## 追加検証 (出版後・out-of-sample バッテリー)
+
+K2741 の push 後、他セッションが既に出版していた prescan データ
+(kits s12..s50・k=7..25・k=23 を除く 18 ファイル・1,419 spot) に
+対して ooscheck.js・pincheck.js を実行:
+
+- **never-below 違反 0** (全 1,419 spot・両窓・belowForms 完全リスト)。
+  K2741 の予測が定理の事前知識なしに生成された全出版データで
+  out-of-sample 成立 (k=24・k=25 を含む)。
+- **達成整合**: singleAtomAchieved = k・singleIdents サンプル ⊆
+  K2736 パターン (全 spot)。
+- **pin 整合**: 全 belowForms の BigInt 値が真の box_q0 pin 未満
+  (全 18 ファイル)。副産物: prescan30 (k=16)・prescan32 (k=17) の
+  boxq0 ラベル "+g2+g30" は真の pin (+g2+g32 / +g2+g34) と異なるが
+  データ自体は正しい (ラベルのみの誤り)。
+- 決定性: runbattery.js 2 回実行 byte 一致
+  (oos-battery sha256 293ae79b…・pincheck-battery sha256 0f993f55…)。
+
 ## スコープの明示
 
 - 「他の単原子形式が達成されない」(n=k の正確性・K2736 未解決 (1))
@@ -64,5 +82,6 @@ witness 値 k 個 (2M_r = 2N^k(|cos 2rθ|+|sin 2rθ|)) はすべて box_q0
   (kind: proposition, status: proved)
 - kit: research/experiments/witness-above-1805z-20261220/
   (PROOF.md・witabove.js・singleprobe.js (K2735 verbatim)・model.js
-  (K2735 verbatim)・outputs 2 files・README.md・MANIFEST-sha256.txt)
+  (K2735 verbatim)・ooscheck.js・pincheck.js・runbattery.js・
+  outputs 4 files・README.md・MANIFEST-sha256.txt)
 - log: research/log/2026-12-20-witness-above-1805z.md
