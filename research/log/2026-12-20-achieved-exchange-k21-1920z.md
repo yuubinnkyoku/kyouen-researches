@@ -1,10 +1,14 @@
-# 2026-12-20 1920z: ACHIEVED-EXCHANGE k=21 — 下向き out-of-sample 5 点目 (K2744 第 3 版)
+# 2026-12-20 1920z: ACHIEVED-EXCHANGE k=21・k=20 — 下向き out-of-sample 5・6 点目 (K2744 第 3・4 版)
 
 fast lane s11。1820z セッション (K2744 k=22..25 4 点出版・ebb3c26a/
 172c70b8) のレジューム「k ≤ 21 (K2730 kit) から同様に測定可能」を
-実行し、k=21 を**下向き out-of-sample** として追加測定した。
-成果: K2744 第 3 版 (5 点) + achieved-exchange kit への
-gapforms21x.js・outputs/gapforms21x.json 追加。
+実行し、k=21 を**下向き out-of-sample** として追加測定した
+(K2744 第 3 版・commit ae46ee34)。同セッション続行で k=20
+(K2727 kit) を**2 つ目の下向き out-of-sample** として追加測定し
+全予測的中 (K2744 第 4 版・6 点)。
+成果: K2744 第 3・4 版 + achieved-exchange kit への
+gapforms21x.js・outputs/gapforms21x.json・gapforms20x.js・
+outputs/gapforms20x.json 追加。
 
 ## 着手判断 (19:1xZ 時点の main 監査)
 
@@ -75,14 +79,37 @@ gapforms21x.js・outputs/gapforms21x.json 追加。
 3. jq -r は文字列末尾に改行を付加するため sha256 検証時は
    head -c -1 で剥がすこと。
 
+## k=20 追加測定 (同セッション続行・K2744 第 4 版)
+
+k=21 出版後、次回レジューム 1 を即時実行。k=20 (K2727 kit・
+s38-prescan-1130z) は出版済みで C(82,5) = 27,285,336。6 点族の
+添字規約 (2K=40・2K−2=38・2K−4=36・2K−6=34・2K−10=30) から
+14 交換形式・gap 形式を gapforms20x.js に定数宣言して実行
+(EK=20 全呼び出しで明示・2 回実行 byte 一致):
+
+- 交換 7↔7 (共通 788 = 2·20²−12)・14 形式すべて族どおり的中。
+- ep− sometimes {+2f38 37/41, +21 29/41, +f38+g38 29/41}・
+  ep+ never {+21, +f36+g36, +f38+g38}・ep+ sometimes {+2g38 31/39}・
+  ep− never ∅。neverAchieved 354/365・condAchieved 10/5
+  (K2727 出版どおり)。
+- 宇宙計数 (neverUniverse 354/368・condUniverse 13/6・
+  alwaysUniverse 3077/3070) は atlas k=20 行 (famatlas-k17-21.json)
+  と全件一致。achieved 集合 795 形式は K2727 出版分割と集合完全一致。
+- k=23 は k=20..25 全範囲で唯一の +2g_{2K−2} 不在点のまま
+  (下向き 2 点でも崩れず)。
+
+出版: K2744 第 4 版・kit README/MANIFEST 更新・gapforms20x 2
+ファイル追加 (fetch-back 検証済み)。
+
 ## 次回レジューム
 
-1. **gap・交換族の残り**: k ≤ 20 (K2727 (k=20) kit から同様に測定
-   可能・C(82,5) ≈ 27M) と k=26 (1815z kit 出版待ち)。k=20 で
-   族がさらに下向きに的中すれば 2K−10 = 30 系の下限構造
-   (famE3 相当の添字が小 k でどう退化するか) が見える。
-2. **+21 (2·'1' 原子) の gap 常在機構は未解明** (K2744 結果 8・
-   5 点とも両窓 gap に常在)。単原子則 (K2736) は ±2·'1' の不達成
+1. **gap・交換族の残り**: k=19 以下 (K2726 以前の kit・prescan
+   構造が同じか要確認) と k=26 (1815z kit 出版待ち)。6 点で
+   2K−10 = 30 系 (famE3 相当) まで全添字が的中しており、
+   k ≤ 19 では添字がさらに 2 ずれる (k=19 なら 2K−10 = 28)。
+   小 k 側の族の下限 (どこで構造が変化するか) が次の情報価値。
+2. **+21 (2·'1' 原子) の gap 常在機構は未解明** (K2744 結果 9・
+   6 点とも両窓 gap に常在)。単原子則 (K2736) は ±2·'1' の不達成
    を含むが、below 分類 (ep− sometimes・ep+ never) の理由は
    未説明。cross root (K2742) との接続が候補。
 3. 1820z log レジューム (条件付き形式の cross root 機構・

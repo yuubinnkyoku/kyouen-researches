@@ -1,6 +1,6 @@
 ---
 id: K2744
-title: "有限計算 ACHIEVED-EXCHANGE (両窓 achieved 形式集合の窓間交換と未達成 gap 形式の k=21..25 5 点測定) [COMPUTED]: 達成形式集合 (2k²−5 形式) は各窓内で全 spot 不変だが両窓間では一致せず、k=21・22・23・24・25 のいずれでも **7↔7 交換** (共通 2k²−12 形式 + ep− のみ 7 + ep+ のみ 7) であり、交換 14 形式が 5 点で添字パラメトリックに完全一致 (70/70): ep− のみ {+2g_{2K−2}, +f_{2K−4}+g_{2K−4}, +g_{2K−4}+g_{2K}, −f_{2K−10}+g_{2K}, −f_{2K−6}+g_{2K−2}, −f_{2K−4}+f_{2K} (ep− MIN-FAMILY 形式), −f_{2K−4}+g_{2K−4}}・ep+ のみ {+2f_{2K−2} (K2736 単原子則メンバ), +f_{2K−4}+f_{2K}, +f_{2K}+g_{2K} (ep+ pin), +f_{2K}−g_{2K}, +g_{2K−4}−g_{2K} (ep+ MIN-FAMILY 形式), −f_{2K−10}+f_{2K−4}, −f_{2K−6}+f_{2K−2}} (族は [CONJECTURED]・5 点一致・k=21 は下向き out-of-sample で全予測的中)。**未達成 gap 形式も 5 点でパラメトリック完全一致**: ep− sometimes-below 未達成 {+2f_{2K−2}, +21, +f_{2K−2}+g_{2K−2}} (below 数 k=21: 36/31/31・k=22: 31/24/24・k=23: 41/32/32・k=24: 38/32/32・k=25: 38/31/32)・ep+ never-below 未達成 {+21, +f_{2K−4}+g_{2K−4}, +f_{2K−2}+g_{2K−2}}・ep+ sometimes-below 未達成は k=21 {+2g40 35/43}・k=22 {+2g42 35/42}・k=23 空集合 (+2g44 は always-below 未達成)・k=24 {+2g46 29/35}・k=25 {+2g48 36/41} — **k=23 が k=21..25 で唯一の不在点** — **K2740 結果 10 (k=25 gap リスト) を手法完全独立で再検証し全件一致**・**K2739 追記の「k=24 ep+ 同型 3 形式」の実体を初特定** ({+21, +f44+g44, +f46+g46})・k=22/24 の gap 形式は k=23/25 から・**k=21 (1920z) は 5 点族から下向き out-of-sample として**パラメトリック予測を事前宣言し全て的中。宇宙レベル計数 (neverUniverse ep− 389/424/499/543・ep+ 400/436/519/557・condUniverse ep− 10/12/18/12・ep+ 6/7/4/6 (k=21/22/24/25)) は K2728 atlas k=21/22/24/25 行 (famatlas-k17-21/k22-24/k25-27) および K2739/K2740 の記述と全件一致。方法: achieved 集合を C(4k+2,5) 完全列挙 (BigInt) で窓端 spot から再構築 (k=23 は全 83 spot・k=22/24/25 は各窓の first/last 2 spot で窓内不変を検証 + 全 spot 出版計数 (alwaysBelow/conditionalCount/neverBelowAchieved) との交叉検証で全 spot 集合一致を制約・**k=21 は first/last 2 spot 直接検証 + K2730 出版分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) との集合完全一致 (877 形式全リスト比較)** )・宇宙 below 分類は出版済み prescan40/42/48/50.json の全 spot リストで独立再計算。+21 (2·'1') が両窓とも未達成で gap に常在する機構は未解明 (follow-up)"
+title: "有限計算 ACHIEVED-EXCHANGE (両窓 achieved 形式集合の窓間交換と未達成 gap 形式の k=20..25 6 点測定) [COMPUTED]: 達成形式集合 (2k²−5 形式) は各窓内で全 spot 不変だが両窓間では一致せず、k=20・21・22・23・24・25 のいずれでも **7↔7 交換** (共通 2k²−12 形式 + ep− のみ 7 + ep+ のみ 7) であり、交換 14 形式が 6 点で添字パラメトリックに完全一致 (84/84): ep− のみ {+2g_{2K−2}, +f_{2K−4}+g_{2K−4}, +g_{2K−4}+g_{2K}, −f_{2K−10}+g_{2K}, −f_{2K−6}+g_{2K−2}, −f_{2K−4}+f_{2K} (ep− MIN-FAMILY 形式), −f_{2K−4}+g_{2K−4}}・ep+ のみ {+2f_{2K−2} (K2736 単原子則メンバ), +f_{2K−4}+f_{2K}, +f_{2K}+g_{2K} (ep+ pin), +f_{2K}−g_{2K}, +g_{2K−4}−g_{2K} (ep+ MIN-FAMILY 形式), −f_{2K−10}+f_{2K−4}, −f_{2K−6}+f_{2K−2}} (族は [CONJECTURED]・6 点一致・k=21/20 は下向き out-of-sample で全予測的中)。**未達成 gap 形式も 6 点でパラメトリック完全一致**: ep− sometimes-below 未達成 {+2f_{2K−2}, +21, +f_{2K−2}+g_{2K−2}} (below 数 k=20: 37/29/29・k=21: 36/31/31・k=22: 31/24/24・k=23: 41/32/32・k=24: 38/32/32・k=25: 38/31/32)・ep+ never-below 未達成 {+21, +f_{2K−4}+g_{2K−4}, +f_{2K−2}+g_{2K−2}}・ep+ sometimes-below 未達成は k=20 {+2g38 31/39}・k=21 {+2g40 35/43}・k=22 {+2g42 35/42}・k=23 空集合 (+2g44 は always-below 未達成)・k=24 {+2g46 29/35}・k=25 {+2g48 36/41} — **k=23 が k=20..25 で唯一の不在点** — **K2740 結果 10 (k=25 gap リスト) を手法完全独立で再検証し全件一致**・**K2739 追記の「k=24 ep+ 同型 3 形式」の実体を初特定** ({+21, +f44+g44, +f46+g46})・k=22/24 の gap 形式は k=23/25 から・**k=21・k=20 (1920z) は 5 点族から下向き out-of-sample として**パラメトリック予測を事前宣言し全て的中 (k=20 は同セッション続行で 2 つ目の下向き out-of-sample)。宇宙レベル計数 (neverUniverse ep− 354/389/424/499/543・ep+ 368/400/436/519/557・condUniverse ep− 13/10/12/18/12・ep+ 6/6/7/4/6 (k=20/21/22/24/25)) は K2728 atlas k=20/21/22/24/25 行 (famatlas-k17-21/k22-24/k25-27) および K2739/K2740 の記述と全件一致。方法: achieved 集合を C(4k+2,5) 完全列挙 (BigInt) で窓端 spot から再構築 (k=23 は全 83 spot・k=22/24/25 は各窓の first/last 2 spot で窓内不変を検証 + 全 spot 出版計数 (alwaysBelow/conditionalCount/neverBelowAchieved) との交叉検証で全 spot 集合一致を制約・**k=21/k=20 は first/last 2 spot 直接検証 + K2730/K2727 出版分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) との集合完全一致 (877/795 形式全リスト比較)** )・宇宙 below 分類は出版済み prescan38/40/42/48/50.json の全 spot リストで独立再計算。+21 (2·'1') が両窓とも未達成で gap に常在する機構は未解明 (follow-up)"
 kind: computation
 status: computed
 aliases: []
@@ -16,7 +16,7 @@ topics:
 relations:
 - type: extends
   target: K2738
-  note: 結果 12 (両窓 achieved 集合の 7↔7 交換・k=23 初測定) の直接拡張。k=22/24/25 を追加測定し交換 14 形式のパラメトリック族 (4 点一致) を確立し、さらに k=21 (1920z) を下向き out-of-sample として追加し 5 点一致に拡張。K2738 の「k=21/22/24/25 の交換サイズは未測定」を全て解消
+  note: 結果 12 (両窓 achieved 集合の 7↔7 交換・k=23 初測定) の直接拡張。k=22/24/25 を追加測定し交換 14 形式のパラメトリック族 (4 点一致) を確立し、さらに k=21・k=20 (1920z) を下向き out-of-sample として追加し 6 点一致に拡張。K2738 の「k=21/22/24/25 の交換サイズは未測定」を全て解消
 - type: related
   target: K2740
   note: 結果 10 (gapforms50b・k=25 の never-below/sometimes-below 未達成形式リスト) を手法完全独立 (achieved 集合を C(102,5) 完全列挙で再構築 + 出版 spot リストで宇宙分類を再計算) で再検証し全件一致 (ep− sometimes {+2f48, +21, +f48+g48}・ep+ never {+21, +f46+g46, +f48+g48}・ep+ sometimes {+2g48})。K2740 で未測定だった k=25 の交換 7↔7 を新規計測
@@ -39,8 +39,11 @@ relations:
   target: K2730
   note: k=21 (s40-prescan kit) の spot リスト (prescan40.json perSpot 84 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=21 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=21・C(86,5) 完全列挙) が出版分割と集合完全一致 (877 形式)・交叉検証 (neverAchieved 389/397・condAchieved 7/5) 全件一致
 - type: related
+  target: K2727
+  note: k=20 (s38-prescan kit) の spot リスト (prescan38.json perSpot 80 spot)・出版 achieved 分割リスト (alwaysBelow/neverBelowAchieved/conditionalCandidates) を本項の k=20 測定の入力として使用。再構築 achieved 集合 (extractK.js EK=20・C(82,5) 完全列挙) が出版分割と集合完全一致 (795 形式)・交叉検証 (neverAchieved 354/365・condAchieved 10/5) 全件一致
+- type: related
   target: K2728
-  note: 本項の宇宙レベル計数 (neverUniverse・condUniverse) が atlas k=22/24/25 行 (famatlas-k22-24.json・famatlas-k25-27.json・K2739/K2740 経由の記載) と全件一致 — atlas の atom レベル分類と本項の BigInt 全 spot 再計算の相互検証
+  note: 本項の宇宙レベル計数 (neverUniverse・condUniverse) が atlas k=20/21/22/24/25 行 (famatlas-k22-24.json・famatlas-k25-27.json・K2739/K2740 経由の記載) と全件一致 — atlas の atom レベル分類と本項の BigInt 全 spot 再計算の相互検証
 artifacts:
 - path: research/experiments/achieved-exchange-1820z-20261220/extract25.js
   role: verification-script
@@ -84,6 +87,12 @@ artifacts:
 - path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms21x.json
   role: verification-output
   note: k=21 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 870+7+7・atlas k=21 行計数一致)
+- path: research/experiments/achieved-exchange-1820z-20261220/gapforms20x.js
+  role: verification-script
+  note: k=20 の gap 形式 + 交換の測定 (1920z・EK=20 明示・spot リストは prescan38.json perSpot から直接読み込み)。k=20 の 14 交換形式・gap 形式は 6 点族の添字規約から 2 つ目の下向き out-of-sample 予測として定数宣言後に実行し全て的中
+- path: research/experiments/achieved-exchange-1820z-20261220/outputs/gapforms20x.json
+  role: verification-output
+  note: k=20 の測定結果 (allOK true・下向き out-of-sample 予測全件的中・交換 788+7+7・atlas k=20 行計数一致)
 - path: research/experiments/achieved-exchange-1820z-20261220/README.md
   role: experiment-readme
 - path: research/experiments/achieved-exchange-1820z-20261220/MANIFEST-sha256.txt
@@ -96,14 +105,14 @@ artifacts:
   note: 同セッション (1820z) の追加分析として実行・出版
 ---
 
-# 有限計算 ACHIEVED-EXCHANGE (両窓 achieved 形式集合の窓間交換と未達成 gap 形式の k=21..25 5 点測定) [COMPUTED]
+# 有限計算 ACHIEVED-EXCHANGE (両窓 achieved 形式集合の窓間交換と未達成 gap 形式の k=20..25 6 点測定) [COMPUTED]
 
 ## 主張の範囲
 
-k = 21, 22, 23, 24, 25 の 5 点における**有限計算** ([COMPUTED])。
+k = 20, 21, 22, 23, 24, 25 の 6 点における**有限計算** ([COMPUTED])。
 交換 14 形式・gap 形式のパラメトリック族の全称化は
-**[CONJECTURED]** (5 点一致・うち k=21 は下向き out-of-sample で
-全予測的中・k ≤ 20 と k ≥ 26 は未測定)。
+**[CONJECTURED]** (6 点一致・うち k=21/20 は下向き out-of-sample で
+全予測的中・k ≤ 19 と k ≥ 26 は未測定)。
 11×11 空盤への言及なし。
 
 ## 設定
@@ -111,24 +120,25 @@ k = 21, 22, 23, 24, 25 の 5 点における**有限計算** ([COMPUTED])。
 - 各 k の盤面 model_points(k,A,B) (4k+2 点) の C(4k+2,5) 完全列挙
   (BigInt) で spot ごとの達成 box5 値集合を計算し、
   有限形式宇宙 ((4k+1) 原子・単原子 {±1,±2} + pair 4 系) で
-  達成形式集合を同定 (k=21: 3784 形式・k=22: 4140・k=23: 4512・
-  k=24: 4900・k=25: 5304)。
+  達成形式集合を同定 (k=20: 3444 形式 (41 原子宇宙)・k=21: 3784・
+  k=22: 4140・k=23: 4512・k=24: 4900・k=25: 5304)。
 - 達成形式集合は**各窓内で全 spot 不変** (k=23 は全 83 spot で直接検証・
   k=22/24/25 は各窓の first/last spot (2/窓) で検証 + 出版済み全 spot
   計数 (alwaysBelow・conditionalCount・neverBelowAchieved) との
-  交叉検証で全 spot の集合一致を制約・k=21 は first/last spot 直接検証 +
-  K2730 出版分割リストとの**集合完全一致** (877 形式の全リスト比較))。
+  交叉検証で全 spot の集合一致を制約・k=21/20 は first/last spot 直接検証 +
+  K2730/K2727 出版分割リストとの**集合完全一致** (877/795 形式の全リスト比較))。
 - 宇宙レベル below 分類 (never/conditional/always) は出版済み
-  prescan40/42/48/50.json の**全 spot リスト**で BigInt 独立再計算
+  prescan38/40/42/48/50.json の**全 spot リスト**で BigInt 独立再計算
   (atlas (K2728) とは独立)。
 - box_q0 pin (K2685): ep− = +g2+g_{2K}・ep+ = +f_{2K}+g_{2K}。
 
 ## 結果
 
-1. **両窓 achieved 集合の 7↔7 交換 (5 点)**: 達成 2k²−5 形式のうち
-   2k²−12 形式は両窓共通・7 形式ずつが窓固有 (k=21: 870+7+7・
+1. **両窓 achieved 集合の 7↔7 交換 (6 点)**: 達成 2k²−5 形式のうち
+   2k²−12 形式は両窓共通・7 形式ずつが窓固有 (k=20: 788+7+7・
+   k=21: 870+7+7・
    k=22: 956+7+7・k=23: 1046+7+7・k=24: 1140+7+7・k=25: 1238+7+7)。
-2. **交換 14 形式のパラメトリック族 (5 点一致・70/70)**:
+2. **交換 14 形式のパラメトリック族 (6 点一致・84/84)**:
    | # | ep− のみ | ep+ のみ | 備考 |
    |---|---|---|---|
    | 1 | +2g_{2K−2} | +2f_{2K−2} | K2736 単原子則メンバ (ep− G / ep+ F) |
@@ -138,23 +148,23 @@ k = 21, 22, 23, 24, 25 の 5 点における**有限計算** ([COMPUTED])。
    | 5 | −f_{2K−6}+g_{2K−2} | +g_{2K−4}−g_{2K} | ep+ MIN-FAMILY 形式 |
    | 6 | −f_{2K−4}+f_{2K} | −f_{2K−10}+f_{2K−4} | ep− MIN-FAMILY 形式 |
    | 7 | −f_{2K−4}+g_{2K−4} | −f_{2K−6}+f_{2K−2} | |
-   (行は k=21..25 の実測リストを添字規約で整理したもの。
+   (行は k=20..25 の実測リストを添字規約で整理したもの。
    実測: k=23 ep− {+2g44, +f42+g42, +g42+g46, −f36+g46, −f40+g44,
    −f42+f46, −f42+g42}・ep+ {+2f44, +f42+f46, +f46+g46, +f46−g46,
    +g42−g46, −f36+f42, −f40+f44} ほか k=24/25 は +2/+4 シフトで
    全 14 形式一致。)
-3. **未達成 gap 形式 (5 点一致)**:
+3. **未達成 gap 形式 (6 点一致)**:
    - ep− sometimes-below 未達成 = {+2f_{2K−2}, +21, +f_{2K−2}+g_{2K−2}}
-     (below 数 k=21: 36/31/31・k=22: 31/24/24・k=23: 41/32/32・
-     k=24: 38/32/32・k=25: 38/31/32)。
-   - ep− never-below 未達成 = **空集合** (5 点とも neverUniverse =
+     (below 数 k=20: 37/29/29・k=21: 36/31/31・k=22: 31/24/24・
+     k=23: 41/32/32・k=24: 38/32/32・k=25: 38/31/32)。
+   - ep− never-below 未達成 = **空集合** (6 点とも neverUniverse =
      neverAchieved・never-below 宇宙形式はすべて達成)。
    - ep+ never-below 未達成 = {+21, +f_{2K−4}+g_{2K−4},
      +f_{2K−2}+g_{2K−2}}。
-   - ep+ sometimes-below 未達成: k=21 = {+2g40 35/43}・k=22 =
+   - ep+ sometimes-below 未達成: k=20 = {+2g38 31/39}・k=21 = {+2g40 35/43}・k=22 =
      {+2g42 35/42}・k=23 = 空 (+2g44 は 41/41 spot で pin 未満の
      always-below 未達成)・k=24 = {+2g46 29/35}・k=25 = {+2g48 36/41} —
-     **k=23 が k=21..25 で唯一の不在点** (+2g_{2K−2} の ep+ below
+     **k=23 が k=20..25 で唯一の不在点** (+2g_{2K−2} の ep+ below
      状態の k 依存)。
 4. **K2740 結果 10 の独立再検証 (全件一致)**: k=25 の gap リスト
    (ep− sometimes {+2f48, +21, +f48+g48}・ep+ never {+21, +f46+g46,
@@ -168,7 +178,19 @@ k = 21, 22, 23, 24, 25 の 5 点における**有限計算** ([COMPUTED])。
    パラメトリック予測として kit README に宣言したものがそのまま的中
    (宇宙計数 neverUniverse 499/519・condUniverse 18/4 は K2739/K2728
    記載と一致)。
-6. **k=21 (K2730 kit・1920z 追加点・下向き out-of-sample)**:
+6. **k=20 (K2727 kit・1920z 追加点・2 つ目の下向き out-of-sample)**:
+   6 点族の添字規約 (2K=40) から事前宣言した 14 交換形式・gap 形式が
+   すべて的中 (ep− のみ {+2g38, +f36+g36, +g36+g40, −f30+g40,
+   −f34+g38, −f36+f40, −f36+g36}・ep+ のみ {+2f38, +f36+f40,
+   +f40+g40, +f40−g40, +g36−g40, −f30+f36, −f34+f38}・gap は
+   ep− sometimes {+2f38 37/41, +21 29/41, +f38+g38 29/41}・ep+ never
+   {+21, +f36+g36, +f38+g38}・ep+ sometimes {+2g38 31/39})。
+   achieved 集合 (extractK.js EK=20・C(82,5) = 27,285,336 完全列挙・
+   各窓 first/last 計 4 spot) は K2727 出版分割と**集合完全一致**
+   (795 形式)。宇宙計数 (neverUniverse 354/368・condUniverse 13/6・
+   alwaysUniverse 3077/3070) は atlas k=20 行 (famatlas-k17-21.json)
+   と全件一致。
+7. **k=21 (K2730 kit・1920z 追加点・下向き out-of-sample)**:
    5 点族の添字規約 (2K=42) から事前宣言した 14 交換形式・gap 形式が
    すべて的中 (ep− のみ {+2g40, +f38+g38, +g38+g42, −f32+g42,
    −f36+g40, −f38+f42, −f38+g38}・ep+ のみ {+2f40, +f38+f42,
@@ -180,7 +202,7 @@ k = 21, 22, 23, 24, 25 の 5 点における**有限計算** ([COMPUTED])。
    (877 形式)。宇宙計数 (neverUniverse 389/400・condUniverse 10/6・
    alwaysUniverse 3385/3378) は atlas k=21 行 (famatlas-k17-21.json)
    と全件一致。
-7. **k=22 (K2735 kit・追加点)**: 交換 7↔7・14 形式すべて予測どおり
+8. **k=22 (K2735 kit・追加点)**: 交換 7↔7・14 形式すべて予測どおり
    (ep− のみ {+2g42, +f40+g40, +g40+g44, −f34+g44, −f38+g42,
    −f40+f44, −f40+g40}・ep+ のみ {+2f42, +f40+f44, +f44+g44,
    +f44−g44, +g40−g44, −f34+f40, −f38+f42})・gap も
@@ -188,7 +210,7 @@ k = 21, 22, 23, 24, 25 の 5 点における**有限計算** ([COMPUTED])。
    ep+ never {+21, +f40+g40, +f42+g42}・ep+ sometimes {+2g42 35/42}
    で族どおり。宇宙計数 (neverUniverse 424/436・condUniverse 12/7)
    は atlas k=22 行 (famatlas-k22-24.json) と全件一致。
-8. **+21 (2·'1' 原子) の特異性**: 5 点とも両窓で未達成かつ
+9. **+21 (2·'1' 原子) の特異性**: 6 点とも両窓で未達成かつ
    ep− では sometimes-below・ep+ では never-below。gap 両窓に常在
    する唯一の形式。機構は未解明 (follow-up)。
 
@@ -202,14 +224,14 @@ extract25.js/extractK.js (spot 1 個の C(4k+2,5) 完全列挙・k=25 は
 gapforms22x/24x/25x.js (出版 spot リスト全 spot の宇宙 below 分類
 再計算 + 期待値交叉チェック allOK true)。k=21 は gapforms21x.js
 (EK=21・spot リストは prescan40.json perSpot から直接読み込み・
-2 回実行で byte 一致)。
+2 回実行で byte 一致)・k=20 は gapforms20x.js (EK=20・spot リストは
+prescan38.json perSpot から直接読み込み・2 回実行で byte 一致)。
 
 ## エピステミック状態
 
-[COMPUTED] (k=21..25 有限)。交換族・gap 形式族の全称化は
-[CONJECTURED] (5 点パラメトリック一致・うち k=21 は下向き
-out-of-sample で全予測的中・k ≤ 20 (K2727 (k=20) kit から同様に
-測定可能) と k ≥ 26 は未測定)。K2736 単原子則が交換の
+[COMPUTED] (k=20..25 有限)。交換族・gap 形式族の全称化は
+[CONJECTURED] (6 点パラメトリック一致・うち k=21/20 は下向き
+out-of-sample で全予測的中・k ≤ 19 と k ≥ 26 は未測定)。K2736 単原子則が交換の
 非空性を全称的に強制する点は定理帰結。
 11×11 空盤 UNKNOWN (不変)。verdicts 不消費。
 check.py/build.py 未実施 (repo checkout なし・慣例開示)。
@@ -244,3 +266,18 @@ EK=22 を明示指定して再実行し正しい結果 (7↔7・共通 956) を�
 リセット後の再取得ファイル (GitHub 出版版・sha256 検証済み kit) から
 実行しており結果への影響なし。EK=21 は全呼び出しで明示 (初回から
 全予測的中・EK バグの再発なし)。
+
+## 追記 3 (2026-12-20 1920z セッション続行・第 4 版・k=20 2 つ目の下向き out-of-sample)
+
+第 3 版 (k=21..25 5 点) の出版後、同 1920z セッションの続行で k=20
+(K2727 kit) を追加測定し 6 点目として本項を更新した。k=20 も
+**測定済み範囲 (k=21..25) の下側の out-of-sample** であり、6 点族の
+添字規約 (2K=40・2K−2=38・2K−4=36・2K−6=34・2K−10=30) から
+14 交換形式・gap 形式を事前宣言して実行した結果すべて的中
+(交換 788+7+7・gap 7 形式すべて予測どおり・atlas k=20 行
+(famatlas-k17-21.json) 宇宙計数全件一致・achieved 集合は K2727 出版
+分割と集合完全一致 (795 形式))。k=20 の ep+ sometimes {+2g38 31/39}
+の存在により **k=23 は k=20..25 全範囲で唯一の +2g_{2K−2} 不在点**
+が確定したまま変わらず。EK=20 は全呼び出しで明示 (EK バグなし・
+2 回実行で byte 一致)。6 点とも ep− never-below 未達成は空集合・
++21 は両窓 gap 常在 (結果 9)。
