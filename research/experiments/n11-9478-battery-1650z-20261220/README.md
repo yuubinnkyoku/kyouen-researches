@@ -66,11 +66,13 @@ on this host (`output/raw/raw-k18cal-gate.txt` 2 passes,
 
 ## Status
 
-IN PROGRESS (10/59 banked, ck2: 198857/273896/224746/116008/302619/304567/
-306357 fwd + 248798/243867/238773 rev, all LOSS(2) two-impl @15M, 0 WIN,
-0 INDET escalation, 0 legal mismatch). Since ck2 the battery runs two
-workers (fwd `measure_9478.sh` + reverse-order `measure_9478_rev.sh`,
-keys-9478-rev.txt) sharing the append-only raws (O_APPEND line writes,
-done-marker skip, meet-in-the-middle; disclosed at ck2). This README is
-updated at checkpoints; the authoritative raw state is `output/raw/`
-(append-only) + per-key done markers.
+IN PROGRESS (25/59 banked, ck3: all LOSS(2) two-impl so far, 0 WIN; one
+30M escalation 298391 (4/4 INDET @15M -> LOSS(2) @30M battery, third A/B
+@30M pair-identical); env-reset ~17:55Z disclosed in the claim addendum
+(4 done keys + 2 in-flight lost, re-measured deterministically: 308016/
+309504/291160 fwd + 233633/251662 rev, k18cal re-cal rc1/rc2+thirdrc pins
+node-exact); a stuck node child (legal probe for 116008, futex hang at
+exit) was killed with its driver and the driver relaunched cleanly (1240z
+lesson applied: complete-stop verified via /proc before relaunch). This
+README is updated at checkpoints; the authoritative raw state is
+`output/raw/` (append-only) + per-key done markers.
