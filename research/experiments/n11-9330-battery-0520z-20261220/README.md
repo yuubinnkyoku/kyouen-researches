@@ -65,14 +65,14 @@ in-flight battery.
   the first 6 keys, so the calibration claim is unchanged; the
   ordering deviation is disclosed here rather than hidden.
 
-## Status (IN PROGRESS - checkpoint 2: 14/58 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 3: 20/58 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS (both pins node-exact: gate 2 passes
   `88,0,15000000,2,2794769`, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792) into
   `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (run
   after the first 6 keys; see the ordering disclosure above).
-- 14 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 14
+- 20 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 20
   rows, 0 gate==third verdict mismatches, 0 pair mismatches; node
   counts machine-generated from the verdict CSV):
   302939 gate 4/4 @3592184 / third pair-identical @4077405;
@@ -88,7 +88,13 @@ in-flight battery.
   296436 gate 4/4 @2569996 / third pair-identical @2904166;
   298728 gate 4/4 @3346691 / third pair-identical @3808068;
   300929 gate 4/4 @3057358 / third pair-identical @3480117;
-  322456 gate 4/4 @2603982 / third pair-identical @2950759.
+  322456 gate 4/4 @2603982 / third pair-identical @2950759;
+  322437 gate 4/4 @6136263 / third pair-identical @7157173;
+  322507 gate 4/4 @9407459 / third pair-identical @11042501;
+  322550 gate 4/4 @3802093 / third pair-identical @4323186;
+  322608 gate 4/4 @3248212 / third pair-identical @3699590;
+  322657 gate 4/4 @5167092 / third pair-identical @5956058;
+  322671 gate 4/4 @4247275 / third pair-identical @4906762.
 - 0 WIN children so far. 0 legal mismatches, 0 INDET escalations.
 - Environment-reset recovery (05:45Z): the sandbox reset lost the
   unpublished slice state after checkpoint 1 (2 slices, ~5 keys);
@@ -96,6 +102,6 @@ in-flight battery.
   the lost keys re-measured deterministically (identical verdicts;
   the per-key raw rows are byte-identical to the pre-reset values
   on every overlapping field). Disclosed per the 0300z lane lesson.
-- Next unmeasured key: 322507 per keys-9330.txt priority order.
+- Next unmeasured key: 322490 per keys-9330.txt priority order.
   Claim continues (no re-claim needed); resume from published raw
   state.
