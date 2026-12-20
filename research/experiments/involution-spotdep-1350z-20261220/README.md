@@ -77,6 +77,34 @@ K2729 (θ₀-involution 機構) の未解決事項「successor map の k≥16 �
      −f{X−6}+g{X−2}: 1×4 = 4・−f{X−4}+f{X}: 1×4 = 4・
      −f{X−4}+g{X−4}: 4×4−8 = 8・+f{X−4}+g{X−4}: 1×4−2 = 2
      → 合計 62 ✓
+7. **汚染部分集合の構成的導出 [COMPUTED k=8..15 両窓・5 spot]** (inv5):
+   K2732 の構成規則の条件 3 を「開区間窓全域支配」から **spot 支配** に
+   置き換えると、汚染部分集合まで含めた完全な構成的導出になる:
+   (1) 恒等式ペア (a,b) が spot s で argmax/argmin (残り 3 点の
+   branch 座標が spot s の整数座標で厳密に範囲内) + (2) 恒等式
+   branch の spread ≥ 相手 branch の spread **at s (厳密 BigInt 整数
+   比較・浮動小数点なし)** または uv 恒等式。この構成列挙が raw
+   全列挙と、5 canonical spot (first/q1/mid/q3/last・inv2 partD と
+   同一選択) 全てで完全一致 (全 16 (k,窓) × 5 spot × 7 形式 =
+   560 検査・全て constructed = observed・集合として完全一致)。
+   - **spot レベルでは整数演算だけで完結**: grid も浮動小数点も
+     不要 (恒等式ペアの表現一致は式レベル・spot での達成判定は
+     BigInt 比較)。窓内達成区間 (grid 分類) との整合も検証
+     (全 union 部分集合 × 5 spot で、spot の正規化位置が達成
+     区間内にあることと整数達成判定が完全一致、spotPosOk 全 PASS)。
+   - **量子化テーブルの構成的導出**: spot ごとの計数は層構造から
+     完全に予測される。k=8 ep−: 62,62,62,62,130・ep+:
+     130,86,62,62,62・k=13 ep−: 62,62,62,62,66 など
+     (境界最近傍 spot がどの層に落ちるかで 66/86/90/130 が決まる)。
+   - **層構造 (grid 区間・k=8)**: ep− +g{X−4}+g{X} は
+     34 core [0,1] + 24 層 [0,0.193333] + 40 層 [0,0.055833]・
+     +2g{X−2} は 6 core + 4 層 [0,0.058333]。ep+ は鏡像
+     (+f{X−4}+f{X}: [0.66,1] に 24・[0.763333,1] に 40)。
+   - **既存成果との三重相互検証**: (a) inv2 partD の 5 spot 計数
+     560/560 一致 (spot 選択も同一)・(b) inv3 の記録区間
+     (1576 エントリ・112 (k,窓,形式)) と区間グループ完全一致・
+     (c) inv5 内部の整数達成判定 vs grid 区間包含判定完全一致。
+   - **決定性**: outputs/inv5-results.json 2 回実行 byte 一致。
 
 ## ファイル
 
@@ -102,6 +130,12 @@ K2729 (θ₀-involution 機構) の未解決事項「successor map の k≥16 �
   (exit 1 on mismatch)。実行 `node patnorm.js`。
 - `outputs/inv4-results.json` — 構成的導出結果
   (sha256 7c78fad1…・2 回実行で byte 一致)。
+- `inv5.js` — 汚染部分集合の構成的導出 (k=8..15 両窓・5 spot)。
+  spot レベル整数支配判定の構成列挙を各 spot の raw 全列挙と対照し、
+  全 union 部分集合の grid 区間分類と spot 位置整合も検証。
+  実行 `node inv5.js` (約 45 秒・自己完結・k ごとに漸進保存)。
+- `outputs/inv5-results.json` — 汚染構成的導出結果
+  (sha256 6e5544b2…・2 回実行で byte 一致)。
 
 ## 再現
 
@@ -110,6 +144,7 @@ node inv2.js          # 約 100 秒 (k=8..15 D + k=16..22 E)
 node inv3.js          # 約 25 秒 (k=8..15 両窓)
 node inv4.js          # 約 11 秒 (k=8..15 両窓)
 node patnorm.js       # 1 秒未満 (パターン k 普遍性)
+node inv5.js          # 約 45 秒 (k=8..15 両窓・5 spot)
 ```
 
 いずれも外部データに依存しない自己完結実行。results JSON は 2 回実行で
