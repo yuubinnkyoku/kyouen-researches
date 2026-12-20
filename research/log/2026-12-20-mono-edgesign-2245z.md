@@ -61,6 +61,14 @@ stake（a79765eb・競合なし・stake 時点 HEAD ec572d97）の後、モー�
 - 決定性確認: mono.js を 2 回実行して outputs を byte 比較
   （一致・stderr の Node PID 警告のみ差分）。sandbox run_typescript
   での分割実行結果とも全数値一致。
+- **push 時の template literal エスケープ事故**: mono.js を sandbox から push した際、
+  コード内の文字列リテラル 4 箇所の \n が実改行に展開され invalid JS として
+  反映された（template literal 内で \n はエスケープシーケンスになる）。
+  fetch-back の djb2 チェックサム照合で検出（4 文字差）し、
+  String.fromCharCode(92)+'n' で再構築して再 push・byte 一致を確認。
+  教訓: コード本文を push するときは fetch-back チェックサム比較を
+  必須にする（今回まさにそれが効いた）。K2750 は表現の違い
+  （caseB 外・caseA 外 → caseA/B の外）のみで内容に影響なし。
 - check.py/build.py は repo checkout なしのため未実施（慣例開示）。
   K 番号は push 直前に search_code で空き確認（K2750/K2751 未使用
   を確認済み）。
