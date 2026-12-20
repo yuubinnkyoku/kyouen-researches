@@ -65,14 +65,14 @@ in-flight battery.
   the first 6 keys, so the calibration claim is unchanged; the
   ordering deviation is disclosed here rather than hidden.
 
-## Status (IN PROGRESS - checkpoint 4: 26/58 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 5: 34/58 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS (both pins node-exact: gate 2 passes
   `88,0,15000000,2,2794769`, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792) into
   `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (run
   after the first 6 keys; see the ordering disclosure above).
-- 26 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 26
+- 34 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 34
   rows, 0 gate==third verdict mismatches, 0 pair mismatches; node
   counts machine-generated from the verdict CSV):
   302939 gate 4/4 @3592184 / third pair-identical @4077405;
@@ -100,7 +100,15 @@ in-flight battery.
   322538 gate 4/4 @3741259 / third pair-identical @4257681;
   322573 gate 4/4 @1535089 / third pair-identical @1726863;
   322590 gate 4/4 @3763068 / third pair-identical @4319956;
-  322644 gate 4/4 @2778766 / third pair-identical @3166711.
+  322644 gate 4/4 @2778766 / third pair-identical @3166711;
+  65249 gate 4/4 @1655386 / third pair-identical @1858337;
+  313912 gate 4/4 @3605858 / third pair-identical @4115672;
+  318789 gate 4/4 @4118152 / third pair-identical @4731857;
+  319534 gate 4/4 @10094804 / third pair-identical @11628373;
+  320152 gate 4/4 @2190892 / third pair-identical @2500620;
+  320768 gate 4/4 @1167826 / third pair-identical @1310407;
+  321312 gate 4/4 @3655280 / third pair-identical @4194540;
+  322628 gate 4/4 @3760840 / third pair-identical @4312071.
 - 0 WIN children so far. 0 legal mismatches, 0 INDET escalations.
 - Environment-reset recovery (05:45Z): the sandbox reset lost the
   unpublished slice state after checkpoint 1 (2 slices, ~5 keys);
@@ -108,6 +116,6 @@ in-flight battery.
   the lost keys re-measured deterministically (identical verdicts;
   the per-key raw rows are byte-identical to the pre-reset values
   on every overlapping field). Disclosed per the 0300z lane lesson.
-- Next unmeasured key: 322628 per keys-9330.txt priority order.
+- Next unmeasured key: 315089 per keys-9330.txt priority order.
   Claim continues (no re-claim needed); resume from published raw
   state.
