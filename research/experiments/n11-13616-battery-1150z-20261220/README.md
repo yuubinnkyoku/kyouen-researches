@@ -94,7 +94,28 @@ node-for-node (only wall times differ).
 
 ## Status
 
-IN PROGRESS at publication of this README (checkpoint 1: kit +
-first 6 keys, all LOSS(2) two-impl @15M, 0 WIN; k18cal START PASS
-both pins node-exact). See the session log (published at closure)
-and the MANIFEST-sha256 for content digests.
+**COMPLETE 13/58 STOP_AT_WIN** (single 2732 s detached slice,
+zero kills). Key 319774 (priority 1540,
+`1152925919833227296:262144`, legal 80) resolved **WIN(1)
+two-impl @15M**: gate 4/4 fresh-cold passes node-exact result 1
+nodes 5,330,885; third A/B pair node-identical WIN 6,232,952 /
+3,471,439 (ttOverwrites=2,055,813) -> STOP_AT_WIN halt at
+12:39:29Z. **Class 13616 has a WIN cost child -> under ifadopted_r6
+plus measurement adoption it is a WIN-excluded projection (same
+shape as 26776 via child 831029). Not a class-level closure;
+adjudication is the chain owner's only.**
+
+The other 12 measured keys are all LOSS(2) two-impl @15M, except
+469061 (third-INDET at the 15M gate cap -> mechanical A30/B30
+escalation @30M, resolved LOSS(2) pair-identical, nodes
+15,685,070 / 8,000,910). Verdict CSV: 13 rows, 0 gate==third
+mismatches, 0 pair mismatches, 0 legal mismatches; builder
+deterministic (md5 b671bfaf581d35d0bcbb6717ea02a916, 2 runs
+byte-identical). k18cal brackets: START PASS (gate 2 passes
+`88,0,15000000,2,2794769` node-exact, third
+`third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792) and
+END PASS (run manually at the halt per the known stop-exit gap;
+gate pp3/pp4 same pin node-exact, third2 same pin
+ttOverwrites=66792). The remaining 45 keys stay unmeasured
+(adoption-pending queue items under the frozen r6 projection).
+See the session log and the MANIFEST-sha256 for content digests.
