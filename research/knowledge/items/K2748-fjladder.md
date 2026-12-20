@@ -1,1 +1,97 @@
-successfully downloaded text file (SHA: 64225b003d9b8e9cd285a92bab591462ceb663e8)
+---
+id: K2748
+title: "定理 F_j ladder ep+ 生涯構造の全確定 [PROVED(θ_lo側)/COMPUTED]: (1) **debut 閉形式** — F_j = {+g_{2r}+f_{2k−4−2j}} の ep+ debut は envelope 判定 k_debut(j) = min{k: W_j(k) ≥ 0}、W_j(k) = √2+f((2k−4−2j)·π/(4k−5))−2cos(5π/(2(4k−5))) で完全決定（必要側は W の窓内単調性 W′ = fi·g(fiθ)−4k·cos(2kθ) > 0 で証明済み・十分性は観測 15/15 一致、j=0..14: 3, 8, 13, 18, 22, 27, 31, 35, 40, 44, 49, 53, 57, 62, 66・うち j=6..14 は新規）。機構: 根群（wave）は共鳴帯 2rθ ≈ π/4（g ≈ √2・f(β₀) = 2−√2・β₀ = π/4+arcsin(√2−1) = 1.2124767）に形成され、下端 θ_min ≈ β₀/fi が窓上端 θ_hi を割る瞬間が debut。漸近閉形式 k₀(j) = [π(4j+3)/(π−2β₀)+5]/4 = 4.3838j+4.5379（傾き π/(π−2β₀) = 4.38379 が「約4〜5k間隔」の正体）。(2) **生涯 = エピソード梯子**（k ≤ 300・j = 0..12・K2743 atlas と k ≤ 30 全行一致）: ep+ 条件付き集合は (i) debut cluster（共鳴 member r ≈ k/2 の一斉 transit）、(ii) member r = j+s の s 降順（1 ずつ）個別 transit 群（窓が wave の左腕を登る）、(iii) s=1（境界 member r = j+1）の linger、に分解。各エピソードの担い手は単一固定 member。k ≤ 300 で観測された「死」（F_7@113・F_8@142・F_9@173・F_10@208・F_11@245・F_12@286 が最終）は s=1 復活前の gap であって終端ではない。(3) **永久 linger・F_j は死なない** [θ_lo 側 PROVED]: 窓下端で 2(j+1)θ_lo = (j+1)w・fi·θ_lo = π/2−(j+1)w・box(θ_lo) = 2cos(w)（w = π/(2k−2)）より **厳密恒等式 h_{j+1}(θ_lo) = 2cos((j+1)w)−2cos(w)**（機械照合 2.22e-16）、cos の (0, π) 単調性より全 k ≥ (j+3)/2 で負 — 境界 member r = j+1 の cross は θ_lo より上に永遠に留まる。窓上端では h_{j+1}(θ_hi) = π/(2t)−π²(32j²+56j−25)/(8t²)+O(j³/t³)（t = 4k−5）が単一上向交叉 k_on(j,1) を持ち、以降正に留まる（j=1..12 で厳密計算: 14, 44, 87, 142, 209, 289, 382, 487, 605, 735, 878, 1034・漸近式 π(32j²+56j−25)/16+5/4 = 2πj²+3.5πj−3.66 は全 12 点で ±1 以内・j ≤ 6 は走査観測と一致・**j = 7..12 は追補で直接全 member 走査により検証済み (6/6)**・k = 10⁴, 10⁵, 10⁶ で j = 1, 6, 12 の条件付きを直接確認）。**帰結: r = j+1 は k ≥ k_on(j,1) のすべての有限 k で ep+ 条件付き — F_j は決して死なない**。cross は θ_lo へ窓内側から漸近ピン（K2746 の famD/famC 永久性と同じ機構族）。K2728 の境界 member 読みの精密化: r 側境界 (r = j+1) は有限 k ではずっと条件付き（窓内から端へ）・m 側境界 (r = k−j−2) の cross は窓外（θ_hi の上）— 境界漸近は片側。「大 k で条件付きなし」は k → ∞ 極限の規約でのみ成立し有限 k では不成立。**追補 (同セッション)**: 一般 r の θ_lo 恒等式 h_r(θ_lo) = cos(rw)+sin(rw)+cos((j+1)w)−sin((j+1)w)−2cos(w) [PROVED・機械照合 4.44e-16・K2748 の恒等式は r = j+1 の崩壊形]、一般 s の onset 漸近式 k_on(j,s) ~ [π((4j+4s)²+(4j+3)²−50)/(4(4s−3))+5]/4（s=2 で +0.9..+1.8・s=3 で +1.5..+2.4 の系統的ずれ・判定は点評価で厳密）。"
+kind: theorem
+status: proved-partial
+aliases: []
+topics:
+- cond-migration
+- conditional-forms
+- famdrift
+- famladder
+- famdc-permanence
+relations:
+- type: extends
+  target: K2743
+  note: FAMDRIFT 寿命表 (k≤30) を k≤300 に拡張し「lifetime」が実は複数エピソード（debut cluster + s-ladder + s=1 linger）であることを特定。atlas 全行を再現
+- type: refines
+  target: K2728
+  note: famdebut-atlas の O(1/K) 分類の境界 member (r=j+1) について、cross が窓内側から θ_lo へ漸近することを確定（有限 k では恒久的に条件付き）。m 側 (r=k−j−2) は窓外
+- type: extends
+  target: K2746
+  note: 「根の窓端への漸近ピン」機構が famD/famC に加え F_j の境界 member でも作動することを確定。debut の envelope 判定は K2746 の famC ep+ デビュー閉形式予言と同型（窓端評価・単調性）
+- type: depends_on
+  target: K2701
+  note: 形式宇宙と命名規約（F_j = {+g_{2r}+f_{2k−4−2j}}・ep+ 窓と box の定義）
+artifacts:
+- path: research/experiments/fjladder-2125z-20261220/README.md
+  role: writeup
+  note: 結果 (A)(B)(C) とエピステミック状態（何が PROVED/COMPUTED/ASYMPTOTIC か）の明示 + 追補（復活検証・一般 r 恒等式・一般 s 漸近式）
+- path: research/experiments/fjladder-2125z-20261220/fjladder.js
+  role: experiment-script
+  note: debut envelope 判定・k≤300 生涯走査・担い手特定・恒等式照合・永久サンプル・onset 計算を一括実行（決定的・2-3 分）
+- path: research/experiments/fjladder-2125z-20261220/outputs/fjladder-results.txt
+  role: experiment-output
+  note: 最終実行の出力（15/15 debut 一致・エピソード表・担い手・恒等式 2.22e-16・onset 12 点）
+- path: research/experiments/fjladder-2125z-20261220/fjresurrect.js
+  role: verification-script
+  note: 追補: j=7..12 復活予言の直接検証 (6/6)・一般 r の θ_lo 恒等式・一般 s onset 漸近式
+- path: research/experiments/fjladder-2125z-20261220/outputs/fjresurrect-results.txt
+  role: verification-output
+  note: 追補実行の出力（6/6 VERIFIED・恒等式 4.44e-16・s=2,3 onset 比較表）
+---
+
+## 概要
+
+K2746 ログの引き継ぎ②（F_j ladder 参入間隔の閉形式）を出発点に、F_j の
+ep+ 生涯構造全体を確定した。3 層の結果:
+
+1. **Debut 閉形式**（必要側証明 + 15/15 一致）: wave は共鳴帯
+   2rθ ≈ π/4 に形成され、下端が窓上端 θ_hi を割る k が debut。
+   判定式は k, j について有限・明示的（点評価 1 回）。
+2. **エピソード梯子**: 生涯は単一区間ではなく
+   debut cluster → r = j+s の s 降順 transit → s=1 linger に分解。
+   k ≤ 300 の全エピソード表と担い member を確定（K2743 atlas と
+   k ≤ 30 で全行一致・独立 fine-grid 検証）。
+3. **永久 linger**（中心的発見）: 境界 member r = j+1 の窓下端値が
+   厳密恒等式 h_{j+1}(θ_lo) = 2cos((j+1)w)−2cos(w)（w = π/(2k−2)）
+   で書け、全 k ≥ (j+3)/2 で負（cos 単調性・PROVED）。上端値は
+   単一交叉 k_on(j,1) の後 正に留まる（j ≤ 12 で計算 + 漸近）。
+   よって **F_j は k ≥ k_on(j,1) でずっと条件付き — 死なない**。
+
+## 恒等式の導出（PROVED 部分）
+
+θ_lo = π/(4k−4), w = π/(2k−2) のとき
+2(j+1)θ_lo = (j+1)w、fi·θ_lo = (k−2−j)w = π/2−(j+1)w、
+2kθ_lo = π/2+w ⟹ box(θ_lo) = 2sin(π/2+w) = 2cos w。
+g(x)+f(π/2−x) = 2cos x より
+h_{j+1}(θ_lo) = 2cos((j+1)w)−2cos(w)。
+(j+1)w, w ∈ (0, π]（k ≥ (j+3)/2）で (j+1)w > w ⟹ cos((j+1)w) < cos w
+⟹ h < 0。cross θ* > θ_lo が全有限 k で保証される。
+
+## 追補 (2130z・同セッション)
+
+1. **j=7..12 の onset は予言から検証済みに昇格**: k = 382, 487, 605,
+   735, 878, 1034 で直接全 member 走査により、担い手 r = j+1 が
+   ちょうどその k で現れ、k_on−1 は空、gap 301..k_on−1 全域で
+   条件付き member なし（6/6・surprise なし）、以後持続することを確認。
+2. **一般 r の θ_lo 恒等式** [PROVED・機械照合 4.44e-16]:
+   h_r(θ_lo) = cos(rw)+sin(rw)+cos((j+1)w)−sin((j+1)w)−2cos(w)
+   (w = π/(2k−2))。K2748 の 2cos((j+1)w)−2cos(w) は r = j+1 での
+   崩壊形 (cos+sin と cos−sin の合流)。全 transit の θ_lo 側判定が
+   明示式になった。
+3. **一般 s の onset 漸近式** [ASYMPTOTIC]:
+   k_on(j,s) ~ [π((4j+4s)²+(4j+3)²−50)/(4(4s−3))+5]/4。
+   s=2 (j=3..12) で +0.9..+1.8、s=3 (j=4..12) で +1.5..+2.4 の系統的
+   ずれ（高次項）。判定自体は (k,j,s) あたり点評価 1 回で厳密。
+
+## 未解決（次課題）
+
+- θ_hi 側の単一交叉の全称化（j ≥ 13 の予言検証・剰余評価の厳密化）。
+  BigInt 区間認証（K2746 permd.js 流）で恒等式の符号と onset 交叉を
+  機械証明する upgrade path を README に明記済み。
+- s ≥ 2 の transit onset k_on(j, s) の閉形式の精密化（漸近式は追補
+  にあり・系統的ずれ +1..+2 の高次項説明）。
+- ep− 側の同構造（本 kit は ep+ のみ）。
+- 11×11 接続: F_j の条件付きが k → ∞ で消えないことは、
+  安定化長の下界評価に使える可能性（別レーンで検討）。
