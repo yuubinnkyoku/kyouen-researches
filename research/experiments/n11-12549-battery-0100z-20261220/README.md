@@ -53,7 +53,7 @@ class, machine-checked at staging). Mean legal 97.5 (min 84, max 105).
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 4: 20/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 5: 26/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: run at staging into
   `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (pins
@@ -61,7 +61,7 @@ class, machine-checked at staging). Mean legal 97.5 (min 84, max 105).
   environment before measuring (post-reset convention): gate rows
   appended under tags rp1/rp2, third row under tag third2 - both
   pins node-exact again.
-- 20 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 20
+- 26 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 26
   rows, 0 gate==third mismatches, 0 pair mismatches). 0100z (9
   keys, gate nodes; third pair-identical in all): 427902
   @5,834,455; 427924 @2,831,709; 427917 @3,186,225; 427918
@@ -69,19 +69,22 @@ class, machine-checked at staging). Mean legal 97.5 (min 84, max 105).
   @8,505,652; 427894 @6,542,877; 427897 @3,096,352. 0730z takeover
   resume (claim
   `research/claims/2026-12-20-0730z-12549-resume-claim.md`; the
-  0300z second-task stake was claim-only) +11 keys (gate nodes /
+  0300z second-task stake was claim-only) +17 keys (gate nodes /
   third nodes; all LOSS(2), third pair-identical): 427898
   @3,974,679/@4,620,581; 427895 @3,350,311/@3,871,810; 427896
   @2,809,278/@3,239,219; 339125 @3,578,737/@4,172,884; 427899
   @3,690,874/@4,247,347; 427908 @3,635,359/@4,219,945; 427909
   @7,569,891/@8,813,271; 427910 @3,419,656/@3,979,515; 427911
   @3,997,684/@4,672,682; 18007 @3,244,183/@3,737,329; 427912
-  @7,951,540/@9,346,793. Two mid-slice tool-cap kills occurred
+  @7,951,540/@9,346,793; 427913 @3,408,881/@3,973,960; 427914
+  @3,200,501/@3,692,532; 427915 @2,846,562/@3,242,533; 427893
+  @3,830,399/@4,442,653; 240092 @7,440,723/@8,890,931; 427892
+  @7,793,256/@9,190,584. Two mid-slice tool-cap kills occurred
   (295s cap; keys 427908/427910 in flight) - recovered for free by
   the driver's skip-grep resume, 0 lost rows, 0 partial lines.
 - Battery continues in foreground slices (resume-safe: per-key done
   markers + append-only raw transcripts; every-checkpoint
-  publication). Next unmeasured (priority order): 427913 onward per
+  publication). Next unmeasured (priority order): 427916 onward per
   input/keys-12549.txt.
 
 ## Files
