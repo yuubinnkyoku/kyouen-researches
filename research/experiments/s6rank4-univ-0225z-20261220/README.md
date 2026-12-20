@@ -6,10 +6,12 @@ s=6, ep>0 の全有理 spot で q0 rank = 4 exactly (box_q0 未満の達成値�
 ## ファイル一覧
 
 - proof.md — 証明 (§0 主張〜§11 慣例開示)
+- addendum-ycollapse.md — 補題 Y-COLLAPSE (s=6 ep>0 で第四値 Y が box_q0 を飛び越える機構、rank = 4 の構造的説明)
 - r4cert.js — メイン検証器 (node で実行、依存なし)
+- ycollapse.js — 補題 Y-COLLAPSE の検証 (grid/qsqrt3/constants/sweep の 4 モード)
 - model.js — 盤面 18 点の定義 (repo の model.js と同一)
 - xcheck.js — 独立 float クロスチェック (5000 φ × 8568 集合)
-- outputs/ — 実行出力 (r4-certify.json, r4-enum.json, r4-polyid.json, r4-sweep.json)
+- outputs/ — 実行出力 (r4-certify/enum/polyid/sweep + r4-ycollapse-{grid,qsqrt3,constants,sweep})
 - MANIFEST-sha256.txt — ファイルの sha256 (MANIFEST 自身を除く)
 
 ## 実行方法
@@ -21,6 +23,7 @@ node r4cert.js certify   # 25722 タスクの strip + interval 全称認証 (約
 node r4cert.js <mode> > outputs/r4-<mode>.json   # 出力の保存
 
 node xcheck.js           # 独立 float クロスチェック (約 30 秒)
+node ycollapse.js all    # 補題 Y-COLLAPSE の全モード検証
 
 certify のみ結果を stdout に JSON で出力する (それ以外も同様)。
 2 回実行で byte 一致することを確認済み (決定性)。

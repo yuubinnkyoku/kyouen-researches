@@ -111,6 +111,25 @@ D < minV < F4 < box_q0 (φ ∈ (π/12, π/11] 全体)
   この「退化端点は Q(√3) 正確テイラー、内部は区間分割」という
   2 段階認証パターンは他の s への rank 認証にも再利用可能。
 
+### 補題 Y-COLLAPSE [PROVED] (addendum: Y 欠落の構造的機構)
+
+s ≥ 8 で第四値を与える Y 族構成 {a(k−3),a(k−2),b(k−2),a(k−1),b(k−1)}
+(K2688) の k=4 instantiate Y = {a1,a2,b2,a3,b3} は、s=6 ep>0 で
+
+box(Y) = M(g(4φ)−f(2φ)) ≥ box_q0 = M(f(8φ)+g(8φ))
+
+(等号は退化端点 φ0 = π/12 のみ)。証明: vspan−uspan = 2(sin4φ−sin2φ) > 0
+で box(Y) = vspan、h := (g4−f2)−(f8+g8) は h(φ0) = 0 (Q(√3) 正確) かつ
+h' = −4f4−2g2+16|cos8φ| ≥ 152/49 > 0 (f4 ≤ 25/49、g2 < 10/7、|cos8φ| ≥ 1/2)
+で窓内厳密単調増加。よって Y 族は box_q0 未満の値を生成しない。
+K2690 の I3 解析下界が s=6 で失効する (B(π/6,0) < 0) のは下界の甘さではなく
+主張そのものが s=6 で反転するため (I1 (Y > F4) は s=6 でも成立し、
+「F4 < Y かつ Y ≥ box_q0」が Y 欠落の正体)。I3 の s ≥ 8 境界が最適と確定。
+機械検証 (ycollapse.js 4 モード: grid 20001 点・Q(√3) BigInt・認証定数・
+sweep 360 spot BigInt で box5 === N²[Re+Im](z⁴)−N³[Im−Re](z²) かつ
+box(Y) ≥ 2·Im(z⁸) 360/360、min margin 586278 at (7,2)) allOK・決定性 2 回 byte 一致。
+詳細は kit の addendum-ycollapse.md。
+
 ### 機械検証 [COMPUTED] (全称主張の根拠は certify、他は独立確認)
 
 polyid 36 恒等式、enum 161 spot 完全一致 (vals/達成族/rank/順序)、
