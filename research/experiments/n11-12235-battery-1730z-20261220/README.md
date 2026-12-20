@@ -68,6 +68,19 @@ From-scratch start; claim pushed before measurement
   ck2 MANIFEST stale entries (6 in-flight files listed but not pushed)
   repaired at ck3: the MANIFEST is regenerated from the actual kit files
   (done keys only) and no longer lists unpublished files.
+- **Takeover (2110z session)**: the 1730z session went silent after ck3
+  (~2.1h); resume claim
+  research/claims/2026-12-20-2110z-12235-resume-claim.md (audit-first
+  re-parse of the 21 published keys all PASS; k18cal RESUME bracket
+  node-exact on the takeover host). In-flight partial keys recovered from
+  the published merged raw: 353088 pp1-pp3 (node 5,111,370) and 356875
+  pp1-pp2 (node 3,382,036), byte-identical split-back; fresh passes
+  appended node-consistently (cross-session determinism confirmed).
+  ck4 (21:3xZ): +353088/356875/360806/364204 = 25/59, all LOSS(2)
+  two-impl @15M (gate 4/4 node-exact, third A/B pair-identical, 0 INDET
+  escalation, 0 legal mismatch, 0 WIN). Stale README entry in
+  MANIFEST-sha256 repaired: MANIFEST regenerated from the actual kit
+  files at this checkpoint.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
