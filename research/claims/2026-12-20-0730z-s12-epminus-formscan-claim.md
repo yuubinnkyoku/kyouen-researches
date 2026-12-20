@@ -1,6 +1,6 @@
 # 2026-12-20 0730z claim (task 9): s=12 ep- universal form-sign scan + general-k at-t0 degenerate family (fast lane s11)
 
-## Status: OPEN
+## Status: CLOSED
 
 ## Scope
 
@@ -47,3 +47,30 @@ at-t0 縮退族、kind: proposition, status: proved) として出版予定。
 - 0720z task 8 (K2702 S12-PRESCAN) の直接の継続。同 claim の
   「次回レジューム候補 1」が本 task。
 - 並走: 0740z 以降のセッションはこの claim を見たら skip すること。
+
+## Outcome (2026-12-20 0730z 実行)
+
+CLOSED。K2703 (定理 S12-EP--FORMSCAN) + K2704 (定理 GEN-K-ATT0) +
+kit 2 件 (s12-epminus-formscan-0730z-20261220・
+genk-att0-family-0730z-20261220) として main 反映。
+
+- **m24 little-endian バグを発見・修正** (前回実行の 7 形式未分類の
+  原因): [1,−8,2,8,1] は逆順 (相互多項式)、正しく [1,8,2,−8,1]。
+  s=10 の m4 は回文のため K2697/K2698 は無影響 (dbg.js/dbg2.js/
+  dbg3.js の exact 評価・gcd 次数で確定)。
+- **prescan 条件付き照合を修正**: 格子中点 float 包含 → exact bracket
+  ⊆ rankByT 格子区間 + 位相方向。
+- **K2703**: allOK=true。480 形式 = always 424 / never 50 /
+  conditional 5 (+2f12, +f12+1, +f12+g12, +21, +g4+f10、すべて高 t 側、
+  1e-12 bracket) / identical 1。新規 3 本は s=10 の新規 3 本と指数 +2
+  の完全平行。m24div 8 形式 (always 7 / never 1)、atT2 0。
+  pairwise 91,806 対有理一致 0。156 spot × 480 = 74,880 exact 一致。
+  prescan always 40 ⊆ always 424、条件付き bracket は格子区間を精密化。
+  決定性 2 回 byte 一致。
+- **K2704**: 全偶数 s ≥ 6 の at-t0 縮退族を三角恒等式で証明
+  (2(k−1)φ = π/2 at φ = π/(4k−4) から対縮退 f_{s+2} = g_{s−2}・
+  g_{s+2} = f_{s−2} (t0 値) と 9 形式同一値 2cos(π/s))。
+  K2697 (+g2+g12 差し替え含む)・K2698・K2703 の m4/m24 整除リストを
+  すべて導出、s=8/s=14 への反証可能な予言。k=4..12 を 80 桁固定小数点
+  (π は Machin) で機械検証 (相対誤差 ≤ 4e-79 = 精度床)。
+- 詳細は research/log/2026-12-20-s12-epminus-formscan-0730z.md。
