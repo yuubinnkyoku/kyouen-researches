@@ -1,6 +1,6 @@
 # 2026-12-20 2105z claim: famB 通過型の全称決定 (fast lane s11)
 
-## Status: OPEN
+## Status: CLOSED
 
 K2746 (famdc-permanent) の引き継ぎ①「famB 通過型（ep− 寿命 k=10..13 で
 消滅）の全称証明」を実施する。K2743 (FAMDRIFT) 寿命表の famB 行
@@ -40,3 +40,12 @@ K2746 (famdc-permanent) の引き継ぎ①「famB 通過型（ep− 寿命 k=10.
   予約・K2746 は 2035z 使用済み）。
 
 11×11 空盤は本件と無関係（UNKNOWN 不変・verdicts 不消費）。
+
+## 結果（クローズ時）
+
+K2747 [PROVED] として完了・main に反映済み（kit research/experiments/fambpass-2105z-20261220/ + K item + セッションログ）。
+事前主張どおり: ep− 窓根 ⟺ (s,m) ∈ {(18,8),(20,6),(20,14),(22,6),(24,6)}（k 表示 10:8, 11:6, 11:14, 12:6, 13:6）・ep+ 窓根 ⟺ {(16,8),(18,6)}（9:8, 10:6）・全根一意・s ≥ 26 で ep− 根なし（midband Em(m,s) > 0 の押し上げ）・s ≥ 20 で ep+ 根なし（4 分割帯正値）。
+手証明（全偶数 s ≥ 12, PROOF.md）+ 機械認証 certify allOK: true（149,691 checks・0 failures・決定性 2 回 byte 一致・roots 2 分法厳包含 7 根・enum で K2743 寿命表・K2719 メンバー行と完全一致）。
+razor: Em(6,24) = −3.2e-3 → Em(6,26) = +4.25e-3、E0p(6,18) = −5.9e-3 → E0p(6,20) = +1.17e-2。
+2035z の ep+ handoff 3 対 {(9,6),(9,10),(10,12)} は piecewise box_q0 では存在せず（enum すべて false）。
+セッション内で発見・修正した正誤 4 件: ep+ 導関数符号・mmix(18)=12（≠10）・E0m(s−4,s) の角度恒等式 ((s−4)c = π/2−4c)・(G) 根条件の通過方向。
