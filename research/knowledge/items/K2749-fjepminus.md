@@ -56,6 +56,9 @@ artifacts:
 - path: research/experiments/fjladder-2125z-20261220/outputs/fjepminus5-results.txt
   role: verification-output
   note: 追補③実行の出力（右腕区間 12/12・ep+ 末尾 12/12・恒等式 8.88e-16・k_ra_end/k_death → 0.68）
+- path: research/experiments/mono-edgesign-2245z-20261220/README.md
+  role: writeup
+  note: 追補⑨: MONO 補題・edge-sign 全称化・順序・MIRROR（証明は同 kit PROOF.md・詳細は K2750/K2751）
 ---
 
 ## 概要
@@ -169,18 +172,39 @@ ep− linger [k_off+1, k_death] → 死」と1本の root の窓横断として
    k_ra_end で負から正へ交叉 = 右腕の死。k_ra_end/k_death → 0.68
    （j=1..12・閉形式は未解決）。
 
+9. **MONO・edge-sign 全称化・順序・MIRROR** [PROVED・2245z セッション・
+   mono-edgesign kit・K2750]: ep− 窓で h′ ≥ 2k−2j−4 ≥ 2（全 j・k・r・
+   初等不等式のみ）で h は窓内厳密単調増加、ep+ 窓は caseA
+   （r ≤ k−j−3・右腕を含む）と caseB（2rθ_hi ≤ π/4）で単調増加
+   （残る band r = k−c, c ≤ j+2 は単調でない・条件付き实例は拡張
+   センサス j=0..8, k ≤ 600 で退化1件のみ [OPEN]）。よって
+   **edge-sign 判定（内部根 ⟺ h_lo < 0 < h_hi）は ep− 側全称・
+   ep+ 側 covered class で PROVED**（root-scan との不一致 82 件は
+   すべて j=0, r=1 の退化境界接触・追補⑦の 70716/70716 観測を昇格）。
+   **(a) k_off < k_death の順序は全称 PROVED**: M− の点別
+   h_lo(k) < h_hi(k) + 追補⑥の両端単一交叉 + 連続性（bisection 30/30）。
+   **実測整数寿命 = floor(実数交叉 k*)** が k_off/k_death 両側 12/12。
+   **MIRROR 恒等式** h_shared(k−c) = h_shared(c−1)（追補⑧ c=j+3 の
+   一般化・機械 8.88e-16）。k_ra_end 閉形式・3次項の正体は K2751。
+
 ## 未解決（次課題）
 
 - ~~k_death の普遍証明~~ [追補で h_lo 側は PROVED（単一交叉補題）。
-  h_hi 側も PROVED（k_off(j,2) 単一交叉）。残る: (a) k_off < k_death の
-  順序の全称証明（漸近差 ~ π(2j²+7j+5)/4 → ∞・有限検証 20/20）、
+  h_hi 側も PROVED（k_off(j,2) 単一交叉）。(a) k_off < k_death の順序は追補⑨・K2750 で全称 PROVED
+  （M− の点別 h_lo < h_hi + 追補⑥単一交叉 + 連続性・bisection 30/30・
+  実測整数 = floor(実数交叉 k*) 12/12）。残る:
   (b) 死後の内部根の不在の全称化（全家走査は j=3,5 の有限検証）、
   (c) 一般 s ≥ 3 の端点評価の全称化（現状は有限チェック）]。
-- 3次項（k_death ずれ ±0.5・k_on ずれ +1..+6 と同種の系統的成分）。
+- ~~3次項（k_death ずれ ±0.5・k_on ずれ +1..+6 と同種の系統的成分）~~
+  [追補⑨・K2751: u³ 係数 −(3j²+39j/4+175/24) は k* を +πD/(4A²) ≤ 0.026
+  しか動かさず、±0.5 ずれの主因は u⁴ 以上の項 + floor 効果（実測整数 =
+  floor(k*) 12/12）。「3次項がずれの主因」仮説は訂正。k_on ずれは未着手]。
 - ~~右腕 member の特徴化~~ [追補⑧でほぼ完了: r = k−(j+3) が厳密・
   共有境界値恒等式 PROVED・ep+ 末尾区間/ep− 前置区間構造・O(1/k)
-  収束。残る: k_ra_end の閉形式（ra_end/k_death → 0.68 の定数の
-  導出・2変数極限）と j=1 の debut cluster 重なり]。
+  収束。k_ra_end の閉形式は追補⑨・K2751 で導出（k_ra_end ~
+  π(4j²+14j+81/8)/6+3/4 [ASYMPTOTIC]・ratio → 2/3・0.68 は j≈12 の
+  pre-asymptotic 値 0.6798・j=13..20 を新規決定 455, 519, 587, 660,
+  736, 817, 902, 991）。残る: j=1 の debut cluster 重なり]。
 - ~~j=0 の異常構造~~ [追補で解明: 退化境界ケース。flicker の完全な
   パターン（どの k で条件付きになるか）は未特徴化]。
 - s ≥ 3 member の ep− エピソードの区間閉形式
