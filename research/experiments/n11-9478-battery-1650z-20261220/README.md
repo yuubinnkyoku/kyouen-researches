@@ -76,3 +76,22 @@ exit) was killed with its driver and the driver relaunched cleanly (1240z
 lesson applied: complete-stop verified via /proc before relaunch). This
 README is updated at checkpoints; the authoritative raw state is
 `output/raw/` (append-only) + per-key done markers.
+
+### ck4 (2105z takeover, ~21:12Z)
+
+- Takeover: 1650z session silent since ck3 18:46:55Z (~2.2h, above the
+  ~2h threshold); takeover claim
+  research/claims/2026-12-20-2105z-9478-resume-claim.md. Audit-first
+  re-parse of the published 25 done keys all PASS (24 LOSS(2) two-impl
+  @15M + 298391 30M escalation; 0 WIN; 0 pair/verdict/legal mismatch;
+  k18cal START + rc pins node-exact). Kit re-staged byte-exact from
+  main (fresh fetch); **stale-MANIFEST discrepancy repaired here**: the
+  published MANIFEST sha256 entries for done-116008/done-224746/
+  done-273896/done-302619.txt did not match the published file contents
+  (the file contents on main are authoritative and were verified
+  byte-exact on fresh fetch); the MANIFEST is regenerated against the
+  actual kit files at this checkpoint.
+- +300609/314812/276639/313587/280021 all LOSS(2) two-impl @15M
+  (gate 4/4 fresh-cold node-exact; third A/B pair-identical),
+  **30/59 done, 0 WIN**. Drivers: fwd (from 300609) + rev (from 314812),
+  skip-grep resume on the merged raws, STOP_AT_WIN=1.
