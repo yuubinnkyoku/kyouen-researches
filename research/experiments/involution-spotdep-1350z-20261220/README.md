@@ -51,6 +51,32 @@ K2729 (θ₀-involution 機構) の未解決事項「successor map の k≥16 �
    K2729 open ③ への回答: U/V spread flip は窓内で発生するが、それは
    汚染部分集合の恒等式 branch の支配区間の境界であり、達成形式集合・
    コア達成部分集合には影響しない (spot 不変性は保たれる)。
+6. **コア 62 の構成的導出 [COMPUTED k=8..15 両窓]** (inv4): コア達成
+   部分集合が次の構成規則で**構成的に**完全列挙できることを検証した:
+   (1) 形式の符号付き原子差を実現する恒等式ペア (argmax/argmin 2 点)
+   を全ペア走査、(2) 残り 3 点の branch 座標が厳密に窓内範囲内
+   (窓内順序一定・K2729 補題より mid spot 判定で十分)、(3) 恒等式
+   branch が**開区間**窓全域で支配 (gap > 0) または uv 恒等式
+   (両 branch が同一恒等式・gap ≡ 0 の場合は「他 branch も恒等式なら
+   達成」の例外条件)。構成的全列挙は raw 全列挙 (achieveLight mid
+   spot) と全 16 (k,窓) で完全一致 (constructed = observed = 62・
+   全形式一致)。
+   - **θ₀ 端点 degeneracy**: コア部分集合の支配 gap は窓の開区間で
+     正だが閉端点 θ₀ でちょうど 0 (R 族 degeneracy: θ₀ で
+     g{X−2} = '1'・両 branch 同値)。K2729 の θ₀ 値クラスと整合。
+     grid 支配判定は両端点を除外 (g = 1..NGRID−1) する必要がある。
+   - **構成パターンの k 普遍性 [COMPUTED]** (patnorm.js): 相対 rung
+     記法 (R = K − rung・R0 = 窓端点を含む最上位 rung) と X 相対
+     形式名に正規化した恒等式ペアパターン (形式・branch・ペア rung・
+     pass 数・uv 数) は k=8..15 両窓で完全同一 (ep−・ep+ 各 26 行)。
+     cand 数 (範囲内候補 3 点組) は k 依存 (+2g{X−2}: 18 (k=8) →
+     32 (k=15)) だが、支配条件が中位 rung の候補を弾くため pass 数
+     は不変 → **62 定数性の構成的説明**。
+   - **62 の内訳 (uv 重複除去で導出)**: +2g{X−2}: 4+4−2 = 6・
+     +g{X−4}+g{X}: 10×4−6 = 34・−f{X−10}+g{X}: 1×4 = 4・
+     −f{X−6}+g{X−2}: 1×4 = 4・−f{X−4}+f{X}: 1×4 = 4・
+     −f{X−4}+g{X−4}: 4×4−8 = 8・+f{X−4}+g{X−4}: 1×4−2 = 2
+     → 合計 62 ✓
 
 ## ファイル
 
@@ -67,12 +93,23 @@ K2729 (θ₀-involution 機構) の未解決事項「successor map の k≥16 �
   (sha256 9ef71626…・2 回実行で byte 一致)。
 - `outputs/inv3-results.json` — 機構検証結果
   (sha256 e93bebb0…・2 回実行で byte 一致)。
+- `inv4.js` — コア 62 構成的導出 (k=8..15 両窓)。恒等式ペア全走査 ×
+  範囲内候補 × 開区間支配 (uv 例外) の構成列挙を raw 全列挙
+  (achieveLight mid spot) と対照。実行 `node inv4.js` (約 11 秒・
+  自己完結)。
+- `patnorm.js` — 構成パターンの k 普遍性検証。outputs/inv4-results.json
+  を読み、相対 rung 記法正規化パターンが全 (k,窓) で同一かを判定
+  (exit 1 on mismatch)。実行 `node patnorm.js`。
+- `outputs/inv4-results.json` — 構成的導出結果
+  (sha256 7c78fad1…・2 回実行で byte 一致)。
 
 ## 再現
 
 ```sh
 node inv2.js          # 約 100 秒 (k=8..15 D + k=16..22 E)
 node inv3.js          # 約 25 秒 (k=8..15 両窓)
+node inv4.js          # 約 11 秒 (k=8..15 両窓)
+node patnorm.js       # 1 秒未満 (パターン k 普遍性)
 ```
 
 いずれも外部データに依存しない自己完結実行。results JSON は 2 回実行で
