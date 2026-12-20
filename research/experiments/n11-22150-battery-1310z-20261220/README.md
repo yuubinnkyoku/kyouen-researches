@@ -100,3 +100,35 @@ IN PROGRESS at publication of this README (kit skeleton checkpoint,
 published immediately after staging per the env-reset lesson).
 See the session log (published at closure) and the MANIFEST-sha256
 for content digests.
+
+## Status update (1515z takeover, checkpoint 3: 15/58 banked, all LOSS(2) two-impl)
+
+- 1310z stall: last push ck2 13:15:33Z (8/58), ~2h silence (no
+  kit commits 13:15Z-15:18Z). 1515z takeover under claim
+  `research/claims/2026-12-20-1515z-22150-resume-claim.md`
+  (7014e357); the 1310z claim stays as the chain root.
+- Audit-first re-parse (all PASS): 37 published files fetched,
+  35 byte-exact vs MANIFEST-sha256 (plus the intentional
+  empty-marker k18cal-start.done and the MANIFEST self-entry,
+  both carrying the empty-file sha as published). 8 done keys
+  re-parsed from the published merged raws: all LOSS(2) two-impl
+  @15M, gate 4/4 node-exact, third A/B pair-identical,
+  gate==third 8/8, 0 WIN, 0 INDET. k18cal START pp1/pp2 + third
+  all pin node-exact.
+- MANIFEST gap repaired (disclosed in the claim, same failure
+  mode as the 9330 315089 gap): input/gate-695210.csv and
+  output/raw/legal-695210.txt were listed in the published
+  MANIFEST but absent from main. Both regenerated
+  deterministically by the resume driver itself (gate CSV
+  rewritten by gate_pass, legal probe re-run by the pinned
+  third_impl.js cap=1); republished with this checkpoint.
+- k18cal re-calibration (1515z, run BEFORE any resume
+  measurement): rp1/rp2 both `88,0,15000000,2,2794769`
+  node-exact, third2
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792,
+  appended to the k18cal raws.
+- Resume progress at this checkpoint (7 new keys, all LOSS(2)
+  two-impl @15M): 695210 (pp1/pp2 partials from the published
+  raws preserved, pp3/pp4 + third fresh, gate @3774589), 440725,
+  698256, 701207, 704104, 706962, 709736. 15/58 banked, 0 WIN,
+  0 legal mismatch. In flight: 714860.
