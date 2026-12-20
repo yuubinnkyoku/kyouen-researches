@@ -235,6 +235,31 @@ function pgcd(a, b) {
   }
   return a;
 }
+// exact division (requires b | a over Z); returns null if not exact
+function exactDiv(a, b) {
+  const r = pdivmod(a, b);
+  if (r.length) return null;
+  // now find quotient: pseudo-division accumulates lc(b)^k; redo with fraction-free tracking
+  // simple approach: long division with rational coefficients {n,d}
+  const db = pdeg(b), lcb = b[db];
+  let rem = a.map((c) => ({ n: c, d: 1n }));
+  const dq = pdeg(a) - db;
+  const q = new Array(dq + 1).fill(null);
+  for (let k = dq; k >= 0; k--) {
+    const lead = rem[db + k];
+    if (!lead || lead.n === 0n) { q[k] = { n: 0n, d: 1n }; continue; }
+    const c = { n: lead.n, d: lead.d * lcb };
+    q[k] = c;
+    for (let i = 0; i <= db; i++) {
+      const idx = i + k;
+      rem[idx] = { n: rem[idx].n * c.d - c.n * b[i] * rem[idx].d, d: rem[idx].d * c.d };
+    }
+  }
+  for (const rr of rem) if (rr.n !== 0n) return null;
+  let D = 1n;
+  for (const c of q) D = D * c.d / bigintGcd(D, c.d);
+  return q.map((c) => c.n * (D / c.d));
+}
 
 // ---------- main ----------
 function main() {
@@ -290,6 +315,44 @@ function main() {
   // also gcd(h1,h3) for completeness
   const g13 = pgcd(POLY.h1.P, POLY.h3.P);
   out.checks.gcd_h1_h3 = { deg: pdeg(g13), coeffs: g13.map(String) };
+
+  // 6b. MECHANISM of T6-COINCIDENCE: exact product identities + 2-term linear relation.
+  // P6a == -2*(1+t)*(1+t^2)*g66,  P6b == +2*(1-t)*(t^2+4t+1)*g66  (coefficient-exact)
+  const prodA = pscale(pmul(pmul([1n, 1n], onePt2), g66), -2n);
+  const prodB = pscale(pmul(pmul(psub([1n], [0n, 1n]), [1n, 4n, 1n]), g66), 2n);
+  const sameA = prodA.length === POLY.h6a.P.length && prodA.every((c, i) => c === POLY.h6a.P[i]);
+  const sameB = prodB.length === POLY.h6b.P.length && prodB.every((c, i) => c === POLY.h6b.P[i]);
+  // identity: (1-t)(t^2+4t+1)*P6a + (1+t)(1+t^2)*P6b == 0
+  const relL = padd(pmul(pmul(psub([1n], [0n, 1n]), [1n, 4n, 1n]), POLY.h6a.P),
+                    pmul(pmul([1n, 1n], onePt2), POLY.h6b.P));
+  const relZero = relL.length === 0;
+  // reduced gcd: g66hat = g66/(1+t^2) (deg 5), the true shared factor of the reduced forms
+  const g66hat = exactDiv(g66, onePt2);
+  out.checks.t6_mechanism = {
+    P6a_eq_m2_1pt_1pt2_g66: sameA,
+    P6b_eq_2_1mt_t24t1_g66: sameB,
+    linear_relation_zero: relZero,
+    relation: '(1-t)(t^2+4t+1)*P6a + (1+t)(1+t^2)*P6b == 0  <=>  same for h6a,h6b (scale (1+t^2)^5)',
+    g66hat: g66hat ? { deg: pdeg(g66hat), coeffs: g66hat.map(String),
+                       rationalRoots: g66hat ? ratRootCheck(g66hat, 'g66hat').rationalRoots : null } : null,
+  };
+  if (!sameA || !sameB || !relZero || !g66hat) out.allOK = false;
+
+  // 6c. reduced forms: divide out all (1+t^2) factors (denominator artifacts), exact
+  out.checks.reducedForms = {};
+  for (const k of Object.keys(POLY)) {
+    let p = POLY[k].P.slice(), m = 0;
+    for (;;) { const r = pdivmod(p, onePt2); if (r.length === 0 && pdeg(p) >= 2) { p = exactDiv(p, onePt2); m++; } else break; }
+    out.checks.reducedForms[k] = { deg: pdeg(p), onePt2Power: m, coeffs: p.map(String) };
+  }
+
+  // 6d. pairwise gcd table (real shared structure beyond (1+t^2) artifacts)
+  const keys = Object.keys(POLY);
+  out.checks.pairwiseGcd = [];
+  for (let i = 0; i < keys.length; i++) for (let k2 = i + 1; k2 < keys.length; k2++) {
+    const gg = pgcd(POLY[keys[i]].P, POLY[keys[k2]].P);
+    if (pdeg(gg) >= 1) out.checks.pairwiseGcd.push({ pair: keys[i] + '&' + keys[k2], deg: pdeg(gg), coeffs: gg.map(String) });
+  }
 
   // 7. P2 factorization: expect 2*t*(t+1)*(1+t^2)^2 * R(t), R = t^4-4t^3-6t^2-4t+9 (K2689 rho_8)
   const R88 = pscale([9n, -4n, -6n, -4n, 1n], 1n);
