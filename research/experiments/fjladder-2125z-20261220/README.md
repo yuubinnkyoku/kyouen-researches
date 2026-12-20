@@ -92,3 +92,25 @@ limit convention, not for finite k.
   upgrade path: certify the identity sign 2cos((j+1)w) - 2cos(w) < 0 and the
   onset crossing with interval arithmetic. All margins at the crossings are
   >= 1e-6 (float-safe).
+
+
+## Addendum (same session, 2130z): resurrection verified + general-s formulas
+
+1. **j=7..12 resurrection predictions VERIFIED by direct full-member scan**:
+   at k = 382, 487, 605, 735, 878, 1034 exactly, the carrier r = j+1 appears
+   (and only it), k = k_on-1 is empty, the whole gap 301..k_on-1 contains NO
+   conditional member for any of the six families, and the carrier persists
+   after (checked k_on+1, +10, +50). The onsets are now VERIFIED facts, not
+   predictions.
+2. **General-r theta_lo identity** (machine check 4.44e-16):
+   h_r(theta_lo) = cos(rw) + sin(rw) + cos((j+1)w) - sin((j+1)w) - 2*cos(w),
+   w = pi/(2k-2). The K2748 identity is the r = j+1 collapse
+   (cos+sin and cos-sin merge to 2cos).
+3. **General-s transit onset** (same criterion shape as s=1):
+   k_on(j,s) = 1 + max{k: h_{j+s}(theta_hi) <= 0}, two-term asymptotic
+   k_on(j,s) ~ [pi*((4j+4s)^2 + (4j+3)^2 - 50)/(4*(4s-3)) + 5]/4.
+   Against observed onsets: s=2 (j=3..12) offset +0.9..+1.8, s=3 (j=4..12)
+   offset +1.5..+2.4 — systematic (higher-order terms), shape correct.
+   The exact criterion remains a single point evaluation per (k,j,s).
+
+Files: fjresurrect.js, outputs/fjresurrect-results.txt.
