@@ -195,3 +195,45 @@ in-flight battery.
   from the published merged raws by kid-prefix split (round-trip
   byte-exact: merge_raw_9330.sh rebuild reproduced the published
   merged raws exactly before the resume).
+
+## Status update (1425z takeover, checkpoint 10: 51/58 banked, all LOSS(2) two-impl)
+
+- 1100z stall: last push ck9-fix 12:29:21Z (48/58), ~2h silence
+  (zero kit commits 12:30Z-14:23Z). 1425z takeover under claim
+  `research/claims/2026-12-20-1425z-9330-resume-claim.md`
+  (fff30b02); the 0520z claim stays as the chain root, 0730z/1100z
+  as prior resumes.
+- Audit-first re-parse (all PASS): 158 published files fetched,
+  157 byte-exact vs MANIFEST-sha256 (the exception remains the
+  verdict CSV CRLF-vs-LF transport artifact; content
+  string-identical). Engines sha-verified vs the lane pins. 50
+  keys with gate rows / 49 with third rows re-parsed from the
+  published merged raws: 48 done all LOSS(2) two-impl @15M, gate
+  4/4 node-exact, third A/B pair-identical, gate==third 48/48,
+  0 WIN, 0 INDET. k18cal pp1/pp2/rp1..rp6 and
+  third/third2/third3/third4 all pin-exact. Per-key raw files
+  reconstructed by kid-prefix split; merge_raw_9330.sh rebuild
+  reproduced both published merged raws byte-exact before the
+  resume.
+- In-flight state at the stall, banked by the resume driver's
+  skip-grep without re-measurement: 233941 was fully measured in
+  the published merged raws (gate 4/4 @3288511 + third A/B
+  pair-identical @3752970, LOSS(2)) but its done marker was never
+  pushed; banked 14:24:50Z. 283215 had gate pp1 only
+  (@5208621, LOSS(2)); pp2-pp4 measured fresh node-identical
+  @5208621, third A/B pair-identical @5979810, LOSS(2), DONE
+  14:29:27Z. 263980 measured fresh: gate 4/4 @5247858, third A/B
+  pair-identical @6096607, LOSS(2), DONE 14:30:33Z. 51/58 banked,
+  0 WIN, 0 legal mismatch. In flight: 286250, 267904.
+- k18cal re-calibration (1425z, run BEFORE any resume
+  measurement): rp7/rp8 both `88,0,15000000,2,2794769`
+  node-exact, third5
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792,
+  appended to the k18cal raws.
+- input/gate-233941.csv was absent (the driver skips writing it
+  when all passes are banked from the reconstructed per-key
+  file); regenerated deterministically from keys-9330.txt in the
+  lane CSV format and published with this checkpoint.
+- Verdict CSV rebuilt at this checkpoint: 51 rows, 0 gate==third
+  verdict mismatches, 0 pair mismatches (deterministic
+  build_verdict_9330.py; CRLF preserved).
