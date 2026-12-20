@@ -53,13 +53,26 @@ class, machine-checked at staging). Mean legal 97.5 (min 84, max 105).
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 1: k18cal START PASS, 0/57 banked)
+## Status (IN PROGRESS - checkpoint 2: 9/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: run at staging into
   `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (pins
   node-exact).
-- Measurement begins in worklist priority order (first key 427902
-  `1152921504606847144:4`, legal 102).
+- 9 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 9
+  rows, 0 gate==third mismatches, 0 pair mismatches):
+  427902 gate 4/4 @5,834,455 / third pair-identical @7,020,648;
+  427924 gate 4/4 @2,831,709 / third pair-identical @3,238,233;
+  427917 gate 4/4 @3,186,225 / third pair-identical @3,651,105;
+  427918 gate 4/4 @2,242,817 / third pair-identical @2,542,358;
+  427919 gate 4/4 @10,934,750 / third pair-identical @12,722,550;
+  223961 gate 4/4 @6,289,253 / third pair-identical @7,292,839;
+  427901 gate 4/4 @8,505,652 / third pair-identical @10,005,789;
+  427894 gate 4/4 @6,542,877 / third pair-identical @7,721,394;
+  427897 gate 4/4 @3,096,352 / third pair-identical @3,551,608.
+- Battery continues in foreground slices (resume-safe: per-key done
+  markers + append-only raw transcripts; every-checkpoint publication).
+  Next unmeasured (priority order): 427895 onward per
+  input/keys-12549.txt.
 
 ## Files
 
