@@ -1,0 +1,60 @@
+[1] s=1 product identity: max|direct-prod| = 1.110e-15 over j=1..25, k<=600 (expect ~1e-15)
+[2] general-s product identity: max|direct-prod| = 1.332e-15 over j<=15, s=2..6, k<=400
+[3] (log R)'' formula: max over j=1..30, full domain grid = -7.9375e+0 (must be < 0)
+    finite-difference cross-check of the formula: max rel err = 4.616e-4
+    uniform upper bound -225/16 + (25/4)(98/73)^2 = -2.798661 (must be < 0; actual max is far below)
+[4] endpoint P_j(A_j)/2: max over j=1..200 = -0.243532 (bound: <= -185/784 = -0.235969)
+[5] rationals: (25/4)(98/73)^2 = 11.263839 < 225/16 = 14.062500 : true
+    57/112 - 73/98 = -0.235969 = -185/784 = -0.235969 < 0
+    cos(5pi/22) = 0.755750 >= 73/98 = 0.744898 : true
+[6] j : k_on (scan) : bracket [lo, hi] from concavity : inside? : asym
+    j=1: 14  [5.6, 50.5]  OK  asym 13.6
+    j=2: 44  [35.5, 65.1]  OK  asym 43.5
+    j=3: 87  [77.9, 107.2]  OK  asym 85.9
+    j=4: 142  [132.9, 162.1]  OK  asym 140.9
+    j=5: 209  [200.4, 229.6]  OK  asym 208.4
+    j=6: 289  [280.5, 309.7]  OK  asym 288.5
+    j=7: 382  [373.2, 402.4]  OK  asym 381.2
+    j=8: 487  [478.5, 507.6]  OK  asym 486.4
+    j=9: 605  [596.3, 625.4]  OK  asym 604.2
+    j=10: 735  [726.6, 755.8]  OK  asym 734.6
+    j=11: 878  [869.6, 898.7]  OK  asym 877.6
+    j=12: 1034  [1025.1, 1054.2]  OK  asym 1033.1
+    j=13: 1202  [1193.2, 1222.3]  OK  asym 1201.1
+    j=14: 1382  [1373.8, 1402.9]  OK  asym 1381.8
+    j=15: 1576  [1567.0, 1596.1]  OK  asym 1575.0
+    j=16: 1781  [1772.8, 1801.9]  OK  asym 1780.8
+    j=17: 2000  [1991.1, 2020.2]  OK  asym 1999.1
+    j=18: 2231  [2222.0, 2251.1]  OK  asym 2230.0
+    j=19: 2474  [2465.5, 2494.6]  OK  asym 2473.5
+    j=20: 2730  [2721.6, 2750.7]  OK  asym 2729.5
+    j=21: 2999  [2990.2, 3019.3]  OK  asym 2998.1
+    j=22: 3280  [3271.3, 3300.4]  OK  asym 3279.3
+    j=23: 3574  [3565.1, 3594.2]  OK  asym 3573.0
+    j=24: 3880  [3871.4, 3900.5]  OK  asym 3879.3
+    j=25: 4199  [4190.2, 4219.4]  OK  asym 4198.2
+    j=26: 4530  [4521.7, 4550.8]  OK  asym 4529.7
+    j=27: 4874  [4865.7, 4894.8]  OK  asym 4873.7
+    j=28: 5231  [5222.3, 5251.4]  OK  asym 5230.2
+    j=29: 5600  [5591.4, 5620.5]  OK  asym 5599.4
+    j=30: 5982  [5973.1, 6002.2]  OK  asym 5981.1
+    all 30 inside bracket: true
+[7] fresh-instance full single-crossing verification j=21..30:
+    j=21: k_on=2999, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=22: k_on=3280, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=23: k_on=3574, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=24: k_on=3880, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=25: k_on=4199, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=26: k_on=4530, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=27: k_on=4874, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=28: k_on=5231, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=29: k_on=5600, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    j=30: k_on=5982, single crossing (all valid k<kon: h<=0; k=kon..20000: h>0): OK
+    10/10: true
+[8] theta_lo side: max of h_{j+1}(theta_lo) over j=1..30, k<=5000 = -2.962e-7 (must be < 0; PROVED negative for all k >= (j+3)/2)
+[9] full-member scan at onsets j=21..24 (carrier must be exactly [j+1]):
+    j=21: k_on=2999, members=[22] OK
+    j=22: k_on=3280, members=[23] OK
+    j=23: k_on=3574, members=[24] OK
+    j=24: k_on=3880, members=[25] OK
+ALL CHECKS PASS

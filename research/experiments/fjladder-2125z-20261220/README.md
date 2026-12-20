@@ -142,3 +142,91 @@ Direct full-member scan results (fjextend.js):
   the left arm while the right arm simultaneously exits.
 
 Files: fjextend.js, outputs/fjextend-results.txt.
+
+
+## PROOF (addendum 3, same session): theta_hi single crossing is UNIVERSAL
+
+This closes K2748's open problem 1. The theta_hi half of "F_j never dies"
+is now PROVED for ALL j >= 1 (previously COMPUTED for j <= 20).
+
+**Theorem.** For every j >= 1 and every valid k (k >= j+3, k != 2j+3 where
+the member coincides with the f-index), the boundary member r = j+1 of F_j
+is ep+-conditional iff k >= k_on(j,1). F_j never dies.
+
+**Lemma 1 (exact product identity).** With a = pi/(4k-5),
+
+    h_{j+1}(theta_hi) = 2*[C(a)*cos((8j+7)a/4) - cos(5a/2)],
+    C(a) = cos(a/4) + sin(a/4).
+
+Proof: at theta_hi = a, fi*a = pi/2 - (4j+3)a/2 and box = 2sin(pi/2+5a/2)
+= 2cos(5a/2), so h = [cos+sin]((2j+2)a) + [cos-sin]((4j+3)a/2) - 2cos(5a/2);
+writing cos X + sin X = sqrt2 cos(X - pi/4), cos Y - sin Y = sqrt2 cos(Y+pi/4)
+and collapsing the cosine sum gives 2cos((8j+7)a/4)cos(a/4-pi/4) with
+cos(a/4-pi/4) = C(a)/sqrt2. Machine check 1.1e-15 (j=1..25, k<=600).
+
+**Lemma 2 (no oscillation on the valid domain).** k >= j+3 means
+a <= A_j := pi/(4j+7), so phi(a) = (8j+7)a/4 <= pi/2*(8j+7)/(8j+14) < pi/2:
+cos phi > 0, strictly decreasing. Also 5a/2 <= 5pi/22 < pi/2 (cos > 0) and
+a/4 <= pi/44 < pi/4 (C > 0, increasing, C <= 57/56).
+
+**Lemma 3 (strict concavity of log R, uniform in j).** With
+R(a) = C(a)cos(phi(a))/cos(5a/2), sign h = sign log R (cos(5a/2) > 0), and
+
+    (log R)'' = -1/(8C^2) - (8j+7)^2/16*sec^2(phi) + (25/4)*sec^2(5a/2)
+              <= -(8j+7)^2/16 + (25/4)*(98/73)^2
+              =  -225/16 + 11.2638 = -2.7987 < 0   for all j >= 1,
+
+using sec^2(phi) >= 1, 5a/2 <= 5pi/22, cos(5pi/22) >= 1-(5/7)^2/2 = 73/98
+(pi < 22/7, cos x >= 1 - x^2/2). So log R is strictly concave on (0, A_j],
+uniformly in j. (Machine: max of (log R)'' over j=1..30 full-domain grids
+is -7.9375, attained at a -> 0, j = 1; finite-difference cross-check OK.)
+
+**Lemma 4 (endpoint negative).** At a = A_j (k = j+3):
+cos(phi(A_j)) = sin(7pi/(16j+28)) <= 7pi/44 <= 1/2 and C(A_j) <= 57/56 give
+C*cos(phi) <= 57/112, while cos(5A_j/2) >= 73/98, so
+h/2 <= 57/112 - 73/98 = -185/784 < 0. (Machine: max over j=1..200 is
+-0.2435.) All bounds are exact rationals from pi < 22/7, sin x <= x,
+cos x >= 1 - x^2/2.
+
+**Proof of the Theorem.** log R(0+) = 0, (log R)'(0) = 1/4 > 0, so
+log R > 0 near a = 0 (conditional at large k). By Lemma 3, (log R)'
+strictly decreases, so log R is unimodal; by Lemma 4 it ends negative.
+A unimodal function starting at 0 with positive slope and ending negative
+crosses zero exactly once, at a*_j in (0, A_j). Since a(k) = pi/(4k-5)
+strictly decreases in k, h_{j+1}(theta_hi) > 0 exactly for
+k >= k_on(j,1) := floor((pi/a*_j + 5)/4) + 1. With the theta_lo half
+(h(theta_lo) = 2cos((j+1)w) - 2cos(w) < 0, PROVED in K2748), the
+edge-sign change holds exactly for k >= k_on(j,1). QED.
+
+**Corollary (universal onset bracket, explicit constants).** Taylor with
+the uniform second-derivative bounds, G_j = (8j+7)^2/16 - (25/4)(98/73)^2,
+Gbar_j = 1/8 + (8j+7)^2/16*sec^2((8j+7)/(8G_j)) + (25/4)*sec^2(5/(4G_j)):
+
+    (2*pi*G_j + 5)/4  <=  k_on(j,1)  <=  (2*pi*Gbar_j + 5)/4 + 1.
+
+The width is O(1) in j (about 30 for every j): k_on(j,1) = pi(8j+7)^2/32
++ O(1) = 2*pi*j^2 + 3.5*pi*j + O(1) with explicit constants. All 30 scanned
+onsets lie inside.
+
+**Independent verification on fresh instances (j = 21..30).** Direct scan:
+k_on = 2999, 3280, 3574, 3880, 4199, 4530, 4874, 5231, 5600, 5982. For
+each, h <= 0 for ALL valid k < k_on and h > 0 for all k_on <= k <= 20000
+(full single crossing, 10/10). Full-member scans at j=21..24 confirm the
+carrier at onset is exactly [j+1]. This extends the verified range from
+j <= 20 to j <= 30 (30/30 total) — and the theorem removes the need for
+further case checks.
+
+**General-s identities (bonus, PROVED, machine 1.3e-15).** For member
+r = j+s both window ends are explicit:
+
+    h_{j+s}(theta_hi) = 2*sqrt2*cos((8j+4s+3)a/4)*cos((4s-3)a/4 - pi/4) - 2cos(5a/2)
+    h_{j+s}(theta_lo) = cos((j+s)w)+sin((j+s)w)+cos((j+1)w)-sin((j+1)w)-2cos(w)
+
+This explains the episodic-vs-eternal dichotomy: for s = 1 the slow
+factor cos(a/4 - pi/4) stays positive on the whole domain (eternal linger),
+while for s >= 2 the theta_lo end has leading term (s-1)w > 0 at small w
+(large k), so both window ends turn positive and the episode ends — the
+transit. Every ladder member's conditional window is now determined by the
+sign pattern of two explicit one-variable functions.
+
+Files: fjproof.js, outputs/fjproof-results.txt.
