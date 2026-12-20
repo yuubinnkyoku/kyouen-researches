@@ -237,3 +237,50 @@ in-flight battery.
 - Verdict CSV rebuilt at this checkpoint: 51 rows, 0 gate==third
   verdict mismatches, 0 pair mismatches (deterministic
   build_verdict_9330.py; CRLF preserved).
+
+## Status update (1425z takeover, CLOSURE: 58/58 COMPLETE, all LOSS(2) two-impl, 0 WIN)
+
+- **Battery COMPLETE 58/58, no STOP_AT_WIN**: every one of the 58
+  class-9330 cost children measured LOSS(2) two-impl @15M (gate
+  4/4 fresh-cold node-exact + third A/B pair-identical at the
+  resolving cap, gate==third verdict match 58/58, 0 WIN, 0 INDET
+  escalation, 0 legal mismatch). Under the lane convention this is
+  an all-LOSS cost-child set: verdicts are NOT consumed; whether
+  this takes class 9330 out of the r6 fail-closed queue is the
+  chain owner's adjudication only. **11x11 empty board: UNKNOWN
+  (unchanged).**
+- Environment reset disclosure: the execution environment reset
+  at 14:47Z, ~25 min after ck10 (51/58). Five keys measured after
+  ck10 (267904, 286250, 244191, 288989, 271792, all LOSS(2)
+  observed pre-reset) and the then-in-flight 249105/322759 were
+  lost locally before their checkpoint push. The kit was
+  re-staged from the published ck10 state (65 files, all sha-exact
+  vs MANIFEST), k18cal re-calibrated for the new environment
+  (rp9/rp10 + third6, all pin node-exact), and all 7 remaining
+  keys re-measured fresh 14:52-15:07Z. Cross-environment
+  node-exactness: the 4 keys with in-session recorded pre-reset
+  node counts (267904 gate @4188730/third @4820964, 286250 gate
+  @6643613, 288989 gate @1492213/third @1677497, 244191 gate
+  @6582915) reproduced their pre-reset counts exactly on the
+  post-reset re-measurement (3rd distinct host environment for
+  this battery).
+- k18cal END bracket (run manually at natural completion, no
+  stop-at-WIN halt): end1/end2 both `88,0,15000000,2,2794769`
+  node-exact, third7
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792,
+  appended to the k18cal raws. Full k18cal chain on main after
+  closure: START pp1/pp2, re-cal rp1..rp10 (0730z/1100z/1425z
+  pre- and post-reset), third..third7 - all pin node-exact.
+- Final merged raws: 232 gate rows (58 keys x 4 passes), 116
+  third rows (58 keys x A/B), rebuilt deterministically from the
+  per-key transcripts by merge_raw_9330.sh in published priority
+  order. Verdict CSV rebuilt: 58 rows, 0 gate==third verdict
+  mismatches, 0 pair mismatches, deterministic byte-exact x2
+  (md5 aff2360bf61637a4d65b5d0f51bfd572 both runs; CRLF
+  preserved). MANIFEST rebuilt: 188 entries.
+- Resume keys this session (post-ck10, all LOSS(2) two-impl
+  @15M): 267904 gate @4188730 / third @4820964; 286250 gate
+  @6643613 / third @7726285; 244191 gate @6582915 / third
+  @7713295; 288989 gate @1492213 / third @1677497; 271792 gate
+  @4128998 / third @4733939; 249105 gate @3801006 / third
+  @4334456; 322759 gate @2159504 / third @2453497.
