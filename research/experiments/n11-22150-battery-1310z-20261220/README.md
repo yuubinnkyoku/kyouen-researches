@@ -132,3 +132,52 @@ for content digests.
   raws preserved, pp3/pp4 + third fresh, gate @3774589), 440725,
   698256, 701207, 704104, 706962, 709736. 15/58 banked, 0 WIN,
   0 legal mismatch. In flight: 714860.
+
+## Status update (2215z takeover, CLOSURE: 58/58 COMPLETE, all LOSS(2) two-impl)
+
+- 1855z stall: last push ck12 20:47:31Z (51/58), ~1.8h silence at the
+  2215z stake, matching today's env-reset death wave (34922 ~21:20Z,
+  12235 ~22:05Z) and implying ~7 missed checkpoints at the 1855z
+  10-16 min cadence. Takeover under claim
+  `research/claims/2026-12-20-2215z-22150-resume-claim.md`
+  (764a712c); the 1310z/1515z/1520z/1855z claims stay as the chain
+  root.
+- Audit-first re-parse before the stake (all PASS): all 51 published
+  done keys re-parsed from the per-key raws - all LOSS(2) two-impl
+  @15M, gate 4/4 node-exact, third A/B pair-identical (all fields
+  except tag/wallS), gate==third 51/51, legal 51/51, 0 WIN, 0 INDET,
+  0 30M battery, 0 A30/B30. Merge rebuild had the published merged
+  raws (stale at the 24-key 1520z ck5 state, disclosed) as byte-exact
+  prefixes; the rebuilt merged raws are republished with this
+  closure (232 gate rows / 116 third rows).
+- k18cal on this host: re-calibration BEFORE any measurement (v1/v2
+  gate + third5, all pin node-exact) and END bracket after 58/58
+  (e1/e2 gate + third6, all pin node-exact; k18cal-end.done
+  written). Cumulative k18cal raws: 12 gate rows / 7 third rows, all
+  pin-exact.
+- Measurement of the remaining 7 keys (716329, 716698, 486398,
+  406793, 106970, 316020, 215661): all LOSS(2) two-impl @15M, 0 WIN
+  (no STOP_AT_WIN), 0 INDET escalation, 0 30M battery, 0 A30/B30,
+  legal 7/7. Driver disclosure: slices 1-2 used the merged-raw driver
+  (measure_22150.sh, appending to raw-gate-passes.txt /
+  raw-third.txt); the per-key gate/third files for 716329/716698/
+  486398/406793-partial were then extracted deterministically from
+  the append-only merged raws with a merge round-trip byte-exact
+  check (rebuild == pre-extraction merged content, cmp 0/0). Slices
+  3-4 used the per-key pattern (parallel_slice_22150.sh +
+  measure_one_22150.sh, maxpar=2). Two bash-timeout kills (290s/295s)
+  recovered resume-safe with zero partial lines (tail-byte checks);
+  406793 resumed at pp4, 106970 at third A, 316020 at pp4, 215661
+  from its legal probe.
+- Verdict CSV (output/costchild-verdict-22150.csv): 58 rows, all
+  verdict=2 / third_verdict=2 / third_pair=identical / cap=15000000,
+  0 gate==third mismatches, 0 pair mismatches; builder deterministic
+  (md5 9ac8eb8b0292e80695743bd98ba50e6a, 2 runs byte-identical).
+- scripts/audit_22150.sh added: the audit-first re-parse verifier
+  used by this session (gate 4/4 node-exact, third pair, legal,
+  done-marker, k18cal pin, merged-prefix checks) so the audit is
+  independently re-runnable.
+- **class 22150 is a free-closure candidate under ifadopted_r6 (58/58
+  cost children LOSS(2), 0 WIN children). Class-level adjudication
+  is the chain owner's only. Verdicts are NOT consumed.**
+- **11x11 empty board: UNKNOWN (unchanged).**
