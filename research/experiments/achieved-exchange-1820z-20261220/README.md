@@ -1,10 +1,10 @@
-# achieved-exchange (両窓 achieved 形式集合の窓間交換 + 未達成 gap 形式・k=20/21/22/23/24/25)
+# achieved-exchange (両窓 achieved 形式集合の窓間交換 + 未達成 gap 形式・k=19/20/21/22/23/24/25)
 
 fast lane s11, 2026-12-20 1820z セッションの追加分析 (K2738 出版後の
 第 2 成果) + 1920z セッションの k=21 追加 (第 3 版)。K2738 結果 12
 (k=23 の 7↔7 交換・初測定) を k=22/24/25 に拡張し (1820z)、さらに
-k=21・k=20 を**下向き out-of-sample** として追加測定 (1920z)。交換 14 形式と
-未達成 gap 形式が 6 点で添字パラメトリックに完全一致することを確立
+k=21・k=20・k=19 を**下向き out-of-sample** として追加測定 (1920z)。交換 14 形式と
+未達成 gap 形式が 7 点で添字パラメトリックに完全一致することを確立
 (K2744)。
 
 ## 構成
@@ -13,7 +13,8 @@ k=21・k=20 を**下向き out-of-sample** として追加測定 (1920z)。交�
   (BigInt・5 重ループは prescan44.js (K2738 kit) と同一ロジック) で
   達成 box5 値集合を計算し、有限形式宇宙で達成形式集合を同定。
   k=25 は C(102,5) = 83,291,018・k=24 は C(98,5) = 67,910,864・
-  k=21 は C(86,5) = 34,826,302・k=20 は C(82,5) = 27,285,336。
+  k=21 は C(86,5) = 34,826,302・k=20 は C(82,5) = 27,285,336・
+  k=19 は C(78,5) = 21,111,090。
 - `gapforms25x.js` / `gapforms24x.js`: (1) 達成集合を extract で再構築
   (各窓 first/last spot・窓内不変の検証)・(2) 出版済み prescan50.json
   (K2740 kit) / prescan48.json (K2739 kit) の全 spot リストで宇宙レベル
@@ -26,14 +27,15 @@ k=21・k=20 を**下向き out-of-sample** として追加測定 (1920z)。交�
   (s42 prescan) の prescan42.json から抽出。
 - `gapforms22x.js`: k=22 版 (EK 環境変数で K を明示指定する。詳細は
   EK バグ開示セクション)。
-- `gapforms21x.js` / `gapforms20x.js`: k=21/k=20 版 (1920z)。spot リストは
-  出版済み prescan40.json (K2730 kit) / prescan38.json (K2727 kit) の
-  perSpot から直接読み込み (84 / 80 spot)。achieved 集合は extractK.js
-  (EK=21/20) で各窓 first/last 計 4 spot を新規全列挙して再構築。
+- `gapforms21x.js` / `gapforms20x.js` / `gapforms19x.js`: k=21/k=20/k=19 版
+  (1920z)。spot リストは出版済み prescan40.json (K2730 kit) /
+  prescan38.json (K2727 kit) / prescan36.json (K2726 kit) の perSpot から
+  直接読み込み (84 / 80 / 81 spot)。achieved 集合は extractK.js
+  (EK=21/20/19) で各窓 first/last 計 4 spot を新規全列挙して再構築。
 - k=23 の測定は s44 kit (K2738) の `gapforms44.js`
   (全 83 spot で achieved 不変を直接検証・outputs/gapforms44.json)。
 
-## 予測の事前宣言 (k=24・k=22・k=21・k=20・すべて測定前)
+## 予測の事前宣言 (k=24・k=22・k=21・k=20・k=19・すべて測定前)
 
 k=24 の gap 形式は k=23/25 の実測からのパラメトリック予測として
 gapforms24x.js に定数として書き込んでから実行した (全て的中):
@@ -82,15 +84,28 @@ k=20 (同セッション続行・**2 つ目の下向き out-of-sample**)の予�
   −f34+g38, −f36+f40, −f36+g36}・ep+ のみ {+2f38, +f36+f40,
   +f40+g40, +f40−g40, +g36−g40, −f30+f36, −f34+f38}
 
+k=19 (同セッション続行・**3 つ目の下向き out-of-sample**)の予測も
+7 点族の添字規約 (2K=38・2K−2=36・2K−4=34・2K−6=32・2K−10=28)
+から gapforms19x.js に定数として書き込んでから実行した (全て的中):
+
+- ep− sometimes-below 未達成 = {+2f36, +21, +f36+g36}
+- ep+ never-below 未達成 = {+21, +f34+g34, +f36+g36}
+- ep+ sometimes-below 未達成 = {+2g36}
+- ep− never-below 未達成 = 空集合
+- 交換 = 7↔7・ep− のみ {+2g36, +f34+g34, +g34+g38, −f28+g38,
+  −f32+g36, −f34+f38, −f34+g34}・ep+ のみ {+2f36, +f34+f38,
+  +f38+g38, +f38−g38, +g34−g38, −f28+f34, −f32+f36}
+
 ## 結果 (allOK true・K2744 参照)
 
-1. **交換 7↔7 が 6 点 (k=20/21/22/23/24/25) で同一構造**: 共通 2k²−12
+1. **交換 7↔7 が 7 点 (k=19/20/21/22/23/24/25) で同一構造**: 共通 2k²−12
    形式 + ep− のみ 7 + ep+ のみ 7。14 形式すべてが添字シフト
-   (+2 刻み) で完全一致 (84/84)。パラメトリック表は K2744 結果 2。
-   k=21 は共通 870 = 2·21²−12・k=20 は共通 788 = 2·20²−12。
-2. **gap 形式族の 6 点一致**: ep− sometimes {+2f_{2K−2}, +21,
+   (+2 刻み) で完全一致 (98/98)。パラメトリック表は K2744 結果 2。
+   k=21 は共通 870 = 2·21²−12・k=20 は 788 = 2·20²−12・
+   k=19 は 710 = 2·19²−12。
+2. **gap 形式族の 7 点一致**: ep− sometimes {+2f_{2K−2}, +21,
    +f_{2K−2}+g_{2K−2}}・ep+ never {+21, +f_{2K−4}+g_{2K−4},
-   +f_{2K−2}+g_{2K−2}}・ep+ sometimes は k=23 で空・k=20/21/22/24/25 で
+   +f_{2K−2}+g_{2K−2}}・ep+ sometimes は k=23 で空・k=19/20/21/22/24/25 で
    {+2g_{2K−2}} (+2g_{2K−2} は k=23 ep+ で always-below 未達成)。
 3. **K2740 結果 10 の独立再検証** (k=25): 全件一致。宇宙計数
    (neverUniverse 543/557・condUniverse 12/6) も atlas と一致。
@@ -109,6 +124,24 @@ k=20 (同セッション続行・**2 つ目の下向き out-of-sample**)の予�
    分割 (alwaysBelow 481/475 + neverBelowAchieved 389/397 +
    conditional 7/5 = 877) と**集合として完全一致** (計数一致より強い
    検証・k=22/24/25 では計数交叉検験のみ)。
+7. **k=20 (1920z 追加点・2 つ目の下向き out-of-sample)**: 交換 7↔7
+   (788+7+7)・gap 形式すべて予測どおり (ep− sometimes {+2f38 37/41,
+   +21 29/41, +f38+g38 29/41}・ep+ never {+21, +f36+g36, +f38+g38}・
+   ep+ sometimes {+2g38 31/39})。宇宙計数 (neverUniverse 354/368・
+   condUniverse 13/6・alwaysUniverse 3077/3070) は atlas k=20 行
+   (famatlas-k17-21.json) と全件一致。achieved 集合は K2727 出版
+   分割 (alwaysBelow 431/425 + neverBelowAchieved 354/365 +
+   conditional 10/5 = 795) と**集合として完全一致**。
+   (注: 第 4 版 README では本項の挿入が置換漏れしており、本第 5 版で
+   追記した。測定結果自体は第 4 版出版時にすべて確認済み。)
+8. **k=19 (1920z 追加点・3 つ目の下向き out-of-sample)**: 交換 7↔7
+   (710+7+7)・gap 形式すべて予測どおり (ep− sometimes {+2f36 33/39,
+   +21 28/39, +f36+g36 28/39}・ep+ never {+21, +f34+g34, +f36+g36}・
+   ep+ sometimes {+2g36 33/42})。宇宙計数 (neverUniverse 317/330・
+   condUniverse 11/8・alwaysUniverse 2792/2782) は atlas k=19 行
+   (famatlas-k17-21.json) と全件一致。achieved 集合は K2726 出版
+   分割 (alwaysBelow 392/383 + neverBelowAchieved 317/327 +
+   conditional 8/7 = 717) と**集合として完全一致**。
 
 ## EK バグ開示 (k=22 初回誤実行 → 修正済み)
 
@@ -117,7 +150,7 @@ k=22 の初回実行で `extractK.js` に `EK` 環境変数を渡さず K=24
 1134 というありえない出力で即座に検出)。`EK=22` を明示指定して
 再実行し全予測が的中した。誤出力は未出版。`gapforms24x.js` は
 デフォルト K=24 が意図どおりのため影響なし。教訓: extractK.js
-呼び出し時は K パラメータを必ず明示すること (k=21 は EK=21 を
+呼び出し時は K パラメータを必ず明示すること (k=21/20/19 は EK を
 全呼び出しで明示・初回から全予測的中)。
 
 ## 検証の限界 (開示)
@@ -129,19 +162,20 @@ k=22 の初回実行で `extractK.js` に `EK` 環境変数を渡さず K=24
   比較はしていない (出版 MERGE JSON に achievedForms 配列がなく
   raw JSONL が未出版のため。交叉検証は計数の完全一致を課すことで
   集合の一致を強く制約する)。
-- **k=21/k=20 は各窓 first/last 2 spot の直接検証 + K2730/K2727 出版
-  分割リスト (alwaysBelow・neverBelowAchieved・conditionalCandidates)
-  との集合完全一致 (877 / 795 形式の全リスト比較)** で窓内不変を検証
-  (prescan40/38.json は achieved 分割リストを含むため計数より強い)。
+- **k=21/k=20/k=19 は各窓 first/last 2 spot の直接検証 + K2730/K2727/
+  K2726 出版分割リスト (alwaysBelow・neverBelowAchieved・
+  conditionalCandidates) との集合完全一致 (877 / 795 / 717 形式の
+  全リスト比較)** で窓内不変を検証
+  (prescan40/38/36.json は achieved 分割リストを含むため計数より強い)。
 - 宇宙 below 分類は atlas (K2728) とは独立の BigInt 再計算で、
-  計数が atlas k=20/21/22/24/25 行の記載と一致することで相互検証済み。
-- 決定性: gapforms21x/20x.js は各 2 回実行で byte 一致 (出版 JSON は
+  計数が atlas k=19/20/21/22/24/25 行の記載と一致することで相互検証済み。
+- 決定性: gapforms21x/20x/19x.js は各 2 回実行で byte 一致 (出版 JSON は
   run-1)。
 
 ## エピステミック状態
 
-[COMPUTED] (k=20/21/22/23/24/25 有限)。パラメトリック族の全称化は
-[CONJECTURED] (6 点一致・うち k=21/20 は下向き out-of-sample で
-全予測的中)。k ≤ 19 と k ≥ 26 は未測定。11×11 空盤 UNKNOWN
+[COMPUTED] (k=19/20/21/22/23/24/25 有限)。パラメトリック族の全称化は
+[CONJECTURED] (7 点一致・うち k=21/20/19 は下向き out-of-sample で
+全予測的中)。k ≤ 18 と k ≥ 26 は未測定。11×11 空盤 UNKNOWN
 (不変)。verdicts 不消費。
 check.py/build.py 未実施 (repo checkout なし・慣例開示)。
