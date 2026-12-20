@@ -55,23 +55,31 @@ class, machine-checked at staging). Mean legal ~96.2 (min 84, max
   foreground slices with a wall budget; checkpoint commits pushed
   every few keys. Partial completion is publishable as-is.
 
-## Status (IN PROGRESS - checkpoint 2: 8/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 3: 16/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket: PASS at staging into
   `output/raw/raw-k18cal-gate.txt` / `raw-k18cal-third.txt` (both
   pins node-exact: gate 2 passes `88,0,15000000,2,2794769`, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- 8 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 8
+- 16 keys measured, all LOSS(2) two-impl @15M cap (verdict CSV 16
   rows, 0 gate==third mismatches, 0 pair mismatches;
   machine-generated from the verdict CSV):
   222945 gate 4/4 @2727259 / third pair-identical @3114049;
+  416392 gate 4/4 @3903475 / third pair-identical @4555793;
+  420732 gate 4/4 @5591452 / third pair-identical @6544680;
+  425076 gate 4/4 @5049163 / third pair-identical @5880142;
+  429289 gate 4/4 @3651227 / third pair-identical @4238137;
+  436995 gate 4/4 @3214854 / third pair-identical @3705083;
+  440589 gate 4/4 @4988496 / third pair-identical @5794154;
+  443975 gate 4/4 @6799520 / third pair-identical @7958971;
   461620 gate 4/4 @4818118 / third pair-identical @5645006;
   461621 gate 4/4 @3284684 / third pair-identical @3793696;
   461622 gate 4/4 @6557416 / third pair-identical @7760159;
   461627 gate 4/4 @4923968 / third pair-identical @5766573;
   461631 gate 4/4 @5750752 / third pair-identical @6685179;
   461632 gate 4/4 @5298469 / third pair-identical @6191341;
+  461633 gate 4/4 @2765395 / third pair-identical @3173346;
   461634 gate 4/4 @4851725 / third pair-identical @5694083;
-- 0 WIN children so far. Next unmeasured key: 461633 per
+- 0 WIN children so far. Next unmeasured key: 447323 per
   keys-13397.txt priority order. Claim continues (no re-claim
-  needed); resume from published raw state.
+  needed); resume from published raw state. 41 keys remain.
