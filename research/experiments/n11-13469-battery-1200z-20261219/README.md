@@ -47,7 +47,7 @@ Claim pushed before the battery:
   from the published 1030z 7397 kit (6c49e0dd) lineage, sha-verified
   in-session before any measurement (byte-exact).
 
-## Status (IN PROGRESS - checkpoint 2: 7/57 banked, all LOSS(2) two-impl)
+## Status (IN PROGRESS - checkpoint 3: 11/57 banked, all LOSS(2) two-impl)
 
 - k18cal START bracket (1200z): PASS (gate 2 passes node-exact
   `88,0,15000000,2,2794769`; third
@@ -68,14 +68,19 @@ Claim pushed before the battery:
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
   Engines staged verbatim from this kit, sha pins re-verified
   fail-closed.
-- 7/57 keys measured, all LOSS(2) two-impl (verdict CSV 7 rows,
-  0 gate==third mismatches, 0 pair mismatches; all resolved @15M cap).
-  New this checkpoint: 425213 gate 4/4 @2,289,603 / third
-  pair-identical @2,611,309; 429427 gate 4/4 @4,554,669 / third
-  pair-identical @5,239,039.
-- 433351 mid-key at slice kill (gate 4/4 LOSS(2) @4,063,458 + third A
-  LOSS(2) @4,707,177 published; third B pending; resume-safe, no done
-  marker yet).
+- 11/57 keys measured, all LOSS(2) two-impl (verdict CSV 11 rows,
+  0 gate==third mismatches, 0 pair mismatches). New since checkpoint 1:
+  433351 gate 4/4 @4,063,458 / third pair-identical @4,707,177;
+  437138 gate 4/4 @4,992,172 / third pair-identical
+  @5,858,600;
+  440709 gate 4/4 @12,990,280 / third A/B INDET at 15M cap
+  -> mechanized A30/B30 escalation @30M pair-identical LOSS(2)
+  @15,211,885 (third_cap=30000000, the battery's first
+  third-INDET-at-gate-cap escalation); 444113 gate 4/4
+  @4,858,387 / third pair-identical
+  @5,587,746.
+- 447465 mid-key at slice kill (gate pp1 published; resume-safe, no
+  done marker yet).
 - Battery continues in foreground slices (resume-safe: per-key done
   markers + append-only raw transcripts; every-checkpoint
   publication).
