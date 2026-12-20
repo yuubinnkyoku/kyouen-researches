@@ -66,7 +66,11 @@ on this host (`output/raw/raw-k18cal-gate.txt` 2 passes,
 
 ## Status
 
-IN PROGRESS (3/59 banked, ck1: 198857/273896/224746 all LOSS(2) two-impl
-@15M, 0 WIN, 0 INDET escalation, 0 legal mismatch). This README is updated
-at checkpoints; the authoritative raw state is `output/raw/` (append-only)
-+ per-key done markers.
+IN PROGRESS (10/59 banked, ck2: 198857/273896/224746/116008/302619/304567/
+306357 fwd + 248798/243867/238773 rev, all LOSS(2) two-impl @15M, 0 WIN,
+0 INDET escalation, 0 legal mismatch). Since ck2 the battery runs two
+workers (fwd `measure_9478.sh` + reverse-order `measure_9478_rev.sh`,
+keys-9478-rev.txt) sharing the append-only raws (O_APPEND line writes,
+done-marker skip, meet-in-the-middle; disclosed at ck2). This README is
+updated at checkpoints; the authoritative raw state is `output/raw/`
+(append-only) + per-key done markers.
