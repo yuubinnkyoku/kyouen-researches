@@ -1,6 +1,6 @@
 # 2026-12-20 0630z claim (task 3): s=10 ep+ universal form-sign scan (formscan) (fast lane s11)
 
-## Status: OPEN
+## Status: CLOSED
 
 ## Scope
 
@@ -30,3 +30,24 @@ box_q0 = +f12+g12 (K2685 QG) との差 h = form - box_q0 の開窓
 
 - 0610z task 2 (K2696) の直接の続き。certify (rank exactly 全称化) の
   主要部品。並走: 0700z セッションはこの claim を見たら skip すること。
+## Outcome (2026-12-20 0630z 実行)
+
+CLOSED。K2697 (定理 S10-EP+-FORMSCAN) + kit
+research/experiments/s10epplus-formscan-0630z-20261220 として main 反映。
+
+- 結果: always-below 315 / never-below 46 / conditional-1 ちょうど 2
+  (+2g10 [新発見], -f2+g8) / identical-to-box 1。
+  **計画時期待 (always 22 / never 341) は prescan の below-set
+  (達成値) と形式値の混同に基づく誤りだった**: prescan always 22 は
+  「全 spot で達成かつ box_q0 未満」の形式、formscan always-below 315 は
+  「開窓上で常に box_q0 未満 (達成不問)」の形式。22 ⊆ 315 は一致確認済み。
+- -f2+g8 の bracket・位相は K2696 出版値と完全一致。+2g10 は新交差
+  (無理点、below ⟺ t < 6.0036100798825789…)。
+- 有理一致排除: 363 形式とも開窓内有理根なし、below-somewhere 317 形式
+  50,086 ペアで有理一致 0。
+- 有限突合: 155 spot (Sturm 厳密列挙、prescan b40 と集合一致) ×
+  364 形式 = 56,420 exact 符号一致。決定性 2 回 byte 一致。
+- バグ 5 件を発見・修正 (rnorm 分母符号 [K2695/K2696 再実行無害確認]、
+  inWindowExact の mod 周期性 [Sturm 判定へ置換]、境界根の位置分類
+  [gcd 共因子判定へ]、p09 照合のスケール変換、I20 有理根チェック緩和)。
+  詳細は research/log/2026-12-20-s10epplus-formscan-0630z.md。
