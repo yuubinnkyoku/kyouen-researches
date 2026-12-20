@@ -286,7 +286,7 @@ function main() {
         epMinusCoreFamA: wname === 'epminus'
           ? pred.famACore.every(f => conditional.some(cd => cd.form === f)) : null, // K2718 core law
         epPlusFamENonempty: wname === 'epplus'
-          ? conditional.some(cd => /^\+g\d+\+f26$/.test(cd.form)) : null, // famE (f26 = f_{2K-8} at K=17) ep+ g8 persistence probe
+          ? conditional.some(cd => /^\+g\d+\+f28$/.test(cd.form)) : null, // famE (f28 = f_{2K-8} at K=18) ep+ member turnover probe
         epMinusFamFNonempty: wname === 'epminus'
           ? conditional.some(cd => /^-f6\+g\d+$/.test(cd.form)) : null, // famF persistence probe
         epPlusFamAg4: wname === 'epplus'

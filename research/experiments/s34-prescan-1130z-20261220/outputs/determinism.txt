@@ -26,3 +26,15 @@ xcheck spot correction disclosure: the initial local xcheck34.js used ep+ spot
 inWindow guard (allOK false, spot-not-found) and the spot was replaced with
 237/11 before publication. The published prescan34.js was unaffected (its
 spot picker uses the exact in-script window bounds).
+CORRIGENDUM (1130z task 3, same-day repair): the published first version of
+prescan34.js retained the s32 kit's epPlusFamENonempty probe regex
+(/^\+g\d+\+f26$/, comment "at K=17") because the k=18 edit's replacement
+silently failed (the old string omitted the "conditional.some(cd => "
+prefix of the regex line). Impact: at k=18 the f26 regex matched the famE2
+forms (+g20/+g14/+g16/+g18+f26) present in ep+ conditionals and returned
+true; the corrected f28 regex (f28 = f_{2K-8} at K=18) also returns true
+(famE forms +g26+f28, +g8+f28 present). The JSON field value is unchanged
+under either regex and the probe only feeds the predictionMatch field;
+all numeric results are unchanged. The corrected prescan34.js (sha256
+c39e99f50fdf951455cae68f81dceb93a2f640cf100ad397e08f639e67912c67) was
+re-run and reproduces run1/run2 byte-identically (stripped form).

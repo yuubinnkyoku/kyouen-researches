@@ -41,7 +41,7 @@ relations:
 artifacts:
 - path: research/experiments/s34-prescan-1130z-20261220/prescan34.js
   role: verification-script
-  note: 74 点 C(74,5) 完全列挙・below 分類・2812 形式宇宙での形式同定・交差 bracket・MIN-FAMILY 検証・k-ladder 予測突合 + famE ep+ 追跡メンバー probe・famF 消失 probe・famG watch・コア破維後 famA probe (全 spot モードで 87 spot)
+  note: 74 点 C(74,5) 完全列挙・below 分類・2812 形式宇宙での形式同定・交差 bracket・MIN-FAMILY 検証・k-ladder 予測突合 + famE ep+ 追跡メンバー probe・famF 消失 probe・famG watch・コア破維後 famA probe (全 spot モードで 87 spot)。**CORRIGENDUM (1130z task 3)**: 初版は epPlusFamENonempty probe regex が s32 kit から f26 のまま残存 (k=18 編集時の置換黙失敗)。k=18 では f26 regex が famE2 形式に一致して true・修正 f28 regex でも famE 形式存在で true のため JSON フィールド値は不変・数値結果はすべて不変。修正版 (sha256 c39e99f5…) で再実行し run1 と stripped byte 一致を確認
 - path: research/experiments/s34-prescan-1130z-20261220/xcheck34.js
   role: verification-script
   note: 独立実装 (再帰組合列挙 + model.js box5) による 4 spot 完全再計算・exact 突合 (min 込み・totalSubsets guard)

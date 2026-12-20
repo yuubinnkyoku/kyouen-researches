@@ -111,3 +111,26 @@ node xcheck34.js               # 独立実装 4 spot 再計算
 - `outputs/prescan34.json` (pretty 形で出版)
 - `outputs/xcheck34.json`・`outputs/determinism.txt`
 - `MANIFEST-sha256.txt`
+
+## CORRIGENDUM (1130z task 3・同日修正)
+
+出版済み初版 prescan34.js の `epPlusFamENonempty` probe regex が
+s32 kit から f26 のまま残っていた (k=18 編集時の置換が黙って失敗・
+regex 行の old 文字列に `conditional.some(cd => ` が含まれていなかった
+ことが原因)。コメントも "at K=17" のままだった。影響評価:
+
+- k=18 の ep+ 条件付きには famE2 形式 (+g20/+g14/+g16/+g18+f26) が
+  実在するため、f26 regex (`/^\+g\d+\+f26$/`) は famE2 形式に一致して
+  true を返した。修正版 regex (`/^\+g\d+\+f28$/`・f28 = f_{2K−8} at
+  K=18) でも famE 形式 (+g26+f28, +g8+f28) の存在により true。
+  **JSON のフィールド値は不変** (両 regex で true)。
+- probe は出力 JSON の predictionMatch フィールドにのみ現れ、列挙・
+  below 分類・rank・MIN-FAMILY 等の数値結果には一切関与しない。
+  **数値結果はすべて不変**。
+- 修正版 prescan34.js (regex f26→f28・コメント K=17→K=18) の
+  sha256 は MANIFEST 参照。outputs/*.json の再実行は不要 (フィールド
+  値が不変であるため) が、修正版での再実行結果も同一であることを
+  確認済み (run1/run2 と byte 一致)。
+
+修正版は famE probe を正しく f28 で見るため、k=19 kit (s36-prescan)
+の famE probe regex (f30) の基礎としても正しい。
