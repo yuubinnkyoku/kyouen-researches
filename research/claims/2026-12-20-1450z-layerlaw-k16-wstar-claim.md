@@ -22,7 +22,7 @@ K2734 (companion-crossing・1350z クローズ済み) の次課題 3 点を着�
    (端点零点の companion 3 種のみ生存)。rung 構造からの候補導出は次課題。
 
 成果物: research/experiments/layerlaw-ext-1450z-20261220/ (kit)・
-research/knowledge/items/K2735-layerlaw-ext-series-law.md・
+research/knowledge/items/K2737-layerlaw-ext-series-law.md・
 research/log/2026-12-20-layerlaw-ext-1450z.md。
 
 ## 実行形態 (開示)
@@ -35,5 +35,8 @@ checkout なしのため未実施 (慣例開示)。
 
 - 並走: 1355z s42-prescan (k=22) セッションは本スコープと無関係。
   n11 長期レーン (9330/11905 resume) も無関係 (push 競合時は再試行)。
-- K 番号: K2735 を使用 (push 直前に main で空き再確認)。
+- K 番号: 当初 K2735 として出版したが、14:51Z 出版の K2735-s42-prescan
+  が K2735 を先取していたため、AGENTS.md 再採番ルールにより K2737 へ
+  再採番した (2026-12-20 1548Z・fast lane s11 セッション・item ファイル
+  も K2737-layerlaw-ext-series-law.md へ移動)。
 - 本 claim を見た並走セッションは同一スコープを重複着手しないこと。
