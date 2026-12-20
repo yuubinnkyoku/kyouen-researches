@@ -51,7 +51,7 @@ s=12 (k=7) q0 rank certify (fast lane s11, 0730z)。K2702 (S12-PRESCAN)
    (formscan12m.json は s12-epminus-formscan kit の出力を argv[2] で指定)
 7. `model.js` — model_points/cipow (K2702 kit と verbatim)。
 
-## 結論 (K2705 として出版)
+## 結論 (K2707 として出版・0730z セッション)
 
 任意の有理 spot (既約 A/B・窓内) で:
 
