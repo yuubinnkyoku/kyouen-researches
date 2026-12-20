@@ -93,8 +93,20 @@ disturbs no other class's measurement.
 
 ## Status
 
-IN PROGRESS at publication of this README (kit skeleton + k18cal
-START published together with the claim; env-reset lesson: publish
-before measuring, checkpoint at every natural halt). See
+**COMPLETE 3/58 STOP_AT_WIN.** The third measured key, 941399
+(priority 3, legal 92), fully resolved WIN(1) two-impl: gate 4/4
+fresh-cold node-exact result 1 @30M (nodes 20,037,979; 15M pp1-pp4
+all INDET 15,000,000 -> 30M battery) AND third A/B pair-identical
+WIN(1) @30M (nodes 23,946,512, ttHits 12,805,498, ttOverwrites
+19,752,208). STOP_AT_WIN fired at 14:09:40Z; the k18cal END bracket
+was run manually at halt (known stop-exit gap) and both pins are
+node-exact. The other 2 measured keys (937853, 937084) are LOSS(2)
+two-impl @15M. Verdict CSV: 3 rows, 0 gate==third mismatches, 0 pair
+mismatches, builder deterministic (md5 feb64605da71c8aa4606242b7397d4df
+twice). 55 keys remain unmeasured adoption-pending.
+
+**33072 is a WIN-excluded projection under ifadopted_r6** (WIN child
+941399 found; conditional on measurement adoption, adjudication is
+the chain owner's only; NOT a class-level closure). See
 `research/log/2026-12-20-n11-33072-battery-1355z.md` for the session
 log and the MANIFEST-sha256 for content digests.
