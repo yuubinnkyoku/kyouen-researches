@@ -16,3 +16,8 @@ determinism record — cross-atlas-0930z-20261220 kit (2026-12-20)
 environment: Node v22.23.5 (upgraded sandbox), 2026-12-20 09xx-10xx Z.
 All BigInt exact arithmetic; no floating point in sign decisions (floats
 only for window-edge/relative-position reporting).
+6. survivorcheck.js  KMIN=6 KMAX=13  run1 vs run2: BYTE-EQUAL
+   (outputs/survivorcheck.json vs survivorcheck-run2.json)
+   (also verified separately for KMIN=10 KMAX=13 before the canonical
+   k=6..13 run; a pin-value-per-spot bug in the first version was fixed
+   and disclosed — see K2720 item)

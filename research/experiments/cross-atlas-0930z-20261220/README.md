@@ -37,6 +37,10 @@ CROSS-ATLAS: 鏡像条件付き形式の交差 (cross) の k=5..14 系統的局�
   v2 では「otherPin 測定」として意図的に再取得した。
 - `xcheck22.js` — 独立実装 (再帰組合列挙 + model.js box5) による 4 spot
   完全再計算。
+- `survivorcheck.js` — ピン横断サバイバー法則の検証 (k=6..13 各 1 ep+ spot
+  + 1 ep− spot・C(4K+2,5) 完全列挙)。サバイバー数 4·C(K−2,3)・rung
+  (K−2) 含有グループ全滅・{1,1,K,K} 消滅・middle rungs ∈ 2..K−3・
+  逆方向 0・S± = 2 を全 K で検証。
 - `model.js` — model_points/box5/cipow (既存 kit と verbatim)。
 
 ## 正準実行
@@ -47,6 +51,7 @@ EXTENDED=1 KMIN=6 KMAX=12 node crossatlas.js > outputs/crossatlas-ext.json
 KMIN=6 KMAX=14 node wideprobe.js > outputs/wideprobe.json
 MAXB=20 node prescan22.js > outputs/prescan22-full.json   # otherPin 測定付き
 node xcheck22.js > outputs/xcheck22.json
+KMIN=6 KMAX=13 node survivorcheck.js > outputs/survivorcheck.json
 ```
 
 `outputs/otherpin22.json` は prescan22 v2 実行からの otherPin 部分の
@@ -94,6 +99,18 @@ node xcheck22.js > outputs/xcheck22.json
    - 他の K2717 Notes 登録値 (q0count(ep−) = 4·C(13,3)+2 = 1458・ep+ 2・
      達成値 2k²−5 = 387・MIN-FAMILY ep− = −f24+f28 / ep+ = +g24−g28・
      minCount 4) と整合 (cross 側の追加登録のみ本 kit 由来)。
+
+5. **サバイバー法則 (SURVIVOR-LAW・k=6..13・8 点・K2720)**:
+   ep+ 窓 spot で旧ピン +g2+g_{2K} の達成族は **4·C(K−2,3) 個**
+   (16/40/80/140/224/336/480/660・K=6..13) で、ep− 窓の自族
+   (4·C(K−1,3)+2) から **rung (K−2) を含む全グループと特別
+   poleOne キー {1,1,K,K} を除いた部分族** (middle rungs ∈ 2..K−3):
+   poleOne {1,1,x,K}/{1,a,b,K}・poleNone {1,1,a,b,K}/{1,a,b,c,K}
+   (全グループ size 4・キーは自族の部分集合)。数値 4·C(K−2,3) は
+   Pascal 恒等式 (K−4)+2C(K−4,2)+C(K−4,3) = C(K−2,3) で説明され、
+   K2712 則の poleNone 成分数との同値は偶然ではない。逆方向
+   (ep− 窓での新ピン達成) は全 K で 0。ep+ 窓での自ピン達成は S± の 2。
+   消滅 rung K−2 は MIN-FAMILY (f_{2K}−f_{2K−4}) の相手 rung と一致。
 
 ## 独立複製 (K2716 との一致)
 
