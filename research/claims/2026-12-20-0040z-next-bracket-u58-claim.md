@@ -28,4 +28,25 @@
   are NOT r6 sources, so bracket classes keep their published r6
   unknown counts.
 - **11x11 empty board: UNKNOWN (unchanged).**
-- status: OPEN
+- status: CLOSED
+- result: achieved in full and published as
+  research/experiments/n11-next-bracket-r6-u58-worklist-0040z-20261220/
+  (commits 9d86cbe8/d50beae1/1be471b6/88d88709, 4-part push).
+  (a) Graph rebuilt from the 5 pinned planning sources in a single
+  52 s slice; rebuilt summary matches the published
+  dependency-summary.json exactly (all counts, all 5 source_hashes,
+  parameters, all 20 root rows, graph_bytes_gzip 16,001,318).
+  (b) End-to-end gate: the staged stack reproduced the published u57
+  outputs byte-exact (4/4 files) before extracting u58.
+  (c) u58 worklist extracted: 66 bracket classes (u57 50 + 16 new at
+  exactly 58, ranks 51-66, head 9274@58), 3,695 distinct keys
+  (3,727 pairs), 32 dual-service keys (12 known + 20 new; 5 both-u58
+  pairs, 15 cross-band; dual-hubs 6271/8316/13811 with 4 dual keys
+  each), 923 genuinely new measurement targets (legal mean 97.5),
+  11/11 audits PASS, triple-run byte-identical.
+  (d) Band scans pre-extracted and published under the same frozen r6
+  projection: u59 (94 classes, 28 new, 5,307 keys, 72 dual) and u60
+  (109 classes, 15 new, 6,170 keys, 109 dual), each with its own
+  11/11 audit log, so the u59 band can be consumed without
+  re-staging the graph.
+  Log: research/log/2026-12-20-n11-next-bracket-u58-0040z.md.
