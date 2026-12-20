@@ -84,6 +84,15 @@ From-scratch start; claim pushed before measurement
   ck5 (21:5xZ): +367688/414335/414345/414353/414358/413785/413955 =
   32/59, all LOSS(2) two-impl @15M (gate 4/4 node-exact, third A/B
   pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
+  **Env-reset ~22:05Z (2110z session; disclosed in the claim addendum)**:
+  4 post-ck5 done keys (414103/414206/414280/324816) + 2 in-flight lost
+  locally; 414103/414206 pp1 recovered from the ck5 merged raw; re-run
+  from the published kit started 22:13:17Z. The re-measured keys
+  reproduced the pre-reset values node-exactly (414103 8,780,174 /
+  414206 6,450,393 vs the recovered pp1 rows; cross-reset determinism).
+  ck6 (22:3xZ): +414103/414206/414280/324816/332984/412246 = 38/59,
+  all LOSS(2) two-impl @15M (gate 4/4 node-exact, third A/B
+  pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
