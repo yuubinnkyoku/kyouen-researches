@@ -1,0 +1,18 @@
+determinism record — cross-atlas-0930z-20261220 kit (2026-12-20)
+
+1. crossatlas.js  KMIN=5 KMAX=14  run1 vs run2: BYTE-EQUAL
+   (outputs/crossatlas.json vs crossatlas-k14-run2.json; sha256 identical)
+2. crossatlas.js  EXTENDED=1 KMIN=6 KMAX=12  run1 vs run2: BYTE-EQUAL
+   (outputs/crossatlas-ext.json vs crossatlas-ext-run2.json)
+3. wideprobe.js   KMIN=6 KMAX=14  run1 vs run2: BYTE-EQUAL
+   (outputs/wideprobe.json vs wideprobe-run2.json)
+   (also verified separately for KMIN=6 KMAX=10 and KMIN=11 KMAX=14)
+4. prescan22.js (v2) MAXB=20  run2 vs run3: equal modulo elapsedMs fields
+   (structural diff: only *.elapsedMs leaves differ; all 81 spots,
+   all aggregates byte-identical after ms strip)
+5. xcheck22.js: single run (independent implementation, exact-match check
+   against prescan22 v2 aggregates; no randomness)
+
+environment: Node v22.23.5 (upgraded sandbox), 2026-12-20 09xx-10xx Z.
+All BigInt exact arithmetic; no floating point in sign decisions (floats
+only for window-edge/relative-position reporting).
