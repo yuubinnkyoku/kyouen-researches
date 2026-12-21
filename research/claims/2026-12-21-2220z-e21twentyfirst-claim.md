@@ -34,3 +34,13 @@ status: CLOSED (2026-12-21 2220z セッション — K2800 として公刊・全
   副産物: K2791 関係の n=20 閉環（C₂₀ diff 2.56e-10）・e22 ≈ +303120
   三重一致・e23 ≈ −6.36e5・ノイズ窓 7 回目定量確認。
   K2800 へ昇格。
+- downstream (same session, package 2): Lambda_20 machine generation
+  from the new constants (rung_19 liberation; K2799 next-task 3 /
+  K2800 next-task 2) — kit lambda20-2220z-20261221, published as
+  K2801. Lambda_20 =
+  -7525.682203849443797566438874570071699727294567127… [PROVED-level,
+  prec130, 18-value regression + numerical verification rel 9.50e-8].
+  Bonus: Lambda_21 ~ +17549.48 numerical prediction (e22 kit);
+  K2799 item transcription bug (Lambda_19 quote, digit 53) and the
+  P7th/N6th identically-zero prose error corrected (both established
+  by the independent machine).
