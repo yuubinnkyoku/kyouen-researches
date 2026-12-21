@@ -47,10 +47,10 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (4/59 published at ck1, 0 WIN).**
+- **IN PROGRESS (16/59 published at ck2, 0 WIN).**
 - k18cal START PASS at staging (both pins node-exact on this host:
   gate 2,794,769 x2 passes, third 3,206,199/1,825,665 ttOverwrites=66792).
-- Keys 265118/158684/168519/350122: all LOSS(2) two-impl (gate 4/4
+- Keys 265118/158684/168519/350122/414203/413860/412438/409651/404952/403653/396069/385386/371516/353709/328506/414223 (16): all LOSS(2) two-impl (gate 4/4
   fresh-cold node-exact; third A/B pair-identical; legal probes all match
   expected). 158684 third-INDET-at-15M escalated A30/B30 @30M (both LOSS(2)
   clean, 16,189,049 nodes node-identical).
@@ -65,9 +65,16 @@ From-scratch start; claim pushed before measurement
   single driver - pp3 re-measurement node-identical to the killed runs
   (13,535,354). Lesson: verify the previous driver exited (SLICE_END line
   or /proc scan) before relaunching a slice.
-- Dual-service cross-kit verification pending: 158684 (4270 in flight),
-  168519 (6490 COMPLETE 2/59 STOP_AT_WIN, no prior row), 265118 (7397
-  u57-band kit has no serves_count-2 keys).
+- Dual-service cross-kit verification: **158684 PASS node-exact against the
+  published 4270-kit rows (0045z session, published 02:45:26Z - measured
+  there BEFORE this battery's claim)**: gate 13,535,354 x4 passes, third
+  15M INDET 7,677,307 ttOverwrites=10,805,687, A30/B30 16,189,049 /
+  8,296,590 ttOverwrites=11,994,745 - every pinned field identical across
+  kits/sessions/hosts. 168519 confirmed first measurement (the 6490 kit
+  raw listing has no 168519 rows; only 158676/221610 were measured there).
+  265118: the 7397 u57-band kit staged only serves_count-1 keys, so no
+  prior row exists (its README states all serves_count 1); first
+  measurement here.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
