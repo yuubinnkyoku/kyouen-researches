@@ -50,8 +50,30 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0815z session, started after the 4270 takeover closure
-  work began on the same host).**
-- Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+- **COMPLETE (0815z session, 2026-12-21): 4/59 STOP_AT_WIN.**
+- k18cal START PASS (pins node-exact on this host) and END bracket
+  er1/er2 PASS (see output/raw/raw-k18cal-gate.txt /
+  raw-k18cal-third.txt; all rows pin node-exact).
+- Measured keys (verdict CSV output/costchild-verdict-15151.csv, builder
+  deterministic, md5 03c2188ed4b09672d27d8377e4ce2ecf on both runs):
+  - 508259: LOSS(2) two-impl @15M (gate 4/4 fresh-cold node-exact
+    2,762,760; third A/B pair-identical 3,194,196/1,775,312 clean).
+  - 509066: LOSS(2) two-impl @15M (gate 4/4 node-exact 2,547,978; third
+    A/B pair-identical 2,908,080/1,688,964 clean).
+  - **510070: WIN(1) two-impl @15M — WIN child** (gate 4/4 fresh-cold
+    node-exact 4,330,457 all result=1; third A/B pair-identical WIN
+    5,029,906/2,728,313 clean; legal 88 ok). STOP_FIRST_WIN fired
+    08:32:09Z; the WIN raws are published with this closure commit.
+  - 495595: LOSS(2) two-impl @15M (gate 4/4 node-exact 9,643,700; third
+    A/B pair-identical 11,309,238/5,908,424 clean) — launched seconds
+    before the stop marker was visible to the launcher's per-key check and
+    completed in flight at 08:41:38Z; published as a post-stop in-flight
+    completion (append-only, adoption-pending, disturbs nothing).
+- 0 legal mismatches, 0 gate==third verdict mismatches, 0 pair
+  mismatches, 0 INDET escalations (all keys resolved at the 15M cap).
+- Class 15151 WIN-excluded projection (ifadopted_r6): the class is served
+  by a WIN(1) two-impl cost child, so it drops out of the r6 fail-closed
+  set pending the chain owner's adjudication. Verdicts are NOT consumed;
+  every row is adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
