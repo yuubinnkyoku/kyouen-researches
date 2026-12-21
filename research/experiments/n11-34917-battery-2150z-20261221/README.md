@@ -44,8 +44,24 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (2150z session; k18cal START bracket, measurement launched
-  from priority 1 = 962382).**
+- **COMPLETE 5/59 STOP_AT_WIN (2150z session, closed 22:24:38Z, elapsed 1481s
+  wall).** k18cal START bracket PASS (gate pp1/pp2 node-exact 2794769 @15M,
+  third 3206199/1825665 ttOv=66792, all pins match). Slice1 measured 5 keys
+  in published priority order (962382, 350808, 436402, 528015, 603892) and
+  stopped at the first WIN: key 528015 measured WIN by both engines (gate
+  4/4 result=1 node-exact 6506574; third A/B pair-identical result=1
+  7737930/4007158 ttOv=3543844); stop-first-win marker written at 4/59 with
+  603892 already in flight (it ran to completion: gate 4/4 result=2
+  node-exact 12946385, third INDET at 15M cap escalated to A30/B30 @30M,
+  result=2 pair-identical 15246633/7748062).
+- costchild-verdict-34917.csv: 5 rows, 0 gate-vs-third verdict mismatches,
+  0 pair mismatches (all "identical"). audit-output.txt: 3 PASS; the two
+  flagged rows are the expected terminal signatures (528015 WIN-gate-row /
+  WIN-third-row = the STOP_AT_WIN terminal key; 603892 third-result-vs-gate
+  0-vs-2 = the 30M-escalated key whose 15M third hit runlimit; the audit
+  re-parse does not implement the escalation rule, build_verdict does and
+  resolves it to 2@30M).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+  adjudication is the chain owner's only. The 528015 WIN measurement is
+  adoption-pending, not an adjudicated verdict.
 - 11x11 empty board: UNKNOWN (unchanged).
