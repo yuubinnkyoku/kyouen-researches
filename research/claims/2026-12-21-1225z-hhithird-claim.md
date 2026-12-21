@@ -1,6 +1,6 @@
 # Claim 2026-12-21-1225z — h_hi 三次展開 K_hi(c)・R₂ 閉形式・d2_hi 証明（fast lane）
 
-- **status: CLOSED**
+- **status: OPEN (extension)**
 - **target**: K2778 次課題1・2（research/experiments/hhiclosed-1115z-20261221/PROOF.md §7）。
   T_hi(j, α*j+c) の三次展開 1+G_hi/j+H_hi/j²+K_hi(c)/j³+O(j⁻⁴) の多項式閉形式、
   m_hi·j の j⁻³ 係数 R₂(D, parity) の閉形式、交点方程式 j⁻³ 係数比較による
@@ -26,3 +26,9 @@
   （abs/rel 2 独立推定一致）。
 - kit: research/experiments/hhithird-1225z-20261221/（fetch-back 7/7 byte-exact）。
 - log: research/log/2026-12-21-hhithird-1225z.md。11×11 空盤 UNKNOWN 不変。
+
+## Addendum (extension, same session)
+
+- **target**: K2779 次課題1・2（d3_hi の閉形式 = 四次展開 L_hi(c)・交点方程式 j⁻⁴ 係数比較、R₃ の閉形式 = m_hi·j の j⁻⁴ 係数）。R₃ には T_lo 側四次（L_lo・d3_lo）も必要。
+- 観測値（検証ターゲット）: d3_hi ≈ −1.5193（Newton j=1e4..1e8 で 4 桁安定）・R₃(D=1.697) ≈ −0.75 偶/−0.45 奇（abs/rel 2 独立推定一致・18 census + 12 random-j の dR2·j）。
+- 成果物（予定）: kit research/experiments/hhifourth-1225z-20261221/・K item（K2780 予定・push 直前に再確認）・log・claim CLOSED。
