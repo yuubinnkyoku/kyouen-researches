@@ -61,6 +61,33 @@ From-scratch start; claim pushed before measurement
   node counts to the published 29046 verdict row for the same key
   (different host/session, 2026-12-19). 0 WIN so far,
   STOP_AT_WIN not fired. Verdict CSV published at closure.
+- **env reset ~08:49Z (disclosed)**: the sandbox environment reset
+  mid-battery (remote execution failure) and wiped the local working
+  directory. Zero published measurement lost (ck1 was already pushed and
+  fetch-back verified). Lost locally: the in-flight 507364 measurement
+  beyond its already-published pp1/pp2 gate rows (its legal probe and
+  k18cal-start.done were unpublished), plus the kit scratch. Recovery:
+  kit re-staged from the published blobs (13/13 files sha-verified
+  against the published MANIFEST, engines sha-pin verified), driver
+  resumed at 08:56Z. Post-reset cross-reset determinism checks PASS:
+  507364 pp3/pp4 fresh-cold node-exact 14,607,460 = its pre-reset
+  published pp1/pp2 rows (4/4 node-exact), and the regenerated
+  legal-507364.txt sha256 equals the pre-reset MANIFEST entry
+  (f17f291e...). Reset-recovery k18cal bracket (rr1/rr2 + thirdRR,
+  08:56Z host) PASS, pins node-exact.
+- ck1 MANIFEST gap (disclosed, repaired at ck2): the ck1-published
+  MANIFEST listed three then-unpublished local files
+  (input/gate-507364.csv, output/raw/k18cal-start.done,
+  output/raw/legal-507364.txt). All three are regenerated deterministically
+  by the resume (gate csv by the driver, legal probe byte-identical
+  pre/post reset) and are published at ck2 with a regenerated MANIFEST.
+- ck2 (09:10Z): 3/59 measured, all LOSS(2) two-impl, 0 WIN,
+  STOP_AT_WIN not fired. 507364: gate 4/4 node-exact 14,607,460 @15M
+  (cross-reset), third A/B @15M INDET runlimit:cap pair-identical
+  7,531,384 -> A30/B30 @30M both LOSS(2) node-identical 17,156,000 clean
+  (first third-INDET-at-cap escalation of this battery, mechanized per
+  the 0015z protocol note). 533703: gate 4/4 node-exact 9,736,102,
+  third A/B pair-identical 11,303,068 clean. 0 legal mismatch.
 - Staging note: the first kit push (0e65d841) published this README with a
   UTF-8 encoding corruption of the title em dash (blob db959c7f; the
   base64->atob push route mangles non-ASCII bytes). Repaired by re-push with
