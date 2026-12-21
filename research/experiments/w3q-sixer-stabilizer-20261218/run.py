@@ -774,6 +774,52 @@ def gate_das():
             "q5_N": ex["5"]["N"], "q5_batch2_smooth": d["q5_batch2"]["smooth"]}
 
 
+def gate_f3b_and_trace():
+    """Second F_3 batch and the out-of-sample trace-level exact-formula test (K2911)."""
+    import json
+    with open(os.path.join(OUT, "f3_batch2_test.json"), encoding="utf-8") as fh:
+        f = json.load(fh)
+    with open(os.path.join(OUT, "das_trace_test.json"), encoding="utf-8") as fh:
+        t = json.load(fh)["by_q"]
+    gate("F3B/second_batch_1200_tried_680_smooth",
+         f["batch2"]["tried"] == 1200 and f["batch2"]["smooth"] == 680,
+         f["batch2"])
+    gate("F3B/batch2_15_buckets_21_classes",
+         f["batch2"]["buckets_seen"] == 15 and f["batch2"]["classes_in_seen_buckets"] == 21,
+         f["batch2"])
+    gate("F3B/batch_homogeneity_28.40_df_14",
+         f["homogeneity"]["chi2"] == 28.4 and f["homogeneity"]["df"] == 14,
+         f["homogeneity"])
+    gate("F3B/batch1_residual_not_reproduced_in_batch2",
+         f["batch1_exact"]["p_tv"] == 0.0113 and f["batch2_exact"]["p_tv"] == 0.4087,
+         [f["batch1_exact"]["p_tv"], f["batch2_exact"]["p_tv"]])
+    gate("F3B/combined_1354_exact_tv_0.0222_p_0.924",
+         f["N"] == 1354 and f["exact"]["tv"] == 0.0222 and f["exact"]["p_tv"] == 0.924
+         and f["exact"]["chi2"] == 6.6 and f["exact"]["p_chi2"] == 0.9605,
+         {k: f["exact"][k] for k in ("tv", "chi2", "p_tv", "p_chi2")})
+    gate("F3B/combined_size_proportional_still_rejected",
+         f["proportional"]["tv"] == 0.0816 and f["proportional"]["p_tv"] == 0.0,
+         f["proportional"])
+    gate("TRACEDAS/q7_out_of_sample_exact_consistent",
+         t["7"]["exact"]["tv"] == 0.0497 and t["7"]["exact"]["p_tv"] == 0.126
+         and t["7"]["exact"]["p_chi2"] == 0.244 and t["7"]["N"] == 506,
+         t["7"]["exact"])
+    gate("TRACEDAS/exact_improves_trace_at_q2_and_q4",
+         t["2"]["exact"]["tv"] == 0.043 and t["2"]["exact"]["p_tv"] == 0.122
+         and t["4"]["exact"]["tv"] == 0.0266 and t["4"]["exact"]["p_tv"] == 0.468
+         and t["2"]["exact"]["tv"] < t["2"]["proportional"]["tv"]
+         and t["4"]["exact"]["tv"] < t["4"]["proportional"]["tv"],
+         {"2": [t["2"]["exact"]["tv"], t["2"]["proportional"]["tv"]],
+          "4": [t["4"]["exact"]["tv"], t["4"]["proportional"]["tv"]]})
+    gate("TRACEDAS/q3_trace_remains_borderline",
+         t["3"]["exact"]["p_tv"] == 0.009 and t["3"]["exact"]["p_chi2"] == 0.112,
+         t["3"]["exact"])
+    return {"combined_N": f["N"], "combined_exact_tv": f["exact"]["tv"],
+            "combined_exact_p_tv": f["exact"]["p_tv"],
+            "batch2_smooth": f["batch2"]["smooth"],
+            "q7_exact_tv": t["7"]["exact"]["tv"], "q7_exact_p_tv": t["7"]["exact"]["p_tv"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1281,6 +1327,7 @@ def main():
     lines_out = gate_lines_verification()
     f4b_out = gate_f4b()
     das_out = gate_das()
+    f3b_out = gate_f3b_and_trace()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1335,6 +1382,7 @@ def main():
         "lines_verification": lines_out,
         "f4_second_batch": f4b_out,
         "das_exact": das_out,
+        "f3_second_batch": f3b_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

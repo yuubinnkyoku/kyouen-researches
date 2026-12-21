@@ -1123,6 +1123,14 @@
    "order-8 witness": true
   }
  },
+ "f3_second_batch": {
+  "batch2_smooth": 680,
+  "combined_N": 1354,
+  "combined_exact_p_tv": 0.924,
+  "combined_exact_tv": 0.0222,
+  "q7_exact_p_tv": 0.126,
+  "q7_exact_tv": 0.0497
+ },
  "f3_witness": {
   "class": {
    "cycle_type": "4^6 1^3",
@@ -3311,10 +3319,106 @@
    },
    "gate": "DAS/q5_second_batch_451_of_600_homogeneous",
    "ok": true
+  },
+  {
+   "detail": {
+    "buckets_seen": 15,
+    "classes_in_seen_buckets": 21,
+    "smooth": 680,
+    "tried": 1200
+   },
+   "gate": "F3B/second_batch_1200_tried_680_smooth",
+   "ok": true
+  },
+  {
+   "detail": {
+    "buckets_seen": 15,
+    "classes_in_seen_buckets": 21,
+    "smooth": 680,
+    "tried": 1200
+   },
+   "gate": "F3B/batch2_15_buckets_21_classes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 1354,
+    "Na": 674,
+    "Nb": 680,
+    "chi2": 28.4,
+    "df": 14
+   },
+   "gate": "F3B/batch_homogeneity_28.40_df_14",
+   "ok": true
+  },
+  {
+   "detail": [
+    0.0113,
+    0.4087
+   ],
+   "gate": "F3B/batch1_residual_not_reproduced_in_batch2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 6.6,
+    "p_chi2": 0.9605,
+    "p_tv": 0.924,
+    "tv": 0.0222
+   },
+   "gate": "F3B/combined_1354_exact_tv_0.0222_p_0.924",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 62.5,
+    "df": 18,
+    "p_chi2": 0.0027,
+    "p_tv": 0.0,
+    "tv": 0.0816
+   },
+   "gate": "F3B/combined_size_proportional_still_rejected",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 9.1,
+    "df": 8,
+    "p_chi2": 0.244,
+    "p_tv": 0.126,
+    "tv": 0.0497
+   },
+   "gate": "TRACEDAS/q7_out_of_sample_exact_consistent",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": [
+     0.043,
+     0.0619
+    ],
+    "4": [
+     0.0266,
+     0.0383
+    ]
+   },
+   "gate": "TRACEDAS/exact_improves_trace_at_q2_and_q4",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 12.9,
+    "df": 7,
+    "p_chi2": 0.112,
+    "p_tv": 0.009,
+    "tv": 0.0596
+   },
+   "gate": "TRACEDAS/q3_trace_remains_borderline",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 212,
+ "gates_total": 221,
  "incidence": {
   "collision": [
    {

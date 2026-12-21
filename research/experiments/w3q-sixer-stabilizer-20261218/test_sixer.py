@@ -884,6 +884,50 @@ class DasExactPredictionTests(unittest.TestCase):
         self.assertEqual(self.d["by_q"]["3"]["exact"]["p_chi2"], 0.1623)
 
 
+class F3SecondBatchTests(unittest.TestCase):
+    """Second F_3 batch and the out-of-sample trace-level exact test (K2911)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f3_batch2_test.json"),
+                  encoding="utf-8") as fh:
+            cls.f = json.load(fh)
+        with open(os.path.join(HERE, "output", "das_trace_test.json"),
+                  encoding="utf-8") as fh:
+            cls.t = json.load(fh)["by_q"]
+
+    def test_batch2_1200_tried_680_smooth(self):
+        self.assertEqual(self.f["batch2"]["tried"], 1200)
+        self.assertEqual(self.f["batch2"]["smooth"], 680)
+        self.assertEqual(self.f["batch2"]["buckets_seen"], 15)
+
+    def test_homogeneity(self):
+        self.assertEqual(self.f["homogeneity"]["chi2"], 28.4)
+        self.assertEqual(self.f["homogeneity"]["df"], 14)
+
+    def test_batch1_residual_does_not_reproduce(self):
+        self.assertEqual(self.f["batch1_exact"]["p_tv"], 0.0113)
+        self.assertEqual(self.f["batch2_exact"]["p_tv"], 0.4087)
+
+    def test_combined_exact_fit(self):
+        self.assertEqual(self.f["N"], 1354)
+        self.assertEqual(self.f["exact"]["tv"], 0.0222)
+        self.assertEqual(self.f["exact"]["p_tv"], 0.924)
+        self.assertEqual(self.f["proportional"]["tv"], 0.0816)
+
+    def test_q7_out_of_sample_trace_consistent(self):
+        self.assertEqual(self.t["7"]["N"], 506)
+        self.assertEqual(self.t["7"]["exact"]["tv"], 0.0497)
+        self.assertEqual(self.t["7"]["exact"]["p_tv"], 0.126)
+        self.assertEqual(self.t["7"]["exact"]["p_chi2"], 0.244)
+
+    def test_exact_improves_trace_at_q2_q4(self):
+        self.assertEqual(self.t["2"]["exact"]["p_tv"], 0.122)
+        self.assertEqual(self.t["4"]["exact"]["p_tv"], 0.468)
+        self.assertLess(self.t["2"]["exact"]["tv"], self.t["2"]["proportional"]["tv"])
+        self.assertLess(self.t["4"]["exact"]["tv"], self.t["4"]["proportional"]["tv"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
