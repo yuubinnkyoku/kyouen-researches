@@ -37,6 +37,12 @@ artifacts:
 - path: research/experiments/cmax-reduction-0140z-20261221/outputs/cmax-results.txt
   role: verification-output
   note: 最終実行の出力（決定的・md5 67c5daca97ae4828235a9836baf1e32f・census反例 j=31,36,41,46,51,56,57 と GLOBAL-OK 4j を含む）
+- path: research/experiments/cmax-reduction-0140z-20261221/asym.js
+  role: verification-script
+  note: 追補 LIMIT-LAW 用。mode 0: α* 閉形式+収束表 / 1: e(j) 非有界ドリフト / 2: gap分布+census誤差増大（決定的・2回実行 byte 一致）
+- path: research/experiments/cmax-reduction-0140z-20261221/outputs/asym-results.txt
+  role: verification-output
+  note: 追補の最終実行出力（決定的・md5 2362183c6e597db8dad08c02870969d4）
 ---
 
 ## 概要
@@ -139,6 +145,10 @@ K2755 LIFE-REDUCTION は k > k_off(j,2) を前提としており、本 item の�
 - CROSSING-REDUCTION: 下界側 PROVED の骨格（cover 条件は j ≤ 60 数値検証）・
   上界側上界 PROVED・大域等値 COMPUTED（j ≤ 60, k ≤ 700 + 4j 全生存窓）。
 - census 反例: COMPUTED（j ≤ 60 で確定・反例は有限検証で十分）。
+- LIMIT-LAW（α\* 収束・出生=最大の漸近的縮退）: PROVED（単調性+一様収束・初等）
+  + 数値確認 j ≤ 3200。
+- e(j) 非有界ドリフト: PROVED（LIMIT-LAW の系）+ COMPUTED（j ≤ 300）。
+- gap K_lo′−K_hi ∈ {0,1}: COMPUTED（j ≤ 400）。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。Lean 形式化未実施。
 
@@ -151,3 +161,36 @@ K2755 LIFE-REDUCTION は k > k_off(j,2) を前提としており、本 item の�
    k_birth = K_hi の生側の全称化。
 3. K2755 との統合: 出生帯 [K_hi, k_off(j,2)) の条件付きの完全記述と
    生涯窓 [K_hi, k_death] の両端の一般則。
+
+## 追補（2026-12-21 0140z 第4成果・同セッション）: LIMIT-LAW と e(j) の非有界ドリフト
+
+次課題2 が LIMIT-LAW で解けた。**e(j) に周期規則はなく、非有界の線形ドリフトだった**
+（本体 §6 の「e ∈ {−1,0,1}」も j ≤ 60 のフィットに過ぎなかった）。
+
+**LIMIT-LAW** [PROVED・全称漸近]: k = αj で T_lo → F(t)・T_hi → F(t)
+（**同一の極限関数**・t = π/(4α)・
+F(t) = (√2/2)(1+2(cos t+sin t)sin t) = (√2/2)(2+sin2t−cos2t)・一様収束）。
+F′(t) = √2(cos2t+sin2t) > 0（t ∈ [0, π/4]）で F(0) = √2/2 < 1 < F(π/4) = 3√2/2
+より F(t\*) = 1 の解は唯一:
+
+    t* = (π/4 + asin(1−√2))/2 ≈ 0.179159789
+    α* = π/(4t*) ≈ 4.383785949
+
+T_lo・T_hi の厳密単調性（本体 §1）+ 挟みうちで
+**K_hi(j)/j → α\* かつ K_lo′(j)/j → α\***（出生と最大が漸近的に同一点に縮退）。
+数値: j=3200 で K_hi/j = 4.385625・K_lo′/j = 4.385937（単調収束・
+K_hi−α\*j ≈ 5.9・K_lo′−α\*j ≈ 6.9 は O(1)）。
+
+**系（e(j) 非有界）** [PROVED（LIMIT-LAW の系）+ COMPUTED]:
+e(j) = K_lo′−(4j+7+2⌊(j−1)/5⌋) ≈ (α\*−4.4)j+O(1)（傾き −0.016214・
+−1 低下 per ≈ 61.7j）で線形に −∞ へ。e=−2 初出 j=91・−3 は 156・−4 は 216・
+−5 は 281（ステップ 60-65 が予測 61.67 と一致）。**census 式
+c_max = 2j+3+⌊(j−1)/5⌋ の誤差は (α\*/2−2.2)j ≈ −0.0081j で線形・非有界に増大**
+（j=400 で誤差 −3・予測 −3.2）。「7 点の反例」ではなく漸近的不正。
+
+**gap** [COMPUTED j=1..400]: K_lo′−K_hi ∈ {0,1}（分布 {0: 118, 1: 282}）。
+T_lo−T_hi = O(1/k)（K2754）と同一 F 収束から O(1) gap は自然。
+
+**残る次課題（更新）**: (1) の (a)(b) は不変。第2次定数の決定
+（K_lo′−α\*j ≈ 6.9 の O(1) 有界性の証明と閉形式・摂動展開の次項）。
+gap ∈ {0,1} の全称化。

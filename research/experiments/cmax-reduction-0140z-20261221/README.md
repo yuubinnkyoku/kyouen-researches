@@ -43,10 +43,40 @@ node cmax.js 4 60
 node cmax.js 5 20,25,30,35
 ```
 
+## 追補（同セッション・第4成果）: LIMIT-LAW と e(j) の非有界ドリフト
+
+census 反例の追究（e(j) の規則）から漸近が完全に解けた:
+
+1. **LIMIT-LAW** [PROVED・全称漸近]: **K_hi(j)/j → α\* かつ K_lo′(j)/j → α\***（出生と最大が漸近的に同一点！）。
+   - 極限関数: k = αj で T_lo → F(t)・T_hi → F(t)（**同一の F**）・t = π/(4α)・
+     F(t) = (√2/2)(1+2(cos t+sin t)sin t) = (√2/2)(2+sin2t−cos2t)。
+   - F(t\*) = 1 ⟺ √2sin(2t\*−π/4) = √2−2 ⟺ **t\* = (π/4+asin(1−√2))/2 ≈ 0.179159789**・
+     **α\* = π/(4t\*) ≈ 4.383785949**（F は [0, π/4] で厳密増加・解の一意性）。
+   - 証明: T_lo・T_hi の k についての厳密単調性（本kit §1 PROVED）+ 一様収束
+     （初等）で挟みうち。数値: j=3200 で K_hi/j = 4.385625・K_lo′/j = 4.385937
+     （単調に α\* へ収束・K_lo′−α\*j ≈ 6.9・K_hi−α\*j ≈ 5.9 は O(1)）。
+2. **e(j) は非有界** [PROVED（LIMIT-LAW の系）+ COMPUTED]: 本体 §6 の
+   「e ∈ {−1,0,1}」（j ≤ 60 で観測）も小範囲フィットだった。
+   e(j) = K_lo′−(4j+7+2⌊(j−1)/5⌋) ≈ (α\*−4.4)j+O(1)（傾き −0.016214・
+   −1 低下 per ≈ 61.7j）で線形に −∞ へドリフト。
+   e=−2 初出 j=91・−3 は j=156・−4 は j=216・−5 は j=281（予測 61.7m と
+   ステップ 60-65 で一致）。**census 式 c_max = 2j+3+⌊(j−1)/5⌋ の誤差は
+   (α\*/2−2.2)j ≈ −0.0081j で線形・非有界に増大**（「7点の反例」ではなく
+   漸近的に不正）。
+3. **gap K_lo′−K_hi ∈ {0,1}** [COMPUTED j=1..400]: 分布 {0: 118, 1: 282}。
+   両交点が漸近的に一致（同一 F・T_lo > T_hi（K2754）の差 O(1/k) と整合）。
+
+追加ファイル: `asym.js`（mode 0: α\* 閉形式+収束表 / 1: e(j) ドリフト / 2:
+gap分布+census誤差増大）・`outputs/asym-results.txt`
+（決定性検証済み byte-identical・md5 2362183c6e597db8dad08c02870969d4）。
+
 ## エピステミック状態
 
 - WINDOW-HOLE・中心跨ぎ・DEAD-BELOW・HOLE-EMPTY・単調性: PROVED（手証明、PROOF.md）
 - BIRTH: 死側 PROVED・生側 COMPUTED（j≤60）+ 機構
 - CROSSING-REDUCTION: 下界側 PROVED・上界側上界 PROVED・大域等値 COMPUTED（j≤60, k≤700 + 4j の全生存窓）
 - census 修正: COMPUTED（反例は有限検証で確定、j≤60）
+- LIMIT-LAW（α\* 収束）: PROVED（単調性+一様収束・初等）+ 数値確認 j≤3200
+- e(j) 非有界ドリフト: PROVED（LIMIT-LAW の系）+ COMPUTED（j≤300）
+- gap ∈ {0,1}: COMPUTED（j≤400）
 - Lean 形式化未実施・check.py/build.py 未実施（repo checkout なし・慣例開示）
