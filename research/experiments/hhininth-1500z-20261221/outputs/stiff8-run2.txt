@@ -1,0 +1,65 @@
+stiff8.py - certified sup constant L_8 = sup|R_8(D,parity)|, D in [c0-chi0, c0-chi0+1] = [1.697373, 2.697373]
+
+=== mode A: R8 D-polynomial assembly vs R8_closed ===
+  R8 even: deg=9 max|poly-closed| = 4.00E-70 max|W8poly-W8closed| = 4.00E-70 OK
+  R8 odd : deg=9 max|poly-closed| = 3.00E-70 max|W8poly-W8closed| = 1.00E-70 OK
+  R8 even(1.6974) = +21.514329 vs published 21.5143 OK
+  R8 odd (1.6974) = +10.529304 vs published 10.5293 OK
+  R8 even(2.6974) = +48.945679 vs published 48.9457 OK
+  R8 odd (2.6974) = +25.721483 vs published 25.7215 OK
+  R8 odd (2.0000) = +13.543077 vs published 13.5431 OK
+  R8 even(2.5500) = +43.159392 vs published 43.1594 OK
+  modeA: ALL OK
+
+=== mode B: R_9 estimates (HP pipeline, residual * j) ===
+  j=      375 even frac=0.9984 R9_est=-43.197
+  j=     5013 even frac=0.9999 R9_est=-43.361
+  j=    52404 even frac=1.0000 R9_est=-43.375
+  j=  2781506 odd  frac=1.0000 R9_est=-20.792
+  j=  1156027 odd  frac=1.0000 R9_est=-20.792
+  j=   958766 odd  frac=1.0000 R9_est=-20.792
+  ... (30 events)
+  R9_est range: [-89.320, -20.791] (bounded -> O(j^-9) remainder confirmed empirically;
+  large-j estimates are R9(frac) observations, all negative)
+
+=== mode C: certified sup L_8 (Sturm isolation, exact rationals) ===
+  L_8 even = [48.945679023491227714619755067753, 48.945679023491227714619755067753] width=0.000000 at D*=2.697373051497
+  L_8 odd  = [25.721482721571135275725676690291, 25.721482721571135275725676690291] width=0.000000 at D*=2.697373051497
+  L_8 = [48.945679023491227714619755067753, 48.945679023491227714619755067753]
+  L_7 re-certified = 23.787421767856710689265160770003 (K2785 published 23.787421767856710689265160770003)
+  L_6 re-certified = 11.627219690853996541797903947964 (K2784 published 11.627219690853996541797903947964)
+  Sturm root counts on [D_min, D_max] (sign definiteness):
+    R_6 even: 0 real roots, grid min|R_6| = 5.4270 -> positive on domain OK
+    R_6 odd : 0 real roots, grid min|R_6| = 2.8040 -> positive on domain OK
+    R_7 even: 0 real roots, grid min|R_7| = 10.7555 -> negative on domain OK
+    R_7 odd : 0 real roots, grid min|R_7| = 5.3944 -> negative on domain OK
+    R_8 even: 0 real roots, grid min|R_8| = 21.5143 -> positive on domain OK
+    R_8 odd : 0 real roots, grid min|R_8| = 10.5293 -> positive on domain OK
+  (sign alternation R_6>0, R_7<0, R_8>0 certified on the full
+   domain, both parities; min|R_k| = O(1) >> coeff error 1e-60)
+  grid cross-check (20001 pts, must lie within certified bracket):
+    R8 even: grid max 48.945679023 at D=2.697373 OK
+    R8 odd : grid max 25.721482722 at D=2.697373 OK
+  modeC: ALL OK
+
+=== mode D: assembled 8-term inequality ===
+  m_hi*j >= C_step*D - L1/j - L2/j^2 - L3/j^3 - L4/j^4 - L5/j^5 - L6/j^6 - L7/j^7 - L8/j^8 - K9/j^9
+  (pointwise in D; L_k uniform over D in domain, both parities;
+   sup ladder L_1..L_8 now COMPLETE; K_9 open)
+  (L1..L5 taken from K2783 certified values; L6/L7/L8 certified
+   from the stiff6/7/8 polynomials)
+    L_1 = 377.54982169019196081590455685
+    L_2 = 727.27217292094267068211032445
+    L_3 = 1427.39801489888080363128697245
+    L_4 = 2842.31662541511978860600386334
+    L_5 = 5723.52241302364918643125817354
+    L_6 = 11.62721969085399654179790395
+    L_7 = 23.78742176785671068926516077
+    L_8 = 48.94567902349122771461975507
+  C_step*D_min = 0.126277406702716650674230025033129813544616385032003879707252591623848333
+  j >= 375: C_step*D_min - sum L_k/j^k = -0.885721043  -> allows K9 <= -1.299e+23
+  j >= 5013: C_step*D_min - sum L_k/j^k = 0.050934308  -> allows K9 <= 1.018e+32
+  j >= 1000000: C_step*D_min - sum L_k/j^k = 0.125899856  -> allows K9 <= 1.259e+53
+  empirical |R9| <= 89.32 on 30 events (K9 candidate scale)
+
+ALL MODES: ALL OK
