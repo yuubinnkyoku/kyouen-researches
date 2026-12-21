@@ -42,13 +42,33 @@ From-scratch start; claim pushed before measurement
   rule from the 3502 closure (consumes an A60/B60 pair only when the 30M
   pair is INDET; third_cap=60000000).
 - Publication policy (env-reset lessons): publish per-key raws at every key
-  completion / small batch, and publish a WIN child's raws immediately at
-  the stop marker before any supplementary measurement.
+  completion / small batch, and publish a WIN child's raws immediately at the
+  stop marker before any supplementary measurement.
 
 ## Status
 
-- **IN PROGRESS (0815z session, fourth task; both host cores free after the
-  4270/15151/21286 closures).**
+- **COMPLETE (59/59, 2026-12-21). Closure chain: 0815z from-scratch claim
+  (env reset ~09:17Z, recovered) -> 1120z resume takeover (env reset
+  ~12:05Z, recovered, ck13..ck20 49/59) -> 1415z resume takeover (stall
+  since ck20 13:07:21Z; ck21..ck24 + closure, claims 69a0cf32 /
+  886a6e68 / 0a5284b0 / 53c7b654 / 5461b059).**
+- Final audit (1415z host, from the published per-key raws): 59/59 done
+  markers; every key gate 4/4 fresh-cold node-exact @15M, all result=2
+  (58 keys resolved at 15M; 668726 gate 13,772,170 LOSS(2) @15M with third
+  A/B INDET runlimit:cap @15M -> A30/B30 @30M clean LOSS(2) node-identical
+  16,205,789/8,387,926, the battery's only escalation); third A/B
+  pair-identical on all fields except tag/wallS for all 59; legal
+  derived==expected 59/59; 0 WIN rows anywhere; STOP_AT_WIN never fired.
+- gate node sum 290,742,950 (min 2,087,541 = 404470 / med 4,104,132 / max
+  13,772,170 = 668726). Verdict CSV 59 rows (CRLF), 0 gate==third
+  verdict mismatches, 0 pair mismatches, builder deterministic
+  (md5 4ef6d42e8a1d651f802e9d43384a86f6 twice).
+- k18cal bracket chain: START (0815z) + reset-recovery brackets by the
+  0815z/1120z sessions (7 published brackets) + rr1 (1415z reset-recovery)
+  + er1 (1415z END) = 9 brackets, 18 gate rows / 9 third rows, all pins
+  node-exact (gate 2,794,769 result=2 on all 18 rows; third
+  3,206,199/1,825,665 ttOverwrites=66,792 on all 9 rows).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+  adjudication is the chain owner's only. With 0 WIN children, class 27514
+  is a free-closure candidate under ifadopted_r6 (projection only).
 - 11x11 empty board: UNKNOWN (unchanged).
