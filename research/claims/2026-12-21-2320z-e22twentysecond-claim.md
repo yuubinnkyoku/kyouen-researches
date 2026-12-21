@@ -1,35 +1,50 @@
-# claim 2026-12-21 2320z — e22twentysecond (fast lane) STAKED
+# claim 2026-12-21 2320z — e22twentysecond (fast lane) CLOSED
 
-status: STAKED (2026-12-21T23:20Z・着手宣言。完了時に CLOSED へ更新)
+status: CLOSED (2026-12-21T2320Z 完了・K2802/K2803 として昇格)
 
 - session: fast lane 2320z (2026-12-21)
 - task: K2800 次課題1 — 二十二次交差定数 e22 の閉形式（j⁻²² 方程式）
-- prior observations: e22 ≈ +303120 [COMPUTED・K2800 三重一致:
-  (i) H′ルート予言 (C₂₁−H′e21)/G′ = +303116.87（C₂₁ 抽出 −38460.94@3e5）,
-  (ii) Newton e22_j 収束 +303119.43@3e5, (iii) prec62 j=1e2 Newton
-  テール ~+3.0e5]・drift 則外挿 e22/e21 ≈ −2.092
-- smoke test (this session, prec62): e22 = +303121.5471879022017015486792…
-  — 三重一致の閉形式確定（Newton 3e5 値との差 +2.1 は e23/j ≈ −2.1 と
-  定量的に整合）。生存表 1001 項 + G′d₂₁ = 1002 = p(22)・機械確認済み。
-- method: e21twentyfirst.py (K2800・34.6KB・contents API 取得可能) を
-  NMAX=22・LSEQ+=EC で拡張した独立実装で n=1..22 の全ラダー
-  (γ, δ, e4..e22) を再構築。壁: (a) 出版済み全定数（K2764..K2800・
-  e21 + 新定数 11 個を含む 50 桁接頭回帰）, (b) n=21 方程式の表示形が
-  dform-e21-final.txt（公刊 111 行）とバイト完全一致, (c) route (b)
-  ordered-tuple Decimal 畳み込み, (d) float64 checker (dbg_a22),
-  (e) prec130 rest 法・Newton e22_j・C₂₂ 抽出・K2791 関係 n=21 閉環
-  (C₂₁ = G′e22 + H′e21 vs K2800 抽出値 −38460.94), (f) 第3の壁
-  D-form 機械逆変換 (dbg_dform22), (g) 決定性 (2回実行 byte-exact)
-- predicted structure: 1001 項 + G′d₂₁ = 1002 = p(22)・新文字 EC
-  （位置22・2文字命名規約第3適用・e21 kit 内で "EC" は識別子として
-  0件・コメント内の英語 "SECOND" に含まれるのみを確認済み）・EB′/EA″/
-  E‴/J⁗/Z⁽⁵⁾/Y⁽⁶⁾/X⁽⁷⁾/W⁽⁸⁾/V⁽⁹⁾/U⁽¹⁰⁾ 初生存（U が最高次導関数に
-  到達・n=22 は U に新導関数を載せる最後の次数）・T⁽¹⁰⁾ 2度目・
-  S⁽¹⁰⁾ 3度目・R⁽⁹⁾ 5度目・Q⁽⁸⁾ 7度目・P⁽⁸⁾ = 0・N⁽⁷⁾ = 0・
-  22 = 2·11 → p1_22/p2_11/p11_2
-- K: K2802 (仮・items 上の空き確認済み・search_code で K2802 参照 0件)
-- outputs: research/experiments/e22twentysecond-2320z-20261221/
-- downstream (same session, package 2 planned): Lambda_21 machine
-  generation (EB′(c0) 解放・K2801 予言 Λ₂₁ ≈ +17549.48 の検証) —
-  K2803 仮・kit lambda21-2320z-20261221
+- **結果: e22 = +303121.54718790220170154867927668378212713743427553…**
+  [PROVED級導出・60桁・prec130 全桁はキット outputs/prec130-e22-values.txt]
+- prior observations はすべて閉形式で確定: K2800 三重一致 +303120
+  と +1.5 一致（Newton 3e5 値との差 +2.12 = e23/j・H′ルートとの
+  差 +4.68 = C₂₁ raw 抽出打ち切り +0.35/|G′| として定量的に説明）。
+  生存表 1001 項 + G′d₂₁ = 1002 = p(22)・機械確認済み。
+- method: e21twentyfirst.py (K2800・34.6KB) を NMAX=22・LSEQ+=EC で
+  拡張した独立実装で n=1..22 の全ラダー (γ, δ, e4..e22) を再構築。
+  壁はすべて ALL PASS: (a) 56 公刊定数回帰 + n=21 D-form バイト完全
+  一致, (b) route (b) ordered-tuple Decimal 畳み込み (1e-57 台),
+  (c) float64 checker (dbg_a22 worst 8.541e-16), (d) prec130 rest 法
+  (Richardson 主ペア 1.0e-8)・Newton e22_j/e23_j・C₂₂ 抽出・K2791
+  関係 n=21 閉環 (C₂₁ = −38461.290213・rel 6.92e-10), (e) 第3の壁
+  D-form 機械逆変換 8989 トークン一致 (dbg_dform22), (f) 決定性
+  (2回実行 byte-exact・MANIFEST で run1/run2 ハッシュ同一)。
+- **T⁽¹¹⁾(c₀) の発見（K2800 散文予想の訂正・修正コミット 85bbcaf9）**:
+  生存則 r ≤ min(p, n−p) は n = 2p で r = p に到達するため、
+  n = 22 = 2·11 で T の真の top 導関数 T⁽¹¹⁾(d₁¹¹/11!) が初生存
+  （D-form 第 66 行・T グループ 56 項 = p(11) の構造的要求）。
+  **一般則: 文字 p の最後の新導関数は n = 2p の top p⁽ᵖ⁾**（U は
+  n=24・EC は n=44）。T⁽¹¹⁾(c₀) = −0.88076363483745639161981721042…
+  は第 12 新定数として prec130・README・PROOF に反映。当初の
+  「U⁽¹⁰⁾ = U の top・n=22 は U に最後の新導関数」散文は誤り
+  （U は 12 次・U⁽¹¹⁾ は n=23・top U⁽¹²⁾ は n=24）として訂正済み。
+- 新定数 12 個: EC(c₀) = −1053.405…・EB′(c₀) = +2269.424…・
+  EA″(c₀) = −3970.315…・E‴(c₀) = +5445.798…・J⁗(c₀) = −5498.551…・
+  Z⁽⁵⁾(c₀) = +3536.867…・Y⁽⁶⁾(c₀) = −688.377…・X⁽⁷⁾(c₀) =
+  −1021.989…・W⁽⁸⁾(c₀) = +980.630…・V⁽⁹⁾(c₀) = −345.693…・
+  U⁽¹⁰⁾(c₀) = +43.766…・T⁽¹¹⁾(c₀) = −0.88076…（prec130 全桁は
+  キット outputs）。
+- 副産物: K2791 関係 n=21 閉環（C₂₁ = −38461.290213）・
+  **e23 ≈ −6.36e5**（三重一致: H′ルート −636159.89・Newton
+  −636165.25@3e5・drift 則 −6.34e5）・C₂₂ = +80610.4・
+  逐次比 e22/e21 = −2.091901（drift −0.0075・則予想 −0.0073）・
+  ノイズ窓の次数構造の 8 回目の定量確認（(1e5,1e6) 死亡）。
+- K: K2802 (items/knowledge に反映) + **K2803 (downstream package 2)**:
+  **Λ₂₁ = +17549.483864911418400364202668653721327298804195489…**
+  [PROVED級・prec130 全桁・K2801 予言 +17549.48 と差 +0.0019 で
+  一致・|Λ₂₁/Λ₂₀| = 2.3319 は予言どおり・数値独立検証 rel
+  8.22e-8・T⁽¹¹⁾ は p=11 の (1¹⁰) 項に必須・bonus Λ₂₂ ≈
+  −40455.27（e23 キットへの定量予言）・rung_20 解放]。
+- outputs: research/experiments/e22twentysecond-2320z-20261221/・
+  research/experiments/lambda21-2320z-20261221/
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費

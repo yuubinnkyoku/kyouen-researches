@@ -48,8 +48,18 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (2315z session; k18cal START bracket, measurement launched
-  from priority order top = 144838).**
+- **COMPLETE 3/58 STOP_AT_WIN (2315z session; closure claim
+  research/claims/2026-12-21-2315z-14620-closure.md).** slice1 ran the
+  published priority order under STOP_AT_WIN=1 and stopped at the first
+  measured WIN: 144838 (prio 1) WIN(1) two-impl @15M, gate 4/4 node-exact
+  11967237, third A/B pair-identical res=1 14229945/7491270 ttOv=10035641
+  clean, STOP_FIRST_WIN 23:31:32Z. In-flight-at-stop key 485358 ran to
+  completion per the 34917 convention. Other measured keys: 484269 LOSS(2)
+  two-impl @15M (12385697, third 14717314/7493206), 485358 LOSS(2) two-impl
+  @15M (7878349, third 9242649/4780842). costchild-verdict-14620.csv: 3
+  rows, 0 mismatches, all pairs identical. k18cal END bracket not run
+  (STOP_AT_WIN terminal; per-key raws + merged raws published instead, same
+  convention as the 32198/34934/34917 STOP_AT_WIN closures).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
