@@ -1,7 +1,7 @@
 
 ---
 id: K2758
-title: "命題 c_max 式の反例と EXCEED-EVENT 還元 [PROVED部+COMPUTED部]: (1) **反例 3件** [PROVED級・60桁区間演算] — K2756 主結果 c_max(j) = ⌈K_lo′/2⌉−1（j ≥ 1）は j=375, 5013, 52404 で反例（いずれも +1 超過）。3件とも K_lo′ = K_hi（gap 0・偶数）で BAD_c 発火: T_lo(j,K_lo′+1) − cos(7u/4) > 0（+2.916749e-8 / +9.467518e-10 / +8.362797e-12）∧ cos(w) − T_hi > 0（+3.35e-4 / +2.52e-5 / +2.41e-6）。witness (375,1651,826)→c=825・(5013,21983,10992)→c=10991・(52404,229735,114868)→c=114867（cForm = 824 / 10990 / 114866）。s_max は3件とも不変。η/s₁ = 0.99839 / 0.99993 / 0.999993。j=375・5013 はメンバー全列挙（全生存窓 k ≤ 445622 / 78,999,944）で超過 witness は k=K_lo′+1 の r* のみと完全確定。j=52404 は witness + tail 3 段ブロック（m ≤ 12・m ≤ 3.4j が PROVED・中間帯は g(k) = k − holeR(k) / holeL(k) の格子検証で COMPUTED-grid）で c_max(52404) = 114867・s_max = sForm と確定。(2) **EXCEED-EVENT 還元** [PROVED] — 超過候補は鏡映中心 (k−1)/2 の近傍整数のみ。最小オフセットは c 側 k* = K_lo′+1（偶）/K_lo′+2（奇）・r* = (k*+1)/2、s 側 k*_s = K_lo′+2（偶）/K_lo′+1（奇）・r_s = k*_s/2、位相は厳密に c 側 (7u/4, w)・s 側 (3u/4, w/2)（有理恒等式）。超過 ⟺ **BAD_c(j)** := [K_lo′ 偶 ∧ T_lo(j,K_lo′+1) > cos(7u/4) ∧ T_hi(j,K_lo′+1) < cos(w)]（c_max = ⌈K_lo′/2⌉）または **BAD_s(j)** := [K_lo′ 奇 ∧ T_lo(j,K_lo′+1) > cos(3u/4) ∧ T_hi(j,K_lo′+1) < cos(w/2)]（s_max = ⌊K_lo′/2⌋+1−j）または tail オフセット m ≥ 2 の明示的位相条件。h_lo 側のみ本物の O(u²) frac near-miss（1−T_lo(K_lo′+1) = s₁−η ∈ [0, s₁)）。h_hi 側は実質常に成立（j ≤ 2×10⁶ 全 j 発火・min margin 6.3e-8）。(3) **step 下界ブロック** [PROVED・全称 j ≥ 1] — dT_lo/du ≥ 3.22（k ≥ K_lo′ ≥ K_hi ≥ 4j+5 の明示的三角評価）⟹ step ≥ 4.10u²（実測 min 5.454）⟹ c 側奇数最小オフセット（m=2）と s 側偶数最小オフセット（m=2）は全称ブロック（係数 2.7 / 14.6 倍）。tail は m ∈ {2..5}（c 側偶）・{3..7}（c 側奇）・m ≤ 12（s 側）が定数チェーンで PROVED、j 依存拡張 m ≲ 3.4j、大 m は漸近マージン √2π(1.2j−1.5)/(4k) > 0（j ≥ 2）でブロック。中間帯は COMPUTED（j ≤ 1000 全生存窓 0 違反）。(4) **修正式** — c_max(j) = ⌈K_lo′/2⌉−1+BAD_c(j)・s_max(j) = ⌊K_lo′/2⌋−j+BAD_s(j)。P(BAD_c h_lo 発火) = O(1/j) ⟹ 反例は対数密度で蓄積（「生成的には真、稠密に偽」・実測経験定数 c ≈ 0.21・3件とも gap=0 位相に密集）。e(j) ドリフト・出生 cover と同じ「小 j フィット」クラス。(5) **COMPUTED** — census j ≤ 1000（メンバー全列挙・全生存窓）: c 超過 1（j=375 のみ）・s 超過 0・出生判定 1000/1000・cover FAIL 0。census1 j=375/5013: 超過 witness は r* のみ。diag j ≤ 1000（O(1) 区間判定・独立実装）: 位相恒等式 1000/1000・PROVED ブロック全正。badscan j ≤ 2×10⁶（BAD_c/BAD_s O(1) 事前判定・K_lo′ 二分探索）: BAD_c 発火 3（375, 5013, 52404）・BAD_s 発火 0（sLo min margin +7.88e-15 at j=1156027・倍精度限界）・window-cover（K2756 (1)(a)・k=K_lo′）不成立 0（min margin 2.59e-8 at j=1999974）。 (6) **sgraze PROVED級格上げ** — j ≤ 2×10⁶ 全域を 40 桁厳密区間演算（倍精度 seed + 境界厳密検証・曖昧判定 0）で全走査: BAD_c 発火はちょうど 3件（375, 5013, 52404）・BAD_s 発火 0・window-cover (1)(a) 成立（min margin 2.594140e-8 at j=1999974）が PROVED級で確定（倍精度の s 側信頼限界 ~1.2×10⁶ を解消）。s 側グレージング j=1156027 は sLo margin = +7.916205e-15 ≫ 誤差 1e-28 で厳密に非発火（同 j は全域 η/s₁ max 0.9999997720・gap=0 構造の s 側現出）。経験定数は 3/ln(2×10⁶) = 0.2068。 (7) **badscan-DD 拡張** [PROVED級] — DD certified スキャン（~106 bit・certified 誤差 ≤ 1e-27・判定閾値 1e-26・UNDECIDED 0）で j ≤ 2×10⁷ に拡張: BAD_c はちょうど 3件のまま・**BAD_s 初反例 j = 2781506**（witness (12193534, 6096767)・s = 3315261 = sForm+1・60桁厳密・s_max 形式の初反例）・window-cover/birth-cover 全域成立・gap ∈ {0,1}・対数則定数の正体 = (w_c+w_s)/2 ≈ 0.39（発火バンド理論・K2759）。"
+title: "命題 c_max 式の反例と EXCEED-EVENT 還元 [PROVED部+COMPUTED部]: (1) **反例 3件** [PROVED級・60桁区間演算] — K2756 主結果 c_max(j) = ⌈K_lo′/2⌉−1（j ≥ 1）は j=375, 5013, 52404 で反例（いずれも +1 超過）。3件とも K_lo′ = K_hi（gap 0・偶数）で BAD_c 発火: T_lo(j,K_lo′+1) − cos(7u/4) > 0（+2.916749e-8 / +9.467518e-10 / +8.362797e-12）∧ cos(w) − T_hi > 0（+3.35e-4 / +2.52e-5 / +2.41e-6）。witness (375,1651,826)→c=825・(5013,21983,10992)→c=10991・(52404,229735,114868)→c=114867（cForm = 824 / 10990 / 114866）。s_max は3件とも不変。η/s₁ = 0.99839 / 0.99993 / 0.999993。j=375・5013 はメンバー全列挙（全生存窓 k ≤ 445622 / 78,999,944）で超過 witness は k=K_lo′+1 の r* のみと完全確定。j=52404 は witness + tail 3 段ブロック（m ≤ 12・m ≤ 3.4j が PROVED・中間帯は g(k) = k − holeR(k) / holeL(k) の格子検証で COMPUTED-grid）で c_max(52404) = 114867・s_max = sForm と確定。(2) **EXCEED-EVENT 還元** [PROVED] — 超過候補は鏡映中心 (k−1)/2 の近傍整数のみ。最小オフセットは c 側 k* = K_lo′+1（偶）/K_lo′+2（奇）・r* = (k*+1)/2、s 側 k*_s = K_lo′+2（偶）/K_lo′+1（奇）・r_s = k*_s/2、位相は厳密に c 側 (7u/4, w)・s 側 (3u/4, w/2)（有理恒等式）。超過 ⟺ **BAD_c(j)** := [K_lo′ 偶 ∧ T_lo(j,K_lo′+1) > cos(7u/4) ∧ T_hi(j,K_lo′+1) < cos(w)]（c_max = ⌈K_lo′/2⌉）または **BAD_s(j)** := [K_lo′ 奇 ∧ T_lo(j,K_lo′+1) > cos(3u/4) ∧ T_hi(j,K_lo′+1) < cos(w/2)]（s_max = ⌊K_lo′/2⌋+1−j）または tail オフセット m ≥ 2 の明示的位相条件。h_lo 側のみ本物の O(u²) frac near-miss（1−T_lo(K_lo′+1) = s₁−η ∈ [0, s₁)）。h_hi 側は実質常に成立（j ≤ 2×10⁶ 全 j 発火・min margin 6.3e-8）。(3) **step 下界ブロック** [PROVED・全称 j ≥ 1] — dT_lo/du ≥ 3.22（k ≥ K_lo′ ≥ K_hi ≥ 4j+5 の明示的三角評価）⟹ step ≥ 4.10u²（実測 min 5.454）⟹ c 側奇数最小オフセット（m=2）と s 側偶数最小オフセット（m=2）は全称ブロック（係数 2.7 / 14.6 倍）。tail は m ∈ {2..5}（c 側偶）・{3..7}（c 側奇）・m ≤ 12（s 側）が定数チェーンで PROVED、j 依存拡張 m ≲ 3.4j、大 m は漸近マージン √2π(1.2j−1.5)/(4k) > 0（j ≥ 2）でブロック。中間帯は COMPUTED（j ≤ 1000 全生存窓 0 違反）。(4) **修正式** — c_max(j) = ⌈K_lo′/2⌉−1+BAD_c(j)・s_max(j) = ⌊K_lo′/2⌋−j+BAD_s(j)。P(BAD_c h_lo 発火) = O(1/j) ⟹ 反例は対数密度で蓄積（「生成的には真、稠密に偽」・実測経験定数 c ≈ 0.21・3件とも gap=0 位相に密集）。e(j) ドリフト・出生 cover と同じ「小 j フィット」クラス。(5) **COMPUTED** — census j ≤ 1000（メンバー全列挙・全生存窓）: c 超過 1（j=375 のみ）・s 超過 0・出生判定 1000/1000・cover FAIL 0。census1 j=375/5013: 超過 witness は r* のみ。diag j ≤ 1000（O(1) 区間判定・独立実装）: 位相恒等式 1000/1000・PROVED ブロック全正。badscan j ≤ 2×10⁶（BAD_c/BAD_s O(1) 事前判定・K_lo′ 二分探索）: BAD_c 発火 3（375, 5013, 52404）・BAD_s 発火 0（sLo min margin +7.88e-15 at j=1156027・倍精度限界）・window-cover（K2756 (1)(a)・k=K_lo′）不成立 0（min margin 2.59e-8 at j=1999974）。 (6) **sgraze PROVED級格上げ** — j ≤ 2×10⁶ 全域を 40 桁厳密区間演算（倍精度 seed + 境界厳密検証・曖昧判定 0）で全走査: BAD_c 発火はちょうど 3件（375, 5013, 52404）・BAD_s 発火 0・window-cover (1)(a) 成立（min margin 2.594140e-8 at j=1999974）が PROVED級で確定（倍精度の s 側信頼限界 ~1.2×10⁶ を解消）。s 側グレージング j=1156027 は sLo margin = +7.916205e-15 ≫ 誤差 1e-28 で厳密に非発火（同 j は全域 η/s₁ max 0.9999997720・gap=0 構造の s 側現出）。経験定数は 3/ln(2×10⁶) = 0.2068。 (7) **badscan-DD 拡張** [PROVED級] — DD certified スキャン（~106 bit・certified 誤差 ≤ 1e-27・判定閾値 1e-26・UNDECIDED 0）で j ≤ 2×10⁷ に拡張: BAD_c はちょうど 3件のまま・**BAD_s 初反例 j = 2781506**（witness (12193534, 6096767)・s = 3315261 = sForm+1・60桁厳密・s_max 形式の初反例）・window-cover/birth-cover 全域成立・gap ∈ {0,1}・対数則定数の正体 = (w_c+w_s)/2 ≈ 0.39（発火バンド理論・K2759）。 (8) **tailpin 格上げ** [PROVED級] — j = 52404 の tail 中間帯（COMPUTED-grid）が 60桁再帰区間被覆+有理数 FAR-LEMMA（単調性不使用）で解消し c_max(52404) = 114867・s_max(52404) = 62463 が PROVED級に確定（K2760・tailpin 0520z）。反例3件（375・5013・52404）+BAD_s1件（2781506）の c_max/s_max がすべて厳密値で完結。"
 kind: proposition
 status: computed
 aliases:
@@ -110,6 +110,9 @@ artifacts:
 - path: research/experiments/cmax-exceed-0300z-20261221/outputs/tailblock.txt
   role: verification-output
   note: tailblock.js 出力（114 j 値・中間帯 c/s 両側ブロック・単調減少違反 0・j=52404 で g_max = 66519 vs target 114867）
+- path: research/experiments/tailpin-0520z-20261221/README.md
+  role: writeup
+  note: 追補6・j=52404 tail 格上げキット（c_max/s_max PROVED級確定・K2760）
 ---
 
 ## 概要
@@ -262,10 +265,34 @@ double-double（~106 bit・certified 誤差 ≤ 1e-27・判定閾値 1e-26・UND
   (w_c+w_s)/2 ≈ 0.39**（パリティ因子 1/2・積分予測 [375, 2×10⁷] 4.24 vs
   観測 4・追補4 の経験定数 0.2068〜0.2379 は小 j の漸近破れによる見かけの低下）。
 
+## 追補6（2026-12-21 0520z・別セッション）: j = 52404 の tail 格上げと c_max/s_max 全確定（K2760）
+
+次課題1の中間帯 COMPUTED-grid が、単調性を要求しない certified 証明で解消された
+（kit: research/experiments/tailpin-0520z-20261221/）。超過条件を
+ε_lo(k) ≥ reqC(k) = 2π(k−C*)/(4k−3)−π/4・ε_lo(k) ≥ reqS(k) = π/4−2πS*/(4k−3)
+（LEMMA 1 の hole 形式・C* = ⌈K_lo′/2⌉+BAD_c・S* = ⌊K_lo′/2⌋+1+BAD_s）に還元し、
+[K_lo′+2, A] を 60 桁再帰区間被覆（j=52404: 27 区間・min certified margin
+1.06e-6）、[A, ∞) を有理数 FAR-LEMMA（δ̂ = 4u+2Yu+(Yu)²・A = 429050・
+π ∈ [333/106, 355/113]・C*−3/4 = 114867.25 vs 2ĉ/π ≤ 114867.244378 の
+0.006 僅差を有理数で決着）で一括ブロック:
+
+- **c_max(52404) = 114867 = cForm+BAD_c・s_max(52404) = 62463 = sForm が
+  PROVED級に確定**（(1) の COMPUTED-grid 中間帯を解消・witness は不変）。
+- 同一手法で j = 2781506（BAD_s・K2759）も c_max = 6096766 = cForm・
+  s_max = 3315261 = sForm+1 が確定（K2760）。**反例3件+BAD_s1件の
+  c_max/s_max がすべて厳密値で完結**（375・5013 はメンバー全列挙で確定済み・
+  52404・2781506 は本キット）。
+- 決定性: 2 回実行 byte 一致（md5 a3cc45f1）・float 交叉検証
+  （tailblock 方式 201 log 点・g 単調減少・マージン 246）PASS。
+- 単調減少の全称命題（次課題1）は本ルートでは不要化したが、一般則としての
+  価値は残る（11×11 枝刈りへの転用可能性）。
+
 ## 次課題
 
 1. TAIL 中間帯ブロックの PROVED 昇格（g(k) = k − holeR(k) と holeL(k) の
    中間帯での単調減少の全称証明・tailblock.js の格子検証が 114 j 値で支持）。
+   ※単調性を要求しない別ルート（60桁区間被覆+有理数 FAR-LEMMA）で
+   j = 52404・2781506 の2点は K2760 で PROVED級確定済み。全称命題としては残る。
 2. ~~BAD_c 発火の j > 2×10⁶ 分布スキャン~~ → **クローズ**: K2759（badscan-DD・
    DD certified）で j ≤ 2×10⁷ を走査・BAD_c は 3件のまま・対数則定数は理論値
    (w_c+w_s)/2 ≈ 0.39 に精密化（発火バンド理論・パリティ因子込み）。

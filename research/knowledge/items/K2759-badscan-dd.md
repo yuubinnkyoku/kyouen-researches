@@ -1,6 +1,6 @@
 ---
 id: K2759
-title: "命題 BAD_c/BAD_s の DD certified 拡張スキャン j ≤ 2×10⁷ と初の s 側反例 [PROVED級+COMPUTED部]: (1) **初の BAD_s 反例 j = 2781506** [PROVED級・60桁区間演算] — K2756 主結果の s 側形式 s_max(j) = ⌊K_lo′/2⌋−j（j ≤ 2×10⁶ 反例なし・K2758）は **j = 2781506 で反例**（+1 超過）。K_lo′ = K_hi = 12193533（gap 0・奇）・witness (k, r) = (12193534, 6096767)・s = 3315261 = sForm+1。h_lo margin T_lo−cos(3u/4) = +8.512e-16・h_hi margin cos(w/2)−T_hi = +4.540e-8（両側厳密・witness 妥当性込み）。η/s₁ = 0.9999999882 は全域新 max。s_max(2781506) の厳密値は tail 中間帯未検証（≥ sForm+1 は witness で完結）。(2) **DD 全域判定 j ≤ 2×10⁷** [PROVED級] — double-double（~106 bit・certified 誤差 ≤ 1e-27 vs 判定閾値 1e-26）で BAD_c/BAD_s/window-cover/birth-cover/gap/η/s₁ を全走査（UNDECIDED 0・CROSS-UNDECIDED 0・決定性 2 回実行結果行 byte 一致）。BAD_c 発火はちょうど {375, 5013, 52404} のまま（新規なし）。window-cover (1)(a) 全域成立（min margin 2.5947e-9 at j=19997561）。birth-cover 全域成立（min margin 1.246e-16 at j=19181152・2e5 の 2.7e-12 から 4 桁タイト化・監視継続）。gap ∈ {0,1}（{0: 6052532, 1: 13947468}・K2756 gap 法則を 2×10⁷ に拡張）。h_hi 側全 j 発火（min margin 6.31e-9）。(3) **発火の Diophantine 構造** [COMPUTED + 一次漸近説明] — 発火 ⟺ frac(α*j+c₀)·j ∈ (γ−w, γ)。新経験定数 **γ ≈ 0.9399**（二次補正 x*(j) = α*j+c₀−γ/j・9 点 j=375…1.7×10⁷ で 0.936→0.940 収束）。窓定数 w_c·j = 0.658（c 側・1−cos(7u/4)/s₁）・w_s = (9/49)w_c = 0.121。c 発火帯 ε·j ∈ (0.282, 0.940)（K_lo′ 偶）・s 発火帯 (0.819, 0.940)（奇）。j ≥ 375 でバンド理論 4/4 完全予測・0 偽陽性（失敗は j ≤ 13 のみ・γ/j 補正が帯幅並み）。倍精度候補ルート（ε < 2/j → 35 候補 → BAD 再判定）が DD スキャンと独立に発火リスト {375, 5013, 52404, 2781506} と near-miss {1156027, 12404542, 4406985} を完全再現（交叉検証）。対数則定数の正体 = (w_c+w_s)/2 ≈ 0.39（パリティ因子 1/2・K_lo′ 偶奇 9999997/10000003）で積分予測 [375, 2×10⁷] 4.24 vs 観測 4（Poisson 一致・小 j で見かけ 0.21〜0.24）。"
+title: "命題 BAD_c/BAD_s の DD certified 拡張スキャン j ≤ 2×10⁷ と初の s 側反例 [PROVED級+COMPUTED部]: (1) **初の BAD_s 反例 j = 2781506** [PROVED級・60桁区間演算] — K2756 主結果の s 側形式 s_max(j) = ⌊K_lo′/2⌋−j（j ≤ 2×10⁶ 反例なし・K2758）は **j = 2781506 で反例**（+1 超過）。K_lo′ = K_hi = 12193533（gap 0・奇）・witness (k, r) = (12193534, 6096767)・s = 3315261 = sForm+1。h_lo margin T_lo−cos(3u/4) = +8.512e-16・h_hi margin cos(w/2)−T_hi = +4.540e-8（両側厳密・witness 妥当性込み）。η/s₁ = 0.9999999882 は全域新 max。s_max(2781506) の厳密値は tail 中間帯未検証（≥ sForm+1 は witness で完結）。(2) **DD 全域判定 j ≤ 2×10⁷** [PROVED級] — double-double（~106 bit・certified 誤差 ≤ 1e-27 vs 判定閾値 1e-26）で BAD_c/BAD_s/window-cover/birth-cover/gap/η/s₁ を全走査（UNDECIDED 0・CROSS-UNDECIDED 0・決定性 2 回実行結果行 byte 一致）。BAD_c 発火はちょうど {375, 5013, 52404} のまま（新規なし）。window-cover (1)(a) 全域成立（min margin 2.5947e-9 at j=19997561）。birth-cover 全域成立（min margin 1.246e-16 at j=19181152・2e5 の 2.7e-12 から 4 桁タイト化・監視継続）。gap ∈ {0,1}（{0: 6052532, 1: 13947468}・K2756 gap 法則を 2×10⁷ に拡張）。h_hi 側全 j 発火（min margin 6.31e-9）。(3) **発火の Diophantine 構造** [COMPUTED + 一次漸近説明] — 発火 ⟺ frac(α*j+c₀)·j ∈ (γ−w, γ)。新経験定数 **γ ≈ 0.9399**（二次補正 x*(j) = α*j+c₀−γ/j・9 点 j=375…1.7×10⁷ で 0.936→0.940 収束）。窓定数 w_c·j = 0.658（c 側・1−cos(7u/4)/s₁）・w_s = (9/49)w_c = 0.121。c 発火帯 ε·j ∈ (0.282, 0.940)（K_lo′ 偶）・s 発火帯 (0.819, 0.940)（奇）。j ≥ 375 でバンド理論 4/4 完全予測・0 偽陽性（失敗は j ≤ 13 のみ・γ/j 補正が帯幅並み）。倍精度候補ルート（ε < 2/j → 35 候補 → BAD 再判定）が DD スキャンと独立に発火リスト {375, 5013, 52404, 2781506} と near-miss {1156027, 12404542, 4406985} を完全再現（交叉検証）。対数則定数の正体 = (w_c+w_s)/2 ≈ 0.39（パリティ因子 1/2・K_lo′ 偶奇 9999997/10000003）で積分予測 [375, 2×10⁷] 4.24 vs 観測 4（Poisson 一致・小 j で見かけ 0.21〜0.24）。 (4) **tail 中間帯 certified 完結** [PROVED級] — 次課題1クローズ: c_max(2781506) = 6096766 = cForm・s_max(2781506) = 3315261 = sForm+1 が 60桁再帰区間被覆+有理数 FAR-LEMMA で全帯確定（K2760・tailpin 0520z）。j = 52404 も c_max = 114867・s_max = 62463 が同手法で PROVED級に格上げされ反例3件+BAD_s1件の c_max/s_max がすべて厳密値で完結。(5) **γ 閉形式** [PROVED級導出] — 次課題2クローズ: γ = H(c₀)/G′(c₀) = −α*H(b₀)/(2τS) = 0.93990088737540…（b₀ = −(10S+√2)/(8S)・S = sin(π/4+2t*)・第三次数定数 δ ≈ −1.286 [COMPUTED]・K2761・gamma-closed 0520z）。"
 kind: proposition
 status: computed
 aliases:
@@ -61,6 +61,12 @@ artifacts:
 - path: research/experiments/badscan-dd-0405z-20261221/outputs/analysis-mode1.txt
   role: analysis-output
   note: 候補 35 件の ε·j 昇順分類（発火 4/4 再現・バンド内外・パリティ・FIRE 判定）
+- path: research/experiments/tailpin-0520z-20261221/README.md
+  role: writeup
+  note: 追補・次課題1の解決キット（c_max/s_max 厳密値確定・K2760）
+- path: research/experiments/gamma-closed-0520z-20261221/README.md
+  role: writeup
+  note: 追補・次課題2の解決キット（γ 閉形式・K2761）
 ---
 
 ## 概要
@@ -120,10 +126,39 @@ j = 2781506 を発見**し、60 桁区間演算で厳密確定した。c 側は�
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。Lean 形式化未実施。
 
+## 追補（2026-12-21 0520z・別セッション）: tail 完結と γ 閉形式（K2760・K2761）
+
+次課題1・2が同一セッションで解決された（kits:
+research/experiments/tailpin-0520z-20261221/・
+research/experiments/gamma-closed-0520z-20261221/）。
+
+- **次課題1クローズ** [PROVED級]: j = 2781506 の tail 中間帯を 60 桁再帰
+  区間被覆（33 区間・min certified margin 2.0e-8）+ 有理数 FAR-LEMMA
+  （δ̂ = 4u+2Yu+(Yu)²・Y = (4j+5)/2・A = 22768940・π ∈ [333/106, 355/113]）で
+  certified 完結。**c_max(2781506) = 6096766 = cForm・
+  s_max(2781506) = 3315261 = sForm+1**。BAD_s 反例が +1 超過で止まることが
+  全帯で確定（c 側は反例でないことも確定）。同一手法で j = 52404 の
+  c_max = 114867・s_max = 62463 も COMPUTED-grid から PROVED級に格上げされ、
+  反例3件+BAD_s1件の c_max/s_max がすべて厳密値で揃った（K2758 追補6）。
+  決定性 2 回実行 byte 一致（md5 a3cc45f1）。
+- **次課題2クローズ** [PROVED級導出]: **γ = H(c₀)/G′(c₀) = −α*H(b₀)/(2τS)
+  = 0.9399008873754018863276660999749214370305777480632493…**
+  （b₀ = −(10S+√2)/(8S)・S = sin(π/4+2t*) = √(2√2−2)・c₀ = 3/4−αb₀ は
+  K2756 追補2 と 2.7e-58 一致）。T_lo(j, αj+c) = F+G(c)/j+H(c)/j²+O(j⁻³) の
+  二次展開から導出（F = 1 が t* を再生）。§4 の9点 float 測定の「非収束」は
+  桁落ちノイズと判明（60 桁 Newton 交点は γ_j = γ−1.286/j で完全収束・
+  第三次数定数 δ ≈ −1.286 [COMPUTED]）。発火バンドの中心定数が閉形式に
+  なり、次課題4 は窓定数 w_c・w_s の閉形式化が残件となった。
+
 ## 次課題
 
-1. j = 2781506 の tail 中間帯格子検証 → s_max 厳密値確定。
-2. γ = 0.9399 の閉形式（二次展開 H(c₀)/G′(c₀)·t*）。
+1. ~~j = 2781506 の tail 中間帯格子検証 → s_max 厳密値確定~~ → **クローズ**:
+   K2760（tailpin 0520z）が 60桁区間被覆+有理数 FAR-LEMMA で全帯確定。
+   c_max(2781506) = 6096766 = cForm・s_max(2781506) = 3315261 = sForm+1。
+   j = 52404 も c_max = 114867・s_max = 62463 が PROVED級に格上げ（K2758 追補6）。
+2. ~~γ = 0.9399 の閉形式（二次展開 H(c₀)/G′(c₀)·t*）~~ → **クローズ**:
+   K2761（gamma-closed 0520z）。γ = H(c₀)/G′(c₀) = −α*H(b₀)/(2τS)
+   = 0.93990088737540…（b₀ = −(10S+√2)/(8S)・第三次数 δ ≈ −1.286 [COMPUTED]）。
 3. スキャン 10⁸ 継続 + birth-cover min margin 監視。
-4. 発火バンドの厳密命題化（剛性不等式）。
+4. 発火バンドの厳密命題化（剛性不等式・γ は K2761 で閉形式化済み・窓定数 w_c・w_s の閉形式化が残件）。
 5. 候補集合の three-gap / inhomogeneous Lagrange spectrum 構造。
