@@ -96,6 +96,49 @@ From-scratch start; claim pushed before measurement
   ck7 (22:5xZ): +412664/413022/413328/413586/860/337952 = 44/59,
   all LOSS(2) two-impl @15M (gate 4/4 node-exact, third A/B
   pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
+- **Takeover (0145z session, 2026-12-21)**: the 2110z session went silent
+  after ck7 (22:54:00Z, ~3.2h); resume claim
+  research/claims/2026-12-21-0145z-12235-resume-claim.md (audit-first
+  re-parse of the 44 published keys all PASS; two discrepancies found by
+  the audit and repaired: 337952 pp4 unpublished -> fresh re-measurement
+  node-exact 6,210,700, cross-session determinism; stale MANIFEST
+  raw-gate entry). ck1 (02:2xZ): 337952 pp4 + k18cal RESUME bracket
+  pin-exact + merged raw rebuild; ck2-ck5 (02:2x-02:38Z):
+  +409302/410690/411283/411809/404457/342630/405581/407640/408533/346929/
+  403069 = 55/59, all LOSS(2) two-impl @15M (gate 4/4 node-exact, third
+  A/B pair-identical, 0 INDET escalation, 0 legal mismatch, 0 WIN).
+  **Env-reset ~02:45Z (0145z session; disclosed in the claim addendum)**:
+  unpublished local state lost (327931 gate pp1-pp4 + third B in flight,
+  4370/227987/119449 unmeasured); the ck5-published state was intact.
+  Kit re-staged from main (all MANIFEST entries sha-verified; merged
+  raw split-back byte-exact).
+  **Publication-gap repair (ck6, 02:5xZ)**: raw-gate-passes.txt had never
+  been pushed by the ck1-ck5 batch publishes (the per-key gate files were
+  published each time, but the merged gate raw on main was still the
+  pre-ck1 175-row state while the MANIFEST claimed the 176-row rebuild).
+  Rebuilt from the sha-verified per-key files: 220 rows, 55 keys x 4/4
+  node-exact, all LOSS(2), 0 WIN; MANIFEST entry repaired. k18cal RESUME2
+  bracket pin-exact (gate 2,794,769 2pass; third 3,206,199/1,825,665
+  ttOverwrites=66,792). Same repair class as the 9478 ck12/ck13
+  gate-raw publication-gap repair (independent finding, both lanes).
+  ck7 (03:0xZ): +327931 = 56/59 - gate 4/4 fresh post-reset node-exact
+  4,401,413; third B fresh 5,082,798 pair-identical with the pre-reset
+  published third A row (cross-reset determinism); merged raws published
+  with in-flight 4370/227987 partials (lane precedent).
+  ck8 (closure, 03:1xZ): +4370/227987/119449 = **59/59 COMPLETE**.
+  Final verification over the full battery: gate 236/236 rows res=2
+  (LOSS), node-exact per key (single distinct node count across the 4
+  fresh-cold passes for every key); third 118/118 rows res=2, A/B
+  pair-identical on all fields except tag and wall clock for every key;
+  0 WIN, 0 INDET escalation (no 30M battery rows), 0 legal mismatch
+  (legal-mismatch.log empty), no stop-first-win marker (no WIN child).
+  k18cal END bracket pin-exact. Verdict CSV
+  output/costchild-verdict-12235.csv: 59 rows, 0 gate==third verdict
+  mismatch, 0 pair mismatch, builder deterministic (2 runs
+  byte-identical, md5 d0f1af7863d3ca6f79d9d0c2075ecb3a).
+  **Projection: class 12235 is a free-closure candidate under ifadopted_r6
+  (all 59 cost children LOSS(2) two-impl, no WIN child). WIN/LOSS
+  adjudication is the chain owner's only.**
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
