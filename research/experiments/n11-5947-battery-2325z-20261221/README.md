@@ -50,9 +50,11 @@ rank 97 = 5947@60.
 
 ## Status
 
-- IN FLIGHT (2325z session). k18cal START bracket and per-key raws are
-  published as they complete; a WIN child's raws are published immediately
-  at the stop marker before any supplementary measurement.
+- YIELDED to the 2345z session (dual stake at 23:44Z; this session's slice
+  killed by the ~23:53Z env reset; see the yield addendum in the claim).
+  Standing published rows: k18cal START bracket (ck0) and key 125464
+  LOSS(2) two-impl @15M (ck1) - cross-battery determinism reference for
+  the 2345z battery. The 2325z session moved to class 6397@60.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).

@@ -36,3 +36,29 @@
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
+
+## Yield addendum (2325z session, 23:56Z)
+
+- A parallel 2345z session staked class 5947 with its own kit
+  (n11-5947-battery-2345z-20261221, claim
+  2026-12-21-2345z-5947-battery-claim.md) at 23:44:32Z, apparently from a
+  claims-listing check that predated this session's 23:27Z stake. Dual
+  stake acknowledged.
+- The 2325z session's slice1 (launched 23:29:59Z, budget=3000 maxpar=2
+  STOP_AT_WIN=1) was killed by the ~23:53Z environment reset together with
+  the local kit staging. Lost in-flight, never published: 119795 (15M gate
+  4/4 INDET, 30M battery b1 res=2 node-exact 26574825, local-only) and
+  131090 (pp1..pp3 res=2, local-only). Both are re-measured fresh by the
+  2345z battery per the lane convention (their done markers were never
+  published).
+- Per the dual-driver avoidance rule the 2325z session yields class 5947 to
+  the live 2345z battery and moves to the next unclaimed queue item (u60
+  rank 98 = 6397@60).
+- Published before the yield and standing: ck0 (k18cal START bracket PASS,
+  gate pp1/pp2 node-exact 2794769 res=2 @15M, third 3206199/1825665
+  ttOv=66792) and ck1 (key 125464 LOSS(2) two-impl @15M, gate 4/4
+  fresh-cold node-exact 12340556, third A/B pair-identical res=2
+  14500618/7485277 clean, legal 98, audit 1/1 PASS). These rows are
+  adoption-pending scratch, usable as a cross-battery determinism
+  reference for the 2345z battery's audit; verdicts NOT consumed.
+- 11x11 empty board: UNKNOWN (unchanged).
