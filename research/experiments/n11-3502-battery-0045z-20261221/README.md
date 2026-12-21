@@ -39,17 +39,19 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0045z session). 5/59 banked at ck2 (~01:20Z).**
+- **IN PROGRESS (0045z session). 7/59 banked at ck3 (~01:33Z).**
 - k18cal START PASS at 00:46:01Z (gate 2 passes node-exact
   `88,0,15000000,2,2794769`, third node-exact
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- Measured keys (5): 121659 LOSS(2) two-impl @15M (gate 4/4 node-exact
+- Measured keys (7): 121659 LOSS(2) two-impl @15M (gate 4/4 node-exact
   5,469,485; third A/B pair-identical 6,439,109), 121660 LOSS(2)
   (6,334,332 / 7,432,617), 121674 LOSS(2) (11,977,896 / 14,256,203,
   heavy key), 121661 LOSS(2) (5,452,042 / 6,382,175), 121672 LOSS(2)
-  (5,485,364 / 6,453,464). 0 WIN, 0 INDET escalation so far, 0 legal
+  (5,485,364 / 6,453,464), 121679 LOSS(2) (8,365,744 / 9,952,410),
+  121667 LOSS(2) (7,875,330 / 9,319,929). 0 WIN so far, 0 legal
   mismatch, 0 gate==third verdict mismatch, 0 third pair mismatch.
-  In flight at ck2: 121666 (gate 4/4 INDET @15M -> 30M battery running).
+  In flight at ck3: 121666 (gate 4/4 INDET @15M -> 30M battery b1..b3
+  all WIN(1) node-exact 25,504,536 so far - potential WIN child).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
