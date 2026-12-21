@@ -1,0 +1,924 @@
+#!/usr/bin/env python3
+# e8eighth.py - closed form of the eighth-order crossing constant e8 in
+#   x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + ... + d7/j^7 + O(j^-8),
+#   gamma_j := -j (x* - alpha* j - c0)
+#            = gamma + delta/j + e4/j^2 + ... + e7/j^5 + e8/j^6 + O(j^-7)
+# (K2766 next-task 1: e8 ~= +17.3258 measured at 10 points by the prec=90
+#  probe; closed form derived and 60-digit verified here.)
+# Extends e7seventh.py (K2766 kit: e7 closed form) to eighth order.
+# Companion: e9probe.py (prec=90) extracts the ninth-order constant e9
+# and validates e8 end-to-end (e9_j constancy).
+#
+# Derivation. Fifth-order expansion of T_lo(j, alpha j + c), uniform on
+# compact c (all remainders explicit Taylor of sin/cos, |eps| = O(1/j)):
+#
+#   T_lo(j, alpha j + c) = F + G(c)/j + H(c)/j^2 + K(c)/j^3 + L(c)/j^4
+#                          + M(c)/j^5 + O(j^-6)
+#
+# with (b = (3-4c)/(4 alpha), tau = t*, A = pi/4+tau, B = tau):
+#   u   = tau/j + tau b/j^2 + tau b^2/j^3 + tau b^3/j^4 + tau b^4/j^5 + O(j^-6)
+#   2u  = r1/j + ... + r5/j^5   r5 = 2 tau b^4
+#   (j+2)u    = tau + p1/j + ... + p5/j^5   p5 = tau(b^5+2b^4)
+#   (2j+1)u/2 = tau + q1/j + ... + q5/j^5   q5 = tau(b^5+b^4/2)
+# and (fifth-order Taylor of sin(x0+eps), cos(2u-pi/4) = (sqrt2/2)(cos2u+sin2u),
+# cos R + sin R = 1 + R - R^2/2 - R^3/6 + R^4/24 + R^5/120 + O(R^6)):
+#   a5 = cA p5 - sA(p1 p4 + p2 p3) - cA(p1^2 p3 + p1 p2^2)/2
+#        + sA p1^3 p2/6 + cA p1^5/120
+#   b5 = cB q5 - sB(q1 q4 + q2 q3) - cB(q1^2 q3 + q1 q2^2)/2
+#        + sB q1^3 q2/6 + cB q1^5/120
+#   cos(2u-pi/4) j^-5 coeff:
+#     (sqrt2/2)(r5 - r1 r4 - r2 r3 - r1^2 r3/2 - r1 r2^2/2 + r1^3 r2/6 + r1^5/120)
+#   M = (sqrt2/2)(r5 - r1 r4 - r2 r3 - r1^2 r3/2 - r1 r2^2/2 + r1^3 r2/6
+#                 + r1^5/120)
+#       + 2 (sA b5 + a1 b4 + a2 b3 + a3 b2 + a4 b1 + a5 sB)
+#
+# Crossing x*(j): T_lo(j, x*) = 1.  With c = c0 + d (G(c0)=0, F=1) and
+# d = d1/j + d2/j^2 + d3/j^3 + d4/j^4 + O(j^-5), using G linear in c (G''=0),
+# H quadratic in c, K cubic in c, L quartic in c, M quintic in c:
+#   0 = G' d/j + (H(c0) + H' d + H'' d^2/2)/j^2
+#       + (K(c0) + K' d + K'' d^2/2 + ...)/j^3
+#       + (L(c0) + L' d + ...)/j^4 + (M(c0) + ...)/j^5 + O(j^-6)
+#   j^-2: G' d1 + H(c0) = 0                    d1 = -gamma      [K2761]
+#   j^-3: G' d2 + H'(c0) d1 + K(c0) = 0        d2 = -delta      [K2762]
+#   j^-4: G' d3 + H'(c0) d2 + H''(c0) d1^2/2 + K'(c0) d1 + L(c0) = 0
+#                                               d3 = -e4        [K2764]
+#   j^-5: G' d4 + H'(c0) d3 + H''(c0) d1 d2 + K'(c0) d2
+#         + K''(c0) d1^2/2 + L'(c0) d1 + M(c0) = 0
+#   => e5 := -d4 = (-H'(c0) e4 + H''(c0) gamma delta - K'(c0) delta
+#                   + K''(c0) gamma^2/2 - L'(c0) gamma + M(c0))/G'(c0)
+#      K''(c0) = K_bb(b0)/alpha^2,  L'(c0) = -L_b(b0)/alpha
+#      (first appearance of K'' and L' in the ladder; H'' d1 d2 is the first
+#       cross-term between two lower-order d's)
+#      G' = -2 tau S/alpha (constant).  All b-derivatives exact via
+#      polynomial coefficient arithmetic (no hand-differentiation).
+#
+# Cross-checks:
+#  (1) M poly path vs the closed-form path at b0 and b0+-1 (2 forms agree);
+#      G/H/K/L two-path regression (e4fourth baseline).
+#  (2) regression against K2764 published 60-digit values:
+#      L(c0), H'(c0), H''(c0), K'(c0), e4.
+#  (3) fifth-order residual (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4
+#      - M/j^5)*j^6 = O(1) at j = 10^4, 10^5, c = c0-2, c0, c0+2
+#      (validates M).
+#  (4) 60-digit Newton crossings x*(j) at j = 52404, 2781506, 12404542,
+#      17216060, 10^8, 10^9 (K2764 set) + the four 10^8-scan candidates
+#      23588138, 31585695, 39583252, 58764405 (K2764 verify1e8 set):
+#      e5_j = (gamma_j-gamma-delta/j-e4/j^2)*j^3 -> e5 closed form
+#      (error ~ e6/j^2), and e6_j = (...)*j^4 reported [COMPUTED].
+#  (5) K2764's recorded e5 ~= -3.1301 (6-point COMPUTED value).
+# Deterministic; run twice, byte-identical.
+from decimal import Decimal, getcontext
+import sys
+
+getcontext().prec = 62
+D = Decimal
+ZERO, ONE = D(0), D(1)
+TOL = D(10) ** -56
+BIG = D(10) ** -50
+
+
+def atan_taylor(x, tol):
+    x = +x
+    term = x
+    s = ZERO
+    n = 0
+    while True:
+        n += 1
+        s = s + term if n % 2 == 1 else s - term
+        nxt = x ** (2 * n + 1) / D(2 * n + 1)
+        if nxt < tol:
+            return s, nxt
+        term = nxt
+
+
+def cos_sin(x, tol):
+    x = +x
+    t = ONE
+    s_cos = ZERO
+    n = 0
+    xx = x * x
+    while True:
+        s_cos += t
+        n += 1
+        t = -t * xx / (D(2 * n - 1) * D(2 * n))
+        if abs(t) < tol and n > 3:
+            if abs(x) < D(2 * n - 3):
+                break
+    t = x
+    s_sin = ZERO
+    n = 0
+    while True:
+        s_sin += t
+        n += 1
+        t = -t * xx / (D(2 * n) * D(2 * n + 1))
+        if abs(t) < tol and n > 3:
+            if abs(x) < D(2 * n - 2):
+                break
+    return s_cos, s_sin, abs(t)
+
+
+a1_, e1_ = atan_taylor(D(1) / 5, TOL / 40)
+a2_, e2_ = atan_taylor(D(1) / 239, TOL / 40)
+PI = 16 * a1_ - 4 * a2_
+PI_ERR = 16 * e1_ + 4 * e2_
+PI4 = PI / 4
+
+SQ2 = D(2).sqrt()
+S = (2 * SQ2 - 2).sqrt()      # sin(pi/4 + 2 t*)
+Cv = SQ2 - 1                 # cos(pi/4 + 2 t*)
+ph_v, ph_e = atan_taylor(Cv / S, TOL / 40)
+PHI = PI / 2 - ph_v
+TAU = (PHI - PI4) / 2
+ALPHA = PI / (4 * TAU)
+A = PI4 + TAU
+B = TAU
+
+cosA, sinA, _ = cos_sin(A, TOL / 20)
+cosB, sinB, _ = cos_sin(B, TOL / 20)
+F = SQ2 / 2 + 2 * sinA * sinB
+
+
+def beta_of(c):
+    return (D(3) - 4 * c) / (4 * ALPHA)
+
+
+# ---------- exact polynomial arithmetic (coeffs[i] = coeff of b^i) ----------
+def padd(*ps):
+    deg = max(len(p) for p in ps)
+    out = [ZERO] * deg
+    for p in ps:
+        for i, ci in enumerate(p):
+            out[i] += ci
+    return out
+
+
+def pmul(p, q):
+    out = [ZERO] * (len(p) + len(q) - 1)
+    for i, ci in enumerate(p):
+        if ci == 0:
+            continue
+        for k, ck in enumerate(q):
+            out[i + k] += ci * ck
+    return out
+
+
+def pscale(p, lam):
+    return [lam * ci for ci in p]
+
+
+def peval(p, b):
+    r = ZERO
+    for ci in reversed(p):
+        r = r * b + ci
+    return r
+
+
+def pderiv(p):
+    return [D(i) * p[i] for i in range(1, len(p))] or [ZERO]
+
+
+def const(x):
+    return [D(x)]
+
+
+VAR = [ZERO, ONE]   # b
+
+# ---------- expansion coefficients as polynomials in b ----------
+half = D(1) / 2
+p1 = padd(pscale(VAR, TAU), const(2 * TAU))                       # tau(b+2)
+p2 = padd(pmul(pscale(VAR, TAU), VAR), pscale(VAR, 2 * TAU))      # tau(b^2+2b)
+p3 = padd(pmul(VAR, pmul(VAR, pscale(VAR, TAU))), pscale(pmul(VAR, VAR), 2 * TAU))  # tau(b^3+2b^2)
+p4 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, VAR))),      # tau(b^4+2b^3)
+          pscale(pmul(VAR, pmul(VAR, VAR)), 2 * TAU))
+p5 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, pmul(VAR, VAR)))),   # tau(b^5+2b^4)
+          pscale(pmul(VAR, pmul(VAR, pmul(VAR, VAR))), 2 * TAU))
+q1 = padd(pscale(VAR, TAU), const(TAU * half))                    # tau(b+1/2)
+q2 = padd(pmul(pscale(VAR, TAU), VAR), pscale(VAR, TAU * half))   # tau(b^2+b/2)
+q3 = padd(pmul(VAR, pmul(VAR, pscale(VAR, TAU))), pscale(pmul(VAR, VAR), TAU * half))  # tau(b^3+b^2/2)
+q4 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, VAR))),      # tau(b^4+b^3/2)
+          pscale(pmul(VAR, pmul(VAR, VAR)), TAU * half))
+q5 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, pmul(VAR, VAR)))),   # tau(b^5+b^4/2)
+          pscale(pmul(VAR, pmul(VAR, pmul(VAR, VAR))), TAU * half))
+r1 = const(2 * TAU)
+r2 = pscale(VAR, 2 * TAU)
+r3 = pscale(pmul(VAR, VAR), 2 * TAU)
+r4 = pscale(pmul(VAR, pmul(VAR, VAR)), 2 * TAU)                   # 2 tau b^3
+r5 = pscale(pmul(VAR, pmul(VAR, pmul(VAR, VAR))), 2 * TAU)        # 2 tau b^4
+
+a1 = pscale(p1, cosA)
+a2 = padd(pscale(p2, cosA), pscale(pmul(p1, p1), -sinA * half))
+a3 = padd(padd(pscale(p3, cosA), pscale(pmul(p1, p2), -sinA)),
+          pscale(pmul(p1, pmul(p1, p1)), -cosA / 6))
+a4 = padd(padd(padd(pscale(p4, cosA),
+                    pscale(padd(pmul(p1, p3), pscale(pmul(p2, p2), half)), -sinA)),
+               pscale(pmul(pmul(p1, p1), p2), -cosA * half)),
+          pscale(pmul(pmul(p1, pmul(p1, p1)), p1), sinA / 24))
+# a5 = cA p5 - sA(p1p4+p2p3) - cA(p1^2 p3 + p1 p2^2)/2 + sA p1^3 p2/6 + cA p1^5/120
+a5 = padd(padd(padd(padd(pscale(p5, cosA),
+                        pscale(padd(pmul(p1, p4), pmul(p2, p3)), -sinA)),
+                   pscale(padd(pmul(pmul(p1, p1), p3),
+                               pmul(p1, pmul(p2, p2))), -cosA * half)),
+              pscale(pmul(pmul(pmul(p1, p1), p1), p2), sinA / 6)),
+         pscale(pmul(pmul(pmul(p1, pmul(p1, p1)), p1), p1), cosA / 120))
+b1 = pscale(q1, cosB)
+b2 = padd(pscale(q2, cosB), pscale(pmul(q1, q1), -sinB * half))
+b3 = padd(padd(pscale(q3, cosB), pscale(pmul(q1, q2), -sinB)),
+          pscale(pmul(q1, pmul(q1, q1)), -cosB / 6))
+b4 = padd(padd(padd(pscale(q4, cosB),
+                    pscale(padd(pmul(q1, q3), pscale(pmul(q2, q2), half)), -sinB)),
+               pscale(pmul(pmul(q1, q1), q2), -cosB * half)),
+          pscale(pmul(q1, pmul(q1, pmul(q1, q1))), sinB / 24))
+b5 = padd(padd(padd(padd(pscale(q5, cosB),
+                        pscale(padd(pmul(q1, q4), pmul(q2, q3)), -sinB)),
+                   pscale(padd(pmul(pmul(q1, q1), q3),
+                               pmul(q1, pmul(q2, q2))), -cosB * half)),
+              pscale(pmul(pmul(pmul(q1, q1), q1), q2), sinB / 6)),
+         pscale(pmul(pmul(pmul(q1, pmul(q1, q1)), q1), q1), cosB / 120))
+
+G_poly = padd(pscale(r1, SQ2 * half),
+              pscale(padd(pmul(const(sinA * cosB), q1), pmul(const(cosA * sinB), p1)), 2))
+H_poly = padd(pscale(padd(r2, pscale(pmul(r1, r1), -half)), SQ2 * half),
+              pscale(padd(padd(pmul(const(sinA), b2), pmul(a1, b1)),
+                          pscale(a2, sinB)), 2))
+K_poly = padd(pscale(padd(padd(r3, pscale(pmul(r1, r2), -1)),
+                          pscale(pmul(r1, pmul(r1, r1)), -D(1) / 6)), SQ2 * half),
+              pscale(padd(padd(padd(pmul(const(sinA), b3), pmul(a1, b2)),
+                              pmul(a2, b1)), pscale(a3, sinB)), 2))
+# cos(2u-pi/4) j^-4 coeff: r4 - r1 r3 - r2^2/2 - r1^2 r2/2 + r1^4/24
+cos4 = padd(padd(padd(padd(r4, pscale(pmul(r1, r3), -1)),
+                      pscale(pmul(r2, r2), -half)),
+                 pscale(pmul(r2, pmul(r1, r1)), -half)),
+            pscale(pmul(pmul(r1, pmul(r1, r1)), r1), D(1) / 24))
+L_poly = padd(pscale(cos4, SQ2 * half),
+              pscale(padd(padd(padd(padd(pmul(const(sinA), b4), pmul(a1, b3)),
+                                    pmul(a2, b2)), pmul(a3, b1)),
+                          pscale(a4, sinB)), 2))
+# cos(2u-pi/4) j^-5 coeff:
+#   r5 - r1 r4 - r2 r3 - r1^2 r3/2 - r1 r2^2/2 + r1^3 r2/6 + r1^5/120
+cos5 = padd(padd(padd(padd(padd(padd(r5, pscale(pmul(r1, r4), -1)),
+                              pscale(pmul(r2, r3), -1)),
+                     pscale(pmul(pmul(r1, r1), r3), -half)),
+                pscale(pmul(r1, pmul(r2, r2)), -half)),
+           pscale(pmul(pmul(pmul(r1, r1), r1), r2), D(1) / 6)),
+      pscale(pmul(pmul(pmul(r1, pmul(r1, r1)), r1), r1), D(1) / 120))
+M_poly = padd(pscale(cos5, SQ2 * half),
+              pscale(padd(padd(padd(padd(padd(pmul(const(sinA), b5),
+                                             pmul(a1, b4)),
+                                       pmul(a2, b3)), pmul(a3, b2)),
+                                pmul(a4, b1)), pscale(a5, sinB)), 2))
+# ---------- sixth order (for e6) ----------
+p6 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR))))),   # tau(b^6+2b^5)
+          pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR)))), 2 * TAU))
+q6 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR))))),   # tau(b^6+b^5/2)
+          pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR)))), TAU * half))
+r6 = pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR)))), 2 * TAU)        # 2 tau b^5
+# convention (see p6): pmul(pscale(VAR,TAU), b^(k-1) chain) = tau*b^k;
+# both parts use the b^(k-1) = b^6 chain for p7/q7 = tau(b^7+2b^6) etc.
+p7 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR)))))),   # tau(b^7+2b^6)
+          pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR))))), 2 * TAU))
+q7 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR)))))),   # tau(b^7+b^6/2)
+          pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR))))), TAU * half))
+r7 = pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR))))), 2 * TAU)        # 2 tau b^6
+# a6 = cA p6 - sA(p1p5+p2p4+p3^2/2) - cA(p1^2p4/2+p1p2p3+p2^3/6)
+#      + sA(p1^3p3/6+p1^2p2^2/4) + cA p1^4 p2/24 - sA p1^6/720
+a6 = padd(padd(padd(padd(padd(pscale(p6, cosA),
+    pscale(padd(padd(pmul(p1, p5), pmul(p2, p4)), pscale(pmul(p3, p3), half)), -sinA)),
+    pscale(padd(padd(pscale(pmul(pmul(p1, p1), p4), half), pmul(p1, pmul(p2, p3))), pscale(pmul(p2, pmul(p2, p2)), D(1) / 6)), -cosA)),
+    pscale(padd(pscale(pmul(pmul(pmul(p1, p1), p1), p3), D(1) / 6), pscale(pmul(pmul(p1, p1), pmul(p2, p2)), D(1) / 4)), sinA)),
+    pscale(pmul(pmul(pmul(pmul(p1, p1), p1), p1), p2), cosA / 24)),
+    pscale(pmul(pmul(pmul(pmul(pmul(p1, p1), p1), p1), p1), p1), -sinA / 720))
+b6 = padd(padd(padd(padd(padd(pscale(q6, cosB),
+    pscale(padd(padd(pmul(q1, q5), pmul(q2, q4)), pscale(pmul(q3, q3), half)), -sinB)),
+    pscale(padd(padd(pscale(pmul(pmul(q1, q1), q4), half), pmul(q1, pmul(q2, q3))), pscale(pmul(q2, pmul(q2, q2)), D(1) / 6)), -cosB)),
+    pscale(padd(pscale(pmul(pmul(pmul(q1, q1), q1), q3), D(1) / 6), pscale(pmul(pmul(q1, q1), pmul(q2, q2)), D(1) / 4)), sinB)),
+    pscale(pmul(pmul(pmul(pmul(q1, q1), q1), q1), q2), cosB / 24)),
+    pscale(pmul(pmul(pmul(pmul(pmul(q1, q1), q1), q1), q1), q1), -sinB / 720))
+# cos(2u-pi/4) j^-6 coeff:
+#   r6 - r1r5 - r2r4 - r3^2/2 - r1^2r4/2 - r1r2r3 - r2^3/6
+#   + r1^3r3/6 + r1^2r2^2/4 + r1^4r2/24 - r1^6/720
+cos6 = padd(padd(padd(padd(padd(padd(padd(padd(padd(padd(r6,
+                     pscale(pmul(r1, r5), -1)),
+                pscale(pmul(r2, r4), -1)),
+           pscale(pmul(r3, r3), -half)),
+      pscale(pmul(pmul(r1, r1), r4), -half)),
+   pscale(pmul(r1, pmul(r2, r3)), -1)),
+  pscale(pmul(r2, pmul(r2, r2)), -D(1) / 6)),
+  pscale(pmul(pmul(pmul(r1, r1), r1), r3), D(1) / 6)),
+  pscale(pmul(pmul(r1, r1), pmul(r2, r2)), D(1) / 4)),
+  pscale(pmul(pmul(pmul(pmul(r1, r1), r1), r1), r2), D(1) / 24)),
+  pscale(pmul(pmul(pmul(pmul(pmul(r1, r1), r1), r1), r1), r1), -D(1) / 720))
+N_poly = padd(pscale(cos6, SQ2 * half),
+              pscale(padd(padd(padd(padd(padd(padd(pmul(const(sinA), b6),
+                                              pmul(a1, b5)),
+                                        pmul(a2, b4)), pmul(a3, b3)),
+                                 pmul(a4, b2)), pmul(a5, b1)),
+                          pscale(a6, sinB)), 2))
+
+# ---------- seventh order (for e7) ----------
+# a7 = sA[-(p1p6+p2p5+p3p4) + p1^3p4/6 + p1^2p2p3/2 + p1p2^3/6 - p1^5p2/120]
+#      + cA[p7 - p1^2p5/2 - p1p2p4 - p1p3^2/2 - p2^2p3/2 + p1^4p3/24
+#            + p1^3p2^2/12 - p1^7/5040]
+# (padd is variadic: flat call, one term per line, power chains explicit)
+a7 = padd(
+    pscale(p7, cosA),
+    pscale(padd(padd(pmul(p1, p6), pmul(p2, p5)), pmul(p3, p4)), -sinA),
+    pscale(pmul(pmul(pmul(p1, p1), p1), p4), sinA / 6),
+    pscale(pmul(pmul(p1, p1), pmul(p2, p3)), sinA * half),
+    pscale(pmul(p1, pmul(pmul(p2, p2), p2)), sinA / 6),
+    pscale(pmul(pmul(pmul(pmul(pmul(p1, p1), p1), p1), p1), p2), -sinA / 120),
+    pscale(pmul(pmul(p1, p1), p5), -cosA * half),
+    pscale(pmul(pmul(p1, p2), p4), -cosA),
+    pscale(pmul(p1, pmul(p3, p3)), -cosA * half),
+    pscale(pmul(pmul(p2, p2), p3), -cosA * half),
+    pscale(pmul(pmul(pmul(pmul(p1, p1), p1), p1), p3), cosA / 24),
+    pscale(pmul(pmul(pmul(p1, p1), p1), pmul(p2, p2)), cosA / 12),
+    pscale(pmul(pmul(pmul(pmul(pmul(pmul(p1, p1), p1), p1), p1), p1), p1),
+           -cosA / 5040))
+b7 = padd(
+    pscale(q7, cosB),
+    pscale(padd(padd(pmul(q1, q6), pmul(q2, q5)), pmul(q3, q4)), -sinB),
+    pscale(pmul(pmul(pmul(q1, q1), q1), q4), sinB / 6),
+    pscale(pmul(pmul(q1, q1), pmul(q2, q3)), sinB * half),
+    pscale(pmul(q1, pmul(pmul(q2, q2), q2)), sinB / 6),
+    pscale(pmul(pmul(pmul(pmul(pmul(q1, q1), q1), q1), q1), q2), -sinB / 120),
+    pscale(pmul(pmul(q1, q1), q5), -cosB * half),
+    pscale(pmul(pmul(q1, q2), q4), -cosB),
+    pscale(pmul(q1, pmul(q3, q3)), -cosB * half),
+    pscale(pmul(pmul(q2, q2), q3), -cosB * half),
+    pscale(pmul(pmul(pmul(pmul(q1, q1), q1), q1), q3), cosB / 24),
+    pscale(pmul(pmul(pmul(q1, q1), q1), pmul(q2, q2)), cosB / 12),
+    pscale(pmul(pmul(pmul(pmul(pmul(pmul(q1, q1), q1), q1), q1), q1), q1),
+           -cosB / 5040))
+# cos(2u-pi/4) j^-7 coeff:
+#   r7 - r1r6 - r2r5 - r3r4 - r1^2r5/2 - r1r2r4 - r1r3^2/2 - r2^2r3/2
+#   + r1^3r4/6 + r1^2r2r3/2 + r1r2^3/6 + r1^4r3/24 + r1^3r2^2/12
+#   - r1^5r2/120 - r1^7/5040
+cos7 = padd(
+    r7,
+    pscale(pmul(r1, r6), -1),
+    pscale(pmul(r2, r5), -1),
+    pscale(pmul(r3, r4), -1),
+    pscale(pmul(pmul(r1, r1), r5), -half),
+    pscale(pmul(pmul(r1, r2), r4), -1),
+    pscale(pmul(r1, pmul(r3, r3)), -half),
+    pscale(pmul(pmul(r2, r2), r3), -half),
+    pscale(pmul(pmul(pmul(r1, r1), r1), r4), D(1) / 6),
+    pscale(pmul(pmul(r1, r1), pmul(r2, r3)), half),
+    pscale(pmul(r1, pmul(pmul(r2, r2), r2)), D(1) / 6),
+    pscale(pmul(pmul(pmul(pmul(r1, r1), r1), r1), r3), D(1) / 24),
+    pscale(pmul(pmul(pmul(r1, r1), r1), pmul(r2, r2)), D(1) / 12),
+    pscale(pmul(pmul(pmul(pmul(pmul(r1, r1), r1), r1), r1), r2), -D(1) / 120),
+    pscale(pmul(pmul(pmul(pmul(pmul(pmul(r1, r1), r1), r1), r1), r1), r1),
+           -D(1) / 5040))
+P_poly = padd(pscale(cos7, SQ2 * half),
+              pscale(padd(padd(padd(padd(padd(padd(padd(pmul(const(sinA), b7),
+                                              pmul(a1, b6)),
+                                        pmul(a2, b5)), pmul(a3, b4)),
+                                 pmul(a4, b3)), pmul(a5, b2)),
+                          pmul(a6, b1)), pscale(a7, sinB)), 2))
+
+# ---------- eighth order (for e8) ----------
+# p_k convention: both parts use the b^(k-1) chain (K2766 lesson).
+p8 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR))))))),   # tau(b^8+2b^7)
+          pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR)))))), 2 * TAU))
+q8 = padd(pmul(pscale(VAR, TAU), pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR))))))),   # tau(b^8+b^7/2)
+          pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR)))))), TAU * half))
+r8 = pscale(pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, pmul(VAR, VAR)))))), 2 * TAU)        # 2 tau b^7
+# named power polys (explicit pmul chains, two-path checked)
+p1_2 = pmul(p1, p1); p1_3 = pmul(p1_2, p1); p1_4 = pmul(p1_3, p1)
+p1_5 = pmul(p1_4, p1); p1_6 = pmul(p1_5, p1)
+p2_2 = pmul(p2, p2); p2_3 = pmul(p2_2, p2); p2_4 = pmul(p2_2, p2_2)
+p3_2 = pmul(p3, p3)
+q1_2 = pmul(q1, q1); q1_3 = pmul(q1_2, q1); q1_4 = pmul(q1_3, q1)
+q1_5 = pmul(q1_4, q1); q1_6 = pmul(q1_5, q1)
+q2_2 = pmul(q2, q2); q2_3 = pmul(q2_2, q2); q2_4 = pmul(q2_2, q2_2)
+q3_2 = pmul(q3, q3)
+r1_2 = pmul(r1, r1); r1_3 = pmul(r1_2, r1); r1_4 = pmul(r1_3, r1)
+r1_5 = pmul(r1_4, r1); r1_6 = pmul(r1_5, r1)
+r2_2 = pmul(r2, r2); r2_3 = pmul(r2_2, r2); r2_4 = pmul(r2_2, r2_2)
+r3_2 = pmul(r3, r3)
+# a8 = sA[-(p1p7+p2p6+p3p5+p4^2/2) + p1^3p5/6 + p1^2p2p4/2 + p1^2p3^2/4
+#          + p1p2^2p3/2 + p2^4/24 - p1^5p3/120 - p1^4p2^2/48 + p1^8/40320]
+#      + cA[p8 - p1^2p6/2 - p1p2p5 - p1p3p4 - p2^2p4/2 - p2p3^2/2
+#            + p1^4p4/24 + p1^3p2p3/6 + p1^2p2^3/12 - p1^6p2/720]
+a8 = padd(
+    pscale(p8, cosA),
+    pscale(padd(padd(padd(pmul(p1, p7), pmul(p2, p6)), pmul(p3, p5)),
+                pscale(pmul(p4, p4), half)), -sinA),
+    pscale(pmul(p1_3, p5), sinA / 6),
+    pscale(pmul(p1_2, pmul(p2, p4)), sinA * half),
+    pscale(pmul(p1_2, p3_2), sinA / 4),
+    pscale(pmul(p1, pmul(p2_2, p3)), sinA * half),
+    pscale(p2_4, sinA / 24),
+    pscale(pmul(p1_5, p3), -sinA / 120),
+    pscale(pmul(p1_4, p2_2), -sinA / 48),
+    pscale(pmul(p1_4, p1_4), sinA / 40320),
+    pscale(pmul(p1_2, p6), -cosA * half),
+    pscale(pmul(pmul(p1, p2), p5), -cosA),
+    pscale(pmul(pmul(p1, p3), p4), -cosA),
+    pscale(pmul(p2_2, p4), -cosA * half),
+    pscale(pmul(p2, p3_2), -cosA * half),
+    pscale(pmul(p1_4, p4), cosA / 24),
+    pscale(pmul(p1_3, pmul(p2, p3)), cosA / 6),
+    pscale(pmul(p1_2, p2_3), cosA / 12),
+    pscale(pmul(p1_6, p2), -cosA / 720))
+b8 = padd(
+    pscale(q8, cosB),
+    pscale(padd(padd(padd(pmul(q1, q7), pmul(q2, q6)), pmul(q3, q5)),
+                pscale(pmul(q4, q4), half)), -sinB),
+    pscale(pmul(q1_3, q5), sinB / 6),
+    pscale(pmul(q1_2, pmul(q2, q4)), sinB * half),
+    pscale(pmul(q1_2, q3_2), sinB / 4),
+    pscale(pmul(q1, pmul(q2_2, q3)), sinB * half),
+    pscale(q2_4, sinB / 24),
+    pscale(pmul(q1_5, q3), -sinB / 120),
+    pscale(pmul(q1_4, q2_2), -sinB / 48),
+    pscale(pmul(q1_4, q1_4), sinB / 40320),
+    pscale(pmul(q1_2, q6), -cosB * half),
+    pscale(pmul(pmul(q1, q2), q5), -cosB),
+    pscale(pmul(pmul(q1, q3), q4), -cosB),
+    pscale(pmul(q2_2, q4), -cosB * half),
+    pscale(pmul(q2, q3_2), -cosB * half),
+    pscale(pmul(q1_4, q4), cosB / 24),
+    pscale(pmul(q1_3, pmul(q2, q3)), cosB / 6),
+    pscale(pmul(q1_2, q2_3), cosB / 12),
+    pscale(pmul(q1_6, q2), -cosB / 720))
+# cos(2u-pi/4) j^-8 coeff:
+#   r8 - r1r7 - r2r6 - r3r5 - r4^2/2 - r1^2r6/2 - r1r2r5 - r1r3r4
+#   - r2^2r4/2 - r2r3^2/2 + r1^3r5/6 + r1^2r2r4/2 + r1^2r3^2/4
+#   + r1r2^2r3/2 + r2^4/24 + r1^4r4/24 + r1^3r2r3/6 + r1^2r2^3/12
+#   - r1^5r3/120 - r1^4r2^2/48 - r1^6r2/720 + r1^8/40320
+cos8 = padd(
+    r8,
+    pscale(pmul(r1, r7), -1),
+    pscale(pmul(r2, r6), -1),
+    pscale(pmul(r3, r5), -1),
+    pscale(pmul(r4, r4), -half),
+    pscale(pmul(r1_2, r6), -half),
+    pscale(pmul(pmul(r1, r2), r5), -1),
+    pscale(pmul(pmul(r1, r3), r4), -1),
+    pscale(pmul(r2_2, r4), -half),
+    pscale(pmul(r2, r3_2), -half),
+    pscale(pmul(r1_3, r5), D(1) / 6),
+    pscale(pmul(r1_2, pmul(r2, r4)), half),
+    pscale(pmul(r1_2, r3_2), D(1) / 4),
+    pscale(pmul(r1, pmul(r2_2, r3)), half),
+    pscale(r2_4, D(1) / 24),
+    pscale(pmul(r1_4, r4), D(1) / 24),
+    pscale(pmul(r1_3, pmul(r2, r3)), D(1) / 6),
+    pscale(pmul(r1_2, r2_3), D(1) / 12),
+    pscale(pmul(r1_5, r3), -D(1) / 120),
+    pscale(pmul(r1_4, r2_2), -D(1) / 48),
+    pscale(pmul(r1_6, r2), -D(1) / 720),
+    pscale(pmul(r1_4, r1_4), D(1) / 40320))
+Q_poly = padd(pscale(cos8, SQ2 * half),
+              pscale(padd(pmul(const(sinA), b8), pmul(a1, b7),
+                          pmul(a2, b6), pmul(a3, b5), pmul(a4, b4),
+                          pmul(a5, b3), pmul(a6, b2), pmul(a7, b1),
+                          pscale(a8, sinB)), 2))
+
+B0 = -(10 * S + SQ2) / (8 * S)
+C0 = D(3) / 4 - ALPHA * B0
+G0 = peval(G_poly, B0)
+H0 = peval(H_poly, B0)
+K0 = peval(K_poly, B0)
+L0 = peval(L_poly, B0)
+M0 = peval(M_poly, B0)
+Hb0 = peval(pderiv(H_poly), B0)          # dH/db at b0
+Hbb0 = peval(pderiv(pderiv(H_poly)), B0) # d2H/db2 at b0
+Kb0 = peval(pderiv(K_poly), B0)          # dK/db at b0
+Kbb0 = peval(pderiv(pderiv(K_poly)), B0) # d2K/db2 at b0
+Lb0 = peval(pderiv(L_poly), B0)          # dL/db at b0
+Gp = -2 * TAU * S / ALPHA                # G'(c), constant
+GAMMA = H0 / Gp
+Hc0 = Hb0 * (D(-1) / ALPHA)              # H'(c0) = dH/db * db/dc
+Hcc0 = Hbb0 / (ALPHA * ALPHA)            # H''(c0) = H_bb * (db/dc)^2
+Kc0 = Kb0 * (D(-1) / ALPHA)              # K'(c0)
+Kcc0 = Kbb0 / (ALPHA * ALPHA)            # K''(c0) = K_bb * (db/dc)^2
+Lc0 = Lb0 * (D(-1) / ALPHA)              # L'(c0)
+DELTA = (K0 - Hc0 * GAMMA) / Gp          # delta = (K(c0)-H'(c0)gamma)/G'(c0)
+D2 = -DELTA                              # d2 (1/j^2 coeff in x*)
+D1 = -GAMMA                              # d1
+# e4 = -d3 = (H'd2 + H''d1^2/2 + K'd1 + L0)/G'
+E4 = (Hc0 * D2 + Hcc0 * D1 * D1 * half + Kc0 * D1 + L0) / Gp
+D3 = -E4
+# e5 = -d4 = (H'd3 + H''d1d2 + K'd2 + K''d1^2/2 + L'd1 + M0)/G'
+E5 = (Hc0 * D3 + Hcc0 * D1 * D2 + Kc0 * D2
+       + Kcc0 * D1 * D1 * half + Lc0 * D1 + M0) / Gp
+D4 = -E5
+# e6 = -d5 (j^-6 coefficient comparison):
+#   G'd5 + H'd4 + H''(d1d3+d2^2/2) + K'd3 + K''d1d2 + K3rd d1^3/6
+#   + L'd2 + L''d1^2/2 + M'd1 + N0 = 0   (K3rd = third derivative of K)
+N0 = peval(N_poly, B0)
+Kbbb0 = peval(pderiv(pderiv(pderiv(K_poly))), B0)  # d3K/db3 at b0
+Lbb0 = peval(pderiv(pderiv(L_poly)), B0)          # d2L/db2 at b0
+Mb0 = peval(pderiv(M_poly), B0)                   # dM/db at b0
+Kccc0 = -Kbbb0 / (ALPHA * ALPHA * ALPHA)          # K3rd(c0) = K_bbb * (db/dc)^3
+Lcc0 = Lbb0 / (ALPHA * ALPHA)                     # L''(c0)
+Mc0 = Mb0 * (D(-1) / ALPHA)                       # M'(c0)
+E6 = (Hc0 * D4 + Hcc0 * (D1 * D3 + D2 * D2 * half)
+       + Kc0 * D3 + Kcc0 * D1 * D2 + Kccc0 * D1 * D1 * D1 / 6
+       + Lc0 * D2 + Lcc0 * D1 * D1 * half + Mc0 * D1 + N0) / Gp
+D5 = -E6
+# ---------- seventh order: e7 = -d6 (j^-7 coefficient comparison) ----------
+#   G'd6 + H'd5 + H''(d1d4+d2d3) + K'd4 + K''(d1d3+d2^2/2) + K3rd d1^2 d2/2
+#   + L'd3 + L''d1d2 + L3rd d1^3/6 + M'd2 + M''d1^2/2 + N'd1 + P0 = 0
+P0 = peval(P_poly, B0)
+Lbbb0 = peval(pderiv(pderiv(pderiv(L_poly))), B0)   # d3L/db3 at b0
+Mbb0 = peval(pderiv(pderiv(M_poly)), B0)            # d2M/db2 at b0
+Nb0 = peval(pderiv(N_poly), B0)                     # dN/db at b0
+Lccc0 = -Lbbb0 / (ALPHA * ALPHA * ALPHA)            # L3rd(c0) = L_bbb*(db/dc)^3
+Mcc0 = Mbb0 / (ALPHA * ALPHA)                      # M''(c0)
+Nc0 = Nb0 * (D(-1) / ALPHA)                        # N'(c0)
+E7 = (Hc0 * D5 + Hcc0 * (D1 * D4 + D2 * D3)
+      + Kc0 * D4 + Kcc0 * (D1 * D3 + D2 * D2 * half)
+      + Kccc0 * D1 * D1 * D2 * half
+      + Lc0 * D3 + Lcc0 * D1 * D2 + Lccc0 * D1 * D1 * D1 / 6
+      + Mc0 * D2 + Mcc0 * D1 * D1 * half
+      + Nc0 * D1 + P0) / Gp
+D6 = -E7
+# ---------- eighth order: e8 = -d7 (j^-8 coefficient comparison) ----------
+#   G'd7 + H'd6 + H''(d1d5+d2d4+d3^2/2) + K'd5 + K''(d1d4+d2d3)
+#   + K3rd(d1^2d3+d1d2^2)/2 + L'd4 + L''(d1d3+d2^2/2) + L3rd d1^2d2/2
+#   + L4th d1^4/24 + M'd3 + M''d1d2 + M3rd d1^3/6 + N'd2 + N''d1^2/2
+#   + P'd1 + Q0 = 0
+Q0 = peval(Q_poly, B0)
+Lbbbb0 = peval(pderiv(pderiv(pderiv(pderiv(L_poly)))), B0)  # d4L/db4 at b0
+Mbbb0 = peval(pderiv(pderiv(pderiv(M_poly))), B0)          # d3M/db3 at b0
+Nbb0 = peval(pderiv(pderiv(N_poly)), B0)                   # d2N/db2 at b0
+Pb0 = peval(pderiv(P_poly), B0)                            # dP/db at b0
+Lcccc0 = Lbbbb0 / (ALPHA ** 4)                             # L4th(c0) = L_bbbb/alpha^4
+Mccc0 = -Mbbb0 / (ALPHA * ALPHA * ALPHA)                   # M3rd(c0)
+Ncc0 = Nbb0 / (ALPHA * ALPHA)                              # N''(c0)
+Pc0 = Pb0 * (D(-1) / ALPHA)                                # P'(c0)
+E8 = (Hc0 * D6 + Hcc0 * (D1 * D5 + D2 * D4 + D3 * D3 * half)
+      + Kc0 * D5 + Kcc0 * (D1 * D4 + D2 * D3)
+      + Kccc0 * (D1 * D1 * D3 + D1 * D2 * D2) * half
+      + Lc0 * D4 + Lcc0 * (D1 * D3 + D2 * D2 * half)
+      + Lccc0 * D1 * D1 * D2 * half
+      + Lcccc0 * D1 * D1 * D1 * D1 / 24
+      + Mc0 * D3 + Mcc0 * D1 * D2 + Mccc0 * D1 * D1 * D1 / 6
+      + Nc0 * D2 + Ncc0 * D1 * D1 * half
+      + Pc0 * D1 + Q0) / Gp
+D7 = -E8
+
+# K2764 published 60-digit regression targets (outputs/e4fourth-run1.txt)
+K2764_L0 = D("-0.4235435496789339291618521625100767324675939881088608")
+K2764_Hc0 = D("0.10980022525777598164920614144038803442453603376909453")
+K2764_Hcc0 = D("0.03670870846319728620480172281827977038260562250653183")
+K2764_Kc0 = D("-0.1298971062027692684952237046969015218599991338847331")
+K2764_E4 = D("1.93575851883326132875862449792428372748912616553936551")
+# K2765 published 60-digit regression targets (outputs/e5fifth-run1.txt)
+K2765_M0 = D("0.80029108750687785034437112478574151691699946881235852")
+K2765_Kcc0 = D("-0.1077577687989616623405682047459905348147009247859153")
+K2765_Lc0 = D("0.10195686687661557083613560959641467884468381582782904")
+K2765_N0 = D("-1.4150095957673554532529885945763765858635221996160303")
+K2765_Kccc0 = D("-0.0265180172605698175420762556953519729033034965221193")
+K2765_Lcc0 = D("0.21509510880626354261655238266707529511037942062407999")
+K2765_Mc0 = D("0.03668243311531511096119313176133968624243222311399713")
+K2765_E5 = D("-3.1300811251019384960442384532284390890981282987576949")
+K2765_E6 = D("5.33786813822061014871079799263873245415174504251404361")
+# K2766 published 60-digit regression targets (outputs/e7seventh-run1.txt)
+K2766_P0 = D("2.39718005679289147336101254750057119351218402562852527")
+K2766_Lccc0 = D("0.11621605293698401468087478187582222340374356622770146")
+K2766_Mcc0 = D("-0.3382646942880136846483750298700032471674536111515672")
+K2766_Nc0 = D("-0.3995671458673406574966247682021774387247943268868787")
+K2766_E7 = D("-9.4721275002799825549678590604182858140600946926051242")
+
+
+def GHKLM(b):
+    """G(b), H(b), K(b), L(b), M(b) via the closed formulas (independent of
+    the polynomial path)."""
+    p1v = TAU * (b + 2)
+    q1v = TAU * (b + half)
+    p2v = TAU * (b * b + 2 * b)
+    q2v = TAU * (b * b + b * half)
+    p3v = TAU * (b ** 3 + 2 * b * b)
+    q3v = TAU * (b ** 3 + b * b * half)
+    p4v = TAU * (b ** 4 + 2 * b ** 3)
+    q4v = TAU * (b ** 4 + b ** 3 * half)
+    p5v = TAU * (b ** 5 + 2 * b ** 4)
+    q5v = TAU * (b ** 5 + b ** 4 * half)
+    r1v = 2 * TAU
+    r2v = 2 * TAU * b
+    r3v = 2 * TAU * b * b
+    r4v = 2 * TAU * b ** 3
+    r5v = 2 * TAU * b ** 4
+    X1 = cosA * p1v
+    Y1 = cosB * q1v
+    X2 = cosA * p2v - sinA * p1v * p1v * half
+    Y2 = cosB * q2v - sinB * q1v * q1v * half
+    X3 = cosA * p3v - sinA * p1v * p2v - cosA * p1v ** 3 / 6
+    Y3 = cosB * q3v - sinB * q1v * q2v - cosB * q1v ** 3 / 6
+    X4 = cosA * p4v - sinA * (p1v * p3v + p2v * p2v * half) - cosA * p1v * p1v * p2v * half + sinA * p1v ** 4 / 24
+    Y4 = cosB * q4v - sinB * (q1v * q3v + q2v * q2v * half) - cosB * q1v * q1v * q2v * half + sinB * q1v ** 4 / 24
+    X5 = cosA * p5v - sinA * (p1v * p4v + p2v * p3v) \
+        - cosA * (p1v * p1v * p3v + p1v * p2v * p2v) * half \
+        + sinA * p1v ** 3 * p2v / 6 + cosA * p1v ** 5 / 120
+    Y5 = cosB * q5v - sinB * (q1v * q4v + q2v * q3v) \
+        - cosB * (q1v * q1v * q3v + q1v * q2v * q2v) * half \
+        + sinB * q1v ** 3 * q2v / 6 + cosB * q1v ** 5 / 120
+    G = SQ2 * half * r1v + 2 * (sinA * cosB * q1v + cosA * sinB * p1v)
+    H = SQ2 * half * (r2v - r1v * r1v * half) + 2 * (sinA * Y2 + X1 * Y1 + X2 * sinB)
+    K = SQ2 * half * (r3v - r1v * r2v - r1v ** 3 / 6) + 2 * (sinA * Y3 + X1 * Y2 + X2 * Y1 + X3 * sinB)
+    L = SQ2 * half * (r4v - r1v * r3v - r2v * r2v * half - r1v * r1v * r2v * half + r1v ** 4 / 24) \
+        + 2 * (sinA * Y4 + X1 * Y3 + X2 * Y2 + X3 * Y1 + X4 * sinB)
+    M = SQ2 * half * (r5v - r1v * r4v - r2v * r3v
+                      - r1v * r1v * r3v * half - r1v * r2v * r2v * half
+                      + r1v ** 3 * r2v / 6 + r1v ** 5 / 120) \
+        + 2 * (sinA * Y5 + X1 * Y4 + X2 * Y3 + X3 * Y2 + X4 * Y1 + X5 * sinB)
+    p6v = TAU * (b ** 6 + 2 * b ** 5)
+    q6v = TAU * (b ** 6 + b ** 5 * half)
+    r6v = 2 * TAU * b ** 5
+    X6 = cosA * p6v - sinA * (p1v * p5v + p2v * p4v + p3v * p3v * half) \
+        - cosA * (p1v * p1v * p4v * half + p1v * p2v * p3v + p2v ** 3 / 6) \
+        + sinA * (p1v ** 3 * p3v / 6 + p1v * p1v * p2v * p2v / 4) \
+        + cosA * p1v ** 4 * p2v / 24 - sinA * p1v ** 6 / 720
+    Y6 = cosB * q6v - sinB * (q1v * q5v + q2v * q4v + q3v * q3v * half) \
+        - cosB * (q1v * q1v * q4v * half + q1v * q2v * q3v + q2v ** 3 / 6) \
+        + sinB * (q1v ** 3 * q3v / 6 + q1v * q1v * q2v * q2v / 4) \
+        + cosB * q1v ** 4 * q2v / 24 - sinB * q1v ** 6 / 720
+    N = SQ2 * half * (r6v - r1v * r5v - r2v * r4v - r3v * r3v * half
+                      - r1v * r1v * r4v * half - r1v * r2v * r3v
+                      - r2v ** 3 / 6 + r1v ** 3 * r3v / 6
+                      + r1v * r1v * r2v * r2v / 4 + r1v ** 4 * r2v / 24
+                      - r1v ** 6 / 720) \
+        + 2 * (sinA * Y6 + X1 * Y5 + X2 * Y4 + X3 * Y3 + X4 * Y2
+               + X5 * Y1 + X6 * sinB)
+    p7v = TAU * (b ** 7 + 2 * b ** 6)
+    q7v = TAU * (b ** 7 + b ** 6 * half)
+    r7v = 2 * TAU * b ** 6
+    X7 = sinA * (-(p1v * p6v + p2v * p5v + p3v * p4v)
+                 + p1v ** 3 * p4v / 6 + p1v ** 2 * p2v * p3v / 2
+                 + p1v * p2v ** 3 / 6 - p1v ** 5 * p2v / 120) \
+        + cosA * (p7v - p1v ** 2 * p5v / 2 - p1v * p2v * p4v
+                  - p1v * p3v ** 2 / 2 - p2v ** 2 * p3v / 2
+                  + p1v ** 4 * p3v / 24 + p1v ** 3 * p2v ** 2 / 12
+                  - p1v ** 7 / 5040)
+    Y7 = sinB * (-(q1v * q6v + q2v * q5v + q3v * q4v)
+                 + q1v ** 3 * q4v / 6 + q1v ** 2 * q2v * q3v / 2
+                 + q1v * q2v ** 3 / 6 - q1v ** 5 * q2v / 120) \
+        + cosB * (q7v - q1v ** 2 * q5v / 2 - q1v * q2v * q4v
+                  - q1v * q3v ** 2 / 2 - q2v ** 2 * q3v / 2
+                  + q1v ** 4 * q3v / 24 + q1v ** 3 * q2v ** 2 / 12
+                  - q1v ** 7 / 5040)
+    P = SQ2 * half * (r7v - r1v * r6v - r2v * r5v - r3v * r4v
+                      - r1v ** 2 * r5v / 2 - r1v * r2v * r4v
+                      - r1v * r3v ** 2 / 2 - r2v ** 2 * r3v / 2
+                      + r1v ** 3 * r4v / 6 + r1v ** 2 * r2v * r3v / 2
+                      + r1v * r2v ** 3 / 6 + r1v ** 4 * r3v / 24
+                      + r1v ** 3 * r2v ** 2 / 12 - r1v ** 5 * r2v / 120
+                      - r1v ** 7 / 5040) \
+        + 2 * (sinA * Y7 + X1 * Y6 + X2 * Y5 + X3 * Y4 + X4 * Y3
+               + X5 * Y2 + X6 * Y1 + X7 * sinB)
+    p8v = TAU * (b ** 8 + 2 * b ** 7)
+    q8v = TAU * (b ** 8 + b ** 7 * half)
+    r8v = 2 * TAU * b ** 7
+    X8 = sinA * (-(p1v * p7v + p2v * p6v + p3v * p5v + p4v ** 2 / 2)
+                 + p1v ** 3 * p5v / 6 + p1v ** 2 * p2v * p4v / 2
+                 + p1v ** 2 * p3v ** 2 / 4 + p1v * p2v ** 2 * p3v / 2
+                 + p2v ** 4 / 24 - p1v ** 5 * p3v / 120
+                 - p1v ** 4 * p2v ** 2 / 48 + p1v ** 8 / 40320) \
+        + cosA * (p8v - p1v ** 2 * p6v / 2 - p1v * p2v * p5v
+                  - p1v * p3v * p4v - p2v ** 2 * p4v / 2
+                  - p2v * p3v ** 2 / 2 + p1v ** 4 * p4v / 24
+                  + p1v ** 3 * p2v * p3v / 6 + p1v ** 2 * p2v ** 3 / 12
+                  - p1v ** 6 * p2v / 720)
+    Y8 = sinB * (-(q1v * q7v + q2v * q6v + q3v * q5v + q4v ** 2 / 2)
+                 + q1v ** 3 * q5v / 6 + q1v ** 2 * q2v * q4v / 2
+                 + q1v ** 2 * q3v ** 2 / 4 + q1v * q2v ** 2 * q3v / 2
+                 + q2v ** 4 / 24 - q1v ** 5 * q3v / 120
+                 - q1v ** 4 * q2v ** 2 / 48 + q1v ** 8 / 40320) \
+        + cosB * (q8v - q1v ** 2 * q6v / 2 - q1v * q2v * q5v
+                  - q1v * q3v * q4v - q2v ** 2 * q4v / 2
+                  - q2v * q3v ** 2 / 2 + q1v ** 4 * q4v / 24
+                  + q1v ** 3 * q2v * q3v / 6 + q1v ** 2 * q2v ** 3 / 12
+                  - q1v ** 6 * q2v / 720)
+    Q = SQ2 * half * (r8v - r1v * r7v - r2v * r6v - r3v * r5v
+                      - r4v ** 2 / 2 - r1v ** 2 * r6v / 2 - r1v * r2v * r5v
+                      - r1v * r3v * r4v - r2v ** 2 * r4v / 2
+                      - r2v * r3v ** 2 / 2 + r1v ** 3 * r5v / 6
+                      + r1v ** 2 * r2v * r4v / 2 + r1v ** 2 * r3v ** 2 / 4
+                      + r1v * r2v ** 2 * r3v / 2 + r2v ** 4 / 24
+                      + r1v ** 4 * r4v / 24 + r1v ** 3 * r2v * r3v / 6
+                      + r1v ** 2 * r2v ** 3 / 12 - r1v ** 5 * r3v / 120
+                      - r1v ** 4 * r2v ** 2 / 48 - r1v ** 6 * r2v / 720
+                      + r1v ** 8 / 40320) \
+        + 2 * (sinA * Y8 + X1 * Y7 + X2 * Y6 + X3 * Y5 + X4 * Y4
+               + X5 * Y3 + X6 * Y2 + X7 * Y1 + X8 * sinB)
+    return G, H, K, L, M, N, P, Q
+
+
+def tLoX(j, x):
+    """T_lo(j, x) for real Decimal x (60-digit)."""
+    u = PI / (4 * x - 3)
+    c1, _, e1v = cos_sin(2 * u - PI4, TOL / 8)
+    _, sv1, es1 = cos_sin(D(j + 2) * u + PI4, TOL / 16)
+    _, sv2, es2 = cos_sin(D(2 * j + 1) * u / 2, TOL / 16)
+    val = c1 + 2 * sv1 * sv2
+    err = (e1v + PI_ERR / 4) + 2 * (es1 * abs(sv2) + es2 * abs(sv1)) + 2 * (PI_ERR / 4) * (abs(sv1) + abs(sv2)) + 2 * (PI_ERR / 4)
+    return val, err + BIG
+
+
+def dtlo_du(j, u):
+    _, s1v, _ = cos_sin(PI4 - 2 * u, TOL / 16)
+    ca, _, _ = cos_sin(D(j + 2) * u + PI4, TOL / 16)
+    _, sb, _ = cos_sin(D(2 * j + 1) * u / 2, TOL / 16)
+    _, sa, _ = cos_sin(D(j + 2) * u + PI4, TOL / 16)
+    cb, _, _ = cos_sin(D(2 * j + 1) * u / 2, TOL / 16)
+    return 2 * s1v + 2 * D(j + 2) * ca * sb + D(2 * j + 1) * sa * cb
+
+
+def newton_crossing(j, iters=7):
+    x = ALPHA * j + C0
+    for _ in range(iters):
+        T, Te = tLoX(j, x)
+        u = PI / (4 * x - 3)
+        dT = dtlo_du(j, u) * (-4 * PI) / ((4 * x - 3) * (4 * x - 3))
+        x = x - (T - 1) / dT
+    T, Te = tLoX(j, x)
+    return x, T - 1
+
+
+def main():
+    out = []
+    P = out.append
+    P(f"pi = {str(PI)[:50]} err<={PI_ERR:.1E}")
+    P(f"t*     = {str(TAU)[:55]}")
+    P(f"alpha* = {str(ALPHA)[:55]}")
+    P(f"S      = {str(S)[:50]}")
+    P(f"c0     = {str(C0)[:55]}")
+    P(f"gamma  = {str(GAMMA)[:55]}   (K2761)")
+    P(f"delta  = {str(DELTA)[:55]}   (K2762)")
+    P("")
+    P("(1) polynomial path vs closed-form path (G..Q at b0, b0+-1):")
+    ok = True
+    for db in (-1, 0, 1):
+        b = B0 + db
+        Gf, Hf, Kf, Lf, Mf, Nf, Pf, Qf = GHKLM(b)
+        Gp_, Hp_, Kp_, Lp_, Mp_, Np_, Pp_, Qp_ = (peval(G_poly, b), peval(H_poly, b),
+                                       peval(K_poly, b), peval(L_poly, b),
+                                       peval(M_poly, b), peval(N_poly, b),
+                                       peval(P_poly, b), peval(Q_poly, b))
+        d1 = abs(Gf - Gp_)
+        d2 = abs(Hf - Hp_)
+        d3 = abs(Kf - Kp_)
+        d4 = abs(Lf - Lp_)
+        d5 = abs(Mf - Mp_)
+        d6 = abs(Nf - Np_)
+        d7 = abs(Pf - Pp_)
+        d8 = abs(Qf - Qp_)
+        ok = ok and max(d1, d2, d3, d4, d5, d6, d7, d8) < D(10) ** -58
+        P(f"    b0{db:+d}: |G diff|={d1:.1E} |H diff|={d2:.1E} |K diff|={d3:.1E}"
+          f" |L diff|={d4:.1E} |M diff|={d5:.1E} |N diff|={d6:.1E}"
+          f" |P diff|={d7:.1E} |Q diff|={d8:.1E}")
+    P(f"    two-path agreement: {'PASS' if ok else 'FAIL'}")
+    P(f"    G(c0) = {G0:+.2E} (should be ~0)")
+    P("")
+    P("(2) regression vs K2764+K2765+K2766 published 60-digit values:")
+    reg = [("L(c0)", L0, K2764_L0), ("H'(c0)", Hc0, K2764_Hc0),
+           ("H''(c0)", Hcc0, K2764_Hcc0), ("K'(c0)", Kc0, K2764_Kc0),
+           ("e4", E4, K2764_E4),
+           ("M(c0)", M0, K2765_M0), ("K''(c0)", Kcc0, K2765_Kcc0),
+           ("L'(c0)", Lc0, K2765_Lc0), ("N(c0)", N0, K2765_N0),
+           ("K3rd(c0)", Kccc0, K2765_Kccc0), ("L''(c0)", Lcc0, K2765_Lcc0),
+           ("M'(c0)", Mc0, K2765_Mc0), ("e5", E5, K2765_E5),
+           ("e6", E6, K2765_E6),
+           ("P(c0)", P0, K2766_P0), ("L3rd(c0)", Lccc0, K2766_Lccc0),
+           ("M''(c0)", Mcc0, K2766_Mcc0), ("N'(c0)", Nc0, K2766_Nc0),
+           ("e7", E7, K2766_E7)]
+    allok = True
+    for name, mine, pub in reg:
+        # published values are str(x)[:55] truncations; compare the same prefix
+        ps = str(pub)
+        dd = abs(mine - pub)
+        pref_ok = str(mine)[:len(ps)] == ps
+        allok = allok and pref_ok
+        P(f"    {name:8s}: prefix-match = {'PASS' if pref_ok else 'FAIL'}"
+          f"  (|full diff| = {dd:.1E}, truncation tail)")
+    P(f"    K2764+K2765+K2766 regression: {'PASS' if allok else 'FAIL'}")
+    P("")
+    P("(3) fifth-order residual R6 = (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4 - M/j^5)*j^6 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5)) * j ** 6
+            P(f"    j={j} c=c0{dc:+d}: R6 = {float(R):+.6e}")
+    P("")
+    P("(3b) sixth-order residual R7 = (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4 - M/j^5 - N/j^6)*j^7 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5) - N / (j ** 6)) * j ** 7
+            P(f"    j={j} c=c0{dc:+d}: R7 = {float(R):+.6e}")
+    P("")
+    P("(3c) seventh-order residual R8 = (T_lo - ... - P/j^7)*j^8 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5) - N / (j ** 6) - Pv / (j ** 7)) * j ** 8
+            P(f"    j={j} c=c0{dc:+d}: R8 = {float(R):+.6e}")
+    P("")
+    P("(3d) eighth-order residual R9 = (T_lo - ... - Q/j^8)*j^9 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5) - N / (j ** 6) - Pv / (j ** 7)
+                 - Qv / (j ** 8)) * j ** 9
+            P(f"    j={j} c=c0{dc:+d}: R9 = {float(R):+.6e}")
+    P("")
+    P("(4) closed-form e5:")
+    P(f"    M(c0)    = {str(M0)[:55]}")
+    P(f"    K''(c0)  = {str(Kcc0)[:55]}   (= K_bb(b0)/alpha^2)")
+    P(f"    L'(c0)   = {str(Lc0)[:55]}   (= -L_b(b0)/alpha)")
+    P(f"    e5 = (-H'(c0)*e4 + H''(c0)*gamma*delta - K'(c0)*delta"
+      f" + K''(c0)*gamma^2/2 - L'(c0)*gamma + M(c0))/G'(c0)")
+    P(f"       = {str(E5)[:55]}")
+    P(f"       = {float(E5):.12f}")
+    P(f"    K2764 recorded: e5 ~= -3.1301 (6-point COMPUTED + 4-point residual-size)")
+    P("")
+    P("(4b) closed-form e6:")
+    P(f"    N(c0)     = {str(N0)[:55]}")
+    P(f"    K3rd(c0)  = {str(Kccc0)[:55]}   (= -K_bbb(b0)/alpha^3)")
+    P(f"    L''(c0)   = {str(Lcc0)[:55]}   (= L_bb(b0)/alpha^2)")
+    P(f"    M'(c0)    = {str(Mc0)[:55]}   (= -M_b(b0)/alpha)")
+    P(f"    e6 = (-H'(c0)*e5 + H''(c0)*(gamma*e4+delta^2/2) - K'(c0)*e4"
+      f" + K''(c0)*gamma*delta - K3rd(c0)*gamma^3/6 - L'(c0)*delta"
+      f" + L''(c0)*gamma^2/2 - M'(c0)*gamma + N(c0))/G'(c0)")
+    P(f"       = {str(E6)[:55]}")
+    P(f"       = {float(E6):.12f}")
+    P(f"    observed e6_j at 10 Newton points (K2765): +5.338 stable")
+    P("")
+    P("(4c) closed-form e7:")
+    P(f"    P(c0)    = {str(P0)[:55]}")
+    P(f"    L3rd(c0) = {str(Lccc0)[:55]}   (= -L_bbb(b0)/alpha^3)")
+    P(f"    M''(c0)  = {str(Mcc0)[:55]}   (= M_bb(b0)/alpha^2)")
+    P(f"    N'(c0)   = {str(Nc0)[:55]}   (= -N_b(b0)/alpha)")
+    P("    e7 = (-H'(c0)*e6 + H''(c0)*(gamma*e5+delta*e4) - K'(c0)*e5"
+      " + K''(c0)*(gamma*e4+delta^2/2) - K3rd(c0)*gamma^2*delta/2"
+      " - L'(c0)*e4 + L''(c0)*gamma*delta - L3rd(c0)*gamma^3/6"
+      " - M'(c0)*delta + M''(c0)*gamma^2/2 - N'(c0)*gamma + P(c0))/G'(c0)")
+    P(f"       = {str(E7)[:55]}")
+    P(f"       = {float(E7):.12f}")
+    P(f"    K2765 recorded: e7 ~= -9.4721 (10-point COMPUTED, prec=90 probe)")
+    P("")
+    P("(4d) closed-form e8:")
+    P(f"    Q(c0)    = {str(Q0)[:55]}")
+    P(f"    L4th(c0) = {str(Lcccc0)[:55]}   (= L_bbbb(b0)/alpha^4)")
+    P(f"    M3rd(c0) = {str(Mccc0)[:55]}   (= -M_bbb(b0)/alpha^3)")
+    P(f"    N''(c0)  = {str(Ncc0)[:55]}   (= N_bb(b0)/alpha^2)")
+    P(f"    P'(c0)   = {str(Pc0)[:55]}   (= -P_b(b0)/alpha)")
+    P("    e8 = (-H'(c0)*e7 + H''(c0)*(gamma*e6+delta*e5+e4^2/2) - K'(c0)*e6"
+      " + K''(c0)*(gamma*e5+delta*e4) + K3rd(c0)*(-gamma^2*e4+gamma*delta^2)/2"
+      " - L'(c0)*e5 + L''(c0)*(gamma*e4+delta^2/2) - L3rd(c0)*gamma^2*delta/2"
+      " + L4th(c0)*gamma^4/24 - M'(c0)*e4 + M''(c0)*gamma*delta"
+      " - M3rd(c0)*gamma^3/6 - N'(c0)*delta + N''(c0)*gamma^2/2"
+      " - P'(c0)*gamma + Q(c0))/G'(c0)")
+    P(f"       = {str(E8)[:55]}")
+    P(f"       = {float(E8):.12f}")
+    P(f"    K2766 recorded: e8 ~= +17.3258 (10-point COMPUTED, prec=90 probe)")
+    P("(5) 60-digit Newton crossings: gamma_j = gamma + delta/j + e4/j^2"
+      " + e5/j^3 + e6/j^4 + e7/j^5 + e8/j^6:")
+    for j in (52404, 2781506, 12404542, 17216060, 10 ** 8, 10 ** 9,
+              23588138, 31585695, 39583252, 58764405):
+        x, res = newton_crossing(j)
+        gj = -j * (x - ALPHA * j - C0)
+        e5j = (gj - GAMMA - DELTA / j - E4 / (j * j)) * j ** 3
+        e6j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)) * j ** 4
+        e7j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)
+               - E6 / (j ** 4)) * j ** 5
+        e8j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)
+               - E6 / (j ** 4) - E7 / (j ** 5)) * j ** 6
+        e9j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)
+               - E6 / (j ** 4) - E7 / (j ** 5) - E8 / (j ** 6)) * j ** 7
+        P(f"    j={j:>11}: T_lo(x*)-1 = {float(res):+.2e}  gamma_j = {float(gj):.12f}"
+          f"  e7_j = {float(e7j):+.4f}  e8_j = {float(e8j):+.4f}"
+          f"  e9_j = {float(e9j):+.2f}")
+    P("")
+    P(f"SUMMARY: e8 = {str(E8)[:55]}")
+    P(f"  x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + d3/j^3 + d4/j^4 + d5/j^5"
+      f" + d6/j^6 + d7/j^7 + O(j^-8),")
+    P(f"  d7 = -e8 = {float(D7):.12f}")
+    P(f"  gamma_j = gamma + delta/j + e4/j^2 + e5/j^3 + e6/j^4 + e7/j^5"
+      f" + e8/j^6 + O(j^-7)  [PROVED-level derivation, 60-digit]")
+    sys.stdout.write("\n".join(out) + "\n")
+
+
+if __name__ == "__main__":
+    main()
