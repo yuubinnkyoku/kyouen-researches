@@ -1,4 +1,4 @@
-# n11-5947 battery (2325z session, 2026-12-21) â class 5947@60 cost-child battery
+# n11-5947 battery (2325z session, 2026-12-21) — class 5947@60 cost-child battery
 
 Class 5947 (viable_rank 97 under ifadopted_r6, u60 band, groups_served 3;
 per-class-summary row `97,5947,60,60` of the published u60 band scan in
