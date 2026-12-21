@@ -1,0 +1,69 @@
+=== restladder4 (K2796): e31 inversion, raised-n in-window routes ===
+
+-- (0) baseline (K2794 adopted values):
+   e30 = 122725316.981217921 (route I n=16 k=15)
+   e29 = -57463971.391028523
+   e30/e29 = -2.135691530
+   drift-extrapolated e31 (x0.92 step model) = -262703925.174930125
+
+-- (1) route A disclosure: Q_16 (n=16, k=16) is past conditioning:
+   3-subset values: -281984567.5810  -662018575.0204  -263909951.9467
+   spread = 1.4118 (rel) -> k=16 n=16 fit past its conditioning;
+   the K2794-planned Q_16 route I is dead. (r=k+2 bar needs
+   Lambda_19 = e20-letter-gated, K2794 range statement.)
+
+-- (2) calibration: known e re-extraction, viable (n,k) region:
+   e30 @ n=16 k=15 (K2794 route I)    spread  0.00000   rel vs adopted 0.002530
+   e30 @ n=17 k=14                    spread  0.00000   rel vs adopted 0.000956
+   e30 @ n=18 k=13                    spread  0.00000   rel vs adopted 0.000957
+   e30 @ n=19 k=12 (window edge)      spread  0.00000   rel vs adopted 0.000960
+   e30 @ n=20 k=11 (window edge)      spread  0.00000   rel vs adopted 0.000961
+   e29 @ n=17 k=13                    spread  0.00000   rel vs adopted 0.000132
+   e29 @ n=18 k=12                    spread  0.00000   rel vs adopted 0.000132
+   e29 @ n=19 k=11                    spread  0.00000   rel vs adopted 0.000133
+   e29 @ n=20 k=10                    spread  0.00000   rel vs adopted 0.000133
+   [n=19/n=20 rows use in-window grids here; the K2794 e30 route
+    II failure was the k=12 n=20 fit, a different (deeper) config.]
+
+-- (3) e31 route I (n=17, R=14, k=15): j_max convergence scan:
+   jmax=20000: median -255252280.260456  spread 0.07861
+   jmax=18000: median -261630717.981182  spread 0.00415
+   jmax=16000: median -261959855.454463  spread 0.00019
+   jmax=14000: median -261973175.571077  spread 0.00002
+   jmax=12000: median -261974484.420701  spread 0.00002
+   jmax=10000: median -261975803.076124  spread 0.00002
+   [converged for jmax <= 16000; jmax=20000 sits on the window
+    edge (S/N ~ 6) and shows the K2791 noise law ~ 0.1/S/N.]
+
+-- (4) e31 two routes (5 subsets each, in-window):
+   route I  subset 1: -261973175.571077
+   route I  subset 2: -261974452.468622
+   route I  subset 3: -261972101.597082
+   route I  subset 4: -261977423.840587
+   route I  subset 5: -261972597.106693
+   route I  median = -261973175.571076721  spread 0.00002
+   route II subset 1: -261989211.973917
+   route II subset 2: -261982589.633827
+   route II subset 3: -262001464.165824
+   route II subset 4: -261975673.575755
+   route II subset 5: -261972860.629383
+   route II median = -261982589.633827180  spread 0.00011
+   cross-agreement route I vs II: rel = 0.000036  [PASS]
+
+-- (5) adoption and drift analysis:
+   ADOPTED e31 = -261977882.602451950 (mean of two routes)
+   e31/e30 = -2.134668616
+   drift step (e31/e30)-(e30/e29) = 0.001022914  [series: -0.004585,
+   -0.005319, +0.001023 -> monotone decline breaks at e31]
+   vs drift extrapolation rel = 0.00276
+   e30-sensitivity: e30 route-I 0.3% -> 0.002074 rel on e31
+
+-- (6) e30 controls at n=17/n=18 (bias disclosure):
+   e30 @ n=17 = 122607829.959268  (-0.096% vs adopted)
+   e30 @ n=18 = 122607626.167043  (-0.096% vs adopted)
+   [both raised-n controls sit 0.096% BELOW the adopted n=16
+    route-I e30; the e31 drift-step anomaly (+0.0010 vs model
+    -0.0049) is consistent with the adopted e30 being ~0.1-0.3%
+    high. Disclosed as OPEN: e30 bias vs drift-rule break.]
+
+=== restladder4 done: e31 = -261977882.60245195 ===
