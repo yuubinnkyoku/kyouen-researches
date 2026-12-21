@@ -1,8 +1,8 @@
-# claim: 2015z fast lane — restladder5 e32..e36 + e30-bias decision + L17 exhaustion (K2797) OPEN
+# claim: 2015z fast lane — restladder5 e32..e36 + e30-bias decision + L17 exhaustion (K2797) CLOSED
 
-- status: OPEN (staked 2026-12-21T20:33Z, reconstruction of the lost
-  1900z restladder5 package)
-- session: 2015z fast lane
+- status: CLOSED (staked 2026-12-21T20:32:33Z, closed 2026-12-21T20:36Z)
+- session: 2015z fast lane (reconstruction of the lost 1900z
+  restladder5 package)
 - prior HEAD observed: a603f6e3 (n11-34885 battery kit+claim 2015z,
   20:31:52Z)
 - scope: K2794 next-task 1 (second half: e32/e33) EXTENDED to e36;
@@ -47,3 +47,25 @@
   pushed; K2797 verified free at stake time)
 - verdicts: not consumed; 11x11 open-board UNKNOWN unchanged;
   check.py/build.py not run (no repo checkout, per convention)
+- close (2026-12-21): ALL DELIVERED. Kit pushed at
+  research/experiments/restladder5-2015z-20261221/ (commit 16abf8f9:
+  verify_restladder5.py deterministic byte-exact run1/run2
+  cmp-verified with fetch-back byte-exact checks, PROOF.md,
+  README.md, MANIFEST-sha256.txt, 2 output files; 10 sections,
+  K2796/K2794 verifications re-run internally, ~5 s). K2797 item
+  published (CLOSED). K2794 item next-task progress notes appended
+  (task 1 fully closed through e36, task 2 closed: L17 exhausted /
+  L18 gated). Session log
+  research/log/2026-12-21-restladder5-2015z.md. Results as staked:
+  e32 = 561259401.432810068 (3 routes, cross 5.3e-6..1.4e-5),
+  e33 = -1204099163.048211336 (cross 4.5e-6), e34 =
+  2585717249.143747807 (cross 7e-8, cleanest of the series),
+  e35 = -5561362418.832895279 (route I only, (19,16) 1-step
+  divergence disclosed), e36 = 11990705857.33394814 (COMPUTED-weak,
+  bar 7.6e-4), e37 impossible (e36 is the machine's last
+  extraction), e30-bias DECIDED as reading (a) via the recursive
+  corrected chain (x0.93 regime recovered, extrapolation 7.9e-5 vs
+  4.0e-3), Lambda_17 fit FAIL rel 0.45 (n=15 exhausted), Lambda_18
+  fit Lambda_19-gated. Prior 1900z values corroborated at rel
+  4.8e-8..7.1e-5. All COMPUTED/COMPUTED-weak; no new PROVED-grade
+  derivation.
