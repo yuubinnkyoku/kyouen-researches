@@ -1,0 +1,29 @@
+K10738_SLICE_START 06:47:04Z budget=3000 pid=3781 stop_at_win=1
+(node:3792) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL 362540 derived=99 expected=99 06:47:04Z
+GATE 362540 pp1 skip (already present)
+GATE 362540 pp1 done 06:47:04Z
+GATE 362540 pp2 skip (already present)
+GATE 362540 pp2 done 06:47:04Z
+GATE 362540 pp3 skip (already present)
+GATE 362540 pp3 done 06:47:04Z
+GATE 362540 pp4 skip (already present)
+GATE 362540 pp4 done 06:47:04Z
+THIRD 362540 A skip (already present)
+THIRD 362540 A done 06:47:04Z
+THIRD 362540 B skip (already present)
+THIRD 362540 B done 06:47:04Z
+KEY_DONE 362540 capres=15000000 res15=2 06:47:04Z
+(node:3826) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL 365744 derived=93 expected=93 06:47:04Z
+# forbidden quadruples: 95670
+(node:3837) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 365744 pp1 done 06:47:33Z
+# forbidden quadruples: 95670
+(node:3848) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 365744 pp2 done 06:48:01Z
+# forbidden quadruples: 95670
