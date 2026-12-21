@@ -440,17 +440,17 @@ def gate_last_class():
     import json
     import squaring
     out = squaring.main()
-    gate("K2594/exactly_one_class_squares_to_the_last_target",
+    gate("K2791/exactly_one_class_squares_to_the_last_target",
          len(out["preimages"]) == 1, len(out["preimages"]))
     pre = out["preimages"][0]["class"]
-    gate("K2594/the_preimage_is_the_class_realised_over_F3",
+    gate("K2791/the_preimage_is_the_class_realised_over_F3",
          pre[0] == 4 and pre[2] == 3 and list(pre[1]) == [4] * 6 + [1] * 3, pre)
-    gate("K2594/that_preimage_is_realised",
+    gate("K2791/that_preimage_is_realised",
          len(out["realised_preimages"]) == 1, out["realised_preimages"])
     path = os.path.join(OUT, "last_class_by_base_change.json")
     with open(path, encoding="utf-8") as fh:
         data = json.load(fh)
-    gate("K2594/base_changed_counts_match_the_target",
+    gate("K2791/base_changed_counts_match_the_target",
          data["check_counts_over_F9"] == data["expected_over_F9"],
          data["check_counts_over_F9"])
     return out

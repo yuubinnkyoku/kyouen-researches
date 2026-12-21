@@ -3,7 +3,7 @@
 For each class: is it realised over F_2 (census + explicit constructions)?  If it lies in S6,
 what is the smallest field where its six-point configuration exists (K2593)?  Classes outside
 S6 with no census witness have no realisation in the repository at all, since no sixer
-construction can reach them (K2594).
+construction can reach them (K2791).
 """
 import json
 import os

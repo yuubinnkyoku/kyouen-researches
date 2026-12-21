@@ -65,7 +65,7 @@ artifacts:
   note: 本番走査結果（34 ターゲット・doubling・admissible 類構造）
 - path: research/experiments/band8-minm-1430z-20261217/outputs/out-xcheck4-node.json
   role: data
-  note: Node 照合（allMatch: true・walkedM 86518389）
+  note: "Node 照合（allMatch: true・walkedM 86518389）"
 - path: research/experiments/band8-minm-1430z-20261217/outputs/out-sieve8.json
   role: data
   note: walkedM 真値（シーブ）

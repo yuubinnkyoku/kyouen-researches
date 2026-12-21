@@ -11,7 +11,7 @@ expensive F_16 count:
     (4, 4^6 1^3, t= 3)              11      13      89     369
 
 If nothing matches, those three classes do not occur at all over F_2 (not merely rarely),
-which is a stronger statement than the sampling of K2594 could make.
+which is a stronger statement than the sampling of K2791 could make.
 """
 import itertools
 import json
