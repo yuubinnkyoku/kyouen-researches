@@ -48,7 +48,38 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (1035z session, first task).**
+- **COMPLETE (59/59; battery finished 18:05:36Z at ck22 35a8246f, closure
+  published by the 1705z session ~18:35Z).**
+- All 59 keys measured LOSS(2) two-impl at the 15M resolving cap: gate 4/4
+  fresh-cold node-exact passes, third A/B pair-identical clean at the same
+  cap, 0 WIN rows, 0 escalations (no 30M battery, no A30/B30, no A60/B60),
+  0 legal mismatches (derived == expected on all 59 keys).
+- Session chain: 1035z (20/59; dual-driver near-miss and env-reset addenda
+  disclosed in the claim), 1400z takeover (34/59 cumulative; env-reset
+  addendum), 1705z takeover (remaining 7 keys; env reset ~17:45Z disclosed,
+  830412/855570 re-measured post-reset with all replay pin fields
+  node-exact identical to the lost pre-reset runs: cross-reset
+  determinism).
+- Closure artifacts (this push): deterministic merged-raw rebuild
+  (raw-gate-passes.txt 236 gate rows / raw-third.txt 118 third rows in
+  published priority order); builder-deterministic verdict CSV
+  output/costchild-verdict-28003.csv (59 rows, 0 gate==third mismatches,
+  0 pair mismatches, md5 d24b63feec4f6b752270db9b94a67395 over 2 runs);
+  final audit 59/59 ALL PASS with scripts/audit_28003.py (independent
+  re-parse of the per-key raws; gate node sum 1,115,327,084 over 4x59
+  passes, of which the 52 pre-takeover keys sum 989,458,900 exactly as
+  published in the ck19 audit; the 7 takeover keys add 125,868,184);
+  k18cal END bracket chain 12 gate rows (rr1..rr8, rc3, rc4, er1, er2)
+  node-exact 2,794,769 and 7 third rows (third x2, thirdRR2, thirdRC3,
+  thirdRR5, thirdRR7, thirdER1) node-exact 3,206,199/1,825,665
+  ttOverwrites=66,792.
+- MANIFEST-sha256 regenerated over the full kit. input/gate-*.csv now
+  covers all 59 keys: 20 published at staging, 5 staged from the 1705z
+  re-measurement, 34 regenerated deterministically from keys-28003.txt
+  with the driver printf format `kid,res,5,lo,hi,legal,0,0,0,0,0`.
+  scripts/audit_28003.py added (closure audit, independent of the
+  builder).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
-- 11x11 empty board: UNKNOWN (unchanged).
+- 11x11 empty board: UNKNOWN (unchanged). No verdict on the empty board
+  follows from this battery.
