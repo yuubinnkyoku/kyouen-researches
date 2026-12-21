@@ -1,0 +1,165 @@
+pi = 3.141592653589793238462643383279502884197169399375 err<=4.8E-58
+t*     = 0.179159788502486092067506981250459430872978099481
+alpha* = 4.383785948634058664023892536618217352138451860614
+S      = 0.910179721124454682608715515644937139240380756966
+c0     = 7.081159000130845621032323292129316155860489314522
+chi0   = alpha*+1 = 5.383785948634058664023892536618217352138451860614   (EXACT)
+gamma  = 0.939900887375401886327666099974921437030577748063
+d2     = 1.286212071467741006954506639716712351819858714613   (K2762 delta3)
+
+=== closed forms (PROVED-level asymptotic derivation) ===
+C_step = 2 tau S/alpha* = 8 tau^2 S/pi = 0.07439578859306267685337481759287334063615686874698
+W_c    = 49 pi/(256 S)                 = 0.66066124622979704503664995822387555618469560668009
+W_s    =  9 pi/(256 S) = (9/49) W_c    = 0.12134594318506476337407856375540571440127062163512
+band edges: gamma - W_c = 0.27923964114560484129101614175104588084588214138315
+            gamma - W_s = 0.81855494419033712295358753621951572262930712642812
+log-law constant (W_c+W_s)/2 = 29 pi/(256 S) = 0.39100359470743090420536426098964063529298311415760
+h_hi min margin*j constant: C_step*(c0-chi0) = 0.12627740670271665067423002503312981354461638503200
+
+=== mode 1: per-event verification (60-digit) ===
+j=      375 K'=     1650 even fire=1 s1*j-C=-2.432e-04 (rho-W)*j/W=-1.6510
+   h_lo=+2.916749e-08 h_hi=+3.354826e-04 hhi*rel-1)*j=-1.754
+   Lambda closed form: pred=-1.6592 meas=-1.6510 diff*j=+3.077 frac(x*)=0.998392
+   eps*j=0.333652 d(lo-edge)=+0.054933 d(hi-edge)=+0.602819 bandclass=FIRE OK  [recorded h_lo 2.916749e-8]
+j=     5013 K'=    21982 even fire=1 s1*j-C=-1.824e-05 (rho-W)*j/W=-1.6586
+   h_lo=+9.467518e-10 h_hi=+2.518214e-05 hhi*rel-1)*j=-1.761
+   Lambda closed form: pred=-1.6593 meas=-1.6586 diff*j=+3.092 frac(x*)=0.999932
+   eps*j=0.599067 d(lo-edge)=+0.319865 d(hi-edge)=+0.340577 bandclass=FIRE OK  [recorded h_lo 9.467518e-10]
+j=    52404 K'=   229734 even fire=1 s1*j-C=-1.745e-06 (rho-W)*j/W=-1.6592
+   h_lo=+8.362797e-12 h_hi=+2.409619e-06 hhi*rel-1)*j=-1.762
+   Lambda closed form: pred=-1.6593 meas=-1.6592 diff*j=+3.093 frac(x*)=0.999993
+   eps*j=0.587938 d(lo-edge)=+0.308702 d(hi-edge)=+0.351938 bandclass=FIRE OK  [recorded h_lo 8.362797e-12]
+j=  2781506 K'= 12193533 odd  fire=1 s1*j-C=-3.288e-08 (rho-W)*j/W=-1.6593
+   h_lo=+8.511968e-16 h_hi=+4.539891e-08 hhi*rel-1)*j=-1.381
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.100 frac(x*)=1.000000
+   eps*j=0.907075 d(lo-edge)=+0.088520 d(hi-edge)=+0.032826 bandclass=FIRE OK  [recorded h_lo 8.511968e-16]
+j=  1156027 K'=  5067781 odd  fire=0 s1*j-C=-7.910e-08 (rho-W)*j/W=-1.6593
+   h_lo=-7.916205e-15 h_hi=+1.092338e-07 hhi*rel-1)*j=-1.381
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.100 frac(x*)=1.000000
+   eps*j=0.676352 d(lo-edge)=-0.142202 d(hi-edge)=+0.263548 bandclass=out OK  [recorded h_lo -7.916205e-15]
+j=   958766 K'=  4203031 odd  fire=0 s1*j-C=-9.538e-08 (rho-W)*j/W=-1.6593
+   h_lo=-1.068621e-12 h_hi=+1.317092e-07 hhi*rel-1)*j=-1.381
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.100 frac(x*)=0.999986
+   eps*j=958753.614680 d(lo-edge)=+958752.796126 d(hi-edge)=-958752.674780 bandclass=out OK
+j=  4406985 K'= 19319285 odd  fire=0 s1*j-C=-2.075e-08 (rho-W)*j/W=-1.6593
+   h_lo=-2.001923e-15 h_hi=+2.865392e-08 hhi*rel-1)*j=-1.381
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.100 frac(x*)=1.000000
+   eps*j=0.295939 d(lo-edge)=-0.522615 d(hi-edge)=+0.643961 bandclass=out OK
+j=  9218503 K'= 40411950 even fire=0 s1*j-C=-9.920e-09 (rho-W)*j/W=-1.6593
+   h_lo=-9.237541e-16 h_hi=+1.369825e-08 hhi*rel-1)*j=-1.762
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.093 frac(x*)=1.000000
+   eps*j=9218502.224054 d(lo-edge)=+9218501.944814 d(hi-edge)=-9218501.284153 bandclass=out OK  [recorded h_lo -9.2375e-16]
+j= 12404542 K'= 54378863 odd  fire=0 s1*j-C=-7.372e-09 (rho-W)*j/W=-1.6593
+   h_lo=-2.550668e-16 h_hi=+1.017993e-08 hhi*rel-1)*j=-1.381
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.100 frac(x*)=1.000000
+   eps*j=0.291001 d(lo-edge)=-0.527554 d(hi-edge)=+0.648900 bandclass=out OK  [recorded h_lo -2.5506683788e-16]
+j= 17216060 K'= 75471528 even fire=0 s1*j-C=-5.312e-09 (rho-W)*j/W=-1.6593
+   h_lo=-6.226369e-16 h_hi=+7.334861e-09 hhi*rel-1)*j=-1.762
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.093 frac(x*)=1.000000
+   eps*j=17216057.798655 d(lo-edge)=+17216057.519415 d(hi-edge)=-17216056.858754 bandclass=out OK  [recorded h_lo -6.2264e-16]
+j= 19997561 K'= 87665033 odd  fire=0 s1*j-C=-4.573e-09 (rho-W)*j/W=-1.6593
+   h_lo=-3.295614e-13 h_hi=+6.314970e-09 hhi*rel-1)*j=-1.381
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.100 frac(x*)=0.999911
+   eps*j=19995790.314806 d(lo-edge)=+19995789.496251 d(hi-edge)=-19995789.374905 bandclass=out OK
+j=  1999974 K'=  8767464 even fire=0 s1*j-C=-4.572e-08 (rho-W)*j/W=-1.6593
+   h_lo=-2.859306e-13 h_hi=+6.313977e-08 hhi*rel-1)*j=-1.762
+   Lambda closed form: pred=-1.6593 meas=-1.6593 diff*j=+3.093 frac(x*)=0.999992
+   eps*j=1999958.906143 d(lo-edge)=+1999958.626903 d(hi-edge)=-1999957.966243 bandclass=out OK
+j= 19181152 K'= 84086071 odd  fire=0 s1*j-C=-5.347e-09 (rho-W)*j/W=-1.6480
+   h_lo=-1.173765e-09 h_hi=+7.757176e-09 hhi*rel-1)*j=-1.461
+   Lambda closed form: pred=-1.6480 meas=-1.6480 diff*j=+3.080 frac(x*)=0.697373
+   eps*j=13376418.889798 d(lo-edge)=+13376418.071243 d(hi-edge)=-13376417.949897 bandclass=out OK
+j=      554 K'=     2435 odd  fire=0 s1*j-C=-1.847e-04 (rho-W)*j/W=-1.6424
+   h_lo=-4.056235e-05 h_hi=+2.679363e-04 hhi*rel-1)*j=-1.457
+   Lambda closed form: pred=-1.6480 meas=-1.6424 diff*j=+3.069 frac(x*)=0.696882
+   eps*j=387.010297 d(lo-edge)=+386.193704 d(hi-edge)=-386.072718 bandclass=out OK
+j=  1091108 K'=  4783191 odd  fire=0 s1*j-C=-1.175e-07 (rho-W)*j/W=-1.6221
+   h_lo=-6.818357e-08 h_hi=+1.839166e-07 hhi*rel-1)*j=-1.641
+   Lambda closed form: pred=-1.6221 meas=-1.6221 diff*j=+3.030 frac(x*)=0.000000
+   eps*j=1.320908 d(lo-edge)=+0.502354 d(hi-edge)=-0.381008 bandclass=out OK
+j=  1560559 K'=  6841163 odd  fire=0 s1*j-C=-6.572e-08 (rho-W)*j/W=-1.6480
+   h_lo=-1.442698e-08 h_hi=+9.534497e-08 hhi*rel-1)*j=-1.461
+   Lambda closed form: pred=-1.6480 meas=-1.6480 diff*j=+3.080 frac(x*)=0.697373
+   eps*j=1088292.363954 d(lo-edge)=+1088291.545400 d(hi-edge)=-1088291.424054 bandclass=out OK
+j=      982 K'=     4311 odd  fire=0 s1*j-C=-9.457e-05 (rho-W)*j/W=-1.6546
+   h_lo=-3.167395e-06 h_hi=+1.315871e-04 hhi*rel-1)*j=-1.390
+   Lambda closed form: pred=-1.6577 meas=-1.6546 diff*j=+3.091 frac(x*)=0.958005
+   eps*j=941.699269 d(lo-edge)=+940.881819 d(hi-edge)=-940.760678 bandclass=out OK
+j=      995 K'=     4368 even fire=0 s1*j-C=-9.373e-05 (rho-W)*j/W=-1.6542
+   h_lo=-3.889857e-06 h_hi=+1.306256e-04 hhi*rel-1)*j=-1.761
+   Lambda closed form: pred=-1.6573 meas=-1.6542 diff*j=+3.084 frac(x*)=0.947235
+   eps*j=943.437002 d(lo-edge)=+943.157956 d(hi-edge)=-942.498393 bandclass=out OK
+
+K_lo' identification: ALL PASS
+band classification (events): ALL 18/18 OK
+
+=== mode 2: full candidate route j <= 2*10^7 (float scan, 60-digit truth) ===
+float candidate scan (eps*j < 2.5): 42 candidates
+(K2759 mode1 with eps<2/j found 35; superset threshold 2.5 is float-noise safe)
+60-digit ground truth: fires = [375, 5013, 52404, 2781506]
+   cross-check vs DD scan fires {375, 5013, 52404, 2781506}: MATCH
+band formula classification: 42/42 agree with 60-digit truth
+K_lo' identification over candidates: ALL PASS
+h_hi side fires for all candidates: YES (margin>0 all)
+closest |epsj - lower edge| among candidates: +0.054933 at j=375
+
+quantitative identity, near branch (epsj < gamma, frac(x*) -> 1):
+   m_lo = (C_step/j^2)*(epsj-edge_lo)*(1+O(1/j))
+   j        epsj-edge_lo   m_lo*j^2/(C_step*(epsj-edge_lo))
+           1 +0.860787    -0.385143
+           3 +0.623719    -2.567795
+           5 -0.181478    +0.945496
+          13 +0.662395    -16.463276
+          91 -0.289679    +0.983734
+         190 -0.719879    +0.992148
+         375 +0.054933    +1.003639
+         560 -0.094085    +0.996873
+        2509 -0.556878    +0.999391
+        5013 +0.319865    +0.999807
+       52404 +0.308702    +0.999982
+     1156027 -0.142202    +0.999999
+     2781506 +0.088520    +1.000000
+     4406985 -0.522615    +1.000000
+    12404542 -0.527554    +1.000000
+
+deep non-fire law, far branch (epsj > gamma, frac(x*) -> 0):
+   m_lo = -s1*(1+O(1/j)),  m_lo*j/C_step -> -1
+   j        epsj         m_lo*j/C_step
+           2 1.697462    -0.223219
+           4 2.465211    -0.312938
+           6 2.303248    -0.570508
+           8 1.211573    -0.725262
+          26 1.549435    -0.910301
+          39 1.903629    -0.917828
+          52 1.977473    -0.946081
+          65 1.770968    -0.951827
+          78 1.284113    -0.972399
+         177 1.995128    -0.983753
+         276 1.678307    -0.990690
+         745 1.259596    -0.997101
+         930 1.944844    -0.996364
+        2694 1.359447    -0.999160
+        7517 1.013911    -0.999673
+       10021 1.505776    -0.999760
+       12525 2.074662    -0.999719
+       54908 1.460499    -0.999947
+       57412 2.410082    -0.999942
+      117323 1.242896    -0.999977
+      182242 1.816634    -0.999985
+      247161 2.309152    -0.999985
+      961270 2.366361    -0.999997
+     1026189 1.884244    -0.999997
+     1091108 1.320908    -0.999998
+     7593024 1.327141    -1.000000
+    15590581 2.043786    -1.000000
+
+=== summary ===
+W_c = 49 pi/(256 S) = 0.66066124622979704503664995822387555618469560668009   (K2759 observed w_c*j ~ 0.658 at j=375)
+W_s =  9 pi/(256 S) = 0.12134594318506476337407856375540571440127062163512   (K2759 observed w_s*j ~ 0.121)
+band edges: c-side (gamma-W_c, gamma) = (0.279239641145604841291016141751045880845882141383, ...)
+            s-side (gamma-W_s, gamma) = (0.818554944190337122953587536219515722629307126428, ...)
+log-law constant (W_c+W_s)/2 = 29 pi/(256 S) = 0.39100359470743090420536426098964063529298311415760
+h_hi margin law: margin_hi*j >= C_step*(c0-chi0) = 0.12627740670271665067423002503312981354461638503200 (asymptotic)
+corrigendum (K2759 SS4 float): eps*j of the tightest near-misses needs
+  60-digit evaluation: j=12404542 exact eps*j = 0.291001 (float report 0.370),
+  j=4406985 exact 0.295939 (float 0.296 ok). Band classification unchanged.
