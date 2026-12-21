@@ -3729,10 +3729,32 @@
    },
    "gate": "LINECENSUS/q2_histogram_has_only_possible_values",
    "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 5.3,
+    "df": 8,
+    "p_chi2": 0.4675,
+    "p_tv": 0.3317,
+    "tv": 0.0692
+   },
+   "gate": "LINECENSUS/q4_136_smooth_of_200_exact_tv_0.0692_p_0.3317",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 3.6,
+    "df": 8,
+    "p_chi2": 0.72,
+    "p_tv": 0.472,
+    "tv": 0.0412
+   },
+   "gate": "LINECENSUS/q5_292_smooth_of_400_exact_tv_0.0412_p_0.472",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 239,
+ "gates_total": 241,
  "incidence": {
   "collision": [
    {
@@ -5041,6 +5063,8 @@
   "q2_tv": 0.0392,
   "q3_p": 0.5757,
   "q3_tv": 0.029,
+  "q4_tv": 0.0692,
+  "q5_tv": 0.0412,
   "witness_fermat_F2": 3
  },
  "lines_verification": {

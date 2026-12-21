@@ -1045,6 +1045,14 @@ class LineCountCensusTests(unittest.TestCase):
         self.assertEqual(self.d["3"]["mean_obs"], 1.015)
         self.assertEqual(self.d["2"]["mean_exact"], 1.0)
 
+    def test_q4_and_q5_exact_fit(self):
+        self.assertEqual(self.d["4"]["smooth"], 136)
+        self.assertEqual(self.d["4"]["exact"]["tv"], 0.0692)
+        self.assertEqual(self.d["4"]["exact"]["p_tv"], 0.3317)
+        self.assertEqual(self.d["5"]["smooth"], 292)
+        self.assertEqual(self.d["5"]["exact"]["tv"], 0.0412)
+        self.assertEqual(self.d["5"]["exact"]["p_tv"], 0.472)
+
 
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):

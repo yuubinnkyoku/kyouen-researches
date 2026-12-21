@@ -919,8 +919,17 @@ def gate_line_count_census():
     gate("LINECENSUS/q2_histogram_has_only_possible_values",
          set(d["2"]["hist"]) == {"0", "1", "2", "3", "5", "9"},
          d["2"]["hist"])
+    gate("LINECENSUS/q4_136_smooth_of_200_exact_tv_0.0692_p_0.3317",
+         d["4"]["smooth"] == 136 and d["4"]["tried"] == 200
+         and d["4"]["exact"]["tv"] == 0.0692 and d["4"]["exact"]["p_tv"] == 0.3317,
+         d["4"]["exact"])
+    gate("LINECENSUS/q5_292_smooth_of_400_exact_tv_0.0412_p_0.472",
+         d["5"]["smooth"] == 292 and d["5"]["tried"] == 400
+         and d["5"]["exact"]["tv"] == 0.0412 and d["5"]["exact"]["p_tv"] == 0.472,
+         d["5"]["exact"])
     return {"q2_tv": d["2"]["exact"]["tv"], "q2_p": d["2"]["exact"]["p_tv"],
             "q3_tv": d["3"]["exact"]["tv"], "q3_p": d["3"]["exact"]["p_tv"],
+            "q4_tv": d["4"]["exact"]["tv"], "q5_tv": d["5"]["exact"]["tv"],
             "witness_fermat_F2": 3}
 
 

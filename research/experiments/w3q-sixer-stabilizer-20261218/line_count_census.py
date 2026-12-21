@@ -25,6 +25,7 @@ for p in (os.path.join(os.path.dirname(HERE), "w3q-e6-trace-set-20261217"),
 
 import census  # noqa: E402
 import das_exact_prediction as D  # noqa: E402
+import gf4_smooth  # noqa: E402
 import lines_on_surface as L  # noqa: E402
 import smooth_on_surface  # noqa: E402
 
@@ -52,7 +53,11 @@ def run(q, samples, seed):
             continue
         tried += 1
         f = {tuple(e): c for e, c in zip(census.MONO, cs) if c}
-        if not smooth_on_surface.is_smooth_on_surface(f, q):
+        if q == 4:
+            ok = gf4_smooth.is_smooth(f)
+        else:
+            ok = smooth_on_surface.is_smooth_on_surface(f, q)
+        if not ok:
             continue
         smooth += 1
         w = L.count_lines(f, q)
@@ -93,7 +98,8 @@ def main():
     rows = D.parse_table()
     matched, _ = D.match(rows)
     out = {"by_q": {}}
-    for q, samples, seed in ((2, 1500, 20261222), (3, 800, 20261222)):
+    for q, samples, seed in ((2, 1500, 20261222), (3, 800, 20261222),
+                              (4, 200, 20261222), (5, 400, 20261222)):
         r = run(q, samples, seed)
         hist = {int(k): v for k, v in r["hist"].items()}
         ex, sp = predicted(q, matched)
