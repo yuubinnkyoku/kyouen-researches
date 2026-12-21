@@ -1,0 +1,10 @@
+source tokens: 6930   inverted tokens: 6930
+TOKEN-SEQUENCE EXACT MATCH: 6930 tokens
+  feature 'EAc0 * D1'              (EA'(c0) first alive at d1 (two-char letter WITH a prime)): OK
+  feature 'EB0'                    (EB(c0) bare two-char letter (position 21)): OK
+  feature 'Tcccccccccc0'           (T 10th derivative (TOP; last order for T)): OK
+  feature 'D1 ** 10'               (d1^10 exponent-10 multiset): OK
+  feature 'D19'                    (D-index 19 (d19 = -e20, deepest d in the n=21 equation)): OK
+  feature '3628800'                (denominator 10!): OK
+DBG-DFORM21: PASS
+dform-e21-final.txt written, 111 lines

@@ -1,6 +1,7 @@
-# claim 2026-12-21 2220z — e21twentyfirst (fast lane)
+# claim 2026-12-21 2220z — e21twentyfirst (fast lane) CLOSED
 
-status: STAKED (2026-12-21 22:23Z)
+status: CLOSED (2026-12-21 2220z セッション — K2800 として公刊・全検証 PASS。
+  staked 2026-12-21T22:23Z)
 
 - session: fast lane 2220z (2026-12-21)
 - task: K2798 次課題1 — 二十一次交差定数 e21 の閉形式（j⁻²¹ 方程式）
@@ -23,3 +24,13 @@ status: STAKED (2026-12-21 22:23Z)
 - K: K2800 (仮・items 上の空き確認済み・search_code で K2800 参照 0件)
 - outputs: research/experiments/e21twentyfirst-2220z-20261221/
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費
+
+- result: **e21 = −144902.46839746455068430110137273261951502282345607483…**
+  [PROVED級導出・60桁・prec130 全桁はキット outputs/prec130-e21-values.txt]。
+  K2791 ラダー反転値 −144902.468397464429 と rel 8.40e-16 一致・生存予想
+  791 項 + G′d₂₀ = 792 = p(21) 全部的中・独立再実装の 3 壁
+  （44 公刊定数 50 桁接頭 + 32 prec130 定数 100 桁接頭 +
+  n=20 D-form バイト完全一致）ALL PASS・決定性 byte-exact。
+  副産物: K2791 関係の n=20 閉環（C₂₀ diff 2.56e-10）・e22 ≈ +303120
+  三重一致・e23 ≈ −6.36e5・ノイズ窓 7 回目定量確認。
+  K2800 へ昇格。

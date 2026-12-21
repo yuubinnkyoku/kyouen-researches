@@ -1,0 +1,98 @@
+=== rest(j) = j^21*(T_lo(x_trunc19)-1), e21 = rest/G' (Richardson) ===
+-- prec62 (valid j <~ 1e3; one-j-power-per-order law: e20 was j <~ 1e3 marginal):
+  j=     100: rest=+10405.714061  e21_raw=-139869.665448
+  j=    1000: rest=-130965.156845  e21_raw=+1760384.012618  [MARGINAL: tLoX noise ~1e-61*1e63 ~ 1e2 rest ~ 1.4e3 e21-units vs signal 1.4e5: informational]
+  j=   10000: rest=-141873361356604430534836224.000000  e21_raw=+1907007964289983471241134080.000000  [GARBAGE: noise ~1e-61*1e84 ~ 1e23: excluded]
+  rich(1e2,1e3): e21 = +1971523.310181  [informational: noise-limited at j=1e3]
+-- prec130 (primary pair (3e4,3e5) truncation-limited ~1e-5; (1e5,1e6) noise-limited ~7e-5; (3e5,3e6) garbage):
+  j=      10000: rest=+10776.2883205694  e21_raw=-144850.7842226745
+  j=      30000: rest=+10778.8514785314  e21_raw=-144885.2372207605
+  j=     100000: rest=+10779.7488030517  e21_raw=-144897.2987169449
+  j=     300000: rest=+10780.0052023704  e21_raw=-144900.7451394310
+  j=    1000000: rest=+10779.5870000000  e21_raw=-144895.1238216350  [noise ~9.7e0 abs: upper leg of the old primary pair]
+  j=    3000000: rest=-5320135639.0458002090  e21_raw=+71511247338.8298339844  [NOISE-GARBAGE: ~9.7e-126*3.5e136 ~ 3e11 in e21 units: excluded]
+  rich(1e4,1e5):  e21 = -144902.46699409  [truncation-scaling witness ~8e-5]
+  rich(3e4,3e5):  e21 = -144902.46824151  [PRIMARY; truncation-limited ~1e-5]
+  rich(1e5,1e6):  e21 = -144894.88216660  [old primary, now noise-limited ~7e-5]
+  rich(3e5,3e6):  e21 = +79456957587.6715  [noise-garbage, informational]
+  closed form e21 = -144902.4683974645
+  (rest(j) = G'e21 + C21/j + ...; the PRIMARY pair MOVES from the e20
+   kit's (1e5,1e6) to (3e4,3e5) -- the (1e5,1e6) pair died to noise,
+   7th quantitative confirmation of the one-j-power-per-order law)
+
+=== C21 extraction and the K2791 relation C_n = G'e_{n+1} + H'(c0)e_n ===
+  C21 = (rest - G'e21)*j at j=1e4/3e4/1e5/3e5 (1e6 garbage ~7e5):
+    j=      10000: C21 = -38450.849413  [noise ~7.2e-127*j^22: <=2e-6 here; truncation C21'/j ~ -0.5 at 1e5]
+    j=      30000: C21 = -38457.809378  [noise ~7.2e-127*j^22: <=2e-6 here; truncation C21'/j ~ -0.5 at 1e5]
+    j=     100000: C21 = -38460.245903  [noise ~7.2e-127*j^22: <=2e-6 here; truncation C21'/j ~ -0.5 at 1e5]
+    j=     300000: C21 = -38460.942106  [noise ~7.2e-127*j^22: <=2e-6 here; truncation C21'/j ~ -0.5 at 1e5]
+  K2791 relation at n=20 CLOSED: C20 = G'e21 + H'(c0)*e20
+    = +18413.125562317  vs K2791 extraction +18413.125562317
+    |diff| = 2.56e-10  -> PASS (the e20 kit PREDICTED e21 from this relation; now verified) [H'(c0) = 0.1098002252577759816492...]
+  H'-route e22 prediction: e22 = (C21 - H'(c0)*e21)/G' = +303116.87
+
+=== Newton e21_j at prec130 (end-to-end; deviation = e22/j) ===
+  j=     100000: e21_j = -144899.437246  (closed -144902.468397, diff +3.031e+00)
+  j=     300000: e21_j = -144901.457999  (closed -144902.468397, diff +1.010e+00)
+  j=    1000000: e21_j = -144895.330844  (closed -144902.468397, diff +7.138e+00)  [marginal: j^19-amplified Newton noise ~2e1]
+  j=    3000000: e21_j = +71565237411.650482  (closed -144902.468397, diff +7.157e+10)  [GARBAGE: j^19 noise ~2e11: excluded]
+
+=== first sharp e22 estimate (e22_j at prec130) ===
+  j=      10000: e22_j = +303057.9430
+  j=      30000: e22_j = +303100.3428
+  j=     100000: e22_j = +303115.1856
+  j=     300000: e22_j = +303119.4266
+  j=    1000000: e22_j = +7137553.9434  [GARBAGE: noise ~2e7: excluded]
+  -> e22 (H'-route)  = +303116.87
+  -> e22 (Newton 3e5) = +303119.43   |diff| = 2.56  -> PASS (triple agreement with the prec62 j=1e2 tail ~ +3.0e5)
+  -> ratio e21/e20 = -2.084415  (e17/e16 = -2.045939, e18/e17 = -2.057113, e19/e18 = -2.067145, e20/e19 = -2.076200)
+  -> ratio drift: -0.0091 -> -0.0082 (new)  (drift law ~ x0.89/step predicted ~ -0.0081: confirmed)
+
+=== route (b): per-letter Decimal convolution of the d-array ===
+  C_H(pos  2) = -12102.89524125
+  C_K(pos  3) = -11768.49081382
+  C_L(pos  4) = -10231.85539953
+  C_M(pos  5) = -7904.62611968
+  C_N(pos  6) = -5149.82170208
+  C_P(pos  7) = -2277.27161170
+  C_Q(pos  8) = +459.81328565
+  C_R(pos  9) = +2866.77960473
+  C_S(pos 10) = +4807.69729520
+  C_T(pos 11) = +6203.55813778
+  C_U(pos 12) = +7028.42014035
+  C_V(pos 13) = +7303.53404729
+  C_W(pos 14) = +7089.62103377
+  C_X(pos 15) = +6477.60650348
+  C_Y(pos 16) = +5578.24550977
+  C_Z(pos 17) = +4511.19136468
+  C_J(pos 18) = +3394.15047136
+  C_E(pos 19) = +2332.82310124
+  C_EA(pos 20) = +1412.34198630
+  C_EB(pos 21) = +749.31181197
+  sum_p C_p (route b)      = +10780.1334055107
+G'(c0) * e21 (D-form)     = +10780.1334055107
+  |route-b - D-form| = 5.16e-58  (prec62 noise floor ~1e-52)
+
+=== cross-validation vs the e20 kit prec130 published constants ===
+-- my prec130 constants vs K2798 published (prefix-100 match):
+  32 constants cross-validation: PASS  (fresh reimplementation: identical below ~1e-115)
+-- my prec130 closed-form e21 vs K2791 ladder inversion -144902.468397464429:
+  mine (prec130 D-form)  : -144902.468397464544978
+  K2791 (ladder inversion): -144902.468397464428563
+  |diff| = 1.217e-10  rel = 8.40e-16  -> PASS (inversion precision ~1e-14: confirmed and extended)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  EB(c0)      : prec130 - prec62 = +2.1314e-55
+  EA'(c0)     : prec130 - prec62 = -1.3864e-54
+  E"(c0)      : prec130 - prec62 = +3.7313e-54
+  J3rd(c0)    : prec130 - prec62 = -6.5249e-54
+  Z4th(c0)    : prec130 - prec62 = +7.6577e-54
+  Y5th(c0)    : prec130 - prec62 = -5.4452e-54
+  X6th(c0)    : prec130 - prec62 = +1.3244e-54
+  W7th(c0)    : prec130 - prec62 = +1.2152e-54
+  V8th(c0)    : prec130 - prec62 = -1.1109e-54
+  U9th(c0)    : prec130 - prec62 = +3.0460e-55
+  T10th(c0)   : prec130 - prec62 = -2.1662e-56
+  e21         : prec130 - prec62 = -8.5136e-53
+  (in-run prec62 arithmetic noise; extends the K2790/K2798 tables)
+DBG-EQ21: PASS
