@@ -27,6 +27,9 @@ relations:
 - type: depends_on
   target: K2701
   note: 形式宇宙と命名規約（F_j = {+g_{2r}+f_{2k−4−2j}}・ep− 窓と box の定義・famdrift.js 規約）
+- type: related
+  target: K2754
+  note: T_lo > T_hi の全称証明（次課題1 クローズ・PHASE-GAP 分解・定量下界 D > (19093/5250)δ）
 artifacts:
 - path: research/experiments/epminus-confine-0100z-20261221/README.md
   role: writeup
@@ -117,15 +120,30 @@ j=3,5・k ≤ 300 から j=0..12・k ≤ 1000 に拡張**（構造的な原因�
 ## エピステミック状態
 
 - (A)/(B)・PHASE-EXACT・LEFT-GATE は全称 PROVED（初等変形のみ・機械は補助確認）。
-- T_lo > T_hi は census + 漸近論証 [COMPUTED+ASYMPTOTIC]（全称証明は次課題）。
+- T_lo > T_hi は [PROVED・全称]（2026-12-21 0110z に K2754 で昇格・PHASE-GAP 分解）。
 - 符号構造法則・閉じ込め曲線・K2 一致は有限計算 [COMPUTED]。
 - k_death(j,s) 漸近式自体は K2749 の [ASYMPTOTIC]（本 item は有限確認の拡張）。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。
 
+## 追補（2026-12-21 0110z・K2754）: T_lo > T_hi 全称証明 [PROVED]
+
+次課題1 を K2754 がクローズ。m := k−j−2・δ := t−u = π/((4k−4)(4k−3)) とおくと
+D := T_lo−T_hi = 2[c1·sin(kδ)+c2·sin(mδ)−c3·sin(δ)]（PHASE-GAP 分解・
+c1 = cos(π/4−(3/4)u−t) ∈ [√2/2,1]・c2 = cos(π/4−m(u+t)) ∈ [√2/2,1]・
+c3 = sin(π/4−(u+t)) ∈ (0,√2/2)）に完全分解し、k ≥ 3・0 ≤ j ≤ k−3 で
+D > (19093/5250)δ ≈ 3.6368δ > 0 [PROVED・全称・初等三角のみ]。
+全寄与が δ の定数倍（kδ・mδ・δ）になるため k+m ≥ 4 の粗い評価で全域正。
+sliver 位相窓（幅 → 1/2）と「右腕は c = j+3 ちょうど」（K2749 追補⑧）の
+機構記述が全称基盤を得た。系 [ASYMPTOTIC]:
+D/δ → √2k+2m·cos(π/4−(m/k)(π/2))−√2（j=0: √2π/(8k) = 本 item の漸近と一致・
+j=k−3: √2π/(16k) 全域最小・j~k/2: c2 → 1 で plateau 比 1.138 の正体）。
+次課題2（符号構造法則の全称化）は PHASE-EXACT の r 依存余弦と閾値の分離を
+そのまま使う（K2754 §次課題）。
+
 ## 次課題
 
-1. T_lo > T_hi の全称証明（有理数評価・K2752 BAND-NEG 流）。
+1. ~~T_lo > T_hi の全称証明~~ クローズ（K2754・PHASE-GAP 分解・定量下界 D > (19093/5250)δ）。
 2. 符号構造法則の k ≥ K(j) 全称証明（一様誤差評価）。LEFT-GATE が左端の h_hi 側を
    全称カバー済み。残るは r ≥ j+3 での h_hi > 0・c ≥ j+2 側の h_lo 符号・
    r = j+2 の h_lo 単一交叉（K2749 追補⑥ PROVED 済み）。linger 死・腕死の順序

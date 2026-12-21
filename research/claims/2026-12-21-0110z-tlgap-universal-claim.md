@@ -1,6 +1,6 @@
 # 2026-12-21 0110z T_lo > T_hi universal claim (fast lane s11)
 
-status: OPEN
+status: CLOSED
 
 K2753 次課題1「T_lo > T_hi の全称証明（有理数評価・BAND-NEG 流）」に着手する。
 目標: 全有効 (j,k)（j ≥ 0・k ≥ j+3・実メンバー存在域 k ≥ 2j+5 を含む広域
@@ -66,3 +66,12 @@ t = w/2 = π/(4k−4)）とおくと、K2753 の T_lo/T_hi から積和公式で
 
 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
 （repo checkout なし・慣例開示）。
+
+## 結果（0110z セッション・2026-12-21）
+
+- 定理 T-GAP [PROVED・全称]: T_lo − T_hi > (19093/5250)·δ > 0（k ≥ 3・0 ≤ j ≤ k−3・実メンバー域 k ≥ 2j+5 を含む）。PHASE-GAP 分解 D = 2[c1·sin(kδ)+c2·sin(mδ)−c3·sin(δ)]・中間 m-form（t−(3/4)u = kδ は正確な有理恒等式）。
+- 予測どおり初等三角（積和公式）+ 有理定数のみで完了（BAND-NEG 流・機械認証は独立確認）。
+- kit: research/experiments/tlgap-0110z-20261221/（tlgap.js 5 モード・ALL OK・決定性 2 回 byte 一致・md5 37857ec4ed9b2318007889e7a52531b4）。
+- K item: K2754（proposition/proved）。K2753 に追補（次課題1 クローズ・閾値順序を [PROVED] に昇格・relation 追加）。
+- mode[2] per-(k,j) 厳密鎖 48,045 点 slack > 0（min 6.946e-5）・mode[3] census 違反 0・漸近系 [ASYMPTOTIC]（j=k/2 plateau の正体 = c2 → 1・全域最小は j=k−3 で √2π/(16k)）。
+- 11×11 空盤 UNKNOWN 不変・verdicts 不消費。
