@@ -1,6 +1,6 @@
-# claim: restladder3 (1710z fast lane, 4th package) — OPEN
+# claim: restladder3 (1710z fast lane, 4th package) — CLOSED
 
-- date: 2026-12-21 18:35Z (stake)
+- date: 2026-12-21 18:30Z (stake) / 2026-12-21 18:32Z (close)
 - lane: fast lane (high-speed rigorous results)
 - task: K2792 next-task 1 (+ next-task 2) — two-route inversions of
   e28/e29/e30 (route I: N_16/O_16/P_16 = n=16 13/14/15-param tops
@@ -30,3 +30,20 @@
 - expected outputs: research/experiments/restladder3-1710z-20261221/
   (kit), K2794 item, K2792 next-task 1 (+2) inline close, session
   log, this claim updated to CLOSED.
+- close (2026-12-21): ALL DELIVERED. Kit pushed at
+  research/experiments/restladder3-1710z-20261221/ (commit 1bf507c9:
+  verify_restladder3.py 30 PASS / 0 FAIL byte-exact, PROOF.md,
+  README.md, MANIFEST-sha256.txt, 2 output files). K2794 item
+  published (CLOSED). K2792 next-tasks 1 and 2 closed inline;
+  next-task 3 progress note. Session log
+  research/log/2026-12-21-restladder3-1710z.md. Results as staked:
+  e28 = +26973667.255616367 (cross rel 9e-6), e29 =
+  -57463971.391028523 (cross rel 9.7e-4), e30 = +122725316.981217921
+  (route I only; route II 12-param n=20 fit past conditioning,
+  CHECK 5.4% disclosed), Lambda_14 rel 2e-5 PASS, Lambda_15
+  rel 3.5e-3 PASS (residual tracks e30 uncertainty), Lambda_16
+  rel 0.196 WEAK (sign correct, extractability edge). Additional:
+  drift law 17 steps continuing; Lambda_19 machine generation
+  declared impossible without the e20 letter (range statement,
+  PROOF.md section 4).
+
