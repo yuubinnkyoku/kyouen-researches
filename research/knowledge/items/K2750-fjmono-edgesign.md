@@ -1,6 +1,6 @@
 ---
 id: K2750
-title: "定理 F_j 窓の θ 単調性 (MONO) と edge-sign 判定の全称化・順序・MIRROR [PROVED]: (1) **補題 M−** [PROVED・全称] — ep− 窓で全 member r ≤ k−1 について h′(θ) ≥ 2k−2j−4 ≥ 2 > 0（j ≥ 0・k ≥ j+3・初等不等式のみ: 2kθ = π/2+x′, x′ ∈ (0, w] で f(2kθ) = g(x′) ≥ 1・fiθ ∈ (0, π/2) で g(fiθ) ≥ 1・2θ ∈ (0, π/2) で f(2θ) ≥ −1・2rθ ∈ (0, π/2] で f(2rθ) ≤ 1）。h は窓内厳密単調増加。(2) **補題 M+** [PROVED・covered class] — ep+ 窓で caseA (r ≤ k−j−3・右腕を含む) は h^+′ > 2+4k/(k−1) > 0（鍵: 2k(f−g) = 4k·sin x′ と Jordan sin x′ > 1/(k−1)）、caseB (2rθ_hi ≤ π/4) は h^+′ > fi+4k/(k−1) > 0。残る band (r = k−c・c ≤ j+2・caseB 外) は単調でない（min h^+′ = −19.07）— 単調性の主張なし・条件付き实例は拡張センサス (j=0..8・k ≤ 600) で退化 (j=0,r=2,k=3) の1件のみ [OPEN]。(3) **系 E−** [PROVED・全称] — ep− 窓で「内部根存在 ⟺ h_lo < 0 < h_hi」（M− + IVT）。K2749 追補⑦の edge-sign 観測 70716/70716 を昇格。root-scan との不一致 82 件はすべて j=0, r=1 (s=1 member・共有境界値 ≡ 0 の退化境界) で内部根ではなく境界接触、j ≥ 1 は 0 件。ep+ 側は covered class で同値。(4) **系 O** [PROVED・s=2・j ≥ 1] — k*_off < k*_death が全称（M− の点別 h_lo(k) < h_hi(k) + 追補⑥の両端単一交叉 [PROVED] + 連続性。k*_death ≤ k*_off を仮定すると中間 k で h_lo > 0 > h_hi が点別順序に矛盾）。K2749 未解決 (a) クローズ。bisection 30/30 (j=1..30)。(5) **floor 構造** [COMPUTED 12/12] — 実測整数寿命 = floor(実数交叉 k*)（k_off・k_death 両側で完全一致）。(6) **補題 MIRROR** [PROVED] — 共有境界 π/(4k−4) で h_shared(k−c) = h_shared(c−1)（2(k−c)θ = π/2−(c−1)w の g(π/2−x) = g(x) 交換・f(fiθ) と box は r 非依存）。K2749 追補⑧の c=j+3 恒等式の一般化・機械 8.88e-16。"
+title: "定理 F_j 窓の θ 単調性 (MONO) と edge-sign 判定の全称化・順序・MIRROR [PROVED]: (1) **補題 M−** [PROVED・全称] — ep− 窓で全 member r ≤ k−1 について h′(θ) ≥ 2k−2j−4 ≥ 2 > 0（j ≥ 0・k ≥ j+3・初等不等式のみ: 2kθ = π/2+x′, x′ ∈ (0, w] で f(2kθ) = g(x′) ≥ 1・fiθ ∈ (0, π/2) で g(fiθ) ≥ 1・2θ ∈ (0, π/2) で f(2θ) ≥ −1・2rθ ∈ (0, π/2] で f(2rθ) ≤ 1）。h は窓内厳密単調増加。(2) **補題 M+** [PROVED・covered class] — ep+ 窓で caseA (r ≤ k−j−3・右腕を含む) は h^+′ > 2+4k/(k−1) > 0（鍵: 2k(f−g) = 4k·sin x′ と Jordan sin x′ > 1/(k−1)）、caseB (2rθ_hi ≤ π/4) は h^+′ > fi+4k/(k−1) > 0。残る band (r = k−c・c ≤ j+2・caseB 外) は単調でない（min h^+′ = −19.07）— 単調性の主張なし・条件付き实例は拡張センサス (j=0..8・k ≤ 600) で退化 (j=0,r=2,k=3) の1件のみ [OPEN → K2752 で全称クローズ: band は例外 (j,k,c)=(0,3,1)（= 退化 (j=0,r=2,k=3)）のみ条件付き・他は開窓内終始負]。(3) **系 E−** [PROVED・全称] — ep− 窓で「内部根存在 ⟺ h_lo < 0 < h_hi」（M− + IVT）。K2749 追補⑦の edge-sign 観測 70716/70716 を昇格。root-scan との不一致 82 件はすべて j=0, r=1 (s=1 member・共有境界値 ≡ 0 の退化境界) で内部根ではなく境界接触、j ≥ 1 は 0 件。ep+ 側は covered class で同値。(4) **系 O** [PROVED・s=2・j ≥ 1] — k*_off < k*_death が全称（M− の点別 h_lo(k) < h_hi(k) + 追補⑥の両端単一交叉 [PROVED] + 連続性。k*_death ≤ k*_off を仮定すると中間 k で h_lo > 0 > h_hi が点別順序に矛盾）。K2749 未解決 (a) クローズ。bisection 30/30 (j=1..30)。(5) **floor 構造** [COMPUTED 12/12] — 実測整数寿命 = floor(実数交叉 k*)（k_off・k_death 両側で完全一致）。(6) **補題 MIRROR** [PROVED] — 共有境界 π/(4k−4) で h_shared(k−c) = h_shared(c−1)（2(k−c)θ = π/2−(c−1)w の g(π/2−x) = g(x) 交換・f(fiθ) と box は r 非依存）。K2749 追補⑧の c=j+3 恒等式の一般化・機械 8.88e-16。"
 kind: proposition
 status: proved
 aliases: []
@@ -31,6 +31,9 @@ artifacts:
 - path: research/experiments/mono-edgesign-2245z-20261220/outputs/mono-results.txt
   role: verification-output
   note: 最終実行の出力（2 回実行で byte 一致・決定的）
+- path: research/experiments/epplus-band-2350z-20261220/README.md
+  role: writeup
+  note: 追補: ep+ band の全称決定（BAND-NEG）・系 E+・FLICKER-CLOSE（証明は同 kit PROOF.md・詳細は K2752）
 ---
 
 ## 概要
@@ -80,7 +83,7 @@ census（j=0..6・k ≤ 120・全 r・両窓・48 点 root-scan）での不一�
 82 件はすべて j=0, r=1: s=1 member の共有境界値 ≡ 0（K2749 追補⑥）
 の境界接触で内部根ではなく、j ≥ 1 は 0 件。よって K2749 追補⑦の
 70716/70716 観測は ep− 側は全称定理・ep+ 側は covered class として
-説明完了。ep+ band は観測上空（要証明・OPEN）。
+説明完了。ep+ band は K2752（BAND-NEG）で全称決定: 例外 (j,k,c) = (0,3,1) のみ条件付き・他は開窓内終始負（観測上空の正体）。
 
 ## 系 O（順序 k*_off < k*_death）[PROVED・s=2・j ≥ 1]
 
@@ -112,8 +115,31 @@ c = j+3 で K2749 追補⑧の h_shared(k−j−3) = h_shared(j+2) を再現。
 
 - M−・M+ caseA/caseB・E−・O・MIRROR は全称 PROVED（初等不等式のみ。
   機械検証は数値の補助確認で、証明の本体は PROOF.md の手証明）。
-- ep+ band（r = k−c・c ≤ j+2・caseB 外）は OPEN（単調性なし・
-  センサス上は条件付きなし・退化1件のみ）。
+- ~~ep+ band（r = k−c・c ≤ j+2・caseB 外）は OPEN~~ [2350z・K2752 で
+  クローズ: BAND-NEG 全称証明 — band（実効的に 1 ≤ c ≤ j+1・c = j+2 は
+  2r = fi で常に除外）は開窓内終始負・例外 (j,k,c) = (0,3,1) のみ条件付き。
+  edge-sign 判定は ep+ 側も全メンバー全称成立（系 E+）・flicker (j,r)=(0,1)
+  も両窓非条件付き（FLICKER-CLOSE）]。
 - floor 構造・bisection は有限計算 [COMPUTED]。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。
+
+## 追補（2350z・epplus-band kit・K2752）
+
+**ep+ band の全称決定（BAND-NEG）と edge-sign 判定の両窓全称化（系 E+）・
+j=0 flicker のクローズ（FLICKER-CLOSE）** [PROVED・全称・K2752]:
+
+band（r = k−c・1 ≤ c ≤ j+1・c = j+2 は 2r = fi で常に除外メンバー）は
+DECOMP 恒等式 h^+_c(θ) = 2[sin(cθ)·g(x′−cθ) − sin((j+2)θ)·g((j+2)θ−x′)]
+（x′ = 2kθ−π/2・機械 1.11e-15・全メンバーで純代数的に成立）から
+5 場合分け（c ≥ 3 / c = 2 / c = 1 j ≥ 2 / c = 1 j = 1 / c = 1 j = 0）で
+開窓内終始負。例外 (j,k,c) = (0,3,1) のみ h_lo = 1−√2 < 0 <
+h_hi ∈ (0.0429, 0.0431) で条件付き（BigInt 有理数認証・IVT）。
+有効メンバーは caseA (c ≥ j+3) ∪ band (c ≤ j+1) で被覆（caseB は被覆に
+不要）⟹ **edge-sign 判定（内部根 ⟺ h_lo < 0 < h_hi）は ep+ 側も
+全メンバーで全称成立**（caseA は本 item 補題 M+・band は BAND-NEG・
+例外は両側真）。census 48974+48974 member・root-scan（端点符号変化込み）
+との不一致 0・端点マージン ≥ 5.46e-6・large-k spot check（k ≤ 10⁶）でも
+負。退化 (j,r) = (0,1) は両窓で非条件付き（FLICKER-CLOSE・共有境界値
+2cos((j+r)w)−2cos w = 0 ⟺ j+r = 1 の一意性含む）。
+本 item (2) の band [OPEN] と K2749 の flicker OPEN はクローズ。
