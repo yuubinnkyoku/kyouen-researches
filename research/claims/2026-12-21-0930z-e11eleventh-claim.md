@@ -1,6 +1,6 @@
 # claim: 0930z e11 closed form (K2769 next-task 1)
 
-- status: OPEN
+- status: CLOSED (2026-12-21 ~0955z: e11 = -120.0647373512(12) closed form published, K2771, kit e11eleventh-0930z-20261221, 8-check ALL PASS)
 - session: fast lane 0905z (continuation after e10 publication)
 - kit: `research/experiments/e11eleventh-0930z-20261221/` (planned)
 - K item: K2771-e11eleventh-closed (provisional number; K2771 verified free on main at 0930z)
