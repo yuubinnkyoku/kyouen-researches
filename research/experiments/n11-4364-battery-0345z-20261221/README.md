@@ -3,7 +3,7 @@
 Class 4364 (viable_rank 75 under ifadopted_r6, u59 band, groups_served 3;
 per-class-summary row `75,4364,59,59` of the published u59 band scan in
 n11-next-bracket-r6-u58-worklist-0040z-20261220/output/band-scan-u59).
-From-scratch start; claim pushed before measurement
+From-scratch start; COMPLETE 25/59 STOP_AT_WIN (closure 0345z)
 (research/claims/2026-12-21-0345z-4364-battery-claim.md).
 
 ## Keys
@@ -44,7 +44,7 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0345z). 19/59 banked (ck6), all LOSS(2) two-impl (18 @15M + 162793 A30/B30 @30M), 0 WIN, 0 legal mismatch; 162788/162789 (heavy band ~10-11M gate nodes) in flight.**
+- **COMPLETE 25/59 STOP_AT_WIN (0345z).** 24 keys LOSS(2) two-impl (23 @15M + 162793 third-INDET-at-15M escalated A30/B30 @30M clean, node-identical 17,208,073) + WIN child 162791 WIN(1) two-impl (gate 4/4 fresh-cold node-exact 6,706,708, third A/B pair node-identical 7,857,520, legal 92 match) -> **class 4364 WIN-excluded projection under ifadopted_r6 (adjudication chain-owner only)**. k18cal START/RESUME/END brackets all pin-exact. Verdict CSV 25 rows, 0 gate==third mismatch, 0 pair mismatch, 0 legal mismatch, builder deterministic (md5 398056a9 2x). Env-reset ~04:44Z disclosed in the claim addendum; post-reset re-measurements node-identical to pre-reset session records.
 - k18cal START PASS (see output/raw/raw-k18cal-gate.txt /
   raw-k18cal-third.txt; both pins node-exact on this host).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
