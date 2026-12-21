@@ -39,9 +39,13 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- IN PROGRESS (2015z session). k18cal START PASS at 20:19:46Z
-  (output/raw/raw-k18cal-gate.txt 2 passes node-exact, pin match;
-  output/raw/raw-k18cal-third.txt pin match ttOverwrites=66792).
+- IN PROGRESS (0030z takeover resume of the 2015z battery; the 2015z
+  session stalled after ck8 22:14:46Z, ~2.2h above the takeover threshold;
+  audit-first re-parse of the 34 published done keys all PASS, in-flight
+  partials 903674/957204 recovered zero-loss, k18cal re-cal r1/r2+thirdr
+  pin-exact - see research/claims/2026-12-21-0030z-34922-resume-claim.md).
+- k18cal START PASS at 20:19:46Z (2015z, pins node-exact); re-cal
+  r1/r2+thirdr PASS at ~00:45Z (0030z, pins node-exact).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
