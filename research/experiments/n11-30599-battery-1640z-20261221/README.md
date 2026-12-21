@@ -44,8 +44,23 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (1640z session; k18cal START run at staging, measurement
-  launched from priority 1 = 890352).**
-- Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+- **COMPLETE 3/59 STOP_AT_WIN (1640z session; k18cal START 16:46:56Z /
+  END 17:22:24Z both PASS; measurement 16:47:28Z-17:13:37Z
+  elapsed=1569s, maxpar=2, kill 0).**
+- WIN children (two-impl, adoption-pending): **890352** (gate 4/4 INDET
+  @15M -> 30M battery b1-b4 WIN(1) 17,823,901 node-exact; third A/B @30M
+  WIN(1) 21,640,776/10,567,809 pair-identical clean) and **897801**
+  (gate 4/4 WIN(1) 13,676,513 @15M node-exact; third A/B INDET @15M ->
+  A30/B30 @30M WIN(1) 16,494,973 pair-identical clean).
+  STOP_FIRST_WIN fired at 897801 17:06:22Z.
+- Post-stop in-flight completion disclosed: 901419 (launched in the
+  known stop-marker race window at 17:06:22Z; LOSS(2) two-impl @15M,
+  gate 856,432 / third 1,013,321 pair-identical clean).
+- Verdict CSV: output/costchild-verdict-30599.csv (3 rows, 0 gate==third
+  mismatches, 0 pair mismatches; builder deterministic
+  md5 d05b71f24af12aa00824cea47dcfadd1 on both runs). Merged raws:
+  16 gate rows / 8 third rows. Gate node sum 189,427,384.
+- Verdicts are NOT consumed. Every row is adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's only (WIN-excluded
+  projection candidate under ifadopted_r6).
 - 11x11 empty board: UNKNOWN (unchanged).
