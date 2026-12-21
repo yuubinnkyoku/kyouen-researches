@@ -22,6 +22,9 @@ relations:
 - type: depends_on
   target: K2701
   note: 形式宇宙と命名規約（F_j = {+g_{2r}+f_{2k−4−2j}}・ep− 窓 (π/(4k−3), π/(4k−4)) と box = g(2θ)+g(2kθ) の定義・famdrift.js 規約）
+- type: related
+  target: K2755
+  note: 未解決 (b) を全称クローズ（ARM-DOMINANCE + LIFE-REDUCTION・0130z）。「家族の最後は常に linger」が census 観察から全称定理へ昇格
 artifacts:
 - path: research/experiments/fjladder-2125z-20261220/README.md
   role: writeup
@@ -226,15 +229,31 @@ ep− linger [k_off+1, k_death] → 死」と1本の root の窓横断として
    s=3 の死（k_death(j,3) ±1.5・j=2..21）・j=26..28 は s=3 の ep− interval 開始が
    > 600（k_off(j,3) 増大の初観測）で範囲内最後は s=4。
 
+12. **(b) 全称クローズ — ARM-DOMINANCE + LIFE-REDUCTION** [PROVED・0130z・
+   epminus-bclose kit・K2755]: 新恒等式 h_lo(k−j−3)−h_lo(j+2) =
+   2sin(u/4)sin(π/4−(2j+17/4)u) > 0（k ≥ 2j+6・MIRROR の θ_lo 側対応物・
+   右腕は linger より長生きできない）+ LIFE-REDUCTION（k > k_off(j,2) で
+   F_j の生存 ⟺ linger の h_lo < 0・GATE/FULL-INTERVAL/H-LO-STRUCTURE の
+   組立）+ 追補⑥ linger h_lo 単一交叉 + K2750 (a) 順序より、**全 j ≥ 0・
+   全 k > k_death(j) で ep− 条件付きメンバー不存在**。F_j の ep− 生涯は
+   有限区間 [2j+5, k_death(j)] に含まれ死は永久。「家族の最後は常に linger」
+   （K2753 census・COMPUTED）が全称定理に昇格。j = 0 の linger 交叉のみ
+   機械検証（k ≤ 10⁵・符号変化 1 回・h_lo(2) < 0 ⟺ k ≤ 7）+ R1 凹性評価の
+   j=0 適用。機械: bclose.js 全 20 チェック OK・LIFE-REDUCTION 違反 0
+   （j=0..20・k ≤ 1500）・(b) 直接 22,291 ペア 0 件・2 回 byte 一致。
+   補足: G_j 因数分解（T_hi−cos((j+2)w−π/4) = √2(cos(w/2)+sin(w/2))G_j・
+   G_j″ ≥ 27/20・凸性）で追補⑥ R2 の h_hi 単一交叉を独立再導出・
+   k_off(j,2) ≈ π(2j+3)²/8+1 [ASYMPTOTIC・表一致 20/20]。
+
 ## 未解決（次課題）
 
 - ~~k_death の普遍証明~~ [追補で h_lo 側は PROVED（単一交叉補題）。
   h_hi 側も PROVED（k_off(j,2) 単一交叉）。(a) k_off < k_death の順序は追補⑨・K2750 で全称 PROVED
   （M− の点別 h_lo < h_hi + 追補⑥単一交叉 + 連続性・bisection 30/30・
   実測整数 = floor(実数交叉 k*) 12/12）。残る:
-  (b) 死後の内部根の不在の全称化（有限検証は追補⑪で j=0..12・k ≤ 1000 に拡張・
-  PHASE-EXACT/LEFT-GATE/符号構造法則で構造化。全称には符号構造法則の k ≥ K(j)
-  証明と T_lo > T_hi の全称証明が残る）、
+  (b) ~~死後の内部根の不在の全称化~~ [K2755 でクローズ（0130z・ARM-DOMINANCE
+  新恒等式 + LIFE-REDUCTION: k > k_off(j,2) で生存 ⟺ linger h_lo < 0・既 PROVED
+  部品のみで全称導出・j=0 の linger 交叉は機械検証 k ≤ 10⁵）]、
   (c) 一般 s ≥ 3 の端点評価の全称化（現状は有限チェック）]。
 - ~~3次項（k_death ずれ ±0.5・k_on ずれ +1..+6 と同種の系統的成分）~~
   [追補⑨・K2751: u³ 係数 −(3j²+39j/4+175/24) は k* を +πD/(4A²) ≤ 0.026

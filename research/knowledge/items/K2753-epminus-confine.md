@@ -30,6 +30,9 @@ relations:
 - type: related
   target: K2754
   note: T_lo > T_hi の全称証明（次課題1 クローズ・PHASE-GAP 分解・定量下界 D > (19093/5250)δ）
+- type: related
+  target: K2755
+  note: 次課題2 の目的（(b) の全称化）をクローズ（ARM-DOMINANCE + LIFE-REDUCTION・0130z）。「家族の最後は常に linger」が本 item の census [COMPUTED] から全称定理に昇格
 artifacts:
 - path: research/experiments/epminus-confine-0100z-20261221/README.md
   role: writeup
@@ -141,12 +144,23 @@ j=k−3: √2π/(16k) 全域最小・j~k/2: c2 → 1 で plateau 比 1.138 の�
 次課題2（符号構造法則の全称化）は PHASE-EXACT の r 依存余弦と閾値の分離を
 そのまま使う（K2754 §次課題）。
 
+## 追補（2026-12-21 0130z・K2755）: (b) 全称クローズ [PROVED]
+
+次課題2 の目的（(b) の全称化）を K2755 がクローズ。新恒等式 ARM-DOMINANCE
+（h_lo(k−j−3)−h_lo(j+2) = 2sin(u/4)sin(π/4−(2j+17/4)u) > 0・MIRROR の θ_lo 側
+対応物）により右腕は linger より長生きできず、GATE + FULL-INTERVAL +
+H-LO-STRUCTURE の組立で k > k_off(j,2) の生存が linger 1 体の h_lo 符号に帰着
+（LIFE-REDUCTION）。追補⑥（K2749）の linger h_lo 単一交叉と K2750 (a) の順序で
+全 j ≥ 0・全 k > k_death(j) の条件付きゼロが全称導出された。符号構造法則の
+k ≥ K(j) 証明は (b) には不要と判明（法則自体は独立課題）。「家族の最後は
+常に linger」は本追補で [COMPUTED] → [PROVED・全称] に昇格。
+
 ## 次課題
 
 1. ~~T_lo > T_hi の全称証明~~ クローズ（K2754・PHASE-GAP 分解・定量下界 D > (19093/5250)δ）。
-2. 符号構造法則の k ≥ K(j) 全称証明（一様誤差評価）。LEFT-GATE が左端の h_hi 側を
-   全称カバー済み。残るは r ≥ j+3 での h_hi > 0・c ≥ j+2 側の h_lo 符号・
-   r = j+2 の h_lo 単一交叉（K2749 追補⑥ PROVED 済み）。linger 死・腕死の順序
-   （K2751）と揃えば (b) が全称クローズ。
+2. ~~符号構造法則の k ≥ K(j) 全称証明~~ [(b) の目的は K2755 で別経路により達成
+   （0130z・ARM-DOMINANCE + LIFE-REDUCTION: k > k_off(j,2) で生存 ⟺ linger の
+   h_lo < 0・法則の全体証明は不要と判明）。法則自体の全称化は独立課題として
+   残存（(b) クローズ後は情報価値低）]。
 3. k_off(j,s) の増大の定式化（K2748 k_last と接続・j=26 で s=3 開始 > 600）。
 4. c_max(j) = 2j+3+⌊(j−1)/5⌋ の導出（右側閉じ込め曲線の閉形式）。
