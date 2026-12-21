@@ -1,6 +1,6 @@
-# claim: 1710z fast lane 6th package — restladder4 e31 (K2796 stake)
+# claim: 1710z fast lane 6th package — restladder4 e31 (K2796) CLOSED
 
-- status: OPEN (staked 2026-12-21T18:45Z)
+- status: CLOSED (staked 2026-12-21T18:46:09Z, closed 2026-12-21T18:47Z)
 - session: 1710z fast lane (6th package of this session)
 - prior HEAD observed: af266833 (1845z class-32198 battery claim, 18:45:30Z)
 - scope: K2794 next-task 1 (first half) — e31 inversion
@@ -34,3 +34,19 @@
   pushed; K2796 verified free at stake time)
 - verdicts: not consumed; 11x11 open-board UNKNOWN unchanged;
   check.py/build.py not run (no repo checkout, per convention)
+- close (2026-12-21): ALL DELIVERED. Kit pushed at
+  research/experiments/restladder4-1710z-20261221/ (commit e38b534f:
+  verify_restladder4.py deterministic byte-exact run1/run2
+  cmp-verified, PROOF.md, README.md, MANIFEST-sha256.txt, 2 output
+  files). K2796 item published (CLOSED). K2794 item next-task 1
+  progress note appended (e31 done, Q_16 conditioning failure
+  quantified, e32/e33 remain). Session log
+  research/log/2026-12-21-restladder4-1710z.md. Results as staked:
+  e31 = -261977882.602451950 (route I n=17 k=15 median
+  -261973175.57 spread 2e-5, route II n=18 k=14 median
+  -261982589.63 spread 1.1e-4, cross rel 3.6e-5), e31/e30 =
+  -2.134668616, drift step +0.001022914 (monotone decline breaks),
+  Q_16 (n=16 k=16) past conditioning (141% spread, quantified),
+  e30 controls at n=17/n=18 both -0.096% vs adopted (OPEN:
+  e30-bias vs drift-rule break). All COMPUTED; no new PROVED-grade
+  derivation.
