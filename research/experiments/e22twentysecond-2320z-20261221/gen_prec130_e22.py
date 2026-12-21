@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # Generate outputs/prec130-e22-values.txt: all-digit prec130 values for the
-# e22twentysecond kit (gamma..e22, the 11 new constants incl. the
-# two-letter EC(c0) and the TOP derivative U10th(c0), G'(c0), c0).
+# e22twentysecond kit (gamma..e22, the 12 new constants incl. the
+# two-letter EC(c0), the highest-alive U10th(c0) and the TRUE T top
+# derivative T11th(c0) (first alive at n=22=2p), G'(c0), c0).
 # Mirrors prec130-e21-values.txt format (K2800).
 import os
 from decimal import getcontext
@@ -44,6 +45,7 @@ rows += [
     ('W8th(c0)',     ns['LETDER'][14][8]),
     ('V9th(c0)',     ns['LETDER'][13][9]),
     ('U10th(c0)',    ns['LETDER'][12][10]),
+    ('T11th(c0)',    ns['LETDER'][11][11]),
     ("G'(c0)",       ns['Gp']),
     ('c0',           ns['C0']),
 ]

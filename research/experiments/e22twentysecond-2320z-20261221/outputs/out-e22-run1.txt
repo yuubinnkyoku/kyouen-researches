@@ -75,7 +75,8 @@ F      = 0.99999999999999999999999999999999999999999999999999999
     [OK ] X7th first alive: d1^7/5040
     [OK ] W8th first alive: d1^8/40320
     [OK ] V9th first alive: d1^9/362880
-    [OK ] U10th FIRST ALIVE (top): d1^10/3628800
+    [OK ] U10th FIRST ALIVE (highest alive at n=22, NOT top: U deg 12): d1^10/3628800
+    [OK ] T11th FIRST ALIVE (T TRUE top, n=22=2p): d1^11/11!
     [OK ] T10th 2nd time 1 item: (1^9,2)
     [OK ] S10th 3rd time 2 items: (1^9,3),(1^8,2^2)
     [OK ] R9th 5th time 5 items
@@ -101,7 +102,8 @@ F      = 0.99999999999999999999999999999999999999999999999999999
     X7th(c0)  = -1021.9890468619923343457815769226267943972385101740638   (X deg 15)
     W8th(c0)  = 980.630403678767177966112370055840397775720360365707212   (W deg 14)
     V9th(c0)  = -345.69347507284968893576072946434526137666006492359626   (V deg 13)
-    U10th(c0) = 43.7665638309792440063567103921537503769024503464178385   (U deg 12 -- TOP derivative; n=22 is the LAST order that ever gives U a new one)
+    U10th(c0) = 43.7665638309792440063567103921537503769024503464178385   (U deg 12 -- highest alive at n=22, NOT the top: U11th at n=23, top U12th at n=24)
+    T11th(c0) = -0.8807636348374563916198172104266405862163576550358827   (T deg 11 -- the TRUE top derivative of T, FIRST ALIVE at n=22=2p; corrects the K2800 prose claim that T gets no new derivative after n=21)
     T10th(c0) 2nd / S10th(c0) 3rd appearance (constants already
     computed at n=21); R9th 5th / Q8th 7th appearance (constants
     recomputed fresh here); P8th = 0 and N7th = 0 identically

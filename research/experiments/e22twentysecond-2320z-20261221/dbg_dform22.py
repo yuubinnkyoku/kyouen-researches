@@ -169,11 +169,15 @@ for feat, desc in [
     ('EAcc0 * (D1 ** 2 / 2', "EA''(c0) first alive at d1^2/2 (two-char letter"
      ' with a SECOND derivative)'),
     ('EC0', 'EC(c0) bare two-char letter (position 22)'),
-    ('Ucccccccccc0', 'U 10th derivative (TOP; last order for U)'),
+    ('Ucccccccccc0', 'U 10th derivative (highest alive at n=22; NOT the'
+     ' top: U deg 12, top U12th arrives at n=24=2p)'),
+    ('Tccccccccccc0', 'T 11th derivative (TRUE top of T, first alive at'
+     ' n=22=2p; corrects the K2800 prose)'),
     ('Tcccccccccc0', 'T 10th derivative (2nd appearance)'),
     ('D1 ** 10', 'd1^10 exponent-10 multiset'),
     ('D20', 'D-index 20 (d20 = -e21, deepest d in the n=22 equation)'),
     ('3628800', 'denominator 10!'),
+    ('39916800', 'denominator 11! (the T11th top-derivative term)'),
 ]:
     ok = feat in flat
     print(f'  feature {feat!r:28s} ({desc}): {"OK" if ok else "MISSING"}')

@@ -56,8 +56,13 @@
 #   new letter EC (position 22, degree-22 poly in b), first alive:
 #   EB'(c0) (EB deg 21 -- the first TWO-CHAR letter derivative beyond
 #   EA'), EA''(c0), E3rd(c0), J4th(c0), Z5th(c0), Y6th(c0), X7th(c0),
-#   W8th(c0), V9th(c0), U10th(c0) -- the U TOP derivative; n = 22 is
-#   the LAST order that ever gives U a new derivative,
+#   W8th(c0), V9th(c0), U10th(c0) -- the highest derivative alive at
+#   n = 22 (NOT U's top: U deg 12, so U11th arrives at n = 23 and the
+#   top U12th at n = 24 = 2p; general law: letter p (deg p) gets new
+#   derivatives only for n = p+1..2p, the top p^(p) LAST at n = 2p),
+#   T11th(c0) FIRST ALIVE (T deg 11 -- the TRUE top derivative of T,
+#   arriving at n = 22 = 2p; this CORRECTS the K2800 prose claim that
+#   T never receives a new derivative after n = 21),
 #   T10th(c0) SECOND appearance (1 item: (1^9,2)),
 #   S10th(c0) THIRD appearance (2 items: (1^9,3),(1^8,2^2)),
 #   R9th(c0) FIFTH appearance (5 items), Q8th(c0) SEVENTH appearance
@@ -803,8 +808,11 @@ def main():
     checks.append(('X7th first alive: d1^7/5040', grp(15, 7) == [(1,) * 7]))
     checks.append(('W8th first alive: d1^8/40320', grp(14, 8) == [(1,) * 8]))
     checks.append(('V9th first alive: d1^9/362880', grp(13, 9) == [(1,) * 9]))
-    checks.append(('U10th FIRST ALIVE (top): d1^10/3628800',
+    checks.append(('U10th FIRST ALIVE (highest alive at n=22, NOT top:'
+                   ' U deg 12): d1^10/3628800',
                    grp(12, 10) == [(1,) * 10]))
+    checks.append(('T11th FIRST ALIVE (T TRUE top, n=22=2p): d1^11/11!',
+                   grp(11, 11) == [(1,) * 11]))
     checks.append(('T10th 2nd time 1 item: (1^9,2)',
                    grp(11, 10) == [(1,) * 9 + (2,)]))
     checks.append(('S10th 3rd time 2 items: (1^9,3),(1^8,2^2)',
@@ -860,8 +868,11 @@ def main():
     P(f"    X7th(c0)  = {str(LETDER[15][7])[:55]}   (X deg 15)")
     P(f"    W8th(c0)  = {str(LETDER[14][8])[:55]}   (W deg 14)")
     P(f"    V9th(c0)  = {str(LETDER[13][9])[:55]}   (V deg 13)")
-    P(f"    U10th(c0) = {str(LETDER[12][10])[:55]}   (U deg 12 -- TOP"
-      " derivative; n=22 is the LAST order that ever gives U a new one)")
+    P(f"    U10th(c0) = {str(LETDER[12][10])[:55]}   (U deg 12 -- highest"
+      " alive at n=22, NOT the top: U11th at n=23, top U12th at n=24)")
+    P(f"    T11th(c0) = {str(LETDER[11][11])[:55]}   (T deg 11 -- the TRUE"
+      " top derivative of T, FIRST ALIVE at n=22=2p; corrects the K2800"
+      " prose claim that T gets no new derivative after n=21)")
     P("    T10th(c0) 2nd / S10th(c0) 3rd appearance (constants already")
     P("    computed at n=21); R9th 5th / Q8th 7th appearance (constants")
     P("    recomputed fresh here); P8th = 0 and N7th = 0 identically")
