@@ -81,3 +81,8 @@ L14 2e-5 → L15 3.5e-3 → L16 0.195 → L17 0.45 で n=15
   verify_restladder3.py → e19nineteenth.py。
 - outputs/out-restladder5-run1.txt・run2.txt — cmp 一致。
 - PROOF.md — 経路構造の整理。MANIFEST-sha256.txt — 指紋。
+- verify_restladder5add.py — addendum（次課題2「窓系統」の解決:
+  spread の正体 = t1/t2 予測内 fill_ed 外挿誤差、e34 床は抽出順
+  の偶然、統合自己無矛盾マップ収束 ~1e-6・補正マップを
+  2.4-4.6e-6 で確認）。outputs/out-restladder5add-run1/2.txt —
+  cmp 一致。
