@@ -1,0 +1,46 @@
+=== gen_lambdas19 (K2799): Lambda_19 from the e20 kit constants ===
+
+-- regression vs published Lambda_3..Lambda_9 closed forms (K2789/K2791):
+   L3  machine = -0.164400  pub = -0.164400  [PASS]
+   L4  machine = 0.250453673345707394926051847506  pub = 0.250453673345707394926051847506  [PASS]
+   L5  machine = -0.386857378250350492088216469710  pub = -0.386857378250350492088216469710  [PASS]
+   L6  machine = 0.601911691485866762185708012112  pub = 0.601911691485866762185708012112  [PASS]
+   L7  machine = -0.935282469660427273616676302481  pub = -0.935282469660427273616676302481  [PASS]
+   L8  machine = 1.435029465413796279094071906002  pub = 1.435029465413796279094071906002  [PASS]
+   L9  machine = -2.138042050219352230300273731700  pub = -2.138042050219352230300273731700  [PASS]
+   closed-form regression: 7/7 PASS
+
+-- regression vs K2792 published machine values Lambda_10..Lambda_18:
+   L10 mine = 3.003472750635379107109201868298  K2792 = 3.003472750635379107109201868298  [PASS]
+   L11 mine = -3.723530003134269517062193699530  K2792 = -3.723530003134269517062193699530  [PASS]
+   L12 mine = 3.229064700989355163329719289322  K2792 = 3.229064700989355163329719289322  [PASS]
+   L13 mine = 1.541708479247844376658349574427  K2792 = 1.541708479247844376658349574427  [PASS]
+   L14 mine = -18.616976207958579436763102421537  K2792 = -18.616976207958579436763102421537  [PASS]
+   L15 mine = 68.024723882088366622156172525138  K2792 = 68.024723882088366622156172525138  [PASS]
+   L16 mine = -198.180386052609975422456045635045  K2792 = -198.180386052609975422456045635045  [PASS]
+   L17 mine = 523.648359671819662253255955874920  K2792 = 523.648359671819662253255955874920  [PASS]
+   L18 mine = -1311.424015165078799327602609992027  K2792 = -1311.424015165078799327602609992027  [PASS]
+   K2792 machine regression: 9/9 PASS
+
+-- NEW: Lambda_19 (prec130, machine):
+   L19 = 3176.796688143397204839857295155525   [float64-formatted, ~16-digit guarantee, K2792 convention]
+   L19 full prec130 = 3176.796688143397001620114134748797689439033895873603017783909229387302689757510468914646502683391518406201093724872284755012216526
+   [float64 note: the K2792 published 30-digit values are the same
+    float64 formatting of prec130 Decimals; the regression rel() is
+    exact-Decimal, so the prefix match is a true Decimal agreement]
+
+-- series structure (L3..L19):
+   signs: - + - + - + - + - + + - + - + - +
+   |L| ratios: 1.5234 1.5446 1.5559 1.5539 1.5343 1.4899 1.4048 1.2397 0.8672 0.4774 12.0755 3.6539 2.9134 2.6423 2.5044 2.4224
+   [L19/L18 = 2.4224; sign of L19 = + — extends the K2795 lobe
+    decomposition material: r0 lobe = E'(c0) = 983.326013]
+
+-- rung_18 liberation check (K2794 declared the Lambda_19 gate):
+   r = 0 term of L19: Ec0 = E'(c0) = 983.326013214249883276352193206549
+   r = 1 top term:    Jcc0*(gamma) contributions present
+   survival rule r+1 <= min(p, 20-p): every derivative L19 needs is
+   alive in the j^-20 equation (K2798 kit defines all of them).
+   rung_18(rest_n) = sum_{s=1..19} Lambda_s * e_{n+19-s} is now
+   machine-computable wherever the e-values exist (e.g. rest_15 needs
+   e_15..e_33; e_21..e_33 are COMPUTED-grade, K2797).
+
