@@ -47,16 +47,49 @@ resume, COMPLETE 2/59 STOP_AT_WIN, WIN child 158676 two-impl, closure
 
 ## Status
 
-- **IN PROGRESS (18/59 published at ck3, 0 WIN).**
-- Keys 348751/167027/378050/378063/378042/378043/378047/378044/378077/
-  378078/326204/331113/335966/340655/345185/351356/355126/358991: all LOSS(2) two-impl @15M (gate 4/4 fresh-cold
-  node-exact; third A/B pair-identical; legal probes all match expected).
-- Dual-service cross-kit verification PASS (both keys node-exact against
-  the partner batteries' published rows): 348751 gate 2,319,264 / third
-  2,630,131-1,568,214 ttOverwrites=19,178 == the 13397 battery (0150z kit)
-  rows; 167027 gate 1,601,389 / third 1,813,368-1,079,422 ttOverwrites=268
-  == the 4763 battery (0920z kit) rows.
-- k18cal START PASS at staging (pins node-exact on this host).
+- **COMPLETE 59/59 (0920z takeover resume; 0 WIN; STOP_AT_WIN never fired)
+  -- free-closure candidate projection under ifadopted_r6 (adjudication is
+  the chain owner's only).**
+- 0615z session: 39/59 banked (ck1-ck6, all LOSS(2) two-impl), stalled at
+  ck6 07:33:09Z in the ~07:36Z env death wave disclosed by the parallel
+  12213 session. 0920z takeover (claim b692c573): audit-first re-parse of
+  all published raws clean (raw-side invariant check: done implies >=4
+  gate rows + >=2 third rows; exactly one in-flight partial found and
+  disclosed -- 378059 pp1-only), k18cal reset-recovery bracket
+  rr1/rr2+thirdRR PASS on the takeover host, then 20 keys measured in
+  slice3 (budget stop 2796s at 55/59) + slice4.
+- Env reset ~10:23Z during slice4 (disclosed): driver killed ~5 min into
+  the slice, in-flight 378064 lost only its legal probe (no gate rows);
+  nothing published lost (ck3 d66f7954 covered through 378057). Kit
+  re-staged in place (files persisted), engines sha-verified, k18cal
+  reset-recovery bracket rc3/rc4+thirdRC2 PASS on the new host, driver
+  relaunched, remaining 4 keys measured clean.
+- Final audit (ALL PASS 59/59): gate 4/4 fresh-cold node-exact per key at
+  the resolving cap, all result=2; 378056 is the only escalation (gate
+  4/4 INDET runlimit @15M -> 30M battery b1..b4 node-exact 20,632,813
+  result=2, third A/B @30M pair-identical 24,558,640 clean); third A/B
+  pair-identical for all 59 keys (0 mismatch on non-wallS fields); legal
+  probes 59/59 match expected; 0 WIN, 0 INDET unresolved, 0 legal
+  mismatch. Gate pp1 @15M nodes: min 1,601,389 / med 4,140,149 / max
+  15,000,000 (378056 runlimit) / sum 278,221,913. Third A nodes: min
+  1,813,368 / med 4,795,279 / max 24,558,640 / sum 329,177,066.
+- 378059 in-flight partial (disclosed): the published pp1 row (from the
+  0615z host) was reused via the skip-grep resume path; fresh pp2-pp4 on
+  the takeover host are node-identical (3,380,247) -- cross-host
+  determinism PASS.
+- Node-count collisions (first-child convergence candidates, observation
+  only, cf. the 1240z mechanism kit): 348751 == 378072 (gate 2,319,264 /
+  third 2,630,131) and 167027 == 378062 (gate 1,601,389 / third
+  1,813,368).
+- k18cal bracket chain (all pins node-exact): START pp1/pp2+third (0615z
+  staging) -> rc1/rc2+thirdRC (0640z reset recovery, 0615z session) ->
+  rr1/rr2+thirdRR (0920z takeover host) -> rc3/rc4+thirdRC2 (1023z reset
+  recovery, 0920z session) -> END pp1/pp2+third (driver-automatic at
+  59/59). Pins: gate `88,0,15000000,2,2794769`, third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792.
+- Verdict CSV: output/costchild-verdict-10738.csv, 59 rows, 0
+  gate==third verdict mismatch, 0 pair mismatch (builder deterministic,
+  md5 566d943947e25b2c2b5fefc0404216ed on both runs).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
