@@ -1,6 +1,6 @@
 # Claim 2026-12-21-1255z — 五次展開 M_hi/M_lo・e4_hi/e4_lo・R₄ 閉形式（fast lane）
 
-- **status: OPEN**
+- **status: CLOSED (published as K2781)**
 - **target**: K2780 次課題1（R₄ の閉形式 = m_hi·j の j⁻⁴ 係数）。
   五次展開 M_hi(c)・M_lo(c) の機械導出・交差方程式 j⁻⁵ 係数比較に
   よる e4_hi・e4_lo の確定。
