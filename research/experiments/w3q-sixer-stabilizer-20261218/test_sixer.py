@@ -584,6 +584,38 @@ class Char3Tests(unittest.TestCase):
         self.assertTrue(self.data["fermat_smooth_F5"])
 
 
+class CensusF3Tests(unittest.TestCase):
+    """The F_3 class distribution (K2902)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "census_f3.json"), encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        with open(os.path.join(HERE, "output", "f3_vs_f2.json"), encoding="utf-8") as fh:
+            cls.c = json.load(fh)
+
+    def test_1200_tried_674_smooth(self):
+        self.assertEqual(self.d["tried"], 1200)
+        self.assertEqual(self.d["smooth"], 674)
+
+    def test_fifteen_of_nineteen_prefixes(self):
+        self.assertEqual(self.d["buckets_seen"], 15)
+        self.assertEqual(self.d["buckets_possible"], 19)
+
+    def test_missing_prefixes_all_have_t2_seven(self):
+        missing = [(r["t1"], r["t2"]) for r in self.c["missing3"]]
+        self.assertEqual(len(missing), 4)
+        self.assertTrue(all(t2 == 7 for _, t2 in missing))
+
+    def test_involution_buckets_barely_occur(self):
+        self.assertEqual(self.c["t2_7"]["obs2"], 0)
+        self.assertEqual(self.c["t2_7"]["obs3"], 1)
+
+    def test_f3_is_closer_to_uniform_than_f2(self):
+        self.assertLess(self.c["chi2_3"], self.c["chi2_2"])
+        self.assertLess(self.c["tv3"], self.c["tv2"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -1,6 +1,6 @@
 """Census of Frobenius classes of smooth cubic surfaces over F_3.
 
-The F_2 census (K2793) found that the class distribution is close to size-proportional in the
+The F_2 census (K2900) found that the class distribution is close to size-proportional in the
 trace t, but strongly skewed inside a fixed (order, trace) fibre.  This does the same at q=3.
 
 Classification by point counts: t_k = (#X(F_{q^k}) - 1 - q^{2k}) / q^k satisfies

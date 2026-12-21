@@ -440,20 +440,52 @@ def gate_last_class():
     import json
     import squaring
     out = squaring.main()
-    gate("K2793/exactly_one_class_squares_to_the_last_target",
+    gate("K2900/exactly_one_class_squares_to_the_last_target",
          len(out["preimages"]) == 1, len(out["preimages"]))
     pre = out["preimages"][0]["class"]
-    gate("K2793/the_preimage_is_the_class_realised_over_F3",
+    gate("K2900/the_preimage_is_the_class_realised_over_F3",
          pre[0] == 4 and pre[2] == 3 and list(pre[1]) == [4] * 6 + [1] * 3, pre)
-    gate("K2793/that_preimage_is_realised",
+    gate("K2900/that_preimage_is_realised",
          len(out["realised_preimages"]) == 1, out["realised_preimages"])
     path = os.path.join(OUT, "last_class_by_base_change.json")
     with open(path, encoding="utf-8") as fh:
         data = json.load(fh)
-    gate("K2793/base_changed_counts_match_the_target",
+    gate("K2900/base_changed_counts_match_the_target",
          data["check_counts_over_F9"] == data["expected_over_F9"],
          data["check_counts_over_F9"])
     return out
+
+
+def gate_census_f3():
+    """The Frobenius class distribution over F_3 (K2902), compared with F_2 (K2900)."""
+    import json
+    with open(os.path.join(OUT, "census_f3.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "f3_vs_f2.json"), encoding="utf-8") as fh:
+        c = json.load(fh)
+    gate("CENSUS3/tried_1200_smooth_674",
+         d["tried"] == 1200 and d["smooth"] == 674,
+         {"tried": d["tried"], "smooth": d["smooth"]})
+    gate("CENSUS3/fifteen_of_nineteen_prefixes",
+         d["buckets_seen"] == 15 and d["buckets_possible"] == 19,
+         {"seen": d["buckets_seen"], "possible": d["buckets_possible"]})
+    gate("CENSUS3/no_prefix_outside_the_25_classes", d["unexpected"] == 0, d["unexpected"])
+    missing = sorted((r["t1"], r["t2"]) for r in c["missing3"])
+    gate("CENSUS3/the_four_missing_prefixes_are_exactly_t2_eq_7",
+         missing == [(-1, 7), (3, 7), (5, 7), (7, 7)], missing)
+    gate("CENSUS3/t2_eq_7_observed_1_expected_11_6",
+         c["t2_7"]["obs3"] == 1 and 11.0 < c["t2_7"]["exp3"] < 12.0, c["t2_7"])
+    gate("CENSUS3/t2_eq_7_also_absent_at_F2", c["t2_7"]["obs2"] == 0, c["t2_7"])
+    gate("CENSUS3/chi2_and_TV_are_deeper_at_F2_than_F3",
+         c["chi2_3"] < c["chi2_2"] and c["tv3"] < c["tv2"],
+         {"chi2_2": c["chi2_2"], "chi2_3": c["chi2_3"], "tv2": c["tv2"], "tv3": c["tv3"]})
+    gate("CENSUS3/chi2_is_about_54_at_F3_and_73_at_F2",
+         round(c["chi2_3"], 1) == 54.1 and c["chi2_2"] == 73.5,
+         {"chi2_3": c["chi2_3"], "chi2_2": c["chi2_2"]})
+    return {"smooth": d["smooth"], "buckets_seen": d["buckets_seen"],
+            "tv2": c["tv2"], "tv3": c["tv3"], "chi2_2": c["chi2_2"], "chi2_3": c["chi2_3"],
+            "t2_7": c["t2_7"],
+            "missing_prefixes": [list(x) for x in missing]}
 
 
 def gate_shapes():
@@ -956,6 +988,7 @@ def main():
     f3wit_out = gate_f3_witness()
     f3wit2_out = gate_f3_witness2()
     last_out = gate_last_class()
+    census3_out = gate_census_f3()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1003,6 +1036,7 @@ def main():
         "f3_witness": f3wit_out,
         "f3_witness_6_4_3": f3wit2_out,
         "last_class": last_out,
+        "census_f3": census3_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
