@@ -48,10 +48,32 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0840z start).** k18cal START bracket PASS at staging
-  (08:38Z, this host) and re-run PASS by the driver at slice start (08:42Z;
-  raw files carry both runs, all pins node-exact): gate
-  `88,0,15000000,2,2794769`, third
+- **HALTED 14/59 STOP_AT_WIN (09:49:07Z). WIN child 556789 two-impl
+  confirmed -> class 16982 WIN-excluded candidate (excluded_now
+  projection under ifadopted_r6, adoption-pending; adjudication is the
+  chain owner's only).**
+  556789 (`1152921504606847040:772`, legal 88): gate 4/4 fresh-cold
+  node-exact WIN(1) @15M, nodes 5,021,388 on all 4 passes; third A/B
+  pair-identical WIN(1) 5,820,199 (ttOverwrites=1,663,939, clean);
+  STOP_FIRST_WIN fired at 09:49:07Z, driver exited per the claim.
+  The other 13 measured keys are all LOSS(2) two-impl @15M
+  (verdict CSV: 14 rows, 0 gate==third mismatch, 0 pair mismatch;
+  builder deterministic, md5 8c16b5921d2dff8060d7f37433b4849f on both
+  runs). 0 legal mismatch. 2 third-INDET-at-cap escalations
+  (507364, 531094), both A30/B30 @30M LOSS(2) node-identical clean.
+  45 keys remain unmeasured (battery halted at the first WIN child per
+  the stop-at-first-WIN claim protocol; the class-level projection
+  needs only the WIN child under excluded_now).
+- k18cal brackets: START PASS at staging (08:38Z) + driver re-run PASS
+  (08:42Z) + reset-recovery PASS (08:56Z, post-env-reset) + END PASS
+  (09:50Z, run manually at the stop marker per the 2315z/2330z known-gap
+  lesson; er1/er2 + thirdEND rows in the k18cal raws). All pins
+  node-exact on every bracket: gate `88,0,15000000,2,2794769`, third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792.
+- **IN PROGRESS notes (historical, see ck1-ck3 above):** k18cal START
+  bracket PASS at staging (08:38Z, this host) and re-run PASS by the
+  driver at slice start (08:42Z; raw files carry both runs, all pins
+  node-exact): gate `88,0,15000000,2,2794769`, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792.
 - ck1 (08:47Z): 1/59 measured. 561738 (the dual-service key, first in
   priority order) LOSS(2) two-impl @15M: gate 4/4 fresh-cold node-exact,
