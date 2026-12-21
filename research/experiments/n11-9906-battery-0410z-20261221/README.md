@@ -42,12 +42,13 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (23/59 banked at ck3, 04:44Z).** All 23 keys LOSS(2)
+- **IN PROGRESS (30/59 banked at ck4, 04:58Z).** All 30 keys LOSS(2)
   two-impl @15M: gate 4/4 fresh-cold node-exact, third A/B
   pair-identical, 0 legal mismatch, 0 INDET escalation, 0 WIN
   (329237 334252 339011 343745 343746 343747 343748 343749 343750
-  343751 343752 343753 343755 343756 343777 343778 343779 343780
-  343781 343782 343783 23479 245113). In-flight partials
+  343751 343752 343753 343755 343756 343757 343758 343759 343760
+  343771 343776 343777 343778 343779 343780 343781 343782 343783
+  23479 245113 137746). In-flight partials
   beyond the published snapshot are disclosed per lane convention
   (append-only raws; the next checkpoint is a superset).
 - k18cal START PASS at 04:09Z (both pins node-exact on this host: gate
