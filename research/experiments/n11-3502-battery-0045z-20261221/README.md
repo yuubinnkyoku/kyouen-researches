@@ -39,19 +39,44 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0045z session). 7/59 banked at ck3 (~01:33Z).**
+- **COMPLETE 8/59 STOP_AT_WIN (0045z session, closed ~02:20Z).**
 - k18cal START PASS at 00:46:01Z (gate 2 passes node-exact
   `88,0,15000000,2,2794769`, third node-exact
-  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
-- Measured keys (7): 121659 LOSS(2) two-impl @15M (gate 4/4 node-exact
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792). After the
+  ~01:44Z env reset, a reset-recovery bracket (tags rr1/rr2/thirdRR,
+  01:50-01:51Z) reproduced both pins node-exact. END bracket (tags
+  er1/er2/thirdEND, 02:16Z) PASS on the same pins.
+- Measured keys (8): 121659 LOSS(2) two-impl @15M (gate 4/4 node-exact
   5,469,485; third A/B pair-identical 6,439,109), 121660 LOSS(2)
   (6,334,332 / 7,432,617), 121674 LOSS(2) (11,977,896 / 14,256,203,
-  heavy key), 121661 LOSS(2) (5,452,042 / 6,382,175), 121672 LOSS(2)
-  (5,485,364 / 6,453,464), 121679 LOSS(2) (8,365,744 / 9,952,410),
-  121667 LOSS(2) (7,875,330 / 9,319,929). 0 WIN so far, 0 legal
-  mismatch, 0 gate==third verdict mismatch, 0 third pair mismatch.
-  In flight at ck3: 121666 (gate 4/4 INDET @15M -> 30M battery b1..b3
-  all WIN(1) node-exact 25,504,536 so far - potential WIN child).
+  heaviest LOSS key), 121661 LOSS(2) (5,452,042 / 6,382,175), 121672
+  LOSS(2) (5,485,364 / 6,453,464), 121679 LOSS(2) (8,365,744 / 9,952,410),
+  121667 LOSS(2) (7,875,330 / 9,319,929), **121666 WIN(1) two-impl**
+  (gate 4/4 INDET @15M -> 30M battery b1..b4 all WIN(1) node-exact
+  25,504,536; third A/B and A30/B30 escalation @30M all INDET
+  runlimit:cap 30,000,001; supplementary 60M escalation A60/B60 both
+  WIN(1) node-identical 32,118,087) - first WIN, STOP_FIRST_WIN.
+- 0 gate==third verdict mismatches, 0 third pair mismatches, 0 legal
+  mismatches, 0 INDET-unresolved after the disclosed 60M supplementary
+  escalation (verdict CSV 8 rows, builder deterministic, md5
+  c2ccac77d578edee9cbbfe4fa8cd3997).
+- **Class 3502 WIN-excluded projection via WIN child 121666** (under
+  ifadopted_r6; adjudication is the chain owner's only).
+- env-reset disclosure (~01:44Z): the pre-reset local run of 121666 (same
+  verdicts, same node counts: b1..b4 25,504,536; third 30M rows
+  30,000,001 / 14,957,395 / ttOverwrites=25,805,690) was lost
+  unpublished; the deterministic re-measurement (01:51-02:14Z) reproduced
+  every node count exactly - cross-reset determinism re-confirmed for
+  this lineage. The supplementary 60M escalation was run after the
+  recovery re-measurement (the pre-reset in-flight A60 result was
+  unknown/lost). Claim addendum published (18a49e3a).
+- The 60M third escalation is a disclosed addendum beyond the pinned 30M
+  protocol cap, added to resolve the WIN child's third verdict (conflict
+  check between implementations); build_verdict_3502.py consumes the
+  A60/B60 pair only when the 30M pair is INDET.
+- Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's only.
+- 11x11 empty board: UNKNOWN (unchanged).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
