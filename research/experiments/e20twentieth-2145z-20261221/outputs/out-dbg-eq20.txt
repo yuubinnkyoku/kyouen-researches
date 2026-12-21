@@ -1,0 +1,121 @@
+=== rest(j) = j^20*(T_lo(x_trunc18)-1), e20 = rest/G' (Richardson) ===
+-- prec62 (valid j <~ 1e3; one-j-power-per-order law: e19 was j <~ 300):
+  j=     100: rest=-4992.517392  e20_raw=+67107.527006
+  j=    1000: rest=-5295.122318  e20_raw=+71175.027751  [MARGINAL: tLoX noise ~1e-61*1e60 ~ 1 rest ~ 13 e20-units: informational]
+  j=   10000: rest=-14187336135660441436160.000000  e20_raw=+190700796428998355714048.000000  [GARBAGE: noise ~1e-61*1e80 ~ 1e19: excluded]
+  rich(1e2,1e3): e20 = +71626.972278  [informational: noise-limited at j=1e3]
+-- prec130 (primary pair (1e5,1e6), noise-limited ~1e-5; (3e4,3e5) secondary; (3e5,3e6) garbage):
+  j=      30000: rest=-5171.1650263514  e20_raw=+69508.8408113679
+  j=     100000: rest=-5171.5946155080  e20_raw=+69514.6151860302
+  j=     300000: rest=-5171.7173652439  e20_raw=+69516.2651414672
+  j=    1000000: rest=-5171.7603292076  e20_raw=+69516.8426467874  [noise ~9.7e-6: upper leg of the primary pair]
+  j=    3000000: rest=-6944.9771699118  e20_raw=+93351.7515070660  [NOISE-GARBAGE: ~9.7e-126*3.5e129 ~ 3e4 in e20 units: excluded]
+  rich(1e5,1e6):  e20 = +69517.09014243  [primary; noise ~1e-5 + truncation ~7e-6]
+  rich(3e4,3e5):  e20 = +69517.09006703  [secondary; truncation-limited ~8e-5]
+  rich(3e5,3e6):  e20 = +96000.1389  [noise-garbage, informational]
+  closed form e20 = +69517.0901415383
+  (rest(j) = G'e20 + C20/j + ...; the primary pair stays at (1e5,1e6)
+   but is now NOISE-limited -- the e19 kit's (3e5,3e6) pair died,
+   6th quantitative confirmation of the one-j-power-per-order law)
+  C20 extraction: C20 = (rest - G'e20)*j at j=3e4/1e5/3e5/1e6:
+    j=      30000: C20 = +18411.4627
+    j=     100000: C20 = +18412.6267
+    j=     300000: C20 = +18412.9593
+    j=    1000000: C20 = +18412.5672  [noise ~9.7e0: marginal]
+  K2791 ladder-inversion prediction: C20 = +18413.125562
+  |C20(1e5) - K2791| = 0.4989  -> PASS (C20 route confirms the ladder inversion)
+  H'-route e21 prediction: e21 = (C20 - H'(c0)*e20)/G' = -144895.76
+
+=== Newton e20_j at prec130 (end-to-end; deviation = e21/j) ===
+  j=     100000: e20_j = +69515.64114717  (closed +69517.09014154, diff -1.45e+00)
+  j=    1000000: e20_j = +69516.94524621  (closed +69517.09014154, diff -1.45e-01)  [marginal: j^18-amplified Newton noise ~7e-2]
+  j=    3000000: e20_j = +93372.16927876  (closed +69517.09014154, diff +2.39e+04)  [GARBAGE: j^18 noise ~3e7: excluded]
+
+=== first e21 estimate (e21_j at prec130) ===
+  j=      10000: e21_j = -144872.16
+  j=      30000: e21_j = -144892.37
+  j=     100000: e21_j = -144899.44
+  j=     300000: e21_j = -144901.46
+  j=    1000000: e21_j = -144895.33  [noise ~7e-5: marginal]
+  -> e21 ~= -144899 (3-point trend, j <= 1e5 window)
+  -> H'-route prediction was -144896  [K2791 relation C_n = G'e_{n+1} + H'e_n: triple agreement]
+  -> ratio e20/e19 = -2.076200  (e16/e15 = -2.033416, e17/e16 = -2.045939, e18/e17 = -2.057113, e19/e18 = -2.067145)
+  -> ratio drift: -0.0100 -> -0.0091 (new)  (drift law ~ x0.88/step predicted ~ -2.0759)
+
+=== route (b): per-letter Decimal convolution of the d-array ===
+  C_H(pos  2) = +5807.72280428
+  C_K(pos  3) = +5641.48433287
+  C_L(pos  4) = +4889.11987861
+  C_M(pos  5) = +3748.77496535
+  C_N(pos  6) = +2397.44742765
+  C_P(pos  7) = +988.04854667
+  C_Q(pos  8) = -353.01191317
+  C_R(pos  9) = -1527.50593149
+  C_S(pos 10) = -2466.15056057
+  C_T(pos 11) = -3128.31428451
+  C_U(pos 12) = -3500.58113933
+  C_V(pos 13) = -3594.15328366
+  C_W(pos 14) = -3441.14736039
+  C_X(pos 15) = -3089.91989677
+  C_Y(pos 16) = -2599.63776002
+  C_Z(pos 17) = -2034.38602811
+  C_J(pos 18) = -1457.17150931
+  C_E(pos 19) = -924.22899240
+  C_EA(pos 20) = -528.16803747
+  sum_p C_p (route b)      = -5171.7787417748
+G'(c0) * e20 (D-form)     = -5171.7787417748
+  |route-b - D-form| = 1.70e-57  (prec62 noise floor ~1e-52)
+
+=== cross-validation vs K2790 (independent routes) ===
+-- my prec130 constants vs K2790 published constants (prefix match):
+  GAMMA       : PASS  (my prec130: 0.9399008873754018863276660999749214370305777480632493329548...)
+  DELTA       : PASS  (my prec130: -1.286212071467741006954506639716712351819858714613912137645...)
+  E4          : PASS  (my prec130: 1.9357585188332613287586244979242837274891261655393655152192...)
+  E5          : PASS  (my prec130: -3.130081125101938496044238453228439089098128298757694904231...)
+  E6          : PASS  (my prec130: 5.3378681382206101487107979926387324541517450425140436159872...)
+  E7          : PASS  (my prec130: -9.472127500279982554967859060418285814060094692605124242576...)
+  E8          : PASS  (my prec130: 17.325808578744591702471047342654115919519151924994389289133...)
+  E9          : PASS  (my prec130: -32.45049447913338615975516765177756497278272239626535848993...)
+  E10         : PASS  (my prec130: 61.939298222635166077972410126213239141528279761914018720389...)
+  E11         : PASS  (my prec130: -120.0647373512116855185853881626660973041604810240626302722...)
+  E12         : PASS  (my prec130: 235.73999347260099342739358880684699295713659088013680260703...)
+  E13         : PASS  (my prec130: -467.8943983748430931686658966683191189999502812586662412700...)
+  E14         : PASS  (my prec130: 937.29504584095381964383495807606095094859874725909023007933...)
+  E15         : PASS  (my prec130: -1892.666967806056450244795589704896388337220061134146196988...)
+  E16         : PASS  (my prec130: 3848.5800362478504184376431867164103738407762859447173935618...)
+  E17         : PASS  (my prec130: -7873.960365210100973153766113503501259751013951274642517369...)
+  E18         : PASS  (my prec130: 16197.627780249951723701437811524120213512472107495753802059...)
+  E19         : PASS  (my prec130: -33482.84319110183612183581200960836340664772976347536505545...)
+  E0          : PASS  (my prec130: 369.12596349441837308828232617694027454739551989402777565708...)
+  Jc0         : PASS  (my prec130: -635.7935172907498711683332474830588534834852068759138188421...)
+  Zcc0        : PASS  (my prec130: 850.42542258921875593688696401446296897608716433611538750635...)
+  Yccc0       : PASS  (my prec130: -821.7157332868307363196939029251272831753424679178372161295...)
+  Xcccc0      : PASS  (my prec130: 481.05366495300988660086672278798149525589660999232873896146...)
+  Wccccc0     : PASS  (my prec130: -45.08922941654821936634289651679681176870036375482864078622...)
+  Vcccccc0    : PASS  (my prec130: -170.8281104796870117305257191710541470076507787233902167115...)
+  Uccccccc0   : PASS  (my prec130: 127.55407593259923451277434383641085203961468195310993553339...)
+  Tcccccccc0  : PASS  (my prec130: -34.28171784894688123140215417716074444290094464422841275661...)
+  Sccccccccc0 : PASS  (my prec130: 2.5686398357839099226799549586802691698891923796936218169726...)
+  Gp          : PASS  (my prec130: -0.074395788593062676853374817592873340636156868746985838694...)
+  C0          : PASS  (my prec130: 7.0811590001308456210323232921293161558604893145224169327192...)
+  constants cross-validation: PASS
+-- my prec130 closed-form e20 vs K2791 ladder inversion +69517.090141538327:
+  mine (prec130 D-form)  : +69517.090141538326861
+  K2791 (ladder inversion): +69517.090141538326861
+  |diff| = 1.973e-12  rel = 2.84e-17  -> PASS (inversion precision ~1e-14: confirmed and extended)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  EA0           : prec130 - prec62 = -2.0853e-55
+  Ec0           : prec130 - prec62 = +9.9117e-55
+  Jcc0          : prec130 - prec62 = -2.3339e-54
+  Zccc0         : prec130 - prec62 = +3.5934e-54
+  Ycccc0        : prec130 - prec62 = -3.5756e-54
+  Xccccc0       : prec130 - prec62 = +1.8949e-54
+  Wcccccc0      : prec130 - prec62 = +8.1328e-56
+  Vccccccc0     : prec130 - prec62 = -7.6541e-55
+  Ucccccccc0    : prec130 - prec62 = +3.9554e-55
+  Tccccccccc0   : prec130 - prec62 = -6.4096e-56
+  Scccccccccc0  : prec130 - prec62 = +1.5680e-57
+  E20           : prec130 - prec62 = +3.7581e-53
+  (in-run prec62 arithmetic noise; extends the K2790 table)
+DBG-EQ20: PASS
