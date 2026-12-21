@@ -44,8 +44,10 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (1550z session; k18cal START bracket pending, measurement
-  launched from priority 1 = 886915).**
+- **IN PROGRESS (1550z session; k18cal START PASS 16:01:12Z, gate pin
+  `88,0,15000000,2,2794769` node-exact on pp1/pp2, third pin
+  `3206199/1825665` ttOverwrites=66792; measurement slice1 launched
+  16:01:58Z maxpar=2 from priority 1 = 886915).**
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
