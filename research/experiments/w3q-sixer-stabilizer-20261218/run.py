@@ -579,6 +579,70 @@ def gate_census_f5():
             "t2_7_obs": c["5"]["t2_7_obs"], "t2_7_exp": c["5"]["t2_7_exp"]}
 
 
+def gate_trace_census():
+    """Trace-level (t_1 only) convergence over q=2..7 (K2907)."""
+    import json
+    with open(os.path.join(OUT, "census_trace.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "census_compare.json"), encoding="utf-8") as fh:
+        c = json.load(fh)["by_q"]
+    with open(os.path.join(OUT, "census_null_pvalues.json"), encoding="utf-8") as fh:
+        pnull = json.load(fh)
+    byq = d["by_q"]
+    gate("TRACE/expected_trace_sizes_sum_to_51840",
+         sum(d["expected_trace_sizes"].values()) == 51840
+         and len(d["expected_trace_sizes"]) == 9,
+         d["expected_trace_sizes"])
+    gate("TRACE/q5_has_595_smooth_of_800_and_q7_506_of_600",
+         byq["5"]["N"] == 595 and byq["5"]["tried"] == 800
+         and byq["7"]["N"] == 506 and byq["7"]["tried"] == 600,
+         {q: [byq[q].get("N"), byq[q].get("tried")] for q in ("5", "7")})
+    gate("TRACE/q2_q3_rejected_but_q4_q5_q7_consistent",
+         byq["2"]["p_tv"] < 0.01 and byq["3"]["p_tv"] < 0.01
+         and byq["4"]["p_tv"] > 0.05 and byq["5"]["p_tv"] > 0.05
+         and byq["7"]["p_tv"] > 0.05,
+         {q: byq[q]["p_tv"] for q in ("2", "3", "4", "5", "7")})
+    gate("TRACE/tv_chi2_table",
+         [byq[q]["tv"] for q in ("2", "3", "4", "5", "7")]
+         == [0.0619, 0.0662, 0.0416, 0.0190, 0.0379]
+         and [byq[q]["chi2"] for q in ("2", "3", "4", "5", "7")]
+         == [18.78, 17.68, 4.50, 7.98, 7.03]
+         and all(byq[q]["df"] == 8 for q in ("2", "3", "4", "5", "7")),
+         {q: [byq[q]["tv"], byq[q]["chi2"]] for q in ("2", "3", "4", "5", "7")})
+    gate("TRACE/q4_trace_ok_but_bucket_level_still_rejected",
+         byq["4"]["p_tv"] > 0.05 and pnull["4"]["p_tv"] < 0.01
+         and c["4"]["tv"] > byq["4"]["tv"] * 2,
+         {"trace_tv": byq["4"]["tv"], "bucket_tv": c["4"]["tv"],
+          "trace_p": byq["4"]["p_tv"], "bucket_p": pnull["4"]["p_tv"]})
+    ratios_t3 = [byq[q]["ratio"]["3"] for q in ("2", "3", "4", "5", "7")]
+    gate("TRACE/t3_ratio_sequence_0.88_1.20_0.95_0.75_0.59",
+         ratios_t3 == [0.88, 1.2, 0.95, 0.75, 0.59], ratios_t3)
+    gate("TRACE/t5_and_t7_never_observed",
+         all(byq[q]["obs"].get("5", 0) == 0 and byq[q]["obs"].get("7", 0) == 0
+             for q in ("2", "3", "4", "5", "7")),
+         {q: [byq[q]["obs"].get("5", 0), byq[q]["obs"].get("7", 0)]
+          for q in ("2", "3", "4", "5", "7")})
+
+    a = d["q5_bucket_census_trace"]["obs"]
+    b = byq["5"]["obs"]
+    ks = list(a.keys())
+    A, B = sum(a.values()), sum(b.values())
+    chi = 0.0
+    for k in ks:
+        ea = A * (a[k] + b[k]) / (A + B)
+        eb = B * (a[k] + b[k]) / (A + B)
+        if ea > 0:
+            chi += (a[k] - ea) ** 2 / ea
+        if eb > 0:
+            chi += (b[k] - eb) ** 2 / eb
+    gate("TRACE/two_F5_samples_are_homogeneous", round(chi, 2) == 5.03,
+         round(chi, 2))
+    return {"q5_N": byq["5"]["N"], "q7_N": byq["7"]["N"],
+            "tv": {q: byq[q]["tv"] for q in ("2", "3", "4", "5", "7")},
+            "p_tv": {q: byq[q]["p_tv"] for q in ("2", "3", "4", "5", "7")},
+            "t3_ratio": ratios_t3, "homogeneity_chi2": round(chi, 2)}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1082,6 +1146,7 @@ def main():
     census3_out = gate_census_f3()
     census4_out = gate_census_f4()
     census5_out = gate_census_f5()
+    trace_out = gate_trace_census()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1132,6 +1197,7 @@ def main():
         "census_f3": census3_out,
         "census_f4": census4_out,
         "census_f5": census5_out,
+        "trace_census": trace_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

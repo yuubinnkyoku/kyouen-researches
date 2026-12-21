@@ -705,6 +705,50 @@ class F5CensusTests(unittest.TestCase):
         self.assertEqual(self.c["5"]["t2_7_exp"], 3.8)
 
 
+class TraceCensusTests(unittest.TestCase):
+    """Trace-level (t_1 only) convergence over q=2..7 (K2907)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "census_trace.json"), encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        with open(os.path.join(HERE, "output", "census_compare.json"), encoding="utf-8") as fh:
+            cls.c = json.load(fh)["by_q"]
+        with open(os.path.join(HERE, "output", "census_null_pvalues.json"), encoding="utf-8") as fh:
+            cls.p = json.load(fh)
+
+    def test_expected_trace_sizes(self):
+        self.assertEqual(sum(self.d["expected_trace_sizes"].values()), 51840)
+        self.assertEqual(len(self.d["expected_trace_sizes"]), 9)
+
+    def test_q5_q7_samples(self):
+        self.assertEqual(self.d["by_q"]["5"]["N"], 595)
+        self.assertEqual(self.d["by_q"]["5"]["tried"], 800)
+        self.assertEqual(self.d["by_q"]["7"]["N"], 506)
+        self.assertEqual(self.d["by_q"]["7"]["tried"], 600)
+
+    def test_q2_q3_rejected_q4_onward_consistent(self):
+        for q in "23":
+            self.assertLess(self.d["by_q"][q]["p_tv"], 0.01)
+        for q in ("4", "5", "7"):
+            self.assertGreater(self.d["by_q"][q]["p_tv"], 0.05)
+
+    def test_tv_chi2_table(self):
+        self.assertEqual([self.d["by_q"][q]["tv"] for q in ("2", "3", "4", "5", "7")],
+                         [0.0619, 0.0662, 0.0416, 0.0190, 0.0379])
+        self.assertEqual([self.d["by_q"][q]["chi2"] for q in ("2", "3", "4", "5", "7")],
+                         [18.78, 17.68, 4.50, 7.98, 7.03])
+
+    def test_q4_trace_ok_but_bucket_rejected(self):
+        self.assertGreater(self.d["by_q"]["4"]["p_tv"], 0.05)
+        self.assertLess(self.p["4"]["p_tv"], 0.01)
+
+    def test_t5_t7_never_observed(self):
+        for q in ("2", "3", "4", "5", "7"):
+            self.assertEqual(self.d["by_q"][q]["obs"].get("5", 0), 0)
+            self.assertEqual(self.d["by_q"][q]["obs"].get("7", 0), 0)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
