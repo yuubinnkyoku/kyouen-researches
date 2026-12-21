@@ -233,3 +233,40 @@ F_j 族の出生・最大・gap が全て t\* = (π/4+asin(1−√2))/2 だけ�
 
 残る次課題（更新2）: (1)(a) window-cover の全 j 証明・(b) k > K_lo′ 側
 等号の全称証明。第3次展開（O(1/j) 項の閉形式）。
+
+## 追補3（2026-12-21 0210z・別セッション）: BIRTH 生側の全称化と出生パリティ則（K2757）
+
+次課題2「k_birth = K_hi の生側の全称化」が K2757 で完全解決された
+（kit: research/experiments/birth-univ-0210z-20261221/）。
+
+1. **STEP-GAP 恒等式** [PROVED・初等]: T_lo(j,k) − T_hi(j,k−1) = C − B′ − A′
+   （積和差公式による厳密分解）。出生証明に必要なのは段差比較（O(1/k)）で
+   あり、K2754 T-GAP（同一 k・差 O(1/k²)）の下界では強さ不足だった。
+2. **STEP-GAP 領域不等式** [PROVED・全称]: k ≥ 4j+5, ≠(0,5) で
+   T_lo(j,k) > T_hi(j,k−1)。有理定数チェーン（π < 22/7 のみ）+
+   k 単調・j 単調（margin′ ≥ 1.455 > 0）で 2 点 (0,6),(1,9) の
+   BigInt 厳密検証に帰着。
+3. **PRE-BIRTH** [PROVED・全称 j ≥ 1]: T_hi(j,4j+4) ≥ 1.03116 > 1
+   ⟹ K_hi(j) ≥ 4j+5。
+4. **BIRTH-UNIV** [PROVED・全称]: T_lo(j,K_hi(j)) > 1。j=0 は直接認証
+   （T_lo(0,5) ≥ 1.07923 > 1）・j ≥ 1 は PRE-BIRTH × STEP-GAP × K_hi 最小性。
+   **出生は常に HOLE-EMPTY 型**。系: K_lo′ ≥ K_hi が PROVED 昇格
+   （追補2の整数 gap ∈ {0,1} の下側が全称確定。上側 ≤1 は COMPUTED のまま）。
+5. **BIRTH-MEMBER パリティ則** [PROVED・全称]: k = K_hi で
+   - K_hi 奇数 ⟹ 中心整数 r = (K_hi−1)/2（rw = π/4 ちょうど・妥当域内・
+     除外 r = k−j−2 は不成立）が常にメンバー ⟹ **k_birth = K_hi 無条件**。
+   - K_hi 偶数 ⟹ **k_birth = K_hi ⟺ T_hi(j,K_hi) < cos(w/2)**（同値・両方向）。
+   - 本体 §4 BIRTH の census 60/60 は「奇数 30（無条件 PROVED）+
+     偶数 31（cover 成立）」として構造説明された。
+   - cover の全称成立は非主張（1−T_hi ~ O(1/k) vs 1−cos(w/2) ~ π²/8k² の
+     frac near-miss で破れうる。e(j)・census 閉形式と同じ「小 j フィット」
+     の教訓を適用）。COMPUTED: j ≤ 10⁶ で違反 0（偶数 500000 件・
+     min margin 7.96e-13 at j=973784・float horizon k ~ 2.4e7）。
+
+**エピステミック表の更新**: BIRTH は「死側 PROVED・生側 COMPUTED (j ≤ 60)」
+から「**生側・死側とも PROVED（全称）+ メンバー側は奇数 PROVED・
+偶数 cover 同値（cover は COMPUTED j ≤ 10⁶ 違反 0）**」へ。
+
+**残る次課題（更新3）**: (1)(a) window-cover の全 j 証明（c_max 側）は
+K2757 §8 の候補3（同手法の適用・端点 argmax で cos(3w/2)/cos(w) 条件）。
+偶数出生 cover の全称決定・カバー不成立時の k_birth 決定は K2757 次課題。
