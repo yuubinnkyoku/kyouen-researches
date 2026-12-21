@@ -49,8 +49,36 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0815z session, third task; both host cores free after the
-  4270 and 15151 closures).**
-- Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+- **COMPLETE (0815z session, 2026-12-21): 6/59 STOP_AT_WIN.**
+- k18cal START PASS (pins node-exact on this host) and END bracket
+  er1/er2 PASS (all rows pin node-exact).
+- Measured keys (verdict CSV output/costchild-verdict-21286.csv, builder
+  deterministic, md5 4a1b39737cd69846872dc219c3e27d11 on both runs):
+  - 682115: LOSS(2) two-impl @15M (gate 4/4 fresh-cold node-exact
+    3,722,527; third A/B pair-identical 4,319,194/2,355,986 clean).
+  - 682776: LOSS(2) two-impl @15M (gate 4/4 node-exact 2,268,221; third
+    A/B pair-identical 2,611,802/1,444,244 clean).
+  - **683461: WIN(1) two-impl @15M — WIN child** (gate 4/4 fresh-cold
+    node-exact 8,850,311 all result=1; third A/B pair-identical WIN
+    10,459,221/5,600,103 clean; legal 82 ok). STOP_FIRST_WIN fired
+    09:04:34Z; the WIN raws are published with the closure commit.
+  - 494698: LOSS(2) two-impl @15M (gate 4/4 node-exact 3,016,830; third
+    A/B pair-identical 3,471,940 clean).
+  - 681377, 681450: LOSS(2) two-impl @15M — post-stop in-flight
+    completions (launched seconds before the stop marker became visible
+    to the launcher's per-key check; completed 09:07:18Z / 09:07:47Z;
+    published as disclosed append-only adoption-pending rows).
+- 0 legal mismatches, 0 gate==third verdict mismatches, 0 pair
+  mismatches, 0 INDET escalations (all keys resolved at the 15M cap).
+- Observation (not consumed as a verdict): 681450 and 682115 have
+  identical node counts on every field except wallS (gate 3,722,527,
+  third 4,319,194/2,355,986, ttOverwrites=447,539, both LOSS(2)) — a
+  first-child-convergence candidate per the 1240z mechanism
+  (n11-firstchild-convergence-1240z-20261220); root_children_count not
+  re-run here.
+- Class 21286 WIN-excluded projection (ifadopted_r6): the class is served
+  by a WIN(1) two-impl cost child, so it drops out of the r6 fail-closed
+  set pending the chain owner's adjudication. Verdicts are NOT consumed;
+  every row is adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
