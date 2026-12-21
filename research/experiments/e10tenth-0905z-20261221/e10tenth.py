@@ -1288,3 +1288,294 @@ def dtlo_du(j, u):
     _, s1v, _ = cos_sin(PI4 - 2 * u, TOL / 16)
     ca, _, _ = cos_sin(D(j + 2) * u + PI4, TOL / 16)
     _, sb, _ = cos_sin(D(2 * j + 1) * u / 2, TOL / 16)
+    _, sa, _ = cos_sin(D(j + 2) * u + PI4, TOL / 16)
+    cb, _, _ = cos_sin(D(2 * j + 1) * u / 2, TOL / 16)
+    return 2 * s1v + 2 * D(j + 2) * ca * sb + D(2 * j + 1) * sa * cb
+
+
+def newton_crossing(j, iters=7):
+    x = ALPHA * j + C0
+    for _ in range(iters):
+        T, Te = tLoX(j, x)
+        u = PI / (4 * x - 3)
+        dT = dtlo_du(j, u) * (-4 * PI) / ((4 * x - 3) * (4 * x - 3))
+        x = x - (T - 1) / dT
+    T, Te = tLoX(j, x)
+    return x, T - 1
+
+
+def main():
+    out = []
+    P = out.append
+    P(f"pi = {str(PI)[:50]} err<={PI_ERR:.1E}")
+    P(f"t*     = {str(TAU)[:55]}")
+    P(f"alpha* = {str(ALPHA)[:55]}")
+    P(f"S      = {str(S)[:50]}")
+    P(f"c0     = {str(C0)[:55]}")
+    P(f"gamma  = {str(GAMMA)[:55]}   (K2761)")
+    P(f"delta  = {str(DELTA)[:55]}   (K2762)")
+    P("")
+    P("(1) polynomial path vs closed-form path (G..S at b0, b0+-1):")
+    ok = True
+    for db in (-1, 0, 1):
+        b = B0 + db
+        Gf, Hf, Kf, Lf, Mf, Nf, Pf, Qf, Rf, Sf = GHKLM(b)
+        Gp_, Hp_, Kp_, Lp_, Mp_, Np_, Pp_, Qp_, Rp_, Sp_ = (peval(G_poly, b), peval(H_poly, b),
+                                       peval(K_poly, b), peval(L_poly, b),
+                                       peval(M_poly, b), peval(N_poly, b),
+                                       peval(P_poly, b), peval(Q_poly, b),
+                                       peval(R_poly, b), peval(S_poly, b))
+        d1 = abs(Gf - Gp_)
+        d2 = abs(Hf - Hp_)
+        d3 = abs(Kf - Kp_)
+        d4 = abs(Lf - Lp_)
+        d5 = abs(Mf - Mp_)
+        d6 = abs(Nf - Np_)
+        d7 = abs(Pf - Pp_)
+        d8 = abs(Qf - Qp_)
+        d9 = abs(Rf - Rp_)
+        d10 = abs(Sf - Sp_)
+        # relative two-path: 9th/10th-order coeff values reach O(200)/O(1e3)
+        # at b0-1, so absolute prec-62 roundoff ~4e-58 there; compare relative.
+        def rdiff(dv, cv):
+            m = abs(cv)
+            if m > 1:
+                return dv / m
+            return dv
+        ok = ok and max(d1, d2, d3, d4, d5, d6, d7, d8,
+                        rdiff(d9, Rf), rdiff(d10, Sf)) < D(10) ** -58
+        P(f"    b0{db:+d}: |G diff|={d1:.1E} |H diff|={d2:.1E} |K diff|={d3:.1E}"
+          f" |L diff|={d4:.1E} |M diff|={d5:.1E} |N diff|={d6:.1E}"
+          f" |P diff|={d7:.1E} |Q diff|={d8:.1E} |R reldiff|={rdiff(d9, Rf):.1E}"
+          f" |S reldiff|={rdiff(d10, Sf):.1E}")
+    P(f"    two-path agreement: {'PASS' if ok else 'FAIL'}")
+    P(f"    G(c0) = {G0:+.2E} (should be ~0)")
+    P("")
+    P("(2) regression vs K2764+K2765+K2766+K2767+K2768 published 60-digit values:")
+    reg = [("L(c0)", L0, K2764_L0), ("H'(c0)", Hc0, K2764_Hc0),
+           ("H''(c0)", Hcc0, K2764_Hcc0), ("K'(c0)", Kc0, K2764_Kc0),
+           ("e4", E4, K2764_E4),
+           ("M(c0)", M0, K2765_M0), ("K''(c0)", Kcc0, K2765_Kcc0),
+           ("L'(c0)", Lc0, K2765_Lc0), ("N(c0)", N0, K2765_N0),
+           ("K3rd(c0)", Kccc0, K2765_Kccc0), ("L''(c0)", Lcc0, K2765_Lcc0),
+           ("M'(c0)", Mc0, K2765_Mc0), ("e5", E5, K2765_E5),
+           ("e6", E6, K2765_E6),
+           ("P(c0)", P0, K2766_P0), ("L3rd(c0)", Lccc0, K2766_Lccc0),
+           ("M''(c0)", Mcc0, K2766_Mcc0), ("N'(c0)", Nc0, K2766_Nc0),
+           ("e7", E7, K2766_E7),
+           ("Q(c0)", Q0, K2767_Q0), ("L4th(c0)", Lcccc0, K2767_Lcccc0),
+           ("M3rd(c0)", Mccc0, K2767_Mccc0), ("N''(c0)", Ncc0, K2767_Ncc0),
+           ("P'(c0)", Pc0, K2767_Pc0), ("e8", E8, K2767_E8),
+           ("R(c0)", R0, K2768_R0), ("M4th(c0)", Mcccc0, K2768_Mcccc0),
+           ("N3rd(c0)", Nccc0, K2768_Nccc0), ("P''(c0)", Pcc0, K2768_Pcc0),
+           ("Q'(c0)", Qc0, K2768_Qc0), ("e9", E9, K2768_E9)]
+    allok = True
+    for name, mine, pub in reg:
+        # published values are str(x)[:55] truncations; compare the same prefix
+        ps = str(pub)
+        dd = abs(mine - pub)
+        pref_ok = str(mine)[:len(ps)] == ps
+        allok = allok and pref_ok
+        P(f"    {name:8s}: prefix-match = {'PASS' if pref_ok else 'FAIL'}"
+          f"  (|full diff| = {dd:.1E}, truncation tail)")
+    P(f"    K2764+K2765+K2766+K2767+K2768 regression: {'PASS' if allok else 'FAIL'}")
+    P("")
+    P("(3) fifth-order residual R6 = (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4 - M/j^5)*j^6 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv, Rv, Sv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5)) * j ** 6
+            P(f"    j={j} c=c0{dc:+d}: R6 = {float(R):+.6e}")
+    P("")
+    P("(3b) sixth-order residual R7 = (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4 - M/j^5 - N/j^6)*j^7 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv, Rv, Sv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5) - N / (j ** 6)) * j ** 7
+            P(f"    j={j} c=c0{dc:+d}: R7 = {float(R):+.6e}")
+    P("")
+    P("(3c) seventh-order residual R8 = (T_lo - ... - P/j^7)*j^8 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv, Rv, Sv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5) - N / (j ** 6) - Pv / (j ** 7)) * j ** 8
+            P(f"    j={j} c=c0{dc:+d}: R8 = {float(R):+.6e}")
+    P("")
+    P("(3d) eighth-order residual R9 = (T_lo - ... - Q/j^8)*j^9 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv, Rv, Sv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5) - N / (j ** 6) - Pv / (j ** 7)
+                 - Qv / (j ** 8)) * j ** 9
+            P(f"    j={j} c=c0{dc:+d}: R9 = {float(R):+.6e}")
+    P("")
+    P("(3e) ninth-order residual R10 = (T_lo - ... - R/j^9)*j^10 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv, Rv, Sv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5) - N / (j ** 6) - Pv / (j ** 7)
+                 - Qv / (j ** 8) - Rv / (j ** 9)) * j ** 10
+            P(f"    j={j} c=c0{dc:+d}: R10 = {float(R):+.6e}")
+    P("")
+    P("(3f) tenth-order residual R11 = (T_lo - ... - S/j^10)*j^11 (O(1) expected):")
+    for j in (10 ** 4, 10 ** 5):
+        for dc in (-2, 0, 2):
+            c = C0 + dc
+            b = beta_of(c)
+            G, H, K, L, M, N, Pv, Qv, Rv, Sv = GHKLM(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = (T - F - G / j - H / (j * j) - K / (j ** 3) - L / (j ** 4)
+                 - M / (j ** 5) - N / (j ** 6) - Pv / (j ** 7)
+                 - Qv / (j ** 8) - Rv / (j ** 9) - Sv / (j ** 10)) * j ** 11
+            P(f"    j={j} c=c0{dc:+d}: R11 = {float(R):+.6e}")
+    P("")
+    P("(4) closed-form e5:")
+    P(f"    M(c0)    = {str(M0)[:55]}")
+    P(f"    K''(c0)  = {str(Kcc0)[:55]}   (= K_bb(b0)/alpha^2)")
+    P(f"    L'(c0)   = {str(Lc0)[:55]}   (= -L_b(b0)/alpha)")
+    P(f"    e5 = (-H'(c0)*e4 + H''(c0)*gamma*delta - K'(c0)*delta"
+      f" + K''(c0)*gamma^2/2 - L'(c0)*gamma + M(c0))/G'(c0)")
+    P(f"       = {str(E5)[:55]}")
+    P(f"       = {float(E5):.12f}")
+    P(f"    K2764 recorded: e5 ~= -3.1301 (6-point COMPUTED + 4-point residual-size)")
+    P("")
+    P("(4b) closed-form e6:")
+    P(f"    N(c0)     = {str(N0)[:55]}")
+    P(f"    K3rd(c0)  = {str(Kccc0)[:55]}   (= -K_bbb(b0)/alpha^3)")
+    P(f"    L''(c0)   = {str(Lcc0)[:55]}   (= L_bb(b0)/alpha^2)")
+    P(f"    M'(c0)    = {str(Mc0)[:55]}   (= -M_b(b0)/alpha)")
+    P(f"    e6 = (-H'(c0)*e5 + H''(c0)*(gamma*e4+delta^2/2) - K'(c0)*e4"
+      f" + K''(c0)*gamma*delta - K3rd(c0)*gamma^3/6 - L'(c0)*delta"
+      f" + L''(c0)*gamma^2/2 - M'(c0)*gamma + N(c0))/G'(c0)")
+    P(f"       = {str(E6)[:55]}")
+    P(f"       = {float(E6):.12f}")
+    P(f"    observed e6_j at 10 Newton points (K2765): +5.338 stable")
+    P("")
+    P("(4c) closed-form e7:")
+    P(f"    P(c0)    = {str(P0)[:55]}")
+    P(f"    L3rd(c0) = {str(Lccc0)[:55]}   (= -L_bbb(b0)/alpha^3)")
+    P(f"    M''(c0)  = {str(Mcc0)[:55]}   (= M_bb(b0)/alpha^2)")
+    P(f"    N'(c0)   = {str(Nc0)[:55]}   (= -N_b(b0)/alpha)")
+    P("    e7 = (-H'(c0)*e6 + H''(c0)*(gamma*e5+delta*e4) - K'(c0)*e5"
+      " + K''(c0)*(gamma*e4+delta^2/2) - K3rd(c0)*gamma^2*delta/2"
+      " - L'(c0)*e4 + L''(c0)*gamma*delta - L3rd(c0)*gamma^3/6"
+      " - M'(c0)*delta + M''(c0)*gamma^2/2 - N'(c0)*gamma + P(c0))/G'(c0)")
+    P(f"       = {str(E7)[:55]}")
+    P(f"       = {float(E7):.12f}")
+    P(f"    K2765 recorded: e7 ~= -9.4721 (10-point COMPUTED, prec=90 probe)")
+    P("")
+    P("(4d) closed-form e8:")
+    P(f"    Q(c0)    = {str(Q0)[:55]}")
+    P(f"    L4th(c0) = {str(Lcccc0)[:55]}   (= L_bbbb(b0)/alpha^4)")
+    P(f"    M3rd(c0) = {str(Mccc0)[:55]}   (= -M_bbb(b0)/alpha^3)")
+    P(f"    N''(c0)  = {str(Ncc0)[:55]}   (= N_bb(b0)/alpha^2)")
+    P(f"    P'(c0)   = {str(Pc0)[:55]}   (= -P_b(b0)/alpha)")
+    P("    e8 = (-H'(c0)*e7 + H''(c0)*(gamma*e6+delta*e5+e4^2/2) - K'(c0)*e6"
+      " + K''(c0)*(gamma*e5+delta*e4) + K3rd(c0)*(-gamma^2*e4-gamma*delta^2)/2"
+      " - L'(c0)*e5 + L''(c0)*(gamma*e4+delta^2/2) - L3rd(c0)*gamma^2*delta/2"
+      " + L4th(c0)*gamma^4/24 - M'(c0)*e4 + M''(c0)*gamma*delta"
+      " - M3rd(c0)*gamma^3/6 - N'(c0)*delta + N''(c0)*gamma^2/2"
+      " - P'(c0)*gamma + Q(c0))/G'(c0)")
+    P(f"       = {str(E8)[:55]}")
+    P(f"       = {float(E8):.12f}")
+    P(f"    K2766 recorded: e8 ~= +17.3258 (10-point COMPUTED, prec=90 probe)")
+    P("")
+    P("(4e) closed-form e9:")
+    P(f"    R(c0)    = {str(R0)[:55]}")
+    P(f"    M4th(c0) = {str(Mcccc0)[:55]}   (= M_bbbb(b0)/alpha^4)")
+    P(f"    N3rd(c0) = {str(Nccc0)[:55]}   (= -N_bbb(b0)/alpha^3)")
+    P(f"    P''(c0)  = {str(Pcc0)[:55]}   (= P_bb(b0)/alpha^2)")
+    P(f"    Q'(c0)   = {str(Qc0)[:55]}   (= -Q_b(b0)/alpha)")
+    P("    L5th(c0) = 0 identically (L is degree 4 in b)")
+    P("    e9 = (-H'(c0)*e8 + H''(c0)*(gamma*e7+delta*e6+e4*e5) - K'(c0)*e7"
+      " + K''(c0)*(gamma*e6+delta*e5+e4^2/2) + K3rd(c0)*(-gamma^2*e5/2"
+      " - gamma*delta*e4 - delta^3/6) - L'(c0)*e6 + L''(c0)*(gamma*e5+delta*e4)"
+      " + L3rd(c0)*(-gamma^2*e4-gamma*delta^2)/2 + L4th(c0)*gamma^3*delta/6"
+      " - M'(c0)*e5 + M''(c0)*(gamma*e4+delta^2/2) - M3rd(c0)*gamma^2*delta/2"
+      " + M4th(c0)*gamma^4/24 - N'(c0)*e4 + N''(c0)*gamma*delta"
+      " - N3rd(c0)*gamma^3/6 - P'(c0)*delta + P''(c0)*gamma^2/2"
+      " - Q'(c0)*gamma + R(c0))/G'(c0)")
+    P(f"       = {str(E9)[:55]}")
+    P(f"       = {float(E9):.12f}")
+    P(f"    K2767 recorded: e9 ~= -32.4509 (9-point COMPUTED, prec=90 probe)")
+    P("")
+    P("(4f) closed-form e10:")
+    P(f"    S(c0)    = {str(S0)[:55]}")
+    P(f"    M5th(c0) = {str(Mccccc0)[:55]}   (= -M_bbbbb(b0)/alpha^5, first alive)")
+    P(f"    N4th(c0) = {str(Ncccc0)[:55]}   (= N_bbbb(b0)/alpha^4)")
+    P(f"    P3rd(c0) = {str(Pccc0)[:55]}   (= -P_bbb(b0)/alpha^3)")
+    P(f"    Q''(c0)  = {str(Qcc0)[:55]}   (= Q_bb(b0)/alpha^2)")
+    P(f"    R'(c0)   = {str(Rc0)[:55]}   (= -R_b(b0)/alpha)")
+    P("    L5th(c0) = L6th(c0) = 0 identically (L is degree 4 in b)")
+    P("    e10 = (-H'(c0)*e9 + H''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)"
+      " - K'(c0)*e8 + K''(c0)*(gamma*e7+delta*e6+e4*e5)"
+      " + K3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)"
+      " - L'(c0)*e7 + L''(c0)*(gamma*e6+delta*e5+e4^2/2)"
+      " + L3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)"
+      " + L4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4)"
+      " - M'(c0)*e6 + M''(c0)*(gamma*e5+delta*e4)"
+      " + M3rd(c0)*(-gamma^2*e4-gamma*delta^2)/2 + M4th(c0)*gamma^3*delta/6"
+      " - M5th(c0)*gamma^5/120"
+      " - N'(c0)*e5 + N''(c0)*(gamma*e4+delta^2/2) - N3rd(c0)*gamma^2*delta/2"
+      " + N4th(c0)*gamma^4/24"
+      " - P'(c0)*e4 + P''(c0)*gamma*delta - P3rd(c0)*gamma^3/6"
+      " - Q'(c0)*delta + Q''(c0)*gamma^2/2 - R'(c0)*gamma"
+      " + S(c0))/G'(c0)")
+    P(f"       = {str(E10)[:55]}")
+    P(f"       = {float(E10):.12f}")
+    P(f"    K2768 recorded: e10 ~= +63 (e10_j = +61.94 @ j=52404, prec62)")
+    P("(5) 60-digit Newton crossings: gamma_j = gamma + delta/j + e4/j^2"
+      " + e5/j^3 + e6/j^4 + e7/j^5 + e8/j^6 + e9/j^7 + e10/j^8:")
+    for j in (52404, 2781506, 12404542, 17216060, 10 ** 8, 10 ** 9,
+              23588138, 31585695, 39583252, 58764405):
+        x, res = newton_crossing(j)
+        gj = -j * (x - ALPHA * j - C0)
+        e5j = (gj - GAMMA - DELTA / j - E4 / (j * j)) * j ** 3
+        e6j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)) * j ** 4
+        e7j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)
+               - E6 / (j ** 4)) * j ** 5
+        e8j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)
+               - E6 / (j ** 4) - E7 / (j ** 5)) * j ** 6
+        e9j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)
+               - E6 / (j ** 4) - E7 / (j ** 5) - E8 / (j ** 6)) * j ** 7
+        e10j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)
+                - E6 / (j ** 4) - E7 / (j ** 5) - E8 / (j ** 6)
+                - E9 / (j ** 7)) * j ** 8
+        e11j = (gj - GAMMA - DELTA / j - E4 / (j * j) - E5 / (j ** 3)
+                - E6 / (j ** 4) - E7 / (j ** 5) - E8 / (j ** 6)
+                - E9 / (j ** 7) - E10 / (j ** 8)) * j ** 9
+        P(f"    j={j:>11}: T_lo(x*)-1 = {float(res):+.2e}  gamma_j = {float(gj):.12f}"
+          f"  e9_j = {float(e9j):+.4f}  e10_j = {float(e10j):+.4f}"
+          f"  e11_j = {float(e11j):+.2f}")
+    P("")
+    P(f"SUMMARY: e10 = {str(E10)[:55]}")
+    P(f"  x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + d3/j^3 + d4/j^4 + d5/j^5"
+      f" + d6/j^6 + d7/j^7 + d8/j^8 + d9/j^9 + O(j^-10),")
+    P(f"  d9 = -e10 = {float(D9):.12f}")
+    P(f"  gamma_j = gamma + delta/j + e4/j^2 + e5/j^3 + e6/j^4 + e7/j^5"
+      f" + e8/j^6 + e9/j^7 + e10/j^8 + O(j^-9)  [PROVED-level derivation, 60-digit]")
+    sys.stdout.write("\n".join(out) + "\n")
+
+
+if __name__ == "__main__":
+    main()
