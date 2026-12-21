@@ -1,0 +1,63 @@
+=== rest(j) = j^10*(T_lo(x_trunc8)-1), e10 = rest/G' (Richardson) ===
+-- prec62 (valid j <~ 1e6):
+  j=   10000: rest=-4.606450  e10_raw=+61.918156
+  j=  100000: rest=-4.607866  e10_raw=+61.937184
+  j= 1000000: rest=-146.499876  e10_raw=+1969.195825
+  rich(1e4,1e5): e10 = +61.93929788
+  rich(1e5,1e6): e10 = +2181.11345126
+-- prec130:
+  j=   10000000: rest=-4.60802136  e10_raw=+61.93927707
+  j=  100000000: rest=-4.60802278  e10_raw=+61.93929611
+  j= 1000000000: rest=-4.60802292  e10_raw=+61.93929801
+  j= 2000000000: rest=-4.60802293  e10_raw=+61.93929812
+  rich(1e7,1e8):  e10 = +61.9392982226
+  rich(1e8,1e9):  e10 = +61.9392982226
+  rich(1e9,2e9):  e10 = +61.9392982226
+  closed form e10 = +61.9392982226
+
+=== Newton e10_j at prec130 (end-to-end) ===
+  j=   10000000: e10_j = +61.93928622  (closed +61.93929822, diff -1.20e-05)
+  j=  100000000: e10_j = +61.93929702  (closed +61.93929822, diff -1.20e-06)
+  j= 1000000000: e10_j = +61.93929810  (closed +61.93929822, diff -1.20e-07)
+
+=== first e11 estimate (e11_j at prec130) ===
+  j=   10000000: e11_j = -120.0647
+  j=  100000000: e11_j = -120.0647
+  j= 1000000000: e11_j = -120.0647
+
+=== display-formula literal re-code (validates substitution algebra) ===
+  display-form e10 = +61.939298222635
+  D-form      e10 = +61.939298222635
+  |diff| = 2.80e-59
+  prec130 D-form vs prec62 D-form |diff| = 4.02e-57
+
+=== cross-validation vs K2770 (e4trunc kit, independent route) ===
+-- my prec130 constants vs K2770 true constants (prefix match):
+  gamma : PASS  (my prec130: 0.9399008873754018863276660999749214370305777480632493329548...)
+  delta : PASS  (my prec130: -1.286212071467741006954506639716712351819858714613912137645...)
+  E4    : PASS  (my prec130: 1.9357585188332613287586244979242837274891261655393655152192...)
+  E5    : PASS  (my prec130: -3.130081125101938496044238453228439089098128298757694904231...)
+  E6    : PASS  (my prec130: 5.3378681382206101487107979926387324541517450425140436159872...)
+  E7    : PASS  (my prec130: -9.472127500279982554967859060418285814060094692605124242576...)
+  E8    : PASS  (my prec130: 17.325808578744591702471047342654115919519151924994389289133...)
+  constants cross-validation: PASS
+-- my prec130 closed-form e10 vs K2770 Newton-extracted e10:
+  mine (prec130 D-form) : 61.93929822263516607797241012621323914152827976191401872038973
+  K2770 (Newton extr.)  : 61.939298222635154290973087416954147572695046350567356558137
+  |diff| = 1.179e-14  (K2770 uncertainty ~1e-14 from e12 pollution)
+  -> agreement to 12 digits
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+-- completes K2770 open item "E9 prec62 residual unmeasured" --
+  GAMMA : prec130 - prec62 = -5.5685e-58
+  DELTA : prec130 - prec62 = +1.6105e-58
+  E4    : prec130 - prec62 = -2.6908e-58
+  E5    : prec130 - prec62 = +3.8587e-58
+  E6    : prec130 - prec62 = -5.1380e-58
+  E7    : prec130 - prec62 = +5.6435e-58
+  E8    : prec130 - prec62 = -3.7000e-58
+  E9    : prec130 - prec62 = -6.7678e-58
+  E10   : prec130 - prec62 = +4.0212e-57
+  (K2770 measured vs published str[:55] truncations; these are vs
+   full-precision in-run prec62 values, i.e. pure arithmetic noise)
+DBG-EQ10: PASS
