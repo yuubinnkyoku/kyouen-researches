@@ -47,9 +47,27 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0/59 published at kit staging, 0 WIN).**
+- **IN PROGRESS (4/59 published at ck1, 0 WIN).**
 - k18cal START PASS at staging (both pins node-exact on this host:
   gate 2,794,769 x2 passes, third 3,206,199/1,825,665 ttOverwrites=66792).
+- Keys 265118/158684/168519/350122: all LOSS(2) two-impl (gate 4/4
+  fresh-cold node-exact; third A/B pair-identical; legal probes all match
+  expected). 158684 third-INDET-at-15M escalated A30/B30 @30M (both LOSS(2)
+  clean, 16,189,049 nodes node-identical).
+- Dual-driver incident (0630z, self-inflicted, disclosed, resolved): slice
+  relaunch at 06:37Z started a second driver while the first was mid-key
+  (budget check is between keys only) -> both measured 158684 concurrently;
+  duplicate pp2 blocks appended byte-identical (13,535,354 nodes both), two
+  partial pp3 header blocks from killed children. Both drivers + node
+  children killed (zombie-verified), raw-gate-passes.txt deduped to the
+  first complete block per (key,cap,tag) (evidence: raw-gate-passes.txt.bak,
+  slice1-console.txt), pp3/pp4/third re-measured clean by the restarted
+  single driver - pp3 re-measurement node-identical to the killed runs
+  (13,535,354). Lesson: verify the previous driver exited (SLICE_END line
+  or /proc scan) before relaunching a slice.
+- Dual-service cross-kit verification pending: 158684 (4270 in flight),
+  168519 (6490 COMPLETE 2/59 STOP_AT_WIN, no prior row), 265118 (7397
+  u57-band kit has no serves_count-2 keys).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
