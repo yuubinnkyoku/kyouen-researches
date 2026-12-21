@@ -97,13 +97,13 @@ def sin_cos_of_small(delta):
     d7 = smul(d6, delta)
     d8 = smul(d4, d4)
     d9 = smul(d8, delta)
-    # sin = d - d^3/6 + d^5/120 - d^7/5040 - d^9/362880 (d^9 = O(x^9), within
+    # sin = d - d^3/6 + d^5/120 - d^7/5040 + d^9/362880 (d^9 = O(x^9), within
     # x^9 at ninth order; d^11 = O(x^11) beyond);
     # cos = 1 - d^2/2 + d^4/24 - d^6/720 + d^8/40320 (d^10 = O(x^10) beyond x^9)
     sin_d = sadd(sadd(delta, sscale(d3, const(D(-1)/D(6)))),
                  sadd(sscale(d5, const(D(1)/D(120))),
                       sadd(sscale(d7, const(D(-1)/D(5040))),
-                           sscale(d9, const(D(-1)/D(362880))))))
+                           sscale(d9, const(D(1)/D(362880))))))
     cos_d = sadd(sadd(sadd(s_const(const(1)), sscale(d4, const(D(1)/D(24)))),
                       sscale(d2, const(D(-1)/D(2)))),
                  sscale(d6, const(D(-1)/D(720))))
@@ -163,7 +163,7 @@ def build_T_hi():
     sinw = sadd(sadd(ssub(w, sscale(w3, const(D(1)/D(6)))),
                      sscale(w5, const(D(1)/D(120)))),
                 sadd(sscale(w7, const(D(-1)/D(5040))),
-                     sscale(w9, const(D(-1)/D(362880)))))
+                     sscale(w9, const(D(1)/D(362880)))))
     csw = sadd(cosw, sinw)
     cterm = sscale(csw, pscale(R2, D(1)/D(2)))
     prod = smul(sin2, sin1)
@@ -209,7 +209,7 @@ def build_T_lo():
     sinw = sadd(sadd(ssub(w, sscale(w3, const(D(1)/D(6)))),
                      sscale(w5, const(D(1)/D(120)))),
                 sadd(sscale(w7, const(D(-1)/D(5040))),
-                     sscale(w9, const(D(-1)/D(362880)))))
+                     sscale(w9, const(D(1)/D(362880)))))
     csw = sadd(cosw, sinw)
     cterm = sscale(csw, pscale(R2, D(1)/D(2)))
     prod = smul(sinA, sinB)

@@ -66,10 +66,11 @@
 #            + 12*x0^2*x1*x2 + 4*x0*x1^3 - 5*x0^4*x2 - 10*x0^3*x1^2
 #            + 6*x0^5*x1 - x0^7)
 #   (x6 = e6_lo/a* enters the cos side at 9th order; the pure tau^9
-#    terms cancel in cos(w)-1 at x^9 - the first order with NO new pure
-#    tau constant, since sin(w)'s -w^9/362880 carries w[1]^9 = (2t)^9
-#    which lands in the w1-linear term -8*t^7*w1/315 even / 
-#    -t^7*w1/10080 odd.)
+#    constant is absent from W8 at x^9 - cos(w)-1 has only even powers
+#    of w, so no w^9 term exists there; the w1-linear term
+#    -8*t^7*w1/315 even / -t^7*w1/10080 odd comes from cos's
+#    +w^8/40320 whose x^9 coeff is 8*(2t)^7*w1 = 1024*t^7*w1,
+#    i.e. 8*t^7*w1/315 after the 1/40320 scaling.)
 #   Targets (K2785 COMPUTED observations): (e7est-e7)*j -> +13.308 (hi) /
 #   +32.450 (lo); 30-event dR7*j in [+10.38, +43.41] (R8 expected
 #   all-positive, sign alternating against the all-negative R7).
@@ -98,13 +99,22 @@
 #  HP pipeline (prec 140, pi to 1e-135, true-pi alpha/chi0/C0/C_STEP in
 #  the j^0/j^9 positions) removes both: |dR8| <= 7.2e-4 across all 12
 #  random-j events (R9(frac)/j-dominated), |e8est-e8| <= 2.3e-9 at j=1e8.
-#  Residual OPEN micro-phenomenon (mode 3): (e8est-e8)*j = e9 + c*j with
-#  c_hi = +5.076e-9, c_lo = +5.066e-9, fitting 6 j-values per ladder to
-#  +-2e-4; pipeline-independent (census == HP at j<=1e6), not a pi-error
-#  channel (all <=1e-57), no R-side analog (<=7e-10 over j-ratio 4 at
-#  matched frac). Either a non-ladder j^-8 structure in the crossing
-#  expansion or a micro-gap in the 9th-order cross-equation; flagged for
-#  the 10th-order kit.
+#  CORRIGENDUM (1500z session, same day): the first published run had a
+#  sign error in engine9's sin expansion (d^9 term written -1/362880
+#  instead of the correct +1/362880, in sin_cos_of_small and both sinw
+#  builders; the d^7 line was copied without flipping the sign). Only
+#  x^9 coefficients were affected (x^0..x^8 identical, K2778-K2785
+#  untouched). The bug shifted e8_hi/e8_lo by -4.9e-9/-5.1e-9 and, in
+#  the first run's mode 3, masqueraded as a linear j-drift
+#  c ~ +5.07e-9 in the (e8est-e8)*j window (a constant e8 error delta
+#  is indistinguishable from -delta*j in that window). With the fix,
+#  the 6-point fit gives c_hi = -1.4e-12, c_lo = -1.6e-11 (zero within
+#  fit noise) and mode 2's poly-vs-numerical agreement improves 47x
+#  (3.7e-10 -> 7.9e-12 at c=chi0): the residual "OPEN drift" of the
+#  first run is CLOSED as this engine bug. Detection path: the mode 2
+#  Richardson residuals (3.7e-10, previously misread as j^-10
+#  truncation) were the bug's signature; a direct coefficient test
+#  (pure-linear delta, x^9 coeff must be +t^9/362880) confirmed it.
 from decimal import Decimal, getcontext
 import os
 import sys
@@ -116,6 +126,7 @@ import hhieighth as h8
 from engine8 import build_T_hi as _b8h
 from engine8 import build_T_lo as _b8l
 from engine9 import build_T_hi, build_T_lo, pdiff_B, poly_deg_B
+import engine9 as e9c
 
 getcontext().prec = 72
 D = Decimal
@@ -485,6 +496,15 @@ def main():
 
     for name, (fresh, pub) in K2785_CONSTS.items():
         chk(f"K2785 const {name}", fresh, pub, tol=D(10) ** -51)
+    # sin-sign regression guard (corrigendum): sin_cos_of_small's x^9
+    # coefficient for a pure-linear delta t*x must be +t^9/362880 (the
+    # first published run had -1/362880 here; only x^9 was affected).
+    _t = D("0.7")
+    _delta = [e9c.const(D(0)), e9c.const(_t)] + [e9c.const(D(0))] * 8
+    _sd, _cd = e9c.sin_cos_of_small(_delta)
+    _c9 = _sd[9].get(tuple([0] * e9c.SYMS), D(0))
+    _e9c = _t ** 9 / D(362880)
+    chk("sin d^9 sign guard (+t^9/362880)", _c9, _e9c, tol=D(10) ** -70)
     P(f"  U_hi(chi0)   = {str(U0_HI)[:66]}")
     P(f"  U_lo(c0)     = {str(U0_LO)[:66]}")
     P(f"  M_hi''''(chi0)= {str(MC4_HI)[:66]}")
@@ -621,10 +641,10 @@ def main():
         c_drift = (tab[10 ** 8] - tab[10 ** 5]) / D(10 ** 8 - 10 ** 5)
         e9_est = tab[10 ** 5] - c_drift * D(10 ** 5)
         P(f"    e9_{name} = {float(e9_est):+.3f}, c_{name} = {float(c_drift):+.3e}")
-    P("  drift c is pipeline-independent (census==HP at j<=1e6), not a")
-    P("  pi-error channel (<=1e-57), no R-side analog (<=7e-10 over")
-    P("  j-ratio 4 at matched frac); OPEN: non-ladder j^-8 structure or")
-    P("  9th-order cross-equation micro-gap. |e8est-e8|<=2.3e-9 at j=1e8.")
+    P("  c is now zero within fit noise (post-corrigendum; the first")
+    P("  published run showed c ~ +5.07e-9, which was the engine9 sin")
+    P("  d^9 sign error absorbed as a constant e8 error, see header.")
+    P("  |e8est-e8|<=2.3e-9 at j=1e8.")
     P(f"  mode3: {'ALL OK' if ok3 else 'FAIL'}")
     P("")
     P("=== mode 4: 18 census events, R8 closed form ===")

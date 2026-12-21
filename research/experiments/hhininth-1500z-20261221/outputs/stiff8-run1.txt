@@ -1,8 +1,8 @@
 stiff8.py - certified sup constant L_8 = sup|R_8(D,parity)|, D in [c0-chi0, c0-chi0+1] = [1.697373, 2.697373]
 
 === mode A: R8 D-polynomial assembly vs R8_closed ===
-  R8 even: deg=9 max|poly-closed| = 4.00E-70 max|W8poly-W8closed| = 4.00E-70 OK
-  R8 odd : deg=9 max|poly-closed| = 3.00E-70 max|W8poly-W8closed| = 1.00E-70 OK
+  R8 even: deg=9 max|poly-closed| = 5.00E-70 max|W8poly-W8closed| = 4.00E-70 OK
+  R8 odd : deg=9 max|poly-closed| = 4.00E-70 max|W8poly-W8closed| = 1.00E-70 OK
   R8 even(1.6974) = +21.514329 vs published 21.5143 OK
   R8 odd (1.6974) = +10.529304 vs published 10.5293 OK
   R8 even(2.6974) = +48.945679 vs published 48.9457 OK
@@ -19,13 +19,13 @@ stiff8.py - certified sup constant L_8 = sup|R_8(D,parity)|, D in [c0-chi0, c0-c
   j=  1156027 odd  frac=1.0000 R9_est=-20.792
   j=   958766 odd  frac=1.0000 R9_est=-20.792
   ... (30 events)
-  R9_est range: [-89.320, -20.791] (bounded -> O(j^-9) remainder confirmed empirically;
+  R9_est range: [-89.321, -20.792] (bounded -> O(j^-9) remainder confirmed empirically;
   large-j estimates are R9(frac) observations, all negative)
 
 === mode C: certified sup L_8 (Sturm isolation, exact rationals) ===
-  L_8 even = [48.945679023491227714619755067753, 48.945679023491227714619755067753] width=0.000000 at D*=2.697373051497
-  L_8 odd  = [25.721482721571135275725676690291, 25.721482721571135275725676690291] width=0.000000 at D*=2.697373051497
-  L_8 = [48.945679023491227714619755067753, 48.945679023491227714619755067753]
+  L_8 even = [48.945679023617132702196869491206, 48.945679023617132702196869491206] width=0.000000 at D*=2.697373051497
+  L_8 odd  = [25.721482721697040263302791113743, 25.721482721697040263302791113743] width=0.000000 at D*=2.697373051497
+  L_8 = [48.945679023617132702196869491206, 48.945679023617132702196869491206]
   L_7 re-certified = 23.787421767856710689265160770003 (K2785 published 23.787421767856710689265160770003)
   L_6 re-certified = 11.627219690853996541797903947964 (K2784 published 11.627219690853996541797903947964)
   Sturm root counts on [D_min, D_max] (sign definiteness):
@@ -38,7 +38,7 @@ stiff8.py - certified sup constant L_8 = sup|R_8(D,parity)|, D in [c0-chi0, c0-c
   (sign alternation R_6>0, R_7<0, R_8>0 certified on the full
    domain, both parities; min|R_k| = O(1) >> coeff error 1e-60)
   grid cross-check (20001 pts, must lie within certified bracket):
-    R8 even: grid max 48.945679023 at D=2.697373 OK
+    R8 even: grid max 48.945679024 at D=2.697373 OK
     R8 odd : grid max 25.721482722 at D=2.697373 OK
   modeC: ALL OK
 
@@ -55,7 +55,7 @@ stiff8.py - certified sup constant L_8 = sup|R_8(D,parity)|, D in [c0-chi0, c0-c
     L_5 = 5723.52241302364918643125817354
     L_6 = 11.62721969085399654179790395
     L_7 = 23.78742176785671068926516077
-    L_8 = 48.94567902349122771461975507
+    L_8 = 48.94567902361713270219686949
   C_step*D_min = 0.126277406702716650674230025033129813544616385032003879707252591623848333
   j >= 375: C_step*D_min - sum L_k/j^k = -0.885721043  -> allows K9 <= -1.299e+23
   j >= 5013: C_step*D_min - sum L_k/j^k = 0.050934308  -> allows K9 <= 1.018e+32
