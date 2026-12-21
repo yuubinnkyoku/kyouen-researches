@@ -46,9 +46,32 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0045z second task).**
-- k18cal START PASS (see output/raw/raw-k18cal-gate.txt /
-  raw-k18cal-third.txt).
-- Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+- **COMPLETE (0815z takeover session, 2026-12-21): 3/59 STOP_AT_WIN.**
+- Lineage: 0045z second task (from-scratch start, ck1 158674 + ck2 158684,
+  stalled ~3h) -> 0545z takeover (staked 05:41Z, stalled ~2h35m with zero
+  keys published) -> 0815z takeover (this closure; audit-first re-parse of
+  the 2 published keys, k18cal reset-recovery bracket rr1/rr2 PASS).
+- Measured keys (verdict CSV output/costchild-verdict-4270.csv, builder
+  deterministic, md5 f56900086acd0f122cb73402b813eb53 on both runs):
+  - 158674: LOSS(2) two-impl @15M (gate 4/4 fresh-cold node-exact
+    6,660,635; third A/B pair-identical 7,721,254/4,261,009 clean).
+  - 158684: LOSS(2) two-impl (gate 4/4 @15M node-exact 13,535,354; third
+    A/B @15M INDET -> A30/B30 @30M clean node-identical 16,189,049).
+  - **158676: WIN(1) two-impl — WIN child** (gate 4/4 INDET @15M -> 30M
+    battery b1..b4 all WIN(1) node-exact 19,399,480; third A/B @30M
+    pair-identical WIN 23,283,634/11,684,543 clean). STOP_FIRST_WIN fired
+    08:46:18Z. **Cross-kit reproduction node-exact against the published
+    6490-kit rows** (all 10 rows match on every field except wallS),
+    satisfying the 6490 closure's reproduction requirement.
+- 0 legal mismatches, 0 gate==third verdict mismatches, 0 pair
+  mismatches, 1 disclosed third escalation (158684, resolved at 30M).
+- k18cal brackets: START PASS (0045z), reset-recovery rr1/rr2 PASS (0815z
+  takeover host), END er1/er2 PASS (all pins node-exact: gate 2,794,769
+  on all 10 rows, third 3,206,199/1,825,665 ttOverwrites=66792 on all 5
+  rows).
+- Class 4270 WIN-excluded projection (ifadopted_r6): the class is served
+  by a WIN(1) two-impl cost child, so it drops out of the r6 fail-closed
+  set pending the chain owner's adjudication. Verdicts are NOT consumed;
+  every row is adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
