@@ -1,0 +1,27 @@
+=== dbg_lambda21 (K2803): numerical T_lo_x verification of Lambda_21 ===
+
+-- controls (extraction vs published machine values):
+   s=19 j1=250   est = 3176.72729163   machine = 3176.79668814   rel 2.18e-05  [PASS]  (K2799 machine output)
+   s=19 j1=1000  est = 3176.79231338   machine = 3176.79668814   rel 1.38e-06  [PASS]  (K2799 machine output)
+   s=20 j1=250   est = -7525.52221241   machine = -7525.68220385   rel 2.13e-05  [PASS]  (K2801 machine output)
+   s=20 j1=1000  est = -7525.67211885   machine = -7525.68220385   rel 1.34e-06  [PASS]  (K2801 machine output)
+   controls: ALL PASS
+
+-- target s = 21 (machine Lambda_21 = 17549.48386491):
+   j1=250   est = 17549.11867320   machine = 17549.48386491   rel 2.08e-05  [PASS]
+   j1=1000  est = 17549.46082466   machine = 17549.48386491   rel 1.31e-06  [PASS]
+   j1=4000  est = 17549.48242149   machine = 17549.48386491   rel 8.22e-08  [PASS]
+   Lambda_21 numerical check: PASS
+   [d-array through d21 = -e22 (one order deeper than the K2801
+    verifier); the numerical route uses NO multiset formula -- an
+    independent wall against gen_lambdas21]
+
+-- bonus s = 22 (numerical estimate of Lambda_22; machine value
+   needs EC'(c0) = n=23 grade -- prediction for the e23 kit):
+   j1=1000:  Lambda_22 ~ -40455.21241805
+   j1=4000:  Lambda_22 ~ -40455.26689866
+   spread rel = 1.35e-06  [COMPUTED-weak, truncation ~Lambda_24/j^2]
+   [sign: -;  |L22/L21| ~ 2.3052 -- extends the decreasing ratio
+    series 2.37 -> 2.33 -> ...]
+
+DBG-LAMBDA21: PASS

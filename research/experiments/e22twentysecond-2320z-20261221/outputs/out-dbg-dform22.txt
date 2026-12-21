@@ -1,0 +1,14 @@
+source tokens: 8989   inverted tokens: 8989
+TOKEN-SEQUENCE EXACT MATCH: 8989 tokens
+  feature 'EBc0 * D1'                  (EB'(c0) first alive at d1 (two-char letter WITH a prime)): OK
+  feature 'EAcc0 * (D1 ** 2 / 2'       (EA''(c0) first alive at d1^2/2 (two-char letter with a SECOND derivative)): OK
+  feature 'EC0'                        (EC(c0) bare two-char letter (position 22)): OK
+  feature 'Ucccccccccc0'               (U 10th derivative (highest alive at n=22; NOT the top: U deg 12, top U12th arrives at n=24=2p)): OK
+  feature 'Tccccccccccc0'              (T 11th derivative (TRUE top of T, first alive at n=22=2p; corrects the K2800 prose)): OK
+  feature 'Tcccccccccc0'               (T 10th derivative (2nd appearance)): OK
+  feature 'D1 ** 10'                   (d1^10 exponent-10 multiset): OK
+  feature 'D20'                        (D-index 20 (d20 = -e21, deepest d in the n=22 equation)): OK
+  feature '3628800'                    (denominator 10!): OK
+  feature '39916800'                   (denominator 11! (the T11th top-derivative term)): OK
+DBG-DFORM22: PASS
+dform-e22-final.txt written, 122 lines
