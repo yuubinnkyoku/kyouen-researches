@@ -1,8 +1,0 @@
-rows_total=56 measured=56 pending=0
-win=16 loss=32 indef=8
-win_rows=[2280, 2285, 2287, 2292, 2303, 2304, 2306, 2307, 2308, 2312, 2315, 2316, 2317, 2322, 2328, 2330]
-indef_rows=[2281, 2288, 2301, 2302, 2319, 2321, 2324, 2325]
-pending_rows=[]
-two_impl_measured=44 agree=44
-dupkey cross-check: intra 0; backward cross vs rows 1..2275: r2317=r350 (class 5830, ledger-measured WIN via r544end.cache - lane re-measures fresh, agreement expected, WIN/LOSS conflict must be flagged); forward cross: r2328=r7026 (partner unmeasured, no pin obligation yet); machine-checked at prep 2026-12-08 by awk and python independent derivations
-BAD=0

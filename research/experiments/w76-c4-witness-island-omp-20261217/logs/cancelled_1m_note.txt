@@ -1,6 +1,0 @@
-2026-12-17: p=3251 k=7,8,9 budget=1,000,000 (Cadical195 unit) launches were
-cancelled before completion because the shared 4-vCPU host was heavily
-oversubscribed by other concurrent tasks; they produced no receipt. The
-completed evidence for these points is the budget=100,000 run (UNKNOWN,
-output/p3251-k7-d1618-b100000/, etc.). No 1M result is claimed for p=3251
-k=7,8,9. p=2531 k=44 budget=1,000,000 was left running.

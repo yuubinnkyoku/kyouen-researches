@@ -1,8 +1,0 @@
-=== e9_j with TRUE constants (prec130): old FD anomaly must vanish ===
-batch-4 (FD constants): e9_j(5e8) = -32.4504607 [dev +3.3e-5], e9_j(1e9) = -32.449421 [dev +1.07e-3]
-j=  100000000: e9_j = -32.450493860   model E9+e10/j+e11/j^2 = -32.450493860   diff = +1.85e-23
-j=  500000000: e9_j = -32.450494355   model E9+e10/j+e11/j^2 = -32.450494355   diff = +1.21e-23
-j= 1000000000: e9_j = -32.450494417   model E9+e10/j+e11/j^2 = -32.450494417   diff = +8.67e-24
-
-=== e10_j spot check at j=2e8 (reproducibility of dbg_fix) ===
-e10_j(2e8) = 61.939297622  (dbg_fix: 61.939297622)

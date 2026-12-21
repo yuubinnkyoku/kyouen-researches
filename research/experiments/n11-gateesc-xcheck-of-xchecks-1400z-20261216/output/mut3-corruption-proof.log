@@ -1,9 +1,0 @@
-# 1305z kit output/mut3-verify.txt corruption proof (1330z->1400z session)
-# pushed file sha256: 4957c7df18f770213b3889299b639bbb5ab8cfed8a97fe3dc263808eb19663eb (does NOT match kit MANIFEST)
-# kit MANIFEST entry: e6895c547a9f85fe593f953e560d7aeaf4664b3a46e727b8a9c002531096ab1f
-# pushed file line 18 reads 'OK B-r310-resolved-fields' — a check name the published
-# verifier (pin 9e1c0d9a...) cannot emit; all sibling checks read B-r3310-*.
-# 1-char restoration (r310 -> r3310):
-# corrected sha256: e6895c547a9f85fe593f953e560d7aeaf4664b3a46e727b8a9c002531096ab1f
-# == MANIFEST entry: YES -> the pushed file lost exactly one character ('3') vs the file the MANIFEST hashed.
-# Substance unaffected: the mutation WAS detected (BAD A-k18cal-pp1-fields got=...2794770, SUMMARY GATEESC1250Z_BAD checks=53 BAD=1).

@@ -1,7 +1,0 @@
-S1 diagonal exactness: replay m-scan, w,p in [1,15], m in [2,220), both q shapes
-  tuples=217 skipped(m*>210)=8 violations=0
-ok: S1: q1 hit exactly at m*=w(p+2)+2, q0 exactly at m*=w(p+2)-1, nowhere else in m<220 (217 tuples)
-S2 census shape completeness: m in [2,110], cap 20m
-  dz-shaped census states=25 off-diagonal=0 missing-visible-members=0
-ok: S2: every dz-shaped census state (m<=110) is an on-diagonal DZ member; every visible member is in its census (25 shape states)
-DZMSCAN_OK checks=2

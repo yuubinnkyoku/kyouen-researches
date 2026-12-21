@@ -1,6 +1,0 @@
-# resume-exactness compare: (8,9)@17 SAT (colprof6 multi-kill vs published colprof5)
-# published colprof5 (1415z kit calibration, this session reproduced byte-exact): SAT nodes=3036866 sumPruned=231770054 checks=35096081793
-# interruptions: 2 TIMEOUT kills + 1 SIGKILL (bash 300s cap) across t89_r1..t89_r3, ckpt t_ck_89_17.json
-r3    : SAT 3036866 231770054 35096081793 resumed=true
-witness identical to published: true  witnessVerified: true
-SAT-RESUME-EXACT-89-17: PASS (nodes/sumPruned/checks/witness all identical)

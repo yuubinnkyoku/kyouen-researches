@@ -1,7 +1,0 @@
-# mode: selftest (S1 census-form law + S2 leave-one-out boundary)
-S1 census-form classification: rows=2474 PASS=2297 NEARCAP-EXCL=152 INDET-EXCL=25 FLAG-POOLED=0 FLAG-Z=0 -> OK
-S2 LOO boundary: 181st-class19299 r6796 ratio=1.2060 z=4.02
-S2 LOO boundary: 212th-class23960 r2086 ratio=1.1815 z=4.14
-S2 LOO boundary: 216th-class5746 r5426 ratio=1.2427 z=4.56
-S2 leave-one-out boundary set: 3 rows (expect 3) -> OK
-GATE1245Z_SELFTEST S1=OK S2=OK -> OK

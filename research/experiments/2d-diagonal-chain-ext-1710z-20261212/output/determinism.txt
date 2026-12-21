@@ -1,7 +1,0 @@
-determinism check (1710z addendum, 2026-12-12)
-re-run: node scripts/extdiag_fast.js 51 52 52 <published a=51 witness>
-result: witness array identical to output/extdiag_52x52_59.json (first run)
-method string identical (phase1 (+1, add 779), base 0)
-quadsScanned identical: 455126
-conclusion: step a=51->52 is deterministic.
-engine pin: extdiag_fast.js sha256 1d593d7c (published 1645z kit, unchanged)

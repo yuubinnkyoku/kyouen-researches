@@ -1,8 +1,0 @@
-rows_total=53 measured=53 pending=0
-win=46 loss=7 indef=0
-win_rows=[651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 667, 668, 669, 671, 672, 673, 674, 675, 676, 678, 679, 680, 681, 682, 684, 685, 686, 687, 688, 690, 692, 693, 695, 696, 697, 698, 699, 700, 701, 702, 703]
-indef_rows=[]
-pending_rows=[]
-two_impl_measured=51 agree=51
-dupkey cross-check: intra 0; cross vs rows 1..650 = 0; cross vs rows 704+ = 4 (r668 = r1136, r703 = r1137 both pinned by the 173rd kit / 205th SHV; r659 = r3013, r696 = r3014 class-34197 forward anchors; string-compared, machine-checked at prep 2026-12-07 by awk and python independent derivations; re-checkable via the awk one-liner in the lane README)
-BAD=0

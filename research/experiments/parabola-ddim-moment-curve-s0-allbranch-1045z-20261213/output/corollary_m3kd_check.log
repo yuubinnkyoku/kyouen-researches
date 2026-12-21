@@ -1,9 +1,0 @@
-# corollary_m3kd_check.py — 系T-m3 / 系T-kd の機械交叉検証
-# 定理T (K2266) の parametric Ê（type_A_values/type_BC_values を使用）で
-#   系T-m3 (d>=7, k=3):  Ê ∩ [1, 4d+10] == {6, 12, 4d-6, 4d+2}
-#   系T-kd (d>=9, k=d):  Ê ∩ [1, 6d-6] == {2d, 4d-4, 4d, 4d+2, 6d-12, 6d-6}
-# に加え、型C一意witness（μ₂(m=3)=6・μ₃(m=3)=12 は全d>=3、μ₂(kd)=2d は全d>=2）
-# を d=2..70 で確認（README の紙証明との交叉）。
-$ python3 corollary_m3kd_check.py 70
-corollary_m3kd cross-check d=2..70: violations=0
-exit=0

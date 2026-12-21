@@ -1,9 +1,0 @@
-V1 e2=((sum)^2-sum sq)/2 identity: 50000 random, mismatch=0
-V2 d=3 exhaustive t in [-8,8]: 6-subsets with sum=0 & e2=1: 0 (must be 0)
-V2b d=4 exhaustive t in [-6,6]: 8-subsets with sum=0 & e2=1: 0 (must be 0)
-V3 d=3 sphere real-root counts (400 random spheres): max=4, >4 count=0
-   4-real-root example: c=[5, 4, -5], w=6 (spheres DO meet gamma_3 in 4 real points)
-V4 d=4 sphere real-root counts (200 random spheres): max=5, >6 count=0
-V5 d=2 control: zero-sum 4-tuples are concyclic: 22 checked, failures=0
-V6: 5 or 6 real roots impossible (odd count forces last root real; 6 needs e2=1>0 with e1=0) — see V2/V3
-# ddim_sphere_collapse: fails=0 ALL PASS

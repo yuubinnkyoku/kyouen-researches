@@ -1,8 +1,0 @@
-J=1000000  Klo even/odd: 500000/500000  gap Klo-Khi: {"0":302618,"1":697382,"2":0}
-BAD_c fires (even Klo, m=1): 3 [375,5013,52404]
-BAD_s fires (odd Klo, m=1): 0 []
-h_lo margins (cos-thr minus T; negative = fire): cLo min -2.916749e-8 (j=375)  sLo min 1.068701e-12 (j=958766)
-h_hi fire margins (cos-thr minus T; positive = fire): cHi min 1.264611e-7  sHi min 1.265144e-7
-window-cover at k=K_lo': min margin 5.196436e-8 (j=998645)  fails 0
-eta/s1 max 0.999993 (j=52404)  top8: [[52404,0.999993],[309576,0.99999],[374495,0.99999],[244657,0.99999],[439414,0.99999],[504333,0.99999],[179738,0.999989],[569252,0.999989]]
-log-law: total fires 3 up to J=1000000; 0.8*ln(J)=11.05; empirical c = fires/ln(J) = 0.2171

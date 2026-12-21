@@ -1,2 +1,0 @@
-DOC-NOTE: measure_r7027.sh header comment is a stale copy from the r7026 driver: it says 'r2328==r7027 forward dup pin ... Expected (r2328 ledger)' and mixes r2328's third value (4,391,254) with r351's gate value (10,602,098). The kit's actual subject is r7027==r351 (backward pin). Functional path verified correct: input key/caps/row args and all recorded values match the r7027==r351 protocol; the driver performs no expected-value comparison itself. Comment-only finding, no impact on the measurement or the verifier.
-XCHECK_R7027DUPPIN_OK checks=170 BAD=0 notes=1

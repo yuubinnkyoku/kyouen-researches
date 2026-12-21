@@ -1,8 +1,0 @@
-# regression k=4..1e6: published-pin b1sweep.py (b1win_dump.py) vs all-BigInt JS mirror (b1big_scan.mjs)
-rows: 999997 (k=4..1000000 incl. k=1mod4 skip rows)
-cmp: BYTE-IDENTICAL
-survivors (16, published K2231 set expected):
-[4, 8, 11, 12, 16, 19, 28, 56, 143, 1362, 2679, 7887, 22576, 25723, 25884, 34095]
-sha256:
-ecf727207b1f07202d7cd1ae4fad2ba0535861662afa0088589ad9bc4cc3eaa4  output/reg_py_4_1e6.jsonl
-ecf727207b1f07202d7cd1ae4fad2ba0535861662afa0088589ad9bc4cc3eaa4  output/reg_js_4_1e6.jsonl

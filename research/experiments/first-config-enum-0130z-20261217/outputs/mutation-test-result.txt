@@ -1,7 +1,0 @@
-id	mutation	s26			s27			verdict
-M1	nx divisibility filter relaxed (d2 -> d2+1)	NO_CONFIG||2	NO_CONFIG||9	KILL s26:NO_CONFIG||2
-M2	denomExact check removed (always true)	CONFIG_FOUND|4|0	CONFIG_FOUND|4|0	KILL s26:CONFIG_FOUND|4|0
-M3	ny divisibility filter inverted	NO_CONFIG||919	NO_CONFIG||1083	KILL s26:NO_CONFIG||919
-M4	circumcenter denominator halved (2*det -> det)	NO_CONFIG|27|144222	CONFIG_FOUND|27|160778	KILL s26:NO_CONFIG|27|144222
-M5	denomExact check inverted	CONFIG_FOUND|4|0	CONFIG_FOUND|4|0	KILL s26:CONFIG_FOUND|4|0
-M6	span max(width,height) -> min(width,height)	CONFIG_FOUND|22|0	CONFIG_FOUND|22|0	KILL s26:CONFIG_FOUND|22|0

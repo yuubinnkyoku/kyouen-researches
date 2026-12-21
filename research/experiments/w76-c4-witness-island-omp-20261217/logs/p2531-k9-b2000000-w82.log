@@ -1,9 +1,0 @@
-Traceback (most recent call last):
-  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w76-c4-witness-island-omp-20261217/w76_run.py", line 22, in <module>
-    from search_shape_class import build  # noqa: E402
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/parabola-p2207-no-equality-witness-20261107/search_shape_class.py", line 27, in <module>
-    from pysat.card import CardEnc, EncType  # noqa: E402
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ModuleNotFoundError: No module named 'pysat'
-rc=1 wall=1s

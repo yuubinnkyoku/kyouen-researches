@@ -1,8 +1,0 @@
-# cap2 rows48 kit third-party xcheck tally (1320z session)
-# X1 transport: 10/10 MANIFEST pins match (README 51963234, colprof5k2 6cc4cd73, rows48_verify 140defc4, ablib 04d82a10, twod_capacity3 86fc5e20, 5 outputs)
-# X2 rows48_verify.js rerun x2: body byte-identical to published rows48_run1/run2 (only diff: 2 UNDICI-EHPA env warning lines from this container's proxy setup, lines 72-73, absent in published)
-[D] composite law cap2(a,b)=min(a+b-1,2a,3b) asserted for a=1..8, b=1..a+1: 44 cells checked => ALL MATCH
-ALL PASS
-# X3 colprof5k2 rerun x3: field-identical to published (ms excluded): cal (7,7)@14 UNSAT nodes=15452 / (8,7)@15 UNSAT nodes=145899 / (8,7)@14 SAT nodes=2467 witnessVerified=true
-# X4 independent: composite law 44 cells readme==min(a+b-1,2a,3b) OK; (8,7)@14 witness 1001 quads ablib both predicates 0 violations, col<=2, in-board
-XCHECK-CAP2 OK

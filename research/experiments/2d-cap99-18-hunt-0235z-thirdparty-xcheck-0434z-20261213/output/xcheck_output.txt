@@ -1,8 +1,0 @@
-X1 idx/coords/distinct/bounds: PASS; idx==x*9+y: PASS; colProfile: PASS
-X2 Bareiss det over 3060 quads: forbidden=0 -> PASS
-X3 rational circle/line over 3060 quads: forbidden=0 -> PASS
-X4 Ptolemy integer over 3060 quads: forbidden=0 -> PASS
-X5 grounding 5x5 board (12650 quads): 3-axis agreement=PASS, forbidden quads found=826 (positive control present)
-X6 negative controls (cocircular square + collinear line flagged by all 3 axes): PASS
-
-OVERALL: XCHECK-0434Z OK

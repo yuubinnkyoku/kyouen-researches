@@ -1,9 +1,0 @@
-{"mutation": "skeleton takes faces of size 3 instead of edges", "status": "DRIVEN", "failing_tests": ["test_M_is_not_flag_anywhere", "test_artifact_matches_a_fresh_run", "test_betti_of_F_equals_betti_of_delta", "test_defect_is_the_maximal_non_maximum_caps", "test_hypothesis_is_essential_c6", "test_published_counts", "test_sandwich_on_all_boards", "test_skeleton_takes_edges_from_level_1"], "exit": 1}
-{"mutation": "defect forced empty", "status": "DRIVEN", "failing_tests": ["test_M_is_not_flag_anywhere", "test_artifact_matches_a_fresh_run", "test_published_counts", "test_witnesses_are_caps_outside_M"], "exit": 1}
-{"mutation": "is_maximal_cap never rejects an extension", "status": "DRIVEN", "failing_tests": ["test_is_maximal_cap_hand_example"], "exit": 1}
-{"mutation": "maximal clique list emptied", "status": "DRIVEN", "failing_tests": ["test_M_is_not_flag_anywhere", "test_artifact_matches_a_fresh_run", "test_defect_is_the_maximal_non_maximum_caps", "test_published_counts", "test_witnesses_are_caps_outside_M"], "exit": 1}
-{"mutation": "flag closure replaced by M itself", "status": "DRIVEN", "failing_tests": ["test_M_is_not_flag_anywhere", "test_artifact_matches_a_fresh_run", "test_sandwich_on_all_boards"], "exit": 1}
-{"mutation": "M_is_flag forced true", "status": "DRIVEN", "failing_tests": ["test_M_is_not_flag_anywhere", "test_artifact_matches_a_fresh_run"], "exit": 1}
-{"mutation": "maximum-cap-is-maximal-clique check forced false", "status": "DRIVEN", "failing_tests": ["test_defect_is_the_maximal_non_maximum_caps"], "exit": 1}
-{"mutation": "closure face count read off M", "status": "DRIVEN", "failing_tests": ["test_M_is_not_flag_anywhere", "test_artifact_matches_a_fresh_run"], "exit": 1}
-{"mutation": "M's Betti numbers read off Delta", "status": "DRIVEN", "failing_tests": ["test_M_betti_differs_from_delta", "test_w33_M_has_cp3_betti"], "exit": 1}

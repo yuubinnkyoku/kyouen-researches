@@ -1,8 +1,0 @@
-2121z chain extension a=70..73 (seed: published witness(69), sha256 5c35697c...)
-step a=70: phase1 (+1, add 2543 = (36,23)) T=77 wall 125s  WITNESS-OK (engine + verify_witness.py)
-step a=71: phase1 (+1, add 2676 = (37,49)) T=78 wall 129s  WITNESS-OK
-step a=72: phase1 (+1, add 2735 = (37,71)) T=79 wall 142s  WITNESS-OK
-step a=73: phase1 (+1, add 2554 = (34,72)) T=80 wall 150s  WITNESS-OK
-nesting 69->70->71->72->73: 4/4 subset, added points match method 4/4
-tight boxes: 70: 37x69, 71: 38x69, 72: 38x72, 73: 38x73 (width staircase 36->37->38)
-next: a=74 (seed extdiag_73x73_80.json), then S73 window table + complete-baseline audit

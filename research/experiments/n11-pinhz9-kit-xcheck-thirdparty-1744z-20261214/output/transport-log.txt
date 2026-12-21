@@ -1,8 +1,0 @@
-X-TRANSPORT batch-9 kit output/ vs durable bank (git blob SHA-1 comparison, 1744z xcheck)
-kit output/ files: 81; bank files: 79; shared: 79
-shared byte-exact (blob SHA equal): 79/79
-mismatches: []
-kit-only additions: ['verify-run1.txt', 'verify-run2.txt']
-bank-only: none (batch-9 bank holds only the 79 measurement files)
-kit scripts/measure_pinhz9.sh == knowledge-mount driver copy _n11-pinhorizon9-side-1808z-20261214-bank-measure.sh (cmp): byte-identical, sha256 4ee6a88b18755de573c4...
-wrong-bank absence: zero batch-10 row files (r54440/r56425/r54236/r9030/r44425/r48495) in the bank, zero PINHZ10 tokens in measure.log

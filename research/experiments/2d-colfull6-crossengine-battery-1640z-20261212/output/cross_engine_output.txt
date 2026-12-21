@@ -1,9 +1,0 @@
-(3,7)@9: noflip=SAT(3n) sym=SAT(3n) colprof5=SAT(3n) AGREE b odd (no exact halving rule) [1s]
-(4,8)@12: noflip=UNSAT(2091n) sym=UNSAT(1046n) colprof5=UNSAT(2091n) AGREE halving OK (2091+1)/2=1046 vs 1046 [2s]
-(3,9)@9: noflip=SAT(3n) sym=SAT(3n) colprof5=SAT(3n) AGREE b odd (no exact halving rule) [2s]
-(4,9)@12: noflip=SAT(1266n) sym=SAT(1266n) colprof5=SAT(1266n) AGREE b odd (no exact halving rule) [4s]
-(5,10)@15: noflip=UNSAT(48221n) sym=UNSAT(24111n) colprof5=UNSAT(48221n) AGREE halving OK (48221+1)/2=24111 vs 24111 [8s]
-==== CROSS-ENGINE: 5 instances, 0 fails ====
-{"a": 3, "b": 7, "T": 9, "nPoints": 9, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}
-{"a": 3, "b": 9, "T": 9, "nPoints": 9, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}
-{"a": 4, "b": 9, "T": 12, "nPoints": 12, "forbiddenQuads": 0, "verdict": "WITNESS-OK"}

@@ -1,7 +1,0 @@
-# 1305z kit output/stage-hash-report.txt anomaly (1400z session)
-# pushed sha256: 0088cdec5ab54541cb99b543a0bd46d4945e080dc0d52b4e846a2f6e107adf67 != kit MANIFEST 0417a5a1c43855fad14e03472136e23d18926a8e51ef6275d1ff5c3214f7ad45
-# visible anomaly: line 40 (r3326.done) has a DOUBLE space between digest and path;
-# single-space restoration hashes 4d4d37986a9ae3e99adfcd026ea013466e8614aa8931757939698baa735a5365 (still != MANIFEST):
-# the exact pre-corruption content is undetermined (>=1 further difference vs the MANIFEST-hashed version).
-# All 37 digest lines that do parse match the true original-kit MANIFEST hashes (0 wrong digests);
-# the report is missing the 4 GitHub-only files (README, verify-run1-3) consistent with its mount-sourced scope.

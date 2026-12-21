@@ -1,5 +1,0 @@
-run65-out.jsonl (tier e<=1e8, 69329 complete records)
-lines: 69329
-bytes: 12533042
-sha256: a58db8217b71fb47e829837afb64ce1042c7b89673f5e31a62025897997e8853
-REGENERABLE: node canon65.js canon-run65 --plan plan65.jsonl --out run65-out.jsonl --emax 100000000 --budget-ms 240000 (repeat windows until budgetStop=false; ~25 min total)

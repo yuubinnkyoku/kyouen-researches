@@ -1,9 +1,0 @@
-A: unsafe set geometric-safe? False (expect False); first forbidden quad [-26, -6, 0, 32] (sum 0)
-B: random safe set [-26, -25, -19, -7, 0, 14, 15, 16, 20, 34] uncovered at 34: [-33, -32, -21, -20, -18, -14]...
-B: random safe set [-19, -16, -8, -2, 16, 18, 20, 21, 30, 34] uncovered at 34: [-14, -5, -4, -1, 10, 12]...
-B: found 2 random safe sets correctly non-saturated (expect >=2)
-C: t0 uncovered at n=33: [] (expect [])
-C: t0 uncovered at n=34: [34] (expect [34]; published C1 message says -34)
-C: det(P_-34, P_-4, P_6, P_32) = 0 (expect 0 => -34 IS blocked)
-C: det(P_+34, P_-4, P_6, P_32) = 1354429440 (expect nonzero)
-ALL CONTROLS PASS

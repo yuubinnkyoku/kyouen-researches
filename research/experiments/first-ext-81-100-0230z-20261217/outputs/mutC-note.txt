@@ -1,5 +1,0 @@
-MUT-C (denomExact check removed): on q0=98 s=120 the mutated script
-produced no output within 120s (resource explosion from scanning all
-denom-exact-including-non-exact circles), while the unmutated baseline
-completes q0=98 s=150 in ~25s. KILL by non-termination/resource blow-up.
-Baseline at s=120 completes in ~20s with CONFIG_FOUND minSpan5=60.

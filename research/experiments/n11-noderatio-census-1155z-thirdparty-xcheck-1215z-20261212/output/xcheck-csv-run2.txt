@@ -1,8 +1,0 @@
-# mode: csv input
-OK   C1 rows=2474 resolved=2449 saturated(result=0)=25 (expect 2474/2449/25)
-OK   C2 near-cap family (>=99% of cap on either engine, result!=0): 152 (expect 152; excluded from band screening)
-OK   C2 the 1115z band [1.10, 1.21] flags 27 of 2449 resolved pairs (1.1%) over the full census (expect 27)
-OK   C3 clean pairs n=2297 (expect 2297)
-OK   C3 clean pooled mean 1.1612 sd 0.0194 min 1.1109 max 1.2427, 0 outside refined band [1.09, 1.25]
-OK   C4 per-lane calibration: 46 lanes, means [1.1361, 1.1846], sds [0.0099, 0.0193], |z|>4 rows: 0
-NODERATIOCENSUS_OK=6 BAD=0

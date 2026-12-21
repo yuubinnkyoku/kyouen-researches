@@ -1,8 +1,0 @@
-# spurious root check at degenerate point a0=(k-2)/3 (published claim: R_A root, no b solution)
-a0 = 38655150
-p2(a0) = 0 (must be 0)
-R_A(a0) = 0 (published: 0, spurious root of R_A)
-R_B_mine(a0) = 33269365747614487648901256 (nonzero: R_B carries no p2^2 factor)
-E1_6 coeffs (b^0,b^1,b^2) at a0: [154620594, 0, 0]
-integer b solving E1 at a0: [] -> none (E1 is a nonzero constant)
-CHECK: all published claims reproduced
