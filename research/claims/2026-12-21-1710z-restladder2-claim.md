@@ -1,6 +1,6 @@
 # claim: restladder2 (1710z fast lane, 3rd package) — CLOSED
 
-- date: 2026-12-21 17:58Z (stake) / 2026-12-21 18:1xZ (close)
+- date: 2026-12-21 17:58Z (stake) / 2026-12-21 18:23Z (close)
 - lane: fast lane (high-speed rigorous results)
 - task: K2791 next-task 1 (+ next-task 3, route II) — closed form and
   verification of Lambda_10 (the K-rung letter coefficient of T_lo_x),
