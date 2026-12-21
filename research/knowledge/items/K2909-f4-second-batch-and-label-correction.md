@@ -14,7 +14,7 @@ relations:
 - type: extends
   target: K2907
   note: "q=4 の trace レベル一致 (N=406, p=.37) は N=831 でも p_tv=.137 で成り立つ"
-- type: corrects
+- type: supersedes
   target: K2906
   note: "接頭辞 (3,3) を witness の類 (4,4^6 1^3) t=3 (サイズ 540) と書いていたのを訂正。正しくは (4,4^5 2 1^5) t=3 (サイズ 1620)。witness の類は接頭辞 (3,-1)"
 artifacts:
