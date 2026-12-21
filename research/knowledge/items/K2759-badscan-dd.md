@@ -1,0 +1,129 @@
+---
+id: K2759
+title: "命題 BAD_c/BAD_s の DD certified 拡張スキャン j ≤ 2×10⁷ と初の s 側反例 [PROVED級+COMPUTED部]: (1) **初の BAD_s 反例 j = 2781506** [PROVED級・60桁区間演算] — K2756 主結果の s 側形式 s_max(j) = ⌊K_lo′/2⌋−j（j ≤ 2×10⁶ 反例なし・K2758）は **j = 2781506 で反例**（+1 超過）。K_lo′ = K_hi = 12193533（gap 0・奇）・witness (k, r) = (12193534, 6096767)・s = 3315261 = sForm+1。h_lo margin T_lo−cos(3u/4) = +8.512e-16・h_hi margin cos(w/2)−T_hi = +4.540e-8（両側厳密・witness 妥当性込み）。η/s₁ = 0.9999999882 は全域新 max。s_max(2781506) の厳密値は tail 中間帯未検証（≥ sForm+1 は witness で完結）。(2) **DD 全域判定 j ≤ 2×10⁷** [PROVED級] — double-double（~106 bit・certified 誤差 ≤ 1e-27 vs 判定閾値 1e-26）で BAD_c/BAD_s/window-cover/birth-cover/gap/η/s₁ を全走査（UNDECIDED 0・CROSS-UNDECIDED 0・決定性 2 回実行結果行 byte 一致）。BAD_c 発火はちょうど {375, 5013, 52404} のまま（新規なし）。window-cover (1)(a) 全域成立（min margin 2.5947e-9 at j=19997561）。birth-cover 全域成立（min margin 1.246e-16 at j=19181152・2e5 の 2.7e-12 から 4 桁タイト化・監視継続）。gap ∈ {0,1}（{0: 6052532, 1: 13947468}・K2756 gap 法則を 2×10⁷ に拡張）。h_hi 側全 j 発火（min margin 6.31e-9）。(3) **発火の Diophantine 構造** [COMPUTED + 一次漸近説明] — 発火 ⟺ frac(α*j+c₀)·j ∈ (γ−w, γ)。新経験定数 **γ ≈ 0.9399**（二次補正 x*(j) = α*j+c₀−γ/j・9 点 j=375…1.7×10⁷ で 0.936→0.940 収束）。窓定数 w_c·j = 0.658（c 側・1−cos(7u/4)/s₁）・w_s = (9/49)w_c = 0.121。c 発火帯 ε·j ∈ (0.282, 0.940)（K_lo′ 偶）・s 発火帯 (0.819, 0.940)（奇）。j ≥ 375 でバンド理論 4/4 完全予測・0 偽陽性（失敗は j ≤ 13 のみ・γ/j 補正が帯幅並み）。倍精度候補ルート（ε < 2/j → 35 候補 → BAD 再判定）が DD スキャンと独立に発火リスト {375, 5013, 52404, 2781506} と near-miss {1156027, 12404542, 4406985} を完全再現（交叉検証）。対数則定数の正体 = (w_c+w_s)/2 ≈ 0.39（パリティ因子 1/2・K_lo′ 偶奇 9999997/10000003）で積分予測 [375, 2×10⁷] 4.24 vs 観測 4（Poisson 一致・小 j で見かけ 0.21〜0.24）。"
+kind: proposition
+status: computed
+aliases:
+- badscan-dd
+- bads-counterexample
+- fire-band
+topics:
+- famladder
+- conditional-forms
+- cond-migration
+relations:
+- type: extends
+  target: K2758
+  note: 次課題2（j > 2e6 分布スキャン）と次課題3残件（j > 2e6 の s 側グレージング監視）を解決。BAD_s 反例の初検出で修正式 s_max = ⌊K_lo′/2⌋−j+BAD_s の BAD_s 項が初めて非自明に。BAD_c は 2×10⁷ でも 3件のまま
+- type: extends
+  target: K2756
+  note: 追補2 の閉形式定数（α*・c₀・chi0）に二次補正定数 γ ≈ 0.9399 を追加。gap ∈ {0,1} を 2×10⁷ に拡張。window-cover (1)(a) を 2×10⁷ で PROVED級に
+- type: related
+  target: K2757
+  note: birth-cover（偶 K_hi）を 2×10⁷ で PROVED級に拡張。ただし min margin が 2.7e-12@2e5 → 1.25e-16@2e7 と 4 桁タイト化（単調減少観察・監視継続）
+artifacts:
+- path: research/experiments/badscan-dd-0405z-20261221/README.md
+  role: writeup
+  note: 主結果4件・ファイル一覧・再現手順・エピステミック表
+- path: research/experiments/badscan-dd-0405z-20261221/PROOF.md
+  role: proof
+  note: §0記法・§1 DD誤差解析（certified 1e-27・閾値 1e-26）・§2スキャン結果・§3新反例 j=2781506 の 60桁厳密検証・§4 Diophantine構造（γ・バンド・交叉検証・対数則）・§5エピステミック状態・§6次課題
+- path: research/experiments/badscan-dd-0405z-20261221/scan-dd.js
+  role: verification-script
+  note: DD スキャナ（Knuth TwoSum + Dekker TwoProd・selftest 付き・決定的・2回実行の結果行 byte 一致）
+- path: research/experiments/badscan-dd-0405z-20261221/verify-dd.py
+  role: verification-script
+  note: 60 桁区間演算の汎用検証器（任意 j・K_lo′/K_hi 厳密同定・BAD_c/BAD_s 両側 margin・cover・witness 妥当性・決定的）
+- path: research/experiments/badscan-dd-0405z-20261221/analysis.py
+  role: analysis-script
+  note: Diophantine 分析（mode0: 60桁定数・CF(α*)・γ 測定 / mode1: 候補生成 ε<2/j と倍精度 BAD 再判定・交叉検証）
+- path: research/experiments/badscan-dd-0405z-20261221/outputs/badscan-dd-20m-run1.txt
+  role: verification-output
+  note: J=2×10⁷ run1（BAD_c 3件・BAD_s 1件 [2781506]・UNDECIDED 0・cover/birth-cover 0 fail・gap 分布・対数則 0.2379）
+- path: research/experiments/badscan-dd-0405z-20261221/outputs/badscan-dd-20m-run2.txt
+  role: verification-output
+  note: J=2×10⁷ run2（結果行 run1 と byte 一致・wallS 計時行のみ相違）
+- path: research/experiments/badscan-dd-0405z-20261221/outputs/run1-canonical.txt
+  role: verification-output
+  note: 計時行除去の正規出力 run1（md5 fadcd5ad4b63322a403cd0601aaf0e71）
+- path: research/experiments/badscan-dd-0405z-20261221/outputs/run2-canonical.txt
+  role: verification-output
+  note: 正規出力 run2（md5 run1 と同一・cmp 一致 = 決定性）
+- path: research/experiments/badscan-dd-0405z-20261221/outputs/selftest.txt
+  role: verification-output
+  note: DD ライブラリ・π・sin/cos・T_lo/T_hi・j=375 再現のセルフテスト（ALL OK）
+- path: research/experiments/badscan-dd-0405z-20261221/outputs/verify-dd.txt
+  role: verification-output
+  note: 60 桁厳密検証 11 j（発火 4・near-miss 4・window-cover min・birth-cover min・top-eta）
+- path: research/experiments/badscan-dd-0405z-20261221/outputs/analysis-mode0.txt
+  role: analysis-output
+  note: 60 桁定数（t*・α*・c₀・chi0・gap 1.6974）・CF(α*) 40 項・発火表・γ 測定 9 点
+- path: research/experiments/badscan-dd-0405z-20261221/outputs/analysis-mode1.txt
+  role: analysis-output
+  note: 候補 35 件の ε·j 昇順分類（発火 4/4 再現・バンド内外・パリティ・FIRE 判定）
+---
+
+## 概要
+
+K2758 の次課題2・3残件（倍精度限界 j ~ 2×10⁶ の先の BAD_c/BAD_s 分布と
+s 側グレージング監視）を、double-double certified スキャン（誤差 1e-27・
+判定閾値 1e-26・曖昧 0）で j ≤ 2×10⁷ まで実行した。**s 側の初反例
+j = 2781506 を発見**し、60 桁区間演算で厳密確定した。c 側は新規発火なし。
+さらに発火の Diophantine 構造（inhomogeneous 近似バンド + 二次補正定数
+γ ≈ 0.9399）を同定し、独立な候補生成ルートで DD スキャンを交叉検証した。
+
+## 新反例 j = 2781506 [PROVED級]
+
+| j | K_lo′ = K_hi | gap | parity | witness (k, r) | s | sForm | h_lo margin | h_hi margin | η/s₁ |
+|---|---|---|---|---|---|---|---|---|---|
+| 2781506 | 12193533 | 0 | odd | (12193534, 6096767) | **3315261** | 3315260 | +8.511968e-16 | +4.539891e-8 | 0.9999999882 |
+
+- 60 桁区間演算（全誤差 ≤ 1e-50）で K_lo′/K_hi 同定・BAD_s 両側発火・
+  witness 妥当性（妥始妥終・r = ⌊K_lo′/2⌋+1 = k/2・右帯境界）を厳密検証。
+- **s_max(2781506) ≥ 3315261 = ⌊K_lo′/2⌋+1−j > 形式値**（K2758
+  EXCEED-EVENT 還元 [PROVED] 適用）。s 側形式の初反例。
+- 厳密値 s_max(2781506) = 3315261 の確定には tail 中間帯
+  （3.4j < m < k_death）の格子検証が必要（K2758 j=52404 と同じ状況・次課題）。
+- c 側 3件（375/5013/52404）と同じ gap=0 構造。K2758 の「発火は gap=0 位相に
+  密集」観察の s 側初例。
+
+## DD 全域判定 j ≤ 2×10⁷ [PROVED級]
+
+- BAD_c 発火ちょうど {375, 5013, 52404}・BAD_s 発火 {2781506}・UNDECIDED 0。
+- window-cover (1)(a) 全域成立（min 2.5947e-9 at j=19997561・60桁検証）。
+- birth-cover 全域成立（min 1.246e-16 at j=19181152・60桁検証・
+  2.7e-12@2e5 から 4 桁タイト化・外挿で 1e8 近くに DD 閾値接近の可能性）。
+- gap ∈ {0,1}・h_hi 全 j 発火（min 6.31e-9）・η/s₁ max 0.9999999882。
+- 決定性: 2 回実行の結果 12 行 byte 一致（md5 fadcd5ad…・計時行のみ相違）。
+
+## Diophantine 構造 [COMPUTED + 一次漸近説明]
+
+- 実交点の二次補正則: x*(j) = α*j + c₀ − γ/j + o(1/j)、**γ ≈ 0.9399**
+  （9 点・j=375…1.7×10⁷・0.936→0.940 単調収束・gap=1 の中央帯点は別分枝 0.886）。
+- 発火バンド: ε := frac(α*j+c₀) として発火 ⟺ ε·j ∈ (γ−w, γ)・
+  w_c·j = 0.658（c・偶 K_lo′）・w_s·j = 0.121（s・奇）。
+  c 帯 (0.282, 0.940)・s 帯 (0.819, 0.940)。
+- j ≥ 375 で 4/4 完全予測・0 偽陽性。候補ルート（ε < 2/j・35 件）は
+  DD スキャンと独立（別コード・別数学）に発火・near-miss を完全再現。
+- 対数則: 発火率 (w_c+w_s)/2·(1/j) ≈ 0.39/j（パリティ因子込み）。
+  積分 [375, 2×10⁷] 予測 4.24 vs 観測 4。K2758 の経験定数 0.21〜0.24 の
+  正体は小 j での漸近破れによる見かけの低下。
+- 発火 j は α* の同次収束分母の単純な倍数構造には乗らない
+  （inhomogeneous 近似イベント・three-gap 統計の問題として残る）。
+
+## エピステミック状態
+
+- 新反例・DD 全域判定・cover 両域成立: PROVED級（60桁区間・certified DD）。
+- γ・バンド・対数則 0.39: COMPUTED + 一次漸近説明（全称命題ではない）。
+- s_max(2781506) 厳密値: 未確定（tail 中間帯・次課題1）。
+- birth-cover 減少傾向: COMPUTED 観察。
+- 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
+  （repo checkout なし・慣例開示）。Lean 形式化未実施。
+
+## 次課題
+
+1. j = 2781506 の tail 中間帯格子検証 → s_max 厳密値確定。
+2. γ = 0.9399 の閉形式（二次展開 H(c₀)/G′(c₀)·t*）。
+3. スキャン 10⁸ 継続 + birth-cover min margin 監視。
+4. 発火バンドの厳密命題化（剛性不等式）。
+5. 候補集合の three-gap / inhomogeneous Lagrange spectrum 構造。
