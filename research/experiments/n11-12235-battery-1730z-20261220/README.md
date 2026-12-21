@@ -135,7 +135,11 @@ From-scratch start; claim pushed before measurement
   k18cal END bracket pin-exact. Verdict CSV
   output/costchild-verdict-12235.csv: 59 rows, 0 gate==third verdict
   mismatch, 0 pair mismatch, builder deterministic (2 runs
-  byte-identical, md5 d0f1af7863d3ca6f79d9d0c2075ecb3a).
+  byte-identical). Published artifact is the LF-normalized file
+  (md5 4df8e0d20f70a0151a9a02687b087516, sha256
+  7651f7fdbef8ba1e850718510c45689821d408896306b1c992b682f45183f3df);
+  the builder's local python csv.writer CRLF output is line-ending
+  normalized by the publish chain, content identical.
   **Projection: class 12235 is a free-closure candidate under ifadopted_r6
   (all 59 cost children LOSS(2) two-impl, no WIN child). WIN/LOSS
   adjudication is the chain owner's only.**
