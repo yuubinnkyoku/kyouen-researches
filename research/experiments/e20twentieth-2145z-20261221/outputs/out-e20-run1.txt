@@ -1,0 +1,531 @@
+pi = 3.141592653589793238462643383279502884197169399375 err<=4.8E-58
+t*     = 0.17915978850248609206750698125045943087297809948139201
+alpha* = 4.38378594863405866402389253661821735213845186061412821
+S      = 0.910179721124454682608715515644937139240380756966
+c0     = 7.08115900013084562103232329212931615586048931452241693
+gamma  = 0.93990088737540188632766609997492143703057774806324933   (K2761)
+delta  = -1.2862120714677410069545066397167123518198587146139121   (K2762)
+
+(1) polynomial path vs closed-form path (G..Z,J,E,EA at b0, b0+-1):
+    b0-1: |G diff|=1.0E-62 |H diff|=5.0E-62 |K diff|=1.0E-61 |L diff|=1.0E-60 |M diff|=1.0E-61 |N diff|=3.0E-60 |P diff|=2.8E-59 |Q diff|=6.0E-59 |R reldiff|=1.9E-60 |S reldiff|=2.3E-60 |T reldiff|=3.3E-60 |U reldiff|=3.7E-60 |V reldiff|=3.0E-60 |W reldiff|=1.1E-59 |X reldiff|=9.2E-59 |Y reldiff|=2.8E-59 |Z reldiff|=2.4E-59 |J reldiff|=7.2E-60 |E reldiff|=1.8E-59 |EA reldiff|=1.7E-59
+    b0+0: |G diff|=1.0E-62 |H diff|=2.0E-63 |K diff|=6.0E-62 |L diff|=1.5E-61 |M diff|=1.1E-61 |N diff|=2.0E-61 |P diff|=9.0E-61 |Q diff|=1.0E-60 |R reldiff|=1.4E-61 |S reldiff|=5.1E-61 |T reldiff|=7.7E-61 |U reldiff|=6.3E-61 |V reldiff|=3.3E-61 |W reldiff|=5.3E-61 |X reldiff|=1.0E-60 |Y reldiff|=3.3E-61 |Z reldiff|=1.5E-60 |J reldiff|=1.4E-60 |E reldiff|=3.4E-60 |EA reldiff|=6.4E-60
+    b0+1: |G diff|=1.0E-62 |H diff|=1.0E-62 |K diff|=1.0E-62 |L diff|=4.0E-63 |M diff|=2.0E-63 |N diff|=1.5E-63 |P diff|=5.0E-64 |Q diff|=2.6E-64 |R reldiff|=7.0E-65 |S reldiff|=2.2E-64 |T reldiff|=7.0E-65 |U reldiff|=3.0E-65 |V reldiff|=3.7E-65 |W reldiff|=6.0E-66 |X reldiff|=1.1E-65 |Y reldiff|=2.0E-66 |Z reldiff|=1.8E-66 |J reldiff|=1.3E-66 |E reldiff|=1.1E-66 |EA reldiff|=7.9E-67
+    two-path agreement: PASS
+    G(c0) = +3.35E-59 (should be ~0)
+
+(2) regression vs K2764..K2790 published 60-digit values:
+    L(c0)   : prefix-match = PASS  (|full diff| = 4.1E-53, truncation tail)
+    H'(c0)  : prefix-match = PASS  (|full diff| = 5.2E-55, truncation tail)
+    H''(c0) : prefix-match = PASS  (|full diff| = 2.7E-54, truncation tail)
+    K'(c0)  : prefix-match = PASS  (|full diff| = 1.1E-53, truncation tail)
+    e4      : prefix-match = PASS  (|full diff| = 5.2E-54, truncation tail)
+    M(c0)   : prefix-match = PASS  (|full diff| = 9.8E-54, truncation tail)
+    K''(c0) : prefix-match = PASS  (|full diff| = 8.2E-53, truncation tail)
+    L'(c0)  : prefix-match = PASS  (|full diff| = 9.1E-54, truncation tail)
+    N(c0)   : prefix-match = PASS  (|full diff| = 9.8E-54, truncation tail)
+    K3rd(c0): prefix-match = PASS  (|full diff| = 9.2E-53, truncation tail)
+    L''(c0) : prefix-match = PASS  (|full diff| = 4.1E-54, truncation tail)
+    M'(c0)  : prefix-match = PASS  (|full diff| = 7.2E-54, truncation tail)
+    e5      : prefix-match = PASS  (|full diff| = 4.2E-54, truncation tail)
+    e6      : prefix-match = PASS  (|full diff| = 6.0E-54, truncation tail)
+    P(c0)   : prefix-match = PASS  (|full diff| = 4.6E-55, truncation tail)
+    L3rd(c0): prefix-match = PASS  (|full diff| = 4.6E-54, truncation tail)
+    M''(c0) : prefix-match = PASS  (|full diff| = 6.6E-54, truncation tail)
+    N'(c0)  : prefix-match = PASS  (|full diff| = 6.1E-53, truncation tail)
+    e7      : prefix-match = PASS  (|full diff| = 4.3E-53, truncation tail)
+    Q(c0)   : prefix-match = PASS  (|full diff| = 4.2E-53, truncation tail)
+    L4th(c0): prefix-match = PASS  (|full diff| = 8.2E-54, truncation tail)
+    M3rd(c0): prefix-match = PASS  (|full diff| = 2.0E-53, truncation tail)
+    N''(c0) : prefix-match = PASS  (|full diff| = 2.2E-54, truncation tail)
+    P'(c0)  : prefix-match = PASS  (|full diff| = 3.2E-54, truncation tail)
+    e8      : prefix-match = PASS  (|full diff| = 8.9E-53, truncation tail)
+    R(c0)   : prefix-match = PASS  (|full diff| = 9.5E-54, truncation tail)
+    M4th(c0): prefix-match = PASS  (|full diff| = 2.3E-53, truncation tail)
+    N3rd(c0): prefix-match = PASS  (|full diff| = 7.0E-54, truncation tail)
+    P''(c0) : prefix-match = PASS  (|full diff| = 2.7E-53, truncation tail)
+    Q'(c0)  : prefix-match = PASS  (|full diff| = 3.0E-54, truncation tail)
+    e9      : prefix-match = PASS  (|full diff| = 4.9E-52, truncation tail)
+    S(c0)   : prefix-match = PASS  (|full diff| = 6.7E-55, truncation tail)
+    M5th(c0): prefix-match = PASS  (|full diff| = 2.8E-53, truncation tail)
+    N4th(c0): prefix-match = PASS  (|full diff| = 8.3E-55, truncation tail)
+    P3rd(c0): prefix-match = PASS  (|full diff| = 7.4E-53, truncation tail)
+    Q''(c0) : prefix-match = PASS  (|full diff| = 1.8E-53, truncation tail)
+    R'(c0)  : prefix-match = PASS  (|full diff| = 6.0E-54, truncation tail)
+    e10     : prefix-match = PASS  (|full diff| = 2.0E-53, truncation tail)
+    T(c0)   : prefix-match = PASS  (|full diff| = 8.1E-53, truncation tail)
+    N5th(c0): prefix-match = PASS  (|full diff| = 8.1E-54, truncation tail)
+    P4th(c0): prefix-match = PASS  (|full diff| = 4.9E-53, truncation tail)
+    Q3rd(c0): prefix-match = PASS  (|full diff| = 8.2E-54, truncation tail)
+    R''(c0) : prefix-match = PASS  (|full diff| = 3.3E-54, truncation tail)
+    S'(c0)  : prefix-match = PASS  (|full diff| = 4.1E-52, truncation tail)
+    e11     : prefix-match = PASS  (|full diff| = 2.7E-52, truncation tail)
+    U(c0)   : prefix-match = PASS  (|full diff| = 7.7E-52, truncation tail)
+    N6th(c0): prefix-match = PASS  (|full diff| = 2.3E-54, truncation tail)
+    P5th(c0): prefix-match = PASS  (|full diff| = 1.6E-53, truncation tail)
+    Q4th(c0): prefix-match = PASS  (|full diff| = 4.9E-54, truncation tail)
+    R3rd(c0): prefix-match = PASS  (|full diff| = 6.1E-53, truncation tail)
+    S''(c0) : prefix-match = PASS  (|full diff| = 2.4E-53, truncation tail)
+    T'(c0)  : prefix-match = PASS  (|full diff| = 3.9E-54, truncation tail)
+    e12     : prefix-match = PASS  (|full diff| = 6.1E-52, truncation tail)
+    V(c0)   : prefix-match = PASS  (|full diff| = 5.1E-53, truncation tail)
+    U'(c0)  : prefix-match = PASS  (|full diff| = 3.1E-52, truncation tail)
+    T''(c0) : prefix-match = PASS  (|full diff| = 5.5E-53, truncation tail)
+    S3rd(c0): prefix-match = PASS  (|full diff| = 1.4E-54, truncation tail)
+    R4th(c0): prefix-match = PASS  (|full diff| = 4.5E-53, truncation tail)
+    Q5th(c0): prefix-match = PASS  (|full diff| = 2.3E-54, truncation tail)
+    P6th(c0): prefix-match = PASS  (|full diff| = 8.2E-53, truncation tail)
+    e13     : prefix-match = PASS  (|full diff| = 1.3E-51, truncation tail)
+    W(c0)   : prefix-match = PASS  (|full diff| = 4.9E-53, truncation tail)
+    V'(c0)  : prefix-match = PASS  (|full diff| = 2.8E-53, truncation tail)
+    U''(c0) : prefix-match = PASS  (|full diff| = 3.0E-52, truncation tail)
+    T3rd(c0): prefix-match = PASS  (|full diff| = 1.5E-55, truncation tail)
+    S4th(c0): prefix-match = PASS  (|full diff| = 1.6E-54, truncation tail)
+    R5th(c0): prefix-match = PASS  (|full diff| = 1.5E-53, truncation tail)
+    Q6th(c0): prefix-match = PASS  (|full diff| = 3.1E-54, truncation tail)
+    P7th(c0): prefix-match = PASS  (|full diff| = 4.9E-53, truncation tail)
+    e14     : prefix-match = PASS  (|full diff| = 7.9E-53, truncation tail)
+    X(c0)   : prefix-match = PASS  (|full diff| = 3.6E-53, truncation tail)
+    W'(c0)  : prefix-match = PASS  (|full diff| = 4.2E-53, truncation tail)
+    V''(c0) : prefix-match = PASS  (|full diff| = 9.9E-53, truncation tail)
+    U3rd(c0): prefix-match = PASS  (|full diff| = 1.5E-52, truncation tail)
+    T4th(c0): prefix-match = PASS  (|full diff| = 4.3E-53, truncation tail)
+    S5th(c0): prefix-match = PASS  (|full diff| = 8.0E-53, truncation tail)
+    R6th(c0): prefix-match = PASS  (|full diff| = 4.9E-54, truncation tail)
+    Q7th(c0): prefix-match = PASS  (|full diff| = 2.7E-54, truncation tail)
+    e15     : prefix-match = PASS  (|full diff| = 9.7E-50, truncation tail)
+    Y(c0)   : prefix-match = PASS  (|full diff| = 4.3E-51, truncation tail)
+    X'(c0)  : prefix-match = PASS  (|full diff| = 5.3E-53, truncation tail)
+    W''(c0) : prefix-match = PASS  (|full diff| = 9.7E-51, truncation tail)
+    V3rd(c0): prefix-match = PASS  (|full diff| = 7.6E-53, truncation tail)
+    U4th(c0): prefix-match = PASS  (|full diff| = 8.5E-53, truncation tail)
+    T5th(c0): prefix-match = PASS  (|full diff| = 6.8E-52, truncation tail)
+    S6th(c0): prefix-match = PASS  (|full diff| = 3.5E-53, truncation tail)
+    R7th(c0): prefix-match = PASS  (|full diff| = 8.7E-53, truncation tail)
+    Q8th(c0): prefix-match = PASS  (|full diff| = 6.3E-54, truncation tail)
+    e16     : prefix-match = PASS  (|full diff| = 3.6E-51, truncation tail)
+    Z(c0)   : prefix-match = PASS  (|full diff| = 2.2E-52, truncation tail)
+    Y'(c0)  : prefix-match = PASS  (|full diff| = 1.0E-51, truncation tail)
+    X''(c0) : prefix-match = PASS  (|full diff| = 3.3E-52, truncation tail)
+    W3rd(c0): prefix-match = PASS  (|full diff| = 8.1E-51, truncation tail)
+    V4th(c0): prefix-match = PASS  (|full diff| = 8.2E-53, truncation tail)
+    U5th(c0): prefix-match = PASS  (|full diff| = 6.9E-53, truncation tail)
+    T6th(c0): prefix-match = PASS  (|full diff| = 4.0E-52, truncation tail)
+    S7th(c0): prefix-match = PASS  (|full diff| = 1.1E-53, truncation tail)
+    R8th(c0): prefix-match = PASS  (|full diff| = 4.1E-53, truncation tail)
+    e17     : prefix-match = PASS  (|full diff| = 1.7E-50, truncation tail)
+    J(c0)   : prefix-match = PASS  (|full diff| = 7.9E-51, truncation tail)
+    Z'(c0)  : prefix-match = PASS  (|full diff| = 9.4E-52, truncation tail)
+    Y''(c0) : prefix-match = PASS  (|full diff| = 8.7E-51, truncation tail)
+    X3rd(c0): prefix-match = PASS  (|full diff| = 9.5E-52, truncation tail)
+    W4th(c0): prefix-match = PASS  (|full diff| = 5.3E-51, truncation tail)
+    V5th(c0): prefix-match = PASS  (|full diff| = 6.9E-52, truncation tail)
+    U6th(c0): prefix-match = PASS  (|full diff| = 2.8E-53, truncation tail)
+    T7th(c0): prefix-match = PASS  (|full diff| = 6.0E-52, truncation tail)
+    S8th(c0): prefix-match = PASS  (|full diff| = 5.5E-54, truncation tail)
+    R9th(c0): prefix-match = PASS  (|full diff| = 5.6E-53, truncation tail)
+    e18     : prefix-match = PASS  (|full diff| = 2.1E-51, truncation tail)
+    E(c0)   : prefix-match = PASS  (|full diff| = 6.6E-52, truncation tail)
+    J'(c0)  : prefix-match = PASS  (|full diff| = 8.8E-51, truncation tail)
+    Z''(c0) : prefix-match = PASS  (|full diff| = 5.0E-52, truncation tail)
+    Y3rd(c0): prefix-match = PASS  (|full diff| = 6.1E-51, truncation tail)
+    X4th(c0): prefix-match = PASS  (|full diff| = 9.6E-52, truncation tail)
+    W5th(c0): prefix-match = PASS  (|full diff| = 7.9E-52, truncation tail)
+    V6th(c0): prefix-match = PASS  (|full diff| = 6.7E-51, truncation tail)
+    U7th(c0): prefix-match = PASS  (|full diff| = 5.3E-52, truncation tail)
+    T8th(c0): prefix-match = PASS  (|full diff| = 7.6E-52, truncation tail)
+    S9th(c0): prefix-match = PASS  (|full diff| = 7.0E-54, truncation tail)
+    e19     : prefix-match = PASS  (|full diff| = 5.5E-50, truncation tail)
+    K2764+K2765+K2766+K2767+K2768+K2769+K2771+K2772+K2773+K2774+K2775+K2776+K2777+K2788+K2790 regression: PASS
+
+(3) fifth-order residual R6 = (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4 - M/j^5)*j^6 (O(1) expected):
+    j=10000 c=c0-2: R6 = -4.317079e-01
+    j=10000 c=c0+0: R6 = -1.414770e+00
+    j=10000 c=c0+2: R6 = -9.918728e-02
+    j=100000 c=c0-2: R6 = -4.317503e-01
+    j=100000 c=c0+0: R6 = -1.414986e+00
+    j=100000 c=c0+2: R6 = -9.932667e-02
+
+(3b) sixth-order residual R7 = (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4 - M/j^5 - N/j^6)*j^7 (O(1) expected):
+    j=10000 c=c0-2: R7 = +4.701617e-01
+    j=10000 c=c0+0: R7 = +2.396786e+00
+    j=10000 c=c0+2: R7 = +1.548895e+00
+    j=100000 c=c0-2: R7 = +4.702069e-01
+    j=100000 c=c0+0: R7 = +2.397141e+00
+    j=100000 c=c0+2: R7 = +1.549387e+00
+
+(3c) seventh-order residual R8 = (T_lo - ... - P/j^7)*j^8 (O(1) expected):
+    j=10000 c=c0-2: R8 = -5.018020e-01
+    j=10000 c=c0+0: R8 = -3.939670e+00
+    j=10000 c=c0+2: R8 = -5.462045e+00
+    j=100000 c=c0-2: R8 = -5.018493e-01
+    j=100000 c=c0+0: R8 = -3.940240e+00
+    j=100000 c=c0+2: R8 = -5.463397e+00
+
+(3d) eighth-order residual R9 = (T_lo - ... - Q/j^8)*j^9 (O(1) expected):
+    j=10000 c=c0-2: R9 = +5.264056e-01
+    j=10000 c=c0+0: R9 = +6.330173e+00
+    j=10000 c=c0+2: R9 = +1.502632e+01
+    j=100000 c=c0-2: R9 = +5.264545e-01
+    j=100000 c=c0+0: R9 = +6.331072e+00
+    j=100000 c=c0+2: R9 = +1.502966e+01
+
+(3e) ninth-order residual R10 = (T_lo - ... - R/j^9)*j^10 (O(1) expected):
+    j=10000 c=c0-2: R10 = -5.438015e-01
+    j=10000 c=c0+0: R10 = -9.989958e+00
+    j=10000 c=c0+2: R10 = -3.709569e+01
+    j=100000 c=c0-2: R10 = -5.438513e-01
+    j=100000 c=c0+0: R10 = -9.991356e+00
+    j=100000 c=c0+2: R10 = -3.710344e+01
+
+(3f) tenth-order residual R11 = (T_lo - ... - S/j^10)*j^11 (O(1) expected):
+    j=10000 c=c0-2: R11 = +5.538698e-01
+    j=10000 c=c0+0: R11 = +1.553435e+01
+    j=10000 c=c0+2: R11 = +8.612965e+01
+    j=100000 c=c0-2: R11 = +5.546410e-01
+    j=100000 c=c0+0: R11 = +1.553722e+01
+    j=100000 c=c0+2: R11 = +8.614767e+01
+
+(3g) eleventh-order residual R12 = (T_lo - ... - T/j^11)*j^12 (O(1) expected):
+    j=10000 c=c0-2: R12 = -5.565410e-01
+    j=10000 c=c0+0: R12 = -2.385449e+01
+    j=10000 c=c0+2: R12 = -1.921756e+02
+    j=100000 c=c0-2: R12 = +7.155765e+01
+    j=100000 c=c0+0: R12 = +4.828564e+01
+    j=100000 c=c0+2: R12 = -1.201008e+02
+
+(3h) twelfth-order residual R13 = (T_lo - ... - U/j^12)*j^13 (O(1) expected):
+    j=10000 c=c0-2: R13 = +5.517950e-01
+    j=10000 c=c0+0: R13 = +3.623110e+01
+    j=10000 c=c0+2: R13 = +4.169043e+02
+    j=100000 c=c0-2: R13 = +7.211424e+06
+    j=100000 c=c0+0: R13 = +7.214376e+06
+    j=100000 c=c0+2: R13 = +7.211651e+06
+
+(3i) thirteenth-order residual R14 = (T_lo - ... - V/j^13)*j^14 (O(1) expected):
+    j=10000 c=c0-2: R14 = -5.324422e-01
+    j=10000 c=c0+0: R14 = -5.448305e+01
+    j=10000 c=c0+2: R14 = -8.855697e+02
+    j=100000 c=c0-2: R14 = +7.211424e+11
+    j=100000 c=c0+0: R14 = +7.214339e+11
+    j=100000 c=c0+2: R14 = +7.211234e+11
+
+(3j) fourteenth-order residual R15 = (T_lo - ... - W/j^14)*j^15 (O(1) expected):
+    j=10000 c=c0-2: R15 = +7.266799e+01
+    j=10000 c=c0+0: R15 = +1.533719e+02
+    j=10000 c=c0+2: R15 = +1.922528e+03
+    j=100000 c=c0-2: R15 = +7.211424e+16
+    j=100000 c=c0+0: R15 = +7.214339e+16
+    j=100000 c=c0+2: R15 = +7.211234e+16
+
+(3k) fifteenth-order residual R16 = (T_lo - ... - X/j^15)*j^16 (O(1) expected):
+    j=10000 c=c0-2: R16 = +7.214774e+05
+    j=10000 c=c0+0: R16 = +7.214584e+05
+    j=10000 c=c0+2: R16 = +7.180966e+05
+    j=100000 c=c0-2: R16 = +7.211424e+21
+    j=100000 c=c0+0: R16 = +7.214339e+21
+    j=100000 c=c0+2: R16 = +7.211234e+21
+
+(3l) sixteenth-order residual R17 = (T_lo - ... - Y/j^16)*j^17 (O(1) expected):
+    j=10000 c=c0-2: R17 = +7.214779e+09
+    j=10000 c=c0+0: R17 = +7.215785e+09
+    j=10000 c=c0+2: R17 = +7.219122e+09
+    j=100000 c=c0-2: R17 = +7.211424e+26
+    j=100000 c=c0+0: R17 = +7.214339e+26
+    j=100000 c=c0+2: R17 = +7.211234e+26
+
+(3m) seventeenth-order residual R18 = (T_lo - ... - Z/j^17)*j^18 (noise-only expected at prec62: 7.2e-59 * j^18):
+    j=10000 c=c0-2: R18 = +7.214779e+13
+    j=10000 c=c0+0: R18 = +7.215784e+13
+    j=10000 c=c0+2: R18 = +7.219114e+13
+    j=100000 c=c0-2: R18 = +7.211424e+31
+    j=100000 c=c0+0: R18 = +7.214339e+31
+    j=100000 c=c0+2: R18 = +7.211234e+31
+
+(3n) eighteenth-order residual R19 = (T_lo - ... - J/j^18)*j^19 (noise-only expected at prec62: 7.2e-59 * j^19):
+    j=10000 c=c0-2: R19 = +7.214779e+17
+    j=10000 c=c0+0: R19 = +7.215784e+17
+    j=10000 c=c0+2: R19 = +7.219114e+17
+    j=100000 c=c0-2: R19 = +7.211424e+36
+    j=100000 c=c0+0: R19 = +7.214339e+36
+    j=100000 c=c0+2: R19 = +7.211234e+36
+
+(3o) nineteenth-order residual R20 = (T_lo - ... - E/j^19)*j^20 (noise-only expected at prec62: 7.2e-59 * j^20):
+    j=10000 c=c0-2: R20 = +7.214779e+21
+    j=10000 c=c0+0: R20 = +7.215784e+21
+    j=10000 c=c0+2: R20 = +7.219114e+21
+    j=100000 c=c0-2: R20 = +7.211424e+41
+    j=100000 c=c0+0: R20 = +7.214339e+41
+    j=100000 c=c0+2: R20 = +7.211234e+41
+
+(3p) twentieth-order residual R21 = (T_lo - ... - EA/j^20)*j^21 (noise-only expected at prec62: 7.2e-59 * j^21):
+    j=10000 c=c0-2: R21 = +7.214779e+25
+    j=10000 c=c0+0: R21 = +7.215784e+25
+    j=10000 c=c0+2: R21 = +7.219114e+25
+    j=100000 c=c0-2: R21 = +7.211424e+46
+    j=100000 c=c0+0: R21 = +7.214339e+46
+    j=100000 c=c0+2: R21 = +7.211234e+46
+
+(4) closed-form e5:
+    M(c0)    = 0.80029108750687785034437112478574151691699946881235852
+    K''(c0)  = -0.1077577687989616623405682047459905348147009247859153   (= K_bb(b0)/alpha^2)
+    L'(c0)   = 0.10195686687661557083613560959641467884468381582782904   (= -L_b(b0)/alpha)
+    e5 = (-H'(c0)*e4 + H''(c0)*gamma*delta - K'(c0)*delta + K''(c0)*gamma^2/2 - L'(c0)*gamma + M(c0))/G'(c0)
+       = -3.1300811251019384960442384532284390890981282987576949
+       = -3.130081125102
+    K2764 recorded: e5 ~= -3.1301 (6-point COMPUTED + 4-point residual-size)
+
+(4b) closed-form e6:
+    N(c0)     = -1.4150095957673554532529885945763765858635221996160303
+    K3rd(c0)  = -0.0265180172605698175420762556953519729033034965221193   (= -K_bbb(b0)/alpha^3)
+    L''(c0)   = 0.21509510880626354261655238266707529511037942062407999   (= L_bb(b0)/alpha^2)
+    M'(c0)    = 0.03668243311531511096119313176133968624243222311399713   (= -M_b(b0)/alpha)
+    e6 = (-H'(c0)*e5 + H''(c0)*(gamma*e4+delta^2/2) - K'(c0)*e4 + K''(c0)*gamma*delta - K3rd(c0)*gamma^3/6 - L'(c0)*delta + L''(c0)*gamma^2/2 - M'(c0)*gamma + N(c0))/G'(c0)
+       = 5.33786813822061014871079799263873245415174504251404361
+       = 5.337868138221
+    observed e6_j at 10 Newton points (K2765): +5.338 stable
+
+(4c) closed-form e7:
+    P(c0)    = 2.39718005679289147336101254750057119351218402562852527
+    L3rd(c0) = 0.11621605293698401468087478187582222340374356622770146   (= -L_bbb(b0)/alpha^3)
+    M''(c0)  = -0.3382646942880136846483750298700032471674536111515672   (= M_bb(b0)/alpha^2)
+    N'(c0)   = -0.3995671458673406574966247682021774387247943268868787   (= -N_b(b0)/alpha)
+    e7 = (-H'(c0)*e6 + H''(c0)*(gamma*e5+delta*e4) - K'(c0)*e5 + K''(c0)*(gamma*e4+delta^2/2) - K3rd(c0)*gamma^2*delta/2 - L'(c0)*e4 + L''(c0)*gamma*delta - L3rd(c0)*gamma^3/6 - M'(c0)*delta + M''(c0)*gamma^2/2 - N'(c0)*gamma + P(c0))/G'(c0)
+       = -9.4721275002799825549678590604182858140600946926051242
+       = -9.472127500280
+    K2765 recorded: e7 ~= -9.4721 (10-point COMPUTED, prec=90 probe)
+
+(4d) closed-form e8:
+    Q(c0)    = -3.9403035055279107996743394813511484931381374485503005
+    L4th(c0) = 0.02499893549435634396925982792781542416661088799164149   (= L_bbbb(b0)/alpha^4)
+    M3rd(c0) = -0.3192282414072648767644707382445369729600998400675991   (= -M_bbb(b0)/alpha^3)
+    N''(c0)  = 0.40442150076835645166116007868179036512288240917836083   (= N_bb(b0)/alpha^2)
+    P'(c0)   = 1.18466494102686741322357835706309674612850283233600726   (= -P_b(b0)/alpha)
+    e8 = (-H'(c0)*e7 + H''(c0)*(gamma*e6+delta*e5+e4^2/2) - K'(c0)*e6 + K''(c0)*(gamma*e5+delta*e4) + K3rd(c0)*(-gamma^2*e4-gamma*delta^2)/2 - L'(c0)*e5 + L''(c0)*(gamma*e4+delta^2/2) - L3rd(c0)*gamma^2*delta/2 + L4th(c0)*gamma^4/24 - M'(c0)*e4 + M''(c0)*gamma*delta - M3rd(c0)*gamma^3/6 - N'(c0)*delta + N''(c0)*gamma^2/2 - P'(c0)*gamma + Q(c0))/G'(c0)
+       = 17.3258085787445917024710473426541159195191519249943892
+       = 17.325808578745
+    K2766 recorded: e8 ~= +17.3258 (10-point COMPUTED, prec=90 probe)
+
+(4e) closed-form e9:
+    R(c0)    = 6.33117223537960476137602740807334010953319196555238853
+    M4th(c0) = -0.1454608331492488622143036449467133857027545631514130   (= M_bbbb(b0)/alpha^4)
+    N3rd(c0) = 0.68217451615726763602365858801434744939297243020900308   (= -N_bbb(b0)/alpha^3)
+    P''(c0)  = -0.2318673469123754138873622260026732561308007544009426   (= P_bb(b0)/alpha^2)
+    Q'(c0)   = -2.7272333716754472542847428814932518213778328985488946   (= -Q_b(b0)/alpha)
+    L5th(c0) = 0 identically (L is degree 4 in b)
+    e9 = (-H'(c0)*e8 + H''(c0)*(gamma*e7+delta*e6+e4*e5) - K'(c0)*e7 + K''(c0)*(gamma*e6+delta*e5+e4^2/2) + K3rd(c0)*(-gamma^2*e5/2 - gamma*delta*e4 - delta^3/6) - L'(c0)*e6 + L''(c0)*(gamma*e5+delta*e4) + L3rd(c0)*(-gamma^2*e4-gamma*delta^2)/2 + L4th(c0)*gamma^3*delta/6 - M'(c0)*e5 + M''(c0)*(gamma*e4+delta^2/2) - M3rd(c0)*gamma^2*delta/2 + M4th(c0)*gamma^4/24 - N'(c0)*e4 + N''(c0)*gamma*delta - N3rd(c0)*gamma^3/6 - P'(c0)*delta + P''(c0)*gamma^2/2 - Q'(c0)*gamma + R(c0))/G'(c0)
+       = -32.450494479133386159755167651777564972782722396265358
+       = -32.450494479133
+    K2767 recorded: e9 ~= -32.4509 (9-point COMPUTED, prec=90 probe)
+
+(4f) closed-form e10:
+    S(c0)    = -9.9915117967707354243384170570163832323338968452622312
+    M5th(c0) = -0.0288721065813126278104346580358403921730323878390741   (= -M_bbbbb(b0)/alpha^5, first alive)
+    N4th(c0) = 0.50569672258688399040590791520719087873929942313658004   (= N_bbbb(b0)/alpha^4)
+    P3rd(c0) = -1.1957193543439807387320408727435900302452599575957971   (= -P_bbb(b0)/alpha^3)
+    Q''(c0)  = -0.5718704713902530969331169846463070061478520013372541   (= Q_bb(b0)/alpha^2)
+    R'(c0)   = 5.58202733038034544605660961253552194215804343211574585   (= -R_b(b0)/alpha)
+    L5th(c0) = L6th(c0) = 0 identically (L is degree 4 in b)
+    e10 = (-H'(c0)*e9 + H''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2) - K'(c0)*e8 + K''(c0)*(gamma*e7+delta*e6+e4*e5) + K3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2) - L'(c0)*e7 + L''(c0)*(gamma*e6+delta*e5+e4^2/2) + L3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6) + L4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) - M'(c0)*e6 + M''(c0)*(gamma*e5+delta*e4) + M3rd(c0)*(-gamma^2*e4-gamma*delta^2)/2 + M4th(c0)*gamma^3*delta/6 - M5th(c0)*gamma^5/120 - N'(c0)*e5 + N''(c0)*(gamma*e4+delta^2/2) - N3rd(c0)*gamma^2*delta/2 + N4th(c0)*gamma^4/24 - P'(c0)*e4 + P''(c0)*gamma*delta - P3rd(c0)*gamma^3/6 - Q'(c0)*delta + Q''(c0)*gamma^2/2 - R'(c0)*gamma + S(c0))/G'(c0)
+       = 61.9392982226351660779724101262132391415282797619140187
+       = 61.939298222635
+    K2768 recorded: e10 ~= +63 (e10_j = +61.94 @ j=52404, prec62)
+
+(4g) closed-form e11:
+    T(c0)    = 15.5367360038642821971467887646997645001445579510324797
+    N5th(c0) = 0.20915500025962792669653086877535881106775636155198043   (= -N_bbbbb(b0)/alpha^5, first alive)
+    P4th(c0) = -1.3401432559125737147069169221513649288421595439487125   (= P_bbbb(b0)/alpha^4)
+    Q3rd(c0) = 1.66775135627528292170488010045783500490046583428885868   (= -Q_bbb(b0)/alpha^3)
+    R''(c0)  = 2.78815812818732204357156670852228873140357121563343486   (= R_bb(b0)/alpha^2)
+    S'(c0)   = -10.649513607029547180160331206365616909036107776407910   (= -S_b(b0)/alpha)
+    M6th(c0) = 0 identically (M is degree 5 in b)
+    e11 = (-H'(c0)*e10 + H''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6) - K'(c0)*e9 + K''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2) + K3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5 -delta^2*e5/2-delta*e4^2/2) - L'(c0)*e8 + L''(c0)*(gamma*e7+delta*e6+e4*e5) + L3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2) + L4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6) - M'(c0)*e7 + M''(c0)*(gamma*e6+delta*e5+e4^2/2) + M3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6) + M4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) - M5th(c0)*gamma^4*delta/24 - N'(c0)*e6 + N''(c0)*(gamma*e5+delta*e4) - N3rd(c0)*(gamma^2*e4+gamma*delta^2)/2 + N4th(c0)*gamma^3*delta/6 - N5th(c0)*gamma^5/120 - P'(c0)*e5 + P''(c0)*(gamma*e4+delta^2/2) - P3rd(c0)*gamma^2*delta/2 + P4th(c0)*gamma^4/24 - Q'(c0)*e4 + Q''(c0)*gamma*delta - Q3rd(c0)*gamma^3/6 - R'(c0)*delta + R''(c0)*gamma^2/2 - S'(c0)*gamma + T(c0))/G'(c0)
+       = -120.06473735121168551858538816266609730416048102406263
+       = -120.064737351212
+    K2769 recorded: e11 ~= -120.0647 (prec130 3-point flat; K2770 Newton -120.06473(4))
+
+(4h) closed-form e12:
+    U(c0)    = -23.858112880117482771262010034912596005076536731442026
+    N6th(c0) = 0.03922742843630979906956297895221462313075497811945460   (= N_bbbbbb(b0)/alpha^6, first alive)
+    P5th(c0) = -0.8770345204878979593604057075878813904193635479359190   (= -P_bbbbb(b0)/alpha^5)
+    Q4th(c0) = 2.92916133243086489346340301932564035410050985853290192   (= Q_bbbb(b0)/alpha^4)
+    R3rd(c0) = -1.4505228513674481715940549553442829843536138244438879   (= -R_bbb(b0)/alpha^3)
+    S''(c0)  = -7.8905053060615660693749048528719569792287442743873173   (= S_bb(b0)/alpha^2)
+    T'(c0)   = 19.3673264901363371475282424618629081071544219973126068   (= -T_b(b0)/alpha)
+    e12 = (-H'(c0)*e11 + H''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2) - K'(c0)*e10 + K''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6) + K3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2 -delta^2*e6/2-delta*e4*e5-e4^3/6) - L'(c0)*e9 + L''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2) + L3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5 -delta^2*e5/2-delta*e4^2/2) + L4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4 +gamma*delta^2*e4/2+delta^4/24) - M'(c0)*e8 + M''(c0)*(gamma*e7+delta*e6+e4*e5) + M3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2) + M4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6) + M5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) - N'(c0)*e7 + N''(c0)*(gamma*e6+delta*e5+e4^2/2) + N3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6) + N4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) - N5th(c0)*gamma^4*delta/24 + N6th(c0)*gamma^6/720 - P'(c0)*e6 + P''(c0)*(gamma*e5+delta*e4) - P3rd(c0)*(gamma^2*e4+gamma*delta^2)/2 + P4th(c0)*gamma^3*delta/6 - P5th(c0)*gamma^5/120 - Q'(c0)*e5 + Q''(c0)*(gamma*e4+delta^2/2) - Q3rd(c0)*gamma^2*delta/2 + Q4th(c0)*gamma^4/24 - R'(c0)*e4 + R''(c0)*gamma*delta - R3rd(c0)*gamma^3/6 - S'(c0)*delta + S''(c0)*gamma^2/2 - T'(c0)*gamma + U(c0))/G'(c0)
+       = 235.739993472600993427393588806846992957136590880136802
+       = 235.739993472601
+    K2771 recorded: e12 ~= +235.7400 (prec130 4-point flat e12_j)
+
+(4i) closed-form e13:
+    V(c0)    = 36.2365452520202465055783838623289382904807906726490196
+    U'(c0)   = -33.997291860472571351460364816399428942842661742650041   (= -U_b(b0)/alpha, first alive)
+    T''(c0)  = 18.5495762836443053008145488749442116671553119239285553   (= T_bb(b0)/alpha^2, first alive)
+    S3rd(c0) = -1.1057788147251161971750332203185319325277778959146279   (= -S_bbb(b0)/alpha^3, first alive)
+    R4th(c0) = -5.3804237371452427628605836397072594948824159548779609   (= R_bbbb(b0)/alpha^4, first alive)
+    Q5th(c0) = 2.75397526480700617199917802710246755296869970334385926   (= -Q_bbbbb(b0)/alpha^5, first alive)
+    P6th(c0) = -0.3396365618284616221967012461919271105322624024582316   (= P_bbbbbb(b0)/alpha^6, first alive)
+    N7th(c0) = 0 identically (N is degree 6 in b; degree rule
+    r <= min(pos, 13-pos) kills r=7 at pos=6: first vanishing)
+    e13 = (-H'(c0)*e12 + H''(c0)*(gamma*e11+delta*e10+e4*e9+e5*e8+e6*e7) - K'(c0)*e11+ K''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2)+ K3rd(c0)*(-gamma^2*e9/2-gamma*delta*e8-gamma*e4*e7-gamma*e5*e6-delta^2*e7/2-delta*e4*e6-delta*e5^2/2-e4^2*e5/2)- L'(c0)*e10 + L''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6)+ L3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2-delta^2*e6/2-delta*e4*e5-e4^3/6)+ L4th(c0)*(gamma^3*e7/6+gamma^2*delta*e6/2+gamma^2*e4*e5/2+gamma*delta^2*e5/2+gamma*delta*e4^2/2+delta^3*e4/6)- M'(c0)*e9 + M''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)+ M3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5-delta^2*e5/2-delta*e4^2/2)+ M4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4+gamma*delta^2*e4/2+delta^4/24)+ M5th(c0)*(-gamma^4*e5/24-gamma^3*delta*e4/6-gamma^2*delta^3/12) - N'(c0)*e8+ N''(c0)*(gamma*e7+delta*e6+e4*e5) + N3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)+ N4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6)+ N5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) + N6th(c0)*(gamma^5*delta/120) - P'(c0)*e7+ P''(c0)*(gamma*e6+delta*e5+e4^2/2) + P3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)+ P4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) + P5th(c0)*(-gamma^4*delta/24) + P6th(c0)*(gamma^6/720)- Q'(c0)*e6 + Q''(c0)*(gamma*e5+delta*e4) + Q3rd(c0)*(-gamma^2*e4/2-gamma*delta^2/2)+ Q4th(c0)*(gamma^3*delta/6) + Q5th(c0)*(-gamma^5/120) - R'(c0)*e5 + R''(c0)*(gamma*e4+delta^2/2)+ R3rd(c0)*(-gamma^2*delta/2) + R4th(c0)*(gamma^4/24) - S'(c0)*e4 + S''(c0)*(gamma*delta)+ S3rd(c0)*(-gamma^3/6) - T'(c0)*delta + T''(c0)*(gamma^2/2) - U'(c0)*gamma + V(c0))/G'(c0)
+       = -467.89439837484309316866589666831911899995028125866624
+       = -467.894398374843
+    K2772 recorded: e13 ~= -467.894 (prec130 e13_j 3-point flat)
+
+(4j) closed-form e14:
+    W(c0)    = -54.498387910146129859942341365435085243243504252250333
+    V'(c0)   = 58.0506891291040395065449062501348736246413981806562328   (= -V_b(b0)/alpha, first alive)
+    U''(c0)  = -39.458074159162950246011437191943336856205347209165889   (= U_bb(b0)/alpha^2, first alive)
+    T3rd(c0) = 9.69370387951446906281051834948349725589746249912032035   (= -T_bbb(b0)/alpha^3, first alive)
+    S4th(c0) = 7.99254941442265332865514121154278197677363496147212365   (= S_bbbb(b0)/alpha^4, first alive)
+    R5th(c0) = -7.0910096696040154117202116450218700308800373409675658   (= -R_bbbbb(b0)/alpha^5, first alive)
+    Q6th(c0) = 1.66385600243535926862955038702603946300640848052672286   (= Q_bbbbbb(b0)/alpha^6, first alive)
+    P7th(c0) = -0.0609056866695983282959220933885920503146078504826148   (= -P_bbbbbbb(b0)/alpha^7, first alive; TOP derivative)
+    N7th(c0) = 0 identically (N is degree 6 in b; continues from n=13)
+    e14 = (-H'(c0)*e13 + H''(c0)*(gamma*e12+delta*e11+e4*e10+e5*e9+e6*e8+e7^2/2) - K'(c0)*e12+ K''(c0)*(gamma*e11+delta*e10+e4*e9+e5*e8+e6*e7)+ K3rd(c0)*(-gamma^2*e10/2-gamma*delta*e9-gamma*e4*e8-gamma*e5*e7-gamma*e6^2/2-delta^2*e8/2-delta*e4*e7-delta*e5*e6-e4^2*e6/2-e4*e5^2/2)- L'(c0)*e11 + L''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2)+ L3rd(c0)*(-gamma^2*e9/2-gamma*delta*e8-gamma*e4*e7-gamma*e5*e6-delta^2*e7/2-delta*e4*e6-delta*e5^2/2-e4^2*e5/2)+ L4th(c0)*(gamma^3*e8/6+gamma^2*delta*e7/2+gamma^2*e4*e6/2+gamma^2*e5^2/4+gamma*delta^2*e6/2+gamma*delta*e4*e5+gamma*e4^3/6+delta^3*e5/6+delta^2*e4^2/4)- M'(c0)*e10 + M''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6)+ M3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2-delta^2*e6/2-delta*e4*e5-e4^3/6)+ M4th(c0)*(gamma^3*e7/6+gamma^2*delta*e6/2+gamma^2*e4*e5/2+gamma*delta^2*e5/2+gamma*delta*e4^2/2+delta^3*e4/6)+ M5th(c0)*(-gamma^4*e6/24-gamma^3*delta*e5/6-gamma^3*e4^2/12-gamma^2*delta^2*e4/4-gamma*delta^4/24)- N'(c0)*e9 + N''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)+ N3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5-delta^2*e5/2-delta*e4^2/2)+ N4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4+gamma*delta^2*e4/2+delta^4/24)+ N5th(c0)*(-gamma^4*e5/24-gamma^3*delta*e4/6-gamma^2*delta^3/12)+ N6th(c0)*(gamma^5*e4/120+gamma^4*delta^2/48) - P'(c0)*e8 + P''(c0)*(gamma*e7+delta*e6+e4*e5)+ P3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)+ P4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6)+ P5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) + P6th(c0)*(gamma^5*delta/120) + P7th(c0)*(-gamma^7/5040)- Q'(c0)*e7 + Q''(c0)*(gamma*e6+delta*e5+e4^2/2) + Q3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)+ Q4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) + Q5th(c0)*(-gamma^4*delta/24) + Q6th(c0)*(gamma^6/720)- R'(c0)*e6 + R''(c0)*(gamma*e5+delta*e4) + R3rd(c0)*(-gamma^2*e4/2-gamma*delta^2/2)+ R4th(c0)*(gamma^3*delta/6) + R5th(c0)*(-gamma^5/120) - S'(c0)*e5 + S''(c0)*(gamma*e4+delta^2/2)+ S3rd(c0)*(-gamma^2*delta/2) + S4th(c0)*(gamma^4/24) - T'(c0)*e4 + T''(c0)*(gamma*delta)+ T3rd(c0)*(-gamma^3/6) - U'(c0)*delta + U''(c0)*(gamma^2/2) - V'(c0)*gamma + W(c0))/G'(c0)
+       = 937.295045840953819643834958076060950948598747259090230
+       = 937.295045840954
+    K2773 recorded: e14 ~= +937.295 (prec130 e14_j 2-point flat)
+
+(4k) closed-form e15:
+    X(c0)    = 81.2260963097941924854280581554044552056915651593398765
+    W'(c0)   = -96.910751815873227168723973965629556705944190635850588   (= -W_b(b0)/alpha, first alive)
+    V''(c0)  = 78.6546712999929597692883235080849976863243844926701984   (= V_bb(b0)/alpha^2, first alive)
+    U3rd(c0) = -31.956162739472819081718943402289416543677908585826196   (= -U_bbb(b0)/alpha^3, first alive)
+    T4th(c0) = -7.7135151948000309600949422757873803859107132848383164   (= T_bbbb(b0)/alpha^4, first alive)
+    S5th(c0) = 15.5057894581135893856860348041637928045426749107380879   (= -S_bbbbb(b0)/alpha^5, first alive)
+    R6th(c0) = -6.0144648174183729526152362026441864241695346256593406   (= R_bbbbbb(b0)/alpha^6, first alive)
+    Q7th(c0) = 0.61260693152901481433752258835395706638034463645654241   (= -Q_bbbbbbb(b0)/alpha^7, first alive)
+    P8th(c0) = 0 identically (P is degree 7 in b; r <= min(7, 15-7) = 7)
+    N7th(c0) = 0 identically (N is degree 6 in b; continues from n=13)
+    e15 = (-H'(c0)*e14 + H''(c0)*(gamma*e13+delta*e12+e4*e11+e5*e10+e6*e9+e7*e8) - K'(c0)*e13+ K''(c0)*(gamma*e12+delta*e11+e4*e10+e5*e9+e6*e8+e7^2/2)+ K3rd(c0)*(-gamma^2*e11/2-gamma*delta*e10-gamma*e4*e9-gamma*e5*e8-gamma*e6*e7-delta^2*e9/2-delta*e4*e8-delta*e5*e7-delta*e6^2/2-e4^2*e7/2-e4*e5*e6-e5^3/6)- L'(c0)*e12 + L''(c0)*(gamma*e11+delta*e10+e4*e9+e5*e8+e6*e7)+ L3rd(c0)*(-gamma^2*e10/2-gamma*delta*e9-gamma*e4*e8-gamma*e5*e7-gamma*e6^2/2-delta^2*e8/2-delta*e4*e7-delta*e5*e6-e4^2*e6/2-e4*e5^2/2)+ L4th(c0)*(gamma^3*e9/6+gamma^2*delta*e8/2+gamma^2*e4*e7/2+gamma^2*e5*e6/2+gamma*delta^2*e7/2+gamma*delta*e4*e6+gamma*delta*e5^2/2+gamma*e4^2*e5/2+delta^3*e6/6+delta^2*e4*e5/2+delta*e4^3/6)- M'(c0)*e11 + M''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2)+ M3rd(c0)*(-gamma^2*e9/2-gamma*delta*e8-gamma*e4*e7-gamma*e5*e6-delta^2*e7/2-delta*e4*e6-delta*e5^2/2-e4^2*e5/2)+ M4th(c0)*(gamma^3*e8/6+gamma^2*delta*e7/2+gamma^2*e4*e6/2+gamma^2*e5^2/4+gamma*delta^2*e6/2+gamma*delta*e4*e5+gamma*e4^3/6+delta^3*e5/6+delta^2*e4^2/4)+ M5th(c0)*(-gamma^4*e7/24-gamma^3*delta*e6/6-gamma^3*e4*e5/6-gamma^2*delta^2*e5/4-gamma^2*delta*e4^2/4-gamma*delta^3*e4/6-delta^5/120)- N'(c0)*e10 + N''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6)+ N3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2-delta^2*e6/2-delta*e4*e5-e4^3/6)+ N4th(c0)*(gamma^3*e7/6+gamma^2*delta*e6/2+gamma^2*e4*e5/2+gamma*delta^2*e5/2+gamma*delta*e4^2/2+delta^3*e4/6)+ N5th(c0)*(-gamma^4*e6/24-gamma^3*delta*e5/6-gamma^3*e4^2/12-gamma^2*delta^2*e4/4-gamma*delta^4/24)+ N6th(c0)*(gamma^5*e5/120+gamma^4*delta*e4/24+gamma^3*delta^3/36) - P'(c0)*e9+ P''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)+ P3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5-delta^2*e5/2-delta*e4^2/2)+ P4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4+gamma*delta^2*e4/2+delta^4/24)+ P5th(c0)*(-gamma^4*e5/24-gamma^3*delta*e4/6-gamma^2*delta^3/12)+ P6th(c0)*(gamma^5*e4/120+gamma^4*delta^2/48) + P7th(c0)*(-gamma^6*delta/720) - Q'(c0)*e8+ Q''(c0)*(gamma*e7+delta*e6+e4*e5) + Q3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)+ Q4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6)+ Q5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) + Q6th(c0)*(gamma^5*delta/120) + Q7th(c0)*(-gamma^7/5040)- R'(c0)*e7 + R''(c0)*(gamma*e6+delta*e5+e4^2/2) + R3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)+ R4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) + R5th(c0)*(-gamma^4*delta/24) + R6th(c0)*(gamma^6/720)- S'(c0)*e6 + S''(c0)*(gamma*e5+delta*e4) + S3rd(c0)*(-gamma^2*e4/2-gamma*delta^2/2)+ S4th(c0)*(gamma^3*delta/6) + S5th(c0)*(-gamma^5/120) - T'(c0)*e5 + T''(c0)*(gamma*e4+delta^2/2)+ T3rd(c0)*(-gamma^2*delta/2) + T4th(c0)*(gamma^4/24) - U'(c0)*e4 + U''(c0)*(gamma*delta)+ U3rd(c0)*(-gamma^3/6) - V'(c0)*delta + V''(c0)*(gamma^2/2) - W'(c0)*gamma + X(c0))/G'(c0)
+       = -1892.6669678060564502447955897048963883372200611341461
+       = -1892.666967806056
+    K2774 recorded: e15 ~= -1892.667 (prec130 e15_j 2-point flat)
+    K2774 preview X(c0) ~= +153.4 is CORRECTED by this closed form: that preview
+    was prec62 correlated noise (R15@j=1e4 and R14 excess share the same tLoX
+    noise field; excess14*j = excess15 = +72.15); true X(c0) = +81.2261
+
+(4l) closed-form e16:
+    Y(c0)    = -120.03864596218561176778195020172740998550009491898312
+    X'(c0)   = 158.732305461140900418430740962325876904602914797835380   (= -X_b(b0)/alpha, first alive)
+    W''(c0)  = -149.61433073606127273854775000184828177558911345184529   (= W_bb(b0)/alpha^2, first alive)
+    V3rd(c0) = 82.8768699841369915443207300701445980596539241479238245   (= -V_bbb(b0)/alpha^3, first alive)
+    U4th(c0) = -4.2378162835121556321558815835059663176809579048848495   (= U_bbbb(b0)/alpha^4, first alive)
+    T5th(c0) = -28.766325951000984619428254940362052703937074750111620   (= -T_bbbbb(b0)/alpha^5, first alive)
+    S6th(c0) = 17.6830555389230218350059546872660935655163218207197733   (= S_bbbbbb(b0)/alpha^6, first alive)
+    R7th(c0) = -3.4263388327971448381758263828130802174721498988833460   (= R_bbbbbbb(b0)/alpha^7, first alive)
+    Q8th(c0) = 0.10563795474618035091002840493783721634411330654462609   (= Q_bbbbbbbb(b0)/alpha^8, first alive)
+    -- TOP derivative of Q (degree 8): r <= min(8, 16-8) = 8 admits it;
+    this is the LAST order at which a new Q-derivative can appear)
+    P8th(c0) = 0 identically (P is degree 7 in b; continues from n=15)
+    N7th(c0) = 0 identically (N is degree 6 in b; continues from n=13)
+e16 = (-H'(c0)*e15 + H''(c0)*(gamma*e14+delta*e13+e4*e12+e5*e11+e6*e10+e7*e9+e8^2/2) - K'(c0)*e14+ K''(c0)*(gamma*e13+delta*e12+e4*e11+e5*e10+e6*e9+e7*e8)+ K3rd(c0)*(-gamma^2*e12/2-gamma*delta*e11-gamma*e4*e10-gamma*e5*e9-gamma*e6*e8-gamma*e7^2/2-delta^2*e10/2-delta*e4*e9-delta*e5*e8-delta*e6*e7-e4^2*e8/2-e4*e5*e7-e4*e6^2/2-e5^2*e6/2)- L'(c0)*e13 + L''(c0)*(gamma*e12+delta*e11+e4*e10+e5*e9+e6*e8+e7^2/2)+ L3rd(c0)*(-gamma^2*e11/2-gamma*delta*e10-gamma*e4*e9-gamma*e5*e8-gamma*e6*e7-delta^2*e9/2-delta*e4*e8-delta*e5*e7-delta*e6^2/2-e4^2*e7/2-e4*e5*e6-e5^3/6)+ L4th(c0)*(gamma^3*e10/6+gamma^2*delta*e9/2+gamma^2*e4*e8/2+gamma^2*e5*e7/2+gamma^2*e6^2/4+gamma*delta^2*e8/2+gamma*delta*e4*e7+gamma*delta*e5*e6+gamma*e4^2*e6/2+gamma*e4*e5^2/2+delta^3*e7/6+delta^2*e4*e6/2+delta^2*e5^2/4+delta*e4^2*e5/2+e4^4/24)- M'(c0)*e12 + M''(c0)*(gamma*e11+delta*e10+e4*e9+e5*e8+e6*e7)+ M3rd(c0)*(-gamma^2*e10/2-gamma*delta*e9-gamma*e4*e8-gamma*e5*e7-gamma*e6^2/2-delta^2*e8/2-delta*e4*e7-delta*e5*e6-e4^2*e6/2-e4*e5^2/2)+ M4th(c0)*(gamma^3*e9/6+gamma^2*delta*e8/2+gamma^2*e4*e7/2+gamma^2*e5*e6/2+gamma*delta^2*e7/2+gamma*delta*e4*e6+gamma*delta*e5^2/2+gamma*e4^2*e5/2+delta^3*e6/6+delta^2*e4*e5/2+delta*e4^3/6)+ M5th(c0)*(-gamma^4*e8/24-gamma^3*delta*e7/6-gamma^3*e4*e6/6-gamma^3*e5^2/12-gamma^2*delta^2*e6/4-gamma^2*delta*e4*e5/2-gamma^2*e4^3/12-gamma*delta^3*e5/6-gamma*delta^2*e4^2/4-delta^4*e4/24)- N'(c0)*e11 + N''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2)+ N3rd(c0)*(-gamma^2*e9/2-gamma*delta*e8-gamma*e4*e7-gamma*e5*e6-delta^2*e7/2-delta*e4*e6-delta*e5^2/2-e4^2*e5/2)+ N4th(c0)*(gamma^3*e8/6+gamma^2*delta*e7/2+gamma^2*e4*e6/2+gamma^2*e5^2/4+gamma*delta^2*e6/2+gamma*delta*e4*e5+gamma*e4^3/6+delta^3*e5/6+delta^2*e4^2/4)+ N5th(c0)*(-gamma^4*e7/24-gamma^3*delta*e6/6-gamma^3*e4*e5/6-gamma^2*delta^2*e5/4-gamma^2*delta*e4^2/4-gamma*delta^3*e4/6-delta^5/120)+ N6th(c0)*(gamma^5*e6/120+gamma^4*delta*e5/24+gamma^4*e4^2/48+gamma^3*delta^2*e4/12+gamma^2*delta^4/48)- P'(c0)*e10 + P''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6)+ P3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2-delta^2*e6/2-delta*e4*e5-e4^3/6)+ P4th(c0)*(gamma^3*e7/6+gamma^2*delta*e6/2+gamma^2*e4*e5/2+gamma*delta^2*e5/2+gamma*delta*e4^2/2+delta^3*e4/6)+ P5th(c0)*(-gamma^4*e6/24-gamma^3*delta*e5/6-gamma^3*e4^2/12-gamma^2*delta^2*e4/4-gamma*delta^4/24)+ P6th(c0)*(gamma^5*e5/120+gamma^4*delta*e4/24+gamma^3*delta^3/36)+ P7th(c0)*(-gamma^6*e4/720-gamma^5*delta^2/240) - Q'(c0)*e9 + Q''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)+ Q3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5-delta^2*e5/2-delta*e4^2/2)+ Q4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4+gamma*delta^2*e4/2+delta^4/24)+ Q5th(c0)*(-gamma^4*e5/24-gamma^3*delta*e4/6-gamma^2*delta^3/12)+ Q6th(c0)*(gamma^5*e4/120+gamma^4*delta^2/48) + Q7th(c0)*(-gamma^6*delta/720) + Q8th(c0)*(gamma^8/40320)- R'(c0)*e8 + R''(c0)*(gamma*e7+delta*e6+e4*e5)+ R3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)+ R4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6)+ R5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) + R6th(c0)*(gamma^5*delta/120) + R7th(c0)*(-gamma^7/5040)- S'(c0)*e7 + S''(c0)*(gamma*e6+delta*e5+e4^2/2) + S3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)+ S4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) + S5th(c0)*(-gamma^4*delta/24) + S6th(c0)*(gamma^6/720)- T'(c0)*e6 + T''(c0)*(gamma*e5+delta*e4) + T3rd(c0)*(-gamma^2*e4/2-gamma*delta^2/2)+ T4th(c0)*(gamma^3*delta/6) + T5th(c0)*(-gamma^5/120) - U'(c0)*e5 + U''(c0)*(gamma*e4+delta^2/2)+ U3rd(c0)*(-gamma^2*delta/2) + U4th(c0)*(gamma^4/24) - V'(c0)*e4 + V''(c0)*(gamma*delta)+ V3rd(c0)*(-gamma^3/6) - W'(c0)*delta + W''(c0)*(gamma^2/2) - X'(c0)*gamma + Y(c0))/G'(c0)
+       = 3848.58003624785041843764318671641037384077628594471739
+       = 3848.580036247850
+    K2775 recorded: e16 ~= +3848.58 (prec130 e16_j 4-point flat)
+
+(4m) closed-form e17:
+    Z(c0)    = 175.957787597767389783728637363332439461170194152518802
+    Y'(c0)   = -255.72393626708773036242515270935761170893757335901233   (= -Y_b(b0)/alpha, first alive)
+    X''(c0)  = 274.496887800168344989018633982752329435644180150862034   (= X_bb(b0)/alpha^2, first alive)
+    W3rd(c0) = -190.65071450319275698408855597532001328313591123894026   (= -W_bbb(b0)/alpha^3, first alive)
+    V4th(c0) = 49.3027223014426686188984465266169070645153325100768855   (= V_bbbb(b0)/alpha^4, first alive)
+    U5th(c0) = 42.7797830518974673485801415121462706450689913625315515   (= -U_bbbbb(b0)/alpha^5, first alive)
+    T6th(c0) = -44.132104158501684600869477582831394622454891415419780   (= T_bbbbbb(b0)/alpha^6, first alive)
+    S7th(c0) = 13.9653571527081158255018791389952885087623622698791838   (= -S_bbbbbbb(b0)/alpha^7, first alive)
+    R8th(c0) = -1.2085495928830222688743013272772532843363039032586000   (= R_bbbbbbbb(b0)/alpha^8, first alive)
+    -- R 8th derivative FIRST ALIVE (R is degree 9 in b; r <= min(9,8) = 8;
+    Q8th(c0) enters a SECOND time with d-multiset (1^7,2) (constant reused);
+    P8th(c0) = 0 identically (P is degree 7 in b; continues from n=15)
+    N7th(c0) = 0 identically (N is degree 6 in b; continues from n=13)
+e17 = (-H'(c0)*e16 + H''(c0)*(gamma*e15+delta*e14+e4*e13+e5*e12+e6*e11+e7*e10+e8*e9) - K'(c0)*e15+ K''(c0)*(gamma*e14+delta*e13+e4*e12+e5*e11+e6*e10+e7*e9+e8^2/2)+ K3rd(c0)*(-gamma^2*e13/2-gamma*delta*e12-gamma*e4*e11-gamma*e5*e10-gamma*e6*e9-gamma*e7*e8-delta^2*e11/2-delta*e4*e10-delta*e5*e9-delta*e6*e8-delta*e7^2/2-e4^2*e9/2-e4*e5*e8-e4*e6*e7-e5^2*e7/2-e5*e6^2/2)- L'(c0)*e14 + L''(c0)*(gamma*e13+delta*e12+e4*e11+e5*e10+e6*e9+e7*e8)+ L3rd(c0)*(-gamma^2*e12/2-gamma*delta*e11-gamma*e4*e10-gamma*e5*e9-gamma*e6*e8-gamma*e7^2/2-delta^2*e10/2-delta*e4*e9-delta*e5*e8-delta*e6*e7-e4^2*e8/2-e4*e5*e7-e4*e6^2/2-e5^2*e6/2)+ L4th(c0)*(gamma^3*e11/6+gamma^2*delta*e10/2+gamma^2*e4*e9/2+gamma^2*e5*e8/2+gamma^2*e6*e7/2+gamma*delta^2*e9/2+gamma*delta*e4*e8+gamma*delta*e5*e7+gamma*delta*e6^2/2+gamma*e4^2*e7/2+gamma*e4*e5*e6+gamma*e5^3/6+delta^3*e8/6+delta^2*e4*e7/2+delta^2*e5*e6/2+delta*e4^2*e6/2+delta*e4*e5^2/2+e4^3*e5/6)- M'(c0)*e13 + M''(c0)*(gamma*e12+delta*e11+e4*e10+e5*e9+e6*e8+e7^2/2)+ M3rd(c0)*(-gamma^2*e11/2-gamma*delta*e10-gamma*e4*e9-gamma*e5*e8-gamma*e6*e7-delta^2*e9/2-delta*e4*e8-delta*e5*e7-delta*e6^2/2-e4^2*e7/2-e4*e5*e6-e5^3/6)+ M4th(c0)*(gamma^3*e10/6+gamma^2*delta*e9/2+gamma^2*e4*e8/2+gamma^2*e5*e7/2+gamma^2*e6^2/4+gamma*delta^2*e8/2+gamma*delta*e4*e7+gamma*delta*e5*e6+gamma*e4^2*e6/2+gamma*e4*e5^2/2+delta^3*e7/6+delta^2*e4*e6/2+delta^2*e5^2/4+delta*e4^2*e5/2+e4^4/24)+ M5th(c0)*(-gamma^4*e9/24-gamma^3*delta*e8/6-gamma^3*e4*e7/6-gamma^3*e5*e6/6-gamma^2*delta^2*e7/4-gamma^2*delta*e4*e6/2-gamma^2*delta*e5^2/4-gamma^2*e4^2*e5/4-gamma*delta^3*e6/6-gamma*delta^2*e4*e5/2-gamma*delta*e4^3/6-delta^4*e5/24-delta^3*e4^2/12)- N'(c0)*e12 + N''(c0)*(gamma*e11+delta*e10+e4*e9+e5*e8+e6*e7)+ N3rd(c0)*(-gamma^2*e10/2-gamma*delta*e9-gamma*e4*e8-gamma*e5*e7-gamma*e6^2/2-delta^2*e8/2-delta*e4*e7-delta*e5*e6-e4^2*e6/2-e4*e5^2/2)+ N4th(c0)*(gamma^3*e9/6+gamma^2*delta*e8/2+gamma^2*e4*e7/2+gamma^2*e5*e6/2+gamma*delta^2*e7/2+gamma*delta*e4*e6+gamma*delta*e5^2/2+gamma*e4^2*e5/2+delta^3*e6/6+delta^2*e4*e5/2+delta*e4^3/6)+ N5th(c0)*(-gamma^4*e8/24-gamma^3*delta*e7/6-gamma^3*e4*e6/6-gamma^3*e5^2/12-gamma^2*delta^2*e6/4-gamma^2*delta*e4*e5/2-gamma^2*e4^3/12-gamma*delta^3*e5/6-gamma*delta^2*e4^2/4-delta^4*e4/24)+ N6th(c0)*(gamma^5*e7/120+gamma^4*delta*e6/24+gamma^4*e4*e5/24+gamma^3*delta^2*e5/12+gamma^3*delta*e4^2/12+gamma^2*delta^3*e4/12+gamma*delta^5/120)- P'(c0)*e11 + P''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2)+ P3rd(c0)*(-gamma^2*e9/2-gamma*delta*e8-gamma*e4*e7-gamma*e5*e6-delta^2*e7/2-delta*e4*e6-delta*e5^2/2-e4^2*e5/2)+ P4th(c0)*(gamma^3*e8/6+gamma^2*delta*e7/2+gamma^2*e4*e6/2+gamma^2*e5^2/4+gamma*delta^2*e6/2+gamma*delta*e4*e5+gamma*e4^3/6+delta^3*e5/6+delta^2*e4^2/4)+ P5th(c0)*(-gamma^4*e7/24-gamma^3*delta*e6/6-gamma^3*e4*e5/6-gamma^2*delta^2*e5/4-gamma^2*delta*e4^2/4-gamma*delta^3*e4/6-delta^5/120)+ P6th(c0)*(gamma^5*e6/120+gamma^4*delta*e5/24+gamma^4*e4^2/48+gamma^3*delta^2*e4/12+gamma^2*delta^4/48)+ P7th(c0)*(-gamma^6*e5/720-gamma^5*delta*e4/120-gamma^4*delta^3/144) - Q'(c0)*e10+ Q''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6)+ Q3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2-delta^2*e6/2-delta*e4*e5-e4^3/6)+ Q4th(c0)*(gamma^3*e7/6+gamma^2*delta*e6/2+gamma^2*e4*e5/2+gamma*delta^2*e5/2+gamma*delta*e4^2/2+delta^3*e4/6)+ Q5th(c0)*(-gamma^4*e6/24-gamma^3*delta*e5/6-gamma^3*e4^2/12-gamma^2*delta^2*e4/4-gamma*delta^4/24)+ Q6th(c0)*(gamma^5*e5/120+gamma^4*delta*e4/24+gamma^3*delta^3/36)+ Q7th(c0)*(-gamma^6*e4/720-gamma^5*delta^2/240) + Q8th(c0)*(gamma^7*delta/5040) - R'(c0)*e9+ R''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)+ R3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5-delta^2*e5/2-delta*e4^2/2)+ R4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4+gamma*delta^2*e4/2+delta^4/24)+ R5th(c0)*(-gamma^4*e5/24-gamma^3*delta*e4/6-gamma^2*delta^3/12)+ R6th(c0)*(gamma^5*e4/120+gamma^4*delta^2/48) + R7th(c0)*(-gamma^6*delta/720) + R8th(c0)*(gamma^8/40320)- S'(c0)*e8 + S''(c0)*(gamma*e7+delta*e6+e4*e5)+ S3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)+ S4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6)+ S5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) + S6th(c0)*(gamma^5*delta/120) + S7th(c0)*(-gamma^7/5040)- T'(c0)*e7 + T''(c0)*(gamma*e6+delta*e5+e4^2/2) + T3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)+ T4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) + T5th(c0)*(-gamma^4*delta/24) + T6th(c0)*(gamma^6/720)- U'(c0)*e6 + U''(c0)*(gamma*e5+delta*e4) + U3rd(c0)*(-gamma^2*e4/2-gamma*delta^2/2)+ U4th(c0)*(gamma^3*delta/6) + U5th(c0)*(-gamma^5/120) - V'(c0)*e5 + V''(c0)*(gamma*e4+delta^2/2)+ V3rd(c0)*(-gamma^2*delta/2) + V4th(c0)*(gamma^4/24) - W'(c0)*e4 + W''(c0)*(gamma*delta)+ W3rd(c0)*(-gamma^3/6) - X'(c0)*delta + X''(c0)*(gamma^2/2) - Y'(c0)*gamma + Z(c0))/G'(c0)
+       = -7873.9603652101009731537661135035012597510139512746425
+       = -7873.960365210101
+    K2776 recorded: e17 ~= -7873.96 (prec130 e17_j 3-point flat)
+
+(4n) closed-form e18:
+    J(c0)    = -255.87481778699913400554946554508196363968728161257399
+    Z'(c0)   = 405.946926550157950665365844861767855622490323282231230   (= -Z_b(b0)/alpha, first alive)
+    Y''(c0)  = -489.11694658074113877394347578192884756816062063114016   (= Y_bb(b0)/alpha^2, first alive)
+    X3rd(c0) = 406.616693790605166275103211241368006276703271412255220   (= -X_bbb(b0)/alpha^3, first alive)
+    W4th(c0) = -175.12900401090959238002858380519690343151900252882620   (= W_bbbb(b0)/alpha^4, first alive)
+    V5th(c0) = -38.038632724447314259268229736555671146946728091675081   (= -V_bbbbb(b0)/alpha^5, first alive)
+    U6th(c0) = 94.6460863110944853863287788575255079915036427377672539   (= U_bbbbbb(b0)/alpha^6, first alive)
+    T7th(c0) = -45.908372895875155649390486880304743207318155144266898   (= -T_bbbbbbb(b0)/alpha^7, first alive)
+    S8th(c0) = 7.58119651556507731372524684794398859321887176355070494   (= S_bbbbbbbb(b0)/alpha^8, first alive)
+    R9th(c0) = -0.2007161063432430791833693358562139280701531410736950   (= -R_bbbbbbbbb(b0)/alpha^9, first alive)
+    -- R 9th derivative FIRST ALIVE (R is degree 9 in b; r <= min(9,9) = 9:
+    the R TOP derivative enters, and n=18 is the LAST order at which
+    any new R-derivative can appear (r <= min(9, n-9) needs n >= 18)
+    Q8th(c0) enters a THIRD time with d-multisets (1^7,3),(1^6,2^2)
+    (constant reused); P8th(c0) = 0 identically (P deg 7; from n=15)
+    N7th(c0) = 0 identically (N is degree 6 in b; continues from n=13)
+e18 = (-H'(c0)*e17 + H''(c0)*(gamma*e16+delta*e15+e4*e14+e5*e13+e6*e12+e7*e11+e8*e10+e9^2/2) - K'(c0)*e16+ K''(c0)*(gamma*e15+delta*e14+e4*e13+e5*e12+e6*e11+e7*e10+e8*e9)+ K3rd(c0)*(-gamma^2*e14/2-gamma*delta*e13-gamma*e4*e12-gamma*e5*e11-gamma*e6*e10-gamma*e7*e9-gamma*e8^2/2-delta^2*e12/2-delta*e4*e11-delta*e5*e10-delta*e6*e9-delta*e7*e8-e4^2*e10/2-e4*e5*e9-e4*e6*e8-e4*e7^2/2-e5^2*e8/2-e5*e6*e7-e6^3/6)- L'(c0)*e15 + L''(c0)*(gamma*e14+delta*e13+e4*e12+e5*e11+e6*e10+e7*e9+e8^2/2)+ L3rd(c0)*(-gamma^2*e13/2-gamma*delta*e12-gamma*e4*e11-gamma*e5*e10-gamma*e6*e9-gamma*e7*e8-delta^2*e11/2-delta*e4*e10-delta*e5*e9-delta*e6*e8-delta*e7^2/2-e4^2*e9/2-e4*e5*e8-e4*e6*e7-e5^2*e7/2-e5*e6^2/2)+ L4th(c0)*(gamma^3*e12/6+gamma^2*delta*e11/2+gamma^2*e4*e10/2+gamma^2*e5*e9/2+gamma^2*e6*e8/2+gamma^2*e7^2/4+gamma*delta^2*e10/2+gamma*delta*e4*e9+gamma*delta*e5*e8+gamma*delta*e6*e7+gamma*e4^2*e8/2+gamma*e4*e5*e7+gamma*e4*e6^2/2+gamma*e5^2*e6/2+delta^3*e9/6+delta^2*e4*e8/2+delta^2*e5*e7/2+delta^2*e6^2/4+delta*e4^2*e7/2+delta*e4*e5*e6+delta*e5^3/6+e4^3*e6/6+e4^2*e5^2/4)- M'(c0)*e14 + M''(c0)*(gamma*e13+delta*e12+e4*e11+e5*e10+e6*e9+e7*e8)+ M3rd(c0)*(-gamma^2*e12/2-gamma*delta*e11-gamma*e4*e10-gamma*e5*e9-gamma*e6*e8-gamma*e7^2/2-delta^2*e10/2-delta*e4*e9-delta*e5*e8-delta*e6*e7-e4^2*e8/2-e4*e5*e7-e4*e6^2/2-e5^2*e6/2)+ M4th(c0)*(gamma^3*e11/6+gamma^2*delta*e10/2+gamma^2*e4*e9/2+gamma^2*e5*e8/2+gamma^2*e6*e7/2+gamma*delta^2*e9/2+gamma*delta*e4*e8+gamma*delta*e5*e7+gamma*delta*e6^2/2+gamma*e4^2*e7/2+gamma*e4*e5*e6+gamma*e5^3/6+delta^3*e8/6+delta^2*e4*e7/2+delta^2*e5*e6/2+delta*e4^2*e6/2+delta*e4*e5^2/2+e4^3*e5/6)+ M5th(c0)*(-gamma^4*e10/24-gamma^3*delta*e9/6-gamma^3*e4*e8/6-gamma^3*e5*e7/6-gamma^3*e6^2/12-gamma^2*delta^2*e8/4-gamma^2*delta*e4*e7/2-gamma^2*delta*e5*e6/2-gamma^2*e4^2*e6/4-gamma^2*e4*e5^2/4-gamma*delta^3*e7/6-gamma*delta^2*e4*e6/2-gamma*delta^2*e5^2/4-gamma*delta*e4^2*e5/2-gamma*e4^4/24-delta^4*e6/24-delta^3*e4*e5/6-delta^2*e4^3/12)- N'(c0)*e13 + N''(c0)*(gamma*e12+delta*e11+e4*e10+e5*e9+e6*e8+e7^2/2)+ N3rd(c0)*(-gamma^2*e11/2-gamma*delta*e10-gamma*e4*e9-gamma*e5*e8-gamma*e6*e7-delta^2*e9/2-delta*e4*e8-delta*e5*e7-delta*e6^2/2-e4^2*e7/2-e4*e5*e6-e5^3/6)+ N4th(c0)*(gamma^3*e10/6+gamma^2*delta*e9/2+gamma^2*e4*e8/2+gamma^2*e5*e7/2+gamma^2*e6^2/4+gamma*delta^2*e8/2+gamma*delta*e4*e7+gamma*delta*e5*e6+gamma*e4^2*e6/2+gamma*e4*e5^2/2+delta^3*e7/6+delta^2*e4*e6/2+delta^2*e5^2/4+delta*e4^2*e5/2+e4^4/24)+ N5th(c0)*(-gamma^4*e9/24-gamma^3*delta*e8/6-gamma^3*e4*e7/6-gamma^3*e5*e6/6-gamma^2*delta^2*e7/4-gamma^2*delta*e4*e6/2-gamma^2*delta*e5^2/4-gamma^2*e4^2*e5/4-gamma*delta^3*e6/6-gamma*delta^2*e4*e5/2-gamma*delta*e4^3/6-delta^4*e5/24-delta^3*e4^2/12)+ N6th(c0)*(gamma^5*e8/120+gamma^4*delta*e7/24+gamma^4*e4*e6/24+gamma^4*e5^2/48+gamma^3*delta^2*e6/12+gamma^3*delta*e4*e5/6+gamma^3*e4^3/36+gamma^2*delta^3*e5/12+gamma^2*delta^2*e4^2/8+gamma*delta^4*e4/24+delta^6/720)- P'(c0)*e12 + P''(c0)*(gamma*e11+delta*e10+e4*e9+e5*e8+e6*e7)+ P3rd(c0)*(-gamma^2*e10/2-gamma*delta*e9-gamma*e4*e8-gamma*e5*e7-gamma*e6^2/2-delta^2*e8/2-delta*e4*e7-delta*e5*e6-e4^2*e6/2-e4*e5^2/2)+ P4th(c0)*(gamma^3*e9/6+gamma^2*delta*e8/2+gamma^2*e4*e7/2+gamma^2*e5*e6/2+gamma*delta^2*e7/2+gamma*delta*e4*e6+gamma*delta*e5^2/2+gamma*e4^2*e5/2+delta^3*e6/6+delta^2*e4*e5/2+delta*e4^3/6)+ P5th(c0)*(-gamma^4*e8/24-gamma^3*delta*e7/6-gamma^3*e4*e6/6-gamma^3*e5^2/12-gamma^2*delta^2*e6/4-gamma^2*delta*e4*e5/2-gamma^2*e4^3/12-gamma*delta^3*e5/6-gamma*delta^2*e4^2/4-delta^4*e4/24)+ P6th(c0)*(gamma^5*e7/120+gamma^4*delta*e6/24+gamma^4*e4*e5/24+gamma^3*delta^2*e5/12+gamma^3*delta*e4^2/12+gamma^2*delta^3*e4/12+gamma*delta^5/120)+ P7th(c0)*(-gamma^6*e6/720-gamma^5*delta*e5/120-gamma^5*e4^2/240-gamma^4*delta^2*e4/48-gamma^3*delta^4/144)- Q'(c0)*e11 + Q''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2)+ Q3rd(c0)*(-gamma^2*e9/2-gamma*delta*e8-gamma*e4*e7-gamma*e5*e6-delta^2*e7/2-delta*e4*e6-delta*e5^2/2-e4^2*e5/2)+ Q4th(c0)*(gamma^3*e8/6+gamma^2*delta*e7/2+gamma^2*e4*e6/2+gamma^2*e5^2/4+gamma*delta^2*e6/2+gamma*delta*e4*e5+gamma*e4^3/6+delta^3*e5/6+delta^2*e4^2/4)+ Q5th(c0)*(-gamma^4*e7/24-gamma^3*delta*e6/6-gamma^3*e4*e5/6-gamma^2*delta^2*e5/4-gamma^2*delta*e4^2/4-gamma*delta^3*e4/6-delta^5/120)+ Q6th(c0)*(gamma^5*e6/120+gamma^4*delta*e5/24+gamma^4*e4^2/48+gamma^3*delta^2*e4/12+gamma^2*delta^4/48)+ Q7th(c0)*(-gamma^6*e5/720-gamma^5*delta*e4/120-gamma^4*delta^3/144)+ Q8th(c0)*(gamma^7*e4/5040+gamma^6*delta^2/1440) - R'(c0)*e10 + R''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6)+ R3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2-delta^2*e6/2-delta*e4*e5-e4^3/6)+ R4th(c0)*(gamma^3*e7/6+gamma^2*delta*e6/2+gamma^2*e4*e5/2+gamma*delta^2*e5/2+gamma*delta*e4^2/2+delta^3*e4/6)+ R5th(c0)*(-gamma^4*e6/24-gamma^3*delta*e5/6-gamma^3*e4^2/12-gamma^2*delta^2*e4/4-gamma*delta^4/24)+ R6th(c0)*(gamma^5*e5/120+gamma^4*delta*e4/24+gamma^3*delta^3/36)+ R7th(c0)*(-gamma^6*e4/720-gamma^5*delta^2/240) + R8th(c0)*(gamma^7*delta/5040)+ R9th(c0)*(-gamma^9/362880) - S'(c0)*e9 + S''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)+ S3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5-delta^2*e5/2-delta*e4^2/2)+ S4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4+gamma*delta^2*e4/2+delta^4/24)+ S5th(c0)*(-gamma^4*e5/24-gamma^3*delta*e4/6-gamma^2*delta^3/12)+ S6th(c0)*(gamma^5*e4/120+gamma^4*delta^2/48) + S7th(c0)*(-gamma^6*delta/720) + S8th(c0)*(gamma^8/40320)- T'(c0)*e8 + T''(c0)*(gamma*e7+delta*e6+e4*e5)+ T3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)+ T4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6)+ T5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) + T6th(c0)*(gamma^5*delta/120) + T7th(c0)*(-gamma^7/5040)- U'(c0)*e7 + U''(c0)*(gamma*e6+delta*e5+e4^2/2) + U3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)+ U4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) + U5th(c0)*(-gamma^4*delta/24) + U6th(c0)*(gamma^6/720)- V'(c0)*e6 + V''(c0)*(gamma*e5+delta*e4) + V3rd(c0)*(-gamma^2*e4/2-gamma*delta^2/2)+ V4th(c0)*(gamma^3*delta/6) + V5th(c0)*(-gamma^5/120) - W'(c0)*e5 + W''(c0)*(gamma*e4+delta^2/2)+ W3rd(c0)*(-gamma^2*delta/2) + W4th(c0)*(gamma^4/24) - X'(c0)*e4 + X''(c0)*(gamma*delta)+ X3rd(c0)*(-gamma^3/6) - Y'(c0)*delta + Y''(c0)*(gamma^2/2) - Z'(c0)*gamma + J(c0))/G'(c0)
+       = 16197.6277802499517237014378115241202135124721074957538
+       = 16197.627780249952
+    K2777 recorded: e18 ~= +16197.6 (prec130 e18_j 3-point flat)
+
+(4o) closed-form e19:
+    E(c0)    = 369.125963494418373088282326176940274547395519894027775
+    J'(c0)   = -635.79351729074987116833324748305885348348520687591381   (= -J_b(b0)/alpha, first alive)
+    Z''(c0)  = 850.425422589218755936886964014462968976087164336115387   (= Z_bb(b0)/alpha^2, first alive)
+    Y3rd(c0) = -821.71573328683073631969390292512728317534246791783721   (= -Y_bbb(b0)/alpha^3, first alive)
+    X4th(c0) = 481.053664953009886600866722787981495255896609992328738   (= X_bbbb(b0)/alpha^4, first alive)
+    W5th(c0) = -45.089229416548219366342896516796811768700363754828640   (= -W_bbbbb(b0)/alpha^5, first alive)
+    V6th(c0) = -170.82811047968701173052571917105414700765077872339021   (= V_bbbbbb(b0)/alpha^6, first alive)
+    U7th(c0) = 127.554075932599234512774343836410852039614681953109935   (= -U_bbbbbbb(b0)/alpha^7, first alive)
+    T8th(c0) = -34.281717848946881231402154177160744442900944644228412   (= T_bbbbbbbb(b0)/alpha^8, first alive)
+    S9th(c0) = 2.56863983578390992267995495868026916988919237969362181   (= -S_bbbbbbbbb(b0)/alpha^9, first alive)
+    -- S 9th derivative FIRST ALIVE (S is degree 10 in b; r <= min(10,9) = 9)
+    R9th(c0) enters a SECOND time with d-multiset (1^8,2) (constant
+    reused from n=18; no new R-derivative ever appears -- the R TOP
+    derivative entered at n=18)
+    Q8th(c0) enters a FOURTH time with d-multisets (1^7,4),(1^6,2,3),(1^5,2^3)
+    (constant reused); P8th(c0) = 0 identically (P deg 7; from n=15)
+    N7th(c0) = 0 identically (N is degree 6 in b; continues from n=13)
+e19 = (-H'(c0)*e18 + H''(c0)*(gamma*e17+delta*e16+e4*e15+e5*e14+e6*e13+e7*e12+e8*e11+e9*e10) - K'(c0)*e17+ K''(c0)*(gamma*e16+delta*e15+e4*e14+e5*e13+e6*e12+e7*e11+e8*e10+e9^2/2)+ K3rd(c0)*(-gamma^2*e15/2-gamma*delta*e14-gamma*e4*e13-gamma*e5*e12-gamma*e6*e11-gamma*e7*e10-gamma*e8*e9-delta^2*e13/2-delta*e4*e12-delta*e5*e11-delta*e6*e10-delta*e7*e9-delta*e8^2/2-e4^2*e11/2-e4*e5*e10-e4*e6*e9-e4*e7*e8-e5^2*e9/2-e5*e6*e8-e5*e7^2/2-e6^2*e7/2)- L'(c0)*e16 + L''(c0)*(gamma*e15+delta*e14+e4*e13+e5*e12+e6*e11+e7*e10+e8*e9)+ L3rd(c0)*(-gamma^2*e14/2-gamma*delta*e13-gamma*e4*e12-gamma*e5*e11-gamma*e6*e10-gamma*e7*e9-gamma*e8^2/2-delta^2*e12/2-delta*e4*e11-delta*e5*e10-delta*e6*e9-delta*e7*e8-e4^2*e10/2-e4*e5*e9-e4*e6*e8-e4*e7^2/2-e5^2*e8/2-e5*e6*e7-e6^3/6)+ L4th(c0)*(gamma^3*e13/6+gamma^2*delta*e12/2+gamma^2*e4*e11/2+gamma^2*e5*e10/2+gamma^2*e6*e9/2+gamma^2*e7*e8/2+gamma*delta^2*e11/2+gamma*delta*e4*e10+gamma*delta*e5*e9+gamma*delta*e6*e8+gamma*delta*e7^2/2+gamma*e4^2*e9/2+gamma*e4*e5*e8+gamma*e4*e6*e7+gamma*e5^2*e7/2+gamma*e5*e6^2/2+delta^3*e10/6+delta^2*e4*e9/2+delta^2*e5*e8/2+delta^2*e6*e7/2+delta*e4^2*e8/2+delta*e4*e5*e7+delta*e4*e6^2/2+delta*e5^2*e6/2+e4^3*e7/6+e4^2*e5*e6/2+e4*e5^3/6)- M'(c0)*e15 + M''(c0)*(gamma*e14+delta*e13+e4*e12+e5*e11+e6*e10+e7*e9+e8^2/2)+ M3rd(c0)*(-gamma^2*e13/2-gamma*delta*e12-gamma*e4*e11-gamma*e5*e10-gamma*e6*e9-gamma*e7*e8-delta^2*e11/2-delta*e4*e10-delta*e5*e9-delta*e6*e8-delta*e7^2/2-e4^2*e9/2-e4*e5*e8-e4*e6*e7-e5^2*e7/2-e5*e6^2/2)+ M4th(c0)*(gamma^3*e12/6+gamma^2*delta*e11/2+gamma^2*e4*e10/2+gamma^2*e5*e9/2+gamma^2*e6*e8/2+gamma^2*e7^2/4+gamma*delta^2*e10/2+gamma*delta*e4*e9+gamma*delta*e5*e8+gamma*delta*e6*e7+gamma*e4^2*e8/2+gamma*e4*e5*e7+gamma*e4*e6^2/2+gamma*e5^2*e6/2+delta^3*e9/6+delta^2*e4*e8/2+delta^2*e5*e7/2+delta^2*e6^2/4+delta*e4^2*e7/2+delta*e4*e5*e6+delta*e5^3/6+e4^3*e6/6+e4^2*e5^2/4)+ M5th(c0)*(-gamma^4*e11/24-gamma^3*delta*e10/6-gamma^3*e4*e9/6-gamma^3*e5*e8/6-gamma^3*e6*e7/6-gamma^2*delta^2*e9/4-gamma^2*delta*e4*e8/2-gamma^2*delta*e5*e7/2-gamma^2*delta*e6^2/4-gamma^2*e4^2*e7/4-gamma^2*e4*e5*e6/2-gamma^2*e5^3/12-gamma*delta^3*e8/6-gamma*delta^2*e4*e7/2-gamma*delta^2*e5*e6/2-gamma*delta*e4^2*e6/2-gamma*delta*e4*e5^2/2-gamma*e4^3*e5/6-delta^4*e7/24-delta^3*e4*e6/6-delta^3*e5^2/12-delta^2*e4^2*e5/4-delta*e4^4/24)- N'(c0)*e14 + N''(c0)*(gamma*e13+delta*e12+e4*e11+e5*e10+e6*e9+e7*e8)+ N3rd(c0)*(-gamma^2*e12/2-gamma*delta*e11-gamma*e4*e10-gamma*e5*e9-gamma*e6*e8-gamma*e7^2/2-delta^2*e10/2-delta*e4*e9-delta*e5*e8-delta*e6*e7-e4^2*e8/2-e4*e5*e7-e4*e6^2/2-e5^2*e6/2)+ N4th(c0)*(gamma^3*e11/6+gamma^2*delta*e10/2+gamma^2*e4*e9/2+gamma^2*e5*e8/2+gamma^2*e6*e7/2+gamma*delta^2*e9/2+gamma*delta*e4*e8+gamma*delta*e5*e7+gamma*delta*e6^2/2+gamma*e4^2*e7/2+gamma*e4*e5*e6+gamma*e5^3/6+delta^3*e8/6+delta^2*e4*e7/2+delta^2*e5*e6/2+delta*e4^2*e6/2+delta*e4*e5^2/2+e4^3*e5/6)+ N5th(c0)*(-gamma^4*e10/24-gamma^3*delta*e9/6-gamma^3*e4*e8/6-gamma^3*e5*e7/6-gamma^3*e6^2/12-gamma^2*delta^2*e8/4-gamma^2*delta*e4*e7/2-gamma^2*delta*e5*e6/2-gamma^2*e4^2*e6/4-gamma^2*e4*e5^2/4-gamma*delta^3*e7/6-gamma*delta^2*e4*e6/2-gamma*delta^2*e5^2/4-gamma*delta*e4^2*e5/2-gamma*e4^4/24-delta^4*e6/24-delta^3*e4*e5/6-delta^2*e4^3/12)+ N6th(c0)*(gamma^5*e9/120+gamma^4*delta*e8/24+gamma^4*e4*e7/24+gamma^4*e5*e6/24+gamma^3*delta^2*e7/12+gamma^3*delta*e4*e6/6+gamma^3*delta*e5^2/12+gamma^3*e4^2*e5/12+gamma^2*delta^3*e6/12+gamma^2*delta^2*e4*e5/4+gamma^2*delta*e4^3/12+gamma*delta^4*e5/24+gamma*delta^3*e4^2/12+delta^5*e4/120)- P'(c0)*e13 + P''(c0)*(gamma*e12+delta*e11+e4*e10+e5*e9+e6*e8+e7^2/2)+ P3rd(c0)*(-gamma^2*e11/2-gamma*delta*e10-gamma*e4*e9-gamma*e5*e8-gamma*e6*e7-delta^2*e9/2-delta*e4*e8-delta*e5*e7-delta*e6^2/2-e4^2*e7/2-e4*e5*e6-e5^3/6)+ P4th(c0)*(gamma^3*e10/6+gamma^2*delta*e9/2+gamma^2*e4*e8/2+gamma^2*e5*e7/2+gamma^2*e6^2/4+gamma*delta^2*e8/2+gamma*delta*e4*e7+gamma*delta*e5*e6+gamma*e4^2*e6/2+gamma*e4*e5^2/2+delta^3*e7/6+delta^2*e4*e6/2+delta^2*e5^2/4+delta*e4^2*e5/2+e4^4/24)+ P5th(c0)*(-gamma^4*e9/24-gamma^3*delta*e8/6-gamma^3*e4*e7/6-gamma^3*e5*e6/6-gamma^2*delta^2*e7/4-gamma^2*delta*e4*e6/2-gamma^2*delta*e5^2/4-gamma^2*e4^2*e5/4-gamma*delta^3*e6/6-gamma*delta^2*e4*e5/2-gamma*delta*e4^3/6-delta^4*e5/24-delta^3*e4^2/12)+ P6th(c0)*(gamma^5*e8/120+gamma^4*delta*e7/24+gamma^4*e4*e6/24+gamma^4*e5^2/48+gamma^3*delta^2*e6/12+gamma^3*delta*e4*e5/6+gamma^3*e4^3/36+gamma^2*delta^3*e5/12+gamma^2*delta^2*e4^2/8+gamma*delta^4*e4/24+delta^6/720)+ P7th(c0)*(-gamma^6*e7/720-gamma^5*delta*e6/120-gamma^5*e4*e5/120-gamma^4*delta^2*e5/48-gamma^4*delta*e4^2/48-gamma^3*delta^3*e4/36-gamma^2*delta^5/240)- Q'(c0)*e12 + Q''(c0)*(gamma*e11+delta*e10+e4*e9+e5*e8+e6*e7)+ Q3rd(c0)*(-gamma^2*e10/2-gamma*delta*e9-gamma*e4*e8-gamma*e5*e7-gamma*e6^2/2-delta^2*e8/2-delta*e4*e7-delta*e5*e6-e4^2*e6/2-e4*e5^2/2)+ Q4th(c0)*(gamma^3*e9/6+gamma^2*delta*e8/2+gamma^2*e4*e7/2+gamma^2*e5*e6/2+gamma*delta^2*e7/2+gamma*delta*e4*e6+gamma*delta*e5^2/2+gamma*e4^2*e5/2+delta^3*e6/6+delta^2*e4*e5/2+delta*e4^3/6)+ Q5th(c0)*(-gamma^4*e8/24-gamma^3*delta*e7/6-gamma^3*e4*e6/6-gamma^3*e5^2/12-gamma^2*delta^2*e6/4-gamma^2*delta*e4*e5/2-gamma^2*e4^3/12-gamma*delta^3*e5/6-gamma*delta^2*e4^2/4-delta^4*e4/24)+ Q6th(c0)*(gamma^5*e7/120+gamma^4*delta*e6/24+gamma^4*e4*e5/24+gamma^3*delta^2*e5/12+gamma^3*delta*e4^2/12+gamma^2*delta^3*e4/12+gamma*delta^5/120)+ Q7th(c0)*(-gamma^6*e6/720-gamma^5*delta*e5/120-gamma^5*e4^2/240-gamma^4*delta^2*e4/48-gamma^3*delta^4/144)+ Q8th(c0)*(gamma^7*e5/5040+gamma^6*delta*e4/720+gamma^5*delta^3/720) - R'(c0)*e11+ R''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2)+ R3rd(c0)*(-gamma^2*e9/2-gamma*delta*e8-gamma*e4*e7-gamma*e5*e6-delta^2*e7/2-delta*e4*e6-delta*e5^2/2-e4^2*e5/2)+ R4th(c0)*(gamma^3*e8/6+gamma^2*delta*e7/2+gamma^2*e4*e6/2+gamma^2*e5^2/4+gamma*delta^2*e6/2+gamma*delta*e4*e5+gamma*e4^3/6+delta^3*e5/6+delta^2*e4^2/4)+ R5th(c0)*(-gamma^4*e7/24-gamma^3*delta*e6/6-gamma^3*e4*e5/6-gamma^2*delta^2*e5/4-gamma^2*delta*e4^2/4-gamma*delta^3*e4/6-delta^5/120)+ R6th(c0)*(gamma^5*e6/120+gamma^4*delta*e5/24+gamma^4*e4^2/48+gamma^3*delta^2*e4/12+gamma^2*delta^4/48)+ R7th(c0)*(-gamma^6*e5/720-gamma^5*delta*e4/120-gamma^4*delta^3/144)+ R8th(c0)*(gamma^7*e4/5040+gamma^6*delta^2/1440) + R9th(c0)*(-gamma^8*delta/40320) - S'(c0)*e10+ S''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6)+ S3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2-delta^2*e6/2-delta*e4*e5-e4^3/6)+ S4th(c0)*(gamma^3*e7/6+gamma^2*delta*e6/2+gamma^2*e4*e5/2+gamma*delta^2*e5/2+gamma*delta*e4^2/2+delta^3*e4/6)+ S5th(c0)*(-gamma^4*e6/24-gamma^3*delta*e5/6-gamma^3*e4^2/12-gamma^2*delta^2*e4/4-gamma*delta^4/24)+ S6th(c0)*(gamma^5*e5/120+gamma^4*delta*e4/24+gamma^3*delta^3/36)+ S7th(c0)*(-gamma^6*e4/720-gamma^5*delta^2/240) + S8th(c0)*(gamma^7*delta/5040)+ S9th(c0)*(-gamma^9/362880) - T'(c0)*e9 + T''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)+ T3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5-delta^2*e5/2-delta*e4^2/2)+ T4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4+gamma*delta^2*e4/2+delta^4/24)+ T5th(c0)*(-gamma^4*e5/24-gamma^3*delta*e4/6-gamma^2*delta^3/12)+ T6th(c0)*(gamma^5*e4/120+gamma^4*delta^2/48) + T7th(c0)*(-gamma^6*delta/720) + T8th(c0)*(gamma^8/40320)- U'(c0)*e8 + U''(c0)*(gamma*e7+delta*e6+e4*e5)+ U3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)+ U4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6)+ U5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) + U6th(c0)*(gamma^5*delta/120) + U7th(c0)*(-gamma^7/5040)- V'(c0)*e7 + V''(c0)*(gamma*e6+delta*e5+e4^2/2) + V3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)+ V4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) + V5th(c0)*(-gamma^4*delta/24) + V6th(c0)*(gamma^6/720)- W'(c0)*e6 + W''(c0)*(gamma*e5+delta*e4) + W3rd(c0)*(-gamma^2*e4/2-gamma*delta^2/2)+ W4th(c0)*(gamma^3*delta/6) + W5th(c0)*(-gamma^5/120) - X'(c0)*e5 + X''(c0)*(gamma*e4+delta^2/2)+ X3rd(c0)*(-gamma^2*delta/2) + X4th(c0)*(gamma^4/24) - Y'(c0)*e4 + Y''(c0)*(gamma*delta)+ Y3rd(c0)*(-gamma^3/6) - Z'(c0)*delta + Z''(c0)*(gamma^2/2) - J'(c0)*gamma + E(c0))/G'(c0)
+       = -33482.843191101836121835812009608363406647729763475365
+       = -33482.843191101834
+    K2788 recorded: e19 ~= -33483 (prec130 e19_j 3-point trend)
+    K2789 3rd independent estimate: -33482.85 (D-corrected C18 inversion)
+
+(4p) closed-form e20:
+    EA(c0)   = -528.16803746505713162075047441225615594545455016389970   (new letter, position 20, degree-20 poly)
+    E'(c0)   = 983.326013214249859428719676508903485271635922875507663   (= -E_b(b0)/alpha, first alive)
+    J''(c0)  = -1447.5805124307989064529043701093444878266258504228530   (= J_bb(b0)/alpha^2, first alive)
+    Z3rd(c0) = 1593.22484833147635517320988105895847066823060244950555   (= -Z_bbb(b0)/alpha^3, first alive)
+    Y4th(c0) = -1164.5389328129619344796840741484317970002310874407546   (= Y_bbbb(b0)/alpha^4, first alive)
+    X5th(c0) = 360.021148946161403751152403007928171455379878600691211   (= -X_bbbbb(b0)/alpha^5, first alive)
+    W6th(c0) = 234.263794132000446911722986838111850262659448571503675   (= W_bbbbbb(b0)/alpha^6, first alive)
+    V7th(c0) = -305.01145419523458310427938499963410399924198389104635   (= -V_bbbbbbb(b0)/alpha^7, first alive)
+    U8th(c0) = 123.978250963184034283868219952024752001135367988625214   (= U_bbbbbbbb(b0)/alpha^8, first alive)
+    T9th(c0) = -17.809265027750884433531115661971912683586500220521845   (= -T_bbbbbbbbb(b0)/alpha^9, first alive)
+    S10th(c0)= 0.40993129683112328414638606160427941395953020837706236   (= S_bbbbbbbbbb(b0)/alpha^10, first alive)
+    -- S 10th derivative FIRST ALIVE (S is degree 10 in b; r <= min(10,10) = 10;
+       n=20 is the LAST order that ever gives S a new derivative)
+    R9th(c0) enters a THIRD time with d-multisets (1^8,3),(1^7,2^2) (constant
+    reused from n=18; no new R-derivative ever appears)
+    Q8th(c0) enters a FIFTH time with d-multisets (1^7,5),(1^6,2,4),(1^6,3^2),
+    (1^5,2^2,3),(1^4,2^4) (constant reused); P8th(c0) = 0 identically
+    (P deg 7; from n=15); N7th(c0) = 0 identically (N deg 6; from n=13)
+e20 = (-H'(c0)*e19 + H''(c0)*(gamma*e18+delta*e17+e4*e16+e5*e15+e6*e14+e7*e13+e8*e12+e9*e11+e10^2/2)- K'(c0)*e18 + K''(c0)*(gamma*e17+delta*e16+e4*e15+e5*e14+e6*e13+e7*e12+e8*e11+e9*e10)+ K3rd(c0)*(-gamma^2*e16/2-gamma*delta*e15-gamma*e4*e14-gamma*e5*e13-gamma*e6*e12-gamma*e7*e11-gamma*e8*e10-gamma*e9^2/2-delta^2*e14/2-delta*e4*e13-delta*e5*e12-delta*e6*e11-delta*e7*e10-delta*e8*e9-e4^2*e12/2-e4*e5*e11-e4*e6*e10-e4*e7*e9-e4*e8^2/2-e5^2*e10/2-e5*e6*e9-e5*e7*e8-e6^2*e8/2-e6*e7^2/2)- L'(c0)*e17 + L''(c0)*(gamma*e16+delta*e15+e4*e14+e5*e13+e6*e12+e7*e11+e8*e10+e9^2/2)+ L3rd(c0)*(-gamma^2*e15/2-gamma*delta*e14-gamma*e4*e13-gamma*e5*e12-gamma*e6*e11-gamma*e7*e10-gamma*e8*e9-delta^2*e13/2-delta*e4*e12-delta*e5*e11-delta*e6*e10-delta*e7*e9-delta*e8^2/2-e4^2*e11/2-e4*e5*e10-e4*e6*e9-e4*e7*e8-e5^2*e9/2-e5*e6*e8-e5*e7^2/2-e6^2*e7/2)+ L4th(c0)*(gamma^3*e14/6+gamma^2*delta*e13/2+gamma^2*e4*e12/2+gamma^2*e5*e11/2+gamma^2*e6*e10/2+gamma^2*e7*e9/2+gamma^2*e8^2/4+gamma*delta^2*e12/2+gamma*delta*e4*e11+gamma*delta*e5*e10+gamma*delta*e6*e9+gamma*delta*e7*e8+gamma*e4^2*e10/2+gamma*e4*e5*e9+gamma*e4*e6*e8+gamma*e4*e7^2/2+gamma*e5^2*e8/2+gamma*e5*e6*e7+gamma*e6^3/6+delta^3*e11/6+delta^2*e4*e10/2+delta^2*e5*e9/2+delta^2*e6*e8/2+delta^2*e7^2/4+delta*e4^2*e9/2+delta*e4*e5*e8+delta*e4*e6*e7+delta*e5^2*e7/2+delta*e5*e6^2/2+e4^3*e8/6+e4^2*e5*e7/2+e4^2*e6^2/4+e4*e5^2*e6/2+e5^4/24)- M'(c0)*e16 + M''(c0)*(gamma*e15+delta*e14+e4*e13+e5*e12+e6*e11+e7*e10+e8*e9)+ M3rd(c0)*(-gamma^2*e14/2-gamma*delta*e13-gamma*e4*e12-gamma*e5*e11-gamma*e6*e10-gamma*e7*e9-gamma*e8^2/2-delta^2*e12/2-delta*e4*e11-delta*e5*e10-delta*e6*e9-delta*e7*e8-e4^2*e10/2-e4*e5*e9-e4*e6*e8-e4*e7^2/2-e5^2*e8/2-e5*e6*e7-e6^3/6)+ M4th(c0)*(gamma^3*e13/6+gamma^2*delta*e12/2+gamma^2*e4*e11/2+gamma^2*e5*e10/2+gamma^2*e6*e9/2+gamma^2*e7*e8/2+gamma*delta^2*e11/2+gamma*delta*e4*e10+gamma*delta*e5*e9+gamma*delta*e6*e8+gamma*delta*e7^2/2+gamma*e4^2*e9/2+gamma*e4*e5*e8+gamma*e4*e6*e7+gamma*e5^2*e7/2+gamma*e5*e6^2/2+delta^3*e10/6+delta^2*e4*e9/2+delta^2*e5*e8/2+delta^2*e6*e7/2+delta*e4^2*e8/2+delta*e4*e5*e7+delta*e4*e6^2/2+delta*e5^2*e6/2+e4^3*e7/6+e4^2*e5*e6/2+e4*e5^3/6)+ M5th(c0)*(-gamma^4*e12/24-gamma^3*delta*e11/6-gamma^3*e4*e10/6-gamma^3*e5*e9/6-gamma^3*e6*e8/6-gamma^3*e7^2/12-gamma^2*delta^2*e10/4-gamma^2*delta*e4*e9/2-gamma^2*delta*e5*e8/2-gamma^2*delta*e6*e7/2-gamma^2*e4^2*e8/4-gamma^2*e4*e5*e7/2-gamma^2*e4*e6^2/4-gamma^2*e5^2*e6/4-gamma*delta^3*e9/6-gamma*delta^2*e4*e8/2-gamma*delta^2*e5*e7/2-gamma*delta^2*e6^2/4-gamma*delta*e4^2*e7/2-gamma*delta*e4*e5*e6-gamma*delta*e5^3/6-gamma*e4^3*e6/6-gamma*e4^2*e5^2/4-delta^4*e8/24-delta^3*e4*e7/6-delta^3*e5*e6/6-delta^2*e4^2*e6/4-delta^2*e4*e5^2/4-delta*e4^3*e5/6-e4^5/120)- N'(c0)*e15 + N''(c0)*(gamma*e14+delta*e13+e4*e12+e5*e11+e6*e10+e7*e9+e8^2/2)+ N3rd(c0)*(-gamma^2*e13/2-gamma*delta*e12-gamma*e4*e11-gamma*e5*e10-gamma*e6*e9-gamma*e7*e8-delta^2*e11/2-delta*e4*e10-delta*e5*e9-delta*e6*e8-delta*e7^2/2-e4^2*e9/2-e4*e5*e8-e4*e6*e7-e5^2*e7/2-e5*e6^2/2)+ N4th(c0)*(gamma^3*e12/6+gamma^2*delta*e11/2+gamma^2*e4*e10/2+gamma^2*e5*e9/2+gamma^2*e6*e8/2+gamma^2*e7^2/4+gamma*delta^2*e10/2+gamma*delta*e4*e9+gamma*delta*e5*e8+gamma*delta*e6*e7+gamma*e4^2*e8/2+gamma*e4*e5*e7+gamma*e4*e6^2/2+gamma*e5^2*e6/2+delta^3*e9/6+delta^2*e4*e8/2+delta^2*e5*e7/2+delta^2*e6^2/4+delta*e4^2*e7/2+delta*e4*e5*e6+delta*e5^3/6+e4^3*e6/6+e4^2*e5^2/4)+ N5th(c0)*(-gamma^4*e11/24-gamma^3*delta*e10/6-gamma^3*e4*e9/6-gamma^3*e5*e8/6-gamma^3*e6*e7/6-gamma^2*delta^2*e9/4-gamma^2*delta*e4*e8/2-gamma^2*delta*e5*e7/2-gamma^2*delta*e6^2/4-gamma^2*e4^2*e7/4-gamma^2*e4*e5*e6/2-gamma^2*e5^3/12-gamma*delta^3*e8/6-gamma*delta^2*e4*e7/2-gamma*delta^2*e5*e6/2-gamma*delta*e4^2*e6/2-gamma*delta*e4*e5^2/2-gamma*e4^3*e5/6-delta^4*e7/24-delta^3*e4*e6/6-delta^3*e5^2/12-delta^2*e4^2*e5/4-delta*e4^4/24)+ N6th(c0)*(gamma^5*e10/120+gamma^4*delta*e9/24+gamma^4*e4*e8/24+gamma^4*e5*e7/24+gamma^4*e6^2/48+gamma^3*delta^2*e8/12+gamma^3*delta*e4*e7/6+gamma^3*delta*e5*e6/6+gamma^3*e4^2*e6/12+gamma^3*e4*e5^2/12+gamma^2*delta^3*e7/12+gamma^2*delta^2*e4*e6/4+gamma^2*delta^2*e5^2/8+gamma^2*delta*e4^2*e5/4+gamma^2*e4^4/48+gamma*delta^4*e6/24+gamma*delta^3*e4*e5/6+gamma*delta^2*e4^3/12+delta^5*e5/120+delta^4*e4^2/48)- P'(c0)*e14 + P''(c0)*(gamma*e13+delta*e12+e4*e11+e5*e10+e6*e9+e7*e8)+ P3rd(c0)*(-gamma^2*e12/2-gamma*delta*e11-gamma*e4*e10-gamma*e5*e9-gamma*e6*e8-gamma*e7^2/2-delta^2*e10/2-delta*e4*e9-delta*e5*e8-delta*e6*e7-e4^2*e8/2-e4*e5*e7-e4*e6^2/2-e5^2*e6/2)+ P4th(c0)*(gamma^3*e11/6+gamma^2*delta*e10/2+gamma^2*e4*e9/2+gamma^2*e5*e8/2+gamma^2*e6*e7/2+gamma*delta^2*e9/2+gamma*delta*e4*e8+gamma*delta*e5*e7+gamma*delta*e6^2/2+gamma*e4^2*e7/2+gamma*e4*e5*e6+gamma*e5^3/6+delta^3*e8/6+delta^2*e4*e7/2+delta^2*e5*e6/2+delta*e4^2*e6/2+delta*e4*e5^2/2+e4^3*e5/6)+ P5th(c0)*(-gamma^4*e10/24-gamma^3*delta*e9/6-gamma^3*e4*e8/6-gamma^3*e5*e7/6-gamma^3*e6^2/12-gamma^2*delta^2*e8/4-gamma^2*delta*e4*e7/2-gamma^2*delta*e5*e6/2-gamma^2*e4^2*e6/4-gamma^2*e4*e5^2/4-gamma*delta^3*e7/6-gamma*delta^2*e4*e6/2-gamma*delta^2*e5^2/4-gamma*delta*e4^2*e5/2-gamma*e4^4/24-delta^4*e6/24-delta^3*e4*e5/6-delta^2*e4^3/12)+ P6th(c0)*(gamma^5*e9/120+gamma^4*delta*e8/24+gamma^4*e4*e7/24+gamma^4*e5*e6/24+gamma^3*delta^2*e7/12+gamma^3*delta*e4*e6/6+gamma^3*delta*e5^2/12+gamma^3*e4^2*e5/12+gamma^2*delta^3*e6/12+gamma^2*delta^2*e4*e5/4+gamma^2*delta*e4^3/12+gamma*delta^4*e5/24+gamma*delta^3*e4^2/12+delta^5*e4/120)+ P7th(c0)*(-gamma^6*e8/720-gamma^5*delta*e7/120-gamma^5*e4*e6/120-gamma^5*e5^2/240-gamma^4*delta^2*e6/48-gamma^4*delta*e4*e5/24-gamma^4*e4^3/144-gamma^3*delta^3*e5/36-gamma^3*delta^2*e4^2/24-gamma^2*delta^4*e4/48-gamma*delta^6/720)- Q'(c0)*e13 + Q''(c0)*(gamma*e12+delta*e11+e4*e10+e5*e9+e6*e8+e7^2/2)+ Q3rd(c0)*(-gamma^2*e11/2-gamma*delta*e10-gamma*e4*e9-gamma*e5*e8-gamma*e6*e7-delta^2*e9/2-delta*e4*e8-delta*e5*e7-delta*e6^2/2-e4^2*e7/2-e4*e5*e6-e5^3/6)+ Q4th(c0)*(gamma^3*e10/6+gamma^2*delta*e9/2+gamma^2*e4*e8/2+gamma^2*e5*e7/2+gamma^2*e6^2/4+gamma*delta^2*e8/2+gamma*delta*e4*e7+gamma*delta*e5*e6+gamma*e4^2*e6/2+gamma*e4*e5^2/2+delta^3*e7/6+delta^2*e4*e6/2+delta^2*e5^2/4+delta*e4^2*e5/2+e4^4/24)+ Q5th(c0)*(-gamma^4*e9/24-gamma^3*delta*e8/6-gamma^3*e4*e7/6-gamma^3*e5*e6/6-gamma^2*delta^2*e7/4-gamma^2*delta*e4*e6/2-gamma^2*delta*e5^2/4-gamma^2*e4^2*e5/4-gamma*delta^3*e6/6-gamma*delta^2*e4*e5/2-gamma*delta*e4^3/6-delta^4*e5/24-delta^3*e4^2/12)+ Q6th(c0)*(gamma^5*e8/120+gamma^4*delta*e7/24+gamma^4*e4*e6/24+gamma^4*e5^2/48+gamma^3*delta^2*e6/12+gamma^3*delta*e4*e5/6+gamma^3*e4^3/36+gamma^2*delta^3*e5/12+gamma^2*delta^2*e4^2/8+gamma*delta^4*e4/24+delta^6/720)+ Q7th(c0)*(-gamma^6*e7/720-gamma^5*delta*e6/120-gamma^5*e4*e5/120-gamma^4*delta^2*e5/48-gamma^4*delta*e4^2/48-gamma^3*delta^3*e4/36-gamma^2*delta^5/240)+ Q8th(c0)*(gamma^7*e6/5040+gamma^6*delta*e5/720+gamma^6*e4^2/1440+gamma^5*delta^2*e4/240+gamma^4*delta^4/576)- R'(c0)*e12 + R''(c0)*(gamma*e11+delta*e10+e4*e9+e5*e8+e6*e7)+ R3rd(c0)*(-gamma^2*e10/2-gamma*delta*e9-gamma*e4*e8-gamma*e5*e7-gamma*e6^2/2-delta^2*e8/2-delta*e4*e7-delta*e5*e6-e4^2*e6/2-e4*e5^2/2)+ R4th(c0)*(gamma^3*e9/6+gamma^2*delta*e8/2+gamma^2*e4*e7/2+gamma^2*e5*e6/2+gamma*delta^2*e7/2+gamma*delta*e4*e6+gamma*delta*e5^2/2+gamma*e4^2*e5/2+delta^3*e6/6+delta^2*e4*e5/2+delta*e4^3/6)+ R5th(c0)*(-gamma^4*e8/24-gamma^3*delta*e7/6-gamma^3*e4*e6/6-gamma^3*e5^2/12-gamma^2*delta^2*e6/4-gamma^2*delta*e4*e5/2-gamma^2*e4^3/12-gamma*delta^3*e5/6-gamma*delta^2*e4^2/4-delta^4*e4/24)+ R6th(c0)*(gamma^5*e7/120+gamma^4*delta*e6/24+gamma^4*e4*e5/24+gamma^3*delta^2*e5/12+gamma^3*delta*e4^2/12+gamma^2*delta^3*e4/12+gamma*delta^5/120)+ R7th(c0)*(-gamma^6*e6/720-gamma^5*delta*e5/120-gamma^5*e4^2/240-gamma^4*delta^2*e4/48-gamma^3*delta^4/144)+ R8th(c0)*(gamma^7*e5/5040+gamma^6*delta*e4/720+gamma^5*delta^3/720)+ R9th(c0)*(-gamma^8*e4/40320-gamma^7*delta^2/10080) - S'(c0)*e11+ S''(c0)*(gamma*e10+delta*e9+e4*e8+e5*e7+e6^2/2)+ S3rd(c0)*(-gamma^2*e9/2-gamma*delta*e8-gamma*e4*e7-gamma*e5*e6-delta^2*e7/2-delta*e4*e6-delta*e5^2/2-e4^2*e5/2)+ S4th(c0)*(gamma^3*e8/6+gamma^2*delta*e7/2+gamma^2*e4*e6/2+gamma^2*e5^2/4+gamma*delta^2*e6/2+gamma*delta*e4*e5+gamma*e4^3/6+delta^3*e5/6+delta^2*e4^2/4)+ S5th(c0)*(-gamma^4*e7/24-gamma^3*delta*e6/6-gamma^3*e4*e5/6-gamma^2*delta^2*e5/4-gamma^2*delta*e4^2/4-gamma*delta^3*e4/6-delta^5/120)+ S6th(c0)*(gamma^5*e6/120+gamma^4*delta*e5/24+gamma^4*e4^2/48+gamma^3*delta^2*e4/12+gamma^2*delta^4/48)+ S7th(c0)*(-gamma^6*e5/720-gamma^5*delta*e4/120-gamma^4*delta^3/144)+ S8th(c0)*(gamma^7*e4/5040+gamma^6*delta^2/1440) + S9th(c0)*(-gamma^8*delta/40320)+ S10th(c0)*(gamma^10/3628800) - T'(c0)*e10 + T''(c0)*(gamma*e9+delta*e8+e4*e7+e5*e6)+ T3rd(c0)*(-gamma^2*e8/2-gamma*delta*e7-gamma*e4*e6-gamma*e5^2/2-delta^2*e6/2-delta*e4*e5-e4^3/6)+ T4th(c0)*(gamma^3*e7/6+gamma^2*delta*e6/2+gamma^2*e4*e5/2+gamma*delta^2*e5/2+gamma*delta*e4^2/2+delta^3*e4/6)+ T5th(c0)*(-gamma^4*e6/24-gamma^3*delta*e5/6-gamma^3*e4^2/12-gamma^2*delta^2*e4/4-gamma*delta^4/24)+ T6th(c0)*(gamma^5*e5/120+gamma^4*delta*e4/24+gamma^3*delta^3/36)+ T7th(c0)*(-gamma^6*e4/720-gamma^5*delta^2/240) + T8th(c0)*(gamma^7*delta/5040)+ T9th(c0)*(-gamma^9/362880) - U'(c0)*e9 + U''(c0)*(gamma*e8+delta*e7+e4*e6+e5^2/2)+ U3rd(c0)*(-gamma^2*e7/2-gamma*delta*e6-gamma*e4*e5-delta^2*e5/2-delta*e4^2/2)+ U4th(c0)*(gamma^3*e6/6+gamma^2*delta*e5/2+gamma^2*e4^2/4+gamma*delta^2*e4/2+delta^4/24)+ U5th(c0)*(-gamma^4*e5/24-gamma^3*delta*e4/6-gamma^2*delta^3/12)+ U6th(c0)*(gamma^5*e4/120+gamma^4*delta^2/48) + U7th(c0)*(-gamma^6*delta/720) + U8th(c0)*(gamma^8/40320)- V'(c0)*e8 + V''(c0)*(gamma*e7+delta*e6+e4*e5)+ V3rd(c0)*(-gamma^2*e6/2-gamma*delta*e5-gamma*e4^2/2-delta^2*e4/2)+ V4th(c0)*(gamma^3*e5/6+gamma^2*delta*e4/2+gamma*delta^3/6)+ V5th(c0)*(-gamma^4*e4/24-gamma^3*delta^2/12) + V6th(c0)*(gamma^5*delta/120) + V7th(c0)*(-gamma^7/5040)- W'(c0)*e7 + W''(c0)*(gamma*e6+delta*e5+e4^2/2) + W3rd(c0)*(-gamma^2*e5/2-gamma*delta*e4-delta^3/6)+ W4th(c0)*(gamma^3*e4/6+gamma^2*delta^2/4) + W5th(c0)*(-gamma^4*delta/24) + W6th(c0)*(gamma^6/720)- X'(c0)*e6 + X''(c0)*(gamma*e5+delta*e4) + X3rd(c0)*(-gamma^2*e4/2-gamma*delta^2/2)+ X4th(c0)*(gamma^3*delta/6) + X5th(c0)*(-gamma^5/120) - Y'(c0)*e5 + Y''(c0)*(gamma*e4+delta^2/2)+ Y3rd(c0)*(-gamma^2*delta/2) + Y4th(c0)*(gamma^4/24) - Z'(c0)*e4 + Z''(c0)*(gamma*delta)+ Z3rd(c0)*(-gamma^3/6) - J'(c0)*delta + J''(c0)*(gamma^2/2) - E'(c0)*gamma + EA(c0))/G'(c0)
+       = 69517.0901415383248884652946160715274560036207307530232
+       = 69517.090141538327
+    K2790 recorded: e20 ~= +69517.09 (prec130 e20_j 5-point trend)
+    K2791 ladder inversion: +69517.090141538326861 (2 independent routes rel <1e-8)
+(5) 60-digit Newton crossings: gamma_j = gamma + delta/j + e4/j^2 + e5/j^3 + e6/j^4 + e7/j^5 + e8/j^6 + e9/j^7 + e10/j^8 + e11/j^9 + e12/j^10 + e13/j^11 + e14/j^12 + e15/j^13 + e16/j^14 + e17/j^15 + e18/j^16 + e19/j^17 + e20/j^18:
+    j=      52404: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939876343922  e19_j = +887503974984042670499287483285504.0000  e20_j = +46508758305063766301614267835529297920.0000  e21_j = +2437244970218561845388118235135338012999680.00
+    j=    2781506: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900424960  e19_j = +526824597301959032469048860729181668547326186403829384487226048512.0000  e20_j = +1465365778342983009458187040453319225459022356353008792659133057577517056.0000  e21_j = +4075923704655676978628740137607064646587926012192111934754902496923509300658176.00
+    j=   12404542: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900783687  e19_j = +1144236337300052166836607619760999636747624383194429347528383294465676064849920.0000  e20_j = +14193727703964662959766118780791629991587629151861557323270953428056029567419859075072.0000  e21_j = +176066691440393233186947409808170667995405371886398881034159629295773542891104288331398119424.00
+    j=   17216060: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900812665  e19_j = +579756539855149304416724657498803713284915184784812708644226521472619387337834496.0000  e20_j = +9981123375538642057850521905296128471818709868924301878877967022003960791541604465770496.0000  e21_j = +171835618900675770025530002314274764178335158890965869365782454097472560651147471070018293202944.00
+    j=  100000000: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900874513  e19_j = +190728488330847305396193479407358429177024272307537972030073963730751030611991883855181094322176.0000  e20_j = +19072848833084729961789180758985295631911697171859863037827440280789306788858344871577223506629314478080.0000  e21_j = +1907284883308473162851238695562515627761664388529716819174939466219500642185482193782554678598904084439756701696.00
+    j= 1000000000: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900886089  e19_j = +1908005850078541730476070196583929142974692458725171883498441632809325925726478952149206323149731353003269168300032.0000  e20_j = +1908005850078541576552132503249284802151348849224478369401241686542425620451490476151194242148248062766016930388763526299648.0000  e21_j = +1908005850078541510492627348437498818729208476250395498517547038215464562140260562137574906479756434899854857293782697811369082748928.00
+    j=   23588138: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900832847  e19_j = +229992586414944469327651956692225909165568047086030645420671617787233784527321038848.0000  e20_j = +5425096867332635465644880319571170412809675129436303210402934852333800323937397657890193408.0000  e21_j = +127967933570009896686704357004950137222909813328653475892207198231108702067751149555011518801641472.00
+    j=   31585695: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900846654  e19_j = +58986409917507384795845575125871164910937387440811325268400275785658711994735934832640.0000  e20_j = +1863126752799363315782871949727113274706394442252954853859612514290957079510903989094162890752.0000  e21_j = +58848153360261085647918500843895234881795304786085632361826436070810248336116363131682662508337823744.00
+    j=   39583252: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900854882  e19_j = +4296553214942333043612094526894852985231283199821061572786119492313477384310590481104896.0000  e20_j = +170071548638472530171681293880132212533342392807050308888845113460367325287741783067804347400192.0000  e21_j = +6731984967786914579499812094622016697212581410344247013110214803726070876828317643176145698557874143232.00
+    j=   58764405: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900865488  e19_j = +7827565926744494425961518774008551372535240824145614649002227097528710343680459127205658624.0000  e20_j = +459982254283413783515927838522656419335762735067228401952482167988302137280114091170224357018435584.0000  e21_j = +27030583483523513959268860665259857681658959012829883556715904523321279678368092838571434654439415159455744.00
+
+SUMMARY: e20 = 69517.0901415383248884652946160715274560036207307530232
+  x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + d3/j^3 + d4/j^4 + d5/j^5 + d6/j^6 + d7/j^7 + d8/j^8 + d9/j^9 + d10/j^10 + d11/j^11 + d12/j^12 + d13/j^13 + d14/j^14 + d15/j^15 + d16/j^16 + d17/j^17 + d18/j^18 + d19/j^19 + O(j^-20),
+  d19 = -e20 = -69517.090141538327
+  gamma_j = gamma + delta/j + e4/j^2 + e5/j^3 + e6/j^4 + e7/j^5 + e8/j^6 + e9/j^7 + e10/j^8 + e11/j^9 + e12/j^10 + e13/j^11 + e14/j^12 + e15/j^13 + e16/j^14 + e17/j^15 + e18/j^16 + e19/j^17 + e20/j^18 + O(j^-19)  [PROVED-level derivation, 60-digit]
