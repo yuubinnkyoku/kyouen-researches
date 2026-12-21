@@ -42,7 +42,7 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (38/59 banked at ck5, 05:31Z; env-reset recovered).**
+- **IN PROGRESS (46/59 banked at ck6, 05:46Z; env-reset recovered).**
   All 38 keys LOSS(2) two-impl @15M: gate 4/4 fresh-cold node-exact,
   third A/B pair-identical, 0 legal mismatch, 0 INDET escalation,
   0 WIN. env-reset ~05:04-05:07Z lost 3 unpublished done keys
