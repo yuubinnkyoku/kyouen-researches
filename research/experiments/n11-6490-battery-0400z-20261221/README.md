@@ -5,6 +5,14 @@ per-class-summary row `76,6490,59,59` of the published u59 band scan in
 n11-next-bracket-r6-u58-worklist-0040z-20261220/output/band-scan-u59).
 From-scratch start; claim pushed before measurement
 (research/claims/2026-12-21-0400z-6490-battery-claim.md, 7e30818e).
+**Takeover resume by the 0545z session**
+(research/claims/2026-12-21-0545z-6490-resume-claim.md, 43fd9ecf): the
+0400z claimant went silent for ~1h40m across two env resets with zero
+measured keys published; kit re-staged from published blobs (MANIFEST
+sha256 10/10 OK on the takeover host), k18cal reset-recovery bracket
+rr1/rr2+thirdRR run on the takeover host BEFORE the first key, both pins
+node-exact (gate `88,0,15000000,2,2794769` rr1/rr2, third
+`third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792 thirdRR).
 
 ## Keys
 
@@ -16,9 +24,9 @@ From-scratch start; claim pushed before measurement
   102.949 (min 92, max 110).
 - Dual-service keys (3): 221610 (6490+7397, partner unmeasured -
   measurement-order optimization), 158676 (4270+6490, partner is the
-  in-flight 0045z 4270 battery - independent re-measurement cross-check,
+  completed 0345z 4270 battery - independent re-measurement cross-check,
   append-only separate kit, disturbs nothing), 168519 (6490+12213, partner
-  unmeasured - measurement-order optimization). No key serves the in-flight
+  unmeasured - measurement-order optimization). No key serves the
   34922/4364 batteries (machine-checked).
 
 ## Protocol (unchanged n11 lane convention)
@@ -45,10 +53,12 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0/59 published at kit staging).**
-- k18cal START PASS at 03:58:47Z (both pins node-exact on this host: gate
-  `88,0,15000000,2,2794769` 2 passes, third
-  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- **IN PROGRESS (1/59 published, 0545z takeover). 0 WIN so far.**
+- 221610: LOSS(2) two-impl @15M (gate 4/4 fresh-cold node-exact 2,537,911;
+  third A/B pair-identical 2,877,806/1,707,101 clean; legal 92 = expected).
+- k18cal START PASS at 03:58:47Z (0400z host); reset-recovery bracket
+  rr1/rr2+thirdRR PASS at ~05:41Z (0545z takeover host, both pins
+  node-exact).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
