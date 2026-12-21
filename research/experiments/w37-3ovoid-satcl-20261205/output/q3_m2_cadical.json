@@ -1,0 +1,43 @@
+{
+ "q": 3,
+ "m": 2,
+ "solver": "cadical195",
+ "planes": true,
+ "polar": false,
+ "polar_rows": 0,
+ "break2": false,
+ "vars": 7720,
+ "clauses": 18961,
+ "build_s": 0.42,
+ "wall_s": 0.27,
+ "status": "sat",
+ "stats": {
+  "restarts": 0,
+  "conflicts": 4,
+  "decisions": 3901,
+  "propagations": 10013
+ },
+ "size": 20,
+ "solution": [
+  0,
+  1,
+  7,
+  11,
+  12,
+  13,
+  16,
+  20,
+  24,
+  25,
+  27,
+  28,
+  29,
+  30,
+  31,
+  33,
+  36,
+  37,
+  38,
+  39
+ ]
+}

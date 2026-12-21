@@ -1,0 +1,20 @@
+{
+ "q": 3,
+ "m": 3,
+ "solver": "cadical195",
+ "planes": true,
+ "polar": false,
+ "polar_rows": 0,
+ "break2": false,
+ "vars": 3880,
+ "clauses": 10001,
+ "build_s": 0.19,
+ "wall_s": 0.44,
+ "status": "unsat",
+ "stats": {
+  "restarts": 0,
+  "conflicts": 47,
+  "decisions": 237,
+  "propagations": 7933
+ }
+}
