@@ -29,7 +29,7 @@ artifacts:
   role: solver
   note: "600 標本。#X(F_4)=85 点と #X(F_16)=4369 点から (t_1,t_2) 接頭辞（19 通り）"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/census_compare.py
-  role: analysis
+  role: solver
   note: "q=2,3,4 の 19 接頭辞の比較（TV・χ²・t_2=7 の小計）。output/census_compare.json"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/census_f4.json
   role: data
