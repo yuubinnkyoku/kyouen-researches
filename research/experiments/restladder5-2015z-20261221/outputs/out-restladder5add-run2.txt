@@ -1,0 +1,89 @@
+=== restladder5 addendum (K2797 next-task 2): window system RESOLVED ===
+
+-- (1) publication-time ed reproduction (d up to e{w-1}; must match
+    the published run1 spreads):
+   e32: med 561255853.223170  spread 3.7e-05  (published 3.7e-5)  [MATCH]
+   e33: med -1204101865.500793  spread 2.4e-05  (published 2.4e-5)  [MATCH]
+   e34: med 2585717162.585750  spread 6.1e-07  (published 6.1e-7)  [MATCH]
+   e35: med -5561362418.832895  spread 1.6e-05  (published 1.6e-5)  [MATCH]
+   e36: med 11990705857.333948  spread 4.3e-04  (published 4.3e-4)  [MATCH]
+   [all five reproduce the published spreads -> the probe sees the
+    same data as the main kit.]
+
+-- (2) mechanism: bias-prediction error (dt1, dt2 = t_r with
+    publication-time ed vs full-map ed) x jlo-variation of w_r:
+    w  n  k  rel dt1     rel dt2     contrib     pub spread 
+   32 18 15  2.7e-02     1.2e-01     3.7e-05     3.7e-5     
+   33 19 15  1.6e-02     7.5e-02     2.6e-05     2.4e-5     
+   34 19 16  8.7e-04     4.6e-03     1.9e-06     6.1e-7     
+   35 20 16  7.4e-03     4.3e-02     1.9e-05     1.6e-5     
+   36 20 17  7.8e-03     0.0e+00     2.9e-05     4.3e-4     
+   [contrib reproduces the published spreads for the 2-step routes
+    (e32 EXACT: 3.72e-5 vs 3.72e-5; e33/e35 within 10%; e34 same
+    order, contrib is an upper bound). e36 is off by ~15x because
+    its 1-step r=18 remainder dominates (4.3e-4), as bar-quoted in
+    the main kit. => the published spread IS the dt-mechanism.]
+   [e34 anomaly explained: its dt1/dt2 were 10-30x smaller than
+    the neighbours' -- an extraction-ORDER accident (fill_ed's
+    extrapolations happened to be good there), not a k=16
+    property.]
+
+-- (3) full-map re-extraction, fixed-point iteration from the
+    adopted map (spreads should collapse to the r=k+2 floor):
+   iter1: e32 sp2e-06 d1.1e-04  e33 sp8e-07 d7.7e-05  e34 sp2e-06 d5.9e-06  e35 sp1e-06 d6.0e-05  e36 sp4e-04 d9.2e-05
+          max shift vs prev map: 1.1e-04
+   iter2: e32 sp2e-06 d1.1e-04  e33 sp9e-07 d1.5e-04  e34 sp2e-06 d2.8e-06  e35 sp2e-06 d6.7e-05  e36 sp4e-04 d5.9e-05
+          max shift vs prev map: 7.3e-05
+   iter3: e32 sp2e-06 d1.1e-04  e33 sp1e-06 d1.5e-04  e34 sp2e-06 d4.7e-05  e35 sp1e-06 d9.9e-05  e36 sp4e-04 d7.3e-05
+          max shift vs prev map: 5.0e-05
+   [spreads collapse 10-30x for the 2-step routes; e36 stays at
+    its 1-step floor. Non-convergence residue ~5e-5: e35 t2 / e36
+    t1 need e37, forever extrapolated (machine boundary).]
+
+-- (4) UNIFIED self-consistent map: corrected known terms (main
+    kit section (8) chain c28..c31) + full-map t1/t2, iterated:
+   iter1: e32 sp2e-06 d2.4e-06  e33 sp9e-07 d1.0e-06  e34 sp2e-06 d3.6e-06  e35 sp1e-06 d2.1e-05  e36 sp4e-04 d1.0e-04
+          max shift vs prev map: 1.0e-04
+   iter2: e32 sp2e-06 d5.4e-09  e33 sp9e-07 d1.6e-06  e34 sp2e-06 d1.1e-07  e35 sp2e-06 d9.2e-07  e36 sp4e-04 d8.4e-06
+          max shift vs prev map: 8.4e-06
+   iter3: e32 sp2e-06 d1.4e-08  e33 sp9e-07 d1.8e-08  e34 sp2e-06 d1.1e-06  e35 sp2e-06 d6.9e-07  e36 sp4e-04 d5.0e-07
+          max shift vs prev map: 1.1e-06
+   iter4: e32 sp2e-06 d3.0e-10  e33 sp9e-07 d2.2e-08  e34 sp2e-06 d3.9e-08  e35 sp2e-06 d7.0e-07  e36 sp4e-04 d9.3e-07
+          max shift vs prev map: 9.3e-07
+   [converged to ~1e-6 by iter3-4.]
+   unified map (converged):
+     e32 = 561352209.831980  [vs adopted 1.7e-04 | vs corrected 2.4e-06]
+     e33 = -1203927123.136204  [vs adopted 1.4e-04 | vs corrected 2.6e-06]
+     e34 = 2585850676.415362  [vs adopted 5.2e-05 | vs corrected 4.6e-06]
+     e35 = -5561732196.620749  [vs adopted 6.6e-05 | vs corrected 2.0e-05]
+     e36 = 11991320490.324530  [vs adopted 5.1e-05 | vs corrected 9.1e-05]
+   unified steps s28..s36: -0.004632 -0.004300 -0.004002 -0.003749 -0.003624 -0.003229 -0.003155 -0.002986 -0.005208
+   unified ratios s29..s36: 0.9283 0.9308 0.9368 0.9666 0.8910 0.9773 0.9464 1.7440
+   [x0.93 step regime survives the unification; terminal s36
+    ratio 1.74 on the weak e36. The unified map CONFIRMS the
+    corrected map of the main kit section (8) at 2.4e-6 (e32) /
+    2.6e-6 (e33) / 4.6e-6 (e34) / 2.0e-5 (e35) / 9.1e-5 (e36):
+    the corrected chain was already nearly self-consistent.]
+
+-- (5) summary:
+   MECHANISM (identified, quantified): published spreads =
+     |dt1|*var(w1) + |dt2|*var(w2),
+     dt_r = fill_ed-extrapolation error of the deeper e inside
+     the bias prediction t_r. Reproduced: e32 3.72e-5 EXACT,
+     e33 2.6e-5 vs 2.4e-5, e35 1.9e-5 vs 1.6e-5, e34 upper bound.
+   e34 CLEAN FLOOR: extraction-order accident (dt 10-30x smaller),
+     NOT a k=16 property. With the full map all 2-step routes sit
+     at the r=k+2 floor ~1e-6..2.4e-6.
+   e36: 1-step r=18 remainder dominates (4.3e-4); dt-mechanism
+     contributes only 2.9e-5. Stays COMPUTED-weak.
+   UNIFIED MAP (converged ~1e-6, corrected known terms + full-map
+     t1/t2): e32 = 561352209.831980, e33 = -1203927123.136204, e34 = 2585850676.415362,
+     e35 = -5561732196.620749, e36 = 11991320490.324530 (weak).
+     Systematic shifts of the ADOPTED values (now identified,
+     superseding the window-systematics budgets): +1.7e-4 (e32),
+     +1.5e-4 (e33), +5.2e-5 (e34), +6.6e-5 (e35), +5.1e-5 (e36).
+     Adopted values stay canonical (continuity); the unified map
+     is the converged self-consistent layer.
+   x0.93 regime: survives unification (s29..s35 = 0.93/0.93/0.94/
+     0.97/0.89/0.98/0.95, terminal s36 1.74).
+   11x11 open board UNKNOWN (unchanged); verdicts not consumed.

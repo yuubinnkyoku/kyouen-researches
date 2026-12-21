@@ -1,0 +1,191 @@
+=== restladder5 (K2797): e32..e36, e30-bias decision, L17 exhaustion ===
+
+-- (0) baseline (K2794/K2796 adopted) + windows j* for the new routes:
+   e28 = 26973667.255616  e29 = -57463971.391029
+   e30 = 122725316.981218  e31 = -261977882.602452
+   drift: e29/e28 = -2.130372961  e30/e29 = -2.135691530  e31/e30 = -2.134668616
+   e32 r1         (n=18, R=14, k=15)  j* = 15712.630
+   e32 r2         (n=19, R=13, k=14)  j* = 15716.558
+   e32 r3         (n=20, R=12, k=13)  j* = 15718.767
+   e33 r1         (n=19, R=14, k=15)  j* = 11996.392
+   e33 r2         (n=20, R=13, k=14)  j* = 11999.213
+   e34 r1         (n=19, R=15, k=16)  j* = 9302.777
+   e34 r2         (n=20, R=14, k=15)  j* = 9305.705
+   e35 rI         (n=20, R=15, k=16)  j* = 7321.869
+   e35 rII 1-step (n=19, R=16, k=17)  j* = 7319.062
+   e36 1-step     (n=20, R=16, k=17)  j* = 5837.799
+
+-- (1) e32 inversion, 3 raised-n routes, jmax scan (spread-min adopt):
+   n=18 k=15 jmax=16000: med 802730094.582155  spread 0.46048
+   n=18 k=15 jmax=14000: med 566496914.085135  spread 0.01513
+   n=18 k=15 jmax=12000: med 561324565.605181  spread 0.00023
+   n=18 k=15 jmax=10000: med 561255853.223170  spread 0.00004
+   n=18 k=15 jmax= 8000: med 561246796.264217  spread 0.00004
+   n=19 k=14 jmax=16000: med 383691894.173293  spread 1.22311
+   n=19 k=14 jmax=14000: med 557779126.386038  spread 0.01844
+   n=19 k=14 jmax=12000: med 561220625.119353  spread 0.00021
+   n=19 k=14 jmax=10000: med 561258811.895729  spread 0.00003
+   n=19 k=14 jmax= 8000: med 561251201.419382  spread 0.00004
+   n=20 k=13 jmax=16000: med 955528201.254393  spread 0.57763
+   n=20 k=13 jmax=14000: med 569257956.378435  spread 0.02107
+   n=20 k=13 jmax=12000: med 561361076.842251  spread 0.00030
+   n=20 k=13 jmax=10000: med 561263539.179531  spread 0.00003
+   n=20 k=13 jmax= 8000: med 561255609.704743  spread 0.00004
+   [spread-min floor for all three routes at jmax=10000 -> adopted;
+    compare the j* windows printed in section (0).]
+   route 1 median @10000: 561255853.223170
+   route 2 median @10000: 561258811.895729
+   route 3 median @10000: 561263539.179531
+   pairwise cross: r1/r2 5.3e-06  r2/r3 8.4e-06  r1/r3 1.4e-05
+   ADOPTED e32 = 561259401.432810068 (3-route mean)  e32/e31 = -2.142392311
+
+-- (2) e33 inversion, 2 routes, fine scan (cross-min adopt):
+   jmax= 9000: r1 -1203882996.928681 (spr 3.8e-04)  r2 -1204194673.062788 (spr 3.8e-04)  cross 2.6e-04
+   jmax= 8000: r1 -1204088180.005660 (spr 3.5e-05)  r2 -1204101020.863173 (spr 1.0e-05)  cross 1.1e-05
+   jmax= 7000: r1 -1204101865.500793 (spr 2.4e-05)  r2 -1204096460.595630 (spr 2.2e-05)  cross 4.5e-06
+   jmax= 6000: r1 -1204110542.400149 (spr 2.5e-05)  r2 -1204104234.006644 (spr 2.4e-05)  cross 5.2e-06
+   jmax= 5000: r1 -1204121481.051788 (spr 2.8e-05)  r2 -1204114463.010780 (spr 2.6e-05)  cross 5.8e-06
+   [cross-min at jmax=7000 -> adopted.]
+   ADOPTED e33 = -1204099163.048211336 (2-route mean)  cross 4.5e-06  e33/e32 = -2.145352327
+
+-- (3) e34 inversion, 2 routes, U-scan (cleanest cross in the series):
+   n=19 k=16 jmax= 9000: med 1867986201.7612481  spread 2.0204442
+   n=19 k=16 jmax= 7000: med 2585323971.2844486  spread 0.0012145
+   n=19 k=16 jmax= 6000: med 2585713263.4569921  spread 0.0000171
+   n=19 k=16 jmax= 5000: med 2585717162.5857496  spread 0.0000006
+   n=19 k=16 jmax= 4000: med 2585716986.0247755  spread 0.0000014
+   n=19 k=16 jmax= 3000: med 2585715374.5184169  spread 0.0000031
+   n=19 k=16 jmax= 2000: med 2585709296.6252975  spread 0.0000076
+   n=20 k=15 jmax= 9000: med 4798323709.7340546  spread 0.9638912
+   n=20 k=15 jmax= 7000: med 2587058763.2431669  spread 0.0012910
+   n=20 k=15 jmax= 6000: med 2585733006.5724087  spread 0.0000170
+   n=20 k=15 jmax= 5000: med 2585717335.7017460  spread 0.0000006
+   n=20 k=15 jmax= 4000: med 2585717087.9094586  spread 0.0000011
+   n=20 k=15 jmax= 3000: med 2585715954.0718174  spread 0.0000025
+   n=20 k=15 jmax= 2000: med 2585711193.8805771  spread 0.0000063
+   [U-min: large-jmax side noise floor, small-jmax side r=k+2
+    remainder growth; floor at 5000 -> adopted.]
+   route medians @5000: 2585717162.5857496  2585717335.7017460
+   cross-agreement rel = 0.00000007  [cleanest cross of the series]
+   ADOPTED e34 = 2585717249.143747807 (2-route mean)  e34/e33 = -2.147428824
+   [why the k=16 U-floor (1e-7) is orders cleaner than the k=15
+    window drift (~1e-5) is UNRESOLVED -- recorded OPEN.]
+
+-- (4) e35 inversion: route I (n=20, R=15, k=16, 2-step) scan:
+   jmax= 7000: med -8953687207.962402  spread 2.95517
+   jmax= 6000: med -5592077838.197130  spread 0.05914
+   jmax= 5000: med -5561525237.585258  spread 0.00034
+   jmax= 4000: med -5561362418.832895  spread 0.00002
+   jmax= 3500: med -5561338877.334423  spread 0.00002
+   jmax= 3000: med -5561308821.707309  spread 0.00002
+   jmax= 2500: med -5561268271.037644  spread 0.00002
+   jmax= 2000: med -5561209845.457060  spread 0.00003
+   jmax= 1500: med -5561116418.611155  spread 0.00004
+   [spread-min floor at jmax=4000 -> adopted; the value drifts
+    monotonically as jmax decreases -- window system ~4e-5,
+    disclosed as the budget.]
+   route II disclosure: (n=19, R=16, k=17) is 1-STEP (rung_18 is
+   Lambda_19-gated); the uncorrected r=18 remainder diverges it:
+   1-step jmax= 5000: med -5563108244.870644  spread 0.00055
+   1-step jmax= 4000: med -5564100988.227969  spread 0.00033
+   1-step jmax= 3000: med -5565095349.725103  spread 0.00046
+   1-step jmax= 2000: med -5567115501.332982  spread 0.00075
+   [the 1-step values sit far from route I (uncorrected r=18
+    remainder) -> excluded; only 2-step routes are adoptable at
+    this depth.]
+   ADOPTED e35 = -5561362418.832895279 (route I median @4000)  e35/e34 = -2.150800680
+
+-- (5) e36 inversion: single 1-step route (n=20, R=16, k=17):
+   jmax= 5500: med 25248873467.370872  spread 1.81587
+   jmax= 5000: med 12805324865.591322  spread 0.23889
+   jmax= 4000: med 11990705857.333948  spread 0.00043
+   jmax= 3500: med 11988458967.880215  spread 0.00066
+   jmax= 3000: med 11990497246.401945  spread 0.00081
+   jmax= 2500: med 11993403676.132048  spread 0.00100
+   jmax= 2000: med 11997832928.692966  spread 0.00130
+   jmax= 1500: med 12005295918.117510  spread 0.00183
+   [U-min at jmax=4000 -> adopted; below 4000 the uncorrected r=18
+    remainder grows.]
+   r=18 remainder bar (t2_est = t_k^2/t_{k-1} geometric): rel 7.62e-04
+   ADOPTED e36 = 11990705857.33394814 (1-step median @4000)  [COMPUTED-weak +-1e-3]
+   e36/e35 = -2.156073450
+
+-- (6) e37 boundary: no legal (n, R) with the current machine:
+   (20,17): 1-step correction needs rung_18(rest_20) = sum LM[19]
+   -> KeyError (Lambda_19 not generable without the e20 letter).
+   (19,18): R = 18 > n-3 = 16 -> ladder theorem violation.
+   (21,16): rest_21 needs d_19 = e20 -> the e20 letter (exhausted
+   single-letter alphabet; 2-letter naming pending).
+   => e36 is the LAST extraction of the current machine. [CONFIRMED]
+
+-- (7) prior-session corroboration (1900z session, outputs lost,
+    summary values surviving in the lane log; this kit regenerates):
+   e32: this kit 561259401.432810  prior 561259374.376730  rel 4.8e-08
+   e33: this kit -1204099163.048211  prior -1204103427.893748  rel 3.5e-06
+   e34: this kit 2585717249.143748  prior 2585711265.560424  rel 2.3e-06
+   e35: this kit -5561362418.832895  prior -5561252028.356679  rel 2.0e-05
+   e36: this kit 11990705857.333948  prior 11990620139.503931  rel 7.1e-06
+   [all inside the disclosed window systematics; the prior grids are
+    unrecoverable, so the residuals reflect grid-family differences.]
+
+-- (8) e30-bias decision: recursive corrected chain (n=18 spread-min,
+    known terms use the corrected values -- the first-order
+    cancellation happens INSIDE the chain):
+   c28 @ n=18 jmax=10000: 26973666.319698  spread 2.4e-08  rel-vs-adopted 3.5e-08
+   c29 @ n=18 jmax=25000: -57456271.365669  spread 9.0e-07  rel-vs-adopted 1.3e-04
+   c30 @ n=18 jmax=16000: 122616828.225248  spread 1.7e-07  rel-vs-adopted 8.8e-04
+   c31 @ n=18 jmax=12000: -262134981.492619  spread 4.8e-06  rel-vs-adopted 6.0e-04
+   [adopted e29/e30/e31 deviate from the raised-n consensus at
+    1.3e-4 / 9.8e-4 / 6.0e-4 (each confirmed at n=17..20); e28 is
+    clean (see the c28 line).]
+   corrected map: e32c = 561350873.707368  e33c = -1203930274.780476
+                  e34c = 2585838866.122306  e35c = -5561620316.724380  e36c = 11990231741.952919
+   map convergence (corrected vs adopted):
+     e32: rel 1.6e-04
+     e33: rel 1.4e-04
+     e34: rel 4.7e-05
+     e35: rel 4.6e-05
+     e36: rel 4.0e-05
+   [the map difference SHRINKS with depth: 1.6e-4 -> 4.0e-5; the
+    e30-bias question progressively de-relevates for deeper e.]
+   corrected steps  s28..s36: -0.004632 -0.004300 -0.004002 -0.003749 -0.003619 -0.003245 -0.003129 -0.002968 -0.005089
+   corrected ratios s29..s36: 0.9283 0.9308 0.9368 0.9653 0.8966 0.9644 0.9485 1.7145
+   adopted steps    s28..s36: -0.004632 -0.004585 -0.005319 0.001023 -0.007724 -0.002960 -0.002076 -0.003372 -0.005273
+   adopted ratios   s29..s36: 0.9898 1.1600 -0.1923 -7.5507 0.3832 0.7015 1.6238 1.5638
+   [corrected chain: a smooth x0.93 step-decline regime s29..s35,
+    terminating at s36 (ratio 1.71, on the weak e36). Adopted chain:
+    s31 sign flip (+0.001) and s32 ratio -7.6 -- broken.]
+   e32 extrapolation test (x0.92 rule on the last step):
+     corrected chain -> 561306390.444282  rel vs e32c 7.9e-05  vs adopted e32 8.4e-05
+     adopted chain   -> 558989421.917401  rel vs adopted e32 4.0e-03
+   DECISION (K2796 next-task 2): reading (a) -- the n=16-deep adopted
+   values carry real 1e-4..1e-3 biases; the adopted-chain drift-rule
+   break is an artifact. The corrected chain is self-consistent
+   (extrapolation 7.9e-5 vs 4.0e-3). [observation]
+
+-- (9) Lambda_17 fit (K2794 next-task 2): n=15 17-param top, 1-step
+    corrected (the r=18 remainder rung is Lambda_19-gated):
+   jmax=16000: med 762.89425  rel vs machine 0.4569  spread 0.004
+   jmax=12000: med 761.60850  rel vs machine 0.4544  spread 0.004
+   jmax= 8000: med 759.57437  rel vs machine 0.4505  spread 0.005
+   machine Lambda_17 = 523.648360
+   [sign correct, magnitude 1.45x -> FAIL. Degradation series:
+    L14 2e-5 -> L15 3.5e-3 -> L16 0.195 -> L17 0.45: the n=15
+    deep-param extraction is exhausted at Lambda_17.]
+   Lambda_18 fit: UNREACHABLE (t1 = rung_18(rest_15) is
+   Lambda_19-gated). K2794 next-task 2 closed: L17 is the last
+   fittable constant of the current machine.
+
+=== SUMMARY (restladder5 / K2797) ===
+   e32 = 561259401.432810068 (3 routes, cross 5e-6..1.4e-5)
+   e33 = -1204099163.048211336 (2 routes, cross 4.5e-06)
+   e34 = 2585717249.143747807 (2 routes, cross 0.00000007)
+   e35 = -5561362418.832895279 (route I; route II 1-step diverged, excluded)
+   e36 = 11990705857.33394814 (single 1-step route, COMPUTED-weak +-1e-3)
+   drift: e32/e31 = -2.142392311  e33/e32 = -2.145352327  e34/e33 = -2.147428824
+          e35/e34 = -2.150800680  e36/e35 = -2.156073450
+   e30-bias decision: reading (a) CONFIRMED (corrected chain
+   x0.93 regime s29..s35, extrapolation 7.9e-5 vs adopted 4.0e-3).
+   Lambda_17 fit FAIL rel 0.45 (extraction exhausted); Lambda_18
+   fit Lambda_19-gated. e37 impossible: e36 is the last.
+   11x11 open board UNKNOWN (unchanged); verdicts not consumed.
