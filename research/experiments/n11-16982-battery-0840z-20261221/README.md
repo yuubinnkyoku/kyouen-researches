@@ -1,4 +1,4 @@
-# n11-16982 battery (0840z, 2026-12-21) â class 16982@59 cost-child battery
+# n11-16982 battery (0840z, 2026-12-21) - class 16982@59 cost-child battery
 
 Class 16982 (viable_rank 81 under ifadopted_r6, u59 band, groups_served 3;
 per-class-summary row `81,16982,59,59` of the published u59 band scan in
@@ -52,6 +52,11 @@ From-scratch start; claim pushed before measurement
   (08:38Z, this host): gate 2 passes node-exact `88,0,15000000,2,2794769`,
   third `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792.
   0/59 keys measured yet. Verdict CSV published at closure.
+- Staging note: the first kit push (0e65d841) published this README with a
+  UTF-8 encoding corruption of the title em dash (blob db959c7f; the
+  base64->atob push route mangles non-ASCII bytes). Repaired by re-push with
+  a pure-ASCII title and a regenerated MANIFEST; all other 9 kit files of
+  the first push were fetch-back verified blob-exact and are unchanged.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
