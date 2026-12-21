@@ -1,0 +1,101 @@
+=== rest(j) = j^15*(T_lo(x_trunc13)-1), e15 = rest/G' (Richardson) ===
+-- prec62 (valid j <~ 1e4):
+  j=    1000: rest=+140.313635  e15_raw=-1886.042708
+  j=   10000: rest=-1.116310  e15_raw=+15.005015
+  rich(1e3,1e4): e15 = +226.23253925
+-- prec130 (clean j <= 3e7; j=1e8 sits at the order-15 noise edge):
+  j=    1000000: rest=+140.8059574819  e15_raw=-1892.6603258698
+  j=    3000000: rest=+140.8062869030  e15_raw=-1892.6647538234
+  j=   10000000: rest=+140.8064022006  e15_raw=-1892.6663036108
+  j=   30000000: rest=+140.8064351429  e15_raw=-1892.6667464076
+  j=  100000000: rest=+140.8064461640  e15_raw=-1892.6668945496  [noise edge ~5e-6: excluded from gates]
+  rich(1e6,1e7):  e15 = -1892.6669678043
+  rich(3e6,3e7):  e15 = -1892.6669678059
+  closed form e15 = -1892.6669678061
+  (rest(j) = G'e15 + C/j + ...: the C/j trend holds with C ~ +494 across j=1e5..3e7; the j=1e8 excess ~5e-6 is prec130 rounding amplified by j^15, i.e. noise(T-1) ~ 5e-127)
+
+=== Newton e15_j at prec130 (end-to-end; deviation = e16/j) ===
+  j=   10000000: e15_j = -1892.66658295  (closed -1892.66696781, diff +3.85e-04)
+  j=  100000000: e15_j = -1892.66692248  (closed -1892.66696781, diff +4.53e-05)
+
+=== first e16 estimate (e16_j at prec130; j <= 3e7 only) ===
+  j=    1000000: e16_j = +3848.5722
+  j=    3000000: e16_j = +3848.5774
+  j=   10000000: e16_j = +3848.5792
+  j=   30000000: e16_j = +3848.5798
+  -> e16 ~= +3848.58 (4-point flat, rising ~7e-3 over the decade -> e17 < 0, |e17| ~ 8e3 rough)
+  -> ratio e16/e15 = 2.0334  (e14/e13 = 2.0033, e15/e14 = 2.0194)
+
+=== route (b): per-letter Decimal convolution of the d-array ===
+  C_H(pos  2) = -158.22077054
+  C_K(pos  3) = -152.34653518
+  C_L(pos  4) = -128.60032741
+  C_M(pos  5) = -92.47922543
+  C_N(pos  6) = -49.37855566
+  C_P(pos  7) = -4.38904366
+  C_Q(pos  8) = +37.91554696
+  C_R(pos  9) = +73.68704589
+  C_S(pos 10) = +99.99281185
+  C_T(pos 11) = +114.97090829
+  C_U(pos 12) = +117.93419521
+  C_V(pos 13) = +109.40780335
+  C_W(pos 14) = +91.08650163
+  C_X(pos 15) = +81.22609631
+  sum_p C_p (route b)      = +140.8064516140
+  G'(c0) * e15 (D-form)    = +140.8064516140
+  |route-b - D-form| = 2.87e-59  (prec62 noise floor ~1e-55)
+
+=== cross-validation vs K2774 (independent routes) ===
+-- my prec130 constants vs K2774 published constants (prefix match):
+  gamma     : PASS  (my prec130: 0.9399008873754018863276660999749214370305777480632493329548...)
+  delta     : PASS  (my prec130: -1.286212071467741006954506639716712351819858714613912137645...)
+  E4        : PASS  (my prec130: 1.9357585188332613287586244979242837274891261655393655152192...)
+  E5        : PASS  (my prec130: -3.130081125101938496044238453228439089098128298757694904231...)
+  E6        : PASS  (my prec130: 5.3378681382206101487107979926387324541517450425140436159872...)
+  E7        : PASS  (my prec130: -9.472127500279982554967859060418285814060094692605124242576...)
+  E8        : PASS  (my prec130: 17.325808578744591702471047342654115919519151924994389289133...)
+  E9        : PASS  (my prec130: -32.45049447913338615975516765177756497278272239626535848993...)
+  E10       : PASS  (my prec130: 61.939298222635166077972410126213239141528279761914018720389...)
+  E11       : PASS  (my prec130: -120.0647373512116855185853881626660973041604810240626302722...)
+  E12       : PASS  (my prec130: 235.73999347260099342739358880684699295713659088013680260703...)
+  E13       : PASS  (my prec130: -467.8943983748430931686658966683191189999502812586662412700...)
+  W0        : PASS  (my prec130: -54.49838791014612985994234136543508524324350425225033304908...)
+  Vc0       : PASS  (my prec130: 58.050689129104039506544906250134873624641398180656232827659...)
+  Ucc0      : PASS  (my prec130: -39.45807415916295024601143719194333685620534720916588930031...)
+  Tccc0     : PASS  (my prec130: 9.6937038795144690628105183494834972558974624991203203501832...)
+  Scccc0    : PASS  (my prec130: 7.9925494144226533286551412115427819767736349614721236515891...)
+  Rccccc0   : PASS  (my prec130: -7.091009669604015411720211645021870030880037340967565815317...)
+  Qcccccc0  : PASS  (my prec130: 1.6638560024353592686295503870260394630064084805267228631198...)
+  Pccccccc0 : PASS  (my prec130: -0.060905686669598328295922093388592050314607850482614849377...)
+  E14       : PASS  (my prec130: 937.29504584095381964383495807606095094859874725909023007933...)
+  constants cross-validation: PASS
+-- my prec130 closed-form e15 vs recorded observation -1892.667(2pt flat):
+  mine (prec130 D-form): -1892.6669678061
+  recorded (K2774)    : -1892.6670
+  |diff| = 3.22e-05  -> PASS
+-- my prec130 closed-form e14 vs K2774 published e14:
+  |diff| = 7.934e-53  (must be < 1e-50: 55-char truncation tail of a ~937-magnitude value)
+
+=== K2774 X(c0) preview incident: correlated-noise closure ===
+  excess14*j = +72.1530   excess15 = +72.1459
+  |excess14*j - excess15| = 0.0071  (relative 9.84e-05)
+  -> the two "independent" X(c0) estimates shared one noise field;
+     true X(c0) = +81.226096 (closed form, this kit)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  GAMMA : prec130 - prec62 = -5.5685e-58
+  DELTA : prec130 - prec62 = +1.6105e-58
+  E4    : prec130 - prec62 = -2.6908e-58
+  E5    : prec130 - prec62 = +3.8587e-58
+  E6    : prec130 - prec62 = -5.1380e-58
+  E7    : prec130 - prec62 = +5.6435e-58
+  E8    : prec130 - prec62 = -3.7000e-58
+  E9    : prec130 - prec62 = -6.7678e-58
+  E10   : prec130 - prec62 = +4.0212e-57
+  E11   : prec130 - prec62 = -1.3086e-56
+  E12   : prec130 - prec62 = +3.6292e-56
+  E13   : prec130 - prec62 = -9.4156e-56
+  E14   : prec130 - prec62 = +2.3166e-55
+  E15   : prec130 - prec62 = -5.5896e-55
+  (in-run prec62 arithmetic noise; extends the K2774 table)
+DBG-EQ15: PASS
