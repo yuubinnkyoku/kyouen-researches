@@ -1,7 +1,7 @@
 """How far is the F_2 Frobenius-class distribution from size-proportional?
 
 The literature says the proportion of smooth cubic surfaces with class C tends to #C/|W(E6)|
-as q grows.  The census of K2791 gives empirical frequencies at q = 2, so the deviation can be
+as q grows.  The census of K2793 gives empirical frequencies at q = 2, so the deviation can be
 measured rather than assumed.  Aggregated by trace t the comparison is especially clean, since
 t is what the literature classifies first.
 """

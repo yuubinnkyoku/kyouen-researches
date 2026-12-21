@@ -1,6 +1,6 @@
 """Which level reveals the eight count-inconsistent surfaces from the F_2 census?
 
-K2791 found eight surfaces whose point counts match no class, and one of them is singular only
+K2793 found eight surfaces whose point counts match no class, and one of them is singular only
 over F_16.  K2596 says four levels always suffice, so every one of the eight should be caught
 by the level-4 scan.  This checks all eight and records the first level that catches each.
 """
