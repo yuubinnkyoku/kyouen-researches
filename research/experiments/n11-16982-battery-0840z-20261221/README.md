@@ -49,9 +49,18 @@ From-scratch start; claim pushed before measurement
 ## Status
 
 - **IN PROGRESS (0840z start).** k18cal START bracket PASS at staging
-  (08:38Z, this host): gate 2 passes node-exact `88,0,15000000,2,2794769`,
-  third `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792.
-  0/59 keys measured yet. Verdict CSV published at closure.
+  (08:38Z, this host) and re-run PASS by the driver at slice start (08:42Z;
+  raw files carry both runs, all pins node-exact): gate
+  `88,0,15000000,2,2794769`, third
+  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792.
+- ck1 (08:47Z): 1/59 measured. 561738 (the dual-service key, first in
+  priority order) LOSS(2) two-impl @15M: gate 4/4 fresh-cold node-exact,
+  gate nodes 2,830,165 on all 4 passes, third A/B
+  pair-identical 3,224,249 (ttOverwrites=76198), legal 88 match.
+  Cross-battery node-exact determinism check PASS: identical gate/third
+  node counts to the published 29046 verdict row for the same key
+  (different host/session, 2026-12-19). 0 WIN so far,
+  STOP_AT_WIN not fired. Verdict CSV published at closure.
 - Staging note: the first kit push (0e65d841) published this README with a
   UTF-8 encoding corruption of the title em dash (blob db959c7f; the
   base64->atob push route mangles non-ASCII bytes). Repaired by re-push with
