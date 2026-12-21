@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # eng10check.py - engine10 (tenth-order, ORD=11, x^0..x^10) verification for
-# the K_9 preparation kit. Three deterministic modes, 72-digit Decimal:
+# the K_9 preparation kit. Four deterministic modes, 72-digit Decimal:
 #
 #  (A) regression: engine10 T_hi/T_lo coefficients x^0..x^9 are dict-exact
 #      identical to engine9 (post-corrigendum), x^10 (V_hi/V_lo) is new;
@@ -16,6 +16,10 @@
 #      extrapolation es(j) = j^10*(T - 1 - sum_{k<=9} coeff_k/j^k) at
 #      j=1e5,1e6, v_num = (j2*es2 - j1*es1)/(j2-j1); 10 points per side,
 #      |v_num - v_poly| < 1e-7 expected (truncation ~X/(j1*j2) ~ 1e-10).
+#  (D) W9 preview: [x^10](cos(w)-1) structure - the pure tau^10 constant
+#      -(2*tau)^10/3628800 = -4*tau^10/14175 is PRESENT (tau-pure-constant
+#      series: tau^8 in W7 -> tau^9 absent in W8 -> tau^10 revives in W9,
+#      exactly when the W order is even since cos has even powers only).
 import os
 import sys
 
@@ -154,8 +158,51 @@ def main():
           f" num={str(v_num)[:34]} |d|={d:.2E} {'OK' if good else 'FAIL'}")
     P(f"  mode C: {'ALL OK' if okC else 'FAIL'}")
 
+    # --- mode D: W9 preview - [x^10](cos(w)-1) structure
     P("")
-    allok = okA and okB and okC
+    P("=== mode D: W9 preview - [x^10](cos(w)-1) structure ===")
+    okD = True
+    geom = e10._geom_series(e10.TAU)
+    w = [{} for _ in range(e10.ORD)]
+    for i in range(1, e10.ORD):
+        w[i] = e10.pscale(geom[i - 1], D(2))
+    w2 = e10.smul(w, w)
+    w4 = e10.smul(w2, w2)
+    w6 = e10.smul(w4, w2)
+    w8 = e10.smul(w4, w4)
+    w10 = e10.smul(w8, w2)
+    cw = e10.sadd(e10.sadd(e10.s_const(e10.const(1)),
+                           e10.sscale(w4, e10.const(D(1) / D(24)))),
+                  e10.sadd(e10.sscale(w2, e10.const(D(-1) / D(2))),
+                           e10.sscale(w6, e10.const(D(-1) / D(720)))))
+    cw = e10.sadd(cw, e10.sscale(w8, e10.const(D(1) / D(40320))))
+    cw = e10.sadd(cw, e10.sscale(w10, e10.const(D(-1) / D(3628800))))
+    cm1 = e10.ssub(cw, e10.s_const(e10.const(1)))
+    c10 = cm1[10]
+    P(f"  [x^10](cos(w)-1): {len(c10)} monomials, "
+      f"B-exponents {sorted(k[6] for k in c10)}")
+    # pure tau^10 constant (B-free) must be -(2*tau)^10/3628800 = -4/14175:
+    key = (0, 0, 0, 0, 0, 10, 0)
+    pt = c10.get(key, None)
+    exp = D(-4) / D(14175)
+    good = pt is not None and abs(pt - exp) <= D(10) ** -71
+    okD = okD and good
+    P(f"  pure tau^10 constant: {str(pt)[:44]}"
+      f" expected -4/14175 = {str(exp)[:44]} {'OK' if good else 'FAIL'}")
+    P("  (tau-pure-constant series: tau^8 in W7 (K2785) -> tau^9 absent"
+      " in W8 (K2786) -> tau^10 REVIVES in W9: cos has even powers only,")
+    P("   so the pure constant appears exactly when the W order is even)")
+    # b=0 evaluation: w = 2*tau*x exactly, so [x^10] = -(2*tau)^10/3628800
+    val = hh.peval(c10, D(0))
+    expv = -(D(2) * hh.TAU) ** 10 / D(3628800)
+    good = abs(val - expv) <= D(10) ** -70
+    okD = okD and good
+    P(f"  peval(b=0) vs -(2*tau)^10/3628800: |d| = {abs(val - expv):.2E}"
+      f" {'OK' if good else 'FAIL'}")
+    P(f"  mode D: {'ALL OK' if okD else 'FAIL'}")
+
+    P("")
+    allok = okA and okB and okC and okD
     P("ALL MODES: " + ("ALL OK" if allok else "FAIL"))
     print("\n".join(out))
     return 0 if allok else 1

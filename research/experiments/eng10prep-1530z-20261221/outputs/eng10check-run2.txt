@@ -31,4 +31,12 @@ engine10 ORD = 11 (x^0..x^10); engine9 ORD = 10
   T_lo c=c0+2: V poly=-37.104300573077791936376098741591 num=-37.104300559260174193437456312045 |d|=1.38E-8 OK
   mode C: ALL OK
 
+=== mode D: W9 preview - [x^10](cos(w)-1) structure ===
+  [x^10](cos(w)-1): 5 monomials, B-exponents [0, 2, 4, 6, 8]
+  pure tau^10 constant: -0.00028218694885361552028218694885361552028 expected -4/14175 = -0.00028218694885361552028218694885361552028 OK
+  (tau-pure-constant series: tau^8 in W7 (K2785) -> tau^9 absent in W8 (K2786) -> tau^10 REVIVES in W9: cos has even powers only,
+   so the pure constant appears exactly when the W order is even)
+  peval(b=0) vs -(2*tau)^10/3628800: |d| = 4.00E-83 OK
+  mode D: ALL OK
+
 ALL MODES: ALL OK
