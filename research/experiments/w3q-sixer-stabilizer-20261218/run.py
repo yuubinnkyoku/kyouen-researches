@@ -849,6 +849,47 @@ def gate_das_consistency():
             "q3_trace_combined_p": qt["combined"]["p_tv"]}
 
 
+def gate_table_crosscheck():
+    """The two model transcriptions of Das Table 1 and which is consistent (K2913)."""
+    import json
+    with open(os.path.join(OUT, "table_crosscheck.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("CROSS/two_transcriptions_agree_except_three_classes",
+         d["n_muse"] == 25 and d["n_deepseek"] == 25 and d["same_keys"] is True
+         and d["sizes_agree"] is True and len(d["differences"]) == 3,
+         [d["n_muse"], d["n_deepseek"], len(d["differences"])])
+    keys = {(tuple(x["cycle_type"]), x["trace"]) for x in d["differences"]}
+    gate("CROSS/differences_are_C9_C24_C25",
+         keys == {((3,) * 9, 1), ((10, 5, 5, 5, 2), 0), ((12, 6, 4, 4, 1), 2)},
+         sorted(str(k) for k in keys))
+    gate("CROSS/muse_satisfies_the_sum_rule_deepseek_fails",
+         all(d["sum_rule"][q]["muse_ok"] and not d["sum_rule"][q]["deepseek_ok"]
+             for q in ("2", "3", "4", "5", "7")),
+         {q: [d["sum_rule"][q]["muse_ok"], d["sum_rule"][q]["deepseek_ok"]]
+          for q in ("2", "3", "4", "5", "7")})
+    gate("CROSS/deepseek_excess_is_1440q3_plus_864q2_plus_576q_minus_5760",
+         all(d["sum_rule"][q]["deepseek"] - d["sum_rule"][q]["target"]
+             == 1440 * int(q) ** 3 + 864 * int(q) ** 2 + 576 * int(q) - 5760
+             for q in ("2", "3", "4", "5", "7")),
+         {q: d["sum_rule"][q]["deepseek"] - d["sum_rule"][q]["target"]
+          for q in ("2", "3", "4", "5", "7")})
+    gate("CROSS/zero_q2_muse_matches_ledger_deepseek_not",
+         d["zero_q2"]["muse_matches"] is True
+         and d["zero_q2"]["deepseek_matches"] is False
+         and d["zero_q2"]["ledger"] == 7,
+         d["zero_q2"])
+    c9 = d["c9_q2"]
+    gate("CROSS/deepseek_predicts_C9_at_q2_expected_6.73_but_ledger_absent",
+         c9["deepseek_P2"] == 18 and c9["expected_in_654"] == 6.73
+         and c9["poisson_p_zero"] == 0.0012 and c9["muse_P2"] == 0,
+         c9)
+    return {"differences": len(d["differences"]),
+            "muse_sum_rule_ok": all(d["sum_rule"][q]["muse_ok"] for q in "23457"),
+            "deepseek_sum_rule_ok": all(d["sum_rule"][q]["deepseek_ok"] for q in "23457"),
+            "zero_q2_muse_matches": d["zero_q2"]["muse_matches"],
+            "c9_expected_in_654": c9["expected_in_654"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1358,6 +1399,7 @@ def main():
     das_out = gate_das()
     f3b_out = gate_f3b_and_trace()
     dasc_out = gate_das_consistency()
+    cross_out = gate_table_crosscheck()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1414,6 +1456,7 @@ def main():
         "das_exact": das_out,
         "f3_second_batch": f3b_out,
         "das_consistency": dasc_out,
+        "table_crosscheck": cross_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

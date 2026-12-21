@@ -1,0 +1,233 @@
+{
+ "c9_q2": {
+  "deepseek_P2": 18,
+  "deepseek_prob": 0.01029,
+  "expected_in_654": 6.73,
+  "ledger_absent": true,
+  "muse_P2": 0,
+  "poisson_p_zero": 0.0012
+ },
+ "differences": [
+  {
+   "cycle_type": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "deepseek": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "muse": [
+    -3,
+    0,
+    -2,
+    12
+   ],
+   "size": 480,
+   "trace": 1
+  },
+  {
+   "cycle_type": [
+    10,
+    5,
+    5,
+    5,
+    2
+   ],
+   "deepseek": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "muse": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "size": 5184,
+   "trace": 0
+  },
+  {
+   "cycle_type": [
+    12,
+    6,
+    4,
+    4,
+    1
+   ],
+   "deepseek": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "muse": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "size": 4320,
+   "trace": 2
+  }
+ ],
+ "n_deepseek": 25,
+ "n_muse": 25,
+ "same_keys": true,
+ "sizes_agree": true,
+ "sum_rule": {
+  "2": {
+   "deepseek": 839808,
+   "deepseek_ok": false,
+   "muse": 829440,
+   "muse_ok": true,
+   "target": 829440
+  },
+  "3": {
+   "deepseek": 4241664,
+   "deepseek_ok": false,
+   "muse": 4199040,
+   "muse_ok": true,
+   "target": 4199040
+  },
+  "4": {
+   "deepseek": 13373568,
+   "deepseek_ok": false,
+   "muse": 13271040,
+   "muse_ok": true,
+   "target": 13271040
+  },
+  "5": {
+   "deepseek": 32598720,
+   "deepseek_ok": false,
+   "muse": 32400000,
+   "muse_ok": true,
+   "target": 32400000
+  },
+  "7": {
+   "deepseek": 125002368,
+   "deepseek_ok": false,
+   "muse": 124467840,
+   "muse_ok": true,
+   "target": 124467840
+  }
+ },
+ "zero_q2": {
+  "deepseek_matches": false,
+  "deepseek_zero_set": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    7
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    -1
+   ],
+   [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    3
+   ],
+   [
+    6,
+    6,
+    6,
+    6,
+    3,
+    -1
+   ]
+  ],
+  "ledger": 7,
+  "muse_matches": true
+ }
+}

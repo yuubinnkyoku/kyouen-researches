@@ -1,0 +1,53 @@
+I have the primary sources. Let me compute the coefficient expansions exactly.
+## Sources & normalization
+
+Table 1 of Das, *Arithmetic statistics on cubic surfaces* (arXiv:2002.11183), gives for each class $c$ the **monic degree‑4 polynomial**
+$$P_c(q)=\Big(\#\{S:\mathrm{Frob}_{q,S}\in c\}/\#\mathrm{PGL}_4(\mathbb F_q)\Big)\cdot\frac{|W(E_6)|}{|c|}.$$
+So the **actual count** is
+$$\#\{S:\mathrm{Frob}_{q,S}\in c\}=P_c(q)\cdot\#\mathrm{PGL}_4(\mathbb F_q)\cdot |c|/|W(E_6)|,\qquad |W(E_6)|=51840 .$$
+Here $S$ runs over smooth cubic **forms up to scalar** (points of $X=\mathbb P^{19}\setminus\Delta$), i.e. genuine surfaces over $\mathbb F_q$, once per projective form. Class data (orders, $|c|$, trace, 27‑line orbits) are from the corrected Manin–Swinnerton‑Dyer table of Banwait–Fité–Loughran (arXiv:1606.00300, Table 7.1); I cross‑checked the $c_i\!\leftrightarrow\!C_i$ and V₆‑label correspondences against the character table (arXiv:2002.11183 §3) and against Trepalin's appendix.
+
+**Uniform random smooth cubic form.** Scaling does not change the class, so
+$$\Pr[\mathrm{Frob}\in c]=\frac{P_c(q)\,|c|}{\sum_{c'}P_{c'}(q)\,|c'|},\qquad \sum_{c'}P_{c'}(q)|c'|=51840q^4+1440q^3+864q^2+576q-5760 .$$
+Also $\#S(\mathbb F_q)=q^2+\mathrm{tr}\cdot q+1$.
+
+## Table (C_i · V₆‑label | 27‑line cycle type | #C | tr | (a,b,c,d) for $q^4{+}aq^3{+}bq^2{+}cq{+}d$)
+
+```
+C1  (1^6)                  1^27          1     7   (-15, 81,-185, 150)
+C2  (1^2,2^2)              2^10 1^7    270     3   ( -3, -3,   7,   6)
+C3  (1^-2,2^4)             2^12 1^3     45    -1   ( -7,  9,  23, -42)
+C4  (1^2,2^-2,4^2)         4^6 1^3     540     3   (  1, -3,  -5,  -2)
+C5  (2,4)                  4^5 2^3 1  3240     1   ( -1, -1,  -1,  -2)
+C6  (1^3,3)                3^6 1^9     240     4   (  0,  0,   1,   0)
+C7  (1,2,3^-1,6)           6^3 2^3 1^3 1440    2   (  2,  0,  -1,   0)
+C8  (1^-1,2^2,3)           6^2 3^2 2^4 1 2160  0   (  0,  0,   1,   0)
+C9  (3^2)                  3^9         480     1   (  0,  0,   1,   0)
+C10 (1^-2,2,6)             6^4 3      1440    -1   ( -1,  0,  -4,   0)
+C11 (1^-3,3^3)             3^9          80    -2   (  3,  0,  -5,  -3)
+C12 (1,2^-2,3^-1,6^2)      6^4 3       720     2   ( -1,  0,  -1,  -3)
+C13 (1^-1,2,3,4^-1,6^-1,12)12^2 3     4320     0   (  1,  0,   1,   1)
+C14 (3^-1,9)               9^3        5760     1   (  0,  0,   1,   0)
+C15 (1,5)                  5^5 1^2    5184     2   (  0,  1,   0,   0)
+C16 (1^4,2)                2^6 1^15     36     5   ( -5,  9,  -5,   0)
+C17 (2^3)                  2^12 1^3    540     1   ( -1, -3,   3,   0)
+C18 (1^2,4)                4^5 2 1^5  1620     3   (  1, -1,  -1,   0)
+C19 (1^-2,2^2,4)           4^5 2^3 1   540    -1   ( -3,  3,  -1,   0)
+C20 (2,4^-1,8)             8^3 2 1    6480     1   (  1,  1,   1,   0)
+C21 (1,2,3)                6 3^4 2^3 1^3 1440 2   ( -2,  0,   1,   0)
+C22 (1^-2,2,3^2)           6^2 3^5    1440    -1   (  1,  0,  -2,   0)
+C23 (6)                    6^4 3      4320     1   ( -1,  0,   0,   0)
+C24 (1,2^-1,3^-1,4,6)      12 6 4^2 1 4320     2   (  0, -1,   0,   0)
+C25 (1^-1,2,5)             10 5^3 2   5184     0   (  0,  0,  -1,   0)
+```
+
+Your requested rows: identity = **C1**; $2^{12}1^3$ tr $1$ = **C17**, tr $-1$ = **C3**; $(4,4^6 1^3)$ tr $3$ = **C4**; $(6,6^4 3)$ tr $-1$ = **C10**; $(3,1),(6,1),(9,1)$ = **C9, C23, C14**; $(10,0),(12,0)$ = **C25, C13**.
+
+## Flags / checks
+
+- **No polynomial is uncertain** — all 25 are read off Table 1. Sanity checks: $\sum|c|=51840$; every $\#\{S:\mathrm{Frob}\in c\}$ is a non‑negative integer for $q=2,3,4,5,7,8,9$ (175/175 passed); e.g. $\#X(\mathbb F_2)=326592$.
+- **Not errors:** C6, C8, C14 genuinely share $P=q^4+q$; the three classes with 27‑type $6^4 3$ (C10, C12, C23) differ only in trace. So the polynomial alone does not separate every class — key on (order, trace).
+- The 27‑line column is the multiset of orbit lengths from BFL's corrected orbit type (their "Column 8"), i.e. the true permutation cycle type on the 27 lines. If your census uses Schläfli‑graph orbit *types* (e.g. $6_{2,3}$) rather than plain partitions, that is a finer invariant than what I tabulate.
+- The V₆‑label ↔ $C_i$ pairing is forced by (order, trace, #fixed lines) for 21 classes; for the four order‑6 classes C7, C10, C21, C22 I pinned it by matching eigenvalues from the character table (C7↔(1,2,3⁻¹,6), C10↔(1⁻²,2,6), C21↔(1,2,3), C22↔(1⁻²,2,3²)). Confident.
+
+Note the two common mislabels: Das's V₆ "cycle type" $(1^2,4)$ is **not** a partition of 27 — it is the action on the 6‑dim reflection rep. The 27‑line type of C18 is $4^5\,2\,1^5$.

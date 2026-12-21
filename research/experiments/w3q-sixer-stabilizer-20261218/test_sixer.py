@@ -965,6 +965,52 @@ class DasConsistencyTests(unittest.TestCase):
         self.assertEqual(qt["combined_prop"]["tv"], 0.0347)
 
 
+class TableCrosscheckTests(unittest.TestCase):
+    """The two model transcriptions of Das Table 1 and which is consistent (K2913)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "table_crosscheck.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_tables_agree_except_three_classes(self):
+        self.assertEqual(self.d["n_muse"], 25)
+        self.assertEqual(self.d["n_deepseek"], 25)
+        self.assertTrue(self.d["same_keys"])
+        self.assertTrue(self.d["sizes_agree"])
+        self.assertEqual(len(self.d["differences"]), 3)
+
+    def test_differences_are_C9_C24_C25(self):
+        keys = {(tuple(x["cycle_type"]), x["trace"]) for x in self.d["differences"]}
+        self.assertEqual(keys, {((3,) * 9, 1), ((10, 5, 5, 5, 2), 0),
+                                ((12, 6, 4, 4, 1), 2)})
+
+    def test_muse_sum_rule_holds_deepseek_fails(self):
+        for q in "23457":
+            self.assertTrue(self.d["sum_rule"][q]["muse_ok"])
+            self.assertFalse(self.d["sum_rule"][q]["deepseek_ok"])
+
+    def test_deepseek_excess_is_the_stated_polynomial(self):
+        for q in "23457":
+            diff = self.d["sum_rule"][q]["deepseek"] - self.d["sum_rule"][q]["target"]
+            self.assertEqual(diff, 1440 * int(q) ** 3 + 864 * int(q) ** 2
+                             + 576 * int(q) - 5760)
+
+    def test_zero_set_at_q2(self):
+        z = self.d["zero_q2"]
+        self.assertTrue(z["muse_matches"])
+        self.assertFalse(z["deepseek_matches"])
+        self.assertEqual(z["ledger"], 7)
+
+    def test_deepseek_predicts_C9_at_q2(self):
+        c9 = self.d["c9_q2"]
+        self.assertEqual(c9["deepseek_P2"], 18)
+        self.assertEqual(c9["expected_in_654"], 6.73)
+        self.assertEqual(c9["poisson_p_zero"], 0.0012)
+        self.assertEqual(c9["muse_P2"], 0)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

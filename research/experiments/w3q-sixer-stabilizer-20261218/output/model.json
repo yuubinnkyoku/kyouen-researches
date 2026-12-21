@@ -3481,10 +3481,188 @@
    ],
    "gate": "DASCHK/q3_trace_combined_beats_proportional",
    "ok": true
+  },
+  {
+   "detail": [
+    25,
+    25,
+    3
+   ],
+   "gate": "CROSS/two_transcriptions_agree_except_three_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    "((10, 5, 5, 5, 2), 0)",
+    "((12, 6, 4, 4, 1), 2)",
+    "((3, 3, 3, 3, 3, 3, 3, 3, 3), 1)"
+   ],
+   "gate": "CROSS/differences_are_C9_C24_C25",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": [
+     true,
+     false
+    ],
+    "3": [
+     true,
+     false
+    ],
+    "4": [
+     true,
+     false
+    ],
+    "5": [
+     true,
+     false
+    ],
+    "7": [
+     true,
+     false
+    ]
+   },
+   "gate": "CROSS/muse_satisfies_the_sum_rule_deepseek_fails",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": 10368,
+    "3": 42624,
+    "4": 102528,
+    "5": 198720,
+    "7": 534528
+   },
+   "gate": "CROSS/deepseek_excess_is_1440q3_plus_864q2_plus_576q_minus_5760",
+   "ok": true
+  },
+  {
+   "detail": {
+    "deepseek_matches": false,
+    "deepseek_zero_set": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      7
+     ],
+     [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      -1
+     ],
+     [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1,
+      1
+     ],
+     [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      3,
+      -1
+     ]
+    ],
+    "ledger": 7,
+    "muse_matches": true
+   },
+   "gate": "CROSS/zero_q2_muse_matches_ledger_deepseek_not",
+   "ok": true
+  },
+  {
+   "detail": {
+    "deepseek_P2": 18,
+    "deepseek_prob": 0.01029,
+    "expected_in_654": 6.73,
+    "ledger_absent": true,
+    "muse_P2": 0,
+    "poisson_p_zero": 0.0012
+   },
+   "gate": "CROSS/deepseek_predicts_C9_at_q2_expected_6.73_but_ledger_absent",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 226,
+ "gates_total": 232,
  "incidence": {
   "collision": [
    {
@@ -5768,6 +5946,13 @@
    "(3,45,57)": "order 2, 2^12 1^3, t=-1"
   },
   "total_forms": 1048575
+ },
+ "table_crosscheck": {
+  "c9_expected_in_654": 6.73,
+  "deepseek_sum_rule_ok": false,
+  "differences": 3,
+  "muse_sum_rule_ok": true,
+  "zero_q2_muse_matches": true
  },
  "trace_census": {
   "homogeneity_chi2": 5.03,
