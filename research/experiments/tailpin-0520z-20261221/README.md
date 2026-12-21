@@ -65,3 +65,45 @@ python3 explore.py                           # 設計パラメータの float �
 | 反例3件+BAD_s1件の c_max/s_max 全確定 | PROVED級（375・5013 は K2758 メンバー全列挙・52404・2781506 は本キット） |
 | tail 中間帯の g(k)/holeL 単調減少（一般 j） | 未証明（本キットは単調性を使わない区間被覆で回避・K2758 次課題1は一般則として残る） |
 | 11×11 空盤 | UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示） |
+
+## 追試: badpin census（汎用版 tailpin2.py・同セッション）
+
+tailpin2.py は (C) を BAD 非発火 j に一般化する（+1 候補の一意性と
+blocked 認証・PROOF.md §10）。K2758/K2759 の全「極値・グレージング j」
+18件を一括で PROVED級ピン留めした（outputs/badpin-run{1,2}.txt・
+決定性 2 回 byte 一致・md5 1827dd9d80eeef376872786828f8c59c）:
+
+- **回帰 4件**（375・5013・52404・2781506）は既知の厳密値
+  （K2758 メンバー全列挙・tailpin.py）と完全一致。
+- **新規 14件**はすべて c_max = cForm・s_max = sForm（BAD 非発火・
+  全帯 certified）: s グレージング 1156027・958766・DD near-miss
+  4406985/9218503/12404542/17216060・window-cover min 19997561/1999974・
+  birth-cover min 19181152・cover min 554・K_lo′ graze 1091108・
+  K_hi graze 1560559・step-block min 982/995。gap ∈ {0,1} の両方で成立。
+- **最接近非発火の更新**: j=12404542 の block margin
+  **+2.5506683788e-16**（s 側・60桁）が従来の最接近 j=1156027
+  （+7.9162054407e-15）を下回る。c 側でも j=9218503（+9.2375e-16）・
+  j=17216060（+6.2264e-16）が 1e-15 未満。
+- sgraze 公表値との独立交叉検証: j=1156027 block +7.9162054407e-15・
+  j=1091108 の T_lo(K_lo′)−1 = 2.380931e-14 が K2758 の 40 桁値と一致。
+
+| j | K_lo′ | gap | parity | c_max | s_max | 役割 |
+|---|---|---|---|---|---|---|
+| 375 | 1650 | 0 | 偶 | 825 = cForm+1 | 450 = sForm | 回帰（K2758 全列挙） |
+| 5013 | 21982 | 0 | 偶 | 10991 = cForm+1 | 5978 = sForm | 回帰 |
+| 52404 | 229734 | 0 | 偶 | 114867 = cForm+1 | 62463 = sForm | 回帰（tailpin.py） |
+| 2781506 | 12193533 | 0 | 奇 | 6096766 = cForm | 3315261 = sForm+1 | 回帰 |
+| 1156027 | 5067781 | 0 | 奇 | 2533890 = cForm | 1377863 = sForm | s グレージング |
+| 958766 | 4203031 | 0 | 奇 | 2101515 = cForm | 1142749 = sForm | sLo min@1e6 |
+| 4406985 | 19319285 | 0 | 奇 | 9659642 = cForm | 5252657 = sForm | DD near-miss |
+| 9218503 | 40411950 | 0 | 偶 | 20205974 = cForm | 10987472 = sForm | DD near-miss |
+| 12404542 | 54378863 | 0 | 奇 | 27189431 = cForm | 14784889 = sForm | DD near-miss（最接近非発火） |
+| 17216060 | 75471528 | 0 | 偶 | 37735763 = cForm | 20519704 = sForm | DD near-miss |
+| 19997561 | 87665033 | 0 | 奇 | 43832516 = cForm | 23834955 = sForm | window-cover min@2e7 |
+| 1999974 | 8767464 | 0 | 偶 | 4383731 = cForm | 2383758 = sForm | window-cover min@2e6 |
+| 19181152 | 84086071 | 1 | 奇 | 42043035 = cForm | 22861883 = sForm | birth-cover min@2e7 |
+| 554 | 2435 | 1 | 奇 | 1217 = cForm | 663 = sForm | cover min@j≤1000 |
+| 1091108 | 4783191 | 1 | 奇 | 2391595 = cForm | 1300487 = sForm | K_lo′ グレージング |
+| 1560559 | 6841163 | 1 | 奇 | 3420581 = cForm | 1860022 = sForm | K_hi グレージング |
+| 982 | 4311 | 0 | 奇 | 2155 = cForm | 1173 = sForm | step-block min c-odd |
+| 995 | 4368 | 0 | 偶 | 2183 = cForm | 1189 = sForm | step-block min s-even |
