@@ -1,0 +1,17 @@
+# cohort C manifest-repo audit summary (1920Z, 2026-12-13, first publication)
+enumeration: manifest-paths-all.txt = 1191 unique repo paths carrying a MANIFEST file
+  (partitioned search union across prior cohort A / cohort B / Nov-27 enumeration passes)
+cohort C scope: paths NOT already audited by cohort A, cohort B, or the Nov-27 pass
+worklist: 1110 scopes, tiered (T1 n11-unaudited 567 -> T4 -> T2 non-n11 397 -> T3)
+progress at publication: 20/1110 scopes DONE (idx 0-19), 1 scope partial (idx 20, retry-pending, rate-limit)
+rows recorded: 345 (DONE scopes: 321 rows = 316 ok + 3 mism + 2 parse-skip; idx20 partial: 6 ok + 23 retry-pending)
+mismatches: 3, all in FINDING C1 (n11-1016-closeout-kit-1850z-20261209)
+  - output/assemble-run1.txt, output/assemble-run2.txt, output/raw-k18cal.txt
+  - classification: wrong-at-publish sha256 pins (publish-time mispin), NOT post-publish edits
+  - the 2 parse-skip lines in the same manifest are (git blob) pins, verified separately:
+    verify_closeout_1016_v2.sh -> git blob sha1 ba90849bc159edebf83115e6e046ae19786131e6 MATCH
+    preverify_1016.py -> git blob sha1 0d5d19ceab324490ba78b484d0e0fb1a545bc40c MATCH
+missing files: 0 across DONE scopes
+hash engines: sha256 = independent JS implementation cross-validated vs emn178/js-sha256 (9 cases incl. 15KB real file + FIPS long vectors, all agree);
+  sha1/git-blob = emn178/js-sha1 0.9.0 (MIT), FIPS vectors PASS + validated against GitHub's own git blob sha1 of js-sha1 src/sha1.js (e1370860...) via API fetch
+resumable state: state-cohortc.jsonl (idx -> done/partial); audit-rows-cohortc.jsonl (per-pin rows, scope_idx keyed); runner design self-heals nodata/transient rows on resume

@@ -1,0 +1,84 @@
+== mode [0] endpoint decompositions (A)/(B) ==
+OK   identity (A) h_lo/sqrt2 single-cosine form  max|dh|=1.110e-15 over 27609 members
+OK   identity (B) h_hi/sqrt2 single-cosine form  max|dh|=1.055e-15
+== mode [1] PHASE-EXACT: conditional <=> cos(2ru-pi/4)<T_lo AND cos(rw-pi/4)>T_hi ==
+OK   phase-window equivalence  0 mismatches over 489544 member-evals
+OK   T_lo > T_hi always (sliver nonempty)  min(T_lo-T_hi)=1.862e-3 at {"j":0,"k":300}
+     agreement margin >= 3.465e-7 (min nonzero distance to a threshold)
+== mode [2] confinement census: where do conditional members live? ==
+     j= 0 cond=   4 maxK=7 leftMaxS=3 rightMaxC=-1 K2=-1(ach s={})
+     j= 1 cond=  21 maxK=20 leftMaxS=4 rightMaxC=5 K2=11(ach s={3,4,5})
+     j= 2 cond=  47 maxK=40 leftMaxS=5 rightMaxC=7 K2=19(ach s={3})
+     j= 3 cond=  75 maxK=66 leftMaxS=7 rightMaxC=9 K2=29(ach s={3})
+     j= 4 cond= 114 maxK=98 leftMaxS=8 rightMaxC=11 K2=41(ach s={3})
+     j= 5 cond= 157 maxK=137 leftMaxS=9 rightMaxC=13 K2=55(ach s={3})
+     j= 6 cond= 206 maxK=181 leftMaxS=10 rightMaxC=16 K2=71(ach s={3})
+     j= 7 cond= 263 maxK=232 leftMaxS=11 rightMaxC=18 K2=89(ach s={3})
+     j= 8 cond= 320 maxK=290 leftMaxS=13 rightMaxC=20 K2=109(ach s={3})
+     j= 9 cond= 390 maxK=353 leftMaxS=14 rightMaxC=22 K2=131(ach s={3})
+     j=10 cond= 461 maxK=423 leftMaxS=15 rightMaxC=24 K2=155(ach s={3})
+     j=11 cond= 549 maxK=500 leftMaxS=16 rightMaxC=27 K2=182(ach s={3})
+     j=12 cond= 631 maxK=582 leftMaxS=17 rightMaxC=29 K2=210(ach s={3})
+     j=13 cond= 649 maxK=600 leftMaxS=19 rightMaxC=31 K2=241(ach s={3})
+     j=14 cond= 654 maxK=600 leftMaxS=20 rightMaxC=33 K2=274(ach s={3})
+     j=15 cond= 655 maxK=600 leftMaxS=21 rightMaxC=35 K2=309(ach s={3})
+     j=16 cond= 600 maxK=600 leftMaxS=22 rightMaxC=38 K2=345(ach s={3})
+     j=17 cond= 532 maxK=600 leftMaxS=23 rightMaxC=40 K2=384(ach s={3})
+     j=18 cond= 448 maxK=600 leftMaxS=24 rightMaxC=42 K2=426(ach s={3})
+     j=19 cond= 496 maxK=469 leftMaxS=26 rightMaxC=44 K2=469(ach s={3})
+     j=20 cond= 536 maxK=514 leftMaxS=27 rightMaxC=46 K2=514(ach s={3})
+     j=21 cond= 585 maxK=561 leftMaxS=28 rightMaxC=49 K2=561(ach s={3})
+     j=22 cond= 624 maxK=600 leftMaxS=29 rightMaxC=51 K2=600(ach s={3})
+     j=23 cond= 614 maxK=600 leftMaxS=30 rightMaxC=53 K2=600(ach s={3})
+     j=24 cond= 599 maxK=600 leftMaxS=32 rightMaxC=55 K2=600(ach s={3,548})
+     j=25 cond= 552 maxK=600 leftMaxS=33 rightMaxC=57 K2=600(ach s={3,546})
+     j=26 cond= 533 maxK=518 leftMaxS=34 rightMaxC=60 K2=518(ach s={4})
+     j=27 cond= 568 maxK=554 leftMaxS=35 rightMaxC=62 K2=554(ach s={4})
+     j=28 cond= 606 maxK=592 leftMaxS=36 rightMaxC=64 K2=592(ach s={4})
+     j=29 cond= 616 maxK=600 leftMaxS=38 rightMaxC=66 K2=600(ach s={4})
+     j=30 cond= 604 maxK=600 leftMaxS=39 rightMaxC=68 K2=600(ach s={4,535})
+     leftMaxS by j=0..30: [3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30, 32, 33, 34, 35, 36, 38, 39]
+     rightMaxC by j=0..30: [-1, 5, 7, 9, 11, 13, 16, 18, 20, 22, 24, 27, 29, 31, 33, 35, 38, 40, 42, 44, 46, 49, 51, 53, 55, 57, 60, 62, 64, 66, 68]
+OK   L1: left-side conditional => s = r-j <= 2j+5 (j=0..30, k<=600)  holds; sharp curve ~ 1.2j+3 reported above
+OK   L2: right-side conditional => c = k-r <= 3j+5  holds; curve = 2j+3+floor((j-1)/5) fit EXACT for j=1..30
+OK   L3: last non-core conditional (k=K2<600, j<=21) is the s=3 member r=j+3 (j>=2: uniquely)  j=1 debut overlap only
+OK   L4: K2(j) = k_death(j,3) asymptotic (K2749 add-4) within +-1.5 (j<=21); j>=26: s=4 death vs k_death(j,4) within +-3.5  anomalies (s=4 achiever): [{"j":26,"K2":518,"achS":[4],"kd4":"516.3"},{"j":27,"K2":554,"achS":[4],"kd4":"552.9"},{"j":28,"K2":592,"achS":[4],"kd4":"590.7"}]
+     NOTE: for j=26..28 the s=3 member is NOT conditional anywhere in k<=600 (its ep- interval
+     starts beyond the scan: k_off(j,3) > 600); the last non-core conditional in range is s=4.
+OK   L5: family maxK = linger maxK whenever linger has started (j=0..30, k<=600)  linger not yet started for j in [19,20,21,22,23,24,25,26,27,28,29,30] (k_off(j,2) > 600, consistent with K2748 k_last table)
+     -- mode [2b] s=3 interval for j=26..28, k<=1000 --
+     j=26: s=3 ep- interval = [619, 830]  k_death(j,3) asymptotic = 829.1 -> OK
+     j=27: s=3 ep- interval = [663, 890]  k_death(j,3) asymptotic = 889.0 -> OK
+     j=28: s=3 ep- interval = [710, 952]  k_death(j,3) asymptotic = 951.1 -> OK
+OK   s=3 interval for j=26..28 starts beyond 600 and ends at k_death(j,3) asymptotic +-1.5  (confirms k_off(j,3) > 600 and validates the general-s death formula there)
+== mode [3] thresholds asymptotics + sliver + large-k sign structure ==
+     j=0 k=10000 (T_lo-s2)/(sqrt2*u*(2j+3)/2)=0.99999999 (T_hi-s2)/(sqrt2*w*(j+1)/2)=0.99992145 sliver(dr units)=0.500139
+     j=0 k=1000000 (T_lo-s2)/(sqrt2*u*(2j+3)/2)=1.00000000 (T_hi-s2)/(sqrt2*w*(j+1)/2)=0.99999921 sliver(dr units)=0.500001
+     j=3 k=10000 (T_lo-s2)/(sqrt2*u*(2j+3)/2)=1.00028793 (T_hi-s2)/(sqrt2*w*(j+1)/2)=1.00027485 sliver(dr units)=0.500418
+     j=3 k=1000000 (T_lo-s2)/(sqrt2*u*(2j+3)/2)=1.00000288 (T_hi-s2)/(sqrt2*w*(j+1)/2)=1.00000275 sliver(dr units)=0.500004
+     j=6 k=10000 (T_lo-s2)/(sqrt2*u*(2j+3)/2)=1.00053390 (T_hi-s2)/(sqrt2*w*(j+1)/2)=1.00052719 sliver(dr units)=0.500698
+     j=6 k=1000000 (T_lo-s2)/(sqrt2*u*(2j+3)/2)=1.00000534 (T_hi-s2)/(sqrt2*w*(j+1)/2)=1.00000527 sliver(dr units)=0.500007
+OK   large-k sign structure: h_lo<0 <=> r<=j+1 or c<=j+1 ; h_hi>0 <=> r>=j+2 and c>=j+3 (j=0..6, k in {1e4,1e5,1e6})
+== mode [5] post-death sign-structure law + direct (b) extension ==
+OK   sign-structure law holds for ALL k in (k_death(j), 1000], j=0..12, AND zero conditionals there  direct (b) verification extended to j=0..12, k<=1000 (previously j=3,5 k<=300)
+== mode [4] post-death tail census (unresolved (b) extension) ==
+     j=1: familyDeath=20 (table 20) tail120=0 -> OK
+     j=2: familyDeath=40 (table 40) tail120=0 -> OK
+     j=3: familyDeath=66 (table 66) tail120=0 -> OK
+     j=4: familyDeath=98 (table 98) tail120=0 -> OK
+     j=5: familyDeath=137 (table 137) tail120=0 -> OK
+     j=6: familyDeath=181 (table 181) tail120=0 -> OK
+     j=7: familyDeath=232 (table 232) tail120=0 -> OK
+     j=8: familyDeath=290 (table 290) tail120=0 -> OK
+     j=9: familyDeath=353 (table 353) tail120=0 -> OK
+     j=10: familyDeath=423 (table 423) tail120=0 -> OK
+     j=11: familyDeath=500 (table 500) tail120=0 -> OK
+     j=12: familyDeath=582 (table 582) tail120=0 -> OK
+     j=0: familyDeath=7 tail120=0 (no table; linger r=2)
+OK   family death matches K2749 table AND 120-length tails are empty (j=0..12)
+== mode [6] LEFT-GATE lemma ==
+OK   LEFT-GATE identity T_hi - cos((j+1)w-pi/4) = 2*sqrt2*sin(jw/2)*sin((j+2)w/2)  max|d|=3.331e-16 over 3796 (j,k)
+OK   LEFT-GATE consequence: h_hi < 0 for all valid r <= j+1 (j=1..12, k<=300)  0 violations
+OK   j=0 r=1: h_hi === 0 exactly (degenerate flicker member)  max|h_hi|=5.551e-16
+
+ALL DONE

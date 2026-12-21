@@ -1,0 +1,16 @@
+# MANIFEST-sha256 — 2d-diagonal-chain-ext-1555z-thirdparty-xcheck-1605z-20261212
+# 2026-12-12 1605Z 長期レーン（1555z対角連鎖extキットの第三者検証）
+# 検証対象: research/experiments/2d-diagonal-chain-ext-1555z-20261212/
+
+1e9cf3011cc4dbac99a0397140a2372147a56eef098223601644e7fd00bf63ff  README.md
+77e79e3852cfd6972b2cfb3c881d4ebdae212a5053c9f3a5b3190d691b90bffe  scripts/indep_check.py
+119ebbf68ef961e481c004d3cf7601fe6761fe91b5b2ebf427694eec31c5f5fc  scripts/x4_faces.py
+17ad8f9784d941b39db8c506431fb0f10852efa925326912d71f5ab557973d27  output/xcheck_transcript.txt
+
+# 判定: XCHECK_CHAIN_EXT OK=5 BAD=0
+#   X1 pin 24/24・X2 較正+11ステップ再実行全フィールド一致（決定性確認）・
+#   X3 独立Fraction述語で11証人 WITNESS-OK・X4a タイトbbox 11/11・
+#   X4b 44面 problems=0（有効性+厳密改善+出典検証）・X4c baseline 21/21・
+#   X5 連鎖連続性 10/10。
+# 再現: scripts は出版キットを kit/ に置いたレイアウトを前提
+#   （python3 scripts/indep_check.py・python3 scripts/x4_faces.py）。

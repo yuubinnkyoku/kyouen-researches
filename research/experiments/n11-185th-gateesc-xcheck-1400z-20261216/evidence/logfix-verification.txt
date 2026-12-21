@@ -1,0 +1,8 @@
+LOGFIX VERIFICATION (1330z session, commit 7115f5a0)
+- research/log/2026-12-16-n11-185th-gateesc-1250z.md
+- original body at cbba66a3: 5166 chars (sha256 c21b3c452f6a73dcaa11b4abb829a2bca252f798066ae895fb8bcc8273be9c50)
+- accidental replacement at 908c25f9: 2175 chars (addendum only; body lost) (sha256 bbf689c10233630d0ccb407d14a66135a96a46aca4408e907197afea6b1a57e4)
+- fixed version at 7115f5a0 == HEAD: 7347 chars (sha256 c6357d9ab6e123981e2e0c114bce2acbfcd9dddac19a56e353e23bf9adae27fb)
+- CHECK fixed.startswith(orig) == True (byte-identical body restoration)
+- CHECK addendum (2181 chars) == "\n---\n\n" + broken-push content verbatim (nothing of the accidental push was lost either)
+- RESULT: LOGFIX_OK — restoration complete and lossless; the protocol miss (replace instead of append) is fully repaired

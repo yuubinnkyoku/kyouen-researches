@@ -1,0 +1,91 @@
+{
+ "model": {
+  "q": 7,
+  "points": 400,
+  "lines": 400,
+  "collinear_pairs_total": 11200,
+  "pairs_used": 11200
+ },
+ "construction": "S(T) = (L\\{x,y}) u U_{t in T} U_t u W_{t not in T} W_t, 1<=|T|<=6",
+ "pairs": 11200,
+ "T_per_pair": 126,
+ "triples_built": 1411200,
+ "bad_size": 0,
+ "set_size_histogram": {
+  "55": 1411200
+ },
+ "pairs_without_126_distinct_sets": 0,
+ "structure_failures": {},
+ "component_size_histogram": {
+  "(7, 7)": 78400
+ },
+ "components_per_pair_histogram": {
+  "7": 11200
+ },
+ "distinct_sets": 1274000,
+ "multiplicity_distribution": {
+  "1": 1254400,
+  "8": 19600
+ },
+ "sum_over_sets_of_multiplicity": 1411200,
+ "identity_sum_mult_equals_triples": true,
+ "line_histogram_classes": [
+  {
+   "line_histogram": {
+    "1": 385,
+    "3": 7,
+    "4": 7,
+    "6": 1
+   },
+   "num_distinct_sets": 784000,
+   "E_collinear_pairs_in_set": 78,
+   "multiplicity": 1,
+   "max_line_intersection": 6,
+   "lines_with_at_least_2_points": 15,
+   "sum_k_h": 440,
+   "sum_h": 400,
+   "blocking": true
+  },
+  {
+   "line_histogram": {
+    "1": 385,
+    "2": 7,
+    "5": 7,
+    "6": 1
+   },
+   "num_distinct_sets": 470400,
+   "E_collinear_pairs_in_set": 92,
+   "multiplicity": 1,
+   "max_line_intersection": 6,
+   "lines_with_at_least_2_points": 15,
+   "sum_k_h": 440,
+   "sum_h": 400,
+   "blocking": true
+  },
+  {
+   "line_histogram": {
+    "1": 392,
+    "6": 8
+   },
+   "num_distinct_sets": 19600,
+   "E_collinear_pairs_in_set": 120,
+   "multiplicity": 8,
+   "max_line_intersection": 6,
+   "lines_with_at_least_2_points": 8,
+   "sum_k_h": 440,
+   "sum_h": 400,
+   "blocking": true
+  }
+ ],
+ "histogram_sample_size": 1274000,
+ "sha256_sorted_masks_le50be": "7c348b6f28c99b58880fee5de466205c6798d29b36cfdae3e77372225c437dbe",
+ "timing_s": {
+  "phase12": 236.5,
+  "phase3": 211.6,
+  "total": 239.8
+ },
+ "E_crosscheck_sample": {
+  "n": 40,
+  "mismatches": 0
+ }
+}

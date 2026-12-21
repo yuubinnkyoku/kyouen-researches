@@ -1,0 +1,39 @@
+{
+ "box": [
+  2,
+  5,
+  13
+ ],
+ "target": 26,
+ "conclusion": "no 26-point witness found by any cheap route this round; all negatives are pool-relative complete enumerations for the stated bases; K_circ(2,5,13) in {25,26} unchanged (lower bound 25 = embedding of K_circ(2,5,12)=25 witness; upper bound 26 = budget theorem)",
+ "routes": [
+  {
+   "route": "1-point extension of the 5-witness (2,5,12)=25 chain pool (pool_2_5_12_25.jsonl)",
+   "result": "5/5 maximal in B(2,5,13), addable 0 (scan_addable.js)",
+   "complete_for_base": true
+  },
+  {
+   "route": "1-point extension of the 301-witness (2,5,11)=24 pool (pool_2_5_11_24.jsonl)",
+   "result": "30/301 extensible (28 with 1 addable, 2 with 2); the 32 resulting 25-point witnesses are all maximal in B(2,5,13) (pool_2_5_13_25.jsonl scan: 32/32 maximal)",
+   "complete_for_base": true
+  },
+  {
+   "route": "2-point extension of the two 24-pool bases with >=2 addable points",
+   "result": "0 witnesses (extend_2_5_13_k2_0/1.report.json, DFS complete, both addable pairs mutually incompatible)",
+   "complete_for_base": true
+  },
+  {
+   "route": "3-point extension of the (2,5,10)=23 decide pool (2158 witnesses; 1563 extensible in B(2,5,13), 412 with >=3 addable)",
+   "result": "0 witnesses (batch_extend.js k=3 complete DFS over all 412 candidates, bases_tried=412 witnesses=0)",
+   "complete_for_base": true
+  },
+  {
+   "route": "iterated greedy warm-started from the (2,5,12)=25 witness",
+   "result": "best=25 after 200000 restarts (seed 20261208, wall 237s, complete; greedy_2_5_13_T26_report.json)",
+   "complete_for_base": false,
+   "note": "greedy is a heuristic; best=25 is not an upper bound"
+  }
+ ],
+ "implication": "a 26-point safe set in B(2,5,13), if it exists, contains none of: the 2158 pool 23-witnesses, the 301 pool 24-witnesses, or the 5 chain 25-witnesses as subsets (pool-relative); deciding K_circ(2,5,13) requires the T=26 decide run (raise node heap per the (2,5,11) OOM lesson) or a new witness source",
+ "date": "2026-12-08T06:19Z"
+}

@@ -1,0 +1,28 @@
+{
+ "s": 4,
+ "n": 24, "blocks": 759,
+ "safe_total_recomputed": 12951,
+ "root_grundy": 0,
+ "code": {"weight_dist": {"0": 1, "8": 759, "12": 2576, "16": 759, "24": 1}, "dodecads": 2576},
+ "layers": [
+  {"k": 0, "safe": 1, "terminal": 0, "moves": {"24": 1}, "g": {"0": 1}},
+  {"k": 1, "safe": 24, "terminal": 0, "moves": {"23": 24}, "g": {"1": 24}},
+  {"k": 2, "safe": 276, "terminal": 0, "moves": {"22": 276}, "g": {"0": 276}},
+  {"k": 3, "safe": 2024, "terminal": 0, "moves": {"21": 2024}, "g": {"1": 2024}},
+  {"k": 4, "safe": 10626, "terminal": 10626, "moves": {"0": 10626}, "g": {"0": 10626}}
+ ],
+ "move_uniform_per_k": {"0": 24, "1": 23, "2": 22, "3": 21, "4": 0},
+ "mult_uniform_per_k": {"0": 10626, "1": 1771, "2": 231, "3": 21, "4": 1},
+ "mult_hist_per_k": {"0": {"10626": 1}, "1": {"1771": 24}, "2": {"231": 276}, "3": {"21": 2024}, "4": {"1": 10626}},
+ "g_split_cells_k_mult": 0,
+ "g_split_cells_k_moves": 0,
+ "terminals": 10626,
+ "terminal_popcount_hist": {"4": 10626},
+ "terminal_popcount_bad": 0,
+ "identification": {"family": "all 4-point subsets (free game)",
+  "family_members": 10626,
+  "family_members_not_terminal": 0,
+  "terminals_outside_family": 0},
+ "lambda5_bad": 0,
+ "seven_set_coverage_hist": {"1": 340032, "7": 6072}, "seven_set_uncovered": 0
+}

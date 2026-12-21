@@ -1,0 +1,20 @@
+Per-band census for the sig19 slope sweep, A in (1000, 2000] (5 bands).
+eligible = coprime (A,B) with 3B < A, B*phi3 < A, and case assignment (A%27==0 -> case 2, B%9==0 -> case 3);
+local_killed = eligible slopes removed by the local (mod-residue) obstacle filter before any CF scan;
+scanned = rows in the band's jsonl (eligible minus local_killed).
+
+band [1001,1200]: eligible 3437, local_killed 2888, scanned 549
+  verdicts: found 22, excluded 526, excluded-div 1, unresolved-period 0
+band [1201,1400]: eligible 4138, local_killed 3467, scanned 671
+  verdicts: found 26, excluded 644, excluded-div 1, unresolved-period 0
+band [1401,1600]: eligible 4874, local_killed 4071, scanned 803
+  verdicts: found 23, excluded 775, excluded-div 5, unresolved-period 0
+band [1601,1800]: eligible 5248, local_killed 4378, scanned 870
+  verdicts: found 32, excluded 832, excluded-div 4, unresolved-period 2
+band [1801,2000]: eligible 6290, local_killed 5278, scanned 1012
+  verdicts: found 44, excluded 960, excluded-div 4, unresolved-period 4
+
+totals (1000,2000]: eligible 23987, local_killed 20082, found 147 (case 3: 143, case 2: 4),
+excluded 3737, excluded-div 15, unresolved-period 6.
+Combined with the published A<=1000 sweep (eligible 8025, found 64): A<=2000 totals are
+eligible 32012 (case 3: 23934, case 2: 8078), found 211, unresolved-period 6.

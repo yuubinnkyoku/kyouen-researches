@@ -1,0 +1,70 @@
+135th host session audit log (kit 2, 2026-12-05)
+==================================================
+
+Environment profile (measured on this host, same session as kit 1):
+- no git binary, no compiler toolchain, direct network 403
+- python3 3.12.14, node v22.23.5
+- cgroup cpu.max = 100000 100000 (1-core CPU quota)
+- cgroup memory.max = 1090519040 (~1 GB)
+- bash tool cap 300 s (timeout_seconds parameter)
+- background processes CAN outlive a single bash call on this
+  host, but are killed by environment resets at unpredictable
+  intervals (documented in kit 1)
+
+Session-start HEAD: 7a0c8689 (K1709, fast lane, 2026-12-05
+17:07:39Z). Kit 1 published at commit bfe5c166 (17:52:24Z).
+Pre-publication HEAD for this kit: 55534277 (K1709 addendum, fast
+lane, 17:53:27Z).
+
+[1] Mirror rebuild for the 121st kit 4 (connector
+    get_file_contents -> local write, git-blob-sha1 verified per
+    file):
+- the 121st kit 4's five published files: 5/5 blob-exact
+  (41dafab2 / 20aa7501 / 17bf05a3 / 61fc7cd8 / 417e8a1a)
+- the 120th kit 3's five published files: 5/5 blob-exact,
+  matching the 121st kit 4's embedded PINS
+- the 119th kit 3's five published files: 5/5 blob-exact,
+  matching the 120th kit 3's embedded PINS
+- the 119th kit 3's 25 kit-file pins (dict): 25/25 blob-exact
+- transitive closure of the five window kit scripts' referenced
+  paths (the two 118th pagination-audit kits, the 118th
+  12643-completion prereg kit with the prereg chain 112th-118th,
+  the two 119th pagination-audit kits): ~66 files total,
+  0 missing, all fetched blob-exact
+- re-fetch at the pre-publication HEAD 55534277: the five pinned
+  121st-kit-4 files re-verified blob-exact (5/5)
+
+[2] Unchanged re-execution of the 121st kit 4 script:
+- run 1: detached, unbuffered, rc=0, ~100 s wall, output 2138
+  bytes
+- run 2: detached, unbuffered, rc=0, ~100 s wall, output 2138
+  bytes
+- both runs byte-identical to the published 121st kit 4 output
+  (md5 1f8d9000d33649bb16a7fba740ee79b0, 41 lines) and to each
+  other; FAILURES: 0 in both
+- each run internally re-executes the 120th kit 3 script, which
+  re-executes the 119th kit 3 script and the five window kit
+  scripts (transitively the prereg chain 112th-118th); the window
+  chain-audit content is thereby fifth-host verified
+- captures published as output/run1-121k4-unchanged-rerun.out and
+  output/run2-121k4-unchanged-rerun.out
+
+[3] Kit verifier (offline, deterministic):
+- verify-121k4-second-host-one-hundred-thirty-fifth-host.py run
+  twice from the repo root: both rc=0, FAILURES: 0, stdout
+  byte-identical (md5 a476ed54f9a8ce508975ef6db6c9285f, 54 lines)
+- all five audited prose phrases of the 121st kit 4 were quoted
+  from its published bytes verbatim (whitespace-normalized match
+  against README, output, audit-logs and session log); no phrase
+  failed and no draft was discarded
+
+[4] Publication:
+- kit + log pushed to main in a single commit after a fresh
+  latest-main re-fetch (fetch-back verification recorded in the
+  session log)
+
+Epistemic state: standard 11x11 empty board UNKNOWN; 19 roots,
+two-stone root {60,27}, third move {100,108}; every closure class
+(12643, 13758, 14103, 16513 included) UNKNOWN at all times;
+verdicts not consumed; all rows adoption-pending scratch; no
+measurement was made on this host.

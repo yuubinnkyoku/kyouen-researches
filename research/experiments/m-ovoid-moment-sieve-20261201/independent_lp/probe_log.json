@@ -1,0 +1,122 @@
+{
+  "stage": "mip",
+  "checks_ok": {
+    "n_points": 400,
+    "n_lines": 400,
+    "row_sums_all_8": true,
+    "col_sums_all_8": true,
+    "line_size_8": true,
+    "N_symmetric": false,
+    "N1_eq_8": true,
+    "graph_k": 56,
+    "graph_regular": true,
+    "srg_400_56_6_8": true,
+    "NNT_eq_8I_plus_A": true,
+    "collinear_pairs_unique": true,
+    "n_collinear_pairs": 11200,
+    "expected_collinear_pairs": 11200,
+    "graph_nondegree": 343
+  },
+  "t": 126.37,
+  "ranks": {
+    "1000003": 225,
+    "998244353": 225,
+    "2147483647": 225,
+    "2": 225
+  },
+  "rank_Q_lower_bound": 225,
+  "kernel_dim_upper": 175,
+  "consistent": true,
+  "gf2_rank": 225,
+  "gf2_rank_aug": 225,
+  "affine_dim": 175,
+  "particular_ok": true,
+  "basis_ok": true,
+  "n_basis": 175,
+  "weight_x0": 56,
+  "gf2_affine_dimension": 175,
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "uniform_point_residual": 0.0,
+  "trial": 2,
+  "objective": -71.4027294482741,
+  "n_fractional": 225,
+  "values_hist": {
+    "0.0": 127,
+    "0.375": 0,
+    "0.5": 0,
+    "1.0": 48
+  },
+  "n_candidates": 420,
+  "n_violated_at_uniform": 0,
+  "note": "no mod-k cut of this family separates x=(3/8)1 because lhs=3S/8 <= S-k < ub for S>0",
+  "fun": null,
+  "elapsed": 120.01,
+  "board": "W(3,7): 400 points (1-dim subspaces of F_7^4, B(x,y)=x0y1-x1y0+x2y3-x3y2), 400 lines (totally isotropic 2-subspaces), 8 points/line, 8 lines/point, collinearity graph SRG(400,56,6,8), N N^T = 8I + A",
+  "checks": {
+    "n_points": 400,
+    "n_lines": 400,
+    "row_sums_all_8": true,
+    "col_sums_all_8": true,
+    "line_size_8": true,
+    "N_symmetric": false,
+    "N1_eq_8": true,
+    "graph_k": 56,
+    "graph_regular": true,
+    "srg_400_56_6_8": true,
+    "NNT_eq_8I_plus_A": true,
+    "collinear_pairs_unique": true,
+    "n_collinear_pairs": 11200,
+    "expected_collinear_pairs": 11200,
+    "graph_nondegree": 343
+  },
+  "gf2_consistent": true,
+  "lp_status": 0,
+  "lp_solution_n_fractional": 225,
+  "lp_uniform_is_interior": true,
+  "lp_vertices": [
+    {
+      "trial": 0,
+      "objective": -84.79664128929761,
+      "n_fractional": 225,
+      "values_hist": {
+        "0.0": 127,
+        "0.375": 0,
+        "0.5": 0,
+        "1.0": 48
+      }
+    },
+    {
+      "trial": 1,
+      "objective": -68.54879969046253,
+      "n_fractional": 220,
+      "values_hist": {
+        "0.0": 129,
+        "0.375": 0,
+        "0.5": 0,
+        "1.0": 51
+      }
+    },
+    {
+      "trial": 2,
+      "objective": -71.4027294482741,
+      "n_fractional": 225,
+      "values_hist": {
+        "0.0": 127,
+        "0.375": 0,
+        "0.5": 0,
+        "1.0": 48
+      }
+    }
+  ],
+  "moment_min": 0.0,
+  "cg_cuts_tested": 420,
+  "cg_cuts_violated": 0,
+  "mip": {
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "fun": null,
+    "elapsed": 120.01
+  },
+  "seconds": 126.37
+}

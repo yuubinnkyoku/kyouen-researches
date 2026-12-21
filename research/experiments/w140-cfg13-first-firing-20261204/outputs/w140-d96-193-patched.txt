@@ -1,0 +1,38 @@
+# w128 Theorem D96 (generalized engine): dead_96 <=> flag_96 ∨ killer_96 ∨ collision_96
+# blocks {3,5,7,13,17,97} conflicts {193} slack {} (depth 2) 2-slack depth 7 flag mod 2^6
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3/A9 off, blockDepth=2) ∨ tw5(A5 off) ∨ tw7(A7 off) ∨ tw13(A13 off) ∨ tw17(A17 off) ∨ tw97(A97 off) ∨ tw193c(A193∧nsA193 off ∧ 193|k)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,3,4,6,8,12,16,24,32,48}
+
+# KILLER-STRUCT-FAIL k=193 npgl pat=111111111010000 m=64 sigma=1
+# KILLER-STRUCT-FAIL k=193 npgl pat=111111111011000 m=64 sigma=1
+# FORM96-VIOLATION k=193 npgl pat=111111111010010 truth=true flag=false tw2=false twB={"3":false,"5":false,"7":false,"13":false,"17":false,"97":false} twC={"193":false} twSA={} twSB={}
+# NAIVE-MISS k=193 npgl pat=111111111010010
+# KILLER-STRUCT-FAIL k=193 npgl pat=111111111010010 m=64 sigma=1
+# FORM96-VIOLATION k=193 npgl pat=111111111010002 truth=true flag=false tw2=false twB={"3":false,"5":false,"7":false,"13":false,"17":false,"97":false} twC={"193":false} twSA={} twSB={}
+# NAIVE-MISS k=193 npgl pat=111111111010002
+# KILLER-STRUCT-FAIL k=193 npgl pat=111111111010002 m=64 sigma=1
+# FORM96-VIOLATION k=193 npgl pat=111111111011002 truth=true flag=false tw2=false twB={"3":false,"5":false,"7":false,"13":false,"17":false,"97":false} twC={"193":false} twSA={} twSB={}
+# NAIVE-MISS k=193 npgl pat=111111111011002
+# KILLER-STRUCT-FAIL k=193 npgl pat=111111111011002 m=64 sigma=1
+# FORM96-VIOLATION k=193 npgl pat=111111111011010 truth=true flag=false tw2=false twB={"3":false,"5":false,"7":false,"13":false,"17":false,"97":false} twC={"193":false} twSA={} twSB={}
+# NAIVE-MISS k=193 npgl pat=111111111011010
+# KILLER-STRUCT-FAIL k=193 npgl pat=111111111011010 m=64 sigma=1
+k=193 npgl M=7077696 patterns=72 dead96=68 (flag=0 killerA=60 killerB=0 collision=24) sources=b3:36,s2:24 collapse-check=68
+k=193 gsplit M=14155392 patterns=84 dead96=80 (flag=0 killerA=78 killerB=0 collision=28) sources=b3:36,s2:42 collapse-check=80
+
+# realized patterns: 156 ; dead_96: 148 (flag 0) ; alive_96: 8
+# D96 predicate (flag ∨ killer ∨ collision) vs truth: 156 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 152 OK, 4 VIOLATIONS
+# naive pattern form vs truth: 152 OK, 0 FALSE-POSITIVE, 4 MISS
+# refined ⟹ dead (W96): 144 OK, 0 VIOLATIONS
+# blocking rules B96 vs brute force: 2360 OK, 0 VIOLATIONS
+# construction: alive 8 OK / 0 FAIL ; non-flag dead: local-fail 52, verification-fail 96 (collision deaths 52, non-flag collision 52, non-flag killer-only 96)
+# killers: A-type 138, B-type 0 ; structure OK 138 fail 6 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:66 b3:72 b5:0 b7:0 b13:0 b17:0 b97:0
+# B-type killers by k: NONE
+# collisions: 193:52 (total 52; non-flag 193:52 = 52)
+# witnesses: 148 OK, 0 VIOLATIONS (allowed {2,3,5,7,13,17,97,193})
+# monotonicity: 2=>4:OK 2=>6:OK 2=>8:OK 2=>12:OK 2=>16:OK 2=>24:OK 2=>32:OK 2=>48:OK 2=>96:OK 3=>6:OK 3=>12:OK 3=>24:OK 3=>48:OK 3=>96:OK 4=>8:OK 4=>12:OK 4=>16:OK 4=>24:OK 4=>32:OK 4=>48:OK 4=>96:OK 6=>12:OK 6=>24:OK 6=>48:OK 6=>96:OK 8=>16:OK 8=>24:OK 8=>32:OK 8=>48:OK 8=>96:OK 12=>24:OK 12=>48:OK 12=>96:OK 16=>32:OK 16=>48:OK 16=>96:OK 24=>48:OK 24=>96:OK 32=>96:OK 48=>96:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (2,3,4,6,8,12,16,24,32,48,96): AAAAAAAAAAA:8 AAAAAAAAAAD:4 AAAAAAAADAD:6 AAAAAADADDD:12 AAAADADDDDD:12 AADADDDDDDD:12 DADDDDDDDDD:102
+# witness distribution: [2,3]:44 [2]:44 [2,3,193]:22 [2,193]:22 [3]:8 [3,193]:4 [193]:4

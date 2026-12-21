@@ -1,0 +1,171 @@
+== X1 kit0920z copy integrity (MANIFEST-sha256 rehash)
+OK   X1 manifest rehash 51 files ok=51 bad=0
+== X2 published-verifier rerun (build_pin_registry.py x2)
+OK   X2 rerun exits 0 both times exits=[0, 0]
+OK   X2 rerun transcript 1 == published run1.txt 
+OK   X2 rerun transcript 2 == published run2.txt 
+OK   X2 rerun transcripts 1 == 2 
+OK   X2 registry.csv rewrite byte-identical 
+OK   X2 final line OK=98 BAD=0 REGISTRY0920Z_OK=98 REGISTRY0920Z_BAD=0
+== X3 independent raw extraction (7 value-pin rows)
+OK   X3 r6701 gate .done == pp1 replay ('2', '4223674', '15000000') vs ('2', '4223674', '15000000')
+OK   X3 r6701 third A==B (result,nodes) (2,4901213) vs (2,4901213)
+OK   X3 r6701 third.done == third.A ['2', '4901213'] vs (2,4901213)
+OK   X3 r6701 third budget == 15000000 
+OK   X3 r6715 gate .done == pp1 replay ('2', '9845678', '15000000') vs ('2', '9845678', '15000000')
+OK   X3 r6715 third A==B (result,nodes) (2,11644822) vs (2,11644822)
+OK   X3 r6715 third.done == third.A ['2', '11644822'] vs (2,11644822)
+OK   X3 r6715 third budget == 15000000 
+OK   X3 r6717 gate .done == pp1 replay ('2', '12132825', '15000000') vs ('2', '12132825', '15000000')
+OK   X3 r6717 third A==B (result,nodes) (2,14301147) vs (2,14301147)
+OK   X3 r6717 third.done == third.A ['2', '14301147'] vs (2,14301147)
+OK   X3 r6717 third budget == 15000000 
+OK   X3 r6723 gate .done == pp1 replay ('2', '4719242', '15000000') vs ('2', '4719242', '15000000')
+OK   X3 r6723 third A==B (result,nodes) (2,5449443) vs (2,5449443)
+OK   X3 r6723 third.done == third.A ['2', '5449443'] vs (2,5449443)
+OK   X3 r6723 third budget == 15000000 
+OK   X3 r6832 gate .done == pp1 replay ('2', '5752841', '15000000') vs ('2', '5752841', '15000000')
+OK   X3 r6832 third A==B (result,nodes) (2,6767729) vs (2,6767729)
+OK   X3 r6832 third.done == third.A ['2', '6767729'] vs (2,6767729)
+OK   X3 r6832 third budget == 15000000 
+OK   X3 r6837 gate .done == pp1 replay ('2', '5494263', '15000000') vs ('2', '5494263', '15000000')
+OK   X3 r6837 third A==B (result,nodes) (2,6297139) vs (2,6297139)
+OK   X3 r6837 third.done == third.A ['2', '6297139'] vs (2,6297139)
+OK   X3 r6837 third budget == 15000000 
+OK   X3 r6838 gate .done == pp1 replay ('2', '5873953', '15000000') vs ('2', '5873953', '15000000')
+OK   X3 r6838 third A==B (result,nodes) (2,6805505) vs (2,6805505)
+OK   X3 r6838 third.done == third.A ['2', '6805505'] vs (2,6805505)
+OK   X3 r6838 third budget == 15000000 
+== X4 independent gather extraction (r1964/r860/r888) + obligations CSV
+OK   X4 r1964 gather has 4 pp replays n=4
+OK   X4 r1964 gather has 2 third raws n=2
+OK   X4 r1964 all pp replays agree (result,nodes,budget,key,legal) [('2', '4808485', '15000000', '1153203529339375616', '32', '94')]
+OK   X4 r1964 third A==B (result,nodes) [('2', '5578960')]
+OK   X4 r1964 gather T1 gate=('2', '4808485', '15000000') third=('2', '5578960')
+OK   X4 r860 gather has 4 pp replays n=4
+OK   X4 r860 gather has 2 third raws n=2
+OK   X4 r860 all pp replays agree (result,nodes,budget,key,legal) [('1', '5041501', '15000000', '1152922054362664960', '288', '88')]
+OK   X4 r860 third A==B (result,nodes) [('1', '5829819')]
+OK   X4 r860 gather T1 gate=('1', '5041501', '15000000') third=('1', '5829819')
+OK   X4 r888 gather has 4 pp replays n=4
+OK   X4 r888 gather has 2 third raws n=2
+OK   X4 r888 all pp replays agree (result,nodes,budget,key,legal) [('2', '4569398', '15000000', '1152922123082141696', '32', '90')]
+OK   X4 r888 third A==B (result,nodes) [('2', '5261541')]
+OK   X4 r888 gather T1 gate=('2', '4569398', '15000000') third=('2', '5261541')
+OK   X4 OB1 obligations row 6675 partner r1964 partner=1964
+OK   X4 OB1 gate_expect == gather T1 r1964 2 4808485 15000000 vs ('2', '4808485', '15000000')
+OK   X4 OB1 third_expect == gather T1 r1964 2 5578960 15000000 pair-identical vs ('2', '5578960')
+OK   X4 OB2 obligations row 6677 partner r860 partner=860
+OK   X4 OB2 gate_expect == gather T1 r860 1 5041501 15000000 vs ('1', '5041501', '15000000')
+OK   X4 OB2 third_expect == gather T1 r860 1 5829819 15000000 pair-identical vs ('1', '5829819')
+OK   X4 OB3 obligations row 6706 partner r888 partner=888
+OK   X4 OB3 gate_expect == gather T1 r888 2 4569398 15000000 vs ('2', '4569398', '15000000')
+OK   X4 OB3 third_expect == gather T1 r888 2 5261541 15000000 pair-identical vs ('2', '5261541')
+== X5 T1 (10 rows) vs published registry.csv
+OK   X5 registry has 19 rows n=19
+OK   X5 registry r1964 exists, tier=raw 
+OK   X5 registry r1964 gate == T1 ('2', '4808485', '15000000') vs ('2', '4808485', '15000000')
+OK   X5 registry r1964 third == T1 ('2', '5578960') vs ('2', '5578960')
+OK   X5 registry r6701 exists, tier=raw 
+OK   X5 registry r6701 gate == T1 ('2', '4223674', '15000000') vs ('2', '4223674', '15000000')
+OK   X5 registry r6701 third == T1 ('2', '4901213') vs ('2', '4901213')
+OK   X5 registry r6715 exists, tier=raw 
+OK   X5 registry r6715 gate == T1 ('2', '9845678', '15000000') vs ('2', '9845678', '15000000')
+OK   X5 registry r6715 third == T1 ('2', '11644822') vs ('2', '11644822')
+OK   X5 registry r6717 exists, tier=raw 
+OK   X5 registry r6717 gate == T1 ('2', '12132825', '15000000') vs ('2', '12132825', '15000000')
+OK   X5 registry r6717 third == T1 ('2', '14301147') vs ('2', '14301147')
+OK   X5 registry r6723 exists, tier=raw 
+OK   X5 registry r6723 gate == T1 ('2', '4719242', '15000000') vs ('2', '4719242', '15000000')
+OK   X5 registry r6723 third == T1 ('2', '5449443') vs ('2', '5449443')
+OK   X5 registry r6832 exists, tier=raw 
+OK   X5 registry r6832 gate == T1 ('2', '5752841', '15000000') vs ('2', '5752841', '15000000')
+OK   X5 registry r6832 third == T1 ('2', '6767729') vs ('2', '6767729')
+OK   X5 registry r6837 exists, tier=raw 
+OK   X5 registry r6837 gate == T1 ('2', '5494263', '15000000') vs ('2', '5494263', '15000000')
+OK   X5 registry r6837 third == T1 ('2', '6297139') vs ('2', '6297139')
+OK   X5 registry r6838 exists, tier=raw 
+OK   X5 registry r6838 gate == T1 ('2', '5873953', '15000000') vs ('2', '5873953', '15000000')
+OK   X5 registry r6838 third == T1 ('2', '6805505') vs ('2', '6805505')
+OK   X5 registry r860 exists, tier=raw 
+OK   X5 registry r860 gate == T1 ('1', '5041501', '15000000') vs ('1', '5041501', '15000000')
+OK   X5 registry r860 third == T1 ('1', '5829819') vs ('1', '5829819')
+OK   X5 registry r888 exists, tier=raw 
+OK   X5 registry r888 gate == T1 ('2', '4569398', '15000000') vs ('2', '4569398', '15000000')
+OK   X5 registry r888 third == T1 ('2', '5261541') vs ('2', '5261541')
+== X6 independent prose extraction (9 sources)
+OK   X6 r1973 (laneside-0810z-README.md) prose == registry (('2', '4408264'), ('2', '5058506')) vs reg
+OK   X6 r1973 (prereg-19299-0530z-README.md) prose == registry (('2', '4408264'), ('2', '5058506')) vs reg
+OK   X6 r1973 prose values unique across 2 sources {(('2', '4408264'), ('2', '5058506'))}
+OK   X6 r1994 (prereg-20417-20423-0535z-README.md) prose == registry (('2', '5181462'), ('2', '5984537')) vs reg
+OK   X6 r1995 (prereg-20417-20423-0535z-README.md) prose == registry (('2', '4159179'), ('2', '4778031')) vs reg
+OK   X6 r6701 (laneside-0810z-README.md) prose gate == T1 ('2', '4223674') vs ('2', '4223674')
+OK   X6 r6701 (laneside-0810z-README.md) prose third == T1 ('2', '4901213') vs ('2', '4901213')
+OK   X6 r6701 (valuepin-0630z-README.md) prose gate == T1 ('2', '4223674') vs ('2', '4223674')
+OK   X6 r6701 (valuepin-0630z-README.md) prose third == T1 ('2', '4901213') vs ('2', '4901213')
+OK   X6 r6701 prose values unique across 2 sources {(('2', '4223674'), ('2', '4901213'))}
+OK   X6 r6715 (valuepins-0700z-README.md) prose gate == T1 ('2', '9845678') vs ('2', '9845678')
+OK   X6 r6715 (valuepins-0700z-README.md) prose third == T1 ('2', '11644822') vs ('2', '11644822')
+OK   X6 r6717 (valuepins-0700z-README.md) prose gate == T1 ('2', '12132825') vs ('2', '12132825')
+OK   X6 r6717 (valuepins-0700z-README.md) prose third == T1 ('2', '14301147') vs ('2', '14301147')
+OK   X6 r6723 (valuepins-0700z-README.md) prose gate == T1 ('2', '4719242') vs ('2', '4719242')
+OK   X6 r6723 (valuepins-0700z-README.md) prose third == T1 ('2', '5449443') vs ('2', '5449443')
+OK   X6 r6832 (valuepins-0835z-README.md) prose gate == T1 ('2', '5752841') vs ('2', '5752841')
+OK   X6 r6832 (valuepins-0835z-README.md) prose third == T1 ('2', '6767729') vs ('2', '6767729')
+OK   X6 r6837 (claim-0850z-20423.md) prose gate == T1 ('2', '5494263') vs ('2', '5494263')
+OK   X6 r6837 (claim-0850z-20423.md) prose third == T1 ('2', '6297139') vs ('2', '6297139')
+OK   X6 r6837 (valuepins-0835z-README.md) prose gate == T1 ('2', '5494263') vs ('2', '5494263')
+OK   X6 r6837 (valuepins-0835z-README.md) prose third == T1 ('2', '6297139') vs ('2', '6297139')
+OK   X6 r6837 prose values unique across 2 sources {(('2', '5494263'), ('2', '6297139'))}
+OK   X6 r6838 (claim-0840z-20417.md) prose gate == T1 ('2', '5873953') vs ('2', '5873953')
+OK   X6 r6838 (claim-0840z-20417.md) prose third == T1 ('2', '6805505') vs ('2', '6805505')
+OK   X6 r6838 (valuepins-0835z-README.md) prose gate == T1 ('2', '5873953') vs ('2', '5873953')
+OK   X6 r6838 (valuepins-0835z-README.md) prose third == T1 ('2', '6805505') vs ('2', '6805505')
+OK   X6 r6838 prose values unique across 2 sources {(('2', '5873953'), ('2', '6805505'))}
+OK   X6 r835 (claim-0850z-20423.md) prose == registry (('2', '5755092'), ('2', '6623275')) vs reg
+OK   X6 r835 (prereg-20417-20423-0535z-README.md) prose == registry (('2', '5755092'), ('2', '6623275')) vs reg
+OK   X6 r835 prose values unique across 2 sources {(('2', '5755092'), ('2', '6623275'))}
+OK   X6 r842 (claim-0840z-20417.md) prose == registry (('2', '6115460'), ('2', '7010880')) vs reg
+OK   X6 r842 (prereg-20417-20423-0535z-README.md) prose == registry (('2', '6115460'), ('2', '7010880')) vs reg
+OK   X6 r842 prose values unique across 2 sources {(('2', '6115460'), ('2', '7010880'))}
+OK   X6 r862 (laneside-0810z-README.md) prose == registry (('2', '3531578'), ('2', '4022698')) vs reg
+OK   X6 r862 (prereg-19299-0530z-README.md) prose == registry (('2', '3531578'), ('2', '4022698')) vs reg
+OK   X6 r862 prose values unique across 2 sources {(('2', '3531578'), ('2', '4022698'))}
+OK   X6 r888 (laneside-0640z-addendum-README.md) prose gate == T1 ('2', '4569398') vs ('2', '4569398')
+OK   X6 r888 (laneside-0640z-addendum-README.md) prose third == T1 ('2', '5261541') vs ('2', '5261541')
+OK   X6 r894 (laneside-0810z-README.md) prose == registry (('2', '3240501'), ('2', '3679363')) vs reg
+OK   X6 r894 (prereg-19299-0530z-README.md) prose == registry (('2', '3240501'), ('2', '3679363')) vs reg
+OK   X6 r894 prose values unique across 2 sources {(('2', '3240501'), ('2', '3679363'))}
+OK   X6 r912 (claim-0840z-20417.md) prose == registry (('2', '2448637'), ('2', '2748333')) vs reg
+OK   X6 r912 (prereg-20417-20423-0535z-README.md) prose == registry (('2', '2448637'), ('2', '2748333')) vs reg
+OK   X6 r912 prose values unique across 2 sources {(('2', '2448637'), ('2', '2748333'))}
+OK   X6 r914 (claim-0850z-20423.md) prose == registry (('2', '2731189'), ('2', '3078646')) vs reg
+OK   X6 r914 (prereg-20417-20423-0535z-README.md) prose == registry (('2', '2731189'), ('2', '3078646')) vs reg
+OK   X6 r914 prose values unique across 2 sources {(('2', '2731189'), ('2', '3078646'))}
+OK   X6 prose row r1973 extracted from >=1 source sources=['laneside-0810z-README.md', 'prereg-19299-0530z-README.md']
+OK   X6 prose row r1994 extracted from >=1 source sources=['prereg-20417-20423-0535z-README.md']
+OK   X6 prose row r1995 extracted from >=1 source sources=['prereg-20417-20423-0535z-README.md']
+OK   X6 prose row r835 extracted from >=1 source sources=['claim-0850z-20423.md', 'prereg-20417-20423-0535z-README.md']
+OK   X6 prose row r842 extracted from >=1 source sources=['claim-0840z-20417.md', 'prereg-20417-20423-0535z-README.md']
+OK   X6 prose row r862 extracted from >=1 source sources=['laneside-0810z-README.md', 'prereg-19299-0530z-README.md']
+OK   X6 prose row r894 extracted from >=1 source sources=['laneside-0810z-README.md', 'prereg-19299-0530z-README.md']
+OK   X6 prose row r912 extracted from >=1 source sources=['claim-0840z-20417.md', 'prereg-20417-20423-0535z-README.md']
+OK   X6 prose row r914 extracted from >=1 source sources=['claim-0850z-20423.md', 'prereg-20417-20423-0535z-README.md']
+NOTE X6 raw row r1964 has no prose mention extracted 
+OK   X6 raw row r6701 prose mentions == T1 (counted above) sources=['laneside-0810z-README.md', 'valuepin-0630z-README.md']
+OK   X6 raw row r6715 prose mentions == T1 (counted above) sources=['valuepins-0700z-README.md']
+OK   X6 raw row r6717 prose mentions == T1 (counted above) sources=['valuepins-0700z-README.md']
+OK   X6 raw row r6723 prose mentions == T1 (counted above) sources=['valuepins-0700z-README.md']
+OK   X6 raw row r6832 prose mentions == T1 (counted above) sources=['valuepins-0835z-README.md']
+OK   X6 raw row r6837 prose mentions == T1 (counted above) sources=['claim-0850z-20423.md', 'valuepins-0835z-README.md']
+OK   X6 raw row r6838 prose mentions == T1 (counted above) sources=['claim-0840z-20417.md', 'valuepins-0835z-README.md']
+NOTE X6 raw row r860 has no prose mention extracted 
+OK   X6 raw row r888 prose mentions == T1 (counted above) sources=['laneside-0640z-addendum-README.md']
+== X7 independent pair extraction
+OK   X7 pair count == 22 n=22
+OK   X7 no row in two pairs {}
+OK   X7 my pair set == published transcript pair set mine-only=[] pub-only=[]
+== X8 provenance (git blob SHA-1 vs origin pins on main)
+OK   X8 provenance 46/46 git blob SHAs == origin pins on main ok=46 bad=0
+
+XCHECK0950Z_OK=156 XCHECK0950Z_BAD=0

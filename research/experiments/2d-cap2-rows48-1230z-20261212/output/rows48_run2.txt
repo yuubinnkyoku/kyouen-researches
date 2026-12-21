@@ -1,0 +1,71 @@
+rows48_verify.js start (cap2 rows a=4..8 — independent verification route)
+--- Part A: general 2+1+1 criterion ---
+[A] general 2+1+1 criterion exhaustive cross-check (cols/y in 0..5):
+[A]   configs=64800 cocircular(by ablib)=2568 criterion-vs-ablib mismatches=0 ablib-internal disagreements=0
+--- Part B: independent UNSAT enumerations (rows a=4,5) ---
+[B] (4,2)@6 independent enumeration: height-ok configs=28 clean(=valid T-point configs)=0
+[B]   violation-typeset 1111+22: 20
+[B]   violation-typeset 22: 8
+[B] (5,2)@7 independent enumeration: height-ok configs=120 clean(=valid T-point configs)=0
+[B]   violation-typeset 1111+22: 120
+[B] (4,3)@7 independent enumeration: height-ok configs=324 clean(=valid T-point configs)=0
+[B]   violation-typeset 1111+211: 48
+[B]   violation-typeset 1111+211+22: 128
+[B]   violation-typeset 1111+22: 70
+[B]   violation-typeset 211: 24
+[B]   violation-typeset 211+22: 48
+[B]   violation-typeset 22: 6
+[B] (5,3)@8 independent enumeration: height-ok configs=2835 clean(=valid T-point configs)=0
+[B]   violation-typeset 1111: 14
+[B]   violation-typeset 1111+211: 508
+[B]   violation-typeset 1111+211+22: 1689
+[B]   violation-typeset 1111+22: 476
+[B]   violation-typeset 211: 18
+[B]   violation-typeset 211+22: 130
+[B] (4,4)@8 independent enumeration: height-ok configs=1296 clean(=valid T-point configs)=0
+[B]   violation-typeset 1111: 4
+[B]   violation-typeset 1111+211: 200
+[B]   violation-typeset 1111+211+22: 893
+[B]   violation-typeset 1111+22: 69
+[B]   violation-typeset 211: 12
+[B]   violation-typeset 211+22: 116
+[B]   violation-typeset 22: 2
+[B] (5,4)@9 independent enumeration: height-ok configs=25920 clean(=valid T-point configs)=0
+[B]   violation-typeset 1111: 40
+[B]   violation-typeset 1111+211: 4268
+[B]   violation-typeset 1111+211+22: 20486
+[B]   violation-typeset 1111+22: 786
+[B]   violation-typeset 211: 12
+[B]   violation-typeset 211+22: 328
+[B] (5,5)@10 profile-structured enumeration: configs=100000 (all-columns-full) clean=0 distinct-pair-sum configs=12240
+--- Part C: SAT witnesses (rows a=4..8, 27 witnesses) ---
+[C] (4,2)@5 witness k2_4x2_5.json (tall kit): points=5 quads=5 violations=0 criterion-mismatches=0 => OK
+[C] (4,3)@6 witness k5_4x3_6.json (tall kit): points=6 quads=15 violations=0 criterion-mismatches=0 => OK
+[C] (4,4)@7 witness k2_4x4_7.json (diagonal kit): points=7 quads=35 violations=0 criterion-mismatches=0 => OK
+[C] (4,5)@8 witness k5_4x5_8.json (diagonal kit): points=8 quads=70 violations=0 criterion-mismatches=0 => OK
+[C] (5,2)@6 witness k2_5x2_6.json (tall kit): points=6 quads=15 violations=0 criterion-mismatches=0 => OK
+[C] (5,3)@7 witness k5_5x3_7.json (tall kit): points=7 quads=35 violations=0 criterion-mismatches=0 => OK
+[C] (5,4)@8 witness k5_5x4_8.json (tall kit): points=8 quads=70 violations=0 criterion-mismatches=0 => OK
+[C] (5,5)@9 witness k2_5x5_9.json (diagonal kit): points=9 quads=126 violations=0 criterion-mismatches=0 => OK
+[C] (5,6)@10 witness k5_5x6_10.json (diagonal kit): points=10 quads=210 violations=0 criterion-mismatches=0 => OK
+[C] (6,3)@8 witness k5_6x3_8.json (tall kit): points=8 quads=70 violations=0 criterion-mismatches=0 => OK
+[C] (6,4)@9 witness k5_6x4_9.json (tall kit): points=9 quads=126 violations=0 criterion-mismatches=0 => OK
+[C] (6,5)@10 witness k5_6x5_10.json (tall kit): points=10 quads=210 violations=0 criterion-mismatches=0 => OK
+[C] (6,6)@11 witness k2_6x6_11.json (diagonal kit): points=11 quads=330 violations=0 criterion-mismatches=0 => OK
+[C] (6,7)@12 witness k5_6x7_12.json (diagonal kit): points=12 quads=495 violations=0 criterion-mismatches=0 => OK
+[C] (7,3)@9 witness k5_7x3_9.json (tall kit): points=9 quads=126 violations=0 criterion-mismatches=0 => OK
+[C] (7,4)@10 witness k5_7x4_10.json (tall kit): points=10 quads=210 violations=0 criterion-mismatches=0 => OK
+[C] (7,5)@11 witness k5_7x5_11.json (tall kit): points=11 quads=330 violations=0 criterion-mismatches=0 => OK
+[C] (7,6)@12 witness k5_7x6_12.json (tall kit): points=12 quads=495 violations=0 criterion-mismatches=0 => OK
+[C] (7,7)@13 witness k2_7x7_13.json (diagonal kit): points=13 quads=715 violations=0 criterion-mismatches=0 => OK
+[C] (7,8)@14 witness k5_7x8_14.json (tall kit): points=14 quads=1001 violations=0 criterion-mismatches=0 => OK
+[C] (8,3)@9 witness k5_8x3_9.json (tall kit): points=9 quads=126 violations=0 criterion-mismatches=0 => OK
+[C] (8,4)@11 witness k5_8x4_11.json (tall kit): points=11 quads=330 violations=0 criterion-mismatches=0 => OK
+[C] (8,5)@12 witness k5_8x5_12.json (tall kit): points=12 quads=495 violations=0 criterion-mismatches=0 => OK
+[C] (8,6)@13 witness k5_8x6_13.json (tall kit): points=13 quads=715 violations=0 criterion-mismatches=0 => OK
+[C] (8,7)@14 witness k5_8x7_14.json (NEW: this session, colprof5k2 2,467n): points=14 quads=1001 violations=0 criterion-mismatches=0 => OK
+[C] (8,8)@15 witness k2_8x8_15.json (diagonal kit): points=15 quads=1365 violations=0 criterion-mismatches=0 => OK
+[C] (8,9)@16 witness k5_8x9_16.json (tall kit): points=16 quads=1820 violations=0 criterion-mismatches=0 => OK
+--- Part D: composite law assertion ---
+[D] composite law cap2(a,b)=min(a+b-1,2a,3b) asserted for a=1..8, b=1..a+1: 44 cells checked => ALL MATCH
+ALL PASS

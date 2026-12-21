@@ -1,0 +1,27 @@
+# w87 census: full k-subset orbit BFS (combinadic ranking, PGL gens {x+1, gx, 1/x}, PSL gens {x+1, g^2x, -1/x});
+# NPGL/NPSL/Gsplit vs closed forms. q <= 31 (k=8), q <= 29 (k=9); n=q+1 > 32 exceeds the 32-bit mask census.
+q=7 k=8 subsets=1 PGLorbits=1 PSLorbits=1 Gsplit=0 OK
+q=8 k=8 subsets=9 PGLorbits=1 PSLorbits=1 Gsplit=0 OK
+q=9 k=8 subsets=45 PGLorbits=1 PSLorbits=1 Gsplit=0 OK
+q=11 k=8 subsets=495 PGLorbits=2 PSLorbits=2 Gsplit=0 OK
+q=13 k=8 subsets=3003 PGLorbits=5 PSLorbits=7 Gsplit=2 OK
+q=16 k=8 subsets=24310 PGLorbits=11 PSLorbits=11 Gsplit=0 OK
+q=17 k=8 subsets=43758 PGLorbits=17 PSLorbits=27 Gsplit=10 OK
+q=19 k=8 subsets=125970 PGLorbits=31 PSLorbits=49 Gsplit=18 OK
+q=23 k=8 subsets=735471 PGLorbits=83 PSLorbits=143 Gsplit=60 OK
+q=25 k=8 subsets=1562275 PGLorbits=131 PSLorbits=234 Gsplit=103 OK
+q=27 k=8 subsets=3108105 PGLorbits=196 PSLorbits=352 Gsplit=156 OK
+q=29 k=8 subsets=5852925 PGLorbits=289 PSLorbits=531 Gsplit=242 OK
+q=31 k=8 subsets=10518300 PGLorbits=415 PSLorbits=769 Gsplit=354 OK
+q=8 k=9 subsets=1 PGLorbits=1 PSLorbits=1 Gsplit=0 OK
+q=9 k=9 subsets=10 PGLorbits=1 PSLorbits=1 Gsplit=0 OK
+q=11 k=9 subsets=220 PGLorbits=1 PSLorbits=1 Gsplit=0 OK
+q=13 k=9 subsets=2002 PGLorbits=3 PSLorbits=5 Gsplit=2 OK
+q=16 k=9 subsets=24310 PGLorbits=11 PSLorbits=11 Gsplit=0 OK
+q=17 k=9 subsets=48620 PGLorbits=17 PSLorbits=34 Gsplit=17 OK
+q=19 k=9 subsets=167960 PGLorbits=33 PSLorbits=52 Gsplit=19 OK
+q=23 k=9 subsets=1307504 PGLorbits=125 PSLorbits=220 Gsplit=95 OK
+q=25 k=9 subsets=3124550 PGLorbits=225 PSLorbits=449 Gsplit=224 OK
+q=27 k=9 subsets=6906900 PGLorbits=382 PSLorbits=709 Gsplit=327 OK
+q=29 k=9 subsets=14307150 PGLorbits=629 PSLorbits=1255 Gsplit=626 OK
+q=32 k=8 SKIPPED: n=33 exceeds the 32-bit mask census (covered by direct mode)

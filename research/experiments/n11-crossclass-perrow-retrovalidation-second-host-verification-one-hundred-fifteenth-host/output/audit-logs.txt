@@ -1,0 +1,62 @@
+=== n11 115th host audit log, kit 5 (audit-only) ===
+Date: 2026-12-04. Host: 115th long-term-lane execution, fifth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 114th kit-5 verified are exact at
+current HEAD (16 unique blobs), plus the 114th kit-5 script,
+output and audit-log blobs. The 114th script/output md5 self-claims
+(script dd10e26e..., output 1932675b...) and the 43-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 114th kit-5 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 1932675b29bb643604a64d97fb74d986). The 114th kit 5 is
+now a two-host-verified publication.
+
+--- Section C: twelfth structural variant ---
+Exact rational (Fraction) arithmetic end-to-end (float ingress
+ln() only). Re-derived and matched against the 114th's published
+text: the fit lines (full 1.1229 -0.01657 env 0.0191; history
+refit 1.1385 -0.01759 env_h 0.0192; anchored refit 1.1375
+-0.01751 env 0.0193; weighted refit 1.1452 -0.01802), the
+transfer-anchored r574 line (pred/band/gate/INSIDE), the
+critical-envelope line and the weighted-OLS line. Domain
+anchors: cross-class 4/4 INSIDE under the history refit, worst
+|rel| 0.0109 = 57% of envelope_h, per-row margins r574 0.57x /
+r582 0.09x / r585 0.07x / r580 0.00x.
+
+--- Section D: new robustness layers ---
+(a) exact 12-cell estimator-by-row verdict matrix
+    (history/anchored/weighted x r574/580/582/585, exact
+    rational interval containment): 12/12 INSIDE - the transfer
+    verdicts do not depend on the estimator choice.
+(b) boundary-distance audit: min distance 1.05e-06 over the 11
+    print-convention anchors (threshold 1e-7).
+
+--- Section E: negative controls ---
+A re-fired under the exact variant; NEW published-text controls B
+(r574 INSIDE -> OUTSIDE in the 114th's published text) and C
+(weighted slope -0.01802 -> -0.01902) are both detected by this
+kit's own reverifiers. No-op replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: crossclass-perrow-retrovalidation-second-host-verification-one-hundred-fifteenth-host.py
+  md5 f8193e0045410a1286235ec2f20f4641
+Output: second-host-verification.txt (41 lines)
+  md5 3d1ddee3f4108750a457f096edb5ee76
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the cross-class validation
+qualifies the RULES' TRANSFER, not any verdict, and no measurement has
+been made on this host.

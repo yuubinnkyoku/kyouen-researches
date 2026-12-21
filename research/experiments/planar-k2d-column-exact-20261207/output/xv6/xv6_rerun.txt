@@ -1,0 +1,17 @@
+=== xv6 rerun 2026-12-07T08:00:55Z (fresh verdict, second independent run) ===
+configs to run: 19
+brute patterns: {"22":8,"112":100,"1111":34}
+runs: {"[\"4P\",{\"QUADS\":\"0,1,2,3\"}]":{"found":true,"nodes":109,"wit":8},"[\"2P1S\",{\"P2S\":\"0,1,2\"}]":{"found":true,"nodes":764,"wit":8},"[\"2P1S\",{\"P2S\":\"0,1,3\"}]":{"found":true,"nodes":359,"wit":8},"[\"2P1S\",{\"P2S\":\"0,2,1\"}]":{"found":true,"nodes":48,"wit":8},"[\"2P1S\",{\"P2S\":\"0,3,1\"}]":{"found":true,"nodes":406,"wit":8},"[\"2P1S\",{\"P2S\":\"1,2,0\"}]":{"found":true,"nodes":377,"wit":8},"[\"2P1S\",{\"P2S\":\"1,3,0\"}]":{"found":true,"nodes":126,"wit":8},"[\"S2\",{\"S2C\":\"0,1\"}]":{"found":true,"nodes":862,"wit":8},"[\"S2\",{\"S2C\":\"0,2\"}]":{"found":false,"nodes":2210,"wit":0},"[\"S2\",{\"S2C\":\"0,3\"}]":{"found":true,"nodes":457,"wit":8},"[\"S2\",{\"S2C\":\"1,2\"}]":{"found":false,"nodes":2240,"wit":0},"[\"PE\",{\"P1E\":\"0,1\"}]":{"found":false,"nodes":640,"wit":0},"[\"PE\",{\"P1E\":\"0,2\"}]":{"found":false,"nodes":640,"wit":0},"[\"PE\",{\"P1E\":\"0,3\"}]":{"found":false,"nodes":640,"wit":0},"[\"PE\",{\"P1E\":\"1,0\"}]":{"found":false,"nodes":640,"wit":0},"[\"PE\",{\"P1E\":\"1,2\"}]":{"found":false,"nodes":640,"wit":0},"[\"PE\",{\"P1E\":\"2,0\"}]":{"found":false,"nodes":640,"wit":0},"[\"PE\",{\"P1E\":\"2,1\"}]":{"found":false,"nodes":640,"wit":0},"[\"PE\",{\"P1E\":\"3,0\"}]":{"found":false,"nodes":640,"wit":0}}
+soundness/mode fails: 0 brute sets not orbit-covered by config list: 0
+VERDICT: PASS
+(node:2633) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+rc=0
+configs to run: 19
+brute patterns: {"13":280,"22":1002,"112":5108,"1111":894}
+runs: {"[\"4P\",{\"QUADS\":\"0,1,2,3\"}]":{"found":true,"nodes":22,"wit":8},"[\"2P1S\",{\"P2S\":\"0,1,2\"}]":{"found":true,"nodes":24,"wit":8},"[\"2P1S\",{\"P2S\":\"0,1,3\"}]":{"found":true,"nodes":58,"wit":8},"[\"2P1S\",{\"P2S\":\"0,2,1\"}]":{"found":true,"nodes":85,"wit":8},"[\"2P1S\",{\"P2S\":\"0,3,1\"}]":{"found":true,"nodes":35,"wit":8},"[\"2P1S\",{\"P2S\":\"1,2,0\"}]":{"found":true,"nodes":237,"wit":8},"[\"2P1S\",{\"P2S\":\"1,3,0\"}]":{"found":true,"nodes":24,"wit":8},"[\"S2\",{\"S2C\":\"0,1\"}]":{"found":true,"nodes":44,"wit":8},"[\"S2\",{\"S2C\":\"0,2\"}]":{"found":true,"nodes":19,"wit":8},"[\"S2\",{\"S2C\":\"0,3\"}]":{"found":true,"nodes":439,"wit":8},"[\"S2\",{\"S2C\":\"1,2\"}]":{"found":true,"nodes":418,"wit":8},"[\"PE\",{\"P1E\":\"0,1\"}]":{"found":true,"nodes":494,"wit":8},"[\"PE\",{\"P1E\":\"0,2\"}]":{"found":true,"nodes":224,"wit":8},"[\"PE\",{\"P1E\":\"0,3\"}]":{"found":true,"nodes":48,"wit":8},"[\"PE\",{\"P1E\":\"1,0\"}]":{"found":true,"nodes":48,"wit":8},"[\"PE\",{\"P1E\":\"1,2\"}]":{"found":true,"nodes":334,"wit":8},"[\"PE\",{\"P1E\":\"2,0\"}]":{"found":true,"nodes":48,"wit":8},"[\"PE\",{\"P1E\":\"2,1\"}]":{"found":true,"nodes":174,"wit":8},"[\"PE\",{\"P1E\":\"3,0\"}]":{"found":true,"nodes":48,"wit":8}}
+soundness/mode fails: 0 brute sets not orbit-covered by config list: 0
+VERDICT: PASS
+(node:2814) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+rc=0

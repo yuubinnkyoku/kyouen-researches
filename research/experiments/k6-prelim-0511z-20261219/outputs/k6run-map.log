@@ -1,0 +1,11 @@
+MAP: grid 1000 pts, fail pts 79, transitions 4
+  boundary ~ 1.627219173  enter=True  width=2.22e-16
+  boundary ~ 1.861197181  enter=False  width=2.22e-16
+  boundary ~ 3.336379700  enter=True  width=4.44e-16
+  boundary ~ 3.497703053  enter=False  width=4.44e-16
+  probe t=50 W=3.861e+19 D=3.91094e+19 fail=False
+  probe t=100 W=7.97681e+22 D=8.0024e+22 fail=False
+  probe t=1000 W=7.99977e+33 D=8.00002e+33 fail=False
+  probe t=10000 W=8e+44 D=8e+44 fail=False
+  failure value types seen: ['2x5', '2x6']
+  first fail t: 1.632

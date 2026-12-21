@@ -1,0 +1,44 @@
+[0] input integrity: 16/16 git blob sha1 checks exact at current HEAD;
+    16 unique blobs; 115th kit-4 script/output md5 claims + 39-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 115th kit-4 script: both byte-identical
+    to the published output (md5 09a6fa1e918a16b7515dc16cfb551872, exit 0 both times)
+[2] fourteenth structural variant (decimal core): full fit
+    1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192
+[3] 115th published output regex-parsed: fit lines (string equality),
+    hat-matrix line (max/min h_ii string equality, trace re-derived
+    under the decimal core) and boundary-distance line all match the
+    decimal recomputation
+[4] domain anchors under the decimal fit: total-rule line (actual 47031503,
+    point_h 46.98M, envelope [45.93M, 48.03M], falsification [44.88M, 49.08M]),
+    per-row 9/9 INSIDE, total INSIDE
+[5] new layers: (a) decimal hat matrix: 23-term sum trace(H) == 2 within
+    1e-50 (dev 1.66e-57), every h_ii in (0, 1) (max 0.1973, min 0.0435)
+    (b) PRESS identity: leave-one-out refit residual == resid_i/(1-h_ii)
+    for all 23 history rows under the decimal core (max dev 6.80e-60)
+    (c) three-estimator per-row containment: 9/9 fresh rows INSIDE under
+    the history OLS (1.1385 -0.01759), Theil-Sen (1.1272 -0.01686) and Siegel RM
+    (1.1357 -0.01742) refits alike
+[6] negative controls A/B re-fired under the decimal variant; new published-text
+    controls C (history-refit slope -0.01759 -> -0.01769), D (point_h 46.98M ->
+    47.98M) and E (hat-matrix max 0.1973 -> 0.2073) all detected by this kit's
+    own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 115th kit 4 stands: unchanged re-execution
+byte-identical, every published number reproduced under string equality by a
+fourteenth structural variant (decimal core), and three new layers (decimal
+hat-matrix trace identity, PRESS identity, three-estimator per-row
+containment) leave both registered rules' retro verdicts intact.
+
+Retrospective validation of the RULES only; no measurement was made and no
+verdict is consumed. 9 rows is a small sample; this shows out-of-sample
+credibility on the one published wave-to-wave test, not immunity to misfire.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.

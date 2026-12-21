@@ -1,0 +1,39 @@
+# Staging pin verification (e2 second-host re-exec, 2026-12-10)
+#
+# The three script files of the e2-wcensus-span16m-20261209 kit plus its
+# MANIFEST-sha256.txt and published progress log were fetched
+# zero-transcription from main (batch I2) into a sibling staging layout
+# and verified before anything ran:
+#   - repo git blob SHA-1, recomputed locally as  printf "blob <len>\0" | cat - file | sha1sum
+#     and compared with the SHA reported by the fetch tool, and
+#   - sha256, compared with the pins in the published MANIFEST-sha256.txt
+#     (for the scripts) or with the published MANIFEST pin of the progress
+#     log (77f4365d...).
+# All 3/3 script MATCH on both axes; MANIFEST and progress log fetched
+# byte-exact (progress log sha256 equals its own published pin).
+# No file was transcribed or edited by hand.
+#
+# The three comparison references (published analyze_census16m.log,
+# published e2_branch_table_16m.log, and the K1944 e2_w_census_1m.log
+# input from e2-master-equation-branches-20261209) were fetched
+# zero-transcription in batch J and verified: sha256 of the two span16m
+# outputs equal their MANIFEST pins, all three git blob SHA-1s equal the
+# fetch-reported SHAs. The published e2_w_census_span16m.log reference
+# is the copy already pin-verified (sha256 ef6249ba..., git blob
+# 59bc426f...) during the e3 second-host re-exec staging, where it is a
+# required input file.
+
+file                            git-blob-sha1 (fetch)                                       git-blob-sha1 (local)                                        sha256 (MANIFEST pin)                                        sha256 (local)                                               verdict
+scripts/e2_w_census_big.js      d203f538cc1e368adecbb2d211900816dba26602                     d203f538cc1e368adecbb2d211900816dba26602                     38ecead315d733c2b330c8bae8b3279fe53a37dbb5f61a02f8ecef1e60c6e2bb  38ecead315d733c2b330c8bae8b3279fe53a37dbb5f61a02f8ecef1e60c6e2bb  MATCH
+scripts/analyze_census16m.js    61b204e51b4ad0169528a44640b6355ed8f36698                     61b204e51b4ad0169528a44640b6355ed8f36698                     bdd3445ae934374ba328ac9ded9fd32b874f9d7d2b5dbd08c51605e0fbd8b2f2  bdd3445ae934374ba328ac9ded9fd32b874f9d7d2b5dbd08c51605e0fbd8b2f2  MATCH
+scripts/build_branch_table_16m.js 31aa8fff811cdfd296ad8078fd776a5f1cbdc335                    31aa8fff811cdfd296ad8078fd776a5f1cbdc335                     d55cc6e6caa832c738dc22a4048f899110ce45e54f3c5e2026aae850ff9a929c  d55cc6e6caa832c738dc22a4048f899110ce45e54f3c5e2026aae850ff9a929c  MATCH
+published/e2_w_census_span16m.progress.log d97a5ec2b92f4a335a3dd6e1e88ab192b5537c23     d97a5ec2b92f4a335a3dd6e1e88ab192b5537c23                     77f4365d0094c88d7a3d9a4c417bee6293492703ac4bde49a118ffb76d0b1b14  77f4365d0094c88d7a3d9a4c417bee6293492703ac4bde49a118ffb76d0b1b14  MATCH
+
+# batch J comparison references (fetch-reported git blob SHA-1 == local
+# recomputation; sha256 == published MANIFEST pin where the file belongs
+# to the e2-wcensus-span16m-20261209 kit):
+file                                        git-blob-sha1                                       sha256                                                              verdict
+published/analyze_census16m.log             e139239f5a41c2d6ad2d1161f7a6fe1692fd739f           dac81d911576f56ab75a8acd41a889c585ad04a429193730ab87dcbba5dfc250  MATCH (== MANIFEST pin)
+published/e2_branch_table_16m.log           15bc431c45a413063d12b47ab9f0413c76eafda3           72d005a18912fd21f09c62ca6df1a8a628f2be2871b08b8e04969416a2bc5c4a  MATCH (== MANIFEST pin)
+published/e2_w_census_1m.log (K1944 input)  0174255db7042a06ed30b7d9b243df297e87afbf           d6a35008db8652ce9d11fb16c920f910809d92ed3b2fc0c918c6375f4f9beebb  MATCH (== fetch blob; input of e2-master kit, cross-confirmed by byte-identical analyze reproduction)
+published reference e2_w_census_span16m.log 59bc426f3f50b0234ad04665a1b506abe715388e           ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57  MATCH (== MANIFEST pin; staged+verified during the e3 re-exec)

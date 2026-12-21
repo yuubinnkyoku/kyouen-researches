@@ -1,0 +1,63 @@
+OK S0.1 manifest pins re-hashed: 17/17 non-verify entries MATCH (verify/* post-run pins excluded: 2)
+OK S1.0 prereg staging present
+OK S1.1 prereg git-blob sha1 dd9668f21eadd2c0 == pin dd9668f21eadd2c0
+OK S1.2 prereg baseline pins parsed: 6 (expect 6)
+OK S1.3 prereg gate form parsed: verdict=1 nodes=26104448 cap=30000000
+OK S1.4 prereg third-indef form parsed: 0 30000001 30000000 indef
+OK S1.5 prereg key/legal parsed: 1731774794212376576:97
+OK S1.6 prereg battery cap parsed: 60000000
+OK S1.7 prereg fleet engine pin parsed: 08ea958ff59c3234
+OK S1.8 prereg is a before-launch pre-registration
+OK S2.1 lane-baseline r7784.done sha256 == prereg pin
+OK S2.2 lane-baseline r7784.third.done sha256 == prereg pin
+OK S2.3 lane-baseline r7784.third.A.15000000 sha256 == prereg pin
+OK S2.4 lane-baseline r7784.third.A.30000000 sha256 == prereg pin
+OK S2.5 staged r7784.done '1 26104448 30000000' == prereg gate form
+OK S2.6 staged r7784.third.done '0 30000001 30000000 indef' == prereg third-indef form
+OK S2.7 staged third A 15M runlimit form: f6=0 f7=15000001 f12=runlimit:cap
+OK S2.8 staged third A 30M runlimit form: f6=0 f7=30000001 f12=runlimit:cap
+OK S2.9 no lane-side B staged (B skipped per protocol on deterministic runlimit)
+OK S3.1 battery A/B 60M outputs present, single verdict line each
+OK S3.2 A header fields third,7784,5,97,97
+OK S3.3 A key/hi 1731774794212376576:0
+OK S3.4 B header fields third,7784,5,97,97
+OK S3.5 B key/hi 1731774794212376576:0
+OK S3.6 A field6 1 == gate verdict 1
+OK S3.7 A nodes 31079135 <= cap 60000000
+OK S3.8 A field12 clean
+OK S3.9 B field6 1 == gate verdict 1
+OK S3.10 B nodes 31079135 <= cap 60000000
+OK S3.11 B field12 clean
+OK S3.12 decisive form, not the indef form
+OK S3.13 A/B pair-identical on fields 1-8,10- (wall excluded)
+OK S3.14 A/B wall differs (88.08 vs 86.86) as independent runs
+OK S3.15 A.err benign (UNDICI experimental-warning only)
+OK S3.16 B.err benign (UNDICI experimental-warning only)
+OK S3.17 log THIRD60M_START engine pin 08ea958ff59c3234
+OK S3.18 log A done line == raw A fields 1-12
+OK S3.19 log B done line == raw B fields 1-12
+OK S3.20 log PAIR_VERDICT identical
+OK S3.21 log THIRD60M_ALL_COMPLETE
+OK S4.1 kit engine sha256 == prereg fleet pin 08ea958ff59c3234
+OK S5.1 node monotonicity 15000001 < 30000001 < 31079135 (> 30M cap, explains the runlimit)
+OK S5.2 quads constant across all four runs (quads=95670)
+OK S6.1 third-party kit dir present at repo root
+OK S6.2 third-party MANIFEST re-hashed: 6/6 MATCH
+OK S6.3 third-party run1 == run2 byte-identical (sha256 23de5d1d9ade1280...)
+OK S6.4 third-party prereg staging == this kit's prereg staging (byte-exact)
+OK S6.5 transcript SUMMARY THIRD60M_R7784_VERIFY_OK=56 BAD=0
+OK S6.6 transcript prereg blob pin == this kit's prereg blob sha1
+OK S6.7 transcript field6 citations == staged raws field6
+OK S6.8 transcript nodes citations == staged raws nodes (31079135)
+OK S6.9 transcript wall citations == staged raws walls (88.08 / 86.86)
+OK S6.10 transcript quads citation == staged raws quads
+OK S6.11 transcript gate form citation == staged r7784.done
+OK S6.12 transcript third-done citation == staged r7784.third.done
+OK S7.1 claim names the pre-registration log path
+OK S7.2 claim names the battery dir on the knowledge mount
+OK S7.3 claim states verdicts not consumed / adoption-pending
+OK S8.1 third60m.sh pins CAP=60000000 and run_row 7784 1731774794212376576 0 97
+OK S8.2 third60m.sh nice -n 19 present
+OK S8.3 third60m.sh resume-safe per-side skip logic present
+OK S8.4 third60m.sh sequential A then B
+SUMMARY CROSSREAD_R7784_OK=62 BAD=0

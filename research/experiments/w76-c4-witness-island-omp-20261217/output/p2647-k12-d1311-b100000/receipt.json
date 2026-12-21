@@ -1,0 +1,26 @@
+{
+  "p": 2647,
+  "h": 1323,
+  "k": 12,
+  "d": 1311,
+  "class": [
+    1,
+    1,
+    3
+  ],
+  "size": 1322,
+  "solver": "Cadical195",
+  "protocol": "class CNF + unit clause B_d (fresh solver, conf_budget)",
+  "budget": 100000,
+  "status": "SOLVER_UNSAT",
+  "conflicts": 1709,
+  "build_seconds": 10.887,
+  "solve_seconds": 0.383,
+  "variables": 17180,
+  "clauses": 90891,
+  "kept_edge_clauses": 53886,
+  "edges_path": "../w47-conjectures-omp-20261119/edges_2647.txt",
+  "edges_sha256": "daa6111caff54d54e0274b142e39829fa5e8267b530fef5d03cec53ac023bece",
+  "edges_count": 928389,
+  "cnf_sha256": "299222b6ea5ad6c72f7927f845cd057f532b49d1afb0495f779411d6f1b90ba7"
+}

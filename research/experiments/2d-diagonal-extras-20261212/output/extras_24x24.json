@@ -1,0 +1,217 @@
+{
+ "a": 24,
+ "b": 24,
+ "T": 38,
+ "status": "SAT",
+ "method": "core21 + greedy extras (150 random orders, full incremental verification, deterministic seed)",
+ "witness": [
+  0,
+  1,
+  5,
+  25,
+  26,
+  59,
+  60,
+  63,
+  75,
+  77,
+  96,
+  123,
+  124,
+  128,
+  144,
+  153,
+  157,
+  172,
+  174,
+  178,
+  195,
+  571,
+  493,
+  238,
+  546,
+  563,
+  404,
+  393,
+  235,
+  511,
+  306,
+  573,
+  329,
+  239,
+  487,
+  41,
+  434,
+  359
+ ],
+ "witnessXY": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   23,
+   19
+  ],
+  [
+   20,
+   13
+  ],
+  [
+   9,
+   22
+  ],
+  [
+   22,
+   18
+  ],
+  [
+   23,
+   11
+  ],
+  [
+   16,
+   20
+  ],
+  [
+   16,
+   9
+  ],
+  [
+   9,
+   19
+  ],
+  [
+   21,
+   7
+  ],
+  [
+   12,
+   18
+  ],
+  [
+   23,
+   21
+  ],
+  [
+   13,
+   17
+  ],
+  [
+   9,
+   23
+  ],
+  [
+   20,
+   7
+  ],
+  [
+   1,
+   17
+  ],
+  [
+   18,
+   2
+  ],
+  [
+   14,
+   23
+  ]
+ ],
+ "compatiblePositions": 125,
+ "ablibFullScan": {
+  "bad": 0,
+  "quads": 73815
+ },
+ "hashVerify": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "verified": true,
+ "ms": 29608,
+ "hashVerifyFixed": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "hashVerifyBugNote": "the original hashVerify field used a broken canonical form (radius reduced with the center denominator, merging concentric circles; false positive at (29,29)); superseded by hashVerifyFixed"
+}

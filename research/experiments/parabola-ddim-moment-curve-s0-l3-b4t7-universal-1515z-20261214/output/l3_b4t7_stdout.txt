@@ -1,0 +1,27 @@
+=== L3 B4T7: 7-ray template universal proof ===
+note: L1: seed W ->(0,0)-> B(0) proved on m>=4 (inc 2m)
+note: L2: b-loop B(t) ->(0,1)-> B(t+1) proved on m>=t+4, t>=0 (inc 2m, independent of t)
+note: L3: mid1 B(b) ->(1,1)-> E(0) proved on m>=b+5, b>=1 (inc 2m-2b-4)
+note: L4: d-loop E(t) ->(1,2)-> E(t+1) proved on m>=b+t+6, 0<=t<=b-2 (inc 2m-2b-4; no merge via b >= t+2)
+note: L5: mid2 E(d) ->(2,2)-> Q(0) proved on m>=b+d+7, wedge (inc 2m-2b-2d-8; 5-block state)
+note: L6: c-loop Q(t) ->(2,3)-> Q(t+1) proved on m>=b+d+t+8, d>=t+2 (inc 2m-2b-2d-8; no merge via the d_minus_s link)
+note: L7: merge Q(d-1) ->(2,3)-> F proved on m>=b+2d+7, wedge (inc 2m-2b-2d-8; tight merge)
+note: L8: mid3 F ->(2,2)-> P(0) proved on m>=b+2d+9, wedge (inc 2m-2b-4d-12; the second (2,2) push, 5-block state)
+note: L9: f2-loop P(t) ->(2,3)-> P(t+1) proved on m>=b+2d+t+10, d>=t+2 (inc 2m-2b-4d-12; no merge via the d_minus_s link -- its SECOND use, with L6)
+note: L10: merge2 P(d-1) ->(2,3)-> G proved on m>=b+3d+9=m0 (TIGHT), wedge (inc 2m-2b-4d-12; tight merge)
+note: W1: G(b,d,m) valid on the wedge b>=d+1, d>=1, m>=b+3d+9 (DomW wedge plan)
+note: W2: off-wedge d>=b => gap b+1-d <= 1 < 2 => G invalid for all m (universal; the census wedge is a theorem)
+note: E1: edge m=b+3d+8 proved: the grammar completes but block3 annihilates; reached state is the 3-block ((-1-b,-1-b),(-d,2-d),(5,4m)), last inc 2d+4
+note: E1b: edge m=b+3d+7 proved: NO stall; two cases converge to Y and the final push reaches the regime-exit state X with last inc 8m+2d-4 (the same exit shape as K2338 E1b; margins tight at d=2 / t=d-3, the d=1 case degenerates at L8)
+note: E2: G(b,d,m) valid iff m >= b+3d+9 (block2 hi-lo identity m-b-3d-9; the census edge law mlo == m0 is structural)
+note: D1: inc telescope 2m + 2m*b + (2m-2b-4) + (2m-2b-4)*d + (2m-2b-2d-8)*(d+1) + (2m-2b-4d-12)*(d+1) == (2b+6d+8)m - 6bd-6b-6d^2-30d-24 verified as an exact polynomial identity
+note: D2: norm identity norm(G(b,d,m)) - norm(W(m)) == inc closed form verified (independent of D1; inc is the state function, so census membership reduces to inc <= 20m)
+note: D3: cap algebra proved: 20m-inc == 2[(6-b-3d)m + 3(d+1)(b+d+4)] -- FULLY FACTORED (the intercept factors into linear forms (d+1)(b+d+4); the K2334/35/36 pattern, returning after the irreducible K2337/K2339 intercepts and the semi-factored K2338 bracket); immortality of both 2 wedge pairs b+3d <= 6 proved universal in m (per-pair oracle PLUS the one-line positive-monomial intercept algebra); exact death points m* = floor(Q/D) verified for all 1223 windowed wedge pairs with m0 <= 110, of which 1218 have an EMPTY window (m* < m0, invisible; finite sweep of the proved identity, disclosed)
+note: D3b: window classification PROVED universal: window = [m0, m0+floor(G/D)] with G = -b^2-3bd-6d^2+6d+66, nonempty iff G >= 0, singleton iff 0 <= G < D; G strictly decreasing in b (-2b-3d-1) and in d (-3b-12d); G(7,d) = -6d^2-15d+17 < 0 kills b >= 7; the wedge corner G(d+1,d) = -10d^2+d+65 < 0 kills d >= 3; the exact d in {1,2} tables give exactly 5 windowed pairs ((4,1) len 39, (5,1) len 14, (6,1) len 5, (3,2) len 10, (4,2) len 4) and NO one-point window (closest: (4,2) with G = 14 = 3.5*D) -- so the census footprint at m <= 110 is exactly the 7 published rays (2 immortal + 5 windowed), 0 singletons, 0 off-lattice groups
+note: D4: composition margins proved: m0 = b+3d+9 covers every lemma's worst-corner domain (L2 @t=b-1, L4 @t=d-1, L6 @t=d-2, L9 @t=d-2, L10 @m0), the L10 margin exactly 0 (tight), L9 margin 1, L8 margin d; the composition argument is in README
+note: R1: replay grid 2244 points (wedge b in [2,12], d in [1,min(b-1,11)], m in [m0,m0+30] u {200,500,1000}): 0 mismatches (completion, state, per-step incs, total, norm telescope); R1b: 66 edge points (m0-1 completes to the 3-block state, last inc 2d+4) and 66 exit points (m0-2 completes to the regime-exit state X, last inc 8m+2d-4, NO stall)
+note: R2: census biconditional verified on 41025 points (every wedge (b,d) with m0 <= 110, m in [m0,110]): membership <=> inc <= 20m, BFS inc == closed form, 265 visible states over exactly 7 visible (b,d) pairs (the 7 published rays: 2 immortal + 5 windowed, matching D3b), 0 mismatches
+note: R3: tie-in with the published b4-log verified: the template's 7 canon groups are ALL on-lattice rays (c = d = f, wedge; immortal 2 + windowed 5), 0 off-lattice groups (a perfect match, as in K2339; contrast K2338's 4 off-lattice singletons); every ray's mlo == b+3d+9 (census edge law, now structural, 7/7), inc == closed form, mhi == predicted, rays contiguous, visible set == R2's pairs
+note: R4: off-lattice probe (FINITE, disclosed): 78 grammars (b,c,d,f) in [1,3]^4 with NOT(c=d=f and b>=d+1) probed at large m: 12 stalled, 66 completed to a state OUTSIDE the family regime, 0 reached the family state G (the (1,2) merge fires at t=b-1 regardless of c; the (2,3) merges need d = c and f = d; out of scope, as in B4T15/B4T30/K2338)
+checks: 5139
+B4T7PROOF_OK

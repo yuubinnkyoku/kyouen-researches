@@ -1,0 +1,74 @@
+# w102 LDC: death <=> (killer cylinder) or (5-conflict), verified against QR-enumeration ground truth.
+# also checks: D (dead => forcing | tw3 | tw2 | tw5), killer => trivial, conflict => tw5, B-type killers = 0,
+#             witness-2 => tw2, witness-5 => tw5, and the 2-slack / 3-unpinned structure of every killer.
+
+k=131 npgl M=2196870 patterns=48 dead=32 forcing=16 starvation=16 killers=16 conflicts=0
+k=131 gsplit M=4393740 patterns=96 dead=80 forcing=32 starvation=48 killers=48 conflicts=0
+k=132 npgl M=1123980 patterns=96 dead=80 forcing=80 starvation=0 killers=0 conflicts=0
+k=132 gsplit M=2247960 patterns=192 dead=176 forcing=160 starvation=16 killers=16 conflicts=0
+k=133 npgl M=2299836 patterns=144 dead=128 forcing=80 starvation=48 killers=48 conflicts=0
+k=133 gsplit M=4599672 patterns=216 dead=200 forcing=120 starvation=80 killers=80 conflicts=0
+k=134 npgl M=1176252 patterns=96 dead=80 forcing=32 starvation=48 killers=48 conflicts=0
+k=134 gsplit M=2352504 patterns=144 dead=128 forcing=80 starvation=48 killers=48 conflicts=0
+k=135 npgl M=2405970 patterns=144 dead=96 forcing=72 starvation=24 killers=0 conflicts=24
+k=135 gsplit M=4811940 patterns=288 dead=240 forcing=144 starvation=96 killers=72 conflicts=48
+k=136 npgl M=1230120 patterns=192 dead=156 forcing=96 starvation=60 killers=60 conflicts=0
+k=136 gsplit M=2460240 patterns=288 dead=216 forcing=144 starvation=72 killers=72 conflicts=0
+k=137 npgl M=2515320 patterns=144 dead=108 forcing=0 starvation=108 killers=108 conflicts=0
+k=137 gsplit M=5030640 patterns=192 dead=120 forcing=0 starvation=120 killers=120 conflicts=0
+k=138 npgl M=1285608 patterns=72 dead=64 forcing=48 starvation=16 killers=16 conflicts=0
+k=138 gsplit M=2571216 patterns=96 dead=80 forcing=72 starvation=8 killers=8 conflicts=0
+k=139 npgl M=2627934 patterns=24 dead=16 forcing=8 starvation=8 killers=8 conflicts=0
+k=139 gsplit M=5255868 patterns=48 dead=40 forcing=16 starvation=24 killers=24 conflicts=0
+k=140 npgl M=1342740 patterns=144 dead=128 forcing=96 starvation=32 killers=24 conflicts=16
+k=140 gsplit M=2685480 patterns=288 dead=272 forcing=192 starvation=80 killers=72 conflicts=32
+k=141 npgl M=2743860 patterns=96 dead=80 forcing=64 starvation=16 killers=16 conflicts=0
+k=141 gsplit M=5487720 patterns=144 dead=128 forcing=96 starvation=32 killers=32 conflicts=0
+k=142 npgl M=1401540 patterns=96 dead=80 forcing=32 starvation=48 killers=48 conflicts=0
+k=142 gsplit M=2803080 patterns=144 dead=128 forcing=80 starvation=48 killers=48 conflicts=0
+k=143 npgl M=2863146 patterns=72 dead=48 forcing=24 starvation=24 killers=24 conflicts=0
+k=143 gsplit M=5726292 patterns=144 dead=120 forcing=48 starvation=72 killers=72 conflicts=0
+k=144 npgl M=1462032 patterns=192 dead=160 forcing=144 starvation=16 killers=16 conflicts=0
+k=144 gsplit M=2924064 patterns=256 dead=208 forcing=192 starvation=16 killers=16 conflicts=0
+k=145 npgl M=2985840 patterns=432 dead=336 forcing=0 starvation=336 killers=288 conflicts=144
+k=145 gsplit M=5971680 patterns=540 dead=396 forcing=0 starvation=396 killers=324 conflicts=180
+k=146 npgl M=1524240 patterns=144 dead=96 forcing=0 starvation=96 killers=96 conflicts=0
+k=146 gsplit M=3048480 patterns=180 dead=108 forcing=36 starvation=72 killers=72 conflicts=0
+k=147 npgl M=3111990 patterns=80 dead=56 forcing=56 starvation=0 killers=0 conflicts=0
+k=147 gsplit M=6223980 patterns=160 dead=136 forcing=112 starvation=24 killers=24 conflicts=0
+k=148 npgl M=1588188 patterns=72 dead=54 forcing=36 starvation=18 killers=18 conflicts=0
+k=148 gsplit M=3176376 patterns=144 dead=126 forcing=72 starvation=54 killers=54 conflicts=0
+k=149 npgl M=3241644 patterns=72 dead=54 forcing=0 starvation=54 killers=54 conflicts=0
+k=149 gsplit M=6483288 patterns=108 dead=90 forcing=0 starvation=90 killers=90 conflicts=0
+k=150 npgl M=1653900 patterns=80 dead=64 forcing=40 starvation=24 killers=20 conflicts=8
+k=150 gsplit M=3307800 patterns=120 dead=104 forcing=80 starvation=24 killers=20 conflicts=8
+k=151 npgl M=3374850 patterns=36 dead=24 forcing=12 starvation=12 killers=12 conflicts=0
+k=151 gsplit M=6749700 patterns=72 dead=60 forcing=24 starvation=36 killers=36 conflicts=0
+k=152 npgl M=1721400 patterns=144 dead=132 forcing=96 starvation=36 killers=36 conflicts=0
+k=152 gsplit M=3442800 patterns=216 dead=192 forcing=144 starvation=48 killers=48 conflicts=0
+k=153 npgl M=3511656 patterns=144 dead=120 forcing=72 starvation=48 killers=48 conflicts=0
+k=153 gsplit M=7023312 patterns=192 dead=144 forcing=96 starvation=48 killers=48 conflicts=0
+k=154 npgl M=1790712 patterns=324 dead=292 forcing=180 starvation=112 killers=112 conflicts=0
+k=154 gsplit M=3581424 patterns=432 dead=368 forcing=288 starvation=80 killers=80 conflicts=0
+k=155 npgl M=3652110 patterns=216 dead=152 forcing=72 starvation=80 killers=48 conflicts=48
+k=155 gsplit M=7304220 patterns=432 dead=368 forcing=144 starvation=224 killers=192 conflicts=96
+k=156 npgl M=1861860 patterns=192 dead=144 forcing=144 starvation=0 killers=0 conflicts=0
+k=156 gsplit M=3723720 patterns=384 dead=336 forcing=288 starvation=48 killers=48 conflicts=0
+k=157 npgl M=3796260 patterns=96 dead=72 forcing=0 starvation=72 killers=72 conflicts=0
+k=157 gsplit M=7592520 patterns=144 dead=120 forcing=0 starvation=120 killers=120 conflicts=0
+k=158 npgl M=1934868 patterns=48 dead=40 forcing=16 starvation=24 killers=24 conflicts=0
+k=158 gsplit M=3869736 patterns=72 dead=64 forcing=40 starvation=24 killers=24 conflicts=0
+k=159 npgl M=3944154 patterns=24 dead=12 forcing=12 starvation=0 killers=0 conflicts=0
+k=159 gsplit M=7888308 patterns=48 dead=36 forcing=24 starvation=12 killers=12 conflicts=0
+k=160 npgl M=2009760 patterns=192 dead=168 forcing=96 starvation=72 killers=60 conflicts=32
+k=160 gsplit M=4019520 patterns=240 dead=208 forcing=120 starvation=88 killers=72 conflicts=40
+
+# realized patterns: 9876 (non-forcing 5408)
+# LDC vs ground truth: 5408 OK, 0 VIOLATIONS
+# dead: 8064 (forcing 4468, starvation 3596)
+# starvation death kinds: killer:3312 conflict:284
+# killer cylinders: 3312 (B-type: 0, must be 0) ; 5-conflicts: 676
+# killer structure: 2-slack cases (=>tw2): 5470, unpinned-3 cases (=>tw3): 4950, v2-contradictions (v2m=0 or v2m=1, must be 0): 0
+# D (=>) violations: 0 ; killer-without-trivial: 0 ; conflict-without-tw5: 0
+# converse attribution: witness-2 without tw2: 0 ; witness-5 without tw5: 0
+# starvation witness-prime distribution (L-double-prime): 5:676 3:1728 2:2336

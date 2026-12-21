@@ -1,0 +1,85 @@
+{
+ "note": "byte-identity of witness dumps across two independent full census runs on the same host; stats JSONs compared with the ms field excluded",
+ "witness_dumps": [
+  {
+   "file": "census_m6_s14.jsonl",
+   "md5_run1": "0314580b63e30db8dc527d0941fb18ba",
+   "md5_run2": "0314580b63e30db8dc527d0941fb18ba",
+   "identical": true
+  },
+  {
+   "file": "census_m7_s15.jsonl",
+   "md5_run1": "1a088500de37b0211dc761d442a22c4f",
+   "md5_run2": "1a088500de37b0211dc761d442a22c4f",
+   "identical": true
+  },
+  {
+   "file": "census_m8_s16.jsonl",
+   "md5_run1": "b737dc429c5a665818bd6cbe2d9fbd1c",
+   "md5_run2": "b737dc429c5a665818bd6cbe2d9fbd1c",
+   "identical": true
+  },
+  {
+   "file": "census_m9_s18.jsonl",
+   "md5_run1": "0a739d0c5e5a7ca1425f58209b3fb88e",
+   "md5_run2": "0a739d0c5e5a7ca1425f58209b3fb88e",
+   "identical": true
+  },
+  {
+   "file": "census_m10_s18.jsonl",
+   "md5_run1": "a4a88050b2ee8b4747f313dcf0bb3997",
+   "md5_run2": "a4a88050b2ee8b4747f313dcf0bb3997",
+   "identical": true
+  },
+  {
+   "file": "census_m11_s19_p0.jsonl",
+   "md5_run1": "4bc5239fbdb2ab0f35be323282e15ae4",
+   "md5_run2": "4bc5239fbdb2ab0f35be323282e15ae4",
+   "identical": true
+  },
+  {
+   "file": "census_m11_s19_p1.jsonl",
+   "md5_run1": "5af78461bd60cebc937c90907748c825",
+   "md5_run2": "5af78461bd60cebc937c90907748c825",
+   "identical": true
+  },
+  {
+   "file": "census_m11_s19_p2.jsonl",
+   "md5_run1": "81a2b52d257a39be5fbcd840dd487cb3",
+   "md5_run2": "81a2b52d257a39be5fbcd840dd487cb3",
+   "identical": true
+  },
+  {
+   "file": "census_m11_s19_p3.jsonl",
+   "md5_run1": "17a043a85d40eae6ec27a64df60791a1",
+   "md5_run2": "17a043a85d40eae6ec27a64df60791a1",
+   "identical": true
+  },
+  {
+   "file": "census_m6_s13.jsonl",
+   "md5_run1": "69cf56ed06eb1ac1acefb852a6567757",
+   "md5_run2": "69cf56ed06eb1ac1acefb852a6567757",
+   "identical": true
+  },
+  {
+   "file": "census_m7_s14.jsonl",
+   "md5_run1": "63ca6fca7025c2ab4762e6754609bb08",
+   "md5_run2": "63ca6fca7025c2ab4762e6754609bb08",
+   "identical": true
+  },
+  {
+   "file": "census_m8_s15.jsonl",
+   "md5_run1": "782811e0e58a871946a71a3425a8edf9",
+   "md5_run2": "782811e0e58a871946a71a3425a8edf9",
+   "identical": true
+  },
+  {
+   "file": "census_m9_s17.jsonl",
+   "md5_run1": "09e5ebbc7eb5a5ac0766d55aedaba52f",
+   "md5_run2": "09e5ebbc7eb5a5ac0766d55aedaba52f",
+   "identical": true
+  }
+ ],
+ "stats_identical_ms_excluded": true,
+ "verdict": "PASS"
+}

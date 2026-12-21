@@ -1,0 +1,49 @@
+q=31 NP=30784 gens=993 census-pairs=473781153 distinct-keys=35 ms=41188
+  P1 count=953312 closed-form=953312 match=true
+  P2 count=476656 closed-form=476656 match=true
+  P3 count=14880 closed-form=14880 match=true
+  P4 count=28599360 closed-form=28599360 match=true
+  P5 count=14299680 closed-form=14299680 match=true
+  P6 count=429437265 closed-form=429437265 match=true
+  total-pairs-check: true
+  P6 tclasses=15 expected=15 match=true
+  P6 collinear-total=446865 closed-form=446865 match=true
+  per-tclass coll=q^3: true  per-tclass nc=q^3(q^2-1): true
+  distinct-keys=35 expected q+4=35 match=true
+per-key BFS: full-single-orbit=16 capped-purity=19 impure-keys=0 bfs-shortkeys=0
+  KEY P1|-|- count=953312 rep=1,32 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P2|-|- count=476656 rep=1,993 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P3|-|- count=14880 rep=1,2 bfs-covered=14880 FULL-SINGLE-ORBIT impure=0
+  KEY P4|-|- count=28599360 rep=1,1954 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P5|-|- count=14299680 rep=32,63 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|10|coll count=29791 rep=32,42 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|10|nc count=28599360 rep=32,73 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|11|coll count=29791 rep=32,43 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|11|nc count=28599360 rep=32,74 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|12|coll count=29791 rep=32,44 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|12|nc count=28599360 rep=32,75 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|13|coll count=29791 rep=32,45 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|13|nc count=28599360 rep=32,76 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|14|coll count=29791 rep=32,46 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|14|nc count=28599360 rep=32,77 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|15|coll count=29791 rep=32,47 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|15|nc count=28599360 rep=32,78 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|1|coll count=29791 rep=32,33 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|1|nc count=28599360 rep=32,64 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|2|coll count=29791 rep=32,34 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|2|nc count=28599360 rep=32,65 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|3|coll count=29791 rep=32,35 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|3|nc count=28599360 rep=32,66 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|4|coll count=29791 rep=32,36 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|4|nc count=28599360 rep=32,67 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|5|coll count=29791 rep=32,37 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|5|nc count=28599360 rep=32,68 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|6|coll count=29791 rep=32,38 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|6|nc count=28599360 rep=32,69 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|7|coll count=29791 rep=32,39 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|7|nc count=28599360 rep=32,70 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|8|coll count=29791 rep=32,40 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|8|nc count=28599360 rep=32,71 bfs-covered=30000 CAPPED(purity-sample) impure=0
+  KEY P6|9|coll count=29791 rep=32,41 bfs-covered=29791 FULL-SINGLE-ORBIT impure=0
+  KEY P6|9|nc count=28599360 rep=32,72 bfs-covered=30000 CAPPED(purity-sample) impure=0
+RESULT q=31: keys=35/35 counts-closed-form-match=true impure=0 full=16 ms=42180

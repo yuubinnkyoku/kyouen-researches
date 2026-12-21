@@ -1,0 +1,91 @@
+{
+ "batch_summary_schema": "n11-twentythird-ladder-top-escalation-summary-v1",
+ "calibration": {
+  "budget": 2000000,
+  "forbidden_quadruples": 95670,
+  "key": "1153485622925590528:0",
+  "nodes": 2000000,
+  "published_value_agreement": "values identical to the published sixteenth escalation kit calibration (result 0, nodes 2,000,000, fq 95,670); raw sha256 05ce2090... byte-exact cross-host (sixteenth/twentieth/twenty-first/twenty-second/this kit)",
+  "result": 0,
+  "wall_s": 9
+ },
+ "claim_status": "escalation bookkeeping only; no verdict claimed or consumed; 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (34269 included) remain UNKNOWN",
+ "declaration_commit": "d0e2771928facd59c8e68e256b81eeaacd43b7cd",
+ "disclosures": [
+  "stage-1 was not repeated: the published twentieth escalation kit 44290797 stage-1 2M cold pairs remain the standing stage-1 record for all seven keys",
+  "k01 1152921504624738304:68719476736 (s5 355050) is NOT part of this Part: it is 15M-UNKNOWN parked by the twenty-second escalation (5191706f), L50M only under a future declaration",
+  "k02 15M cold pair node-identical (nodes 3,036,572, wall_s 14/15) - WIN(1), WIN-stop fired, k03-k08 not escalated",
+  "no verdict consumed; k02 WIN(1) is single-implementation (jsreplay replica) and requires cppgate + third_impl pillars before adoption",
+  "the head move b6defe10 -> de640809 (twenty-second k02 adoption) does not affect owner unions (graph-invariant), recomputed on this host from graph 54f9c364 and identical to the twentieth/twenty-first/twenty-second declarations"
+ ],
+ "head_basis": {
+  "loss": 6682,
+  "rows": 6908,
+  "sha256": "de640809",
+  "win": 226
+ },
+ "keys": {
+  "k02": {
+   "at15m": {
+    "nodes": 3036572,
+    "pair": "node-identical",
+    "result": 1,
+    "wall_s_pair": ["14", "15"]
+   },
+   "key": "1152921573344149504:68719476736",
+   "legal": 82,
+   "owner_union": ["30322", "34269"],
+   "s5_index": 900276,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k03": {
+   "at15m": "not escalated (WIN-stop fired at k02)",
+   "key": "1152921504624672768:68720525312",
+   "legal": 80,
+   "owner_union": ["30341", "34269"],
+   "s5_index": 900687,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k04": {
+   "at15m": "not escalated (WIN-stop fired at k02)",
+   "key": "1152921504624689152:68719476736",
+   "legal": 83,
+   "owner_union": ["32720", "32748", "32861", "34269"],
+   "s5_index": 941211,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k05": {
+   "at15m": "not escalated (WIN-stop fired at k02)",
+   "key": "1152921504624672770:68719476736",
+   "legal": 84,
+   "owner_union": ["34080", "34081", "34269", "34903"],
+   "s5_index": 956329,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k06": {
+   "at15m": "not escalated (WIN-stop fired at k02)",
+   "key": "1152921504624676864:68719476736",
+   "legal": 88,
+   "owner_union": ["34207", "34269", "34912"],
+   "s5_index": 957713,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k07": {
+   "at15m": "not escalated (WIN-stop fired at k02)",
+   "key": "1152921508919640064:68719476736",
+   "legal": 76,
+   "owner_union": ["34255", "34266", "34269"],
+   "s5_index": 958080,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k08": {
+   "at15m": "not escalated (WIN-stop fired at k02)",
+   "key": "1152921504607899648:73014444032",
+   "legal": 76,
+   "owner_union": ["34269", "34912"],
+   "s5_index": 958143,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  }
+ },
+ "runner": "jsreplay replica sha256 84585617 (C++ standalone exact-replay path at commit 154f3b7a), fresh cold solver per row, budget-pinned --only=5 --memo=22"
+}

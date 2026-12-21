@@ -1,0 +1,9 @@
+== selftest 1: my symbolic F6/G6 vs published forms vs direct counting ==
+  triple check (independent derivation / published forms / direct combinatorics): ALL MATCH
+== selftest 2: R_A = p2^2 * R_B identity (Bareiss + interpolation) ==
+  k=12 S=0: R_A == +p2^2 * R_B_mine/9 (G6=-3*E2m scaling) OK
+  k=19 S=3: R_A == +p2^2 * R_B_mine/9 (G6=-3*E2m scaling) OK
+  k=56 S=16: R_A == +p2^2 * R_B_mine/9 (G6=-3*E2m scaling) OK
+== selftest 3: Bareiss determinant vs known resultants ==
+  OK
+selftest exit=0

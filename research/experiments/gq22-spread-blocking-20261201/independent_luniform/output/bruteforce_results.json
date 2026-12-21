@@ -1,0 +1,241 @@
+{
+ "board_match": {
+  "pg2q3_matches_repo": true,
+  "ag2q3_matches_repo": true,
+  "pg2q3_repo_blocks": 13,
+  "ag2q3_repo_blocks": 12
+ },
+ "pg2q3_s4": {
+  "n": 13,
+  "blocks": 13,
+  "block_sizes": [
+   4
+  ],
+  "s": 4,
+  "safe": 8192,
+  "all_subsets": 8192,
+  "grundy_dist": {
+   "0": 4096,
+   "1": 4096
+  },
+  "max_grundy": 1,
+  "root_grundy": 1,
+  "maximal_count": 1,
+  "maximal_by_size": {
+   "13": 1
+  },
+  "maximal_is_full_only": true,
+  "formula_applicable": true,
+  "formula_bad": 0,
+  "full_safe": true
+ },
+ "ag2q3_s3": {
+  "n": 9,
+  "blocks": 12,
+  "block_sizes": [
+   3
+  ],
+  "s": 3,
+  "safe": 512,
+  "all_subsets": 512,
+  "grundy_dist": {
+   "0": 256,
+   "1": 256
+  },
+  "max_grundy": 1,
+  "root_grundy": 1,
+  "maximal_count": 1,
+  "maximal_by_size": {
+   "9": 1
+  },
+  "maximal_is_full_only": true,
+  "formula_applicable": true,
+  "formula_bad": 0,
+  "full_safe": true
+ },
+ "pg2q3_s5": {
+  "n": 13,
+  "blocks": 13,
+  "block_sizes": [
+   4
+  ],
+  "s": 5,
+  "safe": 8192,
+  "all_subsets": 8192,
+  "grundy_dist": {
+   "0": 4096,
+   "1": 4096
+  },
+  "max_grundy": 1,
+  "root_grundy": 1,
+  "maximal_count": 1,
+  "maximal_by_size": {
+   "13": 1
+  },
+  "maximal_is_full_only": true,
+  "formula_applicable": true,
+  "formula_bad": 0,
+  "full_safe": true
+ },
+ "ag2q3_s4": {
+  "n": 9,
+  "blocks": 12,
+  "block_sizes": [
+   3
+  ],
+  "s": 4,
+  "safe": 512,
+  "all_subsets": 512,
+  "grundy_dist": {
+   "0": 256,
+   "1": 256
+  },
+  "max_grundy": 1,
+  "root_grundy": 1,
+  "maximal_count": 1,
+  "maximal_by_size": {
+   "9": 1
+  },
+  "maximal_is_full_only": true,
+  "formula_applicable": true,
+  "formula_bad": 0,
+  "full_safe": true
+ },
+ "pg2q3_boundary_s3": {
+  "n": 13,
+  "L": 4,
+  "s": 3,
+  "safe": 4330,
+  "mismatch_safe_vs_no_block_inside": 0,
+  "mismatch_safe_vs_complement_blocking": 0,
+  "full_safe": false,
+  "maximal_count": 247,
+  "maximal_by_size": {
+   "7": 234,
+   "9": 13
+  },
+  "complements_are_blocking": true,
+  "complements_equal_minimal_blocking": true,
+  "minimal_blocking_count": 247,
+  "minimal_blocking_sizes": {
+   "4": 13,
+   "6": 234
+  }
+ },
+ "ag2q3_boundary_s2": {
+  "n": 9,
+  "L": 3,
+  "s": 2,
+  "safe": 172,
+  "mismatch_safe_vs_no_block_inside": 0,
+  "mismatch_safe_vs_complement_blocking": 0,
+  "full_safe": false,
+  "maximal_count": 54,
+  "maximal_by_size": {
+   "4": 54
+  },
+  "complements_are_blocking": true,
+  "complements_equal_minimal_blocking": true,
+  "minimal_blocking_count": 54,
+  "minimal_blocking_sizes": {
+   "5": 54
+  }
+ },
+ "repo_pg2q2_s3": {
+  "n": 7,
+  "blocks": 7,
+  "block_sizes": [
+   3
+  ],
+  "s": 3,
+  "safe": 128,
+  "all_subsets": 128,
+  "grundy_dist": {
+   "0": 64,
+   "1": 64
+  },
+  "max_grundy": 1,
+  "root_grundy": 1,
+  "maximal_count": 1,
+  "maximal_by_size": {
+   "7": 1
+  },
+  "maximal_is_full_only": true,
+  "formula_applicable": true,
+  "formula_bad": 0,
+  "full_safe": true
+ },
+ "repo_ag2q2_s2": {
+  "n": 4,
+  "blocks": 6,
+  "block_sizes": [
+   2
+  ],
+  "s": 2,
+  "safe": 16,
+  "all_subsets": 16,
+  "grundy_dist": {
+   "0": 8,
+   "1": 8
+  },
+  "max_grundy": 1,
+  "root_grundy": 0,
+  "maximal_count": 1,
+  "maximal_by_size": {
+   "4": 1
+  },
+  "maximal_is_full_only": true,
+  "formula_applicable": true,
+  "formula_bad": 0,
+  "full_safe": true
+ },
+ "repo_pg2q3_s3": {
+  "n": 13,
+  "blocks": 13,
+  "block_sizes": [
+   4
+  ],
+  "s": 3,
+  "safe": 4330,
+  "all_subsets": 8192,
+  "grundy_dist": {
+   "0": 2184,
+   "1": 2146
+  },
+  "max_grundy": 1,
+  "root_grundy": 1,
+  "maximal_count": 247,
+  "maximal_by_size": {
+   "7": 234,
+   "9": 13
+  },
+  "maximal_is_full_only": false,
+  "formula_applicable": false,
+  "formula_bad": null,
+  "full_safe": false
+ },
+ "repo_ag2q3_s2": {
+  "n": 9,
+  "blocks": 12,
+  "block_sizes": [
+   3
+  ],
+  "s": 2,
+  "safe": 172,
+  "all_subsets": 512,
+  "grundy_dist": {
+   "0": 91,
+   "1": 81
+  },
+  "max_grundy": 1,
+  "root_grundy": 0,
+  "maximal_count": 54,
+  "maximal_by_size": {
+   "4": 54
+  },
+  "maximal_is_full_only": false,
+  "formula_applicable": false,
+  "formula_bad": null,
+  "full_safe": false
+ }
+}

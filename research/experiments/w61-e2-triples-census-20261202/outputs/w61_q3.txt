@@ -1,0 +1,19 @@
+w61 E2 q=3 NX=27 NH=13 |G0|=648 minGens=4
+E2 triples total=4563 expected=4563 ok=true
+E2 total orbits=15
+key L0c0|p0&p0 -> orbits=1 sizes=108
+key L0c0|r2r3|a0b0|rhox&r2r3|a0b0|rhox -> orbits=1 sizes=108
+key L0c0|r3r3|a1b1|rho1&r3r3|a1b1|rho1 -> orbits=1 sizes=216
+key L0c0|r3r4|a0b1|rhox&r3r4|a1b0|rhox -> orbits=1 sizes=648
+key L0c0|r3r4|a1b1|rho2&r3r4|a1b1|rho2 -> orbits=1 sizes=324
+key L0c1|p0&p0 -> orbits=1 sizes=216
+key L0c1|r2r3|a1b1|rho1&r2r3|a1b1|rho1 -> orbits=1 sizes=216
+key L0c1|r3r3|a0b0|rhox&r3r3|a0b0|rhox -> orbits=1 sizes=216
+key L0c1|r3r3|a1b1|rho1&r3r3|a1b1|rho1 -> orbits=1 sizes=216
+key L0c1|r3r4|a0b1|rhox&r3r4|a1b0|rhox -> orbits=2 sizes=648,648
+key L0c1|r3r4|a1b1|rho2&r3r4|a1b1|rho2 -> orbits=1 sizes=648
+key L1c1|p0&p0 -> orbits=1 sizes=27
+key L1c1|r3r3|a0b0|rhox&r3r3|a0b0|rhox -> orbits=1 sizes=108
+key L1c1|r3r3|a1b1|rho1&r3r3|a1b1|rho1 -> orbits=1 sizes=216
+keys=14 multi-orbit keys=1 key-constancy failures=0
+RESULT w61 q=3: FAIL ms=17

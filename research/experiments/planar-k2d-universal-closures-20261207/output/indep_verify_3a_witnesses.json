@@ -1,0 +1,88 @@
+{
+ "experiment": "planar-k2d-universal-closures-20261207",
+ "purpose": "independent re-verification of the 3a witnesses for universal closures K_2D(a,m)=3a for m>=m_stab(a), a=5,6,7",
+ "method": "exact BigInt 4x4 determinant |x^2+y^2,x,y,1| per 4-subset; det==0 <=> concyclic-or-collinear; catalog-free; circumcenter-free; no code sharing with K1783/K1784/K1790 verifiers",
+ "date": "2026-12-07",
+ "self_tests": {
+  "circle_quad_zero": true,
+  "collinear_quad_zero": true,
+  "generic_quad_nonzero": true,
+  "pass": true
+ },
+ "results": [
+  {
+   "label": "K1783 (5,12) k=15 3a witness",
+   "source": "K1783 wit (m_stab(5)=12)",
+   "box": [
+    5,
+    12,
+    1
+   ],
+   "id_convention": "x + a*y",
+   "k": 15,
+   "quads_checked": 1365,
+   "violations": [],
+   "violation_count": 0,
+   "safe": true,
+   "column_counts": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "every_column_exactly_3": true
+  },
+  {
+   "label": "K1784 (6,13) k=18 3a witness",
+   "source": "K1784 wit (m_stab(6)=13)",
+   "box": [
+    6,
+    13,
+    1
+   ],
+   "id_convention": "x + a*y",
+   "k": 18,
+   "quads_checked": 3060,
+   "violations": [],
+   "violation_count": 0,
+   "safe": true,
+   "column_counts": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "every_column_exactly_3": true
+  },
+  {
+   "label": "K1790 (7,16) k=21 3a witness",
+   "source": "K1790 wit_7x16_k21_s2 (m_stab(7)=16)",
+   "box": [
+    7,
+    16,
+    1
+   ],
+   "id_convention": "x + a*y",
+   "k": 21,
+   "quads_checked": 5985,
+   "violations": [],
+   "violation_count": 0,
+   "safe": true,
+   "column_counts": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "every_column_exactly_3": true
+  }
+ ],
+ "all_safe": true,
+ "all_columns_exactly_3": true
+}

@@ -1,0 +1,82 @@
+=== n11 115th host audit log, kit 6 (audit-only) ===
+Date: 2026-12-04. Host: 115th long-term-lane execution, sixth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: kit identity and input tree ---
+The 114th kit-6 script/output md5 self-claims (script e1370215...,
+output 509e9590...) and the 57-line claim match this host's
+recomputation. The 114th's own [0] line (113th 06f04229/a2c023c7,
+111th chain 3bfc519a/8aadadbd, 112th output ea02dc33) re-verified.
+Input tree: 40/40 git blob sha1 entries exact at current HEAD
+(37 unique blobs; fetch-back 29 + kit-chain 8 + 114th kit-6
+script/output/audit-log 3).
+
+--- Section B: unchanged re-execution ---
+The 114th kit-6 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 509e95902f5a476f60cf222a6bdea3ec). The 113th kit-6
+script thereby re-executed 4 more times and the 112th kit-1 8
+more times, all byte-identical. The 114th kit 6 is now a
+two-host-verified publication.
+
+--- Section C: thirteenth structural variant ---
+csv.reader parsing, Householder-QR OLS, quickselect median
+Theil-Sen, exact-Fraction weighted quantiles, math.fsum. All of
+the 114th's published lines re-derived under string equality /
+chain tolerance: k18 closure (third 3206199 pair clean; gate
+2794769 4/4 node-exact), the 36 clean-pair rebuild (OLS 1.1229
+-0.01657, LOO env 0.0191, ledger 606 cells exact, ledger third
+column == primary dataset on all 101 MEASURED_THIRD rows),
+Theil-Sen 1.1195 -0.01634, leave-two-out 0.0197, seed-110
+bootstrap, the full seed/method sweep [5b], the RNG-algorithm
+lines [5c] (LCG64, SplitMix64, LCG64@5000), the 114th's new
+layers [6] (xorshift64, SplitMix64@5000, first/last 1000) and
+[6b] (xoroshiro128**, xorshift64@5000, odd/even-index 1000),
+decision stability [7] (r608/r611/r617 STABLE, r616/r644
+borderline RETAINED, 13758 battery, 16513 total 323.1M inside
+[264M, 414M]), pool-LOO [8] (worst single-row move 6.68M,
+2.068%), legal-conditioned model [9] (both conventions keep the
+scoring conclusion).
+
+--- Section D: new robustness layers (not in the 114th kit) ---
+(a) xoshiro256++ as a FIFTH non-Mersenne-Twister generator here:
+    TS-in-CI True, battery q95 12.892M, total CI [321.9M,
+    324.1M] -> OK.
+(b) exact-rational envelopes: LOO 0.0191147529 (published 0.0191)
+    and leave-two-out 0.0197344434 (published 0.0197) - 36 + 630
+    Fraction refits, float ingress ln() only.
+(c) cross-generator battery-q95 dispersion over 10 streams (the
+    114th's nine + xoshiro256++): range [12.888M, 12.893M],
+    spread 0.0047M; every stream >= 2.107M below the 15M cap ->
+    generator choice moves the battery statistic 447x less than
+    the decision margin. The 114th's published nine-stream
+    range/spread/margin re-derived within the chain tolerance.
+(d) boundary-distance audit: min print-boundary distance over
+    the 17 deterministic anchors 4.82e-07; over the 606 ledger
+    cells 3.95e-04 (both > 1e-7).
+
+--- Section E: negative controls ---
+A/B/C/D re-fired on this host's variant verifiers; E (tampered
+pool-LOO bound), F (tampered RNG-sweep q05), G (tampered
+xorshift64 layer q05), H (tampered [11](d) dispersion endpoint,
+new) and I (tampered clean-pair count, new) all fire in the
+114th's published text.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism). Kit runtime ~19.8 s.
+Script: rng-algorithm-robustness-second-host-verification-one-hundred-fifteenth-host.py
+  md5 2e52eed4b32124c3504c0b9b2bf8e247
+Output: second-host-verification.txt (62 lines)
+  md5 85f52e9830a392806cbb39b3e49e65f5
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The robustness results qualify
+the published planning predictions only; they are not evidence about any
+verdict, and no measurement has been made on this host.

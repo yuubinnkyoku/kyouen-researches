@@ -1,0 +1,14 @@
+# w99 fit29: per-pattern rational polynomial fits at q=p (f=1) and q=p^3 (f=3), k=30..30.
+# For each k: (a) fit degree-(k-3) polynomial per pattern from the first k-2 primes of the
+# pattern and verify EXACTLY on every prime k<p<PMAX (both N and G, both f);
+# (b) f-universality: the f=3 pattern polynomial must equal the f=1 table polynomial of
+# the SAME pattern string (the K1574 claim "f=1 table read at residue p^3 mod M"), checked
+# coefficient-wise for every f=3 pattern;
+# (c) injectivity: distinct polynomial count (post-merge) must equal the patterns29 merged
+# collapse; (d) merge: expected flip pairs = observed equalities, broken 0, unexpected 0.
+# Evaluation is exact integer Horner over a common denominator (fastify), equivalent to
+# rational Horner (verified in-session: same values, ~130x faster).
+k=30 PMAX=4000000 primes=283136 | f1 patterns N/G=48/72 distinct=48/72 merges N(exp,obs,broken)=(0,0,0) G=(0,0,0) | f3 patterns N/G=48/72 distinct=48/72 merges N=(0,0,0) G=(0,0,0) | f-univ 120/120 | evals=1132544 fails=0 unexpectedEq=0
+
+# total: 1132544 exact evaluations, 0 failures
+# f-universality (f=3 poly === f=1 table poly, same pattern string): 120 OK, 0 FAIL

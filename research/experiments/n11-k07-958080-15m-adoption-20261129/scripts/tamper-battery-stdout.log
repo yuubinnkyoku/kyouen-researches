@@ -1,0 +1,10 @@
+N1-replica-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-k07-958080-15m-reescalation-20261129/raws/raws-at15m-k07-p2.raw
+N2-gate-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-k07-958080-win-cppgate-20261129/output/raw/k07.p1.out
+N3-ti-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-k07-958080-thirdimpl-20261129/output/ti/k07.p2.txt
+T1-replica-pair: rc=1 FAIL-CLOSED :: GATE FAILED: replica pair mismatch k07
+T2-ti-pair: rc=1 FAIL-CLOSED :: GATE FAILED: third-impl pair mismatch k07
+T3-livegate: rc=1 FAIL-CLOSED :: GATE FAILED: live gate raw != published raw k07
+T4-quarantine: rc=1 FAIL-CLOSED :: GATE FAILED: quarantined key k07
+T5-freshness: rc=1 FAIL-CLOSED :: GATE FAILED: freshness: k07 present in BASE
+clean-control: PASS kitout byte-identical: True
+BATTERY CASE ALL : PASS

@@ -1,0 +1,13 @@
+Nk^PGL closed form q=3: k=0..4 -> 1,1,1,1,1
+class-count element total=24 |PGL|=24 match=true
+complement symmetry N_k = N_{q+1-k}: OK
+enumerated PGL elements=24 expect=24 match=true
+PSL elements=12 expect=12 match=true
+cycle-structure sanity: OK unip=8 split2=6 non2=3 (expect 8,6,3)
+class histogram (fp:order -> count): 0:2->3 0:4->6 1:3->8 2:2->6 4:1->1
+PGL gens=3 closure order=24 match=true
+PSL gens=2 closure order=12 match=true
+k=2: closed=1 burnsidePGL=1 bfsPGL=1 allElemPGL=1 burnsidePSL=1 bfsPSL=1 split=0 w66pubPSL=MATCH agree=true
+k=3: closed=1 burnsidePGL=1 bfsPGL=1 allElemPGL=1 burnsidePSL=1 bfsPSL=1 split=0 w66pubPSL=MATCH agree=true
+k=4: closed=1 burnsidePGL=1 bfsPGL=1 allElemPGL=1 burnsidePSL=1 bfsPSL=1 split=0 w66pubPSL=MATCH agree=true
+VERDICT q=3 kmax=6: ALL PASS

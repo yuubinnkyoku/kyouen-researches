@@ -1,0 +1,40 @@
+J=20000000: first-order candidates (frac(a*j+c0) < 2/j, above-integer side): 35
+double-recheck BAD_c fires: [375, 5013, 52404]
+double-recheck BAD_s fires: [2781506]
+near-misses (mLo > -1e-9, no fire): [(1156027, 's', -7.882583474838611e-15), (4406985, 's', -1.9984014443252818e-15), (12404542, 's', -3.3306690738754696e-16)]
+candidates sorted by eps*j (eps = frac(a*j+c0)); fire bands: c (0.28,0.94) even K_lo', s (0.82,0.94) odd K_lo':
+  j=5           eps*j=0.0004  K_lo' parity=even c-band   no-fire
+  j=190         eps*j=0.0930  K_lo' parity=odd  s-band   no-fire
+  j=2509        eps*j=0.2612  K_lo' parity=odd  s-band   no-fire
+  j=4406985     eps*j=0.2955  K_lo' parity=odd  s-band   no-fire
+  j=375         eps*j=0.3337  K_lo' parity=even c-band   FIRE
+  j=12404542    eps*j=0.3697  K_lo' parity=odd  s-band   no-fire
+  j=1           eps*j=0.4649  K_lo' parity=odd  s-band   no-fire
+  j=91          eps*j=0.5169  K_lo' parity=odd  s-band   no-fire
+  j=52404       eps*j=0.5879  K_lo' parity=even c-band   FIRE
+  j=5013        eps*j=0.5991  K_lo' parity=even c-band   FIRE
+  j=1156027     eps*j=0.6772  K_lo' parity=odd  s-band   no-fire
+  j=3           eps*j=0.6976  K_lo' parity=even c-band   no-fire
+  j=560         eps*j=0.7225  K_lo' parity=odd  s-band   no-fire
+  j=2781506     eps*j=0.9067  K_lo' parity=odd  s-band   FIRE
+  j=13          eps*j=0.9149  K_lo' parity=even c-band   no-fire
+  j=7517        eps*j=1.0139  K_lo' parity=even c-band   no-fire
+  j=8           eps*j=1.2116  K_lo' parity=even c-band   no-fire
+  j=117323      eps*j=1.2429  K_lo' parity=even c-band   no-fire
+  j=745         eps*j=1.2596  K_lo' parity=odd  s-band   no-fire
+  j=78          eps*j=1.2841  K_lo' parity=odd  s-band   no-fire
+  j=1091108     eps*j=1.3210  K_lo' parity=odd  s-band   no-fire
+  j=7593024     eps*j=1.3295  K_lo' parity=odd  s-band   no-fire
+  j=2694        eps*j=1.3594  K_lo' parity=odd  s-band   no-fire
+  j=54908       eps*j=1.4605  K_lo' parity=even c-band   no-fire
+  j=10021       eps*j=1.5058  K_lo' parity=odd  s-band   no-fire
+  j=26          eps*j=1.5494  K_lo' parity=odd  s-band   no-fire
+  j=276         eps*j=1.6783  K_lo' parity=odd  s-band   no-fire
+  j=2           eps*j=1.6975  K_lo' parity=odd  s-band   no-fire
+  j=65          eps*j=1.7710  K_lo' parity=even c-band   no-fire
+  j=182242      eps*j=1.8166  K_lo' parity=odd  s-band   no-fire
+  j=1026189     eps*j=1.8847  K_lo' parity=even c-band   no-fire
+  j=39          eps*j=1.9036  K_lo' parity=even c-band   no-fire
+  j=930         eps*j=1.9448  K_lo' parity=even c-band   no-fire
+  j=52          eps*j=1.9775  K_lo' parity=odd  s-band   no-fire
+  j=177         eps*j=1.9951  K_lo' parity=odd  s-band   no-fire

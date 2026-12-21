@@ -1,0 +1,41 @@
+{
+  "batch_summary_schema": "n11-k01-355050-l50m-escalation-summary-v1",
+  "calibration": {
+    "budget": 2000000,
+    "forbidden_quadruples": 95670,
+    "key": "1153485622925590528:0",
+    "nodes": 2000000,
+    "published_value_agreement": "values identical to the published sixteenth/twentieth/twenty-first/twenty-second/twenty-third escalation kit calibrations (result 0, nodes 2,000,000, fq 95,670); pre-declaration scratch run disclosed in the declaration; wall_s 10 on this host vs 9 in the published raws (host-dependent bookkeeping)",
+    "result": 0,
+    "wall_s": 10
+  },
+  "claim_status": "escalation bookkeeping only; no verdict claimed or consumed; 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (34269 included) remain UNKNOWN",
+  "declaration_commit": "fa1d39e654893fa2a8140a1fadfec5755e98e952",
+  "disclosures": [
+    "pre-declaration scratch calibration disclosed in the declaration (values match; wall_s host difference)",
+    "owner union inherited from the published twenty-second escalation batch-summary (graph-invariant), not recomputed on this host",
+    "the head basis of this Part is de640809 (6908/226/6682); the concurrently-owned twenty-third k02 adoption lane may move the head in parallel - path-independent of this Part",
+    "input rows byte-identical to the published twenty-second escalation kit (MANIFEST sha match: k01 a4404edb, cal-u01 52d79efc)"
+  ],
+  "head_basis": {
+    "loss": 6682,
+    "rows": 6908,
+    "sha256": "de640809",
+    "win": 226
+  },
+  "keys": {
+    "k01": {
+      "at50m": {
+        "nodes": 18182847,
+        "pair": "node-identical",
+        "result": 1,
+        "wall_s_pair": ["102", "95"]
+      },
+      "key": "1152921504624738304:68719476736",
+      "legal": 85,
+      "owner_union": ["10153", "10691", "34269"],
+      "s5_index": 355050,
+      "standing_records": "stage-1 2M UNKNOWN (twentieth kit 44290797); 15M UNKNOWN parked node-identical at budget exhaustion (twenty-second kit 5191706f, nodes 15,000,000, wall_s 84/82)"
+    }
+  }
+}

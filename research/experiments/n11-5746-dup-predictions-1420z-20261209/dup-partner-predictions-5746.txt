@@ -1,0 +1,18 @@
+# 5746-lane dup-partner predictions, pinned 2026-12-09 ~14:2xZ BEFORE relaunch
+# (driver stalled since 2026-12-08 22:53:01Z mid-r5414-third; resume-safe
+# relaunch strictly AFTER this pin is published on main).
+# Sources: pre-analysis kit d1b0b912 (string-key dup map, AUDIT5746DUP_OK=21),
+# lane README ledger verdicts (r544end.cache), pinned worklist 202992f5.
+# Verdict-level expectations only (ledger is verdict-only; no node-count
+# obligation vs the ledger). Lane measurements are the FIRST raw measurements
+# of these keys; partner rows r487/r491/r384 (classes 5687/5830) are UNMEASURED.
+r5442 == ledger r487  key 4035225266124029984:0   legal 88   expect LOSS(2)
+r5443 == ledger r491  key 1189513251579232256:129 legal 86   expect WIN(1)
+r5445 == ledger r384  key 3531385057811890176:128 legal 88   expect WIN(1)
+# r5414 third expectation (gate already done, LOSS(2) @11,325,014 @15M):
+r5414 third expect LOSS(2) pair-identical at 15M or 30M cap (third/gate family ratio 1.18-1.21 -> ~13.4-13.7M nodes if decisive at 15M)
+# Already-measured 5746-side dup rows (pinned primaries; future reproduction
+# obligations for classes 2634/5830 when they measure r140/r178/r360):
+r5390: gate 2 2237400 15000000 + third 2 2535639 15000000 pair-identical
+r5391: gate 1 8120312 15000000 + third 1 9415663 15000000 pair-identical
+r5412: gate 1 4696491 15000000 + third 1 5381814 15000000 pair-identical

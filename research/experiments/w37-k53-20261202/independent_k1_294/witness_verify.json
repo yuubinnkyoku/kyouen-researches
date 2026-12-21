@@ -1,0 +1,62 @@
+{
+ "input": "w294_ls31.txt",
+ "mode": "--g294",
+ "input_clique_size": 31,
+ "added_chart_point_P": {
+  "H": 0,
+  "board": 1,
+  "t": 0,
+  "u": [
+   0,
+   0
+  ]
+ },
+ "H_independent_set_size": 32,
+ "H_edges_inside": 0,
+ "witness_size": 33,
+ "coordinate_pairs": 528,
+ "coordinate_collinear_pairs": 0,
+ "board_lines": 400,
+ "line_hit_histogram": {
+  "1": 264,
+  "0": 136
+ },
+ "board_lines_with_2plus": 0,
+ "board_line_clashes": 0,
+ "witness_board_points": [
+  0,
+  1,
+  16,
+  21,
+  25,
+  37,
+  38,
+  65,
+  72,
+  84,
+  103,
+  118,
+  122,
+  149,
+  151,
+  163,
+  173,
+  178,
+  189,
+  192,
+  200,
+  222,
+  223,
+  228,
+  234,
+  238,
+  269,
+  282,
+  298,
+  317,
+  341,
+  361,
+  381
+ ],
+ "verdict": "partial ovoid of W(3,7) of size 33, verified"
+}

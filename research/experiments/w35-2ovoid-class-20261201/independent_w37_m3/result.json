@@ -1,0 +1,111 @@
+{
+ "board": {
+  "point_set": "1-dim subspaces of F_7^4 (400 points)",
+  "line_set": "totally isotropic 2-spaces for B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 (400 lines)",
+  "points": 400,
+  "lines": 400,
+  "points_per_line": [
+   8
+  ],
+  "lines_per_point": [
+   8
+  ],
+  "collinear_pairs": 11200,
+  "index_convention": "points sorted lexicographically as normalised 4-tuples over F_7"
+ },
+ "target_m": 3,
+ "target_size": 150,
+ "found": false,
+ "size": null,
+ "ovoid": null,
+ "line_histogram": {
+  "3": 392,
+  "4": 8
+ },
+ "line_histogram_other_type": {
+  "2": 8,
+  "3": 392
+ },
+ "best_penalty": 32,
+ "seeds_tried": 336,
+ "seeds_tried_m3": 272,
+ "seeds_tried_m5": 64,
+ "seeds_solved": 0,
+ "seconds": 150.0,
+ "cpu_seconds": 1991.7,
+ "total_tabu_steps": 985125312,
+ "method": "z = 2x-1 in {+1,-1}^400; target line sum tau = 2m-8; F = sum_L (sum_{p in L} z_p - tau)^2 minimised by randomised tabu search (unit flips, O(64) incremental line-sum updates, tenure 8-24, aspiration, random k-flip kick on stagnation), 272 seeds for m=3 and 64 seeds for m=5 (the complement case), 16 parallel processes; every candidate recomputed from scratch with an independent Python incidence rebuild.",
+ "near_miss_structure": {
+  "types": {
+   "A_size_151": {
+    "count": 256,
+    "line_histogram": {
+     "3": 392,
+     "4": 8
+    },
+    "structure": "8 overfull lines are exactly the 8 lines through one point p not in S; every other line has 3; perp-plane 32 at p",
+    "plane_histogram": {
+     "17": 119,
+     "18": 32,
+     "24": 224,
+     "25": 24,
+     "32": 1
+    }
+   },
+   "B_size_149": {
+    "count": 26,
+    "line_histogram": {
+     "2": 8,
+     "3": 392
+    },
+    "structure": "8 underfull lines are exactly the 8 lines through one point p in S; every other line has 3; perp-plane 9 at p",
+    "plane_histogram": {
+     "9": 1,
+     "16": 8,
+     "17": 140,
+     "23": 48,
+     "24": 203
+    }
+   }
+  },
+  "local_minimality": {
+   "min_single_flip_delta_F": 24,
+   "min_two_flip_delta_F": 52,
+   "comment": "every saved near-miss is a strict local minimum for all 400 single flips and all 79800 two-point flips"
+  }
+ },
+ "m5": {
+  "note": "complement of a 5-ovoid is a 3-ovoid; the m=5 penalty landscape is F_{5}(z) = F_3(-z), so this is a robustness check, not independent evidence",
+  "seeds_tried": 64,
+  "seeds_solved": 0,
+  "best_penalty": 32,
+  "sizes": {
+   "251": 57,
+   "249": 7
+  },
+  "complement_check": {
+   "ok": 64,
+   "bad": 0
+  }
+ },
+ "secondary_strategy": {
+  "method": "exact DFS with propagation (ones==m -> rest 0, zeros==8-m -> rest 1), point 0 fixed in S by point-transitivity of Sp(4,7)",
+  "m3_nodes_explored": 7471104,
+  "m3_seconds": 60.0,
+  "conclusion": "inconclusive: time/node cap reached, no solution and no refutation",
+  "note": "an earlier version of the DFS wrongly reported a 260-node refutation; the bug (partial counter increment on conflict, breaking restore) was exposed by an m=4 sanity check, fixed, and the corrected DFS is the one reported"
+ },
+ "sanity": {
+  "m4_search": "the same tabu search finds 4-ovoids of this board (F=0); sol_m4_chk_0.txt re-verified as every line containing exactly 4 points",
+  "m4_dfs": "the corrected DFS follows a known 4-ovoid hint to completion (34 nodes), validating propagation",
+  "m4_sol_histogram": {
+   "4": 400
+  },
+  "m4_sol_size": 200
+ },
+ "spectral_identity": "F = (16/25)*(|S|-150)^2 + 56*||w_6||^2, where w_6 is the projection of the indicator onto the 6-eigenspace (dim 224) of the collinearity graph; hence F=0 forces |S|=150 and w_6=0. Verified numerically on saved configs.",
+ "hypothetical_plane_histogram": {
+  "17": 150,
+  "24": 250
+ }
+}

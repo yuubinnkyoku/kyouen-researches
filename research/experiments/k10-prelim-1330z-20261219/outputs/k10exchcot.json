@@ -1,0 +1,65 @@
+{
+ "all_ok": true,
+ "exchanges": [
+  {
+   "between": [
+    "2x7",
+    "2x10"
+   ],
+   "bracket": [
+    "2.008269726000",
+    "2.008271726000"
+   ],
+   "cot_id": {
+    "diff_to_float": 4.440892098500626e-16,
+    "t_cot": 2.0082707259857933,
+    "theta_over_pi": "5 pi / 34"
+   },
+   "elementary": {
+    "kind": "Re",
+    "rational_roots_all": [
+     "0"
+    ],
+    "rational_roots_in_bracket": [],
+    "s": 17,
+    "sturm_roots_in_bracket": 1
+   },
+   "ok": true,
+   "other_factor_roots_note": "Re((t+i)^(a-b)) and (t^2+1)^(K-a) have no zero in the bracket (t=1 root of t^2-1 for a-b=2 is outside)",
+   "sturm_full_dif_in_bracket": 1,
+   "sturm_full_sum_in_bracket": 0,
+   "t_float": 2.0082707259857937,
+   "tie_factorization_ok": true,
+   "vanishing_factor": "dif"
+  },
+  {
+   "between": [
+    "2x10",
+    "2x9"
+   ],
+   "bracket": [
+    "5.992670459000",
+    "5.992672459000"
+   ],
+   "cot_id": {
+    "diff_to_float": 8.881784197001252e-16,
+    "t_cot": 5.9926714585234935,
+    "theta_over_pi": "1 pi / 19"
+   },
+   "elementary": {
+    "kind": "Im",
+    "rational_roots_all": [],
+    "rational_roots_in_bracket": [],
+    "s": 19,
+    "sturm_roots_in_bracket": 1
+   },
+   "ok": true,
+   "other_factor_roots_note": "Re((t+i)^(a-b)) and (t^2+1)^(K-a) have no zero in the bracket (t=1 root of t^2-1 for a-b=2 is outside)",
+   "sturm_full_dif_in_bracket": 0,
+   "sturm_full_sum_in_bracket": 1,
+   "t_float": 5.992671458523493,
+   "tie_factorization_ok": true,
+   "vanishing_factor": "sum"
+  }
+ ]
+}

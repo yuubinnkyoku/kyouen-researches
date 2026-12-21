@@ -1,0 +1,1944 @@
+{
+ "artifact_anomalies": [
+  {
+   "id": "A1",
+   "key": "induced_collinearity_graph_on_S.four_cycles",
+   "note": "source of mismatch M1; the item is faithful to the artifact, the artifact is wrong.",
+   "path": "research/experiments/w33-hemisystem-20261201/independent_structure/structure_extra.json",
+   "recomputed": 15,
+   "recorded": 30
+  },
+  {
+   "id": "A2",
+   "key": "ceiling_table",
+   "note": "stale inside the same experiment: independent_ladder/result.json and independent_doily/result.json do record them. No item claim depends on the stale row.",
+   "path": "research/experiments/w33-hemisystem-20261201/independent_bound/result.json",
+   "recomputed": "20 (432 sets) and 15 (1 set)",
+   "recorded": "W(3,3) s=2 and doily s=3 marked 'not recorded'"
+  },
+  {
+   "id": "A3",
+   "key": "witness.3.check",
+   "note": "both 11-sets block all 40 lines, so both are minimum blocking sets; only the note text is inconsistent with the recorded witness. No item claim uses that list.",
+   "path": "research/experiments/w33-hemisystem-20261201/independent_ladder/result.json",
+   "recomputed": "the recorded 29-point witness has complement [4,13,22,32,33,34,35,36,37,38,39]",
+   "recorded": "complement of the minimum blocking set [5,6,7,8,9,10,11,12,13,22,31]"
+  },
+  {
+   "id": "A4",
+   "key": "group_order_Sp43",
+   "note": "misleading key name only; SUMMARY.md states both orders correctly and the items quote the correct pair (K1469 L92, L95-96).",
+   "path": "research/experiments/w33-hemisystem-20261201/independent_structure/result.json",
+   "recomputed": "25920 is |PSp(4,3)|; |Sp(4,3)| = 51840",
+   "recorded": 25920
+  },
+  {
+   "id": "A5",
+   "key": "id",
+   "note": "K-number collision between two files. That file also has a YAML error (unquoted colon-space: 'mapping values are not allowed here') and the illegal artifact role 'output', so the repository checker drops it. Because it does not load, no duplicate-id error is printed and K1469's depends_on K1468 resolves uniquely, but AGENTS.md requires the collision to be resolved at merge.",
+   "path": "research/knowledge/items/K1468-conic-trace-hexagon-classification.md",
+   "recomputed": "-",
+   "recorded": "id: K1468 (same id as the audited item)"
+  },
+  {
+   "id": "A6",
+   "key": "exact_t.*.nodes",
+   "note": "different node accounting from the 2,655-node enumeration cited at K1469 L123-124 (that figure belongs to independent_structure result.json dfs_nodes = 2655); the item cites the right artifact.",
+   "path": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json",
+   "recomputed": "own DFS 51 / 991 / 51",
+   "recorded": "41 / 991 / 41"
+  },
+  {
+   "id": "A7",
+   "key": "revision",
+   "note": "K1469 was revised while this audit ran (a prior-work section and several symmetry claims were added). The audited revision is pinned by sha256 in section 1.",
+   "path": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "recomputed": "all K1469 quotes here are from the 129-line revision",
+   "recorded": "107 lines when the audit started (02:43), 129 lines from 02:54"
+  }
+ ],
+ "audit": {
+  "date": "2026-12-01",
+  "experiment": "research/experiments/w33-hemisystem-20261201/independent_audit/",
+  "items": [
+   "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "research/knowledge/items/K1469-w33-hemisystem-census.md"
+  ],
+  "revisions": [
+   {
+    "bytes": 7463,
+    "changed_during_audit": false,
+    "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+    "lines": 124,
+    "mtime": "2026-12-01 02:38:25 +09:00",
+    "sha256": "d1c4794f478050b5a6d821c34b702e093dae338627e17676259ef1edf9676c60"
+   },
+   {
+    "bytes": 8851,
+    "changed_during_audit": true,
+    "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+    "lines": 129,
+    "mtime": "2026-12-01 02:54:12 +09:00",
+    "sha256": "6a37fbb500de337865ec255c8b2d7aaf6dcdca739bcaf870be09b1092aca22"
+   }
+  ],
+  "rules": "no git command; no existing file modified or deleted; all new files under independent_audit/"
+ },
+ "claims": [
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/ladder_recomputed ; research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/ladder",
+   "id": "K1468-01",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "3",
+   "note": "",
+   "quote": "title: \"GQ 上の Kyouen 天井補題と W(3,3) の K(s) ラダー 0, 7, 20, 29, 40 — q の偶奇が達成される天井を決める\"",
+   "value": "ladder 0, 7, 20, 29, 40",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/board_w33 ; research/experiments/w33-hemisystem-20261201/independent_structure/result.json#/board",
+   "id": "K1468-02",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "43",
+   "note": "",
+   "quote": "scope: 一般四角形 GQ(q,q) 上の Kyouen ゲーム（安全条件 |S ∩ L| <= s）の最大安全サイズ K(s) の天井と達成条件、および W(3,3)（q=3、40 点 40 直線）と doily（q=2、15 点 15 直線）の完全なラダー。",
+   "value": "W(3,3): q=3, 40 points, 40 lines",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/facts ; research/experiments/w33-hemisystem-20261201/independent_doily/result.json#/board",
+   "id": "K1468-03",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "43",
+   "note": "",
+   "quote": "scope: 一般四角形 GQ(q,q) 上の Kyouen ゲーム（安全条件 |S ∩ L| <= s）の最大安全サイズ K(s) の天井と達成条件、および W(3,3)（q=3、40 点 40 直線）と doily（q=2、15 点 15 直線）の完全なラダー。",
+   "value": "doily: q=2, 15 points, 15 lines (same line as K1468-02)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/board/ceiling_formula ; research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/w33_ladder_rows",
+   "id": "K1468-04",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "44",
+   "note": "",
+   "quote": "evidence: 各点は q+1 本の直線上にあり全直線数は (q+1)(q²+1) なので、incidence の二重数え上げから (q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)、すなわち |S| <= s(q²+1)。等号は全直線がちょうど s 点を含む場合に限る。W(3,3) では天井は 10s で、K(0)=0、K(1)=7（天井 10、不達成）、K(2)=20（天井 20、達成、432 個）、K(3)=29（天井 30、不達成）、K(4)=40。s=1 と s=3 の不達成はいずれも「サイズ 10 の ovoid が存在しない」ことに帰着する（s=1 は ovoid そのもの、s=3 はその補集合を要求する）。exact-t ソルバで t=1 と t=3 がどちらも 0 解、t=2 が 432 解であることを直接確認した。doily では天井 0, 5, 10, 15 がすべて達成され（ovoid が 6 個存在するため）、偶奇で達成される天井が変わる。",
+   "value": "ceiling of W(3,3) is 10s",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/ladder_recomputed",
+   "id": "K1468-05",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "44",
+   "note": "s=0 admits only the empty set",
+   "quote": "evidence: 各点は q+1 本の直線上にあり全直線数は (q+1)(q²+1) なので、incidence の二重数え上げから (q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)、すなわち |S| <= s(q²+1)。等号は全直線がちょうど s 点を含む場合に限る。W(3,3) では天井は 10s で、K(0)=0、K(1)=7（天井 10、不達成）、K(2)=20（天井 20、達成、432 個）、K(3)=29（天井 30、不達成）、K(4)=40。s=1 と s=3 の不達成はいずれも「サイズ 10 の ovoid が存在しない」ことに帰着する（s=1 は ovoid そのもの、s=3 はその補集合を要求する）。exact-t ソルバで t=1 と t=3 がどちらも 0 解、t=2 が 432 解であることを直接確認した。doily では天井 0, 5, 10, 15 がすべて達成され（ovoid が 6 個存在するため）、偶奇で達成される天井が変わる。",
+   "value": "K(0)=0",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s1_maximal_partial_ovoids ; research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json#/maximal_by_size",
+   "id": "K1468-06",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "44",
+   "note": "own maximal-clique enumeration: maximum 7, 2880 extremal sets",
+   "quote": "evidence: 各点は q+1 本の直線上にあり全直線数は (q+1)(q²+1) なので、incidence の二重数え上げから (q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)、すなわち |S| <= s(q²+1)。等号は全直線がちょうど s 点を含む場合に限る。W(3,3) では天井は 10s で、K(0)=0、K(1)=7（天井 10、不達成）、K(2)=20（天井 20、達成、432 個）、K(3)=29（天井 30、不達成）、K(4)=40。s=1 と s=3 の不達成はいずれも「サイズ 10 の ovoid が存在しない」ことに帰着する（s=1 は ovoid そのもの、s=3 はその補集合を要求する）。exact-t ソルバで t=1 と t=3 がどちらも 0 解、t=2 が 432 解であることを直接確認した。doily では天井 0, 5, 10, 15 がすべて達成され（ovoid が 6 個存在するため）、偶奇で達成される天井が変わる。",
+   "value": "K(1)=7 (ceiling 10, not attained)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s2_exact_t2 ; research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t/2/count",
+   "id": "K1468-07",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "44",
+   "note": "",
+   "quote": "evidence: 各点は q+1 本の直線上にあり全直線数は (q+1)(q²+1) なので、incidence の二重数え上げから (q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)、すなわち |S| <= s(q²+1)。等号は全直線がちょうど s 点を含む場合に限る。W(3,3) では天井は 10s で、K(0)=0、K(1)=7（天井 10、不達成）、K(2)=20（天井 20、達成、432 個）、K(3)=29（天井 30、不達成）、K(4)=40。s=1 と s=3 の不達成はいずれも「サイズ 10 の ovoid が存在しない」ことに帰着する（s=1 は ovoid そのもの、s=3 はその補集合を要求する）。exact-t ソルバで t=1 と t=3 がどちらも 0 解、t=2 が 432 解であることを直接確認した。doily では天井 0, 5, 10, 15 がすべて達成され（ovoid が 6 個存在するため）、偶奇で達成される天井が変わる。",
+   "value": "K(2)=20 (ceiling 20, attained, 432)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/blocking ; research/experiments/w33-blocking-20261201/output/w33_blocking_family.json#/K",
+   "id": "K1468-08",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "44",
+   "note": "40 - tau with tau = 11; tau >= 11 from K(1)=7, tau <= 11 by the C(P,U) family",
+   "quote": "evidence: 各点は q+1 本の直線上にあり全直線数は (q+1)(q²+1) なので、incidence の二重数え上げから (q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)、すなわち |S| <= s(q²+1)。等号は全直線がちょうど s 点を含む場合に限る。W(3,3) では天井は 10s で、K(0)=0、K(1)=7（天井 10、不達成）、K(2)=20（天井 20、達成、432 個）、K(3)=29（天井 30、不達成）、K(4)=40。s=1 と s=3 の不達成はいずれも「サイズ 10 の ovoid が存在しない」ことに帰着する（s=1 は ovoid そのもの、s=3 はその補集合を要求する）。exact-t ソルバで t=1 と t=3 がどちらも 0 解、t=2 が 432 解であることを直接確認した。doily では天井 0, 5, 10, 15 がすべて達成され（ovoid が 6 個存在するため）、偶奇で達成される天井が変わる。",
+   "value": "K(3)=29 (ceiling 30, not attained)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/ladder_recomputed",
+   "id": "K1468-09",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "44",
+   "note": "s=4 is vacuous",
+   "quote": "evidence: 各点は q+1 本の直線上にあり全直線数は (q+1)(q²+1) なので、incidence の二重数え上げから (q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)、すなわち |S| <= s(q²+1)。等号は全直線がちょうど s 点を含む場合に限る。W(3,3) では天井は 10s で、K(0)=0、K(1)=7（天井 10、不達成）、K(2)=20（天井 20、達成、432 個）、K(3)=29（天井 30、不達成）、K(4)=40。s=1 と s=3 の不達成はいずれも「サイズ 10 の ovoid が存在しない」ことに帰着する（s=1 は ovoid そのもの、s=3 はその補集合を要求する）。exact-t ソルバで t=1 と t=3 がどちらも 0 解、t=2 が 432 解であることを直接確認した。doily では天井 0, 5, 10, 15 がすべて達成され（ovoid が 6 個存在するため）、偶奇で達成される天井が変わる。",
+   "value": "K(4)=40",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s1_exact_t1,/s3_exact_t3,/s2_exact_t2 ; research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t",
+   "id": "K1468-10",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "44",
+   "note": "",
+   "quote": "evidence: 各点は q+1 本の直線上にあり全直線数は (q+1)(q²+1) なので、incidence の二重数え上げから (q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)、すなわち |S| <= s(q²+1)。等号は全直線がちょうど s 点を含む場合に限る。W(3,3) では天井は 10s で、K(0)=0、K(1)=7（天井 10、不達成）、K(2)=20（天井 20、達成、432 個）、K(3)=29（天井 30、不達成）、K(4)=40。s=1 と s=3 の不達成はいずれも「サイズ 10 の ovoid が存在しない」ことに帰着する（s=1 は ovoid そのもの、s=3 はその補集合を要求する）。exact-t ソルバで t=1 と t=3 がどちらも 0 解、t=2 が 432 解であることを直接確認した。doily では天井 0, 5, 10, 15 がすべて達成され（ovoid が 6 個存在するため）、偶奇で達成される天井が変わる。",
+   "value": "exact-t: t=1 and t=3 give 0, t=2 gives 432",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ladder,/ovoids ; research/experiments/w33-hemisystem-20261201/output/doily_ladder.json#/ladder",
+   "id": "K1468-11",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "44",
+   "note": "",
+   "quote": "evidence: 各点は q+1 本の直線上にあり全直線数は (q+1)(q²+1) なので、incidence の二重数え上げから (q+1)|S| = Σ_L |S ∩ L| <= s(q+1)(q²+1)、すなわち |S| <= s(q²+1)。等号は全直線がちょうど s 点を含む場合に限る。W(3,3) では天井は 10s で、K(0)=0、K(1)=7（天井 10、不達成）、K(2)=20（天井 20、達成、432 個）、K(3)=29（天井 30、不達成）、K(4)=40。s=1 と s=3 の不達成はいずれも「サイズ 10 の ovoid が存在しない」ことに帰着する（s=1 は ovoid そのもの、s=3 はその補集合を要求する）。exact-t ソルバで t=1 と t=3 がどちらも 0 解、t=2 が 432 解であることを直接確認した。doily では天井 0, 5, 10, 15 がすべて達成され（ovoid が 6 個存在するため）、偶奇で達成される天井が変わる。",
+   "value": "doily ceilings 0,5,10,15 all attained; 6 ovoids",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/board_w33 ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/board_w35",
+   "id": "K1468-12",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "51",
+   "note": "",
+   "quote": "`GQ(q,q)`（点 `(q+1)(q²+1)` 個、直線 `(q+1)(q²+1)` 本、各直線 `q+1` 点、各点 `q+1` 直線）を",
+   "value": "v = b = (q+1)(q^2+1); q+1 points per line; q+1 lines per point",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_extra_output.json#/double_count_identity",
+   "id": "K1468-13",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "55",
+   "note": "0 violations on 300 random subsets of each board",
+   "quote": "(q+1)·|S| = Σ_L |S ∩ L| <= s · (q+1)(q²+1)   ⟹   |S| <= s(q²+1)",
+   "value": "identity (q+1)|S| = sum_L |S cap L| <= s b, hence |S| <= s(q^2+1)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_ladder/result.json#/count_attaining,/count_exact_s ; research/experiments/w33-hemisystem-20261201/independent_doily/result.json#/ladder",
+   "id": "K1468-14",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "58-59",
+   "note": "all b summands must equal s",
+   "quote": "が従う。**等号は、すべての直線がちょうど `s` 点を含むときに限る**（各直線の寄与が 上限 `s` に達する必要があるため）。天井は `s(q²+1)`。",
+   "value": "equality iff every line meets S in exactly s points",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ovoids",
+   "id": "K1468-15",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "61",
+   "note": "q=2: 5 points, 6 ovoids, every line exactly 1",
+   "quote": "- `s = 1` の等号は ovoid（`q²+1` 点、各直線と 1 点で交わる）。",
+   "value": "s=1 equality case = ovoid of q^2+1 points",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ovoids",
+   "id": "K1468-16",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "62",
+   "note": "q=2: 6 complements, every line exactly 2",
+   "quote": "- `s = q` の等号は ovoid の補集合（各直線と `q` 点で交わる）。",
+   "value": "s=q equality case = complement of an ovoid (q points per line)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/q5_arithmetic",
+   "id": "K1468-17",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "63",
+   "note": "q=3: 20 = 40/2; q=5: 78 = 156/2",
+   "quote": "- `q` が奇数で `s = (q+1)/2` のとき、天井は `(q+1)(q²+1)/2 = |P|/2`、つまり点の半数。",
+   "value": "odd q, s=(q+1)/2: ceiling (q+1)(q^2+1)/2 = |P|/2",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "arithmetic (q=2: 1.5)",
+   "id": "K1468-18",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "66",
+   "note": "",
+   "quote": "偶数の `q` では `(q+1)/2` が整数にならないので、中間の天井は存在しない。",
+   "value": "even q: (q+1)/2 is not an integer",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/board",
+   "id": "K1468-19",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "68",
+   "note": "",
+   "quote": "## W(3,3) のラダー（q=3、天井 10s）",
+   "value": "heading: W(3,3) ladder, q=3, ceiling 10s",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/ladder/0 ; research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/w33_ladder_rows/0",
+   "id": "K1468-20",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "72",
+   "note": "",
+   "quote": "| 0 | 0 | 0 | ✓ | 1 | 空集合 |",
+   "value": "table row s=0: 0, 0, attained, count 1",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/ladder/1 ; research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json#/maximal_by_size",
+   "id": "K1468-21",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "73",
+   "note": "",
+   "quote": "| 1 | 10 | **7** | ✗ | 2,880 | 極大 partial ovoid |",
+   "value": "table row s=1: 10, 7, not attained, 2,880",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/ladder/2 ; research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t/2/count",
+   "id": "K1468-22",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "74",
+   "note": "",
+   "quote": "| 2 | 20 | **20** | ✓ | **432** | ヘミシステム（各直線ちょうど 2 点） |",
+   "value": "table row s=2: 20, 20, attained, 432",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/ladder/3 ; research/experiments/w33-blocking-20261201/output/w33_blocking_family.json#/count_minimum ; research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/blocking_construction",
+   "id": "K1468-23",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "75",
+   "note": "",
+   "quote": "| 3 | 30 | **29** | ✗ | 360 | 最小ブロッキング集合（11 点）の補集合 |",
+   "value": "table row s=3: 30, 29, not attained, 360",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/ladder/4",
+   "id": "K1468-24",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "76",
+   "note": "",
+   "quote": "| 4 | 40 | 40 | ✓ | 1 | 全点集合 |",
+   "value": "table row s=4: 40, 40, attained, 1",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/ladder_recomputed",
+   "id": "K1468-25",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "78",
+   "note": "",
+   "quote": "- `s=2` だけが非自明に天井を達成する。`K(2) = 20 = 40/2`。",
+   "value": "K(2) = 20 = 40/2",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_ladder/result.json#/ceiling_defect ; research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/compare_independent",
+   "id": "K1468-26",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "79",
+   "note": "",
+   "quote": "- `s=1` の不足 3 と `s=3` の不足 1 は**どちらも「サイズ 10 の ovoid が無い」ことに帰着**する。",
+   "value": "s=1 deficit 3, s=3 deficit 1",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "elementary: 1 + 3 = 4 points on every line",
+   "id": "K1468-27",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "80-82",
+   "note": "",
+   "quote": "`s=1` の天井達成には ovoid そのものが必要で、`s=3` の天井達成には   「各直線とちょうど 3 点で交わる 30 点」が必要だが、その補集合は各直線と 1 点で交わる   10 点、すなわち ovoid になる。ovoid が存在しないため両方失敗する。",
+   "value": "30-point set with 3 per line; complement is a 10-point ovoid",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s1_exact_t1,/s2_exact_t2,/s3_exact_t3",
+   "id": "K1468-28",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "84",
+   "note": "",
+   "quote": "`t=1` が **0 解**、`t=2` が **432 解**、`t=3` が **0 解**。",
+   "value": "t=1 -> 0, t=2 -> 432, t=3 -> 0",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/doily_ladder.json#/ladder ; research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/doily_ladder_rows",
+   "id": "K1468-29",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "89",
+   "note": "",
+   "quote": "| s | 天井 5s | K(s) | 達成 | 極値の個数 |",
+   "value": "doily table header: ceiling 5s",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ladder/0",
+   "id": "K1468-30",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "91",
+   "note": "",
+   "quote": "| 0 | 0 | 0 | ✓ | 1 |",
+   "value": "doily s=0: 0, 0, attained, 1",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ladder/1,/ovoids",
+   "id": "K1468-31",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "92",
+   "note": "",
+   "quote": "| 1 | 5 | 5 | ✓ | 6（ovoid） |",
+   "value": "doily s=1: 5, 5, attained, 6 (ovoid)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ladder/2,/ovoids",
+   "id": "K1468-32",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "93",
+   "note": "",
+   "quote": "| 2 | 10 | 10 | ✓ | 6（ovoid の補集合） |",
+   "value": "doily s=2: 10, 10, attained, 6 (complement)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ladder/3",
+   "id": "K1468-33",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "94",
+   "note": "",
+   "quote": "| 3 | 15 | 15 | ✓ | 1 |",
+   "value": "doily s=3: 15, 15, attained, 1",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ovoids",
+   "id": "K1468-34",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "96",
+   "note": "q=2 only; 6 ovoids found",
+   "quote": "偶数の `q` では ovoid（`q²+1 = 5` 点）が存在するので**両端の天井が達成**される。",
+   "value": "even q: an ovoid of q^2+1 = 5 points exists",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "arithmetic",
+   "id": "K1468-35",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "97",
+   "note": "",
+   "quote": "中間の天井は `(q+1)/2 = 1.5` で定義されない。",
+   "value": "(q+1)/2 = 1.5 is undefined",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json",
+   "id": "K1468-36",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "99",
+   "note": "checked only for q=2,3,5; the all-q statement is theorem level",
+   "quote": "**まとめ**: 一般四角形上の Kyouen では、`q` の偶奇が「どの天井が達成されるか」を決める。",
+   "value": "the parity of q decides which ceiling is attained",
+   "verdict": "UNVERIFIABLE"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json",
+   "id": "K1468-37",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "100",
+   "note": "q=2: both ends; q=3: middle; q=5: middle only; general q not computed",
+   "quote": "偶数 `q` は両端（ovoid とその補集合）、奇数 `q` は中間（ヘミシステム）が達成される。",
+   "value": "even q: both end ceilings; odd q: the middle one",
+   "verdict": "UNVERIFIABLE"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_ladder/result.json#/ceiling_defect",
+   "id": "K1468-38",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "101",
+   "note": "",
+   "quote": "`q = 3` では両端が 3 と 1 だけ不足し、中間がちょうど達成される。",
+   "value": "for q=3 the ends are short by 3 and 1, the middle exact",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/board_w35 ; research/experiments/w33-hemisystem-20261201/independent_q5/result.json#/board",
+   "id": "K1468-39",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "105",
+   "note": "",
+   "quote": "`W(3,5)`（156 点、156 直線、各直線 6 点）では中間の天井は",
+   "value": "W(3,5): 156 points, 156 lines, 6 points per line",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/q5_arithmetic",
+   "id": "K1468-40",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "106",
+   "note": "",
+   "quote": "`s = (q+1)/2 = 3`、天井は `(q+1)(q²+1)/2 = 78 = 156/2`。",
+   "value": "q=5: s=3, ceiling (q+1)(q^2+1)/2 = 78 = 156/2",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_q5/result.json#/method,/size",
+   "id": "K1468-41",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "107",
+   "note": "",
+   "quote": "MILP（156 変数・156 等式 `A x = 3`）で 78 点の集合を構成し、",
+   "value": "MILP: 156 variables, 156 equations A x = 3, 78 points",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/q5_check ; research/experiments/w33-hemisystem-20261201/independent_q5/result.json#/verification",
+   "id": "K1468-42",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "108",
+   "note": "",
+   "quote": "全 156 直線とちょうど 3 点で交わることを直接確認した（`independent_q5/result.json`）。",
+   "value": "all 156 lines meet the 78-set in exactly 3 points",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/q5_arithmetic",
+   "id": "K1468-43",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "109",
+   "note": "5^2+1 = 26; 5*26 = 130",
+   "quote": "よって `q=5` でも中間の天井は達成される。両端（`s=1` の ovoid 26 点、`s=5` のその補集合）は",
+   "value": "s=1 ovoid ceiling 26 points; s=5 is its complement",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "no ovoid search for q >= 5 in the repo; theorem level",
+   "id": "K1468-44",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "109-110",
+   "note": "q=3 is excluded by the exhaustive s=1 computation, q=5 is not computed",
+   "quote": "よって `q=5` でも中間の天井は達成される。両端（`s=1` の ovoid 26 点、`s=5` のその補集合）は 奇数の `q` では存在しないので、やはり中間だけが達成される。",
+   "value": "no end ceiling (no ovoid) for odd q",
+   "verdict": "UNVERIFIABLE"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily/ladder",
+   "id": "K1468-45",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "114",
+   "note": "",
+   "quote": "| 2 | 15 | （1.5、定義されず） | — | — | 両端 5, 10 が達成 |",
+   "value": "q=2 row: 15 points, no middle s, ends 5 and 10 attained",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t/2/count",
+   "id": "K1468-46",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "115",
+   "note": "",
+   "quote": "| 3 | 40 | 2 | 20 | ✓ 432 個 | 本項・K1469 |",
+   "value": "q=3 row: 40 points, s=2, ceiling 20, 432",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/q5_check",
+   "id": "K1468-47",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "116",
+   "note": "",
+   "quote": "| 5 | 156 | 3 | 78 | ✓ 構成 | `independent_q5` |",
+   "value": "q=5 row: 156 points, s=3, ceiling 78, constructed",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/doily ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json",
+   "id": "K1468-48",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "120",
+   "note": "",
+   "quote": "- 天井の達成・不達成の判定は `q = 2, 3` の全数計算に基づく。`q >= 5` は未計算",
+   "value": "attainment judgements rest on exhaustive q=2,3 computation",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_q5/result.json#/found,/size ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_doily_q5_output.json#/q5_check",
+   "id": "K1468-49",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "120",
+   "note": "the same item constructs and verifies a q=5 hemisystem at L103-116",
+   "quote": "- 天井の達成・不達成の判定は `q = 2, 3` の全数計算に基づく。`q >= 5` は未計算",
+   "value": "q >= 5 is uncomputed",
+   "verdict": "MISMATCH"
+  },
+  {
+   "evidence": "elementary: the complement of a q-per-line set has 1 point per line",
+   "id": "K1468-50",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "123-124",
+   "note": "",
+   "quote": "- `s=1` と `s=3` の不足が「ovoid の非存在」に帰着するのは `q=3` 固有の議論ではなく、   一般の `q` でも同じ形になる（`s=q` の天井達成は ovoid の存在と同値）。",
+   "value": "s=q ceiling attainment iff an ovoid exists",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "K1365: |S cap L| <= s <=> |C cap L| >= l-s; l=4 -> s=3 -> ordinary blocking",
+   "id": "K1468-51",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "14",
+   "note": "",
+   "quote": "note: 補集合双対性（s = L−1 の極大安全集合と極小ブロッキング集合）",
+   "value": "relation note: complement duality, s = L-1",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json#/maximal_by_size ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s1_maximal_partial_ovoids",
+   "id": "K1468-52",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "17",
+   "note": "",
+   "quote": "note: W(3,3) の s=1 の完全スペクトル（最大 partial ovoid は 7）",
+   "value": "relation note: max partial ovoid of W(3,3) is 7",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-blocking-20261201/output/w33_blocking_family.json#/K,/count_minimum ; research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/blocking_construction",
+   "id": "K1468-53",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "20",
+   "note": "",
+   "quote": "note: W(3,3) の s=3 の最大安全サイズ 29 と最小ブロッキング集合 360 個",
+   "value": "relation note: max safe size 29, 360 minimum blocking sets",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem_invariants.json#/count_hemisystems",
+   "id": "K1468-54",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "23",
+   "note": "",
+   "quote": "note: 432 個のヘミシステムの構造不変量",
+   "value": "relation note: 432 hemisystems",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json#/ladder",
+   "id": "K1468-55",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "27",
+   "note": "",
+   "quote": "note: W(3,3) の K(s) ラダー（天井 10s、K、達成、個数、根拠）",
+   "value": "artifact note: ceiling 10s, K, attainment, counts",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t",
+   "id": "K1468-56",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "33",
+   "note": "",
+   "quote": "note: exact-t ソルバの結果（t=1 が 0、t=2 が 432、t=3 が 0）",
+   "value": "artifact note: t=1 -> 0, t=2 -> 432, t=3 -> 0",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/doily_ladder.json#/ladder",
+   "id": "K1468-57",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "39",
+   "note": "",
+   "quote": "note: doily（q=2）の K(s) ラダーと天井の達成（0, 5, 10, 15 すべて達成）",
+   "value": "artifact note: doily 0, 5, 10, 15 all attained",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s2_exact_t2,/induced_graph_representative,/nonisotropic_inside_per_hemisystem",
+   "id": "K1469-01",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "3",
+   "note": "",
+   "quote": "title: \"W(3,3) のヘミシステムは 432 個 — 各点の内部共線次数 4、非等方 2-空間を 10 個含み、補集合で閉じる\"",
+   "value": "432 hemisystems; internal degree 4; 10 non-isotropic 2-spaces",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s2_all_lines_exactly_2",
+   "id": "K1469-02",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "10",
+   "note": "",
+   "quote": "- every line meets a hemisystem in exactly two points",
+   "value": "every line meets a hemisystem in exactly two points",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/ladder_recomputed",
+   "id": "K1469-03",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "14",
+   "note": "",
+   "quote": "note: 天井補題とラダー。s=2 の天井 20 の達成がヘミシステム",
+   "value": "relation note: the s=2 ceiling 20 is the hemisystem",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-ovoid-20261201/output/w33_s1_spectrum.json#/maximal_by_size ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s1_maximal_partial_ovoids",
+   "id": "K1469-04",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "17",
+   "note": "",
+   "quote": "note: s=1 の非存在側（サイズ 10 の ovoid が無い）との対比",
+   "value": "relation note: no size-10 ovoid",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-blocking-20261201/output/w33_blocking_family.json#/tau",
+   "id": "K1469-05",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "20",
+   "note": "",
+   "quote": "note: 同じ盤の s=3（ブロッキング数 11）",
+   "value": "relation note: s=3, blocking number 11",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t",
+   "id": "K1469-06",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "24",
+   "note": "",
+   "quote": "note: exact-t ソルバの全解（t=1 が 0、t=2 が 432、t=3 が 0）と各集合の点リスト",
+   "value": "artifact note: t=1 -> 0, t=2 -> 432, t=3 -> 0",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem_invariants.json# ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/pairwise_intersection_histogram",
+   "id": "K1469-07",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "30",
+   "note": "",
+   "quote": "note: 432 個の相補性・相互交差分布・内部次数・非等方 2-空間の包含数",
+   "value": "artifact note: complementarity, intersections, degree, non-isotropic count",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/board_w33,/s2_all_lines_exactly_2",
+   "id": "K1469-08",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "34",
+   "note": "",
+   "quote": "scope: W(3,3) = GQ(3,3)（40 点、40 直線、各直線 4 点）上の、全 40 直線とちょうど 2 点で交わる 20 点集合（ヘミシステム）の全数と構造不変量。",
+   "value": "40 points, 40 lines, 4 per line; exactly 2 per line; 20-point sets",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s1_exact_t1,/s3_exact_t3",
+   "id": "K1469-09",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "35",
+   "note": "",
+   "quote": "evidence: 各直線とちょうど t 点で交わる集合を単位伝播つき深さ優先探索で厳密に列挙した。t=1 は 0 解（サイズ 10 の ovoid が無い）、t=2 は 432 解（すべてサイズ 20、全直線とちょうど 2 点）、t=3 は 0 解（30 点の補集合が ovoid になるため）。432 個は補集合で閉じ（216 対）、相互交差の分布は 0 が 216 対、4 から 16 まで 2 刻みで対称、C(432,2)=93,096 に一致。各ヘミシステムの内部共線次数はすべての点で 4（20 頂点 4 正則、辺 40 本 = 直線 40 本と一対一）、含まれる非等方 2-空間（極大 partial ovoid）は各 10 個（全 90 個のうち）。",
+   "value": "t=1 -> 0, t=2 -> 432, t=3 -> 0",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_graph_output.json#/complement_closed,/complement_pairs ; research/experiments/w33-hemisystem-20261201/output/w33_hemisystem_invariants.json#/complement_closed",
+   "id": "K1469-10",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "35",
+   "note": "",
+   "quote": "evidence: 各直線とちょうど t 点で交わる集合を単位伝播つき深さ優先探索で厳密に列挙した。t=1 は 0 解（サイズ 10 の ovoid が無い）、t=2 は 432 解（すべてサイズ 20、全直線とちょうど 2 点）、t=3 は 0 解（30 点の補集合が ovoid になるため）。432 個は補集合で閉じ（216 対）、相互交差の分布は 0 が 216 対、4 から 16 まで 2 刻みで対称、C(432,2)=93,096 に一致。各ヘミシステムの内部共線次数はすべての点で 4（20 頂点 4 正則、辺 40 本 = 直線 40 本と一対一）、含まれる非等方 2-空間（極大 partial ovoid）は各 10 個（全 90 個のうち）。",
+   "value": "complement closed, 216 pairs",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/pairwise_intersection_histogram ; research/experiments/w33-hemisystem-20261201/output/w33_hemisystem_invariants.json#/pairwise_intersection_histogram",
+   "id": "K1469-11",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "35",
+   "note": "",
+   "quote": "evidence: 各直線とちょうど t 点で交わる集合を単位伝播つき深さ優先探索で厳密に列挙した。t=1 は 0 解（サイズ 10 の ovoid が無い）、t=2 は 432 解（すべてサイズ 20、全直線とちょうど 2 点）、t=3 は 0 解（30 点の補集合が ovoid になるため）。432 個は補集合で閉じ（216 対）、相互交差の分布は 0 が 216 対、4 から 16 まで 2 刻みで対称、C(432,2)=93,096 に一致。各ヘミシステムの内部共線次数はすべての点で 4（20 頂点 4 正則、辺 40 本 = 直線 40 本と一対一）、含まれる非等方 2-空間（極大 partial ovoid）は各 10 個（全 90 個のうち）。",
+   "value": "pair intersections 0:216, 4..16 step 2, symmetric",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/binomial_432_2,/pairwise_histogram_sum",
+   "id": "K1469-12",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "35",
+   "note": "",
+   "quote": "evidence: 各直線とちょうど t 点で交わる集合を単位伝播つき深さ優先探索で厳密に列挙した。t=1 は 0 解（サイズ 10 の ovoid が無い）、t=2 は 432 解（すべてサイズ 20、全直線とちょうど 2 点）、t=3 は 0 解（30 点の補集合が ovoid になるため）。432 個は補集合で閉じ（216 対）、相互交差の分布は 0 が 216 対、4 から 16 まで 2 刻みで対称、C(432,2)=93,096 に一致。各ヘミシステムの内部共線次数はすべての点で 4（20 頂点 4 正則、辺 40 本 = 直線 40 本と一対一）、含まれる非等方 2-空間（極大 partial ovoid）は各 10 個（全 90 個のうち）。",
+   "value": "C(432,2) = 93,096",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_graph_output.json#/representative ; research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/compare",
+   "id": "K1469-13",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "35",
+   "note": "",
+   "quote": "evidence: 各直線とちょうど t 点で交わる集合を単位伝播つき深さ優先探索で厳密に列挙した。t=1 は 0 解（サイズ 10 の ovoid が無い）、t=2 は 432 解（すべてサイズ 20、全直線とちょうど 2 点）、t=3 は 0 解（30 点の補集合が ovoid になるため）。432 個は補集合で閉じ（216 対）、相互交差の分布は 0 が 216 対、4 から 16 まで 2 刻みで対称、C(432,2)=93,096 に一致。各ヘミシステムの内部共線次数はすべての点で 4（20 頂点 4 正則、辺 40 本 = 直線 40 本と一対一）、含まれる非等方 2-空間（極大 partial ovoid）は各 10 個（全 90 個のうち）。",
+   "value": "degree 4 everywhere; 20 vertices 4-regular; 40 edges = 40 lines",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/nonisotropic_inside_per_hemisystem,/nonisotropic_2spaces",
+   "id": "K1469-14",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "35",
+   "note": "",
+   "quote": "evidence: 各直線とちょうど t 点で交わる集合を単位伝播つき深さ優先探索で厳密に列挙した。t=1 は 0 解（サイズ 10 の ovoid が無い）、t=2 は 432 解（すべてサイズ 20、全直線とちょうど 2 点）、t=3 は 0 解（30 点の補集合が ovoid になるため）。432 個は補集合で閉じ（216 対）、相互交差の分布は 0 が 216 対、4 から 16 まで 2 刻みで対称、C(432,2)=93,096 に一致。各ヘミシステムの内部共線次数はすべての点で 4（20 頂点 4 正則、辺 40 本 = 直線 40 本と一対一）、含まれる非等方 2-空間（極大 partial ovoid）は各 10 個（全 90 個のうち）。",
+   "value": "10 of the 90 non-isotropic 2-spaces",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_lit/LIT.md#D7 ; (q+1)/2 = 2 for q=3 and the middle ceiling is 20 = |P|/2",
+   "id": "K1469-15",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "42-44",
+   "note": "literature level and marked as such",
+   "quote": "この対象は新発見ではない。文献では `W(3,q)` 側で **`(q+1)/2`-ovoid**、双対の `Q(4,q)` 側で **hemisystem** と呼ばれ、`q` が奇素数べきなら存在することが知られている （Cossidente–Culbert–Ebert–Marino, \"On m-ovoids of W₃(q)\", Finite Fields Appl. 14 (2008) 76–84）。",
+   "value": "literature: (q+1)/2-ovoid of W(3,q), hemisystem of Q(4,q); exists for odd prime powers; CCE-M 2008",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_lit/LIT.md#N1 (verbatim quote) ",
+   "id": "K1469-16",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "45-46",
+   "note": "literature level and marked as such",
+   "quote": "同論文は `q = 3` について「構成した 2-ovoid はすべて群 `G` の下で射影同値」「`G` での 固定群は 5 次対称群」と述べている。`G` は全 collineation 群（位数 51,840）なので",
+   "value": "literature: the paper's q=3 statements (all 2-ovoids equivalent under G, stabiliser S5)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_lit/LIT.md#N2 ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/arithmetic",
+   "id": "K1469-17",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "46-47",
+   "note": "51840/120 = 432; own |PSp| = 25920 = 51840/2",
+   "quote": "固定群は 5 次対称群」と述べている。`G` は全 collineation 群（位数 51,840）なので 軌道サイズは `51,840 / 120 = 432`、すなわち **432 個 = 216 相補対 = 1 類**。",
+   "value": "G has order 51,840; orbit 51,840/120 = 432",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_graph_output.json#/complement_pairs ; research/experiments/w33-hemisystem-20261201/independent_lit/LIT.md#N4 and 4.1 caveat",
+   "id": "K1469-18",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "47-48",
+   "note": "the paper prints the stabiliser and transitivity, not the numeral (survey N4 / 4.1)",
+   "quote": "軌道サイズは `51,840 / 120 = 432`、すなわち **432 個 = 216 相補対 = 1 類**。 「432」という数字自体は論文に印刷されていないが、公表された固定群から直ちに出る。",
+   "value": "432 = 216 complementary pairs = 1 class; numeral not printed in the paper but immediate from the stabiliser",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t/2/solutions (432 lists) ; research/experiments/w33-hemisystem-20261201/independent_structure/result.json#/hemisystems",
+   "id": "K1469-19",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "50-52",
+   "note": "the recorded 432 solutions equal this audit's 432 sets exactly",
+   "quote": "本項の寄与は新しい値ではなく、(a) **明示的な機械可読の全リスト**（432 個の点インデックス）と (b) `Sp(4,3)` 作用の独立な再計算、(c) 不変量（内部次数 4・非等方 2-空間 10 個・ 相互交差分布）の確定である。数値 432 は上記の先行結果と一致する。",
+   "value": "contribution claim: an explicit machine-readable list of the 432 sets exists",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "ceiling lemma; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s2_exact_t2",
+   "id": "K1469-20",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "57-58",
+   "note": "",
+   "quote": "`W(3,3)` のヘミシステムとは、20 点からなり**全 40 直線とちょうど 2 点で交わる**集合である。 天井補題（K1468）より `|S| <= 2·(3²+1) = 20` で、等号は全直線がちょうど 2 点を含む場合に限る。",
+   "value": "definition; |S| <= 2*(3^2+1) = 20",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t/1 ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s1_maximal_partial_ovoids",
+   "id": "K1469-21",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "64",
+   "note": "",
+   "quote": "| 1 | **0** | サイズ 10 の ovoid は存在しない |",
+   "value": "t=1: 0 solutions (no size-10 ovoid)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t/2 ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s2_exact_t2/sizes",
+   "id": "K1469-22",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "65",
+   "note": "",
+   "quote": "| 2 | **432** | ヘミシステム（サイズ 20） |",
+   "value": "t=2: 432 solutions, size 20",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json#/exact_t/3 ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s3_exact_t3",
+   "id": "K1469-23",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "66",
+   "note": "",
+   "quote": "| 3 | **0** | 30 点の補集合が ovoid になるため存在しない |",
+   "value": "t=3: 0 solutions (complement would be an ovoid)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_graph_output.json#/complement_pairs",
+   "id": "K1469-24",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "72",
+   "note": "",
+   "quote": "- **補集合で閉じる**: `S` がヘミシステムなら補集合もヘミシステム。216 対の相補ペア。",
+   "value": "216 complementary pairs",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/pairwise_intersection_histogram ; research/experiments/w33-hemisystem-20261201/output/w33_hemisystem_invariants.json#/pairwise_intersection_histogram",
+   "id": "K1469-25",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "73-74",
+   "note": "",
+   "quote": "- **相互交差の分布**: `|S ∩ S'| = 0` が 216 対（相補ペア）、4, 6, 8, 10, 12, 14, 16 が   それぞれ 2,160 / 8,640 / 18,360 / 34,560 / 18,360 / 8,640 / 2,160 対。",
+   "value": "histogram 4:2160 6:8640 8:18360 10:34560 12:18360 14:8640 16:2160",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/pairwise_histogram_sum,/pairwise_intersection_histogram",
+   "id": "K1469-26",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "75",
+   "note": "",
+   "quote": "8 を中心に対称で、合計は `C(432,2) = 93,096`。交点 2, 18, 20 は現れない。",
+   "value": "symmetric about 8; total C(432,2) = 93,096; 2, 18, 20 absent",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_graph_output.json#/representative",
+   "id": "K1469-27",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "76-78",
+   "note": "",
+   "quote": "- **内部共線次数は 4**: ヘミシステムの各点は、ヘミシステム内のちょうど 4 点と共線。   誘導共線グラフは 20 頂点 4 正則（辺 40 本）。辺の本数が直線の本数 40 と一致するのは、   各直線がちょうど 1 本の辺（2 点）を与えるため。",
+   "value": "degree 4; 20 vertices 4-regular; 40 edges; one edge per line",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_extra_output.json#/per_nonisotropic_block_counts",
+   "id": "K1469-28",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "79-81",
+   "note": "own count: every one of the 90 blocks lies in exactly 48 hemisystems",
+   "quote": "- **非等方 2-空間を 10 個含む**: 全 90 個の非等方 2-空間（= サイズ 4 の極大 partial ovoid、   K1463）のうち、各ヘミシステムはちょうど 10 個を含む。対称性から   各非等方 2-空間は `432 × 10 / 90 = 48` 個のヘミシステムに含まれる。",
+   "value": "10 of the 90 blocks; 432*10/90 = 48",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/ladder_recomputed",
+   "id": "K1469-29",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "85-86",
+   "note": "",
+   "quote": "`s = 2` の Kyouen ゲーム（どの直線とも 2 点以下）の最大安全サイズは **20** で、 極値はこの 432 個のヘミシステムである（K1468 のラダー）。",
+   "value": "s=2 maximum safe size 20; the extremal sets are exactly the 432",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/s1_maximal_partial_ovoids ; research/experiments/w33-blocking-20261201/output/w33_blocking_family.json#/K",
+   "id": "K1469-30",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "87",
+   "note": "",
+   "quote": "`s = 1`（partial ovoid、最大 7）と `s = 3`（直線を含まない、最大 29）の間で、",
+   "value": "s=1 maximum 7; s=3 maximum 29",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_ladder/result.json#/attained ; research/experiments/w33-hemisystem-20261201/independent_audit/audit_raw.json#/w33_ladder_rows",
+   "id": "K1469-31",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "88",
+   "note": "",
+   "quote": "`s = 2` だけが数え上げの天井にちょうど到達する。",
+   "value": "only s=2 reaches its ceiling",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/generated_group_order ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_sl25_output.json",
+   "id": "K1469-32",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "92",
+   "note": "|Sp| = 2*|PSp| = 2*25920 = 51840",
+   "quote": "- `Sp(4,3)`（位数 51,840、`{±I}` が自明に作用するので実効群 `PSp(4,3)` は 25,920）は",
+   "value": "|Sp(4,3)| = 51,840; |PSp(4,3)| = 25,920",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/orbit",
+   "id": "K1469-33",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "93-94",
+   "note": "",
+   "quote": "432 個のヘミシステムに**推移的に**作用する。**軌道は 1 個**で、固定群の位数は   `PSp(4,3)` で 60（`Sp(4,3)` で 120）。`432 × 60 = 25,920`。",
+   "value": "transitive on the 432; a single orbit",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/orbit ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_sl25_output.json#/psp_stabiliser_order,/sp_stabiliser_order",
+   "id": "K1469-34",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "94",
+   "note": "",
+   "quote": "`PSp(4,3)` で 60（`Sp(4,3)` で 120）。`432 × 60 = 25,920`。",
+   "value": "stabiliser 60 in PSp(4,3), 120 in Sp(4,3); 432*60 = 25,920",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_sl25_output.json#/verdict",
+   "id": "K1469-35",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "95-96",
+   "note": "profile 1:1, 2:1, 3:20, 4:30, 5:24, 6:20, 10:24 = SL(2,5); commutator subgroup = whole group",
+   "quote": "- `Sp(4,3)` での固定群は位数 **120** で **`SL(2,5)`**（二元二十面体群、`−I` を含む、   完全群、中心の位数 2）。その射影像が **`A5`**（位数 60、分布 `1, 15, 20, 24`）。",
+   "value": "the Sp(4,3)-stabiliser has order 120, contains -I, is perfect, has centre of order 2 (hence SL(2,5))",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/stabiliser",
+   "id": "K1469-36",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "96",
+   "note": "conjugacy class sizes 1,12,12,15,20",
+   "quote": "完全群、中心の位数 2）。その射影像が **`A5`**（位数 60、分布 `1, 15, 20, 24`）。",
+   "value": "the image is A5 of order 60 with profile 1, 15, 20, 24",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_lit/LIT.md#N1 (stabiliser S5) ; research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/pair_stabiliser",
+   "id": "K1469-37",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "97",
+   "note": "own PSp pair stabiliser = S5 of order 120, so both orders coincide",
+   "quote": "文献は全 collineation 群（位数 51,840）で固定群を `S5` と述べており、位数 120 で一致する。",
+   "value": "the literature states S5 for the full collineation group, same order 120",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/stabiliser",
+   "id": "K1469-38",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "98",
+   "note": "",
+   "quote": "- `A5` は `S` 上に**推移的**に作用する（点安定群 `C3`、軌道は 1 個で大きさ 20）。",
+   "value": "A5 is transitive on S; point stabiliser C3; one orbit of size 20",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/stabiliser/point_stabiliser_orbits",
+   "id": "K1469-39",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "99-100",
+   "note": "orbit type 1,1,3,3,3,3,3,3 = exactly the conjugation action (it fixes x and x^-1); all order-3 subgroups of A5 are conjugate, so the two degree-20 actions are equivalent",
+   "quote": "これは「`A5` の位数 3 の 20 個の元への共役作用」と置換として同値である   （明示的な同型写像を構成して検査した）。",
+   "value": "equivalent as a permutation to A5 acting on its 20 elements of order 3",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/pair_stabiliser ; research/experiments/w33-hemisystem-20261201/independent_structure/structure_extra.json#/stabiliser",
+   "id": "K1469-40",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "101",
+   "note": "",
+   "quote": "- `{S, Sᶜ}` の集合的固定群は位数 120 で `S5`（分布 `1, 25, 20, 30, 24, 20`）。",
+   "value": "setwise stabiliser of {S,Sc} has order 120 = S5, profile 1,25,20,30,24,20",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_group_output.json#/pair_stabiliser/num_swapping_S_and_complement",
+   "id": "K1469-41",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "102",
+   "note": "",
+   "quote": "`S` を `Sᶜ` に写す元がちょうど 60 個ある。",
+   "value": "exactly 60 elements swap S and Sc",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/collinear_pair_hemisystem_counts",
+   "id": "K1469-42",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "103",
+   "note": "",
+   "quote": "- 各共線対は 72 個のヘミシステムに含まれ（`432 × 40 / 240`）、",
+   "value": "72 hemisystems through a collinear pair (432*40/240)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/noncollinear_pair_hemisystem_counts",
+   "id": "K1469-43",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "104",
+   "note": "",
+   "quote": "各非共線対は 120 個に含まれる（`432 × 150 / 540`）。",
+   "value": "120 hemisystems through a non-collinear pair (432*150/540)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_extra_output.json#/per_point_hemisystem_counts",
+   "id": "K1469-44",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "105",
+   "note": "own census: 216 for all 40 points",
+   "quote": "- 各点は 216 個のヘミシステムに含まれる（`432 × 20 / 40`）。",
+   "value": "every point lies in 216 hemisystems (432*20/40)",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_extra_output.json#/size_20_safe_sets_with_a_short_line ; double counting",
+   "id": "K1469-45",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "106-108",
+   "note": "|S| <= 20 is immediate from sum_L |S cap L| = 4|S|; own exact-2 enumeration leaves 0 short-line 20-sets",
+   "quote": "- `|S| = 21` 以上の集合は存在しないことを探索で直接確認した（容量の恒等式   `Σ_L |S ∩ L| = 4|S|` から `|S| <= 20` は直ちだが、20 点で直線が 2 点未満になる   ケースも 0 件であることを全数で確認）。",
+   "value": "no set of size >= 21; 0 cases of a 20-point set with a line below 2",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_graph_output.json#/representative",
+   "id": "K1469-46",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "112",
+   "note": "",
+   "quote": "- `S` 上の誘導共線グラフは 20 頂点 4 正則・40 辺・連結・**三角形なし**・内周 4・直径 3。",
+   "value": "20 vertices, 4-regular, 40 edges, connected, triangle-free, girth 4, diameter 3",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_graph_output.json#/representative/four_cycles_bruteforce",
+   "id": "K1469-47",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "113",
+   "note": "brute force and tr(A^4) both give 15",
+   "quote": "4 閉路は 30 個。固有多項式は `(λ−4)(λ−2)^5(λ+1)^8(λ²+2λ−4)^3`、",
+   "value": "there are 30 four-cycles",
+   "verdict": "MISMATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/induced_charpoly_matches ; research/experiments/w33-hemisystem-20261201/independent_structure/structure_extra.json#/induced_collinearity_graph_on_S",
+   "id": "K1469-48",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "113-114",
+   "note": "",
+   "quote": "4 閉路は 30 個。固有多項式は `(λ−4)(λ−2)^5(λ+1)^8(λ²+2λ−4)^3`、   スペクトルは `4, 2^5, (−1)^8, (−1±√5)^3`。強正則ではない",
+   "value": "characteristic polynomial (l-4)(l-2)^5(l+1)^8(l^2+2l-4)^3",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/induced_spectrum,/spectrum_multiplicity_sum",
+   "id": "K1469-49",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "114",
+   "note": "",
+   "quote": "スペクトルは `4, 2^5, (−1)^8, (−1±√5)^3`。強正則ではない",
+   "value": "spectrum 4, 2^5, (-1)^8, (-1+-sqrt5)^3",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_graph_output.json#/representative/nonedge_common_neighbours",
+   "id": "K1469-50",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "114-115",
+   "note": "",
+   "quote": "スペクトルは `4, 2^5, (−1)^8, (−1±√5)^3`。強正則ではない   （非辺の共通隣接数の分布は `{0:60, 1:60, 2:30}`）。",
+   "value": "not strongly regular; non-edge common neighbours {0:60, 1:60, 2:30}",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_structure/result.json#/board/all_points_absolute_B_xx_0,/perp_and_polarity",
+   "id": "K1469-51",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "116-117",
+   "note": "",
+   "quote": "- 極性について: `W(3,3)` のシンプレクティック極性はすべての点・すべての直線を絶対点・   絶対直線にするので点集合上では恒等写像になり、「自己極」は何も区別しない。",
+   "value": "the symplectic polarity makes every point and every line absolute",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/perp,/perp_count_values_over_all_432",
+   "id": "K1469-52",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "118-119",
+   "note": "",
+   "quote": "実際に意味のある事実は `|S ∩ p^⊥| = 5`（`p ∈ S`、`p` とその 4 個の共線相手）と   `8`（`p ∉ S`）、そして `S^⊥ = ∅`。",
+   "value": "|S cap p^perp| = 5 for p in S and 8 for p not in S; S^perp = empty",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/incidence_algebra/rank_Q",
+   "id": "K1469-53",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "120",
+   "note": "",
+   "quote": "- 線形代数: 接続行列 `A`（40×40）は `rank_Q(A) = 25`、`A A^T = A_coll + 4I`",
+   "value": "A is 40x40; rank_Q(A) = 25",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/incidence_algebra",
+   "id": "K1469-54",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "120-121",
+   "note": "",
+   "quote": "- 線形代数: 接続行列 `A`（40×40）は `rank_Q(A) = 25`、`A A^T = A_coll + 4I`   （固有値 16, 6, 0）。`A x = 2·1` のアフィン解空間は 15 次元で、`x = (1/2)·1` が 1 つの解。",
+   "value": "A A^T = A_coll + 4I, eigenvalues 16, 6, 0",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/incidence_algebra/nullity_Q ; research/experiments/w33-hemisystem-20261201/independent_structure/result.json#/solution_space_dimension",
+   "id": "K1469-55",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "121",
+   "note": "",
+   "quote": "（固有値 16, 6, 0）。`A x = 2·1` のアフィン解空間は 15 次元で、`x = (1/2)·1` が 1 つの解。",
+   "value": "the affine solution space of A x = 2*1 is 15-dimensional; x=(1/2)*1 solves it",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/incidence_algebra/gf2_candidates",
+   "id": "K1469-56",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "122",
+   "note": "",
+   "quote": "0/1 解はすべて 15 次元の二元カーネルに入るので `2^15 = 32,768` 個の候補を調べれば尽きる。",
+   "value": "2^15 = 32,768",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_structure/result.json#/dfs_nodes,/independent_counts ; research/experiments/w33-hemisystem-20261201/independent_ladder/result.json#/details/2/eigenspace_cross_check",
+   "id": "K1469-57",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "123-124",
+   "note": "the DFS route was replicated here (991 own nodes, same 432)",
+   "quote": "実際 3 通りの独立な完全列挙（単位伝播 DFS 2,655 ノード / `ker_GF2(A)` の全数 /   有理アフィン空間の 15 自由座標の全数）がすべて **432** を返した。",
+   "value": "3 independent complete enumerations (DFS 2,655 nodes, GF(2) kernel, rational affine) all give 432",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/nonisotropic_inside_representative",
+   "id": "K1469-58",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "128",
+   "note": "",
+   "quote": "各ヘミシステムは 90 個の非等方 2-空間のうち 10 個を含み、`S` の各点はそのうち 2 個に属する。",
+   "value": "10 of the 90 blocks; each point of S lies in exactly 2",
+   "verdict": "MATCH"
+  },
+  {
+   "evidence": "research/experiments/w33-hemisystem-20261201/independent_audit/verify_w33_output.json#/nonisotropic_inside_representative/pairwise_intersection_sizes",
+   "id": "K1469-59",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "129",
+   "note": "",
+   "quote": "10 個の間では、45 対のうち 20 対が 1 点で交わり 25 対が交わらない。",
+   "value": "of the 45 pairs of the 10 blocks, 20 meet in one point and 25 are disjoint",
+   "verdict": "MATCH"
+  }
+ ],
+ "internal_consistency": {
+  "432_times_120": 51840,
+  "432_times_60": 25920,
+  "C432_2": 93096,
+  "attained_equals_K_eq_ceiling": {
+   "doily": true,
+   "w33": true
+  },
+  "ceiling_defects": [
+   0,
+   3,
+   0,
+   1,
+   0
+  ],
+  "defect_plus_K_eq_ceiling": true,
+  "extremal_counts": [
+   1,
+   2880,
+   432,
+   360,
+   1
+  ],
+  "histogram_sum": 93096,
+  "histogram_sums_to_C432_2": true,
+  "ladder_K_equals_my_recomputation": true,
+  "ladder_ceiling_10s_w33": true,
+  "ladder_ceiling_5s_doily": true,
+  "orbit_stabiliser_product": 25920,
+  "point_incidences": {
+   "block_size": 4,
+   "blocks_per_hemisystem": 10,
+   "lhs": 40,
+   "per_point_values": [
+    2
+   ],
+   "points": 20,
+   "rhs": 40
+  },
+  "spectrum_degree": 20,
+  "spectrum_parts": [
+   1,
+   5,
+   8,
+   6
+  ]
+ },
+ "literature": [
+  {
+   "comment": "the term 'hemisystem' is explicitly attributed to the literature.",
+   "id": "LIT-1",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "64",
+   "quote": "この等号ケースは文献で**ヘミシステム**と呼ばれる。",
+   "status": "OK"
+  },
+  {
+   "comment": "existence of hemisystems is marked as literature knowledge.",
+   "id": "LIT-2",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "121",
+   "quote": "（ヘミシステムの存在自体は文献で知られる）。",
+   "status": "OK"
+  },
+  {
+   "comment": "the parity law is stated as this item's own conclusion without a literature marker and exceeds the computed range. independent_lit/LIT.md records D7 (existence of (q+1)/2-ovoids of W_3(q) for all odd q, Cossidente-Culbert-Ebert-Marino 2008) and D10 (ovoids of W_3(q) for even q).",
+   "id": "LIT-3",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "99-101",
+   "quote": "**まとめ**: 一般四角形上の Kyouen では、`q` の偶奇が「どの天井が達成されるか」を決める。 偶数 `q` は両端（ovoid とその補集合）、奇数 `q` は中間（ヘミシステム）が達成される。 `q = 3` では両端が 3 と 1 だけ不足し、中間がちょうど達成される。",
+   "status": "PROBLEM"
+  },
+  {
+   "comment": "'for even q an ovoid exists' is theorem level; here only q = 2 is used, and the item's own enumeration does find 6 ovoids, so the sentence is true in the used range but is not marked as a general theorem.",
+   "id": "LIT-4",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "96",
+   "quote": "偶数の `q` では ovoid（`q²+1 = 5` 点）が存在するので**両端の天井が達成**される。",
+   "status": "PARTIAL"
+  },
+  {
+   "comment": "non-existence of ovoids for odd q is asserted without a literature marker and is not computed here (see U3).",
+   "id": "LIT-5",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "109-110",
+   "quote": "よって `q=5` でも中間の天井は達成される。両端（`s=1` の ovoid 26 点、`s=5` のその補集合）は 奇数の `q` では存在しないので、やはり中間だけが達成される。",
+   "status": "PROBLEM"
+  },
+  {
+   "comment": "the current revision has an explicit 'prior work' section: the object is identified as the literature's (q+1)/2-ovoid / hemisystem, the CCE-M 2008 paper is cited, the S5-stabiliser statement is quoted as the paper's, and the numeral 432 is explicitly described as a consequence of the published stabiliser (matching LIT.md N4 and 4.1).",
+   "id": "LIT-6",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "42-48",
+   "quote": "この対象は新発見ではない。文献では `W(3,q)` 側で **`(q+1)/2`-ovoid**、双対の `Q(4,q)` 側で **hemisystem** と呼ばれ、`q` が奇素数べきなら存在することが知られている （Cossidente–Culbert–Ebert–Marino, \"On m-ovoids of W₃(q)\", Finite Fields Appl. 14 (2008) 76–84）。 同論文は `q = 3` について「構成した 2-ovoid はすべて群 `G` の下で射影同値」「`G` での 固定群は 5 次対称群」と述べている。`G` は全 collineation 群（位数 51,840）なので 軌道サイズは `51,840 / 120 = 432`、すなわち **432 個 = 216 相補対 = 1 類**。 「432」という数字自体は論文に印刷されていないが、公表された固定群から直ちに出る。",
+   "status": "OK"
+  },
+  {
+   "comment": "the literature's S5 stabiliser is attributed to the literature and reconciled by order (120 = 120).",
+   "id": "LIT-7",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "97",
+   "quote": "文献は全 collineation 群（位数 51,840）で固定群を `S5` と述べており、位数 120 で一致する。",
+   "status": "OK"
+  },
+  {
+   "comment": "the SL(2,5) statement is this item's own computation (verified here), and the A5 image is distinguished from the literature's S5; no literature claim is made for it.",
+   "id": "LIT-8",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "95-96",
+   "quote": "- `Sp(4,3)` での固定群は位数 **120** で **`SL(2,5)`**（二元二十面体群、`−I` を含む、   完全群、中心の位数 2）。その射影像が **`A5`**（位数 60、分布 `1, 15, 20, 24`）。",
+   "status": "OK"
+  }
+ ],
+ "mismatches": [
+  {
+   "claim": "K1469-47",
+   "claimed": "the induced collinearity graph on S has 30 four-cycles",
+   "fix": "replace 30 by 15 in both the item and structure_extra.json, or state the counting convention if 30 is intended as twice the number of 4-cycles (there are 30 non-edges with exactly two common neighbours, and 30 = 2 * 15).",
+   "found": 15,
+   "id": "M1",
+   "item": "research/knowledge/items/K1469-w33-hemisystem-census.md",
+   "lines": "113",
+   "method": "two independent computations: (i) enumeration of all 4-subsets of the 20 vertices whose induced subgraph has degree 2 at every vertex; (ii) the exact trace formula tr(A^4) = 8*C4 + 2m + sum_v d(v)(d(v)-1) + sum_{uv in E}(d(u)+d(v)-2) with tr(A^4) = 680, m = 40, all d = 4 -> 8*C4 = 680 - 80 - 240 - 240 = 120 -> C4 = 15.",
+   "quote": "4 閉路は 30 個。固有多項式は `(λ−4)(λ−2)^5(λ+1)^8(λ²+2λ−4)^3`、",
+   "recorded": "research/experiments/w33-hemisystem-20261201/independent_structure/structure_extra.json -> induced_collinearity_graph_on_S.four_cycles = 30",
+   "severity": "factual error (the item copies the recorded value; the artifact value is wrong)",
+   "verdict": "MISMATCH"
+  },
+  {
+   "claim": "K1468-49",
+   "claimed": "q >= 5 is uncomputed",
+   "fix": "rewrite the limitation as 'exhaustive attainment judgements are q = 2, 3; for q = 5 only the middle ceiling is settled (by the explicit 78-point set); q >= 7 is uncomputed'.",
+   "found": "q = 5 is computed in the same item: a 78-point set with exactly 3 points on all 156 lines, independently re-verified here (156/156 lines, size 78).",
+   "id": "M2",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "120",
+   "method": "rebuilt W(3,5) from the definition (156 points, 156 totally isotropic 2-spaces, 6 points per line), read the 78 indices from independent_q5/result.json and counted |S cap L| on all 156 lines: histogram {3: 156}; the complement also meets every line in exactly 3 points.",
+   "quote": "- 天井の達成・不達成の判定は `q = 2, 3` の全数計算に基づく。`q >= 5` は未計算",
+   "recorded": "research/experiments/w33-hemisystem-20261201/independent_q5/result.json -> found=true, size=78, verification.all_lines_have_3=true",
+   "severity": "internal contradiction (stale limitation sentence)",
+   "verdict": "MISMATCH"
+  }
+ ],
+ "recomputations": {
+  "(a)_board": {
+   "collinear_pairs": 240,
+   "collinearity_degree_distinct": [
+    12
+   ],
+   "line_size_distinct": [
+    4
+   ],
+   "lines": 40,
+   "lines_per_point_distinct": [
+    4
+   ],
+   "max_lines_per_point_pair": 1,
+   "pairs_with_two_lines": 0,
+   "point_pairs_total": 780,
+   "points": 40,
+   "srg_lambda_set": [
+    2
+   ],
+   "srg_mu_set": [
+    4
+   ]
+  },
+  "(a)_exact_t": {
+   "t=1": {
+    "count": 0,
+    "nodes": 51,
+    "seconds": 0.006
+   },
+   "t=2": {
+    "count": 432,
+    "distinct": 432,
+    "seconds": 0.15,
+    "sizes": [
+     20
+    ]
+   },
+   "t=3": {
+    "count": 0,
+    "nodes": 51,
+    "seconds": 0.006
+   }
+  },
+  "(a)_ladder": {
+   "s=0": {
+    "K": 0,
+    "attained": true,
+    "ceiling": 0,
+    "count_exact_s": 1
+   },
+   "s=1": {
+    "K": 7,
+    "attained": false,
+    "ceiling": 10,
+    "count_maximal": 2880
+   },
+   "s=2": {
+    "K": 20,
+    "attained": true,
+    "ceiling": 20,
+    "count_exact_s": 432
+   },
+   "s=3": {
+    "K": 29,
+    "attained": false,
+    "ceiling": 30,
+    "note": "K(3)=40-tau with tau=11: tau>=11 from max partial ovoid 7; tau<=11 by explicit 11-point blocking set from the recorded artifacts"
+   },
+   "s=4": {
+    "K": 40,
+    "attained": true,
+    "ceiling": 40,
+    "count_exact_s": 1
+   }
+  },
+  "(a)_max_partial_ovoids": {
+   "by_size": {
+    "4": 90,
+    "7": 2880
+   },
+   "max_size": 7,
+   "seconds": 0.068,
+   "total": 2970
+  },
+  "(a)_tau_consistency": {
+   "40_minus_tau": 29,
+   "C_P_U_construction": {
+    "all_blocking": true,
+    "all_complements_line_free": true,
+    "distinct_sets": 360,
+    "equals_recorded_360": true,
+    "lines_not_through_P_distinct": [
+     9
+    ],
+    "lines_per_plane_distinct": [
+     13
+    ],
+    "num_pairs": 360,
+    "sizes": [
+     11
+    ]
+   },
+   "max_partial_ovoid": 7,
+   "tau": 11,
+   "witness_s1_partial_ovoid": true,
+   "witness_s2_in_the_432": true,
+   "witness_s3_complement_blocks": true,
+   "witness_s3_line_free": true
+  },
+  "(b)_hemisystems": {
+   "collinear_pair_counts": [
+    72
+   ],
+   "complement_pairs": 216,
+   "count": 432,
+   "degree4": true,
+   "distinct": 432,
+   "edges40": true,
+   "every_line_exactly_2": true,
+   "group_orbit": {
+    "orbit_equals_all_432": true,
+    "orbit_size": 432,
+    "orbit_stabiliser_product": 25920,
+    "stabiliser_order": 60
+   },
+   "group_order": 25920,
+   "histogram": {
+    "0": 216,
+    "10": 34560,
+    "12": 18360,
+    "14": 8640,
+    "16": 2160,
+    "4": 2160,
+    "6": 8640,
+    "8": 18360
+   },
+   "identical_induced_invariants_over_all_432": true,
+   "noncollinear_pair_counts": [
+    120
+   ],
+   "sizes": [
+    20
+   ]
+  },
+  "(c)_doily": {
+   "facts": {
+    "collinear_iff_disjoint": true,
+    "collinear_pairs": 45,
+    "line_sizes": [
+     3
+    ],
+    "lines": 15,
+    "lines_per_point": [
+     3
+    ],
+    "max_lines_per_point_pair": 1,
+    "pairs_on_two_lines": 0,
+    "points": 15
+   },
+   "ladder": {
+    "0": {
+     "K": 0,
+     "attained": true,
+     "ceiling": 0,
+     "count_attaining_K": 1,
+     "count_every_line_exactly_s": 1,
+     "safe_histogram": {
+      "0": 1
+     }
+    },
+    "1": {
+     "K": 5,
+     "attained": true,
+     "ceiling": 5,
+     "count_attaining_K": 6,
+     "count_every_line_exactly_s": 6,
+     "safe_histogram": {
+      "0": 1,
+      "1": 15,
+      "2": 60,
+      "3": 80,
+      "4": 30,
+      "5": 6
+     }
+    },
+    "2": {
+     "K": 10,
+     "attained": true,
+     "ceiling": 10,
+     "count_attaining_K": 6,
+     "count_every_line_exactly_s": 6,
+     "safe_histogram": {
+      "0": 1,
+      "1": 15,
+      "10": 6,
+      "2": 105,
+      "3": 440,
+      "4": 1185,
+      "5": 2058,
+      "6": 2215,
+      "7": 1380,
+      "8": 465,
+      "9": 75
+     }
+    },
+    "3": {
+     "K": 15,
+     "attained": true,
+     "ceiling": 15,
+     "count_attaining_K": 1,
+     "count_every_line_exactly_s": 1,
+     "safe_histogram": {
+      "0": 1,
+      "1": 15,
+      "10": 3003,
+      "11": 1365,
+      "12": 455,
+      "13": 105,
+      "14": 15,
+      "15": 1,
+      "2": 105,
+      "3": 455,
+      "4": 1365,
+      "5": 3003,
+      "6": 5005,
+      "7": 6435,
+      "8": 6435,
+      "9": 5005
+     }
+    }
+   },
+   "ovoids": {
+    "all_complements_exactly_2": true,
+    "all_lines_exactly_1": true,
+    "complement_count_equals_ovoid_count": true,
+    "complements": 6,
+    "count": 6
+   }
+  },
+  "(d)_q5": {
+   "arithmetic": {
+    "b": 156,
+    "line_size": 6,
+    "mid_ceiling": 78,
+    "mid_s": 3,
+    "q2_plus_1": 26,
+    "s1_ceiling": 26,
+    "s5_ceiling": 130,
+    "v": 156,
+    "v_over_2": 78
+   },
+   "board": {
+    "collinear_pairs": 2340,
+    "collinearity_degree_distinct": [
+     30
+    ],
+    "line_size_distinct": [
+     6
+    ],
+    "lines": 156,
+    "lines_per_point_distinct": [
+     6
+    ],
+    "max_lines_per_point_pair": 1,
+    "pairs_with_two_lines": 0,
+    "point_pairs_total": 12090,
+    "points": 156,
+    "srg_lambda_set": [
+     4
+    ],
+    "srg_mu_set": [
+     6
+    ]
+   },
+   "check": {
+    "all_lines_exactly_3": true,
+    "complement_all_lines_exactly_3": true,
+    "distinct": 78,
+    "in_range": true,
+    "line_intersection_histogram": {
+     "3": 156
+    },
+    "list_length": 78,
+    "num_lines": 156,
+    "recorded_line_intersection_check": {
+     "3": 156
+    },
+    "recorded_method": "exact mixed-integer program (SciPy/HiGHS): 156 binary variables, 156 incidence equalities A x = 3, x in {0,1}^156; stage-1 order-13 symmetry reduction over random order-13 elements of Sp(4,5) found no invariant solution; the MILP solution was then verified by direct counting on all 156 lines",
+    "recorded_size": 78,
+    "recorded_verification": {
+     "all_lines_have_3": true,
+     "lines_checked": 156
+    }
+   }
+  },
+  "(e)_graph": {
+   "closed_4_walks": 680,
+   "connected": true,
+   "degrees": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "diameter": 3,
+   "edge_common_neighbours": {
+    "0": 40
+   },
+   "edges": 40,
+   "four_cycles_bruteforce": 15,
+   "four_cycles_trace_formula": 15,
+   "girth": 4,
+   "nonedge_common_neighbours": {
+    "0": 60,
+    "1": 60,
+    "2": 30
+   },
+   "triangles": 0,
+   "vertices": 20
+  },
+  "(f)_perp": {
+   "S_perp_as_point_set": [],
+   "p_in_S": [
+    5
+   ],
+   "p_not_in_S": [
+    8
+   ],
+   "span_dim_over_F3": 4
+  },
+  "(g)_extra": {
+   "double_count_identity": {
+    "doily_violations_of_300": 0,
+    "w33_violations_of_300": 0
+   },
+   "per_nonisotropic_block_counts": {
+    "arithmetic_432x10_over_90": 48,
+    "blocks": 90,
+    "distinct_values": [
+     48
+    ]
+   },
+   "per_point_hemisystem_counts": {
+    "arithmetic_432x20_over_40": 216,
+    "counts_equal_216": true,
+    "distinct_values": [
+     216
+    ]
+   },
+   "s1_grundy_totals": {
+    "N_by_size_total": 40055,
+    "match": true,
+    "recomputed_from_M_by_size_grundy": {
+     "0": 19714,
+     "1": 19981,
+     "2": 360
+    },
+    "recorded": {
+     "0": 19714,
+     "1": 19981,
+     "2": 360
+    },
+    "recorded_n_positions": 40055
+   },
+   "size_20_safe_sets_with_a_short_line": 0
+  },
+  "(h)_sl25": {
+   "all_lifts_symplectic": true,
+   "basis_point_indices": [
+    13,
+    22,
+    25,
+    26
+   ],
+   "centre_elements_are_plus_minus_I": true,
+   "centre_order": 2,
+   "claimed": {
+    "centre_order": 2,
+    "contains_minus_I": true,
+    "image_is_A5_of_order": 60,
+    "image_profile": {
+     "1": 1,
+     "2": 15,
+     "3": 20,
+     "5": 24
+    },
+    "isomorphic_to_SL2_5": true,
+    "order": 120,
+    "perfect": true
+   },
+   "closed_under_multiplication": true,
+   "contains_minus_identity": true,
+   "element_order_profile": {
+    "1": 1,
+    "10": 24,
+    "2": 1,
+    "3": 20,
+    "4": 30,
+    "5": 24,
+    "6": 20
+   },
+   "num_lifts": 60,
+   "order_of_commutator_subgroup": 120,
+   "perfect": true,
+   "psp_pair_stabiliser_order": 120,
+   "psp_stabiliser_order": 60,
+   "sp_stabiliser_order": 120,
+   "verdict": {
+    "centre_order_2": true,
+    "contains_minus_I": true,
+    "order_120": true,
+    "perfect": true,
+    "profile_matches_SL2_5": true
+   }
+  }
+ },
+ "summary": {
+  "claims_checked": 116,
+  "internal_consistency": "PASS",
+  "literature_marking": {
+   "K1468": "partial (2 problems, 1 partial)",
+   "K1469": "PASS"
+  },
+  "match": 111,
+  "mismatch": 2,
+  "unverifiable": 3,
+  "yaml": {
+   "K1468": "PASS",
+   "K1469": "PASS"
+  }
+ },
+ "unverifiable": [
+  {
+   "checked_part": "q=2 both ends; q=3 middle; q=5 middle",
+   "claim": "K1468-36",
+   "id": "U1",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "99",
+   "quote": "**まとめ**: 一般四角形上の Kyouen では、`q` の偶奇が「どの天井が達成されるか」を決める。",
+   "why": "a statement about every q; only q = 2, 3, 5 were examined here"
+  },
+  {
+   "checked_part": "q=2 and q=3 fully; q=5 middle only",
+   "claim": "K1468-37",
+   "id": "U2",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "100",
+   "quote": "偶数 `q` は両端（ovoid とその補集合）、奇数 `q` は中間（ヘミシステム）が達成される。",
+   "why": "the general even/odd law is neither proved in the item nor computed for q >= 6"
+  },
+  {
+   "checked_part": "the sizes q^2+1 = 26 and 5*26 = 130",
+   "claim": "K1468-44",
+   "id": "U3",
+   "item": "research/knowledge/items/K1468-gq-kyouen-ceiling-ladder.md",
+   "lines": "109-110",
+   "quote": "よって `q=5` でも中間の天井は達成される。両端（`s=1` の ovoid 26 点、`s=5` のその補集合）は 奇数の `q` では存在しないので、やはり中間だけが達成される。",
+   "why": "non-existence of ovoids of W(3,q) for odd q is a theorem; the repo contains no computation excluding a 26-point ovoid in W(3,5)"
+  }
+ ],
+ "yaml": {
+  "K1468": {
+   "artifact_count": 6,
+   "artifact_paths": [
+    "research/experiments/w33-hemisystem-20261201/output/w33_ladder.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/w33_ladder.py",
+    "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/w33_hemisystem.py",
+    "research/experiments/w33-hemisystem-20261201/output/doily_ladder.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/doily_ladder.py"
+   ],
+   "errors": [],
+   "front_matter_parses": true,
+   "kind": "proposition",
+   "relation_count": 4,
+   "relation_targets": [
+    "K1365",
+    "K1463",
+    "K1465",
+    "K1469"
+   ],
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "maximum-safe",
+    "statistics",
+    "certificates"
+   ],
+   "warnings": []
+  },
+  "K1469": {
+   "artifact_count": 4,
+   "artifact_paths": [
+    "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/w33_hemisystem.py",
+    "research/experiments/w33-hemisystem-20261201/output/w33_hemisystem_invariants.json",
+    "research/experiments/w33-hemisystem-20261201/scripts/w33_hemisystem_invariants.py"
+   ],
+   "errors": [],
+   "front_matter_parses": true,
+   "kind": "computation",
+   "relation_count": 3,
+   "relation_targets": [
+    "K1468",
+    "K1463",
+    "K1465"
+   ],
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "statistics",
+    "certificates"
+   ],
+   "warnings": []
+  },
+  "relation_targets_exist": {
+   "K1365": [
+    "K1365-blocking-duality.md"
+   ],
+   "K1463": [
+    "K1463-w33-s1-partial-ovoid-spectrum.md"
+   ],
+   "K1465": [
+    "K1465-w33-blocking-number-eleven.md"
+   ],
+   "K1468": [
+    "K1468-conic-trace-hexagon-classification.md",
+    "K1468-gq-kyouen-ceiling-ladder.md"
+   ],
+   "K1469": [
+    "K1469-w33-hemisystem-census.md"
+   ]
+  },
+  "repo_checker": "python -B tools/knowledge/check.py: no ERROR or WARNING line names K1468-gq-kyouen-ceiling-ladder.md or K1469-w33-hemisystem-census.md. The only line containing 'K1468' is the unrelated broken item K1468-conic-trace-hexagon-classification.md."
+ }
+}

@@ -1,0 +1,5 @@
+n=1: python={'F': 0, 'total': 2, 'empty': 'N', 'grundy_empty': 1, 'misere_empty': 'loses', 'T_empty': 1} checks={'F': True, 'total': True, 'empty': True, 'grundy': True, 'misere': True, 'T_empty': True} -> PASS
+n=2: python={'F': 1, 'total': 15, 'empty': 'N', 'grundy_empty': 1, 'misere_empty': 'loses', 'T_empty': 4} checks={'F': True, 'total': True, 'empty': True, 'grundy': True, 'misere': True, 'T_empty': True} -> PASS
+n=3: python={'F': 14, 'total': 298, 'empty': 'N', 'grundy_empty': 1, 'misere_empty': 'loses', 'T_empty': 49} checks={'F': True, 'total': True, 'empty': True, 'grundy': True, 'misere': True, 'T_empty': True} -> PASS
+n=4: python={'F': 194, 'total': 5811, 'empty': 'P', 'grundy_empty': 0, 'misere_empty': 'wins', 'T_empty': 1132} checks={'F': True, 'total': True, 'empty': True, 'grundy': True, 'misere': True, 'T_empty': True} -> PASS
+OVERALL: PASS

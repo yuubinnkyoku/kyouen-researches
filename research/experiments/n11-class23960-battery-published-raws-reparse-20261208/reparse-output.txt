@@ -1,0 +1,19 @@
+A: published-pin checks=70 pins=70
+B: parts concatenate byte-exact to lane-local raw (79003B)
+B: boundary part1 tail=b'=17\nr2083,15' part2 head=b'000000,pp1,#' (line cut at the split, concatenation mandatory)
+B: replay blocks parsed=224
+B: rows with gate verdict=55; 30M escalations=[2067] [(2067, (30000000, 2, 17754847))]
+D: k18cal gate 2/2 exact (88,0,15000000,2,2794769)
+C: rows with third verdict=55; pairs identical unless F above
+D: k18cal third prefix exact
+E: facts-vs-transcript key/legal checked (unless F above)
+F: two-impl agreement=55/55
+G: results CSV field-exact rows=55/55
+H: tally win=2 [2065, 2102]
+H: tally loss=53 indef=0 []
+H: verify-report tokens checked
+I: dup r2099=r968 gate node-exact vs class-23482 lane raws (verdict 2, nodes 4978251, cap 15000000)
+I: dup r2099=r968 third node-exact (verdict 2, nodes 5656829)
+I: r2086=r2047 forward cross-check PENDING (22637 lane in flight); r2065=r6 and r2107=r73 first measurements (no anchor)
+
+TOTAL FAILS: 0

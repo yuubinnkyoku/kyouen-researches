@@ -1,0 +1,116 @@
+{
+ "m": 10,
+ "sigma": 23,
+ "solutions": 356116,
+ "deficient_row_histogram": {
+  "0": 33580,
+  "1": 144478,
+  "2": 144478,
+  "3": 33580
+ },
+ "deficient_row_inner_outer": {
+  "outer": 67160,
+  "inner": 288956
+ },
+ "inner_outer_ratio": 4.3025,
+ "distinct_missing_sets": 452,
+ "top_missing_sets": [
+  {
+   "miss": [
+    0,
+    1,
+    8,
+    9
+   ],
+   "count": 33528
+  },
+  {
+   "miss": [
+    0,
+    1,
+    2,
+    9
+   ],
+   "count": 30458
+  },
+  {
+   "miss": [
+    0,
+    7,
+    8,
+    9
+   ],
+   "count": 30458
+  },
+  {
+   "miss": [
+    0,
+    3,
+    4,
+    9
+   ],
+   "count": 19434
+  },
+  {
+   "miss": [
+    0,
+    5,
+    6,
+    9
+   ],
+   "count": 19434
+  },
+  {
+   "miss": [
+    0,
+    1,
+    7,
+    9
+   ],
+   "count": 19076
+  },
+  {
+   "miss": [
+    0,
+    2,
+    8,
+    9
+   ],
+   "count": 19076
+  },
+  {
+   "miss": [
+    0,
+    1,
+    3,
+    9
+   ],
+   "count": 19052
+  },
+  {
+   "miss": [
+    0,
+    6,
+    8,
+    9
+   ],
+   "count": 19052
+  },
+  {
+   "miss": [
+    0,
+    1,
+    2,
+    8
+   ],
+   "count": 17896
+  }
+ ],
+ "d2": {
+  "orbit_count": 89029,
+  "orbit_size_histogram": {
+   "4": 89029
+  },
+  "note": "D2 = <column mirror, row mirror>; all orbits full size 4, no symmetric solutions"
+ }
+}

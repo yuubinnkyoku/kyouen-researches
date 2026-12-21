@@ -1,0 +1,52 @@
+# starverify-universal.log — 定理 S10f（(★) の k=2 全称化）機械証明 (2026-12-18 高速レーン 2240z)
+# 定理 S10f: すべての k=2 クラス (m = p^2 u, p = A^2+B^2 prime, t = A/B > 1, 任意の u) で
+#   W/2 は rung 高さにならない: W not in {2M, 2h1, 2h2}。
+#   したがって予想 (★) は k=2 で全称的に成立（w2 かつ非 w2 にかかわらず）。
+# 方法:
+#   W != 2M: 手補題（係数恒等式は機械検証）
+#     M - x1 = (t^2+1)(t-1)^2 > 0, M - x2 = (t^2-2t-1)^2 >= 0,
+#     M - h1 = 2t^2+2 > 0, M - h2 = 2(t^2-1)^2 (Rminus) / 8t^2 (Rplus) > 0
+#     => C1 = max(x1, x2, M+h1, M+h2) < 2M => W <= C1 < 2M（すべての実数 t > 1）。
+#   W != 2h1, 2h2: W = min(C1..C9)（定理 S10b）を 26 個の候補要素式へ展開し、
+#     違反条件 = (∃j: j の全要素 <= 2h_k) ∧ (∀j': j' のある要素 >= 2h_k)
+#     を原子 D_{e,k} = e - 2h_k（50 原子・うち恒等的にゼロ 2 個 = C5a の 2h1 要素と
+#     C5c の 2h2 要素・正則 19 多項式/領域）の符号の Boolean 組み合わせとして厳密決定。
+#     全 19 多項式の厳密 Sturm 根分離 + gcd クラスタリング + 境界 1+sqrt2 分離 +
+#     セル完全列挙（各 sign-constant cell に有理サンプル 1 点）+ 有理根の厳密評価。
+#     有効 t は有理数なので無理数ブレークポイントはセル代表で十分。
+# 実行: python3 starverify.py / python3 starxcheck.py / python3 starcheck_grid.py / python3 scan_star.py
+
+W < 2M hand-lemma coefficient identities (machine-checked):
+   True {('Rminus', 'M-x1'): True, ('Rminus', 'M-x2'): True, ('Rminus', 'M-h1'): True, ('Rminus', 'M-h2'): True, ('Rplus', 'M-x1'): True, ('Rplus', 'M-x2'): True, ('Rplus', 'M-h1'): True, ('Rplus', 'M-h2'): True}
+[Rminus] atoms: 50 (identically-zero: 2), unique nonconstant polys: 19
+[Rminus] hi_eff (Cauchy) = 7
+    raw: 14 irrational intervals, 0 rational roots
+    clustered at iter 2: 14 zones, 0 rational roots
+    boundary zone (root = 1+sqrt2) dropped: (2.414062500,2.417968750)
+[Rminus] check points: 12 (12 samples + 0 rational roots)
+== Rminus: ok=True meta={'points': 12, 'zones': 11, 'rat_roots': 0, 'atoms': 50, 'ident0': 2, 'polys': 19} elapsed=0.0s
+[Rplus] atoms: 50 (identically-zero: 2), unique nonconstant polys: 19
+[Rplus] hi_eff (Cauchy) = 11
+    raw: 13 irrational intervals, 0 rational roots
+    clustered at iter 1: 12 zones, 0 rational roots
+    boundary zone (root = 1+sqrt2) dropped: (2.406250000,2.421875000)
+[Rplus] check points: 10 (10 samples + 0 rational roots)
+== Rplus: ok=True meta={'points': 10, 'zones': 8, 'rat_roots': 0, 'atoms': 50, 'ident0': 2, 'polys': 19} elapsed=0.0s
+== rational-root cross-check: 0 rational roots examined, 0 violations
+== S10f (star for k=2, all rational t>1): PROVED (no violation) elapsed=0.0s
+
+=== starxcheck.py（整数算術による独立交差検証・p の素性不要）===
+units: 32495 (A <= 400, coprime, opposite parity, primality not required)
+coordinate identity failures: 0
+W poly-vs-integer failures: 0
+dangerous (W in {2M,2h1,2h2}): 0
+formula-vs-integer disagreements: 0
+
+=== starcheck_grid.py（Farey グリッド直接評価・第 3 独立実装）===
+grid points: 83334 (1 < t < 20, denom <= 120)
+dangerous: 0
+
+=== scan_star.py（整数全走査・素数 p と合成数 p の両方）===
+units scanned (A<=1500): 456137, prime p: w2 units 13950
+dangerous with p prime: 0
+dangerous with p composite: 0

@@ -1,0 +1,55 @@
+{
+ "witness_censuses": [
+  {
+   "q": 16,
+   "k": 9,
+   "lines_0_1_2": [
+    155,
+    81,
+    36
+   ],
+   "secants_expected": 36,
+   "tangents_expected": 81,
+   "external_AG_expected": 155,
+   "external_PG_expected": 156,
+   "external_PG_actual": 156,
+   "secant_directions": 17,
+   "all_directions_covered": true,
+   "CENSUS_PASS": true
+  },
+  {
+   "q": 16,
+   "k": 9,
+   "lines_0_1_2": [
+    155,
+    81,
+    36
+   ],
+   "secants_expected": 36,
+   "tangents_expected": 81,
+   "external_AG_expected": 155,
+   "external_PG_expected": 156,
+   "external_PG_actual": 156,
+   "secant_directions": 17,
+   "all_directions_covered": true,
+   "CENSUS_PASS": true
+  },
+  {
+   "q": 32,
+   "k": 15,
+   "lines_0_1_2": [
+    666,
+    285,
+    105
+   ],
+   "secants_expected": 105,
+   "tangents_expected": 285,
+   "external_AG_expected": 666,
+   "external_PG_expected": 667,
+   "external_PG_actual": 667,
+   "secant_directions": 32,
+   "all_directions_covered": false,
+   "CENSUS_PASS": true
+  }
+ ]
+}

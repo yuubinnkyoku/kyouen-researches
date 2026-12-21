@@ -1,0 +1,82 @@
+{
+ "board_header": [
+  400,
+  400
+ ],
+ "lines": 400,
+ "line_sizes_ok": true,
+ "point_range_ok": true,
+ "degree8_ok": true,
+ "collinear_pairs": 11200,
+ "collinear_pairs_expected": 11200,
+ "collinear_pair_duplicates": 0,
+ "lambda_bad_pairs": 0,
+ "mu_bad_pairs": 0,
+ "nonadjacent_pairs": 68600,
+ "srg": [
+  true,
+  "400,56,6,8"
+ ],
+ "spread_lines": 50,
+ "spread_distinct_lines": 50,
+ "spread_covers_all_points_once": true,
+ "spread_is_partition": true,
+ "nonspread_lines": 350,
+ "nonspread_distinct_classes_ok": true,
+ "reps": 86,
+ "reps_are_sorted_distinct_triples": true,
+ "reps_pairwise_distinct": true,
+ "reps_in_range": true,
+ "mulitiplicity_patterns": {
+  "1,1,1": 65,
+  "2,1": 16,
+  "3": 5
+ },
+ "M_distribution": {
+  "329": 61,
+  "330": 20,
+  "331": 5
+ },
+ "collinearity_pairs_histogram": {
+  "1,1,1": {
+   "0": 44,
+   "1": 16,
+   "2": 4,
+   "3": 1
+  },
+  "2,1": {
+   "1": 12,
+   "2": 4
+  },
+  "3": {
+   "3": 5
+  }
+ },
+ "pattern_3_all_collinear": true,
+ "pattern_21_min_one_collinear": true,
+ "triples_by_pattern": {
+  "(1,1,1)": 10035200,
+  "(1,2)": 548800,
+  "(3,)": 2800
+ },
+ "triples_sum": 10586800,
+ "C4003": 10586800,
+ "triples_partition_identity": true,
+ "reps_pattern_counts": {
+  "1,1,1": 65,
+  "2,1": 16,
+  "3": 5
+ },
+ "pattern_counts_expected": {
+  "1,1,1": 65,
+  "2,1": 16,
+  "3": 5
+ },
+ "pattern_counts_match": true,
+ "orbit_sizes_needed": {
+  "(1,1,1)": 154387.6923076923,
+  "(1,2)": 548800.0,
+  "(3,)": 560.0,
+  "all": 123102.32558139534
+ }
+}

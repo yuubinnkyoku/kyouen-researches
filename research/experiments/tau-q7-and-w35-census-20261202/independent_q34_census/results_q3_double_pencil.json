@@ -1,0 +1,72 @@
+{
+ "q": 3,
+ "census_sets": 360,
+ "collinear_pairs": 240,
+ "double_pencil_size": 22,
+ "sets_inside_each_double_pencil": 6,
+ "theorem_total_with_multiplicity": 1440,
+ "each_set_in_this_many_double_pencils": {
+  "4": 360
+ },
+ "all_sets_are_double_pencil_type": true,
+ "kqq_components_per_double_pencil": 3,
+ "component_shape": "q x K_{q,q}",
+ "size_checks": {
+  "(13, 22, 9, 9)": 240
+ },
+ "line_histograms": {
+  "n1=36,n2=4,n3=0,n4=0,n0=0": 360
+ },
+ "example_set": [
+  0,
+  1,
+  2,
+  5,
+  7,
+  9,
+  11,
+  12,
+  18,
+  27,
+  36
+ ],
+ "example_multisecants": [
+  [
+   [
+    0,
+    4,
+    5,
+    6
+   ],
+   2
+  ],
+  [
+   [
+    1,
+    4,
+    7,
+    10
+   ],
+   2
+  ],
+  [
+   [
+    2,
+    4,
+    8,
+    12
+   ],
+   2
+  ],
+  [
+   [
+    3,
+    4,
+    9,
+    11
+   ],
+   2
+  ]
+ ],
+ "elapsed_s": 0.555
+}

@@ -1,0 +1,840 @@
+{
+ "purpose": "1830z kit (this kit) vs 1845z kit (research/experiments/first-4q-band-120-152-1845z-20261217, K2597) field-by-field cross-check. Both sessions ran the same two-step method independently (separate scans, separate chunked enumerations) on overlapping targets 120..152.",
+ "their_kit": "research/experiments/first-4q-band-120-152-1845z-20261217",
+ "their_source_files": [
+  "outputs/witness9.json",
+  "README.md main table"
+ ],
+ "my_source_files": [
+  "outputs/results-10t.json",
+  "outputs/scan-12t.json",
+  "outputs/verify-4q.json"
+ ],
+ "their_witness9_sha256_of_local_copy": "ca67985b46bbd9dd3e919db08918b50153a5b1249937b9531d6c149f638e72df",
+ "checks": [
+  {
+   "q0": 120,
+   "first": {
+    "them": 293,
+    "me": 293,
+    "match": true
+   },
+   "minM": {
+    "them": 342529213,
+    "me": 342529213,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     0,
+     19729
+    ],
+    "me": [
+     0,
+     19729
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 389233441,
+    "me": 389233441,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 292,
+    "me": 292,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      127,
+      60
+     ],
+     [
+      -127,
+      60
+     ],
+     [
+      146,
+      240
+     ],
+     [
+      -146,
+      240
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      127,
+      60
+     ],
+     [
+      -127,
+      60
+     ],
+     [
+      146,
+      240
+     ],
+     [
+      -146,
+      240
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": true,
+    "me": true,
+    "match": true
+   }
+  },
+  {
+   "q0": 124,
+   "first": {
+    "them": 136,
+    "me": 136,
+    "match": true
+   },
+   "minM": {
+    "them": 76702925,
+    "me": 76702925,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     -3155,
+     8170
+    ],
+    "me": [
+     -3155,
+     8170
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 76702925,
+    "me": 76702925,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 135,
+    "me": 135,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      12,
+      6
+     ],
+     [
+      44,
+      53
+     ],
+     [
+      -72,
+      119
+     ],
+     [
+      -40,
+      135
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      12,
+      6
+     ],
+     [
+      44,
+      53
+     ],
+     [
+      -72,
+      119
+     ],
+     [
+      -40,
+      135
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": false,
+    "me": false,
+    "match": true
+   }
+  },
+  {
+   "q0": 128,
+   "first": {
+    "them": 168,
+    "me": 168,
+    "match": true
+   },
+   "minM": {
+    "them": 121355285,
+    "me": 121355285,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     -3401,
+     10478
+    ],
+    "me": [
+     -3401,
+     10478
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 121355285,
+    "me": 121355285,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 167,
+    "me": 167,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      30,
+      17
+     ],
+     [
+      -108,
+      54
+     ],
+     [
+      34,
+      143
+     ],
+     [
+      -14,
+      167
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      30,
+      17
+     ],
+     [
+      -108,
+      54
+     ],
+     [
+      34,
+      143
+     ],
+     [
+      -14,
+      167
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": false,
+    "me": false,
+    "match": true
+   }
+  },
+  {
+   "q0": 132,
+   "first": {
+    "them": 231,
+    "me": 231,
+    "match": true
+   },
+   "minM": {
+    "them": 250588925,
+    "me": 250588925,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     -4603,
+     15146
+    ],
+    "me": [
+     -4603,
+     15146
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 250588925,
+    "me": 250588925,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 230,
+    "me": 230,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      36,
+      18
+     ],
+     [
+      -152,
+      89
+     ],
+     [
+      56,
+      193
+     ],
+     [
+      -68,
+      230
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      36,
+      18
+     ],
+     [
+      -152,
+      89
+     ],
+     [
+      56,
+      193
+     ],
+     [
+      -68,
+      230
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": false,
+    "me": false,
+    "match": true
+   }
+  },
+  {
+   "q0": 136,
+   "first": {
+    "them": 164,
+    "me": 164,
+    "match": true
+   },
+   "minM": {
+    "them": 124002245,
+    "me": 124002245,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     -1441,
+     11042
+    ],
+    "me": [
+     -1441,
+     11042
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 124002245,
+    "me": 124002245,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 163,
+    "me": 163,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      48,
+      24
+     ],
+     [
+      -92,
+      90
+     ],
+     [
+      -74,
+      133
+     ],
+     [
+      -14,
+      163
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      48,
+      24
+     ],
+     [
+      -92,
+      90
+     ],
+     [
+      -74,
+      133
+     ],
+     [
+      -14,
+      163
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": false,
+    "me": false,
+    "match": true
+   }
+  },
+  {
+   "q0": 140,
+   "first": {
+    "them": 281,
+    "me": 281,
+    "match": true
+   },
+   "minM": {
+    "them": 398005309,
+    "me": 398005309,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     -53,
+     19950
+    ],
+    "me": [
+     -53,
+     19950
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 398005309,
+    "me": 398005309,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 280,
+    "me": 280,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      -140,
+      114
+     ],
+     [
+      140,
+      118
+     ],
+     [
+      140,
+      167
+     ],
+     [
+      -140,
+      171
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      -140,
+      114
+     ],
+     [
+      140,
+      118
+     ],
+     [
+      140,
+      167
+     ],
+     [
+      -140,
+      171
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": false,
+    "me": false,
+    "match": true
+   }
+  },
+  {
+   "q0": 144,
+   "first": {
+    "them": 226,
+    "me": 226,
+    "match": true
+   },
+   "minM": {
+    "them": 267800065,
+    "me": 267800065,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     -2529,
+     16168
+    ],
+    "me": [
+     -2529,
+     16168
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 267800065,
+    "me": 267800065,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 225,
+    "me": 225,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      80,
+      54
+     ],
+     [
+      96,
+      108
+     ],
+     [
+      -64,
+      216
+     ],
+     [
+      -32,
+      225
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      80,
+      54
+     ],
+     [
+      96,
+      108
+     ],
+     [
+      -64,
+      216
+     ],
+     [
+      -32,
+      225
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": false,
+    "me": false,
+    "match": true
+   }
+  },
+  {
+   "q0": 148,
+   "first": {
+    "them": 142,
+    "me": 142,
+    "match": true
+   },
+   "minM": {
+    "them": 110395025,
+    "me": 110395025,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     -3992,
+     9719
+    ],
+    "me": [
+     -3992,
+     9719
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 110395025,
+    "me": 110395025,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 141,
+    "me": 141,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      29,
+      22
+     ],
+     [
+      -97,
+      54
+     ],
+     [
+      44,
+      64
+     ],
+     [
+      21,
+      118
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      29,
+      22
+     ],
+     [
+      -97,
+      54
+     ],
+     [
+      44,
+      64
+     ],
+     [
+      21,
+      118
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": false,
+    "me": false,
+    "match": true
+   }
+  },
+  {
+   "q0": 152,
+   "first": {
+    "them": 176,
+    "me": 176,
+    "match": true
+   },
+   "minM": {
+    "them": 182119925,
+    "me": 182119925,
+    "match": true
+   },
+   "witness_g": {
+    "them": [
+     -2455,
+     13270
+    ],
+    "me": [
+     -2455,
+     13270
+    ],
+    "match": true
+   },
+   "witness_M": {
+    "them": 182119925,
+    "me": 182119925,
+    "match": true
+   },
+   "nPoints": {
+    "them": 5,
+    "me": 5,
+    "match": true
+   },
+   "span": {
+    "them": 175,
+    "me": 175,
+    "match": true
+   },
+   "subset": {
+    "them": [
+     [
+      0,
+      0
+     ],
+     [
+      -58,
+      9
+     ],
+     [
+      44,
+      22
+     ],
+     [
+      -78,
+      151
+     ],
+     [
+      -30,
+      175
+     ]
+    ],
+    "me": [
+     [
+      0,
+      0
+     ],
+     [
+      -58,
+      9
+     ],
+     [
+      44,
+      22
+     ],
+     [
+      -78,
+      151
+     ],
+     [
+      -30,
+      175
+     ]
+    ],
+    "match": true
+   },
+   "loophole": {
+    "them": false,
+    "me": false,
+    "match": true
+   }
+  }
+ ],
+ "summary": {
+  "fields_all_match": true,
+  "n_targets": 9,
+  "note": "first/minM 'them' values transcribed from the 1845z kit README main table; witness fields compared directly against their outputs/witness9.json"
+ }
+}

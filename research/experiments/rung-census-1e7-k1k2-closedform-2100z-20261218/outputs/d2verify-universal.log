@@ -1,0 +1,39 @@
+# d2verify-universal.log — D2 全称機械証明 (2026-12-18 高速レーン 2240z)
+# 定理 D2: k=2 (m = p^2 u, p = A^2+B^2 prime, t = A/B > 1) の D = min(delta1, delta2)
+#   delta1 = max(x1-h1, x2-h2) + max(M, x1+h1, x2+h2)
+#   delta2 = 2*max(M, x2+h2)
+# 方法: すべての原子多項式 (coord_p - coord_q - X, 90 unordered pairs x 2 axes x 8 X-variants)
+#   の厳密 Sturm 根分離 + セル完全列挙 (sign-constant cells) + 有理サンプル +
+#   有理根の厳密評価。境界 1+sqrt2 は gcd による根同一判定で分離。
+# 補題 L1 (解析証明・係数恒等式は機械検証):
+#   Rminus (1 < t < 1+sqrt2): delta - M = -2(t^2-1)(t^2-2t-1) > 0
+#   Rplus  (t > 1+sqrt2):     delta - M =  4t(t^2-2t-1)     > 0
+# 実行: python3 d2verify.py (両領域) / python3 d2xcheck.py 5000 (交差検証)
+
+L1 factorization checks (machine-verified coefficient identities):
+   {'Rminus': True, 'Rplus': True}
+[Rminus] unique atom polys: 183
+[Rminus] hi_eff (Cauchy) = 11
+    raw: 87 irrational intervals, 1 rational roots
+    clustered at iter 3: 65 zones, 1 rational roots
+    boundary zone (root = 1+sqrt2) dropped: (2.413574219,2.415039062)
+[Rminus] check points: 31 (30 samples + 1 rational roots)
+== Rminus: ok=True meta={'points': 31, 'zones': 28, 'rat_roots': 1, 'subsets': 7812} elapsed=0.7s
+[Rplus] unique atom polys: 183
+[Rplus] hi_eff (Cauchy) = 11
+    raw: 83 irrational intervals, 1 rational roots
+    clustered at iter 3: 64 zones, 1 rational roots
+    boundary zone (root = 1+sqrt2) dropped: (2.413574219,2.415039062)
+[Rplus] check points: 34 (34 samples + 0 rational roots)
+== Rplus: ok=True meta={'points': 34, 'zones': 32, 'rat_roots': 0, 'subsets': 8568} elapsed=1.5s
+
+=== d2xcheck.py 5000 (整数 brute 交差検証・repo k2dverify.py と同じ公式の独立評価) ===
+units (p<=5000): 329  unit-tests: 658 (x u in {1,3})
+coordinate identity failures: 0
+domination failures (252 subsets x units): 0
+witness failures: 0
+brute D == min(d1,d2) failures: 0
+
+=== k2dverify.py 5000 再実行 (出版ログ k2dverify-domination.log との比較) ===
+byte-identical to published outputs/k2dverify-domination.log: YES
+margin-0 tight types: 8  (Addendum 1 の「7型」は 8 型が正しい・残り 244 型は margin >= 8)

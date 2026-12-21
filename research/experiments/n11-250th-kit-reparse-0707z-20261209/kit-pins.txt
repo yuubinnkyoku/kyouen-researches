@@ -1,0 +1,26 @@
+# kit-pins for n11-250th-kit-reparse-0707z-20261209
+# Source kit: research/experiments/n11-r2773-third60m-battery-two-hundred-fiftieth-host/
+# (owner-published, commit 14756a6c). Every file below was re-fetched from
+# main (or, for third_impl.js, copied from the 14171 lane mount pinned
+# engine) and verified byte-exact in this session before verification ran.
+# git blob SHA1 (git hash-object) of each re-fetched copy:
+633c6e88d1dd3fd3152777db9701ce7610c92080  MANIFEST-sha256
+a25559867aad903e4a53d79091bc75e5098827ea  README.md
+15ae992936da9b5479ae43491b327b17684c0f74  verify-third60m-250th.py
+563db4a92c96d9fece8ae388efc9d73b049acae9  scripts/third60m_r2773.sh
+efb064f3e63b2452c1983b803c0cdb56a870e9fc  output/battery.log
+67fb9a9e6b6eda4f3576b5bea140f2420a14bb34  output/r2773.third.A.60000000
+ddd9ad2f8e29f51d6c1a3b3b11576e9885dbcaf3  output/r2773.third.A.60000000.err
+b8ae315e178e4404d3159109ee88541cee5fc266  output/r2773.third.B.60000000
+45c15728a9f174b7724b761391ef4f370a4c9c8f  output/r2773.third.B.60000000.err
+# engine copied from lane mount _n11-218th-class14171-lane/third/third_impl.js
+# (NOT re-fetched over the API), sha256 fleet pin:
+08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998  scripts/third_impl.js
+# verify runs (this re-parse), byte-identical pair:
+30ae4be9a739772318cd47f9e955bf9aed491e6284897dd339d652ef85a85cc9  output/verify-run1.txt
+30ae4be9a739772318cd47f9e955bf9aed491e6284897dd339d652ef85a85cc9  output/verify-run2.txt
+# Incident record (honest history): an earlier bulk-b64 staging copy of
+# MANIFEST-sha256 in this session had git blob a45501eae0cb3a26b320b6d0e40bc56f5ef3138f
+# (corrupted in transfer, detected by blob comparison, discarded and
+# replaced by a fresh API re-fetch before any verification ran). The
+# published kit on main was never wrong.

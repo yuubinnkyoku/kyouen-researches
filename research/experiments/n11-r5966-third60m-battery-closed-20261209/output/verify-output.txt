@@ -1,0 +1,18 @@
+V1 PASS: kit third_impl.js sha256 == fleet pin 08ea958ff59c3234...
+V2 PASS: A/B node-identical on fields 1-8,10- (wall 332.41/394.99 excluded)
+V3 PASS: third LOSS(2) @ 33050533 @ 60M cap, clean, key 1152921504606847008:68753031170, legal 97, quads=95670
+V4 PASS: r5966 worklist facts match (key/legal/serving_class 14170)
+V4 PASS: key unique in the pinned worklist (no dup partner)
+V4 PASS: kit input csv row agrees
+V5 PASS: lane r5966.done = 2 27783895 30000000 (gate LOSS(2) @27,783,895 @30M)
+V5 PASS: gate 30M 4/4 node-exact LOSS(2) @27,783,895 re-derived from lane raws
+V5 PASS: two-impl agreement: gate LOSS(2) == third LOSS(2) (third nodes 33050533)
+V5 PASS: in-lane escalation verified: gate 15M 4/4 INDET -> 30M LOSS(2); third A runlimit:cap at 15M (7,586,913) and 30M (15,147,662); resolved decisively only at the battery's 60M
+V6 PASS: 2 START generations (gen-1 staging 12:22:41Z pid 3428 dead-with-zero-raws, disclosed in prereg; gen-2 reclaim relaunch)
+V6 PASS: gen-1 START line byte-form as disclosed (staging session, prereg-unpublished launch)
+V6 PASS: gen-2 START 12:43:18Z strictly AFTER prereg push 8d70d221 2026-12-09T12:42:14Z (GitHub record)
+V6 PASS: exactly 1 'A done' and 1 'B done' line (gen-1 produced zero raws)
+V6 PASS: pair node-identical summary line present
+V6 PASS: ALL_COMPLETE present (clean termination)
+V7 PASS: 10 MANIFEST pins verified byte-exact
+VERIFY_R5966_OK=17 VERIFY_R5966_BAD=0

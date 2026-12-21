@@ -1,0 +1,22 @@
+# 2-copy juxtaposition of the 21-point core: exhaustive search over the transform family
+# copy2 = (dx + x, eps*z + c), dx in [9, a-9], eps in {+1,-1}, c in valid range; search2b adds x-flip
+# sum-prefilter is exact (equal vertical pair-sums => concyclic, so non-disjoint sum sets are certainly invalid);
+# all sum-disjoint candidates checked exhaustively (mixed 2+2 quads: cross-product collinearity + BigInt 4x4 determinant)
+# run: 2026-12-12 ~07:05Z
+a=29: tried(sumDisjoint)=12 valid=0
+a=30: tried(sumDisjoint)=39 valid=0
+a=31: tried(sumDisjoint)=70 valid=0
+a=32: tried(sumDisjoint)=105 valid=0
+a=33: tried(sumDisjoint)=144 valid=0
+a=34: tried(sumDisjoint)=187 valid=0
+a=35: tried(sumDisjoint)=234 valid=0
+a=36: tried(sumDisjoint)=285 valid=0
+a=37: tried(sumDisjoint)=340 valid=0
+a=38: tried(sumDisjoint)=399 valid=0
+a=39: tried(sumDisjoint)=462 valid=0
+a=40: tried(sumDisjoint)=529 valid=0
+# with x-flip (search2b.js):
+a=29: tried(sumDisjoint)=24 valid=0
+a=32: tried(sumDisjoint)=210 valid=0
+a=36: tried(sumDisjoint)=570 valid=0
+a=40: tried(sumDisjoint)=1058 valid=0

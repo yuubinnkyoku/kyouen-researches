@@ -1,0 +1,8 @@
+rows_total=55 measured=55 pending=0
+win=6 loss=48 indef=1
+win_rows=[2010, 2025, 2026, 2045, 2050, 2054]
+indef_rows=[2023]
+pending_rows=[]
+two_impl_measured=53 agree=53
+dupkey cross-check: intra 0; cross vs rows 1..2000 = 3 (r2040 = r945 [class-23482 lane: gate 2 @9116305, third 2 @10574340, expected exact reproduction]; r2010 = r24 and r2050 = r55 [both UNMEASURED, first measurements, no anchor]; string-compared, machine-checked at prep 2026-12-07 ~18:2xZ by awk and python independent derivations; re-checkable via the awk one-liner in the lane README)
+BAD=0

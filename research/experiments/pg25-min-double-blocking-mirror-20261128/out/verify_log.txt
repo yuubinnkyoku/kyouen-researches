@@ -1,0 +1,16 @@
+building PGL(3,5)...
+PASS G0 PGL(3,5) order = 372000 (fail-closed assert)
+PASS V1 calibration 13 reps (popcount, line_hist, safe, maximal, stab order, orbit size) vs published orbits25s4.json
+PASS V2 all 13 complement reps are 2-blocking and minimal (per-point removal check)
+PASS V3a 13 mirror complements lie in 13 distinct PGL(3,5) orbits (canonical forms)
+PASS V3b mirror census 15:595,975 / 16:604,500 / 17:372,000 / 18:15,500 (total 1,587,975 = K1370)
+PASS V4a q=5: 3,875 triangle side-unions, all distinct, all minDB, single orbit = mirror of 16-5
+PASS V4b q=5: 3,100 conic exterior sets (15 pts each), all minDB, in mirror(16-2) orbit; conic count 3,100 = 372,000/120
+PASS V4c q=3: all 234 triangle unions are distinct minDB of size 3q=9
+PASS V4c q=7: all 26068 triangle unions are distinct minDB of size 3q=21
+PASS V4d q=3: all 234 conic (4-arc) exterior sets are NOT 2-blocking (as predicted)
+PASS V4d q=7: 200 sampled conics: exterior sets (28 pts) are 2-blocking, NOT minimal (all 28 removals keep blocking, no 2-point line); line profile tangent 7 / secant 3 / exterior-line 4 exterior points; line types 8/28/21
+PASS V5a 16-0/16-1/15-0 mirrors decompose as C ∪ ℓ0 (|C|=9/9/10 affine blocking, no full affine line for |C|=9)
+PASS V5b 16-3/16-4 mirrors decompose as {v} ∪ (two 0-secant lines) ∪ {excluded 4 points}
+PASS V5c pencil-anchored mirrors (15-1/15-3/15-4: profile 1,1,1,4,4,4; 15-2: 2,2,2,2,3,4; 14: 2,2,2,2,2,4) decompose as {v} ∪ excluded points
+PASS V6 duality equivalence (safe<->2-blocking complement, maximal<->minimal) on 20000 random subsets (both directions)

@@ -1,0 +1,35 @@
+{
+ "rows": [
+  {
+   "N": 7,
+   "K": 13,
+   "orbits": 244,
+   "orbits_with_universal_guard": 0,
+   "orbits_with_no_tau1_point": 71,
+   "points_with_tau1": 298,
+   "points_total": 8784,
+   "guard_set_size_hist": {
+    "1": 210,
+    "3": 88
+   },
+   "best_guard_coverage_permille_hist": {
+    "27": 141,
+    "55": 32
+   }
+  }
+ ],
+ "rho_ge2_orbits_examined": 71,
+ "hard_points_without_disjoint_pair": {
+  "no_disjoint_pair": {
+   "family_sizes": {
+    "4": 3,
+    "3": 21
+   },
+   "union_sizes": {
+    "7": 3,
+    "6": 21
+   }
+  },
+  "with_disjoint_pair": 2532
+ }
+}

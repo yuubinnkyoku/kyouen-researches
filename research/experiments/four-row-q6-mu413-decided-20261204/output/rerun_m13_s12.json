@@ -1,0 +1,61 @@
+{
+ "summary": "mu413-profile-sweep",
+ "m": 13,
+ "sigma": 12,
+ "perms": 1,
+ "total": {
+  "pairs": 81796,
+  "quickfail": 75438,
+  "searched": 6358,
+  "unknown": 0,
+  "witnesses": 0
+ },
+ "arrangements": [
+  {
+   "perm": 0,
+   "profile": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    3,
+    3
+   ],
+   "completion": [
+    0,
+    1
+   ],
+   "fixSizes": [
+    3,
+    3
+   ],
+   "pairs": 81796,
+   "quickfail": 75438,
+   "searched": 6358,
+   "eliminated": 6358,
+   "unknown": 0,
+   "witnesses": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 4,
+    "sum": 13761
+   },
+   "first_witness": null
+  }
+ ],
+ "ms": 625
+}

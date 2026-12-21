@@ -1,0 +1,6 @@
++ node scripts/scan4q.js --b 665082925 --mlo 400000001 --mhi 665082925 --targets 160,168,176 --corn corn-4e8.bin --json outputs/slab-3t-665082925-r2.json
++ node scripts/scan4q.js --b 400000000 --targets 168,176,78,82 --corn corn-4e8.bin --json outputs/scan-4t-4e8-r2.json
++ node scripts/scan4q.js --b 665082925 --mlo 400000001 --mhi 665082924 --targets 160,168,176 --corn corn-4e8.bin --json outputs/mut-a-mhi-offby1.json
++ node scripts/scan4q.js --b 665082925 --mlo 400000001 --mhi 665082925 --minprod 73 --targets 160,168,176 --corn corn-4e8.bin --json outputs/mut-b-minprod73.json
++ echo BATTERY_DONE
+BATTERY_DONE

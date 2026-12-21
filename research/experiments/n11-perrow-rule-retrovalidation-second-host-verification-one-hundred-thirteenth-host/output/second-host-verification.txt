@@ -1,0 +1,35 @@
+[0] input integrity: 8/8 git blob sha1 checks exact at current HEAD
+[1] unchanged re-execution x2: both byte-identical to the published output
+    (md5 556e6f6311591b0fcb0c1bf4df4fa329, exit 0 both times)
+[2] sixth structural variant (manual parse, centered-sum OLS, algebraic-deletion
+    LOO envelope, squared-difference band test): full fit 1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192
+    published output regex-parsed: [1]/[2] fit lines, drift line, all 9 per-row
+    lines field-by-field, the 9/9 summary, the total-rule line (actual 47031503, point_h 46.98M, envelope [45.93M, 48.03M], falsification [44.88M, 49.08M]) and the
+    reference band all match under the same print convention (string equality)
+[3] new layers: (a) full-fit replay (in-sample for the fit, noted honestly):
+    9/9 INSIDE, worst |rel| 0.0110 = 58% of env; total point 47.00M, band [45.96M, 48.04M] -> actual 47.03M INSIDE
+    (b) Theil-Sen history refit (median of 253 pairwise slopes): OLS-free fit 1.1272 -0.01686; 9/9 INSIDE, worst |rel| 0.0113 = 59% of envelope_h; total point 46.99M -> actual INSIDE
+    (c) envelope_h jackknife (23 leave-one-history-out refits): env_h range [0.0143, 0.0203] around env_h 0.0192; row-verdict flips 0/23, total-verdict flips 0/23 - both registered rules are stable under every history deletion
+[4] control A re-fired: +20% gate tamper on r520 -> per-row OUT; total 48.84M outside the envelope band, still inside the falsification band
+    control B re-fired: 5% gate tamper on history r492 moves the refit to OLS 1.1883 -0.02070 env 0.0472 - the instrument reads the history bytes
+    control C re-fired: x1.5 third tamper on r522 (under cap) -> per-row OUT; total point moves to 49.06M, actual 47.03M outside the envelope band
+
+FAILURES: 0
+
+Second-host verification of the 112th kit 5 stands: unchanged re-execution
+byte-identical, every published number reproduced by a sixth structural variant
+under exact print-convention string equality, and three new robustness layers
+(full-fit replay, Theil-Sen estimator, envelope_h jackknife) leave both
+registered rules' retro verdicts (9/9 INSIDE, total INSIDE, not falsified)
+intact under every perturbation of the estimator and the history.
+
+Retrospective validation of the RULES only; no measurement was made and no
+verdict is consumed. 9 rows is a small sample; this shows out-of-sample
+credibility on the one published wave-to-wave test, not immunity to misfire.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.

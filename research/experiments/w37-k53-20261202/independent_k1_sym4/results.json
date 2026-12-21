@@ -1,0 +1,94 @@
+{
+ "3": {
+  "n": 18,
+  "edges": 48,
+  "degrees": [
+   5,
+   8
+  ],
+  "omega_Hp": 3,
+  "level_bound_alpha": 16,
+  "greedy_clique_cover_Hp": 8,
+  "greedy_clique_cover_M": 6,
+  "min_possible_clique_cover_M": 4,
+  "v0": 6,
+  "rest": 12
+ },
+ "5": {
+  "n": 100,
+  "edges": 960,
+  "degrees": [
+   19,
+   24
+  ],
+  "omega_Hp": 5,
+  "level_bound_alpha": 32,
+  "greedy_clique_cover_Hp": 26,
+  "greedy_clique_cover_M": 27,
+  "min_possible_clique_cover_M": 16,
+  "v0": 20,
+  "rest": 80
+ },
+ "7": {
+  "n": 294,
+  "edges": 6048,
+  "degrees": [
+   41,
+   48
+  ],
+  "omega_Hp": 7,
+  "level_bound_alpha": 48,
+  "greedy_clique_cover_Hp": 63,
+  "greedy_clique_cover_M": 57,
+  "min_possible_clique_cover_M": 36,
+  "v0": 42,
+  "rest": 252
+ },
+ "calibration": {
+  "3": {
+   "alpha_full": 5,
+   "nodes_full": 29,
+   "alpha_M": 4,
+   "nodes_M": 10,
+   "alpha_from_reduction": 5,
+   "agree": true
+  },
+  "5": {
+   "alpha_full": 16,
+   "nodes_full": 351425,
+   "alpha_M": 15,
+   "nodes_M": 47890,
+   "alpha_from_reduction": 16,
+   "agree": true
+  }
+ },
+ "q7_branches": {
+  "graph": "Gc_q7_252.txt",
+  "target": 31,
+  "orbits": 66,
+  "branches": 66,
+  "nodes": 2381316096,
+  "wall_seconds": 361.57279539108276,
+  "seconds_cap": 40.0,
+  "found_31": false,
+  "incomplete": 66,
+  "threads": 8,
+  "closed": false,
+  "max_branch_best": 30
+ },
+ "q7_witness": {
+  "size": 31,
+  "Hp_independence_violations": 0,
+  "board_lines": 400,
+  "chart_pairwise_collinear": 0,
+  "quoted_embedding_isomorphism_violations": 0,
+  "P_extra_point": {
+   "t": 0,
+   "u": [
+    0,
+    0
+   ],
+   "note": "adding the chart point (0,(0,0)) gives 32 pairwise non-collinear points (alpha(H) >= 32)"
+  }
+ }
+}

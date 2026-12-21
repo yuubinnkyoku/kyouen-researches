@@ -1,0 +1,111 @@
+=== n11 130th host kit 2 audit log (audit-only) ===
+Date: 2026-12-05. Host: 130th long-term-lane execution, second kit
+of the session (renumbered from 129th after a host-number
+collision with a parallel lane's commit 92db738d; the session's
+first kit was published as c5d78185). Audit-only (no compiler
+toolchain, no git binary, direct network 403, python3 only,
+GitHub via the connector API). No measurements; everything below
+is machine-verified arithmetic on published bytes only, plus one
+host-side live re-collection embedded before any kit run.
+
+--- Section A: scope and method ---
+Seventh-host verification of the 126th host kit 2 (commit
+648ee2b1, the 126th host's sixth-host verification of the 124th
+kit 3, the 114th closeout window pagination re-audit chain). The
+126th kit 2 script had never been re-executed on a second host.
+All 31 pins were verified git-blob-sha1-exact before any check
+ran. All data is embedded in the kit script; no network is used
+at run time.
+
+--- Section B: mirror construction provenance ---
+The 31-file mirror = the 126th kit 2's five published files plus
+its 26 embedded pins (the 124th kit 3's five, the 121st kit 3's
+five, the 120th kit 2's five, the 119th kit 2's five, the 118th
+kit 2's five, and the 114th closeout output). The pin closure was
+extracted by fetching the 126th kit 2 script and reading its PINS
+constant (regex on the published bytes, then re-read via
+importlib module load for the kit itself), no transcription. All
+31 files were fetched fresh via get_file_contents and verified
+blob-exact before kit generation. The full pin list is published
+in the kit script.
+
+--- Section C: 126th kit 2 standalone re-executions on this host ---
+Two standalone runs of the 126th kit 2 script from the repo root
+were observed before the mid-session environment reset (both
+rc=0 with FAILURES: 0, byte-identical to the published output md5
+f36c79cac33adc8108ed11a71f3feb36, 51 lines, run 2 timed at
+~3.8 s); those artifacts were lost in the reset and are session
+history only. Post-reset, the kit's embedded x2 re-execution
+(layer [2]) re-established the same result twice more inside
+each kit run: both embedded runs exit 0, FAILURES: 0, and are
+byte-identical to the published output.
+
+--- Section D: seventh live re-collection ---
+The 11 window commits were re-collected pagination-aware at the
+130th-host verification HEAD (main, 2026-12-05, 2ed841da at
+collection time) using the chain's procedure (get_commit
+detail="stats", page 1, 2, ..., stopping at a page with fewer
+than 30 files): ea86bc9d pages [30, 5], ten single-page controls
+([11], [1], [1], [6], [5], [5], [5], [5], [5], [5]). All 11
+entries match the 126th kit 2's embedded RECOL6 exactly (page
+sizes, stats.additions, complete file lists: 5183, 1240, 8996,
+8487, 402, 959, 870, 811, 851, 833, 1419), and the raw-null set
+is identical (1 markdown entry:
+research/knowledge/items/K1656-four-row-q8-mu-values.md in
+ea86bc9d, null -> 0 per the chain's disclosed convention). The
+collection was embedded as RECOL7 in the kit script before any
+kit run; the kit compares it machine-checked against the pinned
+126th kit 2's RECOL6, which in turn matches the 124th kit 3's
+RECOL5 11/11 (embedded-chain consistency, no transcription).
+
+--- Section E: kit runs ---
+The kit script was run twice on this host: both runs exit 0 with
+FAILURES: 0 and are byte-identical (md5
+17df052adc8bcf459ebd46474738a428, 62 lines), at ~8.0 s wall each
+(8017 ms and 7964 ms). The x2 re-execution of the 126th kit 2
+script is embedded: the whole cascade costs ~4 s per embedded run
+on this profile, far inside the 300 s bash cap.
+
+--- Section F: incidents (disclosed) ---
+- Mid-session execution-environment reset: after the first
+  mirror build, the first kit generation (pre-RECOL7 variant) and
+  its first successful run (rc=0, FAILURES: 0), the upgraded
+  sandbox was reset and the session work directory was wiped. The
+  mirror was rebuilt from scratch via 31 fresh get_file_contents
+  fetches (all blob-exact), and the regenerated pre-RECOL7 kit
+  script was byte-identical to the pre-reset generation (md5
+  e8a50fdc1222a91db94c277499415ea2 on both sides). All kit runs
+  reported here were executed post-reset.
+- One get_commit call in the live re-collection used a mistyped
+  sha (58451b11d8b0... instead of 58451b11d8f0...) and failed
+  with "No commit found"; the exact sha list was re-extracted
+  from the pinned 126th kit 2 module and the collection
+  completed 11/11. No other API failures occurred.
+- No kit FAILURES were observed at any point.
+
+--- Provenance ---
+The 126th kit 2's five published files recount exactly (script
+md5 33d93a4a50566dd8f76e295745802ac8 / 385 lines, output md5
+f36c79cac33adc8108ed11a71f3feb36 / 51 lines, README md5
+3b485aed6635b7846178f2c753e5f8b9 / 109 lines, audit-logs md5
+c9b659e2f486eb2162be66d9385d7d5d / 99 lines, session log md5
+202f50477ded17b8e2a2e2520cb71465 / 74 lines); its embedded
+claims recount exactly (26 pins, each also a 130th-host pin with
+the same sha; the 124th kit 3's published script md5
+25ed326222a247bb22d086f07ac36888 / 351 lines and output md5
+247be4a856047f1f3479bd44dd52d202 / 46 lines; 11 live entries
+with per-entry addsSum == stats.additions 11/11 over 84 paths; 1
+raw-null entry), all read from the pinned script module.
+
+FAILURES: 0 across all layers. Two consecutive kit runs
+byte-identical (deterministic; ~8.0 s per run; all data embedded,
+no network at run time).
+
+Script: connector-get-commit-pagination-audit-114th-window-seventh-host-verification-one-hundred-thirtieth-host.py / md5 348c4ebe692c31726e35382071854fab / Output: second-host-verification.txt (62 lines) / md5 17df052adc8bcf459ebd46474738a428
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

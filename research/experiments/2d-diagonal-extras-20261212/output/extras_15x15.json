@@ -1,0 +1,145 @@
+{
+ "a": 15,
+ "b": 15,
+ "T": 24,
+ "status": "SAT",
+ "method": "chain (15,15)@22 base + greedy extras (extras3, 200 orders, full incremental verification)",
+ "witness": [
+  0,
+  1,
+  5,
+  16,
+  17,
+  41,
+  42,
+  48,
+  50,
+  60,
+  78,
+  79,
+  83,
+  90,
+  99,
+  103,
+  109,
+  111,
+  115,
+  123,
+  156,
+  164,
+  194,
+  214
+ ],
+ "witnessXY": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   10,
+   6
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   14,
+   4
+  ]
+ ],
+ "ablibFullScan": {
+  "bad": 0,
+  "quads": 10626
+ },
+ "hashVerify": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "verified": true,
+ "hashVerifyFixed": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "hashVerifyBugNote": "the original hashVerify field used a broken canonical form (radius reduced with the center denominator, merging concentric circles; false positive at (29,29)); superseded by hashVerifyFixed"
+}

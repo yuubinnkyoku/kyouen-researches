@@ -1,0 +1,26 @@
+=== anneal (2,7,8) T=26 warm START 11:32:13 ===
+prog it=200000 viol=34 best=7 acc=30538/62565 t=1s
+prog it=600000 viol=13 best=6 acc=77623/187456 t=4s
+prog it=1000000 viol=6 best=5 acc=112355/312717 t=6s
+{"found":false,"iters":3000000,"seed":278101,"best":4,"wall_ms":20262}
+SEED1 (warm278_structure) done 11:32:33
+prog it=200000 viol=14 best=7 acc=30798/62367 t=1s
+prog it=800000 viol=7 best=4 acc=96752/249681 t=5s
+FLUSH REFUSED: not safeFull (violated=2)
+prog it=1600000 viol=2 best=2 acc=163940/499076 t=11s
+prog it=2400000 viol=2 best=2 acc=232423/746029 t=16s
+{"found":false,"iters":3000000,"seed":278102,"best":2,"wall_ms":20892}
+FLUSH REFUSED: not safeFull (violated=2)
+SEED2 (warm278_structure) done 11:32:55
+prog it=600000 viol=13 best=8 acc=86078/187509 t=3s
+prog it=1000000 viol=11 best=4 acc=130467/312360 t=6s
+prog it=1800000 viol=5 best=4 acc=198059/562779 t=12s
+FLUSH REFUSED: not safeFull (violated=3)
+prog it=3200000 viol=3 best=3 acc=296283/998043 t=22s
+prog it=3800000 viol=3 best=3 acc=337919/1184887 t=26s
+prog it=4200000 viol=3 best=3 acc=365438/1309225 t=29s
+prog it=4400000 viol=3 best=3 acc=379525/1371541 t=30s
+{"found":false,"iters":5000000,"seed":278103,"best":3,"wall_ms":34584}
+FLUSH REFUSED: not safeFull (violated=3)
+SEED3 (warm278_structure) done 11:33:30
+=== anneal (2,7,8) END 11:33:30 ===

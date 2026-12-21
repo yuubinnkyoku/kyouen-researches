@@ -1,0 +1,92 @@
+# w129 f=70..82 set-level predictions, w127 methodology (k=4..61, both sides)
+# universe rows (k,side,pat): 7421 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_4 = 6664
+#   dead_26 = 6010
+#   dead_27 = 1675
+#   dead_34 = 6002
+#   dead_36 = 7057
+#   dead_45 = 2223
+#   dead_55 = 674
+#   dead_68 = 6664
+#   dead_70 = 6366
+#   dead_71 = 0
+#   dead_72 = 7117
+#   dead_73 = 0
+#   dead_74 = 6002
+#   dead_75 = 1845
+#   dead_76 = 6664
+#   dead_77 = 300
+#   dead_78 = 6527
+#   dead_79 = 0
+#   dead_80 = 6953
+#   dead_81 = 1675
+#   dead_82 = 6002
+
+== pair f=34 vs f=74 [invariant] 2p-family clean (w129 NEW: 2p+1=75 composite, no f+1 block, no split at any k<=61)
+   |D_34|=6002  |D_74|=6002  |D_a∩D_b|=6002  only-34=0  only-74=0
+   SET-IDENTITY: YES (D_34 = D_74 as sets)
+   per-k-row count equality: ALL 116 ROWS EQUAL
+
+== pair f=34 vs f=82 [invariant] 2p-family delayed split (w129 NEW: 2p+1=83 prime but the b83 window needs k>=81, beyond the k<=61 universe)
+   |D_34|=6002  |D_82|=6002  |D_a∩D_b|=6002  only-34=0  only-82=0
+   SET-IDENTITY: YES (D_34 = D_82 as sets)
+   per-k-row count equality: ALL 116 ROWS EQUAL
+
+== pair f=27 vs f=81 [invariant] 3-power family (w129 NEW: gcd(27,n)=gcd(81,n) for all realizable unit-group orders at k<=61; slack depth 5 vs 4 differs only at the unrealizable 81-cylinder)
+   |D_27|=1675  |D_81|=1675  |D_a∩D_b|=1675  only-27=0  only-81=0
+   SET-IDENTITY: YES (D_27 = D_81 as sets)
+   per-k-row count equality: ALL 50 ROWS EQUAL
+
+== pair f=4 vs f=76 [invariant] identical realizable profile (w129 NEW: blocks {3,5}, flag mod 8, no conflicts, slack 19 unrealizable)
+   |D_4|=6664  |D_76|=6664  |D_a∩D_b|=6664  only-4=0  only-76=0
+   SET-IDENTITY: YES (D_4 = D_76 as sets)
+   per-k-row count equality: ALL 116 ROWS EQUAL
+
+== pair f=26 vs f=78 [contrast] f=78 = f=26 + b7-block + b79-unfiring (w129 NEW: only-78 expected from the b7 killer source)
+   |D_26|=6010  |D_78|=6527  |D_a∩D_b|=6010  only-26=0  only-78=517
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 10|gsplit:28vs32 10|npgl:23vs25 11|gsplit:28vs32 11|npgl:10vs14 13|gsplit:30vs32 13|npgl:18vs20 14|gsplit:32vs34 14|npgl:20vs22 15|gsplit:40vs44 15|npgl:16vs20 16|gsplit:52vs58 16|npgl:40vs44 18|gsplit:28vs34 18|npgl:24vs28 19|gsplit:28vs32 19|npgl:10vs14 20|gsplit:64vs68 20|npgl:28vs32 21|gsplit:64vs68 21|npgl:40vs44 22|gsplit:64vs68 22|npgl:40vs44 23|gsplit:40vs44 23|npgl:16vs20 26|gsplit:54vs60 26|npgl:45vs48 27|gsplit:54vs60 27|npgl:18vs24 28|gsplit:84vs92 28|npgl:36vs44 29|gsplit:54vs66 29|npgl:30vs42 30|gsplit:64vs68 30|npgl:40vs44 35|gsplit:128vs136 35|npgl:56vs64 36|gsplit:112vs124 36|npgl:48vs60 37|gsplit:84vs102 37|npgl:48vs66 38|gsplit:46vs50 38|npgl:28vs32 39|gsplit:36vs40 39|npgl:12vs16 42|gsplit:80vs88 42|npgl:64vs68 43|gsplit:40vs44 43|npgl:16vs20 44|gsplit:88vs92 44|npgl:40vs44 45|gsplit:128vs136 45|npgl:80vs88 46|gsplit:92vs100 46|npgl:56vs64 47|gsplit:56vs64 47|npgl:20vs28 49|gsplit:82vs88 49|npgl:68vs72 50|gsplit:114vs126 50|npgl:96vs104 51|gsplit:81vs90 51|npgl:27vs36 52|gsplit:126vs132 52|npgl:54vs60 54|gsplit:60vs64 54|npgl:36vs40 55|gsplit:120vs128 55|npgl:48vs56 56|gsplit:240vs272 56|npgl:168vs184 57|gsplit:160vs176 57|npgl:128vs136 58|gsplit:72vs84 58|npgl:60vs66 7|gsplit:20vs22 7|npgl:8vs10 8|gsplit:20vs22 8|npgl:14vs15 9|gsplit:24vs30 9|npgl:20vs23
+   only-f78 by k: k=7:4 k=8:3 k=9:9 k=10:6 k=11:8 k=13:4 k=14:4 k=15:8 k=16:10 k=18:10 k=19:8 k=20:8 k=21:8 k=22:8 k=23:8 k=26:9 k=27:12 k=28:16 k=29:24 k=30:8 k=35:16 k=36:24 k=37:36 k=38:8 k=39:8 k=42:12 k=43:8 k=44:8 k=45:16 k=46:16 k=47:16 k=49:10 k=50:20 k=51:18 k=52:12 k=54:8 k=55:16 k=56:48 k=57:24 k=58:18
+   only-f78 by k,side: 7 npgl:2 7 gsplit:2 8 npgl:1 8 gsplit:2 9 npgl:3 9 gsplit:6 10 npgl:2 10 gsplit:4 11 npgl:4 11 gsplit:4 13 npgl:2 13 gsplit:2 14 npgl:2 14 gsplit:2 15 npgl:4 15 gsplit:4 16 npgl:4 16 gsplit:6 18 npgl:4 18 gsplit:6 19 npgl:4 19 gsplit:4 20 npgl:4 20 gsplit:4 21 npgl:4 21 gsplit:4 22 npgl:4 22 gsplit:4 23 npgl:4 23 gsplit:4 26 npgl:3 26 gsplit:6 27 npgl:6 27 gsplit:6 28 npgl:8 28 gsplit:8 29 npgl:12 29 gsplit:12 30 npgl:4 30 gsplit:4 35 npgl:8 35 gsplit:8 36 npgl:12 36 gsplit:12 37 npgl:18 37 gsplit:18 38 npgl:4 38 gsplit:4 39 npgl:4 39 gsplit:4 42 npgl:4 42 gsplit:8 43 npgl:4 43 gsplit:4 44 npgl:4 44 gsplit:4 45 npgl:8 45 gsplit:8 46 npgl:8 46 gsplit:8 47 npgl:8 47 gsplit:8 49 npgl:4 49 gsplit:6 50 npgl:8 50 gsplit:12 51 npgl:9 51 gsplit:9 52 npgl:6 52 gsplit:6 54 npgl:4 54 gsplit:4 55 npgl:8 55 gsplit:8 56 npgl:16 56 gsplit:32 57 npgl:8 57 gsplit:16 58 npgl:6 58 gsplit:12
+   only-f78 sample keys (<=20): 7|npgl|10100 ; 7|npgl|11100 ; 7|gsplit|110100 ; 7|gsplit|111100 ; 8|npgl|1110100 ; 8|gsplit|111100000 ; 8|gsplit|111101000 ; 9|npgl|1101000 ; 9|npgl|1101100 ; 9|npgl|1111000 ; 9|gsplit|11100000 ; 9|gsplit|11100100 ; 9|gsplit|11101000 ; 9|gsplit|11101100 ; 9|gsplit|11110000 ; 9|gsplit|11111000 ; 10|npgl|11010022 ; 10|npgl|11110100 ; 10|gsplit|1110100010 ; 10|gsplit|1111001000
+
+== pair f=45 vs f=75 [contrast] slack-depth swap 3:3/5:2 vs 3:2/5:3 (w129 NEW)
+   |D_45|=2223  |D_75|=1845  |D_a∩D_b|=1845  only-45=378  only-75=0
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 19|gsplit:20vs12 19|npgl:10vs6 27|gsplit:56vs40 27|npgl:28vs20 28|gsplit:64vs48 28|npgl:32vs24 29|gsplit:36vs18 29|npgl:24vs12 38|gsplit:30vs18 38|npgl:20vs12 54|gsplit:48vs24 54|npgl:32vs16 55|gsplit:96vs72 55|npgl:48vs36 56|gsplit:192vs144 56|npgl:128vs96 57|gsplit:64vs0 57|npgl:48vs0
+   only-f45 by k: k=19:12 k=27:24 k=28:24 k=29:30 k=38:20 k=54:40 k=55:36 k=56:80 k=57:112
+   only-f45 by k,side: 19 npgl:4 19 gsplit:8 27 npgl:8 27 gsplit:16 28 npgl:8 28 gsplit:16 29 npgl:12 29 gsplit:18 38 npgl:8 38 gsplit:12 54 npgl:16 54 gsplit:24 55 npgl:12 55 gsplit:24 56 npgl:32 56 gsplit:48 57 npgl:48 57 gsplit:64
+   only-f45 sample keys (<=20): 19|npgl|0000000 ; 19|npgl|0001000 ; 19|npgl|1110100 ; 19|npgl|1111100 ; 19|gsplit|10000000 ; 19|gsplit|00000000 ; 19|gsplit|00001000 ; 19|gsplit|01010000 ; 19|gsplit|11110100 ; 19|gsplit|10001000 ; 19|gsplit|01011000 ; 19|gsplit|11111100 ; 27|npgl|0000000220 ; 27|npgl|1010000000 ; 27|npgl|0100100220 ; 27|npgl|0001010220 ; 27|npgl|1110100000 ; 27|npgl|1011010000 ; 27|npgl|0101110220 ; 27|npgl|1111110000
+
+== pair f=36 vs f=72 [contrast] f=72 = f=36 blocks + C(17) collision (w129 NEW)
+   |D_36|=7057  |D_72|=7117  |D_a∩D_b|=7057  only-36=0  only-72=60
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 16|gsplit:62vs63 17|gsplit:54vs58 17|npgl:45vs46 18|gsplit:36vs38 32|gsplit:74vs76 32|npgl:60vs62 33|gsplit:60vs64 33|npgl:52vs56 34|gsplit:54vs64 34|npgl:48vs56 41|gsplit:93vs94 41|npgl:69vs70 48|gsplit:56vs60 49|gsplit:92vs96 50|gsplit:142vs146 51|gsplit:96vs100 51|npgl:42vs46
+   only-f72 by k: k=16:1 k=17:5 k=18:2 k=32:4 k=33:8 k=34:18 k=41:2 k=48:4 k=49:4 k=50:4 k=51:8
+   only-f72 by k,side: 16 gsplit:1 17 npgl:1 17 gsplit:4 18 gsplit:2 32 npgl:2 32 gsplit:2 33 npgl:4 33 gsplit:4 34 npgl:8 34 gsplit:10 41 npgl:1 41 gsplit:1 48 gsplit:4 49 gsplit:4 50 gsplit:4 51 npgl:4 51 gsplit:4
+   only-f72 sample keys (<=20): 16|gsplit|1111111100000 ; 17|npgl|11111100 ; 17|gsplit|111111000 ; 17|gsplit|111111100 ; 17|gsplit|111111010 ; 17|gsplit|111111001 ; 18|gsplit|11111100100000 ; 18|gsplit|11111101100000 ; 32|npgl|111111111000000 ; 32|npgl|111111111100000 ; 32|gsplit|11111111010000000 ; 32|gsplit|11111111011000000 ; 33|npgl|11101000000 ; 33|npgl|11111001000 ; 33|npgl|11101100000 ; 33|npgl|11111101000 ; 33|gsplit|111100000000 ; 33|gsplit|111110001000 ; 33|gsplit|111100100000 ; 33|gsplit|111110101000
+
+== pair f=4 vs f=68 [invariant] identical realizable profile (w129 NEW: f=68 = f=4 profile + slack 17 unrealizable; count equality 6208 observed at k<=57)
+   |D_4|=6664  |D_68|=6664  |D_a∩D_b|=6664  only-4=0  only-68=0
+   SET-IDENTITY: YES (D_4 = D_68 as sets)
+   per-k-row count equality: ALL 116 ROWS EQUAL
+
+== pair f=68 vs f=76 [invariant] identical realizable profile (w129 NEW: both are the f=4 profile + one unrealizable slack prime)
+   |D_68|=6664  |D_76|=6664  |D_a∩D_b|=6664  only-68=0  only-76=0
+   SET-IDENTITY: YES (D_68 = D_76 as sets)
+   per-k-row count equality: ALL 116 ROWS EQUAL
+
+== pair f=55 vs f=77 [contrast] conflicts {3,11,23}/slack {5,11} vs conflicts {3,23}/slack {7,11} (w129 NEW)
+   |D_55|=674  |D_77|=300  |D_a∩D_b|=138  only-55=536  only-77=162
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 11|gsplit:12vs0 11|npgl:6vs0 22|gsplit:24vs0 22|npgl:16vs0 25|gsplit:32vs0 25|npgl:24vs0 26|gsplit:24vs0 26|npgl:18vs0 27|gsplit:24vs0 27|npgl:12vs0 33|gsplit:24vs0 33|npgl:20vs0 44|gsplit:32vs0 44|npgl:16vs0 49|gsplit:0vs40 49|npgl:0vs32 50|gsplit:60vs50 50|npgl:48vs40 52|gsplit:48vs0 52|npgl:24vs0 55|gsplit:48vs0 55|npgl:24vs0
+   only-f55 by k: k=11:18 k=22:40 k=25:56 k=26:42 k=27:36 k=33:44 k=44:48 k=50:72 k=51:36 k=52:72 k=55:72
+   only-f55 by k,side: 11 npgl:6 11 gsplit:12 22 npgl:16 22 gsplit:24 25 npgl:24 25 gsplit:32 26 npgl:18 26 gsplit:24 27 npgl:12 27 gsplit:24 33 npgl:20 33 gsplit:24 44 npgl:16 44 gsplit:32 50 npgl:32 50 gsplit:40 51 npgl:12 51 gsplit:24 52 npgl:24 52 gsplit:48 55 npgl:24 55 gsplit:48
+   only-f55 sample keys (<=20): 11|npgl|100000 ; 11|npgl|000000 ; 11|npgl|101000 ; 11|npgl|110100 ; 11|npgl|010100 ; 11|npgl|111100 ; 11|gsplit|0100000 ; 11|gsplit|1100000 ; 11|gsplit|1000000 ; 11|gsplit|0101000 ; 11|gsplit|0110000 ; 11|gsplit|1101000 ; 11|gsplit|1010100 ; 11|gsplit|0000000 ; 11|gsplit|1110100 ; 11|gsplit|0010000 ; 11|gsplit|0111000 ; 11|gsplit|1111100 ; 22|npgl|11000000000 ; 22|npgl|01000000000
+   only-f77 by k: k=49:72 k=50:54 k=51:36
+   only-f77 by k,side: 49 npgl:32 49 gsplit:40 50 npgl:24 50 gsplit:30 51 npgl:12 51 gsplit:24
+   only-f77 sample keys (<=20): 49|npgl|1110010000020 ; 49|npgl|0101000000000 ; 49|npgl|0100100000020 ; 49|npgl|1011000000000 ; 49|npgl|1010000000020 ; 49|npgl|0001000000000 ; 49|npgl|0000000000020 ; 49|npgl|1111010000000 ; 49|npgl|0101101000000 ; 49|npgl|0100000000020 ; 49|npgl|1111110100000 ; 49|npgl|0100101000020 ; 49|npgl|1110110100020 ; 49|npgl|0101100000000 ; 49|npgl|1111111101000 ; 49|npgl|0100100010020 ; 49|npgl|1110111101020 ; 49|npgl|0001000010000 ; 49|npgl|1110010010020 ; 49|npgl|1011000010000
+

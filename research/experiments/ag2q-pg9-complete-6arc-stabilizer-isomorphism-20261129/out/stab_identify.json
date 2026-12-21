@@ -1,0 +1,306 @@
+{
+ "all_pass": true,
+ "total": 14,
+ "failed": 0,
+ "checks": [
+  {
+   "check": "q9_arcs_through_frame",
+   "pass": true,
+   "detail": {
+    "found": 6,
+    "expected": 6
+   }
+  },
+  {
+   "check": "q9_calibration_published_list",
+   "pass": true,
+   "detail": {
+    "n": 6
+   }
+  },
+  {
+   "check": "q9_group_axioms",
+   "pass": true,
+   "detail": "closure/inverses/identity OK"
+  },
+  {
+   "check": "q9_stab_order_60",
+   "pass": true,
+   "detail": {
+    "perm_enum": 60,
+    "matrix_count": 60,
+    "orbit_stabilizer": "42456960 == 707616*60"
+   }
+  },
+  {
+   "check": "q9_order_census_A5",
+   "pass": true,
+   "detail": {
+    "census": {
+     "1": 1,
+     "2": 15,
+     "3": 20,
+     "5": 24
+    },
+    "predicted": {
+     "1": 1,
+     "2": 15,
+     "3": 20,
+     "5": 24
+    },
+    "transitive": true,
+    "point_stab_order": 10,
+    "point_stab_involutions": 5
+   }
+  },
+  {
+   "check": "q9_point_stab_D5",
+   "pass": true,
+   "detail": {
+    "order": 10,
+    "involutions": 5,
+    "note": "order 10, 5 involutions -> dihedral D5 (nonabelian); C10 would be abelian with 1 involution"
+   }
+  },
+  {
+   "check": "q9_order5_cycle_type",
+   "pass": true,
+   "detail": {
+    "cycle_types": [
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "n": 24,
+    "note": "every order-5 element is a 5-cycle with exactly one fixed point"
+   }
+  },
+  {
+   "check": "q9_simple",
+   "pass": true,
+   "detail": {
+    "normal_subgroup_orders": [
+     1,
+     60
+    ],
+    "n_subgroups": 59,
+    "conclusion": "no proper nontrivial normal subgroup -> simple of order 60 -> A5 (standard theorem: A5 is the unique simple group of order 60)"
+   }
+  },
+  {
+   "check": "q9_all_witness_arcs_conjugate",
+   "pass": true,
+   "detail": {
+    "distinct_censuses": 1,
+    "n_arcs": 6
+   }
+  },
+  {
+   "check": "q8_arcs_through_frame_45",
+   "pass": true,
+   "detail": {
+    "found": 45,
+    "expected": 45
+   }
+  },
+  {
+   "check": "q8_group_axioms",
+   "pass": true,
+   "detail": "closure/inverses/identity OK"
+  },
+  {
+   "check": "q8_stab_order_24",
+   "pass": true,
+   "detail": {
+    "perm_enum": 24
+   }
+  },
+  {
+   "check": "q8_order_census_S4",
+   "pass": true,
+   "detail": {
+    "census": {
+     "1": 1,
+     "2": 9,
+     "3": 8,
+     "4": 6
+    },
+    "predicted": {
+     "1": 1,
+     "2": 9,
+     "3": 8,
+     "4": 6
+    },
+    "transitive": true,
+    "normal_subgroup_orders": [
+     1,
+     4,
+     12,
+     24
+    ],
+    "note": "normal subgroups include orders 1,4,12 (V4 and A4); quotient S3 -> S4"
+   }
+  },
+  {
+   "check": "q8_three_orbits_via_frame",
+   "pass": true,
+   "detail": {
+    "n_classes": 3,
+    "sizes": [
+     15,
+     15,
+     15
+    ],
+    "note": "frame-level cross-check of K1430: 3 complete orbits x 15 arcs through a frame"
+   }
+  }
+ ],
+ "q9_analysis": {
+  "label": "q9",
+  "order": 60,
+  "order_census": {
+   "1": 1,
+   "2": 15,
+   "3": 20,
+   "5": 24
+  },
+  "transitive": true,
+  "n_orbits_on_points": 1,
+  "point_stab_order": 10,
+  "point_stab_involutions": 5,
+  "cycle_types_order5": [
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    1
+   ]
+  ],
+  "n_subgroups": 59,
+  "normal_subgroup_orders": [
+   1,
+   60
+  ]
+ },
+ "q8_analysis": {
+  "label": "q8",
+  "order": 24,
+  "order_census": {
+   "1": 1,
+   "2": 9,
+   "3": 8,
+   "4": 6
+  },
+  "transitive": true,
+  "n_orbits_on_points": 1,
+  "point_stab_order": 4,
+  "point_stab_involutions": 3,
+  "cycle_types_order5": [],
+  "n_subgroups": 30,
+  "normal_subgroup_orders": [
+   1,
+   4,
+   12,
+   24
+  ]
+ }
+}

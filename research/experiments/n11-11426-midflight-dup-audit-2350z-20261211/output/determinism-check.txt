@@ -1,0 +1,7 @@
+run1 vs run2: byte-identical (cmp exit 0)
+sha256 run1: 9e446a4b41c1947d5ab04331e9b00e0aa44402e570c7120945501c692729adfe
+sha256 run2: 9e446a4b41c1947d5ab04331e9b00e0aa44402e570c7120945501c692729adfe
+stderr run1: empty (0 bytes)
+stderr run2: empty (0 bytes)
+exit code both runs: 0
+summary line both runs: MIDFLIGHT11426AUDIT_OK=60 BAD=0 STATE=0

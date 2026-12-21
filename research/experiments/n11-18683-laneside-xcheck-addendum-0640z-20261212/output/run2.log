@@ -1,0 +1,11 @@
+# verify_18683_laneside.py -- lane-side check vs prereg pins
+OK   OB1(r6675) gate done 2 4808485 15000000 == prereg pin
+OK   OB1(r6675) gate battery 4/4 node-exact vs pin, key 1153203529339375616:32, legal 94
+OK   OB1(r6675) third A/B pair-identical nodes 5578960 == third.done == pin
+OK   OB2(r6677) gate done 1 5041501 15000000 == prereg pin
+OK   OB2(r6677) gate battery 4/4 node-exact vs pin, key 1152922054362664960:288, legal 88
+OK   OB2(r6677) third A/B pair-identical nodes 5829819 == third.done == pin
+OK   OB3(r6706) gate done 2 4569398 15000000 == prereg pin
+OK   OB3(r6706) gate battery 4/4 node-exact vs pin, key 1152922123082141696:32, legal 90
+OK   OB3(r6706) third A/B pair-identical nodes 5261541 == third.done == pin
+FINAL18683LANESIDE_OK=9 BAD=0 PENDING=0

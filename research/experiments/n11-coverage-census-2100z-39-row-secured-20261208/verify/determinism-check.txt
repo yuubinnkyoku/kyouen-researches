@@ -1,0 +1,8 @@
+# determinism check (2100Z census kit)
+Re-ran dupkey_ledger_v4.py and class_planner_v4.py from the pinned inputs
+after the first full run; all five outputs byte-identical (cmp):
+DETERMINISTIC: output/ledger-v2-report.txt
+DETERMINISTIC: output/closed-groups.csv
+DETERMINISTIC: output/class-planner.csv
+DETERMINISTIC: output/closeout-queue.csv
+DETERMINISTIC: output/key-secured-gain.txt

@@ -1,0 +1,18 @@
+verify64 q=8 char=2 NH=73
+PASS L1_c1: |gen group|=1008 (exp 1008) nP=3 (exp 3)
+PASS L1_c2: |gen group|=1008 (exp 1008) nP=3 (exp 3)
+PASS L1_c3: |gen group|=1008 (exp 1008) nP=3 (exp 3)
+PASS L1_c4: |gen group|=1008 (exp 1008) nP=3 (exp 3)
+PASS L1_c5: |gen group|=1008 (exp 1008) nP=3 (exp 3)
+PASS L1_c6: |gen group|=1008 (exp 1008) nP=3 (exp 3)
+PASS L1_c7: |gen group|=1008 (exp 1008) nP=3 (exp 3)
+PASS L0_c0: |gen group|=16 (exp 16) nP=13 (exp 13)
+PASS U family order q=8
+PASS L0_c1: |gen group|=16 (exp 16) nP=13 (exp 13)
+PASS L0_c2: |gen group|=16 (exp 16) nP=13 (exp 13)
+PASS L0_c3: |gen group|=16 (exp 16) nP=13 (exp 13)
+PASS L0_c4: |gen group|=16 (exp 16) nP=13 (exp 13)
+PASS L0_c5: |gen group|=16 (exp 16) nP=13 (exp 13)
+PASS L0_c6: |gen group|=16 (exp 16) nP=13 (exp 13)
+PASS L0_c7: |gen group|=16 (exp 16) nP=13 (exp 13)
+RESULT verify64 q=8: ALL PASS

@@ -1,0 +1,223 @@
+
+==================================================================
+pqswitch.py - PQ band edges in (p,q): exact algebraization (1045z)
+==================================================================
+
+== Part 1: condition polynomials and the a(q^2-1)+bq form ==
+  E1  2x4=x3        a(q^2-1)+bq:  a = -p           b = 3p^2 - 3   [cleared/const=2]
+  E2  2x2=x1+x4     LINEAR in q: (p^2+3)q - 2p = 0   [cleared/const=-2]
+  E3  2x2=x3        a(q^2-1)+bq:  a = p            b = 3p^2 + 1   [cleared/const=2]
+  E4  2x4=h2+h3     a(q^2-1)+bq:  a = -2p + 1      b = 2p^2 + 2p - 2   [cleared/const=2]
+  B   2x2=h4+h3     a(q^2-1)+bq:  a = -p^2 + 1     b = 2p^2 + 2   [cleared/const=2]
+  T1  a=2b          a(q^2-1)+bq:  a = p            b = 2   [cleared/const=-1]
+  T2  2x2=h2+h3     a(q^2-1)+bq:  a = 1            b = 2p^2 + 2p + 2   [cleared/const=2]
+
+  half-angle check (p = tan(a/2), q = tan(b/2)) at sample points:
+  all samples < 1e-12: OK
+
+  regime check a+b < pi/2 (h3 = +cos(a+b)) at band/tip sample points:
+  all a+b < pi/2: OK (h3 = +cos(a+b) throughout the s2<s1 band and tip)
+
+== Part 2: universal lemma for a(q^2-1)+bq quadratics ==
+  For F = aF(q^2-1)+bF*q, G = aG(q^2-1)+bG*q with det = aF*bG - bF*aG:
+    Res_q(F,G) = -(det)^2 ;  aG*F - aF*G = -det*q ;  bG*F - bF*G = det*(q^2-1)
+  all 15 pairs: resultants = -(det)^2 and both syzygies hold exactly: OK
+
+  proportionality determinants det = a_F*b_G - b_F*a_G:
+    det(E3,B)  = 3p^4 + 2p^3 - 2p^2 + 2p - 1   [sigma2: high edge switch E3 -> B]
+    det(E1,E4) = 4p^3 - 5p^2 - 4p + 3   [sigma3: low edge switch E1 -> E4]
+    det(T1,T2) = 2p^3 + 2p^2 + 2p - 2   [tip: degeneration meets merged edge]
+    det(E4,B)  = 2p^4 - 2p^3 - 2p^2 - 6p + 4   [low and high K-branches cross]
+    det(E1,B)  = 3p^4 - 2p^3 - 6p^2 - 2p + 3   [beyond-tip crossing, outside the band]
+  det(E4,B) = 2(p-2)(p^3+p^2+p-1): the low-edge E4 branch and the high-edge
+  B branch cross exactly at the tip point p* (same cubic as det(T1,T2)/2).
+
+== Part 3: sigma1 = E2/\E3 (E2 linear: q = 2p/(p^2+3)) ==
+  E3(q=2p/(p^2+3)) * (p^2+3)^2 = p*(5p^4+18p^2-3)   [exact]
+  published 25t^4-6t^2-15 (t = tan a = 2p/(1-p^2)), cleared by (1-p^2)^4:
+    = (5u^2+18u-3)(-3u^2+18u+5), u = p^2   [exact]
+    cofactor -3u^2+18u+5 has no root for p in (0,1) (Sturm): in the
+    canonical range the published equation <=> 5p^4+18p^2-3 = 0.
+
+== Part 4: special points (Sturm-certified unique roots in (0,1)) ==
+  sigma1  5p^4+18p^2-3             p = 0.399489416914319  s1 = 0.689017322998188
+  sigma2  3p^4+2p^3-2p^2+2p-1      p = 0.520072913415584  s1 = 0.818705714785426
+  sigma3  4p^3-5p^2-4p+3           p = 0.542010238147186  s1 = 0.837873968787400
+  tip     p^3+p^2+p-1              p = 0.543689012692076  s1 = 0.839286755214161
+  e1b     3p^4-2p^3-6p^2-2p+3      p = 0.553175153884588  s1 = 0.847127088383037  (beyond the tip: outside the band)
+
+  order sigma1 < sigma2 < sigma3 < s1*: OK (0.689017323 < 0.818705715 < 0.837873969 < 0.839286755)
+
+  s1-space resultants Res_p(f(p), s1*(1+p^2)-2p):
+    sigma1  -> 256p^4 + 384p^2 - 240
+    sigma2  -> 16p^4 - 32p^3 + 48p^2 + 32p - 48
+    sigma3  -> 128p^3 - 96p^2 - 124p + 96
+    tip     -> 4p^3 + 8p^2 - 8
+    tip: s1* is the unique real root of s1^3 + 2*s1^2 - 2 = 0.
+
+  s2* (tip s2-coordinate) and merged conditions at the tip:
+    p* = 0.543689012692076  q* = 0.254269016172462  s2* = 0.477656250512816
+    T1 = T2 = E4 = B = 0 at (p*,q*): the low-edge E4 branch and high-edge
+    B branch merge on the degeneration line at the tip point.
+    z = s2*^2 = 0.228155493653962 satisfies 4z^3-8z^2+6z-1 = -4.44e-16  [numeric]
+    exact: T1 substitution turns the tip cubic into a sextic in q;
+    Res_q(sextic, z(1+q^2)^2-4q^2) = 4096*(4z^3-8z^2+6z-1)^2, so
+    z = s2*^2 is a root of 4z^3-8z^2+6z-1 EXACTLY. [const=4096]
+
+  curve coincidences at the switches:
+    sigma1   s2(E2) = 0.475351637656435 = s2(E3) = 0.475351637656434  (diff 1.1e-16)
+    sigma2   s2(E3) = 0.497958347352604 = s2(B) = 0.497958347352604  (diff 3.3e-16)
+    sigma3   s2(E1) = 0.455491579638628 = s2(E4) = 0.455491579638628  (diff 6.1e-16)
+
+== Part 5: float model (spanmin) - regime map ==
+  spanmin self-test (seed 20261219, 120 cases vs brute force): OK
+
+  regime map: gap at each condition's curve point s2c and at s2c -+ 1.5e-04
+  (LOW-EDGE/HIGH-EDGE = active band boundary; 'in-band tie' = harmless tie)
+  s1       cond      s2curve     gap(s2c)   gap(s2c-d)   gap(s2c+d)  verdict
+  0.3000   E1    0.104257207    5.551e-17    4.340e-04   -1.110e-16  LOW-EDGE
+  0.3000   E2    0.201044965    5.551e-17    0.000e+00    4.523e-04  HIGH-EDGE
+  0.3000   E3    0.275677173    4.574e-02    4.573e-02    4.574e-02  outside band
+  0.3000   E4              -            -            -            -  no root in (0,p)
+  0.3000   B               -            -            -            -  no root in (0,p)
+  0.5000   E1    0.188982237    1.665e-15    4.041e-04    0.000e+00  LOW-EDGE
+  0.5000   E2    0.338609522    1.110e-16    1.110e-16    4.569e-04  HIGH-EDGE
+  0.5000   E3    0.403449111    1.281e-01    1.281e-01    1.281e-01  outside band
+  0.5000   E4              -            -            -            -  no root in (0,p)
+  0.5000   B               -            -            -            -  no root in (0,p)
+  0.6885   E1    0.301702712    0.000e+00    3.590e-04   -1.110e-16  LOW-EDGE
+  0.6885   E2    0.474962206    1.110e-16   -1.110e-16    4.645e-04  HIGH-EDGE
+  0.6885   E3    0.475217115    7.894e-04    3.249e-04    1.254e-03  outside band
+  0.6885   E4              -            -            -            -  no root in (0,p)
+  0.6885   B     0.587092970    2.661e-01    2.660e-01    2.661e-01  outside band
+  0.6896   E1    0.302537200    4.441e-16    3.587e-04    1.110e-16  LOW-EDGE
+  0.6896   E2    0.475790400    4.743e-04    2.269e-04    7.216e-04  outside band
+  0.6896   E3    0.475502748    0.000e+00   -1.110e-16    2.473e-04  HIGH-EDGE
+  0.6896   E4              -            -            -            -  no root in (0,p)
+  0.6896   B     0.586537728    2.668e-01    2.668e-01    2.668e-01  outside band
+  0.7500   E1    0.353553391    0.000e+00    3.402e-04   -1.110e-16  LOW-EDGE
+  0.7500   E2    0.522140543    5.927e-02    5.900e-02    5.954e-02  outside band
+  0.7500   E3    0.488804387    1.110e-16    0.000e+00    2.638e-04  HIGH-EDGE
+  0.7500   E4              -            -            -            -  no root in (0,p)
+  0.7500   B     0.551677284    1.129e-01    1.126e-01    1.132e-01  outside band
+  0.8180   E1    0.428336364    0.000e+00    3.170e-04    0.000e+00  LOW-EDGE
+  0.8180   E2    0.577062096    2.101e-01    2.100e-01    2.101e-01  outside band
+  0.8180   E3    0.497899436    2.220e-16    1.110e-16    2.842e-04  HIGH-EDGE
+  0.8180   E4    0.179855770    4.943e-01    4.946e-01    4.940e-01  outside band
+  0.8180   B     0.498613275    1.353e-03    1.068e-03    1.637e-03  outside band
+  0.8194   E1    0.430152326   -1.110e-16    3.165e-04    1.110e-16  LOW-EDGE
+  0.8194   E2    0.578234042    2.089e-01    2.088e-01    2.089e-01  outside band
+  0.8194   E3    0.498015543    1.871e-03    1.472e-03    2.270e-03  outside band
+  0.8194   E4    0.196603235    4.653e-01    4.656e-01    4.650e-01  outside band
+  0.8194   B     0.497311518    0.000e+00    0.000e+00    3.986e-04  HIGH-EDGE
+  0.8300   E1    0.444365216    0.000e+00    3.127e-04    0.000e+00  LOW-EDGE
+  0.8300   E2    0.587174081    1.996e-01    1.996e-01    1.997e-01  outside band
+  0.8300   E3    0.498793534    3.074e-02    3.034e-02    3.113e-02  outside band
+  0.8300   E4    0.337104671    2.173e-01    2.176e-01    2.170e-01  outside band
+  0.8300   B     0.487115666    8.882e-16    0.000e+00    3.933e-04  HIGH-EDGE
+  0.8350   E1    0.451371134   -1.110e-16    3.110e-04    1.110e-16  LOW-EDGE
+  0.8350   E2    0.591434181    1.952e-01    1.951e-01    1.952e-01  outside band
+  0.8350   E3    0.499097057    4.456e-02    4.417e-02    4.496e-02  outside band
+  0.8350   E4    0.411150019    8.245e-02    8.276e-02    8.215e-02  outside band
+  0.8350   B     0.482086865    1.110e-15   -1.110e-16    3.909e-04  HIGH-EDGE
+  0.8373   E1    0.454663073    1.110e-16    3.101e-04    0.000e+00  LOW-EDGE
+  0.8373   E2    0.593403636    1.931e-01    1.930e-01    1.931e-01  outside band
+  0.8373   E3    0.499222660    5.097e-02    5.057e-02    5.136e-02  outside band
+  0.8373   E4    0.446549973    1.674e-02    1.704e-02    1.643e-02  outside band
+  0.8373   B     0.479723679    6.661e-16    1.110e-16    3.897e-04  HIGH-EDGE
+  0.8384   E1    0.456253375    2.389e-03    2.437e-03    2.341e-03  outside band
+  0.8384   E2    0.594347793    1.921e-01    1.920e-01    1.921e-01  outside band
+  0.8384   E3    0.499279569    5.404e-02    5.365e-02    5.444e-02  outside band
+  0.8384   E4    0.463719694    0.000e+00    4.810e-05    1.110e-16  LOW-EDGE
+  0.8384   B     0.478582035    3.331e-16    1.110e-16    3.891e-04  HIGH-EDGE
+  0.8390   E1    0.457125213    5.119e-03    5.166e-03    5.071e-03  outside band
+  0.8390   E2    0.594863408    1.916e-01    1.915e-01    1.919e-01  outside band
+  0.8390   E3    0.499309741    5.572e-02    5.533e-02    5.612e-02  outside band
+  0.8390   E4    0.473140922    2.220e-16    4.817e-05    1.110e-16  LOW-EDGE
+  0.8390   B     0.477956163    1.110e-16    1.110e-16    3.888e-04  HIGH-EDGE
+  0.8393   E1    0.457489402    6.258e-03    6.305e-03    6.210e-03  outside band
+  0.8393   E2    0.595078378    1.921e-01    1.918e-01    1.924e-01  outside band
+  0.8393   E3    0.499322132    5.642e-02    5.603e-02    5.682e-02  outside band
+  0.8393   E4    0.477077054    3.331e-16    4.821e-05    1.110e-16  LOW-EDGE
+  0.8393   B     0.477694721    1.221e-15    0.000e+00    3.887e-04  HIGH-EDGE
+
+  cross-check vs published pqedge.log slices (kit pq-param-0930z-20261219):
+    s1=0.30  E1-curve s2=0.104257207  published=0.104257207  diff=2.9e-11 OK
+    s1=0.30  E2-curve s2=0.201044965  published=0.201044965  diff=2.7e-10 OK
+    s1=0.50  E1-curve s2=0.188982237  published=0.188982237  diff=5.0e-10 OK
+    s1=0.50  E2-curve s2=0.338609522  published=0.338609522  diff=2.0e-10 OK
+    s1=0.80  E1-curve s2=0.406138466  published=0.406138466  diff=5.3e-11 OK
+    s1=0.80  E3-curve s2=0.496138938  published=0.496138938  diff=3.6e-10 OK
+    s1=0.82  E1-curve s2=0.430934817  published=0.430934817  diff=1.3e-10 OK
+    s1=0.82  B-curve s2=0.496750513  published=0.496750513  diff=4.5e-10 OK
+  note: the 0.82 slice's high edge had NO identified tie in the published
+  log; it is the B (killer) curve, first identified in this session.
+
+== Part 6: band tip certification and erratum of published 0.838920650 ==
+  exact tip (s1*, s2*) = (0.839286755214161, 0.477656250512816), on the degeneration line a = 2b
+    18-point multiset convention (rung2, rung4 kept as two entries even
+    though they coincide): gap = D-W = -1.11e-16 -> merged K-tie (T2) realized,
+    the tip point IS a failure.
+    deduplicated point set (rung2 = rung4 collapse, 16 points):
+    gap = D-W =  6.02e-01 -> no tie: under this convention the tip point is
+    NOT a failure; the band is open at the top and s1* is its supremum.
+    (The earlier probe value 'gap 4.4e-16 at the tip' was the multiset
+    convention; both conventions agree off the degeneration line, and in
+    both the band is empty for every s1 > s1* tested below.)
+
+  empirical tip via E4/B curve crossing (both are band edges for
+  sigma3 < s1 < s1*; the band is [s2_E4(s1), s2_B(s1)] and pinches where
+  the curves cross - det(E4,B) = 2(p-2)(p^3+p^2+p-1) gives the tip):
+    s2_E4(s1) - s2_B(s1) changes sign at s1 = 0.839286755214161
+    matches Sturm s1* = 0.839286755214161  (diff 1.1e-16)
+
+  spanmin bracketing around the crossing:
+    s1 = 0.839285755214 (-1.0e-06 from s1*): min gap between curves = -1.11e-16   failure between curves
+    s1 = 0.839287755214 (1.0e-06 from s1*): min gap between curves =  4.86e-06   no failure
+
+  curve-midpoint bracketing: for sigma3 < s1 < s1* the band IS the interval
+  [s2_E4(s1), s2_B(s1)] between the two K-branches; its midpoint is a
+  failure point below the tip and (curves crossed) not one above:
+    s1 = s1* - 1e-05 : gap at curve midpoint = -1.11e-16  -> failure
+    s1 = s1* + 1e-05 : gap at curve midpoint =  2.18e-04  -> no failure
+    s1 = s1* - 1e-07 : gap at curve midpoint =  1.11e-16  -> failure
+    s1 = s1* + 1e-07 : gap at curve midpoint =  2.18e-06  -> no failure
+    s1 = s1* - 1e-09 : gap at curve midpoint = -1.11e-16  -> failure
+    s1 = s1* + 1e-09 : gap at curve midpoint =  2.18e-08  -> no failure
+  -> the band end is bracketed to |s1 - s1*| < 1e-9 by single-point checks.
+
+  targeted grid scans around the degeneration line s2deg = sin(asin(s1)/2):
+    s1=0.839000000  s2deg=0.477424644  min gap = -1.110e-16   FAILURE EXISTS
+    s1=0.839200000  s2deg=0.477586164  min gap = -1.110e-16   FAILURE EXISTS
+    s1=0.839250000  s2deg=0.477626555  min gap = -1.110e-16   FAILURE EXISTS
+    s1=0.839280000  s2deg=0.477650793  min gap = -1.110e-16   FAILURE EXISTS
+    s1=0.839286700  s2deg=0.477656206  min gap = -1.110e-16   FAILURE EXISTS
+    s1=0.839286760  s2deg=0.477656254  min gap =  2.300e-08   no failure
+    s1=0.839286800  s2deg=0.477656287  min gap =  2.152e-07   no failure
+    s1=0.839290000  s2deg=0.477658872  min gap =  1.559e-05   no failure
+    (0.8390, 0.8392, 0.83925, 0.83928 all lie ABOVE the published tip
+     0.838920650 and show failures - the published value cannot be the
+     band end. Within ~1e-6 of s1* the band (~15*(s1*-s1) wide) is thinner
+     than this grid's spacing (5e-6), so those rows are resolution-limited;
+     the midpoint rows above bracket the true end at s1* to 1e-9.
+
+  published detection replicated (pqedge.py band_interval M=120 grid +
+  bisection on band existence over [0.82, 0.85]):
+    M=120 -> s1_tip = 0.838920650   (published: 0.838920650)
+    mechanism: near the tip the band width ~ 15*(s1*-s1) drops below the
+    M=120 grid spacing (~s1/120 ~ 7e-3), so the grid loses the band at
+    s1 ~ 0.83892 - a detection artifact, not the true tip.
+
+  no-failure scans above the tip (dense full-s2 grid + degeneration window):
+    s1=0.8394  min gap =  5.443e-04   OK none
+    s1=0.8420  min gap =  1.309e-02   OK none
+    s1=0.8450  min gap =  2.769e-02   OK none
+    s1=0.8500  min gap =  5.232e-02   OK none
+    s1=0.8700  min gap =  1.164e-01   OK none
+    s1=0.9000  min gap =  1.635e-04   OK none
+    s1=0.9400  min gap =  1.337e-04   OK none
+    s1=0.9500  min gap =  1.237e-04   OK none
+
+==================================================================
+PQSWITCH OK - all exact identities, Sturm certificates, and float
+verifications passed.

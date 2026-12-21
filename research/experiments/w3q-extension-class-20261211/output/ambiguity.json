@@ -1,0 +1,1305 @@
+{
+ "degrees": 108,
+ "undetermined": 4,
+ "non_elementary": 3,
+ "set_equal": false,
+ "in_both": [
+  [
+   "W(3,3)",
+   "M",
+   "Sylow2",
+   3
+  ],
+  [
+   "W(3,3)",
+   "delta",
+   "Sylow2",
+   3
+  ]
+ ],
+ "undetermined_only": [
+  [
+   "H(3,4)",
+   "M",
+   "G",
+   4
+  ],
+  [
+   "H(3,4)",
+   "delta",
+   "G",
+   4
+  ]
+ ],
+ "non_elementary_only": [
+  [
+   "H(3,4)",
+   "delta",
+   "Sylow2",
+   4
+  ]
+ ],
+ "undetermined_list": [
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [
+    2,
+    4,
+    4
+   ],
+   "determined": false,
+   "elementary": false,
+   "alternatives": 2
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [
+    2,
+    4,
+    4
+   ],
+   "determined": false,
+   "elementary": false,
+   "alternatives": 2
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [
+    2,
+    18
+   ],
+   "determined": false,
+   "elementary": true,
+   "alternatives": 2
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [
+    9
+   ],
+   "determined": false,
+   "elementary": true,
+   "alternatives": 2
+  }
+ ],
+ "rows": [
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 2,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 2,
+   "factors": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 2,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 2,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "doily",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 2,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 5,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 2,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 4,
+   "factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 5,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 2,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 5,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 2,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [
+    2,
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "GQ(2,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 5,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 2,
+   "factors": [
+    6
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 5,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 6,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 2,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [
+    2,
+    4,
+    4
+   ],
+   "determined": false,
+   "elementary": false,
+   "alternatives": 2
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 5,
+   "factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 6,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 2,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 5,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 6,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 2,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [
+    2,
+    4,
+    4
+   ],
+   "determined": false,
+   "elementary": false,
+   "alternatives": 2
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 5,
+   "factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "W(3,3)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 6,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 2,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [
+    2,
+    18
+   ],
+   "determined": false,
+   "elementary": true,
+   "alternatives": 2
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 5,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 6,
+   "factors": [
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 7,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "G",
+   "degree": 8,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 2,
+   "factors": [
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 4,
+   "factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "determined": true,
+   "elementary": false,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 5,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 6,
+   "factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 7,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "degree": 8,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 2,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 3,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 4,
+   "factors": [
+    9
+   ],
+   "determined": false,
+   "elementary": true,
+   "alternatives": 2
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 5,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 6,
+   "factors": [
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 7,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "G",
+   "degree": 8,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 0,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 1,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 2,
+   "factors": [
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 3,
+   "factors": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 4,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 5,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 6,
+   "factors": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 7,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  },
+  {
+   "board": "H(3,4)",
+   "side": "M",
+   "subgroup": "Sylow2",
+   "degree": 8,
+   "factors": [],
+   "determined": true,
+   "elementary": true,
+   "alternatives": 1
+  }
+ ]
+}

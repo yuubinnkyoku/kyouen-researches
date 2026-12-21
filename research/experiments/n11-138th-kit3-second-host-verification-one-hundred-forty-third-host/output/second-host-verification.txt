@@ -1,0 +1,41 @@
+n11 143rd host kit 6: second-host verification of the 138th
+host kit 3 (second-host of the 136th kit 4, closeout window
+(055eb25e, 89d586db]) - live re-collection, fresh 20-file
+mirror and live re-execution of the 136th window audit
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 138th kit 3 payload sha256-exact against its MANIFEST (4 files incl. session log)] PASS  4 entries
+[1.1 138th verifier re-run unchanged twice: rc=0 both] PASS
+[1.2 the two runs byte-identical] PASS
+[1.3 runs byte-identical to the published output/second-host-verification.txt] PASS
+[1.4 published output sha256 pin] PASS
+[2.1 136th kit 4 payload sha256-exact against its own MANIFEST (4 files incl. session log)] PASS  4 entries
+[2.2 136th kit 4 payload sha256-exact against the 138th verifier's PAYLOAD_SHA256 pins (importlib)] PASS  4 pins
+[3.1 the 20 window files (three kit namespaces + session logs) re-fetched from main are git-blob-sha1-exact] PASS  20 pins
+[4.1 136th kit 4 script re-run unchanged with the mirror as <repo_root> twice: rc=0 both] PASS
+[4.2 the two runs byte-identical] PASS
+[4.3 runs byte-identical to the published output/structural-audit.txt] PASS
+[4.4 published output sha256 pin] PASS
+[5.1 this host's live RECOL equals the 138th verifier's embedded LIVE_RECOL in every field (importlib)] PASS
+[5.2 20/20 path-instances in both collections] PASS  20
+[6.1 addsSum == stats.additions 3/3] PASS
+[6.2 raw window addsSum 2135] PASS
+[6.3 timestamps strictly increasing 18:16:35Z < 18:21:54Z < 18:39:44Z] PASS
+[6.4 all statuses added, deletions 0/absent 3/3] PASS
+[7.T1a the bump applies] PASS
+[7.T1 bumped stats.additions 741->742 makes the 138th verifier fail (rc=1)] PASS  rc=1
+[7.T2a the drop applies exactly once] PASS
+[7.T2 dropped path-instance makes the 138th verifier fail (rc=1)] PASS  rc=1
+[7.T3a the pin tamper applies] PASS
+[7.T3 tampered payload pin makes the 138th verifier fail (rc=1)] PASS  rc=1
+[7.T4a the mirror-pin tamper applies] PASS
+[7.T4 tampered mirror pin makes the 138th verifier fail (rc=1)] PASS  rc=1
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits session-chain integrity and published arithmetic
+only; no measurement was made and no verdict was consumed.

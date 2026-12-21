@@ -1,0 +1,12 @@
+third-impl clean-pass throughput: 1156866361 nodes / 7912.7 s = 146204 nodes/s
+13758 gate battery (50 LOSS rows): third nodes 289939989 = 0.55 h at rate
+  largest row 597 (15109428 nodes); 30M advisory rows: 572 (near cap), 597
+14103 WIN candidates (11 rows, run first): third nodes 136446993 = 0.26 h at rate
+14103 LOSS rows (40): third nodes 282001931 = 0.54 h at rate
+  largest row 608 (28316904 nodes); 30M advisory rows: 606 608 611 616 617 618 644
+14103 fresh rows 648/650: no premeasure (full two-impl battery)
+12643 rows 530-544 (15) + 16513 rows 651-703 (53): no premeasure
+12643 row 529: single-pass LOSS 10,897,398 nodes (re-pair needed)
+gate-side (4-pass fresh-cold) node counts are not in the premeasure evidence;
+budget them from the 97th gate raws (rows 520-528: 2.0M-9.0M nodes @15M).
+nodes/wall_s are df-pn bookkeeping; no verdict is consumed.

@@ -1,0 +1,20 @@
+# w98 fit3: per-pattern rational polynomials in q = p^3, fit + full verification (k=4..16)
+# NPGL patterns keyed by p mod L; GSPLIT patterns keyed by p mod 2L (odd f needs the 2L space).
+# For each k and each f=3 pattern: fit degree-(k-3) rational polynomial from the first k-2
+# primes of that pattern, then verify EXACTLY on every other prime k<p<50000 with that pattern.
+k=4: patterns NPGL/GSPLIT=4/8 distinct polys=2/8 merges N(expected,observed,broken)=(2,2,0) merges G(expected,observed,broken)=(0,0,0) evals=10262 fails=0 unexpectedEqualities=0
+k=5: patterns NPGL/GSPLIT=12/18 distinct polys=8/12 merges N(expected,observed,broken)=(4,4,0) merges G(expected,observed,broken)=(6,6,0) evals=10260 fails=0 unexpectedEqualities=0
+k=6: patterns NPGL/GSPLIT=8/12 distinct polys=8/12 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=10260 fails=0 unexpectedEqualities=0
+k=7: patterns NPGL/GSPLIT=8/16 distinct polys=4/8 merges N(expected,observed,broken)=(4,4,0) merges G(expected,observed,broken)=(8,8,0) evals=10258 fails=0 unexpectedEqualities=0
+k=8: patterns NPGL/GSPLIT=16/24 distinct polys=16/24 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=10258 fails=0 unexpectedEqualities=0
+k=9: patterns NPGL/GSPLIT=12/16 distinct polys=12/16 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=10258 fails=0 unexpectedEqualities=0
+k=10: patterns NPGL/GSPLIT=18/24 distinct polys=18/24 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=10258 fails=0 unexpectedEqualities=0
+k=11: patterns NPGL/GSPLIT=12/24 distinct polys=8/16 merges N(expected,observed,broken)=(4,4,0) merges G(expected,observed,broken)=(8,8,0) evals=10256 fails=0 unexpectedEqualities=0
+k=12: patterns NPGL/GSPLIT=16/32 distinct polys=16/32 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=10256 fails=0 unexpectedEqualities=0
+k=13: patterns NPGL/GSPLIT=24/36 distinct polys=16/24 merges N(expected,observed,broken)=(8,8,0) merges G(expected,observed,broken)=(12,12,0) evals=10254 fails=0 unexpectedEqualities=0
+k=14: patterns NPGL/GSPLIT=16/24 distinct polys=16/24 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=10254 fails=0 unexpectedEqualities=0
+k=15: patterns NPGL/GSPLIT=24/48 distinct polys=24/48 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=10254 fails=0 unexpectedEqualities=0
+k=16: patterns NPGL/GSPLIT=48/64 distinct polys=48/64 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=10254 fails=0 unexpectedEqualities=0
+
+# total: 564 pattern-polynomials fitted, 133342 exact evaluations, 0 failures
+# verification range: primes k<p<50000 at q=p^3 (fit uses first k-2 primes per pattern).

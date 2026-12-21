@@ -1,0 +1,21 @@
+# 221st host kit independent second-host re-parse (2026-12-08 ~17:3xZ session)
+# kit: research/experiments/n11-third60m-battery-r989-r1814-r2026-two-hundred-twenty-first-host
+
+## fetch-back
+files_fetched=20 (19 kit files + MANIFEST-sha256)
+sha256_pin_verify=19/19 byte-exact (0 MISMATCH, 0 MISSING)
+scripts/third_impl.js = fleet pin 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998 MATCH
+
+## independent re-derivation from the kit raw transcripts
+r989  A/B: third,989,5,91,91,1,31602512,15874832,<wall>,1152921504606982208,8,clean -> pair node-identical, result=1 @31,602,512 @60M PASS
+r1814 A/B: third,1814,5,99,99,1,33084666,16451323,<wall>,1152921504606912512,12292,clean -> pair node-identical, result=1 @33,084,666 @60M PASS
+r2026 A/B: third,2026,5,90,90,1,34311625,18026428,<wall>,1152921504875548672,16,clean -> pair node-identical, result=1 @34,311,625 @60M PASS
+summary file consistent with all six raw sides PASS; .err sidecars benign PASS
+
+## cross-check vs knowledge-mount lane gate records (not the kit README)
+r989  gate (25835 lane r989.done): '1 26328003 30000000' -> two-impl agreement (1==1) PASS
+r1814 gate (11641 lane r1814.done): '1 27612566 30000000' -> two-impl agreement PASS (gate nodes 27,612,566 = the 229th-kit erratum's corrected max-decisive row)
+r2026 gate (22637 lane r2026.done): '1 29074428 30000000' -> two-impl agreement PASS
+worklist keys/legal: r989 1152921504606982208:8 legal 91 class 25835; r1814 ...6912512:12292 legal 99 class 11641; r2026 ...875548672:16 legal 90 class 22637 -> all match battery transcripts PASS
+
+REPARSE_BAD=0

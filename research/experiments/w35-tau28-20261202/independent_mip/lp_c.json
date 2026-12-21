@@ -1,0 +1,19 @@
+{
+ "name": "c",
+ "K": 28,
+ "blocks": [
+  "cover",
+  "card",
+  "spread<=3",
+  "pairs[12<=E<=18]"
+ ],
+ "nvars": 2496,
+ "status": 0,
+ "verdict": "optimal (LP feasible)",
+ "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "seconds": 0.205,
+ "fun": 0.0,
+ "n_frac": 133,
+ "sum_x": 27.999999999999986,
+ "max_line_load": 2.9722222222222325
+}

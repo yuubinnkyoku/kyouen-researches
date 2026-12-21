@@ -1,0 +1,46 @@
+{
+ "round": "round34 (2,7,20) T=39 SA negative summary (heuristic, NOT a nonexistence proof)",
+ "box": [
+  2,
+  7,
+  20
+ ],
+ "target": 39,
+ "cap": 39,
+ "tool": "anneal_2bm_any2.js (published, git blob sha1 42fb10733c4018076432533a7aede8bfe23184e0)",
+ "catalog": "cat_2_7_20.json regenerated locally (280 points, 365,122 quads; box_catalog.js calibrated on (2,7,10)=140/56,225 and (2,7,19)=266/316,278 published values)",
+ "runs": [
+  {
+   "seed": 12345,
+   "iters": 2000000,
+   "found": false,
+   "best": 2
+  },
+  {
+   "seed": 777,
+   "iters": 2000000,
+   "found": false
+  },
+  {
+   "seed": 31337,
+   "iters": 2000000,
+   "found": false
+  },
+  {
+   "seed": 121212,
+   "iters": 2000000,
+   "found": false
+  },
+  {
+   "seed": 12345,
+   "iters": 4000000,
+   "found": false
+  }
+ ],
+ "total_iters": 12000000,
+ "note": "no flush file produced by any run (flush files materialize only for safe states). best values other than the s12345 2M run were not captured (output truncation); all runs ended without FOUND. Per the (2,7,16)/(2,8,12) 2M->4M reversal lesson this is only a heuristic indication, K_circ(2,7,20)=38 is a conjecture-level prediction, not claimed.",
+ "necessary_profiles_T39": {
+  "note": "row-size patterns with 3n3+2n2+n1=39 over R=14 rows, Sum2 budget U=2m-3=37: (11,3,0,0) and (12,1,1,0) (36 distinct pair-sums in [1,37] each); (13,0,0,1) excluded by Sum2 budget. Matches the k=0 count of 2 feasible profiles (K1877/K1884)."
+ },
+ "w38_maximality": "both 38-point witnesses are maximal in B(2,7,20): scan_addable.js complete k=1 scan, addable=0 each (scan_addable_2720_38cap.json empty extensible list, pool=2 maximal=2)"
+}

@@ -1,0 +1,40 @@
+[0] kit identity: 116th kit-6 script md5 81cf88b8, output md5 8dde541d (audit-log claims, kit constants, and this host's recomputed md5s all match); 65-line claim exact; the 116th's [0] line (115th 2e52eed4/85f52e98, 114th e1370215/509e9590, 113th 06f04229/a2c023c7, 111th chain 3bfc519a/8aadadbd, 112th output ea02dc33) re-verified on this host
+[0b] input tree: 43/43 git blob sha1 entries exact at current HEAD (40 unique blobs; the 116th's 40 inputs + the 116th kit-6 script/output/audit-log 3)
+[1] unchanged re-execution of the 116th kit-6 script x2: both byte-identical to the published output (md5 8dde541de7ce1dd7b5fa4cd0070bca41, exit 0 both times); the 115th kit-6 script thereby re-executed 4 more times, the 114th 8 more, the 113th 16 more, the 112th kit-1 32 more, all byte-identical; every RNG-stream line of the 116th's output is thereby transitively re-verified byte-for-byte
+[2] k18 closure re-derived: third 3206199 pair clean (96th, 93rd agrees); gate 2794769 4/4 node-exact (4 raws agree)
+[3] rebuild: 36 clean pairs, exact-rational OLS 1.1229 -0.01657, per-fold LOO env 0.0191; ledger anchor 606 cells exact; ledger third column == primary dataset on all 101 MEASURED_THIRD rows
+[4] Theil-Sen 1.1195 -0.01634 (exact-rational median); per-pair leave-two-out envelope 0.0197 (630 Fraction refits)
+[6] decision stability recomputed (deterministic members re-derived, bootstrap members transitive via [1], parsed from the 116th's lines):
+    r608: OLS 23.75M TS 23.76M TS-LOO-lo 23.22M boot q05 23.57M -> robust 30M STABLE
+    r611: OLS 17.00M TS 17.01M TS-LOO-lo 16.63M boot q05 16.90M -> robust 30M STABLE
+    r617: OLS 15.74M TS 15.74M TS-LOO-lo 15.39M boot q05 15.64M -> robust 30M STABLE
+    r616: OLS 14.83M TS 14.84M TS-LOO-hi 15.17M boot-fit q95 14.91M -> borderline RETAINED (point<15M, LOO-hi>15M)
+    r644: OLS 14.78M TS 14.79M TS-LOO-hi 15.13M boot-fit q95 14.86M -> borderline RETAINED (point<15M, LOO-hi>15M)
+    13758 battery: OLS max 12.83M, TS max 12.83M, TS LOO-hi 13.12M, boot q95 12.89M
+    16513 battery total: OLS 323.1M, TS 323.1M, bootstrap fit-CI [321.9M, 324.1M] vs pre-registered [264M, 414M]
+[7] pool-LOO sensitivity re-derived: worst single-row move 6.68M (2.068%), range [316.4M, 324.7M]; fit-LOO (36 Fraction refits) [322.8M, 323.4M]; all layers inside [264M, 414M]
+[8] legal-conditioned model: OLS 10.1246 0.06146 lc80 0.849 (index; interp 0.842); TS 10.3868 0.05734 (std median 10.4341); max lc shift 0.129 / 0.082 -> both conventions keep the scoring conclusion
+[9] negative controls: eleven text controls A-K (tampered OLS slope, ledger cell count, LOO envelope, lto envelope, TS intercept, battery max, 16513 total, pool-LOO bound, decision row, lc slope, boundary value) all fire in this kit's published-text verifier; arithmetic sensitivity controls: a +200000-node gate replay tamper fires the k18 check and a +4096-node dataset gate tamper moves the exact slope to -0.01661
+[10] new layers (not in the 112th-116th kits):
+    (a) exact hat identities for the 36-row fit: trace == 2 EXACT and the PRESS identity EXACT (36 Fraction refits, deviation 0)
+    (b) exact ANOVA for the 36-row fit: SST == SSE + SSR EXACT, R^2 0.7073
+    (c) exact-rational boundary-distance audit: min over the 17 deterministic anchors 4.82e-07; over the 606 ledger cells 3.95e-04 (both > 1e-7, string-equal to the 116th's float audit)
+
+FAILURES: 0
+
+Second-host verification of the 116th kit 6 stands: unchanged re-execution
+byte-identical (the 115th kit-6, 114th kit-6, 113th kit-6 and 112th kit-1
+scripts thereby re-executed on further hosts, all byte-identical), every
+deterministic published number re-derived string-equal by a fifteenth
+structural variant (exact-rational core), and three new layers (exact
+hat/PRESS identities, an exact ANOVA partition, and an exact-rational
+boundary-distance audit) leave every decision-relevant conclusion
+unchanged.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The robustness results above qualify
+the published planning predictions only; they are not evidence about any
+verdict. No measurement has been made on this host.

@@ -1,0 +1,37 @@
+[0] input integrity: 24/24 git blob sha1 checks exact at current HEAD;
+    23 unique blobs; r580/r628 byte-identical; 115th kit-1 script/output md5
+    claims + 39-line claim + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 115th kit-1 script: both byte-identical
+    to the published output (md5 0b79f13235643f1d08d3054304f558a2, exit 0 both times)
+[2] fourteenth structural variant (decimal core, prec 60): OLS
+    1.1229 -0.01657, exact TS 1.1195 -0.01634, exact LOO env 0.0191; exact Siegel RM 1.1286 -0.01696
+[3] 115th published output regex-parsed: model line (string equality), 3 xoshiro256++
+    CI lines, 3 seed-111 CI lines, boundary-distance line all match the
+    decimal recomputation (RNG order statistics under the 5e-3M chain tolerance)
+[4] domain anchors under the decimal fit: 50/11/40 row sets, 4-artifact
+    keys/legals/basis 0 mismatch, notes 51/51, ledger pred_gate 101/101
+    [3] new layer: PCG32 (8th generator) fit-CI [249.51M, 250.83M] (dev vs published MT 0.013M)
+    [4] new layer: PCG32 (8th generator) fit-CI [115.42M, 116.53M] (dev vs published MT 0.021M)
+    [5] new layer: PCG32 (8th generator) fit-CI [241.36M, 242.95M] (dev vs published MT 0.007M)
+    cross-generator dev matrix: 4 generators x 3 sections, max dev 0.032M (all inside 0.15M)
+    boundary-distance audit: min 6.91e-07 over 7 print-convention anchors
+[5] new layers: PCG32 eighth generator, cross-generator dev matrix,
+    rounding-boundary distance audit - all consistent with the published bands
+[6] negative controls A/B/C re-fired under the decimal variant; new published-text
+    controls D (xoshiro256++ CI endpoint), E (boundary-distance min) and
+    F (model-line OLS intercept) all detected by this kit's own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 115th kit 1 stands: unchanged re-execution
+byte-identical, the published model line reproduced under print-convention
+string equality by a fourteenth structural variant (decimal core), and three
+new layers (PCG32 eighth generator, cross-generator dev matrix,
+boundary-distance audit) leave every pre-registered band intact.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registrations verified here
+are falsifiable planning predictions only; no measurement was made.

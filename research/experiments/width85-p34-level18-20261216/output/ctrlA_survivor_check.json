@@ -1,0 +1,116 @@
+{
+ "S": [
+  0,
+  1,
+  3,
+  4,
+  7,
+  10,
+  15,
+  18,
+  21,
+  22,
+  24,
+  25
+ ],
+ "moduli": {
+  "7": {
+   "witnessCountSampled": 3,
+   "witnesses": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     5
+    ]
+   ]
+  },
+  "19": {
+   "witnessCountSampled": 1,
+   "witnesses": [
+    [
+     6,
+     14
+    ]
+   ]
+  },
+  "23": {
+   "witnessCountSampled": 1,
+   "witnesses": [
+    [
+     2,
+     15
+    ]
+   ]
+  },
+  "29": {
+   "witnessCountSampled": 3,
+   "witnesses": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     10
+    ],
+    [
+     1,
+     19
+    ]
+   ]
+  },
+  "43": {
+   "witnessCountSampled": 2,
+   "witnesses": [
+    [
+     0,
+     29
+    ],
+    [
+     25,
+     29
+    ]
+   ]
+  },
+  "47": {
+   "witnessCountSampled": 1,
+   "witnesses": [
+    [
+     25,
+     41
+    ]
+   ]
+  }
+ },
+ "S_passes_all_moduli": true,
+ "S_is_maximal_13th_row_always_killed": true,
+ "killedBySample": [
+  {
+   "row": 2,
+   "killedByM": 43
+  },
+  {
+   "row": 5,
+   "killedByM": 23
+  },
+  {
+   "row": 6,
+   "killedByM": 23
+  },
+  {
+   "row": 8,
+   "killedByM": 19
+  },
+  {
+   "row": 9,
+   "killedByM": 19
+  }
+ ]
+}

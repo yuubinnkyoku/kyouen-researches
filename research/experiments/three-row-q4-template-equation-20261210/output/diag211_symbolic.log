@@ -1,0 +1,35 @@
+instances: 81
+distinct coefficient vectors: 17, monomial-form errors: 0, c3!=0: 15
+  P = 2 + 0*ts + 0*s^2 + 0*t^2  [x24]  -> 2 + 0*t^2 = 0: no ts term
+  P = 2 + -1*ts + 1*s^2 + 0*t^2  [x4]  -> c2!=0, c3=0: (m-|c1|t)(m+|c1|t) = -8 (finite factorization, complete)
+  P = 2 + 2*ts + -2*s^2 + 0*t^2  [x4]  -> c2!=0, c3=0: (m-|c1|t)(m+|c1|t) = 16 (finite factorization, complete)
+  P = 2 + 1*ts + -1*s^2 + 0*t^2  [x2]  -> c2!=0, c3=0: (m-|c1|t)(m+|c1|t) = 8 (finite factorization, complete)  SOLS: (1,2)
+  P = 2 + -1*ts + 0*s^2 + 1*t^2  [x4]  -> c2=0: t | c0 -> t <= 2 (finite, complete)  SOLS: (1,3) (2,3)
+  P = 2 + 2*ts + 0*s^2 + -2*t^2  [x4]  -> c2=0: t | c0 -> t <= 2 (finite, complete)
+  P = 2 + 1*ts + 0*s^2 + -1*t^2  [x2]  -> c2=0: t | c0 -> t <= 2 (finite, complete)
+  P = 2 + -1*ts + 0*s^2 + 0*t^2  [x2]  -> c2=0: t | c0 -> t <= 2 (finite, complete)  SOLS: (1,2)
+  P = 2 + -2*ts + 0*s^2 + 0*t^2  [x4]  -> c2=0: t | c0 -> t <= 2 (finite, complete)
+  P = 2 + 1*ts + 0*s^2 + 0*t^2  [x4]  -> c2=0: t | c0 -> t <= 2 (finite, complete)
+  P = -2 + 0*ts + 0*s^2 + 0*t^2  [x12]  -> -2 + 0*t^2 = 0: no ts term
+  P = -2 + 1*ts + -1*s^2 + 0*t^2  [x4]  -> c2!=0, c3=0: (m-|c1|t)(m+|c1|t) = -8 (finite factorization, complete)
+  P = -2 + 2*ts + -2*s^2 + 0*t^2  [x1]  -> c2!=0, c3=0: (m-|c1|t)(m+|c1|t) = -16 (finite factorization, complete)
+  P = -2 + 1*ts + 0*s^2 + -1*t^2  [x4]  -> c2=0: t | c0 -> t <= 2 (finite, complete)  SOLS: (1,3) (2,3)
+  P = -2 + 2*ts + 0*s^2 + -2*t^2  [x1]  -> c2=0: t | c0 -> t <= 2 (finite, complete)  SOLS: (1,2)
+  P = -2 + -2*ts + 0*s^2 + 0*t^2  [x1]  -> c2=0: t | c0 -> t <= 2 (finite, complete)
+  P = -2 + -1*ts + 0*s^2 + 0*t^2  [x4]  -> c2=0: t | c0 -> t <= 2 (finite, complete)
+
+GLOBAL integer solutions (t,s) with 1<=t<s:
+  (1,2): 5 instances
+  (1,3): 8 instances
+  (2,3): 8 instances
+
+XCHECK-A (s<=40): instances 63180, mismatches 0
+grid 211 census by (t,s) [symbolic path]:
+  (1,2): 5 atoms
+  (1,3): 8 atoms
+  (2,3): 8 atoms
+cross-check B (instance counts vs grid census): OK
+Pell-type cases: none (analysis complete for all (t,s))
+DIAG211-SYM ALL PASS
+(node:5757) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

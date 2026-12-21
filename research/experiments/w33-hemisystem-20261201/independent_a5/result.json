@@ -1,0 +1,37 @@
+{
+  "count_hemisystems": 432,
+  "group_order": 51840,
+  "orbit_size": 432,
+  "stabiliser_order_in_G": 120,
+  "stabiliser_order_projective": 60,
+  "element_order_profile": {
+    "1": 1,
+    "2": 1,
+    "3": 20,
+    "4": 30,
+    "5": 24,
+    "6": 20,
+    "10": 24
+  },
+  "element_order_profile_projective": {
+    "1": 1,
+    "2": 15,
+    "3": 20,
+    "5": 24
+  },
+  "is_perfect": true,
+  "centre_order": 2,
+  "orbit_decomposition_on_hemisystem": [
+    20
+  ],
+  "point_stabiliser_order": 3,
+  "point_stabiliser_order_in_G": 6,
+  "stabiliser_type_in_G": "SL(2,5) = binary icosahedral group (perfect central extension 2.A5)",
+  "stabiliser_type_projective": "A5",
+  "is_perfect_projective": true,
+  "centre_order_projective": 1,
+  "contains_minus_I": true,
+  "parent_reported_count": 432,
+  "verdict": "Board 40 points/40 lines confirmed; 432 hemisystems found independently. Sp(4,3) order 51840; all 432 hemisystems form ONE orbit of size 432. Stabiliser in Sp(4,3) has order 120 (contains -I), in PSp(4,3) order 60. The projective stabiliser is A5 (profile {1: 1, 2: 15, 3: 20, 5: 24}); the Sp(4,3) stabiliser is perfect (SL(2,5), binary icosahedral), centre order 2. Action on the 20 points: orbit decomposition [20], point stabiliser order 3 (in projective A5), matching the transitive conjugation action of A5 on its 20 elements of order 3 (explicit permutation equivalence verified: True). The claimed decomposition 1+3+3+3+3+3+3+1 is NOT observed; it is also impossible for a non-trivial A5 action (A5 has no subgroup of index 3, and two fixed points would force the whole simple group to act trivially).",
+  "explicit_action_equivalence_verified": true
+}

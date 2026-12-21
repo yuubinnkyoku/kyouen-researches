@@ -1,0 +1,36 @@
+{
+ "status": "INFEASIBLE",
+ "is_sat": false,
+ "is_infeasible": true,
+ "is_unknown": false,
+ "wall_solve_s": 0.02,
+ "wall_build_s": 0.02,
+ "m": 3,
+ "mode": "exact",
+ "q": 3,
+ "sym": 2,
+ "p1": 4,
+ "perp_rows": true,
+ "total_row": true,
+ "workers": 4,
+ "seed": 0,
+ "time_limit_s": 60.0,
+ "model": {
+  "num_booleans": 40,
+  "num_lines": 40
+ },
+ "stats": {
+  "num_booleans": 0,
+  "num_conflicts": 0,
+  "num_branches": 0,
+  "num_binary_propagations": 0,
+  "num_integer_propagations": 0,
+  "deterministic_time": 0.0,
+  "wall_time": 0.02,
+  "user_time": 0.02
+ },
+ "tag": "calib_q3_m3",
+ "board": "boards/w33_board.txt",
+ "p0": 0,
+ "implied_rows": 41
+}

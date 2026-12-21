@@ -1,0 +1,12 @@
+# bf part FIL — set equality of the pin-compatible f-power image (Lemma FIL/FIL0/FIL2):
+#   odd p, j>=1:          {x^f : x^f = 1 mod p^j} = 1 + p^{min(a,max(j,1+v_p(f)))}Z/p^a
+#   odd p, j=0, (p-1)|f:  image_f(p^a)              = 1 + p^{min(a,1+v_p(f))}Z/p^a
+#   odd p, j=0, (p-1)!|f: image contains an element != 1 mod p (witness property)
+#   p=2, f even, j>=1:     {x^f : x^f = 1 mod 2^j} = 1 + 2^{min(a,max(j,2+v_2(f)))}Z/2^a
+#   p=2, f even, j=0:     image_f(2^a)              = 1 + 2^{min(a,2+v_2(f))}Z/2^a
+#   p=2, f odd, j=0 or 1: pin-compatible image = all units (f-power bijection)
+#   p=2, f odd, j>=2:     {x^f : x^f = 1 mod 2^j} = 1 + 2^{min(a,j)}Z/2^a
+# complete enumeration: f = 1..36, p in the 15 primes <= 47, a = 1..min(6, log_p 20000), j = 0..a.
+# set-equality + witness checks: 6516 ; mismatches: 0
+(node:464) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

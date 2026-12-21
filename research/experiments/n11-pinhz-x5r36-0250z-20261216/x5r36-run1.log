@@ -1,0 +1,63 @@
+PASS X5: walk done files==3291 (3274+b34 6+b35 3+30M 8) | got 3291
+PASS X5: walk third files==3146 esc==13 | got 3146/13
+PASS X5: distinct marked rows==3203 | got 3203
+PASS X5: b34 rows all marked (done+third) | missing set()
+PASS X5: b35 rows all marked (done+third) | missing set()
+PASS X5: 30M rows all marked (done+third) | missing set()
+PASS X5: worklist rows==63758
+PASS X5: dup groups==3597 | got 3597
+PASS X5: open groups==10 (26-16 discharged) | got 10
+PASS X5: open far rows==13 | got 13
+PASS X5: qualifying groups==0 (FULLY DISCHARGED) | got 0
+PASS X5: 15M qualifying==0
+PASS X5: 30M qualifying==0
+PASS X5: exclusions==10 | got 10
+PASS X5: cross-cap partners=={740,1020,1033,1632,1749,1768,2037,2055} | got [740, 1020, 1033, 1632, 1749, 1768, 2037, 2055]
+PASS X5: gate-only==r634 indef-third==r2026
+
+== remaining open far rows (10 excluded groups, 13 far rows) ==
+partner r634   cls=gate-only   grp_size=2 far=r3338
+  gate caps: {15: 'res=2 nodes=7230832'}
+  third caps: {}
+  far r3338   key=1190357676509364256:0 legal=94 s5=482582 class=14102 staged=YES
+partner r740   cls=cross-cap   grp_size=3 far=r30418,r49628
+  gate caps: {15: 'res=1 nodes=13844050'}
+  third caps: {30: 'res=1 clean'} indef=[15]
+  far r30418  key=1152921505160503296:32768 legal=78 s5=920050 class=31584 staged=no
+  far r49628  key=1152921505160503296:32768 legal=78 s5=920050 class=31328 staged=no
+partner r1020  cls=cross-cap   grp_size=2 far=r16166
+  gate caps: {15: 'res=1 nodes=13472132'}
+  third caps: {30: 'res=1 clean'} indef=[15]
+  far r16166  key=1152956688978936832:2267742732288 legal=88 s5=810379 class=26887 staged=no
+partner r1033  cls=cross-cap   grp_size=2 far=r43784
+  gate caps: {15: 'res=1 nodes=14413212'}
+  third caps: {30: 'res=1 clean'} indef=[15]
+  far r43784  key=1155173304957403136:1081344 legal=80 s5=652710 class=19752 staged=no
+partner r1632  cls=cross-cap   grp_size=2 far=r8793
+  gate caps: {15: 'res=1 nodes=14248170'}
+  third caps: {30: 'res=1 clean'} indef=[15]
+  far r8793   key=1153202979583823872:16384 legal=88 s5=527887 class=32729 staged=no
+partner r1749  cls=cross-cap   grp_size=3 far=r39243,r56312
+  gate caps: {15: 'res=1 nodes=14876707'}
+  third caps: {30: 'res=1 clean'} indef=[15]
+  far r39243  key=1155314041908887552:132 legal=91 s5=200604 class=5363 staged=no
+  far r56312  key=1155314041908887552:132 legal=91 s5=200604 class=5383 staged=no
+partner r1768  cls=cross-cap   grp_size=3 far=r27534,r39955
+  gate caps: {15: 'res=1 nodes=14993767'}
+  third caps: {30: 'res=1 clean'} indef=[15]
+  far r27534  key=1155314076268625920:128 legal=83 s5=216779 class=6004 staged=no
+  far r39955  key=1155314076268625920:128 legal=83 s5=216779 class=6037 staged=no
+partner r2026  cls=indef-third grp_size=2 far=r30015
+  gate caps: {30: 'res=1 nodes=29074428'}
+  third caps: {} indef=[15, 30]
+  far r30015  key=1152921504875548672:16 legal=90 s5=719957 class=22309 staged=no
+partner r2037  cls=cross-cap   grp_size=2 far=r36032
+  gate caps: {15: 'res=2 nodes=13531166'}
+  third caps: {30: 'res=2 clean'} indef=[15]
+  far r36032  key=1152925902921797632:16 legal=103 s5=731483 class=23337 staged=no
+partner r2055  cls=cross-cap   grp_size=2 far=r54199
+  gate caps: {15: 'res=2 nodes=13664306'}
+  third caps: {30: 'res=2 clean'} indef=[15]
+  far r54199  key=1152921504675004416:34359739392 legal=108 s5=732428 class=23965 staged=no
+
+X5R36_OK checks=16 BAD=0

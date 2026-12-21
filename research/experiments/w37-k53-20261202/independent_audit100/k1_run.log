@@ -1,0 +1,6 @@
+witness: {'n_raw': 33, 'n_distinct': 33, 'n_pairs': 528, 'n_collinear_pairs': 0, 'hist': {0: 136, 1: 264}, 'partial_ovoid': True, 'size': 33, 'contains_p0': True}
+H: {'n': 343, 'edges': 8232, 'degrees': [48], 'regular': True, 'spectrum': {'-8.0': 126, '-1.0': 48, '6.0': 168, '48.0': 1}}
+cayley: {'pairs_checked': 58653, 'mismatches': 0, 'assoc_failures': 0, 'identity_ok': True, 'connection_set_size': 48, 'expected': 48, 'note': "G = {(a,b,c)} with (a,b,c)(a',b',c')=(a+a'+bc'-cb', b+b', c+c'); S = {(0,b,c) != 0}"}
+spread(file): {'n_lines': 50, 'distinct': 50, 'disjoint': True, 'n_points_covered': 400, 'partitions': True, 'line_sizes': [8]}
+spread(own greedy): {'note': 'randomized greedy over shuffled line orders', 'best_points_covered': 296, 'need_points': 400, 'found': False}
+wrote k1_results.json

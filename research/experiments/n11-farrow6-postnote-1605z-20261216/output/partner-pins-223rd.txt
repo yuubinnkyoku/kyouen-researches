@@ -1,0 +1,11 @@
+# partner-pins-223rd.txt — farrow6 6 far row の同一キー partner pin（出版 223rd raws から抽出・1605z）
+# 出典: research/experiments/n11-10237-lane-harvest-1420z-20261216/output/
+#   raw-gate-passes.txt (sha256 2d2e59fc…, 896 lines) / raw-third.txt (sha256 b95de8a5…, 113 lines)
+# 両ファイルとも同 kit MANIFEST-sha256 と照合済み（byte-exact fetch）
+# 書式: far_row = partner | key lo:hi | legal | gate: result nodes | third pair: result expansions
+r4772 = r3073 | key 1152921504607445024:0 | legal 78 | gate result=2 nodes=2846165 @15M | third pair result=2 expansions=3234635 @15M | keymatch OK
+r11063 = r3064 | key 1152921504607444992:128 | legal 82 | gate result=2 nodes=2073229 @15M | third pair result=2 expansions=2331248 @15M | keymatch OK
+r12981 = r3065 | key 1152921779485351936:0 | legal 90 | gate result=2 nodes=3180906 @15M | third pair result=2 expansions=3668036 @15M | keymatch OK
+r17433 = r3067 | key 1152921504607444992:262144 | legal 92 | gate result=2 nodes=3184828 @15M | third pair result=2 expansions=3637048 @15M | keymatch OK
+r63237 = r3093 | key 1152921504607444992:4 | legal 92 | gate result=2 nodes=2562127 @15M | third pair result=2 expansions=2889750 @15M | keymatch OK
+r18018 = r3101 | key 1224979098653163520:33554433 | legal 92 | gate result=2 nodes=4364740 @15M | third pair result=2 expansions=5048801 @15M | keymatch OK

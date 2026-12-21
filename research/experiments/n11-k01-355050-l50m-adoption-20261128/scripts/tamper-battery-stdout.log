@@ -1,0 +1,21 @@
+# n11 k01 355050 L50M adoption tamper battery stdout (consolidated case-by-case transcript)
+# Disclosure: a host execution-environment reset occurred mid-battery (original working
+# tree lost). All kit inputs were re-fetched from published bytes and re-pinned
+# byte-identically (MANIFEST re-verified), gate_bin rebuilt from the pinned source
+# 9193f5b6 (zig 0.13.0 d45312e6, anchor-at2m GATE-PASS node-exact re-verified), the
+# maker re-run x2 byte-identically (identical increment/merged shas as pre-reset), and
+# the battery executed one case per process (host per-command time cap), each case on
+# its own fresh copy under bats/. Repeated N1-N3 lines below are re-executions inside
+# later case processes (each process re-verifies the fail-closed prefix); all repeats
+# agree byte-for-byte. Source kitbuild inputs re-MANIFEST-verified after the battery.
+N3-ti-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-k01-355050-l50m-thirdimpl-20261128/output/ti/k01.p2.txt
+T2-ti-pair: rc=1 FAIL-CLOSED :: GATE FAILED: third-impl pair mismatch k01
+T3-livegate: rc=1 FAIL-CLOSED :: GATE FAILED: live gate raw != published raw k01
+T4-quarantine: rc=1 FAIL-CLOSED :: GATE FAILED: quarantined key k01
+T5-freshness: rc=1 FAIL-CLOSED :: GATE FAILED: freshness: k01 present in BASE
+N1-replica-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-k01-355050-l50m-escalation-20261128/raws/at50m-k01-p2.raw
+N2-gate-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-k01-355050-l50m-win-cppgate-20261128/output/raw/k01.p1.out
+N3-ti-norepin: rc=1 FAIL-CLOSED :: GATE FAILED: kit MANIFEST mismatch: n11-k01-355050-l50m-thirdimpl-20261128/output/ti/k01.p2.txt
+clean-control: PASS kitout byte-identical: True
+BATTERY: ALL 8 FAIL-CLOSED + CLEAN PASS (4/4)
+BATTERY: ALL 8 FAIL-CLOSED (N1,N2,N3,T1,T2,T3,T4,T5) + CLEAN CONTROL PASS

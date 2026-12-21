@@ -1,0 +1,409 @@
+{
+ "experiment": "research/experiments/w33-blocking-20261201/independent_machinery",
+ "purpose": "validate an exact minimum-hitting-set (blocking number) engine against three boards with known answers",
+ "algorithm": {
+  "state": "bitmask of uncovered lines",
+  "prune": "popcount(uncovered) > line_size * budget_left",
+  "branch": "smallest-index uncovered line, branch over its points",
+  "budget": "increased from 1 until a blocking set exists",
+  "enumeration": "all minimum blocking sets, de-duplicated by point bitmask"
+ },
+ "all_match": true,
+ "validated": true,
+ "notes": [
+  "All three boards reproduce the known (tau, count) exactly, so the minimum-hitting-set machinery is validated.",
+  "The raw enumeration is NOT duplicate free: counting leaves directly overcounts PG(2,3) by 3 and AG(2,4) by 6,803. Results must be de-duplicated by point bitmask (the reported count_minimum is the de-duplicated count).",
+  "The line_size pruning constant is sound only when each point lies on at most line_size lines. That holds for the doily, PG(2,3) and W(3,3) (4 lines per point, line size 4), but not for AG(2,4) (5 > 4); the prune audit shows the bound caused no loss on any of the three boards.",
+  "Each board is independently confirmed by exhaustive subset enumeration (bruteforce.same_set_as_machinery is true everywhere) and by the sound prune audit."
+ ],
+ "boards": [
+  {
+   "board": "doily GQ(2,2)",
+   "points": 15,
+   "lines": 15,
+   "line_size": 3,
+   "tau": 5,
+   "count_minimum": 6,
+   "known_expected": {
+    "tau": 5,
+    "count": 6
+   },
+   "match": true,
+   "seconds": 0.000188,
+   "known_source": "task statement (no prior JSON file); re-derived by exhaustive C(15,5) enumeration below",
+   "structure": {
+    "line_sizes_observed": [
+     3
+    ],
+    "lines_per_point_observed": [
+     3
+    ],
+    "max_lines_per_point": 3,
+    "pairs_covered": 45,
+    "pairs_total": 105,
+    "pair_multiplicity": [
+     1
+    ]
+   },
+   "search": {
+    "nodes": 86,
+    "prune_hits": 41,
+    "raw_leaves": 6,
+    "budget_trace": [
+     {
+      "budget": 1,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 2,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 3,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 4,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 5,
+      "raw_leaves": 6,
+      "unique_leaves": 6,
+      "nodes": 82
+     }
+    ],
+    "prune_bound": "uncovered_count > bound * budget_left",
+    "bound_used": 3,
+    "branch_rule": "smallest-index uncovered line, then its points in index order",
+    "enumeration_raw": 6,
+    "enumeration_unique": 6,
+    "enumeration_duplicate_free": true,
+    "duplicates_removed": 0,
+    "raw_leaf_point_counts": [
+     5
+    ],
+    "duplicate_profile": {
+     "1": 6
+    },
+    "max_multiplicity": 1
+   },
+   "prune_audit": {
+    "bound": 3,
+    "tau": 5,
+    "count": 6,
+    "seconds": 7.1e-05,
+    "same_solution_set": true,
+    "identical_by_construction": true,
+    "bound_is_sound": true
+   },
+   "bruteforce": {
+    "seconds": 0.002603,
+    "covers_of_size_tau_minus_1": 0,
+    "covers_of_size_tau": 6,
+    "same_set_as_machinery": true
+   },
+   "board_build_seconds": 0.000285,
+   "prune_note": "each additional point covers at most max_lines_per_point lines, so the line_size bound is sound exactly when max_lines_per_point <= line_size (here 3 vs 3); the prune audit re-solves with the sound bound 3 and gives the identical solution set",
+   "all_minimum_are_stars": true,
+   "stars": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     5,
+     6,
+     7,
+     8
+    ],
+    [
+     1,
+     5,
+     9,
+     10,
+     11
+    ],
+    [
+     2,
+     6,
+     9,
+     12,
+     13
+    ],
+    [
+     3,
+     7,
+     10,
+     12,
+     14
+    ],
+    [
+     4,
+     8,
+     11,
+     13,
+     14
+    ]
+   ]
+  },
+  {
+   "board": "PG(2,3)",
+   "points": 13,
+   "lines": 13,
+   "line_size": 4,
+   "tau": 4,
+   "count_minimum": 13,
+   "known_expected": {
+    "tau": 4,
+    "count": 13
+   },
+   "match": true,
+   "seconds": 0.000265,
+   "known_source": "research/experiments/pg2q3-blocking-duality-20261128/output/minimal_blocking.json",
+   "structure": {
+    "line_sizes_observed": [
+     4
+    ],
+    "lines_per_point_observed": [
+     4
+    ],
+    "max_lines_per_point": 4,
+    "pairs_covered": 78,
+    "pairs_total": 78,
+    "pair_multiplicity": [
+     1
+    ]
+   },
+   "search": {
+    "nodes": 344,
+    "prune_hits": 3,
+    "raw_leaves": 16,
+    "budget_trace": [
+     {
+      "budget": 1,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 2,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 3,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 4,
+      "raw_leaves": 16,
+      "unique_leaves": 13,
+      "nodes": 341
+     }
+    ],
+    "prune_bound": "uncovered_count > bound * budget_left",
+    "bound_used": 4,
+    "branch_rule": "smallest-index uncovered line, then its points in index order",
+    "enumeration_raw": 16,
+    "enumeration_unique": 13,
+    "enumeration_duplicate_free": false,
+    "duplicates_removed": 3,
+    "raw_leaf_point_counts": [
+     4
+    ],
+    "duplicate_profile": {
+     "1": 12,
+     "4": 1
+    },
+    "max_multiplicity": 4
+   },
+   "prune_audit": {
+    "bound": 4,
+    "tau": 4,
+    "count": 13,
+    "seconds": 0.000195,
+    "same_solution_set": true,
+    "identical_by_construction": true,
+    "bound_is_sound": true
+   },
+   "bruteforce": {
+    "seconds": 0.000539,
+    "covers_of_size_tau_minus_1": 0,
+    "covers_of_size_tau": 13,
+    "same_set_as_machinery": true
+   },
+   "board_build_seconds": 0.000516,
+   "prune_note": "each additional point covers at most max_lines_per_point lines, so the line_size bound is sound exactly when max_lines_per_point <= line_size (here 4 vs 4); the prune audit re-solves with the sound bound 4 and gives the identical solution set"
+  },
+  {
+   "board": "AG(2,4)",
+   "points": 16,
+   "lines": 20,
+   "line_size": 4,
+   "tau": 7,
+   "count_minimum": 1120,
+   "known_expected": {
+    "tau": 7,
+    "count": 1120
+   },
+   "match": true,
+   "seconds": 0.017481,
+   "known_source": "research/experiments/ag2q4-blocking-duality-20261128/output/minimal_blocking.json",
+   "structure": {
+    "line_sizes_observed": [
+     4
+    ],
+    "lines_per_point_observed": [
+     5
+    ],
+    "max_lines_per_point": 5,
+    "pairs_covered": 120,
+    "pairs_total": 120,
+    "pair_multiplicity": [
+     1
+    ]
+   },
+   "search": {
+    "nodes": 27475,
+    "prune_hits": 304,
+    "raw_leaves": 7923,
+    "budget_trace": [
+     {
+      "budget": 1,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 2,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 3,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 4,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 1
+     },
+     {
+      "budget": 5,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 373
+     },
+     {
+      "budget": 6,
+      "raw_leaves": 0,
+      "unique_leaves": 0,
+      "nodes": 5253
+     },
+     {
+      "budget": 7,
+      "raw_leaves": 7923,
+      "unique_leaves": 1120,
+      "nodes": 21845
+     }
+    ],
+    "prune_bound": "uncovered_count > bound * budget_left",
+    "bound_used": 4,
+    "branch_rule": "smallest-index uncovered line, then its points in index order",
+    "enumeration_raw": 7923,
+    "enumeration_unique": 1120,
+    "enumeration_duplicate_free": false,
+    "duplicates_removed": 6803,
+    "raw_leaf_point_counts": [
+     7
+    ],
+    "duplicate_profile": {
+     "3": 244,
+     "4": 360,
+     "5": 239,
+     "6": 8,
+     "7": 28,
+     "8": 8,
+     "9": 15,
+     "10": 22,
+     "11": 29,
+     "12": 17,
+     "13": 14,
+     "14": 14,
+     "15": 28,
+     "16": 12,
+     "17": 9,
+     "18": 13,
+     "19": 2,
+     "20": 7,
+     "21": 2,
+     "22": 5,
+     "23": 5,
+     "25": 4,
+     "26": 4,
+     "27": 3,
+     "30": 3,
+     "31": 1,
+     "32": 3,
+     "35": 1,
+     "36": 2,
+     "39": 1,
+     "41": 2,
+     "43": 1,
+     "45": 1,
+     "46": 1,
+     "48": 1,
+     "49": 1,
+     "50": 1,
+     "51": 1,
+     "54": 1,
+     "55": 1,
+     "56": 1,
+     "57": 1,
+     "59": 1,
+     "64": 1,
+     "67": 1,
+     "74": 1
+    },
+    "max_multiplicity": 74
+   },
+   "prune_audit": {
+    "bound": 5,
+    "tau": 7,
+    "count": 1120,
+    "seconds": 0.016677,
+    "same_solution_set": true,
+    "identical_by_construction": false,
+    "bound_is_sound": false
+   },
+   "bruteforce": {
+    "seconds": 0.016337,
+    "covers_of_size_tau_minus_1": 0,
+    "covers_of_size_tau": 1120,
+    "same_set_as_machinery": true
+   },
+   "board_build_seconds": 0.00022,
+   "prune_note": "each additional point covers at most max_lines_per_point lines, so the line_size bound is sound exactly when max_lines_per_point <= line_size (here 5 vs 4); the prune audit re-solves with the sound bound 5 and gives the identical solution set"
+  }
+ ]
+}

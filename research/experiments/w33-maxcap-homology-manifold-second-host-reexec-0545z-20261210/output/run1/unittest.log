@@ -1,0 +1,45 @@
+test_betti_matches_round_66 (test_links.TestBoardBetti.test_betti_matches_round_66) ... ok
+test_cycle_is_a_one_manifold (test_links.TestCensusOnHandComplexes.test_cycle_is_a_one_manifold) ... ok
+test_join_of_two_spheres_is_a_six_manifold (test_links.TestCensusOnHandComplexes.test_join_of_two_spheres_is_a_six_manifold)
+A 6-dimensional control, which the first version of this suite lacked. ... ok
+test_lower_dimensional_facet_breaks_purity (test_links.TestCensusOnHandComplexes.test_lower_dimensional_facet_breaks_purity) ... ok
+test_path_is_not_a_manifold (test_links.TestCensusOnHandComplexes.test_path_is_not_a_manifold) ... ok
+test_single_triangle_is_not_a_manifold (test_links.TestCensusOnHandComplexes.test_single_triangle_is_not_a_manifold) ... ok
+test_tetrahedron_boundary_is_a_two_manifold (test_links.TestCensusOnHandComplexes.test_tetrahedron_boundary_is_a_two_manifold) ... ok
+test_failure_count_and_sizes (test_links.TestDeltaFailsExactlyAtTheTrappedCaps.test_failure_count_and_sizes) ... ok
+test_failures_are_the_closure_of_the_trapped_four_caps (test_links.TestDeltaFailsExactlyAtTheTrappedCaps.test_failures_are_the_closure_of_the_trapped_four_caps) ... ok
+test_m_is_delta_minus_exactly_the_ninety_caps (test_links.TestDeltaFailsExactlyAtTheTrappedCaps.test_m_is_delta_minus_exactly_the_ninety_caps) ... ok
+test_vertex_link_of_delta_gains_nine_two_spheres (test_links.TestDeltaFailsExactlyAtTheTrappedCaps.test_vertex_link_of_delta_gains_nine_two_spheres) ... ok
+test_f_vector_and_betti_agree_on_the_euler_characteristic (test_links.TestEulerConsistency.test_f_vector_and_betti_agree_on_the_euler_characteristic)
+chi from the face counts must equal chi from the Betti numbers. ... ok
+test_boards_block (test_links.TestLinksArtifact.test_boards_block) ... /home/user/stage/w33-run1/experiments/w33-maxcap-homology-manifold-20261210/test_links.py:321: ResourceWarning: unclosed file <_io.BufferedReader name='/home/user/stage/w33-run1/experiments/w33-maxcap-homology-manifold-20261210/output/links.json'>
+  self.hashes = {p: hashlib.sha256(open(os.path.join(HERE, p), "rb").read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_digest (test_links.TestLinksArtifact.test_digest) ... ok
+test_w33_block (test_links.TestLinksArtifact.test_w33_block) ... ok
+test_betti_patterns_by_face_size (test_links.TestMaximumCapComplex.test_betti_patterns_by_face_size) ... ok
+test_every_link_is_a_sphere (test_links.TestMaximumCapComplex.test_every_link_is_a_sphere) ... ok
+test_every_six_cap_lies_in_two_maximum_caps (test_links.TestMaximumCapComplex.test_every_six_cap_lies_in_two_maximum_caps) ... ok
+test_link_euler_characteristics_match_the_spheres (test_links.TestMaximumCapComplex.test_link_euler_characteristics_match_the_spheres)
+Consistency of the two recorded numbers of each link: chi(S^d) = 1 + (-1)^d. ... ok
+test_link_f_vectors_by_face_size (test_links.TestMaximumCapComplex.test_link_f_vectors_by_face_size)
+The published f-vector table, pinned exactly. ... ok
+test_pd_test_is_necessary_not_sufficient (test_links.TestMaximumCapComplex.test_pd_test_is_necessary_not_sufficient) ... ok
+test_pd_test_passes_only_here (test_links.TestMaximumCapComplex.test_pd_test_passes_only_here) ... ok
+test_the_ring_supplies_the_pairing (test_links.TestMaximumCapComplex.test_the_ring_supplies_the_pairing) ... ok
+test_vertex_link (test_links.TestMaximumCapComplex.test_vertex_link) ... ok
+test_vertex_link_has_the_homology_of_s5 (test_links.TestMaximumCapComplex.test_vertex_link_has_the_homology_of_s5) ... ok
+test_circle_and_path (test_links.TestSpherePredicate.test_circle_and_path) ... ok
+test_empty_complex_is_s_minus_one (test_links.TestSpherePredicate.test_empty_complex_is_s_minus_one) ... ok
+test_sphere_and_ball (test_links.TestSpherePredicate.test_sphere_and_ball) ... ok
+test_two_points_is_s_zero (test_links.TestSpherePredicate.test_two_points_is_s_zero) ... ok
+test_closure_is_downward_closed (test_links.TestSubsetsAndLinks.test_closure_is_downward_closed) ... ok
+test_link_of_a_single_facet_is_empty (test_links.TestSubsetsAndLinks.test_link_of_a_single_facet_is_empty) ... ok
+test_link_of_a_triangle_recovers_the_opposite_edge (test_links.TestSubsetsAndLinks.test_link_of_a_triangle_recovers_the_opposite_edge) ... ok
+test_subsets_are_all_and_unique (test_links.TestSubsetsAndLinks.test_subsets_are_all_and_unique) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 60.332s
+
+OK

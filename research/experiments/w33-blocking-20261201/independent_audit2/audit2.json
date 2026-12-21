@@ -1,0 +1,2007 @@
+{
+ "meta": {
+  "audit": "independent consistency audit #2 of K1465 and K1466 against their artifacts",
+  "directory": "research/experiments/w33-blocking-20261201/independent_audit2",
+  "created": "2026-12-01T02:26:15+0900",
+  "snapshot": {
+   "research/knowledge/items/K1465-w33-blocking-number-eleven.md": {
+    "bytes": 7558,
+    "sha256": "4a207f8d29b97a53b7e2a82feafdec92a1012a2a02f8e3f021db7617d8b0c5ff",
+    "mtime": "2026-12-01 01:59:42"
+   },
+   "research/knowledge/items/K1466-uniform-board-blocking-number-table.md": {
+    "bytes": 7573,
+    "sha256": "a3b92671ec3e9d346a0cf3e176850d4fef049a74d16bbd3439ca8a787b2cb339",
+    "mtime": "2026-12-01 02:18:52"
+   }
+  },
+  "note": "K1466 was edited during the audit (02:14:58 and 02:18:52); the 02:18:52 snapshot is audited.",
+  "rules": [
+   "no git command was run",
+   "no existing file was modified or deleted",
+   "files were created only under independent_audit2/"
+  ],
+  "scripts": [
+   "verify_math.py -> math_results.json",
+   "check_yaml.py -> yaml_results.json",
+   "build_audit.py -> AUDIT.md, audit2.json"
+  ]
+ },
+ "counts": {
+  "claim_units": 102,
+  "k1465_claims": 45,
+  "k1466_claims": 57,
+  "k1466_table_rows": 18,
+  "k1466_notice_rows": 10,
+  "numeric_values_approx": 357,
+  "match": 100,
+  "mismatch": 1,
+  "unverifiable": 1,
+  "absent": 0
+ },
+ "claims": [
+  {
+   "id": "K1465-01",
+   "item": "K1465",
+   "line": 3,
+   "quote": "title: \"W(3,3) のブロッキング数は 11 — 最小ブロッキング集合は 360 個の C(P,U)（単一 Sp(4,3) 軌道）、最大の直線を含まない集合は 29 点\"",
+   "numbers": "11, 360, 29",
+   "verdict": "MATCH",
+   "evidence": "independent_struct2/result.json tau=11, count_minimum=360, orbit_size=360; independent_maxset/result.json max_size=29, count_maximum=360; audit2 recomputation",
+   "locator": "struct2 result.json: tau, count_minimum, orbit_size; maxset result.json: max_size, count_maximum; math_results.json W33",
+   "note": ""
+  },
+  {
+   "id": "K1465-02",
+   "item": "K1465",
+   "line": 8,
+   "quote": "aliases: blocking number of W(3,3) equals 11 / 360 minimum blocking sets of GQ(3,3) / largest line-free set of W(3,3) has 29 points",
+   "numbers": "11, 360, 29",
+   "verdict": "MATCH",
+   "evidence": "same as K1465-01",
+   "locator": "aliases lines 8-10",
+   "note": ""
+  },
+  {
+   "id": "K1465-03",
+   "item": "K1465",
+   "line": 14,
+   "quote": "note: W(3,3) の最大 partial ovoid が 7 であること（サイズ 10 の ovoid が無いこと）を使う",
+   "numbers": "7, 10",
+   "verdict": "MATCH",
+   "evidence": "output/w33_blocking_family.json lower_bound.max_partial_ovoid=7, tau_ge=11; K1463; audit2 recomputation",
+   "locator": "w33_blocking_family.json lower_bound; math_results.json W33.partial_ovoids max_size=7, size_10=0",
+   "note": ""
+  },
+  {
+   "id": "K1465-04",
+   "item": "K1465",
+   "line": 24,
+   "quote": "note: C(P,U) 構成の生成と検証（360 個、各 11 点、全直線と交わり、最大交点数 2）",
+   "numbers": "360, 11, 2",
+   "verdict": "MATCH",
+   "evidence": "w33_blocking_family.json upper_bound.distinct_sets=360, all_blocking=true, all_caps_no_3_collinear=true, max_intersection_histogram={2:360}; audit2 recomputation",
+   "locator": "w33_blocking_family.json upper_bound; math_results.json W33.family_profiles",
+   "note": ""
+  },
+  {
+   "id": "K1465-05",
+   "item": "K1465",
+   "line": 27,
+   "quote": "note: 下界（最大 partial ovoid 7）と上界（360 個の 11 点ブロッキング集合）の検証結果",
+   "numbers": "7, 360, 11",
+   "verdict": "MATCH",
+   "evidence": "w33_blocking_family.json lower_bound/upper_bound",
+   "locator": "w33_blocking_family.json",
+   "note": ""
+  },
+  {
+   "id": "K1465-06",
+   "item": "K1465",
+   "line": 30,
+   "quote": "note: 360 個の完全列挙、C(P,U) との全単射、Sp(4,3) 単一軌道（360・144 = 51,840）",
+   "numbers": "360, 144, 51840",
+   "verdict": "MATCH",
+   "evidence": "independent_struct2/result.json count_minimum=360, family_match_details.equal_family=true, orbit_size=360, stabiliser_size=144, group_order=51840; audit2 recomputation",
+   "locator": "struct2 result.json; math_results.json W33.symmetry",
+   "note": ""
+  },
+  {
+   "id": "K1465-07",
+   "item": "K1465",
+   "line": 33,
+   "quote": "note: Q(4,3) の双対模型と ILP による独立再計算（tau 11、360 個）",
+   "numbers": "11, 360",
+   "verdict": "MATCH",
+   "evidence": "independent_dual/result.json tau=11, count_minimum=360, ilp_cross_check.set_cover.optimum=11; independent_dual/crosscheck_output.txt: 360 MILP solves, sets equal",
+   "locator": "dual result.json: tau, count_minimum; crosscheck_output.txt line 11",
+   "note": ""
+  },
+  {
+   "id": "K1465-08",
+   "item": "K1465",
+   "line": 36,
+   "quote": "note: サイズ別ブロッキング集合数（10 が 0、11 が 360、12 が 10,480、13 が 193,360）",
+   "numbers": "10→0, 11→360, 12→10480, 13→193360",
+   "verdict": "MATCH",
+   "evidence": "independent_near/result.json blocking_counts; independent_struct2/result.json counts_by_exact_size {10:0,11:360,12:10480}; audit2 exact enumeration: 0 and 360",
+   "locator": "near result.json blocking_counts; struct2 result.json counts_by_exact_size; math_results.json W33.blocking_exact",
+   "note": ""
+  },
+  {
+   "id": "K1465-09",
+   "item": "K1465",
+   "line": 39,
+   "quote": "note: 直線を含まない最大集合 29 点と 360 個の独立計算",
+   "numbers": "29, 360",
+   "verdict": "MATCH",
+   "evidence": "independent_maxset/result.json max_size=29, count_maximum=360, count_at_max_minus_1=10480",
+   "locator": "maxset result.json: max_size, count_maximum",
+   "note": ""
+  },
+  {
+   "id": "K1465-10",
+   "item": "K1465",
+   "line": 42,
+   "quote": "note: 最小ヒッティング集合エンジンを既知の 3 盤（doily 5/6、PG(2,3) 4/13、AG(2,4) 7/1,120）で検証",
+   "numbers": "5/6, 4/13, 7/1120",
+   "verdict": "MATCH",
+   "evidence": "independent_machinery/result.json boards[0] doily tau=5,count=6; boards[1] PG(2,3) tau=4,count=13; boards[2] AG(2,4) tau=7,count=1120; audit2 recomputation PG(2,3) and AG(2,4)",
+   "locator": "machinery result.json boards[]; math_results.json PG(2,3), AG(2,4)",
+   "note": ""
+  },
+  {
+   "id": "K1465-11",
+   "item": "K1465",
+   "line": 45,
+   "quote": "note: 既知の下界 q²+1+(q−1)/3 と q²+q 構成の文献整理（要旨のみ確認）",
+   "numbers": "q²+1+(q−1)/3 (q=3: 10.67)",
+   "verdict": "MATCH",
+   "evidence": "independent_lit/LIT.md C4 (2001 lower bound, abstract only), C6 (q²+q construction, inferred); LIT §7 records the full text was unreadable",
+   "locator": "LIT.md C4, C6, §7",
+   "note": ""
+  },
+  {
+   "id": "K1465-12",
+   "item": "K1465",
+   "line": 46,
+   "quote": "scope: W(3,3) = GQ(3,3)（40 点、40 直線、各直線 4 点）。… s = 3（直線を 1 本も含まない）ゲーム…",
+   "numbers": "40, 40, 4, s=3",
+   "verdict": "MATCH",
+   "evidence": "audit2 board construction: 40 points, 40 lines, 4 points/line; s=L−1=3",
+   "locator": "math_results.json W33.board",
+   "note": ""
+  },
+  {
+   "id": "K1465-13",
+   "item": "K1465",
+   "line": 47,
+   "quote": "evidence: 下界は incidence 数え上げ 4b ≥ 40 から b ≥ 10、等号はどの 2 点も非共線な 10 点（ovoid）を要求するが、W(3,3) の最大 partial ovoid は 7 なので b ≥ 11（K1463）",
+   "numbers": "4b≥40, b≥10, 10, 7, 11",
+   "verdict": "MATCH",
+   "evidence": "arithmetic + w33_blocking_family.json lower_bound; audit2 partial ovoid enumeration",
+   "locator": "w33_blocking_family.json lower_bound; math_results.json W33.partial_ovoids",
+   "note": ""
+  },
+  {
+   "id": "K1465-14",
+   "item": "K1465",
+   "line": 47,
+   "quote": "evidence: …40 点の各 P と極平面 perp(P) 内の P を通らない射影直線 U（各 9 本）から 360 個の 11 点集合が得られ、すべてが全直線と交わり（各直線とは高々 2 点で交わる）、互いに相異なる。",
+   "numbers": "40, 9, 360, 11, 2",
+   "verdict": "MATCH",
+   "evidence": "audit2 recomputation: U choices 9, family 360, size 11, hist (0,36,4,0,0)",
+   "locator": "math_results.json W33.U_choices_per_polar_plane, family_size, family_profiles",
+   "note": ""
+  },
+  {
+   "id": "K1465-15",
+   "item": "K1465",
+   "line": 47,
+   "quote": "evidence: よって tau = 11、K = 40 − 11 = 29。完全性はサイズ別全数（10 が 0、11 が 360）を 2 実装と ILP で確認し、…単一軌道（サイズ 360、固定群 144）",
+   "numbers": "11, 40−11=29, 10→0, 11→360, 360, 144",
+   "verdict": "MATCH",
+   "evidence": "struct2 tau=11; maxset max_size=29; near 10:0/11:360; struct2 orbit 360, stabiliser 144; audit2",
+   "locator": "struct2 result.json; maxset result.json; near result.json; math_results.json",
+   "note": ""
+  },
+  {
+   "id": "K1465-16",
+   "item": "K1465",
+   "line": 50,
+   "quote": "# W(3,3) のブロッキング数 11",
+   "numbers": "11",
+   "verdict": "MATCH",
+   "evidence": "heading",
+   "locator": "line 50",
+   "note": ""
+  },
+  {
+   "id": "K1465-17",
+   "item": "K1465",
+   "line": 54,
+   "quote": "点は `F_3^4` の 1 次元部分空間 40 個、直線は…等方 2-空間 40 個（各 4 点）",
+   "numbers": "40, 40, 4",
+   "verdict": "MATCH",
+   "evidence": "audit2 board construction",
+   "locator": "math_results.json W33.board",
+   "note": ""
+  },
+  {
+   "id": "K1465-18",
+   "item": "K1465",
+   "line": 56,
+   "quote": "1 点は 4 直線上にあり、2 点は高々 1 直線を共有する。",
+   "numbers": "4, 1",
+   "verdict": "MATCH",
+   "evidence": "audit2: lines_per_point [4], max_lines_through_point_pair 1",
+   "locator": "math_results.json W33.board",
+   "note": ""
+  },
+  {
+   "id": "K1465-19",
+   "item": "K1465",
+   "line": 57,
+   "quote": "全射影直線（2 次元部分空間）は 130 本で、うち 40 本が自己双対（= 直線）、90 本が非退化。",
+   "numbers": "130, 40, 90",
+   "verdict": "MATCH",
+   "evidence": "audit2: 130 two-spaces, 40 self-polar, 90 non-degenerate",
+   "locator": "math_results.json W33.projective_lines",
+   "note": ""
+  },
+  {
+   "id": "K1465-20",
+   "item": "K1465",
+   "line": 61,
+   "quote": "`b` 点のブロッキング集合は高々 `4b` 本の直線を覆うので `4b ≥ 40`、すなわち `b ≥ 10`。",
+   "numbers": "4b, 40, 10",
+   "verdict": "MATCH",
+   "evidence": "arithmetic (40 lines, 4 lines/point)",
+   "locator": "counting argument",
+   "note": ""
+  },
+  {
+   "id": "K1465-21",
+   "item": "K1465",
+   "line": 62,
+   "quote": "等号 `b = 10` では 40 個の incidence がすべて相異なる必要があり、10 点はどの 2 点も非共線でなければならない。それはサイズ 10 の ovoid だが、W(3,3) の最大 partial ovoid は 7 である（K1463、40,055 個の全列挙）。よって **`tau ≥ 11`**。",
+   "numbers": "10, 40, 7, 40055, 11",
+   "verdict": "MATCH",
+   "evidence": "w33_blocking_family.json partial_ovoids_by_size sum=40055, max=7; audit2 enumeration",
+   "locator": "w33_blocking_family.json lower_bound; math_results.json W33.partial_ovoids.total=40055",
+   "note": ""
+  },
+  {
+   "id": "K1465-22",
+   "item": "K1465",
+   "line": 66,
+   "quote": "（サイズ 10 のブロッキング集合が存在しないことは、ブロッキング集合の全数計算でも直接確認されている: サイズ 10 は 0 個。）",
+   "numbers": "10, 0",
+   "verdict": "MATCH",
+   "evidence": "near/struct2 counts 10:0; audit2 exact enumeration count_size_le_10=0",
+   "locator": "near result.json; struct2 result.json; math_results.json W33.blocking_exact",
+   "note": ""
+  },
+  {
+   "id": "K1465-23",
+   "item": "K1465",
+   "line": 70,
+   "quote": "点 `P` と、`P` の極平面 `perp(P)`（13 点）の内部にあり `P` を通らない射影直線 `U`（4 点）に対し",
+   "numbers": "13, 4",
+   "verdict": "MATCH",
+   "evidence": "audit2: perp_point sizes [13], line size 4",
+   "locator": "math_results.json W33.perp_point_sizes",
+   "note": ""
+  },
+  {
+   "id": "K1465-24",
+   "item": "K1465",
+   "line": 76,
+   "quote": "と置く。`|perp(P) \\ (U ∪ {P})| = 13 − 4 − 1 = 8`、`|perp(U) \\ {P}| = 4 − 1 = 3` なので `|C(P,U)| = 11`。",
+   "numbers": "13−4−1=8, 4−1=3, 11",
+   "verdict": "MATCH",
+   "evidence": "set sizes; audit2 family size 11",
+   "locator": "arithmetic; math_results.json W33.family_size",
+   "note": ""
+  },
+  {
+   "id": "K1465-25",
+   "item": "K1465",
+   "line": 77,
+   "quote": "各 `P` について `U` の選び方は 9 通り（`perp(P)/P` の 2 次元空間の射影直線の数）なので、`40 × 9 = 360` 個の集合が得られる。",
+   "numbers": "9, 40, 360",
+   "verdict": "MATCH",
+   "evidence": "audit2: exactly 9 two-spaces U in perp(P) with P not in U; 40×9 family = 360",
+   "locator": "math_results.json W33.U_choices_per_polar_plane=[9], family_size=360",
+   "note": "Number 9 is correct; the parenthetical derivation is loose (see findings F2)."
+  },
+  {
+   "id": "K1465-26",
+   "item": "K1465",
+   "line": 80,
+   "quote": "- この 360 個は互いに相異なる（全単射）。",
+   "numbers": "360",
+   "verdict": "MATCH",
+   "evidence": "audit2: 360 distinct sets from 360 (P,U) pairs; struct2 bijection",
+   "locator": "math_results.json W33.family_size; struct2 result.json",
+   "note": ""
+  },
+  {
+   "id": "K1465-27",
+   "item": "K1465",
+   "line": 81,
+   "quote": "- どれも全 40 直線と交わる。しかも**どの直線とも高々 2 点で交わる**ので、11 点集合は cap（3 点共線なし）でもある。",
+   "numbers": "40, 2, 11, 3",
+   "verdict": "MATCH",
+   "evidence": "audit2: all 360 meet all 40 lines; max intersection 2; no 3 collinear",
+   "locator": "math_results.json W33.family_profiles",
+   "note": ""
+  },
+  {
+   "id": "K1465-28",
+   "item": "K1465",
+   "line": 83,
+   "quote": "`P` を通る 4 直線はそれぞれ 2 点で交わり、残り 36 直線は 1 点で交わる。",
+   "numbers": "4, 2, 36, 1",
+   "verdict": "MATCH",
+   "evidence": "audit2: 4 lines through P meet 2; 36 others meet 1",
+   "locator": "math_results.json W33.family_profiles",
+   "note": ""
+  },
+  {
+   "id": "K1465-29",
+   "item": "K1465",
+   "line": 84,
+   "quote": "- したがって `tau ≤ 11`。",
+   "numbers": "11",
+   "verdict": "MATCH",
+   "evidence": "explicit family",
+   "locator": "math_results.json",
+   "note": ""
+  },
+  {
+   "id": "K1465-30",
+   "item": "K1465",
+   "line": 86,
+   "quote": "下界と合わせて **`tau(W(3,3)) = 11`**、そして補集合双対性（K1365）より**直線を 1 本も含まない最大集合は `40 − 11 = 29` 点**、その極値は 360 個の補集合。",
+   "numbers": "11, 40−11=29, 360",
+   "verdict": "MATCH",
+   "evidence": "struct2 tau=11; maxset max_size=29, count 360; audit2",
+   "locator": "struct2 result.json; maxset result.json; math_results.json",
+   "note": ""
+  },
+  {
+   "id": "K1465-31",
+   "item": "K1465",
+   "line": 91,
+   "quote": "サイズ別のブロッキング集合の全数: **10 が 0、11 が 360、12 が 10,480、13 が 193,360**。",
+   "numbers": "10→0, 11→360, 12→10480, 13→193360",
+   "verdict": "MATCH",
+   "evidence": "near/struct2 counts; audit2 0/360",
+   "locator": "near result.json; struct2 result.json",
+   "note": ""
+  },
+  {
+   "id": "K1465-32",
+   "item": "K1465",
+   "line": 92,
+   "quote": "2 つの独立な探索木と、ILP（HiGHS, 360 回の求解）が同じ 360 個を返す。",
+   "numbers": "2, 360, 360",
+   "verdict": "MATCH",
+   "evidence": "independent_dual/crosscheck_output.txt: main search + (A) smallest-point DFS (2 search trees), (B) 360 MILP solves, all equal; struct2/near independent",
+   "locator": "crosscheck_output.txt line 11; struct2 result.json; near result.json",
+   "note": "The 360 MILP solves are in crosscheck_output.txt, not in the listed artifact result.json (which records 2 ILP solves) — see finding F4."
+  },
+  {
+   "id": "K1465-33",
+   "item": "K1465",
+   "line": 93,
+   "quote": "11 個の集合はちょうど `C(P,U)` 族と一致し、`Sp(4,3)`（位数 51,840）の**単一軌道**。固定群の位数は 144（射影群では 72）で `360 × 144 = 51,840`。",
+   "numbers": "11, 51840, 360, 144, 72, 360×144=51840",
+   "verdict": "MATCH",
+   "evidence": "struct2 orbit_size=360, stabiliser_size=144, stabiliser_size_projective=72, group_order=51840; audit2 transvection orbit 360 and formula 3^4*(3^2-1)*(3^4-1)=51840",
+   "locator": "struct2 result.json; math_results.json W33.symmetry",
+   "note": ""
+  },
+  {
+   "id": "K1465-34",
+   "item": "K1465",
+   "line": 95,
+   "quote": "11 点集合の同値類は 1 種類だけ: 直線との交わり方のヒストグラムは `(0, 36, 4, 0, 0)`（0 点・3 点・4 点で交わる直線は無い）、誘導共線グラフは `4K_2 + 3K_1`。",
+   "numbers": "11, (0,36,4,0,0), 0/3/4, 4K2+3K1 (4+3=7 components, 11 vertices)",
+   "verdict": "MATCH",
+   "evidence": "struct2 line_intersection_histogram {0:0,1:36,2:4,3:0,4:0}, induced graph 4K2+3K1; audit2 identical histogram and component sizes (1,1,1,2,2,2,2)",
+   "locator": "struct2 result.json; math_results.json W33.family_profiles",
+   "note": ""
+  },
+  {
+   "id": "K1465-35",
+   "item": "K1465",
+   "line": 97,
+   "quote": "補集合（29 点）の側: 36 直線が 3 点、`P` を通る 4 直線が 2 点を含む。",
+   "numbers": "29, 36, 3, 4, 2",
+   "verdict": "MATCH",
+   "evidence": "audit2 complement multiset {2:4,3:36}",
+   "locator": "math_results.json W33.complements",
+   "note": ""
+  },
+  {
+   "id": "K1465-36",
+   "item": "K1465",
+   "line": 101,
+   "quote": "- 偶数 `q` では `tau(W(3,q)) = q²+1`（ovoid）であることが知られている。",
+   "numbers": "q²+1 (symbolic)",
+   "verdict": "MATCH",
+   "evidence": "LIT.md C2 (Metsch 2004, abstract; even q); doily q=2: tau 5 = 2²+1",
+   "locator": "LIT.md C2; TABLE.md doily row",
+   "note": ""
+  },
+  {
+   "id": "K1465-37",
+   "item": "K1465",
+   "line": 102,
+   "quote": "奇数 `q` では `tau > q²+1+(q−1)/3` という下界が 2001 年に報告されている。",
+   "numbers": "2001, q²+1+(q−1)/3",
+   "verdict": "MATCH",
+   "evidence": "LIT.md C4 (Eisfeld–Storme–Szőnyi–Sziklai 2001, abstract only)",
+   "locator": "LIT.md C4, §7",
+   "note": ""
+  },
+  {
+   "id": "K1465-38",
+   "item": "K1465",
+   "line": 103,
+   "quote": "`q = 3` では `q²+1+(q−1)/3 = 10.67` なので下界は 11 で、本計算は**この下界を達成**する。",
+   "numbers": "3, 10.67, 11",
+   "verdict": "MATCH",
+   "evidence": "9+1+2/3=10.666…→10.67; bound 11; tau=11",
+   "locator": "arithmetic; math_results.json",
+   "note": ""
+  },
+  {
+   "id": "K1465-39",
+   "item": "K1465",
+   "line": 104,
+   "quote": "- 極平面から極点を除いた 12 点集合 `perp(P) \\ {P}` はブロッキング集合なので `tau ≤ q²+q = 12` が初等的に分かる。",
+   "numbers": "12, q²+q=12",
+   "verdict": "MATCH",
+   "evidence": "perp(P) has 13 points; the 12-set blocks every line; 9+3=12; LIT C6 (inferred elementary)",
+   "locator": "math_results.json W33.perp_point_sizes; LIT.md C6",
+   "note": ""
+  },
+  {
+   "id": "K1465-40",
+   "item": "K1465",
+   "line": 105,
+   "quote": "本計算の 11 はこれを 1 だけ改善する。",
+   "numbers": "11, 1",
+   "verdict": "MATCH",
+   "evidence": "12−11=1",
+   "locator": "arithmetic",
+   "note": ""
+  },
+  {
+   "id": "K1465-41",
+   "item": "K1465",
+   "line": 106,
+   "quote": "つまり **`q²+q` 構成は `q = 3` で最適ではない**。",
+   "numbers": "q=3",
+   "verdict": "MATCH",
+   "evidence": "tau=11 < 12",
+   "locator": "struct2 result.json tau=11",
+   "note": ""
+  },
+  {
+   "id": "K1465-42",
+   "item": "K1465",
+   "line": 107,
+   "quote": "`q ≥ 5` の厳密値は本計算の範囲外（文献の下界は `q = 5` で 28）。",
+   "numbers": "5, 28",
+   "verdict": "MATCH",
+   "evidence": "LIT.md §1.1: q=5 published window 28 ≤ τ ≤ 30, lower from C4",
+   "locator": "LIT.md §1.1, values[3]",
+   "note": ""
+  },
+  {
+   "id": "K1465-43",
+   "item": "K1465",
+   "line": 111,
+   "quote": "「360 個で尽きる」ことは有限全数計算（と 2 実装・ILP の一致）に基づく。下界 11 と明示構成は証明だが、完全性は計算。",
+   "numbers": "360, 2, 11",
+   "verdict": "MATCH",
+   "evidence": "completeness by enumeration (struct2/near/maxset/dual/ILP) and lower bound 11 by counting + K1463 computation",
+   "locator": "struct2 result.json; near result.json; dual crosscheck_output.txt",
+   "note": "Provenance nuance: the lower bound relies on K1463's exhaustive computation (max partial ovoid = 7), so 'proof' is conditional on that computation — see finding F3."
+  },
+  {
+   "id": "K1465-44",
+   "item": "K1465",
+   "line": 113,
+   "quote": "- 文献値は要旨レベルの確認で、`q ≥ 5` の比較は未計算。",
+   "numbers": "q≥5",
+   "verdict": "MATCH",
+   "evidence": "LIT.md §7 (abstract only, full text unreadable); q≥5 not computed",
+   "locator": "LIT.md §7",
+   "note": ""
+  },
+  {
+   "id": "K1465-45",
+   "item": "K1465",
+   "line": 114,
+   "quote": "- `C(P,U)` の記述は「各直線と高々 2 点で交わる」ことを含むため、11 点集合が同時に cap でもあるという強い性質を持つ。この現象が一般の `q` で起きるかは不明。",
+   "numbers": "2, 11",
+   "verdict": "MATCH",
+   "evidence": "audit2: all 360 cap with max intersection 2",
+   "locator": "math_results.json W33.family_profiles",
+   "note": ""
+  },
+  {
+   "id": "K1466-01",
+   "item": "K1466",
+   "line": 3,
+   "quote": "title: \"一様盤のブロッキング数 tau = |P| − K と極値集合の個数 — 18 盤のクロスボード表\"",
+   "numbers": "18",
+   "verdict": "MATCH",
+   "evidence": "the item's table has 18 rows (lines 67-84)",
+   "locator": "K1466 table rows",
+   "note": ""
+  },
+  {
+   "id": "K1466-02",
+   "item": "K1466",
+   "line": 8,
+   "quote": "aliases: cross-board blocking number table / tau equals number of points minus K / extremal count versus total minimal blocking sets",
+   "numbers": "—",
+   "verdict": "MATCH",
+   "evidence": "aliases; identity §1",
+   "locator": "K1466 body §1",
+   "note": ""
+  },
+  {
+   "id": "K1466-03",
+   "item": "K1466",
+   "line": 14,
+   "quote": "relations depends_on K1365 note: 補集合双対性（極大安全集合 ↔ 極小ブロッキング集合）",
+   "numbers": "—",
+   "verdict": "MATCH",
+   "evidence": "K1365 (status proved) states the duality",
+   "locator": "K1365-blocking-duality.md",
+   "note": ""
+  },
+  {
+   "id": "K1466-04",
+   "item": "K1466",
+   "line": 17,
+   "quote": "relations related K1465 note: W(3,3) の tau = 11 と 360 個の最小ブロッキング集合",
+   "numbers": "11, 360",
+   "verdict": "MATCH",
+   "evidence": "K1465 + struct2/near/maxset",
+   "locator": "K1465; struct2 result.json",
+   "note": ""
+  },
+  {
+   "id": "K1466-05",
+   "item": "K1466",
+   "line": 20,
+   "quote": "relations related K1467 note: AG(2,q) の tau = 2q−1 と極値集合の構造（q=4 で単一直線型、q=5 で直線を含まない型）",
+   "numbers": "2q−1; q=4; q=5",
+   "verdict": "MATCH",
+   "evidence": "K1467; independent_ag_tau line_count_histogram q=4 {1:960,2:160}, q=5 {0:10000,1:18000,2:375}",
+   "locator": "K1467; independent_ag_tau result.json results.4/.5",
+   "note": ""
+  },
+  {
+   "id": "K1466-06",
+   "item": "K1466",
+   "line": 23,
+   "quote": "relations related K1369 note: 4 盤での極大数・極小ブロッキング数一致の確認",
+   "numbers": "4",
+   "verdict": "MATCH",
+   "evidence": "K1369 covers AG(2,4), PG(2,3), PG(2,4), AG(2,5)",
+   "locator": "K1369-blocking-duality-four-boards.md",
+   "note": ""
+  },
+  {
+   "id": "K1466-07",
+   "item": "K1466",
+   "line": 26,
+   "quote": "relations related K1358 note: 極大パリティと最大 Grundy のクロスボード表（別の不変量）",
+   "numbers": "—",
+   "verdict": "MATCH",
+   "evidence": "K1358 exists with that title",
+   "locator": "K1358-all-s-maximal-parity-table.md",
+   "note": ""
+  },
+  {
+   "id": "K1466-08",
+   "item": "K1466",
+   "line": 30,
+   "quote": "artifact TABLE.md note: 17 盤の tau・K・極値個数の整理と、2^N 全数での同一性検査",
+   "numbers": "17, 2^N",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2 has 17 rows (AG(2,2) is absent; §6 lists it as a gap) and §4 the 2^N check",
+   "locator": "TABLE.md §2 (17 rows), §4, §6",
+   "note": "Accurate for TABLE.md but stale relative to the item's 18-row table — see finding F1."
+  },
+  {
+   "id": "K1466-09",
+   "item": "K1466",
+   "line": 33,
+   "quote": "artifact table.json note: 表の machine-readable 版",
+   "numbers": "—",
+   "verdict": "MATCH",
+   "evidence": "table.json exists with 17 rows",
+   "locator": "table.json rows[]",
+   "note": ""
+  },
+  {
+   "id": "K1466-10",
+   "item": "K1466",
+   "line": 36,
+   "quote": "artifact independent_ag_tau/result.json note: AG(2,q)（q=2..5）の tau と最小ブロッキング集合の全数（AG(2,2) の欠測を補完）",
+   "numbers": "2..5, AG(2,2)",
+   "verdict": "MATCH",
+   "evidence": "independent_ag_tau results 2,3,4,5: tau 3,5,7,9; counts 4,54,1120,28375; audit2 recomputation",
+   "locator": "independent_ag_tau/result.json; math_results.json AG(2,2..5)",
+   "note": ""
+  },
+  {
+   "id": "K1466-11",
+   "item": "K1466",
+   "line": 39,
+   "quote": "artifact identity_check.json note: 12 盤での全部分集合検査（安全 ⇔ ブロック非包含 ⇔ 補集合がブロッキング）。同ファイルの count_inclusion_minimal_blocking は最小サイズの分しか数えないので、極小ブロッキング総数の根拠には使わない",
+   "numbers": "12",
+   "verdict": "MATCH",
+   "evidence": "identity_check.json rows=12, all checks pass; verify_identity.py only computes inclusion-minimal for |S|=tau (line 217-221); audit2 recomputation AG(2,4) total 1240 vs field 1120",
+   "locator": "identity_check.json; verify_identity.py:215-221; math_results.json AG(2,4)",
+   "note": ""
+  },
+  {
+   "id": "K1466-12",
+   "item": "K1466",
+   "line": 40,
+   "quote": "scope: ブロックサイズが一様な 18 盤について、s = L−1 ゲームの最大安全サイズ K、ブロッキング数 tau = |P| − K、…",
+   "numbers": "18, L−1, |P|−K",
+   "verdict": "MATCH",
+   "evidence": "18 rows; every row s=L−1 and tau=n−K",
+   "locator": "K1466 table rows; math_results.json",
+   "note": ""
+  },
+  {
+   "id": "K1466-13",
+   "item": "K1466",
+   "line": 41,
+   "quote": "evidence: …12 盤で全 2^N 部分集合について同値を検査し（不一致 0）、記録済みの K・tau・個数をすべて再現した。",
+   "numbers": "12, 0",
+   "verdict": "MATCH",
+   "evidence": "identity_check.json all_identity_checks_pass=true, all_recorded_values_reproduced=true, 12 rows, mismatches 0",
+   "locator": "identity_check.json",
+   "note": "For 7 of the 12 boards the recorded min_count is null (tau is recorded), so 'all reproduced' is vacuous for min_count only — not false, see F6."
+  },
+  {
+   "id": "K1466-14",
+   "item": "K1466",
+   "line": 58,
+   "quote": "K := max|S| = |P| − tau, #{K を達成する S} = #{最小ブロッキング集合}",
+   "numbers": "|P|−K",
+   "verdict": "MATCH",
+   "evidence": "identity proof §1.3; identity_check 12/12",
+   "locator": "K1466 §1; identity_check.json",
+   "note": ""
+  },
+  {
+   "id": "K1466-15",
+   "item": "K1466",
+   "line": 63,
+   "quote": "## 18 盤の表",
+   "numbers": "18",
+   "verdict": "MATCH",
+   "evidence": "18 table rows",
+   "locator": "K1466 table rows",
+   "note": ""
+  },
+  {
+   "id": "K1466-34",
+   "item": "K1466",
+   "line": 86,
+   "quote": "12 盤（PG(2,2)、PG(2,3)、AG(2,3)、AG(2,4)、AG(3,2)、AG(4,2)、W₁₁、W₁₂、doily、3×3 rook、M(3)、cube）では全 `2^N` 部分集合について同値を検査し…AG(2,2) の行は independent_ag_tau の全列挙（2^4）、残り 5 盤は記録値と恒等式からの導出。",
+   "numbers": "12, 2^N, 2^4, 5",
+   "verdict": "MATCH",
+   "evidence": "identity_check 12 rows exactly this set; 18 − 12 − 1 = 5 remaining (PG(2,4), AG(2,5), W22, W23, W24); AG(2,2) 2^4 exhaustive in independent_ag_tau and audit2",
+   "locator": "identity_check.json rows[]; independent_ag_tau methods; math_results.json AG(2,2)",
+   "note": ""
+  },
+  {
+   "id": "K1466-35",
+   "item": "K1466",
+   "line": 92,
+   "quote": "- **射影平面では `tau = L`**（直線がブロッキング集合。どの 2 直線も交わるから）。PG(2,2), PG(2,3), PG(2,4) で `tau = 3, 4, 5 = L`。",
+   "numbers": "3, 4, 5",
+   "verdict": "MATCH",
+   "evidence": "audit2: PG(2,2/3/4) tau=3/4/5=#lines; every line meets every line",
+   "locator": "math_results.json PG(2,2..4)",
+   "note": ""
+  },
+  {
+   "id": "K1466-36",
+   "item": "K1466",
+   "line": 94,
+   "quote": "- **アフィン平面では `tau = 2L−1`** が `L = 2, 3, 4, 5` で成り立つ（3, 5, 7, 9）。平行線があるので直線はブロッキングでなく、`tau > L` になる。",
+   "numbers": "2L−1; 2,3,4,5; 3,5,7,9",
+   "verdict": "MATCH",
+   "evidence": "audit2: AG(2,2)=3, AG(2,3)=5, AG(2,4)=7, AG(2,5)=9; all > L",
+   "locator": "math_results.json AG(2,2..5)",
+   "note": ""
+  },
+  {
+   "id": "K1466-37",
+   "item": "K1466",
+   "line": 96,
+   "quote": "これは古典定理（アフィン平面のブロッキング集合は `2q−1` 点以上、交わる 2 直線が達成。Jamison 1977、Brouwer–Schrijver 1978）である。本表の値はその達成を q ≤ 5 で全数計算により確認したもので、定理の新しい証明ではない。",
+   "numbers": "2q−1, q≤5",
+   "verdict": "MATCH",
+   "evidence": "2q−1 verified computationally for q=2..5; known theorem (external: arXiv:1804.09511 Thm 1.2; K1467 cites it); framed as not a new proof",
+   "locator": "math_results.json AG(2,2..5); K1467 lines 57-61; external arXiv:1804.09511",
+   "note": ""
+  },
+  {
+   "id": "K1466-38",
+   "item": "K1466",
+   "line": 97,
+   "quote": "これは古典定理（アフィン平面のブロッキング集合は `2q−1` 点以上、交わる 2 直線が達成。\n  Jamison 1977、Brouwer–Schrijver 1978）である。本表の値はその達成を q ≤ 5 で\n  全数計算により確認したもので、定理の新しい証明ではない。",
+   "numbers": "1977, 1978",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "primary papers are not in the repository; K1467 cites arXiv:1804.09511 Theorem 1.2 as a secondary source; external search confirms the attribution",
+   "locator": "K1467 lines 57-61; arXiv:1804.09511 (external); no in-repo LIT for K1466",
+   "note": "No primary-source artifact in the two audited items; K1466 lacks the secondary-source caveat that K1467 states."
+  },
+  {
+   "id": "K1466-39",
+   "item": "K1466",
+   "line": 99,
+   "quote": "極値集合の構造は K1467 を参照（q ≥ 4 では「交わる 2 直線」以外の型が現れる）。",
+   "numbers": "q≥4",
+   "verdict": "MATCH",
+   "evidence": "independent_ag_tau q=4: 960 one-line type + 160 two-line; q=5: 10,000 line-free",
+   "locator": "independent_ag_tau result.json results.4/.5; K1467",
+   "note": ""
+  },
+  {
+   "id": "K1466-40",
+   "item": "K1466",
+   "line": 100,
+   "quote": "- **Witt 設計では `tau ≥ L`**（W₁₁, W₁₂, W₂₃ は `tau = L`、W₂₂ は 7 > 6、W₂₄ は 11 > 8）。",
+   "numbers": "W11 5=5, W12 6=6, W23 7=7, W22 7>6, W24 11>8",
+   "verdict": "MATCH",
+   "evidence": "all five Witt rows of the item's table (TABLE.md §2): W11 5=5, W12 6=6, W23 7=7, W22 7>6, W24 11>8",
+   "locator": "K1466 table rows 77-81; TABLE.md §2",
+   "note": ""
+  },
+  {
+   "id": "K1466-41",
+   "item": "K1466",
+   "line": 101,
+   "quote": "- **一般四角形では ovoid の有無が効く**。doily（W(3,2)）は `tau = 5 > L = 3`、W(3,3) は「サイズ 10 の ovoid が無い」ため `tau = 11 > L = 4`（K1465）。偶数 q の W(3,q) では `tau = q²+1`（ovoid）という閉じた公式がある。",
+   "numbers": "5, 3, 11, 4, q²+1",
+   "verdict": "MATCH",
+   "evidence": "doily 5>3 (TABLE.md); W(3,3) 11>4 (K1465); even-q formula q²+1 (LIT C2)",
+   "locator": "TABLE.md doily row; K1465; LIT.md C2",
+   "note": ""
+  },
+  {
+   "id": "K1466-42",
+   "item": "K1466",
+   "line": 102,
+   "quote": "- `tau` は K（最大安全サイズ）の双対で、これまで別々に記録されていた「極大サイズ」「最小ブロッキング集合」の表が同じ不変量の 2 面であることが分かる。",
+   "numbers": "—",
+   "verdict": "MATCH",
+   "evidence": "identity §1; K1365",
+   "locator": "K1466 §1; K1365",
+   "note": ""
+  },
+  {
+   "id": "K1466-43",
+   "item": "K1466",
+   "line": 108,
+   "quote": "`極値の個数`（= サイズ `tau` の最小ブロッキング集合の個数）と `極小ブロッキング集合の総数` は**混在スペクトルの盤では一致しない**。",
+   "numbers": "—",
+   "verdict": "MATCH",
+   "evidence": "mixed spectrum ⇒ at least one other maximal size with ≥1 set ⇒ total > extremal; audit2 verifies the 10 mixed rows' totals",
+   "locator": "K1466 §注意; TABLE.md §5.2; math_results.json AG(2,4)=1240",
+   "note": ""
+  },
+  {
+   "id": "K1466-54",
+   "item": "K1466",
+   "line": 124,
+   "quote": "K1369 の「極大数 = 最小ブロッキング数」は**サイズごと**の対応であることに注意。",
+   "numbers": "—",
+   "verdict": "MATCH",
+   "evidence": "K1369 table is per size (7:1120/8:120 etc.)",
+   "locator": "K1369-blocking-duality-four-boards.md",
+   "note": ""
+  },
+  {
+   "id": "K1466-55",
+   "item": "K1466",
+   "line": 128,
+   "quote": "- `tau` が未記録の一様盤が多い: PG(2,5), PG(2,7), PG(2,8), PG(2,9)、AG(2,7), AG(2,8), AG(2,9), AG(2,11), AG(2,13)、M(4), M(5), M(7), M(8), M(9)、Suzuki–Tits 反転平面、W(3,3) 以外の一般四角形。",
+   "numbers": "15 named gaps",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §6 gaps minus AG(2,2) and W(3,3), both now computed (independent_ag_tau, K1465)",
+   "locator": "TABLE.md §6; independent_ag_tau; K1465",
+   "note": ""
+  },
+  {
+   "id": "K1466-56",
+   "item": "K1466",
+   "line": 131,
+   "quote": "- AG(3,2)・AG(4,2)・cube の行は 4 点ブロックの盤（設計ゲーム）として記録されたもので、点と直線の幾何そのものではない。盤の定義は TABLE.md を正本とする。",
+   "numbers": "AG(3,2), AG(4,2), cube",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2/§6 notes; the three rows are the 4-point-block design games",
+   "locator": "TABLE.md §2 and §6",
+   "note": ""
+  },
+  {
+   "id": "K1466-57",
+   "item": "K1466",
+   "line": 133,
+   "quote": "- アフィン平面の `2L−1` は定理だが、他の族（Witt 設計・GQ・反転平面）の `tau` に\n  閉じた公式は無く、値は盤ごとの計算に依存する。",
+   "numbers": "—",
+   "verdict": "MISMATCH",
+   "evidence": "contradicts the item's own line 101 (even q W(3,q): tau = q²+1 closed formula) and K1465 / LIT C2; the doily W(3,2) (q=2) has tau=5=q²+1",
+   "locator": "K1466 line 101; K1465 line 101; LIT.md C2; TABLE.md doily row",
+   "note": "Parent stated this bullet was fixed, but the file at sha256 a3b92671… (the parent's stated final hash) still contains this text; see section 10, F9."
+  },
+  {
+   "id": "K1466-R67",
+   "item": "K1466",
+   "line": 67,
+   "quote": "| PG(2,2) | 7 | 3 | 2 | 4 | 3 | 7 |",
+   "numbers": "n=7, L=3, s=2, K=4, tau=3, ext=7",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 1; math_results.json PG(2,2): tau=3, count=7",
+   "locator": "TABLE.md §2; table.json row 1; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R68",
+   "item": "K1466",
+   "line": 68,
+   "quote": "| PG(2,3) | 13 | 4 | 3 | 9 | 4 | 13 |",
+   "numbers": "n=13, L=4, s=3, K=9, tau=4, ext=13",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 2; math_results.json PG(2,3): tau=4, count=13",
+   "locator": "TABLE.md §2; table.json row 2; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R69",
+   "item": "K1466",
+   "line": 69,
+   "quote": "| PG(2,4) | 21 | 5 | 4 | 16 | 5 | 21 |",
+   "numbers": "n=21, L=5, s=4, K=16, tau=5, ext=21",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 3; math_results.json PG(2,4): tau=5, count=21",
+   "locator": "TABLE.md §2; table.json row 3; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R70",
+   "item": "K1466",
+   "line": 70,
+   "quote": "| AG(2,2) | 4 | 2 | 1 | 1 | 3 | 4 |",
+   "numbers": "n=4, L=2, s=1, K=1, tau=3, ext=4",
+   "verdict": "MATCH",
+   "evidence": "independent_ag_tau/result.json (q=2); math_results.json AG(2,2): K=1, tau=3, count=4",
+   "locator": "independent_ag_tau/result.json results.2 (tau=3, count=4, max_no_line=1); audit2 full 2^4 enumeration; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R71",
+   "item": "K1466",
+   "line": 71,
+   "quote": "| AG(2,3) | 9 | 3 | 2 | 4 | 5 | 54 |",
+   "numbers": "n=9, L=3, s=2, K=4, tau=5, ext=54",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 4; math_results.json AG(2,3): K=4, tau=5, count=54",
+   "locator": "TABLE.md §2; table.json row 4; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R72",
+   "item": "K1466",
+   "line": 72,
+   "quote": "| AG(2,4) | 16 | 4 | 3 | 9 | 7 | 1,120 |",
+   "numbers": "n=16, L=4, s=3, K=9, tau=7, ext=1120",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 5; math_results.json AG(2,4): K=9, tau=7, count=1120",
+   "locator": "TABLE.md §2; table.json row 5; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R73",
+   "item": "K1466",
+   "line": 73,
+   "quote": "| AG(2,5) | 25 | 5 | 4 | 16 | 9 | 28,375 |",
+   "numbers": "n=25, L=5, s=4, K=16, tau=9, ext=28375",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 6; math_results.json AG(2,5): K=16, tau=9, count=28375",
+   "locator": "TABLE.md §2; table.json row 6; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R74",
+   "item": "K1466",
+   "line": 74,
+   "quote": "| AG(3,2)（4 点ブロック） | 8 | 4 | 3 | 4 | 4 | 56 |",
+   "numbers": "n=8, L=4, s=3, K=4, tau=4, ext=56",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 7",
+   "locator": "TABLE.md §2; table.json row 7; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R75",
+   "item": "K1466",
+   "line": 75,
+   "quote": "| AG(4,2)（4 点ブロック） | 16 | 4 | 3 | 6 | 10 | 448 |",
+   "numbers": "n=16, L=4, s=3, K=6, tau=10, ext=448",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 8",
+   "locator": "TABLE.md §2; table.json row 8; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R76",
+   "item": "K1466",
+   "line": 76,
+   "quote": "| 2×2×2 cube | 8 | 4 | 3 | 5 | 3 | 8 |",
+   "numbers": "n=8, L=4, s=3, K=5, tau=3, ext=8",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 17",
+   "locator": "TABLE.md §2; table.json row 17; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R77",
+   "item": "K1466",
+   "line": 77,
+   "quote": "| W₁₁ | 11 | 5 | 4 | 6 | 5 | 66 |",
+   "numbers": "n=11, L=5, s=4, K=6, tau=5, ext=66",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 9",
+   "locator": "TABLE.md §2; table.json row 9; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R78",
+   "item": "K1466",
+   "line": 78,
+   "quote": "| W₁₂ | 12 | 6 | 5 | 6 | 6 | 792 |",
+   "numbers": "n=12, L=6, s=5, K=6, tau=6, ext=792",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 10",
+   "locator": "TABLE.md §2; table.json row 10; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R79",
+   "item": "K1466",
+   "line": 79,
+   "quote": "| W₂₂ | 22 | 6 | 5 | 15 | 7 | 352 |",
+   "numbers": "n=22, L=6, s=5, K=15, tau=7, ext=352",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 11",
+   "locator": "TABLE.md §2; table.json row 11; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R80",
+   "item": "K1466",
+   "line": 80,
+   "quote": "| W₂₃ | 23 | 7 | 6 | 16 | 7 | 253 |",
+   "numbers": "n=23, L=7, s=6, K=16, tau=7, ext=253",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 12",
+   "locator": "TABLE.md §2; table.json row 12; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R81",
+   "item": "K1466",
+   "line": 81,
+   "quote": "| W₂₄ | 24 | 8 | 7 | 13 | 11 | 30,912 |",
+   "numbers": "n=24, L=8, s=7, K=13, tau=11, ext=30912",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 13",
+   "locator": "TABLE.md §2; table.json row 13; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R82",
+   "item": "K1466",
+   "line": 82,
+   "quote": "| doily GQ(2,2) | 15 | 3 | 2 | 10 | 5 | 6 |",
+   "numbers": "n=15, L=3, s=2, K=10, tau=5, ext=6",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 14",
+   "locator": "TABLE.md §2; table.json row 14; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R83",
+   "item": "K1466",
+   "line": 83,
+   "quote": "| 3×3 rook | 9 | 3 | 2 | 6 | 3 | 6 |",
+   "numbers": "n=9, L=3, s=2, K=6, tau=3, ext=6",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 15",
+   "locator": "TABLE.md §2; table.json row 15; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-R84",
+   "item": "K1466",
+   "line": 84,
+   "quote": "| M(3) 反転平面 | 10 | 4 | 3 | 5 | 5 | 72 |",
+   "numbers": "n=10, L=4, s=3, K=5, tau=5, ext=72",
+   "verdict": "MATCH",
+   "evidence": "TABLE.md §2; table.json row 16",
+   "locator": "TABLE.md §2; table.json row 16; s=L−1: True; tau=n−K: True",
+   "note": ""
+  },
+  {
+   "id": "K1466-N112",
+   "item": "K1466",
+   "line": 112,
+   "quote": "| PG(2,3) | 13 | 247 |",
+   "numbers": "extremal=13, total=247",
+   "verdict": "MATCH",
+   "evidence": "234+13; TABLE.md §5.2; K1369",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N113",
+   "item": "K1466",
+   "line": 113,
+   "quote": "| PG(2,4) | 21 | 10,741 |",
+   "numbers": "extremal=21, total=10741",
+   "verdict": "MATCH",
+   "evidence": "280+10080+360+21; TABLE.md §5.2; K1369",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N114",
+   "item": "K1466",
+   "line": 114,
+   "quote": "| AG(2,4) | 1,120 | 1,240 |",
+   "numbers": "extremal=1120, total=1240",
+   "verdict": "MATCH",
+   "evidence": "120+1120; TABLE.md §5.2; K1369; audit2 1120+120",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N115",
+   "item": "K1466",
+   "line": 115,
+   "quote": "| AG(2,5) | 28,375 | 36,475 |",
+   "numbers": "extremal=28375, total=36475",
+   "verdict": "MATCH",
+   "evidence": "1500+6600+28375; TABLE.md §5.2; K1369",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N116",
+   "item": "K1466",
+   "line": 116,
+   "quote": "| doily | 6 | 91 |",
+   "numbers": "extremal=6, total=91",
+   "verdict": "MATCH",
+   "evidence": "10+60+15+6; TABLE.md §5.2",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N117",
+   "item": "K1466",
+   "line": 117,
+   "quote": "| W₂₂ | 352 | 23,872 |",
+   "numbers": "extremal=352, total=23872",
+   "verdict": "MATCH",
+   "evidence": "1344+22176+352; TABLE.md §5.2",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N118",
+   "item": "K1466",
+   "line": 118,
+   "quote": "| W₂₃ | 253 | 16,997 |",
+   "numbers": "extremal=253, total=16997",
+   "verdict": "MATCH",
+   "evidence": "16744+253; TABLE.md §5.2",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N119",
+   "item": "K1466",
+   "line": 119,
+   "quote": "| W₂₄ | 30,912 | 1,051,008 |",
+   "numbers": "extremal=30912, total=1051008",
+   "verdict": "MATCH",
+   "evidence": "1020096+30912; TABLE.md §5.2",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N120",
+   "item": "K1466",
+   "line": 120,
+   "quote": "| 2×2×2 cube | 8 | 32 |",
+   "numbers": "extremal=8, total=32",
+   "verdict": "MATCH",
+   "evidence": "24+8; TABLE.md §2 (maximal_by_size {4:24,5:8})",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  },
+  {
+   "id": "K1466-N121",
+   "item": "K1466",
+   "line": 121,
+   "quote": "| 3×3 rook | 6 | 15 |",
+   "numbers": "extremal=6, total=15",
+   "verdict": "MATCH",
+   "evidence": "9+6; TABLE.md §2 (maximal_by_size {5:9,6:6})",
+   "locator": "TABLE.md §5.2 / §2; K1369",
+   "note": ""
+  }
+ ],
+ "mismatches": [
+  {
+   "id": "K1466-57",
+   "item": "K1466",
+   "line": 133,
+   "quote": "- アフィン平面の `2L−1` は定理だが、他の族（Witt 設計・GQ・反転平面）の `tau` に\n  閉じた公式は無く、値は盤ごとの計算に依存する。",
+   "numbers": "—",
+   "verdict": "MISMATCH",
+   "evidence": "contradicts the item's own line 101 (even q W(3,q): tau = q²+1 closed formula) and K1465 / LIT C2; the doily W(3,2) (q=2) has tau=5=q²+1",
+   "locator": "K1466 line 101; K1465 line 101; LIT.md C2; TABLE.md doily row",
+   "note": "Parent stated this bullet was fixed, but the file at sha256 a3b92671… (the parent's stated final hash) still contains this text; see section 10, F9."
+  }
+ ],
+ "unverifiable": [
+  {
+   "id": "K1466-38",
+   "item": "K1466",
+   "line": 97,
+   "quote": "これは古典定理（アフィン平面のブロッキング集合は `2q−1` 点以上、交わる 2 直線が達成。\n  Jamison 1977、Brouwer–Schrijver 1978）である。本表の値はその達成を q ≤ 5 で\n  全数計算により確認したもので、定理の新しい証明ではない。",
+   "numbers": "1977, 1978",
+   "verdict": "UNVERIFIABLE",
+   "evidence": "primary papers are not in the repository; K1467 cites arXiv:1804.09511 Theorem 1.2 as a secondary source; external search confirms the attribution",
+   "locator": "K1467 lines 57-61; arXiv:1804.09511 (external); no in-repo LIT for K1466",
+   "note": "No primary-source artifact in the two audited items; K1466 lacks the secondary-source caveat that K1467 states."
+  }
+ ],
+ "internal_checks": {
+  "K1465_K_equals_40_minus_tau": true,
+  "K1465_360_equals_40_times_9": true,
+  "K1465_360_times_144": true,
+  "K1465_group_order_51840_div_360": true,
+  "K1465_projective_group_25920_div_360": true,
+  "K1465_histogram_sum_40": true,
+  "K1465_histogram_nonzero": [
+   0,
+   36,
+   4,
+   0,
+   0
+  ],
+  "K1465_4K2_plus_3K1_components": true,
+  "K1465_4K2_plus_3K1_vertices": true,
+  "K1465_4K2_plus_3K1_edges": 4,
+  "K1465_partial_ovoid_total_40055": true,
+  "K1465_size_counts_match_near_N_k": true,
+  "K1465_10_plus_11_plus_12_plus_13_total": 204200,
+  "K1466_rows": 18,
+  "K1466_all_s_equals_L_minus_1": true,
+  "K1466_all_tau_equals_n_minus_K": true,
+  "K1466_rows_with_s_or_tau_failure": [],
+  "K1466_identity_12_boards": 12,
+  "K1466_non_identity_rows": [
+   "AG(2,2)",
+   "PG(2,4)",
+   "AG(2,5)",
+   "W₂₂",
+   "W₂₃",
+   "W₂₄"
+  ],
+  "K1466_non_identity_rows_count": 6,
+  "K1466_18_rows_decomposition_sum": 18,
+  "K1466_cube_and_rook_are_identity_checked": true,
+  "K1466_notice_rows": 10,
+  "K1466_notice_all_match": true,
+  "K1466_stated_18_vs_rows": [
+   18,
+   18
+  ],
+  "K1466_mixed_spectrum_rows_in_item": [
+   "PG(2,3)",
+   "PG(2,4)",
+   "AG(2,4)",
+   "AG(2,5)",
+   "doily",
+   "W₂₂",
+   "W₂₃",
+   "W₂₄",
+   "2×2×2 cube",
+   "3×3 rook"
+  ],
+  "K1466_notice_boards": [
+   "PG(2,3)",
+   "PG(2,4)",
+   "AG(2,4)",
+   "AG(2,5)",
+   "doily",
+   "W₂₂",
+   "W₂₃",
+   "W₂₄",
+   "2×2×2 cube",
+   "3×3 rook"
+  ],
+  "K1466_witt_tau_vs_L": {
+   "W₁₁": [
+    5,
+    5
+   ],
+   "W₁₂": [
+    6,
+    6
+   ],
+   "W₂₃": [
+    7,
+    7
+   ],
+   "W₂₂": [
+    7,
+    6
+   ],
+   "W₂₄": [
+    11,
+    8
+   ]
+  }
+ },
+ "recomputation": {
+  "AG(2,2)": {
+   "K": 1,
+   "K_plus_tau": 4,
+   "blocking_sets_by_size": {
+    "3": 4,
+    "4": 1
+   },
+   "count_minimum": 4,
+   "inclusion_minimal_by_size": {
+    "3": 4
+   },
+   "inclusion_minimal_total": 4,
+   "line_sizes": [
+    2
+   ],
+   "lines": 6,
+   "max_lines_per_point": 3,
+   "pairwise_line_meets": {
+    "0": 3,
+    "1": 12
+   },
+   "points": 4,
+   "q": 2,
+   "safe_sizes": {
+    "0": 1,
+    "1": 4
+   },
+   "seconds": 0.0,
+   "tau": 3,
+   "tau_equals_2L_minus_1": true
+  },
+  "AG(2,3)": {
+   "K": 4,
+   "K_plus_tau": 9,
+   "blocking_sets_by_size": {
+    "5": 54,
+    "6": 72,
+    "7": 36,
+    "8": 9,
+    "9": 1
+   },
+   "count_minimum": 54,
+   "inclusion_minimal_by_size": {
+    "5": 54
+   },
+   "inclusion_minimal_total": 54,
+   "line_sizes": [
+    3
+   ],
+   "lines": 12,
+   "max_lines_per_point": 4,
+   "pairwise_line_meets": {
+    "0": 12,
+    "1": 54
+   },
+   "points": 9,
+   "q": 3,
+   "safe_sizes": {
+    "0": 1,
+    "1": 9,
+    "2": 36,
+    "3": 72,
+    "4": 54
+   },
+   "seconds": 0.003,
+   "tau": 5,
+   "tau_equals_2L_minus_1": true
+  },
+  "AG(2,4)": {
+   "K": 9,
+   "K_plus_tau": 16,
+   "blocking_sets_by_size": {
+    "7": 1120,
+    "8": 4440,
+    "9": 7200,
+    "10": 6688,
+    "11": 4128,
+    "12": 1800,
+    "13": 560,
+    "14": 120,
+    "15": 16,
+    "16": 1
+   },
+   "count_minimum": 1120,
+   "inclusion_minimal_by_size": {
+    "7": 1120,
+    "8": 120
+   },
+   "inclusion_minimal_total": 1240,
+   "line_sizes": [
+    4
+   ],
+   "lines": 20,
+   "max_lines_per_point": 5,
+   "pairwise_line_meets": {
+    "0": 30,
+    "1": 160
+   },
+   "points": 16,
+   "q": 4,
+   "safe_sizes": {
+    "0": 1,
+    "1": 16,
+    "2": 120,
+    "3": 560,
+    "4": 1800,
+    "5": 4128,
+    "6": 6688,
+    "7": 7200,
+    "8": 4440,
+    "9": 1120
+   },
+   "seconds": 0.517,
+   "tau": 7,
+   "tau_equals_2L_minus_1": true
+  },
+  "AG(2,5)": {
+   "K": 16,
+   "K_plus_tau": 25,
+   "blocking_sets_by_size": {
+    "9": 28375
+   },
+   "count_minimum": 28375,
+   "count_size_9": 28375,
+   "count_size_le_8": 0,
+   "distinct_size_9": 28375,
+   "line_sizes": [
+    5
+   ],
+   "lines": 30,
+   "max_lines_per_point": 6,
+   "pairwise_line_meets": {
+    "0": 60,
+    "1": 375
+   },
+   "points": 25,
+   "q": 5,
+   "seconds": 0.255,
+   "seconds_budget_8": 0.06,
+   "seconds_budget_9": 0.195,
+   "sizes_of_found": [
+    9
+   ],
+   "tau": 9,
+   "tau_equals_2L_minus_1": true
+  },
+  "PG(2,2)": {
+   "blocking_sets_by_size": {
+    "3": 7,
+    "4": 28,
+    "5": 21,
+    "6": 7,
+    "7": 1
+   },
+   "count_minimum": 7,
+   "count_minimum_equals_lines": true,
+   "each_line_blocks_every_line": true,
+   "line_sizes": [
+    3
+   ],
+   "lines": 7,
+   "pairwise_line_meets": {
+    "1": 21
+   },
+   "points": 7,
+   "q": 2,
+   "seconds": 0.001,
+   "tau": 3,
+   "tau_equals_L": true
+  },
+  "PG(2,3)": {
+   "blocking_sets_by_size": {
+    "4": 13,
+    "5": 117,
+    "6": 702,
+    "7": 1248,
+    "8": 1170,
+    "9": 702,
+    "10": 286,
+    "11": 78,
+    "12": 13,
+    "13": 1
+   },
+   "count_minimum": 13,
+   "count_minimum_equals_lines": true,
+   "each_line_blocks_every_line": true,
+   "line_sizes": [
+    4
+   ],
+   "lines": 13,
+   "pairwise_line_meets": {
+    "1": 78
+   },
+   "points": 13,
+   "q": 3,
+   "seconds": 0.068,
+   "tau": 4,
+   "tau_equals_L": true
+  },
+  "PG(2,4)": {
+   "blocking_sets_by_size": {
+    "5": 21
+   },
+   "count_minimum": 21,
+   "count_minimum_equals_lines": true,
+   "each_line_blocks_every_line": true,
+   "line_sizes": [
+    5
+   ],
+   "lines": 21,
+   "pairwise_line_meets": {
+    "1": 210
+   },
+   "points": 21,
+   "q": 4,
+   "seconds": 0.65,
+   "tau": 5,
+   "tau_equals_L": true
+  },
+  "W33": {
+   "U_choices_per_polar_plane": [
+    9
+   ],
+   "blocking_exact": {
+    "count_size_11": 360,
+    "count_size_le_10": 0,
+    "distinct_size_11": 360,
+    "seconds_budget10": 0.003,
+    "seconds_budget11": 0.036,
+    "size_11_equals_family": true,
+    "sizes_of_found": [
+     11
+    ]
+   },
+   "board": {
+    "distinct_pairs_on_a_line": 240,
+    "line_sizes": [
+     4
+    ],
+    "lines": 40,
+    "lines_per_point": [
+     4
+    ],
+    "max_lines_through_point_pair": 1,
+    "points": 40,
+    "total_flags": 160
+   },
+   "complements": {
+    "count": 360,
+    "distinct_multiset_profiles": [
+     [
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       36
+      ]
+     ]
+    ],
+    "num_distinct_line_indexed_histograms": 40,
+    "one_line_intersection_histogram_summary": {
+     "2": 4,
+     "3": 36
+    },
+    "size": [
+     29
+    ]
+   },
+   "family_profiles": {
+    "distinct_induced_graph_component_size_multisets": [
+     [
+      4,
+      [
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2
+      ]
+     ]
+    ],
+    "distinct_line_intersection_histograms": [
+     [
+      0,
+      36,
+      4,
+      0,
+      0
+     ]
+    ],
+    "histogram_sums_to": [
+     40
+    ],
+    "lines_through_P_intersection_counts": [
+     [
+      2
+     ]
+    ],
+    "n_lines_through_P": [
+     4
+    ],
+    "n_other_lines": [
+     36
+    ],
+    "other_lines_intersection_counts": [
+     [
+      1
+     ]
+    ]
+   },
+   "family_size": 360,
+   "partial_ovoids": {
+    "counts_by_size": {
+     "0": 1,
+     "1": 40,
+     "2": 540,
+     "3": 3240,
+     "4": 9450,
+     "5": 13824,
+     "6": 10080,
+     "7": 2880
+    },
+    "max_size": 7,
+    "size_10": 0,
+    "total": 40055
+   },
+   "perp_point_sizes": [
+    13
+   ],
+   "projective_lines": {
+    "non_degenerate": 90,
+    "self_polar_totally_isotropic": 40,
+    "total_two_spaces": 130
+   },
+   "seconds": 0.296,
+   "symmetry": {
+    "check_360_times_144": 51840,
+    "check_360_times_72": 25920,
+    "orbit_equals_family": true,
+    "orbit_of_one_C": 360,
+    "point_orbit": 40,
+    "projective_stabiliser": 72,
+    "sp43_order_formula": 51840,
+    "stabiliser_from_orbit": 144
+   }
+  },
+  "arithmetic": {
+   "130=[[4],[2]]_3": 130,
+   "25+1+(5-1)//3_float": 27.333333333333332,
+   "25920/360": 72,
+   "360*144": 51840,
+   "3^4*(3^2-1)*(3^4-1)": 51840,
+   "40*9": 360,
+   "40-11": 29,
+   "51840/360": 144,
+   "9+1+(3-1)//3_float": 10.666666666666666,
+   "sum_partial_ovoids": 40055
+  },
+  "total_seconds": 1.823
+ },
+ "yaml": {
+  "targets": [
+   "research/knowledge/items/K1465-w33-blocking-number-eleven.md",
+   "research/knowledge/items/K1466-uniform-board-blocking-number-table.md",
+   "research/knowledge/items/K1467-ag2q-minimum-blocking-sets.md"
+  ],
+  "known_relation_targets_found": {
+   "K1463": "research/knowledge/items/K1463-w33-s1-partial-ovoid-spectrum.md",
+   "K1365": "research/knowledge/items/K1365-blocking-duality.md",
+   "K1466": "research/knowledge/items/K1466-uniform-board-blocking-number-table.md",
+   "K1465": "research/knowledge/items/K1465-w33-blocking-number-eleven.md",
+   "K1467": "research/knowledge/items/K1467-ag2q-minimum-blocking-sets.md",
+   "K1369": "research/knowledge/items/K1369-blocking-duality-four-boards.md",
+   "K1358": "research/knowledge/items/K1358-all-s-maximal-parity-table.md"
+  },
+  "items": [
+   {
+    "path": "research/knowledge/items/K1465-w33-blocking-number-eleven.md",
+    "errors": [],
+    "warnings": [],
+    "facts": {
+     "id": "K1465",
+     "fields": [
+      "aliases",
+      "artifacts",
+      "evidence",
+      "id",
+      "kind",
+      "relations",
+      "scope",
+      "status",
+      "title",
+      "topics"
+     ],
+     "kind": "proposition",
+     "status": "computed",
+     "kind_status_legal": true,
+     "topics": [
+      "geometry",
+      "maximum-safe",
+      "statistics",
+      "certificates"
+     ],
+     "aliases": [
+      "blocking number of W(3,3) equals 11",
+      "360 minimum blocking sets of GQ(3,3)",
+      "largest line-free set of W(3,3) has 29 points"
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/w33-blocking-20261201/scripts/w33_blocking_family.py",
+       "role": "solver",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/output/w33_blocking_family.json",
+       "role": "data",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_struct2/result.json",
+       "role": "certificate",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_dual/result.json",
+       "role": "certificate",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_near/result.json",
+       "role": "certificate",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_maxset/result.json",
+       "role": "certificate",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_machinery/result.json",
+       "role": "verifier",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_lit/LIT.md",
+       "role": "source",
+       "exists": true,
+       "inside_repo": true
+      }
+     ],
+     "relations": [
+      {
+       "type": "depends_on",
+       "target": "K1463",
+       "note": "W(3,3) の最大 partial ovoid が 7 であること（サイズ 10 の ovoid が無いこと）を使う"
+      },
+      {
+       "type": "related",
+       "target": "K1365",
+       "note": "補集合双対性。極大安全集合と極小ブロッキング集合の対応"
+      },
+      {
+       "type": "related",
+       "target": "K1466",
+       "note": "一様盤のブロッキング数クロスボード表"
+      }
+     ],
+     "colon_space_hits": [],
+     "colon_space_unquoted_count": 0,
+     "colon_space_total": 0
+    },
+    "ok": true
+   },
+   {
+    "path": "research/knowledge/items/K1466-uniform-board-blocking-number-table.md",
+    "errors": [],
+    "warnings": [],
+    "facts": {
+     "id": "K1466",
+     "fields": [
+      "aliases",
+      "artifacts",
+      "evidence",
+      "id",
+      "kind",
+      "relations",
+      "scope",
+      "status",
+      "title",
+      "topics"
+     ],
+     "kind": "computation",
+     "status": "computed",
+     "kind_status_legal": true,
+     "topics": [
+      "geometry",
+      "statistics",
+      "maximum-safe",
+      "verification"
+     ],
+     "aliases": [
+      "cross-board blocking number table",
+      "tau equals number of points minus K",
+      "extremal count versus total minimal blocking sets"
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_table/TABLE.md",
+       "role": "data",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_table/table.json",
+       "role": "data",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/result.json",
+       "role": "certificate",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json",
+       "role": "verifier",
+       "exists": true,
+       "inside_repo": true
+      }
+     ],
+     "relations": [
+      {
+       "type": "depends_on",
+       "target": "K1365",
+       "note": "補集合双対性（極大安全集合 ↔ 極小ブロッキング集合）"
+      },
+      {
+       "type": "related",
+       "target": "K1465",
+       "note": "W(3,3) の tau = 11 と 360 個の最小ブロッキング集合"
+      },
+      {
+       "type": "related",
+       "target": "K1467",
+       "note": "AG(2,q) の tau = 2q−1 と極値集合の構造（q=4 で単一直線型、q=5 で直線を含まない型）"
+      },
+      {
+       "type": "related",
+       "target": "K1369",
+       "note": "4 盤での極大数・極小ブロッキング数一致の確認"
+      },
+      {
+       "type": "related",
+       "target": "K1358",
+       "note": "極大パリティと最大 Grundy のクロスボード表（別の不変量）"
+      }
+     ],
+     "colon_space_hits": [],
+     "colon_space_unquoted_count": 0,
+     "colon_space_total": 0
+    },
+    "ok": true
+   },
+   {
+    "path": "research/knowledge/items/K1467-ag2q-minimum-blocking-sets.md",
+    "errors": [],
+    "warnings": [],
+    "facts": {
+     "id": "K1467",
+     "fields": [
+      "aliases",
+      "artifacts",
+      "evidence",
+      "id",
+      "kind",
+      "relations",
+      "scope",
+      "status",
+      "title",
+      "topics"
+     ],
+     "kind": "computation",
+     "status": "computed",
+     "kind_status_legal": true,
+     "topics": [
+      "geometry",
+      "statistics",
+      "maximal-safe"
+     ],
+     "aliases": [
+      "minimum blocking sets of the affine plane",
+      "tau(AG(2,q)) equals 2q-1",
+      "line-free minimum blocking sets exist for q=5"
+     ],
+     "artifacts": [
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/result.json",
+       "role": "data",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/SUMMARY.md",
+       "role": "data",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/ag2_tau_exact.py",
+       "role": "solver",
+       "exists": true,
+       "inside_repo": true
+      },
+      {
+       "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/ag2q5_structure.json",
+       "role": "data",
+       "exists": true,
+       "inside_repo": true
+      }
+     ],
+     "relations": [
+      {
+       "type": "related",
+       "target": "K1466",
+       "note": "一様盤のブロッキング数表。本項はアフィン平面の行の構造を詳述する"
+      },
+      {
+       "type": "depends_on",
+       "target": "K1365",
+       "note": "補集合双対性（最大の直線を含まない集合 = 最小ブロッキング集合の補集合）"
+      },
+      {
+       "type": "related",
+       "target": "K1465",
+       "note": "W(3,3) の tau = 11 と対照的な「直線がブロッキングでない」盤の例"
+      }
+     ],
+     "colon_space_hits": [],
+     "colon_space_unquoted_count": 0,
+     "colon_space_total": 0
+    },
+    "ok": true
+   }
+  ],
+  "all_ids_count": 1345,
+  "all_ok": true
+ },
+ "literature_K1465": {
+  "verdict": "PASS: literature claims (even-q q²+1, odd-q 2001 lower bound, q²+q construction) are marked as abstract-level / inferred; none is presented as proved here",
+  "evidence": [
+   "LIT.md C2, C4, C6, §7",
+   "K1465 line 45 (要旨のみ確認)",
+   "K1465 line 113 (要旨レベル)"
+  ]
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "kind": "cross-artifact staleness",
+   "text": "TABLE.md/table.json still have 17 rows and TABLE.md §6 lists AG(2,2) as a gap while the item has 18 rows and fills AG(2,2) from independent_ag_tau; item line 30 says 17."
+  },
+  {
+   "id": "F2",
+   "kind": "wording",
+   "text": "K1465 line 77 parenthetical explanation of the count 9 is loose."
+  },
+  {
+   "id": "F3",
+   "kind": "provenance",
+   "text": "K1465 line 112 calls the lower bound a proof; it depends on K1463's exhaustive computation."
+  },
+  {
+   "id": "F4",
+   "kind": "artifact-list completeness",
+   "text": "K1465's 360 MILP solves are in independent_dual/crosscheck_output.txt, not in the listed result.json (2 ILP solves)."
+  },
+  {
+   "id": "F5",
+   "kind": "artifact defect",
+   "text": "identity_check.json count_inclusion_minimal_blocking only counts minimum-size sets (1120 vs 1240 for AG(2,4))."
+  },
+  {
+   "id": "F6",
+   "kind": "wording",
+   "text": "identity_check 'recorded' min_count is null for 7 boards (K, extremal and tau are recorded), so 'all reproduced' is vacuous for min_count only."
+  },
+  {
+   "id": "F7",
+   "kind": "literature provenance",
+   "text": "K1466 theorem attribution lacks the secondary-source caveat that K1467 has."
+  },
+  {
+   "id": "F8",
+   "kind": "consistency (pass)",
+   "text": "§注意 table now has all 10 mixed boards; cube/rook values match TABLE.md spectra."
+  },
+  {
+   "id": "F9",
+   "kind": "unfixed item text (contradicts parent's claim)",
+   "text": "At K1466 sha256 a3b92671… line 133-134 still denies a closed formula for GQ, contradicting line 101; the parent's claimed fix #3 is not present in the stated final file."
+  },
+  {
+   "id": "F10",
+   "kind": "K1467 spot-check (outside K1465/K1466 counts)",
+   "text": "K1467 YAML passes. Title says '2q−1 個' but 2q−1 is the size (counts 4/54/1,120/28,375); its q=2 row puts '4（3 本）' under the '2 本含む' column although those 4 sets contain 3 lines each."
+  },
+  {
+   "id": "F11",
+   "kind": "row-coverage correction",
+   "text": "The six non-identity rows are AG(2,2), PG(2,4), AG(2,5), W22, W23, W24; cube and 3x3 rook are among the 12 identity-checked boards, contrary to the parent's message."
+  }
+ ]
+}

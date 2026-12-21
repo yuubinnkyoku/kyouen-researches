@@ -1,0 +1,30 @@
+# rowsplit_check — X_{0,3}/X_{1,2} algebra vs bucket measurement
+m=60 k=1: algebra X03=56 X12=54 | measured X03=56 X12=54 | MATCH
+m=73 k=1: algebra X03=69 X12=67 | measured X03=69 X12=67 | MATCH
+m=2500 k=2: algebra X03=12058 X12=12076 | measured X03=12058 X12=12076 | MATCH
+m=2773 k=2: algebra X03=13423 X12=13441 | measured X03=13423 X12=13441 | MATCH
+m=2774 k=3: algebra X03=13428 X12=13446 | measured X03=13428 X12=13446 | MATCH
+m=3002 k=3: algebra X03=14568 X12=14588 | measured X03=14568 X12=14588 | MATCH
+m=3495 k=3: algebra X03=17035 X12=18039 | measured X03=17035 X12=18039 | MATCH
+m=4937 k=3: algebra X03=27353 X12=28135 | measured X03=27353 X12=28135 | MATCH
+m=5547 k=3: algebra X03=32843 X12=33625 | measured X03=32843 X12=33625 | MATCH
+m=100000 k=3: algebra X03=882920 X12=883702 | measured X03=882920 X12=883702 | MATCH
+m=105301 k=3: algebra X03=930629 X12=931411 | measured X03=930629 X12=931411 | MATCH
+m=200000 k=4: algebra X03=1951114 X12=1980908 | measured X03=1951114 X12=1980908 | MATCH
+m=1067653 k=4: algebra X03=13230603 X12=13260397 | measured X03=13230603 X12=13260397 | MATCH
+m=1100000 k=5: algebra X03=13651114 X12=13680908 | measured X03=13651114 X12=13680908 | MATCH
+m=1893727 k=5: algebra X03=25138555 X12=25485889 | measured X03=25138555 X12=25485889 | MATCH
+m=1950000 k=6: algebra X03=26095196 X12=26442530 | measured X03=26095196 X12=26442530 | MATCH
+m=2000000 k=6: algebra X03=26945196 X12=27292530 | measured X03=26945196 X12=27292530 | MATCH
+
+# coefficient split and delta per regime (fully-active range)
+k=1: coeff 03=1 12=1 (sum 2, even=true) delta_algebra=-2 delta_measured=-2 maxA=6 OK
+k=2: coeff 03=5 12=5 (sum 10, even=true) delta_algebra=18 delta_measured=18 maxA=130 OK
+k=3: coeff 03=9 12=9 (sum 18, even=true) delta_algebra=782 delta_measured=782 maxA=4936 OK
+k=4: coeff 03=13 12=13 (sum 26, even=true) delta_algebra=29794 delta_measured=29794 maxA=187438 OK
+k=5: coeff 03=17 12=17 (sum 34, even=true) delta_algebra=347334 delta_measured=347334 maxA=1879954 OK
+k=6: coeff 03=17 12=17 (sum 34, even=true) delta_algebra=347334 delta_measured=347334 maxA=1879954 OK
+
+ALL MATCH
+(node:748) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

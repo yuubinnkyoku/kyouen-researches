@@ -1,0 +1,815 @@
+{
+ "_files": [
+  "board_check.json",
+  "cayley_check.json",
+  "controls_q2_q3.json",
+  "milp_full.json",
+  "milp_h.json",
+  "sanity_q5.json",
+  "witness.json",
+  "witness_arw.json",
+  "witness_verify.json"
+ ],
+ "board_check": {
+  "H_degree": 48,
+  "H_edges": 8232,
+  "H_mu_into_perp": [
+   8
+  ],
+  "H_vertices": 343,
+  "board": {
+   "degrees": [
+    56
+   ],
+   "incidences": 3200,
+   "lambda": [
+    6
+   ],
+   "lines": 400,
+   "lines_per_point": [
+    8
+   ],
+   "mu": [
+    8
+   ],
+   "points": 400,
+   "points_per_line": [
+    8
+   ],
+   "q": 7,
+   "seconds_build": 2.9
+  },
+  "board_file_matches_coordinates": true,
+  "collinearity_identical": true,
+  "hoffman_bound": 50.000000000000156,
+  "local_degree_sequences": 1,
+  "lp_400_optimum": 49.99999999999999,
+  "orbit_size": 400,
+  "p0": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "perp_size": 57,
+  "seconds": 18.68,
+  "spectrum_max": 55.99999999999999,
+  "spectrum_min": -8.000000000000028,
+  "transitivity_passes": 3,
+  "transvection_symplectic": true
+ },
+ "cayley_check": {
+  "5": {
+   "H_degree": 24,
+   "H_edges": 1500,
+   "H_vertices": 125,
+   "cayley_mismatches": 0,
+   "cayley_model": true,
+   "distinct_eigenvalues": [
+    -6.0,
+    -1.0,
+    4.0,
+    24.0
+   ],
+   "hoffman_bound_alpha_H": 25.000000000000032,
+   "left_translation_automorphism": false,
+   "spectrum_max": 23.999999999999993,
+   "spectrum_min": -6.00000000000001,
+   "spectrum_sum_sq": 2999.9999999999995
+  },
+  "7": {
+   "H_degree": 48,
+   "H_edges": 8232,
+   "H_vertices": 343,
+   "cayley_mismatches": 0,
+   "cayley_model": true,
+   "distinct_eigenvalues": [
+    -8.0,
+    -1.0,
+    6.0,
+    48.0
+   ],
+   "hoffman_bound_alpha_H": 49.00000000000017,
+   "left_translation_automorphism": false,
+   "spectrum_max": 48.00000000000004,
+   "spectrum_min": -8.000000000000032,
+   "spectrum_sum_sq": 16464.000000000007
+  }
+ },
+ "controls_q2_q3": {
+  "2": {
+   "H_degree": 3,
+   "H_edges": 12,
+   "H_vertices": 8,
+   "K1": 5,
+   "alpha_H": 4,
+   "alpha_H_seconds": 0.04,
+   "alpha_H_status": 0,
+   "lines": 15,
+   "points": 15,
+   "tallini_2q_plus_1": 5,
+   "tallini_upper_q2_minus_q_plus_1": 3,
+   "witness_size": 5,
+   "witness_valid": true
+  },
+  "3": {
+   "H_degree": 8,
+   "H_edges": 108,
+   "H_vertices": 27,
+   "K1": 7,
+   "alpha_H": 6,
+   "alpha_H_seconds": 0.18,
+   "alpha_H_status": 0,
+   "lines": 40,
+   "points": 40,
+   "tallini_2q_plus_1": 7,
+   "tallini_upper_q2_minus_q_plus_1": 7,
+   "witness_size": 7,
+   "witness_valid": true
+  }
+ },
+ "milp_full": {
+  "time_limit": 210.0,
+  "variant_A_free": {
+   "cols": 400,
+   "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+   "mip_dual_bound": -49.0,
+   "mip_gap": 0.4848484848484842,
+   "node_count": 3620,
+   "rows": 11600,
+   "seconds": 210.1,
+   "solution": [
+    7,
+    12,
+    19,
+    48,
+    52,
+    59,
+    64,
+    67,
+    83,
+    104,
+    105,
+    113,
+    114,
+    121,
+    124,
+    129,
+    179,
+    200,
+    213,
+    224,
+    246,
+    249,
+    252,
+    258,
+    260,
+    276,
+    283,
+    287,
+    301,
+    306,
+    310,
+    331,
+    383
+   ],
+   "solution_size": 33,
+   "solution_valid": true,
+   "status": 1,
+   "upper_bound_on_value": 49.0,
+   "value": 33,
+   "variant": "A_free"
+  },
+  "variant_B_p0_fixed": {
+   "cols": 400,
+   "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+   "mip_dual_bound": -46.0,
+   "mip_gap": 0.3939393939393939,
+   "node_count": 9369,
+   "rows": 11600,
+   "seconds": 210.1,
+   "solution": [
+    16,
+    37,
+    47,
+    49,
+    50,
+    57,
+    118,
+    125,
+    160,
+    169,
+    174,
+    178,
+    181,
+    187,
+    194,
+    220,
+    243,
+    247,
+    263,
+    268,
+    269,
+    274,
+    282,
+    306,
+    314,
+    323,
+    326,
+    328,
+    340,
+    345,
+    348,
+    379,
+    396
+   ],
+   "solution_size": 33,
+   "solution_valid": true,
+   "status": 1,
+   "upper_bound_on_value": 46.0,
+   "value": 33,
+   "variant": "B_p0_fixed"
+  }
+ },
+ "milp_h": {
+  "K1_exact": null,
+  "K1_lower_bound": 33,
+  "K1_upper_bound": 46,
+  "alpha_H": null,
+  "alpha_H_best": 32,
+  "lp_edge_clique_optimum": 48.99999999999973,
+  "lp_edge_optimum": 171.5,
+  "milp": {
+   "clique_rows": 392,
+   "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+   "mip_dual_bound": -45.0,
+   "mip_gap": 0.40625,
+   "n": 343,
+   "node_count": 68609,
+   "rows": 8624,
+   "seconds": 1100.05,
+   "status": 1,
+   "upper_bound_on_value": 45.0,
+   "value": 32
+  },
+  "per_k": [],
+  "reconstructed_from_log": true,
+  "witness_size": 33
+ },
+ "sanity_q5": {
+  "H_edges": 1500,
+  "H_vertices": 125,
+  "K1": 18,
+  "alpha_H": 17,
+  "board": {
+   "degrees": [
+    30
+   ],
+   "incidences": 936,
+   "lambda": [
+    4
+   ],
+   "lines": 156,
+   "lines_per_point": [
+    6
+   ],
+   "mu": [
+    6
+   ],
+   "points": 156,
+   "points_per_line": [
+    6
+   ],
+   "q": 5,
+   "seconds_build": 0.31
+  },
+  "expected_K1": 18,
+  "matches_previous_experiment": true,
+  "milp": {
+   "clique_rows": 150,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "mip_dual_bound": -17.000000000020318,
+   "mip_gap": 0.0,
+   "n": 125,
+   "node_count": 10455,
+   "rows": 1650,
+   "seconds": 30.52,
+   "status": 0,
+   "upper_bound_on_value": 17.000000000020318,
+   "value": 17
+  },
+  "w18_witness_valid": true
+ },
+ "witness": {
+  "H_independent_size": 32,
+  "K1_lower_bound": 33,
+  "independent_verified_on_full_board": true,
+  "search_rounds": 1472,
+  "search_seconds": 150.0,
+  "witness_contains_p0": true,
+  "witness_point_coordinates": [
+   [
+    0,
+    1,
+    0,
+    6
+   ],
+   [
+    0,
+    1,
+    4,
+    1
+   ],
+   [
+    0,
+    1,
+    4,
+    3
+   ],
+   [
+    0,
+    1,
+    6,
+    6
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    1
+   ],
+   [
+    1,
+    2,
+    4,
+    0
+   ],
+   [
+    1,
+    2,
+    4,
+    2
+   ],
+   [
+    1,
+    2,
+    4,
+    4
+   ],
+   [
+    1,
+    2,
+    4,
+    6
+   ],
+   [
+    1,
+    2,
+    5,
+    1
+   ],
+   [
+    1,
+    2,
+    5,
+    3
+   ],
+   [
+    1,
+    2,
+    6,
+    1
+   ],
+   [
+    1,
+    3,
+    0,
+    3
+   ],
+   [
+    1,
+    3,
+    3,
+    0
+   ],
+   [
+    1,
+    3,
+    4,
+    1
+   ],
+   [
+    1,
+    3,
+    6,
+    6
+   ],
+   [
+    1,
+    4,
+    0,
+    4
+   ],
+   [
+    1,
+    4,
+    3,
+    5
+   ],
+   [
+    1,
+    4,
+    4,
+    1
+   ],
+   [
+    1,
+    4,
+    4,
+    4
+   ],
+   [
+    1,
+    4,
+    6,
+    1
+   ],
+   [
+    1,
+    4,
+    6,
+    4
+   ],
+   [
+    1,
+    5,
+    0,
+    0
+   ],
+   [
+    1,
+    6,
+    0,
+    5
+   ],
+   [
+    1,
+    6,
+    2,
+    3
+   ],
+   [
+    1,
+    6,
+    2,
+    4
+   ],
+   [
+    1,
+    6,
+    3,
+    3
+   ],
+   [
+    1,
+    6,
+    3,
+    5
+   ],
+   [
+    1,
+    6,
+    5,
+    0
+   ],
+   [
+    1,
+    6,
+    5,
+    2
+   ],
+   [
+    1,
+    6,
+    6,
+    4
+   ]
+  ],
+  "witness_point_indices": [
+   14,
+   37,
+   39,
+   56,
+   57,
+   106,
+   156,
+   183,
+   185,
+   187,
+   189,
+   191,
+   193,
+   198,
+   207,
+   225,
+   233,
+   252,
+   257,
+   279,
+   282,
+   285,
+   296,
+   299,
+   302,
+   356,
+   368,
+   369,
+   375,
+   377,
+   386,
+   388,
+   397
+  ],
+  "witness_size": 33
+ },
+ "witness_arw": {
+  "H_independent_size": 32,
+  "K1_lower_bound": 33,
+  "iterations": 2990100,
+  "seconds": 240.0,
+  "verified_on_full_board": true,
+  "witness_coordinates": [
+   [
+    0,
+    1,
+    0,
+    6
+   ],
+   [
+    0,
+    1,
+    4,
+    1
+   ],
+   [
+    0,
+    1,
+    4,
+    3
+   ],
+   [
+    0,
+    1,
+    6,
+    6
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    1
+   ],
+   [
+    1,
+    2,
+    4,
+    0
+   ],
+   [
+    1,
+    2,
+    4,
+    2
+   ],
+   [
+    1,
+    2,
+    4,
+    4
+   ],
+   [
+    1,
+    2,
+    4,
+    6
+   ],
+   [
+    1,
+    2,
+    5,
+    1
+   ],
+   [
+    1,
+    2,
+    5,
+    3
+   ],
+   [
+    1,
+    2,
+    6,
+    1
+   ],
+   [
+    1,
+    3,
+    0,
+    3
+   ],
+   [
+    1,
+    3,
+    3,
+    0
+   ],
+   [
+    1,
+    3,
+    4,
+    1
+   ],
+   [
+    1,
+    3,
+    6,
+    6
+   ],
+   [
+    1,
+    4,
+    0,
+    4
+   ],
+   [
+    1,
+    4,
+    3,
+    5
+   ],
+   [
+    1,
+    4,
+    4,
+    1
+   ],
+   [
+    1,
+    4,
+    4,
+    4
+   ],
+   [
+    1,
+    4,
+    6,
+    1
+   ],
+   [
+    1,
+    4,
+    6,
+    4
+   ],
+   [
+    1,
+    5,
+    0,
+    0
+   ],
+   [
+    1,
+    6,
+    0,
+    5
+   ],
+   [
+    1,
+    6,
+    2,
+    3
+   ],
+   [
+    1,
+    6,
+    2,
+    4
+   ],
+   [
+    1,
+    6,
+    3,
+    3
+   ],
+   [
+    1,
+    6,
+    3,
+    5
+   ],
+   [
+    1,
+    6,
+    5,
+    0
+   ],
+   [
+    1,
+    6,
+    5,
+    2
+   ],
+   [
+    1,
+    6,
+    6,
+    4
+   ]
+  ],
+  "witness_point_indices": [
+   14,
+   37,
+   39,
+   56,
+   57,
+   106,
+   156,
+   183,
+   185,
+   187,
+   189,
+   191,
+   193,
+   198,
+   207,
+   225,
+   233,
+   252,
+   257,
+   279,
+   282,
+   285,
+   296,
+   299,
+   302,
+   356,
+   368,
+   369,
+   375,
+   377,
+   386,
+   388,
+   397
+  ]
+ },
+ "witness_verify": {
+  "board_file": "w37_board.txt",
+  "collinear_pairs": 11200,
+  "witnesses": [
+   {
+    "collinear_pairs": 0,
+    "file": "witness.json",
+    "line_histogram": {
+     "0": 136,
+     "1": 264
+    },
+    "size": 33,
+    "valid": true
+   },
+   {
+    "collinear_pairs": 0,
+    "file": "witness_arw.json",
+    "line_histogram": {
+     "0": 136,
+     "1": 264
+    },
+    "size": 33,
+    "valid": true
+   }
+  ]
+ }
+}

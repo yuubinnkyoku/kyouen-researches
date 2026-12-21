@@ -1,0 +1,376 @@
+{
+ "checks": {
+  "P8_external_heven_u5_witness": true,
+  "P1_diag_collinear_all_char2": true,
+  "P1_diag_distinct_all_char2": true,
+  "P2_held_in_{0,1,3}": true,
+  "P2_u_equals_6_minus_held": true,
+  "P2_held_1_and_3_observed_pooled": true,
+  "P3_q32_count3": true,
+  "P3_held2_zero_all_external_charts": true,
+  "P3_u4_zero_all_external_charts": true,
+  "P3_held_in_{0,1,3}": true,
+  "P3_u3_iff_diagline": true,
+  "P3_label_equiv_diag": true,
+  "P5_odd_diag_never_collinear": true,
+  "P5_odd_u4_exists": true,
+  "P6_ffff_sum_identity": true,
+  "P7_held2_zero_secant_tangent": true,
+  "P7_tangent_held_in_{0,3}": true,
+  "P7_secant_held_in_{0,1,3}": true
+ },
+ "data": {
+  "P8": {
+   "q4_c2": {
+    "held1": 15,
+    "held2": 0
+   },
+   "q4_c3": {
+    "held1": 15,
+    "held2": 0
+   },
+   "q16_constructive": {
+    "c": 8,
+    "t": 0,
+    "s": 8,
+    "bad_t_count": 0,
+    "held": 1,
+    "distinct": true
+   },
+   "q64_constructive": {
+    "c": 32,
+    "t": 0,
+    "s": 32,
+    "bad_t_count": 0,
+    "held": 1,
+    "distinct": true
+   },
+   "q256_constructive": {
+    "c": 32,
+    "t": 0,
+    "s": 32,
+    "bad_t_count": 0,
+    "held": 1,
+    "distinct": true
+   },
+   "q1024_constructive": {
+    "c": 128,
+    "t": 0,
+    "s": 128,
+    "bad_t_count": 0,
+    "held": 1,
+    "distinct": true
+   }
+  },
+  "P1": {
+   "4": {
+    "arcs": 3000,
+    "collinear": 3000,
+    "noncollinear": 0,
+    "nonzero_diag_triples": 3000
+   },
+   "8": {
+    "arcs": 1500,
+    "collinear": 1500,
+    "noncollinear": 0,
+    "nonzero_diag_triples": 1500
+   },
+   "16": {
+    "arcs": 2250,
+    "collinear": 2250,
+    "noncollinear": 0,
+    "nonzero_diag_triples": 2250
+   },
+   "32": {
+    "arcs": 2625,
+    "collinear": 2625,
+    "noncollinear": 0,
+    "nonzero_diag_triples": 2625
+   },
+   "64": {
+    "arcs": 3000,
+    "collinear": 3000,
+    "noncollinear": 0,
+    "nonzero_diag_triples": 3000
+   },
+   "128": {
+    "arcs": 2906,
+    "collinear": 2906,
+    "noncollinear": 0,
+    "nonzero_diag_triples": 2906
+   },
+   "256": {
+    "arcs": 2953,
+    "collinear": 2953,
+    "noncollinear": 0,
+    "nonzero_diag_triples": 2953
+   }
+  },
+  "P2": {
+   "8": {
+    "samples": 2572,
+    "hist": {
+     "0": 1715,
+     "1": 857
+    },
+    "u_mismatch": 0
+   },
+   "16": {
+    "samples": 2571,
+    "hist": {
+     "0": 2571
+    },
+    "u_mismatch": 0
+   },
+   "32": {
+    "samples": 5077,
+    "hist": {
+     "0": 5077
+    },
+    "u_mismatch": 0
+   },
+   "64": {
+    "samples": 5345,
+    "hist": {
+     "0": 5252,
+     "1": 93
+    },
+    "u_mismatch": 0
+   },
+   "128": {
+    "samples": 5309,
+    "hist": {
+     "0": 5079,
+     "1": 230
+    },
+    "u_mismatch": 0
+   }
+  },
+  "P3": {
+   "q8_c1": {
+    "hist": {
+     "0": 126,
+     "1": 81,
+     "3": 3
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 3,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q8_c3": {
+    "hist": {
+     "0": 126,
+     "1": 81,
+     "3": 3
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 3,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q8_c5": {
+    "hist": {
+     "0": 126,
+     "1": 81,
+     "3": 3
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 3,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q8_c7": {
+    "hist": {
+     "0": 126,
+     "1": 81,
+     "3": 3
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 3,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q16_c8": {
+    "hist": {
+     "0": 2448,
+     "1": 612
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 0,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q16_c9": {
+    "hist": {
+     "0": 2448,
+     "1": 612
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 0,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q16_c10": {
+    "hist": {
+     "0": 2448,
+     "1": 612
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 0,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q16_c11": {
+    "hist": {
+     "0": 2448,
+     "1": 612
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 0,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q16_c12": {
+    "hist": {
+     "0": 2448,
+     "1": 612
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 0,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q16_c13": {
+    "hist": {
+     "0": 2448,
+     "1": 612
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 0,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q16_c14": {
+    "hist": {
+     "0": 2448,
+     "1": 612
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 0,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q16_c15": {
+    "hist": {
+     "0": 2448,
+     "1": 612
+    },
+    "held2": 0,
+    "u4": 0,
+    "held3": 0,
+    "u3_delta_mismatch": 0,
+    "label_vs_diag_mismatch": 0
+   },
+   "q32_first_c": {
+    "c": 1,
+    "tot": 46376,
+    "held3": 11,
+    "held2": 0,
+    "expect_count3": 11
+   }
+  },
+  "P5": {
+   "3": {
+    "collinear": 0,
+    "noncollinear": 2243,
+    "held2": 2243,
+    "samples": 2243,
+    "heldHist": {
+     "2": 2243
+    }
+   },
+   "5": {
+    "collinear": 0,
+    "noncollinear": 7050,
+    "held2": 1696,
+    "samples": 7050,
+    "heldHist": {
+     "0": 2205,
+     "1": 3149,
+     "2": 1696
+    }
+   },
+   "7": {
+    "collinear": 0,
+    "noncollinear": 11924,
+    "held2": 1143,
+    "samples": 11924,
+    "heldHist": {
+     "0": 6049,
+     "1": 4732,
+     "2": 1143
+    }
+   },
+   "11": {
+    "collinear": 0,
+    "noncollinear": 18687,
+    "held2": 613,
+    "samples": 18687,
+    "heldHist": {
+     "0": 13169,
+     "1": 4905,
+     "2": 613
+    }
+   }
+  },
+  "P6": {
+   "sum_identity_mismatches": 0
+  },
+  "P7": {
+   "q8_secant": {
+    "hist": {
+     "0": 28,
+     "1": 42
+    },
+    "held2": 0
+   },
+   "q16_secant": {
+    "hist": {
+     "0": 1410,
+     "1": 405,
+     "3": 5
+    },
+    "held2": 0
+   },
+   "q32_secant": {
+    "hist": {
+     "0": 32240,
+     "1": 3720
+    },
+    "held2": 0
+   },
+   "q64_secant": {
+    "hist": {
+     "0": 604170,
+     "1": 31185,
+     "3": 21
+    },
+    "held2": 0
+   }
+  }
+ },
+ "generated_at": "2026-11-30",
+ "all_ok": true
+}

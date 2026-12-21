@@ -1,0 +1,7 @@
+w85 k7types: E0(k=7) independent closed form for N_T1(7) + per-type verification of K1554/K1555
+
+fields: 78734 (all prime powers q <= 1000000)
+N_T1(7) via E0: positive at 78725 bodies, zero at 9 (q=2,3,4,5,7,8,9,11,13); max in range: 198396429050390883359 at q=999983
+first values: q=16: 1, q=17: 3, q=19: 6, q=23: 21, q=25: 32, q=27: 51, q=29: 71, q=31: 97
+w82 full census 14 bodies (q=7..32): all 8 types (T1 via E0 included) match
+PASS: E0(k=7) N_T1 independent closed form integral+nonneg everywhere; type-sum = N7PGL and per-type PSL split prediction = N7PSL on every field

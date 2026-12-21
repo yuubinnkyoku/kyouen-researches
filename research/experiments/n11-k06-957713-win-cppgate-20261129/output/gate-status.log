@@ -1,0 +1,12 @@
+2026-11-29T00:02:20Z anchor-at2m GATE-PASS 98,2000000,0,2000000 (2-pass determinism + published-raw node-exact)
+2026-11-29T00:02:40Z anchor-aj001 GATE-PASS 84,30000000,2,5156075 (2-pass determinism + published-raw node-exact)
+2026-11-29T00:03:54Z anchor-af039 GATE-PASS 89,30000000,2,19234232 (2-pass determinism + published-raw node-exact)
+2026-11-29T00:04:03Z k06 GATE-PASS 88,15000000,1,2530544 (2-pass determinism + published-raw node-exact)
+2026-11-29T00:04:38Z anchor-at2m GATE-PASS 98,2000000,0,2000000 (2-pass determinism + published-raw node-exact)
+2026-11-29T00:04:57Z anchor-aj001 GATE-PASS 84,30000000,2,5156075 (2-pass determinism + published-raw node-exact)
+2026-11-29T00:06:14Z anchor-af039 GATE-PASS 89,30000000,2,19234232 (2-pass determinism + published-raw node-exact)
+2026-11-29T00:06:24Z k06 GATE-PASS 88,15000000,1,2530544 (2-pass determinism + published-raw node-exact)
+2026-11-29T00:06:43Z k06 GATE-FAIL p1=88,15000000,1,2530544 expected=88,15000000,1,2530543
+2026-11-29T00:06:43Z k06 MISMATCH p1=88,15000000,1,2530544 p2=88,15000000,1,2530543
+2026-11-29T00:06:52Z k06 GATE-FAIL p1=89,15000000,1,2530544 expected=88,15000000,1,2530544
+2026-11-29T00:06:52Z k06 GATE-PASS 88,15000000,1,2530544 (2-pass determinism + published-raw node-exact)

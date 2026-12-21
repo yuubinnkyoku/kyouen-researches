@@ -1,0 +1,44 @@
+{
+  "generated_by": "census.js",
+  "kind": "independent DFS census of t-caps (AG(2,q), true field lines)",
+  "fields": {
+    "5": "GF(5)",
+    "7": "GF(7)",
+    "9": "GF(9)=GF(3)[t]/(t^2+1)"
+  },
+  "results": {
+    "q5": {
+      "counts_by_size": {
+        "1": 50,
+        "2": 300,
+        "3": 2000,
+        "4": 6500,
+        "5": 6600
+      },
+      "direct_formula_3caps": 2000,
+      "agree_3caps": true
+    },
+    "q7": {
+      "counts_by_size": {
+        "1": 98,
+        "2": 1176,
+        "3": 16464,
+        "4": 127596,
+        "5": 444528
+      },
+      "direct_formula_3caps": 16464,
+      "agree_3caps": true
+    },
+    "q9": {
+      "counts_by_size": {
+        "1": 162,
+        "2": 3240,
+        "3": 77760,
+        "4": 1108080,
+        "5": 8328096
+      },
+      "direct_formula_3caps": 77760,
+      "agree_3caps": true
+    }
+  }
+}

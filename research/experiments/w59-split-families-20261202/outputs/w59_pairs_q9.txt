@@ -1,0 +1,13 @@
+w59 pairs q=9 NX=729 |G0|=524880
+pairs total=265356 expected=265356 ok=true
+predicted: tp1 classes=4 ; tp0 classes=5 (per-class sizes as derived)
+tp0c0: count=29160 (pred 29160 OK) orbits=1 OK stab=18 stab-div=true
+tp0c1: count=58320 (pred 58320 OK) orbits=1 OK stab=9 stab-div=true
+tp0c3: count=58320 (pred 58320 OK) orbits=1 OK stab=9 stab-div=true
+tp0c4: count=58320 (pred 58320 OK) orbits=1 OK stab=9 stab-div=true
+tp0c5: count=58320 (pred 58320 OK) orbits=1 OK stab=9 stab-div=true
+tp1c1: count=729 (pred 729 OK) orbits=1 OK stab=720 stab-div=true
+tp1c3: count=729 (pred 729 OK) orbits=1 OK stab=720 stab-div=true
+tp1c4: count=729 (pred 729 OK) orbits=1 OK stab=720 stab-div=true
+tp1c5: count=729 (pred 729 OK) orbits=1 OK stab=720 stab-div=true
+RESULT w59 pairs q=9: ALL PASS ms=272

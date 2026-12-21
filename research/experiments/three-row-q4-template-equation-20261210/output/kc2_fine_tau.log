@@ -1,0 +1,69 @@
+# kc2_fine_tau — SMAX=150 — 2026-12-11T04:24:26.902Z
+# claim 43 support: fine-label (D/1/2/n)^2 tau-identity v112, universal-in-s paper theorem
+[0] fast vs definitional slow, fine labels, s=2..24: ALL MATCH
+[1] fine->coarse == claim-41 cache, s=2..150: ALL MATCH
+[2] fine labels: 77
+[2] tau fine v112 identity (11473 label-pair-s tests): ALL MATCH
+[2] tau-images missing (empty strata): 0
+[2] tau-full pairs (v102 ALSO equal): 25
+    FULL 12;12,n,1 <-> 12;12,n,2
+    FULL 12;12,n,2 <-> 12;12,n,1
+    FULL 12;12,n,n <-> 12;12,n,n
+    FULL 12;13,2,1 <-> 13;12,1,2
+    FULL 12;13,D,1 <-> 13;12,D,2
+    FULL 12;23,2,1 <-> 23;12,1,2
+    FULL 12;23,2,D <-> 23;12,1,D
+    FULL 12;23,D,1 <-> 23;12,D,2
+    FULL 12;23,n,n <-> 23;12,n,n
+    FULL 13;12,1,2 <-> 12;13,2,1
+    FULL 13;12,D,2 <-> 12;13,D,1
+    FULL 13;13,1,2 <-> 13;13,2,1
+    FULL 13;13,2,1 <-> 13;13,1,2
+    FULL 13;13,n,n <-> 13;13,n,n
+    FULL 13;23,2,1 <-> 23;13,1,2
+    FULL 13;23,2,D <-> 23;13,1,D
+    FULL 23;12,1,2 <-> 12;23,2,1
+    FULL 23;12,1,D <-> 12;23,2,D
+    FULL 23;12,D,2 <-> 12;23,D,1
+    FULL 23;12,n,n <-> 12;23,n,n
+    FULL 23;13,1,2 <-> 13;23,2,1
+    FULL 23;13,1,D <-> 13;23,2,D
+    FULL 23;23,1,n <-> 23;23,2,n
+    FULL 23;23,2,n <-> 23;23,1,n
+    FULL 23;23,n,n <-> 23;23,n,n
+[3] fine value-classes (full-vector, s=2..150): 32
+    CLASS 12;12,1,1 == 23;23,1,1
+    CLASS 12;12,1,n == 23;23,n,1
+    CLASS 12;12,2,2 == 23;23,2,2
+    CLASS 12;12,2,n == 23;23,n,2
+    CLASS 12;12,n,1 == 12;12,n,2 == 23;23,1,n == 23;23,2,n
+    CLASS 12;12,n,n == 23;23,n,n
+    CLASS 12;13,1,1 == 23;13,1,1
+    CLASS 12;13,1,n == 23;13,n,1
+    CLASS 12;13,2,1 == 13;12,1,2 == 13;23,2,1 == 23;13,1,2
+    CLASS 12;13,2,n == 23;13,n,2
+    CLASS 12;13,D,1 == 13;12,D,2 == 13;23,2,D == 23;13,1,D
+    CLASS 12;13,D,n == 23;13,n,D
+    CLASS 12;13,n,1 == 23;13,1,n
+    CLASS 12;13,n,n == 23;13,n,n
+    CLASS 12;23,1,1 == 23;12,1,1
+    CLASS 12;23,1,n == 23;12,n,1
+    CLASS 12;23,2,1 == 23;12,1,2
+    CLASS 12;23,2,2 == 23;12,2,2
+    CLASS 12;23,2,D == 12;23,D,1 == 23;12,1,D == 23;12,D,2
+    CLASS 12;23,2,n == 23;12,n,2
+    CLASS 12;23,D,n == 23;12,n,D
+    CLASS 12;23,n,1 == 23;12,1,n
+    CLASS 12;23,n,2 == 12;23,n,D == 13;12,2,n == 13;12,D,n == 13;23,n,2 == 13;23,n,D == 23;12,2,n == 23;12,D,n
+    CLASS 12;23,n,n == 23;12,n,n
+    CLASS 13;12,1,n == 13;23,n,1
+    CLASS 13;12,2,2 == 13;23,2,2
+    CLASS 13;12,n,2 == 13;23,2,n
+    CLASS 13;12,n,n == 13;23,n,n
+    CLASS 13;13,1,2 == 13;13,2,1
+    CLASS 13;13,1,n == 13;13,n,1
+    CLASS 13;13,2,n == 13;13,n,2
+    CLASS 13;13,n,n
+# done
+(node:2089) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

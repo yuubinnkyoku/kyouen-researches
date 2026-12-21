@@ -1,0 +1,19 @@
+OK   pin-file-contains-r5844-gate 
+OK   pin-file-contains-r5844-third 
+OK   pin-file-claims-5791 
+OK   C1.gate-pp1-key 
+OK   C1.gate-pp2-key 
+OK   C1.gate-pp3-key 
+OK   C1.gate-pp4-key 
+OK   C1.gate-4of4-node-exact [104,0,15000000,1,14107041]
+OK   C1.gate-done-byte-exact-vs-prediction '1 14107041 15000000'
+OK   C2.thirdA-15M-runlimit 
+OK   C2.third-pair-node-identical 
+OK   C2.third-verdict result=1 nodes=16848100
+OK   C2.third-decisive 
+OK   C2.third-status 
+OK   C2.third-done-byte-exact-vs-prediction '1 16848100 30000000 pair-identical'
+OK   C3.two-impl-agreement gate=WIN(1) third=WIN(1)
+CHECK_R5844_OK=16 BAD=0
+r5844==r5791 dup reproduction CONFIRMED byte-exact (gate+third) per pinned predictions
+11x11 empty board: UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only

@@ -1,0 +1,79 @@
+# Independent re-parse of 3 n11 battery CLOSED kits (second session)
+# r5931 (89859915) + r5952 (616fb772) + r5950 (216f91f6)
+# Verifier: reparse_3kit.py (independent implementation; kit verifiers NOT used)
+
+### r5931 kit (commit 89859915)
+PASS Q1 r5931: 9/9 MANIFEST sha256 pins recomputed byte-exact
+PASS Q2 r5931: 8/8 kit copies byte-identical to knowledge-mount originals
+PASS Q3 r5931: A/B pair node-identical on fields 1-8,10- (result=1 nodes=31921560 second=16071825)
+PASS Q3 r5931: third verdict re-derived WIN(1) @31921560 @60M
+PASS Q3 r5931: status clean, nodes 31921560 < 60M cap (decisive, not runlimit)
+PASS Q4 r5931: lane gate re-read WIN(1) @26656768 @30M
+PASS Q4 r5931: two-impl agreement gate==third (result 1)
+PASS Q4 r5931: third/gate node ratio 1.1975 (family band ~1.18-1.22)
+PASS Q4 r5931: lane third escalation raws 15M/30M runlimit:cap INDET confirmed (no verdict before 60M)
+PASS Q5 r5931: worklist row facts key=1152921504606851104:68719476738 legal=104 match third raw
+PASS Q5 r5931: serving class 14170
+PASS Q5 r5931: key unique in pinned worklist (no dupkey partner, 1 occurrence)
+PASS Q5 r5931: kit input csv target row agrees with worklist
+PASS Q6 r5931: kit third_impl.js sha256 == fleet pin 08ea958f
+PASS Q7 r5931: 2 BATTERY_START generations (gen-1 env-reset death, gen-2 resume-safe)
+PASS Q7 r5931: reconstruction banner + A SKIP + BATTERY_END present
+PASS Q7 r5931: prereg 50e3bdec 2026-12-09T09:08:16Z strictly BEFORE gen-1 BATTERY_START 09:08:25 (prereg-before-launch)
+PASS Q7 r5931: gen-1 A done line matches surviving A raw verdict prefix
+PASS Q8 r5931: kit verify-output.txt == run2 byte-identical (2-run claim)
+PASS Q8 r5931: kit verifier self-reported BAD=0
+PASS Q8 r5931: kit verify output cites third @31921560 and gate @26656768 (agree with re-derivation)
+
+### r5952 kit (commit 616fb772)
+PASS Q1 r5952: 9/9 MANIFEST sha256 pins recomputed byte-exact
+PASS Q2 r5952: 8/8 kit copies byte-identical to knowledge-mount originals
+PASS Q3 r5952: A/B pair node-identical on fields 1-8,10- (result=2 nodes=35827250 second=17991619)
+PASS Q3 r5952: third verdict re-derived LOSS(2) @35827250 @60M
+PASS Q3 r5952: status clean, nodes 35827250 < 60M cap (decisive, not runlimit)
+PASS Q4 r5952: lane gate re-read LOSS(2) @29529339 @30M
+PASS Q4 r5952: two-impl agreement gate==third (result 2)
+PASS Q4 r5952: third/gate node ratio 1.2133 (family band ~1.18-1.22)
+PASS Q4 r5952: lane third escalation raws 15M/30M runlimit:cap INDET confirmed (no verdict before 60M)
+PASS Q5 r5952: worklist row facts key=1152991873351024672:68719476738 legal=108 match third raw
+PASS Q5 r5952: serving class 14170
+PASS Q5 r5952: key unique in pinned worklist (no dupkey partner, 1 occurrence)
+PASS Q5 r5952: kit input csv target row agrees with worklist
+PASS Q6 r5952: kit third_impl.js sha256 == fleet pin 08ea958f
+PASS Q7 r5952: 2 BATTERY_START generations (gen-1 env-reset death, gen-2 resume-safe)
+PASS Q7 r5952: reconstruction banner + A SKIP + BATTERY_END present
+PASS Q7 r5952: prereg 50e3bdec 2026-12-09T09:08:16Z strictly BEFORE gen-1 BATTERY_START 09:08:26 (prereg-before-launch)
+PASS Q7 r5952: gen-1 A done line matches surviving A raw verdict prefix
+PASS Q8 r5952: kit verify-output.txt == run2 byte-identical (2-run claim)
+PASS Q8 r5952: kit verifier self-reported BAD=0
+PASS Q8 r5952: kit verify output cites third @35827250 and gate @29529339 (agree with re-derivation)
+
+### r5950 kit (commit 216f91f6)
+PASS Q1 r5950: 18/18 MANIFEST sha256 pins recomputed byte-exact
+PASS Q2 r5950: 19/19 kit copies byte-identical to knowledge-mount originals (battery + 14170 lane)
+PASS Q3 r5950: gate 4/4 node-exact LOSS(2) @36,145,025 @100M re-derived (walls 531/316/261/284 excluded)
+PASS Q3 r5950: gate pp budget=100M legal=109 all passes
+PASS Q3 r5950: r5950.done '109,0,100000000,2,36145025' consistent (legal,is_or,budget,result,nodes)
+PASS Q3 r5950: third A/B pair node-identical LOSS(2) @42,860,613 @100M (second 20952517)
+PASS Q3 r5950: third status clean, nodes < 100M cap (decisive)
+PASS Q3 r5950: r5950.third.done '2 42860613 100000000 pair-identical' consistent
+PASS Q4 r5950: two-impl agreement battery-gate==third (LOSS(2))
+PASS Q4 r5950: third/gate node ratio 1.1858 (prereg 818ab425 expected decisive at 100M)
+PASS Q4 r5950: lane 30M state full-INDET confirmed (gate+third runlimit; battery was required)
+PASS Q4 r5950: lane gate 30M pp raw INDET @cap re-read
+PASS Q5 r5950: worklist row facts key=1152939096792891424:68719476738 legal=109
+PASS Q5 r5950: serving class 14170, key unique in pinned worklist (no dupkey partner)
+PASS Q6 r5950: kit third_impl.js == fleet pin 08ea958f
+PASS Q6 r5950: kit k18.input.csv == fleet pin 40a6aa78
+PASS Q6 r5950: mount battery host_bin == fleet pin 36542394
+PASS Q7 r5950: k18cal gate pp pair node-identical LOSS(2) @2,794,769 @15M (walls 31/30 excluded)
+PASS Q7 r5950: k18cal third LOSS(2) @3,206,199 (second 1,825,665, tt 66,792) == fleet-standard values (cross-battery determinism, cf. 249th re-parse)
+PASS Q7 r5950: k18cal.gate.ok 'ok' present
+PASS Q8 r5950: 3 BATTERY_START generations disclosed (gen-1 reset mid-pp1, gen-2 reset mid-pp3, gen-3 to completion)
+PASS Q8 r5950: reconstruction banner + ALL_COMPLETE present
+PASS Q8 r5950: gen-1 BATTERY_START 09:16:57 strictly AFTER prereg 818ab425 2026-12-09T09:16:46Z (prereg-before-launch)
+PASS Q8 r5950: all 3 generation START lines pin bin=36542394 + third=08ea958f (fleet pins)
+PASS Q9 r5950: kit verify-output.txt == run2 byte-identical
+PASS Q9 r5950: kit verifier self-reported BAD=0
+
+REPARSE_OK=68 REPARSE_BAD=0

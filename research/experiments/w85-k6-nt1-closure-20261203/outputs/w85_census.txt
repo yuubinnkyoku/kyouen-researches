@@ -1,0 +1,24 @@
+w85 census check: closed forms (incl. N_T1 via E0) vs full-enumeration censuses (w84 19 bodies + w74/w75 q=49)
+
+q=5  OK   S5=1 NPGL=1 NPSL=1 Gsplit=0
+q=7  OK   D12sp=1 NPGL=1 NPSL=1 Gsplit=0
+q=8  OK   S3(0,1)=1 NPGL=1 NPSL=1 Gsplit=0
+q=9  OK   S4=1 V4B=1 NPGL=2 NPSL=3 Gsplit=1
+q=11  OK   V4M=1 C5=1 D12ns=1 S3(0,0)=1 NPGL=4 NPSL=6 Gsplit=2
+q=13  OK   C2s=1 V4B=1 C2n=1 D12sp=1 S4=1 NPGL=5 NPSL=7 Gsplit=2
+q=16  OK   C2u=5 C5=1 S3(2,1)=2 NPGL=8 NPSL=8 Gsplit=0
+q=17  OK   C2s=2 T1=1 C2n=2 D12ns=1 V4A=1 V4B=1 S4=1 S3(0,0)=1 NPGL=10 NPSL=15 Gsplit=5
+q=19  OK   C2n=3 T1=2 C2s=2 V4M=3 D12sp=1 S3(2,2)=1 S3(2,0)=1 NPGL=13 NPSL=19 Gsplit=6
+q=23  OK   T1=5 C2n=5 C2s=4 V4M=4 D12ns=1 S3(0,2)=1 S3(0,0)=2 NPGL=22 NPSL=34 Gsplit=12
+q=25  OK   T1=7 V4A=2 C2n=6 C2s=6 V4B=3 S5=1 S3(2,2)=1 S3(2,0)=2 NPGL=28 NPSL=45 Gsplit=17
+q=27  OK   T1=10 C2n=10 C2s=4 V4M=6 S3(1,2)=4 NPGL=34 NPSL=54 Gsplit=20
+q=29  OK   C2s=8 T1=13 C2n=11 V4A=3 V4B=2 S4=1 D12ns=1 S3(0,2)=2 S3(0,0)=1 NPGL=42 NPSL=68 Gsplit=26
+q=31  OK   C2s=10 T1=17 C2n=12 V4M=6 C5=1 D12sp=1 S3(2,2)=2 S3(2,0)=2 NPGL=51 NPSL=83 Gsplit=32
+q=32  OK   C2u=30 T1=18 S3(0,1)=5 NPGL=53 NPSL=53 Gsplit=0
+q=37  OK   C2s=17 T1=34 C2n=19 V4A=3 V4B=4 D12sp=1 S4=1 S3(2,2)=2 S3(2,0)=2 NPGL=83 NPSL=140 Gsplit=57
+q=41  OK   C2s=22 T1=50 S4=1 C2n=24 V4A=4 V4B=4 D12ns=1 C5=1 S3(0,2)=2 S3(0,0)=3 NPGL=112 NPSL=192 Gsplit=80
+q=43  OK   C2s=24 T1=60 C2n=27 V4M=9 D12sp=1 S3(2,2)=3 S3(2,0)=3 NPGL=127 NPSL=217 Gsplit=90
+q=47  OK   C2s=30 T1=83 C2n=33 V4M=10 D12ns=1 S3(0,2)=3 S3(0,0)=4 NPGL=164 NPSL=284 Gsplit=120
+q=49  OK   T1=96 C2s=35 C2n=36 V4A=4 V4B=6 D12sp=1 S4=1 S3(2,2)=2 S3(2,0)=4 NPGL=185 NPSL=324 Gsplit=139
+
+total checks: 174  PASS (all 20 bodies, every type count incl. T1 via E0)

@@ -1,0 +1,30 @@
+[0] input integrity: the 132nd kit's five published files
+    are git-blob-sha1-exact (5/5); its script, loaded as a
+    module, embeds 257 unique pins, all 257 sha1-exact at
+    the repo root; structural constants recount (38-commit
+    RECOL ending 82cd61b6, 3 window kits, 3x5 130th-kit
+    files, measurement commit 896 adds, incident part02
+    247144 bytes, K18_NODES 3206199); recount baseline
+    clean: 808 paths, 38/38 exact, 0 absent, raw-null match,
+[1] unchanged re-execution: the published 132nd script
+    re-ran UNCHANGED twice on this host (rc=0, ~121 s each,
+    dominated by the 130th->126th cascade), both captures
+    byte-identical to the published output (md5
+    97a2de1d0ca8e73a6a67e34673c108b3, 98 lines) and to each
+    other; this verifier's own fresh re-run from the repo
+    tree is rc=0 and byte-identical again: four byte-
+    identical executions across two hosts
+[2] prose-vs-data: script md5 5b2e3293.../941 lines, output
+    md5 97a2de1d.../98 lines with FAILURES: 0, README 12260
+    bytes stating 257 pins and both md5s, session log
+    (blob 92db8417e013...) stating both md5s: every audited
+    prose number equals the machine-derived value
+[3] negative controls: a tampered blob pin is detected by
+    the 132nd script's own verify_pins on a synthetic tree
+    (bad==1; the end-to-end rc=1 path re-runs the ~2-minute
+    cascade by design and is not repeated here); a missing
+    blob pin raises FileNotFoundError in the same verify_pins
+    (detection by crash, matching the script's fail-hard pin
+    policy); a tampered capture byte breaks both the byte-
+    identity and the md5 guard; no-op replace guards hold
+FAILURES: 0

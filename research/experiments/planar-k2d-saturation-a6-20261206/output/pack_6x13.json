@@ -1,0 +1,29 @@
+{
+ "a": 6,
+ "m": 13,
+ "found": true,
+ "witness": [
+  0,
+  2,
+  11,
+  14,
+  18,
+  28,
+  32,
+  40,
+  45,
+  47,
+  51,
+  54,
+  61,
+  63,
+  64,
+  67,
+  73,
+  77
+ ],
+ "nodes": 223614881,
+ "dead": 222833008,
+ "wall_ms": 12555,
+ "command": "node scripts/pack_enum2.js 6 13 work/quads_6x13.json work/ck_tmp.json 250000 2>/dev/null"
+}

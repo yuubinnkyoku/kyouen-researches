@@ -1,0 +1,53 @@
+{
+ "schema": "n11-k01-355050-cppgate-rows-v1",
+ "declaration": "research/log/2026-11-28-n11-k01-355050-l50m-pillars-declaration.md (commit adfbe893479890f1a0a43f3834bb8720112296b7)",
+ "targets": {
+  "k01": {
+   "key": "1152921504624738304:68719476736",
+   "class_index": 34269,
+   "s5_index": 355050,
+   "legal": 85,
+   "budget": "50000000",
+   "expected": "85,50000000,1,18182847",
+   "input_pin": "a4404edb1d8c1c2f0b396d6929b13f0fe3bf26072f3a02f6e6c6cef663dcbb7c"
+  }
+ },
+ "anchors": {
+  "anchor-at2m": {
+   "budget": "2000000",
+   "expected": "98,2000000,0,2000000",
+   "input_pin": "ecc0299b8142abde201fcc40ea9666dac7368d0888d0600abc717af66ddfe348"
+  },
+  "anchor-aj001": {
+   "budget": "30000000",
+   "expected": "84,30000000,2,5156075",
+   "input_pin": "2f6daea5ca3b3fe6b7713c8d450af3f3c9f203acacb8a1340255d8e8f656496c"
+  },
+  "anchor-af039": {
+   "budget": "30000000",
+   "expected": "89,30000000,2,19234232",
+   "input_pin": "e51a3c9de08c62a54d80547c520876af4245394d05e37bbebf01d74204f64691"
+  }
+ },
+ "gate_source": {
+  "kyouen_dfpn_root.cpp": "9193f5b6065e0fbcad2ef7c65f386187701cafa1f5b718cc35a5cbb0d138f92e",
+  "kyouen_residual_micro.hpp": "5976935dcfccb9b5a26fa68f8de20868ce45363dd8c372dcd67d9b841167e7f5",
+  "n11_s5_quarantine.hpp": "2e36d69481fafcde7aede8ae4fedf3d5477f91ee9846bcd4ae2975f32a4ba1a5",
+  "build": "zig 0.13.0 c++ -std=c++20 -O2 (tarball pin d45312e61ebcc48032b77bc4cf7fd6915c11fa16e4aad116b66c9468211230ea)"
+ },
+ "escalation_basis": {
+  "kit": "n11-k01-355050-l50m-escalation-20261128",
+  "commit": "b2f2da47e278236bdfa91c2c04c138885ccba451",
+  "raw_sha256_at50m_p1": "878b1f47ebf625f40bde2d7fe788141750c8aa16c9b2ea7dbfb65ec35176860e",
+  "raw_sha256_at50m_p2": "344d0668c93190a83b852b23b2af671c12fdeb8682d5b027fe78cb9c731aa915"
+ },
+ "head_basis": {
+  "cache": "merged-exact-s5-chain-plus-twenty-second-k02-20261128.cache",
+  "sha256_prefix": "de640809",
+  "rows": 6908,
+  "win": 226,
+  "loss": 6682,
+  "target_absent_from_head": true
+ },
+ "status_guard": "pillar bookkeeping only; NO verdict consumed; 11x11 UNKNOWN"
+}

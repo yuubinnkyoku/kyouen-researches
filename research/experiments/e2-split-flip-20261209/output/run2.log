@@ -1,0 +1,296 @@
+== S0: inputs ==
+pin branches_110.txt: sha256 OK (e9935149076205fe...)
+pin e2_w_census_span16m.log: sha256 OK (ef6249ba1dbf8349...)
+pin sweep_branches.log: sha256 OK (60fd160110932be3...)
+branches parsed: 110
+census rows parsed: 668
+branch types: pos 61, neg 49
+== S1: branch equations + census matching ==
+census rows matched uniquely; #pts agree on all branches (total 668)
+== S2: exact identity pq*(r^2-9w^2) = sigma*2*C^2*(w^2+1) ==
+exact identity verified on 668/668 census rows
+== S3: unified criterion C|(r+3w) + closed-form d2 ==
+criterion + closed form verified on 668/668 rows
+== S4: flip <=> C|6w <=> C0|w (main-valid rows) ==
+flip <=> C|6w <=> C0|w verified on 668/668 rows (flip-valid rows: 228)
+== S5: flip dichotomy table ==
+dichotomy: all-flip 19, none-flip 89, mixed 2
+  mixed: neg(5,4) flip 36/76  C=9 C0=3
+  mixed: pos(37,1) flip 8/12  C=36 C0=6
+  anchor pos(2,1): 44/44 OK
+  anchor neg(53,41): 8/8 OK
+  anchor neg(52,29): 0/12 OK
+  anchor neg(5,4): 36/76 OK
+  anchor pos(37,1): 8/12 OK
+tau anchors: pos(2,1)=3/1, pos(37,1)=19/18, neg(53,41)=-6/47, neg(25,13)=-6/19 (K1946/K1974)
+all-flip branches (19 expected):
+  pos(2,1)  C=1  C0=1  tau=3/1  allC0|w=true allC0|r=true  gcd|w|=6 gcd|r|=1  [family]
+  neg(1,1)  C=2  C0=1  tau=-0/1  allC0|w=true allC0|r=true  gcd|w|=3 gcd|r|=1  [-]
+  neg(25,13)  C=38  C0=19  tau=-6/19  allC0|w=true allC0|r=true  gcd|w|=57 gcd|r|=19  [-]
+  pos(1405,37)  C=1368  C0=228  tau=721/684  allC0|w=true allC0|r=true  gcd|w|=228 gcd|r|=2052  [family]
+  neg(949,493)  C=1442  C0=721  tau=-228/721  allC0|w=true allC0|r=true  gcd|w|=2163 gcd|r|=721  [-]
+  pos(53353,1405)  C=51948  C0=8658  tau=27379/25974  allC0|w=true allC0|r=true  gcd|w|=8658 gcd|r|=77922  [family]
+  neg(36037,18721)  C=54758  C0=27379  tau=-8658/27379  allC0|w=true allC0|r=true  gcd|w|=82137 gcd|r|=27379  [-]
+  pos(65,29)  C=36  C0=6  tau=47/18  allC0|w=true allC0|r=true  gcd|w|=96582 gcd|r|=311094  [quartet]
+  pos(16690,593)  C=16097  C0=16097  tau=17283/16097  allC0|w=true allC0|r=true  gcd|w|=96582 gcd|r|=756559  [quartet]
+  neg(33973,17876)  C=51849  C0=17283  tau=-16097/51849  allC0|w=true allC0|r=true  gcd|w|=812301 gcd|r|=311094  [quartet]
+  neg(53,41)  C=94  C0=47  tau=-6/47  allC0|w=true allC0|r=true  gcd|w|=812301 gcd|r|=756559  [quartet]
+  pos(89,17)  C=72  C0=12  tau=53/36  allC0|w=true allC0|r=true  gcd|w|=225492 gcd|r|=897804  [quartet]
+  pos(21865,3074)  C=18791  C0=18791  tau=24939/18791  allC0|w=true allC0|r=true  gcd|w|=225492 gcd|r|=995923  [quartet]
+  neg(46804,28013)  C=74817  C0=24939  tau=-18791/74817  allC0|w=true allC0|r=true  gcd|w|=1321767 gcd|r|=897804  [quartet]
+  neg(65,41)  C=106  C0=53  tau=-12/53  allC0|w=true allC0|r=true  gcd|w|=1321767 gcd|r|=995923  [quartet]
+  pos(2026009,53353)  C=1972656  C0=328776  tau=1039681/986328  allC0|w=true allC0|r=true  gcd|w|=328776 gcd|r|=2958984  [-]
+  neg(1368457,710905)  C=2079362  C0=1039681  tau=-328776/1039681  allC0|w=true allC0|r=true  gcd|w|=3119043 gcd|r|=1039681  [-]
+  pos(301729,60817)  C=240912  C0=40152  tau=181273/120456  allC0|w=true allC0|r=true  gcd|w|=8953896 gcd|r|=35052696  [-]
+  pos(257,34)  C=223  C0=223  tau=291/223  allC0|w=true allC0|r=true  gcd|w|=8953896 gcd|r|=40423879  [-]
+== S6: odd covering (T2) + 2-part valuation (T3) ==
+T2 odd covering verified: 668 rows x all odd prime powers (1192 checks); T3 exact 2-part valuation 668 rows
+== S7: neither-side classification of 110 branches ==
+neither impossible by theory: 8 branches; possible in principle: 102 branches
+possible-in-principle (C has >=2 covering units or 8|pq): 102 branches
+  POSSIBLE: pos(37,1) C=36
+  POSSIBLE: neg(25,13) C=38
+  POSSIBLE: neg(260,181) C=441
+  POSSIBLE: neg(100,89) C=189
+  POSSIBLE: neg(101,52) C=153
+  POSSIBLE: pos(53,17) C=36
+  POSSIBLE: neg(181,116) C=297
+  POSSIBLE: neg(1109,772) C=1881
+  POSSIBLE: pos(1405,37) C=1368
+  POSSIBLE: neg(949,493) C=1442
+  POSSIBLE: pos(257,5) C=252
+  POSSIBLE: pos(229,13) C=216
+  POSSIBLE: neg(1949,1061) C=3010
+  POSSIBLE: pos(941,221) C=720
+  POSSIBLE: pos(181,73) C=108
+  POSSIBLE: pos(85,13) C=72
+  POSSIBLE: pos(554,109) C=445
+  POSSIBLE: neg(500,337) C=837
+  POSSIBLE: neg(2809,1921) C=4730
+  POSSIBLE: pos(577,145) C=432
+  POSSIBLE: pos(773,17) C=756
+  POSSIBLE: pos(41,5) C=36
+  POSSIBLE: pos(365,149) C=216
+  POSSIBLE: neg(257,148) C=405
+  POSSIBLE: pos(11629,1369) C=10260
+  POSSIBLE: neg(377,197) C=574
+  POSSIBLE: neg(29,17) C=46
+  POSSIBLE: neg(932,661) C=1593
+  POSSIBLE: pos(53353,1405) C=51948
+  POSSIBLE: neg(661,500) C=1161
+  POSSIBLE: neg(3809,3137) C=6946
+  POSSIBLE: neg(36037,18721) C=54758
+  POSSIBLE: pos(689,5) C=684
+  POSSIBLE: neg(67076,46693) C=113769
+  POSSIBLE: pos(5473,1) C=5472
+  POSSIBLE: neg(1972,1097) C=3069
+  POSSIBLE: pos(1109,857) C=252
+  POSSIBLE: pos(1601,17) C=1584
+  POSSIBLE: neg(2333,1636) C=3969
+  POSSIBLE: pos(65,29) C=36
+  POSSIBLE: pos(1465,2) C=1463
+  POSSIBLE: pos(53954,5017) C=48937
+  POSSIBLE: neg(128644,98093) C=226737
+  POSSIBLE: pos(4373,3293) C=1080
+  POSSIBLE: pos(1525,337) C=1188
+  POSSIBLE: neg(286117,199172) C=485289
+  POSSIBLE: pos(409,13) C=396
+  POSSIBLE: neg(8465,8356) C=16821
+  POSSIBLE: pos(28225,1261) C=26964
+  POSSIBLE: neg(277,145) C=422
+  POSSIBLE: pos(1018,101) C=917
+  POSSIBLE: neg(33973,17876) C=51849
+  POSSIBLE: neg(53,41) C=94
+  POSSIBLE: pos(89,17) C=72
+  POSSIBLE: pos(21865,3074) C=18791
+  POSSIBLE: pos(12385,109) C=12276
+  POSSIBLE: neg(2137,1220) C=3357
+  POSSIBLE: pos(2957,10) C=2947
+  POSSIBLE: neg(46804,28013) C=74817
+  POSSIBLE: neg(65,41) C=106
+  POSSIBLE: pos(471745,99793) C=371952
+  POSSIBLE: pos(313921,113797) C=200124
+  POSSIBLE: neg(449,388) C=837
+  POSSIBLE: neg(252601,127513) C=380114
+  POSSIBLE: pos(2026009,53353) C=1972656
+  POSSIBLE: pos(4181,3137) C=1044
+  POSSIBLE: neg(1368457,710905) C=2079362
+  POSSIBLE: pos(949,157) C=792
+  POSSIBLE: neg(1338397,1020548) C=2358945
+  POSSIBLE: pos(8149,949) C=7200
+  POSSIBLE: neg(142297,72164) C=214461
+  POSSIBLE: neg(24373,12356) C=36729
+  POSSIBLE: pos(9962,6997) C=2965
+  POSSIBLE: pos(9685,73) C=9612
+  POSSIBLE: pos(10933,3265) C=7668
+  POSSIBLE: neg(13108,9113) C=22221
+  POSSIBLE: neg(10996,7877) C=18873
+  POSSIBLE: pos(48281,11237) C=37044
+  POSSIBLE: neg(697,356) C=1053
+  POSSIBLE: neg(5317,2965) C=8282
+  POSSIBLE: neg(54793,38132) C=92925
+  POSSIBLE: pos(43165,397) C=42768
+  POSSIBLE: neg(2992580,1533781) C=4526361
+  POSSIBLE: neg(1097,593) C=1690
+  POSSIBLE: pos(5849,233) C=5616
+  POSSIBLE: pos(449,233) C=216
+  POSSIBLE: pos(247253,18833) C=228420
+  POSSIBLE: neg(3977,2105) C=6082
+  POSSIBLE: neg(17305348,12046613) C=29351961
+  POSSIBLE: pos(823021,1537) C=821484
+  POSSIBLE: neg(244,197) C=441
+  POSSIBLE: pos(301729,60817) C=240912
+  POSSIBLE: pos(2062141,205) C=2061936
+  POSSIBLE: pos(121138,35369) C=85769
+  POSSIBLE: pos(8875105,825266) C=8049839
+  POSSIBLE: pos(8753,850) C=7903
+  POSSIBLE: pos(67405,17077) C=50328
+  POSSIBLE: pos(1313,521) C=792
+  POSSIBLE: pos(46705,24578) C=22127
+  POSSIBLE: pos(45901,40933) C=4968
+  POSSIBLE: pos(2197,1945) C=252
+  POSSIBLE: pos(639097,575521) C=63576
+== S8: orbit invariance (T5) on the 19 K1946-swept branches ==
+sweep blocks parsed: 19 (expect 19)
+  ghost orbit neg(52,29) seed (99,54): class=flip (T2 prediction: flip)
+  ghost orbit neg(52,29) seed (91889,-50196): class=flip (T2 prediction: flip)
+  ghost orbit neg(277,145) seed (529407,-192619): class=flip (T2 prediction: flip)
+  ghost orbit pos(25,2) seed (9282,-50975): class=flip (T2 prediction: flip)
+  ghost orbit pos(409,13) seed (46483,-383271): class=flip (T2 prediction: flip)
+  ghost orbit neg(5,4) seed (7,-6): class=flip (T2 prediction: flip)
+T5 orbit walks: 1586 point-checks over 122 seed-orbits (19 branches); validity orbit-constant, diagonal congruences exact
+== S9: complete neither census on fully-swept branches ==
+  neg(52,29): 4 orbits total (complete window sweep), ghost orbits: 2 -> classes {flip}
+  neg(277,145): 2 orbits total (complete window sweep), ghost orbits: 1 -> classes {flip}
+  pos(25,2): 2 orbits total (complete window sweep), ghost orbits: 1 -> classes {flip}
+  pos(409,13): 2 orbits total (complete window sweep), ghost orbits: 1 -> classes {flip}
+  pos(2,1): 1 orbits total (complete window sweep), ghost orbits: 0 -> classes {}
+  neg(5,4): 3 orbits total (complete window sweep), ghost orbits: 1 -> classes {flip}
+== S10: in-box full branch-point enumeration (107 via classes + 3 special) ==
+  pos(2,1): pts=22 main-only=0 flip-only=0 both=22 neither=0
+  neg(1,1): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  neg(5,4): pts=58 main-only=20 flip-only=20 both=18 neither=0
+  pos(37,1): pts=8 main-only=2 flip-only=2 both=4 neither=0
+  neg(25,13): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  neg(52,29): pts=12 main-only=6 flip-only=6 both=0 neither=0
+  neg(260,181): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(100,89): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(101,52): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(53,17): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(181,116): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(1109,772): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(1405,37): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  neg(949,493): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(257,5): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(229,13): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(1949,1061): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(941,221): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(181,73): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(85,13): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(554,109): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(500,337): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(2809,1921): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(577,145): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(773,17): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(41,5): pts=8 main-only=4 flip-only=4 both=0 neither=0
+  pos(365,149): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(257,148): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(11629,1369): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(377,197): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(29,17): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(932,661): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(25,2): pts=8 main-only=4 flip-only=4 both=0 neither=0
+  pos(53353,1405): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  neg(661,500): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(3809,3137): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(36037,18721): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(689,5): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(67076,46693): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(5473,1): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(1972,1097): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(1109,857): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(1601,17): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(2333,1636): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(65,29): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(1465,2): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(53954,5017): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(128644,98093): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(4373,3293): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(1525,337): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(286117,199172): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(409,13): pts=8 main-only=4 flip-only=4 both=0 neither=0
+  neg(8465,8356): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(28225,1261): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(277,145): pts=8 main-only=4 flip-only=4 both=0 neither=0
+  pos(16690,593): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(1018,101): pts=8 main-only=4 flip-only=4 both=0 neither=0
+  neg(33973,17876): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  neg(53,41): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(89,17): pts=8 main-only=0 flip-only=0 both=4 neither=4
+  pos(21865,3074): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(12385,109): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(2137,1220): pts=8 main-only=4 flip-only=4 both=0 neither=0
+  pos(2957,10): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(46804,28013): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  neg(65,41): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(471745,99793): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(313921,113797): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(449,388): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(252601,127513): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(2026009,53353): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(4181,3137): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(1368457,710905): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(949,157): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(1338397,1020548): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(8149,949): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(142297,72164): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(24373,12356): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(9962,6997): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(9685,73): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(10933,3265): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(13108,9113): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(10996,7877): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(48281,11237): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(697,356): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(5317,2965): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(436,293): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(54793,38132): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(43165,397): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(2992580,1533781): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(1097,593): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(5849,233): pts=8 main-only=4 flip-only=4 both=0 neither=0
+  pos(449,233): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(247253,18833): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(3977,2105): pts=8 main-only=4 flip-only=4 both=0 neither=0
+  neg(17305348,12046613): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(823021,1537): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  neg(244,197): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(301729,60817): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(2062141,205): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(257,34): pts=4 main-only=0 flip-only=0 both=4 neither=0
+  pos(121138,35369): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(8875105,825266): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(8753,850): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(67405,17077): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(1313,521): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(46705,24578): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(45901,40933): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(2197,1945): pts=4 main-only=2 flip-only=2 both=0 neither=0
+  pos(639097,575521): pts=4 main-only=2 flip-only=2 both=0 neither=0
+in-box enumeration complete on 110/110 branches; totals: main-only 220, flip-only 220, both 116, NEITHER 4
+NEITHER POINTS FOUND (first-ever; T4 multi-unit mechanism):
+  pos(89,17) (55,219)  C=72  s+=384  s-=54
+  pos(89,17) (55,-219)  C=72  s+=-54  s-=-384
+  pos(89,17) (-55,219)  C=72  s+=54  s-=384
+  pos(89,17) (-55,-219)  C=72  s+=-384  s-=-54
+== S10b: neither-orbit walks (T5) ==
+  pos(89,17) (55,219): orbit neither-constant over k in [-6,6], diagonal congruences exact (T5)
+  pos(89,17) (55,-219): orbit neither-constant over k in [-6,6], diagonal congruences exact (T5)
+  pos(89,17) (-55,219): orbit neither-constant over k in [-6,6], diagonal congruences exact (T5)
+  pos(89,17) (-55,-219): orbit neither-constant over k in [-6,6], diagonal congruences exact (T5)
+== S11: neg branch label structure ==
+all 49 neg branches have p/q in (1/2, 2): 9pq - 2(p+q)^2 > 0 (T5 applies to all 110)
+== SUMMARY ==
+assertions passed: 15396, failed: 0
+TOTAL_BAD = 0
+ALL CHECKS PASS

@@ -1,0 +1,18 @@
+OK   worklist sha256 202992f5434aeeaa... == pin
+OK   segment rows 6782..6839 all serving_class 19299
+OK   58 rows / 58 distinct keys (intra-segment dups 0)
+OK   boundary: r6781 class 18958 (no lane), r6840 class 20417 (staged-unstarted 182nd)
+OK   backward cross dups 4, forward cross dups 3
+
+-- backward obligations --
+   r6791==r1973 (class 16686): PIN gate [2 4408264 15000000] third [2 5058506 15000000 pair-identical]
+   r6793==r862 (class 16901): PIN gate [2 3531578 15000000] third [2 4022698 15000000 pair-identical]
+   r6810==r6701 (class 18683): PENDING (partner r6701 not yet measured in _n11-180th-class18683-lane)
+   r6822==r894 (class 19749): PIN gate [2 3240501 15000000] third [2 3679363 15000000 pair-identical]
+
+-- forward pairings (no values) --
+   r6832==r8232 (class 20418): unmeasured
+   r6837==r6936 (class 20423): unmeasured
+   r6838==r6876 (class 20417): unmeasured
+
+FINAL19299GROUNDWORK_OK=5 BAD=0

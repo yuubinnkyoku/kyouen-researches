@@ -1,0 +1,171 @@
+{
+ "schema": "n11-r6-viable-sharedkey-analysis-1800z-20261218-v1",
+ "epistemic_state": "11x11 empty board UNKNOWN. All quantities here are PROJECTIONS conditional on the chain owner adopting the r6 source stack (merged 20261121 cache + update8 receipts + 1015z ledger decisive + 1300z residual-5 + November canonical chain head k20). No verdict is consumed; WIN/LOSS adjudication is chain-owner only.",
+ "r6_headline_reproduced": {
+  "free_now": 46,
+  "excluded_now": 1528,
+  "unknown": 32985,
+  "excluded": 390
+ },
+ "viable_queue": {
+  "viable_classes": 619,
+  "distinct_keys_on_viable_boundaries": 47565,
+  "sum_of_own_unknown_counts": 51022,
+  "viable_scope_radius_distribution": {
+   "1": 44203,
+   "2": 3267,
+   "3": 95
+  },
+  "top6_union": 307,
+  "top6_sum": 307,
+  "first_shared_key": {
+   "at_rank": 8,
+   "class": 6547,
+   "shared_with_class": 3392,
+   "shared_with_rank": 7,
+   "s5_index": 116023
+  },
+  "top50_sum": 2799,
+  "top50_union": 2787
+ },
+ "cross_impact": {
+  "keys_serving_2_viable_classes": 3267,
+  "keys_serving_3_viable_classes": 95,
+  "rank1_class_5343": {
+   "own_unknown": 46,
+   "keys_serving_other_viable": 5,
+   "other_viable_classes_served": 6,
+   "other_viable_classes_ranks": "14204:170;5352:462;5356:486;3535:537;4199:566;3536:608",
+   "keys_serving_2plus_unknown_classes": 44
+  },
+  "win_on_multi_service_key": "a WIN on a multi-service key excludes every viable class it serves at once (the 8816/8820/9030 mechanism); a LOSS shrinks the unknown count of every class it serves"
+ },
+ "full_universe_blast_radius": {
+  "unknown_classes": 32985,
+  "distinct_unknown_keys": 957643,
+  "radius_distribution": {
+   "1": 5059,
+   "2": 44420,
+   "3": 77695,
+   "4": 830469
+  },
+  "max_radius": 4,
+  "top10_keys": [
+   {
+    "s5_index": 0,
+    "key_lo": 1152921504741099008,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 1,
+    "key_lo": 1152921504741082624,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 2,
+    "key_lo": 1152921504741074432,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 3,
+    "key_lo": 1152921504741065219,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 4,
+    "key_lo": 1152921504741065731,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 5,
+    "key_lo": 1152921504741066755,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 6,
+    "key_lo": 1152921504741068803,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 7,
+    "key_lo": 1152921504741064711,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 8,
+    "key_lo": 1152921504741072899,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   },
+   {
+    "s5_index": 9,
+    "key_lo": 1152921504741081091,
+    "key_hi": 0,
+    "n_unknown_classes_served": 4
+   }
+  ]
+ },
+ "closure_scope": {
+  "closure_classes": 730,
+  "distinct_unknown_keys_over_closure_classes": 54368,
+  "note": "measured fact; the published worklist_total 58,791 is a planning quantity defined by the r6 kit's greedy machinery and no identity with this scope is claimed"
+ },
+ "pins": {
+  "dependency_graph": {
+   "path": "research/experiments/n11-joint-s5-proof-planning-20261012/output/dependency-graph.json.gz",
+   "sha256": "2c24c3ba9db28b02a20bfa04beb0d599bfba139e035cb495b006511a2ea130f2"
+  },
+  "merged_cache": {
+   "path": "research/experiments/n11-s4bd-fresh-corpus-regen-20261121/output/merged-exact-s5-after-js-probe-13-plus-freshregen-20261121.cache",
+   "sha256": "4fee9d5ec78a825b487cc4706bc303b6828ea3be162268c307acb448f6c91e12"
+  },
+  "update8_plan": {
+   "path": "research/experiments/n11-night-plan-update8-20261016/output/repaired-joint-plan-update8.json",
+   "sha256": "b658290aa941c105035aa3b9b13741cd95b5032b9b7fb7d61b2aed0d0cea6719"
+  },
+  "ledger_csv": {
+   "path": "research/experiments/n11-public-verdict-ledger-refresh-1015z-20261218/output/ledger-measured-rows.csv",
+   "sha256": "47ae3ad9039f1105ef46ce4bca6f8393ea16f9d197bda5da5916c735a5b0f7ee"
+  },
+  "residual5_csv": {
+   "path": "research/experiments/n11-residual-children-5key-measurement-1300z-20261218/output/residual-children-verdicts-1300z.csv",
+   "sha256": "9c6aa11c1880079336ddce2c1ec15d9430ab644d4e9170d7282a086bcd5da6b3"
+  },
+  "head_cache": {
+   "path": "research/experiments/n11-k20-415108-15m-adoption-20261129/output/merged/merged-exact-s5-chain-plus-k20-415108-15m-20261129.cache",
+   "sha256": "a6dfdd15854850dbfa28efdbe08b72472ed09f6ad8aa342adbd204a32469a5b5"
+  },
+  "quarantine": {
+   "path": "results/n11-s5-evidence-quarantine.json",
+   "sha256": "81d231604d3a095c115135e05ca393d6be83e1aadde4f614d3b5a9cc67d17fe9"
+  },
+  "evidence_policy": {
+   "path": "research/experiments/n11-frontier-selection-20261005/scripts/s5_evidence_policy.py",
+   "sha256": "78655e94480920de48a6fe8792e02e611513ddee7f685b422bbb2b08af5c95e2"
+  },
+  "published_r6_viable": {
+   "path": "research/experiments/n11-ifadopted-r6-headannex-reprojection-1630z-20261218/output/closure-candidates-viable-ifadopted-r6.csv",
+   "sha256": "762ee9e127cb97c6d217e4fb12afc941fe3bc29e475154625b4a10d4cd624e2d"
+  },
+  "published_r6_summary": {
+   "path": "research/experiments/n11-ifadopted-r6-headannex-reprojection-1630z-20261218/output/ifadopted-summary.json",
+   "sha256": "3611a54c8fabcdd07a199fd8b6cecca38b41a9590dcdd2d8848d2a816232a270"
+  },
+  "published_r6_delta": {
+   "path": "research/experiments/n11-ifadopted-r6-headannex-reprojection-1630z-20261218/output/class-delta-ifadopted-r6.csv",
+   "sha256": "550702924f3ba1e53e7f42a60cfc4e2f6c0e177ce6e71a7f32c1bea739182ae5"
+  },
+  "published_r6_closure": {
+   "path": "research/experiments/n11-ifadopted-r6-headannex-reprojection-1630z-20261218/output/closure-classes-ifadopted-r6.csv",
+   "sha256": "a9a95bf2abfc60c1484792436cb0fc11dadfaa73392de24fba14495593719580"
+  }
+ }
+}

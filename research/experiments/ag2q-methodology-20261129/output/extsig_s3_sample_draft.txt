@@ -1,0 +1,29 @@
+== sample k=5 n=200
+MODE sample k=5 n=200 tries=210
+SIG 5 F800 200
+SECONDS 871.592
+== sample k=6 n=200
+MODE sample k=6 n=200 tries=226
+SIG 6 F800 199
+SIG 6 F000 1
+SECONDS 115.818
+== sample k=7 n=1000
+MODE sample k=7 n=1000 tries=1298
+SIG 7 F800 908
+SIG 7 F000 91
+SIG 7 E000 1
+SECONDS 73.202
+== sample k=8 n=1000
+MODE sample k=8 n=1000 tries=1654
+SIG 8 F800 241
+SIG 8 F000 759
+SECONDS 8.480
+== sample k=9 n=1000
+MODE sample k=9 n=1000 tries=2597
+SIG 9 F000 722
+SIG 9 E000 245
+SIG 9 F800 21
+SIG 9 E800 10
+SIG 9 7000 1
+SIG 9 7800 1
+SECONDS 0.960

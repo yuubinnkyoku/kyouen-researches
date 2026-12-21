@@ -1,0 +1,98 @@
+=== n11 113th host audit log, kit 6 (audit-only) ===
+Date: 2026-12-04. Host: 113th long-term-lane execution, sixth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+111th kit identity: the 111th script md5 3bfc519a... and output md5
+8aadadbd... match both the 111th audit-log claims and the 112th's
+published [0] line. All 29 fetch-back entries git-blob-sha1 exact
+at current HEAD; 26 unique blobs as published (pp1=pp3=pp4,
+r580=r628). The 111th kit's inputs were fetched fresh from main
+for this verification (17 additional files beyond the session's
+existing mirror).
+
+--- Section B: unchanged re-execution ---
+The 112th kit-1 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 ea02dc338d39e577b0e733eab4a21aed). The 112th kit 1 is
+now a two-host-verified publication.
+
+--- Section C: sixth structural variant ---
+Manual comma parsing; centered-sum OLS; algebraic-deletion
+leave-one-out and leave-two-out envelopes (running sums with the
+held-out point(s) removed in closed form, instead of per-fold
+refits); a step-form i/j/w quantile; statistics.median for the
+Theil-Sen slopes. Comparison discipline: the published RNG-derived
+numbers are order statistics of 2000-trial streams whose per-trial
+fits differ in the last ulps across OLS implementations, so the
+kit uses the SAME tolerance convention the 112th itself published
+(5e-5 on 4-decimal OLS values, 5e-6 on 5-decimal slopes, 0.005M on
+2-3-decimal M values, 0.1M on the total CI); no tolerance was
+adjusted after seeing a comparison. Re-derived and matched: k18
+closure, 36-pair OLS 1.1229/-0.01657, LOO env 0.0191, the
+606-cell ledger anchor (101 x 6 cells exact) and the ledger third
+column cross-check, Theil-Sen 1.1195/-0.01634, leave-two-out
+envelope 0.0197, seed-110 bootstrap CIs a [1.0831, 1.1649] /
+b [-0.01938, -0.01390], all five seed/method sweep lines (110,
+111, 202 per-trial; 303, 111 choices) with verdicts, the
+LCG64/SplitMix64/LCG@5000 RNG-algorithm lines, decision stability
+(r608 23.75M, r611 17.00M, r617 15.74M STABLE; r616 14.83M,
+r644 14.78M borderline RETAINED; battery OLS/TS max 12.83M,
+LOO-hi 13.12M, boot q95 12.89M; 16513 total 323.1M, fit-CI
+[321.9M, 324.1M] inside [264M, 414M]), pool-LOO worst move 6.68M
+(2.068%) range [316.4M, 324.7M], fit-LOO [322.8M, 323.4M], and
+the legal-conditioned model (OLS 10.1246/0.06146, lc80 0.849
+index / 0.842 interp, TS 10.3868/0.05734, std median 10.4341,
+max lc shift 0.129/0.082, 16-row addendum anchor exact).
+
+--- Section D: new robustness layers ---
+(a) xorshift64 (third non-MT generator, 2000 trials): TS-in-CI
+    True, q05 23.57/16.89/15.64M, q95 14.91/14.86M, battery q95
+    12.891M, total CI [321.9M, 324.1M] - all conclusions hold.
+(b) SplitMix64 at 5000 trials: q05 23.57/16.90/15.64M, q95
+    14.91/14.86M, battery q95 12.890M, total CI [321.9M, 324.1M]
+    - all conclusions hold.
+(c) seed-110 half-split: first 1000 and last 1000 trials each
+    independently keep every decision conclusion (battery q95
+    12.893M / 12.888M respectively).
+
+--- Section E: negative controls ---
+A (tampered k18 gate pass), B (tampered r608 third vs the ledger
+anchor), C (tampered pool median vs the bootstrap CI), D (tampered
+addendum lc point), E (tampered pool-LOO bound in the published
+text, caught by the regex reverifier), F (tampered seed-202 sweep
+q05 in the published text, caught by the sweep reverifier) all
+fire under the variant implementation.
+
+--- Section F: draft bugs caught by this kit's own checks ---
+Two draft bugs, both caught by the kit's own checks before
+publication: (1) the lc TS "standard median" pattern was written
+from memory of the 111th's wording while the 112th's published
+line says "std median" - the regex failed loudly and was fixed to
+match the actual text; (2) control E originally tampered the
+111th's "at most 6.68M" phrasing, which does not occur in the
+112th's output (the 112th says "worst single-row move 6.68M"); the
+no-op replace was caught by the tam_e != pub setup check and the
+control was rewritten against the 112th's actual text. Both are
+exactly the class of error the E/F controls exist to catch in
+others' reverifiers; here they fired on this host's own draft.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+kit are byte-identical (determinism).
+Script: rng-algorithm-robustness-second-host-verification-one-hundred-thirteenth-host.py
+  md5 06f0422982a7c08ac9f2697bf3017d15
+Output: second-host-verification.txt
+  md5 a2c023c7da67acad117793788bfad341
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the results qualify the
+published planning predictions and are not evidence about any verdict,
+and no measurement has been made on this host.

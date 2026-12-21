@@ -1,0 +1,10 @@
+Nk closed form q=32: k=0..32 -> 1,1,1,5,40,203,931,3393,10660,28275,65169,130065,227864,350175,475595,570285,606330,570285,475595,350175,227864,130065,65169,28275,10660,3393,931,203,40,5,1,1,1
+complement symmetry N_k = N_{q-k}: OK
+AGL q=32 k=2: orbits=1 closedForm=1 agree=true total=496 stabOK=true
+AGL q=32 k=3: orbits=5 closedForm=5 agree=true total=4960 stabOK=true
+AGL q=32 k=4: orbits=40 closedForm=40 agree=true total=35960 stabOK=true
+AGL q=32 k=5: orbits=203 closedForm=203 agree=true total=201376 stabOK=true
+AGL q=32 k=6: orbits=931 closedForm=931 agree=true total=906192 stabOK=true
+AGL q=32 k=7: orbits=3393 closedForm=3393 agree=true total=3365856 stabOK=true
+AGL q=32 k=8: SKIP (C=10518300 too large)
+AGL VERDICT q=32 kmax=8: ALL PASS

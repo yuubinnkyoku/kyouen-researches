@@ -1,0 +1,79 @@
+Second-host re-parse of the 241st host kit (class-25835 closeout,
+rows 969-1021, 53 rows), executed 2026-12-08 ~21:30-40Z by a session
+that is NOT the kit publisher (241st kit published in 27b7c7a5..ec8276a8,
+closeout log 7addde07, by the 20:15Z hosting session).
+
+Kit-side provenance (79/79 MANIFEST pins verified, byte-exact):
+
+- 75 kit files fetched from latest main via the GitHub API and
+  sha256-verified in-session against the kit's published
+  MANIFEST-sha256 with a pure-JS SHA-256 implementation
+  (sanity-checked against three known vectors, matching bash
+  sha256sum on all three): all 75 matched.
+- 4 remaining kit files (output/exploratory-100m/
+  r985.100000000.pp1-4.err) are 0-byte files. The MCP file
+  connector returns no resource body for empty files, so they
+  could not be fetched; they are instead verified as
+  size-0-with-empty-sha pins (sha256 of the empty string), which
+  is what the kit MANIFEST records for them. Transport artifact,
+  disclosed here; no content is asserted beyond emptiness.
+- 16 files consumed by reparse_241st.py (queue.txt, facts,
+  raw-gate-passes parts 1-3, raw-third.txt, results CSV,
+  verify-report, raw-k18cal.txt, lane log, 6 exploratory-100m
+  raws) were re-assembled into a scratch copy from the saved
+  full tool result and re-verified on disk: 16/16 sha256 match
+  the kit MANIFEST pins (gate V0 of the parser, re-runnable).
+
+Worklist-side provenance (read-only):
+
+- probe-worklist.csv taken from the persistent knowledge mount
+  (_n11-219th-class15601-lane/input/probe-worklist.csv),
+  sha256 == fleet pin
+  202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa.
+- k18.input.csv from the same mount, sha256 == fleet pin
+  40a6aa78... (k18 calibration input).
+
+Parser provenance:
+
+- reparse_241st.py (published alongside this record) is the
+  actual parser executed (py_compile clean, exit 0). It does NOT
+  use the kit's own assemble_lane25835.py or verify scripts; it
+  re-derives every verdict from the raw evidence and cross-checks
+  the kit's CSV and verify-report claims, the worklist identity
+  (rows 969-1021), dupkey (intra + cross vs rows 1..968), the k18
+  calibration chain, the lane log counts, and the in-kit
+  exploratory r985 100M raws.
+
+Honest disclosures:
+
+1. A first-pass in-session JS parser had two field-index bugs of
+   its own (gate key_lo/key_hi read at f[9],f[10] instead of
+   f[8],f[9] after prefix removal; third result/nodes read at
+   f[5],f[6] instead of f[4],f[5]), producing spurious
+   "key mismatch" lines and a null third analysis. Same bug class
+   as the 231st session's parser incident. The bugs were in the
+   first-pass reader only; the kit data is unaffected, and the
+   published Python parser uses the corrected indices, validated
+   against the header comment lines shipped in the raw files
+   themselves ("# exact replay: id,stones,legal,is_or,budget,
+   result,nodes,wall_s,key_lo,key_hi").
+2. The 4 empty .err files could not be fetched (see above).
+3. check.py / build.py not run (no repo checkout on this host;
+   standing disclosure).
+4. Scheduled long-term-lane run WITHOUT desktop-app access: the
+   user's computer was unreachable for the whole session. All
+   evidence came from latest main (GitHub API) and the persistent
+   knowledge mount.
+
+Result: REPARSE_BAD=0, all gates PASS (see
+output-reparse-241st-report.txt). In-lane 40 WIN / 10 LOSS /
+3 INDET re-derived identically to the kit's verify-report; two-impl
+48/48; CSV 0 mismatches; dupkey intra 0 / cross 0; k18cal chain
+consistent; lane log counts consistent (START=72 = 53 distinct rows
++ 19 re-STARTs after disclosed interruptions, SKIP=561 resume
+scans, 30M-completed=23 = 20 resolved + 3 gate-indef-30m);
+exploratory r985 100M gate 4/4 node-exact WIN(1) @33,210,132 +
+thirdx A/B pair node-identical WIN(1) @39,762,602.
+
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending
+scratch; verdicts NOT consumed.

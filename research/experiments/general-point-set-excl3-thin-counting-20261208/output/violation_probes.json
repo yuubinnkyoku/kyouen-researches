@@ -1,0 +1,32 @@
+{
+ "probes": "structural relations between violation families (finite observations over published witnesses; no universal claim)",
+ "date": "2026-12-08",
+ "p1_minor_m15_vs_m14": {
+  "parent": "output/fv13_witnesses.json (m=15, 100 violators, complete census)",
+  "child": "output/js_T12_fullverify.json (m=14, 4 violators, complete census)",
+  "relation": "delete one row + one col from 7x7 parent -> 6x6 thin minor with 14 ones",
+  "contains_child_violator": 0,
+  "parents_with_any_thin_minor_missing_8_11": 4,
+  "dc_minor_missing_histogram": {"[9,12]": 200, "[8,11]": 4},
+  "finding": "no m=15 violator contains an m=14 violator as a (1-row,1-col)-deletion minor (0/100); equivalently no m=14 violator extends by one row+col to an m=15 violator. Violation families at consecutive m are disjoint under this natural 1-step relation."
+ },
+ "p2_cellflip_m16_vs_m15": {
+  "parent": "output/fv14_min_5_5_c.json (m=16 (5,5), 470 violators, complete cell)",
+  "child": "output/fv13_witnesses.json (m=15 (5,5), 100 violators, complete census)",
+  "relation": "delete a single 1-cell from 7x7 m=16 matrix -> 7x7 with 15 ones",
+  "flip_hits": 0,
+  "flip_misses": 470,
+  "finding": "no m=16 (5,5) violator reduces to an m=15 (5,5) violator by removing one cell (0/470)."
+ },
+ "p3_minor_m16_66_vs_55": {
+  "parent": "output/fv14_min_6_6_c.json (m=16 (6,6), 2000 stored of 2408 violators)",
+  "child": "output/fv14_min_5_5_c.json (m=16 (5,5), 470 violators, complete cell)",
+  "relation": "delete one row + one col from 8x8 parent -> 7x7 thin minor with 16 ones",
+  "contains_child_violator": 0,
+  "parents_with_thin_minor_missing_10_13": 2000,
+  "dc_minor_missing_histogram": {"[10,13]": 4000, "[9,12]": 354},
+  "finding": "no m=16 (6,6) violator contains an m=16 (5,5) violator as a minor (0/2000), yet EVERY (6,6) violator has a thin (non-DC) 7x7 minor with 16 ones and the same missing pair {10,13}={m-6,m-3} (2000/2000). The {m-6,m-3} hole pattern is inherited by non-DC thin minors, so the pattern is not specific to the DC block structure."
+ },
+ "scripts": ["scripts/violation_containment.js", "scripts/violation_cellflip.js"],
+ "note": "isDC in the probe checks thin (row/col sums 1..3) + total only, NOT the DC block structure; minors with the missing pattern are thin but generally not DC blocks. Parent sets are complete censuses except m=16 (6,6) (2000/2408 stored, witnessCap 2000)."
+}

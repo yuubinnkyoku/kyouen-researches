@@ -1,0 +1,24 @@
+V1 PASS: third engine pin 08ea958ff59c3234... (fleet pin 08ea958f)
+V1 PASS: gate host_bin pin 36542394eb3f7ab0... (fleet pin, knowledge-mount battery copy; 14.5 MB binary not shipped in-kit)
+V2 PASS: A/B node-identical on fields 1-8,10- (wall 451.81/426.17 excluded)
+V3 PASS: third LOSS(2) @ 42,860,613 @ 100M cap, clean, key 1152939096792891424:68719476738, legal 109, quads=95670, row label r5950x100m
+V3 PASS: r5950.third.done marker agrees (2 42860613 100000000 pair-identical)
+V4 PASS: r5950 worklist facts match (key/legal/serving_class 14170)
+V4 PASS: no dupkey partner anywhere in the pinned worklist (key unique)
+V4 PASS: kit input csv row agrees (target key/legal)
+V4 PASS: kit k18 calibration input csv agrees
+V5 PASS: r5950.done = 109,0,100000000,2,36145025 (gate LOSS(2) @36,145,025 @100M)
+V5 PASS: gate 100M 4/4 pp node-exact re-derived from kit raws: LOSS(2) @36,145,025
+V5 PASS: two-impl agreement: gate LOSS(2) == third LOSS(2) (third/gate node ratio 1.186)
+V5 PASS: k18 calibration re-derived: gate 2 passes node-exact + third prefix match
+V5 PASS: k18cal.gate.ok marker present
+V5 PASS: in-lane escalation verified: gate 15M/30M 4/4 INDET, third A runlimit:cap at 15M/30M (full-INDET at 30M), resolved decisively only at the battery's 100M
+V6 PASS: 3 BATTERY_START generations (gen-1 killed by ~09:27Z reset mid-gate-pp1, gen-2 killed by ~09:44Z reset mid-pp3, gen-3 relaunch to completion)
+V6 PASS: reconstruction banner present (gen-1 log lost in the ~09:27Z env reset, disclosed in-log)
+V6 PASS: gen-1 BATTERY_START 09:16:57Z (session record) strictly AFTER prereg push 818ab425 2026-12-09T09:16:46Z (GitHub record; prereg BEFORE launch)
+V6 PASS: gen-1 k18cal OK line present (09:19:09Z, matches surviving k18cal outputs)
+V6 PASS: gen-3 gate 4/4 node-exact line present (09:54:14Z)
+V6 PASS: gen-3 third pair node-identical line present
+V6 PASS: BATTERY100M_R5950_ALL_COMPLETE present (clean termination)
+V7 PASS: 18 MANIFEST pins verified byte-exact
+VERIFY_R5950_OK=23 VERIFY_R5950_BAD=0

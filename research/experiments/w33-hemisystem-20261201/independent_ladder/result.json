@@ -1,0 +1,326 @@
+{
+ "experiment": "w33-hemisystem-20261201/independent_ladder",
+ "board": {
+  "points": 40,
+  "lines": 40,
+  "points_per_line": 4,
+  "lines_per_point": 4,
+  "model": "W(3,3)=GQ(3,3): 1-spaces of F_3^4 with B(x,y)=x0y1-x1y0+x2y3-x3y2, lines = totally isotropic 2-spaces",
+  "verified": [
+   "40 points, 40 lines, 4 points per line, 4 lines per point",
+   "two points lie on at most one common line; collinear iff B(p,q)=0",
+   "collinearity graph is srg(40,12,2,4): 12-regular, lambda=2, mu=4",
+   "its complement (non-collinearity graph) is 27-regular",
+   "perp(point) is a 13-point plane; the polarity is an involution on lines"
+  ]
+ },
+ "s_values": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "ceilings": {
+  "0": 0,
+  "1": 10,
+  "2": 20,
+  "3": 30,
+  "4": 40
+ },
+ "K": {
+  "0": 0,
+  "1": 7,
+  "2": 20,
+  "3": 29,
+  "4": 40
+ },
+ "attained": {
+  "0": true,
+  "1": false,
+  "2": true,
+  "3": false,
+  "4": true
+ },
+ "count_attaining": {
+  "0": 1,
+  "1": 2880,
+  "2": 432,
+  "3": 360,
+  "4": 1
+ },
+ "count_exact_s": {
+  "0": 1,
+  "1": 0,
+  "2": 432,
+  "3": 0,
+  "4": 1
+ },
+ "ceiling_defect": {
+  "0": 0,
+  "1": 3,
+  "2": 0,
+  "3": 1,
+  "4": 0
+ },
+ "witness": {
+  "0": {
+   "size": 0,
+   "points": [],
+   "line_histogram": {
+    "0": 40
+   },
+   "check": "the empty set is the only set with |S cap L| = 0 on every line"
+  },
+  "1": {
+   "size": 7,
+   "points": [
+    0,
+    1,
+    2,
+    9,
+    18,
+    27,
+    36
+   ],
+   "line_histogram": {
+    "0": 12,
+    "1": 28
+   },
+   "check": "a clique of the non-collinearity graph, so no line carries 2 of its points"
+  },
+  "2": {
+   "size": 20,
+   "points": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    9,
+    10,
+    12,
+    14,
+    15,
+    17,
+    19,
+    20,
+    23,
+    24,
+    26,
+    27,
+    28,
+    31,
+    32
+   ],
+   "line_histogram": {
+    "2": 40
+   },
+   "check": "each of the 40 lines meets this 20-set in exactly 2 points"
+  },
+  "3": {
+   "size": 29,
+   "points": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "line_histogram": {
+    "2": 4,
+    "3": 36
+   },
+   "check": "complement of the minimum blocking set [5, 6, 7, 8, 9, 10, 11, 12, 13, 22, 31], so every line keeps at most 3 points"
+  },
+  "4": {
+   "size": 40,
+   "points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "line_histogram": {
+    "4": 40
+   },
+   "check": "the whole point set meets every line in all 4 of its points"
+  }
+ },
+ "details": {
+  "0": {
+   "K": 0,
+   "ceiling": 0,
+   "attained": true,
+   "count_attaining": 1,
+   "count_exact_s": 1,
+   "ceiling_defect": 0,
+   "reason": "s = 0 admits only the empty set"
+  },
+  "1": {
+   "K": 7,
+   "ceiling": 10,
+   "attained": false,
+   "count_attaining": 2880,
+   "count_exact_s": 0,
+   "ceiling_defect": 3,
+   "spectrum_by_size": {
+    "0": 1,
+    "1": 40,
+    "2": 540,
+    "3": 3240,
+    "4": 9450,
+    "5": 13824,
+    "6": 10080,
+    "7": 2880
+   },
+   "reason": "ceiling 10 would force every line to meet S in exactly 1 point, i.e. a size-10 ovoid (10 pairwise non-collinear points); the exhaustive clique search gives maximum 7, and the ovoid search returns nothing"
+  },
+  "2": {
+   "K": 20,
+   "ceiling": 20,
+   "attained": true,
+   "count_attaining": 432,
+   "count_exact_s": 432,
+   "ceiling_defect": 0,
+   "reason": "the ceiling 20 is attained: hemisystems of W(3,3) exist",
+   "hemisystem_complementary_pairs": 216,
+   "all_hemisystems_sha256": "91648bcf7cc4d20d2944fa0ad48f4407ff833c234772bf128edffc09c33cc08b",
+   "eigenspace_cross_check": {
+    "matrix": "A + 4I with A the adjacency of the collinearity graph srg(40,12,2,4)",
+    "rank": 25,
+    "nullity": 15,
+    "sign_patterns_tested": 32768,
+    "plus_minus_one_vectors": 432,
+    "hemisystems_recovered": 432
+   }
+  },
+  "3": {
+   "K": 29,
+   "ceiling": 30,
+   "attained": false,
+   "count_attaining": 360,
+   "count_exact_s": 0,
+   "ceiling_defect": 1,
+   "reason": "ceiling 30 forces exactly 3 points of S on every line, so the complement would be a 10-point blocking set, i.e. an ovoid of size 10; the maximum partial ovoid is 7, so this is impossible. K(3) = 40 - tau with tau = 11, attained by the 360 complements of the minimum blocking sets",
+   "tau": 11,
+   "blocking_family_size": 360,
+   "blocking_family_complete_by_exhaustive_search": true,
+   "min_blocking_search_nodes": 132797,
+   "all_maximum_sets_sha256": "7f2553e1ff5576e19a5709f3fe22b9b848355dd1492d07b945984c97ace0ac1f",
+   "all_minimum_blocking_sets_sha256": "893e5d941ada2ac16643d3142eba352aa6f980bbe3f5e2781e3fabad08d327dd"
+  },
+  "4": {
+   "K": 40,
+   "ceiling": 40,
+   "attained": true,
+   "count_attaining": 1,
+   "count_exact_s": 1,
+   "ceiling_defect": 0,
+   "reason": "s = 4 is vacuous: every subset of the 40 points is admissible"
+  }
+ },
+ "counting_ceiling": {
+  "formula": "floor(40*s/4) = 10*s",
+  "identity": "sum over the 40 lines of |S cap L| = 4*|S| (each point lies on 4 lines)",
+  "equality_case": "|S| = 10*s iff every line meets S in exactly s points",
+  "values": {
+   "0": 0,
+   "1": 10,
+   "2": 20,
+   "3": 30,
+   "4": 40
+  }
+ },
+ "notes": {
+  "ceiling_attainment_criterion": "Because sum_L |S cap L| = 4|S| and each term is at most s, |S| <= 10s, with equality exactly when every line meets S in exactly s points. Hence the ceiling 10s is attained iff a set with constant line intersection s exists.",
+  "s1_gap": "The ceiling 10 would be a size-10 ovoid (exactly one point on every line). The exhaustive clique computation (and the ovoid search) show the maximum partial ovoid has 7 points, so no size-10 ovoid exists: K(1) = 7, three short of 10.",
+  "s3_gap": "The ceiling 30 would be a 30-set with exactly 3 points on every line; its complement would then be a 10-set with exactly one point on every line, i.e. an ovoid of size 10, which does not exist. Because |S cap L| <= 3 for all L is the same as the complement meeting every line, K(3) = 40 - tau where tau is the minimum blocking-set size; tau >= 11 (counting plus the non-existence of a size-10 ovoid) and tau = 11 by the explicit family C(P,U), so K(3) = 29.",
+  "s2_no_gap": "For s = 2 the ceiling 20 *is* attained: hemisystems of W(3,3) exist. They were enumerated twice by independent methods (exact cover search, and the +-1 vectors of the -4 eigenspace of the collinearity graph), with identical results.",
+  "ladder_shape": "K = [0, 7, 20, 29, 40] against ceilings [0, 10, 20, 30, 40].",
+  "independence": "Board, searches, witnesses and counts were recomputed from scratch here; the agreement of 7, 11 and 29 with the earlier ovoid and blocking experiments is a cross-check, not an input."
+ },
+ "runtime_seconds": 4.12,
+ "log": [
+  "[   0.10s] board built and verified: 40 points, 40 lines, 4 points/line",
+  "[   0.10s] s=0: K(0)=0, ceiling 0, attained by the empty set",
+  "[   0.11s] s=1: maximum clique of the non-collinearity graph = 7; number of them = 2880",
+  "[   0.15s] s=1: partial ovoids by size {0: 1, 1: 40, 2: 540, 3: 3240, 4: 9450, 5: 13824, 6: 10080, 7: 2880}; total 40055",
+  "[   0.15s] s=1: sets meeting every line in exactly 1 point (size-10 ovoids) = 0",
+  "[   0.15s] s=1: K(1)=7, count=2880, witness=[0, 1, 2, 9, 18, 27, 36]",
+  "[   0.50s] s=2: sets meeting every line in exactly 2 points (hemisystems) = 432 (0.35s)",
+  "[   0.52s] s=2: rank(A+4I) = 25, nullity = 15",
+  "[   1.20s] s=2: 432 +-1 vectors of ker(A+4I) among 32768 sign patterns; 432 of them are hemisystems",
+  "[   1.20s] s=2: eigenspace route and exact-cover route give the same hemisystem set",
+  "[   1.21s] s=2: the 432 hemisystems form 216 complementary pairs",
+  "[   1.21s] s=2: K(2)=20 attained by 432 hemisystems; witness=[1, 2, 3, 5, 6, 9, 10, 12, 14, 15, 17, 19, 20, 23, 24, 26, 27, 28, 31, 32]",
+  "[   1.21s] s=3: blocking family C(P,U) regenerated: 360 distinct sets (0.01s)",
+  "[   1.22s] s=3: all 360 are size-11 blocking sets and all complements are size-29 sets with at most 3 points per line",
+  "[   1.22s] s=3: |T| = 10 would meet every line exactly once; no such set exists, so tau >= 11",
+  "[   2.26s] s=3: sets meeting every line in exactly 3 points (size 30) = 0",
+  "[   4.11s] s=3: exhaustive minimum-blocking-set search: 360 sets, 132797 nodes, capped=False",
+  "[   4.12s] s=3: the regenerated family is exactly the complete set of minimum blocking sets",
+  "[   4.12s] s=3: K(3)=29 via tau=11; count=360; witness=[0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31]",
+  "[   4.12s] s=4: K(4)=40, attained by the whole point set"
+ ]
+}

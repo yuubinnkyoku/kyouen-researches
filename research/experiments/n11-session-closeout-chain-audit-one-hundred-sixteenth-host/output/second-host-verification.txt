@@ -1,0 +1,57 @@
+[0] session-window commit graph machine-checked: 21 distinct commits in
+    [start 52968f32, HEAD d414e8af], timestamps strictly increasing;
+    the 6 kit commits each touched exactly their own namespace (4 files)
+    plus their own log, 30 distinct paths; NEW: each commit's additions
+    equals the line sum of its five published files; the 12 interleaved
+    non-n11 commits (93 paths: w37-lineside-independent, three-row q4
+    m19-m23, four-row q6 bounds, q2w boundary census, three-row q6 F
+    table, K1654/K1662/K1663/K1664-K1668 items, 3xm q4 family windows)
+    touch 0 paths containing 'n11'; NEW for this window: the 2 other-lane
+    n11 commits (the 115th-host 529-544 recovery kit, 30 paths all inside
+    its own recovery namespace, and its log typo fix, 1 path) are disjoint
+    from this session's 30 kit paths and from the 115th kit namespaces
+    verified as inputs - so the kits' input-blob verifications remain
+    valid at HEAD
+[1] the 18 published artifacts (6 kits x script/output/audit-log) are
+    git-blob-sha1 exact at the closeout HEAD; the 12 md5 self-claims in the
+    six audit logs and the 6 published line counts (37/39/37/44/46/65)
+    all match this host's recomputation
+[2] unchanged re-execution of all six published kit scripts, once each:
+    6/6 exit 0 and byte-identical to the published outputs (each script
+    already ran twice at publication and internally re-executes its 115th
+    target twice per run, so this closeout re-fires the whole 115th
+    verification chain once more, kit 6's cascade included)
+[3] cross-kit consistency: the six outputs share the exact 4-line UNKNOWN
+    footer, the shared instrument line '1.1229 -0.01657', and 'FAILURES: 0';
+    each kit's [1]-line 115th-target md5 (0b79f132/6c89fc72/ce4b6e94/
+    09a6fa1e/3d1ddee3/85f52e98) is re-verified against the 115th published
+    bytes at HEAD - the session's six verifications chain to the 115th
+    publications in one machine check
+[4] negative controls: A (tampered blob-table SHA -> flagged 1/18), B
+    (tampered audit-log md5 claim -> mismatch caught), C (fake n11 path
+    injected into a non-n11 commit -> isolation fires), D (tampered
+    'FAILURES: 0' in a published output -> consistency fires), E (tampered
+    additions observation -> line-sum check fires), F (new: kit path
+    injected into the other-lane n11 list -> disjointness fires) all
+    work; A-F carry no-op replace guards
+
+FAILURES: 0
+
+Session closeout stands: the 116th host's six second-host-verification
+kits are published at HEAD d414e8af with all 18 artifacts blob-exact, all
+12 audit-log md5 self-claims exact, all six scripts re-verifying by
+unchanged re-execution, the six outputs mutually consistent (footer,
+instrument line, FAILURES: 0, 115th-target md5s), the kit commits'
+additions matching their published line sums, and the window's non-n11
+and other-lane n11 commits (the 115th-host 529-544 recovery kit included)
+provably outside every namespace the kits verify. The session's
+verification chain to the 115th publications is closed by one
+machine-checked record.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits publication integrity
+and cross-kit consistency only; it is not evidence about any verdict, and
+no measurement has been made on this host.

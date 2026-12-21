@@ -1,0 +1,43 @@
+test_the_formula_is_asymmetric (test_cohomology.TestAlexanderWhitneyFormula.test_the_formula_is_asymmetric) ... ok
+test_the_split_is_at_p (test_cohomology.TestAlexanderWhitneyFormula.test_the_split_is_at_p) ... ok
+test_shapes (test_cohomology.TestArtifact.test_shapes) ... ok
+test_the_only_refutation_is_w33_maximum_cap (test_cohomology.TestArtifact.test_the_only_refutation_is_w33_maximum_cap) ... ok
+test_verdicts_follow_the_ranks (test_cohomology.TestArtifact.test_verdicts_follow_the_ranks) ... ok
+test_torus_wedge_sphere3 (test_cohomology.TestAsymmetricPairs.test_torus_wedge_sphere3) ... ok
+test_betti (test_cohomology.TestBoardW33MaximumCap.test_betti) ... ok
+test_the_cube_is_non_zero (test_cohomology.TestBoardW33MaximumCap.test_the_cube_is_non_zero) ... ok
+test_the_degree_two_class_squares_to_the_generator (test_cohomology.TestBoardW33MaximumCap.test_the_degree_two_class_squares_to_the_generator) ... ok
+test_the_product_is_representative_independent (test_cohomology.TestBoardW33MaximumCap.test_the_product_is_representative_independent)
+Adding a coboundary to the class must not change the product class. ... ok
+test_the_ring_is_truncated_polynomial (test_cohomology.TestBoardW33MaximumCap.test_the_ring_is_truncated_polynomial) ... ok
+test_a_non_cocycle_is_refused (test_cohomology.TestBockstein.test_a_non_cocycle_is_refused) ... ok
+test_rp2_has_two_torsion_and_the_bockstein_sees_it (test_cohomology.TestBockstein.test_rp2_has_two_torsion_and_the_bockstein_sees_it) ... ok
+test_the_bockstein_is_representative_independent (test_cohomology.TestBockstein.test_the_bockstein_is_representative_independent) ... ok
+test_the_bockstein_of_rp2_is_the_square (test_cohomology.TestBockstein.test_the_bockstein_of_rp2_is_the_square) ... ok
+test_torsion_free_fixtures_have_zero_bockstein (test_cohomology.TestBockstein.test_torsion_free_fixtures_have_zero_bockstein) ... ok
+test_class_counts_follow_the_betti_numbers (test_cohomology.TestBocksteinArtifact.test_class_counts_follow_the_betti_numbers) ... ok
+test_no_class_is_detected_as_two_torsion (test_cohomology.TestBocksteinArtifact.test_no_class_is_detected_as_two_torsion) ... ok
+test_rp2 (test_cohomology.TestKnownRings.test_rp2) ... ok
+test_sphere_has_no_live_pair (test_cohomology.TestKnownRings.test_sphere_has_no_live_pair) ... ok
+test_torus (test_cohomology.TestKnownRings.test_torus) ... ok
+test_wedge_vanishes (test_cohomology.TestKnownRings.test_wedge_vanishes) ... ok
+test_cup_of_cocycles_is_a_cocycle (test_cohomology.TestLeibniz.test_cup_of_cocycles_is_a_cocycle) ... ok
+test_leibniz_on_random_cochains (test_cohomology.TestLeibniz.test_leibniz_on_random_cochains) ... ok
+test_betti_of_the_torus_and_rp2 (test_cohomology.TestLinearAlgebra.test_betti_of_the_torus_and_rp2) ... ok
+test_echelon_and_kernel_on_a_hand_example (test_cohomology.TestLinearAlgebra.test_echelon_and_kernel_on_a_hand_example) ... ok
+test_kernel_dimension_against_the_transposed_rank (test_cohomology.TestLinearAlgebra.test_kernel_dimension_against_the_transposed_rank)
+dim ker delta_p = f_p - rank delta_p, by an independent elimination. ... ok
+test_kernel_vectors_really_vanish (test_cohomology.TestLinearAlgebra.test_kernel_vectors_really_vanish) ... ok
+test_rank_of_rows_against_dense (test_cohomology.TestLinearAlgebra.test_rank_of_rows_against_dense) ... ok
+test_live_pair_is_flagged (test_cohomology.TestLivePairs.test_live_pair_is_flagged) ... ok
+test_pairs_above_the_top_degree_are_listed_and_dismissed (test_cohomology.TestLivePairs.test_pairs_above_the_top_degree_are_listed_and_dismissed) ... ok
+test_vacuity_is_by_degree (test_cohomology.TestLivePairs.test_vacuity_is_by_degree) ... ok
+test_every_product_rank_is_invariant (test_cohomology.TestSubdivision.test_every_product_rank_is_invariant) ... ok
+test_the_subdivision_is_strictly_finer (test_cohomology.TestSubdivision.test_the_subdivision_is_strictly_finer) ... ok
+test_two_tori (test_cohomology.TestTargetDimension.test_two_tori) ... ok
+test_two_tori_are_torsion_free (test_cohomology.TestTargetDimension.test_two_tori_are_torsion_free) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 2.052s
+
+OK

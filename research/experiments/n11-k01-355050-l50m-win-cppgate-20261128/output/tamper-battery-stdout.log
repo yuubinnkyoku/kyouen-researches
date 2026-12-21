@@ -1,0 +1,18 @@
+== T1 expected-row tamper (expect nonzero, G2-class runner exit 43) ==
+T1 rc=43
+HARD-STOP: published-row disagreement on k01 (C5: no interpretation)
+== T2 raw replay-node tamper (expect make_summary G2, SUMMARY-FAIL) ==
+T2 rc=1
+SUMMARY-FAIL
+G2 pair mismatch k01: ['85,50000000,1,18182848', '85,50000000,1,18182847']
+== T3 input pin tamper (expect make_summary G0, SUMMARY-FAIL) ==
+T3 rc=1
+SUMMARY-FAIL
+G0 input pin mismatch k01
+== T4 status-log GATE-PASS line removal (expect make_summary G1, SUMMARY-FAIL) ==
+T4 rc=1
+SUMMARY-FAIL
+G1 no GATE-PASS line for k01
+== clean control ==
+SUMMARY-PASS {"k01": "85,50000000,1,18182847", "anchor-at2m": "98,2000000,0,2000000", "anchor-aj001": "84,30000000,2,5156075", "anchor-af039": "89,30000000,2,19234232"}
+battery_fail=0

@@ -1,0 +1,10 @@
+== T1 expected tamper ==
+BATTERY T1 PASS
+== T2 raw node tamper (determinism mismatch) ==
+BATTERY T2 PASS
+BATTERY T3 PASS
+== T4 status-log GATE-PASS line deletion ==
+BATTERY T4 PASS
+== clean control ==
+BATTERY CLEAN PASS
+BATTERY SUMMARY pass=5 fail=0

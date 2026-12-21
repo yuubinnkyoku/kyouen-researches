@@ -1,0 +1,451 @@
+{
+ "theorem": "LM",
+ "symbolic": {
+  "alpha_closed_form": true,
+  "beta_closed_form": true,
+  "delta_closed_form": true,
+  "E_r_is_zero": true,
+  "E_s_closed_form": true,
+  "level2_p_on_L": true,
+  "level2_p_off_L": true,
+  "false_polar_forces_m_eq_q_plus_1": true
+ },
+ "closed_form_table": [
+  {
+   "v": 40,
+   "k": 12,
+   "size": 10,
+   "delta": "1/4",
+   "alpha": "0",
+   "beta": "1/12",
+   "q": 3,
+   "m": 1,
+   "r": 2,
+   "s": -4,
+   "mult_r": 24,
+   "mult_s": 15,
+   "eig_s": "0.5",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": true
+  },
+  {
+   "v": 40,
+   "k": 12,
+   "size": 20,
+   "delta": "1/2",
+   "alpha": "1/6",
+   "beta": "5/18",
+   "q": 3,
+   "m": 2,
+   "r": 2,
+   "s": -4,
+   "mult_r": 24,
+   "mult_s": 15,
+   "eig_s": "0.6666666666666666",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": false
+  },
+  {
+   "v": 40,
+   "k": 12,
+   "size": 30,
+   "delta": "3/4",
+   "alpha": "1/2",
+   "beta": "7/12",
+   "q": 3,
+   "m": 3,
+   "r": 2,
+   "s": -4,
+   "mult_r": 24,
+   "mult_s": 15,
+   "eig_s": "0.5",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": true
+  },
+  {
+   "v": 156,
+   "k": 30,
+   "size": 26,
+   "delta": "1/6",
+   "alpha": "0",
+   "beta": "1/30",
+   "q": 5,
+   "m": 1,
+   "r": 4,
+   "s": -6,
+   "mult_r": 90,
+   "mult_s": 65,
+   "eig_s": "0.3333333333333333",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": true
+  },
+  {
+   "v": 156,
+   "k": 30,
+   "size": 52,
+   "delta": "1/3",
+   "alpha": "1/15",
+   "beta": "3/25",
+   "q": 5,
+   "m": 2,
+   "r": 4,
+   "s": -6,
+   "mult_r": 90,
+   "mult_s": 65,
+   "eig_s": "0.5333333333333333",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": false
+  },
+  {
+   "v": 156,
+   "k": 30,
+   "size": 78,
+   "delta": "1/2",
+   "alpha": "1/5",
+   "beta": "13/50",
+   "q": 5,
+   "m": 3,
+   "r": 4,
+   "s": -6,
+   "mult_r": 90,
+   "mult_s": 65,
+   "eig_s": "0.6",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": false
+  },
+  {
+   "v": 400,
+   "k": 56,
+   "size": 50,
+   "delta": "1/8",
+   "alpha": "0",
+   "beta": "1/56",
+   "q": 7,
+   "m": 1,
+   "r": 6,
+   "s": -8,
+   "mult_r": 224,
+   "mult_s": 175,
+   "eig_s": "0.25",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": true
+  },
+  {
+   "v": 400,
+   "k": 56,
+   "size": 100,
+   "delta": "1/4",
+   "alpha": "1/28",
+   "beta": "13/196",
+   "q": 7,
+   "m": 2,
+   "r": 6,
+   "s": -8,
+   "mult_r": 224,
+   "mult_s": 175,
+   "eig_s": "0.42857142857142855",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": false
+  },
+  {
+   "v": 400,
+   "k": 56,
+   "size": 150,
+   "delta": "3/8",
+   "alpha": "3/28",
+   "beta": "57/392",
+   "q": 7,
+   "m": 3,
+   "r": 6,
+   "s": -8,
+   "mult_r": 224,
+   "mult_s": 175,
+   "eig_s": "0.5357142857142857",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": false
+  },
+  {
+   "v": 400,
+   "k": 56,
+   "size": 200,
+   "delta": "1/2",
+   "alpha": "3/14",
+   "beta": "25/98",
+   "q": 7,
+   "m": 4,
+   "r": 6,
+   "s": -8,
+   "mult_r": 224,
+   "mult_s": 175,
+   "eig_s": "0.5714285714285714",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": false
+  },
+  {
+   "v": 820,
+   "k": 90,
+   "size": 410,
+   "delta": "1/2",
+   "alpha": "2/9",
+   "beta": "41/162",
+   "q": 9,
+   "m": 5,
+   "r": 8,
+   "s": -10,
+   "mult_r": 450,
+   "mult_s": 369,
+   "eig_s": "0.5555555555555556",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": false
+  },
+  {
+   "v": 2380,
+   "k": 182,
+   "size": 1190,
+   "delta": "1/2",
+   "alpha": "3/13",
+   "beta": "85/338",
+   "q": 13,
+   "m": 7,
+   "r": 12,
+   "s": -14,
+   "mult_r": 1274,
+   "mult_s": 1105,
+   "eig_s": "0.5384615384615384",
+   "psd": true,
+   "separates": false,
+   "in_calibration_excluded": false
+  }
+ ],
+ "numeric": [
+  {
+   "q": 3,
+   "m": 2,
+   "v": 40,
+   "k": 12,
+   "size": 20,
+   "delta": "1/2",
+   "alpha": "1/6",
+   "beta": "5/18",
+   "min_eigenvalue": -1.3716281807562716e-15,
+   "psd": true,
+   "spectrum_check": {
+    "0": {
+     "multiplicity": 25,
+     "predicted": 0.0,
+     "observed_multiplicity": 25
+    },
+    "2m(q+1-m)/(q(q+1))": {
+     "multiplicity": 15,
+     "predicted": 0.6666666666666666,
+     "observed_multiplicity": 15
+    },
+    "1+v delta^2": {
+     "multiplicity": 1,
+     "predicted": 11.0,
+     "observed_multiplicity": 1
+    }
+   },
+   "kernel_dim": 25,
+   "all_spectrum_matches": true
+  },
+  {
+   "q": 3,
+   "m": 3,
+   "v": 40,
+   "k": 12,
+   "size": 30,
+   "delta": "3/4",
+   "alpha": "1/2",
+   "beta": "7/12",
+   "min_eigenvalue": -5.716332265774109e-15,
+   "psd": true,
+   "spectrum_check": {
+    "0": {
+     "multiplicity": 25,
+     "predicted": 0.0,
+     "observed_multiplicity": 25
+    },
+    "2m(q+1-m)/(q(q+1))": {
+     "multiplicity": 15,
+     "predicted": 0.5,
+     "observed_multiplicity": 15
+    },
+    "1+v delta^2": {
+     "multiplicity": 1,
+     "predicted": 23.5,
+     "observed_multiplicity": 1
+    }
+   },
+   "kernel_dim": 25,
+   "all_spectrum_matches": true
+  },
+  {
+   "q": 5,
+   "m": 2,
+   "v": 156,
+   "k": 30,
+   "size": 52,
+   "delta": "1/3",
+   "alpha": "1/15",
+   "beta": "3/25",
+   "min_eigenvalue": -1.9761969838327786e-14,
+   "psd": true,
+   "spectrum_check": {
+    "0": {
+     "multiplicity": 91,
+     "predicted": 0.0,
+     "observed_multiplicity": 91
+    },
+    "2m(q+1-m)/(q(q+1))": {
+     "multiplicity": 65,
+     "predicted": 0.5333333333333333,
+     "observed_multiplicity": 65
+    },
+    "1+v delta^2": {
+     "multiplicity": 1,
+     "predicted": 18.333333333333332,
+     "observed_multiplicity": 1
+    }
+   },
+   "kernel_dim": 91,
+   "all_spectrum_matches": true
+  },
+  {
+   "q": 5,
+   "m": 3,
+   "v": 156,
+   "k": 30,
+   "size": 78,
+   "delta": "1/2",
+   "alpha": "1/5",
+   "beta": "13/50",
+   "min_eigenvalue": -1.831867990926105e-14,
+   "psd": true,
+   "spectrum_check": {
+    "0": {
+     "multiplicity": 91,
+     "predicted": 0.0,
+     "observed_multiplicity": 91
+    },
+    "2m(q+1-m)/(q(q+1))": {
+     "multiplicity": 65,
+     "predicted": 0.6,
+     "observed_multiplicity": 65
+    },
+    "1+v delta^2": {
+     "multiplicity": 1,
+     "predicted": 40.0,
+     "observed_multiplicity": 1
+    }
+   },
+   "kernel_dim": 91,
+   "all_spectrum_matches": true
+  },
+  {
+   "q": 7,
+   "m": 2,
+   "v": 400,
+   "k": 56,
+   "size": 100,
+   "delta": "1/4",
+   "alpha": "1/28",
+   "beta": "13/196",
+   "min_eigenvalue": -5.572853008981481e-15,
+   "psd": true,
+   "spectrum_check": {
+    "0": {
+     "multiplicity": 225,
+     "predicted": 0.0,
+     "observed_multiplicity": 225
+    },
+    "2m(q+1-m)/(q(q+1))": {
+     "multiplicity": 175,
+     "predicted": 0.42857142857142855,
+     "observed_multiplicity": 175
+    },
+    "1+v delta^2": {
+     "multiplicity": 1,
+     "predicted": 26.0,
+     "observed_multiplicity": 1
+    }
+   },
+   "kernel_dim": 225,
+   "all_spectrum_matches": true
+  },
+  {
+   "q": 7,
+   "m": 3,
+   "v": 400,
+   "k": 56,
+   "size": 150,
+   "delta": "3/8",
+   "alpha": "3/28",
+   "beta": "57/392",
+   "min_eigenvalue": -1.921472295399487e-14,
+   "psd": true,
+   "spectrum_check": {
+    "0": {
+     "multiplicity": 225,
+     "predicted": 0.0,
+     "observed_multiplicity": 225
+    },
+    "2m(q+1-m)/(q(q+1))": {
+     "multiplicity": 175,
+     "predicted": 0.5357142857142857,
+     "observed_multiplicity": 175
+    },
+    "1+v delta^2": {
+     "multiplicity": 1,
+     "predicted": 57.25,
+     "observed_multiplicity": 1
+    }
+   },
+   "kernel_dim": 225,
+   "all_spectrum_matches": true
+  },
+  {
+   "q": 7,
+   "m": 4,
+   "v": 400,
+   "k": 56,
+   "size": 200,
+   "delta": "1/2",
+   "alpha": "3/14",
+   "beta": "25/98",
+   "min_eigenvalue": -2.965375103943738e-14,
+   "psd": true,
+   "spectrum_check": {
+    "0": {
+     "multiplicity": 225,
+     "predicted": 0.0,
+     "observed_multiplicity": 225
+    },
+    "2m(q+1-m)/(q(q+1))": {
+     "multiplicity": 175,
+     "predicted": 0.5714285714285714,
+     "observed_multiplicity": 175
+    },
+    "1+v delta^2": {
+     "multiplicity": 1,
+     "predicted": 101.0,
+     "observed_multiplicity": 1
+    }
+   },
+   "kernel_dim": 225,
+   "all_spectrum_matches": true
+  }
+ ],
+ "verdict": "level-1 (degree-2) moment relaxation is feasible for every (q,m); it never separates the calibration list"
+}

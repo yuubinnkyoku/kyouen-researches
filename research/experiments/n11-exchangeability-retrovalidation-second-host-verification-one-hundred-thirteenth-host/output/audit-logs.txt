@@ -1,0 +1,66 @@
+=== n11 113th host audit log, kit 3 (audit-only) ===
+Date: 2026-12-04. Host: 113th long-term-lane execution, third kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+8/8 git blob sha1 checks exact at current HEAD (subset of the
+111th fetch-back list; the recovered premeasure CSV is shared
+with kit 3 of this session's verification set).
+
+--- Section B: unchanged re-execution ---
+The 112th kit-4 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 af3eb63793262a5078f44ad7b99a4d09). The 112th kit 4 is
+now a two-host-verified publication.
+
+--- Section C: sixth structural variant ---
+Manual comma parsing; centered-sum OLS; a differently-expressed
+quantile of the same published convention; an exact-Fraction
+binomial tail. Reproduces from raws: the model (OLS
+1.1229/-0.01657), the 28+9 waves, the 9-row recovered-premeasure
+cross-anchor, the actual 9-row model-expected total 47.00M, the
+fresh-thirds sum 54,514,975, the history stats (min 1,870,383 /
+median 5,760,788 / max 17,033,104 / caps 5/28), and - via regex
+on the published text, no hardcoding - all three RNG band lines
+with their INSIDE verdicts, the percentile-21 note, and the retro
+cap-count (p=0.1786, P(X>=4)=0.0600, actual 0, band [0,3]).
+
+--- Section D: new robustness layers ---
+(a) Fourth RNG xorshift64: P5 36.8M / P95 79.2M / P0.5 28.4M /
+    P99.5 92.2M -> actual 47.00M INSIDE.
+(b) MT trial-count sensitivity (5000 vs 2000 trials): P5/P95
+    shift 0.81M, tail shift 0.24M; actual stays inside.
+(c) Exact-Fraction tail: P(X>=4) = 22663900625/377801998336 ~=
+    0.059989 (published float 0.0600).
+
+--- Section E: negative controls ---
+A (x10 tampered fresh third moves the total beyond the retro
+P99.5), B (dropping the history max moves the P5 endpoint) both
+re-fire under the variant implementation.
+
+--- Section F: draft bugs caught by this kit's own checks ---
+One draft bug: the quantile-position comparison compared full-
+precision fractions against values printed at 2 decimals
+(0.142857... vs "0.14") and fired spuriously; fixed by comparing
+at the printed precision. Caught by the kit's own check before
+publication.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+kit are byte-identical (determinism).
+Script: exchangeability-retrovalidation-second-host-verification-one-hundred-thirteenth-host.py
+  md5 ffbe1e1e4cadd041fc880e50d842d28b
+Output: second-host-verification.txt
+  md5 7a587b061213c20840f554c55f54ee90
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit validates a
+METHOD's out-of-sample credibility on published bytes only; it is not
+evidence about any verdict, and no measurement has been made on this
+host.

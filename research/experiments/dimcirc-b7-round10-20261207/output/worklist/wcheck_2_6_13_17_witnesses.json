@@ -1,0 +1,127 @@
+{
+ "round": "round24 (2026-12-08)",
+ "method": "catalog cross-check + structure (row sizes, Sum2 disjointness within [1, 2m-3]) on top of catalog-free Fraction checks (witness_check.py, all 4-subsets)",
+ "fraction_checks": {
+  "witness_2_6_13_29cap.json": {
+   "quads_checked": 23751,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_6_14_30cap.json": {
+   "quads_checked": 27405,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_6_15_31cap.json": {
+   "quads_checked": 31465,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_6_16_31cap.json": {
+   "quads_checked": 31465,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_6_16_32cap.json": {
+   "quads_checked": 35960,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_6_17_33cap.json": {
+   "quads_checked": 40920,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_5_17_30.json": {
+   "quads_checked": 27405,
+   "forbidden": 0,
+   "safe": true
+  }
+ },
+ "checks": [
+  {
+   "file": "witness_2_6_13_29cap.json",
+   "size": 29,
+   "catalog_quads": 71375,
+   "contained": 0,
+   "row_sizes": "3,3,3,2,3,3,2,2,2,2,2,2",
+   "sum2": 22,
+   "distinct": 22,
+   "max": 23,
+   "bound": 23,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_6_14_30cap.json",
+   "size": 30,
+   "catalog_quads": 87540,
+   "contained": 0,
+   "row_sizes": "2,3,3,3,3,3,3,2,2,2,2,2",
+   "sum2": 24,
+   "distinct": 24,
+   "max": 25,
+   "bound": 25,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_6_15_31cap.json",
+   "size": 31,
+   "catalog_quads": 106015,
+   "contained": 0,
+   "row_sizes": "3,3,2,3,3,3,3,3,2,2,2,2",
+   "sum2": 26,
+   "distinct": 26,
+   "max": 27,
+   "bound": 27,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_6_16_31cap.json",
+   "size": 31,
+   "catalog_quads": 127136,
+   "contained": 0,
+   "row_sizes": "3,3,3,2,3,3,3,3,2,2,2,2",
+   "sum2": 26,
+   "distinct": 26,
+   "max": 29,
+   "bound": 29,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_6_16_32cap.json",
+   "size": 32,
+   "catalog_quads": 127136,
+   "contained": 0,
+   "row_sizes": "3,3,3,3,2,3,3,3,3,2,2,2",
+   "sum2": 28,
+   "distinct": 28,
+   "max": 29,
+   "bound": 29,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_6_17_33cap.json",
+   "size": 33,
+   "catalog_quads": 150967,
+   "contained": 0,
+   "row_sizes": "2,3,3,3,3,3,3,3,3,3,2,2",
+   "sum2": 30,
+   "distinct": 30,
+   "max": 31,
+   "bound": 31,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_5_17_30.json",
+   "size": 30,
+   "catalog_quads": 94238,
+   "contained": 0,
+   "row_sizes": "3,3,3,3,3,3,3,3,3,3",
+   "sum2": 30,
+   "distinct": 30,
+   "max": 31,
+   "bound": 31,
+   "verdict": "PASS"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+OK  C1 r5960.done == pinned gate prediction | '2 11227634 15000000'
+OK  C2 r5960.third.done == pinned third prediction | '2 13241289 15000000 pair-identical'
+OK  C3a r5960.done == r5794.done (partner, 14161 lane)
+OK  C3b r5960.third.done == r5794.third.done
+OK  C4a lane log has START r5960 | 09:40:31 START r5960 key=1152921504606847008:68719476802 legal=104
+OK  C4b prereg 09:35:39Z < START 09:40:31Z
+OK  C4c gate decided 4/4 node-exact at 15M | 09:48:13 r5960 15M 4/4 node-exact result=2 nodes=11227634
+CONFIRM_OK=7 BAD=0
+PREREG CHAIN CLOSED: pinned 09:35:39Z (aab72372) -> START 09:40:31Z -> gate .done MATCH -> third .done MATCH; zero WIN/LOSS conflicts, node-exact.

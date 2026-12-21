@@ -1,0 +1,27 @@
+== dup group r5755 (_n11-220th-class14161-lane) vs r1272 (_n11-164th-class12857-lane)
+PASS D1-r5755-r1272-input-sha256 3685da02f7fe7b5d
+PASS K-r5755-r1272-worklist-key lo:hi:legal=1152921504607895584:66:92
+PASS G1-r5755-r1272-gate-node-exact 92,0,15000000,1,9974293
+PASS G2-r5755-r1272-gate-node-exact 92,0,15000000,1,9974293
+PASS G3-r5755-r1272-gate-node-exact 92,0,15000000,1,9974293
+PASS G4-r5755-r1272-gate-node-exact 92,0,15000000,1,9974293
+PASS GD-r5755-r1272-done-equal 1 9974293 15000000
+PASS TA-r5755-r1272-third-node-identical nodes=11769370 second=6310944
+PASS TB-r5755-r1272-third-node-identical nodes=11769370 second=6310944
+PASS TP-r5755-AB-pair-identical nodes=11769370
+PASS TP-r1272-AB-pair-identical nodes=11769370
+PASS TD-r5755-r1272-thirddone-equal 1 11769370 15000000 pair-identical
+== dup group r5871 (_n11-177th-class14168-lane) vs r1275 (_n11-164th-class12857-lane)
+PASS D1-r5871-r1275-input-sha256 2b694bd09a2038f2
+PASS K-r5871-r1275-worklist-key lo:hi:legal=1152921504607895584:67108866:92
+PASS G1-r5871-r1275-gate-node-exact 92,0,15000000,1,7055066
+PASS G2-r5871-r1275-gate-node-exact 92,0,15000000,1,7055066
+PASS G3-r5871-r1275-gate-node-exact 92,0,15000000,1,7055066
+PASS G4-r5871-r1275-gate-node-exact 92,0,15000000,1,7055066
+PASS GD-r5871-r1275-done-equal 1 7055066 15000000
+PASS TA-r5871-r1275-third-node-identical nodes=8238527 second=4536006
+PASS TB-r5871-r1275-third-node-identical nodes=8238527 second=4536006
+PASS TP-r5871-AB-pair-identical nodes=8238527
+PASS TP-r1275-AB-pair-identical nodes=8238527
+PASS TD-r5871-r1275-thirddone-equal 1 8238527 15000000 pair-identical
+SUMMARY ok=24 bad=0

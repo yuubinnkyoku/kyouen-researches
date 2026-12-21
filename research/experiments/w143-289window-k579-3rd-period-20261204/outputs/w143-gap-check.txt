@@ -1,0 +1,46 @@
+# (A) predictor regression: corrected union recomputed for k=301..365 vs published pre-registration
+#   pair (44,88): recomputed 20 rows vs registered 20 rows  -> IDENTICAL (labels included)
+#   pair (34,82): recomputed 3 rows vs registered 3 rows  -> IDENTICAL (labels included)
+#   pair (42,84): recomputed 56 rows vs registered 56 rows  -> IDENTICAL (labels included)
+#   pair (30,90): recomputed 17 rows vs registered 17 rows  -> IDENTICAL (labels included)
+
+# w143gapcheck: w139 gap chunks k=335..339 + k=345..354 measured by w143 background execution
+#   (published engine w133diff.js + w124.js, diff-level, row-independent, finite complete enumeration)
+# gap outputs present: both
+# published w139 outputs found: 9 files
+# measured rows now covering k=301..365: 65/65 (BAND COMPLETE)
+
+# (B) b-side corrected-union EXACTNESS on the gap rows (both directions):
+#   pair (44,88): 335(none)->0 336(win:16)->8 337(win:16)->12 338(win:16)->12 339(none)->0 345(none)->0 346(none)->0 347(none)->0 348(none)->0 349(none)->0 350(none)->0 351(none)->0 352(win:16)->96 353(win:16)->72 354(win:16)->16  -> EXACT (15 rows)
+#   pair (34,82): 335(none)->0 336(none)->0 337(none)->0 338(none)->0 339(none)->0 345(none)->0 346(none)->0 347(none)->0 348(none)->0 349(none)->0 350(none)->0 351(none)->0 352(none)->0 353(none)->0 354(none)->0  -> EXACT (15 rows)
+#   pair (42,84): 335(win:5)->16 336(win:5)->28 337(win:5)->42 338(win:8)->28 339(win:13)->12 345(win:5)->16 346(win:5)->28 347(win:5)->16 348(win:29)->8 349(win:29)->16 350(win:5)->24 351(win:5)->32 352(win:5)->128 353(win:8)->108 354(win:8)->16  -> EXACT (15 rows)
+#   pair (30,90): 335(none)->0 336(none)->0 337(none)->0 338(none)->0 339(none)->0 345(none)->0 346(none)->0 347(none)->0 348(none)->0 349(none)->0 350(none)->0 351(win:27)->16 352(win:27)->28 353(win:27)->42 354(none)->0  -> EXACT (15 rows)
+
+# (C) pre-registered prediction sets (w139/K1637, registered before any k>300 measurement) on the gap rows:
+#   pair (44,88): pre-registered gap rows [336:win:16 337:win:16 338:win:16 352:win:16 353:win:16 354:win:16]  -> measured growth rows MATCH the pre-registration (labels included)
+#   pair (34,82): pre-registered gap rows []  -> measured growth rows MATCH the pre-registration (labels included)
+#   pair (42,84): pre-registered gap rows [335:win:5 336:win:5 337:win:5 338:win:8 339:win:13 345:win:5 346:win:5 347:win:5 348:win:29 349:win:29 350:win:5 351:win:5 352:win:5 353:win:8 354:win:8]  -> measured growth rows MATCH the pre-registration (labels included)
+#   pair (30,90): pre-registered gap rows [351:win:27 352:win:27 353:win:27]  -> measured growth rows MATCH the pre-registration (labels included)
+
+# (D) a-side containment on the gap rows (only-34/44/42/30; only-34 > 0 would falsify
+#     the K1637 containment-return prediction, 44/42/30 are the persisting b-side containments):
+#   only-34: 0 at all 15 gap rows
+#   only-44: 0 at all 15 gap rows
+#   only-42: 0 at all 15 gap rows
+#   only-30: 0 at all 15 gap rows
+
+# (E) full-band closure k=301..365 (w139 50 rows + w143 15 gap rows = 65/65):
+#   pair (44,88): measured 20 growth rows vs pre-registered 20  -> EQUAL (both directions, 65/65 rows measured)
+#   pair (34,82): measured 3 growth rows vs pre-registered 3  -> EQUAL (both directions, 65/65 rows measured)
+#   pair (42,84): measured 56 growth rows vs pre-registered 56  -> EQUAL (both directions, 65/65 rows measured)
+#   pair (30,90): measured 17 growth rows vs pre-registered 17  -> EQUAL (both directions, 65/65 rows measured)
+#   only-34 across the band: 0 at all 65 rows  -> K1637 containment-return prediction HOLDS on the complete band
+#   only-44 across the band: 0 at all 65 rows (containment persists)
+#   only-42 across the band: 0 at all 65 rows (containment persists)
+#   only-30 across the band: 0 at all 65 rows (containment persists)
+
+# (F) chunk-level universe and dead aggregates (gap outputs):
+#   k335-339: universe 1896 rows; dead: d30=1688 d34=1496 d42=1688 d44=1732 d82=1496 d84=1814 d88=1764 d90=1688
+#   k345-354: universe 6384 rows; dead: d30=5944 d34=5044 d42=5780 d44=5732 d82=5044 d84=6172 d88=5916 d90=6030
+
+ALL CHECKS PASS (FAILURES: 0)

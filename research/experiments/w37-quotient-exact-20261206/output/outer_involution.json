@@ -1,0 +1,48 @@
+{
+ "outer_matrix": [
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  6,
+  0,
+  0,
+  0,
+  0,
+  6
+ ],
+ "g_squared_is_identity": true,
+ "similitude": 6,
+ "fixed_points": 16,
+ "fixed_lines": 2,
+ "fixed_line_sizes": [
+  8,
+  8
+ ],
+ "fixed_points_are_two_lines": true,
+ "fixed_lines_disjoint": true,
+ "model": {
+  "nvars": 208,
+  "ncons": 206,
+  "forced": 0,
+  "trivial_fail": false,
+  "order": 2,
+  "point_orbits": 208,
+  "line_orbits": 205,
+  "target_size": 150,
+  "lemma_impossible": false
+ },
+ "system": "research\\experiments\\w37-quotient-exact-20261206\\output\\systems\\outer_involution_points.txt",
+ "python_search": {
+  "solutions": 0,
+  "capped": false,
+  "nodes": 21670
+ },
+ "solutions_verified": []
+}

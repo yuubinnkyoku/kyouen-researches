@@ -1,0 +1,19 @@
+q=2 NH=7 image order=24 reduced gens=3 membership=ALL IN
+4-sets total=35 (C(7,4) expected 35)
+orbits=5
+all sizes divide image order: true
+sum of orbit sizes=35 match=true
+sieve keys=5 (complete iff == orbits)
+purity=true (all sets in each orbit share the sieve key)
+q=2 NH=7 |image|=24 gens=3 membership=ALL
+total 4-sets=35 orbits=5 stabOK=true sumOK=true
+sieve keys=5 orbits=5 allKeysSingleOrbit=true
+
+orbit | size | stab | key | rep(pts as d:h / p0)
+0 | 3 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:1 1:0 1:1
+1 | 12 | 2 | p0|part211|F1c1,F2x,F2x,F6x | 0:0 0:1 1:0 2:0
+2 | 12 | 2 | p1|part21|F2x,F3x,F3x,F4x | 0:0 0:1 1:0 p0
+3 | 4 | 6 | p1|part111|F3x,F3x,F3x,F6x | 0:0 1:0 2:0 p0
+4 | 4 | 6 | p1|part111|F1c1,F3x,F3x,F3x | 0:1 1:0 2:0 p0
+
+=== key groups with >1 orbit (candidate splits) ===

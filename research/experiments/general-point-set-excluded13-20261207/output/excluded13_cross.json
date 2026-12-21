@@ -1,0 +1,68 @@
+{
+ "mode": "cross",
+ "set": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   1
+  ]
+ ],
+ "m": 5,
+ "rect_spectrum_excluded": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "sq_spectrum_excluded": [
+  0,
+  1,
+  2,
+  4,
+  5
+ ],
+ "rect_realises_excl1": true,
+ "rect_realises_excl3": true,
+ "sq_realises_excl1": true,
+ "sq_realises_excl3": false,
+ "witnesses_rect": {
+  "rect_excl1": [
+   -2,
+   2,
+   -2,
+   3
+  ],
+  "rect_excl3": [
+   -2,
+   2,
+   1,
+   2
+  ]
+ },
+ "witnesses_sq": {
+  "sq_excl1": [
+   -1,
+   0,
+   3
+  ],
+  "sq_excl3": null
+ },
+ "claim": "cross realises square count m-1 (excl 1) but not square count m-3 (excl 3); rectangles realise both"
+}

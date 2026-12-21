@@ -1,0 +1,30 @@
+{"k": 12, "W": 0, "sat": true, "clauses": 0, "conflicts": 0, "seconds": 0.0}
+{"k": 12, "W": 1, "sat": true, "clauses": 0, "conflicts": 0, "seconds": 0.0}
+{"k": 12, "W": 2, "sat": true, "clauses": 0, "conflicts": 0, "seconds": 0.0}
+{"k": 12, "W": 4, "sat": true, "clauses": 19, "conflicts": 0, "seconds": 0.0}
+{"k": 12, "W": 8, "sat": true, "clauses": 157, "conflicts": 0, "seconds": 0.0}
+{"k": 12, "W": 16, "sat": true, "clauses": 908, "conflicts": 0, "seconds": 0.0}
+{"k": 12, "W": 32, "sat": true, "clauses": 7130, "conflicts": 0, "seconds": 0.01}
+{"k": 12, "W": 64, "sat": true, "clauses": 15342, "conflicts": 0, "seconds": 0.08}
+{"k": 12, "W": 128, "sat": true, "clauses": 16942, "conflicts": 0, "seconds": 0.01}
+{"k": 12, "W": 256, "sat": true, "clauses": 18440, "conflicts": 0, "seconds": 0.01}
+{"k": 12, "W": 512, "sat": true, "clauses": 21462, "conflicts": 0, "seconds": 0.02}
+{"k": 12, "W": 1024, "sat": true, "clauses": 36035, "conflicts": 8856, "seconds": 5.0}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_tau.py", line 202, in <module>
+    main()
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_tau.py", line 174, in main
+    wstar, maxsat = find_wstar(k, sub, cache)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_tau.py", line 137, in find_wstar
+    r = probe(k, hi, sub, cache)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_tau.py", line 125, in probe
+    append_cache(rec)
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_tau.py", line 115, in append_cache
+    with CACHE_PATH.open("a") as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 38] Function not implemented: '/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/output/w85_probe_cache.jsonl'

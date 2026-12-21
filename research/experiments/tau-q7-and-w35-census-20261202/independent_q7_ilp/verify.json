@@ -1,0 +1,28 @@
+{
+  "q": 7,
+  "form": "B(x,y) = x0*y1-x1*y0+x2*y3-x3*y2 over F_7",
+  "n_points": 400,
+  "n_lines": 400,
+  "points_per_line": 8,
+  "lines_per_point": [
+    8
+  ],
+  "pairs_on_more_than_one_line_max": 1,
+  "collinear_pairs": 11200,
+  "srg_degree": [
+    56
+  ],
+  "lambda_values_adjacent": [
+    6
+  ],
+  "mu_values_nonadjacent": [
+    8
+  ],
+  "spread_size": 50,
+  "spread_covers_each_point_once": true,
+  "point_orbits_under_transvections": [
+    400
+  ],
+  "symmetry_break_x0_valid": true,
+  "transvections_preserve_lines_sampled": true
+}

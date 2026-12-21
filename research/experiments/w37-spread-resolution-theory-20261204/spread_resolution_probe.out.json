@@ -1,0 +1,235 @@
+{
+  "consequence": "For every m the fractional point (m/(q+1))*1 satisfies all 400 line equations exactly, so the LP/real relaxation is non-empty and no linear, averaging, spectral or double-counting argument can exclude m=3.",
+  "counts": {
+    "C(8,3)^50_decimal_digits": 88,
+    "points_per_spread_line": 8,
+    "spread_lines": 50,
+    "spread_only_configurations_C(8,m)^50": {
+      "0": 1,
+      "1": 1427247692705959881058285969449495136382746624,
+      "2": 2279825290801480196406648025754245250165892545647714123325296883871514624,
+      "3": 2566855082530844723631412998988745692315870051226647080950683634425886192714576482533376,
+      "4": 179846504264741214662028034056964934925124900000000000000000000000000000000000000000000000000,
+      "5": 2566855082530844723631412998988745692315870051226647080950683634425886192714576482533376,
+      "6": 2279825290801480196406648025754245250165892545647714123325296883871514624,
+      "7": 1427247692705959881058285969449495136382746624,
+      "8": 1
+    }
+  },
+  "design_on_spread_lines": {
+    "b_blocks(350)": 350,
+    "b_times_k_equals_v_times_r": true,
+    "is_2_design": true,
+    "k_size": [
+      8
+    ],
+    "lambda": [
+      8
+    ],
+    "r": [
+      56
+    ],
+    "v_points(50)": 50
+  },
+  "every_block_pair_realised": true,
+  "gf2": {
+    "all_ones_in_left_kernel": true,
+    "consistency_obstruction_test": {
+      "1 . 1 mod 2": 0,
+      "M^T 1 == 0 (mod 2) since every point is on 8 lines": true
+    },
+    "nullity": 175,
+    "rank_of_incidence": 225,
+    "system_Mx=1": {
+      "consistent": true,
+      "rank": 225,
+      "solution_space_dim": 175
+    }
+  },
+  "incidence": {
+    "col_sums": [
+      8
+    ],
+    "row_sums": [
+      8
+    ],
+    "shape": [
+      400,
+      400
+    ],
+    "square_400x400_exactly_determined": true,
+    "total_ones": 3200
+  },
+  "lines_through_each_point": [
+    8
+  ],
+  "n_lines": 400,
+  "n_non_spread_lines": 350,
+  "n_points": 400,
+  "non_spread_line_meets_distinct_spread_lines": [
+    8
+  ],
+  "non_spread_lines_per_spread_line": [
+    56
+  ],
+  "pair_meet_multiplicity": [
+    8
+  ],
+  "points_per_line": [
+    8
+  ],
+  "q": 7,
+  "rank_mod_p": {
+    "2": 225,
+    "3": 225,
+    "5": 225,
+    "7": 225
+  },
+  "real_relaxation_all_uniform_is_feasible": {
+    "m=0": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    },
+    "m=1": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    },
+    "m=2": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    },
+    "m=3": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    },
+    "m=4": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    },
+    "m=5": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    },
+    "m=6": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    },
+    "m=7": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    },
+    "m=8": {
+      "feasible_in_[0,1]^n": true,
+      "max |Mx - m*1|": 0.0,
+      "x = (m/(q+1))*1": true
+    }
+  },
+  "spread": {
+    "construction": "Desarguesian: F_q-subspaces {b = t a} of F_{q^2}^2",
+    "covers_all_points": true,
+    "distinct_lines_found": 50,
+    "pairwise_disjoint": true,
+    "size": 50
+  },
+  "two_character_set_consequence": "All first and second moment identities for a two-character set with respect to the 400 planes are automatically satisfied for every m, so no parameter-only / divisibility / two-weight-code obstruction can single out m = 3 either.",
+  "two_character_set_parameters": {
+    "m=0": {
+      "N_b_formula_(q^2+1)(q+1-m)": 400,
+      "N_planes_type_a": 0,
+      "N_planes_type_b": 400,
+      "a": -7,
+      "b": 0,
+      "integral": true,
+      "k=|S|": 0,
+      "weighted_sum_check": true
+    },
+    "m=1": {
+      "N_b_formula_(q^2+1)(q+1-m)": 350,
+      "N_planes_type_a": 50,
+      "N_planes_type_b": 350,
+      "a": 1,
+      "b": 8,
+      "integral": true,
+      "k=|S|": 50,
+      "weighted_sum_check": true
+    },
+    "m=2": {
+      "N_b_formula_(q^2+1)(q+1-m)": 300,
+      "N_planes_type_a": 100,
+      "N_planes_type_b": 300,
+      "a": 9,
+      "b": 16,
+      "integral": true,
+      "k=|S|": 100,
+      "weighted_sum_check": true
+    },
+    "m=3": {
+      "N_b_formula_(q^2+1)(q+1-m)": 250,
+      "N_planes_type_a": 150,
+      "N_planes_type_b": 250,
+      "a": 17,
+      "b": 24,
+      "integral": true,
+      "k=|S|": 150,
+      "weighted_sum_check": true
+    },
+    "m=4": {
+      "N_b_formula_(q^2+1)(q+1-m)": 200,
+      "N_planes_type_a": 200,
+      "N_planes_type_b": 200,
+      "a": 25,
+      "b": 32,
+      "integral": true,
+      "k=|S|": 200,
+      "weighted_sum_check": true
+    },
+    "m=5": {
+      "N_b_formula_(q^2+1)(q+1-m)": 150,
+      "N_planes_type_a": 250,
+      "N_planes_type_b": 150,
+      "a": 33,
+      "b": 40,
+      "integral": true,
+      "k=|S|": 250,
+      "weighted_sum_check": true
+    },
+    "m=6": {
+      "N_b_formula_(q^2+1)(q+1-m)": 100,
+      "N_planes_type_a": 300,
+      "N_planes_type_b": 100,
+      "a": 41,
+      "b": 48,
+      "integral": true,
+      "k=|S|": 300,
+      "weighted_sum_check": true
+    },
+    "m=7": {
+      "N_b_formula_(q^2+1)(q+1-m)": 50,
+      "N_planes_type_a": 350,
+      "N_planes_type_b": 50,
+      "a": 49,
+      "b": 56,
+      "integral": true,
+      "k=|S|": 350,
+      "weighted_sum_check": true
+    },
+    "m=8": {
+      "N_b_formula_(q^2+1)(q+1-m)": 0,
+      "N_planes_type_a": 400,
+      "N_planes_type_b": 0,
+      "a": 57,
+      "b": 64,
+      "integral": true,
+      "k=|S|": 400,
+      "weighted_sum_check": true
+    }
+  }
+}

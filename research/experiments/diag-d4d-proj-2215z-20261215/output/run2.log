@@ -1,0 +1,8 @@
+checks=4074 failures=0
+universal: f=[56,144,114,26] relint=[1,2,3,4,5,8] true_hist={"1d:4":80,"1d:1":64,"2d:2":24,"2d:3":90,"3d:2":26}
+partP: ident_tight=686 tight_extra=0 max_M0=4796 max_checked=34 J0=2
+partP: vn_zero=16 ref_nonfirst=99 inside_v=196 outside_v=88
+partP edge-single hist: {"0,0,0,2":8,"1,0,0,-1":4,"0,1,0,-1":4,"0,0,1,-1":4,"0,0,0,-2":8,"-1,0,0,1":4,"0,-1,0,1":4,"0,0,-1,1":4,"1,0,0,1":4,"-1,0,0,-1":4,"0,1,0,1":4,"0,-1,0,-1":4,"0,0,1,1":4,"0,0,-1,-1":4}
+partV: simplex=40 cross=16 exposed=2520
+census: 3:f=[56,144,114,26] 25:f=[56,144,114,26]
+D4DPROJ_OK

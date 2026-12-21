@@ -1,0 +1,85 @@
+{
+ "3": {
+  "q": 3,
+  "points": 40,
+  "lines": 40,
+  "points_per_line": [
+   4
+  ],
+  "lines_per_point": [
+   4
+  ],
+  "collinear_degree": [
+   12
+  ],
+  "expected": {
+   "v": 40,
+   "lines": 40,
+   "srg": [
+    40,
+    12,
+    2,
+    4
+   ]
+  }
+ },
+ "5": {
+  "q": 5,
+  "points": 156,
+  "lines": 156,
+  "points_per_line": [
+   6
+  ],
+  "lines_per_point": [
+   6
+  ],
+  "collinear_degree": [
+   30
+  ],
+  "expected": {
+   "v": 156,
+   "lines": 156,
+   "srg": [
+    156,
+    30,
+    4,
+    6
+   ]
+  }
+ },
+ "7": {
+  "q": 7,
+  "points": 400,
+  "lines": 400,
+  "points_per_line": [
+   8
+  ],
+  "lines_per_point": [
+   8
+  ],
+  "collinear_degree": [
+   56
+  ],
+  "expected": {
+   "v": 400,
+   "lines": 400,
+   "srg": [
+    400,
+    56,
+    6,
+    8
+   ]
+  }
+ },
+ "board": {
+  "ref_header": [
+   "400",
+   "400"
+  ],
+  "ref_lines": 400,
+  "mine_lines": 400,
+  "identical_in_order": true,
+  "identical_as_set": true,
+  "same_num_points": true
+ }
+}

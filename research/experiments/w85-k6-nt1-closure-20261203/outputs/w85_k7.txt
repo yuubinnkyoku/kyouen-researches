@@ -1,0 +1,5 @@
+w85 k7: independent class-sum Burnside (k=7) re-verification of K1555 (q=1 mod 4 full split)
+
+fields: 78734 (all prime powers q <= 1000000), full split at q=1 mod 4: 39373, partial at q=3 mod 4: 39342, char 2: PGL=PSL
+published census values (27 bodies from w82, with q=127 PGL corrected 46165->46479 per levelA JSON + bf_k7.js full enumeration): all match
+PASS: K1555 q=1 mod 4 full split (N7PSL = 2 N7PGL) + q=3 mod 4 partial + char-2 PGL=PSL hold on every field

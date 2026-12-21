@@ -1,0 +1,11 @@
+{
+  "note": "minBlock(S) = min over empty points q of the number of triples of S whose union with q is a forbidden quadruple. A maximal set with minBlock=1 has a critical point (unique blocking triple).",
+  "n7": {
+    "stranded11_all428": { "minBlock2": 372, "minBlock3": 56, "orbits": { "min2": 48, "min3": 7 } },
+    "baseline_maximal11": { "total": 2131684, "sample": "every 1000th", "sampled": 2131, "minBlock1": 2019, "minBlock2": 112, "minBlock3": 0 }
+  },
+  "n6": {
+    "stranded10_all296": { "minBlock2": 256, "minBlock3": 40 },
+    "baseline_maximal10": { "total": 30492, "sample": "every 10th", "sampled": 3000, "minBlock1": 2110, "minBlock2": 881, "minBlock3": 9 }
+  }
+}

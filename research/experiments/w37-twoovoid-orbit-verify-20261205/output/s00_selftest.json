@@ -1,0 +1,58 @@
+{
+ "order_S5": true,
+ "order_S8": true,
+ "order_AGL(1,7)": true,
+ "order_GL(3,2) on 7 points": true,
+ "known_groups": [
+  {
+   "group": "S5",
+   "order": 120,
+   "expected": 120,
+   "verified": true,
+   "levels": [
+    5,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "group": "S8",
+   "order": 40320,
+   "expected": 40320,
+   "verified": true,
+   "levels": [
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "group": "AGL(1,7)",
+   "order": 42,
+   "expected": 42,
+   "verified": true,
+   "levels": [
+    7,
+    6
+   ]
+  },
+  {
+   "group": "GL(3,2) on 7 points",
+   "order": 168,
+   "expected": 168,
+   "verified": true,
+   "levels": [
+    7,
+    6,
+    4
+   ]
+  }
+ ],
+ "random_trials": 40,
+ "random_all_passed": true
+}

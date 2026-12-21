@@ -1,0 +1,42 @@
+tau  = 0.1791597885024860920675069812504594308729780994813920175799
+engine10 ORD = 11 (x^0..x^10); engine9 ORD = 10
+
+=== mode A: regression vs engine9 (post-corrigendum) ===
+  x^0..x^9 dict-exact identical to engine9: True
+  degrees B T_hi G..V = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  degrees B T_lo G..V = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]  (expect 1..10)
+  b=-1.3: G vs GHI |d|=1.30E-72  H vs HHI |d|=6.00E-73 OK
+  b=-1: G vs GHI |d|=1.00E-73  H vs HHI |d|=2.00E-72 OK
+  b=-0.6: G vs GHI |d|=0.00E-70  H vs HHI |d|=1.00E-72 OK
+  b=0: G vs GHI |d|=0.00E-70  H vs HHI |d|=1.00E-73 OK
+  T_lo b=-0.5: G vs GH_lo |d|=0.00E-70  H |d|=0.00E-70 OK
+  mode A: ALL OK
+
+=== mode B: sin/cos sign guards (pure-linear delta t*x) ===
+  sin d^9 sign guard (+t^9/362880): |d| = 1.00E-78 OK
+  cos d^10 sign guard (-t^10/3628800): |d| = 2.00E-80 OK
+  sin x^10 pure-t channel is empty (no d^11 at tenth order): True OK
+  mode B: ALL OK
+
+=== mode C: V_hi / V_lo vs numerical Richardson (census, j=1e5,1e6) ===
+  T_hi c=chi0-2: V poly=-0.0041166330827363516172434183965 num=-0.0041166211888053472142131047784 |d|=1.19E-8 OK
+  T_hi c=chi0-1: V poly=-0.0910896157856086362858859451890 num=-0.0910896038890412162522054903821 |d|=1.19E-8 OK
+  T_hi c=chi0+0: V poly=-0.7360156961112723252300670897637 num=-0.7360156842098345364242383560749 |d|=1.19E-8 OK
+  T_hi c=chi0+1: V poly=-3.4251475325599022189398243500861 num=-3.4251475206017682333829791492632 |d|=1.20E-8 OK
+  T_hi c=chi0+2: V poly=-10.699139611158550520481996034555 num=-10.699139598973868941444836551687 |d|=1.22E-8 OK
+  T_lo c=c0-2: V poly=-0.5438568574894475398151067958375 num=-0.5438568455880622389134970449158 |d|=1.19E-8 OK
+  T_lo c=c0-1: V poly=-2.8771764381812904609760615828482 num=-2.8771764262393433608318671676995 |d|=1.19E-8 OK
+  T_lo c=c0+0: V poly=-9.9915117967707354243384170570163 num=-9.9915117846349818925736481110592 |d|=1.21E-8 OK
+  T_lo c=c0+1: V poly=-24.280810800820680043152282993948 num=-24.280810788097717222855271453793 |d|=1.27E-8 OK
+  T_lo c=c0+2: V poly=-37.104300573077791936376098741591 num=-37.104300559260174193437456312045 |d|=1.38E-8 OK
+  mode C: ALL OK
+
+=== mode D: W9 preview - [x^10](cos(w)-1) structure ===
+  [x^10](cos(w)-1): 5 monomials, B-exponents [0, 2, 4, 6, 8]
+  pure tau^10 constant: -0.00028218694885361552028218694885361552028 expected -4/14175 = -0.00028218694885361552028218694885361552028 OK
+  (tau-pure-constant series: tau^8 in W7 (K2785) -> tau^9 absent in W8 (K2786) -> tau^10 REVIVES in W9: cos has even powers only,
+   so the pure constant appears exactly when the W order is even)
+  peval(b=0) vs -(2*tau)^10/3628800: |d| = 4.00E-83 OK
+  mode D: ALL OK
+
+ALL MODES: ALL OK

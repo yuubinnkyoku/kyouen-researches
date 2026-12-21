@@ -1,0 +1,10 @@
+X5 independent obligation recount (2053z, live mount, post-b22 with b23/b24/b25 in progress)
+dup groups (>=2 members): 3597
+qualifying groups (>=1 complete-lane member): 300
+open qualifying groups with unmeasured members: 75
+open obligation rows (this walk, post-b22): 78
+open rows that are host-era (row<=544): 17
+open-row group sizes: Counter({2: 72, 3: 6})
+
+ledger walk: 256 top _n11* dirs, 3136 rows with measurement evidence (checkpointed ledger_walk.json, 3135 rows at first completion; +1 dir/+1 row appeared during this session from parallel b23-25 activity - live-mount caveat)
+dup groups (>=2 members): 3597 — identical to the pinned probe-worklist derivation in earlier xchecks (1620z X2: 3597)

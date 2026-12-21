@@ -1,0 +1,98 @@
+OK   X1 manifest README.md 
+OK   X1 manifest input/k18.input.csv 
+OK   X1 manifest input/r6687.input.csv 
+OK   X1 manifest output/k18cal.pp1.out 
+OK   X1 manifest output/k18cal.pp1.out.err 
+OK   X1 manifest output/k18cal.pp2.out 
+OK   X1 manifest output/k18cal.pp2.out.err 
+OK   X1 manifest output/k18cal.third.err 
+OK   X1 manifest output/k18cal.third.txt 
+OK   X1 manifest output/r6687.30000000.repro.out 
+OK   X1 manifest output/r6687.30000000.repro.out.err 
+OK   X1 manifest output/r6687.60000000.pp1.out 
+OK   X1 manifest output/r6687.60000000.pp1.out.err 
+OK   X1 manifest output/r6687.60000000.pp2.out 
+OK   X1 manifest output/r6687.60000000.pp2.out.err 
+OK   X1 manifest output/r6687.60000000.pp3.out 
+OK   X1 manifest output/r6687.60000000.pp3.out.err 
+OK   X1 manifest output/r6687.60000000.pp4.out 
+OK   X1 manifest output/r6687.60000000.pp4.out.err 
+OK   X1 manifest output/r6687.third.A.60000000 
+OK   X1 manifest output/r6687.third.A.60000000.err 
+OK   X1 manifest output/r6687.third.B.60000000 
+OK   X1 manifest output/r6687.third.B.60000000.err 
+OK   X1 manifest output/verify-run1.txt 
+OK   X1 manifest output/verify-run2.txt 
+OK   X1 manifest output/xcheck60m_r6687.log 
+OK   X1 manifest scripts/verify_xcheck60m_r6687.py 
+OK   X1 manifest scripts/xcheck60m_r6687.sh 
+OK   X1 manifest third/third_impl.js 
+OK   X1 manifest entry count == 29 n=29
+OK   X2 cmp0830 pin k18cal.pp1.out 
+OK   X2 cmp0830 pin k18cal.third.txt 
+OK   X2 cmp0830 pin r6687.30000000.repro.out 
+OK   X2 cmp0830 pin r6687.60000000.pp1.out 
+OK   X2 cmp0830 pin r6687.60000000.pp2.out 
+OK   X2 cmp0830 pin r6687.60000000.pp3.out 
+OK   X2 cmp0830 pin r6687.60000000.pp4.out 
+OK   X2 cmp0830 pin r6687.third.A.60000000 
+OK   X2 cmp0830 pin r6687.third.B.60000000 
+OK   X2 cmp0820 pin battery60m_hostbin.log 
+OK   X2 cmp0820 pin k18cal.pp1.out 
+OK   X2 cmp0820 pin r6687.60000000.pp1.out 
+OK   X2 cmp0820 pin r6687.60000000.pp2.out 
+OK   X2 cmp0820 pin r6687.60000000.pp3.out 
+OK   X2 cmp0820 pin r6687.60000000.pp4.out 
+OK   X2 cmp0820 pin r6687.cal30m.pp1.out 
+-- cross-kit gate 60M core fields (legal,is_or,budget,result,nodes,key_lo,key_hi):
+   kit0900 pp1 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   kit0900 pp2 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   kit0900 pp3 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   kit0900 pp4 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   cmp0820 pp1 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   cmp0820 pp2 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   cmp0820 pp3 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   cmp0820 pp4 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   cmp0830 pp1 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   cmp0830 pp2 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   cmp0830 pp3 -> 103,0,60000000,1,30861702,1152922054363713536,32
+   cmp0830 pp4 -> 103,0,60000000,1,30861702,1152922054363713536,32
+OK   X3 gate 60M 12/12 raws parsed n=12
+OK   X3 gate 60M node-exact across 3 kits 
+OK   X3 gate 60M result=1 WIN 1
+OK   X3 gate 60M nodes=30861702 30861702
+OK   X3 gate 60M budget=60000000 60000000
+OK   X4 30M form identical across 3 kits [('kit0900', ('103', '0', '30000000', '0', '30000000', '1152922054363713536', '32')), ('cmp0830', ('103', '0', '30000000', '0', '30000000', '1152922054363713536', '32')), ('cmp0820', ('103', '0', '30000000', '0', '30000000', '1152922054363713536', '32'))]
+OK   X4 30M result=0 nodes=budget=30000000 
+OK   X5 third A/B pair-identical in kit0900 (wall_s excl) 
+OK   X5 third A cross-kit identical 0900z vs 0830z (wall_s excl) 
+OK   X5 third B cross-kit identical 0900z vs 0830z (wall_s excl) 
+OK   X5 third result=1 nodes=36948460 1,36948460
+OK   X5 third clean clean
+OK   X5 third ttOverwrites=32754156 memoPower=22 ttOverwrites=32754156|memoPower=22
+OK   X6 k18 gate pp1==pp2 (kit0900) 
+OK   X6 k18 gate == cmp0820 raw 
+OK   X6 k18 gate == cmp0830 raw 
+OK   X6 k18 gate fleet form 88,0,15000000,2,2794769 88,0,15000000,2,2794769
+OK   X6 k18 third == cmp0830 (wall_s excl) 
+OK   X6 k18 third prefix ...,2,3206199,1825665 third,k18cal,5,88,88,2,3206199,1825665
+OK   X6 k18 third ttOverwrites=66792 
+OK   X7 k18 gate raw byte-identical 0900z vs 0820z (wall_s incl) 
+OK   X8 input target key/legal ['target', '0', '5', '1152922054363713536', '32', '103']
+OK   X8 gate echo == input 
+OK   X8 third echo == input 
+OK   X9 log START + engine prefixes 
+OK   X9 log pp1 line matches raw 
+OK   X9 log pp2 line matches raw 
+OK   X9 log pp3 line matches raw 
+OK   X9 log pp4 line matches raw 
+OK   X9 log 30M repro line 
+OK   X9 log third done lines 
+OK   X9 log ALL_COMPLETE 
+OK   X9 log no ABORT 
+OK   X9 hostbin log 4/4 same nodes 
+OK   X10 published verify-run1 == verify-run2 
+OK   X11 30000000 < gate nodes 30861702 <= 60000000 30861702
+OK   X11 third nodes 36948460 <= 60000000 36948460
+OK   X11 k18 nodes 2794769 <= 15000000 2794769
+XCHECK0910Z_OK=84 XCHECK0910Z_BAD=0

@@ -1,0 +1,20 @@
+{
+ "status": "RETRACTED",
+ "what_was_wrong": "The previous content of this file claimed that `sum_{p in L} x_p <= 3` is not a valid constraint for W(3,5), citing the 29-point witness W29 with 4 points on line 122. The scope was wrong: the valid cap depends on k, and for k = 28 (the case that matters here) the cap is 3.",
+ "correct_scoped_statement": {
+  "identity": "for a spread S: sum_{L in S}(|C cap L| - 1) = |C| - 26",
+  "one_line_proof": "a spread partitions the points, so sum_{L in S}|C cap L| = |C|; if C blocks then every term |C cap L| - 1 >= 0, hence |C cap L| <= |C| - 25 for every L in S, and every line lies in some spread",
+  "k28": "a 28-point blocking set has at most 3 points on every line (cap 3 VALID)",
+  "k29": "a 29-point blocking set has at most 4 points on every line (cap 4 VALID, cap 3 INVALID - W29 with 4 points on line 122 is the sharpness witness)",
+  "k30": "cap 5"
+ },
+ "verified": {
+  "n_spreads": 300,
+  "every_line_in_exactly_n_spreads": [
+   50
+  ],
+  "w29_max_points_on_a_line": 4
+ },
+ "successor": "fact_cap_bounds.json (full statement, both halves, certificates)",
+ "effect_on_this_experiment": "the k = 28 cap-3 model is valid (not a restriction), so its infeasibility is a proof; the headline runs here are cap-free anyway, which is stronger."
+}

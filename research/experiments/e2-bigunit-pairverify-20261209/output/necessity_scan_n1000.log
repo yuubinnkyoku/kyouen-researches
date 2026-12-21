@@ -1,0 +1,22 @@
+# S4 distinct-branch D mod 3 census (N=1000): D=0: 342283, D=1: 114003, D=2: 0 (T4 predicts 0 for D=2)
+# S2 Phi-pairs (g' in {1,9}) over 152095 distinct neg branches: 152095
+# S2 D_lo mod 3 = 0: 101429, of which point-dead by explicit modular certificate: 101429, CERTIFICATE FAILURES: 0
+# S3 g'=9 pairs with D_lo = 2 (mod 3) (need image-side T4): 0
+# S4 Phi parameter identity (Thm): neg->pos ok 152095 FAIL 0, pos->neg ok 304191 FAIL 0; Phi-image triple in pos-box: 114006, out-of-box: 38089
+# S3 g' distribution (top): g'=1:114094 g'=9:38001
+#   DEAD-CERT neg(3,2) g'=1 D_lo=6 HI-side-dead: no soln mod 27: 27w^2-2r^2=-9
+#   DEAD-CERT neg(4,3) g'=1 D_lo=30 HI-side-dead: no soln mod 27: 54w^2-5r^2=-9
+#   DEAD-CERT neg(5,3) g'=1 D_lo=105 HI-side-dead: no soln mod 27: 135w^2-7r^2=-72
+#   DEAD-CERT neg(6,5) g'=1 D_lo=210 HI-side-dead: no soln mod 27: 135w^2-14r^2=-9
+#   DEAD-CERT neg(7,5) g'=9 D_lo=105 LO-side-dead: no soln mod 3: 35w^2-3r^2=-8
+#   DEAD-CERT neg(7,6) g'=1 D_lo=420 HI-side-dead: no soln mod 27: 189w^2-20r^2=-9
+#   DEAD-CERT neg(8,7) g'=9 D_lo=84 LO-side-dead: no soln mod 3: 28w^2-3r^2=-1
+#   DEAD-CERT neg(9,5) g'=1 D_lo=585 HI-side-dead: no soln mod 27: 405w^2-13r^2=-288
+#   DEAD-CERT neg(9,7) g'=1 D_lo=3465 HI-side-dead: no soln mod 27: 567w^2-55r^2=-72
+#   DEAD-CERT neg(9,8) g'=1 D_lo=1260 HI-side-dead: no soln mod 27: 324w^2-35r^2=-9
+#   DEAD-CERT neg(10,9) g'=1 D_lo=1980 HI-side-dead: no soln mod 27: 405w^2-44r^2=-9
+#   DEAD-CERT neg(11,6) g'=1 D_lo=264 HI-side-dead: no soln mod 27: 297w^2-8r^2=-225
+# S5 census 14 pairs: Phi-form + D ratio 9 + D_lo mod 3 = 1: 14/14 OK, 0 FAIL
+# S1 distinct-branch ratio-9 pairs (N=1000): pos-neg 114288 (pos-lo 38142, neg-lo 76146), pos-pos 331, neg-neg 251
+# S1b Phi-pairs with image triple in box (lo side, g'=1): pos-lo 38001, neg-lo 76005 (Phi always flips type: no same-type Phi pairs)
+# necessity_scan v3 N=1000 done in 4767ms

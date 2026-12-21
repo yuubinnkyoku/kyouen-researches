@@ -1,0 +1,53 @@
+{
+ "Q3": {
+  "points": 8,
+  "forbidden_quads": 12,
+  "safe_positions": 159,
+  "maximal_positions": 32,
+  "maximal_sizes": {
+   "4": 24,
+   "5": 8
+  },
+  "g_empty": 0,
+  "g_hist": {
+   "0": 57,
+   "1": 46,
+   "2": 56
+  },
+  "parity_formula_g_equals_maxext_parity": {
+   "ok": 86,
+   "bad": 73
+  },
+  "extension_uniqueness": {
+   "all_ext_same_size": 74,
+   "mixed_ext_sizes": 85
+  },
+  "capacity": 5
+ },
+ "box_2_2_3": {
+  "points": 12,
+  "forbidden_quads": 33,
+  "safe_positions": 1457,
+  "maximal_positions": 216,
+  "maximal_sizes": {
+   "5": 48,
+   "6": 168
+  },
+  "g_empty": 0,
+  "g_hist": {
+   "0": 569,
+   "1": 696,
+   "2": 192
+  },
+  "parity_formula_g_equals_maxext_parity": {
+   "ok": 1249,
+   "bad": 208
+  },
+  "extension_uniqueness": {
+   "all_ext_same_size": 1014,
+   "mixed_ext_sizes": 443
+  },
+  "capacity": 6
+ },
+ "convention": "normal play: alternate placing stones keeping safety; player unable to move loses; g=mex over safe extensions; maximal safe positions have g=0"
+}

@@ -1,0 +1,47 @@
+# w112 Theorem D28: dead28 <=> flag28 (p ≢ 1 (mod 8)) ∨ killer28 (NO conflict primes);
+# refined pattern form: flag28 ∨ tw2(A4/A8/A16, depth 4) ∨ tw3(A3) ∨ tw5(A5) ∨ tw29(A29) ∨ tw7s(pin-aware 7-slack: v7(m)=2 ∧ σ=ε7 ∧ j7=1);
+# naive form replaces tw7s by A49-off — DIVERGENCE PREDICTION (w111/K1592 §10): B-type killers 0 (v2(6)=1<=v2(28)=2)
+# BUT naive form MUST have false positives (image(49)={1,18,30} is not a singleton). Both together separate the unified criterion.
+# monotonicity dead4=>dead28 ∧ dead7=>dead28 (28th ⊆ fourth ∩ seventh); B28 rules verified brute-force per (cylinder, prime).
+
+# NAIVE-FP k=51 npgl pat=110100000000 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 npgl pat=110101010000 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 npgl pat=110100000020 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 npgl pat=110110001000 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 npgl pat=110101010020 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 npgl pat=110111011000 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 gsplit pat=1110100000000 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 gsplit pat=1110101010000 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 gsplit pat=1110100000010 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 gsplit pat=1110110001000 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 gsplit pat=1110101010010 j7=0 (naive says dead, truth alive — DIVERGENCE)
+# NAIVE-FP k=51 gsplit pat=1110111011000 j7=0 (naive says dead, truth alive — DIVERGENCE)
+k=51 npgl M=124950 patterns=54 dead28=42 (flag=27 killer:2sl=0,3blk=0,5blk=9,29blk=0,7sl=6) collapse-check=42
+k=51 gsplit M=249900 patterns=108 dead28=96 (flag=54 killer:2sl=27,3blk=0,5blk=9,29blk=0,7sl=6) collapse-check=96
+k=52 npgl M=66300 patterns=72 dead28=64 (flag=48 killer:2sl=0,3blk=12,5blk=4,29blk=0,7sl=0) collapse-check=64
+k=52 gsplit M=132600 patterns=144 dead28=136 (flag=96 killer:2sl=12,3blk=24,5blk=4,29blk=0,7sl=0) collapse-check=136
+k=53 npgl M=140556 patterns=48 dead28=40 (flag=16 killer:2sl=8,3blk=16,5blk=0,29blk=0,7sl=0) collapse-check=40
+k=53 gsplit M=281112 patterns=72 dead28=64 (flag=24 killer:2sl=24,3blk=16,5blk=0,29blk=0,7sl=0) collapse-check=64
+k=54 npgl M=74412 patterns=48 dead28=36 (flag=24 killer:2sl=12,3blk=0,5blk=0,29blk=0,7sl=0) collapse-check=36
+k=54 gsplit M=148824 patterns=72 dead28=60 (flag=48 killer:2sl=12,3blk=0,5blk=0,29blk=0,7sl=0) collapse-check=60
+k=55 npgl M=157410 patterns=72 dead28=60 (flag=40 killer:2sl=0,3blk=8,5blk=12,29blk=0,7sl=0) collapse-check=60
+k=55 gsplit M=314820 patterns=144 dead28=132 (flag=80 killer:2sl=32,3blk=8,5blk=12,29blk=0,7sl=0) collapse-check=132
+k=56 npgl M=83160 patterns=192 dead28=180 (flag=128 killer:2sl=12,3blk=16,5blk=24,29blk=0,7sl=0) collapse-check=180
+k=56 gsplit M=166320 patterns=288 dead28=276 (flag=192 killer:2sl=36,3blk=24,5blk=24,29blk=0,7sl=0) collapse-check=276
+k=57 npgl M=175560 patterns=144 dead28=136 (flag=96 killer:2sl=24,3blk=0,5blk=16,29blk=0,7sl=0) collapse-check=136
+k=57 gsplit M=351120 patterns=192 dead28=184 (flag=128 killer:2sl=40,3blk=0,5blk=16,29blk=0,7sl=0) collapse-check=184
+
+# realized patterns: 1650 ; dead_28: 1506 (forcing flag 1001) ; alive_28: 144
+# D28 predicate (flag ∨ killer) vs truth: 1650 OK, 0 VIOLATIONS
+# D28 refined form (flag ∨ tw2 ∨ tw3 ∨ tw5 ∨ tw29 ∨ tw7s pin-aware) vs truth: 1650 OK, 0 VIOLATIONS
+# D28 NAIVE form (tw7s -> A49-off) vs truth: 1638 OK, 12 FALSE-POSITIVE, 0 MISS — DIVERGENCE TEST
+# naive FP classification: j7=0 (unpinned): 12 ; j7=1 not-killer: 0 ; j7>=2 deep: 0 ; other: 0
+# tw => dead (W28, refined): 1458 OK, 0 VIOLATIONS
+# blocking rules (B28) vs brute force: 32146 OK, 0 VIOLATIONS
+# construction+verification non-forcing (succeeds <=> alive): 144 OK, 0 FAILURES ; dead via local failure: 0, via verification: 505
+# monotonicity dead4=>dead28: OK ; dead7=>dead28: OK
+# witnesses present: 1506 OK, 0 VIOLATIONS ; killer structure: 505 OK, 0 FAIL ; B-type killers: 0 (predicted 0 — K1588/w111 §3)
+# killer sources: 2-slack 239, 3-block 124, 5-block 130, 29-block 0, 7-slack 12, multi 0
+# block/slack primes need no p|k: 3-term with 3∤k: 342 ; 5-block with 5∤k: 534 ; 29-block with 29∤k: 0 ; 7-slack with 7∤k: 54
+# transfer (f4,f7,f28 dead?): AAA:144 ADD:12 DAD:1452 DDD:42
+# witness distribution: [2]:156 F:[2,3]:132 [2,5]:98 F:[2]:96 [5]:84 F:[2,5]:84 F:[2,3,5]:82 F:[3]:64 [3]:48 [2,3]:48 F:[2,5,7]:48 F:[2,7]:48 F:[3,5]:36 [3,5]:24 F:[5]:24 F:[5,11]:24 F:[2,3,7]:22 [2,3,5]:20 F:[2,5,19]:20 F:[2,19]:20 F:[2,3,5,19]:20 F:[2,3,19]:20 F:[2,3,5,7]:19 F:[3,7]:16 F:[2,3,13]:16 F:[2,13]:16 [7]:12 F:[2,53]:12 F:[2,3,53]:12 F:[11]:12 F:[2,5,11]:12 F:[5,7]:12 F:[7]:12 F:[3,5,7]:10 F:[2,5,13]:8 F:[13]:8 F:[2,3,5,13]:8 F:[3,13]:8 F:[3,53]:8 F:[53]:8 F:[3,5,11]:8 F:[3,5,19]:8 F:[3,19]:8 F:[5,19]:8 F:[19]:8 [5,7]:6 [2,7]:6 F:[2,11]:6 F:[3,5,13]:4 F:[5,13]:4 F:[3,11]:4 F:[2,3,5,11]:4 [2,5,7]:3 F:[2,3,11]:2

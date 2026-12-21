@@ -1,0 +1,45 @@
+# e5 second-host re-exec: determinism and byte-comparison record
+# Host: sandbox host 2 (non-mount), node v22.23.5, 2026-12-10 ~03:47Z
+
+== bring-up note (disclosed) ==
+First launch failed with ENOENT: the e5 script resolves its e4 dependency by
+relative path ../e4-global-neither-threshold-20261209/. The local staging
+directory for the e4 kit had a short alias; it was renamed to the kit's
+published directory name and the run restarted. No file content was touched
+by the rename; all pins below were verified before the first successful run.
+The checker script was never modified.
+
+== runs ==
+node scripts/e5_zclass_pattern.js       > run1  (exit 0, ~2.8 s, stderr: UNDICI experimental warning only)
+node scripts/e5_zclass_pattern.js run2   > run2  (exit 0, ~2.8 s, stderr: same warning only)
+
+run1 == run2 byte-identical (cmp): IDENTICAL
+sha256(run1) = sha256(run2) = 50462d03ba5de849a4f1a22577d7683715d2361bdaf132e80332f7aaaf74f02c  (23,282 B)
+
+== comparison with the published kit logs ==
+published output/run1/e5.log == published output/run2/e5.log (git blob 3ba97e8f...)
+run1 == published run1: IDENTICAL (cmp, 0 bytes differ)
+run2 == published run2: IDENTICAL (cmp, 0 bytes differ)
+No trailing-newline divergence this time: the published e5 logs keep the raw
+stdout bytes exactly.
+
+== in-run gates (both runs) ==
+S0 input pins 8/8 PIN OK (7 e3 files + e4.log);
+S1 branches 110, gcd(C,pq)=1 110/110;
+S2 candidate scope: 20 scooped / 75 unscooped;
+S3 census 412 points re-verified;
+S4 z-class enumeration: classes 117,170; bound match vs e4.log 95/95;
+   prime-power solution-list checks 19,721; dichotomy failures 0;
+S5 census class cross-check + lemma A/B checks (836 units, soft-both 160),
+   neither points 4/4 MIXED|OPEN, e4-style known 95/95;
+S6 orbit walk 172/172 orbits single-class (2,236 points, 3,328 unit checks);
+S7 small-window sweep 124 points all in-census;
+S8 gap-23 branch ledgers + 13 OPEN gap<=80 hard/soft analysis;
+S9 95-branch summary. TOTAL_BAD=0 (both runs).
+
+== reproduced headline numbers (K1994/K1995) ==
+total classes 117,170; total MIXED 43,832; scooped branches with improved
+bound 20; gap=23 four-target branches bound 27 -> 6; canonical known sum 193
+(the e4 S6b known-column erratum: e4-style 299 was double-counted sign pairs);
+pos(121138,35369) 6/6 MIXED classes hard-neither.
+No claims changed; 11x11 UNKNOWN; verdicts not consumed.

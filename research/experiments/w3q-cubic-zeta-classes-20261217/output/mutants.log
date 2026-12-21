@@ -1,0 +1,11 @@
+reflection uses the wrong sign convention                killed     ERROR: setUpClass (test_zeta.ClassTests)
+root search drops the l-coefficient 2 roots              killed     FAIL: test_h_and_its_72_roots (test_zeta.LatticeTests.test_h_and_its_72_roots)
+isometry matrix is left un-transposed                    killed     FAIL: test_isometry_is_integral_and_fixes_h (test_zeta.IsometryTests.test_isometry_is_inte
+Faddeev-LeVerrier loses the sign of the trace term       killed     FAIL: test_char_poly_is_reciprocal_up_to_det (test_zeta.IsometryTests.test_char_poly_is_re
+divisibility test reduces the wrong way round            killed     FAIL: test_divisibility_direction_and_multiplicity_trap (test_zeta.IsometryTests.test_divi
+Newton recovery forgets to divide by k                   killed     FAIL: test_newton_recovers_the_char_poly (test_zeta.IsometryTests.test_newton_recovers_the
+trace skips the last basis vector                        killed     FAIL: test_6_is_not_a_trace (test_zeta.ClassTests.test_6_is_not_a_trace)
+cubic evaluation uses x instead of x^3                   killed     FAIL: test_diagonal_cubics_over_F5_are_all_the_same_type (test_zeta.FieldTests.test_diagon
+singularity detector never finds anything                killed     FAIL: test_singular_detector_is_not_vacuous (test_zeta.FieldTests.test_singular_detector_i
+
+control passed; 9 killed, 0 survived of 9

@@ -1,0 +1,65 @@
+{
+ "w1": [
+  {
+   "label": "S73",
+   "A": 73,
+   "T": 80,
+   "dup": false,
+   "oob": 0,
+   "quads": 1581580,
+   "C_T_4": 1581580,
+   "quadsMatch": true,
+   "quadsScannedClaim": 1581580,
+   "quadsScannedMatch": true,
+   "badBigInt": 0,
+   "badF64": 0,
+   "colProfileSum": 80,
+   "colProfileMatch": true
+  }
+ ],
+ "xbox": {
+  "73": {
+   "tightBoxMine": [
+    38,
+    73
+   ],
+   "allDihedralMine": [
+    [
+     38,
+     73
+    ],
+    [
+     73,
+     38
+    ]
+   ]
+  }
+ },
+ "xbf": {
+  "sw69_37x69": 76,
+  "sw69_38x69": 76,
+  "pubClaimsS69TableValue": {
+   "37,69": 76,
+   "38,69": 76
+  },
+  "boxFaces": [
+   {
+    "a": 73,
+    "face": "cap(38,73) >= 80",
+    "boxEmbedsInFace": true,
+    "diagonalFace": "cap(73,73) >= 80 (monotone from box)"
+   }
+  ]
+ },
+ "w2": null,
+ "quadsSkipped": false,
+ "xboxPubMatch": {
+  "73": {
+   "tightBoxMatch": true,
+   "allDihedralMatch": true,
+   "pubT": 80,
+   "myT": 80,
+   "tMatch": true
+  }
+ }
+}

@@ -1,0 +1,111 @@
+# w99 symbolicX: out-of-sample extension of the f-universal pattern theory to k=35..35.
+# For each k: derive the f=1 and f=3 class polynomials directly from the Burnside term
+# construction over ALL coprime classes (independent of any published table), then check:
+#   (a) Theorem P at f=1 and f=3 (same pattern => same polynomial, throws otherwise)
+#   (b) f-universality: every f=3 pattern is an f=1 pattern and the polynomials are IDENTICAL
+#   (c) engine agreement: symbolic forms reproduce engine(k, p^3, p) for all primes k<p<2000
+#   (d) symbolic-vs-fit identity: Lagrange fit from engine values reproduces the symbolic polynomial
+#   (e) merge/injectivity analysis directly on the symbolic polynomials (f-independent flips)
+FIT-SKIP k=35 npgl pat=00010000222 only 31 primes <50000
+FIT-SKIP k=35 npgl pat=00101010200 only 21 primes <50000
+FIT-SKIP k=35 npgl pat=11110101000 only 27 primes <50000
+FIT-SKIP k=35 npgl pat=10001010222 only 18 primes <50000
+FIT-SKIP k=35 npgl pat=00001010020 only 31 primes <50000
+FIT-SKIP k=35 npgl pat=11010100020 only 30 primes <50000
+FIT-SKIP k=35 npgl pat=01010000020 only 30 primes <50000
+FIT-SKIP k=35 npgl pat=10101010200 only 16 primes <50000
+FIT-SKIP k=35 npgl pat=11001010020 only 19 primes <50000
+FIT-SKIP k=35 npgl pat=10011110020 only 3 primes <50000
+FIT-SKIP k=35 npgl pat=00001010222 only 16 primes <50000
+FIT-SKIP k=35 npgl pat=01001010020 only 16 primes <50000
+FIT-SKIP k=35 npgl pat=01111011000 only 3 primes <50000
+FIT-SKIP k=35 npgl pat=10110100200 only 24 primes <50000
+FIT-SKIP k=35 npgl pat=01101011000 only 23 primes <50000
+FIT-SKIP k=35 npgl pat=01110001000 only 29 primes <50000
+FIT-SKIP k=35 npgl pat=11101011000 only 14 primes <50000
+FIT-SKIP k=35 npgl pat=00111010000 only 5 primes <50000
+FIT-SKIP k=35 npgl pat=00011010222 only 3 primes <50000
+FIT-SKIP k=35 npgl pat=01011010020 only 4 primes <50000
+FIT-SKIP k=35 npgl pat=10011110222 only 3 primes <50000
+FIT-SKIP k=35 npgl pat=10111110000 only 3 primes <50000
+FIT-SKIP k=35 npgl pat=11011110020 only 2 primes <50000
+FIT-SKIP k=35 npgl pat=00111010200 only 1 primes <50000
+FIT-SKIP k=35 npgl pat=10111110200 only 2 primes <50000
+FIT-SKIP k=35 npgl pat=00011010020 only 1 primes <50000
+FIT-SKIP k=35 npgl pat=11111111000 only 1 primes <50000
+k=35 npgl: fit identity 21 OK, 27 bad (f=3 patterns seen with primes<50000: 48/48)
+FIT-SKIP k=35 gsplit pat=010110100000 only 27 primes <50000
+FIT-SKIP k=35 gsplit pat=100010000111 only 14 primes <50000
+FIT-SKIP k=35 gsplit pat=010001000010 only 24 primes <50000
+FIT-SKIP k=35 gsplit pat=100101010000 only 21 primes <50000
+FIT-SKIP k=35 gsplit pat=010010100111 only 17 primes <50000
+FIT-SKIP k=35 gsplit pat=000101000100 only 7 primes <50000
+FIT-SKIP k=35 gsplit pat=011110101000 only 17 primes <50000
+FIT-SKIP k=35 gsplit pat=100010000010 only 25 primes <50000
+FIT-SKIP k=35 gsplit pat=110010100010 only 31 primes <50000
+FIT-SKIP k=35 gsplit pat=110001010111 only 10 primes <50000
+FIT-SKIP k=35 gsplit pat=000010000111 only 17 primes <50000
+FIT-SKIP k=35 gsplit pat=000101000000 only 19 primes <50000
+FIT-SKIP k=35 gsplit pat=110101010000 only 21 primes <50000
+FIT-SKIP k=35 gsplit pat=100110000000 only 30 primes <50000
+FIT-SKIP k=35 gsplit pat=000001000010 only 17 primes <50000
+FIT-SKIP k=35 gsplit pat=111010100010 only 15 primes <50000
+FIT-SKIP k=35 gsplit pat=010010100010 only 30 primes <50000
+FIT-SKIP k=35 gsplit pat=101010000010 only 15 primes <50000
+FIT-SKIP k=35 gsplit pat=010101000100 only 6 primes <50000
+FIT-SKIP k=35 gsplit pat=111001010010 only 10 primes <50000
+FIT-SKIP k=35 gsplit pat=010011100010 only 2 primes <50000
+FIT-SKIP k=35 gsplit pat=000001000111 only 12 primes <50000
+FIT-SKIP k=35 gsplit pat=010101000000 only 18 primes <50000
+FIT-SKIP k=35 gsplit pat=101001010010 only 9 primes <50000
+FIT-SKIP k=35 gsplit pat=100110000100 only 19 primes <50000
+FIT-SKIP k=35 gsplit pat=110101010100 only 10 primes <50000
+FIT-SKIP k=35 gsplit pat=110110100000 only 31 primes <50000
+FIT-SKIP k=35 gsplit pat=011001000010 only 9 primes <50000
+FIT-SKIP k=35 gsplit pat=001111001000 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=100001010010 only 14 primes <50000
+FIT-SKIP k=35 gsplit pat=010110100100 only 13 primes <50000
+FIT-SKIP k=35 gsplit pat=000010000010 only 31 primes <50000
+FIT-SKIP k=35 gsplit pat=101101011000 only 10 primes <50000
+FIT-SKIP k=35 gsplit pat=001110001000 only 14 primes <50000
+FIT-SKIP k=35 gsplit pat=100001010111 only 4 primes <50000
+FIT-SKIP k=35 gsplit pat=011010100010 only 15 primes <50000
+FIT-SKIP k=35 gsplit pat=111101011000 only 6 primes <50000
+FIT-SKIP k=35 gsplit pat=110010100111 only 16 primes <50000
+FIT-SKIP k=35 gsplit pat=001010000010 only 15 primes <50000
+FIT-SKIP k=35 gsplit pat=111110101000 only 10 primes <50000
+FIT-SKIP k=35 gsplit pat=011101001000 only 8 primes <50000
+FIT-SKIP k=35 gsplit pat=110001010010 only 12 primes <50000
+FIT-SKIP k=35 gsplit pat=000110000100 only 14 primes <50000
+FIT-SKIP k=35 gsplit pat=001001000010 only 7 primes <50000
+FIT-SKIP k=35 gsplit pat=100111010000 only 2 primes <50000
+FIT-SKIP k=35 gsplit pat=100101010100 only 14 primes <50000
+FIT-SKIP k=35 gsplit pat=000011000111 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=110110100100 only 11 primes <50000
+FIT-SKIP k=35 gsplit pat=110011110010 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=101011010010 only 2 primes <50000
+FIT-SKIP k=35 gsplit pat=001101001000 only 13 primes <50000
+FIT-SKIP k=35 gsplit pat=101110001000 only 15 primes <50000
+FIT-SKIP k=35 gsplit pat=010011100111 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=000111000000 only 3 primes <50000
+FIT-SKIP k=35 gsplit pat=010001000111 only 8 primes <50000
+FIT-SKIP k=35 gsplit pat=100011010111 only 2 primes <50000
+FIT-SKIP k=35 gsplit pat=010111100000 only 2 primes <50000
+FIT-SKIP k=35 gsplit pat=011011100010 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=000111000100 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=101111011000 only 2 primes <50000
+FIT-SKIP k=35 gsplit pat=010111100100 only 2 primes <50000
+FIT-SKIP k=35 gsplit pat=000011000010 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=111011110010 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=011111101000 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=110111110000 only 1 primes <50000
+FIT-SKIP k=35 gsplit pat=001011000010 only 2 primes <50000
+FIT-SKIP k=35 gsplit pat=110011110111 only 2 primes <50000
+k=35 gsplit: fit identity 25 OK, 67 bad (f=3 patterns seen with primes<50000: 92/96)
+k=35 merge-analysis: patterns N/G=48/96 distinct polys=48/96 merges N(exp,obs,broken)=(0,0,0) G(exp,obs,broken)=(0,0,0)
+k=35: f=1 patterns NPGL/GSPLIT=72/144  f=3 patterns NPGL/GSPLIT=48/96 (degree 32)
+
+# f-universality (f=3 polynomial === f=1 construction polynomial), k=35..35: 144 OK, 0 FAIL
+# symbolic-vs-engine: 584 evaluations, 0 failures
+# symbolic-vs-fit (independent derivations): 46 agree, 0 disagree
+# injectivity: unexpectedEqualities=0 (0 expected), mergeBroken=0 (0 expected)

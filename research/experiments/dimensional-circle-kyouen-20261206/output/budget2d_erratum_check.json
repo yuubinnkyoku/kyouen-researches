@@ -1,0 +1,299 @@
+{
+ "v1_pass": true,
+ "v1_cases": 3600,
+ "v1_mismatches": [],
+ "v2_pass": true,
+ "v2_violations": [],
+ "v2_boxes": 82,
+ "v2_tight": [
+  "2x2",
+  "2x2",
+  "2x3",
+  "3x2",
+  "2x4",
+  "4x2",
+  "2x5",
+  "5x2",
+  "2x6",
+  "6x2",
+  "2x7",
+  "7x2",
+  "2x8",
+  "8x2",
+  "2x9",
+  "9x2",
+  "2x10",
+  "10x2",
+  "2x11",
+  "11x2",
+  "2x12",
+  "12x2",
+  "3x7",
+  "7x3",
+  "3x8",
+  "8x3",
+  "3x9",
+  "9x3",
+  "3x10",
+  "10x3",
+  "3x11",
+  "11x3",
+  "3x12",
+  "12x3",
+  "4x5",
+  "5x4",
+  "4x9",
+  "9x4",
+  "4x10",
+  "10x4",
+  "4x11",
+  "11x4",
+  "4x12",
+  "12x4",
+  "4x13",
+  "13x4",
+  "4x14",
+  "14x4"
+ ],
+ "v3_falsifications": [
+  {
+   "a": 4,
+   "m": 2,
+   "v": 5,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 5,
+   "m": 2,
+   "v": 6,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 6,
+   "m": 2,
+   "v": 6,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 7,
+   "m": 2,
+   "v": 6,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 8,
+   "m": 2,
+   "v": 6,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 9,
+   "m": 2,
+   "v": 6,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 10,
+   "m": 2,
+   "v": 6,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 11,
+   "m": 2,
+   "v": 6,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 12,
+   "m": 2,
+   "v": 6,
+   "old_bound": 4,
+   "src": "K1744"
+  },
+  {
+   "a": 5,
+   "m": 3,
+   "v": 7,
+   "old_bound": 6,
+   "src": "K1654"
+  },
+  {
+   "a": 6,
+   "m": 3,
+   "v": 8,
+   "old_bound": 6,
+   "src": "K1654"
+  },
+  {
+   "a": 7,
+   "m": 3,
+   "v": 9,
+   "old_bound": 6,
+   "src": "K1654"
+  },
+  {
+   "a": 8,
+   "m": 3,
+   "v": 9,
+   "old_bound": 6,
+   "src": "K1654"
+  },
+  {
+   "a": 9,
+   "m": 3,
+   "v": 9,
+   "old_bound": 6,
+   "src": "K1654"
+  },
+  {
+   "a": 10,
+   "m": 3,
+   "v": 9,
+   "old_bound": 6,
+   "src": "K1654"
+  },
+  {
+   "a": 11,
+   "m": 3,
+   "v": 9,
+   "old_bound": 6,
+   "src": "K1654"
+  },
+  {
+   "a": 12,
+   "m": 3,
+   "v": 9,
+   "old_bound": 6,
+   "src": "K1654"
+  },
+  {
+   "a": 5,
+   "m": 4,
+   "v": 9,
+   "old_bound": 8,
+   "src": "K1743"
+  },
+  {
+   "a": 6,
+   "m": 4,
+   "v": 9,
+   "old_bound": 8,
+   "src": "r7-bb"
+  },
+  {
+   "a": 7,
+   "m": 4,
+   "v": 10,
+   "old_bound": 8,
+   "src": "r7-bb"
+  },
+  {
+   "a": 8,
+   "m": 4,
+   "v": 11,
+   "old_bound": 8,
+   "src": "r7-bb"
+  },
+  {
+   "a": 9,
+   "m": 4,
+   "v": 12,
+   "old_bound": 8,
+   "src": "r7-bb"
+  },
+  {
+   "a": 10,
+   "m": 4,
+   "v": 12,
+   "old_bound": 8,
+   "src": "r7-universal"
+  },
+  {
+   "a": 11,
+   "m": 4,
+   "v": 12,
+   "old_bound": 8,
+   "src": "r7-universal"
+  },
+  {
+   "a": 12,
+   "m": 4,
+   "v": 12,
+   "old_bound": 8,
+   "src": "r7-universal"
+  },
+  {
+   "a": 13,
+   "m": 4,
+   "v": 12,
+   "old_bound": 8,
+   "src": "r7-universal"
+  },
+  {
+   "a": 14,
+   "m": 4,
+   "v": 12,
+   "old_bound": 8,
+   "src": "r7-universal"
+  },
+  {
+   "a": 7,
+   "m": 5,
+   "v": 11,
+   "old_bound": 10,
+   "src": "r6-bb"
+  },
+  {
+   "a": 8,
+   "m": 5,
+   "v": 12,
+   "old_bound": 10,
+   "src": "r6-bb"
+  },
+  {
+   "a": 9,
+   "m": 5,
+   "v": 13,
+   "old_bound": 10,
+   "src": "r7-bb"
+  },
+  {
+   "a": 10,
+   "m": 5,
+   "v": 14,
+   "old_bound": 10,
+   "src": "r7-bb"
+  },
+  {
+   "a": 7,
+   "m": 6,
+   "v": 13,
+   "old_bound": 12,
+   "src": "r7-bb"
+  },
+  {
+   "a": 8,
+   "m": 6,
+   "v": 13,
+   "old_bound": 12,
+   "src": "r7-bb"
+  }
+ ],
+ "summary": {
+  "v1": "PASS (3600 (B,M) cases, closed form f_max=min(B,2M,floor((B+M)/2)) confirmed)",
+  "v2": "PASS (82 orientation-boxes, corrected bound sound everywhere, tight at 48)",
+  "v3_falsification_count": 33,
+  "v3_note": "every entry falsifies the published bound min(3a,3m,m+min(2a-3,m))",
+  "corrected_statement": "K_2D(a,m) <= min(3a,3m, m+min(2a-3,2m,floor((2a-3+m)/2)), a+min(2m-3,2a,floor((2m-3+a)/2)))",
+  "tall_regime_note": "when 2a-3 <= m the corrected bound equals the published bound; all round-7 values (m>=a) are unaffected"
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "name": "GQ(2,2) doily",
+ "s": 2,
+ "t": 2,
+ "verify": {
+  "n_points": 15,
+  "n_lines": 15,
+  "line_sizes": [
+   3
+  ],
+  "deg_per_point": [
+   3
+  ],
+  "max_pair_multiplicity": 1,
+  "predicted_n_points": 15,
+  "predicted_n_lines": 15,
+  "axiom_violations": 0,
+  "nonincident_pairs_with_no_collinear_point": 0,
+  "ok": true
+ },
+ "double": {
+  "q": 2,
+  "line": [
+   "frozenset({3, 4})",
+   "frozenset({5, 6})",
+   "frozenset({1, 2})"
+  ],
+  "perp_size": 7,
+  "inter_size": 3,
+  "inter_is_line": true,
+  "D_size": 11,
+  "D_formula_2q2_q_1": 11,
+  "U_size": 4,
+  "W_size": 4,
+  "base_line_points_forced": 1,
+  "base_line_points_not_forced": 0,
+  "expected_forced_q_minus_1": 1,
+  "UW_edges": 8,
+  "UW_degU_set": [
+   2
+  ],
+  "UW_degW_set": [
+   2
+  ],
+  "UW_regular": true,
+  "UW_n_components": 2,
+  "UW_component_sizes": [
+   4,
+   4
+  ],
+  "UW_expected_q_components_of_2q": [
+   2,
+   4
+  ],
+  "UW_components_as_Kab": [
+   [
+    2,
+    2,
+    4,
+    true
+   ],
+   [
+    2,
+    2,
+    4,
+    true
+   ]
+  ],
+  "UW_all_components_Kqq": true,
+  "UW_is_disjoint_union_of_Kqq": true,
+  "UW_perfect_matching_exists": true,
+  "component_sizes": [
+   4,
+   4
+  ]
+ },
+ "tau_perp_x": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "n_candidates": 7,
+  "tau": 6,
+  "dual_bound": 6.0,
+  "gap": 0.0
+ },
+ "tau_perp_x_sol": [
+  "frozenset({3, 4})",
+  "frozenset({5, 6})",
+  "frozenset({4, 6})",
+  "frozenset({3, 5})",
+  "frozenset({4, 5})",
+  "frozenset({3, 6})"
+ ],
+ "tau_D": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "n_candidates": 11,
+  "tau": 5,
+  "dual_bound": 5.0,
+  "gap": 0.0
+ },
+ "tau_global": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "n_candidates": 15,
+  "tau": 5,
+  "dual_bound": 5.0,
+  "gap": 0.0,
+  "wall": 0.06307435035705566
+ },
+ "tau_global_sol": [
+  "frozenset({1, 5})",
+  "frozenset({2, 5})",
+  "frozenset({3, 5})",
+  "frozenset({4, 5})",
+  "frozenset({5, 6})"
+ ],
+ "all_pairs": {
+  "n_pairs": 45,
+  "tau_D_distribution": {
+   "5": 45
+  },
+  "wall": 3.1804280281066895
+ },
+ "all_pairs_samples": [
+  {
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "D_size": 11,
+   "tau_D": 5,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "D_size": 11,
+   "tau_D": 5,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "D_size": 11,
+   "tau_D": 5,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     4,
+     6
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "D_size": 11,
+   "tau_D": 5,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     4,
+     6
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "D_size": 11,
+   "tau_D": 5,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "D_size": 11,
+   "tau_D": 5,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "D_size": 11,
+   "tau_D": 5,
+   "status": 0
+  },
+  {
+   "pair": [
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "D_size": 11,
+   "tau_D": 5,
+   "status": 0
+  }
+ ]
+}

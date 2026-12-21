@@ -1,0 +1,363 @@
+{
+  "intersection": {
+    "7-8": 600,
+    "7-9": 490,
+    "7-41": 521,
+    "7-42": 412,
+    "7-43": 534,
+    "7-44": 501,
+    "8-9": 651,
+    "8-41": 546,
+    "8-42": 633,
+    "8-43": 354,
+    "8-44": 715,
+    "9-41": 423,
+    "9-42": 636,
+    "9-43": 385,
+    "9-44": 813,
+    "41-42": 558,
+    "41-43": 629,
+    "41-44": 427,
+    "42-43": 501,
+    "42-44": 643,
+    "43-44": 316
+  },
+  "same_LH_choice": {
+    "7-8": 597,
+    "7-9": 487,
+    "7-41": 518,
+    "7-42": 409,
+    "7-43": 531,
+    "7-44": 498,
+    "8-9": 648,
+    "8-41": 543,
+    "8-42": 630,
+    "8-43": 351,
+    "8-44": 712,
+    "9-41": 420,
+    "9-42": 633,
+    "9-43": 382,
+    "9-44": 810,
+    "41-42": 555,
+    "41-43": 626,
+    "41-44": 424,
+    "42-43": 498,
+    "42-44": 640,
+    "43-44": 313
+  },
+  "blocking_by_empty_point": {
+    "7": [
+      {
+        "pair": 946,
+        "point": 946,
+        "side": "L",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 946,
+        "point": 1261,
+        "side": "H",
+        "blocking_edges": 3
+      },
+      {
+        "pair": 1098,
+        "point": 1098,
+        "side": "L",
+        "blocking_edges": 5
+      },
+      {
+        "pair": 1098,
+        "point": 1109,
+        "side": "H",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1101,
+        "point": 1101,
+        "side": "L",
+        "blocking_edges": 5
+      },
+      {
+        "pair": 1101,
+        "point": 1106,
+        "side": "H",
+        "blocking_edges": 2
+      }
+    ],
+    "8": [
+      {
+        "pair": 1041,
+        "point": 1041,
+        "side": "L",
+        "blocking_edges": 9
+      },
+      {
+        "pair": 1041,
+        "point": 1166,
+        "side": "H",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1102,
+        "point": 1102,
+        "side": "L",
+        "blocking_edges": 3
+      },
+      {
+        "pair": 1102,
+        "point": 1105,
+        "side": "H",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1103,
+        "point": 1103,
+        "side": "L",
+        "blocking_edges": 10
+      },
+      {
+        "pair": 1103,
+        "point": 1104,
+        "side": "H",
+        "blocking_edges": 4
+      }
+    ],
+    "9": [
+      {
+        "pair": 1006,
+        "point": 1006,
+        "side": "L",
+        "blocking_edges": 7
+      },
+      {
+        "pair": 1006,
+        "point": 1201,
+        "side": "H",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1102,
+        "point": 1102,
+        "side": "L",
+        "blocking_edges": 5
+      },
+      {
+        "pair": 1102,
+        "point": 1105,
+        "side": "H",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1103,
+        "point": 1103,
+        "side": "L",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1103,
+        "point": 1104,
+        "side": "H",
+        "blocking_edges": 18
+      }
+    ],
+    "41": [
+      {
+        "pair": 305,
+        "point": 305,
+        "side": "L",
+        "blocking_edges": 8
+      },
+      {
+        "pair": 305,
+        "point": 1902,
+        "side": "H",
+        "blocking_edges": 9
+      },
+      {
+        "pair": 446,
+        "point": 446,
+        "side": "L",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 446,
+        "point": 1761,
+        "side": "H",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 683,
+        "point": 683,
+        "side": "L",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 683,
+        "point": 1524,
+        "side": "H",
+        "blocking_edges": 2
+      }
+    ],
+    "42": [
+      {
+        "pair": 816,
+        "point": 816,
+        "side": "L",
+        "blocking_edges": 2
+      },
+      {
+        "pair": 816,
+        "point": 1391,
+        "side": "H",
+        "blocking_edges": 6
+      },
+      {
+        "pair": 1056,
+        "point": 1056,
+        "side": "L",
+        "blocking_edges": 8
+      },
+      {
+        "pair": 1056,
+        "point": 1151,
+        "side": "H",
+        "blocking_edges": 11
+      },
+      {
+        "pair": 1073,
+        "point": 1073,
+        "side": "L",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1073,
+        "point": 1134,
+        "side": "H",
+        "blocking_edges": 73
+      }
+    ],
+    "43": [
+      {
+        "pair": 631,
+        "point": 631,
+        "side": "L",
+        "blocking_edges": 3
+      },
+      {
+        "pair": 631,
+        "point": 1576,
+        "side": "H",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1036,
+        "point": 1036,
+        "side": "L",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1036,
+        "point": 1171,
+        "side": "H",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1056,
+        "point": 1056,
+        "side": "L",
+        "blocking_edges": 10
+      },
+      {
+        "pair": 1056,
+        "point": 1151,
+        "side": "H",
+        "blocking_edges": 7
+      }
+    ],
+    "44": [
+      {
+        "pair": 211,
+        "point": 211,
+        "side": "L",
+        "blocking_edges": 8
+      },
+      {
+        "pair": 211,
+        "point": 1996,
+        "side": "H",
+        "blocking_edges": 6
+      },
+      {
+        "pair": 634,
+        "point": 634,
+        "side": "L",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 634,
+        "point": 1573,
+        "side": "H",
+        "blocking_edges": 2
+      },
+      {
+        "pair": 1056,
+        "point": 1056,
+        "side": "L",
+        "blocking_edges": 4
+      },
+      {
+        "pair": 1056,
+        "point": 1151,
+        "side": "H",
+        "blocking_edges": 15
+      }
+    ]
+  },
+  "summary": {
+    "n_pairs": 21,
+    "intersection": {
+      "mean": 537.5238095238095,
+      "median": 534,
+      "stdev": 122.52876010208459,
+      "min": 316,
+      "max": 813,
+      "min_pair": "43-44",
+      "max_pair": "9-44"
+    },
+    "same_LH_choice": {
+      "mean": 534.5238095238095,
+      "min": 313,
+      "max": 810,
+      "note": "same L/H label on pairs that are L/H in both witnesses"
+    },
+    "common_points_all_7": [
+      0,
+      14,
+      33,
+      112,
+      135,
+      544,
+      562,
+      717,
+      907
+    ],
+    "common_count": 9,
+    "never_used_count": 8,
+    "never_used_points": [
+      1300,
+      1490,
+      1645,
+      1663,
+      2072,
+      2095,
+      2174,
+      2193
+    ],
+    "union_size": 2199,
+    "null_reference": {
+      "expected_intersection_fixed_size": 550.2510194834617,
+      "expected_common_nonzero": 17.016811346989286,
+      "expected_never_used_nonzero": 17.45431853912517
+    }
+  }
+}

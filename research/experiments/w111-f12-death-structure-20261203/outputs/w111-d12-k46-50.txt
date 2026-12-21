@@ -1,0 +1,27 @@
+# w111 Theorem D12: dead12 <=> flag12 (p ≢ 1 (mod 8)) ∨ killer12 (NO collision — f=12 has no conflict primes);
+# pattern form (FULLY NAIVE, predicted exact): flag12 ∨ tw2(A4/A8/A16, depth 4) ∨ tw3(A3 ∨ A9 — block+slack, no 3|k) ∨ tw5(A5) ∨ tw7(A7) ∨ tw13(A13);
+# monotonicity dead3=>dead12 ∧ dead4=>dead12 (twelfth ⊆ cubes ∩ fourth); B12 rules verified brute-force per (cylinder, prime).
+
+k=46 npgl M=45540 patterns=72 dead12=68 (flag=24 killer:2sl=16,3blk=16,3sl=4,5blk=8,7blk=0,13blk=0) collapse-check=68
+k=46 gsplit M=91080 patterns=108 dead12=104 (flag=60 killer:2sl=16,3blk=16,3sl=4,5blk=8,7blk=0,13blk=0) collapse-check=104
+k=47 npgl M=97290 patterns=36 dead12=32 (flag=12 killer:2sl=0,3blk=8,3sl=4,5blk=8,7blk=0,13blk=0) collapse-check=32
+k=47 gsplit M=194580 patterns=72 dead12=68 (flag=24 killer:2sl=24,3blk=8,3sl=4,5blk=8,7blk=0,13blk=0) collapse-check=68
+k=48 npgl M=51888 patterns=48 dead12=44 (flag=36 killer:2sl=8,3blk=0,3sl=0,5blk=0,7blk=0,13blk=0) collapse-check=44
+k=48 gsplit M=103776 patterns=64 dead12=56 (flag=48 killer:2sl=8,3blk=0,3sl=0,5blk=0,7blk=0,13blk=0) collapse-check=56
+k=49 npgl M=110544 patterns=80 dead12=76 (flag=32 killer:2sl=14,3blk=24,3sl=0,5blk=0,7blk=6,13blk=0) collapse-check=76
+k=49 gsplit M=221088 patterns=100 dead12=92 (flag=40 killer:2sl=22,3blk=24,3sl=0,5blk=0,7blk=6,13blk=0) collapse-check=92
+k=50 npgl M=58800 patterns=120 dead12=116 (flag=48 killer:2sl=17,3blk=36,3sl=0,5blk=9,7blk=6,13blk=0) collapse-check=116
+k=50 gsplit M=117600 patterns=150 dead12=142 (flag=78 killer:2sl=13,3blk=36,3sl=0,5blk=9,7blk=6,13blk=0) collapse-check=142
+
+# realized patterns: 850 ; dead_12: 798 (forcing flag 402) ; alive_12: 52
+# D12 predicate (flag ∨ killer) vs truth: 850 OK, 0 VIOLATIONS
+# D12 pattern form (flag ∨ tw2 ∨ tw3(A3∨A9) ∨ tw5 ∨ tw7 ∨ tw13 — ALL PURE BITS) vs truth: 850 OK, 0 VIOLATIONS
+# tw => dead (W12): 790 OK, 0 VIOLATIONS
+# blocking rules (B12) vs brute force: 14708 OK, 0 VIOLATIONS
+# construction+verification non-forcing (succeeds <=> alive): 52 OK, 0 FAILURES ; dead via local failure: 0, via verification: 396
+# monotonicity dead3=>dead12: OK ; dead4=>dead12: OK
+# witnesses present: 798 OK, 0 VIOLATIONS ; killer structure: 396 OK, 0 FAIL ; B-type killers: 0 (predicted 0)
+# killer sources: 2-slack 138, 3-block 168, 3-slack 16, 5-block 50, 7-block 24, 13-block 0, multi 0
+# block/slack primes need no p|k: 3-term with 3∤k: 417 ; 5-block with 5∤k: 144 ; 7-block with 7∤k: 90 ; 13-block with 13∤k: 0
+# transfer (f3,f4,f12 dead?): AAA:52 AAD:6 ADD:660 DAD:22 DDD:110
+# witness distribution: [2]:72 [2,3]:68 [3]:56 F:[2,3]:56 [3,5]:38 F:[2]:36 [2,3,5]:34 F:[2,3,5]:34 F:[2,5]:30 F:[2,7]:26 F:[2,3,7]:26 [2,5]:22 [5]:22 [2,3,7]:22 [2,7]:22 F:[2,5,7]:13 F:[2,3,5,7]:13 F:[2,3,5,23]:12 F:[2,3,23]:12 F:[3]:12 [3,7]:12 F:[7]:12 [7]:12 F:[3,7]:12 F:[3,5]:12 F:[5]:12 F:[3,5,23]:8 F:[3,23]:8 F:[3,5,47]:8 F:[3,47]:8 F:[2,23]:6 F:[2,5,23]:6 F:[3,5,7]:6 F:[5,7]:6 [2,5,7]:5 [2,3,5,7]:5 F:[5,23]:4 F:[23]:4 F:[5,47]:4 F:[47]:4 F:[2,3,5,47]:4 F:[2,3,47]:4 [3,5,7]:3 [5,7]:3 F:[2,5,47]:2 F:[2,47]:2

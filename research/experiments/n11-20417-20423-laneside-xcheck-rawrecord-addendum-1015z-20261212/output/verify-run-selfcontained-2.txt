@@ -1,0 +1,40 @@
+# verify_20417_20423_laneside.py -- lane-side check vs pins
+# LANE20417=input/lane20417
+# LANE20423=input/lane20423
+# PARTNERS=/home/user/work/20417-20423-laneside/input/partners
+OK   20417 OB-a(r6849) gate done 2 6115460 15000000 == pin
+OK   20417 OB-a(r6849) gate battery 4/4 node-exact vs pin, key 1152921642045800448:66112, legal 86
+OK   20417 OB-a(r6849) gate pp1 raw record identical to partner r842 (wall_s excl)
+OK   20417 OB-a(r6849) third A/B pair-identical nodes 7010880 == third.done == pin
+OK   20417 OB-a(r6849) third.A raw record identical to partner r842 (id,wall_s excl)
+OK   20417 OB-b(r6851) gate done 2 4159179 15000000 == pin
+OK   20417 OB-b(r6851) gate battery 4/4 node-exact vs pin, key 1154047541952643072:66048, legal 92
+OK   20417 OB-b(r6851) gate pp1 raw record identical to partner r1995 (wall_s excl)
+OK   20417 OB-b(r6851) third A/B pair-identical nodes 4778031 == third.done == pin
+OK   20417 OB-b(r6851) third.A raw record identical to partner r1995 (id,wall_s excl)
+OK   20417 OB-c(r6869) gate done 2 4719242 15000000 == pin
+OK   20417 OB-c(r6869) gate battery 4/4 node-exact vs pin, key 1152921642046849024:66048, legal 98
+OK   20417 OB-c(r6869) gate pp1 raw record identical to partner r6723 (wall_s excl)
+OK   20417 OB-c(r6869) third A/B pair-identical nodes 5449443 == third.done == pin
+OK   20417 OB-c(r6869) third.A raw record identical to partner r6723 (id,wall_s excl)
+OK   20417 OB-d(r6876) gate done 2 5873953 15000000 == pin
+OK   20417 OB-d(r6876) gate battery 4/4 node-exact vs pin, key 1152921643119542272:66048, legal 100
+OK   20417 OB-d(r6876) gate pp1 raw record identical to partner r6838 (wall_s excl)
+OK   20417 OB-d(r6876) third A/B pair-identical nodes 6805505 == third.done == pin
+OK   20417 OB-d(r6876) third.A raw record identical to partner r6838 (id,wall_s excl)
+PEND 20417 OB-e(r6884) gate .done absent (row not landed yet)
+OK   20423 OB-a(r6907) gate done 2 5755092 15000000 == pin
+OK   20423 OB-a(r6907) gate battery 4/4 node-exact vs pin, key 1155454779414020096:131072, legal 90
+OK   20423 OB-a(r6907) gate pp1 raw record identical to partner r835 (wall_s excl)
+OK   20423 OB-a(r6907) third A/B pair-identical nodes 6623275 == third.done == pin
+OK   20423 OB-a(r6907) third.A raw record identical to partner r835 (id,wall_s excl)
+OK   20423 OB-b(r6909) gate done 2 5181462 15000000 == pin
+OK   20423 OB-b(r6909) gate battery 4/4 node-exact vs pin, key 1155173304437309440:131328, legal 94
+OK   20423 OB-b(r6909) gate pp1 raw record identical to partner r1994 (wall_s excl)
+OK   20423 OB-b(r6909) third A/B pair-identical nodes 5984537 == third.done == pin
+OK   20423 OB-b(r6909) third.A raw record identical to partner r1994 (id,wall_s excl)
+PEND 20423 OB-c(r6927) gate .done absent (row not landed yet)
+PEND 20423 OB-d(r6936) gate .done absent (row not landed yet)
+PEND 20423 OB-e(r6942) gate .done absent (row not landed yet)
+PEND MUTUAL r6896(20417) / MUTUAL r6951(20423) neither side landed yet (no pin exists yet)
+FINAL2041723LANESIDE_OK=30 BAD=0 PENDING=5

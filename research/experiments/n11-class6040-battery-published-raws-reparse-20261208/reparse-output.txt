@@ -1,0 +1,10 @@
+gate_replay_lines=276 (220 + 14 escalations x4)
+rows=55 win=33 loss=21 indef=1 indef_rows=[1764]
+gate_30M_escalations=[1727, 1733, 1739, 1743, 1745, 1760, 1763, 1764, 1769, 1770, 1771, 1773, 1774, 1777]
+two_impl_measured=54 agree=54
+k18cal_gate=OK k18cal_third=OK
+csv_row_mismatches=0 verify_report=OK
+win_rows=[1726, 1727, 1728, 1731, 1732, 1733, 1734, 1735, 1739, 1740, 1742, 1743, 1745, 1747, 1748, 1749, 1750, 1751, 1752, 1753, 1754, 1755, 1757, 1759, 1760, 1763, 1765, 1766, 1768, 1769, 1771, 1774, 1775]
+loss_rows=[1729, 1730, 1736, 1737, 1738, 1741, 1744, 1746, 1756, 1758, 1761, 1762, 1767, 1770, 1772, 1773, 1776, 1777, 1778, 1779, 1780]
+CLAIMS: {'pins_8of8': True, 'queue_rows': True, 'gate_lines_220_plus_esc': True, 'win_33': True, 'loss_21': True, 'indef_1_r1764': True, 'gate_esc_14': True, 'third_esc_21': True, 'two_impl_54_agree_54': True, 'k18_gate': True, 'k18_third': True, 'no_csv_mismatch': True, 'verify_report_claims': True}
+ALL CHECKS PASS

@@ -1,0 +1,9 @@
+V1 labeled exact-invariance under all generators: checked 12348 sets x 57 gens, failures=0 (FULL)
+V4 kernel words K0/K2: OK
+V4 BFS in SL2: found 12/12 target blocks (word len <= 6)
+V4 diag/swap family action forms: checked 12 targets, all OK: true
+V4 ALL: PASS
+V3 |G0|=115248 (expect q^4(q^2-1)=115248) det!=1 count=0 A-blocks=336 (|SL2|=336) A-block map surjective: true
+V3 kernel(A=I) size=343 distinct (a0,a2)=49 (expect q^2=49) uniform mult (center q): true
+V3 pair-stab blocks: diag=5 (q-1 each q^3: true) swap=6 (q-1 each q^3: true) other=0
+DONE w65b q=7

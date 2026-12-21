@@ -1,0 +1,11 @@
+== 4-row (2,2,2,2) per-U scan v2 (W=10) ==
+configs: 9150625, active: 605855, coverable: 605855, deep(minK>=5): 0, classes: 116869, elapsed: 218.3s
+precomputed: 2111 atoms=2948, 1111 atoms=222 (collinear excluded: 41)
+xcheck: 9178 configs verified independently, 0 failures
+deep classes (coverable, minK>=5, inactive): 0
+classes by span: {1: 1, 2: 36, 3: 467, 4: 1947, 5: 4332, 6: 8474, 7: 13737, 8: 21461, 9: 32767, 10: 33647}
+classes by equal-sum-pairs: {0: 35152, 1: 50238, 2: 23625, 3: 6604, 6: 1250}
+classes by minK: {2: 39685, 3: 76967, 4: 217}
+distinct perU3 vectors: 178
+classes by atom types (C,2111,1111): 129 distinct
+dumped 116869 classes to classes_v2_w10.json

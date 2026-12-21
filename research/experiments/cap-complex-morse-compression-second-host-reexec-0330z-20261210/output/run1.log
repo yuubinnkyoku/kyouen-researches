@@ -1,0 +1,22 @@
+  boundary sweep 0.0s
+  boundary sweep 0.0s
+doily     done in 0s
+  boundary sweep 0.0s
+  boundary sweep 0.0s
+GQ(2,4)   done in 1s
+  boundary sweep 0.5s
+  boundary sweep 0.5s
+W(3,3)    done in 10s
+  boundary sweep 1.6s
+  boundary sweep 0.9s
+H(3,4)    done in 34s
+sha256 d2dc4909fd45c93e83d8fd4183ba160629323c34ee704fcdb71cfadfa62058ac
+doily     delta faces=191     cells=11    crit=[1, 0, 10, 0, 0] betti=[1, 0, 10, 0, 0]
+doily     M     faces=171     cells=11    crit=[1, 10, 0, 0, 0] betti=[1, 10, 0, 0, 0]
+GQ(2,4)   delta faces=2763    cells=55    crit=[1, 2, 12, 12, 28, 0] betti=[1, 0, 0, 0, 26, 0]
+GQ(2,4)   M     faces=2547    cells=205   crit=[1, 1, 7, 196, 0, 0] betti=[1, 0, 0, 190, 0, 0]
+W(3,3)    delta faces=40054   cells=1216  crit=[1, 0, 43, 297, 405, 354, 116] betti=[1, 0, 0, 89, 1, 0, 1]
+W(3,3)    M     faces=39964   cells=1132  crit=[1, 0, 48, 205, 396, 359, 123] betti=[1, 0, 1, 0, 1, 0, 1]
+H(3,4)    delta faces=102125  cells=13383 crit=[1, 31, 422, 2334, 5310, 4144, 1141, 0, 0] betti=[1, 0, 0, 0, 387, 24, 1, 0, 0]
+H(3,4)    M     faces=71885   cells=5993  crit=[1, 31, 474, 3281, 1527, 582, 97, 0, 0] betti=[1, 0, 0, 1796, 0, 0, 0, 0, 0]
+wrote /home/user/work/cap66stage/research/experiments/cap-complex-morse-compression-20261210/output/morse-complex.json

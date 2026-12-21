@@ -1,0 +1,43 @@
+[0] input integrity: 13/13 git blob sha1 checks exact at current HEAD;
+    113th kit-5 script/output md5 and 112th kit-6 output md5 machine-checked
+[1] unchanged re-execution x2 of the 113th kit-5 script: both byte-identical
+    to the published output (md5 7c84886774b0b72a1042b63c6971cd2b, exit 0 both times)
+[2] tenth structural variant (regex-tokenized parsing, raw-moment OLS,
+    adjugate-inverse leverage LOO, midpoint-margin band test): full fit 1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192
+    112th kit-6 published output regex-parsed: fit lines, all 4 cross-class rows
+    field-by-field, the 4/4 summary (worst 0.0109 = 57% of envelope_h), the r574
+    above-cap note, the 4 full-fit reference bands and the r580 checkpoint line
+    all match under exact print-convention string equality
+[3] 113th kit-5 published output regex-parsed: fit line, pool/extrapolation map
+    (r574 position 1.139, the only extrapolation), Theil-Sen layer (253 slopes, 1.1272 -0.01686, worst 0.0117 = 61%)
+    and envelope_h jackknife (env range [0.0143, 0.0203], flips 0/23) all match
+[4] new layers: (a) transfer-anchored refit (23 history + the 3 in-pool cross-class rows = 26 pairs):
+    OLS 1.1375 -0.01751 env 0.0193; r574 re-scored out-of-sample: pred 15617269, band [15260568, 15973971], gate 15412011 -> INSIDE (|rel| 0.0111 = 58% of the anchored envelope) - the extrapolation verdict does not depend on excluding same-class rows from the fit
+    (b) critical-envelope margin: the per-row rule holds down to 0.57x envelope_h on r574 (worst |rel| = 57%), 0.09x on r582, 0.07x on r585, 0.00x on r580; at 0.5x envelope_h the rule already catches 1/4 rows - the cross-class band is not vacuous
+    (c) weighted-OLS history refit (weights 1/third, variance-stabilizing): 1.1452 -0.01802; 4/4 INSIDE, worst |rel| 0.0102 = 53% of envelope_h - the transfer verdicts do not depend on the unweighted least-squares estimator
+[5] negative controls A/B/C re-fired under the tenth variant; new published-text
+    controls D (112th r574 IN->OUT) and E (112th worst residual 0.0109->0.0119)
+    both detected by the string-equality reverifier
+
+FAILURES: 0
+
+Second-host verification of the 113th kit 5 stands: unchanged re-execution
+byte-identical, every published number in both layers reproduced by a tenth
+structural variant (regex-tokenized parsing, raw-moment OLS, adjugate-inverse
+leverage LOO) under exact print-convention string equality, and three new
+robustness layers (transfer-anchored refit, critical-envelope margin, weighted-
+OLS estimator) leave the cross-class 4/4 transfer verdict intact - including
+r574, the only pure out-of-pool prediction target, which stays INSIDE under
+every estimator, every history deletion, and the anchored refit.
+
+Cross-class TRANSFER validation of the per-row rule on published bytes only;
+no measurement was made and no verdict is consumed. Four rows is a small
+sample; r574 is a single above-cap-third test point; the rules' misfire
+probability on the battery is not bounded by this kit.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.

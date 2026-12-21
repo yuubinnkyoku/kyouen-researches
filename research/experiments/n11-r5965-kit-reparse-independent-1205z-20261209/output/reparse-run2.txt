@@ -1,0 +1,13 @@
+P1 OK: 13 kit files git-blob-verified byte-exact against this session's GitHub fetch (incl. verify-output run1==run2 blob 754ae70d: 2-run byte-identical claim confirmed at blob level)
+P2 OK: 8 kit copies byte-identical to knowledge-mount battery originals
+P3 OK: third A/B node-identical WIN(1) @30,369,928 @60M (visited 14,962,831, clean, walls 258.39/408.70), re-derived from mount raws (vs gate ratio 1.207)
+P4 OK: third_impl.js full sha256 == fleet pin 08ea958f... (no host_bin in this battery: gate already decided in-lane, third-only escalation)
+P5 OK: key 1152921504606847008:68736253954 appears exactly once in the 63,758-row pinned worklist (no dupkey partner)
+P5 OK: r5965 worklist row facts (s5_index 483952, key/legal/serving_class 14170) re-derived
+P6 OK: in-lane escalation re-derived: gate 4/4 INDET @15M -> 4/4 node-exact WIN(1) @25,162,746 @30M (all 8 pp files), third A runlimit:cap at both caps (7,396,857 / 14,762,384 visited), lane .done 1 25162746 30000000 + third .done indef -- two-impl-open at 30M confirmed
+P7 OK: battery log: one generation pid 1663, deadline 1796834700, engine pin in START line, ordered START 11:44:24 -> A done 11:48:46 -> B done 11:55:36 -> ALL_COMPLETE 11:55:39
+ERRATUM-1 (disclosed, cosmetic): README.md and kit verifier V6 message print 'pid 1661'; primary log START line says pid=1663. The kit verifier never parses the pid (hardcoded string in verify-r5965-60m.py line 184), so no check was bypassed; verdict chain unaffected. Third-party finding by this re-parse.
+P8 OK: prereg blob-verified (d46b1b96), all pins present (engine, worklist, key/legal, measured gate/third state, 60M cap, WIN(1) pair-identical prediction, no-consume + UNKNOWN); GitHub commit date 2026-12-09T11:44:21Z < BATTERY_START 11:44:24Z (prereg BEFORE launch, 3s margin); prediction held exactly (WIN(1) @30,369,928 A/B node-identical); verify script 60021c5c 2026-12-09T11:45:21Z published before completion 11:55:39Z
+P9 OK: cross-consistency: key/legal agree across input csv / worklist / gate pp raws / third raws / battery log; all 10 MANIFEST sha256 pins independently re-verified; A/B stderr sidecars benign (UNDICI env-proxy warning only)
+P10 OK: driver script: THIRD60M_R5965 banner, CAP=60000000, resume/skip + deadline guards present, no-nice per 1-core cgroup erratum b5f22cac
+REPARSE_R5965_OK=11 REPARSE_R5965_BAD=0

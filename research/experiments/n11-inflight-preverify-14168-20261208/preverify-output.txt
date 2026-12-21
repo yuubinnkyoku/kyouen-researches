@@ -1,0 +1,33 @@
+PASS P1.bin-pin 36542394... fleet
+PASS P1.third-pin 08ea958f... fleet
+PASS P1.worklist-pin 202992f5... fleet
+PASS P1.k18-pin 40a6aa78... fleet
+PASS P2.facts-rows 58 rows 5854..5911
+PASS P2.facts-vs-worklist 58/58 key+legal+serving_class match
+PASS P2.input-csv-vs-facts 58/58 field-exact
+PASS P3.gate-node-exact 25 rows re-derived, 0 in-flight/partial
+PASS P4.third-pairs 25/25 A/B node-identical @resolving cap, 0 third-INDET, 0 third-pending (in flight, disclosed)
+PASS P5.done-markers 25 rows consistent + 0 third-INDET markers
+PASS P6.k18cal gate 88,0,15000000,2,2794769 x2 + third 2 @3,206,199/1,825,665 (files=['k18cal.gate.ok', 'k18cal.pp1.err', 'k18cal.pp1.out', 'k18cal.pp2.err', 'k18cal.pp2.out', 'k18cal.third.txt'])
+PASS P7.dupkey-intra 0 intra
+PASS P7.dupkey-cross-backward vs rows 1..5853: {5889: [(593, 13758)], 5896: [(646, 14103)], 5871: [(1275, 12857)], 5911: [(2777, 14171)], 5902: [(5786, 14161)], 5906: [(5850, 14165)]}
+PASS P7.dupkey-forward forward partners={5910: [(5967, 14170)]}
+PASS P7b.anchor-r5871-eq-r1275 gate (15000000, 1, 7055066) vs r1275 1@7055066, third (15000000, 1, 8238527) vs r1275 1@8238527 (node-exact; dup group CLOSED, NOT in the 53ee3905 claim list)
+PASS P7b.obligation-r5889-eq-r593 r5889 pending here; when measured its gate MUST be LOSS(2) @2,504,702 @15M node-exact vs r593 (class-13758 anchor)
+PASS P7b.obligation-r5896-eq-r646 r5896 pending here; when measured its gate MUST be LOSS(2) @3,168,656 @15M node-exact vs r646 (class-14103 anchor)
+INFO aggregate measured=25 win=5 loss=20 indef=0 two_impl=25
+INFO win_rows=[5856, 5858, 5861, 5871, 5874]
+INFO loss_rows=[5854, 5855, 5857, 5859, 5860, 5862, 5863, 5864, 5865, 5866, 5867, 5868, 5869, 5870, 5872, 5873, 5875, 5876, 5877, 5878]
+INFO indef_rows=[]
+INFO third_indet_rows=[]
+INFO third_pending_rows=[] (gate done, third in flight at snapshot, disclosed)
+INFO inflight_rows=[]
+INFO pending_rows=[5879, 5880, 5881, 5882, 5883, 5884, 5885, 5886, 5887, 5888, 5889, 5890, 5891, 5892, 5893, 5894, 5895, 5896, 5897, 5898, 5899, 5900, 5901, 5902, 5903, 5904, 5905, 5906, 5907, 5908, 5909, 5910, 5911]
+INFO cap_asymmetry_rows=[5865] (verdict-only cross-cap comparison per the ledger-v2 pair rule)
+INFO backward_unmeasured_partners: r5902=r5786 (14161 lane, running), r5906=r5850 (14165 lane, running), r5911=r2777 (14171 lane, running); forward r5910=r5967 (14170 lane, running). Whichever side measures first sets the node pin.
+INFO snapshot_races=[('/home/user/knowledge/kyouen-research/_n11-177th-class14168-lane/output/r5879.15000000.pp1.out', 'pass-in-progress')] (disclosed, excluded)
+PASS P8.lane-log 11 generations, 174 SKIP, last: 23:14:31 START r5879 key=1152921504611041312:67108866 legal=
+PASS P8.err-files 119 .err files, all 0 bytes
+
+PREVERIFY_BAD=0
+Epistemic state: 11x11 empty board UNKNOWN; all closure classes (incl. 14168) UNKNOWN; verdicts NOT consumed; rows adoption-pending scratch; WIN/LOSS adjudication chain-owner only; in-flight rows disclosed, not verdict-claimed.

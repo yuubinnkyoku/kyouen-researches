@@ -1,0 +1,56 @@
+{
+ "finding": "addendum 11 FINDING C9-class #12: idx 184 README.md row pin 7e9f657213450b303fd5b69460cbcec7fbc90ac15750f92701f51b9014d74607, origin unidentified",
+ "resolution": "REFERENT IDENTIFIED: sha256(README.md at commit b8a2e027570756d04ac19b12f2980420494bdeb0, 2026-12-06T19:45:07Z, dimcirc round7b [3/4]) == 7e9f657213450b303fd5b69460cbcec7fbc90ac15750f92701f51b9014d74607 (30552 chars). The pin was CORRECT for the round7b README; the README then changed 4 times (b7970ef6 20:02:51Z, f8b891cb 22:02:20Z, 8ed2c429 22:31:42Z, 7f9bd299 00:22:06Z) while the nested manifest was published at f8b891cb 22:02:20Z. Classification: stale-at-generation pin (correct at generation ~round7b, stale at publication), plus wrapper-pollution of the manifest line (RUNNER-EDGE-2, addendum 11).",
+ "method": "all hashes below re-measured in this session: get_file_contents(README.md, sha=<full commit>) + pure-JS sha256 (sha256-inc.js, FIPS-validated) on the fetched text; byte-exactness of the fetch pipeline independently validated (pipeline-byteexact-cat_2_7_7.json)",
+ "probes": [
+  {
+   "at": "current main (== 7f9bd299, no later README commits)",
+   "sha256": "4932112657d57a2a25e958dde01f1ea0262e9acd1418782992eec29521e44eb6",
+   "len": 38961,
+   "match": false
+  },
+  {
+   "at": "7f9bd29999ed5e5da0f6be48b680643bd673100c (2026-12-07T00:22:06Z, round9 README)",
+   "sha256": "4932112657d57a2a25e958dde01f1ea0262e9acd1418782992eec29521e44eb6",
+   "len": 38961,
+   "match": false
+  },
+  {
+   "at": "8ed2c4298e825337ad81a1e3f62162c1ff655970 (2026-12-06T22:31:42Z, round8 follow-up)",
+   "sha256": "61455864a8d35343c19ade5c76bbc7ed35c224c8228fbc0169bebe25ff3aac70",
+   "len": 35818,
+   "match": false
+  },
+  {
+   "at": "f8b891cb8cd2f5f37ce935ce8ae77817c704e9bb (2026-12-06T22:02:20Z, round8 final, nested-manifest publish commit)",
+   "sha256": "c8abf72d1de236c8c478f46b06d303320c0935a3e95bdc499149cf1fc7d48aef",
+   "len": 35714,
+   "match": false
+  },
+  {
+   "at": "b7970ef6379989139bd34d4bdf07ef05a7cdc947 (2026-12-06T20:02:51Z, round7b erratum)",
+   "sha256": "07bbb21da3c7c70b758f274163f2ab53de896ae1f774ee8091a3dbffbc574b7e",
+   "len": 31837,
+   "match": false
+  },
+  {
+   "at": "b8a2e027570756d04ac19b12f2980420494bdeb0 (2026-12-06T19:45:07Z, round7b [3/4])",
+   "sha256": "7e9f657213450b303fd5b69460cbcec7fbc90ac15750f92701f51b9014d74607",
+   "len": 30552,
+   "match": true
+  },
+  {
+   "at": "a3296c2bb2296da4853d205476c2349883842fff (2026-12-06T19:17:24Z, round7 erratum)",
+   "sha256": "477afcbbc4c2836576d9c661e72eba691bb75185acdbcf5a7eef8895810d8e5e",
+   "len": 27909,
+   "match": false
+  },
+  {
+   "at": "4f5efdacbfbb17941a123b572b0534108556e0e7 (2026-12-06T13:07:32Z, lane opening)",
+   "sha256": "b3aac324a44a2ee1d0623d70f13a9f39b5ad89d3a0adb810a66be4215b22a703",
+   "len": 8677,
+   "match": false
+  }
+ ],
+ "ownerAction": "repin the README row to the current README sha256 4932112657d57a2a25e958dde01f1ea0262e9acd1418782992eec29521e44eb6 (or regenerate the nested manifest); the line is additionally wrapper-polluted (strip the banner text, RUNNER-EDGE-2)"
+}

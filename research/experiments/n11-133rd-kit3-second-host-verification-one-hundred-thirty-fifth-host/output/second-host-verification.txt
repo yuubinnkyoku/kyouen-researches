@@ -1,0 +1,55 @@
+[0] input integrity: the 133rd kit 3's nine published files
+    are git-blob-sha1-exact at the repo root (9/9 pins) and its
+    MANIFEST-sha256 values recount (8/8); its embedded
+    K2_PUB_SHA256 (5) and K4_PUB_SHA256 (5) recount against the
+    fetched published files (loaded as a module, no
+    transcription); the 164 pins embedded in the 124th kit 2
+    script and the 23 pins embedded in the 124th kit 4 script
+    (extracted with the same regex the 133rd verifier uses)
+    re-check blob-exact against this host's independently
+    rebuilt mirror (164/164 and 23/23 - the second-host mirror
+    re-check); the published md5/line claims recount exactly
+    (133rd kit 3 output 607dcb6c... 12 lines; 124th kit 2
+    output 3c5f146a... 41 lines; 124th kit 4 output
+    12939827... 48 lines)
+[1] unchanged re-execution recount: this host re-executed the
+    published 133rd kit 3 verifier UNCHANGED twice (~3.4 s per
+    run on this host; both rc=0) against the independently
+    rebuilt mirror, and both captures are byte-identical to
+    its published output and to each other; the 133rd kit 3
+    verifier thereby has four byte-identical executions
+    across two hosts. Disclosed: the k2/k4 run captures the
+    verifier audits are the 133rd host's published captures;
+    the heavy 124th kit 2 script (~6 min per run) was NOT
+    re-executed on this host (it already has six byte-identical
+    executions across three hosts via the 125th kit 2 and
+    126th kit 4 kits)
+[2] prose-vs-data: the 133rd kit 3's published prose claims
+    recount from its published bytes (the 164/164 and 23/23
+    pin re-check sentence; the FAILURES: 0 (all four runs)
+    sentence; the four-byte-identical-executions sentence;
+    the k2/k4 output md5 claims; the MANIFEST
+    self-description)
+[3] negative controls: a tampered published-file pin, a
+    tampered capture byte, a tampered MANIFEST sha256 constant
+    and a tampered embedded pin are all detected; no-op
+    replace guards
+
+FAILURES: 0
+
+Second-host verification of the 133rd kit 3 stands: published
+bytes blob-exact at the current HEAD (9/9 pins, 8/8 manifest,
+5+5 embedded sha256 recounts), the 164+23-pin mirror re-check
+recounted on an independently rebuilt mirror (164/164 and
+23/23), its verifier re-executed byte-identically twice on
+this host (four byte-identical executions across two hosts),
+every published prose claim recounted, and all negative
+controls fire.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made on this
+host.

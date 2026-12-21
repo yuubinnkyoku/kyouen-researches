@@ -1,0 +1,59 @@
+s50-prescan determinism record (fast lane s11, 2026-12-20 1710z session)
+======================================================================
+
+Execution mode: SPOTSLICE/MERGE (identical to K2730/K2735/K2739 kits).
+prescan50.js supports SPOTSLICE=a:b (1-based spot slice), SPOTJSONL=<path>
+(append-only per-spot JSONL), MERGE=1 (publish path: merge JSONL into the
+final window JSON). Two full independent runs over all 83 spots:
+
+  run-1: SPOTSLICE=1:21 + 22:42 per window, both windows in parallel
+         (epminus 42 spots, epplus 41 spots), started 17:22:07Z
+  run-2: identical composition, started after run-1 (17:37-17:52Z)
+  MERGE: runall50.sh merges each run's JSONL into
+         outputs/prescan50-run1.json / outputs/prescan50-run2.json;
+         outputs/prescan50.json is the published run-1 MERGE output.
+  runall50.log: START 17:22:07Z / RUN1-DONE 17:37:03Z / RUN2-DONE 17:52:06Z
+                / MERGE-DONE 17:52:06Z / ALL-DONE 17:58:14Z
+                (ALL-DONE includes xcheck50 + singleprobe drivers)
+
+Determinism results (all recomputed at publication time, 2026-12-20):
+
+1. Per-spot JSONL, run-1 vs run-2, with every "elapsedMs":<n> normalized to
+   "elapsedMs":0 (the only nondeterministic field):
+     epminus (42 lines each): byte-identical
+       sha256 94b3b4850d6724d34491476069fa83caa927dcca1367078de0a4846b43383164
+     epplus  (41 lines each): byte-identical
+       sha256 3063e5a4b528a848e04974a390e6a31bac3acba0c00f3f95c823fb43bcb866e8
+2. Merged outputs (697648 bytes each), same normalization:
+     run1 == run2 == published outputs/prescan50.json (byte-identical)
+     sha256 (elapsedMs-normalized) of the published merge:
+       06439c2d55a4779a235375a1a9e2ce16230b4740efff76785126367351320227
+3. Alternative normalization (JSON parse, drop elapsedMs, sort keys,
+   stable stringify): run1 == run2 == published merge, sha256
+       2e8fa4322ab7f4c605c72ab8ff61b1610ebdca0df251b22de38433d47056c850
+4. Raw-file sha256 (elapsedMs NOT stripped - run1/run2 differ only there):
+     outputs/prescan50.json        528924d55e3914ddfa85643475e46411fa0dec15ed5d8ea676b31480de68291e
+     outputs/prescan50-run1.json   528924d55e3914ddfa85643475e46411fa0dec15ed5d8ea676b31480de68291e
+     outputs/prescan50-run2.json  ad113a78433f2fc0a329e8ebd4fca06b0e8f90cc527f6188aaba8ec16c3f8a8f
+   (run-1 and the published merge are byte-identical raw as well, because
+   the published file IS the run-1 merge output.)
+
+Execution-environment reset disclosure (17:20Z):
+  The sandbox execution environment was reset at ~17:20Z while run-1 was at
+  spot 40/42 (epminus); the working directory /home/user/s50 was destroyed.
+  Recovery procedure (all before the published runs above):
+    - prescan48.js / model.js / singleprobe.js re-fetched from the
+      published K2739 kit with sha256 verification:
+        prescan48.js 9afa9140b774b378a6b3f8f9cec22d4c986c9c2e18301bf239587b3bdcf9546d
+        model.js     56eaf81da9aa30e626ab2e6f46ba89e84e3ca93ee1cbe823f874f21688d2f33a
+        singleprobe.js 921fa6d2dbc0f449acdfe3e23497061613bc42bc3484a4eaf46af9ae184cd2dc
+      (all three match the K2739 kit blob SHAs byte-exactly)
+    - adapt50.js rewritten from context (including the window-parameter
+      correction ep- (cot(pi/96), cot(pi/97)) / ep+ (cot(pi/95), cot(pi/96))
+      recorded in the claim at 1716Z, before any k=25 computation started)
+    - prescan50.js regenerated via adapt50.js; output verified identical to
+      the pre-reset generation (byte-exact), including spot 337/11 whose
+      pre-reset computed values were re-confirmed identical post-reset.
+  The published run-1/run-2 above were both executed AFTER the reset, from
+  the regenerated, verified prescan50.js. No pre-reset output is used in any
+  published result.

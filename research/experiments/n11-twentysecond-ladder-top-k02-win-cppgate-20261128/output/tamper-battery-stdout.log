@@ -1,0 +1,6 @@
+T1: rc=1 out=SUMMARY-FAIL expected~['G2 expected mismatch k02'] -> FAIL-CLOSED OK
+T2: rc=1 out=SUMMARY-FAIL expected~['G2 pair mismatch k02'] -> FAIL-CLOSED OK
+T3: rc=1 out=SUMMARY-FAIL expected~['G0 input pin mismatch k02'] -> FAIL-CLOSED OK
+T4: rc=1 out=SUMMARY-FAIL expected~['G1 no GATE-PASS line for k02'] -> FAIL-CLOSED OK
+CLEAN: rc=0 SUMMARY-PASS {"k02": "90,15000000,1,9765071", "anchor-at2m": "98,2000000,0,2000000", "anchor-aj001": "84,30000000,2,5156075", "anchor-af039": "89,30000000,2,19234232"} summary sha stable b6895446 -> RE-PASS OK
+ALL: 4/4 FAIL-CLOSED + CLEAN CONTROL

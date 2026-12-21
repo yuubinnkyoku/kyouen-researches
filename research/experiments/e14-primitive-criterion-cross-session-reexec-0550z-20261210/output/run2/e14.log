@@ -1,0 +1,118 @@
+=== S0: input pins ===
+branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+e10.log sha256=b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8 [PIN OK]
+e3_analysis.log sha256=92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+e3_search-1.log sha256=f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+e3_search-2.log sha256=e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+e3_search-3.log sha256=e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+e3_search-4.log sha256=afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+e3_search-5.log sha256=d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+candidates: 95
+e10.log parsed: S8 rows=95 S14 deltas=44 S14 bounds=44
+points parsed: 412 (main=180 flip=180 both=48 neither=4 beyond=4)
+=== S2: prime classification + closed forms (bound product) ===
+=== S3: full class enumeration + type/hard classification (vs e10 S8) ===
+=== S4: core lock DEAD3 + bound sharpening ===
+bound match vs e10 S8: 95/95; DEAD 95/95; MIXED 95/95; hardF 95/95; hardFprime 95/95; hardFpp 95/95
+total classes enumerated: 117170 (e10: 117170); DEAD=37974 MIXED=44254 hardF=16646 hardFprime=26422 hardFpp=39390 (e10: 39390)
+DEAD2 (j2=t all types): 6054 (e10: 6054); DEAD2 in hardFpp: 1458 (e10: 1458)
+product structure check (lockOK = total*surv/heavy): 60/60
+--- DEAD3 (core lock) per heavy branch ---
+branches with heavy core: 20
+  pos(37,1) heavy=[5^2] hardFpp=72 D2=0 D3=60 bound 72 -> 12
+  neg(101,52) heavy=[5^2] hardFpp=108 D2=0 D3=90 bound 108 -> 18
+  pos(554,109) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(577,145) heavy=[17^2] hardFpp=1296 D2=0 D3=1224 bound 1296 -> 72
+  pos(5473,1) heavy=[5^2] hardFpp=1716 D2=36 D3=1430 bound 1680 -> 280
+  pos(1109,857) heavy=[5^2] hardFpp=564 D2=36 D3=470 bound 528 -> 88
+  pos(1465,2) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(53954,5017) heavy=[2^2(2),5^2] hardFpp=36 D2=0 D3=32 bound 36 -> 4
+  pos(1018,101) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(21865,3074) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(2957,10) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(252601,127513) heavy=[5^2] hardFpp=360 D2=72 D3=300 bound 288 -> 48
+  pos(9962,6997) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  neg(17305348,12046613) heavy=[41^2] hardFpp=4788 D2=0 D3=4674 bound 4788 -> 114
+  neg(244,197) heavy=[5^2] hardFpp=216 D2=0 D3=180 bound 216 -> 36
+  pos(301729,60817) heavy=[5^2] hardFpp=5604 D2=228 D3=4670 bound 5376 -> 896
+  pos(121138,35369) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(8875105,825266) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+  pos(8753,850) heavy=[2^2(2)] hardFpp=6 D2=0 D3=2 bound 6 -> 4
+  pos(46705,24578) heavy=[2^2(2)] hardFpp=36 D2=0 D3=12 bound 36 -> 24
+Delta3 total (hardFpp & lock-violating): 13190
+global neither bound: 37932 -> 24742 (D2 bound minus D3; overlap with DEAD2 excluded in per-branch boundD3)
+global neither bound (exact, per-branch boundD3 sum): 25052
+live classes: 73142 -> 45692 (non-DEAD, j2!=t, lock-OK)
+=== S5: point-level verification (412 points) ===
+points: 412/412 processed; z^2==D mod M: 412; core-lock violations: 0 (expect 0)
+neither->MIXED: 4/4 (all neither pts must be MIXED)
+realizedHardFpp (hardFpp classes confirmed neither) match vs e10 S8: 95/95
+cross-tab cls x type (hardF/hardFprime/hardFpp = MIXED with all-E-hard / each-side-E-hard / each-side-cap-hard):
+  flip: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  main: PURE=132 MIXED=48 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  both: PURE=48 MIXED=0 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+  neither: PURE=0 MIXED=4 DEAD=0 hardF=4 hardFprime=4 hardFpp=4
+=== S5b: representative census points (e2 census, all main-valid) ===
+rep points: 95/95; lock violations 0; j2=t 0 (expect 0)
+rep cross-tab: PURE=71 MIXED=24 DEAD=0 hardF=0 hardFprime=0 hardFpp=0
+hardFpp classes confirmed realized (main/flip/both window+rep pts): 0 on 0 branches
+realized MIXED points by cls: [["flip",48],["main",48]]
+note: realized MIXED pts (window main/flip) = 96; both-MIXED = 0; rep-MIXED = 24; all avoid hardF/hardFprime/hardFpp (soft-forcing connection: realized 2-unit pts sit at j2=t-1)
+=== S6: E11 summary ===
+inputs: 8 files, all sha256 PIN OK
+census reproduction: bound/DEAD/MIXED/hardF/hardFprime/hardFpp 95/95 each; classes 117170; hardFpp 39390; DEAD2 1458
+core lock (DEAD3): heavy-core branches 20; Delta3 = 13190 hardFpp classes unrealizable
+neither-orbit bound: 37932 -> 25052 (Delta 12880)
+neither-orbit bound (DEAD4: minus window-confirmed realized hardFpp): 25052 (confirmed realized 0 on 0 branches)
+live-class bound: 73142 -> 45692
+point-level: 412 points, core lock holds on all realized points (violations 0)
+E11_TOTAL_BAD=0
+=== S7 (E13): constructive points + independent CF principal machine ===
+e12.log sha256=f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d [PIN OK]
+e12.log parsed: branch rows=57, known-point details=10
+=== S14 (E14): exact primitive-hit judgment (form-principal <=> primitive hit exists) ===
+--- S14a: exact judgment, all in-scope classes (machine columns vs pinned e12.log) ---
+in-scope classes=36920 live=12972 unresolved=0
+machine columns (hit exists, primitivity ignored = e12/e13 semantics) vs pinned e12.log: 57/57 branch rows ALL MATCH
+machine: principal-live=1060 census=301/301/46/412 DEAD-principal=580 nolock-principal=89 j2t-principal=0
+hits>0 total=1729 formPrincipal=1729 neverPrimitive=0 (live subset: 0)
+--- S14b: never-primitive hypothesis test (expected EMPTY after the evW alignment fix) ---
+(i) T^pi = I (mod l): 0 checks OK; u-sequence periodicity: 0 spot checks OK (k=0,1,P2-1)
+(ii) direct modular walk (no transfer matrices): 0/0 never classes, 0 far firing occurrences re-derived; positions match event pattern, all imprimitive (q = 0 mod some l)
+(iii) first-firing solutions constructed and verified imprimitive: 0 (of 0 never classes; remainder covered by (i)+(ii))
+never-primitive structure: 0/0 have 4|N with pi_2=1 (q even at EVERY firing occurrence; universal mod-2 obstruction)
+--- S14c: far firstPrimHit (beyond the walk) constructive verification ---
+far-source form-principal live classes: 35 total, 35 with firstPrimHit <= 400000, idx range 205..281659
+  far constr OK: neg(949,493) g=1 z=90079763955 cat=main hit=205 (k=1) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  far constr OK: neg(377,197) g=7 z=42449527 cat=flip hit=3057 (k=1) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  far constr OK: neg(377,197) g=1 z=1697857983 cat=neither hit=3399 (k=1) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  far constr OK: neg(377,197) g=1 z=3639779441 cat=flip hit=3407 (k=1) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  far constr OK: neg(377,197) g=7 z=74284305 cat=flip hit=3739 (k=1) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  far constr OK: neg(377,197) g=1 z=3257762105 cat=neither hit=4081 (k=1) [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+far constructive verification: 6 classes fully verified (equation, gcd, congruence, (E), gcd(X,r)=g, z-contract, point-cls=census)
+independent mod-walk verification of far firstPrimHit (all earlier firings imprimitive, the hit primitive): 35 classes, 35 firing occurrences walked
+--- S14d: errata vs published e13 (pinned e13CF, S8 conditions) ---
+target principal-live 56: published firstPrimHit unchanged 50, non-minimal 0 (published hit genuine but not the first), SKIP 6 (published firstPrimHit=-1) — all resolved:
+  SKIP resolved: neg(377,197) g=1 z=3257762105 cat=neither firstPrimHit=4081 (published: -1, 'beyond cap 400000')
+  SKIP resolved: neg(377,197) g=7 z=74284305 cat=flip firstPrimHit=3739 (published: -1, 'beyond cap 400000')
+  SKIP resolved: neg(377,197) g=7 z=42449527 cat=flip firstPrimHit=3057 (published: -1, 'beyond cap 400000')
+  SKIP resolved: neg(377,197) g=41 z=1240439 cat=flip firstPrimHit=4729 (published: -1, 'beyond cap 400000')
+  SKIP resolved: neg(377,197) g=41 z=1543447 cat=main firstPrimHit=5415 (published: -1, 'beyond cap 400000')
+  SKIP resolved: neg(377,197) g=287 z=28407 cat=both firstPrimHit=5065 (published: -1, 'beyond cap 400000')
+  SKIP constructive point: neg(377,197) g=41 z=1240439 cat=flip hit=4729 [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  SKIP constructive point: neg(377,197) g=41 z=1543447 cat=main hit=5415 [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+  SKIP constructive point: neg(377,197) g=287 z=28407 cat=both hit=5065 [EQ+GCD+CONG+E+GCDX+ZC+CLS OK]
+SKIP constructive points: 6/6 fully verified (equation, gcd, congruence, (E), gcd(X,r)=g, z-contract, point-cls=census)
+sweep constructive-verification count under the fixed machinery (firstPrimHit<=25000): 570 (published with the historical machine: 570; skipped 434 -> 434)
+--- S14e: census confirmation (never-primitive set empty => form-principal = machine-principal) ---
+never-primitive corrections to the census: 0 (hypothesis refuted; machine-principal = form-principal on the whole in-scope corpus)
+realized (form-principal-live = machine principal-live): 1060 = main 301 / flip 301 / both 46 / neither 412
+unrealized-live: 11912 (unchanged)
+realized x hardness: hardF=154 hardFprime=288 hardFpp=412 (unchanged; every realized class now has an explicit primitive-hit index)
+K2012 corollary re-check on corrected set (pl & hardFprime & !hardFpp): violations 0 (expect 0); pl & hardFpp = corrected neither: 412 = 412
+neither-orbit bound: exact neither 412 + boundD3 20020 = 20432 (CONFIRMED unchanged; now with form-principal justification on every realized class)
+E14: 11x11 UNKNOWN (not consumed); verdicts not consumed; WIN/LOSS rulings remain with the chain owner only
+E14_TOTAL_BAD=0

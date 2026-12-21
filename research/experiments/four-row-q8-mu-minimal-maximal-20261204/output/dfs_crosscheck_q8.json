@@ -1,0 +1,17 @@
+{
+ "verifier": "scripts/brute_mu4m_q8.py dfs (independent composition column-DFS, hope/reachability pruning; NO injection-bound filter, so it also empirically double-checks lemma L-B)",
+ "note": "byTotal maps total |E| -> number of valid deficient E. m=10 total 13 was run partitioned by ROWFILTER (lowest non-exact row); the four parts sum to 6400. All runs agree with the primary pruning-free product enumeration (output/mu4m_q8_results.json).",
+ "runs": [
+  {"m": 8,  "tmin": 5,  "tmax": 8,  "rowfilter": -1, "byTotal": {"5": 3740, "6": 2700, "7": 400}},
+  {"m": 9,  "tmin": 9,  "tmax": 12, "rowfilter": -1, "byTotal": {"9": 38476, "10": 1720}},
+  {"m": 10, "tmin": 13, "tmax": 13, "rowfilter": 0,  "byTotal": {"13": 608}},
+  {"m": 10, "tmin": 13, "tmax": 13, "rowfilter": 1,  "byTotal": {"13": 2592}},
+  {"m": 10, "tmin": 13, "tmax": 13, "rowfilter": 2,  "byTotal": {"13": 2592}},
+  {"m": 10, "tmin": 13, "tmax": 13, "rowfilter": 3,  "byTotal": {"13": 608}},
+  {"m": 10, "tmin": 14, "tmax": 14, "rowfilter": -1, "byTotal": {}},
+  {"m": 10, "tmin": 15, "tmax": 16, "rowfilter": -1, "byTotal": {}},
+  {"m": 10, "tmin": 17, "tmax": 40, "rowfilter": -1, "byTotal": {}}
+ ],
+ "m10_total13_sum": 6400,
+ "beyond_injection_bound_empty": "m=10 totals 17..40 empty (bound already proves <= 16; DFS confirms empirically)"
+}

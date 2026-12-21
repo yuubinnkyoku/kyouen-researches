@@ -1,0 +1,73 @@
+{
+ "control_passed": true,
+ "count": 13,
+ "killed": 13,
+ "mutants": [
+  {
+   "detail": "ERROR: test_t_equals_fixed_plus_one (test_sixer.CharacterTests.test_t_equals_fixed_plus_one)",
+   "name": "skewness test never matches",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_all_four_counts_leave_exactly_one_pair (test_sixer.IncidenceTests.test_all_four_counts_leave_exactly_one_pair)",
+   "name": "double six matching rule uses 'exactly one' instead of 'all but one'",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_t_equals_fixed_plus_one (test_sixer.CharacterTests.test_t_equals_fixed_plus_one)",
+   "name": "fixes() always agrees",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_lattice_index_two (test_sixer.CharacterTests.test_lattice_index_two)",
+   "name": "A5 basis vector breaks the sum-zero condition",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: setUpClass (test_sixer.StatsTests)",
+   "name": "element order forced to one",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: setUpClass (test_sixer.CensusTests)",
+   "name": "class key forgets the trace",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: test_counts_match_the_predicted_classes (test_sixer.ConstructTests.test_counts_match_the_predicted_classes)",
+   "name": "Frobenius exponent uses the extension field order",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: setUpClass (test_sixer.DetermineTests)",
+   "name": "power sums stop after three terms",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: setUpClass (test_sixer.IncidenceTests)",
+   "name": "tritangent planes use skew instead of meeting pairs",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_all_four_counts_leave_exactly_one_pair (test_sixer.IncidenceTests.test_all_four_counts_leave_exactly_one_pair)",
+   "name": "fixed object test uses any instead of all",
+   "verdict": "killed"
+  },
+  {
+   "detail": "ERROR: test_the_class_is_order_8_type_88821 (test_sixer.CensusTests.test_the_class_is_order_8_type_88821)",
+   "name": "the order-8 witness drops its z^3 term",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_no_singular_point_of_the_witness_up_to_F16 (test_sixer.CensusTests.test_no_singular_point_of_the_witness_up_to_F16)",
+   "name": "singular test uses any of the partials instead of all",
+   "verdict": "killed"
+  },
+  {
+   "detail": "FAIL: test_the_4_2_type_has_no_general_position (test_sixer.F2SixerTableTests.test_the_4_2_type_has_no_general_position)",
+   "name": "the F_2 general-position test drops the conic condition",
+   "verdict": "killed"
+  }
+ ],
+ "survived": 0
+}

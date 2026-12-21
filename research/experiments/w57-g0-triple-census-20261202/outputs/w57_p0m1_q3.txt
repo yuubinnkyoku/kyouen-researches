@@ -1,0 +1,9 @@
+q=3 p0m1-transfer: keys=7 all-count+single-orbit=true ms=15
+  P1 count=108 closed=108 match=true single-orbit=true stab=6
+  P2 count=54 closed=54 match=true single-orbit=true stab=12
+  P3 count=12 closed=12 match=true single-orbit=true stab=54
+  P4 count=216 closed=216 match=true single-orbit=true stab=3
+  P5 count=108 closed=108 match=true single-orbit=true stab=6
+  P6|1|coll count=27 closed=27 match=true single-orbit=true stab=24
+  P6|1|nc count=216 closed=216 match=true single-orbit=true stab=3
+RESULT p0m1 q=3: keys=7 allOK=true

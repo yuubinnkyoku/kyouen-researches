@@ -1,0 +1,17 @@
+{
+ "comment": "K0032/Round70 published aggregates for the 8x8 k=8 maximal-safe row (round70_scope_catalogue_check.json n8 block + K0032 text). Used by verify_maximal_row.js as expected values for the third-implementation reproduction run.",
+ "orbits": 51,
+ "total_configurations": 408,
+ "orbit_size_histogram": {"8": 51},
+ "stabilizer_order_histogram": {"1": 408},
+ "triples_histogram": {"1": 24, "2": 112, "3": 176, "4": 88, "5": 8},
+ "directions_histogram": {"1": 24, "2": 136, "3": 176, "4": 64, "5": 8},
+ "sides_histogram": {"1": 72, "2": 160, "3": 160, "4": 16},
+ "corners_histogram": {"0": 312, "1": 96},
+ "named_witnesses": {
+  "B372": [3, 6, 9, 15, 25, 30, 48, 49],
+  "B373": [8, 12, 13, 20, 25, 26, 30, 41],
+  "B374": [10, 12, 18, 22, 24, 26, 31, 32],
+  "B375W": [0, 1, 6, 20, 24, 32, 34, 60]
+ }
+}

@@ -1,0 +1,20 @@
+# Determinism check, verify_11779_obligations.py, 2026-12-12 ~00:5xZ
+# Environment: python3 3.12.14, single process, stdlib only.
+run1: exit 0, stderr empty, FINAL11779OBLIG_OK=28 BAD=0 NOTES=1
+run2: exit 0, stderr empty, FINAL11779OBLIG_OK=28 BAD=0 NOTES=1
+run1 == run2 byte-identical: YES (cmp)
+verify/run1.log sha256: 15d90f6434abd045bfe651a9cee0ab7cd26090b936962242edd206b5b1550e8e
+verify/run2.log sha256: 15d90f6434abd045bfe651a9cee0ab7cd26090b936962242edd206b5b1550e8e
+# NOTE=1 is the optional S6 skip: input/lane-output-gather-11426.txt
+# (external pin, sha256 8bcee315..., published in the 11426 final-census
+# kit) was not present in input/ during the pinned runs.
+#
+# Optional-path exercise (NOT the pinned baseline; the external gather was
+# temporarily placed in input/ and removed afterwards):
+#   with lane-output-gather-11426.txt present:
+#     exit 0, FINAL11779OBLIG_OK=29 BAD=0 NOTES=0
+#     OK S6 pair C r7822 8/8 files byte-identical to published 11426 lane
+#     gather (sha256 8bcee31558d56fcb...)
+#   -> the partner-side r7822 raws in partners-gather-11779.txt are
+#      byte-identical to the published 11426 lane bytes; the pair-C
+#      expectation is grounded in published bytes end-to-end.

@@ -1,0 +1,45 @@
+=== n11 1016 closeout verifier authoring-time repo-side pre-verification ===
+date: 2026-12-09 ~15:0xZ (scheduled-task session, no mount access)
+sources (both published on main):
+  S1: research/experiments/n11-coverage-census-1445z-50-row-secured-20261209/input/raw-done-snapshot.txt.part{1..5}of5 (commit d2d2b3b0)
+  S2: research/experiments/n11-coverage-census-1445z-50-row-secured-20261209/output/class-planner.csv (commit d2d2b3b0)
+  S3: research/experiments/n11-1016-dup-predictions-1435z-20261209/dup-partner-predictions-1016.txt (commit 983ecd72)
+
+--- check 1: pinned primaries vs 1445Z census raw-done-snapshot (independent session's gather) ---
+section '### DIR _n11-172nd-class1016-lane/output' contains exactly:
+  r2166.done  = 2 3558606 15000000          r2166.third.done = 2 4113771 15000000 pair-identical
+  r2167.done  = 2 5095594 15000000          r2167.third.done = 2 5979825 15000000 pair-identical
+  r2168.done  = 2 3402962 15000000          r2168.third.done = 2 3915618 15000000 pair-identical
+  r2169.done  = 2 2544194 15000000          r2169.third.done = 2 2904330 15000000 pair-identical
+  r2170.done  = 2 2660841 15000000          r2170.third.done = 2 3039292 15000000 pair-identical
+  r2171.done  = 2 6554821 15000000          r2171.third.done = 2 7874072 15000000 pair-identical
+  r2172.done  = 2 3470378 15000000          r2172.third.done = 2 3955296 15000000 pair-identical
+  r2173.done  = 2 2280500 15000000          r2173.third.done = 2 2577372 15000000 pair-identical
+  r2174.done  = 2 2569231 15000000          r2174.third.done = 2 2913128 15000000 pair-identical
+  r2175.done  = 2 2578893 15000000          (r2175.third.done absent)
+PINNED-PRIMARY MATCH: r2173 gate+third byte-exact MATCH; r2175 gate byte-exact MATCH, third absent MATCH.
+CLAIM '10 rows fully closed (r2166-r2174) + r2175 gate-done' CONFIRMED against the independent snapshot.
+
+--- check 2: 12 pinned forward-dup partner rows vs class-planner.csv row ranges ---
+pinned pair (1016-row = partner(class)) : planner range for class : verdict
+  r2173 = r24342 (919)   : 24331-24423  (93 rows)  : OK
+  r2175 = r40913 (1018)  : 40896-40996  (101 rows) : OK
+  r2183 = r18695 (14767) : 18694-18756  (63 rows)  : OK
+  r2186 = r56685 (1026)  : 56666-56771  (106 rows) : OK
+  r2188 = r41116 (1030)  : 41098-41198  (101 rows) : OK
+  r2191 = r13027 (7486)  : 13027-13088  (62 rows)  : OK
+  r2197 = r12655 (6503)  : 12655-12716  (62 rows)  : OK
+  r2198 = r44971 (1054)  : 44955-45056  (102 rows) : OK
+  r2199 = r28821 (1044)  : 28804-28900  (97 rows)  : OK
+  r2201 = r9555  (4364)  : 9555-9614    (60 rows)  : OK
+  r2207 = r17434 (9463)  : 17434-17496  (63 rows)  : OK
+  r2209 = r18064 (12225) : 18064-18126  (63 rows)  : OK
+12/12 OK (5 partners are the first row of their class: r13027, r12655, r9555, r17434, r18064).
+class 1016 itself: rows 2166-2220, 55 rows, measured_rows 10, measured_keys 10 at census time.
+
+--- check 3: predictions pin byte-exactness ---
+dup-partner-predictions-1016.txt fetched from main (983ecd72) and hashed in the authoring sandbox:
+  sha256 = 315ff084edd29a979c011172395c03b55728208ee2019df20cf2348ac09f4b59
+  = pin recorded in the 1016 reclaim commit message and README. MATCH.
+
+PREVERIFY_OK=3 BAD=0

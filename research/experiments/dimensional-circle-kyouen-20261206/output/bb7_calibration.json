@@ -1,0 +1,158 @@
+{
+ "note": "bb6/bb7 calibration battery (round5 second half). bb6 = bb4 slab/slice bounds + z-axis Sum2 budget + checkpoint/resume iterative DFS. bb7 = bb6 with the 3-axis pair-sum budget (K1758 lemma). All capacities match published exact values (K1743/K1755/K1757). bb7 (2,4,5) is ~180x fewer nodes than the published bb3 run (5,035,212 nodes / 294s, cap_2_4_5.json). Resume faithfulness: (2,4,5) seed14 run split into T=2s chunks (3 partial + final) reproduced the identical total node count 1,190,228 of the single-run bb6.",
+ "runs": [
+  {
+   "solver": "bb6",
+   "box": [
+    2,
+    2,
+    5
+   ],
+   "seed": null,
+   "expected": 9,
+   "got": 9,
+   "nodes": 3990,
+   "wall_ms": 31,
+   "pass": true
+  },
+  {
+   "solver": "bb6",
+   "box": [
+    2,
+    3,
+    5
+   ],
+   "seed": null,
+   "expected": 12,
+   "got": 12,
+   "nodes": 51447,
+   "wall_ms": 196,
+   "pass": true
+  },
+  {
+   "solver": "bb6",
+   "box": [
+    2,
+    3,
+    6
+   ],
+   "seed": null,
+   "expected": 13,
+   "got": 13,
+   "nodes": 646611,
+   "wall_ms": 2744,
+   "pass": true
+  },
+  {
+   "solver": "bb6",
+   "box": [
+    2,
+    4,
+    5
+   ],
+   "seed": "cap_2_4_5 witness 14",
+   "expected": 14,
+   "got": 14,
+   "nodes": 1190228,
+   "wall_ms": 7167,
+   "pass": true
+  },
+  {
+   "solver": "bb7",
+   "box": [
+    2,
+    2,
+    5
+   ],
+   "seed": null,
+   "expected": 9,
+   "got": 9,
+   "nodes": 1420,
+   "wall_ms": 44,
+   "pass": true
+  },
+  {
+   "solver": "bb7",
+   "box": [
+    2,
+    3,
+    5
+   ],
+   "seed": null,
+   "expected": 12,
+   "got": 12,
+   "nodes": 10115,
+   "wall_ms": 98,
+   "pass": true
+  },
+  {
+   "solver": "bb7",
+   "box": [
+    2,
+    3,
+    6
+   ],
+   "seed": null,
+   "expected": 13,
+   "got": 13,
+   "nodes": 153143,
+   "wall_ms": 913,
+   "pass": true
+  },
+  {
+   "solver": "bb7",
+   "box": [
+    2,
+    4,
+    5
+   ],
+   "seed": "cap_2_4_5 witness 14",
+   "expected": 14,
+   "got": 14,
+   "nodes": 164372,
+   "wall_ms": 1465,
+   "pass": true
+  },
+  {
+   "solver": "bb7",
+   "box": [
+    3,
+    3,
+    6
+   ],
+   "seed": "seed_3_3_6 16",
+   "expected": 16,
+   "got": 16,
+   "nodes": 19225635,
+   "wall_ms": 240000,
+   "complete": false,
+   "pass": null,
+   "note": "still running at T=240s cutoff (checkpointed); expected value 16 already exact via round-4 cap_3_3_6.json, so this is a redundant-verification run, low priority"
+  }
+ ],
+ "pending": [
+  {
+   "solver": "bb7",
+   "box": [
+    2,
+    5,
+    7
+   ],
+   "seed": "greedy_2_5_7 witness 19",
+   "target": "independent verification of K1757 value 19 (decide_2bm.js T=20 gave 0 solutions twice); bb7 is a plain complete B&B with 3-axis budget prunes",
+   "status": "running, checkpointed"
+  },
+  {
+   "solver": "bb7",
+   "box": [
+    3,
+    3,
+    7
+   ],
+   "seed": "seed_3_3_7 witness 18",
+   "target": "K_circ(3,3,7) exact determination in {18,19,20,21} (open; round5/6 next-task (ii))",
+   "status": "running, checkpointed"
+  }
+ ],
+ "overall_pass": true
+}

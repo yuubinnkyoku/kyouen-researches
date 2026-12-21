@@ -1,0 +1,31 @@
+{
+ "round": "round30 (2,7,15)=34 family verification (2026-12-08)",
+ "method": "catalog-free Fraction (witness_check.py pipeline, all 4-subsets) on transpose + cross-b embeddings; transpose equality by K1858 isometry",
+ "files": {
+  "witness_2_15_7_34_transposed.json": {
+   "box": [2, 15, 7],
+   "size": 34,
+   "source": "witness_2_7_15_34cap.json",
+   "mode": "transpose"
+  },
+  "witness_2_8_15_34_embed.json": {
+   "box": [2, 8, 15],
+   "size": 34,
+   "source": "witness_2_7_15_34cap.json",
+   "mode": "embed"
+  },
+  "witness_2_9_15_34_embed.json": {
+   "box": [2, 9, 15],
+   "size": 34,
+   "source": "witness_2_7_15_34cap.json",
+   "mode": "embed"
+  },
+  "witness_2_10_15_34_embed.json": {
+   "box": [2, 10, 15],
+   "size": 34,
+   "source": "witness_2_7_15_34cap.json",
+   "mode": "embed"
+  }
+ },
+ "all_safe": true
+}

@@ -1,0 +1,4 @@
+determinism check: midflight_census_11426.py x2 on freeze-manifest-11426.csv (post S3 cleanup, 3rd/4th execution)
+c0ca073ca4d2ab11f5730026fdbcccd8455820004130fdec0b98ef9687e110a7  census-run1.txt
+c0ca073ca4d2ab11f5730026fdbcccd8455820004130fdec0b98ef9687e110a7  census-run2.txt
+RESULT: run1 == run2 byte-identical

@@ -1,0 +1,46 @@
+# witness verification log — (3,4,m) capacity curve kit (2026-12-12)
+# verifier: verify_witness_ab.js — all C(N,4) subsets, BOTH predicates
+# (a) Ptolemy equality (exact double, exact for this board size),
+# (b) rational circumcenter + coplanarity (BigInt, independent implementation)
+# also: pair-sum injectivity across columns (K2150 Theorem A), budget stats
+
+=== ../output/witnesses/w1_6.json ===
+{"a":3,"b":4,"m":1,"size":6,"checked":15,"badPtolemy":0,"badRational":0,"pairs":0,"distinctSums":0,"budget":0,"budgetPerfect":true,"sumRange":null,"issues":[],"ok":true}
+=== ../output/witnesses/w2_10.json ===
+{"a":3,"b":4,"m":2,"size":10,"checked":210,"badPtolemy":0,"badRational":0,"pairs":1,"distinctSums":1,"budget":1,"budgetPerfect":true,"sumRange":[1,1],"issues":[],"ok":true}
+=== ../output/witnesses/w3_13.json ===
+{"a":3,"b":4,"m":3,"size":13,"checked":715,"badPtolemy":0,"badRational":0,"pairs":3,"distinctSums":3,"budget":3,"budgetPerfect":true,"sumRange":[1,3],"issues":[],"ok":true}
+=== ../output/witnesses/w4_15.json ===
+{"a":3,"b":4,"m":4,"size":15,"checked":1365,"badPtolemy":0,"badRational":0,"pairs":5,"distinctSums":5,"budget":5,"budgetPerfect":true,"sumRange":[1,5],"issues":[],"ok":true}
+=== ../output/witnesses/w5_18.json ===
+{"a":3,"b":4,"m":5,"size":18,"checked":3060,"badPtolemy":0,"badRational":0,"pairs":6,"distinctSums":6,"budget":7,"budgetPerfect":false,"sumRange":[2,7],"issues":[],"ok":true}
+=== ../output/witnesses/w6_20.json ===
+{"a":3,"b":4,"m":6,"size":20,"checked":4845,"badPtolemy":0,"badRational":0,"pairs":8,"distinctSums":8,"budget":9,"budgetPerfect":false,"sumRange":[1,9],"issues":[],"ok":true}
+=== ../output/witnesses/w7_22.json ===
+{"a":3,"b":4,"m":7,"size":22,"checked":7315,"badPtolemy":0,"badRational":0,"pairs":10,"distinctSums":10,"budget":11,"budgetPerfect":false,"sumRange":[1,11],"issues":[],"ok":true}
+=== ../output/witnesses/w8_24.json ===
+{"a":3,"b":4,"m":8,"size":24,"checked":10626,"badPtolemy":0,"badRational":0,"pairs":12,"distinctSums":12,"budget":13,"budgetPerfect":false,"sumRange":[1,13],"issues":[],"ok":true}
+=== ../output/witnesses/w9_25.json ===
+{"a":3,"b":4,"m":9,"size":25,"checked":12650,"badPtolemy":0,"badRational":0,"pairs":15,"distinctSums":15,"budget":15,"budgetPerfect":true,"sumRange":[1,15],"issues":[],"ok":true}
+=== ../output/witnesses/w10_26.json ===
+{"a":3,"b":4,"m":10,"size":26,"checked":14950,"badPtolemy":0,"badRational":0,"pairs":16,"distinctSums":16,"budget":17,"budgetPerfect":false,"sumRange":[1,16],"issues":[],"ok":true}
+=== ../output/witnesses/w11_27.json ===
+{"a":3,"b":4,"m":11,"size":27,"checked":17550,"badPtolemy":0,"badRational":0,"pairs":19,"distinctSums":19,"budget":19,"budgetPerfect":true,"sumRange":[1,19],"issues":[],"ok":true}
+=== ../output/witnesses/w12_28.json ===
+{"a":3,"b":4,"m":12,"size":28,"checked":20475,"badPtolemy":0,"badRational":0,"pairs":20,"distinctSums":20,"budget":21,"budgetPerfect":false,"sumRange":[1,21],"issues":[],"ok":true}
+=== ../output/witnesses/w13_29.json ===
+{"a":3,"b":4,"m":13,"size":29,"checked":23751,"badPtolemy":0,"badRational":0,"pairs":23,"distinctSums":23,"budget":23,"budgetPerfect":true,"sumRange":[1,23],"issues":[],"ok":true}
+=== ../output/witnesses/w14_30.json ===
+{"a":3,"b":4,"m":14,"size":30,"checked":27405,"badPtolemy":0,"badRational":0,"pairs":25,"distinctSums":25,"budget":25,"budgetPerfect":true,"sumRange":[1,25],"issues":[],"ok":true}
+=== ../output/witnesses/w15_31.json ===
+{"a":3,"b":4,"m":15,"size":31,"checked":31465,"badPtolemy":0,"badRational":0,"pairs":26,"distinctSums":26,"budget":27,"budgetPerfect":false,"sumRange":[1,27],"issues":[],"ok":true}
+=== ../output/witnesses/w16_32.json ===
+{"a":3,"b":4,"m":16,"size":32,"checked":35960,"badPtolemy":0,"badRational":0,"pairs":29,"distinctSums":29,"budget":29,"budgetPerfect":true,"sumRange":[1,29],"issues":[],"ok":true}
+=== ../output/witnesses/w17_33.json ===
+{"a":3,"b":4,"m":17,"size":33,"checked":40920,"badPtolemy":0,"badRational":0,"pairs":31,"distinctSums":31,"budget":31,"budgetPerfect":true,"sumRange":[1,31],"issues":[],"ok":true}
+=== ../output/witnesses/w18_34.json ===
+{"a":3,"b":4,"m":18,"size":34,"checked":46376,"badPtolemy":0,"badRational":0,"pairs":32,"distinctSums":32,"budget":33,"budgetPerfect":false,"sumRange":[1,33],"issues":[],"ok":true}
+=== ../output/witnesses/w19_35.json ===
+{"a":3,"b":4,"m":19,"size":35,"checked":52360,"badPtolemy":0,"badRational":0,"pairs":34,"distinctSums":34,"budget":35,"budgetPerfect":false,"sumRange":[1,35],"issues":[],"ok":true}
+=== ../output/witnesses/w20_36.json ===
+{"a":3,"b":4,"m":20,"size":36,"checked":58905,"badPtolemy":0,"badRational":0,"pairs":36,"distinctSums":36,"budget":37,"budgetPerfect":false,"sumRange":[1,37],"issues":[],"ok":true}

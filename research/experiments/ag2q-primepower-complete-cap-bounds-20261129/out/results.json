@@ -1,0 +1,1339 @@
+{
+ "bounds": {
+  "AG(2,25)": {
+   "lower": 9,
+   "lower_reason": "field-free lemmas: A excludes k<=7, C excludes k=8 (first_admissible_k=9)",
+   "status": "bounds only (exact minimum open)",
+   "upper": 12,
+   "upper_reason": "verified complete 12-cap witness (SA, both implementations)"
+  },
+  "AG(2,27)": {
+   "lower": 9,
+   "lower_reason": "field-free lemma A excludes k<=8 (first_admissible_k=9)",
+   "status": "bounds only (exact minimum open)",
+   "upper": 12,
+   "upper_reason": "verified complete 12-cap witness (SA, both implementations); improves the 13-cap witness found earlier in the same session"
+  },
+  "AG(2,32)": {
+   "lower": 10,
+   "lower_reason": "field-free lemmas: A excludes k<=8, C excludes k=9 (first_admissible_k=10); consistent with K1410",
+   "status": "bounds only (improves the K1410 upper bound 15 to 14)",
+   "upper": 14,
+   "upper_reason": "verified complete 14-cap witness (SA, both implementations); improves both this session's 15-cap witness and the K1410 AG(2,32) upper bound of 15"
+  },
+  "PG(2,25)": {
+   "lower": 9,
+   "lower_reason": "any complete k-arc in PG(2,q) with C(k,2)+k(q+2-k) < q^2+q+1 has an external line (K1413 D4, field-free count), hence reduces to an AG complete cap of the same size; for k<=12, q=25 the count 651-66-180=405>0 holds, so min_PG >= min_AG >= 9",
+   "status": "bounds only",
+   "upper": 12,
+   "upper_reason": "the AG(2,25) 12-cap witness covers all q+1=26 secant directions, so cap + line at infinity is a complete 12-arc in PG(2,25) (K1413 D2, field-free)"
+  },
+  "PG(2,27)": {
+   "lower": 9,
+   "lower_reason": "same reduction; for k<=12, q=27: 757-66-204=487>0",
+   "status": "bounds only",
+   "upper": 12,
+   "upper_reason": "the AG(2,27) 12-cap witness covers all 28 directions, so cap + line at infinity is a complete 12-arc in PG(2,27) (D2); improves the 13-arc bound"
+  },
+  "PG(2,32)": {
+   "lower": 10,
+   "lower_reason": "same reduction; for k<=14, q=32: 1057-91-280=686>0",
+   "status": "bounds only (new; K1410/K1413 covered only q<=16 exact and prime q<=13)",
+   "upper": 14,
+   "upper_reason": "the AG(2,32) 14-cap witness (seed-12 SA run, first witness at restart 135) covers all 33 directions, so cap + line at infinity is a complete 14-arc in PG(2,32) (D2); improves the 15-arc bound and the K1410 upper bound of 15"
+  }
+ },
+ "exactness_caveat": "All bounds are rigorous: lower bounds from the field-free lemmas (K1410 A/B2/C, see PROOF.md), upper bounds from doubly-verified witnesses. The exact minima for q=25,27,32 remain open; the heuristic negative searches are not nonexistence claims.",
+ "fields": {
+  "16 (calibration only)": "GF(2)[t]/(t^4+t+1), reproduces the K1410 q16 9-cap witness ids exactly, pinning the published encoding",
+  "25": "GF(5)[t]/(t^2+2)",
+  "27": "GF(3)[t]/(t^3+2t+1)",
+  "32": "GF(2)[t]/(t^5+t^2+1)"
+ },
+ "heuristic_negative_search": {
+  "note": "NOT claims of nonexistence: these are SA search budgets that terminated without a witness (or are still running). The lower bounds in this kit come only from the lemmas. These runs are session records: fresh_run.sh does NOT regenerate them; the neg_*.log / s2_*.log files in out/ are the raw records.",
+  "provenance_note": "All runs above used the final audited binary. Earlier development-session searches (the small *_sa*.log / v3_*.log / v4_*.log / v5_*.log files, mostly random init) used intermediate buggy binaries and are kept only as raw history in out/, not cited as evidence.",
+  "runs": [
+   {
+    "init": "terminal-subset",
+    "iters": 800000,
+    "k": 11,
+    "logs": [
+     "neg_q25_k11.log",
+     "s2_q25_k11.log"
+    ],
+    "q": 25,
+    "restarts": 400,
+    "result": "NOTFOUND"
+   },
+   {
+    "init": "terminal-subset",
+    "iters": 800000,
+    "k": 11,
+    "logs": [
+     "neg_q27_k11.log"
+    ],
+    "q": 27,
+    "restarts": 200,
+    "result": "NOTFOUND"
+   },
+   {
+    "init": "terminal-subset",
+    "iters": 800000,
+    "k": 11,
+    "logs": [
+     "s2_q27_k11.log"
+    ],
+    "q": 27,
+    "restarts": 400,
+    "result": "NOTFOUND"
+   },
+   {
+    "init": "terminal-subset",
+    "iters": 800000,
+    "k": 12,
+    "logs": [
+     "s2_q27_k12.log"
+    ],
+    "note": "seed 11; a different seed (26) finds a witness at restart 58, so this negative is seed-specific",
+    "q": 27,
+    "restarts": 400,
+    "result": "NOTFOUND"
+   },
+   {
+    "init": "terminal-subset",
+    "iters": 800000,
+    "k": 12,
+    "logs": [
+     "neg_q32_k12.log"
+    ],
+    "q": 32,
+    "restarts": 150,
+    "result": "NOTFOUND"
+   },
+   {
+    "init": "terminal-subset",
+    "iters": 800000,
+    "k": 13,
+    "logs": [
+     "neg_q32_k13.log"
+    ],
+    "q": 32,
+    "restarts": 150,
+    "result": "NOTFOUND"
+   },
+   {
+    "init": "terminal-subset",
+    "iters": 800000,
+    "k": 13,
+    "logs": [
+     "s2_q32_k13.log"
+    ],
+    "q": 32,
+    "restarts": 200,
+    "result": "NOTFOUND"
+   }
+  ],
+  "superseded_note": "Earlier draft records claimed NOTFOUND for q27 k=12 and q32 k=14; both were wrong: continued SA runs found a complete 12-cap (AG(2,27)) at restart 186 and a complete 14-cap (AG(2,32)) at restart 18. Those witnesses are the published upper bounds above."
+ },
+ "scope": "complete cap/arc minimum-size bounds in AG(2,q) and PG(2,q) for prime powers q=25,27,32 (GF(p^e)); the GF(p^e) extension of the K1410/K1412/K1413 toolkit",
+ "verification": {
+  "bugs_found_and_fixed": [
+   "v1: GF(p^e) addition/subtraction implemented as integer mod q instead of digit-wise mod p (caught by full field selftest; would silently break line arithmetic for odd p)",
+   "v2: line evaluation used y = m*x - b instead of y = m*x + b in the incremental updater (caught by calibration against published q7/11/13 witnesses; census line statistics were accidentally invariant because b ranges over the whole field)",
+   "v3: SA unattacked counter initialized to 0 instead of the count of unattacked off-cap points (caught by a q7 k=6 sanity run against the known published witness)",
+   "v4: terminal-subset SA initialization added each pair secant twice (caught by an explicit CNT-drift audit mode; produced false witnesses) - the audit mode (fresh recount vs incremental every N iterations) is now part of the tool and all published runs report AUDIT-OK with zero drift"
+  ],
+  "calibration_vs_published": {
+   "K1410_q16_k9": {
+    "census_c": {
+     "dirs": 17,
+     "ext": 155,
+     "k": 9,
+     "lines": 272,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 36,
+     "tan": 81,
+     "unatt": 0
+    },
+    "ids": [
+     0,
+     1,
+     16,
+     17,
+     36,
+     40,
+     70,
+     133,
+     138
+    ],
+    "params": {
+     "e": 4,
+     "k": 9,
+     "mod": "1,1,0,0,1",
+     "p": 2,
+     "q": 16
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 17,
+     "e": 4,
+     "ext": 155,
+     "k": 9,
+     "lines": 272,
+     "p": 2,
+     "q": 16,
+     "sec": 36,
+     "tan": 81
+    }
+   },
+   "K1412_q11_k7": {
+    "census_c": {
+     "dirs": 12,
+     "ext": 69,
+     "k": 7,
+     "lines": 132,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 21,
+     "tan": 42,
+     "unatt": 0
+    },
+    "ids": [
+     18,
+     34,
+     35,
+     48,
+     90,
+     117,
+     118
+    ],
+    "params": {
+     "e": 1,
+     "k": 7,
+     "mod": "0,1",
+     "p": 11,
+     "q": 11
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 12,
+     "e": 1,
+     "ext": 69,
+     "k": 7,
+     "lines": 132,
+     "p": 11,
+     "q": 11,
+     "sec": 21,
+     "tan": 42
+    }
+   },
+   "K1412_q13_k8": {
+    "census_c": {
+     "dirs": 14,
+     "ext": 98,
+     "k": 8,
+     "lines": 182,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 28,
+     "tan": 56,
+     "unatt": 0
+    },
+    "ids": [
+     4,
+     110,
+     112,
+     117,
+     126,
+     152,
+     157,
+     160
+    ],
+    "params": {
+     "e": 1,
+     "k": 8,
+     "mod": "0,1",
+     "p": 13,
+     "q": 13
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 14,
+     "e": 1,
+     "ext": 98,
+     "k": 8,
+     "lines": 182,
+     "p": 13,
+     "q": 13,
+     "sec": 28,
+     "tan": 56
+    }
+   },
+   "K1412_q7_k6": {
+    "census_c": {
+     "dirs": 8,
+     "ext": 23,
+     "k": 6,
+     "lines": 56,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 15,
+     "tan": 18,
+     "unatt": 0
+    },
+    "ids": [
+     0,
+     1,
+     7,
+     8,
+     17,
+     18
+    ],
+    "params": {
+     "e": 1,
+     "k": 6,
+     "mod": "0,1",
+     "p": 7,
+     "q": 7
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 8,
+     "e": 1,
+     "ext": 23,
+     "k": 6,
+     "lines": 56,
+     "p": 7,
+     "q": 7,
+     "sec": 15,
+     "tan": 18
+    }
+   }
+  },
+  "implementations": [
+   "gfcap.c census (C, precomputed MUL/ADD/SUB tables)",
+   "gf_verify.py (Python, polynomial-class arithmetic)"
+  ],
+  "lemma_bounds": {
+   "25": {
+    "first_admissible_k": 9,
+    "rows": {
+     "10": {
+      "C_P2min": 540,
+      "C_slack": 420,
+      "M": 45,
+      "excluded_by": null,
+      "k": 10
+     },
+     "11": {
+      "C_P2min": 880,
+      "C_slack": 651,
+      "M": 55,
+      "excluded_by": null,
+      "k": 11
+     },
+     "12": {
+      "C_P2min": 1320,
+      "C_slack": 905,
+      "M": 66,
+      "excluded_by": null,
+      "k": 12
+     },
+     "13": {
+      "C_P2min": 1950,
+      "C_slack": 1182,
+      "M": 78,
+      "excluded_by": null,
+      "k": 13
+     },
+     "14": {
+      "C_P2min": 2730,
+      "C_slack": 1482,
+      "M": 91,
+      "excluded_by": null,
+      "k": 14
+     },
+     "15": {
+      "C_P2min": 3780,
+      "C_slack": 1805,
+      "M": 105,
+      "excluded_by": null,
+      "k": 15
+     },
+     "16": {
+      "C_P2min": 5040,
+      "C_slack": 2151,
+      "M": 120,
+      "excluded_by": null,
+      "k": 16
+     },
+     "17": {
+      "C_P2min": 6664,
+      "C_slack": 2520,
+      "M": 136,
+      "excluded_by": null,
+      "k": 17
+     },
+     "18": {
+      "C_P2min": 8568,
+      "C_slack": 2912,
+      "M": 153,
+      "excluded_by": null,
+      "k": 18
+     },
+     "19": {
+      "C_P2min": 10944,
+      "C_slack": 3327,
+      "M": 171,
+      "excluded_by": null,
+      "k": 19
+     },
+     "2": {
+      "A_lhs": 23,
+      "A_rhs": 623,
+      "M": 1,
+      "excluded_by": "A",
+      "k": 2
+     },
+     "20": {
+      "C_P2min": 13680,
+      "C_slack": 3765,
+      "M": 190,
+      "excluded_by": null,
+      "k": 20
+     },
+     "21": {
+      "C_P2min": 17010,
+      "C_slack": 4226,
+      "M": 210,
+      "excluded_by": null,
+      "k": 21
+     },
+     "22": {
+      "C_P2min": 20790,
+      "C_slack": 4710,
+      "M": 231,
+      "excluded_by": null,
+      "k": 22
+     },
+     "23": {
+      "C_P2min": 25300,
+      "C_slack": 5217,
+      "M": 253,
+      "excluded_by": null,
+      "k": 23
+     },
+     "24": {
+      "C_P2min": 30360,
+      "C_slack": 5747,
+      "M": 276,
+      "excluded_by": null,
+      "k": 24
+     },
+     "25": {
+      "C_P2min": 36300,
+      "C_slack": 6300,
+      "M": 300,
+      "excluded_by": null,
+      "k": 25
+     },
+     "26": {
+      "C_P2min": 42900,
+      "C_slack": 6876,
+      "M": 325,
+      "excluded_by": null,
+      "k": 26
+     },
+     "27": {
+      "M": 351,
+      "excluded_by": "B2",
+      "k": 27
+     },
+     "3": {
+      "A_lhs": 69,
+      "A_rhs": 622,
+      "M": 3,
+      "excluded_by": "A",
+      "k": 3
+     },
+     "4": {
+      "A_lhs": 138,
+      "A_rhs": 621,
+      "M": 6,
+      "excluded_by": "A",
+      "k": 4
+     },
+     "5": {
+      "A_lhs": 230,
+      "A_rhs": 620,
+      "M": 10,
+      "excluded_by": "A",
+      "k": 5
+     },
+     "6": {
+      "A_lhs": 345,
+      "A_rhs": 619,
+      "M": 15,
+      "excluded_by": "A",
+      "k": 6
+     },
+     "7": {
+      "A_lhs": 483,
+      "A_rhs": 618,
+      "M": 21,
+      "excluded_by": "A",
+      "k": 7
+     },
+     "8": {
+      "C_P2min": 168,
+      "C_slack": 27,
+      "M": 28,
+      "excluded_by": "C",
+      "k": 8
+     },
+     "9": {
+      "C_P2min": 324,
+      "C_slack": 212,
+      "M": 36,
+      "excluded_by": null,
+      "k": 9
+     }
+    }
+   },
+   "27": {
+    "first_admissible_k": 9,
+    "rows": {
+     "10": {
+      "C_P2min": 540,
+      "C_slack": 406,
+      "M": 45,
+      "excluded_by": null,
+      "k": 10
+     },
+     "11": {
+      "C_P2min": 880,
+      "C_slack": 657,
+      "M": 55,
+      "excluded_by": null,
+      "k": 11
+     },
+     "12": {
+      "C_P2min": 1320,
+      "C_slack": 933,
+      "M": 66,
+      "excluded_by": null,
+      "k": 12
+     },
+     "13": {
+      "C_P2min": 1950,
+      "C_slack": 1234,
+      "M": 78,
+      "excluded_by": null,
+      "k": 13
+     },
+     "14": {
+      "C_P2min": 2730,
+      "C_slack": 1560,
+      "M": 91,
+      "excluded_by": null,
+      "k": 14
+     },
+     "15": {
+      "C_P2min": 3780,
+      "C_slack": 1911,
+      "M": 105,
+      "excluded_by": null,
+      "k": 15
+     },
+     "16": {
+      "C_P2min": 5040,
+      "C_slack": 2287,
+      "M": 120,
+      "excluded_by": null,
+      "k": 16
+     },
+     "17": {
+      "C_P2min": 6664,
+      "C_slack": 2688,
+      "M": 136,
+      "excluded_by": null,
+      "k": 17
+     },
+     "18": {
+      "C_P2min": 8568,
+      "C_slack": 3114,
+      "M": 153,
+      "excluded_by": null,
+      "k": 18
+     },
+     "19": {
+      "C_P2min": 10944,
+      "C_slack": 3565,
+      "M": 171,
+      "excluded_by": null,
+      "k": 19
+     },
+     "2": {
+      "A_lhs": 25,
+      "A_rhs": 727,
+      "M": 1,
+      "excluded_by": "A",
+      "k": 2
+     },
+     "20": {
+      "C_P2min": 13680,
+      "C_slack": 4041,
+      "M": 190,
+      "excluded_by": null,
+      "k": 20
+     },
+     "21": {
+      "C_P2min": 17010,
+      "C_slack": 4542,
+      "M": 210,
+      "excluded_by": null,
+      "k": 21
+     },
+     "22": {
+      "C_P2min": 20790,
+      "C_slack": 5068,
+      "M": 231,
+      "excluded_by": null,
+      "k": 22
+     },
+     "23": {
+      "C_P2min": 25300,
+      "C_slack": 5619,
+      "M": 253,
+      "excluded_by": null,
+      "k": 23
+     },
+     "24": {
+      "C_P2min": 30360,
+      "C_slack": 6195,
+      "M": 276,
+      "excluded_by": null,
+      "k": 24
+     },
+     "25": {
+      "C_P2min": 36300,
+      "C_slack": 6796,
+      "M": 300,
+      "excluded_by": null,
+      "k": 25
+     },
+     "26": {
+      "C_P2min": 42900,
+      "C_slack": 7422,
+      "M": 325,
+      "excluded_by": null,
+      "k": 26
+     },
+     "27": {
+      "C_P2min": 50544,
+      "C_slack": 8073,
+      "M": 351,
+      "excluded_by": null,
+      "k": 27
+     },
+     "28": {
+      "C_P2min": 58968,
+      "C_slack": 8749,
+      "M": 378,
+      "excluded_by": null,
+      "k": 28
+     },
+     "29": {
+      "M": 406,
+      "excluded_by": "B2",
+      "k": 29
+     },
+     "3": {
+      "A_lhs": 75,
+      "A_rhs": 726,
+      "M": 3,
+      "excluded_by": "A",
+      "k": 3
+     },
+     "4": {
+      "A_lhs": 150,
+      "A_rhs": 725,
+      "M": 6,
+      "excluded_by": "A",
+      "k": 4
+     },
+     "5": {
+      "A_lhs": 250,
+      "A_rhs": 724,
+      "M": 10,
+      "excluded_by": "A",
+      "k": 5
+     },
+     "6": {
+      "A_lhs": 375,
+      "A_rhs": 723,
+      "M": 15,
+      "excluded_by": "A",
+      "k": 6
+     },
+     "7": {
+      "A_lhs": 525,
+      "A_rhs": 722,
+      "M": 21,
+      "excluded_by": "A",
+      "k": 7
+     },
+     "8": {
+      "A_lhs": 700,
+      "A_rhs": 721,
+      "M": 28,
+      "excluded_by": "A",
+      "k": 8
+     },
+     "9": {
+      "C_P2min": 324,
+      "C_slack": 180,
+      "M": 36,
+      "excluded_by": null,
+      "k": 9
+     }
+    }
+   },
+   "32": {
+    "first_admissible_k": 10,
+    "rows": {
+     "10": {
+      "C_P2min": 540,
+      "C_slack": 336,
+      "M": 45,
+      "excluded_by": null,
+      "k": 10
+     },
+     "11": {
+      "C_P2min": 880,
+      "C_slack": 637,
+      "M": 55,
+      "excluded_by": null,
+      "k": 11
+     },
+     "12": {
+      "C_P2min": 1320,
+      "C_slack": 968,
+      "M": 66,
+      "excluded_by": null,
+      "k": 12
+     },
+     "13": {
+      "C_P2min": 1950,
+      "C_slack": 1329,
+      "M": 78,
+      "excluded_by": null,
+      "k": 13
+     },
+     "14": {
+      "C_P2min": 2730,
+      "C_slack": 1720,
+      "M": 91,
+      "excluded_by": null,
+      "k": 14
+     },
+     "15": {
+      "C_P2min": 3780,
+      "C_slack": 2141,
+      "M": 105,
+      "excluded_by": null,
+      "k": 15
+     },
+     "16": {
+      "C_P2min": 5040,
+      "C_slack": 2592,
+      "M": 120,
+      "excluded_by": null,
+      "k": 16
+     },
+     "17": {
+      "C_P2min": 6664,
+      "C_slack": 3073,
+      "M": 136,
+      "excluded_by": null,
+      "k": 17
+     },
+     "18": {
+      "C_P2min": 8568,
+      "C_slack": 3584,
+      "M": 153,
+      "excluded_by": null,
+      "k": 18
+     },
+     "19": {
+      "C_P2min": 10944,
+      "C_slack": 4125,
+      "M": 171,
+      "excluded_by": null,
+      "k": 19
+     },
+     "2": {
+      "A_lhs": 30,
+      "A_rhs": 1022,
+      "M": 1,
+      "excluded_by": "A",
+      "k": 2
+     },
+     "20": {
+      "C_P2min": 13680,
+      "C_slack": 4696,
+      "M": 190,
+      "excluded_by": null,
+      "k": 20
+     },
+     "21": {
+      "C_P2min": 17010,
+      "C_slack": 5297,
+      "M": 210,
+      "excluded_by": null,
+      "k": 21
+     },
+     "22": {
+      "C_P2min": 20790,
+      "C_slack": 5928,
+      "M": 231,
+      "excluded_by": null,
+      "k": 22
+     },
+     "23": {
+      "C_P2min": 25300,
+      "C_slack": 6589,
+      "M": 253,
+      "excluded_by": null,
+      "k": 23
+     },
+     "24": {
+      "C_P2min": 30360,
+      "C_slack": 7280,
+      "M": 276,
+      "excluded_by": null,
+      "k": 24
+     },
+     "25": {
+      "C_P2min": 36300,
+      "C_slack": 8001,
+      "M": 300,
+      "excluded_by": null,
+      "k": 25
+     },
+     "26": {
+      "C_P2min": 42900,
+      "C_slack": 8752,
+      "M": 325,
+      "excluded_by": null,
+      "k": 26
+     },
+     "27": {
+      "C_P2min": 50544,
+      "C_slack": 9533,
+      "M": 351,
+      "excluded_by": null,
+      "k": 27
+     },
+     "28": {
+      "C_P2min": 58968,
+      "C_slack": 10344,
+      "M": 378,
+      "excluded_by": null,
+      "k": 28
+     },
+     "29": {
+      "C_P2min": 68614,
+      "C_slack": 11185,
+      "M": 406,
+      "excluded_by": null,
+      "k": 29
+     },
+     "3": {
+      "A_lhs": 90,
+      "A_rhs": 1021,
+      "M": 3,
+      "excluded_by": "A",
+      "k": 3
+     },
+     "30": {
+      "C_P2min": 79170,
+      "C_slack": 12056,
+      "M": 435,
+      "excluded_by": null,
+      "k": 30
+     },
+     "31": {
+      "C_P2min": 91140,
+      "C_slack": 12957,
+      "M": 465,
+      "excluded_by": null,
+      "k": 31
+     },
+     "32": {
+      "C_P2min": 104160,
+      "C_slack": 13888,
+      "M": 496,
+      "excluded_by": null,
+      "k": 32
+     },
+     "33": {
+      "C_P2min": 118800,
+      "C_slack": 14849,
+      "M": 528,
+      "excluded_by": "C",
+      "k": 33
+     },
+     "34": {
+      "C_P2min": 134640,
+      "C_slack": 15840,
+      "M": 561,
+      "excluded_by": null,
+      "k": 34
+     },
+     "4": {
+      "A_lhs": 180,
+      "A_rhs": 1020,
+      "M": 6,
+      "excluded_by": "A",
+      "k": 4
+     },
+     "5": {
+      "A_lhs": 300,
+      "A_rhs": 1019,
+      "M": 10,
+      "excluded_by": "A",
+      "k": 5
+     },
+     "6": {
+      "A_lhs": 450,
+      "A_rhs": 1018,
+      "M": 15,
+      "excluded_by": "A",
+      "k": 6
+     },
+     "7": {
+      "A_lhs": 630,
+      "A_rhs": 1017,
+      "M": 21,
+      "excluded_by": "A",
+      "k": 7
+     },
+     "8": {
+      "A_lhs": 840,
+      "A_rhs": 1016,
+      "M": 28,
+      "excluded_by": "A",
+      "k": 8
+     },
+     "9": {
+      "C_P2min": 324,
+      "C_slack": 65,
+      "M": 36,
+      "excluded_by": "C",
+      "k": 9
+     }
+    }
+   }
+  },
+  "witness_reports": {
+   "q25_k12": {
+    "census_c": {
+     "dirs": 26,
+     "ext": 404,
+     "k": 12,
+     "lines": 650,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 66,
+     "tan": 180,
+     "unatt": 0
+    },
+    "ids": [
+     28,
+     106,
+     120,
+     160,
+     197,
+     271,
+     287,
+     386,
+     415,
+     478,
+     584,
+     623
+    ],
+    "params": {
+     "e": 2,
+     "k": 12,
+     "mod": "2,0,1",
+     "p": 5,
+     "q": 25
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 26,
+     "e": 2,
+     "ext": 404,
+     "k": 12,
+     "lines": 650,
+     "p": 5,
+     "q": 25,
+     "sec": 66,
+     "tan": 180
+    }
+   },
+   "q27_k12": {
+    "census_c": {
+     "dirs": 28,
+     "ext": 486,
+     "k": 12,
+     "lines": 756,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 66,
+     "tan": 204,
+     "unatt": 0
+    },
+    "ids": [
+     129,
+     187,
+     190,
+     227,
+     240,
+     282,
+     295,
+     309,
+     449,
+     463,
+     489,
+     615
+    ],
+    "params": {
+     "e": 3,
+     "k": 12,
+     "mod": "1,2,0,1",
+     "p": 3,
+     "q": 27
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 28,
+     "e": 3,
+     "ext": 486,
+     "k": 12,
+     "lines": 756,
+     "p": 3,
+     "q": 27,
+     "sec": 66,
+     "tan": 204
+    }
+   },
+   "q27_k13": {
+    "census_c": {
+     "dirs": 28,
+     "ext": 470,
+     "k": 13,
+     "lines": 756,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 78,
+     "tan": 208,
+     "unatt": 0
+    },
+    "ids": [
+     19,
+     121,
+     194,
+     225,
+     232,
+     274,
+     409,
+     424,
+     476,
+     496,
+     604,
+     681,
+     691
+    ],
+    "params": {
+     "e": 3,
+     "k": 13,
+     "mod": "1,2,0,1",
+     "p": 3,
+     "q": 27
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 28,
+     "e": 3,
+     "ext": 470,
+     "k": 13,
+     "lines": 756,
+     "p": 3,
+     "q": 27,
+     "sec": 78,
+     "tan": 208
+    }
+   },
+   "q32_k14": {
+    "census_c": {
+     "dirs": 33,
+     "ext": 685,
+     "k": 14,
+     "lines": 1056,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 91,
+     "tan": 280,
+     "unatt": 0
+    },
+    "ids": [
+     37,
+     40,
+     151,
+     271,
+     298,
+     329,
+     463,
+     491,
+     503,
+     544,
+     617,
+     706,
+     787,
+     930
+    ],
+    "params": {
+     "e": 5,
+     "k": 14,
+     "mod": "1,0,1,0,0,1",
+     "p": 2,
+     "q": 32
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 33,
+     "e": 5,
+     "ext": 685,
+     "k": 14,
+     "lines": 1056,
+     "p": 2,
+     "q": 32,
+     "sec": 91,
+     "tan": 280
+    }
+   },
+   "q32_k15": {
+    "census_c": {
+     "dirs": 33,
+     "ext": 666,
+     "k": 15,
+     "lines": 1056,
+     "maxcnt": 2,
+     "result": {
+      "all_dirs": true,
+      "cap": true,
+      "complete": true
+     },
+     "sec": 105,
+     "tan": 285,
+     "unatt": 0
+    },
+    "ids": [
+     38,
+     48,
+     102,
+     132,
+     143,
+     205,
+     271,
+     323,
+     514,
+     587,
+     657,
+     691,
+     706,
+     846,
+     909
+    ],
+    "params": {
+     "e": 5,
+     "k": 15,
+     "mod": "1,0,1,0,0,1",
+     "p": 2,
+     "q": 32
+    },
+    "verify_python": {
+     "all_dirs": true,
+     "cap": true,
+     "complete": true,
+     "dirs_covered": 33,
+     "e": 5,
+     "ext": 666,
+     "k": 15,
+     "lines": 1056,
+     "p": 2,
+     "q": 32,
+     "sec": 105,
+     "tan": 285
+    }
+   }
+  }
+ },
+ "witness_search": {
+  "q25_k12": {
+   "audit_fail": 0,
+   "audit_ok": 22,
+   "params": "sa 12 100 300000 seed 9 maxwit 3 t0 8 init terminal-subset audit 50000"
+  },
+  "q27_k12": {
+   "audit_fail": 0,
+   "audit_ok": 60,
+   "params": "sa 12 60 800000 seed 26 maxwit 3 t0 8 init terminal-subset audit 50000"
+  },
+  "q27_k13_secondary": {
+   "audit_fail": 0,
+   "audit_ok": 3,
+   "params": "sa 13 100 300000 seed 10 maxwit 3 t0 8 init terminal-subset audit 50000"
+  },
+  "q32_k14": {
+   "audit_fail": 0,
+   "audit_ok": 136,
+   "params": "sa 14 136 800000 seed 12 maxwit 3 t0 8 init terminal-subset audit 50000"
+  },
+  "q32_k15_secondary": {
+   "audit_fail": 0,
+   "audit_ok": 3,
+   "params": "sa 15 60 300000 seed 9 maxwit 3 t0 8 init terminal-subset audit 50000"
+  }
+ },
+ "witnesses": {
+  "q25_k12": [
+   28,
+   106,
+   120,
+   160,
+   197,
+   271,
+   287,
+   386,
+   415,
+   478,
+   584,
+   623
+  ],
+  "q27_k12": [
+   129,
+   187,
+   190,
+   227,
+   240,
+   282,
+   295,
+   309,
+   449,
+   463,
+   489,
+   615
+  ],
+  "q27_k13_secondary": [
+   19,
+   121,
+   194,
+   225,
+   232,
+   274,
+   409,
+   424,
+   476,
+   496,
+   604,
+   681,
+   691
+  ],
+  "q32_k14": [
+   37,
+   40,
+   151,
+   271,
+   298,
+   329,
+   463,
+   491,
+   503,
+   544,
+   617,
+   706,
+   787,
+   930
+  ],
+  "q32_k15_secondary": [
+   38,
+   48,
+   102,
+   132,
+   143,
+   205,
+   271,
+   323,
+   514,
+   587,
+   657,
+   691,
+   706,
+   846,
+   909
+  ]
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "totalConfigs": 60,
+ "l1l2Cfgs": 26,
+ "searchDeadCfgs": 32,
+ "aliveCfgs": 2,
+ "nSettings": 20,
+ "inconsistent": [],
+ "rows": [
+  {
+   "setting": "-1,1,2",
+   "cert": "mod8",
+   "nConfigs": 6,
+   "l1l2": 6,
+   "searchDead": 0,
+   "alive": 0,
+   "configs": [
+    "1|0/2/3",
+    "2|0/1/3",
+    "2|1/3/4",
+    "3|1/2/4",
+    "3|2/4/5",
+    "4|2/3/5"
+   ]
+  },
+  {
+   "setting": "-1,1,3",
+   "cert": "mod8",
+   "nConfigs": 4,
+   "l1l2": 4,
+   "searchDead": 0,
+   "alive": 0,
+   "configs": [
+    "1|0/2/4",
+    "2|1/3/5",
+    "3|0/2/4",
+    "4|1/3/5"
+   ]
+  },
+  {
+   "setting": "-1,1,4",
+   "cert": "mod8",
+   "nConfigs": 2,
+   "l1l2": 2,
+   "searchDead": 0,
+   "alive": 0,
+   "configs": [
+    "1|0/2/5",
+    "4|0/3/5"
+   ]
+  },
+  {
+   "setting": "-1,2,3",
+   "cert": "mod9",
+   "nConfigs": 4,
+   "l1l2": 0,
+   "searchDead": 4,
+   "alive": 0,
+   "configs": [
+    "1|0/3/4",
+    "2|1/4/5",
+    "3|0/1/4",
+    "4|1/2/5"
+   ]
+  },
+  {
+   "setting": "-1,2,4",
+   "cert": "mod16",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 2,
+   "alive": 0,
+   "configs": [
+    "1|0/3/5",
+    "4|0/2/5"
+   ]
+  },
+  {
+   "setting": "-1,3,4",
+   "cert": "mod9",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 2,
+   "alive": 0,
+   "configs": [
+    "1|0/4/5",
+    "4|0/1/5"
+   ]
+  },
+  {
+   "setting": "-2,-1,2",
+   "cert": "mod16",
+   "nConfigs": 4,
+   "l1l2": 0,
+   "searchDead": 4,
+   "alive": 0,
+   "configs": [
+    "2|0/1/4",
+    "2|0/3/4",
+    "3|1/2/5",
+    "3|1/4/5"
+   ]
+  },
+  {
+   "setting": "-2,-1,3",
+   "cert": "mod7",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 2,
+   "alive": 0,
+   "configs": [
+    "2|0/1/5",
+    "3|0/4/5"
+   ]
+  },
+  {
+   "setting": "-2,1,3",
+   "cert": "mod8",
+   "nConfigs": 2,
+   "l1l2": 2,
+   "searchDead": 0,
+   "alive": 0,
+   "configs": [
+    "2|0/3/5",
+    "3|0/2/5"
+   ]
+  },
+  {
+   "setting": "-2,2,3",
+   "cert": "mod9",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 2,
+   "alive": 0,
+   "configs": [
+    "2|0/4/5",
+    "3|0/1/5"
+   ]
+  },
+  {
+   "setting": "-3,-2,-1",
+   "cert": "mod8",
+   "nConfigs": 6,
+   "l1l2": 6,
+   "searchDead": 0,
+   "alive": 0,
+   "configs": [
+    "0|1/2/3",
+    "1|2/3/4",
+    "2|3/4/5",
+    "3|0/1/2",
+    "4|1/2/3",
+    "5|2/3/4"
+   ]
+  },
+  {
+   "setting": "-4,-2,-1",
+   "cert": "mod7",
+   "nConfigs": 4,
+   "l1l2": 0,
+   "searchDead": 4,
+   "alive": 0,
+   "configs": [
+    "0|1/2/4",
+    "1|2/3/5",
+    "4|0/2/3",
+    "5|1/3/4"
+   ]
+  },
+  {
+   "setting": "-4,-3,-1",
+   "cert": "mod8",
+   "nConfigs": 4,
+   "l1l2": 4,
+   "searchDead": 0,
+   "alive": 0,
+   "configs": [
+    "0|1/3/4",
+    "1|2/4/5",
+    "4|0/1/3",
+    "5|1/2/4"
+   ]
+  },
+  {
+   "setting": "-4,-3,-2",
+   "cert": "mod9",
+   "nConfigs": 4,
+   "l1l2": 0,
+   "searchDead": 4,
+   "alive": 0,
+   "configs": [
+    "0|2/3/4",
+    "1|3/4/5",
+    "4|0/1/2",
+    "5|1/2/3"
+   ]
+  },
+  {
+   "setting": "-5,-2,-1",
+   "cert": "Pell-intersection(H=10 only, u1<=1e40)",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 0,
+   "alive": 2,
+   "configs": [
+    "0|1/2/5",
+    "5|0/3/4"
+   ]
+  },
+  {
+   "setting": "-5,-3,-1",
+   "cert": "mod8",
+   "nConfigs": 2,
+   "l1l2": 2,
+   "searchDead": 0,
+   "alive": 0,
+   "configs": [
+    "0|1/3/5",
+    "5|0/2/4"
+   ]
+  },
+  {
+   "setting": "-5,-3,-2",
+   "cert": "mod8",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 2,
+   "alive": 0,
+   "configs": [
+    "0|2/3/5",
+    "5|0/2/3"
+   ]
+  },
+  {
+   "setting": "-5,-4,-1",
+   "cert": "factorization (u1-v)(u1+v)=3",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 2,
+   "alive": 0,
+   "configs": [
+    "0|1/4/5",
+    "5|0/1/4"
+   ]
+  },
+  {
+   "setting": "-5,-4,-2",
+   "cert": "mod16",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 2,
+   "alive": 0,
+   "configs": [
+    "0|2/4/5",
+    "5|0/1/3"
+   ]
+  },
+  {
+   "setting": "-5,-4,-3",
+   "cert": "mod8",
+   "nConfigs": 2,
+   "l1l2": 0,
+   "searchDead": 2,
+   "alive": 0,
+   "configs": [
+    "0|3/4/5",
+    "5|0/1/2"
+   ]
+  }
+ ]
+}

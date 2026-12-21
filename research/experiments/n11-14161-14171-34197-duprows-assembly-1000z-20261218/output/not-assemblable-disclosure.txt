@@ -1,0 +1,12 @@
+# class-14161/14171/34197 rows NOT assemblable from public main
+# 34197 r3013 / r3014: already in the ledger as verdict-only
+#   baseline rows (serving_class 34197, source
+#   baseline:143rd-asm-16513); counted in rows_measured_base=2;
+#   NOT re-assembled (double-count guard). Partners r659/r696
+#   are ledgered full rows and were cross-checked node-exact.
+# 15601: lane complete (219th, tile r2780-r2835, 56/56 gate +
+#   third in the 0830Z census) but ZERO of its rows appear in
+#   the 0830Z closed-groups (machine-checked overlap=0), so no
+#   dup rows are assemblable for 15601 from public main.
+# all remaining rows of the three tiles: worklist-unique keys,
+#   mount-side probe-worklist (sha256 202992f5...) only.

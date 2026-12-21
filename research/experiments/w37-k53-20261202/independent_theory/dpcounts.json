@@ -1,0 +1,261 @@
+{
+ "q3": {
+  "q": 3,
+  "n_points": 40,
+  "n_lines": 40,
+  "n_double_planes": 240,
+  "expected_pairs": 240,
+  "size_of_D": 16,
+  "build_seconds": 0.01,
+  "n_double_planes_formula": 240,
+  "N1_point_values": [
+   132
+  ],
+  "N1_point_formula": 132,
+  "N1_point_ok": true,
+  "sum_over_points_N1": 5280,
+  "nD_times_D": 5280,
+  "identity_point": true,
+  "Nline_values": [
+   42
+  ],
+  "Nline_formula": 42,
+  "Nline_ok": true,
+  "sum_over_lines_Nline": 1680,
+  "nD_times_lines_in_D": 1680,
+  "identity_line": true,
+  "N2_collinear": 69,
+  "N2_noncollinear": 72,
+  "N2_collinear_sample": [
+   69
+  ],
+  "N2_classes_well_defined": true,
+  "N2_repr": {
+   "collinear": [
+    0,
+    4
+   ],
+   "noncollinear": [
+    0,
+    1
+   ]
+  },
+  "n_collinear_pairs": 240,
+  "n_noncollinear_pairs": 540,
+  "identity_pairs": {
+   "lhs": 55440,
+   "rhs": 55440,
+   "ok": true
+  },
+  "N2_average_over_all_pairs": 71.0769,
+  "N3": {
+   "three_collinear": {
+    "triple": [
+     0,
+     4,
+     5
+    ],
+    "value": 42
+   },
+   "two_plus_one": {
+    "triple": [
+     0,
+     4,
+     1
+    ],
+    "value": 36
+   },
+   "general_position": {
+    "triple": [
+     0,
+     1,
+     2
+    ],
+    "value": 48
+   }
+  },
+  "seconds": 0.02
+ },
+ "q5": {
+  "q": 5,
+  "n_points": 156,
+  "n_lines": 156,
+  "n_double_planes": 2340,
+  "expected_pairs": 2340,
+  "size_of_D": 36,
+  "build_seconds": 0.16,
+  "n_double_planes_formula": 2340,
+  "N1_point_values": [
+   840
+  ],
+  "N1_point_formula": 840,
+  "N1_point_ok": true,
+  "sum_over_points_N1": 131040,
+  "nD_times_D": 131040,
+  "identity_point": true,
+  "Nline_values": [
+   165
+  ],
+  "Nline_formula": 165,
+  "Nline_ok": true,
+  "sum_over_lines_Nline": 25740,
+  "nD_times_lines_in_D": 25740,
+  "identity_line": true,
+  "N2_collinear": 290,
+  "N2_noncollinear": 300,
+  "N2_collinear_sample": [
+   290
+  ],
+  "N2_classes_well_defined": true,
+  "N2_repr": {
+   "collinear": [
+    0,
+    6
+   ],
+   "noncollinear": [
+    0,
+    1
+   ]
+  },
+  "n_collinear_pairs": 2340,
+  "n_noncollinear_pairs": 9750,
+  "identity_pairs": {
+   "lhs": 3603600,
+   "rhs": 3603600,
+   "ok": true
+  },
+  "N2_average_over_all_pairs": 298.0645,
+  "N3": {
+   "three_collinear": {
+    "triple": [
+     0,
+     6,
+     7
+    ],
+    "value": 165
+   },
+   "two_plus_one": {
+    "triple": [
+     0,
+     6,
+     1
+    ],
+    "value": 100
+   },
+   "general_position": {
+    "triple": [
+     0,
+     1,
+     2
+    ],
+    "value": 180
+   }
+  },
+  "seconds": 0.3
+ },
+ "q7": {
+  "q": 7,
+  "n_points": 400,
+  "n_lines": 400,
+  "n_double_planes": 11200,
+  "expected_pairs": 11200,
+  "size_of_D": 64,
+  "build_seconds": 0.7,
+  "n_double_planes_formula": 11200,
+  "N1_point_values": [
+   2968
+  ],
+  "N1_point_formula": 2968,
+  "N1_point_ok": true,
+  "sum_over_points_N1": 1187200,
+  "nD_times_D": 1187200,
+  "identity_point": true,
+  "Nline_values": [
+   420
+  ],
+  "Nline_formula": 420,
+  "Nline_ok": true,
+  "sum_over_lines_Nline": 168000,
+  "nD_times_lines_in_D": 168000,
+  "identity_line": true,
+  "N2_collinear": 763,
+  "N2_noncollinear": 784,
+  "N2_collinear_sample": [
+   763
+  ],
+  "N2_classes_well_defined": true,
+  "N2_repr": {
+   "collinear": [
+    0,
+    8
+   ],
+   "noncollinear": [
+    0,
+    1
+   ]
+  },
+  "n_collinear_pairs": 11200,
+  "n_noncollinear_pairs": 68600,
+  "identity_pairs": {
+   "lhs": 62328000,
+   "rhs": 62328000,
+   "ok": true
+  },
+  "N2_average_over_all_pairs": 781.0526,
+  "N3": {
+   "three_collinear": {
+    "triple": [
+     0,
+     8,
+     9
+    ],
+    "value": 420
+   },
+   "two_plus_one": {
+    "triple": [
+     0,
+     8,
+     1
+    ],
+    "value": 196
+   },
+   "general_position": {
+    "triple": [
+     0,
+     1,
+     2
+    ],
+    "value": 448
+   }
+  },
+  "k53": {
+   "sum_cD": 157304,
+   "mean_cD": 14.045,
+   "n_pairs_in_C": 1378,
+   "N2_collinear": 763,
+   "N2_noncollinear": 784,
+   "N2_average_all_pairs": 781.0526,
+   "mean_floor": 14,
+   "remainder": 504,
+   "lb_moment2": {
+    "15": 1026256,
+    "20": 1026256,
+    "23": 1026256,
+    "30": 1026256,
+    "39": 1026256,
+    "45": 1026256,
+    "46": 1026256,
+    "53": 1026256
+   },
+   "ub_moment2": {
+    "at_a_min_24": 1079848,
+    "at_a_max_1378": 1051414,
+    "min_over_a": 1051414,
+    "argmin_a": 1378
+   },
+   "verdict_moment2": "no contradiction",
+   "cap_needed_for_contradiction": 54
+  },
+  "seconds": 1.8
+ }
+}

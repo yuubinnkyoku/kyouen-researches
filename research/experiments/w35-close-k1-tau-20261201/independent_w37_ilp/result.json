@@ -1,0 +1,209 @@
+{
+ "board": {
+  "q": 7,
+  "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 over F_7",
+  "points": 400,
+  "lines": 400,
+  "planes": 400,
+  "line_size": 8,
+  "lines_per_point": 8,
+  "points_per_plane": 57,
+  "isotropic_pairs": 11200,
+  "verification": {
+   "n_points": 400,
+   "n_lines": 400,
+   "n_planes": 400,
+   "line_size_ok": true,
+   "lines_unique": true,
+   "lines_per_point": 8,
+   "lines_per_point_ok": true,
+   "planes_ok": true,
+   "lines_isotropic": true,
+   "lines_are_2spaces": true,
+   "isotropic_pairs": 11200,
+   "pair_count_matches": true,
+   "every_isotropic_pair_on_exactly_one_line": true,
+   "every_line_pair_isotropic": true,
+   "plane_has_8_lines_meeting_in_radical": true,
+   "radicals_bijective": true,
+   "ok": true
+  },
+  "point_transitive": true,
+  "point_transitivity_orbit": 400
+ },
+ "status": "time_limit",
+ "solution": null,
+ "verified": false,
+ "plane_histogram": null,
+ "dual_bound": 0.0,
+ "seconds": 710.4,
+ "detail": {
+  "objective_convention": "F = sum over 400 lines of |L cap S| - 3; F=0 iff 3-ovoid",
+  "lp": {
+   "stage": "lp",
+   "board_build_seconds": 3.758,
+   "p0": 57,
+   "seconds": 0.186,
+   "unfixed_status": 0,
+   "unfixed_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "unfixed_sum_x": 149.99999999999937,
+   "unfixed_min_x": 0.0,
+   "unfixed_max_x": 1.795789055032836,
+   "unfixed_is_uniform": false,
+   "fixed_status": 0,
+   "fixed_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fixed_sum_x": 150.00000000000009,
+   "fixed_min_x": 0.0,
+   "fixed_max_x": 1.890879401595665,
+   "fixed_integral": false,
+   "fixed_residual": 2.859934511434403e-13
+  },
+  "mipa": {
+   "stage": "mipa",
+   "objective": "minimize sum_p x_p (LP bound 150)",
+   "board_build_seconds": 3.557,
+   "seconds": 170.043,
+   "time_limit": 170.0,
+   "status": 1,
+   "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "fun": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "mip_node_count": null,
+   "solution_found": false
+  },
+  "mipb": {
+   "stage": "mipb",
+   "objective": "min total violation F = 1200 - 8*sum x, subject to A x <= 3",
+   "board_build_seconds": 3.609,
+   "seconds": 170.035,
+   "time_limit": 170.0,
+   "status": 1,
+   "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+   "fun": -139.0,
+   "mip_dual_bound": -149.99999999999798,
+   "mip_gap": 0.07913669064746749,
+   "mip_node_count": 1915,
+   "solution_found": false,
+   "F_lower_bound": 1.6143530956469476e-11,
+   "sum_x_incumbent": 139.0,
+   "F_incumbent": 88.0,
+   "x_integral": true,
+   "sum_x": 139,
+   "violation_F": 88,
+   "line_sums_hist": {
+    "2": 88,
+    "3": 312
+   },
+   "max_line_sum": 3
+  },
+  "mipc_strong_symmetry_break": {
+   "stage": "mipb",
+   "objective": "min total violation F = 1200 - 8*sum x, subject to A x <= 3",
+   "board_build_seconds": 2.987,
+   "seconds": 110.08,
+   "time_limit": 110.0,
+   "status": 1,
+   "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+   "fun": -138.0,
+   "mip_dual_bound": -149.99999999999991,
+   "mip_gap": 0.08695652173912982,
+   "mip_node_count": 813,
+   "solution_found": false,
+   "F_lower_bound": 6.821210263296962e-13,
+   "sum_x_incumbent": 138.0,
+   "F_incumbent": 96.0,
+   "x_integral": true,
+   "sum_x": 138,
+   "violation_F": 96,
+   "line_sums_hist": {
+    "1": 5,
+    "2": 86,
+    "3": 309
+   },
+   "max_line_sum": 3
+  },
+  "dfs": {
+   "stage": "dfs",
+   "board_build_seconds": 3.793,
+   "p0": 57,
+   "node_cap": 3000000,
+   "time_cap": 150.0,
+   "solution_found": false,
+   "solution": null,
+   "nodes": 275200,
+   "seconds": 150.004,
+   "abort": "time_cap",
+   "root_conflict": false
+  },
+  "dfsc_strong_symmetry_break": {
+   "stage": "dfs",
+   "board_build_seconds": 2.972,
+   "p0": 57,
+   "node_cap": 3000000,
+   "time_cap": 110.0,
+   "solution_found": false,
+   "solution": null,
+   "strong_symmetry_break": {
+    "p0": 57,
+    "M1": [
+     1,
+     57,
+     64,
+     71,
+     78,
+     85,
+     92,
+     99
+    ],
+    "q_in": [
+     1,
+     64
+    ],
+    "q_out": [
+     71,
+     78,
+     85,
+     92,
+     99
+    ],
+    "two_transitive": true,
+    "line_transitive": true,
+    "perm_group_order": 42
+   },
+   "nodes": 199424,
+   "seconds": 110.05,
+   "abort": "time_cap",
+   "root_conflict": false
+  },
+  "verification": null,
+  "symmetry_breaking": "x_{p0}=1 for p0=(1,0,0,0); WLOG because the transvection subgroup acts transitively on the 400 points (checked). Stronger break: p0 plus a 2-transitive AGL(1,7) action on the 7 points of one line M1 through p0 lets us fix M1 cap S = {p0,q1,q2} (see symmetry_break.json).",
+  "symmetry_break": {
+   "p0": 57,
+   "M1": [
+    1,
+    57,
+    64,
+    71,
+    78,
+    85,
+    92,
+    99
+   ],
+   "q_in": [
+    1,
+    64
+   ],
+   "q_out": [
+    71,
+    78,
+    85,
+    92,
+    99
+   ],
+   "two_transitive": true,
+   "line_transitive": true,
+   "perm_group_order": 42
+  }
+ }
+}

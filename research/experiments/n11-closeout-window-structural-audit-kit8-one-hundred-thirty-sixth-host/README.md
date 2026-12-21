@@ -1,0 +1,47 @@
+# n11 closeout window structural audit kit 8 - one hundred thirty-sixth host
+
+## Scope
+
+Structural audit of the session closeout window **(c5a256d9704977e43f2c992b9e3d8a075e66205e, a65fe80883cb270304b9c05ca713def248f5cbf8]** on `main` of `yuubinnkyoku/kyouen-researches`. The window contains exactly 3 commits, all from this same 136th-host session:
+
+| commit | kit | files | adds |
+| --- | --- | --- | --- |
+| `09be8ccf` | kit 5: closeout window structural audit of (89d586db, c5a256d9] | 5 | 587 |
+| `b9f3046f` | kit 6: second-host content verification of four-row-q6-subwall-census-20261205 | 5 | 579 |
+| `a65fe808` | kit 7: second-host re-execution of the 5 largest q6 subwall census artifacts | 5 | 337 |
+
+Window totals: 15 paths, all `added`, 0 deletions (connector stats report no deletions field on these commits; 0-normalization disclosed), addsSum **1503**.
+
+## What was verified (this session, live)
+
+1. **Live re-collection**: `get_commit` per window commit at collection HEAD `a65fe808`; per-commit file lists, statuses, additions and stats recorded in the embedded RECOL.
+2. **15/15 blob fetch at pinned commit SHAs**: every window path was fetched with `get_file_contents(sha=<commit>)`, so the audit is immune to later file changes on a moving branch tip. All 15 fetched contents hash to git blob sha1 values identical to the SHA reported by the connector, and identical to the values recorded in the embedded PINS.
+3. **Line-count identity 15/15**: the number of lines in each fetched file equals that file's `stats.additions` entry, cross-verifying the connector's additions arithmetic against real content.
+4. **MANIFEST sha256 recheck 12/12**: each kit commit ships a `MANIFEST-sha256`; all 12 listed sha256 values recomputed from the fetched files and matched.
+5. **Offline structural script** (`scripts/closeout-window-structural-audit-kit8-one-hundred-thirty-sixth-host.py`, 422 lines): embedded RECOL + 15 PINS + 3 embedded MANIFESTs, checks [0]-[6] and controls A-F. Two runs byte-identical (md5 `444503f1a026bfc6b259de86a0cc658a`, 38 lines, FAILURES: 0).
+
+## Script checks
+
+- [0] pin closure: PINS (commit, path) set == RECOL (sha, filename) set, 15/15; pin sha format 40-hex.
+- [1] recount: all 15 statuses `added`; deletions 0 (disclosed normalization); per-commit addsSum == stats.additions 3/3 (587/579/337); window addsSum 1503.
+- [2] line identity: each pin's fetched line count == the file's additions, 15/15.
+- [3] timestamps strictly increasing: 18:48:42Z < 18:52:48Z < 18:57:44Z.
+- [4] namespace isolation: each commit touches exactly 1 experiment namespace (4 files) plus its own 1 session log; 3 pairwise-disjoint namespaces over 12 namespace files; 3 distinct session logs.
+- [5] embedded MANIFESTs: 4 lines x 3 kits; each path set equals the kit's 4 published non-MANIFEST paths; sha256 fields 64-hex.
+- [6] window bounds: upper bound `a65fe808` present as a window commit, lower bound `c5a256d9` absent, exactly 3 commits.
+
+## Controls (all fire)
+
+A tampered pin (hex format broken) -> bad==1. B missing pin -> closure mismatch. C tampered RECOL additions -> per-commit addsSum mismatch. D swapped dates -> non-monotonic detection. E cross-namespace path swap -> isolation detection. F no-op restore -> FAILURES: 0.
+
+## Disclosure
+
+- At collection time HEAD was `a65fe808` (this session's kit 7), so the window consists solely of this session's own kits 5-7. At push time, a parallel-lane commit `3afc36f9` ("renumber my K1711 -> K1713", author date 18:55:42Z, landed on top of `a65fe808` on `main`) had arrived; it is outside this SHA-fixed window and belongs to the next window `(a65fe808, new HEAD]`. Its author date precedes `a65fe808`'s (18:57:44Z), a delayed-push timestamp inversion of the same type as the previously documented `da8a847d` and `65c4c257`/`2c07784a` precedents.
+- Controls A and E in the first draft of the (unpublished) script were ineffective (in-alphabet sha substitution is not detectable by format checks; namespace extraction treated `output/` and `scripts/` subdirectories as separate namespaces). Both were fixed before publication; the published script is the fixed version and its two runs are byte-identical.
+- The script is offline: it verifies the embedded RECOL/PINS/MANIFEST constants and their internal consistency. The live fetch/blob-sha/line-count/MANIFEST-sha256 verification against GitHub was performed at session runtime and is recorded here and in the session log.
+
+## Epistemic statement
+
+The standard 11x11 empty board is UNKNOWN. 19 roots; two-stone root {60,27}; third move {100,108}; every closure class (12643, 13758, 14103, 16513 included) is UNKNOWN at all times. No verdict is consumed. All rows are adoption-pending scratch. WIN/LOSS rulings await the chain owner. nodes/wall_s are df-pn bookkeeping. This kit audits publication-path arithmetic and structural integrity only; it performs no measurement and makes no game-theoretic claim.
+
+Generated by Mistral Vibe.

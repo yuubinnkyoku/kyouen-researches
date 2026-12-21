@@ -1,0 +1,33 @@
+W_22: v=22 b=77 k=6 r=21 lambda=5 rank_A=22 rank(AtA)=22 spectrum=[0, 6] counts={'0': 1, '1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 1}  0.24s
+   t=0 rank=22 consistent=True d_t=0 count01=1 uniq=0/1? True
+   t=1 rank=22 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=2 rank=22 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=3 rank=22 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=4 rank=22 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=5 rank=22 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=6 rank=22 consistent=True d_t=0 count01=1 uniq=0/1? True
+   moment t=0 s=0 integral=True survives=True excluded_by=[]
+   moment t=1 s=11/3 integral=False survives=False excluded_by=['moment1']
+   moment t=2 s=22/3 integral=False survives=False excluded_by=['moment1']
+   moment t=3 s=11 integral=True survives=False excluded_by=['moment2']
+   moment t=4 s=44/3 integral=False survives=False excluded_by=['moment1']
+   moment t=5 s=55/3 integral=False survives=False excluded_by=['moment1']
+   moment t=6 s=22 integral=True survives=True excluded_by=[]
+W_23: v=23 b=253 k=7 r=77 lambda=21 rank_A=23 rank(AtA)=23 spectrum=[0, 7] counts={'0': 1, '1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0, '7': 1}  1.02s
+   t=0 rank=23 consistent=True d_t=0 count01=1 uniq=0/1? True
+   t=1 rank=23 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=2 rank=23 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=3 rank=23 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=4 rank=23 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=5 rank=23 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=6 rank=23 consistent=True d_t=0 count01=0 uniq=0/1? False
+   t=7 rank=23 consistent=True d_t=0 count01=1 uniq=0/1? True
+   moment t=0 s=0 integral=True survives=True excluded_by=[]
+   moment t=1 s=23/7 integral=False survives=False excluded_by=['moment1']
+   moment t=2 s=46/7 integral=False survives=False excluded_by=['moment1']
+   moment t=3 s=69/7 integral=False survives=False excluded_by=['moment1']
+   moment t=4 s=92/7 integral=False survives=False excluded_by=['moment1']
+   moment t=5 s=115/7 integral=False survives=False excluded_by=['moment1']
+   moment t=6 s=138/7 integral=False survives=False excluded_by=['moment1']
+   moment t=7 s=23 integral=True survives=True excluded_by=[]
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\cis-constant-intersection-20261201\independent_w2223\result.json total 1.30s

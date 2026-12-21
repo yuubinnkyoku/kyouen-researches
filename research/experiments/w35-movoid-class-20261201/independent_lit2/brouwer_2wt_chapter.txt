@@ -1,0 +1,949 @@
+Chapter 1
+Two-weight Codes
+
+
+1.1   Generalities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      2
+1.2   Codes as projective multisets . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                           2
+      1.2.1   Weights . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             3
+      1.2.2   Example . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               3
+1.3   Graphs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    3
+      1.3.1   Difference sets . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   3
+      1.3.2   Using a projective set as difference set . . . . . . . . . . . . . . . . . .                                            4
+      1.3.3   Strongly regular graphs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                             4
+      1.3.4   Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                5
+      1.3.5   Complement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    6
+      1.3.6   Duality . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           6
+      1.3.7   Field change . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                  7
+1.4   Irreducible cyclic two-weight codes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                 7
+1.5   Cyclotomy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       8
+      1.5.1   The Van Lint-Schrijver construction . . . . . . . . . . . . . . . . . . . .                                             9
+      1.5.2   The De Lange graphs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                             9
+      1.5.3   Generalizations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    10
+1.6   Rank 3 groups . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          10
+      1.6.1   One-dimensional affine rank 3 groups . . . . . . . . . . . . . . . . . . .                                             10
+1.7   Two-character sets in projective space . . . . . . . . . . . . . . . . . . . . . . . . . . .                                   11
+      1.7.1   Subspaces . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              11
+      1.7.2   Quadrics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             12
+      1.7.3   Maximal arcs and hyperovals . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                    13
+      1.7.4   Baer subspaces . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   13
+      1.7.5   Hermitean quadrics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                         13
+      1.7.6   Sporadic examples . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        14
+1.8   Nonprojective codes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                15
+1.9   Brouwer - van Eupen duality . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                            15
+      1.9.1   From projective code to two-weight code . . . . . . . . . . . . . . .                                                  15
+      1.9.2   From two-weight code to projective code . . . . . . . . . . . . . . .                                                  16
+      1.9.3   Remarks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              16
+
+
+
+
+                                                                                                                                     1
+2                              Two-weight Codes
+
+
+
+1.1    Generalities
+    A linear code C with length n, dimension m, and minimum distance d over
+the field Fq (in short, an [n, m, d]q -code) is an m-dimensional subspace of the
+vector space Fqn such that any two code words (elements of C) differ in at
+least d coordinates.
+    The weight wt(c) of the code word c is its number of nonzero coordinates.
+A weight of C is the weight of some code word in C.
+    A two-weight code is a linear code with exactly two nonzero weights.
+    A generator matrix for C is an m × n matrix M Psuch that its rows span C.
+    The weight enumerator of C is the polynomial fi X i where the coefficient
+fi of X i is the number of words of weight i in C.
+    The dual code C ⊥ of C is the (n − m)-dimensional code consisting
+                                                             P          of the
+vectors orthogonal to all of C for the inner product (u, v) = ui vi .
+
+
+
+
+1.2    Codes as projective multisets
+    Let C be a linear code of length n and dimension m over the field Fq . Let
+the m × n matrix M be a generator matrix of C.
+    The columns of M are elements of V = Fqm , the m-dimensional vector
+space over Fq , and up to coordinate permutation the code C is uniquely de-
+termined by the n-multiset of column vectors consisting of the columns of
+M.
+    Let us call a coordinate position where C is identically zero a zero position.
+The code C will have zero positions if and only if the dual code C ⊥ has words
+of weight 1. Usually, zero positions are uninteresting and can be discarded.
+    Let P V be the projective space of which the points are the 1-spaces in
+V . If C does not have zero positions, then each column c of M determines a
+projective point hci in P V , and we find a projective multiset X of size n in
+P V . Note that P V is spanned by X.
+    In this way we get a 1-1 correspondence between codes C without zero
+positions (up to equivalence) and projective multisets X (up to nonsingular
+linear transformations): If C 0 is an arbitrary code equivalent to C, and M 0 a
+generator matrix for C 0 , then M 0 = AM B, where A is a nonsingular matrix of
+order m (so that AC = C), and B is a monomial matrix of order n (a matrix
+with a single nonzero entry in each row and column), so that XB = X.
+    The code C is called projective when no two coordinate positions are de-
+pendent, i.e., when the dual code C ⊥ has minimum distance at least 3. This
+condition says that the multiset does not contain repeated points, i.e., is a set.
+                             Two-weight Codes                                  3
+
+1.2.1    Weights
+    Let Z be the (multi)set of columns of M , so that V = hZi. We can extend
+any code word u = (u(z))z∈Z ∈ C to a linear functional on V . Let X be the
+projective (multi)set in P V determined by the columns of M . For u 6= 0, let
+Hu be the hyperplane in P V defined by u(z) = 0. The weight of the code word
+u is its number of nonzero coordinates, which equals wt(u) = n − |X ∩ Hu |.
+    So, searching for codes with a large minimum distance is the same as
+searching for a projective (multi)set such that all hyperplane intersections are
+small. Searching for a code with few different weights is the same as searching
+for a projective (multi)set such that its hyperplane sections only have a few
+different sizes.
+
+
+1.2.2    Example
+    Consider codes with dimension m = 3 and minimum distance d = n − 2.
+According to the above, these correspond to subsets X of the projective plane
+P G(2, q) such that each line meets X in at most 2 points. It follows that X
+is an arc (or a double point). For odd q the best one can do is to pick a conic
+(of size q + 1) and one finds [q + 1, 3, q − 1]q codes. For even q one can pick a
+hyperoval (of size q + 2) and one finds [q + 2, 3, q]q codes. The [6, 3, 4]4 code
+is the famous hexacode ([16]).
+
+
+
+
+1.3     Graphs
+    Let Γ be a graph with vertex set S of size s, undirected, without loops
+or multiple edges. For x, y ∈ S we write x = y or x ∼ y or x 6∼ y when
+the vertices x and y are equal, adjacent, or nonadjacent, respectively. The
+adjacency matrix of Γ is the matrix A of order s with rows and columns
+indexed by S, where Axy = 1 if x ∼ y and Axy = 0 otherwise. The spectrum
+of Γ is the spectrum of A, that is, its (multi)set of eigenvalues.
+
+
+1.3.1    Difference sets
+   Given an abelian group G and a subset D of G such that D = −D and
+0∈/ D, we can define a graph Γ with vertex set G by letting x ∼ y whenever
+y − x ∈ D. This graph is known as the Cayley graph on G with difference set
+D.
+   If A is P the adjacencyPmatrix of Γ, andPχ is a character of G, then
+(Aχ)(x) = y ∼ x χ(y) = d∈D χ(x +P       d) = ( d∈D χ(d))χ(x). It follows that
+the eigenvalues of Γ are the numbers d∈D χ(d), where χ runs through the
+characters of G. In particular, the trivial character χ0 yields the eigenvalue
+|D|, the valency of Γ.
+4                              Two-weight Codes
+
+1.3.2   Using a projective set as difference set
+    Let V be a vector space of dimension m over the finite field Fq . Let X be
+a subset of size n of the point set of the projective space P V . Define a graph
+Γ with vertex set V by letting x ∼ y whenever hy − xi ∈ X. This graph has
+v = q m vertices, and is regular of valency k = (q − 1)n.
+    Let q be a power of the prime p, let ζ = e2πi/p be a primitive p-th root of
+unity, and let tr : Fq → Fp be the trace function. Let V ∗ be the dual vector
+space to V , that is the space of linear forms on V . Then the characters χ are
+of the form χa (x) = ζ tr(a(x)) , with a ∈ V ∗ . Now
+                                        
+                        X                  q if a(x) = 0
+                             χa (λx) =
+                                           0 otherwise.
+                      λ∈Fq
+                P
+It follows that d∈D χa (d) = q.|Ha ∩ X| − |X| where Ha is the hyperplane
+{hxi | a(x) = 0} in P V .
+    This can be formulated in terms of coding theory. To the set X corresponds
+a (projective) linear code C of length n and dimension m. Each a ∈ V ∗
+gives rise to the vector (a(x))x∈X indexed by X, and the collection of all
+these vectors is the code C. A code word a of weight w corresponds to a
+hyperplane Ha that meets X in n − w points, and hence to an eigenvalue
+q(n − w) − n = k − qw. The number of code words of weight w in C equals
+the multiplicity of the eigenvalue k − qw of Γ.
+
+
+1.3.3   Strongly regular graphs
+    A strongly regular graph with parameters (v, k, λ, µ) is a graph on v ver-
+tices, regular of valency k, where 0 < k < v − 1 (there are both edges and
+non-edges), such that the number of common neighbours of any two distinct
+vertices equals λ if they are adjacent, and µ if they are nonadjacent. For the
+adjacency matrix A of the graph this means that A2 = kI +λA+µ(J −I −A),
+where J is the all-1 matrix. A regular graph is strongly regular precisely when
+apart from the valency it has precisely two distinct eigenvalues. The eigenval-
+ues of Γ, that is, the eigenvalues of A, are the valency k and the two solutions
+of x2 + (µ − λ)x + µ − k = 0.
+    In the above setting, with a graph Γ on a vector space, with adjacency
+defined by a projective set X as difference set, the graph Γ will be strongly
+regular precisely when |H ∩ X| takes only two different values for hyperplanes
+H, that is, when the code corresponding to X is a two-weight code.
+    This 1-1-1 correspondence between projective two-weight codes, projective
+sets that meet the hyperplanes in two cardinalities (these are known as 2-
+character sets), and strongly regular graphs defined on a vector space by a
+projective difference set, is due to Delsarte [21].
+    The more general case of a code C with dual C ⊥ of minimum distance at
+least 2 corresponds to a multiset X. Brouwer & van Eupen [10] gives a 1-1
+                              Two-weight Codes                                5
+
+correspondence between arbitrary projective codes and arbitrary two-weight
+codes. See §1.9 below.
+   A survey of two-weight codes was given by Calderbank & Kantor [13].
+Additional families and examples are given in [19], [18]. In [7] numerical data
+(such as the number of nonisomorphic codes and the order of the automor-
+phism group) is given for small cases.
+
+
+1.3.4    Parameters
+   Let V ba a vector space of dimension m over Fq . Let X be a subset of size
+n of the point set of P V , that meets hyperplanes in either m1 or m2 points,
+where m1 > m2 . Let f1 and f2 be the numbers of such hyperplanes. Then f1
+and f2 satisfy
+                                               qm − 1
+                                      f1 + f2 =        ,
+                                                q−1
+                                                 q m−1 − 1
+                               f1 m1 + f2 m2 = n            ,
+                                                    q−1
+                                                         q m−2 − 1
+             f1 m1 (m1 − 1) + f2 m2 (m2 − 1) = n(n − 1)
+                                                            q−1
+and it follows that
+
+   (q m − 1)m1 m2 − n(q m−1 − 1)(m1 + m2 − 1) + n(n − 1)(q m−2 − 1) = 0,
+
+so that in particular n | (q m − 1)m1 m2 .
+   The corresponding two-weight code is a q-ary linear code with dimension
+m, length n, weights w1 = n − m1 and w2 = n − m2 , minimum distance w1 ,
+and weight enumerator 1 + (q − 1)f1 X w1 + (q − 1)f2 X w2 .
+                       1
+   Here (q − 1)f1 = w2 −w1
+                           (w2 (q m − 1) − nq m−1 (q − 1)).
+   The corresponding strongly regular graph Γ has parameters
+
+                              v = qm ,
+                              k = (q − 1)n,
+                              r = qm1 − n,
+                              s = qm2 − n,
+                              λ = µ + r + s,
+                                             w1 w2
+                              µ = rs + k = m−2 ,
+                                              q
+                              f = (q − 1)f1 ,
+                              g = (q − 1)f2 ,
+
+where r, s are the eigenvalues of Γ other than k (with r ≥ 0 > s) and f, g their
+multiplicities.
+6                                Two-weight Codes
+
+    For example, the hyperoval in P G(2, 4) (m = 3, q = 4, n = 6) gives the
+linear [6, 3, 4]4 code (with weight enumerator 1+45X 4 +18X 6 ), but also corre-
+sponds to a strongly regular graph with parameters (v, k, λ, µ) = (64, 18, 2, 6)
+and spectrum 181 245 (−6)18 .
+   It is not often useful, but one can also check the definition of strong reg-
+ularity directly. The graph Γ defined by the difference set X will be strongly
+regular with constants λ, µ if and only if each point outside X is collinear with
+µ ordered pairs of points of X, while each point p inside X is collinear with
+λ − (q − 2) ordered pairs of points of X \ {p}.
+
+
+1.3.5    Complement
+    Passing from a 2-character set X to its complement corresponds to passing
+from the strongly regular graph to its complement. The two-weight codes
+involved have a more complicated relation and will look very different, with
+different lengths and minimum distances.
+    For example, the dual of the ternary Golay code is a [11, 5, 6]3 -code with
+weights 6 and 9. It corresponds to an 11-set in P G(4, 3) such that hyperplanes
+meet it in 5 or 2 points. Its complement is a 110-set in P G(4, 3) such that
+hyperplanes meet it in 35 or 38 points. It corresponds to a [110, 5, 72]3 -code
+with weights 72 and 75.
+
+
+1.3.6    Duality
+    Suppose X is a subset of the point set of P V that meets hyperplanes in
+either m1 or m2 points. We find a subset Y of the point set of the dual space
+P V ∗ consisting of the hyperplanes that meet X in m1 points. Also Y is a
+2-character set. If each point of P V is on n1 or n2 hyperplanes in Y , with
+                          m−2
+                              −1)−m2 (q m−1 −1)
+n1 > n2 , then n2 = n(q (q−1)(m    1 −m2 )
+                                                and (m1 − m2 )(n1 − n2 ) = q m−2 . It
+follows that the difference of the weights in a projective two-weight code is a
+power of the characteristic. (This is a special case of the duality for translation
+association schemes. See [22], §2.6, and [9], §2.10B.)
+    To a pair of complementary sets or graphs belongs a dual pair of comple-
+mentary sets or graphs. The valencies k, v − k − 1 of the dual graph are the
+multiplicities f1 , f2 of the graph.
+    Let C be the two-weight code belonging to X. Then the graph belonging
+to Y has vertex set C, where code words are joined when their difference has
+weight w1 .
+    For example, for the above [11, 5, 6]3 -code (with weight enumerator 1 +
+132X 6 + 110X 9 ) the corresponding strongly regular graph has parameters
+(v, k, λ, µ) = (243, 22, 1, 2) and spectrum 221 4132 (−5)110 . One of the two
+dual graphs has parameters (v, k, λ, µ) = (243, 110, 37, 60) and spectrum
+1101 2220 (−25)22 . The corresponding two-weight code is a [55, 5, 36]3 -code
+with weights 36 and 45.
+                                 Two-weight Codes                                       7
+
+1.3.7     Field change
+    Our graphs are defined by a difference set in an abelian group, and are
+independent of a multiplicative field structure we put on that additive group.
+    Suppose V is a vector space of dimension m over F , where F has a subfield
+F0 with [F : F0 ] = e, say F = Fq , F0 = Fr , with q = re . Let V0 be V , but
+regarded as a vector space (of dimension me) over F0 . Each projective point
+                          q−1
+in P V corresponds to r−1     projective points in P V0 . If our graph belonged
+to a projective subset X of size n of P V , it also belongs to a set X0 of
+       q−1
+size n r−1 of P V0 . If the intersection numbers were mi before, they will be
+r e −1     r e−1 −1
+ r−1 mi +     r−1 (n − mi ) now. We see that a q-ary code of dimension m,
+length n, and weights wi becomes an r-ary code of dimension me, length
+   q−1
+n r−1  and weights wi rq .
+
+
+
+
+1.4     Irreducible cyclic two-weight codes
+   In the case of a vector space that is a field F , one conjectures that all
+examples are known of difference sets that are subgroups of the multiplicative
+group F ∗ containing the multiplicative group of the base field.
+
+Conjecture 1.4.1 (Schmidt & White [62], Conj. 4.4; cf. [35], Conj. 1.2)
+Let F be a finite field of order q = pf . Suppose 1 < e | (q − 1)/(p − 1) and let
+D be the subgroup of F ∗ of index e. If the Cayley graph on F with difference
+set D is strongly regular, then one of the following holds:
+    (i) (subfield case) D is the multiplicative group of a subfield of F .
+    (ii) (semiprimitive case) There exists a positive integer l such that pl ≡ −1
+(mod u).
+    (iii) (exceptional case) |F | = pf , and (e, p, f ) takes one of the following
+eleven values: (11, 3, 5), (19, 5, 9), (35, 3, 12), (37, 7, 9), (43, 11, 7), (67, 17, 33),
+(107, 3, 53), (133, 5, 18), (163, 41, 81), (323, 3, 144), (499, 5, 249).
+
+   In each of the mentioned cases the graph is strongly regular. These graphs
+correspond to two-weight codes over Fp .
+   Since F ∗ has a partition into cosets of D, the point set of the projective
+space P F is partitioned into isomorphic copies of the two-intersection set
+X = {hdi | d ∈ D}.
+   See also [60], [28], [65].
+8                                       Two-weight Codes
+
+
+
+1.5       Cyclotomy
+    More generally, the difference set D can be be a union of cosets of a
+subgroup of F ∗ , for some finite field F . Let F = Fq where q = pf , p is prime,
+and let e | q −1, say q = em+1. Let K ⊆ F∗q be the subgroup of the e-th powers
+(so that |K| = m). Let α be a primitive    element of Fq . For J ⊆ {0, 1, . . . , e−1}
+put u := |J| and D := DJ := {αj K | j ∈ J} = {αie+j | j ∈ J, 0 ≤ i < m}.
+                                S
+Define a graph Γ = ΓJ with vertex set Fq and edges (x, y) whenever y −x ∈ D.
+Note that Γ will be undirected if q is even or e|(qP− 1)/2.
+    As before, the eigenvalues of Γ are the sums d∈D χ(d) for the characters
+χ of F . Their explicit determination requires some theory of Gauss sums. Let
+us write Aχ = θ(χ)χ. Clearly, θ(1) = mu, the valency of Γ. Now assume
+χ 6= 1. Then χ = χg for some g, where
+
+                                                        2πi
+                                  χg (αj ) = exp(           tr(αj+g ))
+                                                         p
+and tr : Fq → Fp is the trace function. If µ is any multiplicative character of
+order e (say, µ(αj ) = ζ j , where ζ = exp( 2πi
+                                             e )), then
+
+                              e−1               
+                              X                     e     if µ(x) = 1
+                                     µi (x) =
+                                                    0     otherwise.
+                               i=0
+
+Hence,
+                                                                           e−1
+                 X                XX                         1XX           X
+    θ(χg ) =           χg (d) =             χj+g (y) =            χj+g (x)     µi (x) =
+                                                             e  ∗          i=0
+                 d∈D              j∈J y∈K                     j∈J x∈Fq
+
+                  e−1 X                           e−1
+          1X      X                       1X      X
+      =     (−1 +       χj+g (x)µi (x)) =   (−1 +     µ−i (αj+g )Gi )
+          e       i=1
+                                          e       i=1
+           j∈J                x6=0                            j∈J
+
+                                                         i
+                                     P
+where Gi is the Gauss sum x6=0 χ0 (x)µ (x).
+  In a few cases these sums can be evaluated.
+
+Proposition 1.5.1 (Stickelberger and Davenport & Hasse; see [56])
+Suppose e > 2 and p is semiprimitive mod e, i.e., there exists an l such that
+pl ≡ −1 (mod e). Choose l minimal and write f = 2lt. Then
+                                                      √
+                                      Gi = (−1)t+1 εit q,
+
+where
+                                     if e is even and (pl + 1)/e is odd
+                          
+                              −1
+                   ε=
+                              +1     otherwise.
+                                 Two-weight Codes                                9
+
+    Under the hypotheses of this proposition, we have
+e−1               e−1                                       √
+                                                      (−1)t q
+                                               
+                                    t+1 it √                         if r 6= 1,
+X                 X
+     −i  j+g            −i(j+g)
+    µ (α )Gi =        ζ         (−1) ε q =            t+1 √
+                                                 (−1)       q(e − 1) if r = 1,
+i=1                   i=1
+                     −j−g t
+where r = rg,j = ζ          ε (so that re = εet = 1), and hence
+                   u            √            √
+        θ(χg ) =     (−1 + (−1)t q) + (−1)t+1 q . #{j ∈ J | rg,j = 1}.
+                   e
+If we abbreviate the cardinality in this formula with # then: If εt = 1 then
+# = 1 if g ∈ −J (mod e), and # = 0 otherwise. If εt = −1 (then e is even and
+p is odd) then # = 1 if g ∈ 21 e − J (mod e), and # = 0 otherwise. We proved:
+Theorem 1.5.2 ([3], [12]) Let q = pf , p prime, f = 2lt and e | pl + 1 | q − 1.
+Let u = |J|, 1 ≤ u ≤ e − 1. Then the graphs ΓJ are strongly regular with
+eigenvalues
+                    k = q−1
+                         e u√                   with multiplicity 1,
+                u           t
+                  (−1 + (−1)  q)                with multiplicity q − 1 − k,
+                      t√         t+1 √
+                e
+        u
+        e (−1 + (−1)        q) + (−1)       q   with multiplicity k.
+
+    The will yield two-weight codes over Fr in case K is invariant under mul-
+                                                       q−1
+tiplication by nonzero elements in Fr , i.e., when e | r−1 . This is always true
+          l
+for r = p , but also happens, for example, when q = p2lt , r = plt , e | pl + 1 and
+t is odd.
+
+
+1.5.1    The Van Lint-Schrijver construction
+   Van Lint & Schrijver [53] use the above setup in case e is an odd prime,
+and p primitive mod e (so that l = (e − 1)/2 and f = (e − 1)t), and notice
+                                                i
+that the group G consisting of the maps x 7→ axp + b, where a ∈ K and b ∈ F
+and i ≥ 0 acts as a rank 3 group on F .
+
+
+1.5.2    The De Lange graphs
+   De Lange [51] found that one gets strongly regular graphs in the following
+three cases (that are not semiprimitive).
+                             p   f     e             J
+                             3   8    20 {0, 1, 4, 8, 11, 12, 16}
+                             3    8   16 {0, 1, 2, 8, 10, 11, 13}
+                             2   12   45        {0, 5, 10}
+
+One finds two-weight codes over Fr for r = 9, 3, 8, respectively.
+    This last graph can be viewed as a graph with vertex set Fq3 for q = 16
+such that each vertex has a unique neighbour in each of the q 2 + q + 1 = 273
+directions.
+10                                  Two-weight Codes
+
+1.5.3     Generalizations
+    The examples given by De Lange and by Ikuta & Munemasa [45, 46]
+(p = 2, f = 20, e = 75, J = {0, 3, 6, 9, 12} and p = 2, f = 21, e = 49, J =
+{0, 1, 2, 3, 4, 5, 6}) and the sporadic cases of the Schmidt-White Conjecture
+1.4.1 were generalized by Feng & Xiang [32], Ge, Xiang & Yuan [35],
+Momihara [57], and Wu [66], who find several further infinite families of
+strongly regular graphs. See also [58].
+
+
+
+
+1.6     Rank 3 groups
+    Let Γ be a graph and G a group of automorphisms of Γ. The group G is
+called rank 3 when it is transitive on vertices, edges, and non-edges. In this
+case, the graph Γ is strongly regular (or complete or empty).
+    All rank 3 groups have been classified in a series of papers by Foulser,
+Kallaher, Kantor, Liebler, Liebeck, Saxl and others. The affine case that in-
+terests us here was finally settled by Liebeck [52]
+
+
+1.6.1     One-dimensional affine rank 3 groups
+   Let q = pr be a prime power, where p is prime. Consider the group
+AΓL(1, q) consisting of the semilinear maps x 7→ axσ + b on Fq . Let T be
+the subgroup of size q consisting of the translations x 7→ x + b. We classify
+the rank 3 subgroups R of AΓL(1, q) that contain T . They are the groups
+generated by T and H, where H fixes 0 and has two orbits on the nonzero
+elements.
+   Consider the 1-dimensional semilinear group G = ΓL(1, q) acting on the
+nonzero elements of Fq . It consists of the maps ta,i : x 7→ axσ , where a 6= 0
+and σ = pi . Foulser & Kallaher ([34], §3) determined which subgroups H
+of G have precisely two orbits.
+
+Lemma 1.6.1 Let H be a subgroup of ΓL(1, q). Then H = htb,0 i for suitable
+                                                                      s
+b, or H = htb,0 , tc,s i for suitable b, c, s, where s|r and c(q−1)/(p −1) ∈ hbi.
+
+Proof. The subgroup of all elements ta,0 in H is cyclic and has a generator
+tb,0 . If this was not all of H, then H/htb,0 i is cyclic again, and has a generator
+tc,s with s|r. Since tc,s i = tcj ,is where j = 1 + ps + p2s + · · · + p(i−1)s , it follows
+                             s
+for i = r/s that c(q−1)/(p −1) ∈ hbi.                                                    
+
+Theorem 1.6.2 H = htb,0 i has two orbits if and only if q is odd and H
+consists precisely of the elements ta,0 with a a square in F∗q .
+                             Two-weight Codes                                  11
+
+Proof. Let b have multiplicative order m. Then m|(q − 1), and htb,0 i has d
+orbits, where d = (q − 1)/m.                                             
+   Let b have order m and put d = (q − 1)/m. Choose a primitive element
+ω ∈ F∗q with b = ω d . Let c = ω e .
+
+Theorem 1.6.3 H = htb,0 , tc,s i (where s|r and d | e(q − 1)/(ps − 1)) has
+two orbits of different lengths n1 , n2 , where n1 < n2 , n1 + n2 = q − 1, if
+and only if (0) n1 = m1 m, where (1) the prime divisors of m1 divide ps − 1,
+and (2) v := (q − 1)/n1 is an odd prime, and pm1 s is a primitive root mod v,
+and (3) gcd(e, m1 ) = 1, and (4) m1 s(v − 1)|r.
+
+   That settled the case of two orbits of different lengths. Next consider that of
+two orbits of equal length. As before, let b have order m and put d = (q−1)/m.
+Choose a primitive element ω ∈ F∗q with b = ω d . Let c = ω e .
+
+Theorem 1.6.4 H = htb,0 , tc,s i (where s|r and d | e(q−1)/(ps −1)) has exactly
+two orbits of the same length (q − 1)/2 if and only if (0) (q − 1)/2 = m1 m,
+(1) the prime divisors of 2m1 divide ps − 1, (2) no odd prime divisor of m1
+divides e, (3) m1 s|r, (4) one of the following cases applies: (i) m1 is even,
+ps ≡ 3 (mod 8), and e is odd, (ii) m1 ≡ 2 (mod 4), ps ≡ 7 (mod 8), and e is
+odd, (iii) m1 is even, ps ≡ 1 (mod 4), and e ≡ 2 (mod 4), (iv) m1 is odd and
+e is even.
+
+   The graphs from Theorem 1.6.2 are the Paley graphs.
+   The Van Lint-Schrijver construction from §1.5.1 is the special case of The-
+orem 1.6.3 where s = 1, e = 0, m1 = 1.
+
+
+
+
+1.7     Two-character sets in projective space
+     Since projective two-weight codes correspond to 2-character sets in projec-
+tive space, we want to classify the latter. The surrounding space will always
+be the projective space P V , where V is an m-dimensional vector space over
+Fq .
+
+
+1.7.1    Subspaces
+   (i) Easy examples are subspaces of P V . A subspace with vector space
+dimension i (projective dimension i − 1), where 1 ≤ i ≤ m − 1, has size
+      i                                           i             i−1
+        −1                                          −1
+n = qq−1   and meets hyperplanes in either m1 = qq−1   or m2 = q q−1−1 points.
+   Here m1 − m2 = q i−1 can take many values.
+   (ii) If m = 2l is even, we can take the union of any family of pairwise
+12                              Two-weight Codes
+
+disjoint l-subspaces. A hyperplane will contain either 0 or 1 of these, so that
+       l              l−1                     l−1
+         −1
+n = qq−1    u, m1 = q q−1−1 u + q l−1 , m2 = q q−1−1 u where u is the size of the
+family, 1 ≤ u ≤ q l .
+    Clearly, one has a lot of freedom choosing this family of pairwise disjoint
+l-subspaces, and one obtains exponentially many nonisomorphic graphs with
+the same parameters (cf. [49]). There are many further constructions with
+these parameters, see, e.g., §1.7.2 (ii) below, the alternating forms graphs on
+Fq5 (with u = q 2 + 1, see [9], Thm. 9.5.6), and [15], [4], [5], [20], [27].
+
+
+1.7.2    Quadrics
+    (i) Let X = Q be the point set of a nondegenerate quadric in P V . Inter-
+sections Q∩H are quadrics in H, and in the cases where there is only one type
+of nondegenerate quadric in H, there are two intersection sizes, dependent on
+whether H is tangent or not.
+                                                  m−1
+    More in detail: If m is even, then n = |Q| = q q−1−1 + εq m/2−1 with ε = 1
+for a hyperbolic quadric, and ε = −1 for an elliptic quadric. A nondegenerate
+                                m−2
+hyperplane meets Q in m1 = q q−1−1 points, and a tangent hyperplane meets
+             m−2
+Q in m2 = q q−1−1 + εq m/2−1 points. (Here we dropped the convention that
+m1 > m2 .) The corresponding weights are w1 = q m−2 + εq m/2−1 and w2 =
+q m−2 .
+   The corresponding graphs are known as the affine polar graphs V Oε (m, q).
+   In the special case m = 4, ε = −1 one has n = q 2 + 1, m1 = q + 1,
+m2 = 1, and not only the elliptic quadrics but also the Tits ovoids have these
+parameters.
+   (ii) The above construction with ε = 1 has the same parameters as the
+subspaces construction in §1.7.1 (ii) with u = q m/2−1 +1. Brouwer et al. [11]
+gave a common generalization of both by taking (for m = 2l) the disjoint
+union of pairwise disjoint l-spaces and nondegenerate hyperbolic quadrics,
+where possibly a number of pairwise disjoint l-spaces contained in some of the
+hyperbolic quadrics is removed.
+    (iii) For odd q and even m, consider a nondegenerate quadric Q of type
+ε = ±1 in V , the m-dimensional vector space over Fq . The nonisotropic points
+fall into two classes of equal size, depending on whether Q(x) is a square or
+not. Both sets are (isomorphic) 2-character sets.
+    Let X be the set of nonisotropic projective points x where Q(x) is a nonzero
+square (this is well-defined). Then |X| = 21 (q m−1 − εq m/2−1 ) and m1 , m2 =
+1 m/2−1 m/2−1
+2q        (q      ± 1) (independent of ε).
+    The corresponding graphs are known as V N Oε (m, q).
+   (iv) In Brouwer [8] a construction for two-weight codes is given by taking
+a quadric defined over a small field and cutting out a quadric defined over a
+                             Two-weight Codes                                13
+
+larger field. Let F1 = Fr , and F = Fq , where r = q e for some e > 1. Let V1
+be a vector space of dimension d over F1 , where d is even, and write V for V1
+regarded as a vector space of dimension de over F . Let tr : F1 → F be the
+trace map. Let Q1 : V1 → F1 be a nondegenerate quadratic form on V1 . Then
+Q = tr ◦ Q1 is a nondegenerate quadratic form on V . Let X = {x ∈ P V |
+Q(x) = 0 and Q1 (x) 6= 0}. Write ε = 1 (ε = −1) if Q is hyperbolic (elliptic).
+
+Proposition 1.7.1 In the situation described, the corresponding two-weight
+code has length n = |X| = (q e−1 − 1)(q de−e − εq de/2−e )/(q − 1), and weights
+w1 = (q e−1 − 1)q de−e−1 and w2 = (q e−1 − 1)q de−e−1 − εq de/2−1 .
+
+    For example, this yields a projective binary [68, 8]-code with weights 32,
+40. This construction was generalized in Hamilton [40].
+
+
+1.7.3   Maximal arcs and hyperovals
+    A maximal arc in a projective plane P G(2, q) is a 2-character set with
+intersection numbers m1 = a, m2 = 0, for some constant a (1 < a < q).
+Clearly, maximal arcs have size n = qa − q + a, and necessarily a | q. For a = 2
+these objects are called hyperovals, and exist for all even q. Denniston [23]
+constructed maximal arcs for all even q and all divisors a of q. Ball et al. [1]
+showed that there are no maximal arcs in P G(2, q) when q is odd.
+    These arcs show that the difference between the intersection numbers need
+                                                                         √
+not be a power of q. Also for a unital one has intersection sizes 1 and q + 1.
+
+
+1.7.4   Baer subspaces
+   Let q = r2 and let m be odd. Then P G(m − 1, q) has a partition into
+pairwise disjoint Baer subspaces P G(m − 1, r). Each hyperplane hits all of
+these in a P G(m − 3, r), except for one which is hit in a P G(m − 2, r). Let
+X be the union of u such Baer subspaces, 1 ≤ u < (rm + 1)/(r + 1). Then
+n = |X| = u(rm − 1)/(r − 1), m2 = u(rm−2 − 1)/(r − 1), m1 = m2 + rm−2 .
+
+
+1.7.5   Hermitean quadrics
+   Let q = r2 and let V be provided with a nondegenerate Hermitean form.
+Let X be the set of isotropic projective points. Then
+
+                       n = |X| = (rm − ε)(rm−1 + ε)/(q − 1),
+                      w2 = r2m−3 ,
+                w1 − w2 = εrm−2 ,
+
+where ε = (−1)m . If we view V as a vector space of dimension 2m over
+Fr , the same set X now has n = (rm − ε)(rm−1 + ε)/(r − 1), w2 = r2m−2 ,
+w1 − w2 = εrm−1 , as expected, since the form is a nondegenerate quadratic
+14                            Two-weight Codes
+
+form in 2m dimensions over Fr . Thus, the graphs that one gets here are also
+graphs one gets from quadratic forms, but the codes here are defined over a
+larger field.
+
+
+1.7.6   Sporadic examples
+   We give some small sporadic examples (or series of parameters for which
+examples are known, some of which are sporadic). Many of these also have a
+cyclotomic description.
+   q    m     n   w1        w2 −w1   comments
+   2     9   73    32          8     Fiedler & Klin [33]; [50]
+   2     9  219    96         16     dual
+   2    10  198    96         16     Kohnert [50]
+   2    11  276   128         16     Conway-Smith 211 .M24 rank 3 graph
+   2    11  759   352         32     dual; [36]
+   2    12   65i  32i         32     Kohnert [50] (12 ≤ i ≤ 31, i 6= 19)
+   2    24 98280 47104       2048    Rodrigues [61]
+   4     5   11i   8i          8     Dissett [29] (7 ≤ i ≤ 14, i 6= 8)
+   4    6    78    56          8     Hill [42]
+   4    6   429   320         32     dual
+   4    6   147    96         16     [8]; Cossidente et al [17]
+   4    6   210   144         16     Cossidente et al [17]
+   4    6   273   192         16     §1.7.1; De Wispelaere & Van Maldeghem [26]
+   4    6   315   224         16     [8]; Cossidente et al [17]
+   8    4   117    96          8     De Lange [51]
+  16    3    78    72          4     De Resmini & Migliori [25]
+   3     5   11     6          3     dual of the ternary Golay code
+   3     5   55    36          9     dual
+   3     6   56    36          9     Games graph, Hill cap [41]
+   3     6   84    54          9     Gulliver [37]; [55]
+   3     6   98    63          9     Gulliver [37]; [55]
+   3     6  154    99          9     Van Eupen [31]; [38]
+   3     8   82i  54i         27     Kohnert [50] (8 ≤ i ≤ 12)
+   3     8   41i  27i         27     Kohnert [50] (26 ≤ i ≤ 39)
+   3     8  1435  945         27     De Lange [51]
+   3    12 32760 21627       243     Liebeck [52] 312 .2.Suz rank 3 graph
+   9     3   35    30          3     De Resmini [24]
+   9     3   42    36          3     Penttila & Royle [59]
+   9     4  287   252          9     De Lange [51]
+   5     4   39    30          5     Dissett [29]; [7]
+   5     6 1890  1500         25     Liebeck [52] 56 .4.J2 rank 3 graph
+ 125    3   829   820          5     Batten & Dover [2]
+ 125    3  7461  7400         25     dual
+ 343    3  3189  3178          7     Batten & Dover [2]
+ 343    3 28701 28616         49     dual
+
+   Usually, if m is even, then w2 − w1 = q m/2−1 . An exception is the Hill
+example with (q, m, n) = (4, 6, 78). Also subspaces are exceptions. Are there
+any further exceptions when m = 4?
+                              Two-weight Codes                                    15
+
+
+
+1.8     Nonprojective codes
+    When the code C is not projective (which is necessarily the case when
+       m
+         −1
+n > qq−1    ) the set X is a multiset. Still, it allows a geometric description of
+the code, which is very helpful. For example, see Cheon et al. [14].
+    Two-weight [n, m, d]q codes with the two weights d and n were classified
+in Jungnickel & Tonchev [48]—the corresponding multiset X is either
+a multiple of a plane maximal arc, or a multiple of the complement of a
+hyperplane.
+    Part of the literature is formulated in terms of the complement Z of X in
+P V (or the multiset containing some fixed number t of copies of each point of
+P V ). The code C will have minimum distance at least d when |X ∩ H| ≤ n − d
+                                                            m−1
+for all hyperplanes H. For Z that says |Z ∩ H| ≥ t q q−1−1 − n + d for all
+hyperplanes H. Such sets Z are studied under the name minihypers,     Pespecially
+                                                                         m−1
+when they correspond to codes meeting the Griesmer bound n ≥ i=0 d qdi e.
+See, e.g., Hamada & Deza [39], Storme [63], Hill & Ward [44].
+    For projective two-weight codes we saw that w2 −w1 is a power of the char-
+acteristic. So, whenever this does not hold, the code must be nonprojective.
+(This settles, e.g., a question in [54].)
+
+
+
+
+1.9     Brouwer - van Eupen duality
+    Brouwer & van Eupen [10] gives a correspondence between arbitrary
+projective codes and arbitrary two-weight codes. The correspondence can be
+said to be 1-1, even though there are choices to be made in both directions.
+
+
+1.9.1    From projective code to two-weight code
+     Given a linear code C with length n, let nC be its effective length, that is,
+the number of coordinate positions where C is not identically zero.
+     Let C be a projective [n, m, d]q code with nonzero weights w1 , . . . , wt .
+In a subcode D P                           C these weights occur with frequencies
+                       of codimension 1 in P
+f1 , . . . , ft , where fi = q m−1 −1 and (nP   D −wi )fi = nD (q
+                                                                  m−2
+                                                                      −1). It follows
+that for arbitrary choice of α, β the sum (αwi + β)fi does not depend on
+D but only on nD .
+     Since C is projective,
+                          m
+                                we have nD = n − 1 for n subcodes D, and nD = n
+                            −1
+for the remaining qq−1         − n subcodes of codimension 1. Therefore, the above
+sum takes only two values.
+     Fix α, β in such a way that all numbers αwi + β are nonnegative integers,
+16                             Two-weight Codes
+
+and consider the multiset Y in P C consisting of the 1-spaces hci with c ∈ C
+taken αw + β times, where w mis the weight of c. Since an arbitrary hyperplane
+                               −1
+D meets Y in αq m−2 nD + β qq−1   points, the set Y defines a two-weight code
+                  m
+                      −1
+of length |Y | = β qq−1  + q m−1 αn, dimension m, and weights w = |Y | − |Y |−β
+                                                                             q
+and w0 = w + αq m−2 .
+    For example, if we start with the unique [16, 5, 9]3 -code, with weight enu-
+merator 01 9116 12114 1512 and take α = 1/3, β = −3, we find a [69, 5, 45]3 -
+code with weight enumerator 01 45210 5432 . With α = −1/3, β = 5, we find a
+[173, 5, 108]3 -code with weight enumerator 01 10832 117210 .
+
+
+1.9.2   From two-weight code to projective code
+    Let C be a two-weight [n, m, d]q -code with nonzero weights w1 and w2 . Let
+X be the corresponding projective multiset. Let Y be the set of hyperplanes
+meeting X in |X| − w2 points. Then Y defines a projective code of length
+                             m
+                               −1
+          1
+|H| = w2 −w  1
+               (nq m−1 − w1 qq−1  ) and dimension m, and with a number of
+distinct weights equal to the number of distinct multiplicities in X.
+
+
+1.9.3   Remarks
+   In both directions there is a choice: pick α, β or pick w2 ∈ {w1 , w2 }. The
+correspondence is 1-1 in the sense that if C ∗ is a BvE-dual of C, then C is a
+BvE-dual of C ∗ .
+   If the projective code C one starts with has only two different weights,
+then one can choose α, β so that Y becomes a set and the BvE-dual coincides
+with the Delsarte dual.
+   For another introduction and further examples, see Hill & Kolev [43].
+   In the above, the degree 1 polynomial p(w) = αw + β was used. One
+can use higher degree polynomials when more information about subcodes is
+available. See the last section of [10] and Dodunekov & Simonis [30].
+   See also [47], [64] (Lemma 5.1), and [6].
+Bibliography
+
+
+
+ [1] S. Ball, A. Blokhuis & F. Mazzocca, Maximal arcs in Desarguesian
+     planes of odd order do not exist, Combinatorica 17 (1997) 31–41
+
+ [2] L. Batten & J. M. Dover, Some sets of type (m, n) in cubic order planes,
+     Des. Codes Cryptogr. 16 (1999) 211–213.
+ [3] L. D. Baumert, W. H. Mills & R. L. Ward, Uniform Cyclotomy, J.
+     Number Th. 14 (1982) 67–82.
+
+ [4] A. Blokhuis & M. Lavrauw, Scattered spaces with respect to a spread in
+     P G(n, q), Geom. Dedicata 81 (2000) 231–243.
+ [5] A. Blokhuis & M. Lavrauw, On two-intersection sets with respect to
+     hyperplanes in projective spaces, J. Comb. Th. (A) 99 (2002) 377–382.
+ [6] Iliya G. Bouyukliev, Classification of Griesmer codes and dual trans-
+     form, Discr. Math. 309 (2009) 4049–4068.
+ [7] Iliya Bouyukliev, Veerle Fack, Wolfgang Willems & Joost Winne, Pro-
+     jective two-weight codes with small parameters and their corresponding
+     graphs, Des. Codes Cryptogr. 41 (2006) 59–78.
+
+ [8] A. E. Brouwer, Some new two-weight codes and strongly regular graphs,
+     Discrete Appl. Math. 10 (1985) 111–114.
+ [9] A. E. Brouwer, A. M. Cohen & A. Neumaier, Distance-regular graphs,
+     Springer, 1989.
+[10] A. E. Brouwer & M. van Eupen, The correspondence between projective
+     codes and 2-weight codes, Des. Codes Cryptogr. 11 (1997) 261–266.
+[11] A. E. Brouwer, A. V. Ivanov & M. H. Klin, Some new strongly regular
+     graphs, Combinatorica 9 (1989) 339–344.
+[12] A. E. Brouwer, R. M. Wilson & Qing Xiang, Cyclotomy and Strongly
+     Regular Graphs, J. Alg. Combin. 10 (1999) 25–28.
+[13] A. R. Calderbank & W. M. Kantor, The geometry of two-weight codes,
+     Bull. London Math. Soc. 18 (1986) 97–122.
+
+
+
+                                                                          17
+18                               Bibliography
+
+[14] Eun Ju Cheon, Yuuki Kageyama, Seon Jeong Kim, Namyong Lee & Tat-
+     suya Maruuta, A construction of two-weight codes and its applications,
+     Bull. Korean Math. Soc. 54 (2017) 731–736.
+[15] F. De Clerck & M. Delanote, Two-weight codes, partial geometries and
+     Steiner systems, Des. Codes Cryptogr. 21 (2000) 87–98.
+[16] J. H. Conway & N. J. A. Sloane, Sphere packings, lattices and groups,
+     Springer, 1988.
+[17] A. Cossidente, N. Durante, G. Marino, T. Penttila & A. Siciliano, The
+     geometry of some two-character sets, Des. Codes Cryptogr. 46 (2008)
+     231–241.
+[18] A. Cossidente & Oliver H. King, Some two-character sets, Des. Codes
+     Cryptogr. 56 (2010) 105–113.
+[19] A. Cossidente & G. Marino, Veronese embedding and two-character sets,
+     Des. Codes Cryptogr. 42 (2007) 103–107.
+[20] A. Cossidente & H. Van Maldeghem, The exceptional simple group
+     G2 (q), q even, and two-character sets, J. Combin. Theory (A) 114
+     (2007) 964–969.
+[21] Ph. Delsarte, Weights of linear codes and strongly regular normed spaces,
+     Discrete Math. 3 (1972) 47–64.
+[22] Ph. Delsarte, An algebraic approach to the association schemes of coding
+     theory, Philips Res. Rep. Suppl. 10 (1973).
+[23] R. H. F. Denniston, Some maximal arcs in finite projective planes, J.
+     Comb. Theory 6 (1969) 317–319.
+[24] M. J. de Resmini, A 35-set of type (2,5) in P G(2, 9), J. Combin. Theory
+     (A) 45 (1987) 303–305.
+[25] M. J. de Resmini & G. Migliori, A 78-set of type (2,6) in P G(2, 16), Ars
+     Combinatoria 22 (196) 73–75.
+[26] A. De Wispelaere & H. Van Maldeghem, Codes from generalized
+     hexagons, Des. Codes Cryptogr. 37 (2005) 435–448.
+[27] A. De Wispelaere & H. Van Maldeghem, Some new two-character sets
+     in P G(5, q 2 ) and a distance-2 ovoid in the generalized hexagon H(4),
+     Discrete Math. 308 (2008) 2976–2983.
+[28] Cunsheng Ding & Jing Yang, Hamming weights in irreducible cyclic
+     codes, Discr. Math. 313 (2013) 434–446.
+[29] Luis A. Dissett, Combinatorial and computational aspects of finite ge-
+     ometries, Ph.D. Thesis, Toronto, 2000.
+                              Bibliography                                 19
+
+[30] S. Dodunekov & J. Simonis, Codes and projective multisets, Electr. J.
+     Combin. 5 (1998) R37.
+[31] M. van Eupen, Some new results for ternary linear codes of dimension
+     5 and 6, IEEE Trans. Inf. Th. 41 (1995) 2048–2051.
+[32] Tao Feng & Qing Xiang, Strongly regular graphs from unions of cyclo-
+     tomic classes, J. Combin. Theory (B) 102 (2012) 982–995.
+[33] F. Fiedler & M. Klin, A strongly regular graph with the parameters
+     (512, 73, 438, 12, 10) and its dual graph, Preprint MATH-AL-7-1998,
+     Technische Universität Dresden, July 1998, 23 pp.
+[34] D. A. Foulser & Michael J. Kallaher, Solvable, flag-transitive, rank 3
+     collineation groups, Geometriae Dedicata 7 (1978) 111–130.
+[35] Gennian Ge, Qing Xiang & Tao Yuan, Constructions of strongly regular
+     Cayley graphs using index four Gauss sums, J. Alg. Combin. 37 (2013)
+     313–329.
+[36] J.-M. Goethals & J. J. Seidel, Strongly regular graphs derived from com-
+     binatorial designs, Canad. J. Math. 22 (1970) 597–614.
+[37] T. A. Gulliver, Two new optimal ternary two-weight codes and strongly
+     regular graphs, Discr. Math. 149 (1996) 83–92.
+[38] T. A. Gulliver, A new two-weight code and strongly regular graph, Appl.
+     Math. Letters 9 (1996) 17–20.
+[39] N. Hamada & M. Deza, A survey of recent works with respect to a char-
+     acterization of an (n, k, d; q)-code meeting the Griesmer bound using a
+     min.hyper in a finite projective geometry, Discr. Math. 77 (1989) 75–87.
+[40] N. Hamilton, Strongly regular graphs from differences of quadrics, Discr.
+     Math. 256 (2002) 465–469.
+[41] Raymond Hill, On the largest size of cap in S5,3 , Accad. Naz. Lincei,
+     Rend. Cl. Sci. Fis. Mat. Nat. (8) 54 (1973) 378–384.
+[42] R. Hill, Caps and groups, pp. 389–394 in: Proc. Rome 1973, Atti dei
+     Convegni Lincei, 1976.
+[43] R. Hill & E. Kolev, A survey of recent results on optimal linear codes,
+     pp. 127–152 in: F.C. Holroyd, et al. (eds.), Combinatorial Designs and
+     their Applications, CRC Press, Boca Raton, 1999.
+[44] R. Hill & H. Ward, A geometric approach to classifying Griesmer codes,
+     Des. Codes Cryptogr. 44 (2007) 169–196.
+[45] Takuya Ikuta & Akihiro Munemasa, A new example of non-amorphous
+     association schemes, Contrib. to Discr. Math. 3 (2008) 31–36.
+20                                Bibliography
+
+[46] T. Ikuta & A. Munemasa, Pseudocyclic association schemes and strongly
+     regular graphs, European J. Combin. 31 (2010) 1513–1519.
+
+[47] D. B. Jaffe & J. Simonis, New binary linear codes which are dual trans-
+     forms of good codes, IEEE Trans. Inf. Th. 45 (1999) 2136–2137.
+[48] D. Jungnickel & V. D. Tonchev, The classification of antipodal two-
+     weight linear codes, Finite Fields Appl. 50 (2018) 372–381.
+
+[49] W. M. Kantor, Exponential numbers of two-weight codes, difference sets
+     and symmetric designs, Discr. Math. 46 (1983) 95–98.
+[50] Axel Kohnert, Constructing two-weight codes with prescribed groups of
+     automorphisms, Discr. Appl. Math. 155 (2007) 1451–1457.
+
+[51] C. L. M. de Lange, Some new cyclotomic strongly regular graphs, J. Alg.
+     Combin. 4 (1995) 329–330.
+[52] Martin W. Liebeck, The affine permutation groups of rank three, Proc.
+     London Math. Soc. (3) 54 (1987) 477–516.
+[53] J. H. van Lint & A. Schrijver, Constructions of strongly regular graphs,
+     two-weight codes and partial geometries by finite fields, Combinatorica
+     1 (1981) 63–73.
+[54] Gaojun Luo & Xiwang Cao, A construction of linear codes and stronglyb
+     regular graphs from q-polynomials, Discr. Math. 340 (2017) 2262–2274.
+
+[55] M. Martis, J. Bamberg & S. Morris, An enumeration of certain projective
+     ternary two-weight codes, J. Combin. Designs 24 (2016) 21–35.
+[56] R. J. McEliece & H. Rumsey, jr., Euler products, cyclotomy and coding,
+     J. Number Th. 4 (1972) 302–311.
+[57] Koji Momihara, Strongly regular Cayley graphs, skew Hadamard differ-
+     ence sets, and rationality of relative Gauss sums, European J. Combin.
+     34 (2013) 706–723.
+[58] Koji Momihara, Strongly regular Cayley graphs on F22(2s+2) from cyclo-
+     tomy, Finite Fields Appl. 25 (2014) 280–292.
+[59] T. Penttila & G. F. Royle, Sets of type (m, n) in the affine and projective
+     planes of order nine, Des. Codes Cryptogr. 6 (1995) 229–245.
+[60] A. Rao & N. Pinnawala, A family of two-weight irreducible cyclic codes,
+     IEEE Trans. Inf. Theory 56 (2010) 2568–2570.
+[61] B. G. Rodrigues, A projective two-weight code related to the simple group
+     Co1 of Conway, Graphs Combin. 34 (2018) 509–521.
+                             Bibliography                                21
+
+[62] B. Schmidt & C. White, All two-weight irreducible cyclic codes?, Finite
+     Fields Appl. 8 (2002) 1–17.
+
+[63] Leo Storme, Linear codes meeting the Griesmer bound, minihypers and
+     geometric applications, Le Matematiche 59 (2004) 367–392.
+[64] M. Takenaka, K. Okamoto & T. Maruta, On optimal non-projective
+     ternary linear codes, Discr. Math. 308 (2008) 842–854.
+
+[65] G. Vega, A critical review and some remarks about one- and two-weight
+     irreducible cyclic codes, Finite Fields Appl. 33 (2015) 1–13.
+[66] Fan Wu, Constructions of Strongly Regular Cayley Graphs Using Even
+     Index Gauss Sums, J. Combin. Designs 21 (2013) 432–446.
+

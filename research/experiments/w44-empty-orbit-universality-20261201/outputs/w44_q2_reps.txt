@@ -1,0 +1,8 @@
+q=2
+REP 1,2 PAT P3 nowitness(no r/x0 (expected at q<=3))
+REP 1,3 PAT P1 nowitness(theorem A)
+REP 1,7 PAT P2 nowitness(theorem A)
+REP 1,11 PAT P4 nowitness(no x0/T (expected at q<=2))
+REP 3,4 PAT P6 nowitness(no r/x0/T (expected at q<=2))
+REP 3,5 PAT P5 nowitness(no x0/T (expected at q<=2))
+REP 3,6 PAT P6 route=P6-radical r=1 x0=4 deep=OK |W|=5 W=0003060c0e

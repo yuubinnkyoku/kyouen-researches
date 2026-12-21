@@ -1,0 +1,24 @@
+{
+ "mutation": "m3: denomExact relaxed to gcd(gcd(rx,ry),q0) <= 2 (sed single-line diff)",
+ "q0": 164,
+ "s": 193,
+ "coverageOK": true,
+ "pairs": 2832379724,
+ "survivors": 33016089,
+ "dupKeys": 7383,
+ "dupConflicts": 0,
+ "circles5": 22756,
+ "configs": 14539,
+ "minSpan5": 65,
+ "verdict": "CONFIG_FOUND",
+ "minSpan5Circle": {
+  "g": [
+   -2954,
+   4922
+  ],
+  "M": 32952200,
+  "nPoints": 6,
+  "minSpan5": 65
+ },
+ "note": "full configs list (14539 entries, 6.6MB) not archived; headline fields + witness circle only. minSpan5=65 circle g=(-2954,4922) has gcd class 2 => effective denominator 82, radius^2 = 32952200/164^2 = 1225 = 35^2, identical geometric circle class to the published first(82)=66 witness (M=8238050, radius^2 = 8238050/82^2 = 1225). Cross-anchor: relaxed filter recovers the known q0=82 minimum span 65 exactly."
+}

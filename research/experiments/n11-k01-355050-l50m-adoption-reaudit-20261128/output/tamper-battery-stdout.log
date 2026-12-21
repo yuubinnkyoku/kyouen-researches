@@ -1,0 +1,18 @@
+MT1: SCEN-cache verdict flip (k01 row WIN -> LOSS)
+MT1 tampered SCEN cache sha now differs from pin 3b83d82a...
+CASE MT1: rc=1 abort=[AssertionError] census json NOT written -> FAIL-CLOSED PASS
+
+MT2: BASE closure byte-tamper (23rd reaudit closure-classes.csv)
+MT2 BASE closure tampered (groups_served 4->5 on the 34269 row)
+CASE MT2: rc=1 abort=[AssertionError: base_closure] census json NOT written -> FAIL-CLOSED PASS
+
+MT3: adoption-manifest byte-tamper (nodes_total_bookkeeping)
+MT3 adoption manifest tampered (18182847->18182848)
+CASE MT3: rc=1 abort=[AssertionError] census json NOT written -> FAIL-CLOSED PASS
+
+MT4: SCEN worklist row deletion (probe-worklist.csv)
+CASE MT4: rc=1 abort=[AssertionError: {'sha256': '22187d30caf7542eab3543673a4a1bce51f49239fc577d7123904f69395ff78a', 'size] census json NOT written -> FAIL-CLOSED PASS
+
+clean control: fresh clean sandbox re-PASS byte-identical
+CLEAN CONTROL: rc=0 census json sha256 b63e86d22173b23cdf7ca5cfa030999cac94784fd86180d3c87e83291d5a3a34
+CLEAN CONTROL PASS byte-identical

@@ -1,0 +1,21 @@
+# MANIFEST-sha256 — 2d-diagonal-chain-ext-a29-35-1605z-20261212
+# 2026-12-12 1605Z 長期レーン（対角連鎖 a=29..35 延長・幅22ストリップ新出）
+# 使用ツール: 1555zキット scripts/extdiag_fast.js（sha256 1d593d7c…・改変ゼロ）
+# 出発点: 出版 a=28 証人（2d-diagonal-chain-ext-1555z-20261212/output/extdiag_28x28_35.json）
+
+ba19e79bc1b8386e92565f66f1c70d5e3637bf60cb75c4df6303423bbcfbc617  README.md
+cdcca37e1512785dc46a56584c2192480fc9c6c66624469d45c6cd652933fabf  scripts/indep_verify_ext.py
+479103bbe5020f86d04fc4bb3d8e9ce8b9ae29d47b1246fccddbdfd09f998895  output/run_transcript.txt
+be484c12bf0fc327af3506fcaf4e77d257af2ed89b20ced938a81c9f9aa30422  output/extdiag_29x29_36.json
+544a4984d892f6d76fd5896515903108324d98c03a703d84b895f94eeccb010b  output/extdiag_30x30_37.json
+6a2b411475594d854bc0ca34c02d80c882ecc2ab300365ddd4936147ed784201  output/extdiag_31x31_38.json
+2fcd5398ba0079958fc0d07783859b6b4c12dbc044c5f339cfc921d303578fd5  output/extdiag_32x32_39.json
+147c55bf16b10e3f2247b26c105a80e0cbc09c0584713d043df0c11c64c38321  output/extdiag_33x33_40.json
+db5b6520d920dc996f4c2763d8bc3582bddaa4860e0237a4b0d704000882a832  output/extdiag_34x34_41.json
+46af75e868495900268be660615ce44b3e94fac6d9c3ec16db341bc8ae7f2605  output/extdiag_35x35_42.json
+
+# 判定: 7証人すべて phase1 (+1) SAT・独立Fraction述語で WITNESS-OK・
+#   連鎖連続性 7/7・cap(a,a) ≥ a+7 は a=8..35 の28連続値。
+# 再現: node <1555zキット>/scripts/extdiag_fast.js 28 29 29 <a28witness> から
+#   各ステップの witness を次の入力に順次渡す（各~1-3秒・決定的）。
+#   検証: python3 scripts/indep_verify_ext.py（output/ を参照・~10秒）。

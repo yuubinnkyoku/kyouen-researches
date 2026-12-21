@@ -1,0 +1,44 @@
+# sha256 manifest - 2d-cap2-diagonal-20261212
+# all paths relative to this kit directory
+# correction 2026-12-12: scripts/colprof5k2.js entry was e263215a... (hash of the
+# pre-publication local build). The actually published bytes hash to 6cc4cd73...
+# (git blob 8b725ac6). The two builds differ only in a CLI log typo
+# (res.cumPruned vs res.sumPruned in console.log; prints "undefined", does not
+# affect the engine, return object, or JSON outputs). Post-correction
+# calibration with the published bytes reproduced all recorded results exactly:
+# (5,5)@10 UNSAT 339n, (7,7)@14 UNSAT 15452n, (8,8)@16 UNSAT 102907n,
+# (9,9)@17 SAT 79518n witnessVerified=true.
+b35aebc7cbe3be4fa3b656844936852b8c4c75f67f147f928ffdd60bee20b329  README.md
+f743ed0bad94da75cc5d690a6555c85327a4ec5a5de06c2d4c76d0694ead2996  output/k2_1x1_1.json
+a41055578b13402df5a57e7a214dad727e649f229f13d1a19d66a49f202bc4f9  output/k2_1x1_2.json
+e61bdcee0090238d66ff49bc0179ba1a46e829b004c59d0defc1dacbd54dfa9f  output/k2_2x2_3.json
+4af63cab3612d52f9ef70715471f9f704e68bcc2c0bdbb5470f407c4e00db6e1  output/k2_2x2_4.json
+19295a8b16f64315dae4df905246b9803b1e8ce5ecf1263ac7935ccacb73f1ce  output/k2_3x3_5.json
+9d70ffd11034e3b8ee37ff1651de817a310210fa583d4ccdb7b7cb627e0f1776  output/k2_3x3_6.json
+bcc727c22f3f341c7d2c1e92f185c114f201303a0b8200d584b5e111302f457d  output/k2_4x4_7.json
+b05089e9baedb83ca726a79eded4cfac5878d50dfa58e562a9c44e9c17b93176  output/k2_4x4_8.json
+b2b1349e4aef47dd3c6a057ea1259835665f86fca192f2e01793bbbae8aaed2e  output/k2_5x5_10.json
+fe4cd27549fb98ed5102d76bc2741e27248e264a5889df276865be23b905822a  output/k2_5x5_9.json
+e6c4536b5bb1a60041e969d4ab95f62f3aa7e349fd92ebe3607decdf545bd634  output/k2_6x6_11.json
+b95ae187b6c02a1a5c25ed775edf065b9b8fd46cf521b418fc692d785a29e75a  output/k2_6x6_12.json
+e7313301427f92b0ddf509793969c3ceb528b1e9963332216076d3b755e7456c  output/k2_7x7_13.json
+b0f6a7e5fb9ef8c56892d3e89f6c2037d7b701d04b27c69c9a6307cc6e9e2e90  output/k2_7x7_14.json
+0370c02a3367cbe78cca83c5a99b20c0c56bc67b5ba57530e39b3c3e5d2c5b23  output/k2_8x8_15.json
+076308986122dacae5217770645f5cd68feedcf825ad4bbf23170da7a8dd741e  output/k2_8x8_16.json
+bc08a1878abe31a7c34cba4f9db1606572da89698d3e2d61ea67a294940b5e18  output/k5_2x3_4.json
+7893b86f17349e0d9a12b96d8e4fcb983c9a88a761961b9a7a0dab44224a038d  output/k5_2x4_4.json
+6c0d2f196be3daeacf8c99f97f7a127a41eeb4c5a0de99a24882c9f08b142b81  output/k5_3x4_6.json
+72b2cceb150320b1a0a0935b8426b487d28f9d959fb15775a295dc0e5e2ad1f6  output/k5_3x5_6.json
+9110f056696f0e14fdb3d1ce188aef0649fd322c887ac999244e5b92468cd486  output/k5_4x5_8.json
+d2172dbf839618753040b17a26a06430d754af7e47a0894c6962a571f0905e6d  output/k5_4x6_8.json
+da977eb1892ba88989c09c0bc83a467ccd98007c9df6ce535d7faecbf8fe02a0  output/k5_5x6_10.json
+959db0dc8e150d3daf06d96a053b277b0d8c2eb9f581bc6e4b91ef62e00ade33  output/k5_5x7_10.json
+3bdb4f9ad72911e78875dcb75f63aa288a2c5e314e9677a04490c31fceeb7b98  output/k5_6x7_12.json
+70f97093faa56616f14c62a89f6669d3db725da074f7671c04c3309bc04a284e  output/k5_7x7_14.json
+197ecbcf5d2e499bf7d1d635c0e155947be87299b344e974767493410ef7e172  output/k5_8x8_16.json
+0b6867d4e373153d55cb87e2209293bf2167b564615d892f3649fe0fc6fe85e1  output/k5_9x9_17.json
+5fac98946a1d7116a3b05c37e18b90c126c63825fda36549187abba62ae4bfd5  output/k5_9x9_18.json
+04d82a1072a802d0083cb362cf4c31209836dd88b5a647e4df0a0a06dfc5e866  scripts/ablib.js
+c4464a8e02f266400604ab8ea1f32d87c19ff18a36c47c5bf00558747f4b4e34  scripts/colprof4k2.js
+6cc4cd73553447e361f1094b18d98063ed263ce876a1ebed10740acc18a8974c  scripts/colprof5k2.js
+86fc5e2017dbfb1d0444bd9a8016dbd3bf00c155486217cd2b8e859696a13d16  scripts/twod_capacity3.js

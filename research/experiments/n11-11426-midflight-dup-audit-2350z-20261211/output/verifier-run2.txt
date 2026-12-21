@@ -1,0 +1,75 @@
+== S0 pins ==
+OK   S0 engine pin host_bin | sha256=36542394eb3f7ab0...
+OK   S0 engine pin third_impl.js | sha256=08ea958ff59c3234...
+OK   S0 engine pin probe-worklist.csv | sha256=202992f5434aeeaa...
+OK   S0 engine pin lane11426.sh | sha256=230a86c3aea2227e...
+OK   S0 freeze-manifest-11426.csv sha256 | got ca0ee60afba9ec373d15e285db7356bf66556f567212b7ec4e395a977837bdb3
+OK   S0 ranks3-5-backward-dup-pins.txt sha256 | got a61123b2b3a8c57ccb0b3e1e04a1a170ec30c4230acc95e12c20225248ae7b99
+OK   S0 prediction==preanalysis pin r7783 | gate '2 15410484 30000000' third '2 17725822 30000000 pair-identical' partner r1682
+OK   S0 prediction==preanalysis pin r7785 | gate '2 5507293 15000000' third '2 6252973 15000000 pair-identical' partner r1779
+OK   S0 prediction==preanalysis pin r7786 | gate '2 4003276 15000000' third '2 4657487 15000000 pair-identical' partner r6389
+OK   S0 prediction==preanalysis pin r7819 | gate '1 4103300 15000000' third '1 4729846 15000000 pair-identical' partner r1901
+OK   S0 cross-pairs registered (r7788=r7721 pair B, r7822=r7931 pair C) | got [(7788, 7721), (7822, 7931)]
+== S1 frozen scope vs 2335z freeze manifest ==
+OK   S1 frozen-scope immutability (311 files + k18cal + frozen log rows) | 312/312 byte-identical to freeze manifest
+== S2 0500z advance r7805-r7808 ==
+OK   S2 r7805 | gate 2 3360587 @15000000, third 2 3872107 @15000000 pair-identical, key 1155314110628429824:0
+OK   S2 r7806 | gate 2 8043118 @15000000, third 2 9490418 @15000000 pair-identical, key 1155314179347906560:0
+OK   S2 r7807 | gate 2 4906319 @15000000, third 2 5700446 @15000000 pair-identical, key 1227371635946881024:0
+OK   S2 r7808 gate INDET->escalation log line @15M
+OK   S2 r7808 | gate 2 17886052 @30000000, third 2 21479253 @30000000 pair-identical, key 1155331634094997504:0
+OK   S2 r7805.pp1 byte-identical to stall-evidence kit raw (resume reused stalled pp1) | sha256=4d60a752973ef3db25a5076c1f7c1b51ee66c4cc9c37144336b416e88a4a5e03
+OK   S2 r7808 escalation 15M INDET -> 30M decisive (gate+third) | gate 2 @30000000 third 2 @30000000
+== S3 post-claim landed rows r7809-r7829 (snapshot 23:54:15Z) ==
+OK   S3 r7809 | gate 2 4522114 @15000000, third 2 5238481 @15000000 pair-identical, key 1155349226281041920:0
+OK   S3 r7810 | gate 1 9887674 @15000000, third 1 11610837 @15000000 pair-identical, key 1155384410653130752:0
+OK   S3 r7811 gate INDET->escalation log line @15M
+OK   S3 r7811 | gate 2 15738623 @30000000, third 2 18639799 @30000000 pair-identical, key 1155595516885663744:0
+OK   S3 r7812 | gate 2 5962898 @15000000, third 2 7093914 @15000000 pair-identical, key 1155314041908953088:16
+OK   S3 r7813 | gate 2 3434357 @15000000, third 2 3934487 @15000000 pair-identical, key 1155314041908953088:32
+OK   S3 r7814 | gate 2 3396618 @15000000, third 2 3926356 @15000000 pair-identical, key 1155314041908953088:8192
+OK   S3 r7815 | gate 2 4176199 @15000000, third 2 4826471 @15000000 pair-identical, key 1155314041908953088:131072
+OK   S3 r7816 | gate 2 4990439 @15000000, third 2 5788907 @15000000 pair-identical, key 1155314041908953088:64
+OK   S3 r7817 | gate 2 8325602 @15000000, third 2 9832737 @15000000 pair-identical, key 1224979236083728640:131072
+OK   S3 r7818 | gate 2 8869173 @15000000, third 2 10521429 @15000000 pair-identical, key 1224979236083728896:131072
+OK   S3 r7819 | gate 1 4103300 @15000000, third 1 4729846 @15000000 pair-identical, key 1224979236083728384:131074
+OK   S3 r7820 gate INDET->escalation log line @15M
+OK   S3 r7820 | gate 2 17740624 @30000000, third 2 21074059 @30000000 pair-identical, key 1155314041908953088:4
+OK   S3 r7821 | gate 2 7202237 @15000000, third 2 8471331 @15000000 pair-identical, key 1224979236083729408:131072
+OK   S3 r7822 | gate 2 5089195 @15000000, third 2 5940971 @15000000 pair-identical, key 1224979236083728384:131073
+OK   S3 r7823 | gate 2 8217353 @15000000, third 2 9596938 @15000000 pair-identical, key 1242993634593210368:131072
+OK   S3 r7824 | gate 2 5571836 @15000000, third 2 6547918 @15000000 pair-identical, key 1224979240378695680:131072
+OK   S3 r7825 | gate 2 7721467 @15000000, third 2 9042297 @15000000 pair-identical, key 1224988032176750592:131072
+OK   S3 r7826 | gate 2 4349345 @15000000, third 2 5040131 @15000000 pair-identical, key 1224979237157470208:131072
+OK   S3 r7827 | gate 2 6029967 @15000000, third 2 7036289 @15000000 pair-identical, key 1155314041908953088:8
+OK   S3 r7828 | gate 2 3955127 @15000000, third 2 4568716 @15000000 pair-identical, key 1224981435106983936:131072
+OK   S3 r7829 | gate 2 7628949 @15000000, third IN FLIGHT, key 1229482835711098880:131072
+OK   S3 LANE11426_DONE absent (lane in flight at snapshot)
+== S4 dup obligations (primary raws, both sides) ==
+OK   S4 backward r7783 gate INDET->escalation log line @15M
+OK   S4 backward r7783==r1682 node-exact MATCH | gate 2 15410484 @30000000, third 2 17725822 @30000000, key 1155876991862374400:0
+OK   S4 backward r7785==r1779 node-exact MATCH | gate 2 5507293 @15000000, third 2 6252973 @15000000, key 1155314041908953088:128
+OK   S4 backward r7786==r6389 node-exact MATCH | gate 2 4003276 @15000000, third 2 4657487 @15000000, key 1155314316786860032:0
+OK   S4 backward r7819==r1901 node-exact MATCH | gate 1 4103300 @15000000, third 1 4729846 @15000000, key 1224979236083728384:131074
+OK   S4 pairB r7788==r7721 node-exact MATCH | gate 2 4990242 @15000000, third 2 5835523 @15000000, key 5836665254511116288:131072
+== S4b frozen dup rows internal consistency ==
+OK   S4b r7783 gate INDET->escalation log line @15M
+OK   S4b r7783 internally consistent | gate 2 15410484 @30000000 third 2 17725822 @30000000
+OK   S4b r7785 internally consistent | gate 2 5507293 @15000000 third 2 6252973 @15000000
+OK   S4b r7786 internally consistent | gate 2 4003276 @15000000 third 2 4657487 @15000000
+OK   S4b r7788 internally consistent | gate 2 4990242 @15000000 third 2 5835523 @15000000
+== S4c cross-pair C registration (r7822 pins r7931, consumed by 11779) ==
+OK   S4c r7822 measured first; r7931 expectation REGISTERED (not consumed): gate 2 5089195 @15000000 + third 2 5940971 @15000000 pair-identical, key 1224979236083728384:131073
+OK   S4c r7822=r7931 pair C registered in pinned predictions
+== S5 mid-lane census delta (snapshot 23:54:15Z) ==
+OK   S5 queue r7781-r7839 (59 rows) | rows=59
+S5 done rows: 49/59 (r7781-r7829)
+S5 third-done rows: 48/59
+OK   S5 intra-class dup among done rows = 0 | 49 done rows, 49 distinct keys
+S5 new keys = 44 (distinct 49 - backward/pairB dup rows 5)
+S5 ledger verdict distribution among done rows (NOT consumed): result=1 x4, result=2 x45
+OK   S5 all done rows decisive (ledger 1/2 only) | distribution [(1, 4), (2, 45)]
+OK   S5 LANE11426_DONE absent
+== S6 summary ==
+MIDFLIGHT11426AUDIT_OK=60 BAD=0 STATE=0
+epistemic: 11x11 empty board UNKNOWN; verdicts not consumed; WIN/LOSS adjudication chain-owner only; snapshot read-only; owning 2310z lane session untouched

@@ -1,0 +1,11 @@
+# uncond closed form: uncond(X) = (5/8)*Pi_{q<=X,q=3(8)}((q-1)/(q+1))*(1-ln2/2)
+X=30000 primes(q=3(8),<=X)=816 Pi_{q<=X}=0.219116486370 closed=0.089485312 published=0.089485 |diff|=3.1e-7 OK
+X=100000 primes(q=3(8),<=X)=2409 Pi_{q<=X}=0.207316294753 closed=0.084666214 published=0.084666 |diff|=2.1e-7 OK
+X=300000 primes(q=3(8),<=X)=6494 Pi_{q<=X}=0.198117701348 closed=0.080909586 published=0.080910 |diff|=4.1e-7 OK
+X=1000000 primes(q=3(8),<=X)=19653 Pi_{q<=X}=0.189257674235 closed=0.077291227 published=0.077291 |diff|=2.3e-7 OK
+# high-precision ratio via naive_exact (bypasses 4dp R_dens)
+X=30000 naive_exact=0.09682713364 uncond/naive_exact=0.9241728 prediction=0.9241760 |diff|=3.2e-6 band(6dp-uncond)=5.2e-6 OK
+  R_dens_exact=1.574972 (published 4dp: 1.5750)
+X=100000 naive_exact=0.09162446904 uncond/naive_exact=0.9240545 prediction=0.9240568 |diff|=2.3e-6 band(6dp-uncond)=5.5e-6 OK
+  R_dens_exact=1.568577 (published 4dp: 1.5687)
+CHECK PASS

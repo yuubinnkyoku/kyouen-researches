@@ -1,0 +1,159 @@
+{
+ "tool": "verify_capk_profile_thm.py",
+ "mismatches": [],
+ "checks": {
+  "exact_set_cells": 5755,
+  "count_attainment_k0_12": [
+   {
+    "k": 0,
+    "branch_formula": 1,
+    "branch_attained": 1,
+    "linear_poly": 2,
+    "linear_floorsum": 2,
+    "linear_quasi": 2,
+    "linear_attained": 2,
+    "ok": true
+   },
+   {
+    "k": 1,
+    "branch_formula": 3,
+    "branch_attained": 3,
+    "linear_poly": 5,
+    "linear_floorsum": 5,
+    "linear_quasi": 5,
+    "linear_attained": 5,
+    "ok": true
+   },
+   {
+    "k": 2,
+    "branch_formula": 6,
+    "branch_attained": 6,
+    "linear_poly": 9,
+    "linear_floorsum": 9,
+    "linear_quasi": 9,
+    "linear_attained": 9,
+    "ok": true
+   },
+   {
+    "k": 3,
+    "branch_formula": 10,
+    "branch_attained": 10,
+    "linear_poly": 15,
+    "linear_floorsum": 15,
+    "linear_quasi": 15,
+    "linear_attained": 15,
+    "ok": true
+   },
+   {
+    "k": 4,
+    "branch_formula": 15,
+    "branch_attained": 15,
+    "linear_poly": 22,
+    "linear_floorsum": 22,
+    "linear_quasi": 22,
+    "linear_attained": 22,
+    "ok": true
+   },
+   {
+    "k": 5,
+    "branch_formula": 21,
+    "branch_attained": 21,
+    "linear_poly": 30,
+    "linear_floorsum": 30,
+    "linear_quasi": 30,
+    "linear_attained": 30,
+    "ok": true
+   },
+   {
+    "k": 6,
+    "branch_formula": 28,
+    "branch_attained": 28,
+    "linear_poly": 40,
+    "linear_floorsum": 40,
+    "linear_quasi": 40,
+    "linear_attained": 40,
+    "ok": true
+   },
+   {
+    "k": 7,
+    "branch_formula": 36,
+    "branch_attained": 36,
+    "linear_poly": 51,
+    "linear_floorsum": 51,
+    "linear_quasi": 51,
+    "linear_attained": 51,
+    "ok": true
+   },
+   {
+    "k": 8,
+    "branch_formula": 45,
+    "branch_attained": 45,
+    "linear_poly": 63,
+    "linear_floorsum": 63,
+    "linear_quasi": 63,
+    "linear_attained": 63,
+    "ok": true
+   },
+   {
+    "k": 9,
+    "branch_formula": 55,
+    "branch_attained": 55,
+    "linear_poly": 77,
+    "linear_floorsum": 77,
+    "linear_quasi": 77,
+    "linear_attained": 77,
+    "ok": true
+   },
+   {
+    "k": 10,
+    "branch_formula": 66,
+    "branch_attained": 66,
+    "linear_poly": 92,
+    "linear_floorsum": 92,
+    "linear_quasi": 92,
+    "linear_attained": 92,
+    "ok": true
+   },
+   {
+    "k": 11,
+    "branch_formula": 78,
+    "branch_attained": 78,
+    "linear_poly": 108,
+    "linear_floorsum": 108,
+    "linear_quasi": 108,
+    "linear_attained": 108,
+    "ok": true
+   },
+   {
+    "k": 12,
+    "branch_formula": 91,
+    "branch_attained": 91,
+    "linear_poly": 126,
+    "linear_floorsum": 126,
+    "linear_quasi": 126,
+    "linear_attained": 126,
+    "ok": true
+   }
+  ],
+  "formula_agreement_k0_200": true,
+  "M_induction_k1_200": true,
+  "diff_formula_k1_200": true
+ },
+ "linear_counts_k0_12": [
+  2,
+  5,
+  9,
+  15,
+  22,
+  30,
+  40,
+  51,
+  63,
+  77,
+  92,
+  108,
+  126
+ ],
+ "all_match": true,
+ "verdict": "PASS"
+}

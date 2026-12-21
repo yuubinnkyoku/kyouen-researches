@@ -1,0 +1,49 @@
+w59 census q=5 NP=156 |G0|=15000
+all triples=620620 expected=620620 ok=true
+nExt=0 (H): count=4495 expected=4495 ok=true
+1|d0: count=30000
+1|d1: count=15000
+1|d2: count=1875
+1|p00: count=3000
+1|p01: count=750
+1|s0: count=4500
+1|s1: count=3000
+2|E2:0,0,0,c0: count=28500 orbits=4 sizes={"3000":2,"7500":1,"15000":1} stab=5,5,2,1 stab-div=true
+2|E2:0,0,0,c1: count=57000 orbits=7 sizes={"3000":4,"15000":3} stab=5,5,5,5,1,1,1 stab-div=true
+2|E2:0,0,0,c2: count=57000 orbits=7 sizes={"3000":4,"15000":3} stab=5,5,5,5,1,1,1 stab-div=true
+2|E2:0,0,1,c0: count=15000 orbits=1 sizes={"15000":1} stab=1 stab-div=true
+2|E2:0,0,1,c1: count=30000 orbits=2 sizes={"15000":2} stab=1,1 stab-div=true
+2|E2:0,0,1,c2: count=30000 orbits=2 sizes={"15000":2} stab=1,1 stab-div=true
+2|E2:0,0,2,c0: count=1500 orbits=1 sizes={"1500":1} stab=10 stab-div=true
+2|E2:0,0,2,c1: count=3000 orbits=1 sizes={"3000":1} stab=5 stab-div=true
+2|E2:0,0,2,c2: count=3000 orbits=1 sizes={"3000":1} stab=5 stab-div=true
+2|E2:0,1,0,c1: count=3000 orbits=1 sizes={"3000":1} stab=5 stab-div=true
+2|E2:0,1,0,c2: count=3000 orbits=1 sizes={"3000":1} stab=5 stab-div=true
+2|E2:0,1,2,c1: count=750 orbits=1 sizes={"750":1} stab=20 stab-div=true
+2|E2:0,1,2,c2: count=750 orbits=1 sizes={"750":1} stab=20 stab-div=true
+2|E2:1,0,0,c0: count=1500 orbits=1 sizes={"1500":1} stab=10 stab-div=true
+2|E2:1,0,0,c1: count=3000 orbits=1 sizes={"3000":1} stab=5 stab-div=true
+2|E2:1,0,0,c2: count=3000 orbits=1 sizes={"3000":1} stab=5 stab-div=true
+2|E2:1,1,0,c1: count=125 orbits=1 sizes={"125":1} stab=120 stab-div=true
+2|E2:1,1,0,c2: count=125 orbits=1 sizes={"125":1} stab=120 stab-div=true
+3|E3:0,0,0,(1;1;1): count=20000 orbits=2 sizes={"5000":1,"15000":1} stab=3,1 stab-div=true
+3|E3:0,0,0,(1;1;2): count=45000 orbits=3 sizes={"15000":3} stab=1,1,1 stab-div=true
+3|E3:0,0,0,(1;2;2): count=45000 orbits=3 sizes={"15000":3} stab=1,1,1 stab-div=true
+3|E3:0,0,0,(2;2;2): count=20000 orbits=2 sizes={"5000":1,"15000":1} stab=3,1 stab-div=true
+3|E3:0,0,1,(1;1;2): count=9000 orbits=3 sizes={"3000":3} stab=5,5,5 stab-div=true
+3|E3:0,0,1,(1;2;2): count=9000 orbits=3 sizes={"3000":3} stab=5,5,5 stab-div=true
+3|E3:0,1,1,(1;1;2): count=9000 orbits=3 sizes={"3000":3} stab=5,5,5 stab-div=true
+3|E3:0,1,1,(1;2;2): count=9000 orbits=3 sizes={"3000":3} stab=5,5,5 stab-div=true
+3|E3:0,3,1,(1;1;2): count=125 orbits=1 sizes={"125":1} stab=120 stab-div=true
+3|E3:0,3,1,(1;2;2): count=125 orbits=1 sizes={"125":1} stab=120 stab-div=true
+3|E3:1,0,0,(0;1;1): count=15000 orbits=1 sizes={"15000":1} stab=1 stab-div=true
+3|E3:1,0,0,(0;1;2): count=60000 orbits=4 sizes={"15000":4} stab=1,1,1,1 stab-div=true
+3|E3:1,0,0,(0;2;2): count=15000 orbits=1 sizes={"15000":1} stab=1 stab-div=true
+3|E3:1,0,1,(0;1;1): count=9000 orbits=4 sizes={"1500":2,"3000":2} stab=10,10,5,5 stab-div=true
+3|E3:1,0,1,(0;2;2): count=9000 orbits=4 sizes={"1500":2,"3000":2} stab=10,10,5,5 stab-div=true
+3|E3:1,1,1,(0;1;1): count=6000 orbits=2 sizes={"3000":2} stab=5,5 stab-div=true
+3|E3:1,1,1,(0;2;2): count=6000 orbits=2 sizes={"3000":2} stab=5,5 stab-div=true
+3|E3:2,0,0,(0;0;1): count=15000 orbits=1 sizes={"15000":1} stab=1 stab-div=true
+3|E3:2,0,0,(0;0;2): count=15000 orbits=1 sizes={"15000":1} stab=1 stab-div=true
+3|E3:3,0,1,(0;0;0): count=1500 orbits=1 sizes={"1500":1} stab=10 stab-div=true
+RESULT w59 census q=5: ALL PASS (stab divisibility) ms=743

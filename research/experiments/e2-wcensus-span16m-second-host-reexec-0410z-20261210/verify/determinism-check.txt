@@ -1,0 +1,49 @@
+# Determinism / reproduction check (e2 w-census span16m second-host re-exec, 2026-12-10)
+#
+# Re-executed from the staged, pin-verified scripts:
+#   pass 1: node scripts/e2_w_census_big.js 33073696 44000000 2000000   (~12 min, PID 3221)
+#           node scripts/analyze_census16m.js <census> <K1944 1m census> 16536848   (0.22 s)
+#           node scripts/build_branch_table_16m.js <census> <out>                  (0.20 s)
+#   pass 2: same, fresh process each (census PID 3647)
+# All invocations exit 0. stderr of the analyze/branch stages contains
+# only the UNDICI-EHPA node warning (environmental; pid differs per
+# process). The census stderr (= progress.log) contains the same warning
+# plus the 34 block lines.
+#
+# Byte comparison (cmp) of re-exec output vs the published e2 logs, and pass 1 vs pass 2:
+
+file                          pass1-vs-published   pass2-vs-published   pass1-vs-pass2   bytes
+e2_w_census_span16m.log       MATCH                MATCH                MATCH            20146
+analyze_census16m.log         MATCH                MATCH                MATCH            16999
+e2_branch_table_16m.log       MATCH                MATCH                MATCH            8113
+progress.log (34 block lines) MATCH                MATCH                MATCH            2876 (+2 warning lines)
+
+# sha256 of the re-executed artifacts (identical across run1/run2 and
+# equal to the published e2 MANIFEST pins):
+ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57  output/run1/e2_w_census_span16m.log
+ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57  output/run2/e2_w_census_span16m.log
+dac81d911576f56ab75a8acd41a889c585ad04a429193730ab87dcbba5dfc250  output/run1/analyze_census16m.log
+dac81d911576f56ab75a8acd41a889c585ad04a429193730ab87dcbba5dfc250  output/run2/analyze_census16m.log
+72d005a18912fd21f09c62ca6df1a8a628f2be2871b08b8e04969416a2bc5c4a  output/run1/e2_branch_table_16m.log
+72d005a18912fd21f09c62ca6df1a8a628f2be2871b08b8e04969416a2bc5c4a  output/run2/e2_branch_table_16m.log
+
+# Progress-log disclosure: the published progress.log warning line reads
+# "(node:189)"; this host's passes read "(node:3221)" / "(node:3647)".
+# The 34 block lines (the actual script progress output) are byte-identical
+# across published / pass 1 / pass 2. The warning is emitted by the node
+# runtime, not the script, and its pid is environmental noise.
+#
+# Reproduced headline numbers (K1947):
+#   census: points found: 668; divisor-square tests: 29333870; stage3: 2609632774
+#   (66,147,393 w-values in 34 blocks of 2,000,000; found=672 pre-dedupe)
+#   analyze: A1 subset 420/420 old points present; A2 complete span spectrum
+#   <= 16,536,848: 115 spans, 28 new vs K1944; A3 branch equation BAD=0;
+#   A4 |w|<=2span, |r|<=span BAD=0; A5 expected member 9*13853287^2 -
+#   10*13142382^2 = 81 with 4 census points at span 16,536,848; A6 r-flip
+#   dichotomy table (110 branches) reproduced.
+#   branch table: 110 branches, 668 point rows.
+#
+# Determinism is structural: no Date, no randomness, fixed sieve limit
+# (LIM = 2W+10), fixed block order, BigInt arithmetic only (stated in
+# the script header and confirmed by inspection of the staged source).
+# No seeding needed.

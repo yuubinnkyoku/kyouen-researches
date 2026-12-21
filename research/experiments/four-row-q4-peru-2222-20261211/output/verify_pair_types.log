@@ -1,0 +1,56 @@
+== verify_pair_types (K2140 amend-1 erratum verification) ==
+
+[1] pair-only classes by atom-type kind (window-independent span counts)
+W=4 pair-only=23
+   2chord     13  spans {4: 13}
+   2111x2      6  spans {4: 6}
+   1111x2      4  spans {4: 4}
+W=6 pair-only=594
+   2chord    391  spans {4: 13, 5: 75, 6: 303}
+   2111x2    160  spans {4: 6, 5: 33, 6: 121}
+   1111x2     43  spans {4: 4, 5: 15, 6: 24}
+W=7 pair-only=1780
+   2chord   1183  spans {4: 13, 5: 75, 6: 303, 7: 792}
+   2111x2    512  spans {4: 6, 5: 33, 6: 121, 7: 352}
+   1111x2     85  spans {4: 4, 5: 15, 6: 24, 7: 42}
+W=8 pair-only=4234
+   2chord   2974  spans {4: 13, 5: 75, 6: 303, 7: 792, 8: 1791}
+   2111x2   1085  spans {4: 6, 5: 33, 6: 121, 7: 352, 8: 573}
+   1111x2    175  spans {4: 4, 5: 15, 6: 24, 7: 42, 8: 90}
+W=9 pair-only=8725
+   2chord   6281  spans {4: 13, 5: 75, 6: 303, 7: 792, 8: 1791, 9: 3307}
+   2111x2   2165  spans {4: 6, 5: 33, 6: 121, 7: 352, 8: 573, 9: 1080}
+   1111x2    279  spans {4: 4, 5: 15, 6: 24, 7: 42, 8: 90, 9: 104}
+
+[2] span-4 pure-1111 covering pairs (independent det4 verification)
+span-4 pure-1111 pair classes: 4
+  rows=[[0, 1], [3, 4], [0, 4], [0, 2]] -> atoms {'1': 2} pair=[1, 0, 0] tri=[0, 0, 0, 0]  MATCH
+     circle1=[(0, 0), (0, 3), (4, 1), (4, 2)]
+     circle2=[(0, 2), (1, 0), (2, 3), (3, 1)]
+  rows=[[0, 2], [0, 4], [3, 4], [0, 1]] -> atoms {'1': 2} pair=[1, 0, 0] tri=[0, 0, 0, 0]  MATCH
+     circle1=[(0, 0), (0, 3), (4, 1), (4, 2)]
+     circle2=[(0, 1), (1, 3), (2, 0), (3, 2)]
+  rows=[[0, 2], [2, 4], [1, 2], [1, 3]] -> atoms {'1': 2} pair=[1, 0, 0] tri=[0, 0, 0, 0]  MATCH
+     circle1=[(0, 0), (1, 3), (2, 1), (2, 2)]
+     circle2=[(1, 2), (2, 0), (3, 3), (4, 1)]
+  rows=[[1, 3], [1, 2], [2, 4], [0, 2]] -> atoms {'1': 2} pair=[1, 0, 0] tri=[0, 0, 0, 0]  MATCH
+     circle1=[(0, 3), (1, 0), (2, 1), (2, 2)]
+     circle2=[(1, 1), (2, 3), (3, 0), (4, 2)]
+
+[3] span-4 2111+2111 covering pair (example, independent verification)
+span-4 2111x2 pair-only classes: 6
+  rows=[[0, 1], [1, 2], [2, 4], [2, 3]] -> atoms {'2': 2} pair=[1, 0, 0] tri=[0, 0, 0, 0]  MATCH
+  rows=[[0, 1], [2, 4], [1, 2], [2, 3]] -> atoms {'2': 2} pair=[1, 0, 0] tri=[0, 0, 0, 0]  MATCH
+
+[4] span-9 pure-1111 triple classes (pair+triple, minK=2)
+  rows=[[0, 7], [2, 6], [2, 9], [1, 8]] sums=[7, 8, 9, 11] -> atoms {'1': 3} pair=[1, 0, 0] tri=[1, 0, 0, 0]  MATCH
+  rows=[[1, 8], [0, 7], [3, 7], [2, 9]] sums=[7, 9, 10, 11] -> atoms {'1': 3} pair=[1, 0, 0] tri=[1, 0, 0, 0]  MATCH
+
+[5] all pure-1111 (chordless+2111less) classes by atom count and span
+W=4 total=4 | #1111=2: 4 (pair 4, triple 0) spans {4: 4}
+W=6 total=43 | #1111=2: 43 (pair 43, triple 0) spans {4: 4, 5: 15, 6: 24}
+W=7 total=85 | #1111=2: 85 (pair 85, triple 0) spans {4: 4, 5: 15, 6: 24, 7: 42}
+W=8 total=181 | #1111=2: 175 (pair 175, triple 0) spans {4: 4, 5: 15, 6: 24, 7: 42, 8: 90} | #1111=3: 6 (pair 0, triple 6) spans {8: 6}
+W=9 total=287 | #1111=2: 279 (pair 279, triple 0) spans {4: 4, 5: 15, 6: 24, 7: 42, 8: 90, 9: 104} | #1111=3: 8 (pair 2, triple 8) spans {8: 6, 9: 2}
+
+RESULT: ALL MATCH (0 failures)

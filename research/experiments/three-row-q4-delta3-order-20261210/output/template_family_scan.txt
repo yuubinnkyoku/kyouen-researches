@@ -1,0 +1,37 @@
+== template_family_scan.js (round-2 structure re-derivation, 2026-12-10) ==
+
+m=8 total=360 (36*C=360)
+span 3: classes=72 instances=360 per-class=5
+--- span 3 representative ---
+  row 0 union [0,3] A [0,3] B [0,3] C [0,3]
+  row 1 union [0,3] A [0,3] B [] C [0]
+  row 2 union [1,2] A [] B [1,2] C [1]
+
+m=10 total=576 (36*C=576)
+span 3: classes=72 instances=504 per-class=7
+span 9: classes=72 instances=72 per-class=1
+--- span 3 representative ---
+  row 0 union [0,3] A [0,3] B [0,3] C [0,3]
+  row 1 union [0,3] A [0,3] B [] C [0]
+  row 2 union [1,2] A [] B [1,2] C [1]
+--- span 9 representative ---
+  row 0 union [0,9] A [0,9] B [0,9] C [0,9]
+  row 1 union [1,8] A [1,8] B [] C [1]
+  row 2 union [3,6] A [] B [3,6] C [3]
+
+m=12 total=864 (36*C=864)
+span 3: classes=72 instances=648 per-class=9
+span 9: classes=72 instances=216 per-class=3
+--- span 3 representative ---
+  row 0 union [0,3] A [0,3] B [0,3] C [0,3]
+  row 1 union [0,3] A [0,3] B [] C [0]
+  row 2 union [1,2] A [] B [1,2] C [1]
+--- span 9 representative ---
+  row 0 union [0,9] A [0,9] B [0,9] C [0,9]
+  row 1 union [1,8] A [1,8] B [] C [1]
+  row 2 union [3,6] A [] B [3,6] C [3]
+
+== structure check (--check: all comp2 (2,2,2) triples satisfy Theorem D) ==
+m=8 structure OK=360 BAD=0
+m=10 structure OK=576 BAD=0
+m=12 structure OK=864 BAD=0

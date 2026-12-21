@@ -1,0 +1,219 @@
+{
+  "board": "fermat cubic x0^3+x1^3+x2^3+x3^3 in PG(3,4) = H(3,4)",
+  "digest": "cfeef7aece4b5d73",
+  "fermat_lines": 27,
+  "field": {
+    "char": 2,
+    "q": 4,
+    "unit_group_order": 3
+  },
+  "gates_failed": 0,
+  "gates_total": 67,
+  "lines_per_point": {
+    "3": 45
+  },
+  "pg3": {
+    "hyperplanes": 85,
+    "lines": 357,
+    "points": 85
+  },
+  "polarity": {
+    "bijective": true,
+    "graph_isomorphism": true,
+    "image_is_surface": true,
+    "srg": [
+      45,
+      12,
+      3,
+      3
+    ]
+  },
+  "round": 128,
+  "split": {
+    "equals_weight": true,
+    "full_group_orbits": 1,
+    "full_group_order": 51840,
+    "monomial_orbits": [
+      18,
+      27
+    ],
+    "same_pairing": 18,
+    "three_pairings": 27
+  },
+  "surface_points": 45,
+  "sweep": [
+    {
+      "char": 2,
+      "crossings": 24,
+      "cube_roots_of_unity": 3,
+      "fermat_lines": 27,
+      "identity_points_tested": 255,
+      "identity_sampled": false,
+      "identity_violations": 0,
+      "jmi_identity_holds": true,
+      "jmi_stays_in_planes": true,
+      "label": "GF(4)",
+      "moved": {
+        "same->same": 6,
+        "same->three": 12,
+        "three->same": 12,
+        "three->three": 15
+      },
+      "q": 4,
+      "same_pairing": 18,
+      "section_all_concurrent": true,
+      "triangles": 0,
+      "tritangent_planes": 45,
+      "weight_split": {
+        "2": 18,
+        "4": 27
+      }
+    },
+    {
+      "char": 2,
+      "crossings": 24,
+      "cube_roots_of_unity": 3,
+      "fermat_lines": 27,
+      "identity_points_tested": 65535,
+      "identity_sampled": false,
+      "identity_violations": 0,
+      "jmi_identity_holds": true,
+      "jmi_stays_in_planes": true,
+      "label": "GF(16)",
+      "moved": {
+        "same->same": 6,
+        "same->three": 12,
+        "three->same": 12,
+        "three->three": 15
+      },
+      "q": 16,
+      "same_pairing": 18,
+      "section_all_concurrent": true,
+      "triangles": 0,
+      "tritangent_planes": 45,
+      "weight_split": {
+        "2": 18,
+        "4": 27
+      }
+    },
+    {
+      "char": 2,
+      "crossings": 24,
+      "cube_roots_of_unity": 3,
+      "fermat_lines": 27,
+      "identity_points_tested": 4096,
+      "identity_sampled": true,
+      "identity_violations": 0,
+      "jmi_identity_holds": true,
+      "jmi_stays_in_planes": true,
+      "label": "GF(64)",
+      "moved": {
+        "same->same": 6,
+        "same->three": 12,
+        "three->same": 12,
+        "three->three": 15
+      },
+      "q": 64,
+      "same_pairing": 18,
+      "section_all_concurrent": true,
+      "triangles": 0,
+      "tritangent_planes": 45,
+      "weight_split": {
+        "2": 18,
+        "4": 27
+      }
+    },
+    {
+      "char": 7,
+      "crossings": 6,
+      "cube_roots_of_unity": 3,
+      "fermat_lines": 27,
+      "identity_points_tested": 2400,
+      "identity_sampled": false,
+      "identity_violations": 1722,
+      "jmi_identity_holds": false,
+      "jmi_stays_in_planes": false,
+      "label": "GF(7)",
+      "moved": {
+        "three->same": 6,
+        "three->three": 5
+      },
+      "q": 7,
+      "same_pairing": 18,
+      "section_all_concurrent": false,
+      "triangles": 27,
+      "tritangent_planes": 45,
+      "weight_split": {
+        "2": 18,
+        "4": 27
+      }
+    },
+    {
+      "char": 13,
+      "crossings": 0,
+      "cube_roots_of_unity": 3,
+      "fermat_lines": 27,
+      "identity_points_tested": 28560,
+      "identity_sampled": false,
+      "identity_violations": 24492,
+      "jmi_identity_holds": false,
+      "jmi_stays_in_planes": false,
+      "label": "GF(13)",
+      "moved": {
+        "three->three": 1
+      },
+      "q": 13,
+      "same_pairing": 18,
+      "section_all_concurrent": false,
+      "triangles": 27,
+      "tritangent_planes": 45,
+      "weight_split": {
+        "2": 18,
+        "4": 27
+      }
+    }
+  ],
+  "tritangent": {
+    "concurrent": 45,
+    "count": 45,
+    "histogram_lines_per_hyperplane": {
+      "0": 40,
+      "3": 45
+    },
+    "triangles": 0,
+    "weight_split": {
+      "2": 18,
+      "4": 27
+    }
+  },
+  "witness": {
+    "form": "J - I over F_4",
+    "matrix": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "moves_across_split": 24
+  }
+}

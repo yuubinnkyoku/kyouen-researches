@@ -1,0 +1,32 @@
+=== K102 audit log (one-hundred-second host, audit-only) ===
+Date: 2026-12-04. Environment: no compiler toolchain, direct network 403,
+python3 only, GitHub via connector API. All inputs fetched from main
+(HEAD 3690d768 at session start) as published bytes.
+
+--- Section A: build+verify run (script --build) ---
+chain rebuilt: rows=7744 sha=cc44c7c6f45e6ee1 (r528-end pin MATCH)
+row sets: 13758 gate battery 50 rows (WIN [574, 582, 585] excluded, already gate-confirmed); 14103 battery 53 rows (11 WIN / 40 LOSS / 2 fresh)
+input/13758-loss-gate-battery: 50 input files + manifest + premeasure notes verified (sha256, format, facts, chain-absent, frontier-identity)
+input/14103-battery-598-650: 53 input files + manifest + premeasure notes verified (sha256, format, facts, chain-absent, frontier-identity)
+FAILURES: 0
+K102 NEXT-BATTERY INPUT KITS BUILD+VERIFY PASS
+
+--- Section B: verify-only rerun (published bytes re-check, idempotence) ---
+chain rebuilt: rows=7744 sha=cc44c7c6f45e6ee1 (r528-end pin MATCH)
+row sets: 13758 gate battery 50 rows (WIN [574, 582, 585] excluded, already gate-confirmed); 14103 battery 53 rows (11 WIN / 40 LOSS / 2 fresh)
+input/13758-loss-gate-battery: 50 input files + manifest + premeasure notes verified (sha256, format, facts, chain-absent, frontier-identity)
+input/14103-battery-598-650: 53 input files + manifest + premeasure notes verified (sha256, format, facts, chain-absent, frontier-identity)
+FAILURES: 0
+K102 NEXT-BATTERY INPUT KITS BUILD+VERIFY PASS
+
+--- Section C: negative control + facts-flag value check ---
+negative control: in-chain row 520 key found in rebuilt chain: True (expect True)
+kit rows whose key is in chain: [] (expect [])
+facts in_chain flag vs rebuilt-chain membership mismatches (rows 492..528): [] (expect [])
+
+--- Section D: kit file counts ---
+52
+55
+10d3980aa7d5b14cae4c984e1526db03028f1a595cb32c258a685ef7615bf740  kit/input/13758-loss-gate-battery/input-manifest-13758-loss-gate-battery.txt
+36e3998f9a9df0b8e235f335755e438f41bf12da4bdad25e17ead746a845d361  kit/input/14103-battery-598-650/input-manifest-14103-598-650.txt
+FAILURES: 0 in every section.

@@ -1,0 +1,37 @@
+# closeout-queue head + planner rows, 1445Z census (machine extraction)
+# Source: research/experiments/n11-coverage-census-1445z-50-row-secured-20261209/
+#   output/closeout-queue.csv (sha256 1982784b...) and output/class-planner.csv
+#   (sha256 6c7af2a8...), fetched from main 2026-12-09 ~16:0xZ.
+# NOTE: ranks 1-2 states are the 1445Z census snapshot; both lanes were
+#   reclaimed/relaunched AFTER the census (5746 at 14:09Z, 1016 at 14:16:32Z),
+#   so their live measured_rows are higher than shown here.
+
+## closeout-queue.csv ranks 1-10 (header + rows)
+rank,class,rows,measured_rows,keys,measured_keys,remaining_keys,next_rows_active_window
+1,5746,58,28,58,28,30,
+2,1016,55,10,55,10,45,
+3,9001,59,0,59,4,55,
+4,11426,59,0,59,4,55,
+5,11779,59,0,59,4,55,
+6,18683,58,2,58,3,55,
+7,19299,58,2,58,3,55,
+8,20417,58,2,58,3,55,
+9,20423,58,2,58,3,55,
+10,4137,56,1,56,1,55,
+
+## class-planner.csv rows for the seven pre-analyzed classes
+class,rows,measured_rows,keys,measured_keys,remaining_keys,row_secured,key_secured,dup_saving_rows,first_row,last_row
+9001,59,0,59,4,55,False,False,0,7663,7721
+11426,59,0,59,4,55,False,False,0,7781,7839
+11779,59,0,59,4,55,False,False,0,7899,7957
+18683,58,2,58,3,55,False,False,0,6666,6723
+19299,58,2,58,3,55,False,False,0,6782,6839
+20417,58,2,58,3,55,False,False,0,6840,6897
+20423,58,2,58,3,55,False,False,0,6898,6955
+
+# Reading: ranks 3-5 are 59-row classes with ZERO raws of their own; their 4
+# measured keys are backward dups pinned in ranks3-5-backward-dup-pins.txt.
+# Ranks 6-9 are 58-row classes with 2 ledger-covered rows and 1 raw-partner
+# backward dup each; pinned in ranks6-9-dup-pins.txt. remaining_keys=55 for all
+# seven: each lane, when run, adds 55 fresh keys toward closure.
+# 11x11 empty board UNKNOWN.

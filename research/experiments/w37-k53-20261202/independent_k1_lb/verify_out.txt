@@ -1,0 +1,11 @@
+[board] file w37_board.txt : 400 points, 400 lines
+[geom ] rebuilt lines = 400 ; equals board line set: True
+[geom ] |perp(0) including 0| = 57 ; H = 343 points
+
+=== seed32.txt ===
+  |S| = 32 (distinct)
+  (a) coordinates: pairwise B != 0 (no two collinear) = True 
+  (b) raw board   : max witness points on any of the 400 lines = 1 (must be <= 1) -> OK
+  every point non-collinear with point 0 = True  => partial ovoid size 33 in W(3,7)
+  board ids: [19, 30, 36, 40, 46, 54, 85, 96, 105, 114, 119, 127, 166, 175, 180, 184, 203, 224, 225, 228, 251, 264, 278, 286, 291, 293, 309, 319, 349, 362, 387, 391]
+  -> wrote witness.json

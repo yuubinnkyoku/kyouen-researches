@@ -1,0 +1,120 @@
+{
+ "checks": {
+  "n": 23,
+  "nblocks": 253,
+  "all_blocks_size7": true,
+  "blocks_distinct": true,
+  "lambda_uniform": true,
+  "lambda": {
+   "1": {
+    "77": 23
+   },
+   "2": {
+    "21": 253
+   },
+   "3": {
+    "5": 1771
+   },
+   "4": {
+    "1": 8855
+   }
+  },
+  "lambda_expected_match": true,
+  "span_size": 4096,
+  "weight_dist": {
+   "0": 1,
+   "7": 253,
+   "8": 506,
+   "11": 1288,
+   "12": 1288,
+   "15": 506,
+   "16": 253,
+   "23": 1
+  },
+  "weight_dist_expected_match": true,
+  "heptad_pair_intersections": {
+   "1": 14168,
+   "3": 17710
+  },
+  "heptad_pairs_meet_1_or_3": true,
+  "pairs_sharing_3": 17710,
+  "pairs_sharing_1": 14168,
+  "predictions": {
+   "families": {
+    "w16": {
+     "count": 253,
+     "safe6": 253,
+     "maximal6": 253,
+     "blocks_meet_h0_in_1": 112,
+     "blocks_meet_h0_in_3": 140
+    },
+    "w12": {
+     "count": 1288,
+     "safe6": 1288,
+     "maximal6": 1288,
+     "heptad_meet_profile_first": {
+      "2": 66,
+      "4": 165,
+      "6": 22
+     }
+    },
+    "cododecad_plus_1": {
+     "count": 15456,
+     "pair_cover_66": 1288,
+     "sampled_maximal6": 1288
+    },
+    "w15": {
+     "count": 506,
+     "heptad_free": 0,
+     "freely_extendable": 0
+    },
+    "w11_s6_sample": {
+     "sample": 64,
+     "all_12_points_legal": 64
+    },
+    "w11_s5": {
+     "count": 1288,
+     "safe5": 1288,
+     "maximal5": 1288,
+     "outside_covered": 1288
+    },
+    "octad_plus_point": {
+     "count": 7590,
+     "safe5": 7590,
+     "maximal5": 7590
+    },
+    "w8_s4": {
+     "count": 506,
+     "safe4": 506,
+     "maximal4": 506,
+     "outside_covered_by_meet4": 506
+    },
+    "octad_plus_point_s4": {
+     "count": 7590,
+     "safe4": 0
+    },
+    "not_s4_safe": {
+     "w11": 1288,
+     "w12": 1288,
+     "w15": 506,
+     "w16": 253
+    }
+   }
+  }
+ },
+ "summary_pass": {
+  "P1_code_span": true,
+  "P2_pair_intersections": true,
+  "P3_design": true,
+  "P4a_w16_maximal6": true,
+  "P4b_w12_maximal6": true,
+  "P4c_cododecad_plus_1": true,
+  "P4d_w15_freely_extendable": true,
+  "P5a_w11_maximal5": true,
+  "P5b_octad_plus_point_maximal5": true,
+  "P6a_w8_maximal4": true,
+  "P6b_octad_plus_point_never_s4safe": true,
+  "P6c_big_words_not_s4safe": true
+ },
+ "all_pass": true
+}

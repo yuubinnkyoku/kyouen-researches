@@ -1,0 +1,250 @@
+
+=== main: search.py --restarts 200 --iters 100000 --stall 25000 --out output/best.json
+sanity q=3: points=40 lines=40 per_line=4 per_point=4 incidences=160
+sanity q=5: points=156 lines=156 per_line=6 per_point=6 incidences=936
+sanity q=7: points=400 lines=400 per_line=8 per_point=8 incidences=3200
+PG(7) lines: 2850 == [4 choose 2]_q ; per point 57
+  [defect/tabu] q=7 m=3 restarts=200 iters=100000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/200  best viol 14  wall 212.97s
+wrote output/best.json
+{
+ "best_defect": 14,
+ "defect_distribution": {
+  "14": 200
+ },
+ "iters_per_restart_cap": 100000,
+ "iters_to_best_max": 16123,
+ "iters_to_best_median": 2705,
+ "iters_to_best_min": 105,
+ "kick": 0,
+ "min_violated_lines": 14,
+ "n_distinct_incumbents": 200,
+ "n_zero": 0,
+ "objective_variant": "defect",
+ "procs": 16,
+ "reached_defect_zero": false,
+ "restarts": 200,
+ "stall": 25000,
+ "swap_deltas_evaluated_at_most": 13282926336,
+ "swap_deltas_per_iteration_at_most": 2304,
+ "tenure": [
+  8,
+  20
+ ],
+ "topk": 48,
+ "total_iterations": 5765159,
+ "viol_distribution": {
+  "14": 200
+ },
+ "wall_seconds_campaign": 212.97,
+ "wall_seconds_total": 214.6
+}
+best load histogram: {2: 7, 3: 386, 4: 7}
+
+=== controls: controls.py --out output/controls.json
+geometry sanity (independent of the search)
+sanity q=3: points=40 lines=40 per_line=4 per_point=4 incidences=160
+sanity q=5: points=156 lines=156 per_line=6 per_point=6 incidences=936
+sanity q=7: points=400 lines=400 per_line=8 per_point=8 incidences=3200
+PG(7) lines: 2850 == [4 choose 2]_q ; per point 57
+defect identity checks
+  identity (q,m)=(7,2): phi = 2e - m(m-1)*#lines verified on 5 random sets -> True
+  identity (q,m)=(7,3): phi = 2e - m(m-1)*#lines verified on 5 random sets -> True
+  identity (q,m)=(7,4): phi = 2e - m(m-1)*#lines verified on 5 random sets -> True
+  identity (q,m)=(5,3): phi = 2e - m(m-1)*#lines verified on 5 random sets -> True
+  identity (q,m)=(3,2): phi = 2e - m(m-1)*#lines verified on 5 random sets -> True
+controls
+  [defect/tabu] q=7 m=2 restarts=48 iters=200000 topk=48 kick=0 -> min 0 med 14 max 24  #zero=20/48  best viol 0  wall 76.27s
+    -> 20/48 restarts reached defect 0 (20 distinct witnesses); exact verification PASS
+  [defect/tabu] q=7 m=4 restarts=48 iters=60000 topk=48 kick=0 -> min 0 med 0 max 14  #zero=44/48  best viol 0  wall 11.07s
+    -> 44/48 restarts reached defect 0 (44 distinct witnesses); exact verification PASS
+  [defect/tabu] q=5 m=3 restarts=48 iters=20000 topk=48 kick=0 -> min 0 med 0 max 0  #zero=48/48  best viol 0  wall 1.78s
+    -> 48/48 restarts reached defect 0 (48 distinct witnesses); exact verification PASS
+  [defect/tabu] q=3 m=2 restarts=48 iters=5000 topk=48 kick=0 -> min 0 med 0 max 0  #zero=48/48  best viol 0  wall 1.36s
+    -> 48/48 restarts reached defect 0 (48 distinct witnesses); exact verification PASS
+  n_2ovoids_found: 20
+  n_4ovoids_found: 44
+  disjoint_2ovoid_pairs_tested: 0
+  their_union_is_4ovoid: 0
+  blp_partition_found: False
+  complement_of_4ovoid_is_4ovoid: True
+{
+ "controls_all_reach_zero": true,
+ "controls_zero_all_verified": true
+}
+wrote output/controls.json (92.7s)
+
+=== variants: variants.py --out output/variants.json
+K1643 collapse Lambda = sum_L k_L (k_L-m)^2 verified on 20 random sets: True
+  [heavy(lam=0.1)/tabu] q=7 m=3 restarts=16 iters=60000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 13.28s
+  [heavy(lam=0.25)/tabu] q=7 m=3 restarts=16 iters=60000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 14.32s
+  [heavy(lam=1.0)/tabu] q=7 m=3 restarts=16 iters=60000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 15.01s
+  [defect/tabu] q=7 m=3 restarts=16 iters=40000 topk=48 kick=8 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 24.93s
+  [defect/tabu] q=7 m=3 restarts=16 iters=40000 topk=48 kick=24 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 24.93s
+  [defect/tabu] q=7 m=3 restarts=16 iters=60000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 11.42s
+  [defect/tabu] q=7 m=3 restarts=16 iters=300000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 37.96s
+  [heavy(lam=0.25)/tabu] q=7 m=3 restarts=16 iters=300000 topk=48 kick=0 -> min 14 med 14 max 14  #zero=0/16  best viol 14  wall 51.59s
+{
+ "heavy_lam0.1": {
+  "best_defect": 14,
+  "best_viol": 14,
+  "distribution": {
+   "14": 16
+  },
+  "n_zero": 0
+ },
+ "heavy_lam0.25": {
+  "best_defect": 14,
+  "best_viol": 14,
+  "distribution": {
+   "14": 16
+  },
+  "n_zero": 0
+ },
+ "heavy_lam1.0": {
+  "best_defect": 14,
+  "best_viol": 14,
+  "distribution": {
+   "14": 16
+  },
+  "n_zero": 0
+ },
+ "kick8": {
+  "best_defect": 14,
+  "best_viol": 14,
+  "distribution": {
+   "14": 16
+  },
+  "n_zero": 0
+ },
+ "kick24": {
+  "best_defect": 14,
+  "best_viol": 14,
+  "distribution": {
+   "14": 16
+  },
+  "n_zero": 0
+ },
+ "warm_4ovoid_minus_50": {
+  "best_defect": 14,
+  "best_viol": 14,
+  "distribution": {
+   "14": 16
+  },
+  "n_zero": 0
+ },
+ "deep_300k": {
+  "best_defect": 14,
+  "best_viol": 14,
+  "distribution": {
+   "14": 16
+  },
+  "n_zero": 0
+ },
+ "deep_heavy_300k": {
+  "best_defect": 14,
+  "best_viol": 14,
+  "distribution": {
+   "14": 16
+  },
+  "n_zero": 0
+ }
+}
+wrote output/variants.json (198.8s)
+
+=== partition: partition.py --out output/partition.json
+  [defect/tabu] q=7 m=2 restarts=8 iters=120000 topk=48 kick=0 -> min 0 med 14 max 24  #zero=4/8  best viol 0  wall 22.42s
+stage 0: found a 2-ovoid inside 400 points (defect 0 verified), 300 points left
+  [defect/tabu] q=7 m=2 restarts=8 iters=120000 topk=48 kick=0 -> min 0 med 38 max 44  #zero=2/8  best viol 0  wall 25.88s
+stage 1: found a 2-ovoid inside 300 points (defect 0 verified), 200 points left
+  [defect/tabu] q=7 m=2 restarts=8 iters=120000 topk=48 kick=0 -> min 52 med 52 max 52  #zero=0/8  best viol 52  wall 22.84s
+stage 2: FAILED (best defect 52)
+success: False -> output/partition.json (71.3s)
+
+=== summary
+{
+ "best_defect": 14,
+ "best_is_3ovoid": false,
+ "best_load_histogram": {
+  "2": 7,
+  "3": 386,
+  "4": 7
+ },
+ "defect_distribution": {
+  "14": 200
+ },
+ "iters_per_restart_cap": 100000,
+ "iters_to_best_max": 16123,
+ "iters_to_best_median": 2705,
+ "iters_to_best_min": 105,
+ "kick": 0,
+ "min_violated_lines": 14,
+ "n_distinct_incumbents": 200,
+ "n_zero": 0,
+ "objective_variant": "defect",
+ "procs": 16,
+ "reached_defect_zero": false,
+ "restarts": 200,
+ "stall": 25000,
+ "swap_deltas_evaluated_at_most": 13282926336,
+ "swap_deltas_per_iteration_at_most": 2304,
+ "tenure": [
+  8,
+  20
+ ],
+ "topk": 48,
+ "total_iterations": 5765159,
+ "viol_distribution": {
+  "14": 200
+ },
+ "wall_seconds_campaign": 212.97,
+ "wall_seconds_total": 214.6
+}
+{
+ "cases": {
+  "q3m2": {
+   "best_defect": 0,
+   "distinct_witnesses": 48,
+   "min_violated_lines": 0,
+   "n_zero": 48,
+   "restarts": 48,
+   "zero_all_verified": true
+  },
+  "q5m3": {
+   "best_defect": 0,
+   "distinct_witnesses": 48,
+   "min_violated_lines": 0,
+   "n_zero": 48,
+   "restarts": 48,
+   "zero_all_verified": true
+  },
+  "q7m2": {
+   "best_defect": 0,
+   "distinct_witnesses": 20,
+   "min_violated_lines": 0,
+   "n_zero": 20,
+   "restarts": 48,
+   "zero_all_verified": true
+  },
+  "q7m4": {
+   "best_defect": 0,
+   "distinct_witnesses": 44,
+   "min_violated_lines": 0,
+   "n_zero": 44,
+   "restarts": 48,
+   "zero_all_verified": true
+  }
+ },
+ "structural": {
+  "blp_partition_found": false,
+  "complement_of_4ovoid_is_4ovoid": true,
+  "disjoint_2ovoid_pairs_tested": 0,
+  "n_2ovoids_found": 20,
+  "n_4ovoids_found": 44,
+  "their_union_is_4ovoid": 0
+ },
+ "verdict": {
+  "controls_all_reach_zero": true,
+  "controls_zero_all_verified": true
+ }
+}
+wrote output/summary.json (579.6s total)

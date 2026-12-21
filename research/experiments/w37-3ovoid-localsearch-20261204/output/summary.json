@@ -1,0 +1,196 @@
+{
+ "quick": false,
+ "steps": {
+  "controls": {
+   "cases": {
+    "q3m2": {
+     "best_defect": 0,
+     "distinct_witnesses": 48,
+     "min_violated_lines": 0,
+     "n_zero": 48,
+     "restarts": 48,
+     "zero_all_verified": true
+    },
+    "q5m3": {
+     "best_defect": 0,
+     "distinct_witnesses": 48,
+     "min_violated_lines": 0,
+     "n_zero": 48,
+     "restarts": 48,
+     "zero_all_verified": true
+    },
+    "q7m2": {
+     "best_defect": 0,
+     "distinct_witnesses": 20,
+     "min_violated_lines": 0,
+     "n_zero": 20,
+     "restarts": 48,
+     "zero_all_verified": true
+    },
+    "q7m4": {
+     "best_defect": 0,
+     "distinct_witnesses": 44,
+     "min_violated_lines": 0,
+     "n_zero": 44,
+     "restarts": 48,
+     "zero_all_verified": true
+    }
+   },
+   "structural": {
+    "blp_partition_found": false,
+    "complement_of_4ovoid_is_4ovoid": true,
+    "disjoint_2ovoid_pairs_tested": 0,
+    "n_2ovoids_found": 20,
+    "n_4ovoids_found": 44,
+    "their_union_is_4ovoid": 0
+   },
+   "verdict": {
+    "controls_all_reach_zero": true,
+    "controls_zero_all_verified": true
+   }
+  },
+  "main": {
+   "best_defect": 14,
+   "best_is_3ovoid": false,
+   "best_load_histogram": {
+    "2": 7,
+    "3": 386,
+    "4": 7
+   },
+   "defect_distribution": {
+    "14": 200
+   },
+   "iters_per_restart_cap": 100000,
+   "iters_to_best_max": 16123,
+   "iters_to_best_median": 2705,
+   "iters_to_best_min": 105,
+   "kick": 0,
+   "min_violated_lines": 14,
+   "n_distinct_incumbents": 200,
+   "n_zero": 0,
+   "objective_variant": "defect",
+   "procs": 16,
+   "reached_defect_zero": false,
+   "restarts": 200,
+   "stall": 25000,
+   "swap_deltas_evaluated_at_most": 13282926336,
+   "swap_deltas_per_iteration_at_most": 2304,
+   "tenure": [
+    8,
+    20
+   ],
+   "topk": 48,
+   "total_iterations": 5765159,
+   "viol_distribution": {
+    "14": 200
+   },
+   "wall_seconds_campaign": 212.97,
+   "wall_seconds_total": 214.6
+  },
+  "partition": {
+   "n_parts": 2,
+   "stages": [
+    {
+     "available_points": 400,
+     "best_defect": 0,
+     "n_zero": 4,
+     "part_size": 100,
+     "stage": 0,
+     "wall_seconds": 22.42
+    },
+    {
+     "available_points": 300,
+     "best_defect": 0,
+     "n_zero": 2,
+     "part_size": 100,
+     "stage": 1,
+     "wall_seconds": 25.88
+    },
+    {
+     "available_points": 200,
+     "best_defect": 52,
+     "n_zero": 0,
+     "stage": 2,
+     "wall_seconds": 22.84
+    }
+   ],
+   "success": false,
+   "verified": null
+  },
+  "variants": {
+   "k1643_collapse_ok": true,
+   "summary": {
+    "deep_300k": {
+     "best_defect": 14,
+     "best_viol": 14,
+     "distribution": {
+      "14": 16
+     },
+     "n_zero": 0
+    },
+    "deep_heavy_300k": {
+     "best_defect": 14,
+     "best_viol": 14,
+     "distribution": {
+      "14": 16
+     },
+     "n_zero": 0
+    },
+    "heavy_lam0.1": {
+     "best_defect": 14,
+     "best_viol": 14,
+     "distribution": {
+      "14": 16
+     },
+     "n_zero": 0
+    },
+    "heavy_lam0.25": {
+     "best_defect": 14,
+     "best_viol": 14,
+     "distribution": {
+      "14": 16
+     },
+     "n_zero": 0
+    },
+    "heavy_lam1.0": {
+     "best_defect": 14,
+     "best_viol": 14,
+     "distribution": {
+      "14": 16
+     },
+     "n_zero": 0
+    },
+    "kick24": {
+     "best_defect": 14,
+     "best_viol": 14,
+     "distribution": {
+      "14": 16
+     },
+     "n_zero": 0
+    },
+    "kick8": {
+     "best_defect": 14,
+     "best_viol": 14,
+     "distribution": {
+      "14": 16
+     },
+     "n_zero": 0
+    },
+    "warm_4ovoid_minus_50": {
+     "best_defect": 14,
+     "best_viol": 14,
+     "distribution": {
+      "14": 16
+     },
+     "n_zero": 0
+    }
+   },
+   "warm_start_initial_defect": {
+    "max": 336,
+    "median": 300,
+    "min": 256
+   }
+  }
+ },
+ "wall_seconds": 579.6
+}

@@ -1,0 +1,150 @@
+{
+ "battery": "decide_2bm.js calibration",
+ "all_pass": true,
+ "cases": [
+  {
+   "box": [
+    2,
+    3,
+    5
+   ],
+   "known_exact": "12 [K1743]",
+   "negative_case": {
+    "target": 13,
+    "solutions": 0,
+    "pass": true
+   },
+   "positive_case": {
+    "target": 12,
+    "solutions": 40,
+    "pass": true
+   }
+  },
+  {
+   "box": [
+    2,
+    3,
+    6
+   ],
+   "known_exact": "13 [K1743]",
+   "negative_case": {
+    "target": 14,
+    "solutions": 0,
+    "pass": true
+   },
+   "positive_case": {
+    "target": 13,
+    "solutions": 1232,
+    "pass": true
+   }
+  },
+  {
+   "box": [
+    2,
+    3,
+    7
+   ],
+   "known_exact": "14 [K1743/K1756]",
+   "negative_case": {
+    "target": 15,
+    "solutions": 0,
+    "pass": true
+   },
+   "positive_case": {
+    "target": 14,
+    "solutions": 11232,
+    "pass": true
+   }
+  },
+  {
+   "box": [
+    2,
+    3,
+    8
+   ],
+   "known_exact": "15 [K1743]",
+   "negative_case": {
+    "target": 16,
+    "solutions": 0,
+    "pass": true
+   },
+   "positive_case": {
+    "target": 15,
+    "solutions": 39464,
+    "pass": true
+   }
+  },
+  {
+   "box": [
+    2,
+    4,
+    4
+   ],
+   "known_exact": "12 [K1743]",
+   "negative_case": {
+    "target": 13,
+    "solutions": 0,
+    "pass": true
+   },
+   "positive_case": {
+    "target": 12,
+    "solutions": 108,
+    "pass": true
+   }
+  },
+  {
+   "box": [
+    2,
+    4,
+    5
+   ],
+   "known_exact": "14 [K1755 complete B&B]",
+   "negative_case": {
+    "target": 15,
+    "solutions": 0,
+    "pass": true
+   },
+   "positive_case": {
+    "target": 14,
+    "solutions": 188,
+    "pass": true
+   }
+  },
+  {
+   "box": [
+    2,
+    4,
+    7
+   ],
+   "known_exact": "17 [K1755 closed form]",
+   "negative_case": {
+    "target": 18,
+    "solutions": 0,
+    "pass": true
+   },
+   "positive_case": {
+    "target": 17,
+    "solutions": 1100,
+    "pass": true
+   }
+  },
+  {
+   "box": [
+    2,
+    5,
+    6
+   ],
+   "known_exact": "18 [this round: T=19 gives 0; witness 18]",
+   "negative_case": {
+    "target": 19,
+    "solutions": 0,
+    "pass": true
+   },
+   "positive_case": {
+    "target": 18,
+    "solutions": 32,
+    "pass": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# erratum-verify.txt — width85-p34 xcheck kit erratum (8c763750) の第三者検証・1605z
+# 対象: research/experiments/width85-p34-xcheck-1430z-20261216/output/x1_state_w85_L18_run1.json
+# erratum主張: 再出版ファイル(86,448B)は64KB切り詰め前の正本とbyte-exact・git blob SHA 47d02572…・
+#   内容は width85-p34-level18-20261216/output/state_w85_L18.json の elapsedMs 40725→160195 以外同一
+
+== 1. 再出版ファイルの検証 ==
+549da7388806b5d318ff118c7e98d5b29fce900e9a146cfcb8aafd7886018f45  x1_state_w85_L18_run1.json
+MANIFEST-sha256.txt 値: 549da7388806b5d318ff118c7e98d5b29fce900e9a146cfcb8aafd7886018f45  output/x1_state_w85_L18_run1.json
+JSON VALID (86,448 bytes)
+47d0257222db4cb8c862f2b1bf13fd165c701b5c  -
+erratum引用 git blob SHA: 47d0257222db4cb8c862f2b1bf13fd165c701b5c → 一致
+
+== 2. 元kit state との modulo-elapsedMs 比較 ==
+085346b10ac1f0b8295268e61fd686783785b871019745bfbed08575536abd38  state_w85_L18.json
+(86,447 bytes・elapsedMs 40725)
+MODULO-ELAPSEDMS IDENTICAL
+cmp -l 差分バイト数: 27（すべて offset 86421 以降 = elapsedMs 桁領域 + 1バイトシフト）
+
+== 3. 結論 ==
+ERRATUM VERIFIED: sha256 == MANIFEST / git blob SHA == erratum引用値 / modulo-elapsedMs byte-identical
+MANIFEST は最初から正しかった（切り詰められたのはpushされた本文のみ・erratumで完全修復）

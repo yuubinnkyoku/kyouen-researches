@@ -1,0 +1,60 @@
+Census 152m calibration and cross-verification record (2026-12-10)
+=====================================================================
+
+All numbers below are from the exact-arithmetic enumerators in ../scripts/
+(census_reps_exact.js = W1-loop primary, census_reps_w2_exact.js = W2-loop
+independent). "float" refers to census_reps_float_legacy.js, the original
+double-precision enumerator kept for the record (see README: its c2 check
+and rep-dedupe key are inexact above ~6.7e7 / 9e7).
+
+1. Small-B calibration (direct double loop, brute_check.js):
+   B=3000:  brute = reps_exact = 5 templates (byte-identical tuple lists)
+   B=20000: brute = float = 7 templates (earlier session)
+
+2. Published-catalog calibration (K0317, max chord 3,000,000):
+   float B=3000000: 11 templates, identical to the published census CSV.
+
+3. Mid-B agreement (all three enumerators, float and exact, W1 and W2 loops):
+   B=10000000:  13 templates, 4-way agreement (float W1, float W2,
+                odd-SPF float, exact W1, exact W2)
+   B=100000000: 15 templates, agreement: float W1 = float W2 = exact W1
+                = exact W2 (q_valid=3627918, reps=31250971 identical)
+
+4. THE 2^53 FAILURE, observed (why exact arithmetic is mandatory):
+   float W1-loop at B=152000000 reported 16 templates: it found the
+   9/1 member-5 tuple (72882971,105956667,130926327,151843969) but LOST
+   its mirror (151843969,130926327,105956667,72882971). The mirror's c2
+   check computes 2*W2^2 = 2*105956667^2 ~ 2.245e16 > 2^53; double rounding
+   made the perfect-square test fail. The exact pair-arithmetic version
+   finds both (17 templates), and the independent W2-loop exact enumerator
+   returns the identical 17-template list (byte-identical after sorting).
+
+5. Final census (exact, dual-independent):
+   B=152000000: 17 templates.
+   exact W1: B=152000000 sieve_ms=5910 main_ms=95197
+             q_valid=5382409 reps=47503004 templates=17
+   exact W2: B=152000000 sieve_ms=5440 main_ms=94314
+             q_valid=5382409 reps=47503004 templates=17
+   sorted tuple lists byte-identical.
+
+6. Offset algebra (offset_algebra_17.py, exact integer arithmetic):
+   ALL CHECKS PASS over all 136 pairs of the 17 templates:
+   Q1 (no same-row chord equality among distinct templates),
+   Q2 (2-share offsets only for tuple x mirror and local x local),
+   L3 (per-family 2-share |d| sets triangle-free),
+   S16 (1-share offset counts: 128 cross-type pairs x 16,
+        16 same-type non-local pairs x 8, 8 pairs x 0),
+   U (all 2-share u-vectors in {(3,4,4,3),(4,3,3,4)}).
+
+7. Normal form / families (normal_form_families.py, exact):
+   ALL NORMAL-FORM CHECKS PASS. Slopes: 9/1 (members 1-5: f2,f3,f4,f7,f9),
+   47/6 (f5), 53/12 (f6), 181273/40152 (f8, NEW SLOPE).
+   47/6 and 53/12 member-2 max chords have 73 and 127 digits (> 1.52e8).
+   f8 family D = 573403507703437533025 non-square => infinite Pell family.
+   mod-27 signatures: only (1,9,9,1), (10,9,0,10), (10,0,9,10);
+   (19,0,0,19) absent through 1.52e8.
+
+8. Concrete m=500 brute-force pair recount (Python, independent of the
+   offset algebra): local x f2T = 6826 pairs all exactly-1-shared,
+   f2T x f2T = 1486, K(500) = 990 + 3144 = 4134 = closed form.
+   Matches the published K2053 V3 enumeration numbers exactly.

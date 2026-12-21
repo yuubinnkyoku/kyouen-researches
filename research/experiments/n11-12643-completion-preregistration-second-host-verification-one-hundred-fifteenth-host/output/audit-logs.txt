@@ -1,0 +1,72 @@
+=== n11 115th host audit log, kit 2 (audit-only) ===
+Date: 2026-12-04. Host: 115th long-term-lane execution, second kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 19 input git blob sha1s the 114th kit-2 verified are exact at
+current HEAD (19 unique blobs), plus the 114th kit-2 script,
+output and audit-log blobs. The 114th script/output md5 self-claims
+(script 6ceb1331..., output 2366f014...) and the 34-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 114th kit-2 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 2366f0140241b6e13d11d10236067f3e). The 114th kit 2 is
+now a two-host-verified publication.
+
+--- Section C: twelfth structural variant ---
+Exact rational (Fraction) arithmetic end-to-end (Cramer-rule OLS,
+exact LOO envelope, exact direct-route binomial tails; float
+ingress ln() only). Comparison discipline: the SAME tolerance
+convention the chain published; no tolerance was adjusted after
+seeing a comparison. Re-derived and matched against the 114th's
+published text: the model line under print-convention string
+equality (OLS 1.1229 -0.01657, env 0.0191), the history-LOO line,
+the half-split line, and the exact-tail fractions under string
+equality (P(X>=5) =
+13968080116759094678125/333446267951815307088493). Domain
+anchors: history 37 rows, r529 rank 30/37, provenance closed
+(23-row overlap, capped 504, single-pass 529), 16-row anchoring
+0 mismatches, ranks 30/37 + 16/37, 16-row ledger block, exact
+tails P(X>=5/6/7) as published fractions.
+
+--- Section D: new robustness layers ---
+(a) direct-vs-complement route exact identity: P(X>=5), P(X>=6),
+    P(X>=7) computed by the direct route and by the complement
+    route are EXACTLY equal as rationals - the published tail
+    arithmetic is route-independent.
+(b) xoshiro256++ (seventh generator, canonical ++ scrambler)
+    10000-trial band: P5 76.9M P50 100.3M P95 126.5M P0.5 64.9M
+    P99.5 141.7M vs the published MT 10000-trial band P5 76.9M
+    P50 100.2M P95 126.7M P0.5 66.5M P99.5 141.6M (core dev
+    0.196M, tail dev 1.584M - inside the pre-registered band).
+(c) boundary-distance audit: min distance 1.05e-06 over the 3
+    print-convention anchors (threshold 1e-7).
+
+--- Section E: negative controls ---
+A/B/C/D re-fired under the exact variant; NEW published-text
+controls E (tampered history-LOO P5 range in the 114th's published
+text) and F (a tampered exact-tail fraction digit) are both
+detected by this kit's own reverifiers. No-op replace guards
+throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: prereg-12643-completion-second-host-verification-one-hundred-fifteenth-host.py
+  md5 a4505ab5ce1a20fff408a4c9c2510f19
+Output: second-host-verification.txt (38 lines)
+  md5 6c89fc724cfd074bf2ea640e3cce83c2
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the pre-registration
+verified here is a falsifiable planning prediction, not evidence about
+any verdict, and no measurement has been made on this host.

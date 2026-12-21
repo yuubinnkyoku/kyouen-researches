@@ -1,0 +1,46 @@
+
+> orchestrator · deepseek-v4.1-flash-free
+> orchestrator · deepseek-v4.1-flash-free
+## Q1
+
+**Identity H_k = K_k/B_k: correct (PROVED).**
+
+K_k is exactly the preimage in Z^{n_k} of ker d_k under Z^{n_k} ↠ C_k; B_k is exactly the preimage of im d_{k+1}. Since d²=0, im d_{k+1} ⊆ ker d_k, so B_k ⊆ K_k. Then
+ker d_k = K_k/R_k, im d_{k+1} = B_k/R_k (R_k = (a_i^{(k)}e_i)), hence H_k = K_k/B_k. ✓
+
+**Free rank: correct.** rank H_k = rank(K_k/B_k) = rank K_k − rank B_k, and rank B_k = rank of the integer matrix of B_k's generators in any K_k-basis.
+
+**Shortcut FALSE.** Two lines: take C_2=Z ─×2→ C_1=Z, C_0=0. Then H_2 = ker(×2)=0, but "n_2 − #cols(B_2)" = 1 − 0 = 1 ≠ 0. The column count ignores rank d_k (the incoming differential) and confuses column count with column rank. Even the "correct" shape is n_k − rank d_k − rank d_{k+1}, not a column count. (Second failure: dependent columns, e.g. d_{k+1}=[2,2] has 2 columns, rank 1.)
+
+## Q2
+
+Domain Q_5=Z/18⊕Z/6 (order 108), target Q_4=Z/18⊕Z/4 (order 72). d_5(e_1)=(−3,0), d_5(e_2)=(−3,2).
+
+**Kernel:** (x,y)↦(−3(x+y), 2y). Zero iff 2y≡0 (mod 4) ⟺ y even (mod 6), and 3(x+y)≡0 (mod 18) ⟺ x+y≡0 (mod 6). So y∈{0,2,4}, x∈{−y, −y+6, −y+12}: 9 elements. (2,4)∈ker has order lcm(9,3)=9, so
+**H_5 ≅ Z/9, |H_5| = 9** (d_6=0).
+
+**Image:** ⟨(−3,0),(−3,2)⟩ = ⟨(−3,0)⟩⊕⟨(0,2)⟩ ≅ Z/6⊕Z/2, order 12. Then d_4=0 gives H_4 = Q_4/im d_5:
+Z/18/⟨3⟩ ⊕ Z/4/⟨2⟩ ≅ Z/3 ⊕ Z/2.
+**H_4 ≅ Z/6, |H_4| = 6.** (Check: 72/12=6; SNF first factor gcd(18,3,4,2)=1, product of 2×2 minors gcd = 6.)
+
+## Q3
+
+H_3=0 (Q_3=0, d_4=0), |H_3|=1.
+LHS = |H_4|·|H_5|^{−1} = 6/9 = **2/3**.
+RHS = |Q_4|·(|Q_3||Q_5|)^{−1} = 72/(1·108) = **2/3**. Equal. ✓
+
+## Q4
+
+Let L = #(trivial-character orbits), and per orbit: trivial char ⇒ C_H=Z, C^H=Z, t=×|Stab_O|; nontrivial char ⇒ C_H=Z/2, C^H=0, t=0. Thus C_H=Z^L⊕(Z/2)^M, C^H=Z^L, D=(Z/2)^M, Q=C^H/im t=⊕_{live O}Z/|Stab_O|.
+
+- **(a) PROVED.** For *any* finite-group complex, N:M_G→M^G has both composites = ×|H| (averaging), so t⊗Z_(p) is a degreewise iso of complexes for p∤|H|. Hence H_*(C_H)⊗Z_(p) ≅ H_*(C^H)⊗Z_(p). (The claim's route also works: Q⊗Z_(p)=0 gives C^H⊗Z_(p)≅L⊗Z_(p); D is 2-torsion with 2| |H| if D≠0, so D⊗Z_(p)=0 gives C_H⊗Z_(p)≅L⊗Z_(p).)
+
+- **(b) PROVED.** Q is a bounded complex of finite abelian groups, |Q_k|=∏_{live O in deg k}|Stab_O|, and the Euler-characteristic identity ∏|H_k(Q)|^{±1}=∏|Q_k|^{±1} is a tautology for such complexes.
+
+- **(c) PROVED.** D=ker t is a subcomplex (t is a chain map ⇒ d ker t ⊆ ker t) and 0→D→C_H→L→0 is exact with L=C_H/D=im t. If D is acyclic the LES collapses: H_*(C_H)≅H_*(L).
+
+**The actual error is the descriptive formula, not (a)/(b)/(c).** "Q_k = ⊕_O Z/(|Stab_O|)" over **all** orbits is false; it holds only over **live (trivial-character)** orbits. Also C_H, C^H are *not* free on orbit bases when sign characters occur (C_H picks up Z/2, C^H drops to 0), and L=im t is only finite-index in the live part, not equal as a complex.
+
+Smallest counterexample to the Q_k formula: H=Z/2=⟨g⟩, C_0=Z·b, g·b=−b. Orbit O={b}, Stab=H, character χ(g)=−1 (nontrivial). Then C_H=Z/2, C^H=0, t=0, so **Q_0=0**, whereas ⊕_O Z/(|Stab_O|)=Z/2. Enumeration: coinvariants kill g·b−b=−2b ⇒ Z/2; invariants {x:−x=x}=0. Formula fails; (a),(b),(c) still hold (here Q=0, empty live set, D=Z/2 not acyclic).
+
+**Verdict: (a) PROVED, (b) PROVED, (c) PROVED.** The publication should replace "⊕_O" by "⊕_{live O}" and drop the "orbit-basis diagonal" framing for sign-reversing stabilisers.

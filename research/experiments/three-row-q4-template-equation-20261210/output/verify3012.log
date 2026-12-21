@@ -1,0 +1,55 @@
+V1/V2: family vs census, spans 3..37
+  s=3 fam=32 target=32 exc=0
+  s=4 fam=32 target=32 exc=0
+  s=5 fam=48 target=48 exc=0
+  s=6 fam=64 target=48 exc=16 [{"a":6,"b":4,"c":3,"arr":"012"},{"a":6,"b":4,"c":3,"arr":"102"},{"a":6,"b":4,"c":3,"arr":"120"},{"a":6,"b":4,"c":3,"arr":"210"},{"a":6,"b":5,"c":3,"arr":"012"},{"a":6,"b":5,"c":3,"arr":"102"},{"a":6,"b":5,"c":3,"arr":"120"},{"a":6,"b":5,"c":3,"arr":"210"},{"a":-3,"b":-2,"c":0,"arr":"012"},{"a":-3,"b":-2,"c":0,"arr":"102"},{"a":-3,"b":-2,"c":0,"arr":"120"},{"a":-3,"b":-2,"c":0,"arr":"210"},{"a":-3,"b":-1,"c":0,"arr":"012"},{"a":-3,"b":-1,"c":0,"arr":"102"},{"a":-3,"b":-1,"c":0,"arr":"120"},{"a":-3,"b":-1,"c":0,"arr":"210"}]
+  s=7 fam=64 target=60 exc=4 [{"a":6,"b":7,"c":3,"arr":"102"},{"a":6,"b":7,"c":3,"arr":"120"},{"a":-3,"b":-4,"c":0,"arr":"102"},{"a":-3,"b":-4,"c":0,"arr":"120"}]
+  s=8 fam=64 target=64 exc=0
+  s=9 fam=64 target=64 exc=0
+  s=10 fam=64 target=64 exc=0
+  s=11 fam=64 target=64 exc=0
+  s=12 fam=64 target=64 exc=0
+  s=13 fam=64 target=64 exc=0
+  s=14 fam=64 target=64 exc=0
+  s=15 fam=64 target=64 exc=0
+  s=16 fam=64 target=64 exc=0
+  s=17 fam=64 target=60 exc=4 [{"a":15,"b":17,"c":3,"arr":"102"},{"a":15,"b":17,"c":3,"arr":"120"},{"a":-12,"b":-14,"c":0,"arr":"102"},{"a":-12,"b":-14,"c":0,"arr":"120"}]
+  s=18 fam=64 target=64 exc=0
+  s=19 fam=64 target=64 exc=0
+  s=20 fam=64 target=64 exc=0
+  s=21 fam=64 target=64 exc=0
+  s=22 fam=64 target=64 exc=0
+  s=23 fam=64 target=64 exc=0
+  s=24 fam=64 target=64 exc=0
+  s=25 fam=64 target=64 exc=0
+  s=26 fam=64 target=64 exc=0
+  s=27 fam=64 target=64 exc=0
+  s=28 fam=64 target=64 exc=0
+  s=29 fam=64 target=64 exc=0
+  s=30 fam=64 target=64 exc=0
+  s=31 fam=64 target=64 exc=0
+  s=32 fam=64 target=64 exc=0
+  s=33 fam=64 target=64 exc=0
+  s=34 fam=64 target=64 exc=0
+  s=35 fam=64 target=64 exc=0
+  s=36 fam=64 target=64 exc=0
+  s=37 fam=64 target=64 exc=0
+V3: 24 extra-211 candidate equations, a,b in [-120,120], c in {0,3} (u=0 frame)
+  candidate evaluations: 22704, solutions: 12
+    G1/A(0,-3)x-1:a=-3,b=-1,c=0
+    G1/A(0,-3)x-2:a=-3,b=-2,c=0
+    G1/A(3,6)x4:a=6,b=4,c=3
+    G1/A(3,6)x5:a=6,b=5,c=3
+    G2A/A(0,-3)x-1:a=-3,b=-1,c=0
+    G2A/A(0,-3)x-2:a=-3,b=-2,c=0
+    G2A/A(0,15)x17:a=15,b=17,c=3
+    G2A/A(0,6)x7:a=6,b=7,c=3
+    G2A/A(3,-12)x-14:a=-12,b=-14,c=0
+    G2A/A(3,-3)x-4:a=-3,b=-4,c=0
+    G2A/A(3,6)x4:a=6,b=4,c=3
+    G2A/A(3,6)x5:a=6,b=5,c=3
+  V3 OK: solution set = exactly the 8 expected (a,b,c)
+V4: N(s) formula vs census
+  V4 OK: N(s)=32,32,48,48,60 (s=3..7), 64 (s>=8, s<>17), 60 (s=17); total 2136
+  total 2136 = 2 x 1068 matches K2082 census
+ALL CHECKS PASS

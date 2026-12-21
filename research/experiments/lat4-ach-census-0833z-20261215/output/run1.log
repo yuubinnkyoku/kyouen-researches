@@ -1,0 +1,16 @@
+LAT Z4 f=[16,32,24,8] rel=8 rho2=1 ach=[2,4,8,16] cells={16,32,24,8x16} cstar=8=rel
+LAT A2A2 f=[36,72,48,12] rel=12 rho2=4/3 ach=[2,3,4,6,9] cells={9,18,15,6x36} cstar=12=rel
+LAT Z2A2 f=[24,48,34,10] rel=10 rho2=7/6 ach=[2,3,4,6,8,12] cells={12,24,19,7x24} cstar=10=rel
+LAT ZA3 f=[28,62,48,14] rel=14 rho2=5/4 ach=[2,3,4,6,8,12] cells={12,30,28,10x12,8,16,14,6x16} cstar=14=rel
+LAT ZPYR f=[36,74,52,14] rel=14 rho2=13/16 ach=[2,3,4,5,6,8,10] cells={10,21,18,7x20,8,16,14,6x16} cstar=14=rel
+LAT A4 f=[30,70,60,20] rel=20 rho2=6/5 ach=[2,3,4,5,6,10] cells={10,30,30,10x20,5,10,10,5x10} cstar=20=rel
+LAT D4 f=[24,96,96,24] rel=24 rho2=1 ach=[2,3,4,8] cells={8,24,32,16x24} cstar=24=rel
+LAT D4s f=[24,96,96,24] rel=24 rho2=1/2 ach=[2,3,4,8] cells={8,24,32,16x24} cstar=24=rel
+LAT A4s f=[120,240,150,30] rel=30 rho2=10 ach=[2,3,4,5] cells={5,10,10,5x120} cstar=30=rel
+LAT RND1 f=[60,134,98,24] rel=24 rho2=9605/1521 ach=[2,3,4,5,6,8] cells={8,21,22,9x16,6,13,13,6x24,5,10,10,5x20} cstar=24=rel
+LAT RND2 f=[72,150,102,24] rel=24 rho2=151/36 ach=[2,3,4,5,6,7] cells={6,13,13,6x24,5,10,10,5x20,7,15,14,6x28} cstar=24=rel
+LAT D4G f=[16,32,24,8] rel=8 rho2=13/16 ach=[2,3,4,7,8,11,14,15,16] cells={16,32,24,8x6,15,34,28,9x6,14,31,26,9x2,11,28,26,9x2} cstar=8=rel
+checks=52645 failures=0
+LAT4CENSUS_OK checks=52645 failures=0
+JSON_SHA256 0a701aa8d47cc5276020bd7b45fe511d3093a24a47038ec8fb33c9b4fb5f2be1
+JSON_BYTES 43254

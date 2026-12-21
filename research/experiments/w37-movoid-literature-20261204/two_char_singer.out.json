@@ -1,0 +1,213 @@
+{
+  "5": {
+    "hypothetical_3_ovoid_params": null,
+    "num_orbits": 6,
+    "num_points": 156,
+    "orbit_intersection_profiles": [
+      "[(1, 26), (6, 130)]"
+    ],
+    "orbit_plane_intersection_numbers": [
+      1,
+      6
+    ],
+    "orbit_sizes": [
+      26
+    ],
+    "unions_of_delta_orbits": {
+      "1": {
+        "delta": 1,
+        "expected": [
+          1,
+          6
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          1,
+          6
+        ],
+        "size": 26,
+        "size_expected": 26
+      },
+      "7": {
+        "delta": 2,
+        "expected": [
+          7,
+          12
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          7,
+          12
+        ],
+        "size": 52,
+        "size_expected": 52
+      },
+      "13": {
+        "delta": 3,
+        "expected": [
+          13,
+          18
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          13,
+          18
+        ],
+        "size": 78,
+        "size_expected": 78
+      },
+      "19": {
+        "delta": 4,
+        "expected": [
+          19,
+          24
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          19,
+          24
+        ],
+        "size": 104,
+        "size_expected": 104
+      },
+      "25": {
+        "delta": 5,
+        "expected": [
+          25,
+          30
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          25,
+          30
+        ],
+        "size": 130,
+        "size_expected": 130
+      }
+    }
+  },
+  "7": {
+    "hypothetical_3_ovoid_params": {
+      "m": 3,
+      "size": 150,
+      "type": [
+        17,
+        24
+      ]
+    },
+    "num_orbits": 8,
+    "num_points": 400,
+    "orbit_intersection_profiles": [
+      "[(1, 50), (8, 350)]"
+    ],
+    "orbit_plane_intersection_numbers": [
+      1,
+      8
+    ],
+    "orbit_sizes": [
+      50
+    ],
+    "unions_of_delta_orbits": {
+      "1": {
+        "delta": 1,
+        "expected": [
+          1,
+          8
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          1,
+          8
+        ],
+        "size": 50,
+        "size_expected": 50
+      },
+      "9": {
+        "delta": 2,
+        "expected": [
+          9,
+          16
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          9,
+          16
+        ],
+        "size": 100,
+        "size_expected": 100
+      },
+      "17": {
+        "delta": 3,
+        "expected": [
+          17,
+          24
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          17,
+          24
+        ],
+        "size": 150,
+        "size_expected": 150
+      },
+      "25": {
+        "delta": 4,
+        "expected": [
+          25,
+          32
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          25,
+          32
+        ],
+        "size": 200,
+        "size_expected": 200
+      },
+      "33": {
+        "delta": 5,
+        "expected": [
+          33,
+          40
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          33,
+          40
+        ],
+        "size": 250,
+        "size_expected": 250
+      },
+      "41": {
+        "delta": 6,
+        "expected": [
+          41,
+          48
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          41,
+          48
+        ],
+        "size": 300,
+        "size_expected": 300
+      },
+      "49": {
+        "delta": 7,
+        "expected": [
+          49,
+          56
+        ],
+        "ok": true,
+        "plane_intersection_numbers": [
+          49,
+          56
+        ],
+        "size": 350,
+        "size_expected": 350
+      }
+    }
+  },
+  "_note": "Each of the q+1 Singer-cycle orbits is an elliptic quadric (Ebert 1985), a cap of PG(3,q). Unions of delta of them are the classical two-character sets of type (m, m+q) with m = 1 + (delta-1)(q+1), size (m+q)(q^2+1)/(q+1).",
+  "all_union_checks_ok": true
+}

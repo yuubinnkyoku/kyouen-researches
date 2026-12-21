@@ -1,0 +1,10 @@
+V0 predicate: n=24 quads=294
+V1 safe count: 324845 expected(dfs_nodes)=324845 -> PASS
+V2 direct safety (full 324845): bad=0 -> PASS
+V3 downward closure: bad=0 -> PASS
+V4 maximal hist: computed={7: 600, 8: 11636, 9: 9328, 10: 392} published={7: 600, 8: 11636, 9: 9328, 10: 392} -> PASS
+V5 grundy: g_empty=1 node=1 -> PASS
+V5 g_hist match: PASS
+V5 max_g: py=7 node=7
+V6 win/loss: win_empty=True (g_empty=1) NP-consistency bad=0 -> PASS
+DONE

@@ -1,0 +1,56 @@
+# w136 k<=180 complete-universe machine verification
+# engine: published w132.js (blob 4412dd7a), union logic: verbatim bUniqueWindows/inUnion from published w134check.js
+# (1) w135 published outputs cross-checked against the fresh k=108..180 sweep:
+#     growth entries 59 (mismatches 0), per-row per-side dead pairs 111 (mismatches 0)
+#
+# (2) exactness of the b-unique window unions (growth rows == in-union rows), both directions:
+#   pair (44,88): wins {16,32,89} divs {17} flagdiff p%8=1 & p%16!=1
+#   pair (34,82): wins {83,1681} divs {}
+#   pair (42,84): wins {5,8,13,16,29} divs {} flagdiff p%4=1 & p%8!=1
+#   pair (30,90): wins {19,27} divs {37}
+#   pair (44,88) k<=107: growth rows 27, in-union rows 27, out-of-union growth 0, in-union no-growth 0 -> EXACT (union == growth rows)
+#   pair (34,82) k<=107: growth rows 3, in-union rows 3, out-of-union growth 0, in-union no-growth 0 -> EXACT (union == growth rows)
+#   pair (42,84) k<=107: growth rows 90, in-union rows 90, out-of-union growth 0, in-union no-growth 0 -> EXACT (union == growth rows)
+#   pair (30,90) k<=107: growth rows 26, in-union rows 26, out-of-union growth 0, in-union no-growth 0 -> EXACT (union == growth rows)
+#   pair (44,88) k<=180: growth rows 51, in-union rows 51, out-of-union growth 0, in-union no-growth 0 -> EXACT (union == growth rows)
+#   pair (34,82) k<=180: growth rows 6, in-union rows 6, out-of-union growth 0, in-union no-growth 0 -> EXACT (union == growth rows)
+#   pair (42,84) k<=180: growth rows 154, in-union rows 154, out-of-union growth 0, in-union no-growth 0 -> EXACT (union == growth rows)
+#     (42,84) out-of-union rows k=108..180 (verified no-growth): 108,123,124,133,134,139,163,164,179
+#   pair (30,90) k<=180: growth rows 48, in-union rows 48, out-of-union growth 0, in-union no-growth 0 -> EXACT (union == growth rows)
+#
+# (3) pre-registered predictions (w135 README/log, K1633) for the newly measured rows:
+#     predictions: 25 PASS / 0 FAIL
+#
+# (4) per-row lcm pre-check (sD(k) u nD(k), engine splitD/nsDK/lcmArr):
+#   k=109: L=1259604 (M_npgl=1259604, M_gsplit=2519208)
+#   k=110: L=647460 (M_npgl=647460, M_gsplit=1294920)
+#   k=115: L=1481430 (M_npgl=1481430, M_gsplit=2962860)
+#   k=116: L=760380 (M_npgl=760380, M_gsplit=1520760)
+#   k=133: L=2299836 (M_npgl=2299836, M_gsplit=4599672)
+#   k=134: L=1176252 (M_npgl=1176252, M_gsplit=2352504)
+#   k=135: L=2405970 (M_npgl=2405970, M_gsplit=4811940)
+#   k=154: L=1790712 (M_npgl=1790712, M_gsplit=3581424)
+#   k=159: L=3944154 (M_npgl=3944154, M_gsplit=7888308)
+#   k=163: L=4251366 (M_npgl=4251366, M_gsplit=8502732)
+#   k=164: L=2165292 (M_npgl=2165292, M_gsplit=4330584)
+#   k=178: L=2772528 (M_npgl=2772528, M_gsplit=5545056)
+#   k=179: L=5639574 (M_npgl=5639574, M_gsplit=11279148)
+#   k=180: L=2867580 (M_npgl=2867580, M_gsplit=5735160)
+#     k=133/135: L=2,299,836 / 2,405,970 — both BELOW k=178 (L=2,772,528, run by w135).
+#     The w135/K1633 claim "lcm ~3.8e7 / 3.2e8 -> infeasible" is refuted: both rows ran
+#     in the k=108..135 chunk (64s wall for all 28 rows). w135 next-candidate list is closed.
+#
+# (5) k<=180 diff-level dead totals (w134 k<=107 published + w136 chunks):
+#   dead_30 = 39672
+#   dead_34 = 35182
+#   dead_42 = 38953
+#   dead_44 = 39494
+#   dead_82 = 35274
+#   dead_84 = 41403
+#   dead_88 = 40049
+#   dead_90 = 40267
+#   universe rows k<=180: 43349 (k<=107: 18,929 [w134] + k=108..180: 24,420 [w136])
+#
+# SUMMARY: w135 cross-check mismatches 0 / exactness violations 0 (4 pairs, k<=180) / predictions 25/25 PASS
+(node:1204) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

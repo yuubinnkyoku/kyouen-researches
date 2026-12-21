@@ -1,0 +1,670 @@
+{
+ "generated": "2026-12-04T19:15:35",
+ "parts": {
+  "sanity_q3": {
+   "points": 40,
+   "iso_lines": 40,
+   "all_lines": 130,
+   "noniso_lines": 90,
+   "perp_size": 13,
+   "noniso_pairs": 45,
+   "seconds": 0.0
+  },
+  "sanity_q5": {
+   "points": 156,
+   "iso_lines": 156,
+   "all_lines": 806,
+   "noniso_lines": 650,
+   "perp_size": 31,
+   "noniso_pairs": 325,
+   "seconds": 0.8
+  },
+  "sanity_q7": {
+   "points": 400,
+   "iso_lines": 400,
+   "all_lines": 2850,
+   "noniso_lines": 2450,
+   "perp_size": 57,
+   "noniso_pairs": 1225,
+   "seconds": 15.0
+  },
+  "witness_q7_m2": {
+   "q": 7,
+   "m": 2,
+   "path": "research\\experiments\\w37-k53-20261202\\independent_m3_partitions\\partition_2ovoids.json",
+   "blocks": [
+    {
+     "size": 100,
+     "pair_failures": 0,
+     "dist": {
+      "0": 390,
+      "1": 540,
+      "2": 590,
+      "3": 540,
+      "4": 390
+     },
+     "symmetric": true,
+     "noniso_lines": 2450,
+     "sum_k": 4900,
+     "sum_k_expected": 4900,
+     "sum_c2": 4550,
+     "sum_c2_expected": 4550,
+     "sum_c2_kperp": 2800,
+     "sum_c2_kperp_expected": 2800,
+     "local_clique_failures": 0,
+     "mu_coclique_failures": 0,
+     "induced": {
+      "degrees": [
+       8
+      ],
+      "lambda": {
+       "0": 400
+      },
+      "mu": {
+       "0": 2340,
+       "1": 1620,
+       "2": 590
+      },
+      "triangles": 0,
+      "edges": 400
+     },
+     "block": 0,
+     "order": "lex"
+    },
+    {
+     "size": 100,
+     "pair_failures": 0,
+     "dist": {
+      "0": 390,
+      "1": 540,
+      "2": 590,
+      "3": 540,
+      "4": 390
+     },
+     "symmetric": true,
+     "noniso_lines": 2450,
+     "sum_k": 4900,
+     "sum_k_expected": 4900,
+     "sum_c2": 4550,
+     "sum_c2_expected": 4550,
+     "sum_c2_kperp": 2800,
+     "sum_c2_kperp_expected": 2800,
+     "local_clique_failures": 0,
+     "mu_coclique_failures": 0,
+     "induced": {
+      "degrees": [
+       8
+      ],
+      "lambda": {
+       "0": 400
+      },
+      "mu": {
+       "0": 2340,
+       "1": 1620,
+       "2": 590
+      },
+      "triangles": 0,
+      "edges": 400
+     },
+     "block": 1,
+     "order": "lex"
+    },
+    {
+     "size": 100,
+     "pair_failures": 0,
+     "dist": {
+      "0": 390,
+      "1": 540,
+      "2": 590,
+      "3": 540,
+      "4": 390
+     },
+     "symmetric": true,
+     "noniso_lines": 2450,
+     "sum_k": 4900,
+     "sum_k_expected": 4900,
+     "sum_c2": 4550,
+     "sum_c2_expected": 4550,
+     "sum_c2_kperp": 2800,
+     "sum_c2_kperp_expected": 2800,
+     "local_clique_failures": 0,
+     "mu_coclique_failures": 0,
+     "induced": {
+      "degrees": [
+       8
+      ],
+      "lambda": {
+       "0": 400
+      },
+      "mu": {
+       "0": 2340,
+       "1": 1620,
+       "2": 590
+      },
+      "triangles": 0,
+      "edges": 400
+     },
+     "block": 2,
+     "order": "lex"
+    },
+    {
+     "size": 100,
+     "pair_failures": 0,
+     "dist": {
+      "0": 390,
+      "1": 540,
+      "2": 590,
+      "3": 540,
+      "4": 390
+     },
+     "symmetric": true,
+     "noniso_lines": 2450,
+     "sum_k": 4900,
+     "sum_k_expected": 4900,
+     "sum_c2": 4550,
+     "sum_c2_expected": 4550,
+     "sum_c2_kperp": 2800,
+     "sum_c2_kperp_expected": 2800,
+     "local_clique_failures": 0,
+     "mu_coclique_failures": 0,
+     "induced": {
+      "degrees": [
+       8
+      ],
+      "lambda": {
+       "0": 400
+      },
+      "mu": {
+       "0": 2340,
+       "1": 1620,
+       "2": 590
+      },
+      "triangles": 0,
+      "edges": 400
+     },
+     "block": 3,
+     "order": "lex"
+    }
+   ]
+  },
+  "witness_q7_m4": {
+   "q": 7,
+   "m": 4,
+   "path": "research\\experiments\\w37-k53-20261202\\independent_audit109\\ovoid_q7_m4.json",
+   "blocks": [
+    {
+     "size": 200,
+     "pair_failures": 0,
+     "dist": {
+      "0": 16,
+      "1": 108,
+      "2": 268,
+      "3": 500,
+      "4": 666,
+      "5": 500,
+      "6": 268,
+      "7": 108,
+      "8": 16
+     },
+     "symmetric": true,
+     "noniso_lines": 2450,
+     "sum_k": 9800,
+     "sum_k_expected": 9800,
+     "sum_c2": 17500,
+     "sum_c2_expected": 17500,
+     "sum_c2_kperp": 50400,
+     "sum_c2_kperp_expected": 50400,
+     "local_clique_failures": 0,
+     "mu_coclique_failures": 0,
+     "induced": {
+      "degrees": [
+       24
+      ],
+      "lambda": {
+       "2": 2400
+      },
+      "mu": {
+       "0": 448,
+       "1": 2268,
+       "2": 4020,
+       "3": 5000,
+       "4": 3996,
+       "5": 1500,
+       "6": 268
+      },
+      "triangles": 1600,
+      "edges": 2400
+     },
+     "block": 0,
+     "order": "lex"
+    }
+   ]
+  },
+  "witness_q5_m3": {
+   "q": 5,
+   "m": 3,
+   "path": "research\\experiments\\w37-k53-20261202\\independent_audit109\\ovoid_q5_m3.json",
+   "blocks": [
+    {
+     "size": 78,
+     "pair_failures": 0,
+     "dist": {
+      "0": 19,
+      "1": 66,
+      "2": 150,
+      "3": 180,
+      "4": 150,
+      "5": 66,
+      "6": 19
+     },
+     "symmetric": true,
+     "noniso_lines": 650,
+     "sum_k": 1950,
+     "sum_k_expected": 1950,
+     "sum_c2": 2535,
+     "sum_c2_expected": 2535,
+     "sum_c2_kperp": 4680,
+     "sum_c2_kperp_expected": 4680,
+     "local_clique_failures": 0,
+     "mu_coclique_failures": 0,
+     "induced": {
+      "degrees": [
+       12
+      ],
+      "lambda": {
+       "1": 468
+      },
+      "mu": {
+       "0": 285,
+       "1": 660,
+       "2": 900,
+       "3": 540,
+       "4": 150
+      },
+      "triangles": 156,
+      "edges": 468
+     },
+     "block": 0,
+     "order": "lex"
+    }
+   ]
+  },
+  "witness_q5_m2": {
+   "q": 5,
+   "m": 2,
+   "path": "research\\experiments\\w37-k53-20261202\\independent_audit109\\ovoid_q5_m2.json",
+   "blocks": [
+    {
+     "size": 52,
+     "pair_failures": 0,
+     "dist": {
+      "0": 94,
+      "1": 144,
+      "2": 174,
+      "3": 144,
+      "4": 94
+     },
+     "symmetric": true,
+     "noniso_lines": 650,
+     "sum_k": 1300,
+     "sum_k_expected": 1300,
+     "sum_c2": 1170,
+     "sum_c2_expected": 1170,
+     "sum_c2_kperp": 780,
+     "sum_c2_kperp_expected": 780,
+     "local_clique_failures": 0,
+     "mu_coclique_failures": 0,
+     "induced": {
+      "degrees": [
+       6
+      ],
+      "lambda": {
+       "0": 156
+      },
+      "mu": {
+       "0": 564,
+       "1": 432,
+       "2": 174
+      },
+      "triangles": 0,
+      "edges": 156
+     },
+     "block": 0,
+     "order": "lex"
+    }
+   ]
+  },
+  "witness_q3_m2": {
+   "q": 3,
+   "m": 2,
+   "path": "research\\experiments\\w37-k53-20261202\\independent_audit109\\ovoid_q3_m2.json",
+   "blocks": [
+    {
+     "size": 20,
+     "pair_failures": 0,
+     "dist": {
+      "0": 10,
+      "1": 20,
+      "2": 30,
+      "3": 20,
+      "4": 10
+     },
+     "symmetric": true,
+     "noniso_lines": 90,
+     "sum_k": 180,
+     "sum_k_expected": 180,
+     "sum_c2": 150,
+     "sum_c2_expected": 150,
+     "sum_c2_kperp": 120,
+     "sum_c2_kperp_expected": 120,
+     "local_clique_failures": 0,
+     "mu_coclique_failures": 0,
+     "induced": {
+      "degrees": [
+       4
+      ],
+      "lambda": {
+       "0": 40
+      },
+      "mu": {
+       "0": 60,
+       "1": 60,
+       "2": 30
+      },
+      "triangles": 0,
+      "edges": 40
+     },
+     "block": 0,
+     "order": "lex"
+    }
+   ]
+  },
+  "system_q7_m3": {
+   "q": 7,
+   "m": 3,
+   "total_noniso_lines": 2450,
+   "expected_sum_c2": 9975,
+   "num_solutions": 55089,
+   "truncated": false,
+   "feasible": true,
+   "samples": [
+    {
+     "n_0": 0,
+     "n_1": 467,
+     "n_2": 757,
+     "n_3": 2
+    },
+    {
+     "n_0": 0,
+     "n_1": 468,
+     "n_2": 753,
+     "n_3": 8
+    },
+    {
+     "n_0": 0,
+     "n_1": 469,
+     "n_2": 749,
+     "n_3": 14
+    },
+    {
+     "n_0": 0,
+     "n_1": 470,
+     "n_2": 745,
+     "n_3": 20
+    },
+    {
+     "n_0": 0,
+     "n_1": 471,
+     "n_2": 741,
+     "n_3": 26
+    },
+    {
+     "n_0": 0,
+     "n_1": 472,
+     "n_2": 737,
+     "n_3": 32
+    },
+    {
+     "n_0": 0,
+     "n_1": 473,
+     "n_2": 733,
+     "n_3": 38
+    },
+    {
+     "n_0": 0,
+     "n_1": 474,
+     "n_2": 729,
+     "n_3": 44
+    }
+   ]
+  },
+  "system_q5_m3": {
+   "q": 5,
+   "m": 3,
+   "total_noniso_lines": 650,
+   "expected_sum_c2": 2535,
+   "num_solutions": 3405,
+   "truncated": false,
+   "feasible": true,
+   "samples": [
+    {
+     "n_0": 0,
+     "n_1": 87,
+     "n_2": 237,
+     "n_3": 2
+    },
+    {
+     "n_0": 0,
+     "n_1": 88,
+     "n_2": 233,
+     "n_3": 8
+    },
+    {
+     "n_0": 0,
+     "n_1": 89,
+     "n_2": 229,
+     "n_3": 14
+    },
+    {
+     "n_0": 0,
+     "n_1": 90,
+     "n_2": 225,
+     "n_3": 20
+    },
+    {
+     "n_0": 0,
+     "n_1": 91,
+     "n_2": 221,
+     "n_3": 26
+    },
+    {
+     "n_0": 0,
+     "n_1": 92,
+     "n_2": 217,
+     "n_3": 32
+    },
+    {
+     "n_0": 0,
+     "n_1": 93,
+     "n_2": 213,
+     "n_3": 38
+    },
+    {
+     "n_0": 0,
+     "n_1": 94,
+     "n_2": 209,
+     "n_3": 44
+    }
+   ]
+  },
+  "system_q7_m2": {
+   "q": 7,
+   "m": 2,
+   "total_noniso_lines": 2450,
+   "expected_sum_c2": 4550,
+   "num_solutions": 234,
+   "truncated": false,
+   "feasible": true,
+   "samples": [
+    {
+     "n_0": 292,
+     "n_1": 932,
+     "n_2": 2
+    },
+    {
+     "n_0": 293,
+     "n_1": 928,
+     "n_2": 8
+    },
+    {
+     "n_0": 294,
+     "n_1": 924,
+     "n_2": 14
+    },
+    {
+     "n_0": 295,
+     "n_1": 920,
+     "n_2": 20
+    },
+    {
+     "n_0": 296,
+     "n_1": 916,
+     "n_2": 26
+    },
+    {
+     "n_0": 297,
+     "n_1": 912,
+     "n_2": 32
+    },
+    {
+     "n_0": 298,
+     "n_1": 908,
+     "n_2": 38
+    },
+    {
+     "n_0": 299,
+     "n_1": 904,
+     "n_2": 44
+    }
+   ]
+  },
+  "system_q7_m4": {
+   "q": 7,
+   "m": 4,
+   "total_noniso_lines": 2450,
+   "expected_sum_c2": 17500,
+   "num_solutions": 2000000,
+   "truncated": true,
+   "feasible": true,
+   "samples": [
+    {
+     "n_0": 0,
+     "n_1": 0,
+     "n_2": 525,
+     "n_3": 700,
+     "n_4": 0
+    },
+    {
+     "n_0": 0,
+     "n_1": 0,
+     "n_2": 526,
+     "n_3": 696,
+     "n_4": 6
+    },
+    {
+     "n_0": 0,
+     "n_1": 0,
+     "n_2": 527,
+     "n_3": 692,
+     "n_4": 12
+    },
+    {
+     "n_0": 0,
+     "n_1": 0,
+     "n_2": 528,
+     "n_3": 688,
+     "n_4": 18
+    },
+    {
+     "n_0": 0,
+     "n_1": 0,
+     "n_2": 529,
+     "n_3": 684,
+     "n_4": 24
+    },
+    {
+     "n_0": 0,
+     "n_1": 0,
+     "n_2": 530,
+     "n_3": 680,
+     "n_4": 30
+    },
+    {
+     "n_0": 0,
+     "n_1": 0,
+     "n_2": 531,
+     "n_3": 676,
+     "n_4": 36
+    },
+    {
+     "n_0": 0,
+     "n_1": 0,
+     "n_2": 532,
+     "n_3": 672,
+     "n_4": 42
+    }
+   ]
+  },
+  "system_q3_m2": {
+   "q": 3,
+   "m": 2,
+   "total_noniso_lines": 90,
+   "expected_sum_c2": 150,
+   "num_solutions": 11,
+   "truncated": false,
+   "feasible": true,
+   "samples": [
+    {
+     "n_0": 5,
+     "n_1": 40,
+     "n_2": 0
+    },
+    {
+     "n_0": 6,
+     "n_1": 36,
+     "n_2": 6
+    },
+    {
+     "n_0": 7,
+     "n_1": 32,
+     "n_2": 12
+    },
+    {
+     "n_0": 8,
+     "n_1": 28,
+     "n_2": 18
+    },
+    {
+     "n_0": 9,
+     "n_1": 24,
+     "n_2": 24
+    },
+    {
+     "n_0": 10,
+     "n_1": 20,
+     "n_2": 30
+    },
+    {
+     "n_0": 11,
+     "n_1": 16,
+     "n_2": 36
+    },
+    {
+     "n_0": 12,
+     "n_1": 12,
+     "n_2": 42
+    }
+   ]
+  }
+ }
+}

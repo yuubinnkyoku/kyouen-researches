@@ -1,0 +1,8 @@
+q=2 NH=7 |Gamma|=24 expected=24 OK=true
+|dir image (proj gens)|=6 |SL2 mat gens|=6 expected |PSL|=6 OK=true
+K3: q=2 PSL 3-set orbits=1 expect=1 OK=true |stabS3|=6 stab∩PSL|=6 all-in-PSL=true criterionOK=true dets=1,1,1,1,1,1
+P4: q=2 PSL 4-set orbits=0 classes=0 splitClasses=0 predicted=0 OK=true perClassOK=true criterionInvariant=true
+k=2: Lambda=12 GammaOrbits=1 PSLorbits=1 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+k=3: Lambda=4 GammaOrbits=1 PSLorbits=1 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+familyScan: full-scan all-F6 4-sets=0 Lambda_4=0 miss=0 extra=0 OK=true
+ALL OK=true

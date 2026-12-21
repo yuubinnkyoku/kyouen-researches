@@ -1,0 +1,922 @@
+{
+ "W(3,3)_sides_differ": {
+  "dual": [
+   40,
+   540,
+   3240,
+   9450,
+   13824,
+   10800,
+   5400,
+   1755,
+   360,
+   36
+  ],
+  "point": [
+   40,
+   540,
+   3240,
+   9450,
+   13824,
+   10080,
+   2880
+  ]
+ },
+ "boards": {
+  "GQ(2,4)": {
+   "dual": {
+    "alpha": 9,
+    "chi_from_betti": 365,
+    "chi_from_faces": 365,
+    "coverage": [
+     {
+      "covered": 45,
+      "size": 1,
+      "total": 45,
+      "trapped": 0
+     },
+     {
+      "covered": 720,
+      "size": 2,
+      "total": 720,
+      "trapped": 0
+     },
+     {
+      "covered": 5280,
+      "size": 3,
+      "total": 5280,
+      "trapped": 0
+     },
+     {
+      "covered": 18000,
+      "size": 4,
+      "total": 19080,
+      "trapped": 1080
+     },
+     {
+      "covered": 22320,
+      "size": 5,
+      "total": 34200,
+      "trapped": 11880
+     },
+     {
+      "covered": 16320,
+      "size": 6,
+      "total": 29280,
+      "trapped": 12960
+     },
+     {
+      "covered": 7200,
+      "size": 7,
+      "total": 11520,
+      "trapped": 4320
+     },
+     {
+      "covered": 1800,
+      "size": 8,
+      "total": 1800,
+      "trapped": 0
+     },
+     {
+      "covered": 200,
+      "size": 9,
+      "total": 200,
+      "trapped": 0
+     }
+    ],
+    "duality_partner": "H(3,4)",
+    "f_vector": [
+     45,
+     720,
+     5280,
+     19080,
+     34200,
+     29280,
+     11520,
+     1800,
+     200
+    ],
+    "maxcap_sub": {
+     "f_vector": [
+      45,
+      720,
+      5280,
+      18000,
+      22320,
+      16320,
+      7200,
+      1800,
+      200
+     ],
+     "reduced_betti_f2": [
+      0,
+      0,
+      0,
+      1796,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "n": 45,
+    "name": "GQ(2,4)*",
+    "nerve": {
+     "widest": 40
+    },
+    "ovoid_bound": 9,
+    "pi1": {
+     "gens_left": 0,
+     "longest_word": 229,
+     "rels_left": 0,
+     "status": "trivial"
+    },
+    "pseudomanifold": false,
+    "pure": true,
+    "reduced_betti_f2": [
+     0,
+     0,
+     0,
+     0,
+     387,
+     24,
+     1,
+     0,
+     0
+    ],
+    "reduced_betti_mod": {
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      387,
+      24,
+      1,
+      0,
+      0
+     ]
+    },
+    "s": 4,
+    "t": 2,
+    "tau": 4,
+    "tops": 200
+   },
+   "point": {
+    "alpha": 6,
+    "f_vector": [
+     27,
+     216,
+     720,
+     1080,
+     648,
+     72
+    ],
+    "maxcap_sub": {
+     "f_vector": [
+      27,
+      216,
+      720,
+      1080,
+      432,
+      72
+     ],
+     "reduced_betti_f2": [
+      0,
+      0,
+      0,
+      190,
+      0,
+      0
+     ]
+    },
+    "reduced_betti_f2": [
+     0,
+     0,
+     0,
+     0,
+     26,
+     0
+    ],
+    "tau": 5,
+    "tops": 72
+   }
+  },
+  "H(3,4)": {
+   "dual": {
+    "alpha": 6,
+    "chi_from_betti": 27,
+    "chi_from_faces": 27,
+    "coverage": [
+     {
+      "covered": 27,
+      "size": 1,
+      "total": 27,
+      "trapped": 0
+     },
+     {
+      "covered": 216,
+      "size": 2,
+      "total": 216,
+      "trapped": 0
+     },
+     {
+      "covered": 720,
+      "size": 3,
+      "total": 720,
+      "trapped": 0
+     },
+     {
+      "covered": 1080,
+      "size": 4,
+      "total": 1080,
+      "trapped": 0
+     },
+     {
+      "covered": 432,
+      "size": 5,
+      "total": 648,
+      "trapped": 216
+     },
+     {
+      "covered": 72,
+      "size": 6,
+      "total": 72,
+      "trapped": 0
+     }
+    ],
+    "duality_partner": "GQ(2,4)",
+    "f_vector": [
+     27,
+     216,
+     720,
+     1080,
+     648,
+     72
+    ],
+    "maxcap_sub": {
+     "f_vector": [
+      27,
+      216,
+      720,
+      1080,
+      432,
+      72
+     ],
+     "reduced_betti_f2": [
+      0,
+      0,
+      0,
+      190,
+      0,
+      0
+     ]
+    },
+    "n": 27,
+    "name": "H(3,4)*",
+    "nerve": {
+     "widest": 16
+    },
+    "ovoid_bound": 9,
+    "pi1": {
+     "gens_left": 0,
+     "longest_word": 31,
+     "rels_left": 0,
+     "status": "trivial"
+    },
+    "pseudomanifold": false,
+    "pure": true,
+    "reduced_betti_f2": [
+     0,
+     0,
+     0,
+     0,
+     26,
+     0
+    ],
+    "reduced_betti_mod": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      26,
+      0
+     ],
+     "13": [
+      0,
+      0,
+      0,
+      0,
+      26,
+      0
+     ],
+     "17": [
+      0,
+      0,
+      0,
+      0,
+      26,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      26,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      26,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      26,
+      0
+     ]
+    },
+    "s": 2,
+    "t": 4,
+    "tau": 5,
+    "tops": 72
+   },
+   "point": {
+    "alpha": 9,
+    "f_vector": [
+     45,
+     720,
+     5280,
+     19080,
+     34200,
+     29280,
+     11520,
+     1800,
+     200
+    ],
+    "maxcap_sub": {
+     "f_vector": [
+      45,
+      720,
+      5280,
+      18000,
+      22320,
+      16320,
+      7200,
+      1800,
+      200
+     ],
+     "reduced_betti_f2": [
+      0,
+      0,
+      0,
+      1796,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "reduced_betti_f2": [
+     0,
+     0,
+     0,
+     0,
+     387,
+     24,
+     1,
+     0,
+     0
+    ],
+    "reused_from": "GQ(2,4)*",
+    "tau": 4,
+    "tops": 200
+   }
+  },
+  "W(3,3)": {
+   "dual": {
+    "alpha": 10,
+    "chi_from_betti": 283,
+    "chi_from_faces": 283,
+    "coverage": [
+     {
+      "covered": 40,
+      "size": 1,
+      "total": 40,
+      "trapped": 0
+     },
+     {
+      "covered": 540,
+      "size": 2,
+      "total": 540,
+      "trapped": 0
+     },
+     {
+      "covered": 3240,
+      "size": 3,
+      "total": 3240,
+      "trapped": 0
+     },
+     {
+      "covered": 7290,
+      "size": 4,
+      "total": 9450,
+      "trapped": 2160
+     },
+     {
+      "covered": 9072,
+      "size": 5,
+      "total": 13824,
+      "trapped": 4752
+     },
+     {
+      "covered": 7560,
+      "size": 6,
+      "total": 10800,
+      "trapped": 3240
+     },
+     {
+      "covered": 4320,
+      "size": 7,
+      "total": 5400,
+      "trapped": 1080
+     },
+     {
+      "covered": 1620,
+      "size": 8,
+      "total": 1755,
+      "trapped": 135
+     },
+     {
+      "covered": 360,
+      "size": 9,
+      "total": 360,
+      "trapped": 0
+     },
+     {
+      "covered": 36,
+      "size": 10,
+      "total": 36,
+      "trapped": 0
+     }
+    ],
+    "f_vector": [
+     40,
+     540,
+     3240,
+     9450,
+     13824,
+     10800,
+     5400,
+     1755,
+     360,
+     36
+    ],
+    "maxcap_sub": {
+     "f_vector": [
+      40,
+      540,
+      3240,
+      7290,
+      9072,
+      7560,
+      4320,
+      1620,
+      360,
+      36
+     ],
+     "reduced_betti_f2": [
+      0,
+      0,
+      30,
+      45,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "n": 40,
+    "name": "W(3,3)*",
+    "nerve": {
+     "f_vector": [
+      36,
+      630,
+      2820,
+      5040,
+      5040,
+      3360,
+      1440,
+      360,
+      40
+     ],
+     "reduced_betti_f2": [
+      0,
+      0,
+      30,
+      45,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "widest": 9
+    },
+    "ovoid_bound": 10,
+    "pi1": {
+     "gens_left": 0,
+     "longest_word": 371,
+     "rels_left": 0,
+     "status": "trivial"
+    },
+    "pseudomanifold": false,
+    "pure": true,
+    "reduced_betti_f2": [
+     0,
+     0,
+     0,
+     0,
+     282,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reduced_betti_mod": {
+     "11": [
+      0,
+      0,
+      0,
+      0,
+      282,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "13": [
+      0,
+      0,
+      0,
+      0,
+      282,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "17": [
+      0,
+      0,
+      0,
+      0,
+      282,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      0,
+      0,
+      282,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      0,
+      0,
+      282,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      0,
+      0,
+      282,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "s": 3,
+    "t": 3,
+    "tau": 4,
+    "tops": 36
+   },
+   "point": {
+    "alpha": 7,
+    "f_vector": [
+     40,
+     540,
+     3240,
+     9450,
+     13824,
+     10080,
+     2880
+    ],
+    "maxcap_sub": {
+     "f_vector": [
+      40,
+      540,
+      3240,
+      9360,
+      13824,
+      10080,
+      2880
+     ],
+     "reduced_betti_f2": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    "reduced_betti_f2": [
+     0,
+     0,
+     0,
+     89,
+     1,
+     0,
+     1
+    ],
+    "tau": 4,
+    "tops": 2880
+   }
+  },
+  "doily": {
+   "dual": {
+    "alpha": 5,
+    "chi_from_betti": 11,
+    "chi_from_faces": 11,
+    "coverage": [
+     {
+      "covered": 15,
+      "size": 1,
+      "total": 15,
+      "trapped": 0
+     },
+     {
+      "covered": 60,
+      "size": 2,
+      "total": 60,
+      "trapped": 0
+     },
+     {
+      "covered": 60,
+      "size": 3,
+      "total": 80,
+      "trapped": 20
+     },
+     {
+      "covered": 30,
+      "size": 4,
+      "total": 30,
+      "trapped": 0
+     },
+     {
+      "covered": 6,
+      "size": 5,
+      "total": 6,
+      "trapped": 0
+     }
+    ],
+    "duality_partner": "doily",
+    "f_vector": [
+     15,
+     60,
+     80,
+     30,
+     6
+    ],
+    "maxcap_sub": {
+     "f_vector": [
+      15,
+      60,
+      60,
+      30,
+      6
+     ],
+     "reduced_betti_f2": [
+      0,
+      10,
+      0,
+      0,
+      0
+     ]
+    },
+    "n": 15,
+    "name": "doily*",
+    "nerve": {
+     "f_vector": [
+      6,
+      15
+     ],
+     "reduced_betti_f2": [
+      0,
+      10
+     ],
+     "widest": 2
+    },
+    "ovoid_bound": 5,
+    "pi1": {
+     "gens_left": 0,
+     "longest_word": 8,
+     "rels_left": 0,
+     "status": "trivial"
+    },
+    "pseudomanifold": false,
+    "pure": true,
+    "reduced_betti_f2": [
+     0,
+     0,
+     10,
+     0,
+     0
+    ],
+    "reduced_betti_mod": {
+     "11": [
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     "13": [
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     "17": [
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     "3": [
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     "5": [
+      0,
+      0,
+      10,
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0,
+      10,
+      0,
+      0
+     ]
+    },
+    "s": 2,
+    "t": 2,
+    "tau": 3,
+    "tops": 6
+   },
+   "point": {
+    "alpha": 5,
+    "f_vector": [
+     15,
+     60,
+     80,
+     30,
+     6
+    ],
+    "maxcap_sub": {
+     "f_vector": [
+      15,
+      60,
+      60,
+      30,
+      6
+     ],
+     "reduced_betti_f2": [
+      0,
+      10,
+      0,
+      0,
+      0
+     ]
+    },
+    "reduced_betti_f2": [
+     0,
+     0,
+     10,
+     0,
+     0
+    ],
+    "tau": 3,
+    "tops": 6
+   }
+  }
+ },
+ "doily_self_dual": {
+  "bijection": [
+   0,
+   3,
+   8,
+   9,
+   13,
+   4,
+   12,
+   7,
+   11,
+   10,
+   14,
+   6,
+   2,
+   1,
+   5
+  ],
+  "faces": 191
+ },
+ "round": 75,
+ "torsion_scan_W33_dual": {
+  "distinct_vectors": 1,
+  "faces": 45445,
+  "primes": [
+   2,
+   3,
+   5,
+   7,
+   11,
+   13,
+   17,
+   19,
+   23,
+   29,
+   31,
+   37,
+   41,
+   43,
+   47,
+   53,
+   59,
+   61,
+   67,
+   71,
+   73,
+   79,
+   83,
+   89,
+   97
+  ],
+  "vector": [
+   0,
+   0,
+   0,
+   0,
+   282,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}

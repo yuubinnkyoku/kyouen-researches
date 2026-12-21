@@ -1,0 +1,98 @@
+==============================================================================
+01  geometry + positive control
+==============================================================================
+points 400, isotropic lines 400, polar lines 2450, hyperplanes 400 (each [57] points)
+iso lines per point: [8]
+positive control (verified 2-ovoid, 100 points):
+  iso profile   : {2: 400}
+  polar profile : {0: 388, 2: 578, 3: 548, 4: 388, 1: 548}
+  complement (300 points) iso profile: {6: 400}
+  PASS = True
+  geometry checks OK = True
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-algebraic-3ovoid-scan-20261203\output\geometry_and_control.json
+--- 01_geometry_and_control: 15.5 s
+==============================================================================
+02  zero sets of homogeneous forms, degree 2 / 3 / 4
+==============================================================================
+L2 plane-section census: {'pg27_points': 57, 'pg27_lines': 57, 'three_line_product_sizes': {8: 57, 15: 3192, 21: 26068, 22: 3192}, 'n_three_line_multisets': 32509, 'four_line_product_sizes': {8: 57, 15: 4788, 21: 78204, 22: 9576, 26: 234612, 27: 156408, 29: 3990}, 'n_four_line_multisets': 487635, 'other_plane_cubics': {'2 lines': 15, '1 line': 8, 'conic+line': '<=15', 'irreducible cubic': '<=13'}, 'other_plane_quartics': {'conic+conic': '<=16', 'line+cubic': '<=15+21', 'irreducible': '<=24 (Weil)'}, 'max_plane_cubic': 22, 'max_plane_quartic': 29}
+L1: {'n_planes': 400, 'iso_lines_in_a_plane_min': 8, 'iso_lines_in_a_plane_max': 8, 'histogram': {'8': 400}}
+deg2: sizes 8..106, line-count hist {'0': 586194, '1': 223580, '2': 785526, '8': 4700}
+enumerating all C(402,3) = 10,746,800 unions of 3 hyperplanes ...
+  sizes: {'57': 400, '106': 159600, '148': 10427200, '155': 159600}  any 150: False
+   size 57: n_sampled 1 profiles {'1,8,400': 1}
+   size 106: n_sampled 183 profiles {'1,8,400': 183}
+   size 148: n_sampled 300 profiles {'1,8,148': 96, '1,8,155': 199, '2,8,148': 5}
+   size 155: n_sampled 300 profiles {'1,8,57': 47, '1,8,64': 253}
+deg3 general: sizes 36..92 mean 57.20, n(150)=0, max|SnL|=8
+deg3 L*Q: sizes 64..155 n(150)=0 example size 148 profile {'1': 5, '2': 126, '3': 245, '8': 24}
+deg3 cone over plane cubic: sizes 1 .. 155 {'1': 4, '8': 1, '22': 224, '29': 798, '36': 618, '43': 1185, '50': 1336, '57': 1373, '64': 1427, '71': 1234, '78': 593, '85': 799, '92': 216, '99': 87, '106': 26, '113': 70, '148': 8, '155': 1}
+L3 deg3: {'degree': 3, 'forms': 30, 'identity_holds_everywhere': True, 'max_plane_section_observed': 21, 'count_of_maximal_sections': 97, 'sampled_sizes': {'min': 43, 'max': 71}, 'bound_if_sections_le': {'21': 143, '15': 100}}
+deg4 4-plane unions: {'183': 17886, '184': 170147, '190': 11925, '204': 42}
+deg4 general: sizes 30..88 mean 57.14, n(150)=0, max|SnL|=8
+deg4 Q1*Q2: sizes 56 .. 156 {'56': 13, '57': 2, '58': 14, '63': 3, '64': 1, '65': 5, '70': 9, '71': 1, '72': 12, '84': 3, '85': 1, '86': 19, '88': 30, '89': 63, '90': 166, '91': 291, '92': 463, '93': 547, '94': 661, '95': 466, '96': 789, '97': 385, '98': 399, '99': 308, '100': 538, '101': 456, '102': 735, '103': 651, '104': 1097, '105': 1131, '106': 1286, '107': 1234, '108': 1017, '109': 685, '110': 738, '111': 408, '112': 707, '113': 328, '114': 504, '115': 362, '116': 814, '117': 501, '118': 673, '119': 536, '120': 380, '121': 248, '122': 170, '123': 42, '124': 30, '126': 18, '127': 8, '128': 1, '140': 5, '141': 1, '142': 19, '147': 5, '148': 3, '149': 5, '154': 7, '155': 2, '156': 4}
+deg4 cone over plane quartic: sizes 8 .. 141 {'8': 16, '15': 61, '22': 206, '29': 485, '36': 840, '43': 1189, '50': 1453, '57': 1477, '64': 1258, '71': 1139, '78': 764, '85': 532, '92': 315, '99': 142, '106': 79, '113': 20, '120': 16, '127': 4, '134': 1, '141': 3}
+L3 deg4: {'degree': 4, 'forms': 30, 'identity_holds_everywhere': True, 'max_plane_section_observed': 21, 'count_of_maximal_sections': 41, 'sampled_sizes': {'min': 44, 'max': 72}, 'bound_if_sections_le': {'27': 186, '21': 143}}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-algebraic-3ovoid-scan-20261203\output\zero_sets_deg234.json
+--- 02_zero_sets_deg234: 41.3 s
+==============================================================================
+03  character sets {p : chi(g(p)) = 1}, g quadratic / cubic
+==============================================================================
+(A) quadratic g: 3^4 = 81 diagonal forms (all classes) ...
+   distinct cardinalities: [0, 147, 168, 175, 196, 343]  any 150: False
+   size=0,zeros=57  n=  4 bad_lines=400 |SnL| in [0,0]  rank 1, nonsquare coefficient  Q = n*l^2
+   size=0,zeros=400 n=  1 bad_lines=400 |SnL| in [0,0]  rank 0 (Q = 0), S empty
+   size=147,zeros=57 n= 16 bad_lines=204 |SnL| in [0,7]  rank 3 cone over a conic, one chi-class
+   size=147,zeros=106 n= 12 bad_lines= 64 |SnL| in [0,7]  rank 2 split  Q = l1*l2
+   size=168,zeros=64 n=  8 bad_lines=176 |SnL| in [0,4]  rank 4 hyperbolic
+   size=175,zeros=50 n=  8 bad_lines=232 |SnL| in [0,7]  rank 4 elliptic
+   size=196,zeros=8 n= 12 bad_lines=400 |SnL| in [0,7]  rank 2 anisotropic (norm form of F_49)
+   size=196,zeros=57 n= 16 bad_lines=211 |SnL| in [0,7]  rank 3 cone over a conic, other chi-class
+   size=343,zeros=57 n=  4 bad_lines=400 |SnL| in [0,7]  rank 1, square coefficient  Q = s*l^2, s a square
+   20k random quadratic forms -> classes: {'size=147,zeros=57': 1409, 'size=147,zeros=106': 40, 'size=168,zeros=64': 8777, 'size=175,zeros=50': 8322, 'size=196,zeros=8': 20, 'size=196,zeros=57': 1432}  unclassified: 0
+(B) cubic g (canonical marking): sampling 50,000 cubic forms ...
+   sizes 128 .. 210  n(150) = 282  (family size 1.33e16)
+   line-count histogram: {'0': 384050, '1': 874753, '2': 3850346, '3': 5945599, '4': 4373758, '5': 2973498, '6': 1398432, '7': 199564}
+   best candidate: {'size': 150, 'bad_lines': 243, 'profile': {'min': 0, 'max': 7, 'hist': {'0': 12, '1': 22, '2': 97, '3': 157, '4': 64, '5': 32, '6': 15, '7': 1}, 'bad_lines': 243, 'is_3ovoid': False}}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-algebraic-3ovoid-scan-20261203\output\character_sets.json
+--- 03_character_sets: 5.7 s
+==============================================================================
+04  square-class ratios {p : g(p)/h(p) is a nonzero square}
+==============================================================================
+iso lines meeting a line M: {'M_isotropic': 57, 'M_polar': 64}
+(1,1) exhaustive enumeration of {chi(l1/l2)=1} ...
+   n distinct sets: 159600  size hist: {'147': 159600}  any 150: False
+   sampled profiles: {'336,64': 1718, '343,57': 282}
+   best sampled: {'bad_lines': 57, 'profile': {7: 21, 0: 36, 3: 343}}
+(2,2) sampling 100,000 pairs of quadratic forms ...
+   sizes 98 .. 200  n(150) = 3730
+   line-count histogram: {'0': 1955164, '1': 2055885, '2': 12336548, '3': 9601285, '4': 10275301, '5': 2056777, '6': 1541699, '7': 48807, '8': 128534}
+   best 150-point candidate: {'min': 0, 'max': 7, 'hist': {'0': 22, '1': 2, '2': 117, '3': 144, '4': 68, '5': 24, '6': 21, '7': 2}, 'bad_lines': 256, 'is_3ovoid': False}
+   best overall: {'size': 150, 'bad_lines': 256, 'profile': {'min': 0, 'max': 7, 'hist': {'0': 22, '1': 2, '2': 117, '3': 144, '4': 68, '5': 24, '6': 21, '7': 2}, 'bad_lines': 256, 'is_3ovoid': False}}
+(2,2) structured sub-family l1l2/l3l4: sampling 20,000 ...
+   sizes 0 .. 294  n(150) = 0  best: {'size': 147, 'bad_lines': 64, 'profile': {'min': 0, 'max': 7, 'hist': {'0': 40, '3': 336, '7': 24}, 'bad_lines': 64, 'is_3ovoid': False}}
+(2,2) simulated annealing, 300 restarts x 400 steps ...
+   best score: 70  size: 147  profile: {'min': 0, 'max': 7, 'hist': {'0': 40, '3': 336, '7': 24}, 'bad_lines': 64, 'is_3ovoid': False}
+(3,3) sampling 20,000 pairs of cubic forms ...
+   sizes 105 .. 190  n(150) = 803
+   line-count histogram: {'0': 204292, '1': 945568, '2': 1976031, '3': 2174796, '4': 1694932, '5': 752316, '6': 208418, '7': 40810, '8': 2837}
+   best overall: {'size': 150, 'bad_lines': 258, 'profile': {'min': 0, 'max': 7, 'hist': {'0': 8, '1': 38, '2': 86, '3': 142, '4': 77, '5': 39, '6': 9, '7': 1}, 'bad_lines': 258, 'is_3ovoid': False}}
+(4,0) sampling 50,000 quartic forms, chi(F) ...
+   sizes 130 .. 214  n(150) = 175
+   line-count histogram: {'0': 304235, '1': 998655, '2': 4198161, '3': 4995289, '4': 4999867, '5': 2997967, '6': 1401817, '7': 28809, '8': 75200}
+   best 150-point candidate: {'min': 0, 'max': 6, 'hist': {'0': 9, '1': 27, '2': 113, '3': 129, '4': 69, '5': 34, '6': 19}, 'bad_lines': 271, 'is_3ovoid': False}
+   best overall: {'size': 150, 'bad_lines': 271, 'profile': {'min': 0, 'max': 6, 'hist': {'0': 9, '1': 27, '2': 113, '3': 129, '4': 69, '5': 34, '6': 19}, 'bad_lines': 271, 'is_3ovoid': False}}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-algebraic-3ovoid-scan-20261203\output\ratio_sets.json
+--- 04_square_class_ratios: 30.2 s
+==============================================================================
+05  2-ovoid route and expressiveness of the character ansatz
+==============================================================================
+verified 2-ovoid: 100 points, 2 on every isotropic line (control passed)
+O u quadric: sizes 104 .. 184  n(150) = 940  disjoint samples: 2
+   best: {'size': 150, 'bad_lines': 248, 'profile': {'min': 2, 'max': 8, 'hist': {'2': 132, '3': 152, '4': 112, '8': 4}, 'bad_lines': 248, 'is_3ovoid': False}}
+   example 150-point profile: {'min': 2, 'max': 8, 'hist': {'2': 139, '3': 130, '4': 129, '8': 2}, 'bad_lines': 270, 'is_3ovoid': False}
+expressiveness: fit the 2-ovoid by {chi(F)=1} ...
+   quartic (35 coeffs): best match 255 /400, size 157
+   quadratic (10 coeffs): best match 263 /400, size 147
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-algebraic-3ovoid-scan-20261203\output\two_ovoid_route.json
+--- 05_two_ovoid_route: 4.6 s
+=== all five scripts finished in 97.3 s

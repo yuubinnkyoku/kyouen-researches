@@ -1,0 +1,1251 @@
+{
+ "3": {
+  "q": 3,
+  "n": 40,
+  "nL": 40,
+  "v_over_qp1": 10,
+  "trivial_cover_bound": 10.0,
+  "variants": {
+   "cover only": {
+    "status": 0,
+    "obj": 10.0,
+    "nnz": 18,
+    "load_min": 1.0,
+    "load_max": 1.0,
+    "sum_x": 10.0,
+    "dual_mass": {
+     "cover": {
+      "sum": 10.0,
+      "max": 1.0
+     }
+    }
+   },
+   "cover+spread": {
+    "status": 0,
+    "obj": 10.0,
+    "nnz": 18,
+    "load_min": 0.9999999999999969,
+    "load_max": 1.0000000000000024,
+    "sum_x": 9.999999999999998,
+    "dual_mass": {
+     "cover": {
+      "sum": 0.25,
+      "max": 0.08333333333333336
+     },
+     "spread": {
+      "sum": 1.083333333333333,
+      "max": 0.08333333333333334
+     }
+    }
+   },
+   "cover+perp": {
+    "status": 0,
+    "obj": 10.000000000000005,
+    "nnz": 18,
+    "load_min": 0.9999999999999969,
+    "load_max": 1.0000000000000084,
+    "sum_x": 10.000000000000005,
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 2.4999999999999916,
+      "max": 0.25000000000000155
+     }
+    }
+   },
+   "cover+spread+perp": {
+    "status": 0,
+    "obj": 10.0,
+    "nnz": 20,
+    "load_min": 0.9999999999999962,
+    "load_max": 1.0000000000000058,
+    "sum_x": 10.0,
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.8571428571428571,
+      "max": 0.8571428571428571
+     },
+     "perp": {
+      "sum": 0.5714285714285714,
+      "max": 0.14285714285714288
+     }
+    }
+   },
+   "cover+spread+perp+x0=1": {
+    "status": 0,
+    "obj": 10.0,
+    "nnz": 18,
+    "load_min": 0.9999999999999997,
+    "load_max": 1.0000000000000004,
+    "sum_x": 10.0,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    }
+   },
+   "cover+card=10": {
+    "status": 0,
+    "obj": 10.000000000000002,
+    "nnz": 22,
+    "load_min": 0.9999999999999998,
+    "load_max": 1.0000000000000004,
+    "sum_x": 10.0,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0
+    }
+   },
+   "cover+spread+perp+card=10+x0": {
+    "status": 0,
+    "obj": 9.999999999999998,
+    "nnz": 18,
+    "load_min": 0.9999999999999977,
+    "load_max": 1.0000000000000022,
+    "sum_x": 10.0,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    }
+   },
+   "cover+spread+perp+x0+card<=10": {
+    "status": 0,
+    "obj": 10.0,
+    "nnz": 18,
+    "load_min": 0.9999999999999902,
+    "load_max": 1.000000000000015,
+    "sum_x": 10.0,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "card_le": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    },
+    "k_reading": "sum x <= k (article code)"
+   },
+   "cover+spread+perp+x0+card=10": {
+    "status": 0,
+    "obj": 9.999999999999998,
+    "nnz": 18,
+    "load_min": 0.9999999999999977,
+    "load_max": 1.0000000000000022,
+    "sum_x": 10.0,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    },
+    "k_reading": "sum x = k (exact)",
+    "load_avg_forced": 2.0,
+    "all_loads_equal_1_possible": false
+   },
+   "cover+spread+perp+card=10": {
+    "status": 0,
+    "obj": 10.0,
+    "nnz": 18,
+    "load_min": 0.9999999999999947,
+    "load_max": 1.0000000000000042,
+    "sum_x": 9.999999999999998,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0
+    }
+   },
+   "cover+spread+perp+x0+card<=11": {
+    "status": 0,
+    "obj": 10.0,
+    "nnz": 18,
+    "load_min": 0.9999999999999902,
+    "load_max": 1.000000000000015,
+    "sum_x": 10.0,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "card_le": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    },
+    "k_reading": "sum x <= k (article code)"
+   },
+   "cover+spread+perp+x0+card=11": {
+    "status": 0,
+    "obj": 11.0,
+    "nnz": 11,
+    "load_min": 1.0,
+    "load_max": 2.0,
+    "sum_x": 11.0,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    },
+    "k_reading": "sum x = k (exact)",
+    "load_avg_forced": 2.2,
+    "all_loads_equal_1_possible": false
+   },
+   "cover+spread+perp+card=11": {
+    "status": 0,
+    "obj": 11.0,
+    "nnz": 18,
+    "load_min": 0.999999999999989,
+    "load_max": 2.000000000000004,
+    "sum_x": 11.0,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0
+    }
+   }
+  },
+  "certificate": {
+   "y_L": "1/4 on all 40 cover rows",
+   "max_p sum_{L ni p} y_L": 1.0,
+   "dual_feasible": true,
+   "dual_objective": 10.0,
+   "cover_bound": 10.0,
+   "is_optimal_value": true,
+   "zero_duals_on": [
+    "spread",
+    "perp",
+    "x0=1",
+    "cardinality"
+   ]
+  },
+  "row_identities": {
+   "perp_row_equals_sum_of_cover_rows": true,
+   "excess_row_equals_(q+1)*ones": true,
+   "excess_row_scalar": 4.0,
+   "excess_rhs_constant": 40.0,
+   "excess_identity": "sum_L(|C cap L|-1) = 4*|C| - 40"
+  },
+  "spread_row_cone": {
+   "lines_with_cone_certificate": "40/40",
+   "all_sum_lambda_equal_q^2": true,
+   "sum_lambda_values": [
+    9.0
+   ],
+   "integral_solutions": 40
+  },
+  "spread_found": true,
+  "spread_classes": 10,
+  "spread_class_sizes": [
+   4
+  ],
+  "spread_covers_all_points": true,
+  "spreadclass_rows_already_in_cover": true,
+  "max_load_line0_card=10_spreadFalse": 1.0,
+  "max_load_line0_card=10_spreadTrue": 1.0
+ },
+ "5": {
+  "q": 5,
+  "n": 156,
+  "nL": 156,
+  "v_over_qp1": 26,
+  "trivial_cover_bound": 26.0,
+  "variants": {
+   "cover only": {
+    "status": 0,
+    "obj": 26.000000000000007,
+    "nnz": 88,
+    "load_min": 0.9999999999999316,
+    "load_max": 1.0000000000000395,
+    "sum_x": 26.0,
+    "dual_mass": {
+     "cover": {
+      "sum": 26.000000000000014,
+      "max": 1.000000000000072
+     }
+    }
+   },
+   "cover+spread": {
+    "status": 0,
+    "obj": 25.99999999999999,
+    "nnz": 87,
+    "load_min": 0.999999999999877,
+    "load_max": 1.0000000000001397,
+    "sum_x": 25.99999999999998,
+    "dual_mass": {
+     "cover": {
+      "sum": 0.7700797056994175,
+      "max": 0.05763335377081686
+     },
+     "spread": {
+      "sum": 1.0091968117720247,
+      "max": 0.09380748007337829
+     }
+    }
+   },
+   "cover+perp": {
+    "status": 0,
+    "obj": 25.999999999999833,
+    "nnz": 88,
+    "load_min": 0.999999999999578,
+    "load_max": 1.0000000000004603,
+    "sum_x": 25.999999999999837,
+    "dual_mass": {
+     "cover": {
+      "sum": 3.335418962444001,
+      "max": 0.33052613227077443
+     },
+     "perp": {
+      "sum": 3.7774301729260036,
+      "max": 0.156887302518825
+     }
+    }
+   },
+   "cover+spread+perp": {
+    "status": 0,
+    "obj": 26.00000000000002,
+    "nnz": 90,
+    "load_min": 0.999999999998031,
+    "load_max": 1.000000000001628,
+    "sum_x": 26.000000000000007,
+    "dual_mass": {
+     "cover": {
+      "sum": 2.042810365310288e-14,
+      "max": 2.042810365310288e-14
+     },
+     "spread": {
+      "sum": 0.9090909090909074,
+      "max": 0.909090909090887
+     },
+     "perp": {
+      "sum": 0.5454545454545326,
+      "max": 0.0909090909090926
+     }
+    }
+   },
+   "cover+spread+perp+x0=1": {
+    "status": 0,
+    "obj": 25.999999999999986,
+    "nnz": 50,
+    "load_min": 0.9999999999999623,
+    "load_max": 1.0000000000000393,
+    "sum_x": 25.999999999999986,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    }
+   },
+   "cover+card=26": {
+    "status": 0,
+    "obj": 26.000000000000128,
+    "nnz": 88,
+    "load_min": 0.999999999999827,
+    "load_max": 1.0000000000002358,
+    "sum_x": 26.000000000000117,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": -2.333327047295652e-13,
+      "max": 3.647613146270362e-14
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0000000000000058
+    }
+   },
+   "cover+spread+perp+card=26+x0": {
+    "status": 0,
+    "obj": 26.0,
+    "nnz": 76,
+    "load_min": 0.9999999999999082,
+    "load_max": 1.0000000000000537,
+    "sum_x": 25.999999999999993,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": -0.0,
+     "x0": 1.0
+    }
+   },
+   "cover+spread+perp+x0+card<=28": {
+    "status": 0,
+    "obj": 26.0,
+    "nnz": 76,
+    "load_min": 0.9999999999999082,
+    "load_max": 1.0000000000000537,
+    "sum_x": 25.999999999999993,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "card_le": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    },
+    "k_reading": "sum x <= k (article code)"
+   },
+   "cover+spread+perp+x0+card=28": {
+    "status": 0,
+    "obj": 27.99999999999999,
+    "nnz": 87,
+    "load_min": 0.9999999999999993,
+    "load_max": 2.352861035422343,
+    "sum_x": 28.0,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    },
+    "k_reading": "sum x = k (exact)",
+    "load_avg_forced": 1.435897435897436,
+    "all_loads_equal_1_possible": false
+   },
+   "cover+spread+perp+card=28": {
+    "status": 0,
+    "obj": 27.999999999999996,
+    "nnz": 82,
+    "load_min": 0.9999999999999749,
+    "load_max": 1.971814391879654,
+    "sum_x": 27.999999999999996,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 6.705747068735946e-14,
+      "max": 9.192646643896296e-14
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0000000000000049
+    }
+   },
+   "cover+spread+perp+x0+card<=29": {
+    "status": 0,
+    "obj": 26.0,
+    "nnz": 76,
+    "load_min": 0.9999999999999082,
+    "load_max": 1.0000000000000537,
+    "sum_x": 25.999999999999993,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "card_le": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    },
+    "k_reading": "sum x <= k (article code)"
+   },
+   "cover+spread+perp+x0+card=29": {
+    "status": 0,
+    "obj": 28.99999999999999,
+    "nnz": 83,
+    "load_min": 0.9999999999999991,
+    "load_max": 2.4246226370172836,
+    "sum_x": 29.0,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    },
+    "k_reading": "sum x = k (exact)",
+    "load_avg_forced": 1.4871794871794872,
+    "all_loads_equal_1_possible": false
+   },
+   "cover+spread+perp+card=29": {
+    "status": 0,
+    "obj": 28.999999999999925,
+    "nnz": 77,
+    "load_min": 0.9999999999998967,
+    "load_max": 2.233082706766833,
+    "sum_x": 28.999999999999925,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 1.9429952273324287e-13,
+      "max": 2.976063839810195e-13
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": -1.445712190969002e-14,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 0.9999999999999989
+    }
+   }
+  },
+  "certificate": {
+   "y_L": "1/6 on all 156 cover rows",
+   "max_p sum_{L ni p} y_L": 0.9999999999999999,
+   "dual_feasible": true,
+   "dual_objective": 26.0,
+   "cover_bound": 26.0,
+   "is_optimal_value": true,
+   "zero_duals_on": [
+    "spread",
+    "perp",
+    "x0=1",
+    "cardinality"
+   ]
+  },
+  "row_identities": {
+   "perp_row_equals_sum_of_cover_rows": true,
+   "excess_row_equals_(q+1)*ones": true,
+   "excess_row_scalar": 6.0,
+   "excess_rhs_constant": 156.0,
+   "excess_identity": "sum_L(|C cap L|-1) = 6*|C| - 156"
+  },
+  "spread_row_cone": {
+   "lines_with_cone_certificate": "156/156",
+   "all_sum_lambda_equal_q^2": true,
+   "sum_lambda_values": [
+    25.0
+   ],
+   "integral_solutions": 0
+  },
+  "spread_found": true,
+  "spread_classes": 26,
+  "spread_class_sizes": [
+   6
+  ],
+  "spread_covers_all_points": true,
+  "spreadclass_rows_already_in_cover": true,
+  "max_load_line0_card=28_spreadFalse": 2.9999999999999893,
+  "max_load_line0_card=28_spreadTrue": 3.0
+ },
+ "7": {
+  "q": 7,
+  "n": 400,
+  "nL": 400,
+  "v_over_qp1": 50,
+  "trivial_cover_bound": 50.0,
+  "variants": {
+   "cover only": {
+    "status": 0,
+    "obj": 49.99999999999999,
+    "nnz": 225,
+    "load_min": 0.9999999999998942,
+    "load_max": 1.0000000000001044,
+    "sum_x": 50.0,
+    "dual_mass": {
+     "cover": {
+      "sum": 49.999999999999915,
+      "max": 0.6571870036857367
+     }
+    }
+   },
+   "cover+spread": {
+    "status": 0,
+    "obj": 50.00000000003756,
+    "nnz": 225,
+    "load_min": 0.9999999996503576,
+    "load_max": 1.0000000003975447,
+    "sum_x": 50.000000000037545,
+    "dual_mass": {
+     "cover": {
+      "sum": 1.00000000125438,
+      "max": 0.9999999971970106
+     },
+     "spread": {
+      "sum": 0.9999999999715666,
+      "max": 0.9999999972125097
+     }
+    }
+   },
+   "cover+perp": {
+    "status": 0,
+    "obj": 49.999999999999766,
+    "nnz": 225,
+    "load_min": 0.9999999999993963,
+    "load_max": 1.0000000000004086,
+    "sum_x": 49.99999999999978,
+    "dual_mass": {
+     "cover": {
+      "sum": 9.897822812967062,
+      "max": 0.248729838963613
+     },
+     "perp": {
+      "sum": 5.012772148379099,
+      "max": 0.10772193418391147
+     }
+    }
+   },
+   "cover+spread+perp": {
+    "status": 0,
+    "obj": 49.99999999999999,
+    "nnz": 225,
+    "load_min": 0.9999999999894773,
+    "load_max": 1.0000000000086542,
+    "sum_x": 50.0,
+    "dual_mass": {
+     "cover": {
+      "sum": 0.633381394780723,
+      "max": 0.052163509121236594
+     },
+     "spread": {
+      "sum": 0.9487260919499897,
+      "max": 0.5813550122570641
+     },
+     "perp": {
+      "sum": 0.35988001245872,
+      "max": 0.044688495461480425
+     }
+    }
+   },
+   "cover+spread+perp+x0=1": {
+    "status": 0,
+    "obj": 50.0,
+    "nnz": 218,
+    "load_min": 0.9999999999998833,
+    "load_max": 1.0000000000001603,
+    "sum_x": 50.0,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    }
+   },
+   "cover+card=50": {
+    "status": 0,
+    "obj": 50.000000000000036,
+    "nnz": 225,
+    "load_min": 0.999999999999912,
+    "load_max": 1.0000000000001164,
+    "sum_x": 50.00000000000005,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": -3.090981441787331e-12,
+      "max": 3.0705424872195407e-13
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0000000000000422
+    }
+   },
+   "cover+spread+perp+card=50+x0": {
+    "status": 0,
+    "obj": 50.0,
+    "nnz": 218,
+    "load_min": 0.9999999999997635,
+    "load_max": 1.0000000000002562,
+    "sum_x": 50.00000000000001,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    }
+   },
+   "cover+spread+perp+x0+card<=53": {
+    "status": 0,
+    "obj": 50.0,
+    "nnz": 218,
+    "load_min": 0.9999999999995884,
+    "load_max": 1.0000000000002935,
+    "sum_x": 50.0,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "card_le": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    },
+    "k_reading": "sum x <= k (article code)"
+   },
+   "cover+spread+perp+x0+card=53": {
+    "status": 0,
+    "obj": 53.0,
+    "nnz": 221,
+    "load_min": 0.9999999999998793,
+    "load_max": 2.3485023177645346,
+    "sum_x": 52.99999999999999,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    },
+    "k_reading": "sum x = k (exact)",
+    "load_avg_forced": 1.06,
+    "all_loads_equal_1_possible": false
+   },
+   "cover+spread+perp+card=53": {
+    "status": 0,
+    "obj": 52.999999999999986,
+    "nnz": 217,
+    "load_min": 0.9999999999993683,
+    "load_max": 2.3900000731250577,
+    "sum_x": 52.99999999999997,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0
+    }
+   },
+   "cover+spread+perp+x0+card<=54": {
+    "status": 0,
+    "obj": 50.0,
+    "nnz": 218,
+    "load_min": 0.9999999999995884,
+    "load_max": 1.0000000000002935,
+    "sum_x": 50.0,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "card_le": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    },
+    "k_reading": "sum x <= k (article code)"
+   },
+   "cover+spread+perp+x0+card=54": {
+    "status": 0,
+    "obj": 53.999999999999986,
+    "nnz": 213,
+    "load_min": 0.9999999999999503,
+    "load_max": 2.2705287870700297,
+    "sum_x": 53.99999999999997,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    },
+    "k_reading": "sum x = k (exact)",
+    "load_avg_forced": 1.08,
+    "all_loads_equal_1_possible": false
+   },
+   "cover+spread+perp+card=54": {
+    "status": 0,
+    "obj": 54.000000000000064,
+    "nnz": 221,
+    "load_min": 0.9999999999994569,
+    "load_max": 3.3026913949974444,
+    "sum_x": 54.00000000000005,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": -2.8020862438000843e-14,
+      "max": 4.056717644899376e-13
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 0.9999999999999919
+    }
+   },
+   "cover+spread+perp+x0+card<=55": {
+    "status": 0,
+    "obj": 50.0,
+    "nnz": 218,
+    "load_min": 0.9999999999995884,
+    "load_max": 1.0000000000002935,
+    "sum_x": 50.0,
+    "elab": [
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 1.0,
+      "max": 1.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "card_le": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "x0": 1.0
+    },
+    "k_reading": "sum x <= k (article code)"
+   },
+   "cover+spread+perp+x0+card=55": {
+    "status": 0,
+    "obj": 54.99999999999998,
+    "nnz": 218,
+    "load_min": 0.9999999999999631,
+    "load_max": 2.60796839997152,
+    "sum_x": 54.999999999999986,
+    "elab": [
+     "card_eq",
+     "x0"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0,
+     "x0": -0.0
+    },
+    "k_reading": "sum x = k (exact)",
+    "load_avg_forced": 1.1,
+    "all_loads_equal_1_possible": false
+   },
+   "cover+spread+perp+card=55": {
+    "status": 0,
+    "obj": 54.999999999999936,
+    "nnz": 216,
+    "load_min": 0.9999999999998965,
+    "load_max": 2.176453199123413,
+    "sum_x": 54.999999999999936,
+    "elab": [
+     "card_eq"
+    ],
+    "dual_mass": {
+     "cover": {
+      "sum": -7.145696901784685e-12,
+      "max": 1.0876316659160217e-12
+     },
+     "spread": {
+      "sum": 0.0,
+      "max": 0.0
+     },
+     "perp": {
+      "sum": 0.0,
+      "max": 0.0
+     }
+    },
+    "dual_eq": {
+     "card_eq": 1.0000000000001217
+    }
+   }
+  },
+  "certificate": {
+   "y_L": "1/8 on all 400 cover rows",
+   "max_p sum_{L ni p} y_L": 1.0,
+   "dual_feasible": true,
+   "dual_objective": 50.0,
+   "cover_bound": 50.0,
+   "is_optimal_value": true,
+   "zero_duals_on": [
+    "spread",
+    "perp",
+    "x0=1",
+    "cardinality"
+   ]
+  },
+  "row_identities": {
+   "perp_row_equals_sum_of_cover_rows": true,
+   "excess_row_equals_(q+1)*ones": true,
+   "excess_row_scalar": 8.0,
+   "excess_rhs_constant": 400.0,
+   "excess_identity": "sum_L(|C cap L|-1) = 8*|C| - 400"
+  },
+  "spread_row_cone": {
+   "lines_with_cone_certificate": "400/400",
+   "all_sum_lambda_equal_q^2": true,
+   "sum_lambda_values": [
+    49.0
+   ],
+   "integral_solutions": 0
+  },
+  "spread_found": true,
+  "spread_classes": 50,
+  "spread_class_sizes": [
+   8
+  ],
+  "spread_covers_all_points": true,
+  "spreadclass_rows_already_in_cover": true,
+  "max_load_line0_card=53_spreadFalse": 4.0000000000003535,
+  "max_load_line0_card=53_spreadTrue": 3.999999999999981
+ }
+}

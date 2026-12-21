@@ -1,0 +1,42 @@
+# w134 Window Theorem machine verification
+# (1) attribution window checks over the four w133 harness outputs (k=4..89)
+#   d34: blocks {3} conflicts {5} slack {17} depth2=3 v2f=1
+#   d44: blocks {3,5,23} conflicts {89} slack {11} depth2=4 v2f=2
+#   d82: blocks {3,83} conflicts {5} slack {41} depth2=3 v2f=1
+#   d88: blocks {3,5,23,89} conflicts {17} slack {11} depth2=5 v2f=3
+#   per-k rows scanned: 688; attribution checks: 1352; violations: 0
+#
+# (2) growth-row decomposition checks (only-f growth rows must lie in the b-unique window union)
+#   pair (44,88): b-unique windows {16,32,89} divisors {17} flagdiff p% 8=1 & p% 16!=1
+#     k<=89: growth rows 21, all in union: true
+#     k<=91: growth rows 23, all in union: true
+#     k<=107: growth rows 27, all in union: true
+#   pair (34,82): b-unique windows {83,1681} divisors {}
+#     k<=89: growth rows 3, all in union: true
+#     k<=91: growth rows 3, all in union: true
+#     k<=107: growth rows 3, all in union: true
+#   pair (42,84): b-unique windows {5,8,13,16,29} divisors {} flagdiff p% 4=1 & p% 8!=1
+#     k<=89: growth rows 75, all in union: true
+#     k<=91: growth rows 77, all in union: true
+#     k<=107: growth rows 90, all in union: true
+#   pair (30,90): b-unique windows {19,27} divisors {37}
+#     k<=89: growth rows 23, all in union: true
+#     k<=91: growth rows 23, all in union: true
+#     k<=107: growth rows 26, all in union: true
+#   growth rows checked: 394; violations (rows outside the union): 0
+#
+# (3) pre-registered predictions on the k<=107 run (registered from k<=91 data before the run)
+#   [PASS] only-88 grows at k=96 (tw2 16-window)
+#   [PASS] only-88 grows at k=97 (tw2 16-window)
+#   [PASS] only-88 grows at k=98 (tw2 16-window)
+#   [PASS] only-88 grows at k=102 (C17: 17|102)
+#   [PASS] only-90 grows at k=95 (b19 window)
+#   [PASS] only-44 stays 0 through k<=107
+#   [PASS] only-44 = 0 (no only-f44 line, k<=107)
+#   [PASS] only-34 = 0 (no only-f34 line, k<=107)
+#   [PASS] only-42 = 0 (no only-f42 line, k<=107)
+#   [PASS] only-30 = 0 (no only-f30 line, k<=107)
+#   [PASS] only-82 stays 48 with rows {83,84,85} only
+#   predictions: 11/11 PASS
+#
+# SUMMARY: attribution violations 0 / growth-row violations 0 / predictions 11/11

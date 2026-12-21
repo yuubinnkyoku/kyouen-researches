@@ -1,0 +1,9 @@
+# K2718 COND-MIGRATION kit manifest (fast lane s11 0830z task 10)
+# sha256 of hand-authored files (computed with sha256sum before publication).
+f8bbd436964d7898cf4f0340df9689bbed7d9ea7e0c8f9f8e144d25a285b48f0  condmig.js
+b018bdd1acdd42d7a95d46caed3e4c3e502abc576ef0d4c85cb6cf596e12faa1  README.md
+94af108daa6bda59ed09624f6718d8d44e831958757f924b524181b376585ea9  outputs/determinism.txt
+# outputs/condmig.json is a generated file (published from the hash-gated
+# in-sandbox run; regenerate with `node condmig.js` and byte-compare).
+# Its compact-form determinism hash 6572c6497574a92f is recorded in
+# outputs/determinism.txt (FNV-1a dual-lane, not cryptographic).

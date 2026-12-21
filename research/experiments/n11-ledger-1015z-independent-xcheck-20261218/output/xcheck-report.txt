@@ -1,0 +1,19 @@
+PASS X0 published-file pin ledger-measured-rows.csv :: got 47ae3ad9039f1105ef46ce4bca6f8393ea16f9d197bda5da5916c735a5b0f7ee want 47ae3ad9039f1105ef46ce4bca6f8393ea16f9d197bda5da5916c735a5b0f7ee
+PASS X0 published-file pin class-health-refresh.csv :: got b006b19672f3533fd4604a2ec88a890c5499e3cb88418b4a9c8ebf121e81345a want b006b19672f3533fd4604a2ec88a890c5499e3cb88418b4a9c8ebf121e81345a
+PASS X0 published-file pin per-root-refresh.csv :: got 3293c539178b808eb36f86da54f8975fec6069dab34d1da179fc7ca941ea1c6e want 3293c539178b808eb36f86da54f8975fec6069dab34d1da179fc7ca941ea1c6e
+PASS X1 source sha256 vs kit MANIFEST :: 69 sources, bad=[]
+PASS X2 row set equality :: pub=3224 mine=3224 only_pub=[] only_mine=[]
+PASS X3 per-row field equality (15 fields x 3,224) :: 0 mismatches; first: []
+PASS X4a verdict counts :: WIN 698 LOSS 2526 INDET 0
+PASS X4b distinct keys :: 3015
+PASS X4c dup groups :: 203
+PASS X4d dup groups decisive-agree :: 203
+PASS X4e key conflicts :: 0
+PASS X4f two_impl rows
+PASS X4g hi0 keys
+PASS X4h INDET row list :: 0 rows
+PASS X5 class-health re-derivation (789 classes x 10 fields) :: 0 mismatches; first: []
+PASS X6 per-root rollup (19 roots x 8 fields) :: 0 mismatches
+
+TOTAL PASS: 16 PASS / 0 FAIL
+rows=3224 sources=69 keys=3015 WIN=698 LOSS=2526 INDET=0 dup_groups=203

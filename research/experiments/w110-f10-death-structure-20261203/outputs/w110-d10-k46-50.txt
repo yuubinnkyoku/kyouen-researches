@@ -1,0 +1,65 @@
+# w110 Theorem D10: dead10 <=> flag10 (p ≡ 3 (mod 4)) ∨ killer10 ∨ collision{5};
+# pattern form: flag10 ∨ tw2(A4/A8, depth 3) ∨ tw3(A3) ∨ tw11(A11) ∨ tw5(A5∧B5∧5|k) ∨ tw5s(pin-aware 5-slack);
+# naive bit form replaces tw5s by A_d/B_d off for 25|d — predicted to fail on the 5-slack term only (first even-f failure).
+# monotonicity dead2=>dead10 ∧ dead5=>dead10 (tenth ⊆ QR ∩ fifth); B10 rules verified brute-force per (cylinder, prime).
+
+k=46 npgl M=45540 patterns=72 dead10=64 (flag=24 killer:2sl=16,3blk=16,11blk=8,5slA=0,B=0,coll5=0) collapse-check=64
+k=46 gsplit M=91080 patterns=108 dead10=100 (flag=60 killer:2sl=16,3blk=16,11blk=8,5slA=0,B=0,coll5=0) collapse-check=100
+k=47 npgl M=97290 patterns=36 dead10=20 (flag=12 killer:2sl=0,3blk=8,11blk=0,5slA=0,B=0,coll5=0) collapse-check=20
+k=47 gsplit M=194580 patterns=72 dead10=56 (flag=24 killer:2sl=24,3blk=8,11blk=0,5slA=0,B=0,coll5=0) collapse-check=56
+k=48 npgl M=51888 patterns=48 dead10=40 (flag=36 killer:2sl=4,3blk=0,11blk=0,5slA=0,B=0,coll5=0) collapse-check=40
+k=48 gsplit M=103776 patterns=64 dead10=52 (flag=48 killer:2sl=4,3blk=0,11blk=0,5slA=0,B=0,coll5=0) collapse-check=52
+k=49 npgl M=110544 patterns=80 dead10=68 (flag=32 killer:2sl=12,3blk=24,11blk=0,5slA=0,B=0,coll5=0) collapse-check=68
+k=49 gsplit M=221088 patterns=100 dead10=82 (flag=40 killer:2sl=18,3blk=24,11blk=0,5slA=0,B=0,coll5=0) collapse-check=82
+k=50 npgl M=58800 patterns=120 dead10=108 (flag=0 killer:2sl=30,3blk=60,11blk=0,5slA=6,B=6,coll5=24) collapse-check=108
+k=50 gsplit M=117600 patterns=150 dead10=132 (flag=30 killer:2sl=15,3blk=60,11blk=0,5slA=9,B=9,coll5=30) collapse-check=132
+
+# NAIVE-FORM-VIOLATION k=50 npgl pat=111111111111110000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=111101110110010000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=110101010100002222 truth=false tw5sAn=true tw5sBn=false j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=111101111111010000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=110101011101002222 truth=false tw5sAn=true tw5sBn=false j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=110111010100002222 truth=false tw5sAn=true tw5sBn=false j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=111111110110010000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=110111011101002222 truth=false tw5sAn=true tw5sBn=false j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=111111111111010000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=110111010100102222 truth=false tw5sAn=true tw5sBn=false j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=111111110110110000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 npgl pat=110111011101102222 truth=false tw5sAn=true tw5sBn=false j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111111111111100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111001100100100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101000100000001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111011101100100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101010111010001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101100100000001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101010101000001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111101100100100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111011111110100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101110111010001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111111101100100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101110101000001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111111111110100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101100100001001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111101100101100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101110111011001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11111111101101100000 truth=false tw5sAn=false tw5sBn=true j5=2 eps5=1
+# NAIVE-FORM-VIOLATION k=50 gsplit pat=11101110101001001010 truth=false tw5sAn=true tw5sBn=true j5=2 eps5=-1
+# (naive-form violations listed above, cap 40)
+
+# realized patterns: 850 ; dead_10: 722 (forcing flag 306) ; alive_10: 128
+# D10 predicate (flag ∨ killer ∨ coll{5}) vs truth: 850 OK, 0 VIOLATIONS
+# D10 refined pattern form (flag ∨ tw2 ∨ tw3 ∨ tw11 ∨ tw5 ∨ tw5s pin-aware) vs truth: 850 OK, 0 VIOLATIONS
+# naive bit form (tw5s as A_d/B_d off for 25|d) vs truth: 820 OK, 30 VIOLATIONS  [first even-f failure, 5-slack term only]
+# refined tw => dead (W10): 678 OK, 0 VIOLATIONS
+# blocking rules (B10) vs brute force: 14708 OK, 0 VIOLATIONS
+# construction+verification non-forcing (succeeds <=> alive): 128 OK, 0 FAILURES ; dead via local failure: 48, via verification: 368
+# monotonicity dead2=>dead10: OK ; dead5=>dead10: OK
+# witnesses present: 722 OK, 0 VIOLATIONS ; killer structure: 401 OK, 0 FAIL ; A-type: 386, B-type: 15
+# killer sources: 2-slack 139, 3-block 216, 11-block 16, 5-slack 30, multi 0
+# B-type killers by k (K1588 corollary, first even f): k=50:15
+# A-type 5-slack-source killers by k: k=50:15
+# block primes need no p|k: 3-block deaths with 3∤k: 321 ; 11-block deaths with 11∤k: 90 ; 5-slack deaths with 5∤k: 0
+# collisions: 5 -> 54 deaths
+# naive false-positive classification: 5-unpinned(j5=0): 0 ; deep-5-pin(j5>=2): 30 ; eps5 mismatch A-side: 0 ; B-side: 0 ; other-prime unblocked: 0
+# transfer (f2,f5,f10 dead?): AAA:128 AAD:16 ADD:30 DAD:598 DDD:78
+# witness distribution: [3]:84 [2]:82 [2,3]:58 F:[2,3]:46 [3,5]:45 [5]:45 F:[2]:42 [2,3,5]:27 [2,5]:27 F:[3]:20 F:[3,7]:20 F:[7]:20 [2,11]:16 [11]:16 F:[47]:16 F:[2,7]:16 F:[2,3,7]:16 F:[2,11,23]:12 F:[2,23]:12 F:[2,3,5]:9 F:[2,5]:9 [3,11]:8 [2,3,11]:8 F:[11,23]:8 F:[23]:8 F:[2,11]:8 F:[3,47]:8 F:[2,47]:8 F:[2,3,23]:6 F:[2,3,11,23]:6 F:[3,11,23]:4 F:[3,23]:4 F:[2,3,11]:4 F:[2,3,47]:4

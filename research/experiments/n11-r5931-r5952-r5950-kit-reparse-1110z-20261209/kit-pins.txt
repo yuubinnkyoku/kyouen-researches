@@ -1,0 +1,59 @@
+# git blob SHA1 of each kit file as fetched from main at the publication commit
+# (2nd transport; get_file_contents download markers, recorded at fetch time 2026-12-09 ~10:5xZ)
+
+# r5931 kit (commit 89859915)
+5ae25bff2d0fe0025e2f758c365c8d127909f81f  r5931/MANIFEST-sha256
+4023822e9bc60c94c6c682598075b0866409f721  r5931/README.md
+1a26f41215c7cf9cd96b2858b618927620aa9c64  r5931/input/r5931.input.csv
+b25fbac7a64195e3b8dc4b749d6429f649e4881b  r5931/output/battery.log
+3f3fbd9fd26ed4bd34e5c219a38c90436191659d  r5931/output/r5931.third.A.60000000
+d2a6a3e04b246f4a8f4608b168bc6df5ef6c4cd1  r5931/output/r5931.third.A.60000000.err
+059df356cf7868a2816177cc94888f5c511a9cbe  r5931/output/r5931.third.B.60000000
+a30414ab74c9e265f40014df809edb3da87b5bd8  r5931/output/r5931.third.B.60000000.err
+81cc9c14ef2032e2a204ef5eafba88424b1b1432  r5931/output/verify-output-run2.txt
+81cc9c14ef2032e2a204ef5eafba88424b1b1432  r5931/output/verify-output.txt
+46c7cf6d81b052f46b8cf85858e830ee1dcdd374  r5931/scripts/third60m_r5931.sh
+75fe206adf8fba5a37b4154b43ffaeb7d1bfc385  r5931/scripts/third_impl.js
+1b016c981cf58c94c421fd75c74726db7b7b3ae0  r5931/session-log.md
+545c9174661eb8fe98c286d985709b104524eb66  r5931/verify-third60m-r5931.py
+
+# r5952 kit (commit 616fb772)
+7c3ac34688b00b52611af3b6ef331540a06282b7  r5952/MANIFEST-sha256
+2ae8cbc97398e0d0304980fb4434d14baffa0147  r5952/README.md
+67fb09a11d979ebd1bd31929f0a8d73fe1f0014a  r5952/input/r5952.input.csv
+bd163a4901dd3fb46a971b952052d08cc67b20ea  r5952/output/battery.log
+c9ef50435c8a5c3d34c842f9971467ef6ed6bc23  r5952/output/r5952.third.A.60000000
+8948585027179bd95354a0131e6e9e829de098c5  r5952/output/r5952.third.A.60000000.err
+9420d44e39750b173f744ac83ff5057052ebe7f2  r5952/output/r5952.third.B.60000000
+98fdd2a3f56826537dd1886ece7c3f2719d080de  r5952/output/r5952.third.B.60000000.err
+d3d3b76c69aa17f886706c1404e856f8a1a0f28e  r5952/output/verify-output-run2.txt
+d3d3b76c69aa17f886706c1404e856f8a1a0f28e  r5952/output/verify-output.txt
+e1c64681d2aca9b76307251e90ebd9544d24e220  r5952/scripts/third60m_r5952.sh
+75fe206adf8fba5a37b4154b43ffaeb7d1bfc385  r5952/scripts/third_impl.js
+41370aa0d82049ae0d8fc8bb772fa5ea5f637d67  r5952/session-log.md
+e2f93814ddc6ab0319405395008bf526e7b31f02  r5952/verify-third60m-r5952.py
+
+# r5950 kit (commit 216f91f6)
+49fbbb23ee7367f2f04349adc33e4499371a784e  r5950/MANIFEST-sha256
+8c188c223fb96e1b4f0b8f3c49073aa8da7ae9da  r5950/README.md
+1e6565e17d35ea1642438febe8baa26c1d2f8a95  r5950/input/k18.input.csv
+a7c783c5bd4c661e1c0f32acf60db0e7378ce0d5  r5950/input/r5950.input.csv
+a016bcf40b3e92955018d47291e5d1f444e24ef1  r5950/output/battery100m_r5950.log
+9766475a4185a151dc9d56d614ffb9aaea3bfd42  r5950/output/k18cal.gate.ok
+4417facb5261a2dfb8ecfd20c7b25c801999d1aa  r5950/output/k18cal.pp1.out
+1fc32334cb6b5115dd81a77a671b5c5437ad7295  r5950/output/k18cal.pp2.out
+d2c32b1dc7a41a9eb01527517e10ecbff4bbbd02  r5950/output/k18cal.third.txt
+e304019f3508f7bd659a7fd058ddcf9050f6c34f  r5950/output/r5950.100000000.pp1.out
+b061d083fb1c51e20f5afdb90486bd7814274368  r5950/output/r5950.100000000.pp2.out
+499934fe6835699a8c40aec7f47441f5fdb934ea  r5950/output/r5950.100000000.pp3.out
+3ea69e608ec48c01b78541a38c7780d471838cd4  r5950/output/r5950.100000000.pp4.out
+223761bd8cd10992c6adb0fc4188c9cb9265bca7  r5950/output/r5950.done
+772ccb9f1d250d2d48dab55e7e1e1d606075b95e  r5950/output/r5950.third.A.100000000
+f6b9c1202dc6367ed3d95dcb74e495da8a8401ef  r5950/output/r5950.third.B.100000000
+5d1949d1b1570ab5bc37fa4e0edfd463f4280840  r5950/output/r5950.third.done
+4e2e408f3771f2e65bcea63e58653825c07896fe  r5950/output/verify-output-run2.txt
+4e2e408f3771f2e65bcea63e58653825c07896fe  r5950/output/verify-output.txt
+fe95bac7b61ea6e72e286103fe1670a50e2ee441  r5950/scripts/battery100m_r5950.sh
+75fe206adf8fba5a37b4154b43ffaeb7d1bfc385  r5950/scripts/third_impl.js
+f0ff4540465bcd15010e8b56a99e5e4b82245134  r5950/session-log.md
+532cdb06ef1e3362b649aa0ac79ff3c33ba3d413  r5950/verify-r5950-100m.py

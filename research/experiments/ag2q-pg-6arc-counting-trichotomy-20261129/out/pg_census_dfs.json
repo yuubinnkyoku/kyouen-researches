@@ -1,0 +1,91 @@
+{
+ "all_pass": false,
+ "total": 4,
+ "failed": 1,
+ "checks": [
+  {
+   "check": "pg_dfs_q5",
+   "pass": true,
+   "detail": {
+    "q": 5,
+    "N": 31,
+    "caps": [
+     31,
+     465,
+     3875,
+     15500,
+     18600,
+     3100
+    ],
+    "complete6": 3100,
+    "incomplete6": 0,
+    "expected_caps6": 3100,
+    "expected_incomplete6": 0,
+    "wall_ms": 21
+   }
+  },
+  {
+   "check": "pg_dfs_q7",
+   "pass": true,
+   "detail": {
+    "q": 7,
+    "N": 57,
+    "caps": [
+     57,
+     1596,
+     26068,
+     234612,
+     938448,
+     1094856
+    ],
+    "complete6": 625632,
+    "incomplete6": 469224,
+    "expected_caps6": 1094856,
+    "expected_incomplete6": 469224,
+    "wall_ms": 260
+   }
+  },
+  {
+   "check": "pg_dfs_q8",
+   "pass": true,
+   "detail": {
+    "q": 8,
+    "N": 73,
+    "caps": [
+     73,
+     2628,
+     56064,
+     686784,
+     4120704,
+     8928192
+    ],
+    "complete6": 2060352,
+    "incomplete6": 6867840,
+    "expected_caps6": 8928192,
+    "expected_incomplete6": 6867840,
+    "wall_ms": 1661
+   }
+  },
+  {
+   "check": "pg_dfs_q9",
+   "pass": false,
+   "detail": {
+    "q": 9,
+    "N": 91,
+    "caps": [
+     91,
+     4095,
+     110565,
+     1769040,
+     14859936,
+     52009776
+    ],
+    "complete6": 707616,
+    "incomplete6": 51302160,
+    "expected_caps6": 52009776,
+    "expected_incomplete6": 12383280,
+    "wall_ms": 8091
+   }
+  }
+ ]
+}

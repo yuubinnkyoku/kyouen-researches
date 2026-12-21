@@ -1,0 +1,208 @@
+{
+ "scope": "complete cap minimum sizes in AG(2,q)/PG(2,q) for PRIME q only (GF(p)); ecc/C tools are prime-q only; lemma table valid for all prime powers",
+ "method": {
+  "lemma_exclusions": "K1410 Lemmas A/B2/C reimplemented from scratch (scripts/lemma_bounds.py); calibrated against published exact minima q=4:4,5:5,8:6,9:6,16:9 and q=32 first-admissible 10 (K1410)",
+  "exhaustive": "ecc (scripts/exhaustive_complete.c): enumerates all k-caps containing the fixed triangle F={(0,0),(1,0),(0,1)} and tests completeness; AGL(2,q) maps any triangle of any complete cap to F, so EXHAUSTED => no complete k-cap exists; deterministic (double-run byte-identical)",
+  "witness_sa": "scripts/witness_search.py seeded SA (index x*q+y), converted to y*q+x for the verifier (transpose is a linear automorphism, see PROOF)",
+  "witness_greedy": "scripts/greedy_cap.py seeded randomized greedy growth (terminals are complete caps by construction)",
+  "verifier": "scripts/verify_witness.py independent line-census + completeness + direction coverage checker"
+ },
+ "exact_minima_AG": {
+  "7": {
+   "min": 6,
+   "lower": "lemmas exclude k<=4 (A) and k=5 (C); ecc q7 k6 finds witnesses (k=6 complete caps exist)",
+   "witnesses": [
+    [
+     0,
+     1,
+     7,
+     8,
+     17,
+     18
+    ],
+    [
+     0,
+     1,
+     7,
+     8,
+     17,
+     23
+    ]
+   ],
+   "witness_source": "ecc q7 k6",
+   "verify": {
+    "cap": true,
+    "complete": true,
+    "sec": 15,
+    "tan": 18,
+    "ext": 23,
+    "dirs": 8
+   }
+  },
+  "11": {
+   "min": 7,
+   "lower": "lemmas exclude k<=5 (A); ecc q11 k6 EXHAUSTED (leaves=39216, complete=0, double-run deterministic) excludes k=6",
+   "witnesses_xy_converted": [
+    [
+     18,
+     34,
+     35,
+     48,
+     90,
+     117,
+     118
+    ],
+    [
+     23,
+     29,
+     56,
+     60,
+     95,
+     115,
+     120
+    ]
+   ],
+   "witness_source": "SA seeds 1 and 9 (x*q+y indices; converted for verifier)",
+   "verify": {
+    "cap": true,
+    "complete": true,
+    "sec": 21,
+    "tan": 42,
+    "ext": 69,
+    "dirs": 12
+   }
+  },
+  "13": {
+   "min": 8,
+   "lower": "lemmas exclude k<=6 (A k<=5, C k=6); ecc q13 k7 EXHAUSTED (leaves=1429940, complete=0, double-run deterministic) excludes k=7",
+   "witnesses_xy_converted": [
+    [
+     4,
+     110,
+     112,
+     117,
+     126,
+     152,
+     157,
+     160
+    ],
+    [
+     9,
+     16,
+     33,
+     59,
+     62,
+     96,
+     101,
+     138
+    ]
+   ],
+   "witness_source": "SA seeds 21 and 22",
+   "verify": [
+    {
+     "cap": true,
+     "complete": true,
+     "sec": 28,
+     "tan": 56,
+     "ext": 98,
+     "dirs": 14
+    },
+    {
+     "cap": true,
+     "complete": true,
+     "dirs": 13
+    }
+   ]
+  }
+ },
+ "exact_minima_PG": {
+  "7": {
+   "min": 6,
+   "argument": "k<=5 arcs have external lines (C(5,2)+5(9-5)=30<57) => reduce to AG caps <=5, excluded; witness covers all 8 directions => complete arc in PG(2,7)"
+  },
+  "11": {
+   "min": 7,
+   "argument": "k<=6 arcs have external lines (C(6,2)+6(13-6)=57<133) => AG 6-caps excluded by ecc; witness covers 12/12 directions"
+  },
+  "13": {
+   "min": 8,
+   "argument": "k<=7 arcs have external lines (C(7,2)+7(15-7)=77<183) => AG 7-caps excluded by ecc; witness A covers 14/14 directions"
+  }
+ },
+ "bounds_AG": {
+  "17": {
+   "lower": 8,
+   "lower_reason": "lemmas exclude k<=7 (A k<=6, C k=7)",
+   "upper": 10,
+   "upper_witness_yx": [
+    34,
+    80,
+    84,
+    100,
+    102,
+    106,
+    147,
+    166,
+    182,
+    215
+   ],
+   "upper_source": "greedy seed 201 (15 restarts, min terminal 10)",
+   "status": "OPEN: 8<=min<=10"
+  },
+  "19": {
+   "lower": 8,
+   "lower_reason": "lemmas exclude k<=7 (A k<=6, C k=7)",
+   "upper": 10,
+   "upper_witness_yx": [
+    59,
+    134,
+    138,
+    160,
+    168,
+    171,
+    175,
+    271,
+    297,
+    316
+   ],
+   "upper_source": "greedy seed 202",
+   "status": "OPEN: 8<=min<=10"
+  }
+ },
+ "lemma_table_first_admissible_k": {
+  "4": 4,
+  "5": 5,
+  "7": 6,
+  "8": 6,
+  "9": 6,
+  "11": 6,
+  "13": 7,
+  "16": 8,
+  "17": 8,
+  "19": 8,
+  "23": 9,
+  "25": 9,
+  "27": 9,
+  "29": 10,
+  "31": 10,
+  "32": 10,
+  "37": 10
+ },
+ "calibration_vs_published": {
+  "q4_min4": "first-admissible 4 = published min 4",
+  "q5_min5": "first-admissible 5 = published min 5",
+  "q8": "first-admissible 6; published min 6 (ecc NOT valid for q=8: q must be prime)",
+  "q9": "first-admissible 6; published min 6 (ecc NOT valid for q=9)",
+  "q16": "first-admissible 8; published min 9 (k=8 needs bb16-style B&B, K1410)",
+  "q32": "first-admissible 10; published 10<=min<=15 (K1410)"
+ },
+ "next_tasks": [
+  "ecc-style exhaustive with must-join pruning for q17 k=8 (running, unfinished at publication time) and k=9; q19 k=8/k=9; then q23+",
+  "extend ecc to prime powers q=8,9,16,25,27,32 with proper GF(q^e) arithmetic"
+ ],
+ "bugs_found_and_fixed": [
+  "ecc v1 leaf coverage used transposed indices x*q+y vs y*q+x (detected: q5 k5 witness failed independent verification; fixed; all runs redone)",
+  "collinearity tests used integer cross==0 instead of mod-q (detected: ncand=100 != 91 for q=11; fixed)",
+  "SA v2 initial attacked-counter double-counted each pair (detected: claimed q17 k9 witness failed verification with 13 unattacked; fixed; SA v1 (witness_search.py) was already single-count and correct)"
+ ]
+}

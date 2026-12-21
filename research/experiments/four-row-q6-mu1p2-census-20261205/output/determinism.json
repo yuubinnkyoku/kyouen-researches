@@ -1,0 +1,10 @@
+{
+ "claim": "all census dumps in this experiment are byte-identical across reruns on this host, and across a full sandbox reset (the m=12 and m=10 lists were regenerated after the reset with identical md5); the published m=10 s17 / m=11 s18 lists regenerate byte-identical to the mu+1 experiment's published concat md5s",
+ "m12_s18": { "file": "census_m12_s18.jsonl", "lines": 12328, "md5": "838ffa719977005ad1e79cba771ecb77", "reruns_byte_identical": 2, "cross_reset_identical": true },
+ "m10_s18": { "file": "census_m10_s18.jsonl", "lines": 737814, "md5": "a4a88050b2ee8b4747f313dcf0bb3997", "reruns_byte_identical": 2, "cross_reset_identical": true, "published": "md5+sample only (89.8 MB)" },
+ "m11_s19": { "file": "census_m11_s19.jsonl (concat of per-perm dumps p0..p3)", "lines": 3636670, "md5": "e52494bc7e811f1b0fe9639122f9d805", "per_perm_rerun_byte_identical": "p0 verified post-reset; p0..p3 verified pre-reset", "published": "md5+sample only (~400 MB)" },
+ "calibration_regens": {
+   "m10_s17": { "md5": "9035a50ddd08746d4aeab88df9586a44", "matches_published_mu_plus_one_experiment": true },
+   "m11_s18": { "md5": "f33f90175dd55b7c8404a8a5d8eb79bf", "matches_published_mu_plus_one_experiment": true }
+ }
+}

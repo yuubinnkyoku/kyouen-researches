@@ -1,0 +1,13 @@
+# v5 sound-engine calibration against PUBLISHED colfull4/colprof4 node counts
+# (n<=64 boards: v5 word assignment is identical to v4, so node counts MUST
+# match exactly; any deviation would mean a v5 implementation error).
+# Run 2026-12-12 08:5x-09:0xZ, container node v22.23.5.
+colfull5 (4,9)  T=12: SAT    nodes=1266    [published colfull4: SAT    nodes=1266]    MATCH
+colfull5 (5,11) T=15: UNSAT  nodes=218022  [published colfull4: UNSAT  nodes=218022]  MATCH
+colfull5 (5,12) T=15: SAT    nodes=3501    [published colfull4: SAT    nodes=3501]    MATCH
+colprof5 (5,11) T=15: UNSAT  nodes=218022  [published colprof4: UNSAT  nodes=218022]  MATCH
+colprof5 (7,7)  T=15: UNSAT  nodes=686004  [published colprof4: UNSAT  nodes=686004]  MATCH
+# positive controls on n>64 boards (the aliasing regime): the sound engine
+# must find the known SAT witnesses that the unsound engine also found.
+colprof5 (6,11) T=16: SAT nodes=19843  witnessVerified=true  [published: SAT nodes=16661, verified]
+colfull5 (6,14) T=18: SAT nodes=87397  witnessVerified=true  [published: SAT nodes=611716, verified]

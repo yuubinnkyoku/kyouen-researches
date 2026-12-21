@@ -1,0 +1,187 @@
+
+> orchestrator · muse-ember-1.1-free
+Refereeing C1–C4, the doily count, and literature claims — verifying definitions and known examples before verdicts.
+◈ Web Search via Parallel ""flag closure" simplicial complex clique complex subcomplex" 
+◈ Web Search via Parallel "generalized quadrangle trapped pair maximum cap ovoid pair not extendable" 
+◈ Web Search via Parallel "maximum caps generalized quadrangles ovoids Helly family flag complex" 
+◈ Web Search via Parallel "doily GQ(2,2) 15 points duads synthemes maximal caps triangles" 
+> orchestrator · muse-ember-1.1-free
+◈ Web Search via Parallel ""flag complex" "independence complex" maximum independent sets generated" 
+◈ Web Search via Parallel "pairwise contained maximum cap generalized quadrangle noncollinear pair ovoid extendable" 
+◈ Web Search via Parallel ""Helly" "maximum caps" generalized quadrangle" 
+◈ Web Search via Parallel ""2-Helly" ovoid generalized quadrangle" 
+> orchestrator · muse-ember-1.1-free
+◈ Web Search via Parallel ""pure independence complex" well-covered graph maximal independent sets" 
+◈ Web Search via Parallel ""well-covered graph" maximal independent sets same cardinality Plummer definition" 
+◈ Web Search via Parallel "nonclassical generalized quadrangle GQ(2,4) Payne elation points orbits ovoids maximum caps" 
+> orchestrator · muse-ember-1.1-free
+◈ Web Search via Parallel "generalized quadrangle order (3,5) exists" 
+◈ Web Search via Parallel "flock generalized quadrangle order (9,3) ovoid maximum partial ovoid special point" 
+◈ Web Search via Parallel "smallest nonclassical generalized quadrangle order examples point orbits automorphism not transitive pairs" 
+> orchestrator · muse-ember-1.1-free
+C1–C3 look graph-theoretic; C4 is the delicate one. I'll test small graphs for a trapped-pair counterexample to the unconditional form.
+$ python3 - << 'PY'
+import itertools
+
+def analyze(n, edgesH):
+    # H noncollinearity graph
+    adj=[set() for _ in range(n)]
+    for u,v in edgesH:
+        adj[u].add(v); adj[v].add(u)
+    # all cliques maximal in H by brute subsets descending
+    cliques=[]
+    for r in range(n,0,-1):
+        for S in itertools.combinations(range(n),r):
+            s=set(S)
+            if all(v in adj[u] for u,v in itertools.combinations(S,2)):
+                if not any(s < set(c) for c in cliques):
+                    cliques.append(S)
+    alpha=max(len(c) for c in cliques)
+    maxcaps=[c for c in cliques if len(c)==alpha]
+    # skelM edges union maxcaps
+    eM=set()
+    verts=set()
+    for c in maxcaps:
+        verts.update(c)
+        for u,v in itertools.combinations(c,2): eM.add((u,v))
+    # cliques of skelM: subsets verts pairwise edge in eM (or singleton)
+    def inM(S):
+        s=set(S); return any(s<=set(c) for c in maxcaps)
+    flag=True; bad=None
+    for r in range(1,len(verts)+1):
+        for S in itertools.combinations(sorted(verts),r):
+            if all(tuple(sorted(p)) in eM for p in itertools.combinations(S,2)):
+                if not inM(S): flag=False; bad=S; break
+        if not flag: break
+    maximal_nonmax=[c for c in cliques if len(c)<alpha]
+    # trapped edges H not in any maxcap
+    trapped=[e for e in edgesH if not any(set(e)<=set(c) for c in maxcaps)]
+    return alpha, maxcaps, maximal_nonmax, trapped, flag, bad, [len(adj[i]) for i in range(n)]
+
+def circulant(n, jumps):
+    e=set()
+    for i in range(n):
+        for j in jumps:
+            u=i; v=(i+j)%n
+            if u!=v: e.add(tuple(sorted((u,v))))
+    return sorted(e)
+
+found=0
+for n in range(5,17):
+    # all circulant jump subsets up to n//2 brute maybe 2^8
+    jumps_all=list(range(1,(n//2)+1))
+    for mask in range(1<<len(jumps_all)):
+        jumps=[jumps_all[i] for i in range(len(jumps_all)) if mask>>i &1]
+        if not jumps: continue
+        edges=circulant(n,jumps)
+        # regular by construction (except n even jump n/2)
+        alpha,maxcaps,nonmax,trapped,flag,bad,deg=analyze(n,edges)
+        if flag and nonmax:
+            print("FOUND circulant",n,jumps,"alpha",alpha,"maxcaps",len(maxcaps),"nonmax",nonmax[:5],"trapped",trapped[:5],"deg",deg)
+            found+=1
+            raise SystemExit
+print("none",found)
+PY
+ParserError: 
+Line |
+   1 |  python3 - << 'PY'
+     |             ~
+     | リダイレクト演算子の後にファイル指定がありません。
+> orchestrator · muse-ember-1.1-free
+← Write C:/Users/yuubi/AppData/Local/Temp/opencode/search_counter.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/search_counter.py
+> orchestrator · muse-ember-1.1-free
+$ python C:\Users\yuubi\AppData\Local\Temp\opencode\search_counter.py
+FOUND circulant 6 [2, 3] alpha 3 maxcaps [(0, 2, 4), (1, 3, 5)] nonmax [(0, 3), (1, 4), (2, 5)] trapped [(0, 3), (1, 4), (2, 5)] deg [3, 3, 3, 3, 3, 3]
+> orchestrator · muse-ember-1.1-free
+◈ Web Search via Parallel ""Helly number" ovoids generalized quadrangle intersections" 
+◈ Web Search via Parallel ""2-Helly" family subsets pairwise contained" 
+◈ Web Search via Parallel ""pairwise" "some ovoid" generalized quadrangle points" 
+> orchestrator · muse-ember-1.1-free
+◈ Web Search via Parallel ""flock GQ" ovoid contains infinity point (infty) ovoids" 
+◈ Web Search via Parallel "flock generalized quadrangle all ovoids fan ovoid partition points" 
+◈ Web Search via Parallel "Q(F) flock generalized quadrangle points infinity coordinates ovoid construction" 
+> orchestrator · muse-ember-1.1-free
+## Verdicts
+
+- **C1: correct.**
+- **C2: correct under the stated point-cover assumption.** The first equivalence actually needs no such assumption.
+- **C3: correct.**
+- **C4: correct under the skeleton hypothesis. The implication “$M$ flag $\Rightarrow$ every maximal cap maximum” is false without that hypothesis.**
+
+### C1
+
+Edges of $M$ are precisely pairs contained in a maximum cap, hence non-collinear pairs. Thus a clique in $\mathrm{skel}_1(M)$ is pairwise non-collinear, i.e. a cap. Singletons are also caps. Hence
+\[
+F=\mathrm{clique}(\mathrm{skel}_1(M))\subseteq \Delta.
+\]
+Every face of $M$ is a clique in its own $1$-skeleton, so $M\subseteq F$. By construction $F$ is a flag complex. Correct, with no GQ axiom beyond the pairwise definition of a cap being used.
+
+### C2
+
+$\Delta$ itself is flag: a set is a cap iff every pair in it is non-collinear. Hence
+\[
+\Delta=\mathrm{clique}(\mathrm{skel}_1(\Delta)).
+\]
+Therefore $\mathrm{skel}_1(M)=\mathrm{skel}_1(\Delta)$ implies $F=\Delta$ by applying $\mathrm{clique}(-)$. Conversely, applying $\mathrm{skel}_1$ to $F=\Delta$ gives the same equality, since $\mathrm{skel}_1(\mathrm{clique}(G))=G$. So the first equivalence is unconditional.
+
+The point-cover assumption gives $V(M)=V(\Delta)=P$. Under that identification, edges of $\mathrm{skel}_1(\Delta)$ are exactly non-collinear pairs, while edges of $\mathrm{skel}_1(M)$ are exactly pairs lying in some maximum cap. Equality is therefore exactly “no $2$-cap is trapped,” by definition. Correct.
+
+Minor point: without the point-cover assumption, the middle equivalence needs care about isolated vertices: a point in no maximum cap is a trapped $1$-cap even if the pair condition is vacuous.
+
+### C3
+
+Maximal cliques of $\mathrm{skel}_1(\Delta)$ are inclusion-maximal pairwise non-collinear sets, i.e. maximal caps. Transporting along $\mathrm{skel}_1(M)=\mathrm{skel}_1(\Delta)$ gives C3 exactly. Correct.
+
+### C4
+
+Assume $\mathrm{skel}_1(M)=\mathrm{skel}_1(\Delta)$. By C2, $F=\Delta$. Hence
+\[
+M\text{ flag}\iff M=F\iff M=\Delta.
+\]
+The maximal faces of $M$ are exactly $\mathrm{MAX}$: distinct members of $\mathrm{MAX}$ have the same size $\alpha$, so none contains another. The maximal faces of $\Delta$ are the maximal caps. Thus $M=\Delta$ iff every maximal cap lies in $\mathrm{MAX}$, i.e. iff every maximal cap is maximum. So C4 is correct under the hypothesis.
+
+Without the hypothesis the two directions split:
+
+- “Every maximal cap is maximum” $\Rightarrow$ “$M$ flag” is always true: then all maximal caps are in $\mathrm{MAX}$, so $\Delta$ is generated by them, $M=\Delta$, and $\Delta$ is flag.
+- “$M$ flag” $\Rightarrow$ “every maximal cap is maximum” fails for general point graphs.
+
+Counterexample for the dropped-hypothesis implication: take collinearity graph $C_6$ on $\mathbf Z_6$. Caps are independent sets. Here $\alpha=3$, and the maximum caps are the even and odd triples. Hence $M$ is two disjoint $2$-simplices, which is flag. But $\{0,3\},\{1,4\},\{2,5\}$ are maximal caps of size $2$: e.g. every other vertex is adjacent in $C_6$ to $0$ or to $3$. The pair $\{0,3\}$ is a trapped $2$-cap. So $M$ is flag while not every maximal cap is maximum.
+
+Scope note: this $C_6$ example is a point-graph/cap-complex counterexample showing the skeleton hypothesis is essential for the argument. It is not a thick GQ point graph; I do not know a verified thick-GQ realisation of the dropped-hypothesis failure.
+
+## The doily row
+
+Yes, it is forced by the duad model. Identify points with the $\binom62=15$ edges of $K_6$ on letters $\{1,\dots,6\}$; lines are perfect matchings. Two points are collinear iff the corresponding edges are disjoint; non-collinear iff they share a letter. So caps are pairwise intersecting families of $2$-subsets.
+
+Such a family is either a star (all members share a letter) or a triangle $\{ab,ac,bc\}$ on a $3$-subset $\{a,b,c\}$. Hence:
+
+- Collinear pairs: $15$ lines $\times \binom32=45$. Total pairs $105$, so non-collinear pairs $=60=f_1$.
+- $3$-caps: star triples $6\binom53=60$, plus triangle triples $\binom63=20$. Total $80=f_2$.
+- $4$-caps: only star type, $6\binom54=30=f_3$.
+- $5$-caps: the six full stars, $f_4=6$.
+
+Total $15+60+80+30+6=191$.
+
+The $20$ defect objects are precisely
+\[
+\{\,ab,ac,bc\,\}\qquad\text{for each } \{a,b,c\}\subseteq\{1,\dots,6\},
+\]
+the three edges of a $K_6$-triangle on a $3$-subset of letters. They are maximal: any duad meeting all of $ab,ac,bc$ must lie inside $\{a,b,c\}$, and those three are already present. They lie in no star maximum cap: the star centred at $a$ misses $bc$, etc. So the row is completely consistent: $60$ star triples lie in the six maximum stars, and the remaining $20$ triples are maximal non-maximum caps.
+
+## Literature
+
+I do not know a published theorem in exactly this form for generalised quadrangles, either for standard $2$-Helly families of ovoids/maximum caps or for the pairwise-containment property encoding flagness of $M$.
+
+Two terminological cautions:
+
+1. The flag closure $K\mapsto \mathrm{clique}(\mathrm{skel}_1(K))$ is standard elementary Galois-insertion material for clique/flag complexes; no GQ-specific result is needed.
+2. The right-hand side of C4 is the statement that the collinearity graph is **well-covered** in Plummer’s 1970 terminology: every maximal independent set is maximum, equivalently the independence complex $\Delta$ is pure. That literature studies maximal versus maximum independent sets; it does not by itself give C4 without the skeleton hypothesis.
+
+Also, standard Helly for the family $\mathrm{MAX}$ — pairwise intersecting maximum caps have a common point — is a different property. In the doily, the stars centred at $a,b,c$ pairwise intersect in $ab,ac,bc$ but have empty triple intersection, despite $\mathrm{skel}_1(M)=\mathrm{skel}_1(\Delta)$.
+
+## Other remarks
+
+- In C4 the hypothesis is not cosmetic: it is exactly what forces $F=\Delta$. With trapped pairs, $M$ can be flag while $F\subsetneq\Delta$.
+- The board statement “maximal cliques of $\mathrm{skel}_1(M)$ not faces of $M$ are exactly maximal non-maximum caps” follows from C3: a maximal cap lying in $M$ would lie in a maximum cap and hence equal it.
+- “Maximum cap” should not be conflated with “ovoid” unless $\alpha=st+1$. On $GQ(2,4)$, $\alpha=6<9$, and on $W(3,3)$, $\alpha=7<10$; there “maximum cap” means maximum partial ovoid, not an ovoid in the strict $st+1$ sense.

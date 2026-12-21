@@ -1,0 +1,2342 @@
+{
+ "boards": {
+  "GQ(2,4)": {
+   "b": 45,
+   "measured_nullity": 6,
+   "name": "GQ(2,4)",
+   "p_ranks": {
+    "2": 21,
+    "3": 21,
+    "5": 21,
+    "7": 21,
+    "11": 21,
+    "13": 21,
+    "17": 21,
+    "19": 21,
+    "23": 21,
+    "29": 21,
+    "31": 21,
+    "37": 21,
+    "41": 21,
+    "43": 21,
+    "47": 21,
+    "53": 21,
+    "59": 21,
+    "61": 21
+   },
+   "point_gram_ok": null,
+   "predicted_b": 45,
+   "predicted_nullity": 6,
+   "predicted_v": 27,
+   "rank_expected": 21,
+   "rank_q": 21,
+   "s": 2,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 21,
+    "torsion_free": true
+   },
+   "srg_ok": null,
+   "t": 4,
+   "v": 27
+  },
+  "H(3,4)": {
+   "b": 27,
+   "measured_nullity": 24,
+   "name": "H(3,4)",
+   "p_ranks": {
+    "2": 21,
+    "3": 21,
+    "5": 21,
+    "7": 21,
+    "11": 21,
+    "13": 21,
+    "17": 21,
+    "19": 21,
+    "23": 21,
+    "29": 21,
+    "31": 21,
+    "37": 21,
+    "41": 21,
+    "43": 21,
+    "47": 21,
+    "53": 21,
+    "59": 21,
+    "61": 21
+   },
+   "point_gram_ok": null,
+   "predicted_b": 27,
+   "predicted_nullity": 24,
+   "predicted_v": 45,
+   "rank_expected": 21,
+   "rank_q": 21,
+   "s": 4,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 21,
+    "torsion_free": true
+   },
+   "srg_ok": null,
+   "t": 2,
+   "v": 45
+  },
+  "W(3,3)": {
+   "b": 40,
+   "measured_nullity": 15,
+   "name": "W(3,3)",
+   "p_ranks": {
+    "2": 25,
+    "3": 25,
+    "5": 25,
+    "7": 25,
+    "11": 25,
+    "13": 25,
+    "17": 25,
+    "19": 25,
+    "23": 25,
+    "29": 25,
+    "31": 25,
+    "37": 25,
+    "41": 25,
+    "43": 25,
+    "47": 25,
+    "53": 25,
+    "59": 25,
+    "61": 25
+   },
+   "point_gram_ok": null,
+   "predicted_b": 40,
+   "predicted_nullity": 15,
+   "predicted_v": 40,
+   "rank_expected": 25,
+   "rank_q": 25,
+   "s": 3,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 25,
+    "torsion_free": true
+   },
+   "srg_ok": null,
+   "t": 3,
+   "v": 40
+  },
+  "doily": {
+   "b": 15,
+   "measured_nullity": 5,
+   "name": "doily",
+   "p_ranks": {
+    "2": 10,
+    "3": 10,
+    "5": 10,
+    "7": 10,
+    "11": 10,
+    "13": 10,
+    "17": 10,
+    "19": 10,
+    "23": 10,
+    "29": 10,
+    "31": 10,
+    "37": 10,
+    "41": 10,
+    "43": 10,
+    "47": 10,
+    "53": 10,
+    "59": 10,
+    "61": 10
+   },
+   "point_gram_ok": null,
+   "predicted_b": 15,
+   "predicted_nullity": 5,
+   "predicted_v": 15,
+   "rank_expected": 10,
+   "rank_q": 10,
+   "s": 2,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 10,
+    "torsion_free": true
+   },
+   "srg_ok": null,
+   "t": 2,
+   "v": 15
+  }
+ },
+ "controls": {
+  "AG(2,2)": {
+   "b": 6,
+   "det": null,
+   "det_matches": null,
+   "name": "AG(2,2)",
+   "p_ranks": {
+    "2": 3,
+    "3": 4,
+    "5": 4,
+    "7": 4,
+    "11": 4,
+    "13": 4,
+    "17": 4,
+    "19": 4,
+    "23": 4,
+    "29": 4,
+    "31": 4,
+    "37": 4,
+    "41": 4,
+    "43": 4,
+    "47": 4,
+    "53": 4,
+    "59": 4,
+    "61": 4
+   },
+   "rank_expected": 4,
+   "rank_q": 4,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "nontrivial": [
+     2
+    ],
+    "rank": 4,
+    "torsion_free": false
+   },
+   "square": false,
+   "v": 4
+  },
+  "AG(2,3)": {
+   "b": 12,
+   "det": null,
+   "det_matches": null,
+   "name": "AG(2,3)",
+   "p_ranks": {
+    "2": 9,
+    "3": 6,
+    "5": 9,
+    "7": 9,
+    "11": 9,
+    "13": 9,
+    "17": 9,
+    "19": 9,
+    "23": 9,
+    "29": 9,
+    "31": 9,
+    "37": 9,
+    "41": 9,
+    "43": 9,
+    "47": 9,
+    "53": 9,
+    "59": 9,
+    "61": 9
+   },
+   "rank_expected": 9,
+   "rank_q": 9,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     3
+    ],
+    "nontrivial": [
+     3,
+     3,
+     3
+    ],
+    "rank": 9,
+    "torsion_free": false
+   },
+   "square": false,
+   "v": 9
+  },
+  "AG(2,5)": {
+   "b": 30,
+   "det": null,
+   "det_matches": null,
+   "name": "AG(2,5)",
+   "p_ranks": {
+    "2": 25,
+    "3": 25,
+    "5": 15,
+    "7": 25,
+    "11": 25,
+    "13": 25,
+    "17": 25,
+    "19": 25,
+    "23": 25,
+    "29": 25,
+    "31": 25,
+    "37": 25,
+    "41": 25,
+    "43": 25,
+    "47": 25,
+    "53": 25,
+    "59": 25,
+    "61": 25
+   },
+   "rank_expected": 25,
+   "rank_q": 25,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "nontrivial": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "rank": 25,
+    "torsion_free": false
+   },
+   "square": false,
+   "v": 25
+  },
+  "PG(2,2)": {
+   "b": 7,
+   "det": 24,
+   "det_matches": true,
+   "name": "PG(2,2)",
+   "p_ranks": {
+    "2": 4,
+    "3": 6,
+    "5": 7,
+    "7": 7,
+    "11": 7,
+    "13": 7,
+    "17": 7,
+    "19": 7,
+    "23": 7,
+    "29": 7,
+    "31": 7,
+    "37": 7,
+    "41": 7,
+    "43": 7,
+    "47": 7,
+    "53": 7,
+    "59": 7,
+    "61": 7
+   },
+   "rank_expected": 7,
+   "rank_q": 7,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     6
+    ],
+    "nontrivial": [
+     2,
+     2,
+     6
+    ],
+    "rank": 7,
+    "torsion_free": false
+   },
+   "square": true,
+   "v": 7
+  },
+  "PG(2,3)": {
+   "b": 13,
+   "det": 2916,
+   "det_matches": true,
+   "name": "PG(2,3)",
+   "p_ranks": {
+    "2": 12,
+    "3": 7,
+    "5": 13,
+    "7": 13,
+    "11": 13,
+    "13": 13,
+    "17": 13,
+    "19": 13,
+    "23": 13,
+    "29": 13,
+    "31": 13,
+    "37": 13,
+    "41": 13,
+    "43": 13,
+    "47": 13,
+    "53": 13,
+    "59": 13,
+    "61": 13
+   },
+   "rank_expected": 13,
+   "rank_q": 13,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     3,
+     3,
+     3,
+     12
+    ],
+    "nontrivial": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     12
+    ],
+    "rank": 13,
+    "torsion_free": false
+   },
+   "square": true,
+   "v": 13
+  },
+  "PG(2,5)": {
+   "b": 31,
+   "det": 183105468750,
+   "det_matches": true,
+   "name": "PG(2,5)",
+   "p_ranks": {
+    "2": 30,
+    "3": 30,
+    "5": 16,
+    "7": 31,
+    "11": 31,
+    "13": 31,
+    "17": 31,
+    "19": 31,
+    "23": 31,
+    "29": 31,
+    "31": 31,
+    "37": 31,
+    "41": 31,
+    "43": 31,
+    "47": 31,
+    "53": 31,
+    "59": 31,
+    "61": 31
+   },
+   "rank_expected": 31,
+   "rank_q": 31,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     30
+    ],
+    "nontrivial": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     30
+    ],
+    "rank": 31,
+    "torsion_free": false
+   },
+   "square": true,
+   "v": 31
+  }
+ },
+ "duals": {
+  "GQ(2,4)": {
+   "b": 27,
+   "is_transpose": true,
+   "measured_nullity": 24,
+   "name": "GQ(2,4)*",
+   "p_ranks": {
+    "2": 21,
+    "3": 21,
+    "5": 21,
+    "7": 21,
+    "11": 21,
+    "13": 21,
+    "17": 21,
+    "19": 21,
+    "23": 21,
+    "29": 21,
+    "31": 21,
+    "37": 21,
+    "41": 21,
+    "43": 21,
+    "47": 21,
+    "53": 21,
+    "59": 21,
+    "61": 21
+   },
+   "point_gram_ok": null,
+   "predicted_b": 27,
+   "predicted_nullity": 24,
+   "predicted_v": 45,
+   "rank_expected": 21,
+   "rank_q": 21,
+   "s": 4,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 21,
+    "torsion_free": true
+   },
+   "t": 2,
+   "v": 45
+  },
+  "H(3,4)": {
+   "b": 45,
+   "is_transpose": true,
+   "measured_nullity": 6,
+   "name": "H(3,4)*",
+   "p_ranks": {
+    "2": 21,
+    "3": 21,
+    "5": 21,
+    "7": 21,
+    "11": 21,
+    "13": 21,
+    "17": 21,
+    "19": 21,
+    "23": 21,
+    "29": 21,
+    "31": 21,
+    "37": 21,
+    "41": 21,
+    "43": 21,
+    "47": 21,
+    "53": 21,
+    "59": 21,
+    "61": 21
+   },
+   "point_gram_ok": null,
+   "predicted_b": 45,
+   "predicted_nullity": 6,
+   "predicted_v": 27,
+   "rank_expected": 21,
+   "rank_q": 21,
+   "s": 2,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 21,
+    "torsion_free": true
+   },
+   "t": 4,
+   "v": 27
+  },
+  "W(3,3)": {
+   "b": 40,
+   "is_transpose": true,
+   "measured_nullity": 15,
+   "name": "W(3,3)*",
+   "p_ranks": {
+    "2": 25,
+    "3": 25,
+    "5": 25,
+    "7": 25,
+    "11": 25,
+    "13": 25,
+    "17": 25,
+    "19": 25,
+    "23": 25,
+    "29": 25,
+    "31": 25,
+    "37": 25,
+    "41": 25,
+    "43": 25,
+    "47": 25,
+    "53": 25,
+    "59": 25,
+    "61": 25
+   },
+   "point_gram_ok": null,
+   "predicted_b": 40,
+   "predicted_nullity": 15,
+   "predicted_v": 40,
+   "rank_expected": 25,
+   "rank_q": 25,
+   "s": 3,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 25,
+    "torsion_free": true
+   },
+   "t": 3,
+   "v": 40
+  },
+  "doily": {
+   "b": 15,
+   "is_transpose": true,
+   "measured_nullity": 5,
+   "name": "doily*",
+   "p_ranks": {
+    "2": 10,
+    "3": 10,
+    "5": 10,
+    "7": 10,
+    "11": 10,
+    "13": 10,
+    "17": 10,
+    "19": 10,
+    "23": 10,
+    "29": 10,
+    "31": 10,
+    "37": 10,
+    "41": 10,
+    "43": 10,
+    "47": 10,
+    "53": 10,
+    "59": 10,
+    "61": 10
+   },
+   "point_gram_ok": null,
+   "predicted_b": 15,
+   "predicted_nullity": 5,
+   "predicted_v": 15,
+   "rank_expected": 10,
+   "rank_q": 10,
+   "s": 2,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 10,
+    "torsion_free": true
+   },
+   "t": 2,
+   "v": 15
+  }
+ },
+ "family": {
+  "W(3,2)": {
+   "b": 15,
+   "built_independently": true,
+   "measured_nullity": 5,
+   "name": "W(3,2)",
+   "p_ranks": {
+    "2": 10,
+    "3": 10,
+    "5": 10,
+    "7": 10,
+    "11": 10,
+    "13": 10,
+    "17": 10,
+    "19": 10,
+    "23": 10,
+    "29": 10,
+    "31": 10,
+    "37": 10,
+    "41": 10,
+    "43": 10,
+    "47": 10,
+    "53": 10,
+    "59": 10,
+    "61": 10
+   },
+   "point_gram_ok": null,
+   "predicted_b": 15,
+   "predicted_nullity": 5,
+   "predicted_v": 15,
+   "rank_expected": 10,
+   "rank_q": 10,
+   "s": 2,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 10,
+    "torsion_free": true
+   },
+   "srg_ok": null,
+   "t": 2,
+   "v": 15
+  },
+  "W(3,3)": {
+   "b": 40,
+   "built_independently": true,
+   "measured_nullity": 15,
+   "name": "W(3,3)",
+   "p_ranks": {
+    "2": 25,
+    "3": 25,
+    "5": 25,
+    "7": 25,
+    "11": 25,
+    "13": 25,
+    "17": 25,
+    "19": 25,
+    "23": 25,
+    "29": 25,
+    "31": 25,
+    "37": 25,
+    "41": 25,
+    "43": 25,
+    "47": 25,
+    "53": 25,
+    "59": 25,
+    "61": 25
+   },
+   "point_gram_ok": null,
+   "predicted_b": 40,
+   "predicted_nullity": 15,
+   "predicted_v": 40,
+   "rank_expected": 25,
+   "rank_q": 25,
+   "s": 3,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 25,
+    "torsion_free": true
+   },
+   "srg_ok": null,
+   "t": 3,
+   "v": 40
+  },
+  "W(3,5)": {
+   "b": 156,
+   "built_independently": true,
+   "measured_nullity": 65,
+   "name": "W(3,5)",
+   "p_ranks": {
+    "2": 91,
+    "3": 91,
+    "5": 91,
+    "7": 91,
+    "11": 91,
+    "13": 91,
+    "17": 91,
+    "19": 91,
+    "23": 91,
+    "29": 91,
+    "31": 91,
+    "37": 91,
+    "41": 91,
+    "43": 91,
+    "47": 91,
+    "53": 91,
+    "59": 91,
+    "61": 91
+   },
+   "point_gram_ok": null,
+   "predicted_b": 156,
+   "predicted_nullity": 65,
+   "predicted_v": 156,
+   "rank_expected": 91,
+   "rank_q": 91,
+   "s": 5,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 91,
+    "torsion_free": true
+   },
+   "srg_ok": null,
+   "t": 5,
+   "v": 156
+  },
+  "W(3,7)": {
+   "b": 400,
+   "built_independently": true,
+   "measured_nullity": null,
+   "name": "W(3,7)",
+   "p_ranks": {
+    "2": 225,
+    "3": 225,
+    "5": 225,
+    "7": 225,
+    "11": 225,
+    "13": 225,
+    "17": 225,
+    "19": 225,
+    "23": 225,
+    "29": 225,
+    "31": 225,
+    "37": 225,
+    "41": 225,
+    "43": 225,
+    "47": 225,
+    "53": 225,
+    "59": 225,
+    "61": 225
+   },
+   "point_gram_ok": null,
+   "predicted_b": 400,
+   "predicted_nullity": 175,
+   "predicted_v": 400,
+   "rank_expected": 225,
+   "rank_q": null,
+   "s": 7,
+   "snf": null,
+   "srg_ok": null,
+   "t": 7,
+   "v": 400
+  }
+ },
+ "fragility": {
+  "GQ(2,4) minus one point": {
+   "b": 40,
+   "name": "GQ(2,4) minus one point",
+   "p_ranks": {
+    "2": 20,
+    "3": 20,
+    "5": 20,
+    "7": 20,
+    "11": 20,
+    "13": 20,
+    "17": 20,
+    "19": 20,
+    "23": 20,
+    "29": 20,
+    "31": 20,
+    "37": 20,
+    "41": 20,
+    "43": 20,
+    "47": 20,
+    "53": 20,
+    "59": 20,
+    "61": 20
+   },
+   "rank_expected": 20,
+   "rank_q": 20,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 20,
+    "torsion_free": true
+   },
+   "v": 26
+  },
+  "doily minus one point": {
+   "b": 12,
+   "name": "doily minus one point",
+   "p_ranks": {
+    "2": 9,
+    "3": 9,
+    "5": 9,
+    "7": 9,
+    "11": 9,
+    "13": 9,
+    "17": 9,
+    "19": 9,
+    "23": 9,
+    "29": 9,
+    "31": 9,
+    "37": 9,
+    "41": 9,
+    "43": 9,
+    "47": 9,
+    "53": 9,
+    "59": 9,
+    "61": 9
+   },
+   "rank_expected": 9,
+   "rank_q": 9,
+   "snf": {
+    "factors": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "nontrivial": [],
+    "rank": 9,
+    "torsion_free": true
+   },
+   "v": 14
+  }
+ },
+ "gates": [
+  {
+   "measured": [
+    15,
+    15
+   ],
+   "name": "doily: v=(s+1)(st+1) and b=(t+1)(st+1)",
+   "ok": true,
+   "predicted": [
+    15,
+    15
+   ]
+  },
+  {
+   "measured": null,
+   "name": "doily: A A^T = (t+1)I + Adj(Gamma_p)",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": null,
+   "name": "doily: point graph is srg(v, s(t+1), s-1, t+1)",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": 5,
+   "name": "doily: nullity_Q(A) = s^2(st+1)/(s+t)",
+   "ok": true,
+   "predicted": 5
+  },
+  {
+   "measured": [],
+   "name": "doily: coker(A) is free (all nonzero invariant factors 1)",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    10
+   ],
+   "name": "doily: rank_p(A) = rank_Q(A) for every prime p<=61",
+   "ok": true,
+   "predicted": [
+    10
+   ]
+  },
+  {
+   "measured": [
+    27,
+    45
+   ],
+   "name": "GQ(2,4): v=(s+1)(st+1) and b=(t+1)(st+1)",
+   "ok": true,
+   "predicted": [
+    27,
+    45
+   ]
+  },
+  {
+   "measured": null,
+   "name": "GQ(2,4): A A^T = (t+1)I + Adj(Gamma_p)",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": null,
+   "name": "GQ(2,4): point graph is srg(v, s(t+1), s-1, t+1)",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": 6,
+   "name": "GQ(2,4): nullity_Q(A) = s^2(st+1)/(s+t)",
+   "ok": true,
+   "predicted": 6
+  },
+  {
+   "measured": [],
+   "name": "GQ(2,4): coker(A) is free (all nonzero invariant factors 1)",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    21
+   ],
+   "name": "GQ(2,4): rank_p(A) = rank_Q(A) for every prime p<=61",
+   "ok": true,
+   "predicted": [
+    21
+   ]
+  },
+  {
+   "measured": [
+    40,
+    40
+   ],
+   "name": "W(3,3): v=(s+1)(st+1) and b=(t+1)(st+1)",
+   "ok": true,
+   "predicted": [
+    40,
+    40
+   ]
+  },
+  {
+   "measured": null,
+   "name": "W(3,3): A A^T = (t+1)I + Adj(Gamma_p)",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": null,
+   "name": "W(3,3): point graph is srg(v, s(t+1), s-1, t+1)",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": 15,
+   "name": "W(3,3): nullity_Q(A) = s^2(st+1)/(s+t)",
+   "ok": true,
+   "predicted": 15
+  },
+  {
+   "measured": [],
+   "name": "W(3,3): coker(A) is free (all nonzero invariant factors 1)",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    25
+   ],
+   "name": "W(3,3): rank_p(A) = rank_Q(A) for every prime p<=61",
+   "ok": true,
+   "predicted": [
+    25
+   ]
+  },
+  {
+   "measured": [
+    45,
+    27
+   ],
+   "name": "H(3,4): v=(s+1)(st+1) and b=(t+1)(st+1)",
+   "ok": true,
+   "predicted": [
+    45,
+    27
+   ]
+  },
+  {
+   "measured": null,
+   "name": "H(3,4): A A^T = (t+1)I + Adj(Gamma_p)",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": null,
+   "name": "H(3,4): point graph is srg(v, s(t+1), s-1, t+1)",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": 24,
+   "name": "H(3,4): nullity_Q(A) = s^2(st+1)/(s+t)",
+   "ok": true,
+   "predicted": 24
+  },
+  {
+   "measured": [],
+   "name": "H(3,4): coker(A) is free (all nonzero invariant factors 1)",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    21
+   ],
+   "name": "H(3,4): rank_p(A) = rank_Q(A) for every prime p<=61",
+   "ok": true,
+   "predicted": [
+    21
+   ]
+  },
+  {
+   "measured": [
+    15,
+    15
+   ],
+   "name": "doily*: dual incidence is the primal transpose",
+   "ok": true,
+   "predicted": [
+    15,
+    15
+   ]
+  },
+  {
+   "measured": null,
+   "name": "doily*: A^T A = (s+1)I + Adj(Gamma_l) via the dual",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": 5,
+   "name": "doily*: dual nullity = s^2(st+1)/(s+t) of the dual orders",
+   "ok": true,
+   "predicted": 5
+  },
+  {
+   "measured": [],
+   "name": "doily*: dual shares the primal Smith factors exactly",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    45,
+    27
+   ],
+   "name": "GQ(2,4)*: dual incidence is the primal transpose",
+   "ok": true,
+   "predicted": [
+    45,
+    27
+   ]
+  },
+  {
+   "measured": null,
+   "name": "GQ(2,4)*: A^T A = (s+1)I + Adj(Gamma_l) via the dual",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": 24,
+   "name": "GQ(2,4)*: dual nullity = s^2(st+1)/(s+t) of the dual orders",
+   "ok": true,
+   "predicted": 24
+  },
+  {
+   "measured": [],
+   "name": "GQ(2,4)*: dual shares the primal Smith factors exactly",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    40,
+    40
+   ],
+   "name": "W(3,3)*: dual incidence is the primal transpose",
+   "ok": true,
+   "predicted": [
+    40,
+    40
+   ]
+  },
+  {
+   "measured": null,
+   "name": "W(3,3)*: A^T A = (s+1)I + Adj(Gamma_l) via the dual",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": 15,
+   "name": "W(3,3)*: dual nullity = s^2(st+1)/(s+t) of the dual orders",
+   "ok": true,
+   "predicted": 15
+  },
+  {
+   "measured": [],
+   "name": "W(3,3)*: dual shares the primal Smith factors exactly",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    27,
+    45
+   ],
+   "name": "H(3,4)*: dual incidence is the primal transpose",
+   "ok": true,
+   "predicted": [
+    27,
+    45
+   ]
+  },
+  {
+   "measured": null,
+   "name": "H(3,4)*: A^T A = (s+1)I + Adj(Gamma_l) via the dual",
+   "ok": true,
+   "predicted": null
+  },
+  {
+   "measured": 6,
+   "name": "H(3,4)*: dual nullity = s^2(st+1)/(s+t) of the dual orders",
+   "ok": true,
+   "predicted": 6
+  },
+  {
+   "measured": [],
+   "name": "H(3,4)*: dual shares the primal Smith factors exactly",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    2,
+    2,
+    6
+   ],
+   "name": "PG(2,2) (control): nontrivial invariant factors appear",
+   "ok": true,
+   "predicted": "nonempty"
+  },
+  {
+   "measured": 4,
+   "name": "PG(2,2) (control): some p-rank is below the integral rank",
+   "ok": true,
+   "predicted": 7
+  },
+  {
+   "measured": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    12
+   ],
+   "name": "PG(2,3) (control): nontrivial invariant factors appear",
+   "ok": true,
+   "predicted": "nonempty"
+  },
+  {
+   "measured": 7,
+   "name": "PG(2,3) (control): some p-rank is below the integral rank",
+   "ok": true,
+   "predicted": 13
+  },
+  {
+   "measured": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    30
+   ],
+   "name": "PG(2,5) (control): nontrivial invariant factors appear",
+   "ok": true,
+   "predicted": "nonempty"
+  },
+  {
+   "measured": 16,
+   "name": "PG(2,5) (control): some p-rank is below the integral rank",
+   "ok": true,
+   "predicted": 31
+  },
+  {
+   "measured": [
+    2
+   ],
+   "name": "AG(2,2) (control): nontrivial invariant factors appear",
+   "ok": true,
+   "predicted": "nonempty"
+  },
+  {
+   "measured": 3,
+   "name": "AG(2,2) (control): some p-rank is below the integral rank",
+   "ok": true,
+   "predicted": 4
+  },
+  {
+   "measured": [
+    3,
+    3,
+    3
+   ],
+   "name": "AG(2,3) (control): nontrivial invariant factors appear",
+   "ok": true,
+   "predicted": "nonempty"
+  },
+  {
+   "measured": 6,
+   "name": "AG(2,3) (control): some p-rank is below the integral rank",
+   "ok": true,
+   "predicted": 9
+  },
+  {
+   "measured": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "name": "AG(2,5) (control): nontrivial invariant factors appear",
+   "ok": true,
+   "predicted": "nonempty"
+  },
+  {
+   "measured": 15,
+   "name": "AG(2,5) (control): some p-rank is below the integral rank",
+   "ok": true,
+   "predicted": 25
+  },
+  {
+   "measured": 5,
+   "name": "W(3,2) (family): nullity_Q = s^2(st+1)/(s+t)",
+   "ok": true,
+   "predicted": 5
+  },
+  {
+   "measured": [
+    10
+   ],
+   "name": "W(3,2) (family): every p-rank equals the integral rank",
+   "ok": true,
+   "predicted": [
+    10
+   ]
+  },
+  {
+   "measured": [],
+   "name": "W(3,2) (family): no torsion",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": 15,
+   "name": "W(3,3) (family): nullity_Q = s^2(st+1)/(s+t)",
+   "ok": true,
+   "predicted": 15
+  },
+  {
+   "measured": [
+    25
+   ],
+   "name": "W(3,3) (family): every p-rank equals the integral rank",
+   "ok": true,
+   "predicted": [
+    25
+   ]
+  },
+  {
+   "measured": [],
+   "name": "W(3,3) (family): no torsion",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": 65,
+   "name": "W(3,5) (family): nullity_Q = s^2(st+1)/(s+t)",
+   "ok": true,
+   "predicted": 65
+  },
+  {
+   "measured": [
+    91
+   ],
+   "name": "W(3,5) (family): every p-rank equals the integral rank",
+   "ok": true,
+   "predicted": [
+    91
+   ]
+  },
+  {
+   "measured": [],
+   "name": "W(3,5) (family): no torsion",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [
+    225
+   ],
+   "name": "W(3,7) (family): every p-rank equals the integral rank",
+   "ok": true,
+   "predicted": [
+    225
+   ]
+  },
+  {
+   "measured": "p-rank evidence only",
+   "name": "W(3,7) (family): no torsion",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": 180,
+   "name": "criterion doily: alpha beta (alpha-beta) = (s+1)(t+1)(s+t)(st+1)",
+   "ok": true,
+   "predicted": 180
+  },
+  {
+   "measured": true,
+   "name": "certificate doily: (A A^T)(A A^T - alpha)(A A^T - beta) = 0 exactly",
+   "ok": true,
+   "predicted": true
+  },
+  {
+   "measured": {
+    "2": 10,
+    "3": 10,
+    "5": 10
+   },
+   "name": "closure doily: rank_p = rank_Q at every critical prime",
+   "ok": true,
+   "predicted": 10
+  },
+  {
+   "measured": 810,
+   "name": "criterion GQ(2,4): alpha beta (alpha-beta) = (s+1)(t+1)(s+t)(st+1)",
+   "ok": true,
+   "predicted": 810
+  },
+  {
+   "measured": true,
+   "name": "certificate GQ(2,4): (A A^T)(A A^T - alpha)(A A^T - beta) = 0 exactly",
+   "ok": true,
+   "predicted": true
+  },
+  {
+   "measured": {
+    "2": 21,
+    "3": 21,
+    "5": 21
+   },
+   "name": "closure GQ(2,4): rank_p = rank_Q at every critical prime",
+   "ok": true,
+   "predicted": 21
+  },
+  {
+   "measured": 960,
+   "name": "criterion W(3,3): alpha beta (alpha-beta) = (s+1)(t+1)(s+t)(st+1)",
+   "ok": true,
+   "predicted": 960
+  },
+  {
+   "measured": true,
+   "name": "certificate W(3,3): (A A^T)(A A^T - alpha)(A A^T - beta) = 0 exactly",
+   "ok": true,
+   "predicted": true
+  },
+  {
+   "measured": {
+    "2": 25,
+    "3": 25,
+    "5": 25
+   },
+   "name": "closure W(3,3): rank_p = rank_Q at every critical prime",
+   "ok": true,
+   "predicted": 25
+  },
+  {
+   "measured": 810,
+   "name": "criterion H(3,4): alpha beta (alpha-beta) = (s+1)(t+1)(s+t)(st+1)",
+   "ok": true,
+   "predicted": 810
+  },
+  {
+   "measured": true,
+   "name": "certificate H(3,4): (A A^T)(A A^T - alpha)(A A^T - beta) = 0 exactly",
+   "ok": true,
+   "predicted": true
+  },
+  {
+   "measured": {
+    "2": 21,
+    "3": 21,
+    "5": 21
+   },
+   "name": "closure H(3,4): rank_p = rank_Q at every critical prime",
+   "ok": true,
+   "predicted": 21
+  },
+  {
+   "measured": 9360,
+   "name": "criterion W(3,5): alpha beta (alpha-beta) = (s+1)(t+1)(s+t)(st+1)",
+   "ok": true,
+   "predicted": 9360
+  },
+  {
+   "measured": {
+    "2": 91,
+    "3": 91,
+    "5": 91,
+    "13": 91
+   },
+   "name": "closure W(3,5): rank_p = rank_Q at every critical prime",
+   "ok": true,
+   "predicted": 91
+  },
+  {
+   "measured": 44800,
+   "name": "criterion W(3,7): alpha beta (alpha-beta) = (s+1)(t+1)(s+t)(st+1)",
+   "ok": true,
+   "predicted": 44800
+  },
+  {
+   "measured": {
+    "2": 225,
+    "5": 225,
+    "7": 225
+   },
+   "name": "closure W(3,7): rank_p = rank_Q at every critical prime",
+   "ok": true,
+   "predicted": 225
+  },
+  {
+   "measured": [],
+   "name": "shelling: doily minus one point stays torsion-free",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": [],
+   "name": "shelling: GQ(2,4) minus one point stays torsion-free",
+   "ok": true,
+   "predicted": []
+  },
+  {
+   "measured": 32,
+   "name": "scramble: a parameter-matched non-quadrangle from doily has torsion",
+   "ok": true,
+   "predicted": ">0"
+  },
+  {
+   "measured": "8/40 free",
+   "name": "scramble: the parameters of doily do not force freeness",
+   "ok": true,
+   "predicted": "not all"
+  },
+  {
+   "measured": 40,
+   "name": "scramble: a parameter-matched non-quadrangle from GQ(2,4) has torsion",
+   "ok": true,
+   "predicted": ">0"
+  },
+  {
+   "measured": "0/40 free",
+   "name": "scramble: the parameters of GQ(2,4) do not force freeness",
+   "ok": true,
+   "predicted": "not all"
+  },
+  {
+   "measured": 24,
+   "name": "calibration: Fano |det| = 24",
+   "ok": true,
+   "predicted": 24
+  },
+  {
+   "measured": 24,
+   "name": "calibration: PG(2,2) snf product = |det|",
+   "ok": true,
+   "predicted": 24
+  },
+  {
+   "measured": 2916,
+   "name": "calibration: PG(2,3) snf product = |det|",
+   "ok": true,
+   "predicted": 2916
+  },
+  {
+   "measured": 183105468750,
+   "name": "calibration: PG(2,5) snf product = |det|",
+   "ok": true,
+   "predicted": 183105468750
+  }
+ ],
+ "max_snf_width": 160,
+ "object": "point-line incidence matrix",
+ "primes": [
+  2,
+  3,
+  5,
+  7,
+  11,
+  13,
+  17,
+  19,
+  23,
+  29,
+  31,
+  37,
+  41,
+  43,
+  47,
+  53,
+  59,
+  61
+ ],
+ "proof": {
+  "GQ(2,4)": {
+   "all_primes": {
+    "2": 21,
+    "3": 21,
+    "5": 21,
+    "7": 21,
+    "11": 21,
+    "13": 21,
+    "17": 21,
+    "19": 21,
+    "23": 21,
+    "29": 21,
+    "31": 21,
+    "37": 21,
+    "41": 21,
+    "43": 21,
+    "47": 21,
+    "53": 21,
+    "59": 21,
+    "61": 21
+   },
+   "alpha": 15,
+   "alpha_minus_beta": 9,
+   "beta": 6,
+   "certificate": true,
+   "closed": true,
+   "critical_primes": [
+    2,
+    3,
+    5
+   ],
+   "critical_product": 810,
+   "identity_ok": true,
+   "name": "GQ(2,4)",
+   "rank_q": 21,
+   "rank_q_source": "smith",
+   "ranks_at_critical": {
+    "2": 21,
+    "3": 21,
+    "5": 21
+   },
+   "s": 2,
+   "t": 4,
+   "v": 27
+  },
+  "H(3,4)": {
+   "all_primes": {
+    "2": 21,
+    "3": 21,
+    "5": 21,
+    "7": 21,
+    "11": 21,
+    "13": 21,
+    "17": 21,
+    "19": 21,
+    "23": 21,
+    "29": 21,
+    "31": 21,
+    "37": 21,
+    "41": 21,
+    "43": 21,
+    "47": 21,
+    "53": 21,
+    "59": 21,
+    "61": 21
+   },
+   "alpha": 15,
+   "alpha_minus_beta": 9,
+   "beta": 6,
+   "certificate": true,
+   "closed": true,
+   "critical_primes": [
+    2,
+    3,
+    5
+   ],
+   "critical_product": 810,
+   "identity_ok": true,
+   "name": "H(3,4)",
+   "rank_q": 21,
+   "rank_q_source": "smith",
+   "ranks_at_critical": {
+    "2": 21,
+    "3": 21,
+    "5": 21
+   },
+   "s": 4,
+   "t": 2,
+   "v": 45
+  },
+  "W(3,3)": {
+   "all_primes": {
+    "2": 25,
+    "3": 25,
+    "5": 25,
+    "7": 25,
+    "11": 25,
+    "13": 25,
+    "17": 25,
+    "19": 25,
+    "23": 25,
+    "29": 25,
+    "31": 25,
+    "37": 25,
+    "41": 25,
+    "43": 25,
+    "47": 25,
+    "53": 25,
+    "59": 25,
+    "61": 25
+   },
+   "alpha": 16,
+   "alpha_minus_beta": 10,
+   "beta": 6,
+   "certificate": true,
+   "closed": true,
+   "critical_primes": [
+    2,
+    3,
+    5
+   ],
+   "critical_product": 960,
+   "identity_ok": true,
+   "name": "W(3,3)",
+   "rank_q": 25,
+   "rank_q_source": "smith",
+   "ranks_at_critical": {
+    "2": 25,
+    "3": 25,
+    "5": 25
+   },
+   "s": 3,
+   "t": 3,
+   "v": 40
+  },
+  "W(3,5)": {
+   "all_primes": {
+    "2": 91,
+    "3": 91,
+    "5": 91,
+    "7": 91,
+    "11": 91,
+    "13": 91,
+    "17": 91,
+    "19": 91,
+    "23": 91,
+    "29": 91,
+    "31": 91,
+    "37": 91,
+    "41": 91,
+    "43": 91,
+    "47": 91,
+    "53": 91,
+    "59": 91,
+    "61": 91
+   },
+   "alpha": 36,
+   "alpha_minus_beta": 26,
+   "beta": 10,
+   "certificate": null,
+   "closed": true,
+   "critical_primes": [
+    2,
+    3,
+    5,
+    13
+   ],
+   "critical_product": 9360,
+   "identity_ok": true,
+   "name": "W(3,5)",
+   "rank_q": 91,
+   "rank_q_source": "smith",
+   "ranks_at_critical": {
+    "2": 91,
+    "3": 91,
+    "5": 91,
+    "13": 91
+   },
+   "s": 5,
+   "t": 5,
+   "v": 156
+  },
+  "W(3,7)": {
+   "all_primes": {
+    "2": 225,
+    "3": 225,
+    "5": 225,
+    "7": 225,
+    "11": 225,
+    "13": 225,
+    "17": 225,
+    "19": 225,
+    "23": 225,
+    "29": 225,
+    "31": 225,
+    "37": 225,
+    "41": 225,
+    "43": 225,
+    "47": 225,
+    "53": 225,
+    "59": 225,
+    "61": 225
+   },
+   "alpha": 64,
+   "alpha_minus_beta": 50,
+   "beta": 14,
+   "certificate": null,
+   "closed": true,
+   "critical_primes": [
+    2,
+    5,
+    7
+   ],
+   "critical_product": 44800,
+   "identity_ok": true,
+   "name": "W(3,7)",
+   "rank_q": 225,
+   "rank_q_source": "formula",
+   "ranks_at_critical": {
+    "2": 225,
+    "5": 225,
+    "7": 225
+   },
+   "s": 7,
+   "t": 7,
+   "v": 400
+  },
+  "doily": {
+   "all_primes": {
+    "2": 10,
+    "3": 10,
+    "5": 10,
+    "7": 10,
+    "11": 10,
+    "13": 10,
+    "17": 10,
+    "19": 10,
+    "23": 10,
+    "29": 10,
+    "31": 10,
+    "37": 10,
+    "41": 10,
+    "43": 10,
+    "47": 10,
+    "53": 10,
+    "59": 10,
+    "61": 10
+   },
+   "alpha": 9,
+   "alpha_minus_beta": 5,
+   "beta": 4,
+   "certificate": true,
+   "closed": true,
+   "critical_primes": [
+    2,
+    3,
+    5
+   ],
+   "critical_product": 180,
+   "identity_ok": true,
+   "name": "doily",
+   "rank_q": 10,
+   "rank_q_source": "smith",
+   "ranks_at_critical": {
+    "2": 10,
+    "3": 10,
+    "5": 10
+   },
+   "s": 2,
+   "t": 2,
+   "v": 15
+  }
+ },
+ "reference": {
+  "chi_delta_published": {
+   "GQ(2,4)": 27,
+   "H(3,4)": 365,
+   "W(3,3)": -86,
+   "doily": 11
+  },
+  "incidence_smith_rank": {
+   "GQ(2,4)": 21,
+   "H(3,4)": 21,
+   "W(3,3)": 25,
+   "doily": 10
+  },
+  "note": "chi(Delta) differs across the dual pair GQ(2,4)/H(3,4); the incidence Smith group cannot, because it is transpose-invariant."
+ },
+ "round": 117,
+ "scramble": {
+  "GQ(2,4)": {
+   "distinct": 40,
+   "examples": [
+    {
+     "nontrivial": [
+      3
+     ],
+     "rank": 27,
+     "trades": 25
+    },
+    {
+     "nontrivial": [
+      3
+     ],
+     "rank": 27,
+     "trades": 25
+    },
+    {
+     "nontrivial": [
+      3
+     ],
+     "rank": 27,
+     "trades": 25
+    },
+    {
+     "nontrivial": [
+      3
+     ],
+     "rank": 27,
+     "trades": 25
+    },
+    {
+     "nontrivial": [
+      3
+     ],
+     "rank": 27,
+     "trades": 25
+    }
+   ],
+   "free": 0,
+   "reached": 40,
+   "source": "GQ(2,4)",
+   "torsioned": 40,
+   "trials": 40
+  },
+  "doily": {
+   "distinct": 40,
+   "examples": [
+    {
+     "nontrivial": [
+      3,
+      6
+     ],
+     "rank": 15,
+     "trades": 25
+    },
+    {
+     "nontrivial": [
+      6
+     ],
+     "rank": 14,
+     "trades": 25
+    },
+    {
+     "nontrivial": [
+      54
+     ],
+     "rank": 15,
+     "trades": 25
+    },
+    {
+     "nontrivial": [
+      36
+     ],
+     "rank": 15,
+     "trades": 25
+    },
+    {
+     "nontrivial": [
+      3,
+      21
+     ],
+     "rank": 15,
+     "trades": 25
+    }
+   ],
+   "free": 8,
+   "reached": 40,
+   "source": "doily",
+   "torsioned": 32,
+   "trials": 40
+  }
+ },
+ "snf_budget": 4000000,
+ "summary": {
+  "failed": 0,
+  "gates": 89
+ }
+}

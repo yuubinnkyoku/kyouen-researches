@@ -1,0 +1,48 @@
+{
+ "script": "exactbounds.js",
+ "generatedAt": "2026-12-20T08:46:04.511Z",
+ "method": "BigInt exact rationals; 157/50 < pi < 22/7; proof.md section refs in comments",
+ "checks": {
+  "B1(11/91)": {
+   "value": "632/1911",
+   "required": "> 0",
+   "ok": true
+  },
+  "B2(11/63)": {
+   "value": "3827/7938",
+   "required": "> 0",
+   "ok": true
+  },
+  "B34(11/147)": {
+   "value": "635/129654",
+   "required": "> 0",
+   "ok": true
+  },
+  "C6a(11/203)": {
+   "value": "28740097/27170906896",
+   "required": "> 0",
+   "ok": true
+  },
+  "C6b*(pi/50) upper bound": {
+   "value": "-1629464564957/18907875000000",
+   "required": "< 0",
+   "ok": true
+  },
+  "C6b*'(157/2500)": {
+   "value": "-8174956476536687/450000000000000",
+   "required": "< 0",
+   "ok": true
+  },
+  "C6b*'(11/63)": {
+   "value": "-320729136499/22684263840",
+   "required": "< 0",
+   "ok": true
+  },
+  "T7 bound at s=12": {
+   "value": "-9847/2352",
+   "required": "< 0",
+   "ok": true
+  }
+ },
+ "allOK": true
+}

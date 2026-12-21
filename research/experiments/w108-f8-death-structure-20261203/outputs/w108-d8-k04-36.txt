@@ -1,0 +1,84 @@
+# w108 Theorem D8: dead8 <=> flag8 (p ≢ 1 (mod 16)) ∨ killer8 ∨ collision{17};
+# pattern form: flag8 ∨ tw2(A4/A8/A16/A32, depth 5) ∨ tw3(A3) ∨ tw5(A5 alone) ∨ tw17(A17∧B17∧17|k);
+# monotonicity dead2=>dead8 ∧ dead4=>dead8 (eighth ⊆ QR ∩ fourth); B8 rules verified brute-force per (cylinder, prime).
+
+k=4 npgl M=12 patterns=4 dead8=3 (flag=2 killer:2sl=0,3blk=1,5blk=0,coll17=0) collapse-check=3
+k=4 gsplit M=24 patterns=8 dead8=7 (flag=4 killer:2sl=1,3blk=2,5blk=0,coll17=0) collapse-check=7
+k=5 npgl M=60 patterns=12 dead8=11 (flag=4 killer:2sl=2,3blk=4,5blk=1,coll17=0) collapse-check=11
+k=5 gsplit M=120 patterns=18 dead8=17 (flag=6 killer:2sl=6,3blk=4,5blk=1,coll17=0) collapse-check=17
+k=6 npgl M=60 patterns=8 dead8=7 (flag=4 killer:2sl=2,3blk=0,5blk=1,coll17=0) collapse-check=7
+k=6 gsplit M=120 patterns=12 dead8=11 (flag=8 killer:2sl=2,3blk=0,5blk=1,coll17=0) collapse-check=11
+k=7 npgl M=210 patterns=12 dead8=10 (flag=4 killer:2sl=0,3blk=4,5blk=2,coll17=0) collapse-check=10
+k=7 gsplit M=420 patterns=24 dead8=22 (flag=8 killer:2sl=8,3blk=4,5blk=2,coll17=0) collapse-check=22
+k=8 npgl M=168 patterns=16 dead8=14 (flag=8 killer:2sl=2,3blk=4,5blk=0,coll17=0) collapse-check=14
+k=8 gsplit M=336 patterns=24 dead8=22 (flag=12 killer:2sl=4,3blk=6,5blk=0,coll17=0) collapse-check=22
+k=9 npgl M=504 patterns=24 dead8=20 (flag=12 killer:2sl=8,3blk=0,5blk=0,coll17=0) collapse-check=20
+k=9 gsplit M=1008 patterns=32 dead8=28 (flag=16 killer:2sl=12,3blk=0,5blk=0,coll17=0) collapse-check=28
+k=10 npgl M=360 patterns=27 dead8=25 (flag=9 killer:2sl=6,3blk=6,5blk=4,coll17=0) collapse-check=25
+k=10 gsplit M=720 patterns=36 dead8=34 (flag=18 killer:2sl=6,3blk=6,5blk=4,coll17=0) collapse-check=34
+k=11 npgl M=990 patterns=18 dead8=14 (flag=6 killer:2sl=0,3blk=4,5blk=4,coll17=0) collapse-check=14
+k=11 gsplit M=1980 patterns=36 dead8=32 (flag=12 killer:2sl=12,3blk=4,5blk=4,coll17=0) collapse-check=32
+k=12 npgl M=660 patterns=16 dead8=14 (flag=12 killer:2sl=0,3blk=0,5blk=2,coll17=0) collapse-check=14
+k=12 gsplit M=1320 patterns=32 dead8=30 (flag=24 killer:2sl=4,3blk=0,5blk=2,coll17=0) collapse-check=30
+k=13 npgl M=1716 patterns=24 dead8=20 (flag=8 killer:2sl=4,3blk=8,5blk=0,coll17=0) collapse-check=20
+k=13 gsplit M=3432 patterns=36 dead8=32 (flag=12 killer:2sl=12,3blk=8,5blk=0,coll17=0) collapse-check=32
+k=14 npgl M=1092 patterns=24 dead8=20 (flag=8 killer:2sl=4,3blk=8,5blk=0,coll17=0) collapse-check=20
+k=14 gsplit M=2184 patterns=36 dead8=32 (flag=20 killer:2sl=4,3blk=8,5blk=0,coll17=0) collapse-check=32
+k=15 npgl M=2730 patterns=24 dead8=20 (flag=16 killer:2sl=0,3blk=0,5blk=4,coll17=0) collapse-check=20
+k=15 gsplit M=5460 patterns=48 dead8=44 (flag=32 killer:2sl=8,3blk=0,5blk=4,coll17=0) collapse-check=44
+k=16 npgl M=1680 patterns=48 dead8=46 (flag=24 killer:2sl=4,3blk=12,5blk=6,coll17=0) collapse-check=46
+k=16 gsplit M=3360 patterns=64 dead8=62 (flag=32 killer:2sl=8,3blk=16,5blk=6,coll17=0) collapse-check=62
+k=17 npgl M=4080 patterns=48 dead8=46 (flag=0 killer:2sl=12,3blk=24,5blk=9,coll17=16) collapse-check=46
+k=17 gsplit M=8160 patterns=60 dead8=58 (flag=0 killer:2sl=24,3blk=24,5blk=9,coll17=20) collapse-check=58
+k=18 npgl M=2448 patterns=32 dead8=28 (flag=16 killer:2sl=12,3blk=0,5blk=0,coll17=0) collapse-check=28
+k=18 gsplit M=4896 patterns=40 dead8=36 (flag=24 killer:2sl=12,3blk=0,5blk=0,coll17=0) collapse-check=36
+k=19 npgl M=5814 patterns=18 dead8=10 (flag=6 killer:2sl=0,3blk=4,5blk=0,coll17=0) collapse-check=10
+k=19 gsplit M=11628 patterns=36 dead8=28 (flag=12 killer:2sl=12,3blk=4,5blk=0,coll17=0) collapse-check=28
+k=20 npgl M=3420 patterns=36 dead8=32 (flag=24 killer:2sl=0,3blk=4,5blk=4,coll17=0) collapse-check=32
+k=20 gsplit M=6840 patterns=72 dead8=68 (flag=48 killer:2sl=8,3blk=8,5blk=4,coll17=0) collapse-check=68
+k=21 npgl M=7980 patterns=48 dead8=44 (flag=32 killer:2sl=8,3blk=0,5blk=4,coll17=0) collapse-check=44
+k=21 gsplit M=15960 patterns=72 dead8=68 (flag=48 killer:2sl=16,3blk=0,5blk=4,coll17=0) collapse-check=68
+k=22 npgl M=4620 patterns=48 dead8=44 (flag=16 killer:2sl=8,3blk=16,5blk=4,coll17=0) collapse-check=44
+k=22 gsplit M=9240 patterns=72 dead8=68 (flag=40 killer:2sl=8,3blk=16,5blk=4,coll17=0) collapse-check=68
+k=23 npgl M=10626 patterns=24 dead8=16 (flag=8 killer:2sl=0,3blk=8,5blk=0,coll17=0) collapse-check=16
+k=23 gsplit M=21252 patterns=48 dead8=40 (flag=16 killer:2sl=16,3blk=8,5blk=0,coll17=0) collapse-check=40
+k=24 npgl M=6072 patterns=32 dead8=28 (flag=24 killer:2sl=4,3blk=0,5blk=0,coll17=0) collapse-check=28
+k=24 gsplit M=12144 patterns=48 dead8=44 (flag=36 killer:2sl=8,3blk=0,5blk=0,coll17=0) collapse-check=44
+k=25 npgl M=13800 patterns=60 dead8=56 (flag=24 killer:2sl=10,3blk=18,5blk=4,coll17=0) collapse-check=56
+k=25 gsplit M=27600 patterns=80 dead8=76 (flag=32 killer:2sl=22,3blk=18,5blk=4,coll17=0) collapse-check=76
+k=26 npgl M=7800 patterns=54 dead8=50 (flag=18 killer:2sl=10,3blk=18,5blk=4,coll17=0) collapse-check=50
+k=26 gsplit M=15600 patterns=72 dead8=68 (flag=36 killer:2sl=10,3blk=18,5blk=4,coll17=0) collapse-check=68
+k=27 npgl M=17550 patterns=36 dead8=24 (flag=18 killer:2sl=0,3blk=0,5blk=6,coll17=0) collapse-check=24
+k=27 gsplit M=35100 patterns=72 dead8=60 (flag=36 killer:2sl=18,3blk=0,5blk=6,coll17=0) collapse-check=60
+k=28 npgl M=9828 patterns=48 dead8=36 (flag=32 killer:2sl=0,3blk=4,5blk=0,coll17=0) collapse-check=36
+k=28 gsplit M=19656 patterns=96 dead8=84 (flag=64 killer:2sl=12,3blk=8,5blk=0,coll17=0) collapse-check=84
+k=29 npgl M=21924 patterns=48 dead8=36 (flag=16 killer:2sl=12,3blk=8,5blk=0,coll17=0) collapse-check=36
+k=29 gsplit M=43848 patterns=72 dead8=60 (flag=24 killer:2sl=28,3blk=8,5blk=0,coll17=0) collapse-check=60
+k=30 npgl M=12180 patterns=48 dead8=44 (flag=32 killer:2sl=8,3blk=0,5blk=4,coll17=0) collapse-check=44
+k=30 gsplit M=24360 patterns=72 dead8=68 (flag=56 killer:2sl=8,3blk=0,5blk=4,coll17=0) collapse-check=68
+k=31 npgl M=26970 patterns=24 dead8=20 (flag=8 killer:2sl=0,3blk=8,5blk=4,coll17=0) collapse-check=20
+k=31 gsplit M=53940 patterns=48 dead8=44 (flag=16 killer:2sl=16,3blk=8,5blk=4,coll17=0) collapse-check=44
+k=32 npgl M=14880 patterns=64 dead8=62 (flag=32 killer:2sl=6,3blk=16,5blk=8,coll17=0) collapse-check=62
+k=32 gsplit M=29760 patterns=80 dead8=76 (flag=40 killer:2sl=8,3blk=20,5blk=8,coll17=0) collapse-check=76
+k=33 npgl M=32736 patterns=60 dead8=56 (flag=40 killer:2sl=16,3blk=0,5blk=0,coll17=0) collapse-check=56
+k=33 gsplit M=65472 patterns=72 dead8=64 (flag=48 killer:2sl=16,3blk=0,5blk=0,coll17=0) collapse-check=64
+k=34 npgl M=17952 patterns=60 dead8=56 (flag=0 killer:2sl=24,3blk=30,5blk=0,coll17=20) collapse-check=56
+k=34 gsplit M=35904 patterns=72 dead8=64 (flag=12 killer:2sl=18,3blk=30,5blk=0,coll17=24) collapse-check=64
+k=35 npgl M=39270 patterns=72 dead8=64 (flag=40 killer:2sl=0,3blk=16,5blk=8,coll17=0) collapse-check=64
+k=35 gsplit M=78540 patterns=144 dead8=136 (flag=80 killer:2sl=32,3blk=16,5blk=8,coll17=0) collapse-check=136
+k=36 npgl M=21420 patterns=64 dead8=56 (flag=48 killer:2sl=0,3blk=0,5blk=8,coll17=0) collapse-check=56
+k=36 gsplit M=42840 patterns=128 dead8=120 (flag=96 killer:2sl=16,3blk=0,5blk=8,coll17=0) collapse-check=120
+
+# realized patterns: 3043 ; dead_8: 2735 (forcing flag 1519) ; alive_8: 308
+# D8 predicate (flag ∨ killer ∨ coll{17}) vs truth: 3043 OK, 0 VIOLATIONS
+# D8 pattern form (flag ∨ tw2 ∨ tw3 ∨ tw5 ∨ tw17) vs truth: 3043 OK, 0 VIOLATIONS
+# tw => dead (W8): 2651 OK, 0 VIOLATIONS
+# blocking rules (B8) vs brute force: 39625 OK, 0 VIOLATIONS
+# construction+verification non-forcing (succeeds <=> alive): 308 OK, 0 FAILURES ; dead via local failure: 76, via verification: 1140
+# monotonicity dead2=>dead8: OK ; dead4=>dead8: OK
+# witnesses present: 2735 OK, 0 VIOLATIONS ; killer structure: 1208 OK, 0 FAIL ; B-type killers: 0
+# killer sources: 2-slack 557, 3-block 469, 5-block 182, multi 0
+# collisions: 17 -> 76 deaths
+# block primes need no p|k: 3-block deaths with 3∤k: 899 ; 5-block deaths with 5∤k: 591
+# transfer (f2,f4,f8 dead?): AAA:308 AAD:41 ADD:262 DDD:2432
+# witness distribution: [2]:368 F:[2,3]:275 [2,3]:188 F:[2,3,5]:182 F:[2]:170 F:[2,5]:160 [3]:152 [5]:138 [2,5]:137 F:[3,5]:106 F:[3]:106 [2,3,5]:87 [3,5]:70 F:[5]:54 F:[2,7]:41 F:[7]:30 F:[2,3,7]:25 F:[2,11]:24 F:[2,3,11]:23 F:[5,7]:22 F:[3,7]:22 F:[3,5,7]:22 [2,3,17]:21 [2,17]:21 F:[2,29]:18 F:[2,13]:16 F:[2,3,13]:16 F:[2,3,5,7]:15 F:[2,5,7]:15 F:[11]:14 F:[3,11]:12 F:[29]:12 F:[5,11]:8 F:[2,5,11]:8 F:[13]:8 F:[3,13]:8 [3,17]:8 [17]:8 F:[19]:8 F:[3,23]:8 F:[23]:8 F:[2,3,5,11]:7 [2,5,17]:7 [2,3,5,17]:7 F:[3,5,11]:6 F:[2,3,29]:6 F:[2,3,5,13]:5 F:[2,5,13]:5 F:[3,19]:4 F:[2,19]:4 F:[2,23]:4 F:[2,3,23]:4 F:[3,29]:4 F:[31]:4 F:[5,31]:4 F:[3,31]:4 F:[3,5,31]:4 [5,17]:2 [3,5,17]:2 F:[2,3,19]:2 F:[3,5,13]:2 F:[5,13]:2 F:[2,5,31]:2 F:[2,3,31]:2 F:[2,3,5,31]:2 F:[2,31]:2 F:[2,17]:2 F:[2,3,17]:2

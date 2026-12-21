@@ -1,0 +1,52 @@
+stiff7.py - certified sup constant L_7 = sup|R_7(D,parity)|, D in [c0-chi0, c0-chi0+1] = [1.697373, 2.697373]
+
+=== mode A: R7 D-polynomial assembly vs R7_closed ===
+  R7 even: deg=8 max|poly-closed| = 3.00E-70 OK
+  R7 odd : deg=8 max|poly-closed| = 3.00E-70 OK
+  R7 even(1.6974) = -10.755519 vs published -10.7555 OK
+  R7 odd (1.6974) = -5.394352 vs published -5.3944 OK
+  R7 even(2.6974) = -23.787422 vs published -23.7874 OK
+  R7 odd (2.6974) = -13.235359 vs published -13.2354 OK
+  R7 odd (2.0000) = -6.985495 vs published -6.9855 OK
+  R7 even(2.5500) = -21.093533 vs published -21.0935 OK
+  modeA: ALL OK
+
+=== mode B: R_8 estimates (residual * j^8) ===
+  j=      375 even frac=0.9984 R8_est=+21.426
+  j=     5013 even frac=0.9999 R8_est=+21.507
+  j=    52404 even frac=1.0000 R8_est=+21.514
+  j=  2781506 odd  frac=1.0000 R8_est=+10.529
+  j=  1156027 odd  frac=1.0000 R8_est=+10.529
+  j=   958766 odd  frac=1.0000 R8_est=+10.529
+  ... (30 events)
+  R8_est range: [+10.381, +43.412] (bounded -> O(j^-8) remainder confirmed empirically)
+
+=== mode C: certified sup L_7 (Sturm isolation, exact rationals) ===
+  L_7 even = [23.787421767856710689265160770003, 23.787421767856710689265160770003] width=0.000000 at D*=2.697373051497
+  L_7 odd  = [13.235359128637881274603718401003, 13.235359128637881274603718401003] width=0.000000 at D*=2.697373051497
+  L_7 = [23.787421767856710689265160770003, 23.787421767856710689265160770003]
+  L_6 re-certified = 11.627219690853996541797903947964 (K2784 published 11.627219690853996541797903947964)
+  grid cross-check (20001 pts, must lie within certified bracket):
+    R7 even: grid max 23.787421768 at D=2.697373 OK
+    R7 odd : grid max 13.235359129 at D=2.697373 OK
+  modeC: ALL OK
+
+=== mode D: assembled 7-term inequality ===
+  m_hi*j >= C_step*D - L1/j - L2/j^2 - L3/j^3 - L4/j^4 - L5/j^5 - L6/j^6 - L7/j^7 - K8/j^8
+  (pointwise in D; L_k uniform over D in domain, both parities;
+   K8 = explicit O(j^-8) remainder constant - open)
+  (L1..L5 taken from K2783 certified values; L6 re-certified from stiff6 polys; L7 certified here)
+    L_1 = 377.54982169019196081590455685
+    L_2 = 727.27217292094267068211032445
+    L_3 = 1427.39801489888080363128697245
+    L_4 = 2842.31662541511978860600386334
+    L_5 = 5723.52241302364918643125817354
+    L_6 = 11.62721969085399654179790395
+    L_7 = 23.78742176785671068926516077
+  C_step*D_min = 0.126277406702716650674230025033129813544616385032003879707252591623848333
+  j >= 375: C_step*D_min - sum L_k/j^k = -0.885721043  -> allows K8 <= -3.464e+20
+  j >= 5013: C_step*D_min - sum L_k/j^k = 0.050934308  -> allows K8 <= 2.031e+28
+  j >= 1000000: C_step*D_min - sum L_k/j^k = 0.125899856  -> allows K8 <= 1.259e+47
+  empirical |R8| <= 43.41 on 30 events
+
+ALL MODES: ALL OK

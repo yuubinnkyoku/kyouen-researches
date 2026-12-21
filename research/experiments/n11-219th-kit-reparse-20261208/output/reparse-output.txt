@@ -1,0 +1,30 @@
+# 219th kit (class-23960 segment 2056-2110 closeout) independent second-host re-parse
+# re-parser: from-scratch (this session); kit assemble/consolidate scripts NOT used
+# date: 2026-12-08 ~17:45Z
+
+== load-bearing file sha256 pin verification (11 fetched files vs kit MANIFEST-sha256)
+PIN_OK README.md / input/k18.input.csv / input/rows2056-2110-facts.txt / output/lane23960.log / output/raw-gate-passes.txt.part1of2 / part2of2 / raw-k18cal.txt / raw-third.txt / results-gate-23960.csv / verify-report-23960.txt (11/11 fetched)
+not fetched (59 files: 55 row input csvs, 4 scripts, queue.txt): pins not re-verified by this re-parse (227th-kit load-bearing precedent)
+
+== verdict re-derivation from raws (55 rows)
+rows re-derived: 55 (facts rows: 55)
+WIN 2 ['2065', '2102']
+LOSS 53
+INDEF 0 []
+two-impl pairs: 55; disagreements: counted in BAD
+gate node sum 190111187; max 17754847 (r2067)
+third node sum 217281046; max 20636567 (r2067)
+CSV mismatches: 0
+30M gate escalations: [('2067', 30000000)]
+REPARSE_BAD=0
+
+== dupkey anchor independent verification (NEW, beyond kit-time check)
+r2099 = r968 (key 1152922604185583616:66560): r968 raw (154th class-23482 lane, local mount): gate 15M 4/4 result=2 @4,978,251 + third A/B result=2 @5,656,829 (second 3,316,355)
+r2099 re-derived (this re-parse): gate 15M 4/4 result=2 @4,978,251 + third result=2 @5,656,829 (second 3,316,355) -> NODE-EXACT REPRODUCTION CONFIRMED (gate+third), independent of the kit's own confirmation
+
+== k18cal pins
+2
+(2 gate passes with fleet pin 88,0,15000000,2,2794769 + third prefix 2 @3,206,199/1,825,665)
+
+REPARSE_BAD=0 (after fixing the re-parser's own prefix-offset bug pre-publication: raw lines carry row,cap,pass prefix; the 231st re-parse lesson repeated and caught before publishing)
+verdicts NOT consumed; all rows adoption-pending scratch; 11x11 UNKNOWN

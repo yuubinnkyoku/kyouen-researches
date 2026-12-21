@@ -1,0 +1,20 @@
+MANIFEST-sha256.txt — crossroots-1805z-20261220 kit (K2742)
+all sha256 over the exact published bytes
+
+crossroots.js ff8475e496ddc689738a5ff4cf011fd1fe845df22ce1eba3be6be6bc789694d2
+runcrossroots.js bf31889a19606d624121ba6d3bc43e6724a3e61e81a00034ea097dd4642a6ef3
+predictk.js 2f76808cfaf84c9d53dc5f1890f9c2762a7213fc885e1c52ba1523a4a439bd3a
+validate-predictk.js bf049d2f37480f49dba66fdf55d452b2acf89c6f6f5cd415de19e358513e53b7
+gaprooted.js 6cbdfb40ddb2b54e2b1708c29fc06838409c1865c98673506fdaba838483175d
+README.md b3ab586d4587509945ef2b05e4eaf54be72637a7a511ec976e432803203a9687
+outputs/crossroots-battery.json 9130e278c341ade55bdcb1498ac516a11deffb9e83524a8fc324e0575eb2af7c
+outputs/gaprooted-battery.json fd4d78dd1e2aeb58a6e54734b4d0adea20a6d3024baff689c949af9a6d481459
+outputs/predict23-preregistered.json 5c613cf3a7185bfe41baa0caf3b89e9621997185125df0a636a54aff0b4ffbda
+outputs/predict26-preregistered.json a4ba3dac39cba81bd3625cbc00cb9c98cc1e8834a02baecb159aa4201e9eef0d
+
+determinism: crossroots-battery and gaprooted-battery verified byte-identical
+across 2 independent runs; predict23/predict26 fixed at generation time
+(sha256 above) before s44/s52 data publication.
+inputs: published prescan12..50.json (18 files, k=7..25 except 23) are NOT
+bundled; fetch from the published s12..s50 prescan kits (byte counts disclosed
+in the witness-above-1805z-20261220 kit README, same corpus).

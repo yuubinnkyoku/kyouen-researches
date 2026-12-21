@@ -1,0 +1,233 @@
+{
+ "templates": [
+  {
+   "k": 41,
+   "W": 15,
+   "clauses": 674,
+   "vars": 16,
+   "status": "UNSAT",
+   "boundary_height": 41,
+   "p0": 2297,
+   "drat": {
+    "rc": 0,
+    "out": "VERIFIED",
+    "lines": 27
+   },
+   "core": 71,
+   "det_ok": 71,
+   "det_bad": 0,
+   "det_prime": 2311
+  },
+  {
+   "k": 42,
+   "W": 15,
+   "clauses": 672,
+   "vars": 16,
+   "status": "UNSAT",
+   "boundary_height": 42,
+   "p0": 2409,
+   "drat": {
+    "rc": 0,
+    "out": "VERIFIED",
+    "lines": 42
+   },
+   "core": 75,
+   "det_ok": 75,
+   "det_bad": 0,
+   "det_prime": 2411
+  },
+  {
+   "k": 43,
+   "W": 15,
+   "clauses": 672,
+   "vars": 16,
+   "status": "UNSAT",
+   "boundary_height": 43,
+   "p0": 2524,
+   "drat": {
+    "rc": 0,
+    "out": "VERIFIED",
+    "lines": 37
+   },
+   "core": 71,
+   "det_ok": 71,
+   "det_bad": 0,
+   "det_prime": 2531
+  },
+  {
+   "k": 44,
+   "W": 16,
+   "clauses": 824,
+   "vars": 17,
+   "status": "UNSAT",
+   "boundary_height": 44,
+   "p0": 2641,
+   "drat": {
+    "rc": 0,
+    "out": "VERIFIED",
+    "lines": 26
+   },
+   "core": 77,
+   "det_ok": 77,
+   "det_bad": 0,
+   "det_prime": 2647
+  }
+ ],
+ "equality": [
+  {
+   "p": 2207,
+   "k": 41,
+   "W": 15,
+   "no_carry": false,
+   "equal": false,
+   "only_actual": 0,
+   "only_model": 4
+  },
+  {
+   "p": 2207,
+   "k": 42,
+   "W": 15,
+   "no_carry": false,
+   "equal": false,
+   "only_actual": 0,
+   "only_model": 2
+  },
+  {
+   "p": 2207,
+   "k": 43,
+   "W": 15,
+   "no_carry": false,
+   "equal": false,
+   "only_actual": 0,
+   "only_model": 2
+  },
+  {
+   "p": 2207,
+   "k": 44,
+   "W": 16,
+   "no_carry": false,
+   "equal": false,
+   "only_actual": 0,
+   "only_model": 4
+  },
+  {
+   "p": 2531,
+   "k": 41,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 2531,
+   "k": 42,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 2531,
+   "k": 43,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 2531,
+   "k": 44,
+   "W": 16,
+   "no_carry": false,
+   "equal": false,
+   "only_actual": 0,
+   "only_model": 4
+  },
+  {
+   "p": 2647,
+   "k": 41,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 2647,
+   "k": 42,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 2647,
+   "k": 43,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 2647,
+   "k": 44,
+   "W": 16,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 3251,
+   "k": 41,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 3251,
+   "k": 42,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 3251,
+   "k": 43,
+   "W": 15,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  },
+  {
+   "p": 3251,
+   "k": 44,
+   "W": 16,
+   "no_carry": true,
+   "equal": true,
+   "only_actual": 0,
+   "only_model": 0,
+   "full_status": "UNSAT"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "model": {
+  "n_points": 63,
+  "n_lines": 315,
+  "n_planes": 135,
+  "line_widths": [
+   3
+  ],
+  "plane_sizes": [
+   7
+  ],
+  "lines_per_point": [
+   15
+  ],
+  "planes_per_point": [
+   15
+  ],
+  "planes_per_line": [
+   3
+  ],
+  "degree": [
+   30
+  ],
+  "lambda_": 13,
+  "mu": 15,
+  "spectrum": {
+   "3": 35,
+   "-5": 27,
+   "30": 1
+  },
+  "srg_ok": true,
+  "plane_fano": true,
+  "n_pairs_on_line": 945
+ },
+ "double_counting": {
+  "line_incidence": "15|S| = 315 m  =>  |S| = 21 m",
+  "plane_incidence": "15|S| = 135 m  =>  |S| = 9 m",
+  "line": {
+   "0": {
+    "size": 0,
+    "size_max": true,
+    "possible": true
+   },
+   "1": {
+    "size": 21,
+    "size_max": true,
+    "possible": true
+   },
+   "2": {
+    "size": 42,
+    "size_max": true,
+    "possible": true
+   },
+   "3": {
+    "size": 63,
+    "size_max": true,
+    "possible": true
+   }
+  },
+  "plane": {
+   "0": {
+    "size": 0,
+    "possible": true
+   },
+   "1": {
+    "size": 9,
+    "possible": true
+   },
+   "2": {
+    "size": 18,
+    "possible": true
+   },
+   "3": {
+    "size": 27,
+    "possible": true
+   },
+   "4": {
+    "size": 36,
+    "possible": true
+   },
+   "5": {
+    "size": 45,
+    "possible": true
+   },
+   "6": {
+    "size": 54,
+    "possible": true
+   },
+   "7": {
+    "size": 63,
+    "possible": true
+   }
+  }
+ },
+ "cap": {
+  "k": 30,
+  "lmin": -5.000000000000007,
+  "hoffman": 9.00000000000001,
+  "hoffman_int": 9,
+  "alpha_exact": 7,
+  "cap21_possible": "False"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "k_hist": {
+    "6": 21824,
+    "7": 992,
+    "8": 620
+   },
+   "modulus": 41,
+   "name": "V1_d4_census",
+   "status": "PASS",
+   "total": 46128
+  },
+  {
+   "k_hist": {
+    "6": 16368,
+    "7": 1023,
+    "8": 930
+   },
+   "name": "V2_d6_census",
+   "status": "PASS",
+   "total": 49569
+  },
+  {
+   "d4": {
+    "closed": true,
+    "orbit_counts": {
+     "6": 704,
+     "7": 32,
+     "8": 20
+    },
+    "orbit_sizes": [
+     31
+    ]
+   },
+   "d4_combined": {
+    "6": 144,
+    "7": 8,
+    "8": 4
+   },
+   "d6": {
+    "closed": true,
+    "orbit_counts": {
+     "6": 528,
+     "7": 33,
+     "8": 30
+    },
+    "orbit_sizes": [
+     31
+    ]
+   },
+   "d6_combined": {
+    "6": 108,
+    "7": 9,
+    "8": 6
+   },
+   "name": "V3_orbits_mirror",
+   "status": "PASS",
+   "tau_mirror_hist": {
+    "6": 21824,
+    "7": 992,
+    "8": 620
+   }
+  },
+  {
+   "name": "V4_vieta_necessary",
+   "num_k8": 620,
+   "status": "PASS"
+  },
+  {
+   "e6_nonzero_all": true,
+   "keys_match": true,
+   "name": "V5_vieta_sufficient",
+   "num_T_sets": 620,
+   "status": "PASS"
+  },
+  {
+   "a2_zero": 0,
+   "all_k8_T_are_flats": true,
+   "flat_keys_eq_census": true,
+   "flats": 620,
+   "name": "V6_flats_theorem",
+   "status": "PASS",
+   "subspaces": 155
+  },
+  {
+   "name": "V7_subspace_survey",
+   "q128": {
+    "a2_zero": 127,
+    "subspaces_3dim": 11811
+   },
+   "q16": {
+    "a2_zero": 0,
+    "subspaces_3dim": 15
+   },
+   "q32": {
+    "a2_zero": 0,
+    "subspaces_3dim": 155
+   },
+   "q64": {
+    "a2_zero": 9,
+    "subspaces_3dim": 1395
+   },
+   "status": "PASS"
+  }
+ ],
+ "kit": "K1472-verify",
+ "modulus": 41
+}

@@ -1,0 +1,24 @@
+V0-manifest-pins: PASS 9 ok, 0 bad
+facts: 55 rows 1616..1670
+worklist: 63758 rows
+dupkey: intra=0 cross=0 (vs rows 1..1615)
+gate: rows=55 15M-resolved=49 30M-resolved=6 indef@30M=0
+third: A-lines rows=55 paired rows=55 two-impl agree=55
+derived in-lane: win=12 loss=43 indef=0
+  indef_rows=[]
+  loss_rows=[1616, 1617, 1619, 1620, 1622, 1623, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1633, 1634, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1647, 1648, 1649, 1650, 1651, 1652, 1654, 1655, 1656, 1657, 1658, 1661, 1662, 1663, 1665, 1667, 1668, 1670]
+CSV cross-check: 55 rows, mismatches=0
+verify-report win=(\d+): report=12 derived=12 OK
+verify-report loss=(\d+): report=43 derived=43 OK
+verify-report indef=(\d+): report=0 derived=0 OK
+verify-report two_impl_measured=(\d+): report=55 derived=55 OK
+verify-report agree=(\d+): report=55 derived=55 OK
+verify-report measured=(\d+): report=55 derived=55 OK
+verify-report rows_total=(\d+): report=55 derived=55 OK
+k18cal: gate 2x result=2 nodes=2794769, third result=2 nodes=3206199, key/legal match input csv
+lane log: START=66 (distinct rows=55, re-STARTs after interruptions=11) SKIP=371 15M-resolved=49 30M-completed=6 gate-indef-30m=0 thirdPairs=55 DONE=1
+
+=== SUMMARY ===
+problems: 0
+in-lane: win=12 loss=43 indef=0 (0 INDET, no external rows)
+two-impl: 55/55

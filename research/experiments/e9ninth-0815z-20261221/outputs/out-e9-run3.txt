@@ -1,0 +1,150 @@
+pi = 3.141592653589793238462643383279502884197169399375 err<=4.8E-58
+t*     = 0.17915978850248609206750698125045943087297809948139201
+alpha* = 4.38378594863405866402389253661821735213845186061412821
+S      = 0.910179721124454682608715515644937139240380756966
+c0     = 7.08115900013084562103232329212931615586048931452241693
+gamma  = 0.93990088737540188632766609997492143703057774806324933   (K2761)
+delta  = -1.2862120714677410069545066397167123518198587146139121   (K2762)
+
+(1) polynomial path vs closed-form path (G..R at b0, b0+-1):
+    b0-1: |G diff|=1.0E-62 |H diff|=5.0E-62 |K diff|=1.0E-61 |L diff|=1.0E-60 |M diff|=1.0E-61 |N diff|=3.0E-60 |P diff|=2.8E-59 |Q diff|=6.0E-59 |R reldiff|=1.9E-60
+    b0+0: |G diff|=1.0E-62 |H diff|=2.0E-63 |K diff|=6.0E-62 |L diff|=1.5E-61 |M diff|=1.1E-61 |N diff|=2.0E-61 |P diff|=9.0E-61 |Q diff|=1.0E-60 |R reldiff|=1.4E-61
+    b0+1: |G diff|=1.0E-62 |H diff|=1.0E-62 |K diff|=1.0E-62 |L diff|=4.0E-63 |M diff|=2.0E-63 |N diff|=1.5E-63 |P diff|=5.0E-64 |Q diff|=2.6E-64 |R reldiff|=7.0E-65
+    two-path agreement: PASS
+    G(c0) = +3.35E-59 (should be ~0)
+
+(2) regression vs K2764+K2765+K2766+K2767 published 60-digit values:
+    L(c0)   : prefix-match = PASS  (|full diff| = 4.1E-53, truncation tail)
+    H'(c0)  : prefix-match = PASS  (|full diff| = 5.2E-55, truncation tail)
+    H''(c0) : prefix-match = PASS  (|full diff| = 2.7E-54, truncation tail)
+    K'(c0)  : prefix-match = PASS  (|full diff| = 1.1E-53, truncation tail)
+    e4      : prefix-match = PASS  (|full diff| = 5.2E-54, truncation tail)
+    M(c0)   : prefix-match = PASS  (|full diff| = 9.8E-54, truncation tail)
+    K''(c0) : prefix-match = PASS  (|full diff| = 8.2E-53, truncation tail)
+    L'(c0)  : prefix-match = PASS  (|full diff| = 9.1E-54, truncation tail)
+    N(c0)   : prefix-match = PASS  (|full diff| = 9.8E-54, truncation tail)
+    K3rd(c0): prefix-match = PASS  (|full diff| = 9.2E-53, truncation tail)
+    L''(c0) : prefix-match = PASS  (|full diff| = 4.1E-54, truncation tail)
+    M'(c0)  : prefix-match = PASS  (|full diff| = 7.2E-54, truncation tail)
+    e5      : prefix-match = PASS  (|full diff| = 4.2E-54, truncation tail)
+    e6      : prefix-match = PASS  (|full diff| = 6.0E-54, truncation tail)
+    P(c0)   : prefix-match = PASS  (|full diff| = 4.6E-55, truncation tail)
+    L3rd(c0): prefix-match = PASS  (|full diff| = 4.6E-54, truncation tail)
+    M''(c0) : prefix-match = PASS  (|full diff| = 6.6E-54, truncation tail)
+    N'(c0)  : prefix-match = PASS  (|full diff| = 6.1E-53, truncation tail)
+    e7      : prefix-match = PASS  (|full diff| = 4.3E-53, truncation tail)
+    Q(c0)   : prefix-match = PASS  (|full diff| = 4.2E-53, truncation tail)
+    L4th(c0): prefix-match = PASS  (|full diff| = 8.2E-54, truncation tail)
+    M3rd(c0): prefix-match = PASS  (|full diff| = 2.0E-53, truncation tail)
+    N''(c0) : prefix-match = PASS  (|full diff| = 2.2E-54, truncation tail)
+    P'(c0)  : prefix-match = PASS  (|full diff| = 3.2E-54, truncation tail)
+    e8      : prefix-match = PASS  (|full diff| = 8.9E-53, truncation tail)
+    K2764+K2765+K2766+K2767 regression: PASS
+
+(3) fifth-order residual R6 = (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4 - M/j^5)*j^6 (O(1) expected):
+    j=10000 c=c0-2: R6 = -4.317079e-01
+    j=10000 c=c0+0: R6 = -1.414770e+00
+    j=10000 c=c0+2: R6 = -9.918728e-02
+    j=100000 c=c0-2: R6 = -4.317503e-01
+    j=100000 c=c0+0: R6 = -1.414986e+00
+    j=100000 c=c0+2: R6 = -9.932667e-02
+
+(3b) sixth-order residual R7 = (T_lo - F - G/j - H/j^2 - K/j^3 - L/j^4 - M/j^5 - N/j^6)*j^7 (O(1) expected):
+    j=10000 c=c0-2: R7 = +4.701617e-01
+    j=10000 c=c0+0: R7 = +2.396786e+00
+    j=10000 c=c0+2: R7 = +1.548895e+00
+    j=100000 c=c0-2: R7 = +4.702069e-01
+    j=100000 c=c0+0: R7 = +2.397141e+00
+    j=100000 c=c0+2: R7 = +1.549387e+00
+
+(3c) seventh-order residual R8 = (T_lo - ... - P/j^7)*j^8 (O(1) expected):
+    j=10000 c=c0-2: R8 = -5.018020e-01
+    j=10000 c=c0+0: R8 = -3.939670e+00
+    j=10000 c=c0+2: R8 = -5.462045e+00
+    j=100000 c=c0-2: R8 = -5.018493e-01
+    j=100000 c=c0+0: R8 = -3.940240e+00
+    j=100000 c=c0+2: R8 = -5.463397e+00
+
+(3d) eighth-order residual R9 = (T_lo - ... - Q/j^8)*j^9 (O(1) expected):
+    j=10000 c=c0-2: R9 = +5.264056e-01
+    j=10000 c=c0+0: R9 = +6.330173e+00
+    j=10000 c=c0+2: R9 = +1.502632e+01
+    j=100000 c=c0-2: R9 = +5.264545e-01
+    j=100000 c=c0+0: R9 = +6.331072e+00
+    j=100000 c=c0+2: R9 = +1.502966e+01
+
+(3e) ninth-order residual R10 = (T_lo - ... - R/j^9)*j^10 (O(1) expected):
+    j=10000 c=c0-2: R10 = -5.438015e-01
+    j=10000 c=c0+0: R10 = -9.989958e+00
+    j=10000 c=c0+2: R10 = -3.709569e+01
+    j=100000 c=c0-2: R10 = -5.438513e-01
+    j=100000 c=c0+0: R10 = -9.991356e+00
+    j=100000 c=c0+2: R10 = -3.710344e+01
+
+(4) closed-form e5:
+    M(c0)    = 0.80029108750687785034437112478574151691699946881235852
+    K''(c0)  = -0.1077577687989616623405682047459905348147009247859153   (= K_bb(b0)/alpha^2)
+    L'(c0)   = 0.10195686687661557083613560959641467884468381582782904   (= -L_b(b0)/alpha)
+    e5 = (-H'(c0)*e4 + H''(c0)*gamma*delta - K'(c0)*delta + K''(c0)*gamma^2/2 - L'(c0)*gamma + M(c0))/G'(c0)
+       = -3.1300811251019384960442384532284390890981282987576949
+       = -3.130081125102
+    K2764 recorded: e5 ~= -3.1301 (6-point COMPUTED + 4-point residual-size)
+
+(4b) closed-form e6:
+    N(c0)     = -1.4150095957673554532529885945763765858635221996160303
+    K3rd(c0)  = -0.0265180172605698175420762556953519729033034965221193   (= -K_bbb(b0)/alpha^3)
+    L''(c0)   = 0.21509510880626354261655238266707529511037942062407999   (= L_bb(b0)/alpha^2)
+    M'(c0)    = 0.03668243311531511096119313176133968624243222311399713   (= -M_b(b0)/alpha)
+    e6 = (-H'(c0)*e5 + H''(c0)*(gamma*e4+delta^2/2) - K'(c0)*e4 + K''(c0)*gamma*delta - K3rd(c0)*gamma^3/6 - L'(c0)*delta + L''(c0)*gamma^2/2 - M'(c0)*gamma + N(c0))/G'(c0)
+       = 5.33786813822061014871079799263873245415174504251404361
+       = 5.337868138221
+    observed e6_j at 10 Newton points (K2765): +5.338 stable
+
+(4c) closed-form e7:
+    P(c0)    = 2.39718005679289147336101254750057119351218402562852527
+    L3rd(c0) = 0.11621605293698401468087478187582222340374356622770146   (= -L_bbb(b0)/alpha^3)
+    M''(c0)  = -0.3382646942880136846483750298700032471674536111515672   (= M_bb(b0)/alpha^2)
+    N'(c0)   = -0.3995671458673406574966247682021774387247943268868787   (= -N_b(b0)/alpha)
+    e7 = (-H'(c0)*e6 + H''(c0)*(gamma*e5+delta*e4) - K'(c0)*e5 + K''(c0)*(gamma*e4+delta^2/2) - K3rd(c0)*gamma^2*delta/2 - L'(c0)*e4 + L''(c0)*gamma*delta - L3rd(c0)*gamma^3/6 - M'(c0)*delta + M''(c0)*gamma^2/2 - N'(c0)*gamma + P(c0))/G'(c0)
+       = -9.4721275002799825549678590604182858140600946926051242
+       = -9.472127500280
+    K2765 recorded: e7 ~= -9.4721 (10-point COMPUTED, prec=90 probe)
+
+(4d) closed-form e8:
+    Q(c0)    = -3.9403035055279107996743394813511484931381374485503005
+    L4th(c0) = 0.02499893549435634396925982792781542416661088799164149   (= L_bbbb(b0)/alpha^4)
+    M3rd(c0) = -0.3192282414072648767644707382445369729600998400675991   (= -M_bbb(b0)/alpha^3)
+    N''(c0)  = 0.40442150076835645166116007868179036512288240917836083   (= N_bb(b0)/alpha^2)
+    P'(c0)   = 1.18466494102686741322357835706309674612850283233600726   (= -P_b(b0)/alpha)
+    e8 = (-H'(c0)*e7 + H''(c0)*(gamma*e6+delta*e5+e4^2/2) - K'(c0)*e6 + K''(c0)*(gamma*e5+delta*e4) + K3rd(c0)*(-gamma^2*e4-gamma*delta^2)/2 - L'(c0)*e5 + L''(c0)*(gamma*e4+delta^2/2) - L3rd(c0)*gamma^2*delta/2 + L4th(c0)*gamma^4/24 - M'(c0)*e4 + M''(c0)*gamma*delta - M3rd(c0)*gamma^3/6 - N'(c0)*delta + N''(c0)*gamma^2/2 - P'(c0)*gamma + Q(c0))/G'(c0)
+       = 17.3258085787445917024710473426541159195191519249943892
+       = 17.325808578745
+    K2766 recorded: e8 ~= +17.3258 (10-point COMPUTED, prec=90 probe)
+
+(4e) closed-form e9:
+    R(c0)    = 6.33117223537960476137602740807334010953319196555238853
+    M4th(c0) = -0.1454608331492488622143036449467133857027545631514130   (= M_bbbb(b0)/alpha^4)
+    N3rd(c0) = 0.68217451615726763602365858801434744939297243020900308   (= -N_bbb(b0)/alpha^3)
+    P''(c0)  = -0.2318673469123754138873622260026732561308007544009426   (= P_bb(b0)/alpha^2)
+    Q'(c0)   = -2.7272333716754472542847428814932518213778328985488946   (= -Q_b(b0)/alpha)
+    L5th(c0) = 0 identically (L is degree 4 in b)
+    e9 = (-H'(c0)*e8 + H''(c0)*(gamma*e7+delta*e6+e4*e5) - K'(c0)*e7 + K''(c0)*(gamma*e6+delta*e5+e4^2/2) + K3rd(c0)*(-gamma^2*e5/2 - gamma*delta*e4 - delta^3/6) - L'(c0)*e6 + L''(c0)*(gamma*e5+delta*e4) + L3rd(c0)*(-gamma^2*e4-gamma*delta^2)/2 + L4th(c0)*gamma^3*delta/6 - M'(c0)*e5 + M''(c0)*(gamma*e4+delta^2/2) - M3rd(c0)*gamma^2*delta/2 + M4th(c0)*gamma^4/24 - N'(c0)*e4 + N''(c0)*gamma*delta - N3rd(c0)*gamma^3/6 - P'(c0)*delta + P''(c0)*gamma^2/2 - Q'(c0)*gamma + R(c0))/G'(c0)
+       = -32.450494479133386159755167651777564972782722396265358
+       = -32.450494479133
+    K2767 recorded: e9 ~= -32.4509 (9-point COMPUTED, prec=90 probe)
+(5) 60-digit Newton crossings: gamma_j = gamma + delta/j + e4/j^2 + e5/j^3 + e6/j^4 + e7/j^5 + e8/j^6 + e9/j^7:
+    j=      52404: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939876343922  e8_j = +17.3252  e9_j = -32.4493  e10_j = +61.94
+    j=    2781506: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900424960  e8_j = +17.3258  e9_j = -13.4456  e10_j = +52862359.38
+    j=   12404542: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900783687  e8_j = +18.3952  e9_j = +13265002.4345  e10_j = +164546682362994.53
+    j=   17216060: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900812665  e8_j = +32.0481  e9_j = +253459121.4475  e10_j = +4363568001056858.50
+    j=  100000000: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900874513  e8_j = +19072866.1589  e9_j = +1907284883308440.7500  e10_j = +190728488330847311626240.00
+    j= 1000000000: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900886089  e8_j = +1908005850078559.0000  e9_j = +1908005850078541521092608.0000  e10_j = +1908005850078541681961054748278784.00
+    j=   23588138: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900832847  e8_j = +200.1710  e9_j = +4312977920.2070  e10_j = +101735119138243088.00
+    j=   31585695: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900846654  e8_j = +1906.8704  e9_j = +59682580214.2841  e10_j = +1885115776486384896.00
+    j=   39583252: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900854882  e8_j = +11511.9297  e9_j = +454993804369.7173  e10_j = +18010134418089717760.00
+    j=   58764405: T_lo(x*)-1 = +0.00e+00  gamma_j = 0.939900865488  e8_j = +271266.8337  e9_j = +15939815935072.6152  e10_j = +936693799235967778816.00
+
+SUMMARY: e9 = -32.450494479133386159755167651777564972782722396265358
+  x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + d3/j^3 + d4/j^4 + d5/j^5 + d6/j^6 + d7/j^7 + d8/j^8 + O(j^-9),
+  d8 = -e9 = 32.450494479133
+  gamma_j = gamma + delta/j + e4/j^2 + e5/j^3 + e6/j^4 + e7/j^5 + e8/j^6 + e9/j^7 + O(j^-8)  [PROVED-level derivation, 60-digit]

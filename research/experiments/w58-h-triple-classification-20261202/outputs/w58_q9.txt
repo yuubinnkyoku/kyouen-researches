@@ -1,0 +1,14 @@
+q=9 NP=820 |G0|=524880 (expected 524880)
+H-triples total=121485 expected=121485 match=true families=1,2,3,4,5,6
+F5 Burnside closed form N(q)=2 (n3=1) matches class count
+F1: count=77760 (pred 77760 OK) orbits=4 (pred 4 OK) sizes={"19440":4} stab-int=true stab=27,27,27,27
+F2: count=29160 (pred 29160 OK) orbits=1 (pred 1 OK) sizes={"29160":1} stab-int=true stab=18
+F3: count=3645 (pred 3645 OK) orbits=1 (pred 1 OK) sizes={"3645":1} stab-int=true stab=144
+F4: count=360 (pred 360 OK) orbits=1 (pred 1 OK) sizes={"360":1} stab-int=true stab=1458
+F5: count=840 (pred 840 OK) orbits=2 (pred 2 OK) sizes={"120":1,"720":1} stab-int=true stab=4374,729
+F6: count=9720 (pred 9720 OK) orbits=2 (pred 2 OK) sizes={"4860":2} stab-int=true stab=108,108
+F5 classes=2 (anharmonic) per-class-orbit-counts=[1,1] class-counts=[120,720]
+F5 class<->orbit bijection OK (2 orbits = 2 classes)
+F6 chi-split: chi=-1:n=4860 chi=1:n=4860 per-chi-orbits=[1,1]
+F6 chi<->orbit bijection OK (2 orbits)
+RESULT w58 q=9: ALL PASS ms=159

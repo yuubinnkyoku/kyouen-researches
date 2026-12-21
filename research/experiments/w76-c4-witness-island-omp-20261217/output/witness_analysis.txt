@@ -1,0 +1,43 @@
+| k | d | H points | L points | empty pairs e | k-coords h-e | H used | L used | runs | diff vs lower half |
+|---:|---:|---:|---:|---|---|---:|---:|---:|---:|
+| 7 | 1096 | 573 | 528 | 946,1098,1101 | 157,5,2 | 572 | 527 | 519 | 1148 |
+| 8 | 1095 | 571 | 530 | 1041,1102,1103 | 62,1,0 | 570 | 529 | 505 | 1144 |
+| 9 | 1094 | 536 | 565 | 1006,1102,1103 | 97,1,0 | 535 | 564 | 488 | 1074 |
+| 41 | 1062 | 600 | 501 | 305,446,683 | 798,657,420 | 599 | 500 | 480 | 1202 |
+| 42 | 1061 | 509 | 592 | 816,1056,1073 | 287,47,30 | 508 | 591 | 506 | 1020 |
+| 43 | 1060 | 526 | 575 | 631,1036,1056 | 472,67,47 | 525 | 574 | 510 | 1054 |
+| 44 | 1059 | 513 | 588 | 211,634,1056 | 892,469,47 | 512 | 587 | 473 | 1028 |
+
+empty pair r=p-2e and e-d:
+7 [(946, 315, -150), (1098, 11, 2), (1101, 5, 5)]
+8 [(1041, 125, -54), (1102, 3, 7), (1103, 1, 8)]
+9 [(1006, 195, -88), (1102, 3, 8), (1103, 1, 9)]
+41 [(305, 1597, -757), (446, 1315, -616), (683, 841, -379)]
+42 [(816, 575, -245), (1056, 95, -5), (1073, 61, 12)]
+43 [(631, 945, -429), (1036, 135, -24), (1056, 95, -4)]
+44 [(211, 1785, -848), (634, 939, -425), (1056, 95, -3)]
+
+pairwise symdiff / intersection / same-label:
+7-8 {'intersection': 600, 'symdiff': 1004, 'same_pair_label': 597, 'same_L_or_H_pair_choice': 597}
+7-9 {'intersection': 490, 'symdiff': 1224, 'same_pair_label': 487, 'same_L_or_H_pair_choice': 487}
+7-41 {'intersection': 521, 'symdiff': 1162, 'same_pair_label': 518, 'same_L_or_H_pair_choice': 518}
+7-42 {'intersection': 412, 'symdiff': 1380, 'same_pair_label': 409, 'same_L_or_H_pair_choice': 409}
+7-43 {'intersection': 534, 'symdiff': 1136, 'same_pair_label': 531, 'same_L_or_H_pair_choice': 531}
+7-44 {'intersection': 501, 'symdiff': 1202, 'same_pair_label': 498, 'same_L_or_H_pair_choice': 498}
+8-9 {'intersection': 651, 'symdiff': 902, 'same_pair_label': 650, 'same_L_or_H_pair_choice': 648}
+8-41 {'intersection': 546, 'symdiff': 1112, 'same_pair_label': 543, 'same_L_or_H_pair_choice': 543}
+8-42 {'intersection': 633, 'symdiff': 938, 'same_pair_label': 630, 'same_L_or_H_pair_choice': 630}
+8-43 {'intersection': 354, 'symdiff': 1496, 'same_pair_label': 351, 'same_L_or_H_pair_choice': 351}
+8-44 {'intersection': 715, 'symdiff': 774, 'same_pair_label': 712, 'same_L_or_H_pair_choice': 712}
+9-41 {'intersection': 423, 'symdiff': 1358, 'same_pair_label': 420, 'same_L_or_H_pair_choice': 420}
+9-42 {'intersection': 636, 'symdiff': 932, 'same_pair_label': 633, 'same_L_or_H_pair_choice': 633}
+9-43 {'intersection': 385, 'symdiff': 1434, 'same_pair_label': 382, 'same_L_or_H_pair_choice': 382}
+9-44 {'intersection': 813, 'symdiff': 578, 'same_pair_label': 810, 'same_L_or_H_pair_choice': 810}
+41-42 {'intersection': 558, 'symdiff': 1088, 'same_pair_label': 555, 'same_L_or_H_pair_choice': 555}
+41-43 {'intersection': 629, 'symdiff': 946, 'same_pair_label': 626, 'same_L_or_H_pair_choice': 626}
+41-44 {'intersection': 427, 'symdiff': 1350, 'same_pair_label': 424, 'same_L_or_H_pair_choice': 424}
+42-43 {'intersection': 501, 'symdiff': 1202, 'same_pair_label': 499, 'same_L_or_H_pair_choice': 498}
+42-44 {'intersection': 643, 'symdiff': 918, 'same_pair_label': 641, 'same_L_or_H_pair_choice': 640}
+43-44 {'intersection': 316, 'symdiff': 1572, 'same_pair_label': 314, 'same_L_or_H_pair_choice': 313}
+
+common points all 7: [0, 14, 33, 112, 135, 544, 562, 717, 907] union size: 2199

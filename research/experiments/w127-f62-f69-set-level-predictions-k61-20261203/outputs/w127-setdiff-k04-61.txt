@@ -1,0 +1,57 @@
+# w127 f=62..69 set-level predictions, w125 methodology (k=4..61, both sides)
+# universe rows (k,side,pat): 7421 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_5 = 590
+#   dead_25 = 590
+#   dead_32 = 6809
+#   dead_34 = 6002
+#   dead_38 = 6002
+#   dead_39 = 1267
+#   dead_57 = 1267
+#   dead_58 = 6030
+#   dead_62 = 6002
+#   dead_63 = 1915
+#   dead_64 = 6809
+#   dead_65 = 590
+#   dead_66 = 6567
+#   dead_67 = 0
+#   dead_68 = 6664
+#   dead_69 = 1291
+
+== pair f=34 vs f=62 [invariant] 2p-family 2·17 vs 2·31 (w127 NEW: 2p+1=63 composite, no f+1-block, no split predicted at any k<=61)
+   |D_34|=6002  |D_62|=6002  |D_a∩D_b|=6002  only-34=0  only-62=0
+   SET-IDENTITY: YES (D_34 = D_62 as sets)
+   per-k-row count equality: ALL 116 ROWS EQUAL
+
+== pair f=32 vs f=64 [invariant] 2-power family (w127 NEW: 128/256-cyl windows empty at k<=61)
+   |D_32|=6809  |D_64|=6809  |D_a∩D_b|=6809  only-32=0  only-64=0
+   SET-IDENTITY: YES (D_32 = D_64 as sets)
+   per-k-row count equality: ALL 116 ROWS EQUAL
+
+== pair f=39 vs f=57 [invariant] 3p-family 3·13 vs 3·19 (w124 count-level 1267, set-level check NEW)
+   |D_39|=1267  |D_57|=1267  |D_a∩D_b|=1267  only-39=0  only-57=0
+   SET-IDENTITY: YES (D_39 = D_57 as sets)
+   per-k-row count equality: ALL 48 ROWS EQUAL
+
+== pair f=39 vs f=69 [contrast] 3p-family break at p=23 (w124 README prediction: C(47) fires, 2p+1=47 prime)
+   |D_39|=1267  |D_69|=1291  |D_a∩D_b|=1267  only-39=0  only-69=24
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 47|gsplit:24vs40 47|npgl:12vs20
+   only-f69 by k: k=47:24
+   only-f69 by k,side: 47 npgl:8 47 gsplit:16
+   only-f69 sample keys (<=20): 47|npgl|010000000 ; 47|npgl|000000000 ; 47|npgl|101000000 ; 47|npgl|111101000 ; 47|npgl|000010100 ; 47|npgl|010010100 ; 47|npgl|101010100 ; 47|npgl|111111100 ; 47|gsplit|0010000000 ; 47|gsplit|1000000000 ; 47|gsplit|0101000000 ; 47|gsplit|1101000000 ; 47|gsplit|1010000000 ; 47|gsplit|0000000000 ; 47|gsplit|0111101000 ; 47|gsplit|1111101000 ; 47|gsplit|0000010000 ; 47|gsplit|1010010100 ; 47|gsplit|1000010100 ; 47|gsplit|1101010100
+
+== pair f=5 vs f=65 [invariant] product 5->65=5·13 (w127 NEW: 13-slack 169-cyl empty, C(131) window empty)
+   |D_5|=590  |D_65|=590  |D_a∩D_b|=590  only-5=0  only-65=0
+   SET-IDENTITY: YES (D_5 = D_65 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+== pair f=25 vs f=65 [invariant] product 25->65 (w127 NEW: same MW conditions)
+   |D_25|=590  |D_65|=590  |D_a∩D_b|=590  only-25=0  only-65=0
+   SET-IDENTITY: YES (D_25 = D_65 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+(node:3076) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

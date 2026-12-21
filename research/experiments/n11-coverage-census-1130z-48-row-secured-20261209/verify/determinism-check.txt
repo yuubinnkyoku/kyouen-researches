@@ -1,0 +1,20 @@
+Determinism check, n11 coverage census 1130Z edition (2026-12-09).
+
+Run 1: dupkey_ledger_v4.py -> verify/parser-run1.log
+       class_planner_v4.py  -> verify/planner-run1.log
+Run 2 (fresh invocation, same pinned inputs):
+       dupkey_ledger_v4.py -> verify/parser-run2.log
+       class_planner_v4.py -> verify/planner-run2.log
+
+Byte-identical across runs (cmp):
+  output/ledger-v2-report.txt   OK
+  output/closed-groups.csv      OK
+  output/class-planner.csv      OK
+  output/closeout-queue.csv     OK
+  output/key-secured-gain.txt   OK
+
+Snapshot reassembly: input/raw-done-snapshot.txt.part1of5..5of5
+rejoined == input/raw-done-snapshot.txt (cmp byte-exact; 12,627 lines,
+59 sections, 76 gather DIRS of which 17 carry no r*.done markers).
+
+DETERMINISM_OK=5 DETERMINISM_BAD=0

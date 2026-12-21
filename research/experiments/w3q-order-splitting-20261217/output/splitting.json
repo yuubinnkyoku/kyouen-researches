@@ -1,0 +1,4790 @@
+{
+ "boards": [
+  {
+   "board": "doily",
+   "cells": [
+    {
+     "actual": [],
+     "agree": true,
+     "covered": false,
+     "predicted": [],
+     "prime": 2
+    },
+    {
+     "actual": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "agree": false,
+     "covered": false,
+     "predicted": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "prime": 3
+    },
+    {
+     "actual": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "agree": false,
+     "covered": false,
+     "predicted": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "prime": 5
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 7
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 11
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 13
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 17
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 19
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 23
+    }
+   ],
+   "critical_invariants": [
+    5,
+    5,
+    5,
+    15,
+    45,
+    45,
+    45,
+    45
+   ],
+   "discriminant": -180,
+   "discriminant_factors": {
+    "2": 2,
+    "3": 2,
+    "5": 1
+   },
+   "laplacian_eigenvalues": [
+    0,
+    5,
+    9
+   ],
+   "multiplicities": [
+    1,
+    9,
+    5
+   ],
+   "order": [
+    2,
+    2
+   ],
+   "points": 15
+  },
+  {
+   "board": "GQ(2,4)",
+   "cells": [
+    {
+     "actual": [],
+     "agree": true,
+     "covered": false,
+     "predicted": [],
+     "prime": 2
+    },
+    {
+     "actual": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "agree": false,
+     "covered": false,
+     "predicted": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "prime": 3
+    },
+    {
+     "actual": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "agree": true,
+     "covered": false,
+     "predicted": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "prime": 5
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 7
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 11
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 13
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 17
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 19
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 23
+    }
+   ],
+   "critical_invariants": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    45,
+    135,
+    135,
+    135,
+    135,
+    135
+   ],
+   "discriminant": -810,
+   "discriminant_factors": {
+    "2": 1,
+    "3": 4,
+    "5": 1
+   },
+   "laplacian_eigenvalues": [
+    0,
+    9,
+    15
+   ],
+   "multiplicities": [
+    1,
+    20,
+    6
+   ],
+   "order": [
+    2,
+    4
+   ],
+   "points": 27
+  },
+  {
+   "board": "W(3,3)",
+   "cells": [
+    {
+     "actual": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "agree": false,
+     "covered": false,
+     "predicted": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "prime": 2
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": false,
+     "predicted": [],
+     "prime": 3
+    },
+    {
+     "actual": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "agree": false,
+     "covered": false,
+     "predicted": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "prime": 5
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 7
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 11
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 13
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 17
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 19
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 23
+    }
+   ],
+   "critical_invariants": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    40,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160
+   ],
+   "discriminant": -960,
+   "discriminant_factors": {
+    "2": 6,
+    "3": 1,
+    "5": 1
+   },
+   "laplacian_eigenvalues": [
+    0,
+    10,
+    16
+   ],
+   "multiplicities": [
+    1,
+    24,
+    15
+   ],
+   "order": [
+    3,
+    3
+   ],
+   "points": 40
+  },
+  {
+   "board": "H(3,4)",
+   "cells": [
+    {
+     "actual": [],
+     "agree": true,
+     "covered": false,
+     "predicted": [],
+     "prime": 2
+    },
+    {
+     "actual": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "agree": false,
+     "covered": false,
+     "predicted": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "prime": 3
+    },
+    {
+     "actual": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "agree": false,
+     "covered": false,
+     "predicted": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "prime": 5
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 7
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 11
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 13
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 17
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 19
+    },
+    {
+     "actual": [],
+     "agree": true,
+     "covered": true,
+     "predicted": [],
+     "prime": 23
+    }
+   ],
+   "critical_invariants": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    15,
+    15,
+    15,
+    15,
+    45,
+    45,
+    45,
+    45,
+    45,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135,
+    135
+   ],
+   "discriminant": -810,
+   "discriminant_factors": {
+    "2": 1,
+    "3": 4,
+    "5": 1
+   },
+   "laplacian_eigenvalues": [
+    0,
+    9,
+    15
+   ],
+   "multiplicities": [
+    1,
+    20,
+    24
+   ],
+   "order": [
+    4,
+    2
+   ],
+   "points": 45
+  }
+ ],
+ "calibration": [
+  {
+   "graph": "K2",
+   "sandpile_invariants": []
+  },
+  {
+   "graph": "K3",
+   "sandpile_invariants": [
+    3
+   ]
+  },
+  {
+   "graph": "K4",
+   "sandpile_invariants": [
+    4,
+    4
+   ]
+  },
+  {
+   "graph": "K5",
+   "sandpile_invariants": [
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "cell": {
+    "actual": [
+     1,
+     1
+    ],
+    "agree": true,
+    "covered": true,
+    "free_rank_predicted": 0,
+    "nontrivial": true,
+    "nullity": 0,
+    "predicted": [
+     1,
+     1
+    ],
+    "prime": 5
+   },
+   "graph": "C4",
+   "polynomial": "x^2+1"
+  },
+  {
+   "cell": {
+    "actual": [
+     1
+    ],
+    "agree": true,
+    "covered": true,
+    "free_rank_predicted": 0,
+    "nontrivial": true,
+    "nullity": 0,
+    "predicted": [
+     1
+    ],
+    "prime": 17
+   },
+   "graph": "K5",
+   "polynomial": "x^2+1"
+  },
+  {
+   "cell": {
+    "actual": [
+     1,
+     1
+    ],
+    "agree": true,
+    "covered": true,
+    "free_rank_predicted": 0,
+    "nontrivial": true,
+    "nullity": 0,
+    "predicted": [
+     1,
+     1
+    ],
+    "prime": 5
+   },
+   "graph": "Q3",
+   "polynomial": "x^2+1"
+  }
+ ],
+ "gates": {
+  "failed": 0,
+  "failures": [],
+  "passed": 900
+ },
+ "rows": [
+  {
+   "actual": [
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    3
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1,
+    1,
+    3
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    1
+   ],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    2
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1
+   ],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    2
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    2
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1
+   ],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1
+   ],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K5 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    2,
+    5
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1,
+    1,
+    2,
+    3
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    1
+   ],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C4 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    3,
+    3,
+    4
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    3
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    1
+   ],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:C6 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    3,
+    3,
+    6
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1
+   ],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    2
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    2
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Q3 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    1
+   ],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1
+   ],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    3
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    2
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:Petersen [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1,
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [
+    1,
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+1]",
+   "polynomial": "x^2+1",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    1,
+    4
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [
+    1
+   ],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^2+x+2]",
+   "polynomial": "x^2+x+2",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    2
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    2
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": false,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 0,
+   "nontrivial": true,
+   "nullity": 0,
+   "object": "adj:K33 [x^3-x+1]",
+   "polynomial": "x^3-x+1",
+   "predicted": [
+    1
+   ],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K2",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [
+    1,
+    1
+   ],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    2,
+    2
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [
+    2,
+    2,
+    2
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:K5",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    2
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [
+    1,
+    1,
+    2
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C4",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [
+    2
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [
+    1,
+    1
+   ],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:C6",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    3,
+    3
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [
+    1
+   ],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [
+    1
+   ],
+   "prime": 3
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Q3",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 23
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 2
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 3
+  },
+  {
+   "actual": [
+    1,
+    1,
+    1
+   ],
+   "agree": false,
+   "covered": false,
+   "free_rank_predicted": 1,
+   "nontrivial": true,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "prime": 5
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 7
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 11
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 13
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 17
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 19
+  },
+  {
+   "actual": [],
+   "agree": true,
+   "covered": true,
+   "free_rank_predicted": 1,
+   "nontrivial": false,
+   "nullity": 1,
+   "object": "lap:Petersen",
+   "polynomial": "x",
+   "predicted": [],
+   "prime": 23
+  }
+ ],
+ "sharpness": [
+  {
+   "cell": {
+    "actual": [],
+    "agree": false,
+    "covered": false,
+    "free_rank_predicted": 1,
+    "nontrivial": true,
+    "nullity": 1,
+    "predicted": [
+     1
+    ],
+    "prime": 2
+   },
+   "critical_invariants": [],
+   "witness": "K2 laplacian"
+  },
+  {
+   "cell": {
+    "actual": [
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "agree": false,
+    "covered": false,
+    "free_rank_predicted": 1,
+    "nontrivial": true,
+    "nullity": 1,
+    "predicted": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "prime": 3
+   },
+   "critical_invariants": [
+    5,
+    5,
+    5,
+    15,
+    45,
+    45,
+    45,
+    45
+   ],
+   "witness": "doily laplacian"
+  },
+  {
+   "cell": {
+    "actual": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "agree": false,
+    "covered": false,
+    "free_rank_predicted": 1,
+    "nontrivial": true,
+    "nullity": 1,
+    "predicted": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "prime": 5
+   },
+   "critical_invariants": [
+    5,
+    5,
+    5,
+    15,
+    45,
+    45,
+    45,
+    45
+   ],
+   "witness": "doily laplacian"
+  }
+ ],
+ "sweep": {
+  "cells": 288,
+  "covered": 237,
+  "nontrivial": 26,
+  "uncovered": 51,
+  "uncovered_disagreements": 18
+ },
+ "theorem": "coker f(A) (x) Z_(p) = (+)_i (Z/p^{v_p(f(lambda_i))}Z)^{n_i} for p not dividing disc"
+}

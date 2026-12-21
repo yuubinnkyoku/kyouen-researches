@@ -1,0 +1,175 @@
+{
+  "board": {
+    "points": 40,
+    "lines": 40,
+    "points_per_line": 4,
+    "lines_per_point": 4,
+    "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 mod 3",
+    "point_ordering": "the 40 one-dimensional subspaces, canonical representative (first nonzero coordinate 1), lexicographic in (a,b,c,d)",
+    "line_ordering": "the 40 totally isotropic 2-spaces, sorted by their sorted point-index tuple",
+    "checks": {
+      "num_points": 40,
+      "num_lines": 40,
+      "points_per_line": [
+        4
+      ],
+      "lines_per_point": [
+        4
+      ],
+      "total_flags": 160,
+      "max_lines_through_point_pair": 1,
+      "gq_axiom_point_off_line": true,
+      "point_graph": {
+        "degree": [
+          12
+        ],
+        "lambda": [
+          2
+        ],
+        "mu": [
+          4
+        ],
+        "srg": "srg(40,12,2,4)"
+      }
+    }
+  },
+  "tau": 11,
+  "count_minimum": 360,
+  "counts_by_exact_size": {
+    "10": 0,
+    "11": 360,
+    "12": 10480,
+    "12_note": "10440 = 360*29 extensions of an 11-set by one point; plus 40 blocking 12-sets with no blocking 11-subset; matches independent_near and independent_maxset"
+  },
+  "family_matches_others": true,
+  "family_match_details": {
+    "independent_dual": {
+      "explicit_list": true,
+      "n_sets": 360,
+      "point_ordering": "different (dual Q(4,3) model); matched by an explicit point-graph isomorphism anchored at 0->0",
+      "incidence_compatible": true,
+      "equal_family": true,
+      "intersection": 360
+    },
+    "independent_maxset": {
+      "explicit_list": true,
+      "n_sets": 360,
+      "same_board_ordering": true,
+      "comparison": "complements of the 360 maximum (29-point) line-free sets",
+      "equal_family": true,
+      "intersection": 360
+    },
+    "independent_near": {
+      "explicit_list": false,
+      "note": "result.json contains counts only (no list of the 360 sets)",
+      "count_11": 360,
+      "verified_blocking": {
+        "sets": 360,
+        "distinct": 360,
+        "all_blocking": true
+      },
+      "consistent": true,
+      "count_12_matches": true
+    }
+  },
+  "line_intersection_histogram": {
+    "0": 0,
+    "1": 36,
+    "2": 4,
+    "3": 0,
+    "4": 0
+  },
+  "line_intersection_histogram_note": "identical for all 360 sets (single combinatorial type)",
+  "line_degree_histogram": {
+    "0": 3,
+    "1": 8
+  },
+  "line_degree_histogram_note": "multiset over p in C of the number of other points of C collinear with p; equals the number of lines through p meeting C in >=2 points; identical for all 360 sets",
+  "mutually_collinear_counts": {
+    "pairs": 4,
+    "triples": 0,
+    "quadruples": 0
+  },
+  "contains_whole_line": false,
+  "union_of_two_disjoint_4_cliques": false,
+  "structure": {
+    "parametrisation": "C(P,U) = (perp(P) \\ (U u {P})) u (perp(U) \\ {P})",
+    "conditions": "P is a point; U is a 2-dimensional subspace (projective line) of the polar plane perp(P) with P not in U; equivalently U is non-isotropic and P is a point of perp(U); 9 choices of U per P",
+    "equivalent_forms": [
+      "(perp(P) symdiff perp(U)) \\ U",
+      "(polar plane perp(P) minus the projective line U and the point P) union (the 3 points of perp(U) other than P)",
+      "obtained from the 12-point blocking set H_P=perp(P)\\{P} by deleting the 4-point projective line U and adding the 3 points of perp(U)\\{P}"
+    ],
+    "count": "40 * 9 = 360 = count_minimum; the map (P,U)->C is a bijection (each C has a unique representation)",
+    "induced_collinearity_graph": "4 disjoint edges + 3 isolated vertices",
+    "line_intersections": "the 4 lines through P meet C in 2 points each; the other 36 lines meet C in exactly 1 point",
+    "point_profile": "|C n H_Q| = 8 (Q=P), 5 (the 4 points of U), 4 (the 24 points outside perp(P) u perp(U)), 1 (the 8 points of C n H_P), 0 (the 3 points of C \\ H_P = perp(U)\\{P}); identical for all 360 sets",
+    "complement": "L = V \\ C = (V \\ (perp(P) u perp(U))) u U u {P}, a maximum 29-point line-free set; 36 lines carry 3 points of L and the 4 lines through P carry 2"
+  },
+  "hypotheses": [
+    {
+      "name": "a_union_of_a_line_and_something",
+      "verdict": false,
+      "evidence": "0/360 sets contain a whole line (every line meets C in at most 2 points), so no decomposition 'line + 7 points', '2 lines + 3 points', etc. is possible (0/360 contain 2 disjoint lines). The true decomposition is C(P,U) above: a polar plane minus a projective line and a point, plus the 3 non-polar points of the polar projective line."
+    },
+    {
+      "name": "b_cap_dual_complement_plane_minus_point",
+      "verdict": false,
+      "evidence": "C itself is a cap (no 3 collinear: 0 lines meet C in 3 or 4 points) and its complement L is a maximum 29-point line-free set, but L is not a cap (36 lines carry 3 points of L) and C is contained in no polar 12-set H_P (0/360), so the suggested 'plane-minus-a-point plus something' shape is false. The correct shape is L=(V\\(perp(P) u perp(U))) u U u {P}."
+    },
+    {
+      "name": "c_inside_a_polar_plane_minus_point_12_set",
+      "verdict": false,
+      "evidence": "0/360 sets C satisfy C subset H_P for any of the 40 points P. Reason: deleting one point q from H_P leaves every line through q not through P uncovered, so no 11-subset of H_P is blocking. What is true: each C meets exactly one H_P in 8 points; H_P\\C is a projective line U with P not in U, and C\\H_P = perp(U)\\{P} (3 points)."
+    },
+    {
+      "name": "d_unique_or_multiple_polar_containment",
+      "verdict": false,
+      "evidence": "The number of H_P containing a given C is 0 for all 360 sets (neither exactly one nor several). The unique statement that does hold: each C has a unique point P with |C n H_P| = 8, and then H_P\\C is a projective line U not through P while C\\H_P = perp(U)\\{P}."
+    },
+    {
+      "name": "e_single_orbit_under_Sp(4,3)",
+      "verdict": true,
+      "evidence": "Explicit enumeration of Sp(4,3) (51840 matrices, all preserving B). The orbit of one C has 360 elements = the whole family; stabiliser 144 in Sp(4,3) (72 in PGSp(4,3)=Sp/{+-I}); 360*144=51840."
+    },
+    {
+      "name": "uniform_combinatorial_type",
+      "verdict": true,
+      "evidence": "All 360 sets have intersection histogram (n0,n1,n2,n3,n4)=(0,36,4,0,0) and line-degree multiset {0^3,1^8}; pairs/triples/quadruples of mutually collinear points = 4/0/0."
+    },
+    {
+      "name": "four_disjoint_collinear_pairs_plus_three_isolated_points",
+      "verdict": true,
+      "evidence": "Induced collinearity graph on C is 4K2 + 3K1 for all 360 sets: exactly 4 collinear pairs on 4 pairwise disjoint lines, and 3 points isolated in C. The 4 pair lines are concurrent in a unique point P not in C (360/360)."
+    },
+    {
+      "name": "structure_formula_and_bijection",
+      "verdict": true,
+      "evidence": "Forward construction over all (P,U) (40 points x 9 projective lines U in perp(P) not through P) yields 360 distinct sets, exactly the searched family, and each set has exactly one representation (P,U)."
+    },
+    {
+      "name": "every_minimum_blocking_set_is_a_cap",
+      "verdict": true,
+      "evidence": "0/360 sets have 3 collinear points (n3=n4=0), so each is an 11-point cap (no three collinear) that happens to block."
+    },
+    {
+      "name": "union_of_two_disjoint_4_cliques",
+      "verdict": false,
+      "evidence": "0/360: C contains no 4-clique of the collinearity graph at all (a 4-clique would be a whole line)."
+    }
+  ],
+  "orbit_size": 360,
+  "stabiliser_size": 144,
+  "stabiliser_size_projective": 72,
+  "group_order": 51840,
+  "group": "Sp(4,3) acting on the 40 points; kernel {+-I} acts trivially, so the effective group is PGSp(4,3) of order 25920",
+  "search": {
+    "algorithm": "uncovered-line bitmask branching, budget 11, prune uncovered > 4*budget, branch on lowest-index uncovered line, duplicate-free via a set of 40-bit masks",
+    "nodes_budget_10": 2125,
+    "nodes_budget_11": 132797,
+    "seconds_10_11": 0.104,
+    "nodes_budget_12": 2393949,
+    "seconds_group": 1.997
+  },
+  "runtime_seconds": 4.209
+}

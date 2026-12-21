@@ -1,0 +1,91 @@
+{
+ "ag2_11_note": "AG(2,11) is odd characteristic: hyperovals do not exist; q=8 closed form has no direct 11x11 instance. Bookkeeping only.",
+ "general_even_q_conditional": {
+  "conditions": [
+   "all hyperovals regular",
+   "unique conic inside each hyperoval",
+   "unique hyperoval containment of each nucleus-type 6-cap"
+  ],
+  "formula": "NC_6^hyp(q) = q^3*(q-1)^2/2*C(q+1,5) + q^3*(q^2-1)/2*C(q-1,5)",
+  "status": "conditions machine-verified at q=8 only; q>=16 irregular hyperovals exist, formula not claimed there"
+ },
+ "q4_contrast": {
+  "ag6_caps": 48,
+  "ag6_equals_fully_affine_hyperovals": true,
+  "conics": 1008,
+  "conics_by_affine_k": {
+   "3": 480,
+   "4": 240,
+   "5": 288
+  },
+  "fully_affine_hyperovals": 48,
+  "hyperovals_pg24": 168,
+  "note": "q=4: every hyperoval has 6 (conic,nucleus) representations; the naive per-conic sum 288 overcounts the 48 AG 6-caps by multiplicity 6. Uniqueness (and hence the closed form as a set count) first holds at q=8.",
+  "nucleus_affine_by_k": {
+   "3": 480,
+   "4": 0,
+   "5": 288
+  },
+  "representation_multiplicity": 6
+ },
+ "q8": {
+  "ag6_census": {
+   "complete": 959616,
+   "complete_but_pg_ext": 0,
+   "conic": 1279488,
+   "hyperoval_nuc": 1919232,
+   "middle": 0,
+   "total": 4158336
+  },
+  "all_regular": true,
+  "closed_form": "NC_6^hyp(8) = N_0*C(9,5) + N_2*C(7,5)  (N_i = conics by |C cap AG|)",
+  "conics": 32704,
+  "conics_by_affine_k": {
+   "7": 16128,
+   "8": 4032,
+   "9": 12544
+  },
+  "fully_affine_hyperovals": 12544,
+  "hyperoval_affine_6subsets": {
+   "conic_class": 1279488,
+   "entries": 3198720,
+   "max_multiplicity": 1,
+   "nucleus_class": 1919232,
+   "other": 0,
+   "unique": 3198720
+  },
+  "hyperovals": 32704,
+  "identity": {
+   "C75": 21,
+   "C95": 126,
+   "k7": 16128,
+   "k9": 12544,
+   "term1": 1580544,
+   "term2": 338688,
+   "total": 1919232
+  },
+  "nucleus_affine_by_k": {
+   "7": 16128,
+   "8": 0,
+   "9": 12544
+  },
+  "nucleus_infinity_by_k": {
+   "7": 0,
+   "8": 4032,
+   "9": 0
+  },
+  "orbit_size": 32704,
+  "pgl3_8_order": 16482816,
+  "published_value_agreement": {
+   "k1421_complete_10caps": 12544,
+   "k1421_k1429_hyperoval_nonconic_6caps": 1919232,
+   "k1424_complete_6caps_u0": 959616,
+   "k1432_nc6_8": 2878848
+  },
+  "s_conic_s_nuc_disjoint": true,
+  "s_conic_unique": 1279488,
+  "s_nuc_unique": 1919232,
+  "single_pgl3_orbit": true,
+  "stabilizer_order": 504
+ }
+}

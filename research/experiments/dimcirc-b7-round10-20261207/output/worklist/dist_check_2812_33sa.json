@@ -1,0 +1,15 @@
+{
+ "note": "consistency of K1909 (r35f) 33pt witness S of B(2,8,12) with this item T=33 misses-2 exclusions (computed before the witness was known; non-circular post-hoc check)",
+ "box": [
+  2,
+  8,
+  12
+ ],
+ "witness_size": 33,
+ "miss_W": 29,
+ "inter_W": 3,
+ "miss_Wb": 26,
+ "inter_Wb": 6,
+ "required": "miss >= 3 of W and of W'",
+ "verdict": "CONSISTENT (29 and 26, both >= 3)"
+}

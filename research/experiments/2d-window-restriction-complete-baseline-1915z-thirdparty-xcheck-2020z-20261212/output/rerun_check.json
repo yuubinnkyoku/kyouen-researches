@@ -1,0 +1,41 @@
+{
+ "note": "RERUN of the published 1915z kit scripts (scripts/reaudit.js + scripts/reaudit2.js fetched from the repo) on an independent machine against the blob-SHA-verified pub inputs (71 files, see pub_sources.json). Comparison target: the published kit MANIFEST-sha256 pins.",
+ "outputs": [
+  {
+   "file": "crosscheck_1805z.json",
+   "pubManifestSha256": "34a4df004dff4d3313119646f87c063d3c24ed5e88474eaa5fed49ccf766b584",
+   "rerunSha256": "34a4df004dff4d3313119646f87c063d3c24ed5e88474eaa5fed49ccf766b584",
+   "byteExact": true
+  },
+  {
+   "file": "newfaces_1915z.json",
+   "pubManifestSha256": "80015c0fc478c331b82e0656ff92c5482319b294161a4d80abed428b743da667",
+   "rerunSha256": "80015c0fc478c331b82e0656ff92c5482319b294161a4d80abed428b743da667",
+   "byteExact": true
+  },
+  {
+   "file": "overclaim_check.json",
+   "pubManifestSha256": "e6f14c0ddc4c26b324baebfe85dd66f1b4a09b7845f0d6114c685876bcd3e099",
+   "rerunSha256": "e6f14c0ddc4c26b324baebfe85dd66f1b4a09b7845f0d6114c685876bcd3e099",
+   "byteExact": true
+  },
+  {
+   "file": "reaudit_candidates.json",
+   "pubManifestSha256": "67ab90800d8492ff9efdb0e197dd74813b58a13fda76e70e502f1944fa94713d",
+   "rerunSha256": "67ab90800d8492ff9efdb0e197dd74813b58a13fda76e70e502f1944fa94713d",
+   "byteExact": true
+  },
+  {
+   "file": "tables_check.json",
+   "pubManifestSha256": "2e3837d604a2c8a434f5b78e5efe0ec892e7c9d28a5dba5679e572f016dd30eb",
+   "rerunSha256": "2e3837d604a2c8a434f5b78e5efe0ec892e7c9d28a5dba5679e572f016dd30eb",
+   "byteExact": true
+  }
+ ],
+ "witnesses": {
+  "n": 81,
+  "sha256Match": 81,
+  "mismatches": []
+ },
+ "allByteExact": true
+}

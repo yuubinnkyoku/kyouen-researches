@@ -1,0 +1,98 @@
+{
+ "box": [
+  2,
+  7,
+  11
+ ],
+ "base": {
+  "box": [
+   2,
+   7,
+   11
+  ],
+  "size": 27,
+  "points": [
+   0,
+   5,
+   8,
+   11,
+   14,
+   23,
+   30,
+   33,
+   35,
+   43,
+   46,
+   50,
+   63,
+   68,
+   72,
+   74,
+   81,
+   87,
+   90,
+   99,
+   101,
+   108,
+   118,
+   121,
+   122,
+   124,
+   125
+  ]
+ },
+ "base_verified_safe": true,
+ "addable_points": 1,
+ "addable_list": [
+  139
+ ],
+ "search": "complete DFS over all k-subsets of individually-addable points",
+ "results": [
+  {
+   "k": 1,
+   "witnesses_found": 1,
+   "dfs_nodes": 1,
+   "wall_ms": 63
+  },
+  {
+   "k": 2,
+   "witnesses_found": 0,
+   "dfs_nodes": 0,
+   "wall_ms": 0
+  }
+ ],
+ "witnesses": [
+  [
+   0,
+   5,
+   8,
+   11,
+   14,
+   23,
+   30,
+   33,
+   35,
+   43,
+   46,
+   50,
+   63,
+   68,
+   72,
+   74,
+   81,
+   87,
+   90,
+   99,
+   101,
+   108,
+   118,
+   121,
+   122,
+   124,
+   125,
+   139
+  ]
+ ],
+ "catalog_quads": 72474,
+ "wall_ms": 63
+}

@@ -1,0 +1,64 @@
+== doily n=15 |G|=720 alpha=5 S_6 = Sp(4,2)
+   p=2 order=2 fixed=7 chi=-1 caps=11 class=15 uniform
+   p=2 order=2 fixed=3 chi=3 caps=3 class=15 uniform
+   p=2 order=2 fixed=3 chi=-1 caps=7 class=45 uniform
+   p=2 order=4 fixed=1 chi=1 caps=3 class=90 uniform
+   p=2 order=4 fixed=1 chi=1 caps=1 class=90 uniform
+   sylow p=2 |P|=16 fixed=1 caps=1 chi=1
+   p=3 order=3 fixed=3 chi=2 caps=7 class=40 uniform
+   p=3 order=3 fixed=0 chi=2 caps=2 class=40 uniform
+   sylow p=3 |P|=9 fixed=0 caps=2 chi=2
+   p=5 order=5 fixed=0 chi=1 caps=1 class=144 uniform
+   sylow p=5 |P|=5 fixed=0 caps=1 chi=1
+== GQ(2,4) n=27 |G|=51840 alpha=6 PGammaU(4,2) on the 27 lines
+   p=2 order=2 fixed=15 chi=-13 caps=21 class=36 uniform
+   p=2 order=2 fixed=3 chi=3 caps=3 class=45 uniform
+   p=2 order=2 fixed=7 chi=7 caps=15 class=270 uniform
+   p=2 order=2 fixed=3 chi=-1 caps=9 class=540 uniform
+   p=2 order=4 fixed=3 chi=3 caps=3 class=540 uniform
+   p=2 order=4 fixed=1 chi=1 caps=1 class=540 uniform
+   p=2 order=4 fixed=5 chi=-3 caps=9 class=1620 uniform
+   p=2 order=4 fixed=1 chi=1 caps=5 class=3240 uniform
+   p=2 order=8 fixed=1 chi=1 caps=1 class=6480 uniform
+   sylow p=2 |P|=128 fixed=1 caps=1 chi=1
+   p=3 order=3 fixed=0 chi=0 caps=0 class=80 uniform
+   p=3 order=3 fixed=9 chi=9 caps=15 class=240 uniform
+   p=3 order=3 fixed=0 chi=0 caps=6 class=480 uniform
+   p=3 order=9 fixed=0 chi=0 caps=0 class=5760 uniform
+   sylow p=3 |P|=81 fixed=0 caps=0 chi=0
+   p=5 order=5 fixed=2 chi=2 caps=5 class=5184 uniform
+   sylow p=5 |P|=5 fixed=2 caps=5 chi=2
+== W(3,3) n=40 |G|=25920 alpha=7 PSp(4,3)
+   p=2 order=2 fixed=8 chi=2 caps=8 class=45 uniform
+   p=2 order=2 fixed=0 chi=-2 caps=12 class=270 uniform
+   p=2 order=4 fixed=4 chi=2 caps=6 class=540 uniform
+   p=2 order=4 fixed=0 chi=4 caps=4 class=3240 uniform
+   sylow p=2 |P|=64 fixed=0 caps=0 chi=0
+   p=3 order=3 fixed=13 chi=-14 caps=22 class=40 uniform
+   p=3 order=3 fixed=13 chi=-14 caps=22 class=40 uniform
+   p=3 order=3 fixed=4 chi=-8 caps=16 class=240 uniform
+   p=3 order=3 fixed=4 chi=-2 caps=10 class=480 uniform
+   p=3 order=9 fixed=1 chi=4 caps=4 class=2880 uniform
+   p=3 order=9 fixed=1 chi=4 caps=4 class=2880 uniform
+   sylow p=3 |P|=81 fixed=1 caps=1 chi=1
+   p=5 order=5 fixed=0 chi=4 caps=4 class=5184 uniform
+   sylow p=5 |P|=5 fixed=0 caps=4 chi=4
+== H(3,4) n=45 |G|=51840 alpha=9 PGammaU(4,2) on the 45 points
+   p=2 order=2 fixed=15 chi=11 caps=15 class=36 uniform
+   p=2 order=2 fixed=13 chi=-51 caps=29 class=45 uniform
+   p=2 order=2 fixed=5 chi=5 caps=13 class=270 uniform
+   p=2 order=2 fixed=7 chi=-5 caps=23 class=540 uniform
+   p=2 order=4 fixed=1 chi=1 caps=9 class=540 uniform
+   p=2 order=4 fixed=3 chi=3 caps=3 class=540 uniform
+   p=2 order=4 fixed=3 chi=-5 caps=7 class=1620 uniform
+   p=2 order=4 fixed=1 chi=1 caps=3 class=3240 uniform
+   p=2 order=8 fixed=1 chi=1 caps=3 class=6480 uniform
+   sylow p=2 |P|=128 fixed=1 caps=1 chi=1
+   p=3 order=3 fixed=9 chi=5 caps=21 class=80 uniform
+   p=3 order=3 fixed=6 chi=2 caps=10 class=240 uniform
+   p=3 order=3 fixed=3 chi=8 caps=17 class=480 uniform
+   p=3 order=9 fixed=0 chi=2 caps=4 class=5760 uniform
+   sylow p=3 |P|=81 fixed=0 caps=2 chi=2
+   p=5 order=5 fixed=0 chi=5 caps=5 class=5184 uniform
+   sylow p=5 |P|=5 fixed=0 caps=5 chi=5
+   Baer check: {'found': True, 'fixed_points': 15, 'degree': [8], 'lambda': [4], 'mu': [4], 'isomorphic_to_doily': True}

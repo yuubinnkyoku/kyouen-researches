@@ -1,0 +1,48 @@
+n11 138th host kit 2: second-host verification of the 136th host
+kit 2 (session closeout chain audit of the window (b154f8d2, 055eb25e])
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0] payload integrity (4 published files, sha256 vs published MANIFEST)
+[0.1 4 pins embedded] PASS
+[0.2 pins well-formed sha256 hex] PASS
+[0.3 published output pin == re-run output pin] PASS
+      (each pinned file was re-fetched from main on this host and
+       hashed; the four hashes equal the published MANIFEST lines)
+
+[1] RECOL equality (live re-collection vs published embedded RECOL)
+[1.1 9/9 commits in both RECOLs] PASS
+[1.2 all fields equal (sha, ts, adds, dels, files)] PASS
+[1.3 128/128 path-instances] PASS
+
+[2] re-execution of the published script on this host
+[2.1 exit code 0 twice (recorded)] PASS
+[2.2 run1 == run2 byte-identical (recorded)] PASS
+[2.3 runs == published output byte-identical] PASS
+      (the re-run outputs were hashed on this host; both runs
+       reproduced the published output exactly, so every embedded
+       gate of the published kit re-PASSes on a second host)
+
+[3] arithmetic re-derivation from LIVE_RECOL
+[3.1 addsSum == stats.additions 9/9] PASS
+[3.2 raw window addsSum 9672] PASS
+[3.3 timestamps strictly increasing 8/8 (RECOL is in chronological order, oldest first)] PASS
+
+[4] pagination fact (live on this host)
+[4.1 merge 71 files, single page at perPage=100] PASS
+[4.2 live perPage=30 pagination 30+30+11 = 71] PASS
+
+[5] negative controls (each must break its check)
+[5.T1 tampered live addition detected] PASS
+[5.T2 dropped path-instance detected] PASS
+[5.T3 tampered payload pin detected] PASS
+[5.T4 tampered re-run output sha detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits session-chain integrity and published arithmetic
+only; no measurement was made and no verdict was consumed.
+output-sha256: fa31e4ff808e4145944a8553d85455f211d90aba097cef351380a12b8423fba7

@@ -1,0 +1,1709 @@
+{
+ "generated_at": "2026-12-08T08:24:34.993Z",
+ "node_cap": 50000000,
+ "cells": [
+  {
+   "b": 3,
+   "m": 5,
+   "N": 13,
+   "budget_slots": 7,
+   "rows": 6,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 3,
+   "m": 9,
+   "N": 17,
+   "budget_slots": 15,
+   "rows": 6,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 4,
+   "m": 6,
+   "N": 17,
+   "budget_slots": 9,
+   "rows": 8,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 4,
+   "m": 7,
+   "N": 18,
+   "budget_slots": 11,
+   "rows": 8,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 5,
+   "m": 7,
+   "N": 20,
+   "budget_slots": 11,
+   "rows": 10,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 0,
+     "k2": 10,
+     "k1": 0,
+     "sums": 10,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 12,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 5,
+   "m": 8,
+   "N": 22,
+   "budget_slots": 13,
+   "rows": 10,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 5,
+   "m": 9,
+   "N": 23,
+   "budget_slots": 15,
+   "rows": 10,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 5,
+   "m": 12,
+   "N": 26,
+   "budget_slots": 21,
+   "rows": 10,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 6,
+   "m": 9,
+   "N": 26,
+   "budget_slots": 15,
+   "rows": 12,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 7,
+   "m": 7,
+   "N": 26,
+   "budget_slots": 11,
+   "rows": 14,
+   "count_feasible_profiles": 0,
+   "profiles": [],
+   "verdict": "count-infeasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 5,
+   "m": 13,
+   "N": 26,
+   "budget_slots": 23,
+   "rows": 10,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 6,
+     "k2": 4,
+     "k1": 0,
+     "sums": 22,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 3868,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5,
+       6
+      ],
+      [
+       0,
+       7,
+       8
+      ],
+      [
+       0,
+       9,
+       10
+      ],
+      [
+       0,
+       12
+      ],
+      [
+       2,
+       11,
+       12
+      ],
+      [
+       6,
+       10,
+       11
+      ],
+      [
+       8,
+       10,
+       12
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 9
+  },
+  {
+   "b": 5,
+   "m": 14,
+   "N": 27,
+   "budget_slots": 25,
+   "rows": 10,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 7,
+     "k2": 3,
+     "k1": 0,
+     "sums": 24,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 12930,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4,
+       5
+      ],
+      [
+       0,
+       6,
+       7
+      ],
+      [
+       0,
+       8,
+       10
+      ],
+      [
+       0,
+       11
+      ],
+      [
+       1,
+       11,
+       13
+      ],
+      [
+       3,
+       12,
+       13
+      ],
+      [
+       7,
+       10,
+       12
+      ],
+      [
+       9,
+       11,
+       12
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 74
+  },
+  {
+   "b": 5,
+   "m": 15,
+   "N": 28,
+   "budget_slots": 27,
+   "rows": 10,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 8,
+     "k2": 2,
+     "k1": 0,
+     "sums": 26,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 12,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4,
+       5
+      ],
+      [
+       0,
+       6,
+       7
+      ],
+      [
+       0,
+       8,
+       10
+      ],
+      [
+       0,
+       11,
+       12
+      ],
+      [
+       1,
+       13,
+       14
+      ],
+      [
+       4,
+       12,
+       13
+      ],
+      [
+       7,
+       12,
+       14
+      ],
+      [
+       9,
+       11,
+       13
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 5,
+   "m": 16,
+   "N": 29,
+   "budget_slots": 29,
+   "rows": 10,
+   "count_feasible_profiles": 1,
+   "profiles": [
+    {
+     "k3": 9,
+     "k2": 1,
+     "k1": 0,
+     "sums": 28,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 12,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3,
+       4
+      ],
+      [
+       0,
+       5,
+       6
+      ],
+      [
+       0,
+       8,
+       9
+      ],
+      [
+       0,
+       10,
+       12
+      ],
+      [
+       0,
+       13,
+       14
+      ],
+      [
+       1,
+       14,
+       15
+      ],
+      [
+       5,
+       13,
+       15
+      ],
+      [
+       7,
+       12,
+       14
+      ],
+      [
+       11,
+       12,
+       13
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 5,
+   "m": 17,
+   "N": 30,
+   "budget_slots": 31,
+   "rows": 10,
+   "count_feasible_profiles": 1,
+   "profiles": [
+    {
+     "k3": 10,
+     "k2": 0,
+     "k1": 0,
+     "sums": 30,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 220218,
+     "witness_rows": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       5,
+       6
+      ],
+      [
+       0,
+       7,
+       8
+      ],
+      [
+       0,
+       9,
+       10
+      ],
+      [
+       0,
+       12,
+       13
+      ],
+      [
+       0,
+       14,
+       16
+      ],
+      [
+       2,
+       15,
+       16
+      ],
+      [
+       6,
+       14,
+       15
+      ],
+      [
+       9,
+       13,
+       14
+      ],
+      [
+       11,
+       13,
+       15
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 327
+  },
+  {
+   "b": 5,
+   "m": 18,
+   "N": 30,
+   "budget_slots": 33,
+   "rows": 10,
+   "count_feasible_profiles": 1,
+   "profiles": [
+    {
+     "k3": 10,
+     "k2": 0,
+     "k1": 0,
+     "sums": 30,
+     "slack": 3,
+     "packing_infeasible": false,
+     "nodes": 474411,
+     "witness_rows": [
+      [
+       0,
+       3,
+       4
+      ],
+      [
+       0,
+       5,
+       6
+      ],
+      [
+       0,
+       9,
+       10
+      ],
+      [
+       0,
+       12,
+       13
+      ],
+      [
+       0,
+       14,
+       15
+      ],
+      [
+       0,
+       16,
+       17
+      ],
+      [
+       3,
+       15,
+       17
+      ],
+      [
+       6,
+       15,
+       16
+      ],
+      [
+       10,
+       13,
+       14
+      ],
+      [
+       12,
+       14,
+       16
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 867
+  },
+  {
+   "b": 6,
+   "m": 10,
+   "N": 26,
+   "budget_slots": 17,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 2,
+     "k2": 10,
+     "k1": 0,
+     "sums": 16,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 24,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       9
+      ],
+      [
+       1,
+       9
+      ],
+      [
+       3,
+       8,
+       9
+      ],
+      [
+       6,
+       7,
+       8
+      ],
+      [
+       7,
+       9
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 6,
+   "m": 11,
+   "N": 27,
+   "budget_slots": 19,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 3,
+     "k2": 9,
+     "k1": 0,
+     "sums": 18,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 63,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       9
+      ],
+      [
+       1,
+       9,
+       10
+      ],
+      [
+       4,
+       8,
+       9
+      ],
+      [
+       6,
+       8,
+       10
+      ],
+      [
+       5,
+       10
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 6,
+   "m": 12,
+   "N": 28,
+   "budget_slots": 21,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 4,
+     "k2": 8,
+     "k1": 0,
+     "sums": 20,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 14,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       9
+      ],
+      [
+       0,
+       10,
+       11
+      ],
+      [
+       3,
+       9,
+       10
+      ],
+      [
+       5,
+       9,
+       11
+      ],
+      [
+       7,
+       8,
+       10
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 6,
+   "m": 13,
+   "N": 29,
+   "budget_slots": 23,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 5,
+     "k2": 7,
+     "k1": 0,
+     "sums": 22,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 14,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       9,
+       10
+      ],
+      [
+       0,
+       11,
+       12
+      ],
+      [
+       3,
+       10,
+       11
+      ],
+      [
+       5,
+       10,
+       12
+      ],
+      [
+       7,
+       9,
+       11
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 6,
+   "m": 14,
+   "N": 30,
+   "budget_slots": 25,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 6,
+     "k2": 6,
+     "k1": 0,
+     "sums": 24,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 6857,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7,
+       8
+      ],
+      [
+       0,
+       9,
+       10
+      ],
+      [
+       0,
+       11,
+       12
+      ],
+      [
+       1,
+       12,
+       13
+      ],
+      [
+       3,
+       13
+      ],
+      [
+       7,
+       10,
+       11
+      ],
+      [
+       9,
+       11,
+       13
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 9
+  },
+  {
+   "b": 6,
+   "m": 15,
+   "N": 31,
+   "budget_slots": 27,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 7,
+     "k2": 5,
+     "k1": 0,
+     "sums": 26,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 22734,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6,
+       7
+      ],
+      [
+       0,
+       8,
+       9
+      ],
+      [
+       0,
+       10,
+       11
+      ],
+      [
+       0,
+       12,
+       14
+      ],
+      [
+       1,
+       14
+      ],
+      [
+       5,
+       11,
+       13
+      ],
+      [
+       6,
+       13,
+       14
+      ],
+      [
+       10,
+       12,
+       13
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 75
+  },
+  {
+   "b": 6,
+   "m": 16,
+   "N": 32,
+   "budget_slots": 29,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 8,
+     "k2": 4,
+     "k1": 0,
+     "sums": 28,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 14,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6,
+       7
+      ],
+      [
+       0,
+       8,
+       9
+      ],
+      [
+       0,
+       10,
+       11
+      ],
+      [
+       0,
+       12,
+       14
+      ],
+      [
+       1,
+       14,
+       15
+      ],
+      [
+       5,
+       13,
+       14
+      ],
+      [
+       7,
+       13,
+       15
+      ],
+      [
+       11,
+       12,
+       13
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 6,
+   "m": 17,
+   "N": 33,
+   "budget_slots": 31,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 9,
+     "k2": 3,
+     "k1": 0,
+     "sums": 30,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 14,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5,
+       6
+      ],
+      [
+       0,
+       7,
+       8
+      ],
+      [
+       0,
+       9,
+       10
+      ],
+      [
+       0,
+       12,
+       13
+      ],
+      [
+       0,
+       14,
+       16
+      ],
+      [
+       2,
+       15,
+       16
+      ],
+      [
+       6,
+       14,
+       15
+      ],
+      [
+       9,
+       13,
+       14
+      ],
+      [
+       11,
+       13,
+       15
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 6,
+   "m": 18,
+   "N": 34,
+   "budget_slots": 33,
+   "rows": 12,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 10,
+     "k2": 2,
+     "k1": 0,
+     "sums": 32,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 474414,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3,
+       4
+      ],
+      [
+       0,
+       5,
+       6
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       9,
+       10
+      ],
+      [
+       0,
+       12,
+       13
+      ],
+      [
+       0,
+       14,
+       15
+      ],
+      [
+       0,
+       16,
+       17
+      ],
+      [
+       3,
+       15,
+       17
+      ],
+      [
+       6,
+       15,
+       16
+      ],
+      [
+       10,
+       13,
+       14
+      ],
+      [
+       12,
+       14,
+       16
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 741
+  },
+  {
+   "b": 6,
+   "m": 19,
+   "N": 35,
+   "budget_slots": 35,
+   "rows": 12,
+   "count_feasible_profiles": 1,
+   "profiles": [
+    {
+     "k3": 11,
+     "k2": 1,
+     "k1": 0,
+     "sums": 34,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 1202698,
+     "witness_rows": [
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       4,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8,
+       9
+      ],
+      [
+       0,
+       11,
+       12
+      ],
+      [
+       0,
+       13,
+       14
+      ],
+      [
+       0,
+       15,
+       16
+      ],
+      [
+       1,
+       17,
+       18
+      ],
+      [
+       4,
+       16,
+       17
+      ],
+      [
+       6,
+       16,
+       18
+      ],
+      [
+       11,
+       14,
+       15
+      ],
+      [
+       13,
+       15,
+       17
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 1568
+  },
+  {
+   "b": 6,
+   "m": 20,
+   "N": 36,
+   "budget_slots": 37,
+   "rows": 12,
+   "count_feasible_profiles": 1,
+   "profiles": [
+    {
+     "k3": 12,
+     "k2": 0,
+     "k1": 0,
+     "sums": 36,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 14,
+     "witness_rows": [
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       4,
+       6
+      ],
+      [
+       0,
+       7,
+       8
+      ],
+      [
+       0,
+       9,
+       11
+      ],
+      [
+       0,
+       12,
+       13
+      ],
+      [
+       0,
+       14,
+       16
+      ],
+      [
+       0,
+       17,
+       18
+      ],
+      [
+       2,
+       17,
+       19
+      ],
+      [
+       4,
+       18,
+       19
+      ],
+      [
+       8,
+       16,
+       18
+      ],
+      [
+       11,
+       16,
+       17
+      ],
+      [
+       14,
+       15,
+       17
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 7,
+   "m": 8,
+   "N": 27,
+   "budget_slots": 13,
+   "rows": 14,
+   "count_feasible_profiles": 1,
+   "profiles": [
+    {
+     "k3": 0,
+     "k2": 13,
+     "k1": 1,
+     "sums": 13,
+     "slack": 0,
+     "packing_infeasible": false,
+     "nodes": 14,
+     "witness_rows": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       7
+      ],
+      [
+       2,
+       7
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 7,
+   "m": 9,
+   "N": 28,
+   "budget_slots": 15,
+   "rows": 14,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 0,
+     "k2": 14,
+     "k1": 0,
+     "sums": 14,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 16,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  },
+  {
+   "b": 7,
+   "m": 10,
+   "N": 29,
+   "budget_slots": 17,
+   "rows": 14,
+   "count_feasible_profiles": 2,
+   "profiles": [
+    {
+     "k3": 1,
+     "k2": 13,
+     "k1": 0,
+     "sums": 16,
+     "slack": 1,
+     "packing_infeasible": false,
+     "nodes": 16,
+     "witness_rows": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       9
+      ],
+      [
+       1,
+       9
+      ],
+      [
+       2,
+       9
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       5,
+       9
+      ],
+      [
+       7,
+       8,
+       9
+      ]
+     ],
+     "witness_check": "OK"
+    }
+   ],
+   "verdict": "packing-feasible",
+   "wall_ms": 0
+  }
+ ]
+}

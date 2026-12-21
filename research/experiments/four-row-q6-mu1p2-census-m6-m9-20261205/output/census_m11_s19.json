@@ -1,0 +1,200 @@
+{
+ "summary": "mu6-mu-level-full-census",
+ "q": 6,
+ "m": 11,
+ "sigma": 19,
+ "perms": 4,
+ "permRange": [
+  0,
+  4
+ ],
+ "total": {
+  "pairs": 609840,
+  "quickfail": 150110,
+  "searched": 459730,
+  "unknown": 0,
+  "witnessPairs": 178810,
+  "solutions": 3636670
+ },
+ "arrangements": [
+  {
+   "perm": 0,
+   "profile": [
+    4,
+    5,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    4,
+    5
+   ],
+   "pairs": 152460,
+   "quickfail": 37355,
+   "searched": 115105,
+   "eliminated": 65631,
+   "unknown": 0,
+   "witnessPairs": 49474,
+   "solutions": 1034870,
+   "reachedFill": 49474,
+   "fill_stats": {
+    "max": 4060,
+    "sum": 1408602
+   },
+   "nodes_stats": {
+    "max": 718,
+    "sum": 2767973
+   }
+  },
+  {
+   "perm": 1,
+   "profile": [
+    5,
+    4,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    4
+   ],
+   "pairs": 152460,
+   "quickfail": 22140,
+   "searched": 130320,
+   "eliminated": 86118,
+   "unknown": 0,
+   "witnessPairs": 44202,
+   "solutions": 783465,
+   "reachedFill": 44202,
+   "fill_stats": {
+    "max": 2268,
+    "sum": 1061733
+   },
+   "nodes_stats": {
+    "max": 561,
+    "sum": 2709964
+   }
+  },
+  {
+   "perm": 2,
+   "profile": [
+    5,
+    5,
+    4,
+    5
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    4
+   ],
+   "pairs": 152460,
+   "quickfail": 43233,
+   "searched": 109227,
+   "eliminated": 68542,
+   "unknown": 0,
+   "witnessPairs": 40685,
+   "solutions": 783465,
+   "reachedFill": 40685,
+   "fill_stats": {
+    "max": 1359,
+    "sum": 1030214
+   },
+   "nodes_stats": {
+    "max": 582,
+    "sum": 2333208
+   }
+  },
+  {
+   "perm": 3,
+   "profile": [
+    5,
+    5,
+    5,
+    4
+   ],
+   "fix": [
+    0,
+    3
+   ],
+   "free": [
+    1,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    4
+   ],
+   "pairs": 152460,
+   "quickfail": 47382,
+   "searched": 105078,
+   "eliminated": 60629,
+   "unknown": 0,
+   "witnessPairs": 44449,
+   "solutions": 1034870,
+   "reachedFill": 44449,
+   "fill_stats": {
+    "max": 3810,
+    "sum": 1447548
+   },
+   "nodes_stats": {
+    "max": 582,
+    "sum": 1932891
+   }
+  }
+ ],
+ "ms": 39011,
+ "merge": {
+  "parts": 4,
+  "files": [
+   "output/census_m11_s19_p0.json",
+   "output/census_m11_s19_p1.json",
+   "output/census_m11_s19_p2.json",
+   "output/census_m11_s19_p3.json"
+  ],
+  "note": "merged from per-perm runs (PERM_FROM/PERM_TO); schema identical to a single full run except this merge block and summed ms"
+ }
+}

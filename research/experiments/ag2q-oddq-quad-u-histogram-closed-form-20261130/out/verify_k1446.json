@@ -1,0 +1,216 @@
+{
+ "kit": "K1446",
+ "verifier": "verify_k1446.py",
+ "all_ok": true,
+ "checks": [
+  {
+   "id": "V1",
+   "desc": "q=3 full brute: N=234, T4=702, T5=T6=0, per-arc histogram constant",
+   "ok": true,
+   "payload": {
+    "q": 3,
+    "n_arcs": 234,
+    "n_arcs_expected": 234,
+    "arcs_match": true,
+    "T4": 702,
+    "T5": 0,
+    "T6": 0,
+    "T4_expected": 702,
+    "T5_expected": 0,
+    "T6_expected": 0,
+    "totals_match": true,
+    "histogram_bad_arcs": 0
+   }
+  },
+  {
+   "id": "V2",
+   "desc": "q=5 full brute: N=15500, T4=46500 (K1445), T5=93000, T6=62000",
+   "ok": true,
+   "payload": {
+    "q": 5,
+    "n_arcs": 15500,
+    "n_arcs_expected": 15500,
+    "arcs_match": true,
+    "T4": 46500,
+    "T5": 93000,
+    "T6": 62000,
+    "T4_expected": 46500,
+    "T5_expected": 93000,
+    "T6_expected": 62000,
+    "totals_match": true,
+    "histogram_bad_arcs": 0
+   }
+  },
+  {
+   "id": "V3",
+   "desc": "q=7 exhaustive arc count N=234612 (extension method)",
+   "ok": true,
+   "payload": {
+    "q": 7,
+    "n_arcs": 234612,
+    "n_arcs_expected": 234612,
+    "arcs_match": true,
+    "no_collinear_triples": 26068
+   }
+  },
+  {
+   "id": "V4a",
+   "desc": "q=7 sampled histogram",
+   "ok": true,
+   "payload": {
+    "q": 7,
+    "samples": 3000,
+    "bad_histogram": 0
+   }
+  },
+  {
+   "id": "V4b",
+   "desc": "q=11 sampled histogram",
+   "ok": true,
+   "payload": {
+    "q": 11,
+    "samples": 1000,
+    "bad_histogram": 0
+   }
+  },
+  {
+   "id": "V4c",
+   "desc": "q=13 sampled histogram",
+   "ok": true,
+   "payload": {
+    "q": 13,
+    "samples": 500,
+    "bad_histogram": 0
+   }
+  },
+  {
+   "id": "V5",
+   "desc": "q=9 (GF(p^2)) exhaustive arc count N=1769040 + sampled diagonal facts & histogram",
+   "ok": true,
+   "payload": {
+    "count": {
+     "q": 9,
+     "n_arcs": 1769040,
+     "n_arcs_expected": 1769040,
+     "arcs_match": true,
+     "no_collinear_triples": 110565
+    },
+    "sampled": {
+     "q": 9,
+     "samples": 400,
+     "bad_histogram": 0
+    }
+   }
+  },
+  {
+   "id": "V6",
+   "desc": "q=5 conic route: 3100 conics, q-2 through each sampled arc",
+   "ok": true,
+   "payload": {
+    "q": 5,
+    "conics": 3100,
+    "conics_expected": 3100,
+    "conics_match": true,
+    "arcs_through_ok": 200,
+    "arcs_through_bad": 0
+   }
+  },
+  {
+   "id": "V7a",
+   "desc": "polynomial identity (exact rational coefficients)",
+   "ok": true,
+   "payload": null
+  },
+  {
+   "id": "V7b",
+   "desc": "N_quad integer for odd prime powers <= 64",
+   "ok": true,
+   "payload": 21
+  },
+  {
+   "id": "V8",
+   "desc": "probe out/probe_k1446.json cell-by-cell cross-check",
+   "ok": true,
+   "payload": []
+  }
+ ],
+ "data": {
+  "full_brute": [
+   {
+    "q": 3,
+    "n_arcs": 234,
+    "n_arcs_expected": 234,
+    "arcs_match": true,
+    "T4": 702,
+    "T5": 0,
+    "T6": 0,
+    "T4_expected": 702,
+    "T5_expected": 0,
+    "T6_expected": 0,
+    "totals_match": true,
+    "histogram_bad_arcs": 0
+   },
+   {
+    "q": 5,
+    "n_arcs": 15500,
+    "n_arcs_expected": 15500,
+    "arcs_match": true,
+    "T4": 46500,
+    "T5": 93000,
+    "T6": 62000,
+    "T4_expected": 46500,
+    "T5_expected": 93000,
+    "T6_expected": 62000,
+    "totals_match": true,
+    "histogram_bad_arcs": 0
+   }
+  ],
+  "arc_counts": [
+   {
+    "q": 7,
+    "n_arcs": 234612,
+    "n_arcs_expected": 234612,
+    "arcs_match": true,
+    "no_collinear_triples": 26068
+   },
+   {
+    "q": 9,
+    "n_arcs": 1769040,
+    "n_arcs_expected": 1769040,
+    "arcs_match": true,
+    "no_collinear_triples": 110565
+   }
+  ],
+  "sampled": [
+   {
+    "q": 7,
+    "samples": 3000,
+    "bad_histogram": 0
+   },
+   {
+    "q": 9,
+    "samples": 400,
+    "bad_histogram": 0
+   },
+   {
+    "q": 11,
+    "samples": 1000,
+    "bad_histogram": 0
+   },
+   {
+    "q": 13,
+    "samples": 500,
+    "bad_histogram": 0
+   }
+  ],
+  "conic": {
+   "q": 5,
+   "conics": 3100,
+   "conics_expected": 3100,
+   "conics_match": true,
+   "arcs_through_ok": 200,
+   "arcs_through_bad": 0
+  },
+  "closed_form_identity": true
+ }
+}

@@ -1,0 +1,32 @@
+# w119 Theorem D26 (generalized engine): dead_26 <=> flag_26 ∨ killer_26 ∨ collision_26
+# blocks {3} conflicts {5,53} slack {13 (depth 2)} 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw53c(A53∧nsA53 off ∧ 53|k) ∨ tw13s(pin-aware j13 < e ≤ v_13(26)+1=2 ∧ σ=ε_13)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,13}
+
+k=46 npgl M=45540 patterns=72 dead26=56 (flag=24 killerA=32 killerB=0 collision=0) sources=b3:16,s2:16 collapse-check=56
+k=46 gsplit M=91080 patterns=108 dead26=92 (flag=60 killerA=32 killerB=0 collision=0) sources=b3:16,s2:16 collapse-check=92
+k=47 npgl M=97290 patterns=36 dead26=20 (flag=12 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=20
+k=47 gsplit M=194580 patterns=72 dead26=56 (flag=24 killerA=32 killerB=0 collision=0) sources=b3:8,s2:24 collapse-check=56
+k=48 npgl M=51888 patterns=48 dead26=40 (flag=36 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=40
+k=48 gsplit M=103776 patterns=64 dead26=52 (flag=48 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=52
+k=49 npgl M=110544 patterns=80 dead26=68 (flag=32 killerA=36 killerB=0 collision=0) sources=b3:24,s2:12 collapse-check=68
+k=49 gsplit M=221088 patterns=100 dead26=82 (flag=40 killerA=42 killerB=0 collision=0) sources=b3:24,s2:18 collapse-check=82
+k=50 npgl M=58800 patterns=120 dead26=96 (flag=0 killerA=90 killerB=0 collision=24) sources=b3:60,s2:30 collapse-check=96
+k=50 gsplit M=117600 patterns=150 dead26=114 (flag=30 killerA=75 killerB=0 collision=30) sources=b3:60,s2:15 collapse-check=114
+
+# realized patterns: 850 ; dead_26: 676 (flag 306) ; alive_26: 174
+# D26 predicate (flag ∨ killer ∨ collision) vs truth: 850 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 850 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 850 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j13(0/1/deep): 0/0/0
+# refined ⟹ dead (W26): 624 OK, 0 VIOLATIONS
+# blocking rules B26 vs brute force: 14708 OK, 0 VIOLATIONS
+# construction: alive 174 OK / 0 FAIL ; non-flag dead: local-fail 48, verification-fail 322 (collision deaths 54, non-flag collision 48, non-flag killer-only 322)
+# killers: A-type 355, B-type 0 ; structure OK 355 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:139 b3:216 s13:0
+# B-type killers by k: NONE
+# collisions: 5:54 53:0 (total 54; non-flag 5:48 = 48)
+# witnesses: 676 OK, 0 VIOLATIONS (allowed {2,3,5,13,53})
+# monotonicity: 2=>26:OK 13=>26:OK
+# dead4 regression (k<=50 rows so far): 770
+# transfer (2,13,26): AAA:174 DAD:676
+# witness distribution: [3]:122 [2]:116 [2,3]:84 F:[2]:56 F:[2,3]:56 F:[2,23]:24 F:[3]:20 F:[3,7]:20 F:[7]:20 F:[23]:16 F:[47]:16 F:[2,7]:16 F:[2,3,7]:16 [3,5]:15 [5]:15 F:[2,3,23]:12 [2,5]:9 [2,3,5]:9 F:[3,23]:8 F:[3,47]:8 F:[2,47]:8 F:[2,3,47]:4 F:[2,3,5]:3 F:[2,5]:3

@@ -1,0 +1,265 @@
+# n11 k100..k114 class-13342 frontier LOSS/WIN pre-adoption scratches - TWENTY-NINTH HOST (2026-12-01)
+
+Non-commit pre-adoption scratch measurements of the fifteen worklist
+rows that follow the published twenty-eighth-host k90..k99 block:
+k100..k104 are the five class-13342 rows pinned by the published
+k99-end refresh worklist (22f63c77...), k105..k109 and k110..k114 are
+the two five-row blocks pinned by this host's own k104-end and
+k109-end hypothetical refresh worklists. Same non-commit format as
+k43..k104. NOTHING here adopts a row, consumes a verdict, or claims a
+board outcome; the k42..k89 WIN treatments stay owner-pending (k33
+precedent, WIN-stop rule), the k100..k114 LOSS measurements are
+pre-adoption scratches, and the two WIN rows found on this host
+(k105, k108) are likewise pre-adoption scratches - a WIN scratch does
+not by itself exclude any owner class and does NOT trigger the
+WIN-stop rule (that ruling stays with the chain owner).
+
+STANDING RECORD (unchanged): 11x11 empty board, 19 roots, two-stone
+root {60,27}, third moves {100,108}; every closure class at every
+point in this log is UNKNOWN; no verdict is consumed; nodes/wall
+figures are bookkeeping; a 15M/30M result 0 is a budget cutoff and
+not a verdict of any kind.
+
+## Situation at HEAD
+
+This host (twenty-ninth) started after the published twenty-eighth
+host log (39d325f8). Latest main re-fetched immediately before this
+push: HEAD still 39d325f8, no newer commits; none of k100..k114 was
+published by any host at push time.
+
+## Headline results
+
+- All fifteen rows resolved inside the 15M budget (no cutoffs, no
+  escalations on this host). Thirteen rows are **LOSS(2)** and two
+  rows are **WIN(1)**: k105 (s5 450306 `1188950301642620960:0`) and
+  k108 (s5 456481 `1188950303790071840:0`). These are the first WIN
+  measurements of the k-chain era since k89; under the hypothetical
+  chain the two WIN rows flip 6 owner S4 classes from unknown to
+  excluded_now (see the k109-end refresh below). A LOSS label does
+  NOT flip any owner class.
+- Every row is two-implementation (C++ scrutiny gate + third_impl.js)
+  and node-exact across all gate passes and both third runs.
+
+## Measurements
+
+Gate runs: `--n=11 --memo=22 --only=5 --exact-order=count
+--exact-replay=<csv> --exact-replay-budget=15000000`. k100..k104:
+FOUR fresh-cold passes per row, 4/4 node-exact. k105..k114: TWO
+fresh-cold passes per row (p1 pinned first, then the runner's
+determinism pass), 2/2 node-exact. third_impl.js pair per row:
+`--cap=400000000 --wallcap=260 --memo-power=22`, TWO cold passes,
+both runs node-identical in every case.
+
+- k100 = s5 440471 `1188950301643636768:0` legal 89 - **LOSS(2),
+  nodes 4,336,665 = 28.9%**, 4/4 node-exact (raws 326e5b6c... x4,
+  wall_s 8). **GATE-PASS `89,15000000,2,4336665`**. third pair:
+  LOSS(2), nodes 4,973,599, expansions 2,749,050, ttOverwrites
+  916,822, legal 89 == 89 clean (wall 14.89/14.80 s).
+- k101 = s5 443828 `1188950301642596384:0` legal 85 - **LOSS(2),
+  nodes 2,311,126 = 15.4%**, 4/4 node-exact (raws 5353fa6f... x4,
+  wall_s 4). **GATE-PASS `85,15000000,2,2311126`**. third pair:
+  LOSS(2), nodes 2,648,633, expansions 1,502,909, ttOverwrites
+  13,943, legal 85 == 85 clean (wall 7.90/7.87 s).
+- k102 = s5 443913 `1188950301643112480:0` legal 91 - **LOSS(2),
+  nodes 3,129,673 = 20.9%**, 4/4 node-exact (raws 1718dcbc... x2 /
+  423f6c2e... x2, wall_s 5/6). **GATE-PASS
+  `91,15000000,2,3129673`**. third pair: LOSS(2), nodes 3,599,496,
+  expansions 2,010,252, ttOverwrites 146,512, legal 91 == 91 clean
+  (wall 10.89/10.54 s).
+- k103 = s5 447151 `1188950301642604576:2` legal 83 - **LOSS(2),
+  nodes 3,043,239 = 20.3%**, 4/4 node-exact (raws 44b2ff4f... x4,
+  wall_s 5). **GATE-PASS `83,15000000,2,3043239`**. third pair:
+  LOSS(2), nodes 3,468,545, expansions 1,992,271, ttOverwrites
+  120,012, legal 83 == 83 clean (wall 10.29/10.93 s).
+- k104 = s5 447245 `1188950301642850336:2` legal 87 - **LOSS(2),
+  nodes 5,259,708 = 35.1%**, 4/4 node-exact (raws 9766edbe... x4,
+  wall_s 10). **GATE-PASS `87,15000000,2,5259708`**. third pair:
+  LOSS(2), nodes 6,087,098, expansions 3,373,401, ttOverwrites
+  1,912,433, legal 87 == 87 clean (wall 18.04/18.05 s).
+- k105 = s5 450306 `1188950301642620960:2` legal 83 - **WIN(1),
+  nodes 5,990,367 = 39.9%**, 2/2 node-exact. **GATE-PASS
+  `83,15000000,1,5990367`**. third pair: WIN(1), nodes 6,953,960,
+  expansions 3,887,715, ttOverwrites 2,762,835, legal 83 == 83 clean
+  (wall 20.09/20.32 s).
+- k106 = s5 450380 `1188950301642719264:0` legal 90 - **LOSS(2),
+  nodes 10,301,424 = 68.7%** (the largest node count of this host),
+  2/2 node-exact. **GATE-PASS `90,15000000,2,10301424`**. third
+  pair: LOSS(2), nodes 12,002,014, expansions 6,408,162,
+  ttOverwrites 7,807,710, legal 90 == 90 clean (wall 34.47/34.40 s).
+- k107 = s5 453531 `1188950305937555488:2` legal 95 - **LOSS(2),
+  nodes 5,421,524 = 36.1%**, 2/2 node-exact. **GATE-PASS
+  `95,15000000,2,5421524`**. third pair: LOSS(2), nodes 6,286,643,
+  expansions 3,400,553, ttOverwrites 2,105,011, legal 95 == 95 clean
+  (wall 17.96/18.07 s).
+- k108 = s5 456481 `1188950303790071840:2` legal 74 - **WIN(1),
+  nodes 3,647,176 = 24.3%**, 2/2 node-exact. **GATE-PASS
+  `74,15000000,1,3647176`**. third pair: WIN(1), nodes 4,185,641,
+  expansions 2,410,791, ttOverwrites 390,794, legal 74 == 74 clean
+  (wall 11.69/11.95 s).
+- k109 = s5 458998 `1188950301709697056:0` legal 88 - **LOSS(2),
+  nodes 3,958,479 = 26.4%**, 2/2 node-exact. **GATE-PASS
+  `88,15000000,2,3958479`**. third pair: LOSS(2), nodes 4,560,785,
+  expansions 2,531,189, ttOverwrites 605,352, legal 88 == 88 clean
+  (wall 13.57/13.56 s).
+- k110 = s5 459133 `1188950302716330016:2` legal 95 - **LOSS(2),
+  nodes 5,914,677 = 39.4%**, 2/2 node-exact. **GATE-PASS
+  `95,15000000,2,5914677`**. third pair: LOSS(2), nodes 6,820,965,
+  expansions 3,789,945, ttOverwrites 2,630,553, legal 95 == 95 clean
+  (wall 19.62/20.20 s).
+- k111 = s5 459256 `1188959097735610400:2` legal 92 - **LOSS(2),
+  nodes 4,072,799 = 27.2%**, 2/2 node-exact. **GATE-PASS
+  `92,15000000,2,4072799`**. third pair: LOSS(2), nodes 4,727,842,
+  expansions 2,593,523, ttOverwrites 733,999, legal 92 == 92 clean
+  (wall 14.48/14.21 s).
+- k112 = s5 459388 `1188954699689099296:0` legal 99 - **LOSS(2),
+  nodes 4,768,758 = 31.8%**, 2/2 node-exact. **GATE-PASS
+  `99,15000000,2,4768758`**. third pair: LOSS(2), nodes 5,526,130,
+  expansions 3,075,087, ttOverwrites 1,388,005, legal 99 == 99 clean
+  (wall 16.55/16.65 s).
+- k113 = s5 459466 `1188952500665843744:0` legal 91 - **LOSS(2),
+  nodes 5,530,758 = 36.9%**, 2/2 node-exact. **GATE-PASS
+  `91,15000000,2,5530758`**. third pair: LOSS(2), nodes 6,440,534,
+  expansions 3,562,839, ttOverwrites 2,255,477, legal 91 == 91 clean
+  (wall 19.34/19.43 s).
+- k114 = s5 459528 `1188950370362064928:0` legal 86 - **LOSS(2),
+  nodes 1,790,271 = 11.9%**, 2/2 node-exact. **GATE-PASS
+  `86,15000000,2,1790271`**. third pair: LOSS(2), nodes 2,029,646,
+  expansions 1,196,860, ttOverwrites 1,379, legal 86 == 86 clean
+  (wall 6.33/6.08 s).
+
+Runner disclosure: the published gate_runner.sh (9e483210...) was
+invoked once per row with the expected-fields argument pinned from
+that row's p1 pass on this host (there is no published raw for a new
+row); its 2-pass determinism check consumed the p1/p2 raws of the
+passes above. Every pass was a separate fresh-cold process, matching
+the k16-era drive protocol; the runner's "(published-raw
+node-exact)" wording in gate-status.log is its fixed template, not a
+claim about a pre-existing publication.
+
+## Environment reconstruction (all from published bytes, sha-verified)
+
+- zig 0.13.0 tarball d45312e6... verified; gate sources trio at
+  commit 154f3b7a: root 9193f5b6... (kyouen_dfpn_root.cpp), micro
+  5976935d... (kyouen_residual_micro.hpp), quarantine 2e36d694...
+  (n11_s5_quarantine.hpp); built `zig c++ -std=c++20 -O2` (host
+  binary 2861ec2e... bookkeeping). gate_runner.sh 9e483210... and
+  third_impl.js 08ea958f... sha-verified.
+- k18 calibration replayed byte-exactly on the first attempt:
+  input csv 40a6aa78..., full stdout sha256 04975a19... including
+  wall_s 5; k18 result 2 / nodes 2,794,769.
+- hand-merge: k16 head a0aeb868... + k17..k20 adoption-kit increments
+  + k21..k41 premeasure rows + tk42..k45 rescalation rows + k46..k99
+  lane-log gate-nodes, all in (lo,hi) sorted order. ALL 58 published
+  intermediate pins reproduced byte-exactly on this host (k17..k41
+  25 pins, k41 SCEN c49c0eb1 6,949 rows, k50..k80 31 pins, k84-end
+  c46c3d3e, k87-end f7e67f3d, k90..k99 chain pins), ending at the
+  published k99-end 92c5232e... (7,007 rows) - cross-host
+  serialization consistency PASS.
+- Hypothetical chain-end caches beyond k99-end (owner-pending, this
+  host; rows appended as `s5verdict,<lo>,<hi>,5,<res>,<gate-nodes>`
+  and re-sorted by (lo,hi)): k100-end 4adabfd6 (7,008 rows), k101-end
+  63ecccc7 (7,009), k102-end 60bdfff6 (7,010), k103-end dc0198e2
+  (7,011), k104-end 38d6f59e (7,012), k105-end ddd6fbef (7,013),
+  k106-end 3ee63863 (7,014), k107-end c5dcab22 (7,015), k108-end
+  f95908db (7,016), k109-end 016e47cb... (7,017; full sha256
+  016e47cba95807e1772c9cf8c5b71be11f17224efc330b6a25d92d687b82928d),
+  k110-end 3f0ade3a (7,018), k111-end 054067f3 (7,019), k112-end
+  de51f3e3 (7,020), k113-end 2017cd16 (7,021), k114-end e0259287...
+  (7,022 rows; full sha256
+  e02592877cbe6dbd4292faf032dfc9dbfa1d912bfb957f19bab8cf2486bf3c89).
+  One methodological note for later hosts: chain-end pins must be
+  computed by appending each new row to the previous END cache and
+  re-sorting the whole set; slicing a previously sorted list after a
+  batch append produces wrong intermediate pins (caught and
+  corrected on this host before any publication).
+
+## Offline measurer
+
+Not re-run on this host (time budget spent on measurements and
+refreshes instead). The refresh-side class-13342 unknown_now counts
+below substitute as the independent check: k104-end 33, k109-end 28,
+k114-end 23, exactly minus the five rows consumed per batch, all
+serving class 13342. The measurer calibration from the
+twenty-eighth host (owner union = s4_cost membership) stands
+unchanged.
+
+## Refresh runs (read-only planning; clones of the published k22 script f306885e...)
+
+Three-region clones (docstring / CACHE path / expected cache sha
+only). All five planning inputs sha-pinned and verified (graph
+54f9c364 / update8 b658290a / board 954d3a10 / policy 78655e94 /
+quarantine 81d23160).
+
+**Cross-host validation first**: the clone pointed at the
+reconstructed k99-end cache 92c5232e... reproduced the published
+twenty-eighth-host k99-end refresh outputs byte-exactly -
+closure-classes b7697372..., per-root-coverage 07f0a5b5...,
+probe-worklist 22f63c77... (64,124 data rows) - and two runs were
+byte-identical (summary differs only in the host-relative pin path,
+eighteenth/nineteenth-host precedent).
+
+**k104-end hypothetical refresh** (cache 38d6f59e..., 7,012 rows),
+two runs, all four outputs byte-identical: closure-classes
+2d9bb77a..., per-root-coverage 165b199d..., probe-worklist
+41a5a018... (64,119 data rows), summary 3fd6c35c... . Census:
+unknown 34,194 / excluded_now 326 / excluded 390 / free_now 39 (LOSS
+rows flip nothing); closure ladder 794; closure_classes_first EMPTY
+(13342 stays rank-1 with unknown_now 33); joint greedy 41,054;
+frozen update8 resolved 382 / remaining_now 31,274 unchanged;
+worklist 64,125 -> 64,120. Next candidates pinned: k105..k109 (all
+serving class 13342, class_unknown_now 33).
+
+**k109-end hypothetical refresh** (cache 016e47cb..., 7,017 rows),
+two runs, all four outputs byte-identical: closure-classes
+0bdc75b7..., per-root-coverage 5ea6bc6e..., probe-worklist
+79285c15... (64,114 data rows), summary c6d93072... . Census:
+**unknown 34,194 -> 34,188 and excluded_now 326 -> 332** - the two
+WIN rows k105/k108 flip 6 owner S4 classes to excluded_now under the
+hypothetical chain; excluded 390 / free_now 39 unchanged; closure
+ladder 794; 13342 stays rank-1 with unknown_now 28; joint greedy
+41,054 -> 41,076; frozen update8 resolved 382 /
+remaining_now 31,274 unchanged; worklist 64,120 -> 64,115. Next candidates pinned:
+k110..k114 (all serving class 13342, class_unknown_now 28).
+
+**k114-end hypothetical refresh** (cache e0259287..., 7,022 rows),
+two runs, all four outputs byte-identical: closure-classes
+fa110e75..., per-root-coverage d9550a7c..., probe-worklist
+ca84640b... (64,108 data rows), summary 59656565... . Census:
+unknown 34,188 / excluded_now 332 / excluded 390 / free_now 39
+(LOSS rows flip nothing); closure ladder 794; 13342 stays rank-1 with
+unknown_now 23; joint greedy 41,071; frozen update8 resolved 382 /
+remaining_now 31,274 unchanged; worklist 64,115 -> 64,109. Next
+candidates pinned: k115 = s5 459586 `1188950439081541664:0` legal
+87, k116 = s5 459747 `1206964700152070176:0` legal 99, k117 = s5
+459872 `1197957500897329184:0` legal 92, k118 = s5 459982
+`1193453901269958688:0` legal 94, k119 = s5 460087
+`1191202101456273440:0` legal 94 (all serving class 13342,
+class_unknown_now 23).
+
+## Claim status
+
+NO verdict claimed or consumed. Standard 11x11 empty board:
+UNKNOWN. All 19 central-reply roots: UNKNOWN. Two-stone root
+{60,27}: UNKNOWN. Third-move pair {100,108}: UNKNOWN. Every closure
+class (13342, 5343 and all others): UNKNOWN. Nodes and wall_s are
+bookkeeping, never verdicts. The thirteen LOSS rows and two WIN rows
+must NOT be folded into any adoption or certificate before the chain
+owner's ruling; the hypothetical deltas, chain-end caches, and
+refresh numbers above are what-if measurements of that mechanism,
+not coverage claims. The WIN-stop ruling for the whole k42..k89
+block, and now the k105/k108 WIN scratches, stay with the chain
+owner.
+
+## Reproducibility
+
+Gate invocation `--exact-replay=<csv>` with
+`--exact-replay-budget=15000000` and `--n=11 --memo=22 --only=5
+--exact-order=count`. Working tree may be lost to env reset; every
+pin needed to rebuild this session is in the published logs and this
+one (zig 0.13.0 d45312e6, trio 154f3b7a at cpp/solvers, runner
+9e483210, third 08ea958f, k18 calibration input 40a6aa78 / stdout
+04975a19, k16 head a0aeb868, the k17..k41 rows in the published
+adoption/premeasure logs, the k42..k99 gate-nodes in the published
+lane logs, the five refresh planning inputs as pinned above, refresh
+script f306885e, and this log's k100..k114 rows plus chain-end and
+refresh pins).

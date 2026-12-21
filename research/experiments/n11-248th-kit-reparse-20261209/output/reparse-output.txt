@@ -1,0 +1,53 @@
+P1 ok: MANIFEST parses to 9 pins
+P1 ok: pin README.md sha256 matches (7dd961a9d403...)
+P1 ok: pin output/battery.log sha256 matches (6ab8d37c1fff...)
+P1 ok: pin output/r3029.third.A.60000000 sha256 matches (1502331c95e0...)
+P1 ok: pin output/r3029.third.A.60000000.err sha256 matches (d71777fee8d3...)
+P1 ok: pin output/r3029.third.B.60000000 sha256 matches (6d94db67f012...)
+P1 ok: pin output/r3029.third.B.60000000.err sha256 matches (eddec1e11d83...)
+P1 ok: pin scripts/third60m_r3029.sh sha256 matches (a387f8432adc...)
+P1 ok: pin scripts/third_impl.js sha256 matches (08ea958ff59c...)
+P1 ok: pin verify-third60m-248th.py sha256 matches (b61571894218...)
+P2 ok: mount primary battery.log == pin (two-transport byte-exact)
+P2 ok: mount primary r3029.third.A.60000000 == pin (two-transport byte-exact)
+P2 ok: mount primary r3029.third.A.60000000.err == pin (two-transport byte-exact)
+P2 ok: mount primary r3029.third.B.60000000 == pin (two-transport byte-exact)
+P2 ok: mount primary r3029.third.B.60000000.err == pin (two-transport byte-exact)
+P3 ok: third_impl.js fleet pin 08ea958ff59c3234... verified; kit == battery mount byte-identical
+P4 ok: probe-worklist.csv pin 202992f5434a...
+P4 ok: worklist row 3029: key 1170935904190070785:67108864 legal 91 class 34197
+P5 ok: third A/B node-identical (fields 1-8,10-): WIN(1) @ 35,618,404 @60M, second 18,166,301, clean, quads=95670, ttOverwrites=31,424,100 (walls 228.13/236.71 excluded)
+P5 ok: verdict semantics: nodes < 60M cap on both sides (decisively resolved, not runlimit)
+P6 ok: single clean generation (BATTERY_START 02:15:41 pid 2916)
+P6 ok: A done line == raws
+P6 ok: B done line == raws
+P6 ok: pair node-identical summary
+P6 ok: BATTERY_END 02:23:32
+P7 ok: third A .err sidecar benign (UNDICI warning only, 177 bytes)
+P7 ok: third B .err sidecar benign (UNDICI warning only, 177 bytes)
+P8 ok: lane r3029.done decisive gate marker '1 29892243 30000000'
+P8 ok: lane 30M gate 4/4 node-exact WIN(1) @29,892,243 (two-impl gate side)
+P8 ok: lane third A @15M runlimit:cap @15,000,001 (second 7,706,164) as claimed
+P8 ok: lane third A @30M runlimit:cap @30,000,001 (second 15,341,918, wall 214.43 == prereg quote)
+P8 ok: lane r3029.third.done '0 30000001 30000000 indef' (pre-battery third-INDET state)
+P8 ok: two-impl agreement: lane gate WIN(1) @29,892,243 == battery third WIN(1) @35,618,404
+P9 ok: prereg claim: row facts == worklist == raws
+P9 ok: prereg claim: gate claim == lane raws
+P9 ok: prereg claim: done marker quote == lane raws
+P9 ok: prereg claim: third-30M quote == lane raws
+P9 ok: prereg claim: engine pin
+P9 ok: prereg observation-free prediction present ('MUST be WIN(1) matching the gate'); outcome WIN(1) is consistent with it
+P10 ok: README claim present and == re-derived: third nodes
+P10 ok: README claim present and == re-derived: A wall
+P10 ok: README claim present and == re-derived: B wall
+P10 ok: README claim present and == re-derived: ttOverwrites
+P10 ok: README claim present and == re-derived: gate nodes
+P10 ok: README claim present and == re-derived: row facts
+P10 ok: README claim present and == re-derived: quads
+P10 ok: README claim present and == re-derived: ordinal title
+P10 ok: README claim present and == re-derived: pid
+P10 ok: README claim present and == re-derived: prereg-before-launch claim
+P10 ok: ordinal claim 'no 248th at push time' was CORRECT at 02:29:52Z (247th 19b8aa3d 02:13:13Z was the last; the 249th collision happened later, 02:46:44Z+)
+P11 ok: ERRATUM E2 (cosmetic): battery.log prereg reference omits the '-0225z' suffix of the actual file (research/log/2026-12-09-n11-r3029-third60m-prereg-0225z.md); non-verdict-affecting
+
+REPARSE_OK=51 REPARSE_BAD=0

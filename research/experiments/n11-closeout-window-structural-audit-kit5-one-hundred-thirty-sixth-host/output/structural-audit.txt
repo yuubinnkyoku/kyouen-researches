@@ -1,0 +1,20 @@
+[0] input integrity: the 65 window files are git-blob-
+    sha1-exact under the repo root (65/65 pins, unique,
+    equal as a set to the RECOL path-instances)
+[1] window structure: 3 commits, 65 path-instances, all
+    'added' (0 deletions, connector stats deletions absent
+    -> 0), addsSum == stats.additions 3/3, window addsSum
+    53512, timestamps strictly increasing 18:41:18Z to
+    18:42:40Z, start 89d586db exclusive, end c5a256d9 newest
+[2] lane and kit isolation: 88b8e478 = 30/30 in the
+    four-row-q6 namespace with no log and no knowledge
+    item; cb5395ff = 28 in that namespace + K1711 + its
+    own session log; c5a256d9 = 4 in the kit 4 namespace
+    + its own session log; all 65 paths under research/,
+    2 session logs, 1 knowledge item, 5 n11 paths all in
+    c5a256d9, no cross-namespace leakage
+[3] negative controls: tampered pin (bad==1), missing pin
+    (FileNotFoundError), tampered RECOL additions
+    (exact==2), non-monotonic dates, cross-namespace
+    swap and no-op replace guards all behave as designed
+FAILURES: 0

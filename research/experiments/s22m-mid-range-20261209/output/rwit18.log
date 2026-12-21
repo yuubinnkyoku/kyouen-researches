@@ -1,0 +1,11 @@
+RWIT-START m=18 sigma=10 budget=1800s cfgs=6
+RWIT-PROG restart=1 cfg=2,2,3,3 bestDef=10 (0.0s)
+RWIT-PROG restart=1 cfg=2,2,3,3 bestDef=9 (0.0s)
+RWIT-PROG restart=1 cfg=2,2,3,3 bestDef=8 (0.0s)
+RWIT-PROG restart=3 cfg=2,3,3,2 bestDef=7 (0.1s)
+RWIT-PROG restart=3 cfg=2,3,3,2 bestDef=6 (0.1s)
+RWIT-PROG restart=3 cfg=2,3,3,2 bestDef=5 (0.1s)
+RWIT-PROG restart=8 cfg=2,3,2,3 bestDef=4 (0.2s)
+RWIT-PROG restart=15 cfg=2,3,3,2 bestDef=3 (0.3s)
+RWIT-PROG restart=880 cfg=3,2,2,3 bestDef=2 (9.0s)
+RWIT-PROG restart=1429 cfg=2,2,3,3 bestDef=1 (14.0s)

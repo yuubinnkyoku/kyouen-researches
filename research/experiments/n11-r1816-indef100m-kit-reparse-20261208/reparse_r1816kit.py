@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Independent published-blobs re-parse of the r1816 100M battery kit
+(n11-indef100m-battery-class22637-r1816-two-hundred-twenty-first-host,
+commit e28de25b), written from scratch by a second session
+(2026-12-08 ~06:2xZ). Does NOT reuse the kit's own
+verify-battery100m-r1816.py logic. Verdicts NOT consumed; the row
+stays adoption-pending scratch. 11x11 remains UNKNOWN."""
+import hashlib, sys
+
+P = "/home/user/knowledge/kyouen-research/_r1816kit-reparse-20261208/published/"
+BATT = "/home/user/knowledge/kyouen-research/_n11-222nd-r1816-indef100m-battery/"
+LANE = "/home/user/knowledge/kyouen-research/_n11-174th-class11641-lane/output/"
+WL = "/home/user/knowledge/kyouen-research/_coverage-census-20261208-0600z/input/probe-worklist.csv"
+
+fails = []
+def gate(name, cond, detail=""):
+    print(("PASS " if cond else "FAIL ") + name + ("  " + detail if detail else ""))
+    if not cond: fails.append(name)
+
+man = {p.replace("/", "__"): h for h, p in (l.split() for l in open(P + "MANIFEST-sha256") if l.strip())}
+gate("V1 manifest-sha256 " + f"{len(man)}/{len(man)}",
+     all(hashlib.sha256(open(P + f, "rb").read()).hexdigest() == h for f, h in man.items()))
+
+def replay_fields(fn):
+    for line in open(P + fn, errors="replace"):
+        if line.startswith("replay,"):
+            p = line.strip().split(",")
+            return p[3:8], p[8]  # legal,is_or,budget,result,nodes ; wall_s
+    return None, None
+
+# V2: gate 4/4 node-exact @100M
+gf, walls = [], []
+for i in (1, 2, 3, 4):
+    f, w = replay_fields(f"output__gate__r1816.100000000.pp{i}.out")
+    gf.append(f); walls.append(w)
+gate("V2 gate 4/4 node-exact (fields 4-8) result=1 @33,667,673 @100M",
+     all(f == ["99", "0", "100000000", "1", "33667673"] for f in gf),
+     f"wallS={walls}")
+
+def third_line(fn):
+    for line in open(P + fn, errors="replace"):
+        if line.startswith("third,"):
+            return line.strip().split(",")
+    return None
+
+ta = third_line("output__third__r1816.third.A.100000000")
+tb = third_line("output__third__r1816.third.B.100000000")
+gate("V3 third A/B node-identical (1-8,10-) result=1 @40,052,920 clean",
+     ta[:8] + ta[9:] == tb[:8] + tb[9:] and ta[5] == "1" and ta[6] == "40052920"
+     and ta[11] == "clean", f"A wallS={ta[8]} B wallS={tb[8]}")
+
+c1, cw1 = replay_fields("output__calibration__k18cal.pp1.out")
+c2, cw2 = replay_fields("output__calibration__k18cal.pp2.out")
+ct = third_line("output__calibration__k18cal.third.txt")
+gate("V4 k18cal exact (gate x2 + third prefix)",
+     c1 == ["88", "0", "15000000", "2", "2794769"] and c1 == c2
+     and ",".join(ct[:8]) == "third,k18cal,5,88,88,2,3206199,1825665")
+
+wl = None
+for line in open(WL):
+    c = line.strip().split(",")
+    if c[0] == "1816": wl = c; break
+gate("V5 worklist facts", wl is not None and ta[9] == wl[2] and ta[10] == wl[3]
+     and ta[3] == wl[4] and ta[4] == wl[4] and ta[2] == "5" and wl[5] == "11641",
+     f"key={ta[9]}:{ta[10]} legal={ta[3]} class={wl[5]}")
+
+gate("V6 two-implementation agreement", gf[0][3] == ta[5] == "1",
+     f"gate result={gf[0][3]} third result={ta[5]}")
+
+# V7: lane-local mirror (battery dir on the mount) + the lane's own
+# pre-battery INDET markers (the gap the battery closed was real)
+mirror_files = ["gate/r1816.100000000.pp1.out", "gate/r1816.100000000.pp4.out",
+                "third/r1816.third.A.100000000", "third/r1816.third.B.100000000",
+                "battery100m.log"]
+mirror = True
+for f in mirror_files:
+    batt_f = BATT + "output/" + f.replace("gate/", "").replace("third/", "")
+    pub_f = P + "output__" + f.replace("/", "__")
+    try:
+        if open(batt_f, "rb").read() != open(pub_f, "rb").read():
+            mirror = False
+    except FileNotFoundError:
+        mirror = False
+ld = open(LANE + "r1816.done").read().split()
+ltd = open(LANE + "r1816.third.done").read().split()
+gate("V7 lane-local mirror + pre-battery lane INDET@30M markers",
+     mirror and ld[0] == "0" and ltd[0] == "0" and ltd[3] == "indef",
+     f"lane r1816.done={' '.join(ld)} third.done={' '.join(ltd)}")
+
+log = open(P + "output__battery100m.log").read()
+gate("V8 log consistency",
+     "BATTERY100M_ALL_COMPLETE" in log and log.count("START") >= 1
+     and "36542394eb3f7ab0" in log)
+
+res = open(P + "output__results.md").read()
+gate("V9 results.md claims reproduce",
+     "99,0,100000000,1,33667673" in res and "1,40052920" in res
+     and "110.59 / 111.10" in res and "68/65/67/64" in res)
+
+print()
+print("ALL PASS" if not fails else "FAILURES: " + ", ".join(fails))
+sys.exit(0 if not fails else 1)

@@ -1,0 +1,113 @@
+{
+ "q": 7,
+ "build_seconds": 2.71,
+ "invariants": {
+  "v": 400,
+  "b": 400,
+  "points_per_line": [
+   8
+  ],
+  "lines_per_point": [
+   8
+  ],
+  "collinear_degree": [
+   56
+  ],
+  "lambda": [
+   6
+  ],
+  "mu": [
+   8
+  ],
+  "srgs_expected": [
+   56,
+   6,
+   8
+  ]
+ },
+ "transvection_orbit_sizes": [
+  400
+ ],
+ "transitive_on_points": true,
+ "spreads": {
+  "lines_with_spread": 5,
+  "n_lines": 400,
+  "failures": [
+   [
+    "timeout",
+    [
+     0,
+     253,
+     254,
+     255,
+     256,
+     257,
+     258,
+     259
+    ]
+   ],
+   [
+    "timeout",
+    [
+     0,
+     302,
+     303,
+     304,
+     305,
+     306,
+     307,
+     308
+    ]
+   ],
+   [
+    "timeout",
+    [
+     0,
+     351,
+     352,
+     353,
+     354,
+     355,
+     356,
+     357
+    ]
+   ],
+   [
+    "timeout",
+    [
+     1,
+     8,
+     15,
+     22,
+     29,
+     36,
+     43,
+     50
+    ]
+   ],
+   [
+    "timeout",
+    [
+     1,
+     57,
+     64,
+     71,
+     78,
+     85,
+     92,
+     99
+    ]
+   ]
+  ],
+  "seconds": 125.7
+ },
+ "board_crosscheck": {
+  "file": "research/experiments/tau-q7-and-w35-census-20261202/w37_board.txt",
+  "header": [
+   "400",
+   "400"
+  ],
+  "n_ref_lines": 400,
+  "identical_to_rebuilt": true
+ }
+}

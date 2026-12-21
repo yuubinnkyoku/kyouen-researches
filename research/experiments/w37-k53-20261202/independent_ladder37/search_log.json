@@ -1,0 +1,81 @@
+{
+ "note": "Raw provenance of every search run; the point sets themselves are in witnesses.json (only verified ones) and res_*.json (raw). Timings are wall-clock on one machine, one process per row unless noted.",
+ "board": "w37_board.txt (copied from tau-q7-and-w35-census-20261202/w37_board.txt)",
+ "calibration": [
+  {
+   "program": "ls.exe --mode exact",
+   "board": "w35_board_local.txt (W(3,5), 156 points)",
+   "m": 2,
+   "seed": 3,
+   "iters": 20000000,
+   "result": "E=0, |S|=52: a 2-ovoid of W(3,5) (52 = 2*(5^2+1)) found, matching the published census (K1476: m=2 exists for q=5). Validates the search machinery on a case with a known positive answer."
+  }
+ ],
+ "runs": [
+  {
+   "program": "ls.exe --mode exact",
+   "q": 7,
+   "m": 2,
+   "seed": 1,
+   "iters": 80000000,
+   "result": "E=24 (no 2-ovoid), |S|=100"
+  },
+  {
+   "program": "csp.exe (spread min-conflicts)",
+   "q": 7,
+   "m": 2,
+   "seed": 21,
+   "iters": 600000,
+   "result": "E=0, |S|=100 -> 2-ovoid (witness m2_run_csp)"
+  },
+  {
+   "program": "csp.exe --allowed complement(2-ovoid)",
+   "q": 7,
+   "m": 2,
+   "seed": 31,
+   "iters": 900000,
+   "result": "best E=36: no 2-ovoid disjoint from the first one found"
+  },
+  {
+   "program": "csp.exe (spread min-conflicts)",
+   "q": 7,
+   "m": 4,
+   "seeds": [22, 41, 42, 77],
+   "iters": [400000, 2200000, 2200000, 1500000],
+   "result": "best E=88: no 4-ovoid constructed"
+  },
+  {
+   "program": "ls.exe --mode exact",
+   "q": 7,
+   "m": 4,
+   "seed": 5,
+   "iters": 80000000,
+   "result": "E=16 (384 lines exactly 4, 8 lines with 3 and 8 with 5): no 4-ovoid"
+  },
+  {
+   "program": "ls.exe --mode max",
+   "q": 7,
+   "s": 1,
+   "seed": 11,
+   "iters": 60000000,
+   "result": "|S|=33, every line <= 1 -> independently reproduces the known K(1) >= 33"
+  },
+  {
+   "program": "ls.exe --mode max",
+   "q": 7,
+   "s": 3,
+   "seed": 7,
+   "iters": 80000000,
+   "result": "|S|=142, every line <= 3 -> K(3) >= 142 (NEW)"
+  },
+  {
+   "program": "ls.exe --mode max",
+   "q": 7,
+   "s": 5,
+   "seed": 3,
+   "iters": 60000000,
+   "result": "|S|=243, every line <= 5 -> K(5) >= 243 (NEW)"
+  }
+ ],
+ "spread": "spread.txt, 50 pairwise disjoint lines covering all 400 points, found by backtracking exact cover (spread_find.py)"
+}

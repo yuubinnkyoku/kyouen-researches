@@ -1,0 +1,36 @@
+{
+  "note": "mu(q) = maximum size of a partial ovoid (cap) of W(3,q); Tallini's bound q^2-q+1 applies for odd q.",
+  "q": {
+    "2": {
+      "exact": true,
+      "mu": 5,
+      "source": "exhaustive",
+      "tallini": null
+    },
+    "3": {
+      "dual_model": 7,
+      "exact": true,
+      "mu": 7,
+      "source": "exhaustive",
+      "tallini": 7
+    },
+    "5": {
+      "dual_model": 18,
+      "exact": true,
+      "mu": 18,
+      "pinned_check": 18,
+      "source": "exhaustive",
+      "tallini": 21
+    },
+    "7": {
+      "exact": false,
+      "lower_bound": 33,
+      "mu": null,
+      "pinned_alpha": 32,
+      "pinned_complete": false,
+      "pinned_nodes": 2000001,
+      "source": "node-capped search on the pinned 343-vertex model; value only if complete",
+      "upper_bound": 43
+    }
+  }
+}

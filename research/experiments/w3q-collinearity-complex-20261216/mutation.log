@@ -1,0 +1,15 @@
+baseline ok
+component-count-constant         caught     test_dropping_one_line_breaks_the_link_formula, test_gq11_by_hand, test_link_components_and_edges_pin_each_component_to_a_simplex
+chi-sign-flip                    caught     test_lambda_collapses_to_a_graph, test_identification_needs_the_dual_to_be_linear_too, test_b1_is_s_squared_t_squared
+lines-of-wrong-size              caught     timeout
+dual-adjacency-inverted          caught     timeout
+pencils-inverted                 caught     timeout
+chi-formula-wrong-sign           caught     test_recorded_booleans_are_true
+b1-formula-wrong                 caught     test_lambda_collapses_to_a_graph, test_family_formulas_hold, test_recorded_booleans_are_true
+link-prediction-off-by-one       caught     test_recorded_booleans_are_true
+collapse-skipped                 caught     test_collapse_of_a_simplex_is_a_point, test_lambda_collapses_to_a_graph
+faces-truncated                  caught     test_collinearity_complex_is_smaller_than_the_cap_complex, test_lambda_collapses_to_a_graph, test_duality_pairs_equal_homology_across_dimensions
+choose-wrong                     caught     test_f_vector_is_uniform, test_link_is_t_plus_one_simplices, test_family_formulas_hold
+symplectic-form-truncated        caught     test_symplectic_rebuild_agrees_with_the_corpus_boards, test_family_formulas_hold
+pure-forced-true-equivalent      equivalent 
+caught 12 survived 0 equivalent 1 of 13

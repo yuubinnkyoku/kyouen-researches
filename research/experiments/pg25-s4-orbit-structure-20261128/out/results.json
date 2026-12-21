@@ -1,0 +1,72 @@
+{
+ "plane": "PG(2,5)",
+ "s": 4,
+ "group": "PGL(3,5)",
+ "group_order": 372000,
+ "date": "2026-11-28",
+ "follows": "pg25-s4-orbit-census-20261128 (K1375) structure addendum resume (a)",
+ "claims": {
+  "A_frame_construction": {
+   "statement": "For every frame (4-arc) F in PG(2,5): S(F) = F U diag(F) U {y_side} with y_side = harmonic conjugate of the diagonal point on that side w.r.t. the two frame points, is a 13-point 4-safe maximal set; F -> S(F) is a bijection onto the size-13 orbit (K1375); within each S exactly one frame F'<=S satisfies S(F')=S.",
+   "verification": {
+    "frames_enumerated": 15500,
+    "construction_failures": 0,
+    "distinct_SF": 15500,
+    "dump_size13_masks": 15500,
+    "in_dump_not_constructed": 0,
+    "constructed_not_in_dump": 0,
+    "uniqueness_exactly_one_frame": 15500,
+    "uniqueness_other": 0,
+    "side_count_4_on_all_sides_failures": 0,
+    "rep_reproduced": "0x000739e7 = S({6,8,16,18})",
+    "proof_structure": "canonical-frame 31-line direct check + PGL(3,5) transitivity on frames + PGL-equivariance of the construction (diagonal points and harmonic conjugates are projective invariants)",
+    "independent_impl": "python affine model: 15500 frames -> 15500 distinct safe+maximal; mapped canonical frame {6,8,16,18} reproduces the published rep mask via label map (line-image check 31/31 PASS)"
+   }
+  },
+  "B_orbit15_4_characterization": {
+   "statement": "orbit15-4 (15,500 sets, stab 24) = exactly the sets S(l,v,X) = X U U_{y in l\\X}(vy \\ {v,y}) over lines l, points v not on l, 3-subsets X of l; every triple gives a 15-point 4-safe maximal set; the parametrization is bijective: 15500 = 31*25*C(6,3).",
+   "verification": {
+    "triples": 15500,
+    "safe": 15500,
+    "maximal": 15500,
+    "distinct": 15500,
+    "representation_multiplicity_hist": {
+     "1": 15500
+    },
+    "all_in_orbit_with_published_rep": "0x006b5f27",
+    "unique_3_secant_is_l": "PASS (rep)",
+    "X_equals_S_cap_l": "PASS (rep)",
+    "independent_impl": "python affine model: 15500 triples all safe+maximal, 15500 distinct"
+   }
+  },
+  "C_separating_invariant": {
+   "statement": "The two size-15 orbits sharing line_hist [0,5,6,7,13] (K1375 orbit id2: 93,000, stab 4 / id3: 186,000, stab 2) are separated by the number of conics (6-arcs) contained in S: id2 = 20, id3 = 22. Also separated by 5-arc counts (346 vs 345) and by the per-point line-profile multiset.",
+   "verification": {
+    "conic_count_id2_rep": 20,
+    "conic_count_id3_rep": 22,
+    "sample_members_checked_id2": 300,
+    "sample_members_checked_id3": 300,
+    "sample_constancy": "all 20 / all 22",
+    "constancy_argument": "PGL-equivariance: projectivities map conics to conics and preserve S within an orbit, hence the count is constant on each orbit",
+    "independent_impl": "python affine model via label map: 20 vs 22 PASS"
+   }
+  }
+ },
+ "bonus_observations": {
+  "conics_in_size13_rep": 10,
+  "conics_in_orbit15_4_rep": 20,
+  "note": "finite observations only, no generalization claimed"
+ },
+ "calibration": {
+  "enum_dump_sha256": "9af9a06a3565520c278aa1b7d91e201d10fc9d67fa366b80508dfa7f8a6dbfc8",
+  "enum_dump_bytes": 6351900,
+  "counts": {
+   "13": 15500,
+   "14": 372000,
+   "15": 604500,
+   "16": 595975
+  },
+  "orbit_reclassification": "identical to published orbits25s4.json (reps, sizes, stabilizer orders; wall_ms differs)",
+  "zig": "0.13.0 tarball sha256 d45312e61ebcc48032b77bc4cf7fd6915c11fa16e4aad116b66c9468211230ea"
+ }
+}

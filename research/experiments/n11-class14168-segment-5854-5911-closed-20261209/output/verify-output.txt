@@ -1,0 +1,15 @@
+PASS C1-k18cal-gate 88,0,15000000,2,2794769
+PASS C2-k18cal-third third,k18cal,5,88,88,2,3206199,1825665,9
+PASS C3-58of58-closed gate .done + .third.done present for all 58 rows
+PASS C4-two-impl-agreement-58 bad=[]
+PASS C5-gate-4of4-node-exact-58 bad=[]
+PASS C5b-gate-key-legal-vs-facts-58 bad=[]
+PASS C6-third-AB-node-identical-58 bad=[]
+PASS C7-tally closed=58 WIN=6 LOSS=52
+PASS C8a-r5871-win-pin gate WIN(1) @7,055,066 + third WIN(1) @8,238,527 == 193rd-kit r1275 pin
+PASS C8b-r5889-gate-pin gate 2 2504702 == 143rd r593 anchor 2 2504702
+PASS C8c-r5896-gate-pin gate 2 3168656 == 143rd r646 anchor 2 3168656
+PASS C9-r5902-eq-r5786 gate 4/4 replay lines equal (wall_s excluded) + third A node-identical (row id, wall excluded) across lanes (LOSS(2) @8,010,719 / @9,523,143)
+PASS C10-serving-class {'14168'}
+PASS C11-pins 
+SUMMARY ok=14 bad=0

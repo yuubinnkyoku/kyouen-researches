@@ -1,0 +1,28 @@
+
+w6g: pair-generation vs base-publication sets (cycles #7..#10)
+  #7: base 86 states (sha b2b159bb1bfa41da), pair 86 states (sha b2b159bb1bfa41da), set-identical: YES
+  #8: base 86 states (sha c1470f5968f72b18), pair 86 states (sha c1470f5968f72b18), set-identical: YES
+  #9: base 86 states (sha 2f183492f51de0cc), pair 86 states (sha 2f183492f51de0cc), set-identical: YES
+  #10: base 75 states (sha b891db746fcbbecc), pair 75 states (sha b891db746fcbbecc), set-identical: YES
+  pair-generation witness counts:
+    #7 intra: 2
+    #8 intra: 0
+    #9 intra: 0
+    #10 intra: 0
+    #8->#9: 1, #9->#8: 1
+  reproduction vs expected (intra7=2, 8->9=1, 9->8=1): EXACT MATCH
+
+w6j: pair-generation vs base-publication sets (cycles #7..#10)
+  #7: base 66 states (sha c146e62d9cadc6c2), pair 66 states (sha c146e62d9cadc6c2), set-identical: YES
+  #8: base 66 states (sha 74c164d2112be596), pair 66 states (sha 74c164d2112be596), set-identical: YES
+  #9: base 66 states (sha 6a0922da856c314b), pair 66 states (sha 6a0922da856c314b), set-identical: YES
+  #10: base 52 states (sha 058d7725abad1074), pair 52 states (sha 058d7725abad1074), set-identical: YES
+  pair-generation witness counts:
+    #7 intra: 0
+    #8 intra: 0
+    #9 intra: 0
+    #10 intra: 0
+    #8->#9: 6, #9->#8: 6
+  reproduction vs expected (intra7=0, 8->9=6, 9->8=6): EXACT MATCH
+
+SIGMA_PAIR_BAD=0

@@ -1,0 +1,13 @@
+main search: 360 sets, 6303 nodes, 0.111 s
+(A) smallest-point DFS: 360 sets, 115392 nodes, 0.207 s
+    sets equal to main: True
+    ... 50 ILP solutions, 9.5 s
+    ... 100 ILP solutions, 22.3 s
+    ... 150 ILP solutions, 37.8 s
+    ... 200 ILP solutions, 56.6 s
+    ... 250 ILP solutions, 77.3 s
+    ... 300 ILP solutions, 99.7 s
+    ... 350 ILP solutions, 137.2 s
+(B) ILP pool enumeration: 360 sets, 360 MILP solves, 148.404 s total, mean solve 0.4104 s
+    sets equal to main: True
+    A == B: True

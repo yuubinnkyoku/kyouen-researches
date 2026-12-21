@@ -1,0 +1,31 @@
+{
+ "session": "s11-1900z",
+ "records": 72,
+ "by_source": {
+  "k19": 7,
+  "newcols": 36,
+  "beyond": 29
+ },
+ "sides": {
+  "lt+le": 18,
+  "ge": 52,
+  "lt": 2
+ },
+ "alarm_D_le_2wp2": 17,
+ "counterexamples": 0,
+ "W_eq_2w_exact": 0,
+ "exact_records": 72,
+ "exact_gap_min": 2706024412,
+ "exact_gap_min_m": "1459000305513745",
+ "decision_only_records": 0,
+ "notes": [
+  "all 72 new classes: CE=0, W=2w=0, gap>=4 with EXACT W/D for every",
+  "class (addendum-2 bigexact2 closed the last 27 decision-only",
+  "classes via span_exact binary search; 18/18 with |B|<=3000",
+  "cross-checked against the independent min_span enumeration,",
+  "0 decision-flag inconsistencies across all 72).",
+  "three latest columns (s=293,365,445) contribute 0 classes here:",
+  "their first orbit class sits at m ~ 2.2e24 / 2.0e25 / 1.5e26,",
+  "beyond CAP2 = 1e24."
+ ]
+}

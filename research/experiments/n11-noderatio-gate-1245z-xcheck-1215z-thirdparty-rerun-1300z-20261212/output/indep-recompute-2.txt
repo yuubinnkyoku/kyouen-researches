@@ -1,0 +1,14 @@
+INDEP2 rows=2474
+INDEP2 indet=25 nearcap=152 clean=2297
+INDEP2 clean out-of-pooled-band rows=0
+INDEP2 census-form FLAG-Z rows=0
+INDEP2 lanes=46 means [1.1361,1.1846] sds [0.0099,0.0193]
+INDEP2 LOO |z|>4 rows=3
+INDEP2 LOO 216th-class5746 r5426 ratio=1.2427 z=4.56
+INDEP2 LOO 212th-class23960 r2086 ratio=1.1815 z=4.14
+INDEP2 LOO 181st-class19299 r6796 ratio=1.2060 z=4.02
+INDEP2 pinned-boundary-3rows-match=OK
+INDEP2 demo 182nd-class20417 r6889 ratio=1.1468 -> PASS
+INDEP2 demo 183rd-class20423 r6920 ratio=1.1606 -> PASS
+INDEP2 demo 216th-class5746 r99901 ratio=1.2600 -> FLAG-POOLED
+INDEP2 demo NEWLANE-classX r1 ratio=1.3000 -> FLAG-POOLED

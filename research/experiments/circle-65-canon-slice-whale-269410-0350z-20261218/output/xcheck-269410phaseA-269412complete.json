@@ -1,0 +1,14 @@
+{
+ "mode": "xcheck-tree",
+ "lane": "0350z",
+ "ts": "2026-12-18T04:38Z",
+ "A": "phaseA-269410.jsonl (fresh phase A, thresh 1e10, budget-ms 240000, budgetStop=false, 32.3s, 1203 splits, sha256 ef5df850...)",
+ "B": "269412 complete production record (merged-final.jsonl, 1229 splits = 1203 DP-type + 26 orbit-specific maxNodes abort-splits, kit circle-65-canon-slice-whale-269412-0350z-20261218)",
+ "splitsA": 1203,
+ "splitsB": 1229,
+ "common": 1203,
+ "mismatch": 0,
+ "onlyA": 0,
+ "onlyB": 26,
+ "verdict": "269410 fresh phase A tree is byte-identical to the 269412 complete record's DP-type subset; all 26 one-sided splits are 269412's orbit-specific abort-splits (K2596 (b)-type, non-transferable). New machine verification: complete-record cross-check extended to a fresh phase A on a third cluster-5 orbit."
+}

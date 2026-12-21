@@ -1,0 +1,19 @@
+# fast64 regression vs published verify_q4_delta3_fast.js (fetched from repo)
+# R1: byte-diff of full JSON rows m=4..12 (only elapsed_ms and node PID normalized)
+$ diff <(norm runs/ref_4_12.log) <(norm runs/f64_4_12.log)
+11c11
+< (node:311) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental...
+> (node:319) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental...
+=> all 9 JSON rows + CHECKS line IDENTICAL
+
+# R2: fast64 m=13..18 rows (refd3 built-in 6-decimal calibration)
+m=13 d3_dec=3.846313334
+m=14 d3_dec=2.869026027
+m=15 d3_dec=2.176182374
+m=16 d3_dec=1.712083603
+m=17 d3_dec=1.360323895
+m=18 d3_dec=1.099683421
+      6 "ref_match":"true"
+CHECKS {"naive_match_all":true,"naive_profile_match_all":true,"bonf3_all":true,"ref_match_all":true,"config_bound_all":true}
+
+# refd3 published: 13:3.846313 14:2.869026 15:2.176182 16:1.712084 17:1.360324 18:1.099683 => ALL MATCH

@@ -1,0 +1,391 @@
+{
+  "board": {
+    "points": 820,
+    "lines": 820,
+    "points_per_line": 10,
+    "lines_per_point": 10,
+    "collinear_pairs": 36900,
+    "isotropic_lines": true,
+    "connected": true,
+    "independent_rebuild_matches_board_txt": true,
+    "field": "GF(9) = GF(3)[t]/(t^2+1), t^2 = -1",
+    "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2"
+  },
+  "control_m": 5,
+  "found_m3": false,
+  "size": null,
+  "ovoid": null,
+  "plane_histogram": null,
+  "best_penalty": 80,
+  "seeds_tried": 128,
+  "seeds_solved": 0,
+  "penalty_distribution": {
+    "80": 6,
+    "88": 1,
+    "136": 4,
+    "144": 30,
+    "152": 25,
+    "160": 61,
+    "208": 1
+  },
+  "seconds": 331.7,
+  "core_seconds": 4757.9,
+  "total_compute_seconds": 540,
+  "total_tabu_steps": 768000000,
+  "steps_per_seed": 6000000,
+  "best_seed": 37,
+  "best_near_miss": {
+    "F": 80,
+    "line_histogram": {
+      "3": 800,
+      "4": 20
+    },
+    "wrong_lines": 20,
+    "wrong_k_histogram": {
+      "4": 20
+    },
+    "size": 248,
+    "common_points": [],
+    "concurrent": false,
+    "max_wrong_lines_through_a_point": 10,
+    "top_point": [
+      130,
+      519
+    ],
+    "pairwise_intersections": {
+      "0": 90,
+      "1": 100
+    },
+    "wrong_line_ids": [
+      86,
+      91,
+      100,
+      157,
+      203,
+      250,
+      275,
+      284,
+      382,
+      383,
+      416,
+      428,
+      554,
+      567,
+      581,
+      638,
+      699,
+      734,
+      757,
+      779
+    ],
+    "wrong_line_point_degree_histogram": {
+      "1": 160,
+      "2": 10,
+      "10": 2
+    },
+    "pencil_centers": [
+      130,
+      519
+    ],
+    "pencil_centers_in_S": [
+      false,
+      false
+    ],
+    "centers_pencils_cover_all_wrong_lines": true,
+    "min_unit_flip_delta": 24,
+    "improving_unit_flips": 0,
+    "strict_local_min": true
+  },
+  "top_near_misses": [
+    {
+      "seed": 37,
+      "bestF": 80,
+      "F": 80,
+      "line_histogram": {
+        "3": 800,
+        "4": 20
+      },
+      "wrong_lines": 20,
+      "wrong_k_histogram": {
+        "4": 20
+      },
+      "size": 248,
+      "common_points": [],
+      "concurrent": false,
+      "max_wrong_lines_through_a_point": 10,
+      "top_point": [
+        130,
+        519
+      ],
+      "pairwise_intersections": {
+        "0": 90,
+        "1": 100
+      },
+      "wrong_line_ids": [
+        86,
+        91,
+        100,
+        157,
+        203,
+        250,
+        275,
+        284,
+        382,
+        383,
+        416,
+        428,
+        554,
+        567,
+        581,
+        638,
+        699,
+        734,
+        757,
+        779
+      ],
+      "wrong_line_point_degree_histogram": {
+        "1": 160,
+        "2": 10,
+        "10": 2
+      },
+      "pencil_centers": [
+        130,
+        519
+      ],
+      "pencil_centers_in_S": [
+        false,
+        false
+      ],
+      "centers_pencils_cover_all_wrong_lines": true,
+      "min_unit_flip_delta": 24,
+      "improving_unit_flips": 0,
+      "strict_local_min": true
+    },
+    {
+      "seed": 44,
+      "bestF": 80,
+      "F": 80,
+      "line_histogram": {
+        "3": 800,
+        "4": 20
+      },
+      "wrong_lines": 20,
+      "wrong_k_histogram": {
+        "4": 20
+      },
+      "size": 248,
+      "common_points": [],
+      "concurrent": false,
+      "max_wrong_lines_through_a_point": 10,
+      "top_point": [
+        363,
+        393
+      ],
+      "pairwise_intersections": {
+        "0": 90,
+        "1": 100
+      },
+      "wrong_line_ids": [
+        44,
+        94,
+        118,
+        149,
+        220,
+        226,
+        259,
+        262,
+        377,
+        383,
+        419,
+        488,
+        521,
+        569,
+        603,
+        618,
+        723,
+        726,
+        756,
+        768
+      ],
+      "wrong_line_point_degree_histogram": {
+        "1": 160,
+        "2": 10,
+        "10": 2
+      },
+      "pencil_centers": [
+        363,
+        393
+      ],
+      "pencil_centers_in_S": [
+        false,
+        false
+      ],
+      "centers_pencils_cover_all_wrong_lines": true,
+      "min_unit_flip_delta": 24,
+      "improving_unit_flips": 0,
+      "strict_local_min": true
+    },
+    {
+      "seed": 99,
+      "bestF": 80,
+      "F": 80,
+      "line_histogram": {
+        "3": 800,
+        "4": 20
+      },
+      "wrong_lines": 20,
+      "wrong_k_histogram": {
+        "4": 20
+      },
+      "size": 248,
+      "common_points": [],
+      "concurrent": false,
+      "max_wrong_lines_through_a_point": 10,
+      "top_point": [
+        224,
+        473
+      ],
+      "pairwise_intersections": {
+        "0": 90,
+        "1": 100
+      },
+      "wrong_line_ids": [
+        32,
+        65,
+        151,
+        165,
+        195,
+        239,
+        290,
+        310,
+        381,
+        383,
+        452,
+        478,
+        504,
+        523,
+        588,
+        603,
+        674,
+        692,
+        745,
+        814
+      ],
+      "wrong_line_point_degree_histogram": {
+        "1": 160,
+        "2": 10,
+        "10": 2
+      },
+      "pencil_centers": [
+        224,
+        473
+      ],
+      "pencil_centers_in_S": [
+        false,
+        false
+      ],
+      "centers_pencils_cover_all_wrong_lines": true,
+      "min_unit_flip_delta": 24,
+      "improving_unit_flips": 0,
+      "strict_local_min": true
+    }
+  ],
+  "controls": {
+    "m5_hemisystem": {
+      "seeds": 8,
+      "solved": 8,
+      "steps_to_solve": [
+        83643,
+        142767,
+        532360,
+        444912,
+        55606,
+        251571,
+        183019,
+        208965
+      ],
+      "best_penalties": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "independently_verified": true,
+      "verified_line_histogram": {
+        "5": 820
+      },
+      "verified_plane_histogram": {
+        "41": 410,
+        "50": 410
+      }
+    },
+    "m4_even_ovoid": {
+      "seeds": 8,
+      "solved": 8,
+      "steps_to_solve": [
+        1345344,
+        706784,
+        1494285,
+        3337411,
+        1750394,
+        831435,
+        1768854,
+        2167111
+      ],
+      "best_penalties": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "m2_attempt": {
+      "runs": 56,
+      "solved": 0,
+      "best_penalty": 240,
+      "best_penalties_sorted": [
+        240,
+        256,
+        296,
+        304,
+        320,
+        328,
+        336,
+        344,
+        352,
+        360,
+        368,
+        376,
+        384,
+        392,
+        400,
+        432,
+        440,
+        472,
+        496,
+        528
+      ]
+    },
+    "m1_ovoid_floor": {
+      "runs": 8,
+      "best_penalties": [
+        576,
+        576,
+        576,
+        576,
+        576,
+        576,
+        576,
+        576
+      ]
+    }
+  }
+}

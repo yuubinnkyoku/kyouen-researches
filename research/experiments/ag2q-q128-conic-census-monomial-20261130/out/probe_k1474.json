@@ -1,0 +1,1072 @@
+{
+ "id": "K1474-probe",
+ "kit": "ag2q-q128-conic-census-monomial-20261130",
+ "probe_moduli": {
+  "4": "0x13",
+  "5": "0x25",
+  "6": "0x43",
+  "7": "0x83"
+ },
+ "q128": {
+  "N_norm": 4608,
+  "N_norm_e0": 128,
+  "flats": 188976,
+  "frobenius_orbit_sizes": {
+   "1": 2,
+   "7": 658
+  },
+  "frobenius_orbits_normalized": 660,
+  "full_capture": true,
+  "k8_total": 755904,
+  "k9_flats": 2032,
+  "k9_nonflat": 16256,
+  "k9_total": 18288,
+  "kge8_total": 774192,
+  "max_cell": 8,
+  "n_rows_hit": 4608,
+  "nonflat_total": 585216,
+  "q": 128
+ },
+ "q128_examples": [
+  {
+   "b": 1,
+   "c": 1,
+   "e": 0,
+   "f": 0,
+   "g0": 1,
+   "k_on_M4": 9,
+   "key": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "mirror_k_on_M32": 9,
+   "mirror_key": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "roots": [
+    1,
+    29,
+    35,
+    59,
+    87,
+    91,
+    115,
+    123
+   ],
+   "xor_closed_after_shift": false
+  },
+  {
+   "b": 1,
+   "c": 0,
+   "e": 0,
+   "f": 1,
+   "g0": 0,
+   "k_on_M4": 9,
+   "key": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "mirror_k_on_M32": 9,
+   "mirror_key": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "roots": [
+    0,
+    28,
+    34,
+    58,
+    86,
+    90,
+    114,
+    122
+   ],
+   "xor_closed_after_shift": false
+  },
+  {
+   "b": 1,
+   "c": 23,
+   "e": 0,
+   "f": 2,
+   "g0": 43,
+   "k_on_M4": 9,
+   "key": [
+    1,
+    1,
+    23,
+    0,
+    2,
+    43
+   ],
+   "mirror_k_on_M32": 9,
+   "mirror_key": [
+    0,
+    1,
+    2,
+    1,
+    23,
+    43
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "roots": [
+    11,
+    23,
+    45,
+    53,
+    65,
+    77,
+    101,
+    109
+   ],
+   "xor_closed_after_shift": false
+  },
+  {
+   "b": 1,
+   "c": 22,
+   "e": 0,
+   "f": 3,
+   "g0": 62,
+   "k_on_M4": 9,
+   "key": [
+    1,
+    1,
+    22,
+    0,
+    3,
+    62
+   ],
+   "mirror_k_on_M32": 9,
+   "mirror_key": [
+    0,
+    1,
+    3,
+    1,
+    22,
+    62
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "roots": [
+    10,
+    22,
+    44,
+    52,
+    64,
+    76,
+    100,
+    108
+   ],
+   "xor_closed_after_shift": false
+  },
+  {
+   "b": 1,
+   "c": 19,
+   "e": 0,
+   "f": 4,
+   "g0": 93,
+   "k_on_M4": 9,
+   "key": [
+    1,
+    1,
+    19,
+    0,
+    4,
+    93
+   ],
+   "mirror_k_on_M32": 9,
+   "mirror_key": [
+    0,
+    1,
+    4,
+    1,
+    19,
+    93
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "roots": [
+    15,
+    19,
+    41,
+    49,
+    69,
+    73,
+    97,
+    105
+   ],
+   "xor_closed_after_shift": false
+  },
+  {
+   "b": 1,
+   "c": 18,
+   "e": 0,
+   "f": 5,
+   "g0": 74,
+   "k_on_M4": 9,
+   "key": [
+    1,
+    1,
+    18,
+    0,
+    5,
+    74
+   ],
+   "mirror_k_on_M32": 9,
+   "mirror_key": [
+    0,
+    1,
+    5,
+    1,
+    18,
+    74
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "roots": [
+    14,
+    18,
+    40,
+    48,
+    68,
+    72,
+    96,
+    104
+   ],
+   "xor_closed_after_shift": false
+  },
+  {
+   "b": 1,
+   "c": 5,
+   "e": 0,
+   "f": 6,
+   "g0": 11,
+   "k_on_M4": 9,
+   "key": [
+    1,
+    1,
+    5,
+    0,
+    6,
+    11
+   ],
+   "mirror_k_on_M32": 9,
+   "mirror_key": [
+    0,
+    1,
+    6,
+    1,
+    5,
+    11
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "roots": [
+    5,
+    25,
+    39,
+    63,
+    83,
+    95,
+    119,
+    127
+   ],
+   "xor_closed_after_shift": false
+  },
+  {
+   "b": 1,
+   "c": 4,
+   "e": 0,
+   "f": 7,
+   "g0": 8,
+   "k_on_M4": 9,
+   "key": [
+    1,
+    1,
+    4,
+    0,
+    7,
+    8
+   ],
+   "mirror_k_on_M32": 9,
+   "mirror_key": [
+    0,
+    1,
+    7,
+    1,
+    4,
+    8
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "roots": [
+    4,
+    24,
+    38,
+    62,
+    82,
+    94,
+    118,
+    126
+   ],
+   "xor_closed_after_shift": false
+  }
+ ],
+ "q128_flat_checks": [
+  {
+   "P_U": [
+    0,
+    12,
+    85,
+    0,
+    94,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    21,
+    41,
+    60,
+    74,
+    95,
+    99,
+    118
+   ],
+   "k": 8,
+   "key": [
+    1,
+    0,
+    94,
+    85,
+    12,
+    0
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 0
+  },
+  {
+   "P_U": [
+    0,
+    12,
+    85,
+    0,
+    94,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    21,
+    41,
+    60,
+    74,
+    95,
+    99,
+    118
+   ],
+   "k": 8,
+   "key": [
+    1,
+    0,
+    94,
+    85,
+    12,
+    6
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 1
+  },
+  {
+   "P_U": [
+    0,
+    65,
+    78,
+    0,
+    45,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    4,
+    49,
+    53,
+    81,
+    85,
+    96,
+    100
+   ],
+   "k": 8,
+   "key": [
+    1,
+    0,
+    45,
+    78,
+    65,
+    0
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 0
+  },
+  {
+   "P_U": [
+    0,
+    65,
+    78,
+    0,
+    45,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    4,
+    49,
+    53,
+    81,
+    85,
+    96,
+    100
+   ],
+   "k": 8,
+   "key": [
+    1,
+    0,
+    45,
+    78,
+    65,
+    35
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 1
+  },
+  {
+   "P_U": [
+    0,
+    36,
+    127,
+    0,
+    17,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    4,
+    43,
+    47,
+    66,
+    70,
+    105,
+    109
+   ],
+   "k": 8,
+   "key": [
+    1,
+    0,
+    17,
+    127,
+    36,
+    0
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 0
+  },
+  {
+   "P_U": [
+    0,
+    36,
+    127,
+    0,
+    17,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    4,
+    43,
+    47,
+    66,
+    70,
+    105,
+    109
+   ],
+   "k": 8,
+   "key": [
+    1,
+    0,
+    17,
+    127,
+    36,
+    75
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 1
+  },
+  {
+   "P_U": [
+    0,
+    76,
+    0,
+    0,
+    21,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    23,
+    45,
+    58,
+    65,
+    86,
+    108,
+    123
+   ],
+   "k": 9,
+   "key": [
+    1,
+    0,
+    21,
+    0,
+    76,
+    0
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 0
+  },
+  {
+   "P_U": [
+    0,
+    76,
+    0,
+    0,
+    21,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    23,
+    45,
+    58,
+    65,
+    86,
+    108,
+    123
+   ],
+   "k": 9,
+   "key": [
+    1,
+    0,
+    21,
+    0,
+    76,
+    88
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 1
+  },
+  {
+   "P_U": [
+    0,
+    112,
+    0,
+    0,
+    97,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    21,
+    32,
+    53,
+    77,
+    88,
+    109,
+    120
+   ],
+   "k": 9,
+   "key": [
+    1,
+    0,
+    97,
+    0,
+    112,
+    0
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 0
+  },
+  {
+   "P_U": [
+    0,
+    112,
+    0,
+    0,
+    97,
+    0,
+    0,
+    0,
+    1
+   ],
+   "elements": [
+    0,
+    21,
+    32,
+    53,
+    77,
+    88,
+    109,
+    120
+   ],
+   "k": 9,
+   "key": [
+    1,
+    0,
+    97,
+    0,
+    112,
+    16
+   ],
+   "pg_points": 129,
+   "polar_type": "conic",
+   "v": 1
+  }
+ ],
+ "q32": {
+  "N_norm": 0,
+  "N_norm_e0": 0,
+  "captured": [],
+  "flats": 620,
+  "k9_flats": 0,
+  "k9_nonflat": 0,
+  "kge8_total": 620,
+  "max_cell": 7,
+  "nonflat_total": 0,
+  "q": 32
+ },
+ "q64": {
+  "flat_classification": {
+   "conic": 8640,
+   "double_line": 0,
+   "line_pair": 2520
+  },
+  "flat_e0_classification": {
+   "conic": 72,
+   "double_line": 0,
+   "line_pair": 0
+  },
+  "flat_linepair_examples": [
+   {
+    "elements": [
+     0,
+     1,
+     4,
+     5,
+     58,
+     59,
+     62,
+     63
+    ],
+    "k": 8,
+    "key": [
+     1,
+     0,
+     8,
+     1,
+     8,
+     0
+    ],
+    "pg_points": 129,
+    "roots": [
+     0,
+     1,
+     4,
+     5,
+     58,
+     59,
+     62,
+     63
+    ],
+    "v": 0
+   },
+   {
+    "elements": [
+     0,
+     1,
+     4,
+     5,
+     58,
+     59,
+     62,
+     63
+    ],
+    "k": 8,
+    "key": [
+     1,
+     0,
+     8,
+     1,
+     8,
+     30
+    ],
+    "pg_points": 129,
+    "roots": [
+     2,
+     3,
+     6,
+     7,
+     56,
+     57,
+     60,
+     61
+    ],
+    "v": 2
+   },
+   {
+    "elements": [
+     0,
+     1,
+     4,
+     5,
+     58,
+     59,
+     62,
+     63
+    ],
+    "k": 8,
+    "key": [
+     1,
+     0,
+     8,
+     1,
+     8,
+     57
+    ],
+    "pg_points": 129,
+    "roots": [
+     8,
+     9,
+     12,
+     13,
+     50,
+     51,
+     54,
+     55
+    ],
+    "v": 8
+   },
+   {
+    "elements": [
+     0,
+     1,
+     4,
+     5,
+     58,
+     59,
+     62,
+     63
+    ],
+    "k": 8,
+    "key": [
+     1,
+     0,
+     8,
+     1,
+     8,
+     39
+    ],
+    "pg_points": 129,
+    "roots": [
+     10,
+     11,
+     14,
+     15,
+     48,
+     49,
+     52,
+     53
+    ],
+    "v": 10
+   }
+  ],
+  "flat_subspace_types": {
+   "mixed": 0,
+   "uniform_conic": 1080,
+   "uniform_line_pair": 315
+  },
+  "flats": 11160,
+  "four_point_lines": 336,
+  "k9_flats": 72,
+  "k9_total": 72,
+  "kge8_total": 51480,
+  "linepair_cross_count": 42840,
+  "nonflat_classification": {
+   "conic": 0,
+   "double_line": 0,
+   "line_pair": 1920
+  },
+  "nonflat_e0_classification": {
+   "conic": 0,
+   "double_line": 0,
+   "line_pair": 0
+  },
+  "nonflat_e0_total": 0,
+  "nonflat_examples": {
+   "conic": [],
+   "double_line": [],
+   "line_pair": [
+    {
+     "b": 1,
+     "c": 1,
+     "e": 1,
+     "f": 0,
+     "g0": 1,
+     "k": 8,
+     "key": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "pg_points": 129,
+     "polar_type": "line_pair",
+     "roots": [
+      32,
+      36,
+      38,
+      47,
+      48,
+      58,
+      59,
+      60
+     ]
+    },
+    {
+     "b": 1,
+     "c": 58,
+     "e": 1,
+     "f": 0,
+     "g0": 59,
+     "k": 8,
+     "key": [
+      1,
+      1,
+      58,
+      1,
+      0,
+      59
+     ],
+     "pg_points": 129,
+     "polar_type": "line_pair",
+     "roots": [
+      1,
+      10,
+      21,
+      30,
+      33,
+      39,
+      59,
+      61
+     ]
+    },
+    {
+     "b": 1,
+     "c": 59,
+     "e": 1,
+     "f": 0,
+     "g0": 58,
+     "k": 8,
+     "key": [
+      1,
+      1,
+      59,
+      1,
+      0,
+      58
+     ],
+     "pg_points": 129,
+     "polar_type": "line_pair",
+     "roots": [
+      1,
+      7,
+      27,
+      29,
+      37,
+      46,
+      49,
+      58
+     ]
+    },
+    {
+     "b": 1,
+     "c": 0,
+     "e": 1,
+     "f": 1,
+     "g0": 1,
+     "k": 8,
+     "key": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "pg_points": 129,
+     "polar_type": "line_pair",
+     "roots": [
+      33,
+      37,
+      39,
+      46,
+      49,
+      58,
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  "nonflat_total": 40320,
+  "nonflat_type_totals": {
+   "conic": 0,
+   "double_line": 0,
+   "line_pair": 40320
+  },
+  "q": 64,
+  "rep_b": [
+   1,
+   2,
+   4
+  ],
+  "rep_counts": [
+   768,
+   576,
+   576
+  ],
+  "rep_counts_e0": [
+   0,
+   0,
+   0
+  ]
+ },
+ "subspace_survey": {
+  "4": {
+   "a2_examples": [],
+   "a2_zero": 0,
+   "dim3_count": 15
+  },
+  "5": {
+   "a2_examples": [],
+   "a2_zero": 0,
+   "dim3_count": 155
+  },
+  "6": {
+   "a2_examples": [
+    [
+     0,
+     6,
+     19,
+     21,
+     34,
+     36,
+     49,
+     55
+    ],
+    [
+     0,
+     4,
+     27,
+     31,
+     35,
+     39,
+     56,
+     60
+    ]
+   ],
+   "a2_zero": 9,
+   "dim3_count": 1395
+  },
+  "7": {
+   "a2_examples": [
+    [
+     0,
+     23,
+     45,
+     58,
+     65,
+     86,
+     108,
+     123
+    ],
+    [
+     0,
+     21,
+     32,
+     53,
+     77,
+     88,
+     109,
+     120
+    ]
+   ],
+   "a2_zero": 127,
+   "dim3_count": 11811
+  }
+ }
+}

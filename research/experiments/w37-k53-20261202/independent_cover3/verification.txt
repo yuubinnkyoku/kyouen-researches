@@ -1,0 +1,24 @@
+PASS 400 points  400
+PASS 400 lines  400
+PASS all lines have 8 points
+PASS all points on 8 lines
+PASS no two lines share 2 points  0
+PASS every line is totally isotropic
+PASS spread has 50 distinct lines
+PASS spread partitions the 400 points  [1]
+PASS all Pluecker vectors nonzero
+PASS all lie on Klein quadric Q+(5,7)
+PASS all lie in hyperplane H (omega=0)
+PASS 8 lines through each point span a projective line
+PASS incidence <-> containment of Pluecker points
+PASS spread maps to an ovoid of Q(4,7) (each l_P meets it once)  [1]
+PASS A 1 = 8 1 (each point on 8 lines)
+PASS A^T 1 = 8 1 (each line has 8 points)
+PASS rank_R(A) = 225  225
+PASS dim ker A = 175
+PASS A A^T = 8I + 0/1 collinearity matrix
+PASS collinearity graph regular of valency 56
+PASS spectrum(A A^T) = {0, 14, 64}  [-0.0, 14.0, 64.0]
+PASS multiplicities 175 / 224 / 1
+
+ALL CHECKS PASSED

@@ -1,0 +1,138 @@
+{
+ "convention": "3D curve q=4 game: forbidden = 4 collinear or 4 concyclic points; normal play; g=mex over safe extensions; maximal safe sets have g=0; maxext/minext = max/min size of maximal safe superset (DP over downward-closed safe family)",
+ "Q3_2_2_2": {
+  "points": 8,
+  "forbidden_quads": 12,
+  "safe_positions": 159,
+  "maximal_sizes": {
+   "4": 24,
+   "5": 8
+  },
+  "capacity": 5,
+  "g_empty": 0,
+  "g_hist": {
+   "0": 57,
+   "1": 46,
+   "2": 56
+  },
+  "max_g": 2,
+  "parity_formula_g_equals_maxext_parity": {
+   "ok": 86,
+   "bad": 73
+  },
+  "extension_uniqueness": {
+   "all_ext_same_size": 74,
+   "mixed_ext_sizes": 85
+  }
+ },
+ "box_2_2_3": {
+  "points": 12,
+  "forbidden_quads": 33,
+  "safe_positions": 1457,
+  "maximal_sizes": {
+   "5": 48,
+   "6": 168
+  },
+  "capacity": 6,
+  "g_empty": 0,
+  "g_hist": {
+   "0": 569,
+   "1": 696,
+   "2": 192
+  },
+  "max_g": 2,
+  "parity_formula_g_equals_maxext_parity": {
+   "ok": 1249,
+   "bad": 208
+  },
+  "extension_uniqueness": {
+   "all_ext_same_size": 1014,
+   "mixed_ext_sizes": 443
+  }
+ },
+ "box_2_2_4": {
+  "points": 16,
+  "forbidden_quads": 80,
+  "safe_positions": 10421,
+  "maximal_sizes": {
+   "6": 224,
+   "7": 896,
+   "8": 32
+  },
+  "capacity": 8,
+  "g_empty": 0,
+  "g_hist": {
+   "0": 3297,
+   "1": 3796,
+   "2": 1600,
+   "3": 1088,
+   "4": 640
+  },
+  "max_g": 4,
+  "parity_formula_g_equals_maxext_parity": {
+   "ok": 5929,
+   "bad": 4492
+  },
+  "extension_uniqueness": {
+   "all_ext_same_size": 5432,
+   "mixed_ext_sizes": 4989
+  }
+ },
+ "box_2_3_3": {
+  "points": 18,
+  "forbidden_quads": 112,
+  "safe_positions": 25848,
+  "maximal_sizes": {
+   "6": 146,
+   "7": 2040,
+   "8": 524
+  },
+  "capacity": 8,
+  "g_empty": 0,
+  "g_hist": {
+   "0": 7312,
+   "1": 8264,
+   "2": 5872,
+   "3": 4120,
+   "4": 280
+  },
+  "max_g": 4,
+  "parity_formula_g_equals_maxext_parity": {
+   "ok": 12694,
+   "bad": 13154
+  },
+  "extension_uniqueness": {
+   "all_ext_same_size": 11320,
+   "mixed_ext_sizes": 14528
+  }
+ },
+ "box_2_2_5": {
+  "points": 20,
+  "forbidden_quads": 161,
+  "safe_positions": 63463,
+  "maximal_sizes": {
+   "7": 1352,
+   "8": 3704,
+   "9": 160
+  },
+  "capacity": 9,
+  "g_empty": 0,
+  "g_hist": {
+   "0": 19639,
+   "1": 23236,
+   "2": 10264,
+   "3": 7796,
+   "4": 1864,
+   "5": 664
+  },
+  "max_g": 5,
+  "parity_formula_g_equals_maxext_parity": {
+   "ok": 32762,
+   "bad": 30701
+  },
+  "extension_uniqueness": {
+   "all_ext_same_size": 29276,
+   "mixed_ext_sizes": 34187
+  }
+ }
+}

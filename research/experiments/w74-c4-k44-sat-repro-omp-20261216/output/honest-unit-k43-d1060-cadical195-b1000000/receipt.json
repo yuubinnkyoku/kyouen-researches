@@ -1,0 +1,35 @@
+{
+ "k": 43,
+ "d": 1060,
+ "budget": 1000000,
+ "solver": "cadical195",
+ "protocol": "unit-clause",
+ "cnf_sha256": "e49ea0cb69f7a1b5977c027a97798184efe03782a050dc2fa8201f4003700f1a",
+ "edges_sha256": "d1eb1385dce47715054f71ad4ffe7768dee44071eea5bbd0d5a4f8988e47c7f6",
+ "pysat_version": "1.9.dev27",
+ "vars": 14320,
+ "clauses": 62713,
+ "kept_edges": 639621,
+ "unit_var": 4237,
+ "input_unit_sha256": "b9ca3105ea1131b7a523853bfa7ff8d12e62924331081a0e9c33db70bc1b6c41",
+ "seconds": 407.203,
+ "conflicts": 675107,
+ "status": "SAT",
+ "witness_size": 1102,
+ "contains_0": true,
+ "complete_pairs": [
+  1060
+ ],
+ "empty_pairs": [
+  631,
+  1036,
+  1056
+ ],
+ "forbidden_quadruples_in_edges": 0,
+ "B_d_true": false,
+ "safe_against_edges": true,
+ "det_verifier": {
+  "exit_code": 0,
+  "stdout": "p=2207 size=1102 contains_0=1 quadruples_with_sum0_in_set=27737319 forbidden=0"
+ }
+}

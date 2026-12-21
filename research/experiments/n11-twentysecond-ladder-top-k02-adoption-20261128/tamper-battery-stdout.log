@@ -1,0 +1,37 @@
+=== twenty-second k02 adoption external tamper battery (no-repin probes) ===
+2026-11-28T13:39:11Z
+PRE-T1-replica-result-flip-no-repin rc=1 out= err=GATE FAILED: gaterun-k02 scratch already exists (stale)
+PRE-T2-thirdimpl-expansions-drift-no-repin rc=1 out= err=GATE FAILED: kit MANIFEST mismatch: n11-twentysecond-ladder-top-k02-thirdimpl-20261128/output/ti/k02.p1.txt
+PRE-T3-gate-raw-quad-flip-no-repin rc=1 out= err=GATE FAILED: gaterun-k02 scratch already exists (stale)
+restore-then-clean-control rc=0 out={"verdict": "MAKER-PASS", "increment_sha256": "25a7f908f66a587586ed809834841871b6bad33871eff133db45387306e3f68f", "merged_sha256": "de640809a27f67572cb9390d7d2ab3721587ca07339e689120dca12cdc9e0eea", "rows": 6908, "win": 226, "loss": 6682, "manifest_self_line_kits": {"n11-twentysecond-ladder-top-escalation-20261128": 0, "n11-twentysecond-ladder-top-k02-win-cppgate-20261128": 0, "n11-twentysecond-ladder-top-k02-thirdimpl-20261128": 0}} err=
+
+## PRE-T1/PRE-T3 retry (disclosed: first attempt aborted at stale gaterun-k02 left by the clean maker run2; the tamper replace pattern also missed the budget field, fixed; scratch cleaned before retry)
+PRE-T1-replica-result-flip-no-repin GATE FAILED: kit MANIFEST mismatch: n11-twentysecond-ladder-top-escalation-20261128/raws/at15m-k02-p1.raw
+rc=1
+PRE-T3-gate-raw-quad-flip-no-repin GATE FAILED: kit MANIFEST mismatch: n11-twentysecond-ladder-top-k02-win-cppgate-20261128/output/raw/k02.p1.out
+rc=1
+
+=== repinned T1-T5 + clean control ===
+2026-11-28T13:40:10Z
+=== repinned T1: replica pair mismatch ===
+2026-11-28T13:40:10Z
+repinned raws/at15m-k02-p2.raw 70fc862dd6988d9c509805bc309b72aef190d2cff3234ed9377f8def90d4a852
+T1-replica-result-flip rc=1 out= err=GATE FAILED: replica pair mismatch k02
+=== repinned T2: thirdimpl pair mismatch ===
+2026-11-28T13:40:51Z
+repinned output/ti/k02.p2.txt e436aef621652baac5c6f212e353f17dcda1983794f3fcbc3d3119900710ec72
+T2-thirdimpl-expansions-drift rc=1 out= err=GATE FAILED: third-impl pair mismatch k02
+=== repinned T3: live gate raw != published raw ===
+2026-11-28T13:41:34Z
+repinned output/raw/k02.p1.out 67c79d959762c34d488a896b5769d07dcc70cfd6d084eadecacf647d83d66044
+T3-gate-raw-quad-flip rc=1 out= err=GATE FAILED: live gate raw != published raw k02
+=== repinned T4: fully-valid quarantine entry injection ===
+2026-11-28T13:42:15Z
+T4 repinned QUAR_SHA d443e7be1ccd1e28e8d5118ebf26cc6ae643df029edd75cb1cceb7dab815b1f8
+T4-quarantine-key-injection rc=1 out= err=GATE FAILED: quarantined key k02
+=== repinned T5: coherent freshness world ===
+2026-11-28T13:42:54Z
+T5-coherent-freshness-world rc=1 out= err=GATE FAILED: freshness: k02 present in BASE
+{"verdict": "MAKER-PASS", "increment_sha256": "25a7f908f66a587586ed809834841871b6bad33871eff133db45387306e3f68f", "merged_sha256": "de640809a27f67572cb9390d7d2ab3721587ca07339e689120dca12cdc9e0eea", "rows": 6908, "win": 226, "loss": 6682, "manifest_self_line_kits": {"n11-twentysecond-ladder-top-escalation-20261128": 0, "n11-twentysecond-ladder-top-k02-win-cppgate-20261128": 0, "n11-twentysecond-ladder-top-k02-thirdimpl-20261128": 0}}
+rc=0
+CLEAN-CONTROL-BYTE-IDENTICAL

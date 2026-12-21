@@ -1,0 +1,132 @@
+== U0 transport: every MANIFEST file sha256 ==
+PASS transport sha256 README.md
+PASS transport sha256 input/r2328-facts-line.txt
+PASS transport sha256 input/r2328-reference/r2328.15000000.pp1.out
+PASS transport sha256 input/r2328-reference/r2328.15000000.pp2.out
+PASS transport sha256 input/r2328-reference/r2328.15000000.pp3.out
+PASS transport sha256 input/r2328-reference/r2328.15000000.pp4.out
+PASS transport sha256 input/r2328-reference/r2328.done
+PASS transport sha256 input/r2328-reference/r2328.input.csv
+PASS transport sha256 input/r2328-reference/r2328.third.A.15000000
+PASS transport sha256 input/r2328-reference/r2328.third.B.15000000
+PASS transport sha256 input/r2328-reference/r2328.third.done
+PASS transport sha256 input/r7026.input.csv
+PASS transport sha256 input/worklist-lines-r2328-r7026.txt
+PASS transport sha256 output/measure.log
+PASS transport sha256 output/r7026.15000000.pp1.err
+PASS transport sha256 output/r7026.15000000.pp1.out
+PASS transport sha256 output/r7026.15000000.pp2.err
+PASS transport sha256 output/r7026.15000000.pp2.out
+PASS transport sha256 output/r7026.15000000.pp3.err
+PASS transport sha256 output/r7026.15000000.pp3.out
+PASS transport sha256 output/r7026.15000000.pp4.err
+PASS transport sha256 output/r7026.15000000.pp4.out
+PASS transport sha256 output/r7026.done
+PASS transport sha256 output/r7026.gate.fields4-8
+PASS transport sha256 output/r7026.third.A.15000000
+PASS transport sha256 output/r7026.third.B.15000000
+PASS transport sha256 output/r7026.third.done
+PASS transport sha256 output/verify-run1.txt
+PASS transport sha256 output/verify-run2.txt
+PASS transport sha256 scripts/measure_r7026.sh
+PASS transport sha256 scripts/verify_r7026_duppin.py
+PASS MANIFEST lists 31 files (got 31)
+== U1 dup-key identity from the pinned worklist lines ==
+PASS worklist lines present for r2328 and r7026
+PASS r2328 s5_index/lo/hi/legal == 153612/3459327463775010816:68719476736/90
+PASS r7026 s5_index/lo/hi/legal == 153612/3459327463775010816:68719476736/90
+PASS serving classes 4137 / 5842
+PASS membership_class_count == 2 on both lines (dup pair)
+== U2 facts + input CSV (cross-checked vs the 1105z kit) ==
+PASS 1105z facts r2328 == 3459327463775010816:68719476736,90 (independent source)
+PASS kit r2328 facts line == 1105z facts line
+PASS r7026 input CSV byte-identical to r2328 lane input (dup-key witness)
+PASS input CSV target/stones/lo/hi/legal
+== U3 gate batteries: r7026 fresh + r2328 reference, 4/4 each ==
+PASS r7026 pp1 replay line
+PASS r7026 pp1 stones/legal/is_or/budget
+PASS r7026 pp1 keys == dup key
+PASS r7026 pp1 replay_done
+PASS r7026 pp1 wall_s>0
+PASS r7026 pp1 stderr empty
+PASS r7026 pp2 replay line
+PASS r7026 pp2 stones/legal/is_or/budget
+PASS r7026 pp2 keys == dup key
+PASS r7026 pp2 replay_done
+PASS r7026 pp2 wall_s>0
+PASS r7026 pp2 stderr empty
+PASS r7026 pp3 replay line
+PASS r7026 pp3 stones/legal/is_or/budget
+PASS r7026 pp3 keys == dup key
+PASS r7026 pp3 replay_done
+PASS r7026 pp3 wall_s>0
+PASS r7026 pp3 stderr empty
+PASS r7026 pp4 replay line
+PASS r7026 pp4 stones/legal/is_or/budget
+PASS r7026 pp4 keys == dup key
+PASS r7026 pp4 replay_done
+PASS r7026 pp4 wall_s>0
+PASS r7026 pp4 stderr empty
+PASS r7026 gate 4/4 node-exact 90,0,15000000,1,3771369
+PASS r7026 gate result=1 nodes=3771369
+PASS r2328 pp1 replay line
+PASS r2328 pp1 stones/legal/is_or/budget
+PASS r2328 pp1 keys == dup key
+PASS r2328 pp1 replay_done
+PASS r2328 pp1 wall_s>0
+PASS r2328 pp2 replay line
+PASS r2328 pp2 stones/legal/is_or/budget
+PASS r2328 pp2 keys == dup key
+PASS r2328 pp2 replay_done
+PASS r2328 pp2 wall_s>0
+PASS r2328 pp3 replay line
+PASS r2328 pp3 stones/legal/is_or/budget
+PASS r2328 pp3 keys == dup key
+PASS r2328 pp3 replay_done
+PASS r2328 pp3 wall_s>0
+PASS r2328 pp4 replay line
+PASS r2328 pp4 stones/legal/is_or/budget
+PASS r2328 pp4 keys == dup key
+PASS r2328 pp4 replay_done
+PASS r2328 pp4 wall_s>0
+PASS r2328 gate 4/4 node-exact 90,0,15000000,1,3771369
+PASS r2328 gate result=1 nodes=3771369
+PASS r7026.gate.fields4-8 marker
+== U4 third pairs (A/B) and cross-row agreement ==
+PASS r7026 third A/B lines
+PASS r7026 third pair identical (wallS excluded)
+PASS r7026 third result=1 nodes=4391254 clean
+PASS r7026 third stones/legal/key
+PASS r2328 third A/B lines
+PASS r2328 third pair identical (wallS excluded)
+PASS r2328 third result=1 nodes=4391254 clean
+PASS r2328 third stones/legal/key
+PASS third row ids 7026 / 2328
+PASS cross-row third ledger identical on every field except row id/wallS (nodes 4391254, secondary 2308943, quads=95670,ttOverwrites=488311,memoPower=22)
+== U5 markers ==
+PASS r7026.done marker
+PASS r7026.third.done marker
+PASS r2328.done marker (reference)
+PASS r2328.third.done marker (reference)
+== U6 measure.log hygiene ==
+PASS START line with asset pin prefixes
+PASS gate 4/4 line
+PASS third pair line
+PASS DONE line
+PASS log free of HARD_ERROR
+PASS log free of FINDING
+PASS log free of NOT_NODE_EXACT
+PASS log free of PAIR_MISMATCH
+PASS log free of empty
+== U7 ARMED pin values vs the independently published 1105z report ==
+PASS 1105z results CSV has r2328
+PASS 1105z r2328 key/legal
+PASS 1105z r2328 gate cap/verdict/nodes == ARMED pin values
+PASS 1105z r2328 third verdict/nodes/cap/pair == ARMED pin values
+PASS r7026 side measurement reproduces the 1105z r2328 ledger exactly
+== U8 driver hardening disclosure ==
+PASS driver treats empty/short/corrupt output as hard error (1215z lesson)
+PASS driver gate command line == lane protocol @15M
+PASS driver third command line == lane protocol @15M
+PASS driver pins host_bin / third_impl.js full sha256
+XCHECKR7026_OK=122 BAD=0

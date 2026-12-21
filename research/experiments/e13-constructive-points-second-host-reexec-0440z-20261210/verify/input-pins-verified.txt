@@ -1,0 +1,33 @@
+# e13 second-host re-exec: staging pin verification (zero-transcription)
+# Host: sandbox host 2 (non-mount), 2026-12-10 ~04:29-04:36Z, fetched from main @ e81466d4
+# Transport: github_app.get_file_contents -> file_system.write_file, then
+# git blob SHA-1 recomputed locally and compared with the GitHub API blob sha.
+
+== e13 kit files staged from research/experiments/e13-constructive-points-20261210 ==
+MANIFEST-sha256.txt                 38e0c1085c20c46c9d0618105f1ed7adc983e852  MATCH
+README.md                           f91c51220f3820eeac1c78dfeab47fdad2021a6c  MATCH
+scripts/e11_corelock.js            dbabddb0425b7c9454343f79df44798ff10eccf1  MATCH
+scripts/e13_block.js                a9a2eabc4cfa186bf51ce8ed2907b3615b4bb3d2  MATCH
+scripts/e13_constructive_points.js  f5ea46360306ae701fd61eb3768d83d5d0e414d6  MATCH
+scripts/make_e13.py                 487ef368d836ac302fcf0b2d01a90e665228e99b  MATCH
+scripts/test_diff2.js               526358f2641cb719e73e6584e7332f59d147f207  MATCH
+output/run1/e13.log                 6e776283c390ff40e7fe02ba10f5fda71a7c5a78  MATCH
+output/run2/e13.log                 6e776283c390ff40e7fe02ba10f5fda71a7c5a78  MATCH
+git-blob SHA-1: 9/9 MATCH
+
+== provenance re-established before execution ==
+make_e13.py re-generated e13_constructive_points.js from the staged
+e11_corelock.js (sha256 pin 41291ee2... verified by make_e13.py itself)
++ e13_block.js verbatim: regenerated file git blob == published blob
+f5ea4636... (71,446 bytes = 34,756 + 36,690). Byte-identical.
+
+== input files staged (sha256 pins verified pre-run AND in-run S0/S7pre) ==
+branches_110.txt  e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  PIN OK (e3 kit)
+e10.log           b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8  PIN OK (e10 kit)
+e3_analysis.log   92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430  PIN OK (e3 kit)
+e3_search-1..5.log  f5eaff9f / e6f1c4bb / e92bbba8 / afe250a6 / d10a098e  PIN OK (e3 kit)
+e12.log           f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d  PIN OK (e12 kit)
+The script's S0 gate re-verified all 9 pins in-run on each execution and
+the S7pre gate re-verified the 9th pin (e12.log) + parsed its 57 rows.
+
+TOTAL: 9/9 kit git-blob MATCH + provenance byte-identical + 9/9 input pins OK

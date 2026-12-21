@@ -1,0 +1,15 @@
+X1 transport integrity (MANIFEST-sha256 pins vs local blobs)
+  jn-1100z target kit: ok=9 mismatch=0 missing=0
+  dep-0930z (9 files): ok=9 mismatch=0 missing=0
+  dep-1020z (1 files): ok=1 mismatch=0 missing=0
+  dep-1000z (1 files): ok=1 mismatch=0 missing=0
+X2 J: independent re-run of scripts/l3_spor_j.py
+  exit=0 machine_log=IDENTICAL (sha256 a5f4c7f105e5...)
+  stdout_vs_published=IDENTICAL (final 'wrote' line excluded) full_stdout=IDENTICAL published_run1==run2=OK
+  headlines: 2/2 present
+X2 N: independent re-run of scripts/l3_spor_n.py
+  exit=0 machine_log=IDENTICAL (sha256 9ddb50187b1e...)
+  stdout_vs_published=IDENTICAL (final 'wrote' line excluded) full_stdout=IDENTICAL published_run1==run2=OK
+  headlines: 2/2 present
+XCHECK PASS
+wrote /home/user/kwork/s0-l3-sporadic-jn-1100z-thirdparty-xcheck-1110z-20261214/output/xcheck-log.json

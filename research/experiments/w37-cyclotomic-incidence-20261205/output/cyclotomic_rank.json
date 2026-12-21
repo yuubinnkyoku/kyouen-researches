@@ -1,0 +1,95 @@
+{
+  "prime": 2147483647,
+  "rank_M": 225,
+  "singer_matrix": [
+    [
+      4,
+      5,
+      2,
+      3
+    ],
+    [
+      0,
+      0,
+      3,
+      6
+    ],
+    [
+      5,
+      1,
+      5,
+      3
+    ],
+    [
+      3,
+      3,
+      5,
+      6
+    ]
+  ],
+  "point_orbit_sizes": [
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25
+  ],
+  "line_orbit_sizes": [
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25,
+    25
+  ],
+  "components": {
+    "1": {
+      "rank_over_Q_component": 9,
+      "phi_d": 1,
+      "dim_component": 16,
+      "r_d_rank_of_16x16_over_Qzeta": 9,
+      "kernel_dim_in_component": 7
+    },
+    "5": {
+      "rank_over_Q_component": 36,
+      "phi_d": 4,
+      "dim_component": 64,
+      "r_d_rank_of_16x16_over_Qzeta": 9,
+      "kernel_dim_in_component": 28
+    },
+    "25": {
+      "rank_over_Q_component": 180,
+      "phi_d": 20,
+      "dim_component": 320,
+      "r_d_rank_of_16x16_over_Qzeta": 9,
+      "kernel_dim_in_component": 140
+    }
+  },
+  "sum_component_ranks": 225,
+  "idempotents": {
+    "sum_is_identity": true,
+    "pairwise_orthogonal": true
+  },
+  "note": "rank_p <= rank_Q, and the three modular ranks sum to rank(M)=225, so each modular rank equals the true rational rank of M restricted to that component."
+}

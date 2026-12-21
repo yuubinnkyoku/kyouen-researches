@@ -1,0 +1,6 @@
+[H(3,4)] verify: {'n_points': 45, 'n_lines': 27, 'line_sizes': [5], 'deg_per_point': [3], 'max_pair_multiplicity': 1, 'predicted_n_points': 45, 'predicted_n_lines': 27, 'axiom_violations': 0, 'nonincident_pairs_with_no_collinear_point': 0, 'ok': True}
+[H(3,4)] double-pencil summary: {"q": 4, "perp_size": 13, "inter_size": 5, "inter_is_line": true, "D_size": 21, "D_formula_2q2_q_1": 37, "U_size": 8, "W_size": 8, "base_line_points_forced": 3, "base_line_points_not_forced": 0, "expected_forced_q_minus_1": 3, "UW_edges": 16, "UW_degU_set": [2], "UW_degW_set": [2], "UW_regular": true, "UW_n_components": 4, "UW_component_sizes": [4, 4, 4, 4], "UW_expected_q_components_of_2q": [4, 8], "UW_components_as_Kab": [[2, 2, 4, true], [2, 2, 4, true], [2, 2, 4, true], [2, 2, 4, true]], "UW_all_components_Kqq": false, "UW_is_disjoint_union_of_Kqq": false, "UW_perfect_matching_exists": true, "component_sizes": [4, 4, 4, 4]}
+[H(3,4)] tau(perp(x))=12  tau(D)=11  status=0
+[H(3,4)] tau(global)=9 bound=9.0 gap=0.0 wall=0.0s
+[H(3,4)] all collinear pairs: n=200 tau_D dist={11: 200} wall=31.9s
+WROTE out_H34.json

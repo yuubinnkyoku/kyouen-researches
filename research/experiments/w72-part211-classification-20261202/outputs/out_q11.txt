@@ -1,0 +1,41 @@
+q=11 NH=133 image order=159720 (target 159720 match=true) reduced gens=3 membership=ALL IN
+part211 total=4392300 = (q+1)*C(q,2)*C(q+1-1,2)*q^2 expected 4392300
+part211 orbits=30 sum=4392300 match=true
+all sizes divide image order: true
+refined purity ({I1,I2} exact + nu): true
+refined keys=30 orbits=30 COMPLETE=true
+
+orbit | size | stab | w64key || refined {I1,I2},nu
+0 | 159720 | 1 | p0|part211|F1c5,F2x,F2x,F6x || {0,5,0}
+1 | 159720 | 1 | p0|part211|F1c2,F1c5,F2x,F2x|chiTT_N || {2,6,1}
+2 | 159720 | 1 | p0|part211|F1c1,F1c2,F2x,F2x|chiTT_N || {1,9,8}
+3 | 159720 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_P || {1,3,5}
+4 | 159720 | 1 | p0|part211|F1c3,F1c4,F2x,F2x|chiTT_P || {3,4,1}
+5 | 79860 | 2 | p0|part211|F1c4,F1c4,F2x,F2x|chiTT_N || {4,4,7}
+6 | 159720 | 1 | p0|part211|F1c3,F2x,F2x,F6x || {0,3,0}
+7 | 159720 | 1 | p0|part211|F1c2,F1c4,F2x,F2x|chiTT_P || {2,7,6}
+8 | 159720 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N || {1,3,6}
+9 | 159720 | 1 | p0|part211|F1c4,F1c5,F2x,F2x|chiTT_P || {4,5,3}
+10 | 159720 | 1 | p0|part211|F1c1,F1c5,F2x,F2x|chiTT_N || {1,5,7}
+11 | 79860 | 2 | p0|part211|F1c2,F1c2,F2x,F2x|chiTT_N || {2,2,9}
+12 | 159720 | 1 | p0|part211|F1c2,F2x,F2x,F6x || {0,2,0}
+13 | 159720 | 1 | p0|part211|F1c3,F1c4,F2x,F2x|chiTT_N || {3,4,10}
+14 | 159720 | 1 | p0|part211|F1c1,F1c5,F2x,F2x|chiTT_P || {1,5,4}
+15 | 159720 | 1 | p0|part211|F1c2,F1c3,F2x,F2x|chiTT_N || {2,8,4}
+16 | 159720 | 1 | p0|part211|F1c1,F1c4,F2x,F2x|chiTT_P || {1,4,9}
+17 | 79860 | 2 | p0|part211|F1c5,F1c5,F2x,F2x|chiTT_N || {5,5,6}
+18 | 159720 | 1 | p0|part211|F1c1,F2x,F2x,F6x || {0,1,0}
+19 | 159720 | 1 | p0|part211|F1c2,F1c5,F2x,F2x|chiTT_P || {2,6,10}
+20 | 159720 | 1 | p0|part211|F1c3,F1c5,F2x,F2x|chiTT_P || {3,5,9}
+21 | 159720 | 1 | p0|part211|F1c1,F1c4,F2x,F2x|chiTT_N || {1,4,2}
+22 | 159720 | 1 | p0|part211|F1c2,F1c4,F2x,F2x|chiTT_N || {2,7,5}
+23 | 79860 | 2 | p0|part211|F1c3,F1c3,F2x,F2x|chiTT_N || {3,3,8}
+24 | 159720 | 1 | p0|part211|F1c4,F2x,F2x,F6x || {0,4,0}
+25 | 159720 | 1 | p0|part211|F1c1,F1c2,F2x,F2x|chiTT_P || {1,9,3}
+26 | 159720 | 1 | p0|part211|F1c4,F1c5,F2x,F2x|chiTT_N || {4,5,8}
+27 | 159720 | 1 | p0|part211|F1c2,F1c3,F2x,F2x|chiTT_P || {2,8,7}
+28 | 159720 | 1 | p0|part211|F1c3,F1c5,F2x,F2x|chiTT_N || {3,5,2}
+29 | 79860 | 2 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_N || {1,1,10}
+
+w64 key groups: 30 (residual splits: 0 groups)
+residual splits fully resolved by refined key: true

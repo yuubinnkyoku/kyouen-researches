@@ -1,0 +1,18 @@
+{
+ "session": "round21 2026-12-08",
+ "subject": "independent re-verification of K1755 artifacts deciding (2,4,14) and the b=3 tail base",
+ "witness_2_4_14_24": {
+  "source": "research/experiments/dimensional-circle-kyouen-20261206/output/greedy_2_4_14.json (K1755 artifact)",
+  "ids": [2,3,5,9,10,14,18,25,28,33,46,55,62,71,77,80,85,88,91,96,100,103,107,108],
+  "catalog_free_fraction_check": {"tool": "witness_check.py (Python/Fraction, code-disjoint from JS)", "quads_checked": 10626, "forbidden_quads": 0, "safe": true},
+  "catalog_cross_check": {"catalog": "cat_2_4_14.json (box_catalog.js, independently generated; catalog_check.py bidirectional sets_equal PASS, 29040 quads)", "forbidden_quads_inside": 0, "safe": true},
+  "embedding_spot_checks": {"B(2,4,15)": {"quads_checked": 10626, "safe": true}, "B(2,4,20)": {"quads_checked": 10626, "safe": true}},
+  "conclusion": "K_circ(2,4,14) >= 24; with budget cap 6b=24 [K1755]: K_circ(2,4,14) = 24; id-preserving embedding gives K_circ(2,4,m) = 24 for all m >= 14"
+ },
+ "witness_2_3_11_18": {
+  "source": "research/experiments/dimensional-circle-kyouen-20261206/output/greedy_2_3_11.json (K1755 artifact)",
+  "ids": [1,4,6,9,10,13,14,22,27,30,38,43,53,57,59,60,62,65],
+  "catalog_free_fraction_check": {"quads_checked": 3060, "forbidden_quads": 0, "safe": true},
+  "conclusion": "K1755 prop.3 tail base independently confirmed"
+ }
+}

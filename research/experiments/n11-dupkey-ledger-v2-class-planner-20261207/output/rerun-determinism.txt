@@ -1,0 +1,37 @@
+Reproducibility re-run (2026-12-08, same session, commit 5 follow-up)
+===================================================================
+Method: the published kit was copied to a clean directory, output/
+was emptied, and both published scripts were re-run from the
+published chunked inputs only (no lane-local state):
+  python3 scripts/dupkey_ledger_v2.py
+  python3 scripts/class_planner.py
+All five script outputs are byte-identical to the published files
+(cmp -s, 5/5):
+  output/ledger-v2-report.txt   BYTE-IDENTICAL
+  output/closed-groups.csv      BYTE-IDENTICAL
+  output/class-planner.csv     BYTE-IDENTICAL
+  output/closeout-queue.csv    BYTE-IDENTICAL
+  output/key-secured-gain.txt  BYTE-IDENTICAL
+
+Re-run stdout (key lines):
+worklist rows: 63758 (sha256 202992f5434aeeaa...)
+raw gate rows: 1082  raw third rows: 946  ledger coverage rows: 1259
+same-row gate true conflicts: 0
+union-dump cross-check: skipped (22:20Z union dump not republished;
+session-recorded result agree=1071 mismatch=0 snap-only=11
+union-only=0, see README)
+dup groups: 3597
+closed (>=2 raw gate members): 10  PASS node-exact: 10
+PASS verdict-only: 0  FAIL: 0
+pending (1 raw / raw+ledger): 224   pending (0 raw): 3363
+measured rows: 1785 (raw 1082 + ledger-only 703)
+measured keys: 1611
+classes: 789  row-secured: 26  key-secured: 26
+key-secured-but-not-row-secured: 0
+closeout queue head: 16686 remaining_keys=4 (rows 1996-2000),
+then 14338 (8), 30565 (16), 6040 (18), 11641 (21).
+
+The published kit is therefore self-contained and deterministic:
+every headline number in the README reproduces byte-exactly from
+the pinned inputs alone. The union-dump cross-check (agree=1071)
+remains session-recorded only, as disclosed in the README.

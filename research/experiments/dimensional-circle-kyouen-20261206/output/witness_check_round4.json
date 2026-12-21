@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-06",
+ "tool": "scripts/witness_check.py (catalog-free, Fraction-exact, all C(w,4) quads)",
+ "negative_controls": [
+  {
+   "input": "known circle quad from cat_3_3_7",
+   "forbidden_quads": 1,
+   "rejected": true
+  },
+  {
+   "input": "known 7-point line from cat_3_3_7",
+   "forbidden_quads": 35,
+   "rejected": true
+  }
+ ],
+ "checks": [
+  {
+   "file": "output/seed_3_3_6.json",
+   "box": [
+    3,
+    3,
+    6
+   ],
+   "size": 16,
+   "distinct": 16,
+   "quads_checked": 1820,
+   "forbidden_quads": 0,
+   "safe": true
+  },
+  {
+   "file": "output/seed_2_3_8.json",
+   "box": [
+    2,
+    3,
+    8
+   ],
+   "size": 15,
+   "distinct": 15,
+   "quads_checked": 1365,
+   "forbidden_quads": 0,
+   "safe": true
+  },
+  {
+   "file": "output/seed_3_4_4_g15.json",
+   "box": [
+    3,
+    4,
+    4
+   ],
+   "size": 15,
+   "distinct": 15,
+   "quads_checked": 1365,
+   "forbidden_quads": 0,
+   "safe": true
+  },
+  {
+   "file": "output/seed_3_3_7.json",
+   "box": [
+    3,
+    3,
+    7
+   ],
+   "size": 18,
+   "distinct": 18,
+   "quads_checked": 3060,
+   "forbidden_quads": 0,
+   "safe": true
+  },
+  {
+   "file": "output/cap_3_3_2.json",
+   "box": [
+    3,
+    3,
+    2
+   ],
+   "size": 8,
+   "distinct": 8,
+   "quads_checked": 70,
+   "forbidden_quads": 0,
+   "safe": true
+  },
+  {
+   "file": "output/cap_2_4_4.json",
+   "box": [
+    2,
+    4,
+    4
+   ],
+   "size": 12,
+   "distinct": 12,
+   "quads_checked": 495,
+   "forbidden_quads": 0,
+   "safe": true
+  }
+ ]
+}

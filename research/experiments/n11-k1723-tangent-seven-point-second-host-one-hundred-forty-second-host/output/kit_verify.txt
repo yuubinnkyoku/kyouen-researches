@@ -1,0 +1,22 @@
+PASS [0] manifest entries :: n=11
+PASS [0] published scripts/reduced_system.js sha256 :: 1fe3db55021a8786
+PASS [0] published scripts/independent_python.py sha256 :: cf023226ac85766e
+PASS [0] published scripts/catalog_enum.js sha256 :: 7a3dae35b56d5ae8
+PASS [2] output/reduced_four.json byte-identical to MANIFEST pin :: 2a987cb6bc95c616
+PASS [2] output/reduced_three.json byte-identical to MANIFEST pin :: 80f8b013450d0edf
+PASS [2] output/reduced_six.json byte-identical to MANIFEST pin :: 50a9087590dc2101
+PASS [2] output/geom4.json byte-identical to MANIFEST pin :: 50ae7ec5bd36d69b
+PASS [2] output/geom3.json byte-identical to MANIFEST pin :: 20f25cb9d93ef4f2
+PASS [2] output/param4.json byte-DIVERGES from MANIFEST pin (documented finding) :: regen=66cc46a03a0e6188
+PASS [2] output/python_independent.json byte-identical to MANIFEST pin :: 64a22028f61289d2
+PASS [2] python_independent ALL_PASS + crossCheckNode PASS :: ALL_PASS=True
+PASS [2] param4 divergence is confined to that one file :: 6/6 others byte-identical
+PASS [3] param4 perM counts (197 rows) == published canonical pin :: rows=197 sha=f46e9bbeda042553
+PASS [3] param4 shapes + crossChecks deep-equal published :: 3 shapes, PASS=true
+PASS [3] published m=68 sample (6 circles) is a prefix of regenerated list :: regen m=68 circles=40
+PASS [3] regenerated param4 keeps circles for every m (script trim rule) :: m-with-circles=197
+PASS [A] tampered reduced_four detected by crossCheckNode :: reducedFour=False
+PASS [B] tampered geom4 count detected by crossCheckNode :: geom4Counts=False
+PASS [C] tampered reduced_three pell member detected by crossCheckNode :: pellThree=False
+PASS [D] wrong MANIFEST pin would fail byte-compare (fail-hard, demonstrated) :: geom3 regen sha != all-zero pin
+FAILURES: 0

@@ -1,0 +1,20 @@
+verify_cross3_237_335_2210.log — 3箱全証人の第3経路クロス検証（TS BigInt 4x4行列式）
+実行: 2026-12-09T05:10Z（s11f セッション・サンドボックスTS実行）
+
+検証器: concyclic ⟺ 共面 + 3点共線なし + 線形系 A x+B y+C z+D = -|p|^2
+の可解性（拡大行列 [x,y,z,1,-|p|^2] の全4x4マイナー消滅）。
+boxlib.jsのα/β外接円方程式法（census.js/guard.jsの述語）とも
+Python Fraction法（verify_witness_py.py）とも独立な第3経路。
+
+quads独立再導出（全サブセット数え上げ）:
+(2,3,7): 1,466 = census値 MATCH
+(3,3,5): 1,981 = census値 MATCH
+(2,2,10): 1,900 = census値 MATCH
+
+証人検証（V1安全 + V2極大）:
+(2,3,7) size 9..14: 6/6 VERIFIED
+(3,3,5) size 9..15: 7/7 VERIFIED
+(2,2,10) size 8..12: 5/5 VERIFIED（boxlib α/β法でも5/5 VERIFIED・2 JS経路一致）
+
+まとめ: 3箱18証人すべてが3経路（Python Fraction・boxlib α/β・拡大行列
+マイナー）で安全+極大確定。quads 3箱とも独立再導出一致。

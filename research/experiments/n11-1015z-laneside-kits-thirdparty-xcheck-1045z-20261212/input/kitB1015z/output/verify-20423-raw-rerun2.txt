@@ -1,0 +1,15 @@
+verify_laneside.py (third-party, 0900z session) lane=20423
+mode: self-contained RAW_DIR=input
+OK k18cal gate marker present (lane-side calibration)
+NOTE facts file: 58 rows read
+OK pinned worklist sha256 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa
+OK ROW r6907 (OB-a r6907==r835 (class 16901)) -- gate 4/4 node-exact @15000000 90,0,15000000,2,5755092 (wall_s excluded)
+OK ROW r6907 (OB-a r6907==r835 (class 16901)) -- third A/B pair-identical @15000000 result=2 nodes=6623275 clean (wall_s excluded)
+OK ROW r6909 (OB-b r6909==r1994 (class 16686, 0535z stale-README correction pin)) -- gate 4/4 node-exact @15000000 94,0,15000000,2,5181462 (wall_s excluded)
+OK ROW r6909 (OB-b r6909==r1994 (class 16686, 0535z stale-README correction pin)) -- third A/B pair-identical @15000000 result=2 nodes=5984537 clean (wall_s excluded)
+PENDING ROW r6927 (OB-c r6927==r6717 (class 18683, 0700z FW3 pin)) -- lane raws not landed yet (no claim)
+PENDING ROW r6936 (OB-d r6936==r6837 (class 19299, 0835z forward pin b65252c5)) -- lane raws not landed yet (no claim)
+PENDING ROW r6942 (OB-e r6942==r914 (class 19749)) -- lane raws not landed yet (no claim)
+PENDING ROW r6951 (OB-f r6951==r6896 (class 20417 MUTUAL PAIR, record-only until both land)) -- not landed yet (record-only, no pin)
+PENDING ROW r6952 (r6952==r8252 (class 20418, unmeasured partner)) -- not landed yet (record-only, no pin)
+FINAL20423LANESIDE_OK=2 BAD=0 PENDING=5

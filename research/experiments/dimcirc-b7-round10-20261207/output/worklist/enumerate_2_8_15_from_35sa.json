@@ -1,0 +1,27 @@
+{
+ "box": [
+  2,
+  8,
+  15
+ ],
+ "base": "K1914 35pt witness m-monotone embedded",
+ "k": 1,
+ "target": 36,
+ "feasible_adds": 3,
+ "safe_adds": 0,
+ "results": [
+  {
+   "add": 230,
+   "viol": 2
+  },
+  {
+   "add": 225,
+   "viol": 3
+  },
+  {
+   "add": 55,
+   "viol": 5
+  }
+ ],
+ "note": "k=1 complete (Sum2 filter, U=27)"
+}

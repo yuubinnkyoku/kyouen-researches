@@ -1,0 +1,10 @@
+Incomplete nonexistence searches (STATUS BUDGET; no conclusion drawn from these)
+
+q=5, K=29 branches (goal: find NON-pencil minimum blocking sets, i.e. classification counterexamples):
+  forced {0,1,6}:  SOLUTION count=0 nodes=3440640 time=250.10  STATUS BUDGET
+  forced {0,1,31}: SOLUTION count=0 nodes=3743744 time=250.30  STATUS BUDGET
+(both triples have n_i = 0 family sets, so any solution would be non-pencil)
+
+q=7, K=54 branches (goal: tau(W(3,7)) >= 55 lower bound):
+  forced {0,8,9}:  SOLUTION count=0 nodes=14589952 time=1200.29  STATUS BUDGET
+  forced {0,1,2}:  ran ~240s / 1.88M nodes / 0 solutions; log file lost to sandbox reset, STATUS BUDGET

@@ -1,0 +1,40 @@
+(3,6) colfull8[noflip] T=9: UNSAT nodes=85 sumPruned=1616 symPruned=0 checks=0 ms=1 quads=212 (kept=0 drop4=45 drop22=87 drop211=80) fRej=0 pRej=0 verified=null
+(3,6) colfull6[noflip] T=9: UNSAT nodes=85 sumPruned=1616 symPruned=0 checks=4516 ms=2 quads=212 (kept=80 drop4=45 drop22=87) verified=null
+(3,6) colfull8[sym] T=9: UNSAT nodes=43 sumPruned=808 symPruned=10 checks=0 ms=1 quads=212 (kept=0 drop4=45 drop22=87 drop211=80) fRej=0 pRej=0 verified=null
+(3,6) colfull6[sym] T=9: UNSAT nodes=43 sumPruned=808 symPruned=10 checks=2258 ms=0 quads=212 (kept=80 drop4=45 drop22=87) verified=null
+(3,7) colfull8[noflip] T=9: SAT nodes=3 sumPruned=36 symPruned=0 checks=0 ms=1 quads=355 (kept=0 drop4=105 drop22=141 drop211=109) fRej=0 pRej=0 verified=true
+(3,7) colfull6[noflip] T=9: SAT nodes=3 sumPruned=36 symPruned=0 checks=158 ms=0 quads=355 (kept=109 drop4=105 drop22=141) verified=true
+(3,7) colfull8[sym] T=9: SAT nodes=3 sumPruned=36 symPruned=0 checks=0 ms=1 quads=355 (kept=0 drop4=105 drop22=141 drop211=109) fRej=0 pRej=0 verified=true
+(3,7) colfull6[sym] T=9: SAT nodes=3 sumPruned=36 symPruned=0 checks=158 ms=0 quads=355 (kept=109 drop4=105 drop22=141) verified=true
+(3,9) colfull8[noflip] T=9: SAT nodes=3 sumPruned=58 symPruned=0 checks=0 ms=0 quads=881 (kept=0 drop4=378 drop22=312 drop211=191) fRej=3 pRej=0 verified=true
+(3,9) colfull6[noflip] T=9: SAT nodes=3 sumPruned=58 symPruned=0 checks=255 ms=0 quads=881 (kept=191 drop4=378 drop22=312) verified=true
+(3,9) colfull8[sym] T=9: SAT nodes=3 sumPruned=58 symPruned=0 checks=0 ms=0 quads=881 (kept=0 drop4=378 drop22=312 drop211=191) fRej=3 pRej=0 verified=true
+(3,9) colfull6[sym] T=9: SAT nodes=3 sumPruned=58 symPruned=0 checks=255 ms=0 quads=881 (kept=191 drop4=378 drop22=312) verified=true
+(3,11) colfull8[noflip] T=9: SAT nodes=3 sumPruned=84 symPruned=0 checks=0 ms=1 quads=1888 (kept=0 drop4=990 drop22=585 drop211=313) fRej=6 pRej=0 verified=true
+(3,11) colfull6[noflip] T=9: SAT nodes=3 sumPruned=84 symPruned=0 checks=321 ms=0 quads=1888 (kept=313 drop4=990 drop22=585) verified=true
+(3,11) colfull8[sym] T=9: SAT nodes=3 sumPruned=84 symPruned=0 checks=0 ms=1 quads=1888 (kept=0 drop4=990 drop22=585 drop211=313) fRej=6 pRej=0 verified=true
+(3,11) colfull6[sym] T=9: SAT nodes=3 sumPruned=84 symPruned=0 checks=321 ms=0 quads=1888 (kept=313 drop4=990 drop22=585) verified=true
+(5,10) colfull8[noflip] T=15: UNSAT nodes=48221 sumPruned=5344004 symPruned=0 checks=23562308 ms=363 quads=6382 (kept=920 drop4=1050 drop22=1450 drop211=2962) fRej=303952 pRej=43705 verified=null
+(5,10) colfull6[noflip] T=15: UNSAT nodes=48221 sumPruned=5344004 symPruned=0 checks=130623387 ms=621 quads=6382 (kept=3882 drop4=1050 drop22=1450) verified=null
+(5,10) colfull8[sym] T=15: UNSAT nodes=24111 sumPruned=2672002 symPruned=60 checks=10720107 ms=239 quads=6382 (kept=920 drop4=1050 drop22=1450 drop211=2962) fRej=147806 pRej=20297 verified=null
+(5,10) colfull6[sym] T=15: UNSAT nodes=24111 sumPruned=2672002 symPruned=60 checks=55016375 ms=317 quads=6382 (kept=3882 drop4=1050 drop22=1450) verified=null
+(5,11) colfull8[noflip] T=15: UNSAT nodes=218022 sumPruned=32685925 symPruned=0 checks=178963301 ms=1651 quads=8455 (kept=1129 drop4=1650 drop22=1950 drop211=3726) fRej=2296536 pRej=311291 verified=null
+(5,11) colfull6[noflip] T=15: UNSAT nodes=218022 sumPruned=32685925 symPruned=0 checks=1017339711 ms=4277 quads=8455 (kept=4855 drop4=1650 drop22=1950) verified=null
+(5,11) colfull8[sym] T=15: UNSAT nodes=111396 sumPruned=16704817 symPruned=80 checks=80331187 ms=960 quads=8455 (kept=1129 drop4=1650 drop22=1950 drop211=3726) fRej=1133297 pRej=143602 verified=null
+(5,11) colfull6[sym] T=15: UNSAT nodes=111396 sumPruned=16704817 symPruned=80 checks=421957112 ms=1898 quads=8455 (kept=4855 drop4=1650 drop22=1950) verified=null
+(7,12) colfull8[sym] T=21: UNSAT nodes=482487 sumPruned=95504335 symPruned=110 checks=1992704879 ms=11789 quads=30153 (kept=7144 drop4=3465 drop22=5376 drop211=14168) fRej=7256610 pRej=889952 verified=null
+--- field comparison (python3) ---
+3x6_9 noflip nodes 85 85 MATCH
+3x6_9 sym nodes 43 43 MATCH
+3x7_9 noflip nodes 3 3 MATCH
+3x7_9 sym nodes 3 3 MATCH
+3x9_9 noflip nodes 3 3 MATCH
+3x9_9 sym nodes 3 3 MATCH
+3x11_9 noflip nodes 3 3 MATCH
+3x11_9 sym nodes 3 3 MATCH
+5x10_15 noflip nodes 48221 48221 MATCH
+5x10_15 sym nodes 24111 24111 MATCH
+5x11_15 noflip nodes 218022 218022 MATCH
+5x11_15 sym nodes 111396 111396 MATCH
+7x12 sym nodes 482487 expect 482487 MATCH
+BATTERY_OK

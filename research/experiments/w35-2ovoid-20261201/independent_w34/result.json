@@ -1,0 +1,1779 @@
+{
+  "model": {
+    "field": "GF(4) = GF(2)[a]/(a^2+a+1); elements 0,1,a,a+1 encoded 0..3; addition XOR; -1=+1",
+    "points": "85 one-dimensional subspaces of GF(4)^4 (normalized representatives)",
+    "form": "B(x,y) = x0*y1 - x1*y0 + x2*y3 - x3*y2 = x0*y1 + x1*y0 + x2*y3 + x3*y2 (char 2)",
+    "lines": "85 totally isotropic 2-spaces (5 points each)",
+    "adjacency": "two distinct points adjacent iff B(x,y)=0 (collinear)"
+  },
+  "board": {
+    "n_points": 85,
+    "n_lines": 85,
+    "points_per_line": 5,
+    "lines_per_point": 5,
+    "total_incidences": 425,
+    "pairs_on_at_most_one_line": true,
+    "pairs_on_exactly_one_line": 850,
+    "max_line_intersection": 1,
+    "total_2spaces_in_PG_3_4": 357,
+    "nonisotropic_2spaces": 272,
+    "all_line_pairs_isotropic": true,
+    "gram_alternating": true,
+    "gram_symmetric": true,
+    "orthogonality_degrees": 20,
+    "srg": {
+      "v": 85,
+      "k": 20,
+      "lambda": 3,
+      "mu": 5
+    },
+    "point_representatives": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        1
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        0,
+        3,
+        3
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        1,
+        2,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        3
+      ],
+      [
+        1,
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        0,
+        3
+      ],
+      [
+        1,
+        3,
+        1,
+        0
+      ],
+      [
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        1,
+        2
+      ],
+      [
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ],
+      [
+        1,
+        3,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        3,
+        3
+      ]
+    ],
+    "lines": [
+      [
+        0,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        0,
+        21,
+        22,
+        23,
+        24
+      ],
+      [
+        0,
+        37,
+        38,
+        39,
+        40
+      ],
+      [
+        0,
+        53,
+        54,
+        55,
+        56
+      ],
+      [
+        0,
+        69,
+        70,
+        71,
+        72
+      ],
+      [
+        1,
+        5,
+        9,
+        13,
+        17
+      ],
+      [
+        1,
+        21,
+        25,
+        29,
+        33
+      ],
+      [
+        1,
+        37,
+        41,
+        45,
+        49
+      ],
+      [
+        1,
+        53,
+        57,
+        61,
+        65
+      ],
+      [
+        1,
+        69,
+        73,
+        77,
+        81
+      ],
+      [
+        2,
+        5,
+        10,
+        15,
+        20
+      ],
+      [
+        2,
+        21,
+        26,
+        31,
+        36
+      ],
+      [
+        2,
+        37,
+        42,
+        47,
+        52
+      ],
+      [
+        2,
+        53,
+        58,
+        63,
+        68
+      ],
+      [
+        2,
+        69,
+        74,
+        79,
+        84
+      ],
+      [
+        3,
+        5,
+        11,
+        16,
+        18
+      ],
+      [
+        3,
+        21,
+        27,
+        32,
+        34
+      ],
+      [
+        3,
+        37,
+        43,
+        48,
+        50
+      ],
+      [
+        3,
+        53,
+        59,
+        64,
+        66
+      ],
+      [
+        3,
+        69,
+        75,
+        80,
+        82
+      ],
+      [
+        4,
+        5,
+        12,
+        14,
+        19
+      ],
+      [
+        4,
+        21,
+        28,
+        30,
+        35
+      ],
+      [
+        4,
+        37,
+        44,
+        46,
+        51
+      ],
+      [
+        4,
+        53,
+        60,
+        62,
+        67
+      ],
+      [
+        4,
+        69,
+        76,
+        78,
+        83
+      ],
+      [
+        6,
+        25,
+        42,
+        59,
+        76
+      ],
+      [
+        6,
+        26,
+        41,
+        60,
+        75
+      ],
+      [
+        6,
+        27,
+        44,
+        57,
+        74
+      ],
+      [
+        6,
+        28,
+        43,
+        58,
+        73
+      ],
+      [
+        7,
+        33,
+        51,
+        68,
+        82
+      ],
+      [
+        7,
+        34,
+        52,
+        67,
+        81
+      ],
+      [
+        7,
+        35,
+        49,
+        66,
+        84
+      ],
+      [
+        7,
+        36,
+        50,
+        65,
+        83
+      ],
+      [
+        8,
+        29,
+        48,
+        62,
+        79
+      ],
+      [
+        8,
+        30,
+        47,
+        61,
+        80
+      ],
+      [
+        8,
+        31,
+        46,
+        64,
+        77
+      ],
+      [
+        8,
+        32,
+        45,
+        63,
+        78
+      ],
+      [
+        9,
+        22,
+        42,
+        62,
+        82
+      ],
+      [
+        9,
+        26,
+        38,
+        66,
+        78
+      ],
+      [
+        9,
+        30,
+        50,
+        54,
+        74
+      ],
+      [
+        9,
+        34,
+        46,
+        58,
+        70
+      ],
+      [
+        10,
+        22,
+        41,
+        64,
+        83
+      ],
+      [
+        10,
+        25,
+        38,
+        67,
+        80
+      ],
+      [
+        10,
+        32,
+        51,
+        54,
+        73
+      ],
+      [
+        10,
+        35,
+        48,
+        57,
+        70
+      ],
+      [
+        11,
+        22,
+        44,
+        63,
+        81
+      ],
+      [
+        11,
+        28,
+        38,
+        65,
+        79
+      ],
+      [
+        11,
+        31,
+        49,
+        54,
+        76
+      ],
+      [
+        11,
+        33,
+        47,
+        60,
+        70
+      ],
+      [
+        12,
+        22,
+        43,
+        61,
+        84
+      ],
+      [
+        12,
+        27,
+        38,
+        68,
+        77
+      ],
+      [
+        12,
+        29,
+        52,
+        54,
+        75
+      ],
+      [
+        12,
+        36,
+        45,
+        59,
+        70
+      ],
+      [
+        13,
+        24,
+        48,
+        68,
+        76
+      ],
+      [
+        13,
+        28,
+        52,
+        64,
+        72
+      ],
+      [
+        13,
+        32,
+        40,
+        60,
+        84
+      ],
+      [
+        13,
+        36,
+        44,
+        56,
+        80
+      ],
+      [
+        14,
+        24,
+        47,
+        66,
+        73
+      ],
+      [
+        14,
+        25,
+        50,
+        63,
+        72
+      ],
+      [
+        14,
+        31,
+        40,
+        57,
+        82
+      ],
+      [
+        14,
+        34,
+        41,
+        56,
+        79
+      ],
+      [
+        15,
+        24,
+        46,
+        65,
+        75
+      ],
+      [
+        15,
+        27,
+        49,
+        62,
+        72
+      ],
+      [
+        15,
+        30,
+        40,
+        59,
+        81
+      ],
+      [
+        15,
+        33,
+        43,
+        56,
+        78
+      ],
+      [
+        16,
+        24,
+        45,
+        67,
+        74
+      ],
+      [
+        16,
+        26,
+        51,
+        61,
+        72
+      ],
+      [
+        16,
+        29,
+        40,
+        58,
+        83
+      ],
+      [
+        16,
+        35,
+        42,
+        56,
+        77
+      ],
+      [
+        17,
+        23,
+        51,
+        59,
+        79
+      ],
+      [
+        17,
+        27,
+        47,
+        55,
+        83
+      ],
+      [
+        17,
+        31,
+        43,
+        67,
+        71
+      ],
+      [
+        17,
+        35,
+        39,
+        63,
+        75
+      ],
+      [
+        18,
+        23,
+        52,
+        57,
+        78
+      ],
+      [
+        18,
+        25,
+        46,
+        55,
+        84
+      ],
+      [
+        18,
+        30,
+        41,
+        68,
+        71
+      ],
+      [
+        18,
+        36,
+        39,
+        62,
+        73
+      ],
+      [
+        19,
+        23,
+        49,
+        58,
+        80
+      ],
+      [
+        19,
+        26,
+        48,
+        55,
+        81
+      ],
+      [
+        19,
+        32,
+        42,
+        65,
+        71
+      ],
+      [
+        19,
+        33,
+        39,
+        64,
+        74
+      ],
+      [
+        20,
+        23,
+        50,
+        60,
+        77
+      ],
+      [
+        20,
+        28,
+        45,
+        55,
+        82
+      ],
+      [
+        20,
+        29,
+        44,
+        66,
+        71
+      ],
+      [
+        20,
+        34,
+        39,
+        61,
+        76
+      ]
+    ],
+    "verification": {
+      "n_points": 85,
+      "n_lines": 85,
+      "points_distinct_normalized": true,
+      "gram_alternating": true,
+      "gram_symmetric": true,
+      "line_sizes": [
+        5
+      ],
+      "point_degrees": [
+        5
+      ],
+      "total_incidences": 425,
+      "pairs_on_at_most_one_line": true,
+      "pairs_on_exactly_one_line": 850,
+      "all_line_pairs_isotropic": true,
+      "all_lines_cliques": true,
+      "max_line_intersection": 1,
+      "lines_meet_at_most_one_point": true,
+      "orthogonality_degrees": [
+        20
+      ],
+      "srg_k": [
+        20
+      ],
+      "srg_lambda": [
+        3
+      ],
+      "srg_mu": [
+        5
+      ],
+      "total_2spaces": 357,
+      "nonisotropic_2spaces": 272
+    }
+  },
+  "rank_A": 51,
+  "corank": 34,
+  "eigenvalue_minus5_multiplicity": 34,
+  "ranks": {
+    "incidence_N": {
+      "rank": 51,
+      "nullity": 34
+    },
+    "adjacency_A_minus_3I": {
+      "rank": 35,
+      "nullity": 50
+    },
+    "adjacency_A_plus_5I": {
+      "rank": 51,
+      "nullity": 34
+    },
+    "adjacency_A_minus_20I": {
+      "rank": 84,
+      "nullity": 1
+    }
+  },
+  "adjacency_spectrum": {
+    "20": 1,
+    "3": 50,
+    "-5": 34
+  },
+  "spectrum_numpy_check": {
+    "-5.0": 34,
+    "3.0": 50,
+    "20.0": 1
+  },
+  "rank_cross_checks": {
+    "bareiss_exact": {
+      "incidence_N": 51,
+      "A_minus_3I": 35,
+      "A_plus_5I": 51,
+      "A_minus_20I": 84
+    },
+    "sympy_exact": {
+      "incidence_N": 51,
+      "A_minus_3I": 35
+    },
+    "mod_p_lower_bounds": {
+      "1000000007": {
+        "incidence_N": 51,
+        "A_minus_3I": 35,
+        "A_plus_5I": 51,
+        "A_minus_20I": 84
+      },
+      "998244353": {
+        "incidence_N": 51,
+        "A_minus_3I": 35,
+        "A_plus_5I": 51,
+        "A_minus_20I": 84
+      }
+    },
+    "upper_bound_chain_for_A_plus_5I": "rank_Q(A+5I) = rank_Q(N N^T) <= rank_Q(N) = 51"
+  },
+  "structural_checks": {
+    "NNt_equals_A_plus_5I": true,
+    "A_row_sums_20": true,
+    "minimal_polynomial_divides": true,
+    "collinearity_graph_connected": true
+  },
+  "per_m": {
+    "0": {
+      "m": 0,
+      "found": true,
+      "count_or_bound": 1,
+      "count": 1,
+      "complete": true,
+      "size": 0,
+      "expected_size_17m": 0,
+      "size_ok": true,
+      "example": [],
+      "histogram": [
+        85,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "histogram_constant": true,
+      "constant_verified": true,
+      "nodes": 1,
+      "seconds": 0.0
+    },
+    "1": {
+      "m": 1,
+      "found": true,
+      "count_or_bound": 120,
+      "count": 120,
+      "complete": true,
+      "size": 17,
+      "expected_size_17m": 17,
+      "size_ok": true,
+      "example": [
+        0,
+        1,
+        12,
+        15,
+        18,
+        28,
+        31,
+        34,
+        42,
+        48,
+        51,
+        60,
+        63,
+        66,
+        74,
+        80,
+        83
+      ],
+      "histogram": [
+        0,
+        85,
+        0,
+        0,
+        0,
+        0
+      ],
+      "histogram_constant": true,
+      "constant_verified": true,
+      "nodes": 242,
+      "seconds": 0.03
+    },
+    "2": {
+      "m": 2,
+      "found": true,
+      "count_or_bound": 28800,
+      "count": 28800,
+      "complete": true,
+      "size": 34,
+      "expected_size_17m": 34,
+      "size_ok": true,
+      "example": [
+        0,
+        5,
+        13,
+        16,
+        19,
+        20,
+        21,
+        25,
+        27,
+        30,
+        36,
+        37,
+        41,
+        43,
+        47,
+        51,
+        54,
+        57,
+        58,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        75,
+        76,
+        77,
+        78,
+        79,
+        81,
+        82,
+        84
+      ],
+      "histogram": [
+        0,
+        0,
+        85,
+        0,
+        0,
+        0
+      ],
+      "histogram_constant": true,
+      "constant_verified": true,
+      "nodes": 73900,
+      "seconds": 12.16
+    },
+    "3": {
+      "m": 3,
+      "found": true,
+      "count_or_bound": 28800,
+      "count": 28800,
+      "complete": true,
+      "size": 51,
+      "expected_size_17m": 51,
+      "size_ok": true,
+      "example": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        13,
+        16,
+        19,
+        20,
+        22,
+        23,
+        25,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        38,
+        40,
+        41,
+        43,
+        45,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        55,
+        56,
+        57,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81
+      ],
+      "histogram": [
+        0,
+        0,
+        0,
+        85,
+        0,
+        0
+      ],
+      "histogram_constant": true,
+      "constant_verified": true,
+      "nodes": 73900,
+      "seconds": 13.9
+    },
+    "4": {
+      "m": 4,
+      "found": true,
+      "count_or_bound": 120,
+      "count": 120,
+      "complete": true,
+      "size": 68,
+      "expected_size_17m": 68,
+      "size_ok": true,
+      "example": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        27,
+        29,
+        30,
+        31,
+        32,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        43,
+        45,
+        46,
+        47,
+        48,
+        51,
+        52,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        85,
+        0
+      ],
+      "histogram_constant": true,
+      "constant_verified": true,
+      "nodes": 242,
+      "seconds": 0.03
+    },
+    "5": {
+      "m": 5,
+      "found": true,
+      "count_or_bound": 1,
+      "count": 1,
+      "complete": true,
+      "size": 85,
+      "expected_size_17m": 85,
+      "size_ok": true,
+      "example": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        85
+      ],
+      "histogram_constant": true,
+      "constant_verified": true,
+      "nodes": 2,
+      "seconds": 0.0
+    }
+  },
+  "complement_symmetry": {
+    "pairing": "m <-> 5-m",
+    "counts": {
+      "0": 1,
+      "1": 120,
+      "2": 28800,
+      "3": 28800,
+      "4": 120,
+      "5": 1
+    },
+    "checks": {
+      "counts": {
+        "0": 1,
+        "1": 120,
+        "2": 28800,
+        "3": 28800,
+        "4": 120,
+        "5": 1
+      },
+      "m0_eq_m5": true,
+      "m1_eq_m4": true,
+      "m2_eq_m3": true,
+      "all_pairs_match": true
+    },
+    "examples": {
+      "0": {
+        "complement_size": 85,
+        "complement_histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          85
+        ],
+        "complement_is_constant_5_minus_m": true
+      },
+      "1": {
+        "complement_size": 68,
+        "complement_histogram": [
+          0,
+          0,
+          0,
+          0,
+          85,
+          0
+        ],
+        "complement_is_constant_5_minus_m": true
+      },
+      "2": {
+        "complement_size": 51,
+        "complement_histogram": [
+          0,
+          0,
+          0,
+          85,
+          0,
+          0
+        ],
+        "complement_is_constant_5_minus_m": true
+      },
+      "3": {
+        "complement_size": 34,
+        "complement_histogram": [
+          0,
+          0,
+          85,
+          0,
+          0,
+          0
+        ],
+        "complement_is_constant_5_minus_m": true
+      },
+      "4": {
+        "complement_size": 17,
+        "complement_histogram": [
+          0,
+          85,
+          0,
+          0,
+          0,
+          0
+        ],
+        "complement_is_constant_5_minus_m": true
+      },
+      "5": {
+        "complement_size": 0,
+        "complement_histogram": [
+          85,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "complement_is_constant_5_minus_m": true
+      }
+    }
+  },
+  "fix_point_checks": {
+    "m1_fix_point_0": {
+      "count_containing_point_0": 24,
+      "complete": true,
+      "total_by_point_transitivity": 120,
+      "full_count": 120,
+      "matches": true
+    },
+    "m2_fix_point_0": {
+      "count_containing_point_0": 11520,
+      "complete": true,
+      "total_by_point_transitivity": 28800,
+      "formula": "85 * n0 / 34",
+      "full_count": 28800,
+      "matches": true
+    }
+  },
+  "search_method": {
+    "algorithm": "DFS with unit propagation on line counts; branch on a line minimizing C(#free, m-#ones); try every combination of the required free points; propagate forced 0/1 assignments",
+    "caps_seconds": {
+      "0": 30.0,
+      "1": 120.0,
+      "2": 120.0,
+      "3": 120.0,
+      "4": 120.0,
+      "5": 30.0
+    },
+    "all_searches_complete": true,
+    "counting": "complete DFS partitions the solution space, so counts are exact numbers of sets"
+  },
+  "all_m_1_to_4_nonempty": true,
+  "seconds_breakdown": {
+    "board_build_and_verify": 0.137,
+    "exact_ranks_bareiss": 0.3323,
+    "modular_ranks": 0.2663,
+    "sympy_ranks_N_and_A_minus_3I": 8.0536,
+    "structural_identities": 0.3362,
+    "numpy_spectrum": 0.003,
+    "dfs_all_m": 26.1162,
+    "fix_point_checks": 6.1136
+  },
+  "seconds": 41.36
+}

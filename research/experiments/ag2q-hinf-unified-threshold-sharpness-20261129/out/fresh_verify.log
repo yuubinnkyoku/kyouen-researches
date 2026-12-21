@@ -1,0 +1,90 @@
+CHECK V1-hyperoval[q8-regular-secant]: PASS 
+CHECK V1b-conic[q8-regular-secant]: PASS cmi=9
+CHECK V2-chart[q8-regular-secant]: PASS hinf=2 n=8
+CHECK V3-hist-equal[q8-regular-secant]: PASS 255 subsets
+CHECK V4-T6[q8-regular-secant]: PASS thr=5 t0=4
+CHECK V5-sharp[q8-regular-secant]: PASS viol@t0=70
+CHECK V8-maxU[q8-regular-secant]: PASS 
+CHECK V6-wit-size[q8-regular-secant]: PASS 
+CHECK V6-wit-u[q8-regular-secant]: PASS u=6 cap=True
+CHECK V7-struct[q8-regular-secant]: PASS groups=4 secants=4 witnessLines=4
+CHECK V10-total[q8-regular-secant]: PASS 255
+CHECK V1-hyperoval[q8-regular-external]: PASS 
+CHECK V1b-conic[q8-regular-external]: PASS cmi=9
+CHECK V2-chart[q8-regular-external]: PASS hinf=0 n=10
+CHECK V3-hist-equal[q8-regular-external]: PASS 1023 subsets
+CHECK V4-T6[q8-regular-external]: PASS thr=6 t0=5
+CHECK V5-sharp[q8-regular-external]: PASS viol@t0=198
+CHECK V8-maxU[q8-regular-external]: PASS 
+CHECK V6-wit-size[q8-regular-external]: PASS 
+CHECK V6-wit-u[q8-regular-external]: PASS u=1 cap=True
+CHECK V7-struct[q8-regular-external]: PASS groups=5 secants=5 witnessLines=5
+CHECK V10-total[q8-regular-external]: PASS 1023
+CHECK V1-hyperoval[q16-regular-secant]: PASS 
+CHECK V1b-conic[q16-regular-secant]: PASS cmi=17
+CHECK V2-chart[q16-regular-secant]: PASS hinf=2 n=16
+CHECK V3-hist-equal[q16-regular-secant]: PASS 65535 subsets
+CHECK V4-T6[q16-regular-secant]: PASS thr=9 t0=8
+CHECK V5-sharp[q16-regular-secant]: PASS viol@t0=2790
+CHECK V8-maxU[q16-regular-secant]: PASS 
+CHECK V6-wit-size[q16-regular-secant]: PASS 
+CHECK V6-wit-u[q16-regular-secant]: PASS u=10 cap=True
+CHECK V7-struct[q16-regular-secant]: PASS groups=8 secants=8 witnessLines=8
+CHECK V10-total[q16-regular-secant]: PASS 65535
+CHECK V1-hyperoval[q16-regular-external]: PASS 
+CHECK V1b-conic[q16-regular-external]: PASS cmi=17
+CHECK V2-chart[q16-regular-external]: PASS hinf=0 n=18
+CHECK V3-hist-equal[q16-regular-external]: PASS 262143 subsets
+CHECK V4-T6[q16-regular-external]: PASS thr=10 t0=9
+CHECK V5-sharp[q16-regular-external]: PASS viol@t0=8432
+CHECK V8-maxU[q16-regular-external]: PASS 
+CHECK V6-wit-size[q16-regular-external]: PASS 
+CHECK V6-wit-u[q16-regular-external]: PASS u=1 cap=True
+CHECK V7-struct[q16-regular-external]: PASS groups=9 secants=9 witnessLines=9
+CHECK V10-total[q16-regular-external]: PASS 262143
+CHECK V1-hyperoval[q16-monomial8-secant]: PASS 
+CHECK V1b-conic[q16-monomial8-secant]: PASS cmi=17
+CHECK V2-chart[q16-monomial8-secant]: PASS hinf=2 n=16
+CHECK V3-hist-equal[q16-monomial8-secant]: PASS 65535 subsets
+CHECK V4-T6[q16-monomial8-secant]: PASS thr=9 t0=8
+CHECK V5-sharp[q16-monomial8-secant]: PASS viol@t0=2790
+CHECK V8-maxU[q16-monomial8-secant]: PASS 
+CHECK V6-wit-size[q16-monomial8-secant]: PASS 
+CHECK V6-wit-u[q16-monomial8-secant]: PASS u=10 cap=True
+CHECK V7-struct[q16-monomial8-secant]: PASS groups=8 secants=8 witnessLines=8
+CHECK V10-total[q16-monomial8-secant]: PASS 65535
+CHECK V1-hyperoval[q16-monomial8-external]: PASS 
+CHECK V1b-conic[q16-monomial8-external]: PASS cmi=17
+CHECK V2-chart[q16-monomial8-external]: PASS hinf=0 n=18
+CHECK V3-hist-equal[q16-monomial8-external]: PASS 262143 subsets
+CHECK V4-T6[q16-monomial8-external]: PASS thr=10 t0=9
+CHECK V5-sharp[q16-monomial8-external]: PASS viol@t0=8432
+CHECK V8-maxU[q16-monomial8-external]: PASS 
+CHECK V6-wit-size[q16-monomial8-external]: PASS 
+CHECK V6-wit-u[q16-monomial8-external]: PASS u=1 cap=True
+CHECK V7-struct[q16-monomial8-external]: PASS groups=9 secants=9 witnessLines=9
+CHECK V10-total[q16-monomial8-external]: PASS 262143
+CHECK V1-hyperoval[q16-lunellisce-secant]: PASS 
+CHECK V1b-conic[q16-lunellisce-secant]: PASS cmi=8
+CHECK V2-chart[q16-lunellisce-secant]: PASS hinf=2 n=16
+CHECK V3-hist-equal[q16-lunellisce-secant]: PASS 65535 subsets
+CHECK V4-T6[q16-lunellisce-secant]: PASS thr=9 t0=8
+CHECK V5-sharp[q16-lunellisce-secant]: PASS viol@t0=3462
+CHECK V8-maxU[q16-lunellisce-secant]: PASS 
+CHECK V6-wit-size[q16-lunellisce-secant]: PASS 
+CHECK V6-wit-u[q16-lunellisce-secant]: PASS u=4 cap=True
+CHECK V7-struct[q16-lunellisce-secant]: PASS groups=8 secants=8 witnessLines=8
+CHECK V10-total[q16-lunellisce-secant]: PASS 65535
+CHECK V1-hyperoval[q16-lunellisce-external]: PASS 
+CHECK V1b-conic[q16-lunellisce-external]: PASS cmi=8
+CHECK V2-chart[q16-lunellisce-external]: PASS hinf=0 n=18
+CHECK V3-hist-equal[q16-lunellisce-external]: PASS 262143 subsets
+CHECK V4-T6[q16-lunellisce-external]: PASS thr=10 t0=9
+CHECK V5-sharp[q16-lunellisce-external]: PASS viol@t0=8264
+CHECK V8-maxU[q16-lunellisce-external]: PASS 
+CHECK V6-wit-size[q16-lunellisce-external]: PASS 
+CHECK V6-wit-u[q16-lunellisce-external]: PASS u=1 cap=True
+CHECK V7-struct[q16-lunellisce-external]: PASS groups=9 secants=9 witnessLines=9
+CHECK V10-total[q16-lunellisce-external]: PASS 262143
+CHECK V9-selftest: PASS u1=9 u2=8
+ALL_OK true (89/89)

@@ -1,0 +1,151 @@
+{
+ "claim": "mu(4,11) = 17 (q=6, 4x11)",
+ "lower_bound": {
+  "method": "profile-based two-fixed-row search, Sigma=8..16 all excluded",
+  "published_inputs": "four-row-q6-bounds-m10-m15-20261204 per-A elimination (all rows >= 2 at m=11, unknown=0); row capacity <= 5; E-characterization L4",
+  "sweeps": [
+   {
+    "sigma": 8,
+    "perms": 1,
+    "pairs": 3025,
+    "quickfail": 3014,
+    "searched": 11,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 9,
+    "perms": 4,
+    "pairs": 12100,
+    "quickfail": 11954,
+    "searched": 146,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 10,
+    "perms": 10,
+    "pairs": 30250,
+    "quickfail": 29952,
+    "searched": 298,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 11,
+    "perms": 20,
+    "pairs": 84700,
+    "quickfail": 83264,
+    "searched": 1436,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 12,
+    "perms": 31,
+    "pairs": 190575,
+    "quickfail": 181005,
+    "searched": 9570,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 13,
+    "perms": 40,
+    "pairs": 363000,
+    "quickfail": 331022,
+    "searched": 31978,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 14,
+    "perms": 44,
+    "pairs": 580800,
+    "quickfail": 515473,
+    "searched": 65327,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 15,
+    "perms": 40,
+    "pairs": 871200,
+    "quickfail": 725836,
+    "searched": 145364,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 16,
+    "perms": 31,
+    "pairs": 1143450,
+    "quickfail": 824985,
+    "searched": 318465,
+    "unknown": 0,
+    "witnesses": 0
+   }
+  ],
+  "totals": {
+   "perms": 221,
+   "pairs": 3279100,
+   "quickfail": 2706505,
+   "searched": 572595,
+   "unknown": 0,
+   "witnesses": 0
+  }
+ },
+ "upper_bound": {
+  "stones": 17,
+  "witness": {
+   "m": 11,
+   "rows": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     6,
+     8,
+     9
+    ],
+    [
+     1,
+     3,
+     4,
+     6,
+     7
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     7
+    ]
+   ]
+  },
+  "profile": [
+   2,
+   5,
+   5,
+   5
+  ],
+  "source": "published mu-level witness (four-row-q6-bounds-m10-m15-20261204 best_witnesses), geometry-verified PASS"
+ },
+ "verification": {
+  "catalog_calibration": "m=6..16 all match published census (17,24,35,46,61,76,95,114,137,162,191); m=11 has 76 circles",
+  "independent_catalog_m11": "Node (h,s,c,d) enumeration vs Python Fraction circumcenters: 76 = 76 circles, set equality",
+  "positive_controls": [
+   "control11: m=11 witness refound via fix(0,1)=(2,full) \u2014 2-stone fixed-row demand machinery (Node and Python, 7 nodes each)",
+   "control11z: m=11 witness refound via fix(2,3)=(full,full), zero demands, targets(2,5), completion on the 2-row; fillLeafs 3619 (Node = Python)"
+  ],
+  "negative_controls_m13": "Sigma=8..12 all 66 perms (2-row profiles impossible at m=13 by published rows>=3): 0 witnesses, 0 unknown; stats byte-match the published mu412 negctl (cross-script reproduction)",
+  "determinism": "all 9 sweeps rerun with DUMP_SEARCHED: byte-identical (ms removed)",
+  "stage2": "all 572595 searched pairs re-searched by independent Python engine (221 perms): all eliminated",
+  "stage1": "step=7 classification samples across all 221 perms: 476960 pairs checked, 0 mismatches",
+  "witness_geometry": "verify_geometry.py (Fraction exact, catalog-free): 17 stones, all 27 empty cells blocked, no unsafe 6-cocircular, PASS"
+ }
+}

@@ -1,0 +1,53 @@
+n11 155th host kit 3: second-host verification of the
+150th host kit 6 (the second-host verification of the
+149th host kit 7, structural closeout chain audit of
+the window (22fd58ed, e8a6f2de], smallest window of the
+series, composite capture format; original push ef2205a0
+repaired by 2efba8d1; the kit 6 mirror is the post-repair
+main state)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 150th kit 6 mirror has its 4 payload files] PASS  4
+[1.2 150th kit 6 manifest has 3 entries and matches] PASS  3 entries
+[1.3 150th kit 6 README sha256 pin] PASS
+[1.4 150th kit 6 driver sha256 pin] PASS
+[1.5 150th kit 6 published capture sha256 pin] PASS
+[1.6 150th kit 6 manifest sha256 pin] PASS
+[1.7 all 4 kit 6 mirror git blob sha1 match the live tree pins] PASS  []
+[2.1 149th kit 7 mirror has 5 files] PASS  5
+[2.2 149th kit 7 manifest has 3 entries and matches] PASS  3 entries
+[2.3 149th kit 7 README sha256 pin] PASS
+[2.4 149th kit 7 driver sha256 pin] PASS
+[2.5 149th kit 7 dataset sha256 pin] PASS
+[2.6 149th kit 7 published capture sha256 pin] PASS
+[2.7 149th kit 7 manifest sha256 pin] PASS
+[2.8 all 5 kit 7 mirror git blob sha1 match the live tree pins] PASS  []
+[3.1 kit 7 dataset head record == the KIT7_HEAD_RECORD constant embedded in the published kit 6 driver] PASS  e8a6f2de
+[3.2 dataset sha256 == the bd8d7758... constant pinned by both the kit 6 driver source and the kit 7 driver source (DATA_SHA256)] PASS
+[3.3 kit 7 capture sha256 pinned in the kit 6 driver source] PASS
+[3.4 kit 7 run output sha256 (5b47c8f6...) pinned in the kit 6 driver source] PASS
+[3.5 kit 6 driver source pins its measured tamper fail sets (T1 {0.2,0.3,0.4} / T2 {0.2})] PASS
+[4.1 unchanged 150th kit 6 driver rc=0 (run 1)] PASS  rc=0
+[4.2 run 1 byte-identical with the 150th host's published capture] PASS  11f1738ff2cf688b...
+[4.3 run 2 rc=0 and byte-identical with run 1] PASS  rc=0
+[4.4 run 3 rc=0 and byte-identical with run 1] PASS  rc=0
+[4.5 live run reports ALL GATES PASS (22 gate lines)] PASS  22 gates
+[5.1 live run re-pins the window (22fd58ed, e8a6f2de] and the deepest continuation 103f0df6] PASS
+[5.2 live run re-pins the composite capture reconstruction and the run output sha256 5b47c8f6...] PASS
+[6.T1 tampered kit 6 mirror README rejected by the unchanged kit 6 driver (rc=1, exactly the one measured gate)] PASS  rc=1 fails=['0.2']
+[6.T2 tampered kit 7 mirror README rejected by the unchanged kit 6 driver (rc=1, exactly the eight measured gates)] PASS  rc=1 fails=['1.2', '1.3', '1.8', '3.1', '3.2', '3.3', '3.4', '3.5']
+[6.T2b tampered kit 7 dataset rejected by the unchanged kit 6 driver (rc=1, exactly the eleven measured gates)] PASS  rc=1 fails=['1.2', '1.5', '1.8', '2.1', '2.2', '3.1', '3.2', '3.3', '3.4', '3.5', '5.T2']
+[6.T3 fail-closed self-checks (parser, wrong pins, bumped record)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a repository closeout chain
+structural audit and its continuity pins; it performs no
+game-theoretic measurement and makes no claim about any
+verdict.

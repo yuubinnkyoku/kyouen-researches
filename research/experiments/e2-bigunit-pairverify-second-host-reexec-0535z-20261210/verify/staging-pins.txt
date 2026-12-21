@@ -1,0 +1,34 @@
+staging-pins: e2-bigunit-pairverify second-host re-exec input integrity (0535z, 2026-12-10)
+=============================================================================
+
+Inputs fetched zero-transcription from repo main (GitHub API get_file_contents ->
+sandbox write -> hash gate). The target kit has NO MANIFEST-sha256.txt (it was
+assembled across two author-side environment resets; see its README history
+section), so the pin gate here is:
+
+(1) git blob SHA-1 gate vs the GitHub-reported blob SHA (transcription check).
+(2) cross-kit identity: branches_110.txt and common.js are byte-identical to the
+    same files already gate-verified tonight in the e2-unit-law-span-lucas
+    re-exec (sha256 e9935149... and 926350c4...).
+(3) the two published output logs are the comparison reference (their sha256:
+    necessity_scan_n1000.log          5aa905c50341c562b1b735eb007909a91fb0b616186c7cd7cb83735188ca948b
+    necessity_scan_n1000.progress.log 3eab32ac799dde8abd8d533ba972981fcdca1993224389b1e6ff2b355216a0cf
+    reproduced data lines match these references).
+
+Repo contents of the target kit (verified by directory listing):
+  README.md (4105 B), scripts/{branches_110.txt, common.js, necessity_scan.js},
+  output/{necessity_scan_n1000.log, necessity_scan_n1000.progress.log}.
+
+IMPORTANT SCOPE DISCLOSURE: the target kit's README describes three further
+scripts (probe_periods.js ~10-30 min, bigunit.js pair1 exact unit ~5-15 min,
+pair2_mod.js pair2 8-prime modular ~5-10 min), but those scripts and their
+outputs are NOT in the repo: per the kit's own history section they were lost
+in the author-side environment resets (OOM chain, 12:11Z/12:28Z) and only their
+recorded values survive in the README (pair1 u agreement at 675,973 digits,
+pair2 8/8 prime identities). This second-host re-exec therefore covers the
+re-executable subset that exists in the repo (necessity_scan v3 only). The
+pair1/pair2 heavy verifications remain single-host records until their scripts
+are reconstructed and republished by the owning lane.
+
+Environment: node v22.23.5, Python 3.12.14, fresh sandbox host (no repo
+checkout; GitHub API only).

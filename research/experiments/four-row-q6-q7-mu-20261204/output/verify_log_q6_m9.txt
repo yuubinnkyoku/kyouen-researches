@@ -1,0 +1,16 @@
+# q=6 m=9 completion verification log (2026-12-04, fast lane)
+
+## Geometry verifier (catalog-free, exact Fraction) on all mu-level witnesses
+VERIFIED 1386/1386 witnesses PASS (0 failures), q=6
+
+## Catalog cross-check (independent Python catalog vs enumerator numCircles)
+{'m': 9, 'q': 6, 'total': 46, 'by_k': {6: 40, 8: 6}, 'by_type': {(2, 1, 1, 2): 2, (2, 2, 2, 0): 6, (2, 0, 2, 2): 13, (2, 2, 0, 2): 13, (2, 2, 2, 2): 6, (0, 2, 2, 2): 6}}
+enumerator numCircles=46 (result_q6_m9_s16.json) -> MATCH
+
+## Determinism: Sigma=16 scan re-run from completed s15 progress
+witnesses md5 run1 : 2bbea7c5b1011e7d79b9b616af1e180f
+witnesses md5 run2 : 2bbea7c5b1011e7d79b9b616af1e180f
+sorted-set diff: empty (WITNESS_SET_IDENTICAL)
+
+## Noprune check: Sigma<=15 full rescan without feasibility pruning
+result: complete True profilesDone 1225 / 1225 hist {}

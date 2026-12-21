@@ -1,0 +1,69 @@
+{
+  "note": "capsearch2 = profile-enumeration exact searcher (D4 column-symmetry profile dedup, pair-sum prune P1/P4, quad violation P2, forward ban propagation P3, availability prune S3). All runs complete (timeout=false) unless noted. capsearch = v1 reference implementation (no D4 dedup).",
+  "capacity_runs_capsearch2": [
+    {"m":1,"N":9,"found":false,"nodes":1756,"profiles":1752,"ms":48},
+    {"m":1,"N":8,"found":false,"nodes":1167,"profiles":1152,"ms":37},
+    {"m":1,"N":7,"found":false,"nodes":737,"profiles":689,"ms":35},
+    {"m":1,"N":6,"found":false,"nodes":486,"profiles":375,"ms":17},
+    {"m":1,"N":5,"found":true,"nodes":83,"profiles":31,"ms":7},
+    {"m":2,"N":10,"found":false,"nodes":2642,"profiles":2440,"ms":118},
+    {"m":2,"N":9,"found":false,"nodes":2799,"profiles":1752,"ms":72},
+    {"m":2,"N":8,"found":true,"nodes":34,"profiles":2,"ms":1},
+    {"m":3,"N":12,"found":false,"nodes":10100,"profiles":3668,"ms":532},
+    {"m":3,"N":11,"found":false,"nodes":35465,"profiles":3118,"ms":360},
+    {"m":3,"N":10,"found":true,"nodes":4416,"profiles":21,"ms":5},
+    {"m":4,"N":14,"found":false,"nodes":53532,"profiles":3976,"ms":1318},
+    {"m":4,"N":13,"found":true,"nodes":364991,"profiles":706,"ms":704},
+    {"m":5,"N":16,"found":false,"nodes":109011,"profiles":3118,"ms":2066},
+    {"m":5,"N":15,"found":true,"nodes":391159,"profiles":312,"ms":1012},
+    {"m":6,"N":18,"found":false,"nodes":61477,"profiles":1752,"ms":2071},
+    {"m":6,"N":17,"found":false,"nodes":7846502,"profiles":2440,"ms":33026},
+    {"m":6,"N":16,"found":true,"nodes":88660,"profiles":30,"ms":371},
+    {"m":7,"N":20,"found":false,"nodes":689,"profiles":689,"ms":2192},
+    {"m":7,"N":19,"found":false,"nodes":4142313,"profiles":1152,"ms":26814},
+    {"m":7,"N":18,"found":true,"nodes":8163,"profiles":49,"ms":183},
+    {"m":8,"N":20,"found":true,"nodes":3972139,"profiles":74,"ms":25509},
+    {"m":9,"N":21,"found":true,"nodes":597633,"profiles":47,"ms":6682},
+    {"m":10,"N":22,"found":true,"nodes":1099756,"profiles":2,"ms":14474},
+    {"m":11,"N":23,"found":true,"nodes":388770,"profiles":3,"ms":8075},
+    {"m":12,"N":24,"found":true,"nodes":11267,"profiles":2,"ms":456},
+    {"m":13,"N":25,"found":true,"nodes":61369,"profiles":2,"ms":2891},
+    {"m":14,"N":26,"found":true,"nodes":845869,"profiles":1,"ms":44109},
+    {"m":15,"N":27,"found":true,"nodes":389586,"profiles":1,"ms":34749},
+    {"m":16,"N":27,"found":true,"nodes":1482,"profiles":1,"ms":561},
+    {"m":17,"N":27,"found":true,"nodes":343,"profiles":1,"ms":267},
+    {"m":18,"N":27,"found":true,"nodes":14,"profiles":1,"ms":125},
+    {"m":19,"N":27,"found":true,"nodes":16,"profiles":1,"ms":128}
+  ],
+  "infeasible_by_budget": [
+    {"m":7,"N":21,"reason":"minPairs=15 > 2m-3=11"},
+    {"m":8,"N":21,"reason":"minPairs=15 > 13"}, {"m":8,"N":22,"reason":"minPairs=17 > 13"},
+    {"m":9,"N":22,"reason":"minPairs=17 > 15"}, {"m":10,"N":23,"reason":"minPairs=19 > 17"},
+    {"m":11,"N":24,"reason":"minPairs=21 > 19"}, {"m":12,"N":25,"reason":"minPairs=23 > 21"},
+    {"m":13,"N":26,"reason":"minPairs=25 > 23"}, {"m":14,"N":27,"reason":"minPairs=27 > 25"},
+    {"m":"any","N":28,"reason":"profile-infeasible: 9 columns x 3 stones = 27 absolute max (4 in a column = 4 collinear)"}
+  ],
+  "v1_cross_checks": [
+    {"m":4,"N":14,"found":false,"nodes":204220,"profiles":30276,"ms":10817},
+    {"m":5,"N":16,"found":false,"nodes":329669,"profiles":23607,"ms":18041},
+    {"m":6,"N":18,"found":false,"nodes":72776,"profiles":13051,"ms":41155},
+    {"m":7,"N":20,"found":false,"nodes":4950,"profiles":4950,"ms":34900}
+  ],
+  "rat_quads_cross_checks": [
+    {"m":6,"N":17,"found":false,"nodes":7846502,"profiles":2440,"ms":30347,"note":"identical node count to ptolemy run -> quad sets identical"},
+    {"m":7,"N":19,"found":false,"nodes":4142313,"profiles":1152,"ms":25856},
+    {"m":7,"N":20,"found":false,"nodes":689,"profiles":689,"ms":1408}
+  ],
+  "bb_points_cross_checks": [
+    {"m":1,"capacity":5,"witness_cols":[0,1,2,3,7],"note":"independent point-wise B&B agrees with capsearch2"},
+    {"m":2,"capacity":8},{"m":3,"capacity":10},{"m":4,"capacity":13}
+  ],
+  "quad_calibration": {
+    "note": "quadgen.js forbidden-quad counts match K1936 published table for m=3..20 exactly (468,1117,1981,3207,4775,6834,9526,12930,17062,22083,28051,35225,43665,53576,65076,78404,93704,111209); ptolemy and rational predicates agree at set level for m=3..7"
+  },
+  "searcher_bug_history": [
+    "bug1 (found and fixed): P3 undo set ban[c]=0 wiping earlier-column bans -> under-constrained (invalid witnesses possible, e.g. m=5 N=16 false positive). Fixed by saving old values.",
+    "bug2 (found and fixed): multiple undo entries for the same column restored in forward order -> stale bans after backtrack -> over-constrained (missed valid witnesses, e.g. m=4 N=13). Fixed by reverse-order restore. Caught by replaying an independently verified witness through the DFS with prune instrumentation.",
+    "bug3 (found and fixed): totalValues = 2m-3 = -1 for m=1 made the P4 budget prune kill everything. Fixed to max(0, 2m-3). Caught by bb_points disagreement on m=1."
+  ]
+}

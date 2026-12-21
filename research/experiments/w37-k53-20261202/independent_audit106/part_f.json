@@ -1,0 +1,303 @@
+{
+ "ps_max": {
+  "30": 30,
+  "40": 40,
+  "50": 44
+ },
+ "tight_sets": {
+  "line (i=1)": {
+   "size": 8,
+   "i": 1,
+   "tight_index": 1,
+   "PASS_definition": true
+  },
+  "5-line partial spread (i=5)": {
+   "size": 40,
+   "i": 5,
+   "tight_index": 5,
+   "PASS_definition": true
+  },
+  "15-line partial spread (i=15)": {
+   "size": 120,
+   "i": 15,
+   "tight_index": 15,
+   "PASS_definition": true
+  },
+  "30-line partial spread (i=30)": {
+   "size": 240,
+   "i": 30,
+   "tight_index": 30,
+   "PASS_definition": true
+  },
+  "complement of 15-line ps (i=35)": {
+   "size": 280,
+   "i": 35,
+   "tight_index": 35,
+   "PASS_definition": true
+  }
+ },
+ "partition": {
+  "P1": {
+   "size": 100,
+   "is_2ovoid": true
+  },
+  "P2": {
+   "size": 100,
+   "is_2ovoid": true
+  },
+  "P3": {
+   "size": 100,
+   "is_2ovoid": true
+  },
+  "P4": {
+   "size": 100,
+   "is_2ovoid": true
+  },
+  "disjoint_and_covers": true,
+  "m2_run_csp_is_one_of_them": []
+ },
+ "claim3": [
+  {
+   "ovoid": "2-ovoid m2_run_csp",
+   "m": 2,
+   "is_m_ovoid": true,
+   "hits": {
+    "line (i=1)": {
+     "|O cap T|": 2,
+     "expected m*i": 2,
+     "PASS": true
+    },
+    "5-line partial spread (i=5)": {
+     "|O cap T|": 10,
+     "expected m*i": 10,
+     "PASS": true
+    },
+    "15-line partial spread (i=15)": {
+     "|O cap T|": 30,
+     "expected m*i": 30,
+     "PASS": true
+    },
+    "30-line partial spread (i=30)": {
+     "|O cap T|": 60,
+     "expected m*i": 60,
+     "PASS": true
+    },
+    "complement of 15-line ps (i=35)": {
+     "|O cap T|": 70,
+     "expected m*i": 70,
+     "PASS": true
+    }
+   }
+  },
+  {
+   "ovoid": "4-ovoid P1+P2",
+   "m": 4,
+   "is_m_ovoid": true,
+   "hits": {
+    "line (i=1)": {
+     "|O cap T|": 4,
+     "expected m*i": 4,
+     "PASS": true
+    },
+    "5-line partial spread (i=5)": {
+     "|O cap T|": 20,
+     "expected m*i": 20,
+     "PASS": true
+    },
+    "15-line partial spread (i=15)": {
+     "|O cap T|": 60,
+     "expected m*i": 60,
+     "PASS": true
+    },
+    "30-line partial spread (i=30)": {
+     "|O cap T|": 120,
+     "expected m*i": 120,
+     "PASS": true
+    },
+    "complement of 15-line ps (i=35)": {
+     "|O cap T|": 140,
+     "expected m*i": 140,
+     "PASS": true
+    }
+   }
+  },
+  {
+   "ovoid": "4-ovoid P1+P3",
+   "m": 4,
+   "is_m_ovoid": true,
+   "hits": {
+    "line (i=1)": {
+     "|O cap T|": 4,
+     "expected m*i": 4,
+     "PASS": true
+    },
+    "5-line partial spread (i=5)": {
+     "|O cap T|": 20,
+     "expected m*i": 20,
+     "PASS": true
+    },
+    "15-line partial spread (i=15)": {
+     "|O cap T|": 60,
+     "expected m*i": 60,
+     "PASS": true
+    },
+    "30-line partial spread (i=30)": {
+     "|O cap T|": 120,
+     "expected m*i": 120,
+     "PASS": true
+    },
+    "complement of 15-line ps (i=35)": {
+     "|O cap T|": 140,
+     "expected m*i": 140,
+     "PASS": true
+    }
+   }
+  },
+  {
+   "ovoid": "4-ovoid P1+P4",
+   "m": 4,
+   "is_m_ovoid": true,
+   "hits": {
+    "line (i=1)": {
+     "|O cap T|": 4,
+     "expected m*i": 4,
+     "PASS": true
+    },
+    "5-line partial spread (i=5)": {
+     "|O cap T|": 20,
+     "expected m*i": 20,
+     "PASS": true
+    },
+    "15-line partial spread (i=15)": {
+     "|O cap T|": 60,
+     "expected m*i": 60,
+     "PASS": true
+    },
+    "30-line partial spread (i=30)": {
+     "|O cap T|": 120,
+     "expected m*i": 120,
+     "PASS": true
+    },
+    "complement of 15-line ps (i=35)": {
+     "|O cap T|": 140,
+     "expected m*i": 140,
+     "PASS": true
+    }
+   }
+  },
+  {
+   "ovoid": "4-ovoid P2+P3",
+   "m": 4,
+   "is_m_ovoid": true,
+   "hits": {
+    "line (i=1)": {
+     "|O cap T|": 4,
+     "expected m*i": 4,
+     "PASS": true
+    },
+    "5-line partial spread (i=5)": {
+     "|O cap T|": 20,
+     "expected m*i": 20,
+     "PASS": true
+    },
+    "15-line partial spread (i=15)": {
+     "|O cap T|": 60,
+     "expected m*i": 60,
+     "PASS": true
+    },
+    "30-line partial spread (i=30)": {
+     "|O cap T|": 120,
+     "expected m*i": 120,
+     "PASS": true
+    },
+    "complement of 15-line ps (i=35)": {
+     "|O cap T|": 140,
+     "expected m*i": 140,
+     "PASS": true
+    }
+   }
+  },
+  {
+   "ovoid": "4-ovoid P2+P4",
+   "m": 4,
+   "is_m_ovoid": true,
+   "hits": {
+    "line (i=1)": {
+     "|O cap T|": 4,
+     "expected m*i": 4,
+     "PASS": true
+    },
+    "5-line partial spread (i=5)": {
+     "|O cap T|": 20,
+     "expected m*i": 20,
+     "PASS": true
+    },
+    "15-line partial spread (i=15)": {
+     "|O cap T|": 60,
+     "expected m*i": 60,
+     "PASS": true
+    },
+    "30-line partial spread (i=30)": {
+     "|O cap T|": 120,
+     "expected m*i": 120,
+     "PASS": true
+    },
+    "complement of 15-line ps (i=35)": {
+     "|O cap T|": 140,
+     "expected m*i": 140,
+     "PASS": true
+    }
+   }
+  },
+  {
+   "ovoid": "4-ovoid P3+P4",
+   "m": 4,
+   "is_m_ovoid": true,
+   "hits": {
+    "line (i=1)": {
+     "|O cap T|": 4,
+     "expected m*i": 4,
+     "PASS": true
+    },
+    "5-line partial spread (i=5)": {
+     "|O cap T|": 20,
+     "expected m*i": 20,
+     "PASS": true
+    },
+    "15-line partial spread (i=15)": {
+     "|O cap T|": 60,
+     "expected m*i": 60,
+     "PASS": true
+    },
+    "30-line partial spread (i=30)": {
+     "|O cap T|": 120,
+     "expected m*i": 120,
+     "PASS": true
+    },
+    "complement of 15-line ps (i=35)": {
+     "|O cap T|": 140,
+     "expected m*i": 140,
+     "PASS": true
+    }
+   }
+  }
+ ],
+ "claim3_forced_for_m3": {
+  "i=1": {
+   "m*i": 3
+  },
+  "i=5": {
+   "m*i": 15
+  },
+  "i=15": {
+   "m*i": 45
+  },
+  "i=30": {
+   "m*i": 90
+  },
+  "i=35": {
+   "m*i": 105
+  }
+ },
+ "thm43_i1_all_lines": true
+}

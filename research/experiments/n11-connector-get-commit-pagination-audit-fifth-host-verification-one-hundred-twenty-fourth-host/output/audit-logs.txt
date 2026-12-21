@@ -1,0 +1,116 @@
+=== n11 124th host kit 4 audit log (audit-only) ===
+Date: 2026-12-05. Host: 124th long-term-lane execution, fourth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only, plus one host-side live re-collection
+embedded before any kit run.
+
+--- Section A: scope and method ---
+Fifth-host verification of the 121st kit 2 (commit dad6fe2a, the
+121st host's second-host verification of the 120th kit 1, the
+fourth-host verification of the connector get_commit pagination
+audit, commit 0fb6b713). The 121st kit 2's script had never been
+re-executed on a second host (the 123rd host's window audit
+verified its commit structure only; the 124th host's kit 3 closed
+the sibling gap for the 121st kit 3). All 23 pins were fetched
+byte-exact via get_file_contents after the session's workspace
+reset and verified git-blob-sha1-exact before any check ran. All
+data is embedded in the kit script; no network is used at run
+time.
+
+--- Section B: mirror construction provenance ---
+The 23-file mirror = the 121st kit 2's five published files, the
+120th kit 1's five (the 121st kit 2's own pins), the 119th kit 1's
+five plus the 115th/116th/117th closeout outputs (the 120th kit
+1's pins), and the 118th kit 1's five plus its closeout outputs
+(the 119th kit 1's pins; the closeout outputs deduplicate). The
+pin closure was extracted by loading each script as a module
+(importlib) and reading its PINS constant, no transcription; the
+recomputed closure was cross-checked against the saved pin list
+and matched exactly (23 paths). All 23 pins verified blob-exact
+before kit generation. The full pin list is published in the kit
+script.
+
+--- Section C: 121st kit 2 standalone re-executions on this host ---
+Two standalone runs of the 121st kit 2 script from the repo root,
+both post-reset: both exit 0 with FAILURES: 0 and are
+byte-identical to the 121st kit 2's published output (md5
+91c635afe44b37342ebd5d367710e5b1, 37 lines), at ~1 s wall each
+(each run cascades 120th k1 x2 -> 119th k1 x2 -> 118th k1 x2,
+eight leaf runs). Together with the 121st host's original two
+runs this gives four byte-identical executions across two hosts
+before the kit's own runs.
+
+--- Section D: fifth live re-collection ---
+The six audited commits were re-collected pagination-aware at the
+124th-host verification HEAD (656c2e3b, 2026-12-05) using the
+chain's procedure (get_commit detail="stats", perPage=30, page 1,
+2, ..., stopping at a page with fewer than 30 files; 14 pages
+total): 70f5d345 pages [30,30,30,30,30,30,2] (182 files, stats
+1803), 0bb735da [30,6] (36 files, stats 107131), d297d74d [30,3]
+(33 files, stats 3138), and single-page controls 4a3ae64b [1]
+(stats 1), e76848be [2] (stats 30), c158558e [1] (stats 6); 255
+paths total. All 6 entries match the 121st kit 2's embedded
+RECOL4 exactly (page sizes, stats.additions, complete file
+lists), and the raw-null set is identical (3 binary .npy entries
+in 0bb735da: A_q3.npy, A_q5.npy, A_q7.npy, null -> 0 per the
+chain's disclosed convention). The stats.additions value is
+identical across all pages of each multi-page commit (the
+connector reports whole-commit stats on every page), which the
+collection recorded per page. Note on convention: the 121st kit
+2's RAW_NULLS4 records sha prefixes at 12 characters; the kit's
+RAW_NULLS5 uses the same 12-character convention so the sets
+compare directly. The collection was embedded as RECOL5 in the
+kit script before any kit run; the kit compares it
+machine-checked against the pinned 121st kit 2's RECOL4.
+
+--- Section E: kit runs ---
+The kit script was run twice on this host: both runs exit 0 with
+FAILURES: 0 and are byte-identical (md5
+129398272a9e78358b7b75066b26bb7a, 48 lines), at ~2 s wall each.
+The x2 re-execution of the 121st kit 2 script is embedded: the
+whole cascade costs ~1 s per run on this profile, far inside the
+300 s bash cap.
+
+--- Section F: incidents (disclosed) ---
+- This session suffered the fourth documented workspace reset
+  (remote infrastructure error during a detached-run poll; see the
+  124th host kit 2's audit-logs for the full incident record).
+  Kit 4 was built entirely post-reset; its mirror was fetched
+  fresh and the live re-collection was performed at the
+  post-reset HEAD. No pre-reset evidence is claimed here.
+- No generator bugs were hit for this kit: the generation assert
+  set (pin closure count 23, script md5/lines, output md5/lines,
+  RECOL4 addsSum 6/6 and 255 paths) passed on the first attempt.
+  One scratch-side false alarm is disclosed for the record: an
+  early ad-hoc comparison snippet used the wrong session-log
+  filename for the 121st kit 2 (without the "kit2-" segment),
+  producing a spurious pin-closure mismatch that vanished once
+  the path was corrected; no published artifact was affected.
+  The RAW_NULLS4 12-char sha-prefix convention (vs the full shas
+  in the fresh collection) was identified during comparison and
+  handled by normalizing the fresh collection to the same
+  convention, as disclosed in Section D.
+
+--- Provenance ---
+The 121st kit 2's five published files recount exactly (script
+md5 1465029f3b288b757ec2bf83733c44d3 / 272 lines, output md5
+91c635afe44b37342ebd5d367710e5b1 / 37 lines); its embedded claims
+recount exactly (5 pins; the 120th kit 1's published output md5
+673c7d7a91c64b7b465e134e5aebb814 / 39 lines; 6 live entries with
+per-entry addsSum == stats.additions 6/6 over 255 paths; 3
+raw-null entries), all read from the pinned script module.
+
+FAILURES: 0 across all layers. Two consecutive kit runs
+byte-identical (deterministic; ~2 s per run; all data embedded,
+no network at run time).
+
+Script: connector-get-commit-pagination-audit-fifth-host-verification-one-hundred-twenty-fourth-host.py / md5 d9dbd9135c26ee7913d2500687238fb2 / Output: second-host-verification.txt (48 lines) / md5 129398272a9e78358b7b75066b26bb7a
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

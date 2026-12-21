@@ -1,0 +1,20 @@
+{
+ "implA": "surgery_ext_2813.js (flat pair loops)",
+ "implB": "surgery_ext_k.js (recursive, general K)",
+ "W33_34_K2": {
+  "implA_n": 362,
+  "implB_n": 362,
+  "sets_equal": true
+ },
+ "W12_33_K2": {
+  "implA_n": 530,
+  "implB_n": 530,
+  "sets_equal": true
+ },
+ "Wb12_33_K2": {
+  "implA_n": 1629,
+  "implB_n": 1629,
+  "sets_equal": true
+ },
+ "note": "K=3/4 shells (W33->35, W->34, Wb->34, W->35, Wb->35) run with implB only; the implB code path is cross-validated at K=2 on three bases (above) and reproduces implA exactly"
+}

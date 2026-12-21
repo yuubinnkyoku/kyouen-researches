@@ -1,0 +1,31 @@
+== second-host re-execution console log (Vibe upgraded sandbox, 2026-12-09) ==
+== step 1: build_fixtures_r35.sh (from published blob dab680e6, pin-verified) ==
+fixtures built:
+  fixtureE35: 721 files
+  fixtureG35: 744 files
+  fixtureH35: 710 files
+== step 2: run_all_r35.sh (from published blob f18a58e0, pin-verified) ==
+fixture fleet pins: HB=d802f9587e481c1de3502ca11840abcc246b4e6c403399a4d9c32fb33ad4e755 TI=48e8ff036a1788c2a018cec5a145b33c464f3ca52558d90799eb98d838a8363e K18=fc1d8824cb7aa70a875d56da3f4b1821161b91517c078bd21dc67096f5aa7b04
+fixtureE35 run1 exit=0
+fixtureE35 run2 exit=0
+fixtureE35 runs byte-identical: yes
+fixtureE35 summary: BAD=0 (expected BAD=0)
+fixtureG35 run1 exit=0
+fixtureG35 run2 exit=0
+fixtureG35 runs byte-identical: yes
+fixtureG35 summary: BAD=0 (expected BAD=0)
+fixtureH35 run1 exit=1
+fixtureH35 run2 exit=1
+fixtureH35 runs byte-identical: yes
+fixtureH35 summary: BAD=11 (expected BAD=11)
+== all summaries ==
+fixtureE35-run1.txt: SUMMARY CLOSEOUT9001V1_OK=584 BAD=0
+fixtureG35-run1.txt: SUMMARY CLOSEOUT11426V1_OK=590 BAD=0
+fixtureH35-run1.txt: SUMMARY CLOSEOUT11779V1_OK=562 BAD=11
+== step 3: byte-compare regenerated outputs vs published blobs ==
+fixtureE35-run1.txt BYTE-IDENTICAL e69ae574a0db763960a3da3a57e32a71d08439fccb7122303d021c82a7dc21bf
+fixtureE35-run2.txt BYTE-IDENTICAL e69ae574a0db763960a3da3a57e32a71d08439fccb7122303d021c82a7dc21bf
+fixtureG35-run1.txt BYTE-IDENTICAL 39a31bf655003b01fcc812d16cb87e417cf4accade457fcd6eb2118a7a8815f2
+fixtureG35-run2.txt BYTE-IDENTICAL 39a31bf655003b01fcc812d16cb87e417cf4accade457fcd6eb2118a7a8815f2
+fixtureH35-run1.txt BYTE-IDENTICAL c3dc056f4f5ac3111a608c484439db02164154a030936fe779232df1db64bdfb
+fixtureH35-run2.txt BYTE-IDENTICAL c3dc056f4f5ac3111a608c484439db02164154a030936fe779232df1db64bdfb

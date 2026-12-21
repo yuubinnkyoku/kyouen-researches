@@ -1,0 +1,27 @@
+PASS r6378(8583)==r1694(5535)-key key 1155877266740215808:0 identical in pinned worklist
+PASS r6378(8583)==r1694(5535)-gate-done gate .done '1 6836726 15000000' == '1 6836726 15000000' (node-exact, independent drivers)
+PASS r6378(8583)==r1694(5535)-gate-4pass 4/4 node-exact both sides result=1 nodes=6836726 cap=15000000
+PASS r6378(8583)==r1694(5535)-third-done third .done '1 7997195 15000000 pair-identical' == '1 7997195 15000000 pair-identical'
+PASS r6378(8583)==r1694(5535)-third-raws A-side raw fields identical (legal,result,nodes,second,key_lo,key_hi,status) third nodes=7997195
+PASS r6379(8583)==r1780(6040)-key key 1155314316786794496:128 identical in pinned worklist
+PASS r6379(8583)==r1780(6040)-gate-done gate .done '2 3543918 15000000' == '2 3543918 15000000' (node-exact, independent drivers)
+PASS r6379(8583)==r1780(6040)-gate-4pass 4/4 node-exact both sides result=2 nodes=3543918 cap=15000000
+PASS r6379(8583)==r1780(6040)-third-done third .done '2 4037547 15000000 pair-identical' == '2 4037547 15000000 pair-identical'
+PASS r6379(8583)==r1780(6040)-third-raws A-side raw fields identical (legal,result,nodes,second,key_lo,key_hi,status) third nodes=4037547
+PASS r5929(14170)==r1278(12857)-key key 1152921504607895584:68719476738 identical in pinned worklist
+PASS r5929(14170)==r1278(12857)-gate-done gate .done '1 6295954 15000000' == '1 6295954 15000000' (node-exact, independent drivers)
+PASS r5929(14170)==r1278(12857)-gate-4pass 4/4 node-exact both sides result=1 nodes=6295954 cap=15000000
+PASS r5929(14170)==r1278(12857)-third-done third .done '1 7348597 15000000 pair-identical' == '1 7348597 15000000 pair-identical'
+PASS r5929(14170)==r1278(12857)-third-raws A-side raw fields identical (legal,result,nodes,second,key_lo,key_hi,status) third nodes=7348597
+PASS r5960(14170)==r5794(14161)-key key 1152921504606847008:68719476802 identical in pinned worklist
+PASS r5960(14170)==r5794(14161)-obligation-open partner measured gate '2 11227634 15000000' third '2 13241289 15000000 pair-identical'; my side unmeasured - node-exact reproduction obligation open
+PASS r5967(14170)==r5910(14168)-key key 1152921504606847008:68786585602 identical in pinned worklist
+PASS r5967(14170)==r5910(14168)-obligation-open partner measured gate '2 14766033 15000000' third '2 17614366 30000000 pair-identical'; my side unmeasured - node-exact reproduction obligation open
+PASS r6409(8583)==r1898(14338)-key key 1441152018197512192:131074 identical in pinned worklist
+PASS r6409(8583)==r1898(14338)-prediction-now-verified both sides measured: '1 4003684 15000000' vs '1 4003684 15000000'
+PASS r5947(14170)==r597(13758)-key key 1152922604118474784:68719476738 identical in pinned worklist
+PASS r5947(14170)==r597(13758)-prediction-now-verified both sides measured: '2 12769284 15000000' vs '2 12769284 15000000'
+PASS r5954(14170)==r649(14103)-key key 1154047404513689632:68719476738 identical in pinned worklist
+PASS r5954(14170)==r649(14103)-obligation-open partner gate .done '1 4207891 15000000' (gate-only pin) - node-exact reproduction obligation open for this lane
+PASS r5969(14170)==r2779(14171)-no-obligation both sides unmeasured; whichever measures first creates the obligation (r1717 precedent)
+SUMMARY ok=26 bad=0

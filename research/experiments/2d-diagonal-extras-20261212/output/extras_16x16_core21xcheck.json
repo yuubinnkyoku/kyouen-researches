@@ -1,0 +1,152 @@
+{
+ "a": 16,
+ "b": 16,
+ "T": 25,
+ "status": "SAT",
+ "method": "core21 + greedy extras (30 random orders, full incremental verification, deterministic seed)",
+ "witness": [
+  0,
+  1,
+  5,
+  17,
+  18,
+  43,
+  44,
+  47,
+  51,
+  53,
+  64,
+  83,
+  84,
+  88,
+  96,
+  105,
+  109,
+  116,
+  118,
+  122,
+  131,
+  237,
+  174,
+  166,
+  228
+ ],
+ "witnessXY": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   14,
+   13
+  ],
+  [
+   10,
+   14
+  ],
+  [
+   10,
+   6
+  ],
+  [
+   14,
+   4
+  ]
+ ],
+ "compatiblePositions": 9,
+ "ablibFullScan": {
+  "bad": 0,
+  "quads": 12650
+ },
+ "hashVerify": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "verified": true,
+ "ms": 597,
+ "hashVerifyFixed": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "hashVerifyBugNote": "the original hashVerify field used a broken canonical form (radius reduced with the center denominator, merging concentric circles; false positive at (29,29)); superseded by hashVerifyFixed"
+}

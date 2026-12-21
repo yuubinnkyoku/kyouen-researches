@@ -1,0 +1,29 @@
+{
+ "space": "W(3,9)",
+ "points": 820, "lines": 820, "srg": [820,90,8,10],
+ "verified_srg": true,
+ "bounds": {"counting_lower": 82, "klein_metsch_lower": 86, "double_pencil_upper": 89},
+ "exact_region_minima": {
+   "pencil_91": 90, "double_collinear_172": 89, "double_noncollinear_172": 90,
+   "3penc_collinear_253": 89, "3penc_noncol_inplane_244": 89,
+   "3penc_noncol_indep_253": 90, "collinear_plus_far_244": 89
+ },
+ "exact_region_minima_all_proved_optimal": true,
+ "five_collinear_pencils_415": {"best_integer_feasible": 89, "dual_bound": 81, "gap": 0.0357, "proved": false},
+ "full_space_820_ilp_300s": {"best_integer_feasible": 104, "dual_bound": 82, "gap": 0.2115, "proved": false},
+ "search": {
+   "method": "tabu search over swaps, exact delta, fixed k, objective = uncovered lines",
+   "total_moves_k86_k87_k88": 196077,
+   "total_moves_all": 247275,
+   "best_uncovered": {"86_random": 48, "86_seeded_from_89_minus_3": 27,
+                      "87_random": 48, "87_seeded_from_89_minus_2": 18,
+                      "88_random": 62, "88_seeded_from_89_minus_1": 9},
+   "control_k89_from_random_starts": {"best_uncovered": 40, "moves": 51198},
+   "control_k89_from_exact_89_set": {"best_uncovered": 0},
+   "control_shows_search_too_weak": true
+ },
+ "blocking_set_found_below_89": false,
+ "record_broken": false,
+ "tau_range": [86, 89],
+ "pattern_q2_plus_q_minus_1_consistent": true
+}

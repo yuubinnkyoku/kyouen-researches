@@ -1,0 +1,16 @@
+w63 q=5 char=odd NH=31 |G0|=15000
+PASS L1_c1: |Stab|=120 nP=3 | sector size 1 -> |Stab(T)|=120 triple orbit size=125 | sector size 6 -> |Stab(T)|=20 triple orbit size=750 | sector size 24 -> |Stab(T)|=5 triple orbit size=3000
+PASS L1_c2: |Stab|=120 nP=3 | sector size 1 -> |Stab(T)|=120 triple orbit size=125 | sector size 6 -> |Stab(T)|=20 triple orbit size=750 | sector size 24 -> |Stab(T)|=5 triple orbit size=3000
+PASS L0_c0: |Stab|=10 nP=7 | sector size 1 -> |Stab(T)|=10 triple orbit size=1500 | sector size 10 -> |Stab(T)|=1 triple orbit size=15000 | sector size 10 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=2 triple orbit size=7500 | sector size 1 -> |Stab(T)|=10 triple orbit size=1500 | sector size 2 -> |Stab(T)|=5 triple orbit size=3000 | sector size 2 -> |Stab(T)|=5 triple orbit size=3000
+PASS L0_c1: |Stab|=5 nP=11 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000
+PASS L0_c2: |Stab|=5 nP=11 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 5 -> |Stab(T)|=1 triple orbit size=15000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000 | sector size 1 -> |Stab(T)|=5 triple orbit size=3000
+PART1 ALL PASS (5 classes)
+PART2 total triples=240250 expected=240250 ok=true
+PART2 total orbits=35
+PASS class L0c0|0: orbits=7 (exp 7) sizes=[1500,1500,3000,3000,7500,15000,15000]
+PASS class L0cX|1: orbits=11 (exp 11) sizes=[3000,3000,3000,3000,3000,3000,15000,15000,15000,15000,15000]
+PASS class L0cX|2: orbits=11 (exp 11) sizes=[3000,3000,3000,3000,3000,3000,15000,15000,15000,15000,15000]
+PASS class L1|1: orbits=3 (exp 3) sizes=[125,750,3000]
+PASS class L1|2: orbits=3 (exp 3) sizes=[125,750,3000]
+PART2 ALL PASS ms=35
+RESULT w63 q=5: PART1=PASS PART2=PASS overall=ALL PASS

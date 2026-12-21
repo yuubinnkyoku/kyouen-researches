@@ -1,0 +1,14 @@
+q=13 PSL generator-closure size=1092 expected=1092 OK
+   PSLWALK per-orbit (PSL-only BFS, reached == count or count/2): ALL OK
+q=13 p=13 k=5 |PGL|=2184 |PSL|=1092 orbitsPGL=3 cfPGL=3 nsplit=2 orbitsPSL=5 cfPSL=5 cfGsplit=2 COUNTS OK orbitstab=OK hom=OK oddlaw=OK involaw=OK typelaw=OK => ALL OK
+   orbit stab=6 stabPSL=6 split=1 count=364 orders={"1":1,"2":3,"3":2} fp={"2":5,"14":1} rep=[0,1,2,3,4]
+   orbit stab=2 stabPSL=2 split=1 count=1092 orders={"1":1,"2":1} fp={"2":1,"14":1} rep=[0,1,2,3,5]
+   orbit stab=4 stabPSL=2 split=0 count=546 orders={"1":1,"2":1,"4":2} fp={"2":3,"14":1} rep=[0,1,2,4,5]
+q=13 p=13 k=7 |PGL|=2184 |PSL|=1092 orbitsPGL=5 cfPGL=5 nsplit=5 orbitsPSL=10 cfPSL=10 cfGsplit=5 COUNTS OK orbitstab=OK hom=OK oddlaw=OK involaw=OK typelaw=OK => ALL OK
+   orbit stab=2 stabPSL=2 split=1 count=1092 orders={"1":1,"2":1} fp={"2":1,"14":1} rep=[0,1,2,3,4,5,6]
+   orbit stab=2 stabPSL=2 split=1 count=1092 orders={"1":1,"2":1} fp={"2":1,"14":1} rep=[0,1,2,3,4,5,7]
+   orbit stab=3 stabPSL=3 split=1 count=728 orders={"1":1,"3":2} fp={"2":2,"14":1} rep=[0,1,2,3,4,5,8]
+   orbit stab=14 stabPSL=14 split=1 count=156 orders={"1":1,"2":7,"7":6} fp={"0":6,"2":7,"14":1} rep=[0,1,2,3,4,5,9]
+   orbit stab=6 stabPSL=6 split=1 count=364 orders={"1":1,"2":1,"3":2,"6":2} fp={"2":5,"14":1} rep=[0,1,2,3,5,6,8]
+elapsed_ms=885
+EXIT=0

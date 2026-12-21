@@ -1,0 +1,29 @@
+# e2-quartet-master-20261209 second-host re-exec determinism check
+# date: 2026-12-10T04:43:23Z  host: Vibe upgraded sandbox (fresh env, node v22.23.5)
+# scripts+input+published outputs fetched from repo main (batch M7), git blob 6/6 OK,
+# sha256 pins 6/6 DIRECT match (this kit's pins equal repo bytes; no +LF adjustment).
+#
+# Invocations (from README + script source):
+#   node scripts/quartet_master.js            (writes ../output/quartet_master.log; ~0.1s)
+#   T_MAX=50000000 node scripts/seed_search.js  (writes ../output/seed_search.log; ~220-250s/run)
+# seed_search T_MAX read from process.env (default 300000); published log header confirms T_MAX=50000000.
+# NOTE: scripts resolve input/output relative to __dirname (kit layout scripts/../output required).
+#
+# RESULTS:
+# quartet_master.log: run1 == run2 == published BYTE-IDENTICAL
+#   sha256 98e604105139670c4167a73776df8dd27ee15db7524236e372339d54b7e4a430 (== MANIFEST pin)
+# seed_search.log: run1 == run2 == published BYTE-IDENTICAL
+#   sha256 dfdf1c6f7ab8c0fd8997487373544ef45808887c6f46aa218c39a4457bee4b23 (== MANIFEST pin)
+#
+# Reproduced content: S1 tau parameter formula 110/110; S2 master identity (k=1) Q1/Q2/DEG;
+# S3 (A)/(B) on-branch chain + w/r bilinear identities vs table min points 3/3; S4 monomial
+# images = pos collision points; S5 span recompute from master equation (shared neg spans
+# 891686/1495001/3, crossed pos spans); S6 search 2352 ordered neg-neg pairs -> exactly 7
+# hits (known 4 + NEW 3: neg(25,13), neg(949,493), neg(36037,18721) x neg(5,4)); S6b Pell-type
+# reformulation 7/7 + side conditions; S7 Pell family s^2-10t^2=4 n=0..6 (n=5,6 beyond-census
+# predictions on-branch); TOTAL_BAD=0 / QUARTET_MASTER_PASS. seed_search: 32 eligible pair-2s
+# brute-forced t<=50,000,000 -> 8 seeds = known 7 + family n=5 rediscovery, no new seeds,
+# TOTAL_BAD=0 / SEED_SEARCH_PASS.
+#
+# VERDICT: full cross-host byte-level reproduction of the quartet master identity kit.
+# 11x11 empty-board verdict: UNKNOWN (unchanged; proof-infrastructure work only).

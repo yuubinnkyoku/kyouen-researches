@@ -1,0 +1,513 @@
+{
+  "meta": {
+    "experiment": "m-ovoid-moment-sieve-20261201",
+    "subdir": "independent_lit",
+    "date_searched": "2026-12-01",
+    "timezone": "Asia/Tokyo",
+    "scope": "Novelty assessment of Fact A (2-ovoids of W(3,5) / (52,{7,12}) two-intersection sets of PG(3,5)) and Fact B (no 3-ovoid of W(3,7) by tabu search).",
+    "constraints": "No git command run. No existing file modified or deleted. Only LIT.md and lit.json written, both in this directory.",
+    "provenance": "web_fetch cannot decode application/pdf; PDFs were read through the r.jina.ai text-reader proxy and treated as data. Publisher HTML (Springer, Elsevier) paywalled or bot-blocked; such items are marked unread.",
+    "local_prior_art_read": [
+      "research/experiments/w35-2ovoid-20261201/independent_lit/scratch/blt2009.txt (BLP text, re-read and quoted)",
+      "research/experiments/w35-2ovoid-class-20261201/independent_lit/LIT.md (sibling note, used to avoid duplication)"
+    ]
+  },
+
+  "answers": {
+    "a_52_7_12_classified_or_counted": "No classification and no count found. The parameter triple (7,12,52) is a standard admissible triple with an explicit classical construction (De Finis 1986, union of two Singer ovoids), it is the q=5 case of the characterised family 'type (q+2,n) => n=2q+2', and every 2-ovoid of W(3,5) is such a set by BLP 2009 SS4. No one enumerates or classifies the sets themselves in anything reachable.",
+    "b_enumeration_of_m2_m3_ovoids_of_W35": "None found. Existence is settled and two independent exponential families are published (BLP Thm 6.1: 2^13 = 8192 3-ovoids from ONE regulus partition; Cossidente-Culbert-Ebert-Marino 2008: exponentially many 3-ovoids from line spreads). No total count, no orbit list, no classification, for m = 2 or m = 3.",
+    "c_novelty_FactA": "Split. The two-intersection-set reformulation is NOT new (BLP 2009 SS4 at m=2,q=5; parameters classical/characterised). The count 4,950,000, the >=5 non-isomorphic classes and the 5 PSp(4,5)-orbits are NOT found in the literature -> new, subject to one named residual risk (Fack et al. 2006 GF(5) tables of projective two-weight codes).",
+    "c_novelty_FactB": "New. No computational or theoretical (non-)existence statement about 3-ovoids of W(3,7) found; BLP explicitly conjecture non-existence and pose Question 9.1. Caveat: a tabu search is a search report, not a proof of non-existence."
+  },
+
+  "corrections_to_brief": [
+    {
+      "id": "C1",
+      "issue": "Fact A says 2-ovoids are '20-point sets meeting each of the 156 symplectic lines in exactly 2 points'.",
+      "problem": "Arithmetically impossible. W(3,5) has 156 points, 156 lines, 6 points per line, and every point lies on exactly 6 lines. A set meeting all 156 lines twice has 2*156/6 = 52 points, i.e. m(q^2+1) = 2*26 = 52.",
+      "resolution": "52 is the consistent number and matches the second half of Fact A and BLP SS4. Either the sieve objects are not 2-ovoids of W(3,5) as defined, or '20' is a slip.",
+      "status": "inferred (elementary counting)"
+    },
+    {
+      "id": "C2",
+      "issue": "Fact A states the two-intersection-set description with 'Equivalently'.",
+      "problem": "BLP prove m-ovoid => two-character set of type (m(q+1)-q, m(q+1)). The converse (52-point set of type (7,12) => 2-ovoid for the relevant polarity) is not stated there.",
+      "resolution": "Prove the converse or replace 'equivalently' by a citation plus a one-directional statement.",
+      "status": "not-found in literature"
+    },
+    {
+      "id": "C3",
+      "issue": "Fact A says 'at least five non-isomorphic classes ... and they partition into (at least) 5 PSp(4,5)-orbits'.",
+      "problem": "No arithmetic contradiction, but note |PSp(4,5)| = 4,680,000 < 4,950,000, so the 4,950,000 cannot be a single orbit; the orbit sizes must sum to it. Worth stating explicitly as a check.",
+      "resolution": "State orbit sizes and verify the sum; also verify that distinct PSp-orbits are distinguished by the stated invariants.",
+      "status": "inferred (my computation of |Sp(4,5)| = 5^4*(5^2-1)*(5^4-1) = 9,360,000)"
+    }
+  ],
+
+  "sources": [
+    {
+      "id": "BLP2009",
+      "authors": "J. Bamberg, M. Law, T. Penttila",
+      "title": "Tight sets and m-ovoids of generalised quadrangles",
+      "venue": "Combinatorica",
+      "volume": "29",
+      "year": 2009,
+      "pages": "1-17",
+      "doi": "10.1007/s00493-009-2179-x",
+      "url": "https://cage.ugent.be/~bamberg/Research_files/Tight%20sets%20and%20m-ovoids%20of%20finite%20generalised%20quadrangles.pdf",
+      "alt_url": "https://doi.org/10.1007/s00493-009-2179-x",
+      "peer_reviewed": true,
+      "read": "full (author preprint, 12 pp; Combinatorica typesetting unread)",
+      "notes": "Primary source for the m-ovoid <=> two-character-set dictionary (SS4), Thm 5.1/Cor 5.2 (2-ovoids, partition into three 2-ovoids at q=5), Thm 6.1 (2^((q^2+1)/2) hemisystems from one regulus partition), SS8 Table 1 and Examples 4-5, SS9 Question 9.1 and the conjecture."
+    },
+    {
+      "id": "IZ2018",
+      "authors": "S. Innamorati, F. Zuanni",
+      "title": "On the parameters of two-intersection sets in PG(3,q)",
+      "venue": "Atti della Accademia Peloritana dei Pericolanti, Cl. Sci. Fis. Mat. Nat.",
+      "volume": "96, No. S2, A7",
+      "year": 2018,
+      "pages": "12 pp",
+      "doi": "10.1478/AAPP.96S2A7",
+      "url": "https://riviste.unime.it/index.php/AAPP/en/article/view/AAPP.96S2A7",
+      "peer_reviewed": true,
+      "read": "full (open access, CC-BY)",
+      "notes": "Parameter theory: n-m divides q^2; standard means n-m = q; the standard families, incl. (m, m+q, (m+q)(q^2+1)/(q+1)) when q+1 | 2(m-1) -> (7,12,52) at q=5, m=7; De Finis' Singer-ovoid construction with delta_m = 1+(m-1)/(q+1) = 2; 'relatively little is known about non-standard admissible parameters'."
+    },
+    {
+      "id": "IZZ2023",
+      "authors": "S. Innamorati, M. Zannetti, F. Zuanni",
+      "title": "Sets of type (q+2,n) in PG(3,q)",
+      "venue": "Journal of Geometry",
+      "volume": "114",
+      "year": 2023,
+      "pages": "art. 22",
+      "doi": "10.1007/s00022-023-00684-4",
+      "url": "https://doi.org/10.1007/s00022-023-00684-4",
+      "peer_reviewed": true,
+      "read": "abstract only (body paywalled)",
+      "notes": "'if K is a set of type (q+2,n) with n > q+2 in PG(3,q), then n = 2q+2' -> at q=5 the (7,12) pattern is a characterised case."
+    },
+    {
+      "id": "DNO2016a",
+      "authors": "N. Durante, V. Napolitano, D. Olanda",
+      "title": "Sets of type (q,n) in PG(3,q)",
+      "venue": "Ricerche di Matematica",
+      "volume": "65",
+      "year": 2016,
+      "pages": "65-70",
+      "doi": "10.1007/s11587-015-0252-x",
+      "url": "https://doi.org/10.1007/s11587-015-0252-x",
+      "peer_reviewed": true,
+      "read": "not read (cited via IZ2018 / IZZ2023)",
+      "notes": "Establishes n = 2q for type (q,n)."
+    },
+    {
+      "id": "DNO2016b",
+      "authors": "N. Durante, V. Napolitano, D. Olanda",
+      "title": "Sets of type (q+1,n) in PG(3,q)",
+      "venue": "Journal of Geometry",
+      "volume": "107",
+      "year": 2016,
+      "pages": "9-18",
+      "doi": "10.1007/s00022-015-0271-5",
+      "url": "https://doi.org/10.1007/s00022-015-0271-5",
+      "peer_reviewed": true,
+      "read": "not read (cited via IZ2018 / IZZ2023)",
+      "notes": "Type (q+1,n) => n = 2q+1; reproved as IZ2018 Cor. 8.5."
+    },
+    {
+      "id": "CCEM2008",
+      "authors": "A. Cossidente, C. Culbert, G. L. Ebert, G. Marino",
+      "title": "On m-ovoids of W_3(q)",
+      "venue": "Finite Fields and Their Applications",
+      "volume": "not verified",
+      "year": 2008,
+      "pages": "not verified",
+      "doi": "10.1016/j.ffa.2006.04.001",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1071579706000232",
+      "peer_reviewed": true,
+      "read": "abstract only (paywalled; full text UNREAD)",
+      "notes": "Exponentially many (q+1)/2-ovoids of W_3(q) for odd q, from several infinite families based on line spreads of PG(3,q); for q even all m with 1<=m<=q; 'Stabilizers are determined, and some computer results are given'. Their cited computer work in the literature concerns 4-ovoids of W(3,7), not 3-ovoids."
+    },
+    {
+      "id": "BROUWER2WT",
+      "authors": "A. E. Brouwer",
+      "title": "Two-weight codes (Chapter 1)",
+      "venue": "monograph chapter / preprint, TU Eindhoven",
+      "year": "n.d. (PDF dated 2018)",
+      "pages": "21 pp",
+      "doi": null,
+      "url": "https://aeb.win.tue.nl/preprints/2wt.pdf",
+      "peer_reviewed": false,
+      "read": "full",
+      "notes": "Delsarte/Calderbank-Kantor dictionary: projective two-weight code <-> 2-character set <-> SRG; exact parameter formulas (SS1.3.4) incl. n | (q^m-1)m1m2 and the SRG parameters r = q*m1 - n, s = q*m2 - n, mu = rs+k, lambda = mu+r+s."
+    },
+    {
+      "id": "FACK2006",
+      "authors": "I. Bouyukliev, V. Fack, W. Willems, J. Winne",
+      "title": "Projective two-weight codes with small parameters and their corresponding graphs",
+      "venue": "Designs, Codes and Cryptography",
+      "volume": "41",
+      "year": 2006,
+      "pages": "59-78",
+      "doi": "10.1007/s10623-006-0019-1",
+      "url": "https://doi.org/10.1007/s10623-006-0019-1",
+      "peer_reviewed": true,
+      "read": "abstract only (paywalled; GF(5) TABLES UNREAD)",
+      "notes": "HIGHEST RESIDUAL RISK FOR FACT A. Enumerates projective two-weight codes with small parameters up to equivalence; the OC'2005 proceedings version (https://www.mathe2.uni-bayreuth.de/axel/papers/fack:projective_two_weight_codes_with_small_parameters_and_their_corresponding_graphs.pdf, read in full) contains binary and ternary tables only and defers GF(4)/GF(5) to this DCC paper. A [52,4] code over F_5 with weights 40,45 in that table would be the same object as a 52-point (7,12) set up to PGL(4,5)-equivalence."
+    },
+    {
+      "id": "DEBRUYN_NOTE",
+      "authors": "B. De Bruyn",
+      "title": "Two-character sets as subsets of parabolic quadrics",
+      "venue": "note, Ghent University (peer-review status not verified)",
+      "year": "n.d. (PDF dated 2015)",
+      "pages": "8 pp",
+      "doi": null,
+      "url": "https://cage.ugent.be/geometry/Files/412/nonexistence.pdf",
+      "peer_reviewed": false,
+      "read": "full",
+      "notes": "Every two-character set of PG(2n,q) contained in a nonsingular parabolic quadric Q(2n,q) is a subspace. Context: closes the naive quadric-subset route. Also the bibliographic source for Chan-Davis-Jedwab (2010)."
+    },
+    {
+      "id": "CDJ2010",
+      "authors": "A. C. S. Chan, J. A. Davis, J. Jedwab",
+      "title": "On the non-existence of a projective (75,4,12,5) set in PG(3,7)",
+      "venue": "Journal of Geometry",
+      "volume": "97",
+      "year": 2010,
+      "pages": "29-44",
+      "doi": null,
+      "url": null,
+      "peer_reviewed": true,
+      "read": "unread (bibliographic reference only, via De Bruyn's note ref. [8])",
+      "notes": "Precedent: exhaustive non-existence results for two-character sets in PG(3,7) are publishable. Different parameters from ours."
+    },
+    {
+      "id": "MANNAERT2025",
+      "authors": "J. Mannaert",
+      "title": "Boolean functions with a geometric domain: a place where algebra and combinatorics meet",
+      "venue": "PhD thesis, Vrije Universiteit Brussel",
+      "year": 2025,
+      "pages": "159 pp",
+      "doi": null,
+      "url": "https://cris.vub.be/ws/portalfiles/portal/133307973/Jonathan_Mannaert_PhD_thesis.pdf",
+      "peer_reviewed": false,
+      "read": "partial (front matter + New Results; Appendix B.3 'Problems on m-ovoids', p. 142, UNREAD)",
+      "notes": "Theorem 9.1.2(2): the lower bound for W(2r-1,q) is stated only 'if r > 2', i.e. the general non-existence machinery excludes rank 2 (W(3,q))."
+    },
+    {
+      "id": "DEFINIS1986",
+      "authors": "M. De Finis",
+      "title": "On k-sets of type (m,n) in PG(3,q) with respect to planes",
+      "venue": "Ars Combinatoria",
+      "volume": "21",
+      "year": 1986,
+      "pages": "119-136",
+      "doi": null,
+      "url": null,
+      "peer_reviewed": true,
+      "read": "unread (not online; known through IZ2018 SS3)",
+      "notes": "Origin of the Singer-cycle ovoid construction giving (m, m+q, (m+q)(q^2+1)/(q+1)) sets, incl. (7,12,52) at q=5."
+    },
+    {
+      "id": "CALDERBANK_KANTOR1986",
+      "authors": "A. R. Calderbank, W. M. Kantor",
+      "title": "The geometry of two-weight codes",
+      "venue": "Bulletin of the London Mathematical Society",
+      "volume": "18",
+      "year": 1986,
+      "pages": "97-122",
+      "doi": "10.1112/blms/18.2.97",
+      "url": "https://doi.org/10.1112/blms/18.2.97",
+      "peer_reviewed": true,
+      "read": "not read (cited via IZ2018, BROUWER2WT)",
+      "notes": "Survey/classification framework for two-weight codes; the general dictionary."
+    }
+  ],
+
+  "claims": [
+    {
+      "id": "A1",
+      "claim": "An m-ovoid of W(3,q) is a set of m(q^2+1) points of PG(3,q) of type (m(q+1)-q, m(q+1)) with respect to planes; at m=2, q=5 this is 52 points of type (7,12).",
+      "source_id": "BLP2009",
+      "locator": "SS4, immediately after Cor 4.5",
+      "quote": "Note that an m-ovoid of W(3,q) is a set of m(q^2+1) points of PG(3,q) of type (m(q+1)-q, m(q+1)) with respect to planes.",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "NOT new (2009; preprint 2007)"
+    },
+    {
+      "id": "A2",
+      "claim": "The converse (every 52-point set of type (7,12) in PG(3,5) is a 2-ovoid for the relevant symplectic polarity) is not stated in BLP.",
+      "source_id": null,
+      "locator": null,
+      "quote": null,
+      "peer_reviewed": null,
+      "status": "not-found",
+      "novelty": "proof obligation for Fact A's 'equivalently'"
+    },
+    {
+      "id": "A3",
+      "claim": "(7,12,52) is a standard admissible triple (n-m = q = 5); it belongs to the standard family (m, m+q, (m+q)(q^2+1)/(q+1)) admissible when q+1 divides 2(m-1).",
+      "source_id": "IZ2018",
+      "locator": "Remark 3.3",
+      "quote": "if q+1 divides 2(m-1), then the triple (m, m+q, (m+q)(q^2+1)/(q+1)) is a standard admissible triple",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "parameters known/characterised, so the parameter description is NOT new"
+    },
+    {
+      "id": "A4",
+      "claim": "A 52-point (7,12) set in PG(3,5) exists explicitly as the union of delta = 2 Singer ovoids (orbits of sigma^(q+1)), the construction of De Finis (1986).",
+      "source_id": "IZ2018",
+      "locator": "SS3, attributing De Finis 1986",
+      "quote": "Taking the point-set of delta_m of those pairwise skew ovoids we obtain an example of two-intersection set whose parameters are (m, m+q, (m+q)(q^2+1)/(q+1)).",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "existence NOT new"
+    },
+    {
+      "id": "A5",
+      "claim": "If K is a set of type (q+2,n) with n > q+2 in PG(3,q), then n = 2q+2; at q=5 the (7,12) pattern is a characterised case.",
+      "source_id": "IZZ2023",
+      "locator": "Abstract / main theorem",
+      "quote": "We prove that if K is a set of type (q+2,n) with n > q+2 in PG(3,q), then n = 2q+2.",
+      "peer_reviewed": true,
+      "status": "confirmed (abstract)",
+      "novelty": "pattern recognised in print (2023); not an enumeration"
+    },
+    {
+      "id": "A6",
+      "claim": "Companion characterisations: type (q,n) forces n = 2q; type (q+1,n) forces n = 2q+1.",
+      "source_id": "DNO2016a",
+      "locator": "main theorems; reproved in IZ2018 Cor 8.4-8.5",
+      "quote": null,
+      "peer_reviewed": true,
+      "status": "confirmed (secondary)",
+      "novelty": "not new"
+    },
+    {
+      "id": "A7",
+      "claim": "A 52-point set of type (7,12) in PG(3,5) corresponds to a projective two-weight [52,4,40]_5 code with weights 40,45 (weight enumerator 1+208X^40+416X^45) and to SRG(625,208,63,72) with eigenvalues 8^208, (-17)^416.",
+      "source_id": "BROUWER2WT",
+      "locator": "SS1.3.2-1.3.4 (formulas); the [52,4] instantiation is my substitution",
+      "quote": "so that in particular n | (q^m-1) m1 m2",
+      "peer_reviewed": false,
+      "status": "confirmed (dictionary) / inferred (instantiation)",
+      "novelty": "translation, not a result"
+    },
+    {
+      "id": "A8",
+      "claim": "2-ovoids of W(3,5) exist; W(3,q) partitions into 2-ovoids for q odd, hence into three 2-ovoids of 52 points at q=5.",
+      "source_id": "BLP2009",
+      "locator": "Thm 5.1, Cor 5.2",
+      "quote": "For q odd, there is a partition of W(3,q) into 2-ovoids",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "NOT new"
+    },
+    {
+      "id": "A9",
+      "claim": "One regulus partition Pi of Q(4,q) yields 2^((q^2+1)/2) hemisystems of Q(4,q) = (q+1)/2-ovoids of W(3,q); at q=5 that is 2^13 = 8192 3-ovoids FROM ONE PARTITION, not a total count.",
+      "source_id": "BLP2009",
+      "locator": "Theorem 6.1",
+      "quote": "Then q is odd and 2^((q^2+1)/2) hemisystems of lines of Q(4,q) (and so the same number of hemisystems of points of W(3,q)) arise",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "family count IS known; total count is NOT"
+    },
+    {
+      "id": "A10",
+      "claim": "W_3(q) for odd q has exponentially many (q+1)/2-ovoids, via several infinite families based on line spreads of PG(3,q); stabilisers determined; some computer results given.",
+      "source_id": "CCEM2008",
+      "locator": "Abstract",
+      "quote": "We show that the generalized quadrangle W_3(q) for odd q has exponentially many (1/2)(q+1)-ovoids ... Stabilizers are determined, and some computer results are given.",
+      "peer_reviewed": true,
+      "status": "confirmed (abstract)",
+      "novelty": "second exponential family; still no total count"
+    },
+    {
+      "id": "A11",
+      "claim": "No published total number of 3-ovoids of W(3,5), and no count/orbit classification of 2-ovoids of W(3,5), was found.",
+      "source_id": null,
+      "locator": null,
+      "quote": null,
+      "peer_reviewed": null,
+      "status": "not-found",
+      "novelty": "the actual new content of Fact A"
+    },
+    {
+      "id": "A12",
+      "claim": "The m-spectrum of W(3,5) is complete: m in {0,2,3,4,6}; m = 1,5 impossible since W(3,q) has no ovoids for q odd.",
+      "source_id": "BLP2009",
+      "locator": "SS3 + Thm 5.1 + SS6 + Lemma 3.1 (complementation)",
+      "quote": "It is well-known that there are no 1-ovoids of W(3,q) for q odd",
+      "peer_reviewed": true,
+      "status": "inferred (from confirmed ingredients)",
+      "novelty": "framing, not a result"
+    },
+    {
+      "id": "B1",
+      "claim": "3-ovoids of W(3,q) are conjectured not to exist for q > 5; existence for q > 5 is BLP Question 9.1.",
+      "source_id": "BLP2009",
+      "locator": "SS9",
+      "quote": "We conjecture that 3-ovoids of W(3,q) do not exist in larger characteristic. Question 9.1. Is there a 3-ovoid of W(3,q) for q an odd prime power greater than 5?",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "the question is on record; the answer is not"
+    },
+    {
+      "id": "B2",
+      "claim": "BLP's Table 1 is a table of m-ovoids of Q(4,q); its q=7 row reads known m = 1,3,4,5,7 and unknown m = 2,6, and says nothing about W(3,7).",
+      "source_id": "BLP2009",
+      "locator": "SS8, Table 1",
+      "quote": "Table 1. m-ovoids of Q(4,q)",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "common misreading; must not be cited for W(3,7)"
+    },
+    {
+      "id": "B3",
+      "claim": "3-ovoids of Q(4,7) (orbit union 6+24+24+48+48 = 150) and of Q(4,9) (41+41+41+41+82 = 246) exist - a different generalised quadrangle from W(3,7).",
+      "source_id": "BLP2009",
+      "locator": "Example 5",
+      "quote": "The union of a particular choice of orbits on points of this subgroup of lengths 6, 24, 24, 48, 48 is a 3-ovoid of Q(4,7).",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "does NOT give 3-ovoids of W(3,7)"
+    },
+    {
+      "id": "B4",
+      "claim": "Orbit data on W(3,7): A_7 has point orbits {120,280}; A_6 has {40,120^3} with the 40-orbit 5-tight (so not a 5-ovoid, since a 5-ovoid of W(3,7) has 250 points).",
+      "source_id": "BLP2009",
+      "locator": "Example 4",
+      "quote": "The subgroup A_6 of A_7 has four orbits on points of W(3,7) of lengths {40,120^3}, with the orbit of length 40 being 5-tight",
+      "peer_reviewed": true,
+      "status": "confirmed",
+      "novelty": "context only"
+    },
+    {
+      "id": "B5",
+      "claim": "General m-ovoid lower bounds exclude rank 2: for W(2r-1,q) the bound is stated only for r > 2.",
+      "source_id": "MANNAERT2025",
+      "locator": "Theorem 9.1.2(2)",
+      "quote": "If P'_{r,e} = W(2r-1,q) and r > 2, then m >= (-3 + sqrt(9 + 4(q^r + q - 2)))/(2(q-1))",
+      "peer_reviewed": false,
+      "status": "confirmed",
+      "novelty": "explains why q=7 is genuinely open"
+    },
+    {
+      "id": "B6",
+      "claim": "No computational or theoretical (non-)existence statement for 3-ovoids of W(3,7) is recorded anywhere I could reach; in particular no prior tabu/exhaustive search and no mention of the 'single bad point p' near-miss structure.",
+      "source_id": null,
+      "locator": null,
+      "quote": null,
+      "peer_reviewed": null,
+      "status": "not-found",
+      "novelty": "Fact B is new"
+    },
+    {
+      "id": "B7",
+      "claim": "Precedent: no projective (75,4,12,5) set in PG(3,7) - exhaustive non-existence for two-character sets in PG(3,7) is a published genre.",
+      "source_id": "CDJ2010",
+      "locator": "title",
+      "quote": "On the non-existence of a projective (75,4,12,5) set in PG(3,7)",
+      "peer_reviewed": true,
+      "status": "unread (bibliographic only)",
+      "novelty": "framing for what a publishable version of Fact B needs (a proof, not a heuristic)"
+    },
+    {
+      "id": "A13",
+      "claim": "Every two-character set of PG(2n,q) contained in a nonsingular parabolic quadric Q(2n,q) is a subspace of Q(2n,q).",
+      "source_id": "DEBRUYN_NOTE",
+      "locator": "Theorem 1.1",
+      "quote": "Let X be a set of points of Q(2n,q), n >= 2, which is a two-character set of the ambient projective space PG(2n,q). Then X is the set of points of a subspace of Q(2n,q).",
+      "peer_reviewed": false,
+      "status": "confirmed",
+      "novelty": "context: closes the naive quadric-subset route"
+    }
+  ],
+
+  "arithmetic_checks": [
+    {
+      "id": "K1",
+      "statement": "W(3,5) has (q^2+1)(q+1) = 26*6 = 156 points and 156 lines, 6 points per line, 6 lines per point; an m-ovoid has m(q^2+1) points, so a 2-ovoid has 52 points, not 20.",
+      "status": "inferred",
+      "consequence": "Fact A's '20-point sets' is arithmetically impossible; 52 is the consistent value."
+    },
+    {
+      "id": "K2",
+      "statement": "If a 52-point set in PG(3,5) has plane intersections 7 and 12, then 7a + 12(156-a) = 52*31 = 1612 gives a = 52 planes with 7 points and 104 with 12; integral, no contradiction.",
+      "status": "inferred",
+      "consequence": "the {7,12} data are consistent with 52 points"
+    },
+    {
+      "id": "K3",
+      "statement": "Via Brouwer's formulas: n = 52, m1 = 12, m2 = 7, q = 5 -> code [52,4] with weights 40,45; SRG v = 625, k = 208, r = 8, s = -17, mu = 72, lambda = 63; multiplicities 208 and 416 sum to 624 = 625-1.",
+      "status": "inferred",
+      "consequence": "an independent way to identify the object in the coding/SRG literature"
+    },
+    {
+      "id": "K4",
+      "statement": "|Sp(4,5)| = 5^4*(5^2-1)*(5^4-1) = 9,360,000; |PSp(4,5)| = 4,680,000 = |PGammaSp(4,5)| since q=5 is prime.",
+      "status": "inferred",
+      "consequence": "4,950,000 cannot be one orbit; orbit sizes must sum to it (consistent with >=2, hence with 5, orbits)"
+    }
+  ],
+
+  "search_log": [
+    "two-intersection / two-character sets in PG(3,q): parameter theory and characterisations found (IZ2018, IZZ2023, DNO2016a/b, De Finis 1986); no classification for q <= 5 and no counts for (52,{7,12}).",
+    "Queries '\"m-ovoids of W(3,5)\"', '\"2-ovoids\" \"W(3,5)\" enumer', '\"3-ovoids of W(3,5)\" number' -> only general W_3(q) results (CCEM 2008) and W(5,2) (Ceria-Pavese).",
+    "Queries on W(3,7) 3-ovoids and tabu search -> no relevant hit; tabu-search results were generic heuristics.",
+    "Hemisystem enumeration queries -> construction families only; no census for Q(4,5).",
+    "Two-weight-code route -> Brouwer chapter (read); Fack et al. 2006 OC'2005 version (read, binary/ternary only) and DCC 2006 version (paywalled, GF(5) tables UNREAD).",
+    "Mannaert thesis 2025 -> rank-2 exclusion confirmed; Appendix B.3 'Problems on m-ovoids' truncated, UNREAD.",
+    "Local re-read of scratch/blt2009.txt to quote SS4, Thm 6.1, SS8 Table 1, Examples 4-5, SS9 verbatim."
+  ],
+
+  "unread": [
+    {"item": "Bouyukliev-Fack-Willems-Winne, DCC 41 (2006) 59-78, GF(5) tables", "risk": "HIGH for Fact A: could already contain the number of inequivalent [52,4,40]_5 two-weight codes (= PGL(4,5)-orbits of 52-point (7,12) sets)."},
+    {"item": "Cossidente-Culbert-Ebert-Marino, FFA 2008, full text", "risk": "medium: their computer results / stabiliser lists could contain counts for q=5 and search statements for q=7."},
+    {"item": "Innamorati-Zannetti-Zuanni, J. Geom. 114 (2023) 22, body", "risk": "low-medium: construction/existence statements for the (q+2,2q+2) sets."},
+    {"item": "De Finis, Ars Combin. 21 (1986) 119-136", "risk": "low: original construction; small-q enumeration possible but unlikely."},
+    {"item": "Chan-Davis-Jedwab, J. Geom. 97 (2010) 29-44", "risk": "low: different parameters; methodology precedent."},
+    {"item": "Mannaert thesis Appendix B.3 'Problems on m-ovoids' (p. 142)", "risk": "medium: the ideal 'still open in 2025' citation for both facts."},
+    {"item": "Feng-Li-Tao, arXiv:2208.13023, main theorems 3.16-3.20", "risk": "low-medium: could in principle contain a transitive 3-ovoid of W(3,q)."},
+    {"item": "Ceria-Pavese, W(5,2), body", "risk": "nil for these facts."}
+  ],
+
+  "verdict": {
+    "FactA": {
+      "verdict": "partly new",
+      "not_new": [
+        "the two-intersection-set reformulation (52 points, plane numbers {7,12}) - BLP 2009 SS4 at m=2,q=5",
+        "existence of such sets - De Finis 1986 via two Singer ovoids; BLP Thm 5.1/Cor 5.2",
+        "admissibility/characterisation of the parameters - IZ2018 Remark 3.3, IZZ2023",
+        "settled-existence/open-classification framing - essentially BLP's own"
+      ],
+      "new_if_confirmed": [
+        "total count 4,950,000 of 2-ovoids of W(3,5)",
+        ">=5 non-isomorphic classes via induced collinearity graph invariants",
+        "5 PSp(4,5)-orbits",
+        "any count at all for m=2 or m=3 ovolds of W(3,5)"
+      ],
+      "conditions": [
+        "fix the 20-point error (|O| = 52)",
+        "prove or drop the type => m-ovoid direction",
+        "check Fack et al. DCC 2006 GF(5) tables for [52,4,40]_5",
+        "phrase as 'we are not aware of a published enumeration'"
+      ]
+    },
+    "FactB": {
+      "verdict": "new",
+      "basis": "no construction, no non-existence proof, no reported computer search for 3-ovoids of W(3,7) found; BLP Question 9.1 + conjecture on record; general bounds exclude rank 2 (Mannaert 2025 Thm 9.1.2(2)).",
+      "caveats": [
+        "tabu search (272 seeds, 851M steps) is a search report, not a proof of non-existence",
+        "the 'single bad point p, exactly the 8 lines' near-miss pattern needs a proof or exhaustive verification to be a structural result",
+        "do not cite BLP Table 1 (Q(4,q)) or Example 5 (Q(4,7)) as evidence about W(3,7)"
+      ]
+    }
+  }
+}

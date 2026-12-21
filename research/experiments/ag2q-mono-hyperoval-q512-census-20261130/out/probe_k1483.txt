@@ -1,0 +1,10 @@
+CHECK 01 gf(2^9) poly=0x211 (x^9+x^4+1) Rabin-irreducible, primitive g=2 (factors of 511: 7,73): OK
+CENSUS q=512 exponents (27): 2,4,6,16,32,34,46,86,100,102,128,160,170,256,342,352,384,410,412,426,466,478,480,496,506,508,510
+CHECK 02 translations {2,4,16,32,128,256} present / {8,64} absent (gcd(i,9)=1 iff member, K1459): OK
+CHECK 03 Segre d=6 present (h=9 odd, gcd(6,511)=1, K1481): OK
+CHECK 04 Glynn d=sigma+gamma=32+128=160 and d=3*sigma+4=100 present (sigma^2=gamma^4=2 mod 511): OK
+CHECK 05 CN3 d=510 present (K1469): OK
+CHECK 06 inverse closure under d -> d^-1 mod 511: OK
+BEYOND-CLASSICAL (14): 34,86,102,170,342,352,384,410,466,478,480,496,506,508
+INVERSE-PAIRS: {34,496} {86,410} {102,506} {170,508} {342,384} {352,466} {478,480}
+PROBE K1483 ALL_OK checks=6

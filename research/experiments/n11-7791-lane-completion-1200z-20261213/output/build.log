@@ -1,0 +1,29 @@
+=== 1. assembler
+rows_total=56 measured=56 pending=0
+win=1 loss=55 indef=0
+win_rows=[2502]
+indef_rows=[]
+pending_rows=[]
+two_impl_measured=56 agree=56
+dupkey cross-check: see staging log 2026-12-13 (0900z session) and lane README; machine-checked by python string-keyed dict over the full 63,758-row worklist
+BAD=0
+
+=== 2. consolidate
+gate lines: 896, third lines: 112, k18: 9
+=== 3. gather
+gathered 684 files -> /home/user/kwork/7791-completion-kit/input/lane-output-gather-7791.txt (212060 bytes)
+=== 4. parse-exact verify
+PARSE_EXACT_OK 684
+=== 5. pincheck
+=== pincheck 7791 completion 2026-12-13 13:18:26
+done_rows=56 third_done_rows=56 (expect 56/56)
+forward-dup r2504: gate=[2 2589016 15000000] third=[2 2964101 30000000 pair-identical]
+  -> ARMED pin for r3550 (class 6372): partner must reproduce these node-exact at the same caps
+forward-dup r2549: gate=[2 3322371 15000000] third=[2 3804910 30000000 pair-identical]
+  -> ARMED pin for r7149 (class 9330): partner must reproduce these node-exact at the same caps
+=== WIN-form node-ratio check
+  WIN row r2502: gate=7829581 third=9229597 ratio=1.1788 (band ~1.185)
+PINCHECK_7791 END
+=== 6. kit outputs
+d205ff407396b65e5e0c589d7da13d62520289ac146316e054a40b35ce21373a  /home/user/kwork/7791-completion-kit/input/lane-output-gather-7791.txt
+=== flow OK 13:18:27 -- next: write README/session-log, gen_manifest, publish

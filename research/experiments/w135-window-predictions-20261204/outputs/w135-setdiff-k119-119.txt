@@ -1,0 +1,42 @@
+# w133 k<=119 universe: w131/w129 future-prediction verification (w127/w129/w131 methodology, k=119..119, both sides)
+# universe rows (k,side,pat): 324 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_30 = 300
+#   dead_34 = 228
+#   dead_42 = 300
+#   dead_44 = 228
+#   dead_82 = 228
+#   dead_84 = 312
+#   dead_88 = 260
+#   dead_90 = 300
+
+== pair f=44 vs f=88 [future-prediction] w131: C89 fires for 44 at k=89 (window k=p), 89 is an inert-until-k>=88 block for 88 -> only-44 > 0 expected, reversing D44 subset D88
+   |D_44|=228  |D_88|=260  |D_a∩D_b|=228  only-44=0  only-88=32
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 119|gsplit:168vs184 119|npgl:60vs76
+   only-f88 by k: k=119:32
+   only-f88 by k,side: 119 npgl:16 119 gsplit:16
+   only-f88 sample keys (<=20): 119|npgl|1010000000000 ; 119|npgl|1000000000000 ; 119|npgl|1100000000000 ; 119|npgl|1001010000000 ; 119|npgl|1110000000000 ; 119|npgl|1011010100000 ; 119|npgl|1000001010000 ; 119|npgl|1101010000000 ; 119|npgl|1111010100000 ; 119|npgl|1100001010000 ; 119|npgl|1010001010000 ; 119|npgl|1001011010000 ; 119|npgl|1110001010000 ; 119|npgl|1011011110000 ; 119|npgl|1111011110000 ; 119|npgl|1101011010000 ; 119|gsplit|11000000000000 ; 119|gsplit|11010000000000 ; 119|gsplit|11001010000000 ; 119|gsplit|11110000000000
+
+== pair f=34 vs f=82 [delayed-split] w129: D_34 = D_82 up to k=81; b83 (f=82 f+1-block) fires at k>=82 -> only-82 > 0 expected
+   |D_34|=228  |D_82|=228  |D_a∩D_b|=228  only-34=0  only-82=0
+   SET-IDENTITY: YES (D_34 = D_82 as sets)
+   per-k-row count equality: ALL 2 ROWS EQUAL
+
+== pair f=42 vs f=84 [contrast] w131: monotone containment D_42 subset D_84 (only-84 = 416/460 at k<=57/61) — persistence check in the extended universe
+   |D_42|=300  |D_84|=312  |D_a∩D_b|=300  only-42=0  only-84=12
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 119|gsplit:204vs210 119|npgl:96vs102
+   only-f84 by k: k=119:12
+   only-f84 by k,side: 119 npgl:6 119 gsplit:6
+   only-f84 sample keys (<=20): 119|npgl|1110000000000 ; 119|npgl|1110000000020 ; 119|npgl|1110100001000 ; 119|npgl|1110001010000 ; 119|npgl|1110001010020 ; 119|npgl|1110101011000 ; 119|gsplit|11110000000000 ; 119|gsplit|11110000000010 ; 119|gsplit|11110100001000 ; 119|gsplit|11110001010000 ; 119|gsplit|11110101011000 ; 119|gsplit|11110001010010
+
+== pair f=30 vs f=90 [contrast] w131: monotone containment D_30 subset D_90 (only-90 = 86/103 at k<=57/61) — persistence check in the extended universe
+   |D_30|=300  |D_90|=300  |D_a∩D_b|=300  only-30=0  only-90=0
+   SET-IDENTITY: YES (D_30 = D_90 as sets)
+   per-k-row count equality: ALL 2 ROWS EQUAL
+
+(node:7879) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

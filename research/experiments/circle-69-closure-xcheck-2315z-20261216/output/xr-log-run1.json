@@ -1,0 +1,296 @@
+{
+ "allPass": true,
+ "checks": [
+  {
+   "data": {
+    "P69_12": 267701108599501,
+    "P69_18": 267701108599535744382,
+    "TOT": 889465418360828,
+    "budgets": {
+     "2": 270828431372549,
+     "3": 270242647058823,
+     "4": 269656862745098
+    },
+    "class_mults": {
+     "1": 4,
+     "10": 8,
+     "13": 8,
+     "17": 8,
+     "2": 4,
+     "25": 8,
+     "26": 8,
+     "29": 8,
+     "34": 8,
+     "37": 8,
+     "41": 8,
+     "5": 8,
+     "50": 8,
+     "53": 8,
+     "58": 8,
+     "61": 8,
+     "65": 16,
+     "73": 8,
+     "74": 8
+    },
+    "classes": 19,
+    "domain": 152,
+    "forcing_margin_12": 41725332107,
+    "m70_margin_12": 2703629121797,
+    "windows": {
+     "2": 3127322773048,
+     "3": 2541538459322,
+     "4": 1955754145597
+    }
+   },
+   "name": "XR0-CONSTS",
+   "pass": true
+  },
+  {
+   "data": {
+    "L18_subset": true,
+    "case_keys_match_published": true,
+    "cases": {
+     "2": 73,
+     "3": 43,
+     "4": 9
+    },
+    "subcases": {
+     "2": 11,
+     "3": 6,
+     "4": 2
+    }
+   },
+   "name": "XR1-TSTRUCT",
+   "pass": true
+  },
+  {
+   "data": {
+    "grand": 173337984,
+    "method": "search-free class-count-vector binomial products",
+    "per_case_match": 125,
+    "per_k": {
+     "2": 150465248,
+     "3": 20830280,
+     "4": 2042456
+    }
+   },
+   "name": "XR2-ENUM-COMB",
+   "pass": true
+  },
+  {
+   "data": {
+    "grand": 218736,
+    "method": "class-state profile counting (no subset DFS)",
+    "per_case_match": 125,
+    "per_k": {
+     "2": 186904,
+     "3": 28088,
+     "4": 3744
+    }
+   },
+   "name": "XR3-CLOSED-CLASSSTATE",
+   "pass": true
+  },
+  {
+   "data": {
+    "closed_tested": 218736,
+    "cyclic": 0,
+    "method": "exact Fraction circumcircle (2x2 Cramer)",
+    "per_k": {
+     "2": {
+      "closed": 186904,
+      "cyclic": 0
+     },
+     "3": {
+      "closed": 28088,
+      "cyclic": 0
+     },
+     "4": {
+      "closed": 3744,
+      "cyclic": 0
+     }
+    }
+   },
+   "name": "XR4-CYCLIC-FRACTION",
+   "pass": true
+  },
+  {
+   "data": {
+    "k2": "122288/184/0",
+    "k3": "4740/28/0",
+    "k4": "28/4/0",
+    "note": "published K2541 counts reproduced by the class framework",
+    "t2": "476/0/0 x4 units"
+   },
+   "name": "XR5-N70-REPRO",
+   "pass": true
+  },
+  {
+   "data": {
+    "neg": "unit square + s=5 octagon cyclic, perturbations rejected",
+    "pos_n4m8": "detected (enum=1 closed=1 cyclic=1, vertices match)",
+    "t_real_n7": "accepted, vertices match, perturbation rejected"
+   },
+   "name": "XR6-CONTROLS",
+   "pass": true
+  },
+  {
+   "data": {
+    "case_counts_match": true,
+    "closed_match_2105z": true,
+    "enum_match_2000z_fold": true,
+    "labels": 22,
+    "rows": {
+     "k2|d2": {
+      "cases": 4,
+      "closed": 3880,
+      "enum": 2934944
+     },
+     "k2|d2+d2": {
+      "cases": 6,
+      "closed": 0,
+      "enum": 3696
+     },
+     "k2|d3": {
+      "cases": 4,
+      "closed": 0,
+      "enum": 2464
+     },
+     "k2|q2": {
+      "cases": 8,
+      "closed": 104,
+      "enum": 97216
+     },
+     "k2|t1": {
+      "cases": 1,
+      "closed": 159424,
+      "enum": 130842848
+     },
+     "k2|u2": {
+      "cases": 4,
+      "closed": 22760,
+      "enum": 16021728
+     },
+     "k2|u2+d2": {
+      "cases": 16,
+      "closed": 72,
+      "enum": 104832
+     },
+     "k2|u2+u2": {
+      "cases": 6,
+      "closed": 408,
+      "enum": 273840
+     },
+     "k2|u2+u2+u2": {
+      "cases": 4,
+      "closed": 0,
+      "enum": 224
+     },
+     "k2|u2+u3": {
+      "cases": 12,
+      "closed": 0,
+      "enum": 672
+     },
+     "k2|u3": {
+      "cases": 4,
+      "closed": 256,
+      "enum": 182560
+     },
+     "k2|u4": {
+      "cases": 4,
+      "closed": 0,
+      "enum": 224
+     },
+     "k3|d2": {
+      "cases": 4,
+      "closed": 264,
+      "enum": 182560
+     },
+     "k3|q2": {
+      "cases": 8,
+      "closed": 24,
+      "enum": 4928
+     },
+     "k3|t1": {
+      "cases": 1,
+      "closed": 25488,
+      "enum": 19062520
+     },
+     "k3|u2": {
+      "cases": 4,
+      "closed": 2248,
+      "enum": 1555296
+     },
+     "k3|u2+d2": {
+      "cases": 16,
+      "closed": 0,
+      "enum": 896
+     },
+     "k3|u2+u2": {
+      "cases": 6,
+      "closed": 24,
+      "enum": 14448
+     },
+     "k3|u3": {
+      "cases": 4,
+      "closed": 40,
+      "enum": 9632
+     },
+     "k4|d2": {
+      "cases": 4,
+      "closed": 8,
+      "enum": 9632
+     },
+     "k4|t1": {
+      "cases": 1,
+      "closed": 3496,
+      "enum": 1920600
+     },
+     "k4|u2": {
+      "cases": 4,
+      "closed": 240,
+      "enum": 112224
+     }
+    }
+   },
+   "name": "XR7-LABEL-CROSS",
+   "pass": true
+  },
+  {
+   "data": {
+    "mut_a_budget_widen": {
+     "base": 1920600,
+     "published_anchor": 2682152,
+     "widened": 2682152
+    },
+    "mut_b_broken_cyclic": "caught by positive control",
+    "mut_c_closure_pin": {
+     "all_profiles": 1920600,
+     "real_closed": 3496
+    },
+    "mut_d_mult_corrupt": {
+     "base": 1920600,
+     "mutated": 0
+    },
+    "mut_e_state_corrupt": {
+     "base": 3496,
+     "mutated": 3456,
+     "victim": "class8/(6,0,0)",
+     "ways": 4
+    },
+    "mut_f_bound_corrupt": {
+     "base": 1920600,
+     "mutated": 1924408
+    }
+   },
+   "name": "XR8-MUTATIONS",
+   "pass": true
+  }
+ ],
+ "conclusion": "third-vantage verification of maxCircle(69) < 69: all layers agree",
+ "meta": {
+  "allPass": true,
+  "checks": 9,
+  "kit": "circle-69-closure-xcheck-2315z-20261216"
+ }
+}

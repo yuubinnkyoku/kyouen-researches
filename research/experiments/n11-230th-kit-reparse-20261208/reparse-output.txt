@@ -1,0 +1,12 @@
+V1 MANIFEST pins recomputed: 17 files, all match
+V2 r1538: A==B node-identical (wallS A 143.09 / B 92.60), result=1 nodes=31141527
+V2 r1560: A==B node-identical (wallS A 96.36 / B 95.80), result=2 nodes=31649011
+V2 r1827: A==B node-identical (wallS A 93.89 / B 94.01), result=1 nodes=33228144
+V3 r1538: key/legal match parent facts; gate 30M result=1 nodes=26350731; two-impl agree (third result=1)
+V3 r1560: key/legal match parent facts; gate 30M result=2 nodes=26474150; two-impl agree (third result=2)
+V3 r1827: key/legal match parent facts; gate 30M result=1 nodes=27491322; two-impl agree (third result=1)
+V4 third_impl.js sha256 == k07 pin 08ea958f...
+V5 log: 2 START banners (resume disclosed), per-row lines match raw, SKIP reuse present, ALL_COMPLETE present
+V6 README claims re-derived identically (r1538 WIN@31,141,527 / r1560 LOSS@31,649,011 / r1827 WIN@33,228,144; wallS example)
+V7 budget sanity: all rows resolved clean within the 60M cap
+REPARSE_BAD=0

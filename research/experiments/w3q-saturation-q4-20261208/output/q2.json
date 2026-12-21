@@ -1,0 +1,225 @@
+{
+  "all_sizes_odd": true,
+  "floor": 3,
+  "floor_count": 20,
+  "floor_ok": true,
+  "floor_predicted_count": 20,
+  "floor_span_dims": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "floor_span_ok": true,
+  "k1820_ok": true,
+  "k1820_spread_formula": 6,
+  "line_census": {
+    "2": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 9,
+      "witnesses": []
+    },
+    "3": {
+      "count_all": 20,
+      "count_fixed": 4,
+      "exhausted": true,
+      "nodes": 23,
+      "witnesses": [
+        [
+          0,
+          4,
+          11
+        ],
+        [
+          0,
+          5,
+          12
+        ],
+        [
+          0,
+          7,
+          13
+        ],
+        [
+          0,
+          8,
+          14
+        ]
+      ]
+    },
+    "4": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 27,
+      "witnesses": []
+    },
+    "5": {
+      "count_all": 6,
+      "count_fixed": 2,
+      "exhausted": true,
+      "nodes": 29,
+      "witnesses": [
+        [
+          0,
+          4,
+          8,
+          12,
+          13
+        ],
+        [
+          0,
+          5,
+          7,
+          11,
+          14
+        ]
+      ]
+    },
+    "6": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 29,
+      "witnesses": []
+    }
+  },
+  "line_spectrum": {
+    "3": 20,
+    "5": 6
+  },
+  "line_srg": {
+    "degrees": [
+      6
+    ],
+    "lambda": [
+      1
+    ],
+    "mu": [
+      3
+    ],
+    "n": 15
+  },
+  "max_cap_size": 5,
+  "missing_below_max": [
+    4
+  ],
+  "ovoids_found": 6,
+  "point_census": {
+    "2": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 9,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    },
+    "3": {
+      "count_all": 20,
+      "count_fixed": 4,
+      "exhausted": true,
+      "nodes": 22,
+      "profile_classes": 1,
+      "profiles": {
+        "0,9,0,3,0,0,0,0,0,0,0,0,0,0,0,0": 4
+      },
+      "witnesses": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          9,
+          10
+        ],
+        [
+          0,
+          13,
+          14
+        ]
+      ]
+    },
+    "4": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 26,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    },
+    "5": {
+      "count_all": 6,
+      "count_fixed": 2,
+      "exhausted": true,
+      "nodes": 28,
+      "profile_classes": 1,
+      "profiles": {
+        "0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0": 2
+      },
+      "witnesses": [
+        [
+          0,
+          1,
+          6,
+          10,
+          14
+        ],
+        [
+          0,
+          2,
+          5,
+          9,
+          13
+        ]
+      ]
+    },
+    "6": {
+      "count_all": 0,
+      "count_fixed": 0,
+      "exhausted": true,
+      "nodes": 28,
+      "profile_classes": 0,
+      "profiles": {},
+      "witnesses": []
+    }
+  },
+  "point_spectrum": {
+    "3": 20,
+    "5": 6
+  },
+  "point_srg": {
+    "degrees": [
+      6
+    ],
+    "lambda": [
+      1
+    ],
+    "mu": [
+      3
+    ],
+    "n": 15
+  },
+  "profile_classes": {
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 1,
+    "6": 0
+  },
+  "q": 2,
+  "sides_agree": true,
+  "spreads_found": 6,
+  "total_maximal": 26,
+  "v": 15
+}

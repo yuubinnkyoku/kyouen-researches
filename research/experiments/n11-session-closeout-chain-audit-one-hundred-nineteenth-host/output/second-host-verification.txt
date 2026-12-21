@@ -1,0 +1,35 @@
+[0] window enumeration: 22 distinct commits in (6ea5319d,
+    b77e442a], timestamps strictly increasing 22:15:50Z ->
+    23:30:09Z, addsSum == stats.additions 22/22, 88 paths
+    total (pagination-aware collection; largest commit 13
+    files, page 1 already complete for every commit)
+[1] non-n11 isolation: the 17 non-kit commits touch 63 paths,
+    0 of which contains 'n11'
+[2] kit structure: the 5 kit commits (118th k1 41af6af0,
+    118th k2 9e0b941a, parallel f1ed8f1c, 119th k1
+    2947c45e, 119th k2 b77e442a) each touch exactly their
+    own namespace (4 files) plus their own session log;
+    all 25 kit files blob-sha1-exact at the repo root and
+    additions == local line counts
+[3] re-execution: all five kit scripts (118th k1, 118th k2,
+    parallel kit, 119th k1, 119th k2) re-run from the repo
+    root exit 0 and are byte-identical to their published
+    outputs
+[4] negative controls A-D all fire; no-op guards in place
+
+FAILURES: 0
+
+Closeout stands: the window (6ea5319d, b77e442a] enumerates
+22 commits with strictly increasing timestamps and complete
+file lists (addsSum == stats 22/22); the 17 non-kit commits
+touch 0 n11 paths; the 5 kit commits are structurally exact
+(namespace + own log), blob-pinned, and all five kit scripts
+re-execute byte-identically. The session chain 114th -> 119th
+is closed at this window.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits session-chain
+integrity only; no measurement was made.

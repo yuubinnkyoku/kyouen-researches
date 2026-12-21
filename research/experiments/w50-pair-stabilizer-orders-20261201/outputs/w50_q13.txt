@@ -1,0 +1,30 @@
+q=13 (prime)
+  field axioms (assoc/distrib/neg/inv): OK
+  keys=17 (orbit-count law q+4 expect 17) tclasses=6
+  |L|=2184 expect q(q^2-1)=2184
+  |K|=2197 expect q^3=2197
+  enumerated g=l*kappa count=4798248 expect q^4(q^2-1)=4798248 OK (uniqueness l*k: w49 |K cap L|=1)
+  P1: |Stab|=156 (pred 156 OK) fix=156 swap=0 orbit=|G0|/|Stab|=30758 ordered-stab=fix
+  P2: |Stab|=312 (pred 312 OK) fix=156 swap=156 orbit=|G0|/|Stab|=15379 ordered-stab=fix
+  P3: |Stab|=4394 (pred 4394 OK) fix=2197 swap=2197 orbit=|G0|/|Stab|=1092 ordered-stab=fix
+  P4: |Stab|=13 (pred 13 OK) fix=13 swap=0 orbit=|G0|/|Stab|=369096 ordered-stab=fix
+  P5: |Stab|=26 (pred 26 OK) fix=13 swap=13 orbit=|G0|/|Stab|=184548 ordered-stab=fix
+  P6coll[t=1:12]: |Stab|=2184 (pred 2184 OK) fix=2184 swap=0 orbit=|G0|/|Stab|=2197 ordered-stab=fix
+  P6nc[t=1:12]: |Stab|=13 (pred 13 OK) fix=13 swap=0 orbit=|G0|/|Stab|=369096 ordered-stab=fix
+  P6coll[t=2:11]: |Stab|=2184 (pred 2184 OK) fix=2184 swap=0 orbit=|G0|/|Stab|=2197 ordered-stab=fix
+  P6nc[t=2:11]: |Stab|=13 (pred 13 OK) fix=13 swap=0 orbit=|G0|/|Stab|=369096 ordered-stab=fix
+  P6coll[t=3:10]: |Stab|=2184 (pred 2184 OK) fix=2184 swap=0 orbit=|G0|/|Stab|=2197 ordered-stab=fix
+  P6nc[t=3:10]: |Stab|=13 (pred 13 OK) fix=13 swap=0 orbit=|G0|/|Stab|=369096 ordered-stab=fix
+  P6coll[t=4:9]: |Stab|=2184 (pred 2184 OK) fix=2184 swap=0 orbit=|G0|/|Stab|=2197 ordered-stab=fix
+  P6nc[t=4:9]: |Stab|=13 (pred 13 OK) fix=13 swap=0 orbit=|G0|/|Stab|=369096 ordered-stab=fix
+  P6coll[t=5:8]: |Stab|=2184 (pred 2184 OK) fix=2184 swap=0 orbit=|G0|/|Stab|=2197 ordered-stab=fix
+  P6nc[t=5:8]: |Stab|=13 (pred 13 OK) fix=13 swap=0 orbit=|G0|/|Stab|=369096 ordered-stab=fix
+  P6coll[t=6:7]: |Stab|=2184 (pred 2184 OK) fix=2184 swap=0 orbit=|G0|/|Stab|=2197 ordered-stab=fix
+  P6nc[t=6:7]: |Stab|=13 (pred 13 OK) fix=13 swap=0 orbit=|G0|/|Stab|=369096 ordered-stab=fix
+  orbit count=17 sum of orbit sizes=2828631 C(NP,2)=2828631 OK
+  swap in {0,fix} law: all OK
+  Stab(e2)=26364 pred 26364 OK
+  Stab(e1)=2184 pred 2184 OK
+  Stab(p0)=4798248 pred 4798248 OK
+  ALLSTAB=PASS
+

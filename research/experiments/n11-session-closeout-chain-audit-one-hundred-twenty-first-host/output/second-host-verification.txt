@@ -1,0 +1,56 @@
+[0] input integrity: the six window kit commits' 30
+    published files (6 kits x (namespace 4 + own session
+    log)) are git-blob-sha1-exact at the repo root (30/30 pins)
+[1] window structure: 32 commits / 306 paths recount from
+    the embedded pagination-aware collection with addsSum ==
+    stats.additions 32/32 (2 raw-null additions entries
+    recorded as 0, disclosed); 26 non-kit commits touch 276
+    paths, 0 of which contains 'n11'; the 6 kit commits each
+    touch exactly their own namespace (4 files) plus their
+    own session log
+[2] timestamp audit: 31 of 32 strictly increasing; the one
+    exception is da8a847d (K1664 lane, 2026-12-04T19:03:33Z)
+    between d0627bf7 (00:28:21Z) and 974220de (00:35:13Z)
+    -- a late-pushed commit with a non-monotonic timestamp,
+    recorded as an observed instrument fact; chain position
+    is list_commits order (the connector exposes no parent
+    SHAs; consistent with every prior window audit)
+[3] unchanged re-execution: the 120th host kits 1, 2 and 3
+    re-run twice each from the repo root, all exit 0 and
+    byte-identical to their published outputs (kit 3
+    internally re-executes the 119th kit 3 twice, which
+    internally re-executes the five (6ea5319d, b77e442a]
+    window kit scripts)
+[4] delegation recount: the 118th kit 6 published output
+    (md5 616bac18..., 49 lines, FAILURES: 0) and script
+    (md5 21ab265a..., 919 lines), and the in-window
+    120th-host kit 4 that second-host-verified it (own
+    script md5 cb5ee23b... / 338 lines; 5 own PINS + the
+    46-entry / 43-unique BLOBS imported from the 118th k6
+    module = 51 pins; output md5 9258e15d... / 63 lines;
+    FAILURES: 0, all prose phrases found) recount exactly
+    from their pinned bytes; neither script is re-executed
+    here -- the 118th k6 cascade costs ~155 s per run and
+    doubles per chain level, a disclosed deviation from
+    the 119th kit 3 pattern (whose five window kits were
+    all cheap)
+[5] negative controls A-E all fire; no-op guards in place
+
+FAILURES: 0
+
+Closeout stands: the window (b77e442a, 414f8f24] enumerates
+32 commits with complete pagination-aware file lists (addsSum
+== stats 32/32); the 26 non-kit commits touch 0 n11 paths;
+the 6 kit commits are structurally exact (namespace + own
+log) and blob-pinned; the three cheap window kit scripts
+re-execute byte-identically; the two cost-exponential kits
+are delegated with full self-claim recount. The session
+chain 119th -> 121st is closed at this window; the next
+closeout window starts after 414f8f24.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed, all rows are
+adoption-pending scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits session-chain
+integrity only; no measurement was made.

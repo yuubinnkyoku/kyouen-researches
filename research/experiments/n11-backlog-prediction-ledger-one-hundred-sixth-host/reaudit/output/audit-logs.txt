@@ -1,0 +1,101 @@
+=== n11 106th host audit log (audit-only) ===
+Date: 2026-12-04. Host: 106th long-term-lane execution, audit-only
+(no compiler toolchain, no git binary, direct network 403, python3
+only, GitHub via the connector API). No measurements; everything
+below is machine-verified arithmetic on published bytes only.
+Session-start HEAD: 2a94d7a3 (w142 README fixup).
+
+--- Section A: fetch-back record (git blob sha1 verified) ---
+All files fetched from main at HEAD 2a94d7a3 via the connector API
+and written locally; every file's git blob sha1 (computed locally,
+python3 hashlib) matches the sha reported by the connector and/or
+main's directory listing. 27 unique files, 28 fetch operations (the
+104th script was fetched twice, identical blob both times).
+27/27 MATCH, 0 mismatches.
+
+  faa9a07ee4b12512afe0774966f82ca1365579b5  r519end/output/gate-raws-r492-519-580.txt
+  3448e3d34ef5c5a02884573d20b2e13ca8133f70  r519end/output/gate-segment-492-519-plus-580-ninetyfifth-host.csv
+  16e69956611d7cec62d5db7ca108ff554acc5d55  r519end/output/third-30m-reruns-deferred-rows.txt
+  819dd3c32c0d74781be54e0b2f2f04f0168f904e  r519end/output/premeasure-14103-598-649-ninetysixth-host.csv
+  dde524efa607114d112aabb3a6df8da96532199e  r519end/output/premeasure-14103-raws.txt
+  c914f7813632dce646f27596ae18e1d6f7fdc1cb  r528end/output/gate-raws-520-528.txt
+  f1c972a5dc45874f7ac4ba34fe1f7df1d5abca14  r528end/output/results-class12643-520-528.csv
+  02f08f9446017248b204837f6f90a559f7544cca  r528end/output/worklist-facts-492-703-r528end.csv
+  81c9df104a2c9351e37382036689fe61ffe0b291  winrows/output/results-class13758-winrows-574-582-585.csv
+  0e3c9522181b843b1fb1b03193d2c4d89bf6d3ee  winrows/output/gate-raws-574-582-585.txt
+  76ad395fab89914179fd5598de7db4f417d7f31b  winrows/output/calibration-k18-gate.txt
+  cbc68cfc801e820471798162faefaf28407e6c43  premeasure-96th/output/results-class13758-rows545-597.csv
+  c3b71dd16356a2f96d7b5131f0c6ced3b3a76986  premeasure-96th/output/raw-passA-13758.txt
+  cb833b56b70c55f81779128d77ccb1051f961483  99th/output/frontier-inputs-529-703.csv
+  666bd29b64eecede131d17390c1255361e68ebd7  104th/reaudit/output/gate-cost-preview.txt
+  8803d0736f031a0255ca2d68a68ab7322ce75902  104th/reaudit/scripts/gate-cost-preview-one-hundred-fourth-host.py
+  23265600c91c0860cc2a61785a466cb18788464f  104th/reaudit/output/audit-logs.txt
+  873f39f727f0475244575c03c2a8bf5df4c423e2  105th/reaudit/scripts/independent-gate-cost-verification-one-hundred-fifth-host.py
+  d4dd6f19b76a2fd183ba136bd9ccd4465a51572e  105th/reaudit/scripts/throughput-magnitude-addendum-one-hundred-fifth-host.py
+  df39fe213da0c614cd4661a1cb8a9040e5f73acb  105th/reaudit/output/independent-verification.txt
+  c1ac16d6785233203c7fab2469648eace52852d2  105th/reaudit/output/throughput-magnitude-addendum.txt
+  666bd29b64eecede131d17390c1255361e68ebd7  105th/reaudit/output/rerun-gate-cost-preview-104th-script.txt
+  8b471043dfa1ef255a53c00661708076277a5f99  105th/reaudit/output/audit-logs.txt
+  ad38e93186f1467566d268109b38158c7d897ae1  103rd/output/remote-listing-99-100.txt
+  ab5412a3b5182977e36262ec84fd423951fe9f06  102nd/output/audit-logs.txt
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/13758-loss-gate-battery/r580.input.csv
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/14103-battery-598-650/r628.input.csv
+
+Note: r580.input.csv and r628.input.csv are the SAME blob
+(bfaa04c5...) - the byte-identity of the two kit inputs for the one
+cross-class duplicate position (s5 index 473519) is confirmed at blob
+level, matching the 102nd's published finding.
+
+--- Section B: third-host re-runs of the 104th/105th scripts ---
+Unchanged re-runs against the fetched, blob-verified bytes:
+
+  1. gate-cost-preview-one-hundred-fourth-host.py (blob 8803d073,
+     the 104th's fixup version): output byte-identical (diff empty)
+     to the published gate-cost-preview.txt (blob 666bd29b).
+     The 104th's preview is now THIRD-host-verified (104th -> 105th
+     -> 106th), all three byte-identical.
+  2. independent-gate-cost-verification-one-hundred-fifth-host.py
+     (blob 873f39f7): output byte-identical (diff empty) to the
+     published independent-verification.txt (blob df39fe21).
+     FAILURES: 0. The 105th's independent verifier is now
+     second-host-verified.
+  3. throughput-magnitude-addendum-one-hundred-fifth-host.py
+     (blob d4dd6f19): output byte-identical (diff empty) to the
+     published throughput-magnitude-addendum.txt (blob c1ac16d6).
+     FAILURES: 0. The 105th's addendum is now second-host-verified.
+
+--- Section C: main-movement sweep since the 105th host (f275544b) ---
+Commits on main between f275544b and session-start HEAD 2a94d7a3:
+  374cea73  w139 chunk 340-344 (1 file, w139-k301-365-predictions dir)
+  6fb1f449  w142 tw2lists universe cap (6 files, w142 dir)
+  2a94d7a3  w142 README fixup (1 file, w142 dir)
+All three touch only fast-lane (w139/w142) paths; zero n11 paths.
+No conflict with this lane's work.
+
+Path-filtered commit sweep of the seven n11 data directories this
+ledger reads (r519end/output, r528end/output, winrows/output,
+premeasure-96th/output, 99th output, 102nd input, 100th input):
+each directory's only commits are its own publication commits
+(61e47563/0dd41dd9/599f31fa, 6d76fffc, 7e0a7aca/8ec89fea, 53adea65,
+870f1702, c5fd7cbb, a775e2ae); no later commit touches any of them,
+so the published bytes verified at publication time are exactly the
+bytes on main HEAD.
+
+--- Section D: ledger + score demo ---
+reaudit/output/prediction-ledger-529-703.csv: 175 rows (529-703),
+md5 3e57e8638689243581b585fdc4f89901.
+reaudit/output/ledger-report.txt: FAILURES: 0,
+md5 a1e23b013cc0a1531d3baf1cbba8677e.
+reaudit/output/score-demo-r580.txt: the --score mode demonstrated
+with the ONLY real published gate measurement available for a
+MEASURED_THIRD ledger row: r580's gate 2,208,019 (95th-host raws,
+recovered in the 97th kit) scores against the ledger prediction
+2,206,495 with deviation +0.07%, inside both the observed-ratio band
+and the LOO band. Caveat: r580 is IN the 36-pair fit sample, so this
+is an in-sample sanity check, not a validation.
+
+--- Section E: result ---
+FAILURES: 0 in every section.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending;
+no verdict consumed; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping.

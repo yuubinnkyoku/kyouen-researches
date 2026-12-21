@@ -1,0 +1,125 @@
+{
+ "claim": "mu(4,13) = 18 (q=6, 4x13)",
+ "lower_bound": {
+  "method": "profile-based two-fixed-row search, Sigma=12..17 all excluded",
+  "published_inputs": "four-row-q6-bounds-m10-m15-20261204 per-A elimination (all rows >= 3 at m=13, unknown=0); row capacity <= 5; E-characterization L4",
+  "sweeps": [
+   {
+    "sigma": 12,
+    "perms": 1,
+    "pairs": 81796,
+    "quickfail": 75438,
+    "searched": 6358,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 13,
+    "perms": 4,
+    "pairs": 327184,
+    "quickfail": 294869,
+    "searched": 32315,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 14,
+    "perms": 10,
+    "pairs": 817960,
+    "quickfail": 748665,
+    "searched": 69295,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 15,
+    "perms": 16,
+    "pairs": 1799512,
+    "quickfail": 1603937,
+    "searched": 195575,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 16,
+    "perms": 19,
+    "pairs": 3455881,
+    "quickfail": 2779555,
+    "searched": 676326,
+    "unknown": 0,
+    "witnesses": 0
+   },
+   {
+    "sigma": 17,
+    "perms": 16,
+    "pairs": 4498780,
+    "quickfail": 3244927,
+    "searched": 1253853,
+    "unknown": 0,
+    "witnesses": 0
+   }
+  ],
+  "totals": {
+   "pairs": 10981113,
+   "quickfail": 8747391,
+   "searched": 2233722,
+   "unknown": 0,
+   "witnesses": 0
+  }
+ },
+ "upper_bound": {
+  "stones": 18,
+  "witness": {
+   "m": 13,
+   "rows": [
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     2,
+     4,
+     7,
+     9,
+     10
+    ],
+    [
+     1,
+     3,
+     4,
+     7,
+     10
+    ],
+    [
+     2,
+     3,
+     6,
+     7,
+     9
+    ]
+   ]
+  },
+  "profile": [
+   3,
+   5,
+   5,
+   5
+  ],
+  "source": "published mu-level witness (four-row-q6-bounds-m10-m15-20261204), geometry-verified PASS"
+ },
+ "verification": {
+  "catalog_calibration": "m=6..16 all match published census (17,24,35,46,61,76,95,114,137,162,191)",
+  "independent_catalog_m13": "Node (h,s,c,d) enumeration vs Python Fraction circumcenters: 114 = 114 circles, set equality",
+  "positive_controls": [
+   "control13: m=13 witness refound via fix(0,1)=(3,full), Node 10 nodes / Python 11 nodes",
+   "control13z: m=13 witness refound via fix(2,3)=(full,full), targets(3,5), completion 3-row; fillLeafs 122446 (Node = Python)",
+   "control10z: m=10 witness refound via fix(1,2)=(full,full), zero demands; fillLeafs 133 (Node = Python)"
+  ],
+  "negative_controls_m14": "Sigma=12/13/14/15 profiles (all contain a 3-row, impossible at m=14 by published rows>=4): 0 witnesses, 0 unknown",
+  "determinism": "all 6 sweeps rerun with DUMP_SEARCHED: byte-identical (ms removed)",
+  "stage2": "all 2233722 searched pairs re-searched by independent Python engine: all eliminated, 0 witness, 0 unknown, 0 other",
+  "stage1": "step=7 classification samples across all 66 perms: 1577576 pairs checked, 0 mismatches",
+  "witness_geometry": "verify_geometry.py (Fraction exact, catalog-free): 18 stones, all 34 empty cells blocked, no unsafe 6-cocircular, PASS"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "anchors": {
+  "anchor-af039": {
+   "budget": "30000000",
+   "expected": "89,30000000,2,19234232",
+   "input_pin": "e51a3c9de08c62a54d80547c520876af4245394d05e37bbebf01d74204f64691"
+  },
+  "anchor-aj001": {
+   "budget": "30000000",
+   "expected": "84,30000000,2,5156075",
+   "input_pin": "2f6daea5ca3b3fe6b7713c8d450af3f3c9f203acacb8a1340255d8e8f656496c"
+  },
+  "anchor-at2m": {
+   "budget": "2000000",
+   "expected": "98,2000000,0,2000000",
+   "input_pin": "ecc0299b8142abde201fcc40ea9666dac7368d0888d0600abc717af66ddfe348"
+  }
+ },
+ "declaration": "research/log/2026-11-29-n11-k06-957713-pillars-declaration.md (commit 0ccb3ebc)",
+ "escalation_basis": {
+  "commit": "62de7a8868a5ae6b3f5d87c813c55b6f571101fd",
+  "kit": "n11-k06-957713-15m-reescalation-20261128",
+  "raw_sha256_at15m_p1": "8c81c56ed26d074beea19359fd96d0560e44743efbed7bb15b24acbf2ccea11f",
+  "raw_sha256_at15m_p2": "f7e168a4aeba492a2be9414fe6e61bdea03ede4872088ef52fae3e00ae937f15"
+ },
+ "gate_source": {
+  "build": "zig 0.13.0 c++ -std=c++20 -O2 (tarball pin d45312e61ebcc48032b77bc4cf7fd6915c11fa16e4aad116b66c9468211230ea)",
+  "built_binary_sha256_disclosed": "a6ea68c4fe93bb7e5e9d585c774047ddebe8703e9d685fe455710b2ba8b5ff22 (built pre-declaration from the pinned sources; runs executed after publication; binary sha is host-dependent bookkeeping - prior hosts produced 0131b0f7 / 636094e6 / b04ecdb0 / 39c70d65 from the same pins)",
+  "kyouen_dfpn_root.cpp": "9193f5b6065e0fbcad2ef7c65f386187701cafa1f5b718cc35a5cbb0d138f92e",
+  "kyouen_residual_micro.hpp": "5976935dcfccb9b5a26fa68f8de20868ce45363dd8c372dcd67d9b841167e7f5",
+  "n11_s5_quarantine.hpp": "2e36d69481fafcde7aede8ae4fedf3d5477f91ee9846bcd4ae2975f32a4ba1a5"
+ },
+ "head_basis": {
+  "cache": "merged-exact-s5-chain-plus-k05-956329-15m-20261128.cache",
+  "loss": 6682,
+  "rows": 6913,
+  "sha256_prefix": "dadd3d4d",
+  "target_absent_from_head": true,
+  "win": 231
+ },
+ "schema": "n11-k06-957713-cppgate-rows-v1",
+ "status_guard": "pillar bookkeeping only; NO verdict consumed; 11x11 UNKNOWN",
+ "targets": {
+  "k06": {
+   "budget": "15000000",
+   "class_index": 34269,
+   "expected": "88,15000000,1,2530544",
+   "input_pin": "c852ac2acc0a886b6386143b206c2ccfae79bb8b6fe6bf45e797d730b95cbfed",
+   "key": "1152921504624676864:68719476736",
+   "legal": 88,
+   "s5_index": 957713
+  }
+ }
+}

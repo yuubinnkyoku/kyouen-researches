@@ -1,0 +1,22 @@
+10:03:47 R2353ESC_START mode=full bin=36542394eb3f7ab0 key=1729945209027952640:0 legal=95
+10:05:00 pass1 done: 95,0,60000000,1,13439694
+10:06:10 pass2 done: 95,0,60000000,1,13439694
+10:07:17 pass3 done: 95,0,60000000,1,13439694
+10:08:25 pass4 done: 95,0,60000000,1,13439694
+10:08:25 sigs [95,0,60000000,1,13439694][95,0,60000000,1,13439694][95,0,60000000,1,13439694][95,0,60000000,1,13439694]
+10:08:25 R2353ESC gate result=1 nodes=13439694
+10:09:02 R2353ESC_START mode=full bin=36542394eb3f7ab0 key=1729945209027952640:0 legal=95
+10:09:02 pass1 cached: 95,0,60000000,1,13439694
+10:09:02 pass2 cached: 95,0,60000000,1,13439694
+10:09:02 pass3 cached: 95,0,60000000,1,13439694
+10:09:02 pass4 cached: 95,0,60000000,1,13439694
+10:09:02 sigs [95,0,60000000,1,13439694][95,0,60000000,1,13439694][95,0,60000000,1,13439694][95,0,60000000,1,13439694]
+10:09:02 R2353ESC gate result=1 nodes=13439694
+(node:1410) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+10:11:05 third A@60000000: third,2353,5,95,95,1,15791476,8457843,121.78,1729945209027952640,0,clean,quads=95670,ttOverwrites=11597172,memoPower=22
+(node:1428) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+10:13:07 third B@60000000: third,2353,5,95,95,1,15791476,8457843,121.33,1729945209027952640,0,clean,quads=95670,ttOverwrites=11597172,memoPower=22
+10:13:07 R2353ESC third@60000000 pair node-identical result=1
+10:13:07 R2353ESC_DONE result=1 agrees with gate 1

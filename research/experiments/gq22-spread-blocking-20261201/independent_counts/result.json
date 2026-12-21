@@ -1,0 +1,38 @@
+{
+  "bruteforce_by_size": {
+    "0": 1,
+    "1": 15,
+    "2": 60,
+    "3": 80,
+    "4": 30,
+    "5": 6
+  },
+  "formula_by_size": {
+    "0": 1,
+    "1": 15,
+    "2": 60,
+    "3": 80,
+    "4": 30,
+    "5": 6
+  },
+  "match": true,
+  "maximal_by_size": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 20,
+    "4": 0,
+    "5": 6
+  },
+  "spreads_count": 6,
+  "closed_forms": [
+    "N(0) = 1  (the empty partial spread)",
+    "N(1) = 6*C(5,1)/2 = 6*5/2 = 15 = C(6,2)  (each edge lies in exactly two stars, so divide by 2)",
+    "N(2) = 6*C(5,2) = 6*10 = 60  (two distinct intersecting edges share exactly one vertex, so each family is a subset of exactly one star: no overcount)",
+    "N(3) = 6*C(5,3) + C(6,3) = 6*10 + 20 = 60 + 20 = 80  (star-triples plus the 20 triangles, which are in no star)",
+    "N(4) = 6*C(5,4) = 30  (a 4-edge intersecting family is a star subset; it cannot fit in two stars)",
+    "N(5) = 6*C(5,5) = 6  (the six full stars = the six spreads/ovoids of GQ(2,2))",
+    "Uniform: N(k) = 6*C(5,k) + C(6,3)*[k=3] for k >= 2; N(1) = C(6,2); N(0) = 1",
+    "Classification (EKR/Hilton-Milner, k=2, n=6): any pairwise-intersecting family of 2-subsets is a star or a triangle; a non-star family is exactly the edge set of one of the C(6,3)=20 triangles"
+  ]
+}

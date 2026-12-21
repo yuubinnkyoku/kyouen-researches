@@ -1,0 +1,16 @@
+FROZEN_AUDIT_START lanes=3 mount=/tmp/mutstage
+LANE 8816 rows 2612..2667
+INFO 8816 inflight r2633: 0 files, 0 partial-without-replay_done []
+LANE 10237 rows 3060..3115
+INFO 10237 inflight r3077: 9 files, 0 partial-without-replay_done []
+LANE 8247 rows 2556..2611
+BAD 8247-r2558-pp1-fields-match-done@15000000 86,0,15000000,1,4318696
+BAD 8247-r2558-pp2-fields-match-done@15000000 86,0,15000000,1,4318696
+BAD 8247-r2558-pp3-fields-match-done@15000000 86,0,15000000,1,4318696
+BAD 8247-r2558-pp4-fields-match-done@15000000 86,0,15000000,1,4318696
+INFO 8247 inflight r2596: 10 files, 0 partial-without-replay_done []
+BAD X-r2558-gate-pin 1 4318697 15000000
+FROZEN_AUDIT_OK PASS=3086 BAD=5
+SUMMARY 8816 gate_done=21 third_done=21
+SUMMARY 10237 gate_done=18 third_done=17
+SUMMARY 8247 gate_done=41 third_done=40

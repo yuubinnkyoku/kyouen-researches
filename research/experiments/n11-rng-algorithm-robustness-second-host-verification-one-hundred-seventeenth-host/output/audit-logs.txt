@@ -1,0 +1,90 @@
+=== n11 117th host audit log, kit 6 (audit-only) ===
+Date: 2026-12-04. Host: 117th long-term-lane execution, sixth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 40 input git blob sha1s the 116th kit-6 verified are exact at
+current HEAD (37 unique blobs), plus the 116th kit-6 script/output/
+audit-log blobs (43 checks, 40 unique). The 116th script/output md5
+self-claims (script 81cf88b8..., output 8dde541d...) and the
+65-line output claim all match this host's recomputation. The
+116th's own [0] line (115th 2e52eed4/85f52e98, 114th e1370215/
+509e9590, 113th 06f04229/a2c023c7, 111th chain 3bfc519a/8aadadbd,
+112th output ea02dc33) re-verified on this host by md5
+recomputation of all seven files.
+
+--- Section B: unchanged re-execution ---
+The 116th kit-6 script was re-executed UNCHANGED twice on this
+host; both runs exit 0 and are byte-identical to the published
+output (md5 8dde541d...). The recursive cascade thereby re-runs
+the 115th kit-6 script 4 more times, the 114th 8 more, the 113th
+16 more and the 112th kit-1 32 more, all byte-identical. Design
+judgment, disclosed here and in the README: this kit does NOT
+reimplement the 116th's 82 KB RNG sweep; every RNG-stream line of
+the 116th's output ([5]-[6c], [11](a),(c)) is transitively
+verified byte-for-byte by the unchanged re-execution, while every
+deterministic line is re-derived independently in Section C.
+
+--- Section C: fifteenth structural variant ---
+Deterministic core rebuilt in exact rational arithmetic
+(fractions.Fraction normal equations, Decimal.ln() at prec 60 as
+the only transcendental ingress, statistics.median on Fractions,
+Fraction-weight quantile interpolation at the chain's h = q*(N-1)
+convention, hand-rolled quoted CSV splitting). Every deterministic
+published number reproduces STRING-EQUAL: OLS 1.1229 -0.01657,
+LOO envelope 0.0191 (0.0191147529 at 10 decimals), 606 ledger
+cells exact, 101-row third-column identity, Theil-Sen
+1.1195 -0.01634, leave-two-out 0.0197 (0.0197344434, 630 Fraction
+refits), r608/611/617/616/644 decision rows, 13758 battery
+(12.83M/12.83M/13.12M), 16513 total 323.1M, pool-LOO worst 6.68M
+(2.068%) range [316.4M, 324.7M], fit-LOO [322.8M, 323.4M] at
+print precision, lc model 10.1246 0.06146 lc80 0.849/0.842,
+lc TS 10.3868 0.05734 (std median 10.4341), max lc shift
+0.129/0.082, 16-row addendum lc anchor exact, 638 usable legal
+pairs (28 same-legal skipped).
+
+--- Section D: new layers ---
+(a) Exact hat identities for the 36-row fit: hat-matrix trace == 2
+EXACT and the PRESS identity EXACT (each leave-one-out residual
+equals the PRESS residual identity value with deviation exactly 0
+in exact rational arithmetic; 36 Fraction refits).
+(b) Exact ANOVA partition: SST == SSE + SSR EXACT, R^2 = 0.7073.
+(c) Exact-rational rounding-boundary audit: min print-boundary
+distance 4.82e-07 over the 17 deterministic anchors and 3.95e-04
+over the 606 ledger cells (both > 1e-7), string-equal to the
+116th's float-computed audit values.
+
+--- Section E: negative controls ---
+Eleven published-text controls A-K (tampered OLS slope, ledger
+cell count, LOO envelope, lto envelope, TS intercept, battery max,
+16513 total, pool-LOO bound, decision row, lc slope, boundary
+value) all fire in this kit's published-text verifier, proving
+the verifier reads the published bytes. Two arithmetic
+sensitivity controls: a +200000-node gate replay tamper fires
+the k18 node-exactness check, and a +4096-node dataset gate tamper
+moves the exact OLS slope off the published 5-decimal print
+(-0.01657 -> -0.01661; +4096 is the smallest power-of-two node
+tamper that moves the print, pre-measured before publication; a
++1-node tamper provably does not, which is why the pre-registered
+envelope 0.0191 is not claimed to detect single-node tampering).
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism; ~82 s per run on this host,
+dominated by the two unchanged 116th re-executions).
+Script: rng-algorithm-robustness-second-host-verification-one-hundred-seventeenth-host.py
+  md5 173ac54ae638abcda1d4073ee7e15d51
+Output: second-host-verification.txt (40 lines)
+  md5 e3b66cc5833e58dac45a680a195aa874
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The robustness results
+verified here qualify the published planning predictions only; they are
+not evidence about any verdict, and no measurement has been made on
+this host.

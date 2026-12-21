@@ -1,0 +1,21 @@
+{
+ "name": "ctrl26",
+ "K": 26,
+ "time_limit": 240.0,
+ "blocks": [
+  "cover",
+  "card",
+  "spread<=1"
+ ],
+ "nvars": 156,
+ "nrows": 313,
+ "status": 2,
+ "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+ "fun": null,
+ "mip_node_count": null,
+ "mip_dual_bound": null,
+ "mip_gap": null,
+ "seconds": 0.881,
+ "scipy": "1.18.0",
+ "verdict": "INFEASIBLE (proof: no such K-set exists)"
+}

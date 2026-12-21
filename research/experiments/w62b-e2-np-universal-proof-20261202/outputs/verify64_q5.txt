@@ -1,0 +1,8 @@
+verify64 q=5 char=odd NH=31
+PASS L1_c1: |gen group|=120 (exp 120) nP=3 (exp 3)
+PASS L1_c2: |gen group|=120 (exp 120) nP=3 (exp 3)
+PASS L0_c0: |gen group|=10 (exp 10) nP=7 (exp 7)
+PASS U family order q=5
+PASS L0_c1: |gen group|=5 (exp 5) nP=11 (exp 11)
+PASS L0_c2: |gen group|=5 (exp 5) nP=11 (exp 11)
+RESULT verify64 q=5: ALL PASS

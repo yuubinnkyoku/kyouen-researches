@@ -1,0 +1,107 @@
+{
+ "3": {
+  "q": 3,
+  "n": 27,
+  "H_primal": {
+   "tr": 0.9999999999999998,
+   "obj": 9.0,
+   "edge_leak": 0.0,
+   "fourier_min_eig": -5.259646710127964e-16,
+   "full_min_eig": -6.620366154768049e-17,
+   "full_max_eig": 0.33333333333333326,
+   "n_zero_eigs": 20
+  },
+  "H_dual": {
+   "c": 2.25,
+   "lambda_max": 9.000000000000004,
+   "lambda_min": -4.500000000000003,
+   "n_at_max": 7
+  },
+  "theta_H": 9.0,
+  "theta_H_primal_value": 9.0,
+  "theta_H_dual_upper": 9.000000000000004,
+  "comp_primal": {
+   "tr": 0.9999999999999998,
+   "obj": 3.0,
+   "edge_leak": 0.0,
+   "full_min_eig": -1.663308794748674e-17,
+   "full_max_eig": 0.11111111111111105
+  },
+  "comp_dual": {
+   "c": 0.375,
+   "lambda_max": 20.249999999999993
+  },
+  "theta_comp": 3.0,
+  "product": 27.0
+ },
+ "5": {
+  "q": 5,
+  "n": 125,
+  "H_primal": {
+   "tr": 1.0000000000000004,
+   "obj": 25.000000000000007,
+   "edge_leak": 0.0,
+   "fourier_min_eig": -3.609376416444069e-17,
+   "full_min_eig": -1.6653345369377348e-16,
+   "full_max_eig": 0.20000000000000007,
+   "n_zero_eigs": 84
+  },
+  "H_dual": {
+   "c": 4.166666666666667,
+   "lambda_max": 25.000000000000046,
+   "lambda_min": -16.666666666666707,
+   "n_at_max": 41
+  },
+  "theta_H": 25.0,
+  "theta_H_primal_value": 25.000000000000007,
+  "theta_H_dual_upper": 25.000000000000046,
+  "comp_primal": {
+   "tr": 1.0000000000000004,
+   "obj": 5.0,
+   "edge_leak": 0.0,
+   "full_min_eig": -7.801729107203427e-18,
+   "full_max_eig": 0.03999999999999998
+  },
+  "comp_dual": {
+   "c": 0.20833333333333334,
+   "lambda_max": 104.16666666666687
+  },
+  "theta_comp": 5.0,
+  "product": 125.0
+ },
+ "7": {
+  "q": 7,
+  "n": 343,
+  "H_primal": {
+   "tr": 1.0,
+   "obj": 49.0,
+   "edge_leak": 0.0,
+   "fourier_min_eig": -5.7012024399506804e-15,
+   "full_min_eig": -1.7954387976359953e-16,
+   "full_max_eig": 0.1428571428571427,
+   "n_zero_eigs": 216
+  },
+  "H_dual": {
+   "c": 6.125,
+   "lambda_max": 49.00000000000021,
+   "lambda_min": -36.750000000000114,
+   "n_at_max": 127
+  },
+  "theta_H": 49.0,
+  "theta_H_primal_value": 49.0,
+  "theta_H_dual_upper": 49.00000000000021,
+  "comp_primal": {
+   "tr": 1.0,
+   "obj": 7.0,
+   "edge_leak": 0.0,
+   "full_min_eig": -4.630579490299729e-18,
+   "full_max_eig": 0.02040816326530617
+  },
+  "comp_dual": {
+   "c": 0.14583333333333334,
+   "lambda_max": 300.1250000000006
+  },
+  "theta_comp": 7.0,
+  "product": 343.0
+ }
+}

@@ -1,0 +1,18 @@
+# pair_ref.cpp exhaustive census with labelled openings (scripts/run_ref_boards.sh), 2026-12-18T19:19:13Z, machine shared with other jobs (wall times inflated)
+n=3 opening=(0,0) rc=0 elapsed=11s :: exhaustive: nodes=97 zero_danger_matchings=0 seconds=0.00
+n=3 opening=(1,0) rc=0 elapsed=9s :: exhaustive: nodes=97 zero_danger_matchings=0 seconds=0.00
+n=3 opening=(1,1) rc=0 elapsed=8s :: exhaustive: nodes=106 zero_danger_matchings=6 seconds=0.00
+n=5 opening=(0,0) rc=0 elapsed=8s :: exhaustive: nodes=15179 zero_danger_matchings=0 seconds=0.47
+n=5 opening=(1,0) rc=0 elapsed=10s :: exhaustive: nodes=15115 zero_danger_matchings=0 seconds=0.63
+n=5 opening=(2,0) rc=0 elapsed=8s :: exhaustive: nodes=15151 zero_danger_matchings=0 seconds=0.56
+n=5 opening=(1,1) rc=0 elapsed=11s :: exhaustive: nodes=22698 zero_danger_matchings=0 seconds=2.14
+n=5 opening=(2,1) rc=0 elapsed=9s :: exhaustive: nodes=20360 zero_danger_matchings=0 seconds=1.52
+n=5 opening=(2,2) rc=0 elapsed=9s :: exhaustive: nodes=19649 zero_danger_matchings=0 seconds=1.31
+n=7 opening=(3,3) rc=0 elapsed=206s :: exhaustive: nodes=1559321 zero_danger_matchings=0 seconds=199.31
+n=7 opening=(0,0) rc=0 elapsed=17s :: exhaustive: nodes=247807 zero_danger_matchings=0 seconds=8.72
+n=7 opening=(1,0) rc=0 elapsed=15s :: exhaustive: nodes=246353 zero_danger_matchings=0 seconds=8.76
+n=7 opening=(2,0) rc=0 elapsed=19s :: exhaustive: nodes=277155 zero_danger_matchings=0 seconds=11.76
+n=7 opening=(3,0) rc=0 elapsed=24s :: exhaustive: nodes=306161 zero_danger_matchings=0 seconds=18.17
+n=7 opening=(1,1) rc=0 elapsed=173s :: exhaustive: nodes=1704234 zero_danger_matchings=0 seconds=168.43
+n=7 opening=(2,1) rc=0 elapsed=162s :: exhaustive: nodes=1522852 zero_danger_matchings=0 seconds=158.18
+DONE

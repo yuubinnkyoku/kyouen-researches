@@ -1,0 +1,39 @@
+{
+ "construction": "S(T) = (L\\{x,y}) u (u_{t in T} U_t) u (u_{t not in T} W_t)",
+ "n_collinear_pairs": 2340,
+ "n_T_per_pair": 30,
+ "n_triples_built": 70200,
+ "n_triples_verified_blocking_and_size29": 70200,
+ "n_distinct_sets": 50700,
+ "multiplicity_distribution_triples_to_nsets": {
+  "1": 46800,
+  "6": 3900
+ },
+ "multiplicity_total": 70200,
+ "n_pairs_per_set_distribution": {
+  "1": 46800,
+  "6": 3900
+ },
+ "per_pair_distinct_sets": {
+  "30": 2340
+ },
+ "line_histogram_distribution": {
+  "{\"1\": 150, \"4\": 6}": 3900,
+  "{\"1\": 145, \"2\": 5, \"3\": 5, \"4\": 1}": 46800
+ },
+ "E_collinear_pairs_distribution": {
+  "26": 46800,
+  "36": 3900
+ },
+ "sibling_witness29_is_produced": true,
+ "containment_crosscheck": {
+  "sampled_sets": 200,
+  "ok": 200,
+  "statement": "for every sampled set, the pairs (x,y) with S subset P_x u P_y are exactly the recorded producing pairs"
+ },
+ "size_and_blocking": {
+  "bad_sizes": 0,
+  "bad_blocking": 0,
+  "all_70200_block": true
+ }
+}

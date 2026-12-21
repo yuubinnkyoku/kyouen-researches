@@ -1,0 +1,460 @@
+{
+ "boards": {
+  "n10": {
+   "K": 12,
+   "K_count": 4,
+   "forbidden": 207,
+   "grundy_distribution": {
+    "0": 26283,
+    "1": 29173,
+    "2": 15480,
+    "3": 14275,
+    "4": 4473,
+    "5": 2538,
+    "6": 572,
+    "7": 146,
+    "8": 22,
+    "9": 2
+   },
+   "grundy_empty": 0,
+   "max_grundy": 9,
+   "n": 10,
+   "points": 21,
+   "s": 6,
+   "s_count": 12,
+   "safe_exhausted": true,
+   "safe_positions": 92964,
+   "saturated_sizes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "status": "complete",
+   "winner": "second"
+  },
+  "n11": {
+   "K": 13,
+   "K_count": 4,
+   "forbidden": 277,
+   "grundy_distribution": {
+    "0": 58279,
+    "1": 63179,
+    "2": 34144,
+    "3": 37772,
+    "4": 10040,
+    "5": 6456,
+    "6": 1752,
+    "7": 636,
+    "8": 102,
+    "9": 4
+   },
+   "grundy_empty": 0,
+   "max_grundy": 9,
+   "n": 11,
+   "points": 23,
+   "s": 6,
+   "s_count": 2,
+   "safe_exhausted": true,
+   "safe_positions": 212364,
+   "saturated_sizes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "status": "complete",
+   "winner": "second"
+  },
+  "n12": {
+   "K": 14,
+   "K_count": 4,
+   "forbidden": 362,
+   "grundy_distribution": {
+    "0": 127246,
+    "1": 132265,
+    "2": 80709,
+    "3": 84119,
+    "4": 22899,
+    "5": 17812,
+    "6": 4486,
+    "7": 2044,
+    "8": 462,
+    "9": 70
+   },
+   "grundy_empty": 3,
+   "max_grundy": 9,
+   "n": 12,
+   "points": 25,
+   "s": 7,
+   "s_count": 818,
+   "safe_exhausted": true,
+   "safe_positions": 472112,
+   "saturated_sizes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "status": "complete",
+   "winner": "first"
+  },
+  "n14": {
+   "K_bnb": {
+    "exhausted": true,
+    "nodes": 128005,
+    "size": 16,
+    "witness_t": [
+     -14,
+     -13,
+     -12,
+     -11,
+     -10,
+     -9,
+     -8,
+     -7,
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1
+    ]
+   },
+   "forbidden": 579,
+   "n": 14,
+   "points": 29,
+   "s": 7,
+   "s_searches": [
+    {
+     "exhausted": true,
+     "found": false,
+     "k": 3,
+     "nodes": 2600
+    },
+    {
+     "exhausted": true,
+     "found": false,
+     "k": 4,
+     "nodes": 15532
+    },
+    {
+     "exhausted": true,
+     "found": false,
+     "k": 5,
+     "nodes": 70952
+    },
+    {
+     "exhausted": true,
+     "found": false,
+     "k": 6,
+     "nodes": 236655
+    },
+    {
+     "exhausted": true,
+     "found": true,
+     "k": 7,
+     "nodes": 134708
+    }
+   ],
+   "s_witness_t": [
+    -14,
+    -9,
+    -6,
+    -3,
+    6,
+    8,
+    10
+   ],
+   "seconds_census_and_bnb": 0.4
+  },
+  "n16": {
+   "K_bnb": {
+    "exhausted": true,
+    "nodes": 384512,
+    "size": 18,
+    "witness_t": [
+     -16,
+     -15,
+     -14,
+     -13,
+     -12,
+     -11,
+     -10,
+     -9,
+     -8,
+     -7,
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1
+    ]
+   },
+   "forbidden": 870,
+   "n": 16,
+   "points": 33,
+   "s": 7,
+   "s_searches": [
+    {
+     "exhausted": true,
+     "found": false,
+     "k": 3,
+     "nodes": 3814
+    },
+    {
+     "exhausted": true,
+     "found": false,
+     "k": 4,
+     "nodes": 26144
+    },
+    {
+     "exhausted": true,
+     "found": false,
+     "k": 5,
+     "nodes": 138153
+    },
+    {
+     "exhausted": true,
+     "found": false,
+     "k": 6,
+     "nodes": 543064
+    },
+    {
+     "exhausted": true,
+     "found": true,
+     "k": 7,
+     "nodes": 426275
+    }
+   ],
+   "s_witness_t": [
+    -16,
+    -3,
+    -1,
+    1,
+    4,
+    5,
+    9
+   ],
+   "seconds_census_and_bnb": 1.5
+  },
+  "n3": {
+   "K": 5,
+   "K_count": 6,
+   "forbidden": 5,
+   "grundy_distribution": {
+    "0": 34,
+    "1": 42,
+    "2": 18,
+    "3": 6
+   },
+   "grundy_empty": 1,
+   "max_grundy": 3,
+   "n": 3,
+   "points": 7,
+   "s": 4,
+   "s_count": 6,
+   "safe_exhausted": true,
+   "safe_positions": 100,
+   "saturated_sizes": [
+    4,
+    5
+   ],
+   "status": "complete",
+   "winner": "first"
+  },
+  "n4": {
+   "K": 6,
+   "K_count": 4,
+   "forbidden": 12,
+   "grundy_distribution": {
+    "0": 124,
+    "1": 121,
+    "2": 45,
+    "3": 24
+   },
+   "grundy_empty": 1,
+   "max_grundy": 3,
+   "n": 4,
+   "points": 9,
+   "s": 5,
+   "s_count": 44,
+   "safe_exhausted": true,
+   "safe_positions": 314,
+   "saturated_sizes": [
+    5,
+    6
+   ],
+   "status": "complete",
+   "winner": "first"
+  },
+  "n5": {
+   "K": 7,
+   "K_count": 4,
+   "forbidden": 24,
+   "grundy_distribution": {
+    "0": 298,
+    "1": 353,
+    "2": 153,
+    "3": 88,
+    "4": 26
+   },
+   "grundy_empty": 0,
+   "max_grundy": 4,
+   "n": 5,
+   "points": 11,
+   "s": 5,
+   "s_count": 32,
+   "safe_exhausted": true,
+   "safe_positions": 918,
+   "saturated_sizes": [
+    5,
+    6,
+    7
+   ],
+   "status": "complete",
+   "winner": "second"
+  },
+  "n6": {
+   "K": 8,
+   "K_count": 4,
+   "forbidden": 43,
+   "grundy_distribution": {
+    "0": 810,
+    "1": 858,
+    "2": 396,
+    "3": 338,
+    "4": 68,
+    "5": 34,
+    "6": 2
+   },
+   "grundy_empty": 0,
+   "max_grundy": 6,
+   "n": 6,
+   "points": 13,
+   "s": 5,
+   "s_count": 2,
+   "safe_exhausted": true,
+   "safe_positions": 2506,
+   "saturated_sizes": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "status": "complete",
+   "winner": "second"
+  },
+  "n7": {
+   "K": 9,
+   "K_count": 4,
+   "forbidden": 69,
+   "grundy_distribution": {
+    "0": 1915,
+    "1": 2193,
+    "2": 1338,
+    "3": 802,
+    "4": 226,
+    "5": 86,
+    "6": 4
+   },
+   "grundy_empty": 1,
+   "max_grundy": 6,
+   "n": 7,
+   "points": 15,
+   "s": 6,
+   "s_count": 264,
+   "safe_exhausted": true,
+   "safe_positions": 6564,
+   "saturated_sizes": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "status": "complete",
+   "winner": "first"
+  },
+  "n8": {
+   "K": 10,
+   "K_count": 4,
+   "forbidden": 104,
+   "grundy_distribution": {
+    "0": 4860,
+    "1": 5609,
+    "2": 2533,
+    "3": 2605,
+    "4": 557,
+    "5": 246,
+    "6": 50,
+    "7": 8
+   },
+   "grundy_empty": 1,
+   "max_grundy": 7,
+   "n": 8,
+   "points": 17,
+   "s": 6,
+   "s_count": 168,
+   "safe_exhausted": true,
+   "safe_positions": 16468,
+   "saturated_sizes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "status": "complete",
+   "winner": "first"
+  },
+  "n9": {
+   "K": 11,
+   "K_count": 4,
+   "forbidden": 150,
+   "grundy_distribution": {
+    "0": 10917,
+    "1": 11845,
+    "2": 7484,
+    "3": 6915,
+    "4": 1407,
+    "5": 910,
+    "6": 134,
+    "7": 24
+   },
+   "grundy_empty": 4,
+   "max_grundy": 7,
+   "n": 9,
+   "points": 19,
+   "s": 6,
+   "s_count": 54,
+   "safe_exhausted": true,
+   "safe_positions": 39636,
+   "saturated_sizes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "status": "complete",
+   "winner": "first"
+  }
+ }
+}

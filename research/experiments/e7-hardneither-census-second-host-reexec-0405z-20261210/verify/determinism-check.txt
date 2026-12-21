@@ -1,0 +1,41 @@
+# e7 second-host re-exec: determinism and byte-comparison record
+# Host: sandbox host 2 (non-mount), node v22.23.5, 2026-12-10 ~03:59Z
+
+== runs ==
+node scripts/e7_hardneither_census.js > run1  (exit 0, ~3.0 s, stderr: UNDICI experimental warning only)
+node scripts/e7_hardneither_census.js > run2  (exit 0, ~3.0 s, stderr: same warning only)
+
+run1 == run2 byte-identical (cmp): IDENTICAL
+sha256(run1) = sha256(run2) = d633ef9d15359b43a77e62ae55fd5728266a605c1e5b1d1bca566ead944921d4  (45,737 B)
+
+== comparison with the published kit logs ==
+published output/run1/e7.log == published output/run2/e7.log (git blob 16a3a592...)
+run1 == published run1: IDENTICAL (cmp, 0 bytes differ)
+run2 == published run2: IDENTICAL (cmp, 0 bytes differ)
+No trailing-newline divergence: published e7 logs keep the raw stdout bytes.
+
+== in-run gates (both runs) ==
+S0 input pins 9/9 PIN OK (7 e3 files + e4.log + e5.log);
+S1-S9 identical structure to e6 (branches 110, scooped 95/95, census 412,
+classes 117,170, bound match 95/95, dichotomy 0, canonical known 193);
+S8 hard counts recorded; S10 hard-neither census all 95 branches with
+   realizedMixed/realizedHardNeither and ALL-HARD detection;
+S10b Proposition G check: condition branches with MIXED>0 all-hard
+   21/21 (vacuous 0, failures 0); accidental all-hard outside the
+   condition: 0. TOTAL_BAD=0 (both runs).
+
+== reproduced headline numbers (K1998/K1999) ==
+all-hard branches (complete reduction) 21: known 3
+  (pos(121138,35369) 6/6, pos(1465,2) 36/36, pos(8875105,825266) 36/36)
+  + e4-PASS 3 (pos(1018,101) 6/6, pos(21865,3074) 36/36,
+  neg(33973,17876) 114/114) + 15 new non-PASS complete-reduction targets
+  (neg(100,89) 36, neg(1109,772) 114, neg(13108,9113) 36, neg(181,116) 36,
+  neg(1972,1097) 114, neg(2333,1636) 108, neg(244,197) 216, neg(260,181) 36,
+  neg(286117,199172) 114, neg(2992580,1533781) 474, neg(449,388) 36,
+  neg(500,337) 36, neg(661,500) 36, neg(932,661) 36, pos(53954,5017) 36);
+pos(89,17) two-sided bound 2 <= #neither orbits <= 36
+  (window-confirmed neither orbits 2, first positive lower bound);
+window-realized MIXED 50, realized hard-neither 2 (pos(89,17));
+Proposition G equivalence on the 95 candidates: all-hard ⟺ condition,
+  violations 0, accidental 0.
+No claims changed; 11x11 UNKNOWN; verdicts not consumed.

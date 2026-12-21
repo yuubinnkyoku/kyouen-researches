@@ -1,0 +1,151 @@
+q=4 DFS start
+DFS done NPOS=16
+NSLOT=3 TMIN=4 TMAX=6
+profile pass done
+ids done: profiles=3 Ms=3
+sechist done
+key pass done
+brute done work=18 viol=0
+q=4 cone=16 maxg=1 work=18 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+q=4 DFS start
+DFS done NPOS=16
+NSLOT=3 TMIN=4 TMAX=6
+profile pass done
+ids done: profiles=3 Ms=3
+degen: q=4 cone=16 work=18 divViol=0 bruteViol=0 classes=1
+q=5 DFS start
+DFS done NPOS=57
+NSLOT=2 TMIN=5 TMAX=6
+profile pass done
+ids done: profiles=6 Ms=3
+sechist done
+key pass done
+brute done work=92 viol=0
+q=5 cone=57 maxg=2 work=92 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+q=5 DFS start
+DFS done NPOS=57
+NSLOT=2 TMIN=5 TMAX=6
+profile pass done
+ids done: profiles=6 Ms=3
+degen: q=5 cone=57 work=92 divViol=0 bruteViol=0 classes=2
+q=7 DFS start
+DFS done NPOS=993
+NSLOT=3 TMIN=6 TMAX=8
+profile pass done
+ids done: profiles=12 Ms=6
+sechist done
+key pass done
+brute done work=3392 viol=0
+q=7 cone=993 maxg=2 work=3392 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+q=7 DFS start
+DFS done NPOS=993
+NSLOT=3 TMIN=6 TMAX=8
+profile pass done
+ids done: profiles=12 Ms=6
+degen: q=7 cone=993 work=3392 divViol=0 bruteViol=0 classes=2
+q=8 DFS start
+DFS done NPOS=5564
+NSLOT=5 TMIN=6 TMAX=10
+profile pass done
+ids done: profiles=10 Ms=5
+sechist done
+key pass done
+brute done work=10160 viol=0
+q=8 cone=5564 maxg=1 work=10160 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+q=8 DFS start
+DFS done NPOS=5564
+NSLOT=5 TMIN=6 TMAX=10
+profile pass done
+ids done: profiles=10 Ms=5
+degen: q=8 cone=5564 work=10160 divViol=0 bruteViol=0 classes=5
+q=9 DFS start
+DFS done NPOS=21353
+NSLOT=5 TMIN=6 TMAX=10
+profile pass done
+ids done: profiles=37 Ms=15
+sechist done
+key pass done
+brute done work=75680 viol=0
+q=9 cone=21353 maxg=3 work=75680 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+q=9 DFS start
+DFS done NPOS=21353
+NSLOT=5 TMIN=6 TMAX=10
+profile pass done
+ids done: profiles=37 Ms=15
+degen: q=9 cone=21353 work=75680 divViol=0 bruteViol=0 classes=9
+q=4 DFS start
+DFS done NPOS=16
+NSLOT=3 TMIN=4 TMAX=6
+profile pass done
+ids done: profiles=3 Ms=3
+sechist done
+key pass done
+brute done work=18 viol=0
+q=4 cone=16 maxg=1 work=18 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+q=8 DFS start
+DFS done NPOS=5564
+NSLOT=5 TMIN=6 TMAX=10
+profile pass done
+ids done: profiles=10 Ms=5
+sechist done
+key pass done
+brute done work=10160 viol=0
+q=8 cone=5564 maxg=1 work=10160 divViol=0 bruteViol=0 miss=0 sechistMismatch=0
+py q=4 cone=16 maxg=1 submask=18 parityViol=0 minMviol=0 sechistMis=0
+py q=5 cone=57 maxg=2 submask=92 parityViol=0 minMviol=7 sechistMis=0
+py q=7 cone=993 maxg=2 submask=3392 parityViol=0 minMviol=30 sechistMis=0
+py q=8 cone=5564 maxg=1 submask=10160 parityViol=0 minMviol=0 sechistMis=0
+py q=9 cone=21353 maxg=3 submask=75680 parityViol=0 minMviol=4365 sechistMis=0
+q=4 caps=1793 maximal={4: 120, 6: 48} all_even=True
+q=8 caps=9136801 maximal={6: 959616, 8: 20160, 10: 12544} all_even=True
+PASS V1a q=5 C output == published K1407 cq5 (all fields but impl)
+PASS V1b q=5 C degen output == published K1407 deg5
+PASS V1a q=7 C output == published K1407 cq7 (all fields but impl)
+PASS V1b q=7 C degen output == published K1407 deg7
+PASS V1a q=9 C output == published K1407 cq9 (all fields but impl)
+PASS V1b q=9 C degen output == published K1407 deg9
+PASS V2a q=4 pre-registered cone/key aux values
+PASS V2b q=4 pre-registered 12-key (classes,mixed,mixedpos)
+PASS V2c q=4 degenerate census exact (group tables)
+PASS V2a q=8 pre-registered cone/key aux values
+PASS V2b q=8 pre-registered 12-key (classes,mixed,mixedpos)
+PASS V2c q=8 degenerate census exact (group tables)
+PASS V3 q=4 py independent impl matches C on all fields
+PASS V3 q=5 py independent impl matches C on all fields
+PASS V3 q=7 py independent impl matches C on all fields
+PASS V3 q=8 py independent impl matches C on all fields
+PASS V3 q=9 py independent impl matches C on all fields
+PASS V4 q=4 F2-triangle cone invariance (stats + sorted multisets)
+PASS V4 q=8 F2-triangle cone invariance (stats + sorted multisets)
+PASS V5 q=4 C G(S)=k mod 2 for every k
+PASS V5 q=4 py G(S)=k mod 2 for every k
+PASS V5 q=4 py minM-parity violations == 0
+PASS V5 q=8 C G(S)=k mod 2 for every k
+PASS V5 q=8 py G(S)=k mod 2 for every k
+PASS V5 q=8 py minM-parity violations == 0
+PASS V5 odd-q contrast minM violations == {5: 7, 7: 30, 9: 4365}
+PASS V6a q=4 C fail-closed gates (brute/div/missing/parity/sechist)
+PASS V6b q=4 py fail-closed gates (parity/sechist)
+PASS V6a q=5 C fail-closed gates (brute/div/missing/parity/sechist)
+PASS V6b q=5 py fail-closed gates (parity/sechist)
+PASS V6a q=7 C fail-closed gates (brute/div/missing/parity/sechist)
+PASS V6b q=7 py fail-closed gates (parity/sechist)
+PASS V6a q=8 C fail-closed gates (brute/div/missing/parity/sechist)
+PASS V6b q=8 py fail-closed gates (parity/sechist)
+PASS V6a q=9 C fail-closed gates (brute/div/missing/parity/sechist)
+PASS V6b q=9 py fail-closed gates (parity/sechist)
+PASS V6c q=4 degen-mode brute/div gates
+PASS V6c q=5 degen-mode brute/div gates
+PASS V6c q=7 degen-mode brute/div gates
+PASS V6c q=8 degen-mode brute/div gates
+PASS V6c q=9 degen-mode brute/div gates
+PASS V7 q=4 degenerate (profile,nc) groups have a single k (zero k-collisions)
+PASS V7 q=8 degenerate (profile,nc) groups have a single k (zero k-collisions)
+PASS V8 q=4 all 12 keys pure
+PASS V8b q=4 zero mixed signatures
+PASS V8 q=8 all 12 keys pure
+PASS V8b q=8 zero mixed signatures
+PASS V9a AG(2,4) board-wide census
+PASS V9b AG(2,8) board-wide census + K1300 anchor
+
+VERIFY-PASS: all gates passed

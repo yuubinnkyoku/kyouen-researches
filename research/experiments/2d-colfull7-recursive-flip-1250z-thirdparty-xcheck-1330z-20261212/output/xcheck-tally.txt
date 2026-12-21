@@ -1,0 +1,8 @@
+# colfull7 recursive flip kit third-party xcheck tally (1330z session)
+# X1 transport: 87/87 sha256 pins match published MANIFEST (README ae13a834, colfull7 db80badd, battery.sh 3b81b90e, determinism_check 997b5252, ablib 04d82a10, twod_capacity3 86fc5e20, 81 outputs)
+# X2 battery rerun x2: determinism_check(rerun1,rerun2)=OK19 BAD0; vs published battery1: OK19 BAD0 (JSON fields, ms excluded); battery logs body-identical; 19/19 transcripts body-identical
+# X3 (7,12)@21 sym regression rerun: JSON field-identical to published o_7x12_sym.json (ms excluded), nodes=482487 = colfull6 published value; transcript body-identical (published file carries 2 UNDICI-EHPA env warning lines absent in this rerun)
+# X4 independent: SPD formula brute-force b=9,11,13 -> 160/400/840 exact; Lemma D core (all self-sym triples contain pair sum b-1, b=9,11,13,15); sym7<=sym, sym7==sym for even b; observed symPrunedDeep 160/400 == prediction
+# X5 witnesses: 6 SAT faces (3x7/3x9/3x11 sym+sym7) ablib both predicates 0 violations, colFull, inBoard
+# X6 regression values: 85/43/43, 48221/24111/24111, 218022/111396/109014 all match colfull5/colfull6 published
+XCHECK-COLFULL7 OK

@@ -1,0 +1,85 @@
+{
+ "all_ok": true,
+ "checks": [
+  {
+   "desc": "raw delta lines reproduce K1453 A' forms (par4 exact; par3+N/par3+INF/par2 proportional)",
+   "detail": "monomials delta4 [24, 24, 24], delta3N [6, 6, 6], delta2 [2, 2, 2]",
+   "id": "S1",
+   "ok": true
+  },
+  {
+   "desc": "par4+N pentagon Wp = delta4(a,b,c,u) x delta3N(a,b,c) lies on all five quadrant diagonal lines; consistent under alt pair",
+   "detail": "monomials [132, 132, 132], bidegrees [(6, 3), (5, 4), (5, 3)]",
+   "id": "S2",
+   "ok": true
+  },
+  {
+   "desc": "par4+INF pentagon Wi = delta4(a,b,c,u) x delta3I(a,b,c) concurrent; alt pair consistent",
+   "detail": "monomials [132, 132, 132], bidegrees [(4, 5), (3, 6), (3, 5)]",
+   "id": "S3",
+   "ok": true
+  },
+  {
+   "desc": "par3+INF+N pentagon Wn = delta2(a,b) x delta3N(a,b,c) concurrent; alt pair consistent",
+   "detail": "monomials [12, 12, 12], bidegrees [(4, 1), (3, 2), (3, 1)]",
+   "id": "S4",
+   "ok": true
+  },
+  {
+   "desc": "par5 pentagon U = delta4(a,b,c,u) x delta4(a,b,c,v) concurrent; alt pair consistent",
+   "detail": "monomials [588, 588, 588], bidegrees [(6, 5), (5, 6), (5, 5)]",
+   "id": "S5",
+   "ok": true
+  },
+  {
+   "desc": "D=2 collapse reproduces K1454 系H: Wp prop (sigma3,sigma2,sigma1), Wi prop N, Wn prop (sigma2',sigma1',1), U prop N",
+   "detail": "",
+   "id": "S6",
+   "ok": true
+  },
+  {
+   "desc": "all coordinates of Wp/Wi/Wn/U vanish under every substitution x_i:=x_j  =>  for every d the coordinate polynomials are divisible by Delta(a,b,c,u)/Delta(a,b,c)/Delta(a,b,c,u,v)",
+   "detail": "",
+   "id": "S7",
+   "ok": true
+  },
+  {
+   "desc": "deterministic fingerprint (monomial counts, bidegrees (D-part, const-part))",
+   "detail": "{\"U\": [588, 588, 588], \"Wi\": [132, 132, 132], \"Wn\": [12, 12, 12], \"Wp\": [132, 132, 132], \"bideg\": {\"U\": [[6, 5], [5, 6], [5, 5]], \"Wi\": [[4, 5], [3, 6], [3, 5]], \"Wn\": [[4, 1], [3, 2], [3, 1]], \"Wp\": [[6, 3], [5, 4], [5, 3]]}}",
+   "id": "S8",
+   "ok": true
+  },
+  {
+   "desc": "closed forms == conic-nucleus machinery, exhaustive q=8 (d=4 and d=6), all four types",
+   "detail": "{\"q8d4\": \"checked=252 nondef=0 bad=0\", \"q8d6\": \"checked=252 nondef=0 bad=0\"}",
+   "id": "N1",
+   "ok": true
+  },
+  {
+   "desc": "same, exhaustive q=16 d=8 (the K1459-erratum valid case)",
+   "detail": "{\"q16d8\": \"checked=8568 nondef=0 bad=0\", \"q8d4\": \"checked=252 nondef=0 bad=0\", \"q8d6\": \"checked=252 nondef=0 bad=0\"}",
+   "id": "N1b",
+   "ok": true
+  },
+  {
+   "desc": "closed forms == conic-nucleus machinery, fixed-LCG samples (q=32 d=2,4,6,8,16; q=64 d=2,32; q=128 d=2,4,6,8,16,32,64)",
+   "detail": "{\"q128d16\": \"checked=800 nondef=0 bad=0\", \"q128d2\": \"checked=800 nondef=0 bad=0\", \"q128d32\": \"checked=800 nondef=0 bad=0\", \"q128d4\": \"checked=800 nondef=0 bad=0\", \"q128d6\": \"checked=800 nondef=0 bad=0\", \"q128d64\": \"checked=800 nondef=0 bad=0\", \"q128d8\": \"checked=800 nondef=0 bad=0\", \"q32d16\": \"checked=1200 nondef=0 bad=0\", \"q32d2\": \"checked=1200 nondef=0 bad=0\", \"q32d4\": \"checked=1200 nondef=0 bad=0\", \"q32d6\": \"checked=1200 nondef=0 bad=0\", \"q32d8\": \"checked=1200 nondef=0 bad=0\", \"q64d2\": \"checked=1200 nondef=0 bad=0\", \"q64d32\": \"checked=1200 nondef=0 bad=0\"}",
+   "id": "N2",
+   "ok": true
+  },
+  {
+   "desc": "mirror corollary: tau(Wp^(d)(t1..t4)) == Wi^(d')(t1^d..t4^d), d'=2^h/d (all valid power-of-two d up to q=128)",
+   "detail": "{\"q128d16dprime8\": \"checked=150 bad=0\", \"q128d2dprime64\": \"checked=150 bad=0\", \"q128d32dprime4\": \"checked=150 bad=0\", \"q128d4dprime32\": \"checked=150 bad=0\", \"q128d64dprime2\": \"checked=150 bad=0\", \"q128d8dprime16\": \"checked=150 bad=0\", \"q32d16dprime2\": \"checked=200 bad=0\", \"q32d2dprime16\": \"checked=200 bad=0\", \"q32d4dprime8\": \"checked=200 bad=0\", \"q32d8dprime4\": \"checked=200 bad=0\", \"q64d2dprime32\": \"checked=200 bad=0\", \"q64d32dprime2\": \"checked=200 bad=0\"}",
+   "id": "N3",
+   "ok": true
+  },
+  {
+   "desc": "hexagon {P(t1..t5),N}: six pentagon points from closed forms {five Wp, U} equal machinery values; for d=2^(h-1) all six coincide at INF (conic X^2+YZ case) (exhaustive q=8 d=4,6; samples incl. regular d=2 regressions)",
+   "detail": "{\"q128d16\": \"checked=150 nondef=0 bad=0 conic_coincident_INF=0\", \"q128d2\": \"checked=150 nondef=0 bad=0 conic_coincident_INF=0\", \"q128d32\": \"checked=150 nondef=0 bad=0 conic_coincident_INF=0\", \"q128d4\": \"checked=150 nondef=0 bad=0 conic_coincident_INF=0\", \"q128d6\": \"checked=150 nondef=0 bad=0 conic_coincident_INF=0\", \"q128d64\": \"checked=150 nondef=0 bad=0 conic_coincident_INF=150\", \"q128d8\": \"checked=150 nondef=0 bad=0 conic_coincident_INF=0\", \"q16d2\": \"checked=300 nondef=0 bad=0 conic_coincident_INF=0\", \"q16d8\": \"checked=400 nondef=0 bad=0 conic_coincident_INF=400\", \"q32d16\": \"checked=200 nondef=0 bad=0 conic_coincident_INF=200\", \"q32d2\": \"checked=200 nondef=0 bad=0 conic_coincident_INF=0\", \"q32d4\": \"checked=200 nondef=0 bad=0 conic_coincident_INF=0\", \"q32d6\": \"checked=200 nondef=0 bad=0 conic_coincident_INF=0\", \"q32d8\": \"checked=200 nondef=0 bad=0 conic_coincident_INF=0\", \"q64d2\": \"checked=200 nondef=0 bad=0 conic_coincident_INF=0\", \"q64d32\": \"checked=200 nondef=0 bad=0 conic_coincident_INF=200\", \"q8d4\": \"checked=56 nondef=0 bad=0 conic_coincident_INF=56\", \"q8d6\": \"checked=56 nondef=0 bad=0 conic_coincident_INF=0\"}",
+   "id": "N4",
+   "ok": true
+  }
+ ],
+ "kit": "K1464 monomial pentagon maps",
+ "seed": 377095853
+}

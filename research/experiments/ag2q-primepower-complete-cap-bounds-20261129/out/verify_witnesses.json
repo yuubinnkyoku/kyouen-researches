@@ -1,0 +1,268 @@
+{
+ "q25_k12": {
+  "census_c": {
+   "dirs": 26,
+   "ext": 404,
+   "k": 12,
+   "lines": 650,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 66,
+   "tan": 180,
+   "unatt": 0
+  },
+  "ids": [
+   28,
+   106,
+   120,
+   160,
+   197,
+   271,
+   287,
+   386,
+   415,
+   478,
+   584,
+   623
+  ],
+  "params": {
+   "e": 2,
+   "k": 12,
+   "mod": "2,0,1",
+   "p": 5,
+   "q": 25
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 26,
+   "e": 2,
+   "ext": 404,
+   "k": 12,
+   "lines": 650,
+   "p": 5,
+   "q": 25,
+   "sec": 66,
+   "tan": 180
+  }
+ },
+ "q27_k12": {
+  "census_c": {
+   "dirs": 28,
+   "ext": 486,
+   "k": 12,
+   "lines": 756,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 66,
+   "tan": 204,
+   "unatt": 0
+  },
+  "ids": [
+   129,
+   187,
+   190,
+   227,
+   240,
+   282,
+   295,
+   309,
+   449,
+   463,
+   489,
+   615
+  ],
+  "params": {
+   "e": 3,
+   "k": 12,
+   "mod": "1,2,0,1",
+   "p": 3,
+   "q": 27
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 28,
+   "e": 3,
+   "ext": 486,
+   "k": 12,
+   "lines": 756,
+   "p": 3,
+   "q": 27,
+   "sec": 66,
+   "tan": 204
+  }
+ },
+ "q27_k13": {
+  "census_c": {
+   "dirs": 28,
+   "ext": 470,
+   "k": 13,
+   "lines": 756,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 78,
+   "tan": 208,
+   "unatt": 0
+  },
+  "ids": [
+   19,
+   121,
+   194,
+   225,
+   232,
+   274,
+   409,
+   424,
+   476,
+   496,
+   604,
+   681,
+   691
+  ],
+  "params": {
+   "e": 3,
+   "k": 13,
+   "mod": "1,2,0,1",
+   "p": 3,
+   "q": 27
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 28,
+   "e": 3,
+   "ext": 470,
+   "k": 13,
+   "lines": 756,
+   "p": 3,
+   "q": 27,
+   "sec": 78,
+   "tan": 208
+  }
+ },
+ "q32_k14": {
+  "census_c": {
+   "dirs": 33,
+   "ext": 685,
+   "k": 14,
+   "lines": 1056,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 91,
+   "tan": 280,
+   "unatt": 0
+  },
+  "ids": [
+   37,
+   40,
+   151,
+   271,
+   298,
+   329,
+   463,
+   491,
+   503,
+   544,
+   617,
+   706,
+   787,
+   930
+  ],
+  "params": {
+   "e": 5,
+   "k": 14,
+   "mod": "1,0,1,0,0,1",
+   "p": 2,
+   "q": 32
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 33,
+   "e": 5,
+   "ext": 685,
+   "k": 14,
+   "lines": 1056,
+   "p": 2,
+   "q": 32,
+   "sec": 91,
+   "tan": 280
+  }
+ },
+ "q32_k15": {
+  "census_c": {
+   "dirs": 33,
+   "ext": 666,
+   "k": 15,
+   "lines": 1056,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 105,
+   "tan": 285,
+   "unatt": 0
+  },
+  "ids": [
+   38,
+   48,
+   102,
+   132,
+   143,
+   205,
+   271,
+   323,
+   514,
+   587,
+   657,
+   691,
+   706,
+   846,
+   909
+  ],
+  "params": {
+   "e": 5,
+   "k": 15,
+   "mod": "1,0,1,0,0,1",
+   "p": 2,
+   "q": 32
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 33,
+   "e": 5,
+   "ext": 666,
+   "k": 15,
+   "lines": 1056,
+   "p": 2,
+   "q": 32,
+   "sec": 105,
+   "tan": 285
+  }
+ }
+}

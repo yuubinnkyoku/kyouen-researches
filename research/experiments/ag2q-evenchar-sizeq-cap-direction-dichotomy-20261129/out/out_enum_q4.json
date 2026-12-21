@@ -1,0 +1,108 @@
+{
+ "mode": "enum",
+ "q": 4,
+ "e": 2,
+ "field_poly": "0x7",
+ "nodes_incl_empty": 1793,
+ "total_caps": 1792,
+ "check_sum_per_k": 1792,
+ "complete_caps": 168,
+ "per_k": [
+  {
+   "k": 1,
+   "caps": 16,
+   "complete": 0
+  },
+  {
+   "k": 2,
+   "caps": 120,
+   "complete": 0
+  },
+  {
+   "k": 3,
+   "caps": 480,
+   "complete": 0
+  },
+  {
+   "k": 4,
+   "caps": 840,
+   "complete": 120
+  },
+  {
+   "k": 5,
+   "caps": 288,
+   "complete": 0
+  },
+  {
+   "k": 6,
+   "caps": 48,
+   "complete": 48
+  }
+ ],
+ "kq_u_hist": [
+  720,
+  0,
+  120,
+  0,
+  0,
+  0
+ ],
+ "kq_joint": [
+  [
+   720,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   120
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "u0_witnesses": [
+  {
+   "pts": [
+    0,
+    1,
+    4,
+    6
+   ],
+   "cap": true,
+   "complete": false,
+   "u": 0
+  }
+ ],
+ "u2_witnesses": [
+  {
+   "pts": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "cap": true,
+   "complete": true,
+   "u": 2
+  }
+ ],
+ "u2_witness_undetermined_dirs": [
+  3,
+  4
+ ],
+ "violation": "none",
+ "violation_witness": null
+}

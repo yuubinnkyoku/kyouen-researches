@@ -1,0 +1,375 @@
+{
+ "research/knowledge/items/K1472-constant-intersection-spectrum.md": {
+  "path": "research/knowledge/items/K1472-constant-intersection-spectrum.md",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "duplicated_30char_fragments": 4,
+    "examples": [
+     "** | {0,1,2,3} | 1, 6, 6, 1 | ",
+     "* | {0,1,2,3} | 1, 6, 6, 1 | |",
+     " | {0,1,2,3} | 1, 6, 6, 1 | | ",
+     "1, 120, 28,800, 28,800, 120, 1"
+    ]
+   },
+   {
+    "unterminated_notes": 12
+   }
+  ],
+  "dangling_or_unterminated": [
+   {
+    "field": "title",
+    "why": "does not end with terminal punctuation"
+   },
+   {
+    "field": "relation note -> K1471",
+    "why": "no terminal punctuation",
+    "text": "W(3,3) の t=2（432 個のヘミシステム）は CIS の非自明な要素"
+   },
+   {
+    "field": "relation note -> K1365",
+    "why": "no terminal punctuation",
+    "text": "t = k−1 の定値交差はブロッキング集合の言語でも書ける"
+   },
+   {
+    "field": "relation note -> K1466",
+    "why": "no terminal punctuation",
+    "text": "一様盤のブロッキング数表と同じ「天井」の枠組み"
+   },
+   {
+    "field": "artifact note -> research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+    "why": "no terminal punctuation",
+    "text": "・2x2x2 cube・AG(3,2)・AG(4,2) の CIS と rank"
+   },
+   {
+    "field": "artifact note -> research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+    "why": "no terminal punctuation",
+    "text": "各盤の t ごとの解数とスペクトル"
+   },
+   {
+    "field": "artifact note -> research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+    "why": "no terminal punctuation",
+    "text": "接続行列の有理階数と doily・W(3,3)・rook 盤のスペクトル"
+   },
+   {
+    "field": "artifact note -> research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+    "why": "no terminal punctuation",
+    "text": "階数・余階数・スペクトル・解数の表"
+   },
+   {
+    "field": "artifact note -> research/experiments/w35-2ovoid-20261201/independent_w34/result.json",
+    "why": "no terminal punctuation",
+    "text": " 28,800, 28,800, 120, 1）と rank 51・余階数 34"
+   },
+   {
+    "field": "artifact note -> research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+    "why": "no terminal punctuation",
+    "text": "全 400 直線ちょうど 4 点）の構成と検証、rank 225・余階数 175"
+   },
+   {
+    "field": "artifact note -> research/experiments/cis-constant-intersection-20261201/independent_w24/result.json",
+    "why": "no terminal punctuation",
+    "text": "24 の rank 24（フルランク）と、モーメントによる t=1..7 の排除"
+   },
+   {
+    "field": "artifact note -> research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+    "why": "no terminal punctuation",
+    "text": "W_12（S(5,6,12)）・AG(3,2)・AG(4,2) の自明スペクトル"
+   }
+  ],
+  "fields": {
+   "id": "K1472",
+   "kind": "proposition",
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "statistics",
+    "maximum-safe",
+    "certificates"
+   ],
+   "n_relations": 4,
+   "n_artifacts": 13,
+   "has_scope": true,
+   "has_evidence": true
+  },
+  "artifact_paths": [
+   "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md",
+   "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+   "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+   "research/experiments/cis-constant-intersection-20261201/scripts/cis_small_boards.py",
+   "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+   "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+   "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+   "research/experiments/w35-2ovoid-20261201/independent_w34/result.json",
+   "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+   "research/experiments/cis-constant-intersection-20261201/independent_theory/THEORY.md",
+   "research/experiments/cis-constant-intersection-20261201/independent_w24/result.json",
+   "research/experiments/cis-constant-intersection-20261201/independent_w2223/result.json",
+   "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json"
+  ],
+  "relation_targets": [
+   "K1470",
+   "K1471",
+   "K1365",
+   "K1466"
+  ]
+ },
+ "research/knowledge/items/K1473-w35-two-ovoid.md": {
+  "path": "research/knowledge/items/K1473-w35-two-ovoid.md",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "duplicated_30char_fragments": 11,
+    "examples": [
+     "2-ovoid は少なくとも 2 個の `Sp(4,5)` ",
+     "-ovoid は少なくとも 2 個の `Sp(4,5)` 軌",
+     "ovoid は少なくとも 2 個の `Sp(4,5)` 軌道",
+     "} | 390,000 | 1,170,000 | | {0",
+     " | 390,000 | 1,170,000 | | {0:"
+    ]
+   },
+   {
+    "unterminated_notes": 7
+   }
+  ],
+  "dangling_or_unterminated": [
+   {
+    "field": "title",
+    "why": "does not end with terminal punctuation"
+   },
+   {
+    "field": "relation note -> K1472",
+    "why": "no terminal punctuation",
+    "text": "定値交差スペクトル CIS の定義と 2-設計の障害定理"
+   },
+   {
+    "field": "relation note -> K1471",
+    "why": "no terminal punctuation",
+    "text": "自明な m 値（432 個が単一軌道）で、奇 q の偶数 m の存在と対比される"
+   },
+   {
+    "field": "artifact note -> research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md",
+    "why": "no terminal punctuation",
+    "text": "5.1・系 5.2（奇 q の 2-ovoid）と CCE-M 2008 の整理"
+   },
+   {
+    "field": "artifact note -> research/experiments/w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json",
+    "why": "no terminal punctuation",
+    "text": "面、12 が 104 面）と内部共線次数 6・誘導グラフ 52 頂点 156 辺"
+   },
+   {
+    "field": "artifact note -> research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+    "why": "no terminal punctuation",
+    "text": "余階数 65 = 固有値 −6 の重複度、t=1 が空、t=2,3,4 に解あり"
+   },
+   {
+    "field": "artifact note -> research/experiments/w33-hemisystem-20261201/independent_q5/result.json",
+    "why": "no terminal punctuation",
+    "text": " 点の 3-ovoid（各直線ちょうど 3 点）を MILP で構成した独立実装"
+   }
+  ],
+  "fields": {
+   "id": "K1473",
+   "kind": "computation",
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "certificates",
+    "statistics"
+   ],
+   "n_relations": 4,
+   "n_artifacts": 7,
+   "has_scope": true,
+   "has_evidence": true
+  },
+  "artifact_paths": [
+   "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+   "research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md",
+   "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json",
+   "research/experiments/w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json",
+   "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+   "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+   "research/experiments/w33-hemisystem-20261201/independent_q5/result.json"
+  ],
+  "relation_targets": [
+   "K1476",
+   "K1472",
+   "K1471",
+   "K1470"
+  ]
+ },
+ "research/knowledge/items/K1474-w37-three-ovoid-search.md": {
+  "path": "research/knowledge/items/K1474-w37-three-ovoid-search.md",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "unterminated_notes": 6
+   }
+  ],
+  "dangling_or_unterminated": [
+   {
+    "field": "title",
+    "why": "does not end with terminal punctuation"
+   },
+   {
+    "field": "relation note -> K1472",
+    "why": "no terminal punctuation",
+    "text": "CIS の枠組み（m-ovoid の存在問題）と rank/余階数の公式"
+   },
+   {
+    "field": "relation note -> K1473",
+    "why": "no terminal punctuation",
+    "text": "で作った W(3,5) の 2-ovoid と W(3,7) の 2-ovoid"
+   },
+   {
+    "field": "artifact note -> research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json",
+    "why": "no terminal punctuation",
+    "text": "ド・768M ステップ、F=0 なし、最良 F=80）と m=5/m=4 の対照"
+   },
+   {
+    "field": "artifact note -> research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json",
+    "why": "no terminal punctuation",
+    "text": "ードの m=3 探索（全 F=32）、近接解 282 個の構造、スペクトル恒等式"
+   },
+   {
+    "field": "artifact note -> research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/SUMMARY.md",
+    "why": "no terminal punctuation",
+    "text": "手法・近接解の分類・副次の完全 DFS の結果"
+   }
+  ],
+  "fields": {
+   "id": "K1474",
+   "kind": "computation",
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "search-methods",
+    "statistics",
+    "certificates"
+   ],
+   "n_relations": 3,
+   "n_artifacts": 5,
+   "has_scope": true,
+   "has_evidence": true
+  },
+  "artifact_paths": [
+   "research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json",
+   "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json",
+   "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/search.c",
+   "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/SUMMARY.md",
+   "research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json"
+  ],
+  "relation_targets": [
+   "K1472",
+   "K1473",
+   "K1470"
+  ]
+ },
+ "research/knowledge/items/K1475-moment-sieve-negative.md": {
+  "path": "research/knowledge/items/K1475-moment-sieve-negative.md",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "unterminated_notes": 5
+   }
+  ],
+  "dangling_or_unterminated": [
+   {
+    "field": "title",
+    "why": "does not end with terminal punctuation"
+   },
+   {
+    "field": "relation note -> K1474",
+    "why": "no terminal punctuation",
+    "text": "W(3,7) の 3-ovoid 探索の失敗。その説明にモーメントは使えない"
+   },
+   {
+    "field": "relation note -> K1472",
+    "why": "no terminal punctuation",
+    "text": "m-ovoid の存在問題（CIS）と 2-設計の障害定理"
+   },
+   {
+    "field": "relation note -> K1473",
+    "why": "no terminal punctuation",
+    "text": "W(3,5) の 2-ovoid の平面交差が 2 値 {7,12} であること"
+   },
+   {
+    "field": "artifact note -> research/experiments/m-ovoid-moment-sieve-20261201/scripts/moment_sieve.py",
+    "why": "no terminal punctuation",
+    "text": " と全 m について j=1..4 のモーメント恒等式と上下界を厳密有理数で検査"
+   }
+  ],
+  "fields": {
+   "id": "K1475",
+   "kind": "computation",
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "statistics",
+    "search-methods"
+   ],
+   "n_relations": 3,
+   "n_artifacts": 2,
+   "has_scope": true,
+   "has_evidence": true
+  },
+  "artifact_paths": [
+   "research/experiments/m-ovoid-moment-sieve-20261201/scripts/moment_sieve.py",
+   "research/experiments/m-ovoid-moment-sieve-20261201/output/moment_sieve.json"
+  ],
+  "relation_targets": [
+   "K1474",
+   "K1472",
+   "K1473"
+  ]
+ },
+ "research/knowledge/items/K1476-w35-complete-movoid-census.md": {
+  "path": "research/knowledge/items/K1476-w35-complete-movoid-census.md",
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "unterminated_notes": 2
+   }
+  ],
+  "dangling_or_unterminated": [
+   {
+    "field": "relation note -> K1473",
+    "why": "no terminal punctuation",
+    "text": "m=2 の全数 4,950,000 と軌道・クラス"
+   },
+   {
+    "field": "artifact note -> research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+    "why": "no terminal punctuation",
+    "text": " 605,800,000（1 点を通る 302,900,000）と不変量サンプル"
+   }
+  ],
+  "fields": {
+   "id": "K1476",
+   "kind": "computation",
+   "status": "computed",
+   "topics": [
+    "geometry",
+    "statistics",
+    "certificates"
+   ],
+   "n_relations": 3,
+   "n_artifacts": 2,
+   "has_scope": true,
+   "has_evidence": true
+  },
+  "artifact_paths": [
+   "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+   "research/experiments/w35-2ovoid-class-20261201/independent_count/result.json"
+  ],
+  "relation_targets": [
+   "K1473",
+   "K1475",
+   "K1472"
+  ]
+ }
+}

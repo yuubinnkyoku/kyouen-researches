@@ -1,0 +1,90 @@
+=== n11 122nd host kit 2 audit log (audit-only) ===
+Date: 2026-12-05. Host: 122nd long-term-lane execution, second kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only.
+
+--- Section A: scope and method ---
+Second-host verification of the 117th kit 7 (commit 6ea5319d, the
+117th host's session-closeout chain audit of its six published
+second-host-verification kits, window [1268917e, a6ecd56e]),
+deferred since the 118th host because the 117th script costs
+~8 min per run on this profile and needs a ~119-path mirror. All
+159 pins were fetched byte-exact via get_file_contents and pinned
+by git blob sha1 before any check ran. All data is embedded in
+the kit script; no network is used at run time.
+
+--- Section B: mirror construction provenance ---
+The 159-file mirror was built by a recursive pin-closure
+extractor: the 117th script's 23 direct pins, then each pinned
+.py script's own pin tables, recursively, down through the
+116th/115th/114th/113rd/112th verification chains to the
+102nd-host input kits (142 closure paths), plus the 12 unpinned
+kit files (README + session log per kit) that the line-sum layer
+reads, plus the 117th kit 7's five published files. Two gaps were
+found and closed: (a) the 115th script embeds pin references via
+variables (SCR114-style concatenations) that a literal-only
+extractor misses -- the first re-execution attempt failed with
+FAILURES: 5 (kits 1/3/4/5) until the variable-resolving extractor
+completed the closure; (b) the 12 unpinned kit files surfaced as a
+FileNotFoundError and were fetched and pinned. All 159 pins
+verified git-blob-sha1-exact before kit generation. The full pin
+list is published in the kit script.
+
+--- Section C: 117th kit 7 standalone re-executions on this host ---
+Two standalone detached runs of the 117th kit 7 script from the
+repo root: both exit 0 with FAILURES: 0 and are byte-identical to
+the 117th kit 7's published output (md5
+d3d587329ef25ceec875ad8e84a18952, 59 lines), at ~8 min wall each
+(detached with setsid, polled under the 3-minute idle-gap limit).
+Together with the 117th host's original two runs this gives four
+byte-identical executions across two hosts before the kit's own
+runs.
+
+--- Section D: kit runs ---
+The kit script was run twice detached on this host: both runs exit
+0 with FAILURES: 0 and are byte-identical (md5
+95c182e1b3d06416cab8f33613312fb0, 34 lines), at ~8 min wall each,
+dominated by the single embedded re-execution of the 117th kit 7
+script. The embedded re-execution is single by design; the x2
+determinism evidence is Section C plus the 117th host's original
+two runs plus these two kit runs.
+
+--- Section E: incidents (disclosed) ---
+- Workspace reset mid-session (third documented occurrence): a
+  compute-heavy one-shot closure extractor hit the sandbox 120 s
+  default bash timeout and the reset wiped the workspace. The
+  122nd host kit 1 was already published and its Knowledge entry
+  saved, so no published evidence was lost; the mirror was
+  rebuilt from scratch. Root cause found afterwards: the
+  extractor's variable-resolution loop was unbounded and a
+  self-referential assignment chain made it spin forever. Lessons:
+  compute-heavy one-shot python also needs an explicit
+  timeout_seconds, and variable-resolution passes must be capped
+  (8 passes suffice for these scripts' 3-deep chains).
+- First re-execution attempt FAILURES: 5 (kits 1/3/4/5 not
+  byte-identical): the mirror lacked the 114th kit chain because
+  the 115th script's pin table references it via variables;
+  fixed by the variable-resolving extractor, after which both
+  standalone runs and both kit runs came back clean.
+
+--- Provenance ---
+The 117th kit 7's five published files recount exactly (script
+md5 ad6dfdcb27ca5fcac0785007a0b4f2d9 / 563 lines, output md5
+d3d587329ef25ceec875ad8e84a18952 / 59 lines); the six 117th
+kits' embedded tables recount exactly (SCR_MD5, OUT_MD5,
+OUT_LINES 39/39/38/47/50/40, additions 937/935/926/762/814/1101).
+
+FAILURES: 0 across all layers. Two consecutive kit runs
+byte-identical (deterministic; ~8 min per run; all data embedded,
+no network at run time).
+
+Script: session-closeout-chain-audit-second-host-verification-one-hundred-twenty-second-host.py / md5 19e33b2ef057680d8d0fe37e7c78519b / Output: second-host-verification.txt (34 lines) / md5 95c182e1b3d06416cab8f33613312fb0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits session-chain
+integrity only; no measurement was made.

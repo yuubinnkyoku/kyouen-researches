@@ -1,0 +1,95 @@
+q=8 NH=73 image order=32256 reduced gens=6 membership=ALL IN
+4-sets total=1088430 (C(73,4) expected 1088430)
+orbits=70
+all sizes divide image order: true
+sum of orbit sizes=1088430 match=true
+sieve keys=63 (complete iff == orbits)
+purity=true (all sets in each orbit share the sieve key)
+q=8 NH=73 |image|=32256 gens=6 membership=ALL
+total 4-sets=1088430 orbits=70 stabOK=true sumOK=true
+sieve keys=63 orbits=70 allKeysSingleOrbit=false
+
+orbit | size | stab | key | rep(pts as d:h / p0)
+0 | 126 | 256 | p0|part4|F5a2,F5a2,F5a2,F5a2 | 0:0 0:1 0:2 0:3
+1 | 504 | 64 | p0|part4|F5a2,F5a2,F5a2,F5a2 | 0:0 0:1 0:2 0:4
+2 | 32256 | 1 | p0|part31|F2x,F2x,F2x,F5a2 | 0:0 0:1 0:2 1:0
+3 | 4032 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:1 1:0 1:1
+4 | 4032 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:2 1:0 1:1
+5 | 4032 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:1 0:2 1:0 1:1
+6 | 4032 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:4 1:0 1:1
+7 | 4032 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:1 0:4 1:0 1:1
+8 | 4032 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:2 0:4 1:0 1:1
+9 | 4032 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:3 0:4 1:0 1:1
+10 | 16128 | 2 | p0|part211|F1c4,F2x,F2x,F6x | 0:0 0:1 1:0 2:0
+11 | 16128 | 2 | p0|part211|F1c6,F2x,F2x,F6x | 0:0 0:2 1:0 2:0
+12 | 16128 | 2 | p0|part211|F1c4,F1c6,F2x,F2x|chiTT_P | 0:1 0:2 1:0 2:0
+13 | 16128 | 2 | p0|part211|F1c2,F2x,F2x,F6x | 0:0 0:3 1:0 2:0
+14 | 16128 | 2 | p0|part211|F1c2,F1c4,F2x,F2x|chiTT_P | 0:1 0:3 1:0 2:0
+15 | 16128 | 2 | p0|part211|F1c2,F1c6,F2x,F2x|chiTT_P | 0:2 0:3 1:0 2:0
+16 | 16128 | 2 | p0|part211|F1c5,F2x,F2x,F6x | 0:0 0:4 1:0 2:0
+17 | 16128 | 2 | p0|part211|F1c4,F1c5,F2x,F2x|chiTT_P | 0:1 0:4 1:0 2:0
+18 | 16128 | 2 | p0|part211|F1c5,F1c6,F2x,F2x|chiTT_P | 0:2 0:4 1:0 2:0
+19 | 16128 | 2 | p0|part211|F1c2,F1c5,F2x,F2x|chiTT_P | 0:3 0:4 1:0 2:0
+20 | 16128 | 2 | p0|part211|F1c1,F2x,F2x,F6x | 0:0 0:5 1:0 2:0
+21 | 16128 | 2 | p0|part211|F1c1,F1c4,F2x,F2x|chiTT_P | 0:1 0:5 1:0 2:0
+22 | 16128 | 2 | p0|part211|F1c1,F1c6,F2x,F2x|chiTT_P | 0:2 0:5 1:0 2:0
+23 | 16128 | 2 | p0|part211|F1c1,F1c2,F2x,F2x|chiTT_P | 0:3 0:5 1:0 2:0
+24 | 16128 | 2 | p0|part211|F1c1,F1c5,F2x,F2x|chiTT_P | 0:4 0:5 1:0 2:0
+25 | 16128 | 2 | p0|part211|F1c3,F2x,F2x,F6x | 0:0 0:6 1:0 2:0
+26 | 16128 | 2 | p0|part211|F1c3,F1c4,F2x,F2x|chiTT_P | 0:1 0:6 1:0 2:0
+27 | 16128 | 2 | p0|part211|F1c3,F1c6,F2x,F2x|chiTT_P | 0:2 0:6 1:0 2:0
+28 | 16128 | 2 | p0|part211|F1c2,F1c3,F2x,F2x|chiTT_P | 0:3 0:6 1:0 2:0
+29 | 16128 | 2 | p0|part211|F1c3,F1c5,F2x,F2x|chiTT_P | 0:4 0:6 1:0 2:0
+30 | 16128 | 2 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_P | 0:5 0:6 1:0 2:0
+31 | 16128 | 2 | p0|part211|F1c7,F2x,F2x,F6x | 0:0 0:7 1:0 2:0
+32 | 16128 | 2 | p0|part211|F1c4,F1c7,F2x,F2x|chiTT_P | 0:1 0:7 1:0 2:0
+33 | 16128 | 2 | p0|part211|F1c6,F1c7,F2x,F2x|chiTT_P | 0:2 0:7 1:0 2:0
+34 | 16128 | 2 | p0|part211|F1c2,F1c7,F2x,F2x|chiTT_P | 0:3 0:7 1:0 2:0
+35 | 16128 | 2 | p0|part211|F1c5,F1c7,F2x,F2x|chiTT_P | 0:4 0:7 1:0 2:0
+36 | 16128 | 2 | p0|part211|F1c1,F1c7,F2x,F2x|chiTT_P | 0:5 0:7 1:0 2:0
+37 | 16128 | 2 | p0|part211|F1c3,F1c7,F2x,F2x|chiTT_P | 0:6 0:7 1:0 2:0
+38 | 8064 | 4 | p0|part1111|F6x,F6x,F6x,F6x | 0:0 1:0 2:0 3:0
+39 | 32256 | 1 | p0|part1111|F1c3,F1c4,F1c7,F6x | 0:1 1:0 2:0 3:0
+40 | 32256 | 1 | p0|part1111|F1c1,F1c6,F1c7,F6x | 0:2 1:0 2:0 3:0
+41 | 32256 | 1 | p0|part1111|F1c2,F1c4,F1c6,F6x | 0:3 1:0 2:0 3:0
+42 | 32256 | 1 | p0|part1111|F1c1,F1c4,F1c5,F6x | 0:4 1:0 2:0 3:0
+43 | 32256 | 1 | p0|part1111|F1c1,F1c2,F1c3,F6x | 0:5 1:0 2:0 3:0
+44 | 32256 | 1 | p0|part1111|F1c3,F1c5,F1c6,F6x | 0:6 1:0 2:0 3:0
+45 | 32256 | 1 | p0|part1111|F1c2,F1c5,F1c7,F6x | 0:7 1:0 2:0 3:0
+46 | 8064 | 4 | p0|part1111|F1c3,F1c3,F1c3,F1c3 | 0:1 1:1 2:0 3:0
+47 | 32256 | 1 | p0|part1111|F1c1,F1c3,F1c5,F1c7 | 0:2 1:1 2:0 3:0
+48 | 32256 | 1 | p0|part1111|F1c2,F1c3,F1c4,F1c5 | 0:3 1:1 2:0 3:0
+49 | 32256 | 1 | p0|part1111|F1c2,F1c3,F1c6,F1c7 | 0:5 1:1 2:0 3:0
+50 | 32256 | 1 | p0|part1111|F1c1,F1c3,F1c4,F1c6 | 0:6 1:1 2:0 3:0
+51 | 8064 | 4 | p0|part1111|F1c7,F1c7,F1c7,F1c7 | 0:2 1:2 2:0 3:0
+52 | 32256 | 1 | p0|part1111|F1c1,F1c2,F1c4,F1c7 | 0:4 1:2 2:0 3:0
+53 | 32256 | 1 | p0|part1111|F1c4,F1c5,F1c6,F1c7 | 0:7 1:2 2:0 3:0
+54 | 8064 | 4 | p0|part1111|F1c4,F1c4,F1c4,F1c4 | 0:3 1:3 2:0 3:0
+55 | 8064 | 4 | p0|part1111|F1c1,F1c1,F1c1,F1c1 | 0:4 1:4 2:0 3:0
+56 | 32256 | 1 | p0|part1111|F1c1,F1c2,F1c5,F1c6 | 0:5 1:4 2:0 3:0
+57 | 8064 | 4 | p0|part1111|F1c2,F1c2,F1c2,F1c2 | 0:5 1:5 2:0 3:0
+58 | 8064 | 4 | p0|part1111|F1c6,F1c6,F1c6,F1c6 | 0:6 1:6 2:0 3:0
+59 | 8064 | 4 | p0|part1111|F1c5,F1c5,F1c5,F1c5 | 0:7 1:7 2:0 3:0
+60 | 504 | 64 | p1|part3|F4x,F4x,F4x,F5a2 | 0:0 0:1 0:2 p0
+61 | 16128 | 2 | p1|part21|F2x,F3x,F3x,F4x | 0:0 0:1 1:0 p0
+62 | 5376 | 6 | p1|part111|F3x,F3x,F3x,F6x | 0:0 1:0 2:0 p0
+63 | 5376 | 6 | p1|part111|F1c4,F3x,F3x,F3x | 0:1 1:0 2:0 p0
+64 | 5376 | 6 | p1|part111|F1c6,F3x,F3x,F3x | 0:2 1:0 2:0 p0
+65 | 5376 | 6 | p1|part111|F1c2,F3x,F3x,F3x | 0:3 1:0 2:0 p0
+66 | 5376 | 6 | p1|part111|F1c5,F3x,F3x,F3x | 0:4 1:0 2:0 p0
+67 | 5376 | 6 | p1|part111|F1c1,F3x,F3x,F3x | 0:5 1:0 2:0 p0
+68 | 5376 | 6 | p1|part111|F1c3,F3x,F3x,F3x | 0:6 1:0 2:0 p0
+69 | 5376 | 6 | p1|part111|F1c7,F3x,F3x,F3x | 0:7 1:0 2:0 p0
+
+=== key groups with >1 orbit (candidate splits) ===
+KEY p0|part4|F5a2,F5a2,F5a2,F5a2 orbits=2 sizes=126,504
+  id=0 size=126 stab=256 rep=0:0 0:1 0:2 0:3 heights={"0":[0,1,2,3]}
+  id=1 size=504 stab=64 rep=0:0 0:1 0:2 0:4 heights={"0":[0,1,2,4]}
+KEY p0|part22|F2x,F2x,F2x,F2x orbits=7 sizes=4032,4032,4032,4032,4032,4032,4032
+  id=3 size=4032 stab=8 rep=0:0 0:1 1:0 1:1 heights={"0":[0,1],"1":[0,1]}
+  id=4 size=4032 stab=8 rep=0:0 0:2 1:0 1:1 heights={"0":[0,2],"1":[0,1]}
+  id=5 size=4032 stab=8 rep=0:1 0:2 1:0 1:1 heights={"0":[1,2],"1":[0,1]}
+  id=6 size=4032 stab=8 rep=0:0 0:4 1:0 1:1 heights={"0":[0,4],"1":[0,1]}
+  id=7 size=4032 stab=8 rep=0:1 0:4 1:0 1:1 heights={"0":[1,4],"1":[0,1]}
+  id=8 size=4032 stab=8 rep=0:2 0:4 1:0 1:1 heights={"0":[2,4],"1":[0,1]}
+  id=9 size=4032 stab=8 rep=0:3 0:4 1:0 1:1 heights={"0":[3,4],"1":[0,1]}

@@ -1,0 +1,548 @@
+{
+ "small_boards": {
+  "PG(2,2)": {
+   "v": 7,
+   "b": 7,
+   "k": 3,
+   "r_min": 3,
+   "r_max": 3,
+   "r": 3,
+   "pairs": {
+    "pairs": 21,
+    "min": 1,
+    "max": 1,
+    "constant": true,
+    "lambda": 1,
+    "pairs_total": 21
+   },
+   "rank_q": 7,
+   "corank": 0,
+   "rank_mod_1000003": 7,
+   "rank_gf2": 4,
+   "cis_counts": {
+    "0": 1,
+    "3": 1
+   },
+   "cis": [
+    0,
+    3
+   ],
+   "size_check": {
+    "0": {
+     "t_times_b": 0,
+     "r": 3,
+     "integral": true,
+     "size": 0
+    },
+    "3": {
+     "t_times_b": 21,
+     "r": 3,
+     "integral": true,
+     "size": 7
+    }
+   }
+  },
+  "PG(2,3)": {
+   "v": 13,
+   "b": 13,
+   "k": 4,
+   "r_min": 4,
+   "r_max": 4,
+   "r": 4,
+   "pairs": {
+    "pairs": 78,
+    "min": 1,
+    "max": 1,
+    "constant": true,
+    "lambda": 1,
+    "pairs_total": 78
+   },
+   "rank_q": 13,
+   "corank": 0,
+   "rank_mod_1000003": 13,
+   "rank_gf2": 12,
+   "cis_counts": {
+    "0": 1,
+    "4": 1
+   },
+   "cis": [
+    0,
+    4
+   ],
+   "size_check": {
+    "0": {
+     "t_times_b": 0,
+     "r": 4,
+     "integral": true,
+     "size": 0
+    },
+    "4": {
+     "t_times_b": 52,
+     "r": 4,
+     "integral": true,
+     "size": 13
+    }
+   }
+  },
+  "AG(2,2)": {
+   "v": 4,
+   "b": 6,
+   "k": 2,
+   "r_min": 3,
+   "r_max": 3,
+   "r": 3,
+   "pairs": {
+    "pairs": 6,
+    "min": 1,
+    "max": 1,
+    "constant": true,
+    "lambda": 1,
+    "pairs_total": 6
+   },
+   "rank_q": 4,
+   "corank": 0,
+   "rank_mod_1000003": 4,
+   "rank_gf2": 3,
+   "cis_counts": {
+    "0": 1,
+    "2": 1
+   },
+   "cis": [
+    0,
+    2
+   ],
+   "size_check": {
+    "0": {
+     "t_times_b": 0,
+     "r": 3,
+     "integral": true,
+     "size": 0
+    },
+    "2": {
+     "t_times_b": 12,
+     "r": 3,
+     "integral": true,
+     "size": 4
+    }
+   }
+  },
+  "AG(2,3)": {
+   "v": 9,
+   "b": 12,
+   "k": 3,
+   "r_min": 4,
+   "r_max": 4,
+   "r": 4,
+   "pairs": {
+    "pairs": 36,
+    "min": 1,
+    "max": 1,
+    "constant": true,
+    "lambda": 1,
+    "pairs_total": 36
+   },
+   "rank_q": 9,
+   "corank": 0,
+   "rank_mod_1000003": 9,
+   "rank_gf2": 9,
+   "cis_counts": {
+    "0": 1,
+    "3": 1
+   },
+   "cis": [
+    0,
+    3
+   ],
+   "size_check": {
+    "0": {
+     "t_times_b": 0,
+     "r": 4,
+     "integral": true,
+     "size": 0
+    },
+    "3": {
+     "t_times_b": 36,
+     "r": 4,
+     "integral": true,
+     "size": 9
+    }
+   }
+  },
+  "3x3 rook": {
+   "v": 9,
+   "b": 6,
+   "k": 3,
+   "r_min": 2,
+   "r_max": 2,
+   "r": 2,
+   "pairs": {
+    "pairs": 36,
+    "min": 0,
+    "max": 1,
+    "constant": false,
+    "lambda": null,
+    "pairs_total": 36
+   },
+   "rank_q": 5,
+   "corank": 4,
+   "rank_mod_1000003": 5,
+   "rank_gf2": 5,
+   "cis_counts": {
+    "0": 1,
+    "1": 6,
+    "2": 6,
+    "3": 1
+   },
+   "cis": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "size_check": {
+    "0": {
+     "t_times_b": 0,
+     "r": 2,
+     "integral": true,
+     "size": 0
+    },
+    "1": {
+     "t_times_b": 6,
+     "r": 2,
+     "integral": true,
+     "size": 3
+    },
+    "2": {
+     "t_times_b": 12,
+     "r": 2,
+     "integral": true,
+     "size": 6
+    },
+    "3": {
+     "t_times_b": 18,
+     "r": 2,
+     "integral": true,
+     "size": 9
+    }
+   }
+  },
+  "2x2x2 cube": {
+   "v": 8,
+   "b": 12,
+   "k": 4,
+   "r_min": 6,
+   "r_max": 6,
+   "r": 6,
+   "pairs": {
+    "pairs": 28,
+    "min": 2,
+    "max": 3,
+    "constant": false,
+    "lambda": null,
+    "pairs_total": 28
+   },
+   "rank_q": 7,
+   "corank": 1,
+   "rank_mod_1000003": 7,
+   "rank_gf2": 4,
+   "cis_counts": {
+    "0": 1,
+    "2": 2,
+    "4": 1
+   },
+   "cis": [
+    0,
+    2,
+    4
+   ],
+   "size_check": {
+    "0": {
+     "t_times_b": 0,
+     "r": 6,
+     "integral": true,
+     "size": 0
+    },
+    "2": {
+     "t_times_b": 24,
+     "r": 6,
+     "integral": true,
+     "size": 4
+    },
+    "4": {
+     "t_times_b": 48,
+     "r": 6,
+     "integral": true,
+     "size": 8
+    }
+   }
+  },
+  "AG(3,2) 14 planes": {
+   "v": 8,
+   "b": 14,
+   "k": 4,
+   "r_min": 7,
+   "r_max": 7,
+   "r": 7,
+   "pairs": {
+    "pairs": 28,
+    "min": 3,
+    "max": 3,
+    "constant": true,
+    "lambda": 3,
+    "pairs_total": 28
+   },
+   "rank_q": 8,
+   "corank": 0,
+   "rank_mod_1000003": 8,
+   "rank_gf2": 4,
+   "cis_counts": {
+    "0": 1,
+    "4": 1
+   },
+   "cis": [
+    0,
+    4
+   ],
+   "size_check": {
+    "0": {
+     "t_times_b": 0,
+     "r": 7,
+     "integral": true,
+     "size": 0
+    },
+    "4": {
+     "t_times_b": 56,
+     "r": 7,
+     "integral": true,
+     "size": 8
+    }
+   }
+  },
+  "doily": {
+   "v": 15,
+   "b": 15,
+   "k": 3,
+   "r_min": 3,
+   "r_max": 3,
+   "r": 3,
+   "pairs": {
+    "pairs": 105,
+    "min": 0,
+    "max": 1,
+    "constant": false,
+    "lambda": null,
+    "pairs_total": 105
+   },
+   "rank_q": 10,
+   "corank": 5,
+   "rank_mod_1000003": 10,
+   "rank_gf2": 10,
+   "cis_counts": {
+    "0": 1,
+    "1": 6,
+    "2": 6,
+    "3": 1
+   },
+   "cis": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "size_check": {
+    "0": {
+     "t_times_b": 0,
+     "r": 3,
+     "integral": true,
+     "size": 0
+    },
+    "1": {
+     "t_times_b": 15,
+     "r": 3,
+     "integral": true,
+     "size": 5
+    },
+    "2": {
+     "t_times_b": 30,
+     "r": 3,
+     "integral": true,
+     "size": 10
+    },
+    "3": {
+     "t_times_b": 45,
+     "r": 3,
+     "integral": true,
+     "size": 15
+    }
+   }
+  }
+ },
+ "cube_vs_ag32": {
+  "cube_blocks": 12,
+  "ag32_blocks": 14,
+  "cube_subset_of_ag32": true,
+  "extra_blocks": [
+   [
+    0,
+    3,
+    5,
+    6
+   ],
+   [
+    1,
+    2,
+    4,
+    7
+   ]
+  ],
+  "cube_only": []
+ },
+ "gq_small": {
+  "W(3,2)": {
+   "v": 15,
+   "b": 15,
+   "line_sizes": [
+    3
+   ],
+   "degrees": [
+    3
+   ],
+   "rank_q": 10,
+   "corank": 5,
+   "closed_form_rank": 10,
+   "closed_form_corank": 5,
+   "pairs": {
+    "pairs": 105,
+    "min": 0,
+    "max": 1,
+    "constant": false,
+    "lambda": null,
+    "pairs_total": 105
+   }
+  },
+  "W(3,3)": {
+   "v": 40,
+   "b": 40,
+   "line_sizes": [
+    4
+   ],
+   "degrees": [
+    4
+   ],
+   "rank_q": 25,
+   "corank": 15,
+   "closed_form_rank": 25,
+   "closed_form_corank": 15,
+   "pairs": {
+    "pairs": 780,
+    "min": 0,
+    "max": 1,
+    "constant": false,
+    "lambda": null,
+    "pairs_total": 780
+   }
+  }
+ },
+ "w35": {
+  "q": 5,
+  "v": 156,
+  "b": 156,
+  "points_expected": 156,
+  "lines_expected": 156,
+  "line_sizes": [
+   6
+  ],
+  "point_degrees": [
+   6
+  ],
+  "collinear_pairs": 2340,
+  "max_lines_per_point_pair": 1,
+  "point_pairs_total": 12090,
+  "gq_axiom_iii_ok": true,
+  "collinear_points_per_point": [
+   30
+  ],
+  "collinearity_graph": {
+   "degrees": [
+    30
+   ],
+   "lambda_set": [
+    4
+   ],
+   "mu_set": [
+    6
+   ],
+   "is_srg": true
+  },
+  "srg_spectrum": {
+   "eigenvalues": [
+    30,
+    4,
+    -6
+   ],
+   "multiplicities": [
+    1,
+    "90",
+    "65"
+   ],
+   "trace": 0,
+   "sum_squares_check": 4680,
+   "v_times_k": 4680
+  },
+  "corank_from_srg": 65,
+  "rank_from_srg": 91,
+  "closed_form_rank": 91,
+  "closed_form_corank": 65,
+  "AAT_equals_collinearity_plus_q1I": true,
+  "rank_mod_1000003": 91,
+  "rank_gf2": 91,
+  "stored_ovoid": {
+   "file": "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json",
+   "declared_size": 52,
+   "actual_len": 52,
+   "distinct": 52,
+   "in_range": true,
+   "sorted": true,
+   "intersection_histogram": {
+    "2": 156
+   },
+   "declared_histogram": {
+    "2": 156
+   },
+   "two_ovoid": true,
+   "size_formula_2q2plus2": 52,
+   "declared_t": 2,
+   "size_ok": true
+  },
+  "stored_ovoid_complement": {
+   "size": 104,
+   "histogram": {
+    "4": 156
+   },
+   "four_ovoid": true
+  },
+  "t1_search": {
+   "solutions": 0,
+   "nodes": 2506,
+   "found": false
+  },
+  "q5_3ovoid": {
+   "declared_size": 78,
+   "actual_len": 78,
+   "distinct": 78,
+   "in_range": true,
+   "histogram": {
+    "3": 156
+   },
+   "three_ovoid": true,
+   "declared_histogram": {
+    "3": 156
+   }
+  },
+  "complement_bijection": {
+   "claim": "complement of an m-ovoid of W(3,q) is a (q+1-m)-ovoid",
+   "verified_on_stored_2ovoid": true,
+   "so_t5_empty_iff_t1_empty": true
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+  "n_points": 400,
+  "n_lines": 400,
+  "points_per_line": [
+    8
+  ],
+  "lines_per_point": [
+    8
+  ],
+  "collinear_pairs": 11200,
+  "pairs_on_more_than_one_line_max": 1,
+  "gq_axiom_unique_perp": true,
+  "gq_axiom_violations": 0,
+  "srg_degree": [
+    57
+  ],
+  "transvections_are_automorphisms_all": true,
+  "n_transvections_tested": 2400,
+  "point_orbit_under_transvections": 400,
+  "point_transitive": true,
+  "n_generators_stab_p0": 343,
+  "stab_p0_point_orbits": [
+    343,
+    56,
+    1
+  ],
+  "stab_p0_n_orbits": 3,
+  "stab_p0_transitive_on_complement": false,
+  "neighbours_of_p0": 57,
+  "nonneighbours_of_p0": 343,
+  "stab_p0_orbits_with_collinearity": [
+    {
+      "size": 343,
+      "all_neighbours": false,
+      "example": 1
+    },
+    {
+      "size": 56,
+      "all_neighbours": true,
+      "example": 8
+    },
+    {
+      "size": 1,
+      "all_neighbours": true,
+      "example": 0
+    }
+  ],
+  "group_orders": {
+    "Sp(4,7)": 276595200,
+    "PSp(4,7)": 138297600,
+    "point_stabiliser_in_Sp": 691488,
+    "point_stabiliser_in_PSp": 345744,
+    "task_statement_claimed_Sp_order": 9360000,
+    "task_statement_claimed_stab_order": 23400,
+    "note": "9360000 = 400*23400 does NOT equal |Sp(4,7)| or |PSp(4,7)|; the transitivity conclusion is nevertheless correct (verified in C), only the stated orders are wrong."
+  },
+  "board": {
+    "n_points": 400,
+    "n_lines": 400,
+    "points_per_line": [
+      8
+    ],
+    "srg_degree": [
+      57
+    ],
+    "gq_axiom_unique_perp": true,
+    "gq_axiom_violations": 0,
+    "spread_lines": 50,
+    "spread_is_partition": true,
+    "identifies_as": "GQ(7,7) with a spread  =>  W(3,7) (Q(4,7) has no spread, Thas), matching the coordinate model above",
+    "point_0": 0,
+    "point_0_class": [
+      0
+    ],
+    "point_0_n_lines": 8
+  },
+  "reps_m3": {
+    "n": 86,
+    "containing_point_0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "n_containing_point_0": 86
+  }
+}

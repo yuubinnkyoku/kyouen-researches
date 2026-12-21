@@ -1,0 +1,81 @@
+{
+ "build": {
+  "n_points": 820,
+  "n_lines": 820,
+  "line_sizes": [
+   10
+  ],
+  "points_per_line": [
+   10
+  ],
+  "lines_per_point": [
+   10
+  ],
+  "degree_set": [
+   90
+  ],
+  "lam": [
+   8
+  ],
+  "mu": [
+   10
+  ],
+  "B_alternating": true,
+  "perp_sizes": [
+   91
+  ]
+ },
+ "ilp": [
+  {
+   "form": "cover",
+   "region": 739,
+   "forced": 1,
+   "free": 738,
+   "remaining_lines": 810,
+   "seconds": 600.6,
+   "status": "1",
+   "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+   "lp_or_obj": 95.0,
+   "dual": 82.0,
+   "gap": 0.1382978723483044,
+   "S_size": 95,
+   "covers_all": true,
+   "spec": "linepencils:9",
+   "form_requested": "cover",
+   "wall": 600.7,
+   "file": "out_cover_lp9.json"
+  }
+ ],
+ "line_free_search": [
+  {
+   "k": 732,
+   "seconds": 400.0,
+   "iters": 73198,
+   "best_violations": 9,
+   "final_violations": 9,
+   "C_size": 732,
+   "seed": 21,
+   "file": "out_lf732_s21.json"
+  },
+  {
+   "k": 732,
+   "seconds": 400.0,
+   "iters": 73418,
+   "best_violations": 9,
+   "final_violations": 17,
+   "C_size": 732,
+   "seed": 23,
+   "file": "out_lf732_s23.json"
+  },
+  {
+   "k": 733,
+   "seconds": 400.1,
+   "iters": 60832,
+   "best_violations": 18,
+   "final_violations": 18,
+   "C_size": 733,
+   "seed": 22,
+   "file": "out_lf733_s22.json"
+  }
+ ]
+}

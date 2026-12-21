@@ -1,0 +1,54 @@
+# n11 k20 415108 15M canonical LOSS-row adoption increment
+#   (n11-k20-415108-15m-adoption-20261129, 2026-11-29) -
+#   fresh 1-row increment: 1 LOSS (k20 1152921513196782625:0, s5 index
+#   415108, serving class 12264).  The canonical head of record
+#   advances from merged-exact-s5-chain-plus-k19-415107-15m
+#   (sha256 eb147098..., 6,927 rows WIN 234 / LOSS 6,693) by consuming
+#   exactly the 1 published k20 415108 15M LOSS row - the TWELFTH
+#   consecutive worklist-head LOSS of the k01-k20 chain (WIN-stop did
+#   not fire; WIN-specific mechanism).  Sources of record (all
+#   re-verified live by this maker against published bytes): the k20
+#   415108 15M reescalation kit ab996b8f (fresh C++ scrutiny-gate 15M
+#   cold pair LOSS(2) nodes 4,024,566 = 26.8% of budget, pair
+#   node-identical and byte-identical to the kit raws-at15m pair
+#   f59ff9a0, the scratch-disclosed pair f59ff9a0 STRICTLY
+#   byte-identical (no wall_s straddling this Part), all 4 cold passes
+#   node-identical, batch-summary cross-checked G2b, G2c strict
+#   byte-identity) and the independent second implementation
+#   third_impl.js 08ea958f (republished in the kit scripts/, fresh pair
+#   LOSS(2) nodes 4,680,570 / expansions 2,580,036 / ttOverwrites
+#   688,975 / quads 95,670, pair identical on all node-level fields,
+#   legalDerived 87 == legalIn, G2d; node-exact jsreplay agreement is
+#   NOT available - the jsreplay runner 84585617 is not republished in
+#   main and not reconstructible in this environment, amendment
+#   disclosed in kit 926572e6 lineage and superseded if a later lane
+#   republishes it).
+# Every adopted key is fresh to BASE eb147098... (absent from the
+#   canonical head), quarantine-free and canonical-safe per
+#   s5_evidence_policy; adopted node total 4,024,566
+#   (bookkeeping, never verdicts).
+# NO root verdict is consumed. The published k20 LOSS-row adoption
+#   premeasure (commit 9834c621, measured fresh at head eb147098)
+#   predicts: ZERO class-status flips (census 34,334/186/39/390
+#   unchanged), serving class 12264 rank-1 unknown_now 22 -> 21 via
+#   its OWN row, ZERO ladder membership churn with exactly ONE cell
+#   churn (only the rank-1 cell changes, via its own row), worklist
+#   64,227 -> 64,226 (new head s5 415109, key 1152921538966586401:0,
+#   legal 85; second 415110 legal 76, third 415111 legal 87),
+#   update8 resolved 313 -> 314 inside baseline, joint greedy
+#   43,163 -> 43,163 UNCHANGED (the FIFTH zero-change joint-greedy
+#   step of the chain), exactly 2 per-root reroutes (root 5,
+#   2,854 -> 2,853; root 3, 5,432 -> 5,431); the graph-level owner
+#   union of s5 415108 is [12264, 12284, 12285, 33304] - ALL FOUR
+#   classes are immediate descendants of the adopted row (cost frames
+#   22 -> 21 / 105 -> 104 / 111 -> 110 / 109 -> 108; direct-superset
+#   frames 22 -> 21 / 39 -> 38 / 73 -> 72 / 69 -> 68), all co-owners
+#   off-ladder; the dual-frame direct-superset arithmetic is disclosed
+#   per the k17 reaudit precedent and re-measured at the follow-up
+#   flip-census reaudit) - to be confirmed by the follow-up flip-census
+#   reaudit; LOSS rows do NOT drive owner-class exclusion in the
+#   update8/refresh machinery; nodes are bookkeeping, never verdicts;
+#   the standard 11x11 empty board, every central-reply root, the
+#   two-stone root {60,27} and its remaining third moves {100,108}
+#   stay UNKNOWN.
+s5verdict,1152921513196782625,0,5,2,4024566

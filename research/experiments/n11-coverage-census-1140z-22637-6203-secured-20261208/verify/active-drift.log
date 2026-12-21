@@ -1,0 +1,21 @@
+/home/user/knowledge/kyouen-research/_coverage-census-20261208-1140z/verify/active-drift-check.py:54: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  if datetime.datetime.utcfromtimestamp(mt).strftime('%Y-%m-%d %H:%M:%S') <= GATHER_END:
+FAIL _n11-169th-class14743-lane/output/r1548.done: live file predates gather end but missing from snapshot
+drift-ok _n11-169th-class14743-lane/output/r1548.third.done (newer than gather window)
+drift-ok _n11-169th-class14743-lane/output/r1549.done (newer than gather window)
+drift-ok _n11-169th-class14743-lane/output/r1549.third.done (newer than gather window)
+drift-ok _n11-169th-class14743-lane/output/r1550.done (newer than gather window)
+drift-ok _n11-169th-class14743-lane/output/r1550.third.done (newer than gather window)
+OK _n11-169th-class14743-lane/output: 84 snapshot files content-verified
+drift-ok _n11-174th-class11641-lane/output/r1825.third.done (newer than gather window)
+drift-ok _n11-174th-class11641-lane/output/r1826.done (newer than gather window)
+OK _n11-174th-class11641-lane/output: 89 snapshot files content-verified
+OK _n11-210th-class22637-lane/output: 110 snapshot files content-verified
+FAIL _n11-170th-class15453-lane/output/r1593.third.done: live file predates gather end but missing from snapshot
+drift-ok _n11-170th-class15453-lane/output/r1594.done (newer than gather window)
+OK _n11-170th-class15453-lane/output: 65 snapshot files content-verified
+OK _n11-173rd-class6203-lane/output: 110 snapshot files content-verified
+drift-ok _n11-176th-class14165-lane/output/r5806.done (newer than gather window)
+drift-ok _n11-176th-class14165-lane/output/r5806.third.done (newer than gather window)
+OK _n11-176th-class14165-lane/output: 20 snapshot files content-verified
+active sections verified: 44  snapshot-files checked: 0  bad=2

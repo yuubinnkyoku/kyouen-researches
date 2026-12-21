@@ -1,0 +1,57 @@
+{
+ "batch_summary_schema": "n11-k08-958143-15m-reescalation-summary-v1",
+ "calibration": "none this Part; the runner sha 84585617 is byte-identical to the published k07 reescalation kit's pinned runner, whose calibration lineage stands",
+ "claim_status": "escalation bookkeeping only; no verdict claimed or consumed; 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (34269, 34912 included) remain UNKNOWN",
+ "declaration_commit": "ce9f0b9708b10bd70544f137f634b04af7b3a809",
+ "disclosures": [
+  "stage-1 was not repeated: the published twentieth escalation kit 44290797 stage-1 2M cold pairs remain the standing stage-1 record for k07-k08 (k08 UNKNOWN(0), nodes 2,000,000, pair node-identical)",
+  "pre-declaration scratch pair disclosed in the declaration and republished here (raws/scratch-k08-at15m-disclosed-p1.raw 14cd763e, -p2.raw 14cd763e, byte-identical including wall_s 10/10); the fresh post-publication pair reproduces the scratch values exactly (result 1, nodes 2,236,690, fq 95,670); fresh p2 byte-identical to scratch, fresh p1 differs only in wall_s (11 vs 10)",
+  "C++ scrutiny gate cross-check (pre-declaration scratch pair AND fresh post-publication pair, 4 passes total): p1 = p2 = WIN(1) nodes 2,236,690 wall_s 4/4, raws byte-identical 40cb2665 both pairs - 2-implementation node-exact WIN agreement with the jsreplay replica",
+  "input row byte-identical to the published k07 reescalation kit input (MANIFEST sha match: k08 9413c81e)",
+  "the head basis of this Part is 5a4234a1 (6915/233/6682, k07 958080 15M adoption kit 4a56c4ea, reaudit kit 67b2aef0, completion log 89ed9e03); concurrently-owned lanes may move the head in parallel - path-independent of this Part",
+  "owner union inherited from the published k07 15M reescalation batch-summary (graph-invariant from graph 54f9c364), re-measured at the current head in the k08 owner premeasure log 3a72c647",
+  "k08 resolved at nodes 2,236,690 = 14.9% of the 15M budget (chain so far: k01 36.4% @50M-budget lane, k02 53.6%, k03 17.3%, k04 99.0%, k05 73.1%, k06 16.9%, k07 31.3%, k08 14.9%); recorded as an experiment fact, not a prediction about any later row",
+  "adoption-side premeasure already published for the LATER adoption Part (log 3a72c647, measured at head 5a4234a1): both owners [34269, 34912] pre-excluded -> naive ZERO status flips on WIN adoption; k08 IS the LAST cost-unknown child of the serving class 34269; adopting k08 moves 34269 unknown_now 1 -> 0 -> closure ladder EXIT of the rank-1 serving class (the FIRST serving-class exit), triggering the 25th fresh closure-ladder-top selection; 34912 unknown_now 55 -> 54 via its OWN row (k06-precedent rank-region churn watch); update8 resolved 301 -> 302; statuses MUST be re-measured fresh at the then-current head before any k08 adoption declaration"
+ ],
+ "head_basis": {
+  "loss": 6682,
+  "rows": 6915,
+  "sha256": "5a4234a1",
+  "win": 233
+ },
+ "keys": {
+  "k07": {
+   "at15m": "resolved WIN(1) nodes 4,701,704 at the k07 reescalation kit fe663686; pillars 84838311, canonical adoption 4a56c4ea (new head 5a4234a1), reaudit 67b2aef0, completion 89ed9e03",
+   "key": "1152921508919640064:68719476736",
+   "legal": 76,
+   "owner_union": [
+    "34255",
+    "34266",
+    "34269"
+   ],
+   "s5_index": 958080,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k08": {
+   "at15m": {
+    "nodes": 2236690,
+    "pair": "node-identical",
+    "result": 1,
+    "wall_s_pair": [
+     "11",
+     "10"
+    ]
+   },
+   "cpp_gate_crosscheck": "WIN(1) nodes 2,236,690 wall_s 4/4, raws 40cb2665 byte-identical across the scratch and fresh pairs (4 passes)",
+   "key": "1152921504607899648:73014444032",
+   "legal": 76,
+   "owner_union": [
+    "34269",
+    "34912"
+   ],
+   "s5_index": 958143,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  }
+ },
+ "runner": "jsreplay replica sha256 84585617 (byte-identical to the published k07 reescalation kit's pinned runner on this host), fresh cold solver per row, budget-pinned --only=5 --memo=22"
+}

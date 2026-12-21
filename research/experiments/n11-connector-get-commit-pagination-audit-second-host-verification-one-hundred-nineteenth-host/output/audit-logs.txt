@@ -1,0 +1,71 @@
+n11 119th host kit 1: second-host verification of the 118th kit 1
+(connector get_commit pagination audit; audit-only host; session of
+2026-12-04)
+
+Section A - scope and method
+This kit re-verifies the 118th host's kit 1 (namespace
+n11-connector-get-commit-pagination-audit-one-hundred-eighteenth-host)
+on an independent host with the same audit-only profile (no compiler
+toolchain, no git binary, direct network 403, python3 only, GitHub
+via the connector API). All eight inputs were fetched byte-exact via
+get_file_contents and pinned by git blob sha1 before any check ran.
+
+Section B - input integrity (layer [0])
+Eight blob pins, all exact at the verification HEAD: the 118th kit 1's
+script (75c08bfd...), second-host-verification.txt (c29bd601...),
+audit-logs.txt (b1c13414...), README (6ce1c9fb...), session log
+(c4c7aa2d...), plus the three closeout outputs the script reads
+(115th ecefcf90... / 30 lines, 116th cfbafcb4... / 57 lines,
+117th 7d0326b7... / 59 lines).
+
+Section C - unchanged re-execution (layer [1])
+The published script was re-run twice from the repo root on this
+host: both runs exit 0 and both are byte-identical to the published
+output (md5 fdfe014d... , 40 lines) and to each other. The published
+script's own md5 (b71fd4d1..., 327 lines) matches its published
+bytes. Determinism holds on a second host.
+
+Section D - prose-vs-data correction (layer [2])
+The audited set embedded in the published script machine-counts at
+34 commits / 469 paths, with addsSum == stats.additions for every
+one of the 34 commits. The published prose undercounts this set:
+- output: 'addsSum == stats.additions holds for all 24 audited
+  commits (537 paths total)' (wrapped across print lines),
+- audit-logs: 'holds for all 24 audited commits (537 paths)',
+- README: 'For every audited commit (24 commits, 537 paths)'.
+In the published script both numbers occur only inside the two
+static [0] print statements; no machine check references 24 or 537
+(no '== 24', no '== 537' anywhere in the source), so every checked
+claim of the 118th kit 1 is unaffected. The machine layer is a
+superset of the prose claim. Correction recorded: audited set =
+34 commits / 469 paths. Prose-only correction; no verdict, blob
+verification, or re-execution result changes.
+
+Section E - live re-collection cross-check (layer [3])
+Six commits were re-collected pagination-aware from the connector at
+the current HEAD: the three multi-page commits 70f5d345 (pages
+[30, 30, 30, 30, 30, 30, 2] = 182 files, stats.additions 1803),
+0bb735da (pages [30, 6] = 36 files, 107131), d297d74d (pages
+[30, 3] = 33 files, 3138), and three single-page controls 4a3ae64b
+([1], 1), e76848be ([2], 30), c158558e ([1], 6). For all six, the
+observed page sizes, stats.additions, and complete paged file lists
+match the 118th kit 1's embedded data exactly (6/6). The
+pagination-truncation diagnosis is confirmed live on this host.
+
+Section F - negative controls (layer [4])
+A tampered live entry (one per-file addition bumped), a tampered
+script byte (PAGE = 30 -> 31, blob pin must break), an injected
+'n11' path into a non-n11 live list, and a tampered stats value all
+fire; no-op replace guards confirm each control mutated its input.
+
+Section G - result
+FAILURES: 0 across all layers. Two consecutive runs byte-identical
+(deterministic; ~0.3 s per run on this host; all data embedded,
+no network at run time).
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, and every closure class (12643, 13758,
+14103, 16513 included) are UNKNOWN at all times. No verdict is
+consumed; all rows are adoption-pending scratch; WIN/LOSS
+adjudication belongs to the chain owner. This kit audits
+observation-instrument integrity only; no measurement was made.

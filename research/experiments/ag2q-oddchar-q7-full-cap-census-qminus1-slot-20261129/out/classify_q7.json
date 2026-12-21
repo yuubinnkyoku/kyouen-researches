@@ -1,0 +1,94 @@
+{
+ "q": 7,
+ "calibration": {
+  "conics": 16758,
+  "perT": [
+   6174,
+   2352,
+   8232
+  ],
+  "expect_conics": 16758,
+  "expect_perT": [
+   6174,
+   2352,
+   8232
+  ],
+  "forms_tried": 100842,
+  "nondeg_forms": 86436,
+  "conic_count_ok": true,
+  "perT_ok": true
+ },
+ "size6": {
+  "total_caps": 460992,
+  "family_counts": {
+   "E6": 172872,
+   "P6": 16464,
+   "S6": 8232,
+   "NC": 263424
+  },
+  "E6_def": "6-of-8 subsets of external conic cuts (t=0)",
+  "E6_count": 172872,
+  "P6_def": "6-of-7 subsets of parabola conic cuts (t=1)",
+  "P6_count": 16464,
+  "S6_def": "secant conic cuts themselves (t=2)",
+  "S6_count": 8232,
+  "NC_def": "caps contained in no conic",
+  "NC_count": 263424,
+  "implications_ok": {
+   "E6": true,
+   "P6": true,
+   "S6": true,
+   "NC": true
+  },
+  "expected_counts": {
+   "E6": 172872,
+   "P6": 16464,
+   "S6": 8232,
+   "NC": 263424,
+   "total": 460992
+  },
+  "counts_ok": true,
+  "partition_ok": true
+ },
+ "size7_8_calibration": {
+  "size7_caps": 51744,
+  "size7_complete": 2352,
+  "size7_complete_all_parabola_cuts": true,
+  "size7_count_ok": true,
+  "size8_caps": 6174,
+  "size8_all_external_cuts": true,
+  "size8_all_complete": true,
+  "size8_ok": true,
+  "dfs7_lines": 51744,
+  "dfs7_set_equals_size7_caps": true
+ },
+ "q5": {
+  "q": 5,
+  "conics": 3100,
+  "expect_conics": 3100,
+  "conic_ok": true,
+  "perT": [
+   1000,
+   600,
+   1500
+  ],
+  "expect_perT5": [
+   1000,
+   600,
+   1500
+  ],
+  "perT5_ok": true,
+  "caps4": 6500,
+  "expect_caps4": 6500,
+  "caps4_ok": true,
+  "all_4caps_conic_contained": true,
+  "not_contained": 0,
+  "complete4": 0,
+  "uhist": {
+   "0": 2000,
+   "1": 3000,
+   "2": 1500
+  },
+  "note": "q=5: no 4-cap lies outside all conics -> dichotomy boundary case (secant cut q=5<2t+2=6 incomplete; every 4-cap conic-contained; zero complete)"
+ }
+}

@@ -1,0 +1,19 @@
+# e12 second-host re-exec determinism check (host: sandbox 2, node v22.23.5)
+
+provenance: make_e12.py regenerated scripts/e12_lmm_realization.js from the
+sha256-pinned e11_corelock.js (41291ee2...) + e12_block.js (91df0e86...):
+  REGENERATED == PUBLISHED SCRIPT, byte-identical (sha256 90fd47d9...)
+
+run1 vs published run1, run2 vs published run2, run1 vs run2:
+  run1 == published-run1 BYTE-IDENTICAL
+  run2 == published-run2 BYTE-IDENTICAL
+  run1 == run2 BYTE-IDENTICAL
+
+sha256:
+f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d  output/run1/e12.log
+f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d  output/run2/e12.log
+f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d  published-run1-e12.log
+
+both runs exit 0, ~31 s each, node stderr empty; E11_TOTAL_BAD=0 and
+E12_TOTAL_BAD=0 in both runs (in-run S0 pin gate re-verified all 8 inputs
+each run).

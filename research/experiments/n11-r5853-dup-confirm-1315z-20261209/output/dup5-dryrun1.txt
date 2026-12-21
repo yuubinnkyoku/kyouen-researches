@@ -1,0 +1,35 @@
+PASS K1_worklist_sha
+PASS K2a_r5853_row
+PASS K2b_r5964_row
+PASS K3a_input_sha_equality
+PASS K3b_input_sha_known
+PASS K4a_third_impl_pin
+PASS K4b_third_impl_14170
+PASS K5_pin_open
+PASS K6a_r5964_done
+PASS K6b_r5964_third_done
+FAIL K7a_r5853_done :: expected [2 28217209 30000000] got []
+FAIL K7b_done_cross :: expected [2 28217209 30000000] got []
+FAIL K8a_r5853_third_done :: expected [0 30000001 30000000 indef] got []
+FAIL K8b_third_done_cross :: expected [0 30000001 30000000 indef] got []
+FAIL K9a_r5853_replay15 :: expected [replay,0,5,104,0,15000000,0,15000000,1152921504606847008,68719542274] got []
+PASS K9b_r5964_replay15
+FAIL K9c_cross_lane_gate15 :: expected [replay,0,5,104,0,15000000,0,15000000,1152921504606847008,68719542274] got []
+FAIL K10a_r5853_replay30 :: expected [replay,0,5,104,0,30000000,2,28217209,1152921504606847008,68719542274] got []
+PASS K10b_r5964_replay30
+FAIL K10c_cross_lane_gate30 :: expected [replay,0,5,104,0,30000000,2,28217209,1152921504606847008,68719542274] got []
+FAIL K11a_thirdA15_cross :: expected [third,5,104,104,0,15000001,7536422,1152921504606847008,68719542274,runlimit:cap,quads=95670,ttOverwrites=10805688,memoPower=22] got []
+FAIL K11b_thirdA30_cross :: expected [third,5,104,104,0,30000001,14942236,1152921504606847008,68719542274,runlimit:cap,quads=95670,ttOverwrites=25805688,memoPower=22] got []
+FAIL K11c_thirdA30_indef_shape :: expected [third,5,104,104,0,30000001,14942236,1152921504606847008,68719542274,runlimit:cap,quads=95670,ttOverwrites=25805688,memoPower=22] got []
+FAIL K11d_thirdA15_indef_shape :: expected [third,5,104,104,0,15000001,7536422,1152921504606847008,68719542274,runlimit:cap,quads=95670,ttOverwrites=10805688,memoPower=22] got []
+PASS K12_no_thirdB_14165
+PASS K13_no_thirdB_14170
+FAIL K14a_log_escalation :: expected [r5853 15M 4/4 INDET -> 30M escalation] got []
+FAIL K14b_log_gate30 :: expected [r5853 30M 4/4 node-exact result=2 nodes=28217209] got []
+FAIL K14c_log_third :: expected [r5853 third INDET at 30M] got []
+PASS K15a_plog_escalation
+PASS K15b_plog_gate30
+PASS K15c_plog_third
+PASS K16_pp_err_empty
+SUMMARY WIN_LOSS_CONFLICTS=0 NODE_EXACT_VIOLATIONS=0
+VERIFY_DUPCLOSURE5_OK=18 BAD=15

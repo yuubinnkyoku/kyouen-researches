@@ -1,0 +1,25 @@
+quotient_search: nvars=80 ncons=81 terms=700 forced=0
+# quotient_search output/systems/p5_02_lines.txt
+# options heur=file branch=subset varpick=first nu=0 node_cap=0 time_limit=0 max_solutions=0 check_state=0
+nvars 80
+ncons 81
+terms 700
+status exhausted
+solutions 140
+nodes 30769
+entries 82862
+conflicts 54629
+forced 661151
+dp_calls 1709149
+nu_applied 0
+choose_calls 30769
+prop_deaths 52093
+dp_deaths 5
+dead_single 0
+max_depth 13
+capped 0
+limited 0
+timeout 0
+elapsed_s 0.176868
+nodes_per_s 173966
+# exhaustive: the whole tree was searched, so 140 is the exact number of 0/1 solutions

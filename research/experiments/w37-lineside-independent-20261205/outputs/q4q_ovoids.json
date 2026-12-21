@@ -1,0 +1,55 @@
+{
+  "experiment": "w37-lineside-independent-20261205",
+  "step": "6-q4q-ovoid-count",
+  "created": "2026-12-04T17:09:31Z",
+  "results": [
+    {
+      "q": 3,
+      "points_of_PG4": 121,
+      "points_of_Q4q": 40,
+      "expected_points_of_Q4q": 40,
+      "hyperplanes": 121,
+      "section_size_histogram": {
+        "10": 36,
+        "13": 40,
+        "16": 45
+      },
+      "n_elliptic_sections_equals_n_ovoids": 36,
+      "ovoid_pairs_checked": 630,
+      "disjoint_ovoid_pairs": 0,
+      "seconds": 0.01
+    },
+    {
+      "q": 5,
+      "points_of_PG4": 781,
+      "points_of_Q4q": 156,
+      "expected_points_of_Q4q": 156,
+      "hyperplanes": 781,
+      "section_size_histogram": {
+        "26": 300,
+        "31": 156,
+        "36": 325
+      },
+      "n_elliptic_sections_equals_n_ovoids": 300,
+      "ovoid_pairs_checked": 44850,
+      "disjoint_ovoid_pairs": 0,
+      "seconds": 0.06
+    },
+    {
+      "q": 7,
+      "points_of_PG4": 2801,
+      "points_of_Q4q": 400,
+      "expected_points_of_Q4q": 400,
+      "hyperplanes": 2801,
+      "section_size_histogram": {
+        "50": 1176,
+        "57": 400,
+        "64": 1225
+      },
+      "n_elliptic_sections_equals_n_ovoids": 1176,
+      "ovoid_pairs_checked": 690900,
+      "disjoint_ovoid_pairs": 0,
+      "seconds": 0.28
+    }
+  ]
+}

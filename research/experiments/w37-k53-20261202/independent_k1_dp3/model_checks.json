@@ -1,0 +1,98 @@
+{
+ "q3_prime": {
+  "q": 3,
+  "full": false,
+  "points": 18,
+  "edges": 48,
+  "fibres": 9,
+  "fibre_sizes": [
+   2
+  ],
+  "fibres_independent": true,
+  "degrees": [
+   5,
+   8
+  ],
+  "between_fibres_perfect_matching": false,
+  "adjacency_is_shift_s_equals_t_plus_w": true,
+  "same_pencil_pairs": 12,
+  "pencils": 4
+ },
+ "q5_prime": {
+  "q": 5,
+  "full": false,
+  "points": 100,
+  "edges": 960,
+  "fibres": 25,
+  "fibre_sizes": [
+   4
+  ],
+  "fibres_independent": true,
+  "degrees": [
+   19,
+   24
+  ],
+  "between_fibres_perfect_matching": false,
+  "adjacency_is_shift_s_equals_t_plus_w": true,
+  "same_pencil_pairs": 60,
+  "pencils": 6
+ },
+ "q7_prime": {
+  "q": 7,
+  "full": false,
+  "points": 294,
+  "edges": 6048,
+  "fibres": 49,
+  "fibre_sizes": [
+   6
+  ],
+  "fibres_independent": true,
+  "degrees": [
+   41,
+   48
+  ],
+  "between_fibres_perfect_matching": false,
+  "adjacency_is_shift_s_equals_t_plus_w": true,
+  "same_pencil_pairs": 168,
+  "pencils": 8
+ },
+ "q7_full": {
+  "q": 7,
+  "full": true,
+  "points": 343,
+  "edges": 8232,
+  "fibres": 49,
+  "fibre_sizes": [
+   7
+  ],
+  "fibres_independent": true,
+  "degrees": [
+   48
+  ],
+  "between_fibres_perfect_matching": true,
+  "adjacency_is_shift_s_equals_t_plus_w": true,
+  "same_pencil_pairs": 168,
+  "pencils": 8
+ },
+ "board_iso_q7_prime": {
+  "points": 294,
+  "board_points": 400,
+  "edges": 6048,
+  "adjacency_mismatches": 288,
+  "iso_to_board": false,
+  "degrees": [
+   41,
+   48
+  ]
+ },
+ "board_iso_q7_full": {
+  "points": 343,
+  "board_points": 400,
+  "edges": 8232,
+  "adjacency_mismatches": 336,
+  "iso_to_board": false,
+  "degrees": [
+   48
+  ]
+ }
+}

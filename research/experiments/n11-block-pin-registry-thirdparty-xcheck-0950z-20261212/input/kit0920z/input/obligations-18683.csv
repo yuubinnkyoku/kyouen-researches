@@ -1,0 +1,56 @@
+# class-18683 lane (rows r6666-r6723, 58 rows, FULL CLASS) dup obligations,
+# consolidated 7/7 and value-registered 2026-12-12 ~04:4xZ, BEFORE launch
+# (lane _n11-180th-class18683-lane staged unlaunched since 2026-12-08,
+# output/ empty, 0 files; launch strictly AFTER this registration is
+# published on main). Third party (repo-side long-term lane session),
+# authored from primary lane output dirs (knowledge root, read-only)
+# with every expectation cross-checked against the partner-side raws in
+# input/partners-gather-18683.txt (byte-exact gather, 24 files) and the
+# worklist rows in input/worklist-extract-18683.txt (65 rows, sha256
+# fd1eacc6..., extracted from the pinned probe-worklist.csv 202992f5...).
+#
+# Kinds:
+#   backward = partner row (lower row id, earlier lane) already measured
+#              with a published raw; the 18683 lane's fresh measurement of
+#              <row> must reproduce the partner's verdict AND node count
+#              exactly (gate done AND third done).
+#   forward  = partner row (higher row id) UNMEASURED at registration
+#              time; no value expectation is registered. The pairing is
+#              registered so that whichever side is measured first
+#              creates the node-exact reproduction obligation for the
+#              other (r1717 precedent, 213th kit). Forward partners
+#              r6810/r6927/r6869 live in the staged-unlaunched 19299 /
+#              20423 / 20417 lanes of the same 58-row-class block;
+#              r8225's class 20418 has no staged lane yet.
+#
+# Expectation sources:
+#   208thraw   = 208th class-16686 lane primary raws (r1964 measured
+#                2026-12-09..12, AFTER the 180th lane was staged; the
+#                staged lane README correctly carried r6675 as
+#                "UNMEASURED, no current obligation" -- this OB1 value
+#                registration is NEW in this kit, per the README's own
+#                instruction to add the pin when r1964 gets measured
+#                elsewhere first).
+#   153rdraw   = 153rd class-16901 / class-19749 lane primary raws
+#                (r860 / r888), re-read at prereg time; the same values
+#                were pinned in the staged 180th lane README at its
+#                2026-12-08 preparation and are carried UNCHANGED here
+#                (cross-source transcription check in the verifier).
+#   0415zcensus = 0415z post-drain coverage census (commit 069cc6a8)
+#                queue-head shared-key analysis for the forward pairings.
+#
+# Ledger context: r6677 is verdict-inherited WIN(1) via gate-16901 and
+# r6706 verdict-inherited LOSS(2) via gate-19749 in the 160th
+# verdict-consolidation ledger (adoption-pending scratch; chain-owner
+# adjudication only). The lane re-measures both fresh (gate+third),
+# upgrading them to full two-implementation battery measurements and
+# discharging OB2/OB3 node-exactly.
+#
+# Columns: id,row,kind,ledger_group_key,partner_row,partner_class,partner_lane,gate_expect,third_expect,source
+OB1,6675,backward,1153203529339375616:32,1964,16686,_n11-208th-class16686-lane,2 4808485 15000000,2 5578960 15000000 pair-identical,208thraw
+OB2,6677,backward,1152922054362664960:288,860,16901,_n11-153rd-class16901-lane,1 5041501 15000000,1 5829819 15000000 pair-identical,153rdraw
+OB3,6706,backward,1152922123082141696:32,888,19749,_n11-153rd-class19749-lane,2 4569398 15000000,2 5261541 15000000 pair-identical,153rdraw
+FW1,6701,forward,1152922054379442176:32,6810,19299,_n11-181st-class19299-lane,-,-,0415zcensus
+FW2,6715,forward,1153062242095203328:68720001024,8225,20418,not-staged,-,-,0415zcensus
+FW3,6717,forward,1152921642046849024:67109376,6927,20423,_n11-183rd-class20423-lane,-,-,0415zcensus
+FW4,6723,forward,1152921642046849024:66048,6869,20417,_n11-182nd-class20417-lane,-,-,0415zcensus

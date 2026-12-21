@@ -1,0 +1,65 @@
+{
+ "board": {
+  "points": 400,
+  "lines": 400,
+  "points_per_line": [
+   8
+  ],
+  "lines_per_point": [
+   8
+  ],
+  "pairs": 11200,
+  "pairs_multiplicity": [
+   1
+  ],
+  "expected_pairs": 11200
+ },
+ "spread": {
+  "lines": 50,
+  "distinct_lines": 50,
+  "points_covered": 400,
+  "distinct_points": 400,
+  "is_partition": true,
+  "nonspread_lines": 350
+ },
+ "reps": {
+  "count": 86,
+  "all_triples_valid": true,
+  "distinct_triples": 86
+ },
+ "nonspread_line_classes_ok": true,
+ "control55_E": [
+  71,
+  78,
+  85,
+  92,
+  99
+ ],
+ "control55_classes": [
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "control55_classes_distinct": false,
+ "control55_lines_covered_by_E": 35,
+ "M_range": [
+  329,
+  331
+ ],
+ "M_histogram": {
+  "329": 61,
+  "330": 20,
+  "331": 5
+ },
+ "waste_budget_range": [
+  19,
+  21
+ ],
+ "rep_class_mult_histogram": {
+  "(1, 1, 1)": 65,
+  "(1, 2)": 16,
+  "(3,)": 5
+ }
+}

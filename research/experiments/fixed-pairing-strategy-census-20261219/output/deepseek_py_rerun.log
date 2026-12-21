@@ -1,0 +1,45 @@
+T1 n=3: F_n=14 (0.000s)
+T1 n=4: F_n=194 (0.001s)
+T1 n=5: F_n=826 (0.005s)
+T1 n=6: F_n=2491 (0.022s)
+T1 n=7: F_n=6364 (0.069s)
+T1 n=8: F_n=14564 (0.210s)
+T1 n=9: F_n=29152 (0.522s)
+T4: 945/945 agreements (0.062s)
+T5 n=4 S0=[]: 300/300 (0.24s)
+T5 n=5 S0=[[2, 2]]: 300/300 (1.45s)
+T5 n=5 S0=[[0, 0]]: 300/300 (1.74s)
+T6 n=3 S0=[(0, 0)]: count=0 nodes=31 sec=0.001 complete=True
+T6 n=3 S0=[(1, 0)]: count=0 nodes=31 sec=0.001 complete=True
+T6 n=3 S0=[(2, 0)]: count=0 nodes=32 sec=0.001 complete=True
+T6 n=3 S0=[(0, 1)]: count=0 nodes=22 sec=0.001 complete=True
+T6 n=3 S0=[(1, 1)]: count=6 nodes=44 sec=0.002 complete=True
+T6 n=3 S0=[(2, 1)]: count=0 nodes=21 sec=0.001 complete=True
+T6 n=3 S0=[(0, 2)]: count=0 nodes=27 sec=0.001 complete=True
+T6 n=3 S0=[(1, 2)]: count=0 nodes=25 sec=0.001 complete=True
+T6 n=3 S0=[(2, 2)]: count=0 nodes=29 sec=0.001 complete=True
+T6 n=4 S0=[]: count=0 nodes=385 sec=0.255 complete=True
+T6 n=5 S0=[(0, 0)]: count=0 nodes=867 sec=0.288 complete=True
+T6 n=5 S0=[(1, 0)]: count=0 nodes=867 sec=0.350 complete=True
+T6 n=5 S0=[(2, 0)]: count=0 nodes=869 sec=0.367 complete=True
+T6 n=5 S0=[(1, 1)]: count=0 nodes=1302 sec=0.776 complete=True
+T6 n=5 S0=[(2, 1)]: count=0 nodes=1164 sec=0.623 complete=True
+T6 n=5 S0=[(2, 2)]: count=0 nodes=1123 sec=0.645 complete=True
+T7 GameTable(3): safe_positions=298 empty_N=True (0.00s)
+T7 n=3 c=(0, 0) root_N=False edges=28 maxm=4
+T7 n=3 c=(1, 0) root_N=False edges=28 maxm=4
+T7 n=3 c=(2, 0) root_N=False edges=28 maxm=4
+T7 n=3 c=(0, 1) root_N=False edges=28 maxm=4
+T7 n=3 c=(1, 1) root_N=False edges=28 maxm=4
+T7 n=3 c=(2, 1) root_N=False edges=28 maxm=4
+T7 n=3 c=(0, 2) root_N=False edges=28 maxm=4
+T7 n=3 c=(1, 2) root_N=False edges=28 maxm=4
+T7 n=3 c=(2, 2) root_N=False edges=28 maxm=4
+T7 GameTable(5): safe_positions=151394 empty_N=True (2.15s)
+T7 n=5 c=(0, 0) root_N=True edges=38 maxm=9
+T7 n=5 c=(1, 0) root_N=True edges=66 maxm=11
+T7 n=5 c=(2, 0) root_N=False edges=58 maxm=11
+T7 n=5 c=(1, 1) root_N=False edges=106 maxm=12
+T7 n=5 c=(2, 1) root_N=True edges=52 maxm=10
+T7 n=5 c=(2, 2) root_N=False edges=106 maxm=12
+Wrote D:\tmp\kyouen-orch-20261219\wp1_rerun\results.json in 9.82s

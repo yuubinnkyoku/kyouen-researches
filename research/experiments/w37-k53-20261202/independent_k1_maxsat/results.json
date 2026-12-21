@@ -1,0 +1,387 @@
+{
+ "run_cpsat.json": {
+  "n": 294,
+  "m": 6048,
+  "time_limit": 330.0,
+  "workers": 4,
+  "status": "FEASIBLE",
+  "alpha": 31,
+  "witness": [
+   6,
+   7,
+   16,
+   25,
+   30,
+   34,
+   46,
+   52,
+   63,
+   74,
+   82,
+   87,
+   89,
+   93,
+   105,
+   108,
+   111,
+   120,
+   122,
+   143,
+   145,
+   159,
+   165,
+   188,
+   195,
+   213,
+   217,
+   237,
+   272,
+   277,
+   288
+  ],
+  "witness_edges_inside": 0,
+  "objective": 31.0,
+  "best_bound": 43.0,
+  "wall": 330.31
+ },
+ "run_maxsat_rc2_k32.json": {
+  "n": 294,
+  "m": 6048,
+  "solver": "cadical195",
+  "time_limit": 300.0,
+  "hard": 6048,
+  "soft": 294,
+  "res": "ERROR",
+  "error": "NotImplementedError('Incremental mode is not supported by CaDiCaL.')",
+  "solve_s": 0.04
+ },
+ "run_milp_highs.json": {
+  "n": 294,
+  "m": 6048,
+  "rows": 6096,
+  "time_limit": 330.0,
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+  "wall": 330.26,
+  "alpha_lb": 31,
+  "witness": [
+   6,
+   8,
+   13,
+   14,
+   30,
+   36,
+   64,
+   92,
+   97,
+   103,
+   109,
+   123,
+   126,
+   138,
+   144,
+   151,
+   154,
+   155,
+   165,
+   167,
+   186,
+   188,
+   190,
+   210,
+   215,
+   222,
+   253,
+   257,
+   276,
+   287,
+   290
+  ],
+  "witness_edges_inside": 0,
+  "objective": -31.000000000000004,
+  "alpha_ub": 44.0,
+  "nodes": 10677,
+  "gap": 0.41935483870967727
+ },
+ "build_check.json": {
+  "3": {
+   "points": 40,
+   "lines": 40,
+   "H": 27,
+   "H_deg": [
+    8
+   ],
+   "H_edges": 108,
+   "Hp": 18,
+   "Hp_deg": [
+    5,
+    8
+   ],
+   "Hp_edges": 48,
+   "chart_mismatch": 0,
+   "ls_best": 6
+  },
+  "5": {
+   "points": 156,
+   "lines": 156,
+   "H": 125,
+   "H_deg": [
+    24
+   ],
+   "H_edges": 1500,
+   "Hp": 100,
+   "Hp_deg": [
+    19,
+    24
+   ],
+   "Hp_edges": 960,
+   "chart_mismatch": 0,
+   "ls_best": 17
+  },
+  "7": {
+   "points": 400,
+   "lines": 400,
+   "H": 343,
+   "H_deg": [
+    48
+   ],
+   "H_edges": 8232,
+   "Hp": 294,
+   "Hp_deg": [
+    41,
+    48
+   ],
+   "Hp_edges": 6048,
+   "chart_mismatch": 0,
+   "board_points": 400,
+   "board_lines": 400,
+   "board_lines_identical": true,
+   "sib_H": [
+    343,
+    8232
+   ],
+   "fibres": 49,
+   "fibre_sizes": [
+    6
+   ],
+   "cosets": {
+    "1": 49,
+    "4": 49,
+    "5": 49,
+    "2": 49,
+    "3": 49,
+    "6": 49
+   },
+   "coset_lines": 48,
+   "coset_line_sizes": [
+    7
+   ],
+   "ls_best": 31,
+   "H_iset": 32,
+   "witness_H32_board_points": [
+    8,
+    114,
+    126,
+    128,
+    147,
+    148,
+    164,
+    183,
+    188,
+    192,
+    200,
+    203,
+    207,
+    211,
+    215,
+    224,
+    228,
+    233,
+    243,
+    247,
+    261,
+    272,
+    275,
+    283,
+    299,
+    312,
+    318,
+    332,
+    340,
+    344,
+    367,
+    368
+   ],
+   "board_lines_with_2plus": 0
+  }
+ },
+ "calibration_cpsat.json": [
+  {
+   "q": 3,
+   "n": 27,
+   "m": 108,
+   "chart_mismatch": 0,
+   "status": "OPTIMAL",
+   "alpha": 6,
+   "witness_edges_inside": 0,
+   "objective": 6.0,
+   "bound": 6.0,
+   "wall": 0.03
+  },
+  {
+   "q": 5,
+   "n": 125,
+   "m": 1500,
+   "chart_mismatch": 0,
+   "status": "OPTIMAL",
+   "alpha": 17,
+   "witness_edges_inside": 0,
+   "objective": 17.0,
+   "bound": 17.0,
+   "wall": 1.01
+  }
+ ],
+ "lp_bound.json": {
+  "lp_edges_cliques": 48.0,
+  "rows": 6096
+ },
+ "omega.json": {
+  "n": 294,
+  "omega": 7,
+  "max_clique": [
+   245,
+   253,
+   261,
+   269,
+   277,
+   285,
+   293
+  ],
+  "nonedges_inside": 0,
+  "verdict": "omega(H') = 7"
+ },
+ "verify_witness_out.json": {
+  "graph": {
+   "size": 31,
+   "edges_inside": 0,
+   "ok": true
+  },
+  "coordinates": {
+   "pairs": 465,
+   "collinear": 0,
+   "ok": true
+  },
+  "H_32set": {
+   "pairs": 496,
+   "collinear": 0,
+   "ok": true
+  },
+  "board": {
+   "points": 400,
+   "lines": 400,
+   "witness_board_points": [
+    8,
+    114,
+    126,
+    128,
+    147,
+    148,
+    164,
+    183,
+    188,
+    192,
+    200,
+    203,
+    207,
+    211,
+    215,
+    224,
+    228,
+    233,
+    243,
+    247,
+    261,
+    272,
+    275,
+    283,
+    299,
+    312,
+    318,
+    332,
+    340,
+    344,
+    367,
+    368
+   ],
+   "line_hit_histogram": {
+    "1": 256,
+    "0": 144
+   },
+   "lines_with_2plus": 0,
+   "ok": true
+  },
+  "verdict": "PASS: 31 independent in Hprime, 32 in H (with p0=(1,0,0,0)), 33 in W(3,7); 0 board lines with >=2",
+  "board_33": {
+   "size": 33,
+   "p0_board_label": 57,
+   "points": [
+    8,
+    57,
+    114,
+    126,
+    128,
+    147,
+    148,
+    164,
+    183,
+    188,
+    192,
+    200,
+    203,
+    207,
+    211,
+    215,
+    224,
+    228,
+    233,
+    243,
+    247,
+    261,
+    272,
+    275,
+    283,
+    299,
+    312,
+    318,
+    332,
+    340,
+    344,
+    367,
+    368
+   ],
+   "line_hit_histogram": {
+    "1": 264,
+    "0": 136
+   },
+   "lines_with_2plus": 0,
+   "ok": true
+  }
+ },
+ "_summary": {
+  "alpha_Hprime_lb": 31,
+  "alpha_Hprime_ub_inherited": 42,
+  "K1_range": [
+   33,
+   43
+  ],
+  "closed": false,
+  "structural_floor_for_clique_cover": 42,
+  "omega_Hprime": 7,
+  "lp_edges_plus_48_cliques": 48.0,
+  "computed_dual_bounds": {
+   "cpsat": 43,
+   "highs": 44
+  },
+  "note": "no solver certified UNSAT for IS>=32 within ~330 s; SAT totalizer/MaxSAT did not terminate"
+ }
+}

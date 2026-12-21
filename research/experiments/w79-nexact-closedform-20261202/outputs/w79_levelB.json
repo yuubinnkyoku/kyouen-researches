@@ -1,0 +1,679 @@
+{
+ "bodies": [
+  {
+   "q": 2,
+   "p": 2,
+   "m": 1,
+   "G": 6,
+   "nSubsets": 0,
+   "nOrbits": 0,
+   "nExactCensus": 0,
+   "nExactFormula": 0,
+   "nExactMatch": true,
+   "sum36": 0,
+   "sum36Pred": 0,
+   "sumMatch": true,
+   "absorption": [],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 1
+  },
+  {
+   "q": 3,
+   "p": 3,
+   "m": 1,
+   "G": 24,
+   "nSubsets": 0,
+   "nOrbits": 0,
+   "nExactCensus": 0,
+   "nExactFormula": 0,
+   "nExactMatch": true,
+   "sum36": 0,
+   "sum36Pred": 0,
+   "sumMatch": true,
+   "absorption": [],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 1
+  },
+  {
+   "q": 4,
+   "p": 2,
+   "m": 2,
+   "G": 60,
+   "nSubsets": 0,
+   "nOrbits": 0,
+   "nExactCensus": 0,
+   "nExactFormula": 0,
+   "nExactMatch": true,
+   "sum36": 0,
+   "sum36Pred": 0,
+   "sumMatch": true,
+   "absorption": [],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 4
+  },
+  {
+   "q": 5,
+   "p": 5,
+   "m": 1,
+   "G": 120,
+   "nSubsets": 1,
+   "nOrbits": 1,
+   "nExactCensus": 0,
+   "nExactFormula": 0,
+   "nExactMatch": true,
+   "sum36": 3,
+   "sum36Pred": 3,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 120,
+     "s": 10,
+     "orbitSize": 1,
+     "type": "S5",
+     "orderProfile": {
+      "1": 1,
+      "2": 25,
+      "3": 20,
+      "4": 30,
+      "5": 24,
+      "6": 20
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 10
+  },
+  {
+   "q": 7,
+   "p": 7,
+   "m": 1,
+   "G": 336,
+   "nSubsets": 28,
+   "nOrbits": 1,
+   "nExactCensus": 0,
+   "nExactFormula": 0,
+   "nExactMatch": true,
+   "sum36": 3,
+   "sum36Pred": 3,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 28,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 8
+  },
+  {
+   "q": 8,
+   "p": 2,
+   "m": 3,
+   "G": 504,
+   "nSubsets": 84,
+   "nOrbits": 1,
+   "nExactCensus": 1,
+   "nExactFormula": 1,
+   "nExactMatch": true,
+   "sum36": 6,
+   "sum36Pred": 6,
+   "sumMatch": true,
+   "absorption": [],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 10
+  },
+  {
+   "q": 9,
+   "p": 3,
+   "m": 2,
+   "G": 720,
+   "nSubsets": 210,
+   "nOrbits": 2,
+   "nExactCensus": 0,
+   "nExactFormula": 0,
+   "nExactMatch": true,
+   "sum36": 6,
+   "sum36Pred": 6,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 24,
+     "s": 4,
+     "orbitSize": 30,
+     "type": "S4",
+     "orderProfile": {
+      "1": 1,
+      "2": 9,
+      "3": 8,
+      "4": 6
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 18
+  },
+  {
+   "q": 11,
+   "p": 11,
+   "m": 1,
+   "G": 1320,
+   "nSubsets": 924,
+   "nOrbits": 4,
+   "nExactCensus": 1,
+   "nExactFormula": 1,
+   "nExactMatch": true,
+   "sum36": 9,
+   "sum36Pred": 9,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 110,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 76
+  },
+  {
+   "q": 13,
+   "p": 13,
+   "m": 1,
+   "G": 2184,
+   "nSubsets": 3003,
+   "nOrbits": 5,
+   "nExactCensus": 0,
+   "nExactFormula": 0,
+   "nExactMatch": true,
+   "sum36": 9,
+   "sum36Pred": 9,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 182,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    },
+    {
+     "stabSize": 24,
+     "s": 4,
+     "orbitSize": 91,
+     "type": "S4",
+     "orderProfile": {
+      "1": 1,
+      "2": 9,
+      "3": 8,
+      "4": 6
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 15
+  },
+  {
+   "q": 16,
+   "p": 2,
+   "m": 4,
+   "G": 4080,
+   "nSubsets": 12376,
+   "nOrbits": 8,
+   "nExactCensus": 2,
+   "nExactFormula": 2,
+   "nExactMatch": true,
+   "sum36": 12,
+   "sum36Pred": 12,
+   "sumMatch": true,
+   "absorption": [],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 114
+  },
+  {
+   "q": 17,
+   "p": 17,
+   "m": 1,
+   "G": 4896,
+   "nSubsets": 18564,
+   "nOrbits": 10,
+   "nExactCensus": 1,
+   "nExactFormula": 1,
+   "nExactMatch": true,
+   "sum36": 15,
+   "sum36Pred": 15,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 408,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    },
+    {
+     "stabSize": 24,
+     "s": 4,
+     "orbitSize": 204,
+     "type": "S4",
+     "orderProfile": {
+      "1": 1,
+      "2": 9,
+      "3": 8,
+      "4": 6
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 118
+  },
+  {
+   "q": 19,
+   "p": 19,
+   "m": 1,
+   "G": 6840,
+   "nSubsets": 38760,
+   "nOrbits": 13,
+   "nExactCensus": 2,
+   "nExactFormula": 2,
+   "nExactMatch": true,
+   "sum36": 15,
+   "sum36Pred": 15,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 570,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 181
+  },
+  {
+   "q": 23,
+   "p": 23,
+   "m": 1,
+   "G": 12144,
+   "nSubsets": 134596,
+   "nOrbits": 22,
+   "nExactCensus": 3,
+   "nExactFormula": 3,
+   "nExactMatch": true,
+   "sum36": 21,
+   "sum36Pred": 21,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 1012,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 385
+  },
+  {
+   "q": 25,
+   "p": 5,
+   "m": 2,
+   "G": 15600,
+   "nSubsets": 230230,
+   "nOrbits": 28,
+   "nExactCensus": 3,
+   "nExactFormula": 3,
+   "nExactMatch": true,
+   "sum36": 21,
+   "sum36Pred": 21,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 120,
+     "s": 10,
+     "orbitSize": 130,
+     "type": "S5",
+     "orderProfile": {
+      "1": 1,
+      "2": 25,
+      "3": 20,
+      "4": 30,
+      "5": 24,
+      "6": 20
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 621
+  },
+  {
+   "q": 27,
+   "p": 3,
+   "m": 3,
+   "G": 19656,
+   "nSubsets": 376740,
+   "nOrbits": 34,
+   "nExactCensus": 4,
+   "nExactFormula": 4,
+   "nExactMatch": true,
+   "sum36": 24,
+   "sum36Pred": 24,
+   "sumMatch": true,
+   "absorption": [],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 962
+  },
+  {
+   "q": 29,
+   "p": 29,
+   "m": 1,
+   "G": 24360,
+   "nSubsets": 593775,
+   "nOrbits": 42,
+   "nExactCensus": 3,
+   "nExactFormula": 3,
+   "nExactMatch": true,
+   "sum36": 27,
+   "sum36Pred": 27,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 24,
+     "s": 4,
+     "orbitSize": 1015,
+     "type": "S4",
+     "orderProfile": {
+      "1": 1,
+      "2": 9,
+      "3": 8,
+      "4": 6
+     }
+    },
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 2030,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 1521
+  },
+  {
+   "q": 31,
+   "p": 31,
+   "m": 1,
+   "G": 29760,
+   "nSubsets": 906192,
+   "nOrbits": 51,
+   "nExactCensus": 4,
+   "nExactFormula": 4,
+   "nExactMatch": true,
+   "sum36": 27,
+   "sum36Pred": 27,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 2480,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 3120
+  },
+  {
+   "q": 32,
+   "p": 2,
+   "m": 5,
+   "G": 32736,
+   "nSubsets": 1107568,
+   "nOrbits": 53,
+   "nExactCensus": 5,
+   "nExactFormula": 5,
+   "nExactMatch": true,
+   "sum36": 30,
+   "sum36Pred": 30,
+   "sumMatch": true,
+   "absorption": [],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 4141
+  },
+  {
+   "q": 37,
+   "p": 37,
+   "m": 1,
+   "G": 50616,
+   "nSubsets": 2760681,
+   "nOrbits": 83,
+   "nExactCensus": 4,
+   "nExactFormula": 4,
+   "nExactMatch": true,
+   "sum36": 33,
+   "sum36Pred": 33,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 4218,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    },
+    {
+     "stabSize": 24,
+     "s": 4,
+     "orbitSize": 2109,
+     "type": "S4",
+     "orderProfile": {
+      "1": 1,
+      "2": 9,
+      "3": 8,
+      "4": 6
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 7922
+  },
+  {
+   "q": 41,
+   "p": 41,
+   "m": 1,
+   "G": 68880,
+   "nSubsets": 5245786,
+   "nOrbits": 112,
+   "nExactCensus": 5,
+   "nExactFormula": 5,
+   "nExactMatch": true,
+   "sum36": 39,
+   "sum36Pred": 39,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 24,
+     "s": 4,
+     "orbitSize": 2870,
+     "type": "S4",
+     "orderProfile": {
+      "1": 1,
+      "2": 9,
+      "3": 8,
+      "4": 6
+     }
+    },
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 5740,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 16011
+  },
+  {
+   "q": 43,
+   "p": 43,
+   "m": 1,
+   "G": 79464,
+   "nSubsets": 7059052,
+   "nOrbits": 127,
+   "nExactCensus": 6,
+   "nExactFormula": 6,
+   "nExactMatch": true,
+   "sum36": 39,
+   "sum36Pred": 39,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 6622,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 20732
+  },
+  {
+   "q": 47,
+   "p": 47,
+   "m": 1,
+   "G": 103776,
+   "nSubsets": 12271512,
+   "nOrbits": 164,
+   "nExactCensus": 7,
+   "nExactFormula": 7,
+   "nExactMatch": true,
+   "sum36": 45,
+   "sum36Pred": 45,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 8648,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 41431
+  },
+  {
+   "q": 49,
+   "p": 7,
+   "m": 2,
+   "G": 117600,
+   "nSubsets": 15890700,
+   "nOrbits": 185,
+   "nExactCensus": 6,
+   "nExactFormula": 6,
+   "nExactMatch": true,
+   "sum36": 45,
+   "sum36Pred": 45,
+   "sumMatch": true,
+   "absorption": [
+    {
+     "stabSize": 12,
+     "s": 1,
+     "orbitSize": 9800,
+     "type": "D12",
+     "orderProfile": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     }
+    },
+    {
+     "stabSize": 24,
+     "s": 4,
+     "orbitSize": 4900,
+     "type": "S4",
+     "orderProfile": {
+      "1": 1,
+      "2": 9,
+      "3": 8,
+      "4": 6
+     }
+    }
+   ],
+   "stab6NonFreeOrbits": 0,
+   "wallMs": 52654
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+[109th] independent recheck of the 108th kit (audit-only)
+[1] rebuild: 36 clean pairs, fit 1.1229 -0.01657, LOO env 0.0191; 141 rows (37/53/51)
+    ledger basis partition: 101 MEASURED + 3 ALREADY_GATE (574/582/585) + 16+2 heuristic + 53 bound = 175
+[2] independent statistics: holdout cov 56.8/90.6/78.4% (80-band), median-ratio range [0.816, 1.280],
+    LOO cov 46.8/76.6%, lc80 0.849 (cov 81.1%), transfer worst 0.0030 vs env 0.0191,
+    independent bootstrap p = 0.257 (published LCG p = 0.271; same conclusion: within noise)
+    battery: 323M [264M, 414M], escalation 2.8%/5.9%, P(0) 0.218
+[3] published report: 0 discrepancies
+[4] published addendum: 71 rows x 15 cells verified (0 mismatches)
+    r529 watch value 10897398 verified against the recovered premeasure CSV (single-pass row)
+[5] negative controls A/B/C all fire
+[6] observations: FRONT defined-but-unused in the 108th script; the recovered
+    premeasure CSV was fetched but never opened by it (hardcoded watch value)
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping.

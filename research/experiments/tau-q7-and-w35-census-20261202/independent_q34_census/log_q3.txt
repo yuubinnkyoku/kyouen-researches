@@ -1,0 +1,12 @@
+q=3: points=40 lines=40
+q=3 transversals with m=0 (would-be ovoids): 0 (0.064s)
+[canonical] seed=None spread=10 lines, found 360 distinct 11-point sets, non-blocking=0, spread 0.00s enum 2.50s
+[random-1] seed=1 spread=10 lines, found 360 distinct 11-point sets, non-blocking=0, spread 0.00s enum 4.50s
+[random-2] seed=2 spread=10 lines, found 360 distinct 11-point sets, non-blocking=0, spread 0.00s enum 1.46s
+all spreads agree: 360 distinct 11-point blocking sets
+line histograms: {'n1=36,n2=4,n3=0,n4=0,n0=0': 360}
+collinear pairs: 240, |D(x,y)| = 22 (expect 2q^2+q+1 = 22)
+11-point blocking sets inside some double pencil: 360
+double-pencil equality structure (forced, U whole, W whole, comp sizes): [(True, True, True, (0, 0, 0, 0, 0, 0))]
+number of (x,y) pairs per double-pencil set: {4: 360}
+total 8.783s -> results_q3.json

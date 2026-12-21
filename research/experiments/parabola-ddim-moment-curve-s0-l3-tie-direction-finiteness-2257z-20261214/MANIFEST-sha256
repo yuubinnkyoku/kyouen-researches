@@ -1,0 +1,14 @@
+# MANIFEST-sha256: tie-direction-finiteness kit (s0 2257z, 2026-12-14)
+# Verifier: stdlib-only, deterministic, no timestamps. 3 runs byte-identical
+# (run1/2/3.log and tdf-log.json sha256-identical across runs; .err empty).
+# Verdict: TIEDIRFIN_OK checks=803523 failures=0
+
+4cee9b1c9cfcb3c6ebd00e5409d6d03af140eb26bc93b2acc2e2f77c439ee28b  scripts/tie_direction_finiteness.py
+b9325b07b0df07ad847a1c4fdf09dc52ed2d9d226166334e29b1f6116e4064ac  README.md
+66eb443a07e89732d85a96dbc09e33dcde4c4afe59bd848dc375fc5e7515c359  output/run1.log
+66eb443a07e89732d85a96dbc09e33dcde4c4afe59bd848dc375fc5e7515c359  output/run2.log
+66eb443a07e89732d85a96dbc09e33dcde4c4afe59bd848dc375fc5e7515c359  output/run3.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/run1.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/run2.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/run3.err
+cc6cc1ea2424da12d21f34d01fd6c229e0f0da14ce6589969cbb35c7f520fa21  output/tdf-log.json

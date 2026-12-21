@@ -1,0 +1,12 @@
+PASS CHK-SELFTEST-RAT :: rational add/mul/sub/div/cmp/reduce
+PASS CHK-SELFTEST-CONST :: sqrt2<=17/12 (289>=288), sqrt2/2<=17/24 (578>=576), pi/2<=11/7, uppers tight
+PASS CHK-LAMBDA :: l_B=187/84 n, caseA 187/42<=187/21, 4*l_B=187/21, 4*sqrt2=17/3, total=102/7 n
+PASS CHK-MAIN-POLY :: P(17)=14840828861/385875000 > 0, Pp(17)=115608437491/385875000 > 0, 3*17-A=53227654021/1543500000 > 0 => maxCircle(n) < n for all n >= 4913
+PASS CHK-MAIN-SPOT :: 195 values of n in [4913,5100]+samples, integer-D bound < n; tightest n=4913 slack~33.9
+PASS CHK-SN-K2482 :: regime-aware thresholds reproduce K2482 k=7..14 (17/32/53/82/118/164/218/284)
+PASS CHK-SN-UNIV :: universal regime-aware table k=8..73 (n up to 60000), thresholds non-decreasing, up-set verified
+PASS CHK-SN-EXACT-LARGE :: LB'(n) non-decreasing on [4913,60000], LB'(4913)=32, thresholds k=30..73
+PASS CHK-SN-SAFE-ODD :: LB''(133)=11, LB''(4911)=LB'(4913)=32 (continuity at the regime boundary)
+PASS CHK-MN-COMPOSITE :: open set = odd n in [133,4911], count=2390 (expected 2390), M(n) in {n,n+1} there
+PASS CHK-ASYM :: report only: LB'(n)/(6n)^(1/3) = {"4913":1.0358987447512558,"10000":1.047289557604523,"20000":1.0339743392474783,"60000":1.026176409450462}
+CIRCLE-JARNIK-UNIVERSAL OK checks=11 bad=0

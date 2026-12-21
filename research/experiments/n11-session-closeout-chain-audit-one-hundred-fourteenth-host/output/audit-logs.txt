@@ -1,0 +1,95 @@
+=== n11 114th host audit log, kit 7 (audit-only) ===
+Date: 2026-12-04. Host: 114th long-term-lane execution, seventh and
+closing kit of the session. Audit-only (no compiler toolchain, no git
+binary, direct network 403, python3 only, GitHub via the connector
+API). No measurements; everything below is machine-verified arithmetic
+on published bytes and connector-observed commit metadata only.
+
+--- Section A: why this kit exists ---
+Kits 1-6 of this session each verified one 113th publication. No
+earlier kit covered the session's own publication layer: whether all
+six kits are present and blob-exact at the current HEAD, whether the
+interleaved commits of other lanes touched any n11 path (which would
+invalidate the kits' input-blob verifications), and whether the six
+outputs are mutually consistent. Kit 7 closes that gap with one
+machine-checked record.
+
+--- Section B: session-window commit graph ---
+The window [start ea86bc9d, HEAD f5830b4b] holds 11 distinct commits
+with strictly increasing timestamps (15:10:44Z -> 15:42:06Z). The
+session start ea86bc9d is itself one of the 5 non-n11 commits
+(another lane's harvest); the HEAD f5830b4b is kit 6's own commit.
+The 6 kit commits (e4a5cf05 kit1, 4ec88265 kit2, c7da13e0 kit3,
+4d8a4e11 kit4, 982831f8 kit5, f5830b4b kit6) each touched exactly 5
+paths: their own README, script, output x2, and log - 30 distinct
+paths, all inside the respective kit namespaces. The 5 interleaved
+non-n11 commits (ea86bc9d w37-3ovoid harvest x30 paths, d53e185b /
+50378a8c / 19d01bae row-full-maximal-counts x13 paths, 58451b11
+w37-3ovoid-modular + K1655/K1660 x6 paths; 49 paths total) touch 0
+paths containing "n11", and the two path sets are disjoint. Namespace
+isolation holds, so every input-blob verification published by kits
+1-6 remains valid at the closeout HEAD.
+
+--- Section C: the 18 published artifacts ---
+All 18 artifacts (6 kits x script/output/audit-log) are git-blob-sha1
+exact against the SHAs the connector returned at the closeout HEAD
+(fetched fresh for this kit; the six scripts' full SHAs were
+recomputed locally from the fetched bytes and cross-checked against
+the API-reported prefixes). The 12 md5 self-claims (script + output)
+stated in the six audit logs' result sections and the 6 published
+line counts (39/34/36/41/43/57) all match this host's recomputation.
+
+--- Section D: unchanged re-execution of all six kits ---
+Each of the six published kit scripts was re-executed UNCHANGED once
+on this host: 6/6 exit 0 and byte-identical to the published outputs
+(kit1 fcc1fbff, kit2 2366f014, kit3 ec673d89, kit4 8adbc3df, kit5
+1932675b, kit6 509e9590). Each script already ran twice at
+publication and internally re-executes its 113th target twice per
+run, so this closeout re-fires the whole 113th verification chain
+once more; kit 6 thereby pulls the 112th kit 1 along for a fourth
+host pass, all byte-identical.
+
+--- Section E: cross-kit consistency ---
+The six published outputs share the exact 4-line UNKNOWN footer
+block, the shared instrument line "1.1229 -0.01657", and the
+"FAILURES: 0" verdict. Each kit's [1] line quotes the md5 of its
+113th target's published output (6182609a / 101a53a1 / 7a587b06 /
+a86b4e1b / 7c848867 / a2c023c7); all six quoted md5s equal the
+recomputed md5s of the 113th published bytes in the mirror at HEAD.
+The session's six verifications are thereby chained to the 113th
+publications in one machine check.
+
+--- Section F: negative controls ---
+A (one tampered blob-table SHA: flagged exactly 1/18), B (the kit-2
+audit-log output-md5 claim tampered by one hex digit: the claim no
+longer equals the recomputed md5), C (a fake n11 path injected into
+the row-full commit's path list: the isolation check fires), D (the
+kit-3 published "FAILURES: 0" tampered to 1: the consistency layer
+would flag it) all fire. A-D carry no-op replace guards.
+
+--- Section G: draft bug caught by this kit's own checks ---
+One draft bug: the first draft counted the session-window commits by
+summing the start, the 5 non-n11 commits, the 6 kit commits, and the
+head - 13 entries with ea86bc9d counted twice (it is both the
+session start and the first non-n11 commit) and f5830b4b twice (it
+is both the head and kit 6), and the strict-timestamp check failed on
+the duplicated start timestamp. The first run said exactly so
+(FAILURES: 1). Fixed by deduplicating into 11 distinct commits; the
+fixed script is deterministic.
+
+--- Section H: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed kit
+are byte-identical (determinism).
+Script: session-closeout-chain-audit-one-hundred-fourteenth-host.py
+  md5 038568d1eb8af5579871a6a173910807
+Output: second-host-verification.txt (30 lines)
+  md5 b72111201e26021d00025584ae6df91e
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103,
+16513 included) are UNKNOWN at all times. No verdict is consumed; all
+rows are adoption-pending scratch; WIN/LOSS adjudication belongs to
+the chain owner; nodes/wall_s are df-pn bookkeeping. This kit audits
+publication integrity and cross-kit consistency only; it is not
+evidence about any verdict, and no measurement has been made on this
+host.

@@ -1,0 +1,8 @@
+rows_total=53 measured=53 pending=0
+win=40 loss=10 indef=3
+win_rows=[969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 984, 986, 989, 991, 992, 993, 994, 995, 996, 999, 1001, 1002, 1003, 1004, 1005, 1007, 1008, 1010, 1012, 1013, 1015, 1016, 1017, 1018, 1020, 1021]
+indef_rows=[985, 1009, 1019]
+pending_rows=[]
+two_impl_measured=48 agree=48
+dupkey cross-check: intra 0; cross vs rows 1..968 = 0 (string-compared, machine-checked at prep 2026-12-06 and re-checkable via the awk one-liner in the lane README)
+BAD=0

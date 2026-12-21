@@ -1,0 +1,41 @@
+PASS worklist-pin probe-worklist.csv sha256 202992f5434aeeaa... (fleet pin)
+PASS r845(16901)==r1998(16686)-key key 1153203529339371520:288 legal 80 identical in pinned worklist (classes 16901/16686)
+PASS r845(16901)==r1998(16686)-gate-done gate .done '1 2933699 15000000' both sides WIN(1) @2,933,699 @15M
+PASS r845(16901)==r1998(16686)-gate-4pass 4/4 node-exact both rows (legal,is_or,budget,result,nodes,key) result=1 nodes=2933699 independent drivers
+PASS r845(16901)==r1998(16686)-input input.csv sha256 12442dde8a23ae6f... identical across lanes
+PASS r845(16901)==r1998(16686)-third-done third .done '1 3309259 15000000 pair-identical' both sides
+PASS r845(16901)==r1998(16686)-third-pair-lane1 lane 16901 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r845(16901)==r1998(16686)-third-pair-lane2 lane 16686b A/B node-identical fields 1-8,10- (wall excluded)
+PASS r845(16901)==r1998(16686)-third-crosslane A-side and B-side raw fields identical across the two lanes (row id and wall excluded by design)
+PASS r845(16901)==r1998(16686)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+PASS r870(19749)==r1980(16686)-key key 1153203598058848256:32 legal 80 identical in pinned worklist (classes 19749/16686)
+PASS r870(19749)==r1980(16686)-gate-done gate .done '2 2790916 15000000' both sides LOSS(2) @2,790,916 @15M
+PASS r870(19749)==r1980(16686)-gate-4pass 4/4 node-exact both rows (legal,is_or,budget,result,nodes,key) result=2 nodes=2790916 independent drivers
+PASS r870(19749)==r1980(16686)-input input.csv sha256 b171e65e14e655d6... identical across lanes
+PASS r870(19749)==r1980(16686)-third-done third .done '2 3151299 15000000 pair-identical' both sides
+PASS r870(19749)==r1980(16686)-third-pair-lane1 lane 19749 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r870(19749)==r1980(16686)-third-pair-lane2 lane 16686b A/B node-identical fields 1-8,10- (wall excluded)
+PASS r870(19749)==r1980(16686)-third-crosslane A-side and B-side raw fields identical across the two lanes (row id and wall excluded by design)
+PASS r870(19749)==r1980(16686)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+PASS r560(13758)==r1264(12857)-key key 1188950370345291808:0 legal 84 identical in pinned worklist (classes 13758/12857)
+PASS r560(13758)==r1264(12857)-gate-done gate .done '2 2314940 15000000' both sides LOSS(2) @2,314,940 @15M
+PASS r560(13758)==r1264(12857)-gate-4pass 4/4 node-exact both rows (legal,is_or,budget,result,nodes,key) result=2 nodes=2314940 independent drivers
+PASS r560(13758)==r1264(12857)-input input.csv sha256 be543b7875d2e1de... identical across lanes
+PASS r560(13758)==r1264(12857)-third-done third .done '2 2611493 15000000 pair-identical' on the third side (lane 12857); gate side (lane 120th) has no third raws by design
+PASS r560(13758)==r1264(12857)-third-pair lane 12857 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r560(13758)==r1264(12857)-VERIFIED-GATE-1THIRD gate two-row node-exact + third pair-identical on the measured side (fully-verified bar minus the absent gate-side third raws)
+PASS r696(16513)==r3014(34197)-key key 1152921505680588801:67109120 legal 86 identical in pinned worklist (classes 16513/34197)
+PASS r696(16513)==r3014(34197)-gate-done gate .done '1 10959714 15000000' both sides WIN(1) @10,959,714 @15M
+PASS r696(16513)==r3014(34197)-gate-4pass 4/4 node-exact both rows (legal,is_or,budget,result,nodes,key) result=1 nodes=10959714 independent drivers
+PASS r696(16513)==r3014(34197)-input input.csv sha256 dc73fba2ba97add4... identical across lanes
+PASS r696(16513)==r3014(34197)-third-done third .done '1 13066851 15000000 pair-identical' on the third side (lane 34197); gate side (lane 13758gate) has no third raws by design
+PASS r696(16513)==r3014(34197)-third-pair lane 34197 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r696(16513)==r3014(34197)-VERIFIED-GATE-1THIRD gate two-row node-exact + third pair-identical on the measured side (fully-verified bar minus the absent gate-side third raws)
+PASS r703(16513)==r1137(34263)-key key 1152921505680592896:67109120 legal 78 identical in pinned worklist (classes 16513/34263)
+PASS r703(16513)==r1137(34263)-gate-done gate .done '1 3306094 15000000' both sides WIN(1) @3,306,094 @15M
+PASS r703(16513)==r1137(34263)-gate-4pass 4/4 node-exact both rows (legal,is_or,budget,result,nodes,key) result=1 nodes=3306094 independent drivers
+PASS r703(16513)==r1137(34263)-input input.csv sha256 0a0cb5062bc4d9b7... identical across lanes
+PASS r703(16513)==r1137(34263)-third-done third .done '1 3804765 15000000 pair-identical' on the third side (lane 34263); gate side (lane 13758gate) has no third raws by design
+PASS r703(16513)==r1137(34263)-third-pair lane 34263 A/B node-identical fields 1-8,10- (wall excluded)
+PASS r703(16513)==r1137(34263)-VERIFIED-GATE-1THIRD gate two-row node-exact + third pair-identical on the measured side (fully-verified bar minus the absent gate-side third raws)
+SUPPD_OK=40 SUPPD_BAD=0

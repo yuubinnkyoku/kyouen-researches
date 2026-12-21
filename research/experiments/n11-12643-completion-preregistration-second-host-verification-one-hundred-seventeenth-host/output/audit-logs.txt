@@ -1,0 +1,90 @@
+=== n11 117th host audit log, kit 2 (audit-only) ===
+Date: 2026-12-04. Host: 117th long-term-lane execution, second kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 19 input git blob sha1s the 116th kit-2 verified are exact at
+current HEAD (19 unique blobs), plus the 116th kit-2 script, output
+and audit-log blobs (22 checks, 22 unique). The 116th script/output
+md5 self-claims (script 35e24907..., output efa21aba...) and the
+39-line output claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 116th kit-2 script was re-executed UNCHANGED twice inside this
+kit (and twice more out-of-kit before publication): all runs exit 0
+and are byte-identical to the published output (md5
+efa21abaf089e18ed8cafa5f94025fb1). Each run internally re-fires the
+115th, 114th, 113th and 112th chains once more, all byte-identical.
+The 116th kit 2 is now a two-host-verified publication.
+
+--- Section C: fifteenth structural variant ---
+Exact-rational fractions.Fraction arithmetic end-to-end for the
+model: hand-written quote-aware state-machine CSV splitter (no csv
+module, no regex), raw-moment normal equations by one-step Gaussian
+elimination, statistics.median, Decimal.ln() at prec 60 as the only
+transcendental ingress converted to an exact rational. The exact
+binomial tails are computed via a TERM-RECURRENCE route
+(t_i = t_{i-1} * ((n-i+1)/i) * p/(1-p); no Pascal row, no
+math.comb) - a fourth exact route after the 115th's direct
+summation, the complement route and the 116th's Pascal recurrence.
+An initial off-by-one in the term recurrence (tot seeded at
+P(X=k-1)) was caught by the kit's own string-equality check against
+the published fraction and fixed before publication; the fixed route
+is exact-identical to all three other routes on all three tails.
+Comparison discipline: the SAME tolerance convention the chain
+published (band endpoints 0.055M, boundary min 5e-9,
+print-convention string equality on the model line and the exact
+tails); no tolerance was adjusted after seeing a comparison.
+Re-derived and matched against the 116th's published text: the model
+line (OLS 1.1229 -0.01657 env 0.0191, r529 rank 30/37), the
+exact-tail fractions (P(X>=5) =
+13968080116759094678125/333446267951815307088493 and the two
+neighbours), the PCG32 10000-trial band line with its core/tail
+devs, and the boundary-distance line (min 1.05e-06). Domain anchors
+under the exact-rational fit: provenance closed (23-row overlap,
+capped 504, single-pass 529), ranks 30/37 + 16/37, 16-row ledger
+block, cap-count 5/37.
+
+--- Section D: new robustness layers ---
+(a) SplitMix64 as a NINTH generator (state +=
+    0x9E3779B97F4A7C15, standard finalizer, high-32 index
+    (z >> 33) % 37), 10000-trial band: P5 76.5M P50 100.1M P95
+    126.6M P0.5 65.1M P99.5 142.5M vs MT P5 76.9M P50 100.2M P95
+    126.7M P0.5 66.5M P99.5 141.6M (core dev 0.377M, tail dev
+    1.333M, inside the pre-registered band).
+(b) four-route exact identity: P(X>=5/6/7) of Binomial(15, 5/37)
+    agree exactly across the term-recurrence, Pascal-recurrence,
+    math.comb and complement routes.
+(c) rounding-boundary distance audit under the exact-rational core:
+    min distance 1.05e-06 over the 3 print-convention anchors
+    (threshold 1e-7), matching the 116th's published value.
+
+--- Section E: negative controls ---
+A/B/C/D re-fired under the exact-rational variant; NEW published-
+text controls E (116th PCG32 band endpoint 126.7M -> 136.7M), F
+(116th exact-tail fraction P(X>=7)) and G (116th boundary-distance
+min 1.05e-06 -> 1.15e-06) are all detected by this kit's own
+reverifiers, proving they read the published bytes. The reverifier
+accepts the untampered 116th text (guard). No-op replace guards
+throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism). One full kit run takes about 13
+seconds.
+Script: prereg-12643-completion-second-host-verification-one-hundred-seventeenth-host.py
+  md5 d519547e3c5a8357b3d621f6307aa83b
+Output: second-host-verification.txt (39 lines)
+  md5 86489b1a4281ed0a16b99fc3e9a4dafd
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the pre-registration
+verified here is a falsifiable planning prediction, not evidence about
+any verdict, and no measurement has been made on this host.

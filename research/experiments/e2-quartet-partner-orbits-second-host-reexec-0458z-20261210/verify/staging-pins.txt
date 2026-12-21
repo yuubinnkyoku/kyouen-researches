@@ -1,0 +1,30 @@
+verify/staging-pins.txt — e2-quartet-partner-orbits-second-host-reexec-0458z-20261210
+(input & published pin verification, second host)
+
+Fetched from yuubinnkyoku/kyouen-researches main, compared against original kit
+MANIFEST-sha256.txt of e2-quartet-partner-orbits-20261209:
+
+scripts/branches_110.txt
+  size    = 8216
+  sha256  = e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6
+  pin     = e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  MATCH
+
+scripts/quartet_partner_orbits.js
+  size    = 33986
+  sha256  = f7898aee1ae84971db17c5385ca8267c5e1a74155343d1b6302cc4f2c50419b2
+  pin     = f7898aee1ae84971db17c5385ca8267c5e1a74155343d1b6302cc4f2c50419b2  MATCH
+
+output/quartet_partner_orbits.log (published)
+  size    = 72618
+  sha256  = 69acc224abbcba4c57de214cc413d2ed447029915f271d08bf91665217ce5a83
+  pin     = 69acc224abbcba4c57de214cc413d2ed447029915f271d08bf91665217ce5a83  MATCH
+
+README.md (original kit)
+  sha256  = a9c2174e86097d9a8275032f77ae74c7b04426b6413ee0ae2590a343404e0bdd
+  pin     = a9c2174e86097d9a8275032f77ae74c7b04426b6413ee0ae2590a343404e0bdd  MATCH
+
+Note: this kit's pins match repo bytes directly (no +LF adjustment needed;
+the +LF law applies only to the 79ba75b5 family kit).
+
+Runtime per run: ~4m18s (pass1 bit cap 400k bits, pass2 step cap 3e6;
+4 centers record CF over-budget honestly, as published).

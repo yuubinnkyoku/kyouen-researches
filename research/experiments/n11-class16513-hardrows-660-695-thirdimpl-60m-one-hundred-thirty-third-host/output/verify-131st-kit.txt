@@ -1,0 +1,47 @@
+SECOND-HOST PUBLICATION-INTEGRITY VERIFICATION OF THE 131ST-HOST KIT
+(research/experiments/n11-class16513-thirdimpl-premeasure-one-hundred-thirty-first-host/)
+Performed 2026-12-05 by the 133rd host (this kit), audit-class environment
+(node v22.23.5, python3, no compilers, direct network 403, GitHub via connector).
+
+[1] Published-file sha256 vs MANIFEST-sha256: 13/13 exact.
+    README.md                          ae1d73f30e62ff04f23590f4b5dcdf9a83121d3fa8875d6e747ff1aedbf5617d
+    output/calibration-k18.txt         c2fab337a56e42ac8c73e24717125255ff5d6f9bfbc6960e1c817dc235953e36
+    output/raw-indet-15m.txt           d144345bb16194d06708e7244460dee4ccd6ffa6f46feab285df70e567422378
+    output/raw-indet-30m.txt           3c2e721ee06381b2f02c84cd640eda5c7497ec2f371e6b8724ae5883b285fc85
+    output/raw-passA.txt               17c469b6a4506afd72ef1f33b87e9c9b0910e1b8691ba81193ad8d5c982b2c09
+    output/raw-passB.txt               7cf7b26687f3942151b993e7232361333ab731d3fbbf15da28dcbd4741f87f53
+    output/results-...csv              6586312ed8fe193c71d06333ce039ebe7a103fd3553ea71e94e86b14152cbfbc
+    reference/frontier-inputs-...csv  86adbc05ea771c008ba75282cf71ec804e6254bca8a83b4ea75f88af312ec4fc
+    scen/input-manifest-651-703.txt    fac5e466c9a0cb2334570592c8dc1e07d7a68ca2544b0a350d0a76a5e853d1d6
+    scen/queue16513.csv                c01b6fad35627fce692488d85da09b930426412e61031d58217e5953083fb4fd
+    scripts/assemble_and_verify.py     b4383487ce488491a078b406038127ef6c1b5e5b61837d06c102cf65213f6418
+    scripts/driver16513b.sh            e5f3674bb51b217537046e7c3083332bed0437c9cac37407acf4e4084fd539fb
+    scripts/make_outputs.py            4ee16d5b8d761b0f3b42f377e4cebd36f4e7fc46fc1ebff9cb72835e36e08ad2
+    (each file fetched via connector get_file_contents, written locally,
+    sha256 computed and compared to the published MANIFEST line: all equal)
+
+[2] make_outputs.py re-run on the 131st host's raws (knowledge-mount copy,
+    131 per-row raw files): rc=0, raw-passA 73 lines / raw-passB 51 /
+    raw-indet-15m 20 / raw-indet-30m 2; all four consolidated files
+    BYTE-IDENTICAL to the published versions (cmp).
+
+[3] assemble_and_verify.py re-run on the same raws: rc=0, ALL_PASS.
+    rows accounted: 53/53  WIN(1): 44  LOSS(2): 7  INDET-at-30M: 2 [660, 695]
+    INDET15M escalated: 20 rows. third-node sum: 675806498
+    (= 615806498 resolving + 2 x 30000001 capped INDET).
+    Regenerated results CSV BYTE-IDENTICAL to the published
+    output/results-class16513-rows651-703.csv (diff empty).
+
+[4] Calibration pair (output/calibration-k18.txt) identical to the
+    knowledge-mount copy; both lines byte-exact k18 values
+    (3,206,199 nodes / ttOv 66,792 / result 2; wallS 9.57/9.58 excluded
+    from identity by protocol).
+
+[5] Cross-checks vs the knowledge-mount secondhost kit: scen/queue16513.csv,
+    scripts/assemble_and_verify.py, reference/frontier-inputs-16513-rows651-703.csv
+    all diff-identical to the published bytes.
+
+CONCLUSION: the 131st-host kit publication is byte-complete and internally
+consistent; its results CSV regenerates exactly from its raws on an
+independent host. No verdict is adopted by this record; all rows remain
+adoption-pending scratch (WIN-row adjudication belongs to the chain owner).

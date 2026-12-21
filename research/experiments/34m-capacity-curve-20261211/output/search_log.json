@@ -1,0 +1,396 @@
+{
+ "kit": "34m-capacity-curve-20261211",
+ "game": "q=4 curve game on B(3,4,m) = {0,1,2}x{0..3}x{0..m-1}, 12 vertical columns, column capacity 3, box capacity 36. Forbidden: 4 distinct points on a common circle or line.",
+ "note": "All node counts are DFS node counts of capsearch_ab2.js (v2) unless stated. v1/v2 equivalence was established pre-publication by identical node counts on shared levels. UNSAT levels for m=1..7 were run to completion with no timeout (pre-compaction session, logs in conversation record); this session re-confirmed m=1,2 with the independent third method bb_points_ab.js.",
+ "runs": [
+  {
+   "phase": "pre-compaction",
+   "m": 1,
+   "N": 7,
+   "result": "UNSAT",
+   "method": "bb_points B&B + capsearch v1 capacity model",
+   "nodes": null,
+   "note": "capacity(3,4,1)=6"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 2,
+   "N": 11,
+   "result": "UNSAT",
+   "method": "bb_points B&B + capsearch v1 capacity model",
+   "nodes": null,
+   "note": "capacity(3,4,2)=10"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 4,
+   "N": 16,
+   "result": "UNSAT",
+   "method": "capsearch v1+v2",
+   "nodes": null,
+   "note": "capacity(3,4,4)=15; calibration vs published values K1743/K1928"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 4,
+   "N": 17,
+   "result": "UNSAT",
+   "method": "capsearch v1+v2",
+   "nodes": null
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 5,
+   "N": 19,
+   "result": "UNSAT",
+   "method": "capsearch v2 (all profiles, no timeout)",
+   "nodes": 12004088
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 5,
+   "N": 18,
+   "result": "SAT",
+   "method": "capsearch v2",
+   "nodes": null,
+   "witness": "w5_18"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 6,
+   "N": 21,
+   "result": "UNSAT",
+   "method": "capsearch v2 (all profiles, no timeout); v1 node-count identical",
+   "nodes": 31317395
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 6,
+   "N": 20,
+   "result": "SAT",
+   "method": "capsearch v2 (+greedy assist)",
+   "nodes": null,
+   "witness": "w6_20"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 7,
+   "N": 23,
+   "result": "UNSAT",
+   "method": "capsearch v2 (all profiles, no timeout)",
+   "nodes": 13980222,
+   "note": "refutes m+16 at m=7: capacity(3,4,7)=22=m+15, exception band is m<=7"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 7,
+   "N": 22,
+   "result": "SAT",
+   "method": "capsearch v2",
+   "nodes": null,
+   "witness": "w7_22"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 8,
+   "N": 24,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst",
+   "nodes": 894785,
+   "witness": "w8_24",
+   "note": "= m+16"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 9,
+   "N": 25,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst",
+   "nodes": null,
+   "witness": "w9_25",
+   "note": "budget-perfect [1,15]"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 11,
+   "N": 27,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst",
+   "nodes": null,
+   "witness": "w11_27",
+   "note": "budget-perfect [1,19]"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 12,
+   "N": 28,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst",
+   "nodes": null,
+   "witness": "w12_28"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 13,
+   "N": 29,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst",
+   "nodes": null,
+   "witness": "w13_29",
+   "note": "budget-perfect [1,23]"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 14,
+   "N": 30,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst",
+   "nodes": null,
+   "witness": "w14_30",
+   "note": "budget-perfect [1,25]"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 15,
+   "N": 31,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst",
+   "nodes": null,
+   "witness": "w15_31"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 16,
+   "N": 32,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst",
+   "nodes": null,
+   "witness": "w16_32",
+   "note": "budget-perfect [1,29]"
+  },
+  {
+   "phase": "pre-compaction",
+   "m": 20,
+   "N": 36,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst, all-3s profile",
+   "nodes": 25267,
+   "ms": 8500,
+   "witness": "w20_36",
+   "note": "capacity(3,4,20)=36=ceil((3*12+3)/2): budget threshold = achievement threshold at the 4th box type"
+  },
+  {
+   "phase": "this-session",
+   "m": 19,
+   "N": 35,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst, profile [3x11,2] (pairs=34, budget=35, slack 1)",
+   "nodes": 200025,
+   "ms": 203998,
+   "witness": "w19_35",
+   "note": "capacity(3,4,19)=35=m+16 confirmed"
+  },
+  {
+   "phase": "this-session",
+   "m": 18,
+   "N": 34,
+   "result": "timeout-partial",
+   "method": "capsearch v2 tightfirst, profile pi=0 [3x11,1] (pairs=33=budget, tight)",
+   "nodes": 524288,
+   "ms": 107005,
+   "note": "100s cap run"
+  },
+  {
+   "phase": "this-session",
+   "m": 18,
+   "N": 34,
+   "result": "timeout-partial",
+   "method": "capsearch v2 tightfirst, profile pi=0 continued",
+   "nodes": 851968,
+   "ms": 284014,
+   "note": "280s cap run, same profile restarted (no ckpt line for incomplete profile)"
+  },
+  {
+   "phase": "this-session",
+   "m": 17,
+   "N": 33,
+   "result": "killed-no-result",
+   "method": "capsearch v2 tightfirst pi=0 [3x10,2,1] (pairs=31=budget, tight)",
+   "nodes": null,
+   "note": "~28 min grind, killed for diversification; 36 tight + 60 slack profiles total"
+  },
+  {
+   "phase": "this-session",
+   "m": 1,
+   "N": 7,
+   "result": "UNSAT",
+   "method": "bb_points_ab.js (independent third method, both predicates)",
+   "nodes": 1396,
+   "ms": 75,
+   "note": "re-confirmation of pre-compaction result"
+  },
+  {
+   "phase": "this-session",
+   "m": 2,
+   "N": 11,
+   "result": "UNSAT",
+   "method": "bb_points_ab.js (independent third method, both predicates)",
+   "nodes": 332810,
+   "ms": 3090,
+   "note": "re-confirmation of pre-compaction result"
+  },
+  {
+   "phase": "this-session",
+   "m": 18,
+   "N": 34,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst from pi=4 (slack-1 profile [3x10,2x2], pairs=32, budget=33); tight profiles pi=0..3 deferred via crafted skip-ckpt and remain UNEXPLORED",
+   "nodes": 1089284,
+   "ms": 543008,
+   "witness": "w18_34",
+   "note": "capacity(3,4,18)=34=m+16 confirmed; profile pi=4 in tightfirst order (5th by descending pairs)"
+  },
+  {
+   "phase": "this-session",
+   "m": 17,
+   "N": 33,
+   "result": "SAT",
+   "method": "prefix_search_ab.js seeded with w19/w20 family prefix cols0-3 = {0,1,2},{0,4,5},{1,5,6},{9,10,11}; tail profile [3x10,1,2] (pairs=31=budget, TIGHT)",
+   "nodes": 133573,
+   "ms": 102288,
+   "witness": "w17_33",
+   "note": "capacity(3,4,17)=33=m+16 confirmed; BUDGET-PERFECT [1,31]; prefix-seeded discovery: the witness shares the 4-column prefix of w16/w19/w20"
+  },
+  {
+   "phase": "this-session",
+   "m": 10,
+   "N": 26,
+   "result": "SAT",
+   "method": "capsearch v2 tightfirst from pi=508 (slack profiles, pairs=16, budget=17, slack 1); the 508 tight profiles (pairs=17) deferred via crafted skip-ckpt and remain UNEXPLORED at this level; witness found in the slack sweep, 22 slack profiles processed",
+   "nodes": 839929,
+   "ms": 48906,
+   "witness": "w10_26",
+   "note": "capacity(3,4,10)=26=m+16 confirmed; completes the curve m=8..20"
+  },
+  {
+   "phase": "this-session",
+   "m": 3,
+   "N": 14,
+   "result": "UNSAT",
+   "method": "bb_points_ab.js (independent third method, both predicates)",
+   "nodes": 25600630,
+   "ms": 66495,
+   "note": "re-confirmation of pre-compaction result, full cores"
+  },
+  {
+   "phase": "this-session",
+   "m": 5,
+   "N": 19,
+   "result": "UNSAT",
+   "method": "capsearch v2 with RATIONAL predicate (end-to-end re-run: quad generation + search)",
+   "nodes": 12004088,
+   "ms": 65104,
+   "note": "node count IDENTICAL to the pre-compaction ptolemy run (12,004,088): quad sets identical across predicates"
+  },
+  {
+   "phase": "this-session",
+   "m": 5,
+   "N": 19,
+   "result": "UNSAT",
+   "method": "capsearch v1 (independent implementation, ptolemy)",
+   "nodes": 12004088,
+   "ms": 85867,
+   "note": "node count IDENTICAL to v2 (12,004,088): triple agreement v2-ptolemy / v2-rat / v1-ptolemy"
+  }
+ ],
+ "augmentation_experiments": [
+  {
+   "base": "w16_32 (32 stones, B(3,4,16) subset of B(3,4,17))",
+   "target": [
+    17,
+    33
+   ],
+   "result": "no-single-add",
+   "free_positions_tried": 172,
+   "note": "SATURATED: every free position of B(3,4,17) completes a forbidden quad with a triple of the witness"
+  },
+  {
+   "base": "w16_32 in B(3,4,18)",
+   "target": [
+    18,
+    34
+   ],
+   "result": "no-single-add",
+   "free_positions_tried": 184,
+   "note": "SATURATED in B(3,4,18) too"
+  },
+  {
+   "base": "w15_31 in B(3,4,17)",
+   "target": [
+    17,
+    33
+   ],
+   "result": "no-single-add",
+   "free_positions_tried": 173,
+   "note": "SATURATED"
+  },
+  {
+   "base": "w20_36 truncated to m'=18 (32 stones)",
+   "target": [
+    18,
+    34
+   ],
+   "result": "no-single-add",
+   "free_positions_tried": 184,
+   "note": "SATURATED"
+  },
+  {
+   "base": "w20_36 truncated to m'=19 (33 stones)",
+   "target": [
+    19,
+    35
+   ],
+   "result": "no-single-add",
+   "free_positions_tried": 195,
+   "note": "SATURATED (but direct search found w19_35 anyway)"
+  },
+  {
+   "base": "w19_35 truncated to m'=18 (33 stones)",
+   "target": [
+    18,
+    34
+   ],
+   "result": "no-single-add",
+   "free_positions_tried": 183,
+   "note": "SATURATED"
+  },
+  {
+   "base": "w19_35 truncated to m'=17 (31 stones)",
+   "target": [
+    17,
+    33
+   ],
+   "result": "no-single-add",
+   "free_positions_tried": 173,
+   "note": "SATURATED"
+  },
+  {
+   "base": "w11_27 truncated to m'=10 (24 stones)",
+   "target": [
+    10,
+    26
+   ],
+   "result": "no-single-add",
+   "free_positions_tried": 96,
+   "note": "SATURATED"
+  }
+ ],
+ "structural_observation_saturation": "Every capacity witness found (m=1..9,11..16,19,20) and every height-truncation of one is SATURATED (maximal): no free position of the taller board can be added, each completes a forbidden quad with a triple of the configuration. Verified exhaustively (all free positions tried) for the 8 bases above. Consequence: augmentation from published witnesses cannot reach m=10/17/18; direct search required. Observation status: observed (not proved in general).",
+ "truncation_lattice": "Height-truncation of a valid configuration is always valid (safety is hereditary to subsets). Truncating witness w(m,N) to m'<m gives lower bounds N'(m') recorded in truncation_analysis output. Best truncation lower bounds per m'<m are dominated by the dedicated witnesses; the lattice is recorded in output/truncation_lattice.json.",
+ "prefix_search_method": {
+  "description": "prefix_search_ab.js: exact DFS with columns 0..p-1 FIXED to given masks, same prunes as capsearch_ab2 (P1 pair-sum bitmask, P2 byMax, P3 bySL, P4 budget). SAT-discovery only: exhaustion of the seeded tree proves nothing about other prefixes. Sanity: seeded m=19 N=35 with prefix [7,49,98,3584] finds a witness in 12,158 nodes / 9.2s (vs 200,025 nodes unseeded).",
+  "family_prefix": "cols 0..3 = {0,1,2},{0,4,5},{1,5,6},{9,10,11} (masks 7,49,98,3584) shared by w16_32 (col1={0,4} variant), w19_35, w20_36 and now w17_33",
+  "bugfix": "maskToOpt originally scanned h<60 with JS 1<<h (mod 32) producing ghost heights h+32; fixed to h<31. Caught by the m=19 sanity test returning 16 nodes/found:false despite w19_35 itself having the prefix."
+ },
+ "saturation_note_update": "w9_25, w16_32, w15_31, w20_36, trunc(w19_35,17/18), trunc(w11_27,10) all saturated; R&R (remove-readd) from these bases to depth j<=3 found nothing for m=10/17/18 targets; the actual witnesses for m=17/18 were found by slack-profile search and prefix-seeded search respectively."
+}

@@ -1,0 +1,11 @@
+w59 pairs q=7 NX=343 |G0|=115248
+pairs total=58653 expected=58653 ok=true
+predicted: tp1 classes=3 ; tp0 classes=4 (per-class sizes as derived)
+tp0c0: count=8232 (pred 8232 OK) orbits=1 OK stab=14 stab-div=true
+tp0c1: count=16464 (pred 16464 OK) orbits=1 OK stab=7 stab-div=true
+tp0c2: count=16464 (pred 16464 OK) orbits=1 OK stab=7 stab-div=true
+tp0c3: count=16464 (pred 16464 OK) orbits=1 OK stab=7 stab-div=true
+tp1c1: count=343 (pred 343 OK) orbits=1 OK stab=336 stab-div=true
+tp1c2: count=343 (pred 343 OK) orbits=1 OK stab=336 stab-div=true
+tp1c3: count=343 (pred 343 OK) orbits=1 OK stab=336 stab-div=true
+RESULT w59 pairs q=7: ALL PASS ms=50

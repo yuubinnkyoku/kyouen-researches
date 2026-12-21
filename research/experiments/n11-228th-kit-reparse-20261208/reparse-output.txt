@@ -1,0 +1,13 @@
+G1 parts 44813+44813=89626 bytes
+G2/G3 gate: 55 rows, win=[1509, 1512, 1538, 1544, 1557], loss=50, indef=[]
+G3 escalations: 8 rows, node counts match README
+G4 third: 55 rows parsed, resolved=53, third-indef=[1538, 1560]
+G4 third-only escalations: r1506 LOSS@16,949,575 / r1554 LOSS@17,590,668 (match README)
+G4 r1508 repaired pair: LOSS(2) @2,858,836 pair-identical (incident disclosure consistent)
+G5 results CSV: all per-row verdicts/caps/nodes re-derived identically
+G6 two-impl: measured=53 agree=53 disagree=[] gate-only=[1538, 1560]
+G7 facts/queue/input: keys+legal agree
+G8 k18cal: gate passes=2 unique=1 third=ok
+G9 dup partners: 6 forward pairs re-derived from pinned worklist (r1512 WIN-keyed dup r13013 flagged); intra 0; cross vs 1..1505 = 0
+G10 gate node totals: sum=477,214,621 max=26,474,150 (r1560)
+REPARSE_BAD=0

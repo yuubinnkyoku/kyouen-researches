@@ -1,0 +1,35 @@
+OK r6849 gate 4/4 node-exact result=2 nodes=6115460 (pin 6115460)
+OK r6849 gate key echo identical across pp1-4 (1152921642045800448/66112)
+OK r6849 third A/B pair-identical clean result=2 nodes=7010880 (pin 7010880)
+OK r6849.done == 2 6115460 15000000
+OK r6849.third.done == 2 7010880 15000000 pair-identical
+OK r6849 lane raws == registry r842 tuple ['2', '6115460', '15000000', '2', '7010880']
+OK r6851 gate 4/4 node-exact result=2 nodes=4159179 (pin 4159179)
+OK r6851 gate key echo identical across pp1-4 (1154047541952643072/66048)
+OK r6851 third A/B pair-identical clean result=2 nodes=4778031 (pin 4778031)
+OK r6851.done == 2 4159179 15000000
+OK r6851.third.done == 2 4778031 15000000 pair-identical
+OK r6851 lane raws == registry r1995 tuple ['2', '4159179', '15000000', '2', '4778031']
+OK r6869 gate 4/4 node-exact result=2 nodes=4719242 (pin 4719242)
+OK r6869 gate key echo identical across pp1-4 (1152921642046849024/66048)
+OK r6869 third A/B pair-identical clean result=2 nodes=5449443 (pin 5449443)
+OK r6869.done == 2 4719242 15000000
+OK r6869.third.done == 2 5449443 15000000 pair-identical
+OK r6869 lane raws == registry r6723 tuple ['2', '4719242', '15000000', '2', '5449443']
+OK r6907 gate 4/4 node-exact result=2 nodes=5755092 (pin 5755092)
+OK r6907 gate key echo identical across pp1-4 (1155454779414020096/131072)
+OK r6907 third A/B pair-identical clean result=2 nodes=6623275 (pin 6623275)
+OK r6907.done == 2 5755092 15000000
+OK r6907.third.done == 2 6623275 15000000 pair-identical
+OK r6907 lane raws == registry r835 tuple ['2', '5755092', '15000000', '2', '6623275']
+OK r6909 gate 4/4 node-exact result=2 nodes=5181462 (pin 5181462)
+OK r6909 gate key echo identical across pp1-4 (1155173304437309440/131328)
+OK r6909 third A/B pair-identical clean result=2 nodes=5984537 (pin 5984537)
+OK r6909.done == 2 5181462 15000000
+OK r6909.third.done == 2 5984537 15000000 pair-identical
+OK r6909 lane raws == registry r1994 tuple ['2', '5181462', '15000000', '2', '5984537']
+OK 20417 k18cal pp1/pp2 node-exact identical ('88', '0', '15000000', '2', '2794769')
+OK 20417 k18cal third clean result=2 nodes=3206199
+OK 20423 k18cal pp1/pp2 node-exact identical ('88', '0', '15000000', '2', '2794769')
+OK 20423 k18cal third clean result=2 nodes=3206199
+XCHECK0900Z_IND_OK=34 BAD=0

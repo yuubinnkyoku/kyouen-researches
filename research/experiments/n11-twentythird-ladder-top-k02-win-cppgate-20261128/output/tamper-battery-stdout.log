@@ -1,0 +1,6 @@
+T1: rc=1 FAIL-CLOSED :: G2 expected mismatch k02: 82,15000000,1,3036572 != 82,15000000,1,3036573
+T2: rc=1 FAIL-CLOSED :: G2 pair mismatch k02: ['82,15000000,1,3036573', '82,15000000,1,3036572']
+T3: rc=1 FAIL-CLOSED :: G0 input pin mismatch k02
+T4: rc=1 FAIL-CLOSED :: G1 no GATE-PASS line for k02
+clean-control: PASS summary sha256 20f788f4
+BATTERY: ALL FAIL-CLOSED + CLEAN PASS

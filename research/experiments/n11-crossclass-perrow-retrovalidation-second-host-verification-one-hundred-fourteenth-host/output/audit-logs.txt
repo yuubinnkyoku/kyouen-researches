@@ -1,0 +1,104 @@
+=== n11 114th host audit log, kit 5 (audit-only) ===
+Date: 2026-12-04. Host: 114th long-term-lane execution, fifth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+13/13 git blob sha1 checks exact at current HEAD: the 8 shared
+inputs, plus the 113th kit-5 script (a6b8539e...), output
+(3ba8feaf...), audit-log (f612a0d3...), and the 112th kit-6
+script (9c874292...) and output (6dea0ba8...). The 113th script
+md5 2d787f64..., the 113th output md5 7c848867..., and the 112th
+output md5 a4f78ae7... are machine-checked.
+
+--- Section B: unchanged re-execution ---
+The 113th kit-5 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 7c84886774b0b72a1042b63c6971cd2b). The 113th kit 5 is
+now a two-host-verified publication; the 112th kit-6 cross-class
+transfer retro-validation it verified is thereby re-confirmed on a
+third host.
+
+--- Section C: tenth structural variant ---
+Regex-tokenized CSV parsing (re.finditer field extraction, a
+regex state machine rather than str.split or the csv module);
+OLS in raw-moment (about-zero) normal-equation form with fsum
+summation; the LOO envelope via the adjugate-inverse leverage
+h_ii = (Sxx - 2 Sx x + n x^2)/D with the PRESS identity - a
+fourth distinct route after the 112th per-fold refits, the 113th
+running-sum deletion, and the 114th-kit-4 centered leverage; a
+midpoint-margin band test min(g-lo, hi-g) >= 0. Comparison
+discipline inherited from the 113th kit 5: NO numeric tolerances -
+every published number is regex-parsed and required to equal the
+variant's value under the SAME format string. Reproduced: both
+fit lines (full 1.1229/-0.01657 env 0.0191; history
+1.1385/-0.01759 env_h 0.0192), all 4 cross-class rows
+field-by-field (r580/r574/r582/r585 with band endpoints and IN
+verdicts), the 4/4 summary (worst 0.0109 = 57% of envelope_h), the
+r574 above-cap note, the 4 full-fit reference bands, the r580
+checkpoint line (predicts 2208151 vs measured 2208019, +132 =
++0.006%), and the control-B refit numbers (1.1883/-0.02070 env
+0.0472). Reproduced from the 113th text: the fit line, the
+pool/extrapolation map (r580 0.146 / r574 1.139 extrapolation /
+r582 0.717 / r585 0.329), the Theil-Sen layer (253 pairwise
+slopes, 1.1272/-0.01686, 4/4 INSIDE, worst 0.0117 = 61%), and the
+envelope_h jackknife (env range [0.0143, 0.0203], flips 0/23).
+
+--- Section D: new robustness layers (not in the 112th/113th chain) ---
+(a) Transfer-anchored refit: the three in-pool cross-class rows
+    (r580, r582, r585) join the 23-pair history (26 pairs). The
+    anchored instrument (OLS 1.1375/-0.01751, env 0.0193) still
+    scores r574 - the only pure out-of-pool prediction target -
+    INSIDE (pred 15617269, band [15260568, 15973971], gate
+    15412011, |rel| 0.0111 = 58% of the anchored envelope). The
+    extrapolation verdict does not depend on excluding same-class
+    rows from the fit.
+(b) Critical-envelope-scale detection margin: the per-row rule
+    holds down to 0.57x envelope_h on r574, 0.09x on r582, 0.07x
+    on r585, 0.003x on r580; at 0.5x envelope_h the rule already
+    catches 1/4 rows. The cross-class band is not vacuous.
+(c) Variance-stabilizing weighted-OLS history refit (weights
+    1/third): 1.1452/-0.01802; 4/4 INSIDE, worst |rel| 0.0102 =
+    53% of envelope_h. The transfer verdicts do not depend on
+    the unweighted least-squares estimator.
+
+--- Section E: negative controls ---
+A (+20% r574 gate tamper -> OUT), B (5% history gate tamper on
+r492 -> refit 1.1883/-0.02070 env 0.0472, matching the published
+control numbers by string equality), C (halved r574 third ->
+measured gate far outside the band) all re-fire under the tenth
+variant. New published-text controls: D (the 112th published r574
+"IN" verdict is tampered to "OUT" - detected by the field-by-field
+reverifier) and E (the 112th published worst residual "0.0109" is
+tampered to "0.0119" - detected by the summary string-equality
+reverifier). Both carry no-op replace guards. D/E prove the
+reverifier reads the published bytes.
+
+--- Section F: draft bug caught by this kit's own checks ---
+One draft bug: the first draft of the regex-tokenized parser
+required len(fields) == len(header), which silently dropped every
+row of the gate-segment CSV (its quoted source field contains a
+comma, so the line tokenizes to 13 fields against a 12-field
+header) and the run crashed on a missing history row. Fixed by
+truncating via zip - the same truncation behavior as every
+published split-based parser - and the crash was a loud failure,
+not a silent one. Caught before publication.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+kit are byte-identical (determinism).
+Script: crossclass-perrow-retrovalidation-second-host-verification-one-hundred-fourteenth-host.py
+  md5 dd10e26ec4aad6df82617898bbb8069b
+Output: second-host-verification.txt (43 lines)
+  md5 1932675b29bb643604a64d97fb74d986
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103,
+16513 included) are UNKNOWN at all times. No verdict is consumed; all
+rows are adoption-pending scratch; WIN/LOSS adjudication belongs to
+the chain owner; nodes/wall_s are df-pn bookkeeping. This kit
+validates the per-row rule's cross-class TRANSFER credibility on
+published bytes only; it is not evidence about any verdict, and no
+measurement has been made on this host.

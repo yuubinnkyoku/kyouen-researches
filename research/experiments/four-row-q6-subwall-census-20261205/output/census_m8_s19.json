@@ -1,0 +1,190 @@
+{
+ "summary": "mu6-mu-level-full-census",
+ "q": 6,
+ "m": 8,
+ "sigma": 19,
+ "perms": 4,
+ "permRange": [
+  0,
+  4
+ ],
+ "total": {
+  "pairs": 15680,
+  "quickfail": 806,
+  "searched": 14874,
+  "unknown": 0,
+  "witnessPairs": 12260,
+  "solutions": 538512
+ },
+ "arrangements": [
+  {
+   "perm": 0,
+   "profile": [
+    4,
+    5,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    4,
+    5
+   ],
+   "pairs": 3920,
+   "quickfail": 118,
+   "searched": 3802,
+   "eliminated": 766,
+   "unknown": 0,
+   "witnessPairs": 3036,
+   "solutions": 159464,
+   "reachedFill": 3036,
+   "fill_stats": {
+    "max": 5104,
+    "sum": 1351781
+   },
+   "nodes_stats": {
+    "max": 492,
+    "sum": 241729
+   }
+  },
+  {
+   "perm": 1,
+   "profile": [
+    5,
+    4,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    4
+   ],
+   "pairs": 3920,
+   "quickfail": 84,
+   "searched": 3836,
+   "eliminated": 388,
+   "unknown": 0,
+   "witnessPairs": 3448,
+   "solutions": 109792,
+   "reachedFill": 3448,
+   "fill_stats": {
+    "max": 9298,
+    "sum": 1190069
+   },
+   "nodes_stats": {
+    "max": 492,
+    "sum": 205730
+   }
+  },
+  {
+   "perm": 2,
+   "profile": [
+    5,
+    5,
+    4,
+    5
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    4
+   ],
+   "pairs": 3920,
+   "quickfail": 164,
+   "searched": 3756,
+   "eliminated": 678,
+   "unknown": 0,
+   "witnessPairs": 3078,
+   "solutions": 109792,
+   "reachedFill": 3078,
+   "fill_stats": {
+    "max": 15073,
+    "sum": 1028355
+   },
+   "nodes_stats": {
+    "max": 369,
+    "sum": 183970
+   }
+  },
+  {
+   "perm": 3,
+   "profile": [
+    5,
+    5,
+    5,
+    4
+   ],
+   "fix": [
+    0,
+    3
+   ],
+   "free": [
+    1,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    4
+   ],
+   "pairs": 3920,
+   "quickfail": 440,
+   "searched": 3480,
+   "eliminated": 782,
+   "unknown": 0,
+   "witnessPairs": 2698,
+   "solutions": 159464,
+   "reachedFill": 2698,
+   "fill_stats": {
+    "max": 8917,
+    "sum": 1855293
+   },
+   "nodes_stats": {
+    "max": 439,
+    "sum": 198760
+   }
+  }
+ ],
+ "ms": 6466
+}

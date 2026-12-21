@@ -1,0 +1,21 @@
+census_hyperovals=32704
+forms_up_to_scalar=37449
+conics=32704
+conics_by_affine_k: k7=16128 k8=4032 k9=12544
+nucleus_affine_by_k: k7=16128 k8=0 k9=12544
+nucleus_inf_by_k:    k7=0 k8=4032 k9=0
+regular_hyperovals_distinct=32704
+ALL_REGULAR=PASS (census set == conic+nucleus construction)
+s_conic=1279488 (unique 1279488)
+s_nuc=1919232 (unique 1919232)
+S_DISJOINT=PASS
+identity = k9*126 + k7*21 = 12544*126 + 16128*21 = 1919232
+hyp6_entries=3198720 unique=3198720 max_multiplicity=1
+hyp6 class: conic=1279488 nucleus=1919232 other=0
+HYPEROVAL_6SUBSET_UNIQUENESS=PASS
+ag6_total=4158336 conic=1279488 hyperoval_nuc=1919232 complete=959616 middle=0 complete_but_pg_ext=0
+AG6_CENSUS=PASS (4,158,336 = 1,279,488 + 1,919,232 + 959,616 + 0, all complete are PG-complete u=0)
+orbit_size=32704 orbit_edges=98112 subset_of_census=yes
+PGL(3,8)_order=16482816 stabilizer=504 (expect 504)
+ORBIT=PASS single orbit, stabilizer 504 = PGL(2,8)
+ALL=PASS

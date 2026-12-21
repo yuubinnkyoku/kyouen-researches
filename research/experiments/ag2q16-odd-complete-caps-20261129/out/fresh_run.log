@@ -1,0 +1,28 @@
+h 2 dist {'4': 278, '6': 1722} all_even True odd []
+h 3 dist {'6': 468, '8': 269, '10': 1263} all_even True odd []
+h 4 dist {'9': 3, '10': 2793, '11': 1599, '12': 619, '13': 8, '16': 236, '18': 742} all_even False odd [9, 11, 13]
+h 5 dist {'15': 16, '16': 1175, '17': 3467, '18': 1297, '19': 41, '20': 4} all_even False odd [15, 17, 19]
+wrote out/witnesses.json
+h 4 mod 19 k 9 trip 0 unatt 0 sechist True
+h 4 mod 19 k 11 trip 0 unatt 0 sechist True
+h 4 mod 19 k 13 trip 0 unatt 0 sechist True
+h 5 mod 37 k 15 trip 0 unatt 0 sechist True
+h 5 mod 37 k 17 trip 0 unatt 0 sechist True
+h 5 mod 37 k 19 trip 0 unatt 0 sechist True
+wrote out/verifyB_results.json
+h 3 {'6': 955, '8': 568, '10': 2477} all_even True 
+h 4 {'9': 2, '10': 1821, '11': 1083, '12': 412, '13': 9, '16': 138, '18': 535} all_even False odd terminal k=11
+h 5 {'15': 9, '16': 727, '17': 2286, '18': 925, '19': 48, '20': 2, '23': 2, '34': 1} all_even False odd terminal k=17
+wrote out/cone_terminals.json
+odd terminal T size 11
+remove 30: k=10 G=1 k%2=0 collapse=BREAK states=2 terminals=1
+wrote out/coneG_q16.json
+implC h 4 mod 19 k 9 {'k': 9, 'collinear_triples': 0, 'unattacked_external_count': 0, 'cap_ok': True, 'complete_ok': True}
+implC h 4 mod 19 k 11 {'k': 11, 'collinear_triples': 0, 'unattacked_external_count': 0, 'cap_ok': True, 'complete_ok': True}
+implC h 4 mod 19 k 13 {'k': 13, 'collinear_triples': 0, 'unattacked_external_count': 0, 'cap_ok': True, 'complete_ok': True}
+implC h 5 mod 37 k 15 {'k': 15, 'collinear_triples': 0, 'unattacked_external_count': 0, 'cap_ok': True, 'complete_ok': True}
+implC h 5 mod 37 k 17 {'k': 17, 'collinear_triples': 0, 'unattacked_external_count': 0, 'cap_ok': True, 'complete_ok': True}
+implC h 5 mod 37 k 19 {'k': 19, 'collinear_triples': 0, 'unattacked_external_count': 0, 'cap_ok': True, 'complete_ok': True}
+implC q16 T complete ok; S addable set = [[14, 1]] (must equal removed point)
+wrote out/verifyC_results.json
+

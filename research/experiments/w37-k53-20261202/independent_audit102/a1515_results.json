@@ -1,0 +1,100 @@
+{
+ "boards": {
+  "5": {
+   "points": 156,
+   "lines": 156
+  },
+  "7": {
+   "points": 400,
+   "lines": 400
+  }
+ },
+ "movoid": [
+  {
+   "status": 2,
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 9.254363298416138,
+   "q": 5,
+   "m": 1,
+   "size_expected": 26
+  },
+  {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.16740894317626953,
+   "size": 52,
+   "line_histogram": {
+    "2": 156
+   },
+   "is_m_ovoid": true,
+   "q": 5,
+   "m": 2,
+   "size_expected": 52
+  },
+  {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.2055811882019043,
+   "size": 78,
+   "line_histogram": {
+    "3": 156
+   },
+   "is_m_ovoid": true,
+   "q": 5,
+   "m": 3,
+   "size_expected": 78
+  },
+  {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.17022252082824707,
+   "size": 104,
+   "line_histogram": {
+    "4": 156
+   },
+   "is_m_ovoid": true,
+   "q": 5,
+   "m": 4,
+   "size_expected": 104
+  },
+  {
+   "status": 2,
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 11.900301218032837,
+   "q": 5,
+   "m": 5,
+   "size_expected": 130
+  },
+  {
+   "status": 2,
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 31.02497696876526,
+   "q": 7,
+   "m": 1,
+   "size_expected": 50
+  },
+  {
+   "status": 1,
+   "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "seconds": 120.3289246559143,
+   "q": 7,
+   "m": 2,
+   "size_expected": 100
+  },
+  {
+   "status": 2,
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 184.8922200202942,
+   "q": 7,
+   "m": 7,
+   "size_expected": 350
+  }
+ ],
+ "complement_note": "complement of an m-ovoid is a (q+1-m)-ovoid; hence m=7 (q=7) <=> m=1 (q=7), m=5 (q=5) <=> m=1 (q=5)",
+ "trivial_bounds": {
+  "q5_m_max": 6,
+  "q7_m_max": 8,
+  "q5_m7_possible": false
+ },
+ "seconds": 359.2
+}

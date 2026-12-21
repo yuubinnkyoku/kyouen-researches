@@ -1,0 +1,21 @@
+{
+ "mode": "xcheck65-mut65",
+ "pageSize": 200,
+ "mutA_budgetMinus1": {
+  "changedRows": 0,
+  "verdict": "BENIGN (census insensitive to -1 budget; boundary slack)"
+ },
+ "mutA2_budgetMinus1e12": {
+  "changedRows": 200,
+  "verdict": "KILL"
+ },
+ "mutB_flo12Plus1": {
+  "anchorTripped": true,
+  "verdict": "KILL (P(65) anchor guard)"
+ },
+ "mutC_needPlus1": {
+  "changedRows": 200,
+  "verdict": "KILL"
+ },
+ "ok": true
+}

@@ -1,0 +1,102 @@
+{
+ "milp": [
+  {
+   "graph": "Gq3.txt",
+   "n": 27,
+   "H_edges": 108,
+   "status": 0,
+   "alpha_or_bound": 6,
+   "dual_bound": 6.0,
+   "wall": 0.15
+  },
+  {
+   "graph": "Gq5.txt",
+   "n": 125,
+   "H_edges": 1500,
+   "status": 0,
+   "alpha_or_bound": 17,
+   "dual_bound": 17.000000000000778,
+   "wall": 33.69
+  },
+  {
+   "graph": "G294q5.txt",
+   "n": 100,
+   "H_edges": 960,
+   "status": 0,
+   "alpha_or_bound": 16,
+   "dual_bound": 16.00000000000007,
+   "wall": 24.79
+  },
+  {
+   "graph": "G252q5.txt",
+   "n": 80,
+   "H_edges": 615,
+   "status": 0,
+   "alpha_or_bound": 15,
+   "dual_bound": 15.000000000000092,
+   "wall": 4.92
+  }
+ ],
+ "root_colour_bound": {
+  "G294q7.txt": {
+   "colours": 48,
+   "class_sizes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  "G252q7.txt": {
+   "colours": 47,
+   "class_sizes": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  "G294q7_fib.txt": {
+   "colours": 48,
+   "class_sizes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  "G252q7_fib.txt": {
+   "colours": 47,
+   "class_sizes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6,
+    6,
+    6
+   ]
+  }
+ }
+}

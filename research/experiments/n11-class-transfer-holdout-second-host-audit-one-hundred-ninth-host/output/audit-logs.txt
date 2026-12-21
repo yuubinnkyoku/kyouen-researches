@@ -1,0 +1,97 @@
+=== n11 109th host audit log (audit-only) ===
+Date: 2026-12-04. Host: 109th long-term-lane execution, audit-only
+(no compiler toolchain, no git binary, direct network 403, python3
+only, GitHub via the connector API). No measurements; everything
+below is machine-verified arithmetic on published bytes only.
+Session-start HEAD: 4dbc2512 (merge; w144/K fast-lane). Latest main
+at directory-listing time: 55a8b769 (w144 measurement). No n11-lane
+paths moved in between (all interleaved commits are w143/w144/K-number
+work; the fetched bytes below are blob-identical to the 108th's
+publication-time bytes, which is the stronger guarantee).
+
+--- Section A: fetch-back record (git blob sha1 verified) ---
+All files fetched from main via the connector API and written locally
+through the connector's own file bridge; every file's git blob sha1
+(computed locally, python3 hashlib) matches the sha reported by the
+connector AND the 108th's published audit log where it overlaps.
+18 files, 18/18 MATCH.
+
+  3448e3d34ef5c5a02884573d20b2e13ca8133f70  r519end/output/gate-segment-492-519-plus-580-ninetyfifth-host.csv
+  16e69956611d7cec62d5db7ca108ff554acc5d55  r519end/output/third-30m-reruns-deferred-rows.txt
+  819dd3c32c0d74781be54e0b2f2f04f0168f904e  r519end/output/premeasure-14103-598-649-ninetysixth-host.csv
+  dd1e95c50d4cec8a190a99c521c0742b6ba876f0  r519end/output/premeasure-12643-492-529-recovered.csv
+  f1c972a5dc45874f7ac4ba34fe1f7df1d5abca14  r528end/output/results-class12643-520-528.csv
+  02f08f9446017248b204837f6f90a559f7544cca  r528end/output/worklist-facts-492-703-r528end.csv
+  81c9df104a2c9351e37382036689fe61ffe0b291  winrows/output/results-class13758-winrows-574-582-585.csv
+  cbc68cfc801e820471798162faefaf28407e6c43  premeasure-96th/output/results-class13758-rows545-597.csv
+  cb833b56b70c55f81779128d77ccb1051f961483  99th/output/frontier-inputs-529-703.csv
+  693d2b4831e82345c2d0b0cc257f4251643bcb2a  106th/reaudit/output/prediction-ledger-529-703.csv
+  30c296ca0c267ddfef3b7fb4bc4d2e694b4eeb58  106th/reaudit/output/ledger-report.txt
+  f729998b51f03bb5f30b8cf96db67542e2866d67  106th/reaudit/scripts/backlog-prediction-ledger-one-hundred-sixth-host.py
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/13758-loss-gate-battery/r580.input.csv
+  bfaa04c56257e881179d1fe08bbbcbe27ca2925a  102nd/input/14103-battery-598-650/r628.input.csv
+  291f9f62a203064119612f81edf30a39385ff3e0  108th/reaudit/scripts/class-transfer-holdout-one-hundred-eighth-host.py
+  7514fbebb9f6ea47d823a00152087fdb52b1b600  108th/reaudit/output/transfer-holdout-report.txt
+  f9bc50f0ff7694b40c3eb34c9206c1efa3941514  108th/reaudit/output/prediction-addendum-529-703.csv
+  12d3477151ef15ca8a4f2f6bd902197441694bce  108th/reaudit/output/audit-logs.txt
+
+The fetched 106th ledger CSV md5 is 3e57e8638689243581b585fdc4f89901
+(the 106th's published value). The r580/r628 pair is the SAME blob
+(the one cross-class duplicate, s5 index 473519).
+
+--- Section B: second-host unchanged re-run of the 108th script ---
+Script blob 291f9f62 (md5 a1b92298b97b08b10ec41cf8688338cd), run
+UNMODIFIED twice against the blob-verified tree:
+
+  - run 1 stdout: byte-identical (diff empty) to the published
+    transfer-holdout-report.txt; md5 629f761cf52fcf55741e34d5ad876264
+    reproduced.
+  - run 1 regenerated addendum: byte-identical (diff empty) to the
+    published prediction-addendum-529-703.csv; md5
+    76f8361071de8c5fc640cb11b42bf0f0 reproduced.
+  - run 2 stdout and addendum: byte-identical to run 1 (determinism).
+  FAILURES: 0 both runs. The 108th kit is now SECOND-HOST-verified
+  (108th -> 109th), byte-identical on both outputs.
+
+--- Section C: this host's independent recheck ---
+Script: independent-recheck-one-hundred-ninth-host.py
+(md5 b9c2223ae1e2a58f89c817ffd460147a). Structurally different
+reimplementation (Pearson-form OLS, bisect-ECDF KS, random.Random
+13-of-51 subset bootstrap seed 109, regex report parsing). Two
+consecutive runs byte-identical (determinism).
+
+  output/independent-recheck-report.txt  md5 a47e763b8a36fcdf44419afd44950e4e
+
+Results: published report 0 discrepancies; all 71 addendum rows x 15
+numeric cells match the independent recompute exactly; ledger basis
+partition 101+3(574/582/585)+16+2+53=175 confirmed; addendum rows ==
+the 71 non-measured ledger rows; legal agrees across
+facts/ledger/addendum on all 175 rows; r529 watch value 10897398
+verified against the recovered premeasure CSV (single-pass) and its
+p81 position recomputed; independent bootstrap p=0.257 (published LCG
+p=0.271, same within-noise conclusion); negative controls A (tampered
+addendum cell), B (tampered ledger third), C (tampered report number
+78.4 -> 78.5) all fire. FAILURES: 0.
+
+Observations (not defects): the 108th script defines a FRONT constant
+it never reads in main(); it fetched but never opened the recovered
+premeasure CSV, so its r529 watch value was hardcoded - this host
+verified that value against the file.
+
+--- Section D: main-movement sweep since the 108th host ---
+Commits on main between the 108th publication (232bedee) and session
+start (4dbc2512): 499d7186, a70cd6b3, 61a4cd88, cf0dc500, 675afc0c,
+2ff8a367, 3234d6c2, ff42852b, 967d7a42, 7bb25c38, 016fe127, f55e5804,
+8805d24f, 1a1a3321, a472caa9, cd766cb2, 46b22fef, 0b859813 - all
+w143/w144/K-number/mu4m paths, zero n11-lane conflicts. The n11 input
+bytes this analysis reads are blob-identical to the 108th's
+publication-time bytes (Section A), so no path-filtered re-fetch was
+needed.
+
+--- Section E: result ---
+FAILURES: 0 in every section.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending;
+no verdict consumed; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The verified predictions
+remain planning hints with holdout-validated coverage, not evidence
+about any verdict.

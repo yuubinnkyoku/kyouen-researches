@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "impl": "xr_k2538_1815z.py (second-vantage third party, no shared code)"
+ },
+ "allPass": true,
+ "checks": [
+  {
+   "name": "XR-1-CONSTS",
+   "pass": true,
+   "data": {
+    "pi_interval": "[3.1415926535897932384626433832795028841, ...843] (rigorous, width 4e-39)",
+    "erratum1_corroborated": "kit pi_lo 3.141592653589793240 > true pi (second vantage)",
+    "pi_hi_valid": true,
+    "dominance_4_lt_pisqrt2": "exact-integer, certified pi_lo",
+    "B_identity": true
+   }
+  },
+  {
+   "name": "XR-2-PRIM-ENUM",
+   "pass": true,
+   "data": {
+    "diskPrim": 3064,
+    "moebiusCross": 3064,
+    "diskAll": 2820,
+    "note": "kit uses box 3920/3720; disk prefix identical on all used indices (max 3000)"
+   }
+  },
+  {
+   "name": "XR-3-K2534-CROSS",
+   "pass": true,
+   "data": {
+    "P_lo_89": "392.152126237741",
+    "P_hi_88": "385.081058425964",
+    "barbierThreshold": 89,
+    "barbierN1": 91,
+    "margin": "1.1778073066",
+    "honesty": "1.4503705173",
+    "dual18": 89
+   }
+  },
+  {
+   "name": "XR-4-THRESH-SQ",
+   "pass": true,
+   "data": {
+    "n0": 72,
+    "n0_dual18": 72,
+    "n1": 74,
+    "margin": "1.193964284036",
+    "honesty": "0.636987610738",
+    "honesty1": "0.723273185593",
+    "transition": "13/13 exact strings",
+    "range": "[72,2000] all pass at 1e-18",
+    "lemmaA": "k<=3000 exact-integer monotone",
+    "tailRatio": "21.552372418"
+   }
+  },
+  {
+   "name": "XR-5-KP4-CAPDIRECTION",
+   "pass": true,
+   "data": {
+    "spot": "15/15 exact (kit/tight/P_lo conventions all agree)",
+    "chainDomain": "KP4(n)<=n and KP4L(n)<=n for n in [69,5000]",
+    "kp4_le_kpb": "[17,10000]",
+    "capDirection": {
+     "finding": "certified cap is max{k: P_lo(k) <= budget}; kit defines with P_hi",
+     "conventionCoincidence": "[3,10000] both budgets, zero splits",
+     "erratum2": "n=2: kit K_P^{(4)}(2)=3 < 4 = maxCircle(2) (certified K_lo(2)=4)",
+     "smallNCensus": "maxCircle(n) <= KP4(n) holds for n in [3,16] (census maxM)",
+     "minBoundaryGap24": "1659116622274465924233",
+     "at": {
+      "n": 6203,
+      "k": 1385
+     }
+    }
+   }
+  },
+  {
+   "name": "XR-6-S-SQ",
+   "pass": true,
+   "data": {
+    "S_lo_182_window": [
+     "930.509060233190",
+     "930.509060233372"
+    ],
+    "K664": 433,
+    "K4913": 1648,
+    "sBarbier": 135,
+    "sSquare": 109,
+    "margin": "1.882740169456",
+    "honesty": "0.117259830436"
+   }
+  },
+  {
+   "name": "XR-7-LB3-UPSET",
+   "pass": true,
+   "data": {
+    "decision": {
+     "KP4_133": 107,
+     "R3_133_11": 17628,
+     "R3_133_12": 23452,
+     "R3_132_11": 17610
+    },
+    "upsetNew": "37/37 exact (linear scan)",
+    "upsetOldK2535": "37/37 exact",
+    "lb3_ge_lb2": "[69,10000]",
+    "asymp": {
+     "1000": "1.2068",
+     "5000": "1.1350",
+     "10000": "1.1343"
+    },
+    "lb3NonMonotoneWitness": null
+   }
+  },
+  {
+   "name": "XR-8-GEO",
+   "pass": true,
+   "data": {
+    "witnessCircles": 198,
+    "triangles": 6768,
+    "maxTrianglePerim": "17.071067811865"
+   }
+  },
+  {
+   "name": "XR-9-CENSUS",
+   "pass": true,
+   "data": {
+    "perN": {
+     "3": 34,
+     "4": 223,
+     "5": 997,
+     "6": 3402,
+     "7": 9141,
+     "8": 21665,
+     "9": 46390,
+     "10": 90874,
+     "11": 167539,
+     "12": 293443
+    },
+    "maxM": {
+     "3": 4,
+     "4": 8,
+     "5": 8,
+     "6": 8,
+     "7": 8,
+     "8": 12,
+     "9": 12,
+     "10": 12,
+     "11": 12,
+     "12": 16
+    },
+    "total": 633708,
+    "budgetTight": 10,
+    "tightEq": 790,
+    "prefixEq": 9298,
+    "confirmedPM": 624410,
+    "violations": {
+     "lemmaV": 0,
+     "budget": 0,
+     "barbier": 0,
+     "pm": 0,
+     "convex": 0
+    }
+   }
+  }
+ ]
+}

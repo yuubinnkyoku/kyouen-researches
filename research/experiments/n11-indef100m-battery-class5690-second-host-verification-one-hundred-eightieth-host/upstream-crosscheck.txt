@@ -1,0 +1,19 @@
+Upstream cross-check: 175th-host class-5690 segment 1075-1127 battery
+(results-gate-5690.csv, fetched byte-exact from main at verification time)
+records the three rows exactly as the 177th README claims:
+
+row,key,legal,cap,verdict,nodes,third_verdict,third_nodes,third_cap,third_pair
+1079,1189513251579232260:2,95,30000000,0,30000000,None,None,None,None
+1112,1189513251579232256:18,89,30000000,0,30000000,None,None,None,None
+1119,1188950301625810952:130,95,30000000,0,30000000,None,None,None,None
+
+- verdict=0 (INDET) at cap 30M with nodes=30000000 (budget exhausted),
+  third_verdict=None: these are the gate-indef-30m records.
+- Keys and legal values match the 177th raws field-for-field
+  (G6 of the verification script checks the same identities).
+- Consistency (G8): the 100M resolutions occur at 31,866,257 /
+  34,012,801 / 38,396,204 gate nodes and 38,062,933 / 40,873,188 /
+  45,704,905 third nodes, all strictly beyond the 30M budget, so the
+  upstream INDET-at-30M records and the 100M result=2 resolutions are
+  mutually consistent (no contradiction, no re-measurement of the
+  pinned 30M records).

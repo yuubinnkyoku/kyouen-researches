@@ -1,0 +1,40 @@
+# 224th kit (r1399 third-60M battery) independent second-host re-parse
+# re-parser: from-scratch (this session); kit's own verify-third60m-224th.py NOT used
+# date: 2026-12-08 ~17:38Z
+
+== sha256 pin verification (11 files vs kit MANIFEST-sha256)
+PIN_OK README.md
+PIN_OK output/r1399.third.A.60000000
+PIN_OK output/r1399.third.A.60000000.err
+PIN_OK output/r1399.third.B.60000000
+PIN_OK output/r1399.third.B.60000000.err
+PIN_OK output/third-60m-summary.txt
+PIN_OK output/third60m.log
+PIN_OK scripts/gen_manifest.py
+PIN_OK scripts/third60m_r1399.sh
+PIN_OK scripts/third_impl.js
+PIN_OK scripts/verify-third60m-224th.py
+
+== third A/B pair re-derivation (fields 1-8,10-; wallS field 9 excluded)
+A: third,1399,5,94,94,2,31336736,16077669,383.49,1153485622791372804,0,clean,quads=95670,ttOverwrites=27142432,memoPower=22
+B: third,1399,5,94,94,2,31336736,16077669,330.89,1153485622791372804,0,clean,quads=95670,ttOverwrites=27142432,memoPower=22
+node_identical: True
+result: 2 nodes: 31336736 second: 16077669 key: 1153485622791372804:0 legal: 94 legal2: 94 clean: clean
+
+== cross-check vs class-5160 lane raws (local snapshot, this session's preverify)
+gate 30M 4/4 node-exact: result=2 @25,884,778 (r1399.30000000.pp1-4.out, all 4 identical) - MATCHES kit README reference
+lane third @30M: runlimit:cap 30,000,001 nodes (r1399.third.A.30000000), r1399.third.done '0 30000001 30000000 indef' - consistent with 60M battery need
+worklist row 1399: key 1153485622791372804 cap 0 legal 94 class 5160 - MATCHES kit input/protocol
+two-impl agreement: gate LOSS(2) @30M + third LOSS(2) @60M - AGREE
+
+== script protocol cross-check
+third60m_r1399.sh: --lo=1153485622791372804 --hi=0 --stones=5 --legal=94 --row=1399 --cap=60000000 - MATCHES README protocol line
+third_impl.js sha256 08ea958ff59c3234... = fleet pin (MANIFEST) - MATCHES k07 kit pin
+
+== log banners
+START banners: 2
+2026-12-08 04:46:45 THIRD60M_R1399_DONE
+(2 START banners = generation split: pid 423 died after A; pid 456 SKIP'd A and completed B 04:46:45Z; disclosed in kit log)
+
+REPARSE_BAD=0
+verdicts NOT consumed; row remains adoption-pending scratch; 11x11 UNKNOWN

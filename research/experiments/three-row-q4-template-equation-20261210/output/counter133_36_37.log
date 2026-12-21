@@ -1,0 +1,42 @@
+{"m":36,"total":2962988,"perKey":{"3,3,1":{"t":1026272,"c0":36228,"c1":466328,"c2":523716,"c3":0},"3,1,3":{"t":910444,"c0":32860,"c1":408652,"c2":468932,"c3":0},"1,3,3":{"t":1026272,"c0":36228,"c1":466328,"c2":523716,"c3":0}},"classes":92686,"val":"n/a","elapsed_ms":166970}
+{"m":37,"total":3229630,"perKey":{"3,3,1":{"t":1117965,"c0":38720,"c1":507482,"c2":571763,"c3":0},"3,1,3":{"t":993700,"c0":35376,"c1":445688,"c2":512636,"c3":0},"1,3,3":{"t":1117965,"c0":38720,"c1":507482,"c2":571763,"c3":0}},"classes":97748,"val":"n/a","elapsed_ms":173730}
+# (1,3,3) span table (m=36..37, classes=97748)
+span 2 -> ncls=8 A(s)=36
+span 3 -> ncls=122 A(s)=810
+span 4 -> ncls=276 A(s)=1108
+span 5 -> ncls=416 A(s)=1344
+span 6 -> ncls=410 A(s)=1478
+span 7 -> ncls=668 A(s)=1732
+span 8 -> ncls=1068 A(s)=3276
+span 9 -> ncls=1350 A(s)=4262
+span 10 -> ncls=1184 A(s)=3224
+span 11 -> ncls=1482 A(s)=3642
+span 12 -> ncls=1272 A(s)=3096
+span 13 -> ncls=2094 A(s)=5214
+span 14 -> ncls=1680 A(s)=4126
+span 15 -> ncls=2352 A(s)=6896
+span 16 -> ncls=1894 A(s)=4958
+span 17 -> ncls=2910 A(s)=7374
+span 18 -> ncls=3014 A(s)=8066
+span 19 -> ncls=3192 A(s)=9912
+span 20 -> ncls=2444 A(s)=6524
+span 21 -> ncls=4874 A(s)=14518
+span 22 -> ncls=2716 A(s)=7924
+span 23 -> ncls=3434 A(s)=8394
+span 24 -> ncls=3992 A(s)=12588
+span 25 -> ncls=3738 A(s)=9414
+span 26 -> ncls=3570 A(s)=8866
+span 27 -> ncls=3552 A(s)=8820
+span 28 -> ncls=3084 A(s)=8500
+span 29 -> ncls=3882 A(s)=9510
+span 30 -> ncls=4746 A(s)=13150
+span 31 -> ncls=5498 A(s)=13882
+span 32 -> ncls=5694 A(s)=14514
+span 33 -> ncls=5740 A(s)=17276
+span 34 -> ncls=4530 A(s)=11494
+span 35 -> ncls=5800 A(s)=18284
+span 36 -> ncls=5062 A(s)=12430
+staircase reconstruction at m=26: 1061752 vs published 1061752 PASS
+VALIDATION ALL PASS
+(node:777) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

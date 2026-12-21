@@ -1,0 +1,11 @@
+{
+ "claim": "get_file_contents + JS-string UTF-8 re-encode is byte-exact; sha256 computed from fetched text is the true content sha256",
+ "method": "pure-JS SHA-1 (sha1-inc.js, FIPS 180-1 vectors + git empty-blob vector pass) computes sha1('blob <len>\\0' + utf8(text)) from the fetched text; compared against GitHub-reported git blob SHA",
+ "subject": "research/experiments/dimensional-circle-kyouen-20261206/output/cat_2_7_7.json",
+ "githubBlobSha": "34c7881d4f3436202264f455bd6fd2f95167ecd6",
+ "computedBlobSha": "34c7881d4f3436202264f455bd6fd2f95167ecd6",
+ "textLen": 939803,
+ "utf8Bytes": 939803,
+ "match": true,
+ "consequence": "all OK pins in the idx 183/184 re-audits are true content pins (no transport normalization); CRLF-bearing rows would also round-trip byte-exactly (the hash is computed from the fetched text, never from a disk copy)."
+}

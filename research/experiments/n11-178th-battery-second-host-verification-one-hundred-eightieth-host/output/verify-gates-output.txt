@@ -1,0 +1,14 @@
+G1 PASS: 67 well-formed MANIFEST entries, no dups
+G2 PASS: 53 rows, WIN=[1191], 52 LOSS, 1x30M (r1219), two-impl 53/53 identical
+G3 PASS: verify report BAD=0, 53/53 measured
+G4 PASS: 3 banners (719/238/438), 81 SKIPs, clobber fragments present, no DONE line, tail=r1233 gate 10:41:12
+G5 PASS: 107 third lines; r1233 A nodes=8822744 wallS=25.19 (pid-238 side of the race)
+G6 PASS: 216 replay lines; r1231/r1232/r1233 4/4 node-exact across both racing drivers
+ALL GATES PASS (G1-G6)
+Note: the published README describes a single-driver lineage ending
+'LANE34948_DONE 10:40:20Z', but the published raw log carries a third
+driver (pid 438, banner 10:37:44Z) that raced the pid-238 driver on
+r1231-r1233 and wrote the final completion lines (10:41:41Z) that the
+published log copy lacks. See race-disclosure-evidence.txt and the
+kit README for the full disclosure from the pid-438 side.
+rc=0

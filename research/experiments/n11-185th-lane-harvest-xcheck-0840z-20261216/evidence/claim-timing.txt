@@ -1,0 +1,24 @@
+# X3: claim-before-measure ordering check, 0840z xcheck session (2026-12-16)
+#
+# Verified via GitHub API (get_commit), origin/main:
+#
+#   203dead0  2026-12-16T08:55:18Z  claim (0855z): lane resume after probable death #5
+#   LANE14102_DONE 09:09:52Z (lane-side marker, 56/56 rows)
+#   af0d248f  2026-12-16T09:13:52Z  claim (0910z): 185th class-14102 lane harvest
+#              -- "lane COMPLETE 09:09:52Z (LANE14102_DONE, 56/56 rows incl.
+#                 r3338/r3339), claim-before-measure, plan: assemble BAD=0 +
+#                 check_r3338_pin.sh + consolidate + open-set re-derivation
+#                 (r634 group discharge candidate) + kit publication"
+#   harvest kit published 09:24Z-09:25Z (commits 336b9f74, a0bd171c, f293babf,
+#              5d62f5f1, c1ef26a1, 1e781e95)
+#
+# Ordering: lane completion (09:09:52Z) < harvest claim (09:13:52Z) < kit
+# publication (09:24Z). The measurement-side artifacts (assemble, pincheck,
+# consolidate, x5harvest logs and derived files) were all produced AFTER the
+# claim, consistent with the claim-before-measure convention.
+#
+# X3 RESULT: PASS. No same-vantage duplicate claim found on main for the
+# harvest itself. (The 0855z session's on-mount harvest verification log
+# b600c506 at 09:17:03Z is a different vantage and explicitly yielded kit
+# publication to the 0910z session; the 0855z addenda at 09:32-09:35Z are
+# corroborations, not claims.)

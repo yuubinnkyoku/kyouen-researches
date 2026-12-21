@@ -1,0 +1,43 @@
+# w133 k<=334 universe: w131/w129 future-prediction verification (w127/w129/w131 methodology, k=329..334, both sides)
+# universe rows (k,side,pat): 2508 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_30 = 2388
+#   dead_34 = 2188
+#   dead_42 = 2332
+#   dead_44 = 2332
+#   dead_82 = 2244
+#   dead_84 = 2412
+#   dead_88 = 2332
+#   dead_90 = 2396
+
+== pair f=44 vs f=88 [future-prediction] w131: C89 fires for 44 at k=89 (window k=p), 89 is an inert-until-k>=88 block for 88 -> only-44 > 0 expected, reversing D44 subset D88
+   |D_44|=2332  |D_88|=2332  |D_a∩D_b|=2332  only-44=0  only-88=0
+   SET-IDENTITY: YES (D_44 = D_88 as sets)
+   per-k-row count equality: ALL 12 ROWS EQUAL
+
+== pair f=34 vs f=82 [delayed-split] w129: D_34 = D_82 up to k=81; b83 (f=82 f+1-block) fires at k>=82 -> only-82 > 0 expected
+   |D_34|=2188  |D_82|=2244  |D_a∩D_b|=2188  only-34=0  only-82=56
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 332|gsplit:176vs184 332|npgl:80vs88 333|gsplit:120vs132 333|npgl:72vs84 334|gsplit:92vs100 334|npgl:56vs64
+   only-f82 by k: k=332:16 k=333:24 k=334:16
+   only-f82 by k,side: 332 npgl:8 332 gsplit:8 333 npgl:12 333 gsplit:12 334 npgl:8 334 gsplit:8
+   only-f82 sample keys (<=20): 332|npgl|11010000000000000000000 ; 332|npgl|11111010100000000000000 ; 332|npgl|11010101010100000000000 ; 332|npgl|11111111111101101000000 ; 332|npgl|11010000000000000100000 ; 332|npgl|11111010100000000100000 ; 332|npgl|11010101010100000100000 ; 332|npgl|11111111111101101100000 ; 332|gsplit|1110100000000000000000000 ; 332|gsplit|1111110101000000000000000 ; 332|gsplit|1110101010101000000000000 ; 332|gsplit|1111111111111011010000000 ; 332|gsplit|1110100000000000001000000 ; 332|gsplit|1111110101000000001000000 ; 332|gsplit|1110101010101000001000000 ; 332|gsplit|1111111111111011011000000 ; 333|npgl|110000000000000 ; 333|npgl|111000000000200 ; 333|npgl|111000000000000 ; 333|npgl|110101000000000
+
+== pair f=42 vs f=84 [contrast] w131: monotone containment D_42 subset D_84 (only-84 = 416/460 at k<=57/61) — persistence check in the extended universe
+   |D_42|=2332  |D_84|=2412  |D_a∩D_b|=2332  only-42=0  only-84=80
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 329|gsplit:272vs280 330|gsplit:544vs568 330|npgl:416vs424 331|gsplit:176vs184 331|npgl:80vs88 332|gsplit:176vs184 332|npgl:80vs88 333|gsplit:132vs136 333|npgl:84vs88
+   only-f84 by k: k=329:8 k=330:32 k=331:16 k=332:16 k=333:8
+   only-f84 by k,side: 329 gsplit:8 330 npgl:8 330 gsplit:24 331 npgl:8 331 gsplit:8 332 npgl:8 332 gsplit:8 333 npgl:4 333 gsplit:4
+   only-f84 sample keys (<=20): 329|gsplit|1111000000000000 ; 329|gsplit|1111010101000000 ; 329|gsplit|1111001000001000 ; 329|gsplit|1111000010100000 ; 329|gsplit|1111011101001000 ; 329|gsplit|1111010111100000 ; 329|gsplit|1111001010101000 ; 329|gsplit|1111011111101000 ; 330|npgl|1101110000000000000000002020000000000 ; 330|npgl|1101110101010001000000002020000000000 ; 330|npgl|1101110000001000101010002020000000000 ; 330|npgl|1101110000000100000001002020000000000 ; 330|npgl|1101110101011001101010002020000000000 ; 330|npgl|1101110101010101000001002020000000000 ; 330|npgl|1101110000001100101011002020000000000 ; 330|npgl|1101110101011101101011002020000000000 ; 330|gsplit|111011000000000000000000001000000000000 ; 330|gsplit|111111010101000000000000000000000000000 ; 330|gsplit|111011100000000000000000001000000000000 ; 330|gsplit|111011001010100010000000001000000000000
+
+== pair f=30 vs f=90 [contrast] w131: monotone containment D_30 subset D_90 (only-90 = 86/103 at k<=57/61) — persistence check in the extended universe
+   |D_30|=2388  |D_90|=2396  |D_a∩D_b|=2388  only-30=0  only-90=8
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 333|gsplit:132vs136 333|npgl:84vs88
+   only-f90 by k: k=333:8
+   only-f90 by k,side: 333 npgl:4 333 gsplit:4
+   only-f90 sample keys (<=20): 333|npgl|111000000000000 ; 333|npgl|111010101000000 ; 333|npgl|111000010000000 ; 333|npgl|111010111000000 ; 333|gsplit|1111000000000000 ; 333|gsplit|1111010101000000 ; 333|gsplit|1111000010000000 ; 333|gsplit|1111010111000000
+

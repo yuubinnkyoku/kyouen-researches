@@ -1,0 +1,87 @@
+=== n11 116th host audit log, kit 1 (audit-only) ===
+Date: 2026-12-04. Host: 116th long-term-lane execution, first kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 24 input git blob sha1s the 115th kit-1 verified are exact at
+current HEAD (23 unique blobs; the r580/r628 battery inputs are
+byte-identical as published), plus the 115th kit-1 script, output
+and audit-log blobs. The 115th script/output md5 self-claims
+(script d2c3d9e7..., output 0b79f132...) and the 39-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 115th kit-1 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 0b79f13235643f1d08d3054304f558a2). Each run internally
+re-fires the 114th, 113th and 112th chains once more, all
+byte-identical. The 115th kit 1 is now a two-host-verified
+publication.
+
+--- Section C: fourteenth structural variant ---
+Decimal (decimal.Decimal, prec 60) arithmetic end-to-end:
+regex-driven quoted-field CSV splitting (no csv module, no char
+loop), centered-moment OLS (b = Sxy_c/Sxx_c on decimal means,
+no normal-equation determinant), bisect-insort medians, decimal
+LOO envelope, Decimal.ln() as the only transcendental ingress
+(variants 1-13 were float routes, the exact-rational Fraction
+route, and the csv.reader/Householder/quickselect route). The
+published i/j/w quantile convention is re-expressed in decimal.
+Comparison discipline: the SAME tolerance convention the chain
+published (5e-5 on 4-decimal OLS values, 5e-6 on 5-decimal
+slopes, 5e-3M on RNG order statistics, 5e-9 on the 2-significant-
+digit boundary-distance min); no tolerance was adjusted after
+seeing a comparison. Re-derived and matched against the 115th's
+published text: the model line under print-convention string
+equality (OLS 1.1229 -0.01657, exact TS 1.1195 -0.01634, LOO
+env 0.0191, exact Siegel RM 1.1286 -0.01696), the three
+xoshiro256++ CI lines with their dev values, the three seed-111
+CI lines with their dev values, and the boundary-distance line.
+Domain anchors under the decimal fit: 50/11/40 row sets,
+4-artifact keys/legals/basis 0 mismatch, notes 51/51, ledger
+pred_gate 101/101.
+
+--- Section D: new robustness layers ---
+(a) PCG32 as an EIGHTH generator (canonical 64-bit LCG state,
+    multiplier 6364136223846793005, default odd increment
+    1442695040888963407, XSH-RR 32-bit output, splitmix64-seeded
+    state), 2000 trials per pre-registration: fit-CI
+    [249.51M, 250.83M], [115.42M, 116.53M], [241.36M, 242.95M] -
+    deviations vs the published MT bands 0.013M / 0.021M /
+    0.007M, all inside the pre-registered bands.
+(b) cross-generator dev matrix: the fit-CI deviations of
+    seed-111 MT, xorshift64, xoshiro256++ and PCG32 against the
+    published MT bands recomputed under one decimal fit - 12
+    cells, max dev 0.032M, all inside 0.15M.
+(c) rounding-boundary distance audit under the decimal core:
+    min distance 6.91e-07 over the 7 print-convention anchors
+    (threshold 1e-7), matching the 115th's published value.
+
+--- Section E: negative controls ---
+A/B/C re-fired under the decimal variant; NEW published-text
+controls D (115th xoshiro256++ CI endpoint 250.80M -> 250.90M),
+E (115th boundary-distance min 6.91e-07 -> 5.91e-07) and F
+(115th model-line OLS intercept 1.1229 -> 1.1329) are all
+detected by this kit's own reverifiers, proving they read the
+published bytes. The reverifier accepts the untampered 115th
+text (guard). No-op replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: gate-battery-preregistration-second-host-verification-one-hundred-sixteenth-host.py
+  md5 d111e536671bce631a8897d9d5a8ed36
+Output: second-host-verification.txt (37 lines)
+  md5 75ab747facd2000dacc1eda063f7f65d
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the pre-registrations
+verified here are falsifiable planning predictions, not evidence about
+any verdict, and no measurement has been made on this host.

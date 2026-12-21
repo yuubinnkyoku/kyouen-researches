@@ -1,0 +1,126 @@
+{
+ "q3": {
+  "q": 3,
+  "n_Z": 18,
+  "n_P": 2,
+  "U_sizes": [
+   3
+  ],
+  "R_z_is_line": true,
+  "R_z_meets_L_in_p(z)_only": true,
+  "S1_class_sizes": [
+   3
+  ],
+  "S1_star_pairwise_noncollinear": true,
+  "S1_one_point_per_line_through_p": true,
+  "S1_fibres_size_q_squared": [
+   9
+  ],
+  "S2_same_a_vector_iff_same_R": true,
+  "S2_naive_distinct_fibres_is_FALSE": true,
+  "S3_tried": 6,
+  "S3_all_ok": true,
+  "S3_size_formula": 11,
+  "S3_example": {
+   "p": 19,
+   "R": [
+    0,
+    19,
+    20,
+    21
+   ],
+   "size": 11,
+   "f": 3,
+   "blocks": true,
+   "set": [
+    1,
+    2,
+    3,
+    5,
+    14,
+    15,
+    16,
+    17,
+    18,
+    23,
+    33
+   ],
+   "hist": {
+    "1": 36,
+    "2": 4
+   }
+  }
+ },
+ "q5": {
+  "q": 5,
+  "n_Z": 100,
+  "n_P": 4,
+  "U_sizes": [
+   5
+  ],
+  "R_z_is_line": true,
+  "R_z_meets_L_in_p(z)_only": true,
+  "S1_class_sizes": [
+   5
+  ],
+  "S1_star_pairwise_noncollinear": true,
+  "S1_one_point_per_line_through_p": true,
+  "S1_fibres_size_q_squared": [
+   25
+  ],
+  "S2_same_a_vector_iff_same_R": true,
+  "S2_naive_distinct_fibres_is_FALSE": true,
+  "S3_tried": 20,
+  "S3_all_ok": true,
+  "S3_size_formula": 29,
+  "S3_example": {
+   "p": 51,
+   "R": [
+    0,
+    51,
+    52,
+    53,
+    54,
+    55
+   ],
+   "size": 29,
+   "f": 5,
+   "blocks": true,
+   "set": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    57,
+    83,
+    109,
+    135
+   ],
+   "hist": {
+    "1": 150,
+    "4": 6
+   }
+  }
+ }
+}

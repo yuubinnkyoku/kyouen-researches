@@ -1,0 +1,32 @@
+ok: T0: 17 unclassified residue states (m >= 5, not DX/Ds): 17
+ok: R7: unique fits DZ 4 + TB1 4 + TB2 2 + G4 7 = 17/17, unfitted 0
+  DZ m=14 ((-3, -1), (2, 2), (5, 56)) params=(3, 2, 1)
+  DZ m=17 ((-4, -2), (2, 2), (5, 68)) params=(3, 3, 1)
+  DZ m=18 ((-3, 0), (3, 3), (6, 72)) params=(4, 2, 1)
+  DZ m=22 ((-3, 1), (4, 4), (7, 88)) params=(5, 2, 1)
+  TB1 m=8 ((-2, 0), (4, 31), (33, 33)) params=(4, 1)
+  TB1 m=11 ((-3, -1), (4, 43), (45, 45)) params=(4, 2)
+  TB1 m=11 ((-2, 1), (5, 43), (45, 45)) params=(5, 1)
+  TB1 m=14 ((-2, 2), (6, 55), (57, 57)) params=(6, 1)
+  TB2 m=6 ((-1, 2), (5, 23), (26, 26)) params=(2,)
+  TB2 m=8 ((-1, 3), (6, 31), (34, 34)) params=(3,)
+  G4 m=14 ((-4, -3), (-1, -1), (4, 56)) params=(-4, 2, -1, 5)
+  G4 m=16 ((-5, -4), (-1, -1), (4, 64)) params=(-5, 2, -1, 5)
+  G4 m=17 ((-5, -4), (-2, -2), (4, 68)) params=(-5, 2, -2, 6)
+  G4 m=17 ((-4, -4), (-2, 0), (5, 68)) params=(-4, 1, 0, 5)
+  G4 m=18 ((-4, -3), (-1, 0), (5, 72)) params=(-4, 2, 0, 5)
+  G4 m=19 ((-4, -2), (0, 0), (5, 76)) params=(-4, 3, 0, 5)
+  G4 m=21 ((-4, -4), (-2, 1), (6, 84)) params=(-4, 1, 1, 5)
+R8: census biconditional, COMPLETE domains, [1,110], cap 20m
+ok: DZ(q<=1): 366 valid members (complete domain, m in [1,110]), 23 visible, 0 biconditional failures
+ok: TB1(w>=4): 630 valid members (complete domain, m in [1,110]), 4 visible, 0 biconditional failures
+ok: TB2: 55 valid members (complete domain, m in [1,110]), 4 visible, 0 biconditional failures
+ok: G4(E in 5,6; w>=2 or A>=-4): 4301 valid members (complete domain, m in [1,110]), 9 visible, 0 biconditional failures
+R8a-c: falsification record (unrestricted variants)
+ok: R8a: DXE unrestricted failures by q: {2: 20, 3: 16, 4: 12, 5: 8, 6: 4, 7: 2} (all q >= 2; the q <= 1 restriction is forced)
+ok: R8b: TB1 unrestricted failures by w: {2: 2, 3: 1} (all w <= 3; the w >= 4 restriction is forced)
+ok: R8c: G4 outside-domain (E in {5,6}, w=1, A<=-5): 10 biconditional failures, all with w=1 and A in [-7, -6, -5] (the domain restriction is forced)
+ok: T9: residue coverage 17/17 by the four schemas {'DZ': 4, 'TB1': 4, 'TB2': 2, 'G4': 7}; visible members outside the residue: 23 (family-covered states, no contradiction)
+
+DXE_OK checks=10
+wrote dxe-log.json

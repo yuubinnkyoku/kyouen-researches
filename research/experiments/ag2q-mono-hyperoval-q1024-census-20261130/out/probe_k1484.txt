@@ -1,0 +1,10 @@
+CHECK 01 gf(2^10) poly=0x409 (x^10+x^3+1) Rabin-irreducible, primitive g=2 (factors of 1023: 3,11,31): OK
+CENSUS q=1024 exponents (9): 2,8,128,146,512,878,896,1016,1022
+CHECK 02 translations {2,8,128,512} present / {4,16,64} absent (gcd(i,10)=1 iff member, K1459): OK
+CHECK 03 Segre d=6 absent (h=10 even, gcd(6,1023)=3 != 1): OK
+CHECK 04 Glynn construction inapplicable: 2k≡1 (mod 10) unsolvable, no sigma=2^k with sigma^2≡2 (h even): OK
+CHECK 05 CN3 d=1022 present (K1469): OK
+CHECK 06 inverse closure under d -> d^-1 mod 1023: OK
+BEYOND-CLASSICAL (4): 146,878,896,1016
+INVERSE-PAIRS: {146,1016} {878,896}
+PROBE K1484 ALL_OK checks=6

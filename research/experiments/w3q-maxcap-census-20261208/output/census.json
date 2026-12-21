@@ -1,0 +1,116 @@
+{
+  "cases": {
+    "q2_K5": {
+      "K": 5,
+      "complete": true,
+      "found": 6,
+      "n": 15,
+      "nodes": 0,
+      "q": 2
+    },
+    "q2_K6": {
+      "K": 6,
+      "complete": true,
+      "found": 0,
+      "n": 15,
+      "nodes": 0,
+      "q": 2
+    },
+    "q3_K4": {
+      "K": 4,
+      "complete": true,
+      "found": 9450,
+      "n": 40,
+      "nodes": 0,
+      "q": 3
+    },
+    "q3_K7": {
+      "K": 7,
+      "complete": true,
+      "found": 2880,
+      "n": 40,
+      "nodes": 0,
+      "q": 3
+    },
+    "q3_K8": {
+      "K": 8,
+      "complete": true,
+      "found": 0,
+      "n": 40,
+      "nodes": 0,
+      "q": 3
+    },
+    "q5_K18": {
+      "K": 18,
+      "complete": true,
+      "found": 910000,
+      "n": 156,
+      "nodes": 0,
+      "q": 5
+    },
+    "q5_K19": {
+      "K": 19,
+      "complete": true,
+      "found": 0,
+      "n": 156,
+      "nodes": 0,
+      "q": 5
+    }
+  },
+  "intersection_q3": {
+    "caps": 2880,
+    "pairs": 4145760,
+    "spectrum": {
+      "0": 1283040,
+      "1": 1473120,
+      "2": 829440,
+      "3": 365760,
+      "4": 141120,
+      "5": 43200,
+      "6": 10080
+    },
+    "sum_check": 4145760
+  },
+  "packing": {
+    "q2_K5": 1,
+    "q3_K7": 5,
+    "q5_K18": 6,
+    "upper_bounds": {
+      "q2": 3,
+      "q3": 5,
+      "q5": 8
+    }
+  },
+  "pinned": {
+    "q2_K5": {
+      "K": 4,
+      "agrees": true,
+      "complete": true,
+      "found": 2,
+      "n": 8,
+      "nodes": 0,
+      "predicted_from_total": 2,
+      "q": 2
+    },
+    "q3_K7": {
+      "K": 6,
+      "agrees": true,
+      "complete": true,
+      "found": 504,
+      "n": 27,
+      "nodes": 0,
+      "predicted_from_total": 504,
+      "q": 3
+    },
+    "q5_K18": {
+      "K": 17,
+      "agrees": true,
+      "complete": true,
+      "found": 105000,
+      "n": 125,
+      "nodes": 0,
+      "predicted_from_total": 105000,
+      "q": 5
+    }
+  }
+}

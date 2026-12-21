@@ -1,0 +1,1554 @@
+{"perm":0,"profile":"1,5,5,5","pairs":1134,"quickfail":890,"searched":244,"unknown":0,"witnessPairs":23,"solutions":43,"ms":34}
+{"perm":1,"profile":"2,4,5,5","pairs":4536,"quickfail":3395,"searched":1141,"unknown":0,"witnessPairs":7,"solutions":7,"ms":134}
+{"perm":2,"profile":"2,5,4,5","pairs":4536,"quickfail":4006,"searched":530,"unknown":0,"witnessPairs":0,"solutions":0,"ms":155}
+{"perm":3,"profile":"2,5,5,4","pairs":4536,"quickfail":4204,"searched":332,"unknown":0,"witnessPairs":0,"solutions":0,"ms":210}
+{"perm":4,"profile":"3,3,5,5","pairs":7056,"quickfail":4826,"searched":2230,"unknown":0,"witnessPairs":23,"solutions":35,"ms":261}
+{"perm":5,"profile":"3,4,4,5","pairs":10584,"quickfail":5330,"searched":5254,"unknown":0,"witnessPairs":2,"solutions":2,"ms":358}
+{"perm":6,"profile":"3,4,5,4","pairs":10584,"quickfail":5330,"searched":5254,"unknown":0,"witnessPairs":0,"solutions":0,"ms":447}
+{"perm":7,"profile":"3,5,3,5","pairs":7056,"quickfail":5707,"searched":1349,"unknown":0,"witnessPairs":9,"solutions":10,"ms":507}
+{"perm":8,"profile":"3,5,4,4","pairs":10584,"quickfail":7056,"searched":3528,"unknown":0,"witnessPairs":0,"solutions":0,"ms":575}
+{"perm":9,"profile":"3,5,5,3","pairs":7056,"quickfail":6433,"searched":623,"unknown":0,"witnessPairs":0,"solutions":0,"ms":617}
+{"perm":10,"profile":"4,2,5,5","pairs":4536,"quickfail":2758,"searched":1778,"unknown":0,"witnessPairs":19,"solutions":42,"ms":649}
+{"perm":11,"profile":"4,3,4,5","pairs":10584,"quickfail":4478,"searched":6106,"unknown":0,"witnessPairs":0,"solutions":0,"ms":744}
+{"perm":12,"profile":"4,3,5,4","pairs":10584,"quickfail":4478,"searched":6106,"unknown":0,"witnessPairs":0,"solutions":0,"ms":833}
+{"perm":13,"profile":"4,4,3,5","pairs":10584,"quickfail":5777,"searched":4807,"unknown":0,"witnessPairs":3,"solutions":3,"ms":914}
+{"perm":14,"profile":"4,4,4,4","pairs":15876,"quickfail":4338,"searched":11538,"unknown":0,"witnessPairs":0,"solutions":0,"ms":1106}
+{"perm":15,"profile":"4,4,5,3","pairs":10584,"quickfail":8076,"searched":2508,"unknown":0,"witnessPairs":0,"solutions":0,"ms":1168}
+{"perm":16,"profile":"4,5,2,5","pairs":4536,"quickfail":3172,"searched":1364,"unknown":0,"witnessPairs":17,"solutions":21,"ms":1208}
+{"perm":17,"profile":"4,5,3,4","pairs":10584,"quickfail":5777,"searched":4807,"unknown":0,"witnessPairs":0,"solutions":0,"ms":1283}
+{"perm":18,"profile":"4,5,4,3","pairs":10584,"quickfail":8076,"searched":2508,"unknown":0,"witnessPairs":0,"solutions":0,"ms":1347}
+{"perm":19,"profile":"4,5,5,2","pairs":4536,"quickfail":4204,"searched":332,"unknown":0,"witnessPairs":0,"solutions":0,"ms":1393}
+{"perm":20,"profile":"5,1,5,5","pairs":1134,"quickfail":503,"searched":631,"unknown":0,"witnessPairs":63,"solutions":358,"ms":1404}
+{"perm":21,"profile":"5,2,4,5","pairs":4536,"quickfail":1563,"searched":2973,"unknown":0,"witnessPairs":66,"solutions":78,"ms":1452}
+{"perm":22,"profile":"5,2,5,4","pairs":4536,"quickfail":3172,"searched":1364,"unknown":0,"witnessPairs":17,"solutions":21,"ms":1477}
+{"perm":23,"profile":"5,3,3,5","pairs":7056,"quickfail":2157,"searched":4899,"unknown":0,"witnessPairs":137,"solutions":188,"ms":1563}
+{"perm":24,"profile":"5,3,4,4","pairs":10584,"quickfail":1393,"searched":9191,"unknown":0,"witnessPairs":3,"solutions":3,"ms":1725}
+{"perm":25,"profile":"5,3,5,3","pairs":7056,"quickfail":5707,"searched":1349,"unknown":0,"witnessPairs":9,"solutions":10,"ms":1764}
+{"perm":26,"profile":"5,4,2,5","pairs":4536,"quickfail":1563,"searched":2973,"unknown":0,"witnessPairs":66,"solutions":78,"ms":1817}
+{"perm":27,"profile":"5,4,3,4","pairs":10584,"quickfail":1393,"searched":9191,"unknown":0,"witnessPairs":0,"solutions":0,"ms":1975}
+{"perm":28,"profile":"5,4,4,3","pairs":10584,"quickfail":7056,"searched":3528,"unknown":0,"witnessPairs":2,"solutions":2,"ms":2051}
+{"perm":29,"profile":"5,4,5,2","pairs":4536,"quickfail":4006,"searched":530,"unknown":0,"witnessPairs":0,"solutions":0,"ms":2076}
+{"perm":30,"profile":"5,5,1,5","pairs":1134,"quickfail":568,"searched":566,"unknown":0,"witnessPairs":105,"solutions":358,"ms":2085}
+{"perm":31,"profile":"5,5,2,4","pairs":4536,"quickfail":2758,"searched":1778,"unknown":0,"witnessPairs":19,"solutions":42,"ms":2123}
+{"perm":32,"profile":"5,5,3,3","pairs":7056,"quickfail":4826,"searched":2230,"unknown":0,"witnessPairs":23,"solutions":35,"ms":2168}
+{"perm":33,"profile":"5,5,4,2","pairs":4536,"quickfail":3395,"searched":1141,"unknown":0,"witnessPairs":7,"solutions":7,"ms":2198}
+{"perm":34,"profile":"5,5,5,1","pairs":1134,"quickfail":1063,"searched":71,"unknown":0,"witnessPairs":17,"solutions":43,"ms":2203}
+{
+ "summary": "mu6-mu-level-full-census",
+ "q": 6,
+ "m": 9,
+ "sigma": 16,
+ "perms": 35,
+ "permRange": [
+  0,
+  35
+ ],
+ "total": {
+  "pairs": 244188,
+  "quickfail": 139434,
+  "searched": 104754,
+  "unknown": 0,
+  "witnessPairs": 637,
+  "solutions": 1386
+ },
+ "arrangements": [
+  {
+   "perm": 0,
+   "profile": [
+    1,
+    5,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    1,
+    5
+   ],
+   "pairs": 1134,
+   "quickfail": 890,
+   "searched": 244,
+   "eliminated": 221,
+   "unknown": 0,
+   "witnessPairs": 23,
+   "solutions": 43,
+   "reachedFill": 23,
+   "fill_stats": {
+    "max": 7,
+    "sum": 43
+   },
+   "nodes_stats": {
+    "max": 23,
+    "sum": 1263
+   }
+  },
+  {
+   "perm": 1,
+   "profile": [
+    2,
+    4,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    2,
+    4
+   ],
+   "pairs": 4536,
+   "quickfail": 3395,
+   "searched": 1141,
+   "eliminated": 1134,
+   "unknown": 0,
+   "witnessPairs": 7,
+   "solutions": 7,
+   "reachedFill": 7,
+   "fill_stats": {
+    "max": 1,
+    "sum": 7
+   },
+   "nodes_stats": {
+    "max": 18,
+    "sum": 4757
+   }
+  },
+  {
+   "perm": 2,
+   "profile": [
+    2,
+    5,
+    4,
+    5
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    2,
+    4
+   ],
+   "pairs": 4536,
+   "quickfail": 4006,
+   "searched": 530,
+   "eliminated": 530,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 21,
+    "sum": 2513
+   }
+  },
+  {
+   "perm": 3,
+   "profile": [
+    2,
+    5,
+    5,
+    4
+   ],
+   "fix": [
+    0,
+    3
+   ],
+   "free": [
+    1,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    2,
+    4
+   ],
+   "pairs": 4536,
+   "quickfail": 4204,
+   "searched": 332,
+   "eliminated": 332,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 13,
+    "sum": 1337
+   }
+  },
+  {
+   "perm": 4,
+   "profile": [
+    3,
+    3,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    3,
+    3
+   ],
+   "pairs": 7056,
+   "quickfail": 4826,
+   "searched": 2230,
+   "eliminated": 2207,
+   "unknown": 0,
+   "witnessPairs": 23,
+   "solutions": 35,
+   "reachedFill": 23,
+   "fill_stats": {
+    "max": 4,
+    "sum": 35
+   },
+   "nodes_stats": {
+    "max": 21,
+    "sum": 9622
+   }
+  },
+  {
+   "perm": 5,
+   "profile": [
+    3,
+    4,
+    4,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "completion": [
+    0
+   ],
+   "fixSizes": [
+    3,
+    4
+   ],
+   "pairs": 10584,
+   "quickfail": 5330,
+   "searched": 5254,
+   "eliminated": 5252,
+   "unknown": 0,
+   "witnessPairs": 2,
+   "solutions": 2,
+   "reachedFill": 30,
+   "fill_stats": {
+    "max": 3,
+    "sum": 36
+   },
+   "nodes_stats": {
+    "max": 29,
+    "sum": 23634
+   }
+  },
+  {
+   "perm": 6,
+   "profile": [
+    3,
+    4,
+    5,
+    4
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "completion": [
+    1
+   ],
+   "fixSizes": [
+    3,
+    4
+   ],
+   "pairs": 10584,
+   "quickfail": 5330,
+   "searched": 5254,
+   "eliminated": 5254,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 28,
+   "fill_stats": {
+    "max": 2,
+    "sum": 32
+   },
+   "nodes_stats": {
+    "max": 30,
+    "sum": 21284
+   }
+  },
+  {
+   "perm": 7,
+   "profile": [
+    3,
+    5,
+    3,
+    5
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    3,
+    3
+   ],
+   "pairs": 7056,
+   "quickfail": 5707,
+   "searched": 1349,
+   "eliminated": 1340,
+   "unknown": 0,
+   "witnessPairs": 9,
+   "solutions": 10,
+   "reachedFill": 9,
+   "fill_stats": {
+    "max": 2,
+    "sum": 10
+   },
+   "nodes_stats": {
+    "max": 20,
+    "sum": 5983
+   }
+  },
+  {
+   "perm": 8,
+   "profile": [
+    3,
+    5,
+    4,
+    4
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "completion": [
+    1
+   ],
+   "fixSizes": [
+    3,
+    4
+   ],
+   "pairs": 10584,
+   "quickfail": 7056,
+   "searched": 3528,
+   "eliminated": 3528,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 18,
+   "fill_stats": {
+    "max": 1,
+    "sum": 18
+   },
+   "nodes_stats": {
+    "max": 22,
+    "sum": 14993
+   }
+  },
+  {
+   "perm": 9,
+   "profile": [
+    3,
+    5,
+    5,
+    3
+   ],
+   "fix": [
+    0,
+    3
+   ],
+   "free": [
+    1,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    3,
+    3
+   ],
+   "pairs": 7056,
+   "quickfail": 6433,
+   "searched": 623,
+   "eliminated": 623,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 13,
+    "sum": 2395
+   }
+  },
+  {
+   "perm": 10,
+   "profile": [
+    4,
+    2,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    4,
+    2
+   ],
+   "pairs": 4536,
+   "quickfail": 2758,
+   "searched": 1778,
+   "eliminated": 1759,
+   "unknown": 0,
+   "witnessPairs": 19,
+   "solutions": 42,
+   "reachedFill": 19,
+   "fill_stats": {
+    "max": 7,
+    "sum": 42
+   },
+   "nodes_stats": {
+    "max": 27,
+    "sum": 7755
+   }
+  },
+  {
+   "perm": 11,
+   "profile": [
+    4,
+    3,
+    4,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "completion": [
+    0
+   ],
+   "fixSizes": [
+    4,
+    3
+   ],
+   "pairs": 10584,
+   "quickfail": 4478,
+   "searched": 6106,
+   "eliminated": 6106,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 45,
+   "fill_stats": {
+    "max": 4,
+    "sum": 60
+   },
+   "nodes_stats": {
+    "max": 42,
+    "sum": 28535
+   }
+  },
+  {
+   "perm": 12,
+   "profile": [
+    4,
+    3,
+    5,
+    4
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "completion": [
+    1
+   ],
+   "fixSizes": [
+    4,
+    3
+   ],
+   "pairs": 10584,
+   "quickfail": 4478,
+   "searched": 6106,
+   "eliminated": 6106,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 53,
+   "fill_stats": {
+    "max": 4,
+    "sum": 72
+   },
+   "nodes_stats": {
+    "max": 36,
+    "sum": 25666
+   }
+  },
+  {
+   "perm": 13,
+   "profile": [
+    4,
+    4,
+    3,
+    5
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "completion": [
+    0
+   ],
+   "fixSizes": [
+    4,
+    3
+   ],
+   "pairs": 10584,
+   "quickfail": 5777,
+   "searched": 4807,
+   "eliminated": 4804,
+   "unknown": 0,
+   "witnessPairs": 3,
+   "solutions": 3,
+   "reachedFill": 32,
+   "fill_stats": {
+    "max": 2,
+    "sum": 34
+   },
+   "nodes_stats": {
+    "max": 27,
+    "sum": 21121
+   }
+  },
+  {
+   "perm": 14,
+   "profile": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    4,
+    4
+   ],
+   "completion": [
+    0,
+    1
+   ],
+   "fixSizes": [
+    4,
+    4
+   ],
+   "pairs": 15876,
+   "quickfail": 4338,
+   "searched": 11538,
+   "eliminated": 11538,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 87,
+   "fill_stats": {
+    "max": 6,
+    "sum": 114
+   },
+   "nodes_stats": {
+    "max": 49,
+    "sum": 59406
+   }
+  },
+  {
+   "perm": 15,
+   "profile": [
+    4,
+    4,
+    5,
+    3
+   ],
+   "fix": [
+    0,
+    3
+   ],
+   "free": [
+    1,
+    2
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "completion": [
+    0
+   ],
+   "fixSizes": [
+    4,
+    3
+   ],
+   "pairs": 10584,
+   "quickfail": 8076,
+   "searched": 2508,
+   "eliminated": 2508,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 22,
+    "sum": 9182
+   }
+  },
+  {
+   "perm": 16,
+   "profile": [
+    4,
+    5,
+    2,
+    5
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    4,
+    2
+   ],
+   "pairs": 4536,
+   "quickfail": 3172,
+   "searched": 1364,
+   "eliminated": 1347,
+   "unknown": 0,
+   "witnessPairs": 17,
+   "solutions": 21,
+   "reachedFill": 17,
+   "fill_stats": {
+    "max": 2,
+    "sum": 21
+   },
+   "nodes_stats": {
+    "max": 21,
+    "sum": 5943
+   }
+  },
+  {
+   "perm": 17,
+   "profile": [
+    4,
+    5,
+    3,
+    4
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "completion": [
+    1
+   ],
+   "fixSizes": [
+    4,
+    3
+   ],
+   "pairs": 10584,
+   "quickfail": 5777,
+   "searched": 4807,
+   "eliminated": 4807,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 24,
+   "fill_stats": {
+    "max": 1,
+    "sum": 24
+   },
+   "nodes_stats": {
+    "max": 26,
+    "sum": 19736
+   }
+  },
+  {
+   "perm": 18,
+   "profile": [
+    4,
+    5,
+    4,
+    3
+   ],
+   "fix": [
+    0,
+    3
+   ],
+   "free": [
+    1,
+    2
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "completion": [
+    1
+   ],
+   "fixSizes": [
+    4,
+    3
+   ],
+   "pairs": 10584,
+   "quickfail": 8076,
+   "searched": 2508,
+   "eliminated": 2508,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 20,
+    "sum": 9056
+   }
+  },
+  {
+   "perm": 19,
+   "profile": [
+    4,
+    5,
+    5,
+    2
+   ],
+   "fix": [
+    0,
+    3
+   ],
+   "free": [
+    1,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    4,
+    2
+   ],
+   "pairs": 4536,
+   "quickfail": 4204,
+   "searched": 332,
+   "eliminated": 332,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 9,
+    "sum": 1236
+   }
+  },
+  {
+   "perm": 20,
+   "profile": [
+    5,
+    1,
+    5,
+    5
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    1
+   ],
+   "pairs": 1134,
+   "quickfail": 503,
+   "searched": 631,
+   "eliminated": 568,
+   "unknown": 0,
+   "witnessPairs": 63,
+   "solutions": 358,
+   "reachedFill": 63,
+   "fill_stats": {
+    "max": 72,
+    "sum": 411
+   },
+   "nodes_stats": {
+    "max": 78,
+    "sum": 3458
+   }
+  },
+  {
+   "perm": 21,
+   "profile": [
+    5,
+    2,
+    4,
+    5
+   ],
+   "fix": [
+    1,
+    2
+   ],
+   "free": [
+    0,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    2,
+    4
+   ],
+   "pairs": 4536,
+   "quickfail": 1563,
+   "searched": 2973,
+   "eliminated": 2907,
+   "unknown": 0,
+   "witnessPairs": 66,
+   "solutions": 78,
+   "reachedFill": 66,
+   "fill_stats": {
+    "max": 2,
+    "sum": 78
+   },
+   "nodes_stats": {
+    "max": 76,
+    "sum": 18444
+   }
+  },
+  {
+   "perm": 22,
+   "profile": [
+    5,
+    2,
+    5,
+    4
+   ],
+   "fix": [
+    1,
+    3
+   ],
+   "free": [
+    0,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    2,
+    4
+   ],
+   "pairs": 4536,
+   "quickfail": 3172,
+   "searched": 1364,
+   "eliminated": 1347,
+   "unknown": 0,
+   "witnessPairs": 17,
+   "solutions": 21,
+   "reachedFill": 17,
+   "fill_stats": {
+    "max": 2,
+    "sum": 21
+   },
+   "nodes_stats": {
+    "max": 22,
+    "sum": 5898
+   }
+  },
+  {
+   "perm": 23,
+   "profile": [
+    5,
+    3,
+    3,
+    5
+   ],
+   "fix": [
+    1,
+    2
+   ],
+   "free": [
+    0,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    3,
+    3
+   ],
+   "pairs": 7056,
+   "quickfail": 2157,
+   "searched": 4899,
+   "eliminated": 4762,
+   "unknown": 0,
+   "witnessPairs": 137,
+   "solutions": 188,
+   "reachedFill": 137,
+   "fill_stats": {
+    "max": 22,
+    "sum": 188
+   },
+   "nodes_stats": {
+    "max": 207,
+    "sum": 31205
+   }
+  },
+  {
+   "perm": 24,
+   "profile": [
+    5,
+    3,
+    4,
+    4
+   ],
+   "fix": [
+    1,
+    2
+   ],
+   "free": [
+    0,
+    3
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "completion": [
+    1
+   ],
+   "fixSizes": [
+    3,
+    4
+   ],
+   "pairs": 10584,
+   "quickfail": 1393,
+   "searched": 9191,
+   "eliminated": 9188,
+   "unknown": 0,
+   "witnessPairs": 3,
+   "solutions": 3,
+   "reachedFill": 127,
+   "fill_stats": {
+    "max": 20,
+    "sum": 191
+   },
+   "nodes_stats": {
+    "max": 138,
+    "sum": 61711
+   }
+  },
+  {
+   "perm": 25,
+   "profile": [
+    5,
+    3,
+    5,
+    3
+   ],
+   "fix": [
+    1,
+    3
+   ],
+   "free": [
+    0,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    3,
+    3
+   ],
+   "pairs": 7056,
+   "quickfail": 5707,
+   "searched": 1349,
+   "eliminated": 1340,
+   "unknown": 0,
+   "witnessPairs": 9,
+   "solutions": 10,
+   "reachedFill": 9,
+   "fill_stats": {
+    "max": 2,
+    "sum": 10
+   },
+   "nodes_stats": {
+    "max": 25,
+    "sum": 6002
+   }
+  },
+  {
+   "perm": 26,
+   "profile": [
+    5,
+    4,
+    2,
+    5
+   ],
+   "fix": [
+    1,
+    2
+   ],
+   "free": [
+    0,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    4,
+    2
+   ],
+   "pairs": 4536,
+   "quickfail": 1563,
+   "searched": 2973,
+   "eliminated": 2907,
+   "unknown": 0,
+   "witnessPairs": 66,
+   "solutions": 78,
+   "reachedFill": 66,
+   "fill_stats": {
+    "max": 2,
+    "sum": 78
+   },
+   "nodes_stats": {
+    "max": 48,
+    "sum": 18192
+   }
+  },
+  {
+   "perm": 27,
+   "profile": [
+    5,
+    4,
+    3,
+    4
+   ],
+   "fix": [
+    1,
+    2
+   ],
+   "free": [
+    0,
+    3
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "completion": [
+    1
+   ],
+   "fixSizes": [
+    4,
+    3
+   ],
+   "pairs": 10584,
+   "quickfail": 1393,
+   "searched": 9191,
+   "eliminated": 9191,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 121,
+   "fill_stats": {
+    "max": 19,
+    "sum": 181
+   },
+   "nodes_stats": {
+    "max": 144,
+    "sum": 61635
+   }
+  },
+  {
+   "perm": 28,
+   "profile": [
+    5,
+    4,
+    4,
+    3
+   ],
+   "fix": [
+    1,
+    3
+   ],
+   "free": [
+    0,
+    2
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "completion": [
+    1
+   ],
+   "fixSizes": [
+    4,
+    3
+   ],
+   "pairs": 10584,
+   "quickfail": 7056,
+   "searched": 3528,
+   "eliminated": 3526,
+   "unknown": 0,
+   "witnessPairs": 2,
+   "solutions": 2,
+   "reachedFill": 26,
+   "fill_stats": {
+    "max": 1,
+    "sum": 26
+   },
+   "nodes_stats": {
+    "max": 29,
+    "sum": 15931
+   }
+  },
+  {
+   "perm": 29,
+   "profile": [
+    5,
+    4,
+    5,
+    2
+   ],
+   "fix": [
+    1,
+    3
+   ],
+   "free": [
+    0,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    4,
+    2
+   ],
+   "pairs": 4536,
+   "quickfail": 4006,
+   "searched": 530,
+   "eliminated": 530,
+   "unknown": 0,
+   "witnessPairs": 0,
+   "solutions": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 23,
+    "sum": 2495
+   }
+  },
+  {
+   "perm": 30,
+   "profile": [
+    5,
+    5,
+    1,
+    5
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    1
+   ],
+   "pairs": 1134,
+   "quickfail": 568,
+   "searched": 566,
+   "eliminated": 461,
+   "unknown": 0,
+   "witnessPairs": 105,
+   "solutions": 358,
+   "reachedFill": 105,
+   "fill_stats": {
+    "max": 18,
+    "sum": 360
+   },
+   "nodes_stats": {
+    "max": 67,
+    "sum": 3264
+   }
+  },
+  {
+   "perm": 31,
+   "profile": [
+    5,
+    5,
+    2,
+    4
+   ],
+   "fix": [
+    2,
+    3
+   ],
+   "free": [
+    0,
+    1
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    2,
+    4
+   ],
+   "pairs": 4536,
+   "quickfail": 2758,
+   "searched": 1778,
+   "eliminated": 1759,
+   "unknown": 0,
+   "witnessPairs": 19,
+   "solutions": 42,
+   "reachedFill": 19,
+   "fill_stats": {
+    "max": 7,
+    "sum": 42
+   },
+   "nodes_stats": {
+    "max": 30,
+    "sum": 7661
+   }
+  },
+  {
+   "perm": 32,
+   "profile": [
+    5,
+    5,
+    3,
+    3
+   ],
+   "fix": [
+    2,
+    3
+   ],
+   "free": [
+    0,
+    1
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    3,
+    3
+   ],
+   "pairs": 7056,
+   "quickfail": 4826,
+   "searched": 2230,
+   "eliminated": 2207,
+   "unknown": 0,
+   "witnessPairs": 23,
+   "solutions": 35,
+   "reachedFill": 23,
+   "fill_stats": {
+    "max": 4,
+    "sum": 35
+   },
+   "nodes_stats": {
+    "max": 22,
+    "sum": 9471
+   }
+  },
+  {
+   "perm": 33,
+   "profile": [
+    5,
+    5,
+    4,
+    2
+   ],
+   "fix": [
+    2,
+    3
+   ],
+   "free": [
+    0,
+    1
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    4,
+    2
+   ],
+   "pairs": 4536,
+   "quickfail": 3395,
+   "searched": 1141,
+   "eliminated": 1134,
+   "unknown": 0,
+   "witnessPairs": 7,
+   "solutions": 7,
+   "reachedFill": 7,
+   "fill_stats": {
+    "max": 1,
+    "sum": 7
+   },
+   "nodes_stats": {
+    "max": 18,
+    "sum": 4615
+   }
+  },
+  {
+   "perm": 34,
+   "profile": [
+    5,
+    5,
+    5,
+    1
+   ],
+   "fix": [
+    0,
+    3
+   ],
+   "free": [
+    1,
+    2
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    1
+   ],
+   "pairs": 1134,
+   "quickfail": 1063,
+   "searched": 71,
+   "eliminated": 54,
+   "unknown": 0,
+   "witnessPairs": 17,
+   "solutions": 43,
+   "reachedFill": 17,
+   "fill_stats": {
+    "max": 5,
+    "sum": 43
+   },
+   "nodes_stats": {
+    "max": 17,
+    "sum": 537
+   }
+  }
+ ],
+ "ms": 2207
+}

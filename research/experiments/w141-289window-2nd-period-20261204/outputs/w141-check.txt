@@ -1,0 +1,28 @@
+# w141check: 289-window second period (k=578..580) — direct verification of the w138/K1636 far-future prediction
+# measured rows: k=578 (L=96,049,728, universe 390), k=580 (L=97,051,980, universe 648); k=579 PENDING (env-infeasible).
+
+# (B) a-side 17^2=289 window (a-unique mechanism of (34,82)), second period k=578,579,580:
+#   k=578: only-34 = 72  -> PREDICTION PASS (containment D_34 subset D_82 breaks at the predicted row)
+#   k=579 (2*289+1): PENDING — prediction only-34 > 0 stands, row not measurable in this environment
+#   k=580: only-34 = 24  -> PREDICTION PASS (containment D_34 subset D_82 breaks at the predicted row)
+
+# (C) b-side corrected-union predictions on the measured rows (both directions):
+#   pair (44,88) wins {16,32,89} divs {17} flagdiff p%8=1&p%16!=1: 578(win:16)->60 580(none)->0  -> EXACT
+#   pair (34,82) wins {83,1681} divs {}: 578(none)->0 580(none)->0  -> EXACT
+#   pair (42,84) wins {5,8,13,16,29} divs {} flagdiff p%4=1&p%8!=1: 578(win:8)->20 580(win:5)->36  -> EXACT
+#   pair (30,90) wins {19,27} divs {37,181}: 578(none)->0 580(none)->0  -> EXACT
+
+# (D) a-unique union of (34,82) = [289] (divs []):
+#   firing rows in 4..580: 289,290,291,578,579,580
+#   measured only-34 rows to date: 289,290,291 (w138, total 220) + 578,580 (w141, total 96); 579 pending. Row-level EXACT so far (no unpredicted only-34 row, no predicted row measured at 0).
+
+# (E) per-row universe and dead counts:
+#   k=578: universe 390 rows; dead: d30=300 d34=282 d42=300 d44=250 d82=210 d84=320 d88=310 d90=300
+#   k=580: universe 648 rows; dead: d30=576 d34=600 d42=600 d44=624 d82=576 d84=636 d88=624 d90=576
+
+# cross-reset determinism: k=578 md5 68b7accb8b03087e6e6abec4a11a311e identical before/after an environment reset;
+#   k=580 re-run after the reset reproduced all values (universe 648, only-34=24, only-84=36) identically.
+# k=579 infeasibility: L=193,099,974 (9 letters) exceeded the 295s execution window of the measuring host (timeout,
+#   environment reset); the row remains PENDING for a host with a longer per-command window.
+
+ALL CHECKS PASS (FAILURES: 0)

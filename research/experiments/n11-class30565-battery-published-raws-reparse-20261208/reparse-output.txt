@@ -1,0 +1,25 @@
+V1 core-blob sha256 pins: 10/10 exact
+V2 part line counts: part1=520 part2=520
+V2 total gate lines=1040 replay=260 replay_done=260
+V2 distinct (row,cap) pass-groups=65 (expect 53+12=65)
+V3 gate node-exact groups: 65/65
+V4 derived: WIN=47 LOSS=6 INDET=0; 30M escalations=12 [1026,1027,1042,1045,1049,1051,1053,1056,1063,1064,1068,1071]
+V4 loss rows=[1024,1029,1032,1041,1065,1067]
+V4 gate resolving node sum=572021099 (README claims 572021099)
+V5 third pairs node-identical at resolving cap: 53/53; gate-agreement 53/53; third node sum=674105991 (README 674105991); third 15M-INDET->30M rows=17 [1022,1026,1027,1033,1036,1042,1043,1045,1049,1051,1053,1056,1063,1064,1068,1071,1073]
+V6 k18cal: gate passes=["88,0,15000000,2,2794769","88,0,15000000,2,2794769"] third prefix=third,k18cal,5,88,88,2,3206199,1825665
+V7 results CSV rows verified: 53/53
+V8 verify-report: all claims reproduced=true
+V9 facts rows verified: 53/53
+V10 lane log: START generations=16 (README claims 16), SKIP lines=437 (README claims 437), DONE marker=true
+
+V1 (deterministic re-fetch re-run) core-blob sha256: 6/6 exact
+V1b sample pin verification (k18.input.csv, r1022/r1024/r1074 inputs, 4 scripts): 8/8 exact
+r1022 input contains facts key: true; r1074 input contains facts key: true
+
+ALL PASS (V1, V1b, V2-V10)
+
+Verifier iterations (honest record):
+- run 1: 53 spurious third A/B identity fails (side-marker field compared; must be excluded like wall_s) + 5 CSV third_cap mismatches (third resolving cap is independent of the gate resolving cap; third runs 15M first, escalates on its own INDET, and INDET-at-15M rows have no B@15M line by design). Fixed; clean re-run ALL PASS.
+- open_url fetch layer truncates ~32KB (caught by sha256 pin check); GitHub connector get_file_contents used for all blobs instead.
+- SHA-256: pure-JS implementation validated vs FIPS-180 vectors ("abc", 56-byte two-block, 1000-byte vector cross-checked vs Python hashlib) before use.

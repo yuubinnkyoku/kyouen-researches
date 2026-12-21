@@ -1,0 +1,17 @@
+q=13 (char 13)
+  field axioms (assoc/distrib/neg/inv, all triples): OK
+  |K| = 2197 (expect q^3=2197)
+  K group law kappa(p)kappa(p')=kappa(p+p'',x3+c2c0'-c0c2'): OK
+  K symplectic, fixes p0, trivial on X: OK
+  sigma_w = kappa(w2,-w0,1): OK
+  |L| = 2184 (expect q(q^2-1)=2184)
+  conj formula l kappa l^-1 = kappa(M^{-T}lin, x3): OK
+  |K cap L| = 1 (expect 1)
+  elementary lift words E12(a),E21(b) as tau-words (all a,b): OK
+  KL semidirect closure (samples): OK
+  all tau_u (u in H) symplectic, fix p0: OK
+  kappa word recipes R1/R2/R3: OK
+  #keys = 17 (expect 17), total pairs 2828631 (expect C(q^3+q^2+q,2)=2828631)
+  key sizes vs closed forms: OK
+  constructions (300 sampled pairs/key, both orders): 5100/5100 OK over 17 keys (661105 tries)
+  => ALL OK (1.1s)

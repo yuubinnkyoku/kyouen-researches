@@ -1,0 +1,22 @@
+{
+ "2x2x2": 5,
+ "2x2x3": 6,
+ "2x2x4": 8,
+ "2x2x5": 9,
+ "2x2x6": 10,
+ "2x2x7": 11,
+ "2x2x8": 12,
+ "2x3x3": 8,
+ "2x3x4": 10,
+ "2x3x5": 12,
+ "2x3x6": 13,
+ "2x3x7": 14,
+ "2x3x8": 15,
+ "2x4x4": 12,
+ "3x3x3": 10,
+ "3x3x4": 13,
+ "3x3x5": 15,
+ "3x3x6": 16,
+ "3x4x4": 15,
+ "note": "sorted dims -> K_circ, exact values from complete B&B (cap_*.json). Thin boxes (any dim 1) use k2d_table.json. (2,2,m) m>=8 is 12 by K1744 (closed form). Reconstructed after environment reset; values identical to the lost original."
+}

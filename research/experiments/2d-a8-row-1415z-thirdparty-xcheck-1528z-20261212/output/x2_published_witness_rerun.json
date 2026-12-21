@@ -1,0 +1,32 @@
+{
+ "check": "X2_published_witness_rerun",
+ "ts": "2026-12-12T15:20:03Z",
+ "verifier": "scripts/verify_witness.py (published kit)",
+ "runs": {
+  "cal_(7,7)@14": {
+   "rc": 0,
+   "stdout": "{\"a\": 7, \"b\": 7, \"T\": 14, \"nPoints\": 14, \"forbiddenQuads\": 0, \"verdict\": \"WITNESS-OK\"}"
+  },
+  "ext88_(8,8)@15": {
+   "rc": 0,
+   "stdout": "{\"a\": 8, \"b\": 8, \"T\": 15, \"nPoints\": 15, \"forbiddenQuads\": 0, \"verdict\": \"WITNESS-OK\"}"
+  },
+  "k2_8x8_15_(8,8)@15": {
+   "rc": 0,
+   "stdout": "{\"a\": 8, \"b\": 8, \"T\": 15, \"nPoints\": 15, \"forbiddenQuads\": 0, \"verdict\": \"WITNESS-OK\"}"
+  },
+  "cp5_(8,9)@17": {
+   "rc": 0,
+   "stdout": "{\"a\": 8, \"b\": 9, \"T\": 17, \"nPoints\": 17, \"forbiddenQuads\": 0, \"verdict\": \"WITNESS-OK\"}"
+  },
+  "ctrl_unit_square": {
+   "rc": 0,
+   "stdout": "{\"a\": 2, \"b\": 2, \"T\": 4, \"nPoints\": 4, \"forbiddenQuads\": 1, \"verdict\": \"WITNESS-INVALID\"}"
+  },
+  "ctrl_2x3_rect": {
+   "rc": 0,
+   "stdout": "{\"a\": 3, \"b\": 2, \"T\": 4, \"nPoints\": 4, \"forbiddenQuads\": 1, \"verdict\": \"WITNESS-INVALID\"}"
+  }
+ },
+ "result": "PASS"
+}

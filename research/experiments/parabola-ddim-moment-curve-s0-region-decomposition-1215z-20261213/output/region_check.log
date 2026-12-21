@@ -1,0 +1,19 @@
+[VE] staircase lemma A6(x) x=5..70 + T(x)∩[1,6x] (x>=12): ALL PASS
+[VF] T(q) intrusion subset m=12..70, j>=1 (1711 pairs): ALL PASS
+[VB] theorem R vs mu-table, m>=5 registers (4356 rows incl. mirror): ALL PASS; S-vs-direct-union mismatches=0
+[VA] pure region sufficient condition d>=D*(m) (959 (m,d) pairs, both mirror rows): ALL PASS
+[VA-exact] exact purity characterization (both directions), m=5..70, m<=d<=70: ALL PASS (pure registers found: 1015)
+[VA2] m>=12 closed-form purity (j>=m or j==m-3 or (m even, j==m/2)): ALL PASS
+[VA3] small-m tie windows below D*(m): m=5: d=[10]; m=6: d=[12]; m=7: d=[7, 11]; m=8: d=[11, 12, 13, 14]; m=9: d=[15]; m=10: d=[14, 15, 17]; m=11: d=[19]; m=12: d=[18, 21]; m=13: d=[23]; m=14: d=[21, 25]; m=15: d=[27]; m=16: d=[24, 29]; m=17: d=[31]; m=18: d=[27, 33]; m=19: d=[35]; m=20: d=[30, 37]; m=21: d=[39]; m=22: d=[33, 41]; m=23: d=[43]; m=24: d=[36, 45]; m=25: d=[47]; m=26: d=[39, 49]; m=27: d=[51]; m=28: d=[42, 53]; m=29: d=[55]; m=30: d=[45, 57]; m=31: d=[59]; m=32: d=[48, 61]; m=33: d=[63]; m=34: d=[51, 65]; m=35: d=[67]; m=36: d=[54, 69]; m=38: d=[57]; m=40: d=[60]; m=42: d=[63]; m=44: d=[66]; m=46: d=[69]
+[VC] exception table m=5..11, m<=d<D*(m): 58 registers: ALL PASS
+[VG] region map extraction m=12..1000, j=0..1000 (989x1001 points): 30 distinct full-order pieces
+[VG2] map tuples vs mu-table d<=70 m>=12: ALL PASS
+[VH] 7th distinct of T(m)∪T(q)∪{4d+2} in pure region m>=13 (529 pairs): ALL PASS
+[VH2] parametric Ehat 7-smallest vs formula, pure samples (9): ALL PASS
+region_check: ALL PASS (0 errors)
+wrote exception_table_m5_11.tsv (58 rows), region_map_pieces.tsv (30 pieces)
+
+[post-check VG-partition] awk sum of n_points over 30 pieces = 989989 == 989*1001 (box m=12..1000 x j=0..1000): PASS (complete partition of the box)
+[post-check VG-saturation] random spot-check m in [12,1e6], j in [0,1e6], 3000 points (seed 1215): 3000/3000 signatures found among the 30 extracted pieces, 0 new: PASS
+command: awk -F'\t' 'NR>1{s+=$5} END{print s, 989*1001}' out/region_map_pieces.tsv
+        python3 - <<EOF (S_cands signature extraction vs piece set, random 3000)

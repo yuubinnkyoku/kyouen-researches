@@ -1,0 +1,39 @@
+q=3 F=0: value=11 status=0 outside=0 0.97s
+q=3 F=1: value=11 status=0 outside=0 0.19s
+q=3 F=2: value=11 status=0 outside=0 0.21s
+q=3 F=3: value=11 status=0 outside=0 0.88s
+q=3 F=4: value=11 status=0 outside=3 1.08s
+q=3 F=5: value=11 status=0 outside=4 1.21s
+q=3 F=6: value=11 status=0 outside=6 0.76s
+q=3 |C\D| == 3: value=11 status=0
+q=5 F=0: value=29 status=0 outside=0 0.19s
+q=5 F=1: value=29 status=0 outside=0 0.66s
+q=5 F=2: value=29 status=0 outside=0 1.24s
+q=5 F=3: value=29 status=0 outside=0 2.73s
+q=5 F=4: value=29 status=0 outside=0 6.61s
+q=5 F=5: value=29 status=0 outside=0 14.02s
+q=5 |C\D| == 5: value=29 status=0
+q=7 F=0: value=55 status=0 outside=0 0.20s
+q=7 F=1: value=55 status=0 outside=0 4.06s
+q=7 F=2: value=55 status=0 outside=0 4.30s
+q=7 F=3: value=55 status=0 outside=0 18.02s
+q=7 F=4: value=55 status=0 outside=0 19.29s
+q=7 F=5: value=55 status=0 outside=0 8.47s
+q=7 F=6: value=55 status=0 outside=0 8.73s
+q=7 |C\D| == 7: value=55 status=0
+q=3 exhaustive |Z|<=0: min=11 dist={11: 1} (0.2s)
+q=3 exhaustive |Z|<=1: min=11 dist={11: 19} (0.7s)
+q=3 exhaustive |Z|<=2: min=11 dist={11: 172} (4.7s)
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_audit100\audit_dp.py", line 321, in <module>
+    main()
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_audit100\audit_dp.py", line 276, in main
+    ss = stars(b)
+         ^^^^^^^^
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_audit100\audit_dp.py", line 159, in stars
+    Rc = b.polar_line(R)
+         ^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_audit100\board.py", line 139, in polar_line
+    basis = [self.points[p] for p in L[:2]]
+                                     ~^^^^
+TypeError: 'frozenset' object is not subscriptable

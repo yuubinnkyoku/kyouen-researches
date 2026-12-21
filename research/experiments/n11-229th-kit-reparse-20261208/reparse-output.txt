@@ -1,0 +1,10 @@
+G1 parts 48161+48161=96322 bytes
+G2/G3 gate: 55 rows, win=[1783, 1785, 1787, 1788, 1792, 1794, 1795, 1802, 1807, 1809, 1812, 1813, 1814, 1818, 1823, 1825, 1826, 1827, 1828, 1834], loss=34, indef=[1816]
+G4 third: 55 rows parsed, resolved=52, third-indef=[1814, 1816, 1827]
+G5 results CSV: all per-row verdicts/caps/nodes re-derived identically
+G6 two-impl: measured=52 agree=52 disagree=[] gate-only=[1814, 1827]
+G7 facts/queue/input: keys+legal agree
+G8 k18cal: gate passes=2 unique=1 third=ok
+G9 external resolutions: r1814 third60M WIN @33,084,666 pair-ok=True; r1816 gate100M 4/4=True + third100M WIN @40,052,920 pair-ok=True; r1827 third60M WIN @33,228,144 pair-ok=True
+G9 across-budget two-impl agreement: 55/55 (kit claim 55/55)
+REPARSE_BAD=0

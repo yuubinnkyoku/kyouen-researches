@@ -1,0 +1,15 @@
+V1 PASS: engine pin 08ea958ff59c3234... (fleet pin 08ea958f)
+V2 PASS: A/B node-identical on fields 1-8,10- (wall 96.92/95.85 excluded)
+V3 PASS: third LOSS(2) @ 33,906,560 @ 60M cap, clean, key 1152921504607109152:70368744177666, legal 93, quads=95670
+V4 PASS: r2746 worklist facts match (key/legal/serving_class 14171)
+V4 PASS: no dupkey partner anywhere in the pinned worklist (key unique)
+V4 PASS: kit input csv row agrees (target key/legal)
+V5 PASS: gate LOSS(2) @ 28,655,829 @ 30M 4/4 node-exact re-derived; two-impl agreement with third LOSS(2)
+V5 PASS: third escalation raws present: 15M/30M runlimit:cap INDET (no verdict value), 60M decisive
+V6 PASS: 1 THIRD60M_R2746_START generation (single-session battery, start-to-end)
+V6 PASS: THIRD60M_R2746_START 22:40:50Z strictly AFTER prereg push 49ce0d8a 2026-12-08T22:40:38Z (prereg BEFORE launch)
+V6 PASS: A done 22:42:27Z then B done 22:44:03Z (raw lines recorded)
+V6 PASS: battery self-check pair node-identical line present
+V6 PASS: THIRD60M_R2746_DONE present (clean termination)
+V7 PASS: 11 MANIFEST pins verified byte-exact
+VERIFY_R2746_OK=14 VERIFY_R2746_BAD=0

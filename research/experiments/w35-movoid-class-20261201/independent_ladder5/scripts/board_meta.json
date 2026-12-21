@@ -1,0 +1,21 @@
+{
+  "model": "points = 1-dim subspaces of F_5^4; lines = totally isotropic 2-spaces",
+  "form": "B(x,y) = x0*y1 - x1*y0 + x2*y3 - x3*y2 mod 5",
+  "points": 156,
+  "lines": 156,
+  "points_per_line": [
+    6
+  ],
+  "lines_per_point": [
+    6
+  ],
+  "collinearity_degree": [
+    30
+  ],
+  "srg_parameters": "srg(156,30,4,6)",
+  "srg_common_neighbour_classes": {
+    "adj=0,common=6": 9750,
+    "adj=1,common=4": 2340
+  },
+  "B_zero_iff_collinear_mismatches": 0
+}

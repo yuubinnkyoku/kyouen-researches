@@ -1,0 +1,36 @@
+[census-B] slope 9/1: scanned L=1..16888888, valid templates: 5
+    (a,b,c,d) = (35,51,63,73)  m = 74
+    (a,b,c,d) = (1331,1935,2391,2773)  m = 2774
+    (a,b,c,d) = (50543,73479,90795,105301)  m = 105302
+    (a,b,c,d) = (1919303,2790267,3447819,3998665)  m = 3998666
+    (a,b,c,d) = (72882971,105956667,130926327,151843969)  m = 151843970
+    cross-validation vs census: OK (5 template(s))
+[census-B] slope 47/6: scanned L=1..3234042, valid templates: 1
+    (a,b,c,d) = (445465,715719,908883,1067653)  m = 1067654
+    cross-validation vs census: OK (1 template(s))
+[census-B] slope 53/12: scanned L=1..2867924, valid templates: 1
+    (a,b,c,d) = (98119,1096275,1547259,1893727)  m = 1893728
+    cross-validation vs census: OK (1 template(s))
+[census-B] slope 181273/40152: scanned L=1..838, valid templates: 1
+    (a,b,c,d) = (5371183,43796547,61704339,75476575)  m = 75476576
+    cross-validation vs census: OK (1 template(s))
+
+[window] slope 9/1: scanned L=1..640674684, valid templates: 5
+    (a,b,c,d) = (35,51,63,73)  m = 74
+    (a,b,c,d) = (1331,1935,2391,2773)  m = 2774
+    (a,b,c,d) = (50543,73479,90795,105301)  m = 105302
+    (a,b,c,d) = (1919303,2790267,3447819,3998665)  m = 3998666
+    (a,b,c,d) = (72882971,105956667,130926327,151843969)  m = 151843970
+    beyond-window (L<=Lmax but d>d_max): (2767633595,4023563079,4971752607,5766072157)  m = 5766072158
+    9/1: exactly generations 1-5 below m6 (theorem-consistent)
+[window] slope 47/6: scanned L=1..122682386, valid templates: 1
+    (a,b,c,d) = (445465,715719,908883,1067653)  m = 1067654
+    47/6: NO new member with max chord <= 5766072156
+[window] slope 53/12: scanned L=1..108793814, valid templates: 1
+    (a,b,c,d) = (98119,1096275,1547259,1893727)  m = 1893728
+    53/12: NO new member with max chord <= 5766072156
+[window] slope 181273/40152: scanned L=1..31808, valid templates: 1
+    (a,b,c,d) = (5371183,43796547,61704339,75476575)  m = 75476576
+    181273/40152: NO new member with max chord <= 5766072156
+
+ALL KNOWN-SLOPE FINITE CHECKS PASS

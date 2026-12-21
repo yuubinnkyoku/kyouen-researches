@@ -1,0 +1,11 @@
+# MANIFEST-sha256 — circle-65-canon-slice-whale-2100z-20261217
+
+sha256 of published files (kit local view at push 2):
+
+d441b0744fc0d8cb1d1aefa3218a29d0ab3840387929411a4fc983bca420f782  kit-README.md
+6b89ca7c700632a943a7fae6bcc5febbf42933b51e5504653d7c82153aa15098  worker-driver.sh
+6402fa723bb0ee4f87e603742788ec057517463995b3931d1bc21f92d8da8790  increment-extract2.js
+83d97961fa92d0068a9973c3c4bcae1f4f8c3ba0751ed8d027de88575a4b820e  split-tree-xcheck.js
+c504e5b714cc9a443a798fd98c390d49aabd5c5cae0bf0f36c10f3b6ec3ad5f0  inc1-269412.jsonl
+cec43a5e7c71d1220b0fda043240de4b425f015e1213486286328968363a7201  progress-269412.json
+faddce4f0728ee12564fd3a9cdee20c07553b1be65b8dea9ead5c8bd83faba8b  xcheck-split-tree-269412-269414.json

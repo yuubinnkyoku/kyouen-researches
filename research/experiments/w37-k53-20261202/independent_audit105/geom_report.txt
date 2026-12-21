@@ -1,0 +1,24 @@
+PASS	points == 400	400
+PASS	stored point order (points_w37.txt) identical	-
+PASS	lines == 400	400
+PASS	every line has 8 points	-
+PASS	every point on 8 lines	[8]
+PASS	pairs on more than one line	0
+PASS	collinear pairs = 400*56/2 = 11200	11200
+PASS	point graph 56-regular	[56]
+PASS	srg lambda=6, mu=8	([6], [8])
+PASS	rebuilt line set == independent_dfs/w37_board.txt (as sets)	(400, 400)
+PASS	rebuilt line order == board line order (index for index)	-
+PASS	spread: 50 distinct line indices	50
+PASS	spread: lines pairwise disjoint	-
+PASS	spread: union = all 400 points	400
+PASS	spread: 50*8 = 400	-
+PASS	400 transvections are bijections	400
+PASS	transvection group transitive on points (orbit 400/400)	400
+FAIL	every transvection preserves all 400 lines	-
+PASS	|Sp(4,7)| = 7^4 (7^2-1)(7^4-1)	276595200
+PASS	point stabiliser = |Sp|/400	(691488, 0)
+PASS	691488 * 400 == |Sp|	276595200
+PASS	|PSp(4,7)| = |Sp|/2	138297600
+PASS	|Sp|/235200 = 1176 (K index)	1176.0
+PASS	|PSp|/235200 = 588	588.0

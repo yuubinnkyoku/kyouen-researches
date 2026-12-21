@@ -1,0 +1,12 @@
+BAD BYTE-IDENTICAL-modulo-elapsedMs 
+PASS field-w pub=85 rerun=85
+PASS field-L pub=18 rerun=18
+BAD field-done pub=True rerun=False
+PASS field-from pub=3300 rerun=3300
+PASS field-totalNodes pub=2151446559 rerun=2151446559
+PASS field-survivors pub=0 rerun=0
+PASS field-leaves pub=0 rerun=0
+PASS field-capEscalations pub=66 rerun=66
+PASS chunks-length pub=442 rerun=442
+PASS chunks-array-identical first-mismatch=none
+SUMMARY: PASS=9 BAD=2

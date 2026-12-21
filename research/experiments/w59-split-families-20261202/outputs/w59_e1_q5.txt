@@ -1,0 +1,12 @@
+w59 e1 q=5 NP=156 NX=125 NH=31 |G0|=15000
+E1 triples total=58125 expected=58125 ok=true
+p00: count=3000 (pred 3000 OK) orbits=1 (pred 1 OK) sizes={"3000":1} (pred {"3000":1} OK) stab=5 stabOK=true
+p01: count=750 (pred 750 OK) orbits=1 (pred 1 OK) sizes={"750":1} (pred {"750":1} OK) stab=20 stabOK=true
+s1: count=3000 (pred 3000 OK) orbits=1 (pred 1 OK) sizes={"3000":1} (pred {"3000":1} OK) stab=5 stabOK=true
+s0: count=4500 (pred 4500 OK) orbits=2 (pred 2 OK) sizes={"1500":1,"3000":1} (pred {"1500":1,"3000":1} OK) stab=10,5 stabOK=true
+d2: count=1875 (pred 1875 OK) orbits=1 (pred 1 OK) sizes={"1875":1} (pred {"1875":1} OK) stab=8 stabOK=true
+d1: count=15000 (pred 15000 OK) orbits=1 (pred 1 OK) sizes={"15000":1} (pred {"15000":1} OK) stab=1 stabOK=true
+d0: count=30000 (pred 30000 OK) orbits=2 (pred 2 OK) sizes={"15000":2} (pred {"15000":2} OK) stab=1,1 stabOK=true
+s0: classes=2 per-class orbits=[1,1] class-counts=[3000,1500] bijection=OK
+d0: classes=2 per-class orbits=[1,1] class-counts=[15000,15000] bijection=OK
+RESULT w59 e1 q=5: ALL PASS ms=91

@@ -1,0 +1,104 @@
+{
+ "q": 6,
+ "m": 9,
+ "claim": "mu(4,9) >= 14 for q=6; mu(4,9) in [14,19] (upper: K1177 19-stone witness)",
+ "sigma_le_13": {
+  "profiles_total": 1089,
+  "profiles_scanned": 1089,
+  "maximal_safe_configs": 0,
+  "complete": true
+ },
+ "sigma_eq_14": {
+  "profiles_total": 80,
+  "profiles_scanned": 66,
+  "witnesses_so_far": 0,
+  "complete": false,
+  "remaining_profiles": [
+   [
+    5,
+    3,
+    3,
+    3
+   ],
+   [
+    5,
+    3,
+    4,
+    2
+   ],
+   [
+    5,
+    3,
+    5,
+    1
+   ],
+   [
+    5,
+    4,
+    0,
+    5
+   ],
+   [
+    5,
+    4,
+    1,
+    4
+   ],
+   [
+    5,
+    4,
+    2,
+    3
+   ],
+   [
+    5,
+    4,
+    3,
+    2
+   ],
+   [
+    5,
+    4,
+    4,
+    1
+   ],
+   [
+    5,
+    4,
+    5,
+    0
+   ],
+   [
+    5,
+    5,
+    0,
+    4
+   ],
+   [
+    5,
+    5,
+    1,
+    3
+   ],
+   [
+    5,
+    5,
+    2,
+    2
+   ],
+   [
+    5,
+    5,
+    3,
+    1
+   ],
+   [
+    5,
+    5,
+    4,
+    0
+   ]
+  ]
+ },
+ "note": "Sigma<=13 complete and empty => mu(4,9) >= 14. Sigma=14 scan partial at publication time; resume by copying q6_m9_s14_partial_progress.jsonl to <outPrefix>.progress.jsonl and running with resume flag."
+}

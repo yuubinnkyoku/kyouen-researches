@@ -1,0 +1,31 @@
+=== second-host sha256 comparison: published 178th kit (commit 7025cd06) vs 180th-host independent staging ===
+=== staging provenance: inputs/facts/queue/scripts copied from the lane mount (knowledge); outputs (results CSV, verify report, raw transcripts, log copy) produced by the 180th host's own assemble (BAD=0) and consolidate runs at ~10:42Z ===
+
+DIFFER README.md
+  published=16dbf29b87768f320e14ccd937061806cce3df5b7438fa57412f01c02e1409c5
+  local     =74a2ccab139d03f5250751bb44266785053531d99bf63fe46980f2232ec9e0e8
+DIFFER output/lane34948.log
+  published=2e3867166b833b39cb1a62157dba53e9b9690289e012686539a70674dc9eaf51
+  local     =4da144c285b2ae63c48ead9257b8b86263ab418788b478e3fba292f897315d6c
+DIFFER output/raw-third.txt
+  published=4be3f217e2fddb71ff23fcef73e3775c810ac47841e62702cc5aa4c211549d5e
+  local     =88be84cfa0f0cf93c61d1e668e4dd8ab087617c9387c9ff3b34ca2799a28ab2d
+
+SUMMARY: match=64 differ=3 local-missing=0 (of 67 published entries)
+
+=== annotations for the 3 DIFFER entries ===
+README.md: expected differ - independent prose (the 178th's README vs this host's draft README;
+  no shared text was expected).
+output/lane34948.log: the published copy ends at '10:41:12 r1233 15M 4/4 node-exact
+  result=2 nodes=7420733' and contains NO LANE34948_DONE line. The lane mount's
+  final state carries 2 further lines ('10:41:41 r1233 third pair node-identical
+  cap=15000000 result=2 nodes=8822744' and '10:41:41 LANE34948_DONE (queue
+  complete)'), written by the pid-438 driver; the 178th's snapshot missed them
+  (cross-environment mount sync), and the pid-238 driver's own DONE line
+  (10:40:20Z, claimed in the published README) was clobbered by the
+  cross-environment append race and is absent everywhere.
+output/raw-third.txt: differs ONLY in the r1233 A-side wallS field (published
+  25.19 = the pid-238 driver's measurement; this host's staging 27.92 = the
+  pid-438 driver's measurement of the same deterministic computation).
+  nodes (8,822,744) and every identity field (1-8,10-) are identical; wallS
+  is excluded from third-pair identity by protocol. Verdict-neutral.

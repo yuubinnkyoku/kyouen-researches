@@ -1,0 +1,21 @@
+# Dupkey scan, 34197 measured rows 3004-3049, 2026-12-09 ~02:20Z (third-party, read-only)
+# Method: shared pinned probe-worklist.csv (202992f5434aeeaa...) keys of the 46 measured
+# rows compared (a) against the pinned 2230Z-census ledger parts (1,258 measured rows)
+# and (b) against the .done rows of 18 lanes with raws on the knowledge mount
+# (34197, 14161, 14168, 14170, 14171, 15601, 5160, 1016, 8583, 34912, 15453,
+# 143rd(16513), 12857, 14165, 5746, 14338, 11490, 6040).
+# Result: exactly the 2 known cross-lane dup anchors, both re-verified node-exact
+# this session; 0 new dup candidates; 0 intra-segment dups.
+
+r3013 = r659 (143rd lane, class 16513): PASS node-exact (re-verified 02:2xZ)
+  key 1153202980657299457:67108864 legal=82
+  34197 r3013: gate WIN(1) @6,674,221 @15M 4/4 + third pair WIN(1) @7,828,962 @15M clean
+  143rd  r659:  gate WIN(1) @6,674,221 @15M (gate-only; 34197 adds the first third side)
+
+r3014 = r696 (143rd lane, class 16513): PASS node-exact (re-verified 02:2xZ)
+  key 1152921505680588801:67109120 legal=86
+  34197 r3014: gate WIN(1) @10,959,714 @15M 4/4 + third pair WIN(1) @13,066,851 @15M clean
+  143rd  r696:  gate WIN(1) @10,959,714 @15M (gate-only)
+
+Pending dupkey obligations (unmeasured at snapshot): r3054 = r1174 LOSS(2) expected,
+r3058 = r1175 LOSS(2) expected (173rd-battery-34263 lineage) - rows still PENDING.

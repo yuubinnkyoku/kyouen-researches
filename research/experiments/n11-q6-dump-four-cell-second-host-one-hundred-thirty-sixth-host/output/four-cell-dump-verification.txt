@@ -1,0 +1,17 @@
+# kit 10: all four published q6 s19 perm0 dump md5s reproduced on a second host
+PASS [0] published engine sha256 pin
+PASS [0] shipped streaming engine sha256 pin (kit 9 file)
+PASS [1] streaming engine diff == 11 changed lines (search core untouched) :: changed=11
+PASS [2] m=8 s19 perm0 dump: published md5 + line count reproduced :: lines=159464 md5=75f31a409b64d9c35fcafe090cdbb397
+PASS [2] m=9 s19 perm0 dump: published md5 + line count reproduced :: lines=1439113 md5=0f1037cc6833b34acb993a60bd9a701e
+PASS [2] m=12 s19 perm0 dump: published md5 + line count reproduced :: lines=253718 md5=0eb61051f7d84da6841a752a9dcc74bc
+PASS [2] m=13 s19 perm0 dump: published md5 + line count reproduced :: lines=20096 md5=efecd1596ad40433dbf742809073bae3
+PASS [3] kit 9 m=10 dump constants (md5/lines/bytes) internally consistent
+SKIP [3] local m=10 dump not present (316 MB, not shipped)
+FAILURES: 0
+# controls
+control A tampered-cell-md5 detected: PASS
+control B tampered-diff detected: PASS
+control C tampered-line-count detected: PASS
+control D no-op restore FAILURES==0 (see above)
+DONE

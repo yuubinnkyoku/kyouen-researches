@@ -1,0 +1,32 @@
+{
+ "schema": "n11-k12-415100-15m-loss-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k11-415099-15m-20261129.cache",
+  "sha256": "dd36b1dff81429c02659b29866e850e026e18edd99eb937e1c30a2d6408cfeba",
+  "rows": 6919,
+  "win": 234,
+  "loss": 6685
+ },
+ "rows": [
+  {
+   "name": "k12",
+   "key": "1152921504606852129:0",
+   "result": 2,
+   "nodes": 2367729,
+   "class_index": 12264
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6920,
+  "win": 234,
+  "loss": 6686
+ },
+ "expected_merged_sha256": "ad76f55218f8556f56f972fa568e983cd51dc35543295d6e9f467d51e1a27864",
+ "merge_procedure": "hand-merge (AMENDMENT): the pinned merger s5_union_merge.py (sha256 90711961...) is NOT republished in main and not reconstructible in this environment; G6 runs the hand-merge procedure calibrated byte-exact twice against published bytes (k09 head f532e6ed + k10 increment -> published merged 4dced109; k10 head 4dced109 + k11 increment -> published premeasure SCEN dd36b1df)",
+ "kits": {
+  "reescalation": "n11-twentyfifth-remainder-k12-415100-15m-reescalation-20261129 (9b652393; C++ scrutiny gate fresh pair + kit raws-at15m pair byte-identical e317c1e0; batch-summary cross-checked G2b; scratch-disclosed pair byte-identity G2c; third_impl.js 08ea958f republished, G2d result-level corroboration LOSS(2) nodes 2697131; jsreplay runner not republished, amendment)"
+ },
+ "premeasure": "k12 LOSS-row adoption premeasure commit c5708906 (SCEN scratch cache ad76f552 measured fresh at head dd36b1df): ZERO class-status flips, ladder 796 stay, class 12264 rank-1 unknown_now 30 -> 29 via its OWN row, worklist 64,235 -> 64,234 (new head s5 415101 legal 87), update8 resolved 305 -> 306 at index 121 inside baseline, joint greedy 43,172 -> 43,171, exactly 1 per-root reroute (root 5); graph owner union [12264, 12267, 12268, 34880], only 12264 inside the current closure ladder; the premeasure SCEN cache is byte-identical to this maker's hand-merge output (expected_merged_sha256) - hand-merge calibrated on k09->k10 (published merged cache 4dced109 reproduced byte-exact) and k10->k11 (published head dd36b1df reproduced byte-exact) and reproduced pre-declaration",
+ "nodes_total_bookkeeping": 2367729,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; LOSS row, not a class verdict, not a win-hit, not a coverage event; 11x11 UNKNOWN"
+}

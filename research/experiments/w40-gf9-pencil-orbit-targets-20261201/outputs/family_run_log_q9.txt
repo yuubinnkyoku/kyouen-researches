@@ -1,0 +1,13 @@
+# GF(9) pencil-family enumeration, w39gf.js 9 family (SKIPALL=1), chunked R0/R1 runs.
+# Blocking is verified for every instance at generation time (any NOT BLOCKING aborts the run).
+# keys0 appended per chunk; raw lines deduped with sort -u into keys0_unique_q9.txt.
+R0=0    R1=120  instances=5508000 blocking=5508000 perK={"1":97200,"2":388800,"3":907200,"4":1360800,"5":1360800,"6":907200,"7":388800,"8":97200} instances_with0=1146480
+R0=120  R1=240  instances=5508000 blocking=5508000 perK={"1":97200,"2":388800,"3":907200,"4":1360800,"5":1360800,"6":907200,"7":388800,"8":97200} instances_with0=1459620
+R0=240  R1=360  instances=5508000 blocking=5508000 perK={"1":97200,"2":388800,"3":907200,"4":1360800,"5":1360800,"6":907200,"7":388800,"8":97200} instances_with0=306000
+R0=360  R1=480  instances=5508000 blocking=5508000 perK={"1":97200,"2":388800,"3":907200,"4":1360800,"5":1360800,"6":907200,"7":388800,"8":97200} instances_with0=306000
+R0=480  R1=600  instances=5508000 blocking=5508000 perK={"1":97200,"2":388800,"3":907200,"4":1360800,"5":1360800,"6":907200,"7":388800,"8":97200} instances_with0=306000
+R0=600  R1=720  instances=5508000 blocking=5508000 perK={"1":97200,"2":388800,"3":907200,"4":1360800,"5":1360800,"6":907200,"7":388800,"8":97200} instances_with0=306000
+R0=720  R1=820  instances=4590000 blocking=4590000 perK={"1":81000,"2":324000,"3":756000,"4":1134000,"5":1134000,"6":756000,"7":324000,"8":81000} instances_with0=255000
+TOTAL instances=37638000 blocking=37638000 (bad=0)  raw_with0=4085100  sort -u -> 1977669
+# Per-root uniformity: 45,900 instances/root (820 roots); expected per root = (q^2+q)*(2^q-2) = 90*510 = 45,900 (q=9).
+# Expected total = 820*45900 = 37,638,000 -> matches K1499's ~37.7M estimate.

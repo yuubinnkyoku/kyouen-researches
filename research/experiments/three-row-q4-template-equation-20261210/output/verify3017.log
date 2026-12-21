@@ -1,0 +1,50 @@
+verify3017: pattern pair (7,-10|9,-18)/(9,-18|7,-10) complete parametrization
+  dumps: output/classes133_39.json (108212), output/classes133_40.json (114170)
+V1/V2: family vs census, spans 3..39
+  s=3 fam=0 target=0 (0/0) exc=0
+  s=4 fam=0 target=0 (0/0) exc=0
+  s=5 fam=0 target=0 (0/0) exc=0
+  s=6 fam=0 target=0 (0/0) exc=0
+  s=7 fam=0 target=0 (0/0) exc=0
+  s=8 fam=0 target=0 (0/0) exc=0
+  s=9 fam=64 target=64 (32/32) exc=0
+  s=10 fam=24 target=24 (12/12) exc=0
+  s=11 fam=32 target=32 (16/16) exc=0
+  s=12 fam=32 target=32 (16/16) exc=0
+  s=13 fam=32 target=32 (16/16) exc=0
+  s=14 fam=32 target=32 (16/16) exc=0
+  s=15 fam=32 target=32 (16/16) exc=0
+  s=16 fam=24 target=24 (12/12) exc=0
+  s=17 fam=24 target=24 (12/12) exc=0
+  s=18 fam=32 target=32 (16/16) exc=0
+  s=19 fam=32 target=32 (16/16) exc=0
+  s=20 fam=32 target=32 (16/16) exc=0
+  s=21 fam=32 target=32 (16/16) exc=0
+  s=22 fam=32 target=32 (16/16) exc=0
+  s=23 fam=32 target=32 (16/16) exc=0
+  s=24 fam=32 target=32 (16/16) exc=0
+  s=25 fam=32 target=32 (16/16) exc=0
+  s=26 fam=32 target=32 (16/16) exc=0
+  s=27 fam=32 target=32 (16/16) exc=0
+  s=28 fam=32 target=32 (16/16) exc=0
+  s=29 fam=32 target=32 (16/16) exc=0
+  s=30 fam=32 target=32 (16/16) exc=0
+  s=31 fam=32 target=32 (16/16) exc=0
+  s=32 fam=32 target=32 (16/16) exc=0
+  s=33 fam=32 target=32 (16/16) exc=0
+  s=34 fam=32 target=32 (16/16) exc=0
+  s=35 fam=32 target=32 (16/16) exc=0
+  s=36 fam=32 target=32 (16/16) exc=0
+  s=37 fam=32 target=32 (16/16) exc=0
+  s=38 fam=32 target=32 (16/16) exc=0
+  s=39 fam=32 target=32 (16/16) exc=0
+  totals: fam=1000 target=1000 exc=0
+V4: extra-211 Diophantine brute force, a in [-120,120] (p=0 frame)
+  solutions: 0
+  V4 OK: NO extra-211 solutions in a in [-120,120] - all 96 equation families empty (linear in a, so empty for ALL a)
+V5: N(s) formula vs census
+  V5 OK: N(s)=0 (s<=8), 64 (s=9), 24 (s=10,16,17), 32 (else); total 1000 over spans 3..39
+  census total spans 3..37: 936 (K2082 census: 936 = 2 x 468)
+V6: family-side N(s) formula extension, spans 40..80
+  V6 OK: N(s)=32 and 0 exceptions at every span 40..80 (total 1312)
+ALL CHECKS PASS

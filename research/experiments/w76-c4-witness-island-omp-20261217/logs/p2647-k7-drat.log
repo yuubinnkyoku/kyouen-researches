@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w76-c4-witness-island-omp-20261217/w76_drat.py", line 134, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w76-c4-witness-island-omp-20261217/w76_drat.py", line 115, in main
+    (out / "drat-trim.log").write_text(
+  File "/usr/lib/python3.12/pathlib.py", line 1049, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 38] Function not implemented: 'output/p2647-k7-d1316-b100000-drat/drat-trim.log'

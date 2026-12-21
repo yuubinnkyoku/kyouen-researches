@@ -1,0 +1,164 @@
+{
+ "mode": "independent Python re-elimination (verify_stage_q5.py, no code shared with Node engine)",
+ "note": "dump runs: DUMP_SEARCHED with PAIR_TO=60000 on perms 0 ((2,4,4,4) type) and 5 ((3,3,4,4) type); 60,000 searched pairs per perm dumped as CSV, split into 12,000-pair slices, each slice re-searched by the independent Python implementation against merged_s14.json",
+ "dump_runs": {
+  "p0": {
+   "record": "stage2m19s14/dump_p0.jsonl",
+   "csv": "stage2m19s14/s14p0_s14_p0.csv",
+   "md5": "9c02ecfe5689408861d118f745e86a2b",
+   "pairs": 60000
+  },
+  "p5": {
+   "record": "stage2m19s14/dump_p5.jsonl",
+   "csv": "stage2m19s14/s14p5_s14_p5.csv",
+   "md5": "44d8b5bb23c21a2aaad26e311ce22871",
+   "pairs": 60000
+  }
+ },
+ "slices": [
+  {
+   "perm": 0,
+   "slice": 0,
+   "file": "stage2_p0_k0.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 0,
+   "slice": 1,
+   "file": "stage2_p0_k1.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 0,
+   "slice": 2,
+   "file": "stage2_p0_k2.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 0,
+   "slice": 3,
+   "file": "stage2_p0_k3.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 0,
+   "slice": 4,
+   "file": "stage2_p0_k4.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 5,
+   "slice": 0,
+   "file": "stage2_p5_k0.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 5,
+   "slice": 1,
+   "file": "stage2_p5_k1.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 5,
+   "slice": 2,
+   "file": "stage2_p5_k2.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 5,
+   "slice": 3,
+   "file": "stage2_p5_k3.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  },
+  {
+   "perm": 5,
+   "slice": 4,
+   "file": "stage2_p5_k4.json",
+   "tally": {
+    "eliminated": 12000,
+    "witness": 0,
+    "unknown": 0,
+    "quickfail": 0,
+    "other": 0
+   },
+   "verdict": "PASS"
+  }
+ ],
+ "totals": {
+  "p0_eliminated": 60000,
+  "p0_witness": 0,
+  "p0_unknown": 0,
+  "p0_quickfail": 0,
+  "p0_other": 0,
+  "p5_eliminated": 60000,
+  "p5_witness": 0,
+  "p5_unknown": 0,
+  "p5_quickfail": 0,
+  "p5_other": 0
+ },
+ "all_pass": true,
+ "total_eliminated": 120000
+}

@@ -1,0 +1,23 @@
+# direct_k4_10000_summary.log — trimmed copy of the full b1direct.py run
+# (full log is 620KB, one line per board; deterministically regenerable:
+#  python3 b1direct.py 4 10000  > direct_k4_10000.log)
+# --- first 3 lines ---
+k=4 n=3: survives moment - S candidates: S=-3 sumsq=23, S=-2 sumsq=18, S=-1 sumsq=15, S=0 sumsq=14, S=1 sumsq=15, S=2 sumsq=18, S=3 sumsq=23
+k=5: budget-0 board (k=1 mod 4) - see K2223
+k=6 n=12: MOMENT-KILL (no integer S (integrality kill))
+# --- all 12 survivor lines ---
+k=4 n=3: survives moment - S candidates: S=-3 sumsq=23, S=-2 sumsq=18, S=-1 sumsq=15, S=0 sumsq=14, S=1 sumsq=15, S=2 sumsq=18, S=3 sumsq=23
+k=8 n=31: survives moment - S candidates: S=-4 sumsq=1696, S=0 sumsq=1302, S=4 sumsq=1696
+k=11 n=87: survives moment - S candidates: S=-3 sumsq=12539, S=3 sumsq=12539
+k=12 n=115: survives moment - S candidates: S=0 sumsq=22330
+k=16 n=287: survives moment - S candidates: S=0 sumsq=172200
+k=19 n=493: survives moment - S candidates: S=-3 sumsq=586373, S=3 sumsq=586373
+k=28 n=1651: survives moment - S candidates: S=-1 sumsq=9211801, S=1 sumsq=9211801
+k=56 n=13887: survives moment - S candidates: S=-16 sumsq=1247311816, S=16 sumsq=1247311816
+k=143 n=238666: survives moment - S candidates: S=-20 sumsq=918171699502, S=20 sumsq=918171699502
+k=1362 n=210084640: survives moment - S candidates: S=-174 sumsq=6689024843415486916, S=174 sumsq=6689024843415486916
+k=2679 n=1600481928: survives moment - S candidates: S=-558 sumsq=763056085030948881628, S=558 sumsq=763056085030948881628
+k=7887 n=40868538490: survives moment - S candidates: S=-631 sumsq=1464056141079105932925751, S=631 sumsq=1464056141079105932925751
+# --- last 2 lines (summary) ---
+k=10000 n=83308339999: MOMENT-KILL (no integer S (integrality kill))
+# b1direct: k=4..10000 (k!=1 mod 4): moment-kills=7486 survivors=12

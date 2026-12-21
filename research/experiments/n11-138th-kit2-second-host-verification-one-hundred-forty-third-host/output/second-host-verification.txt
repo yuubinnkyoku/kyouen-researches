@@ -1,0 +1,38 @@
+n11 143rd host kit 5: second-host verification of the 138th
+host kit 2 (second-host of the 136th kit 2, closeout window
+(b154f8d2, 055eb25e]) - live re-collection equals both
+published RECOLs on all 128 path-instances
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 138th kit 2 payload sha256-exact against its MANIFEST (4 files incl. session log)] PASS  4 entries
+[0.2 136th kit 2 script git-blob pin (the 138th kit's PUBLISHED_SCRIPT_BLOB; live API fetch on this host reported the same sha)] PASS
+[0.3 136th kit 2 session-log git-blob pin (the 138th kit's PUBLISHED_LOG_BLOB; live API fetch on this host reported the same sha)] PASS
+[1.1 138th verifier re-run unchanged: rc=0] PASS  rc=0
+[1.2 live output byte-identical to the published output/second-host-verification.txt] PASS
+[1.3 published output sha256 pin] PASS
+[2.1 chain from 055eb25e reaches the left bound b154f8d2 in 10 steps] PASS
+[2.2 window (b154f8d2, 055eb25e] contains exactly the 9 collected commits] PASS
+[3.1 this host's live RECOL equals the published PUB_RECOL (the 136th kit's collection) in every field] PASS
+[3.2 this host's live RECOL equals the published LIVE_RECOL (the 138th kit's own collection) in every field] PASS
+[3.3 128/128 path-instances in all three collections] PASS  128
+[4.1 addsSum == stats.additions 9/9] PASS
+[4.2 raw window addsSum 9672] PASS
+[4.3 timestamps strictly increasing 8/8 (chronological)] PASS
+[4.4 raw window delsSum 43 (stats level), status alphabet {a, m, r}] PASS  delsSum=43
+[5.1 merge b9811d5e carries 71 files at perPage=100] PASS
+[5.2 live perPage=30 pagination reproduces the published 30+30+11] PASS
+[6.1 the 136th kit 2's 4 payload files on main are sha256-exact against the 138th verifier's PINS] PASS  4 pins
+[7.T1 bumped stats.additions 1254->1255 makes the 138th verifier fail (rc=1)] PASS  rc=1
+[7.T2a both occurrences removed] PASS
+[7.T2 dropped path-instance makes the 138th verifier fail (rc=1)] PASS  rc=1
+[7.T3 tampered re-run output sha makes the 138th verifier fail (rc=1)] PASS  rc=1
+[7.T0 the tampered variants differ from the published source] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits session-chain integrity and published arithmetic
+only; no measurement was made and no verdict was consumed.

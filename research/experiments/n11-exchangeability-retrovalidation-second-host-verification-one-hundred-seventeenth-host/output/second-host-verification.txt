@@ -1,0 +1,38 @@
+[0] input integrity: 19/19 git blob sha1 checks exact at current HEAD;
+    19 unique blobs; 116th kit-3 script/output md5 claims + 37-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 116th kit-3 script: both byte-identical
+    to the published output (md5 5131485d4fd790441ba8ac3638639a6e, exit 0 both times)
+[2] fifteenth structural variant (exact-rational core): model OLS 1.1229 -0.01657; waves 28+9; actual 9-row total 47.00M; fresh sum 54514975; history min 1870383 / median 5760788.0 / max 17033104 / caps 5/28
+[3] 116th published output regex-parsed: [2] line (model string equality),
+    PCG32 band line, six-generator containment-matrix line, boundary-distance
+    line, and the generator label audit re-verified against the 116th's own
+    published script bytes all match the exact-rational recomputation
+[4] domain anchors under the exact-rational fit: waves 28+9, recovered premeasure
+    9/9, three published RNG bands with INSIDE verdicts, percentile note,
+    exact tail P(X>=4) = 22663900625/377801998336, cap-count 0
+[5] new layers: (a) xoroshiro128** (9th generator) band: P5 36.8M P95 80.7M P0.5 27.7M P99.5 93.5M -> actual 47.00M INSIDE
+    (b) seven-generator retro containment matrix: actual inside P5-P95 of
+    MT/LCG64/SplitMix64/xoshiro++/TRUE xoshiro256**/PCG32/xoroshiro128**;
+    cross-generator P5 range [36.8M, 38.2M], P95 range [78.7M, 80.7M]
+    (c) boundary-distance audit: min 1.05e-06 over 2 print-convention anchors
+[6] negative controls A/B re-fired under the exact-rational variant; new published-text
+    controls C (PCG32 band P5 37.5M->47.5M), D (containment P5 range endpoint),
+    E (actual 47.00M->48.00M) and F (boundary min 1.05e-06->1.15e-06) all detected
+
+FAILURES: 0
+
+Second-host verification of the 116th kit 3 stands: unchanged re-execution
+byte-identical, the published lines reproduced by a fifteenth structural
+variant (exact-rational core + term-recurrence tails), the generator label
+audit re-verified from the 116th's own published bytes, and three new layers
+(xoroshiro128** ninth generator, seven-generator containment matrix,
+boundary-distance audit) leave the retro verdicts intact.
+
+Retrospective validation of the METHOD only; no measurement was made.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping.

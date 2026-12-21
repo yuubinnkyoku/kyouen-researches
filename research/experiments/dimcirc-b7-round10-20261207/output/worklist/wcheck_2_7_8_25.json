@@ -1,0 +1,15 @@
+{
+ "tool": "witness_check.py (catalog-free Fraction, JS-independent)",
+ "witness_file": "witness_2_7_8_25.json",
+ "box": [
+  2,
+  7,
+  8
+ ],
+ "size": 25,
+ "distinct": 25,
+ "quads_checked": 12650,
+ "forbidden_quads": 0,
+ "safe": true,
+ "note": "K_circ(2,7,8) >= 25 (was >= 24 [K1787]); with upper bound <= 26 [K1787 prop2] the interval narrows to {25,26}. Found by structure-forced SA anneal_2bm_any.js T=25 warm start F25 (11 rows x2 sums 1..11 + 3 singletons), seed 278303, 7,772,543 iters, violated=0, full-catalog re-verified in-tool; independent catalog-free Fraction verification here. T26_278 decide (in progress) now fully settles the cell: 0-sol => K=25, sol => K=26."
+}

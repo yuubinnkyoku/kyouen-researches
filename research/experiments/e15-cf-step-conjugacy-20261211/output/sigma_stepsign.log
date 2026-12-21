@@ -1,0 +1,31 @@
+total assigned: 1050, sigma non-positive/non-div: 0, witnesses (sigma(x) in assigned): 46
+VALIDATION #8->#9: 6 witnesses, sums mod lam: 532113501, 532113501, 532113501, 532113501, 532113501, 532113501, constant: YES s=532113501
+VALIDATION #9->#8: 6 witnesses, sums mod lam: 532113501, 532113501, 532113501, 532113501, 532113501, 532113501, constant: YES s=532113501
+
+Intra-cycle witnesses (cycles 1..10, self-conjugate signature):
+  #4: 2 witnesses, sums mod lam CONSTANT 1064232819
+  #5: 4 witnesses, sums mod lam CONSTANT 1064231029
+  #6: 4 witnesses, sums mod lam CONSTANT 1064188957
+
+Other cross-cycle witnesses (cycles 1..10, besides #8/#9):
+  (none)
+
+POOL witnesses (cycles #11..#18, no partition): 24
+  lam=2128469614: sum=1752880929:6 sum=1752866377:4 sum=1220800761:4 sum=1220764695:4 sum=1752843425:2 sum=1220771279:2 sum=1220731613:2
+  lam=2128446662: sum=1752866377:6 sum=1752880929:4 sum=1220800761:4 sum=1220764695:4 sum=1752903881:2 sum=1220794231:2 sum=1220754565:2
+  lam=2128495658: sum=1752880929:4 sum=1752866377:4 sum=1220800761:4 sum=1220764695:4 sum=1752817381:2 sum=1752854885:2 sum=1220745235:2 sum=1220705569:2
+  lam=2128425336: sum=1752880929:4 sum=1752866377:4 sum=1220800761:4 sum=1220764695:4 sum=1752887703:2 sum=1752925207:2 sum=1220815557:2 sum=1220775891:2
+  lam=2128436532: sum=1220764695:6 sum=1752880929:4 sum=1752866377:4 sum=1220800761:4 sum=1752876507:2 sum=1752914011:2 sum=1220804361:2
+  lam=2128440132: sum=1220800761:6 sum=1752880929:4 sum=1752866377:4 sum=1220764695:4 sum=1752872907:2 sum=1752910411:2 sum=1220761095:2
+
+Sequential pool-witness attribution:
+  pair (11,15) [lam unique to pair]: 6 witnesses, signature s=1752880929 mod 2128469614 => conjugate pair witnessed
+  pair (12,14) [lam unique to pair]: 6 witnesses, signature s=1752866377 mod 2128446662 => conjugate pair witnessed
+  cycle #17 [globally unique lam]: 6 witnesses, signature s=1220764695 mod 2128436532 => SELF-CONJUGATE witnessed
+  cycle #18 [globally unique lam]: 6 witnesses, signature s=1220800761 mod 2128440132 => SELF-CONJUGATE witnessed
+
+#10 <-> pool cross witnesses (candidate pair (10,13), decisive):
+  count: 0 => UNDETERMINED (absence is not proof)
+
+Pool accounting: 24 total, 24 attributed, 0 unattributed (fully explained)
+SIGMA_STEPSIGN_BAD=0

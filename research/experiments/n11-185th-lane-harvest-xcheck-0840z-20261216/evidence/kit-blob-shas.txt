@@ -1,0 +1,38 @@
+# X0: harvest-kit file verification (0840z xcheck session, 2026-12-16)
+#
+# Method: all 15 small files of research/experiments/n11-185th-lane-harvest-0910z-20261216
+# fetched from origin/main via the GitHub API (git blob SHA recorded from the API
+# response header), saved locally, sha256 recomputed and compared against the kit's
+# own MANIFEST-sha256. All 15 match. The one file whose local save was interrupted
+# (output/x5harvest_run1.log) was restored from the fetched text and its sha256
+# verified against the MANIFEST (84b95ef9...).
+#
+# file (in harvest kit)                     git blob sha (origin/main)      X0 sha256 vs MANIFEST
+MANIFEST-sha256                            3475e93be1cfb994b8835c8ce85e3be2ed74756f  (reference)
+README.md                                   3f3b52852503a72b187dc43746e038348ba586f4  e487c5f9.. MATCH
+scripts/assemble_stage.py                   c9227abc3586c53f1074073b0644d4ed08c44564  e62ff452.. MATCH
+scripts/check_r3338_pin.sh                  0ff097baf4bf5ed0ed657bc294ca7cb1ce74ab1e  a596821a.. MATCH
+scripts/consolidate_stage.py                11f9438dca648d134737f9666a5bd1ca3a49e2ab  891b5771.. MATCH
+scripts/x5_harvest_closeout.py              89d981ba81334bd77ded785a8ed8fa464c82fced  f51b5977.. MATCH
+output/assemble_run1.log                   c055693d36f362be25e7b86a0144ed6dc5ee8586  f560d9f9.. MATCH
+output/pincheck_run1.log                   01a140ab5301c13d4678b07b9df7577c4e6347f1  d9fe01fc.. MATCH
+output/consolidate_run1.log                ee8c5c0c204c95092eec6f82fd44e094db5c5b95  ea421346.. MATCH
+output/results-gate-14102.csv              c579bc389496607660fc0adec979fda13f576606  abbe78df.. MATCH
+output/verify-report-14102.txt             7355be5d9bb69ab426cc295e73cd4a64148a257e  68bcaf27.. MATCH
+output/x5harvest_run1.log                  748b33e19ac6747ceaab8970cb7c054f82f83ae1  84b95ef9.. MATCH (restored)
+evidence/driver-final-comparison.txt       70973ac0b428d6e4d18d6a0ad2badde32a119edc  054e1025.. MATCH
+evidence/new_outside_lane.txt              663381f5764dfd702551490f8fc58b8b682ad80f  d1aace74.. MATCH
+evidence/walk-diff-vs-0419z.txt            7328a6e0567b7f24a35a8e2e7d4da487ca9fb152  ffb7daa4.. MATCH
+#
+# Files NOT fetched (verified by independent derivation instead):
+#   evidence/walk-index-0913z.txt  -- byte-identical to this session's own
+#     walk-index-harvest.txt (sha256 eac37001.., git blob 818d8b0c..); see
+#     evidence/walk-index-equivalence.txt
+#   output/raw-gate-passes.txt, raw-third.txt, raw-k18cal.txt -- re-derived from
+#     scratch on an independent stage; sha256 match, see README X2
+#   output/{assemble,pincheck,consolidate}_run{2,3}.log -- kit MANIFEST pins them
+#     to the same sha256 as run1; this session's own 3x runs reproduce run1's
+#     sha256 for all four script families (see output/*_run{1,2,3}.log here)
+#
+# X0 RESULT: 15/15 fetched files sha256-verified against the harvest-kit MANIFEST,
+# 0 mismatches. Fetch vantage: origin/main via GitHub API, 2026-12-16 ~09:40Z.

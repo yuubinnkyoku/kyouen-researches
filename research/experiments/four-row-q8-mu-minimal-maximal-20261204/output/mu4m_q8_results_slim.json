@@ -1,0 +1,119 @@
+{
+ "1": {
+  "m": 1,
+  "mu": 4,
+  "note": "no 8-point circles; unique maximal = full board"
+ },
+ "2": {
+  "m": 2,
+  "mu": 8,
+  "note": "no 8-point circles; unique maximal = full board"
+ },
+ "3": {
+  "m": 3,
+  "mu": 12,
+  "note": "no 8-point circles; unique maximal = full board"
+ },
+ "4": {
+  "m": 4,
+  "unionSize": 8,
+  "maxE": 1,
+  "mu": 15,
+  "hist": {
+   "1": 8
+  },
+  "witnessCountAtMax": 8
+ },
+ "5": {
+  "m": 5,
+  "unionSize": 14,
+  "maxE": 2,
+  "mu": 18,
+  "hist": {
+   "1": 2,
+   "2": 36
+  },
+  "witnessCountAtMax": 36
+ },
+ "6": {
+  "m": 6,
+  "unionSize": 20,
+  "maxE": 3,
+  "mu": 21,
+  "hist": {
+   "2": 28,
+   "3": 144
+  },
+  "witnessCountAtMax": 144
+ },
+ "7": {
+  "m": 7,
+  "unionSize": 24,
+  "maxE": 4,
+  "mu": 24,
+  "hist": {
+   "2": 8,
+   "3": 192,
+   "4": 256
+  },
+  "witnessCountAtMax": 256
+ },
+ "8": {
+  "m": 8,
+  "maxE": 7,
+  "mu": 25,
+  "deficientHist": {
+   "5": 3740,
+   "6": 2700,
+   "7": 400
+  },
+  "totalsSearched": [
+   5,
+   8
+  ],
+  "injectionBoundMax": 8,
+  "witnessCountAtMax": 400
+ },
+ "9": {
+  "m": 9,
+  "maxE": 10,
+  "mu": 26,
+  "deficientHist": {
+   "9": 38476,
+   "10": 1720
+  },
+  "totalsSearched": [
+   9,
+   12
+  ],
+  "injectionBoundMax": 12,
+  "witnessCountAtMax": 1720
+ },
+ "10": {
+  "m": 10,
+  "maxE": 13,
+  "mu": 27,
+  "deficientHist": {
+   "13": 6400
+  },
+  "totalsSearched": [
+   13,
+   16
+  ],
+  "injectionBoundMax": 16,
+  "witnessCountAtMax": 6400
+ },
+ "_meta": {
+  "note": "witnessesAtMax arrays omitted here for size; regenerate with scripts/enum_mu4m_q8.js (small + prod + agg). md5 of the full results file (with witnesses): 529a87615688b4e81751a39687b2df07",
+  "fullFileMd5": "529a87615688b4e81751a39687b2df07",
+  "witnessCounts": {
+   "4": 8,
+   "5": 36,
+   "6": 144,
+   "7": 256,
+   "8": 400,
+   "9": 1720,
+   "10": 6400
+  }
+ }
+}

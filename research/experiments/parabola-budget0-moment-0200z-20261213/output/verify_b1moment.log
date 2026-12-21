@@ -1,0 +1,34 @@
+k=6 n=12: python candidates=[] -> KILL confirmed
+k=7 n=20: python candidates=[] -> KILL confirmed
+k=10 n=64: python candidates=[] -> KILL confirmed
+k=14 n=188: python candidates=[] -> KILL confirmed
+k=15 n=234: python candidates=[] -> KILL confirmed
+k=18 n=416: python candidates=[] -> KILL confirmed
+k=20 n=579: python candidates=[] -> KILL confirmed
+k=22 n=780: python candidates=[] -> KILL confirmed
+k=23 n=896: python candidates=[] -> KILL confirmed
+k=24 n=1023: python candidates=[] -> KILL confirmed
+k=26 n=1312: python candidates=[] -> KILL confirmed
+k=27 n=1475: python candidates=[] -> KILL confirmed
+k=30 n=2044: python candidates=[] -> KILL confirmed
+k=31 n=2262: python candidates=[] -> KILL confirmed
+k=32 n=2495: python candidates=[] -> KILL confirmed
+k=34 n=3008: python candidates=[] -> KILL confirmed
+k=35 n=3289: python candidates=[] -> KILL confirmed
+k=36 n=3587: python candidates=[] -> KILL confirmed
+k=38 n=4236: python candidates=[] -> KILL confirmed
+k=39 n=4588: python candidates=[] -> KILL confirmed
+k=40 n=4959: python candidates=[] -> KILL confirmed
+k=232 n=1027295: parity-kill candidates=[(-40, 27443895880615), (40, 27443895880615)] -> parity KILL confirmed
+k=7887 n=40868538490: survivor candidates=[(-631, 1464056141079105932925751), (631, 1464056141079105932925751)] -> SURVIVOR confirmed
+k=8 n=31: survivor S-candidates match: True ([(-4, 1696), (0, 1302), (4, 1696)])
+k=11 n=87: survivor S-candidates match: True ([(-3, 12539), (3, 12539)])
+k=12 n=115: survivor S-candidates match: True ([(0, 22330)])
+k=16 n=287: survivor S-candidates match: True ([(0, 172200)])
+k=19 n=493: survivor S-candidates match: True ([(-3, 586373), (3, 586373)])
+k=28 n=1651: survivor S-candidates match: True ([(-1, 9211801), (1, 9211801)])
+T=(-3, -2, -1, 3): S=-3 sq=23: unused-sums=[-6] pred=-6 (OK) sumsq-pred=23 (OK)
+T=(-3, -2, 1, 2): S=-2 sq=18: unused-sums=[-4] pred=-4 (OK) sumsq-pred=18 (OK)
+T=(-3, -1, 1, 2): S=-1 sq=15: unused-sums=[-2] pred=-2 (OK) sumsq-pred=15 (OK)
+brute force k=6 n=12: checked=177100 saturated-found=0 (OK (kill confirmed))
+# verify_b1moment: total failures: 0

@@ -1,0 +1,38 @@
+# Partner-raws second-source check (addendum, authored 2026-12-09 ~16:2xZ)
+# The pins in ranks3-5-backward-dup-pins.txt / ranks6-9-dup-pins.txt were
+# extracted from the 1445Z census raw-done-snapshot (first source). This
+# addendum re-verifies every partner raw against a SECOND, independent
+# published source. No mount access; all sources fetched via GitHub connector
+# and sha256-verified (pure-TS SHA-256) before extraction.
+
+## Second source A: Dec 7 ledger kit snapshot (independent gather, v2)
+# research/experiments/n11-dupkey-ledger-v2-class-planner-20261207/
+#   input/raw-done-snapshot.txt.part1of2 (sha256 852a52b5... MATCH)
+#   input/raw-done-snapshot.txt.part2of2 (sha256 4b5e9b97... MATCH)
+# Covers 20 of the 24 partner rows; all 20 gate+third values byte-identical
+# to this kit's pins (including r1682's 30M budget escalation values):
+#   r835, r842, r860, r862, r888, r894, r912, r914,
+#   r1682, r1697, r1709, r1738, r1748, r1779, r1896, r1899, r1901,
+#   r1964, r1973, r1994, r1995  => 20/20 MATCH, 0 conflicts
+
+## Second source B: 8583 closeout preverify kit (independent third-party
+# preverify output, published 0950Z, 2-run byte-identical per its MANIFEST)
+# research/experiments/n11-8583-closeout-preverify-0950z-20261209/
+#   output/preverify8583-output.txt
+# Covers the 3 partner rows the Dec 7 gather did not include (179th-class8583
+# lane was not in the Dec 7 DIRS):
+#   r6389 gate 2 @ 4003276 @ 15000000 + third 2 @ 4657487 pair-identical => MATCH
+#   r6407 gate 2 @ 4816207 @ 15000000 + third 2 @ 5598757 pair-identical => MATCH
+#   r6416 gate 2 @ 4004771 @ 15000000 + third 2 @ 4650316 pair-identical => MATCH
+# Bonus pairing confirmation: the same kit's README independently records the
+# pending cross-lane obligations r6389==r7786 (class 11426), r6407==r7693
+# (class 9001), r6416==r7906 (class 11779) - exactly this kit's pin pairings,
+# derived on mount from the worklist (independent derivation path).
+
+## Summary
+# 24/24 partner pins verified against two independent published sources
+# (20 via Dec 7 snapshot + 3 via 8583 preverify output + r5390/r5391/r5412/
+# r5414 primaries already cross-checked in
+# 5746-primaries-snapshot-crosscheck.txt). 0 verdict conflicts, 0 node-count
+# discrepancies. The pins are safe to quote as per-lane predictions inputs.
+# No verdict is consumed here; 11x11 empty board UNKNOWN.

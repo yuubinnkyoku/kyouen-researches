@@ -1,0 +1,40 @@
+{
+ "box": [2, 5, 10],
+ "target": 23,
+ "decision": "solutions_exist",
+ "conclusion": "K_circ(2,5,10) = 23",
+ "basis": {
+  "lower": "23-point safe set found by decide_2bm_v4 arrangement 1 (type 3332222222, c0=1550); witness verified catalog-free (Fraction, C(23,4)=8855 quads, 0 violations)",
+  "upper": "row-Sum2 budget theorem K <= min(m+3b-2, 6b) = min(23, 30) = 23 [K1755]"
+ },
+ "witness_checks": {
+  "tool": "scripts/witness_check.py (catalog-free, rank + 3x3 minors, Fraction-exact)",
+  "checked": 3,
+  "selection": ["first", "line 700", "latest at check time"],
+  "all_safe": true,
+  "quads_per_witness": 8855
+ },
+ "denominators": {
+  "kept_after_sw": 690,
+  "total_patterns": 1380,
+  "by_type": {"3332222222": 60, "3333222221": 630},
+  "source": "scripts/count_arrangements.js pure enumeration (arrangement_counts.json)"
+ },
+ "catalog_verification": {
+  "file": "research/experiments/dimensional-circle-kyouen-20261206/output/cat_check_2_5_10.json",
+  "subsets_tested": 3921225,
+  "forbidden": 20465,
+  "sets_equal": true
+ },
+ "run": {
+  "tool": "scripts/decide_2bm_v4.js cat_2_5_10.json 23",
+  "started": "2026-12-08T02:50:30Z",
+  "arrangement1_solutions": 1344,
+  "arrangement1_elapsed_s": 540,
+  "census_status": "incomplete, continuing (resumable via state file)",
+  "note": "decision does not require census completion; census counts all 23-point safe sets"
+ },
+ "target_correction": "worklist README rounds 10-12 listed (2,5,10) T=21 as target; trivially positive since B(2,5,9) subset B(2,5,10) embeds the 22-point witness of K_circ(2,5,9)=22 [K1786]; the decision-relevant target is T=23",
+ "decided_at": "2026-12-08T03:05:00Z",
+ "decided_by": "dimcirc worklist round 13"
+}

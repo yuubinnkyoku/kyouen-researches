@@ -1,0 +1,17 @@
+# MANIFEST-sha256 — 2d-diagonal-chain-ext-a29-35-1605z-thirdparty-xcheck-1645z-20261212
+# Third-party verification kit for the 1605z diagonal chain extension a=29..35
+# (cap(a,a)>=a+7 for 28 consecutive values a=8..35, width-22 strip new).
+# sha256 of every file in this kit (this manifest excluded).
+# All pins verified 2026-12-12 16:45Z: local artifacts are byte-exact with the
+# published files (git blob SHA1 match for the target kit, X1 axis).
+
+3046c0d65c801f241658ca75205d86407dd87a35ee19fb9a709139a22c0b40be  README.md
+bdabe542d83dc4dc883d2fc60bde8f37c8029324714a350d5f4cb3aaf407944e  scripts/indep_verify_a2935.js
+1d8eb77b8e1cdc6202a13d5a4ed693cb1e8b711a1e209627dd9706a41a1ee56f  output/xcheck_transcript.json
+
+# Target kit pins (verified by X1, git blob SHA1 11/11 + MANIFEST sha256 10/10):
+#   research/experiments/2d-diagonal-chain-ext-a29-35-1605z-20261212/
+# Transcript verdict: output/xcheck_transcript.json = XCHECK_A2935_OK
+#   (X2 published verifier rerun 7 WITNESS-OK, X3 4th predicate family
+#    637966 quads forbidden=0, X4 boxes match, X5 chain 7/7 pure translations,
+#    X6 9 embedding witnesses, X7 strip arithmetic).

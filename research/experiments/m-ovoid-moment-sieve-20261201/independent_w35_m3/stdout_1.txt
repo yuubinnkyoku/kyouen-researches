@@ -1,0 +1,8 @@
+board: points=156 lines=156 verify=OK
+generators=19
+group order (on points, as permutations)=30000
+orbits=228  (BFS 4.08s)
+orbit size sum=1000000 (should be 1000000)
+orbit size histogram: [300 x2] [500 x2] [600 x4] [1000 x8] [2000 x8] [3000 x84] [6000 x120]
+wrote orbits.txt
+TOTAL_COUNT=28635000 orbits_done=19 configs_covered=99000 inv_sols=0 sec=17.790

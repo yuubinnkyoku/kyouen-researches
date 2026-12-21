@@ -1,0 +1,65 @@
+# w99 symbolicX: out-of-sample extension of the f-universal pattern theory to k=33..33.
+# For each k: derive the f=1 and f=3 class polynomials directly from the Burnside term
+# construction over ALL coprime classes (independent of any published table), then check:
+#   (a) Theorem P at f=1 and f=3 (same pattern => same polynomial, throws otherwise)
+#   (b) f-universality: every f=3 pattern is an f=1 pattern and the polynomials are IDENTICAL
+#   (c) engine agreement: symbolic forms reproduce engine(k, p^3, p) for all primes k<p<2000
+#   (d) symbolic-vs-fit identity: Lagrange fit from engine values reproduces the symbolic polynomial
+#   (e) merge/injectivity analysis directly on the symbolic polynomials (f-independent flips)
+FIT-SKIP k=33 npgl pat=11000100020 only 20 primes <200000
+FIT-SKIP k=33 npgl pat=11010101000 only 23 primes <200000
+FIT-SKIP k=33 npgl pat=11101110020 only 6 primes <200000
+FIT-SKIP k=33 npgl pat=11111111000 only 6 primes <200000
+FIT-SKIP k=33 npgl pat=01110100200 only 12 primes <200000
+FIT-SKIP k=33 npgl pat=11101100020 only 7 primes <200000
+FIT-SKIP k=33 npgl pat=01100100222 only 9 primes <200000
+FIT-SKIP k=33 npgl pat=01000100222 only 26 primes <200000
+FIT-SKIP k=33 npgl pat=01010100200 only 26 primes <200000
+FIT-SKIP k=33 npgl pat=01101110222 only 7 primes <200000
+FIT-SKIP k=33 npgl pat=01101100222 only 6 primes <200000
+FIT-SKIP k=33 npgl pat=11111101000 only 7 primes <200000
+FIT-SKIP k=33 npgl pat=11110101000 only 6 primes <200000
+FIT-SKIP k=33 npgl pat=11100100020 only 14 primes <200000
+FIT-SKIP k=33 npgl pat=01111100200 only 8 primes <200000
+FIT-SKIP k=33 npgl pat=01111110200 only 4 primes <200000
+k=33 npgl: fit identity 44 OK, 16 bad (f=3 patterns seen with primes<200000: 60/60)
+FIT-SKIP k=33 gsplit pat=101111000100 only 25 primes <200000
+FIT-SKIP k=33 gsplit pat=110000100010 only 20 primes <200000
+FIT-SKIP k=33 gsplit pat=110010101000 only 23 primes <200000
+FIT-SKIP k=33 gsplit pat=111101110010 only 4 primes <200000
+FIT-SKIP k=33 gsplit pat=101111010100 only 25 primes <200000
+FIT-SKIP k=33 gsplit pat=111111111000 only 3 primes <200000
+FIT-SKIP k=33 gsplit pat=101010100100 only 12 primes <200000
+FIT-SKIP k=33 gsplit pat=101101110100 only 25 primes <200000
+FIT-SKIP k=33 gsplit pat=111111001000 only 28 primes <200000
+FIT-SKIP k=33 gsplit pat=101101010111 only 26 primes <200000
+FIT-SKIP k=33 gsplit pat=111101010010 only 24 primes <200000
+FIT-SKIP k=33 gsplit pat=111101110000 only 23 primes <200000
+FIT-SKIP k=33 gsplit pat=111111011000 only 21 primes <200000
+FIT-SKIP k=33 gsplit pat=111100100010 only 7 primes <200000
+FIT-SKIP k=33 gsplit pat=101000100111 only 9 primes <200000
+FIT-SKIP k=33 gsplit pat=101101000111 only 22 primes <200000
+FIT-SKIP k=33 gsplit pat=100000100111 only 26 primes <200000
+FIT-SKIP k=33 gsplit pat=111101000010 only 30 primes <200000
+FIT-SKIP k=33 gsplit pat=111101100000 only 22 primes <200000
+FIT-SKIP k=33 gsplit pat=100010100100 only 26 primes <200000
+FIT-SKIP k=33 gsplit pat=101101100111 only 4 primes <200000
+FIT-SKIP k=33 gsplit pat=101100100111 only 6 primes <200000
+FIT-SKIP k=33 gsplit pat=111110101000 only 7 primes <200000
+FIT-SKIP k=33 gsplit pat=111010101000 only 6 primes <200000
+FIT-SKIP k=33 gsplit pat=101101100100 only 21 primes <200000
+FIT-SKIP k=33 gsplit pat=111000100010 only 14 primes <200000
+FIT-SKIP k=33 gsplit pat=101110100100 only 8 primes <200000
+FIT-SKIP k=33 gsplit pat=101101110111 only 3 primes <200000
+FIT-SKIP k=33 gsplit pat=111111101000 only 3 primes <200000
+FIT-SKIP k=33 gsplit pat=101111110100 only 2 primes <200000
+FIT-SKIP k=33 gsplit pat=101111100100 only 2 primes <200000
+FIT-SKIP k=33 gsplit pat=111101100010 only 2 primes <200000
+k=33 gsplit: fit identity 40 OK, 32 bad (f=3 patterns seen with primes<200000: 72/72)
+k=33 merge-analysis: patterns N/G=60/72 distinct polys=60/72 merges N(exp,obs,broken)=(0,0,0) G(exp,obs,broken)=(0,0,0)
+k=33: f=1 patterns NPGL/GSPLIT=60/72  f=3 patterns NPGL/GSPLIT=60/72 (degree 30)
+
+# f-universality (f=3 polynomial === f=1 construction polynomial), k=33..33: 132 OK, 0 FAIL
+# symbolic-vs-engine: 584 evaluations, 0 failures
+# symbolic-vs-fit (independent derivations): 84 agree, 0 disagree
+# injectivity: unexpectedEqualities=0 (0 expected), mergeBroken=0 (0 expected)

@@ -1,0 +1,21 @@
+board checks: {"point_count": 40, "line_count": 40, "line_sizes": [4], "point_line_degrees": [4], "max_lines_through_point_pair": 1, "distinct_point_pairs_on_a_line": 240, "total_flags": 160, "det_B_mod3": 1}
+tau (blocking number) = 11  max_size = 29
+per-k table (k, count, nodes, sec):
+    1 {'count': 0, 'nodes': 1, 'seconds': 0.0001}
+    2 {'count': 0, 'nodes': 1, 'seconds': 0.0}
+    3 {'count': 0, 'nodes': 1, 'seconds': 0.0}
+    4 {'count': 0, 'nodes': 1, 'seconds': 0.0}
+    5 {'count': 0, 'nodes': 1, 'seconds': 0.0}
+    6 {'count': 0, 'nodes': 1, 'seconds': 0.0}
+    7 {'count': 0, 'nodes': 1, 'seconds': 0.0}
+    8 {'count': 0, 'nodes': 1, 'seconds': 0.0}
+    9 {'count': 0, 'nodes': 1, 'seconds': 0.0}
+    10 {'count': 0, 'nodes': 836, 'seconds': 0.0283}
+    11 {'count': 360, 'nodes': 8299, 'seconds': 0.1971}
+count_maximum = 360  (enumerate sec 0.210, nodes 8299)
+count_at_max_minus_1 = 10480 (nodes 54008, sec 0.8287, aborted False)
+B&B verification of optimum: nodes = 3061 sec = 0.0566
+example (point indices): [0, 1, 2, 3, 4, 5, 7, 8, 9, 13, 15, 16, 17, 18, 23, 24, 25, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38, 39]
+example (vectors): [[0, 0, 0, 1], [0, 0, 1, 0], [0, 0, 1, 1], [0, 0, 1, 2], [0, 1, 0, 0], [0, 1, 0, 1], [0, 1, 1, 0], [0, 1, 1, 1], [0, 1, 1, 2], [1, 0, 0, 0], [1, 0, 0, 2], [1, 0, 1, 0], [1, 0, 1, 1], [1, 0, 1, 2], [1, 1, 0, 1], [1, 1, 0, 2], [1, 1, 1, 0], [1, 1, 1, 1], [1, 1, 1, 2], [1, 1, 2, 0], [1, 1, 2, 1], [1, 1, 2, 2], [1, 2, 0, 2], [1, 2, 1, 0], [1, 2, 1, 1], [1, 2, 1, 2], [1, 2, 2, 0], [1, 2, 2, 1], [1, 2, 2, 2]]
+total nodes = 74512  total seconds = 1.34
+C(40,tau+1) = 5586853480  total subsets of size tau+1

@@ -1,0 +1,40 @@
+# w138aside: a-unique (only-f_a) window unions, corrected conflict sets, rows k=4..300
+# a-unique union of pair (a,b) = bUniqueWindowsCorrected(b, a): windows where f_a kills but f_b does not.
+# measured only-f_a > 0 rows: (34,82): 289:112 290:84 291:24 (w138, first break; k<=270 all zero).
+#                            (44,88)/(42,84)/(30,90): k<=300 all zero (w136/w137/w138).
+
+# pair (44,88) a-unique wins {} divs {89}
+#   a-unique union rows k=4..300: 89(div:89) 178(div:89) 267(div:89)
+#   CFG[44]: blocks [3,5,23] conflicts [89] slack [11] tw2npgl [4,8,16] tw2gsplit [2,4,8]
+#   CFG[88]: blocks [3,5,23,89] conflicts [17] slack [11] tw2npgl [4,8,16,32] tw2gsplit [2,4,8,16]
+#   a-unique conflict prime p=89: first firing k=89
+
+# pair (34,82) a-unique wins {289} divs {}
+#   a-unique union rows k=4..300: 289(win:289) 290(win:289) 291(win:289)
+#   CFG[34]: blocks [3] conflicts [5] slack [17] tw2npgl [4,8] tw2gsplit [2,4]
+#   CFG[82]: blocks [3,83] conflicts [5] slack [41] tw2npgl [4,8] tw2gsplit [2,4]
+#   a-unique slack prime p=17: slackDepth(34)=2 slackDepth(82)=absent -> windows p^e e=2..2
+
+# pair (42,84) a-unique wins {} divs {5,13,29}
+#   a-unique union rows k=4..300: 5(div:5) 10(div:5) 13(div:13) 15(div:5) 20(div:5) 25(div:5) 26(div:13) 29(div:29) 30(div:5) 35(div:5) 39(div:13) 40(div:5) 45(div:5) 50(div:5) 52(div:13) 55(div:5) 58(div:29) 60(div:5) 65(div:5) 70(div:5) 75(div:5) 78(div:13) 80(div:5) 85(div:5) 87(div:29) 90(div:5) 91(div:13) 95(div:5) 100(div:5) 104(div:13) 105(div:5) 110(div:5) 115(div:5) 116(div:29) 117(div:13) 120(div:5) 125(div:5) 130(div:5) 135(div:5) 140(div:5) 143(div:13) 145(div:5) 150(div:5) 155(div:5) 156(div:13) 160(div:5) 165(div:5) 169(div:13) 170(div:5) 174(div:29) 175(div:5) 180(div:5) 182(div:13) 185(div:5) 190(div:5) 195(div:5) 200(div:5) 203(div:29) 205(div:5) 208(div:13) 210(div:5) 215(div:5) 220(div:5) 221(div:13) 225(div:5) 230(div:5) 232(div:29) 234(div:13) 235(div:5) 240(div:5) 245(div:5) 247(div:13) 250(div:5) 255(div:5) 260(div:5) 261(div:29) 265(div:5) 270(div:5) 273(div:13) 275(div:5) 280(div:5) 285(div:5) 286(div:13) 290(div:5) 295(div:5) 299(div:13) 300(div:5)
+#   CFG[42]: blocks [3,7,43] conflicts [5,13,29] slack [] tw2npgl [4,8] tw2gsplit [2,4]
+#   CFG[84]: blocks [3,5,7,13,29,43] conflicts [] slack [] tw2npgl [4,8,16] tw2gsplit [2,4,8]
+#   a-unique conflict prime p=5: first firing k=5
+#   a-unique conflict prime p=13: first firing k=13
+#   a-unique conflict prime p=29: first firing k=29
+
+# pair (30,90) a-unique wins {} divs {}
+#   a-unique union rows k=4..300: NONE
+#   CFG[30]: blocks [3,7,11,31] conflicts [5,13,61] slack [5] tw2npgl [4,8] tw2gsplit [2,4]
+#   CFG[90]: blocks [3,7,11,19,31] conflicts [5,13,37,61] slack [5] tw2npgl [4,8] tw2gsplit [2,4]
+
+# interpretation:
+# (34,82): the a-unique union fires exactly at k=289,290,291 (win:289 = 17^2, the
+#   slack-17 window of f=34; 17 | 34 but 17 does not divide 82, so f=82 has no 17-mechanism).
+#   The measured only-34 rows are EXACTLY {289,290,291} -> the first containment break
+#   D_34 subset D_82 is the 17^2 window, row-level EXACT (no overprediction).
+# (44,88): the a-unique union fires at k=89,178,267 (div:89, C89 of f=44) but only-44
+#   measured 0 at all of them -> a-side OVERPREDICTION via block-covering (b89 of f=88
+#   covers the C89 deaths; the w133 k=89 analysis). The a-unique union is not exact here.
+# (42,84)/(30,90): check the rows above — any a-unique firing with only-f_a = 0 measured
+#   is block-covering; any measured only-f_a > 0 outside the union would be a new mechanism.

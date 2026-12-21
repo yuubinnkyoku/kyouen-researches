@@ -1,0 +1,12 @@
+{
+ "failed": [],
+ "log": [
+  "S: s=0 t=0: prefix + P5 boundary -> LD-s(a,c,0,0)",
+  "S: s=0 t>=1: rounds -> LD-s(a,c,0,t), t=T+1",
+  "S: s=1 t=0: single boundary block -> LD-s(a,c,1,0)",
+  "S: s=1 t>=1: generic block + rounds -> LD-s(a,c,1,t)",
+  "B: s>=2 t=0: S generic blocks (rectangle) + boundary block (J=-1) -> LD-s(a,c,s,0), s=S+1",
+  "E: s>=2 t>=1: S+1 generic blocks (rectangle) + rounds -> LD-s(a,c,s,t), s=S+1, t=T+1",
+  "X: concrete spot: 486 replays byte-exact == the proved final forms (box s in [0,5] x c in [2,6] x t in [0,3] x a in [c+1,c+4] + 6 far points)"
+ ]
+}

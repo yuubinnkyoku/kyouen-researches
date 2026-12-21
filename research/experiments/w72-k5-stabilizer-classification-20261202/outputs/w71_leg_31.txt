@@ -1,0 +1,24 @@
+q=31 PSL generator-closure size=14880 expected=14880 OK
+   PSLWALK per-orbit (PSL-only BFS, reached == count or count/2): ALL OK
+q=31 p=31 k=4 |PGL|=29760 |PSL|=14880 orbitsPGL=6 cfPGL=6 nsplit=2 orbitsPSL=8 cfPSL=8 cfGsplit=2 COUNTS OK orbitstab=OK hom=OK oddlaw=OK involaw=OK typelaw=OK => ALL OK
+   orbit stab=4 stabPSL=2 split=0 count=7440 orders={"1":1,"2":3} fp={"0":1,"2":2,"32":1} rep=[0,1,2,3]
+   orbit stab=4 stabPSL=4 split=1 count=7440 orders={"1":1,"2":3} fp={"0":3,"32":1} rep=[0,1,2,4]
+   orbit stab=4 stabPSL=2 split=0 count=7440 orders={"1":1,"2":3} fp={"0":1,"2":2,"32":1} rep=[0,1,2,5]
+   orbit stab=4 stabPSL=2 split=0 count=7440 orders={"1":1,"2":3} fp={"0":1,"2":2,"32":1} rep=[0,1,2,8]
+   orbit stab=8 stabPSL=4 split=0 count=3720 orders={"1":1,"2":5,"4":2} fp={"0":3,"2":4,"32":1} rep=[0,1,2,11]
+   orbit stab=12 stabPSL=12 split=1 count=2480 orders={"1":1,"2":3,"3":8} fp={"0":3,"2":8,"32":1} rep=[0,1,2,15]
+   PSLWALK per-orbit (PSL-only BFS, reached == count or count/2): ALL OK
+q=31 p=31 k=5 |PGL|=29760 |PSL|=14880 orbitsPGL=11 cfPGL=11 nsplit=4 orbitsPSL=15 cfPSL=15 cfGsplit=4 COUNTS OK orbitstab=OK hom=OK oddlaw=OK involaw=OK typelaw=OK => ALL OK
+   orbit stab=2 stabPSL=1 split=0 count=14880 orders={"1":1,"2":1} fp={"2":1,"32":1} rep=[0,1,2,3,4]
+   orbit stab=1 stabPSL=1 split=1 count=29760 orders={"1":1} fp={"32":1} rep=[0,1,2,3,5]
+   orbit stab=1 stabPSL=1 split=1 count=29760 orders={"1":1} fp={"32":1} rep=[0,1,2,3,6]
+   orbit stab=2 stabPSL=1 split=0 count=14880 orders={"1":1,"2":1} fp={"2":1,"32":1} rep=[0,1,2,3,7]
+   orbit stab=2 stabPSL=1 split=0 count=14880 orders={"1":1,"2":1} fp={"2":1,"32":1} rep=[0,1,2,3,9]
+   orbit stab=2 stabPSL=1 split=0 count=14880 orders={"1":1,"2":1} fp={"2":1,"32":1} rep=[0,1,2,3,11]
+   orbit stab=2 stabPSL=1 split=0 count=14880 orders={"1":1,"2":1} fp={"2":1,"32":1} rep=[0,1,2,3,17]
+   orbit stab=1 stabPSL=1 split=1 count=29760 orders={"1":1} fp={"32":1} rep=[0,1,2,4,5]
+   orbit stab=1 stabPSL=1 split=1 count=29760 orders={"1":1} fp={"32":1} rep=[0,1,2,4,8]
+   orbit stab=10 stabPSL=5 split=0 count=2976 orders={"1":1,"2":5,"5":4} fp={"2":9,"32":1} rep=[0,1,2,5,27]
+   orbit stab=6 stabPSL=3 split=0 count=4960 orders={"1":1,"2":3,"3":2} fp={"2":5,"32":1} rep=[0,1,2,8,18]
+elapsed_ms=222028
+EXIT=0

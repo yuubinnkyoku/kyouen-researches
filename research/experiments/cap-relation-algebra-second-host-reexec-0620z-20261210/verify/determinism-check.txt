@@ -1,0 +1,29 @@
+Determinism check: cap-relation-algebra second-host re-exec (0620z, 2026-12-10)
+
+Executed twice on a fresh host from a pin-verified sibling-kit staging
+(6/6 git blob SHA-1 exact + exchange.json pinned by reference; see
+staging-pins.txt).
+
+1. algebra.json (the round-59 artifact, written by run.py):
+   run1 == run2 == published (target-kit output/algebra.json)
+   BYTE-IDENTICAL, sha256 4f822d9675d703df8a1c2d90f094fb2d35da66fca66964d898303d83f64fd028
+   (58,130 bytes; git blob d476310f9b9d37b02436ff90dfd1c9b071f4dbc4; README pin).
+   NOT duplicated into this kit (pin by reference, exchange-rigidity-kit
+   precedent 63493ec3); the byte-identity claim is checkable from the pins.
+
+2. run.log: all data tokens raw-identical between runs (9 records:
+   doily:3 20 caps/4 orbitals, doily:5 6/2, H(3,4):5 216/7, H(3,4):7
+   4320/446, H(3,4):9 40/3+160/8, GQ(2,4):5 216/10, GQ(2,4):6 72/5,
+   W(3,3):7 2880/392; "wrote ... (9 records)"). The only raw difference is
+   the H(3,4):5 wall-clock token (8.7s vs 8.5s). After timing-token
+   normalization the logs are byte-identical. The "wrote <path>" line
+   embeds the staging path (single staging tree, identical across runs;
+   disclosed).
+
+3. unittest: 17/17 OK in both runs (exit 0); logs identical except the
+   final "Ran 17 tests in X.XXXs" wall-clock line (20.862s vs 20.614s).
+
+Staging-gap fact (experimental record): the first unittest pass on this
+host raised FileNotFoundError for round-58's exchange.json (not yet staged);
+after staging it pin-verified (sha256 4a3527c3..., byte-exact) the suite
+passes 17/17. Both shipped unittest logs are from the complete staging.

@@ -1,0 +1,16 @@
+Determinism check (2026-12-09 session, scheduled task; no host access):
+
+python3 scripts/delta_census.py > verify/run1.log   # PASS 104 / FAIL 0
+python3 scripts/delta_census.py > verify/run2.log   # PASS 104 / FAIL 0
+
+cmp verify/run1.log verify/run2.log     -> identical
+output/ diff between the two runs       -> identical
+(delta-census-report.txt, delta-summary.csv,
+closeout-queue-delta.csv all byte-identical across runs)
+
+SUMMARY line (both runs):
+SUMMARY DELTA_CENSUS_OK=104 BAD=0
+
+The script reads only input/ and writes only output/; it embeds no
+timestamps and no environment-dependent values, so any re-run from
+the pinned inputs reproduces the outputs byte-exactly.

@@ -1,0 +1,609 @@
+{
+ "boards": {
+  "GQ(2,4)": {
+   "board": "GQ(2,4)",
+   "by_dim": {
+    "4": [
+     216
+    ]
+   },
+   "group": "PGammaU(4,2) on the 27 lines",
+   "n_generators": 8,
+   "order": 51840
+  },
+  "H(3,4)": {
+   "board": "H(3,4)",
+   "by_dim": {
+    "3": [
+     1080
+    ],
+    "4": [
+     216,
+     5184,
+     6480
+    ],
+    "5": [
+     12960
+    ],
+    "6": [
+     4320
+    ]
+   },
+   "group": "PGammaU(4,2) on the 45 points",
+   "n_generators": 7,
+   "order": 51840
+  },
+  "W(3,3)": {
+   "board": "W(3,3)",
+   "by_dim": {
+    "3": [
+     90
+    ]
+   },
+   "group": "PSp(4,3) on the 40 points",
+   "n_generators": 7,
+   "order": 25920
+  },
+  "doily": {
+   "board": "doily",
+   "by_dim": {
+    "2": [
+     20
+    ]
+   },
+   "group": "S_6 on the 15 points",
+   "n_generators": 5,
+   "order": 720
+  }
+ },
+ "classes": {
+  "GQ(2,4)": {
+   "betti_delta": [
+    1,
+    0,
+    0,
+    0,
+    26,
+    0
+   ],
+   "betti_m": [
+    1,
+    0,
+    0,
+    190,
+    0,
+    0
+   ],
+   "board": "GQ(2,4)",
+   "class_multiplicities": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "class_norm_zero": false,
+   "constant": false,
+   "dim": 4,
+   "n_classes": 216,
+   "n_defect": 216,
+   "rank_H_delta_predicted": 26,
+   "rank_boundaries": 360,
+   "span_rank": 190
+  },
+  "W(3,3)": {
+   "betti_delta": [
+    1,
+    0,
+    0,
+    89,
+    1,
+    0,
+    1
+   ],
+   "betti_m": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "board": "W(3,3)",
+   "class_multiplicities": [
+    90
+   ],
+   "class_norm_zero": false,
+   "constant": true,
+   "dim": 3,
+   "n_classes": 1,
+   "n_defect": 90,
+   "rank_H_delta_predicted": 89,
+   "rank_boundaries": 2738,
+   "span_rank": 1
+  },
+  "doily": {
+   "betti_delta": [
+    1,
+    0,
+    10,
+    0,
+    0
+   ],
+   "betti_m": [
+    1,
+    10,
+    0,
+    0,
+    0
+   ],
+   "board": "doily",
+   "class_multiplicities": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "class_norm_zero": false,
+   "constant": false,
+   "dim": 2,
+   "n_classes": 20,
+   "n_defect": 20,
+   "rank_H_delta_predicted": 10,
+   "rank_boundaries": 36,
+   "span_rank": 10
+  }
+ },
+ "controls": {
+  "two_cell_not_constant": {
+   "classes": [
+    1,
+    0
+   ],
+   "columns": [
+    1,
+    0
+   ],
+   "constant": false,
+   "n_cells": 2,
+   "n_minus_b1": 1,
+   "rank_H2_delta": 1,
+   "rank_formula_holds": true
+  }
+ },
+ "gates": {
+  "all_classes_predicted": true,
+  "burnside_w33": {
+   "orbits": 1,
+   "sum_size_fix": 25920
+  }
+ },
+ "inputs": {
+  "GQ(2,4)": "board_complexes from round 80 (w33-purity-defect-20261211)",
+  "H(3,4)": "board_complexes from round 80 (w33-purity-defect-20261211)",
+  "W(3,3)": "board_complexes from round 80 (w33-purity-defect-20261211)",
+  "doily": "board_complexes from round 80 (w33-purity-defect-20261211)",
+  "upstream": {
+   "round63_capchar.py": "384e172506c2ef0d2715e80152f5b0bcd0c404067be495b633b088e7e21959f2",
+   "round80_defect.py": "9e2edb734797b0cd3c3c098dae50156841250fc2dd457946e6bf9d4d22dd1c4e"
+  }
+ },
+ "round": 81,
+ "theorem": "Let G act on the pair M <= Delta, let the defect cells lie in one degree k and form a single G-orbit. Then sigma -> [d sigma] is a map of G-sets into H_{k-1}(M), so the defect classes are ONE orbit in the module H_{k-1}(M) -- they coincide only if the action there is trivial. When it is, and H_{k-1}(M) = Z, H_{k-1}(Delta) = 0, H_k(M) = 0, the pair sequence 0 -> H_k(Delta) -> Z^n -> Z -> 0 splits, so H_k(Delta) is the augmentation ideal of Z^n and tr(g | H_k(Delta)) = #fix(g) - 1. Then psi(g) = (-1)^k (#fix(g) - 1) + sum_{j inherited} (-1)^j.",
+ "w33_character": {
+  "alternating_betti": -87,
+  "beta_delta": [
+   1,
+   0,
+   0,
+   89,
+   1,
+   0,
+   1
+  ],
+  "board": "W(3,3)",
+  "group": "PSp(4,3) on the 40 points",
+  "inherited_degrees": [
+   4,
+   6
+  ],
+  "k": 3,
+  "mismatches": 0,
+  "n": 90,
+  "n_agree": 20,
+  "n_classes": 20,
+  "order": 25920,
+  "rows": [
+   {
+    "agrees": true,
+    "fix": 90,
+    "predicted": 87,
+    "psi": 87,
+    "signed_fix": 90,
+    "size": 1
+   },
+   {
+    "agrees": true,
+    "fix": 18,
+    "predicted": 15,
+    "psi": 15,
+    "signed_fix": 18,
+    "size": 40
+   },
+   {
+    "agrees": true,
+    "fix": 18,
+    "predicted": 15,
+    "psi": 15,
+    "signed_fix": 18,
+    "size": 40
+   },
+   {
+    "agrees": true,
+    "fix": 12,
+    "predicted": 9,
+    "psi": 9,
+    "signed_fix": 12,
+    "size": 240
+   },
+   {
+    "agrees": true,
+    "fix": 6,
+    "predicted": 3,
+    "psi": 3,
+    "signed_fix": 6,
+    "size": 480
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 45
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 360
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 360
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 720
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 1440
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 720
+   },
+   {
+    "agrees": true,
+    "fix": 0,
+    "predicted": -3,
+    "psi": -3,
+    "signed_fix": 0,
+    "size": 2880
+   },
+   {
+    "agrees": true,
+    "fix": 0,
+    "predicted": -3,
+    "psi": -3,
+    "signed_fix": 0,
+    "size": 2880
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 540
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 2160
+   },
+   {
+    "agrees": true,
+    "fix": 2,
+    "predicted": -1,
+    "psi": -1,
+    "signed_fix": 2,
+    "size": 2160
+   },
+   {
+    "agrees": true,
+    "fix": 6,
+    "predicted": 3,
+    "psi": 3,
+    "signed_fix": 6,
+    "size": 270
+   },
+   {
+    "agrees": true,
+    "fix": 0,
+    "predicted": -3,
+    "psi": -3,
+    "signed_fix": 0,
+    "size": 2160
+   },
+   {
+    "agrees": true,
+    "fix": 0,
+    "predicted": -3,
+    "psi": -3,
+    "signed_fix": 0,
+    "size": 3240
+   },
+   {
+    "agrees": true,
+    "fix": 0,
+    "predicted": -3,
+    "psi": -3,
+    "signed_fix": 0,
+    "size": 5184
+   }
+  ],
+  "sign": -1,
+  "top": 6
+ }
+}

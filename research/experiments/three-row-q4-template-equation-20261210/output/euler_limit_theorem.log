@@ -1,0 +1,71 @@
+{
+ "script": "euler_limit_theorem.js",
+ "params": {
+  "QMAX": 100000000,
+  "V1MAX": 1000000,
+  "MMAX": 40,
+  "EPS_C": 0.000001,
+  "EPS_L": 1e-11
+ },
+ "checks": {
+  "V1_orthogonality": {
+   "checked": 78497,
+   "violations": 0,
+   "pass": true
+  },
+  "V4_cancellation": {
+   "Em4": 0.0934168497707472,
+   "E8": 0.08965357164458533,
+   "R": -0.026947808086120354,
+   "Em4_plus_E8_minus_R": 0.21001822950145288,
+   "tail_bound": 1.0000043421966619e-8,
+   "log_pi2_over_8": 0.21001823001896436,
+   "diff": 5.175114781152956e-10,
+   "pass": true
+  },
+  "V5_even_part": {
+   "sum_form": 0.21001822950145288,
+   "sum_tail_bound": 1e-8,
+   "product_form": 0.2100182294933244,
+   "product_tail_bound": 1e-8,
+   "log_pi2_over_8": 0.21001823001896436,
+   "diff_sum_vs_rhs": 5.175114781152956e-10,
+   "diff_prod_vs_rhs": 5.256399482345131e-10,
+   "pass": true
+  },
+  "V2_L_chi8": {
+   "numeric": 0.6232252401383915,
+   "tail_bound": 6.25e-14,
+   "closed": 0.6232252401402305,
+   "diff": 1.8389734179891093e-12,
+   "pass": true
+  },
+  "V3_L_chim4": {
+   "numeric": 0.7853981633973866,
+   "tail_bound": 2.2737367544323206e-13,
+   "closed": 0.7853981633974483,
+   "diff": 6.17284001691587e-14,
+   "pass": true
+  },
+  "V6_ladder_consistency": {
+   "P_inf_theorem": 0.3967575105118048,
+   "gaps": {
+    "Y1e7": 0.000016264597552051452,
+    "Y1e8": 0.000004162694251463872,
+    "Y1e9": 0.0000016457577432515968
+   },
+   "gap_ratio_7_8": 3.9072284846122844,
+   "gap_ratio_8_9": 2.529348118538669,
+   "all_positive_decaying": true,
+   "pass": true
+  }
+ },
+ "primeCount": 5761455,
+ "P_inf": 0.3967575105118048,
+ "P_inf_str": "2*log(1+sqrt2)/(sqrt2*pi) = (2/pi)*L(1,chi_8)",
+ "c_five_eighth_P_inf": 0.247973444069878,
+ "c_published": 0.2479734441,
+ "five_halves_P_inf": 0.991893776279512,
+ "four_c_published": 0.9918937764,
+ "ALL_PASS": true
+}

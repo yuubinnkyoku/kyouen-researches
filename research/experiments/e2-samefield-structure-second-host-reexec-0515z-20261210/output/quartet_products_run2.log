@@ -1,0 +1,47 @@
+# quartet_products: bilinear tau-product structure of same-w collisions
+# inputs: e2_branch_table_16m.log min-span rows + same_field_pairs_16m.log S7 tau values (both published in K1947/K1948 kits)
+
+Quartet Q1: (neg(53,41),pos(65,29)) x (neg(33973,17876),pos(16690,593))
+  OK  w(A1)==w(A2) (common w) = -812301
+  OK  span(A1)==span(A2) (equal spans) = 891686
+  OK  w_neg = -den(tau(A1))*num(tau(B2)) = -812301
+  OK  r(A1) = den(tau(A1))*num(tau(A2)) = 756559
+  OK  r(A2) = num(tau(A1))*den(tau(A2)) = 311094
+  OK  w(B1)==w(B2) (common w) = 96582
+  OK  w_pos = num(tau(A1))*den(tau(B2)) = 96582
+  OK  span(B1) = r(A2) (crossed) = 311094
+  OK  span(B2) = r(A1) (crossed) = 756559
+  OK  tau(A1)*tau(B1) = -1/3 (3*n1*n2 == -d1*d2) = -846
+  OK  tau(A2)*tau(B2) = -1/3 (3*n1*n2 == -d1*d2) = -834613353
+  obs tau(A1)*tau(A2) = 96582/2436903  tau(B1)*tau(B2) = 812301/289746
+  obs shared neg span = 891686; pos spans 311094, 756559
+
+Quartet Q2: (neg(65,41),pos(89,17)) x (neg(46804,28013),pos(21865,3074))
+  OK  w(A1)==w(A2) (common w) = -1321767
+  OK  span(A1)==span(A2) (equal spans) = 1495001
+  OK  w_neg = -den(tau(A1))*num(tau(B2)) = -1321767
+  OK  r(A1) = den(tau(A1))*num(tau(A2)) = 995923
+  OK  r(A2) = num(tau(A1))*den(tau(A2)) = 897804
+  OK  w(B1)==w(B2) (common w) = 225492
+  OK  w_pos = num(tau(A1))*den(tau(B2)) = 225492
+  OK  span(B1) = r(A2) (crossed) = 897804
+  OK  span(B2) = r(A1) (crossed) = 995923
+  OK  tau(A1)*tau(B1) = -1/3 (3*n1*n2 == -d1*d2) = -1908
+  OK  tau(A2)*tau(B2) = -1/3 (3*n1*n2 == -d1*d2) = -1405886247
+  obs tau(A1)*tau(A2) = 225492/3965301  tau(B1)*tau(B2) = 1321767/676476
+  obs shared neg span = 1495001; pos spans 897804, 995923
+
+Cross-field check (quartet links DIFFERENT fields):
+  Q1: D(A2)/D(A1) rational square? false (expect false)
+  Q1: D(B2)/D(B1) rational square? false (expect false)
+  Q2: D(A2)/D(A1) rational square? false (expect false)
+  Q2: D(B2)/D(B1) rational square? false (expect false)
+
+Degenerate third neg-neg same-w collision (observation):
+  w=-3: neg(1,1) span 3, neg(5,4) span 3 (neg(1,1) has no pos(p,q) partner; Phi=(9,1,0) degenerate)
+  -den(tau(neg(5,4)))*num(tau(pos(2,1))) = -27 (vs w=-3: partial structure only)
+
+Unexplained pos-pos same-w collision (no same-field pairs involved):
+  w=8953896: pos(257,34) span 35052696, pos(301729,60817) span 40423879 (spans differ; neither branch in the 14 same-field pairs)
+
+TOTAL_BAD=0

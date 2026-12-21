@@ -1,0 +1,774 @@
+{
+ "16": {
+  "conic_kge6": {
+   "6": 210
+  },
+  "family": {
+   "A": {
+    "hist": [
+     331995,
+     360801,
+     206742,
+     67680,
+     13395,
+     1470,
+     576,
+     303,
+     60,
+     15,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 60,
+      "k": 6,
+      "type": "conic"
+     },
+     {
+      "count": 516,
+      "k": 6,
+      "type": "line_pair"
+     },
+     {
+      "count": 303,
+      "k": 7,
+      "type": "line_pair"
+     },
+     {
+      "count": 60,
+      "k": 8,
+      "type": "line_pair"
+     },
+     {
+      "count": 15,
+      "k": 9,
+      "type": "line_pair"
+     },
+     {
+      "count": 3,
+      "k": 11,
+      "type": "line_pair"
+     }
+    ],
+    "max_k": 11,
+    "n_ge8": 78,
+    "n_slices": 5,
+    "n_sols": 23,
+    "slice_weights": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "sol_overflow": false
+   },
+   "B": {
+    "hist": [
+     22005,
+     24592,
+     12911,
+     5160,
+     715,
+     80,
+     33,
+     40,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 15,
+      "k": 6,
+      "type": "conic"
+     },
+     {
+      "count": 15,
+      "k": 6,
+      "type": "line_pair"
+     },
+     {
+      "count": 3,
+      "k": 6,
+      "type": "double_line"
+     },
+     {
+      "count": 40,
+      "k": 7,
+      "type": "line_pair"
+     }
+    ],
+    "max_k": 7,
+    "n_ge8": 0,
+    "n_slices": 4,
+    "n_sols": 0,
+    "slice_weights": [
+     1,
+     5,
+     5,
+     5
+    ],
+    "sol_overflow": false
+   },
+   "C": {
+    "hist": [
+     0,
+     22110,
+     24132,
+     13646,
+     4710,
+     690,
+     200,
+     18,
+     30,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 135,
+      "k": 6,
+      "type": "conic"
+     },
+     {
+      "count": 65,
+      "k": 6,
+      "type": "line_pair"
+     },
+     {
+      "count": 18,
+      "k": 7,
+      "type": "line_pair"
+     },
+     {
+      "count": 30,
+      "k": 8,
+      "type": "line_pair"
+     }
+    ],
+    "max_k": 8,
+    "n_ge8": 30,
+    "n_slices": 2,
+    "n_sols": 1,
+    "slice_weights": [
+     1,
+     15
+    ],
+    "sol_overflow": false
+   },
+   "D": {
+    "hist": [
+     0,
+     1365,
+     1570,
+     778,
+     315,
+     65,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 3,
+      "k": 8,
+      "type": "line_pair"
+     }
+    ],
+    "max_k": 8,
+    "n_ge8": 3,
+    "n_slices": 1,
+    "n_sols": 2,
+    "slice_weights": [
+     1
+    ],
+    "sol_overflow": false
+   },
+   "E": {
+    "hist": [
+     1,
+     120,
+     16,
+     136,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [],
+    "max_k": 3,
+    "n_ge8": 0,
+    "n_sols": 0,
+    "sol_overflow": false
+   }
+  },
+  "full_kge6_typed": [
+   {
+    "count": 210,
+    "k": 6,
+    "type": "conic"
+   },
+   {
+    "count": 596,
+    "k": 6,
+    "type": "line_pair"
+   },
+   {
+    "count": 3,
+    "k": 6,
+    "type": "double_line"
+   },
+   {
+    "count": 361,
+    "k": 7,
+    "type": "line_pair"
+   },
+   {
+    "count": 93,
+    "k": 8,
+    "type": "line_pair"
+   },
+   {
+    "count": 15,
+    "k": 9,
+    "type": "line_pair"
+   },
+   {
+    "count": 3,
+    "k": 11,
+    "type": "line_pair"
+   }
+  ],
+  "full_khist": [
+   354001,
+   408988,
+   245371,
+   87400,
+   19135,
+   2305,
+   809,
+   361,
+   93,
+   15,
+   0,
+   3,
+   0,
+   0,
+   0,
+   0
+  ],
+  "identity_ok": true,
+  "identity_per_k": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "identity_type6_ok": true,
+  "total_quadrics": 1118481
+ },
+ "32": {
+  "conic_kge6": {
+   "6": 16368,
+   "7": 1023,
+   "8": 930
+  },
+  "family": {
+   "A": {
+    "hist": [
+     11412247,
+     12081041,
+     6375274,
+     1978792,
+     555210,
+     89125,
+     12710,
+     682,
+     775,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 12710,
+      "k": 6,
+      "type": "conic"
+     },
+     {
+      "count": 682,
+      "k": 7,
+      "type": "conic"
+     },
+     {
+      "count": 775,
+      "k": 8,
+      "type": "conic"
+     }
+    ],
+    "max_k": 8,
+    "n_ge8": 775,
+    "n_slices": 1,
+    "n_sols": 5,
+    "slice_weights": [
+     31
+    ],
+    "sol_overflow": false
+   },
+   "B": {
+    "hist": [
+     367877,
+     390259,
+     205841,
+     62682,
+     18755,
+     2635,
+     527,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 527,
+      "k": 6,
+      "type": "conic"
+     }
+    ],
+    "max_k": 6,
+    "n_ge8": 0,
+    "n_slices": 2,
+    "n_sols": 0,
+    "slice_weights": [
+     1,
+     31
+    ],
+    "sol_overflow": false
+   },
+   "C": {
+    "hist": [
+     0,
+     366141,
+     398381,
+     191116,
+     75237,
+     14105,
+     3131,
+     310,
+     155,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 3131,
+      "k": 6,
+      "type": "conic"
+     },
+     {
+      "count": 310,
+      "k": 7,
+      "type": "conic"
+     },
+     {
+      "count": 155,
+      "k": 8,
+      "type": "conic"
+     }
+    ],
+    "max_k": 8,
+    "n_ge8": 155,
+    "n_slices": 2,
+    "n_sols": 1,
+    "slice_weights": [
+     1,
+     31
+    ],
+    "sol_overflow": false
+   },
+   "D": {
+    "hist": [
+     0,
+     11346,
+     12772,
+     5643,
+     2356,
+     620,
+     0,
+     31,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 31,
+      "k": 7,
+      "type": "conic"
+     }
+    ],
+    "max_k": 7,
+    "n_ge8": 0,
+    "n_slices": 1,
+    "n_sols": 0,
+    "slice_weights": [
+     1
+    ],
+    "sol_overflow": false
+   },
+   "E": {
+    "hist": [
+     1,
+     496,
+     32,
+     528,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [],
+    "max_k": 3,
+    "n_ge8": 0,
+    "n_sols": 0,
+    "sol_overflow": false
+   }
+  },
+  "full_kge6_typed": [
+   {
+    "count": 16368,
+    "k": 6,
+    "type": "conic"
+   },
+   {
+    "count": 1023,
+    "k": 7,
+    "type": "conic"
+   },
+   {
+    "count": 930,
+    "k": 8,
+    "type": "conic"
+   }
+  ],
+  "full_khist": [
+   11780125,
+   12849283,
+   6992300,
+   2238761,
+   651558,
+   106485,
+   16368,
+   1023,
+   930,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "identity_ok": true,
+  "identity_per_k": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "identity_type6_ok": true,
+  "total_quadrics": 34636833
+ },
+ "8": {
+  "conic_kge6": {
+   "9": 1
+  },
+  "family": {
+   "A": {
+    "hist": [
+     8666,
+     10871,
+     6720,
+     1778,
+     574,
+     63,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [],
+    "max_k": 0,
+    "n_ge8": 0,
+    "n_slices": 1,
+    "n_sols": 0,
+    "slice_weights": [
+     7
+    ],
+    "sol_overflow": false
+   },
+   "B": {
+    "hist": [
+     1232,
+     1575,
+     932,
+     266,
+     84,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [],
+    "max_k": 0,
+    "n_ge8": 0,
+    "n_slices": 2,
+    "n_sols": 0,
+    "slice_weights": [
+     1,
+     7
+    ],
+    "sol_overflow": false
+   },
+   "C": {
+    "hist": [
+     0,
+     1204,
+     1700,
+     722,
+     420,
+     49,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [
+     {
+      "count": 1,
+      "k": 9,
+      "type": "conic"
+     }
+    ],
+    "max_k": 9,
+    "n_ge8": 1,
+    "n_slices": 2,
+    "n_sols": 1,
+    "slice_weights": [
+     1,
+     7
+    ],
+    "sol_overflow": false
+   },
+   "D": {
+    "hist": [
+     0,
+     147,
+     224,
+     78,
+     56,
+     7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [],
+    "max_k": 0,
+    "n_ge8": 0,
+    "n_slices": 1,
+    "n_sols": 0,
+    "slice_weights": [
+     1
+    ],
+    "sol_overflow": false
+   },
+   "E": {
+    "hist": [
+     1,
+     28,
+     8,
+     36,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hist6": [],
+    "max_k": 3,
+    "n_ge8": 0,
+    "n_sols": 0,
+    "sol_overflow": false
+   }
+  },
+  "full_kge6_typed": [
+   {
+    "count": 1,
+    "k": 9,
+    "type": "conic"
+   }
+  ],
+  "full_khist": [
+   9899,
+   13825,
+   9584,
+   2880,
+   1134,
+   126,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "identity_ok": true,
+  "identity_per_k": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "identity_type6_ok": true,
+  "total_quadrics": 37449
+ },
+ "moduli": {
+  "3": "0xb",
+  "4": "0x13",
+  "5": "0x25",
+  "6": "0x43",
+  "7": "0x83"
+ }
+}

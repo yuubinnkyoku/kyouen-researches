@@ -1,0 +1,38 @@
+{
+  "board": "W(3,7): 400 points = 1-dim subspaces of F_7^4 with B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 mod 7; 400 lines = totally isotropic 2-subspaces, 8 points each, 8 lines through each point. Verified: every collinear pair lies on exactly one line (11200 such pairs), non-collinear pairs on none, collinearity graph is SRG(400,56,6,8), N N^T = 8I + A, N*1 = 8*1. N sha256 = 5ef1a1dd23dd6ce743fa7aa682b67ec74ec50ce9a63c58291782968bb3d5e7cc (board.py, certificate.py).",
+  "gf2_rank": 225,
+  "gf2_affine_dimension": 175,
+  "enumeration_done": false,
+  "solutions_checked": 0,
+  "proved_infeasible": false,
+  "certificate": null,
+  "lp_status": "feasible (HiGHS status 0, Optimal for the zero objective); x* = (3/8)*1 is an exact feasible point and is strictly interior, so the LP feasible region is a 175-dimensional polytope and LP infeasibility is impossible",
+  "seconds": 255.14,
+  "extra": {
+    "rank_over_Q": 225,
+    "rank_certified_by": "rank(N) = 225 over GF(p) for p = 2, 1000003, 998244353, 2147483647 (rank mod p <= rank over Q)",
+    "kernel_dimension_over_Q": 175,
+    "gf2_consistent": true,
+    "gf2_note": "rank_2(N) = 225 equals rank_Q(N), so the mod-2 relaxation is exactly the mod-2 reduction of the rational affine hull: it carries no information beyond the LP equality system. A GF(2) Farkas/parity certificate of infeasibility does not exist because the system is consistent (400 is even).",
+    "lp_vertex_fractionality": "random-objective LP vertices have 225 fractional coordinates (values in (0,1)), 127 at 0 and 48 at 1 for the trials run; the LP is nowhere near integral",
+    "moment_min_sum_line_sums_minus_3_squared": 0.0,
+    "moment_note": "min over the LP polytope of sum_L (sum_{p in L} x_p - 3)^2 equals 0, attained at every feasible point (in particular at x* = (3/8)*1). This functional is therefore useless as a separator here.",
+    "cutting_planes": "mod-k Chvatal-Gomory cuts from line subsets T (a_p = #lines of T through p, cut: sum_p (a_p mod k) x_p <= S - ((S - 3|T|) mod k), S = sum_p (a_p mod k)). 420 candidate multipliers (single lines, 8-line stars, line pairs; k = 2,3): 0 separate x*. General reason: at x* the left side is 3S/8 while the right side is >= S - (k-1), and 3S/8 <= S - (k-1) whenever S >= 8(k-1)/5, so this family provably never cuts the uniform point. No violated cut was found and no cut round could change the status.",
+    "mip_attempts": [
+      {"formulation": "N x = 3*1, x binary, minimize 0", "time_limit": 120.0, "result": "time limit reached (HiGHS status 13), no incumbent, no dual bound"},
+      {"formulation": "same + symmetry break x_p0 = 1 (valid: Sp(4,7) is transitive on points)", "time_limit": 90.0, "result": "time limit reached (HiGHS status 13), no incumbent, no dual bound"}
+    ],
+    "local_search": "simulated annealing over 150-subsets, 3 restarts, 32.65 s: best total sum_L |sum_{p in L} x_p - 3| = 82, no exact 3-ovoid found (absence of a find is not evidence of non-existence)",
+    "necessary_conditions_for_any_solution": "z := 8x - 3*1 must satisfy N z = 0 exactly with z_p in {-3,+5} and exactly 150 entries equal to +5; consequently every p in S has exactly 16 collinear partners in S and S spans exactly 1200 collinear pairs. These counts are consistent, so no counting/eigenvalue obstruction exists (the usual m-ovoid integrality argument is vacuous here because 175 is an integer).",
+    "what_would_decide_it": "either a complete separation oracle for a cut family that separates x* = (3/8)*1, or an exhaustive search reduced by Sp(4,7) symmetry, or a branch-and-bound with a long budget; GF(2) enumeration is hopeless at dimension 175 (2^175 ~ 5.7e52)."
+  },
+  "files": {
+    "board": "board.py",
+    "probe": "probe.py",
+    "certificate": "certificate.py",
+    "certificate_json": "certificate.json",
+    "local_search": "local_search.py",
+    "mip_symmetry_broken": "mip_fixed.py",
+    "raw_log": "probe_log.json"
+  }
+}

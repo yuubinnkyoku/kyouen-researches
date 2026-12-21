@@ -1,0 +1,214 @@
+{
+ "checks": [
+  {
+   "gate": "k18 gate fields 4-8 both passes == 88,0,15000000,2,2794769",
+   "ok": true,
+   "detail": "['88', '0', '15000000', '2', '2794769'] / ['88', '0', '15000000', '2', '2794769']"
+  },
+  {
+   "gate": "k18 third prefix == third,k18cal,5,88,88,2,3206199,1825665",
+   "ok": true,
+   "detail": "third,k18cal,5,88,88,2,3206199,1825665"
+  },
+  {
+   "gate": "r1079 gate 4 passes present with replay_done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 gate 4/4 node-exact on fields 4-8 (wallS excluded)",
+   "ok": true,
+   "detail": "['95', '0', '100000000', '2', '38396204']"
+  },
+  {
+   "gate": "r1079 gate result==2 budget==100000000 nodes==38396204",
+   "ok": true,
+   "detail": "['100000000', '2', '38396204']"
+  },
+  {
+   "gate": "r1079 gate row identity lo:hi==1189513251579232260:2 legal==95",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 gate resolving nodes 38396204 strictly exceed 30M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 third A/B node-identical on fields 1-8,10- (wallS excluded)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 third result==2 nodes==45704905",
+   "ok": true,
+   "detail": "['2', '45704905', '23060699']"
+  },
+  {
+   "gate": "r1079 third row identity lo:hi==1189513251579232260:2 legal==95",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 two-impl agreement (gate==third==2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 third resolving nodes 45704905 strictly exceed 30M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 gate 4 passes present with replay_done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 gate 4/4 node-exact on fields 4-8 (wallS excluded)",
+   "ok": true,
+   "detail": "['89', '0', '100000000', '2', '31866257']"
+  },
+  {
+   "gate": "r1112 gate result==2 budget==100000000 nodes==31866257",
+   "ok": true,
+   "detail": "['100000000', '2', '31866257']"
+  },
+  {
+   "gate": "r1112 gate row identity lo:hi==1189513251579232256:18 legal==89",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 gate resolving nodes 31866257 strictly exceed 30M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 third A/B node-identical on fields 1-8,10- (wallS excluded)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 third result==2 nodes==38062933",
+   "ok": true,
+   "detail": "['2', '38062933', '19598981']"
+  },
+  {
+   "gate": "r1112 third row identity lo:hi==1189513251579232256:18 legal==89",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 two-impl agreement (gate==third==2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 third resolving nodes 38062933 strictly exceed 30M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 gate 4 passes present with replay_done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 gate 4/4 node-exact on fields 4-8 (wallS excluded)",
+   "ok": true,
+   "detail": "['95', '0', '100000000', '2', '34012801']"
+  },
+  {
+   "gate": "r1119 gate result==2 budget==100000000 nodes==34012801",
+   "ok": true,
+   "detail": "['100000000', '2', '34012801']"
+  },
+  {
+   "gate": "r1119 gate row identity lo:hi==1188950301625810952:130 legal==95",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 gate resolving nodes 34012801 strictly exceed 30M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 third A/B node-identical on fields 1-8,10- (wallS excluded)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 third result==2 nodes==40873188",
+   "ok": true,
+   "detail": "['2', '40873188', '20757330']"
+  },
+  {
+   "gate": "r1119 third row identity lo:hi==1188950301625810952:130 legal==95",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 two-impl agreement (gate==third==2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 third resolving nodes 40873188 strictly exceed 30M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 EXPLORATORY gate line carries [legal,0,100000000,2,38396204]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 EXPLORATORY third line carries [2,45704905]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 EXPLORATORY gate line carries [legal,0,100000000,2,31866257]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 EXPLORATORY third line carries [2,38062933]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 EXPLORATORY gate line carries [legal,0,100000000,2,34012801]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 EXPLORATORY third line carries [2,40873188]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1079 upstream 175th record: INDET@30M nodes=30M third=None key/legal match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1112 upstream 175th record: INDET@30M nodes=30M third=None key/legal match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "r1119 upstream 175th record: INDET@30M nodes=30M third=None key/legal match",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "bad": 0,
+ "summary": {
+  "checks": 41,
+  "bad": 0
+ }
+}

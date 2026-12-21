@@ -1,0 +1,71 @@
+{
+ "q0": 101,
+ "s": 165,
+ "chunkFiles": [
+  "outputs/mut-m2-q101m-r0.json",
+  "outputs/mut-m2-q101m-r1.json",
+  "outputs/mut-m2-q101m-r2.json",
+  "outputs/mut-m2-q101m-r3.json",
+  "outputs/mut-m2-q101m-r4.json",
+  "outputs/mut-m2-q101m-r5.json",
+  "outputs/mut-m2-q101m-r6.json",
+  "outputs/mut-m2-q101m-r7.json"
+ ],
+ "coverageOK": true,
+ "ranges": [
+  [
+   1,
+   20
+  ],
+  [
+   21,
+   41
+  ],
+  [
+   42,
+   61
+  ],
+  [
+   62,
+   82
+  ],
+  [
+   83,
+   103
+  ],
+  [
+   104,
+   123
+  ],
+  [
+   124,
+   144
+  ],
+  [
+   145,
+   165
+  ]
+ ],
+ "vCount": 109560,
+ "pairs": 1518263140,
+ "survivors": 5443032,
+ "uniqueGLocalSum": 2704952,
+ "denomExactScans": 790554,
+ "uvOnCircleFails": 0,
+ "dupKeys": 3,
+ "dupConflicts": 0,
+ "circlesWith5Plus": 21,
+ "configsFound": 0,
+ "minSpan5OverCircles": 166,
+ "minSpan5Circle": {
+  "g": [
+   -2420,
+   8765
+  ],
+  "M": 82681625,
+  "nPoints": 5,
+  "minSpan5": 166
+ },
+ "verdict": "NO_CONFIG",
+ "configs": []
+}

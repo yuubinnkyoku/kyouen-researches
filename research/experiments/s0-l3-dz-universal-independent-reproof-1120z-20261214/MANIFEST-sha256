@@ -1,0 +1,10 @@
+MANIFEST-sha256 for s0-l3-dz-universal-independent-reproof-1120z-20261214 (s0 fast lane session 1120z, 2026-12-14)
+Independent reproof (verification) of K2327 (DZ q=1) + K2328 (DZ q=0).
+All files byte-exact as pushed. run1.log == run2.log (cmp-identical).
+Final line of run1.log/run2.log: DZREPROOF_OK checks=65
+
+2537535e0caa83a074c3c528324bd353b890c8c250c5cc4d91cf6a4b8cab50e1  README.md
+1ef1181570395fceeb0bd41a3755b43260d8ce1e54a0180aaa309f83bf3b2148  scripts/l3_dz_proof.py
+be233ba2e50b9d6559c0888880c264bbd331fe20e2ff5cda18bf35945bc5cd16  output/run1.log
+be233ba2e50b9d6559c0888880c264bbd331fe20e2ff5cda18bf35945bc5cd16  output/run2.log
+127f033cf2381aae590f5f3b6ff63854d8e83e2afb74294fe66a2b78bdbb2fd4  output/dzproof-log.json

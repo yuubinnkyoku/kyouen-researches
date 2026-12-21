@@ -1,0 +1,517 @@
+{
+ "bfs": {
+  "inside": 67,
+  "outside": 521
+ },
+ "cap_region": {
+  "G_cap20": {
+   "2": [
+    8,
+    34
+   ],
+   "3": [
+    10,
+    30
+   ],
+   "4": [
+    12,
+    26
+   ],
+   "5": [
+    14,
+    22
+   ],
+   "6": [
+    16,
+    18
+   ],
+   "7": []
+  },
+  "G_smax_by_cap": {
+   "10": 3,
+   "11": 3,
+   "12": 3,
+   "13": 4,
+   "14": 4,
+   "15": 4,
+   "16": 5,
+   "17": 5,
+   "18": 5,
+   "19": 6,
+   "2": 0,
+   "20": 6,
+   "21": 6,
+   "22": 7,
+   "23": 7,
+   "24": 7,
+   "25": 8,
+   "26": 8,
+   "27": 8,
+   "28": 9,
+   "29": 9,
+   "3": 0,
+   "30": 9,
+   "31": 10,
+   "32": 10,
+   "33": 10,
+   "34": 11,
+   "35": 11,
+   "36": 11,
+   "37": 12,
+   "38": 12,
+   "39": 12,
+   "4": 0,
+   "40": 13,
+   "5": 0,
+   "6": 0,
+   "7": 2,
+   "8": 2,
+   "9": 2
+  },
+  "Gt_cap20": {
+   "2": [
+    9,
+    31
+   ],
+   "3": [
+    11,
+    27
+   ],
+   "4": [
+    13,
+    21
+   ],
+   "5": [
+    15,
+    15
+   ],
+   "6": [],
+   "7": []
+  }
+ },
+ "census": {
+  "corrected_inc_fits": {
+   "affine": 59,
+   "cubic": 0,
+   "quadratic": 387,
+   "unfitted": 0
+  },
+  "erratum": {
+   "corrected": "affine 59, quadratic 387 (131 len>=4 + 256 len=3), cubic 0, unfitted 0",
+   "data_impact": "published inc_form values remain exact (fit_cubic verified on all members); prose claims of K2297 unaffected; only inc_kind labels and the T3 log line wrong",
+   "effect": "all exact quadratics failed the all-points check, fell through to fit_cubic, labelled 'cubic'; len-3 chains became 'unfitted'",
+   "finding": "oneoff_structure.py fit_quadratic sign error in B (denominator -d instead of d)"
+  },
+  "pool_membership": {
+   "G_states": 40,
+   "Gt_states": 27,
+   "of_797": 797
+  },
+  "published_chains_identified": [
+   {
+    "family": "G",
+    "len": 14,
+    "ms": [
+     8,
+     10,
+     12,
+     14,
+     16,
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     32,
+     34
+    ],
+    "s": 2
+   },
+   {
+    "family": "Gt",
+    "len": 12,
+    "ms": [
+     9,
+     11,
+     13,
+     15,
+     17,
+     19,
+     21,
+     23,
+     25,
+     27,
+     29,
+     31
+    ],
+    "s": 2
+   },
+   {
+    "family": "G",
+    "len": 11,
+    "ms": [
+     10,
+     12,
+     14,
+     16,
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     30
+    ],
+    "s": 3
+   },
+   {
+    "family": "Gt",
+    "len": 9,
+    "ms": [
+     11,
+     13,
+     15,
+     17,
+     19,
+     21,
+     23,
+     25,
+     27
+    ],
+    "s": 3
+   },
+   {
+    "family": "G",
+    "len": 8,
+    "ms": [
+     12,
+     14,
+     16,
+     18,
+     20,
+     22,
+     24,
+     26
+    ],
+    "s": 4
+   },
+   {
+    "family": "Gt",
+    "len": 5,
+    "ms": [
+     13,
+     15,
+     17,
+     19,
+     21
+    ],
+    "s": 4
+   },
+   {
+    "family": "G",
+    "len": 5,
+    "ms": [
+     14,
+     16,
+     18,
+     20,
+     22
+    ],
+    "s": 5
+   }
+  ],
+  "published_inc_fits": {
+   "affine": 59,
+   "cubic": 131,
+   "quadratic": 0,
+   "unfitted": 256
+  },
+  "quad_len_distribution": {
+   "10": 2,
+   "11": 3,
+   "12": 2,
+   "13": 1,
+   "14": 2,
+   "3": 256,
+   "4": 65,
+   "5": 27,
+   "6": 10,
+   "7": 9,
+   "8": 5,
+   "9": 5
+  }
+ },
+ "concrete": {
+  "G": {
+   "chains": 1148,
+   "spot": [
+    [
+     2,
+     1000,
+     503000
+    ],
+    [
+     3,
+     1000,
+     505000
+    ],
+    [
+     4,
+     998,
+     504988
+    ],
+    [
+     6,
+     1000,
+     511000
+    ],
+    [
+     9,
+     1000,
+     517000
+    ]
+   ]
+  },
+  "Gt": {
+   "chains": 1140,
+   "spot": [
+    [
+     2,
+     1001,
+     505006
+    ],
+    [
+     3,
+     1001,
+     507014
+    ],
+    [
+     5,
+     999,
+     509022
+    ],
+    [
+     7,
+     1001,
+     515086
+    ],
+    [
+     9,
+     1001,
+     519146
+    ]
+   ]
+  }
+ },
+ "inc_identities": {
+  "concrete_scan_states": 940,
+  "incG_form": "m^2/2 + (2s-1)m  [m=2h]",
+  "incGt_form": "m^2/2 + 2sm + 2s^2 - 4s + 3/2  [m=2h+2s-1]"
+ },
+ "parity": {
+  "balanced_pair_even_deltas": 0,
+  "balanced_pair_odd_deltas": 558,
+  "gt_family_parity_violations": 0
+ },
+ "symbolic_G": {
+  "family": "G_s",
+  "lemmas": [
+   {
+    "domain": "g=h-s>=2, s>=2",
+    "inc_coeffs": [
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 1, 0): Fraction(4, 1)}",
+    "inc_positive": true,
+    "lemma": "GA"
+   },
+   {
+    "domain": "s>=2, g>=2, 0<=u<=s-2",
+    "inc_coeffs": [
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 1, 0): Fraction(4, 1)}",
+    "inc_positive": true,
+    "lemma": "GB"
+   },
+   {
+    "domain": "s>=2, g>=2",
+    "inc_coeffs": [
+     "-2",
+     "2",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 1, 0): Fraction(2, 1), (0, 0, 0): Fraction(-2, 1)}",
+    "inc_positive": true,
+    "lemma": "GC"
+   },
+   {
+    "domain": "s>=3, g>=2, 1<=v<=s-2",
+    "inc_coeffs": [
+     "-2",
+     "2",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 1, 0): Fraction(2, 1), (0, 0, 0): Fraction(-2, 1)}",
+    "inc_positive": true,
+    "lemma": "GD1"
+   },
+   {
+    "domain": "s>=2, g>=2, v=s-1",
+    "inc_coeffs": [
+     "-2",
+     "2",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 0, 0): Fraction(-2, 1), (0, 1, 0): Fraction(2, 1)}",
+    "inc_positive": true,
+    "lemma": "GD2"
+   },
+   {
+    "domain": "s>=2, g>=3",
+    "inc_coeffs": [
+     "-4",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 0, 0): Fraction(-4, 1)}",
+    "inc_positive": true,
+    "lemma": "GE1"
+   },
+   {
+    "domain": "s>=2, g=2",
+    "inc_coeffs": [
+     "4"
+    ],
+    "inc_form": "{(0, 0, 0): Fraction(4, 1)}",
+    "inc_positive": true,
+    "lemma": "GE2"
+   },
+   {
+    "domain": "s>=2, g=3",
+    "inc_coeffs": [
+     "4"
+    ],
+    "inc_form": "{(0, 0, 0): Fraction(4, 1)}",
+    "inc_positive": true,
+    "lemma": "GF0"
+   },
+   {
+    "domain": "s>=2, g>=4",
+    "inc_coeffs": [
+     "-8",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 0, 0): Fraction(-8, 1)}",
+    "inc_positive": true,
+    "lemma": "GF1"
+   },
+   {
+    "domain": "s>=2, g>=5, 1<=u<=g-4",
+    "inc_coeffs": [
+     "-8",
+     "-4",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 0, 0): Fraction(-8, 1), (0, 0, 1): Fraction(-4, 1)}",
+    "inc_positive": true,
+    "lemma": "GF2"
+   },
+   {
+    "domain": "s>=2, g>=4, u=g-3",
+    "inc_coeffs": [
+     "4"
+    ],
+    "inc_form": "{(0, 0, 0): Fraction(4, 1)}",
+    "inc_positive": true,
+    "lemma": "GF3"
+   }
+  ]
+ },
+ "symbolic_Gt": {
+  "family": "G~_s",
+  "lemmas": [
+   {
+    "domain": "s>=2, h>=3",
+    "inc_coeffs": [
+     "-2",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 1, 0): Fraction(4, 1), (0, 0, 0): Fraction(-2, 1)}",
+    "inc_positive": true,
+    "lemma": "HA"
+   },
+   {
+    "domain": "s>=2, h>=3, 0<=u<=2s-3",
+    "inc_coeffs": [
+     "-2",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 1, 0): Fraction(4, 1), (0, 0, 0): Fraction(-2, 1)}",
+    "inc_positive": true,
+    "lemma": "HB"
+   },
+   {
+    "domain": "s>=2, h>=3",
+    "inc_coeffs": [
+     "-2",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 0, 0): Fraction(-2, 1)}",
+    "inc_positive": true,
+    "lemma": "HC"
+   },
+   {
+    "domain": "s>=2, h>=3",
+    "inc_coeffs": [
+     "-2",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 0, 0): Fraction(-2, 1)}",
+    "inc_positive": true,
+    "lemma": "HD"
+   },
+   {
+    "domain": "s>=2, h>=4",
+    "inc_coeffs": [
+     "-8",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 0, 0): Fraction(-8, 1)}",
+    "inc_positive": true,
+    "lemma": "HE"
+   },
+   {
+    "domain": "s>=2, h=3",
+    "inc_coeffs": [
+     "4"
+    ],
+    "inc_form": "{(0, 0, 0): Fraction(4, 1)}",
+    "inc_positive": true,
+    "lemma": "HE2"
+   },
+   {
+    "domain": "s>=2, h>=5, 0<=u<=h-5",
+    "inc_coeffs": [
+     "-12",
+     "-4",
+     "4"
+    ],
+    "inc_form": "{(1, 0, 0): Fraction(4, 1), (0, 0, 0): Fraction(-12, 1), (0, 0, 1): Fraction(-4, 1)}",
+    "inc_positive": true,
+    "lemma": "HF1"
+   },
+   {
+    "domain": "s>=2, h>=4, u=h-4",
+    "inc_coeffs": [
+     "4"
+    ],
+    "inc_form": "{(0, 0, 0): Fraction(4, 1)}",
+    "inc_positive": true,
+    "lemma": "HF2"
+   }
+  ]
+ },
+ "theorem": "G"
+}

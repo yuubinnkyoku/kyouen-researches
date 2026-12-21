@@ -1,0 +1,65 @@
+# w125 pattern-set-level f-collapse direct diff (k=4..57, both sides)
+# universe rows (k,side,pat): 6917 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+== pair f=5 vs f=25 [invariant] product 5->25 (w119/K1617)
+   |D_5|=590  |D_25|=590  |D_a∩D_b|=590  only-5=0  only-25=0
+   SET-IDENTITY: YES (D_5 = D_25 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+== pair f=9 vs f=27 [invariant] product 9->27 (w119/K1617)
+   |D_9|=1675  |D_27|=1675  |D_a∩D_b|=1675  only-9=0  only-27=0
+   SET-IDENTITY: YES (D_9 = D_27 as sets)
+   per-k-row count equality: ALL 50 ROWS EQUAL
+
+== pair f=16 vs f=32 [invariant] product 16->32 (w120/K1618 MW)
+   |D_16|=6353  |D_32|=6353  |D_a∩D_b|=6353  only-16=0  only-32=0
+   SET-IDENTITY: YES (D_16 = D_32 as sets)
+   per-k-row count equality: ALL 108 ROWS EQUAL
+
+== pair f=10 vs f=50 [invariant] product 10->50 (w124/K1623 NEW)
+   |D_10|=5898  |D_50|=5898  |D_a∩D_b|=5898  only-10=0  only-50=0
+   SET-IDENTITY: YES (D_10 = D_50 as sets)
+   per-k-row count equality: ALL 108 ROWS EQUAL
+
+== pair f=18 vs f=54 [invariant] product 18->54 (w124/K1623 NEW)
+   |D_18|=6199  |D_54|=6199  |D_a∩D_b|=6199  only-18=0  only-54=0
+   SET-IDENTITY: YES (D_18 = D_54 as sets)
+   per-k-row count equality: ALL 108 ROWS EQUAL
+
+== pair f=34 vs f=38 [invariant] 2p-family 2·17 vs 2·19 (w120/K1620)
+   |D_34|=5590  |D_38|=5590  |D_a∩D_b|=5590  only-34=0  only-38=0
+   SET-IDENTITY: YES (D_34 = D_38 as sets)
+   per-k-row count equality: ALL 108 ROWS EQUAL
+
+== pair f=34 vs f=58 [invariant] 2p-family 2·17 vs 2·29 (w126 NEW: b59 window empty at k<=57, fires at k=59..61)
+   |D_34|=5590  |D_58|=5590  |D_a∩D_b|=5590  only-34=0  only-58=0
+   SET-IDENTITY: YES (D_34 = D_58 as sets)
+   per-k-row count equality: ALL 108 ROWS EQUAL
+
+== pair f=15 vs f=45 [contrast] 15->45 non-invariant (27-cyl window k=27..29,54..56)
+   |D_15|=1845  |D_45|=2223  |D_a∩D_b|=1845  only-15=0  only-45=378
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 19|gsplit:12vs20 19|npgl:6vs10 27|gsplit:40vs56 27|npgl:20vs28 28|gsplit:48vs64 28|npgl:24vs32 29|gsplit:18vs36 29|npgl:12vs24 38|gsplit:18vs30 38|npgl:12vs20 54|gsplit:24vs48 54|npgl:16vs32 55|gsplit:72vs96 55|npgl:36vs48 56|gsplit:144vs192 56|npgl:96vs128 57|gsplit:0vs64 57|npgl:0vs48
+   only-f45 by k: k=19:12 k=27:24 k=28:24 k=29:30 k=38:20 k=54:40 k=55:36 k=56:80 k=57:112
+   only-f45 by k,side: 19 npgl:4 19 gsplit:8 27 npgl:8 27 gsplit:16 28 npgl:8 28 gsplit:16 29 npgl:12 29 gsplit:18 38 npgl:8 38 gsplit:12 54 npgl:16 54 gsplit:24 55 npgl:12 55 gsplit:24 56 npgl:32 56 gsplit:48 57 npgl:48 57 gsplit:64
+   only-f45 sample keys (<=20): 19|npgl|0000000 ; 19|npgl|0001000 ; 19|npgl|1110100 ; 19|npgl|1111100 ; 19|gsplit|10000000 ; 19|gsplit|00000000 ; 19|gsplit|00001000 ; 19|gsplit|01010000 ; 19|gsplit|11110100 ; 19|gsplit|10001000 ; 19|gsplit|01011000 ; 19|gsplit|11111100 ; 27|npgl|0000000220 ; 27|npgl|1010000000 ; 27|npgl|0100100220 ; 27|npgl|0001010220 ; 27|npgl|1110100000 ; 27|npgl|1011010000 ; 27|npgl|0101110220 ; 27|npgl|1111110000
+
+== pair f=22 vs f=44 [contrast] 22->44 non-invariant (16-cyl window + flag v2 1->2)
+   |D_22|=5658  |D_44|=6246  |D_a∩D_b|=5658  only-22=0  only-44=588
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 10|gsplit:28vs34 10|npgl:23vs25 11|gsplit:28vs32 11|npgl:10vs14 12|gsplit:28vs30 12|npgl:12vs14 13|gsplit:30vs32 13|npgl:18vs20 15|gsplit:40vs44 15|npgl:16vs20 16|gsplit:52vs60 16|npgl:40vs46 17|gsplit:42vs54 17|npgl:36vs45 18|gsplit:28vs32 18|npgl:24vs28 20|gsplit:64vs68 20|npgl:28vs32 21|gsplit:64vs68 21|npgl:40vs44 22|gsplit:64vs68 22|npgl:40vs44 24|gsplit:44vs46 25|gsplit:72vs78 25|npgl:56vs58 26|gsplit:54vs68 26|npgl:45vs50 27|gsplit:54vs60 27|npgl:18vs24 29|gsplit:54vs60 29|npgl:30vs36 30|gsplit:64vs68 30|npgl:40vs44 31|gsplit:40vs44 31|npgl:16vs20 32|gsplit:64vs74 32|npgl:52vs60 33|gsplit:56vs60 33|npgl:48vs52 34|gsplit:48vs54 34|npgl:42vs48 35|gsplit:128vs136 35|npgl:56vs64 36|gsplit:112vs120 36|npgl:48vs56 37|gsplit:84vs100 37|npgl:48vs64 39|gsplit:36vs40 39|npgl:12vs16 40|gsplit:128vs140 40|npgl:88vs92 41|gsplit:72vs90 41|npgl:60vs66 42|gsplit:80vs92 42|npgl:64vs68 45|gsplit:128vs136 45|npgl:80vs88 46|gsplit:100vs104 46|npgl:64vs68 47|gsplit:64vs68 47|npgl:28vs32 48|gsplit:58vs60 48|npgl:44vs46 49|gsplit:82vs88 49|npgl:68vs74 50|gsplit:114vs138 50|npgl:96vs114 51|gsplit:81vs90 51|npgl:27vs36 52|gsplit:126vs136 52|npgl:54vs64 53|gsplit:60vs64 53|npgl:36vs40 55|gsplit:120vs132 55|npgl:48vs60 56|gsplit:240vs276 56|npgl:168vs180 57|gsplit:160vs184 57|npgl:128vs136 5|gsplit:16vs17 5|npgl:10vs11 6|gsplit:10vs11 6|npgl:6vs7 7|gsplit:20vs22 7|npgl:8vs10 8|gsplit:20vs22 9|gsplit:24vs28
+   only-f44 by k: k=5:2 k=6:2 k=7:4 k=8:2 k=9:4 k=10:8 k=11:8 k=12:4 k=13:4 k=15:8 k=16:14 k=17:21 k=18:8 k=20:8 k=21:8 k=22:8 k=24:2 k=25:8 k=26:19 k=27:12 k=29:12 k=30:8 k=31:8 k=32:18 k=33:8 k=34:12 k=35:16 k=36:16 k=37:32 k=39:8 k=40:16 k=41:24 k=42:16 k=45:16 k=46:8 k=47:8 k=48:4 k=49:12 k=50:42 k=51:18 k=52:20 k=53:8 k=55:24 k=56:48 k=57:32
+   only-f44 by k,side: 5 npgl:1 5 gsplit:1 6 npgl:1 6 gsplit:1 7 npgl:2 7 gsplit:2 8 gsplit:2 9 gsplit:4 10 npgl:2 10 gsplit:6 11 npgl:4 11 gsplit:4 12 npgl:2 12 gsplit:2 13 npgl:2 13 gsplit:2 15 npgl:4 15 gsplit:4 16 npgl:6 16 gsplit:8 17 npgl:9 17 gsplit:12 18 npgl:4 18 gsplit:4 20 npgl:4 20 gsplit:4 21 npgl:4 21 gsplit:4 22 npgl:4 22 gsplit:4 24 gsplit:2 25 npgl:2 25 gsplit:6 26 npgl:5 26 gsplit:14 27 npgl:6 27 gsplit:6 29 npgl:6 29 gsplit:6 30 npgl:4 30 gsplit:4 31 npgl:4 31 gsplit:4 32 npgl:8 32 gsplit:10 33 npgl:4 33 gsplit:4 34 npgl:6 34 gsplit:6 35 npgl:8 35 gsplit:8 36 npgl:8 36 gsplit:8 37 npgl:16 37 gsplit:16 39 npgl:4 39 gsplit:4 40 npgl:4 40 gsplit:12 41 npgl:6 41 gsplit:18 42 npgl:4 42 gsplit:12 45 npgl:8 45 gsplit:8 46 npgl:4 46 gsplit:4 47 npgl:4 47 gsplit:4 48 npgl:2 48 gsplit:2 49 npgl:6 49 gsplit:6 50 npgl:18 50 gsplit:24 51 npgl:9 51 gsplit:9 52 npgl:10 52 gsplit:10 53 npgl:4 53 gsplit:4 55 npgl:12 55 gsplit:12 56 npgl:12 56 gsplit:36 57 npgl:8 57 gsplit:24
+   only-f44 sample keys (<=20): 5|npgl|1102 ; 5|gsplit|11101 ; 6|npgl|110100 ; 6|gsplit|11101000 ; 7|npgl|10100 ; 7|npgl|10110 ; 7|gsplit|110100 ; 7|gsplit|110110 ; 8|gsplit|111100000 ; 8|gsplit|111110000 ; 9|gsplit|11100000 ; 9|gsplit|11100100 ; 9|gsplit|11110000 ; 9|gsplit|11110100 ; 10|npgl|11010022 ; 10|npgl|11011022 ; 10|gsplit|1110100010 ; 10|gsplit|1111001000 ; 10|gsplit|1110000010 ; 10|gsplit|1110110010
+
+== pair f=24 vs f=48 [contrast] 24->48 non-invariant (64-cyl window k=32..34)
+   |D_24|=6587  |D_48|=6631  |D_a∩D_b|=6587  only-24=0  only-48=44
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 17|gsplit:58vs59 17|npgl:46vs47 18|gsplit:38vs39 18|npgl:30vs31 19|gsplit:32vs34 19|npgl:14vs16 32|gsplit:76vs78 33|gsplit:64vs68 34|gsplit:64vs70 34|npgl:56vs58 35|gsplit:140vs142 35|npgl:68vs70 36|gsplit:126vs127 36|npgl:62vs63 51|gsplit:100vs104 51|npgl:46vs50 52|gsplit:140vs142 52|npgl:68vs70 53|gsplit:68vs70 53|npgl:44vs46
+   only-f48 by k: k=17:2 k=18:2 k=19:4 k=32:2 k=33:4 k=34:8 k=35:4 k=36:2 k=51:8 k=52:4 k=53:4
+   only-f48 by k,side: 17 npgl:1 17 gsplit:1 18 npgl:1 18 gsplit:1 19 npgl:2 19 gsplit:2 32 gsplit:2 33 gsplit:4 34 npgl:2 34 gsplit:6 35 npgl:2 35 gsplit:2 36 npgl:1 36 gsplit:1 51 npgl:4 51 gsplit:4 52 npgl:2 52 gsplit:2 53 npgl:2 53 gsplit:2
+   only-f48 sample keys (<=20): 17|npgl|11111102 ; 17|gsplit|111111101 ; 18|npgl|111111010000 ; 18|gsplit|11111110100000 ; 19|npgl|1110100 ; 19|npgl|1110110 ; 19|gsplit|11110100 ; 19|gsplit|11110110 ; 32|gsplit|11111111110000000 ; 32|gsplit|11111111111000000 ; 33|gsplit|111101000000 ; 33|gsplit|111111001000 ; 33|gsplit|111101100000 ; 33|gsplit|111111101000 ; 34|npgl|11101010022 ; 34|npgl|11111011022 ; 34|gsplit|1111010100010 ; 34|gsplit|1111011001000 ; 34|gsplit|1111010000010 ; 34|gsplit|1111110110010
+
+(node:1487) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

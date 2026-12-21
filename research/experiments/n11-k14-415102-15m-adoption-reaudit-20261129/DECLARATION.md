@@ -1,0 +1,52 @@
+# Declaration: n11 k14 415102 15M canonical LOSS-row adoption reaudit (publish-then-execute)
+
+Head pin: this declaration is published at repo main HEAD `1c3ecf6e16e896ecc1595761e9474963be37074c` (completion log of the k14 415102 15M canonical LOSS-row adoption). It pre-registers the full structure and every expected measured delta of the reaudit Part `n11-k14-415102-15m-adoption-reaudit-20261129`.
+
+## Scope and standing anchors
+
+- BASE side: the published k13 415101 15M adoption-reaudit kit (commit `c21f2a67`), i.e. the standing head of record `a53b5863975bca1a0704d0f02852ba8fd3ab14fa0839ea3732534b4308fbd939` (merged-exact-s5-chain-plus-k13-415101-15m-20261129.cache, 6,921 rows WIN 234 / LOSS 6,687) and its reaudit outputs (summary `f89f3591`, closure `bdfd369c`, per-root `375f7f7a`, worklist `aec7ffed` unpublished per size policy, census json `72e65bf9`).
+- SCEN side: the new head of record `2aa66d044d71ac018d0a0afb0427e0cebbb9484d1caf0fc23fb61de5f5f1db28` (merged-exact-s5-chain-plus-k14-415102-15m-20261129.cache, 6,922 rows WIN 234 / LOSS 6,688), adopted by the published k14 adoption kit (declaration `22b9efce`, kit commit `5785b832` + truncated-merged repush fix `6778fc57`, completion log `1c3ecf6e`).
+- The adopted row is exactly one LOSS increment row `s5verdict,1152921504615236641,0,5,2,4440435` (s5 index 415102, serving class 12264, the SIXTH consecutive worklist-head LOSS row of the chain), increment sha `17b2353ff8e76400a938bb3a36cae2aa347ff701beda74e2e224617f19eae052`, adoption manifest sha `b183f06b15a9b36416ba707b4c6a174a2639ce2b9cffc300ebe6b997652945ed` (schema n11-k14-415102-15m-loss-adoption-manifest-v1, expected_merged_sha256 2aa66d04).
+- G6 hand-merge AMENDMENT (inherited from the adoption kit): the pinned merger s5_union_merge.py (sha256 90711961...) is NOT republished in main and is not reconstructible in this environment; the measurer instead re-verifies the adoption kit's three published hand-merge audits (`97bc30c1` / `15faafeb` / `86c5c13f`, each base a53b5863 + increment 17b2353f -> out 2aa66d04, rows 6,922 -> 6,922).
+- Fail-closed pins re-verified before any census is written: dependency graph `54f9c3643eeba139ea5e8d3dabb1db9744d19f00f3cf024bbf192ec0d408c00b`, update8 repaired joint plan `b658290aa941c105035aa3b9b13741cd95b5032b9b7fb7d61b2aed0d0cea6719`, evidence policy `78655e94480920de48a6fe8792e02e611513ddee7f685b422bbb2b08af5c95e2`, quarantine `81d231604d3a095c115135e05ca393d6be83e1aadde4f614d3b5a9cc67d17fe9`, independent board source `954d3a104c1723ebb15b8c9bae63a4494f07f9eb73446a6d067c4fd6a4ba189f`.
+
+## Owner union (graph-measured, no erratum this Part)
+
+The graph-level owner union of s5 415102 is **[12264, 12277, 12278, 34336]** - graph-measured fresh at the premeasure (commit `51075bfc`) and RE-MEASURED here at the frozen graph (54f9c364) by the measurer, CONFIRMING the k14 adoption kit README/declaration wording. Only 12264 is shared with the k13 row's union [12264, 12275, 12276, 34702]. No erratum is needed this Part.
+
+## Scratch disclosure (k09/k10/k11-precedent pattern)
+
+The SCEN-side refresh was executed locally in scratch BEFORE this declaration was drafted (the published premeasure kit 51075bfc script `refresh-premeasure-k14-415102.py` already measured the same SCEN cache byte-identically: summary `2d55d7d0`, closure `e2629760`, per-root `5b7eb1ab`, worklist `9a33be7d`; the premeasure summary was reproduced live on this host by running the published premeasure script against the published adopted head, byte-exact). The reaudit refresh script `reaudit/scripts/refresh-adoption-k14-415102.py` (sha `87c3da9fc7ab597eb4ab4d076f717f31673a953ff7e20e30c7547d329bcf4d04`) is a byte-clone of the published k14 premeasure refresh (script sha `8dd6d9f668294815e2365bb838dc5abe592b7b3362e4aabe440f5c925778bba8`) differing in EXACTLY the two regions (the docstring, the CACHE path); the expected cache sha is byte-identical (the adopted head of record equals the premeasure SCEN cache byte-for-byte). Scratch output shas (3 runs, all byte-identical), to be byte-reproduced by the published kit's fresh refresh runs:
+
+- closure-classes.csv `e26297609f2f1e522b46fd0a2875fd88ee940dd0c5a149434061cc76197c24d1` (byte-identical to the premeasure SCEN closure)
+- per-root-coverage.csv `5b7eb1ab7d763f652ad719b0d54e63ab7a690d38b8324ea16b54e868d71ecfbe` (byte-identical to the premeasure SCEN per-root)
+- refresh-summary.json `39a9e6b0b3a325877a54ff1066738229ddf96db9dd696d8560c67eb43b29066b` (differs from the premeasure summary `2d55d7d0` in EXACTLY the one cache-path field)
+- probe-worklist.csv `9a33be7df9a8a6687fdb13ec9de226fd3e979726387709541b146d64e178cb10`, size 3,713,396 bytes (unpublished in the kit per the size policy; pinned by sha and re-derived byte-identically by each fresh run)
+
+BASE-side reaudit output shas (byte-reproduced locally from the published k13 reaudit kit and re-pinned here): refresh-summary `f89f3591c764821b5a3f07f4432cd53085983597fcfe08f877bb72bde7facc7d`, closure-classes `bdfd369c9900d6b0a2f81353208420f51fd468369152bb026ba97e6875340fa0`, per-root-coverage `375f7f7ad01265b5e9ccd862c8c935769278b95f92b42d71be678006b387371c`, probe-worklist `aec7ffedb9b8240cd29c5a971379ebbb427c035725a4b203963b1747ca9f6420` (size 3,713,449, unpublished per size policy), census-deltas-k13-415101-adoption.json `72e65bf9549d26f9edbf4afe47534adc8503a49be021f2018c8e785936961566`.
+
+## Pre-registered measured deltas (BASE vs SCEN)
+
+All values below were measured in the scratch premeasure (commit `51075bfc`) at the pinned inputs and are pre-registered cell-by-cell; the measurer must confirm every one, fail-closed, before writing `output/census-deltas-k14-415102-adoption.json` (accepted 3-run pin `eb07e47a0f40ca43cee38782bc6e3092ef65466f1bd9940cc03dcb3b554fba65`).
+
+1. Class-status census IDENTICAL (naive 0-flip; a LOSS row excludes nothing): unknown 34,334, excluded_now 186, free_now 39, excluded 390 on BOTH sides. EXPECTED_FLIPS = []. The adopted row's MEASURED owner union is [12264, 12277, 12278, 34336]: the serving class 12264 is already excluded_now at BASE (pre-excluded, win-hit by an earlier adopted child) and stays excluded_now; the three co-owners 12277, 12278, 34336 stay unknown on both sides.
+2. Closure ladder: 796 -> 796 rows STAY; zero entries, zero exits; the serving class 12264 stays ladder rank 1 with unknown_now 28 -> 27 via its OWN row. Exactly ZERO rank churn (the SIXTH consecutive no-movement Part of the chain).
+3. Off-ladder owner arithmetic: the three co-owners 12277, 12278, 34336 (all OUTSIDE the ladder on both sides) drop unknowns 108 -> 107, 111 -> 110 and 110 -> 109 via the SAME adopted row.
+4. update8: resolved_among_baseline_requirement grows 307 -> 308 (415102 inserted into the sorted list at index 123, strictly between 415101 and 423887; baseline position 12021); resolved_count 307 -> 308; remaining_now 31,321 unchanged; win_hit_groups unchanged (same 40 entries); groups_free_now 131, total_groups 2,261, union_size_baseline 31,859 unchanged.
+5. Worklist: 64,233 -> 64,232 (-1). The adopted position s5 415102 had exactly ONE probe row at BASE (probe_order 1 under serving class 12264, legal 92, class_unknown_now 28); it is removed at SCEN. The new first row is s5 415103, key 1152921504623625249:0, legal 78, serving class 12264, class_unknown_now 27 (second row s5 415104, key 1152921504640402465:0, legal 85).
+6. Joint greedy union: 43,170 -> 43,169 (downward).
+7. Per-root greedy: exactly ONE re-route, root 5 individual_greedy_union 2,860 -> 2,859; all 19 other roots byte-identical rows; free_now/uncovered identical on all 20 roots.
+8. group_best_options_nonfree: 2,076 -> 2,076 UNCHANGED (a LOSS row frees no group option).
+9. inputs: cache_rows 6,921 -> 6,922; cache_rows_in_universe 1,077 -> 1,078; cache_verdicts WIN 234 unchanged, LOSS 6,687 -> 6,688; known_universe_indices 1,100 -> 1,101; graph_counts unchanged.
+10. WIN/LOSS conflict: none; SCEN cache == BASE cache + exactly the one increment row (G6 hand-merge already audited x3 at adoption; the measurer re-verifies the three published merge audits).
+
+## Kit plan (published with this declaration)
+
+- `reaudit/scripts/refresh-adoption-k14-415102.py` (sha `87c3da9f...`): byte-clone of the published k14 premeasure refresh; run x3 fresh, all three output sets byte-identical to the scratch shas above.
+- `scripts/measurer-adoption-k14-415102.py` (sha `97cb9a96cd2a6a5a465aede01824e9ac95991a9c82d3f4f9e2abf3361fb86789`): structural descendant of the published k13 measurer (`68a0ebf292a525e5b6004a34dfc8a054554ff2ecf688d63cc2d13043ef99f63f`, kit commit `c21f2a67`), same fail-closed structure, adapted constants and the expected values above, with the G6 hand-merge amendment (the three merge audits re-verified in place of the non-reconstructible pinned merger) and the LOSS-row internal tamper battery re-based (tamper 1 flips the adopted LOSS row to WIN and must win-hit ALL FOUR measured owner classes [12264, 12277, 12278, 34336] - census unknown 34,331 / excluded_now 189 exactly; tamper 2 restores the BASE census; tamper 3 reproduces the SCEN census; tamper 4 breaks the sha gate). Run x3, all three census outputs byte-identical.
+- `scripts/battery-external-k14-415102.py` (sha `aba9aadfaf0c1a0783907447ca6aa0d7b2673746761ca7df870d4961a0fb4d60`): external tamper battery MT1 (SCEN verdict flip LOSS -> WIN), MT2 (BASE closure byte-tamper), MT3 (adoption-manifest nodes tamper), MT4 (SCEN worklist row deletion) 4/4 fail-closed + clean control PASS (census byte-identical to the accepted pin); stdout log published as output/tamper-battery-stdout.log (`b47412fa`).
+- Kit publishes: DECLARATION.md, README.md, MANIFEST-sha256.txt, reaudit/scripts/refresh-adoption-k14-415102.py, reaudit/output/{refresh-summary.json, closure-classes.csv, per-root-coverage.csv} (probe-worklist.csv UNPUBLISHED per size policy, pinned by sha), scripts/{measurer, battery-external}, output/{census-deltas-k14-415102-adoption.json, tamper-battery-stdout.log}.
+
+## Status guard
+
+Reaudit bookkeeping only; NO root verdict claimed or consumed. The standard 11x11 empty board: UNKNOWN. All 19 central-reply roots: UNKNOWN. Two-stone root {60,27}: UNKNOWN. Third-move pair {100,108}: UNKNOWN. Every closure class (12264, 12277, 12278, 34336 included): UNKNOWN. Nodes and wall_s are bookkeeping. This lane runs without access to the user's computer (scheduled task); publication is via the GitHub API only.

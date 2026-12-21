@@ -1,0 +1,9 @@
+C2: solution classes: [(1, 9, 9, 1), (10, 0, 9, 10), (10, 9, 0, 10), (19, 0, 0, 19)]
+C3: roots of x^2 = 73 mod 81: [37, 44]
+C4: solutions mod 243 with sig27=(19,0,0,19): 2916
+   witness mod 243: (37, 0, 9, 37)
+   check sig27: (19, 0, 0, 19)
+   a mod 81 = 37  d mod 81 = 37  (both in {37,44}: True )
+C5: explicit Z_3 point: (b, c) = (0, 9), a^2 = -89, d^2 = 154
+   machine check: a = 143650, d = 90190 solve the system mod 3^12
+   sig27 = (19, 0, 0, 19) -> 3-adic solvability PROVED (no local obstruction at 3)

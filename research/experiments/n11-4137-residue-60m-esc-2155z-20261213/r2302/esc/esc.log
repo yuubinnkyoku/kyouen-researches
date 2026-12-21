@@ -1,0 +1,27 @@
+22:30:15 R2302ESC_START mode=full bin=36542394eb3f7ab0 key=1729947405886951424:0 legal=102
+22:31:37 pass1 done: 102,0,60000000,2,40008003
+22:32:59 pass2 done: 102,0,60000000,2,40008003
+22:34:21 pass3 done: 102,0,60000000,2,40008003
+22:35:30 R2302ESC_START mode=full bin=36542394eb3f7ab0 key=1729947405886951424:0 legal=102
+22:35:30 pass1 cached: 102,0,60000000,2,40008003
+22:35:30 pass2 cached: 102,0,60000000,2,40008003
+22:35:30 pass3 cached: 102,0,60000000,2,40008003
+22:36:54 pass4 done: 102,0,60000000,2,40008003
+22:36:54 sigs [102,0,60000000,2,40008003][102,0,60000000,2,40008003][102,0,60000000,2,40008003][102,0,60000000,2,40008003]
+22:36:54 R2302ESC gate result=2 nodes=40008003
+(node:1370) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+22:39:22 third A@60000000: third,2302,5,102,102,2,48402489,24680228,137.65,1729947405886951424,0,clean,quads=95670,ttOverwrites=44208185,memoPower=22
+22:40:23 R2302ESC_START mode=full bin=36542394eb3f7ab0 key=1729947405886951424:0 legal=102
+22:40:23 pass1 cached: 102,0,60000000,2,40008003
+22:40:23 pass2 cached: 102,0,60000000,2,40008003
+22:40:23 pass3 cached: 102,0,60000000,2,40008003
+22:40:23 pass4 cached: 102,0,60000000,2,40008003
+22:40:23 sigs [102,0,60000000,2,40008003][102,0,60000000,2,40008003][102,0,60000000,2,40008003][102,0,60000000,2,40008003]
+22:40:23 R2302ESC gate result=2 nodes=40008003
+22:40:23 third A@60000000 cached: third,2302,5,102,102,2,48402489,24680228,137.65,1729947405886951424,0,clean,quads=95670,ttOverwrites=44208185,memoPower=22
+(node:1502) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+22:42:42 third B@60000000: third,2302,5,102,102,2,48402489,24680228,138.29,1729947405886951424,0,clean,quads=95670,ttOverwrites=44208185,memoPower=22
+22:42:42 R2302ESC third@60000000 pair node-identical result=2
+22:42:42 R2302ESC_DONE result=2 agrees with gate 2

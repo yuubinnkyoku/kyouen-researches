@@ -1,0 +1,51 @@
+# w99 symbolicX: out-of-sample extension of the f-universal pattern theory to k=32..32.
+# For each k: derive the f=1 and f=3 class polynomials directly from the Burnside term
+# construction over ALL coprime classes (independent of any published table), then check:
+#   (a) Theorem P at f=1 and f=3 (same pattern => same polynomial, throws otherwise)
+#   (b) f-universality: every f=3 pattern is an f=1 pattern and the polynomials are IDENTICAL
+#   (c) engine agreement: symbolic forms reproduce engine(k, p^3, p) for all primes k<p<2000
+#   (d) symbolic-vs-fit identity: Lagrange fit from engine values reproduces the symbolic polynomial
+#   (e) merge/injectivity analysis directly on the symbolic polynomials (f-independent flips)
+FIT-SKIP k=32 npgl pat=001001000102222 only 11 primes <200000
+FIT-SKIP k=32 npgl pat=001001000102200 only 24 primes <200000
+FIT-SKIP k=32 npgl pat=101101101102220 only 18 primes <200000
+FIT-SKIP k=32 npgl pat=101101101102200 only 29 primes <200000
+FIT-SKIP k=32 npgl pat=111111101100000 only 25 primes <200000
+FIT-SKIP k=32 npgl pat=011011010100000 only 15 primes <200000
+FIT-SKIP k=32 npgl pat=101101101102222 only 14 primes <200000
+FIT-SKIP k=32 npgl pat=001001000102220 only 19 primes <200000
+FIT-SKIP k=32 npgl pat=011011010110000 only 14 primes <200000
+FIT-SKIP k=32 npgl pat=111111111100000 only 9 primes <200000
+FIT-SKIP k=32 npgl pat=111111111110000 only 15 primes <200000
+k=32 npgl: fit identity 53 OK, 11 bad (f=3 patterns seen with primes<200000: 64/64)
+FIT-SKIP k=32 gsplit pat=00010000001011111 only 5 primes <200000
+FIT-SKIP k=32 gsplit pat=00010000001011000 only 24 primes <200000
+FIT-SKIP k=32 gsplit pat=11101100101100000 only 22 primes <200000
+FIT-SKIP k=32 gsplit pat=00000000001011110 only 25 primes <200000
+FIT-SKIP k=32 gsplit pat=01010001001011100 only 18 primes <200000
+FIT-SKIP k=32 gsplit pat=10100100101100000 only 23 primes <200000
+FIT-SKIP k=32 gsplit pat=01010001001011000 only 29 primes <200000
+FIT-SKIP k=32 gsplit pat=11111011011000000 only 25 primes <200000
+FIT-SKIP k=32 gsplit pat=01000000001011111 only 17 primes <200000
+FIT-SKIP k=32 gsplit pat=10110110001000000 only 15 primes <200000
+FIT-SKIP k=32 gsplit pat=00000000001011111 only 23 primes <200000
+FIT-SKIP k=32 gsplit pat=01000000001011110 only 22 primes <200000
+FIT-SKIP k=32 gsplit pat=01010001001011110 only 6 primes <200000
+FIT-SKIP k=32 gsplit pat=11101100101000000 only 20 primes <200000
+FIT-SKIP k=32 gsplit pat=01010001001011111 only 8 primes <200000
+FIT-SKIP k=32 gsplit pat=00010000001011100 only 19 primes <200000
+FIT-SKIP k=32 gsplit pat=10110110101000000 only 7 primes <200000
+FIT-SKIP k=32 gsplit pat=10110110101100000 only 7 primes <200000
+FIT-SKIP k=32 gsplit pat=11111111011000000 only 9 primes <200000
+FIT-SKIP k=32 gsplit pat=00010000001011110 only 6 primes <200000
+FIT-SKIP k=32 gsplit pat=11111111111000000 only 7 primes <200000
+FIT-SKIP k=32 gsplit pat=10100100101000000 only 20 primes <200000
+FIT-SKIP k=32 gsplit pat=11111111111100000 only 8 primes <200000
+k=32 gsplit: fit identity 57 OK, 23 bad (f=3 patterns seen with primes<200000: 80/80)
+k=32 merge-analysis: patterns N/G=64/80 distinct polys=64/80 merges N(exp,obs,broken)=(0,0,0) G(exp,obs,broken)=(0,0,0)
+k=32: f=1 patterns NPGL/GSPLIT=64/80  f=3 patterns NPGL/GSPLIT=64/80 (degree 29)
+
+# f-universality (f=3 polynomial === f=1 construction polynomial), k=32..32: 144 OK, 0 FAIL
+# symbolic-vs-engine: 584 evaluations, 0 failures
+# symbolic-vs-fit (independent derivations): 110 agree, 0 disagree
+# injectivity: unexpectedEqualities=0 (0 expected), mergeBroken=0 (0 expected)

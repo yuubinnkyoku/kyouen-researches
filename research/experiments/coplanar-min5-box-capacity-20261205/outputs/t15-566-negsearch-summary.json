@@ -1,0 +1,43 @@
+{
+ "board": "566",
+ "T": 15,
+ "note": "negative randomized-restart searches; heuristic only, NOT evidence of T=15 nonexistence",
+ "runs": [
+  {
+   "seed": "11",
+   "found": false,
+   "nodes": 269312,
+   "restarts": 2,
+   "wall_ms": 120044
+  },
+  {
+   "seed": "5",
+   "found": false,
+   "nodes": 210944,
+   "restarts": 1,
+   "wall_ms": 28017
+  },
+  {
+   "seed": "6",
+   "found": false,
+   "nodes": 196608,
+   "restarts": 1,
+   "wall_ms": 28056
+  },
+  {
+   "seed": "7",
+   "found": false,
+   "nodes": 215040,
+   "restarts": 1,
+   "wall_ms": 28095
+  },
+  {
+   "seed": "8",
+   "found": false,
+   "nodes": 200704,
+   "restarts": 1,
+   "wall_ms": 28061
+  }
+ ],
+ "all_found": true
+}

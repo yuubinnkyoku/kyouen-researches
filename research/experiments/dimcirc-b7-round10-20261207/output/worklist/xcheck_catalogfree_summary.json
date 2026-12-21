@@ -1,0 +1,114 @@
+{
+ "note": "catalog-free Fraction cross-check (witness_check.py, C(n,4) exhaustive) vs JS catalog violOf on min-viol / dump candidates from each misses-2 shell",
+ "all_pass": true,
+ "checks": [
+  {
+   "tag": "W34_v1",
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "size": 34,
+   "expect_viol": 1,
+   "catalogfree_forbidden": 1,
+   "match": true
+  },
+  {
+   "tag": "W34_v2",
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "size": 34,
+   "expect_viol": 2,
+   "catalogfree_forbidden": 2,
+   "match": true
+  },
+  {
+   "tag": "V334_v1",
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "size": 34,
+   "expect_viol": 1,
+   "catalogfree_forbidden": 1,
+   "match": true
+  },
+  {
+   "tag": "W335_v5",
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "size": 35,
+   "expect_viol": 5,
+   "catalogfree_forbidden": 5,
+   "match": true
+  },
+  {
+   "tag": "Wb34_v2",
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "size": 34,
+   "expect_viol": 2,
+   "catalogfree_forbidden": 2,
+   "match": true
+  },
+  {
+   "tag": "W35_v5",
+   "box": [
+    2,
+    8,
+    13
+   ],
+   "size": 35,
+   "expect_viol": 5,
+   "catalogfree_forbidden": 5,
+   "match": true
+  },
+  {
+   "tag": "W1233_v1",
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "size": 33,
+   "expect_viol": 1,
+   "catalogfree_forbidden": 1,
+   "match": true
+  },
+  {
+   "tag": "Wb1233_v2",
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "size": 33,
+   "expect_viol": 2,
+   "catalogfree_forbidden": 2,
+   "match": true
+  },
+  {
+   "tag": "W1234_v3",
+   "box": [
+    2,
+    8,
+    12
+   ],
+   "size": 34,
+   "expect_viol": 3,
+   "catalogfree_forbidden": 3,
+   "match": true
+  }
+ ]
+}

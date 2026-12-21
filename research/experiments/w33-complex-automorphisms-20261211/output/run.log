@@ -1,0 +1,25 @@
+== doily
+  delta              f=[15, 60, 80, 30, 6] |Aut|=720 stored=720 index=1 cert=True 0.1s
+  maxcap             f=[15, 60, 60, 30, 6] |Aut|=720 stored=720 index=1 cert=True 0.1s
+== GQ(2,4)
+  delta              f=[27, 216, 720, 1080, 648, 72] |Aut|=51840 stored=51840 index=1 cert=True 0.9s
+  maxcap             f=[27, 216, 720, 1080, 432, 72] |Aut|=51840 stored=51840 index=1 cert=True 1.0s
+== W(3,3)
+  delta              f=[40, 540, 3240, 9450, 13824, 10080, 2880] |Aut|=51840 stored=25920 index=2 cert=True 9.7s
+  maxcap             f=[40, 540, 3240, 9360, 13824, 10080, 2880] |Aut|=51840 stored=25920 index=2 cert=True 10.1s
+== H(3,4)
+  delta              f=[45, 720, 5280, 19080, 34200, 29280, 11520, 1800, 200] |Aut|=51840 stored=51840 index=1 cert=True 22.5s
+  maxcap             f=[45, 720, 5280, 18000, 22320, 16320, 7200, 1800, 200] |Aut|=51840 stored=51840 index=1 cert=True 16.0s
+== dual(doily)
+  delta              f=[15, 60, 80, 30, 6] |Aut|=720 stored=720 index=1 cert=True 0.1s
+  maxcap             f=[15, 60, 60, 30, 6] |Aut|=720 stored=720 index=1 cert=True 0.1s
+== dual(GQ(2,4))
+  delta              f=[45, 720, 5280, 19080, 34200, 29280, 11520, 1800, 200] |Aut|=51840 stored=51840 index=1 cert=True 28.6s
+  maxcap             f=[45, 720, 5280, 18000, 22320, 16320, 7200, 1800, 200] |Aut|=51840 stored=51840 index=1 cert=True 26.2s
+== dual(H(3,4))
+  delta              f=[27, 216, 720, 1080, 648, 72] |Aut|=51840 stored=51840 index=1 cert=True 0.8s
+  maxcap             f=[27, 216, 720, 1080, 432, 72] |Aut|=51840 stored=51840 index=1 cert=True 0.8s
+== dual(W(3,3))
+  delta              f=[40, 540, 3240, 9450, 13824, 10800, 5400, 1755, 360, 36] |Aut|=51840 stored=25920 index=2 cert=True 9.8s
+  maxcap             f=[40, 540, 3240, 7290, 9072, 7560, 4320, 1620, 360, 36] |Aut|=51840 stored=25920 index=2 cert=True 7.9s
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w33-complex-automorphisms-20261211\output\automorphism-census.json

@@ -1,0 +1,86 @@
+{
+ "arithmetic": {
+  "432*10/90": 48,
+  "432*120": 51840,
+  "432*60": 25920,
+  "51840/2": 25920,
+  "orbit_stabiliser": 25920
+ },
+ "generated_group_is_25920": true,
+ "generated_group_order": 25920,
+ "num_transvections": 40,
+ "orbit": {
+  "orbit_equals_all_432": true,
+  "orbit_size": 432,
+  "orbit_stabiliser_product": 25920,
+  "stabiliser_order": 60
+ },
+ "pair_stabiliser": {
+  "element_order_profile": {
+   "1": 1,
+   "2": 25,
+   "3": 20,
+   "4": 30,
+   "5": 24,
+   "6": 20
+  },
+  "num_swapping_S_and_complement": 60,
+  "order": 120
+ },
+ "stabiliser": {
+  "conjugacy_class_sizes": [
+   1,
+   12,
+   12,
+   15,
+   20
+  ],
+  "element_order_profile": {
+   "1": 1,
+   "2": 15,
+   "3": 20,
+   "5": 24
+  },
+  "order": 60,
+  "point_stabiliser_orbits": [
+   [
+    0
+   ],
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    5
+   ],
+   [
+    7,
+    8,
+    9
+   ],
+   [
+    15,
+    24,
+    33
+   ],
+   [
+    16,
+    26,
+    36
+   ],
+   [
+    17,
+    27,
+    34
+   ],
+   [
+    20,
+    28,
+    39
+   ]
+  ],
+  "point_stabiliser_order": 3,
+  "transitive_on_S": true
+ }
+}

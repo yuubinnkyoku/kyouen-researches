@@ -1,0 +1,7 @@
+{
+  "note": "exact maximum independent set of the subgraph induced by k pencils (MILP/HiGHS, Optimal)",
+  "q3": {"M1": 3, "M2": 5, "M3": 6, "M4": 6},
+  "q5": {"M1": 5, "M2": 10, "M3": 15, "M4": 16, "M5": 17, "M6": 17},
+  "q7": {"M2_lower": 13, "M2_construction": "13-point two-pencil set, see verify.py two_pencil_13"},
+  "suggested_pair_bound_q7": "a+b <= 12 is FALSE; 13 points exist in two pencils"
+}

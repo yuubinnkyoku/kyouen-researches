@@ -1,0 +1,54 @@
+s=2 direct=3 cases=3 closed=3 pub3x=9 OK
+s=3 direct=10 cases=10 closed=10 pub3x=30 OK
+s=4 direct=19 cases=19 closed=19 pub3x=57 OK
+s=5 direct=36 cases=36 closed=36 pub3x=108 OK
+s=6 direct=51 cases=51 closed=51 pub3x=153 OK
+s=7 direct=78 cases=78 closed=78 pub3x=234 OK
+s=8 direct=99 cases=99 closed=99 pub3x=297 OK
+s=9 direct=136 cases=136 closed=136 pub3x=408 OK
+s=10 direct=163 cases=163 closed=163 pub3x=489 OK
+s=11 direct=210 cases=210 closed=210 pub3x=630 OK
+s=12 direct=243 cases=243 closed=243 pub3x=729 OK
+s=13 direct=300 cases=300 closed=300 pub3x=900 OK
+s=14 direct=339 cases=339 closed=339 pub3x=1017 OK
+s=15 direct=406 cases=406 closed=406 OK
+s=16 direct=451 cases=451 closed=451 OK
+s=17 direct=528 cases=528 closed=528 OK
+s=18 direct=579 cases=579 closed=579 OK
+s=19 direct=666 cases=666 closed=666 OK
+s=20 direct=723 cases=723 closed=723 OK
+s=21 direct=820 cases=820 closed=820 OK
+s=22 direct=883 cases=883 closed=883 OK
+s=23 direct=990 cases=990 closed=990 OK
+s=24 direct=1059 cases=1059 closed=1059 OK
+s=25 direct=1176 cases=1176 closed=1176 OK
+s=26 direct=1251 cases=1251 closed=1251 OK
+s=27 direct=1378 cases=1378 closed=1378 OK
+s=28 direct=1459 cases=1459 closed=1459 OK
+s=29 direct=1596 cases=1596 closed=1596 OK
+s=30 direct=1683 cases=1683 closed=1683 OK
+s=31 direct=1830 cases=1830 closed=1830 OK
+s=32 direct=1923 cases=1923 closed=1923 OK
+s=33 direct=2080 cases=2080 closed=2080 OK
+s=34 direct=2179 cases=2179 closed=2179 OK
+s=35 direct=2346 cases=2346 closed=2346 OK
+s=36 direct=2451 cases=2451 closed=2451 OK
+s=37 direct=2628 cases=2628 closed=2628 OK
+s=38 direct=2739 cases=2739 closed=2739 OK
+s=39 direct=2926 cases=2926 closed=2926 OK
+s=40 direct=3043 cases=3043 closed=3043 OK
+# case decomposition s=2..14:
+# s=2 T1=3 T2=0 T3=0 T4=0 sum=3 closed=3
+# s=3 T1=8 T2=1 T3=1 T4=0 sum=10 closed=10
+# s=4 T1=14 T2=2 T3=2 T4=1 sum=19 closed=19
+# s=5 T1=24 T2=4 T3=4 T4=4 sum=36 closed=36
+# s=6 T1=33 T2=6 T3=6 T4=6 sum=51 closed=51
+# s=7 T1=48 T2=9 T3=9 T4=12 sum=78 closed=78
+# s=8 T1=60 T2=12 T3=12 T4=15 sum=99 closed=99
+# s=9 T1=80 T2=16 T3=16 T4=24 sum=136 closed=136
+# s=10 T1=95 T2=20 T3=20 T4=28 sum=163 closed=163
+# s=11 T1=120 T2=25 T3=25 T4=40 sum=210 closed=210
+# s=12 T1=138 T2=30 T3=30 T4=45 sum=243 closed=243
+# s=13 T1=168 T2=36 T3=36 T4=60 sum=300 closed=300
+# s=14 T1=189 T2=42 T3=42 T4=66 sum=339 closed=339
+QP233 VERIFY ALL PASS (direct = cases = closed = 3x pub, s=2..40)

@@ -1,0 +1,8 @@
+run1 == run2 == published, byte-identical artifact morse-complex.json
+(sha256 d2dc4909fd45c93e83d8fd4183ba160629323c34ee704fcdb71cfadfa62058ac,
+equal to the round-66 README pin). run.py --write exit 0 both runs; all
+run.py gates passed (gates raise on failure). test_compression: Ran 35
+tests, OK, exit 0, both invocations. run1.log/run2.log differ only in
+host timing lines (boundary sweep / done in seconds); every substantive
+line (sha256 line, all eight table rows) is identical. run*.err contain
+only shell `time` output; Python stderr was empty both runs.

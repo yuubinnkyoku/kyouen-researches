@@ -1,0 +1,22 @@
+{
+ "mode": "byte-identical re-run of completed chunks (single host, same engine)",
+ "checks": [
+  {
+   "chunk": "perm1_[0,200000)",
+   "original": "output/m19s14/p1_0_200000.jsonl",
+   "rerun": "output/determinism/p1_0_200000.jsonl",
+   "md5_original": "0c5a7d52db67ff50875311cd5c20876c",
+   "md5_rerun": "0c5a7d52db67ff50875311cd5c20876c",
+   "byte_identical": true
+  },
+  {
+   "chunk": "perm5_[0,100000)",
+   "original": "output/m19s14/p5_0_100000.jsonl",
+   "rerun": "output/determinism/p5_0_100000.jsonl",
+   "md5_original": "d310fb0df8da56941641be06147ad1d9",
+   "md5_rerun": "d310fb0df8da56941641be06147ad1d9",
+   "byte_identical": true
+  }
+ ],
+ "all_identical": true
+}

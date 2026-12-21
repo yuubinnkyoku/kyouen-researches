@@ -1,0 +1,98 @@
+=== n11 122nd host audit log (audit-only) ===
+Date: 2026-12-05. Host: 122nd long-term-lane execution, single kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only.
+
+--- Section A: scope and method ---
+Closeout chain audit of the 25-commit window (414f8f24, adf63123]
+containing the single kit commit c2c3e5a9 (the 121st-host kit);
+the other 24 commits are non-n11 parallel-lane work (q5/mu/m19,
+a coplanar 3d box experiment, the K1685 spectrum item, and the
+K1686/K1687 renumbering). All 131 pins were fetched byte-exact
+via get_file_contents and pinned by git blob sha1 before any
+check ran. All data is embedded in the kit script; no network is
+used at run time.
+
+--- Section B: mirror reconstruction provenance ---
+The 131-file mirror of the 121st kit's re-execution closure (the
+dependency closure of the 29 cascade scripts down to the
+110th-host chains, plus the 121st kit's five published files)
+was rebuilt byte-exact from the connector on this host. The first
+reconstruction attempt was incomplete: three closure files were
+missing and the 121st script's verification run returned
+FAILURES: 3. The closure was extended until the prereg BLOBS .py
+closure was complete; the rerun returned FAILURES: 0 and all 131
+pins verified git-blob-sha1-exact before this kit was generated.
+All 131 pins are published in the kit script, so any future host
+can rebuild the exact mirror from the pin list alone.
+
+--- Section C: 121st kit re-execution on this host ---
+The 121st kit script was run twice from the repo root on this
+host: both runs exit 0 with FAILURES: 0 and are byte-identical
+to the 121st kit's published output (md5
+5ae02715081b8d3ec4a4ffcacebe5259, 56 lines), at ~107.7 s and
+~108.4 s. Together with the 121st host's original two runs this
+gives four byte-identical executions across two hosts.
+
+--- Section D: pagination truncation detection (instrument) ---
+The 31-file commit 1f74cbe6b7 spans collection pages [30, 1]:
+the connector's first collection page caps at 30 file entries,
+which left the addsSum 154 short of the commit's stats.additions.
+The deficit exposed the truncation; page 2 was fetched and holds
+the K1685 item (additions=154), closing the gap. Recorded as a
+concrete demonstration of the pagination-aware collection this
+and prior window kits use.
+
+--- Section E: absent stats.additions observation (instrument) ---
+Four commits (6f19e76e, b36c50e41, 7d375a2c, 13f27ca61) return an
+absent stats.additions with every per-file additions entry null.
+All four are byte-exact re-pushes of already-published bytes.
+They are recorded as 0-normalized with full disclosure (23
+raw-null file entries disclosed window-wide) instead of being
+silently counted as exact.
+
+--- Section F: 122nd kit runs ---
+The 122nd kit script was run twice from the repo root on this
+host: both runs exit 0 with FAILURES: 0 and are byte-identical
+(md5 3a5a10932d5aa816f4837592a5de84af, 58 lines), at ~107.7 s
+and ~107.5 s. The embedded 121st re-execution is single by
+design (the sandbox 300 s bash cap makes an embedded x2 the reset
+failure mode documented by the 118th/120th/121st hosts); the x2
+determinism evidence is Section C plus the 121st host's original
+two runs.
+
+--- Section G: push-time HEAD check ---
+At push time the branch HEAD had advanced from adf63123 (the
+window's upper bound) to 50ffc1d8 (2026-12-05T04:50:00Z): six
+post-window commits from the parallel lanes (the 121st host kits
+2-4, fourth-host verifications of the 120th kits 1-3, plus
+coplanar/q9/K1687 non-n11 work). Machine-checked before push:
+none of the 40 paths touched by those commits intersects the
+131-pin set, the 122nd-host namespace is untouched, and no commit
+duplicates this window's closeout audit. The window (414f8f24,
+adf63123] is a fixed historical interval, so the kit's embedded
+data remains valid; the push lands on top of the new HEAD.
+
+--- Provenance ---
+Window stats: 25 commits / 174 paths; addsSum == stats.additions
+21/25 exact plus 4 absent-all-null (0-normalized, disclosed);
+24 non-kit commits touch 169 paths, 0 of which contains 'n11';
+the one kit commit c2c3e5a9 touches exactly its own namespace (4
+files) plus its own session log; 25/25 timestamps strictly
+increasing (21e0be34 2026-12-05T02:31:44Z -> adf63123
+04:25:08Z), no exception this window.
+
+FAILURES: 0 across all layers. Two consecutive runs
+byte-identical (deterministic; ~108 s per run; all data embedded,
+no network at run time).
+
+Script: session-closeout-chain-audit-one-hundred-twenty-second-host.py / md5 6ff6ebf7506522e09093cab23d1aad4a / Output: second-host-verification.txt (58 lines) / md5 3a5a10932d5aa816f4837592a5de84af
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits session-chain
+integrity only; no measurement was made.

@@ -1,0 +1,246 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "bad_counts": {
+    "q128": 0,
+    "q16": 0,
+    "q32": 0,
+    "q64": 0,
+    "q8": 0
+   },
+   "name": "S1_conic_sections",
+   "status": "PASS"
+  },
+  {
+   "grid": {
+    "q128": {
+     "d16": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 0
+     },
+     "d2": {
+      "good": true,
+      "kAll": 0,
+      "kI": 1,
+      "kN": 0
+     },
+     "d32": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 0
+     },
+     "d4": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 0
+     },
+     "d64": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 1
+     },
+     "d8": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 0
+     }
+    },
+    "q16": {
+     "d2": {
+      "good": true,
+      "kAll": 0,
+      "kI": 1,
+      "kN": 0
+     },
+     "d8": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 1
+     }
+    },
+    "q32": {
+     "d16": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 1
+     },
+     "d2": {
+      "good": true,
+      "kAll": 0,
+      "kI": 1,
+      "kN": 0
+     },
+     "d4": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 0
+     },
+     "d8": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 0
+     }
+    },
+    "q64": {
+     "d2": {
+      "good": true,
+      "kAll": 0,
+      "kI": 1,
+      "kN": 0
+     },
+     "d32": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 1
+     },
+     "d8": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 0
+     }
+    },
+    "q8": {
+     "d2": {
+      "good": true,
+      "kAll": 0,
+      "kI": 1,
+      "kN": 0
+     },
+     "d4": {
+      "good": true,
+      "kAll": 0,
+      "kI": 0,
+      "kN": 1
+     }
+    }
+   },
+   "name": "S2_big_sections",
+   "status": "PASS"
+  },
+  {
+   "INF_count": 1,
+   "N_count": 1,
+   "det6_nonzero": true,
+   "distinct": true,
+   "name": "N0_q4_edge",
+   "status": "PASS"
+  },
+  {
+   "bad": 0,
+   "collapsed": 84,
+   "expected_collapsed": 84,
+   "hexagons": 210,
+   "name": "N1_q8_d4_exhaustive",
+   "status": "PASS",
+   "types": {
+    "('INF', 'W', 'W', 'W', 'W', 'W')": 126
+   },
+   "with_INF": 126
+  },
+  {
+   "bad": 0,
+   "collapsed": 12376,
+   "expected_collapsed": 12376,
+   "hexagons": 18564,
+   "name": "N2_q16_d8_exhaustive",
+   "status": "PASS",
+   "with_INF": 6188
+  },
+  {
+   "name": "N3_mirror_d2",
+   "q16": {
+    "bad": 0,
+    "collapsed": 12376,
+    "expected": 12376,
+    "hexagons": 18564,
+    "with_N": 6188
+   },
+   "q8": {
+    "bad": 0,
+    "collapsed": 84,
+    "expected": 84,
+    "hexagons": 210,
+    "with_N": 126
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "N4_samples",
+   "q128_d2": {
+    "bad": 0,
+    "collapsed_expected_INFfree": 75,
+    "samples": 150,
+    "with_extra": 75
+   },
+   "q128_d64": {
+    "bad": 0,
+    "collapsed_expected_INFfree": 75,
+    "samples": 150,
+    "with_extra": 75
+   },
+   "q32_d16": {
+    "bad": 0,
+    "collapsed_expected_INFfree": 600,
+    "samples": 1200,
+    "with_extra": 600
+   },
+   "q32_d2": {
+    "bad": 0,
+    "collapsed_expected_INFfree": 600,
+    "samples": 1200,
+    "with_extra": 600
+   },
+   "q64_d2": {
+    "bad": 0,
+    "collapsed_expected_INFfree": 200,
+    "samples": 400,
+    "with_extra": 200
+   },
+   "q64_d32": {
+    "bad": 0,
+    "collapsed_expected_INFfree": 200,
+    "samples": 400,
+    "with_extra": 200
+   },
+   "status": "PASS"
+  },
+  {
+   "name": "N5_section_5subsets_collapse",
+   "q16_d2": {
+    "bad": 0,
+    "subsets": 6188
+   },
+   "q16_d8": {
+    "bad": 0,
+    "subsets": 6188
+   },
+   "q4_d2": {
+    "bad": 0,
+    "subsets": 1
+   },
+   "q8_d2": {
+    "bad": 0,
+    "subsets": 126
+   },
+   "q8_d4": {
+    "bad": 0,
+    "subsets": 126
+   },
+   "status": "PASS"
+  }
+ ],
+ "kit": "K1468-probe"
+}

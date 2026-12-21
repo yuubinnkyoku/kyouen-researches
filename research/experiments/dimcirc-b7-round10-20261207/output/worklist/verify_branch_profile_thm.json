@@ -1,0 +1,13 @@
+{
+ "tool": "verify_branch_profile_thm.py",
+ "theorem_A": "branch cap T=2b+2m-3: unique profile (0,2m-3,2b-2m+3,0) for 2<=m<=b+1, none for m>=b+2",
+ "theorem_B": "branch cap-1 T=2b+2m-4: 3 profiles Q1/Q2/Q3 for 3<=m<=b+1, {Q1,Q2} at m=2, {Q2,Q3}=K1869 gen+full-cover at m=b+2, none for m>=b+3",
+ "range_checked": "b=1..15, m=2..b+6 (both T values per cell)",
+ "cells_checked": 390,
+ "mismatches": [],
+ "all_match": true,
+ "gluing_m_equals_b_plus_2": true,
+ "gluing_cells": 15,
+ "k1849_L1_profile_consistency": true,
+ "verdict": "PASS"
+}

@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "script": "census_q8.py",
+  "stage": "m9",
+  "started": "2026-12-05T21:31:04Z",
+  "finished": "2026-12-05T21:31:16Z",
+  "totalMs": 12344
+ },
+ "boards": {
+  "m=9": {
+   "catalogCircles": 6,
+   "levels": {
+    "28": 745056,
+    "27": 38476,
+    "26": 1720
+   },
+   "byProfile": {
+    "|E|=8": {
+     "2,2,2,2": 745056
+    }
+   },
+   "wallWitnessStreamMd5": "7a59751736aed504aefde2afc0f48a5c",
+   "wallWitnessCount": 745056,
+   "msWall": 4397,
+   "serviceFirst": {
+    "e9_total": 38476,
+    "e10_profile_4222_total": 1700,
+    "e10_profile_3322_total": 20,
+    "msE9": 2380,
+    "msE10": 5566
+   }
+  }
+ },
+ "expectedChecks": [
+  {
+   "board": "m=9",
+   "sigma": "26",
+   "expected": 1720,
+   "got": 1720,
+   "match": true
+  },
+  {
+   "board": "m=9",
+   "sigma": "27",
+   "expected": 38476,
+   "got": 38476,
+   "match": true
+  },
+  {
+   "board": "m=9",
+   "sigma": "28",
+   "expected": 745056,
+   "got": 745056,
+   "match": true
+  }
+ ]
+}

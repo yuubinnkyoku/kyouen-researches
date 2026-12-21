@@ -1,0 +1,50 @@
+doily    M     G       live=[1, 0, 0, 0, 0] inv=[[], [], [], [], []] stored=[[], [], [], [], []] match=True
+doily    M     Sylow2  live=[4, 4, 1, 0, 0] inv=[[2, 4], [], [], [], []] stored=[[2, 4], [], [], [], []] match=True
+doily    M     Sylow3  live=[3, 8, 8, 6, 2] inv=[[3], [], [], [], []] stored=[[3], [], [], [], []] match=True
+doily    M     Sylow5  live=[3, 12, 12, 6, 2] inv=[[], [5], [], [], []] stored=[[], [5], [], [], []] match=True
+-- doily/M done 0.1s
+doily    delta G       live=[1, 0, 0, 0, 0] inv=[[], [], [], [], []] stored=[[], [], [], [], []] match=True
+doily    delta Sylow2  live=[4, 4, 1, 0, 0] inv=[[2, 4], [], [], [], []] stored=[[2, 4], [], [], [], []] match=True
+doily    delta Sylow3  live=[3, 8, 12, 6, 2] inv=[[3], [], [], [], []] stored=[[3], [], [], [], []] match=True
+doily    delta Sylow5  live=[3, 12, 16, 6, 2] inv=[[], [5], [], [], []] stored=[[], [5], [], [], []] match=True
+-- doily/delta done 0.1s
+W(3,3)   M     G       live=[1, 0, 2, 1, 2, 1, 1] inv=[[], [], [], [], [], [], []] stored=[[], [], [], [], [], [], []] match=True
+W(3,3)   M     Sylow2  SKIPPED max rank 216
+W(3,3)   M     Sylow3  SKIPPED max rank 192
+W(3,3)   M     Sylow5  SKIPPED max rank 2768
+-- W(3,3)/M done 17.0s
+W(3,3)   delta G       live=[1, 0, 2, 2, 2, 1, 1] inv=[[], [], [3], [], [], [], []] stored=[[], [], [3], [], [], [], []] match=True
+W(3,3)   delta Sylow2  SKIPPED max rank 216
+W(3,3)   delta Sylow3  SKIPPED max rank 192
+W(3,3)   delta Sylow5  SKIPPED max rank 2768
+-- W(3,3)/delta done 16.9s
+GQ(2,4)  M     G       live=[1, 0, 0, 0, 0, 0] inv=[[], [], [], [], [], []] stored=[[], [], [], [], [], []] match=True
+GQ(2,4)  M     Sylow2  live=[4, 4, 1, 1, 2, 1] inv=[[2, 8], [], [], [], [], []] stored=[[2, 8], [], [], [], [], []] match=True
+GQ(2,4)  M     Sylow3  live=[1, 4, 12, 16, 8, 4] inv=[[], [], [3], [], [], []] stored=[[], [], [3], [], [], []] match=True
+GQ(2,4)  M     Sylow5  SKIPPED max rank 216
+-- GQ(2,4)/M done 14.5s
+GQ(2,4)  delta G       live=[1, 0, 0, 0, 0, 0] inv=[[], [], [], [], [], []] stored=[[], [], [], [], [], []] match=True
+GQ(2,4)  delta Sylow2  live=[4, 4, 1, 1, 2, 1] inv=[[2, 8], [], [], [], [], []] stored=[[2, 8], [], [], [], [], []] match=True
+GQ(2,4)  delta Sylow3  live=[1, 4, 12, 16, 12, 4] inv=[[], [], [3], [], [], []] stored=[[], [], [3], [], [], []] match=True
+GQ(2,4)  delta Sylow5  SKIPPED max rank 216
+-- GQ(2,4)/delta done 14.8s
+H(3,4)   M     G       live=[1, 0, 0, 0, 2, 2, 0, 0, 0] inv=[[], [], [], [], [6], [], [], [], []] stored=[[], [], [], [], [6], [], [], [], []] match=True
+H(3,4)   M     Sylow2  SKIPPED max rank 192
+H(3,4)   M     Sylow3  SKIPPED max rank 312
+H(3,4)   M     Sylow5  SKIPPED max rank 4464
+-- H(3,4)/M done 45.0s
+H(3,4)   delta G       live=[1, 0, 0, 0, 3, 3, 0, 0, 0] inv=[[], [], [], [], [30], [], [], [], []] stored=[[], [], [], [], [30], [], [], [], []] match=True
+H(3,4)   delta Sylow2  SKIPPED max rank 282
+H(3,4)   delta Sylow3  SKIPPED max rank 462
+H(3,4)   delta Sylow5  SKIPPED max rank 6844
+-- H(3,4)/delta done 56.9s
+{
+ "rows": 32,
+ "skipped": 14,
+ "errors": 0,
+ "reference_disagreements": 0,
+ "d2_failures": 0,
+ "matches_stored": 18,
+ "mismatches": []
+}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w3q-invariant-complex-20261216\output\invariant.json in 256.4s

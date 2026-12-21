@@ -1,0 +1,46 @@
+patterns: 41
+schemas extracted: 41
+forms: 39, crossings: 235, M_forms=38
+pass1 @m_big=38: stay=220 exit=189 invalid=127 fails=0 maxbound=21
+pass2 @m_big=38: identical outcomes OK
+chains: 41/41 verified symbolically (fail=0)
+concrete BFS==S for m in [22,40] + {10^5}: PASS
+distinct affine values: 34
+mu-order stability threshold: m >= 45 (binding: ((12, 6), (14, -84)))
+mu2..mu35 closed form (m >= 45):
+  mu2 = 2m+0
+  mu3 = 4m-4
+  mu4 = 4m+0
+  mu5 = 6m-12
+  mu6 = 6m-6
+  mu7 = 6m+0
+  mu8 = 8m-24
+  mu9 = 8m-16
+  mu10 = 8m-12
+  mu11 = 8m-8
+  mu12 = 8m+0
+  mu13 = 8m+2
+  mu14 = 10m-40
+  mu15 = 10m-30
+  mu16 = 10m-24
+  mu17 = 10m-20
+  mu18 = 10m-16
+  mu19 = 10m-10
+  mu20 = 10m+0
+  mu21 = 10m+4
+  mu22 = 12m-60
+  mu23 = 12m-48
+  mu24 = 12m-40
+  mu25 = 12m-36
+  mu26 = 12m-30
+  mu27 = 12m-24
+  mu28 = 12m-20
+  mu29 = 12m-12
+  mu30 = 12m-6
+  mu31 = 12m-4
+  mu32 = 12m+0
+  mu33 = 12m+6
+  mu34 = 14m-84
+  mu35 = 14m-70
+THEOREM Q: M_final=38, membership>=38, order>=45, concrete range [22,40] PASS=True, chains=41/41, closure stay/exit/invalid=220/189/127
+ALL THEOREM Q CHECKS DONE

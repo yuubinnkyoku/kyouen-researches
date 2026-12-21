@@ -1,0 +1,58 @@
+Source-set exhaustiveness audit for the 1200z public verdict ledger refresh
+(1200z long-lane session addendum; method independent of the refresh script)
+
+Method: GitHub code search for the results-gate header line
+("row,key,legal,cap,verdict") with extension:csv over the whole repo
+(77 hits), cross-checked against the 67 sources consumed by the
+1200z refresh (source-inventory.csv).
+
+A. results-gate CSVs found: 68
+   - 67 consumed by the refresh (inventory-complete).
+   - 1 not consumed:
+     n11-185th-lane-midflight-audit2-0735z-20261216/output/
+     results-gate-14102-dryrun.csv
+     Audit: 43 rows, all present in the consumed
+     n11-185th-lane-harvest-0910z-20261216/output/results-gate-14102.csv
+     (56 rows), 0 differing shared rows, 0 dry-only rows.
+     Conclusion: strict-subset copy, adds no information; the
+     exclusion inherited from the 0520z/0700z inventories is valid.
+
+B. non-gate CSVs carrying the same header: 9 (all fetched and
+   row-compared against the published 1200z ledger)
+   - results-216th-published.csv (55 rows), results-class13758-
+     rows545-597.csv (53), results-class14103-rows598-650.csv (53,
+     two copies), results-rederivation-11779.csv (59): all rows in
+     the ledger, 0 value differences.
+   - results-class16513-rows651-703.csv and third-pins-131st-
+     premeasure.csv (53 rows each, same content): all rows in the
+     ledger; rows 660/695 show verdict=0 at cap 30M vs ledger
+     verdict=1. Not a conflict: these are third-impl premeasure
+     results (pair=indet30m, nodes=30000001 = budget exhaustion)
+     superseded by the lane-completion primary WIN at 30M
+     (results-gate-16513.csv) and by the thirdimpl-60m resolution.
+   - results-hardrows-660-695.csv (2 rows, 133rd-host thirdimpl 60M
+     battery): rows 660/695 third-impl WIN at cap 60M
+     (nodes 32196566 / 33618952, pair=identical), consistent with
+     the ledger verdicts.
+
+   Observation (small unconsumed-third gap): the 133rd-host
+   thirdimpl-60m WIN evidence for rows 660/695 is published on
+   public main but is NOT reflected in the ledger's third columns
+   (the ledger has third_verdict empty, two_impl=0 for both rows).
+   Consuming it would set third_verdict=1, third_cap=60000000,
+   third_pair=identical and two_impl=1 for rows 660/695
+   (two_impl 2,413 -> 2,415). No verdict value, class status, or
+   conflict status changes (class 16513 is already win_hit).
+   Caveat for any future assembly: this file's verdict/nodes columns
+   are THIRD-IMPL results (ttHits/ttOverwrites schema), so a
+   standard-schema assembly must place them in the third_* fields
+   only, with primary fields from the existing 16513 gate source.
+
+C. Conclusion: the 67-source set of the 1200z refresh is
+   substance-complete on public main. The single unconsumed third
+   evidence pair (rows 660/695) is documented above as an assembly
+   candidate for a future session.
+
+No new measurements. Joins/comparisons only. 11x11 empty board:
+UNKNOWN. Verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication chain-owner only.

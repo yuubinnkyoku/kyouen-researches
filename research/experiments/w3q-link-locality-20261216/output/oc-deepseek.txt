@@ -1,0 +1,559 @@
+[0m
+> orchestrator · deepseek-v4.1-flash-free
+[0m⚙ [0mexecute {"code":"const q1 = await tools.websearch({query: \"clique complex of a strongly regular graph homology manifold criterion\"});\nconst q2 = await tools.websearch({query: \"homology of clique complex complement of generalized quadrangle point graph\"});\nconst q3 = await tools.websearch({query: \"independence complex of Kneser graph homology\"});\nreturn {q1, q2, q3};"} 
+> orchestrator · deepseek-v4.1-flash-free
+[0m◈ [0mWeb Search via Firecrawl "homology of clique complex complement of generalized quadrangle point graph" 
+[0m◈ [0mWeb Search via Firecrawl "independence complex of Kneser graph homology" 
+[0m◈ [0mWeb Search via Firecrawl "clique complex of a strongly regular graph homology manifold criterion" 
+> orchestrator · deepseek-v4.1-flash-free
+[0m% [0mWebFetch https://arxiv.org/abs/2610.17394 
+[0m% [0mWebFetch https://arxiv.org/abs/2606.27328 
+> orchestrator · deepseek-v4.1-flash-free
+[0m◈ [0mWeb Search via Firecrawl ""clique complex" "homology manifold" strongly regular" 
+[0m◈ [0mWeb Search via Firecrawl "flag complex vertex links homology spheres homology manifold theorem" 
+[0m◈ [0mWeb Search via Firecrawl "cap complex generalized quadrangle homology" 
+> orchestrator · deepseek-v4.1-flash-free
+[0m◈ [0mWeb Search via Firecrawl "flag homology manifold vertex links homology spheres purity" 
+[0m◈ [0mWeb Search via Firecrawl "clique complex line graph complete graph homology intersecting families" 
+[0m◈ [0mWeb Search via Firecrawl "generalized quadrangle cap complex topology homology maximum caps" 
+> orchestrator · deepseek-v4.1-flash-free
+[0m% [0mWebFetch https://arxiv.org/abs/2009.12130 
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython - <<'PY'
+import itertools, collections
+
+# doily: points = 2-subsets of [6]
+pts = [frozenset(c) for c in itertools.combinations(range(6),2)]
+idx = {p:i for i,p in enumerate(pts)}
+def collinear(p,q): return p!=q and len(p&q)==0
+# caps: all subsets pairwise intersecting
+caps=[]
+for r in range(0,7):
+    for comb in itertools.combinations(range(15),r):
+        S=[pts[i] for i in comb]
+        if all(len(S[i]&S[j])>0 for i in range(len(S)) for j in range(i+1,len(S))):
+            caps.append(frozenset(comb))
+print('num caps',len(caps))
+maxsize=max(map(len,caps))
+maxcaps=[c for c in caps if len(c)==maxsize]
+print('alpha',maxsize,'num maxcaps',len(maxcaps))
+# f-vector
+fv=[0]*(maxsize+1)
+for c in caps: fv[len(c)]+=1
+print('f-vector Delta',fv)
+# M faces: subsets of maxcaps
+M=set()
+for c in maxcaps:
+    for r in range(len(c)+1):
+        for sub in itertools.combinations(c,r): M.add(frozenset(sub))
+print('num M faces',len(M),'max dim',max(map(len,M))-1)
+# M flag? check all cliques of 1-skeleton in M
+# build graph of M edges
+verts=set()
+for c in M:
+    verts.update(c)
+adj={v:set() for v in verts}
+for e in M:
+    if len(e)==2:
+        a,b=tuple(e); adj[a].add(b); adj[b].add(a)
+# enumerate maximal cliques via brute force? use networkx
+import networkx as nx
+G=nx.Graph()
+G.add_nodes_from(verts)
+G.add_edges_from((a,b) for a in verts for b in adj[a] if a<b)
+cliques=list(nx.find_cliques(G))
+print('num max cliques of M 1-skeleton',len(cliques),'sizes',collections.Counter(map(len,cliques)))
+bad=[c for c in cliques if frozenset(c) not in M]
+print('bad cliques not in M',len(bad),'examples',bad[:5])
+# link at a point v=0: vertices noncollinear with v, graph edges intersect
+v=0
+Lverts=[i for i in range(15) if i!=v and not collinear(pts[v],pts[i])]
+print('link verts',len(Lverts),Lverts)
+# all faces of link: caps containing v, remove v
+Lfaces=set()
+for c in caps:
+    if v in c:
+        Lfaces.add(frozenset(c-{v}))
+print('link nonempty faces',len(Lfaces)-1,'f-vector', [sum(1 for f in Lfaces if len(f)==r) for r in range(0,len(Lverts)+1)])
+# homology over Z via smith normal form using sympy? use numpy rank over Q and mod p for torsion
+import numpy as np
+def boundary_matrices(faces_by_dim, n):
+    mats=[]
+    for d in range(1,len(faces_by_dim)):
+        rows=faces_by_dim[d-1]; cols=faces_by_dim[d]
+        rindex={f:i for i,f in enumerate(rows)}
+        M=np.zeros((len(rows),len(cols)),dtype=int)
+        for j,f in enumerate(cols):
+            for i in range(len(f)):
+                face=frozenset(list(f)[:i]+list(f)[i+1:])
+                M[rindex[face],j]=(-1)**i
+        mats.append(M)
+    return mats
+faces_by_dim=[]
+for r in range(len(Lverts)+1):
+    faces_by_dim.append([f for f in Lfaces if len(f)==r])
+print('faces by dim',[len(x) for x in faces_by_dim])
+mats=boundary_matrices(faces_by_dim,len(Lverts))
+for d,M in enumerate(mats):
+    print('d',d,'shape',M.shape,'rankQ',np.linalg.matrix_rank(M) if M.size else 0)
+# Betti over Q
+ranks=[0]+[np.linalg.matrix_rank(M) if M.size else 0 for M in mats]+[0]
+betti=[]
+for d in range(len(faces_by_dim)):
+    n_d=len(faces_by_dim[d])
+    b=n_d-ranks[d]-ranks[d+1]
+    betti.append(b)
+print('betti Q',betti)
+# mod p ranks for torsion
+for p in [2,3,5,7,11,13]:
+    def rank_mod(M,p):
+        if M.size==0: return 0
+        A=M.copy()%p
+        m,n=A.shape; r=0
+        for c in range(n):
+            piv=None
+            for i in range(r,m):
+                if A[i,c]%p: piv=i; break
+            if piv is None: continue
+            A[[r,piv]]=A[[piv,r]]
+            inv=pow(int(A[r,c]),-1,p)
+            A[r]=(A[r]*inv)%p
+            for i in range(m):
+                if i!=r and A[i,c]%p:
+                    A[i]=(A[i]-A[i,c]*A[r])%p
+            r+=1
+            if r==m: break
+        return r
+    rk=[0]+[rank_mod(M,p) for M in mats]+[0]
+    bt=[]
+    for d in range(len(faces_by_dim)):
+        bt.append(len(faces_by_dim[d])-rk[d]-rk[d+1])
+    print('mod',p,'betti',bt)
+PY
+[31;1mParserError: [0m
+[31;1m[36;1mLine |[0m
+[31;1m[36;1m[36;1m   1 | [0m python - <[36;1m<[0m'PY'[0m
+[31;1m[36;1m[36;1m[0m[36;1m[0m[36;1m     | [31;1m           ~[0m
+[31;1m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m     | [31;1mリダイレクト演算子の後にファイル指定がありません。[0m
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/doily.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/doily.py
+> orchestrator · deepseek-v4.1-flash-free
+[0m→ [0mRead C:/Users/yuubi/AppData/Local/Temp/opencode/doily.py [90m[offset=70][0m
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\doily.py
+num caps 192
+alpha 5 num maxcaps 6
+f-vector Delta [1, 15, 60, 80, 30, 6]
+num M faces 172 max dim 4
+num max cliques of M 1-skeleton 26 sizes Counter({3: 20, 5: 6})
+bad cliques not in M 20 examples [[0, 8, 4], [0, 1, 5], [0, 6, 2], [0, 7, 3], [9, 1, 2]]
+link verts 8 [1, 2, 3, 4, 5, 6, 7, 8]
+link nonempty faces 34 f-vector [1, 8, 16, 8, 2, 0, 0, 0, 0]
+faces by dim [1, 8, 16, 8, 2, 0, 0, 0, 0]
+d 0 shape (1, 8) rankQ 1
+d 1 shape (8, 16) rankQ 7
+d 2 shape (16, 8) rankQ 6
+d 3 shape (8, 2) rankQ 2
+d 4 shape (2, 0) rankQ 0
+d 5 shape (0, 0) rankQ 0
+d 6 shape (0, 0) rankQ 0
+d 7 shape (0, 0) rankQ 0
+betti Q [np.int64(0), np.int64(0), np.int64(3), np.int64(0), np.int64(0), 0, 0, 0, 0]
+mod 2 betti [0, 0, 3, 0, 0, 0, 0, 0, 0]
+mod 3 betti [0, 0, 3, 0, 0, 0, 0, 0, 0]
+mod 5 betti [0, 0, 3, 0, 0, 0, 0, 0, 0]
+mod 7 betti [0, 0, 3, 0, 0, 0, 0, 0, 0]
+mod 11 betti [0, 0, 3, 0, 0, 0, 0, 0, 0]
+mod 13 betti [0, 0, 3, 0, 0, 0, 0, 0, 0]
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/manifold.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/manifold.py
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/manifold.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/manifold.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/manifold.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/manifold.py
+@@ -93,6 +93,5 @@
+ for sz in [1,2,3,4,5]:
+     ex=[c for c in nonman_in_M if len(c)==sz]
+     if ex:
+         c=ex[0]; b,t,nf,fv=homotopy_link(c)
+-        print('example nonman in M size',sz,'face',sorted(c),'link betti',b,'mod',t,'faces',nf,'fv',fv)
+-PY
+\ No newline at end of file
++        print('example nonman in M size',sz,'face',sorted(c),'link betti',b,'mod',t,'faces',nf,'fv',fv)
+\ No newline at end of file
+
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\manifold.py
+num manifold faces 26 by size Counter({3: 20, 5: 6})
+M faces 172 M faces not manifold 166 by size Counter({2: 60, 3: 60, 4: 30, 1: 15, 0: 1})
+manifold faces not in M [frozenset({0, 1, 5}), frozenset({0, 2, 6}), frozenset({0, 3, 7}), frozenset({0, 8, 4}), frozenset({1, 2, 9})] count 20
+manifold by size Counter({3: 20, 5: 6})
+example nonman in M size 1 face [0] link betti [np.int64(-1), np.int64(0), np.int64(3), np.int64(0), np.int64(0)] mod [[-1, 0, 3, 0, 0], [-1, 0, 3, 0, 0], [-1, 0, 3, 0, 0], [-1, 0, 3, 0, 0]] faces 34 fv [1, 8, 16, 8, 2]
+example nonman in M size 2 face [0, 1] link betti [np.int64(-1), np.int64(1), np.int64(0), np.int64(0)] mod [[-1, 1, 0, 0], [-1, 1, 0, 0], [-1, 1, 0, 0], [-1, 1, 0, 0]] faces 8 fv [1, 4, 3, 1]
+example nonman in M size 3 face [0, 1, 2] link betti [np.int64(-1), np.int64(0), np.int64(0)] mod [[-1, 0, 0], [-1, 0, 0], [-1, 0, 0], [-1, 0, 0]] faces 3 fv [1, 2, 1]
+example nonman in M size 4 face [0, 1, 2, 3] link betti [np.int64(-1), np.int64(0)] mod [[-1, 0], [-1, 0], [-1, 0], [-1, 0]] faces 1 fv [1, 1]
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/inspect.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/inspect.py
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\inspect.py
+maxcaps
+[0, 1, 2, 3, 4] [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5]]
+[0, 5, 6, 7, 8] [[0, 1], [1, 2], [1, 3], [1, 4], [1, 5]]
+[1, 5, 9, 10, 11] [[0, 2], [1, 2], [2, 3], [2, 4], [2, 5]]
+[2, 6, 9, 12, 13] [[0, 3], [1, 3], [2, 3], [3, 4], [3, 5]]
+[3, 7, 10, 12, 14] [[0, 4], [1, 4], [2, 4], [3, 4], [4, 5]]
+[4, 8, 11, 13, 14] [[0, 5], [1, 5], [2, 5], [3, 5], [4, 5]]
+face [0, 1, 5] [[0, 1], [0, 2], [1, 2]] in M False
+maxcaps containing face []
+link faces [[]]
+face [0, 2, 6] [[0, 1], [0, 3], [1, 3]] in M False
+maxcaps containing face []
+link faces [[]]
+face [0, 4, 8] [[0, 1], [0, 5], [1, 5]] in M False
+maxcaps containing face []
+link faces [[]]
+Traceback (most recent call last):
+  File "C:\Users\yuubi\AppData\Local\Temp\opencode\inspect.py", line 1, in <module>
+    import itertools, collections, numpy as np
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\overrides.py", line 4, in <module>
+    import inspect
+  File "C:\Users\yuubi\AppData\Local\Temp\opencode\inspect.py", line 25, in <module>
+    PY
+NameError: name 'PY' is not defined
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/manifold2.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/manifold2.py
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/manifold2.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/manifold2.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/manifold2.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/manifold2.py
+@@ -88,6 +88,5 @@
+         print('example nonman in M size',sz,'face',sorted(c),'link betti',b,'mod',t,'faces',nf,'fv',fv)
+     ex2=[c for c in caps if len(c)==sz and is_sphere(c,len(c))]
+     if ex2:
+         c=ex2[0]; b,t,nf,fv=link_homology(c)
+-        print('example sphere link size',sz,'face',sorted(c),'link betti',b,'mod',t,'faces',nf,'fv',fv)
+-PY
+\ No newline at end of file
++        print('example sphere link size',sz,'face',sorted(c),'link betti',b,'mod',t,'faces',nf,'fv',fv)
+\ No newline at end of file
+
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\manifold2.py
+maxcaps
+[0, 1, 2, 3, 4] [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5]]
+[0, 5, 6, 7, 8] [[0, 1], [1, 2], [1, 3], [1, 4], [1, 5]]
+[1, 5, 9, 10, 11] [[0, 2], [1, 2], [2, 3], [2, 4], [2, 5]]
+[2, 6, 9, 12, 13] [[0, 3], [1, 3], [2, 3], [3, 4], [3, 5]]
+[3, 7, 10, 12, 14] [[0, 4], [1, 4], [2, 4], [3, 4], [4, 5]]
+[4, 8, 11, 13, 14] [[0, 5], [1, 5], [2, 5], [3, 5], [4, 5]]
+face [0, 1, 5] [[0, 1], [0, 2], [1, 2]] in M False
+maxcaps containing face []
+link faces [[]]
+face [0, 2, 6] [[0, 1], [0, 3], [1, 3]] in M False
+maxcaps containing face []
+link faces [[]]
+face [0, 4, 8] [[0, 1], [0, 5], [1, 5]] in M False
+maxcaps containing face []
+link faces [[]]
+Traceback (most recent call last):
+  File "C:\Users\yuubi\AppData\Local\Temp\opencode\manifold2.py", line 1, in <module>
+    import itertools, collections, numpy as np
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\numpy\_core\overrides.py", line 4, in <module>
+    import inspect
+  File "C:\Users\yuubi\AppData\Local\Temp\opencode\inspect.py", line 25, in <module>
+    PY
+NameError: name 'PY' is not defined
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mRemove-Item C:\Users\yuubi\AppData\Local\Temp\opencode\inspect.py; python C:\Users\yuubi\AppData\Local\Temp\opencode\manifold2.py
+num manifold faces 6 by size Counter({5: 6})
+all manifold are maxcaps? True num maxcaps 6
+maxcaps all manifold? True
+M faces not manifold 166 by size Counter({2: 60, 3: 60, 4: 30, 1: 15, 0: 1})
+manifold not in M []
+example nonman in M size 1 face [10] link betti [np.int64(-1), np.int64(0), np.int64(2), np.int64(-1), np.int64(0)] mod [[-1, 0, 3, 0, 0], [-1, 0, 2, -1, 0], [-1, 0, 2, -1, 0], [-1, 0, 2, -1, 0]] faces 34 fv [1, 8, 16, 8, 2]
+example nonman in M size 2 face [2, 3] link betti [np.int64(-1), np.int64(1), np.int64(0), np.int64(0)] mod [[-1, 1, 0, 0], [-1, 1, 0, 0], [-1, 1, 0, 0], [-1, 1, 0, 0]] faces 8 fv [1, 4, 3, 1]
+example nonman in M size 3 face [5, 9, 11] link betti [np.int64(-1), np.int64(0), np.int64(0)] mod [[-1, 0, 0], [-1, 0, 0], [-1, 0, 0], [-1, 0, 0]] faces 3 fv [1, 2, 1]
+example nonman in M size 4 face [5, 6, 7, 8] link betti [np.int64(-1), np.int64(0)] mod [[-1, 0], [-1, 0], [-1, 0], [-1, 0]] faces 1 fv [1, 1]
+example sphere link size 5 face [0, 1, 2, 3, 4] link betti None mod None faces 0 fv [1]
+> orchestrator · deepseek-v4.1-flash-free
+[0m◈ [0mWeb Search via Firecrawl ""strongly regular graph" "clique complex" manifold sphere link" 
+[0m◈ [0mWeb Search via Firecrawl ""flag complex" "homology manifold" criterion links spheres theorem" 
+[0m◈ [0mWeb Search via Firecrawl ""independence complex" "generalized quadrangle"" 
+> orchestrator · deepseek-v4.1-flash-free
+[0m% [0mWebFetch https://arxiv.org/abs/2508.05871 
+> orchestrator · deepseek-v4.1-flash-free
+[0m◈ [0mWeb Search via Firecrawl ""clique complex" "homology sphere" "strongly regular"" 
+[0m◈ [0mWeb Search via Firecrawl ""locally" "homology sphere" strongly regular graph flag complex" 
+[0m◈ [0mWeb Search via Firecrawl ""strongly regular" "homology manifold" graph clique" 
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/homology_delta.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/homology_delta.py
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/homology_delta.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/homology_delta.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/homology_delta.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/homology_delta.py
+@@ -44,6 +44,5 @@
+ for p in [2,3,5,7,11,13]:
+     rk=[0]+[rank_mod(A,p) for A in mats]+[0]
+     bt=[len(by[d])-rk[d]-rk[d+1] for d in range(len(by))]
+     bt[0]-=1
+-    print('mod',p,bt)
+-PY
+\ No newline at end of file
++    print('mod',p,bt)
+\ No newline at end of file
+
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\homology_delta.py
+f-vector [1, 15, 60, 80, 30, 6]
+reduced betti Q [np.int64(-1), np.int64(0), np.int64(-3), np.int64(7), np.int64(0), np.int64(0)]
+mod 2 [-1, 0, 0, 10, 0, 0]
+mod 3 [-1, 0, -3, 7, 0, 0]
+mod 5 [-1, 0, -3, 7, 0, 0]
+mod 7 [-1, 0, -3, 7, 0, 0]
+mod 11 [-1, 0, -3, 7, 0, 0]
+mod 13 [-1, 0, -3, 7, 0, 0]
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/clean.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/clean.py
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\clean.py
+Delta f-vector [1, 15, 60, 80, 30, 6]
+Delta H [np.int64(1), np.int64(-3), np.int64(7), np.int64(0), np.int64(0)] reduced H0 0 mods {2: [1, 0, 10, 0, 0], 3: [1, -3, 7, 0, 0], 5: [1, -3, 7, 0, 0], 7: [1, -3, 7, 0, 0], 11: [1, -3, 7, 0, 0], 13: [1, -3, 7, 0, 0]}
+link nonempty faces 34 f-vector [1, 8, 16, 8, 2, 0, 0, 0, 0]
+link H [np.int64(1), np.int64(3), np.int64(0), np.int64(0)] reduced H0 0 mods {2: [1, 3, 0, 0], 3: [1, 3, 0, 0], 5: [1, 3, 0, 0], 7: [1, 3, 0, 0], 11: [1, 3, 0, 0], 13: [1, 3, 0, 0]}
+manifold faces 36 by size Counter({4: 30, 5: 6})
+all are maxcaps? False
+maxcaps all manifold? True
+M faces 172 nonmanifold 136
+Traceback (most recent call last):
+  File "C:\Users\yuubi\AppData\Local\Temp\opencode\clean.py", line 97, in <module>
+    PY
+NameError: name 'PY' is not defined
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mWrite C:/Users/yuubi/AppData/Local/Temp/opencode/clean2.py
+Created file successfully: C:/Users/yuubi/AppData/Local/Temp/opencode/clean2.py
+> orchestrator · deepseek-v4.1-flash-free
+[0m← [0mEdit C:/Users/yuubi/AppData/Local/Temp/opencode/clean2.py
+Index: C:/Users/yuubi/AppData/Local/Temp/opencode/clean2.py
+===================================================================
+--- C:/Users/yuubi/AppData/Local/Temp/opencode/clean2.py
++++ C:/Users/yuubi/AppData/Local/Temp/opencode/clean2.py
+@@ -85,6 +85,5 @@
+ M=set()
+ for c in maxcaps:
+     for r in range(len(c)+1):
+         for sub in itertools.combinations(c,r): M.add(frozenset(sub))
+-print('M faces',len(M),'nonmanifold',sum(1 for c in M if not is_sphere_link(c)))
+-PY
+\ No newline at end of file
++print('M faces',len(M),'nonmanifold',sum(1 for c in M if not is_sphere_link(c)))
+\ No newline at end of file
+
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython C:\Users\yuubi\AppData\Local\Temp\opencode\clean2.py
+Delta f-vector [1, 15, 60, 80, 30, 6]
+Delta H [np.int64(1), np.int64(0), np.int64(10), np.int64(0), np.int64(0)] reduced H0 0 mods {2: [1, 0, 10, 0, 0], 3: [1, 0, 10, 0, 0], 5: [1, 0, 10, 0, 0], 7: [1, 0, 10, 0, 0], 11: [1, 0, 10, 0, 0], 13: [1, 0, 10, 0, 0]}
+link nonempty faces 34 f-vector [1, 8, 16, 8, 2, 0, 0, 0, 0]
+link H [np.int64(1), np.int64(3), np.int64(0), np.int64(0)] reduced H0 0 mods {2: [1, 3, 0, 0], 3: [1, 3, 0, 0], 5: [1, 3, 0, 0], 7: [1, 3, 0, 0], 11: [1, 3, 0, 0], 13: [1, 3, 0, 0]}
+manifold faces 36 by size Counter({4: 30, 5: 6})
+all are maxcaps? False
+maxcaps all manifold? True
+M faces 172 nonmanifold 136
+> orchestrator · deepseek-v4.1-flash-free
+[0m◈ [0mWeb Search via Firecrawl ""cap complex" generalized quadrangle simplicial" 
+[0m◈ [0mWeb Search via Firecrawl "homology of independence complex of strongly regular graph" 
+[0m◈ [0mWeb Search via Firecrawl ""independence complex" "point graph" generalized quadrangle caps" 
+> orchestrator · deepseek-v4.1-flash-free
+[0m$ [0mpython -c "import itertools; pts=[(i,j) for i in range(3) for j in range(3)]; coll=lambda a,b: a!=b and (a[0]==b[0] or a[1]==b[1]); caps=[frozenset(c) for r in range(10) for c in itertools.combinations(range(9),r) if all(not coll(pts[i],pts[j]) for i in c for j in c if i<j)]; a=max(map(len,caps)); print('alpha',a,'maxcaps',sum(len(c)==a for c in caps)); print('maximal sizes',sorted(set(len(c) for c in caps if not any(c<d for d in caps))))"
+alpha 3 maxcaps 6
+maximal sizes [3]
+> orchestrator · deepseek-v4.1-flash-free
+1. **TRUE.** For every GQ, a cap is exactly a set of vertices that is pairwise non-collinear, i.e. a clique of \(G\). Hence
+\[
+\Delta=\operatorname{Cl}(G)
+\]
+by definition, and a clique complex is tautologically determined by its 1-skeleton. No GQ-specific hypothesis is needed. The only caveat is that collinearity must be irreflexive; if you declare a point collinear with itself, singletons cease to be caps.
+
+2. **(a) TRUE, with the precise vertex set.** For a face \(\sigma\),
+\[
+lk_\Delta(\sigma)=\operatorname{Cl}\!\left(G\big[V(G)\setminus(\sigma\cup N_G(\sigma))\big]\right),
+\]
+where \(N_G(\sigma)\) is the set of vertices adjacent to at least one vertex of \(\sigma\). You must exclude \(\sigma\) itself, not just its neighbours.  
+**(b) TRUE.** In fact
+\[
+lk_{lk_X(\sigma)}(v)=lk_X(\sigma\cup\{v\})
+\]
+for any simplicial complex \(X\), provided \(v\) is a vertex of \(lk_X(\sigma)\). This is just associativity of links; flagness is not needed.
+
+3. **FALSE as stated.** The missing hypothesis is not connectivity, purity, or \(d\ge 1\); it is that vertex links must be homology **spheres**, not merely homology manifolds.
+
+Why the induction fails: if \(lk(v)\) is a homology \((d-1)\)-manifold, then for every nonempty \(\tau\subseteq lk(v)\),
+\[
+lk_{lk(v)}(\tau)
+\]
+is a homology sphere of dimension \((d-1)-|\tau|-1\). By 2(b), this proves that all links of faces of size \(\ge 2\) are spheres. But it never proves that the vertex link \(lk(v)\) itself is \(S^{d-1}\); it only knows \(lk(v)\) is a homology \((d-1)\)-manifold.
+
+Counterexample in the smallest dimension: let \(X=K_2\), the single edge. Then \(d=1\), and for each vertex \(v\),
+\[
+lk_X(v)=\{\text{point}\},
+\]
+which is a \(0\)-dimensional homology manifold. But \(X\) is not a \(1\)-manifold; it is a \(1\)-manifold with boundary. The link of an endpoint is a point, not \(S^0\).
+
+If you want \(d\ge 2\) and connected links: take the suspension of a flag triangulation of \(T^2\). This is a flag \(3\)-complex. At a suspension vertex the link is \(T^2\), a connected \(2\)-manifold but not \(S^2\); at a torus vertex the link is \(S^2\). Thus every vertex link is a homology \(2\)-manifold, but \(X\) is not a homology \(3\)-manifold at the suspension vertices.
+
+**Corrected statement.** If \(X\) is a finite flag complex of dimension \(d\) and every vertex link \(lk_X(v)\) is a \(\mathbb Z\)-homology \((d-1)\)-**sphere**, then \(X\) is a \(\mathbb Z\)-homology \(d\)-manifold. Proof: for a nonempty face \(\sigma\), choose \(v\in\sigma\); then
+\[
+lk_X(\sigma)=lk_{lk_X(v)}(\sigma\setminus\{v\}),
+\]
+and links of faces in a homology sphere are homology spheres of the expected dimension. The vertex case is the hypothesis, and the empty link case is the facet case. Purity follows automatically; it is not an extra hypothesis. For \(d=0\), use the convention that the empty complex is \(S^{-1}\); otherwise restrict to \(d\ge 1\).
+
+**Converse.** If \(X\) is a \(\mathbb Z\)-homology \(d\)-manifold, then every vertex link is a \(\mathbb Z\)-homology \((d-1)\)-sphere, hence certainly a \((d-1)\)-manifold. This holds without connectivity or purity hypotheses; those are consequences. For \(d=0\), the links are empty.
+
+So the claim is true only if your definition of “homology manifold” is an inductive one that already builds in sphere links. Under the standard local definition, it is false.
+
+4. **TRUE that \(M\) is not flag in general.** The doily is an explicit counterexample.
+
+Model the doily as \(\mathrm{GQ}(2,2)\): points are the \(2\)-subsets of \(\{1,\dots,6\}\), lines are partitions of \(\{1,\dots,6\}\) into three pairs, and two points are collinear iff their pairs are disjoint. The maximum caps are the six stars
+\[
+S_i=\big\{\{i,j\}:j\ne i\big\},\qquad |S_i|=5.
+\]
+Thus \(M\) is the union of six \(4\)-simplices. Now take
+\[
+T=\big\{\{1,2\},\{1,3\},\{2,3\}\big\}.
+\]
+This is a cap. Its three edges lie in \(S_1,S_2,S_3\) respectively, so \(T\) is a clique in the 1-skeleton of \(M\). But \(T\) is not contained in any single star \(S_i\), so \(T\notin M\). Hence \(M\) is not flag.
+
+Yes, there are boards where \(M\) is flag: whenever every maximal cap is maximum, \(M=\Delta\), which is flag. This happens for the degenerate \(\mathrm{GQ}(1,t)\) and for the \(3\times 3\) grid \(\mathrm{GQ}(2,1)\). In general,
+\[
+M\text{ is flag}\iff \text{every clique in }M^{(1)}\text{ is contained in a maximum cap}.
+\]
+The doily fails this.
+
+5. **FALSE.** Both directions fail on the doily.
+
+Let \(v\) be a point. Then \(v\) lies in maximum caps, but
+\[
+lk_\Delta(v)\simeq \bigvee^3 S^1,
+\]
+not \(S^3\), since \(d=4\). So “lies in a maximum cap” does not imply sphere link.
+
+Conversely, a \(3\)-simplex \(\sigma\subset S_i\) has \(lk_\Delta(\sigma)=S^0\), so it is a manifold face, but it is not itself a maximum cap. If “lies in” means “is a subset of”, then \(\sigma\in M\) and is manifold, but the vertex \(v\in M\) is not, so the iff still fails.
+
+**Right statement.** Let \(d=\alpha-1\) and define the manifold locus with the expected dimension:
+\[
+\operatorname{Man}_d=\left\{\sigma:\ \widetilde H_i(lk_\Delta(\sigma))\cong
+\begin{cases}\mathbb Z,&i=d-|\sigma|-1,\\0,&\text{otherwise}\end{cases}\right\}.
+\]
+Then
+\[
+\boxed{\operatorname{MaxCaps}\subseteq \operatorname{Man}_d\subseteq M.}
+\]
+The second inclusion holds because if \(lk_\Delta(\sigma)\) is a homology sphere of dimension \(d-|\sigma|-1\), it has a top-dimensional simplex \(\tau\); then \(\sigma\cup\tau\) has size \(d+1=\alpha\), so it is a maximum cap.
+
+The converse fails because a maximum cap containing \(\sigma\) supplies only one top simplex in \(lk_\Delta(\sigma)\); the link can have extra caps, extra vertices, and extra homology. In the doily, \(\operatorname{Man}_d\) consists of the \(30\) tetrahedra and the \(6\) facets, so \(|\operatorname{Man}_d|=36\), while \(|M|=172\). Moreover, \(\operatorname{Man}_d\) is not a subcomplex: the \(3\)-simplices are manifold faces but their \(2\)-faces are not. Thus it cannot equal the subcomplex \(M\).
+
+Equality \(\operatorname{Man}_d=M\) is a very strong condition: every face of every maximum cap must have sphere link. In particular, if \(\Delta\) itself is a homology manifold, then every face extends to a maximum cap, so \(M=\Delta\). A cap complex with a non-maximum maximal cap can never be a homology manifold.
+
+If you allow “homology sphere link” in an unspecified dimension, the statement is even more false: the small maximal caps are facets with empty link \(S^{-1}\), so they would count as sphere links without lying in a maximum cap.
+
+6. **Confirmed: \(\widetilde H_1\cong \mathbb Z^3\), all other reduced homology zero.** The 15-point doily is \(\mathrm{GQ}(2,2)\), not \(\mathrm{GQ}(2,4)\); \(\mathrm{GQ}(2,4)\) has 27 points. The computation below is for the 15-point object you described.
+
+Use the model above. Fix \(v=\{1,2\}\). The points collinear with \(v\) are the six pairs inside \(\{3,4,5,6\}\), so the link has the eight vertices
+\[
+A_i=\{1,i\},\qquad B_i=\{2,i\},\qquad i=3,4,5,6.
+\]
+In \(lk_\Delta(v)\), two of these are adjacent iff their pairs intersect. Thus:
+
+- the \(A_i\) form a \(K_4\);
+- the \(B_i\) form a \(K_4\);
+- \(A_iB_j\) is an edge iff \(i=j\).
+
+So \(lk_\Delta(v)\) is two \(3\)-simplices (the two \(K_4\)’s) joined by four matching edges \(A_iB_i\). There are no cross triangles: a triangle \(A_i,B_i,A_j\) with \(j\ne i\) would need the edge \(A_jB_i\), which is absent.
+
+Therefore the nonempty \(f\)-vector is
+\[
+(f_0,f_1,f_2,f_3)=(8,\;12+4,\;4+4,\;1+1)=(8,16,8,2),
+\]
+so there are \(8+16+8+2=34\) nonempty faces, or \(35\) including the empty face.
+
+Each \(K_4\) is a \(3\)-simplex, hence contractible. Contract each \(3\)-simplex to a point. The four matching edges become four parallel edges between two points. That graph has \(V=2\), \(E=4\), hence
+\[
+\widetilde H_1\cong \mathbb Z^{E-V+1}=\mathbb Z^3,
+\]
+and all other reduced homology vanishes. Equivalently, the complex is homotopy equivalent to \(\bigvee^3 S^1\). Euler characteristic:
+\[
+8-16+8-2=-2=1-3.
+\]
+There is no torsion; the Betti numbers are the same over \(\mathbb F_2,\mathbb F_3,\mathbb F_5,\mathbb F_7,\mathbb F_{11},\mathbb F_{13}\). Your program is right.
+
+7. Several things are worth using.
+
+**First, the duality.** Your \(\Delta\) is
+\[
+\Delta=\operatorname{Cl}(G)=\operatorname{Ind}(\Gamma),
+\]
+where \(\Gamma\) is the collinearity point graph. The point graph of \(\mathrm{GQ}(s,t)\) is strongly regular:
+\[
+\Gamma=\mathrm{SRG}\big((s+1)(st+1),\;s(t+1),\;s-1,\;t+1\big).
+\]
+Its complement \(G\) is therefore also strongly regular:
+\[
+G=\mathrm{SRG}\big((s+1)(st+1),\;s^2t,\;s^2t-st-s+t,\;st(s-1)\big).
+\]
+For the doily, \(\Gamma=\mathrm{KG}(6,2)\) and \(G=L(K_6)\). So \(\Delta=\operatorname{Cl}(L(K_6))=\operatorname{Ind}(\mathrm{KG}(6,2))\). The point graph’s own clique complex \(\operatorname{Cl}(\Gamma)\) is the line complex, not your \(\Delta\); its links are disjoint unions of simplices, so it is almost never a homology manifold.
+
+**Second, the manifold criterion.** For any graph \(G\),
+\[
+\operatorname{Cl}(G)\text{ is a }\mathbb Z\text{-homology }d\text{-manifold}
+\]
+iff
+
+1. \(\operatorname{Cl}(G)\) is pure \(d\), i.e. every maximal clique of \(G\) has size \(d+1\);
+2. for one vertex \(v\), the link
+   \[
+   lk(v)=\operatorname{Cl}(G[N(v)])
+   \]
+   is a \(\mathbb Z\)-homology \((d-1)\)-sphere.
+
+For a strongly regular graph, vertex-transitivity means one vertex suffices. There is no criterion purely in terms of \((v,k,\lambda,\mu)\): non-isomorphic SRGs with the same parameters can have different local graphs and different clique complexes. Necessary quick checks are: purity, the link’s reduced homology concentrated in one degree with rank \(1\), no torsion, and reduced Euler characteristic \((-1)^{d-1}\). For \(d=2\) the link must be a cycle; for \(d=3\) a flag \(2\)-sphere; etc. Flag homology manifolds are called flag homology manifolds in the literature, and their \(f\)-vectors satisfy strong restrictions (Charney–Davis, Gal-type inequalities).
+
+**Third, known homology results.** The recent paper arXiv:2606.27328 classifies the possible non-vanishing of \(H_1\) of clique complexes of strongly regular graphs; it shows \(H_1\ne0\) is confined to Petersen, Shrikhande, complete bipartite, conference graphs, lattice graphs, and Neumaier’s exceptional families. Since your \(G\) is SRG, this applies directly to \(H_1(\Delta)\). For the doily, \(G=L(K_6)\) is triangular, and indeed \(H_1(\Delta)=0\). The paper arXiv:2508.05871 computes spectra of triangle complexes for Hamming and triangular graphs, including \(T(6)=L(K_6)\). For line graphs more generally, arXiv:2009.12130 determines homotopy types for several classes.
+
+For the doily itself, a direct computation gives
+\[
+\widetilde H_2(\Delta)\cong \mathbb Z^{10},\qquad
+\widetilde H_i(\Delta)=0\quad(i\ne2),
+\]
+with no torsion. This is consistent with the \(f\)-vector
+\[
+(1,15,60,80,30,6).
+\]
+
+**Fourth, the general GQ complement.** I do not know a general closed formula for the homology of the cap complex of an arbitrary generalized quadrangle. The problem is exactly the independence complex of the point graph, and the standard tools are Barmak’s star clusters, folds and domination in independence complexes, discrete Morse matchings, and Mayer–Vietoris/spectral-sequence decompositions along maximum caps. The maximum caps give the top-dimensional simplices, but as item 5 shows, they do not determine the homology of the links; the smaller maximal caps and the residual cap complexes are where the work is. The SRG structure gives you the local graphs and the recent \(H_1\) classification, but not higher homology in general.

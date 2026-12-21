@@ -1,0 +1,304 @@
+{
+ "cert_len4": [
+  {
+   "w": 4,
+   "M": 8,
+   "unconstrained": 0,
+   "pattern_EOEO": 0,
+   "pattern_OEOE": 0,
+   "sample": []
+  },
+  {
+   "w": 4,
+   "M": 16,
+   "unconstrained": 0,
+   "pattern_EOEO": 0,
+   "pattern_OEOE": 0,
+   "sample": []
+  }
+ ],
+ "cert_len5": [
+  {
+   "w": 5,
+   "M": 8,
+   "unconstrained": 0,
+   "pattern_EOEO": 0,
+   "pattern_OEOE": 0,
+   "sample": []
+  },
+  {
+   "w": 5,
+   "M": 16,
+   "unconstrained": 0,
+   "pattern_EOEO": 0,
+   "pattern_OEOE": 0,
+   "sample": []
+  }
+ ],
+ "cert_len3_control": [
+  {
+   "w": 3,
+   "M": 8,
+   "unconstrained": 2,
+   "pattern_EOEO": 2,
+   "pattern_OEOE": 0,
+   "sample": [
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     6
+    ]
+   ]
+  }
+ ],
+ "lemma_mod4": {
+  "total": 64,
+  "alternating": 64,
+  "non_alternating": []
+ },
+ "reduction": {
+  "chord": [
+   8,
+   18,
+   24
+  ],
+  "halved": [
+   4,
+   9,
+   12
+  ],
+  "rec_c": -8,
+  "rec_d": -2,
+  "center_float": [
+   12.0,
+   33.0
+  ],
+  "center_exact": [
+   "12",
+   "33"
+  ],
+  "radius2_exact": "1105",
+  "six_points_on_exact_circle": true,
+  "all_on_naive": true,
+  "in_board": true
+ },
+ "w4_types": {
+  "n_types": 15,
+  "recurrence_ok": true,
+  "all_odd": true
+ },
+ "brute": {
+  "bound": 60,
+  "len3_found": 10,
+  "len3_sample": [
+   [
+    4,
+    9,
+    12
+   ],
+   [
+    12,
+    9,
+    4
+   ],
+   [
+    12,
+    19,
+    24
+   ],
+   [
+    12,
+    35,
+    48
+   ],
+   [
+    24,
+    19,
+    12
+   ],
+   [
+    24,
+    33,
+    40
+   ],
+   [
+    40,
+    33,
+    24
+   ],
+   [
+    40,
+    51,
+    60
+   ]
+  ],
+  "len4_found": 0
+ },
+ "two_adic": [
+  {
+   "k": 3,
+   "odd_square_iff_1mod8": true,
+   "solutions": 1
+  },
+  {
+   "k": 4,
+   "odd_square_iff_1mod8": true,
+   "solutions": 4
+  },
+  {
+   "k": 5,
+   "odd_square_iff_1mod8": true,
+   "solutions": 16
+  },
+  {
+   "k": 6,
+   "odd_square_iff_1mod8": true,
+   "solutions": 64
+  },
+  {
+   "k": 7,
+   "odd_square_iff_1mod8": true,
+   "solutions": 256
+  },
+  {
+   "k": 8,
+   "odd_square_iff_1mod8": true,
+   "solutions": 1024
+  },
+  {
+   "k": 9,
+   "odd_square_iff_1mod8": true,
+   "solutions": 4096
+  },
+  {
+   "k": 10,
+   "odd_square_iff_1mod8": true,
+   "solutions": 16384
+  },
+  {
+   "k": 11,
+   "odd_square_iff_1mod8": true,
+   "solutions": 65536
+  },
+  {
+   "k": 12,
+   "odd_square_iff_1mod8": true,
+   "solutions": 262144
+  }
+ ],
+ "primes": [
+  {
+   "p": 3,
+   "solutions": 3
+  },
+  {
+   "p": 5,
+   "solutions": 5
+  },
+  {
+   "p": 7,
+   "solutions": 1
+  },
+  {
+   "p": 11,
+   "solutions": 4
+  },
+  {
+   "p": 13,
+   "solutions": 15
+  },
+  {
+   "p": 17,
+   "solutions": 22
+  },
+  {
+   "p": 19,
+   "solutions": 12
+  },
+  {
+   "p": 23,
+   "solutions": 16
+  },
+  {
+   "p": 29,
+   "solutions": 47
+  },
+  {
+   "p": 31,
+   "solutions": 31
+  },
+  {
+   "p": 37,
+   "solutions": 65
+  },
+  {
+   "p": 41,
+   "solutions": 84
+  },
+  {
+   "p": 43,
+   "solutions": 56
+  },
+  {
+   "p": 47,
+   "solutions": 70
+  },
+  {
+   "p": 53,
+   "solutions": 119
+  },
+  {
+   "p": 59,
+   "solutions": 112
+  },
+  {
+   "p": 61,
+   "solutions": 153
+  },
+  {
+   "p": 67,
+   "solutions": 140
+  },
+  {
+   "p": 71,
+   "solutions": 152
+  },
+  {
+   "p": 73,
+   "solutions": 221
+  },
+  {
+   "p": 79,
+   "solutions": 191
+  },
+  {
+   "p": 83,
+   "solutions": 208
+  },
+  {
+   "p": 89,
+   "solutions": 312
+  },
+  {
+   "p": 97,
+   "solutions": 361
+  }
+ ],
+ "verdict": {
+  "len4_mod8_zero": true,
+  "len4_mod16_zero": true,
+  "len5_mod8_zero": true,
+  "len5_mod16_zero": true,
+  "len3_mod8_nonzero": true,
+  "lemma_holds": true,
+  "reduction_ok": true,
+  "w4_all_odd": true,
+  "brute_len4_zero": true,
+  "brute_len3_nonzero": true,
+  "two_adic_soluble": true,
+  "primes_soluble": true
+ }
+}

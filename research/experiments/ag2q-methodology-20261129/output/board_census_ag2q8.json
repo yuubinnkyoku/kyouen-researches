@@ -1,0 +1,90 @@
+{
+ "board": "AG(2,8) direct affine construction",
+ "field": "GF(8)=GF(2)[x]/(x^3+x+1), primitive element 2, addition=XOR",
+ "point_index": "8*x+y",
+ "construction": "8 vertical lines x=a + 64 lines y=m*x+b (m,b in GF(8))",
+ "axioms": {
+  "n": 64,
+  "curves": 72,
+  "curve_size_histogram": {
+   "8": 72
+  },
+  "point_degree_histogram": {
+   "9": 64
+  },
+  "pair_lambda": 1,
+  "parallel_classes": 9,
+  "parallel_class_sizes": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "board_file": "research/experiments/ag2q-methodology-20261129/output/board_ag2q8_independent.txt",
+ "reference": {
+  "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\ag2q-methodology-20261129\\output\\reference\\board_ag2q8_main.txt",
+  "n": 64,
+  "curves": 72,
+  "exact_set_match": true,
+  "missing_in_mine": [],
+  "extra_in_mine": [],
+  "identical_file_order": false
+ },
+ "ag2q7_reference": {
+  "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\ag2q-methodology-20261129\\output\\reference\\board_ag2q7_main.txt",
+  "axioms": {
+   "n": 49,
+   "curves": 56,
+   "curve_size_histogram": {
+    "7": 56
+   },
+   "point_degree_histogram": {
+    "8": 49
+   },
+   "pair_lambda": 1,
+   "parallel_classes": 8,
+   "parallel_class_sizes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  "design": "2-(q^2, q, 1) Steiner (affine plane lines)"
+ },
+ "comparison_ag2q7_vs_ag2q8": {
+  "AG(2,7)": {
+   "n": 49,
+   "curves": 56,
+   "curve_size": {
+    "7": 56
+   },
+   "degree": {
+    "8": 49
+   },
+   "parallel_classes": 8
+  },
+  "AG(2,8)": {
+   "n": 64,
+   "curves": 72,
+   "curve_size": {
+    "8": 72
+   },
+   "degree": {
+    "9": 64
+   },
+   "parallel_classes": 9
+  },
+  "note": "いずれも 2-(q^2,q,1): v=q^2, b=q^2+q, r=q+1, k=q, lambda=1。board の curves は楕円曲線的な円ではなくアフィン直線（各 q 点）。"
+ }
+}

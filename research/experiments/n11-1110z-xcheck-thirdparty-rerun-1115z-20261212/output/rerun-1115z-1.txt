@@ -1,0 +1,11 @@
+# XCHECK1110Z_DIR=/home/user/work/xcheck-1110z-rerun/input/1110z
+# REPO1050Z_DIR=/home/user/work/xcheck-1110z-rerun/input/1050z
+OK   R1 1110z kit MANIFEST rehash 6/6 (expect 6)
+OK   R2 1110z pins vs 1050z kit 146/146 (expect 146)
+OK   R3 1110z verifier run1 exit 0 (got 0)
+OK   R3 1110z verifier run2 exit 0 (got 0)
+OK   R3 rerun run1 == run2 (byte-identical, incl headers)
+OK   R3 rerun body == published verify-run-1110z-1 (headers/X4 excl)
+OK   R3 published run1 body == run2 body (headers/X4 excl)
+OK   R4 1110z exactpath rerun == 1050z published selfcontained-1 (byte-identical)
+XCHECKRERUN1115Z_OK=8 BAD=0

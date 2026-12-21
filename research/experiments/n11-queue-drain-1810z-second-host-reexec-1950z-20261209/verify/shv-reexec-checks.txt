@@ -1,0 +1,36 @@
+Second-host re-execution checks (Vibe session, 2026-12-09 ~19:38Z; upgraded env, python3)
+
+python3 scripts/queue_drain_expectations.py /home/user/work/qde/output/queue-drain-expectations.csv > verify/expectations-run1.log   # exit 0
+python3 scripts/queue_drain_expectations.py /home/user/work/qde/output/queue-drain-expectations.csv > verify/expectations-run2.log   # exit 0
+  (the absolute output path reproduces the published log's "== wrote" line)
+
+python3 scripts/partner_recheck.py > verify/partner-run1.log   # exit 0
+python3 scripts/partner_recheck.py > verify/partner-run2.log   # exit 0
+
+python3 scripts/indet_third_precedent.py > verify/indet-run1.txt   # exit 0
+python3 scripts/indet_third_precedent.py > verify/indet-run2.txt   # exit 0
+
+python3 scripts/drain_check.py input/baseline-class-planner.csv > verify/drain-check-baseline-run1.log   # exit 0
+python3 scripts/drain_check.py input/baseline-class-planner.csv > verify/drain-check-baseline-run2.log   # exit 0
+  (drain_check.py reads the kit's own output/queue-drain-expectations.csv;
+   the regenerated CSV was placed there first, byte-identical to published)
+
+cmp verify/expectations-run1.log published/expectations-run1.log -> identical
+cmp verify/expectations-run1.log verify/expectations-run2.log -> identical
+cmp <regenerated expectations CSV> published/queue-drain-expectations.csv -> identical
+cmp verify/partner-run1.log published/partner-recheck.txt -> identical
+cmp verify/partner-run1.log verify/partner-run2.log -> identical
+cmp verify/indet-run1.txt published/indet-third-precedent.txt -> identical
+cmp verify/indet-run1.txt verify/indet-run2.txt -> identical
+cmp verify/drain-check-baseline-run1.log published/drain-check-baseline.log -> identical
+cmp verify/drain-check-baseline-run1.log verify/drain-check-baseline-run2.log -> identical
+stderr: empty on all 8 runs
+
+SUMMARY lines (each run): expectations OK=19 BAD=0; partner OK=34 BAD=0;
+indet-precedent OK=11 BAD=0; drain-check baseline OK=19 BAD=0 PARTIAL=4.
+
+All four published scripts, all three script-generated published outputs,
+and all published run logs are reproduced byte-exactly from the 8 pinned
+inputs + the pinned scripts alone. My re-execution logs carry the same
+sha256 values as the published logs (f592d43a / e57a9c6f / 9034647f /
+af104d67), i.e. the published blobs are reproduced, not merely matched.

@@ -1,0 +1,29 @@
+# third-party xcheck of the r2347 addendum (commit 8a48735c, 4725 watcher kit) - 2253z long-lane
+# method: contents-API fetch at main 16d591a1 -> local sha256sum vs kit MANIFEST-sha256 (61 lines, re-pinned at 8a48735c)
+
+## r2347 addendum files (11)
+OK r2347/lane15m/r2347.15000000.pp1.out
+OK r2347/input/r2347.input.csv
+OK r2347/esc/esc.log
+OK r2347/esc/r2347.60000000.pp1.out
+OK r2347/esc/r2347.60000000.pp2.out
+OK r2347/esc/r2347.60000000.pp3.out
+OK r2347/esc/r2347.60000000.pp4.out
+OK r2347/esc/r2347.esc.done
+OK r2347/esc/r2347.esc.gate
+OK r2347/esc/r2347.third.A.60000000
+OK r2347/esc/r2347.third.B.60000000
+
+## spot-checks of pre-existing lines (5)
+OK watcher.log
+OK scripts/watcher4725.sh
+OK scripts/esc_one4725.sh
+OK r2341/esc/r2341.third.A.90000000
+OK r2340/esc/r2340.esc.done
+
+## README.md line - FINDING C5
+pin   9d02fe9afcda374179db6ccd2daa166f35b8c44098d40bd68035fed027308c1a
+local ed5163f398e25bc06561a1f7066e876c5016e8427b8acaf850e9f0dfda627853 (current main README, git blob a90f8e94608940f1014f4be3bebb3f2397b491c9, 10979 B)
+MISMATCH README.md - stale pin: 9d02fe9a... is the sha256 of the PREVIOUS README (at 860aecbb, r2341-addendum state, 8769 B, git blob d0fe5cd1...)
+
+PIN_OK=16 PIN_MISMATCH=1 (README.md, FINDING C5)

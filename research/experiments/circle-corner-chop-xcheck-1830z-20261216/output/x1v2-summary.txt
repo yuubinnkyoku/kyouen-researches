@@ -1,0 +1,18 @@
+Post-erratum re-verification (republished kit, commit e8128744 18:35:06Z):
+  X0' git blob SHA (local recompute) vs reported:
+    README.md    95569b3469cde00ba69cfae687a1703ab2479fca  MATCH
+    output/log.json  e8033024617b6717db53ab38d5d3048278aa80f3  MATCH
+    scripts/circle_square_corner_chop.js  222affe87fc9036945e027fffb72d1451c4dc969  MATCH
+    MANIFEST-sha256  dd6f915aa83ba4387c82b99c65aebc7d52f8f020  MATCH
+  X0' sha256 vs republished MANIFEST:
+    ea8bb711c906be9b11247943eefe52e9d8a271e1b529b2c6e8f8ca4d44bd8b5b  scripts  MATCH
+    e0766c25ff915563b9905c15ee452929f5a36e83fa3924015a4c4e0c47c9343f  log.json MATCH
+    ac6e0a6f9b4e916c4cd320abde67e8ebef932130ea44530cd9ada6d58c4d62cf  README   MATCH
+  X1' 3 reruns rc=0, allPass=true checks=11, stripped sha256:
+    40099b5b2ef751a7cfd8545a009489a3e17c9fa68548769d39f7288d0a704864 (x3)
+    republished output/log.json  40099b5b2ef751a7cfd8545a009489a3e17c9fa68548769d39f7288d0a704864
+    => CONTENT-IDENTICAL
+  Display fix confirmed: new chopDeficit shows [1.171568627451..., 1.171572896708...];
+  independent Python: 6726/5741 = 1.1715728967078907 -> 1.171572896708 (12dp) MATCH.
+  Original-vs-republished diff: ONLY the chopDeficit display string changed
+  (script line 248; log.json chopDeficit field). All 11 checks and all values identical.

@@ -1,0 +1,30 @@
+# e9 second-host re-exec: staging pin verification (zero-transcription)
+# Host: sandbox host 2 (non-mount), 2026-12-10 ~04:10Z, fetched from main @ f41107aa
+# Transport: github_app.get_file_contents -> file_system.write_file, then
+# git blob SHA-1 recomputed locally and compared with the GitHub API blob sha.
+
+== e9 kit files staged from research/experiments/e9-soft-forcing-20261209 ==
+MANIFEST-sha256.txt     1147d5897673b8f02a024e40f701239f95e65891  MATCH
+README.md               e4f9d809d9bc5ec4b036b4673e3614f975eadbc6  MATCH
+scripts/e9_soft_forcing.js c3c17fba5d98cee8ba262c502ec678b25af39212  MATCH
+output/run1/e9.log      4ebf75afd72d156b552fbbdb48814f9d89e00b7b  MATCH
+output/run2/e9.log      4ebf75afd72d156b552fbbdb48814f9d89e00b7b  MATCH
+git-blob SHA-1: 5/5 MATCH
+
+== published kit MANIFEST cross-check (staged bytes) ==
+README.md                 sha256 791d3e0f38226bfc9f4a42ab57a78a0fdc7a8b2e5b2948ac01739244b956ae9e  == MANIFEST pin
+output/run1/e9.log        sha256 4c7c672239549de70f60435b20adf98ea4c9246994e37dc15703582bb21a81b7  == MANIFEST pin
+output/run2/e9.log        sha256 4c7c672239549de70f60435b20adf98ea4c9246994e37dc15703582bb21a81b7  == MANIFEST pin
+scripts/e9_soft_forcing.js sha256 907598eb6915ecfbd15d5323d75c4fac3a8933cf9ce3af82299f6d9956c068a4  == MANIFEST pin
+
+== dependency inputs (staged and pinned for the earlier re-execs, same bytes) ==
+e3 kit: 7 files git-blob 7/7 MATCH, sha256 pins 7/7 MATCH
+e4 kit: output/run1/e4.log sha256 ab8eb2bd... git-blob 71c9f156... MATCH
+e7 kit: output/run1/e7.log sha256 d633ef9d... git-blob 16a3a592... MATCH
+e8 kit: output/run1/e8.log sha256 3b695da5... git-blob 2d1dd612... MATCH
+The e9 S0 gate re-verified all 10 pins in-run on each execution
+(7 e3 files + e4.log + e7.log + e8.log) and parsed e8.log S8 rows
+(95, hardFpp=39390/44254, allHardFpp=40, cont rows=6) and e7.log rows
+(95/95, allHard=21, gList=21, accidental=0).
+
+TOTAL: 5/5 kit git-blob MATCH + 10/10 in-run S0 pins OK

@@ -1,0 +1,93 @@
+{
+ "q": 4,
+ "points": 85,
+ "lines": 85,
+ "witnesses": {
+  "point_m0": {
+   "present": true,
+   "verified": true,
+   "size": 0,
+   "expected": 0
+  },
+  "line_m0": {
+   "present": true,
+   "verified": true,
+   "lines": 0,
+   "expected": 0
+  },
+  "point_m1": {
+   "present": true,
+   "verified": true,
+   "size": 17,
+   "expected": 17
+  },
+  "line_m1": {
+   "present": true,
+   "verified": true,
+   "lines": 17,
+   "expected": 17
+  },
+  "point_m2": {
+   "present": true,
+   "verified": true,
+   "size": 34,
+   "expected": 34
+  },
+  "line_m2": {
+   "present": true,
+   "verified": true,
+   "lines": 34,
+   "expected": 34
+  },
+  "point_m3": {
+   "present": true,
+   "verified": true,
+   "size": 51,
+   "expected": 51
+  },
+  "line_m3": {
+   "present": true,
+   "verified": true,
+   "lines": 51,
+   "expected": 51
+  },
+  "point_m4": {
+   "present": true,
+   "verified": true,
+   "size": 68,
+   "expected": 68
+  },
+  "line_m4": {
+   "present": true,
+   "verified": true,
+   "lines": 68,
+   "expected": 68
+  },
+  "point_m5": {
+   "present": true,
+   "verified": true,
+   "size": 85,
+   "expected": 85
+  },
+  "line_m5": {
+   "present": true,
+   "verified": true,
+   "lines": 85,
+   "expected": 85
+  }
+ },
+ "all_witnesses_verified": true,
+ "failures": [],
+ "spread_count": 120,
+ "spread_sizes": [
+  17
+ ],
+ "spread_enumeration": {
+  "nodes": 3614,
+  "exhausted": true,
+  "cap": 400000,
+  "disjoint_pairs": 0
+ },
+ "rho_at_least": 1,
+ "parity_note": "q+1 = 5 is odd at q=4, so m and (q+1)-m have opposite parity; an 'only even m' rule plus complements therefore forces every m"
+}

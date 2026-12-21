@@ -1,0 +1,17 @@
+n=1 N=9 classes=2 A=2 B=0 swinCls=2 f0=0 f1=2 pell=0
+n=3 N=17 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+n=8 N=72 classes=2 A=2 B=0 swinCls=0 f0=2 f1=0 pell=1
+n=9 N=89 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+n=15 N=233 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+n=19 N=369 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+n=21 N=449 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+n=24 N=584 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+n=33 N=1097 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+n=35 N=1233 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+n=37 N=1377 classes=4 A=4 B=1 swinCls=2 f0=0 f1=0 pell=0
+# stats: {"withSol":520,"classTotal":2954,"boxTotal":736,"swinHitClasses":1474,"formulaMismatch":0,"twoInBox":0,"bLeqA_fail":0,"exactAntisymFail":0,"conjInvolutionFail":0,"signFail":0,"phiHitFail":0,"phiAmbiguous":10,"fixedNoZeroS":0,"pellMatchFail":0,"f1Fail":0,"bIdentityFail":0,"swinIdentityFail":0,"coupleStraddleFail":0,"winBoxEquivFail":0,"aMod4Fail":0,"fixedCouples":5,"f0Total":8,"f1Total":2,"pellCount":4}
+# maxFloatDev(phi(conj)+phi vs 1): 2.280e-10 (precision artifact; exact check is integer)
+# sums: eligible=520 sumA=2954 sumB=736 sumA/X=0.984667 sumB/X=0.245333
+# exceptions (4B != A): [{"n":8,"N":72,"A":2,"B":0,"swin":0,"f0":2,"f1":0,"fixedCls":2,"pell":1},{"n":48,"N":2312,"A":6,"B":1,"swin":2,"f0":2,"f1":0,"fixedCls":2,"pell":1},{"n":280,"N":78408,"A":2,"B":0,"swin":0,"f0":2,"f1":0,"fixedCls":2,"pell":1},{"n":1632,"N":2663432,"A":6,"B":1,"swin":2,"f0":2,"f1":0,"fixedCls":2,"pell":1}]
+# KS(pair phases vs uniform, descriptive): M=1477 D=0.023248 p~3.978e-1
+# chi2(10 bins, df=9): 6.24 bins=[140,162,143,156,139,140,156,143,162,136]

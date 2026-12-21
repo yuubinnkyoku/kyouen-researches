@@ -1,0 +1,107 @@
+PASS	board structure: n=24, 759 blocks of 8, degree 253
+PASS	board structure: lambda_1..5 = 253,77,21,5,1 (S(5,8,24))	{1: (253, 'OK'), 2: (77, 'OK'), 3: (21, 'OK'), 4: (5, 'OK'), 5: (1, 'OK')}
+PASS	board structure: octad intersections in {0,2,4}
+PASS	board structure: overall OK
+PASS	s=1 claimed SAFE == sum SIZE counts	25 vs 25
+PASS	s=1 claimed GRUNDY totals sum to SAFE	25 vs 25
+PASS	s=1 claimed sum of SIZE.grundy0 == GRUNDY 0	24 vs 24
+PASS	s=1 claimed sum of (count-grundy0) == GRUNDY 1	1 vs 1
+PASS	s=1 claimed Grundy support is {0,1}	[0, 1]
+PASS	s=2 claimed SAFE == sum SIZE counts	301 vs 301
+PASS	s=2 claimed GRUNDY totals sum to SAFE	301 vs 301
+PASS	s=2 claimed sum of SIZE.grundy0 == GRUNDY 0	277 vs 277
+PASS	s=2 claimed sum of (count-grundy0) == GRUNDY 1	24 vs 24
+PASS	s=2 claimed Grundy support is {0,1}	[0, 1]
+PASS	s=3 claimed SAFE == sum SIZE counts	2325 vs 2325
+PASS	s=3 claimed GRUNDY totals sum to SAFE	2325 vs 2325
+PASS	s=3 claimed sum of SIZE.grundy0 == GRUNDY 0	2048 vs 2048
+PASS	s=3 claimed sum of (count-grundy0) == GRUNDY 1	277 vs 277
+PASS	s=3 claimed Grundy support is {0,1}	[0, 1]
+PASS	s=4 claimed SAFE == sum SIZE counts	12951 vs 12951
+PASS	s=4 claimed GRUNDY totals sum to SAFE	12951 vs 12951
+PASS	s=4 claimed sum of SIZE.grundy0 == GRUNDY 0	10903 vs 10903
+PASS	s=4 claimed sum of (count-grundy0) == GRUNDY 1	2048 vs 2048
+PASS	s=4 claimed Grundy support is {0,1}	[0, 1]
+PASS	s=5 claimed SAFE == sum SIZE counts	168799 vs 168799
+PASS	s=5 claimed GRUNDY totals sum to SAFE	168799 vs 168799
+PASS	s=5 claimed sum of SIZE.grundy0 == GRUNDY 0	124247 vs 124247
+PASS	s=5 claimed sum of (count-grundy0) == GRUNDY 1	44552 vs 44552
+PASS	s=5 claimed Grundy support is {0,1}	[0, 1]
+PASS	s=6 claimed SAFE == sum SIZE counts	1937867 vs 1937867
+PASS	s=6 claimed GRUNDY totals sum to SAFE	1937867 vs 1937867
+PASS	s=6 claimed sum of SIZE.grundy0 == GRUNDY 0	955651 vs 955651
+PASS	s=6 claimed sum of (count-grundy0) == GRUNDY 1	982216 vs 982216
+PASS	s=6 claimed Grundy support is {0,1}	[0, 1]
+PASS	claim A s=1 (G(k) = (k+1) mod 2) holds on claimed SIZE lines
+PASS	claim A s=2 (G(k) = k mod 2) holds on claimed SIZE lines
+PASS	claim A s=3 (G(k) = (k+1) mod 2) holds on claimed SIZE lines
+PASS	claim A s=4 (G(k) = k mod 2) holds on claimed SIZE lines
+PASS	claim A s=5 (G(k) = k mod 2) holds on claimed SIZE lines
+PASS	claim A s=6 (G(k) = k mod 2) holds on claimed SIZE lines
+PASS	claim A s=1 (G(k) = (k+1) mod 2) holds in independent enumeration
+PASS	s=1 Grundy uniform within each size class (independent)
+PASS	claim A s=2 (G(k) = k mod 2) holds in independent enumeration
+PASS	s=2 Grundy uniform within each size class (independent)
+PASS	claim A s=3 (G(k) = (k+1) mod 2) holds in independent enumeration
+PASS	s=3 Grundy uniform within each size class (independent)
+PASS	claim A s=4 (G(k) = k mod 2) holds in independent enumeration
+PASS	s=4 Grundy uniform within each size class (independent)
+PASS	claim A s=5 (G(k) = k mod 2) holds in independent enumeration
+PASS	s=5 Grundy uniform within each size class (independent)
+PASS	claim A s=6 (G(k) = k mod 2) holds in independent enumeration
+PASS	s=6 Grundy uniform within each size class (independent)
+PASS	s=1 independent SAFE == claimed SAFE	25 vs 25
+PASS	s=1 independent SIZE lines == claimed SIZE lines
+PASS	s=1 independent GRUNDY totals == claimed GRUNDY totals	{0: 24, 1: 1} vs {0: 24, 1: 1}
+PASS	s=1 independent per-size G0 == SIZE.grundy0
+PASS	s=1 independent Grundy values are 0/1 only	[0, 1]
+PASS	s=2 independent SAFE == claimed SAFE	301 vs 301
+PASS	s=2 independent SIZE lines == claimed SIZE lines
+PASS	s=2 independent GRUNDY totals == claimed GRUNDY totals	{0: 277, 1: 24} vs {0: 277, 1: 24}
+PASS	s=2 independent per-size G0 == SIZE.grundy0
+PASS	s=2 independent Grundy values are 0/1 only	[0, 1]
+PASS	s=3 independent SAFE == claimed SAFE	2325 vs 2325
+PASS	s=3 independent SIZE lines == claimed SIZE lines
+PASS	s=3 independent GRUNDY totals == claimed GRUNDY totals	{0: 2048, 1: 277} vs {0: 2048, 1: 277}
+PASS	s=3 independent per-size G0 == SIZE.grundy0
+PASS	s=3 independent Grundy values are 0/1 only	[0, 1]
+PASS	s=4 independent SAFE == claimed SAFE	12951 vs 12951
+PASS	s=4 independent SIZE lines == claimed SIZE lines
+PASS	s=4 independent GRUNDY totals == claimed GRUNDY totals	{0: 10903, 1: 2048} vs {0: 10903, 1: 2048}
+PASS	s=4 independent per-size G0 == SIZE.grundy0
+PASS	s=4 independent Grundy values are 0/1 only	[0, 1]
+PASS	s=5 independent SAFE == claimed SAFE	168799 vs 168799
+PASS	s=5 independent SIZE lines == claimed SIZE lines
+PASS	s=5 independent GRUNDY totals == claimed GRUNDY totals	{0: 124247, 1: 44552} vs {0: 124247, 1: 44552}
+PASS	s=5 independent per-size G0 == SIZE.grundy0
+PASS	s=5 independent Grundy values are 0/1 only	[0, 1]
+PASS	s=6 independent SAFE == claimed SAFE	1937867 vs 1937867
+PASS	s=6 independent SIZE lines == claimed SIZE lines
+PASS	s=6 independent GRUNDY totals == claimed GRUNDY totals	{0: 955651, 1: 982216} vs {0: 955651, 1: 982216}
+PASS	s=6 independent per-size G0 == SIZE.grundy0
+PASS	s=6 independent Grundy values are 0/1 only	[0, 1]
+PASS	claim B: stored gsize SAFE == 7932035	7932035
+PASS	claim B: stored GSIZE dict == literal claim B	diff: {}
+PASS	claim B: stored GSIZE keys exactly sizes 0..13
+PASS	claim B: per-size GSIZE sums == claimed s=7 SIZE counts
+PASS	claim B: per-value GSIZE sums == claimed s=7 GRUNDY totals
+PASS	claim B: per-value sums == stated totals G0/G1/G2	{0: 3662291, 1: 1662832, 2: 2606912}
+PASS	claim B: stated totals sum to stated safe
+PASS	claim B: stored SAFE == sum of all GSIZE counts	7932035 vs 7932035
+PASS	s=7 independent GRUNDY 0 == 3662291	3662291 vs 3662291
+PASS	s=7 independent GRUNDY 1 == 1662832	1662832 vs 1662832
+PASS	s=7 independent GRUNDY 2 == 2606912	2606912 vs 2606912
+PASS	s=7 independent SAFE == 7932035	7932035 vs 7932035
+PASS	s=7 independent GSIZE == literal claim B	diff: {}
+PASS	s=7 independent SIZE lines == claimed s=7 SIZE lines
+PASS	s=7 independent MAXK == 13	13
+PASS	engine rerun s=7 GSIZE == stored gsize file
+PASS	engine rerun s=7 GSIZE == literal claim B
+PASS	engine rerun s=7 SAFE == 7932035
+PASS	engine rerun s=7 SIZE/GRUNDY == claimed s=7 file
+PASS	independent s=7 GSIZE == engine rerun s=7 GSIZE
+PASS	s=7 size counts 0..7 = C(24,k), 8..11 = C(24,k)-759*C(16,k-8)
+PASS	s=7 size 12 count == 1393616	1393616
+PASS	s=7 size 13 count == 30912	30912
+
+checks: 105, pass: 105, fail: 0

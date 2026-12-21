@@ -1,0 +1,74 @@
+{
+ "plane": "PG(2,5)",
+ "s": 4,
+ "group": "PGL(3,5)",
+ "group_order": 372000,
+ "date": "2026-11-28",
+ "follows": "pg25-s4-orbit-census-20261128 (K1375) + pg25-s4-orbit-structure-20261128 (K1376) resume (a)",
+ "declaration": "research/log/2026-11-28-pg25-s4-remaining-orbits-declaration.md (commit ddf1b54e, HEAD pin b71d1415)",
+ "claims": {
+  "A_grid_family_16-3_16-4": {
+   "statement": "Pencil grid family: point v, 2 unused pencil lines (the 0-secants, meeting at v), and on each of the other 4 pencil lines m_i a 4-subset of the 5 non-v points (excluded point e_i). S = union. |S| = 16. Every such choice is 4-safe AND maximal (290,625 configs, 0 non-maximal; safety: any line not through v meets each pencil line once, so <= 4 points). The maximal members are exactly orbits 16-3 + 16-4 + 16-5. Trichotomy on the excluded points {e_1..e_4}: no 3 collinear (arc) -> 16-4 (93,000, unique config); exactly 3 collinear -> 16-3 (186,000, unique config); all 4 collinear on line L -> 16-5 (3,875 sets, 3 configs each; S = off-sideline points of the triangle (l1, l2, L), re-deriving K1375's characterization). Equivalently: 16-3 and 16-4 are exactly the 16-point maximal 4-safe sets with exactly two 0-secant lines (the only size-16 orbits with hist[0]=2), and every such set is the pencil grid over its two 0-secants.",
+   "verification": {
+    "configs": 290625,
+    "classified": {"16-3": 186000, "16-4": 93000, "16-5": 11625},
+    "distinct_sets": {"16-3": 186000, "16-4": 93000, "16-5": 3875},
+    "representation_multiplicity": {"1": 279000, "3": 3875},
+    "nonmaximal_safe": 0,
+    "trichotomy_counts": {"arc(0 triples)": 93000, "exactly-1-collinear-triple": 186000, "4-collinear(4 triples)": 11625},
+    "impl": "python (grids.py) over published reps orbit map"
+   }
+  },
+  "B_affine_blocking_15-0_16-0_16-1": {
+   "statement": "Fix a line l0; affine points = 25 off l0, affine lines = 30 (5 points each). For C subset of the affine points meeting every affine line (|L cap C| >= 1 for all 30), S = affine \\ C is 4-safe (|S| = 25 - |C|). (i) |C| = 9: every such S is maximal 4-safe; per fixed l0 there are 28,375 such C: 6,000 give 16-0, 4,000 give 16-1 (these are exactly the C containing no full affine line; C-line-hist [16,6,6,2,0]/14 collinear triples -> 16-0, [15,9,3,3,0]/15 triples -> 16-1), and 18,375 give grids (16-3: 12,000, 16-4: 6,000, 16-5: 375; these C contain a full affine line). By line-transitivity 16-0 = 186,000 and 16-1 = 124,000 exactly: both orbits consist of the sets with a unique 0-secant. (ii) |C| = 10: exactly 6,000 of the blocking sets per line give maximal S, all in 15-0 (186,000 total; 246,600 safe-but-non-maximal).",
+   "verification": {
+    "k9_per_line": {"16-0": 6000, "16-1": 4000, "16-3": 12000, "16-4": 6000, "16-5": 375, "nonmax": 0},
+    "k10_per_line": {"15-0": 6000, "nonmax": 246600},
+    "orbit_size_arithmetic": "16-0: 6000*31=186000, 16-1: 4000*31=124000, 15-0: 6000*31=186000",
+    "impl": "python pruned enumeration (ag_blocking.py) + C-invariants (agc_inv.py)"
+   }
+  },
+  "C_pencil33_family_15-1_15-3": {
+   "statement": "3+3 pencil family: v; 3 pencil lines m_i carrying m_i \\ {v, e_i} (4 points each, excluded E = {e_i}); 3 pencil lines n_i carrying a single s_i each. |S| = 15. Safety (lines not through v) reduces to: for every line L not through v, |L cap Singles| <= |L cap E| + 1, i.e. (a) singles collinear on l: |l cap E| >= 2; (b) singles non-collinear: each of the 3 lines s_i s_j meets E. The MAXIMAL members are exactly: 15-1 = non-collinear singles with each pair-line meeting E in EXACTLY 1 point (124,000, unique config); 15-3 = collinear singles with |l cap E| = 2 (186,000, unique config); 15-4 = collinear singles with |l cap E| = 3 (15,500 = the S(l,v,X) family of K1376, recovered; unique config). 248,000 safe configs are non-maximal.",
+   "verification": {
+    "classified": {"15-1/noncol": 124000, "15-3/col": 186000, "15-4/col": 15500},
+    "distinct": 325500,
+    "nonmax_safe": 248000,
+    "pair_line_E_hits_for_15-1": "(1,1,1) for all 124000",
+    "impl": "python closed-form condition enumeration (pencil33.py, sep154.py)"
+   }
+  },
+  "D_familyA_orbit14": {
+   "statement": "Family A (orbit 14, the regular orbit): v; one pencil line m carrying 4 of its 5 non-v points (excluded e); the other 5 pencil lines carrying a 2-of-5 pair each. |S| = 14. Safety: every line L not through v satisfies [L cap m != e] + #pairs-hit <= 4. The maximal members are EXACTLY orbit 14 (372,000 sets), with unique anchor and unique config: 372,000 maximal of 4,045,500 safe configs. This gives the first complete parametrization of the regular orbit (stabilizer order 1).",
+   "verification": {
+    "safe_configs": 4045500,
+    "maximal_configs": 372000,
+    "distinct": 372000,
+    "all_in_orbit": "14-0",
+    "impl": "C enumeration (enum14.c family A, zig cc 0.13.0), classified in python (classify_fams.py)"
+   }
+  },
+  "E_familyB_15-2": {
+   "statement": "Family B (orbit 15-2): v; one pencil line carrying 4-of-5 (excluded e); one carrying 3-of-5 (2 excluded); 4 carrying a 2-of-5 pair. |S| = 15. Safety: [t4 != e] + [t3 chosen] + #pair-hits <= 4 per line not through v. The maximal members are exactly 15-0 (186,000) + 15-2 (93,000) + 15-4 (15,500, mult 3); 3,859,500 safe configs of which 325,500 maximal. In particular orbit 15-2 (the hist-tied partner of 15-3, conic count 20) is exactly the family-B sets: unique anchor, and its members are precisely those with no 0-secant and line_hist [0,5,6,7,13] within the family.",
+   "verification": {
+    "safe_configs": 3859500,
+    "maximal_configs": 325500,
+    "distinct": {"15-0": 186000, "15-2": 93000, "15-4": 15500},
+    "impl": "C enumeration (enum14.c family B)"
+   }
+  },
+  "F_negative_conic_family": {
+   "statement": "Families conic U X (X subset of external, |X| in 7..12) and conic U X (X subset of internal, |X| in 6..10) and conic U internal U (small external subsets) contain no maximal 4-safe set except: conic U (9 externals) has exactly 10 members (for the canonical conic y^2=xz) that lie in orbit 15-4, and conic U internal = orbit 16-2 (K1375). No member of orbits 14, 15-1, 15-2, 15-3, 16-0, 16-1 arises this way.",
+   "verification": {"impl": "python conic_family.py full subset sweeps"}
+  }
+ },
+ "verification_summary": {
+  "calibration": "published orbits25s4.json: 13 reps re-verified (orbit size, stabilizer order, line_hist) against independently built PGL(3,5) (372,000)",
+  "independent_impls": "python plane model + C plane model (enum14.c, built from canonical GF(5) labeling); C line masks 31/31 identical to python",
+  "determinism": "famA/famB regenerated twice, byte-identical (sha256 in verify_log)",
+  "verify_log": "ALL PASS (V1..V4)",
+  "famA_sha256": "d362cbed24f2ea5671f3990555b1ceec80207e0ac10a7e5d86d9862b5558476a",
+  "famB_sha256": "3822e3fae471306ab69486f6e7dcf1eef444d55a55eeadd16a7736693a92b3f0"
+ },
+ "scope_notes": "All claims are finite exhaustive statements about PG(2,5) s=4 under PGL(3,5); no extrapolation to general q. 11x11 board and all closure classes remain UNKNOWN; no verdict consumed."
+}

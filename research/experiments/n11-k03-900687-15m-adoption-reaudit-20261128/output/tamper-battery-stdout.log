@@ -1,0 +1,7 @@
+== external tamper battery: n11 k03 900687 15M adoption reaudit measurer
+t1 (SCEN cache verdict-bit flip): rc=1 census_json_absent=yes -> FAIL-CLOSED-OK (file restored, sha256 251b04c8699e7e578403e09275697b4c9118277441e9784e73b2a7991e428744)
+t2 (BASE closure byte tamper): rc=1 census_json_absent=yes -> FAIL-CLOSED-OK (file restored, sha256 d2a838ddccef291ffd06b34ca5ace0723e6f435bba74b900448765638d3e4e9f)
+t3 (adoption manifest byte tamper): rc=1 census_json_absent=yes -> FAIL-CLOSED-OK (file restored, sha256 bcfb4ac2a9e4e3e3f35cfdcec7da3db054b643a4eeec26f6090e783d57e68662)
+t4 (SCEN worklist row deletion): rc=1 census_json_absent=yes -> FAIL-CLOSED-OK (file restored, sha256 1a56c242b9890f7b21229cb61d9a649c93edfc9d9d3eb0e15bc1760a773fb03e)
+== clean control re-PASS
+control: rc=0 census json sha256 0c73c501bf41958d9c96b1f12bcbe160373ca56645b2c7e8c2b96d6a854e5b5e (byte-identical to the 3-run pin 0c73c501...)

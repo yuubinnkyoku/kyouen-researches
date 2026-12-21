@@ -1,0 +1,34 @@
+=== tie_direction_finiteness (K2363) ===
+bounds selftest: OK
+H1_yge0: B2=5 cands=8 TIEDIR=[[-1, 1], [0, 1], [1, 0], [1, 1]] TIEDIR2=[[0, 1], [1, 0]]
+  d=[-1, 1] feas=1 strict=0 lam=0 n_equal=2
+  d=[0, 1] feas=1 strict=1 lam=0 n_equal=0
+  d=[1, 0] feas=1 strict=1 lam=-5/16 n_equal=0
+  d=[1, 1] feas=1 strict=0 lam=0 n_equal=2
+H2_yge2x: B2=405/16 cands=24 TIEDIR=[[-1, -1], [-1, 0], [-1, 1], [0, 1], [1, 2]] TIEDIR2=[[-1, -1], [-1, 0], [0, 1], [1, 2]]
+  d=[-1, -1] feas=1 strict=1 lam=1/2 n_equal=0
+  d=[-1, 0] feas=1 strict=1 lam=0 n_equal=0
+  d=[-1, 1] feas=1 strict=0 lam=0 n_equal=2
+  d=[0, 1] feas=1 strict=1 lam=-5/16 n_equal=0
+  d=[1, 2] feas=1 strict=1 lam=-17/16 n_equal=0
+SLAB_0y1: B2=- cands=4 TIEDIR=[[0, 1], [1, -1], [1, 0], [1, 1]] TIEDIR2=[[0, 1], [1, 0]]
+  d=[1, 0] feas=1 strict=1 lam=-5/16 n_equal=0
+  d=[0, 1] feas=1 strict=1 lam=0 n_equal=0
+  d=[1, 1] feas=1 strict=0 lam=0 n_equal=2
+  d=[1, -1] feas=1 strict=0 lam=0 n_equal=2
+QUAD_N0N0: B2=- cands=4 TIEDIR=[[0, 1], [1, -1], [1, 0], [1, 1]] TIEDIR2=[[0, 1], [1, 0]]
+  d=[1, 0] feas=1 strict=1 lam=-5/16 n_equal=0
+  d=[0, 1] feas=1 strict=1 lam=5/16 n_equal=0
+  d=[1, 1] feas=1 strict=0 lam=0 n_equal=2
+  d=[1, -1] feas=1 strict=0 lam=0 n_equal=2
+instance k2362_V3ii_recheck: verified=True
+instance h1_4tie_s_half: verified=True members=[[0, 0], [0, 1], [1, 0], [1, 1]]
+IRR golden_j5: d=[13, 8] VERIFIED lam=-249/8 R2=14449961/64 n_equal=0 strip_pts=47
+IRR golden_j7: d=[34, 21] VERIFIED lam=-1613/8 R2=4155050645/64 n_equal=0 strip_pts=317
+IRR golden_j9: d=[89, 55] VERIFIED lam=-5481/4 R2=164416390645/8 n_equal=0 strip_pts=3109
+IRR golden_j11: d=[233, 144] VERIFIED lam=-75041/8 R2=422477156067425/64 n_equal=0 strip_pts=314877
+IRR sqrt2_5_2: d=[5, 2] VERIFIED lam=-45/8 R2=59189/64 n_equal=0 strip_pts=7
+IRR sqrt2_29_12: d=[29, 12] VERIFIED lam=-1001/8 R2=986986745/64 n_equal=0 strip_pts=210
+IRR sqrt2_169_70: d=[169, 70] VERIFIED lam=-33477/8 R2=37500062085245/64 n_equal=0 strip_pts=82369
+checks=803523 failures=0
+TIEDIRFIN_OK checks=803523 failures=0

@@ -1,0 +1,85 @@
+=== n11 116th host audit log, kit 5 (audit-only) ===
+Date: 2026-12-04. Host: 116th long-term-lane execution, fifth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 115th kit-5 verified are exact at
+current HEAD (16 unique blobs), plus the 115th kit-5 script,
+output and audit-log blobs. The 115th script/output md5 self-claims
+(script f8193e00..., output 3d1ddee3...) and the 41-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 115th kit-5 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 3d1ddee3f4108750a457f096edb5ee76). Each run internally
+re-fires the 114th kit-5 chain once more, byte-identical. The
+115th kit 5 is now a two-host-verified publication.
+
+--- Section C: fourteenth structural variant ---
+Decimal (decimal.Decimal, prec 60) arithmetic for all three
+estimators: regex-driven quoted-field CSV splitting,
+centered-moment OLS and weighted OLS, bisect-insort medians,
+Decimal.ln() as the only transcendental ingress. Comparison
+discipline: the SAME tolerance convention the chain published
+(string equality on print-convention values, 5e-9 on the
+boundary-distance min); no tolerance was adjusted after seeing a
+comparison. Re-derived and matched against the 115th's published
+text: the fit lines under print-convention string equality (full
+1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h
+0.0192; anchored refit 1.1375 -0.01751 env 0.0193; weighted
+refit 1.1452 -0.01802), the cross-class line (worst |rel| 0.0109
+= 57% of envelope_h; margins r574 0.57x / r582 0.09x / r585 0.07x
+/ r580 0.00x), the 12-cell matrix count (12/12 INSIDE) and the
+boundary-distance line (min 1.05e-06 within 5e-9). Domain anchors
+under the decimal fit: transfer-anchored r574 re-score (pred
+15617269, band [15260568, 15973971], gate 15412011 -> INSIDE,
+|rel| 0.0111 = 58% of the anchored envelope), cross-class 4/4
+INSIDE under the history refit.
+
+--- Section D: new robustness layers ---
+(a) 20-CELL estimator-by-row verdict matrix: all four cross-class
+    rows (r574/580/582/585) under FIVE estimators (history,
+    anchored, 1/third-weighted, Theil-Sen, Siegel repeated
+    median), decimal interval containment: 20/20 INSIDE - the
+    transfer verdicts do not depend on the estimator (the 115th
+    checked three estimators over 12 cells).
+(b) MINIMUM-SLACK audit: the normalized distance from every
+    cell's gate value to the nearer band edge; the closest cell to
+    a verdict flip still retains 0.3913 of its half-width as
+    slack.
+(c) rounding-boundary distance audit under the decimal core:
+    min distance 1.05e-06 over the 11 print-convention anchors
+    (threshold 1e-7), matching the 115th's published value.
+
+--- Section E: negative controls ---
+A (x2 tampered r574 third escapes the falsification band)
+re-fired under the decimal variant; NEW published-text controls B
+(115th r574 margin 0.57x -> 0.67x), C (115th weighted-refit
+slope -0.01802 -> -0.01902) and D (115th matrix count 12/12 ->
+11/12) are all detected by this kit's own reverifier, proving it
+reads the published bytes. The reverifier checks the weighted-
+refit line, all four per-row margins and the matrix count, and
+accepts the untampered 115th text (guard). No-op replace guards
+throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: crossclass-perrow-retrovalidation-second-host-verification-one-hundred-sixteenth-host.py
+  md5 91bb407b5cb8e4abaad820b165f001f5
+Output: second-host-verification.txt (46 lines)
+  md5 6212f0e35ff502da3b47329d7bdd9db8
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the transfer validation
+verified here is a cross-class TRANSFER validation of the per-row rule
+on published bytes, not evidence about any verdict, and no measurement
+has been made on this host.

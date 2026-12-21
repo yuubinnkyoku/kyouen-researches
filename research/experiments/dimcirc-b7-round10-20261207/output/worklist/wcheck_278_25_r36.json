@@ -1,0 +1,43 @@
+{
+ "round": "round36 T26_278 closeout: 25-point witness re-verification (fresh run, wcheck27.py unchanged)",
+ "method": "catalog cross-check + structure on top of catalog-free Fraction checks (all 4-subsets)",
+ "fraction_checks": {
+  "witness_2_7_8_25.json": {
+   "quads_checked": 12650,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_8_7_25_transposed.json": {
+   "quads_checked": 12650,
+   "forbidden": 0,
+   "safe": true
+  }
+ },
+ "checks": [
+  {
+   "file": "witness_2_7_8_25.json",
+   "size": 25,
+   "catalog_quads": 30716,
+   "contained": 0,
+   "row_sizes": "3,2,2,2,2,2,2,2,2,2,1,1,1,1",
+   "sum2": 12,
+   "distinct": 12,
+   "max": 12,
+   "bound": 13,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_8_7_25_transposed.json",
+   "size": 25,
+   "catalog_quads": 30716,
+   "contained": 0,
+   "row_sizes": "2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1",
+   "sum2": 9,
+   "distinct": 9,
+   "max": 10,
+   "bound": 11,
+   "verdict": "PASS"
+  }
+ ],
+ "context": "K_circ(2,7,8)=25 decision support: lower-bound witness (round22b) + transpose witness re-verified after T26_278 complete 0-solution run"
+}

@@ -1,0 +1,11 @@
+# Theorem A instance-level dual check (w39gf.js dualcheck mode)
+# For EVERY pencil instance (r,x,S) of q, the dual tuple (x, r, F_q\S) is constructed
+# independently (dual line set = q lines through r in Pi_x avoiding x, minus the m_i of S)
+# and the resulting point set is compared bit-for-bit with the original.
+dualcheck q=2 instances=180 dual_equal=180 mismatches=0 ALL_DUAL_OK
+dualcheck q=3 instances=2880 dual_equal=2880 mismatches=0 ALL_DUAL_OK
+dualcheck q=4 instances=23800 dual_equal=23800 mismatches=0 ALL_DUAL_OK
+dualcheck q=5 instances=140400 dual_equal=140400 mismatches=0 ALL_DUAL_OK
+dualcheck q=7 instances=2822400 dual_equal=2822400 mismatches=0 ALL_DUAL_OK
+dualcheck q=8 instances=10698480 dual_equal=10698480 mismatches=0 ALL_DUAL_OK
+TOTAL instances checked: 14,067,540 / mismatches: 0

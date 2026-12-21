@@ -1,0 +1,17 @@
+PASS engine genfast3.js sha256
+PASS engine sat.js sha256
+PASS engine sat2.js sha256
+PASS census rerun byte-identical to census_audit.jsonl (7 rows)
+PASS census all ok (K1722 corrected catalog match, maxPts<=8)
+PASS census m=68 negative control (0 seven-point)
+PASS census m=69 first clip appearance (4)
+PASS census m=85 band end (20 clip, 106 eight-point)
+PASS sat2.js m=69 CNF md5 == records.jsonl pin
+PASS sat2.js m=74 CNF md5 == records.jsonl pin
+PASS sat2.js m=85 CNF md5 == records.jsonl pin
+PASS genfast3 m=85 CNF md5 == sat2.js CNF md5
+PASS genfast3 m=85 CNF byte-identical to sat2.js CNF
+PASS control A: census count tamper detected
+PASS control B: CNF byte tamper changes md5
+wrote output/cnf_regen.json
+FAILURES: 0

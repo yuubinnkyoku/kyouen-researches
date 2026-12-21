@@ -1,0 +1,24 @@
+q=9 NP=820 gens=91 pair-orbits=13 law(qodd)=13 match=true ms=444
+  P1: orbits=1 pairs=7290
+  P2: orbits=1 pairs=3645
+  P3: orbits=1 pairs=360
+  P4: orbits=1 pairs=58320
+  P5: orbits=1 pairs=29160
+  P6: orbits=8 pairs=236196
+  full-sweep: impure-pairs=0 orbits-per-key!=1=0 size-mismatch-keys=0
+  P6: orbits=8 tclasses=4 expected=4
+  empty-orbit reps: (1,10) (1,91)
+  total-pairs-check: true
+  ORB lab=0 rep=1,2 size=360 pat=P3 tclass=- coll=-
+  ORB lab=1 rep=1,10 size=7290 pat=P1 tclass=- coll=-
+  ORB lab=2 rep=1,91 size=3645 pat=P2 tclass=- coll=-
+  ORB lab=3 rep=1,172 size=58320 pat=P4 tclass=- coll=-
+  ORB lab=4 rep=10,11 size=729 pat=P6 tclass=1 coll=coll
+  ORB lab=5 rep=10,13 size=729 pat=P6 tclass=3 coll=coll
+  ORB lab=6 rep=10,14 size=729 pat=P6 tclass=4 coll=coll
+  ORB lab=7 rep=10,15 size=729 pat=P6 tclass=5 coll=coll
+  ORB lab=8 rep=10,19 size=29160 pat=P5 tclass=- coll=-
+  ORB lab=9 rep=10,20 size=58320 pat=P6 tclass=1 coll=nc
+  ORB lab=10 rep=10,22 size=58320 pat=P6 tclass=3 coll=nc
+  ORB lab=11 rep=10,23 size=58320 pat=P6 tclass=4 coll=nc
+  ORB lab=12 rep=10,24 size=58320 pat=P6 tclass=5 coll=nc

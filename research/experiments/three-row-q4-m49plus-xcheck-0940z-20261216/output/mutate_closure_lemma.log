@@ -1,0 +1,79 @@
+PASS M0_manifest_entries 14
+PASS M0_sha_README.md README.md
+PASS M0_sha_output/agg_49.json output/agg_49.json
+PASS M0_sha_output/calx_m23_Y0.out output/calx_m23_Y0.out
+PASS M0_sha_output/closure_check_49.jsonl output/closure_check_49.jsonl
+PASS M0_sha_output/driver_49.log output/driver_49.log
+PASS M0_sha_output/dx49_x.jsonl output/dx49_x.jsonl
+PASS M0_sha_output/family_sweep_49.jsonl output/family_sweep_49.jsonl
+PASS M0_sha_scripts/agg_m33plus.py scripts/agg_m33plus.py
+PASS M0_sha_scripts/closure_check.py scripts/closure_check.py
+PASS M0_sha_scripts/dx34x.js scripts/dx34x.js
+PASS M0_sha_scripts/profiles13.txt scripts/profiles13.txt
+PASS M0_sha_scripts/sat.js scripts/sat.js
+PASS M0_sha_scripts/sweep49.sh scripts/sweep49.sh
+PASS M0_sha_scripts/wsearch34x.js scripts/wsearch34x.js
+PASS F1_rows 3
+PASS F1_Y_order 
+PASS F1_m_0 
+PASS F1_chunks_0 
+PASS F1_tiling_0 [[0, 2303], [2303, 4606], [4606, 6909], [6909, 9212], [9212, 11515], [11515, 13818], [13818, 16121], [16121, 18424]]
+PASS F1_configs_0 339443776
+PASS F1_zero_0 
+PASS F1_nsub_0 
+PASS F1_m_1 
+PASS F1_chunks_1 
+PASS F1_tiling_1 [[0, 2303], [2303, 4606], [4606, 6909], [6909, 9212], [9212, 11515], [11515, 13818], [13818, 16121], [16121, 18424]]
+PASS F1_configs_1 339443776
+PASS F1_zero_1 
+PASS F1_nsub_1 
+PASS F1_m_2 
+PASS F1_chunks_2 
+PASS F1_tiling_2 [[0, 2303], [2303, 4606], [4606, 6909], [6909, 9212], [9212, 11515], [11515, 13818], [13818, 16121], [16121, 18424]]
+PASS F1_configs_2 339443776
+PASS F1_zero_2 
+PASS F1_nsub_2 
+PASS F1_safe_3Y_identical [298711320, 298711320, 298711320]
+PASS F1_safe_value 298711320
+PASS F2_done_count 24
+PASS F2_chunk_shape 
+PASS F2_safe_sum_Y0 298711320
+PASS F2_cfg_sum_Y0 339443776
+PASS F2_safe_sum_Y1 298711320
+PASS F2_cfg_sum_Y1 339443776
+PASS F2_safe_sum_Y2 298711320
+PASS F2_cfg_sum_Y2 339443776
+PASS F2_bounds 
+PASS D1_lines 13
+PASS D1_order ['3,2,2', '2,3,2', '2,2,3', '3,2,1', '3,1,2', '2,3,1', '1,3,2', '2,1,3', '1,2,3', '3,1,1', '1,3,1', '1,1,3', '2,2,2']
+PASS D1_mode_m 
+PASS D1_zero 
+PASS D1_nulls 
+PASS D1_ms_positive 
+PASS D1_heavy_ms {'3,2,2': 1352543, '2,3,2': 1109879, '2,2,3': 1343619}
+PASS D2_fast_count 13
+PASS D2_payload_in_dx 
+PASS D2_xword_done 
+PASS D2_no_incomplete 
+BAD C1_fields {"m": 49, "def_profiles": 63, "family": 9, "fast": 13, "lemma": 41, "lemma_killed_at_m": 41, "lemma_not_killed": 1, "verdict": "closed"}
+PASS A1_part_completeness 
+PASS A1_all_zero 
+PASS A1_per_row 
+PASS A1_fast 
+PASS A1_closure 
+PASS A1_verdict WITNESS-FREE (P(49) established: family 9/9 zero, fast 13/13 zero via two-word engine, lemma 41/41 killed)
+PASS A1_rows_match_family agg family rows == family_sweep rows
+PASS A2_tail_is_agg 
+PASS A2_driver_done 
+PASS X1_summary 
+PASS X1_witness_count 2
+PASS X1_w0_rows {1: 3, 2: 3, 0: 2}
+PASS X1_w0_distinct8 
+PASS X1_w1_rows {1: 3, 2: 3, 0: 2}
+PASS X1_w1_distinct8 
+PASS R1_readme_start 
+PASS R1_readme_claim 
+PASS R1_readme_verdict 
+M49XCHECK_DONE PASS=75 BAD=1
+FAILS:
+  C1_fields: {"m": 49, "def_profiles": 63, "family": 9, "fast": 13, "lemma": 41, "lemma_killed_at_m": 41, "lemma_not_killed": 1, "verdict": "closed"}

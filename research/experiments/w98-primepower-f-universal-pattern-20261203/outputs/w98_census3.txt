@@ -1,0 +1,11 @@
+# w98 census3: independent brute-force orbit counting vs engine over GF(p^3)
+q=27 (GF(3^3), x^3+2x+1): |PGL| BFS=19656 expected=19656 OK
+q=27: |PSL| BFS=9828 expected=9828 OK
+q=27 k=4: census N_PGL=5 N_PSL=6 (G=1)  engine N=5 NPSL=6 G=1  OK
+q=27 k=5: census N_PGL=8 N_PSL=10 (G=2)  engine N=8 NPSL=10 G=2  OK
+q=27 k=6: census N_PGL=34 N_PSL=54 (G=20)  engine N=34 NPSL=54 G=20  OK
+census q=27: 3 OK, 0 FAIL
+q=125 (GF(5^3), x^3+1x+1): |PGL| BFS=1953000 expected=1953000 OK
+q=125: |PSL| BFS=976500 expected=976500 OK
+q=125 k=4: census N_PGL=21 N_PSL=26 (G=5)  engine N=21 NPSL=26 G=5  OK
+census q=125: 1 OK, 0 FAIL

@@ -1,0 +1,16 @@
+Q1 PASS: 14 staged kit files byte-exact vs main (git blob SHA1, 2nd transport)
+Q2 PASS: 8 kit copies byte-identical to knowledge-mount originals (provenance)
+Q3 PASS: engine pin 08ea958ff59c3234... holds for kit copy AND 14165 lane copy (fleet pin)
+Q4 PASS: pinned verifier rerun x2: exit 0, byte-identical to each other AND to published verify-output.txt
+Q5 PASS: A/B node-identical on fields 1-8,10- (walls 286.38/345.13 excluded), from mount originals
+Q5 PASS: third WIN(1) @ 30404725 < cap 60000000, clean, second 16228333, key 1297036692682702880:65538, legal 87, quads/tt/memo pinned
+Q6 PASS: pinned worklist sha OK; r5796 row facts (key/legal/class 14165) OK; key unique across all 63759 rows (no dupkey partner)
+Q7 PASS: gate WIN(1) @ 25477263 @ 30000000 4/4 pp node-exact re-derived; two-impl agreement with third WIN(1) (no conflict)
+Q8 PASS: in-lane third escalation raws: 15M/30M runlimit:cap INDET (no verdict value) + third.done indef; battery 60M was the first decisive attempt
+Q9 PASS: battery.log: 1 generation, START 08:56:22Z deadline 1796816700, A done 09:01:09Z, B done 09:06:58Z, pair line, BATTERY_END; summary lines byte-equal raws (done-echo 120-char prefix matches)
+Q10 PASS: prereg e373b101 committer date 2026-12-09T08:56:11Z (GitHub API, this session) < BATTERY_START 2026-12-09 08:56:22 (prereg BEFORE launch, 11 s)
+Q11 PASS: 9 MANIFEST-sha256 pins recomputed from staged kit copies, all byte-exact
+Q12 PASS: driver script: ROW/LO/HI/LEGAL match worklist row, CAP=60000000, wallcap 10800, NO nice, resume-safe SKIP guard, engine pin check, clean END
+Q13 PASS: third/gate node ratio 1.1934 (family-consistent: r1016 1.19, r2774 1.179, r2746 1.18)
+Q14 PASS: kit's published verify-output.txt == verify-output-run2.txt byte-identical, VERIFY_R5796_BAD=0 (also same git blob 68253432...)
+REPARSE_OK=15 REPARSE_BAD=0

@@ -1,0 +1,25 @@
+== input pins verified before execution (second host, 2026-12-10 ~0100-0105Z) ==
+
+Part A inputs: 2110z delta census kit (commit 8f4b487d)
+  kit files fetched zero-transcription (github_app batch fetch), pinned:
+    scripts/delta_9001.py   4416e3473d982586d304479e915dbf731ddf9da19865f5dbf56c3c27339f4fca  MATCH
+    input/* 7 lane blobs     (af4c51de..., dc51b8c9..., 5f845b72..., fd5a1e83...,
+                             021edbeb..., 4fc97acb..., ca41f5cb...)  all MATCH
+  16 public inputs (census1445z/* 10, ledger-measured-rows x2, partner-recheck,
+  queue-drain-expectations, results-gate-1016, results-gate-5746,
+  stage1_rederive.py): all S0 pins MATCH inside delta_9001.py (S0 section of
+  output/delta-run1.log, 16/16 OK).
+  mount worklist (synced-root copy of _n11-186th-class9001-lane/input/probe-worklist.csv)
+    sha256 202992f5... (full pin machine-checked)  MATCH, 63758 rows.
+
+Part B inputs: 2055z third60m battery verify kit (commit 51ebcc4d)
+  kit files fetched zero-transcription, all 5 MANIFEST pins MATCH:
+    README.md                b2fc1a16237f1f7807e11577a05ff7029b7e0bb00e260d93dc47b99379a6470c
+    session-log.md           6c3f1c8d70097a5cb252715bb157ddc3211f0dc12a9582c6a19838431c958159
+    scripts/verify_third60m.py 0ae5612777ce5b2a158e0814dcd386bf9dd9dabe078a35618e01d5993439bd1b
+    output/run1.txt          f5f61b11784b75a73c174bddfbee3cef4b4ea063bd4eea85861c0b5337986aa9
+    output/run2.txt          f5f61b11784b75a73c174bddfbee3cef4b4ea063bd4eea85861c0b5337986aa9
+  battery inputs read from the synced knowledge root R=/home/user/knowledge/kyouen-research:
+    _n11-172nd-class1016-lane, _n11-186th-class9001-lane,
+    _n11-r2182-r7695-third60m-battery-20261209 (existence confirmed before run;
+    engine pin 08ea958ff59c3234... re-checked in-run by E8).

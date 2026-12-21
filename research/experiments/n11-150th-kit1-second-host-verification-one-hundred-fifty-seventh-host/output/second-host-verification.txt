@@ -1,0 +1,46 @@
+n11 157th host kit 2: second-host verification of the 150th
+host kit 1 (second-host verification of the 148th host kit 6,
+the create-then-repair pair 5ec13ec2 + 7696dafb, itself the
+second-host verification of the 149th host kit 1, itself the
+second-host verification of the 147th host kit 2, 139th kit 1
+w3q-both-sides-spectrum-20261206 K1716/K1717, after the repair
+commit 105e91b0; published at commit 63976e47)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 150th kit 1 mirror has 4 files] PASS  4
+[1.2 150th kit 1 manifest has 3 entries and all match] PASS  3 entries
+[1.3 150th kit 1 README sha256 pin] PASS
+[1.4 150th kit 1 driver sha256 pin] PASS
+[1.5 150th kit 1 published capture present and pinned] PASS
+[1.6 150th kit 1 manifest sha256 + git blob sha1 pins] PASS
+[1.7 all 4 mirror git blob sha1 pins] PASS  []
+[2.1 the 150th driver source pins the 148th kit 6 and 149th kit 1 capture sha256 constants] PASS
+[2.2 148th kit 6 mirror: 4 files, 3-entry manifest, sha256 equal to the 150th driver's embedded pins] PASS  4 files, 3 entries
+[2.3 149th kit 1 mirror: 4 files, 2-entry manifest, sha256 equal to the 150th driver's embedded pins] PASS  4 files, 2 entries
+[2.4 139th kit mirror: 33 files, 31-entry manifest, manifest sha256 + git blob sha1 pins] PASS  33 files, 31 entries
+[2.5 147th kit 2 payload: 8 files, 6-entry manifest, manifest/driver/capture pins] PASS  8 files, 6 entries
+[3.1 unchanged 150th kit 1 driver rc=0 (run 1)] PASS  rc=0
+[3.2 unchanged 150th kit 1 driver rc=0 (run 2)] PASS  rc=0
+[3.3 determinism (run 1 == run 2)] PASS
+[3.4 live run byte-identical with the 150th host's published capture] PASS  49dac98c26f7cbe4...
+[3.5 live run reports ALL GATES PASS (22 gate lines)] PASS  22 gates
+[4.1 live output carries the 148th kit 6 capture prefix (its gate 3.2 detail)] PASS
+[4.2 the 149th kit 1 and 147th kit 2 published captures re-derived from the mirrors (the 139th post-repair capture 18b25a79... stays transitively pinned inside the byte-identical 147th capture)] PASS
+[5.T1 tampered 150th kit 1 mirror detected by the manifest recompute expression (gate 0.2 layer)] PASS  ['README.md']
+[5.T2 tampered 148th kit 6 mirror detected by the manifest recompute and README-pin expressions (gates 1.2/1.3 layer)] PASS  ['README.md']
+[5.T2b tampered 149th kit 1 driver rejected live (rc=1, exactly gates 2.1/2.2/3.1/3.2/3.3)] PASS  rc=1 fails=['2.1', '2.2', '3.1', '3.2', '3.3']
+[5.T3 fail-closed self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a W(3,q) incidence-counting and
+ILP-feasibility experiment, the payload repair of its publishing
+kit, and the nested second-host verifications of that repair;
+it performs no game-theoretic measurement and makes no claim
+about any verdict.

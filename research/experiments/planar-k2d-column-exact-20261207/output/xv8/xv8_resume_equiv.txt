@@ -1,0 +1,7 @@
+resume-equivalence test: pack_enum8 3S mode (S3C=0,1,2) on (7,9) k=15
+interrupted run: loop cycles=45 rc=0
+fresh rc=0
+loop final: {"a":7,"m":9,"mode":"3S","s3":[0,1,2],"found":false,"nodes":19708983,"dead":19474272,"wall_ms":2428}
+fresh     : {"a":7,"m":9,"mode":"3S","s3":[0,1,2],"found":false,"nodes":19708983,"dead":19474272,"wall_ms":72299}
+meaning-equal (found/nodes/dead/witness): YES
+VERDICT: PASS

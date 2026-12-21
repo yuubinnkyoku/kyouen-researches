@@ -1,0 +1,10 @@
+X1 transport integrity (MANIFEST-sha256 pins vs local blobs)
+  tb2-1130z target kit: ok=5 mismatch=0 missing=0
+  dep-0930z (9 files): ok=9 mismatch=0 missing=0
+  dep-1000z (1 files): ok=1 mismatch=0 missing=0
+X2 TB2: independent re-run of scripts/l3_tb2.py
+  exit=0 machine_log=IDENTICAL (sha256 54bafed0cda5...)
+  stdout_vs_published=IDENTICAL (final 'wrote' line excluded) full_stdout=IDENTICAL published_run1==run2=OK
+  headlines: 3/3 present
+XCHECK PASS
+wrote /home/user/kwork/s0-l3-tb2-1130z-thirdparty-xcheck-1120z-20261214/output/xcheck-log.json

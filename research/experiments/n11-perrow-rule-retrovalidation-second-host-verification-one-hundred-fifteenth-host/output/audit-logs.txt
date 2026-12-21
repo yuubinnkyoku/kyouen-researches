@@ -1,0 +1,63 @@
+=== n11 115th host audit log, kit 4 (audit-only) ===
+Date: 2026-12-04. Host: 115th long-term-lane execution, fourth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 114th kit-4 verified are exact at
+current HEAD (16 unique blobs), plus the 114th kit-4 script,
+output and audit-log blobs. The 114th script/output md5 self-claims
+(script 95f17bc2..., output 8adbc3df...) and the 41-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 114th kit-4 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 8adbc3dff56863d12b8ea438e466d788). The 114th kit 4 is
+now a two-host-verified publication.
+
+--- Section C: twelfth structural variant ---
+Exact rational (Fraction) arithmetic end-to-end (float ingress
+ln() only). Re-derived and matched against the 114th's published
+text: the fit lines (full 1.1229 -0.01657 env 0.0191; history
+refit 1.1385 -0.01759 env_h 0.0192), the full-fit replay, the
+Theil-Sen line, the envelope_h jackknife, the leverage line, the
+critical-envelope line and the fresh-row LOO line, all under the
+exact recomputation. Domain anchors: total-rule line (actual
+47031503, point_h 46.98M, envelope [45.93M, 48.03M], falsification
+[44.88M, 49.08M]), per-row 9/9 INSIDE, total INSIDE.
+
+--- Section D: new robustness layers ---
+(a) exact-rational hat matrix: trace(H) == 2 EXACTLY as a
+    rational identity (not merely to 10 decimals), and every
+    leverage h_ii lies in (0, 1) (max 0.1973, min 0.0435) - the
+    PRESS/leverage deletion route is mathematically exact for
+    this design, closing the last float-route gap in the
+    envelope machinery.
+(b) boundary-distance audit: min distance 1.05e-06 over the 6
+    print-convention anchors (threshold 1e-7).
+
+--- Section E: negative controls ---
+A/B re-fired under the exact variant; NEW published-text controls
+C (worst 0.0110 -> 0.0120 in the 114th's published text) and D
+(jackknife 0.0203 -> 0.0303) are both detected by this kit's own
+reverifiers. No-op replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: perrow-rule-retrovalidation-second-host-verification-one-hundred-fifteenth-host.py
+  md5 d59294ea5e4a38fdbcc7d1461568dae4
+Output: second-host-verification.txt (39 lines)
+  md5 09a6fa1e918a16b7515dc16cfb551872
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the retro validation
+qualifies the RULES, not any verdict, and no measurement has been
+made on this host.

@@ -1,0 +1,31 @@
+{
+ "checks": [
+  {
+   "desc": "Theorem M via full projective line enumeration (second fields): census matches closed forms; no 3..2^g-1 point lines; census T = K1459 formula (h=4,6, g>=2)",
+   "detail": "{'h4i2': 'hist={2: 33, 4: 20, 0: 60, 1: 160} T=80', 'h6i2': 'hist={2: 129, 4: 336, 0: 1008, 1: 2688} T=1344', 'h6i3': 'hist={2: 129, 8: 72, 0: 504, 1: 3456} T=4032', 'h6i4': 'hist={2: 129, 4: 336, 0: 1008, 1: 2688} T=1344'}",
+   "id": "V2",
+   "status": "PASS"
+  },
+  {
+   "desc": "g=1: every line meets M in 0 or 2 points; #secants = C(q+2,2) (full line enumeration, h=3..7)",
+   "detail": "{'h3i1': 'hist={2: 45, 0: 28}', 'h3i2': 'hist={2: 45, 0: 28}', 'h4i1': 'hist={2: 153, 0: 120}', 'h4i3': 'hist={2: 153, 0: 120}', 'h5i1': 'hist={2: 561, 0: 496}', 'h5i2': 'hist={2: 561, 0: 496}', 'h5i3': 'hist={2: 561, 0: 496}', 'h5i4': 'hist={2: 561, 0: 496}', 'h6i1': 'hist={2: 2145, 0: 2016}', 'h6i5': 'hist={2: 2145, 0: 2016}', 'h7i1': 'hist={2: 8385, 0: 8128}', 'h7i2': 'hist={2: 8385, 0: 8128}', 'h7i3': 'hist={2: 8385, 0: 8128}'}",
+   "id": "V3",
+   "status": "PASS"
+  },
+  {
+   "desc": "fiber uniformity by value counting: |im(phi_u)| = q/2^g (u in image), q (else), q (u=0) (h=4,5,6 all i, sampled u incl. 0)",
+   "detail": "",
+   "id": "V4",
+   "status": "PASS"
+  },
+  {
+   "desc": "every census enumerates exactly q^2+q+1 projective lines (checked inside V2/V3 runs)",
+   "detail": "[]",
+   "id": "V0",
+   "status": "PASS"
+  }
+ ],
+ "experiment": "ag2q-m2i-line-census-20261130",
+ "kit": "verify_k1460.py",
+ "summary": "4/4 ALL_OK"
+}

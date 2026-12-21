@@ -1,0 +1,48 @@
+# e14 cross-session re-exec: staging pin verification (zero-transcription)
+# Host: sandbox (cross-session, independent conversation), 2026-12-10 05:36-05:47Z,
+# fetched from main @ 7ed44b17 (kit published e44646c6)
+# Transport: github_app.get_file_contents -> auto-saved tool-result JSON ->
+# jq extraction -> sha256 gate against the published MANIFEST.
+
+== e14 kit files staged from research/experiments/e14-primitive-criterion-20261210 ==
+scripts/make_e14.py                      d75336672e5dc720a5338a4f7626fc90d12d0025f6b6dd4487e2c1df0fb6a402  MATCH (MANIFEST pin; rewritten locally from fetched text, sha256 equal)
+scripts/e14_block.js                     51c1b448442b814fb473403fad81e352454648b10ae7b0c67d8091acbce3bec1  MATCH
+scripts/e11_corelock.js                  41291ee2aea8cb81aeddaf4e016ad3d5770e5e92698fa336d6513085648093d8  MATCH (also matches the e11/e13 kit pin; git blob dbabddb0...)
+scripts/e13_block.js                     118281a65afed647b6333e639979b5b67a6ec707a8d8575ac36b846a5d0b16e7  MATCH (also matches the e13 kit pin; git blob a9a2eabc...)
+scripts/e14_primitive_criterion.js       e1c9663e369379320623c1329024eeb73fa7a00ced9d258a1c66011f678469e5  MATCH (published generated script)
+output/run1/e14.log                      99319df3a182b918d16d27a93764e92148745469803c84a3cacd5dd81c26097a  MATCH
+output/run2/e14.log                      99319df3a182b918d16d27a93764e92148745469803c84a3cacd5dd81c26097a  MATCH (published run1 == run2)
+sha256 vs published MANIFEST: 7/7 MATCH
+
+== provenance re-established before execution ==
+make_e14.py verified the e11_corelock.js pin (41291ee2...) and the
+e13_block.js pin (118281a6...), asserted the line-381 splice boundary
+(e13PointCls closing brace / S7a comment), and regenerated
+e14_primitive_criterion.js from e11 + e13_block lines 1..381 + e14_block:
+regenerated sha256 = e1c9663e... == published (cmp: byte-identical).
+
+== input files staged (sha256 pins verified pre-run AND in-run S0/S7pre) ==
+branches_110.txt  e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  PIN OK
+e10.log           b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8  PIN OK
+e3_analysis.log   92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430  PIN OK
+e3_search-1.log   f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf  PIN OK
+e3_search-2.log   e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4  PIN OK
+e3_search-3.log   e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec  PIN OK
+e3_search-4.log   afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae  PIN OK
+e3_search-5.log   d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e  PIN OK
+e12.log           f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d  PIN OK
+(identical files to the e13 kit inputs; 9/9 OK; the script's S0 gate
+re-verified the first 8 in-run and S7pre re-verified e12.log + parsed
+its 57 rows on each execution)
+
+== independent pre-publication discovery record (this session) ==
+Before fetching the e14 kit, this session had independently derived,
+by a pure-BigInt direct convergent walk (no qm algebra, no transfer
+matrices), the same six SKIP firstPrimHit values the kit reports:
+neg(377,197) g=1 z=3257762105 -> 4081; g=7 z=74284305 -> 3739;
+g=7 z=42449527 -> 3057; g=41 z=1240439 -> 4729; g=41 z=1543447 -> 5415;
+g=287 z=28407 -> 5065; and localized the same evW[0]=I / evP[0]=r
+pairing misalignment (|Q(S_r)| != 1 with lambda > 256). See
+session-log.md for details.
+
+TOTAL: 7/7 kit sha256 MATCH + provenance byte-identical + 9/9 input pins OK

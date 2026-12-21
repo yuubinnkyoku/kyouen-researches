@@ -1,0 +1,12 @@
+# k=3 (m = p^3 u) winner map — per-cell active W-winner / D-winner in t-order
+# extracted from cells_R*.jsonl (machine-proof cell sample points)
+# columns: region, #cells, then t-ordered sequence of W-winner/D-winner with multiplicity
+R1 6 cells | H0+H1/2x3 x6
+R2 2 cells | 2x3/2x3 x2
+R3 4 cells | 2x2/2x2 x4
+R4 6 cells | x1+x3/2x2 x3 -> x1+x3/g2+g3 x3
+R5 10 cells | x2+x3/g2+g4 x3 -> x2+x3/2x1 x3 -> H0+H2/2x1 x4
+R6 10 cells | H0+H2/g2-g3 x6 -> H1+H3/g2-g3 x2 -> H1+H2/g1-g3 x1 -> H0+H3/g1-g3 x1
+R7 24 cells | H0+H3/2x2 x7 -> x1+x3/2x2 x17
+
+# gap=0 cells: 6 (all in R2/R3 by construction); gap>0 cells: 56

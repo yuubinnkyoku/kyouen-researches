@@ -1,0 +1,12 @@
+OK  E1.measured_rows==2974 (2974)
+OK  E1.measured_keys==2775 (2775)
+OK  E2.class11426_rows==59_distinct_keys==59 (0 intra dups)
+OK  E2.class11779_rows==59_distinct_keys==59 (0 intra dups)
+OK  E2.class11426_partner_structure_exact (6 rows: 4 backward + r7721 + r7931)
+OK  E2.class11779_partner_structure_exact (6 rows: 4 backward + r7679 + r7822)
+OK  E3.backward+cross-pair_keys_in_post9001_set (missing: [])
+OK  E4.stage3_new_keys==54 (54) -> measured_keys 2829
+OK  E5.stage4_new_keys==53 (53) -> measured_keys 2882
+OK  E4.stage3_measured_keys_after==2829 (2829)
+OK  E5.stage4_measured_keys_after==2882 (2882)
+== TOTAL ERRATUM_OK=11 ERRATUM_BAD=0

@@ -1,0 +1,37 @@
+[0] input integrity: the 118th kit 1's five published files
+    and the three closeout outputs it reads are git-blob-
+    sha1-exact at the repo root (8/8 pins)
+[1] unchanged re-execution: the published script re-run twice
+    from the repo root exits 0 and both runs are byte-
+    identical to the published output (second host)
+[2] prose-vs-data: the embedded audited set machine-counts at
+    34 commits / 469 paths with addsSum == stats.additions
+    34/34; the published prose '24 audited commits (537 paths
+    total)' (output, audit-logs, README) undercounts the
+    machine-checked set; both numbers occur only in static
+    print prose, so no checked claim changes - correction
+    recorded: audited set = 34 commits / 469 paths
+[3] live re-collection: 70f5d345 / 0bb735da / d297d74d (the
+    three multi-page commits) and 4a3ae64b / e76848be /
+    c158558e (single-page controls) re-collected pagination-
+    aware at the current HEAD match the published embedded
+    data exactly (6/6: page sizes, stats.additions, complete
+    file lists)
+[4] negative controls A-D all fire; no-op guards in place
+
+FAILURES: 0
+
+Audit stands: the 118th kit 1's published bytes are blob-exact,
+its script re-executes byte-identically on a second host, its
+embedded observations match a fresh pagination-aware live
+re-collection, and its machine-checked audited set is 34 commits
+/ 469 paths - the published prose count '24 commits / 537 paths'
+is corrected to the machine-checked 34 / 469 (prose-only
+correction; no checked claim or verdict is affected).
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

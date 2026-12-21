@@ -1,0 +1,54 @@
+verify3015: pattern pair (3,18|7,8)/(7,8|3,18) complete parametrization
+  dumps: output/classes133_39.json (108212), output/classes133_40.json (114170)
+V1/V2: family vs census, spans 3..39
+  s=3 fam=0 target=0 (0/0) exc=0
+  s=4 fam=0 target=0 (0/0) exc=0
+  s=5 fam=0 target=0 (0/0) exc=0
+  s=6 fam=0 target=0 (0/0) exc=0
+  s=7 fam=0 target=0 (0/0) exc=0
+  s=8 fam=64 target=64 (32/32) exc=0
+  s=9 fam=28 target=28 (14/14) exc=0
+  s=10 fam=24 target=24 (12/12) exc=0
+  s=11 fam=28 target=28 (14/14) exc=0
+  s=12 fam=28 target=28 (14/14) exc=0
+  s=13 fam=28 target=28 (14/14) exc=0
+  s=14 fam=32 target=32 (16/16) exc=0
+  s=15 fam=32 target=32 (16/16) exc=0
+  s=16 fam=32 target=32 (16/16) exc=0
+  s=17 fam=32 target=28 (14/14) exc=4 [{"cls":"2,5,17|0,7,15|8","p":-17,"a":15,"b":13,"c":6,"arr":1,"perU":[6,13,5,0],"n211":5},{"cls":"8|0,7,15|2,5,17","p":-17,"a":15,"b":13,"c":6,"arr":2,"perU":[6,13,5,0],"n211":5},{"cls":"0,12,15|2,10,17|9","p":-8,"a":-12,"b":-10,"c":-3,"arr":1,"perU":[6,13,5,0],"n211":5},{"cls":"9|2,10,17|0,12,15","p":-8,"a":-12,"b":-10,"c":-3,"arr":2,"perU":[6,13,5,0],"n211":5}]
+  s=18 fam=32 target=32 (16/16) exc=0
+  s=19 fam=32 target=32 (16/16) exc=0
+  s=20 fam=32 target=32 (16/16) exc=0
+  s=21 fam=32 target=32 (16/16) exc=0
+  s=22 fam=32 target=32 (16/16) exc=0
+  s=23 fam=32 target=32 (16/16) exc=0
+  s=24 fam=32 target=32 (16/16) exc=0
+  s=25 fam=32 target=32 (16/16) exc=0
+  s=26 fam=32 target=32 (16/16) exc=0
+  s=27 fam=32 target=32 (16/16) exc=0
+  s=28 fam=32 target=32 (16/16) exc=0
+  s=29 fam=32 target=32 (16/16) exc=0
+  s=30 fam=32 target=32 (16/16) exc=0
+  s=31 fam=32 target=32 (16/16) exc=0
+  s=32 fam=32 target=32 (16/16) exc=0
+  s=33 fam=32 target=32 (16/16) exc=0
+  s=34 fam=32 target=32 (16/16) exc=0
+  s=35 fam=32 target=32 (16/16) exc=0
+  s=36 fam=32 target=32 (16/16) exc=0
+  s=37 fam=32 target=32 (16/16) exc=0
+  s=38 fam=32 target=32 (16/16) exc=0
+  s=39 fam=32 target=32 (16/16) exc=0
+  totals: fam=1032 target=1028 exc=4
+V4: extra-211 Diophantine brute force, a in [-120,120] (p=0 frame)
+  solutions: 2
+    {"a":-12,"b":-10,"c":-3,"pair":"3--12","x":-10,"eq":"G2B/A"}
+    {"a":15,"b":13,"c":6,"pair":"0-15","x":13,"eq":"G2B/A"}
+  V4 OK: solution set = exactly {(a,b,c)=(15,13,6) pair (p,a)->b} and {(a,b,c)=(-12,-10,-3) pair (p+3,a)->b}
+V5: N(s) formula vs census
+  V5 OK: N(s)=0 (s<=7), 64 (s=8), 28 (s=9), 24 (s=10), 28 (s=11,12,13), 32 (s>=14, s<>17), 28 (s=17); total 1028 over spans 3..39
+  census total spans 3..37: 964 (K2082 census: 964 = 2 x 482)
+V6: family-side N(s) formula extension, spans 40..80
+  V6 OK: N(s)=32 and 0 exceptions at every span 40..80 (total 1312)
+ALL CHECKS PASS
+(node:2334) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

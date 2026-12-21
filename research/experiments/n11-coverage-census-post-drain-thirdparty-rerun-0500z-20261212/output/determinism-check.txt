@@ -1,0 +1,9 @@
+determinism check: parser pair run1 vs run2 (cmp byte-exact per file)
+class-planner.csv     byte-identical
+closeout-queue.csv    byte-identical
+closed-groups.csv     byte-identical
+key-secured-gain.txt  byte-identical
+ledger-v2-report.txt  byte-identical
+ledger-run.log        byte-identical
+planner-run.log       byte-identical
+7/7 byte-identical; both runs exit 0

@@ -1,0 +1,27 @@
+verify_witnesses_2_2_10.log — (2,2,10) census証人の独立検証（第3経路）
+実行: 2026-12-09T05:0xZ（s11f セッション・サンドボックスTS BigInt実行）
+検証器: TS BigInt 4x4行列式によるconcyclic判定（boxlib.jsのα/β外接円方程式法・
+Python Fraction法と独立な第3経路）。concyclic ⟺ 共面 + 3点共線なし +
+線形系 A x+B y+C z+D = -|p|^2 の可解性（拡大行列 [x,y,z,1,-|p|^2] の
+全4x4マイナー消滅）。collinearはcross product定義どおり。
+※当初の実装で定数項1の列を誤ってp[3]（undefined→0）にしていたバグを
+サニティチェック（正方形=true・非共円=false・共線=false・非共面=false）で
+捕捉・修正後、全検証を実施。
+
+quads独立再導出: 1,900 = census_2_2_10.json の値と一致 MATCH=true
+（C(40,4)=91,390サブセット全数、第3経路述語）
+
+証人検証（census_2_2_10.json witnesses、size 8..12）:
+size 8:  safe=true  maximal=true => VERIFIED
+size 9:  safe=true  maximal=true => VERIFIED
+size 10: safe=true  maximal=true => VERIFIED
+size 11: safe=true  maximal=true => VERIFIED
+size 12: safe=true  maximal=true => VERIFIED
+
+5/5 VERIFIED（V1安全: 全4サブセット禁止なし・V2極大: 全ブロック候補点で
+禁止組が出現）
+
+追加クロスチェック（同時刻）: boxlib.jsのα/β外接円方程式法（census.jsと
+同一述語・第2経路）でも quads=1,900 一致・5/5 VERIFIED。
+2つの独立JS幾何述語（α/β円方程式 vs 拡大行列マイナー）が完全一致。
+（Python Fraction検証はbash不通のため本箱では未実施・TS 2経路で代替）

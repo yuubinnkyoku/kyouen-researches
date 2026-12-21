@@ -1,0 +1,211 @@
+{
+ "adopted": [
+  {
+   "hi": 0,
+   "lo": 1152921504615236641,
+   "nodes": 4440435,
+   "owner_classes": [
+    12264,
+    12277,
+    12278,
+    34336
+   ],
+   "owner_count": 4,
+   "s5_index": 415102,
+   "serving_class": 12264,
+   "verdict": 2
+  }
+ ],
+ "base_cache": {
+  "loss": 6687,
+  "rows": 6921,
+  "sha256": "a53b5863975bca1a0704d0f02852ba8fd3ab14fa0839ea3732534b4308fbd939",
+  "win": 234
+ },
+ "base_closure": {
+  "sha256": "bdfd369c9900d6b0a2f81353208420f51fd468369152bb026ba97e6875340fa0"
+ },
+ "base_per_root": {
+  "sha256": "375f7f7ad01265b5e9ccd862c8c935769278b95f92b42d71be678006b387371c"
+ },
+ "base_summary": {
+  "sha256": "f89f3591c764821b5a3f07f4432cd53085983597fcfe08f877bb72bde7facc7d"
+ },
+ "census_recount_base": {
+  "excluded": 390,
+  "excluded_now": 186,
+  "free_now": 39,
+  "unknown": 34334
+ },
+ "census_recount_scen": {
+  "excluded": 390,
+  "excluded_now": 186,
+  "free_now": 39,
+  "unknown": 34334
+ },
+ "closure_byte_identical_to_base": false,
+ "closure_churn": {
+  "entered": [],
+  "left": [],
+  "rank_churn_ranked": [],
+  "rows_base": 796,
+  "rows_scen": 796,
+  "unknown_now_churn": [
+   {
+    "base": 28,
+    "class_index": 12264,
+    "scen": 27
+   }
+  ]
+ },
+ "group_best_options_nonfree": {
+  "base": 2076,
+  "scen": 2076
+ },
+ "increment": {
+  "sha256": "17b2353ff8e76400a938bb3a36cae2aa347ff701beda74e2e224617f19eae052"
+ },
+ "inputs_cache_rows": {
+  "base": 6921,
+  "scen": 6922
+ },
+ "joint_greedy": {
+  "base": 43170,
+  "scen": 43169
+ },
+ "loss_owner_class_union": [
+  12264,
+  12277,
+  12278,
+  34336
+ ],
+ "manifest": {
+  "sha256": "b183f06b15a9b36416ba707b4c6a174a2639ce2b9cffc300ebe6b997652945ed"
+ },
+ "owner_class_count_hist": {
+  "4": 1
+ },
+ "per_root_coverage_byte_identical": false,
+ "per_root_free_and_uncovered_identical": true,
+ "per_root_greedy_delta": [
+  {
+   "base": 2860,
+   "root": 5,
+   "scen": 2859
+  }
+ ],
+ "scen_cache": {
+  "loss": 6688,
+  "rows": 6922,
+  "sha256": "2aa66d044d71ac018d0a0afb0427e0cebbb9484d1caf0fc23fb61de5f5f1db28",
+  "win": 234
+ },
+ "scen_closure": {
+  "sha256": "e26297609f2f1e522b46fd0a2875fd88ee940dd0c5a149434061cc76197c24d1"
+ },
+ "scen_per_root": {
+  "sha256": "5b7eb1ab7d763f652ad719b0d54e63ab7a690d38b8324ea16b54e868d71ecfbe"
+ },
+ "scen_summary": {
+  "sha256": "39a9e6b0b3a325877a54ff1066738229ddf96db9dd696d8560c67eb43b29066b"
+ },
+ "serving_class_rows": {
+  "12264": {
+   "adopted_owned_here": 1,
+   "base_status": "excluded_now",
+   "class_mask": [
+    1152921504606848033,
+    0
+   ],
+   "scen_status": "excluded_now",
+   "unknown_after": 27,
+   "unknown_before": 28
+  },
+  "12277": {
+   "adopted_owned_here": 1,
+   "base_status": "unknown",
+   "class_mask": [
+    1152921504615235617,
+    0
+   ],
+   "scen_status": "unknown",
+   "unknown_after": 107,
+   "unknown_before": 108
+  },
+  "12278": {
+   "adopted_owned_here": 1,
+   "base_status": "unknown",
+   "class_mask": [
+    1152921504615236640,
+    0
+   ],
+   "scen_status": "unknown",
+   "unknown_after": 110,
+   "unknown_before": 111
+  },
+  "34336": {
+   "adopted_owned_here": 1,
+   "base_status": "unknown",
+   "class_mask": [
+    1152921504615236609,
+    0
+   ],
+   "scen_status": "unknown",
+   "unknown_after": 109,
+   "unknown_before": 110
+  }
+ },
+ "status_flip_count": 0,
+ "status_flip_count_predicted_by_declaration": 0,
+ "status_flips": [],
+ "tamper_battery": {
+  "row_append_reproduces_scen_census": true,
+  "row_delete_restores_base_census": true,
+  "tampered_caches_break_sha_gate": true,
+  "verdict_flip_win_hits_all_four_owners": true
+ },
+ "update8_new_resolved": [
+  415102
+ ],
+ "update8_refresh_base": {
+  "groups_free_now": 131,
+  "remaining": 31321,
+  "resolved": 307,
+  "resolved_list_len": 307,
+  "win_hit_groups": 40
+ },
+ "update8_refresh_scen": {
+  "groups_free_now": 131,
+  "remaining": 31321,
+  "resolved": 308,
+  "resolved_list_len": 308,
+  "win_hit_groups": 40
+ },
+ "verdict": {
+  "canonical_head_sha256": "2aa66d044d71ac018d0a0afb0427e0cebbb9484d1caf0fc23fb61de5f5f1db28",
+  "census_counts_identical_to_published_summaries": true,
+  "consumed": "exactly the single published k14 415102 15M reescalation row (1 LOSS: k14, serving class 12264, owner union [12264, 12277, 12278, 34336])",
+  "deviation_from_predeclared_expectation": "NO DEVIATION - the naive graph-derived ZERO-flip prediction (census unknown 34,334 / excluded_now 186 / free_now 39 / excluded 390 IDENTICAL on both sides; the serving class 12264 PRE-EXCLUDED at BASE, a LOSS row excludes nothing) HOLDS EXACTLY; the pre-registered ladder-STAY materialises (796 -> 796 rows, zero entries, zero exits, exactly ZERO rank churn); the serving class 12264 stays ladder rank 1 with unknown_now 28 -> 27 via its OWN row and the off-ladder co-owners 12277/12278/34336 drop 108 -> 107, 111 -> 110, 110 -> 109 via the SAME row; the update8 predictions hold (resolved 307 -> 308, remaining_now 31,321 unchanged, win-hit groups 40 -> 40 unchanged) and every other pre-registered quantity (joint greedy 43,170 -> 43,169, worklist -1 = the single 415102 probe row, the single root 5 greedy re-route 2,860 -> 2,859, group_best_options_nonfree 2,076 unchanged) holds exactly",
+  "note": "declared k14-415102-15m LOSS-row adoption measurement; adopting solver-trusted S5 labels flips class-status bookkeeping only: no root verdict is consumed, no root freed, no root excluded, no coverage claim is made or changed; 11x11 stays UNKNOWN; no root verdict; nodes are bookkeeping",
+  "part": "k14-415102-15m-flip-census",
+  "part_declared": true,
+  "status_flip_mechanism": "LOSS-row bookkeeping (the Part EL mechanism): the adopted LOSS row k14 (s5 index 415102, 1152921504615236641:0, the SIXTH consecutive worklist-head LOSS of the chain; WIN-stop did NOT fire, WIN-specific mechanism) has owner union [12264, 12277, 12278, 34336]; a LOSS row never win-hits an owner, never excludes a class, never adds a win-hit group and never frees a group option, so the measured flip list is EMPTY and the census counts do not move (the serving class 12264 is PRE-EXCLUDED at BASE - excluded_now, win-hit by an earlier adopted child - and stays excluded_now; the three co-owners 12277, 12278, 34336 stay unknown on BOTH sides); the ladder STAYS 796 rows with ZERO rank churn (the serving class 12264 stays rank 1 with unknown_now 28 -> 27 via its OWN row; the co-owners resolve 108 -> 107, 111 -> 110 and 110 -> 109 off-ladder via the SAME row); no class flips to free_now, free_now stays 39 (Board-verified both sides); the per-root coverage MEASURES one individual greedy re-route DOWNWARD (root 5 drops 2,860 -> 2,859, a scheduling re-route churn, NOT a coverage claim; free_now/uncovered identical on all 20 roots); joint greedy MEASURES 43,170 -> 43,169 and the probing worklist row count drops 64,233 -> 64,232 (-1: the ONE s5 415102 probe row removed; new worklist head s5 415103 key 1152921504623625249:0 legal 78; regen content sha differs from the BASE pin); the adopted s5 index 415102 sits INSIDE the frozen update8 baseline requirement (resolved 307 -> 308, groups_free_now 131 -> 131, remaining_now 31,321 -> 31,321) and the win-hit group set stays IDENTICAL 40 -> 40 (a LOSS row never win-hits a plan group)",
+  "status_flips": 0
+ },
+ "win_hit_groups_added": [],
+ "win_hit_groups_identical": true,
+ "worklist_regen_pins": {
+  "base": {
+   "sha256": "aec7ffedb9b8240cd29c5a971379ebbb427c035725a4b203963b1747ca9f6420",
+   "size": 3713449
+  },
+  "scen": {
+   "sha256": "9a33be7df9a8a6687fdb13ec9de226fd3e979726387709541b146d64e178cb10",
+   "size": 3713396
+  }
+ },
+ "worklist_total": {
+  "base": 64233,
+  "scen": 64232
+ }
+}

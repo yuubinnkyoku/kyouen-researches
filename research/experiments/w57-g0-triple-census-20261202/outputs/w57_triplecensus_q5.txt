@@ -1,0 +1,63 @@
+q=5 NP=156 gens=31 |G0|=15000 triples=620620 expected=620620 match=true classes=60 census-ms=1178
+per-class BFS: full-single-orbit=35 capped=25 impure=0 bfs-short=25
+  KEY L|P1;P1;P5|p0m0p0s1|rL count=1500 rep=1,6,11 bfs=1500 FULL-SINGLE-ORBIT impure=0 stab=10 int=true
+  KEY L|P2;P2;P2|p0m0p0s1|r0 count=500 rep=1,31,36 bfs=250 CAPPED(purity-sample) impure=0
+  KEY L|P3;P3;P3|p0m0p0s1|rL count=60 rep=1,2,3 bfs=60 FULL-SINGLE-ORBIT impure=0 stab=250 int=true
+  KEY L|P3;P3;P3|p0m1p0s1|rL count=60 rep=0,1,2 bfs=60 FULL-SINGLE-ORBIT impure=0 stab=250 int=true
+  KEY L|P4;P4;P6|1|coll|p0m1p0s1|r0 count=125 rep=0,6,7 bfs=125 FULL-SINGLE-ORBIT impure=0 stab=120 int=true
+  KEY L|P4;P4;P6|1|nc|p0m0p0s1|r0 count=3000 rep=1,56,61 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY L|P4;P4;P6|2|coll|p0m1p0s1|r0 count=125 rep=0,6,8 bfs=125 FULL-SINGLE-ORBIT impure=0 stab=120 int=true
+  KEY L|P4;P4;P6|2|nc|p0m0p0s1|r0 count=3000 rep=1,56,66 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY L|P5;P5;P5|p0m0p0s1|rL count=1500 rep=6,11,16 bfs=1500 FULL-SINGLE-ORBIT impure=0 stab=10 int=true
+  KEY L|P6|1|coll;P6|1|coll;P6|2|coll|p0m0p0s1|r0 count=125 rep=6,7,8 bfs=125 FULL-SINGLE-ORBIT impure=0 stab=120 int=true
+  KEY L|P6|1|coll;P6|2|coll;P6|2|coll|p0m0p0s1|r0 count=125 rep=6,7,9 bfs=125 FULL-SINGLE-ORBIT impure=0 stab=120 int=true
+  KEY L|P6|1|nc;P6|1|nc;P6|2|nc|p0m0p0s1|r0 count=3000 rep=6,12,18 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY L|P6|1|nc;P6|2|nc;P6|2|nc|p0m0p0s1|r0 count=3000 rep=6,12,24 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P1;P1;P2|p0m0p0s0|r1:alnz count=1875 rep=1,6,31 bfs=1875 FULL-SINGLE-ORBIT impure=0 stab=8 int=true
+  KEY NL|P1;P1;P6|1|coll|p0m0p0s1|r1:alz count=750 rep=1,6,7 bfs=750 FULL-SINGLE-ORBIT impure=0 stab=20 int=true
+  KEY NL|P1;P1;P6|1|nc|p0m0p0s1|r1:alz count=3000 rep=1,6,12 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P1;P1;P6|2|coll|p0m0p0s1|r1:alz count=750 rep=1,6,8 bfs=750 FULL-SINGLE-ORBIT impure=0 stab=20 int=true
+  KEY NL|P1;P1;P6|2|nc|p0m0p0s1|r1:alz count=3000 rep=1,6,13 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P1;P2;P4|p0m0p0s0|r1:alnz count=15000 rep=1,6,32 bfs=15000 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P1;P3;P4|p0m0p0s1|r1:alz count=3000 rep=1,2,6 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P1;P3;P4|p0m1p0s1|r1:alz count=750 rep=0,1,6 bfs=750 FULL-SINGLE-ORBIT impure=0 stab=20 int=true
+  KEY NL|P1;P4;P5|p0m0p0s0|r1:alnz count=15000 rep=1,6,56 bfs=15000 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P1;P4;P6|1|nc|p0m0p0s0|r1:alnz count=30000 rep=1,6,57 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P1;P4;P6|2|nc|p0m0p0s0|r1:alnz count=30000 rep=1,6,58 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P2;P2;P2|p0m0p0s1|r1:alz:p0 count=2000 rep=1,31,37 bfs=1000 CAPPED(purity-sample) impure=0
+  KEY NL|P2;P2;P3|p0m0p0s1|r1:alz:p0 count=1500 rep=1,2,31 bfs=1500 FULL-SINGLE-ORBIT impure=0 stab=10 int=true
+  KEY NL|P2;P3;P3|p0m1p0s1|r1:alz:p0 count=375 rep=0,1,31 bfs=375 FULL-SINGLE-ORBIT impure=0 stab=40 int=true
+  KEY NL|P2;P4;P4|p0m0p0s0|r1:alnz count=30000 rep=1,31,61 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P3;P4;P4|p0m0p0s1|r1:alz count=4500 rep=1,2,56 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P3;P4;P4|p0m1p0s1|r1:alz count=3000 rep=0,1,56 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P4;P4;P5|p0m0p0s0|r1:alnz count=22500 rep=1,56,81 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P4;P4;P5|p0m0p0s1|r1:alz count=6000 rep=1,56,65 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P4;P4;P5|p0m1p0s1|r1:alz count=1500 rep=0,6,11 bfs=1500 FULL-SINGLE-ORBIT impure=0 stab=10 int=true
+  KEY NL|P4;P4;P6|1|coll|p0m0p0s1|r1:alz count=3000 rep=1,56,57 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P4;P4;P6|1|nc|p0m0p0s0|r1:alnz count=45000 rep=1,56,83 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P4;P4;P6|1|nc|p0m0p0s1|r1:alz count=9000 rep=1,56,64 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P4;P4;P6|1|nc|p0m1p0s1|r1:alz count=3000 rep=0,6,12 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P4;P4;P6|2|coll|p0m0p0s1|r1:alz count=3000 rep=1,56,58 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P4;P4;P6|2|nc|p0m0p0s0|r1:alnz count=45000 rep=1,56,82 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P4;P4;P6|2|nc|p0m0p0s1|r1:alz count=9000 rep=1,56,62 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P4;P4;P6|2|nc|p0m1p0s1|r1:alz count=3000 rep=0,6,13 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P5;P5;P6|1|nc|p0m0p0s0|r1:alnz count=15000 rep=6,11,56 bfs=15000 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P5;P5;P6|2|nc|p0m0p0s0|r1:alnz count=15000 rep=6,11,81 bfs=15000 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P5;P6|1|coll;P6|1|nc|p0m0p0s1|r1:alz count=6000 rep=6,7,11 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P5;P6|1|nc;P6|1|nc|p0m0p0s0|r1:alnz count=15000 rep=6,11,84 bfs=15000 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P5;P6|1|nc;P6|1|nc|p0m0p0s1|r1:alz count=9000 rep=6,11,17 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P5;P6|1|nc;P6|2|nc|p0m0p0s0|r1:alnz count=60000 rep=6,11,58 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P5;P6|2|coll;P6|2|nc|p0m0p0s1|r1:alz count=6000 rep=6,8,11 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P5;P6|2|nc;P6|2|nc|p0m0p0s0|r1:alnz count=15000 rep=6,11,59 bfs=15000 FULL-SINGLE-ORBIT impure=0 stab=1 int=true
+  KEY NL|P5;P6|2|nc;P6|2|nc|p0m0p0s1|r1:alz count=9000 rep=6,11,18 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P6|1|coll;P6|1|nc;P6|2|nc|p0m0p0s1|r1:alz count=6000 rep=6,7,13 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P6|1|coll;P6|2|nc;P6|2|nc|p0m0p0s1|r1:alz count=3000 rep=6,7,14 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P6|1|nc;P6|1|nc;P6|1|nc|p0m0p0s0|r1:alnz count=20000 rep=6,12,57 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P6|1|nc;P6|1|nc;P6|2|coll|p0m0p0s1|r1:alz count=3000 rep=6,8,12 bfs=3000 FULL-SINGLE-ORBIT impure=0 stab=5 int=true
+  KEY NL|P6|1|nc;P6|1|nc;P6|2|nc|p0m0p0s0|r1:alnz count=45000 rep=6,12,59 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P6|1|nc;P6|1|nc;P6|2|nc|p0m0p0s1|r1:alz count=6000 rep=6,12,20 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P6|1|nc;P6|2|coll;P6|2|nc|p0m0p0s1|r1:alz count=6000 rep=6,8,14 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P6|1|nc;P6|2|nc;P6|2|nc|p0m0p0s0|r1:alnz count=45000 rep=6,12,85 bfs=15000 CAPPED(purity-sample) impure=0
+  KEY NL|P6|1|nc;P6|2|nc;P6|2|nc|p0m0p0s1|r1:alz count=6000 rep=6,12,19 bfs=3000 CAPPED(purity-sample) impure=0
+  KEY NL|P6|2|nc;P6|2|nc;P6|2|nc|p0m0p0s0|r1:alnz count=20000 rep=6,13,82 bfs=15000 CAPPED(purity-sample) impure=0
+RESULT q=5: classes=60 full=35 impure=0 ms=2154

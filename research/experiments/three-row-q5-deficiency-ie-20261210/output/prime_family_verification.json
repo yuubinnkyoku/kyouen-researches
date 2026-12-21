@@ -1,0 +1,92 @@
+{
+ "components": {
+  "formulas": {
+   "equation_checks": 800,
+   "violations": [],
+   "status": "OK"
+  },
+  "catalog_cross_check": {
+   "prime_s_family_sizes_m4_45": {},
+   "violations": [],
+   "status": "OK"
+  },
+  "growth": {
+   "100": {
+    "prime_family_templates": 3,
+    "prime_family_circles": 62,
+    "n6c_exact": 2220,
+    "family_fraction": 0.027927927927927927,
+    "circles_over_m2_over_logm": 0.02855205515312617
+   },
+   "200": {
+    "prime_family_templates": 7,
+    "prime_family_circles": 540,
+    "n6c_exact": 9320,
+    "family_fraction": 0.05793991416309013,
+    "circles_over_m2_over_logm": 0.0715272844483985
+   },
+   "500": {
+    "prime_family_templates": 24,
+    "prime_family_circles": 5545,
+    "n6c_exact": 60124,
+    "family_fraction": 0.09222606612999801,
+    "circles_over_m2_over_logm": 0.1378400076230042
+   },
+   "1000": {
+    "prime_family_templates": 61,
+    "prime_family_circles": 27266,
+    "n6c_exact": 244258,
+    "family_fraction": 0.11162786889272817,
+    "circles_over_m2_over_logm": 0.18834685543672694
+   },
+   "2000": {
+    "prime_family_templates": 123,
+    "prime_family_circles": 118023,
+    "n6c_exact": 981852,
+    "family_fraction": 0.12020447073489691,
+    "circles_over_m2_over_logm": 0.2242703277456338
+   },
+   "2500": {
+    "prime_family_templates": 156,
+    "prime_family_circles": 187382,
+    "n6c_exact": 1541140,
+    "family_fraction": 0.12158661769858677,
+    "circles_over_m2_over_logm": 0.23457366233700377
+   },
+   "5000": {
+    "prime_family_templates": 303,
+    "prime_family_circles": 760883,
+    "n6c_exact": null,
+    "family_fraction": null,
+    "circles_over_m2_over_logm": 0.25922350028257446
+   },
+   "10000": {
+    "prime_family_templates": 589,
+    "prime_family_circles": 2968738,
+    "n6c_exact": null,
+    "family_fraction": null,
+    "circles_over_m2_over_logm": 0.27343087455219833
+   },
+   "20000": {
+    "prime_family_templates": 1099,
+    "prime_family_circles": 11445143,
+    "n6c_exact": null,
+    "family_fraction": null,
+    "circles_over_m2_over_logm": 0.28336707809373995
+   }
+  },
+  "per_prime_lemma": {
+   "1000": {
+    "primes_le_m/100": 1,
+    "violations": [],
+    "status": "OK"
+   },
+   "5000": {
+    "primes_le_m/100": 6,
+    "violations": [],
+    "status": "OK"
+   }
+  }
+ },
+ "all_ok": true
+}

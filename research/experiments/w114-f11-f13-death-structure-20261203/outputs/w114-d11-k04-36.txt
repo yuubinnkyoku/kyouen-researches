@@ -1,0 +1,86 @@
+# w114 Theorem D11: dead_11 <=> killer_11 ∨ collision_11 (odd prime f: NO flag — x^f ≡ -1 solvable everywhere relevant)
+# block primes {} (2-part only), slack {11} (depth 2, NOT block: image_11(11) > 1 class), conflicts {3,23}, B-type POSSIBLE (v2(11-1) > 0)
+# refined form: tw11s (pin-aware: j=111 ∧ v_11(m)=2 ∧ σ=ε_11) ∨ tw3c (A3 ∧ nsA3 off ∧ 3|k) ∨ tw23c (A23 ∧ nsA23 off ∧ 23|k)
+# naive form replaces tw11s by A_121-off — naive-exactness φ(11^2) | 11 fails, so FPs predicted iff 121 ∈ sD realizable
+
+k=4 npgl M=12 patterns=4 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=4 gsplit M=24 patterns=8 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=5 npgl M=60 patterns=12 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=5 gsplit M=120 patterns=18 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=6 npgl M=60 patterns=8 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=6 gsplit M=120 patterns=12 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=7 npgl M=210 patterns=12 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=7 gsplit M=420 patterns=24 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=8 npgl M=168 patterns=16 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=8 gsplit M=336 patterns=24 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=9 npgl M=504 patterns=24 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=9 gsplit M=1008 patterns=32 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=10 npgl M=360 patterns=27 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=10 gsplit M=720 patterns=36 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=11 npgl M=990 patterns=18 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=11 gsplit M=1980 patterns=36 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=12 npgl M=660 patterns=16 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=12 gsplit M=1320 patterns=32 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=13 npgl M=1716 patterns=24 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=13 gsplit M=3432 patterns=36 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=14 npgl M=1092 patterns=24 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=14 gsplit M=2184 patterns=36 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=15 npgl M=2730 patterns=24 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=15 gsplit M=5460 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=16 npgl M=1680 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=16 gsplit M=3360 patterns=64 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=17 npgl M=4080 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=17 gsplit M=8160 patterns=60 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=18 npgl M=2448 patterns=32 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=18 gsplit M=4896 patterns=40 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=19 npgl M=5814 patterns=18 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=19 gsplit M=11628 patterns=36 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=20 npgl M=3420 patterns=36 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=20 gsplit M=6840 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=21 npgl M=7980 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=21 gsplit M=15960 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=22 npgl M=4620 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=22 gsplit M=9240 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=23 npgl M=10626 patterns=24 dead11=8 (killer=0 [B=0], collision=8) collapse-check=8
+k=23 gsplit M=21252 patterns=48 dead11=16 (killer=0 [B=0], collision=16) collapse-check=16
+k=24 npgl M=6072 patterns=32 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=24 gsplit M=12144 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=25 npgl M=13800 patterns=60 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=25 gsplit M=27600 patterns=80 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=26 npgl M=7800 patterns=54 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=26 gsplit M=15600 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=27 npgl M=17550 patterns=36 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=27 gsplit M=35100 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=28 npgl M=9828 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=28 gsplit M=19656 patterns=96 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=29 npgl M=21924 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=29 gsplit M=43848 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=30 npgl M=12180 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=30 gsplit M=24360 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=31 npgl M=26970 patterns=24 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=31 gsplit M=53940 patterns=48 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=32 npgl M=14880 patterns=64 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=32 gsplit M=29760 patterns=80 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=33 npgl M=32736 patterns=60 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=33 gsplit M=65472 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=34 npgl M=17952 patterns=60 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=34 gsplit M=35904 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=35 npgl M=39270 patterns=72 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=35 gsplit M=78540 patterns=144 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=36 npgl M=21420 patterns=64 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+k=36 gsplit M=42840 patterns=128 dead11=0 (killer=0 [B=0], collision=0) collapse-check=0
+
+# realized patterns: 3043 ; dead_11: 24 ; alive_11: 3019
+# D11 predicate (killer ∨ collision) vs truth: 3043 OK, 0 VIOLATIONS
+# refined form (tw11s pin-aware ∨ tw3c ∨ tw23c) vs truth: 3043 OK, 0 VIOLATIONS
+# naive form (tw11s -> A_121 off) vs truth: 3043 OK, 0 FALSE-POSITIVE, 0 MISS ; FP cls j=0:0 j=1:0 j>=2:0
+# W11 (refined ⟹ dead): 24 OK, 0 VIOLATIONS
+# blocking rules B11 vs brute force: 39625 OK, 0 VIOLATIONS
+# construction: alive 3019 OK / 0 FAIL ; dead: local-fail 24 (collision expected), verification-fail 0 (killer expected)
+# collision deaths: 3-collision 0, P-collision 24 ; collision-vs-localfail cross-check: MATCH
+# killers: A-type 0, B-type 0 (B predicted POSSIBLE: v2(11-1) > 0) ; structure: slack-source 0, pinned-only 0 (P5 predicts 0), fail 0
+# witnesses: 24 OK, 0 VIOLATIONS (allowed set {2,3,11,23})
+# transfer (f4,11): AA:341 AD:8 DA:2678 DD:16
+# witness distribution: [23]:24
+(node:317) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

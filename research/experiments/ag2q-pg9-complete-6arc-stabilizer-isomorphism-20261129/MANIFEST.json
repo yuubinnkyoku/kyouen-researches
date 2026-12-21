@@ -1,0 +1,68 @@
+{
+ "experiment": "ag2q-pg9-complete-6arc-stabilizer-isomorphism-20261129",
+ "declaration_commit": "5e6df2e2755c5c3b1400b493facdda21d3ae09a3",
+ "head_pin": "b74d313c6944729030e8f1a57b058325554d1bca",
+ "provenance": {
+  "gfpg.py": "verbatim copy from research/experiments/ag2q-pg-6arc-counting-trichotomy-20261129/ (K1430 kit)",
+  "exp_pg6arc.py": "verbatim copy from research/experiments/ag2q-pg-6arc-counting-trichotomy-20261129/ (K1430 kit)",
+  "pg9_single_orbit.json": "verbatim copy of K1430 published output (calibration input)"
+ },
+ "files": [
+  {
+   "path": "stab_identify.py",
+   "sha256": "0f386914a5e2966cdd3108036e2bed110ca20f4ab02ab5073983269448b9b8b9",
+   "bytes": 13520
+  },
+  {
+   "path": "verify_stab_independent.py",
+   "sha256": "58e8361be05afa7c690e50244b766afa285b126d389e7cb04884e5e4eaf4c005",
+   "bytes": 13618
+  },
+  {
+   "path": "gfpg.py",
+   "sha256": "cb502306fabb4aef53705fb2fdc0a13dc0e5fdb36522d3e263f51ddbfc91631f",
+   "bytes": 9671
+  },
+  {
+   "path": "exp_pg6arc.py",
+   "sha256": "5341ca43a980fc84da87d2748b424cdca4963d3bfdb5bb035403ddd9792b25f0",
+   "bytes": 32652
+  },
+  {
+   "path": "pg9_single_orbit.json",
+   "sha256": "0e6bbb576a92b7be62dacdef5f9256c5d06214fb089561e19951d8593fc9ee8b",
+   "bytes": 1300
+  },
+  {
+   "path": "PROOF.md",
+   "sha256": "5207aa5ec60b771bb862720f571ead1f748920aa6514857379e8e4bcb5add1b4",
+   "bytes": 5291
+  },
+  {
+   "path": "README.md",
+   "sha256": "553fe95a58078aa124040d8aa13adc9fe2ac7838f3b7860391fdc4637d84d124",
+   "bytes": 1520
+  },
+  {
+   "path": "fresh_run.sh",
+   "sha256": "7415fe3dc8afcf8f205045f0e69e65dfe2a8d7092a03a1a949d9106417f9f7bd",
+   "bytes": 699
+  },
+  {
+   "path": "DECLARATION.md",
+   "sha256": "b3a8ac2a86541bc9346e544817c2c5568f03f12a9a2bb9b6bd8225273551ee5a",
+   "bytes": 2956
+  },
+  {
+   "path": "out/stab_identify.json",
+   "sha256": "847ed8699b2a2a7e6c62507d7a66c877a67498005015c8a3d59d7473c19f243b",
+   "bytes": 4045
+  },
+  {
+   "path": "out/verify_independent.json",
+   "sha256": "a68534dbf4f0c8c1076fc5eca2abb2e11e88f5044213d15c01cf9cce28a90380",
+   "bytes": 1129
+  }
+ ],
+ "note": "MANIFEST.json itself is not pinned (added last)."
+}

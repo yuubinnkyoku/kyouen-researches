@@ -1,0 +1,25 @@
+{
+ "round": "round27 b=7 re-hunt + b=7 m=14..17 sweep + (2,6,10) (2026-12-08)",
+ "method": "catalog cross-check + structure on top of catalog-free Fraction checks (all 4-subsets)",
+ "fraction_checks": {
+  "w40_22_s777.json": {
+   "quads_checked": 91390,
+   "forbidden": 0,
+   "safe": true
+  }
+ },
+ "checks": [
+  {
+   "file": "w40_22_s777.json",
+   "size": 40,
+   "catalog_quads": 478263,
+   "contained": 0,
+   "row_sizes": "3,3,3,3,3,3,3,3,3,3,3,3,2,2",
+   "sum2": 38,
+   "distinct": 38,
+   "max": 41,
+   "bound": 41,
+   "verdict": "PASS"
+  }
+ ]
+}

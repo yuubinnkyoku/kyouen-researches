@@ -1,0 +1,38 @@
+# e6 second-host re-exec: determinism and byte-comparison record
+# Host: sandbox host 2 (non-mount), node v22.23.5, 2026-12-10 ~03:54Z
+
+== runs ==
+node scripts/e6_zclass_three_unit.js > run1  (exit 0, ~2.9 s, stderr: UNDICI experimental warning only)
+node scripts/e6_zclass_three_unit.js > run2  (exit 0, ~2.9 s, stderr: same warning only)
+
+run1 == run2 byte-identical (cmp): IDENTICAL
+sha256(run1) = sha256(run2) = 44121319b9378562f8f4d4f3769553243c12474f91e2275716dc919b681f44fa  (31,311 B)
+
+== comparison with the published kit logs ==
+published output/run1/e6.log == published output/run2/e6.log (git blob 0de65738...)
+run1 == published run1: IDENTICAL (cmp, 0 bytes differ)
+run2 == published run2: IDENTICAL (cmp, 0 bytes differ)
+No trailing-newline divergence: published e6 logs keep the raw stdout bytes.
+
+== in-run gates (both runs) ==
+S0 input pins 9/9 PIN OK (7 e3 files + e4.log + e5.log);
+S1 branches 110; S2 all 95 candidates scooped under Lemma A' (0 unscooped);
+S3 census 412 points re-verified;
+S4 z-class enumeration: classes 117,170; bound match vs e4.log 95/95;
+   prime-power solution-list checks 19,721; dichotomy failures 0;
+S5 census + Lemma A/B unit checks 1,552, soft-both 160;
+   e4-style known match 95/95; canonical known sum 193;
+S6 orbit walk single-class checks; S7 small-window sweep;
+S8 target ledgers; S9 95-branch summary with e5 full reproduction
+   (e5.log S9 rows parsed 95, e5-MIXED decomposition, e5-scooped 20/20
+   type-identical and DEAD-free). TOTAL_BAD=0 (both runs).
+
+== reproduced headline numbers (K1996/K1997) ==
+scooped 95/95 (e5 was 20/95); DEAD 37,974 classes (v3(g)=0 unrealizable);
+MIXED 44,254; boundLive 79,196; dichotomy 0 failures;
+neither-orbit bound updates incl. neg(17305348,12046613) 18144->4788,
+pos(301729,60817) 14688->6180, pos(2026009,53353) 7344->3586,
+pos(577,145) 6732->1728, pos(89,17) 208->36, neg(2137,1220) 144->18;
+MIXED=0 branches: 0; hard-neither: pos(121138,35369) 6/6, pos(1465,2) 36/36,
+pos(8875105,825266) 36/36, neg(3809,3137)/neg(949,493) 2/22.
+No claims changed; 11x11 UNKNOWN; verdicts not consumed.

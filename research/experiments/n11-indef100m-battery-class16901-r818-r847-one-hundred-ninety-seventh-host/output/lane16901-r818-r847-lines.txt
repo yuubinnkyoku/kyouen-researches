@@ -1,0 +1,21 @@
+# Upstream lane-log lines (source: class-16901 lane log, byte-identical to the published 158th-host kit's output/lane16901.log; verified line-by-line against main at publication time)
+
+## r818 pinned-battery INDET lines (log lines 29-32)
+14:52:28 START r818 key=1155454779397242882:131072 legal=97
+14:54:36 r818 15M 4/4 INDET -> 30M escalation
+14:58:56 r818 30M 4/4 node-exact INDET (gate-indef-30m)
+15:01:08 r818 third INDET at 30M
+
+## r847 pinned-battery INDET lines (log lines 220-225, incl. interleaved EXPLORATORY r818 lines verbatim)
+18:35:25 START r847 key=1152922054362923008:288 legal=91
+18:37:23 r847 15M 4/4 INDET -> 30M escalation
+18:38:36 EXPLORATORY r818 100M 4-pass start (not part of pinned battery)
+18:44:48 r847 30M 4/4 node-exact INDET (gate-indef-30m)
+18:45:34 EXPLORATORY r818 100M 4/4 node-exact [97,0,100000000,2,31239701]
+18:47:25 r847 third INDET at 30M
+
+## Exploratory 100M completion lines by the 155th/158th hosts (log lines 227, 235, 247, 249; line 168 was an earlier r818 exploratory start whose completion was not logged before an environment rotation, relaunched at line 222)
+18:48:07 EXPLORATORY r847 100M 4-pass start (not part of pinned battery)
+18:57:54 EXPLORATORY r847 100M 4/4 node-exact [91,0,100000000,1,33154651]
+19:05:34 EXPLORATORY r818 thirdx pair node-identical cap=100000000 [2,36984239]
+19:14:01 EXPLORATORY r847 thirdx pair node-identical cap=100000000 [1,38788872]

@@ -1,0 +1,68 @@
+{
+ "batch_summary_schema": "n11-twentyfourth-remainder-k05-reescalation-summary-v1",
+ "calibration": {
+  "budget": 2000000,
+  "forbidden_quadruples": 95670,
+  "key": "1153485622925590528:0",
+  "nodes": 2000000,
+  "published_value_agreement": "values identical to the published twenty-third remainder kit calibration (result 0, nodes 2,000,000, fq 95,670); pre-declaration scratch run disclosed in the declaration; raw sha256 05ce2090 byte-identical to the published twenty-third remainder kit calibration raw on this host",
+  "result": 0,
+  "wall_s": 9
+ },
+ "claim_status": "escalation bookkeeping only; no verdict claimed or consumed; 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (34269 included) remain UNKNOWN",
+ "declaration_commit": "bd88a8e203f0117b02401fc2d182bdfaf2ac073c",
+ "disclosures": [
+  "stage-1 was not repeated: the published twentieth escalation kit 44290797 stage-1 2M cold pairs remain the standing stage-1 record for all four keys",
+  "pre-declaration scratch calibration disclosed in the declaration (values match; raw byte-identical to the published twenty-third remainder kit calibration raw)",
+  "input rows byte-identical to the published twenty-third remainder reescalation kit (MANIFEST sha match: k05 cda90fe6, k06 c852ac2a, k07 6ab85ee0, k08 9413c81e, cal-u01 52d79efc)",
+  "the head basis of this Part is d1d68c24 (6912/230/6682, k04 941211 15M adoption, reaudited 4b2dff1e); concurrently-owned lanes may move the head in parallel - path-independent of this Part",
+  "owner unions inherited from the published twenty-third remainder escalation batch-summary (graph-invariant, recomputed there from graph 54f9c364), not recomputed on this host",
+  "k05 resolved at nodes 10,959,413 = 73.1% of the 15M budget (k04 99.0%, k02 53.6%, k03 17.3% in this chain so far); recorded as an experiment fact, not a prediction about k06-k08"
+ ],
+ "head_basis": {
+  "loss": 6682,
+  "rows": 6912,
+  "sha256": "d1d68c24",
+  "win": 230
+ },
+ "keys": {
+  "k05": {
+   "at15m": {
+    "nodes": 10959413,
+    "pair": "node-identical",
+    "result": 1,
+    "wall_s_pair": ["61", "61"]
+   },
+   "key": "1152921504624672770:68719476736",
+   "legal": 84,
+   "owner_union": ["34080", "34081", "34269", "34903"],
+   "s5_index": 956329,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k06": {
+   "at15m": "not escalated (WIN-stop fired at k05)",
+   "key": "1152921504624676864:68719476736",
+   "legal": 88,
+   "owner_union": ["34207", "34269", "34912"],
+   "s5_index": 957713,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k07": {
+   "at15m": "not escalated (WIN-stop fired at k05)",
+   "key": "1152921508919640064:68719476736",
+   "legal": 76,
+   "owner_union": ["34255", "34266", "34269"],
+   "s5_index": 958080,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k08": {
+   "at15m": "not escalated (WIN-stop fired at k05)",
+   "key": "1152921504607899648:73014444032",
+   "legal": 76,
+   "owner_union": ["34269", "34912"],
+   "s5_index": 958143,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  }
+ },
+ "runner": "jsreplay replica sha256 84585617 (fetched fresh from main at declaration time, sha-verified on this host), fresh cold solver per row, budget-pinned --only=5 --memo=22"
+}

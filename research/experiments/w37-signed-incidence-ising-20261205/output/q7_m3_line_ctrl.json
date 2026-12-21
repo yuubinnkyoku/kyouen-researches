@@ -1,0 +1,34 @@
+{
+ "q": 7,
+ "m": 3,
+ "side": "line",
+ "hemisystem_value": 4.0,
+ "c": -2,
+ "n_spins": 400,
+ "n_blocks": 400,
+ "sweeps": 12000,
+ "target_size": 150,
+ "attempts": [
+  {
+   "seed": 0,
+   "energy": 280.0,
+   "exact_violations": 70,
+   "worst_deficit": 2
+  },
+  {
+   "seed": 1,
+   "energy": 424.0,
+   "exact_violations": 106,
+   "worst_deficit": 2
+  },
+  {
+   "seed": 2,
+   "energy": 408.0,
+   "exact_violations": 102,
+   "worst_deficit": 2
+  }
+ ],
+ "found": false,
+ "best_energy_seen": 280.0,
+ "wall_s": 550.1
+}

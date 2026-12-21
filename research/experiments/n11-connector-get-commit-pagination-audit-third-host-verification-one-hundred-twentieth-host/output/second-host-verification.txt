@@ -1,0 +1,39 @@
+[0] input integrity: the 119th kit 1's five published files
+    and the three closeout outputs its script pins are
+    git-blob-sha1-exact at the repo root (8/8 pins)
+[1] unchanged re-execution: the published 119th kit 1 script
+    re-run twice from the repo root exits 0 and both runs
+    are byte-identical to its published output (third host)
+    for the pagination-audit content)
+[2] prose-vs-data: the 119th kit 1 embeds 8 pins and 6 live
+    entries; the 118th audited set recounts at 34 commits /
+    469 paths with addsSum == stats.additions 34/34; all
+    audited prose phrases are found in its published bytes
+[3] third live re-collection: 70f5d345 / 0bb735da / d297d74d
+    and 4a3ae64b / e76848be / c158558e re-collected
+    pagination-aware at the 120th-host verification HEAD
+    match the 119th kit 1's embedded live data exactly (6/6:
+    page sizes, stats.additions, complete file lists).
+    Instrument note: the connector now returns additions =
+    null for 3 binary .npy entries of 0bb735da where the
+    119th kit 1's embedded data has 0; with the disclosed
+    null -> 0 normalization the match is exact and
+    stats.additions is unaffected
+[4] negative controls A-C all fire; no-op guards in place
+
+FAILURES: 0
+
+Audit stands: the 119th kit 1's published bytes are
+blob-exact at the current HEAD, its script re-executes
+byte-identically on a third host, its prose claims recount
+exactly (8 pins, 6 live entries, 34/469 audited set), and
+a fresh pagination-aware live re-collection matches its
+embedded data 6/6 (with the disclosed null -> 0 additions
+normalization for 3 binary entries).
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

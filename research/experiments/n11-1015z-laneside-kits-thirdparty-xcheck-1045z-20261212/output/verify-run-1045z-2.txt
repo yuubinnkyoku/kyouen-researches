@@ -1,0 +1,22 @@
+OK   X1 kitA MANIFEST rehash 133/133 (expect 133)
+OK   X2 kitB MANIFEST rehash 14/14 (expect 14)
+OK   X3 kitA verifier run1 exit 0 (got 0)
+OK   X3 kitA verifier run2 exit 0 (got 0)
+OK   X3 kitA verifier run1 == run2 byte-identical
+OK   X3 kitA rerun == published selfcontained-1 (path echo normalized)
+OK   X3 kitA rerun == published selfcontained-2 (path echo normalized)
+OK   X3 kitA FINAL line == 30/0/5 (got FINAL2041723LANESIDE_OK=30 BAD=0 PENDING=5)
+OK   X4 git blob SHA transport 149/149 (expect 149)
+# KIT0900Z_DIR=/home/user/work/x0900z/kit
+# REGISTRY_CSV=/home/user/work/x1015z/registry.csv
+OK   X5 kitB xcheck run1 exit 0 (got 0)
+OK   X5 kitB xcheck run2 exit 0 (got 0)
+OK   X5 kitB xcheck run1 == run2 byte-identical
+OK   X5 kitB xcheck rerun == published xcheck-independent.txt byte-identical
+OK   X5 kitB xcheck final == OK=34 BAD=0 (got XCHECK0900Z_IND_OK=34 BAD=0)
+OK   X6 cross-kit shared-row identity 40/40 (expect 40)
+OK   X7 kitA verifier sha256 == 2d94819e...
+OK   X7 kitA MANIFEST sha256 == 4842b32e...
+OK   X7 kitB xcheck_independent.py sha256 == 2e081a99...
+OK   X7 kitB MANIFEST sha256 == e651d39a...
+XCHECK1045Z_OK=19 BAD=0 SKIP=0

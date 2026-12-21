@@ -1,0 +1,23 @@
+part A: theory (identities, laws, BAND-FINAL, witness, GEN-THIGH)
+part A done: {"bfinal_bound": 195960, "bfinal_full": 703924, "cmp_law": 5184, "disk_id": 4512, "lat_census": 120, "lat_row": 840, "lat_small_domains": 20, "lat_small_pairs": 12289, "mod4": 4512, "suffix_recompute": 72352, "witness": 589}
+part B/C: baseline replication + band walk measurement
+part B/C fill 6 done
+part B/C fill 12 done
+part B/C fill 24 done
+part B/C fill 36 done
+part B/C fill 48 done
+part B/C fill 61 done
+part B/C fill 73 done
+part B/C fill 85 done
+part B/C fill 97 done
+part B/C fill 109 done
+part B/C fill 115 done
+part B/C family cluster done
+part B/C family rows done
+part B/C family checker done
+part B/C done: unres_empty=114309 band_pairs=12209 certified=10665
+part D: pipeline accounting
+mean band probes 1583308/12209 = 129.6837 vs window 1010154/12209 = 82.7385
+residue brute 761075 vs walk 2212059
+bandwalk pipeline 4498263 vs pipeline1 10139519 vs naive 51612288
+BANDWALK_OK checks=3765845 failures=0

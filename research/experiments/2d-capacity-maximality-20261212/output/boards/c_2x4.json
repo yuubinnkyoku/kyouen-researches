@@ -1,0 +1,38 @@
+{
+ "a": 2,
+ "b": 4,
+ "n": 8,
+ "nCol": 2,
+ "nCirc": 8,
+ "levels": [
+  {
+   "T": 6,
+   "status": "UNSAT",
+   "nodes": 92,
+   "ms": 0
+  },
+  {
+   "T": 5,
+   "status": "SAT",
+   "nodes": 11,
+   "ms": 0,
+   "witness": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "witnessOrig": [
+    0,
+    1,
+    2,
+    5,
+    7
+   ],
+   "verified3d": true
+  }
+ ],
+ "reordered": false,
+ "capacity": 5
+}

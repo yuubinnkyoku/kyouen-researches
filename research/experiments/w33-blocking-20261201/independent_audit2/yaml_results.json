@@ -1,0 +1,296 @@
+{
+ "targets": [
+  "research/knowledge/items/K1465-w33-blocking-number-eleven.md",
+  "research/knowledge/items/K1466-uniform-board-blocking-number-table.md",
+  "research/knowledge/items/K1467-ag2q-minimum-blocking-sets.md"
+ ],
+ "known_relation_targets_found": {
+  "K1463": "research/knowledge/items/K1463-w33-s1-partial-ovoid-spectrum.md",
+  "K1365": "research/knowledge/items/K1365-blocking-duality.md",
+  "K1466": "research/knowledge/items/K1466-uniform-board-blocking-number-table.md",
+  "K1465": "research/knowledge/items/K1465-w33-blocking-number-eleven.md",
+  "K1467": "research/knowledge/items/K1467-ag2q-minimum-blocking-sets.md",
+  "K1369": "research/knowledge/items/K1369-blocking-duality-four-boards.md",
+  "K1358": "research/knowledge/items/K1358-all-s-maximal-parity-table.md"
+ },
+ "items": [
+  {
+   "path": "research/knowledge/items/K1465-w33-blocking-number-eleven.md",
+   "errors": [],
+   "warnings": [],
+   "facts": {
+    "id": "K1465",
+    "fields": [
+     "aliases",
+     "artifacts",
+     "evidence",
+     "id",
+     "kind",
+     "relations",
+     "scope",
+     "status",
+     "title",
+     "topics"
+    ],
+    "kind": "proposition",
+    "status": "computed",
+    "kind_status_legal": true,
+    "topics": [
+     "geometry",
+     "maximum-safe",
+     "statistics",
+     "certificates"
+    ],
+    "aliases": [
+     "blocking number of W(3,3) equals 11",
+     "360 minimum blocking sets of GQ(3,3)",
+     "largest line-free set of W(3,3) has 29 points"
+    ],
+    "artifacts": [
+     {
+      "path": "research/experiments/w33-blocking-20261201/scripts/w33_blocking_family.py",
+      "role": "solver",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/output/w33_blocking_family.json",
+      "role": "data",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_struct2/result.json",
+      "role": "certificate",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_dual/result.json",
+      "role": "certificate",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_near/result.json",
+      "role": "certificate",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_maxset/result.json",
+      "role": "certificate",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_machinery/result.json",
+      "role": "verifier",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_lit/LIT.md",
+      "role": "source",
+      "exists": true,
+      "inside_repo": true
+     }
+    ],
+    "relations": [
+     {
+      "type": "depends_on",
+      "target": "K1463",
+      "note": "W(3,3) の最大 partial ovoid が 7 であること（サイズ 10 の ovoid が無いこと）を使う"
+     },
+     {
+      "type": "related",
+      "target": "K1365",
+      "note": "補集合双対性。極大安全集合と極小ブロッキング集合の対応"
+     },
+     {
+      "type": "related",
+      "target": "K1466",
+      "note": "一様盤のブロッキング数クロスボード表"
+     }
+    ],
+    "colon_space_hits": [],
+    "colon_space_unquoted_count": 0,
+    "colon_space_total": 0
+   },
+   "ok": true
+  },
+  {
+   "path": "research/knowledge/items/K1466-uniform-board-blocking-number-table.md",
+   "errors": [],
+   "warnings": [],
+   "facts": {
+    "id": "K1466",
+    "fields": [
+     "aliases",
+     "artifacts",
+     "evidence",
+     "id",
+     "kind",
+     "relations",
+     "scope",
+     "status",
+     "title",
+     "topics"
+    ],
+    "kind": "computation",
+    "status": "computed",
+    "kind_status_legal": true,
+    "topics": [
+     "geometry",
+     "statistics",
+     "maximum-safe",
+     "verification"
+    ],
+    "aliases": [
+     "cross-board blocking number table",
+     "tau equals number of points minus K",
+     "extremal count versus total minimal blocking sets"
+    ],
+    "artifacts": [
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_table/TABLE.md",
+      "role": "data",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_table/table.json",
+      "role": "data",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/result.json",
+      "role": "certificate",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_table/identity_check.json",
+      "role": "verifier",
+      "exists": true,
+      "inside_repo": true
+     }
+    ],
+    "relations": [
+     {
+      "type": "depends_on",
+      "target": "K1365",
+      "note": "補集合双対性（極大安全集合 ↔ 極小ブロッキング集合）"
+     },
+     {
+      "type": "related",
+      "target": "K1465",
+      "note": "W(3,3) の tau = 11 と 360 個の最小ブロッキング集合"
+     },
+     {
+      "type": "related",
+      "target": "K1467",
+      "note": "AG(2,q) の tau = 2q−1 と極値集合の構造（q=4 で単一直線型、q=5 で直線を含まない型）"
+     },
+     {
+      "type": "related",
+      "target": "K1369",
+      "note": "4 盤での極大数・極小ブロッキング数一致の確認"
+     },
+     {
+      "type": "related",
+      "target": "K1358",
+      "note": "極大パリティと最大 Grundy のクロスボード表（別の不変量）"
+     }
+    ],
+    "colon_space_hits": [],
+    "colon_space_unquoted_count": 0,
+    "colon_space_total": 0
+   },
+   "ok": true
+  },
+  {
+   "path": "research/knowledge/items/K1467-ag2q-minimum-blocking-sets.md",
+   "errors": [],
+   "warnings": [],
+   "facts": {
+    "id": "K1467",
+    "fields": [
+     "aliases",
+     "artifacts",
+     "evidence",
+     "id",
+     "kind",
+     "relations",
+     "scope",
+     "status",
+     "title",
+     "topics"
+    ],
+    "kind": "computation",
+    "status": "computed",
+    "kind_status_legal": true,
+    "topics": [
+     "geometry",
+     "statistics",
+     "maximal-safe"
+    ],
+    "aliases": [
+     "minimum blocking sets of the affine plane",
+     "tau(AG(2,q)) equals 2q-1",
+     "line-free minimum blocking sets exist for q=5"
+    ],
+    "artifacts": [
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/result.json",
+      "role": "data",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/SUMMARY.md",
+      "role": "data",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/ag2_tau_exact.py",
+      "role": "solver",
+      "exists": true,
+      "inside_repo": true
+     },
+     {
+      "path": "research/experiments/w33-blocking-20261201/independent_ag_tau/ag2q5_structure.json",
+      "role": "data",
+      "exists": true,
+      "inside_repo": true
+     }
+    ],
+    "relations": [
+     {
+      "type": "related",
+      "target": "K1466",
+      "note": "一様盤のブロッキング数表。本項はアフィン平面の行の構造を詳述する"
+     },
+     {
+      "type": "depends_on",
+      "target": "K1365",
+      "note": "補集合双対性（最大の直線を含まない集合 = 最小ブロッキング集合の補集合）"
+     },
+     {
+      "type": "related",
+      "target": "K1465",
+      "note": "W(3,3) の tau = 11 と対照的な「直線がブロッキングでない」盤の例"
+     }
+    ],
+    "colon_space_hits": [],
+    "colon_space_unquoted_count": 0,
+    "colon_space_total": 0
+   },
+   "ok": true
+  }
+ ],
+ "all_ids_count": 1345,
+ "all_ok": true
+}

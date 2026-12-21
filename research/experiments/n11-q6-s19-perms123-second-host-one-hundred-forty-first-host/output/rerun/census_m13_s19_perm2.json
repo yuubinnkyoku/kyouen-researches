@@ -1,0 +1,64 @@
+{
+ "summary": "mu6-mu-level-full-census",
+ "q": 6,
+ "m": 13,
+ "sigma": 19,
+ "perms": 4,
+ "permRange": [
+  2,
+  3
+ ],
+ "total": {
+  "pairs": 920205,
+  "quickfail": 485861,
+  "searched": 434344,
+  "unknown": 0,
+  "witnessPairs": 2032,
+  "solutions": 5902
+ },
+ "arrangements": [
+  {
+   "perm": 2,
+   "profile": [
+    5,
+    5,
+    4,
+    5
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    5,
+    5
+   ],
+   "completion": [],
+   "fixSizes": [
+    5,
+    4
+   ],
+   "pairs": 920205,
+   "quickfail": 485861,
+   "searched": 434344,
+   "eliminated": 432312,
+   "unknown": 0,
+   "witnessPairs": 2032,
+   "solutions": 5902,
+   "reachedFill": 2032,
+   "fill_stats": {
+    "max": 36,
+    "sum": 6025
+   },
+   "nodes_stats": {
+    "max": 237,
+    "sum": 3068564
+   }
+  }
+ ],
+ "ms": 11500
+}

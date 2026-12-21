@@ -1,0 +1,1757 @@
+{
+ "audit": "second-host live re-collection of closeout window (fb394c58, 2a6e821a] for audit-17 SH verification (183rd host, nominal)",
+ "collected_utc": "2026-12-07 ~12:05-12:09Z",
+ "collection_head_at_fetch": "f3ac471eedc0ac8fdf05c0eedbe4eca52b41457b",
+ "window_head_pinned": "2a6e821a4151d27848baa3327fcfc044ada0765b",
+ "method": "github_app.get_commit detail=stats perPage=100 (edd3b647=56 files single page at perPage=100; zero-omission normalized: absent deletions key read as 0)",
+ "commits": [
+  {
+   "date": "2026-12-07T10:43:14Z",
+   "msg": "n11 178th host: class-34948 segment 1181-1233 battery [1/3] input (53 row inputs, k18, facts, queue)",
+   "stats": {
+    "additions": 160,
+    "total": 160
+   },
+   "nfiles": 56,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/k18.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1181.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1182.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1183.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1184.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1185.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1186.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1187.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1188.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1189.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1190.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1191.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1192.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1193.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1194.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1195.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1196.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1197.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1198.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1199.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1200.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1201.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1202.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1203.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1204.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1205.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1206.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1207.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1208.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1209.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1210.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1211.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1212.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1213.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1214.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1215.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1216.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1217.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1218.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1219.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1220.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1221.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1222.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1223.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1224.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1225.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1226.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1227.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1228.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1229.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1230.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1231.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1232.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/r1233.input.csv",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/rows1181-1233-facts.txt",
+     "status": "added",
+     "additions": 53,
+     "deletions": 0,
+     "changes": 53
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/queue.txt",
+     "status": "added",
+     "additions": 53,
+     "deletions": 0,
+     "changes": 53
+    }
+   ],
+   "sha": "edd3b647a05acaf7d6295551e6c8dac7e5d623c6"
+  },
+  {
+   "date": "2026-12-07T10:45:12Z",
+   "msg": "n11 179th host: closeout window structural audit 16 - window (19129fa5, fb394c58] 7 commits (includes this session's own audit-15 and indef-100M battery publishes, audited like any other commit), addsSum==additions 7/7 and deletions 7/7 exact, 0 raw-nulls, strictly increasing timestamps (0 reversals/0 ties), linear window (0 merges), FULL blob census: 64/64 changed paths (60 added + 4 modified) git sha1 exact + 60/60 added-file line counts (239,945 bytes, 0 transport failures), 29 gates + 5 tamper controls, 4 runs byte-identical (md5 660c5d9f846dad57f5b868a23ec08b3f); host ordinal moved 178->179 after the parallel 34948 battery took 178th; audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 1699,
+    "total": 1699
+   },
+   "nfiles": 7,
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-16-one-hundred-seventy-ninth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 5,
+     "deletions": 0,
+     "changes": 5
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-16-one-hundred-seventy-ninth-host/README.md",
+     "status": "added",
+     "additions": 100,
+     "deletions": 0,
+     "changes": 100
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-16-one-hundred-seventy-ninth-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 36,
+     "deletions": 0,
+     "changes": 36
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-16-one-hundred-seventy-ninth-host/output/window-audit-data-179.json",
+     "status": "added",
+     "additions": 1257,
+     "deletions": 0,
+     "changes": 1257
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-16-one-hundred-seventy-ninth-host/scripts/closeout-window-structural-audit-16-one-hundred-seventy-ninth-host.py",
+     "status": "added",
+     "additions": 205,
+     "deletions": 0,
+     "changes": 205
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-16-one-hundred-seventy-ninth-host/session-log.md",
+     "status": "added",
+     "additions": 48,
+     "deletions": 0,
+     "changes": 48
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-closeout-window-structural-audit-16-one-hundred-seventy-ninth-host.md",
+     "status": "added",
+     "additions": 48,
+     "deletions": 0,
+     "changes": 48
+    }
+   ],
+   "sha": "3af0034e236eee521a086f4aa1ceb25159d03658"
+  },
+  {
+   "date": "2026-12-07T10:47:42Z",
+   "msg": "n11 178th host: class-34948 segment 1181-1233 battery [1/3r] facts repair - two transcription corruptions in the [1/3] push (r1185/r1213 key separator ':' -> ','), caught by the fetch-back blob-sha verification (published 89252cfe... vs local e65c5f43...); all other 55 [1/3] files verified byte-exact",
+   "stats": {
+    "additions": 2,
+    "deletions": 2,
+    "total": 4
+   },
+   "nfiles": 1,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/rows1181-1233-facts.txt",
+     "status": "modified",
+     "additions": 2,
+     "deletions": 2,
+     "changes": 4
+    }
+   ],
+   "sha": "45c2d0999f931b534f978b22d921767c361268da"
+  },
+  {
+   "date": "2026-12-07T10:48:28Z",
+   "msg": "n11 178th host: class-34948 segment 1181-1233 battery [2/3a] scripts (consolidate, gen_manifest)",
+   "stats": {
+    "additions": 81,
+    "total": 81
+   },
+   "nfiles": 2,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/consolidate_lane34948.py",
+     "status": "added",
+     "additions": 60,
+     "deletions": 0,
+     "changes": 60
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/gen_manifest.py",
+     "status": "added",
+     "additions": 21,
+     "deletions": 0,
+     "changes": 21
+    }
+   ],
+   "sha": "c95ca039600d9278eb38b03deefdd969ef616953"
+  },
+  {
+   "date": "2026-12-07T10:48:52Z",
+   "msg": "n11 178th host: [2/3a-r] repair consolidate_lane34948.py transcription error (stray paren in k18cal.third.txt line)",
+   "stats": {
+    "additions": 1,
+    "deletions": 1,
+    "total": 2
+   },
+   "nfiles": 1,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/consolidate_lane34948.py",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1,
+     "changes": 2
+    }
+   ],
+   "sha": "ff553d40185c3a3af071edb8ab9cc633f9a39c8a"
+  },
+  {
+   "date": "2026-12-07T10:49:41Z",
+   "msg": "n11 178th host: [2/3a-r2] repair consolidate_lane34948.py docstring word order (per-pass raw files)",
+   "stats": {
+    "additions": 1,
+    "deletions": 1,
+    "total": 2
+   },
+   "nfiles": 1,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/consolidate_lane34948.py",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1,
+     "changes": 2
+    }
+   ],
+   "sha": "4f50924e3144f940ea77f068499dc0bf3597a5b5"
+  },
+  {
+   "date": "2026-12-07T10:49:59Z",
+   "msg": "n11 178th host: class-34948 segment 1181-1233 battery [2/3b] scripts (assemble, lane driver) -- pushed via zero-transcription cat pipeline",
+   "stats": {
+    "additions": 276,
+    "total": 276
+   },
+   "nfiles": 2,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/assemble_lane34948.py",
+     "status": "added",
+     "additions": 148,
+     "deletions": 0,
+     "changes": 148
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/lane34948.sh",
+     "status": "added",
+     "additions": 128,
+     "deletions": 0,
+     "changes": 128
+    }
+   ],
+   "sha": "f670f4bbefdad38eeb1114cec56c38db91e8a338"
+  },
+  {
+   "date": "2026-12-07T10:50:48Z",
+   "msg": "n11 178th host: [2/3b-r] repair assemble + lane driver: restore trailing newline stripped by cat pipeline",
+   "stats": {
+    "additions": 2,
+    "deletions": 2,
+    "total": 4
+   },
+   "nfiles": 2,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/assemble_lane34948.py",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1,
+     "changes": 2
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/lane34948.sh",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1,
+     "changes": 2
+    }
+   ],
+   "sha": "5ad8fdac98bedd09dd8b68f0688de2fc7bf1c901"
+  },
+  {
+   "date": "2026-12-07T10:51:10Z",
+   "msg": "n11 178th host: class-34948 segment 1181-1233 battery [2/3c] output: raw-k18cal, results CSV, verify report",
+   "stats": {
+    "additions": 71,
+    "total": 71
+   },
+   "nfiles": 3,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/raw-k18cal.txt",
+     "status": "added",
+     "additions": 9,
+     "deletions": 0,
+     "changes": 9
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/results-gate-34948.csv",
+     "status": "added",
+     "additions": 54,
+     "deletions": 0,
+     "changes": 54
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/verify-report-34948.txt",
+     "status": "added",
+     "additions": 8,
+     "deletions": 0,
+     "changes": 8
+    }
+   ],
+   "sha": "9fa41009b25a61bf82de4d901d40f5f483bcf6e2"
+  },
+  {
+   "date": "2026-12-07T10:51:28Z",
+   "msg": "n11 178th host: class-34948 segment 1181-1233 battery [2/3d] output: lane log, raw third",
+   "stats": {
+    "additions": 355,
+    "total": 355
+   },
+   "nfiles": 2,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/lane34948.log",
+     "status": "added",
+     "additions": 248,
+     "deletions": 0,
+     "changes": 248
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/raw-third.txt",
+     "status": "added",
+     "additions": 107,
+     "deletions": 0,
+     "changes": 107
+    }
+   ],
+   "sha": "4ab34cdf42f267a6b980b3a4e45fbcb133e2a3c9"
+  },
+  {
+   "date": "2026-12-07T10:51:45Z",
+   "msg": "n11 178th host: class-34948 segment 1181-1233 battery [2/3e] output: raw gate passes (all rows, both caps, all passes)",
+   "stats": {
+    "additions": 864,
+    "total": 864
+   },
+   "nfiles": 1,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/raw-gate-passes.txt",
+     "status": "added",
+     "additions": 864,
+     "deletions": 0,
+     "changes": 864
+    }
+   ],
+   "sha": "71b3154100e8ee65f3ff58cfe2a1ed2a5db4be3e"
+  },
+  {
+   "date": "2026-12-07T10:52:25Z",
+   "msg": "n11 178th host: class-34948 segment 1181-1233 battery [3/3] README + MANIFEST-sha256 + session log (53/53 measured, 1 WIN / 52 LOSS / 0 indef, two-impl 53/53, BAD=0, env-reset resume disclosed; audit-only, verdicts NOT consumed, 11x11 UNKNOWN)",
+   "stats": {
+    "additions": 243,
+    "total": 243
+   },
+   "nfiles": 3,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 67,
+     "deletions": 0,
+     "changes": 67
+    },
+    {
+     "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/README.md",
+     "status": "added",
+     "additions": 106,
+     "deletions": 0,
+     "changes": 106
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host.md",
+     "status": "added",
+     "additions": 70,
+     "deletions": 0,
+     "changes": 70
+    }
+   ],
+   "sha": "7025cd06d215e82ed8985e1b82d487b7997f6b9f"
+  },
+  {
+   "date": "2026-12-07T10:56:25Z",
+   "msg": "K1800: planar K_2D(9,13) >= 21 (a=9 column opening at the linear-regime prediction K=m+a-1; SA witness seed 1, Fraction 5985 quads 0 viol by two independent implementations; constructive extension negative for all 14 embeddable published bases, both modes, complete; second-host independent re-verification of 7 published witnesses all safe; upper bound 27 via K1758)",
+   "stats": {
+    "additions": 949,
+    "total": 949
+   },
+   "nfiles": 21,
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/MANIFEST-sha256.txt",
+     "status": "added",
+     "additions": 22,
+     "deletions": 0,
+     "changes": 22
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/README.md",
+     "status": "added",
+     "additions": 71,
+     "deletions": 0,
+     "changes": 71
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/ext_9x13_k21_all.json",
+     "status": "added",
+     "additions": 249,
+     "deletions": 0,
+     "changes": 249
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/ext_9x13_k21_new.json",
+     "status": "added",
+     "additions": 249,
+     "deletions": 0,
+     "changes": 249
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/extend_k23_a9target.js",
+     "status": "added",
+     "additions": 133,
+     "deletions": 0,
+     "changes": 133
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/indep_verify_9x13_k21_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/indep_verify_witness.py",
+     "status": "added",
+     "additions": 53,
+     "deletions": 0,
+     "changes": 53
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/sa_9x13_k21_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/control_cocircular.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/control_collinear.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/wit_7x10_k16_s1.indep.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/wit_7x13_k19_s4.indep.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/wit_8x10_k17_s1.indep.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/wit_8x11_k18_s1.indep.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/wit_8x12_k19_s2.indep.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/wit_8x14_k21_s4.indep.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/shv_indep/wit_8x9_k17_s2.indep.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/verify_9x13_k21_s1.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0,
+     "changes": 12
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/wit_9x13_k21_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/knowledge/items/K1800-planar-k2d-9x13-lower-21.md",
+     "status": "added",
+     "additions": 97,
+     "deletions": 0,
+     "changes": 97
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-a9-column-open.md",
+     "status": "added",
+     "additions": 51,
+     "deletions": 0,
+     "changes": 51
+    }
+   ],
+   "sha": "c852a9c77dd5f90bb793e301fd81ae01f4df579d"
+  },
+  {
+   "date": "2026-12-07T10:56:34Z",
+   "msg": "planar-k2d a8 sweep: (8,12) k=19 SA witness + (8,13) k=20 constructive-extension witness, Fraction-verified; (8,15) k=22 / (8,16) k=23 SA+ext all-negative (data); (8,10) k=18 SA negative; (8,11) third-witness cross-check; catalog pins 8x11/8x12/8x13/8x15/8x16; MANIFEST 259->293 (K1799 evidence backfill)",
+   "stats": {
+    "additions": 2330,
+    "deletions": 9,
+    "total": 2339
+   },
+   "nfiles": 27,
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/MANIFEST-sha256",
+     "status": "modified",
+     "additions": 35,
+     "deletions": 1,
+     "changes": 36
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/README.md",
+     "status": "modified",
+     "additions": 50,
+     "deletions": 7,
+     "changes": 57
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/catalog_sha256.txt",
+     "status": "modified",
+     "additions": 6,
+     "deletions": 1,
+     "changes": 7
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x13_k20_new.json",
+     "status": "added",
+     "additions": 336,
+     "deletions": 0,
+     "changes": 336
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x15_k22_all2.json",
+     "status": "added",
+     "additions": 423,
+     "deletions": 0,
+     "changes": 423
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x15_k22_new2.json",
+     "status": "added",
+     "additions": 423,
+     "deletions": 0,
+     "changes": 423
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x16_k23_all2.json",
+     "status": "added",
+     "additions": 436,
+     "deletions": 0,
+     "changes": 436
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/ext_8x16_k23_new2.json",
+     "status": "added",
+     "additions": 436,
+     "deletions": 0,
+     "changes": 436
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x10_k18_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x10_k18_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x11_k18_s1_cross.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x12_k19_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x12_k19_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x13_k20_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x13_k20_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x15_k22_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x15_k22_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x15_k22_s3.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x16_k23_s1.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/sa_8x16_k23_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_8x11_k18_s1_cross.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0,
+     "changes": 12
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_8x12_k19_s2.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0,
+     "changes": 12
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/verify_8x13_k20_ext.json",
+     "status": "added",
+     "additions": 12,
+     "deletions": 0,
+     "changes": 12
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_8x11_k18_s1_cross.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_8x12_k19_s2.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/output/wit_8x13_k20_ext.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/scripts/extend_k23_a8small.js",
+     "status": "added",
+     "additions": 134,
+     "deletions": 0,
+     "changes": 134
+    }
+   ],
+   "sha": "5681bec012abc00732a547d923959e3e622757cd"
+  },
+  {
+   "date": "2026-12-07T11:00:27Z",
+   "msg": "K1801: planar K_2D(8,12) >= 19 (k=19 SA witness, 3876 quads 0 viol) + K_2D(8,13) >= 20 (constructive extension of (7,13) k19 witness +1pt, 4845 quads 0 viol); a=8 linear regime K=m+7 witnessed m=10..14; negatives (8,15) k=22 / (8,16) k=23 / (8,10) k=18 documented as non-proofs; (8,11) third-witness cross-check; K1799 errata 8x11 catalog pin 9d876bc1 -> 62c18a02 (item+log); README K1800->K1801 renumber + MANIFEST README sha update",
+   "stats": {
+    "additions": 262,
+    "deletions": 8,
+    "total": 270
+   },
+   "nfiles": 6,
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/MANIFEST-sha256",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1,
+     "changes": 2
+    },
+    {
+     "filename": "research/experiments/planar-k2d-column-exact-20261207/README.md",
+     "status": "modified",
+     "additions": 5,
+     "deletions": 5,
+     "changes": 10
+    },
+    {
+     "filename": "research/knowledge/items/K1799-planar-k2d-8x11-lower-18.md",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1,
+     "changes": 2
+    },
+    {
+     "filename": "research/knowledge/items/K1801-planar-k2d-a8-column-linear-lower-bounds.md",
+     "status": "added",
+     "additions": 183,
+     "deletions": 0,
+     "changes": 183
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-8x11-lower-18.md",
+     "status": "modified",
+     "additions": 1,
+     "deletions": 1,
+     "changes": 2
+    },
+    {
+     "filename": "research/log/2026-12-07-planar-k2d-a8-linear-lower-bounds.md",
+     "status": "added",
+     "additions": 71,
+     "deletions": 0,
+     "changes": 71
+    }
+   ],
+   "sha": "c5a001a57e8a8a9789843cc7ed66c722d5e9a770"
+  },
+  {
+   "date": "2026-12-07T11:09:11Z",
+   "msg": "n11 180th host kit 1: second-host verification of the 178th class-34948 battery + duplicate-driver race disclosure (64/67 byte-exact, 3 explained differs, verdicts independently confirmed 1 WIN r1191 / 52 LOSS BAD=0; published raw log carries 3rd driver pid 438 but no DONE line; race disclosed from the pid-438 side; verdict-neutral, 11x11 UNKNOWN)",
+   "stats": {
+    "additions": 463,
+    "total": 463
+   },
+   "nfiles": 8,
+   "files": [
+    {
+     "filename": "research/experiments/n11-178th-battery-second-host-verification-one-hundred-eightieth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 6,
+     "deletions": 0,
+     "changes": 6
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-second-host-verification-one-hundred-eightieth-host/README.md",
+     "status": "added",
+     "additions": 118,
+     "deletions": 0,
+     "changes": 118
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-second-host-verification-one-hundred-eightieth-host/output/race-disclosure-evidence.txt",
+     "status": "added",
+     "additions": 41,
+     "deletions": 0,
+     "changes": 41
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-second-host-verification-one-hundred-eightieth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 31,
+     "deletions": 0,
+     "changes": 31
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-second-host-verification-one-hundred-eightieth-host/output/verify-gates-output.txt",
+     "status": "added",
+     "additions": 14,
+     "deletions": 0,
+     "changes": 14
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-second-host-verification-one-hundred-eightieth-host/scripts/gen_manifest.py",
+     "status": "added",
+     "additions": 21,
+     "deletions": 0,
+     "changes": 21
+    },
+    {
+     "filename": "research/experiments/n11-178th-battery-second-host-verification-one-hundred-eightieth-host/scripts/verify-178th-battery-second-host-180th.py",
+     "status": "added",
+     "additions": 148,
+     "deletions": 0,
+     "changes": 148
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-178th-battery-second-host-verification-one-hundred-eightieth-host.md",
+     "status": "added",
+     "additions": 84,
+     "deletions": 0,
+     "changes": 84
+    }
+   ],
+   "sha": "eb757e85fc5f04721f299b555bf57890156e5c78"
+  },
+  {
+   "date": "2026-12-07T11:09:46Z",
+   "msg": "planar-k2d-a9: independent second-host catalog audit (different algorithm: exact BigInt circumcircle-bucketing + line-bucketing) - 21 catalogs ALL PASS (expected==catalog exact, 0 missing / 0 extra), all 7 published sha256 pins byte-match; initial concentric-circle key-collision bug caught by 6x12 false-extras and fixed (r^2 added to key); audit script + 21 result records + local catalog hashes",
+   "stats": {
+    "additions": 246,
+    "deletions": 1,
+    "total": 247
+   },
+   "nfiles": 28,
+   "files": [
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/MANIFEST-sha256.txt",
+     "status": "modified",
+     "additions": 27,
+     "deletions": 1,
+     "changes": 28
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/README.md",
+     "status": "modified",
+     "additions": 18,
+     "deletions": 0,
+     "changes": 18
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_4x6.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_4x7.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_6x10.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_6x11.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_6x12.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_6x13.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_6x9.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_7x10.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_7x11.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_7x12.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_7x13.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_7x14.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_8x10.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_8x11.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_8x12.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_8x14.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_8x17.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_8x9.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_9x11.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_9x12.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_9x13.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_9x14.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_9x15.json",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/audit_status.txt",
+     "status": "added",
+     "additions": 26,
+     "deletions": 0,
+     "changes": 26
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/catalog_audit_indep.js",
+     "status": "added",
+     "additions": 120,
+     "deletions": 0,
+     "changes": 120
+    },
+    {
+     "filename": "research/experiments/planar-k2d-a9-column-20261207/output/catalog_audit/local_catalog_sha256.txt",
+     "status": "added",
+     "additions": 32,
+     "deletions": 0,
+     "changes": 32
+    }
+   ],
+   "sha": "2614a220539466f5234ce78122d2e61f6f1a3f53"
+  },
+  {
+   "date": "2026-12-07T11:10:11Z",
+   "msg": "n11 180th host kit 2: class-31600 third-60M re-runs r724/r730 - both resolve with two-implementation agreement (r724 WIN(1) 31,766,947 nodes, r730 LOSS(2) 31,233,637 nodes, pairs node-identical, clean within 60M budget); closes the 163rd host third-cap backlog; verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 655,
+    "total": 655
+   },
+   "nfiles": 16,
+   "files": [
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 14,
+     "deletions": 0,
+     "changes": 14
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/README.md",
+     "status": "added",
+     "additions": 68,
+     "deletions": 0,
+     "changes": 68
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/r724.third.A.60000000",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/r724.third.A.60000000.err",
+     "status": "added",
+     "additions": 2,
+     "deletions": 0,
+     "changes": 2
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/r724.third.B.60000000",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/r724.third.B.60000000.err",
+     "status": "added",
+     "additions": 2,
+     "deletions": 0,
+     "changes": 2
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/r730.third.A.60000000",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/r730.third.A.60000000.err",
+     "status": "added",
+     "additions": 2,
+     "deletions": 0,
+     "changes": 2
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/r730.third.B.60000000",
+     "status": "added",
+     "additions": 1,
+     "deletions": 0,
+     "changes": 1
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/r730.third.B.60000000.err",
+     "status": "added",
+     "additions": 2,
+     "deletions": 0,
+     "changes": 2
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/third-60m-summary.txt",
+     "status": "added",
+     "additions": 29,
+     "deletions": 0,
+     "changes": 29
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/output/verify-gates-output.txt",
+     "status": "added",
+     "additions": 5,
+     "deletions": 0,
+     "changes": 5
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/scripts/gen_manifest.py",
+     "status": "added",
+     "additions": 21,
+     "deletions": 0,
+     "changes": 21
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/scripts/third_impl.js",
+     "status": "added",
+     "additions": 350,
+     "deletions": 0,
+     "changes": 350
+    },
+    {
+     "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/scripts/verify-third60m-180th.py",
+     "status": "added",
+     "additions": 101,
+     "deletions": 0,
+     "changes": 101
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host.md",
+     "status": "added",
+     "additions": 55,
+     "deletions": 0,
+     "changes": 55
+    }
+   ],
+   "sha": "c02375778d4b5f869a4d59bb97deff1991ce847a"
+  },
+  {
+   "date": "2026-12-07T11:23:04Z",
+   "msg": "n11 180th host kit 3: second-host verification of the 177th exploratory 100M battery class-5690 r1079/r1112/r1119 - all 27 published files byte-exact (sha256), G1-G8 independent re-derivation ALL PASS FAIL=0 (gate 4/4 node-exact result=2, third A/B node-identical, two-impl agreement, 30M-consistency), upstream 175th gate-indef-30m records cross-checked consistent; verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 347,
+    "total": 347
+   },
+   "nfiles": 6,
+   "files": [
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-second-host-verification-one-hundred-eightieth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 4,
+     "deletions": 0,
+     "changes": 4
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-second-host-verification-one-hundred-eightieth-host/README.md",
+     "status": "added",
+     "additions": 92,
+     "deletions": 0,
+     "changes": 92
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-second-host-verification-one-hundred-eightieth-host/upstream-crosscheck.txt",
+     "status": "added",
+     "additions": 19,
+     "deletions": 0,
+     "changes": 19
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-second-host-verification-one-hundred-eightieth-host/verify-report.txt",
+     "status": "added",
+     "additions": 10,
+     "deletions": 0,
+     "changes": 10
+    },
+    {
+     "filename": "research/experiments/n11-indef100m-battery-class5690-second-host-verification-one-hundred-eightieth-host/verify_177th_battery.py",
+     "status": "added",
+     "additions": 177,
+     "deletions": 0,
+     "changes": 177
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-indef100m-battery-class5690-second-host-verification-one-hundred-eightieth-host.md",
+     "status": "added",
+     "additions": 45,
+     "deletions": 0,
+     "changes": 45
+    }
+   ],
+   "sha": "29ee2c12d8532de99cb7762c1e56d2782d966dd3"
+  },
+  {
+   "date": "2026-12-07T11:43:27Z",
+   "msg": "n11 181st host: second-host verification of the 179th closeout window structural audit 16 - mirror 6/6 sha256+git-blob exact, unmodified driver 3 runs byte-identical with published capture (29 gates, md5 660c5d9f), mirror tamper T1-T5 exact sets rc=1, independent live re-derivation from main: 7/7 commits + 64/64 per-file records + 64/64 census git blob sha1 exact (Python hashlib, independent of the 179th pure-JS SHA-1; 239,945 bytes, 60/60 added-file line counts) shipped as rederivation data with canonical digests; own kit 33 gates ALL PASS + 5 self tamper controls; verdicts NOT consumed, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 1793,
+    "total": 1793
+   },
+   "nfiles": 6,
+   "files": [
+    {
+     "filename": "research/experiments/n11-audit16-second-host-verification-one-hundred-eighty-first-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 4,
+     "deletions": 0,
+     "changes": 4
+    },
+    {
+     "filename": "research/experiments/n11-audit16-second-host-verification-one-hundred-eighty-first-host/README.md",
+     "status": "added",
+     "additions": 100,
+     "deletions": 0,
+     "changes": 100
+    },
+    {
+     "filename": "research/experiments/n11-audit16-second-host-verification-one-hundred-eighty-first-host/output/audit16-sh-rederivation-data.json",
+     "status": "added",
+     "additions": 1199,
+     "deletions": 0,
+     "changes": 1199
+    },
+    {
+     "filename": "research/experiments/n11-audit16-second-host-verification-one-hundred-eighty-first-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 40,
+     "deletions": 0,
+     "changes": 40
+    },
+    {
+     "filename": "research/experiments/n11-audit16-second-host-verification-one-hundred-eighty-first-host/scripts/verify-audit16-second-host-one-hundred-eighty-first-host.py",
+     "status": "added",
+     "additions": 359,
+     "deletions": 0,
+     "changes": 359
+    },
+    {
+     "filename": "research/log/2026-12-07-n11-audit16-second-host-verification-one-hundred-eighty-first-host.md",
+     "status": "added",
+     "additions": 91,
+     "deletions": 0,
+     "changes": 91
+    }
+   ],
+   "sha": "2a6e821a4151d27848baa3327fcfc044ada0765b"
+  }
+ ],
+ "census_sample": [
+  {
+   "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/input/rows1181-1233-facts.txt",
+   "expectBlob": "e65c5f437ef8d17b474f9d23e3be2b5de0d1f545",
+   "gotBlob": "e65c5f437ef8d17b474f9d23e3be2b5de0d1f545",
+   "len": 2281
+  },
+  {
+   "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/consolidate_lane34948.py",
+   "expectBlob": "6c8ec30186ec07473c77ad1407c82175f60f59aa",
+   "gotBlob": "6c8ec30186ec07473c77ad1407c82175f60f59aa",
+   "len": 2524
+  },
+  {
+   "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/assemble_lane34948.py",
+   "expectBlob": "5f9eb4b2722d5a0f2f1f8f393a73eeacfcab56c5",
+   "gotBlob": "5f9eb4b2722d5a0f2f1f8f393a73eeacfcab56c5",
+   "len": 6399
+  },
+  {
+   "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/scripts/lane34948.sh",
+   "expectBlob": "3ecd73b858919891774d507b7a3197e0b8465433",
+   "gotBlob": "3ecd73b858919891774d507b7a3197e0b8465433",
+   "len": 7617
+  },
+  {
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/MANIFEST-sha256",
+   "expectBlob": "8ecb9c392b1d19e54ae54335d21489eb354e2f20",
+   "gotBlob": "8ecb9c392b1d19e54ae54335d21489eb354e2f20",
+   "len": 27920
+  },
+  {
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/README.md",
+   "expectBlob": "ecab81df76d1996098eb45bbfd6cdf1690fe16f5",
+   "gotBlob": "ecab81df76d1996098eb45bbfd6cdf1690fe16f5",
+   "len": 13397
+  },
+  {
+   "filename": "research/experiments/planar-k2d-column-exact-20261207/output/catalog_sha256.txt",
+   "expectBlob": "43ac81203be18bc99f7b772c6cbfa169a7533a8d",
+   "gotBlob": "43ac81203be18bc99f7b772c6cbfa169a7533a8d",
+   "len": 1555
+  },
+  {
+   "filename": "research/knowledge/items/K1799-planar-k2d-8x11-lower-18.md",
+   "expectBlob": "6511ff378ac53a5528ed4e2535794734a9065ad3",
+   "gotBlob": "6511ff378ac53a5528ed4e2535794734a9065ad3",
+   "len": 5319
+  },
+  {
+   "filename": "research/log/2026-12-07-planar-k2d-8x11-lower-18.md",
+   "expectBlob": "3bae5e8cadea15450ef4c8bc68987e988029af50",
+   "gotBlob": "3bae5e8cadea15450ef4c8bc68987e988029af50",
+   "len": 2032
+  },
+  {
+   "filename": "research/experiments/planar-k2d-a9-column-20261207/MANIFEST-sha256.txt",
+   "expectBlob": "e971d875865b5ec9f8eb56ecef31a80dd659c6c9",
+   "gotBlob": "e971d875865b5ec9f8eb56ecef31a80dd659c6c9",
+   "len": 7132
+  },
+  {
+   "filename": "research/experiments/planar-k2d-a9-column-20261207/README.md",
+   "expectBlob": "dfa26ee10efbea607afc5a46470ad5cc7d0cc4b0",
+   "gotBlob": "dfa26ee10efbea607afc5a46470ad5cc7d0cc4b0"
+  },
+  {
+   "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/raw-gate-passes.txt",
+   "expectBlob": "bda8217158fe9d93120caf8d4397443011a0c9ea",
+   "gotBlob": "bda8217158fe9d93120caf8d4397443011a0c9ea"
+  },
+  {
+   "filename": "research/experiments/n11-closeout-window-structural-audit-16-one-hundred-seventy-ninth-host/output/window-audit-data-179.json",
+   "expectBlob": "9307c109e38e25dbdcc32705d02cd9ca2cd75fb2",
+   "gotBlob": "9307c109e38e25dbdcc32705d02cd9ca2cd75fb2"
+  },
+  {
+   "filename": "research/experiments/n11-audit16-second-host-verification-one-hundred-eighty-first-host/output/audit16-sh-rederivation-data.json",
+   "expectBlob": "bcd94ed39d1859a4674fc8d6c6f5fa43c1b34a76",
+   "gotBlob": "bcd94ed39d1859a4674fc8d6c6f5fa43c1b34a76"
+  },
+  {
+   "filename": "research/experiments/n11-class31600-third-60m-r724-r730-one-hundred-eightieth-host/scripts/third_impl.js",
+   "expectBlob": "75fe206adf8fba5a37b4154b43ffaeb7d1bfc385",
+   "gotBlob": "75fe206adf8fba5a37b4154b43ffaeb7d1bfc385"
+  },
+  {
+   "filename": "research/experiments/n11-audit16-second-host-verification-one-hundred-eighty-first-host/scripts/verify-audit16-second-host-one-hundred-eighty-first-host.py",
+   "expectBlob": "20cd9cb1bf1ece25e549e41e7cc072872ea6bc75",
+   "gotBlob": "20cd9cb1bf1ece25e549e41e7cc072872ea6bc75"
+  },
+  {
+   "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/raw-third.txt",
+   "expectBlob": "1e4a3bd95010eaaa28611e6d3de549599d74c36c",
+   "gotBlob": "1e4a3bd95010eaaa28611e6d3de549599d74c36c"
+  },
+  {
+   "filename": "research/knowledge/items/K1801-planar-k2d-a8-column-linear-lower-bounds.md",
+   "expectBlob": "109cb45371f223ed76163fe8166d4a28ffe9fe1c",
+   "gotBlob": "109cb45371f223ed76163fe8166d4a28ffe9fe1c"
+  },
+  {
+   "filename": "research/experiments/n11-class34948-segment-1181-1233-battery-one-hundred-seventy-eighth-host/output/lane34948.log",
+   "expectBlob": "87201173ec95378ba97d496fcf7176c06bd8f70b",
+   "gotBlob": "87201173ec95378ba97d496fcf7176c06bd8f70b"
+  }
+ ],
+ "census_sample_method": "all 11 unique modified paths (latest in-window instance) + 8 largest added paths; get_file_contents sha=2a6e821a pinned; banner blob sha1 compared to census pin"
+}

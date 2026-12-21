@@ -1,0 +1,93 @@
+=== fresh run 2026-11-28T20:23:42Z (post-declaration 720b751c) ===
+--- refined q9
+{"cone_size": 21353, "counts": {"kM": 29, "kM_childG": 45, "kM_profile": 46, "kprofile": 46}, "max_g": 3, "maximal_counts": {"10": 36, "6": 92, "7": 1050, "8": 1659, "9": 7}, "mixed_kM": ["5|7.8.9"], "mixed_kM_childG": [], "mixed_kM_profile": [], "mixed_kprofile_only": [], "q": 9}
+
+real	0m0.396s
+user	0m0.355s
+sys	0m0.016s
+--- refined q11
+{"cone_size": 476720, "counts": {"kM": 45, "kM_childG": 294, "kM_profile": 387, "kprofile": 387}, "max_g": 3, "maximal_counts": {"10": 732, "11": 9, "12": 55, "7": 700, "8": 69279, "9": 30996}, "mixed_kM": ["5|8.9.10", "5|8.9.10.12", "6|7.8.9", "6|8.9", "6|8.9.10", "6|8.9.11", "6|8.9.12"], "mixed_kM_childG": [], "mixed_kM_profile": ["6|8.9.10|8:22.9:15.10:1", "6|8.9.10|8:22.9:8.10:1", "6|8.9.10|8:23.9:8.10:1", "6|8.9.10|8:24.9:7.10:1", "6|8.9.10|8:25.9:6.10:1", "6|8.9|8:13.9:26", "6|8.9|8:23.9:10"], "mixed_kprofile_only": ["6|8:13.9:26", "6|8:22.9:15.10:1", "6|8:22.9:8.10:1", "6|8:23.9:10", "6|8:23.9:8.10:1", "6|8:24.9:7.10:1", "6|8:25.9:6.10:1"], "q": 11}
+
+real	0m12.348s
+user	0m12.201s
+sys	0m0.124s
+--- verify q9
+PASS V1 aggregates == published cone JSON
+PASS V2 profile double counting per (k,t)
+PASS V3 direct-DFS profiles (all 0 mixed-class + 2000 random)
+PASS V4 witnesses recomputed (0 masks)
+ALL PASS
+{"mixed_positions_total": 0}
+--- verify q11
+PASS V1 aggregates == published cone JSON
+PASS V2 profile double counting per (k,t)
+PASS V3 direct-DFS profiles (all 1680 mixed-class + 3000 random)
+PASS V4 witnesses recomputed (56 masks)
+ALL PASS
+{"mixed_positions_total": 1680}
+
+real	1m9.376s
+user	1m9.176s
+sys	0m0.152s
+--- level2 q5,7,9,11
+{"A_kM_profile": {"classes": 7, "mixed_classes": 0, "mixed_positions": 0}, "B_kM_childM": {"classes": 7, "mixed_classes": 0, "mixed_positions": 0}, "C_kM_profile_childM": {"classes": 7, "mixed_classes": 0, "mixed_positions": 0}, "D_childMsig": {"classes": 6, "mixed_classes": 0, "mixed_positions": 0}}
+
+real	0m0.049s
+user	0m0.018s
+sys	0m0.009s
+{"A_kM_profile": {"classes": 15, "mixed_classes": 0, "mixed_positions": 0}, "B_kM_childM": {"classes": 15, "mixed_classes": 0, "mixed_positions": 0}, "C_kM_profile_childM": {"classes": 15, "mixed_classes": 0, "mixed_positions": 0}, "D_childMsig": {"classes": 13, "mixed_classes": 0, "mixed_positions": 0}}
+
+real	0m0.074s
+user	0m0.041s
+sys	0m0.012s
+{"A_kM_profile": {"classes": 46, "mixed_classes": 0, "mixed_positions": 0}, "B_kM_childM": {"classes": 46, "mixed_classes": 0, "mixed_positions": 0}, "C_kM_profile_childM": {"classes": 46, "mixed_classes": 0, "mixed_positions": 0}, "D_childMsig": {"classes": 42, "mixed_classes": 0, "mixed_positions": 0}}
+
+real	0m0.964s
+user	0m0.942s
+sys	0m0.000s
+{"A_kM_profile": {"classes": 387, "mixed_classes": 7, "mixed_positions": 1680}, "B_kM_childM": {"classes": 318, "mixed_classes": 1, "mixed_positions": 90}, "C_kM_profile_childM": {"classes": 417, "mixed_classes": 0, "mixed_positions": 0}, "D_childMsig": {"classes": 313, "mixed_classes": 1, "mixed_positions": 90}}
+
+real	0m33.322s
+user	0m33.201s
+sys	0m0.076s
+--- node refined verify q11
+calibration vs published cone JSON: PASS
+positions checked (k in {5,6}): 42204
+mixed refined classes (k in {5,6}) = 7; python report = 7; IDENTICAL = true
+NODE VERIFY PASS
+
+real	0m55.251s
+user	0m54.921s
+sys	0m0.240s
+--- node level2 verify q5,7,9,11
+q=5
+B: classes=7 mixed=0 identical=true
+C: classes=7 mixed=0 identical=true
+D: classes=6 mixed=0 identical=true
+NODE LEVEL2 VERIFY PASS
+q=7
+B: classes=15 mixed=0 identical=true
+C: classes=15 mixed=0 identical=true
+D: classes=13 mixed=0 identical=true
+NODE LEVEL2 VERIFY PASS
+q=9
+B: classes=46 mixed=0 identical=true
+C: classes=46 mixed=0 identical=true
+D: classes=42 mixed=0 identical=true
+NODE LEVEL2 VERIFY PASS
+q=11
+B: classes=318 mixed=1 identical=true
+C: classes=417 mixed=0 identical=true
+D: classes=313 mixed=1 identical=true
+NODE LEVEL2 VERIFY PASS
+
+real	1m55.422s
+user	1m55.046s
+sys	0m0.260s
+--- byte-diff fresh outputs vs pre-declaration scratch
+IDENTICAL refined_q9.json
+IDENTICAL refined_q11.json
+IDENTICAL level2_q5.json
+IDENTICAL level2_q7.json
+IDENTICAL level2_q9.json
+IDENTICAL level2_q11.json

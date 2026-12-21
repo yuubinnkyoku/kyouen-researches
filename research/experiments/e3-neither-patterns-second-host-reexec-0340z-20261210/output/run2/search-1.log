@@ -1,0 +1,15 @@
+=== E3 neither-patterns search stage: chunk 1 ===
+inputs: branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK] / e2_w_census_span16m.log sha256=ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57 [PIN OK]
+window(10x): |w| <= 330736960, |r| <= 440000000; box(1x): |w| <= 33073696, |r| <= 44000000
+chunk 1: pos(37,1)
+  pos(37,1) C=36 k=2 classes=2 wmax=49486940 iter=5349940/5349940 census=6 pts=8 main=2 flip=2 both=4 neither=0 beyond=0 mm=0 rm=0
+    pt (-993,8829) cls=flip beyond=0 census=0
+    pt (-993,-8829) cls=main beyond=0 census=1
+    pt (6,54) cls=both beyond=0 census=1
+    pt (6,-54) cls=both beyond=0 census=1
+    pt (-6,54) cls=both beyond=0 census=1
+    pt (-6,-54) cls=both beyond=0 census=1
+    pt (993,8829) cls=main beyond=0 census=1
+    pt (993,-8829) cls=flip beyond=0 census=0
+chunk 1 TOTAL: branches=1 iter=5349940 pts=8 main=2 flip=2 both=4 neither=0 beyond=0 mm=0 rm=0
+=== TOTAL_OK=28 TOTAL_BAD=0 ===

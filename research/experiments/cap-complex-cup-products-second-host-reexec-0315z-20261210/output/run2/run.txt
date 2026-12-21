@@ -1,0 +1,25 @@
+  doily/delta      faces=191    betti=[1, 0, 10, 0, 0]             0.0s
+  doily/M          faces=171    betti=[1, 10, 0, 0, 0]             0.0s
+doily     done in 0s
+  GQ(2,4)/delta    faces=2763   betti=[1, 0, 0, 0, 26, 0]          0.0s
+  GQ(2,4)/M        faces=2547   betti=[1, 0, 0, 190, 0, 0]         0.0s
+GQ(2,4)   done in 0s
+  W(3,3)/delta     faces=40054  betti=[1, 0, 0, 89, 1, 0, 1]       0.3s
+    H^3 x H^3 -> H^6: rank 0 of 7921 pairs, 0 non-zero, 64s
+  W(3,3)/M         faces=39964  betti=[1, 0, 1, 0, 1, 0, 1]        0.3s
+    H^2 x H^2 -> H^4: rank 1 of 1 pairs, 1 non-zero, 0s
+    H^2 x H^4 -> H^6: rank 1 of 1 pairs, 1 non-zero, 0s
+W(3,3)    done in 66s
+  H(3,4)/delta     faces=102125 betti=[1, 0, 0, 0, 387, 24, 1, 0, 0] 1.3s
+  H(3,4)/M         faces=71885  betti=[1, 0, 0, 1796, 0, 0, 0, 0, 0] 0.7s
+H(3,4)    done in 4s
+sha256 fceafe1458be282a4d95fd7e3d2146eed3108db448acd2084d0bca7dd3494be9
+doily     delta faces=191     betti=[1, 0, 10, 0, 0]             live=0 nonzero=0  consistent with a wedge of spheres
+doily     M     faces=171     betti=[1, 10, 0, 0, 0]             live=0 nonzero=0  consistent with a wedge of spheres
+GQ(2,4)   delta faces=2763    betti=[1, 0, 0, 0, 26, 0]          live=0 nonzero=0  consistent with a wedge of spheres
+GQ(2,4)   M     faces=2547    betti=[1, 0, 0, 190, 0, 0]         live=0 nonzero=0  consistent with a wedge of spheres
+W(3,3)    delta faces=40054   betti=[1, 0, 0, 89, 1, 0, 1]       live=1 nonzero=0  consistent with a wedge of spheres
+W(3,3)    M     faces=39964   betti=[1, 0, 1, 0, 1, 0, 1]        live=2 nonzero=2  not a wedge of spheres
+H(3,4)    delta faces=102125  betti=[1, 0, 0, 0, 387, 24, 1, 0, 0] live=0 nonzero=0  consistent with a wedge of spheres
+H(3,4)    M     faces=71885   betti=[1, 0, 0, 1796, 0, 0, 0, 0, 0] live=0 nonzero=0  consistent with a wedge of spheres
+wrote /home/user/exp/cap-complex-cup-products-20261210/output/cohomology-ring.json

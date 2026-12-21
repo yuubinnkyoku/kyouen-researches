@@ -1,0 +1,513 @@
+{
+ "results": [
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_theory4/m2_q3.json",
+   "label": "indicator",
+   "q": 3,
+   "m": 2,
+   "size": 20,
+   "nj": {
+    "0": 10,
+    "1": 20,
+    "2": 30,
+    "3": 20,
+    "4": 10
+   },
+   "M1": 180,
+   "M2": 480,
+   "M3": 1440,
+   "P2": 150,
+   "T3": 60,
+   "K4": 10,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 1500,
+   "D_from_relation": 3375,
+   "D_direct": 3375,
+   "D_relation_ok": true,
+   "K4_free_window": [
+    0,
+    500
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_segre/w35_m2_q3.json",
+   "label": "points",
+   "q": 3,
+   "m": 2,
+   "size": 20,
+   "nj": {
+    "0": 10,
+    "1": 20,
+    "2": 30,
+    "3": 20,
+    "4": 10
+   },
+   "M1": 180,
+   "M2": 480,
+   "M3": 1440,
+   "P2": 150,
+   "T3": 60,
+   "K4": 10,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 1500,
+   "D_from_relation": 3375,
+   "D_direct": 3375,
+   "D_relation_ok": true,
+   "K4_free_window": [
+    0,
+    500
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_theory4/m3_q5.json",
+   "label": "indicator",
+   "q": 5,
+   "m": 3,
+   "size": 78,
+   "nj": {
+    "0": 23,
+    "1": 56,
+    "2": 154,
+    "3": 184,
+    "4": 154,
+    "5": 56,
+    "6": 23
+   },
+   "M1": 1950,
+   "M2": 7020,
+   "M3": 28080,
+   "P2": 2535,
+   "T3": 1820,
+   "K4": 779,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 294450,
+   "D_from_relation": 1135870,
+   "D_direct": 1135870,
+   "D_relation_ok": true,
+   "K4_free_window": [
+    0,
+    58890
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_ladder37/calib_q5_m2.json",
+   "label": "points",
+   "q": 5,
+   "m": 2,
+   "size": 52,
+   "nj": {
+    "0": 84,
+    "1": 184,
+    "2": 114,
+    "3": 184,
+    "4": 84
+   },
+   "M1": 1300,
+   "M2": 3640,
+   "M3": 11440,
+   "P2": 1170,
+   "T3": 520,
+   "K4": 84,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 53300,
+   "D_from_relation": 217845,
+   "D_direct": 217845,
+   "D_relation_ok": true,
+   "K4_free_window": [
+    0,
+    10660
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json",
+   "label": "parts[1]",
+   "q": 7,
+   "m": 2,
+   "size": 100,
+   "nj": {
+    "0": 390,
+    "1": 540,
+    "2": 590,
+    "3": 540,
+    "4": 390
+   },
+   "M1": 4900,
+   "M2": 14000,
+   "M3": 44800,
+   "P2": 4550,
+   "T3": 2100,
+   "K4": 390,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 558600,
+   "D_from_relation": 3365355,
+   "K4_free_window": [
+    0,
+    79800
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json",
+   "label": "parts[2]",
+   "q": 7,
+   "m": 2,
+   "size": 100,
+   "nj": {
+    "0": 390,
+    "1": 540,
+    "2": 590,
+    "3": 540,
+    "4": 390
+   },
+   "M1": 4900,
+   "M2": 14000,
+   "M3": 44800,
+   "P2": 4550,
+   "T3": 2100,
+   "K4": 390,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 558600,
+   "D_from_relation": 3365355,
+   "K4_free_window": [
+    0,
+    79800
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json",
+   "label": "parts[3]",
+   "q": 7,
+   "m": 2,
+   "size": 100,
+   "nj": {
+    "0": 390,
+    "1": 540,
+    "2": 590,
+    "3": 540,
+    "4": 390
+   },
+   "M1": 4900,
+   "M2": 14000,
+   "M3": 44800,
+   "P2": 4550,
+   "T3": 2100,
+   "K4": 390,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 558600,
+   "D_from_relation": 3365355,
+   "K4_free_window": [
+    0,
+    79800
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json",
+   "label": "parts[4]",
+   "q": 7,
+   "m": 2,
+   "size": 100,
+   "nj": {
+    "0": 390,
+    "1": 540,
+    "2": 590,
+    "3": 540,
+    "4": 390
+   },
+   "M1": 4900,
+   "M2": 14000,
+   "M3": 44800,
+   "P2": 4550,
+   "T3": 2100,
+   "K4": 390,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 558600,
+   "D_from_relation": 3365355,
+   "K4_free_window": [
+    0,
+    79800
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/m4_from_2ovoids.json",
+   "label": "example_points",
+   "q": 7,
+   "m": 4,
+   "size": 200,
+   "nj": {
+    "0": 24,
+    "1": 114,
+    "2": 272,
+    "3": 302,
+    "4": 1026,
+    "5": 302,
+    "6": 272,
+    "7": 114,
+    "8": 24
+   },
+   "M1": 9800,
+   "M2": 44800,
+   "M3": 224000,
+   "P2": 17500,
+   "T3": 18200,
+   "K4": 12686,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 9722000,
+   "D_from_relation": 55051752,
+   "K4_free_window": [
+    0,
+    1388857
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_m3/m4_41.json",
+   "label": "points",
+   "q": 7,
+   "m": 4,
+   "size": 200,
+   "nj": {
+    "0": 17,
+    "1": 98,
+    "2": 286,
+    "3": 502,
+    "4": 644,
+    "5": 502,
+    "6": 286,
+    "7": 98,
+    "8": 17
+   },
+   "M1": 9800,
+   "M2": 44800,
+   "M3": 224000,
+   "P2": 17500,
+   "T3": 18200,
+   "K4": 12464,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 9722000,
+   "D_from_relation": 55050198,
+   "K4_free_window": [
+    0,
+    1388857
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_m3/m4_42.json",
+   "label": "points",
+   "q": 7,
+   "m": 4,
+   "size": 200,
+   "nj": {
+    "0": 11,
+    "1": 102,
+    "2": 296,
+    "3": 522,
+    "4": 588,
+    "5": 522,
+    "6": 296,
+    "7": 102,
+    "8": 11
+   },
+   "M1": 9800,
+   "M2": 44800,
+   "M3": 224000,
+   "P2": 17500,
+   "T3": 18200,
+   "K4": 12378,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 9722000,
+   "D_from_relation": 55049596,
+   "K4_free_window": [
+    0,
+    1388857
+   ]
+  },
+  {
+   "source": "research/experiments/w37-k53-20261202/independent_m3/m2_32.json",
+   "label": "points",
+   "q": 7,
+   "m": 2,
+   "size": 100,
+   "nj": {
+    "0": 402,
+    "1": 492,
+    "2": 662,
+    "3": 492,
+    "4": 402
+   },
+   "M1": 4900,
+   "M2": 14000,
+   "M3": 44800,
+   "P2": 4550,
+   "T3": 2100,
+   "K4": 402,
+   "checks": {
+    "M1_ok": true,
+    "M2_ok": true,
+    "P2_ok": true,
+    "M3_ok": true,
+    "T3_ok": true,
+    "Col_ok": true,
+    "plane3_ok": true,
+    "plane_ok": true,
+    "L1_ok": true,
+    "polar_sym_ok": true
+   },
+   "plane_count4": 558600,
+   "D_from_relation": 3365439,
+   "K4_free_window": [
+    0,
+    79800
+   ]
+  }
+ ],
+ "notes": [
+  "NO-POINTSETS research/experiments/w37-k53-20261202/independent_m4_construct/four_ovoids.json",
+  "NOT-MOVOID research/experiments/w37-k53-20261202/independent_k3_push/wit_2ovoid_found.json points line counts=[1, 2, 3, 4, 5, 6]",
+  "NO-POINTSETS research/experiments/w37-k53-20261202/two_double_planes_q5.json",
+  "NO-POINTSETS research/experiments/w37-k53-20261202/two_double_planes_q7.json",
+  "NOT-MOVOID research/experiments/w37-k53-20261202/independent_m3/ctl_m2.json points line counts=[1, 2, 3]",
+  "NOT-MOVOID research/experiments/w37-k53-20261202/independent_m3/ctl_m4.json points line counts=[3, 4, 5]",
+  "NO-POINTSETS research/experiments/w37-k53-20261202/independent_ladder37/witnesses.json",
+  "SKIP q=2 research/experiments/w37-k53-20261202/independent_census55/class_c.json multiplicities",
+  "NOT-MOVOID research/experiments/w37-k53-20261202/independent_census55/class_c.json apex_multiplicity_values line counts=[0, 1]"
+ ],
+ "K4_by_group": {
+  "q3m2": [
+   10
+  ],
+  "q5m3": [
+   779
+  ],
+  "q5m2": [
+   84
+  ],
+  "q7m2": [
+   390,
+   402
+  ],
+  "q7m4": [
+   12378,
+   12464,
+   12686
+  ]
+ }
+}

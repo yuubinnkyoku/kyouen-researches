@@ -1,0 +1,26 @@
+# pair_ref.cpp exhaustive census on the larger boards (orchestrator reference implementation, g++ 15.2 -O2)
+# One line per opening stone: n=<n> opening=(cx,cy) rc=<return code> elapsed=<wall seconds> :: exhaustive: nodes=<DFS nodes> zero_danger_matchings=<count> seconds=<run seconds>
+# Lines of group A were produced on 2026-12-18 17:00-18:30 UTC with the same source run through the same wrapper as scripts/run_ref_boards.sh
+# (the wrapper output was kept in the orchestrator's scratch log and is copied here verbatim).
+# Lines of group B were produced on 2026-12-18 18:35-19:15 UTC with scripts/run_ref_boards.sh (3 openings in parallel).
+# opening=(-1,-1) means S0 = empty (second player's fixed pairing; possible only for even n).
+# Every D4 orbit of openings is covered: 8x8 has the single case S0 = empty; 9x9 has 15 orbits, represented by
+# (0,0) (1,0) (2,0) (3,0) (4,0) (1,1) (2,1) (3,1) (4,1) (2,2) (3,2) (4,2) (3,3) (4,3) (4,4).
+# group A
+n=8 opening=(-1,-1) rc=0 elapsed=190s :: exhaustive: nodes=15348496 zero_danger_matchings=0 seconds=189.43
+n=9 opening=(4,4) rc=0 elapsed=1135s :: exhaustive: nodes=29489671 zero_danger_matchings=0 seconds=1131.50
+n=9 opening=(0,0) rc=0 elapsed=145s :: exhaustive: nodes=8401167 zero_danger_matchings=0 seconds=140.88
+n=9 opening=(2,1) rc=0 elapsed=660s :: exhaustive: nodes=27814070 zero_danger_matchings=0 seconds=657.24
+n=9 opening=(1,0) rc=0 elapsed=154s :: exhaustive: nodes=6106003 zero_danger_matchings=0 seconds=145.77
+n=9 opening=(1,1) rc=0 elapsed=749s :: exhaustive: nodes=27665765 zero_danger_matchings=0 seconds=745.36
+n=9 opening=(2,0) rc=0 elapsed=243s :: exhaustive: nodes=10027099 zero_danger_matchings=0 seconds=238.42
+n=9 opening=(2,2) rc=0 elapsed=772s :: exhaustive: nodes=27767468 zero_danger_matchings=0 seconds=769.52
+n=9 opening=(3,0) rc=0 elapsed=390s :: exhaustive: nodes=10943488 zero_danger_matchings=0 seconds=385.12
+n=9 opening=(3,1) rc=0 elapsed=767s :: exhaustive: nodes=26434490 zero_danger_matchings=0 seconds=764.64
+n=9 opening=(3,2) rc=0 elapsed=782s :: exhaustive: nodes=28707500 zero_danger_matchings=0 seconds=779.88
+n=9 opening=(3,3) rc=0 elapsed=788s :: exhaustive: nodes=29331269 zero_danger_matchings=0 seconds=783.03
+n=9 opening=(4,0) rc=0 elapsed=625s :: exhaustive: nodes=16574409 zero_danger_matchings=0 seconds=622.43
+# group B (added after the three remaining orbits finished)
+n=9 opening=(4,1) rc=0 elapsed=1789s :: exhaustive: nodes=29446552 zero_danger_matchings=0 seconds=1784.31
+n=9 opening=(4,2) rc=0 elapsed=1788s :: exhaustive: nodes=28637867 zero_danger_matchings=0 seconds=1783.09
+n=9 opening=(4,3) rc=0 elapsed=2300s :: exhaustive: nodes=30991158 zero_danger_matchings=0 seconds=2295.17

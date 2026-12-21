@@ -1,0 +1,34 @@
+[A] theorem 1 verified on 300 random graphs + 5 structured; failures = 0
+    structured: {'K4': (240, 240, 0, 4), 'K3': (30, 30, 0, 1), 'C5': (10, 10, 1, 0), 'K33': (0, 0, 0, 0), 'Petersen': (0, 0, 0, 0)}
+[board] q = 7 True
+[B] q7_m2_m2_run_csp: N=100 d=[8] T=0 trA5=17240 C5=1724 direct=1724 agree=True div10=True n_j={0: 388, 1: 548, 2: 578, 3: 548, 4: 388}
+[B] q7_m2_P1: N=100 d=[8] T=0 trA5=17550 C5=1755 direct=1755 agree=True div10=True n_j={0: 390, 1: 540, 2: 590, 3: 540, 4: 390}
+[B] q7_m2_P2: N=100 d=[8] T=0 trA5=17550 C5=1755 direct=1755 agree=True div10=True n_j={0: 390, 1: 540, 2: 590, 3: 540, 4: 390}
+[B] q7_m2_P3: N=100 d=[8] T=0 trA5=17550 C5=1755 direct=1755 agree=True div10=True n_j={0: 390, 1: 540, 2: 590, 3: 540, 4: 390}
+[B] q7_m2_P4: N=100 d=[8] T=0 trA5=17550 C5=1755 direct=1755 agree=True div10=True n_j={0: 390, 1: 540, 2: 590, 3: 540, 4: 390}
+[B] q7_m4_P1+P2: N=200 d=[24] T=1600 trA5=7601280 C5=649728 direct=649728 agree=True div10=True n_j={0: 24, 1: 114, 2: 272, 3: 302, 4: 1026, 5: 302, 6: 272, 7: 114, 8: 24}
+[B] q7_m4_P1+P3: N=200 d=[24] T=1600 trA5=7596960 C5=649296 direct=649296 agree=True div10=True n_j={0: 28, 1: 112, 2: 240, 3: 384, 4: 922, 5: 384, 6: 240, 7: 112, 8: 28}
+[B] q7_m4_P1+P4: N=200 d=[24] T=1600 trA5=7497600 C5=639360 direct=639360 agree=True div10=True n_j={0: 110, 2: 100, 3: 640, 4: 750, 5: 640, 6: 100, 8: 110}
+[B] q7_m4_P2+P3: N=200 d=[24] T=1600 trA5=7497600 C5=639360 direct=639360 agree=True div10=True n_j={0: 110, 2: 100, 3: 640, 4: 750, 5: 640, 6: 100, 8: 110}
+[B] q7_m4_P2+P4: N=200 d=[24] T=1600 trA5=7596960 C5=649296 direct=649296 agree=True div10=True n_j={0: 28, 1: 112, 2: 240, 3: 384, 4: 922, 5: 384, 6: 240, 7: 112, 8: 28}
+[B] q7_m4_P3+P4: N=200 d=[24] T=1600 trA5=7601280 C5=649728 direct=649728 agree=True div10=True n_j={0: 24, 1: 114, 2: 272, 3: 302, 4: 1026, 5: 302, 6: 272, 7: 114, 8: 24}
+[board] q = 5 True
+[B] q5_m3: N=78 d=[12] T=156 trA5=215400 C5=16392 direct=16392 agree=True div10=True n_j={0: 23, 1: 56, 2: 154, 3: 184, 4: 154, 5: 56, 6: 23}
+[B] pairs with equal n_j and different C5: []
+[G] values -8 .. 6 rank(p0..p4) = 5  kernel dim = 10
+[G] MILP min : size 149 p5 = -282376  C5 = 58620.0
+[G] MILP max : size 149 p5 = -3856  C5 = 86472.0
+[G] both certificates verify exactly: True True  p1,p2,p3 identical: True  p5 mod 10: [4, 4]
+[G] spectra: {'min': {'-8': 12, '-2': 72, '-1': 10, '0': 3, '1': 1, '4': 22, '5': 29}, 'max': {'-5': 48, '-4': 3, '0': 2, '1': 32, '2': 45, '6': 19}}
+[G] fixed m4 = 45272 : p5 in [-137656, -19816]  spread 117840  C5 in [73092, 84876]
+[G] fixed m4 = 52890 : infeasible for integer eigenvalues
+[G] fixed m4 = 70544 : p5 in [-266296, -47776]  spread 218520  C5 in [60228, 82080]
+[G] fixed m4 = 75992 : p5 in [-279256, -70456]  spread 208800  C5 in [58932, 79812]
+[G] MILP(+congruence) min : size 149 p5 = -282376  C5 = 58620
+[G] MILP(+congruence) max : size 149 p5 = -3856  C5 = 86472
+[D] rigorous (lambda in [-8,6], m4 <= 75992): [-607936, 455952] => C5 in [26064, 132452]
+[D] LP (0.01 grid) window for sum_lam5_rest: [-297230.729, 2438.46]  => C5 in [57135, 87101]
+     min support: [(-8.0, 12.489), (-1.71, 41.464), (-1.7, 45.601), (4.69, 6.114), (4.7, 43.332)]
+     max support: [(-4.8, 52.786), (-4.79, 1.578), (1.79, 76.695), (6.0, 17.941)]
+[D] K1524 certificate: p5 = -85816 C5 = 78276 inside window: True
+wrote fifth.json

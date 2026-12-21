@@ -1,0 +1,41 @@
+OK B-worklist-rows
+OK B-worklist-sha256
+OK B-dup-groups
+# walk r-markers: std=3572 third=3371 esc=13 variant=12 total=6968
+OK A-walk-monotone-growth
+OK C-r634-group-closed
+OK C-r2026-group-closed
+OK C-r3293-r26286-both-measured
+OK C-10237-lane-complete
+OK C-10237-third-complete
+OK C-8247-lane-complete
+# open groups (forward side): 6; far rows: ['11063', '12981', '17433', '18018', '4772', '63237']
+# partners: ['3064', '3065', '3067', '3073', '3093', '3101']
+# qualifying: [('11063', '3064', 15000000), ('12981', '3065', 15000000), ('17433', '3067', 15000000), ('18018', '3101', 15000000), ('4772', '3073', 15000000), ('63237', '3093', 15000000)]
+# exclusions: []
+OK D-known-6-persist
+OK D-no-known-lost
+OK D-newborn-set-exact
+OK D-discharge-3087-1515-both-measured
+OK D-discharge-3087-pin
+OK D-discharge-1515-pin
+OK D-discharge-3087-third-pin
+OK D-discharge-1515-third-pin
+OK D-partner-3064-pin
+OK D-partner-3064-third-pin
+OK D-partner-3065-pin
+OK D-partner-3065-third-pin
+OK D-partner-3067-pin
+OK D-partner-3067-third-pin
+OK D-partner-3073-pin
+OK D-partner-3073-third-pin
+OK D-partner-3093-pin
+OK D-partner-3093-third-pin
+OK D-partner-3101-pin
+OK D-partner-3101-third-pin
+# 8816 dup pair r2651=r5494: partner measured=False, far measured=False
+# 8816 dup pair r2667=r12397: partner measured=False, far measured=False
+OK D-8816-dups-unborn
+
+X5HARVEST10237_OK checks=31 BAD=0
+FORWARD-SIDE OPEN SET at 14:50Z: 6 qualifying / 0 excluded; far rows: ['11063', '12981', '17433', '18018', '4772', '63237']; new vs 1425z (8247 harvest): none

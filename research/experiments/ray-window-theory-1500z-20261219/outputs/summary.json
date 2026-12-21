@@ -1,0 +1,80 @@
+{
+ "famA": {
+  "def": "(k,t)=(13+11m, 8+7m)",
+  "members": 273,
+  "m_range": [
+   0,
+   272
+  ],
+  "k_range": [
+   13,
+   3005
+  ],
+  "fail_band": [
+   0,
+   52
+  ],
+  "fail_count": 53,
+  "all_cert_fail": true,
+  "nofail_count": 220,
+  "all_cert_nofail": true,
+  "conj_nofail_count": 0,
+  "boundary": {
+   "m_last_fail": 52,
+   "x_last_fail": 0.6623589114204833,
+   "m_first_nofail": 53,
+   "x_first_nofail": 0.6668106201865385
+  },
+  "near_resonance_band": [
+   204,
+   272
+  ],
+  "near_resonance_members": 69
+ },
+ "famB": {
+  "def": "(k,t)=(10+11m, 6+7m)",
+  "members": 246,
+  "m_range": [
+   0,
+   245
+  ],
+  "k_range": [
+   10,
+   2705
+  ],
+  "fail_band": [
+   0,
+   21
+  ],
+  "fail_count": 22,
+  "all_cert_fail": true,
+  "nofail_count": 224,
+  "all_cert_nofail": true,
+  "conj_nofail_count": 0,
+  "boundary": {
+   "m_last_fail": 21,
+   "x_last_fail": 0.6647398251449772,
+   "m_first_nofail": 22,
+   "x_first_nofail": 0.6693152545568353
+  }
+ },
+ "crossover_law": {
+  "statement": "Xw/minTT = min(1, W1/minTT, W2/minTT); W1 = m*sin(c) (r0+-inclusive upper window), W2 = minTT*cos(2*phi) (x in (1,2), one-sided window)",
+  "verified_members": 519,
+  "mismatches": 0,
+  "max_rel_dev": 4.28e-06,
+  "crossovers": {
+   "x=2/3": "W1 = minTT (cluster loses for x>2/3)",
+   "x=4/3": "W1 = W2",
+   "x=5/3": "W1 = W2 (second crossing)"
+  },
+  "fail_iff": "theory winner == cluster <=> CERT-FAIL, 519/519"
+ },
+ "validation": {
+  "n": 981,
+  "nbad": 0,
+  "wd_fail": 46,
+  "ranges": "k=2..24 x t=2..40 (923) + k=25..30 x t=2..15 (58)"
+ },
+ "memory_limit": "famA scan stopped at m=272 (k=3005, OOM); famB at m=245 (k=2705, OOM)"
+}

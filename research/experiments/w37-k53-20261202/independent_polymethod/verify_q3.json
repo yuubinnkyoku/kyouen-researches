@@ -1,0 +1,36 @@
+{
+ "q": 3,
+ "n_points": 40,
+ "n_lines": 40,
+ "line_size": 4,
+ "chart": {
+  "H_size": 13,
+  "lines_inside_H": 4,
+  "q_plus_1": 4,
+  "lines_meeting_H_in_one_pt": 36,
+  "q2_q_plus_1": 36,
+  "affine_size": 27,
+  "affine_degree_set": [
+   4
+  ],
+  "pole_on_all_inside": true,
+  "inside_lines_are_pencil_at_pole": false
+ },
+ "movoids": {
+  "2": 20
+ },
+ "ghosts": {
+  "2": {
+   "a": 1.183012702,
+   "b": 0.316987298,
+   "res_j1": 0.0,
+   "res_j2": 8.881784197001252e-16,
+   "res_j3": 0.37499999999999867
+  }
+ },
+ "H_d_residual": {
+  "1": 7.691850745534255e-16,
+  "2": 2.2644195468014703e-15,
+  "3": 0.8548453475864877
+ }
+}

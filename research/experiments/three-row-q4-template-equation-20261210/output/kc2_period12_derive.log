@@ -1,0 +1,57 @@
+# kc2_period12_derive — SMAX=150 — 2026-12-11T04:12:53.358Z
+# claim 41 (amend 59): exact period-12 cubic QP for n102/n112 + 81-piece period table
+[0] fast vs definitional slow, totals s=2..30: ALL MATCH
+[0] fast vs definitional slow, 81 pieces s=2..20: ALL MATCH
+[A] exact enumeration s=2..150 (piece-level, fast)
+    s=25 (70ms) n102=21356 n112=49384
+    s=50 (1066ms) n102=184656 n112=416144
+    s=75 (5422ms) n102=648032 n112=1473576
+    s=100 (16883ms) n102=1549740 n112=3494812
+    s=125 (40053ms) n102=3068772 n112=6956316
+    s=150 (81818ms) n102=5314088 n112=11986176
+    done in 81818ms
+[A] vs published s=2..46 (claim 38/40): ALL MATCH
+[B] derived exact closed forms (per class r = s mod 12):
+  n102(s) = (13/8)s^3 + q2(s)s^2 + q1(s)s + q0(s):
+    r=0: (13/8)s^3 + (-23/3)s^2 + (89/6)s + (-12)
+    r=1: (13/8)s^3 + (-163/24)s^2 + (205/24)s + (-27/8)
+    r=2: (13/8)s^3 + (-23/3)s^2 + (85/6)s + (-32/3)
+    r=3: (13/8)s^3 + (-163/24)s^2 + (221/24)s + (-19/8)
+    r=4: (13/8)s^3 + (-23/3)s^2 + (85/6)s + (-10)
+    r=5: (13/8)s^3 + (-163/24)s^2 + (205/24)s + (-97/24)
+    r=6: (13/8)s^3 + (-23/3)s^2 + (89/6)s + (-12)
+    r=7: (13/8)s^3 + (-163/24)s^2 + (205/24)s + (-3/8)
+    r=8: (13/8)s^3 + (-23/3)s^2 + (85/6)s + (-32/3)
+    r=9: (13/8)s^3 + (-163/24)s^2 + (221/24)s + (-43/8)
+    r=10: (13/8)s^3 + (-23/3)s^2 + (85/6)s + (-10)
+    r=11: (13/8)s^3 + (-163/24)s^2 + (205/24)s + (-25/24)
+  n112(s) = (11/3)s^3 + q2(s)s^2 + q1(s)s + q0(s):
+    r=0: (11/3)s^3 + (-35/2)s^2 + (33)s + (-24)
+    r=1: (11/3)s^3 + (-53/4)s^2 + (91/6)s + (-67/12)
+    r=2: (11/3)s^3 + (-35/2)s^2 + (95/3)s + (-68/3)
+    r=3: (11/3)s^3 + (-53/4)s^2 + (33/2)s + (-21/4)
+    r=4: (11/3)s^3 + (-35/2)s^2 + (95/3)s + (-64/3)
+    r=5: (11/3)s^3 + (-53/4)s^2 + (91/6)s + (-83/12)
+    r=6: (11/3)s^3 + (-35/2)s^2 + (33)s + (-24)
+    r=7: (11/3)s^3 + (-53/4)s^2 + (91/6)s + (-31/12)
+    r=8: (11/3)s^3 + (-35/2)s^2 + (95/3)s + (-68/3)
+    r=9: (11/3)s^3 + (-53/4)s^2 + (33/2)s + (-33/4)
+    r=10: (11/3)s^3 + (-35/2)s^2 + (95/3)s + (-64/3)
+    r=11: (11/3)s^3 + (-53/4)s^2 + (91/6)s + (-47/12)
+[C] closed form vs enumeration, ALL s=2..150 (149 points): ALL MATCH
+[D] derived vs amend-4 fitted coefficients (c3/q2/q1, both functions, all 12 classes): EXACT RATIONAL MATCH
+[D] B_comp3: c3=171/4 all-12-classes constant OK, closed form vs direct s=2..150: ALL MATCH, s=41..46 vs published: ALL MATCH
+[E] piece-level derivation + verification + minimal periods:
+    piece closed forms vs enumeration s=2..150: ALL MATCH
+    period 1 (4 pieces): 12;23,nZ,S2 13;12,Z2,nS 13;23,nZ,S2 23;12,Z2,nS
+    period 2 (10 pieces): 12;12,Z1,S1 12;12,Z2,S2 12;12,Z2,nS 12;12,nZ,S1 12;12,nZ,S2 23;23,Z1,S1 23;23,Z1,nS 23;23,Z2,S2 23;23,Z2,nS 23;23,nZ,S2
+    period 4 (15 pieces): 12;12,Z1,nS 12;12,nZ,nS 12;13,Z1,S1 12;23,Z1,S1 12;23,Z2,S2 13;12,Z2,S2 13;12,nZ,nS 13;13,nZ,nS 13;23,Z2,S2 13;23,nZ,nS 23;12,Z1,S1 23;12,Z2,S2 23;13,Z1,S1 23;23,nZ,S1 23;23,nZ,nS
+    period 6 (2 pieces): 13;13,Z1,S2 13;13,Z2,S1
+    period 12 (30 pieces): 12;13,Z1,nS 12;13,Z2,S1 12;13,Z2,nS 12;13,nZ,S1 12;13,nZ,nS 12;23,Z1,nS 12;23,Z2,S1 12;23,Z2,nS 12;23,nZ,S1 12;23,nZ,nS 13;12,Z1,S2 13;12,Z1,nS 13;12,nZ,S2 13;13,Z1,nS 13;13,Z2,nS 13;13,nZ,S1 13;13,nZ,S2 13;23,Z2,S1 13;23,Z2,nS 13;23,nZ,S1 23;12,Z1,S2 23;12,Z1,nS 23;12,nZ,S1 23;12,nZ,S2 23;12,nZ,nS 23;13,Z1,S2 23;13,Z1,nS 23;13,nZ,S1 23;13,nZ,S2 23;13,nZ,nS
+    pieces total: 61 of 81 a-priori (g;j) x (Z,S) labels; the 20 absent labels are
+    structurally empty for all s (elementary range arguments, e.g. 12;12,Z1,S2 forces t=Y-s=a3-s<=0,
+    13;12,Z1,S1 forces t=a2=0); machine-confirmed absent for every s=2..150.
+[E] origin: period-4 pieces come from the floor((s-1)/2) parity mechanism (s mod 4);
+    period-6 pieces (13;13,Z1,S2 / 13;13,Z2,S1) from the b-order constraint ceil(2s/3)-type cut (s mod 6);
+    no piece has period 3; total period 12 = lcm(4,6).
+# done

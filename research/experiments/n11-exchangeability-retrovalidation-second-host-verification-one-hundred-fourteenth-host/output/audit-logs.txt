@@ -1,0 +1,86 @@
+=== n11 114th host audit log, kit 3 (audit-only) ===
+Date: 2026-12-04. Host: 114th long-term-lane execution, third kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+13/13 git blob sha1 checks exact at current HEAD: the 8 shared
+inputs of the 112th kit 4, plus the 113th kit-3 script
+(0bc5ec82...), output (1b2c2c83...), audit-log (73335d68...),
+and the 112th kit-4 script (5b7b30d8...) and output
+(97de1c67...). The 113th script md5 ffbe1e1e..., the 113th
+output md5 7a587b06..., and the 112th output md5 af3eb637...
+are machine-checked.
+
+--- Section B: unchanged re-execution ---
+The 113th kit-3 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 7a587b061213c20840f554c55f54ee90). The 113th kit 3 is
+now a two-host-verified publication; the 112th kit-4
+retro-validation it verified is thereby re-confirmed on a third
+host.
+
+--- Section C: eighth structural variant ---
+Regex-tokenized CSV parsing (re.findall field extraction, no csv
+module, no split); OLS in covariance form with Kahan-compensated
+summation; quantiles by exact-rational interpolation (Fraction
+index arithmetic, then float conversion); the binomial tail in
+60-digit Decimal arithmetic. Reproduces from raws: the model
+(OLS 1.1229/-0.01657), the 28+9 waves, the 9-row
+recovered-premeasure cross-anchor, the actual 9-row
+model-expected total 47.00M, the fresh-thirds sum 54,514,975, the
+history stats (min 1,870,383 / median 5,760,788 / max 17,033,104
+/ caps 5/28), and - via regex on the published texts, no
+hardcoding - all three 112th RNG band lines with their INSIDE
+verdicts, the percentile-21 note, the retro cap-count (p=0.1786,
+P(X>=4)=0.0600, actual 0), the 113th sixth-variant [2] line, the
+113th xorshift64 band, the 113th MT 5000-trial line, and the
+113th exact-Fraction tail (verified as an exact rational AND
+cross-checked against the Decimal recomputation to 1e-12).
+
+--- Section D: new robustness layers (not in the 112th/113th chain) ---
+(a) FIFTH RNG xoshiro256** (splitmix64-seeded): P5 36.8M / P95
+    79.5M / P0.5 28.9M / P99.5 91.6M -> actual 47.00M INSIDE.
+    The retro verdict now holds under five independent generator
+    families (MT, LCG64, SplitMix64, xorshift64, xoshiro256**).
+(b) History leave-one-out retro sensitivity: 28 refits (each
+    dropping one of the 28 history rows, MT seed 110, 2000
+    trials, 27-row pool). Refit P5 range [35.3M, 39.6M], refit
+    P95 range [74.7M, 82.0M]; the actual 47.00M stays inside
+    every refit's core band: 28/28.
+(c) Percentile-rank stability: the actual sits at percentiles
+    21.6 / 20.9 / 20.8 / 21.5 of the MT retro-prediction for
+    trial counts 1000 / 2000 / 5000 / 10000 (spread 0.8).
+(d) Decimal cross-check: P(X>=4) computed in 60-digit Decimal
+    agrees with the published exact Fraction
+    22663900625/377801998336 to 1e-12.
+
+--- Section E: negative controls ---
+A (x10 tampered fresh third moves the total beyond the retro
+P99.5), B (dropping the history max moves the P5 endpoint)
+re-fire under the eighth variant. New published-text controls:
+C (the 112th published "actual 9-row model-expected total
+47.00M" is tampered to 48.00M - this kit's regex reverifier
+detects it) and D (the 113th published xorshift64 "P5 36.8M" is
+tampered to 46.8M - detected by the same reverifier). Both
+tamper applications carry no-op replace guards (tampered !=
+original). C/D prove the reverifier reads the published bytes.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit
+are byte-identical (determinism).
+Script: exchangeability-retrovalidation-second-host-verification-one-hundred-fourteenth-host.py
+  md5 582a68c1d5dd41efadf5f69573c6486a
+Output: second-host-verification.txt (36 lines)
+  md5 ec673d89fa005876a36798da4f4747eb
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103,
+16513 included) are UNKNOWN at all times. No verdict is consumed; all
+rows are adoption-pending scratch; WIN/LOSS adjudication belongs to
+the chain owner; nodes/wall_s are df-pn bookkeeping. This kit
+validates a METHOD's out-of-sample credibility on published bytes
+only; it is not evidence about any verdict, and no measurement has
+been made on this host.

@@ -1,0 +1,100 @@
+=== n11 124th host kit 3 audit log (audit-only) ===
+Date: 2026-12-05. Host: 124th long-term-lane execution, third kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic
+on published bytes only, plus one host-side live re-collection
+embedded before any kit run.
+
+--- Section A: scope and method ---
+Fifth-host verification of the 121st kit 3 (commit 7e399566, the
+121st host's second-host verification of the 120th kit 2, the
+114th closeout window pagination re-audit chain). The 121st kits
+1-4 scripts had never been re-executed on a second host (the 123rd
+host's window audit verified their commit structure only). All 21
+pins were fetched byte-exact via get_file_contents after the
+session's workspace reset and verified git-blob-sha1-exact before
+any check ran. All data is embedded in the kit script; no network
+is used at run time.
+
+--- Section B: mirror construction provenance ---
+The 21-file mirror = the 121st kit 3's five published files, the
+120th kit 2's five (the 121st kit 3's own pins), the 119th kit 2's
+five plus the 114th closeout output (the 120th kit 2's pins), and
+the 118th kit 2's five plus the 114th closeout output (the 119th
+kit 2's pins; the 114th output deduplicates). The pin closure was
+extracted by loading each script as a module (importlib) and
+reading its PINS constant, no transcription. All 21 pins verified
+blob-exact before kit generation. The full pin list is published
+in the kit script.
+
+--- Section C: 121st kit 3 standalone re-executions on this host ---
+Two standalone runs of the 121st kit 3 script from the repo root,
+both post-reset: both exit 0 with FAILURES: 0 and are
+byte-identical to the 121st kit 3's published output (md5
+cec8c04a5d34a97fe48656b5875d63c5, 38 lines), at ~1 s wall each
+(each run cascades 120th k2 x2 -> 119th k2 x2 -> 118th k2 x2,
+eight leaf runs; the 118th kit 2 leaf measures 0.065 s on this
+host). Together with the 121st host's original two runs this
+gives four byte-identical executions across two hosts before the
+kit's own runs.
+
+--- Section D: fifth live re-collection ---
+The 11 window commits were re-collected pagination-aware at the
+124th-host verification HEAD (b54339af, 2026-12-05) using the
+chain's procedure (get_commit detail="stats", page 1, 2, ...,
+stopping at a page with fewer than 30 files): ea86bc9d pages
+[30, 5], ten single-page controls ([11], [1], [1], [6], [5], [5],
+[5], [5], [5], [5]). All 11 entries match the 121st kit 3's
+embedded RECOL4 exactly (page sizes, stats.additions, complete
+file lists), and the raw-null set is identical (1 markdown entry:
+research/knowledge/items/K1656-four-row-q8-mu-values.md in
+ea86bc9d, null -> 0 per the chain's disclosed convention). The
+collection was embedded as RECOL5 in the kit script before any
+kit run; the kit compares it machine-checked against the pinned
+121st kit 3's RECOL4.
+
+--- Section E: kit runs ---
+The kit script was run twice on this host: both runs exit 0 with
+FAILURES: 0 and are byte-identical (md5
+247be4a856047f1f3479bd44dd52d202, 46 lines), at ~2 s wall each.
+The x2 re-execution of the 121st kit 3 script is embedded (unlike
+the heavier closeout kits, which embed a single re-execution):
+the whole cascade costs ~1 s per run on this profile, far inside
+the 300 s bash cap.
+
+--- Section F: incidents (disclosed) ---
+- This session suffered the fourth documented workspace reset
+  (remote infrastructure error during a detached-run poll; see the
+  124th host kit 2's audit-logs for the full incident record).
+  Kit 3 was built entirely post-reset; its mirror was fetched
+  fresh and the live re-collection was performed at the
+  post-reset HEAD. No pre-reset evidence is claimed here.
+- One generator bug was caught by its own assertion before any
+  run: the first generation attempt computed the kit's published
+  output md5 from the 120th kit 2's output path (m.ORIG_OUT)
+  instead of the 121st kit 3's own output; the assert fired, the
+  path was fixed, and both kit runs came back clean. No FAILURES
+  were observed at any point for this kit.
+
+--- Provenance ---
+The 121st kit 3's five published files recount exactly (script
+md5 45e2dd661b7c23f533b5705b7735380a / 265 lines, output md5
+cec8c04a5d34a97fe48656b5875d63c5 / 38 lines); its embedded claims
+recount exactly (5 pins; the 120th kit 2's published output md5
+d3b3a6cc9cc14f2cc18fb9412504d9a1 / 40 lines; 11 live entries with
+per-entry addsSum == stats.additions 11/11 over 84 paths; 1
+raw-null entry), all read from the pinned script module.
+
+FAILURES: 0 across all layers. Two consecutive kit runs
+byte-identical (deterministic; ~2 s per run; all data embedded,
+no network at run time).
+
+Script: connector-get-commit-pagination-audit-114th-window-fifth-host-verification-one-hundred-twenty-fourth-host.py / md5 25ed326222a247bb22d086f07ac36888 / Output: second-host-verification.txt (46 lines) / md5 247be4a856047f1f3479bd44dd52d202
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

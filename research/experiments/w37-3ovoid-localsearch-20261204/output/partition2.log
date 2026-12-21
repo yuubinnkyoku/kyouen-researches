@@ -1,0 +1,7 @@
+  [defect/tabu] q=7 m=2 restarts=8 iters=120000 topk=48 kick=0 -> min 0 med 14 max 24  #zero=4/8  best viol 0  wall 25.37s
+stage 0: found a 2-ovoid inside 400 points (defect 0 verified), 300 points left
+  [defect/tabu] q=7 m=2 restarts=8 iters=120000 topk=48 kick=0 -> min 0 med 38 max 44  #zero=2/8  best viol 0  wall 27.62s
+stage 1: found a 2-ovoid inside 300 points (defect 0 verified), 200 points left
+  [defect/tabu] q=7 m=2 restarts=8 iters=120000 topk=48 kick=0 -> min 52 med 52 max 52  #zero=0/8  best viol 52  wall 25.29s
+stage 2: FAILED (best defect 52)
+success: False -> output/partition.json (78.6s)

@@ -1,0 +1,88 @@
+=== run 1 ===
+n11 149th host kit 7: structural closeout chain audit of the
+window (22fd58ed, e8a6f2de] - 2 commits, linear, smallest
+window of the series (no merges, no side arms, no bypass)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[0.3 shipped data JSON sha256 == pinned constant] PASS
+[0.4 shipped data JSON == embedded DATA] PASS
+[1.1 window has 2 commits, all distinct] PASS  2
+[1.2 chain (2) + side arms (0) partition the window] PASS
+[1.3 head/bound recorded] PASS
+[1.4 continuity: bound record == kit 6 head record] PASS
+[2.1 per-file sums equal recorded stats (3/3 incl bound)] PASS
+[2.2 window aggregates re-derived (2 window records only)] PASS  8 / 2947 / 0
+[3.1 chain committer dates strictly decreasing toward bound] PASS
+[3.2 author == committer (3/3)] PASS
+[3.3 all 3 committer dates distinct] PASS
+[4.1 chain links; chain reaches the bound directly] PASS
+[5.1 window is merge-free (linear signature on both commits)] PASS
+[6.1 window [0:2], bound at 2, bound walk continuation (15), deepest 103f0df6] PASS  103f0df6
+[7.1 all paths in research namespaces; kit commit confined to own namespace + log; math commit log-only] PASS
+[8.1 blob pins at head: API sha == local recompute (6/6)] PASS  6
+[9.N1 tampered per-file addition detected] PASS
+[9.N2 removed path-instance detected] PASS
+[9.N3 tampered chain date detected] PASS
+[9.N4 broken chain link detected] PASS
+[9.N5 tampered ancestry position detected] PASS
+[9.N6 wrong blob pin detected] PASS
+[9.N7 tampered window aggregate detected] PASS
+[9.N8 fake merge injected detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit is a structural audit of the repository closeout chain
+only; it performs no game-theoretic measurement and makes no
+claim about any verdict.
+
+=== run 2 (byte-identical to run 1, sha256 below) ===
+n11 149th host kit 7: structural closeout chain audit of the
+window (22fd58ed, e8a6f2de] - 2 commits, linear, smallest
+window of the series (no merges, no side arms, no bypass)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[0.3 shipped data JSON sha256 == pinned constant] PASS
+[0.4 shipped data JSON == embedded DATA] PASS
+[1.1 window has 2 commits, all distinct] PASS  2
+[1.2 chain (2) + side arms (0) partition the window] PASS
+[1.3 head/bound recorded] PASS
+[1.4 continuity: bound record == kit 6 head record] PASS
+[2.1 per-file sums equal recorded stats (3/3 incl bound)] PASS
+[2.2 window aggregates re-derived (2 window records only)] PASS  8 / 2947 / 0
+[3.1 chain committer dates strictly decreasing toward bound] PASS
+[3.2 author == committer (3/3)] PASS
+[3.3 all 3 committer dates distinct] PASS
+[4.1 chain links; chain reaches the bound directly] PASS
+[5.1 window is merge-free (linear signature on both commits)] PASS
+[6.1 window [0:2], bound at 2, bound walk continuation (15), deepest 103f0df6] PASS  103f0df6
+[7.1 all paths in research namespaces; kit commit confined to own namespace + log; math commit log-only] PASS
+[8.1 blob pins at head: API sha == local recompute (6/6)] PASS  6
+[9.N1 tampered per-file addition detected] PASS
+[9.N2 removed path-instance detected] PASS
+[9.N3 tampered chain date detected] PASS
+[9.N4 broken chain link detected] PASS
+[9.N5 tampered ancestry position detected] PASS
+[9.N6 wrong blob pin detected] PASS
+[9.N7 tampered window aggregate detected] PASS
+[9.N8 fake merge injected detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit is a structural audit of the repository closeout chain
+only; it performs no game-theoretic measurement and makes no
+claim about any verdict.
+
+5b47c8f6873f528b01ddc20d78a3acd0b346939ab21e7084471c290418bfdb43  /tmp/k7run1.txt
+5b47c8f6873f528b01ddc20d78a3acd0b346939ab21e7084471c290418bfdb43  /tmp/k7r2.txt

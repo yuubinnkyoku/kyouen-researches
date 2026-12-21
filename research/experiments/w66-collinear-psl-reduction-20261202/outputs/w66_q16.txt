@@ -1,0 +1,8 @@
+q=16 NH=273 |Gamma|=1044480 expected=1044480 OK=true
+|dir image (proj gens)|=4080 |SL2 mat gens|=4080 expected |PSL|=4080 OK=true
+K3: q=16 PSL 3-set orbits=1 expect=1 OK=true |stabS3|=6 stab∩PSL|=6 all-in-PSL=true criterionOK=true dets=1,1,1,1,1,1
+P4: q=16 PSL 4-set orbits=3 classes=3 splitClasses=0 predicted=3 OK=true perClassOK=true criterionInvariant=true
+  class lambda=4 type=generic(char2) |stab|=4 |stab∩PSL|=4 predictN=1 censusN=1 size=1020 critSplit=1 OK=true
+  class lambda=2 type=generic(char2) |stab|=4 |stab∩PSL|=4 predictN=1 censusN=1 size=1020 critSplit=1 OK=true
+  class lambda=6 type=equianharmonic(char2) |stab|=12 |stab∩PSL|=12 predictN=1 censusN=1 size=340 critSplit=1 OK=true
+ALL OK=true

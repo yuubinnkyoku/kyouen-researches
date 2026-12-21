@@ -1,0 +1,55 @@
+{
+  "x = 1 (all points)": {
+    "size": 400,
+    "in_L": false,
+    "entry_set": [
+      5
+    ],
+    "in_neg3_5": true
+  },
+  "x = e_0 (single point)": {
+    "size": 1,
+    "in_L": false,
+    "entry_set": [
+      -3,
+      5
+    ],
+    "in_neg3_5": true
+  },
+  "x = 1_L (one line)": {
+    "size": 8,
+    "in_L": false,
+    "entry_set": [
+      -3,
+      5
+    ],
+    "in_neg3_5": true
+  },
+  "x = 1 - 1_L": {
+    "size": 392,
+    "in_L": false,
+    "entry_set": [
+      -3,
+      5
+    ],
+    "in_neg3_5": true
+  },
+  "random_unions_of_lines_with_150_points": [],
+  "kernel_generator_entries": {
+    "B8_columns": [
+      -56,
+      8,
+      392
+    ],
+    "V_columns": [
+      -7,
+      1,
+      49
+    ]
+  },
+  "kernel_generator_columns_in_neg3_5": false,
+  "one_in_E_minus8": false,
+  "V_mod_8_all_ones": true,
+  "conclusion": "No simple candidate lies in L with entries {-3,5}: 1 is not in E-8, a line indicator is not in L, kernel generators have entries {392,-56,8}.  The only possible vectors are genuine 0/1 incidence vectors of 3-ovoids.",
+  "seconds": 0.28
+}

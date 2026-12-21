@@ -1,0 +1,88 @@
+{
+ "note": "self-seeding slope sweep, exact solvability via CRT half-order criterion + mod-w unit orbit cross-validation",
+ "counts": {
+  "100": {
+   "rows": 96,
+   "solvable": 5,
+   "unsolvable": 91,
+   "undecided": 0,
+   "obstructions": {
+    "odd-order": 86,
+    "crt": 5
+   }
+  },
+  "300": {
+   "rows": 809,
+   "solvable": 39,
+   "unsolvable": 770,
+   "undecided": 0,
+   "obstructions": {
+    "odd-order": 709,
+    "crt": 61
+   }
+  },
+  "1000": {
+   "rows": 7505,
+   "solvable": 391,
+   "unsolvable": 7114,
+   "undecided": 0,
+   "obstructions": {
+    "odd-order": 6434,
+    "crt": 680
+   }
+  },
+  "2000": {
+   "rows": 28066,
+   "solvable": 1412,
+   "unsolvable": 26654,
+   "undecided": 0,
+   "obstructions": {
+    "odd-order": 24267,
+    "crt": 2387
+   }
+  }
+ },
+ "growth_per_interval_solvable": {
+  "100": 5,
+  "200": 19,
+  "300": 15,
+  "500": 63,
+  "1000": 289,
+  "2000": 1021
+ },
+ "growth_cumulative_solvable": {
+  "100": 5,
+  "200": 24,
+  "300": 39,
+  "500": 102,
+  "1000": 391,
+  "2000": 1412
+ },
+ "kmin_stats_2000": {
+  "min": 1,
+  "max": 235221,
+  "median": 5135
+ },
+ "min_rigorous_seed_digit_LB": {
+  "u": 37,
+  "v": 53,
+  "cs": 1,
+  "kmin": 13,
+  "T": 338,
+  "lbDigits": 911.4452214609569
+ },
+ "min_heuristic_seed_digits": {
+  "u": 37,
+  "v": 53,
+  "cs": 1,
+  "kmin": 13,
+  "T": 338,
+  "estEtaDigits": 215,
+  "estSeedDigits": 2795
+ },
+ "materialized_2000": {
+  "n": 39,
+  "validTypeTrue": 39
+ },
+ "boundsCheckAllPass_2000": "1412/1412"
+}

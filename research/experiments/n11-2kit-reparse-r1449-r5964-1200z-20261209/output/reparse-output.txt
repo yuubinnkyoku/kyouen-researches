@@ -1,0 +1,92 @@
+reparse_2kit: second-session independent re-parse of r1449 + r5964 third-60M CLOSED kits
+REPARSE_OK=89 BAD=0
+OK   Q1.r1449.manifest-count entries=10
+OK   Q1.r1449.sha256:README.md 
+OK   Q1.r1449.sha256:input/r1449.input.csv 
+OK   Q1.r1449.sha256:output/r1449.third.A.60000000 
+OK   Q1.r1449.sha256:output/r1449.third.A.60000000.err 
+OK   Q1.r1449.sha256:output/r1449.third.B.60000000 
+OK   Q1.r1449.sha256:output/r1449.third.B.60000000.err 
+OK   Q1.r1449.sha256:output/third60m.log 
+OK   Q1.r1449.sha256:scripts/third60m_r1449.sh 
+OK   Q1.r1449.sha256:scripts/third_impl.js 
+OK   Q1.r1449.sha256:verify-r1449-60m.py 
+OK   Q2.r1449.mount:input/r1449.input.csv 
+OK   Q2.r1449.mount:output/r1449.third.A.60000000 
+OK   Q2.r1449.mount:output/r1449.third.A.60000000.err 
+OK   Q2.r1449.mount:output/r1449.third.B.60000000 
+OK   Q2.r1449.mount:output/r1449.third.B.60000000.err 
+OK   Q2.r1449.mount:output/third60m.log 
+OK   Q2.r1449.mount:scripts/third60m_r1449.sh 
+OK   Q2.r1449.mount:scripts/third_impl.js 
+OK   Q3.r1449.A-parse 
+OK   Q3.r1449.B-parse 
+OK   Q3.r1449.pair-node-identical 
+OK   Q3.r1449.verdict result=1 nodes=31830372 visited=16259069
+OK   Q3.r1449.decisive nodes=31830372 < cap=60000000
+OK   Q3.r1449.status 
+OK   Q3.r1449.key-legal 
+OK   Q3.r1449.walls walls=409.84/415.72
+OK   Q3.r1449.err-A-benign '(node:383) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is exper'
+OK   Q3.r1449.err-B-benign '(node:1044) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is expe'
+OK   Q4.r1449.gate-done '1 26964405 30000000'
+OK   Q4.r1449.two-impl-agreement gate=1 third=1
+OK   Q4.r1449.ratio-band third/gate=1.1805
+OK   Q5.r1449.worklist-row 1449,193767,1747396724139229184,65536,102,5160,55,36,49,3
+OK   Q5.r1449.key-count occurrences=1
+OK   Q6.r1449.third_impl-pin 
+OK   Q6.r1449.script-no-nice nice only allowed in comments
+OK   Q6.r1449.script-cap 
+OK   Q7.r1449.log-starts starts=1 expected=1
+OK   Q7.r1449.log-start:2026-12-09 11:25:02 THIRD60M_R1449_START 
+OK   Q7.r1449.log-pair 
+OK   Q7.r1449.log-all-complete 
+OK   Q8.r1449.kit-verify-outputs-identical 
+OK   Q1.r5964.manifest-count entries=10
+OK   Q1.r5964.sha256:README.md 
+OK   Q1.r5964.sha256:input/r5964.input.csv 
+OK   Q1.r5964.sha256:output/r5964.third.A.60000000 
+OK   Q1.r5964.sha256:output/r5964.third.A.60000000.err 
+OK   Q1.r5964.sha256:output/r5964.third.B.60000000 
+OK   Q1.r5964.sha256:output/r5964.third.B.60000000.err 
+OK   Q1.r5964.sha256:output/third60m.log 
+OK   Q1.r5964.sha256:scripts/third60m_r5964.sh 
+OK   Q1.r5964.sha256:scripts/third_impl.js 
+OK   Q1.r5964.sha256:verify-r5964-60m.py 
+OK   Q2.r5964.mount:input/r5964.input.csv 
+OK   Q2.r5964.mount:output/r5964.third.A.60000000 
+OK   Q2.r5964.mount:output/r5964.third.A.60000000.err 
+OK   Q2.r5964.mount:output/r5964.third.B.60000000 
+OK   Q2.r5964.mount:output/r5964.third.B.60000000.err 
+OK   Q2.r5964.mount:output/third60m.log 
+OK   Q2.r5964.mount:scripts/third60m_r5964.sh 
+OK   Q2.r5964.mount:scripts/third_impl.js 
+OK   Q3.r5964.A-parse 
+OK   Q3.r5964.B-parse 
+OK   Q3.r5964.pair-node-identical 
+OK   Q3.r5964.verdict result=2 nodes=33381208 visited=16627066
+OK   Q3.r5964.decisive nodes=33381208 < cap=60000000
+OK   Q3.r5964.status 
+OK   Q3.r5964.key-legal 
+OK   Q3.r5964.walls walls=453.24/432.90
+OK   Q3.r5964.err-A-benign '(node:373) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is exper'
+OK   Q3.r5964.err-B-benign '(node:1063) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is expe'
+OK   Q4.r5964.gate-done '2 28217209 30000000'
+OK   Q4.r5964.two-impl-agreement gate=2 third=2
+OK   Q4.r5964.ratio-band third/gate=1.1830
+OK   Q5.r5964.worklist-row 5964,483946,1152921504606847008,68719542274,104,14170,58,5,100,2
+OK   Q5.r5964.key-count occurrences=2
+OK   Q6.r5964.third_impl-pin 
+OK   Q6.r5964.script-no-nice nice only allowed in comments
+OK   Q6.r5964.script-cap 
+OK   Q7.r5964.log-starts starts=2 expected=2
+OK   Q7.r5964.log-start:2026-12-09 11:17:32 THIRD60M_R5964_START 
+OK   Q7.r5964.log-start:2026-12-09 11:25:04 THIRD60M_R5964_START 
+OK   Q7.r5964.log-pair 
+OK   Q7.r5964.log-all-complete 
+OK   Q8.r5964.kit-verify-outputs-identical 
+OK   X.r1449-lane-third-30M-runlimit 
+OK   X.r1449-lane-third-done 
+OK   X.r5964-lane-third-30M-runlimit 
+OK   X.r5964-lane-third-done 
+11x11 empty board: UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is chain-owner only

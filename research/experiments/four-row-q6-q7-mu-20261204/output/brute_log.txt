@@ -1,0 +1,22 @@
+=== brute_js_q67.js (independent no-DFS enumeration) vs enum_mu4m_q.js ===
+# format: q m S -> brute histogram vs framework result JSON histogram
+--- q=6 m=6 S=13 ---
+BRUTE {"q":6,"m":6,"S":13,"cap":5,"numCircles":17,"hist":{"12":12,"13":1372}}
+(node:1351) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+--- q=6 m=7 S=13 ---
+BRUTE {"q":6,"m":7,"S":13,"cap":5,"numCircles":24,"hist":{"13":52}}
+(node:1360) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+--- q=6 m=8 S=14 ---
+BRUTE {"q":6,"m":8,"S":14,"cap":5,"numCircles":35,"hist":{"14":16}}
+(node:1369) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+--- q=7 m=7 S=18 ---
+BRUTE {"q":7,"m":7,"S":18,"cap":6,"numCircles":4,"hist":{"18":144}}
+(node:1378) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+--- q=7 m=8 S=18 ---
+BRUTE {"q":7,"m":8,"S":18,"cap":6,"numCircles":5,"hist":{"18":6}}
+(node:1387) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

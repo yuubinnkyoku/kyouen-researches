@@ -1,0 +1,13 @@
+V1-manifest-pins: PASS 10 ok, 0 bad
+V2-third-pin: PASS 
+V3-ab-node-identical: PASS fields=15 wall A=202.10 B=194.72
+V4-third-verdict: PASS result=1 nodes=30483305 clean=clean
+V5-gate-4of4-node-exact: PASS result=1 @24,981,947 @30M orders=['0', '0', '0', '0']
+V5b-r5919-done: PASS 1 24981947 30000000
+V5c-third-indef-record: PASS 0 30000001 30000000 indef
+V6-key-legal: PASS key=1152921504606847009:68719476738 legal=97 class=14170
+V7-two-impl-agree: PASS gate WIN(1) @24,981,947 @30M + third WIN(1) @30,483,305 @60M
+
+REPARSE_BAD=0 (237th kit second-host re-parse ALL PASS)
+r5919 = WIN(1) two-impl (adoption-pending scratch, verdict NOT consumed)
+Standard 11x11 empty board: UNKNOWN

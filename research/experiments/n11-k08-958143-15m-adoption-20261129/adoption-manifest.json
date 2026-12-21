@@ -1,0 +1,32 @@
+{
+ "schema": "n11-k08-958143-15m-win-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k07-958080-15m-20261129.cache",
+  "sha256": "5a4234a1a42f1d364100a6e50b38dca9908657d568fc9b7b5fdf214883bb4396",
+  "rows": 6915,
+  "win": 233,
+  "loss": 6682
+ },
+ "rows": [
+  {
+   "name": "k08",
+   "key": "1152921504607899648:73014444032",
+   "result": 1,
+   "nodes": 2236690,
+   "class_index": 34269
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6916,
+  "win": 234,
+  "loss": 6682
+ },
+ "merger_sha256": "907119610034fb2aebfde012550a4129dfa3b086c6de11194e856747ac74606a",
+ "kits": {
+  "replica": "n11-k08-958143-15m-reescalation-20261129 (54f12612; batch-summary cross-checked G2b, scratch-disclosed pair byte-identity G2c)",
+  "cppgate": "n11-k08-958143-win-cppgate-20261129 (d7923a04; 2-implementation node-exact WIN agreement; NO third implementation exists for k08 - k06 adoption precedent, disclosed)"
+ },
+ "owner_union_precheck": "[34269, 34912] INHERITED from the published k08 958143 15M reescalation batch-summary (graph-invariant from the frozen graph 54f9c364), NOT recomputed on this host; the published owner-status premeasure (commit 3a72c647, measured fresh at head 5a4234a1) says BOTH owners are pre-excluded -> naive ZERO status flips on WIN adoption; k08 IS the LAST cost-unknown of the serving class 34269: unknown_now 1 -> 0 -> the FIRST serving-class closure ladder EXIT, triggering the 25th fresh closure-ladder-top selection; 34912 unknown_now 55 -> 54 via its OWN row (k06-precedent rank-region churn watch) to be confirmed at the follow-up reaudit (shared-owner pre-exclusion caveat applies)",
+ "nodes_total_bookkeeping": 2236690,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; 11x11 UNKNOWN"
+}

@@ -1,0 +1,49 @@
+n11 139th host kit 1: second-host verification of w3q-both-sides-spectrum-20261206 (K1716/K1717)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 manifest covers exactly the payload files] FAIL  32 entries
+[0.2 all manifest sha256 match] PASS
+[1.1 blob sha1 spectrum_mip.py] PASS  8b7ca9bdcf0e4532f576beb1d2b5b646745ab8db
+[1.2 blob sha1 audit_two_cover.py] PASS  d071fe2366ade21d1a2b26db27f634199eed8bbf
+[1.3 blob sha1 analyse.py] PASS  c32c0bb6cb343a86a39a1dd55e09ad43261662c6
+[1.4 blob sha1 split_cover.py] PASS  b3248fb6f721feea639b714d59f304400cfb29bb
+[1.5 blob sha1 audit_two_cover.json] PASS  8fc8fc482894199b017efbf7c4d362e8c0566898
+[1.6 blob sha1 objects_and_structure.json] PASS  1fcaadaabcc5e87b61a5537d1b907ff99b3febbc
+[1.7 blob sha1 q7_line_m2.log] PASS  22b385831f227838652a1c66e8462d2ce3121f08
+[1.8 blob sha1 q7_point_m3.log] PASS  40444e8ef48b669bc72acf3d2af2bc44d302c608
+[1.9 blob sha1 spectrum_q3.json] PASS  eb0d21124a74db951883beeacce8f1b71d76c984
+[1.10 blob sha1 spectrum_q5.json] PASS  c7c439b80fcc449d1a8e77587dc9c8e164bcf600
+[1.11 blob sha1 spectrum_q7_line_m2.json] PASS  4cb77d8b450787088e54897bbdbe88c31ed97d5b
+[1.12 blob sha1 split_cover_q7.json] PASS  71429f43e554366e6eea8612725e6cdf30ce4412
+[2.1 selftest q=2 geometry+GQ+orbits 15/15] PASS
+[2.2 selftest q=3 geometry+GQ+orbits 40/40] PASS
+[2.3 selftest q=5 geometry+GQ+orbits 156/156] PASS
+[2.4 selftest q=7 geometry+GQ+orbits 400/400] PASS
+[3.q2 q=2 re-solve matches K1716 claim point {1,2} line {1,2}] PASS  point=[1, 2] line=[1, 2]
+[3.q3 q=3 re-solve statuses/sizes/histograms equal published] PASS
+[3.q5 q=5 re-solve statuses/sizes/histograms equal published] PASS
+[3.4q3 kit-recorded rerun spectrum_q3.json structurally equal published] PASS
+[3.4q5 kit-recorded rerun spectrum_q5.json structurally equal published] PASS
+[3.42 kit-recorded rerun spectrum_q2.json matches K1716 claim] PASS
+[4.1 audit of published witness byte-identical to published audit_two_cover.json] PASS
+[4.2 audit determinism (run 1 == run 2)] PASS
+[5.1 analyse.py re-solve: statuses/sizes/histograms/H equal published (witness coordinates excluded: analyse re-solves)] PASS  []
+[6.0 kit records the symmetry-break re-execution as timeout@280s (host-class cap hazard: no incumbent on this host; the publishing host solved the same instance in 256.1 s)] PASS
+[6.1 new-witness run record: optimal, witness_ok, {2:400}] PASS
+[6.2 unchanged audit of the new witness: byte-identical with the kit-recorded audit_two_cover_new.json] PASS
+[6.3 new-witness audit fingerprint byte-identical with the published witness audit (same structural properties)] PASS
+[6.4 the two witnesses are different objects (overlap 22/100)] PASS
+[7.T1 tampered q3 status detected] PASS
+[7.T2 tampered witness line rejected by the audit] PASS
+[7.T3 tampered manifest sha256 detected] PASS
+[7.T4 wrong pinned blob sha detected] PASS
+
+summary: FAILURES: 1 ['0.1 manifest covers exactly the payload files']
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a W(3,q) incidence-counting and
+ILP-feasibility experiment only; it performs no game-theoretic
+measurement and makes no claim about any verdict.

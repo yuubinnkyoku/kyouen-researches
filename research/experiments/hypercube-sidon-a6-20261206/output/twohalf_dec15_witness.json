@@ -1,0 +1,100 @@
+{
+ "method": "two-half decomposition, canonical B under S_5, per-B T-search",
+ "targetTotal": 15,
+ "bEnumerated": 1081473,
+ "bCanonicalTotal": 11312,
+ "processed": 11312,
+ "summary": {
+  "b4": {
+   "canonicalB": 105,
+   "admitted": 12,
+   "nodes": 35033070
+  },
+  "b5": {
+   "canonicalB": 435,
+   "admitted": 48,
+   "nodes": 41643443
+  },
+  "b6": {
+   "canonicalB": 1465,
+   "admitted": 364,
+   "nodes": 32398980
+  },
+  "b7": {
+   "canonicalB": 3405,
+   "admitted": 975,
+   "nodes": 23818872
+  },
+  "b8": {
+   "canonicalB": 4106,
+   "admitted": 1534,
+   "nodes": 9455762
+  },
+  "b9": {
+   "canonicalB": 1668,
+   "admitted": 1107,
+   "nodes": 975904
+  },
+  "b10": {
+   "canonicalB": 116,
+   "admitted": 98,
+   "nodes": 23112
+  },
+  "b11": {
+   "canonicalB": 10,
+   "admitted": 7,
+   "nodes": 1184
+  },
+  "b12": {
+   "canonicalB": 2,
+   "admitted": 2,
+   "nodes": 14
+  }
+ },
+ "totalNodes": 143350341,
+ "elapsed_s": 28.1,
+ "timeout": false,
+ "contradiction": {
+  "B": [
+   0,
+   1,
+   2,
+   4,
+   7,
+   10,
+   13,
+   19,
+   20,
+   24
+  ],
+  "T": [
+   0,
+   15,
+   23,
+   25,
+   30
+  ],
+  "total": 15,
+  "fullSet": [
+   0,
+   1,
+   2,
+   4,
+   7,
+   10,
+   13,
+   19,
+   20,
+   24,
+   32,
+   47,
+   55,
+   57,
+   62
+  ],
+  "directCheck": {
+   "ok": true,
+   "pairs": 105
+  }
+ }
+}

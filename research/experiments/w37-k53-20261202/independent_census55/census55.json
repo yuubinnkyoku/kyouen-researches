@@ -1,0 +1,352 @@
+{
+ "board": "W(3,7) = GQ(7,7), 400 points, 400 lines, 8 points/line, srg(400,56,6,8)",
+ "construction": "S(T) = (L\\{x,y}) u U_{t in T} U_t u W_{t not in T} W_t, 1<=|T|<=6",
+ "pairs": 11200,
+ "T_per_pair": 126,
+ "triples_built": 1411200,
+ "bad_size": 0,
+ "pairs_with_126_distinct_sets": 11200,
+ "distinct_sets": 1274000,
+ "multiplicity_distribution": {
+  "1": 1254400,
+  "8": 19600
+ },
+ "sum_over_sets_of_multiplicity": 1411200,
+ "identity_sum_mult_equals_11200x126": true,
+ "distinct_producing_pairs_per_set": {
+  "1": 1254400,
+  "8": 19600
+ },
+ "timing_s": {
+  "phaseA": 50.9,
+  "phaseB": 125.9,
+  "total": 204.2
+ },
+ "non_blocking_sets": 0,
+ "sets_meeting_all_400_lines": 1274000,
+ "line_histogram_classes": [
+  {
+   "line_histogram": {
+    "1": 385,
+    "3": 7,
+    "4": 7,
+    "6": 1
+   },
+   "num_distinct_sets": 784000,
+   "E_collinear_pairs_in_set": 78,
+   "multiplicity_breakdown": {
+    "1": 784000
+   }
+  },
+  {
+   "line_histogram": {
+    "1": 385,
+    "2": 7,
+    "5": 7,
+    "6": 1
+   },
+   "num_distinct_sets": 470400,
+   "E_collinear_pairs_in_set": 92,
+   "multiplicity_breakdown": {
+    "1": 470400
+   }
+  },
+  {
+   "line_histogram": {
+    "1": 392,
+    "6": 8
+   },
+   "num_distinct_sets": 19600,
+   "E_collinear_pairs_in_set": 120,
+   "multiplicity_breakdown": {
+    "8": 19600
+   }
+  }
+ ],
+ "examples": [
+  {
+   "line_histogram": {
+    "1": 385,
+    "3": 7,
+    "4": 7,
+    "6": 1
+   },
+   "multiplicity": 1,
+   "distinct_producing_pairs": 1,
+   "points": [
+    8,
+    9,
+    10,
+    59,
+    60,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    106,
+    109,
+    110,
+    156,
+    158,
+    161,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    205,
+    206,
+    207,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    253,
+    254,
+    255,
+    257,
+    258,
+    259,
+    305,
+    306,
+    307,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    351,
+    354,
+    356
+   ],
+   "mask_hex": "1480fe0000000e00000000000ee0000001fc00e0003f80000250000000000064000000007f9800000000000700",
+   "producing_records": [
+    {
+     "x": 0,
+     "y": 256,
+     "T": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "line_histogram": {
+    "1": 385,
+    "2": 7,
+    "5": 7,
+    "6": 1
+   },
+   "multiplicity": 1,
+   "distinct_producing_pairs": 1,
+   "points": [
+    8,
+    9,
+    60,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    106,
+    109,
+    156,
+    158,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    206,
+    207,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    253,
+    254,
+    255,
+    257,
+    258,
+    259,
+    305,
+    306,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    354,
+    356,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378
+   ],
+   "mask_hex": "7f0001400fe0000000600000000000ee0000001fc00c0003f80000050000000000024000000007f9000000000000300",
+   "producing_records": [
+    {
+     "x": 0,
+     "y": 256,
+     "T": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "line_histogram": {
+    "1": 392,
+    "6": 8
+   },
+   "multiplicity": 8,
+   "distinct_producing_pairs": 8,
+   "points": [
+    8,
+    60,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    109,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    158,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    207,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    253,
+    254,
+    255,
+    257,
+    258,
+    259,
+    305,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    354,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378
+   ],
+   "mask_hex": "7f0000400fe0000000200000000000ee0000001fc0080003f80000047f00000000020000000007f1000000000000100",
+   "producing_records": [
+    {
+     "x": 0,
+     "y": 256,
+     "T": [
+      0
+     ]
+    },
+    {
+     "x": 43,
+     "y": 256,
+     "T": [
+      2
+     ]
+    },
+    {
+     "x": 44,
+     "y": 256,
+     "T": [
+      3
+     ]
+    },
+    {
+     "x": 45,
+     "y": 256,
+     "T": [
+      2
+     ]
+    },
+    {
+     "x": 46,
+     "y": 256,
+     "T": [
+      2
+     ]
+    },
+    {
+     "x": 47,
+     "y": 256,
+     "T": [
+      2
+     ]
+    },
+    {
+     "x": 48,
+     "y": 256,
+     "T": [
+      3
+     ]
+    },
+    {
+     "x": 49,
+     "y": 256,
+     "T": [
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "sha256_sorted_masks": "7c348b6f28c99b58880fee5de466205c6798d29b36cfdae3e77372225c437dbe",
+ "sha256_format": "sha256 over the concatenation of the sorted distinct 400-bit masks, each 50 bytes big-endian, ascending integer order",
+ "scope": "double-pencil type only: all 55-point blocking sets of the form S(T) for all 11200 collinear pairs and all 126 admissible T. No claim about 55-point blocking sets of any other type."
+}

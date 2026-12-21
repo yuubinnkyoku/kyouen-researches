@@ -1,0 +1,14 @@
+G1 parts 48161+48161=96322 bytes
+G2/G3 gate: 55 rows, win=20, loss=34, indef=[1816]
+G3 escalations: 12 decisive 30M rows with exact node counts + r1816 INDET @30M cap
+G4 third: 55 rows parsed, resolved=52, third-indef=[1814, 1816, 1827]
+G4 third-only escalations: 7 rows, node counts match README
+G5 results CSV: all per-row verdicts/caps/nodes re-derived identically
+G6 two-impl: in-lane measured=52 agree=52 disagree=[] gate-only=[1814, 1827]
+G7 facts/queue/input: keys+legal agree
+G8 k18cal: gate passes=2 unique=1 third=ok
+G9 dup partners: 9 forward pairs re-derived (5 WIN-keyed: r1785/r1787/r1788/r1807/r1834); intra 0; cross vs 1..1780 = 0
+G10 gate node totals: sum=609,190,851 max-decisive=27,612,566
+FAIL G10: max decisive 27612566 != README 27,491,322
+G11 lane log terminal: LANE6040_DONE (queue complete) - disclosed stale token confirmed (cosmetic)
+REPARSE_BAD=1

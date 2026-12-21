@@ -1,0 +1,25 @@
+PASS G1-pin-raw-gate-passes.txt.part1of2 
+PASS G1-pin-raw-gate-passes.txt.part2of2 
+PASS G1-pin-raw-k18cal.txt 
+PASS G1-pin-raw-third.txt 
+PASS G1-pin-results-gate-6203.csv 
+PASS G1-pin-verify-report-6203.txt 
+PASS G1-pin-lane6203.log 
+PASS G1-pin-rows2221-2275-facts.txt 
+PASS G1-pin-queue.txt 
+PASS G2-parts-concat-size 
+PASS G2-rows n=55
+PASS G2-derived-55 n=55
+PASS G4-csv-55 n=55
+PASS G4-csv-vs-raw 
+PASS G5-win4 wins=[2241, 2249, 2267, 2268]
+PASS G5-loss51 n=51
+PASS G6-two-impl-52-52 n=52 agree=52
+PASS G7-k18-gate {'88,0,15000000,2,2794769'}
+PASS G7-k18-third k18cal,15000000,third,third,k18cal,5,88,88,2,32061
+PASS G8-queue n=55
+PASS G8-facts-55 
+PASS G9-log-DONE 
+PASS G9-log-wins [2241, 2249, 2267, 2268]
+
+RESULT: ALL PASS - 227th kit raw-level verdicts independently confirmed (55/55 gate, third pairs, k18cal, counts 4 WIN / 51 LOSS, two-impl 52/52)

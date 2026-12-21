@@ -1,0 +1,15 @@
+Nk^PGL closed form q=11: k=0..12 -> 1,1,1,1,2,2,4,2,2,1,1,1,1
+class-count element total=1320 |PGL|=1320 match=true
+complement symmetry N_k = N_{q+1-k}: OK
+enumerated PGL elements=1320 expect=1320 match=true
+PSL elements=660 expect=660 match=true
+cycle-structure sanity: OK unip=120 split2=66 non2=55 (expect 120,66,55)
+class histogram (fp:order -> count): 0:12->220 0:2->55 0:3->110 0:4->110 0:6->110 12:1->1 1:11->120 2:10->264 2:2->66 2:5->264
+PGL gens=3 closure order=1320 match=true
+PSL gens=2 closure order=660 match=true
+k=2: closed=1 burnsidePGL=1 bfsPGL=1 allElemPGL=1 burnsidePSL=1 bfsPSL=1 split=0 w66pubPSL=MATCH agree=true
+k=3: closed=1 burnsidePGL=1 bfsPGL=1 allElemPGL=1 burnsidePSL=1 bfsPSL=1 split=0 w66pubPSL=MATCH agree=true
+k=4: closed=2 burnsidePGL=2 bfsPGL=2 allElemPGL=2 burnsidePSL=2 bfsPSL=2 split=0 w66pubPSL=MATCH agree=true
+k=5: closed=2 burnsidePGL=2 bfsPGL=2 allElemPGL=2 burnsidePSL=2 bfsPSL=2 split=0 w66pubPSL=MATCH agree=true
+k=6: closed=4 burnsidePGL=4 bfsPGL=4 allElemPGL=4 burnsidePSL=6 bfsPSL=6 split=2 w66pubPSL=n/a agree=true
+VERDICT q=11 kmax=6: ALL PASS

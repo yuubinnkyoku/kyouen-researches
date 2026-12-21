@@ -1,0 +1,89 @@
+=== n11 117th host audit log, kit 3 (audit-only) ===
+Date: 2026-12-04. Host: 117th long-term-lane execution, third kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 16 input git blob sha1s the 116th kit-3 verified are exact at
+current HEAD (16 unique blobs), plus the 116th kit-3 script, output
+and audit-log blobs (19 checks, 19 unique). The 116th script/output
+md5 self-claims (script 1f938633..., output 5131485d...) and the
+37-line output claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 116th kit-3 script was re-executed UNCHANGED twice inside this
+kit (and twice more out-of-kit before publication): all runs exit 0
+and are byte-identical to the published output (md5
+5131485d4fd790441ba8ac3638639a6e). The 116th kit 3 is now a
+two-host-verified publication.
+
+--- Section C: fifteenth structural variant ---
+Exact-rational fractions.Fraction arithmetic end-to-end:
+hand-written quote-aware state-machine CSV splitter (no csv module,
+no regex), raw-moment normal equations by one-step Gaussian
+elimination, statistics.median, Decimal.ln() at prec 60 as the only
+transcendental ingress converted to an exact rational; the exact
+binomial tail P(X>=4) via the term-recurrence route (no Pascal row,
+no math.comb). Comparison discipline: the SAME tolerance convention
+the chain published (0.055M for 0.1M-precision published band
+values, 5e-9 for the boundary min, print-convention string equality
+on the model line); no tolerance was adjusted after seeing a
+comparison. Re-derived and matched against the 116th's published
+text: the [2] line (model OLS 1.1229 -0.01657, waves 28+9, actual
+9-row total 47.00M, fresh sum 54514975, history min/median/max,
+caps 5/28), the PCG32 band line with its INSIDE verdict, the
+six-generator containment-matrix ranges (P5 [36.8M, 38.2M], P95
+[78.7M, 80.4M]), and the boundary-distance line (min 1.05e-06). The
+generator label audit was re-verified against the 116th's own
+published script bytes (the TRUE xoshiro256** class uses the **
+scrambler rotl(s1*5,7)*9; the verbatim class uses the ++ scrambler).
+Domain anchors: waves 28+9, recovered premeasure 9/9, the three
+112th RNG retro bands with INSIDE verdicts, the percentile note,
+exact tail P(X>=4) = 22663900625/377801998336 (term-recurrence
+route, string equality), cap-count 0.
+
+--- Section D: new robustness layers ---
+(a) xoroshiro128** as a NINTH generator (splitmix64-seeded 2-word
+    state, ** scrambler rotl(s0*5,7)*9, standard linear transition,
+    high-32 index): retro band P5 36.8M P95 80.7M P0.5 27.7M
+    P99.5 93.5M -> actual 47.00M INSIDE.
+(b) seven-generator retro containment matrix: actual inside P5-P95
+    of MT/LCG64/SplitMix64/xoshiro++/TRUE xoshiro256**/PCG32/
+    xoroshiro128**; cross-generator P5 range [36.8M, 38.2M], P95
+    range [78.7M, 80.7M].
+(c) rounding-boundary distance audit under the exact-rational core:
+    min distance 1.05e-06 over the 2 print-convention anchors
+    (threshold 1e-7), matching the 116th's published value.
+
+--- Section E: negative controls ---
+A/B re-fired under the exact-rational variant (two transcription
+typos - a bare p995 reference and a malformed conditional in
+control A - were caught by the kit crashing on first run and fixed
+before publication; all checks pass after the fix); NEW
+published-text controls C (116th PCG32 band P5 37.5M -> 47.5M), D
+(116th containment-matrix P5 range endpoint 38.2M -> 48.2M), E
+(116th actual 47.00M -> 48.00M) and F (116th boundary-distance min
+1.05e-06 -> 1.15e-06) are all detected by this kit's own
+reverifiers, proving they read the published bytes. The reverifier
+accepts the untampered 116th text (guard). No-op replace guards
+throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism). One full kit run takes about 70
+seconds (the in-kit x2 cascade of the 116th script dominates).
+Script: exchangeability-retrovalidation-second-host-verification-one-hundred-seventeenth-host.py
+  md5 7e06b7ab0b6cdcc4e378c26bdacef600
+Output: second-host-verification.txt (38 lines)
+  md5 95ddb381a37db306297fdc53d742c32d
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the retro-validation
+verified here is a method check, not evidence about any verdict, and no
+measurement has been made on this host.

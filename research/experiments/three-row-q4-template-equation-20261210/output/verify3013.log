@@ -1,0 +1,20 @@
+verify3013: K2083 census extension to spans 38, 39
+  dump39: output/classes133_39.json (108212 classes)
+  dump40: output/classes133_40.json (114170 classes)
+V0: cross-dump consistency m=39 vs m=40, spans <= 38
+  V0 OK: identical class sets, spans and perU for all span<=38 classes (independent runs)
+  V1 OK s=38: set equality, 64 classes
+  V2 OK s=38: 0 exceptions (all family classes in-pattern, perU (0,6,4,0))
+  V3 OK s=38: N=64, per-pattern split 32/32 (family) / census 32/32
+  V1 OK s=39: set equality, 64 classes
+  V2 OK s=39: 0 exceptions (all family classes in-pattern, perU (0,6,4,0))
+  V3 OK s=39: N=64, per-pattern split 32/32 (family) / census 32/32
+  total new-span classes: 128 (formula predicts 128 = 64+64)
+V4: staircase reconstruction and new census points
+  m=39: T(39)=3814454, classes=108212
+    A(38)=12340 ncls(38)=4200
+  m=40: T(40)=4126930, classes=114170
+    A(39)=13894 ncls(39)=5958
+ALL CHECKS PASS
+(node:679) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

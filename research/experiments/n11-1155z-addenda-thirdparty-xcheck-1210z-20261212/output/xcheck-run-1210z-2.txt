@@ -1,0 +1,40 @@
+NOTE X1a 173 MANIFEST entries not transported into this kit (inputs; covered by the X2 blob axis)
+OK  X1a re-hash of fetched published files vs own MANIFEST: 15 OK 0 BAD 0 fetch-normalized
+NOTE X1a input/lane-rows-18683.csv: fetch delivered LF-normalized text of a CRLF blob; pin matches the CRLF reconstruction
+OK  X1a re-hash of fetched published files vs own MANIFEST: 7 OK 0 BAD 1 fetch-normalized
+OK  X1b pin overlap with 1050z: both=136 (expect 136) 1155z-only=37 (expect 37) 1050z-only=0 (expect 0)
+OK  X1b new input lines by dir: {'input/lane20417': 31, 'input/lane20423': 6} (expect lane20417=31 lane20423=6)
+OK  X3 scripts/livecheck.py sha256 == published pin
+OK  X3 scripts/verify_20417_20423_laneside.py sha256 == published pin
+OK  X3 scripts/analyze_noderatio.py sha256 == published pin
+OK  X3 check_partial_1155z.py is new in the 1155z kit (sha256 f3b6c2515de6164e, no prior pin)
+OK  X2 all 173 published inputs byte-identical to independent mount copies (blob SHA): 173 OK 0 BAD
+OK  X2bis 18683 CSV repo blob == CRLF reconstruction of fetched text (fetch normalization disclosed, published bytes intact)
+OK  X4a livecheck rerun x2 byte-identical, exit 0
+OK  X4a livecheck rerun == published livecheck-1155z-1 (byte)
+OK  X4b check_partial rerun x2 byte-identical, exit 0
+OK  X4b check_partial rerun == published partialcheck-1155z-1 (byte)
+OK  X4c verifier mount-mode rerun x2 byte-identical, exit 0
+OK  X4c verifier mount-mode body == published mount-1 (headers excluded)
+OK  X4c verifier FINAL 35 OK / 0 BAD / 4 PENDING reproduced
+OK  X4d verifier SC-mode rerun x2 byte-identical, exit 0
+OK  X4d verifier SC-mode body == published selfcontained-1 (headers excluded)
+OK  X4e analyze_noderatio live rerun x2 byte-identical, exit 0
+OK  X4e analyze_noderatio live rerun == published noderatio-live-1155z-1 (byte)
+OK  X4e NODERATIO1115Z_OK=5 BAD=0 reproduced
+OK  X4f analyze_noderatio_18683 live rerun x2 byte-identical, exit 0
+OK  X4f analyze_noderatio_18683 live rerun == published live-1 (byte)
+OK  X4f analyze_noderatio_18683 csv rerun x2 byte-identical, exit 0
+OK  X4f analyze_noderatio_18683 csv rerun == published csv-1 (byte)
+OK  X4f NODERATIO18683_OK=8 BAD=0 reproduced (four-lane pooled n=188, 0 outside band)
+OK  X5 independent check_inflight_1200z.py exits 0 with INFLIGHTCHECK1200Z_OK=23 BAD=0
+OK  X5 fact agreement: r6890 .done
+OK  X5 fact agreement: r6890 gate nodes
+OK  X5 fact agreement: r6890 key
+OK  X5 fact agreement: r6890 third pair
+OK  X5 fact agreement: r6890 marker absent disclosed
+OK  X5 fact agreement: r6921 15M INDET form
+OK  X5 fact agreement: r6921 key
+OK  X5 fact agreement: r6921 30M WIN-form
+OK  X5 fact agreement: r6921 in-flight disclosed
+XCHECK1210Z_OK=37 BAD=0 SKIP=1

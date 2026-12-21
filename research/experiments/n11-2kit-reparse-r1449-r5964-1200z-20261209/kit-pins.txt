@@ -1,0 +1,31 @@
+# git blob SHA1 of each kit file fetched from main at the publication
+# commits (r1449 kit @ 8b37b7f7, r5964 kit @ 5228ca2f), 2nd transport,
+# recorded 2026-12-09 ~11:5xZ. Computed locally as sha1('blob <len>\0'+bytes),
+# cross-checked against get_file_contents download markers at fetch time.
+
+a1a29b65a4e16515a997f9cdb8714a8aafdd4c74  r1449kit/MANIFEST-sha256
+cbd0327d665659c795f9ffff2a5537cf0cbb27b8  r1449kit/README.md
+0095c0cc05bdfdc3b385ad39fbdd3b8422030309  r1449kit/verify-r1449-60m.py
+f5199c38d106c3819e85f2ff678af35c6056869a  r1449kit/scripts/third60m_r1449.sh
+75fe206adf8fba5a37b4154b43ffaeb7d1bfc385  r1449kit/scripts/third_impl.js
+b59032ff5eba698feccd0898e4ac768a771ea1e6  r1449kit/output/r1449.third.A.60000000
+c89d6c0cf0eac4aaa219536387cf4a792718ce89  r1449kit/output/r1449.third.A.60000000.err
+fe13a654d9f01d5793deea0a58c7df9362f6e923  r1449kit/output/r1449.third.B.60000000
+809f907133a80bd0dfa02f1f301f3964a6c66ec9  r1449kit/output/r1449.third.B.60000000.err
+fc03ab4e28b4008c543f6690202f0268fb931a9b  r1449kit/output/third60m.log
+ff144ee0b342a1ba38ab50f0422a0af78b80e4cd  r1449kit/output/verify-output-run2.txt
+ff144ee0b342a1ba38ab50f0422a0af78b80e4cd  r1449kit/output/verify-output.txt
+c0ee3bbe00b4f6dad95de712e11cca25e7f569e3  r1449kit/input/r1449.input.csv
+5e4d147d753bdb124c88bd606765f8c2f4a66b36  r5964kit/MANIFEST-sha256
+56b54fb1fe2d5d6fddf4f186f185c805329455fe  r5964kit/README.md
+cbbf06fce5abffacbef03cffe4f26dac8d778ba8  r5964kit/verify-r5964-60m.py
+c5f17e4dc0a2f05a504e2d165074ef98b611b5f5  r5964kit/scripts/third60m_r5964.sh
+75fe206adf8fba5a37b4154b43ffaeb7d1bfc385  r5964kit/scripts/third_impl.js
+1ff22e59193d938b854f72000d01d89985bc66a2  r5964kit/output/r5964.third.A.60000000
+b64c2029d710bc94c1f0a42ef8619f2e8a3af23b  r5964kit/output/r5964.third.A.60000000.err
+94d6c21b22c82f37523a810efc96f09b72e64da4  r5964kit/output/r5964.third.B.60000000
+417d6cc3e8e1fdf4b40c2a6af50ea7e5713eee45  r5964kit/output/r5964.third.B.60000000.err
+3575ff637a3e5bda85b603bd7c99fa0f6930ca9a  r5964kit/output/third60m.log
+0482ffa8382dcefc1c1fd321918d0d7ad80fb448  r5964kit/output/verify-output-run2.txt
+0482ffa8382dcefc1c1fd321918d0d7ad80fb448  r5964kit/output/verify-output.txt
+22fecbbe351e85e27493006d80d8149fe245d8da  r5964kit/input/r5964.input.csv

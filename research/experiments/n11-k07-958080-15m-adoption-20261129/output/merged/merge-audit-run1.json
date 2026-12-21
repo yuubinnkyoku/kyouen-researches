@@ -1,0 +1,32 @@
+{
+ "tool": "s5_union_merge.py",
+ "fail_closed_gates": "strict 6-field row schema, depth==5, verdict in {1,2}, WIN/LOSS conflict abort (no output), first-occurrence nodes",
+ "inputs": [
+  {
+   "file": "/home/user/lane33/adoptroot/head.cache",
+   "sha256": "30c2e41864c071739938a4cfca97d77924b08fb4b1a60cb371e645580d08e117",
+   "rows": 6914,
+   "unique_new": 6914
+  },
+  {
+   "file": "/home/user/lane33/adoptroot/kitout/research/experiments/n11-k07-958080-15m-adoption-20261129/output/increment-k07-958080-15m-adoption-20261129.cache",
+   "sha256": "5f383214e4137f72e3dde92d961673ea7c1196e47af492e6c234c9acdfe4957a",
+   "rows": 1,
+   "unique_new": 1
+  }
+ ],
+ "unique_rows": 6915,
+ "duplicate_rows_elided": 0,
+ "verdict_counts": {
+  "WIN(1)": 233,
+  "LOSS(2)": 6682
+ },
+ "nodes_field_mismatches_recorded": [],
+ "comments_kept_from_first_input": [
+  "# S5 solver-trusted exact; base=merged-exact-s5-after-js-probe-13.cache (sha256 60e0dc3476920d4e...); increment=101 fresh rows (99 canonical S5 children of S4 1297036692683752448:0 absent from the chain, 2 unclaimed backward-only rows, 1 S6-witness-derived TARGET_S5 row nodes=0); see merge-manifest.json"
+ ],
+ "output_sha256": "5a4234a1a42f1d364100a6e50b38dca9908657d568fc9b7b5fdf214883bb4396",
+ "output_bytes": 289843,
+ "row_format": "s5verdict,<lo>,<hi>,5,<verdict>,<nodes>",
+ "interpretation_guard": "nodes are bookkeeping, never verdicts; merge of solver-trusted cache rows; no new verdict is created; 11x11 root questions remain UNKNOWN"
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "n11-k19-415107-15m-loss-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k18-415106-15m-20261129.cache",
+  "sha256": "0efa02cab39d27101043291692bed265d22fdf5fecacd4fb999cc017ebfc2d56",
+  "rows": 6926,
+  "win": 234,
+  "loss": 6692
+ },
+ "rows": [
+  {
+   "name": "k19",
+   "key": "1152921504606848033:4",
+   "result": 2,
+   "nodes": 2543598,
+   "class_index": 12264
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6927,
+  "win": 234,
+  "loss": 6693
+ },
+ "expected_merged_sha256": "eb147098cd7a18a06889d630119e2caa4be5c565bd444db406728853a7f2d966",
+ "merge_procedure": "hand-merge (AMENDMENT): the pinned merger s5_union_merge.py (sha256 90711961...) is NOT republished in main and not reconstructible in this environment; G6 runs the hand-merge procedure calibrated byte-exact seven times against published bytes (k10 head 4dced109 + k11 increment -> published k11 head dd36b1df; k12 head ad76f552 + k13 increment -> published k13 head a53b5863; k13 head a53b5863 + k14 increment -> published k14 head 2aa66d04; k14 head 2aa66d04 + k15 increment -> published k15 head 54aaa796; k15 head 54aaa796 + k16 increment -> published k16 head a0aeb868; k16 head a0aeb868 + k17 increment -> published k17 head 5d4106a5; k17 head 5d4106a5 + k18 increment -> published k18 head 0efa02ca)",
+ "kits": {
+  "reescalation": "n11-twentyfifth-remainder-k19-415107-15m-reescalation-20261129 (c7329b1a; C++ scrutiny gate fresh pair + kit raws-at15m pair byte-identical dbe1d3dd; scratch-disclosed pair d4ffb682 wall_s-straddling like k16's, G2c wall_s-excluded node-identity; batch-summary cross-checked G2b; third_impl.js 08ea958f republished, G2d result-level corroboration LOSS(2) nodes 2889644; jsreplay runner not republished, amendment)"
+ },
+ "premeasure": "k19 LOSS-row adoption premeasure commit 2efe38c6 (SCEN cache eb147098 measured fresh at head 0efa02ca): ZERO class-status flips, ladder 796 with ZERO membership churn and exactly ONE cell churn (class 12264 rank-1 unknown_now 23 -> 22 via its OWN row), worklist 64,228 -> 64,227 (new head s5 415108 legal 87), update8 resolved 312 -> 313 inside baseline, joint greedy 43,163 -> 43,163 UNCHANGED (fourth zero-change step of the chain), exactly 1 per-root reroute (root 5, 2,855 -> 2,854); graph owner union [12264, 12303, 12328, 28007] (only 12264 inside the current closure ladder; co-owners 12303/12328/28007 each drop exactly one unknown child in the full s4_cost frame, dual-frame direct-superset arithmetic re-measured at the reaudit per the k17 precedent), the premeasure SCEN cache is byte-identical to this maker hand-merge output (expected_merged_sha256) - hand-merge calibrated on k12->k13, k13->k14, k14->k15, k15->k16, k16->k17 and k17->k18 (published heads reproduced byte-exact) and reproduced pre-declaration",
+ "nodes_total_bookkeeping": 2543598,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; LOSS row, not a class verdict, not a win-hit, not a coverage event; 11x11 UNKNOWN"
+}

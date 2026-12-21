@@ -1,0 +1,53 @@
+{
+ "sweep_sample.jsonl": {
+  "sweep_file": "sweep_sample.jsonl",
+  "pairs_in_file": 20,
+  "pairs_possible": 12090,
+  "coverage_frac": 0.001654,
+  "counts": {
+   "UNSAT": 20
+  },
+  "sat_witnesses": 0,
+  "sat_witness_verification_failures": [],
+  "conflicts_median_unsat": 674470,
+  "conflicts_max": 814156,
+  "solve_seconds_sum": 1456.6,
+  "resolved_pairs_sample": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    5
+   ]
+  ]
+ },
+ "probe_sweep.jsonl": {
+  "sweep_file": "probe_sweep.jsonl",
+  "pairs_in_file": 400,
+  "pairs_possible": 12090,
+  "coverage_frac": 0.033085,
+  "counts": {
+   "UNKNOWN": 400
+  },
+  "sat_witnesses": 0,
+  "sat_witness_verification_failures": [],
+  "conflicts_median_unsat": 6001,
+  "conflicts_max": 6006,
+  "solve_seconds_sum": 88.8,
+  "resolved_pairs_sample": []
+ }
+}

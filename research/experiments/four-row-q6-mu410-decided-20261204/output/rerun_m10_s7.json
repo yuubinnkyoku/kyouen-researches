@@ -1,0 +1,196 @@
+{
+ "summary": "mu410-profile-sweep",
+ "m": 10,
+ "sigma": 7,
+ "perms": 4,
+ "total": {
+  "pairs": 1100,
+  "quickfail": 1100,
+  "searched": 0,
+  "unknown": 0,
+  "witnesses": 0
+ },
+ "arrangements": [
+  {
+   "perm": 0,
+   "profile": [
+    2,
+    1,
+    1,
+    3
+   ],
+   "fix": [
+    1,
+    2
+   ],
+   "free": [
+    0,
+    3
+   ],
+   "targets": [
+    2,
+    3
+   ],
+   "completion": [
+    0,
+    1
+   ],
+   "fixSizes": [
+    1,
+    1
+   ],
+   "pairs": 100,
+   "quickfail": 100,
+   "searched": 0,
+   "eliminated": 0,
+   "unknown": 0,
+   "witnesses": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "first_witness": null
+  },
+  {
+   "perm": 1,
+   "profile": [
+    2,
+    1,
+    2,
+    2
+   ],
+   "fix": [
+    0,
+    1
+   ],
+   "free": [
+    2,
+    3
+   ],
+   "targets": [
+    2,
+    2
+   ],
+   "completion": [
+    0,
+    1
+   ],
+   "fixSizes": [
+    2,
+    1
+   ],
+   "pairs": 450,
+   "quickfail": 450,
+   "searched": 0,
+   "eliminated": 0,
+   "unknown": 0,
+   "witnesses": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "first_witness": null
+  },
+  {
+   "perm": 2,
+   "profile": [
+    2,
+    2,
+    1,
+    2
+   ],
+   "fix": [
+    0,
+    2
+   ],
+   "free": [
+    1,
+    3
+   ],
+   "targets": [
+    2,
+    2
+   ],
+   "completion": [
+    0,
+    1
+   ],
+   "fixSizes": [
+    2,
+    1
+   ],
+   "pairs": 450,
+   "quickfail": 450,
+   "searched": 0,
+   "eliminated": 0,
+   "unknown": 0,
+   "witnesses": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "first_witness": null
+  },
+  {
+   "perm": 3,
+   "profile": [
+    3,
+    1,
+    1,
+    2
+   ],
+   "fix": [
+    1,
+    2
+   ],
+   "free": [
+    0,
+    3
+   ],
+   "targets": [
+    3,
+    2
+   ],
+   "completion": [
+    0,
+    1
+   ],
+   "fixSizes": [
+    1,
+    1
+   ],
+   "pairs": 100,
+   "quickfail": 100,
+   "searched": 0,
+   "eliminated": 0,
+   "unknown": 0,
+   "witnesses": 0,
+   "reachedFill": 0,
+   "fill_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "nodes_stats": {
+    "max": 0,
+    "sum": 0
+   },
+   "first_witness": null
+  }
+ ],
+ "ms": 37
+}

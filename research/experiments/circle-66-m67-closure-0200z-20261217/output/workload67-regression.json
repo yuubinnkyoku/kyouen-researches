@@ -1,0 +1,37 @@
+{
+ "mode": "workload67-regression",
+ "rows": 12570,
+ "total_enumerated": "3213690216312",
+ "anchors": {
+  "k4_t1": "94010103392",
+  "k3_t1": "375137385304",
+  "k2_t1": "1375345077648"
+ },
+ "zero_cases": [
+  5311,
+  5312,
+  5313,
+  5314,
+  5315,
+  5316,
+  5317,
+  5318,
+  10102,
+  10103,
+  10104,
+  10105,
+  10106,
+  10107,
+  10108,
+  10109
+ ],
+ "published_expect": {
+  "total": "3213690216312",
+  "k4_t1": "94010103392",
+  "k3_t1": "375137385304",
+  "k2_t1": "1375345077648",
+  "zero_count": 16
+ },
+ "prefix_check": "295/295 rows (idx 0..309 fetched slice) exact vs published workload67.jsonl (0030z kit)",
+ "ok": true
+}

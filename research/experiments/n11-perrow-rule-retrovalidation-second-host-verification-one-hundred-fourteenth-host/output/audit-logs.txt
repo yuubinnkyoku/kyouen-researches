@@ -1,0 +1,92 @@
+=== n11 114th host audit log, kit 4 (audit-only) ===
+Date: 2026-12-04. Host: 114th long-term-lane execution, fourth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+13/13 git blob sha1 checks exact at current HEAD: the 8 shared
+inputs, plus the 113th kit-4 script (2e8ce22c...), output
+(9e1b2df1...), audit-log (5db1ae7f...), and the 112th kit-5
+script (c887de52...) and output (e21e9bcf...). The 113th script
+md5 701823ce..., the 113th output md5 a86b4e1b..., and the 112th
+output md5 556e6f63... are machine-checked.
+
+--- Section B: unchanged re-execution ---
+The 113th kit-4 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 a86b4e1bd75d38c6fd3ec5cd5b297114). The 113th kit 4 is
+now a two-host-verified publication; the 112th kit-5 rule
+retro-validation it verified is thereby re-confirmed on a third
+host.
+
+--- Section C: ninth structural variant ---
+str.partition-based field parsing (no split, no regex, no csv
+module); OLS on the intercept-augmented design [1, x] solved by
+Cramer's rule with fsum summation; the LOO envelope via the
+PRESS/leverage identity (leave-one-out residual = e_i / (1-h_ii),
+no refit loop at all - a third distinct route after the 112th
+per-fold refits and the 113th algebraic-deletion running sums); a
+ratio-form band test |g-p|/(env*t) <= 1. Comparison discipline
+inherited from the 113th kit 4: NO numeric tolerances - every
+published number is regex-parsed and required to equal the
+variant's value under the SAME format string. Reproduced: the
+112th fit lines (full 1.1229/-0.01657 env 0.0191; history
+1.1385/-0.01759 env_h 0.0192), the drift line (+0.0156/-0.00102/
+-0.02M/0.04%), all 9 per-row lines field-by-field including band
+endpoints and IN verdicts, the 9/9 summary (worst 0.0116 = 61% of
+envelope_h), the total-rule line (actual 47,031,503; point_h
+46.98M; envelope [45.93M, 48.03M] INSIDE; falsification
+[44.88M, 49.08M] INSIDE), the reference band, and all three
+published controls. Reproduced from the 113th text: the fit line,
+the full-fit replay layer (worst 0.0110 = 58%), the Theil-Sen
+layer (253 pairwise slopes, 1.1272/-0.01686, worst 0.0113 = 59%),
+and the envelope_h jackknife (env range [0.0143, 0.0203], flips
+0/23).
+
+--- Section D: new robustness layers (not in the 112th/113th chain) ---
+(a) Critical-envelope-scale detection margin: the per-row rule
+    holds down to 0.61x envelope_h (worst |rel| = 61% of env_h);
+    the total rule holds down to 0.05x envelope_h (|actual -
+    point| = 4.7% of the band); at 0.5x envelope_h the per-row
+    rule already catches 1/9 rows. The bands are not vacuous,
+    and the two rules have quantified, different margins.
+(b) Fresh-row leave-one-out of the decisive subset (9 eight-row
+    subsets): the total verdict is INSIDE in 9/9 subsets and the
+    per-row verdicts are unchanged in 9/9 - no single fresh row
+    is carrying the total verdict.
+(c) Leverage diagnostics for the PRESS route: max history h_ii
+    0.1973 < 1 and trace(H) = 2.0000000000 exactly (the rank of
+    the design), so the PRESS identity used for the envelope is
+    mathematically exact for this design, not an approximation.
+
+--- Section E: negative controls ---
+A (+20% gate tamper on r520: per-row OUT, total 48.84M outside the
+envelope band, still inside the falsification band), B (5% history
+gate tamper on r492 moves the refit to 1.1883/-0.02070 env
+0.0472), C (x1.5 third tamper on r522: per-row OUT, point 49.06M)
+all re-fire under the ninth variant and match the published
+control numbers by string equality. New published-text controls:
+D (the 112th published per-row "IN" verdict on r520 is tampered to
+"OUT" - detected by the field-by-field reverifier) and E (the
+112th published "actual 47031503" is tampered to 47031504 -
+detected by the total-rule reverifier). Both carry no-op replace
+guards. D/E prove the reverifier reads the published bytes.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: perrow-rule-retrovalidation-second-host-verification-one-hundred-fourteenth-host.py
+  md5 95f17bc273f798092c200425a8f0765e
+Output: second-host-verification.txt (41 lines)
+  md5 8adbc3dff56863d12b8ea438e466d788
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103,
+16513 included) are UNKNOWN at all times. No verdict is consumed; all
+rows are adoption-pending scratch; WIN/LOSS adjudication belongs to
+the chain owner; nodes/wall_s are df-pn bookkeeping. This kit
+validates the RULES' out-of-sample credibility on published bytes
+only; it is not evidence about any verdict, and no measurement has
+been made on this host.

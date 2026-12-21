@@ -1,0 +1,171 @@
+{
+ "partition_sizes": [
+  100,
+  100,
+  100,
+  100
+ ],
+ "cases": [
+  {
+   "m": 2,
+   "t": [
+    100,
+    0,
+    0,
+    0
+   ],
+   "pattern_histogram": {
+    "2000": 400
+   },
+   "e_from_lines": [
+    400,
+    0,
+    0,
+    0
+   ],
+   "e_graph": [
+    400,
+    0,
+    0,
+    0
+   ],
+   "sum_e": 400,
+   "bound": 400,
+   "identity_ok": true,
+   "bound_ok": true,
+   "attained": true,
+   "edges_total": 400,
+   "name": "m2_part0"
+  },
+  {
+   "m": 4,
+   "t": [
+    100,
+    100,
+    0,
+    0
+   ],
+   "pattern_histogram": {
+    "2200": 400
+   },
+   "e_from_lines": [
+    400,
+    400,
+    0,
+    0
+   ],
+   "e_graph": [
+    400,
+    400,
+    0,
+    0
+   ],
+   "sum_e": 800,
+   "bound": 800,
+   "identity_ok": true,
+   "bound_ok": true,
+   "attained": true,
+   "edges_total": 2400,
+   "name": "m4_part0+1"
+  },
+  {
+   "m": 4,
+   "t": [
+    0,
+    0,
+    100,
+    100
+   ],
+   "pattern_histogram": {
+    "2200": 400
+   },
+   "e_from_lines": [
+    0,
+    0,
+    400,
+    400
+   ],
+   "e_graph": [
+    0,
+    0,
+    400,
+    400
+   ],
+   "sum_e": 800,
+   "bound": 800,
+   "identity_ok": true,
+   "bound_ok": true,
+   "attained": true,
+   "edges_total": 2400,
+   "name": "m4_part2+3"
+  },
+  {
+   "m": 6,
+   "t": [
+    0,
+    100,
+    100,
+    100
+   ],
+   "pattern_histogram": {
+    "2220": 400
+   },
+   "e_from_lines": [
+    0,
+    400,
+    400,
+    400
+   ],
+   "e_graph": [
+    0,
+    400,
+    400,
+    400
+   ],
+   "sum_e": 1200,
+   "bound": 1200,
+   "identity_ok": true,
+   "bound_ok": true,
+   "attained": true,
+   "edges_total": 6000,
+   "name": "m6_allbut0"
+  },
+  {
+   "m": 8,
+   "t": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "pattern_histogram": {
+    "2222": 400
+   },
+   "e_from_lines": [
+    400,
+    400,
+    400,
+    400
+   ],
+   "e_graph": [
+    400,
+    400,
+    400,
+    400
+   ],
+   "sum_e": 1600,
+   "bound": 1600,
+   "identity_ok": true,
+   "bound_ok": true,
+   "attained": true,
+   "edges_total": 11200,
+   "name": "m8_all"
+  }
+ ],
+ "m3_requirement": {
+  "v": 400,
+  "bound_on_within_part_edges": 400,
+  "edges_of_W_S": 1200,
+  "crossing_edges_at_least": 800
+ }
+}

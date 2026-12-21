@@ -1,0 +1,46 @@
+246th host kit second-host re-parse pin verification record
+==========================================================
+
+Kit: research/experiments/n11-third60m-battery-r5919-r5931-replication-two-hundred-forty-sixth-host
+Kit commits: a38ba62e / 04da0c6f / cd901882 (2026-12-09 00:24:59Z-00:25:33Z)
+Method: 14/14 MANIFEST-sha256 pins verified by this re-parse.
+
+Direct (kit editorial files fetched from main via the GitHub API,
+sha256-verified; local copies under the re-parse workspace kit/):
+  1495e7ee791639678cdde770a8675badea772b8f18458f714d81cfbabf867bcc  README.md                        MATCH
+  dc1fecf34b243757687a032115d7bc26a0a8a7f66a2396b72320b6b6c9169eec  scripts/third60m_r5919_r5931.sh  MATCH
+  08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998  scripts/third_impl.js           MATCH (fleet pin)
+  02430bf7f9c1dceb62c6c43e110e94fafc1cba0a70ebbe1ae19a80737e3ed19c  scripts/verify-third60m-246th.py MATCH
+  3c7b6d85657603349d7f634f8184d5ad9f9748063faf0e20bffe1d9c55d3c99a  scripts/verify-output.txt       MATCH
+
+Via the knowledge-mount second transport path
+(_r5919-r5931-third60m-battery/, mount sha256 == kit pin, AND the
+published kit file API-fetched and its sha256 compared against the
+mount copy, 9/9 equal):
+  7364948233cfdf203bf82a3aa9f624cb2e69879d17996438404d029ad05eb7ac  output/battery.log                MATCH (kit==mount)
+  3c78116cdceb8f7d7e4af36abe874b52499593cc618c8e5a93e968a0aed7c472  output/r5919.third.A.60000000    MATCH (kit==mount)
+  37329f569d957bf43ff564913839be9d5b51286cbee4976e83581fcc1f2fc5c4  output/r5919.third.A.60000000.err MATCH (kit==mount)
+  19e31efc912adf4f78697426bcefad82f3d61fd02a3c3bf96439a740e65bd9d7  output/r5919.third.B.60000000    MATCH (kit==mount)
+  14f39ad3fbe55e4d26b8788001b36bdd050fa408e83476a6452f6378149f368d  output/r5919.third.B.60000000.err MATCH (kit==mount)
+  7c38cc3a1e0758812e9d828ee88077fc13855e524ea1abdc41e1c6f43b436d3b  output/r5931.third.A.60000000    MATCH (kit==mount)
+  0468e5ea58b4f05c43bfb2339383b16b02d25ac56439b3f8fd4d589d1a864ecd  output/r5931.third.A.60000000.err MATCH (kit==mount)
+  723d87549ed85c6c5b838762f051a8154a1e9c7b8be4f3aee2e6f9e0a416ee4c  output/r5931.third.B.60000000    MATCH (kit==mount)
+  33b0eb3e73a531bc7f5e6c7ba62a9a9373f5147c06d540b19bc928e16824773a  output/r5931.third.B.60000000.err MATCH (kit==mount)
+
+REPARSE_OK=120 REPARSE_BAD=0 (2 runs byte-identical, see
+output/reparse-output.txt).
+
+Errata found (2, both cosmetic, non-verdict-affecting):
+  E1. scripts/verify-third60m-246th.py GATE pin for r5931 nodes:
+      266656768 (spurious extra digit) vs machine-derived 26656768
+      (r5931.done + 4/4 node-exact 30M pp replays). Display-only:
+      the script's logic compares only the verdict field, so
+      VERIFY_BAD=0 and all gate outcomes are unaffected. Echoed in
+      verify-output.txt V3 r5931 line.
+  E2. README.md cites the 237th kit commit as 18:54:26Z; GitHub API
+      author=committer date is 18:54:19Z (7s off). Duplication
+      timeline unaffected (still ~4.4h before prereg acc00d42
+      23:17:34Z).
+
+11x11 UNKNOWN; verdicts NOT consumed; r5919/r5931 remain
+adoption-pending scratch; WIN/LOSS adjudication chain-owner only.

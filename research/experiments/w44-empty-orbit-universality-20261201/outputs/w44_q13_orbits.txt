@@ -1,0 +1,20 @@
+q=13 NP=2380 t.i.lines=2380 K=181
+G0 generators=183 pair-orbits=17 ms=7254
+predicted-empty-orbits (rep pattern in {P1,P2})=2
+P1 rep 1,14 size=30758
+P2 rep 1,183 size=15379
+sweep ms=47632
+pattern P1: pairs=30758 witnesses=0 nowitness=30758 bugs=0
+pattern P2: pairs=15379 witnesses=0 nowitness=15379 bugs=0
+pattern P3: pairs=1092 witnesses=1092 nowitness=0 bugs=0
+pattern P4: pairs=369096 witnesses=369096 nowitness=0 bugs=0
+pattern P5: pairs=184548 witnesses=184548 nowitness=0 bugs=0
+pattern P6: pairs=2227758 witnesses=2227758 nowitness=0 bugs=0
+nowitness-at-q>=4-outside-P1P2 (must be 0): 0
+orbit-pattern-purity: impure orbits (must be 0)=0
+orbit-rep-pattern mismatch (must be 0)=0
+P1 single-orbit check: orbit size=30758 total P1 pairs=30758 SINGLE
+P2 single-orbit check: orbit size=15379 total P2 pairs=15379 SINGLE
+rep deep-checks: bad (must be 0)=0
+lemma2 constructive Stab-transitivity: P1 ok/bad=40/0 P2 ok/bad=40/0
+NONEMPTY(witness)

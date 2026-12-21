@@ -1,0 +1,141 @@
+{
+ "source": "maximal-exhaustive-validation-20261208 published maximum rows (n4 k7, n5 k9, n6 k11)",
+ "rows": {
+  "n4_k7": {
+   "orbits": 8,
+   "published_orbits": 8,
+   "total_configurations": 64,
+   "published_total": 64,
+   "run_stats": {
+    "nodes": 755,
+    "leaves": 8,
+    "elapsed_s": 0.2
+   },
+   "reverify": {
+    "unsafe": 0,
+    "nonmax": 0,
+    "orbit_duplicates": 0
+   },
+   "stabilizer_order_census": {
+    "1": 8
+   },
+   "symmetric_types": {},
+   "center_member_orbits": 0,
+   "lines_ge3": 14,
+   "collinear_triples_total": 44,
+   "collinear_triple_histogram_orbits": {
+    "1": 2,
+    "2": 4,
+    "3": 2
+   },
+   "triples_histogram_configs": {
+    "1": 16,
+    "2": 32,
+    "3": 16
+   },
+   "sides_histogram_configs": {
+    "4": 64
+   },
+   "corners_histogram_configs": {
+    "1": 24,
+    "2": 16,
+    "3": 24
+   }
+  },
+  "n5_k9": {
+   "orbits": 13,
+   "published_orbits": 13,
+   "total_configurations": 100,
+   "published_total": 100,
+   "run_stats": {
+    "nodes": 19085,
+    "leaves": 13,
+    "elapsed_s": 1.1
+   },
+   "reverify": {
+    "unsafe": 0,
+    "nonmax": 0,
+    "orbit_duplicates": 0
+   },
+   "stabilizer_order_census": {
+    "1": 12,
+    "2": 1
+   },
+   "symmetric_types": {
+    "id+rot180": 1
+   },
+   "center_member_orbits": 6,
+   "lines_ge3": 32,
+   "collinear_triples_total": 152,
+   "collinear_triple_histogram_orbits": {
+    "2": 2,
+    "3": 4,
+    "4": 6,
+    "6": 1
+   },
+   "triples_histogram_configs": {
+    "2": 16,
+    "3": 32,
+    "4": 48,
+    "6": 4
+   },
+   "sides_histogram_configs": {
+    "3": 16,
+    "4": 84
+   },
+   "corners_histogram_configs": {
+    "1": 24,
+    "2": 76
+   }
+  },
+  "n6_k11": {
+   "orbits": 58,
+   "published_orbits": 58,
+   "total_configurations": 464,
+   "published_total": 464,
+   "run_stats": {
+    "nodes": 635407,
+    "leaves": 58,
+    "elapsed_s": 63.4
+   },
+   "reverify": {
+    "unsafe": 0,
+    "nonmax": 0,
+    "orbit_duplicates": 0
+   },
+   "stabilizer_order_census": {
+    "1": 58
+   },
+   "symmetric_types": {},
+   "center_member_orbits": 0,
+   "lines_ge3": 58,
+   "collinear_triples_total": 372,
+   "collinear_triple_histogram_orbits": {
+    "1": 1,
+    "2": 3,
+    "3": 8,
+    "4": 22,
+    "5": 20,
+    "6": 3,
+    "7": 1
+   },
+   "triples_histogram_configs": {
+    "1": 8,
+    "2": 24,
+    "3": 64,
+    "4": 176,
+    "5": 160,
+    "6": 24,
+    "7": 8
+   },
+   "sides_histogram_configs": {
+    "4": 464
+   },
+   "corners_histogram_configs": {
+    "1": 104,
+    "2": 256,
+    "3": 104
+   }
+  }
+ }
+}

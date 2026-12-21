@@ -1,0 +1,217 @@
+{
+ "a5_sum_identities": {
+  "n_prime_powers": 27,
+  "pass": true
+ },
+ "a6_dichotomy": {
+  "bad": [],
+  "pass": true
+ },
+ "a7_even_counts": {
+  "4": [
+   2520,
+   2520
+  ],
+  "8": [
+   686784,
+   686784
+  ]
+ },
+ "a7_even_counts_pass": true,
+ "a7_odd_counts": {
+  "3": [
+   234,
+   234
+  ],
+  "5": [
+   15500,
+   15500
+  ],
+  "7": [
+   234612,
+   234612
+  ]
+ },
+ "a7_odd_counts_pass": true,
+ "all_pass": true,
+ "checks": [
+  {
+   "detail": "{\"N_arcs\": 234, \"T3\": 0, \"T4\": 702, \"T5\": 0, \"T6\": 0, \"bad_dcollinear\": 0, \"bad_ddist\": 0, \"bad_delta_avoid\": 0, \"bad_hist\": 0, \"bad_pairs\": 0, \"formula_N\": 234, \"q\": 3}",
+   "id": "p1-odd_q3",
+   "pass": true
+  },
+  {
+   "detail": "{\"N_arcs\": 15500, \"T3\": 0, \"T4\": 46500, \"T5\": 93000, \"T6\": 62000, \"bad_dcollinear\": 0, \"bad_ddist\": 0, \"bad_delta_avoid\": 0, \"bad_hist\": 0, \"bad_pairs\": 0, \"formula_N\": 15500, \"q\": 5}",
+   "id": "p1-odd_q5",
+   "pass": true
+  },
+  {
+   "detail": "{\"N_arcs\": 234612, \"T3\": 0, \"T4\": 703836, \"T5\": 2815344, \"T6\": 3753792, \"bad_dcollinear\": 0, \"bad_ddist\": 0, \"bad_delta_avoid\": 0, \"bad_hist\": 0, \"bad_pairs\": 0, \"formula_N\": 234612, \"q\": 7}",
+   "id": "p1-odd_q7",
+   "pass": true
+  },
+  {
+   "detail": "{\"N_arcs\": 2520, \"T3\": 2520, \"T4\": 0, \"T5\": 15120, \"T6\": 0, \"bad_dcollinear\": 0, \"bad_ddist\": 0, \"bad_delta_avoid\": 0, \"bad_hist\": 0, \"bad_pairs\": 0, \"formula_N\": 2520, \"q\": 4}",
+   "id": "p2-even_q4",
+   "pass": true
+  },
+  {
+   "detail": "{\"N_arcs\": 686784, \"T3\": 686784, \"T4\": 0, \"T5\": 12362112, \"T6\": 16482816, \"bad_dcollinear\": 0, \"bad_ddist\": 0, \"bad_delta_avoid\": 0, \"bad_hist\": 0, \"bad_pairs\": 0, \"formula_N\": 686784, \"q\": 8}",
+   "id": "p2-even_q8",
+   "pass": true
+  },
+  {
+   "detail": "{\"N\": 1769040, \"formula_N\": 1769040}",
+   "id": "p3-q9_arc_count",
+   "pass": true
+  },
+  {
+   "detail": "{\"N_arcs\": 3000, \"T3\": 0, \"T4\": 9000, \"T5\": 54000, \"T6\": 108000, \"bad_dcollinear\": 0, \"bad_ddist\": 0, \"bad_delta_avoid\": 0, \"bad_hist\": 0, \"bad_pairs\": 0, \"q\": 9}",
+   "id": "p3-q9_sample",
+   "pass": true
+  },
+  {
+   "detail": "{\"n_prime_powers\": 27}",
+   "id": "p4-a5_sum_identities",
+   "pass": true
+  },
+  {
+   "detail": "{\"bad\": []}",
+   "id": "p4-a6_dichotomy",
+   "pass": true
+  },
+  {
+   "detail": "{\"N_arcs\": 3000, \"T3\": 3000, \"T4\": 0, \"T5\": 126000, \"T6\": 504000, \"bad_dcollinear\": 0, \"bad_ddist\": 0, \"bad_delta_avoid\": 0, \"bad_hist\": 0, \"bad_pairs\": 0, \"q\": 16}",
+   "id": "p4-q16_sample",
+   "pass": true
+  },
+  {
+   "detail": "{\"N_arcs\": 1000, \"T3\": 1000, \"T4\": 0, \"T5\": 90000, \"T6\": 840000, \"bad_dcollinear\": 0, \"bad_ddist\": 0, \"bad_delta_avoid\": 0, \"bad_hist\": 0, \"bad_pairs\": 0, \"q\": 32}",
+   "id": "p4-q32_sample",
+   "pass": true
+  }
+ ],
+ "even_q4": {
+  "N_arcs": 2520,
+  "T3": 2520,
+  "T4": 0,
+  "T5": 15120,
+  "T6": 0,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "formula_N": 2520,
+  "pass": true,
+  "q": 4
+ },
+ "even_q8": {
+  "N_arcs": 686784,
+  "T3": 686784,
+  "T4": 0,
+  "T5": 12362112,
+  "T6": 16482816,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "formula_N": 686784,
+  "pass": true,
+  "q": 8
+ },
+ "n_checks": 11,
+ "odd_q3": {
+  "N_arcs": 234,
+  "T3": 0,
+  "T4": 702,
+  "T5": 0,
+  "T6": 0,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "formula_N": 234,
+  "pass": true,
+  "q": 3
+ },
+ "odd_q5": {
+  "N_arcs": 15500,
+  "T3": 0,
+  "T4": 46500,
+  "T5": 93000,
+  "T6": 62000,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "formula_N": 15500,
+  "pass": true,
+  "q": 5
+ },
+ "odd_q7": {
+  "N_arcs": 234612,
+  "T3": 0,
+  "T4": 703836,
+  "T5": 2815344,
+  "T6": 3753792,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "formula_N": 234612,
+  "pass": true,
+  "q": 7
+ },
+ "q16_sample": {
+  "N_arcs": 3000,
+  "T3": 3000,
+  "T4": 0,
+  "T5": 126000,
+  "T6": 504000,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "pass": true,
+  "q": 16
+ },
+ "q32_sample": {
+  "N_arcs": 1000,
+  "T3": 1000,
+  "T4": 0,
+  "T5": 90000,
+  "T6": 840000,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "pass": true,
+  "q": 32
+ },
+ "q9_arc_count": {
+  "N": 1769040,
+  "formula_N": 1769040,
+  "pass": true
+ },
+ "q9_sample": {
+  "N_arcs": 3000,
+  "T3": 0,
+  "T4": 9000,
+  "T5": 54000,
+  "T6": 108000,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "pass": true,
+  "q": 9
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "calibration": {
+  "q0": 6,
+  "M": 84050,
+  "expectedRho": [
+   5,
+   1
+  ],
+  "expectedN": 53,
+  "expectedNd": 104,
+  "found": [
+   {
+    "residue": [
+     5,
+     1
+    ],
+    "nPoints": 9,
+    "n": 53,
+    "nd": 104,
+    "case3": true,
+    "case2": false,
+    "l4slack": -2,
+    "argminSubset": [
+     [
+      -48,
+      -3
+     ],
+     [
+      -45,
+      18
+     ],
+     [
+      -34,
+      35
+     ],
+     [
+      -17,
+      46
+     ],
+     [
+      4,
+      49
+     ]
+    ]
+   }
+  ],
+  "ok": true,
+  "allClasses": [
+   {
+    "residue": [
+     1,
+     1
+    ],
+    "nPoints": 9,
+    "n": 53,
+    "nd": 104,
+    "case3": true,
+    "case2": false,
+    "l4slack": -2
+   },
+   {
+    "residue": [
+     1,
+     5
+    ],
+    "nPoints": 9,
+    "n": 53,
+    "nd": 104,
+    "case3": true,
+    "case2": false,
+    "l4slack": -2
+   },
+   {
+    "residue": [
+     5,
+     1
+    ],
+    "nPoints": 9,
+    "n": 53,
+    "nd": 104,
+    "case3": true,
+    "case2": false,
+    "l4slack": -2
+   },
+   {
+    "residue": [
+     5,
+     5
+    ],
+    "nPoints": 9,
+    "n": 53,
+    "nd": 104,
+    "case3": true,
+    "case2": false,
+    "l4slack": -2
+   }
+  ]
+ },
+ "target": {
+  "q0": 46,
+  "M": 791282,
+  "factorization": "2*629^2, 629=17*37",
+  "classes": [
+   {
+    "residue": [
+     15,
+     15
+    ],
+    "nPoints": 5,
+    "n": 36,
+    "nd": 54,
+    "case3": false,
+    "case2": false,
+    "l4slack": 14
+   },
+   {
+    "residue": [
+     15,
+     31
+    ],
+    "nPoints": 5,
+    "n": 36,
+    "nd": 54,
+    "case3": false,
+    "case2": false,
+    "l4slack": 14
+   },
+   {
+    "residue": [
+     31,
+     15
+    ],
+    "nPoints": 5,
+    "n": 36,
+    "nd": 54,
+    "case3": false,
+    "case2": false,
+    "l4slack": 14
+   },
+   {
+    "residue": [
+     31,
+     31
+    ],
+    "nPoints": 5,
+    "n": 36,
+    "nd": 54,
+    "case3": false,
+    "case2": false,
+    "l4slack": 14
+   }
+  ],
+  "argminSubsets": {
+   "[15, 15]": [
+    [
+     -15,
+     12
+    ],
+    [
+     -13,
+     -13
+    ],
+    [
+     0,
+     20
+    ],
+    [
+     12,
+     -15
+    ],
+    [
+     20,
+     0
+    ]
+   ],
+   "[15, 31]": [
+    [
+     -15,
+     -11
+    ],
+    [
+     -13,
+     14
+    ],
+    [
+     0,
+     -19
+    ],
+    [
+     12,
+     16
+    ],
+    [
+     20,
+     1
+    ]
+   ],
+   "[31, 15]": [
+    [
+     -19,
+     0
+    ],
+    [
+     -11,
+     -15
+    ],
+    [
+     1,
+     20
+    ],
+    [
+     14,
+     -13
+    ],
+    [
+     16,
+     12
+    ]
+   ],
+   "[31, 31]": [
+    [
+     -19,
+     1
+    ],
+    [
+     -11,
+     16
+    ],
+    [
+     1,
+     -19
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     16,
+     -11
+    ]
+   ]
+  }
+ }
+}

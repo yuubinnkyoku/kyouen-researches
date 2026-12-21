@@ -1,0 +1,46 @@
+{
+ "a": 2,
+ "b": 2,
+ "n": 4,
+ "nCol": 0,
+ "nCirc": 1,
+ "levels": [
+  {
+   "T": 6,
+   "status": "UNSAT",
+   "nodes": 1,
+   "ms": 0
+  },
+  {
+   "T": 5,
+   "status": "UNSAT",
+   "nodes": 1,
+   "ms": 0
+  },
+  {
+   "T": 4,
+   "status": "UNSAT",
+   "nodes": 7,
+   "ms": 0
+  },
+  {
+   "T": 3,
+   "status": "SAT",
+   "nodes": 3,
+   "ms": 0,
+   "witness": [
+    0,
+    1,
+    2
+   ],
+   "witnessOrig": [
+    0,
+    1,
+    2
+   ],
+   "verified3d": true
+  }
+ ],
+ "reordered": false,
+ "capacity": 3
+}

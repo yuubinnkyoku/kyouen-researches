@@ -1,0 +1,34 @@
+{
+ "note": "Per-board denominator sets n=16..41 (s=15..40 sweep, config_enum_all.js complete enumeration). Each denominator q0 with published first(q0) in [11,41] appears in the sweep at exactly board n=first(q0), independently re-deriving the published first values via a different enumeration path. Denominators 1,2,4,6 predate the sweep start (first<=10) so their appearance is floored at 11. s=40 set is identical to the 0130z published s=40 set (24 values).",
+ "rederivedFirst": {
+  "3": 12,
+  "5": 22,
+  "7": 19,
+  "8": 17,
+  "9": 34,
+  "10": 15,
+  "11": 28,
+  "12": 41,
+  "13": 34,
+  "14": 13,
+  "16": 33,
+  "17": 39,
+  "18": 25,
+  "19": 38,
+  "22": 22,
+  "26": 26,
+  "34": 25,
+  "38": 28,
+  "46": 36,
+  "62": 41
+ },
+ "rederivedCount": 20,
+ "sweepStartS": 10,
+ "preSweepDenominators": [
+  1,
+  2,
+  4,
+  6
+ ],
+ "s40SetMatches0130z": true
+}

@@ -1,0 +1,15 @@
+09:48:03 R2351ESC_START mode=full bin=36542394eb3f7ab0 key=1729945206880534528:0 legal=89
+09:48:19 pass1 done: 89,0,60000000,2,2905006
+09:48:34 pass2 done: 89,0,60000000,2,2905006
+09:48:49 pass3 done: 89,0,60000000,2,2905006
+09:49:03 pass4 done: 89,0,60000000,2,2905006
+09:49:03 sigs [89,0,60000000,2,2905006][89,0,60000000,2,2905006][89,0,60000000,2,2905006][89,0,60000000,2,2905006]
+09:49:03 R2351ESC gate result=2 nodes=2905006
+(node:464) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+09:49:41 third A@60000000: third,2351,5,89,89,2,3279600,1961688,27.17,1729945206880534528,0,clean,quads=95670,ttOverwrites=73194,memoPower=22
+(node:474) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+09:50:09 third B@60000000: third,2351,5,89,89,2,3279600,1961688,26.44,1729945206880534528,0,clean,quads=95670,ttOverwrites=73194,memoPower=22
+09:50:09 R2351ESC third@60000000 pair node-identical result=2
+09:50:09 R2351ESC_DONE result=2 agrees with gate 2

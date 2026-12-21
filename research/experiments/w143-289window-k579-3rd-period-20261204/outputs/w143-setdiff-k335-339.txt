@@ -1,0 +1,40 @@
+# w133 k<=339 universe: w131/w129 future-prediction verification (w127/w129/w131 methodology, k=335..339, both sides)
+# universe rows (k,side,pat): 1896 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_30 = 1688
+#   dead_34 = 1496
+#   dead_42 = 1688
+#   dead_44 = 1732
+#   dead_82 = 1496
+#   dead_84 = 1814
+#   dead_88 = 1764
+#   dead_90 = 1688
+
+== pair f=44 vs f=88 [future-prediction] w131: C89 fires for 44 at k=89 (window k=p), 89 is an inert-until-k>=88 block for 88 -> only-44 > 0 expected, reversing D44 subset D88
+   |D_44|=1732  |D_88|=1764  |D_a∩D_b|=1732  only-44=0  only-88=32
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 336|gsplit:368vs376 337|gsplit:216vs228 338|gsplit:176vs188
+   only-f88 by k: k=336:8 k=337:12 k=338:12
+   only-f88 by k,side: 336 gsplit:8 337 gsplit:12 338 gsplit:12
+   only-f88 sample keys (<=20): 336|gsplit|1111101100010000000000000000000000000000000 ; 336|gsplit|1111111110111101010010000000000000000000000 ; 336|gsplit|1111101100010000100000100000000000000000000 ; 336|gsplit|1111111110111101110010100000000000000000000 ; 336|gsplit|1111101100010000000101000000000000000000000 ; 336|gsplit|1111111110111101010111000000000000000000000 ; 336|gsplit|1111101100010000100101100000000000000000000 ; 336|gsplit|1111111110111101110111100000000000000000000 ; 337|gsplit|111110110001000000000000 ; 337|gsplit|111111111011110101010000 ; 337|gsplit|111110110001000010001000 ; 337|gsplit|111110110001000000000001 ; 337|gsplit|111110110001000000000010 ; 337|gsplit|111111111011110111011000 ; 337|gsplit|111111111011110101010010 ; 337|gsplit|111111111011110101010001 ; 337|gsplit|111110110001000010001010 ; 337|gsplit|111110110001000010001001 ; 337|gsplit|111111111011110111011010 ; 337|gsplit|111111111011110111011001
+
+== pair f=34 vs f=82 [delayed-split] w129: D_34 = D_82 up to k=81; b83 (f=82 f+1-block) fires at k>=82 -> only-82 > 0 expected
+   |D_34|=1496  |D_82|=1496  |D_a∩D_b|=1496  only-34=0  only-82=0
+   SET-IDENTITY: YES (D_34 = D_82 as sets)
+   per-k-row count equality: ALL 10 ROWS EQUAL
+
+== pair f=42 vs f=84 [contrast] w131: monotone containment D_42 subset D_84 (only-84 = 416/460 at k<=57/61) — persistence check in the extended universe
+   |D_42|=1688  |D_84|=1814  |D_a∩D_b|=1688  only-42=0  only-84=126
+   SET-IDENTITY: NO
+   per-k-row count equality: MISMATCH 335|gsplit:200vs208 335|npgl:92vs100 336|gsplit:360vs376 336|npgl:272vs284 337|gsplit:204vs228 337|npgl:168vs186 338|gsplit:176vs192 338|npgl:144vs156 339|gsplit:54vs60 339|npgl:18vs24
+   only-f84 by k: k=335:16 k=336:28 k=337:42 k=338:28 k=339:12
+   only-f84 by k,side: 335 npgl:8 335 gsplit:8 336 npgl:12 336 gsplit:16 337 npgl:18 337 gsplit:24 338 npgl:12 338 gsplit:16 339 npgl:6 339 gsplit:6
+   only-f84 sample keys (<=20): 335|npgl|1010000000200 ; 335|npgl|1011010100200 ; 335|npgl|1010100000200 ; 335|npgl|1010001010200 ; 335|npgl|1011110100200 ; 335|npgl|1011011110200 ; 335|npgl|1010101010200 ; 335|npgl|1011111110200 ; 335|gsplit|11010000000100 ; 335|gsplit|11011010100100 ; 335|gsplit|11010100000100 ; 335|gsplit|11010001010100 ; 335|gsplit|11011110100100 ; 335|gsplit|11011011110100 ; 335|gsplit|11010101010100 ; 335|gsplit|11011111110100 ; 336|npgl|11011111011110101001000000000000000000000 ; 336|npgl|11011111111111101101001000000000000000000 ; 336|npgl|11111111011110101001000000000000000000000 ; 336|npgl|11011111011110111001000000000000000000000
+
+== pair f=30 vs f=90 [contrast] w131: monotone containment D_30 subset D_90 (only-90 = 86/103 at k<=57/61) — persistence check in the extended universe
+   |D_30|=1688  |D_90|=1688  |D_a∩D_b|=1688  only-30=0  only-90=0
+   SET-IDENTITY: YES (D_30 = D_90 as sets)
+   per-k-row count equality: ALL 10 ROWS EQUAL
+

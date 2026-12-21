@@ -1,0 +1,53 @@
+q=13 NH=183 image order=369096 (target 369096 match=true) reduced gens=3 membership=ALL IN
+part211 total=14394744 = (q+1)*C(q,2)*C(q+1-1,2)*q^2 expected 14394744
+part211 orbits=42 sum=14394744 match=true
+all sizes divide image order: true
+refined purity ({I1,I2} exact + nu): true
+refined keys=42 orbits=42 COMPLETE=true
+
+orbit | size | stab | w64key || refined {I1,I2},nu
+0 | 369096 | 1 | p0|part211|F1c6,F2x,F2x,F6N || {0,6,0}
+1 | 369096 | 1 | p0|part211|F1c2,F1c6,F2x,F2x|chiTT_N || {11,6,12}
+2 | 369096 | 1 | p0|part211|F1c2,F1c2,F2x,F2x|chiTT_N || {11,2,10}
+3 | 369096 | 1 | p0|part211|F1c2,F1c5,F2x,F2x|chiTT_P || {11,8,6}
+4 | 369096 | 1 | p0|part211|F1c5,F1c6,F2x,F2x|chiTT_N || {5,7,3}
+5 | 369096 | 1 | p0|part211|F1c5,F1c6,F2x,F2x|chiTT_P || {5,6,2}
+6 | 184548 | 2 | p0|part211|F1c5,F1c5,F2x,F2x|chiTT_P || {5,5,8}
+7 | 369096 | 1 | p0|part211|F1c5,F2x,F2x,F6N || {0,5,0}
+8 | 369096 | 1 | p0|part211|F1c2,F1c5,F2x,F2x|chiTT_P || {11,8,7}
+9 | 369096 | 1 | p0|part211|F1c5,F1c6,F2x,F2x|chiTT_N || {5,7,10}
+10 | 369096 | 1 | p0|part211|F1c2,F1c5,F2x,F2x|chiTT_N || {11,5,4}
+11 | 369096 | 1 | p0|part211|F1c6,F1c6,F2x,F2x|chiTT_N || {6,7,4}
+12 | 369096 | 1 | p0|part211|F1c2,F1c6,F2x,F2x|chiTT_P || {11,7,5}
+13 | 184548 | 2 | p0|part211|F1c2,F1c2,F2x,F2x|chiTT_P || {11,11,2}
+14 | 369096 | 1 | p0|part211|F1c2,F2x,F2x,F6N || {0,11,0}
+15 | 369096 | 1 | p0|part211|F1c5,F1c5,F2x,F2x|chiTT_N || {5,8,1}
+16 | 369096 | 1 | p0|part211|F1c2,F1c6,F2x,F2x|chiTT_N || {11,6,1}
+17 | 184548 | 2 | p0|part211|F1c6,F1c6,F2x,F2x|chiTT_P || {6,6,7}
+18 | 369096 | 1 | p0|part211|F1c2,F1c5,F2x,F2x|chiTT_N || {11,5,9}
+19 | 369096 | 1 | p0|part211|F1c5,F1c6,F2x,F2x|chiTT_P || {5,6,11}
+20 | 369096 | 1 | p0|part211|F1c2,F1c6,F2x,F2x|chiTT_P || {11,7,8}
+21 | 369096 | 1 | p0|part211|F1c4,F2x,F2x,F6P || {0,4,0}
+22 | 369096 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_P || {1,3,4}
+23 | 369096 | 1 | p0|part211|F1c1,F1c4,F2x,F2x|chiTT_P || {1,9,3}
+24 | 369096 | 1 | p0|part211|F1c3,F1c4,F2x,F2x|chiTT_N || {10,9,5}
+25 | 369096 | 1 | p0|part211|F1c3,F1c3,F2x,F2x|chiTT_N || {10,3,11}
+26 | 184548 | 2 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_P || {1,1,12}
+27 | 369096 | 1 | p0|part211|F1c1,F1c4,F2x,F2x|chiTT_N || {1,4,11}
+28 | 369096 | 1 | p0|part211|F1c3,F2x,F2x,F6P || {0,10,0}
+29 | 369096 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N || {1,10,7}
+30 | 369096 | 1 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_N || {1,12,5}
+31 | 369096 | 1 | p0|part211|F1c1,F1c4,F2x,F2x|chiTT_P || {1,9,10}
+32 | 369096 | 1 | p0|part211|F1c3,F1c4,F2x,F2x|chiTT_N || {10,9,8}
+33 | 369096 | 1 | p0|part211|F1c3,F1c4,F2x,F2x|chiTT_P || {10,4,12}
+34 | 184548 | 2 | p0|part211|F1c4,F1c4,F2x,F2x|chiTT_P || {4,4,9}
+35 | 369096 | 1 | p0|part211|F1c1,F2x,F2x,F6P || {0,1,0}
+36 | 369096 | 1 | p0|part211|F1c3,F1c4,F2x,F2x|chiTT_P || {10,4,1}
+37 | 184548 | 2 | p0|part211|F1c3,F1c3,F2x,F2x|chiTT_P || {10,10,3}
+38 | 369096 | 1 | p0|part211|F1c4,F1c4,F2x,F2x|chiTT_N || {4,9,6}
+39 | 369096 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_P || {1,3,9}
+40 | 369096 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N || {1,10,6}
+41 | 369096 | 1 | p0|part211|F1c1,F1c4,F2x,F2x|chiTT_N || {1,4,2}
+
+w64 key groups: 30 (residual splits: 12 groups)
+residual splits fully resolved by refined key: true

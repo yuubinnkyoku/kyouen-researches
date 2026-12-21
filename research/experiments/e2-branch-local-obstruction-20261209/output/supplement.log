@@ -1,0 +1,19 @@
+# supplement.js - tau cross-checks + Phi-image T2 structure (K1951 kit, s11 lane 2026-12-09)
+# input: branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6
+# branches parsed: 110
+
+== X1: (p,q)-level sigma0^2 = mu*lam with mu=(a-9b)/b, lam=(a-b)/b on all 110 branches ==
+OK 110 sigma0^2 = mu*lam checks; X1_BAD=0
+
+== pairs: 14 Phi-matches (expect 14, K1948/K1950) ==
+
+== X2: kappa^2 = -b_lo c_hi/(a_hi c_lo) equals tau_lo^2 from (p,q)-level sigma0/mu; tau(lo)*tau(hi) = -1/3 ==
+OK 28 kappa^2=tau_lo^2 + reciprocity checks over 14 pairs; X2_BAD=0
+
+== X3: T2 structure of all 49 Phi images: b' = 2^e prod(p=1 mod 4); a' = 2^e' 3^f prod(p=1 mod 4), f in {0,2} ==
+OK 49 Phi-image T2 structure checks (both flavors); X3_BAD=0
+non-census, non-degenerate Phi images: 34; passing T2 necessary structure: 34 (T2 kills none of the OPEN images)
+
+== FINAL ==
+TOTAL_BAD=0
+SUPPLEMENT_PASS

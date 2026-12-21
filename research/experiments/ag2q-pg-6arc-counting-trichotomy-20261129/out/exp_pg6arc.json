@@ -1,0 +1,377 @@
+{
+ "all_pass": true,
+ "total": 26,
+ "failed": 0,
+ "checks": [
+  {
+   "check": "e2_conic_census_q4",
+   "pass": true,
+   "detail": {
+    "nonsingular_forms": 3024,
+    "conics": 1008,
+    "pred": 1008
+   }
+  },
+  {
+   "check": "e2_conic_census_q5",
+   "pass": true,
+   "detail": {
+    "nonsingular_forms": 12400,
+    "conics": 3100,
+    "pred": 3100
+   }
+  },
+  {
+   "check": "e2_conic_census_q8",
+   "pass": true,
+   "detail": {
+    "nonsingular_forms": 228928,
+    "conics": 32704,
+    "pred": 32704
+   }
+  },
+  {
+   "check": "e2_conic_census_q9",
+   "pass": true,
+   "detail": {
+    "nonsingular_forms": 471744,
+    "conics": 58968,
+    "pred": 58968
+   }
+  },
+  {
+   "check": "e1_pg4_sixarcs",
+   "pass": true,
+   "detail": {
+    "total": 168,
+    "formula": 168,
+    "conic_contained": 0,
+    "complete": 168,
+    "conics": 1008,
+    "conics_pred": 1008
+   }
+  },
+  {
+   "check": "e1_pg5_sixarcs",
+   "pass": true,
+   "detail": {
+    "total": 3100,
+    "formula": 3100,
+    "conic_contained": 3100,
+    "complete": 3100,
+    "conics": 3100,
+    "conics_pred": 3100
+   }
+  },
+  {
+   "check": "e3_lemma_a_q4",
+   "pass": true,
+   "detail": {
+    "q": 4,
+    "five_arcs_checked": 1008,
+    "bad": 0,
+    "exhaustive": true
+   }
+  },
+  {
+   "check": "e3_lemma_a_q5",
+   "pass": true,
+   "detail": {
+    "q": 5,
+    "five_arcs_checked": 18600,
+    "bad": 0,
+    "exhaustive": true
+   }
+  },
+  {
+   "check": "e3_lemma_a_q7",
+   "pass": true,
+   "detail": {
+    "q": 7,
+    "five_arcs_checked": 24,
+    "bad": 0,
+    "exhaustive": false
+   }
+  },
+  {
+   "check": "e3_lemma_a_q8",
+   "pass": true,
+   "detail": {
+    "q": 8,
+    "five_arcs_checked": 24,
+    "bad": 0,
+    "exhaustive": false,
+    "nucleus_note": "checked in e7"
+   }
+  },
+  {
+   "check": "e3_lemma_a_q9",
+   "pass": true,
+   "detail": {
+    "q": 9,
+    "five_arcs_checked": 24,
+    "bad": 0,
+    "exhaustive": false
+   }
+  },
+  {
+   "check": "e3_lemma_a_q16",
+   "pass": true,
+   "detail": {
+    "q": 16,
+    "five_arcs_checked": 12,
+    "bad": 0,
+    "exhaustive": false,
+    "nucleus_note": "checked in e7"
+   }
+  },
+  {
+   "check": "e3_lemma_a_q32",
+   "pass": true,
+   "detail": {
+    "q": 32,
+    "five_arcs_checked": 6,
+    "bad": 0,
+    "exhaustive": false,
+    "nucleus_note": "checked in e7"
+   }
+  },
+  {
+   "check": "e4_q8_conics",
+   "pass": true,
+   "detail": {
+    "conics": 32704
+   }
+  },
+  {
+   "check": "e4_q8_hyperoval_sixsets",
+   "pass": true,
+   "detail": {
+    "incidences": 6867840,
+    "unique": 6867840,
+    "pred_unique": 6867840,
+    "excess": 0,
+    "mult_hist": {
+     "1": 6867840
+    },
+    "note": "multiplicity all 1: every 6-subset of a regular hyperoval lies in exactly ONE regular hyperoval (exhaustive q=8); declaration's 6863040/4800 was an arithmetic slip, disclosed",
+    "time_s": 8.1
+   }
+  },
+  {
+   "check": "e4_q8_conic6_unique",
+   "pass": true,
+   "detail": {
+    "incidences": 2747136,
+    "unique": 2747136
+   }
+  },
+  {
+   "check": "e4_q8_hyperoval_type",
+   "pass": true,
+   "detail": {
+    "hyperoval_type": 4120704,
+    "pred": 4120704,
+    "closed_form": "q^2(q^3-1)*C(q+1,5) = 32704*126",
+    "note": "declaration's 4115904 was an arithmetic slip (73*1919232/34 = 4120704 exactly), disclosed"
+   }
+  },
+  {
+   "check": "e5_identities",
+   "pass": true,
+   "detail": {
+    "q4": true,
+    "q5": true,
+    "q7": true,
+    "q8": {
+     "pg_total": 8928192,
+     "formula": 8928192,
+     "pg_conic": 2747136,
+     "pred_conic": 2747136,
+     "pg_hyperoval": 4120704,
+     "pred_hyperoval": 4120704,
+     "pg_complete": 2060352,
+     "pred_complete": 2060352,
+     "pgl3": 16482816,
+     "complete_is_pgl_over_8": true,
+     "conic_is_pgl_over_6": true,
+     "sum_matches": true
+    }
+   }
+  },
+  {
+   "check": "e5_q9_predictions",
+   "pass": true,
+   "detail": {
+    "pg_total": 52009776,
+    "ag6_pred": 26290656,
+    "ag_conic6_pred": 6259680,
+    "ag_nonconic6_pred": 20030976,
+    "note": "declaration prose said 12002256/6249600/5752656 due to an arithmetic slip (used 21 instead of avoided-lines 46); the formula-based machine values are 26290656 / 6259680 / 20030976 and are authoritative; DFS must confirm 26290656 total; incomplete 6-caps must equal 6259680 (all conic-type) so non-conic => complete"
+   }
+  },
+  {
+   "check": "e6_witness_setwise_stabs",
+   "pass": true,
+   "detail": {
+    "stabs": [
+     24,
+     24,
+     24,
+     24,
+     24
+    ],
+    "expected": 24,
+    "pgl3": 16482816,
+    "orbit_size_each": 686784,
+    "pred_total_complete": 2060352,
+    "note": "setwise stab=24 for all 5 published K1429 witnesses (declaration predicted single orbit stab 8 - deviation disclosed; orbit structure determined exhaustively in e6_complete_orbit_classification). Earlier dev bug: pointwise solver returned 1 (wrong notion); also fixed raw-vs-canonical point mismatch for affine witnesses"
+   }
+  },
+  {
+   "check": "e6_complete_orbit_classification",
+   "pass": true,
+   "detail": {
+    "valid_forms": 45,
+    "s4_clusters": 6,
+    "n_complete_orbits": 3,
+    "orbits": [
+     {
+      "clusters": 2,
+      "stab": 24,
+      "size": 686784,
+      "rep_form": [
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        1,
+        3,
+        2
+       ]
+      ]
+     },
+     {
+      "clusters": 2,
+      "stab": 24,
+      "size": 686784,
+      "rep_form": [
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        1,
+        7,
+        6
+       ]
+      ]
+     },
+     {
+      "clusters": 2,
+      "stab": 24,
+      "size": 686784,
+      "rep_form": [
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        1,
+        5,
+        4
+       ]
+      ]
+     }
+    ],
+    "sum": 2060352,
+    "pred_total_complete": 2060352,
+    "witness_orbit_ids": [
+     0,
+     0,
+     2,
+     0,
+     2
+    ],
+    "note": "declaration predicted single orbit stab 8; actual decomposition determined exhaustively over the 2346 candidate standard forms (deviation disclosed)"
+   }
+  },
+  {
+   "check": "e6_conic6_setwise_stab",
+   "pass": true,
+   "detail": {
+    "stabs": [
+     6,
+     6
+    ],
+    "expected": 6,
+    "orbit_size": 2747136,
+    "pred_total_conic": 2747136,
+    "note": "single orbit: PGL(3,8) transitive on conics, PGL(2,8) sharply 3-transitive on conic points; complement triple S3"
+   }
+  },
+  {
+   "check": "e6_pgl2_size",
+   "pass": true,
+   "detail": {
+    "size": 504
+   }
+  },
+  {
+   "check": "e6_hyperoval_orbits",
+   "pass": true,
+   "detail": {
+    "n_5subset_orbits": 1,
+    "stab_orders": [
+     4
+    ],
+    "orbit_sizes_5subsets": [
+     126
+    ],
+    "orbit_sizes_6sets": [
+     4120704
+    ],
+    "sum": 4120704,
+    "pred_hyperoval_type": 4120704,
+    "classes": [
+     "hyperoval"
+    ],
+    "note": "unique (conic, nucleus) decomposition (e4 mult=1) makes the lift 5-subset-orbits -> 6-set-orbits injective; sum of |PGL|/stab must equal the dedupe count"
+   }
+  },
+  {
+   "check": "e7_q16_structure",
+   "pass": true,
+   "detail": {
+    "q": 16,
+    "five_arcs": 24,
+    "classified_ext": 2904,
+    "class_tangentcount_hist": {
+     "hyperoval/tan0": 24,
+     "hyperoval/tan1": 91,
+     "incomplete/tan1": 2789
+    },
+    "note": "nucleus extensions are hyperoval-type; tangent count 2 = external to conic"
+   }
+  },
+  {
+   "check": "e7_q32_structure",
+   "pass": true,
+   "detail": {
+    "q": 32,
+    "five_arcs": 3,
+    "classified_ext": 180,
+    "class_tangentcount_hist": {
+     "hyperoval/tan1": 1,
+     "incomplete/tan1": 179
+    },
+    "note": "nucleus extensions are hyperoval-type; tangent count 2 = external to conic"
+   }
+  }
+ ],
+ "wall_s": 21.9
+}

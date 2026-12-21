@@ -1,0 +1,83 @@
+{
+  "board": {
+    "name": "W(3,5) = GQ(5,5)",
+    "model": "points = 1-dim subspaces of F_5^4; lines = totally isotropic 2-spaces for B(x,y)=x0y1-x1y0+x2y3-x3y2 mod 5",
+    "points": 156,
+    "lines": 156,
+    "points_per_line": 6,
+    "lines_per_point": 6,
+    "pairs_on_a_line": 2340,
+    "srg": "srg(156,30,4,6)",
+    "srg_common_neighbour_mismatches": 0,
+    "B_zero_iff_collinear": true,
+    "verified": true,
+    "artifact": "board.py / board.json / board.txt"
+  },
+  "k27": {
+    "status": "none",
+    "witness": null,
+    "evidence": {
+      "mip_plain_card27": {
+        "solver": "HiGHS via scipy.optimize.milp, 156 binary vars, 156 covering constraints, sum x = 27",
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible)",
+        "seconds": 36.881,
+        "artifact": "mip_k27_plain.json"
+      },
+      "mip_no_triple_card27": {
+        "model": "covering + sum_{p in L} x_p <= 2 for every line + sum x = 27",
+        "status": 2,
+        "message": "infeasible",
+        "seconds": 37.886,
+        "artifact": "mip_k27_no_triple.json"
+      },
+      "control": "the same encoding with sum x = 29 and = 30 returns feasible blocking sets (29-witness reproduced), so the card-27 infeasibility is not an encoding artefact",
+      "structural_identity": {
+        "statement": "For any blocking C with |C|=K, e_L=|C cap L|-1, X=6K-156, E=sum_L C(|C cap L|,2), e(x)=sum_{L through x} e_L: sum_{all x} C(e(x),2) = 6*C(K,2) - 15*(156-K) - 36X + 10E, and sum_x C(e(x),2) <= 6(E-X) + (X^2-(2E-X))/2.",
+        "K27_consequence": "10E-45 <= 5E-15, so E <= 6; since E >= 6 always, E = 6, i.e. every line carries 1 or 2 points of C and exactly six lines carry 2 (no three collinear). Equality forces the six doubled lines to be pairwise meeting, hence concurrent at one point x*. If x* is in C then C minus x* is a 26-point partial ovoid, impossible (Hoffman bound 26 plus non-existence of ovoids, K1473/K1476). Hence x* is not in C. This independently re-derives the lemma stated by the parent.",
+        "artifact": "verify_identity.py / identity_check.json"
+      },
+      "local_search": "16 tabu/min-conflicts runs, k=27, best uncovered = 9 (matches the earlier independent_ladder5 search); never 0 over ~1e8 moves",
+      "dfs": "exhaustive DFS with waste<=6 and disjoint-uncovered-line packing prune: 25,952,256 nodes in 70 s, killed by time budget (not exhausted)"
+    }
+  },
+  "k28": {
+    "status": "undecided",
+    "witness": null,
+    "evidence": {
+      "mip_plain_card28": {
+        "status": 1,
+        "message": "Time limit reached. (HiGHS Status 13)",
+        "seconds": 300.017,
+        "artifact": "mip_k28_nofull.json"
+      },
+      "mip_plain_card28_addone": {
+        "status": 1,
+        "message": "Time limit reached (90 s, plain model)",
+        "artifact": "mip_k28_plain.json"
+      },
+      "local_search": "16 tabu/min-conflicts runs, k=28, best uncovered = 5, never 0; the 29-witness minus one point also leaves 5 uncovered lines",
+      "dfs": "exhaustive DFS with waste<=12 prune: 30,670,848 nodes in 70 s, killed by time budget (not exhausted)",
+      "structural_identity_K28": "10E-84 <= 5E+6 forces E <= 18 (profiles with sum e_L = 12 and sum e_L^2 <= 24); this is a real restriction but does not contradict anything by itself"
+    }
+  },
+  "tau": {
+    "value": null,
+    "range": [28, 29],
+    "upper_bound_witness": 29,
+    "upper_bound_witness_histogram": {"1": 145, "2": 5, "3": 5, "4": 1},
+    "upper_bound_witness_points": [1, 7, 14, 19, 20, 24, 35, 39, 44, 47, 49, 57, 62, 67, 69, 72, 73, 85, 90, 95, 99, 103, 108, 112, 113, 123, 125, 131, 141],
+    "lower_bound": 28,
+    "lower_bound_reason": "k27 = none (exact MIP infeasibility); tau >= 27 was already known from non-existence of ovoids",
+    "K5_range": [127, 128]
+  },
+  "proved": {
+    "k27_none": true,
+    "k28_none": false,
+    "tau_exact": false,
+    "basis": "k27_none: exact HiGHS MIP infeasibility (independent of the structural identity) plus a matching combinatorial reduction. k28: not closed -- MIP timed out, exhaustive DFS timed out, local search found no witness."
+  },
+  "count_minimum": null,
+  "count_minimum_note": "not enumerable in the timebox; would require the k28 decision plus a canonical enumeration of extremal 29-sets",
+  "seconds": 1240.0
+}

@@ -1,0 +1,50 @@
+{
+ "control_fermat_over_F4": {
+  "lines_in_PG3": 357,
+  "predicted": 27,
+  "rational_lines": 27
+ },
+ "field": 25,
+ "gates": [
+  {
+   "detail": [
+    {
+     "predicted": 27,
+     "rational_lines_over_F25": 27,
+     "surface": "X_fermat"
+    },
+    {
+     "predicted": 0,
+     "rational_lines_over_F25": 0,
+     "surface": "Y_cross_term"
+    }
+   ],
+   "gate": "LINES25/F25_counts_match_class_predictions",
+   "ok": true
+  },
+  {
+   "detail": {
+    "lines_in_PG3": 357,
+    "predicted": 27,
+    "rational_lines": 27
+   },
+   "gate": "LINES25/control_fermat_over_F4_is_27",
+   "ok": true
+  }
+ ],
+ "gates_failed": 0,
+ "gates_total": 2,
+ "lines_in_PG3": 407526,
+ "surfaces": [
+  {
+   "predicted": 27,
+   "rational_lines_over_F25": 27,
+   "surface": "X_fermat"
+  },
+  {
+   "predicted": 0,
+   "rational_lines_over_F25": 0,
+   "surface": "Y_cross_term"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "model": "Dual of the parabolic quadric Q(4,3) in PG(4,3) over F_3: Q(x)=x0*x1+x2*x3+x4^2; W(3,3) points are the 40 totally singular lines of Q (2-dimensional totally singular subspaces of F_3^5) and two points are collinear iff the lines meet; W(3,3) lines are the 40 stars (the 4 Q-lines through each of the 40 Q-points).",
+  "board": {
+    "points": 40,
+    "lines": 40,
+    "points_per_line": 4,
+    "lines_per_point": 4,
+    "max_lines_through_point_pair": 1,
+    "collinear_partners_per_point": 12,
+    "noncollinear_partners_per_point": 27,
+    "lambda": 2,
+    "mu": 4,
+    "srg_parameters": [
+      40,
+      12,
+      2,
+      4
+    ],
+    "gq_order": [
+      3,
+      3
+    ],
+    "gq_axioms_ok": true,
+    "neighbour_partition_into_4_lines": true,
+    "quadric_non_degenerate": true,
+    "quadric_points": 40,
+    "quadric_lines": 40,
+    "isomorphic_to_F3_4_symplectic_model": true
+  },
+  "maximal_by_size": {
+    "4": 90,
+    "7": 2880
+  },
+  "total_maximal": 2970,
+  "max_size": 7,
+  "parities_present": [
+    0,
+    1
+  ],
+  "all_same_parity": false
+}

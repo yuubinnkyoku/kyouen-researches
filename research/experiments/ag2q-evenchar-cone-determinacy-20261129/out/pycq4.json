@@ -1,0 +1,142 @@
+{
+ "F": [
+  0,
+  1,
+  4
+ ],
+ "M_bitmasks": [
+  16,
+  64,
+  80
+ ],
+ "cone_maximal_counts": {
+  "4": 1,
+  "6": 2
+ },
+ "cone_size": 16,
+ "degenerate_groups": {
+  "[[0, 0, 1], 2, 4]": {
+   "0": 6
+  }
+ },
+ "distinct_M": 3,
+ "distinct_profiles": 3,
+ "impl": "py-cone-even",
+ "max_g": 1,
+ "minM_parity_violations": 0,
+ "mixed_signatures": [],
+ "positions_by_k_g": {
+  "3": {
+   "1": 1
+  },
+  "4": {
+   "0": 7
+  },
+  "5": {
+   "1": 6
+  },
+  "6": {
+   "0": 2
+  }
+ },
+ "profile_vectors": [
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   2
+  ]
+ ],
+ "q": 4,
+ "results": {
+  "E_kM_sechist": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "F_k_sechist": {
+   "classes": 4,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "G_kM_sechist_childM": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "H_kM_sechist_profile": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "I_kM_childProfile": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "J_kM_childM_childProfile": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K1_k_childProfile": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K2_M_childProfile": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K3_childProfile": {
+   "classes": 4,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K4_kM_childProfileSet": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "K5_kM_childMP": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  },
+  "kM": {
+   "classes": 5,
+   "mixed_classes": 0,
+   "mixed_positions": 0
+  }
+ },
+ "sechist_formula_mismatches": 0,
+ "signature_g": {
+  "3|4.6": {
+   "1": 1
+  },
+  "4|4": {
+   "0": 1
+  },
+  "4|6": {
+   "0": 6
+  },
+  "5|6": {
+   "1": 6
+  },
+  "6|6": {
+   "0": 2
+  }
+ },
+ "submask_work": 18,
+ "uniform_parity_violations": 0
+}

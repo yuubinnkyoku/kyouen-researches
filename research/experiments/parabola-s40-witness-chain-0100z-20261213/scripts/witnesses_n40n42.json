@@ -1,0 +1,64 @@
+{
+ "control_maxSat39": [
+  -22,
+  -17,
+  -8,
+  -6,
+  -4,
+  0,
+  1,
+  6,
+  35,
+  37
+ ],
+ "witnesses": [
+  {
+   "t": [
+    -24,
+    -15,
+    -12,
+    -4,
+    -1,
+    0,
+    1,
+    6,
+    32,
+    34
+   ],
+   "maxSat": 40,
+   "origin": "n40: 3-swap from s1b (-22,-12,-8,-4,-1,0,1,6,18,32), 0100z fast-lane sweep (132,238,920 candidates, unique in Hamming<=3 of all 17 seeds)"
+  },
+  {
+   "t": [
+    -24,
+    -12,
+    -11,
+    -6,
+    -3,
+    -1,
+    0,
+    1,
+    32,
+    40
+   ],
+   "maxSat": 41,
+   "origin": "n41: 4-swap from the n=40 witness W40 (combo 118), 0100z fast-lane; maxAbs=40 so it also certifies n=40 by the fitting lemma"
+  },
+  {
+   "t": [
+    -27,
+    -20,
+    -12,
+    -6,
+    -3,
+    -1,
+    0,
+    1,
+    37,
+    41
+   ],
+   "maxSat": 42,
+   "origin": "n42: 4-swap from the n=41 witness W41 (combo 48), 0100z fast-lane; maxAbs=41 so it also certifies boards 41 and below by the fitting lemma"
+  }
+ ]
+}

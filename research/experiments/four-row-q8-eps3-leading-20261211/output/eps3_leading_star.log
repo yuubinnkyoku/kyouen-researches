@@ -1,0 +1,33 @@
+=== Part A: ordered コンボ列挙・三角形不在・|U| 最小化 ===
+ordered combos (anchor shares with both): 281132
+triangles (2,2,2): 0 — 期待 0
+min |U| = 20 — 期待 20
+|U| distribution: [[20,1024],[21,28280],[22,251828]]
+|U|=20 ordered combos: 1024
+|U|=20 patterns (s12,s13,s23 desc): [["2,1,1",132],["2,2,0",412],["2,2,1",480]]
+
+=== Part B: |U|=20 unordered ターム・R 分割・E₃ ===
+unordered |U|=20 terms: 512
+term classes: [["pat=2,1,1,R=3",66],["pat=2,2,0,R=1",206],["pat=2,2,1,R=3",240]]
+
+regime 別の先頭定数 E₃ = lim ε₃(lead)·m¹²:
+k=1: active terms=6  E₃=63360000.0000000000 = 63360000/1
+k=2: active terms=160  E₃=267840000.0000000000 = 267840000/1
+k=3: active terms=248  E₃=271296000.0000000000 = 271296000/1
+k=4: active terms=336  E₃=272777142.8571428571 = 1909440000/7
+k=5: active terms=384  E₃=248640000.0000000000 = 248640000/1
+k=6: active terms=400  E₃=210240000.0000000000 = 210240000/1
+
+=== Part C: 直接列挙による交差検証 ===
+m=500 k=2: N=1351 |U|=20 triples(direct)=32522 bad(U≤19)=0 0.7s
+  direct U-dist(total≥4): [[20,32522],[21,19400]]  patterns(U=20): [["2,1,1",9018],["2,2,0",17660],["2,2,1",5844]]
+  algebra Σ[m−a3]+/R = 32521.999999999964  MATCH
+m=2774 k=3: N=8175 |U|=20 triples(direct)=223538 bad(U≤19)=0 5.9s
+  direct U-dist(total≥4): [[20,223538],[21,128612]]  patterns(U=20): [["2,1,1",59046],["2,2,0",122264],["2,2,1",42228]]
+  algebra Σ[m−a3]+/R = 223538.00000000035  MATCH
+
+=== 結論 ===
+triangles: 0 / min|U|: 20 / |U|=20 terms: 512
+written: output/eps3_leading_star.json
+(node:1129) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

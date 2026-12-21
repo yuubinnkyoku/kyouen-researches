@@ -1,0 +1,185 @@
+{
+ "law_check": {
+  "18": {
+   "first": 25,
+   "holds": true,
+   "nfull_star": 25
+  },
+  "26": {
+   "first": 26,
+   "holds": true,
+   "nfull_star": 26
+  },
+  "34": {
+   "first": 25,
+   "holds": true,
+   "nfull_star": 25
+  },
+  "38": {
+   "first": 28,
+   "holds": true,
+   "nfull_star": 28
+  },
+  "law": "first(q0) in {nfull_star(q0), nfull_star(q0)-1} (K2543 board-fit rule, with n_full corrected to the class-invariant nfull_star)",
+  "note": "with the published (witness-class) n_full(26)=28 the law would FAIL at q0=26 (first=26 < 27); the nfull_star correction (K2546 erratum) restores it"
+ },
+ "meta": {
+  "cross_check": "n=19..22 outputs byte-identical to published probe_nonhalf_ext.py (2035z kit)",
+  "determinism": "2 independent runs byte-identical (sha256 in REGENERABLE-sha256.md)",
+  "kit": "census-first-appearance-n23-27-2250z-20261216",
+  "range": "n=23..27 non-half-integer-center (cd>=3) complete census",
+  "script": "probe_nonhalf_ext2.py (pack-layout extension, two-pass)"
+ },
+ "new_denominator_first_appearance": {
+  "18": {
+   "evidence": "absent n=23,24; 76 circles at n=25 (M in {55250,64090})",
+   "first": 25
+  },
+  "26": {
+   "evidence": "absent n<=25; 24 circles at n=26 (all M=123250=minq(26))",
+   "first": 26
+  },
+  "34": {
+   "evidence": "absent n=23,24; 4 circles at n=25 (M=211250)",
+   "first": 25
+  },
+  "38": {
+   "evidence": "absent n=23..27 (complete census); K2544 witness class u=(13,13) (M=320450, 6 points, center (25,25)/38) has full bbox 28x28, so a 28x28 board placement with m=6 exists => first(38)=28 exactly",
+   "first_lower": 28,
+   "first_upper": 28
+  }
+ },
+ "no_other_new_denominators": {
+  "evidence": "denominator sets at n=23..27 are exactly {3,4,5,6,7,8,10,14,22} + {18,34 if n>=25} + {26 if n>=26}; every other q0<=64 has nfull_star>=26 (q0=26) or >=30 (nfull-audit.json), consistent with absence"
+ },
+ "per_n": {
+  "23": {
+   "allPass": true,
+   "denom_hist": {
+    "10": 1680,
+    "14": 3492,
+    "22": 344,
+    "3": 3952,
+    "4": 11972,
+    "5": 112,
+    "6": 11160,
+    "7": 524,
+    "8": 1168
+   },
+   "m5_by_m": {
+    "5": 17668,
+    "6": 15156,
+    "7": 864,
+    "8": 716
+   },
+   "n": 23,
+   "nonhalf_m5": 34404,
+   "nonhalf_unique_m3plus": 16350412,
+   "violations": []
+  },
+  "24": {
+   "allPass": true,
+   "denom_hist": {
+    "10": 2436,
+    "14": 4680,
+    "22": 648,
+    "3": 5144,
+    "4": 15332,
+    "5": 232,
+    "6": 14028,
+    "7": 740,
+    "8": 1636
+   },
+   "m5_by_m": {
+    "5": 23096,
+    "6": 19540,
+    "7": 1128,
+    "8": 1112
+   },
+   "n": 24,
+   "nonhalf_m5": 44876,
+   "nonhalf_unique_m3plus": 21451472,
+   "violations": []
+  },
+  "25": {
+   "allPass": true,
+   "denom_hist": {
+    "10": 3316,
+    "14": 6232,
+    "18": 76,
+    "22": 1032,
+    "3": 6680,
+    "34": 4,
+    "4": 19284,
+    "5": 368,
+    "6": 17448,
+    "7": 1028,
+    "8": 2340
+   },
+   "m5_by_m": {
+    "5": 29792,
+    "6": 24884,
+    "7": 1480,
+    "8": 1652
+   },
+   "n": 25,
+   "nonhalf_m5": 57808,
+   "nonhalf_unique_m3plus": 27776128,
+   "violations": []
+  },
+  "26": {
+   "allPass": true,
+   "denom_hist": {
+    "10": 4352,
+    "14": 8108,
+    "18": 176,
+    "22": 1528,
+    "26": 24,
+    "3": 8432,
+    "34": 16,
+    "4": 23800,
+    "5": 544,
+    "6": 21468,
+    "7": 1444,
+    "8": 3204
+   },
+   "m5_by_m": {
+    "5": 37516,
+    "6": 31328,
+    "7": 1904,
+    "8": 2348
+   },
+   "n": 26,
+   "nonhalf_m5": 73096,
+   "nonhalf_unique_m3plus": 35618936,
+   "violations": []
+  },
+  "27": {
+   "allPass": true,
+   "denom_hist": {
+    "10": 5556,
+    "14": 10452,
+    "18": 332,
+    "22": 2128,
+    "26": 136,
+    "3": 10432,
+    "34": 36,
+    "4": 28944,
+    "5": 752,
+    "6": 26228,
+    "7": 2000,
+    "8": 4396
+   },
+   "m5_by_m": {
+    "5": 46820,
+    "6": 38976,
+    "7": 2380,
+    "8": 3216
+   },
+   "n": 27,
+   "nonhalf_m5": 91392,
+   "nonhalf_unique_m3plus": 45242932,
+   "violations": []
+  }
+ }
+}

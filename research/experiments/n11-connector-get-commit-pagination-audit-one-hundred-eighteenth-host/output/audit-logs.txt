@@ -1,0 +1,81 @@
+n11 118th host kit 1: connector get_commit pagination audit
+(audit-only host; session of 2026-12-04)
+
+Section A - how the finding was made
+The session began as a planned second-host verification of the 117th
+kit 7. While independently re-collecting the 116th session window
+(no path filter) for corroboration, the recovery commit 70f5d345
+returned stats.additions = 1803 but a 30-file page whose per-file
+additions summed to only 374. A page-2 fetch returned 30 more files
+(the page parameter of get_commit), and paging to the short page
+gave 182 files total, additions sum exactly 1803. Diagnosis: the
+connector's get_commit returns at most 30 files per page; every
+prior window audit read page 1 only.
+
+Section B - instrument facts (machine-checked in [0])
+Recovery commit 70f5d345 pages: [30, 30, 30, 30, 30, 30, 2] = 182
+files; addsSum == stats.additions == 1803. w37 commit 0bb735da:
+36 files (page 1 shows 30), addsSum == stats.additions == 107131.
+d297d74d: 33 files (page 1 shows 30), addsSum == stats.additions
+== 3138. addsSum == stats.additions holds for all 24 audited
+commits (537 paths), proving every embedded list is complete.
+
+Section C - corrections to published path counts ([1], [2])
+The three closeout outputs are read from the repo root, md5- and
+line-count-verified (9d5bf7915e72c21617ceb601949dda20 / 30 lines,
+770b321930ec37568a47b5f537a04d55 / 57 lines,
+d3d587329ef25ceec875ad8e84a18952 / 59 lines), and their claims
+extracted verbatim:
+- 115th closeout: "the 9 interleaved non-n11 commits (97 paths" -
+  full count is 100 (d297d74d is 33 files, page-1 shows 30);
+- 116th closeout: "the 12 interleaved non-n11 commits (93 paths" -
+  full count is 99 (0bb735da is 36 files, page-1 shows 30);
+- 116th closeout: "recovery kit, 30 paths all inside" - the recovery
+  commit actually touches 182 paths: 181 inside its own recovery
+  namespace plus exactly its own session log;
+- 117th closeout: "(57 paths" - EXACT as published; every commit in
+  that window has <= 29 files so page 1 was already complete.
+The page-1 reconstruction check machine-confirms the diagnosis:
+each published number equals the page-1 sum of the full lists
+(100-3=97, 99-6=93, 30).
+
+Section D - what survives on the full lists ([3])
+0 of the 100+99+57 non-n11 paths contains 'n11'; the recovery
+commit's 182 paths are disjoint from the 116th session's 30 kit
+paths and from all six 115th kit namespaces; the typo-fix commit
+touches only the recovery log. The additions==line-sum layers used
+5-file kit commits (page-1 complete) and the blob-sha1 layers are
+per-file, so no blob verification, re-execution result, or verdict
+is affected. All corrections are to path COUNTS in window
+observations only.
+
+Section E - negative controls ([4])
+A tampered full count, B injected n11 path, C kit path injected
+into the recovery list, D false containment claim, E tampered
+stats, F tampered published quote - all fire; no-op guards.
+
+Section F - result
+FAILURES: 0 in every section. Two consecutive runs byte-identical
+(deterministic; ~0.3 s per run on this host; all data embedded,
+no network at run time).
+Script: connector-get-commit-pagination-audit-one-hundred-eighteenth-host.py
+  md5 b71fd4d19193ceb846758eeb9e097615 (327 lines)
+Output: second-host-verification.txt (40 lines)
+  md5 fdfe014dd332a53af8c82ad66fc0e41d
+
+Residual risk, recorded honestly: the 114th and earlier closeout
+windows were not re-audited here; their path-count claims carry the
+same page-1 hazard until re-audited pagination-aware. Also lost to
+a mid-session host reset (recorded for the record): the local
+mirror and raw logs of a completed second-host re-execution of the
+116th kit 7 performed earlier this session (two runs, rc=0,
+byte-identical to the published output md5
+770b321930ec37568a47b5f537a04d55); its publication is deferred to
+a future session that can regenerate the evidence files.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

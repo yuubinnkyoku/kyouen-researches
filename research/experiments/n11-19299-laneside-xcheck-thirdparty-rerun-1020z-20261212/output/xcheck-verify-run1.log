@@ -1,0 +1,49 @@
+# verify_xcheck_1020z.py -- third-party rerun of the 0810z kit
+OK   MANIFEST-sha256 sha256+blob origin exact
+OK   README.md sha256+blob origin exact
+OK   input/obligations-19299.csv sha256+blob origin exact
+OK   input/r6791.15000000.pp1.out sha256+blob origin exact
+OK   input/r6791.15000000.pp2.out sha256+blob origin exact
+OK   input/r6791.15000000.pp3.out sha256+blob origin exact
+OK   input/r6791.15000000.pp4.out sha256+blob origin exact
+OK   input/r6791.done sha256+blob origin exact
+OK   input/r6791.third.A.15000000 sha256+blob origin exact
+OK   input/r6791.third.B.15000000 sha256+blob origin exact
+OK   input/r6791.third.done sha256+blob origin exact
+OK   input/r6793.15000000.pp1.out sha256+blob origin exact
+OK   input/r6793.15000000.pp2.out sha256+blob origin exact
+OK   input/r6793.15000000.pp3.out sha256+blob origin exact
+OK   input/r6793.15000000.pp4.out sha256+blob origin exact
+OK   input/r6793.done sha256+blob origin exact
+OK   input/r6793.third.A.15000000 sha256+blob origin exact
+OK   input/r6793.third.B.15000000 sha256+blob origin exact
+OK   input/r6793.third.done sha256+blob origin exact
+OK   input/r6810.15000000.pp1.out sha256+blob origin exact
+OK   input/r6810.15000000.pp2.out sha256+blob origin exact
+OK   input/r6810.15000000.pp3.out sha256+blob origin exact
+OK   input/r6810.15000000.pp4.out sha256+blob origin exact
+OK   input/r6810.done sha256+blob origin exact
+OK   input/r6810.third.A.15000000 sha256+blob origin exact
+OK   input/r6810.third.B.15000000 sha256+blob origin exact
+OK   input/r6810.third.done sha256+blob origin exact
+OK   input/r6822.15000000.pp1.out sha256+blob origin exact
+OK   input/r6822.15000000.pp2.out sha256+blob origin exact
+OK   input/r6822.15000000.pp3.out sha256+blob origin exact
+OK   input/r6822.15000000.pp4.out sha256+blob origin exact
+OK   input/r6822.done sha256+blob origin exact
+OK   input/r6822.third.A.15000000 sha256+blob origin exact
+OK   input/r6822.third.B.15000000 sha256+blob origin exact
+OK   input/r6822.third.done sha256+blob origin exact
+OK   output/determinism.txt sha256+blob origin exact
+OK   output/run-sc1.log sha256+blob origin exact
+OK   output/run-sc2.log sha256+blob origin exact
+OK   output/run1.log sha256+blob origin exact
+OK   output/run2.log sha256+blob origin exact
+OK   scripts/verify_19299_laneside.py sha256+blob origin exact
+OK   verifier rerun x2 byte-identical
+OK   fresh rerun byte-identical to published run-sc1.log (modulo # mode: line)
+OK   fresh rerun byte-identical to published run-sc2.log (modulo # mode: line)
+OK   fresh rerun byte-identical to published xcheck-run1.log (modulo # mode: line)
+OK   fresh rerun byte-identical to published xcheck-run2.log (modulo # mode: line)
+OK   FINAL line exact: FINAL19299LANESIDE_OK=12 BAD=0 PENDING=0
+XCHECK1020Z_OK=47 BAD=0

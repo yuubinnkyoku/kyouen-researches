@@ -1,0 +1,38 @@
+# w105 full: w102 LDC battery (regression) + witness calculus (Theorem W) + f=2 collapse table (theorem Q).
+# witness calculus: wit2<=>tw2, wit3<=>tw3, wit5<=>tw5, p>=7: witp <=> (eps_p=-1 & p≡3 mod 4);
+#   p>=7 witness => forcing; non-forcing witnesses ⊆ {2,3,5}; witness-p (p>=5) => p | k; tw* => dead (prop W).
+# collapse table: collapse_f2 = #alive patterns; period = minimal period of p -> pattern_1(p^2);
+#   flips = Merge-Lemma pairs among alive patterns ((A_k,B_k) (1,0)<->(0,2) npgl / odd-k gsplit (1,0)<->(0,1)).
+# regression: k=4..36 collapse (K1573/K1576), k=29..36 periods, flip pairs k=5/13/17/29.
+
+k=161 npgl M=4095840 patterns=360 dead=312 forcing=200 starvation=112 killers=112 conflicts=0 collapse=48 period=682640 flips=0 a10=12 a20=0
+k=161 gsplit M=8191680 patterns=432 dead=368 forcing=240 starvation=128 killers=128 conflicts=0 collapse=64 period=1365280 flips=0 a10=16 a20=0
+k=162 npgl M=2086560 patterns=320 dead=224 forcing=160 starvation=64 killers=64 conflicts=0 collapse=96 period=1043280 flips=0 a10=24 a20=0
+k=162 gsplit M=4173120 patterns=384 dead=256 forcing=224 starvation=32 killers=32 conflicts=0 collapse=128 period=2086560 flips=0 a10=32 a20=0
+k=163 npgl M=4251366 patterns=60 dead=28 forcing=20 starvation=8 killers=8 conflicts=0 collapse=32 period=2125683 flips=0 a10=16 a20=0
+k=163 gsplit M=8502732 patterns=120 dead=88 forcing=40 starvation=48 killers=48 conflicts=0 collapse=32 period=2125683 flips=0 a10=16 a20=0
+k=164 npgl M=2165292 patterns=60 dead=36 forcing=30 starvation=6 killers=6 conflicts=0 collapse=24 period=541323 flips=0 a10=8 a20=0
+k=164 gsplit M=4330584 patterns=120 dead=96 forcing=60 starvation=36 killers=36 conflicts=0 collapse=24 period=541323 flips=0 a10=8 a20=0
+k=165 npgl M=4410780 patterns=144 dead=128 forcing=96 starvation=32 killers=24 conflicts=16 collapse=16 period=367565 flips=0 a10=4 a20=0
+k=165 gsplit M=8821560 patterns=216 dead=200 forcing=144 starvation=56 killers=48 conflicts=24 collapse=16 period=367565 flips=0 a10=4 a20=0
+k=166 npgl M=2245980 patterns=96 dead=80 forcing=32 starvation=48 killers=48 conflicts=0 collapse=16 period=187165 flips=0 a10=8 a20=0
+k=166 gsplit M=4491960 patterns=144 dead=128 forcing=80 starvation=48 killers=48 conflicts=0 collapse=16 period=187165 flips=0 a10=8 a20=0
+k=167 npgl M=4574130 patterns=48 dead=32 forcing=16 starvation=16 killers=16 conflicts=0 collapse=16 period=762355 flips=0 a10=8 a20=0
+k=167 gsplit M=9148260 patterns=96 dead=80 forcing=32 starvation=48 killers=48 conflicts=0 collapse=16 period=762355 flips=0 a10=8 a20=0
+k=168 npgl M=2328648 patterns=96 dead=88 forcing=80 starvation=8 killers=8 conflicts=0 collapse=8 period=97027 flips=0 a10=4 a20=0
+k=168 gsplit M=4657296 patterns=144 dead=128 forcing=120 starvation=8 killers=8 conflicts=0 collapse=16 period=776216 flips=0 a10=4 a20=0
+k=169 npgl M=4741464 patterns=120 dead=100 forcing=0 starvation=100 killers=100 conflicts=0 collapse=20 period=197561 flips=0 a10=4 a20=4
+k=169 gsplit M=9482928 patterns=160 dead=120 forcing=0 starvation=120 killers=120 conflicts=0 collapse=40 period=1580488 flips=0 a10=8 a20=8
+k=170 npgl M=2413320 patterns=324 dead=288 forcing=0 starvation=288 killers=270 conflicts=108 collapse=36 period=100555 flips=0 a10=6 a20=6
+k=170 gsplit M=4826640 patterns=432 dead=360 forcing=108 starvation=252 killers=216 conflicts=108 collapse=72 period=804440 flips=0 a10=12 a20=0
+
+# realized patterns: 3876 (non-forcing 736)
+# LDC: alive-side OK 736, VIOLATIONS 0 ; B-type killers: 0 ; conflict-without-tw5: 0 ; D (=>) violations: 0 ; pinstate-null: 0
+# dead: 3140 (forcing 1682, starvation 1458) ; killers: 1388 ; 5-conflicts: 256
+# witness calculus (Theorem W): wit2<=>tw2 mismatches: 0 ; wit3<=>tw3: 0 ; wit5<=>tw5: 0
+#   p>=7 witp<=>(eps=-1 & p≡3 mod 4) mismatches: 0 ; p>=7 witness without forcing: 0 ; witness-p (p>=5) with p∤k: 0 ; p>=7 witness with p≡1 mod 4: 0
+#   non-forcing witnesses outside {2,3,5}: 0 (L'' inclusion, independently re-derived) ; tw*-alive violations (prop W): 0
+# counts: tw2=1892 tw3=1830 tw5=372 ; witness5=372 witness7plus=916
+# starvation witness-prime distribution: 5:256 3:794 2:962
+# published regression: collapse mismatches: 0 ; period mismatches: 0 ; flip-pair mismatches: 0
+# Theorem FM (flip-merge existence: pairs iff k prime ≡ 1 mod 4; then pairs = a10 = a20): VIOLATIONS 0

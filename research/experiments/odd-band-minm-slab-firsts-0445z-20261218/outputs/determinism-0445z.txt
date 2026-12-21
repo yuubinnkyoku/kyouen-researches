@@ -1,0 +1,9 @@
+# determinism-0445z — chunk rerun byte-identical check
+# q101m-r0 (q0=101 s=165 ux[1,20] blocks=8) rerun after 2 environment resets
+# run1 (pre-reset, 04:28-04:35Z driver) vs run2 (post-reset, 04:42-04:49Z driver) vs run3 (explicit rerun 04:5xZ)
+run2_sha256 ab9e0f47cdcd372065fbde13ccc24097799f4d6ca636f705e605005e82939048
+run3_sha256 ab9e0f47cdcd372065fbde13ccc24097799f4d6ca636f705e605005e82939048
+cmp: byte-identical
+# merge fields run1 (recorded pre-reset) vs run2 (post-reset rerun):
+# q101m pairs 1518263140 == 1518263140 / q109m 1411434950 == 1411434950 / q107m 2951008582 == 2951008582 / q131m 3531575296 == 3531575296
+# all 12 merges (4 main + 8 bracket) identical across resets; brackets NO_CONFIG x4

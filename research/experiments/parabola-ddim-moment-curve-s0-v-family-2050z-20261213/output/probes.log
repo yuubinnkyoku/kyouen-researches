@@ -1,0 +1,129 @@
+# exploratory probe outputs, session 2050z 2026-12-13 (single runs unless noted)
+# m100_unexplained_probe witness tuples (400 points each) omitted here;
+# their identity with the claimed V states is machine-proved in
+# v_family_check.py V6 (witness == V(i,j;b,c) state, m=100).
+
+== mu_ext_probe.py (Q1: cap 20m coverage with L'/R, no V yet) ==
+== Q1: cap 20m coverage completeness (pool/model/GH/JK/LMN + L'/R)
+  m=33: nvalues=139 extras=1 by-layer={'JK': 1} unexplained=[]
+  m=50: nvalues=155 extras=8 by-layer={'JK': 6, 'LMN': 2} unexplained=[]
+  m=58: nvalues=153 extras=9 by-layer={'JK': 6, "L'R": 2, 'LMN': 1} unexplained=[]
+  m=64: nvalues=157 extras=11 by-layer={'JK': 9, 'LMN': 2} unexplained=[]
+  m=100: nvalues=159 extras=21 by-layer={'JK': 12, "L'R": 2, 'LMN': 3} unexplained=[1796, 1988, 1992, 1996]
+
+== Q2: merged mu-index stability beyond mu_48 (m in {50,58,64,100})
+  value counts: {50: 155, 58: 153, 64: 157, 100: 159} (min 153)
+  affine-stable (same c,d across 50/58/64/100) up to mu_48 (index j+2); first instability beyond:
+    mu_49: 50:688 58:804 64:888 100:1392
+  tag table (index: form@50 tag) for stable window mu_49..:
+    mu_49: 14m-16  [H(1;3)]
+    mu_50: 14m-14  [pool]
+MU-EXT PROBE DONE
+(note: this probe's index convention is position+2 in the printed labels; the
+ definitive K2283-convention table is in the mu_index_table.py section below.)
+
+== m100_unexplained_probe.py (pmax=60/100 recheck + witnesses) ==
+1796: STILL UNEXPLAINED
+1988: STILL UNEXPLAINED
+1992: STILL UNEXPLAINED
+1996: STILL UNEXPLAINED
+witness 1796: [A,B]=[-200,200] window extended to [-201,201], holes {-198,-101,199}
+  = A-relative: holes {2, m-1, 4m-1}, extensions {-1, 4m+1}  -> V(1,1;1,1), inc 18m-4
+witness 1988: holes {-197,-102,199} = {3, m-2, 4m-1}, extensions {-1, 4m+1}
+  -> V(1,1;2,1), inc 20m-12
+witness 1992: holes {-197,-102,200,201} with extension to 202
+  = A-relative: holes {3, m-2, 4m}, extensions {-1, 4m+2}    -> V(1,2;2,0), inc 20m-8
+witness 1996: holes {-201,-198,-102,199} with extension to -202
+  = A-relative: holes {2, m-2, 4m-1}, extensions {-2, 4m+1}  -> V(2,1;2,1), inc 20m-4
+(full 400-point tuples printed at run time; V6 proves census witness == V state)
+
+== v_reach_check.py (R1 formula+sum, R2 exact-state BFS reachability) ==
+m=33: V-states=38 formula_bad=0 sum_bad=0 bfs_states=345 unreachable=[] (0)
+m=50: V-states=36 formula_bad=0 sum_bad=0 bfs_states=248 unreachable=[] (0)
+m=58: V-states=36 formula_bad=0 sum_bad=0 bfs_states=233 unreachable=[] (0)
+m=64: V-states=36 formula_bad=0 sum_bad=0 bfs_states=226 unreachable=[] (0)
+m=100: V-states=36 formula_bad=0 sum_bad=0 bfs_states=208 unreachable=[] (0)
+R1 formula+sum violations total: 0
+R2 unreachable V-states total: 0
+V REACH CHECK DONE
+(box i,j in [1,4], b in [0,8], c in [0,8])
+
+== fresh_coverage_probe.py (fresh samples, stack incl. V) ==
+m=40: nvalues=140 unexplained=[]
+m=45: nvalues=155 unexplained=[]
+m=70: nvalues=157 unexplained=[]
+m=85: nvalues=160 unexplained=[]
+m=125: nvalues=159 unexplained=[]
+FRESH COVERAGE DONE
+
+== mu_index_table.py (K2283 convention mu_k = vals[k], m in {50,58,64,100}) ==
+value counts: {50: 155, 58: 153, 64: 157, 100: 159}
+mu_36: 14m-54 STABLE [G2(1,2;1,3)]
+mu_37: 14m-48 STABLE [G(1,3,3)]
+mu_38: 14m-44 STABLE [G2(1,3;1,2)]
+mu_39: 14m-42 STABLE [pool]
+mu_40: 14m-40 STABLE [G(2,3,2)]
+mu_41: 14m-36 STABLE [G(1,4,2)]
+mu_42: 14m-30 STABLE [M;G(2,4,1)]
+mu_43: 14m-28 STABLE [pool]
+mu_44: 14m-24 STABLE [M;G(1,5,1)]
+mu_45: 14m-16 STABLE [H(1;3);V(1,1;3,0)]
+mu_46: 14m-14 STABLE [pool]
+mu_47: 688 804 888 1392 UNSTABLE [pool]
+mu_48: 692 808 892 1396 UNSTABLE [H(2;2);V(2,1;3,0)]
+mu_49: 696 812 896 1400 UNSTABLE [J_1(2,1)]
+mu_50: 700 816 900 1404 UNSTABLE [pool;H(3;1);V(1,1;-1,1),V(3,1;3,0)]
+mu_51: 704 820 904 1408 UNSTABLE [pool;K(1,1);V(1,2;-1,0)]
+mu_52: 708 832 912 1488 UNSTABLE [H(4;0);V(4,1;3,0)]
+mu_53: 716 844 928 1504 UNSTABLE [G(1,2,5)]
+mu_54: 720 848 940 1516 UNSTABLE [pool]
+mu_55: 724 852 944 1520 UNSTABLE [G2(1,2;1,4)]
+mu_56: 728 856 948 1524 UNSTABLE [G2(1,2;2,3)]
+mu_57: 730 858 952 1528 UNSTABLE [G(1,3,4)]
+mu_58: 736 864 954 1530 UNSTABLE [pool;G2(1,3;1,3)]
+mu_59: 740 868 960 1536 UNSTABLE [G(2,3,3)]
+first unstable index: mu_47
+values at mu_47: 50:688 58:804 64:888 100:1392
+  m=50: 14m-12=IN 14m-8=IN 14m-16=IN 14m-14=IN
+  m=58: 14m-12=OUT 14m-8=IN 14m-16=IN 14m-14=IN
+  m=64: 14m-12=OUT 14m-8=IN 14m-16=IN 14m-14=IN
+  m=100: 14m-12=OUT 14m-8=IN 14m-16=IN 14m-14=IN
+MU TABLE DONE
+(K2283's mu_k = vals[k-2]: this table's position k is K2283's mu_{k+2}.
+ Position 46 = K2283 mu_48 = 14m-14 is the last universal index (K2284).
+ Position 47 = K2283 mu_49 is the first non-universal index.)
+
+== window_scan.py (positions 47..51 scan m=50..58,64,100 + tags at m=58) ==
+== position 47..51 scan (K2283 mu_49..mu_53)
+  m=50: pos47..51=[688, 692, 696, 700, 704] window=SHIFT
+  m=51: pos47..51=[704, 706, 710, 714, 718] window=SHIFT
+  m=52: pos47..51=[720, 724, 728, 732, 736] window=MATCH
+  m=53: pos47..51=[734, 736, 738, 742, 746] window=SHIFT
+  m=54: pos47..51=[748, 752, 756, 760, 764] window=MATCH
+  m=55: pos47..51=[762, 766, 768, 770, 774] window=SHIFT
+  m=56: pos47..51=[776, 780, 784, 788, 792] window=MATCH
+  m=57: pos47..51=[790, 794, 798, 800, 802] window=SHIFT
+  m=58: pos47..51=[804, 808, 812, 816, 820] window=MATCH
+  m=64: pos47..51=[888, 892, 896, 900, 904] window=MATCH
+  m=100: pos47..51=[1392, 1396, 1400, 1404, 1408] window=MATCH
+== tags at m=58, positions 46..51
+  pos46 (mu_48): 798 [pool]
+  pos47 (mu_49): 804 [H(2;2);V(2,1;3,0)]
+  pos48 (mu_50): 808 [J_1(2,1)]
+  pos49 (mu_51): 812 [pool;H(3;1);V(1,1;-1,1),V(3,1;3,0)]
+  pos50 (mu_52): 816 [pool;K(1,1);V(1,2;-1,0)]
+  pos51 (mu_53): 820 [H(4;0);V(4,1;3,0)]
+WINDOW SCAN DONE
+
+== block_scan2.py (block-sporadic model confirmation, m=59,61,63,65,70,85,125) ==
+m=59: pos47..51=[818, 822, 826, 830, 832] pure=NO s=832 s_pos=51 B_at=shifted
+m=61: pos47..51=[846, 850, 854, 858, 862] pure=YES s=864 s_pos=52 B_at=47..51
+m=63: pos47..51=[874, 878, 882, 886, 890] pure=YES s=896 s_pos=52 B_at=47..51
+m=65: pos47..51=[902, 906, 910, 914, 918] pure=YES s=928 s_pos=52 B_at=47..51
+m=70: pos47..51=[972, 976, 980, 984, 988] pure=YES s=1008 s_pos=52 B_at=47..51
+m=85: pos47..51=[1182, 1186, 1190, 1194, 1198] pure=YES s=1248 s_pos=52 B_at=47..51
+m=125: pos47..51=[1742, 1746, 1750, 1754, 1758] pure=YES s=1888 s_pos=52 B_at=47..51
+BLOCK SCAN DONE
+
+== v_family_probe.py (complete rerun; V absorption per sample) ==
+(see v-family-probe-rerun.log, 177 lines)

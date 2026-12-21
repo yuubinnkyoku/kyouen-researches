@@ -1,0 +1,21 @@
+{
+ "note": "Exact arrangement counts (count_arrangements.js, pure enumeration replicating v4 generator + sw symmetry + budget precheck) for B(2,8,13) T=34/35 and B(2,8,12) T=33/34/35. Round37 session (2026-12-08). These are the decide denominators: yielded denominator = total_patterns, processed/pattern_pairs denominator = kept_after_sw.",
+ "boxes": {
+  "2_8_13": {
+   "T34": {"total_patterns": 870080, "kept_after_sw": 435128, "byType": {"3322222222222222": 64, "3332222222222221": 3640, "3333222222222211": 60144, "3333222222222220": 10920, "3333322222222111": 360360}},
+   "T35": {"total_patterns": 22400, "kept_after_sw": 11200, "byType": {"3332222222222222": 280, "3333222222222221": 10920}, "orbit_representatives_v5": 5600, "orbits_note": "symmetry_orbits.js: orbits 5600, fixed_self_orbits 0, kept_pair_orbits 5600"}
+  },
+  "2_8_12": {
+   "T33": {"total_patterns": 453056, "kept_after_sw": 226528, "byType": {"3222222222222222": 8, "3322222222222221": 840, "3332222222222211": 21840, "3332222222222220": 3640, "3333222222222111": 200200}},
+   "T34": {"total_patterns": 7400, "kept_after_sw": 3704, "byType": {"3322222222222222": 64, "3332222222222221": 3640}},
+   "T35": {"total_patterns": 0, "kept_after_sw": 0, "note": "above cap 34 [K1755]"}
+  }
+ },
+ "t35_decide_feasibility_measure": {
+  "note": "decide_2bm_v5.js SYM_REDUCE=1 on (2,8,13) T=35: arrangement 1 does not complete within 110s even with both cores free (2 measurements: 100s under SA contention, 110s free). Same pattern as T29_2710 (round14 downgrade). T=35 decide is long-lane material; if ever completed: 0-sol => K_circ(2,8,13) <= 34, sol => K = 35 (cap equality, full decision).",
+  "measurements": [
+   {"utc": "2026-12-08T20:45Z", "timeout_s": 100, "completed_arrangements": 0, "contention": "2 SA runs on 2 cores"},
+   {"utc": "2026-12-08T20:52Z", "timeout_s": 110, "completed_arrangements": 0, "contention": "none (both cores free)"}
+  ]
+ }
+}

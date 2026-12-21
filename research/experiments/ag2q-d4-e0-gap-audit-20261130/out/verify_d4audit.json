@@ -1,0 +1,364 @@
+{
+ "ALL_OK": true,
+ "checks": [
+  {
+   "name": "V1_probe_modulus_primitive_5",
+   "ok": true
+  },
+  {
+   "name": "V1_moduli_differ_5",
+   "ok": true
+  },
+  {
+   "name": "V1_probe_modulus_primitive_6",
+   "ok": true
+  },
+  {
+   "name": "V1_moduli_differ_6",
+   "ok": true
+  },
+  {
+   "name": "V1_probe_modulus_primitive_7",
+   "ok": true
+  },
+  {
+   "name": "V1_moduli_differ_7",
+   "ok": true
+  },
+  {
+   "info": {
+    "hist": {
+     "0": 496,
+     "2": 561
+    },
+    "max": 2,
+    "sum": 1057
+   },
+   "name": "V2_hyperoval_h5",
+   "ok": true
+  },
+  {
+   "info": {
+    "hist": {
+     "0": 496,
+     "2": 561
+    }
+   },
+   "name": "V2_hyperoval_probe_field_h5",
+   "ok": true
+  },
+  {
+   "info": {
+    "hist": {
+     "0": 8128,
+     "2": 8385
+    },
+    "max": 2,
+    "sum": 16513
+   },
+   "name": "V2_hyperoval_h7",
+   "ok": true
+  },
+  {
+   "info": {
+    "hist": {
+     "0": 8128,
+     "2": 8385
+    }
+   },
+   "name": "V2_hyperoval_probe_field_h7",
+   "ok": true
+  },
+  {
+   "info": {
+    "A": 25,
+    "B": 0,
+    "C": 155
+   },
+   "name": "V3_q32_direct_counts",
+   "ok": true
+  },
+  {
+   "info": {
+    "8": 930
+   },
+   "name": "V3_q32_total_930",
+   "ok": true
+  },
+  {
+   "info": {
+    "8": 930
+   },
+   "name": "V3_q32_khist",
+   "ok": true
+  },
+  {
+   "info": {
+    "conic": 180,
+    "double_line": 0,
+    "line_pair": 0
+   },
+   "name": "V3_q32_all_conic",
+   "ok": true
+  },
+  {
+   "info": [
+    5,
+    {
+     "5": 5
+    }
+   ],
+   "name": "V3_q32_frobA",
+   "ok": true
+  },
+  {
+   "info": [
+    31,
+    {
+     "5": 31
+    }
+   ],
+   "name": "V3_q32_frobC",
+   "ok": true
+  },
+  {
+   "name": "V4_q128_direct_rows",
+   "ok": true
+  },
+  {
+   "info": 2828,
+   "name": "V4_q128_normA",
+   "ok": true
+  },
+  {
+   "info": 1016,
+   "name": "V4_q128_normB",
+   "ok": true
+  },
+  {
+   "info": 48260,
+   "name": "V4_q128_normC",
+   "ok": true
+  },
+  {
+   "info": 408432,
+   "name": "V4_q128_total",
+   "ok": true
+  },
+  {
+   "info": {
+    "8": 376047,
+    "9": 27940,
+    "10": 4445
+   },
+   "name": "V4_q128_khist",
+   "ok": true
+  },
+  {
+   "name": "V4_q128_histA",
+   "ok": true
+  },
+  {
+   "name": "V4_q128_histB",
+   "ok": true
+  },
+  {
+   "name": "V4_q128_histC",
+   "ok": true
+  },
+  {
+   "name": "V4_q128_e0_A",
+   "ok": true
+  },
+  {
+   "name": "V4_q128_e0_C",
+   "ok": true
+  },
+  {
+   "info": {
+    "class": {
+     "conic": 52104,
+     "double_line": 0,
+     "line_pair": 0
+    },
+    "n": 52104
+   },
+   "name": "V4_q128_all_conic",
+   "ok": true
+  },
+  {
+   "info": [
+    404,
+    {
+     "7": 404
+    }
+   ],
+   "name": "V4_q128_frobA",
+   "ok": true
+  },
+  {
+   "info": [
+    146,
+    {
+     "1": 1,
+     "7": 145
+    }
+   ],
+   "name": "V4_q128_frobB",
+   "ok": true
+  },
+  {
+   "info": [
+    6896,
+    {
+     "1": 2,
+     "7": 6894
+    }
+   ],
+   "name": "V4_q128_frobC",
+   "ok": true
+  },
+  {
+   "info": {
+    "n": 180
+   },
+   "name": "V5_q32_probe_solutions",
+   "ok": true
+  },
+  {
+   "info": {
+    "n": 24
+   },
+   "name": "V5_q128_probe_examples",
+   "ok": true
+  },
+  {
+   "info": {
+    "5": [
+     {
+      "b": 1,
+      "b0_hist8": 620,
+      "b0_hist_e0_7": 0,
+      "b0_hist_e0_8": 0,
+      "hist8": 0,
+      "hist_e0_7": 0,
+      "hist_e0_8": 0
+     }
+    ],
+    "6": [
+     {
+      "b": 1,
+      "b0_hist8": 11160,
+      "b0_hist_e0_7": 0,
+      "b0_hist_e0_8": 72,
+      "hist8": 768,
+      "hist_e0_7": 0,
+      "hist_e0_8": 0
+     },
+     {
+      "b": 2,
+      "b0_hist8": 11160,
+      "b0_hist_e0_7": 0,
+      "b0_hist_e0_8": 72,
+      "hist8": 576,
+      "hist_e0_7": 0,
+      "hist_e0_8": 0
+     },
+     {
+      "b": 4,
+      "b0_hist8": 11160,
+      "b0_hist_e0_7": 0,
+      "b0_hist_e0_8": 72,
+      "hist8": 576,
+      "hist_e0_7": 0,
+      "hist_e0_8": 0
+     }
+    ],
+    "7": [
+     {
+      "b": 1,
+      "b0_hist8": 188976,
+      "b0_hist_e0_7": 0,
+      "b0_hist_e0_8": 2032,
+      "hist8": 4608,
+      "hist_e0_7": 0,
+      "hist_e0_8": 128
+     }
+    ]
+   },
+   "name": "V6_d4_audit",
+   "ok": true
+  },
+  {
+   "info": {
+    "q128": 0,
+    "q32": 0,
+    "q64": 0
+   },
+   "name": "V6_d4_gap_zero",
+   "ok": true
+  }
+ ],
+ "d4_audit": {
+  "5": [
+   {
+    "b": 1,
+    "b0_hist8": 620,
+    "b0_hist_e0_7": 0,
+    "b0_hist_e0_8": 0,
+    "hist8": 0,
+    "hist_e0_7": 0,
+    "hist_e0_8": 0
+   }
+  ],
+  "6": [
+   {
+    "b": 1,
+    "b0_hist8": 11160,
+    "b0_hist_e0_7": 0,
+    "b0_hist_e0_8": 72,
+    "hist8": 768,
+    "hist_e0_7": 0,
+    "hist_e0_8": 0
+   },
+   {
+    "b": 2,
+    "b0_hist8": 11160,
+    "b0_hist_e0_7": 0,
+    "b0_hist_e0_8": 72,
+    "hist8": 576,
+    "hist_e0_7": 0,
+    "hist_e0_8": 0
+   },
+   {
+    "b": 4,
+    "b0_hist8": 11160,
+    "b0_hist_e0_7": 0,
+    "b0_hist_e0_8": 72,
+    "hist8": 576,
+    "hist_e0_7": 0,
+    "hist_e0_8": 0
+   }
+  ],
+  "7": [
+   {
+    "b": 1,
+    "b0_hist8": 188976,
+    "b0_hist_e0_7": 0,
+    "b0_hist_e0_8": 2032,
+    "hist8": 4608,
+    "hist_e0_7": 0,
+    "hist_e0_8": 128
+   }
+  ]
+ },
+ "id": "K1478-verify",
+ "kit": "ag2q-d4-e0-gap-audit-20261130",
+ "n_checks": 35,
+ "n_ok": 35,
+ "verifier_moduli": {
+  "5": "0x29",
+  "6": "0x61",
+  "7": "0x89"
+ }
+}

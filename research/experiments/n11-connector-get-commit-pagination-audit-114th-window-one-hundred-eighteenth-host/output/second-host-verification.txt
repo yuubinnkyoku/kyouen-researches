@@ -1,0 +1,52 @@
+[0] instrument: get_commit files are page-truncated at 30;
+    the window's largest commit ea86bc9d spans pages [30, 5] = 35
+    files, addsSum 5183 == stats.additions 5183, so the embedded
+    lists are complete; addsSum == stats.additions holds for
+    all 11 window commits (84 paths total)
+[1] quote-match: the 114th closeout output is md5- and line-
+    count-exact at the repo root and quotes '11 distinct
+    commits', '(49 paths', '30 distinct paths', and "touch 0
+    paths containing 'n11'"
+[2] corrections: the FULL-list count of the 5 non-n11 commits
+    is 54 (published 49; ea86bc9d is 35 files, page-1 shows
+    30; its page-2 tail of 5 files - step2_enumerate_2ovoids.py,
+    step3_m3.py, traj_step2_run1.jsonl, w37_geom.py,
+    K1656-four-row-q8-mu-values.md - was invisible to the
+    page-1 audit); the page-1 reconstruction 30+11+1+1+6 = 49
+    reproduces the published number, machine-confirming the
+    truncation-artifact diagnosis; the kit claims '11 distinct
+    commits' and '30 distinct paths' are EXACT (all six kit
+    commits have 5 files, page 1 already complete)
+[3] survivals: on the FULL lists, 0 of the 54 non-n11 paths
+    contains 'n11' (the 5 truncated tail files are all
+    non-n11); each of the 6 kit commits touched exactly its
+    own namespace (4 files) plus its own log, 30 distinct
+    paths; timestamps strictly increase across the 11
+    commits; the blob-sha1 and additions==line-sum layers of
+    the closeout used 5-file kit commits and per-file blobs -
+    unaffected by pagination
+[4] negative controls A-F all fire; no-op guards in place
+
+FAILURES: 0
+
+Audit stands: the 114th closeout window [ea86bc9d, f5830b4b]
+re-audited pagination-aware closes the residual risk recorded
+in kit 1: the published non-n11 count 49 is a page-1 artifact
+(true count 54; ea86bc9d spans pages [30, 5]), while the
+published '11 distinct commits' and '30 distinct kit paths'
+are exact; every structural conclusion of the 114th closeout
+(0-n11 isolation, kit namespace containment, timestamp order,
+per-file blob verification, 5-file-kit additions==line-sum)
+survives on the complete lists. With this kit, ALL FOUR
+closeout kits (114th/115th/116th/117th) have been re-audited
+pagination-aware, and the page-1 hazard is closed for the
+entire closeout chain. Future window audits must collect
+commit file lists pagination-aware (page until a short page)
+and cross-check the additions sum against stats.additions.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

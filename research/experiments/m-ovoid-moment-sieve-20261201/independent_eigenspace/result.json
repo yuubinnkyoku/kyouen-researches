@@ -1,0 +1,260 @@
+{
+  "spectrum": {
+    "eigenvalues": {
+      "56": 1,
+      "6": 224,
+      "-8": 175
+    },
+    "computed_from_model": {
+      "eigenvalues": {
+        "56": 1,
+        "6": 224,
+        "-8": 175
+      },
+      "computed_A": {
+        "56": 1,
+        "6": 224,
+        "-8": 175
+      },
+      "computed_dual": {
+        "56": 1,
+        "6": 224,
+        "-8": 175
+      }
+    },
+    "verified": true,
+    "comment": "A = collinearity graph of W(3,7) = srg(400,56,6,8); eigenvalues 56 (mult 1), 6 (mult 224), -8 (mult 175).  N^T N = A + 8I verified exactly."
+  },
+  "identity_check": {
+    "weight": 150,
+    "E1_norm_squared": "225/4 = 56.25",
+    "E8_norm_squared_in_terms_of_w": "375/4 - |w|^2 = 93.75 - |w|^2",
+    "parent_expression": "14*t + 2400",
+    "coefficient_of_|w|^2": "14",
+    "is_identity_in_w": false,
+    "forces_w_zero": true,
+    "clean_form": "x^T(A+8I)x = 64||E1x||^2 + 14||E6x||^2 = 3600 + 14t,  while x^T(A+8I)x = ||Nx||^2 = 3600",
+    "verdict": "The chain is NOT an identity in |w|.  The coefficient of |w|^2 is +14, so x^T A x = 2400 forces |w|^2 = 0, i.e. E6 x = 0.  Both forms give the same: the quadratic constraint is satisfied iff w = 0, which is exactly step 4.",
+    "numerical_general_solutions_w6sq_max": 1.8601088498482693e-23,
+    "control_m2": {
+      "source": "..\\..\\w35-2ovoid-class-20261201\\independent_w37_m2\\result.json",
+      "all_lines_have_2": true,
+      "size": 100,
+      "xAx": 800,
+      "E1sq": 25.0,
+      "w6sq": 1.0107743775037082e-29,
+      "E8sq": 75.0,
+      "m2_identity_lhs": 800.0,
+      "m2_identity_slope_residual": 0.0,
+      "complement_is_6ovoid": true,
+      "comment": "A genuine 2-ovoid of W(3,7) gives 56*25 + 6*0 - 8*75 = 800 = x^T A x with |E6 x|^2 = 0: the equation reads 800 + 14|w|^2 = 800, i.e. it forces |w| = 0."
+    }
+  },
+  "z_formulation_verified": true,
+  "lattice_rank": 175,
+  "affine_dimension_for_r": 175,
+  "plusminus_one_vectors_found": 0,
+  "obstruction": null,
+  "obstruction_note": "No linear, integral or modular obstruction exists.  The affine system Nx=3*1 has integer solutions (explicit: entries {-4,1,31}, r=2x-1 entries {-9,1,61}); Nx=3*1 is consistent over GF(p) for p=2,3,5,7,11,13; the congruence z = 8x-3*1 == 5*1 (mod 8) is realizable inside L; all spectral/moment identities are consistent.  The quadratic identity does not fail: it forces exactly E6 x = 0, i.e. the reduction to E-8.  The remaining question -- is there a {-3,5} vector in L (equivalently a +-1 vector in the 175-dimensional affine space {r : (A+8I)r=-16*1}) -- is exactly the open existence problem for 3-ovoids of W(3,7).",
+  "search": {
+    "m2_control": {
+      "verified_certificate": true,
+      "source": "..\\..\\w35-2ovoid-class-20261201\\independent_w37_m2\\result.json"
+    },
+    "m2_tabu_sanity": {
+      "best_F": 16,
+      "steps": 140653
+    },
+    "m3_tabu": {
+      "best_F": 8,
+      "steps": 138460,
+      "found": false,
+      "best_description": {
+        "size": 151,
+        "line_sum_histogram": {
+          "3": 392,
+          "4": 8
+        },
+        "penalty_F": 8,
+        "all_lines_equal_m": false,
+        "xAx": 2448,
+        "expected_xAx": 2400,
+        "E1sq": 57.0025,
+        "w6sq": 0.5600000000000002,
+        "E8sq": 93.4375,
+        "r_sum": -98
+      }
+    },
+    "m3_milp": {
+      "status": 1,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "seconds": 45.16,
+      "success": false
+    },
+    "no_solution_found": true
+  },
+  "verification": {
+    "geometry": {
+      "points": 400,
+      "lines": 400,
+      "line_size": 8,
+      "srg_ok": true,
+      "spectrum": {
+        "56": 1,
+        "6": 224,
+        "-8": 175
+      },
+      "dual_spectrum": {
+        "56": 1,
+        "6": 224,
+        "-8": 175
+      },
+      "NtN_equals_A_plus_8I": true,
+      "NNt_equals_A_plus_8I_with_identified_labels": false,
+      "NNt_equals_Aline_plus_8I": true,
+      "dual_graph_srg_ok": true,
+      "seconds": 9.894
+    },
+    "checks": {
+      "N_one_equals_8_one (8 points per line)": true,
+      "one_N_equals_8_one (8 lines per point)": true,
+      "NtN_equals_A_plus_8I": true,
+      "NNt_equals_Aline_plus_8I": true,
+      "Aline_is_srg": true,
+      "A_srg_relation": true
+    },
+    "projectors": {
+      "A_B6_equals_6_B6": true,
+      "A_B8_equals_minus8_B8": true,
+      "B6_B8_equals_0": true,
+      "B6_squared_equals_700_B6": true,
+      "B8_squared_equals_896_B8": true,
+      "B6_one_equals_0": true,
+      "B8_one_equals_0": true,
+      "E1_plus_E6_plus_E8_equals_I": true
+    },
+    "modular_checks": {
+      "GF(2)_Nx=3one": {
+        "rank": 225,
+        "consistent": true
+      },
+      "GF(3)_Nx=3one": {
+        "rank": 225,
+        "consistent": true
+      },
+      "GF(5)_Nx=3one": {
+        "rank": 225,
+        "consistent": true
+      },
+      "GF(7)_Nx=3one": {
+        "rank": 225,
+        "consistent": true
+      },
+      "GF(11)_Nx=3one": {
+        "rank": 225,
+        "consistent": true
+      },
+      "GF(13)_Nx=3one": {
+        "rank": 225,
+        "consistent": true
+      },
+      "GF(2)_Ns=1 (r=1+2s necessary)": {
+        "rank": 225,
+        "consistent": true
+      },
+      "z_congruence": {
+        "z_mod_8": "5*1 (entries -3 and 5 are both 5 mod 8)",
+        "Aplus8I_times_5one_mod_8": true
+      }
+    },
+    "integer_relaxation": {
+      "Nx_equals_3one_integer_solution": true,
+      "x_entries": [
+        -4,
+        1,
+        31
+      ],
+      "r_entries": [
+        -9,
+        1,
+        61
+      ],
+      "Ar_plus_8r_equals_minus16one": true,
+      "V_mod_8_all_ones": true,
+      "conclusion": "Nx=3*1 has integer (non 0/1) solutions; the mod-8 coset of L is nonempty. So no linear, integral or modular obstruction exists; only x in {0,1} is missing."
+    },
+    "simple_candidates": {
+      "x = 1 (all points)": {
+        "size": 400,
+        "in_L": false,
+        "entry_set": [
+          5
+        ],
+        "in_neg3_5": true
+      },
+      "x = e_0 (single point)": {
+        "size": 1,
+        "in_L": false,
+        "entry_set": [
+          -3,
+          5
+        ],
+        "in_neg3_5": true
+      },
+      "x = 1_L (one line)": {
+        "size": 8,
+        "in_L": false,
+        "entry_set": [
+          -3,
+          5
+        ],
+        "in_neg3_5": true
+      },
+      "x = 1 - 1_L": {
+        "size": 392,
+        "in_L": false,
+        "entry_set": [
+          -3,
+          5
+        ],
+        "in_neg3_5": true
+      },
+      "random_unions_of_lines_with_150_points": [],
+      "kernel_generator_entries": {
+        "B8_columns": [
+          -56,
+          8,
+          392
+        ],
+        "V_columns": [
+          -7,
+          1,
+          49
+        ]
+      },
+      "kernel_generator_columns_in_neg3_5": false,
+      "one_in_E_minus8": false,
+      "V_mod_8_all_ones": true,
+      "conclusion": "No simple candidate lies in L with entries {-3,5}: 1 is not in E-8, a line indicator is not in L, kernel generators have entries {392,-56,8}.  The only possible vectors are genuine 0/1 incidence vectors of 3-ovoids.",
+      "seconds": 0.28
+    }
+  },
+  "open_status": "W(3,7), m=3: no 3-ovoid is known; Bamberg-Law-Penttila (Combinatorica 2009) conjecture nonexistence in larger characteristic and pose the existence question for q>5 odd (Question 9.1).  m=2,4,6 exist (BLP 2009); m=1,7 do not (no ovoids for odd q).  The eigenspace/lattice computation above shows that any proof must be combinatorial: the relaxation has a 175-dimensional solution space with integer points.",
+  "seconds": 128.79,
+  "artifacts": [
+    "build_geometry.py",
+    "analyse.py",
+    "relaxation_check.py",
+    "control_m2.py",
+    "candidates.py",
+    "search3.py",
+    "make_result.py",
+    "geometry_check.json",
+    "analysis.json",
+    "relaxation.json",
+    "control_m2.json",
+    "candidates.json",
+    "search.json",
+    "geoms.npz"
+  ]
+}

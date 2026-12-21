@@ -1,0 +1,12 @@
+w59 e1 q=7 NP=400 NX=343 NH=57 |G0|=115248
+E1 triples total=547428 expected=547428 ok=true
+p00: count=16464 (pred 16464 OK) orbits=1 (pred 1 OK) sizes={"16464":1} (pred {"16464":1} OK) stab=7 stabOK=true
+p01: count=2744 (pred 2744 OK) orbits=1 (pred 1 OK) sizes={"2744":1} (pred {"2744":1} OK) stab=42 stabOK=true
+s1: count=16464 (pred 16464 OK) orbits=1 (pred 1 OK) sizes={"16464":1} (pred {"16464":1} OK) stab=7 stabOK=true
+s0: count=41160 (pred 41160 OK) orbits=3 (pred 3 OK) sizes={"8232":1,"16464":2} (pred {"8232":1,"16464":2} OK) stab=14,7,7 stabOK=true
+d2: count=9604 (pred 9604 OK) orbits=1 (pred 1 OK) sizes={"9604":1} (pred {"9604":1} OK) stab=12 stabOK=true
+d1: count=115248 (pred 115248 OK) orbits=1 (pred 1 OK) sizes={"115248":1} (pred {"115248":1} OK) stab=1 stabOK=true
+d0: count=345744 (pred 345744 OK) orbits=3 (pred 3 OK) sizes={"115248":3} (pred {"115248":3} OK) stab=1,1,1 stabOK=true
+s0: classes=3 per-class orbits=[1,1,1] class-counts=[16464,16464,8232] bijection=OK
+d0: classes=3 per-class orbits=[1,1,1] class-counts=[115248,115248,115248] bijection=OK
+RESULT w59 e1 q=7: ALL PASS ms=593

@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "title": "K1443 independent verifier",
+  "deterministic": true
+ },
+ "checks": {
+  "V1-gf-sanity": {
+   "ok": true,
+   "detail": null
+  },
+  "V2-tangent-q2": {
+   "ok": true,
+   "count": 0,
+   "expect": 0,
+   "types": {
+    "4f": 0,
+    "INF+3f": 0,
+    "N+3f": 0,
+    "INF+N+2f": 0
+   },
+   "mindet": null
+  },
+  "V3-secant-q2": {
+   "ok": true,
+   "count": 0,
+   "expect": 0,
+   "types": {
+    "4f": 0,
+    "INF+3f": 0,
+    "N+3f": 0,
+    "INF+N+2f": 0
+   },
+   "mindet": null
+  },
+  "V2-tangent-q4": {
+   "ok": true,
+   "count": 1,
+   "expect": 1,
+   "types": {
+    "4f": 0,
+    "INF+3f": 1,
+    "N+3f": 0,
+    "INF+N+2f": 0
+   },
+   "mindet": 3
+  },
+  "V3-secant-q4": {
+   "ok": true,
+   "count": 1,
+   "expect": 1,
+   "types": {
+    "4f": 0,
+    "INF+3f": 0,
+    "N+3f": 0,
+    "INF+N+2f": 1
+   },
+   "mindet": 3
+  },
+  "V2-tangent-q8": {
+   "ok": true,
+   "count": 14,
+   "expect": 14,
+   "types": {
+    "4f": 7,
+    "INF+3f": 7,
+    "N+3f": 0,
+    "INF+N+2f": 0
+   },
+   "mindet": 3
+  },
+  "V3-secant-q8": {
+   "ok": true,
+   "count": 0,
+   "expect": 0,
+   "types": {
+    "4f": 0,
+    "INF+3f": 0,
+    "N+3f": 0,
+    "INF+N+2f": 0
+   },
+   "mindet": 5
+  },
+  "V2-tangent-q16": {
+   "ok": true,
+   "count": 140,
+   "expect": 140,
+   "types": {
+    "4f": 105,
+    "INF+3f": 35,
+    "N+3f": 0,
+    "INF+N+2f": 0
+   },
+   "mindet": 3
+  },
+  "V3-secant-q16": {
+   "ok": true,
+   "count": 5,
+   "expect": 5,
+   "types": {
+    "4f": 0,
+    "INF+3f": 0,
+    "N+3f": 4,
+    "INF+N+2f": 1
+   },
+   "mindet": 3
+  },
+  "V2-tangent-q32": {
+   "ok": true,
+   "count": 1240,
+   "expect": 1240,
+   "types": {
+    "4f": 1085,
+    "INF+3f": 155,
+    "N+3f": 0,
+    "INF+N+2f": 0
+   },
+   "mindet": 3
+  },
+  "V3-secant-q32": {
+   "ok": true,
+   "count": 0,
+   "expect": 0,
+   "types": {
+    "4f": 0,
+    "INF+3f": 0,
+    "N+3f": 0,
+    "INF+N+2f": 0
+   },
+   "mindet": 5
+  },
+  "V2-tangent-all": {
+   "ok": true,
+   "detail": null
+  },
+  "V3-secant-all": {
+   "ok": true,
+   "detail": null
+  },
+  "V4-zerosum-iff": {
+   "ok": true,
+   "detail": null
+  },
+  "V5-direction-formulas": {
+   "ok": true,
+   "detail": null
+  },
+  "V6-cosets-pg": {
+   "ok": true,
+   "detail": {
+    "nSets": 112
+   }
+  },
+  "V7-histogram-counts": {
+   "ok": true,
+   "detail": null
+  },
+  "V8-hparity": {
+   "ok": true,
+   "detail": null
+  },
+  "V9-hdir-unreachable": {
+   "ok": true,
+   "detail": null
+  },
+  "V10-witnesses-q16": {
+   "ok": true,
+   "secantSets": [
+    [
+     "INF",
+     "6",
+     "7",
+     "N"
+    ],
+    [
+     "4",
+     "8",
+     "14",
+     "N"
+    ],
+    [
+     "5",
+     "9",
+     "15",
+     "N"
+    ],
+    [
+     "3",
+     "11",
+     "12",
+     "N"
+    ],
+    [
+     "2",
+     "10",
+     "13",
+     "N"
+    ]
+   ],
+   "tangentCount": 140
+  },
+  "V11-mindet-bookkeeping": {
+   "ok": true,
+   "detail": {
+    "note": "secant h odd minDet=5 (finite observation q=8,32), max_u(4)=q-4"
+   }
+  }
+ },
+ "ok_all": true
+}

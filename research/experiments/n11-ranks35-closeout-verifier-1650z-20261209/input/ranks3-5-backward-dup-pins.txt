@@ -1,0 +1,33 @@
+# Backward-dup pins for closeout-queue ranks 3-5 (classes 9001 / 11426 / 11779)
+# Authored 2026-12-09 ~16:0xZ from repo data only (no mount access).
+# Sources: 1445Z census ledger-v2-report.txt (sha256 7e920e3a..., pending-groups
+#   sections) for row<->key<->partner grouping; 1445Z census raw-done-snapshot
+#   parts 1-5 (sha256-verified, see source-integrity-check.txt) for partner raws.
+# Planner row (1445Z class-planner.csv): each class = 59 rows, 0 measured rows,
+#   4 measured keys, 55 remaining keys. All 4 measured keys are BACKWARD dups:
+#   the partner row (lower row id, earlier lane) is ALREADY measured with a
+#   published raw; the obligation is on the upcoming lane to reproduce the
+#   partner's verdict NODE-EXACTLY (same convention that closes groups as
+#   "PASS node-exact (gate)" in closed-groups.csv, e.g. r560/r1264 both
+#   2314940 nodes at key 1188950370345291808:0).
+# Columns: class,row,ledger_group_key,partner_row,partner_lane,gate_expect,third_expect
+# gate_expect / third_expect are the partner's published raw values; the lane's
+#   fresh measurement of <row> must match verdict AND node count exactly.
+# SPECIAL: r7783's partner r1682 was measured at budget 30000000 (15410484
+#   nodes > 15M): the 11426 lane driver must allow escalation for r7783
+#   (a 15M-only attempt would go INDET); expected decisive gate is at 30M.
+9001,7666,1153484729438175232:544,1748,_n11-173rd-class6040-lane,1 5235335 15000000,1 6066105 15000000 pair-identical
+9001,7667,1152921779484753920:672,1709,_n11-172nd-class5535-lane,1 9724252 15000000,1 11514405 15000000 pair-identical
+9001,7673,1152921779484753952:544,1896,_n11-205th-class14338-lane,2 3262828 15000000,2 3772538 15000000 pair-identical
+9001,7693,6052838036624900096:131072,6407,_n11-179th-class8583-lane,2 4816207 15000000,2 5598757 15000000 pair-identical
+11426,7783,1155876991862374400:0,1682,_n11-172nd-class5535-lane,2 15410484 30000000,2 17725822 30000000 pair-identical
+11426,7785,1155314041908953088:128,1779,_n11-173rd-class6040-lane,2 5507293 15000000,2 6252973 15000000 pair-identical
+11426,7786,1155314316786860032:0,6389,_n11-179th-class8583-lane,2 4003276 15000000,2 4657487 15000000 pair-identical
+11426,7819,1224979236083728384:131074,1901,_n11-205th-class14338-lane,1 4103300 15000000,1 4729846 15000000 pair-identical
+11779,7901,1153484454560333824:544,1738,_n11-173rd-class6040-lane,2 6015947 15000000,2 7117839 15000000 pair-identical
+11779,7903,1152921504606912512:672,1697,_n11-172nd-class5535-lane,2 3089328 15000000,2 3550888 15000000 pair-identical
+11779,7906,1441152018197512192:131073,6416,_n11-179th-class8583-lane,2 4004771 15000000,2 4650316 15000000 pair-identical
+11779,7911,1152921504606912544:544,1899,_n11-205th-class14338-lane,2 2922363 15000000,2 3323757 15000000 pair-identical
+# Row counts: 9001 4/4, 11426 4/4, 11779 4/4 (matches planner measured_keys=4 each).
+# Verdict mix: WIN(1) x3 (r7666, r7667, r7819), LOSS(2) x9.
+# No verdict is consumed here; 11x11 empty board UNKNOWN.

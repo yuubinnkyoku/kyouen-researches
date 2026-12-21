@@ -1,0 +1,12 @@
+2026-12-16 03:22:07 PINHZ38_START pid=4065 bin=36542394eb3f7ab0 third=08ea958ff59c3234 deadline=0 (0315z, batch 38 cross-cap, claim 25501e7f)
+03:22:07 START r30418 key=1152921505160503296:32768 legal=78
+03:23:57 r30418 15M 4/4 node-exact result=1 nodes=13844050
+03:23:57 r30418 GATE_PARTNER_MATCH [78,0,15000000,1,13844050]
+03:25:37 r30418 third pair node-identical cap=30000000 result=1 nodes=16695205
+03:25:37 r30418 THIRD_PARTNER_MATCH (fields3-8,10- node-exact vs partner)
+03:25:37 START r49628 key=1152921505160503296:32768 legal=78
+03:27:34 r49628 15M 4/4 node-exact result=1 nodes=13844050
+03:27:34 r49628 GATE_PARTNER_MATCH [78,0,15000000,1,13844050]
+03:29:22 r49628 third pair node-identical cap=30000000 result=1 nodes=16695205
+03:29:22 r49628 THIRD_PARTNER_MATCH (fields3-8,10- node-exact vs partner)
+03:29:22 PINHZ38_DONE (2 rows)

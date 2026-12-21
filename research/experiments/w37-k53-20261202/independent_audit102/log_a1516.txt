@@ -1,0 +1,18 @@
+built {2: (15, 15), 3: (40, 40), 5: (156, 156), 7: (400, 400)}
+spreads 2 [5, 5]
+spreads 3 [10, 10]
+spreads 5 [26, 26]
+spreads 7 [50, 50]
+ghost done False
+sympy True
+extremal done
+random done
+rank done {'AA_eq_8I_plus_N': True, 'A_times_ones_is_8': True, 'eigen_multiplicities': {-8: 175, 6: 224, 56: 1}, 'spectrum_ok': True, 'rank_A_numeric': 225, 'rank_A_gf2': 225, 'dim_ker_gf2': 175, 'lstsq_m1': {'residual_norm': 3.714139914098972e-14, 'rank': 225}, 'lstsq_m2': {'residual_norm': 7.428279828197944e-14, 'rank': 225}, 'lstsq_m3': {'residual_norm': 9.500395806010509e-14, 'rank': 225}, 'lstsq_m4': {'residual_norm': 1.4856559656395888e-13, 'rank': 225}, 'one_over_8_is_solution': True, 'sv_zero_count': 175}
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_audit102\a1516.py", line 270, in <module>
+    tri = sum(1 for li in g7.lines
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-k53-20261202\independent_audit102\a1516.py", line 271, in <genexpr>
+    if sum(1 for p in g7.lines[li] if p in parts[i]) >= 3)
+                      ~~~~~~~~^^^^
+TypeError: list indices must be integers or slices, not tuple

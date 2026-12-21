@@ -1,0 +1,98 @@
+[0] input integrity: the 132nd-host mirror is git-blob-
+    sha1-exact at the repo root: 257 pins (the 201 pins
+    embedded in the 130th kit 1 script, the five published
+    files of each of the three window kit commits, the
+    nineteen published files of the measurement commit,
+    the two incident-verification pins, and the twenty
+    pins of the 130th kits 2/3 embedded closures: the
+    121st k2/k3 and 124th k3/k4 files, fetched fresh and
+    blob-verified on this host), 257/257 exact
+[1] window structure recount: 38 commits / 808 paths,
+    addsSum == stats.additions 38/38 exact (no absent-
+    additions commit), 1 raw-null entry (the empty-blob
+    incident file in bc03e550) matched exactly, 2
+    deletion-carrying commits (7b30ae4a: 24, 712228f1: 3)
+    recorded as an additions-only-recount boundary
+    observation, 5 multi-page commits (42/52/431/30/67
+    files), 3 kit commits each exactly own namespace 4 +
+    own log, the measurement commit exactly own namespace
+    18 + own log, 34 non-kit commits with zero n11 paths
+    and zero kit/measurement namespace touches
+[2] timestamp audit: 38 commits in chain order, 0
+    non-monotonic pairs, spanning 12:34:36Z (92db738d)
+    to 14:06:25Z (82cd61b6)
+[3] unchanged re-execution: the 130th kit 1 script re-runs
+    once from the repo root, rc=0, byte-identical to its
+    published output (~115 s per run on this profile,
+    dominated by the 126th-script cascade inside it;
+    single embedded re-run by design under the 300 s bash
+    cap; the x2 determinism evidence is this host's two
+    session runs, both byte-identical, recorded in the
+    audit log)
+[4] delegation recount: the 130th kits' fifteen published
+    files md5/line-verified; the 130th kit 1's 201 PINS
+    are a sha-exact subset of this kit's 257 pins, its
+    41/417 RECOL recounts (39/41 exact, 2 removal-only
+    absent-additions commits, 51 raw-nulls, pages ok),
+    its 41 DATES carry the (65c4c257, 2c07784a) non-
+    monotonic pair, 10 DELETIONS, 5 KITS, 2 MEAS, window
+    bounds (0836487e, a4303bed], PUB126 5 entries byte-
+    verified, A126/CARRIED/PROSE/K18_NODES re-derived,
+    audited prose present; kits 2 and 3: 31/33 PINS sha-
+    exact subsets, their 126th-kit MY_* self-claims re-
+    verified against the pinned 126th bytes, RECOL7/
+    RECOL8 recounted (11/84 with 1 raw-null; 6/255 with 3
+    raw-nulls), and both scripts re-run unchanged from the
+    repo root, rc=0, byte-identical to their published
+    outputs
+[5] measurement-commit publication integrity (published
+    bytes only, no df-pn re-run, no verdict consumed):
+    MANIFEST-sha256 17/17, results CSV 53 rows 598-650
+    complete with 42 LOSS + 11 WIN and the WIN rows
+    matched, queue coverage, passA/passB final-line node
+    identity, 15M INDET lines with 30M escalations on 8
+    rows, k18 calibration pairs at 3206199 nodes, results-
+    vs-passB agreement, the six reference/128th-kit files
+    byte-equal to the 128th kit's pinned publication, the
+    wallS-excluded field-diff re-derivation (0 diffs, line
+    counts 61/53/8/2), queue and results byte-identity
+    (b880a261.../0e45559b...), the PROVENANCE sha list
+    matched against the 128th MANIFEST, crosscheck-vs-
+    128th.txt re-derived byte-exactly, addsSum == 896,
+    and measurement paths disjoint from the 201-pin
+    mirror
+[6] empty-blob incident verification: the canonical empty-
+    blob sha computed here (e69de29...) equals the bc03e550
+    dir-listing sha recorded for census_m8_s16.part02 (size
+    0); the f0325980 repair re-pushed the file (modified,
+    +2122); the repaired part02 is pinned and byte-verified
+    (247144 bytes / 2122 lines); the byte-sum identity
+    1299886 + 1299942 + 247144 == 2846972 and the line-sum
+    identity 11193 + 11151 + 2122 == 24466 both hold
+    against the pinned checksums.txt row for
+    census_m8_s16.jsonl (md5 b737dc42...); part00/part01
+    blob shas and sizes are recorded dir-listing facts (the
+    files exceed the connector fetch limit, not pinned,
+    disclosed); the concat-md5 claim in both commit messages
+    equals the checksums.txt row md5; and the prose-vs-data
+    observation is recorded honestly: the repair message's
+    '247144 bytes' is exact, but its '4466 lines' matches
+    neither the 2122 part02 lines nor the 24466 concat lines,
+    and the split commit's 'lines 10001-' range start implies
+    a 10000-line part00 while the actual part00 carries 11193
+    lines -- the data is fully consistent, the commit-
+    message line-count prose is inaccurate
+[7] controls: tamper pin / tamper RECOL / swap timestamps /
+    tamper output byte / tamper manifest sha / tamper
+    results verdict / tamper incident constant all fire;
+    restores are no-ops
+FAILURES: 0
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+session-chain integrity, published arithmetic, measurement-
+publication integrity and the empty-blob incident record
+only; no measurement was made here.

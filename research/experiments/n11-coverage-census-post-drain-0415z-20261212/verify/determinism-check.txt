@@ -1,0 +1,19 @@
+Determinism check (0415Z post-drain census edition)
+
+Parser runs: run_parsers_0415z.sh executed twice (run1, run2).
+All 7 output/ files byte-identical between runs (cmp):
+  class-planner.csv, closed-groups.csv, closeout-queue.csv,
+  key-secured-gain.txt, ledger-run.log, ledger-v2-report.txt,
+  planner-run.log  -> 7/7 IDENTICAL
+
+drain_check.py executed twice on output/class-planner.csv with
+verify/drain/queue-drain-expectations.corrected.csv:
+  run1 == run2 byte-identical (verify/drain-check-run.txt)
+  TOTAL OK=23 BAD=0 PARTIAL=0, exit 0
+
+snapshot-integrity.py: dirs verified 62, bad=0
+  (every snapshot section byte-matches the live lane dir; both drain
+  lane sections included: 11426 118 files OK, 11779 118 files OK)
+
+stage4-column-check.txt: OK=8 BAD=0 (global columns) +
+drain_check D5 new-rows/new-keys OK -> 12/12 convention columns

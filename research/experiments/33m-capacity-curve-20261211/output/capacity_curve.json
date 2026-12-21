@@ -1,0 +1,35 @@
+{
+  "game": "q=4 curve game on B(3,3,m) = {0,1,2}^2 x {0..m-1}: 4 concyclic or collinear points forbidden",
+  "capacity_def": "max size of a safe set S (no forbidden quad fully contained in S)",
+  "date": "2026-12-11",
+  "pair_sum_budget_lemma": {
+    "claim": "For any safe S in B(a,b,m), the map (column, unordered stone pair) -> height sum is injective with values in [1, 2m-3]. Hence sum_i C(k_i,2) <= 2m-3.",
+    "proof": "paper. Same-column collision: two distinct pairs with equal sums need 4 distinct stones in one column = 4 collinear (vertical). Cross-column: pairs in columns c1 != c2 with z1+z2 = z3+z4 give 4 points on two parallel vertical lines (coplanar), with |AC|^2 = d^2+(z3-z1)^2 = d^2+(z4-z2)^2 = |BD|^2 (isosceles trapezoid), hence concyclic."
+  },
+  "capacity_curve": {
+    "1": {"capacity": 5, "upper_bound_source": "enumeration", "lower_bound_source": "witness w1_5"},
+    "2": {"capacity": 8, "upper_bound_source": "enumeration N=9,10 UNSAT", "lower_bound_source": "witness w2_8"},
+    "3": {"capacity": 10, "upper_bound_source": "enumeration N=11,12 UNSAT", "lower_bound_source": "witness w3_10"},
+    "4": {"capacity": 13, "upper_bound_source": "enumeration N=14 UNSAT (cross-checked capsearch v1)", "lower_bound_source": "witness w4_13 (matches K1922 published 13)"},
+    "5": {"capacity": 15, "upper_bound_source": "enumeration N=16 UNSAT (cross-checked capsearch v1)", "lower_bound_source": "witness w5_15"},
+    "6": {"capacity": 16, "upper_bound_source": "enumeration N=17,18 UNSAT (N=18 cross-checked v1; N=17 rerun with rational-predicate quads)", "lower_bound_source": "witness w6_16"},
+    "7": {"capacity": 18, "upper_bound_source": "enumeration N=19,20 UNSAT (N=20 cross-checked v1; N=19 rerun with rational-predicate quads)", "lower_bound_source": "witness w7_18"},
+    "8": {"capacity": 20, "upper_bound_source": "pair-sum budget (minPairs(21)=15 > 13)", "lower_bound_source": "witness w8_20 (budget-tight: 13 pairs = 2m-3)"},
+    "9": {"capacity": 21, "upper_bound_source": "pair-sum budget (minPairs(22)=17 > 15)", "lower_bound_source": "witness w9_21 (budget-tight)"},
+    "10": {"capacity": 22, "upper_bound_source": "pair-sum budget (minPairs(23)=19 > 17)", "lower_bound_source": "witness w10_22 (budget-tight)"},
+    "11": {"capacity": 23, "upper_bound_source": "pair-sum budget (minPairs(24)=21 > 19)", "lower_bound_source": "witness w11_23 (budget-tight)"},
+    "12": {"capacity": 24, "upper_bound_source": "pair-sum budget (minPairs(25)=23 > 21)", "lower_bound_source": "witness w12_24 (budget-tight)"},
+    "13": {"capacity": 25, "upper_bound_source": "pair-sum budget (minPairs(26)=25 > 23)", "lower_bound_source": "witness w13_25 (budget-tight)"},
+    "14": {"capacity": 26, "upper_bound_source": "pair-sum budget (minPairs(27)=27 > 25)", "lower_bound_source": "witness w14_26 (budget-tight)"},
+    "15": {"capacity": 27, "upper_bound_source": "profile max 9x3 (and budget: 27 pairs needs 2m-3>=27)", "lower_bound_source": "witness w15_27 (budget-tight, column-full)"},
+    "16": {"capacity": 27, "upper_bound_source": "profile max", "lower_bound_source": "witness w16_27"},
+    "17": {"capacity": 27, "upper_bound_source": "profile max", "lower_bound_source": "witness w17_27"},
+    "18": {"capacity": 27, "upper_bound_source": "profile max", "lower_bound_source": "witness w18_27"},
+    "19": {"capacity": 27, "upper_bound_source": "profile max", "lower_bound_source": "witness w19_27"}
+  },
+  "closed_form": "capacity(3,3,m) = min(27, m+12) for all m >= 8; exceptions m=1..7: 5,8,10,13,15,16,18. Stabilization m*(3,3) = 15 = ceil((3*9+3)/2), the pair-sum budget saturation threshold.",
+  "stabilization": {"m_star": 15, "for_m_ge_15": 27, "strengthens_K1942_from_m20_to_m15": true},
+  "budget_tightness": "For every m in 8..15 the optimal witness uses exactly 2m-3 pair sums (budget-tight). For m=1..7 the budget bound (9,10,11,14,16,18,19) is not tight; gaps closed by enumeration.",
+  "witness_verification": "all 19 witnesses: complete C(N,4) quad check, two independent geometric predicates (Ptolemy equality on squared distances, BigInt; rational circumcenter + coplanarity), 0 violations each",
+  "epistemic_notes": "UNSAT levels m=4..7 verified by complete profile enumeration with capsearch2 (calibrated against capsearch v1 and bb_points on m=1..5, against K1922 published (3,3,4)=13, and v1 cross-checks on m=6 N=18 / m=7 N=20 / m=4 N=14 / m=5 N=16). 11x11 empty-board status untouched; verdicts not consumed."
+}

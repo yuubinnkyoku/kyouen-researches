@@ -1,0 +1,42 @@
+{
+ "all_pass": true,
+ "c_external": 1,
+ "checks": [
+  {
+   "detail": "total=0 C(|C|,4)=0 bad_u_held=0",
+   "id": "C1-tangent",
+   "pass": true
+  },
+  {
+   "detail": "total=0 C(|C|,4)=0 bad_u_held=0",
+   "id": "C1-secant",
+   "pass": true
+  },
+  {
+   "detail": "total=1 C(|C|,4)=1 bad_u_held=0",
+   "id": "C1-external",
+   "pass": true
+  },
+  {
+   "detail": "N4=0 N3=1 formula=1 (N5/N6 data: {})",
+   "id": "C5-external",
+   "pass": true
+  }
+ ],
+ "external": {
+  "hist": {
+   "3": 1
+  },
+  "n_C": 4
+ },
+ "h": 1,
+ "q": 2,
+ "secant": {
+  "hist": {},
+  "n_C": 2
+ },
+ "tangent": {
+  "hist": {},
+  "n_C": 2
+ }
+}

@@ -1,0 +1,10 @@
+Nk closed form q=37: k=0..37 -> 1,1,1,7,55,332,1772,7756,29072,93496,261760,642124,1391302,2675074,4585784,7031108,9667764,11942190,13269146,13269146,11942190,9667764,7031108,4585784,2675074,1391302,642124,261760,93496,29072,7756,1772,332,55,7,1,1,1
+complement symmetry N_k = N_{q-k}: OK
+AGL q=37 k=2: orbits=1 closedForm=1 agree=true total=666 stabOK=true
+AGL q=37 k=3: orbits=7 closedForm=7 agree=true total=7770 stabOK=true
+AGL q=37 k=4: orbits=55 closedForm=55 agree=true total=66045 stabOK=true
+AGL q=37 k=5: orbits=332 closedForm=332 agree=true total=435897 stabOK=true
+AGL q=37 k=6: orbits=1772 closedForm=1772 agree=true total=2324784 stabOK=true
+AGL q=37 k=7: SKIP (C=10295472 too large)
+AGL q=37 k=8: SKIP (C=38608020 too large)
+AGL VERDICT q=37 kmax=8: ALL PASS

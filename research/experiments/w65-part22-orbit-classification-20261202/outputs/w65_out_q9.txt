@@ -1,0 +1,13 @@
+q=9 NH=91 image order=58320 reduced gens=6
+part22 sets=58320 (C(10,2)*C(9,2)^2=58320)
+orbits=4 (elapsed 0.2s)
+sum sizes=58320 match=true
+stabs: 4 (uniform)
+stab matches parity rule (odd 4 / even 8): true
+within-(pair,orbit) class unique: true
+direction-pair correction f(pair) consistent across orbits: true
+f(pair) == canon(D(dA,dB)) for ALL pairs: true
+invariant class(dhA*dhB/D) pure on all sets: true ; injective on orbits: true
+orbits=4 expected 4 match=true
+invariant values: 1,3,4,5
+DONE q=9

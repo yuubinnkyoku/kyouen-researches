@@ -1,0 +1,22 @@
+{
+  "board": "../design-kyouen-witt-20261125/output/board_w24.txt", "seed": 2483617551,
+  "caps_per_k": {"9": 1295360, "10": 1870176, "11": 2071104, "12": 1393616, "13": 30912},
+  "total_positions": 6661168,
+  "incident_edges": {"9_10": 18701760, "10_11": 22782144, "11_12": 16723392, "12_13": 401856,
+    "expected_9_10": 18701760, "expected_10_11": 22782144, "expected_11_12": 16723392, "expected_12_13": 401856},
+  "classes": [
+    {"class": "D9", "k": 9, "n": 566720, "g_hist": {"2": 566720}, "child_count_hist": {"15": 566720}, "child_class_edges": {"D10": 1700160, "N10": 6800640}, "child_g_edges": {"0": 6800640, "1": 1700160}, "profiles": [{"cc": {"D10": 3, "N10": 12}, "cg": {"0": 12, "1": 3}, "nchild": 15, "count": 566720, "mex": 2, "example": "959"}], "st_profiles": [{"s12": 180, "t13": 21, "count": 566720}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "N9", "k": 9, "n": 728640, "g_hist": {"1": 728640}, "child_count_hist": {"14": 728640}, "child_class_edges": {"N10": 10200960}, "child_g_edges": {"0": 10200960}, "profiles": [{"cc": {"N10": 14}, "cg": {"0": 14}, "nchild": 14, "count": 728640, "mex": 1, "example": "511"}], "st_profiles": [{"s12": 168, "t13": 14, "count": 728640}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "D10", "k": 10, "n": 170016, "g_hist": {"1": 170016}, "child_count_hist": {"14": 170016}, "child_class_edges": {"D11": 340032, "N11": 2040192}, "child_g_edges": {"0": 340032, "2": 2040192}, "profiles": [{"cc": {"D11": 2, "N11": 12}, "cg": {"0": 2, "2": 12}, "nchild": 14, "count": 170016, "mex": 1, "example": "2039"}], "st_profiles": [{"s12": 36, "t13": 12, "count": 170016}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "N10", "k": 10, "n": 1700160, "g_hist": {"0": 1700160}, "child_count_hist": {"12": 1700160}, "child_class_edges": {"N11": 20401920}, "child_g_edges": {"2": 20401920}, "profiles": [{"cc": {"N11": 12}, "cg": {"2": 12}, "nchild": 12, "count": 1700160, "mex": 0, "example": "1023"}], "st_profiles": [{"s12": 36, "t13": 4, "count": 1700160}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "D11", "k": 11, "n": 30912, "g_hist": {"0": 30912}, "child_count_hist": {"13": 30912}, "child_class_edges": {"DOD12": 30912, "NM12": 370944}, "child_g_edges": {"1": 401856}, "profiles": [{"cc": {"DOD12": 1, "NM12": 12}, "cg": {"1": 13}, "nchild": 13, "count": 30912, "mex": 0, "example": "7675"}], "st_profiles": [{"s12": 0, "t13": 12, "count": 30912}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "N11", "k": 11, "n": 2040192, "g_hist": {"2": 2040192}, "child_count_hist": {"8": 2040192}, "child_class_edges": {"NM12": 4080384, "MAX12": 12241152}, "child_g_edges": {"0": 12241152, "1": 4080384}, "profiles": [{"cc": {"NM12": 2, "MAX12": 6}, "cg": {"0": 6, "1": 2}, "nchild": 8, "count": 2040192, "mex": 2, "example": "2047"}], "st_profiles": [{"s12": 6, "t13": 1, "count": 2040192}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "DOD12", "k": 12, "n": 2576, "g_hist": {"1": 2576}, "child_count_hist": {"12": 2576}, "child_class_edges": {"MAX13": 30912}, "child_g_edges": {"0": 30912}, "profiles": [{"cc": {"MAX13": 12}, "cg": {"0": 12}, "nchild": 12, "count": 2576, "mex": 1, "example": "24059"}], "st_profiles": [{"s12": 0, "t13": 12, "count": 2576}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "NM12", "k": 12, "n": 370944, "g_hist": {"1": 370944}, "child_count_hist": {"1": 370944}, "child_class_edges": {"MAX13": 370944}, "child_g_edges": {"0": 370944}, "profiles": [{"cc": {"MAX13": 1}, "cg": {"0": 1}, "nchild": 1, "count": 370944, "mex": 1, "example": "7679"}], "st_profiles": [{"s12": 0, "t13": 1, "count": 370944}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "MAX12", "k": 12, "n": 1020096, "g_hist": {"0": 1020096}, "child_count_hist": {"0": 1020096}, "child_class_edges": {}, "child_g_edges": {}, "profiles": [{"cc": {}, "cg": {}, "nchild": 0, "count": 1020096, "mex": 0, "example": "4095"}], "st_profiles": [{"s12": 1, "t13": 0, "count": 1020096}], "mex_mismatch": 0, "gmismatch": 0},
+    {"class": "MAX13", "k": 13, "n": 30912, "g_hist": {"0": 30912}, "child_count_hist": {"0": 30912}, "child_class_edges": {}, "child_g_edges": {}, "profiles": [], "st_profiles": [], "mex_mismatch": 0, "gmismatch": 0}
+  ],
+  "recursion_crosscheck": {"samples": 1000, "mismatches": 0},
+  "terminal_checks": {"max12_direct": "PASS", "max13_direct": "PASS", "size14_caps": 0},
+  "dodecad_subset_uniqueness": "PASS (multiplicity 1 for k=9,10,11)"
+}

@@ -1,0 +1,11 @@
+PASS V1 manifest-sha256 18/18
+PASS V2 gate 4/4 node-exact (fields 4-8) result=1 @33,667,673 @100M  wallS=['68', '65', '67', '64']
+PASS V3 third A/B node-identical (1-8,10-) result=1 @40,052,920 clean  A wallS=110.59 B wallS=111.10
+PASS V4 k18cal exact (gate x2 + third prefix)
+PASS V5 worklist facts  key=1152921504606912512:34359742468 legal=99 class=11641
+PASS V6 two-implementation agreement  gate result=1 third result=1
+PASS V7 lane-local mirror + pre-battery lane INDET@30M markers  lane r1816.done=0 30000000 30000000 indef third.done=0 30000001 30000000 indef
+PASS V8 log consistency
+PASS V9 results.md claims reproduce
+
+ALL PASS

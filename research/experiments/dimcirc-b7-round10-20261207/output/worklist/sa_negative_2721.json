@@ -1,0 +1,59 @@
+{
+ "round": "round34 (2,7,21) T=40 SA negative summary (heuristic, NOT a nonexistence proof)",
+ "box": [
+  2,
+  7,
+  21
+ ],
+ "target": 40,
+ "cap": 40,
+ "tool": "anneal_2bm_any2.js (published, git blob sha1 42fb10733c4018076432533a7aede8bfe23184e0)",
+ "catalog": "cat_2_7_21.json generated locally (294 points, 418,813 quads; box_catalog.js calibrated on (2,7,10)=140/56,225 and (2,7,19)=266/316,278 published values)",
+ "runs": [
+  {
+   "seed": 12345,
+   "iters": 2000000,
+   "found": false,
+   "best": 3
+  },
+  {
+   "seed": 777,
+   "iters": 2000000,
+   "found": false,
+   "best": 5
+  },
+  {
+   "seed": 31337,
+   "iters": 2000000,
+   "found": false,
+   "best": 2
+  },
+  {
+   "seed": 121212,
+   "iters": 2000000,
+   "found": false,
+   "best": 5
+  },
+  {
+   "seed": 777,
+   "iters": 4000000,
+   "found": false,
+   "best": 3
+  },
+  {
+   "seed": 424242,
+   "iters": 2000000,
+   "found": false,
+   "best": 4
+  }
+ ],
+ "total_iters": 12000000,
+ "note": "no flush file produced by any run (flush files materialize only for safe states); all runs ended without FOUND. Heuristic only; per the (2,7,16)/(2,8,12) 2M->4M reversal lesson K_circ(2,7,21)=39 is a conjecture-level prediction, not claimed.",
+ "necessary_profiles_T40": {
+  "note": "row-size patterns with 3n3+2n2+n1=40 over R=14 rows, Sum2 budget U=2m-3=39: only (13,0,1) (Sum2 39/39 saturated) and (12,2,0) (Sum2 38). Both extremely tight; 13 of 14 rows triple-filled in the first. Matches the k=0 count of 2 feasible profiles (K1877/K1884)."
+ },
+ "necessary_profiles_T39": {
+  "note": "for the attained T=39: (11,3,0,0) Sum2 36, (12,1,1,0) Sum2 37, (13,0,0,0) Sum2 39. The found witness realizes (11,3,0,0)."
+ },
+ "w39_maximality": "the 39-point witness is maximal in B(2,7,21): scan_addable.js complete k=1 scan, addable=0 (scan_addable_2721_39cap.json, pool=1 maximal=1)"
+}

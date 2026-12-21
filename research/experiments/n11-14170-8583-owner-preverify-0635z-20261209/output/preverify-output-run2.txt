@@ -1,0 +1,74 @@
+PASS 14170-V0-pins 4/4 fleet pins
+PASS 14170-V3-k18cal gate 2-pass node-exact @2,794,769
+PASS 14170-V3b-k18cal-third third LOSS(2) @3,206,199
+PASS 14170-V1-queue-vs-worklist 58 rows all present in pinned worklist
+PASS 14170-V2-dup-intra 58 distinct keys / 58 rows
+PASS 14170-r5912 gate 2 @12971087 cap=15000000 third 2 @15094437 cap=30000000 two-impl
+PASS 14170-r5913 gate 1 @16541298 cap=30000000 third 1 @19700672 cap=30000000 two-impl
+PASS 14170-r5914 gate 1 @10456466 cap=15000000 third 1 @12511529 cap=15000000 two-impl
+PASS 14170-r5915 gate 2 @9034221 cap=15000000 third 2 @10734721 cap=15000000 two-impl
+PASS 14170-r5916 gate 1 @10832556 cap=15000000 third 1 @12887031 cap=15000000 two-impl
+PASS 14170-r5917 gate 2 @4407867 cap=15000000 third 2 @5099079 cap=15000000 two-impl
+PASS 14170-r5918 gate 2 @11569513 cap=15000000 third 2 @13443178 cap=15000000 two-impl
+PASS 14170-r5919 gate-decided 1 @24981947 cap=30000000 + third-INDET @30M (pending pattern; r5919/r5931 externally resolved by third-60M batteries)
+PASS 14170-r5920 gate 2 @15310144 cap=30000000 third 2 @18350368 cap=30000000 two-impl
+PASS 14170-r5921 gate 2 @4455478 cap=15000000 third 2 @5197633 cap=15000000 two-impl
+PASS 14170-r5922 gate 2 @19812874 cap=30000000 third 2 @23806516 cap=30000000 two-impl
+PASS 14170-r5923 gate 2 @10845146 cap=15000000 third 2 @12831060 cap=15000000 two-impl
+PASS 14170-r5924 gate 2 @7250121 cap=15000000 third 2 @8555694 cap=15000000 two-impl
+PASS 14170-r5925 gate 2 @9101877 cap=15000000 third 2 @10782282 cap=15000000 two-impl
+PASS 14170-r5926 gate 2 @10869120 cap=15000000 third 2 @12788575 cap=15000000 two-impl
+PASS 14170-r5927 gate 2 @21707391 cap=30000000 third 2 @25468160 cap=30000000 two-impl
+PASS 14170-r5928 gate 2 @7185170 cap=15000000 third 2 @8576277 cap=15000000 two-impl
+PASS 14170-r5929 gate 1 @6295954 cap=15000000 third 1 @7348597 cap=15000000 two-impl
+PASS 14170-r5930 gate 1 @6998754 cap=15000000 third 1 @8106858 cap=15000000 two-impl
+PASS 14170-r5931 gate-decided 1 @26656768 cap=30000000 + third-INDET @30M (pending pattern; r5919/r5931 externally resolved by third-60M batteries)
+PASS 14170-r5932 gate 2 @6541691 cap=15000000 third 2 @7743506 cap=15000000 two-impl
+PASS 14170-r5933 gate 2 @8594476 cap=15000000 third 2 @10098761 cap=15000000 two-impl
+PASS 14170-r5934 gate 2 @14763175 cap=15000000 third 2 @17599462 cap=30000000 two-impl
+PASS 14170-r5935 gate 2 @11696697 cap=15000000 third 2 @13873530 cap=15000000 two-impl
+PASS 14170-r5936 gate 2 @13920912 cap=15000000 third 2 @16513041 cap=30000000 two-impl
+PASS 14170-r5937 gate 2 @17510837 cap=30000000 third 2 @21315886 cap=30000000 two-impl
+PASS 14170-r5938 gate 2 @12419914 cap=15000000 third 2 @14838282 cap=15000000 two-impl
+PASS 14170-r5939 gate 1 @15244617 cap=30000000 third 1 @18192643 cap=30000000 two-impl
+PASS 14170-r5940 gate 2 @8228243 cap=15000000 third 2 @9579531 cap=15000000 two-impl
+PASS 14170-r5941 gate 2 @17043687 cap=30000000 third 2 @20085809 cap=30000000 two-impl
+PASS 14170-r5942 gate 2 @11286905 cap=15000000 third 2 @13362828 cap=15000000 two-impl
+PASS 14170-r5943 gate 2 @7388999 cap=15000000 third 2 @8723864 cap=15000000 two-impl
+PASS 14170-r5944 gate 2 @11445004 cap=15000000 third 2 @13793013 cap=15000000 two-impl
+14170: closed rows total=33 PASS=33 FAIL=0 verdicts W=6 L=25 full-INDET=0 gate-decided-third-INDET=2 in-flight=r5945(gate=in-flight,third=in-flight)
+PASS 8583-V0-pins 4/4 fleet pins
+PASS 8583-V3-k18cal gate 2-pass node-exact @2,794,769
+PASS 8583-V3b-k18cal-third third LOSS(2) @3,206,199
+PASS 8583-V1-queue-vs-worklist 58 rows all present in pinned worklist
+PASS 8583-V2-dup-intra 58 distinct keys / 58 rows
+PASS 8583-r6376 gate 2 @3057750 cap=15000000 third 2 @3477384 cap=15000000 two-impl
+PASS 8583-r6377 gate 2 @7230046 cap=15000000 third 2 @8415657 cap=15000000 two-impl
+PASS 8583-r6378 gate 1 @6836726 cap=15000000 third 1 @7997195 cap=15000000 two-impl
+PASS 8583-r6379 gate 2 @3543918 cap=15000000 third 2 @4037547 cap=15000000 two-impl
+PASS 8583-r6380 gate 2 @5282624 cap=15000000 third 2 @6163945 cap=15000000 two-impl
+PASS 8583-r6381 gate 2 @5290050 cap=15000000 third 2 @6221619 cap=15000000 two-impl
+PASS 8583-r6382 gate 2 @3903591 cap=15000000 third 2 @4510502 cap=15000000 two-impl
+PASS 8583-r6383 gate 2 @3550448 cap=15000000 third 2 @4016506 cap=15000000 two-impl
+PASS 8583-r6384 gate 2 @3588545 cap=15000000 third 2 @4150018 cap=15000000 two-impl
+PASS 8583-r6385 gate 2 @5646928 cap=15000000 third 2 @6601867 cap=15000000 two-impl
+PASS 8583-r6386 gate 2 @5743078 cap=15000000 third 2 @6743528 cap=15000000 two-impl
+PASS 8583-r6387 gate 2 @5661939 cap=15000000 third 2 @6700062 cap=15000000 two-impl
+PASS 8583-r6388 gate 2 @3609429 cap=15000000 third 2 @4157872 cap=15000000 two-impl
+PASS 8583-r6389 gate 2 @4003276 cap=15000000 third 2 @4657487 cap=15000000 two-impl
+PASS 8583-r6390 gate 2 @3560411 cap=15000000 third 2 @4103074 cap=15000000 two-impl
+PASS 8583-r6391 gate 2 @3471433 cap=15000000 third 2 @3985866 cap=15000000 two-impl
+PASS 8583-r6392 gate 2 @4609706 cap=15000000 third 2 @5351914 cap=15000000 two-impl
+PASS 8583-r6393 gate 2 @4339358 cap=15000000 third 2 @4994440 cap=15000000 two-impl
+PASS 8583-r6394 gate 2 @7659897 cap=15000000 third 2 @8920139 cap=15000000 two-impl
+PASS 8583-r6395 gate 2 @3241391 cap=15000000 third 2 @3712455 cap=15000000 two-impl
+PASS 8583-r6396 gate 2 @5504952 cap=15000000 third 2 @6453487 cap=15000000 two-impl
+PASS 8583-r6397 gate 2 @5506843 cap=15000000 third 2 @6443868 cap=15000000 two-impl
+PASS 8583-r6398 gate 2 @6463144 cap=15000000 third 2 @7476001 cap=15000000 two-impl
+PASS 8583-r6399 gate 2 @13657157 cap=15000000 third 2 @16042178 cap=30000000 two-impl
+PASS 8583-r6400 gate 2 @2483692 cap=15000000 third 2 @2812117 cap=15000000 two-impl
+PASS 8583-r6401 gate 2 @2800511 cap=15000000 third 2 @3192272 cap=15000000 two-impl
+PASS 8583-r6402 gate 2 @7091396 cap=15000000 third 2 @8254363 cap=15000000 two-impl
+PASS 8583-r6403 gate 1 @12057128 cap=15000000 third 1 @14009283 cap=15000000 two-impl
+8583: closed rows total=28 PASS=28 FAIL=0 verdicts W=2 L=26 full-INDET=0 gate-decided-third-INDET=0 in-flight=r6404(gate=in-flight,third=in-flight)
+SUMMARY ok=71 bad=0 lanes_bad=0

@@ -1,0 +1,11 @@
+PASS	86 representatives read	86
+PASS	every rep is of the form (0, a, b)  [point 0 first]	True
+PASS	every rep contains point 0	True
+PASS	the 86 reps are pairwise distinct triples	-
+PASS	each rep has 0 < a < b	-
+FAIL	second entry a takes 11 values (1,8,10,11,12,57,64,71,92,...)	[(1, 40), (8, 5), (10, 5), (11, 2), (12, 2), (57, 13), (64, 13), (71, 5), (92, 1)]
+PASS	|covE| in {19,20,21} with multiplicities 5/20/61	{19: 5, 20: 20, 21: 61}
+FAIL	collinear triples among the reps: 5 (=> |covE| = 21 - 2 = 19)	6
+PASS	w37k53.c: witness = T u E (adds all 3 extra points)	-
+FAIL	w37k53.c: E's points are *removed* from their spread-class domain (no unit clause)	-
+PASS	=> x_0 = 1 is implied because 0 in E and E subset C, NOT by a unit clause	see README/report note

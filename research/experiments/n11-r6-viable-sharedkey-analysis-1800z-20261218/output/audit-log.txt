@@ -1,0 +1,13 @@
+PASS A0_input_pins 12/12 pinned inputs sha-verified
+PASS A1_graph_counts counts={"exact_s5_cache_rows": 5851, "roots": 20, "s4_classes_loss": 32, "s4_classes_total": 34949, "s4_classes_unknown": 34527, "s4_classes_win_excluded": 390, "s5_cost_universe": 962525}
+PASS A2_merged_cache rows=5857 in_universe=13 conflicts=0 quarantined=0 canonical_safe=all (the 20261121 chain cache is mostly outside the s5 cost universe; its in-universe rows are a subset of the head, see A6/A7)
+PASS A3_update8_receipts receipts=23 in_universe=23 out_of_universe=0 conflicts_vs_cache=0 (cache 13 + receipts 23 = 36 == published baseline known_universe_indices)
+PASS A4_ledger rows=3224 decisive_rows=3224 unique_in_universe=3015 conflicts=0 == published ledger decisive_keys=3015
+PASS A5_residual5 rows=5 conflicts=0
+PASS A6_head rows=6928 win=234 loss=6694 in_universe=1084 in_universe_conflicts=0 quarantined=0 canonical_safe=all (in_universe 1,084 == the 1600z kit's A13; known stack = head 1,084 + receipts 23 + ledger 3,015 = 4,122 == published ifadopted_r6 known_universe_indices)
+PASS A7_r6_headline_reproduction recomputed free=46 excluded_now=1528 unknown=32985 excluded=390 == published ifadopted_r6 headline
+PASS A8_viable_unknown_counts 619/619 per-class unknown counts field-exact vs published r6 viable CSV (mismatches=0)
+PASS A9_8816_triple_mechanism published r6w newly-excluded=[8816, 8820, 9030]; s5_index 313364 unknown-side blast radius=[8816, 8820, 9030] (exactly the triple)
+PASS A10_incidence_arithmetic sum_own=51022 sum_incidence=51022 distinct_keys_on_viable_boundaries=47565
+PASS X1_queue_head_disjoint ranks 1-7 share zero keys with higher ranks; top-6 union == sum == 307 (first shared key: rank 8 class 6547 with rank 7 class 3392)
+PASS X2_cumulative_closure cumulative marginal over 619 ranks = 47565 == distinct viable-boundary keys

@@ -1,0 +1,42 @@
+OK  S0.snapshot_parts=5 (expect 5)
+OK  S0.ledger_rows=1259 (expect 1259)
+== P1 backward-dup partner values vs the 1445Z snapshot (24 checks)
+OK  P1 r7666 partner r1748: gate 1 5235335 15000000 + third 1 6066105 15000000 == pin
+OK  P1 r7667 partner r1709: gate 1 9724252 15000000 + third 1 11514405 15000000 == pin
+OK  P1 r7673 partner r1896: gate 2 3262828 15000000 + third 2 3772538 15000000 == pin
+OK  P1 r7693 partner r6407: gate 2 4816207 15000000 + third 2 5598757 15000000 == pin
+OK  P1 r7783 partner r1682: gate 2 15410484 30000000 + third 2 17725822 30000000 == pin
+OK  P1 r7785 partner r1779: gate 2 5507293 15000000 + third 2 6252973 15000000 == pin
+OK  P1 r7786 partner r6389: gate 2 4003276 15000000 + third 2 4657487 15000000 == pin
+OK  P1 r7819 partner r1901: gate 1 4103300 15000000 + third 1 4729846 15000000 == pin
+OK  P1 r7901 partner r1738: gate 2 6015947 15000000 + third 2 7117839 15000000 == pin
+OK  P1 r7903 partner r1697: gate 2 3089328 15000000 + third 2 3550888 15000000 == pin
+OK  P1 r7906 partner r6416: gate 2 4004771 15000000 + third 2 4650316 15000000 == pin
+OK  P1 r7911 partner r1899: gate 2 2922363 15000000 + third 2 3323757 15000000 == pin
+== P2 ledger absence inside the four drained class ranges
+OK  P2 class 1016 rows r2166-r2220 in ledger: 0 (expect 0)
+OK  P2 class 9001 rows r7663-r7721 in ledger: 0 (expect 0)
+OK  P2 class 11426 rows r7781-r7839 in ledger: 0 (expect 0)
+OK  P2 class 11779 rows r7899-r7957 in ledger: 0 (expect 0)
+== P3 cross-pair rows and r2182 absent from the snapshot
+OK  P3 r7679 snapshot-absent (gate and third)
+OK  P3 r7721 snapshot-absent (gate and third)
+OK  P3 r7822 snapshot-absent (gate and third)
+OK  P3 r7788 snapshot-absent (gate and third)
+OK  P3 r7904 snapshot-absent (gate and third)
+OK  P3 r7931 snapshot-absent (gate and third)
+OK  P3 r2182 snapshot-absent (gate and third)
+== P4 ranks 3-5 classes entirely unmeasured in the snapshot
+OK  P4 class 9001 snapshot gate rows: 0 (expect 0)
+OK  P4 class 11426 snapshot gate rows: 0 (expect 0)
+OK  P4 class 11779 snapshot gate rows: 0 (expect 0)
+== P5 marker-form census
+OK  P5a third partition exhaustive (1972+56=2028)
+OK  P5b all 56 INDET third markers byte-identical to "0 30000001 30000000 indef" (canonical form)
+OK  P5c INDET third markers = 56 (expect 56)
+== P6 escalated-row space-marker reference (r2182 gate pin form)
+OK  P6 r5397.done == "2 20536013 30000000" (got '2 20536013 30000000')
+== P7 1016 in-snapshot state
+OK  P7a 1016 snapshot-measured rows == r2166-r2175 (10), got 10
+OK  P7b r2176-r2220 all snapshot-absent (gen-2 six published separately; r2182-r2220 re-measure fresh), violators=[]
+== TOTAL OK=34 BAD=0

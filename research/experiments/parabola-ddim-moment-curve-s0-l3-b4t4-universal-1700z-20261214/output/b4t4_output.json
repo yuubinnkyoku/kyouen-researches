@@ -1,0 +1,251 @@
+{
+ "checks": 228,
+ "epistemic": "Universal: L1-L7 (prefix, re-proved self-contained), L8, L9 (NEW e_minus_t link, dual of K2338's d_minus_s), L10 (tight), W1, W2 (m-free), E1, E1c, E1b, E1c2, E2, E3a-E3e (the m0-3 layer universal), OL1, OL1c, OL2, OL3 (the off-lattice corner theorem: the FIRST off-lattice singleton promotion of the series), D1-D4b exact polynomial identities, D3b integer algebra INCLUDING the anomalous-prefix visibility function f (strictly decreasing: the P prefix is census-visible ONLY at (2,1)) and the non-factored/slice-factored cap algebra (third non-factored of the series; K2342's e=1 slice upgraded to universal), per-pair oracle immortality proof (the unique pair (2,1), universal in m), composition argument in README.  Finite (disclosed): death sweep over the windowed pairs, R1 replay grid, R1b edge/exit/layer points (m0-1/m0-2/m0-3), R2 census biconditional m in [1,110] (the '<=' direction: every push has i <= j hence y > x and inc >= 4, so all grammar paths are monotone and r(X) = inc(X)), R2b edge census biconditional (P visible only at (2,1); the E1 hole inc-on-law, visible at exactly the 4 ray pairs on the grid; the E3 layer visible nowhere, matching E3e), R2c off-lattice finite sweep (every completed replay satisfies the biconditional; corner states byte-equal; the only visible 4-block completions are the two corner singletons; the (3,2,1) grammar's 5-block states at m in [18,25] are also census-visible but carry other canons in the published extraction -- disclosed), R3 tie-in with the published census (6 groups: 3 rays + quasi with anomalous prefix byte-equal + 2 off-lattice singletons byte-equal), R4 lattice-violation probe.  Scope: the c = b lattice family with the structural wedge and tail g in [1,e] (g = e on-lattice, g < e by the OL theorem; g > e and c != b out of scope, R4 finite probe, disclosed).  11x11 empty board: UNKNOWN; verdicts not consumed; check.py/build.py not run (no repo checkout, fast-lane convention).",
+ "immortal_pairs": 1,
+ "inc": "(4b+4e+8)m-(2b^2+8be+2e^2+14b+22e+24)",
+ "lemmas": {
+  "D1": {
+   "claim": "2m + sum(L2) + L3 + sum(L4a) + sum(L5,L6,L7) + sum(L8,L9,L10) == INC' = (4b+4e+8)m - (2b^2+8be+2e^2+14b+22e+24)",
+   "domain": "symbolic identity"
+  },
+  "D2": {
+   "claim": "norm(G') - norm(W) == INC' (Faulhaber)",
+   "domain": "symbolic identity"
+  },
+  "D3": {
+   "claim": "cap - INC' = 2[(6-2b-2e)m + Q]; Q irreducible over Q[b] (discriminant 12e^2+12e+1 not a square: h = ae+c would need a^2 = 12) -- third non-factored cap difference of the series; Q(b,1) = (b+3)(b+8) (slice-dependent factorization)",
+   "domain": "symbolic"
+  },
+  "D3-immortal": {
+   "claim": "D = 2(b+e-3) <= 0 iff b+e <= 3; on the wedge b >= e+1 >= 2 the only such pair is (2,1), with the CONSTANT gap 100: the unique immortal pair",
+   "domain": "wedge"
+  },
+  "D3b": {
+   "claim": "window = [m0, m0+floor(Gfun/D)], Gfun = -3b^2-4be-3e^2+b+5e+66 strictly decreasing in b and (on the wedge) e; Gfun(5,1) = -22 kills b >= 5; tables: 1 immortal (2,1) + 3 windowed ((3,1) len 17, (3,2) len 5, (4,1) len 3) + 2 dead; NO one-point window (closest (4,1): Gfun = 2D); (vii) f = -6b^2-8be-6e^2-6b+2e+58 strictly decreasing with f(2,1) = 2 >= 0, f(3,1) = -42 < 0: the P prefix is census-visible ONLY at (2,1)",
+   "domain": "wedge (universal)"
+  },
+  "D4": {
+   "claim": "m0 = 2b+2e+9 covers every lemma's worst-corner domain (L10 exactly tight, L9 margin 1, L8 margin e tight at e=1, L7 margin e+2); the composition argument is in README",
+   "domain": "wedge"
+  },
+  "D4b": {
+   "claim": "the census wedge is QUADRUPLY structural: the L4a loop-range link (tight at t=b-2), the L6 loop-range link (margin b-e-1), the L9 e_minus_t link (tight at t=e-2 exactly where L10 fires) + the L10 block-0 no-merge (fires at b=e-1) + the W2 G' gap (b+1-e >= 2)",
+   "domain": "b >= e+1, e >= 1 (wedge)"
+  },
+  "E1": {
+   "domain": "m = 2b+2e+8 = m0-1, b >= e+1, e >= 1",
+   "inc": "2e+4",
+   "maps": "H(e-1) -> ((-1-b,-b),(1-e,2-e),(5,4m))",
+   "note": "completes; the 4-block singleton [4,4] vanishes; the 3-block state is the census HOLE of the quasi group (outside the 4-block universe); margins: L8 e-1 (tight at e=1), L9 t=e-2 exactly 0 (tight)",
+   "step": "(2,3) (final)"
+  },
+  "E1b": {
+   "domain": "m >= m0-2 = 2b+2e+7, b >= e+1, e >= 1",
+   "inc": "8m+2e-4",
+   "maps": "S(b,e,m) -> P(b,e,m) (regime exit, NO stall)",
+   "note": "two cases converge to S (e=1: the L8 push empties block 2; e>=2: the t=e-2 push empties block 3; both degenerate incs == the regime value 2e+2 by identity); the final push inc is NOT the regime formula (the exit); P is EXACTLY the published anomalous-prefix member of the quasi (2,1) group",
+   "step": "(2,3) (final)"
+  },
+  "E1c": {
+   "claim": "the regime per-step formula equals the edge last-inc 2e+4 at m = m0-1, so the E1 total inc == the law closed form (the hole state is inc-on-law)",
+   "domain": "m = m0-1 (symbolic)"
+  },
+  "E1c2": {
+   "claim": "the P-state total inc == INC' + 6m+4b+4e+8 (the degenerate push's inc EQUALS the regime formula at m0-2; only the final push deviates); at (2,1): 258, the published anomalous-prefix inc",
+   "domain": "m = m0-2 (symbolic)"
+  },
+  "E2": {
+   "claim": "G' block 2 length m-2b-2e-9: valid iff m >= m0 (tight) -- the ray starts exactly at m0",
+   "domain": "wedge (symbolic identity)"
+  },
+  "E3a": {
+   "claim": "the (2,2) push has x == y == 3: the grammar STALLS; the m0-3 layer is empty for e = 1 (and m0(b,1)-3 = 2b+8 equals K2341's m0(b,1), an identity)",
+   "domain": "m = m0(b,1)-3 = 2b+8, e = 1"
+  },
+  "E3b": {
+   "domain": "m = m0-3, b >= e+1, e >= 2",
+   "inc": "4 (e=2) / 2e (e>=3) == regime 2e",
+   "maps": "G/H(e-3) -> S'",
+   "note": "both degenerate incs EQUAL the regime value 2e at m0-3 (identity); margins: L8 e-3 (tight at e=3; e=2 degenerates), L9 t=e-4 exactly 0 (tight)",
+   "step": "(2,2)/(2,3) (degenerate)"
+  },
+  "E3c": {
+   "domain": "m >= m0-3, b >= e+1, e >= 2",
+   "inc": "8m+2e-6 each (NOT the regime; two exits)",
+   "maps": "S' -> S'' -> E3 final",
+   "step": "(2,3) x2 (exits)"
+  },
+  "E3d": {
+   "claim": "total = INCP(m0-3) + (e-1)*2e + 2*(8m+2e-6)|m0-3 = 6b^2+8be+6e^2+58b+50e+108 (all tail pushes except the two exits carry the regime value 2e at m0-3, by identity)",
+   "domain": "m = m0-3, e >= 2 (symbolic)"
+  },
+  "E3e": {
+   "claim": "cap difference 6b^2+8be+6e^2+18b+10e-12 is strictly increasing in b (12b+8e+24) and e (8b+12e+16) with corner (3,2) = 188 > 0: the m0-3 layer is UNIVERSALLY census-invisible",
+   "domain": "wedge, e >= 2 (universal)"
+  },
+  "L1": {
+   "domain": "m >= 4",
+   "inc": "2m",
+   "maps": "W -> B(0)",
+   "step": "(0,0)"
+  },
+  "L10": {
+   "domain": "m >= 2b+2e+9 = m0 (TIGHT), b >= e+1, e >= 1",
+   "inc": "2m-12-4b-2e",
+   "maps": "H(e-1) -> G'",
+   "note": "the singleton (2-e,2-e) merges into block 1 with the TIGHT identity 2-e = (1-e)+1; a block-0 merge would fire at b = e-1 (excluded by the wedge, D4b)",
+   "step": "(2,3)"
+  },
+  "L2": {
+   "domain": "m >= t+4, t >= 0",
+   "inc": "2m",
+   "maps": "B(t) -> B(t+1)",
+   "step": "(0,1)"
+  },
+  "L3": {
+   "domain": "m >= b+5, b >= 1",
+   "inc": "2m-2b-4",
+   "maps": "B(b) -> E(0)",
+   "step": "(1,1)"
+  },
+  "L4a": {
+   "domain": "m >= b+t+6, b >= 1, 0 <= t <= b-2",
+   "inc": "2m-2b-4",
+   "maps": "E(t) -> E(t+1)",
+   "note": "no merge (needs t = b-1, excluded by b >= t+2); the merge is the L4b push",
+   "step": "(1,2)"
+  },
+  "L4b": {
+   "domain": "m >= 2b+5, b >= 1",
+   "inc": "2m-2b-4",
+   "maps": "E(b-1) -> M1",
+   "note": "the singleton (1-b,1-b) merges into block 0 with the TIGHT identity -b = (-1-b)+1",
+   "step": "(1,2)"
+  },
+  "L5": {
+   "domain": "m >= 2b+7, b >= 1",
+   "inc": "2m-4b-8",
+   "maps": "M1 -> N(0)",
+   "note": "the SECOND (1,1) push; block2/3 adjacency is a tight identity",
+   "step": "(1,1)"
+  },
+  "L6": {
+   "domain": "m >= 2b+t+8, b >= t+2, t >= 0",
+   "inc": "2m-4b-8",
+   "maps": "N(t) -> N(t+1)",
+   "note": "no merge (needs t = b-1 or b+2, excluded by b >= t+2)",
+   "step": "(1,2)"
+  },
+  "L7": {
+   "domain": "m >= 2b+e+7 (prefix m0, tight), b >= e+1, e >= 1",
+   "inc": "2m-4b-8",
+   "maps": "N(e-1) -> G",
+   "note": "NO merge into block 0 exactly on the wedge (the merge fires at e = b, W2); the domain corner is the PREFIX m0 (the global m0 = 2b+2e+9 has tail slack)",
+   "step": "(1,2)"
+  },
+  "L8": {
+   "domain": "m >= 2b+e+9, b >= e+1, e >= 1",
+   "inc": "2m-12-4b-2e",
+   "maps": "G -> H(0)",
+   "note": "the FIRST (2,2) push of the series' tail chains; block 3 of H(0) = [4, m-5-2b-e] nonempty exactly on the domain (tight)",
+   "step": "(2,2)"
+  },
+  "L9": {
+   "domain": "m >= 2b+e+t+10, b >= e+1, e >= t+2 >= 2",
+   "inc": "2m-12-4b-2e",
+   "maps": "H(t) -> H(t+1)",
+   "note": "NEW link type e_minus_t (dual of K2338's d_minus_s): the singleton (1-t,1-t) merges into block 1 exactly at t = e-1 (the L10 merge); tight output block 3",
+   "step": "(2,3)"
+  },
+  "OL1": {
+   "domain": "m = 2b+e+f+8, b >= e+1, e >= f+1 >= 2, f >= 1",
+   "inc": "2f+4",
+   "maps": "H(f-1) -> ((-1-b,-b),(1-e,1-e),(2-f,2-f),(5,4m))",
+   "note": "the 4-block singleton [4,4] vanishes; the created singleton (2-f,2-f) does NOT merge into block 1 exactly on f <= e-1 (d_minus_s link; the merge at f = e is the on-lattice L10)",
+   "step": "(2,3) (corner)"
+  },
+  "OL1c": {
+   "claim": "the regime per-step formula equals the corner push inc 2f+4 (inc-on-law)",
+   "domain": "m = 2b+e+f+8 (symbolic)"
+  },
+  "OL2": {
+   "claim": "corner total = INCP(corner) + (f+1)*regime|corner = 6b^2+4be+4bf+2e^2+2ef+2f^2+34b+14e+12f+40; (3,2,1): 286, (4,2,1): 374 (the published singleton incs)",
+   "domain": "wedge, e >= f+1 >= 2, f >= 1 (symbolic)"
+  },
+  "OL3": {
+   "claim": "V strictly decreasing in b, e, f; V(5,2,1) = -54 kills b >= 5, V(4,3,1) = -16 kills b = 4 with e >= 3; the only visible corners are EXACTLY (3,2,1) (V = 54) and (4,2,1) (V = 6) -- the two published off-lattice singletons, the FIRST off-lattice singleton theorem of the series",
+   "domain": "wedge b >= e+1 >= 3, e >= f+1 >= 2, f >= 1 (universal)"
+  },
+  "W1": {
+   "claim": "G'(b,e,m) is a valid block state on the whole wedge domain (oracle via the DomW plan)",
+   "domain": "b >= e+1, e >= 1, m >= 2b+2e+9"
+  },
+  "W2": {
+   "claim": "gap b+1-e <= 1 < 2, so G' is not a valid block state for ANY m when e >= b; the census wedge is QUADRUPLY structural (L7 no-merge, L9 range link, L10 block-0 no-merge, W2 gap)",
+   "domain": "e >= 1, b <= e (off-wedge probe, m-free)"
+  }
+ },
+ "m0": "2b+2e+9",
+ "r1": {
+  "bad": 0,
+  "edge_points": 66,
+  "exit_points": 66,
+  "m0m3_points": 55,
+  "m0m3_stalls": 11,
+  "points": 2244
+ },
+ "r2": {
+  "bad": 0,
+  "points": 20200,
+  "visible": 121,
+  "visible_pairs": 4
+ },
+ "r2b": {
+  "bad": 0,
+  "e1_points": 66,
+  "e1_visible": 4,
+  "e3_points": 55,
+  "e3_visible": 0,
+  "x_points": 66,
+  "x_visible": 1
+ },
+ "r2c": {
+  "bad": 0,
+  "completed": 2690,
+  "corner_byte_equal": 220,
+  "stalls": 210,
+  "visible_4block": [
+   [
+    3,
+    2,
+    1,
+    17
+   ],
+   [
+    4,
+    2,
+    1,
+    19
+   ]
+  ],
+  "visible_other_blocks": 8
+ },
+ "r3": {
+  "groups": 6,
+  "immortal": 1,
+  "kinds": {
+   "quasi": 1,
+   "ray": 3,
+   "singleton": 2
+  },
+  "offlattice_singletons": 2,
+  "quasi": 1,
+  "windowed": 3
+ },
+ "r4": {
+  "nonfamily": 84,
+  "probed": 348,
+  "stalls": 264
+ },
+ "theorem": "B4T4 universal: T(b,e) = (0,0),(0,1)^b,(1,1),(1,2)^b,(1,1),(1,2)^e,(2,2),(2,3)^e completes on m >= m0 = 2b+2e+9 (wedge b >= e+1, QUADRUPLY structural) reaching G'(b,e,m); inc closed form (4b+4e+8)m-(2b^2+8be+2e^2+14b+22e+24); immortal iff 2b+2e <= 6 (the unique pair (2,1), constant gap 100); windowed death floor(Q/D) with Q = b^2+4be+e^2+7b+11e+12 (NON-FACTORED over Q[b], third of the series; the e=1 slice (b+3)(b+8) upgrades K2342's computed slice to universal), D = 2b+2e-6; exactly 3 windowed pairs ((3,1) len 17, (3,2) len 5, (4,1) len 3) and NO one-point window (closest (4,1): Gfun = 2D); edge layers: E1 hole inc-on-law (2e+4 == regime), E1b prefix P with the exit inc 8m+2e-4 (X-total INC'+6m+4b+4e+8, visible ONLY at (2,1) by D3b(vii)), E3 m0-3 layer universally invisible (cap diff 6b^2+8be+6e^2+18b+10e-12, corner (3,2) = 188) with the e=1 stall identity m0(b,1)-3 = 2b+8 = K2341's m0(b,1); OFF-LATTICE CORNER THEOREM: for 1 <= f <= e-1 the grammar completes at m = 2b+e+f+8 to the 4-block corner state with total 6b^2+4be+4bf+2e^2+2ef+2f^2+34b+14e+12f+40 and visibility V = -6b^2-4be-4bf-2e^2-2ef-2f^2+6b+6e+8f+120 strictly decreasing in b, e, f; the only visible corners are EXACTLY (3,2,1) (inc 286) and (4,2,1) (inc 374) -- the two published off-lattice singletons, the FIRST off-lattice singleton theorem of the series; census footprint = the 6 published groups (3 rays + the quasi (2,1) with anomalous prefix == E1b P byte-equal, inc 258) + 2 off-lattice singletons"
+}

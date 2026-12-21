@@ -1,0 +1,30 @@
+OK   X2a all-36-witnesses Bareiss forbidden=0 total_bad=0
+OK   X2b tight boxes 36/36 match boxes.json []
+OK   X2c T values match boxes.json 
+OK   X3a improved-face count (36-box closure) == 83 mine=83 pub=83
+OK   X3b all 83 faces field-identical (newLower/baseline/source/box) extra=[] missing=[]
+OK   X3c pub-witness tight boxes add no further improved faces added=[]
+  pub tight box pub (7,7)@14: [(7, 7)]
+  pub tight box pub (7,9)@16: [(7, 9), (9, 7)]
+  pub tight box pub (7,12)@18: [(7, 12), (12, 7)]
+  pub tight box pub (8,8)@15: [(8, 8)]
+  pub tight box pub (8,9)@17: [(8, 9), (9, 8)]
+  pub tight box pub (9,9)@16: [(9, 9)]
+OK   X4a 8 frontier witnesses regenerated (d=0 translation) and Bareiss-verified 
+OK   X4b kit verify_witness.py rerun matches verify_frontier.json (8/8 WITNESS-OK) 
+OK   X5a README frontier table rows present 
+OK   X5 README strip growth law stated: cap(9,b) ≥ b+7 for b = 1 
+OK   X5 README strip growth law stated: cap(11,b) ≥ b+7 for b =  
+OK   X5b README states 83 faces 
+OK   X5c tight box chain a=10 == (9, 10) [[9, 10], [10, 9]]
+OK   X5c tight box chain a=11 == (9, 11) [[9, 11], [11, 9]]
+OK   X5c tight box chain a=12 == (9, 12) [[9, 12], [12, 9]]
+OK   X5c tight box chain a=13 == (11, 13) [[11, 13], [13, 11]]
+OK   X5c tight box chain a=14 == (11, 14) [[11, 14], [14, 11]]
+OK   X5c tight box chain a=15 == (11, 15) [[11, 15], [15, 11]]
+OK   X5c tight box chain a=16 == (11, 16) [[11, 16], [16, 11]]
+OK   X5c tight box chain a=17 == (13, 16) [[13, 16], [16, 13]]
+
+XCHECK_SE_OK=20 BAD=0
+
+NOTE rerun of published embed_gen.py produced 21 improved faces vs published 83 (script/output propagation-semantics mismatch)

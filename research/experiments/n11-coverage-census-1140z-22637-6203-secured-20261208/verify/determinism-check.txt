@@ -1,0 +1,48 @@
+n11 coverage census 1140Z - determinism and integrity verification (2026-12-08 ~12:10-12:20Z)
+
+1. Determinism: dupkey_ledger_v2.py + class_planner.py were re-run from
+   the pinned inputs after the first full run; all five outputs
+   (class-planner.csv, closed-groups.csv, closeout-queue.csv,
+   key-secured-gain.txt, ledger-v2-report.txt) were byte-identical
+   (cmp) across the two runs.
+
+2. Snapshot integrity (three-tier):
+   a. 38 of 44 sections are byte-identical to the corresponding
+      sections of the published, independently re-verified 1030Z
+      census snapshot (research/experiments/
+      n11-coverage-census-midflight-1030z-20261208); those lanes
+      produced no new done markers between the two gathers.
+   b. The 6 sections of lanes that changed vs 1030Z (14743, 11641,
+      22637, 15453, 6203, 14165) were content-verified against the
+      live lane dirs: all 478 snapshot marker files byte-identical
+      (done markers are write-once). Live files absent from the
+      snapshot are all newer than their section's gather moment
+      (mid-flight drift, see README). Two files (14743/r1548.done
+      @11:53:41, 15453/r1593.third.done @11:54:24) postdate their
+      section's gather but predate the global gather end; both are
+      plain driver drift, not corruption.
+   c. The 199th-class14295 section was re-gathered cleanly after a
+      torn-write incident and content-verified against the live dir
+      (110 files, byte-identical).
+   Full-file verifier: verify/snapshot-integrity.py (dirs 0-17 +
+   index 43), drift-aware verifier: verify/active-drift-check.py.
+   Logs: verify/integrity-run.log, verify/active-drift.log,
+   verify/integrity-199th.log.
+
+3. Parts reassembly: the 5 line-aligned parts of
+   input/raw-done-snapshot.txt reassemble byte-exactly (cmp) into
+   input/raw-done-snapshot.txt (8,745 lines, 44 sections, 2,915
+   markers: 1,533 gate + 1,382 third).
+
+4. Gather incident (disclosed): the first gather invocation hit the
+   execution-environment 240s cap and was killed, tearing 4 section
+   headers (1-line each) and 1 content line (199th-class14295
+   r1877.done); the resume re-gathered those dirs, duplicating the 4
+   1-line headers and the 199th section. All 4 torn headers were
+   removed (keeping the complete re-gathered sections), and the 199th
+   section was removed and re-gathered cleanly. The original torn
+   gather state is preserved in input/raw-done-snapshot.txt.torn-1st-gather
+   (superseded; the repaired snapshot is authoritative).
+
+Verdicts are NOT consumed; every row stays adoption-pending scratch;
+the standard 11x11 empty board and all closure classes remain UNKNOWN.

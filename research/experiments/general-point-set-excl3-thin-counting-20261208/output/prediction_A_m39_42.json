@@ -1,0 +1,67 @@
+{
+ "registered_at": "2026-12-08T06:59:00Z",
+ "registered_before": "N(39)..N(42) computation (msjs_dp_T37_40.json not yet complete; T=37 still running at registration time)",
+ "basis": "published N(35)..N(38) [K1836 follow-up 2]: A(m) increasing since minimum at m=32; A(m)/A(m-1)-1 increments +0.001294, +0.001639, +0.001987 (increments of the increments: +0.000345, +0.000348, near-constant ~+0.000347); delta(m)=rho(m)-2m = +0.0906, +0.1180, +0.1470 monotonically increasing with increments +0.0274, +0.0290",
+ "identity": "A(m)/A(m-1) - 1 = delta(m-1) / (2(m-1))",
+ "predictions": {
+  "A39_ratio_minus_1": {
+   "center": 0.00233,
+   "band": [
+    0.00218,
+    0.00248
+   ]
+  },
+  "A40_ratio_minus_1": {
+   "center": 0.00268,
+   "band": [
+    0.0025,
+    0.00286
+   ]
+  },
+  "A41_ratio_minus_1": {
+   "center": 0.00303,
+   "band": [
+    0.00282,
+    0.00324
+   ]
+  },
+  "A42_ratio_minus_1": {
+   "center": 0.00337,
+   "band": [
+    0.00312,
+    0.00362
+   ]
+  },
+  "delta38": {
+   "center": 0.176,
+   "band": [
+    0.168,
+    0.184
+   ]
+  },
+  "delta39": {
+   "center": 0.205,
+   "band": [
+    0.195,
+    0.215
+   ]
+  },
+  "delta40": {
+   "center": 0.235,
+   "band": [
+    0.223,
+    0.247
+   ]
+  },
+  "delta41": {
+   "center": 0.266,
+   "band": [
+    0.252,
+    0.28
+   ]
+  },
+  "qualitative": "A(m) increases monotonically for m=39..42 (no turning point); delta(m) stays positive and monotonically increasing"
+ },
+ "refutation_conditions": "any A(m) <= A(m-1) for m in 39..42, or any delta outside its band, or non-monotonic delta",
+ "note": "convention: here delta(m) = rho(m) - 2m with rho(m) = N(m+1)/N(m); this equals K1836's delta(m+1) (their convention delta(m) = rho(m-1) - 2(m-1)). The basis values +0.0906/+0.1180/+0.1470 are delta(35)/delta(36)/delta(37) here (= their delta(36)/delta(37)/delta(38))."
+}

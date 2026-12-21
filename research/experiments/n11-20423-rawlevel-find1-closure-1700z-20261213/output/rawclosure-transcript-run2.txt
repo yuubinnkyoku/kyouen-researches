@@ -1,0 +1,950 @@
+== S0 transport pins (mount vs in-repo MANIFEST-sha256)
+ok: P1 gather rebuild from mount raws: 751 files, 131313 bytes, sha256 ab9c1d9dc49d841b05de0e8a78e3882a028a203fcc3c1f536b8a9849e6f00bd5 == in-repo pin
+ok: P1 gather section count 751
+ok: P2 raw-gate-passes mount sha256 == in-repo pin (bbc6243d68854c01...)
+ok: P3 raw-third mount sha256 == in-repo pin (3eb431071409cad9...)
+ok: P4 results CSV mount sha256 == in-repo pin (2643582e75e081f3...)
+ok: P5 raw-k18cal mount sha256 == in-repo pin (e339f03dc505a82b...)
+ok: P6 verify-report mount sha256 == in-repo pin (ce4c489834dca6bc...)
+ok: P7 gap-rows pin r6910.15000000.pp1.out
+ok: P7 gap-rows pin r6910.15000000.pp2.out
+ok: P7 gap-rows pin r6910.15000000.pp3.out
+ok: P7 gap-rows pin r6910.15000000.pp4.out
+ok: P7 gap-rows pin r6910.done
+ok: P7 gap-rows pin r6910.third.A.15000000
+ok: P7 gap-rows pin r6910.third.B.15000000
+ok: P7 gap-rows pin r6910.third.done
+ok: P7 gap-rows pin r6911.15000000.pp1.out
+ok: P7 gap-rows pin r6911.15000000.pp2.out
+ok: P7 gap-rows pin r6911.15000000.pp3.out
+ok: P7 gap-rows pin r6911.15000000.pp4.out
+ok: P7 gap-rows pin r6911.done
+ok: P7 gap-rows pin r6911.third.A.15000000
+ok: P7 gap-rows pin r6911.third.B.15000000
+ok: P7 gap-rows pin r6911.third.done
+ok: P7 gap-rows pin r6912.15000000.pp1.out
+ok: P7 gap-rows pin r6912.15000000.pp2.out
+ok: P7 gap-rows pin r6912.15000000.pp3.out
+ok: P7 gap-rows pin r6912.15000000.pp4.out
+ok: P7 gap-rows pin r6912.30000000.pp1.out
+ok: P7 gap-rows pin r6912.30000000.pp2.out
+ok: P7 gap-rows pin r6912.30000000.pp3.out
+ok: P7 gap-rows pin r6912.30000000.pp4.out
+ok: P7 gap-rows pin r6912.done
+ok: P7 gap-rows pin r6912.third.A.15000000
+ok: P7 gap-rows pin r6912.third.A.30000000
+ok: P7 gap-rows pin r6912.third.B.30000000
+ok: P7 gap-rows pin r6912.third.done
+ok: P7 gap-rows pinned files: 29 (r6910 pp1==pp2==pp3 and r6911 pp2==pp4 byte-identical per equal pins)
+ok: P8 254 .err files, all empty
+ok: P8 58 .done + 58 .third.done
+ok: P8 gate 30M escalation rows == {6908,6912,6921,6930,6946}
+ok: P8 third 30M escalation rows == {6900,6908,6912,6921,6930,6946} (r6900 is third-only)
+== S1 raw-gate-passes byte re-derivation from pp .out files
+ok: S1 raw-gate-passes == per-row pp.out re-derivation (1008 lines, byte-exact)
+ok: S1 replay line count 252 (58x4 + 5x4 escalations)
+== S2 raw-third byte re-derivation from third.A/B files
+ok: S2 raw-third == per-row third.A/B re-derivation (122 lines, byte-exact)
+ok: S2 raw-third 122 lines (52x2 + 6x3)
+== S3 per-row gate: .done vs 4/4 passes vs CSV
+ok: S3 CSV 58 rows r6898..r6955 contiguous
+ok: S3 r6898 gate 4/4 node-exact verdict=2 nodes=3503225 cap=15000000
+ok: S3 r6898 pass budgets == cap 15000000
+ok: S3 r6898 4 passes same key 1155173304571527168:131072
+ok: S3 r6898 key/legal match CSV (legal=90)
+ok: S3 r6898 .done verdict/nodes/cap match CSV
+ok: S3 r6899 gate 4/4 node-exact verdict=2 nodes=5256625 cap=15000000
+ok: S3 r6899 pass budgets == cap 15000000
+ok: S3 r6899 4 passes same key 10378545341292085248:131072
+ok: S3 r6899 key/legal match CSV (legal=95)
+ok: S3 r6899 .done verdict/nodes/cap match CSV
+ok: S3 r6900 gate 4/4 node-exact verdict=2 nodes=13266019 cap=15000000
+ok: S3 r6900 pass budgets == cap 15000000
+ok: S3 r6900 4 passes same key 1155736254390730752:131072
+ok: S3 r6900 key/legal match CSV (legal=92)
+ok: S3 r6900 .done verdict/nodes/cap match CSV
+ok: S3 r6901 gate 4/4 node-exact verdict=2 nodes=2079627 cap=15000000
+ok: S3 r6901 pass budgets == cap 15000000
+ok: S3 r6901 4 passes same key 3461016313651003392:131072
+ok: S3 r6901 key/legal match CSV (legal=87)
+ok: S3 r6901 .done verdict/nodes/cap match CSV
+ok: S3 r6902 gate 4/4 node-exact verdict=2 nodes=2195136 cap=15000000
+ok: S3 r6902 pass budgets == cap 15000000
+ok: S3 r6902 4 passes same key 1155173579315216384:131072
+ok: S3 r6902 key/legal match CSV (legal=102)
+ok: S3 r6902 .done verdict/nodes/cap match CSV
+ok: S3 r6903 gate 4/4 node-exact verdict=2 nodes=1640392 cap=15000000
+ok: S3 r6903 pass budgets == cap 15000000
+ok: S3 r6903 4 passes same key 5766859322864697344:131072
+ok: S3 r6903 key/legal match CSV (legal=98)
+ok: S3 r6903 .done verdict/nodes/cap match CSV
+ok: S3 r6904 gate 4/4 node-exact verdict=2 nodes=2359893 cap=15000000
+ok: S3 r6904 pass budgets == cap 15000000
+ok: S3 r6904 4 passes same key 1155173304437374976:131072
+ok: S3 r6904 key/legal match CSV (legal=102)
+ok: S3 r6904 .done verdict/nodes/cap match CSV
+ok: S3 r6905 gate 4/4 node-exact verdict=2 nodes=4389806 cap=15000000
+ok: S3 r6905 pass budgets == cap 15000000
+ok: S3 r6905 4 passes same key 1155173304437309440:131073
+ok: S3 r6905 key/legal match CSV (legal=99)
+ok: S3 r6905 .done verdict/nodes/cap match CSV
+ok: S3 r6906 gate 4/4 node-exact verdict=2 nodes=3726247 cap=15000000
+ok: S3 r6906 pass budgets == cap 15000000
+ok: S3 r6906 4 passes same key 1155173304437309472:131072
+ok: S3 r6906 key/legal match CSV (legal=98)
+ok: S3 r6906 .done verdict/nodes/cap match CSV
+ok: S3 r6907 gate 4/4 node-exact verdict=2 nodes=5755092 cap=15000000
+ok: S3 r6907 pass budgets == cap 15000000
+ok: S3 r6907 4 passes same key 1155454779414020096:131072
+ok: S3 r6907 key/legal match CSV (legal=90)
+ok: S3 r6907 .done verdict/nodes/cap match CSV
+ok: S3 r6908 gate 4/4 node-exact verdict=2 nodes=15066255 cap=30000000
+ok: S3 r6908 pass budgets == cap 30000000
+ok: S3 r6908 4 passes same key 1156299204344152064:131072
+ok: S3 r6908 key/legal match CSV (legal=92)
+ok: S3 r6908 .done verdict/nodes/cap match CSV
+ok: S3 r6908 15M prefix 4/4 INDET (nodes=cap)
+ok: S3 r6909 gate 4/4 node-exact verdict=2 nodes=5181462 cap=15000000
+ok: S3 r6909 pass budgets == cap 15000000
+ok: S3 r6909 4 passes same key 1155173304437309440:131328
+ok: S3 r6909 key/legal match CSV (legal=94)
+ok: S3 r6909 .done verdict/nodes/cap match CSV
+ok: S3 r6910 gate 4/4 node-exact verdict=2 nodes=3070506 cap=15000000
+ok: S3 r6910 pass budgets == cap 15000000
+ok: S3 r6910 4 passes same key 1155173304437310464:131072
+ok: S3 r6910 key/legal match CSV (legal=103)
+ok: S3 r6910 .done verdict/nodes/cap match CSV
+ok: S3 r6911 gate 4/4 node-exact verdict=2 nodes=3554045 cap=15000000
+ok: S3 r6911 pass budgets == cap 15000000
+ok: S3 r6911 4 passes same key 1155173304439406592:131072
+ok: S3 r6911 key/legal match CSV (legal=101)
+ok: S3 r6911 .done verdict/nodes/cap match CSV
+ok: S3 r6912 gate 4/4 node-exact verdict=2 nodes=16861962 cap=30000000
+ok: S3 r6912 pass budgets == cap 30000000
+ok: S3 r6912 4 passes same key 1155173308732276736:131072
+ok: S3 r6912 key/legal match CSV (legal=103)
+ok: S3 r6912 .done verdict/nodes/cap match CSV
+ok: S3 r6912 15M prefix 4/4 INDET (nodes=cap)
+ok: S3 r6913 gate 4/4 node-exact verdict=2 nodes=5257286 cap=15000000
+ok: S3 r6913 pass budgets == cap 15000000
+ok: S3 r6913 4 passes same key 1155182100530331648:131072
+ok: S3 r6913 key/legal match CSV (legal=108)
+ok: S3 r6913 .done verdict/nodes/cap match CSV
+ok: S3 r6914 gate 4/4 node-exact verdict=2 nodes=5588357 cap=15000000
+ok: S3 r6914 pass budgets == cap 15000000
+ok: S3 r6914 4 passes same key 1173187702946791424:131072
+ok: S3 r6914 key/legal match CSV (legal=106)
+ok: S3 r6914 .done verdict/nodes/cap match CSV
+ok: S3 r6915 gate 4/4 node-exact verdict=2 nodes=7030641 cap=15000000
+ok: S3 r6915 pass budgets == cap 15000000
+ok: S3 r6915 4 passes same key 1155173304437309440:135168
+ok: S3 r6915 key/legal match CSV (legal=107)
+ok: S3 r6915 .done verdict/nodes/cap match CSV
+ok: S3 r6916 gate 4/4 node-exact verdict=2 nodes=3377953 cap=15000000
+ok: S3 r6916 pass budgets == cap 15000000
+ok: S3 r6916 4 passes same key 1153062243168944128:532480
+ok: S3 r6916 key/legal match CSV (legal=106)
+ok: S3 r6916 .done verdict/nodes/cap match CSV
+ok: S3 r6917 gate 4/4 node-exact verdict=2 nodes=5337437 cap=15000000
+ok: S3 r6917 pass budgets == cap 15000000
+ok: S3 r6917 4 passes same key 1153062243168944128:17301504
+ok: S3 r6917 key/legal match CSV (legal=108)
+ok: S3 r6917 .done verdict/nodes/cap match CSV
+ok: S3 r6918 gate 4/4 node-exact verdict=2 nodes=3706171 cap=15000000
+ok: S3 r6918 pass budgets == cap 15000000
+ok: S3 r6918 4 passes same key 1152921642045800960:67109376
+ok: S3 r6918 key/legal match CSV (legal=108)
+ok: S3 r6918 .done verdict/nodes/cap match CSV
+ok: S3 r6919 gate 4/4 node-exact verdict=2 nodes=4009796 cap=15000000
+ok: S3 r6919 pass budgets == cap 15000000
+ok: S3 r6919 4 passes same key 1155173304437309952:131072
+ok: S3 r6919 key/legal match CSV (legal=108)
+ok: S3 r6919 .done verdict/nodes/cap match CSV
+ok: S3 r6920 gate 4/4 node-exact verdict=2 nodes=6162342 cap=15000000
+ok: S3 r6920 pass budgets == cap 15000000
+ok: S3 r6920 4 passes same key 1155173304438358016:131072
+ok: S3 r6920 key/legal match CSV (legal=101)
+ok: S3 r6920 .done verdict/nodes/cap match CSV
+ok: S3 r6921 gate 4/4 node-exact verdict=1 nodes=23876171 cap=30000000
+ok: S3 r6921 pass budgets == cap 30000000
+ok: S3 r6921 4 passes same key 1155173306584793088:131072
+ok: S3 r6921 key/legal match CSV (legal=90)
+ok: S3 r6921 .done verdict/nodes/cap match CSV
+ok: S3 r6921 15M prefix 4/4 INDET (nodes=cap)
+ok: S3 r6922 gate 4/4 node-exact verdict=2 nodes=8694952 cap=15000000
+ok: S3 r6922 pass budgets == cap 15000000
+ok: S3 r6922 4 passes same key 1155177702483820544:131072
+ok: S3 r6922 key/legal match CSV (legal=106)
+ok: S3 r6922 .done verdict/nodes/cap match CSV
+ok: S3 r6923 gate 4/4 node-exact verdict=2 nodes=4854430 cap=15000000
+ok: S3 r6923 pass budgets == cap 15000000
+ok: S3 r6923 4 passes same key 1164180503692050432:131072
+ok: S3 r6923 key/legal match CSV (legal=108)
+ok: S3 r6923 .done verdict/nodes/cap match CSV
+ok: S3 r6924 gate 4/4 node-exact verdict=2 nodes=2994984 cap=15000000
+ok: S3 r6924 pass budgets == cap 15000000
+ok: S3 r6924 4 passes same key 1155173304437309440:133120
+ok: S3 r6924 key/legal match CSV (legal=103)
+ok: S3 r6924 .done verdict/nodes/cap match CSV
+ok: S3 r6925 gate 4/4 node-exact verdict=2 nodes=6288706 cap=15000000
+ok: S3 r6925 pass budgets == cap 15000000
+ok: S3 r6925 4 passes same key 1153062243168944128:540672
+ok: S3 r6925 key/legal match CSV (legal=101)
+ok: S3 r6925 .done verdict/nodes/cap match CSV
+ok: S3 r6926 gate 4/4 node-exact verdict=2 nodes=6509638 cap=15000000
+ok: S3 r6926 pass budgets == cap 15000000
+ok: S3 r6926 4 passes same key 1153062243168944128:34078720
+ok: S3 r6926 key/legal match CSV (legal=105)
+ok: S3 r6926 .done verdict/nodes/cap match CSV
+ok: S3 r6927 gate 4/4 node-exact verdict=2 nodes=12132825 cap=15000000
+ok: S3 r6927 pass budgets == cap 15000000
+ok: S3 r6927 4 passes same key 1152921642046849024:67109376
+ok: S3 r6927 key/legal match CSV (legal=100)
+ok: S3 r6927 .done verdict/nodes/cap match CSV
+ok: S3 r6928 gate 4/4 node-exact verdict=2 nodes=8383034 cap=15000000
+ok: S3 r6928 pass budgets == cap 15000000
+ok: S3 r6928 4 passes same key 1155173304437309696:131072
+ok: S3 r6928 key/legal match CSV (legal=108)
+ok: S3 r6928 .done verdict/nodes/cap match CSV
+ok: S3 r6929 gate 4/4 node-exact verdict=2 nodes=4050465 cap=15000000
+ok: S3 r6929 pass budgets == cap 15000000
+ok: S3 r6929 4 passes same key 1155173304437833728:131072
+ok: S3 r6929 key/legal match CSV (legal=103)
+ok: S3 r6929 .done verdict/nodes/cap match CSV
+ok: S3 r6930 gate 4/4 node-exact verdict=2 nodes=17993466 cap=30000000
+ok: S3 r6930 pass budgets == cap 30000000
+ok: S3 r6930 4 passes same key 1155173305511051264:131072
+ok: S3 r6930 key/legal match CSV (legal=100)
+ok: S3 r6930 .done verdict/nodes/cap match CSV
+ok: S3 r6930 15M prefix 4/4 INDET (nodes=cap)
+ok: S3 r6931 gate 4/4 node-exact verdict=2 nodes=9023772 cap=15000000
+ok: S3 r6931 pass budgets == cap 15000000
+ok: S3 r6931 4 passes same key 1155173441876262912:131072
+ok: S3 r6931 key/legal match CSV (legal=91)
+ok: S3 r6931 .done verdict/nodes/cap match CSV
+ok: S3 r6932 gate 4/4 node-exact verdict=2 nodes=4012130 cap=15000000
+ok: S3 r6932 pass budgets == cap 15000000
+ok: S3 r6932 4 passes same key 1155175503460564992:131072
+ok: S3 r6932 key/legal match CSV (legal=96)
+ok: S3 r6932 .done verdict/nodes/cap match CSV
+ok: S3 r6933 gate 4/4 node-exact verdict=2 nodes=4290698 cap=15000000
+ok: S3 r6933 pass budgets == cap 15000000
+ok: S3 r6933 4 passes same key 1155173304437309440:132096
+ok: S3 r6933 key/legal match CSV (legal=102)
+ok: S3 r6933 .done verdict/nodes/cap match CSV
+ok: S3 r6934 gate 4/4 node-exact verdict=2 nodes=10323532 cap=15000000
+ok: S3 r6934 pass budgets == cap 15000000
+ok: S3 r6934 4 passes same key 1153062243168944128:557056
+ok: S3 r6934 key/legal match CSV (legal=102)
+ok: S3 r6934 .done verdict/nodes/cap match CSV
+ok: S3 r6935 gate 4/4 node-exact verdict=2 nodes=8822070 cap=15000000
+ok: S3 r6935 pass budgets == cap 15000000
+ok: S3 r6935 4 passes same key 1155173854193123328:131072
+ok: S3 r6935 key/legal match CSV (legal=100)
+ok: S3 r6935 .done verdict/nodes/cap match CSV
+ok: S3 r6936 gate 4/4 node-exact verdict=2 nodes=5494263 cap=15000000
+ok: S3 r6936 pass budgets == cap 15000000
+ok: S3 r6936 4 passes same key 1152921643119542272:67109376
+ok: S3 r6936 key/legal match CSV (legal=98)
+ok: S3 r6936 .done verdict/nodes/cap match CSV
+ok: S3 r6937 gate 4/4 node-exact verdict=2 nodes=4870334 cap=15000000
+ok: S3 r6937 pass budgets == cap 15000000
+ok: S3 r6937 4 passes same key 1155173304437309568:131072
+ok: S3 r6937 key/legal match CSV (legal=103)
+ok: S3 r6937 .done verdict/nodes/cap match CSV
+ok: S3 r6938 gate 4/4 node-exact verdict=2 nodes=7483345 cap=15000000
+ok: S3 r6938 pass budgets == cap 15000000
+ok: S3 r6938 4 passes same key 1155173304437571584:131072
+ok: S3 r6938 key/legal match CSV (legal=101)
+ok: S3 r6938 .done verdict/nodes/cap match CSV
+ok: S3 r6939 gate 4/4 node-exact verdict=2 nodes=4973105 cap=15000000
+ok: S3 r6939 pass budgets == cap 15000000
+ok: S3 r6939 4 passes same key 1155173304974180352:131072
+ok: S3 r6939 key/legal match CSV (legal=100)
+ok: S3 r6939 .done verdict/nodes/cap match CSV
+ok: S3 r6940 gate 4/4 node-exact verdict=2 nodes=4658738 cap=15000000
+ok: S3 r6940 pass budgets == cap 15000000
+ok: S3 r6940 4 passes same key 1155174403948937216:131072
+ok: S3 r6940 key/legal match CSV (legal=91)
+ok: S3 r6940 .done verdict/nodes/cap match CSV
+ok: S3 r6941 gate 4/4 node-exact verdict=2 nodes=3009250 cap=15000000
+ok: S3 r6941 pass budgets == cap 15000000
+ok: S3 r6941 4 passes same key 1155173304437309440:131584
+ok: S3 r6941 key/legal match CSV (legal=97)
+ok: S3 r6941 .done verdict/nodes/cap match CSV
+ok: S3 r6942 gate 4/4 node-exact verdict=2 nodes=2731189 cap=15000000
+ok: S3 r6942 pass budgets == cap 15000000
+ok: S3 r6942 4 passes same key 1153062243168944128:589824
+ok: S3 r6942 key/legal match CSV (legal=82)
+ok: S3 r6942 .done verdict/nodes/cap match CSV
+ok: S3 r6943 gate 4/4 node-exact verdict=2 nodes=7684466 cap=15000000
+ok: S3 r6943 pass budgets == cap 15000000
+ok: S3 r6943 4 passes same key 1155173304437309504:131072
+ok: S3 r6943 key/legal match CSV (legal=107)
+ok: S3 r6943 .done verdict/nodes/cap match CSV
+ok: S3 r6944 gate 4/4 node-exact verdict=2 nodes=4573599 cap=15000000
+ok: S3 r6944 pass budgets == cap 15000000
+ok: S3 r6944 4 passes same key 1155173304437440512:131072
+ok: S3 r6944 key/legal match CSV (legal=102)
+ok: S3 r6944 .done verdict/nodes/cap match CSV
+ok: S3 r6945 gate 4/4 node-exact verdict=2 nodes=2499154 cap=15000000
+ok: S3 r6945 pass budgets == cap 15000000
+ok: S3 r6945 4 passes same key 1155173304705744896:131072
+ok: S3 r6945 key/legal match CSV (legal=97)
+ok: S3 r6945 .done verdict/nodes/cap match CSV
+ok: S3 r6946 gate 4/4 node-exact verdict=2 nodes=15796515 cap=30000000
+ok: S3 r6946 pass budgets == cap 30000000
+ok: S3 r6946 4 passes same key 1155173304437309456:131072
+ok: S3 r6946 key/legal match CSV (legal=89)
+ok: S3 r6946 .done verdict/nodes/cap match CSV
+ok: S3 r6946 15M prefix 4/4 INDET (nodes=cap)
+ok: S3 r6947 gate 4/4 node-exact verdict=2 nodes=3095080 cap=15000000
+ok: S3 r6947 pass budgets == cap 15000000
+ok: S3 r6947 4 passes same key 1155173304437342208:131072
+ok: S3 r6947 key/legal match CSV (legal=103)
+ok: S3 r6947 .done verdict/nodes/cap match CSV
+ok: S3 r6948 gate 4/4 node-exact verdict=2 nodes=4613128 cap=15000000
+ok: S3 r6948 pass budgets == cap 15000000
+ok: S3 r6948 4 passes same key 1155173304504418304:131072
+ok: S3 r6948 key/legal match CSV (legal=93)
+ok: S3 r6948 .done verdict/nodes/cap match CSV
+ok: S3 r6949 gate 4/4 node-exact verdict=2 nodes=4188915 cap=15000000
+ok: S3 r6949 pass budgets == cap 15000000
+ok: S3 r6949 4 passes same key 1155173304437325824:131072
+ok: S3 r6949 key/legal match CSV (legal=98)
+ok: S3 r6949 .done verdict/nodes/cap match CSV
+ok: S3 r6950 gate 4/4 node-exact verdict=2 nodes=1855023 cap=15000000
+ok: S3 r6950 pass budgets == cap 15000000
+ok: S3 r6950 4 passes same key 1155173304470863872:131072
+ok: S3 r6950 key/legal match CSV (legal=102)
+ok: S3 r6950 .done verdict/nodes/cap match CSV
+ok: S3 r6951 gate 4/4 node-exact verdict=2 nodes=5905403 cap=15000000
+ok: S3 r6951 pass budgets == cap 15000000
+ok: S3 r6951 4 passes same key 1155173373156786176:131072
+ok: S3 r6951 key/legal match CSV (legal=100)
+ok: S3 r6951 .done verdict/nodes/cap match CSV
+ok: S3 r6952 gate 4/4 node-exact verdict=2 nodes=6857128 cap=15000000
+ok: S3 r6952 pass budgets == cap 15000000
+ok: S3 r6952 4 passes same key 1155173304437309441:131072
+ok: S3 r6952 key/legal match CSV (legal=102)
+ok: S3 r6952 .done verdict/nodes/cap match CSV
+ok: S3 r6953 gate 4/4 node-exact verdict=2 nodes=7222208 cap=15000000
+ok: S3 r6953 pass budgets == cap 15000000
+ok: S3 r6953 4 passes same key 1155173304437309442:131072
+ok: S3 r6953 key/legal match CSV (legal=107)
+ok: S3 r6953 .done verdict/nodes/cap match CSV
+ok: S3 r6954 gate 4/4 node-exact verdict=2 nodes=3671812 cap=15000000
+ok: S3 r6954 pass budgets == cap 15000000
+ok: S3 r6954 4 passes same key 1155173304437309444:131072
+ok: S3 r6954 key/legal match CSV (legal=105)
+ok: S3 r6954 .done verdict/nodes/cap match CSV
+ok: S3 r6955 gate 4/4 node-exact verdict=2 nodes=3195447 cap=15000000
+ok: S3 r6955 pass budgets == cap 15000000
+ok: S3 r6955 4 passes same key 1155173304437317632:131072
+ok: S3 r6955 key/legal match CSV (legal=98)
+ok: S3 r6955 .done verdict/nodes/cap match CSV
+== S4 per-row third: .third.done vs raw-third pair vs CSV
+ok: S4 r6898 third A/B present at cap 15000000
+ok: S4 r6898 third A/B verdict/nodes == .third.done (2 @4000585)
+ok: S4 r6898 third A/B clean
+ok: S4 r6898 third pair-identical (wall_s excluded)
+ok: S4 r6898 pair markers consistent (.third.done & CSV)
+ok: S4 r6898 third key == CSV key
+ok: S4 r6898 .third.done verdict/nodes/cap match CSV
+ok: S4 r6898 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6899 third A/B present at cap 15000000
+ok: S4 r6899 third A/B verdict/nodes == .third.done (2 @6054384)
+ok: S4 r6899 third A/B clean
+ok: S4 r6899 third pair-identical (wall_s excluded)
+ok: S4 r6899 pair markers consistent (.third.done & CSV)
+ok: S4 r6899 third key == CSV key
+ok: S4 r6899 .third.done verdict/nodes/cap match CSV
+ok: S4 r6899 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6900 third A/B present at cap 30000000
+ok: S4 r6900 third A/B verdict/nodes == .third.done (2 @15520747)
+ok: S4 r6900 third A/B clean
+ok: S4 r6900 third pair-identical (wall_s excluded)
+ok: S4 r6900 pair markers consistent (.third.done & CSV)
+ok: S4 r6900 third key == CSV key
+ok: S4 r6900 .third.done verdict/nodes/cap match CSV
+ok: S4 r6900 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6900 third 15M prefix A runlimit:cap INDET
+ok: S4 r6901 third A/B present at cap 15000000
+ok: S4 r6901 third A/B verdict/nodes == .third.done (2 @2356688)
+ok: S4 r6901 third A/B clean
+ok: S4 r6901 third pair-identical (wall_s excluded)
+ok: S4 r6901 pair markers consistent (.third.done & CSV)
+ok: S4 r6901 third key == CSV key
+ok: S4 r6901 .third.done verdict/nodes/cap match CSV
+ok: S4 r6901 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6902 third A/B present at cap 15000000
+ok: S4 r6902 third A/B verdict/nodes == .third.done (2 @2492342)
+ok: S4 r6902 third A/B clean
+ok: S4 r6902 third pair-identical (wall_s excluded)
+ok: S4 r6902 pair markers consistent (.third.done & CSV)
+ok: S4 r6902 third key == CSV key
+ok: S4 r6902 .third.done verdict/nodes/cap match CSV
+ok: S4 r6902 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6903 third A/B present at cap 15000000
+ok: S4 r6903 third A/B verdict/nodes == .third.done (2 @1833228)
+ok: S4 r6903 third A/B clean
+ok: S4 r6903 third pair-identical (wall_s excluded)
+ok: S4 r6903 pair markers consistent (.third.done & CSV)
+ok: S4 r6903 third key == CSV key
+ok: S4 r6903 .third.done verdict/nodes/cap match CSV
+ok: S4 r6903 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6904 third A/B present at cap 15000000
+ok: S4 r6904 third A/B verdict/nodes == .third.done (2 @2692560)
+ok: S4 r6904 third A/B clean
+ok: S4 r6904 third pair-identical (wall_s excluded)
+ok: S4 r6904 pair markers consistent (.third.done & CSV)
+ok: S4 r6904 third key == CSV key
+ok: S4 r6904 .third.done verdict/nodes/cap match CSV
+ok: S4 r6904 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6905 third A/B present at cap 15000000
+ok: S4 r6905 third A/B verdict/nodes == .third.done (2 @5089540)
+ok: S4 r6905 third A/B clean
+ok: S4 r6905 third pair-identical (wall_s excluded)
+ok: S4 r6905 pair markers consistent (.third.done & CSV)
+ok: S4 r6905 third key == CSV key
+ok: S4 r6905 .third.done verdict/nodes/cap match CSV
+ok: S4 r6905 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6906 third A/B present at cap 15000000
+ok: S4 r6906 third A/B verdict/nodes == .third.done (2 @4282709)
+ok: S4 r6906 third A/B clean
+ok: S4 r6906 third pair-identical (wall_s excluded)
+ok: S4 r6906 pair markers consistent (.third.done & CSV)
+ok: S4 r6906 third key == CSV key
+ok: S4 r6906 .third.done verdict/nodes/cap match CSV
+ok: S4 r6906 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6907 third A/B present at cap 15000000
+ok: S4 r6907 third A/B verdict/nodes == .third.done (2 @6623275)
+ok: S4 r6907 third A/B clean
+ok: S4 r6907 third pair-identical (wall_s excluded)
+ok: S4 r6907 pair markers consistent (.third.done & CSV)
+ok: S4 r6907 third key == CSV key
+ok: S4 r6907 .third.done verdict/nodes/cap match CSV
+ok: S4 r6907 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6908 third A/B present at cap 30000000
+ok: S4 r6908 third A/B verdict/nodes == .third.done (2 @17698706)
+ok: S4 r6908 third A/B clean
+ok: S4 r6908 third pair-identical (wall_s excluded)
+ok: S4 r6908 pair markers consistent (.third.done & CSV)
+ok: S4 r6908 third key == CSV key
+ok: S4 r6908 .third.done verdict/nodes/cap match CSV
+ok: S4 r6908 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6908 third 15M prefix A runlimit:cap INDET
+ok: S4 r6909 third A/B present at cap 15000000
+ok: S4 r6909 third A/B verdict/nodes == .third.done (2 @5984537)
+ok: S4 r6909 third A/B clean
+ok: S4 r6909 third pair-identical (wall_s excluded)
+ok: S4 r6909 pair markers consistent (.third.done & CSV)
+ok: S4 r6909 third key == CSV key
+ok: S4 r6909 .third.done verdict/nodes/cap match CSV
+ok: S4 r6909 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6910 third A/B present at cap 15000000
+ok: S4 r6910 third A/B verdict/nodes == .third.done (2 @3510525)
+ok: S4 r6910 third A/B clean
+ok: S4 r6910 third pair-identical (wall_s excluded)
+ok: S4 r6910 pair markers consistent (.third.done & CSV)
+ok: S4 r6910 third key == CSV key
+ok: S4 r6910 .third.done verdict/nodes/cap match CSV
+ok: S4 r6910 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6911 third A/B present at cap 15000000
+ok: S4 r6911 third A/B verdict/nodes == .third.done (2 @4062209)
+ok: S4 r6911 third A/B clean
+ok: S4 r6911 third pair-identical (wall_s excluded)
+ok: S4 r6911 pair markers consistent (.third.done & CSV)
+ok: S4 r6911 third key == CSV key
+ok: S4 r6911 .third.done verdict/nodes/cap match CSV
+ok: S4 r6911 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6912 third A/B present at cap 30000000
+ok: S4 r6912 third A/B verdict/nodes == .third.done (2 @19985876)
+ok: S4 r6912 third A/B clean
+ok: S4 r6912 third pair-identical (wall_s excluded)
+ok: S4 r6912 pair markers consistent (.third.done & CSV)
+ok: S4 r6912 third key == CSV key
+ok: S4 r6912 .third.done verdict/nodes/cap match CSV
+ok: S4 r6912 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6912 third 15M prefix A runlimit:cap INDET
+ok: S4 r6913 third A/B present at cap 15000000
+ok: S4 r6913 third A/B verdict/nodes == .third.done (2 @6068771)
+ok: S4 r6913 third A/B clean
+ok: S4 r6913 third pair-identical (wall_s excluded)
+ok: S4 r6913 pair markers consistent (.third.done & CSV)
+ok: S4 r6913 third key == CSV key
+ok: S4 r6913 .third.done verdict/nodes/cap match CSV
+ok: S4 r6913 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6914 third A/B present at cap 15000000
+ok: S4 r6914 third A/B verdict/nodes == .third.done (2 @6589639)
+ok: S4 r6914 third A/B clean
+ok: S4 r6914 third pair-identical (wall_s excluded)
+ok: S4 r6914 pair markers consistent (.third.done & CSV)
+ok: S4 r6914 third key == CSV key
+ok: S4 r6914 .third.done verdict/nodes/cap match CSV
+ok: S4 r6914 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6915 third A/B present at cap 15000000
+ok: S4 r6915 third A/B verdict/nodes == .third.done (2 @8218227)
+ok: S4 r6915 third A/B clean
+ok: S4 r6915 third pair-identical (wall_s excluded)
+ok: S4 r6915 pair markers consistent (.third.done & CSV)
+ok: S4 r6915 third key == CSV key
+ok: S4 r6915 .third.done verdict/nodes/cap match CSV
+ok: S4 r6915 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6916 third A/B present at cap 15000000
+ok: S4 r6916 third A/B verdict/nodes == .third.done (2 @3861544)
+ok: S4 r6916 third A/B clean
+ok: S4 r6916 third pair-identical (wall_s excluded)
+ok: S4 r6916 pair markers consistent (.third.done & CSV)
+ok: S4 r6916 third key == CSV key
+ok: S4 r6916 .third.done verdict/nodes/cap match CSV
+ok: S4 r6916 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6917 third A/B present at cap 15000000
+ok: S4 r6917 third A/B verdict/nodes == .third.done (2 @6251991)
+ok: S4 r6917 third A/B clean
+ok: S4 r6917 third pair-identical (wall_s excluded)
+ok: S4 r6917 pair markers consistent (.third.done & CSV)
+ok: S4 r6917 third key == CSV key
+ok: S4 r6917 .third.done verdict/nodes/cap match CSV
+ok: S4 r6917 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6918 third A/B present at cap 15000000
+ok: S4 r6918 third A/B verdict/nodes == .third.done (2 @4304774)
+ok: S4 r6918 third A/B clean
+ok: S4 r6918 third pair-identical (wall_s excluded)
+ok: S4 r6918 pair markers consistent (.third.done & CSV)
+ok: S4 r6918 third key == CSV key
+ok: S4 r6918 .third.done verdict/nodes/cap match CSV
+ok: S4 r6918 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6919 third A/B present at cap 15000000
+ok: S4 r6919 third A/B verdict/nodes == .third.done (2 @4655245)
+ok: S4 r6919 third A/B clean
+ok: S4 r6919 third pair-identical (wall_s excluded)
+ok: S4 r6919 pair markers consistent (.third.done & CSV)
+ok: S4 r6919 third key == CSV key
+ok: S4 r6919 .third.done verdict/nodes/cap match CSV
+ok: S4 r6919 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6920 third A/B present at cap 15000000
+ok: S4 r6920 third A/B verdict/nodes == .third.done (2 @7151987)
+ok: S4 r6920 third A/B clean
+ok: S4 r6920 third pair-identical (wall_s excluded)
+ok: S4 r6920 pair markers consistent (.third.done & CSV)
+ok: S4 r6920 third key == CSV key
+ok: S4 r6920 .third.done verdict/nodes/cap match CSV
+ok: S4 r6920 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6921 third A/B present at cap 30000000
+ok: S4 r6921 third A/B verdict/nodes == .third.done (1 @28293332)
+ok: S4 r6921 third A/B clean
+ok: S4 r6921 third pair-identical (wall_s excluded)
+ok: S4 r6921 pair markers consistent (.third.done & CSV)
+ok: S4 r6921 third key == CSV key
+ok: S4 r6921 .third.done verdict/nodes/cap match CSV
+ok: S4 r6921 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6921 third 15M prefix A runlimit:cap INDET
+ok: S4 r6922 third A/B present at cap 15000000
+ok: S4 r6922 third A/B verdict/nodes == .third.done (2 @10137944)
+ok: S4 r6922 third A/B clean
+ok: S4 r6922 third pair-identical (wall_s excluded)
+ok: S4 r6922 pair markers consistent (.third.done & CSV)
+ok: S4 r6922 third key == CSV key
+ok: S4 r6922 .third.done verdict/nodes/cap match CSV
+ok: S4 r6922 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6923 third A/B present at cap 15000000
+ok: S4 r6923 third A/B verdict/nodes == .third.done (2 @5610675)
+ok: S4 r6923 third A/B clean
+ok: S4 r6923 third pair-identical (wall_s excluded)
+ok: S4 r6923 pair markers consistent (.third.done & CSV)
+ok: S4 r6923 third key == CSV key
+ok: S4 r6923 .third.done verdict/nodes/cap match CSV
+ok: S4 r6923 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6924 third A/B present at cap 15000000
+ok: S4 r6924 third A/B verdict/nodes == .third.done (2 @3425183)
+ok: S4 r6924 third A/B clean
+ok: S4 r6924 third pair-identical (wall_s excluded)
+ok: S4 r6924 pair markers consistent (.third.done & CSV)
+ok: S4 r6924 third key == CSV key
+ok: S4 r6924 .third.done verdict/nodes/cap match CSV
+ok: S4 r6924 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6925 third A/B present at cap 15000000
+ok: S4 r6925 third A/B verdict/nodes == .third.done (2 @7235710)
+ok: S4 r6925 third A/B clean
+ok: S4 r6925 third pair-identical (wall_s excluded)
+ok: S4 r6925 pair markers consistent (.third.done & CSV)
+ok: S4 r6925 third key == CSV key
+ok: S4 r6925 .third.done verdict/nodes/cap match CSV
+ok: S4 r6925 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6926 third A/B present at cap 15000000
+ok: S4 r6926 third A/B verdict/nodes == .third.done (2 @7605066)
+ok: S4 r6926 third A/B clean
+ok: S4 r6926 third pair-identical (wall_s excluded)
+ok: S4 r6926 pair markers consistent (.third.done & CSV)
+ok: S4 r6926 third key == CSV key
+ok: S4 r6926 .third.done verdict/nodes/cap match CSV
+ok: S4 r6926 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6927 third A/B present at cap 15000000
+ok: S4 r6927 third A/B verdict/nodes == .third.done (2 @14301147)
+ok: S4 r6927 third A/B clean
+ok: S4 r6927 third pair-identical (wall_s excluded)
+ok: S4 r6927 pair markers consistent (.third.done & CSV)
+ok: S4 r6927 third key == CSV key
+ok: S4 r6927 .third.done verdict/nodes/cap match CSV
+ok: S4 r6927 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6928 third A/B present at cap 15000000
+ok: S4 r6928 third A/B verdict/nodes == .third.done (2 @10055063)
+ok: S4 r6928 third A/B clean
+ok: S4 r6928 third pair-identical (wall_s excluded)
+ok: S4 r6928 pair markers consistent (.third.done & CSV)
+ok: S4 r6928 third key == CSV key
+ok: S4 r6928 .third.done verdict/nodes/cap match CSV
+ok: S4 r6928 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6929 third A/B present at cap 15000000
+ok: S4 r6929 third A/B verdict/nodes == .third.done (2 @4688127)
+ok: S4 r6929 third A/B clean
+ok: S4 r6929 third pair-identical (wall_s excluded)
+ok: S4 r6929 pair markers consistent (.third.done & CSV)
+ok: S4 r6929 third key == CSV key
+ok: S4 r6929 .third.done verdict/nodes/cap match CSV
+ok: S4 r6929 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6930 third A/B present at cap 30000000
+ok: S4 r6930 third A/B verdict/nodes == .third.done (2 @21272615)
+ok: S4 r6930 third A/B clean
+ok: S4 r6930 third pair-identical (wall_s excluded)
+ok: S4 r6930 pair markers consistent (.third.done & CSV)
+ok: S4 r6930 third key == CSV key
+ok: S4 r6930 .third.done verdict/nodes/cap match CSV
+ok: S4 r6930 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6930 third 15M prefix A runlimit:cap INDET
+ok: S4 r6931 third A/B present at cap 15000000
+ok: S4 r6931 third A/B verdict/nodes == .third.done (2 @10456629)
+ok: S4 r6931 third A/B clean
+ok: S4 r6931 third pair-identical (wall_s excluded)
+ok: S4 r6931 pair markers consistent (.third.done & CSV)
+ok: S4 r6931 third key == CSV key
+ok: S4 r6931 .third.done verdict/nodes/cap match CSV
+ok: S4 r6931 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6932 third A/B present at cap 15000000
+ok: S4 r6932 third A/B verdict/nodes == .third.done (2 @4616344)
+ok: S4 r6932 third A/B clean
+ok: S4 r6932 third pair-identical (wall_s excluded)
+ok: S4 r6932 pair markers consistent (.third.done & CSV)
+ok: S4 r6932 third key == CSV key
+ok: S4 r6932 .third.done verdict/nodes/cap match CSV
+ok: S4 r6932 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6933 third A/B present at cap 15000000
+ok: S4 r6933 third A/B verdict/nodes == .third.done (2 @4993091)
+ok: S4 r6933 third A/B clean
+ok: S4 r6933 third pair-identical (wall_s excluded)
+ok: S4 r6933 pair markers consistent (.third.done & CSV)
+ok: S4 r6933 third key == CSV key
+ok: S4 r6933 .third.done verdict/nodes/cap match CSV
+ok: S4 r6933 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6934 third A/B present at cap 15000000
+ok: S4 r6934 third A/B verdict/nodes == .third.done (2 @11857213)
+ok: S4 r6934 third A/B clean
+ok: S4 r6934 third pair-identical (wall_s excluded)
+ok: S4 r6934 pair markers consistent (.third.done & CSV)
+ok: S4 r6934 third key == CSV key
+ok: S4 r6934 .third.done verdict/nodes/cap match CSV
+ok: S4 r6934 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6935 third A/B present at cap 15000000
+ok: S4 r6935 third A/B verdict/nodes == .third.done (2 @10283405)
+ok: S4 r6935 third A/B clean
+ok: S4 r6935 third pair-identical (wall_s excluded)
+ok: S4 r6935 pair markers consistent (.third.done & CSV)
+ok: S4 r6935 third key == CSV key
+ok: S4 r6935 .third.done verdict/nodes/cap match CSV
+ok: S4 r6935 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6936 third A/B present at cap 15000000
+ok: S4 r6936 third A/B verdict/nodes == .third.done (2 @6297139)
+ok: S4 r6936 third A/B clean
+ok: S4 r6936 third pair-identical (wall_s excluded)
+ok: S4 r6936 pair markers consistent (.third.done & CSV)
+ok: S4 r6936 third key == CSV key
+ok: S4 r6936 .third.done verdict/nodes/cap match CSV
+ok: S4 r6936 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6937 third A/B present at cap 15000000
+ok: S4 r6937 third A/B verdict/nodes == .third.done (2 @5697281)
+ok: S4 r6937 third A/B clean
+ok: S4 r6937 third pair-identical (wall_s excluded)
+ok: S4 r6937 pair markers consistent (.third.done & CSV)
+ok: S4 r6937 third key == CSV key
+ok: S4 r6937 .third.done verdict/nodes/cap match CSV
+ok: S4 r6937 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6938 third A/B present at cap 15000000
+ok: S4 r6938 third A/B verdict/nodes == .third.done (2 @8652177)
+ok: S4 r6938 third A/B clean
+ok: S4 r6938 third pair-identical (wall_s excluded)
+ok: S4 r6938 pair markers consistent (.third.done & CSV)
+ok: S4 r6938 third key == CSV key
+ok: S4 r6938 .third.done verdict/nodes/cap match CSV
+ok: S4 r6938 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6939 third A/B present at cap 15000000
+ok: S4 r6939 third A/B verdict/nodes == .third.done (2 @5676333)
+ok: S4 r6939 third A/B clean
+ok: S4 r6939 third pair-identical (wall_s excluded)
+ok: S4 r6939 pair markers consistent (.third.done & CSV)
+ok: S4 r6939 third key == CSV key
+ok: S4 r6939 .third.done verdict/nodes/cap match CSV
+ok: S4 r6939 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6940 third A/B present at cap 15000000
+ok: S4 r6940 third A/B verdict/nodes == .third.done (2 @5433824)
+ok: S4 r6940 third A/B clean
+ok: S4 r6940 third pair-identical (wall_s excluded)
+ok: S4 r6940 pair markers consistent (.third.done & CSV)
+ok: S4 r6940 third key == CSV key
+ok: S4 r6940 .third.done verdict/nodes/cap match CSV
+ok: S4 r6940 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6941 third A/B present at cap 15000000
+ok: S4 r6941 third A/B verdict/nodes == .third.done (2 @3446425)
+ok: S4 r6941 third A/B clean
+ok: S4 r6941 third pair-identical (wall_s excluded)
+ok: S4 r6941 pair markers consistent (.third.done & CSV)
+ok: S4 r6941 third key == CSV key
+ok: S4 r6941 .third.done verdict/nodes/cap match CSV
+ok: S4 r6941 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6942 third A/B present at cap 15000000
+ok: S4 r6942 third A/B verdict/nodes == .third.done (2 @3078646)
+ok: S4 r6942 third A/B clean
+ok: S4 r6942 third pair-identical (wall_s excluded)
+ok: S4 r6942 pair markers consistent (.third.done & CSV)
+ok: S4 r6942 third key == CSV key
+ok: S4 r6942 .third.done verdict/nodes/cap match CSV
+ok: S4 r6942 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6943 third A/B present at cap 15000000
+ok: S4 r6943 third A/B verdict/nodes == .third.done (2 @9281547)
+ok: S4 r6943 third A/B clean
+ok: S4 r6943 third pair-identical (wall_s excluded)
+ok: S4 r6943 pair markers consistent (.third.done & CSV)
+ok: S4 r6943 third key == CSV key
+ok: S4 r6943 .third.done verdict/nodes/cap match CSV
+ok: S4 r6943 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6944 third A/B present at cap 15000000
+ok: S4 r6944 third A/B verdict/nodes == .third.done (2 @5269721)
+ok: S4 r6944 third A/B clean
+ok: S4 r6944 third pair-identical (wall_s excluded)
+ok: S4 r6944 pair markers consistent (.third.done & CSV)
+ok: S4 r6944 third key == CSV key
+ok: S4 r6944 .third.done verdict/nodes/cap match CSV
+ok: S4 r6944 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6945 third A/B present at cap 15000000
+ok: S4 r6945 third A/B verdict/nodes == .third.done (2 @2829551)
+ok: S4 r6945 third A/B clean
+ok: S4 r6945 third pair-identical (wall_s excluded)
+ok: S4 r6945 pair markers consistent (.third.done & CSV)
+ok: S4 r6945 third key == CSV key
+ok: S4 r6945 .third.done verdict/nodes/cap match CSV
+ok: S4 r6945 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6946 third A/B present at cap 30000000
+ok: S4 r6946 third A/B verdict/nodes == .third.done (2 @18540774)
+ok: S4 r6946 third A/B clean
+ok: S4 r6946 third pair-identical (wall_s excluded)
+ok: S4 r6946 pair markers consistent (.third.done & CSV)
+ok: S4 r6946 third key == CSV key
+ok: S4 r6946 .third.done verdict/nodes/cap match CSV
+ok: S4 r6946 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6946 third 15M prefix A runlimit:cap INDET
+ok: S4 r6947 third A/B present at cap 15000000
+ok: S4 r6947 third A/B verdict/nodes == .third.done (2 @3527092)
+ok: S4 r6947 third A/B clean
+ok: S4 r6947 third pair-identical (wall_s excluded)
+ok: S4 r6947 pair markers consistent (.third.done & CSV)
+ok: S4 r6947 third key == CSV key
+ok: S4 r6947 .third.done verdict/nodes/cap match CSV
+ok: S4 r6947 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6948 third A/B present at cap 15000000
+ok: S4 r6948 third A/B verdict/nodes == .third.done (2 @5391676)
+ok: S4 r6948 third A/B clean
+ok: S4 r6948 third pair-identical (wall_s excluded)
+ok: S4 r6948 pair markers consistent (.third.done & CSV)
+ok: S4 r6948 third key == CSV key
+ok: S4 r6948 .third.done verdict/nodes/cap match CSV
+ok: S4 r6948 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6949 third A/B present at cap 15000000
+ok: S4 r6949 third A/B verdict/nodes == .third.done (2 @4836631)
+ok: S4 r6949 third A/B clean
+ok: S4 r6949 third pair-identical (wall_s excluded)
+ok: S4 r6949 pair markers consistent (.third.done & CSV)
+ok: S4 r6949 third key == CSV key
+ok: S4 r6949 .third.done verdict/nodes/cap match CSV
+ok: S4 r6949 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6950 third A/B present at cap 15000000
+ok: S4 r6950 third A/B verdict/nodes == .third.done (2 @2096790)
+ok: S4 r6950 third A/B clean
+ok: S4 r6950 third pair-identical (wall_s excluded)
+ok: S4 r6950 pair markers consistent (.third.done & CSV)
+ok: S4 r6950 third key == CSV key
+ok: S4 r6950 .third.done verdict/nodes/cap match CSV
+ok: S4 r6950 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6951 third A/B present at cap 15000000
+ok: S4 r6951 third A/B verdict/nodes == .third.done (2 @6862801)
+ok: S4 r6951 third A/B clean
+ok: S4 r6951 third pair-identical (wall_s excluded)
+ok: S4 r6951 pair markers consistent (.third.done & CSV)
+ok: S4 r6951 third key == CSV key
+ok: S4 r6951 .third.done verdict/nodes/cap match CSV
+ok: S4 r6951 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6952 third A/B present at cap 15000000
+ok: S4 r6952 third A/B verdict/nodes == .third.done (2 @8107003)
+ok: S4 r6952 third A/B clean
+ok: S4 r6952 third pair-identical (wall_s excluded)
+ok: S4 r6952 pair markers consistent (.third.done & CSV)
+ok: S4 r6952 third key == CSV key
+ok: S4 r6952 .third.done verdict/nodes/cap match CSV
+ok: S4 r6952 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6953 third A/B present at cap 15000000
+ok: S4 r6953 third A/B verdict/nodes == .third.done (2 @8469866)
+ok: S4 r6953 third A/B clean
+ok: S4 r6953 third pair-identical (wall_s excluded)
+ok: S4 r6953 pair markers consistent (.third.done & CSV)
+ok: S4 r6953 third key == CSV key
+ok: S4 r6953 .third.done verdict/nodes/cap match CSV
+ok: S4 r6953 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6954 third A/B present at cap 15000000
+ok: S4 r6954 third A/B verdict/nodes == .third.done (2 @4220454)
+ok: S4 r6954 third A/B clean
+ok: S4 r6954 third pair-identical (wall_s excluded)
+ok: S4 r6954 pair markers consistent (.third.done & CSV)
+ok: S4 r6954 third key == CSV key
+ok: S4 r6954 .third.done verdict/nodes/cap match CSV
+ok: S4 r6954 two-impl agreement (gate verdict == third verdict)
+ok: S4 r6955 third A/B present at cap 15000000
+ok: S4 r6955 third A/B verdict/nodes == .third.done (2 @3677611)
+ok: S4 r6955 third A/B clean
+ok: S4 r6955 third pair-identical (wall_s excluded)
+ok: S4 r6955 pair markers consistent (.third.done & CSV)
+ok: S4 r6955 third key == CSV key
+ok: S4 r6955 .third.done verdict/nodes/cap match CSV
+ok: S4 r6955 two-impl agreement (gate verdict == third verdict)
+== S5 k18cal calibration
+ok: S5 raw-k18cal structure: 2 gate passes + 1 third
+ok: S5 k18cal pp1 gate 88 legal, 15M, result=2 @2,794,769 (standard pin)
+ok: S5 k18cal pp2 gate 88 legal, 15M, result=2 @2,794,769 (standard pin)
+ok: S5 k18cal third 2 @3,206,199 (1,825,665) clean (standard pin)
+ok: S5 raw-k18cal == lane k18cal file re-derivation (9 lines byte-exact)
+ok: S5 k18cal.gate.ok == ok
+== S6 lane log consistency
+ok: S6 LANE20423_DONE present
+ok: S6 r6898 log gate line == .done (2 @3503225)
+ok: S6 r6898 log third line == .third.done (2 @4000585)
+ok: S6 r6899 log gate line == .done (2 @5256625)
+ok: S6 r6899 log third line == .third.done (2 @6054384)
+ok: S6 r6900 log gate line == .done (2 @13266019)
+ok: S6 r6900 log third line == .third.done (2 @15520747)
+ok: S6 r6901 log gate line == .done (2 @2079627)
+ok: S6 r6901 log third line == .third.done (2 @2356688)
+ok: S6 r6902 log gate line == .done (2 @2195136)
+ok: S6 r6902 log third line == .third.done (2 @2492342)
+ok: S6 r6903 log gate line == .done (2 @1640392)
+ok: S6 r6903 log third line == .third.done (2 @1833228)
+ok: S6 r6904 log gate line == .done (2 @2359893)
+ok: S6 r6904 log third line == .third.done (2 @2692560)
+ok: S6 r6905 log gate line == .done (2 @4389806)
+ok: S6 r6905 log third line == .third.done (2 @5089540)
+ok: S6 r6906 log gate line == .done (2 @3726247)
+ok: S6 r6906 log third line == .third.done (2 @4282709)
+ok: S6 r6907 log gate line == .done (2 @5755092)
+ok: S6 r6907 log third line == .third.done (2 @6623275)
+ok: S6 r6908 log gate line == .done (2 @15066255)
+ok: S6 r6908 log third line == .third.done (2 @17698706)
+ok: S6 r6908 log escalation line present
+ok: S6 r6909 log gate line == .done (2 @5181462)
+ok: S6 r6909 log third line == .third.done (2 @5984537)
+ok: S6 r6910 log gate line == .done (2 @3070506)
+ok: S6 r6910 log third line == .third.done (2 @3510525)
+ok: S6 r6911 log gate line == .done (2 @3554045)
+ok: S6 r6911 log third line == .third.done (2 @4062209)
+ok: S6 r6912 log gate line == .done (2 @16861962)
+ok: S6 r6912 log third line == .third.done (2 @19985876)
+ok: S6 r6912 log escalation line present
+ok: S6 r6913 log gate line == .done (2 @5257286)
+ok: S6 r6913 log third line == .third.done (2 @6068771)
+ok: S6 r6914 log gate line == .done (2 @5588357)
+ok: S6 r6914 log third line == .third.done (2 @6589639)
+ok: S6 r6915 log gate line == .done (2 @7030641)
+ok: S6 r6915 log third line == .third.done (2 @8218227)
+ok: S6 r6916 log gate line == .done (2 @3377953)
+ok: S6 r6916 log third line == .third.done (2 @3861544)
+ok: S6 r6917 log gate line == .done (2 @5337437)
+ok: S6 r6917 log third line == .third.done (2 @6251991)
+ok: S6 r6918 log gate line == .done (2 @3706171)
+ok: S6 r6918 log third line == .third.done (2 @4304774)
+ok: S6 r6919 log gate line == .done (2 @4009796)
+ok: S6 r6919 log third line == .third.done (2 @4655245)
+ok: S6 r6920 log gate line == .done (2 @6162342)
+ok: S6 r6920 log third line == .third.done (2 @7151987)
+ok: S6 r6921 log gate line == .done (1 @23876171)
+ok: S6 r6921 log third line == .third.done (1 @28293332)
+ok: S6 r6921 log escalation line present
+ok: S6 r6922 log gate line == .done (2 @8694952)
+ok: S6 r6922 log third line == .third.done (2 @10137944)
+ok: S6 r6923 log gate line == .done (2 @4854430)
+ok: S6 r6923 log third line == .third.done (2 @5610675)
+ok: S6 r6924 log gate line == .done (2 @2994984)
+ok: S6 r6924 log third line == .third.done (2 @3425183)
+ok: S6 r6925 log gate line == .done (2 @6288706)
+ok: S6 r6925 log third line == .third.done (2 @7235710)
+ok: S6 r6926 log gate line == .done (2 @6509638)
+ok: S6 r6926 log third line == .third.done (2 @7605066)
+ok: S6 r6927 log gate line == .done (2 @12132825)
+ok: S6 r6927 log third line == .third.done (2 @14301147)
+ok: S6 r6928 log gate line == .done (2 @8383034)
+ok: S6 r6928 log third line == .third.done (2 @10055063)
+ok: S6 r6929 log gate line == .done (2 @4050465)
+ok: S6 r6929 log third line == .third.done (2 @4688127)
+ok: S6 r6930 log gate line == .done (2 @17993466)
+ok: S6 r6930 log third line == .third.done (2 @21272615)
+ok: S6 r6930 log escalation line present
+ok: S6 r6931 log gate line == .done (2 @9023772)
+ok: S6 r6931 log third line == .third.done (2 @10456629)
+ok: S6 r6932 log gate line == .done (2 @4012130)
+ok: S6 r6932 log third line == .third.done (2 @4616344)
+ok: S6 r6933 log gate line == .done (2 @4290698)
+ok: S6 r6933 log third line == .third.done (2 @4993091)
+ok: S6 r6934 log gate line == .done (2 @10323532)
+ok: S6 r6934 log third line == .third.done (2 @11857213)
+ok: S6 r6935 log gate line == .done (2 @8822070)
+ok: S6 r6935 log third line == .third.done (2 @10283405)
+ok: S6 r6936 log gate line == .done (2 @5494263)
+ok: S6 r6936 log third line == .third.done (2 @6297139)
+ok: S6 r6937 log gate line == .done (2 @4870334)
+ok: S6 r6937 log third line == .third.done (2 @5697281)
+ok: S6 r6938 log gate line == .done (2 @7483345)
+ok: S6 r6938 log third line == .third.done (2 @8652177)
+ok: S6 r6939 log gate line == .done (2 @4973105)
+ok: S6 r6939 log third line == .third.done (2 @5676333)
+ok: S6 r6940 log gate line == .done (2 @4658738)
+ok: S6 r6940 log third line == .third.done (2 @5433824)
+ok: S6 r6941 log gate line == .done (2 @3009250)
+ok: S6 r6941 log third line == .third.done (2 @3446425)
+ok: S6 r6942 log gate line == .done (2 @2731189)
+ok: S6 r6942 log third line == .third.done (2 @3078646)
+ok: S6 r6943 log gate line == .done (2 @7684466)
+ok: S6 r6943 log third line == .third.done (2 @9281547)
+ok: S6 r6944 log gate line == .done (2 @4573599)
+ok: S6 r6944 log third line == .third.done (2 @5269721)
+ok: S6 r6945 log gate line == .done (2 @2499154)
+ok: S6 r6945 log third line == .third.done (2 @2829551)
+ok: S6 r6946 log gate line == .done (2 @15796515)
+ok: S6 r6946 log third line == .third.done (2 @18540774)
+ok: S6 r6946 log escalation line present
+ok: S6 r6947 log gate line == .done (2 @3095080)
+ok: S6 r6947 log third line == .third.done (2 @3527092)
+ok: S6 r6948 log gate line == .done (2 @4613128)
+ok: S6 r6948 log third line == .third.done (2 @5391676)
+ok: S6 r6949 log gate line == .done (2 @4188915)
+ok: S6 r6949 log third line == .third.done (2 @4836631)
+ok: S6 r6950 log gate line == .done (2 @1855023)
+ok: S6 r6950 log third line == .third.done (2 @2096790)
+ok: S6 r6951 log gate line == .done (2 @5905403)
+ok: S6 r6951 log third line == .third.done (2 @6862801)
+ok: S6 r6952 log gate line == .done (2 @6857128)
+ok: S6 r6952 log third line == .third.done (2 @8107003)
+ok: S6 r6953 log gate line == .done (2 @7222208)
+ok: S6 r6953 log third line == .third.done (2 @8469866)
+ok: S6 r6954 log gate line == .done (2 @3671812)
+ok: S6 r6954 log third line == .third.done (2 @4220454)
+ok: S6 r6955 log gate line == .done (2 @3195447)
+ok: S6 r6955 log third line == .third.done (2 @3677611)
+== S7 verify-report consistency
+ok: S7 verify-report counts == CSV-derived (win=1 r6921, loss=57, two_impl 58/58)
+
+CLOSURE_OK=940 CLOSURE_BAD=0

@@ -1,0 +1,44 @@
+[board] 400 lines of 8 points; 400 point labels 0..399
+[board] every point on exactly 8 lines: True
+[board] points covered: 400
+[board] distinct collinear pairs: 11200 ; max lines through a pair: 1
+[board] max intersection of two distinct lines: 1 (generalized quadrangle: 1)
+
+[partition] 4 blocks ['P1', 'P2', 'P3', 'P4'], sizes [100, 100, 100, 100]
+[partition] disjoint + covers all 400 points: True (400/400)
+[2-ovoid] P1  |S|=100  histogram={2: 400}  -> is 2-ovoid: True
+[2-ovoid] P2  |S|=100  histogram={2: 400}  -> is 2-ovoid: True
+[2-ovoid] P3  |S|=100  histogram={2: 400}  -> is 2-ovoid: True
+[2-ovoid] P4  |S|=100  histogram={2: 400}  -> is 2-ovoid: True
+
+[construction] union of two disjoint 2-ovoids P_i,P_j: for every line L,
+               |(Pi u Pj) ^ L| = |Pi ^ L| + |Pj ^ L| - |Pi ^ Pj ^ L| = 2+2-0 = 4,
+               because Pi and Pj are disjoint point sets. Hence a 4-ovoid.
+
+[4-ovoid] P1+P2     |S|=200  histogram={4: 400}  verified=True
+[4-ovoid] P1+P3     |S|=200  histogram={4: 400}  verified=True
+[4-ovoid] P1+P4     |S|=200  histogram={4: 400}  verified=True
+[4-ovoid] P2+P3     |S|=200  histogram={4: 400}  verified=True
+[4-ovoid] P2+P4     |S|=200  histogram={4: 400}  verified=True
+[4-ovoid] P3+P4     |S|=200  histogram={4: 400}  verified=True
+
+[construction] 6/6 unions are 4-ovoids
+
+[complement] complement of a 4-ovoid is a 4-ovoid (8-4=4). Pairs collapse:
+   complement of P1+P2     = P3+P4 : histogram={4: 400}
+   complement of P1+P3     = P2+P4 : histogram={4: 400}
+   complement of P1+P4     = P2+P3 : histogram={4: 400}
+   complement of P2+P3     = P1+P4 : histogram={4: 400}
+   complement of P2+P4     = P1+P3 : histogram={4: 400}
+   complement of P3+P4     = P1+P2 : histogram={4: 400}
+   -> the 6 unions form 3 complementary (antipodal) pairs; 6 distinct 4-ovoids.
+[distinct] distinct point sets among the 6: 6
+
+[spread] spread_w37.txt: 50 line indices, distinct=True
+[spread] pairwise disjoint: True ; covers 400 points
+[spread] P1+P2     |S ^ L| over the 50 spread lines = [4]
+[spread] P1+P3     |S ^ L| over the 50 spread lines = [4]
+[spread] P1+P4     |S ^ L| over the 50 spread lines = [4]
+[spread] P2+P3     |S ^ L| over the 50 spread lines = [4]
+[spread] P2+P4     |S ^ L| over the 50 spread lines = [4]
+[spread] P3+P4     |S ^ L| over the 50 spread lines = [4]

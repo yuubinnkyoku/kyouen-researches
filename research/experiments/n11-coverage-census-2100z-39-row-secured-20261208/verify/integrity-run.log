@@ -1,0 +1,19 @@
+# integrity run (2100Z census kit, 3 invocations 0-20/20-40/40-54)
+50 of 54 sections byte-identical to the live dirs at check time (~21:50Z).
+4 FAILs, all explained:
+- 14171 lane: file-list growth only (this session's own driver active at
+  check time; snap=63 live=65 done markers). Expected mid-flight drift.
+- 15601 lane: file-list growth (a PARALLEL session's driver is active on
+  this lane - r2807 third completed 21:33:04Z, r2808 started 21:33:06Z;
+  snap=55 live=56). Expected mid-flight drift; this census session does
+  not own that lane.
+- 14165 lane: file-list growth (a PARALLEL session's driver is active -
+  r5818 30M gate done 21:29:55Z; snap=44 live=45). Expected mid-flight
+  drift; this census session does not own that lane.
+- r1572 battery: FALSE POSITIVE of the single-file tail format. The
+  section was gathered when the dir held exactly one marker (r1572.done),
+  and 'tail -n +1' on a single file emits no '==> name <==' header, so the
+  integrity parser counts 0 files (snap=0) vs 1 live file. Direct
+  content comparison: section line 2 == live r1572.done bytes
+  ('1 32567492 100000000') - identical. No content discrepancy.
+No quiescent section drifted.

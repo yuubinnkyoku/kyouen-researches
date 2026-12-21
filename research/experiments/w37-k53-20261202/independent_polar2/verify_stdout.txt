@@ -1,0 +1,28 @@
+research/experiments/w37-k53-20261202/independent_theory4/m2_q3.json::indicator q=3 m=2 |S|=  20 M3=     1440 T3=      60 K4=      10 all_ok=True
+research/experiments/w37-k53-20261202/independent_segre/w35_m2_q3.json::points q=3 m=2 |S|=  20 M3=     1440 T3=      60 K4=      10 all_ok=True
+research/experiments/w37-k53-20261202/independent_theory4/m3_q5.json::indicator q=5 m=3 |S|=  78 M3=    28080 T3=    1820 K4=     779 all_ok=True
+research/experiments/w37-k53-20261202/independent_ladder37/calib_q5_m2.json::points q=5 m=2 |S|=  52 M3=    11440 T3=     520 K4=      84 all_ok=True
+research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json::parts[1] q=7 m=2 |S|= 100 M3=    44800 T3=    2100 K4=     390 all_ok=True
+research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json::parts[2] q=7 m=2 |S|= 100 M3=    44800 T3=    2100 K4=     390 all_ok=True
+research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json::parts[3] q=7 m=2 |S|= 100 M3=    44800 T3=    2100 K4=     390 all_ok=True
+research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json::parts[4] q=7 m=2 |S|= 100 M3=    44800 T3=    2100 K4=     390 all_ok=True
+research/experiments/w37-k53-20261202/m4_from_2ovoids.json::example_points q=7 m=4 |S|= 200 M3=   224000 T3=   18200 K4=   12686 all_ok=True
+research/experiments/w37-k53-20261202/independent_m3/m4_41.json::points q=7 m=4 |S|= 200 M3=   224000 T3=   18200 K4=   12464 all_ok=True
+research/experiments/w37-k53-20261202/independent_m3/m4_42.json::points q=7 m=4 |S|= 200 M3=   224000 T3=   18200 K4=   12378 all_ok=True
+research/experiments/w37-k53-20261202/independent_m3/m2_32.json::points q=7 m=2 |S|= 100 M3=    44800 T3=    2100 K4=     402 all_ok=True
+
+order-4 moment K4 by (q,m) group (set-dependence test):
+  (q,m)=(3, 2): 2 witness(es), K4 values = [10]  all equal so far
+  (q,m)=(5, 2): 1 witness(es), K4 values = [84]  all equal so far
+  (q,m)=(5, 3): 1 witness(es), K4 values = [779]  all equal so far
+  (q,m)=(7, 2): 5 witness(es), K4 values = [390, 402]  SET-DEPENDENT
+  (q,m)=(7, 4): 3 witness(es), K4 values = [12378, 12464, 12686]  SET-DEPENDENT
+
+direct general-position 4-subset check:
+  research/experiments/w37-k53-20261202/independent_theory4/m2_q3.json::indicator: D=3375 vs relation 3375 -> OK
+  research/experiments/w37-k53-20261202/independent_segre/w35_m2_q3.json::points: D=3375 vs relation 3375 -> OK
+  research/experiments/w37-k53-20261202/independent_theory4/m3_q5.json::indicator: D=1135870 vs relation 1135870 -> OK
+  research/experiments/w37-k53-20261202/independent_ladder37/calib_q5_m2.json::points: D=217845 vs relation 217845 -> OK
+
+notes: ['NO-POINTSETS research/experiments/w37-k53-20261202/independent_m4_construct/four_ovoids.json', 'NOT-MOVOID research/experiments/w37-k53-20261202/independent_k3_push/wit_2ovoid_found.json points line counts=[1, 2, 3, 4, 5, 6]', 'NO-POINTSETS research/experiments/w37-k53-20261202/two_double_planes_q5.json', 'NO-POINTSETS research/experiments/w37-k53-20261202/two_double_planes_q7.json', 'NOT-MOVOID research/experiments/w37-k53-20261202/independent_m3/ctl_m2.json points line counts=[1, 2, 3]', 'NOT-MOVOID research/experiments/w37-k53-20261202/independent_m3/ctl_m4.json points line counts=[3, 4, 5]', 'NO-POINTSETS research/experiments/w37-k53-20261202/independent_ladder37/witnesses.json', 'SKIP q=2 research/experiments/w37-k53-20261202/independent_census55/class_c.json multiplicities', 'NOT-MOVOID research/experiments/w37-k53-20261202/independent_census55/class_c.json apex_multiplicity_values line counts=[0, 1]']
+wrote verify_second_order.json

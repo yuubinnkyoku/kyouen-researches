@@ -1,0 +1,89 @@
+{
+ "milp_model_sanity_order_5_5": {
+  "order": [
+   5,
+   5
+  ],
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "feasible": true
+ },
+ "stabiliser_stored_2ovoid": {
+  "n_matrices": 8,
+  "n_projective": 4,
+  "orbit_size": 1170000,
+  "meta": {
+   "n_correspondences": 216,
+   "seconds": 1.21,
+   "anchor": [
+    0,
+    87
+   ]
+  },
+  "seconds": 1.21
+ },
+ "stabiliser_3ovoid": {
+  "n_matrices": 2,
+  "n_projective": 1,
+  "orbit_size": 4680000,
+  "meta": {
+   "n_correspondences": 3536,
+   "seconds": 16.05,
+   "anchor": [
+    0,
+    116
+   ]
+  },
+  "seconds": 16.05
+ },
+ "stabiliser_new_2ovoid_same_orbit": {
+  "n_matrices": 8,
+  "n_projective": 4,
+  "orbit_size": 1170000,
+  "meta": {
+   "n_correspondences": 216,
+   "seconds": 1.7,
+   "anchor": [
+    0,
+    63
+   ]
+  },
+  "seconds": 1.7
+ },
+ "stabiliser_new_2ovoid_other_orbit": {
+  "n_matrices": 12,
+  "n_projective": 6,
+  "orbit_size": 780000,
+  "meta": {
+   "n_correspondences": 216,
+   "seconds": 1.59,
+   "anchor": [
+    0,
+    72
+   ]
+  },
+  "seconds": 1.59
+ },
+ "four_point_sets_in_nonisotropic_2spaces": {
+  "n_sets": 9750,
+  "hist": {
+   "0": 2298,
+   "1": 3288,
+   "2": 2868,
+   "3": 1208,
+   "4": 88
+  },
+  "constant": false
+ },
+ "data": {
+  "same_orbit_indices": [
+   0
+  ],
+  "other_orbit_indices": [
+   1,
+   2,
+   3,
+   4
+  ]
+ }
+}

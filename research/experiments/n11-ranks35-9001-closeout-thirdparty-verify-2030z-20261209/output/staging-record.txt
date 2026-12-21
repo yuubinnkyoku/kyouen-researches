@@ -1,0 +1,24 @@
+# staging-record.txt -- third-party run of the pinned ranks35 closeout verifier, class 9001
+# second host: Vibe upgraded sandbox (bash 5.x, LC_ALL unset outside the verifier, which sets LC_ALL=C itself)
+# primary data: the synced lane directory under the shared knowledge root
+#   /home/user/knowledge/kyouen-research/_n11-186th-class9001-lane (LANE9001_DONE 20:03:35Z per lane9001.log);
+#   NOT repo-published blobs -- the mount session's own 9001 closeout kit was NOT yet published at verification
+#   time (main head 53e2b8b0, 20:15:45Z). Cross-check against that kit's published raws remains open for the
+#   chain owner / next session.
+verifier: verify_closeout_ranks35.sh
+verifier sha256: c083eeb69f49633b28dc017ea03edc98ae521fc0d4130920c9e0179bbfd24cff
+verifier provenance: staged in the 1950z session from the published ranks 3-5 closeout verifier kit
+  (commits 4986b377 + e3afc818, published script-first BEFORE any of the three lanes launched); sha re-verified
+  at run time here (matches the 1650z kit MANIFEST pin) and bash -n OK.
+preanalysis pins file: staged zero-transcription from main (batched fetch -> saved tool-result JSON -> jq -j)
+  to research/experiments/n11-next-lanes-preanalysis-1600z-20261209/output/ranks3-5-backward-dup-pins.txt
+  under the knowledge root (the verifier's P5 path), 2,998 bytes,
+  sha256 a61123b2b3a8c57ccb0b3e1e04a1a170ec30c4230acc95e12c20225248ae7b99 (== PINKIT_SHA, PIN-MATCH).
+runs: bash verify_closeout_ranks35.sh 9001, twice, 2026-12-09 ~20:23-20:28Z
+  run1: exit 0, stderr empty, output 25,340 bytes
+  run2: exit 0, stderr empty, output 25,340 bytes
+  cmp run1 run2: byte-identical; sha256 (both) 96f65e9e9c2a9798e42d89428b9be1b4e259831c020371488ddecf3e879a6842
+  (a first attempt was cut by the session's 120s bash timeout mid-S7 with 580 PASS 0 FAIL already printed;
+   the complete pair above was re-run under a 300s window -- no other difference)
+summary line (both runs): SUMMARY CLOSEOUT9001V1_OK=588 BAD=0
+counts: PASS=588 FAIL=0 STATE=66

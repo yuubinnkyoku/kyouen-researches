@@ -1,0 +1,52 @@
+n11 143rd host kit 7: second-host verification of the 138th
+host kit 4 (second-host of the 136th kit 1, closeout window
+(82cd61b6, b154f8d2]) - live re-collection with author-date
+normalization, fresh mirror and live re-execution of the
+136th kit 1 verifier
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 138th kit 4 payload sha256-exact against its MANIFEST (4 files incl. session log)] PASS  4 entries
+[1.1 138th verifier re-run unchanged twice: rc=0 both] PASS
+[1.2 the two runs byte-identical] PASS
+[1.3 runs byte-identical to the published output/second-host-verification.txt] PASS
+[1.4 published output sha256 pin] PASS
+[2.1 136th kit 1 payload sha256-exact against its own MANIFEST (7 files incl. session log)] PASS  7 entries
+[2.2 136th kit 1 payload sha256-exact against the 138th verifier's PAYLOAD_SHA256 pins (importlib)] PASS  7 pins
+[2.3 run1 and run2 captures carry the same sha256] PASS
+[3.1 the 134th kit 3's 5 files re-fetched from main are git-blob-sha1-exact] PASS  5 pins
+[3.2 the 3 run-time inputs sha256-exact against the MIRROR_OUTPUT_SHA256 pins] PASS
+[3.3 8 unique mirror paths, none inside the window LIVE_RECOL] PASS
+[4.1 136th kit 1 script re-run unchanged with the mirror as <repo_root> twice: rc=0 both] PASS
+[4.2 the two runs byte-identical] PASS
+[4.3 runs byte-identical to the published output/second-host-verification.txt] PASS
+[4.4 published output sha256 pin] PASS
+[5.1 this host's live RECOL equals the 138th verifier's embedded LIVE_RECOL in every field (importlib; author dates for the 4 web-UI commits)] PASS
+[5.2 243/243 path-instances in both collections] PASS  243
+[5.3 author-date normalization non-vacuous: exactly 4 commits with author != committer dates] PASS
+[6.1 addsSum == stats.additions 17/17] PASS
+[6.2 raw window addsSum 20854] PASS
+[6.3 raw window delsSum 24, 5 commits with real deletions] PASS
+[6.4 timestamps strictly increasing (chronological), first b5cc5020, last the right bound] PASS
+[7.1 commit 986c35fa present once, 64 files, 2026 adds] PASS
+[7.2 this host's live perPage=30 pagination reproduces the published 30+30+4] PASS
+[8.T1a the bump applies] PASS
+[8.T1 bumped stats.additions 30->31 makes the 138th verifier fail (rc=1)] PASS  rc=1
+[8.T2a the drop applies exactly once] PASS
+[8.T2 dropped path-instance makes the 138th verifier fail (rc=1)] PASS  rc=1
+[8.T3a the pin tamper applies] PASS
+[8.T3 tampered payload pin makes the 138th verifier fail (rc=1)] PASS  rc=1
+[8.T4a the mirror-pin tamper applies] PASS
+[8.T4 tampered mirror pin makes the 138th verifier fail (rc=1)] PASS  rc=1
+[8.T5a the author-date swap applies] PASS
+[8.T5 swapped author dates make the 138th verifier fail (rc=1)] PASS  rc=1
+[8.T6a the pagination tamper applies] PASS
+[8.T6 tampered pagination constant makes the 138th verifier fail (rc=1)] PASS  rc=1
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits session-chain integrity and published arithmetic
+only; no measurement was made and no verdict was consumed.

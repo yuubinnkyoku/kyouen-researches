@@ -1,0 +1,25 @@
+doily profile: {'points': 15, 'lines': 15, 'points_per_line': [3], 'lines_per_point': [3], 'max_lines_through_point_pair': 1, 'collinear_pairs': 45, 'collinear_partners': [2]}
+w33   profile: {'points': 40, 'lines': 40, 'points_per_line': [4], 'lines_per_point': [4], 'max_lines_through_point_pair': 1, 'collinear_pairs': 240, 'collinear_partners': [3]}
+recorded doily board: {'distinct_collinear_pairs': 45, 'lines': 15, 'lines_per_point': [3], 'max_lines_through_point_pair': 1, 'non_collinear_pairs': 60, 'points': 15, 'points_per_line': [3]}
+recorded w33   board: {'collinear_pairs': 240, 'collinear_partners': [12], 'lines': 40, 'lines_per_point': [4], 'max_lines_through_point_pair': 1, 'points': 40, 'points_per_line': [4]}
+double-count identity (q+1)|S| = sum_L |S cap L| over 2000 random S per board: True
+doily s=1: n_safe=192 K=5 ceiling=5 attained=True perfect@5=6
+doily s=2: n_safe=7945 K=10 ceiling=10 attained=True perfect@10=6
+w33 s=1: n_safe=40055 K=7 ceiling=10 attained=False perfect@10=0
+spectrum match doily_s1: True  (mine K=5, recorded K=5)
+spectrum match doily_s2: True  (mine K=10, recorded K=10)
+spectrum match w33_s1: True  (mine K=7, recorded K=7)
+  doily s=1: ceiling=5 K=5 within=True
+  doily s=2: ceiling=10 K=10 within=True
+  doily s=3: ceiling=15 K=None within=True
+  w33 s=1: ceiling=10 K=7 within=True
+  w33 s=2: ceiling=20 K=None within=True
+  w33 s=3: ceiling=30 K=29 within=True
+  q=2: v=15 v/2=7.5 (q+1)/2=1.5 q^2+1 parity=1
+  q=3: v=40 v/2=20.0 (q+1)/2=2.0 q^2+1 parity=0
+  q=4: v=85 v/2=42.5 (q+1)/2=2.5 q^2+1 parity=1
+  q=5: v=156 v/2=78.0 (q+1)/2=3.0 q^2+1 parity=0
+  q=6: v=259 v/2=129.5 (q+1)/2=3.5 q^2+1 parity=1
+  q=7: v=400 v/2=200.0 (q+1)/2=4.0 q^2+1 parity=0
+  q=8: v=585 v/2=292.5 (q+1)/2=4.5 q^2+1 parity=1
+ALL CHECKS PASS

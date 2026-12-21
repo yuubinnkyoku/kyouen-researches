@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "kit": "circle-70-closure-xcheck-2010z-20261216",
+  "generated": "2026-12-16T20:14:55.541672Z",
+  "allPass": true,
+  "checks": 5
+ },
+ "allPass": true,
+ "conclusion": "CENSUS2010Z_OK: published census layer n=3..13 is complete (independent triple-based enumeration incl. census-deficit n=13, no half-integer-center assumption)",
+ "checks": [
+  {
+   "name": "CEN1-PERN-COUNTS",
+   "pass": true,
+   "data": {
+    "3": 34,
+    "4": 223,
+    "5": 997,
+    "6": 3402,
+    "7": 9141,
+    "8": 21665,
+    "9": 46390,
+    "10": 90874,
+    "11": 167539,
+    "12": 293443,
+    "13": 487082
+   }
+  },
+  {
+   "name": "CEN2-M5TOTAL",
+   "pass": true,
+   "data": {
+    "per_n": {
+     "3": 0,
+     "4": 5,
+     "5": 25,
+     "6": 75,
+     "7": 167,
+     "8": 326,
+     "9": 726,
+     "10": 1302,
+     "11": 2074,
+     "12": 3266,
+     "13": 5063
+    },
+    "total": 7966
+   }
+  },
+  {
+   "name": "CEN3-CORNER-LE2",
+   "pass": true,
+   "data": {
+    "m5_circles_checked": 13029,
+    "corner_le2_violations": 0
+   }
+  },
+  {
+   "name": "CEN4-NONHALT-STRUCTURE",
+   "pass": true,
+   "data": {
+    "per_n_nonhalf": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0,
+     "8": 0,
+     "9": 36,
+     "10": 124,
+     "11": 240,
+     "12": 416,
+     "13": 756
+    },
+    "denominators": {
+     "4": 688,
+     "6": 808,
+     "3": 72,
+     "14": 4
+    },
+    "note": "m>=5 circles with non-half-integer centers exist from n=9; published census counts include them (CEN-1/CEN-2) so the published censuses are complete; future census enumerations must not assume half-integer centers"
+   }
+  },
+  {
+   "name": "CEN5-N13-CORNER-CLASSES",
+   "pass": true,
+   "data": {
+    "n13_m5_by_corner": {
+     "1": 648,
+     "2": 48,
+     "0": 4367
+    }
+   }
+  }
+ ]
+}

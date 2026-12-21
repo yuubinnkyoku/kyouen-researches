@@ -1,0 +1,44 @@
+r2182 re-measurement prediction (pinned 2026-12-09 ~18:1xZ, BEFORE any re-measurement)
+================================================================================
+
+Row r2182 (class 1016, _n11-172nd-class1016-lane, rows r2166..r2220).
+Status: EXCLUDED from the 1815Z delta census (its raws died with the dead
+gen-2/gen-4/gen-5 drivers); re-measurement is required before class 1016 can
+count 55/55. This file pins what a fresh deterministic re-measurement must
+produce, so the reclaim session can machine-check it instead of trusting the
+lost raws.
+
+GATE (strong evidence; the decisive part of the pin)
+  expected done-marker: `2 26230967 30000000`
+    (LOSS(2), 26,230,967 df-pn nodes, cap 30,000,000; space-marker form
+    identical to 5746's 30M-escalated rows, e.g. r5397 `2 20536013 30000000`,
+    machine-verified in the 1445Z snapshot this session)
+  evidence:
+    - gen-2 30M-escalation passes pp1-3 all `95,0,30000000,2,26230967`
+      node-exact, `# replay_done` present (PUBLISHED: reclaim claim
+      research/log/2026-12-09-n11-lane1016-reclaim-1700z.md, commit 91936205);
+    - pp4 completed node-exact in the gen-4 driver (17:0xZ session record;
+      raws lost with the 17:30Z sandbox death -- DISCLOSED as
+      session-recorded only, not independently re-readable).
+  obligation: a fresh 4/4 run must reproduce all four passes node-exactly
+  (deterministic df-pn) and write the marker above. Any deviation is a
+  WIN/LOSS conflict signal: halt, do not adopt, escalate to the chain owner.
+
+THIRD (weaker evidence; form-level pin only -- DISCLOSED)
+  expected: INDET at the 30M cap, done-marker form
+    `0 30000001 30000000 indef`
+    (the canonical INDET third form: all 56 INDET third markers in the
+    1445Z snapshot are byte-identical to this line, machine-verified this
+    session; INDET markers carry no per-run node signature beyond the
+    cap-exhaustion convention, so this is a form pin, not a node pin)
+  evidence: gen-4 third runs at 15M and 30M both INDET (17:0xZ session
+  record; raws lost -- session-recorded only, DISCLOSED).
+  if reproduced INDET: r2182 is gate-decided / third-INDEF, so class 1016
+  would be 55/55 measured (row-secured, markers present) but 54/55 two-impl
+  row-closed; r2182 becomes an external-battery candidate for the third
+  side. This does not change the queue-drain row/key arithmetic (INDET
+  markers count as raw rows in the census parser).
+
+No verdict is consumed here; the row remains adoption-pending scratch;
+WIN/LOSS adjudication is chain-owner only. 11x11 empty board: UNKNOWN.
+check.py/build.py not run (no repo checkout; standing convention disclosure).

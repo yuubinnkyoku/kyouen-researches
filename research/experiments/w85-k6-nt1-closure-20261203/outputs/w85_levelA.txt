@@ -1,0 +1,7 @@
+w85 levelA: identity checks over all prime powers q <= 100000
+checks per field: N_T1(E0) integer&>=0; N_T1(E0) == N_T1(Burnside residual);
+  type-sum(all 13) == N6PGL(Burnside); G_split(explicit with E0-N_T1) == N6PSL - N6PGL;
+  all type counts integer & >= 0; char2: N6PSL == N6PGL
+fields: 9700 (odd 9684 / even 16), 271 ms
+max N_T1 in range: 1388180677215
+PASS: all identities hold on every field

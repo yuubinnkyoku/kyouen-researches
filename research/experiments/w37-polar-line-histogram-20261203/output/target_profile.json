@@ -1,0 +1,183 @@
+{
+ "q": 7,
+ "points": 400,
+ "isotropic_lines": 400,
+ "polar_lines": 2450,
+ "polar_lines_per_point": 49,
+ "profiles": {
+  "1": {
+   "m": 1,
+   "size": 50,
+   "symmetry": "n_j = n_{2-j}",
+   "max_polar_intersection": 2,
+   "n_j_zero_above": 2,
+   "forced_lower_bound_on_every_polar_line": 0,
+   "sum_n_j": 2450,
+   "sum_j_n_j": 2450,
+   "sum_C2_n_j": 1225,
+   "inner_degree_in_S": 0,
+   "plane_counts": {
+    "p_in_S": 1,
+    "p_not_in_S": 8
+   }
+  },
+  "2": {
+   "m": 2,
+   "size": 100,
+   "symmetry": "n_j = n_{4-j}",
+   "max_polar_intersection": 4,
+   "n_j_zero_above": 4,
+   "forced_lower_bound_on_every_polar_line": 0,
+   "sum_n_j": 2450,
+   "sum_j_n_j": 4900,
+   "sum_C2_n_j": 4550,
+   "inner_degree_in_S": 8,
+   "plane_counts": {
+    "p_in_S": 9,
+    "p_not_in_S": 16
+   }
+  },
+  "3": {
+   "m": 3,
+   "size": 150,
+   "symmetry": "n_j = n_{6-j}",
+   "max_polar_intersection": 6,
+   "n_j_zero_above": 6,
+   "forced_lower_bound_on_every_polar_line": 0,
+   "sum_n_j": 2450,
+   "sum_j_n_j": 7350,
+   "sum_C2_n_j": 9975,
+   "inner_degree_in_S": 16,
+   "plane_counts": {
+    "p_in_S": 17,
+    "p_not_in_S": 24
+   }
+  },
+  "4": {
+   "m": 4,
+   "size": 200,
+   "symmetry": "n_j = n_{8-j}",
+   "max_polar_intersection": 8,
+   "n_j_zero_above": 8,
+   "forced_lower_bound_on_every_polar_line": 0,
+   "sum_n_j": 2450,
+   "sum_j_n_j": 9800,
+   "sum_C2_n_j": 17500,
+   "inner_degree_in_S": 24,
+   "plane_counts": {
+    "p_in_S": 25,
+    "p_not_in_S": 32
+   }
+  },
+  "5": {
+   "m": 5,
+   "size": 250,
+   "symmetry": "n_j = n_{10-j}",
+   "max_polar_intersection": 8,
+   "n_j_zero_above": 10,
+   "forced_lower_bound_on_every_polar_line": 2,
+   "sum_n_j": 2450,
+   "sum_j_n_j": 12250,
+   "sum_C2_n_j": 27125,
+   "inner_degree_in_S": 32,
+   "plane_counts": {
+    "p_in_S": 33,
+    "p_not_in_S": 40
+   }
+  },
+  "6": {
+   "m": 6,
+   "size": 300,
+   "symmetry": "n_j = n_{12-j}",
+   "max_polar_intersection": 8,
+   "n_j_zero_above": 12,
+   "forced_lower_bound_on_every_polar_line": 4,
+   "sum_n_j": 2450,
+   "sum_j_n_j": 14700,
+   "sum_C2_n_j": 38850,
+   "inner_degree_in_S": 40,
+   "plane_counts": {
+    "p_in_S": 41,
+    "p_not_in_S": 48
+   }
+  },
+  "7": {
+   "m": 7,
+   "size": 350,
+   "symmetry": "n_j = n_{14-j}",
+   "max_polar_intersection": 8,
+   "n_j_zero_above": 14,
+   "forced_lower_bound_on_every_polar_line": 6,
+   "sum_n_j": 2450,
+   "sum_j_n_j": 17150,
+   "sum_C2_n_j": 52675,
+   "inner_degree_in_S": 48,
+   "plane_counts": {
+    "p_in_S": 49,
+    "p_not_in_S": 56
+   }
+  },
+  "8": {
+   "m": 8,
+   "size": 400,
+   "symmetry": "n_j = n_{16-j}",
+   "max_polar_intersection": 8,
+   "n_j_zero_above": 16,
+   "forced_lower_bound_on_every_polar_line": 8,
+   "sum_n_j": 2450,
+   "sum_j_n_j": 19600,
+   "sum_C2_n_j": 68600,
+   "inner_degree_in_S": 56,
+   "plane_counts": {
+    "p_in_S": 57,
+    "p_not_in_S": 64
+   }
+  }
+ },
+ "m3_linear_system": {
+  "equations": [
+   "2(n0+n1+n2) + n3 = 2450",
+   "9 n0 + 4 n1 + n2 = 2625  (equivalent to the C(j,2) relation; the third moment adds nothing)"
+  ],
+  "solutions_nonneg_integer": 55089,
+  "examples": [
+   [
+    0,
+    467,
+    757,
+    2
+   ],
+   [
+    0,
+    468,
+    753,
+    8
+   ],
+   [
+    0,
+    469,
+    749,
+    14
+   ],
+   [
+    290,
+    3,
+    3,
+    1858
+   ],
+   [
+    291,
+    0,
+    6,
+    1856
+   ],
+   [
+    291,
+    1,
+    2,
+    1862
+   ]
+  ],
+  "conclusion": "the polar-pair theorem cuts j<=6 but leaves a non-empty family; no exclusion"
+ }
+}

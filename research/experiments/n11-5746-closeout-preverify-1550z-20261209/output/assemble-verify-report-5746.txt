@@ -1,0 +1,8 @@
+rows_total=58 measured=58 pending=0
+win=14 loss=44 indef=0
+win_rows=[5391, 5402, 5405, 5412, 5422, 5429, 5430, 5431, 5433, 5440, 5441, 5443, 5445, 5447]
+indef_rows=[]
+pending_rows=[]
+two_impl_measured=58 agree=58
+dupkey cross-check: intra 0; cross vs rows 1..5389 = 6 (r5390 = r140 [ledger LOSS(2)]; r5391 = r178 [ledger WIN(1)]; r5412 = r360 [ledger WIN(1)]; r5442 = r487 [ledger LOSS(2)]; r5443 = r491 [ledger WIN(1)]; r5445 = r384 [ledger WIN(1)]; all six anchors ledger-measured (r544end.cache), no lane .done on the mount at prep 2026-12-08, so the six segment rows are first lane measurements and fresh-run cross-check anchors vs the ledger; forward duplicates 0; string-compared, machine-checked at prep by awk and python independent derivations; re-checkable via the awk one-liner in the lane README)
+BAD=0

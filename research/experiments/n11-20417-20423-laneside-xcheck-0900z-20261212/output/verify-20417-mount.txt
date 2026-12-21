@@ -1,0 +1,16 @@
+verify_laneside.py (third-party, 0900z session) lane=20417
+mode: live mount /home/user/knowledge/kyouen-research/_n11-182nd-class20417-lane/output
+OK k18cal gate marker present (lane-side calibration)
+NOTE facts file: 58 rows read
+OK pinned worklist sha256 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa
+OK ROW r6849 (OB-a r6849==r842 (class 16901)) -- gate 4/4 node-exact @15000000 86,0,15000000,2,6115460 (wall_s excluded)
+OK ROW r6849 (OB-a r6849==r842 (class 16901)) -- third A/B pair-identical @15000000 result=2 nodes=7010880 clean (wall_s excluded)
+OK ROW r6851 (OB-b r6851==r1995 (class 16686, 0535z stale-README correction pin)) -- gate 4/4 node-exact @15000000 92,0,15000000,2,4159179 (wall_s excluded)
+OK ROW r6851 (OB-b r6851==r1995 (class 16686, 0535z stale-README correction pin)) -- third A/B pair-identical @15000000 result=2 nodes=4778031 clean (wall_s excluded)
+OK ROW r6869 (OB-c r6869==r6723 (class 18683, 0700z FW4 pin)) -- gate 4/4 node-exact @15000000 98,0,15000000,2,4719242 (wall_s excluded)
+OK ROW r6869 (OB-c r6869==r6723 (class 18683, 0700z FW4 pin)) -- third A/B pair-identical @15000000 result=2 nodes=5449443 clean (wall_s excluded)
+PENDING ROW r6876 (OB-d r6876==r6838 (class 19299, 0835z forward pin b65252c5)) -- lane raws not landed yet (no claim)
+PENDING ROW r6884 (OB-e r6884==r912 (class 19749)) -- lane raws not landed yet (no claim)
+PENDING ROW r6894 (r6894==r8248 (class 20418, unmeasured partner)) -- not landed yet (record-only, no pin)
+PENDING ROW r6896 (r6896==r6951 (class 20423 mutual pair, r1717 intra-block)) -- not landed yet (record-only, no pin)
+FINAL20417LANESIDE_OK=3 BAD=0 PENDING=4

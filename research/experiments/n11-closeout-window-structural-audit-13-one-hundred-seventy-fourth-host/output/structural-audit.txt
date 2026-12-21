@@ -1,0 +1,12 @@
+PASS 1.window n=17 boundary=c05e2e41 end=e648e910
+PASS 2.addsSum addsSum==additions 17/17 raw_nulls=0
+PASS 3.delsSum delsSum==deletions 17/17
+PASS 4.timestamps reversals=0 ties=0 (strictly increasing)
+PASS 5.linear merges=0 multi_ns=0
+PASS 6.totals add=24462 del=23 paths=258 added=241 modified=17
+PASS 7.coverage added_paths=241 blob_records=241 unique=241 set_equal=True
+PASS 8.blob sha_exact=241/241 line_exact=241/241 non_ok=0
+PASS 9.bytes bytes=852342
+PASS 10.selfclaim header n=241 sha=241 line=241 bytes=852342
+INFO log_less_commits=9 (legal multi-part lane pattern, disclosed)
+FAILURES: 0

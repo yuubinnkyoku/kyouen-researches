@@ -1,0 +1,7 @@
+# verify_18683_forward_battery.py -- lane-side battery + value-pin extraction
+OK   FW1(r6701->r6810@19299) gate battery 4/4 node-exact result=2 nodes=4223674, key 1152922054379442176:32, legal 100
+OK   FW1(r6701->r6810@19299) third A/B pair-identical result=2 nodes=4901213 == third.done
+PIN  FW1(r6701->r6810@19299): r6701 measured gate [2 4223674 15000000] third [2 4901213 15000000 pair-identical] -- r6810 (class 19299) must reproduce node-exactly when its lane runs
+PEND FW3(r6717->r6927@20423) gate .done absent (row not landed yet)
+PEND FW4(r6723->r6869@20417) gate .done absent (row not landed yet)
+FINAL18683FWBATTERY_OK=2 BAD=0 PENDING=2

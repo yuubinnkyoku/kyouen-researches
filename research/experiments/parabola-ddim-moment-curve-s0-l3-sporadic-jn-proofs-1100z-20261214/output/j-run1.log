@@ -1,0 +1,7 @@
+== l3_spor_j.py: symbolic proof for the J family ==
+Q1.J: (1,1)^a,(1,2)^(ac) reaches j_state, a,c >= 1, 3m >= ac+2a+1
+Q4.J: domain implications (worst case k=c-1, rho=a-2)
+Q5.J concrete replay grid (replay == state, inc == closed form)
+  J: grid=320 bad=0
+SPOR_J_OK checks=24
+wrote /home/user/kwork/parabola-ddim-moment-curve-s0-l3-sporadic-jn-proofs-1100z-20261214/scripts/../output/j-log.json

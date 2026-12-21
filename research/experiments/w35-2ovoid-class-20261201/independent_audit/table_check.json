@@ -1,0 +1,422 @@
+{
+ "table": {
+  "row_count": 19,
+  "rows": [
+   {
+    "line": 133,
+    "name": "PG(2,2)",
+    "v": 7,
+    "b": 7,
+    "k": 3,
+    "design": "yes",
+    "rank": 7,
+    "corank": 0,
+    "cis": "{0,3}",
+    "counts": "1, 1",
+    "rank_plus_corank": 7,
+    "rank_plus_corank_eq_v": true,
+    "r": 3,
+    "r_eq_k": true
+   },
+   {
+    "line": 134,
+    "name": "PG(2,3)",
+    "v": 13,
+    "b": 13,
+    "k": 4,
+    "design": "yes",
+    "rank": 13,
+    "corank": 0,
+    "cis": "{0,4}",
+    "counts": "1, 1",
+    "rank_plus_corank": 13,
+    "rank_plus_corank_eq_v": true,
+    "r": 4,
+    "r_eq_k": true
+   },
+   {
+    "line": 135,
+    "name": "AG(2,2)",
+    "v": 4,
+    "b": 6,
+    "k": 2,
+    "design": "yes",
+    "rank": 4,
+    "corank": 0,
+    "cis": "{0,2}",
+    "counts": "1, 1",
+    "rank_plus_corank": 4,
+    "rank_plus_corank_eq_v": true,
+    "r": 3,
+    "r_eq_k": false
+   },
+   {
+    "line": 136,
+    "name": "AG(2,3)",
+    "v": 9,
+    "b": 12,
+    "k": 3,
+    "design": "yes",
+    "rank": 9,
+    "corank": 0,
+    "cis": "{0,3}",
+    "counts": "1, 1",
+    "rank_plus_corank": 9,
+    "rank_plus_corank_eq_v": true,
+    "r": 4,
+    "r_eq_k": false
+   },
+   {
+    "line": 137,
+    "name": "AG(3,2) 4 点",
+    "v": 8,
+    "b": 14,
+    "k": 4,
+    "design": "yes",
+    "rank": 8,
+    "corank": 0,
+    "cis": "{0,4}",
+    "counts": "1, 1",
+    "rank_plus_corank": 8,
+    "rank_plus_corank_eq_v": true,
+    "r": 7,
+    "r_eq_k": false
+   },
+   {
+    "line": 138,
+    "name": "AG(4,2) 4 点",
+    "v": 16,
+    "b": 140,
+    "k": 4,
+    "design": "yes",
+    "rank": 16,
+    "corank": 0,
+    "cis": "{0,4}",
+    "counts": "1, 1",
+    "rank_plus_corank": 16,
+    "rank_plus_corank_eq_v": true,
+    "r": 35,
+    "r_eq_k": false
+   },
+   {
+    "line": 139,
+    "name": "W_11 = 4-(11,5,1)",
+    "v": 11,
+    "b": 66,
+    "k": 5,
+    "design": "yes",
+    "rank": 11,
+    "corank": 0,
+    "cis": "{0,5}",
+    "counts": "1, 1",
+    "rank_plus_corank": 11,
+    "rank_plus_corank_eq_v": true,
+    "r": 30,
+    "r_eq_k": false
+   },
+   {
+    "line": 140,
+    "name": "W_12 = S(5,6,12)",
+    "v": 12,
+    "b": 132,
+    "k": 6,
+    "design": "yes",
+    "rank": 12,
+    "corank": 0,
+    "cis": "{0,6}",
+    "counts": "1, 1",
+    "rank_plus_corank": 12,
+    "rank_plus_corank_eq_v": true,
+    "r": 66,
+    "r_eq_k": false
+   },
+   {
+    "line": 141,
+    "name": "W_22 = S(3,6,22)",
+    "v": 22,
+    "b": 77,
+    "k": 6,
+    "design": "yes",
+    "rank": 22,
+    "corank": 0,
+    "cis": "{0,6}",
+    "counts": "1, 1",
+    "rank_plus_corank": 22,
+    "rank_plus_corank_eq_v": true,
+    "r": 21,
+    "r_eq_k": false
+   },
+   {
+    "line": 142,
+    "name": "W_23 = S(4,7,23)",
+    "v": 23,
+    "b": 253,
+    "k": 7,
+    "design": "yes",
+    "rank": 23,
+    "corank": 0,
+    "cis": "{0,7}",
+    "counts": "1, 1",
+    "rank_plus_corank": 23,
+    "rank_plus_corank_eq_v": true,
+    "r": 77,
+    "r_eq_k": false
+   },
+   {
+    "line": 143,
+    "name": "W_24 = S(5,8,24)",
+    "v": 24,
+    "b": 759,
+    "k": 8,
+    "design": "yes",
+    "rank": 24,
+    "corank": 0,
+    "cis": "{0,8}",
+    "counts": "1, 1",
+    "rank_plus_corank": 24,
+    "rank_plus_corank_eq_v": true,
+    "r": 253,
+    "r_eq_k": false
+   },
+   {
+    "line": 144,
+    "name": "M(3) 反転平面",
+    "v": 10,
+    "b": 30,
+    "k": 4,
+    "design": "yes",
+    "rank": 10,
+    "corank": 0,
+    "cis": "{0,4}",
+    "counts": "1, 1",
+    "rank_plus_corank": 10,
+    "rank_plus_corank_eq_v": true,
+    "r": 12,
+    "r_eq_k": false
+   },
+   {
+    "line": 145,
+    "name": "M(5) 反転平面",
+    "v": 26,
+    "b": 130,
+    "k": 6,
+    "design": "yes",
+    "rank": 26,
+    "corank": 0,
+    "cis": "{0,6}",
+    "counts": "1, 1",
+    "rank_plus_corank": 26,
+    "rank_plus_corank_eq_v": true,
+    "r": 30,
+    "r_eq_k": false
+   },
+   {
+    "line": 146,
+    "name": "doily GQ(2,2)",
+    "v": 15,
+    "b": 15,
+    "k": 3,
+    "design": "no",
+    "rank": 10,
+    "corank": 5,
+    "cis": "{0,1,2,3}",
+    "counts": "1, 6, 6, 1",
+    "rank_plus_corank": 15,
+    "rank_plus_corank_eq_v": true,
+    "r": 3,
+    "r_eq_k": true
+   },
+   {
+    "line": 147,
+    "name": "W(3,3)",
+    "v": 40,
+    "b": 40,
+    "k": 4,
+    "design": "no",
+    "rank": 25,
+    "corank": 15,
+    "cis": "{0,2,4}",
+    "counts": "1, 432, 1",
+    "rank_plus_corank": 40,
+    "rank_plus_corank_eq_v": true,
+    "r": 4,
+    "r_eq_k": true
+   },
+   {
+    "line": 148,
+    "name": "3x3 rook",
+    "v": 9,
+    "b": 6,
+    "k": 3,
+    "design": "no",
+    "rank": 5,
+    "corank": 4,
+    "cis": "{0,1,2,3}",
+    "counts": "1, 6, 6, 1",
+    "rank_plus_corank": 9,
+    "rank_plus_corank_eq_v": true,
+    "r": 2,
+    "r_eq_k": false
+   },
+   {
+    "line": 149,
+    "name": "2x2x2 cube（12 面相平面）",
+    "v": 8,
+    "b": 12,
+    "k": 4,
+    "design": "no",
+    "rank": 7,
+    "corank": 1,
+    "cis": "{0,2,4}",
+    "counts": "1, 2, 1",
+    "rank_plus_corank": 8,
+    "rank_plus_corank_eq_v": true,
+    "r": 6,
+    "r_eq_k": false
+   },
+   {
+    "line": 150,
+    "name": "W(3,4)",
+    "v": 85,
+    "b": 85,
+    "k": 5,
+    "design": "no",
+    "rank": 51,
+    "corank": 34,
+    "cis": "{0,1,2,3,4,5}",
+    "counts": "1, 120, 28,800, 28,800, 120, 1",
+    "rank_plus_corank": 85,
+    "rank_plus_corank_eq_v": true,
+    "r": 5,
+    "r_eq_k": true
+   },
+   {
+    "line": 151,
+    "name": "W(3,7)（部分）",
+    "v": 400,
+    "b": 400,
+    "k": 8,
+    "design": "no",
+    "rank": 225,
+    "corank": 175,
+    "cis": "⊇ {0,4,8}",
+    "counts": "m=4 を構成",
+    "rank_plus_corank": 400,
+    "rank_plus_corank_eq_v": true,
+    "r": 8,
+    "r_eq_k": true
+   }
+  ],
+  "all_rank_plus_corank_eq_v": true,
+  "trivial_rows": 13,
+  "nontrivial_rows": 6,
+  "stated_total": 19,
+  "stated_trivial": 13,
+  "stated_nontrivial": 5,
+  "nontrivial_names_in_table": [
+   "doily GQ(2,2)",
+   "W(3,3)",
+   "3x3 rook",
+   "2x2x2 cube（12 面相平面）",
+   "W(3,4)",
+   "W(3,7)（部分）"
+  ],
+  "nontrivial_list_in_prose": "doily・W(3,3)・3x3 rook・cube・W(3,7)",
+  "nontrivial_list_length": 5
+ },
+ "closed_forms": {
+  "2": {
+   "v": 15,
+   "rank": 10,
+   "corank": 5,
+   "sum_is_v": true
+  },
+  "3": {
+   "v": 40,
+   "rank": 25,
+   "corank": 15,
+   "sum_is_v": true
+  },
+  "4": {
+   "v": 85,
+   "rank": 51,
+   "corank": 34,
+   "sum_is_v": true
+  },
+  "5": {
+   "v": 156,
+   "rank": 91,
+   "corank": 65,
+   "sum_is_v": true
+  },
+  "7": {
+   "v": 400,
+   "rank": 225,
+   "corank": 175,
+   "sum_is_v": true
+  }
+ },
+ "closed_forms_vs_table": {
+  "doily": {
+   "table": [
+    15,
+    10,
+    5
+   ],
+   "formula_q2": [
+    15,
+    10,
+    5
+   ]
+  },
+  "W(3,3)": {
+   "table": [
+    40,
+    25,
+    15
+   ],
+   "formula_q3": [
+    40,
+    25,
+    15
+   ]
+  },
+  "W(3,4)": {
+   "table": [
+    85,
+    51,
+    34
+   ],
+   "formula_q4": [
+    85,
+    51,
+    34
+   ]
+  },
+  "W(3,7)": {
+   "table": [
+    400,
+    225,
+    175
+   ],
+   "formula_q7": [
+    400,
+    225,
+    175
+   ]
+  },
+  "W(3,5) (artifact note)": {
+   "mentioned": [
+    156,
+    91,
+    65
+   ],
+   "formula_q5": [
+    156,
+    91,
+    65
+   ]
+  }
+ },
+ "numeric_lines": 240
+}

@@ -1,0 +1,25 @@
+PASS 0.1 mirror layout 9/9
+PASS 0.2 MANIFEST entries 7/7 recomputed
+PASS 0.3 embedded sha256 pins 7/7
+PASS 0.4 git blob sha1 pins 9/9
+PASS 0.5 verdict-source sha256 pins 9/9
+PASS 0.6 sources staged byte-exact (9 files)
+PASS 1.1 lane31600-log: kept 343 dropped 11 last-in-final 14:26:20 first-ex-final 01:46:56; lane25835-log: kept 133 dropped 13 last-in-final 01:36:27 first-ex-final 01:54:22; lane30565-log: kept 140 dropped 13 last-in-final 01:29:49 first-ex-final 01:43:24
+PASS 1.2 re-derived merged rows 1143 verdicts {0: 3, 1: 292, 2: 848} covkeys 992
+PASS 2.1 measured-rows.csv byte-identical (80674 bytes)
+PASS 2.2 class-health.csv byte-identical (35886 bytes)
+PASS 2.3 per-root-ledger.csv byte-identical (820 bytes)
+PASS 2.4 coverage-summary.json byte-identical (3412 bytes)
+PASS 3.1 headline 1143=848L/292W/3I, 992 keys, 44/62/2/681, 19 roots, indef [735,750,985]
+PASS 3.2 conflicts exactly r818->LOSS(2) r847->WIN(1) by 158th-100m
+PASS 3.3 closure_first/third constant within all classes (nonconst=0)
+PASS 3.4 published README headline claims match re-derived numbers
+PASS 4.1 published rebuild_merge.py rewrite diff = exactly the BASE/OUT constant lines (2 changed lines)
+PASS 4.2 live rerun rc=0: published 1143 rows all present, 0 flips, extras 11 all in in-flight ranges [753, 754, 755, 756, 986, 987, 988, 1043, 1044, 1045, 1046]
+PASS 9.N1 mirror README 1-byte tamper detected by sha pin
+PASS 9.N2 10968 source verdict tamper -> regenerated measured-rows.csv differs
+PASS 9.N3 published measured-rows.csv tamper detected by MANIFEST recompute
+PASS 9.N4 injected fake final line for unmeasured r990 changes the row set
+PASS 9.N5 wrong embedded pin fails closed
+gates: 23 pass 23 fail 0
+ALL PASS (23 gates)

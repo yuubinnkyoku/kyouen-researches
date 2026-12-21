@@ -1,0 +1,31 @@
+245th host kit second-host re-parse pin verification record
+===========================================================
+
+Kit: research/experiments/n11-r2746-third60m-battery-two-hundred-forty-fifth-host
+Kit commit: 923a8882 (2026-12-08 22:46:13Z)
+Method: 12/12 MANIFEST-sha256 pins verified by this re-parse.
+
+Direct (kit editorial files fetched from main via the GitHub API,
+saved under kit/, sha256-verified):
+  31e56b16419fa10cf43dfcbd5a11add5144cd167941db859cf9eafc67f4b03d3  README.md                       MATCH
+  57dae67774762d1beaf124dcbffba75f86f65e70a36d56638e603ecbc50563b5  verify-output.txt              MATCH
+  e60c613e581a02c517dd11cb64ea82de1b9e9128ac9b85052d4a1c7b2ddee3a3  output/third-60m-summary.txt   MATCH
+  27ff3d3c17bd70436bdff8c1319f6b11f5baa633e4b2436af7c43f711e9c175e  scripts/verify-third60m-245th.py MATCH
+
+Via the knowledge-mount second transport path
+(_r2746-third60m-battery/, mount sha256 == kit pin, AND the published
+kit file API-fetched and compared byte-for-byte against the mount
+copy, 8/8 full-content string equality):
+  5b5f090ca0dd1110f61bbaa0e2d4625f5b8f83f5974e2c0c229bfad5b13bf8d1  output/r2746.third.A.60000000      MATCH (kit==mount)
+  a27d2187ac7b28a0dba40e01d7863b5d8fb03786712dd2208c33d61296227e28  output/r2746.third.A.60000000.err  MATCH (kit==mount)
+  56320795892d20d314bfc62aecd956e3898cddec629272d342ac13be058e37e7  output/r2746.third.B.60000000      MATCH (kit==mount)
+  324767c2c394672cce11d14d190d2f82d7e8dcf1d7a475eb09de9c3e8593a3e8  output/r2746.third.B.60000000.err  MATCH (kit==mount)
+  2dbbcb8e75a7919e2312277e43d43fa4221f1c6bd341207fa9dd123bded38bfb  output/third60m.log                MATCH (kit==mount)
+  cf44016a0cf475b4c38c3abd88d95f9d6e0014936c797bbf69bc5ca169c948bf  r2746.input.csv                   MATCH (kit==mount)
+  2f48a559316c476abb1f2314bd81ca0b6675586c6d575b07d27ea4bda8931b43  scripts/third60m.sh               MATCH (kit==mount)
+  08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998  scripts/third_impl.js             MATCH (kit==mount, fleet pin)
+
+REPARSE_BAD=0 (17/17 checks PASS, see output/reparse-output.txt).
+No erratum found. 11x11 UNKNOWN; verdicts NOT consumed; r2746
+remains adoption-pending scratch; WIN/LOSS adjudication chain-owner
+only.

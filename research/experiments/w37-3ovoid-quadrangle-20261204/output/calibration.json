@@ -1,0 +1,197 @@
+[
+ {
+  "q": 7,
+  "m": 2,
+  "N": 100,
+  "r": 8,
+  "iso_line_histogram": {
+   "2": 400
+  },
+  "degrees": [
+   8
+  ],
+  "lambda": [
+   0
+  ],
+  "n_triangles": 0,
+  "neighbourhood_decomposition": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  "n_distribution": {
+   "0": 386,
+   "1": 556,
+   "2": 566,
+   "3": 556,
+   "4": 386
+  },
+  "polar_pair_sum_2m": true,
+  "moments": {
+   "n_lines": 2450,
+   "sum_n": 4900,
+   "sum_n2": 14000,
+   "sum_n3": 44800,
+   "sum_n4": 153464,
+   "sum_C2": 4550,
+   "sum_C3": 2100,
+   "sum_C4": 386,
+   "sum_C5": 0,
+   "sum_C2_x_dual": 2800,
+   "sum_C2_x_C2_dual": 566
+  },
+  "predictions": {
+   "edges": 400,
+   "non_edges": 4550,
+   "n_lines": 2450,
+   "sum_n": 4900,
+   "sum_C2": 4550,
+   "sum_mu": 2800,
+   "quadrangles_diag_double": 566,
+   "n_induced_C4": 283,
+   "K4_4collinear": 386,
+   "N5_5collinear": 0,
+   "T3_3collinear_noniso": 2100,
+   "T3_all_lines": 2500
+  },
+  "checks_moments": {
+   "sum_C2_eq_non_edges": true,
+   "sum_mu": true,
+   "sum_n": true
+  },
+  "types": {
+   "E0": 2343708,
+   "E1": 1278468,
+   "P3": 216732,
+   "2K2": 57966,
+   "P4": 18468,
+   "K13": 5600,
+   "K3K1": 0,
+   "paw": 0,
+   "C4": 283,
+   "dense": 0
+  },
+  "total_4sets": 3921225,
+  "witness": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json",
+  "note": "stored 2-ovoid of W(3,7)"
+ },
+ {
+  "q": 5,
+  "m": 3,
+  "N": 78,
+  "r": 12,
+  "iso_line_histogram": {
+   "3": 156
+  },
+  "degrees": [
+   12
+  ],
+  "lambda": [
+   1
+  ],
+  "n_triangles": 156,
+  "neighbourhood_decomposition": [
+   [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  ],
+  "n_distribution": {
+   "0": 13,
+   "1": 82,
+   "2": 140,
+   "3": 180,
+   "4": 140,
+   "5": 82,
+   "6": 13
+  },
+  "polar_pair_sum_2m": true,
+  "moments": {
+   "n_lines": 650,
+   "sum_n": 1950,
+   "sum_n2": 7020,
+   "sum_n3": 28080,
+   "sum_n4": 120840,
+   "sum_C2": 2535,
+   "sum_C3": 1820,
+   "sum_C4": 745,
+   "sum_C5": 160,
+   "sum_C2_x_dual": 4680,
+   "sum_C2_x_C2_dual": 3300
+  },
+  "predictions": {
+   "edges": 468,
+   "non_edges": 2535,
+   "n_lines": 650,
+   "sum_n": 1950,
+   "sum_C2": 2535,
+   "sum_mu": 4680,
+   "quadrangles_diag_double": 3300,
+   "n_induced_C4": 1650,
+   "K4_4collinear": 745,
+   "N5_5collinear": 160,
+   "T3_3collinear_noniso": 1820,
+   "T3_all_lines": 1976,
+   "paw_formula": 4680,
+   "K3K1_formula": 7020,
+   "K13_formula": 12480
+  },
+  "checks_moments": {
+   "sum_C2_eq_non_edges": true,
+   "sum_mu": true,
+   "sum_n": true
+  },
+  "types": {
+   "E0": 504165,
+   "E1": 583080,
+   "P3": 217200,
+   "2K2": 55950,
+   "P4": 40200,
+   "K13": 12480,
+   "K3K1": 7020,
+   "paw": 4680,
+   "C4": 1650,
+   "dense": 0
+  },
+  "total_4sets": 1426425,
+  "checks_types": {
+   "C4_eq_half_quadrangles": true,
+   "paw": true,
+   "K3K1": true,
+   "K13": true
+  },
+  "statistics": {
+   "got": {
+    "s1_e": 1333800,
+    "s2_Ce2": 490230,
+    "s4_ind3": 3412500,
+    "s5_den": 1125540,
+    "s6_dnp": 3049605,
+    "s8_disedge": 104130
+   },
+   "predicted": {
+    "s1_e": 1333800,
+    "s2_Ce2": 490230,
+    "s4_ind3": 3412500,
+    "s5_den": 1125540,
+    "s6_dnp": 3049605,
+    "s8_disedge": 104130
+   },
+   "all_match": true
+  },
+  "K4_eq_NE_minus_3L_plus_N5": true,
+  "witness": "research/experiments/w35-movoid-class-20261201/independent_intersect/result.json",
+  "note": "stored 3-ovoid of W(3,5)"
+ }
+]

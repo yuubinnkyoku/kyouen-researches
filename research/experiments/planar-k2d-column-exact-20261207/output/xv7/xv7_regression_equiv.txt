@@ -1,0 +1,13 @@
+# pack_enum7 vs pack_enum6 regression (existing modes must be semantically identical)
+# box (4,7), catalog quads_4x7.json (sha256 pinned in xv7_catalog_pins.txt)
+# DIFF lines are wall_ms-only (timing noise); semantic fields (mode/params/found/witness/nodes/dead) identical
+MATCH  QUADS=0,1,2,3
+MATCH  P2S=0,1,2
+MATCH  S2C=0,1
+MATCH  P1E=0,3
+MATCH  TRIPS=0,1,2
+MATCH  P1S=0,3
+MATCH  EMPTC=0
+MATCH  PAIRS=0,1
+MATCH  SINGLEC=0
+MATCH  PAIRC=0

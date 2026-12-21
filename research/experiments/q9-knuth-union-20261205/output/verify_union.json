@@ -1,0 +1,113 @@
+{
+ "design": {
+  "points": 820,
+  "lines": 820,
+  "q": 9
+ },
+ "chain_reported_j": 4,
+ "spreads": [
+  {
+   "index": 0,
+   "lines": 82,
+   "points_covered": 820
+  },
+  {
+   "index": 1,
+   "lines": 82,
+   "points_covered": 820
+  },
+  {
+   "index": 2,
+   "lines": 82,
+   "points_covered": 820
+  },
+  {
+   "index": 3,
+   "lines": 82,
+   "points_covered": 820
+  }
+ ],
+ "pairwise_disjoint": true,
+ "union_lemma": {
+  "1": {
+   "lines": 82,
+   "cover_degree_histogram": {
+    "1": 820
+   },
+   "verified_m_cover": true,
+   "k_ovoid_of_Q4q": true
+  },
+  "2": {
+   "lines": 164,
+   "cover_degree_histogram": {
+    "2": 820
+   },
+   "verified_m_cover": true,
+   "k_ovoid_of_Q4q": true
+  },
+  "3": {
+   "lines": 246,
+   "cover_degree_histogram": {
+    "3": 820
+   },
+   "verified_m_cover": true,
+   "k_ovoid_of_Q4q": true
+  },
+  "4": {
+   "lines": 328,
+   "cover_degree_histogram": {
+    "4": 820
+   },
+   "verified_m_cover": true,
+   "k_ovoid_of_Q4q": true
+  },
+  "complement_9": {
+   "lines": 738,
+   "cover_degree_histogram": {
+    "9": 820
+   },
+   "verified_m_cover": true,
+   "k_ovoid_of_Q4q": true
+  },
+  "complement_8": {
+   "lines": 656,
+   "cover_degree_histogram": {
+    "8": 820
+   },
+   "verified_m_cover": true,
+   "k_ovoid_of_Q4q": true
+  },
+  "complement_7": {
+   "lines": 574,
+   "cover_degree_histogram": {
+    "7": 820
+   },
+   "verified_m_cover": true,
+   "k_ovoid_of_Q4q": true
+  },
+  "complement_6": {
+   "lines": 492,
+   "cover_degree_histogram": {
+    "6": 820
+   },
+   "verified_m_cover": true,
+   "k_ovoid_of_Q4q": true
+  }
+ },
+ "m_values_verified": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9
+ ],
+ "m_values_not_obtained": [
+  0,
+  5,
+  10
+ ],
+ "note": "m=0 and m=10 are trivial; m=5 is the hemisystem and needs a pentac-like system, not a union of spreads"
+}

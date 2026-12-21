@@ -1,0 +1,41 @@
+{
+ "all_ok": true,
+ "cipow_fast_crosscheck": {
+  "cases": 693
+ },
+ "rung_coords_fast_crosscheck": {
+  "cases": 440
+ },
+ "model_points_fast_crosscheck": {
+  "cases": 275
+ },
+ "wd_core_b_crosscheck": {
+  "cases": 40
+ },
+ "tt_ties_f_crosscheck": {
+  "cases": 319
+ },
+ "full_subset_crosscheck": {
+  "cases": 18
+ },
+ "anchors": {
+  "cases": 11
+ },
+ "flip_criterion_check": {
+  "famA_m15": {
+   "c0_delta_lt_2phi": true,
+   "c1_lhs_sign": 1,
+   "c1_firstorder_pred_fail": true,
+   "cb_btype": false,
+   "im2km1_sign": 1
+  },
+  "famA_m16": {
+   "c0_delta_lt_2phi": true,
+   "c1_lhs_sign": 1,
+   "c1_firstorder_pred_fail": true,
+   "cb_btype": true,
+   "im2km1_sign": -1
+  }
+ },
+ "bottom_window_check": "6 boundary spots OK"
+}

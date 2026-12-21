@@ -1,0 +1,20 @@
+W(3,2): points = 15 lines = 15 line sizes = [3] degrees = [3]
+A1. brute force == B&B counter on W(3,2) for every k (0..15): True
+A2. W(3,2): brute-force max line-free size = 10 => tau = 5 ; enumerated blocking sets of that size = 6 ; complements of the 6 brute-force maximum sets = 6
+W(3,3): points = 40 lines = 40 line sizes = [4] degrees = [4]
+B1. |<generators>| = 51840   expected |Sp(4,3)| = 3^4(3^2-1)(3^4-1) = 51840   match: True  (5.0s)
+B2. recomputed tau (blocking number) = 11 ; counts for k<tau all zero; count(tau) = 360
+B3. enumerated minimum blocking sets: 360 ; distinct: 360
+B4. Sp(4,3)-orbit of ONE minimum blocking set = 360 ; enumerated family is a subset of it: True ; orbit size == count: True
+    |stabilizer| = 144   |G|/|stab| = 360
+C1. blocking sets of size tau+1 (completion counter) = 10480
+C2. same with the mirror pivot rule = 10480 ; identical family: True
+C3. inclusion-minimal blocking sets by size: {11: 360, 12: 3835}
+C4. #{(tau+1)-subsets that are blocking} via minimal-set union = 10480  vs counter = 10480  agree: True ; equals enumerated family: True  (1.05s)
+E1. complements of the 360 minimum blocking sets: size 29 ; all line-free: True ; distinct: 360
+E2. Sp(4,3)-orbit of ONE maximum line-free set = 360 ; equals the whole family: True
+E3. every maximum line-free set is inclusion-maximal (no outside point can be added): True ; so #inclusion-maximal maximum line-free sets = 360
+E4. example (point indices): [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+    as vectors: [[0, 0, 0, 1], [0, 0, 1, 0], [0, 0, 1, 1], [0, 0, 1, 2], [0, 1, 0, 1], [0, 1, 0, 2], [0, 1, 1, 0], [0, 1, 1, 1], [0, 1, 1, 2], [0, 1, 2, 0], [0, 1, 2, 1], [0, 1, 2, 2], [1, 0, 0, 1], [1, 0, 0, 2], [1, 0, 1, 0], [1, 0, 1, 1], [1, 0, 1, 2], [1, 0, 2, 0], [1, 0, 2, 1], [1, 0, 2, 2], [1, 1, 0, 1], [1, 1, 0, 2], [1, 1, 1, 0], [1, 1, 1, 1], [1, 1, 1, 2], [1, 1, 2, 0], [1, 1, 2, 1], [1, 1, 2, 2], [1, 2, 0, 0]]
+E5. complement of the example (blocking set of size 11 ): [[0, 1, 0, 0], [1, 0, 0, 0], [1, 1, 0, 0], [1, 2, 0, 1], [1, 2, 0, 2], [1, 2, 1, 0], [1, 2, 1, 1], [1, 2, 1, 2], [1, 2, 2, 0], [1, 2, 2, 1], [1, 2, 2, 2]]
+total verification seconds: 28.08

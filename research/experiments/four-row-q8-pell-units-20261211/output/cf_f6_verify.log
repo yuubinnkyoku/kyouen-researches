@@ -1,0 +1,24 @@
+(0) seed chords = (98119,1096275,1547259,1893727)  census-SOL match=true  2ndDiff=(-8,-8)  QM²−PL²=8
+D=4032145  a0=2008  P=2665 Q=1513
+(3) D mod 8 = 1  → 半整数単元なし → ε が場の基本単元
+(1) T=103 (even=false)  a_j saved: 103 (0.0s)
+(2) state at 2T: a=4016 (m,d)=(2008,1) expect (2008,1) MATCH — 周期確認 OK
+(4) materializing epsilon via product tree...
+  materialized in 0.0s
+(5) U²−D·V² = -1
+  == −1  EXACT OK（T 奇 → p_{T−1} は負 Pell の基本解・場の基本単元）
+  ε₊ = ε₋²: U₊²−D·V₊² = 1  == +1  EXACT OK
+  toString 0.0s
+  digits(U)=60  digits(V)=57
+  sha256(U) = 49cd0eb847a3669381813868f13fd101cc350fab21930e53c3d2e2642be6e0d9
+  sha256(V) = 7a66077cb348235a8421da4aac40863553140ada27c3a7a2a1cbcb9af2c65154
+  U head=7232905244797598462986515066889987192200...  tail=...8651506688998719220025739277086590309488
+  V head=3602008264489727803094139085888469369097...  tail=...0309413908588846936909707526052798980249
+  digits(U₊)=121  sha256(U₊)=215035271b467960fe23ded5e5c84e60a73d2c2896889e21ee4e942757844ea9
+  U₊ head=1046298365604412154954383455306912990245...  tail=...8145829151536383300705204098455245644289
+(6) next-gen (L',M'): QM'²−PL'² = 8  == 8  OK
+  chords 2ndDiff: e1=-8 e2=-8  OK
+  increasing=true allOdd=true
+  digits(d3_next)=127  sha256(d3_next)=d40026e547b73469258d773f343f9c5ee0ea747a686ed649cc59bf1d50b7cbed
+  d3_next head=3962806930002329620778581516090733351609...  tail=...7512859369661010965927992959071500538367
+total 0.0s

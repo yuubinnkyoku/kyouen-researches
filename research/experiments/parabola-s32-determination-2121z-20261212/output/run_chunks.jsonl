@@ -1,0 +1,7 @@
+{"chunk": 1, "start": "2026-12-12T21:55:30Z", "wall_s": 240, "nodes_cum": "177100004", "found": false, "exhausted": false, "note": "240s deadline checkpoint (fresh start)"}
+{"chunk": 2, "wall_s": 240, "nodes_cum": "350450004", "found": false, "exhausted": false, "note": "resume from checkpoint"}
+{"chunk": 3, "wall_s": 240, "nodes_cum": "521400003", "found": false, "exhausted": false, "note": "resume; run files backed up to knowledge-dir checkpoint folder (reset insurance)"}
+{"chunk": 4, "wall_s": 240, "nodes_cum": "682750002", "found": false, "exhausted": false, "note": "resume; still inside first top-level branch (S contains idx 64 = t=+32)"}
+{"chunk": 5, "wall_s": 240, "nodes_cum": "839500002", "found": false, "exhausted": false, "note": "resume; node-limit pause path patched to keep checkpoint (limit raised to 1e12)"}
+{"chunk": 6, "wall_s": 240, "nodes_cum": "984950002", "found": false, "exhausted": false, "note": "resume; depth-2 position: second point 63..52 done within branch 64"}
+{"chunk": 7, "wall_s": 240, "nodes_cum": "1022676845", "found": true, "exhausted": true, "note": "post-reset resume (container reset wiped work dir; rebuilt from knowledge-dir backup). Witness found; first-witness-stop; node limit not exceeded"}

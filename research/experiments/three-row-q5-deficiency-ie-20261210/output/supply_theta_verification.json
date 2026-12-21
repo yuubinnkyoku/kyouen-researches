@@ -1,0 +1,299 @@
+{
+ "claim": "S(N) = Theta(N) unconditional (window reformulation + Ikehara-Delange), hence N5 = Theta(m^2), delta_1 = Theta(1/m^3), and with K2048 delta = Theta(1/m^3), delta/delta_1 -> 1.",
+ "components": {
+  "W1_window_equals_direct": [
+   {
+    "N": 45,
+    "direct": 9,
+    "window": 9,
+    "set_equal": true,
+    "k2044_published": 9,
+    "status": "OK"
+   },
+   {
+    "N": 100,
+    "direct": 24,
+    "window": 24,
+    "set_equal": true,
+    "k2044_published": 24,
+    "status": "OK"
+   },
+   {
+    "N": 200,
+    "direct": 46,
+    "window": 46,
+    "set_equal": true,
+    "k2044_published": 46,
+    "status": "OK"
+   },
+   {
+    "N": 400,
+    "direct": 99,
+    "window": 99,
+    "set_equal": true,
+    "k2044_published": 99,
+    "status": "OK"
+   },
+   {
+    "N": 800,
+    "direct": 196,
+    "window": 196,
+    "set_equal": true,
+    "k2044_published": 196,
+    "status": "OK"
+   },
+   {
+    "N": 1200,
+    "direct": 297,
+    "window": 297,
+    "set_equal": true,
+    "k2044_published": 297,
+    "status": "OK"
+   },
+   {
+    "N": 2000,
+    "direct": 492,
+    "window": 492,
+    "set_equal": true,
+    "k2044_published": 492,
+    "status": "OK"
+   }
+  ],
+  "W2_class_counts": {
+   "d_range": [
+    1,
+    4000
+   ],
+   "mismatches": [],
+   "status": "OK"
+  },
+  "R1_residue_numeric": [
+   {
+    "X": 1000,
+    "sum_rho_2d": 797,
+    "pred_5_over_2pi_X": 795.7747154594767,
+    "ratio": 1.001539737964426
+   },
+   {
+    "X": 10000,
+    "sum_rho_2d": 7939,
+    "pred_5_over_2pi_X": 7957.747154594767,
+    "ratio": 0.9976441630739746
+   },
+   {
+    "X": 100000,
+    "sum_rho_2d": 79595,
+    "pred_5_over_2pi_X": 79577.47154594767,
+    "ratio": 1.0002202690499182
+   },
+   {
+    "X": 1000000,
+    "sum_rho_2d": 795763,
+    "pred_5_over_2pi_X": 795774.7154594768,
+    "ratio": 0.9999852779194297
+   }
+  ],
+  "LU_bounds": [
+   {
+    "N": 2000,
+    "s_half": 492,
+    "dlow": 117,
+    "lower_sum_rho": 95,
+    "per_d_violations": [],
+    "upper_sum_U": 833.0409562663932,
+    "U_over_N": 0.4165204781331966,
+    "ell_bound_ok": true,
+    "s_half_over_N": 0.246,
+    "status": "OK"
+   },
+   {
+    "N": 10000,
+    "s_half": 2480,
+    "dlow": 587,
+    "lower_sum_rho": 473,
+    "per_d_violations": [],
+    "upper_sum_U": 4128.31976152673,
+    "U_over_N": 0.412831976152673,
+    "ell_bound_ok": true,
+    "s_half_over_N": 0.248,
+    "status": "OK"
+   },
+   {
+    "N": 100000,
+    "s_half": 24808,
+    "dlow": 5881,
+    "lower_sum_rho": 4685,
+    "per_d_violations": [],
+    "upper_sum_U": 41276.095304181574,
+    "U_over_N": 0.41276095304181576,
+    "ell_bound_ok": true,
+    "s_half_over_N": 0.24808,
+    "status": "OK"
+   }
+  ],
+  "G1_growth_constant": {
+   "I_closed_form": 0.3116126200701153,
+   "S_half_limit_conj": 0.24797344406987804,
+   "c_star_conj": 0.49594688813975607,
+   "three_c_star": 1.4878406644192683,
+   "note": "equidistribution conjecture (NOT proven): S_half(N)/N -> (5/(2 pi)) I, hence S(N)/N -> c* and (if clip/m^2 -> kappa) N5/m^2 -> 3 c* + kappa",
+   "series": [
+    {
+     "N": 1000,
+     "s_half": 247,
+     "s_half_over_N": 0.247
+    },
+    {
+     "N": 10000,
+     "s_half": 2480,
+     "s_half_over_N": 0.248
+    },
+    {
+     "N": 100000,
+     "s_half": 24808,
+     "s_half_over_N": 0.24808
+    },
+    {
+     "N": 1000000,
+     "s_half": 247880,
+     "s_half_over_N": 0.24788
+    }
+   ]
+  },
+  "F1_validation_m4_45": {
+   "all_ok": true,
+   "spot_rows": [
+    {
+     "m": 4,
+     "structure": {
+      "m": 4,
+      "n6c": 2,
+      "tangent": 0,
+      "clip": 0,
+      "n5c": 0,
+      "n5": 12,
+      "templates6": 2
+     },
+     "ie": {
+      "atoms": 12,
+      "circles5pt": 0,
+      "circles6pt": 2
+     },
+     "status": "OK"
+    },
+    {
+     "m": 20,
+     "structure": {
+      "m": 20,
+      "n6c": 68,
+      "tangent": 24,
+      "clip": 28,
+      "n5c": 52,
+      "n5": 460,
+      "templates6": 8
+     },
+     "ie": {
+      "atoms": 460,
+      "circles5pt": 52,
+      "circles6pt": 68
+     },
+     "status": "OK"
+    },
+    {
+     "m": 45,
+     "structure": {
+      "m": 45,
+      "n6c": 418,
+      "tangent": 74,
+      "clip": 100,
+      "n5c": 174,
+      "n5": 2682,
+      "templates6": 18
+     },
+     "ie": {
+      "atoms": 2682,
+      "circles5pt": 174,
+      "circles6pt": 418
+     },
+     "status": "OK"
+    }
+   ],
+   "status": "OK"
+  },
+  "F1_exact_n5_extension": [
+   {
+    "m": 50,
+    "n6c": 512,
+    "tangent": 88,
+    "clip": 152,
+    "n5c": 240,
+    "n5": 3312,
+    "templates6": 20,
+    "n5_over_m2": 1.3248,
+    "six_n6c_over_m2": 1.2288,
+    "n5c_over_m2": 0.096
+   },
+   {
+    "m": 100,
+    "n6c": 2220,
+    "tangent": 288,
+    "clip": 576,
+    "n5c": 864,
+    "n5": 14184,
+    "templates6": 48,
+    "n5_over_m2": 1.4184,
+    "six_n6c_over_m2": 1.332,
+    "n5c_over_m2": 0.0864
+   },
+   {
+    "m": 200,
+    "n6c": 9320,
+    "tangent": 688,
+    "clip": 2384,
+    "n5c": 3072,
+    "n5": 58992,
+    "templates6": 92,
+    "n5_over_m2": 1.4748,
+    "six_n6c_over_m2": 1.398,
+    "n5c_over_m2": 0.0768
+   },
+   {
+    "m": 500,
+    "n6c": 60124,
+    "tangent": 2328,
+    "clip": 14024,
+    "n5c": 16352,
+    "n5": 377096,
+    "templates6": 232,
+    "n5_over_m2": 1.508384,
+    "six_n6c_over_m2": 1.442976,
+    "n5c_over_m2": 0.065408
+   },
+   {
+    "m": 1000,
+    "n6c": 244258,
+    "tangent": 5328,
+    "clip": 55848,
+    "n5c": 61176,
+    "n5": 1526724,
+    "templates6": 494,
+    "n5_over_m2": 1.526724,
+    "six_n6c_over_m2": 1.465548,
+    "n5c_over_m2": 0.061176
+   },
+   {
+    "m": 2000,
+    "n6c": 981852,
+    "tangent": 12064,
+    "clip": 226668,
+    "n5c": 238732,
+    "n5": 6129844,
+    "templates6": 984,
+    "n5_over_m2": 1.532461,
+    "six_n6c_over_m2": 1.472778,
+    "n5c_over_m2": 0.059683
+   }
+  ]
+ },
+ "all_ok": true
+}

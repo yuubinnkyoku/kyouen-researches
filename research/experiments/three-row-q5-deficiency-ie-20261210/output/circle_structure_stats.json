@@ -1,0 +1,61 @@
+{
+ "equation": "2 V^2 = U^2 + W^2 + 8 (U=row0 span, V=row1 span, W=row2 span, doubled integer units; zero coordinate = tangency)",
+ "n6c_count_formula": "N6c(m) = sum over all-nonzero solutions with max(U,V,W) <= m-1 of (m - max(U,V,W))",
+ "n6c_formula_matches_catalog_m4_45": true,
+ "tangent_solutions_W_V_pell_x2_minus_2y2_eq_minus8_V_le_2000": [
+  [
+   8,
+   6
+  ],
+  [
+   48,
+   34
+  ],
+  [
+   280,
+   198
+  ],
+  [
+   1632,
+   1154
+  ]
+ ],
+ "sig_supply_growth": [
+  {
+   "m": 45,
+   "all_nonzero_solutions": 18,
+   "solutions_per_m": 0.4
+  },
+  {
+   "m": 100,
+   "all_nonzero_solutions": 48,
+   "solutions_per_m": 0.48
+  },
+  {
+   "m": 200,
+   "all_nonzero_solutions": 92,
+   "solutions_per_m": 0.46
+  },
+  {
+   "m": 400,
+   "all_nonzero_solutions": 198,
+   "solutions_per_m": 0.495
+  },
+  {
+   "m": 800,
+   "all_nonzero_solutions": 392,
+   "solutions_per_m": 0.49
+  },
+  {
+   "m": 1500,
+   "all_nonzero_solutions": 738,
+   "solutions_per_m": 0.492
+  },
+  {
+   "m": 2000,
+   "all_nonzero_solutions": 984,
+   "solutions_per_m": 0.492
+  }
+ ],
+ "note": "tangent 5-point circles at m=45 = 74 = 2*(45-8) from the single in-range Pell solution (0,6,8) and its vertical mirror; clipped 5-point circles = 100 (boundary-clipped all-nonzero templates). Sig supply is linear in m with ratio stabilizing at ~0.492 for m=800..2000."
+}

@@ -1,0 +1,30 @@
+[0.1 own kit layout (driver at scripts/, capture at output/)] PASS
+[0.2 own MANIFEST-sha256 intake (all listed files exact)] PASS  all entries exact
+[0.3 mirror-180k1 dir argument with all 7 kit files present] PASS
+[0.4 mirror-178 dir argument with all 68 files present (67 manifest entries + the manifest itself)] PASS
+[1.1 mirror-180k1 sha256 pins (7 files)] PASS  7/7
+[1.2 mirror-180k1 git blob sha1 pins (7 files, locally recomputed)] PASS  7/7
+[1.3 mirror-180k1 MANIFEST self-consistency (its 6 entries re-hash)] PASS  6/6 exact
+[2.1 mirror-178 MANIFEST re-hash (67 entries)] PASS  67/67 exact
+[2.2 mirror-178 git blob sha1 pins (68 files incl. the manifest, locally recomputed)] PASS  68/68
+[3.1 180th-driver reruns: 3 runs rc=0] PASS  rcs=[0, 0, 0]
+[3.2 180th-driver reruns: byte-identical, md5 pin, stdout size pin] PASS  md5=66d092e827aec9a55946d6a1526cc6c2 bytes=882
+[3.3 published verify-gates-output.txt == rerun stdout + trailing 'rc=0' line (capture convention)] PASS  report=887B expect=887B
+[4.1 the 3 cited published sha256s each appear once and match the mirror-178 files byte-exact] PASS
+[4.2 comparison document internally consistent: summary 64+3=67, DIFFER blocks are exactly the 3 cited files with the cited sha256s] PASS  DIFFER blocks=3
+[5.1 MANIFEST 67 well-formed entries, no dup paths, no dup sha256] PASS  67 entries
+[5.2 results CSV: header exact, rows exactly 1181..1233, WIN=[1191], 52 LOSS, 30M rows=[1219], two-impl 53/53 identical] PASS  rows=53 win=[1191] loss=52 30M=[1219]
+[5.3 verify report carries the pinned aggregate lines (BAD=0, 53/53 measured)] PASS
+[5.4 lane log: 3 banners (719/238/438), 81 SKIPs, no DONE line, clobber fragments, tail pinned] PASS  banners=['719', '238', '438'] skips=81
+[5.5 raw-third: 107 lines; r1233 A nodes=8822744 wallS=25.19; r1219 15M-A INDET (nodes=15000001) + 30M A/B resolved (nodes=21095546)] PASS  lines=107 r1219_lines=3
+[5.6 raw-gate-passes: 216 replay lines, 54 (row,cap) groups, ALL 4/4 node-exact on budget,result,nodes (stronger than published G6)] PASS  groups=54 bad=none
+[6.1 verified kit README carries the epistemic-state banner (UNKNOWN, no verdict consumed)] PASS
+
+summary: ALL GATES PASS
+
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and
+all closure classes remain UNKNOWN at every point of this
+kit. Second-host verification only: no verdict consumed, no
+measurement made; nodes/wall_s figures in the verified kits'
+raws are df-pn bookkeeping owned by their respective lanes.

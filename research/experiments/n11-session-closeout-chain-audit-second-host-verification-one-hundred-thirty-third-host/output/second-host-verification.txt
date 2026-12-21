@@ -1,0 +1,21 @@
+[0] mirror rebuild from the pin list alone: 174/174 blob-exact
+[1] the 126th kit 4's five published files sha256-exact;
+    the executed script is the published bytes, no transcription
+[2] unchanged re-execution x2 (detached, ~7 min per run on this
+    profile): both runs exit 0, byte-identical to the published
+    output (md5 f724454b / 44 lines) and to each other; the 126th
+    kit 4 script now has four byte-identical executions across
+    two hosts (the 126th host's two publication runs plus this
+    host's two detached runs)
+[3] negative controls A-D all fire; no-op guards in place
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+session-chain integrity and published arithmetic only; no
+measurement was made.

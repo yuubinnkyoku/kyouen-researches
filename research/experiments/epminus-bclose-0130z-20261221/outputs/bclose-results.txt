@@ -1,0 +1,28 @@
+OK   [0] ARM-DOMINANCE identity (resid) | max resid = 3.015e-16
+OK   [0] ARM-DOMINANCE strict > 0 for k >= 2j+6 | violations = 0, min diff = 4.244e-5
+OK   [0] ARM-DOMINANCE equality at k = 2j+5 (arm=linger) | max |diff| = 0.000e+0
+OK   [1] GATE (LEFT-GATE + MIRROR): h_hi>0 => j+2 <= r <= k-j-3 (TOL=1e-12) | violations = 0
+OK   [1] j=0 flicker boundary |h_hi| at r in {1,k-2} is float-zero | max |h_hi| = 2.220e-16
+OK   [2] FULL-INTERVAL: k > k_off(j,2) => h_hi > 0 on [j+2, k-j-3] | violations = 0
+OK   [3] T_lo > sqrt2/2 (all valid (j,k)) | violations = 0
+OK   [3] {h_lo<0} = prefix u suffix, no holes | violations = 0 | T_lo >= 1 cases = 553
+OK   [4] LIFE-REDUCTION: k > k_off => alive <=> h_lo(j+2) < 0 (j=0..20, k<=1500) | violations = 0
+OK   [5] (b) direct: k > k_death(j) => 0 conditional members (j=0..20) | violations = 0, (j,k) pairs checked = 22291
+OK   [6] k_off table: koff(j)+1 == repo k_off(j,2) (j=1..20) | 20/20
+OK   [6] k_death table: == repo (j=1..20) | 20/20
+OK   [6] closed form k_off ~ pi(2j+3)^2/8 + 1 (j=1..20, vs integer table) | max |err| = 0.517
+OK   [6] closed form k_death ~ pi(4j^2+13j+8)/4 + 3/4 (j=1..20, vs real crossing) | max |err| = 0.5273 at j=1
+OK   [6] integer death == floor(real crossing k*) (j=1..20) | 20/20
+    koff(j)   j=0..20: [-1,10,19,32,47,66,88,113,142,173,208,245,286,330,377,428,481,538,597,660,726]
+    kdeath(j) j=0..20: [7,20,40,66,98,137,181,232,290,353,423,500,582,671,766,867,975,1089,1209,1335,1468]
+OK   [7] j=0 linger h_lo(2): <0 iff k<=7, single crossing (k<=1e5) | violations = 0, sign changes = 1
+OK   [8] G_j factorization identity (resid) | max resid = 6.106e-16
+OK   [8] G_j'' >= 27/20 on valid range (numeric) | min = 1.6744
+OK   [8] h_hi(j+2) sign changes <= 1 over k<=3000 (j=0..20) | violations = 0
+    [8] G_j crossing reproduces k_off(j) (same predicate, machine-consistent)
+OK   [9] PAIR-DOMINANCE identity (s=2..6, resid) | max resid = 3.015e-16
+OK   [9] PAIR-DOMINANCE MIRROR pair h_hi equality | max |diff| = 2.220e-16
+OK   [9] PAIR-DOMINANCE strict > 0 for k >= 2j+2s+2 | violations = 0, min diff = 1.088e-4, pairs = 59955
+OK   [9] right(c=j+s+1) conditional => left(s) conditional | violations = 0
+
+ALL OK

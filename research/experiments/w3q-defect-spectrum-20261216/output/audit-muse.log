@@ -1,0 +1,31 @@
+[0m
+> orchestrator · muse-ember-1.1-free
+Auditing the six claims — checking the optional well-covered reference before verdicts.
+[0m◈ [0mWeb Search via Parallel ""well-covered" collinearity graph generalized quadrangle point graph" 
+[0m◈ [0mWeb Search via Parallel "generalized quadrangle maximal caps minimal size complete cap bound" 
+> orchestrator · muse-ember-1.1-free
+[0m◈ [0mWeb Search via Parallel ""well-covered dimension" "generalized quadrangles" adjacency graph regular points theorem" 
+[0m◈ [0mWeb Search via Parallel ""point graph" "well-covered" "generalized quadrangle"" 
+> orchestrator · muse-ember-1.1-free
+[0m✗ [0mWebFetch https://scholarworks.calstate.edu/downloads/8w32r681w failed
+[91m[1mError: [0mRequest failed with status code: 403 (Cloudflare browser challenge; retrying will not help, try another source)
+> orchestrator · muse-ember-1.1-free
+1. **C1 — correct** (reading \(|\sigma|=\dim\sigma\)). Links of a homology \(d\)-manifold are homology manifolds of the expected smaller dimension: nonzero top homology gives the lower bound on link dimension, and faces through \(\sigma\) give the upper bound. Induction on \(d\), starting with \(d=0\), gives purity of vertex-links, hence every facet through a chosen vertex has dimension \(d\). As the facet was arbitrary, all facets have dimension \(d\).
+
+2. **C2 — correct.** Each board has maximum-size facets and smaller defect facets, so \(\Delta\) is impure; by C1 it is a homology manifold for no \(d\). Only existence of defect facets was needed, not the full link census.
+
+3. **C3 — correct.** Inclusion-maximal caps are exactly the facets of \(\Delta\), partitioned into maximum caps and defect caps. Every face lies in a facet, so \(\Delta=M\cup Y\).
+
+4. **C4 — bound correct; attainment claim incorrect as stated.**  
+   The point graph is regular of degree \(s(t+1)\) on \((s+1)(st+1)\) points. Maximality says the closed neighbourhoods of points of \(C\) cover all points, giving
+   \[
+   (s+1)(st+1)\le |C|\bigl(1+s(t+1)\bigr).
+   \]
+   This is the standard domination bound \(n/(\Delta+1)\), not the sharper GQ bound \(|C|\ge s+1\). Exact equality would require the closed neighbourhoods to be disjoint. But two noncollinear cap points have exactly \(t+1\ge2\) common collinear points—one on each line through either point—so equality is impossible for \(|C|\ge2\); \(|C|=1\) is also impossible by a direct count. Thus the doily and \(W(3,3)\) defect caps attain only \(\lceil\,\cdot\,\rceil\) of the bound, not the bound itself.
+
+5. **C5 — incorrect.** The perp is the projective space of \((\operatorname{span}C)^\perp\). Its having \(4\) points forces \(\dim(\operatorname{span}C)^\perp=2\) as a vector space, hence \(\dim\operatorname{span}C=2\): a projective line, not a plane. Indeed \(C\) is the full point-set of a non-isotropic PG-line in \(\mathrm{PG}(3,3)\); there are \(130-40=90\) such secant lines. Four collinear points are not a 4-arc in a plane.
+
+6. **C6 — correct.** Caps are pairwise intersecting 2-subsets. A maximal intersecting family of size \(3\) cannot have a common point, else another duad through that point could be added; hence it must be a triangle \(\{ab,ac,bc\}\). A duad disjoint from all three must avoid \(a,b,c\), so it lies in the complementary 3-subset, giving exactly its three duads.
+
+**Extra — needs a hypothesis.** I do not know a reference covering all thick \(GQ(s,t)\) without further assumptions. The closest result I know is Hillary K. Bese’s 2015 CSU Fresno thesis, *The Well-Covered Dimension of the Adjacency Graph of Generalized Quadrangles*, which proves non-well-coveredness under the additional assumption that all points are regular.
+EXIT 0

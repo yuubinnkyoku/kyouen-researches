@@ -1,0 +1,15 @@
+PASS W1-k18cal-gate 88,0,15000000,2,2794769
+PASS W2-k18cal-third third,k18cal,5,88,88,2,3206199,1825665,2
+PASS W3-gate-4of4-node-exact 98,0,100000000,2,34554078
+PASS W4-gate-done-marker 
+PASS W5-third-A-loss2-clean-decisive result=2 nodes=41673622 second=20676192 status=clean
+PASS W6-third-AB-node-identical A wall=263.09 B wall=268.57 (excluded)
+PASS W7-third-done-marker 
+PASS W8-log-2generation-sequence gen1 04:31:10 gate+thirdA died mid-B (~04:52Z reset wave); gen2 04:56:28 third B only, complete 05:00:59
+PASS W9-pins-cited host_bin 36542394eb3f7ab0 / third_impl 08ea958ff59c3234 / r2809.input d0daae7e3d24ae79 / k18 40a6aa78aa4eb769 (sha256sum via bash 04:26+04:44Z, pre-outage)
+PASS W10-worklist-key lo:hi:legal=1154047404513697793:64:98
+PASS W11-input-byte-identical-lane 47B full-content equal
+PASS W12-lane-30m-full-indet-history gate 0 30000000 30000000 indef / third 0 30000001 30000000 indef
+PASS W13-two-impl-agreement gate LOSS(2) @34,554,078 + third LOSS(2) @41,673,622 both decisive @100M
+SUMMARY ok=13 bad=0
+DETERMINISM second-pass identical: true

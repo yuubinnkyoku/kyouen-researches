@@ -1,0 +1,7 @@
+FAIL _n11-156th-class25835-lane/output: file list mismatch snap=95 live=96
+FAIL _n11-166th-class34912-lane/output: file list mismatch snap=81 live=84
+FAIL _n11-167th-class5160-lane/output: file list mismatch snap=42 live=43
+FAIL _n11-216th-class5746-lane/output: file list mismatch snap=37 live=39
+# 4 sections drifted (file-list growth only), ALL lanes with a live driver at check time (~17:55Z):
+# 25835 (relaunched 17:03Z session), 34912 (13:49Z session), 5160 (16:56Z takeover session), 5746 (same)
+# expected mid-flight drift; 44 quiescent sections byte-identical; no quiescent section drifted

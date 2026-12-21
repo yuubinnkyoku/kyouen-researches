@@ -1,0 +1,9 @@
+# forced-partition census kit third-party xcheck tally (1350z session)
+# F1 transport: 3/3 sha256 pins match (README 7ce4ccad, census_forced.js e5c98fe7, census_forced.json 3cc74912)
+# F2 census_forced.js rerun x2: byte-identical to published census_forced.json, rerun1==rerun2
+# F3 independent (Python, zero code shared): minSigmaC closed vs brute 1080/0; locus closed (branch A/B) vs enum 168/0; K2166 unification a<=20 b<=40 all match
+# F4 partition counts: all 9 forced cases reproduced incl. (7,10)@19 8360/35380 and (7,11)@20 13902/28478; profiles and columnOrderings all match
+# F5 census recomputation: determined 7 faces, undetermined 15 faces, a7row 6 rows — all field-identical to published JSON
+# F6 K2188 cross-checks: (3,3) 1, (3,4) 4, (3,5) 3/4, (3,6) 0, (7,12) 0 all match
+# ERRATUM (README prose, machine unaffected): README 確定面 table lists 6 faces; the JSON determined list has 7 — (4,5) cap=9 T=10 orient (5,4) is forced (branch A: S=5=a, T=a+S=10) but missing from the README table. JSON is correct and self-consistent.
+XCHECK-FPC OK (1 README prose erratum)

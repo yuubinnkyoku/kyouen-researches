@@ -1,0 +1,34 @@
+# 5746-lane pinned primaries vs 1445Z census raw-done-snapshot (independent source)
+# Machine record, authored 2026-12-09 ~16:0xZ from repo data only (no mount access).
+# Snapshot source: research/experiments/n11-coverage-census-1445z-50-row-secured-20261209/
+#   input/raw-done-snapshot.txt.part1of5..part5of5 (all five parts fetched via GitHub
+#   connector and sha256-verified byte-exact against the census MANIFEST pins; see
+#   source-integrity-check.txt in this output directory).
+# Pinned-primaries source: verify pins inside the 5746 closeout cross-check kit
+#   (n11-5746-closeout-crosscheck-1430z-20261209, d4097ba8 lineage) as quoted in the
+#   14:0xZ long-lane session record.
+# Snapshot DIR for all four rows: _n11-216th-class5746-lane/output
+
+r5390:
+  pinned:  gate 2 2237400 15000000 / third 2 2535639 15000000 pair-identical
+  snapshot: r5390.done = "2 2237400 15000000" ; r5390.third.done = "2 2535639 15000000 pair-identical"
+  verdict: MATCH (gate byte-exact; third byte-exact)
+
+r5391:
+  pinned:  gate 1 8120312 15000000 / third 1 9415663 15000000 pair-identical
+  snapshot: r5391.done = "1 8120312 15000000" ; r5391.third.done = "1 9415663 15000000 pair-identical"
+  verdict: MATCH (gate byte-exact; third byte-exact)
+
+r5412:
+  pinned:  gate 1 4696491 15000000 / third 1 5381814 15000000 pair-identical
+  snapshot: r5412.done = "1 4696491 15000000" ; r5412.third.done = "1 5381814 15000000 pair-identical"
+  verdict: MATCH (gate byte-exact; third byte-exact)
+
+r5414:
+  pinned:  gate 2 11325014 15000000 (third absent at pin time: pre-relaunch stall state)
+  snapshot: r5414.done = "2 11325014 15000000" ; r5414.third.done ABSENT in 1445Z snapshot
+  verdict: MATCH (gate byte-exact; third absence independently confirms the
+           snapshot predates the 14:09Z resume-safe relaunch that closed r5414-third)
+
+SUMMARY: 4/4 pinned primaries byte-exact against the independent 1445Z snapshot.
+No conflict. This record does not consume verdicts; 11x11 empty board UNKNOWN.

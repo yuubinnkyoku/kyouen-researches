@@ -1,0 +1,50 @@
+[0] input integrity: 19/19 git blob sha1 checks exact at current HEAD;
+    19 unique blobs; 116th kit-5 script/output md5 claims + 46-line claim
+    + audit-log blob machine-checked
+[1] unchanged re-execution x2 of the 116th kit-5 script: both byte-identical
+    to the published output (md5 6212f0e35ff502da3b47329d7bdd9db8, exit 0 both times)
+[2] fifteenth structural variant (exact-rational core): full fit
+    1.1229 -0.01657 env 0.0191; history refit 1.1385 -0.01759 env_h 0.0192;
+    anchored refit 1.1375 -0.01751 env 0.0193; weighted refit 1.1452 -0.01802
+[3] 116th published output regex-parsed: fit lines, cross-class line
+    (worst |rel| + per-row margins), 20-cell matrix count and
+    boundary-distance line all match the exact-rational recomputation
+[4] domain anchors under the exact-rational fit: transfer-anchored r574 re-score
+    (pred 15617269, band [15260568, 15973971], gate 15412011 -> INSIDE, |rel| 0.0111 = 58% of the
+    anchored envelope); cross-class 4/4 INSIDE under the history refit,
+    worst |rel| 0.0109 = 57% of envelope_h, per-row margins
+    r574 0.57x / r582 0.09x / r585 0.07x / r580 0.00x
+[5] new layers: (a) exact hat-matrix + PRESS identities for BOTH the anchored
+    refit (26 rows, trace == 2 EXACTLY, PRESS dev 0) and the 1/third-weighted
+    WLS refit (23 rows, trace == 2 EXACTLY, PRESS dev 0) - the identities close
+    exactly over the rationals, not just within a tolerance
+    (b) 24-cell estimator-by-row verdict matrix (adding the FULL 36-pair OLS
+    as a sixth estimator): 24/24 INSIDE; (c) the 116th 20-cell minimum-slack
+    value 0.3913 re-derived exactly, extended 24-cell min-slack 0.3590,
+    boundary-distance audit min 1.05e-06 over 11 anchors
+[6] negative control A re-fired under the exact-rational variant; new published-text
+    controls B (r574 margin 0.57x -> 0.67x), C (weighted slope -0.01802 ->
+    -0.01902), D (matrix 20/20 -> 19/20) and E (min-slack 0.3913 -> 0.4913) all
+    detected by this kit's own reverifier
+
+FAILURES: 0
+
+Second-host verification of the 116th kit 5 stands: unchanged re-execution
+byte-identical, every published number reproduced under string equality by a
+fifteenth structural variant (exact-rational core), and three new layers
+(exact anchored/WLS hat-matrix + PRESS identities at dev 0, a 24-cell
+six-estimator matrix, exact minimum-slack re-derivation) leave the
+cross-class 4/4 transfer verdict intact - including r574, the only pure
+out-of-pool target.
+
+Cross-class TRANSFER validation of the per-row rule on published bytes only;
+no measurement was made and no verdict is consumed. Four rows is a small
+sample; r574 is a single above-cap-third test point; the rules' misfire
+probability on the battery is not bounded by this kit.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. No measurement has been made on this
+host.

@@ -1,0 +1,11 @@
+atom membership: 4 heights x all W-menu items x 7 regions: 2*H_i - T is always a (nonzero) atom  OK
+(star) cell certification: 62 cells, 2*H_i != W everywhere  OK
+(P3) cell certification: max pos = 2 (<= 2)  OK
+  R1: pos sequence in t-order: 2 x2 -> 1 x4
+  R2: pos sequence in t-order: 1 x2
+  R3: pos sequence in t-order: 1 x4
+  R4: pos sequence in t-order: 1 x5 -> 0 x1
+  R5: pos sequence in t-order: 0 x1 -> 1 x2 -> 2 x4 -> 1 x3
+  R6: pos sequence in t-order: 1 x2 -> 2 x8
+  R7: pos sequence in t-order: 1 x15 -> 0 x9
+k3pos: UNIVERSAL (star)/(P3) FOR k=3 CERTIFIED

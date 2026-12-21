@@ -1,0 +1,3996 @@
+{
+ "abstract": "an H-invariant matching of cells is a bijection on the orbits it uses and pairs equal pointwise stabilisers, so equivariant Morse compression cannot cross a stabiliser stratum; by the gauge identity the units of the coinvariant and the invariant differential coincide exactly on equal-size blocks, where the two matrices agree",
+ "limit_invariant": 40,
+ "round": 113,
+ "rows": [
+  {
+   "board": "doily",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "steps": 0
+   },
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {},
+   "equal_block_mismatches": 0,
+   "equal_units": 0,
+   "inv_units_derived": 0,
+   "inv_units_measured": 0,
+   "inv_units_null": 0,
+   "matching_pairs": 0,
+   "orbits": 1,
+   "order": 720,
+   "pair_upper_bound": 0,
+   "side": "M",
+   "subgroup": "G",
+   "units": 0
+  },
+  {
+   "board": "doily",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     4,
+     4,
+     1,
+     0,
+     0
+    ],
+    "steps": 4
+   },
+   "counts": [
+    4,
+    4,
+    1,
+    0,
+    0
+   ],
+   "critical_lower_bound": 5,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 2,
+     "equal_units": 2,
+     "inv_units": 2,
+     "matching": 1,
+     "nonzero": 8,
+     "shape": [
+      4,
+      4
+     ],
+     "strata": {
+      "8": 3,
+      "16": 1
+     },
+     "units": 8
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 1,
+     "inv_units": 1,
+     "matching": 1,
+     "nonzero": 3,
+     "shape": [
+      4,
+      1
+     ],
+     "strata": {
+      "16": 1
+     },
+     "units": 3
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 3,
+   "inv_units_derived": 3,
+   "inv_units_measured": 3,
+   "inv_units_null": 0,
+   "matching_pairs": 2,
+   "orbits": 9,
+   "order": 16,
+   "pair_upper_bound": 2,
+   "side": "M",
+   "subgroup": "Sylow2",
+   "units": 11
+  },
+  {
+   "board": "doily",
+   "collapse": {
+    "after": [
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     3,
+     8,
+     8,
+     6,
+     2
+    ],
+    "steps": 12
+   },
+   "counts": [
+    3,
+    8,
+    8,
+    6,
+    2
+   ],
+   "critical_lower_bound": 5,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 4,
+     "equal_units": 4,
+     "inv_units": 4,
+     "matching": 1,
+     "nonzero": 8,
+     "shape": [
+      3,
+      8
+     ],
+     "strata": {
+      "3": 2,
+      "9": 6
+     },
+     "units": 8
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 8,
+     "equal_units": 8,
+     "inv_units": 10,
+     "matching": 4,
+     "nonzero": 12,
+     "shape": [
+      8,
+      8
+     ],
+     "strata": {
+      "3": 2,
+      "9": 6
+     },
+     "units": 10
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 8,
+     "equal_units": 8,
+     "inv_units": 12,
+     "matching": 4,
+     "nonzero": 12,
+     "shape": [
+      8,
+      6
+     ],
+     "strata": {
+      "3": 4,
+      "9": 2
+     },
+     "units": 8
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 4,
+     "equal_units": 4,
+     "inv_units": 6,
+     "matching": 2,
+     "nonzero": 6,
+     "shape": [
+      6,
+      2
+     ],
+     "strata": {
+      "3": 2
+     },
+     "units": 4
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 24,
+   "inv_units_derived": 24,
+   "inv_units_measured": 32,
+   "inv_units_null": 0,
+   "matching_pairs": 11,
+   "orbits": 27,
+   "order": 9,
+   "pair_upper_bound": 11,
+   "side": "M",
+   "subgroup": "Sylow3",
+   "units": 30
+  },
+  {
+   "board": "doily",
+   "collapse": {
+    "after": [
+     1,
+     3,
+     1,
+     1,
+     1
+    ],
+    "agrees": true,
+    "before": [
+     3,
+     12,
+     12,
+     6,
+     2
+    ],
+    "steps": 14
+   },
+   "counts": [
+    3,
+    12,
+    12,
+    6,
+    2
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 16,
+     "equal_units": 16,
+     "inv_units": 16,
+     "matching": 3,
+     "nonzero": 16,
+     "shape": [
+      3,
+      12
+     ],
+     "strata": {
+      "5": 12
+     },
+     "units": 16
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 34,
+     "equal_units": 32,
+     "inv_units": 32,
+     "matching": 12,
+     "nonzero": 34,
+     "shape": [
+      12,
+      12
+     ],
+     "strata": {
+      "5": 12
+     },
+     "units": 32
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 20,
+     "equal_units": 20,
+     "inv_units": 20,
+     "matching": 5,
+     "nonzero": 20,
+     "shape": [
+      12,
+      6
+     ],
+     "strata": {
+      "5": 6
+     },
+     "units": 20
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 5,
+     "equal_units": 5,
+     "inv_units": 6,
+     "matching": 1,
+     "nonzero": 6,
+     "shape": [
+      6,
+      2
+     ],
+     "strata": {
+      "1": 1,
+      "5": 1
+     },
+     "units": 5
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 73,
+   "inv_units_derived": 73,
+   "inv_units_measured": 74,
+   "inv_units_null": 0,
+   "matching_pairs": 21,
+   "orbits": 35,
+   "order": 5,
+   "pair_upper_bound": 17,
+   "side": "M",
+   "subgroup": "Sylow5",
+   "units": 73
+  },
+  {
+   "board": "doily",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "steps": 0
+   },
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {},
+   "equal_block_mismatches": 0,
+   "equal_units": 0,
+   "inv_units_derived": 0,
+   "inv_units_measured": 0,
+   "inv_units_null": 0,
+   "matching_pairs": 0,
+   "orbits": 1,
+   "order": 720,
+   "pair_upper_bound": 0,
+   "side": "delta",
+   "subgroup": "G",
+   "units": 0
+  },
+  {
+   "board": "doily",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     4,
+     4,
+     1,
+     0,
+     0
+    ],
+    "steps": 4
+   },
+   "counts": [
+    4,
+    4,
+    1,
+    0,
+    0
+   ],
+   "critical_lower_bound": 5,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 2,
+     "equal_units": 2,
+     "inv_units": 2,
+     "matching": 1,
+     "nonzero": 8,
+     "shape": [
+      4,
+      4
+     ],
+     "strata": {
+      "8": 3,
+      "16": 1
+     },
+     "units": 8
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 1,
+     "inv_units": 1,
+     "matching": 1,
+     "nonzero": 3,
+     "shape": [
+      4,
+      1
+     ],
+     "strata": {
+      "16": 1
+     },
+     "units": 3
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 3,
+   "inv_units_derived": 3,
+   "inv_units_measured": 3,
+   "inv_units_null": 0,
+   "matching_pairs": 2,
+   "orbits": 9,
+   "order": 16,
+   "pair_upper_bound": 2,
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "units": 11
+  },
+  {
+   "board": "doily",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     2,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     3,
+     8,
+     12,
+     6,
+     2
+    ],
+    "steps": 14
+   },
+   "counts": [
+    3,
+    8,
+    12,
+    6,
+    2
+   ],
+   "critical_lower_bound": 5,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 4,
+     "equal_units": 4,
+     "inv_units": 4,
+     "matching": 1,
+     "nonzero": 8,
+     "shape": [
+      3,
+      8
+     ],
+     "strata": {
+      "3": 2,
+      "9": 6
+     },
+     "units": 8
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 14,
+     "equal_units": 14,
+     "inv_units": 18,
+     "matching": 6,
+     "nonzero": 20,
+     "shape": [
+      8,
+      12
+     ],
+     "strata": {
+      "1": 2,
+      "3": 2,
+      "9": 8
+     },
+     "units": 16
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 8,
+     "equal_units": 8,
+     "inv_units": 12,
+     "matching": 4,
+     "nonzero": 12,
+     "shape": [
+      12,
+      6
+     ],
+     "strata": {
+      "3": 4,
+      "9": 2
+     },
+     "units": 8
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 4,
+     "equal_units": 4,
+     "inv_units": 6,
+     "matching": 2,
+     "nonzero": 6,
+     "shape": [
+      6,
+      2
+     ],
+     "strata": {
+      "3": 2
+     },
+     "units": 4
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 30,
+   "inv_units_derived": 30,
+   "inv_units_measured": 40,
+   "inv_units_null": 0,
+   "matching_pairs": 13,
+   "orbits": 31,
+   "order": 9,
+   "pair_upper_bound": 13,
+   "side": "delta",
+   "subgroup": "Sylow3",
+   "units": 36
+  },
+  {
+   "board": "doily",
+   "collapse": {
+    "after": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "agrees": true,
+    "before": [
+     3,
+     12,
+     16,
+     6,
+     2
+    ],
+    "steps": 16
+   },
+   "counts": [
+    3,
+    12,
+    16,
+    6,
+    2
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 16,
+     "equal_units": 16,
+     "inv_units": 16,
+     "matching": 3,
+     "nonzero": 16,
+     "shape": [
+      3,
+      12
+     ],
+     "strata": {
+      "5": 12
+     },
+     "units": 16
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 46,
+     "equal_units": 44,
+     "inv_units": 44,
+     "matching": 12,
+     "nonzero": 46,
+     "shape": [
+      12,
+      16
+     ],
+     "strata": {
+      "5": 16
+     },
+     "units": 44
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 20,
+     "equal_units": 20,
+     "inv_units": 20,
+     "matching": 5,
+     "nonzero": 20,
+     "shape": [
+      16,
+      6
+     ],
+     "strata": {
+      "5": 6
+     },
+     "units": 20
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 5,
+     "equal_units": 5,
+     "inv_units": 6,
+     "matching": 1,
+     "nonzero": 6,
+     "shape": [
+      6,
+      2
+     ],
+     "strata": {
+      "1": 1,
+      "5": 1
+     },
+     "units": 5
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 85,
+   "inv_units_derived": 85,
+   "inv_units_measured": 86,
+   "inv_units_null": 0,
+   "matching_pairs": 21,
+   "orbits": 39,
+   "order": 5,
+   "pair_upper_bound": 19,
+   "side": "delta",
+   "subgroup": "Sylow5",
+   "units": 85
+  },
+  {
+   "board": "GQ(2,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "steps": 0
+   },
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {},
+   "equal_block_mismatches": 0,
+   "equal_units": 0,
+   "inv_units_derived": 0,
+   "inv_units_measured": 0,
+   "inv_units_null": 0,
+   "matching_pairs": 0,
+   "orbits": 1,
+   "order": 51840,
+   "pair_upper_bound": 0,
+   "side": "M",
+   "subgroup": "G",
+   "units": 0
+  },
+  {
+   "board": "GQ(2,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "agrees": true,
+    "before": [
+     4,
+     4,
+     1,
+     1,
+     2,
+     1
+    ],
+    "steps": 4
+   },
+   "counts": [
+    4,
+    4,
+    1,
+    1,
+    2,
+    1
+   ],
+   "critical_lower_bound": 9,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 2,
+     "equal_units": 2,
+     "inv_units": 2,
+     "matching": 1,
+     "nonzero": 8,
+     "shape": [
+      4,
+      4
+     ],
+     "strata": {
+      "16": 3,
+      "64": 1
+     },
+     "units": 8
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 1,
+     "inv_units": 1,
+     "matching": 1,
+     "nonzero": 3,
+     "shape": [
+      4,
+      1
+     ],
+     "strata": {
+      "64": 1
+     },
+     "units": 3
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      1,
+      1
+     ],
+     "strata": {
+      "128": 1
+     },
+     "units": 0
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 2,
+     "matching": 0,
+     "nonzero": 2,
+     "shape": [
+      1,
+      2
+     ],
+     "strata": {
+      "32": 1,
+      "64": 1
+     },
+     "units": 0
+    },
+    "5": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 2,
+     "matching": 0,
+     "nonzero": 2,
+     "shape": [
+      2,
+      1
+     ],
+     "strata": {
+      "16": 1
+     },
+     "units": 0
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 3,
+   "inv_units_derived": 3,
+   "inv_units_measured": 7,
+   "inv_units_null": 0,
+   "matching_pairs": 2,
+   "orbits": 13,
+   "order": 128,
+   "pair_upper_bound": 2,
+   "side": "M",
+   "subgroup": "Sylow2",
+   "units": 11
+  },
+  {
+   "board": "GQ(2,4)",
+   "collapse": {
+    "after": [
+     1,
+     1,
+     1,
+     6,
+     6,
+     4
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     4,
+     12,
+     16,
+     8,
+     4
+    ],
+    "steps": 13
+   },
+   "counts": [
+    1,
+    4,
+    12,
+    16,
+    8,
+    4
+   ],
+   "critical_lower_bound": 17,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      1,
+      4
+     ],
+     "strata": {
+      "27": 2,
+      "81": 2
+     },
+     "units": 0
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 8,
+     "equal_units": 6,
+     "inv_units": 10,
+     "matching": 2,
+     "nonzero": 18,
+     "shape": [
+      4,
+      12
+     ],
+     "strata": {
+      "9": 2,
+      "27": 2,
+      "81": 8
+     },
+     "units": 12
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 32,
+     "equal_units": 32,
+     "inv_units": 36,
+     "matching": 8,
+     "nonzero": 44,
+     "shape": [
+      12,
+      16
+     ],
+     "strata": {
+      "27": 4,
+      "81": 12
+     },
+     "units": 40
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 12,
+     "equal_units": 12,
+     "inv_units": 16,
+     "matching": 4,
+     "nonzero": 16,
+     "shape": [
+      16,
+      8
+     ],
+     "strata": {
+      "27": 4,
+      "81": 4
+     },
+     "units": 12
+    },
+    "5": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 8,
+     "matching": 0,
+     "nonzero": 8,
+     "shape": [
+      8,
+      4
+     ],
+     "strata": {
+      "9": 2,
+      "27": 2
+     },
+     "units": 0
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 50,
+   "inv_units_derived": 50,
+   "inv_units_measured": 70,
+   "inv_units_null": 0,
+   "matching_pairs": 14,
+   "orbits": 45,
+   "order": 81,
+   "pair_upper_bound": 14,
+   "side": "M",
+   "subgroup": "Sylow3",
+   "units": 64
+  },
+  {
+   "board": "GQ(2,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     38,
+     0,
+     0
+    ],
+    "agrees": null,
+    "before": [
+     7,
+     44,
+     144,
+     216,
+     88,
+     16
+    ],
+    "steps": 238
+   },
+   "counts": [
+    7,
+    44,
+    144,
+    216,
+    88,
+    16
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 66,
+     "equal_units": 66,
+     "inv_units": null,
+     "matching": 6,
+     "nonzero": 72,
+     "shape": [
+      7,
+      44
+     ],
+     "strata": {
+      "1": 1,
+      "5": 43
+     },
+     "units": 72
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 408,
+     "equal_units": 402,
+     "inv_units": null,
+     "matching": 43,
+     "nonzero": 410,
+     "shape": [
+      44,
+      144
+     ],
+     "strata": {
+      "5": 144
+     },
+     "units": 404
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 844,
+     "equal_units": 840,
+     "inv_units": null,
+     "matching": 144,
+     "nonzero": 844,
+     "shape": [
+      144,
+      216
+     ],
+     "strata": {
+      "5": 216
+     },
+     "units": 840
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 422,
+     "equal_units": 422,
+     "inv_units": null,
+     "matching": 86,
+     "nonzero": 424,
+     "shape": [
+      216,
+      88
+     ],
+     "strata": {
+      "1": 2,
+      "5": 86
+     },
+     "units": 422
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 86,
+     "equal_units": 86,
+     "inv_units": null,
+     "matching": 16,
+     "nonzero": 88,
+     "shape": [
+      88,
+      16
+     ],
+     "strata": {
+      "1": 2,
+      "5": 14
+     },
+     "units": 86
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 1816,
+   "inv_units_derived": 1816,
+   "inv_units_measured": 0,
+   "inv_units_null": 5,
+   "matching_pairs": 295,
+   "orbits": 515,
+   "order": 5,
+   "pair_upper_bound": 257,
+   "side": "M",
+   "subgroup": "Sylow5",
+   "units": 1824
+  },
+  {
+   "board": "GQ(2,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "steps": 0
+   },
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {},
+   "equal_block_mismatches": 0,
+   "equal_units": 0,
+   "inv_units_derived": 0,
+   "inv_units_measured": 0,
+   "inv_units_null": 0,
+   "matching_pairs": 0,
+   "orbits": 1,
+   "order": 51840,
+   "pair_upper_bound": 0,
+   "side": "delta",
+   "subgroup": "G",
+   "units": 0
+  },
+  {
+   "board": "GQ(2,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     1,
+     2,
+     1
+    ],
+    "agrees": true,
+    "before": [
+     4,
+     4,
+     1,
+     1,
+     2,
+     1
+    ],
+    "steps": 4
+   },
+   "counts": [
+    4,
+    4,
+    1,
+    1,
+    2,
+    1
+   ],
+   "critical_lower_bound": 9,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 2,
+     "equal_units": 2,
+     "inv_units": 2,
+     "matching": 1,
+     "nonzero": 8,
+     "shape": [
+      4,
+      4
+     ],
+     "strata": {
+      "16": 3,
+      "64": 1
+     },
+     "units": 8
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 1,
+     "inv_units": 1,
+     "matching": 1,
+     "nonzero": 3,
+     "shape": [
+      4,
+      1
+     ],
+     "strata": {
+      "64": 1
+     },
+     "units": 3
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      1,
+      1
+     ],
+     "strata": {
+      "128": 1
+     },
+     "units": 0
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 2,
+     "matching": 0,
+     "nonzero": 2,
+     "shape": [
+      1,
+      2
+     ],
+     "strata": {
+      "32": 1,
+      "64": 1
+     },
+     "units": 0
+    },
+    "5": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 2,
+     "matching": 0,
+     "nonzero": 2,
+     "shape": [
+      2,
+      1
+     ],
+     "strata": {
+      "16": 1
+     },
+     "units": 0
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 3,
+   "inv_units_derived": 3,
+   "inv_units_measured": 7,
+   "inv_units_null": 0,
+   "matching_pairs": 2,
+   "orbits": 13,
+   "order": 128,
+   "pair_upper_bound": 2,
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "units": 11
+  },
+  {
+   "board": "GQ(2,4)",
+   "collapse": {
+    "after": [
+     1,
+     1,
+     1,
+     2,
+     6,
+     4
+    ],
+    "agrees": null,
+    "before": [
+     1,
+     4,
+     12,
+     16,
+     12,
+     4
+    ],
+    "steps": 17
+   },
+   "counts": [
+    1,
+    4,
+    12,
+    16,
+    12,
+    4
+   ],
+   "critical_lower_bound": 13,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      1,
+      4
+     ],
+     "strata": {
+      "27": 2,
+      "81": 2
+     },
+     "units": 0
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 8,
+     "equal_units": 6,
+     "inv_units": 10,
+     "matching": 2,
+     "nonzero": 18,
+     "shape": [
+      4,
+      12
+     ],
+     "strata": {
+      "9": 2,
+      "27": 2,
+      "81": 8
+     },
+     "units": 12
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 32,
+     "equal_units": 32,
+     "inv_units": 36,
+     "matching": 8,
+     "nonzero": 44,
+     "shape": [
+      12,
+      16
+     ],
+     "strata": {
+      "27": 4,
+      "81": 12
+     },
+     "units": 40
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 26,
+     "equal_units": 26,
+     "inv_units": 32,
+     "matching": 8,
+     "nonzero": 32,
+     "shape": [
+      16,
+      12
+     ],
+     "strata": {
+      "27": 6,
+      "81": 6
+     },
+     "units": 26
+    },
+    "5": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 8,
+     "matching": 0,
+     "nonzero": 8,
+     "shape": [
+      12,
+      4
+     ],
+     "strata": {
+      "9": 2,
+      "27": 2
+     },
+     "units": 0
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 64,
+   "inv_units_derived": 64,
+   "inv_units_measured": 86,
+   "inv_units_null": 0,
+   "matching_pairs": 18,
+   "orbits": 49,
+   "order": 81,
+   "pair_upper_bound": 18,
+   "side": "delta",
+   "subgroup": "Sylow3",
+   "units": 78
+  },
+  {
+   "board": "GQ(2,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     6,
+     0
+    ],
+    "agrees": null,
+    "before": [
+     7,
+     44,
+     144,
+     216,
+     132,
+     16
+    ],
+    "steps": 276
+   },
+   "counts": [
+    7,
+    44,
+    144,
+    216,
+    132,
+    16
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 66,
+     "equal_units": 66,
+     "inv_units": null,
+     "matching": 6,
+     "nonzero": 72,
+     "shape": [
+      7,
+      44
+     ],
+     "strata": {
+      "1": 1,
+      "5": 43
+     },
+     "units": 72
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 408,
+     "equal_units": 402,
+     "inv_units": null,
+     "matching": 43,
+     "nonzero": 410,
+     "shape": [
+      44,
+      144
+     ],
+     "strata": {
+      "5": 144
+     },
+     "units": 404
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 844,
+     "equal_units": 840,
+     "inv_units": null,
+     "matching": 144,
+     "nonzero": 844,
+     "shape": [
+      144,
+      216
+     ],
+     "strata": {
+      "5": 216
+     },
+     "units": 840
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 637,
+     "equal_units": 637,
+     "inv_units": null,
+     "matching": 129,
+     "nonzero": 640,
+     "shape": [
+      216,
+      132
+     ],
+     "strata": {
+      "1": 3,
+      "5": 129
+     },
+     "units": 637
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 86,
+     "equal_units": 86,
+     "inv_units": null,
+     "matching": 16,
+     "nonzero": 88,
+     "shape": [
+      132,
+      16
+     ],
+     "strata": {
+      "1": 2,
+      "5": 14
+     },
+     "units": 86
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 2031,
+   "inv_units_derived": 2031,
+   "inv_units_measured": 0,
+   "inv_units_null": 5,
+   "matching_pairs": 338,
+   "orbits": 559,
+   "order": 5,
+   "pair_upper_bound": 279,
+   "side": "delta",
+   "subgroup": "Sylow5",
+   "units": 2039
+  },
+  {
+   "board": "W(3,3)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     0,
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "steps": 2
+   },
+   "counts": [
+    1,
+    0,
+    2,
+    1,
+    2,
+    1,
+    1
+   ],
+   "critical_lower_bound": 6,
+   "d2_bad": null,
+   "degrees": {
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      0,
+      2
+     ],
+     "strata": {
+      "360": 1,
+      "2880": 1
+     },
+     "units": 0
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 2,
+     "shape": [
+      2,
+      1
+     ],
+     "strata": {
+      "2880": 1
+     },
+     "units": 1
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      1,
+      2
+     ],
+     "strata": {
+      "5184": 1,
+      "8640": 1
+     },
+     "units": 0
+    },
+    "5": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 1,
+     "inv_units": 1,
+     "matching": 1,
+     "nonzero": 2,
+     "shape": [
+      2,
+      1
+     ],
+     "strata": {
+      "8640": 1
+     },
+     "units": 1
+    },
+    "6": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      1,
+      1
+     ],
+     "strata": {
+      "2880": 1
+     },
+     "units": 0
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 1,
+   "inv_units_derived": 1,
+   "inv_units_measured": 1,
+   "inv_units_null": 0,
+   "matching_pairs": 1,
+   "orbits": 8,
+   "order": 25920,
+   "pair_upper_bound": 1,
+   "side": "M",
+   "subgroup": "G",
+   "units": 2
+  },
+  {
+   "board": "W(3,3)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     9,
+     11,
+     4,
+     0,
+     1
+    ],
+    "agrees": null,
+    "before": [
+     2,
+     6,
+     52,
+     153,
+     216,
+     152,
+     45
+    ],
+    "steps": 300
+   },
+   "counts": [
+    2,
+    6,
+    52,
+    153,
+    216,
+    152,
+    45
+   ],
+   "critical_lower_bound": 0,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 6,
+     "shape": [
+      2,
+      6
+     ],
+     "strata": {
+      "64": 6
+     },
+     "units": 6
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 87,
+     "equal_units": 84,
+     "inv_units": null,
+     "matching": 6,
+     "nonzero": 87,
+     "shape": [
+      6,
+      52
+     ],
+     "strata": {
+      "8": 1,
+      "32": 1,
+      "64": 50
+     },
+     "units": 84
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 526,
+     "equal_units": 523,
+     "inv_units": null,
+     "matching": 48,
+     "nonzero": 561,
+     "shape": [
+      52,
+      153
+     ],
+     "strata": {
+      "32": 15,
+      "64": 138
+     },
+     "units": 528
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 1008,
+     "equal_units": 1008,
+     "inv_units": null,
+     "matching": 137,
+     "nonzero": 1068,
+     "shape": [
+      153,
+      216
+     ],
+     "strata": {
+      "64": 216
+     },
+     "units": 1068
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 909,
+     "equal_units": 906,
+     "inv_units": null,
+     "matching": 152,
+     "nonzero": 909,
+     "shape": [
+      216,
+      152
+     ],
+     "strata": {
+      "64": 152
+     },
+     "units": 906
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 304,
+     "equal_units": 304,
+     "inv_units": null,
+     "matching": 45,
+     "nonzero": 304,
+     "shape": [
+      152,
+      45
+     ],
+     "strata": {
+      "64": 45
+     },
+     "units": 304
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 2825,
+   "inv_units_derived": 2825,
+   "inv_units_measured": 0,
+   "inv_units_null": 5,
+   "matching_pairs": 388,
+   "orbits": 626,
+   "order": 64,
+   "pair_upper_bound": 313,
+   "side": "M",
+   "subgroup": "Sylow2",
+   "units": 2896
+  },
+  {
+   "board": "W(3,3)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     2,
+     1,
+     3,
+     7,
+     6
+    ],
+    "agrees": null,
+    "before": [
+     4,
+     12,
+     56,
+     136,
+     192,
+     156,
+     56
+    ],
+    "steps": 296
+   },
+   "counts": [
+    4,
+    12,
+    56,
+    136,
+    192,
+    156,
+    56
+   ],
+   "critical_lower_bound": 0,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 3,
+     "equal_units": 3,
+     "inv_units": 3,
+     "matching": 1,
+     "nonzero": 12,
+     "shape": [
+      4,
+      12
+     ],
+     "strata": {
+      "27": 8,
+      "81": 4
+     },
+     "units": 12
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 62,
+     "equal_units": 60,
+     "inv_units": null,
+     "matching": 8,
+     "nonzero": 98,
+     "shape": [
+      12,
+      56
+     ],
+     "strata": {
+      "9": 6,
+      "27": 16,
+      "81": 34
+     },
+     "units": 88
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 360,
+     "equal_units": 358,
+     "inv_units": null,
+     "matching": 48,
+     "nonzero": 434,
+     "shape": [
+      56,
+      136
+     ],
+     "strata": {
+      "9": 8,
+      "27": 20,
+      "81": 108
+     },
+     "units": 412
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 708,
+     "equal_units": 708,
+     "inv_units": null,
+     "matching": 116,
+     "nonzero": 780,
+     "shape": [
+      136,
+      192
+     ],
+     "strata": {
+      "27": 32,
+      "81": 160
+     },
+     "units": 748
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 698,
+     "equal_units": 696,
+     "inv_units": null,
+     "matching": 142,
+     "nonzero": 750,
+     "shape": [
+      192,
+      156
+     ],
+     "strata": {
+      "9": 4,
+      "27": 42,
+      "81": 110
+     },
+     "units": 696
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 268,
+     "equal_units": 268,
+     "inv_units": null,
+     "matching": 50,
+     "nonzero": 308,
+     "shape": [
+      156,
+      56
+     ],
+     "strata": {
+      "9": 8,
+      "27": 20,
+      "81": 28
+     },
+     "units": 268
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 2093,
+   "inv_units_derived": 2093,
+   "inv_units_measured": 3,
+   "inv_units_null": 5,
+   "matching_pairs": 365,
+   "orbits": 612,
+   "order": 81,
+   "pair_upper_bound": 306,
+   "side": "M",
+   "subgroup": "Sylow3",
+   "units": 2224
+  },
+  {
+   "board": "W(3,3)",
+   "collapse": {
+    "after": [
+     1,
+     1,
+     2,
+     2,
+     3,
+     0,
+     1
+    ],
+    "agrees": null,
+    "before": [
+     8,
+     108,
+     648,
+     1872,
+     2768,
+     2016,
+     576
+    ],
+    "steps": 3993
+   },
+   "counts": [
+    8,
+    108,
+    648,
+    1872,
+    2768,
+    2016,
+    576
+   ],
+   "critical_lower_bound": 0,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 192,
+     "equal_units": 192,
+     "inv_units": null,
+     "matching": 8,
+     "nonzero": 192,
+     "shape": [
+      8,
+      108
+     ],
+     "strata": {
+      "5": 108
+     },
+     "units": 192
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 1936,
+     "equal_units": 1928,
+     "inv_units": null,
+     "matching": 108,
+     "nonzero": 1936,
+     "shape": [
+      108,
+      648
+     ],
+     "strata": {
+      "5": 648
+     },
+     "units": 1928
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 7472,
+     "equal_units": 7472,
+     "inv_units": null,
+     "matching": 648,
+     "nonzero": 7472,
+     "shape": [
+      648,
+      1872
+     ],
+     "strata": {
+      "5": 1872
+     },
+     "units": 7472
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 13820,
+     "equal_units": 13820,
+     "inv_units": null,
+     "matching": 1872,
+     "nonzero": 13824,
+     "shape": [
+      1872,
+      2768
+     ],
+     "strata": {
+      "1": 4,
+      "5": 2764
+     },
+     "units": 13820
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 12092,
+     "equal_units": 12092,
+     "inv_units": null,
+     "matching": 2016,
+     "nonzero": 12096,
+     "shape": [
+      2768,
+      2016
+     ],
+     "strata": {
+      "5": 2016
+     },
+     "units": 12096
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 4024,
+     "equal_units": 4024,
+     "inv_units": null,
+     "matching": 576,
+     "nonzero": 4024,
+     "shape": [
+      2016,
+      576
+     ],
+     "strata": {
+      "5": 576
+     },
+     "units": 4024
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 39528,
+   "inv_units_derived": 39528,
+   "inv_units_measured": 0,
+   "inv_units_null": 6,
+   "matching_pairs": 5228,
+   "orbits": 7996,
+   "order": 5,
+   "pair_upper_bound": 3998,
+   "side": "M",
+   "subgroup": "Sylow5",
+   "units": 39532
+  },
+  {
+   "board": "W(3,3)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     0,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    "steps": 2
+   },
+   "counts": [
+    1,
+    0,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "critical_lower_bound": 7,
+   "d2_bad": null,
+   "degrees": {
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      0,
+      2
+     ],
+     "strata": {
+      "360": 1,
+      "2880": 1
+     },
+     "units": 0
+    },
+    "3": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 0,
+     "inv_units": 1,
+     "matching": 0,
+     "nonzero": 3,
+     "shape": [
+      2,
+      2
+     ],
+     "strata": {
+      "90": 1,
+      "2880": 1
+     },
+     "units": 1
+    },
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      2,
+      2
+     ],
+     "strata": {
+      "5184": 1,
+      "8640": 1
+     },
+     "units": 0
+    },
+    "5": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 1,
+     "inv_units": 1,
+     "matching": 1,
+     "nonzero": 2,
+     "shape": [
+      2,
+      1
+     ],
+     "strata": {
+      "8640": 1
+     },
+     "units": 1
+    },
+    "6": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      1,
+      1
+     ],
+     "strata": {
+      "2880": 1
+     },
+     "units": 0
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 1,
+   "inv_units_derived": 1,
+   "inv_units_measured": 2,
+   "inv_units_null": 0,
+   "matching_pairs": 1,
+   "orbits": 9,
+   "order": 25920,
+   "pair_upper_bound": 1,
+   "side": "delta",
+   "subgroup": "G",
+   "units": 2
+  },
+  {
+   "board": "W(3,3)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     9,
+     15,
+     4,
+     0,
+     1
+    ],
+    "agrees": null,
+    "before": [
+     2,
+     6,
+     52,
+     157,
+     216,
+     152,
+     45
+    ],
+    "steps": 300
+   },
+   "counts": [
+    2,
+    6,
+    52,
+    157,
+    216,
+    152,
+    45
+   ],
+   "critical_lower_bound": 0,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 6,
+     "shape": [
+      2,
+      6
+     ],
+     "strata": {
+      "64": 6
+     },
+     "units": 6
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 87,
+     "equal_units": 84,
+     "inv_units": null,
+     "matching": 6,
+     "nonzero": 87,
+     "shape": [
+      6,
+      52
+     ],
+     "strata": {
+      "8": 1,
+      "32": 1,
+      "64": 50
+     },
+     "units": 84
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 530,
+     "equal_units": 527,
+     "inv_units": null,
+     "matching": 48,
+     "nonzero": 568,
+     "shape": [
+      52,
+      157
+     ],
+     "strata": {
+      "2": 1,
+      "8": 1,
+      "16": 1,
+      "32": 15,
+      "64": 139
+     },
+     "units": 532
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 1008,
+     "equal_units": 1008,
+     "inv_units": null,
+     "matching": 137,
+     "nonzero": 1068,
+     "shape": [
+      157,
+      216
+     ],
+     "strata": {
+      "64": 216
+     },
+     "units": 1068
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 909,
+     "equal_units": 906,
+     "inv_units": null,
+     "matching": 152,
+     "nonzero": 909,
+     "shape": [
+      216,
+      152
+     ],
+     "strata": {
+      "64": 152
+     },
+     "units": 906
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 304,
+     "equal_units": 304,
+     "inv_units": null,
+     "matching": 45,
+     "nonzero": 304,
+     "shape": [
+      152,
+      45
+     ],
+     "strata": {
+      "64": 45
+     },
+     "units": 304
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 2829,
+   "inv_units_derived": 2829,
+   "inv_units_measured": 0,
+   "inv_units_null": 5,
+   "matching_pairs": 388,
+   "orbits": 630,
+   "order": 64,
+   "pair_upper_bound": 315,
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "units": 2900
+  },
+  {
+   "board": "W(3,3)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     2,
+     7,
+     3,
+     7,
+     6
+    ],
+    "agrees": null,
+    "before": [
+     4,
+     12,
+     56,
+     142,
+     192,
+     156,
+     56
+    ],
+    "steps": 296
+   },
+   "counts": [
+    4,
+    12,
+    56,
+    142,
+    192,
+    156,
+    56
+   ],
+   "critical_lower_bound": 0,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 3,
+     "equal_units": 3,
+     "inv_units": 3,
+     "matching": 1,
+     "nonzero": 12,
+     "shape": [
+      4,
+      12
+     ],
+     "strata": {
+      "27": 8,
+      "81": 4
+     },
+     "units": 12
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 62,
+     "equal_units": 60,
+     "inv_units": null,
+     "matching": 8,
+     "nonzero": 98,
+     "shape": [
+      12,
+      56
+     ],
+     "strata": {
+      "9": 6,
+      "27": 16,
+      "81": 34
+     },
+     "units": 88
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 366,
+     "equal_units": 364,
+     "inv_units": null,
+     "matching": 48,
+     "nonzero": 446,
+     "shape": [
+      56,
+      142
+     ],
+     "strata": {
+      "9": 12,
+      "27": 22,
+      "81": 108
+     },
+     "units": 418
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 708,
+     "equal_units": 708,
+     "inv_units": null,
+     "matching": 116,
+     "nonzero": 780,
+     "shape": [
+      142,
+      192
+     ],
+     "strata": {
+      "27": 32,
+      "81": 160
+     },
+     "units": 748
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 698,
+     "equal_units": 696,
+     "inv_units": null,
+     "matching": 142,
+     "nonzero": 750,
+     "shape": [
+      192,
+      156
+     ],
+     "strata": {
+      "9": 4,
+      "27": 42,
+      "81": 110
+     },
+     "units": 696
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 268,
+     "equal_units": 268,
+     "inv_units": null,
+     "matching": 50,
+     "nonzero": 308,
+     "shape": [
+      156,
+      56
+     ],
+     "strata": {
+      "9": 8,
+      "27": 20,
+      "81": 28
+     },
+     "units": 268
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 2099,
+   "inv_units_derived": 2099,
+   "inv_units_measured": 3,
+   "inv_units_null": 5,
+   "matching_pairs": 365,
+   "orbits": 618,
+   "order": 81,
+   "pair_upper_bound": 309,
+   "side": "delta",
+   "subgroup": "Sylow3",
+   "units": 2230
+  },
+  {
+   "board": "W(3,3)",
+   "collapse": null,
+   "counts": [
+    8,
+    108,
+    648,
+    1890,
+    2768,
+    2016,
+    576
+   ],
+   "critical_lower_bound": 0,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 192,
+     "equal_units": 192,
+     "inv_units": null,
+     "matching": 8,
+     "nonzero": 192,
+     "shape": [
+      8,
+      108
+     ],
+     "strata": {
+      "5": 108
+     },
+     "units": 192
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 1936,
+     "equal_units": 1928,
+     "inv_units": null,
+     "matching": 108,
+     "nonzero": 1936,
+     "shape": [
+      108,
+      648
+     ],
+     "strata": {
+      "5": 648
+     },
+     "units": 1928
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 7544,
+     "equal_units": 7544,
+     "inv_units": null,
+     "matching": 648,
+     "nonzero": 7544,
+     "shape": [
+      648,
+      1890
+     ],
+     "strata": {
+      "5": 1890
+     },
+     "units": 7544
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 13820,
+     "equal_units": 13820,
+     "inv_units": null,
+     "matching": 1872,
+     "nonzero": 13824,
+     "shape": [
+      1890,
+      2768
+     ],
+     "strata": {
+      "1": 4,
+      "5": 2764
+     },
+     "units": 13820
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 12092,
+     "equal_units": 12092,
+     "inv_units": null,
+     "matching": 2016,
+     "nonzero": 12096,
+     "shape": [
+      2768,
+      2016
+     ],
+     "strata": {
+      "5": 2016
+     },
+     "units": 12096
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 4024,
+     "equal_units": 4024,
+     "inv_units": null,
+     "matching": 576,
+     "nonzero": 4024,
+     "shape": [
+      2016,
+      576
+     ],
+     "strata": {
+      "5": 576
+     },
+     "units": 4024
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 39600,
+   "inv_units_derived": 39600,
+   "inv_units_measured": 0,
+   "inv_units_null": 6,
+   "matching_pairs": 5228,
+   "orbits": 8014,
+   "order": 5,
+   "pair_upper_bound": 4007,
+   "side": "delta",
+   "subgroup": "Sylow5",
+   "units": 39604
+  },
+  {
+   "board": "H(3,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "steps": 1
+   },
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "critical_lower_bound": 5,
+   "d2_bad": null,
+   "degrees": {
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      0,
+      2
+     ],
+     "strata": {
+      "2880": 1,
+      "12960": 1
+     },
+     "units": 0
+    },
+    "5": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 1,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 3,
+     "shape": [
+      2,
+      2
+     ],
+     "strata": {
+      "2880": 1,
+      "8640": 1
+     },
+     "units": 1
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 0,
+   "inv_units_derived": 0,
+   "inv_units_measured": 0,
+   "inv_units_null": 0,
+   "matching_pairs": 0,
+   "orbits": 5,
+   "order": 51840,
+   "pair_upper_bound": 0,
+   "side": "M",
+   "subgroup": "G",
+   "units": 1
+  },
+  {
+   "board": "H(3,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     19,
+     8,
+     0,
+     0,
+     0,
+     0
+    ],
+    "agrees": null,
+    "before": [
+     4,
+     7,
+     27,
+     126,
+     192,
+     145,
+     52,
+     7,
+     0
+    ],
+    "steps": 266
+   },
+   "counts": [
+    4,
+    7,
+    27,
+    126,
+    192,
+    145,
+    52,
+    7,
+    0
+   ],
+   "critical_lower_bound": 0,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 2,
+     "equal_units": 2,
+     "inv_units": 2,
+     "matching": 1,
+     "nonzero": 12,
+     "shape": [
+      4,
+      7
+     ],
+     "strata": {
+      "32": 3,
+      "64": 2,
+      "128": 2
+     },
+     "units": 12
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 26,
+     "equal_units": 23,
+     "inv_units": 23,
+     "matching": 3,
+     "nonzero": 50,
+     "shape": [
+      7,
+      27
+     ],
+     "strata": {
+      "64": 1,
+      "128": 26
+     },
+     "units": 47
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 311,
+     "equal_units": 307,
+     "inv_units": null,
+     "matching": 26,
+     "nonzero": 334,
+     "shape": [
+      27,
+      126
+     ],
+     "strata": {
+      "32": 1,
+      "64": 8,
+      "128": 117
+     },
+     "units": 313
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 638,
+     "equal_units": 637,
+     "inv_units": null,
+     "matching": 126,
+     "nonzero": 753,
+     "shape": [
+      126,
+      192
+     ],
+     "strata": {
+      "32": 4,
+      "64": 44,
+      "128": 144
+     },
+     "units": 660
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 601,
+     "equal_units": 598,
+     "inv_units": null,
+     "matching": 138,
+     "nonzero": 752,
+     "shape": [
+      192,
+      145
+     ],
+     "strata": {
+      "64": 42,
+      "128": 103
+     },
+     "units": 666
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 267,
+     "equal_units": 265,
+     "inv_units": null,
+     "matching": 52,
+     "nonzero": 333,
+     "shape": [
+      145,
+      52
+     ],
+     "strata": {
+      "64": 12,
+      "128": 40
+     },
+     "units": 308
+    },
+    "7": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 41,
+     "equal_units": 41,
+     "inv_units": null,
+     "matching": 7,
+     "nonzero": 52,
+     "shape": [
+      52,
+      7
+     ],
+     "strata": {
+      "128": 7
+     },
+     "units": 52
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 1873,
+   "inv_units_derived": 1873,
+   "inv_units_measured": 25,
+   "inv_units_null": 5,
+   "matching_pairs": 353,
+   "orbits": 560,
+   "order": 128,
+   "pair_upper_bound": 280,
+   "side": "M",
+   "subgroup": "Sylow2",
+   "units": 2058
+  },
+  {
+   "board": "H(3,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     1,
+     25,
+     10,
+     16,
+     15,
+     16,
+     9
+    ],
+    "agrees": null,
+    "before": [
+     3,
+     14,
+     82,
+     248,
+     312,
+     248,
+     120,
+     40,
+     12
+    ],
+    "steps": 493
+   },
+   "counts": [
+    3,
+    14,
+    82,
+    248,
+    312,
+    248,
+    120,
+    40,
+    12
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 12,
+     "shape": [
+      3,
+      14
+     ],
+     "strata": {
+      "9": 2,
+      "27": 5,
+      "81": 7
+     },
+     "units": 12
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 113,
+     "equal_units": 110,
+     "inv_units": null,
+     "matching": 10,
+     "nonzero": 160,
+     "shape": [
+      14,
+      82
+     ],
+     "strata": {
+      "3": 2,
+      "9": 4,
+      "27": 17,
+      "81": 59
+     },
+     "units": 146
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 782,
+     "equal_units": 782,
+     "inv_units": null,
+     "matching": 71,
+     "nonzero": 876,
+     "shape": [
+      82,
+      248
+     ],
+     "strata": {
+      "9": 8,
+      "27": 28,
+      "81": 212
+     },
+     "units": 856
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 1248,
+     "equal_units": 1248,
+     "inv_units": null,
+     "matching": 224,
+     "nonzero": 1340,
+     "shape": [
+      248,
+      312
+     ],
+     "strata": {
+      "9": 8,
+      "27": 44,
+      "81": 260
+     },
+     "units": 1304
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 1110,
+     "equal_units": 1110,
+     "inv_units": null,
+     "matching": 212,
+     "nonzero": 1224,
+     "shape": [
+      312,
+      248
+     ],
+     "strata": {
+      "3": 4,
+      "9": 6,
+      "27": 56,
+      "81": 182
+     },
+     "units": 1150
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 562,
+     "equal_units": 561,
+     "inv_units": null,
+     "matching": 99,
+     "nonzero": 648,
+     "shape": [
+      248,
+      120
+     ],
+     "strata": {
+      "9": 8,
+      "27": 36,
+      "81": 76
+     },
+     "units": 592
+    },
+    "7": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 150,
+     "equal_units": 150,
+     "inv_units": null,
+     "matching": 26,
+     "nonzero": 184,
+     "shape": [
+      120,
+      40
+     ],
+     "strata": {
+      "9": 8,
+      "27": 16,
+      "81": 16
+     },
+     "units": 150
+    },
+    "8": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 18,
+     "equal_units": 18,
+     "inv_units": 40,
+     "matching": 3,
+     "nonzero": 40,
+     "shape": [
+      40,
+      12
+     ],
+     "strata": {
+      "1": 2,
+      "3": 3,
+      "9": 3,
+      "27": 3,
+      "81": 1
+     },
+     "units": 18
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 3979,
+   "inv_units_derived": 3979,
+   "inv_units_measured": 40,
+   "inv_units_null": 6,
+   "matching_pairs": 645,
+   "orbits": 1079,
+   "order": 81,
+   "pair_upper_bound": 539,
+   "side": "M",
+   "subgroup": "Sylow3",
+   "units": 4228
+  },
+  {
+   "board": "H(3,4)",
+   "collapse": null,
+   "counts": [
+    9,
+    144,
+    1056,
+    3600,
+    4464,
+    3264,
+    1440,
+    360,
+    40
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 264,
+     "equal_units": 264,
+     "inv_units": null,
+     "matching": 9,
+     "nonzero": 264,
+     "shape": [
+      9,
+      144
+     ],
+     "strata": {
+      "5": 144
+     },
+     "units": 264
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 3158,
+     "equal_units": 3148,
+     "inv_units": null,
+     "matching": 144,
+     "nonzero": 3158,
+     "shape": [
+      144,
+      1056
+     ],
+     "strata": {
+      "5": 1056
+     },
+     "units": 3148
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 14384,
+     "equal_units": 14384,
+     "inv_units": null,
+     "matching": 1056,
+     "nonzero": 14384,
+     "shape": [
+      1056,
+      3600
+     ],
+     "strata": {
+      "5": 3600
+     },
+     "units": 14384
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 22320,
+     "equal_units": 22320,
+     "inv_units": null,
+     "matching": 3600,
+     "nonzero": 22320,
+     "shape": [
+      3600,
+      4464
+     ],
+     "strata": {
+      "5": 4464
+     },
+     "units": 22320
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 19584,
+     "equal_units": 19584,
+     "inv_units": null,
+     "matching": 3264,
+     "nonzero": 19584,
+     "shape": [
+      4464,
+      3264
+     ],
+     "strata": {
+      "5": 3264
+     },
+     "units": 19584
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 10080,
+     "equal_units": 10080,
+     "inv_units": null,
+     "matching": 1440,
+     "nonzero": 10080,
+     "shape": [
+      3264,
+      1440
+     ],
+     "strata": {
+      "5": 1440
+     },
+     "units": 10080
+    },
+    "7": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 2880,
+     "equal_units": 2880,
+     "inv_units": null,
+     "matching": 360,
+     "nonzero": 2880,
+     "shape": [
+      1440,
+      360
+     ],
+     "strata": {
+      "5": 360
+     },
+     "units": 2880
+    },
+    "8": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 360,
+     "equal_units": 360,
+     "inv_units": null,
+     "matching": 40,
+     "nonzero": 360,
+     "shape": [
+      360,
+      40
+     ],
+     "strata": {
+      "5": 40
+     },
+     "units": 360
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 73020,
+   "inv_units_derived": 73020,
+   "inv_units_measured": 0,
+   "inv_units_null": 8,
+   "matching_pairs": 9913,
+   "orbits": 14377,
+   "order": 5,
+   "pair_upper_bound": 7188,
+   "side": "M",
+   "subgroup": "Sylow5",
+   "units": 73020
+  },
+  {
+   "board": "H(3,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "agrees": true,
+    "before": [
+     1,
+     0,
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     0
+    ],
+    "steps": 1
+   },
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    3,
+    3,
+    0,
+    0,
+    0
+   ],
+   "critical_lower_bound": 7,
+   "d2_bad": null,
+   "degrees": {
+    "4": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 0,
+     "shape": [
+      0,
+      3
+     ],
+     "strata": {
+      "2880": 1,
+      "5184": 1,
+      "12960": 1
+     },
+     "units": 0
+    },
+    "5": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 2,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 5,
+     "shape": [
+      3,
+      3
+     ],
+     "strata": {
+      "2880": 1,
+      "8640": 1,
+      "12960": 1
+     },
+     "units": 1
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 0,
+   "inv_units_derived": 0,
+   "inv_units_measured": 0,
+   "inv_units_null": 0,
+   "matching_pairs": 0,
+   "orbits": 7,
+   "order": 51840,
+   "pair_upper_bound": 0,
+   "side": "delta",
+   "subgroup": "G",
+   "units": 1
+  },
+  {
+   "board": "H(3,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     0,
+     8,
+     13,
+     8,
+     3,
+     0,
+     0
+    ],
+    "agrees": null,
+    "before": [
+     4,
+     7,
+     27,
+     130,
+     282,
+     262,
+     94,
+     7,
+     0
+    ],
+    "steps": 390
+   },
+   "counts": [
+    4,
+    7,
+    27,
+    130,
+    282,
+    262,
+    94,
+    7,
+    0
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 2,
+     "equal_units": 2,
+     "inv_units": 2,
+     "matching": 1,
+     "nonzero": 12,
+     "shape": [
+      4,
+      7
+     ],
+     "strata": {
+      "32": 3,
+      "64": 2,
+      "128": 2
+     },
+     "units": 12
+    },
+    "2": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 26,
+     "equal_units": 23,
+     "inv_units": 23,
+     "matching": 3,
+     "nonzero": 50,
+     "shape": [
+      7,
+      27
+     ],
+     "strata": {
+      "64": 1,
+      "128": 26
+     },
+     "units": 47
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 319,
+     "equal_units": 314,
+     "inv_units": null,
+     "matching": 26,
+     "nonzero": 344,
+     "shape": [
+      27,
+      130
+     ],
+     "strata": {
+      "32": 1,
+      "64": 9,
+      "128": 120
+     },
+     "units": 320
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 967,
+     "equal_units": 966,
+     "inv_units": null,
+     "matching": 130,
+     "nonzero": 1118,
+     "shape": [
+      130,
+      282
+     ],
+     "strata": {
+      "32": 5,
+      "64": 59,
+      "128": 218
+     },
+     "units": 994
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 1104,
+     "equal_units": 1097,
+     "inv_units": null,
+     "matching": 229,
+     "nonzero": 1349,
+     "shape": [
+      282,
+      262
+     ],
+     "strata": {
+      "32": 3,
+      "64": 69,
+      "128": 190
+     },
+     "units": 1199
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 472,
+     "equal_units": 465,
+     "inv_units": null,
+     "matching": 94,
+     "nonzero": 583,
+     "shape": [
+      262,
+      94
+     ],
+     "strata": {
+      "64": 33,
+      "128": 61
+     },
+     "units": 514
+    },
+    "7": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 41,
+     "equal_units": 41,
+     "inv_units": null,
+     "matching": 7,
+     "nonzero": 52,
+     "shape": [
+      94,
+      7
+     ],
+     "strata": {
+      "128": 7
+     },
+     "units": 52
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 2908,
+   "inv_units_derived": 2908,
+   "inv_units_measured": 25,
+   "inv_units_null": 5,
+   "matching_pairs": 490,
+   "orbits": 813,
+   "order": 128,
+   "pair_upper_bound": 406,
+   "side": "delta",
+   "subgroup": "Sylow2",
+   "units": 3138
+  },
+  {
+   "board": "H(3,4)",
+   "collapse": {
+    "after": [
+     1,
+     0,
+     1,
+     2,
+     12,
+     15,
+     19,
+     16,
+     9
+    ],
+    "agrees": null,
+    "before": [
+     3,
+     14,
+     82,
+     268,
+     462,
+     408,
+     180,
+     40,
+     12
+    ],
+    "steps": 697
+   },
+   "counts": [
+    3,
+    14,
+    82,
+    268,
+    462,
+    408,
+    180,
+    40,
+    12
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 0,
+     "equal_units": 0,
+     "inv_units": 0,
+     "matching": 0,
+     "nonzero": 12,
+     "shape": [
+      3,
+      14
+     ],
+     "strata": {
+      "9": 2,
+      "27": 5,
+      "81": 7
+     },
+     "units": 12
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 113,
+     "equal_units": 110,
+     "inv_units": null,
+     "matching": 10,
+     "nonzero": 160,
+     "shape": [
+      14,
+      82
+     ],
+     "strata": {
+      "3": 2,
+      "9": 4,
+      "27": 17,
+      "81": 59
+     },
+     "units": 146
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 822,
+     "equal_units": 822,
+     "inv_units": null,
+     "matching": 76,
+     "nonzero": 926,
+     "shape": [
+      82,
+      268
+     ],
+     "strata": {
+      "9": 8,
+      "27": 38,
+      "81": 222
+     },
+     "units": 896
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 1955,
+     "equal_units": 1955,
+     "inv_units": null,
+     "matching": 249,
+     "nonzero": 2072,
+     "shape": [
+      268,
+      462
+     ],
+     "strata": {
+      "9": 8,
+      "27": 49,
+      "81": 405
+     },
+     "units": 2031
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 2028,
+     "equal_units": 2026,
+     "inv_units": null,
+     "matching": 372,
+     "nonzero": 2142,
+     "shape": [
+      462,
+      408
+     ],
+     "strata": {
+      "3": 4,
+      "9": 6,
+      "27": 56,
+      "81": 342
+     },
+     "units": 2066
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 918,
+     "equal_units": 917,
+     "inv_units": null,
+     "matching": 159,
+     "nonzero": 1024,
+     "shape": [
+      408,
+      180
+     ],
+     "strata": {
+      "9": 8,
+      "27": 46,
+      "81": 126
+     },
+     "units": 948
+    },
+    "7": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 150,
+     "equal_units": 150,
+     "inv_units": null,
+     "matching": 26,
+     "nonzero": 184,
+     "shape": [
+      180,
+      40
+     ],
+     "strata": {
+      "9": 8,
+      "27": 16,
+      "81": 16
+     },
+     "units": 150
+    },
+    "8": {
+     "equal_block_mismatch": 0,
+     "equal_nonzero": 18,
+     "equal_units": 18,
+     "inv_units": 40,
+     "matching": 3,
+     "nonzero": 40,
+     "shape": [
+      40,
+      12
+     ],
+     "strata": {
+      "1": 2,
+      "3": 3,
+      "9": 3,
+      "27": 3,
+      "81": 1
+     },
+     "units": 18
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 5998,
+   "inv_units_derived": 5998,
+   "inv_units_measured": 40,
+   "inv_units_null": 6,
+   "matching_pairs": 895,
+   "orbits": 1469,
+   "order": 81,
+   "pair_upper_bound": 734,
+   "side": "delta",
+   "subgroup": "Sylow3",
+   "units": 6267
+  },
+  {
+   "board": "H(3,4)",
+   "collapse": null,
+   "counts": [
+    9,
+    144,
+    1056,
+    3816,
+    6844,
+    5856,
+    2304,
+    360,
+    40
+   ],
+   "critical_lower_bound": 1,
+   "d2_bad": null,
+   "degrees": {
+    "1": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 264,
+     "equal_units": 264,
+     "inv_units": null,
+     "matching": 9,
+     "nonzero": 264,
+     "shape": [
+      9,
+      144
+     ],
+     "strata": {
+      "5": 144
+     },
+     "units": 264
+    },
+    "2": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 3158,
+     "equal_units": 3148,
+     "inv_units": null,
+     "matching": 144,
+     "nonzero": 3158,
+     "shape": [
+      144,
+      1056
+     ],
+     "strata": {
+      "5": 1056
+     },
+     "units": 3148
+    },
+    "3": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 15244,
+     "equal_units": 15244,
+     "inv_units": null,
+     "matching": 1056,
+     "nonzero": 15244,
+     "shape": [
+      1056,
+      3816
+     ],
+     "strata": {
+      "5": 3816
+     },
+     "units": 15244
+    },
+    "4": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 34195,
+     "equal_units": 34195,
+     "inv_units": null,
+     "matching": 3816,
+     "nonzero": 34200,
+     "shape": [
+      3816,
+      6844
+     ],
+     "strata": {
+      "1": 5,
+      "5": 6839
+     },
+     "units": 34195
+    },
+    "5": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 35132,
+     "equal_units": 35132,
+     "inv_units": null,
+     "matching": 5856,
+     "nonzero": 35136,
+     "shape": [
+      6844,
+      5856
+     ],
+     "strata": {
+      "5": 5856
+     },
+     "units": 35136
+    },
+    "6": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 16120,
+     "equal_units": 16120,
+     "inv_units": null,
+     "matching": 2304,
+     "nonzero": 16120,
+     "shape": [
+      5856,
+      2304
+     ],
+     "strata": {
+      "5": 2304
+     },
+     "units": 16120
+    },
+    "7": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 2880,
+     "equal_units": 2880,
+     "inv_units": null,
+     "matching": 360,
+     "nonzero": 2880,
+     "shape": [
+      2304,
+      360
+     ],
+     "strata": {
+      "5": 360
+     },
+     "units": 2880
+    },
+    "8": {
+     "equal_block_mismatch": null,
+     "equal_nonzero": 360,
+     "equal_units": 360,
+     "inv_units": null,
+     "matching": 40,
+     "nonzero": 360,
+     "shape": [
+      360,
+      40
+     ],
+     "strata": {
+      "5": 40
+     },
+     "units": 360
+    }
+   },
+   "equal_block_mismatches": 0,
+   "equal_units": 107343,
+   "inv_units_derived": 107343,
+   "inv_units_measured": 0,
+   "inv_units_null": 8,
+   "matching_pairs": 13585,
+   "orbits": 20429,
+   "order": 5,
+   "pair_upper_bound": 10214,
+   "side": "delta",
+   "subgroup": "Sylow5",
+   "units": 107347
+  }
+ ],
+ "totals": {
+  "collapse_disagrees": 0,
+  "collapse_rows": 29,
+  "collapse_steps": 7653,
+  "collapse_verified": 17,
+  "d2_bad": 0,
+  "equal_block_mismatches": 0,
+  "equal_units": 288282,
+  "inv_units_measured": 547,
+  "matching_pairs": 38584,
+  "orbits": 58600,
+  "rows": 32,
+  "rows_inv_units_differ_from_equal": 9,
+  "rows_with_any_unit": 28,
+  "rows_with_equal_size_unit": 26,
+  "units": 289723
+ }
+}

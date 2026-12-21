@@ -1,0 +1,6 @@
+q=5 H-family count=2000 closed-form=2000 match=true theta0=500 I-values=4 ms=26
+I-pairs(=expected orbits)=2 expected=2 match=true
+  I-pair 1/4 size=1000 bfs-covered=1000 single-orbit=true size-match-formula=true stab=15 int=true
+  I-pair 2/3 size=1000 bfs-covered=1000 single-orbit=true size-match-formula=true stab=15 int=true
+I->-I witness via l_[[0,-1],[1,0]]: ok=4 bad=0
+RESULT hfam q=5: orbits=2/2 full-single-orbit+size=2 bad=0 flip-witness=4/4 ms=49

@@ -1,0 +1,19 @@
+verify_rerun80.txt — a=80 engine determinism rerun comparison (0100z session, 2026-12-13T01:31Z起動〜01:42Z完了)
+
+command: node input/extdiag_fast.js 79 80 80 "<witness(79) idx CSV>" (engine sha256 1d593d7c…, seed = published extdiag_79x79_86.json, byte-exact)
+
+[1] meaningful log lines (header / validity / JSON), warning lines excluded:
+  grep -av -E '^\(node:|^\(Use node' input/step_80.log  vs same for output/rerun80/step_80_rerun.log
+  -> 4 lines each, cmp: BYTE-IDENTICAL (PASS)
+
+[2] extracted JSON body:
+  rerun extraction (JSON.stringify, no trailing LF): 821 bytes, sha256 d97b04323b7ea4c351143f22a2c06191ef20008ac3b3b2e69acc82a4d90636f4
+  published pin input/extdiag_80x80_87.json:            822 bytes, sha256 c7900d615cb23ae891ee9cf9de353fa8368aad9b5f4429da30b0531c695e9d8f
+  cmp first 821 bytes: IDENTICAL. The only difference is the publishing lane's trailing LF
+  (byte 822 = 0x0a) in the published extraction; a=77/78/79 published pins have no trailing LF.
+  -> JSON body BYTE-IDENTICAL (PASS, trailing-LF convention difference disclosed)
+
+[3] header line: 'extdiag_fast: base 79x79 (86 pts) -> 80x80, bases: 32' — identical to published.
+[4] validity line: 'final witness valid (both predicates, full scan): true' — identical to published.
+
+verdict: X6 a=80 rerun PASS. quadsScanned=2225895 matches published. witness idx list identical (87 pts incl. added 3512=(43,72)).

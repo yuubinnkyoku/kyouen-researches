@@ -1,0 +1,7 @@
+PASS worklist-pin probe-worklist.csv sha256 202992f5434aeeaa... (fleet pin)
+PASS r649(14103)==r5954(14170)-key key 1154047404513689632:68719476738 legal 94 identical in pinned worklist (classes 14103/14170)
+PASS r649(14103)==r5954(14170)-gate-done gate .done '1 4207891 15000000' both sides WIN(1) @4,207,891 @15M
+PASS r649(14103)==r5954(14170)-gate-4pass 4/4 node-exact both rows (legal,is_or,budget,result,nodes,key) result=1 nodes=4207891 independent drivers
+PASS r649(14103)==r5954(14170)-input input.csv sha256 d7b8e2be28439186... identical across lanes
+PASS r649(14103)==r5954(14170)-VERIFIED-GATE-ONLY open obligation discharged at gate level from primary raws; third raws pending on the active 14170 owner lane (upgrade to GATE+1THIRD left to a later supplement)
+SUPPE_OK=6 SUPPE_BAD=0

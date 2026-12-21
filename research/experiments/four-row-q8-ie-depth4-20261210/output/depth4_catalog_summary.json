@@ -1,0 +1,104 @@
+{
+ "task": "depth-4 IE term structure catalog (connected 4-sets with u_r<=7 forall r, K0317 catalog)",
+ "date": "2026-12-10",
+ "roots": [
+  "local",
+  "f1T",
+  "f2T",
+  "f3T",
+  "f4T",
+  "f5T"
+ ],
+ "spanning_order_visits": 2813610,
+ "distinct_reflection_translation_classes": 288731,
+ "weight_hist_visits": {
+  "4": 2362456,
+  "5": 305248,
+  "6": 137626,
+  "7": 7808,
+  "8": 472
+ },
+ "family_hist_top20": [
+  [
+   "f1+f2+f3+f3",
+   36864
+  ],
+  [
+   "f3+f3+f4+f5",
+   36864
+  ],
+  [
+   "f3+f4+f4+f5",
+   36864
+  ],
+  [
+   "f3+f4+f5+f5",
+   36864
+  ],
+  [
+   "f1+f1+f2+f2",
+   33952
+  ],
+  [
+   "f2+f2+f3+f3",
+   33952
+  ],
+  [
+   "f1+f1+f3+f3",
+   33280
+  ],
+  [
+   "f1+f1+f4+f4",
+   33280
+  ],
+  [
+   "f1+f1+f5+f5",
+   33280
+  ],
+  [
+   "f2+f2+f4+f4",
+   33280
+  ],
+  [
+   "f2+f2+f5+f5",
+   33280
+  ],
+  [
+   "f3+f3+f4+f4",
+   33280
+  ],
+  [
+   "f3+f3+f5+f5",
+   33280
+  ],
+  [
+   "f4+f4+f5+f5",
+   33280
+  ],
+  [
+   "f1+f1+f2+f3",
+   29696
+  ],
+  [
+   "f1+f1+f2+f4",
+   29696
+  ],
+  [
+   "f1+f1+f2+f5",
+   29696
+  ],
+  [
+   "f1+f2+f2+f3",
+   29696
+  ],
+  [
+   "f1+f2+f2+f4",
+   29696
+  ],
+  [
+   "f1+f2+f2+f5",
+   29696
+  ]
+ ],
+ "note": "visits cross-check: equals the corrected depth-4 node total of the main depth-5 search (2,813,610). distinct classes canonicalized by translation (min position) and reflection (min of key and mirrored key); every connected u<=7 4-set has a REPS-type circle or its reflection does, so the count is complete. Weight/family histograms are per spanning-order visit (with multiplicity), not per distinct class."
+}

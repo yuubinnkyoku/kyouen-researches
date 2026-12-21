@@ -1,0 +1,153 @@
+{
+ "board_checks": {
+  "v": 156,
+  "b": 156,
+  "pg_lines_all_2spaces": 806,
+  "board_lines_are_totally_isotropic": true,
+  "all_lines_6": true,
+  "lines_per_point": [
+   6
+  ],
+  "collinear_pairs": 2340,
+  "B_zero_iff_collinear": true,
+  "perp_size": [
+   31
+  ],
+  "plane_lines_per_point": [
+   31
+  ],
+  "board_lines_inside_perp": [
+   6
+  ],
+  "board_txt_matches_rebuild": true
+ },
+ "n_collinear_pairs": 2340,
+ "n_pairs_structure_failures": 0,
+ "Px_cup_Py_sizes_seen": [
+  56
+ ],
+ "n_pairs_with_unforced_L_point": 0,
+ "matching_permutation_multiset": {
+  "(0, 1, 2, 3, 4)": 24,
+  "(0, 1, 3, 2, 4)": 50,
+  "(0, 1, 3, 4, 2)": 6,
+  "(0, 1, 4, 2, 3)": 6,
+  "(0, 1, 4, 3, 2)": 12,
+  "(0, 2, 1, 4, 3)": 24,
+  "(0, 2, 3, 1, 4)": 6,
+  "(0, 2, 3, 4, 1)": 12,
+  "(0, 2, 4, 1, 3)": 96,
+  "(0, 2, 4, 3, 1)": 6,
+  "(0, 3, 1, 2, 4)": 6,
+  "(0, 3, 1, 4, 2)": 96,
+  "(0, 3, 2, 1, 4)": 12,
+  "(0, 3, 2, 4, 1)": 6,
+  "(0, 3, 4, 1, 2)": 24,
+  "(0, 4, 1, 2, 3)": 12,
+  "(0, 4, 1, 3, 2)": 6,
+  "(0, 4, 2, 1, 3)": 6,
+  "(0, 4, 2, 3, 1)": 34,
+  "(0, 4, 3, 2, 1)": 96,
+  "(1, 0, 2, 3, 4)": 38,
+  "(1, 0, 2, 4, 3)": 53,
+  "(1, 0, 3, 2, 4)": 49,
+  "(1, 0, 3, 4, 2)": 63,
+  "(1, 0, 4, 2, 3)": 67,
+  "(1, 0, 4, 3, 2)": 70,
+  "(1, 2, 0, 3, 4)": 10,
+  "(1, 2, 0, 4, 3)": 12,
+  "(1, 2, 3, 0, 4)": 10,
+  "(1, 2, 3, 4, 0)": 2,
+  "(1, 2, 4, 0, 3)": 7,
+  "(1, 2, 4, 3, 0)": 10,
+  "(1, 3, 0, 2, 4)": 7,
+  "(1, 3, 0, 4, 2)": 8,
+  "(1, 3, 2, 0, 4)": 12,
+  "(1, 3, 2, 4, 0)": 8,
+  "(1, 3, 4, 0, 2)": 3,
+  "(1, 3, 4, 2, 0)": 62,
+  "(1, 4, 0, 2, 3)": 3,
+  "(1, 4, 0, 3, 2)": 10,
+  "(1, 4, 2, 0, 3)": 8,
+  "(1, 4, 2, 3, 0)": 10,
+  "(1, 4, 3, 0, 2)": 10,
+  "(1, 4, 3, 2, 0)": 8,
+  "(2, 0, 1, 3, 4)": 30,
+  "(2, 0, 1, 4, 3)": 18,
+  "(2, 0, 3, 1, 4)": 27,
+  "(2, 0, 3, 4, 1)": 39,
+  "(2, 0, 4, 1, 3)": 22,
+  "(2, 0, 4, 3, 1)": 34,
+  "(2, 1, 0, 4, 3)": 50,
+  "(2, 1, 3, 4, 0)": 100,
+  "(2, 1, 4, 0, 3)": 50,
+  "(2, 4, 1, 0, 3)": 50,
+  "(3, 0, 1, 2, 4)": 30,
+  "(3, 0, 1, 4, 2)": 27,
+  "(3, 0, 2, 1, 4)": 18,
+  "(3, 0, 2, 4, 1)": 22,
+  "(3, 0, 4, 1, 2)": 39,
+  "(3, 0, 4, 2, 1)": 34,
+  "(3, 1, 0, 4, 2)": 50,
+  "(3, 1, 4, 0, 2)": 100,
+  "(3, 1, 4, 2, 0)": 50,
+  "(3, 2, 0, 4, 1)": 50,
+  "(4, 0, 1, 2, 3)": 26,
+  "(4, 0, 1, 3, 2)": 34,
+  "(4, 0, 2, 1, 3)": 40,
+  "(4, 0, 2, 3, 1)": 30,
+  "(4, 0, 3, 1, 2)": 78,
+  "(4, 0, 3, 2, 1)": 12,
+  "(4, 1, 0, 2, 3)": 100,
+  "(4, 1, 3, 0, 2)": 50,
+  "(4, 1, 3, 2, 0)": 50
+ },
+ "sample_pair_detail": {
+  "pair": [
+   0,
+   6
+  ],
+  "Px_cap_Py_eq_L": true,
+  "Px_cup_Py_size": 56,
+  "U_size": 25,
+  "W_size": 25,
+  "n_U_groups": 5,
+  "n_W_groups": 5,
+  "U_groups_are_plane_lines": true,
+  "U_groups_partition": true,
+  "W_groups_partition": true,
+  "perfect_matching_5x5_blocks": true,
+  "matching_permutation": [
+   0,
+   1,
+   3,
+   2,
+   4
+  ],
+  "matching_converse": true,
+  "forced_points_private_lines": {
+   "7": 5,
+   "8": 5,
+   "9": 5,
+   "10": 5
+  },
+  "forced_all": true,
+  "all_30_S_T_block": true,
+  "S_T_sizes": [
+   29
+  ],
+  "base_plus_U_fails_to_block": true,
+  "explicit_bform_zero_row": true,
+  "zero_graph_edges": 125,
+  "edge_lines_meet_pencil_only_at_ends": true
+ },
+ "summary": {
+  "P_x": "perp(x) = {x} + 30 collinear partners = 31 points = PG(2,5) (plane of PG(3,5))",
+  "plane_lines": "31 lines of that PG(2,5); 6 of them are board lines through x",
+  "P_x_cap_P_y": "= L (6 points) for every collinear pair",
+  "P_x_union_P_y": 56,
+  "U_W_split": "5 groups of 5 each, matched; B(u,w)=0 iff same group",
+  "forced": "L minus {x,y}: every point has >=1 private board line inside P_x u P_y",
+  "S_T": "all 30 T give 29-point blocking sets; base + U (29 pts) does not block"
+ }
+}

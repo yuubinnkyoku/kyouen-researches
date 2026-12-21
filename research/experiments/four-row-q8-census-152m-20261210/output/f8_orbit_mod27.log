@@ -1,0 +1,13 @@
+tracking convergent h_28195337 mod 27 (CF period p=14097669, odd)
+  step 5000000/28195337  elapsed 3.7s
+  step 10000000/28195337  elapsed 7.4s
+  step 15000000/28195337  elapsed 11.4s
+  step 20000000/28195337  elapsed 15.0s
+  step 25000000/28195337  elapsed 18.8s
+eps1 mod 27: u = 19, v = 3
+u^2 - D v^2 mod 27 = 1 (expect 1)
+orbit mod 27: preperiod=0 period=9
+distinct squared sigs in cycle: [(10, 0, 9, 10), (10, 9, 0, 10), (1, 9, 9, 1)]
+(19,0,0,19) occurs: False
+member-1 sig27 = (10, 0, 9, 10) (census f8: (10, 0, 9, 10)) match=True
+member-1 in orbit cycle: True

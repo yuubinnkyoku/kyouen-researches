@@ -1,0 +1,30 @@
+OK   scripts/jsreplay.js sha256 == fleet pin (845856175d3c793a...)
+OK   third/third_impl.js sha256 == fleet pin (08ea958ff59c3234...)
+OK   input/k18.input.csv target line exact
+OK   input/r6687.input.csv target line exact (key 1152922054363713536:32, legal 103)
+OK   input/k18.input.csv sha256 == fleet pin 40a6aa78...
+OK   k18 gate 2/2 node-exact == fleet expectation [88,0,15000000,2,2794769]
+OK   k18cal.pp1.out replay_done marker present
+OK   k18cal.pp2.out replay_done marker present
+OK   k18 third prefix exact [third,k18cal,5,88,88,2,3206199,1825665]
+OK   k18 third quads=95670
+OK   r6687 gate 30M repro == lane-recorded INDET form [103,0,30000000,0,30000000]
+OK   gate 60M 4/4 node-exact on fields 4-8 [103,0,60000000,1,30861702]
+OK   gate 60M form: legal=103 is_or=0 budget=60000000
+OK   gate 60M DECISIVE result=1 nodes=30861702 (<= cap)
+OK   r6687.60m.done marker == gate fields
+OK   third 60M A/B pair node-identical on fields 1-8,10-
+OK   third 60M row/stones/legal echo exact (r6687x60m,5,103,103)
+OK   third 60M key echo exact (1152922054363713536:32)
+OK   third 60M DECISIVE result=1 nodes=36948460 reason=clean
+OK   third 60M quads=95670
+OK   r6687.third.done marker == third pair summary
+OK   cross-impl agreement: gate result=1 == third result=1
+OK   log contains: BATTERY60M_R6687_START
+OK   log contains: k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+OK   log contains: r6687 30M repro OK [103,0,30000000,0,30000000]
+OK   log contains: gate 60M 4/4 node-exact
+OK   log contains: third pair node-identical cap=60000000
+OK   log contains: BATTERY60M_R6687_ALL_COMPLETE
+OK   log discloses the pre-erratum calibration ABORT (typo gate worked as designed)
+VERIFY_OK=29 VERIFY_BAD=0

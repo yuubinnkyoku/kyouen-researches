@@ -1,0 +1,14 @@
+V1-manifest-pins: PASS 16 ok, 0 bad
+V1b-manifest-typo-audit: k18cal.pp2.out on main hashes 5adcbadc...; kit MANIFEST prints 7adcbadc... (leading-char discrepancy, re-fetched twice, content sound: == pp1 except wall_s 28->29)
+V2-gate-100M-4of4-node-exact: PASS result=1 @32,567,492 orders=[0, 0, 0, 0]
+V3-third-pair: PASS node-identical result=1 nodes=38,920,541 clean (wall A=428.0 B=686.73)
+V4-done-markers: PASS gate='1 32567492 100000000' third='1 38920541 100000000 pair-identical'
+V5-k18cal: PASS gate 2x result=2 @2,794,769, third result=2 @3,206,199, input csv match
+V6-key-legal: PASS key=1153202979583557896:16777216 legal=94 class=15453
+V7-two-impl+log: PASS gate WIN(1) @32,567,492 @100M + third WIN(1) @38,920,541 @100M, banners + fleet pins present
+V8-lane-30m-record-consistency: PASS 15453 lane r1572.done/third.done show gate+third runlimit @30M (budget insufficiency; resolved here at 100M)
+
+REPARSE_BAD=0 (242nd kit second-host re-parse ALL PASS)
+r1572 = WIN(1) two-impl @100M (adoption-pending scratch, verdict NOT consumed)
+MANIFEST finding: k18cal.pp2.out pin line typo (7adcbadc vs actual 5adcbadc) - publisher should amend; no verdict affected
+Standard 11x11 empty board: UNKNOWN

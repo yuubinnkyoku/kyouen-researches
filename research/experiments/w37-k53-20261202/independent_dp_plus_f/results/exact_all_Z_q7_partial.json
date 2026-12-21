@@ -1,0 +1,27 @@
+{
+ "note": "partial record transcribed from the live job log of `python exact_all_Z.py 7 20` (the full-run JSON results/exact_all_Z_q7.json is only written when F=0..20 finishes; F=15..20 were still running at the time budget cutoff). Each entry is HiGHS milp with status=0 (optimality proved), mip_rel_gap=0, one ILP per F.",
+ "q": 7,
+ "tau_q": 55,
+ "D_size": 106,
+ "D_note": "D = perp(x) u perp(y), x=0, y=8 (min adj(0)), board = tau-q7-and-w35-census-20261202/w37_board.txt",
+ "objective": "min{|C| : C is a blocking set of all 400 lines, |C \\ D| <= F}  ==  min over ALL Z (|Z|<=F) of the min blocking number inside D u Z",
+ "results": {
+  "0":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 0.04},
+  "1":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 0.52},
+  "2":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 0.74},
+  "3":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 0.43},
+  "4":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 8.70},
+  "5":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 8.35},
+  "6":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 6.04},
+  "7":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 2.35},
+  "8":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 8.76},
+  "9":  {"value": 55, "outside_used": 0, "status": 0, "seconds": 8.79},
+  "10": {"value": 55, "outside_used": 0, "status": 0, "seconds": 17.33},
+  "11": {"value": 55, "outside_used": 0, "status": 0, "seconds": 87.79},
+  "12": {"value": 55, "outside_used": 0, "status": 0, "seconds": 45.11},
+  "13": {"value": 55, "outside_used": 0, "status": 0, "seconds": 67.73},
+  "14": {"value": 55, "outside_used": 0, "status": 0, "seconds": 287.40}
+ },
+ "conclusion": "f*(F) = 55 for every F = 0..14: no blocking set of size <= 54 in W(3,7) has <= 14 points outside this collinear double plane. Upper side 55 is realised inside D itself (verified witness, is_blocking = true), lower side is the HiGHS optimality certificate.",
+ "cross_check": "independent random sampling (results/q7_A.json, q7_B.json, q7_C.json, q7_E.json): f = 7..20, 20600 ILPs, every sample returned 55, 0 infeasible."
+}

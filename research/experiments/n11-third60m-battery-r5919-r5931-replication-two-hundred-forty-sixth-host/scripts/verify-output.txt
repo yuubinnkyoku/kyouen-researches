@@ -1,0 +1,35 @@
+V1 ok: r5919A well-formed, facts agree (key 1152921504606847009:68719476738 legal 97)
+V1 ok: r5919B well-formed, facts agree (key 1152921504606847009:68719476738 legal 97)
+V1 ok: r5931A well-formed, facts agree (key 1152921504606851104:68719476738 legal 104)
+V1 ok: r5931B well-formed, facts agree (key 1152921504606851104:68719476738 legal 104)
+V2 ok: r5919 A/B node-identical (fields 1-8,10-), wallS excluded
+V2 ok: r5931 A/B node-identical (fields 1-8,10-), wallS excluded
+V3 ok: r5919 decisive result=1 nodes=30483305 < cap 60000000, clean
+V3 ok: r5919 two-impl agreement: third result=1 matches published gate WIN(1) @ 24981947
+V3 ok: r5931 decisive result=1 nodes=31921560 < cap 60000000, clean
+V3 ok: r5931 two-impl agreement: third result=1 matches published gate WIN(1) @ 266656768
+V4 ok: r5919A node-identical to published kit raw (237th/239th), wallS excluded
+V4 ok: r5931A node-identical to published kit raw (237th/239th), wallS excluded
+V4 ok: r5919B node-identical to published kit B raw, wallS excluded
+V4 ok: r5931B node-identical to published kit B raw, wallS excluded
+V5 ok: r5919A.err benign (177 bytes)
+V5 ok: r5919B.err benign (177 bytes)
+V5 ok: r5931A.err benign (177 bytes)
+V5 ok: r5931B.err benign (176 bytes)
+V6 ok: log contains 'BATTERY_START pid=1057 engine=08ea958ff59c3234 cap=60000000 '
+V6 ok: log contains '23:26:59 r5919 A done:'
+V6 ok: log contains '23:35:02 r5919 B done:'
+V6 ok: log contains '23:44:07 r5931 A done:'
+V6 ok: log contains 'BATTERY_RESUME pid=936'
+V6 ok: log contains 'claim 04f5c9e1 lineage acc00d42'
+V6 ok: log contains '00:09:45 r5919 A SKIP (done)'
+V6 ok: log contains '00:09:45 r5919 B SKIP (done)'
+V6 ok: log contains '00:09:45 r5931 A SKIP (done)'
+V6 ok: log contains 'r5931 B done:'
+V6 ok: log contains 'third-60m summary (r5919, r5931)'
+V6 ok: log contains 'r5919 third pair node-identical'
+V6 ok: log contains 'r5931 third pair node-identical'
+V6 ok: log contains 'BATTERY_END'
+V6 ok: exactly one START, one RESUME (this generation), one END
+PIN ok: third_impl.js sha256 matches fleet pin 08ea958ff59c3234...
+VERIFY_BAD=0

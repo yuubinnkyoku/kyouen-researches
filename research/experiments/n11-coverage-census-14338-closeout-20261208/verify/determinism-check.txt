@@ -1,0 +1,8 @@
+Determinism re-run of both pinned scripts (dupkey_ledger_v2.py,
+class_planner.py) immediately after the first run, 2026-12-08 ~02:1xZ:
+all five outputs (ledger-v2-report.txt, closed-groups.csv,
+class-planner.csv, closeout-queue.csv, key-secured-gain.txt)
+reproduced byte-identical (cmp). The report header's "gathered
+2026-12-07 ~22:30-22:45Z" string is hardcoded in the pinned script
+and refers to the ORIGINAL ledger v2 snapshot; THIS kit's snapshot
+was gathered 2026-12-08 ~02:04-02:10Z (script run unchanged).

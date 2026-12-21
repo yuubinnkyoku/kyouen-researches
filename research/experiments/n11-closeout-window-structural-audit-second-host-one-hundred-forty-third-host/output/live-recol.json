@@ -1,0 +1,77 @@
+{
+ "collected_live_by": "143rd host (long-term lane), kit 4 session, 2026-12-06T02:05-02:20Z",
+ "collection_method": "github_app connector: sha-scoped list_commits (fields sha/commit), get_commit detail=stats perPage=100, get_file_contents with sha=<commit ref> (blob sha from the text entry), get_commit perPage=2 pages 1-3 for pagination",
+ "window": "(feaf86fb, 2f90acb9]",
+ "chain_from_right": ["2f90acb9696118045b0cd855918d07629805bc65", "d9dc0d1994d2079a19dd44e5fd0e120c0647810a", "feaf86fbad2c82d25f6557e6e93a148ca106ea65", "0adc2e4ee2f692c2e4a7fc692a422b8c10d18d37", "c8578a7702330f95fd8385289352fdfc0aee10d8"],
+ "chain_from_d9": ["d9dc0d1994d2079a19dd44e5fd0e120c0647810a", "0adc2e4ee2f692c2e4a7fc692a422b8c10d18d37", "c8578a7702330f95fd8385289352fdfc0aee10d8", "caaa8302ddec02ed5eb0afa165994eeb056cb2ed"],
+ "chain_from_left": ["feaf86fbad2c82d25f6557e6e93a148ca106ea65", "caaa8302ddec02ed5eb0afa165994eeb056cb2ed", "979102fcfa82d3a5d6e59324477b85a4955eaca8", "61b3103ebcd3ec48efa6b9716ce62108e3b4d2d8"],
+ "branch_point": "caaa8302ddec02ed5eb0afa165994eeb056cb2ed",
+ "window_commits": ["2f90acb9696118045b0cd855918d07629805bc65", "d9dc0d1994d2079a19dd44e5fd0e120c0647810a"],
+ "stats": {
+  "2f90acb9696118045b0cd855918d07629805bc65": {
+   "committer_date": "2026-12-05T20:32:16Z",
+   "stats_additions": 438,
+   "stats_deletions_absent_normalized_0": true,
+   "files": [
+    ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/MANIFEST-sha256", "a", 4, 0],
+    ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/README.md", "a", 81, 0],
+    ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/output/second-host-verification.txt", "a", 14, 0],
+    ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/scripts/verify-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host.py", "a", 281, 0],
+    ["research/log/2026-12-05-n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host.md", "a", 58, 0]]
+  },
+  "d9dc0d1994d2079a19dd44e5fd0e120c0647810a": {
+   "committer_date": "2026-12-05T20:31:36Z",
+   "stats_additions": 8,
+   "stats_deletions": 5,
+   "files": [
+    ["research/experiments/w3q-both-sides-spectrum-20261206/README.md", "m", 3, 0],
+    ["research/knowledge/items/K1716-w3q-both-sides-spectrum-q2-q3-q5.md", "m", 4, 4],
+    ["research/knowledge/items/K1717-w37-two-cover-and-q47-two-ovoid.md", "r", 1, 1]]
+  },
+  "feaf86fbad2c82d25f6557e6e93a148ca106ea65": {
+   "stats_additions": 438,
+   "stats_deletions_absent_normalized_0": true,
+   "files": [
+    ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/MANIFEST-sha256", "a", 4, 0],
+    ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/README.md", "a", 81, 0],
+    ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/output/second-host-verification.txt", "a", 14, 0],
+    ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/scripts/verify-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host.py", "a", 281, 0],
+    ["research/log/2026-12-05-n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host.md", "a", 58, 0]]
+  }
+ },
+ "blob_pairs": [
+  ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/MANIFEST-sha256", "2f90acb9696118045b0cd855918d07629805bc65", "feaf86fbad2c82d25f6557e6e93a148ca106ea65", "0ae72efe6acc58bdacf1cb201782206a196ba3f5"],
+  ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/README.md", "2f90acb9696118045b0cd855918d07629805bc65", "feaf86fbad2c82d25f6557e6e93a148ca106ea65", "59cb1805ca2d6bea48b4e751e085cebbb8012c95"],
+  ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/output/second-host-verification.txt", "2f90acb9696118045b0cd855918d07629805bc65", "feaf86fbad2c82d25f6557e6e93a148ca106ea65", "ee8152ee8f7aa1c0dad2f895cefe2586946d3d3c"],
+  ["research/experiments/n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host/scripts/verify-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host.py", "2f90acb9696118045b0cd855918d07629805bc65", "feaf86fbad2c82d25f6557e6e93a148ca106ea65", "ed3f72298de361b5962218c2edb4f06c06ac0e70"],
+  ["research/log/2026-12-05-n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host.md", "2f90acb9696118045b0cd855918d07629805bc65", "feaf86fbad2c82d25f6557e6e93a148ca106ea65", "bda223179abf35d0bee64b3d546db88c9684c898"],
+  ["research/experiments/w3q-both-sides-spectrum-20261206/README.md", "2f90acb9696118045b0cd855918d07629805bc65", "d9dc0d1994d2079a19dd44e5fd0e120c0647810a", "0813999ab744a8b54b20d9c125cd667b51a87f0e"],
+  ["research/knowledge/items/K1716-w3q-both-sides-spectrum-q2-q3-q5.md", "2f90acb9696118045b0cd855918d07629805bc65", "d9dc0d1994d2079a19dd44e5fd0e120c0647810a", "10f75dffb65498d60cbec80dec0eed271582e1e6"],
+  ["research/knowledge/items/K1717-w37-two-cover-and-q47-two-ovoid.md", "2f90acb9696118045b0cd855918d07629805bc65", "d9dc0d1994d2079a19dd44e5fd0e120c0647810a", "4a007b6859b4d1c0d6879598d5ed7e06ac1393b5"]
+ ],
+ "blob_pair_equalities": [true, true, true, true, true, true, true, true],
+ "pagination_perPage2": [
+  ["MANIFEST-sha256", "README.md"],
+  ["second-host-verification.txt", "verify-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host.py"],
+  ["2026-12-05-n11-q7-transfer-matrix-second-host-one-hundred-thirty-seventh-host.md"]
+ ],
+ "renum": {
+  "k1717_blob": "4a007b6859b4d1c0d6879598d5ed7e06ac1393b5",
+  "k1716_blob": "10f75dffb65498d60cbec80dec0eed271582e1e6",
+  "w3q_readme_blob": "0813999ab744a8b54b20d9c125cd667b51a87f0e",
+  "k1715tm_blob": "b13b34a1d0476b823281685d7834ac379471ac51",
+  "k1715tm_id": "K1715",
+  "k1715tm_title_head": "4\u00d7m\u30fbq=7 \u76e4\u306e\u30aa\u30fc\u30eb\u30d5\u30eb (\u03a3=24) \u30ec\u30d9\u30eb\u306e\u53b3\u5bc6\u8a08\u6570 N(m,24) m=20..30",
+  "k1715w37_absent_at_right": true,
+  "mentions_at_right": {
+   "K1717_item": {"K1717": 1, "K1716": 2, "K1715": 0},
+   "K1716_item": {"K1717": 4, "K1716": 1, "K1715": 0},
+   "w3q_readme": {"K1717": 1, "K1716": 1, "K1715": 0}
+  },
+  "stale_k1715_mentions": 0,
+  "k1716_refs_k1717": true,
+  "k1717_refs_k1716": true,
+  "w3q_readme_refs": ["K1717", "K1716"]
+ },
+ "notes": "All values re-collected live on 2026-12-06 by the 143rd host and compared against the published kit's embedded constants; every layer matched exactly (see the kit driver output). Audit-only; standard 11x11 empty board UNKNOWN at all times."
+}

@@ -1,0 +1,16 @@
+[   0.5s] q=5 built 156 156
+[   0.5s] collinear pairs 2340
+[  12.2s] census collected 50700
+[  12.2s] dp numerics {"perp": [31], "inter": [6], "D": [56], "U": [25], "W": [25], "ncomp": [5], "shape": [[5, 5, 25]], "eqsize": [29], "eqblocking": true, "minvc": [2], "distinct_29sets": 50700, "incidence": 70200}
+[  26.8s] histograms {'{1: 145, 2: 5, 3: 5, 4: 1}': 46800, '{1: 150, 4: 6}': 3900} E {10460: 46800, 11190: 3900}
+[  71.9s] tau ilp attempt 29 status=1
+[  71.9s] board witness {'n': 156, 'm': 156, 'lsizes': [6], 'pdeg': [6], 'w29_size': 29, 'w29_blocking': True, 'w29_hist': {1: 145, 2: 5, 3: 5, 4: 1}}
+[  71.9s] union 1pencil 31 30 status=0
+[  71.9s] union 2collinear 56 29 status=0
+[  71.9s] union 2noncoll 56 30 status=0
+[  72.4s] union 3star 81 29 status=0
+[  74.4s] union 4star 106 29 status=0
+[  97.0s] union 5star 131 29 status=0
+[  97.0s] union 3noncoll 81 30 status=0
+[  97.0s] edge line lemma {'n_outside': 100, 'counts': [5], 'ok': True, 'percomp': True}
+[  97.0s] written audit_B1.json

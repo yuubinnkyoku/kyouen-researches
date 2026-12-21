@@ -1,0 +1,35 @@
+{
+ "note": "min blocking set inside DP(x,y) u Z, |Z| = m, DP = perp(x) u perp(y) collinear pair (x=0, y=min adj(0)), ILP HiGHS exact",
+ "q5": {
+  "m0": 29,
+  "m1": {
+   "cases": 100,
+   "min": 29,
+   "dist": {
+    "29": 100
+   }
+  },
+  "m2": {
+   "cases": 4950,
+   "min": 29,
+   "dist": {
+    "29": 4950
+   },
+   "complete": true
+  }
+ },
+ "q7": {
+  "m0": 55,
+  "m1": {
+   "cases": 294,
+   "min": 55,
+   "dist": {
+    "55": 294
+   },
+   "complete": true
+  },
+  "m2": "not completed (sampling run aborted)",
+  "m3": "not completed"
+ },
+ "conclusion": "adding 1 or 2 points outside a collinear double plane never lowers the minimum (q=5: 29, q=7: 55); this agrees with the proved Theorem C of independent_theory (|C| >= q^2+q-1+f for f <= q-1 outside points)"
+}

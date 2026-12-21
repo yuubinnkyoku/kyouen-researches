@@ -1,0 +1,75 @@
+generators: 16 [(0, 0, 0, 1), (0, 0, 1, 0), (0, 0, 1, 1), (0, 0, 1, 6), (0, 1, 0, 0), (0, 1, 0, 1), (0, 1, 0, 6), (0, 1, 1, 0), (0, 1, 6, 0), (1, 0, 0, 0), (1, 0, 0, 1), (1, 0, 0, 6), (1, 0, 1, 0), (1, 0, 6, 0), (1, 1, 0, 0), (1, 6, 0, 0)]
+B-preservation failures on 120x120 sample x gens: 0
+  depth 1: |orbit| = 17 (+16)
+  depth 2: |orbit| = 193 (+176)
+  depth 3: |orbit| = 1871 (+1678)
+  depth 4: |orbit| = 16814 (+14943)
+  depth 5: |orbit| = 143714 (+126900)
+orbit members are 2-ovoids on 25-sample: True
+SAT solutions in orbit of solution 0: [True, False, False, False, False, False, False, False, False]
+invariants: [
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ },
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ },
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ },
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ },
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ },
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ },
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ },
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ },
+ {
+  "triangles_x3": 0,
+  "edges": 400,
+  "common_neighbour_histogram": {
+   "0": 400
+  }
+ }
+]
+wrote out_orbit.json

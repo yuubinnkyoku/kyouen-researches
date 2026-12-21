@@ -1,0 +1,22 @@
+PASS r6921: 15M gate 4 passes present
+PASS r6921: 15M node-exact 4/4 {('90', '0', '15000000', '0', '15000000')}
+PASS r6921: 15M key 1155173306584793088:131072 == facts 1155173306584793088:131072
+PASS r6921: 15M key 1155173306584793088:131072 == facts 1155173306584793088:131072
+PASS r6921: 15M key 1155173306584793088:131072 == facts 1155173306584793088:131072
+PASS r6921: 15M key 1155173306584793088:131072 == facts 1155173306584793088:131072
+PASS r6921: 30M gate 4 passes present
+PASS r6921: 30M node-exact 4/4 {('90', '0', '30000000', '1', '23876171')}
+PASS r6921: 30M key agreement
+PASS r6921: 30M key agreement
+PASS r6921: 30M key agreement
+PASS r6921: 30M key agreement
+PASS r6921: resolving cap 30000000 == expected 30000000
+PASS r6921: .done ['1', '23876171', '30000000'] == gate 1,23876171,30000000
+PASS r6921: third A/B present at 30000000
+PASS r6921: third A/B pair-identical (wallS excluded; A wallS=162.59, B wallS=152.08)
+PASS r6921: third legal == facts 90
+PASS r6921: third key == facts
+PASS r6921: two-impl verdict agreement gate=1 third=1
+PASS r6921: third.done ['1', '28293332', '30000000', 'pair-identical'] == third 1,28293332,30000000
+r6921: verdict=1 (WIN-form) gate nodes=23876171 third nodes=28293332 cap=30000000 key=1155173306584793088:131072 legal=90
+LIVECHECK OK

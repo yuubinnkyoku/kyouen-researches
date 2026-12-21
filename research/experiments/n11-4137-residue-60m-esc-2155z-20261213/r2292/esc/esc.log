@@ -1,0 +1,10 @@
+21:58:24 R2292ESC_START mode=thirdonly bin=36542394eb3f7ab0 key=1729945206863826944:0 legal=95
+21:58:24 lane gate verdict: result=1 nodes=26006514 (r2292 30M 4/4 node-exact result=1 nodes=26006514)
+(node:349) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+21:59:56 third A@60000000: third,2292,5,95,95,1,30758630,15894007,91.00,1729945206863826944,0,clean,quads=95670,ttOverwrites=26564326,memoPower=22
+(node:359) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+22:01:23 third B@60000000: third,2292,5,95,95,1,30758630,15894007,86.93,1729945206863826944,0,clean,quads=95670,ttOverwrites=26564326,memoPower=22
+22:01:23 R2292ESC third@60000000 pair node-identical result=1
+22:01:23 R2292ESC_DONE result=1 agrees with gate 1

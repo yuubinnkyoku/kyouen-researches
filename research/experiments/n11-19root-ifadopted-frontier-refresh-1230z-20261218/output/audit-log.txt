@@ -1,0 +1,13 @@
+PASS A0_input_pins 10/10 pinned inputs sha-verified
+PASS A1_board_cache_caps canonical/legal=100k children=4k completion=100k (pure functions)
+PASS A2_graph_counts counts={"exact_s5_cache_rows": 5851, "roots": 20, "s4_classes_loss": 32, "s4_classes_total": 34949, "s4_classes_unknown": 34527, "s4_classes_win_excluded": 390, "s5_cost_universe": 962525}
+PASS X2_published_closure_masks 813 rows checked, mismatches=0
+PASS A3_merged_cache 5857 rows fail-closed loaded
+PASS A4_ledger_parse rows=3224 decisive_keys=3015 two_impl_keys=2375 indef=0 dup_disagree=0 twoimpl_disagree=0
+PASS A5_ledger_conflicts in_universe=3015 out_universe=0 win_loss_conflicts=0
+PASS A5b_twoimpl_universe two_impl keys out of universe=0
+PASS X1_baseline_reproduction status={'unknown': 34504, 'excluded': 390, 'free_now': 32, 'excluded_now': 23} joint={'unique_groups': 2139, 'greedy_union_size': 34603} worklist=65290
+PASS X3_variant_monotonicity base_free=32 ifadopted_free=35 ifadopted2_free=34 newly_free=3 newly_excluded=1380 free_under_ifadopted_not_twoimpl=1
+PASS A6_class_health_rows rows=789
+PASS X5_ledger_class_attribution rows=3224 noncanonical=0 not_a_child_of_serving_class=0
+PASS X4_class_health_consistency consistent=785/789 (mismatches disclosed in ledger-class-xcheck.csv)

@@ -1,0 +1,18 @@
+# kit 9: m=10 s19 perm0 streaming dump acquisition (136th host)
+PASS [0] published engine sha256 pin
+PASS [1] streaming engine diff == 11 embedded changed lines (-4/+7) :: changed=11
+PASS [2] m=13 s19 perm0 dump regression: published md5 reproduced :: lines=20096 md5=efecd1596ad40433dbf742809073bae3
+PASS [3] published census_m10_s19_perm0.json sha256 pin
+PASS [3] dump-run census stdout ms-excluded deep-equal with published JSON
+PASS [3] census solutions == dump lines == 2554680
+PASS [4] m=10 dump md5/lines/bytes constants internally consistent
+SKIP [4] local m=10 dump not present (316 MB, not shipped); regenerate with:
+  PERM_FROM=0 PERM_TO=1 DUMP_WITNESS=dump_m10_s19_perm0.jsonl node stream_dump_buf.js census 10 19
+FAILURES: 0
+# controls
+PASS control A tampered-engine-pin detected
+control B tampered-diff detected: PASS
+control C tampered-m13-md5 detected: PASS
+control D tampered-census-stdout detected: PASS
+control E no-op restore FAILURES==0 (see above)
+DONE

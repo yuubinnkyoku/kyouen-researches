@@ -1,0 +1,347 @@
+== S0 pins
+PASS S0.host_bin
+PASS S0.third_impl
+PASS S0.worklist
+PASS S0.k18_input
+PASS S0.predictions_11426
+PASS S0.preanalysis_pins
+== S1 freeze-manifest immutability
+PASS S1.frozen-row-count
+PASS S1.frozen-rows-contiguous-7781-7804
+PASS S1.all-frozen-files-immutable (311 files)
+== S2 per-row (frozen scope)
+PASS S2.r7781.class
+PASS S2.r7781.done-format
+PASS S2.r7781.gate-4pass-at-max-budget
+PASS S2.r7781.gate-node-exact-at-max
+PASS S2.r7781.done-vs-replay
+PASS S2.r7781.pp-err-empty
+PASS S2.r7781.third-AB-identical-excl-wall
+PASS S2.r7781.third-done-prefix
+PASS S2.r7781.third-done-suffix
+PASS S2.r7781.two-impl-agreement
+STATE r7781 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7782.class
+PASS S2.r7782.done-format
+PASS S2.r7782.gate-4pass-at-max-budget
+PASS S2.r7782.gate-node-exact-at-max
+PASS S2.r7782.done-vs-replay
+PASS S2.r7782.pp-err-empty
+PASS S2.r7782.third-AB-identical-excl-wall
+PASS S2.r7782.third-done-prefix
+PASS S2.r7782.third-done-suffix
+PASS S2.r7782.two-impl-agreement
+STATE r7782 CLOSED (gate 1 == third 1 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7783.class
+PASS S2.r7783.done-format
+PASS S2.r7783.gate-4pass-at-max-budget
+PASS S2.r7783.gate-node-exact-at-max
+PASS S2.r7783.done-vs-replay
+PASS S2.r7783.esc-15000000-4pass
+PASS S2.r7783.esc-15000000-indef
+PASS S2.r7783.esc-15000000-indef-form
+PASS S2.r7783.pp-err-empty
+PASS S2.r7783.third-AB-identical-excl-wall
+PASS S2.r7783.third-done-prefix
+PASS S2.r7783.third-done-suffix
+PASS S2.r7783.two-impl-agreement
+STATE r7783 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7784.class
+PASS S2.r7784.done-format
+PASS S2.r7784.gate-4pass-at-max-budget
+PASS S2.r7784.gate-node-exact-at-max
+PASS S2.r7784.done-vs-replay
+PASS S2.r7784.esc-15000000-4pass
+PASS S2.r7784.esc-15000000-indef
+PASS S2.r7784.esc-15000000-indef-form
+PASS S2.r7784.pp-err-empty
+PASS S2.r7784.third-indef-nodes
+PASS S2.r7784.third-indef-format
+PASS S2.r7784.third-done-prefix-indef
+PASS S2.r7784.third-A-status
+STATE r7784 TWO-IMPL-OPEN (gate 1 decisive @30000000, third indef @30000000; external battery path)
+PASS S2.r7785.class
+PASS S2.r7785.done-format
+PASS S2.r7785.gate-4pass-at-max-budget
+PASS S2.r7785.gate-node-exact-at-max
+PASS S2.r7785.done-vs-replay
+PASS S2.r7785.pp-err-empty
+PASS S2.r7785.third-AB-identical-excl-wall
+PASS S2.r7785.third-done-prefix
+PASS S2.r7785.third-done-suffix
+PASS S2.r7785.two-impl-agreement
+STATE r7785 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7786.class
+PASS S2.r7786.done-format
+PASS S2.r7786.gate-4pass-at-max-budget
+PASS S2.r7786.gate-node-exact-at-max
+PASS S2.r7786.done-vs-replay
+PASS S2.r7786.pp-err-empty
+PASS S2.r7786.third-AB-identical-excl-wall
+PASS S2.r7786.third-done-prefix
+PASS S2.r7786.third-done-suffix
+PASS S2.r7786.two-impl-agreement
+STATE r7786 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7787.class
+PASS S2.r7787.done-format
+PASS S2.r7787.gate-4pass-at-max-budget
+PASS S2.r7787.gate-node-exact-at-max
+PASS S2.r7787.done-vs-replay
+PASS S2.r7787.pp-err-empty
+PASS S2.r7787.third-AB-identical-excl-wall
+PASS S2.r7787.third-done-prefix
+PASS S2.r7787.third-done-suffix
+PASS S2.r7787.two-impl-agreement
+STATE r7787 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7788.class
+PASS S2.r7788.done-format
+PASS S2.r7788.gate-4pass-at-max-budget
+PASS S2.r7788.gate-node-exact-at-max
+PASS S2.r7788.done-vs-replay
+PASS S2.r7788.pp-err-empty
+PASS S2.r7788.third-AB-identical-excl-wall
+PASS S2.r7788.third-done-prefix
+PASS S2.r7788.third-done-suffix
+PASS S2.r7788.two-impl-agreement
+STATE r7788 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7789.class
+PASS S2.r7789.done-format
+PASS S2.r7789.gate-4pass-at-max-budget
+PASS S2.r7789.gate-node-exact-at-max
+PASS S2.r7789.done-vs-replay
+PASS S2.r7789.pp-err-empty
+PASS S2.r7789.third-AB-identical-excl-wall
+PASS S2.r7789.third-done-prefix
+PASS S2.r7789.third-done-suffix
+PASS S2.r7789.two-impl-agreement
+STATE r7789 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7790.class
+PASS S2.r7790.done-format
+PASS S2.r7790.gate-4pass-at-max-budget
+PASS S2.r7790.gate-node-exact-at-max
+PASS S2.r7790.done-vs-replay
+PASS S2.r7790.pp-err-empty
+PASS S2.r7790.third-AB-identical-excl-wall
+PASS S2.r7790.third-done-prefix
+PASS S2.r7790.third-done-suffix
+PASS S2.r7790.two-impl-agreement
+STATE r7790 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7791.class
+PASS S2.r7791.done-format
+PASS S2.r7791.gate-4pass-at-max-budget
+PASS S2.r7791.gate-node-exact-at-max
+PASS S2.r7791.done-vs-replay
+PASS S2.r7791.pp-err-empty
+PASS S2.r7791.third-AB-identical-excl-wall
+PASS S2.r7791.third-done-prefix
+PASS S2.r7791.third-done-suffix
+PASS S2.r7791.two-impl-agreement
+STATE r7791 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7792.class
+PASS S2.r7792.done-format
+PASS S2.r7792.gate-4pass-at-max-budget
+PASS S2.r7792.gate-node-exact-at-max
+PASS S2.r7792.done-vs-replay
+PASS S2.r7792.pp-err-empty
+PASS S2.r7792.third-AB-identical-excl-wall
+PASS S2.r7792.third-done-prefix
+PASS S2.r7792.third-done-suffix
+PASS S2.r7792.two-impl-agreement
+STATE r7792 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7793.class
+PASS S2.r7793.done-format
+PASS S2.r7793.gate-4pass-at-max-budget
+PASS S2.r7793.gate-node-exact-at-max
+PASS S2.r7793.done-vs-replay
+PASS S2.r7793.pp-err-empty
+PASS S2.r7793.third-AB-identical-excl-wall
+PASS S2.r7793.third-done-prefix
+PASS S2.r7793.third-done-suffix
+PASS S2.r7793.two-impl-agreement
+STATE r7793 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7794.class
+PASS S2.r7794.done-format
+PASS S2.r7794.gate-4pass-at-max-budget
+PASS S2.r7794.gate-node-exact-at-max
+PASS S2.r7794.done-vs-replay
+PASS S2.r7794.pp-err-empty
+PASS S2.r7794.third-AB-identical-excl-wall
+PASS S2.r7794.third-done-prefix
+PASS S2.r7794.third-done-suffix
+PASS S2.r7794.two-impl-agreement
+STATE r7794 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7795.class
+PASS S2.r7795.done-format
+PASS S2.r7795.gate-4pass-at-max-budget
+PASS S2.r7795.gate-node-exact-at-max
+PASS S2.r7795.done-vs-replay
+PASS S2.r7795.pp-err-empty
+PASS S2.r7795.third-AB-identical-excl-wall
+PASS S2.r7795.third-done-prefix
+PASS S2.r7795.third-done-suffix
+PASS S2.r7795.two-impl-agreement
+STATE r7795 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7796.class
+PASS S2.r7796.done-format
+PASS S2.r7796.gate-4pass-at-max-budget
+PASS S2.r7796.gate-node-exact-at-max
+PASS S2.r7796.done-vs-replay
+PASS S2.r7796.pp-err-empty
+PASS S2.r7796.third-AB-identical-excl-wall
+PASS S2.r7796.third-done-prefix
+PASS S2.r7796.third-done-suffix
+PASS S2.r7796.two-impl-agreement
+STATE r7796 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7797.class
+PASS S2.r7797.done-format
+PASS S2.r7797.gate-4pass-at-max-budget
+PASS S2.r7797.gate-node-exact-at-max
+PASS S2.r7797.done-vs-replay
+PASS S2.r7797.pp-err-empty
+PASS S2.r7797.third-AB-identical-excl-wall
+PASS S2.r7797.third-done-prefix
+PASS S2.r7797.third-done-suffix
+PASS S2.r7797.two-impl-agreement
+STATE r7797 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7798.class
+PASS S2.r7798.done-format
+PASS S2.r7798.gate-4pass-at-max-budget
+PASS S2.r7798.gate-node-exact-at-max
+PASS S2.r7798.done-vs-replay
+PASS S2.r7798.pp-err-empty
+PASS S2.r7798.third-AB-identical-excl-wall
+PASS S2.r7798.third-done-prefix
+PASS S2.r7798.third-done-suffix
+PASS S2.r7798.two-impl-agreement
+STATE r7798 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7799.class
+PASS S2.r7799.done-format
+PASS S2.r7799.gate-4pass-at-max-budget
+PASS S2.r7799.gate-node-exact-at-max
+PASS S2.r7799.done-vs-replay
+PASS S2.r7799.pp-err-empty
+PASS S2.r7799.third-AB-identical-excl-wall
+PASS S2.r7799.third-done-prefix
+PASS S2.r7799.third-done-suffix
+PASS S2.r7799.two-impl-agreement
+STATE r7799 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7800.class
+PASS S2.r7800.done-format
+PASS S2.r7800.gate-4pass-at-max-budget
+PASS S2.r7800.gate-node-exact-at-max
+PASS S2.r7800.done-vs-replay
+PASS S2.r7800.pp-err-empty
+PASS S2.r7800.third-AB-identical-excl-wall
+PASS S2.r7800.third-done-prefix
+PASS S2.r7800.third-done-suffix
+PASS S2.r7800.two-impl-agreement
+STATE r7800 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7801.class
+PASS S2.r7801.done-format
+PASS S2.r7801.gate-4pass-at-max-budget
+PASS S2.r7801.gate-node-exact-at-max
+PASS S2.r7801.done-vs-replay
+PASS S2.r7801.pp-err-empty
+PASS S2.r7801.third-AB-identical-excl-wall
+PASS S2.r7801.third-done-prefix
+PASS S2.r7801.third-done-suffix
+PASS S2.r7801.two-impl-agreement
+STATE r7801 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7802.class
+PASS S2.r7802.done-format
+PASS S2.r7802.gate-4pass-at-max-budget
+PASS S2.r7802.gate-node-exact-at-max
+PASS S2.r7802.done-vs-replay
+PASS S2.r7802.pp-err-empty
+PASS S2.r7802.third-AB-identical-excl-wall
+PASS S2.r7802.third-done-prefix
+PASS S2.r7802.third-done-suffix
+PASS S2.r7802.two-impl-agreement
+STATE r7802 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7803.class
+PASS S2.r7803.done-format
+PASS S2.r7803.gate-4pass-at-max-budget
+PASS S2.r7803.gate-node-exact-at-max
+PASS S2.r7803.done-vs-replay
+PASS S2.r7803.pp-err-empty
+PASS S2.r7803.third-AB-identical-excl-wall
+PASS S2.r7803.third-done-prefix
+PASS S2.r7803.third-done-suffix
+PASS S2.r7803.two-impl-agreement
+STATE r7803 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+PASS S2.r7804.class
+PASS S2.r7804.done-format
+PASS S2.r7804.gate-4pass-at-max-budget
+PASS S2.r7804.gate-node-exact-at-max
+PASS S2.r7804.done-vs-replay
+PASS S2.r7804.pp-err-empty
+PASS S2.r7804.third-AB-identical-excl-wall
+PASS S2.r7804.third-done-prefix
+PASS S2.r7804.third-done-suffix
+PASS S2.r7804.two-impl-agreement
+STATE r7804 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+== S3 obligations (pinned table, 11426 rows)
+PASS S3.r7783.key-vs-worklist
+PASS S3.r7783.partner-class-vs-worklist
+PASS S3.r7783.prediction-file-contains-gate
+PASS S3.r7783.prediction-file-contains-third
+PASS S3.r7783.gate-done-node-exact
+PASS S3.r7783.third-done-node-exact
+STATE r7783 backward-dup obligation vs partner 1682 (class 5535) verified node-exact
+PASS S3.r7785.key-vs-worklist
+PASS S3.r7785.partner-class-vs-worklist
+PASS S3.r7785.prediction-file-contains-gate
+PASS S3.r7785.prediction-file-contains-third
+PASS S3.r7785.gate-done-node-exact
+PASS S3.r7785.third-done-node-exact
+STATE r7785 backward-dup obligation vs partner 1779 (class 6040) verified node-exact
+PASS S3.r7786.key-vs-worklist
+PASS S3.r7786.partner-class-vs-worklist
+PASS S3.r7786.prediction-file-contains-gate
+PASS S3.r7786.prediction-file-contains-third
+PASS S3.r7786.gate-done-node-exact
+PASS S3.r7786.third-done-node-exact
+STATE r7786 backward-dup obligation vs partner 6389 (class 8583) verified node-exact
+PASS S3.r7819.key-vs-worklist
+PASS S3.r7819.partner-class-vs-worklist
+PASS S3.r7819.prediction-file-contains-gate
+PASS S3.r7819.prediction-file-contains-third
+STATE r7819 PENDING (backward-dup obligation vs partner 1901; driver has not reached)
+PASS S3.r7788.key-vs-worklist
+PASS S3.r7721.key-vs-worklist
+PASS S3.r7721.class-vs-worklist
+PASS S3.pairB.gate-node-exact-r7788-vs-r7721
+PASS S3.pairB.third-node-exact-r7788-vs-r7721
+STATE pair B (r7788 == r7721) gate+third node-exact: group closure condition met mid-flight (adoption chain-owner only)
+PASS S3.r7822.key-vs-worklist
+PASS S3.r7931.key-vs-worklist
+PASS S3.r7931.class-vs-worklist
+STATE r7822 PENDING (cross-pair C vs r7931, class 11779; 11426 measures first)
+== S4 escalation
+PASS S4.r7783.decisive-budget
+PASS S4.r7783.15M-rung-4pass
+PASS S4.r7783.15M-rung-indef
+PASS S4.r7783.15M-rung-form
+PASS S4.r7784.decisive-budget
+PASS S4.r7784.15M-rung-4pass
+PASS S4.r7784.15M-rung-indef
+PASS S4.r7784.15M-rung-form
+== S5 two-impl-open registry (frozen scope)
+STATE r7784 REGISTER gate=[1 26104448 30000000] third=[0 30000001 30000000 indef] key=1731774794212376576:0 legal=97 -- external 60M battery candidate (r2182/r7695 precedent class)
+PASS S5.two-impl-open-count-frozen
+PASS S5.closed-count-frozen
+== S6 integrity (frozen files)
+PASS S6.all-frozen-files-integrity (305 files scanned)
+PASS S6.frozen-log-lines-hash
+== S7 progress (frozen scope)
+PASS S7.frozen-done-of-59
+STATE S7.verdicts-frozen WIN(1)=2 LOSS(2)=22 (adoption-pending scratch; verdicts NOT consumed)
+STATE S7.pace frozen-span=3376s over 24 rows = 2.34 min/row; remaining 35 rows -> projected +82 min (frozen-data extrapolation, escalation costs excluded)
+PASS S7.monotone-log-timestamps
+== S8 11779 readiness
+PASS S8.predictions_11779_pin
+PASS S8.11779-output-only-predictions
+PASS S8.11779-queue-59-rows
+PASS S8.11779-queue-range
+STATE 11779 NOT launched (queue order 9001 -> 11426 -> 11779; launch only after LANE11426_DONE)
+SUMMARY MIDFLIGHT11426_OK=303 BAD=0

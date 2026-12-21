@@ -1,0 +1,48 @@
+# w128 Theorem D32 (generalized engine): dead_32 <=> flag_32 ∨ killer_32 ∨ collision_32
+# blocks {3,5,17} conflicts {} slack {} (depth 2) 2-slack depth 7 flag mod 2^6
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5(A5 off) ∨ tw17(A17 off)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,4,8,16}
+
+# FORM32-VIOLATION k=130 npgl pat=111110101000000000000 truth=true flag=false tw2=false twB={"3":false,"5":false,"17":false} twC={} twSA={} twSB={}
+# NAIVE-MISS k=130 npgl pat=111110101000000000000
+# KILLER-STRUCT-FAIL k=130 npgl pat=111110101000000000000 m=64 sigma=1
+# FORM32-VIOLATION k=130 npgl pat=111110101010000000000 truth=true flag=false tw2=false twB={"3":false,"5":false,"17":false} twC={} twSA={} twSB={}
+# NAIVE-MISS k=130 npgl pat=111110101010000000000
+# KILLER-STRUCT-FAIL k=130 npgl pat=111110101010000000000 m=128 sigma=1
+# FORM32-VIOLATION k=130 npgl pat=111111111001001000000 truth=true flag=false tw2=false twB={"3":false,"5":false,"17":false} twC={} twSA={} twSB={}
+# NAIVE-MISS k=130 npgl pat=111111111001001000000
+# KILLER-STRUCT-FAIL k=130 npgl pat=111111111001001000000 m=64 sigma=1
+# FORM32-VIOLATION k=130 npgl pat=111111111011001000000 truth=true flag=false tw2=false twB={"3":false,"5":false,"17":false} twC={} twSA={} twSB={}
+# NAIVE-MISS k=130 npgl pat=111111111011001000000
+# KILLER-STRUCT-FAIL k=130 npgl pat=111111111011001000000 m=128 sigma=1
+# FORM32-VIOLATION k=130 npgl pat=111110101100010000000 truth=true flag=false tw2=false twB={"3":false,"5":false,"17":false} twC={} twSA={} twSB={}
+# NAIVE-MISS k=130 npgl pat=111110101100010000000
+# KILLER-STRUCT-FAIL k=130 npgl pat=111110101100010000000 m=64 sigma=1
+# FORM32-VIOLATION k=130 npgl pat=111110101110010000000 truth=true flag=false tw2=false twB={"3":false,"5":false,"17":false} twC={} twSA={} twSB={}
+# NAIVE-MISS k=130 npgl pat=111110101110010000000
+# KILLER-STRUCT-FAIL k=130 npgl pat=111110101110010000000 m=128 sigma=1
+# FORM32-VIOLATION k=130 npgl pat=111111111101011000000 truth=true flag=false tw2=false twB={"3":false,"5":false,"17":false} twC={} twSA={} twSB={}
+# NAIVE-MISS k=130 npgl pat=111111111101011000000
+# KILLER-STRUCT-FAIL k=130 npgl pat=111111111101011000000 m=64 sigma=1
+# FORM32-VIOLATION k=130 npgl pat=111111111111011000000 truth=true flag=false tw2=false twB={"3":false,"5":false,"17":false} twC={} twSA={} twSB={}
+# NAIVE-MISS k=130 npgl pat=111111111111011000000
+# KILLER-STRUCT-FAIL k=130 npgl pat=111111111111011000000 m=128 sigma=1
+k=130 npgl M=1073280 patterns=252 dead32=248 (flag=140 killerA=100 killerB=0 collision=0) sources=b3:56,b5:24,s2:20 collapse-check=248
+k=130 gsplit M=2146560 patterns=288 dead32=280 (flag=176 killerA=104 killerB=0 collision=0) sources=b3:56,b5:24,s2:24 collapse-check=280
+
+# realized patterns: 540 ; dead_32: 528 (flag 316) ; alive_32: 12
+# D32 predicate (flag ∨ killer ∨ collision) vs truth: 540 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 532 OK, 8 VIOLATIONS
+# naive pattern form vs truth: 532 OK, 0 FALSE-POSITIVE, 8 MISS
+# refined ⟹ dead (W32): 510 OK, 0 VIOLATIONS
+# blocking rules B32 vs brute force: 14750 OK, 0 VIOLATIONS
+# construction: alive 12 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 212 (collision deaths 0, non-flag collision 0, non-flag killer-only 212)
+# killers: A-type 204, B-type 0 ; structure OK 204 fail 8 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:44 b3:112 b5:48 b17:0
+# B-type killers by k: NONE
+# collisions:  (total 0; non-flag  = 0)
+# witnesses: 528 OK, 0 VIOLATIONS (allowed {2,3,5,17})
+# monotonicity: 2=>4:OK 2=>8:OK 2=>16:OK 2=>32:OK 4=>8:OK 4=>16:OK 4=>32:OK 8=>16:OK 8=>32:OK 16=>32:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (2,4,8,16,32): AAAAA:12 AAAAD:8 AAADD:8 AADDD:8 ADDDD:96 DDDDD:408
+# witness distribution: F:[2,5]:52 F:[2,3,5]:52 F:[2,3,5,13]:48 F:[2,5,13]:48 [2,5]:44 [2,3]:44 [2,3,5]:44 [2]:44 F:[2,13]:24 F:[2,3,13]:24 [3,5]:12 [3]:12 F:[5]:12 [5]:12 F:[3,5]:12 F:[3,5,13]:12 F:[5,13]:12 F:[13]:6 F:[3,13]:6 F:[2,3]:4 F:[2]:4

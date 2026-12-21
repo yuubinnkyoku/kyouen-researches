@@ -1,0 +1,47 @@
+q=4 NH=21 image order=960 reduced gens=5 membership=ALL IN
+4-sets total=5985 (C(21,4) expected 5985)
+orbits=22
+all sizes divide image order: true
+sum of orbit sizes=5985 match=true
+PART22 GRID (dirs 0,2):
+{0,1}x{0,1}->o4 {0,1}x{0,2}->o2 {0,1}x{0,3}->o3 {0,1}x{1,2}->o3 {0,1}x{1,3}->o2 {0,1}x{2,3}->o4
+{0,2}x{0,1}->o2 {0,2}x{0,2}->o3 {0,2}x{0,3}->o4 {0,2}x{1,2}->o4 {0,2}x{1,3}->o3 {0,2}x{2,3}->o2
+{0,3}x{0,1}->o3 {0,3}x{0,2}->o4 {0,3}x{0,3}->o2 {0,3}x{1,2}->o2 {0,3}x{1,3}->o4 {0,3}x{2,3}->o3
+{1,2}x{0,1}->o3 {1,2}x{0,2}->o4 {1,2}x{0,3}->o2 {1,2}x{1,2}->o2 {1,2}x{1,3}->o4 {1,2}x{2,3}->o3
+{1,3}x{0,1}->o2 {1,3}x{0,2}->o3 {1,3}x{0,3}->o4 {1,3}x{1,2}->o4 {1,3}x{1,3}->o3 {1,3}x{2,3}->o2
+{2,3}x{0,1}->o4 {2,3}x{0,2}->o2 {2,3}x{0,3}->o3 {2,3}x{1,2}->o3 {2,3}x{1,3}->o2 {2,3}x{2,3}->o4
+sieve keys=20 (complete iff == orbits)
+purity=true (all sets in each orbit share the sieve key)
+q=4 NH=21 |image|=960 gens=5 membership=ALL
+total 4-sets=5985 orbits=22 stabOK=true sumOK=true
+sieve keys=20 orbits=22 allKeysSingleOrbit=false
+
+orbit | size | stab | key | rep(pts as d:h / p0)
+0 | 5 | 192 | p0|part4|F5a2,F5a2,F5a2,F5a2 | 0:0 0:1 0:2 0:3
+1 | 320 | 3 | p0|part31|F2x,F2x,F2x,F5a2 | 0:0 0:1 0:2 1:0
+2 | 120 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:1 1:0 1:1
+3 | 120 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:2 1:0 1:1
+4 | 120 | 8 | p0|part22|F2x,F2x,F2x,F2x | 0:1 0:2 1:0 1:1
+5 | 480 | 2 | p0|part211|F1c2,F2x,F2x,F6x | 0:0 0:1 1:0 2:0
+6 | 480 | 2 | p0|part211|F1c1,F2x,F2x,F6x | 0:0 0:2 1:0 2:0
+7 | 480 | 2 | p0|part211|F1c1,F1c2,F2x,F2x|chiTT_P | 0:1 0:2 1:0 2:0
+8 | 480 | 2 | p0|part211|F1c3,F2x,F2x,F6x | 0:0 0:3 1:0 2:0
+9 | 480 | 2 | p0|part211|F1c2,F1c3,F2x,F2x|chiTT_P | 0:1 0:3 1:0 2:0
+10 | 480 | 2 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_P | 0:2 0:3 1:0 2:0
+11 | 80 | 12 | p0|part1111|F6x,F6x,F6x,F6x | 0:0 1:0 2:0 3:0
+12 | 960 | 1 | p0|part1111|F1c1,F1c2,F1c3,F6x | 0:1 1:0 2:0 3:0
+13 | 80 | 12 | p0|part1111|F1c1,F1c1,F1c1,F1c1 | 0:1 1:1 2:0 3:0
+14 | 80 | 12 | p0|part1111|F1c3,F1c3,F1c3,F1c3 | 0:2 1:2 2:0 3:0
+15 | 80 | 12 | p0|part1111|F1c2,F1c2,F1c2,F1c2 | 0:3 1:3 2:0 3:0
+16 | 20 | 48 | p1|part3|F4x,F4x,F4x,F5a2 | 0:0 0:1 0:2 p0
+17 | 480 | 2 | p1|part21|F2x,F3x,F3x,F4x | 0:0 0:1 1:0 p0
+18 | 160 | 6 | p1|part111|F3x,F3x,F3x,F6x | 0:0 1:0 2:0 p0
+19 | 160 | 6 | p1|part111|F1c2,F3x,F3x,F3x | 0:1 1:0 2:0 p0
+20 | 160 | 6 | p1|part111|F1c1,F3x,F3x,F3x | 0:2 1:0 2:0 p0
+21 | 160 | 6 | p1|part111|F1c3,F3x,F3x,F3x | 0:3 1:0 2:0 p0
+
+=== key groups with >1 orbit (candidate splits) ===
+KEY p0|part22|F2x,F2x,F2x,F2x orbits=3 sizes=120,120,120
+  id=2 size=120 stab=8 rep=0:0 0:1 1:0 1:1 heights={"0":[0,1],"1":[0,1]}
+  id=3 size=120 stab=8 rep=0:0 0:2 1:0 1:1 heights={"0":[0,2],"1":[0,1]}
+  id=4 size=120 stab=8 rep=0:1 0:2 1:0 1:1 heights={"0":[1,2],"1":[0,1]}

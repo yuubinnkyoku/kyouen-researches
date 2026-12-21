@@ -1,0 +1,36 @@
+== W(3,3): complete spectrum ==
+q3_m0 : {"M":0,"NP":40,"NL":40,"LSZ":4,"nodes":1,"solutions":1,"maxdepth":0,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q3_m1 : {"M":1,"NP":40,"NL":40,"LSZ":4,"nodes":17,"solutions":0,"maxdepth":22,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q3_m2 : {"M":2,"NP":40,"NL":40,"LSZ":4,"nodes":805,"solutions":432,"maxdepth":40,"complete":true,"seconds":0.001,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q3_m3 : {"M":3,"NP":40,"NL":40,"LSZ":4,"nodes":17,"solutions":0,"maxdepth":22,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q3_m4 : {"M":4,"NP":40,"NL":40,"LSZ":4,"nodes":2,"solutions":1,"maxdepth":40,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+== W(3,5) ==
+q5_m0 : {"M":0,"NP":156,"NL":156,"LSZ":6,"nodes":1,"solutions":1,"maxdepth":0,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q5_m1 : {"M":1,"NP":156,"NL":156,"LSZ":6,"nodes":517,"solutions":0,"maxdepth":92,"complete":true,"seconds":0.006,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q5_m5 : {"M":5,"NP":156,"NL":156,"LSZ":6,"nodes":517,"solutions":0,"maxdepth":92,"complete":true,"seconds":0.005,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q5_m6 : {"M":6,"NP":156,"NL":156,"LSZ":6,"nodes":2,"solutions":1,"maxdepth":156,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q5_m2_first : {"M":2,"NP":156,"NL":156,"LSZ":6,"nodes":13385,"solutions":1,"maxdepth":156,"complete":false,"seconds":0.175,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":40000000}
+q5_m3_first : {"M":3,"NP":156,"NL":156,"LSZ":6,"nodes":8055,"solutions":1,"maxdepth":156,"complete":false,"seconds":0.120,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":40000000}
+q5_m4_first : {"M":4,"NP":156,"NL":156,"LSZ":6,"nodes":1830,"solutions":1,"maxdepth":156,"complete":false,"seconds":0.022,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":40000000}
+== W(3,7): boundary values ==
+q7_m0 : {"M":0,"NP":400,"NL":400,"LSZ":8,"nodes":1,"solutions":1,"maxdepth":0,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q7_m1 : {"M":1,"NP":400,"NL":400,"LSZ":8,"nodes":29610,"solutions":0,"maxdepth":268,"complete":true,"seconds":0.849,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q7_m7 : {"M":7,"NP":400,"NL":400,"LSZ":8,"nodes":29610,"solutions":0,"maxdepth":268,"complete":true,"seconds":1.059,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+q7_m8 : {"M":8,"NP":400,"NL":400,"LSZ":8,"nodes":2,"solutions":1,"maxdepth":400,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+== the original engine must reproduce the same node counts ==
+search.c data/w3_3.inc 0 : {"M":0,"NP":40,"NL":40,"LSZ":4,"nodes":1,"solutions":1,"maxdepth":0,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_3.inc 1 : {"M":1,"NP":40,"NL":40,"LSZ":4,"nodes":17,"solutions":0,"maxdepth":22,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_3.inc 2 : {"M":2,"NP":40,"NL":40,"LSZ":4,"nodes":805,"solutions":432,"maxdepth":40,"complete":true,"seconds":0.002,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_3.inc 3 : {"M":3,"NP":40,"NL":40,"LSZ":4,"nodes":17,"solutions":0,"maxdepth":22,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_3.inc 4 : {"M":4,"NP":40,"NL":40,"LSZ":4,"nodes":2,"solutions":1,"maxdepth":40,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_5.inc 0 : {"M":0,"NP":156,"NL":156,"LSZ":6,"nodes":1,"solutions":1,"maxdepth":0,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_5.inc 1 : {"M":1,"NP":156,"NL":156,"LSZ":6,"nodes":517,"solutions":0,"maxdepth":92,"complete":true,"seconds":0.005,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_7.inc 0 : {"M":0,"NP":400,"NL":400,"LSZ":8,"nodes":1,"solutions":1,"maxdepth":0,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_7.inc 1 : {"M":1,"NP":400,"NL":400,"LSZ":8,"nodes":29610,"solutions":0,"maxdepth":268,"complete":true,"seconds":0.679,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_7.inc 7 : {"M":7,"NP":400,"NL":400,"LSZ":8,"nodes":29610,"solutions":0,"maxdepth":268,"complete":true,"seconds":0.760,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+search.c data/w3_7.inc 8 : {"M":8,"NP":400,"NL":400,"LSZ":8,"nodes":2,"solutions":1,"maxdepth":400,"complete":true,"seconds":0.000,"fix_point":-1,"fix_out":-1,"random":0,"binary":0,"max_nodes":0}
+== python reference: different search tree ==
+pyref q3 m=0 : pyref: NP=40 NL=40 LSZ=4 M=0 nodes=1 solutions=1 complete=True seconds=0.00
+pyref q3 m=1 : pyref: NP=40 NL=40 LSZ=4 M=1 nodes=59 solutions=0 complete=True seconds=0.00
+pyref q3 m=3 : pyref: NP=40 NL=40 LSZ=4 M=3 nodes=59 solutions=0 complete=True seconds=0.01
+pyref q3 m=4 : pyref: NP=40 NL=40 LSZ=4 M=4 nodes=1 solutions=1 complete=True seconds=0.00

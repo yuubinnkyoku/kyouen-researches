@@ -1,0 +1,44 @@
+# w131 f=83..96 set-level predictions, w127/w129 methodology (k=4..61, both sides)
+# universe rows (k,side,pat): 7421 (w124 published realized-pattern convention)
+# dead set D_f = { (k,side,pat) : class contains no f-th power }; key = "k|side|pat"
+
+# singleton dead counts (diff-level, no witness battery):
+#   dead_5 = 590
+#   dead_25 = 590
+#   dead_34 = 6002
+#   dead_65 = 590
+#   dead_85 = 590
+#   dead_95 = 590
+
+== pair f=5 vs f=25 [invariant] 5-family check (w131 NEW: published pair, re-verified)
+   |D_5|=590  |D_25|=590  |D_a∩D_b|=590  only-5=0  only-25=0
+   SET-IDENTITY: YES (D_5 = D_25 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+== pair f=5 vs f=65 [invariant] 5-family (w131 NEW)
+   |D_5|=590  |D_65|=590  |D_a∩D_b|=590  only-5=0  only-65=0
+   SET-IDENTITY: YES (D_5 = D_65 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+== pair f=5 vs f=85 [invariant] 5-family (w131 NEW)
+   |D_5|=590  |D_85|=590  |D_a∩D_b|=590  only-5=0  only-85=0
+   SET-IDENTITY: YES (D_5 = D_85 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+== pair f=5 vs f=95 [invariant] 5-family (w131 NEW)
+   |D_5|=590  |D_95|=590  |D_a∩D_b|=590  only-5=0  only-95=0
+   SET-IDENTITY: YES (D_5 = D_95 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+== pair f=25 vs f=65 [invariant] 5-family (w131 NEW: depth-3 vs depth-2 slack)
+   |D_25|=590  |D_65|=590  |D_a∩D_b|=590  only-25=0  only-65=0
+   SET-IDENTITY: YES (D_25 = D_65 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+== pair f=25 vs f=85 [invariant] 5-family (w131 NEW)
+   |D_25|=590  |D_85|=590  |D_a∩D_b|=590  only-25=0  only-85=0
+   SET-IDENTITY: YES (D_25 = D_85 as sets)
+   per-k-row count equality: ALL 22 ROWS EQUAL
+
+(node:3686) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

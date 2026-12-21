@@ -1,0 +1,20 @@
+q=2 (prime)
+  field axioms (assoc/distrib/neg/inv): OK
+  keys=7 (orbit-count law 2q+3 expect 7) tclasses=1
+  |L|=6 expect q(q^2-1)=6
+  |K|=8 expect q^3=8
+  enumerated g=l*kappa count=48 expect q^4(q^2-1)=48 OK (uniqueness l*k: w49 |K cap L|=1)
+  P1: |Stab|=2 (pred 2 OK) fix=2 swap=0 orbit=|G0|/|Stab|=24 ordered-stab=fix
+  P2: |Stab|=4 (pred 4 OK) fix=2 swap=2 orbit=|G0|/|Stab|=12 ordered-stab=fix
+  P3: |Stab|=16 (pred 16 OK) fix=8 swap=8 orbit=|G0|/|Stab|=3 ordered-stab=fix
+  P4: |Stab|=2 (pred 2 OK) fix=2 swap=0 orbit=|G0|/|Stab|=24 ordered-stab=fix
+  P5: |Stab|=4 (pred 4 OK) fix=2 swap=2 orbit=|G0|/|Stab|=12 ordered-stab=fix
+  P6coll[t=1:1]: |Stab|=12 (pred 12 OK) fix=6 swap=6 orbit=|G0|/|Stab|=4 ordered-stab=fix
+  P6nc[t=1:1]: |Stab|=4 (pred 4 OK) fix=2 swap=2 orbit=|G0|/|Stab|=12 ordered-stab=fix
+  orbit count=7 sum of orbit sizes=91 C(NP,2)=91 OK
+  swap in {0,fix} law: all OK
+  Stab(e2)=8 pred 8 OK
+  Stab(e1)=6 pred 6 OK
+  Stab(p0)=48 pred 48 OK
+  ALLSTAB=PASS
+

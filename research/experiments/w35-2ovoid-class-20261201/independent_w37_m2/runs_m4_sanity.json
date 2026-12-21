@@ -1,0 +1,107 @@
+{
+ "m": 4,
+ "seed0": 1,
+ "nseeds": 8,
+ "max_steps": 200000,
+ "weighted": 0,
+ "chunks": 8,
+ "wall_seconds": 0.148,
+ "seeds_solved": 8,
+ "seeds_tried": 8,
+ "solved_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "steps_to_solve": {
+  "1": 1166,
+  "2": 4129,
+  "3": 2538,
+  "4": 1434,
+  "5": 3848,
+  "6": 1924,
+  "7": 598,
+  "8": 908
+ },
+ "best_penalty_overall": 0,
+ "best_penalty_unsolved": null,
+ "records": [
+  {
+   "m": 4,
+   "seed": 1,
+   "steps": 1166,
+   "bestF": 0,
+   "bestF_recomputed": 0,
+   "seconds": 0.009,
+   "chunk_wall": 0.1
+  },
+  {
+   "m": 4,
+   "seed": 2,
+   "steps": 4129,
+   "bestF": 0,
+   "bestF_recomputed": 0,
+   "seconds": 0.034,
+   "chunk_wall": 0.126
+  },
+  {
+   "m": 4,
+   "seed": 3,
+   "steps": 2538,
+   "bestF": 0,
+   "bestF_recomputed": 0,
+   "seconds": 0.021,
+   "chunk_wall": 0.115
+  },
+  {
+   "m": 4,
+   "seed": 4,
+   "steps": 1434,
+   "bestF": 0,
+   "bestF_recomputed": 0,
+   "seconds": 0.013,
+   "chunk_wall": 0.125
+  },
+  {
+   "m": 4,
+   "seed": 5,
+   "steps": 3848,
+   "bestF": 0,
+   "bestF_recomputed": 0,
+   "seconds": 0.048,
+   "chunk_wall": 0.143
+  },
+  {
+   "m": 4,
+   "seed": 6,
+   "steps": 1924,
+   "bestF": 0,
+   "bestF_recomputed": 0,
+   "seconds": 0.017,
+   "chunk_wall": 0.123
+  },
+  {
+   "m": 4,
+   "seed": 7,
+   "steps": 598,
+   "bestF": 0,
+   "bestF_recomputed": 0,
+   "seconds": 0.004,
+   "chunk_wall": 0.116
+  },
+  {
+   "m": 4,
+   "seed": 8,
+   "steps": 908,
+   "bestF": 0,
+   "bestF_recomputed": 0,
+   "seconds": 0.008,
+   "chunk_wall": 0.111
+  }
+ ]
+}

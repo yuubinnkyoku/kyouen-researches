@@ -1,0 +1,250 @@
+{
+ "experiment": "four-row-q5-mu-m19-s14-20261206",
+ "q": 5,
+ "m": 19,
+ "sigma": 14,
+ "claim": "mu(4,19) = 15",
+ "perms": {
+  "0": {
+   "profile": [
+    2,
+    4,
+    4,
+    4
+   ],
+   "permPairs": 662796,
+   "union_covered": 662796,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 169189648,
+   "chunk_files": [
+    "p0_0.jsonl",
+    "s14_p0_0_60000.jsonl",
+    "s14_p0_60000_240000.jsonl",
+    "p0_240000.jsonl",
+    "s14_p0_240000_420000.jsonl",
+    "s14_p0_420000_600000.jsonl",
+    "p0_480000.jsonl",
+    "s14_p0_600000_662796.jsonl"
+   ],
+   "hosts": [
+    "prev",
+    "this"
+   ]
+  },
+  "1": {
+   "profile": [
+    3,
+    3,
+    4,
+    4
+   ],
+   "permPairs": 938961,
+   "union_covered": 938961,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 110559718,
+   "chunk_files": [
+    "p1_0.jsonl",
+    "s14_p1_0_40000.jsonl",
+    "s14_p1_40000_420000.jsonl",
+    "s14_p1_420000_800000.jsonl",
+    "p1_480000.jsonl",
+    "s14_p1_800000_938961.jsonl"
+   ],
+   "hosts": [
+    "prev",
+    "this"
+   ]
+  },
+  "2": {
+   "profile": [
+    3,
+    4,
+    3,
+    4
+   ],
+   "permPairs": 938961,
+   "union_covered": 938961,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 62895266,
+   "chunk_files": [
+    "p2_0.jsonl",
+    "s14_p2_0_330000.jsonl",
+    "s14_p2_330000_830000.jsonl",
+    "p2_480000.jsonl",
+    "s14_p2_830000_938961.jsonl"
+   ],
+   "hosts": [
+    "prev",
+    "this"
+   ]
+  },
+  "3": {
+   "profile": [
+    3,
+    4,
+    4,
+    3
+   ],
+   "permPairs": 938961,
+   "union_covered": 938961,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 88921234,
+   "chunk_files": [
+    "p3_0.jsonl",
+    "s14_p3_0_330000.jsonl",
+    "s14_p3_330000_660000.jsonl",
+    "p3_480000.jsonl",
+    "s14_p3_660000_938961.jsonl"
+   ],
+   "hosts": [
+    "prev",
+    "this"
+   ]
+  },
+  "4": {
+   "profile": [
+    4,
+    2,
+    4,
+    4
+   ],
+   "permPairs": 662796,
+   "union_covered": 662796,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 49841634,
+   "chunk_files": [
+    "p4_0.jsonl",
+    "s14_p4_0_180000.jsonl",
+    "p4_240000.jsonl"
+   ],
+   "hosts": [
+    "prev",
+    "this"
+   ]
+  },
+  "5": {
+   "profile": [
+    4,
+    3,
+    3,
+    4
+   ],
+   "permPairs": 938961,
+   "union_covered": 938961,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 81853425,
+   "chunk_files": [
+    "p5_0.jsonl",
+    "s14_p5_330000_630000.jsonl",
+    "s14_p5_630000_930000.jsonl",
+    "s14_p5_930000_938961.jsonl"
+   ],
+   "hosts": [
+    "prev",
+    "this"
+   ]
+  },
+  "6": {
+   "profile": [
+    4,
+    3,
+    4,
+    3
+   ],
+   "permPairs": 938961,
+   "union_covered": 938961,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 31328318,
+   "chunk_files": [
+    "s14_p6_0_300000.jsonl",
+    "s14_p6_300000_600000.jsonl",
+    "s14_p6_600000_938961.jsonl"
+   ],
+   "hosts": [
+    "prev"
+   ]
+  },
+  "7": {
+   "profile": [
+    4,
+    4,
+    2,
+    4
+   ],
+   "permPairs": 662796,
+   "union_covered": 662796,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 22874159,
+   "chunk_files": [
+    "p7_0.jsonl"
+   ],
+   "hosts": [
+    "this"
+   ]
+  },
+  "8": {
+   "profile": [
+    4,
+    4,
+    3,
+    3
+   ],
+   "permPairs": 938961,
+   "union_covered": 938961,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 56083268,
+   "chunk_files": [
+    "s14_p8_0_300000.jsonl",
+    "s14_p8_300000_600000.jsonl",
+    "s14_p8_600000_938961.jsonl"
+   ],
+   "hosts": [
+    "prev"
+   ]
+  },
+  "9": {
+   "profile": [
+    4,
+    4,
+    4,
+    2
+   ],
+   "permPairs": 662796,
+   "union_covered": 662796,
+   "unknown": 0,
+   "witnesses": 0,
+   "quickfail": 0,
+   "nodes_sum_all_chunks": 41212692,
+   "chunk_files": [
+    "p9_0.jsonl"
+   ],
+   "hosts": [
+    "this"
+   ]
+  }
+ },
+ "grand": {
+  "pairs": 8284950,
+  "arrangements": 10,
+  "unknown": 0,
+  "witnesses": 0
+ }
+}

@@ -1,0 +1,38 @@
+== determinism re-run: fresh tree (/tmp/rerun), 2026-12-18T21:50:42Z
+commands: node scripts/census15.js full 1e15 ; node scripts/census15.js famA 1e15
+
+-- famB-1e15.jsonl
+IDENTICAL (byte-exact)
+-- famA-1e15.jsonl
+IDENTICAL (byte-exact)
+-- summaries (timing fields expected to differ)
+-- famB-1e15-summary.json
+3d2
+<  "MBOUND": 1000000000000000,
+4a4
+>  "MBOUND": 1000000000000000,
+15,17c15,17
+<  "sieveMs": 4677,
+<  "scanMs": 2903,
+<  "wdMs": 12199
+---
+>  "sieveMs": 4670,
+>  "scanMs": 7427,
+>  "wdMs": 11914
+-- famA-1e15-summary.json
+3d2
+<  "MBOUND": 1000000000000000,
+4a4
+>  "MBOUND": 1000000000000000,
+14,16c14,16
+<  "sieveMs": 2243,
+<  "scanMs": 1013,
+<  "wdMs": 950
+---
+>  "sieveMs": 2438,
+>  "scanMs": 3442,
+>  "wdMs": 819
+-- famB summary, normalized (timing keys removed, sorted):
+  EQUAL as JSON objects (key order in file differs: published summary written by staged analyzeStage, rerun by single-shot mode)
+-- famA summary, normalized (timing keys removed, sorted):
+  EQUAL as JSON objects (key order in file differs: published summary written by staged analyzeStage, rerun by single-shot mode)

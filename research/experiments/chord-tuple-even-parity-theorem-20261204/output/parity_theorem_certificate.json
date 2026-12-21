@@ -1,0 +1,1067 @@
+{
+ "certificate_A_len4": [
+  {
+   "modulus": 8,
+   "length": 4,
+   "solutions": 0,
+   "sample": []
+  },
+  {
+   "modulus": 16,
+   "length": 4,
+   "solutions": 0,
+   "sample": []
+  }
+ ],
+ "certificate_B_len5": [
+  {
+   "modulus": 8,
+   "length": 5,
+   "solutions": 0,
+   "sample": []
+  },
+  {
+   "modulus": 16,
+   "length": 5,
+   "solutions": 0,
+   "sample": []
+  }
+ ],
+ "control_C_len3": [
+  {
+   "modulus": 8,
+   "length": 3,
+   "solutions": 32,
+   "sample": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     5,
+     0
+    ]
+   ]
+  },
+  {
+   "modulus": 16,
+   "length": 3,
+   "solutions": 128,
+   "sample": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     8
+    ],
+    [
+     0,
+     1,
+     12
+    ],
+    [
+     0,
+     3,
+     0
+    ]
+   ]
+  }
+ ],
+ "control_D_len4_diff8": {
+  "modulus": 8,
+  "length": 4,
+  "diff": -8,
+  "solutions": 320,
+  "sample": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    4
+   ],
+   [
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    0,
+    4,
+    4
+   ],
+   [
+    0,
+    2,
+    0,
+    2
+   ]
+  ]
+ },
+ "lemma_mod4_alternation": {
+  "modulus": 4,
+  "solutions": 64,
+  "alternating": 64,
+  "nonAlternating": []
+ },
+ "reduction_even_chord_tuple": {
+  "chord": [
+   8,
+   18,
+   24
+  ],
+  "halved": [
+   4,
+   9,
+   12
+  ],
+  "recC": -8,
+  "recD": -2,
+  "center": [
+   12,
+   33
+  ],
+  "radius2": 1105,
+  "points": [
+   [
+    8,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    21,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    24,
+    2
+   ]
+  ],
+  "allOnCircle": true,
+  "inBoard": true,
+  "board": "3x25",
+  "sValues": [
+   24
+  ],
+  "multiplicity": 1
+ },
+ "odd_case_two_adic": [
+  {
+   "k": 3,
+   "modulus": 8,
+   "oddSquareIff1mod8": true,
+   "solutions": 1,
+   "sample": [
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  {
+   "k": 4,
+   "modulus": 16,
+   "oddSquareIff1mod8": true,
+   "solutions": 4,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     9,
+     4
+    ]
+   ]
+  },
+  {
+   "k": 5,
+   "modulus": 32,
+   "oddSquareIff1mod8": true,
+   "solutions": 16,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 6,
+   "modulus": 64,
+   "oddSquareIff1mod8": true,
+   "solutions": 64,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 7,
+   "modulus": 128,
+   "oddSquareIff1mod8": true,
+   "solutions": 256,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 8,
+   "modulus": 256,
+   "oddSquareIff1mod8": true,
+   "solutions": 1024,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 9,
+   "modulus": 512,
+   "oddSquareIff1mod8": true,
+   "solutions": 4096,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 10,
+   "modulus": 1024,
+   "oddSquareIff1mod8": true,
+   "solutions": 16384,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 11,
+   "modulus": 2048,
+   "oddSquareIff1mod8": true,
+   "solutions": 65536,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 12,
+   "modulus": 4096,
+   "oddSquareIff1mod8": true,
+   "solutions": 262144,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 13,
+   "modulus": 8192,
+   "oddSquareIff1mod8": true,
+   "solutions": 1048576,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "k": 14,
+   "modulus": 16384,
+   "oddSquareIff1mod8": true,
+   "solutions": 4194304,
+   "sample": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     1,
+     20
+    ]
+   ]
+  }
+ ],
+ "odd_case_odd_primes": [
+  {
+   "p": 3,
+   "solutions": 3,
+   "sample": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "p": 5,
+   "solutions": 5,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "p": 7,
+   "solutions": 1,
+   "sample": [
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "p": 11,
+   "solutions": 4,
+   "sample": [
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     1
+    ]
+   ]
+  },
+  {
+   "p": 13,
+   "solutions": 15,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "p": 17,
+   "solutions": 22,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "p": 19,
+   "solutions": 12,
+   "sample": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     8
+    ]
+   ]
+  },
+  {
+   "p": 23,
+   "solutions": 16,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "p": 29,
+   "solutions": 47,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "p": 31,
+   "solutions": 31,
+   "sample": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "p": 37,
+   "solutions": 65,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "p": 41,
+   "solutions": 84,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     6
+    ]
+   ]
+  },
+  {
+   "p": 43,
+   "solutions": 56,
+   "sample": [
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "p": 47,
+   "solutions": 70,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "p": 53,
+   "solutions": 119,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "p": 59,
+   "solutions": 112,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "p": 61,
+   "solutions": 153,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "p": 67,
+   "solutions": 140,
+   "sample": [
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "p": 71,
+   "solutions": 152,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "p": 73,
+   "solutions": 221,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4
+    ]
+   ]
+  },
+  {
+   "p": 79,
+   "solutions": 191,
+   "sample": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  {
+   "p": 83,
+   "solutions": 208,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     42
+    ]
+   ]
+  },
+  {
+   "p": 89,
+   "solutions": 312,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     6
+    ]
+   ]
+  },
+  {
+   "p": 97,
+   "solutions": 361,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4
+    ]
+   ]
+  },
+  {
+   "p": 101,
+   "solutions": 379,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "p": 103,
+   "solutions": 325,
+   "sample": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "p": 107,
+   "solutions": 352,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     39
+    ]
+   ]
+  },
+  {
+   "p": 109,
+   "solutions": 435,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "p": 113,
+   "solutions": 482,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "p": 127,
+   "solutions": 491,
+   "sample": [
+    [
+     0,
+     17
+    ],
+    [
+     0,
+     68
+    ]
+   ]
+  },
+  {
+   "p": 131,
+   "solutions": 532,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     25
+    ]
+   ]
+  },
+  {
+   "p": 137,
+   "solutions": 676,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "p": 139,
+   "solutions": 612,
+   "sample": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     8
+    ]
+   ]
+  },
+  {
+   "p": 149,
+   "solutions": 777,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "p": 151,
+   "solutions": 709,
+   "sample": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  {
+   "p": 157,
+   "solutions": 865,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "p": 163,
+   "solutions": 836,
+   "sample": [
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "p": 167,
+   "solutions": 866,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "p": 173,
+   "solutions": 1037,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "p": 179,
+   "solutions": 996,
+   "sample": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "p": 181,
+   "solutions": 1123,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "p": 191,
+   "solutions": 1136,
+   "sample": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "p": 193,
+   "solutions": 1307,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4
+    ]
+   ]
+  },
+  {
+   "p": 197,
+   "solutions": 1339,
+   "sample": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     10
+    ]
+   ]
+  },
+  {
+   "p": 199,
+   "solutions": 1229,
+   "sample": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     18
+    ]
+   ]
+  }
+ ],
+ "verdict": {
+  "len4_mod8_zero": true,
+  "len4_mod16_zero": true,
+  "len5_mod8_zero": true,
+  "len5_mod16_zero": true,
+  "len3_mod8_nonzero": true,
+  "len4_diff8_mod8_nonzero": true,
+  "lemma_holds": true,
+  "reduction_ok": true,
+  "odd_case_2adic_soluble_all_k": true,
+  "odd_case_2adic_oddSquareIff1mod8": true,
+  "odd_case_all_primes_soluble": true
+ }
+}

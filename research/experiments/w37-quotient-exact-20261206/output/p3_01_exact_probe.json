@@ -1,0 +1,154 @@
+[
+ {
+  "name": "p3_01",
+  "order": 3,
+  "nvars_used": 140,
+  "ncons": 145,
+  "primes": {
+   "2": {
+    "rank": 81,
+    "consistent": true
+   },
+   "3": {
+    "rank": 72,
+    "consistent": true
+   },
+   "5": {
+    "rank": 81,
+    "consistent": true
+   },
+   "7": {
+    "rank": 81,
+    "consistent": true
+   },
+   "11": {
+    "rank": 81,
+    "consistent": true
+   },
+   "13": {
+    "rank": 81,
+    "consistent": true
+   }
+  },
+  "exact": false,
+  "weight_hist": {
+   "3": 130
+  },
+  "d_hist": {
+   "9": 130
+  },
+  "double_count": {
+   "target": 18,
+   "coeff_hist": {
+    "-6": 390
+   },
+   "reachable": true
+  },
+  "verdict": "no finite-field obstruction found"
+ },
+ {
+  "name": "p3_00",
+  "verdict": "trivial_fail (unit propagation alone contradicts; exact)",
+  "exact": true,
+  "order": 3
+ },
+ {
+  "name": "p5_02",
+  "order": 5,
+  "nvars_used": 80,
+  "ncons": 81,
+  "primes": {
+   "2": {
+    "rank": 45,
+    "consistent": true
+   },
+   "3": {
+    "rank": 45,
+    "consistent": true
+   },
+   "5": {
+    "rank": 45,
+    "consistent": true
+   },
+   "7": {
+    "rank": 45,
+    "consistent": true
+   },
+   "11": {
+    "rank": 45,
+    "consistent": true
+   },
+   "13": {
+    "rank": 45,
+    "consistent": true
+   }
+  },
+  "exact": false,
+  "weight_hist": {
+   "5": 80
+  },
+  "d_hist": {
+   "8": 20,
+   "9": 60
+  },
+  "double_count": {
+   "target": 18,
+   "coeff_hist": {
+    "-6": 300,
+    "-5": 100
+   },
+   "reachable": true
+  },
+  "verdict": "no finite-field obstruction found"
+ },
+ {
+  "name": "q7_22a",
+  "order": 7,
+  "nvars_used": 64,
+  "ncons": 59,
+  "primes": {
+   "2": {
+    "rank": 33,
+    "consistent": true
+   },
+   "3": {
+    "rank": 33,
+    "consistent": true
+   },
+   "5": {
+    "rank": 33,
+    "consistent": true
+   },
+   "7": {
+    "rank": 30,
+    "consistent": true
+   },
+   "11": {
+    "rank": 33,
+    "consistent": true
+   },
+   "13": {
+    "rank": 33,
+    "consistent": true
+   }
+  },
+  "exact": false,
+  "weight_hist": {
+   "1": 8,
+   "7": 56
+  },
+  "d_hist": {
+   "3": 8,
+   "9": 56
+  },
+  "double_count": {
+   "target": 18,
+   "coeff_hist": {
+    "-6": 392,
+    "0": 8
+   },
+   "reachable": true
+  },
+  "verdict": "no finite-field obstruction found"
+ }
+]

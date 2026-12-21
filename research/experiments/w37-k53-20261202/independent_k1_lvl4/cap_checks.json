@@ -1,0 +1,47 @@
+{
+ "1,2,3,4": {
+  "A": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "cap": 32,
+  "n_vertices": 196,
+  "seconds": 42.3,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "cap_attained": false,
+  "proof": "ILP proved infeasible (HiGHS status 2)"
+ },
+ "1,2,5,6": {
+  "A": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "cap": 32,
+  "n_vertices": 196,
+  "seconds": 42.9,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "cap_attained": false,
+  "proof": "ILP proved infeasible (HiGHS status 2)"
+ },
+ "1,2,3,5": {
+  "A": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "cap": 32,
+  "n_vertices": 196,
+  "seconds": 36.8,
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "cap_attained": false,
+  "proof": "ILP proved infeasible (HiGHS status 2)"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "classes": 212108,
+ "classesOddM": 114772,
+ "classesV2M1": 97336,
+ "l4even": {
+  "checked": 114772,
+  "violations": 0,
+  "minSlack": 1,
+  "minSlackCase": {
+   "q": 4,
+   "M": 51145,
+   "rho": [
+    0,
+    1
+   ],
+   "size": 8,
+   "n": 74,
+   "nd": 143,
+   "slack": 1
+  }
+ },
+ "l4v2m1": {
+  "checked": 97336,
+  "violations": 16,
+  "minSlack": -2
+ },
+ "e1Direct": {
+  "mChecked": 12459,
+  "primitiveClasses": 0,
+  "example": null
+ },
+ "e1Image": {
+  "checked": 97336,
+  "allImprimitive": 97336,
+  "fails": 0
+ },
+ "e2": {
+  "checked": 114772,
+  "pointSetMatch": 114772,
+  "sizeMatch": 114772,
+  "imgPrimFails": 0,
+  "fails": 0
+ },
+ "l3p": {
+  "checked": 24960,
+  "fails": 0
+ },
+ "sanity": {
+  "nGeFirst": 212108,
+  "nEqFirst": 120,
+  "ndGeFirst2": 24960,
+  "fails": 0
+ },
+ "imgParts": {
+  "partsGE5": 24960,
+  "minNcut5D": 22,
+  "minCase": {
+   "q": 4,
+   "M": 4225,
+   "rho": [
+    0,
+    1
+   ],
+   "imgRho": [
+    7,
+    1
+   ],
+   "nD": 22,
+   "first2": 17
+  }
+ },
+ "runtimeSec": 23.949
+}

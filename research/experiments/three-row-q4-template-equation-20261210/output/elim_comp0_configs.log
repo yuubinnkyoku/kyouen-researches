@@ -1,0 +1,43 @@
+== Part 1: det4 cross-check (geometry <-> algebra) ==
+[PASS] P1: E0(0,1,2) ⟺ det4, 2821 random nondegenerate points (mismatch 0)
+[PASS] P1: E1(1,0,2) ⟺ det4, 2827 random nondegenerate points (mismatch 0)
+[PASS] P1: E2(2,0,1) ⟺ det4, 2834 random nondegenerate points (mismatch 0)
+
+== Part 2: {0,0,2} ==
+[PASS] 002-A: X_A² − S2²(2y0²−z0²−2) == 2S2²[(y0−z0)²+1]
+[PASS] 002-B: X_B two representations agree
+[PASS] 002-B: dz⁴·constraint|_{S2=2dyS1/dz} == 2dy²S1²·quadB
+[PASS] 002-B: disc(quadB) == −16dz²(dz−2dy)²
+[PASS] 002-B: quadB|_{dz=2dy} == 4dy²(dy²+4)
+
+== Part 3: {1,1,0} ==
+[PASS] 110-1: 2[F]+[F'] == 0  ([F]=dz(S2−S1)−2W, [F']=S2²−2S1S2+dz²+8y_c²−4z_d²+8v)
+[PASS] 110-2: 2[F]+[F'] == 0  ([F]=dz(S2−S1)−2W, [F']=S2²−2S1S2+dz²+8y_c²−4z_d²+8v)
+[PASS] 110-3: 2[F]+[F'] == 0  ([F]=dz(S2−S1)−2W, [F']=S2²−2S1S2+dz²+8y_c²−4z_d²+8v)
+[PASS] 110-4: 2[F]+[F'] == 0  ([F]=dz(S2−S1)−2W, [F']=S2²−2S1S2+dz²+8y_c²−4z_d²+8v)
+[PASS] 110-1: W(y0,z0) == S1(2y0−z0)
+[PASS] 110-1: W1²−S1²(2y0²−z0²−2) == 2S1²[(y0−z0)²+1]
+[PASS] 110-2: W(y1,z0) == S1(2y1−z0)
+[PASS] 110-2: W2²−S1²(2y1²−z0²−2) == 2S1²[(y1−z0)²+1]
+[PASS] 110-3: [F'](y0,z1) == 2[S2(dz−S1)+2S1(S1+dy)]
+[PASS] 110-4: [F'](y1,z1) == 2[S2(dz−S1)+2S1(S1−dy)]
+[PASS] 110-3: R3 == S1²·Q3,  Q3 = ½(S1²+dyS1+dz(dy+dz))²+2(S1−dz)²
+[PASS] 110-4: R4 == S1²·Q4,  Q4 = ½(S1²−dyS1+dz(dz−dy))²+2(S1−dz)²
+[PASS] 110-4: R4 == R3(−dy)（y0↔y1 対称性）
+
+== Part 4: degenerate S1=dz ==
+[PASS] 110-3-deg: constraint3|_{dy=−S1,dz=S1} == 2S1²(z1²+1)
+[PASS] 110-4-deg: constraint4|_{dy=+S1,dz=S1} == 2S1²(z1²+1)
+
+== Part 5: numeric spot checks ==
+[PASS] P5: 002-A identity
+[PASS] P5: 002-B cleared identity
+[PASS] P5: 110-1 constraint identity
+[PASS] P5: 110-3 R3 == S1²·Q3
+[PASS] P5: 110-4 R4 == S1²·Q4
+[PASS] P5: 110-3-deg
+[PASS] P5: 110-4-deg
+[PASS] P5: (α)+(β) ⟹ S1x0=W の線形化（α' == W−S1x0, 0 mismatches)
+
+=== SUMMARY ===
+31/31 checks ALL PASS

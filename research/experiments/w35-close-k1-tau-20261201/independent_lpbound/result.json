@@ -1,0 +1,499 @@
+{
+ "experiment": "w35-close-k1-tau / independent_lpbound",
+ "date": "2026-12-01",
+ "question": "Can an LP bound (partial-ovoid relaxation), the Lovasz theta of the collinearity graph, or the blocking LP close K(1) or tau for W(3,5)?",
+ "models": {
+  "board": "W(3,q) = GQ(q,q); points = 1-dim subspaces of GF(q)^4, lines = totally isotropic 2-spaces for B = x0y1 - x1y0 + x2y3 - x3y2",
+  "fields": "prime fields for q=2,3,5; GF(4) = GF(2)[w]/(w^2+w+1) implemented locally",
+  "LP_solver": "scipy.optimize.linprog / milp (HiGHS), exact certificate by Fractions",
+  "theta": "no third-party SDP solver: exact primal+dual certificates inside the 3-dimensional commutant span{I,A,J-I-A} (valid by averaging over Aut) plus an independent projected-subgradient solve of Lovasz' min-lambda_max form"
+ },
+ "headline": "For EVERY q, LP_A = theta = LP_C = q^2+1 = (number of points)/(q+1), i.e. all three bounds coincide with the trivial incidence/Hoffmann counting bound. They are tight exactly for even q (where an ovoid, i.e. an integral optimum, exists) and strictly loose for odd q. Therefore no bound in this family can close K(1) or tau for W(3,5): LP_A = theta = 26 while K(1) is known to lie in [18,25], and LP_C = 26 while tau is known to be in {27,28,29} (>= 28 by the classical odd-q bound).",
+ "table": [
+  {
+   "q": 2,
+   "K1_known": 5,
+   "LP_A": 5.0,
+   "theta": 5.0,
+   "tau_known": 5,
+   "LP_C": 5.0,
+   "LP_A_tight_vs_K1": true,
+   "theta_tight_vs_K1": true,
+   "LP_C_tight_vs_tau": true
+  },
+  {
+   "q": 3,
+   "K1_known": 7,
+   "LP_A": 10.0,
+   "theta": 10.0,
+   "tau_known": 11,
+   "LP_C": 10.0,
+   "LP_A_tight_vs_K1": false,
+   "theta_tight_vs_K1": false,
+   "LP_C_tight_vs_tau": false
+  },
+  {
+   "q": 4,
+   "K1_known": 17,
+   "LP_A": 17.0,
+   "theta": 17.0,
+   "tau_known": 17,
+   "LP_C": 17.000000000000004,
+   "LP_A_tight_vs_K1": true,
+   "theta_tight_vs_K1": true,
+   "LP_C_tight_vs_tau": true
+  },
+  {
+   "q": 5,
+   "K1_known": "in [18, 25]",
+   "LP_A": 26.000000000000014,
+   "theta": 26.0,
+   "tau_known": "in [27, 29]",
+   "LP_C": 26.000000000000007,
+   "LP_A_tight_vs_K1": false,
+   "theta_tight_vs_K1": false,
+   "LP_C_tight_vs_tau": false
+  }
+ ],
+ "records": {
+  "q2": {
+   "q": 2,
+   "field": "GF(2)",
+   "board": {
+    "points": 15,
+    "lines": 15,
+    "points_per_line": 3,
+    "lines_per_point": 3,
+    "collinear_pairs": 45,
+    "pairs_on_two_lines": 0,
+    "gq_axioms_verified": true
+   },
+   "collinearity_graph_spectrum": {
+    "-3.0": 5,
+    "1.0": 9,
+    "6.0": 1
+   },
+   "K1_known": 5,
+   "K1_range": null,
+   "K1_source": "5 = q^2+1 (doily ovoid exists; K1470 ceiling ladder, all ceilings attained)",
+   "tau_known": 5,
+   "tau_range": null,
+   "tau_source": "5 (K1466/K1470; = |P| - K = 15 - 10 is NOT the route: doily tau=5 recorded directly)",
+   "bound_A_partial_ovoid_LP": {
+    "optimum": 5.0,
+    "exact_rational": "5",
+    "q2_plus_1": 5,
+    "achieved_by_uniform_x_1_over_q1": 5.0,
+    "dual_certificate": "y_L = 1/(q+1) for every line: each point lies on q+1 lines, so every point constraint is tight; dual objective = #lines/(q+1) = q^2+1",
+    "integral_optimum_attained_by_this_vertex": true,
+    "integral_optimum_exists": true,
+    "witness": {
+     "size": 5,
+     "valid": true
+    }
+   },
+   "bound_B_lovasz_theta": {
+    "theta": 5.0,
+    "closed_form": "q^2+1 = n(-s)/(k-s)",
+    "valency_k": 6,
+    "restricted_eigenvalues": [
+     1.0,
+     -3.0
+    ],
+    "primal_certificate": {
+     "X": "(1/n)(I + (J-I-A)/(1+r))",
+     "objective": 5.0,
+     "min_eigenvalue": -3.2400545849137496e-17,
+     "max_entry_on_edges": 0.0,
+     "psd": true,
+     "trace": 0.9999999999999999
+    },
+    "dual_certificate": {
+     "A": "J - (n/(k-s)) A_G",
+     "lambda_max": 5.000000000000002,
+     "matches_theta": true
+    },
+    "numeric_sdp_projected_subgradient": {
+     "lambda_max_best": 5.000000000067338,
+     "gap_to_certified": 6.73381350679847e-11,
+     "iterations": 1500
+    },
+    "equals_ratio_hoffman_bound": true
+   },
+   "bound_C_blocking_LP": {
+    "optimum": 5.0,
+    "exact_rational": "5",
+    "q2_plus_1": 5,
+    "achieved_by_uniform_x_1_over_q1": 5.0,
+    "dual_certificate": "y_p = 1/(q+1) for every point satisfies sum_{L\u220bp} y_p = 1, so LP_C >= #lines/(q+1) = q^2+1, and uniform x attains it",
+    "integral_optimum_attained_by_this_vertex": true,
+    "witness": {
+     "size": 5,
+     "valid": true
+    }
+   },
+   "exact_reference_MILP": {
+    "max_partial_ovoid": {
+     "status": "optimal",
+     "value": 5.0,
+     "proven": true,
+     "dual_bound": 5.0
+    },
+    "min_blocking_set": {
+     "status": "optimal",
+     "value": 5.0,
+     "proven": true,
+     "dual_bound": 5.0
+    },
+    "note": "HiGHS MILP, 12 s cap per run; q<=4 proven optimal, q=5 feasible only"
+   },
+   "tight": {
+    "LP_A_equals_K1": true,
+    "theta_equals_K1": true,
+    "LP_C_equals_tau": true,
+    "LP_A_equals_theta": true
+   },
+   "closes_K1": false,
+   "closes_tau": false,
+   "seconds": 0.58
+  },
+  "q3": {
+   "q": 3,
+   "field": "GF(3)",
+   "board": {
+    "points": 40,
+    "lines": 40,
+    "points_per_line": 4,
+    "lines_per_point": 4,
+    "collinear_pairs": 240,
+    "pairs_on_two_lines": 0,
+    "gq_axioms_verified": true
+   },
+   "collinearity_graph_spectrum": {
+    "-4.0": 15,
+    "2.0": 24,
+    "12.0": 1
+   },
+   "K1_known": 7,
+   "K1_range": null,
+   "K1_source": "7 (K1463: largest partial ovoid of W(3,3) is q^2-q+1 = 7; no ovoid of size 10)",
+   "tau_known": 11,
+   "tau_range": null,
+   "tau_source": "11 (K1465: tau(W(3,3)) = 11, 360 minimum blocking sets)",
+   "bound_A_partial_ovoid_LP": {
+    "optimum": 10.0,
+    "exact_rational": "10",
+    "q2_plus_1": 10,
+    "achieved_by_uniform_x_1_over_q1": 10.0,
+    "dual_certificate": "y_L = 1/(q+1) for every line: each point lies on q+1 lines, so every point constraint is tight; dual objective = #lines/(q+1) = q^2+1",
+    "integral_optimum_attained_by_this_vertex": false,
+    "integral_optimum_exists": false,
+    "witness": {
+     "size": null,
+     "valid": null
+    }
+   },
+   "bound_B_lovasz_theta": {
+    "theta": 10.0,
+    "closed_form": "q^2+1 = n(-s)/(k-s)",
+    "valency_k": 12,
+    "restricted_eigenvalues": [
+     2.0,
+     -4.0
+    ],
+    "primal_certificate": {
+     "X": "(1/n)(I + (J-I-A)/(1+r))",
+     "objective": 10.0,
+     "min_eigenvalue": -4.442765253312874e-17,
+     "max_entry_on_edges": 0.0,
+     "psd": true,
+     "trace": 1.0
+    },
+    "dual_certificate": {
+     "A": "J - (n/(k-s)) A_G",
+     "lambda_max": 10.000000000000012,
+     "matches_theta": true
+    },
+    "numeric_sdp_projected_subgradient": {
+     "lambda_max_best": 10.000000000217593,
+     "gap_to_certified": 2.1759305468549428e-10,
+     "iterations": 1500
+    },
+    "equals_ratio_hoffman_bound": true
+   },
+   "bound_C_blocking_LP": {
+    "optimum": 10.0,
+    "exact_rational": "10",
+    "q2_plus_1": 10,
+    "achieved_by_uniform_x_1_over_q1": 10.0,
+    "dual_certificate": "y_p = 1/(q+1) for every point satisfies sum_{L\u220bp} y_p = 1, so LP_C >= #lines/(q+1) = q^2+1, and uniform x attains it",
+    "integral_optimum_attained_by_this_vertex": false,
+    "witness": {
+     "size": null,
+     "valid": null
+    }
+   },
+   "exact_reference_MILP": {
+    "max_partial_ovoid": {
+     "status": "optimal",
+     "value": 7.000000000000024,
+     "proven": true,
+     "dual_bound": 7.000000000000024
+    },
+    "min_blocking_set": {
+     "status": "optimal",
+     "value": 10.99999999999994,
+     "proven": true,
+     "dual_bound": 10.99999999999994
+    },
+    "note": "HiGHS MILP, 12 s cap per run; q<=4 proven optimal, q=5 feasible only"
+   },
+   "tight": {
+    "LP_A_equals_K1": false,
+    "theta_equals_K1": false,
+    "LP_C_equals_tau": false,
+    "LP_A_equals_theta": true
+   },
+   "closes_K1": false,
+   "closes_tau": false,
+   "seconds": 5.44
+  },
+  "q4": {
+   "q": 4,
+   "field": "GF(4)",
+   "board": {
+    "points": 85,
+    "lines": 85,
+    "points_per_line": 5,
+    "lines_per_point": 5,
+    "collinear_pairs": 850,
+    "pairs_on_two_lines": 0,
+    "gq_axioms_verified": true
+   },
+   "collinearity_graph_spectrum": {
+    "-5.0": 34,
+    "3.0": 50,
+    "20.0": 1
+   },
+   "K1_known": 17,
+   "K1_range": null,
+   "K1_source": "17 = q^2+1 (even q: ovoid exists; CIS(W(3,4)) = {0..5}, K1472)",
+   "tau_known": 17,
+   "tau_range": null,
+   "tau_source": "17 = q^2+1 (even q: an ovoid meets every line once, so tau = q^2+1; K1466)",
+   "bound_A_partial_ovoid_LP": {
+    "optimum": 17.0,
+    "exact_rational": "17",
+    "q2_plus_1": 17,
+    "achieved_by_uniform_x_1_over_q1": 17.0,
+    "dual_certificate": "y_L = 1/(q+1) for every line: each point lies on q+1 lines, so every point constraint is tight; dual objective = #lines/(q+1) = q^2+1",
+    "integral_optimum_attained_by_this_vertex": false,
+    "integral_optimum_exists": true,
+    "witness": {
+     "size": null,
+     "valid": null
+    }
+   },
+   "bound_B_lovasz_theta": {
+    "theta": 17.0,
+    "closed_form": "q^2+1 = n(-s)/(k-s)",
+    "valency_k": 20,
+    "restricted_eigenvalues": [
+     3.0,
+     -5.0
+    ],
+    "primal_certificate": {
+     "X": "(1/n)(I + (J-I-A)/(1+r))",
+     "objective": 17.000000000000004,
+     "min_eigenvalue": -9.714451465470168e-17,
+     "max_entry_on_edges": 0.0,
+     "psd": true,
+     "trace": 0.9999999999999998
+    },
+    "dual_certificate": {
+     "A": "J - (n/(k-s)) A_G",
+     "lambda_max": 17.000000000000025,
+     "matches_theta": true
+    },
+    "numeric_sdp_projected_subgradient": {
+     "lambda_max_best": 17.000000000085624,
+     "gap_to_certified": 8.562395237277087e-11,
+     "iterations": 1500
+    },
+    "equals_ratio_hoffman_bound": true
+   },
+   "bound_C_blocking_LP": {
+    "optimum": 17.000000000000004,
+    "exact_rational": "17",
+    "q2_plus_1": 17,
+    "achieved_by_uniform_x_1_over_q1": 17.0,
+    "dual_certificate": "y_p = 1/(q+1) for every point satisfies sum_{L\u220bp} y_p = 1, so LP_C >= #lines/(q+1) = q^2+1, and uniform x attains it",
+    "integral_optimum_attained_by_this_vertex": false,
+    "witness": {
+     "size": null,
+     "valid": null
+    }
+   },
+   "exact_reference_MILP": {
+    "max_partial_ovoid": {
+     "status": "optimal",
+     "value": 17.00000000000001,
+     "proven": true,
+     "dual_bound": 17.00000000000001
+    },
+    "min_blocking_set": {
+     "status": "optimal",
+     "value": 17.0,
+     "proven": true,
+     "dual_bound": 17.0
+    },
+    "note": "HiGHS MILP, 12 s cap per run; q<=4 proven optimal, q=5 feasible only"
+   },
+   "tight": {
+    "LP_A_equals_K1": true,
+    "theta_equals_K1": true,
+    "LP_C_equals_tau": true,
+    "LP_A_equals_theta": true
+   },
+   "closes_K1": false,
+   "closes_tau": false,
+   "seconds": 25.06
+  },
+  "q5": {
+   "q": 5,
+   "field": "GF(5)",
+   "board": {
+    "points": 156,
+    "lines": 156,
+    "points_per_line": 6,
+    "lines_per_point": 6,
+    "collinear_pairs": 2340,
+    "pairs_on_two_lines": 0,
+    "gq_axioms_verified": true
+   },
+   "collinearity_graph_spectrum": {
+    "-6.0": 65,
+    "4.0": 90,
+    "30.0": 1
+   },
+   "K1_known": null,
+   "K1_range": [
+    18,
+    25
+   ],
+   "K1_source": "in [18,25] (task-provided; K1473: no ovoid, t=1 empty in CIS(W(3,5)) = {0,2,3,4,6})",
+   "tau_known": null,
+   "tau_range": [
+    27,
+    29
+   ],
+   "tau_source": "in {27,28,29} (task-provided); K1465 cites the classical odd-q bound tau > q^2+1+(q-1)/3 = 27.33, i.e. tau >= 28",
+   "bound_A_partial_ovoid_LP": {
+    "optimum": 26.000000000000014,
+    "exact_rational": "26",
+    "q2_plus_1": 26,
+    "achieved_by_uniform_x_1_over_q1": 26.0,
+    "dual_certificate": "y_L = 1/(q+1) for every line: each point lies on q+1 lines, so every point constraint is tight; dual objective = #lines/(q+1) = q^2+1",
+    "integral_optimum_attained_by_this_vertex": false,
+    "integral_optimum_exists": false,
+    "witness": {
+     "size": null,
+     "valid": null
+    }
+   },
+   "bound_B_lovasz_theta": {
+    "theta": 26.0,
+    "closed_form": "q^2+1 = n(-s)/(k-s)",
+    "valency_k": 30,
+    "restricted_eigenvalues": [
+     4.0,
+     -6.0
+    ],
+    "primal_certificate": {
+     "X": "(1/n)(I + (J-I-A)/(1+r))",
+     "objective": 26.0,
+     "min_eigenvalue": -5.898059818321144e-17,
+     "max_entry_on_edges": 0.0,
+     "psd": true,
+     "trace": 0.9999999999999998
+    },
+    "dual_certificate": {
+     "A": "J - (n/(k-s)) A_G",
+     "lambda_max": 26.00000000000004,
+     "matches_theta": true
+    },
+    "numeric_sdp_projected_subgradient": {
+     "lambda_max_best": 26.000000000152443,
+     "gap_to_certified": 1.524433912436507e-10,
+     "iterations": 1500
+    },
+    "equals_ratio_hoffman_bound": true
+   },
+   "bound_C_blocking_LP": {
+    "optimum": 26.000000000000007,
+    "exact_rational": "26",
+    "q2_plus_1": 26,
+    "achieved_by_uniform_x_1_over_q1": 26.0,
+    "dual_certificate": "y_p = 1/(q+1) for every point satisfies sum_{L\u220bp} y_p = 1, so LP_C >= #lines/(q+1) = q^2+1, and uniform x attains it",
+    "integral_optimum_attained_by_this_vertex": false,
+    "witness": {
+     "size": null,
+     "valid": null
+    }
+   },
+   "exact_reference_MILP": {
+    "max_partial_ovoid": {
+     "status": "feasible_not_proven",
+     "value": 18.000000000000156,
+     "proven": false,
+     "dual_bound": 25.999999999995396
+    },
+    "min_blocking_set": {
+     "status": "feasible_not_proven",
+     "value": 29.000000000000014,
+     "proven": false,
+     "dual_bound": 26.00000000000087
+    },
+    "note": "HiGHS MILP, 12 s cap per run; q<=4 proven optimal, q=5 feasible only"
+   },
+   "tight": {
+    "LP_A_equals_K1": false,
+    "theta_equals_K1": false,
+    "LP_C_equals_tau": false,
+    "LP_A_equals_theta": true
+   },
+   "closes_K1": false,
+   "closes_tau": false,
+   "seconds": 50.6
+  }
+ },
+ "closes_q5": {
+  "K1": false,
+  "tau": false,
+  "verdict": "NO \u2014 neither K(1) nor tau of W(3,5) is closed by any of the three bounds.",
+  "reasons_K1": [
+   "LP_A(W(3,5)) = 26 exactly (uniform x = 1/6 is optimal; the dual y_L = 1/6 is feasible with objective 26), which equals the trivial incidence bound q^2+1 = 26.",
+   "theta(W(3,5)) = 26 exactly (= n(-s)/(k-s) with n=156, k=30, s=-6), equal to the Hoffman/ratio eigenvalue bound; it adds nothing to LP_A.",
+   "The best known upper bound recorded for K(1) at q=5 is 25, one below 26, so both bounds are strictly weaker than the state of the art; the LP gap LP_A - K(1) >= 1 is structural (LP_A = q^2+1 for all q, and K(1) < q^2+1 whenever no ovoid exists).",
+   "For odd q the integrality gap is real: q=3 gives LP_A = theta = 10 versus K(1) = 7."
+  ],
+  "reasons_tau": [
+   "LP_C(W(3,5)) = 26 exactly (same uniform point; the dual y_p = 1/6 is feasible), so the LP only re-proves the counting bound tau >= 26.",
+   "This is far below the classical odd-q lower bound tau > q^2+1+(q-1)/3 = 27.33 (tau >= 28) and below the explicit blocking set of size 29 found here.",
+   "For odd q the relaxation is fractional at the optimum: q=3 gives LP_C = 10 < tau = 11.",
+   "For even q it is tight because the ovoid is a blocking set: q=4 gives LP_C = 17 = tau."
+  ],
+  "what_would_be_needed": "cuts that forbid the uniform fractional point (odd-cycle/parity or fractional-ovoid cuts), a hierarchy lift (Sherali-Adams / Lasserre), or a bound on a different graph (e.g. the collinearity graph of a non-isomorphic GQ(5,5), or a weighted theta using the point-line geometry) -- plain LP/theta on this board provably saturates at q^2+1."
+ },
+ "validation": {
+  "gq_axioms_all_q": "points = lines = (q+1)(q^2+1); every line has q+1 points; every point on q+1 lines; no pair of points on two lines (checked for q=2,3,4,5)",
+  "exact_values_reproduced": {
+   "q=2": "K(1)=5, tau=5",
+   "q=3": "K(1)=7, tau=11",
+   "q=4": "K(1)=17, tau=17"
+  },
+  "independent_recomputation": "HiGHS MILP proved optimality of all q<=4 values, matching K1463 (K(1)=7), K1465 (tau=11), K1466/K1470 (q=2 and q=4)",
+  "q5_sanity": "MILP found an explicit partial ovoid of size 18 (= recorded lower bound) and an explicit blocking set of size 29 (= recorded upper bound); neither was proven optimal inside the 12 s cap, and their LP dual bounds came out at 26.",
+  "theta_numeric_agreement": "projected-subgradient SDP agrees with the exact certificate to < 1e-9 on all four boards"
+ }
+}

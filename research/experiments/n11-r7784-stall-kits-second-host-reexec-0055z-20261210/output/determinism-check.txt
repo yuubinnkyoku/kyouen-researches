@@ -1,0 +1,10 @@
+determinism-check (second host, 2026-12-10T00:55Z)
+instrument                 run1==run2   run1==published   sha256 (all three)
+stall_evidence_11426.py    MATCH        MATCH             4c3d255116dc80d5c86f55b6808d202a0f336376239713cc47ebf2c3010e586b
+crossread_r7784_battery.py MATCH        MATCH             41539701d1691ad86babd3cc4467c37a124efa27c0890d7f3027f1f6b226b9de
+verify_third60m_r7784.py   MATCH        MATCH             23de5d1d9ade1280a93dd366b045cd4c3c3697905c0b2610aefd30806c183ddc
+published sources:
+  stall:      research/experiments/n11-11426-stall-evidence-2335z-20261209/verify/run1.txt (commit e8c180ae)
+  crossread:  research/experiments/n11-r7784-third60m-battery-2330z-20261209/verify/run1.txt (commit 57e940a9)
+  tp verify:  research/experiments/n11-r7784-third60m-battery-thirdparty-verify-2205z-20261209/output/run1.txt (commit 98d0e19b)
+all six runs exit 0; all six .err files empty (0 bytes)

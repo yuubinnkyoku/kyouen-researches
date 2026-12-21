@@ -1,0 +1,89 @@
+{
+ "boxFaces": [
+  {
+   "a": 74,
+   "tightBox": [
+    38,
+    74
+   ],
+   "T": 81,
+   "face": "cap(38,74) >= 81",
+   "publishedBaseline": 81,
+   "delta": 0,
+   "diagonalFace": "cap(74,74) >= 81 (monotone from box)"
+  },
+  {
+   "a": 75,
+   "tightBox": [
+    39,
+    74
+   ],
+   "T": 82,
+   "face": "cap(39,74) >= 82",
+   "publishedBaseline": 82,
+   "delta": 0,
+   "diagonalFace": "cap(75,75) >= 82 (monotone from box)"
+  },
+  {
+   "a": 76,
+   "tightBox": [
+    39,
+    76
+   ],
+   "T": 83,
+   "face": "cap(39,76) >= 83",
+   "publishedBaseline": 83,
+   "delta": 0,
+   "diagonalFace": "cap(76,76) >= 83 (monotone from box)"
+  },
+  {
+   "a": 77,
+   "tightBox": [
+    41,
+    76
+   ],
+   "T": 84,
+   "face": "cap(41,76) >= 84",
+   "publishedBaseline": 84,
+   "delta": 0,
+   "diagonalFace": "cap(77,77) >= 84 (monotone from box)"
+  },
+  {
+   "a": 78,
+   "tightBox": [
+    42,
+    76
+   ],
+   "T": 85,
+   "face": "cap(42,76) >= 85",
+   "publishedBaseline": 85,
+   "delta": 0,
+   "diagonalFace": "cap(78,78) >= 85 (monotone from box)"
+  },
+  {
+   "a": 79,
+   "tightBox": [
+    42,
+    79
+   ],
+   "T": 86,
+   "face": "cap(42,79) >= 86",
+   "publishedBaseline": 86,
+   "delta": 0,
+   "diagonalFace": "cap(79,79) >= 86 (monotone from box)"
+  },
+  {
+   "a": 80,
+   "tightBox": [
+    44,
+    79
+   ],
+   "T": 87,
+   "face": "cap(44,79) >= 87",
+   "publishedBaseline": 86,
+   "delta": 1,
+   "diagonalFace": "cap(80,80) >= 87 (monotone from box)"
+  }
+ ],
+ "note": "baseline = monotone coverage of published box faces (2121z + 2254z kits, b>=70 band); no window-table entries exist for b>69; full complete-baseline audit deferred to the S77/S78/S79 window-table session"
+}

@@ -1,0 +1,46 @@
+T1-T3: lemmas + seams
+ok: S0: valid, apply exact, inc=(2)*m >= 4
+ok: Smid: valid, apply exact, inc=(2)*m >= 4
+ok: seam S0post == Smidpre(b=0) (polynomial equality)
+ok: seam Smidpost(b) == Smidpre(b+1) (polynomial equality)
+ok: seam Smidpost(p-1) == Seed(p) (polynomial equality)
+ok: seam Seed(p) == B_1 == C11pre(c=1) (polynomial equality)
+ok: T1 seed: S0 + Smid(s in [0,p-1]) + 3 seams
+ok: C11: valid, apply exact, inc=(-4)*rho + (-2)*p*rho + (2)*m >= 4
+ok: C12mid: valid, apply exact, inc=(-4)*rho + (-2)*p*rho + (2)*m >= 4
+ok: C12end: valid, apply exact, inc=(-4)*rho + (-2)*p*rho + (2)*m >= 4
+ok: seam C11post == C12midpre(b=1) (polynomial equality)
+ok: seam C12midpost(b) == C12midpre(b+1) (polynomial equality)
+ok: seam C12midpost(p-1) == C12Endpre (polynomial equality)
+ok: seam C12endpost == B_{c+1} == C11pre(c+1) (polynomial equality)
+ok: T2 cycle: C11 + C12mid(b in [1,p-1]) + C12end + 4 seams; c in [1, w-1]
+ok: seam C12endpost(c=w-1, m:=m*) == DZ11pre (polynomial equality)
+ok: DZ11: valid, apply exact, inc=(4)*1 >= 4
+ok: seam Seed(p, m:=m*, w:=1) == DZ11pre(w:=1) (polynomial equality)
+ok: seam DZ11post == DZ q=1 state on the diagonal (polynomial equality)
+ok: T3 final (1,1): DZ11 + 3 seams (cycle entry, w=1 seed entry, terminal state)
+T5: global implications
+ok: G0 (S0 domain): nonnegative on the shifted orthant
+ok: G1 (Smid domain, worst s=p-1): nonnegative on the shifted orthant
+ok: G1m (Smid bound monotone in s): nonnegative on the shifted orthant
+ok: G2 (C11 domain, worst c=w-1): nonnegative on the shifted orthant
+ok: G2m (C11 bound monotone in c): nonnegative on the shifted orthant
+ok: G3 (C12mid domain, worst (c,b)=(w-1,p-1)): nonnegative on the shifted orthant
+ok: G3m (C12mid bound monotone in c): nonnegative on the shifted orthant
+ok: G3n (C12mid bound monotone in b): nonnegative on the shifted orthant
+ok: G4 (C12end domain, worst c=w-1): nonnegative on the shifted orthant
+ok: G4m (C12end bound monotone in c): nonnegative on the shifted orthant
+ok: T5 global implications: diagonal m* implies every per-step domain over every loop range (10 nonneg checks; margins G2=p+1, G3=1, G4=1)
+T6: inc identity
+ok: T6 inc: norm(DZ q=1) - norm(W) == m^2 + G3(w-p-2) - G3(-p-2) + (w-1)^2 - G3(w+1)
+ok: T6 inc: diagonal inc >= 4 on w>=1, p>=1 (corner oracle)
+T7: concrete replay
+ok: T7 replay wide grid (w in [1,17], p in [1,13]): 221 points, 0 bad
+ok: T7 large replay: 15 points (m up to 1042), 0 bad
+T8: census biconditional
+ok: T8 census biconditional: 366 DZ q=1 members (m<=110), visible=23, failures=0
+T9: q=0 disclosure
+note: T9 q=0 disclosure: grid replay w in [1,30], p in [1,20] matches the published q=0 state on 600 points, 0 bad -- COMPUTED evidence only, the q=0 slice is NOT proved here
+
+DZ1PROOF_OK checks=36
+wrote /home/user/kwork/parabola-ddim-moment-curve-s0-l3-dz1-universal-1230z-20261214/scripts/../output/dz1proof-log.json

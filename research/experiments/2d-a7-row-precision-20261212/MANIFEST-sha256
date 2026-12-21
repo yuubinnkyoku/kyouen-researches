@@ -1,0 +1,29 @@
+# sha256 manifest - 2d-a7-row-precision-20261212
+# all paths relative to this kit directory
+# kit: 2D a=7 row precision - cap(7,8)=14 exact, cap(7,9)>=16 (naive law b+6 upper break at b=9),
+#       cap(7,10)>=16, cap(7,11)>=17, cap(7,12)>=18 (greedy lower bounds updated, K2163 interval [16,20]->[18,20])
+# engines byte-exact vs published kits: colprof5 894cb0ff..., ablib 04d82a10..., twod_capacity3 86fc5e20...
+724f4a0eb0d17e6c7f24c938b202c33f7beadb3c9923d0e3208317ae27b8676d  README.md
+04d82a1072a802d0083cb362cf4c31209836dd88b5a647e4df0a0a06dfc5e866  scripts/ablib.js
+894cb0ff8aa976d9508863c408fe9b2d9d17fbe5b115c0486387f17bbb8e5a0f  scripts/colprof5.js
+86fc5e2017dbfb1d0444bd9a8016dbd3bf00c155486217cd2b8e859696a13d16  scripts/twod_capacity3.js
+29b8e390cb07d7c4e662458fef2c81d62eae870235a9cfd46fd7b1a6de19f85b  scripts/det_verify.py
+435e152444756136e934f207fea61e628d34b10d0fadfd4a2dcf3135857c0396  scripts/verify_a7witness.js
+aa635ba220367fcbfd6bcc1343501ac69929f3e262f1e76356310db5c6fc8b98  scripts/saturation_check.py
+fa8857a299e35fff20bd32f92f68294ecbf5f1bc6133afbc071ff2fcb0031250  data/a7row_greedy_published.txt
+be7686d467e0e4635e9a74ec8eedfb34594196df45b47a712391e36a26361ca6  output/cal_cp5_7x7_14.json
+ccd8e283d4da93fc72ea412a44ea8cac73ea3b52eebd1cd0d55bb0d295a1cff9  output/cal_cp5_7x7_15.json
+f69ce2dc49bc48b9de6b594f036a49d486b3af50ce58ec6f3960ac78cea10b17  output/cp5_7x8_15.json
+11a2f4e8ccbfd6ed1edf8864b4571e326e162bba62ef57cef728b76356ac3105  output/cp5_7x9_15.json
+168c5de9668514ab84fe14e415223a0dc51603ba59b41f409c27c32a9641bbc9  output/cp5_7x9_16.json
+5ac909799149bf65f5a17e530d0315a98e2e3ebaa6fafdc3e19b091e2f67db98  output/cp5_7x10_16.json
+e7a2a353fdd8f13453eb5c473520507abb190748f7b16240577fbe9008f2bb07  output/cp5_7x11_17.json
+ef2c63da8e8154963146cb6c4b418ba167c6fc21f886b9f7e674826ce7940238  output/cp5_7x12_18.json
+2068c00c9195583c327f8a45221786a7469da5cc1b67665de810ce5246f715cc  output/cp5_4x5_9.json
+0be4d12ef3e1976ec10973c6ab769f409ba2fbc89d888ee8363808b83c0bef46  output/cp5_6x7_13.json
+1d394ce69e1e3fefefcbce55617d5339c3b583c9829295199f5b6dbffe82f4a3  output/saturation_output.txt
+009c9f88f3ad7005cd5b62fdafafd2963034302d4e481883cdb682a579950e83  output/det_verify_kit2_output.txt
+00a01b04a5d3d655ecac1ae0ed857e835881e4bc2a610aae5e8f73474b8f74eb  output/a7witness_reverify.txt
+07531b76138972844d90d802002748c5e9aa08d8f419b8bcf84fdedaf1a96857  output/chainA.log
+57c3d613e1ca3e5d4aad48639b6f4e146562170d1a1004e79652efc93f2b954f  output/chainB.log
+60a9bc765d29a63a9c0a5ea14dec773b0bfc69f122c23a03dc66f8374d3326c6  output/chainC_stage1_7x9T16.log

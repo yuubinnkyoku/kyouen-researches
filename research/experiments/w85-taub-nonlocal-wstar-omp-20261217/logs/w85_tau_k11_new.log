@@ -1,0 +1,32 @@
+{"k": 11, "W": 0, "sat": true, "clauses": 0, "conflicts": 0, "seconds": 0.0}
+{"k": 11, "W": 1, "sat": true, "clauses": 0, "conflicts": 0, "seconds": 0.0}
+{"k": 11, "W": 2, "sat": true, "clauses": 0, "conflicts": 0, "seconds": 0.0}
+{"k": 11, "W": 4, "sat": true, "clauses": 19, "conflicts": 0, "seconds": 0.0}
+{"k": 11, "W": 8, "sat": true, "clauses": 161, "conflicts": 0, "seconds": 0.0}
+{"k": 11, "W": 16, "sat": true, "clauses": 908, "conflicts": 0, "seconds": 0.0}
+{"k": 11, "W": 32, "sat": true, "clauses": 7130, "conflicts": 0, "seconds": 0.08}
+{"k": 11, "W": 64, "sat": true, "clauses": 15342, "conflicts": 0, "seconds": 0.1}
+{"k": 11, "W": 128, "sat": true, "clauses": 16942, "conflicts": 0, "seconds": 0.02}
+{"k": 11, "W": 256, "sat": true, "clauses": 18440, "conflicts": 0, "seconds": 0.1}
+{"k": 11, "W": 512, "sat": true, "clauses": 21462, "conflicts": 0, "seconds": 0.2}
+{"k": 11, "W": 1024, "sat": true, "clauses": 36035, "conflicts": 22133, "seconds": 10.19}
+{"k": 11, "W": 1103, "sat": false, "clauses": 39565, "conflicts": 513570, "seconds": 373.72}
+{"k": 11, "W": 1063, "sat": true, "clauses": 37771, "conflicts": 36163, "seconds": 16.8}
+{"k": 11, "W": 1083, "sat": false, "clauses": 38955, "conflicts": 1018041, "seconds": 476.28}
+{"k": 11, "W": 1073, "sat": true, "clauses": 38177, "conflicts": 27583, "seconds": 12.62}
+{"k": 11, "W": 1078, "sat": true, "clauses": 38378, "conflicts": 50519, "seconds": 15.39}
+{"k": 11, "W": 1080, "sat": true, "clauses": 38712, "conflicts": 39736, "seconds": 8.42}
+{"k": 11, "W": 1081, "sat": false, "clauses": 38929, "conflicts": 981951, "seconds": 532.9}
+{"k": 11, "W": 1080, "sat": true, "clauses": 38712, "conflicts": 39736, "seconds": 26.97}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_tau.py", line 207, in <module>
+    main()
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_tau.py", line 195, in main
+    wp.write_text(json.dumps(lo_rec, indent=2) + "\n")
+  File "/usr/lib/python3.12/pathlib.py", line 1049, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 38] Function not implemented: '/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/witness/w85_lp_k11_W1080.json'

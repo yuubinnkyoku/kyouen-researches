@@ -1,0 +1,55 @@
+staging-pins: w33-maxcap-homology-manifold second-host re-exec input integrity (0545z, 2026-12-10)
+======================================================================================
+
+All files fetched zero-transcription from repo main (GitHub API get_file_contents
+-> sandbox write -> hash gate). Gate applied to every file:
+
+(1) git blob SHA-1 gate: locally computed sha1("blob <len>\0" + bytes) vs the
+    blob SHA reported by the GitHub API for the repo file.
+(2) byte gate for the four kit files and the published artifact: sha256(bytes)
+    vs the target kit's published bytes (fetched independently).
+
+Results: 15/15 blob SHA-1 MATCH; kit files and artifact byte-exact vs published.
+
+target kit (research/experiments/w33-maxcap-homology-manifold-20261210)
+README.md        blob 8fa92f58e13395a8e87df8f13eb6d293586bf80a  sha256 71ed0b2614427f8718b34594b8e8eacff7a55880b7594e46354bc31477727f99
+links.py         blob ee30f3b66a87e23221442e25513f309daa451d56  sha256 06681c736e4cf5ef02bb53bc38505d7c55e9c80672d8070e62f5019a0997426c
+run.py           blob 6f8a5b4482a1d6c5281c5711fce63dd1effaad45  sha256 06aee8149dceb501a4d37e72564e1e53e54aaaa673c65f19abff4a804aa281b4
+test_links.py    blob 655aae7bd4cbb0d91d629c1afa97448a3dd4a703  sha256 5facc61cd032bfce860f7100569c083bc305f9de2e8be7ef3010729b158405e0
+output/links.json (published artifact, comparison reference)
+                 blob 371a9baf0af20475aa497d8df158e068533c59d0  sha256 8ba562fa13ed212ab15663cd40a472b69de4f123d599a9ffb6a1830a9c025f11
+
+dependency chain staged as library inputs (sibling-kit layout, as links.py's
+EXP = dirname(HERE) requires)
+cap-complex-cup-products-20261210/cohomology.py
+                 blob b48ffb3669180603452544a12c1f6bc96b63c793  sha256 18afbda97f9498be3f0042c1e8922a0e1e6bcbb1efa7b648122183bb8bc73587
+cap-complex-morse-compression-20261210/compression.py
+                 blob 2277ed11eb6cbc8105b541645c6445fedc82dd09  sha256 215c9358ce7fc737217a2ed72b170a5850343cea0cac86225bfd8a423cc9a901
+cap-complex-morse-compression-20261210/output/morse-complex.json
+                 blob 0153f15e07daf6e467a770082e8b1ba5af1c230b  sha256 d2dc4909fd45c93e83d8fd4183ba160629323c34ee704fcdb71cfadfa62058ac
+                 (round 66 artifact; required by test_links.TestBoardBetti)
+cap-complex-morse-20261210/morse.py
+                 blob 38b33a43be7ef84363ee237d23fdecd233a5f1e1  sha256 16d3360b75f7b0374bff1ec8b9a238f700c6944d287c436d64cd3bca93057d7d
+cap-complex-homology-20261209/capcomplex.py
+                 blob f2f95ce810c864ea704542c982a53eb0d5722a38  sha256 b8884581a53349a9f7814c375745e978bcc60cb83ad7c6d15128280603278e45
+cap-layer-extension-20261209/extension.py
+                 blob 03693f4a1c5b54910ccafc46f39c9ae436237c2e  sha256 68b3e5ebcf88114622c4d7a92e0e13d6a33ca697841abeb02d491c3d5b8472de
+cap-exchange-rigidity-20261209/exchange.py
+                 blob 6bdf149b6f0de66ef60615c4f392b333a043c434  sha256 7ec16101daceafaaf6740d102d21a5d7d8d982bfdf5286157892563b9e436922
+h34-saturation-20261208/gfext.py
+                 blob 91d2df0e8d56c42907697b010b064a2a5dffe85b  sha256 baec43f84360654af424462bf6f2cf358a85138566e8b6a7d73bea58d2f5294d
+h34-saturation-20261208/herm.py
+                 blob 5b1e844df5ee40627a86ffe9eb35febfbce7de01  sha256 284a3bcde324b74dc7e96b09851ef45174acea5a4c4b9652d0f738ecf40fff16
+h34-saturation-20261208/sat.py
+                 blob b3ee1cfe72d3a6dfe5fe9a89e3365857bc173fc5  sha256 3776cf8c33fe2062149029a8718a1864704853aef0fb75f3af84df95451fd581
+
+Notes
+- The dependency chain terminates at h34-saturation-20261208 (gfext/herm/sat are
+  self-contained; no further _load hops).
+- Only the library modules needed by links.py/test_links.py are staged; the
+  upstream rounds are NOT re-executed by this kit (their own kits and re-exec
+  kits cover them).
+- The w33 kit itself has no MANIFEST-sha256.txt; the published artifact pin
+  (8ba562fa..., stated in the target README) serves as the output reference.
+- Environment: Python 3.12.14, node v22.23.5, fresh sandbox host (no repo
+  checkout; GitHub API only).

@@ -1,0 +1,11 @@
+# gather build record (owner-side, 0900z session lineage, 2026-12-13)
+# v1 (background run, killed by the inter-session container reset): its own
+#   final line read "gathered 751 files -> input/lane-output-gather-20423.txt
+#   (131294 bytes)" but the parse-exact walk found a 1-line body loss inside a
+#   replay .out region (mount read glitch; desync at byte 92179). DISCARDED.
+# v2 (foreground re-gather, ~10:05Z): gathered 751 files -> 131313 bytes;
+#   parse-exact walk: 751/751 files, end pos 131313 == file size, zero bad.
+#   sha256 ab9c1d9dc49d841b05de0e8a78e3882a028a203fcc3c1f536b8a9849e6f00bd5.
+# Lesson recorded: gather completeness must be machine-verified (parse-exact
+#   walk), never trusted from the driver's own "gathered N files" line.
+gathered 751 files -> input/lane-output-gather-20423.txt (131313 bytes)

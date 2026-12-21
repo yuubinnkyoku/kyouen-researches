@@ -1,0 +1,53 @@
+gen 1 == f2: OK  m=74
+gen 2 == f3: OK  m=2774
+        m_2/m_1 = 37.486486486
+gen 3 == f4: OK  m=105302
+        m_3/m_2 = 37.960346071
+gen 4 == f7: OK  m=3998666
+        m_4/m_3 = 37.973314847
+gen 5 == f9: OK  m=151843970
+        m_5/m_4 = 37.973656715
+gen 6: NEW (beyond census)  tuple=(2767633595, 4023563079, 4971752607, 5766072157)  m=5766072158
+        sig27=(1, 9, 9, 1)  in-census-classes=True  is(19,0,0,19)=False
+        m_6/m_5 = 37.973665718
+gen 7: NEW (beyond census)  tuple=(105097193639, 152789440335, 188795672739, 218958897997)  m=218958897998
+        sig27=(10, 9, 0, 10)  in-census-classes=True  is(19,0,0,19)=False
+        m_7/m_6 = 37.973665955
+gen 8: NEW (beyond census)  tuple=(3990925724687, 5801975169651, 7169263811475, 8314672051729)  m=8314672051730
+        sig27=(10, 0, 9, 10)  in-census-classes=True  is(19,0,0,19)=False
+        m_8/m_7 = 37.973665961
+
+MOD-27 SQUARED-SIGNATURE CYCLE (k mod 9):
+  k=1: (10, 9, 0, 10)
+  k=2: (10, 0, 9, 10)
+  k=3: (1, 9, 9, 1)
+  k=4: (10, 9, 0, 10)
+  k=5: (10, 0, 9, 10)
+  k=6: (1, 9, 9, 1)
+  k=7: (10, 9, 0, 10)
+  k=8: (10, 0, 9, 10)
+  k=9: (1, 9, 9, 1)
+  period 9 verified for k=1..18 (exact)
+  distinct classes in one period: 3 -> [(10, 9, 0, 10), (10, 0, 9, 10), (1, 9, 9, 1)]
+  classes beyond the census 3: []
+  (19,0,0,19) never occurs in the 9/1 family (all 9 residues checked)
+  gen 6 sig27 = (1, 9, 9, 1)  in-census-classes=True
+  gen 7 sig27 = (10, 9, 0, 10)  in-census-classes=True
+  gen 8 sig27 = (10, 0, 9, 10)  in-census-classes=True
+
+47/6 orbit mod 27: preperiod=0 period=18 distinct sigs=[(10, 9, 0, 10), (10, 0, 9, 10), (1, 9, 9, 1)] (19,0,0,19)-occurs=False
+53/12 orbit mod 27: preperiod=0 period=3 distinct sigs=[(1, 9, 9, 1)] (19,0,0,19)-occurs=False
+
+f8 same-orbit member-2 lower bound: D=573403507703437533025
+  u_min = ceil(sqrt(D+1)) = 23945845312
+  m2 >= 3B*M' = 839366436184561153  (~8.394e17)
+  9/1 gen-6 m6 = 5766072158 < f8 same-orbit bound: True
+
+GEN 6 EXACT: M=1499219281 L=474094764
+  tuple = 2767633595, 4023563079, 4971752607, 5766072157
+  m6 = 5766072158  (~5.7661e9)
+  C8 jump term: +2[m-5766072158]_+
+GEN 7 EXACT: m7 = 218958897998  (~2.1896e11)
+GEN 8 EXACT: m8 = 8314672051730  (~0.8315e13)
+
+ALL GEN CHECKS PASS

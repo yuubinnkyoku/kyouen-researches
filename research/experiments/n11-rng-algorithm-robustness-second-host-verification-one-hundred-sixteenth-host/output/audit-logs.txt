@@ -1,0 +1,94 @@
+=== n11 116th host audit log, kit 6 (audit-only) ===
+Date: 2026-12-04. Host: 116th long-term-lane execution, sixth kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 40 input git blob sha1s the 115th kit-6 verified are exact at
+current HEAD (37 unique blobs: fetch-back 29 + kit-chain 8 + the
+115th kit-6 script/output/audit-log 3), plus the 115th kit-6
+script, output and audit-log blobs. The 115th script/output md5
+self-claims (script 2e52eed4..., output 85f52e98...) and the
+62-line output claim all match this host's recomputation. The
+115th's own [0] line (114th e1370215/509e9590, 113th
+06f04229/a2c023c7, 111th chain 3bfc519a/8aadadbd, 112th output
+ea02dc33) re-verified on this host.
+
+--- Section B: unchanged re-execution ---
+The 115th kit-6 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 85f52e9830a392806cbb39b3e49e65f5). The recursive
+cascade thereby re-executed the 114th kit-6 script 4 more times,
+the 113th 8 more, and the 112th kit-1 16 more, all
+byte-identical. The 115th kit 6 is now a two-host-verified
+publication.
+
+--- Section C: fourteenth structural variant ---
+Regex-driven quoted-field CSV splitting; decimal.Decimal prec 60
+for the deterministic core (closures, ledger, OLS refits,
+envelopes); fsum-centered float OLS for the Monte-Carlo streams;
+bisect-insort medians; Decimal-weight quantiles for the stream
+percentiles. Comparison discipline: the SAME tolerance convention
+the chain published (string equality on print-convention values,
+0.005M on the dispersion range/spread/margin, robust inequality
+>= 400x on the ten-stream display ratio, disclosed in the check
+label); no tolerance was adjusted after seeing a comparison.
+Re-derived and matched against the 115th's published text: the
+seed/method sweep (5/5 reproduced OK), the RNG-algorithm lines
+(LCG64, SplitMix64, LCG64@5000 all reproduced OK), the re-derived
+114th layers (xorshift64, SplitMix64@5000, seed-110 first/last
+1000), the [11](a)-(c) layers (xoroshiro128**, xorshift64@5000,
+odd/even-index 1000) and the xoshiro256++ layer, all reproduced
+OK under the variant OLS/quantile route. Decision stability
+(r608/r611/r617 robust 30M STABLE, r616/r644 borderline RETAINED,
+13758 battery max 12.83M, 16513 total 323.1M in [321.9M, 324.1M]
+vs pre-registered [264M, 414M]), pool-LOO sensitivity (worst
+single-row move 6.68M = 2.068%) and the legal-conditioned model
+(both conventions keep the scoring conclusion) re-derived.
+
+--- Section D: new robustness layers ---
+(a) PCG32 as a SIXTH non-MT generator: full stream re-derived,
+    TS-in-CI True, battery q95 12.887M, total CI [321.9M, 324.1M].
+(b) decimal-core envelopes: LOO 0.0191147529, leave-two-out
+    0.0197344434 - 36 + 630 Decimal refits, Decimal.ln() ingress,
+    string-equal to the 115th's exact-rational prints.
+(c) eleven-stream cross-generator battery-q95 dispersion (the
+    115th's ten + PCG32): range [12.887M, 12.893M], spread
+    0.0055M; every stream >= 2.107M below the 15M cap -> generator
+    choice moves the battery statistic 380x less than the decision
+    margin. The ten-stream display ratio (published 447x, this
+    host 446x) is checked as a robust inequality (>= 400x) with
+    range/spread/margin at the chain's 0.005M tolerance;
+    disclosed in the check label and the output.
+(d) boundary-distance audit: min print-boundary distance 4.82e-07
+    over the 17 deterministic anchors, 3.95e-04 over the 606
+    ledger cells (both > 1e-7, string-equal to the 115th's
+    prints).
+
+--- Section E: negative controls ---
+A/B/C/D re-fired on this host's variant verifiers; E (tampered
+pool-LOO bound), F (tampered RNG-sweep q05), G (tampered
+xorshift64 layer q05), H (tampered [11](c) dispersion endpoint),
+I (tampered clean-pair count), J (tampered [11](b) exact envelope,
+new) and K (tampered xoshiro256++ battery q95, new) all fire in
+the 115th's published text, proving this kit's reverifier reads
+the published bytes. No-op replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism; ~39 s per run on this host).
+Script: rng-algorithm-robustness-second-host-verification-one-hundred-sixteenth-host.py
+  md5 81cf88b8201d11100027f4565a5eb5be
+Output: second-host-verification.txt (65 lines)
+  md5 8dde541de7ce1dd7b5fa4cd0070bca41
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The robustness results
+verified here qualify the published planning predictions only; they are
+not evidence about any verdict, and no measurement has been made on
+this host.

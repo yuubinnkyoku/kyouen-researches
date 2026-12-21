@@ -1,0 +1,168 @@
+{
+ "H_info": {
+  "q": 7,
+  "board_points": 400,
+  "board_lines": 400,
+  "degrees_board": [
+   56
+  ],
+  "perp_p0": 57,
+  "H_vertices": 343,
+  "H_edges": 8232,
+  "H_degrees": [
+   48
+  ],
+  "H_cliques": 392,
+  "H_clique_sizes": [
+   7
+  ],
+  "line_sizes_in_H": [
+   0,
+   7
+  ],
+  "seconds_build": 8.05
+ },
+ "chart_and_cayley": {
+  "chart_bijection": 343,
+  "adjacency_formula_pairs": 58653,
+  "adjacency_formula_mismatches": 0,
+  "S_size": 48,
+  "S_inverse_closed": true,
+  "cayley_mismatches": 0,
+  "identity": [
+   [
+    0,
+    [
+     0,
+     0
+    ]
+   ]
+  ],
+  "translations_tested": 343,
+  "translations_not_automorphisms": 0,
+  "translation_orbit_of_v0": 343,
+  "sl2_size": 336
+ },
+ "sl2_order": 336,
+ "translation_orbit_of_v0": [
+  0,
+  1,
+  2
+ ],
+ "translation_orbit_size": 343,
+ "N_v0_size": 49,
+ "N_v0_is_slice0": true,
+ "clique_covers": {
+  "count": 56,
+  "all_partitions": false,
+  "lines_per_cover": [
+   7
+  ]
+ },
+ "orbits_G1": [
+  {
+   "size": 144,
+   "t_orbit": [
+    1,
+    2,
+    4
+   ],
+   "u_zero": false
+  },
+  {
+   "size": 144,
+   "t_orbit": [
+    3,
+    5,
+    6
+   ],
+   "u_zero": false
+  },
+  {
+   "size": 3,
+   "t_orbit": [
+    1,
+    2,
+    4
+   ],
+   "u_zero": true
+  },
+  {
+   "size": 3,
+   "t_orbit": [
+    3,
+    5,
+    6
+   ],
+   "u_zero": true
+  }
+ ],
+ "largest_orbit_G1": 144,
+ "small_part_G1": 150,
+ "lp": {
+  "H343": {
+   "n": 343,
+   "edges": 8232,
+   "cliques": 392,
+   "lp_edges_only": {
+    "lp": 171.5,
+    "rows": 8232,
+    "status": 0
+   },
+   "lp_edges_cliques": {
+    "lp": 48.99999999999973,
+    "rows": 8624,
+    "status": 0
+   }
+  },
+  "G1": {
+   "n": 294,
+   "edges": 6048,
+   "cliques": 384,
+   "lp_edges_only": {
+    "lp": 147.0,
+    "rows": 6048,
+    "status": 0
+   },
+   "lp_edges_cliques": {
+    "lp": 47.99999999999987,
+    "rows": 6432,
+    "status": 0
+   }
+  },
+  "G2": {
+   "n": 245,
+   "edges": 4200,
+   "cliques": 376,
+   "lp_edges_only": {
+    "lp": 122.5,
+    "rows": 4200,
+    "status": 0
+   },
+   "lp_edges_cliques": {
+    "lp": 39.99999999999998,
+    "rows": 4576,
+    "status": 0
+   }
+  }
+ },
+ "greedy": {
+  "G1": {
+   "size": 28,
+   "check": {
+    "size": 28,
+    "violations": [],
+    "n_violations": 0
+   }
+  },
+  "G2": {
+   "size": 27,
+   "check": {
+    "size": 27,
+    "violations": [],
+    "n_violations": 0
+   }
+  }
+ },
+ "seconds": 47.91
+}

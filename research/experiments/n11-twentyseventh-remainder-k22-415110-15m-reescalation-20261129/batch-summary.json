@@ -1,0 +1,53 @@
+{
+ "batch_summary_schema": "n11-27th-selection-k22-415110-15m-reescalation-summary-v1",
+ "calibration": "the C++ gate binary was REBUILT in this Part's environment from the pinned gate sources at commit 154f3b7a (root 9193f5b6, residual micro 5976935d, quarantine 2e36d694) with zig 0.13.0 tarball d45312e6 via 'zig c++ -std=c++20 -O2' (host binary sha b2ff3fdf on this host, host-dependent bookkeeping); that binary was calibrated against the published k18 kit raw byte-exactly BEFORE the k22 scratch (replay row 88,15000000,2,2794769 matching raws-at15m-k18-p1/p2.raw 04975a19 byte-identically on this host including wall_s 5; wall_s bookkeeping not pinned) and then produced the k22 scratch pairs and the k22 formal fresh pairs of this Part; third_impl.js sha 08ea958f is the published canonical third implementation, calibration lineage of the k07 thirdimpl kit stands",
+ "claim_status": "escalation bookkeeping only; no verdict claimed or consumed; 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (12264 and all co-owners included) remain UNKNOWN",
+ "declaration_commit": "fc8d7448 (canonical copy at research/log/2026-11-29-n11-k22-415110-15m-reescalation-declaration.md; the in-kit DECLARATION.md is byte-identical to that canonical copy)",
+ "amendment": [
+  "the k09/k10 template's jsreplay replica runner (sha 84585617) is sha-pinned in every chain kit MANIFEST and never republished as a tracked file in main; it was NOT reconstructible in this execution environment",
+  "the node-exact 2-pass determinism role is carried by the C++ scrutiny gate pair; the independent second implementation is the published third_impl.js (sha 08ea958f, republished in scripts/) with result-level corroboration (node counts differ from the df-pn gate by design)",
+  "disclosed in the declaration BEFORE the fresh post-publication runs, inherited unchanged from the k11/k12/k13/k14/k15/k16/k17/k18/k19/k20/k21 reescalation declarations; supersede if a later lane republishes the jsreplay runner"
+ ],
+ "disclosures": [
+  "fresh selection row: there is NO earlier stage-1 2M record for k22; the fresh pairs of this Part are the first published record for this row",
+  "pre-declaration C++ scratch pair disclosed in the declaration and republished here (raws/scratch-k22-at15m-disclosed-p1.raw sha 2fc73076db3de4d7972992ae4435114b0c45fd0e99bef3f95c8315779d1262a7 and -p2.raw byte-identical, scratch wall_s 5/5); the fresh formal gate pair (gate_runner.sh) is byte-identical to the scratch pair INCLUDING the wall_s bookkeeping field (fresh pair wall_s 5/5, raw sha 2fc73076db3de4d7972992ae4435114b0c45fd0e99bef3f95c8315779d1262a7) - NO wall_s straddling in this Part, disclosed; ZERO deviation on (legal, budget, result, nodes) and on wall_s across all 4 cold passes",
+  "pre-declaration third_impl scratch passes disclosed and republished (raws/scratch-k22-third-disclosed-p1.txt, -p2.txt; wall_s 9.96/10.16, all node-level fields identical); the fresh pair (raws/ti-k22-fresh-p1.txt, -p2.txt) reproduces all node-level fields exactly (result 2, nodes 3249001, expansions 1852014, ttOverwrites 76502, quads 95670), wall_s 10.15/10.41 differs only in that bookkeeping field",
+  "C++ scrutiny gate: 4 cold passes total on this host (scratch p1/p2, formal fresh gate pair p1/p2 via gate_runner.sh), all node-identical AND byte-identical (all four raws sha 2fc73076db3de4d7972992ae4435114b0c45fd0e99bef3f95c8315779d1262a7, wall_s 5 in every pass); GATE-PASS 76,15000000,2,2829839 on the formal fresh pair (gate_runner.sh, FAIL-closed, status log raws/gate-status-fresh.log)",
+  "gate binary sha256 b2ff3fdf is host-dependent bookkeeping; the gate sources are pinned by sha at commit 154f3b7a (root 9193f5b6, residual micro 5976935d, quarantine 2e36d694) and built with zig 0.13.0 tarball d45312e6 via 'zig c++ -std=c++20 -O2'",
+  "the head basis of this Part is the k21 SCEN candidate head of record 30db3ff3 (6929/234/6695) as measured by the published k21 adoption premeasure 751f6449; the k21 adoption Part (declaration, kit, completion log) belongs to the k21 premeasure owner per the single-owner rule and was NOT yet published at this Part's declaration HEAD pin d40f4d14; concurrently-owned lanes may move the head in parallel - path-independent of this Part",
+  "the published k21 reescalation kit gate_runner.sh comment block retains the k20-era key wording (1152921513196782625:0) in its first line; the k22 runner published here is machine-adapted from that runner with the k22 evidence in the comment block and the correct k22 key (1152921573326324769:0) in the first line - disclosed as a comment-only difference, the computation region is byte-identical (k21 precedent of comment-block adaptation)",
+  "k22 is the FOURTEENTH consecutive worklist-head row of the k01-k22 chain to resolve LOSS(2) (k09 first, k10 second, k11 third, k12 fourth, k13 fifth, k14 sixth, k15 seventh, k16 eighth, k17 ninth, k18 tenth, k19 eleventh, k20 twelfth, k21 thirteenth, k22 fourteenth); WIN-stop did NOT fire (WIN-specific); the row is recorded as an experiment fact about one s5 position, NOT a class verdict, NOT a win-hit, NOT a coverage event; LOSS rows do not drive owner-class exclusion in the update8/refresh machinery",
+  "k22 resolved at nodes 2829839 = 18.9% of the 15M budget (chain so far: k01 36.4% @50M-budget lane, k02 53.6%, k03 17.3%, k04 99.0%, k05 73.1%, k06 16.9%, k07 31.3%, k08 14.9%, k09 15.8% first LOSS, k10 25.2% second LOSS, k11 21.9% third LOSS, k12 15.8% fourth LOSS, k13 23.8% fifth LOSS, k14 29.6% sixth LOSS, k15 13.6% seventh LOSS, k16 25.4% eighth LOSS, k17 20.4% ninth LOSS, k18 18.6% tenth LOSS, k19 17.0% eleventh LOSS, k20 26.8% twelfth LOSS, k21 24.1% thirteenth LOSS, k22 18.9% fourteenth LOSS); recorded as an experiment fact, not a prediction about any later row",
+  "adoption-side premeasure for the LATER adoption Part is NOT yet published: the k22 LOSS row's canonical adoption effects (census unknown/loss-known deltas, serving class 12264 unknown_now 20 -> 19 expectation, ladder membership, the MEASURED owner union of s5 415110 to be recomputed at the frozen graph per the k11 reaudit ERRATUM precedent) MUST be pre-measured fresh at the then-current head before any adoption declaration; the k21 adoption Part must be published first by its owner"
+ ],
+ "head_basis": {
+  "loss": 6695,
+  "rows": 6929,
+  "sha256": "30db3ff3",
+  "win": 234,
+  "note": "k21 SCEN candidate head of record per the published k21 adoption premeasure 751f6449 (the k21 adoption kit itself belongs to the k21 premeasure owner and was not yet published at declaration time)"
+ },
+ "keys": {
+  "k22": {
+   "at15m": {
+    "cpp_gate": "LOSS(2) nodes 2829839 wall_s 5/5 on the formal fresh pair, raws 2fc73076db3de4d7972992ae4435114b0c45fd0e99bef3f95c8315779d1262a7 byte-identical across the formal fresh pair AND across the disclosed scratch pair (all 4 cold passes byte-identical including wall_s); GATE-PASS 76,15000000,2,2829839",
+    "third_impl": "LOSS(2) nodes 3249001, expansions 1852014, ttOverwrites 76502, quads 95670, pair identical on all node-level fields, wall_s 10.15/10.41, legalDerived 76 == legalIn, reason clean",
+    "nodes": 2829839,
+    "pair": "node-identical",
+    "result": 2,
+    "wall_s_pair": [
+     "5",
+     "5"
+    ]
+   },
+   "key": "1152921573326324769:0",
+   "legal": 76,
+   "result_class": "LOSS - FOURTEENTH consecutive worklist-head LOSS of the k01-k22 chain; WIN-stop not fired",
+   "s5_index": 415110,
+   "serving_class": 12264,
+   "selection": "27th fresh closure-ladder-top selection (k21 adoption premeasure 751f6449: worklist 64226 -> 64225, new head s5 415110 legal 76, serving class 12264 ladder rank 1 unknown_now 20, second row s5 415111 key 1152939096792892449:0 legal 87, third row s5 415112 key 1153062242095203361:0 legal 88)",
+   "stage1_2m": "none (fresh selection row; this Part is the first published record)"
+  }
+ },
+ "runner": "C++ scrutiny gate binary (pinned sources at commit 154f3b7a, zig 0.13.0 d45312e6, zig c++ -std=c++20 -O2, host binary b2ff3fdf rebuilt and k18-calibrated in this Part's environment), fresh cold process per pass, --n=11 --memo=22 --only=5 --exact-order=count, budget 15000000; second implementation third_impl.js sha 08ea958f (published canonical, republished in scripts/)"
+}

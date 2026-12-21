@@ -1,0 +1,143 @@
+{
+ "results": [
+  {
+   "m": 7125677,
+   "k": 35,
+   "w": 101785,
+   "rungs_gaussian": 41,
+   "all_on_circle": true,
+   "rungs_direct_scan": 41,
+   "rungs_identical": true,
+   "n_beyond": 1,
+   "threat_cfg": [
+    [
+     7124952,
+     101645
+    ],
+    [
+     7124952,
+     -101645
+    ],
+    [
+     7125040,
+     95277
+    ],
+    [
+     7125040,
+     -95277
+    ],
+    [
+     7124948,
+     -101925
+    ]
+   ],
+   "threat_span": 203570,
+   "threat_span_rot": 203574,
+   "span_eq_2w": true,
+   "span_rot_eq_2w_plus_4": true,
+   "n_points": 162,
+   "exists_span_below_2w": false,
+   "subsets_scanned_W": 4612,
+   "exists_spanrot_below_2w_plus_4": false,
+   "subsets_scanned_D": 1338,
+   "W_eq_2w": true,
+   "D_eq_2w_plus_4": true,
+   "gap": 4,
+   "W_mod_4": 2,
+   "COUNTEREXAMPLE": true
+  },
+  {
+   "m": 114432865,
+   "k": 19,
+   "w": 3010349,
+   "rungs_gaussian": 41,
+   "all_on_circle": true,
+   "rungs_direct_scan": 41,
+   "rungs_identical": true,
+   "n_beyond": 1,
+   "threat_cfg": [
+    [
+     114393264,
+     3010273
+    ],
+    [
+     114393264,
+     -3010273
+    ],
+    [
+     114427852,
+     1071111
+    ],
+    [
+     114427852,
+     -1071111
+    ],
+    [
+     114393260,
+     -3010425
+    ]
+   ],
+   "threat_span": 6020698,
+   "threat_span_rot": 6020702,
+   "span_eq_2w": true,
+   "span_rot_eq_2w_plus_4": true,
+   "n_points": 162,
+   "exists_span_below_2w": false,
+   "subsets_scanned_W": 36542,
+   "exists_spanrot_below_2w_plus_4": false,
+   "subsets_scanned_D": 4148,
+   "W_eq_2w": true,
+   "D_eq_2w_plus_4": true,
+   "gap": 4,
+   "W_mod_4": 2,
+   "COUNTEREXAMPLE": true
+  },
+  {
+   "m": 14074311985,
+   "k": 19,
+   "w": 370248451,
+   "rungs_gaussian": 41,
+   "all_on_circle": true,
+   "rungs_direct_scan": "skipped (m > 2e8, infeasible)",
+   "rungs_identical": "n/a (gaussian asserted on-circle + parity)",
+   "n_beyond": 1,
+   "threat_cfg": [
+    [
+     14069441140,
+     370248375
+    ],
+    [
+     14069441140,
+     -370248375
+    ],
+    [
+     14073302712,
+     168548591
+    ],
+    [
+     14073302712,
+     -168548591
+    ],
+    [
+     14069441136,
+     -370248527
+    ]
+   ],
+   "threat_span": 740496902,
+   "threat_span_rot": 740496906,
+   "span_eq_2w": true,
+   "span_rot_eq_2w_plus_4": true,
+   "n_points": 162,
+   "exists_span_below_2w": false,
+   "subsets_scanned_W": 12804,
+   "exists_spanrot_below_2w_plus_4": false,
+   "subsets_scanned_D": 2476,
+   "W_eq_2w": true,
+   "D_eq_2w_plus_4": true,
+   "gap": 4,
+   "W_mod_4": 2,
+   "COUNTEREXAMPLE": true
+  }
+ ],
+ "all_confirmed": true
+}

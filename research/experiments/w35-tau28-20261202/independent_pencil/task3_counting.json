@@ -1,0 +1,109 @@
+{
+ "q3": {
+  "U_size": 9,
+  "W_size": 9,
+  "components": 3,
+  "each_component_K_qq": true,
+  "degrees": [
+   3
+  ],
+  "lower_bound_from_pencils": 11,
+  "q^2+q-1": 11
+ },
+ "q5": {
+  "U_size": 25,
+  "W_size": 25,
+  "components": 5,
+  "each_component_K_qq": true,
+  "degrees": [
+   5
+  ],
+  "lower_bound_from_pencils": 29,
+  "q^2+q-1": 29
+ },
+ "q7": {
+  "U_size": 49,
+  "W_size": 49,
+  "components": 7,
+  "each_component_K_qq": true,
+  "degrees": [
+   7
+  ],
+  "lower_bound_from_pencils": 55,
+  "q^2+q-1": 55
+ },
+ "q3_vertex_covers": {
+  "covers_of_size_<=8": 0,
+  "covers_of_size_9": 8,
+  "expected_2^q": 8
+ },
+ "q3_exhaustive_size10": {
+  "subsets_tested": 125970,
+  "blocking_sets_found": 0,
+  "conclusion": "no blocking set of size <= 10 inside perp(x) u perp(y)"
+ },
+ "q3_mip": {
+  "10": {
+   "status": 2,
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "support_size": null
+  },
+  "11": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "support_size": 11
+  },
+  "tau_W33": 11,
+  "witness11": [
+   4,
+   11,
+   13,
+   18,
+   23,
+   25,
+   27,
+   29,
+   30,
+   31,
+   38
+  ]
+ },
+ "extreme_T_fails_on_one_pencil": {
+  "q3": {
+   "T_empty": {
+    "uncovered": 3,
+    "equals_x_pencil": true,
+    "equals_y_pencil": false
+   },
+   "T_all": {
+    "uncovered": 3,
+    "equals_x_pencil": false,
+    "equals_y_pencil": true
+   }
+  },
+  "q5": {
+   "T_empty": {
+    "uncovered": 5,
+    "equals_x_pencil": true,
+    "equals_y_pencil": false
+   },
+   "T_all": {
+    "uncovered": 5,
+    "equals_x_pencil": false,
+    "equals_y_pencil": true
+   }
+  },
+  "q7": {
+   "T_empty": {
+    "uncovered": 7,
+    "equals_x_pencil": true,
+    "equals_y_pencil": false
+   },
+   "T_all": {
+    "uncovered": 7,
+    "equals_x_pencil": false,
+    "equals_y_pencil": true
+   }
+  }
+ }
+}

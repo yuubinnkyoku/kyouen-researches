@@ -1,0 +1,11 @@
+w62 E2 q=2 NX=8 NH=7 |G0|=48 minGens=4
+pair orbits total=3 (all=28 covered=true)
+E2 triples total (to enumerate) = 196
+E2 triples total=196 expected=196 ok=true
+E2 total orbits=11 sizes not dividing |G0|=0
+class 0:0: pairOrbits=1 tripleOrbits=4 nP values=4 cand=4 OK
+class 0:1: pairOrbits=1 tripleOrbits=4 nP values=4 cand=4 OK
+class 1:1: pairOrbits=1 tripleOrbits=3 nP values=3 cand=3 OK
+total orbits=11 candidate=11 match=true
+sum nP over pair orbits=11 identity ok=true
+RESULT w62 q=2: ALL PASS ms=8

@@ -1,0 +1,27 @@
+progress r=0/85 inst=280 t=0s mem=50MB
+progress r=4/85 inst=1400 t=0s mem=53MB
+progress r=8/85 inst=2520 t=0s mem=54MB
+progress r=12/85 inst=3640 t=0s mem=56MB
+progress r=16/85 inst=4760 t=0s mem=53MB
+progress r=20/85 inst=5880 t=0s mem=53MB
+progress r=24/85 inst=7000 t=0s mem=55MB
+progress r=28/85 inst=8120 t=0s mem=55MB
+progress r=32/85 inst=9240 t=0s mem=57MB
+progress r=36/85 inst=10360 t=0s mem=53MB
+progress r=40/85 inst=11480 t=0s mem=53MB
+progress r=44/85 inst=12600 t=0s mem=53MB
+progress r=48/85 inst=13720 t=0s mem=53MB
+progress r=52/85 inst=14840 t=0s mem=53MB
+progress r=56/85 inst=15960 t=0s mem=53MB
+progress r=60/85 inst=17080 t=0s mem=53MB
+progress r=64/85 inst=18200 t=0s mem=53MB
+progress r=68/85 inst=19320 t=0s mem=53MB
+progress r=72/85 inst=20440 t=0s mem=53MB
+progress r=76/85 inst=21560 t=0s mem=53MB
+progress r=80/85 inst=22680 t=0s mem=53MB
+progress r=84/85 inst=23800 t=0s mem=53MB
+{"q":4,"NP":85,"NL":85,"K":19,"instances":23800,"expected_instances":23800,"perK":[0,6800,10200,6800,0],"with0K":[0,1520,2280,1520,0],"with0tot":5320,"dual_equal":23800,"dual_mismatches":0,"block_sample_checked":266,"block_sample_bad":0,"wall_s":0}
+dedup cal4/keys_k1.bin keys=1520 uniques=304
+dedup cal4/keys_k2.bin keys=2280 uniques=1140
+dedup cal4/keys_k3.bin keys=1520 uniques=304
+globalmerge q=4 distinct_with0_families=1444 mult_k_and_qk=304 mult_qhalf=1140 mult_other=0

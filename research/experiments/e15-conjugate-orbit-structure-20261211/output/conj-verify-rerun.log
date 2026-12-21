@@ -1,0 +1,64 @@
+=== conj_orbit_events.js (v3 BigInt) ===
+eventful cycles: 57 | zero-sample: 40
+  eventful 10/57
+  eventful 20/57
+  eventful 30/57
+  eventful 40/57
+  eventful 50/57
+analyzed eventful=57 zero=40
+conjugacy spot-check (tsts on orbit, lamB==lamA): OK=97 FAIL=0 spotFails=0 | lamEq=97 lamNe=0
+events mapping (eventful): {"lam-j kept":0,"lam-j negated":0,"j kept":0,"j negated":0,"NONE":0,"lam-1-j kept":57} same=57 NONE=0
+T relation mod P: {"T_B=T_A^-1":0,"T_B=T_A":0,"T_B=T_A^T":97,"T_B=(T_A^-1)^T":0,"NONE":0}
+T relation exact-Z (lam<=5000): {"T_B=T_A^-1":0,"T_B=T_A":0,"T_B=T_A^T":39,"T_B=(T_A^-1)^T":0,"NONE":0}
+  EV-SAME neg(949,493)#1 lam=197 map=lam-1-j kept nev=1
+  EV-SAME neg(377,197)#0 lam=2709 map=lam-1-j kept nev=1
+  EV-SAME neg(3809,3137)#1 lam=125062 map=lam-1-j kept nev=1
+  EV-SAME pos(89,17)#0 lam=206 map=lam-1-j kept nev=1
+T-NONE examples: []
+exit=0
+=== conj_T_bigint.js ===
+  20 done
+  40 done
+  60 done
+  80 done
+exact BigInt mod-P T relation over 97 cycles (57 eventful + 40 zero-sample): {"T_B=T_A^T":97,"T_B=T_A":0,"T_B=T_A^-1":0,"NONE":0}
+exit=0
+=== conj_domain_scan.js ===
+pos(4373,3293)#1 lam=228372 domViol=0 redViol=0
+pos(12385,109)#3 lam=1273422 domViol=0 redViol=0
+pos(4181,3137)#4 lam=188754 domViol=0 redViol=0
+pos(8149,949)#0 lam=403154 domViol=0 redViol=0
+pos(9685,73)#6 lam=58102 domViol=0 redViol=0
+pos(2197,1945)#1 lam=808482 domViol=0 redViol=0
+neg(949,493)#1 lam=197 domViol=0 redViol=0
+neg(377,197)#0 lam=2709 domViol=0 redViol=0
+pos(89,17)#0 lam=206 domViol=0 redViol=0
+neg(260,181)#9 lam=110 domViol=0 redViol=0
+exit=0
+=== conj_chain_check.js ===
+pos(9685,73)#6 lam=58102 (B len=58102) chainOK=58102 chainBad=0
+pos(4181,3137)#4 lam=188754 (B len=188754) chainOK=188754 chainBad=0
+neg(949,493)#1 lam=197 (B len=197) chainOK=197 chainBad=0
+exit=0
+=== conj_pair_analyze.js ===
+branches=57 cycles=1933 equal-lam candidate pairs=20976
+verified sigma-conjugate pairs=776 equal-lam-but-NOT-conjugate=20200
+conjugate pairs: same judgment counts=776 DIFFERENT=0
+events reversal test: same=776 diff=0
+matched-set sigma witnesses total=391
+per-class outcome correspondence on sigma-witnessed pairs: agree=562 disagree=0
+  neg(949,493) #2/#6 lam=235 ev=0/0 g=3/3 sameCounts=true evRev=true wit=0
+  neg(949,493) #3/#7 lam=221 ev=0/0 g=2/2 sameCounts=true evRev=true wit=0
+  neg(949,493) #4/#8 lam=195 ev=0/0 g=6/6 sameCounts=true evRev=true wit=1
+  neg(949,493) #5/#9 lam=245 ev=0/0 g=4/4 sameCounts=true evRev=true wit=1
+  neg(5317,2965) #0/#3 lam=75014 ev=0/0 g=8/8 sameCounts=true evRev=true wit=0
+  neg(5317,2965) #5/#6 lam=75166 ev=0/0 g=3/3 sameCounts=true evRev=true wit=0
+  neg(1097,593) #0/#8 lam=6942 ev=0/0 g=9/9 sameCounts=true evRev=true wit=0
+  neg(1097,593) #2/#6 lam=7020 ev=0/0 g=6/6 sameCounts=true evRev=true wit=0
+  neg(1097,593) #3/#4 lam=6944 ev=0/0 g=8/8 sameCounts=true evRev=true wit=0
+  neg(1097,593) #5/#9 lam=7004 ev=0/0 g=6/6 sameCounts=true evRev=true wit=0
+  pos(37,1) #8/#10 lam=28 ev=0/0 g=22/25 sameCounts=true evRev=true wit=20
+  pos(37,1) #9/#11 lam=28 ev=0/0 g=19/19 sameCounts=true evRev=true wit=12
+CONJUGATE: pairs=776 informative(prin>0 either side)=0 sameCounts=0 zero-prin pairs=776 groupsEqual=729/776
+CONTROL (equal lam, not conjugate): pairs=20200 informative(prin>0 either side)=12 sameCounts=0 zero-prin pairs=20188 groupsEqual=18659/20200
+exit=0

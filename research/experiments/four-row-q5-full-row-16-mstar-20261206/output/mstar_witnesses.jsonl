@@ -1,0 +1,4 @@
+{"m": 7, "rows": [[0,1,2,4],[0,2,5,6],[1,4,5,6],[0,2,5,6]], "src": "mstar exhaustive search, first witness at m=7 (works for all m>=7 by width-monotone safety)"}
+{"m": 8, "rows": [[0,1,2,3],[0,1,2,3],[4,5,6,7],[4,5,6,7]], "src": "mstar exhaustive search, block construction (works for all m>=8)"}
+{"m": 16, "rows": [[0,1,2,3],[4,5,6,7],[8,9,10,11],[12,13,14,15]], "src": "shifted-rows construction, published in m21-m22 experiment as m=21/22 witness"}
+{"m": 21, "rows": [[0,1,2,3],[4,5,6,7],[8,9,10,11],[12,13,14,15]], "src": "positive control: published m21-m22 witness rediscovered"}

@@ -1,0 +1,2415 @@
+==> dup-partner-predictions-11426.txt 2179
+# 11426-lane dup-partner predictions, pinned 2026-12-09 ~17:1xZ BEFORE launch
+# (lane staged unlaunched; launch strictly AFTER this pin is published on main).
+# Sources: preanalysis kit n11-next-lanes-preanalysis-1600z-20261209
+#   output/ranks3-5-backward-dup-pins.txt (sha256
+#   a61123b2b3a8c57ccb0b3e1e04a1a170ec30c4230acc95e12c20225248ae7b99,
+#   commits dec6716e + addenda 61d95637/ecab8add) for the 4 backward-dup rows;
+#   ranks35 cross-pair addendum (kit n11-ranks35-closeout-verifier-1650z-20261209
+#   input/ranks35-cross-pair-addendum.md) for the 2 cross-pairs.
+# Polarity: BACKWARD dup (partner already measured with a published raw).
+#   The lane's fresh measurement of each pinned row must reproduce the
+#   partner's verdict AND node count exactly (gate done and third done).
+# Backward-dup rows (partner values pinned; node-exact reproduction obligation):
+r7783: gate 2 15410484 30000000 + third 2 17725822 30000000 pair-identical (partner r1682 class 5535, key 1155876991862374400:0) -- SPECIAL: partner measured at budget 30000000; a 15M-only attempt goes INDET, the driver's 30M escalation is REQUIRED for this row
+r7785: gate 2 5507293 15000000 + third 2 6252973 15000000 pair-identical (partner r1779 class 6040, key 1155314041908953088:128)
+r7786: gate 2 4003276 15000000 + third 2 4657487 15000000 pair-identical (partner r6389 class 8583, key 1155314316786860032:0)
+r7819: gate 1 4103300 15000000 + third 1 4729846 15000000 pair-identical (partner r1901 class 14338, key 1224979236083728384:131074)
+# Cross-pair rows (BOTH sides unmeasured at this pin; NO verdict expectations;
+#   node-exact reproduction obligation on whichever side measures second;
+#   queue order 9001 -> 11426 -> 11779):
+r7788 = r7721 (class 9001), key 5836665254511116288:131072 -- pair B; 11426's r7788 must reproduce node-exactly once 9001 measures r7721 (backward for this lane under queue order)
+r7822 = r7931 (class 11779), key 1224979236083728384:131073 -- pair C; 11426 measures first, 11779's r7931 must reproduce node-exactly
+# No verdict is consumed here; all rows remain adoption-pending scratch;
+# WIN/LOSS adjudication is chain-owner only. 11x11 empty board: UNKNOWN.
+==> k18cal.gate.ok 3
+ok
+==> k18cal.pp1.err 0
+==> k18cal.pp1.out 280
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,15000000,2,2794769,12,1152921504606848033,268435456
+# replay_done rows=1 wall_s=13
+==> k18cal.pp2.err 0
+==> k18cal.pp2.out 280
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,15000000,2,2794769,11,1152921504606848033,268435456
+# replay_done rows=1 wall_s=11
+==> k18cal.third.txt 125
+third,k18cal,5,88,88,2,3206199,1825665,23.67,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+==> lane11426.log 17036
+2026-12-09 20:33:58 LANE11426_START pid=470 deadline=1796862837 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+20:34:47 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+20:34:47 START r7781 key=1299429229984808960:0 legal=95
+20:36:19 r7781 15M 4/4 node-exact result=2 nodes=4822973
+20:37:54 r7781 third pair node-identical cap=15000000 result=2 nodes=5592122
+20:37:54 START r7782 key=10448351272938504192:131072 legal=92
+20:39:34 r7782 15M 4/4 node-exact result=1 nodes=5220031
+20:41:02 r7782 third pair node-identical cap=15000000 result=1 nodes=6058663
+20:41:02 START r7783 key=1155876991862374400:0 legal=94
+20:45:17 r7783 15M 4/4 INDET -> 30M escalation
+20:47:32 r7783 30M 4/4 node-exact result=2 nodes=15410484
+20:50:18 r7783 third pair node-identical cap=30000000 result=2 nodes=17725822
+20:50:23 START r7784 key=1731774794212376576:0 legal=97
+20:52:31 r7784 15M 4/4 INDET -> 30M escalation
+20:56:10 r7784 30M 4/4 node-exact result=1 nodes=26104448
+20:58:25 r7784 third INDET at 30M
+20:58:35 START r7785 key=1155314041908953088:128 legal=84
+20:59:21 r7785 15M 4/4 node-exact result=2 nodes=5507293
+21:00:01 r7785 third pair node-identical cap=15000000 result=2 nodes=6252973
+21:00:01 START r7786 key=1155314316786860032:0 legal=100
+21:00:38 r7786 15M 4/4 node-exact result=2 nodes=4003276
+21:01:08 r7786 third pair node-identical cap=15000000 result=2 nodes=4657487
+21:01:08 START r7787 key=1443544418060664832:0 legal=101
+21:01:49 r7787 15M 4/4 node-exact result=2 nodes=4943123
+21:02:25 r7787 third pair node-identical cap=15000000 result=2 nodes=5765287
+21:02:25 START r7788 key=5836665254511116288:131072 legal=102
+21:03:07 r7788 15M 4/4 node-exact result=2 nodes=4990242
+21:03:44 r7788 third pair node-identical cap=15000000 result=2 nodes=5835523
+21:03:49 START r7789 key=1155314041908953089:0 legal=100
+21:04:19 r7789 15M 4/4 node-exact result=2 nodes=3841316
+21:04:49 r7789 third pair node-identical cap=15000000 result=2 nodes=4483551
+21:04:49 START r7790 key=1155314041908953090:0 legal=107
+21:06:30 r7790 15M 4/4 node-exact result=2 nodes=10925251
+21:07:48 r7790 third pair node-identical cap=15000000 result=2 nodes=13282318
+21:07:48 START r7791 key=1155314041908953092:0 legal=108
+21:08:59 r7791 15M 4/4 node-exact result=2 nodes=7512903
+21:09:53 r7791 third pair node-identical cap=15000000 result=2 nodes=8861656
+21:10:04 START r7792 key=1155314041908953096:0 legal=102
+21:11:00 r7792 15M 4/4 node-exact result=2 nodes=5577821
+21:11:44 r7792 third pair node-identical cap=15000000 result=2 nodes=6553813
+21:11:44 START r7793 key=1155314041908953104:0 legal=105
+21:12:12 r7793 15M 4/4 node-exact result=2 nodes=3377809
+21:12:40 r7793 third pair node-identical cap=15000000 result=2 nodes=3891954
+21:12:40 START r7794 key=1155314041908955136:0 legal=106
+21:14:30 r7794 15M 4/4 node-exact result=2 nodes=11951533
+21:16:06 r7794 third pair node-identical cap=15000000 result=2 nodes=14294082
+21:16:06 START r7795 key=1155314041908957184:0 legal=96
+21:17:10 r7795 15M 4/4 node-exact result=2 nodes=8027816
+21:18:07 r7795 third pair node-identical cap=15000000 result=2 nodes=9509723
+21:18:07 START r7796 key=1155314041908961280:0 legal=100
+21:18:48 r7796 15M 4/4 node-exact result=2 nodes=3789334
+21:19:17 r7796 third pair node-identical cap=15000000 result=2 nodes=4388598
+21:19:17 START r7797 key=1155314041908985856:0 legal=101
+21:20:06 r7797 15M 4/4 node-exact result=2 nodes=5651863
+21:20:48 r7797 third pair node-identical cap=15000000 result=2 nodes=6568930
+21:20:48 START r7798 key=1155314041913147392:0 legal=106
+21:22:06 r7798 15M 4/4 node-exact result=2 nodes=7761166
+21:23:10 r7798 third pair node-identical cap=15000000 result=2 nodes=9230967
+21:23:10 START r7799 key=1155314041917341696:0 legal=100
+21:23:52 r7799 15M 4/4 node-exact result=2 nodes=4649922
+21:24:28 r7799 third pair node-identical cap=15000000 result=2 nodes=5520728
+21:24:28 START r7800 key=1155314041925730304:0 legal=100
+21:25:01 r7800 15M 4/4 node-exact result=2 nodes=4094548
+21:25:32 r7800 third pair node-identical cap=15000000 result=2 nodes=4728173
+21:25:32 START r7801 key=1155314041976061952:0 legal=96
+21:26:08 r7801 15M 4/4 node-exact result=2 nodes=4153426
+21:26:39 r7801 third pair node-identical cap=15000000 result=2 nodes=4794293
+21:26:39 START r7802 key=1155314050498887680:0 legal=110
+21:27:39 r7802 15M 4/4 node-exact result=2 nodes=7304870
+21:28:31 r7802 third pair node-identical cap=15000000 result=2 nodes=8602340
+21:28:31 START r7803 key=1155314059088822272:0 legal=105
+21:29:17 r7803 15M 4/4 node-exact result=2 nodes=4382020
+21:29:47 r7803 third pair node-identical cap=15000000 result=2 nodes=5098811
+21:29:47 START r7804 key=1155314076268691456:0 legal=102
+21:30:26 r7804 15M 4/4 node-exact result=2 nodes=4901322
+21:31:03 r7804 third pair node-identical cap=15000000 result=2 nodes=5730182
+21:31:03 START r7805 key=1155314110628429824:0 legal=98
+2026-12-10 04:47:35 LANE11426_START pid=8406 deadline=1796883455 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+04:47:35 r7781 SKIP (done)
+04:47:36 r7782 SKIP (done)
+04:47:36 r7783 SKIP (done)
+04:47:37 r7784 SKIP (done)
+04:47:37 r7785 SKIP (done)
+04:47:37 r7786 SKIP (done)
+04:47:38 r7787 SKIP (done)
+04:47:38 r7788 SKIP (done)
+04:47:38 r7789 SKIP (done)
+04:47:38 r7790 SKIP (done)
+04:47:38 r7791 SKIP (done)
+04:47:39 r7792 SKIP (done)
+04:47:39 r7793 SKIP (done)
+04:47:39 r7794 SKIP (done)
+04:47:39 r7795 SKIP (done)
+04:47:40 r7796 SKIP (done)
+04:47:40 r7797 SKIP (done)
+04:47:41 r7798 SKIP (done)
+04:47:41 r7799 SKIP (done)
+04:47:42 r7800 SKIP (done)
+04:47:42 r7801 SKIP (done)
+04:47:42 r7802 SKIP (done)
+04:47:42 r7803 SKIP (done)
+04:47:43 r7804 SKIP (done)
+04:47:43 START r7805 key=1155314110628429824:0 legal=98
+04:48:15 r7805 15M 4/4 node-exact result=2 nodes=3360587
+04:48:41 r7805 third pair node-identical cap=15000000 result=2 nodes=3872107
+04:48:41 START r7806 key=1155314179347906560:0 legal=97
+04:49:56 r7806 15M 4/4 node-exact result=2 nodes=8043118
+04:50:55 r7806 third pair node-identical cap=15000000 result=2 nodes=9490418
+04:50:55 START r7807 key=1227371635946881024:0 legal=104
+04:51:37 r7807 15M 4/4 node-exact result=2 nodes=4906319
+04:52:12 r7807 third pair node-identical cap=15000000 result=2 nodes=5700446
+04:52:12 START r7808 key=1155331634094997504:0 legal=96
+04:54:37 r7808 15M 4/4 INDET -> 30M escalation
+04:57:11 r7808 30M 4/4 node-exact result=2 nodes=17886052
+2026-12-11 23:08:03 LANE11426_START pid=1949 deadline=1797030733 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+23:08:03 r7781 SKIP (done)
+23:08:03 r7782 SKIP (done)
+23:08:03 r7783 SKIP (done)
+23:08:03 r7784 SKIP (done)
+23:08:03 r7785 SKIP (done)
+23:08:04 r7786 SKIP (done)
+23:08:04 r7787 SKIP (done)
+23:08:04 r7788 SKIP (done)
+23:08:04 r7789 SKIP (done)
+23:08:04 r7790 SKIP (done)
+23:08:04 r7791 SKIP (done)
+23:08:04 r7792 SKIP (done)
+23:08:04 r7793 SKIP (done)
+23:08:04 r7794 SKIP (done)
+23:08:05 r7795 SKIP (done)
+23:08:05 r7796 SKIP (done)
+23:08:05 r7797 SKIP (done)
+23:08:05 r7798 SKIP (done)
+23:08:05 r7799 SKIP (done)
+23:08:05 r7800 SKIP (done)
+23:08:05 r7801 SKIP (done)
+23:08:05 r7802 SKIP (done)
+23:08:05 r7803 SKIP (done)
+23:08:05 r7804 SKIP (done)
+23:08:06 r7805 SKIP (done)
+23:08:06 r7806 SKIP (done)
+23:08:06 r7807 SKIP (done)
+23:08:06 START r7808 key=1155331634094997504:0 legal=96
+23:09:21 r7808 third pair node-identical cap=30000000 result=2 nodes=21479253
+23:09:21 START r7809 key=1155349226281041920:0 legal=101
+23:09:56 r7809 15M 4/4 node-exact result=2 nodes=4522114
+23:10:27 r7809 third pair node-identical cap=15000000 result=2 nodes=5238481
+23:10:27 START r7810 key=1155384410653130752:0 legal=82
+23:11:45 r7810 15M 4/4 node-exact result=1 nodes=9887674
+2026-12-11 23:13:13 LANE11426_START pid=2153 deadline=1797031023 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+23:13:13 r7781 SKIP (done)
+23:13:13 r7782 SKIP (done)
+23:13:13 r7783 SKIP (done)
+23:13:14 r7784 SKIP (done)
+23:13:14 r7785 SKIP (done)
+23:13:14 r7786 SKIP (done)
+23:13:14 r7787 SKIP (done)
+23:13:14 r7788 SKIP (done)
+23:13:14 r7789 SKIP (done)
+23:13:14 r7790 SKIP (done)
+23:13:14 r7791 SKIP (done)
+23:13:14 r7792 SKIP (done)
+23:13:14 r7793 SKIP (done)
+23:13:14 r7794 SKIP (done)
+23:13:15 r7795 SKIP (done)
+23:13:15 r7796 SKIP (done)
+23:13:15 r7797 SKIP (done)
+23:13:15 r7798 SKIP (done)
+23:13:15 r7799 SKIP (done)
+23:13:15 r7800 SKIP (done)
+23:13:15 r7801 SKIP (done)
+23:13:15 r7802 SKIP (done)
+23:13:15 r7803 SKIP (done)
+23:13:15 r7804 SKIP (done)
+23:13:16 r7805 SKIP (done)
+23:13:16 r7806 SKIP (done)
+23:13:16 r7807 SKIP (done)
+23:13:16 r7808 SKIP (done)
+23:13:16 r7809 SKIP (done)
+23:13:16 START r7810 key=1155384410653130752:0 legal=82
+23:13:50 r7810 third pair node-identical cap=15000000 result=1 nodes=11610837
+23:13:50 START r7811 key=1155595516885663744:0 legal=88
+23:15:53 r7811 15M 4/4 INDET -> 30M escalation
+23:17:56 r7811 30M 4/4 node-exact result=2 nodes=15738623
+2026-12-11 23:18:11 LANE11426_START pid=2310 deadline=1797038291 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+23:18:11 r7781 SKIP (done)
+23:18:11 r7782 SKIP (done)
+23:18:11 r7783 SKIP (done)
+23:18:11 r7784 SKIP (done)
+23:18:11 r7785 SKIP (done)
+23:18:11 r7786 SKIP (done)
+23:18:11 r7787 SKIP (done)
+23:18:11 r7788 SKIP (done)
+23:18:12 r7789 SKIP (done)
+23:18:12 r7790 SKIP (done)
+23:18:12 r7791 SKIP (done)
+23:18:12 r7792 SKIP (done)
+23:18:12 r7793 SKIP (done)
+23:18:12 r7794 SKIP (done)
+23:18:12 r7795 SKIP (done)
+23:18:12 r7796 SKIP (done)
+23:18:12 r7797 SKIP (done)
+23:18:12 r7798 SKIP (done)
+23:18:13 r7799 SKIP (done)
+23:18:13 r7800 SKIP (done)
+23:18:13 r7801 SKIP (done)
+23:18:13 r7802 SKIP (done)
+23:18:13 r7803 SKIP (done)
+23:18:13 r7804 SKIP (done)
+23:18:13 r7805 SKIP (done)
+23:18:13 r7806 SKIP (done)
+23:18:13 r7807 SKIP (done)
+23:18:14 r7808 SKIP (done)
+23:18:14 r7809 SKIP (done)
+23:18:14 r7810 SKIP (done)
+23:18:14 START r7811 key=1155595516885663744:0 legal=88
+23:20:50 r7811 third pair node-identical cap=30000000 result=2 nodes=18639799
+23:20:53 START r7812 key=1155314041908953088:16 legal=104
+23:21:40 r7812 15M 4/4 node-exact result=2 nodes=5962898
+23:22:22 r7812 third pair node-identical cap=15000000 result=2 nodes=7093914
+23:22:22 START r7813 key=1155314041908953088:32 legal=102
+23:22:50 r7813 15M 4/4 node-exact result=2 nodes=3434357
+23:23:14 r7813 third pair node-identical cap=15000000 result=2 nodes=3934487
+23:23:14 START r7814 key=1155314041908953088:8192 legal=109
+23:23:41 r7814 15M 4/4 node-exact result=2 nodes=3396618
+23:24:06 r7814 third pair node-identical cap=15000000 result=2 nodes=3926356
+23:24:06 START r7815 key=1155314041908953088:131072 legal=95
+23:24:38 r7815 15M 4/4 node-exact result=2 nodes=4176199
+23:25:28 r7815 third pair node-identical cap=15000000 result=2 nodes=4826471
+23:25:28 START r7816 key=1155314041908953088:64 legal=100
+23:26:16 r7816 15M 4/4 node-exact result=2 nodes=4990439
+23:26:51 r7816 third pair node-identical cap=15000000 result=2 nodes=5788907
+23:26:51 START r7817 key=1224979236083728640:131072 legal=110
+23:27:57 r7817 15M 4/4 node-exact result=2 nodes=8325602
+23:28:54 r7817 third pair node-identical cap=15000000 result=2 nodes=9832737
+23:28:54 START r7818 key=1224979236083728896:131072 legal=110
+23:30:07 r7818 15M 4/4 node-exact result=2 nodes=8869173
+23:31:10 r7818 third pair node-identical cap=15000000 result=2 nodes=10521429
+23:31:14 START r7819 key=1224979236083728384:131074 legal=84
+23:31:45 r7819 15M 4/4 node-exact result=1 nodes=4103300
+23:32:13 r7819 third pair node-identical cap=15000000 result=1 nodes=4729846
+23:32:13 START r7820 key=1155314041908953088:4 legal=106
+23:34:08 r7820 15M 4/4 INDET -> 30M escalation
+23:36:41 r7820 30M 4/4 node-exact result=2 nodes=17740624
+23:39:25 r7820 third pair node-identical cap=30000000 result=2 nodes=21074059
+23:39:35 START r7821 key=1224979236083729408:131072 legal=105
+23:40:42 r7821 15M 4/4 node-exact result=2 nodes=7202237
+23:41:33 r7821 third pair node-identical cap=15000000 result=2 nodes=8471331
+23:41:33 START r7822 key=1224979236083728384:131073 legal=100
+23:42:14 r7822 15M 4/4 node-exact result=2 nodes=5089195
+23:42:50 r7822 third pair node-identical cap=15000000 result=2 nodes=5940971
+23:42:50 START r7823 key=1242993634593210368:131072 legal=109
+23:43:58 r7823 15M 4/4 node-exact result=2 nodes=8217353
+23:44:55 r7823 third pair node-identical cap=15000000 result=2 nodes=9596938
+23:45:05 START r7824 key=1224979240378695680:131072 legal=109
+23:45:58 r7824 15M 4/4 node-exact result=2 nodes=5571836
+23:46:40 r7824 third pair node-identical cap=15000000 result=2 nodes=6547918
+23:46:40 START r7825 key=1224988032176750592:131072 legal=105
+23:47:39 r7825 15M 4/4 node-exact result=2 nodes=7721467
+23:48:32 r7825 third pair node-identical cap=15000000 result=2 nodes=9042297
+23:48:32 START r7826 key=1224979237157470208:131072 legal=108
+23:49:06 r7826 15M 4/4 node-exact result=2 nodes=4349345
+23:49:36 r7826 third pair node-identical cap=15000000 result=2 nodes=5040131
+23:49:36 START r7827 key=1155314041908953088:8 legal=106
+23:50:32 r7827 15M 4/4 node-exact result=2 nodes=6029967
+23:51:16 r7827 third pair node-identical cap=15000000 result=2 nodes=7036289
+23:51:16 START r7828 key=1224981435106983936:131072 legal=106
+23:51:56 r7828 15M 4/4 node-exact result=2 nodes=3955127
+23:52:24 r7828 third pair node-identical cap=15000000 result=2 nodes=4568716
+23:52:24 START r7829 key=1229482835711098880:131072 legal=105
+23:53:24 r7829 15M 4/4 node-exact result=2 nodes=7628949
+23:54:16 r7829 third pair node-identical cap=15000000 result=2 nodes=8978911
+23:54:16 START r7830 key=1224979238231212032:131072 legal=105
+23:54:53 r7830 15M 4/4 node-exact result=2 nodes=4642200
+23:55:26 r7830 third pair node-identical cap=15000000 result=2 nodes=5423378
+23:55:36 START r7831 key=1224983634130239488:131072 legal=106
+23:56:23 r7831 15M 4/4 node-exact result=2 nodes=5572904
+23:57:04 r7831 third pair node-identical cap=15000000 result=2 nodes=6549756
+23:57:04 START r7832 key=1233986435338469376:131072 legal=105
+23:57:57 r7832 15M 4/4 node-exact result=2 nodes=6653053
+23:58:44 r7832 third pair node-identical cap=15000000 result=2 nodes=7796880
+23:58:44 START r7833 key=1224979236084252672:131072 legal=103
+23:59:56 r7833 15M 4/4 node-exact result=2 nodes=8800474
+00:00:56 r7833 third pair node-identical cap=15000000 result=2 nodes=10326300
+00:00:59 START r7834 key=1224979236084776960:131072 legal=109
+00:02:34 r7834 15M 4/4 node-exact result=2 nodes=10312831
+2026-12-12 00:09:42 LANE11426_START pid=304 deadline=1797041381 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+00:09:42 r7781 SKIP (done)
+00:09:42 r7782 SKIP (done)
+00:09:42 r7783 SKIP (done)
+00:09:43 r7784 SKIP (done)
+00:09:43 r7785 SKIP (done)
+00:09:43 r7786 SKIP (done)
+00:09:43 r7787 SKIP (done)
+00:09:43 r7788 SKIP (done)
+00:09:43 r7789 SKIP (done)
+00:09:43 r7790 SKIP (done)
+00:09:43 r7791 SKIP (done)
+00:09:44 r7792 SKIP (done)
+00:09:44 r7793 SKIP (done)
+00:09:44 r7794 SKIP (done)
+00:09:44 r7795 SKIP (done)
+00:09:44 r7796 SKIP (done)
+00:09:44 r7797 SKIP (done)
+00:09:44 r7798 SKIP (done)
+00:09:44 r7799 SKIP (done)
+00:09:44 r7800 SKIP (done)
+00:09:45 r7801 SKIP (done)
+00:09:45 r7802 SKIP (done)
+00:09:45 r7803 SKIP (done)
+00:09:45 r7804 SKIP (done)
+00:09:45 r7805 SKIP (done)
+00:09:45 r7806 SKIP (done)
+00:09:45 r7807 SKIP (done)
+00:09:45 r7808 SKIP (done)
+00:09:45 r7809 SKIP (done)
+00:09:45 r7810 SKIP (done)
+00:09:46 r7811 SKIP (done)
+00:09:46 r7812 SKIP (done)
+00:09:46 r7813 SKIP (done)
+00:09:46 r7814 SKIP (done)
+00:09:46 r7815 SKIP (done)
+00:09:46 r7816 SKIP (done)
+00:09:46 r7817 SKIP (done)
+00:09:46 r7818 SKIP (done)
+00:09:46 r7819 SKIP (done)
+00:09:47 r7820 SKIP (done)
+00:09:47 r7821 SKIP (done)
+00:09:47 r7822 SKIP (done)
+00:09:47 r7823 SKIP (done)
+00:09:47 r7824 SKIP (done)
+00:09:47 r7825 SKIP (done)
+00:09:47 r7826 SKIP (done)
+00:09:47 r7827 SKIP (done)
+00:09:47 r7828 SKIP (done)
+00:09:48 r7829 SKIP (done)
+00:09:48 r7830 SKIP (done)
+00:09:48 r7831 SKIP (done)
+00:09:48 r7832 SKIP (done)
+00:09:48 r7833 SKIP (done)
+00:09:52 START r7834 key=1224979236084776960:131072 legal=109
+00:10:28 r7834 third pair node-identical cap=15000000 result=2 nodes=12060123
+00:10:28 START r7835 key=1191342838927917056:0 legal=102
+00:11:46 r7835 15M 4/4 node-exact result=2 nodes=9850198
+00:12:51 r7835 third pair node-identical cap=15000000 result=2 nodes=11531243
+00:12:51 START r7836 key=1155314041908953088:16384 legal=105
+00:13:26 r7836 15M 4/4 node-exact result=2 nodes=4500714
+00:13:57 r7836 third pair node-identical cap=15000000 result=2 nodes=5218982
+00:13:57 START r7837 key=1155314041908953088:32768 legal=107
+00:14:45 r7837 15M 4/4 node-exact result=2 nodes=4941520
+00:15:21 r7837 third pair node-identical cap=15000000 result=2 nodes=5838544
+00:15:25 START r7838 key=1155314041908953088:65536 legal=97
+00:15:54 r7838 15M 4/4 node-exact result=2 nodes=3785423
+00:16:20 r7838 third pair node-identical cap=15000000 result=2 nodes=4339003
+00:16:20 START r7839 key=1224979236085825536:131072 legal=107
+00:17:05 r7839 15M 4/4 node-exact result=2 nodes=5798727
+00:17:46 r7839 third pair node-identical cap=15000000 result=2 nodes=6805050
+00:17:46 LANE11426_DONE (queue complete)
+==> r7781.15000000.pp1.err 0
+==> r7781.15000000.pp1.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,95,0,15000000,2,4822973,22,1299429229984808960,0
+# replay_done rows=1 wall_s=22
+==> r7781.15000000.pp2.err 0
+==> r7781.15000000.pp2.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,95,0,15000000,2,4822973,21,1299429229984808960,0
+# replay_done rows=1 wall_s=21
+==> r7781.15000000.pp3.err 0
+==> r7781.15000000.pp3.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,95,0,15000000,2,4822973,23,1299429229984808960,0
+# replay_done rows=1 wall_s=23
+==> r7781.15000000.pp4.err 0
+==> r7781.15000000.pp4.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,95,0,15000000,2,4822973,24,1299429229984808960,0
+# replay_done rows=1 wall_s=24
+==> r7781.done 19
+2 4822973 15000000
+==> r7781.third.A.15000000 117
+third,7781,5,95,95,2,5592122,3063546,41.50,1299429229984808960,0,clean,quads=95670,ttOverwrites=1445782,memoPower=22
+==> r7781.third.B.15000000 117
+third,7781,5,95,95,2,5592122,3063546,41.40,1299429229984808960,0,clean,quads=95670,ttOverwrites=1445782,memoPower=22
+==> r7781.third.done 34
+2 5592122 15000000 pair-identical
+==> r7782.15000000.pp1.err 0
+==> r7782.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,92,0,15000000,1,5220031,11,10448351272938504192,131072
+# replay_done rows=1 wall_s=11
+==> r7782.15000000.pp2.err 0
+==> r7782.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,92,0,15000000,1,5220031,23,10448351272938504192,131072
+# replay_done rows=1 wall_s=23
+==> r7782.15000000.pp3.err 0
+==> r7782.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,92,0,15000000,1,5220031,25,10448351272938504192,131072
+# replay_done rows=1 wall_s=25
+==> r7782.15000000.pp4.err 0
+==> r7782.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,92,0,15000000,1,5220031,24,10448351272938504192,131072
+# replay_done rows=1 wall_s=24
+==> r7782.done 19
+1 5220031 15000000
+==> r7782.third.A.15000000 123
+third,7782,5,92,92,1,6058663,3360281,45.81,10448351272938504192,131072,clean,quads=95670,ttOverwrites=1884100,memoPower=22
+==> r7782.third.B.15000000 123
+third,7782,5,92,92,1,6058663,3360281,40.41,10448351272938504192,131072,clean,quads=95670,ttOverwrites=1884100,memoPower=22
+==> r7782.third.done 34
+1 6058663 15000000 pair-identical
+==> r7783.15000000.pp1.err 0
+==> r7783.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,94,0,15000000,0,15000000,74,1155876991862374400,0
+# replay_done rows=1 wall_s=74
+==> r7783.15000000.pp2.err 0
+==> r7783.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,94,0,15000000,0,15000000,77,1155876991862374400,0
+# replay_done rows=1 wall_s=77
+==> r7783.15000000.pp3.err 0
+==> r7783.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,94,0,15000000,0,15000000,56,1155876991862374400,0
+# replay_done rows=1 wall_s=56
+==> r7783.15000000.pp4.err 0
+==> r7783.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,94,0,15000000,0,15000000,32,1155876991862374400,0
+# replay_done rows=1 wall_s=32
+==> r7783.30000000.pp1.err 0
+==> r7783.30000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,94,0,30000000,2,15410484,32,1155876991862374400,0
+# replay_done rows=1 wall_s=32
+==> r7783.30000000.pp2.err 0
+==> r7783.30000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,94,0,30000000,2,15410484,33,1155876991862374400,0
+# replay_done rows=1 wall_s=33
+==> r7783.30000000.pp3.err 0
+==> r7783.30000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,94,0,30000000,2,15410484,32,1155876991862374400,0
+# replay_done rows=1 wall_s=32
+==> r7783.30000000.pp4.err 0
+==> r7783.30000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,94,0,30000000,2,15410484,32,1155876991862374400,0
+# replay_done rows=1 wall_s=32
+==> r7783.done 20
+2 15410484 30000000
+==> r7783.third.A.15000000 126
+third,7783,5,94,94,0,15000001,7959787,46.77,1155876991862374400,0,runlimit:cap,quads=95670,ttOverwrites=10805688,memoPower=22
+==> r7783.third.A.30000000 119
+third,7783,5,94,94,2,17725822,9466108,54.24,1155876991862374400,0,clean,quads=95670,ttOverwrites=13531518,memoPower=22
+==> r7783.third.B.30000000 119
+third,7783,5,94,94,2,17725822,9466108,53.89,1155876991862374400,0,clean,quads=95670,ttOverwrites=13531518,memoPower=22
+==> r7783.third.done 35
+2 17725822 30000000 pair-identical
+==> r7784.15000000.pp1.err 0
+==> r7784.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,0,15000000,30,1731774794212376576,0
+# replay_done rows=1 wall_s=31
+==> r7784.15000000.pp2.err 0
+==> r7784.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,0,15000000,32,1731774794212376576,0
+# replay_done rows=1 wall_s=32
+==> r7784.15000000.pp3.err 0
+==> r7784.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,0,15000000,32,1731774794212376576,0
+# replay_done rows=1 wall_s=32
+==> r7784.15000000.pp4.err 0
+==> r7784.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,0,15000000,30,1731774794212376576,0
+# replay_done rows=1 wall_s=30
+==> r7784.30000000.pp1.err 0
+==> r7784.30000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,30000000,1,26104448,54,1731774794212376576,0
+# replay_done rows=1 wall_s=54
+==> r7784.30000000.pp2.err 0
+==> r7784.30000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,30000000,1,26104448,54,1731774794212376576,0
+# replay_done rows=1 wall_s=54
+==> r7784.30000000.pp3.err 0
+==> r7784.30000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,30000000,1,26104448,55,1731774794212376576,0
+# replay_done rows=1 wall_s=55
+==> r7784.30000000.pp4.err 0
+==> r7784.30000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,30000000,1,26104448,54,1731774794212376576,0
+# replay_done rows=1 wall_s=54
+==> r7784.done 20
+1 26104448 30000000
+==> r7784.third.A.15000000 126
+third,7784,5,97,97,0,15000001,7744150,45.87,1731774794212376576,0,runlimit:cap,quads=95670,ttOverwrites=10805688,memoPower=22
+==> r7784.third.A.30000000 127
+third,7784,5,97,97,0,30000001,15516526,87.91,1731774794212376576,0,runlimit:cap,quads=95670,ttOverwrites=25805688,memoPower=22
+==> r7784.third.done 26
+0 30000001 30000000 indef
+==> r7785.15000000.pp1.err 0
+==> r7785.15000000.pp1.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,84,0,15000000,2,5507293,11,1155314041908953088,128
+# replay_done rows=1 wall_s=11
+==> r7785.15000000.pp2.err 0
+==> r7785.15000000.pp2.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,84,0,15000000,2,5507293,10,1155314041908953088,128
+# replay_done rows=1 wall_s=10
+==> r7785.15000000.pp3.err 0
+==> r7785.15000000.pp3.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,84,0,15000000,2,5507293,11,1155314041908953088,128
+# replay_done rows=1 wall_s=11
+==> r7785.15000000.pp4.err 0
+==> r7785.15000000.pp4.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,84,0,15000000,2,5507293,11,1155314041908953088,128
+# replay_done rows=1 wall_s=11
+==> r7785.done 19
+2 5507293 15000000
+==> r7785.third.A.15000000 119
+third,7785,5,84,84,2,6252973,3529250,19.05,1155314041908953088,128,clean,quads=95670,ttOverwrites=2073377,memoPower=22
+==> r7785.third.B.15000000 119
+third,7785,5,84,84,2,6252973,3529250,19.96,1155314041908953088,128,clean,quads=95670,ttOverwrites=2073377,memoPower=22
+==> r7785.third.done 34
+2 6252973 15000000 pair-identical
+==> r7786.15000000.pp1.err 0
+==> r7786.15000000.pp1.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4003276,8,1155314316786860032,0
+# replay_done rows=1 wall_s=8
+==> r7786.15000000.pp2.err 0
+==> r7786.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4003276,7,1155314316786860032,0
+# replay_done rows=1 wall_s=7
+==> r7786.15000000.pp3.err 0
+==> r7786.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4003276,8,1155314316786860032,0
+# replay_done rows=1 wall_s=8
+==> r7786.15000000.pp4.err 0
+==> r7786.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4003276,7,1155314316786860032,0
+# replay_done rows=1 wall_s=7
+==> r7786.done 19
+2 4003276 15000000
+==> r7786.third.A.15000000 118
+third,7786,5,100,100,2,4657487,2493910,13.87,1155314316786860032,0,clean,quads=95670,ttOverwrites=679378,memoPower=22
+==> r7786.third.B.15000000 118
+third,7786,5,100,100,2,4657487,2493910,14.22,1155314316786860032,0,clean,quads=95670,ttOverwrites=679378,memoPower=22
+==> r7786.third.done 34
+2 4657487 15000000 pair-identical
+==> r7787.15000000.pp1.err 0
+==> r7787.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,4943123,10,1443544418060664832,0
+# replay_done rows=1 wall_s=10
+==> r7787.15000000.pp2.err 0
+==> r7787.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,4943123,10,1443544418060664832,0
+# replay_done rows=1 wall_s=10
+==> r7787.15000000.pp3.err 0
+==> r7787.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,4943123,9,1443544418060664832,0
+# replay_done rows=1 wall_s=9
+==> r7787.15000000.pp4.err 0
+==> r7787.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,4943123,9,1443544418060664832,0
+# replay_done rows=1 wall_s=9
+==> r7787.done 19
+2 4943123 15000000
+==> r7787.third.A.15000000 119
+third,7787,5,101,101,2,5765287,3113472,17.73,1443544418060664832,0,clean,quads=95670,ttOverwrites=1607185,memoPower=22
+==> r7787.third.B.15000000 119
+third,7787,5,101,101,2,5765287,3113472,17.67,1443544418060664832,0,clean,quads=95670,ttOverwrites=1607185,memoPower=22
+==> r7787.third.done 34
+2 5765287 15000000 pair-identical
+==> r7788.15000000.pp1.err 0
+==> r7788.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,4990242,10,5836665254511116288,131072
+# replay_done rows=1 wall_s=10
+==> r7788.15000000.pp2.err 0
+==> r7788.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,4990242,10,5836665254511116288,131072
+# replay_done rows=1 wall_s=10
+==> r7788.15000000.pp3.err 0
+==> r7788.15000000.pp3.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,4990242,9,5836665254511116288,131072
+# replay_done rows=1 wall_s=9
+==> r7788.15000000.pp4.err 0
+==> r7788.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,4990242,10,5836665254511116288,131072
+# replay_done rows=1 wall_s=10
+==> r7788.done 19
+2 4990242 15000000
+==> r7788.third.A.15000000 124
+third,7788,5,102,102,2,5835523,3130244,17.85,5836665254511116288,131072,clean,quads=95670,ttOverwrites=1672809,memoPower=22
+==> r7788.third.B.15000000 124
+third,7788,5,102,102,2,5835523,3130244,18.40,5836665254511116288,131072,clean,quads=95670,ttOverwrites=1672809,memoPower=22
+==> r7788.third.done 34
+2 5835523 15000000 pair-identical
+==> r7789.15000000.pp1.err 0
+==> r7789.15000000.pp1.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,3841316,7,1155314041908953089,0
+# replay_done rows=1 wall_s=7
+==> r7789.15000000.pp2.err 0
+==> r7789.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,3841316,7,1155314041908953089,0
+# replay_done rows=1 wall_s=7
+==> r7789.15000000.pp3.err 0
+==> r7789.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,3841316,7,1155314041908953089,0
+# replay_done rows=1 wall_s=7
+==> r7789.15000000.pp4.err 0
+==> r7789.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,3841316,7,1155314041908953089,0
+# replay_done rows=1 wall_s=7
+==> r7789.done 19
+2 3841316 15000000
+==> r7789.third.A.15000000 118
+third,7789,5,100,100,2,4483551,2391968,14.73,1155314041908953089,0,clean,quads=95670,ttOverwrites=565201,memoPower=22
+==> r7789.third.B.15000000 118
+third,7789,5,100,100,2,4483551,2391968,13.66,1155314041908953089,0,clean,quads=95670,ttOverwrites=565201,memoPower=22
+==> r7789.third.done 34
+2 4483551 15000000 pair-identical
+==> r7790.15000000.pp1.err 0
+==> r7790.15000000.pp1.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,10925251,21,1155314041908953090,0
+# replay_done rows=1 wall_s=22
+==> r7790.15000000.pp2.err 0
+==> r7790.15000000.pp2.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,10925251,23,1155314041908953090,0
+# replay_done rows=1 wall_s=23
+==> r7790.15000000.pp3.err 0
+==> r7790.15000000.pp3.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,10925251,22,1155314041908953090,0
+# replay_done rows=1 wall_s=22
+==> r7790.15000000.pp4.err 0
+==> r7790.15000000.pp4.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,10925251,22,1155314041908953090,0
+# replay_done rows=1 wall_s=22
+==> r7790.done 20
+2 10925251 15000000
+==> r7790.third.A.15000000 120
+third,7790,5,107,107,2,13282318,6679802,37.86,1155314041908953090,0,clean,quads=95670,ttOverwrites=9088014,memoPower=22
+==> r7790.third.B.15000000 120
+third,7790,5,107,107,2,13282318,6679802,39.01,1155314041908953090,0,clean,quads=95670,ttOverwrites=9088014,memoPower=22
+==> r7790.third.done 35
+2 13282318 15000000 pair-identical
+==> r7791.15000000.pp1.err 0
+==> r7791.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,108,0,15000000,2,7512903,14,1155314041908953092,0
+# replay_done rows=1 wall_s=14
+==> r7791.15000000.pp2.err 0
+==> r7791.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,108,0,15000000,2,7512903,14,1155314041908953092,0
+# replay_done rows=1 wall_s=14
+==> r7791.15000000.pp3.err 0
+==> r7791.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,108,0,15000000,2,7512903,15,1155314041908953092,0
+# replay_done rows=1 wall_s=15
+==> r7791.15000000.pp4.err 0
+==> r7791.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,108,0,15000000,2,7512903,15,1155314041908953092,0
+# replay_done rows=1 wall_s=15
+==> r7791.done 19
+2 7512903 15000000
+==> r7791.third.A.15000000 119
+third,7791,5,108,108,2,8861656,4597727,26.62,1155314041908953092,0,clean,quads=95670,ttOverwrites=4667395,memoPower=22
+==> r7791.third.B.15000000 119
+third,7791,5,108,108,2,8861656,4597727,26.55,1155314041908953092,0,clean,quads=95670,ttOverwrites=4667395,memoPower=22
+==> r7791.third.done 34
+2 8861656 15000000 pair-identical
+==> r7792.15000000.pp1.err 0
+==> r7792.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,5577821,11,1155314041908953096,0
+# replay_done rows=1 wall_s=11
+==> r7792.15000000.pp2.err 0
+==> r7792.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,5577821,11,1155314041908953096,0
+# replay_done rows=1 wall_s=11
+==> r7792.15000000.pp3.err 0
+==> r7792.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,5577821,11,1155314041908953096,0
+# replay_done rows=1 wall_s=11
+==> r7792.15000000.pp4.err 0
+==> r7792.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,5577821,10,1155314041908953096,0
+# replay_done rows=1 wall_s=10
+==> r7792.done 19
+2 5577821 15000000
+==> r7792.third.A.15000000 119
+third,7792,5,102,102,2,6553813,3437572,19.88,1155314041908953096,0,clean,quads=95670,ttOverwrites=2367556,memoPower=22
+==> r7792.third.B.15000000 119
+third,7792,5,102,102,2,6553813,3437572,22.21,1155314041908953096,0,clean,quads=95670,ttOverwrites=2367556,memoPower=22
+==> r7792.third.done 34
+2 6553813 15000000 pair-identical
+==> r7793.15000000.pp1.err 0
+==> r7793.15000000.pp1.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,3377809,7,1155314041908953104,0
+# replay_done rows=1 wall_s=7
+==> r7793.15000000.pp2.err 0
+==> r7793.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,3377809,7,1155314041908953104,0
+# replay_done rows=1 wall_s=7
+==> r7793.15000000.pp3.err 0
+==> r7793.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,3377809,6,1155314041908953104,0
+# replay_done rows=1 wall_s=6
+==> r7793.15000000.pp4.err 0
+==> r7793.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,3377809,6,1155314041908953104,0
+# replay_done rows=1 wall_s=6
+==> r7793.done 19
+2 3377809 15000000
+==> r7793.third.A.15000000 118
+third,7793,5,105,105,2,3891954,2151714,12.78,1155314041908953104,0,clean,quads=95670,ttOverwrites=261987,memoPower=22
+==> r7793.third.B.15000000 118
+third,7793,5,105,105,2,3891954,2151714,14.28,1155314041908953104,0,clean,quads=95670,ttOverwrites=261987,memoPower=22
+==> r7793.third.done 34
+2 3891954 15000000 pair-identical
+==> r7794.15000000.pp1.err 0
+==> r7794.15000000.pp1.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,11951533,26,1155314041908955136,0
+# replay_done rows=1 wall_s=26
+==> r7794.15000000.pp2.err 0
+==> r7794.15000000.pp2.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,11951533,23,1155314041908955136,0
+# replay_done rows=1 wall_s=23
+==> r7794.15000000.pp3.err 0
+==> r7794.15000000.pp3.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,11951533,24,1155314041908955136,0
+# replay_done rows=1 wall_s=24
+==> r7794.15000000.pp4.err 0
+==> r7794.15000000.pp4.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,11951533,28,1155314041908955136,0
+# replay_done rows=1 wall_s=28
+==> r7794.done 20
+2 11951533 15000000
+==> r7794.third.A.15000000 121
+third,7794,5,106,106,2,14294082,7235993,44.92,1155314041908955136,0,clean,quads=95670,ttOverwrites=10099778,memoPower=22
+==> r7794.third.B.15000000 121
+third,7794,5,106,106,2,14294082,7235993,45.94,1155314041908955136,0,clean,quads=95670,ttOverwrites=10099778,memoPower=22
+==> r7794.third.done 35
+2 14294082 15000000 pair-identical
+==> r7795.15000000.pp1.err 0
+==> r7795.15000000.pp1.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,2,8027816,15,1155314041908957184,0
+# replay_done rows=1 wall_s=16
+==> r7795.15000000.pp2.err 0
+==> r7795.15000000.pp2.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,2,8027816,15,1155314041908957184,0
+# replay_done rows=1 wall_s=15
+==> r7795.15000000.pp3.err 0
+==> r7795.15000000.pp3.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,2,8027816,15,1155314041908957184,0
+# replay_done rows=1 wall_s=15
+==> r7795.15000000.pp4.err 0
+==> r7795.15000000.pp4.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,2,8027816,16,1155314041908957184,0
+# replay_done rows=1 wall_s=16
+==> r7795.done 19
+2 8027816 15000000
+==> r7795.third.A.15000000 117
+third,7795,5,96,96,2,9509723,5000602,27.96,1155314041908957184,0,clean,quads=95670,ttOverwrites=5315421,memoPower=22
+==> r7795.third.B.15000000 117
+third,7795,5,96,96,2,9509723,5000602,27.61,1155314041908957184,0,clean,quads=95670,ttOverwrites=5315421,memoPower=22
+==> r7795.third.done 34
+2 9509723 15000000 pair-identical
+==> r7796.15000000.pp1.err 0
+==> r7796.15000000.pp1.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,3789334,7,1155314041908961280,0
+# replay_done rows=1 wall_s=7
+==> r7796.15000000.pp2.err 0
+==> r7796.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,3789334,7,1155314041908961280,0
+# replay_done rows=1 wall_s=7
+==> r7796.15000000.pp3.err 0
+==> r7796.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,3789334,7,1155314041908961280,0
+# replay_done rows=1 wall_s=7
+==> r7796.15000000.pp4.err 0
+==> r7796.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,3789334,7,1155314041908961280,0
+# replay_done rows=1 wall_s=7
+==> r7796.done 19
+2 3789334 15000000
+==> r7796.third.A.15000000 118
+third,7796,5,100,100,2,4388598,2363162,14.21,1155314041908961280,0,clean,quads=95670,ttOverwrites=498234,memoPower=22
+==> r7796.third.B.15000000 118
+third,7796,5,100,100,2,4388598,2363162,13.78,1155314041908961280,0,clean,quads=95670,ttOverwrites=498234,memoPower=22
+==> r7796.third.done 34
+2 4388598 15000000 pair-identical
+==> r7797.15000000.pp1.err 0
+==> r7797.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,5651863,12,1155314041908985856,0
+# replay_done rows=1 wall_s=13
+==> r7797.15000000.pp2.err 0
+==> r7797.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,5651863,12,1155314041908985856,0
+# replay_done rows=1 wall_s=12
+==> r7797.15000000.pp3.err 0
+==> r7797.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,5651863,11,1155314041908985856,0
+# replay_done rows=1 wall_s=11
+==> r7797.15000000.pp4.err 0
+==> r7797.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,5651863,11,1155314041908985856,0
+# replay_done rows=1 wall_s=11
+==> r7797.done 19
+2 5651863 15000000
+==> r7797.third.A.15000000 119
+third,7797,5,101,101,2,6568930,3581962,20.18,1155314041908985856,0,clean,quads=95670,ttOverwrites=2383488,memoPower=22
+==> r7797.third.B.15000000 119
+third,7797,5,101,101,2,6568930,3581962,20.12,1155314041908985856,0,clean,quads=95670,ttOverwrites=2383488,memoPower=22
+==> r7797.third.done 34
+2 6568930 15000000 pair-identical
+==> r7798.15000000.pp1.err 0
+==> r7798.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,7761166,15,1155314041913147392,0
+# replay_done rows=1 wall_s=16
+==> r7798.15000000.pp2.err 0
+==> r7798.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,7761166,16,1155314041913147392,0
+# replay_done rows=1 wall_s=16
+==> r7798.15000000.pp3.err 0
+==> r7798.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,7761166,17,1155314041913147392,0
+# replay_done rows=1 wall_s=17
+==> r7798.15000000.pp4.err 0
+==> r7798.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,7761166,16,1155314041913147392,0
+# replay_done rows=1 wall_s=16
+==> r7798.done 19
+2 7761166 15000000
+==> r7798.third.A.15000000 119
+third,7798,5,106,106,2,9230967,4668826,32.80,1155314041913147392,0,clean,quads=95670,ttOverwrites=5036681,memoPower=22
+==> r7798.third.B.15000000 119
+third,7798,5,106,106,2,9230967,4668826,30.71,1155314041913147392,0,clean,quads=95670,ttOverwrites=5036681,memoPower=22
+==> r7798.third.done 34
+2 9230967 15000000 pair-identical
+==> r7799.15000000.pp1.err 0
+==> r7799.15000000.pp1.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4649922,9,1155314041917341696,0
+# replay_done rows=1 wall_s=9
+==> r7799.15000000.pp2.err 0
+==> r7799.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4649922,9,1155314041917341696,0
+# replay_done rows=1 wall_s=9
+==> r7799.15000000.pp3.err 0
+==> r7799.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4649922,9,1155314041917341696,0
+# replay_done rows=1 wall_s=9
+==> r7799.15000000.pp4.err 0
+==> r7799.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4649922,9,1155314041917341696,0
+# replay_done rows=1 wall_s=9
+==> r7799.done 19
+2 4649922 15000000
+==> r7799.third.A.15000000 119
+third,7799,5,100,100,2,5520728,2989611,18.33,1155314041917341696,0,clean,quads=95670,ttOverwrites=1382085,memoPower=22
+==> r7799.third.B.15000000 119
+third,7799,5,100,100,2,5520728,2989611,17.13,1155314041917341696,0,clean,quads=95670,ttOverwrites=1382085,memoPower=22
+==> r7799.third.done 34
+2 5520728 15000000 pair-identical
+==> r7800.15000000.pp1.err 0
+==> r7800.15000000.pp1.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4094548,8,1155314041925730304,0
+# replay_done rows=1 wall_s=8
+==> r7800.15000000.pp2.err 0
+==> r7800.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4094548,7,1155314041925730304,0
+# replay_done rows=1 wall_s=7
+==> r7800.15000000.pp3.err 0
+==> r7800.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4094548,8,1155314041925730304,0
+# replay_done rows=1 wall_s=8
+==> r7800.15000000.pp4.err 0
+==> r7800.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4094548,7,1155314041925730304,0
+# replay_done rows=1 wall_s=7
+==> r7800.done 19
+2 4094548 15000000
+==> r7800.third.A.15000000 118
+third,7800,5,100,100,2,4728173,2604192,15.61,1155314041925730304,0,clean,quads=95670,ttOverwrites=725595,memoPower=22
+==> r7800.third.B.15000000 118
+third,7800,5,100,100,2,4728173,2604192,14.28,1155314041925730304,0,clean,quads=95670,ttOverwrites=725595,memoPower=22
+==> r7800.third.done 34
+2 4728173 15000000 pair-identical
+==> r7801.15000000.pp1.err 0
+==> r7801.15000000.pp1.out 270
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,2,4153426,8,1155314041976061952,0
+# replay_done rows=1 wall_s=9
+==> r7801.15000000.pp2.err 0
+==> r7801.15000000.pp2.out 270
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,2,4153426,8,1155314041976061952,0
+# replay_done rows=1 wall_s=8
+==> r7801.15000000.pp3.err 0
+==> r7801.15000000.pp3.out 270
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,2,4153426,8,1155314041976061952,0
+# replay_done rows=1 wall_s=8
+==> r7801.15000000.pp4.err 0
+==> r7801.15000000.pp4.out 270
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,2,4153426,8,1155314041976061952,0
+# replay_done rows=1 wall_s=8
+==> r7801.done 19
+2 4153426 15000000
+==> r7801.third.A.15000000 116
+third,7801,5,96,96,2,4794293,2759617,15.38,1155314041976061952,0,clean,quads=95670,ttOverwrites=780457,memoPower=22
+==> r7801.third.B.15000000 116
+third,7801,5,96,96,2,4794293,2759617,15.15,1155314041976061952,0,clean,quads=95670,ttOverwrites=780457,memoPower=22
+==> r7801.third.done 34
+2 4794293 15000000 pair-identical
+==> r7802.15000000.pp1.err 0
+==> r7802.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,7304870,14,1155314050498887680,0
+# replay_done rows=1 wall_s=15
+==> r7802.15000000.pp2.err 0
+==> r7802.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,7304870,14,1155314050498887680,0
+# replay_done rows=1 wall_s=14
+==> r7802.15000000.pp3.err 0
+==> r7802.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,7304870,14,1155314050498887680,0
+# replay_done rows=1 wall_s=14
+==> r7802.15000000.pp4.err 0
+==> r7802.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,7304870,15,1155314050498887680,0
+# replay_done rows=1 wall_s=15
+==> r7802.done 19
+2 7304870 15000000
+==> r7802.third.A.15000000 119
+third,7802,5,110,110,2,8602340,4481413,25.15,1155314050498887680,0,clean,quads=95670,ttOverwrites=4408121,memoPower=22
+==> r7802.third.B.15000000 119
+third,7802,5,110,110,2,8602340,4481413,25.51,1155314050498887680,0,clean,quads=95670,ttOverwrites=4408121,memoPower=22
+==> r7802.third.done 34
+2 8602340 15000000 pair-identical
+==> r7803.15000000.pp1.err 0
+==> r7803.15000000.pp1.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4382020,8,1155314059088822272,0
+# replay_done rows=1 wall_s=8
+==> r7803.15000000.pp2.err 0
+==> r7803.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4382020,8,1155314059088822272,0
+# replay_done rows=1 wall_s=8
+==> r7803.15000000.pp3.err 0
+==> r7803.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4382020,8,1155314059088822272,0
+# replay_done rows=1 wall_s=8
+==> r7803.15000000.pp4.err 0
+==> r7803.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4382020,8,1155314059088822272,0
+# replay_done rows=1 wall_s=8
+==> r7803.done 19
+2 4382020 15000000
+==> r7803.third.A.15000000 119
+third,7803,5,105,105,2,5098811,2706112,14.79,1155314059088822272,0,clean,quads=95670,ttOverwrites=1020145,memoPower=22
+==> r7803.third.B.15000000 119
+third,7803,5,105,105,2,5098811,2706112,14.80,1155314059088822272,0,clean,quads=95670,ttOverwrites=1020145,memoPower=22
+==> r7803.third.done 34
+2 5098811 15000000 pair-identical
+==> r7804.15000000.pp1.err 0
+==> r7804.15000000.pp1.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,4901322,9,1155314076268691456,0
+# replay_done rows=1 wall_s=10
+==> r7804.15000000.pp2.err 0
+==> r7804.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,4901322,9,1155314076268691456,0
+# replay_done rows=1 wall_s=9
+==> r7804.15000000.pp3.err 0
+==> r7804.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,4901322,9,1155314076268691456,0
+# replay_done rows=1 wall_s=9
+==> r7804.15000000.pp4.err 0
+==> r7804.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,4901322,9,1155314076268691456,0
+# replay_done rows=1 wall_s=9
+==> r7804.done 19
+2 4901322 15000000
+==> r7804.third.A.15000000 119
+third,7804,5,102,102,2,5730182,3057020,17.58,1155314076268691456,0,clean,quads=95670,ttOverwrites=1573984,memoPower=22
+==> r7804.third.B.15000000 119
+third,7804,5,102,102,2,5730182,3057020,17.77,1155314076268691456,0,clean,quads=95670,ttOverwrites=1573984,memoPower=22
+==> r7804.third.done 34
+2 5730182 15000000 pair-identical
+==> r7805.15000000.pp1.err 0
+==> r7805.15000000.pp1.out 270
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,98,0,15000000,2,3360587,6,1155314110628429824,0
+# replay_done rows=1 wall_s=6
+==> r7805.15000000.pp2.err 0
+==> r7805.15000000.pp2.out 270
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,98,0,15000000,2,3360587,7,1155314110628429824,0
+# replay_done rows=1 wall_s=7
+==> r7805.15000000.pp3.err 0
+==> r7805.15000000.pp3.out 270
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,98,0,15000000,2,3360587,7,1155314110628429824,0
+# replay_done rows=1 wall_s=7
+==> r7805.15000000.pp4.err 0
+==> r7805.15000000.pp4.out 270
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,98,0,15000000,2,3360587,6,1155314110628429824,0
+# replay_done rows=1 wall_s=6
+==> r7805.done 19
+2 3360587 15000000
+==> r7805.third.A.15000000 116
+third,7805,5,98,98,2,3872107,2148719,12.22,1155314110628429824,0,clean,quads=95670,ttOverwrites=248838,memoPower=22
+==> r7805.third.B.15000000 116
+third,7805,5,98,98,2,3872107,2148719,12.53,1155314110628429824,0,clean,quads=95670,ttOverwrites=248838,memoPower=22
+==> r7805.third.done 34
+2 3872107 15000000 pair-identical
+==> r7806.15000000.pp1.err 0
+==> r7806.15000000.pp1.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,2,8043118,17,1155314179347906560,0
+# replay_done rows=1 wall_s=17
+==> r7806.15000000.pp2.err 0
+==> r7806.15000000.pp2.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,2,8043118,17,1155314179347906560,0
+# replay_done rows=1 wall_s=17
+==> r7806.15000000.pp3.err 0
+==> r7806.15000000.pp3.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,2,8043118,21,1155314179347906560,0
+# replay_done rows=1 wall_s=21
+==> r7806.15000000.pp4.err 0
+==> r7806.15000000.pp4.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,2,8043118,17,1155314179347906560,0
+# replay_done rows=1 wall_s=17
+==> r7806.done 19
+2 8043118 15000000
+==> r7806.third.A.15000000 117
+third,7806,5,97,97,2,9490418,5014157,28.83,1155314179347906560,0,clean,quads=95670,ttOverwrites=5296120,memoPower=22
+==> r7806.third.B.15000000 117
+third,7806,5,97,97,2,9490418,5014157,29.02,1155314179347906560,0,clean,quads=95670,ttOverwrites=5296120,memoPower=22
+==> r7806.third.done 34
+2 9490418 15000000 pair-identical
+==> r7807.15000000.pp1.err 0
+==> r7807.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,104,0,15000000,2,4906319,10,1227371635946881024,0
+# replay_done rows=1 wall_s=10
+==> r7807.15000000.pp2.err 0
+==> r7807.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,104,0,15000000,2,4906319,10,1227371635946881024,0
+# replay_done rows=1 wall_s=10
+==> r7807.15000000.pp3.err 0
+==> r7807.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,104,0,15000000,2,4906319,10,1227371635946881024,0
+# replay_done rows=1 wall_s=10
+==> r7807.15000000.pp4.err 0
+==> r7807.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,104,0,15000000,2,4906319,9,1227371635946881024,0
+# replay_done rows=1 wall_s=9
+==> r7807.done 19
+2 4906319 15000000
+==> r7807.third.A.15000000 119
+third,7807,5,104,104,2,5700446,3059582,17.18,1227371635946881024,0,clean,quads=95670,ttOverwrites=1545957,memoPower=22
+==> r7807.third.B.15000000 119
+third,7807,5,104,104,2,5700446,3059582,17.17,1227371635946881024,0,clean,quads=95670,ttOverwrites=1545957,memoPower=22
+==> r7807.third.done 34
+2 5700446 15000000 pair-identical
+==> r7808.15000000.pp1.err 0
+==> r7808.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,0,15000000,32,1155331634094997504,0
+# replay_done rows=1 wall_s=32
+==> r7808.15000000.pp2.err 0
+==> r7808.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,0,15000000,31,1155331634094997504,0
+# replay_done rows=1 wall_s=31
+==> r7808.15000000.pp3.err 0
+==> r7808.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,0,15000000,32,1155331634094997504,0
+# replay_done rows=1 wall_s=32
+==> r7808.15000000.pp4.err 0
+==> r7808.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,15000000,0,15000000,31,1155331634094997504,0
+# replay_done rows=1 wall_s=31
+==> r7808.30000000.pp1.err 0
+==> r7808.30000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,30000000,2,17886052,38,1155331634094997504,0
+# replay_done rows=1 wall_s=38
+==> r7808.30000000.pp2.err 0
+==> r7808.30000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,30000000,2,17886052,38,1155331634094997504,0
+# replay_done rows=1 wall_s=38
+==> r7808.30000000.pp3.err 0
+==> r7808.30000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,30000000,2,17886052,38,1155331634094997504,0
+# replay_done rows=1 wall_s=38
+==> r7808.30000000.pp4.err 0
+==> r7808.30000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,96,0,30000000,2,17886052,38,1155331634094997504,0
+# replay_done rows=1 wall_s=38
+==> r7808.done 20
+2 17886052 30000000
+==> r7808.third.A.15000000 126
+third,7808,5,96,96,0,15000001,7595456,43.85,1155331634094997504,0,runlimit:cap,quads=95670,ttOverwrites=10805688,memoPower=22
+==> r7808.third.A.30000000 120
+third,7808,5,96,96,2,21479253,10923584,63.65,1155331634094997504,0,clean,quads=95670,ttOverwrites=17284949,memoPower=22
+==> r7808.third.B.30000000 120
+third,7808,5,96,96,2,21479253,10923584,59.83,1155331634094997504,0,clean,quads=95670,ttOverwrites=17284949,memoPower=22
+==> r7808.third.done 35
+2 21479253 30000000 pair-identical
+==> r7809.15000000.pp1.err 0
+==> r7809.15000000.pp1.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,4522114,8,1155349226281041920,0
+# replay_done rows=1 wall_s=8
+==> r7809.15000000.pp2.err 0
+==> r7809.15000000.pp2.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,4522114,8,1155349226281041920,0
+# replay_done rows=1 wall_s=8
+==> r7809.15000000.pp3.err 0
+==> r7809.15000000.pp3.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,4522114,8,1155349226281041920,0
+# replay_done rows=1 wall_s=8
+==> r7809.15000000.pp4.err 0
+==> r7809.15000000.pp4.out 271
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,101,0,15000000,2,4522114,8,1155349226281041920,0
+# replay_done rows=1 wall_s=8
+==> r7809.done 19
+2 4522114 15000000
+==> r7809.third.A.15000000 119
+third,7809,5,101,101,2,5238481,2873922,15.35,1155349226281041920,0,clean,quads=95670,ttOverwrites=1136457,memoPower=22
+==> r7809.third.B.15000000 119
+third,7809,5,101,101,2,5238481,2873922,15.31,1155349226281041920,0,clean,quads=95670,ttOverwrites=1136457,memoPower=22
+==> r7809.third.done 34
+2 5238481 15000000 pair-identical
+==> r7810.15000000.pp1.err 0
+==> r7810.15000000.pp1.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,82,0,15000000,1,9887674,19,1155384410653130752,0
+# replay_done rows=1 wall_s=19
+==> r7810.15000000.pp2.err 0
+==> r7810.15000000.pp2.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,82,0,15000000,1,9887674,19,1155384410653130752,0
+# replay_done rows=1 wall_s=19
+==> r7810.15000000.pp3.err 0
+==> r7810.15000000.pp3.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,82,0,15000000,1,9887674,19,1155384410653130752,0
+# replay_done rows=1 wall_s=19
+==> r7810.15000000.pp4.err 0
+==> r7810.15000000.pp4.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,82,0,15000000,1,9887674,18,1155384410653130752,0
+# replay_done rows=1 wall_s=18
+==> r7810.done 19
+1 9887674 15000000
+==> r7810.third.A.15000000 118
+third,7810,5,82,82,1,11610837,6454687,33.88,1155384410653130752,0,clean,quads=95670,ttOverwrites=7416533,memoPower=22
+==> r7810.third.B.15000000 118
+third,7810,5,82,82,1,11610837,6454687,33.11,1155384410653130752,0,clean,quads=95670,ttOverwrites=7416533,memoPower=22
+==> r7810.third.done 35
+1 11610837 15000000 pair-identical
+==> r7811.15000000.pp1.err 0
+==> r7811.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,15000000,0,15000000,28,1155595516885663744,0
+# replay_done rows=1 wall_s=28
+==> r7811.15000000.pp2.err 0
+==> r7811.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,15000000,0,15000000,29,1155595516885663744,0
+# replay_done rows=1 wall_s=29
+==> r7811.15000000.pp3.err 0
+==> r7811.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,15000000,0,15000000,29,1155595516885663744,0
+# replay_done rows=1 wall_s=29
+==> r7811.15000000.pp4.err 0
+==> r7811.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,15000000,0,15000000,28,1155595516885663744,0
+# replay_done rows=1 wall_s=28
+==> r7811.30000000.pp1.err 0
+==> r7811.30000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,30000000,2,15738623,30,1155595516885663744,0
+# replay_done rows=1 wall_s=30
+==> r7811.30000000.pp2.err 0
+==> r7811.30000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,30000000,2,15738623,30,1155595516885663744,0
+# replay_done rows=1 wall_s=30
+==> r7811.30000000.pp3.err 0
+==> r7811.30000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,30000000,2,15738623,31,1155595516885663744,0
+# replay_done rows=1 wall_s=31
+==> r7811.30000000.pp4.err 0
+==> r7811.30000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,30000000,2,15738623,30,1155595516885663744,0
+# replay_done rows=1 wall_s=30
+==> r7811.done 20
+2 15738623 30000000
+==> r7811.third.A.15000000 126
+third,7811,5,88,88,0,15000001,8001209,41.45,1155595516885663744,0,runlimit:cap,quads=95670,ttOverwrites=10805687,memoPower=22
+==> r7811.third.A.30000000 120
+third,7811,5,88,88,2,18639799,10007150,53.02,1155595516885663744,0,clean,quads=95670,ttOverwrites=14445495,memoPower=22
+==> r7811.third.B.30000000 120
+third,7811,5,88,88,2,18639799,10007150,53.68,1155595516885663744,0,clean,quads=95670,ttOverwrites=14445495,memoPower=22
+==> r7811.third.done 35
+2 18639799 30000000 pair-identical
+==> r7812.15000000.pp1.err 0
+==> r7812.15000000.pp1.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,104,0,15000000,2,5962898,11,1155314041908953088,16
+# replay_done rows=1 wall_s=11
+==> r7812.15000000.pp2.err 0
+==> r7812.15000000.pp2.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,104,0,15000000,2,5962898,11,1155314041908953088,16
+# replay_done rows=1 wall_s=11
+==> r7812.15000000.pp3.err 0
+==> r7812.15000000.pp3.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,104,0,15000000,2,5962898,11,1155314041908953088,16
+# replay_done rows=1 wall_s=11
+==> r7812.15000000.pp4.err 0
+==> r7812.15000000.pp4.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,104,0,15000000,2,5962898,11,1155314041908953088,16
+# replay_done rows=1 wall_s=11
+==> r7812.done 19
+2 5962898 15000000
+==> r7812.third.A.15000000 120
+third,7812,5,104,104,2,7093914,3828417,20.66,1155314041908953088,16,clean,quads=95670,ttOverwrites=2902287,memoPower=22
+==> r7812.third.B.15000000 120
+third,7812,5,104,104,2,7093914,3828417,20.92,1155314041908953088,16,clean,quads=95670,ttOverwrites=2902287,memoPower=22
+==> r7812.third.done 34
+2 7093914 15000000 pair-identical
+==> r7813.15000000.pp1.err 0
+==> r7813.15000000.pp1.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,3434357,7,1155314041908953088,32
+# replay_done rows=1 wall_s=7
+==> r7813.15000000.pp2.err 0
+==> r7813.15000000.pp2.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,3434357,6,1155314041908953088,32
+# replay_done rows=1 wall_s=6
+==> r7813.15000000.pp3.err 0
+==> r7813.15000000.pp3.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,3434357,6,1155314041908953088,32
+# replay_done rows=1 wall_s=6
+==> r7813.15000000.pp4.err 0
+==> r7813.15000000.pp4.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,3434357,6,1155314041908953088,32
+# replay_done rows=1 wall_s=6
+==> r7813.done 19
+2 3434357 15000000
+==> r7813.third.A.15000000 119
+third,7813,5,102,102,2,3934487,2247266,11.94,1155314041908953088,32,clean,quads=95670,ttOverwrites=276014,memoPower=22
+==> r7813.third.B.15000000 119
+third,7813,5,102,102,2,3934487,2247266,11.69,1155314041908953088,32,clean,quads=95670,ttOverwrites=276014,memoPower=22
+==> r7813.third.done 34
+2 3934487 15000000 pair-identical
+==> r7814.15000000.pp1.err 0
+==> r7814.15000000.pp1.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,3396618,6,1155314041908953088,8192
+# replay_done rows=1 wall_s=6
+==> r7814.15000000.pp2.err 0
+==> r7814.15000000.pp2.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,3396618,6,1155314041908953088,8192
+# replay_done rows=1 wall_s=6
+==> r7814.15000000.pp3.err 0
+==> r7814.15000000.pp3.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,3396618,6,1155314041908953088,8192
+# replay_done rows=1 wall_s=6
+==> r7814.15000000.pp4.err 0
+==> r7814.15000000.pp4.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,3396618,6,1155314041908953088,8192
+# replay_done rows=1 wall_s=6
+==> r7814.done 19
+2 3396618 15000000
+==> r7814.third.A.15000000 121
+third,7814,5,109,109,2,3926356,2151493,12.25,1155314041908953088,8192,clean,quads=95670,ttOverwrites=270504,memoPower=22
+==> r7814.third.B.15000000 121
+third,7814,5,109,109,2,3926356,2151493,11.36,1155314041908953088,8192,clean,quads=95670,ttOverwrites=270504,memoPower=22
+==> r7814.third.done 34
+2 3926356 15000000 pair-identical
+==> r7815.15000000.pp1.err 0
+==> r7815.15000000.pp1.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,95,0,15000000,2,4176199,7,1155314041908953088,131072
+# replay_done rows=1 wall_s=7
+==> r7815.15000000.pp2.err 0
+==> r7815.15000000.pp2.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,95,0,15000000,2,4176199,7,1155314041908953088,131072
+# replay_done rows=1 wall_s=7
+==> r7815.15000000.pp3.err 0
+==> r7815.15000000.pp3.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,95,0,15000000,2,4176199,7,1155314041908953088,131072
+# replay_done rows=1 wall_s=7
+==> r7815.15000000.pp4.err 0
+==> r7815.15000000.pp4.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,95,0,15000000,2,4176199,8,1155314041908953088,131072
+# replay_done rows=1 wall_s=8
+==> r7815.done 19
+2 4176199 15000000
+==> r7815.third.A.15000000 121
+third,7815,5,95,95,2,4826471,2699860,14.42,1155314041908953088,131072,clean,quads=95670,ttOverwrites=812670,memoPower=22
+==> r7815.third.B.15000000 121
+third,7815,5,95,95,2,4826471,2699860,14.31,1155314041908953088,131072,clean,quads=95670,ttOverwrites=812670,memoPower=22
+==> r7815.third.done 34
+2 4826471 15000000 pair-identical
+==> r7816.15000000.pp1.err 0
+==> r7816.15000000.pp1.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4990439,9,1155314041908953088,64
+# replay_done rows=1 wall_s=9
+==> r7816.15000000.pp2.err 0
+==> r7816.15000000.pp2.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4990439,9,1155314041908953088,64
+# replay_done rows=1 wall_s=9
+==> r7816.15000000.pp3.err 0
+==> r7816.15000000.pp3.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4990439,9,1155314041908953088,64
+# replay_done rows=1 wall_s=9
+==> r7816.15000000.pp4.err 0
+==> r7816.15000000.pp4.out 272
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,4990439,9,1155314041908953088,64
+# replay_done rows=1 wall_s=9
+==> r7816.done 19
+2 4990439 15000000
+==> r7816.third.A.15000000 120
+third,7816,5,100,100,2,5788907,3167161,17.21,1155314041908953088,64,clean,quads=95670,ttOverwrites=1631112,memoPower=22
+==> r7816.third.B.15000000 120
+third,7816,5,100,100,2,5788907,3167161,17.18,1155314041908953088,64,clean,quads=95670,ttOverwrites=1631112,memoPower=22
+==> r7816.third.done 34
+2 5788907 15000000 pair-identical
+==> r7817.15000000.pp1.err 0
+==> r7817.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,8325602,16,1224979236083728640,131072
+# replay_done rows=1 wall_s=16
+==> r7817.15000000.pp2.err 0
+==> r7817.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,8325602,16,1224979236083728640,131072
+# replay_done rows=1 wall_s=16
+==> r7817.15000000.pp3.err 0
+==> r7817.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,8325602,16,1224979236083728640,131072
+# replay_done rows=1 wall_s=16
+==> r7817.15000000.pp4.err 0
+==> r7817.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,8325602,15,1224979236083728640,131072
+# replay_done rows=1 wall_s=15
+==> r7817.done 19
+2 8325602 15000000
+==> r7817.third.A.15000000 124
+third,7817,5,110,110,2,9832737,4995773,27.77,1224979236083728640,131072,clean,quads=95670,ttOverwrites=5638435,memoPower=22
+==> r7817.third.B.15000000 124
+third,7817,5,110,110,2,9832737,4995773,28.34,1224979236083728640,131072,clean,quads=95670,ttOverwrites=5638435,memoPower=22
+==> r7817.third.done 34
+2 9832737 15000000 pair-identical
+==> r7818.15000000.pp1.err 0
+==> r7818.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,8869173,17,1224979236083728896,131072
+# replay_done rows=1 wall_s=17
+==> r7818.15000000.pp2.err 0
+==> r7818.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,8869173,17,1224979236083728896,131072
+# replay_done rows=1 wall_s=17
+==> r7818.15000000.pp3.err 0
+==> r7818.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,8869173,17,1224979236083728896,131072
+# replay_done rows=1 wall_s=17
+==> r7818.15000000.pp4.err 0
+==> r7818.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,110,0,15000000,2,8869173,17,1224979236083728896,131072
+# replay_done rows=1 wall_s=17
+==> r7818.done 19
+2 8869173 15000000
+==> r7818.third.A.15000000 125
+third,7818,5,110,110,2,10521429,5224887,29.22,1224979236083728896,131072,clean,quads=95670,ttOverwrites=6327125,memoPower=22
+==> r7818.third.B.15000000 125
+third,7818,5,110,110,2,10521429,5224887,29.80,1224979236083728896,131072,clean,quads=95670,ttOverwrites=6327125,memoPower=22
+==> r7818.third.done 35
+2 10521429 15000000 pair-identical
+==> r7819.15000000.pp1.err 0
+==> r7819.15000000.pp1.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,84,0,15000000,1,4103300,7,1224979236083728384,131074
+# replay_done rows=1 wall_s=7
+==> r7819.15000000.pp2.err 0
+==> r7819.15000000.pp2.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,84,0,15000000,1,4103300,8,1224979236083728384,131074
+# replay_done rows=1 wall_s=8
+==> r7819.15000000.pp3.err 0
+==> r7819.15000000.pp3.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,84,0,15000000,1,4103300,7,1224979236083728384,131074
+# replay_done rows=1 wall_s=7
+==> r7819.15000000.pp4.err 0
+==> r7819.15000000.pp4.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,84,0,15000000,1,4103300,7,1224979236083728384,131074
+# replay_done rows=1 wall_s=7
+==> r7819.done 19
+1 4103300 15000000
+==> r7819.third.A.15000000 121
+third,7819,5,84,84,1,4729846,2611318,13.39,1224979236083728384,131074,clean,quads=95670,ttOverwrites=737006,memoPower=22
+==> r7819.third.B.15000000 121
+third,7819,5,84,84,1,4729846,2611318,13.44,1224979236083728384,131074,clean,quads=95670,ttOverwrites=737006,memoPower=22
+==> r7819.third.done 34
+1 4729846 15000000 pair-identical
+==> r7820.15000000.pp1.err 0
+==> r7820.15000000.pp1.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,0,15000000,29,1155314041908953088,4
+# replay_done rows=1 wall_s=29
+==> r7820.15000000.pp2.err 0
+==> r7820.15000000.pp2.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,0,15000000,28,1155314041908953088,4
+# replay_done rows=1 wall_s=28
+==> r7820.15000000.pp3.err 0
+==> r7820.15000000.pp3.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,0,15000000,28,1155314041908953088,4
+# replay_done rows=1 wall_s=28
+==> r7820.15000000.pp4.err 0
+==> r7820.15000000.pp4.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,0,15000000,28,1155314041908953088,4
+# replay_done rows=1 wall_s=28
+==> r7820.30000000.pp1.err 0
+==> r7820.30000000.pp1.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,30000000,2,17740624,34,1155314041908953088,4
+# replay_done rows=1 wall_s=34
+==> r7820.30000000.pp2.err 0
+==> r7820.30000000.pp2.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,30000000,2,17740624,33,1155314041908953088,4
+# replay_done rows=1 wall_s=33
+==> r7820.30000000.pp3.err 0
+==> r7820.30000000.pp3.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,30000000,2,17740624,35,1155314041908953088,4
+# replay_done rows=1 wall_s=35
+==> r7820.30000000.pp4.err 0
+==> r7820.30000000.pp4.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,30000000,2,17740624,35,1155314041908953088,4
+# replay_done rows=1 wall_s=35
+==> r7820.done 20
+2 17740624 30000000
+==> r7820.third.A.15000000 128
+third,7820,5,106,106,0,15000001,7549954,42.49,1155314041908953088,4,runlimit:cap,quads=95670,ttOverwrites=10805685,memoPower=22
+==> r7820.third.A.30000000 122
+third,7820,5,106,106,2,21074059,10636929,60.34,1155314041908953088,4,clean,quads=95670,ttOverwrites=16879755,memoPower=22
+==> r7820.third.B.30000000 122
+third,7820,5,106,106,2,21074059,10636929,59.24,1155314041908953088,4,clean,quads=95670,ttOverwrites=16879755,memoPower=22
+==> r7820.third.done 35
+2 21074059 30000000 pair-identical
+==> r7821.15000000.pp1.err 0
+==> r7821.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7202237,14,1224979236083729408,131072
+# replay_done rows=1 wall_s=14
+==> r7821.15000000.pp2.err 0
+==> r7821.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7202237,13,1224979236083729408,131072
+# replay_done rows=1 wall_s=13
+==> r7821.15000000.pp3.err 0
+==> r7821.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7202237,13,1224979236083729408,131072
+# replay_done rows=1 wall_s=13
+==> r7821.15000000.pp4.err 0
+==> r7821.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7202237,14,1224979236083729408,131072
+# replay_done rows=1 wall_s=14
+==> r7821.done 19
+2 7202237 15000000
+==> r7821.third.A.15000000 124
+third,7821,5,105,105,2,8471331,4361403,25.46,1224979236083729408,131072,clean,quads=95670,ttOverwrites=4277100,memoPower=22
+==> r7821.third.B.15000000 124
+third,7821,5,105,105,2,8471331,4361403,24.40,1224979236083729408,131072,clean,quads=95670,ttOverwrites=4277100,memoPower=22
+==> r7821.third.done 34
+2 8471331 15000000 pair-identical
+==> r7822.15000000.pp1.err 0
+==> r7822.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,5089195,10,1224979236083728384,131073
+# replay_done rows=1 wall_s=10
+==> r7822.15000000.pp2.err 0
+==> r7822.15000000.pp2.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,5089195,9,1224979236083728384,131073
+# replay_done rows=1 wall_s=9
+==> r7822.15000000.pp3.err 0
+==> r7822.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,5089195,10,1224979236083728384,131073
+# replay_done rows=1 wall_s=10
+==> r7822.15000000.pp4.err 0
+==> r7822.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,100,0,15000000,2,5089195,10,1224979236083728384,131073
+# replay_done rows=1 wall_s=10
+==> r7822.done 19
+2 5089195 15000000
+==> r7822.third.A.15000000 124
+third,7822,5,100,100,2,5940971,3129017,17.75,1224979236083728384,131073,clean,quads=95670,ttOverwrites=1771497,memoPower=22
+==> r7822.third.B.15000000 124
+third,7822,5,100,100,2,5940971,3129017,17.11,1224979236083728384,131073,clean,quads=95670,ttOverwrites=1771497,memoPower=22
+==> r7822.third.done 34
+2 5940971 15000000 pair-identical
+==> r7823.15000000.pp1.err 0
+==> r7823.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,8217353,16,1242993634593210368,131072
+# replay_done rows=1 wall_s=17
+==> r7823.15000000.pp2.err 0
+==> r7823.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,8217353,17,1242993634593210368,131072
+# replay_done rows=1 wall_s=17
+==> r7823.15000000.pp3.err 0
+==> r7823.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,8217353,16,1242993634593210368,131072
+# replay_done rows=1 wall_s=16
+==> r7823.15000000.pp4.err 0
+==> r7823.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,8217353,16,1242993634593210368,131072
+# replay_done rows=1 wall_s=16
+==> r7823.done 19
+2 8217353 15000000
+==> r7823.third.A.15000000 124
+third,7823,5,109,109,2,9596938,5028826,27.46,1242993634593210368,131072,clean,quads=95670,ttOverwrites=5402637,memoPower=22
+==> r7823.third.B.15000000 124
+third,7823,5,109,109,2,9596938,5028826,27.79,1242993634593210368,131072,clean,quads=95670,ttOverwrites=5402637,memoPower=22
+==> r7823.third.done 34
+2 9596938 15000000 pair-identical
+==> r7824.15000000.pp1.err 0
+==> r7824.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,5571836,10,1224979240378695680,131072
+# replay_done rows=1 wall_s=10
+==> r7824.15000000.pp2.err 0
+==> r7824.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,5571836,10,1224979240378695680,131072
+# replay_done rows=1 wall_s=10
+==> r7824.15000000.pp3.err 0
+==> r7824.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,5571836,10,1224979240378695680,131072
+# replay_done rows=1 wall_s=10
+==> r7824.15000000.pp4.err 0
+==> r7824.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,5571836,10,1224979240378695680,131072
+# replay_done rows=1 wall_s=10
+==> r7824.done 19
+2 5571836 15000000
+==> r7824.third.A.15000000 124
+third,7824,5,109,109,2,6547918,3459084,18.77,1224979240378695680,131072,clean,quads=95670,ttOverwrites=2359815,memoPower=22
+==> r7824.third.B.15000000 124
+third,7824,5,109,109,2,6547918,3459084,19.34,1224979240378695680,131072,clean,quads=95670,ttOverwrites=2359815,memoPower=22
+==> r7824.third.done 34
+2 6547918 15000000 pair-identical
+==> r7825.15000000.pp1.err 0
+==> r7825.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7721467,14,1224988032176750592,131072
+# replay_done rows=1 wall_s=14
+==> r7825.15000000.pp2.err 0
+==> r7825.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7721467,14,1224988032176750592,131072
+# replay_done rows=1 wall_s=14
+==> r7825.15000000.pp3.err 0
+==> r7825.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7721467,14,1224988032176750592,131072
+# replay_done rows=1 wall_s=14
+==> r7825.15000000.pp4.err 0
+==> r7825.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7721467,15,1224988032176750592,131072
+# replay_done rows=1 wall_s=15
+==> r7825.done 19
+2 7721467 15000000
+==> r7825.third.A.15000000 124
+third,7825,5,105,105,2,9042297,4687213,26.00,1224988032176750592,131072,clean,quads=95670,ttOverwrites=4848010,memoPower=22
+==> r7825.third.B.15000000 124
+third,7825,5,105,105,2,9042297,4687213,26.08,1224988032176750592,131072,clean,quads=95670,ttOverwrites=4848010,memoPower=22
+==> r7825.third.done 34
+2 9042297 15000000 pair-identical
+==> r7826.15000000.pp1.err 0
+==> r7826.15000000.pp1.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,108,0,15000000,2,4349345,7,1224979237157470208,131072
+# replay_done rows=1 wall_s=8
+==> r7826.15000000.pp2.err 0
+==> r7826.15000000.pp2.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,108,0,15000000,2,4349345,8,1224979237157470208,131072
+# replay_done rows=1 wall_s=8
+==> r7826.15000000.pp3.err 0
+==> r7826.15000000.pp3.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,108,0,15000000,2,4349345,8,1224979237157470208,131072
+# replay_done rows=1 wall_s=8
+==> r7826.15000000.pp4.err 0
+==> r7826.15000000.pp4.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,108,0,15000000,2,4349345,8,1224979237157470208,131072
+# replay_done rows=1 wall_s=8
+==> r7826.done 19
+2 4349345 15000000
+==> r7826.third.A.15000000 123
+third,7826,5,108,108,2,5040131,2708797,14.17,1224979237157470208,131072,clean,quads=95670,ttOverwrites=963344,memoPower=22
+==> r7826.third.B.15000000 123
+third,7826,5,108,108,2,5040131,2708797,14.62,1224979237157470208,131072,clean,quads=95670,ttOverwrites=963344,memoPower=22
+==> r7826.third.done 34
+2 5040131 15000000 pair-identical
+==> r7827.15000000.pp1.err 0
+==> r7827.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,6029967,11,1155314041908953088,8
+# replay_done rows=1 wall_s=11
+==> r7827.15000000.pp2.err 0
+==> r7827.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,6029967,11,1155314041908953088,8
+# replay_done rows=1 wall_s=11
+==> r7827.15000000.pp3.err 0
+==> r7827.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,6029967,11,1155314041908953088,8
+# replay_done rows=1 wall_s=11
+==> r7827.15000000.pp4.err 0
+==> r7827.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,6029967,11,1155314041908953088,8
+# replay_done rows=1 wall_s=11
+==> r7827.done 19
+2 6029967 15000000
+==> r7827.third.A.15000000 119
+third,7827,5,106,106,2,7036289,3748551,19.79,1155314041908953088,8,clean,quads=95670,ttOverwrites=2845110,memoPower=22
+==> r7827.third.B.15000000 119
+third,7827,5,106,106,2,7036289,3748551,20.22,1155314041908953088,8,clean,quads=95670,ttOverwrites=2845110,memoPower=22
+==> r7827.third.done 34
+2 7036289 15000000 pair-identical
+==> r7828.15000000.pp1.err 0
+==> r7828.15000000.pp1.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,3955127,7,1224981435106983936,131072
+# replay_done rows=1 wall_s=7
+==> r7828.15000000.pp2.err 0
+==> r7828.15000000.pp2.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,3955127,7,1224981435106983936,131072
+# replay_done rows=1 wall_s=7
+==> r7828.15000000.pp3.err 0
+==> r7828.15000000.pp3.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,3955127,7,1224981435106983936,131072
+# replay_done rows=1 wall_s=7
+==> r7828.15000000.pp4.err 0
+==> r7828.15000000.pp4.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,3955127,7,1224981435106983936,131072
+# replay_done rows=1 wall_s=7
+==> r7828.done 19
+2 3955127 15000000
+==> r7828.third.A.15000000 123
+third,7828,5,106,106,2,4568716,2515035,13.28,1224981435106983936,131072,clean,quads=95670,ttOverwrites=617222,memoPower=22
+==> r7828.third.B.15000000 123
+third,7828,5,106,106,2,4568716,2515035,13.27,1224981435106983936,131072,clean,quads=95670,ttOverwrites=617222,memoPower=22
+==> r7828.third.done 34
+2 4568716 15000000 pair-identical
+==> r7829.15000000.pp1.err 0
+==> r7829.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7628949,14,1229482835711098880,131072
+# replay_done rows=1 wall_s=14
+==> r7829.15000000.pp2.err 0
+==> r7829.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7628949,14,1229482835711098880,131072
+# replay_done rows=1 wall_s=14
+==> r7829.15000000.pp3.err 0
+==> r7829.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7628949,14,1229482835711098880,131072
+# replay_done rows=1 wall_s=14
+==> r7829.15000000.pp4.err 0
+==> r7829.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,7628949,14,1229482835711098880,131072
+# replay_done rows=1 wall_s=14
+==> r7829.done 19
+2 7628949 15000000
+==> r7829.third.A.15000000 124
+third,7829,5,105,105,2,8978911,4651251,25.79,1229482835711098880,131072,clean,quads=95670,ttOverwrites=4784634,memoPower=22
+==> r7829.third.B.15000000 124
+third,7829,5,105,105,2,8978911,4651251,25.96,1229482835711098880,131072,clean,quads=95670,ttOverwrites=4784634,memoPower=22
+==> r7829.third.done 34
+2 8978911 15000000 pair-identical
+==> r7830.15000000.pp1.err 0
+==> r7830.15000000.pp1.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4642200,9,1224979238231212032,131072
+# replay_done rows=1 wall_s=9
+==> r7830.15000000.pp2.err 0
+==> r7830.15000000.pp2.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4642200,9,1224979238231212032,131072
+# replay_done rows=1 wall_s=9
+==> r7830.15000000.pp3.err 0
+==> r7830.15000000.pp3.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4642200,8,1224979238231212032,131072
+# replay_done rows=1 wall_s=8
+==> r7830.15000000.pp4.err 0
+==> r7830.15000000.pp4.out 276
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4642200,8,1224979238231212032,131072
+# replay_done rows=1 wall_s=8
+==> r7830.done 19
+2 4642200 15000000
+==> r7830.third.A.15000000 124
+third,7830,5,105,105,2,5423378,2863541,15.68,1224979238231212032,131072,clean,quads=95670,ttOverwrites=1295953,memoPower=22
+==> r7830.third.B.15000000 124
+third,7830,5,105,105,2,5423378,2863541,15.76,1224979238231212032,131072,clean,quads=95670,ttOverwrites=1295953,memoPower=22
+==> r7830.third.done 34
+2 5423378 15000000 pair-identical
+==> r7831.15000000.pp1.err 0
+==> r7831.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,5572904,10,1224983634130239488,131072
+# replay_done rows=1 wall_s=10
+==> r7831.15000000.pp2.err 0
+==> r7831.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,5572904,10,1224983634130239488,131072
+# replay_done rows=1 wall_s=10
+==> r7831.15000000.pp3.err 0
+==> r7831.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,5572904,10,1224983634130239488,131072
+# replay_done rows=1 wall_s=10
+==> r7831.15000000.pp4.err 0
+==> r7831.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,106,0,15000000,2,5572904,10,1224983634130239488,131072
+# replay_done rows=1 wall_s=10
+==> r7831.done 19
+2 5572904 15000000
+==> r7831.third.A.15000000 124
+third,7831,5,106,106,2,6549756,3544471,18.65,1224983634130239488,131072,clean,quads=95670,ttOverwrites=2363477,memoPower=22
+==> r7831.third.B.15000000 124
+third,7831,5,106,106,2,6549756,3544471,18.92,1224983634130239488,131072,clean,quads=95670,ttOverwrites=2363477,memoPower=22
+==> r7831.third.done 34
+2 6549756 15000000 pair-identical
+==> r7832.15000000.pp1.err 0
+==> r7832.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,6653053,12,1233986435338469376,131072
+# replay_done rows=1 wall_s=12
+==> r7832.15000000.pp2.err 0
+==> r7832.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,6653053,12,1233986435338469376,131072
+# replay_done rows=1 wall_s=12
+==> r7832.15000000.pp3.err 0
+==> r7832.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,6653053,13,1233986435338469376,131072
+# replay_done rows=1 wall_s=13
+==> r7832.15000000.pp4.err 0
+==> r7832.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,6653053,13,1233986435338469376,131072
+# replay_done rows=1 wall_s=13
+==> r7832.done 19
+2 6653053 15000000
+==> r7832.third.A.15000000 124
+third,7832,5,105,105,2,7796880,4110497,23.21,1233986435338469376,131072,clean,quads=95670,ttOverwrites=3602997,memoPower=22
+==> r7832.third.B.15000000 124
+third,7832,5,105,105,2,7796880,4110497,22.93,1233986435338469376,131072,clean,quads=95670,ttOverwrites=3602997,memoPower=22
+==> r7832.third.done 34
+2 7796880 15000000 pair-identical
+==> r7833.15000000.pp1.err 0
+==> r7833.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,103,0,15000000,2,8800474,18,1224979236084252672,131072
+# replay_done rows=1 wall_s=18
+==> r7833.15000000.pp2.err 0
+==> r7833.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,103,0,15000000,2,8800474,17,1224979236084252672,131072
+# replay_done rows=1 wall_s=17
+==> r7833.15000000.pp3.err 0
+==> r7833.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,103,0,15000000,2,8800474,17,1224979236084252672,131072
+# replay_done rows=1 wall_s=17
+==> r7833.15000000.pp4.err 0
+==> r7833.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,103,0,15000000,2,8800474,17,1224979236084252672,131072
+# replay_done rows=1 wall_s=17
+==> r7833.done 19
+2 8800474 15000000
+==> r7833.third.A.15000000 125
+third,7833,5,103,103,2,10326300,5383614,29.45,1224979236084252672,131072,clean,quads=95670,ttOverwrites=6131997,memoPower=22
+==> r7833.third.B.15000000 125
+third,7833,5,103,103,2,10326300,5383614,29.68,1224979236084252672,131072,clean,quads=95670,ttOverwrites=6131997,memoPower=22
+==> r7833.third.done 35
+2 10326300 15000000 pair-identical
+==> r7834.15000000.pp1.err 0
+==> r7834.15000000.pp1.out 279
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,10312831,20,1224979236084776960,131072
+# replay_done rows=1 wall_s=20
+==> r7834.15000000.pp2.err 0
+==> r7834.15000000.pp2.out 279
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,10312831,20,1224979236084776960,131072
+# replay_done rows=1 wall_s=20
+==> r7834.15000000.pp3.err 0
+==> r7834.15000000.pp3.out 279
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,10312831,19,1224979236084776960,131072
+# replay_done rows=1 wall_s=19
+==> r7834.15000000.pp4.err 0
+==> r7834.15000000.pp4.out 279
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,109,0,15000000,2,10312831,19,1224979236084776960,131072
+# replay_done rows=1 wall_s=19
+==> r7834.done 20
+2 10312831 15000000
+==> r7834.third.A.15000000 125
+third,7834,5,109,109,2,12060123,6219432,35.12,1224979236084776960,131072,clean,quads=95670,ttOverwrites=7865819,memoPower=22
+==> r7834.third.B.15000000 125
+third,7834,5,109,109,2,12060123,6219432,35.70,1224979236084776960,131072,clean,quads=95670,ttOverwrites=7865819,memoPower=22
+==> r7834.third.done 35
+2 12060123 15000000 pair-identical
+==> r7835.15000000.pp1.err 0
+==> r7835.15000000.pp1.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,9850198,20,1191342838927917056,0
+# replay_done rows=1 wall_s=20
+==> r7835.15000000.pp2.err 0
+==> r7835.15000000.pp2.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,9850198,19,1191342838927917056,0
+# replay_done rows=1 wall_s=19
+==> r7835.15000000.pp3.err 0
+==> r7835.15000000.pp3.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,9850198,18,1191342838927917056,0
+# replay_done rows=1 wall_s=18
+==> r7835.15000000.pp4.err 0
+==> r7835.15000000.pp4.out 273
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,102,0,15000000,2,9850198,18,1191342838927917056,0
+# replay_done rows=1 wall_s=18
+==> r7835.done 19
+2 9850198 15000000
+==> r7835.third.A.15000000 120
+third,7835,5,102,102,2,11531243,5950449,32.30,1191342838927917056,0,clean,quads=95670,ttOverwrites=7336939,memoPower=22
+==> r7835.third.B.15000000 120
+third,7835,5,102,102,2,11531243,5950449,32.12,1191342838927917056,0,clean,quads=95670,ttOverwrites=7336939,memoPower=22
+==> r7835.third.done 35
+2 11531243 15000000 pair-identical
+==> r7836.15000000.pp1.err 0
+==> r7836.15000000.pp1.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4500714,8,1155314041908953088,16384
+# replay_done rows=1 wall_s=8
+==> r7836.15000000.pp2.err 0
+==> r7836.15000000.pp2.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4500714,8,1155314041908953088,16384
+# replay_done rows=1 wall_s=8
+==> r7836.15000000.pp3.err 0
+==> r7836.15000000.pp3.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4500714,8,1155314041908953088,16384
+# replay_done rows=1 wall_s=8
+==> r7836.15000000.pp4.err 0
+==> r7836.15000000.pp4.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,105,0,15000000,2,4500714,8,1155314041908953088,16384
+# replay_done rows=1 wall_s=8
+==> r7836.done 19
+2 4500714 15000000
+==> r7836.third.A.15000000 123
+third,7836,5,105,105,2,5218982,2841360,15.03,1155314041908953088,16384,clean,quads=95670,ttOverwrites=1120424,memoPower=22
+==> r7836.third.B.15000000 123
+third,7836,5,105,105,2,5218982,2841360,15.16,1155314041908953088,16384,clean,quads=95670,ttOverwrites=1120424,memoPower=22
+==> r7836.third.done 34
+2 5218982 15000000 pair-identical
+==> r7837.15000000.pp1.err 0
+==> r7837.15000000.pp1.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,4941520,9,1155314041908953088,32768
+# replay_done rows=1 wall_s=9
+==> r7837.15000000.pp2.err 0
+==> r7837.15000000.pp2.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,4941520,9,1155314041908953088,32768
+# replay_done rows=1 wall_s=9
+==> r7837.15000000.pp3.err 0
+==> r7837.15000000.pp3.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,4941520,9,1155314041908953088,32768
+# replay_done rows=1 wall_s=9
+==> r7837.15000000.pp4.err 0
+==> r7837.15000000.pp4.out 275
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,4941520,9,1155314041908953088,32768
+# replay_done rows=1 wall_s=9
+==> r7837.done 19
+2 4941520 15000000
+==> r7837.third.A.15000000 123
+third,7837,5,107,107,2,5838544,3267101,17.73,1155314041908953088,32768,clean,quads=95670,ttOverwrites=1676078,memoPower=22
+==> r7837.third.B.15000000 123
+third,7837,5,107,107,2,5838544,3267101,18.12,1155314041908953088,32768,clean,quads=95670,ttOverwrites=1676078,memoPower=22
+==> r7837.third.done 34
+2 5838544 15000000 pair-identical
+==> r7838.15000000.pp1.err 0
+==> r7838.15000000.pp1.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,2,3785423,7,1155314041908953088,65536
+# replay_done rows=1 wall_s=7
+==> r7838.15000000.pp2.err 0
+==> r7838.15000000.pp2.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,2,3785423,7,1155314041908953088,65536
+# replay_done rows=1 wall_s=7
+==> r7838.15000000.pp3.err 0
+==> r7838.15000000.pp3.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,2,3785423,6,1155314041908953088,65536
+# replay_done rows=1 wall_s=6
+==> r7838.15000000.pp4.err 0
+==> r7838.15000000.pp4.out 274
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,97,0,15000000,2,3785423,6,1155314041908953088,65536
+# replay_done rows=1 wall_s=6
+==> r7838.done 19
+2 3785423 15000000
+==> r7838.third.A.15000000 120
+third,7838,5,97,97,2,4339003,2429747,12.80,1155314041908953088,65536,clean,quads=95670,ttOverwrites=476777,memoPower=22
+==> r7838.third.B.15000000 120
+third,7838,5,97,97,2,4339003,2429747,12.65,1155314041908953088,65536,clean,quads=95670,ttOverwrites=476777,memoPower=22
+==> r7838.third.done 34
+2 4339003 15000000 pair-identical
+==> r7839.15000000.pp1.err 0
+==> r7839.15000000.pp1.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,5798727,11,1224979236085825536,131072
+# replay_done rows=1 wall_s=11
+==> r7839.15000000.pp2.err 0
+==> r7839.15000000.pp2.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,5798727,11,1224979236085825536,131072
+# replay_done rows=1 wall_s=11
+==> r7839.15000000.pp3.err 0
+==> r7839.15000000.pp3.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,5798727,11,1224979236085825536,131072
+# replay_done rows=1 wall_s=11
+==> r7839.15000000.pp4.err 0
+==> r7839.15000000.pp4.out 278
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,107,0,15000000,2,5798727,11,1224979236085825536,131072
+# replay_done rows=1 wall_s=11
+==> r7839.done 19
+2 5798727 15000000
+==> r7839.third.A.15000000 124
+third,7839,5,107,107,2,6805050,3606105,19.81,1224979236085825536,131072,clean,quads=95670,ttOverwrites=2614957,memoPower=22
+==> r7839.third.B.15000000 124
+third,7839,5,107,107,2,6805050,3606105,19.82,1224979236085825536,131072,clean,quads=95670,ttOverwrites=2614957,memoPower=22
+==> r7839.third.done 34
+2 6805050 15000000 pair-identical

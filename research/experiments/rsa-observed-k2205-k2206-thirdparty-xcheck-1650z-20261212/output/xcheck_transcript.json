@@ -1,0 +1,204 @@
+{
+  "kit": "rsa-observed-k2205-k2206-thirdparty-xcheck-1650z-20261212",
+  "date": "2026-12-12",
+  "verifier": "1400z long-term lane (third party, independent of the 1600z publishing session)",
+  "targets": [
+    {
+      "item": "K2205",
+      "experiment": "research/experiments/parabola-zerosum-20261212",
+      "status": "observed"
+    },
+    {
+      "item": "K2206",
+      "experiment": "research/experiments/eisenstein-rsa-20261212",
+      "status": "observed"
+    }
+  ],
+  "X1_input_pins": {
+    "method": "published files fetched via GitHub API; local copies verified byte-exact against git blob SHA1",
+    "pins": {
+      "research/experiments/parabola-zerosum-20261212/geom.py": "54fb503ab86c45311e461308f9dea1827d698291",
+      "research/experiments/parabola-zerosum-20261212/rsa_parabola.py": "112f38fec6506527cbaa18b49002624f4cbc1284",
+      "research/experiments/parabola-zerosum-20261212/test_geom.py": "ee3ee75abd43f63c76b703db2a6a54d587e382bc",
+      "research/experiments/eisenstein-rsa-20261212/rsa_eis.py": "f6f9c55aac1d6462494ce6f8ab0ae30ce8f7154b",
+      "research/experiments/eisenstein-lattice-20261212/geom.py": "fa0530a4fc0f35d7ac0bb44be9439a5b994c713b"
+    },
+    "result": "PASS (5/5 byte-exact)"
+  },
+  "X2_rerun_byte_exact": {
+    "K2205_parabola": {
+      "command": "python3 rsa_parabola.py (seed 20261212, fixed by script)",
+      "runtime_s": 2.1,
+      "output_sha256": "a6e2c66d72851315d8c13c4447cb1a1dc99fd301a7e5f2f7520f958ae5dd3088",
+      "published_pin_sha256": "a6e2c66d72851315d8c13c4447cb1a1dc99fd301a7e5f2f7520f958ae5dd3088",
+      "result": "MATCH (byte-exact)",
+      "stdout_stats": {
+        "8": {
+          "trials": 3000,
+          "mean": 7.7,
+          "sd": 0.96,
+          "min": 6,
+          "med": 7,
+          "max": 10
+        },
+        "12": {
+          "trials": 3000,
+          "mean": 9.56,
+          "sd": 1.54,
+          "min": 7,
+          "med": 9,
+          "max": 14
+        },
+        "16": {
+          "trials": 2000,
+          "mean": 11.14,
+          "sd": 2.03,
+          "min": 8,
+          "med": 11,
+          "max": 18
+        },
+        "20": {
+          "trials": 2000,
+          "mean": 12.76,
+          "sd": 2.66,
+          "min": 9,
+          "med": 12,
+          "max": 22
+        },
+        "30": {
+          "trials": 1500,
+          "mean": 15.76,
+          "sd": 3.69,
+          "min": 11,
+          "med": 15,
+          "max": 32
+        },
+        "40": {
+          "trials": 1500,
+          "mean": 18.54,
+          "sd": 4.8,
+          "min": 12,
+          "med": 17,
+          "max": 41
+        }
+      }
+    },
+    "K2206_eisenstein": {
+      "command": "python3 rsa_eis.py (seed 20261212, fixed by script)",
+      "runtime_s": 143.1,
+      "output_sha256": "1c9c89ae6714bdc7d48577a365fe52a90834799d8d09e791ce96a24fa46fe31c",
+      "published_pin_sha256": "1c9c89ae6714bdc7d48577a365fe52a90834799d8d09e791ce96a24fa46fe31c",
+      "result": "MATCH (byte-exact)",
+      "stdout_stats": {
+        "4": {
+          "points": 16,
+          "forbidden": 142,
+          "trials": 3000,
+          "mean": 6.6,
+          "sd": 0.52,
+          "min": 5,
+          "med": 7,
+          "max": 7
+        },
+        "5": {
+          "points": 25,
+          "forbidden": 642,
+          "trials": 3000,
+          "mean": 8.05,
+          "sd": 0.66,
+          "min": 6,
+          "med": 8,
+          "max": 10
+        },
+        "6": {
+          "points": 36,
+          "forbidden": 2250,
+          "trials": 2000,
+          "mean": 9.38,
+          "sd": 0.76,
+          "min": 7,
+          "med": 9,
+          "max": 12
+        },
+        "7": {
+          "points": 49,
+          "forbidden": 6317,
+          "trials": 1500,
+          "mean": 10.72,
+          "sd": 0.81,
+          "min": 7,
+          "med": 11,
+          "max": 13
+        },
+        "8": {
+          "points": 64,
+          "forbidden": 14066,
+          "trials": 1200,
+          "mean": 12.38,
+          "sd": 0.91,
+          "min": 9,
+          "med": 12,
+          "max": 16
+        }
+      }
+    }
+  },
+  "X3_independent_axes": {
+    "K2205_test_geom": {
+      "command": "python3 test_geom.py",
+      "result": "PASS (2 tests OK)",
+      "detail": "primary zero-sum predicate == independent circle-determinant predicate on ALL quads of parabola boards n=3..6, plus 4 hand cases"
+    },
+    "K2206_indep_forbidden_counter": {
+      "command": "python3 scripts/count_forbidden_indep.py 4 8",
+      "implementation": "all-integer Bareiss 4x4 determinant on scaled rows [2i+j, j, i^2+ij+j^2, 1]; independent of geom.py",
+      "expected_from_published": {
+        "4": 142,
+        "5": 642,
+        "6": 2250,
+        "7": 6317,
+        "8": 14066
+      },
+      "computed": {
+        "4": 142,
+        "5": 642,
+        "6": 2250,
+        "7": 6317,
+        "8": 14066
+      },
+      "breakdown": {
+        "4": {
+          "collinear": 10,
+          "cocircular": 132
+        },
+        "5": {
+          "collinear": 64,
+          "cocircular": 578
+        },
+        "6": {
+          "collinear": 234,
+          "cocircular": 2016
+        },
+        "7": {
+          "collinear": 660,
+          "cocircular": 5657
+        },
+        "8": {
+          "collinear": 1524,
+          "cocircular": 12542
+        }
+      },
+      "result": "PASS (5/5 exact match)"
+    }
+  },
+  "verdict": {
+    "X1": "PASS",
+    "X2_K2205": "PASS",
+    "X2_K2206": "PASS",
+    "X3_K2205": "PASS",
+    "X3_K2206": "PASS",
+    "overall": "XCHECK_RSA OK=5 BAD=0",
+    "note": "Both items are status: observed (statistical observations with fixed seed). This kit confirms determinism and byte-exact reproducibility of the published outputs and adds independent-implementation confirmation of the underlying predicates/counts. It is NOT a theorem proof."
+  },
+  "environment": "python3 (CPython 3.12), single core; X5=(8,8)@16 colprof5 job was running concurrently during the eisenstein rerun (wall time inflated, results unaffected: node counts and RNG streams are independent of scheduling)"
+}

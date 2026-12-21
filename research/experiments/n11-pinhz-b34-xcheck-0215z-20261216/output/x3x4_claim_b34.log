@@ -1,0 +1,24 @@
+PASS X3: original claim d9f110ea 01:25:06Z < PINHZ34_START | start=01:25:22
+PASS X3: reclaim claim 536b151b 02:12:45Z < PINHZ34_RECLAIM_START | start=02:13:23
+PASS X3: bank done rows == claim rows {44301,15854,48688,61005,9147,11142} | [9147, 11142, 15854, 44301, 48688, 61005]
+PASS X3: b34 rows disjoint from b35 claim set
+PASS X3: b34 rows disjoint from 30M claim set
+PASS X3: b35 and 30M claim sets disjoint
+PASS X3: r44301 worklist key/legal/s5/class verbatim vs claim | key=1152921505143717888:1082368 legal=82 s5=752770 class=23434
+PASS X3: r44301 class 23434 UNSTAGED
+PASS X3: r15854 worklist key/legal/s5/class verbatim vs claim | key=1152921504607928320:67584 legal=82 s5=810370 class=26881
+PASS X3: r15854 class 26881 UNSTAGED
+PASS X3: r48688 worklist key/legal/s5/class verbatim vs claim | key=1155454779397243136:16777216 legal=88 s5=520555 class=15446
+PASS X3: r48688 class 15446 UNSTAGED
+PASS X3: r61005 worklist key/legal/s5/class verbatim vs claim | key=1152921509455462400:32768 legal=85 s5=922258 class=31604
+PASS X3: r61005 class 31604 UNSTAGED
+PASS X3: r9147 worklist key/legal/s5/class verbatim vs claim | key=1153202979583557889:16777216 legal=88 s5=493942 class=34767
+PASS X3: r9147 class 34767 UNSTAGED
+PASS X3: r11142 worklist key/legal/s5/class verbatim vs claim | key=1152921779484819456:4100 legal=90 s5=273740 class=8861
+PASS X3: r11142 class 8861 UNSTAGED
+PASS X3: fleet pin host_bin | 36542394eb3f7ab0
+PASS X3: fleet pin third_impl.js | 08ea958ff59c3234
+PASS X3: measure.log bin/third pins == fleet pin prefixes
+PASS X4: b34 gate nodes ascending [11138285, 11337927, 11526355, 11566423, 11579026, 11598999] | max=11598999 < b35 min 11920289
+PASS X4: r61005 gate 4/4 node-exact (pp1-4 identical, regenerated raws included) | 85,0,15000000,1,11566423
+X3X4B34_OK checks=23 BAD=0

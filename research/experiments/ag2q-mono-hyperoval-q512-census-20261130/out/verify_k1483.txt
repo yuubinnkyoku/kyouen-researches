@@ -1,0 +1,13 @@
+CHECK 01 second modulus found: poly=515 (0b1000000011) Rabin-irreducible: OK
+CHECK 02 gf(2^9) second modulus, primitive g=7: OK
+WITNESS-CLASSIFICATION gcd-fails=78 slope-fails=404 total-nonmembers=482
+CHECK 03 census (2nd modulus, slope-injectivity) == probe census (27 exponents): OK
+CHECK 04 full triple enumeration C(514,3) bad=0: d=2: OK
+CHECK 05 full triple enumeration C(514,3) bad=0: d=6: OK
+CHECK 06 full triple enumeration C(514,3) bad=0: d=160: OK
+CHECK 07 full triple enumeration C(514,3) bad=0: d=412: OK
+CHECK 08 full triple enumeration C(514,3) bad=0: d=34: OK
+CHECK 09 full triple enumeration C(514,3) bad=0: d=496: OK
+CHECK 10 inverse closure under d -> d^-1 mod 511: OK
+CHECK 11 classical members present: translations x6 + Segre 6 + Glynn 160,100 + CN3 510: OK
+VERIFY K1483 ALL_OK checks=11

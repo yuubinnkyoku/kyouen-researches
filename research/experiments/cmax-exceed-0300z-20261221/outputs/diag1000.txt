@@ -1,0 +1,9 @@
+J=1000  Klo even/odd: 500/500  gap Klo-Khi: {"0":300,"1":700}  phaseIdFails=0
+BAD_c (even Klo): h_lo fires 1 j=[375] | h_hi fires 500 j=[3,4,5,8,9,10,13,14,15,19,20,24,25,29,30,31,34,35,36,39,40,41,45,46,50,51,55,56,57,60,61,62,65,66,67,71,72,76,77,81] | JOINT 1
+BAD_s (odd Klo):  h_lo fires 0 j=[] | h_hi fires 500 j=[1,2,6,7,11,12,16,17,18,21,22,23,26,27,28,32,33,37,38,42,43,44,47,48,49,52,53,54,58,59,63,64,68,69,70,73,74,75,78,79] | JOINT 0
+margins: cLo=-2.9167e-8 cHi=-8.9330e-2 sLo=2.2250e-8 sHi=-7.6882e-2 (all are cos-thr minus T; negative = fire)
+PROVED-blocked minimal offsets hold (h_lo side): c-odd min margin=7.8751e-5 (j=982)  s-even min margin=7.8569e-5 (j=995); h_hi side alive margins: c-odd min -8.9330e-2  s-even min -5.6310e-2
+step/u^2 min ratio = 5.4540 at j=1,k=14 (PROVED chain needs >= 4.2; windows: c-odd 1.53, c-tail-m2 3.78, s-even 0.28)
+tail EXACT interval tests: c-exceed 1 ["375:1651:r826"] | s-exceed 0 []
+tail h_lo margins: c-side min -2.9167e-8 at j=375,k=1651,m=1 | s-side min(holeL-r_s) -1.1940e+3 at j=1000,k=3151860
+birth: odd OK 500, even+cover OK 500, cover FAIL 0, other 0; cover min margin 8.1582e-8 (j=554)

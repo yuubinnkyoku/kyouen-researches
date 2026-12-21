@@ -1,0 +1,173 @@
+n_points: 400
+n_lines: 400
+line_sizes: [8]
+lines_per_point_set: [8]
+lines_distinct: True
+collinearity_iff_B0_mismatches: 0
+n_pairs_with_B0: 11200
+expected_pairs_with_B0: 11200
+points_collinear_per_point: [56]
+per_point_total_other_points: 399
+radical_points: []
+pair_span_mismatch: 0
+gq_axiom_violations: 0
+max_common_points_point_vs_disjoint_line: 1
+
+=== m = 1 ===
+encoded 400 lines, 400 vars, 800 clauses in 0.00s
+{
+  "m": 1,
+  "solver": "Minicard (PySAT native cardinality, add_atmost)",
+  "encoding": "per line: at_most(lits, m) + at_most(negated lits, q+1-m)",
+  "num_vars": 400,
+  "num_clauses_after_encode": 784,
+  "time_limit_s": 300.0,
+  "wall_time_s": 17.246,
+  "status": "UNSAT",
+  "interrupted": false,
+  "solver_self_time_s": 0.0,
+  "accum_stats": {
+    "conflicts": 763771,
+    "decisions": 960758,
+    "propagations": 47720848,
+    "restarts": 1604
+  }
+}
+
+=== m = 2 ===
+encoded 400 lines, 400 vars, 800 clauses in 0.00s
+{
+  "m": 2,
+  "solver": "Minicard (PySAT native cardinality, add_atmost)",
+  "encoding": "per line: at_most(lits, m) + at_most(negated lits, q+1-m)",
+  "num_vars": 400,
+  "num_clauses_after_encode": 800,
+  "time_limit_s": 300.0,
+  "wall_time_s": 68.861,
+  "status": "SAT",
+  "interrupted": false,
+  "solver_self_time_s": 0.0,
+  "accum_stats": {
+    "conflicts": 3193828,
+    "decisions": 3989375,
+    "propagations": 195855779,
+    "restarts": 5629
+  },
+  "witness_point_indices": [
+    2,
+    3,
+    9,
+    10,
+    11,
+    13,
+    15,
+    16,
+    17,
+    21,
+    29,
+    40,
+    46,
+    47,
+    48,
+    49,
+    59,
+    60,
+    67,
+    70,
+    73,
+    77,
+    82,
+    84,
+    87,
+    88,
+    96,
+    98,
+    101,
+    103,
+    106,
+    118,
+    119,
+    124,
+    132,
+    133,
+    134,
+    141,
+    145,
+    146,
+    147,
+    150,
+    152,
+    154,
+    157,
+    162,
+    163,
+    169,
+    173,
+    174,
+    175,
+    178,
+    183,
+    184,
+    190,
+    192,
+    194,
+    195,
+    205,
+    210,
+    211,
+    222,
+    236,
+    237,
+    244,
+    256,
+    258,
+    262,
+    267,
+    271,
+    273,
+    274,
+    276,
+    277,
+    282,
+    286,
+    287,
+    295,
+    297,
+    302,
+    308,
+    310,
+    311,
+    314,
+    322,
+    323,
+    324,
+    332,
+    335,
+    344,
+    346,
+    348,
+    349,
+    352,
+    354,
+    363,
+    375,
+    377,
+    390,
+    397
+  ],
+  "witness_verification": {
+    "size": 100,
+    "expected_size_50m": 100,
+    "size_ok": true,
+    "num_lines": 400,
+    "per_line_count_histogram": {
+      "2": 400
+    },
+    "all_lines_exactly_m": true,
+    "points_in_S": 100,
+    "min_count": 2,
+    "max_count": 2
+  }
+}
+
+wrote out_step1.json

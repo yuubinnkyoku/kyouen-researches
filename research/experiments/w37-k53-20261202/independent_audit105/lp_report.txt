@@ -1,0 +1,8 @@
+PASS	cover LP primal z=1/8 feasible, value 50	50
+PASS	cover LP dual y=1/8 feasible, value 50 (=> LP_cover = 50)	50
+PASS	pack LP primal x=7/8 feasible (<=7 per point, <=1), value 350	350
+PASS	pack LP dual w=1/8 feasible (>=1 per line), value 7*50 = 350 (=> LP_pack = 350)	350
+PASS	LP_pack = 400 - LP_cover	(Fraction(350, 1), Fraction(350, 1))
+PASS	gap to tau: tau >= 53 (Klein-Metsch) so 53 - 50 = 3 is pure integrality	3
+PASS	HiGHS: min cover = 50	49.99999999999967
+PASS	HiGHS: max pack = 350	349.9999999999997

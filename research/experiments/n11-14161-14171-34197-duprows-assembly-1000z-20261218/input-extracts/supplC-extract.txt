@@ -1,0 +1,25 @@
+# verbatim extract of research/experiments/n11-dup-group-supplement-c-25groups-0730z-20261209/output/verify-run1.txt
+# (26,356 bytes / 209 lines at fetch 2026-12-18; ends SUPPC_OK=208 SUPPC_BAD=0)
+# only the 5 pairs consumed by this kit are included; every included line is
+# byte-identical to the published file.
+PASS r5786(14161)==r5902(14168)-key key 1152921504606847008:67108930 legal 104 identical in pinned worklist (classes 14161/14168)
+PASS r5786(14161)==r5902(14168)-gate-done gate .done '2 8010719 15000000' both sides LOSS(2) @8,010,719 @15M
+PASS r5786(14161)==r5902(14168)-third-done third .done '2 9523143 15000000 pair-identical' both sides
+PASS r5786(14161)==r5902(14168)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+PASS r2771(14171)==r5793(14161)-key key 1152921504606847008:70368744177730 legal 98 identical in pinned worklist (classes 14171/14161)
+PASS r2771(14171)==r5793(14161)-gate-done gate .done '1 5365380 15000000' both sides WIN(1) @5,365,380 @15M
+PASS r2771(14171)==r5793(14161)-third-done third .done '1 6297761 15000000 pair-identical' both sides
+PASS r2771(14171)==r5793(14161)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+PASS r1280(12857)==r2742(14171)-key key 1152921504607895584:70368744177666 legal 84 identical in pinned worklist (classes 12857/14171)
+PASS r1280(12857)==r2742(14171)-gate-done gate .done '2 3829414 15000000' both sides LOSS(2) @3,829,414 @15M
+PASS r1280(12857)==r2742(14171)-third-done third .done '2 4316276 15000000 pair-identical' both sides
+PASS r1280(12857)==r2742(14171)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+PASS r1174(34263)==r3054(34197)-key key 1152921505680592897:67108864 legal 84 identical in pinned worklist (classes 34263/34197)
+PASS r1174(34263)==r3054(34197)-gate-done gate .done '2 2853238 15000000' both sides LOSS(2) @2,853,238 @15M
+PASS r1174(34263)==r3054(34197)-third-done third .done '2 3244254 15000000 pair-identical' both sides
+PASS r1174(34263)==r3054(34197)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+PASS r659(16513)==r3013(34197)-key key 1153202980657299457:67108864 legal 82 identical in pinned worklist (classes 16513/34197)
+PASS r659(16513)==r3013(34197)-gate-done gate .done '1 6674221 15000000' both sides WIN(1) @6,674,221 @15M
+PASS r659(16513)==r3013(34197)-third-done third .done '1 7828962 15000000 pair-identical' both sides
+PASS r659(16513)==r3013(34197)-FULLY-VERIFIED upgraded to fully-verified dup pair (gate two-lane node-exact + third pair-identical both lanes + cross-lane third raw identity)
+SUPPC_OK=208 SUPPC_BAD=0

@@ -1,0 +1,76 @@
+{
+  "all_pass": false,
+  "n_checks": 14,
+  "checks": [
+    {
+      "name": "census_full_matches_wave1_k6",
+      "ok": false,
+      "detail": "L(0..6) と EDGES(0..6) を wave 1 出力と照合"
+    },
+    {
+      "name": "census_full_matches_wave1_k7",
+      "ok": false,
+      "detail": "L(0..7) と EDGES(0..7) を wave 1 出力と照合"
+    },
+    {
+      "name": "census_full_matches_wave1_k8",
+      "ok": false,
+      "detail": "L(0..8) と EDGES(0..8) を wave 1 出力と照合"
+    },
+    {
+      "name": "census_full_matches_wave1_k9",
+      "ok": false,
+      "detail": "L(0..9) と EDGES(0..9) を wave 1 出力と照合"
+    },
+    {
+      "name": "identity_edges_equals_kplus1_L",
+      "ok": false,
+      "detail": "census 出力が空（実行中の可能性）"
+    },
+    {
+      "name": "maximal_parity_recorded",
+      "ok": true,
+      "detail": "極大層=[] パリティ=[] 一様=True (K1298 (b) 条件。一様なら G(S)=(p-|S|) mod 2 が全局面で確定)"
+    },
+    {
+      "name": "census_total_sum",
+      "ok": false,
+      "detail": "census 出力が空（実行中の可能性）"
+    },
+    {
+      "name": "burnside_s2_divisibility",
+      "ok": true,
+      "detail": "DIVISIBILITY_BAD=0"
+    },
+    {
+      "name": "orbitdecomp_s2_flags",
+      "ok": true,
+      "detail": "DIV_BAD=0 SIG_INV_BAD=0"
+    },
+    {
+      "name": "burnside_vs_unionfind_s2",
+      "ok": true,
+      "detail": "層別軌道数の一致（不一致: []）。2 つの独立算法"
+    },
+    {
+      "name": "burnside_s3_divisibility",
+      "ok": true,
+      "detail": "DIVISIBILITY_BAD=0"
+    },
+    {
+      "name": "orbitdecomp_s3_flags",
+      "ok": true,
+      "detail": "DIV_BAD=0 SIG_INV_BAD=0"
+    },
+    {
+      "name": "burnside_vs_unionfind_s3",
+      "ok": true,
+      "detail": "層別軌道数の一致（不一致: []）。2 つの独立算法"
+    },
+    {
+      "name": "s2_orbit_sig_table_matches_wave1_extsig",
+      "ok": true,
+      "detail": "(k, sig) ごとの状態数が wave 1 extsig の 16 クラス表と完全一致（差分 0 件）"
+    }
+  ]
+}

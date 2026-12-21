@@ -1,0 +1,58 @@
+kc2_mod12qp_verify: N_key(1,0,2) / N_key(1,1,2) period-12 degree-3 QP, s=2..46
+=== N_key(1,0,2)  shared c3 = 13/8 ===
+r= 0 q2=   -23/3 q1=     89/6 q0=      -12  in-sample 3 pts OK
+r= 1 q2= -163/24 q1=   205/24 q0=    -27/8  in-sample 3 pts OK
+r= 2 q2=   -23/3 q1=     85/6 q0=    -32/3  in-sample 4 pts OK
+r= 3 q2= -163/24 q1=   221/24 q0=    -19/8  in-sample 4 pts OK
+r= 4 q2=   -23/3 q1=     85/6 q0=      -10  in-sample 4 pts OK
+r= 5 q2= -163/24 q1=   205/24 q0=   -97/24  in-sample 3 pts OK
+r= 6 q2=   -23/3 q1=     89/6 q0=      -12  in-sample 3 pts OK
+r= 7 q2= -163/24 q1=   205/24 q0=     -3/8  in-sample 3 pts OK
+r= 8 q2=   -23/3 q1=     85/6 q0=    -32/3  in-sample 3 pts OK
+r= 9 q2= -163/24 q1=   221/24 q0=    -43/8  in-sample 3 pts OK
+r=10 q2=   -23/3 q1=     85/6 q0=      -10  in-sample 3 pts OK
+r=11 q2= -163/24 q1=   205/24 q0=   -25/24  in-sample 3 pts OK
+PRED s=41 (r=5) N_key(1,0,2) = 100926  actual 100926  EXACT
+PRED s=42 (r=6) N_key(1,0,2) = 107480  actual 107480  EXACT
+PRED s=43 (r=7) N_key(1,0,2) = 117008  actual 117008  EXACT
+PRED s=44 (r=8) N_key(1,0,2) = 124194  actual 124194  EXACT
+PRED s=45 (r=9) N_key(1,0,2) = 134734  actual 134734  EXACT
+PRED s=46 (r=10) N_key(1,0,2) = 142590  actual 142590  EXACT
+coefficient minimal periods: q2: 2  q1: 6  q0: 12
+N_key(1,0,2): in-sample ALL OK  out-of-sample 41..46 ALL 6 EXACT
+=== N_key(1,1,2)  shared c3 = 11/3 ===
+r= 0 q2=   -35/2 q1=       33 q0=      -24  in-sample 3 pts OK
+r= 1 q2=   -53/4 q1=     91/6 q0=   -67/12  in-sample 3 pts OK
+r= 2 q2=   -35/2 q1=     95/3 q0=    -68/3  in-sample 4 pts OK
+r= 3 q2=   -53/4 q1=     33/2 q0=    -21/4  in-sample 4 pts OK
+r= 4 q2=   -35/2 q1=     95/3 q0=    -64/3  in-sample 4 pts OK
+r= 5 q2=   -53/4 q1=     91/6 q0=   -83/12  in-sample 3 pts OK
+r= 6 q2=   -35/2 q1=       33 q0=      -24  in-sample 3 pts OK
+r= 7 q2=   -53/4 q1=     91/6 q0=   -31/12  in-sample 3 pts OK
+r= 8 q2=   -35/2 q1=     95/3 q0=    -68/3  in-sample 3 pts OK
+r= 9 q2=   -53/4 q1=     33/2 q0=    -33/4  in-sample 3 pts OK
+r=10 q2=   -35/2 q1=     95/3 q0=    -64/3  in-sample 3 pts OK
+r=11 q2=   -53/4 q1=     91/6 q0=   -47/12  in-sample 3 pts OK
+PRED s=41 (r=5) N_key(1,1,2) = 231052  actual 231052  EXACT
+PRED s=42 (r=6) N_key(1,1,2) = 242148  actual 242148  EXACT
+PRED s=43 (r=7) N_key(1,1,2) = 267676  actual 267676  EXACT
+PRED s=44 (r=8) N_key(1,1,2) = 279832  actual 279832  EXACT
+PRED s=45 (r=9) N_key(1,1,2) = 308028  actual 308028  EXACT
+PRED s=46 (r=10) N_key(1,1,2) = 321304  actual 321304  EXACT
+coefficient minimal periods: q2: 2  q1: 6  q0: 12
+N_key(1,1,2): in-sample ALL OK  out-of-sample 41..46 ALL 6 EXACT
+B_comp3 r= 0 q2=-311/2 q1=290 q0=-216  3 pts OK
+B_comp3 r= 1 q2=-112 q1=463/4 q0=-93/2  3 pts OK
+B_comp3 r= 2 q2=-311/2 q1=274 q0=-196  4 pts OK
+B_comp3 r= 3 q2=-112 q1=527/4 q0=-75/2  4 pts OK
+B_comp3 r= 4 q2=-311/2 q1=274 q0=-180  4 pts OK
+B_comp3 r= 5 q2=-112 q1=463/4 q0=-125/2  4 pts OK
+B_comp3 r= 6 q2=-311/2 q1=290 q0=-216  4 pts OK
+B_comp3 r= 7 q2=-112 q1=463/4 q0=-3/2  4 pts OK
+B_comp3 r= 8 q2=-311/2 q1=274 q0=-196  4 pts OK
+B_comp3 r= 9 q2=-112 q1=527/4 q0=-165/2  4 pts OK
+B_comp3 r=10 q2=-311/2 q1=274 q0=-180  4 pts OK
+B_comp3 r=11 q2=-112 q1=463/4 q0=-35/2  3 pts OK
+B_comp3 (period-12 degree-3 QP, shared c3=171/4): ALL s=2..46 OK
+B_comp3 s=41..46: 2762784,2904924,3196812,3352428,3674640,3844500
+DONE

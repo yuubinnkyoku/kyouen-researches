@@ -1,0 +1,135 @@
+===== 3,3,3: maximal witnesses
+-- size 10: rc=0
+safety: |S|=10 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 7: rc=0
+safety: |S|=7 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 8: rc=0
+safety: |S|=8 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 9: rc=0
+safety: |S|=9 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+===== 3,3,3: guard witnesses
+-- rho3 size size10: rc=1
+safety: |S|=10 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho3 size size9: rc=1
+safety: |S|=9 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+===== 2,3,5: maximal witnesses
+-- size 10: rc=0
+safety: |S|=10 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 11: rc=0
+safety: |S|=11 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 12: rc=0
+safety: |S|=12 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 8: rc=0
+safety: |S|=8 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 9: rc=0
+safety: |S|=9 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+===== 2,3,5: guard witnesses
+-- rho3 size size10: rc=1
+safety: |S|=10 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho3 size size11: rc=1
+safety: |S|=11 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho3 size size12: rc=1
+safety: |S|=12 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho3 size size9: rc=1
+safety: |S|=9 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+===== 2,4,4: maximal witnesses
+-- size 10: rc=0
+safety: |S|=10 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 11: rc=0
+safety: |S|=11 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 12: rc=0
+safety: |S|=12 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 7: rc=0
+safety: |S|=7 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 8: rc=0
+safety: |S|=8 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+-- size 9: rc=0
+safety: |S|=9 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+===== 2,4,4: guard witnesses
+-- rho3 size size10: rc=1
+safety: |S|=10 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho3 size size11: rc=1
+safety: |S|=11 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho3 size size12: rc=1
+safety: |S|=12 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho3 size size9: rc=1
+safety: |S|=9 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho4 size size11: rc=1
+safety: |S|=11 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?
+-- rho4 size size12: rc=1
+safety: |S|=12 forbidden-quads-in-S=0 -> PASS
+maximality: unblocked-empty-points=0 -> PASS
+/scripts/verify_witness_exact.py", line 43, in <genexpr>
+    t = sum(1 for T in itertools.combinations(S, 3) if forbidden_exact(*sorted((p,) + T)))
+                                                       ^^^^^^^^^^^^^^^
+NameError: name 'forbidden_exact' is not defined. Did you mean: 'forbidden_quad'?

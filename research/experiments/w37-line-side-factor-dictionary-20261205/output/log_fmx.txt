@@ -1,0 +1,9 @@
+geometry: 400 points, 400 lines
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-line-side-factor-dictionary-20261205\factor_dictionary.py", line 368, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-line-side-factor-dictionary-20261205\factor_dictionary.py", line 137, in main
+    assert sorted(len(o) for o in porbs) == [25] * 16
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

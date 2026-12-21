@@ -1,0 +1,10 @@
+Nk closed form q=41: k=0..41 -> 1,1,1,7,67,463,2771,13737,58385,213748,683988,1926892,4817228,10744924,21489836,38680160,62855268,92432722,123243614,149188754,164107650,164107650,149188754,123243614,92432722,62855268,38680160,21489836,10744924,4817228,1926892,683988,213748,58385,13737,2771,463,67,7,1,1,1
+complement symmetry N_k = N_{q-k}: OK
+AGL q=41 k=2: orbits=1 closedForm=1 agree=true total=820 stabOK=true
+AGL q=41 k=3: orbits=7 closedForm=7 agree=true total=10660 stabOK=true
+AGL q=41 k=4: orbits=67 closedForm=67 agree=true total=101270 stabOK=true
+AGL q=41 k=5: orbits=463 closedForm=463 agree=true total=749398 stabOK=true
+AGL q=41 k=6: SKIP (C=4496388 too large)
+AGL q=41 k=7: SKIP (C=22481940 too large)
+AGL q=41 k=8: SKIP (C=95548245 too large)
+AGL VERDICT q=41 kmax=8: ALL PASS

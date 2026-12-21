@@ -1,0 +1,29 @@
+{
+ "note": "partial record transcribed from the live job log of `python exact_all_Z.py 5 20` (the full-run JSON is written only when F=0..20 finishes; F=17..20 were still running at the time budget cutoff). Each entry is HiGHS milp with status=0 (optimality proved), mip_rel_gap=0, one ILP per F.",
+ "q": 5,
+ "tau_q": 29,
+ "D_size": 56,
+ "D_note": "D = perp(x) u perp(y), x=0, y=6 (min adj(0)), board = w35-close-k1-tau-20261201/independent_tau/board.txt",
+ "objective": "min{|C| : C is a blocking set of all 156 lines, |C \\ D| <= F}  ==  min over ALL Z (|Z|<=F) of the min blocking number inside D u Z",
+ "results": {
+  "0":  {"value": 29, "outside_used": 0, "status": 0, "seconds": 0.03},
+  "1":  {"value": 29, "outside_used": 0, "status": 0, "seconds": 0.24},
+  "2":  {"value": 29, "outside_used": 0, "status": 0, "seconds": 0.10},
+  "3":  {"value": 29, "outside_used": 0, "status": 0, "seconds": 0.57},
+  "4":  {"value": 29, "outside_used": 0, "status": 0, "seconds": 1.03},
+  "5":  {"value": 29, "outside_used": 0, "status": 0, "seconds": 2.37},
+  "6":  {"value": 29, "outside_used": 0, "status": 0, "seconds": 1.65},
+  "7":  {"value": 29, "outside_used": 5, "status": 0, "seconds": 1.23},
+  "8":  {"value": 29, "outside_used": 0, "status": 0, "seconds": 1.24},
+  "9":  {"value": 29, "outside_used": 5, "status": 0, "seconds": 2.71},
+  "10": {"value": 29, "outside_used": 5, "status": 0, "seconds": 4.31},
+  "11": {"value": 29, "outside_used": 0, "status": 0, "seconds": 11.39},
+  "12": {"value": 29, "outside_used": 5, "status": 0, "seconds": 21.19},
+  "13": {"value": 29, "outside_used": 5, "status": 0, "seconds": 36.18},
+  "14": {"value": 29, "outside_used": 0, "status": 0, "seconds": 71.47},
+  "15": {"value": 29, "outside_used": 0, "status": 0, "seconds": 118.00},
+  "16": {"value": 29, "outside_used": 0, "status": 0, "seconds": 260.06}
+ },
+ "conclusion": "f*(F) = 29 for every F = 0..16: no blocking set of size <= 28 in W(3,5) has <= 16 points outside this collinear double plane. NOTE 'outside_used = 5' at several F: a 29-point blocking set DOES exist that uses 5 points outside D, so the '+f' bound (29+f, proved for f<=4) genuinely fails at f>=q=5 while the minimum itself stays tau=29.",
+ "cross_check": "independent random sampling (results/q5_D.json): f = 7..20, 800 samples each, every sample returned 29, 0 infeasible."
+}

@@ -1,0 +1,280 @@
+{
+ "q5": {
+  "points": 156,
+  "gq_lines": 156,
+  "noniso_lines": 650,
+  "chart": 125,
+  "group_sign": -1,
+  "omicron": 31,
+  "collinearity_mismatch": 0,
+  "chart_lines": 150,
+  "cosets": 150,
+  "cosets_are_chart_lines": false,
+  "two_direction_distinct_cells": [
+   125
+  ]
+ },
+ "q7": {
+  "points": 400,
+  "gq_lines": 400,
+  "noniso_lines": 2450,
+  "chart": 343,
+  "group_sign": -1,
+  "omicron": 57,
+  "collinearity_mismatch": 0,
+  "chart_lines": 392,
+  "cosets": 392,
+  "cosets_are_chart_lines": false,
+  "two_direction_distinct_cells": [
+   343
+  ]
+ },
+ "q5_m3_witnesses": 3,
+ "q5_m3_dichotomy": [
+  {
+   "vals": [
+    13,
+    18
+   ],
+   "want": [
+    13,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "vals": [
+    13,
+    18
+   ],
+   "want": [
+    13,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "vals": [
+    13,
+    18
+   ],
+   "want": [
+    13,
+    18
+   ],
+   "ok": true
+  }
+ ],
+ "q7_m2_dichotomy": [
+  {
+   "vals": [
+    9,
+    16
+   ],
+   "want": [
+    9,
+    16
+   ],
+   "ok": false,
+   "is_2ovoid": false
+  },
+  {
+   "vals": [
+    9,
+    16
+   ],
+   "want": [
+    9,
+    16
+   ],
+   "ok": false,
+   "is_2ovoid": false
+  }
+ ],
+ "complement_duality": [
+  {
+   "nj": [
+    15,
+    76,
+    146,
+    176,
+    146,
+    76,
+    15
+   ],
+   "nj_comp": [
+    15,
+    76,
+    146,
+    176,
+    146,
+    76,
+    15
+   ],
+   "dual": true,
+   "equal": true
+  },
+  {
+   "nj": [
+    12,
+    80,
+    157,
+    152,
+    157,
+    80,
+    12
+   ],
+   "nj_comp": [
+    12,
+    80,
+    157,
+    152,
+    157,
+    80,
+    12
+   ],
+   "dual": true,
+   "equal": true
+  },
+  {
+   "nj": [
+    23,
+    56,
+    154,
+    184,
+    154,
+    56,
+    23
+   ],
+   "nj_comp": [
+    23,
+    56,
+    154,
+    184,
+    154,
+    56,
+    23
+   ],
+   "dual": true,
+   "equal": true
+  },
+  {
+   "q": 7,
+   "nj": [
+    333,
+    467,
+    850,
+    467,
+    333
+   ],
+   "nj_comp_low": [
+    0,
+    0,
+    0,
+    0,
+    333
+   ],
+   "dual": true,
+   "complement_ovoid": false
+  },
+  {
+   "q": 7,
+   "nj": [
+    331,
+    468,
+    852,
+    468,
+    331
+   ],
+   "nj_comp_low": [
+    0,
+    0,
+    0,
+    0,
+    331
+   ],
+   "dual": true,
+   "complement_ovoid": false
+  }
+ ],
+ "translation_profile": [
+  {
+   "q": 5,
+   "m": 3,
+   "omicron_in_S": false,
+   "chart_hits": 60,
+   "per_direction": [
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "m": 3,
+   "omicron_in_S": false,
+   "chart_hits": 60,
+   "per_direction": [
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    },
+    {
+     "2": 15,
+     "3": 10
+    }
+   ]
+  }
+ ],
+ "q7_m3_forced": {
+  "N": 150,
+  "planes": 400,
+  "plane_pairs": {
+   "1": 8550,
+   "2": 89400,
+   "3": 608000,
+   "4": 3013500,
+   "5": 11554200
+  },
+  "C_N_4": 20260275,
+  "K4_bound": 2463825,
+  "D_minus": 17246775
+ }
+}

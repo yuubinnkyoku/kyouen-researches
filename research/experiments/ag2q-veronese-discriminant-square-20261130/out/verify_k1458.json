@@ -1,0 +1,43 @@
+{
+ "checks": [
+  {
+   "desc": "par5: det Veronese(N,w(a..e)) == Delta5^2 == D(sigma)^2 (Leibniz expansion, 120 monomials), D == Delta5 re-proved, exact division -> quotient Delta5 remainder 0",
+   "detail": "terms=120 q=120",
+   "id": "V1",
+   "status": "ALL_OK"
+  },
+  {
+   "desc": "mixed: det Veronese(N,v4,u_a..u_d) == Delta4^2 == R(sigma)^2 (24 monomials, R == Delta4 re-proved), u-system det == Delta4*sigma3",
+   "detail": "terms=24/24",
+   "id": "V2",
+   "status": "ALL_OK"
+  },
+  {
+   "desc": "par5: det(7x7 system) == Delta5 (expansion from last row, degree 10, 120 monomials) and det6 == det7^2",
+   "detail": "terms=120",
+   "id": "V3",
+   "status": "ALL_OK"
+  },
+  {
+   "desc": "numeric second-moduli: par5 det6 == Delta5^2 (full q=8,16; 2000+1000 samples q=32,64), mixed det6 == Delta4^2 (full q=8,16; 2000+1000 samples q=32,64), full mixed q=32 rank-6 no-form re-check",
+   "detail": "{'par5_det6': 7424, 'mixed_det6': 4890, 'mixed_q32_rank_full': 35960}",
+   "id": "V4",
+   "status": "ALL_OK"
+  },
+  {
+   "desc": "independent machinery (tangent-intersection nucleus, q=8 full calibration vs closed forms) + monomial hyperovals: 6 distinct pentagon points, 6-arc, rank 6 (full q=8 d=4,6; samples q=32 d=4,6; q=128 d=6)",
+   "detail": "{'calibration_q8': 308, 'q8d4': 'ok checked=210 coincident=84', 'q8d6': 'ok checked=210 coincident=84', 'q32d4': 'ok checked=3000 coincident=112', 'q32d6': 'ok checked=3000 coincident=116', 'q128d6': 'ok checked=1500 coincident=8'}",
+   "id": "V5",
+   "status": "ALL_OK"
+  },
+  {
+   "desc": "numeric six-term D formula: det6 == D(e1..e5)^2 on 1000 q=32 par5 samples (second modulus)",
+   "detail": "samples=1000",
+   "id": "V6",
+   "status": "ALL_OK"
+  }
+ ],
+ "experiment": "ag2q-veronese-discriminant-square-20261130",
+ "kit": "verify_k1458.py",
+ "summary": "6/6 ALL_OK"
+}

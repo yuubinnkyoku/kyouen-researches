@@ -1,0 +1,190 @@
+{
+ "C2.h3": {
+  "par3+INF+N": {
+   "at_nucleus": 56,
+   "cf_checked": 56,
+   "closed_form_ok": 56,
+   "conc": 56,
+   "conic_cf_ok": 56,
+   "n": 56
+  },
+  "par4+INF": {
+   "at_nucleus": 70,
+   "cf_checked": 70,
+   "closed_form_ok": 70,
+   "conc": 70,
+   "n": 70
+  },
+  "par4+N": {
+   "at_nucleus": 70,
+   "cf_checked": 70,
+   "closed_form_ok": 70,
+   "conc": 70,
+   "conic_cf_ok": 70,
+   "n": 70
+  },
+  "par5": {
+   "at_nucleus": 56,
+   "cf_checked": 56,
+   "closed_form_ok": 56,
+   "conc": 56,
+   "n": 56
+  }
+ },
+ "C2.h4": {
+  "par3+INF+N": {
+   "at_nucleus": 560,
+   "cf_checked": 560,
+   "closed_form_ok": 560,
+   "conc": 560,
+   "conic_cf_ok": 560,
+   "n": 560
+  },
+  "par4+INF": {
+   "at_nucleus": 1820,
+   "cf_checked": 1820,
+   "closed_form_ok": 1820,
+   "conc": 1820,
+   "n": 1820
+  },
+  "par4+N": {
+   "at_nucleus": 1820,
+   "cf_checked": 1820,
+   "closed_form_ok": 1820,
+   "conc": 1820,
+   "conic_cf_ok": 1820,
+   "n": 1820
+  },
+  "par5": {
+   "at_nucleus": 4368,
+   "cf_checked": 4368,
+   "closed_form_ok": 4368,
+   "conc": 4368,
+   "n": 4368
+  }
+ },
+ "C2.h5": {
+  "par3+INF+N": {
+   "at_nucleus": 4960,
+   "cf_checked": 4960,
+   "closed_form_ok": 4960,
+   "conc": 4960,
+   "conic_cf_ok": 4960,
+   "n": 4960
+  },
+  "par4+INF": {
+   "at_nucleus": 35960,
+   "cf_checked": 35960,
+   "closed_form_ok": 35960,
+   "conc": 35960,
+   "n": 35960
+  },
+  "par4+N": {
+   "at_nucleus": 35960,
+   "cf_checked": 35960,
+   "closed_form_ok": 35960,
+   "conc": 35960,
+   "conic_cf_ok": 35960,
+   "n": 35960
+  },
+  "par5": {
+   "at_nucleus": 201376,
+   "cf_checked": 201376,
+   "closed_form_ok": 201376,
+   "conc": 201376,
+   "n": 201376
+  }
+ },
+ "checks": [
+  {
+   "detail": "bad=0",
+   "name": "C1.h3 hyperoval no-3-collinear",
+   "ok": true
+  },
+  {
+   "detail": "{\"par3+INF+N\": {\"at_nucleus\": 56, \"cf_checked\": 56, \"closed_form_ok\": 56, \"conc\": 56, \"conic_cf_ok\": 56, \"n\": 56}, \"par4+INF\": {\"at_nucleus\": 70, \"cf_checked\": 70, \"closed_form_ok\": 70, \"conc\": 70, \"n\": 70}, \"par4+N\": {\"at_nucleus\": 70, \"cf_checked\": 70, \"closed_form_ok\": 70, \"conc\": 70, \"conic_cf_ok\": 70, \"n\": 70}, \"par5\": {\"at_nucleus\": 56, \"cf_checked\": 56, \"closed_form_ok\": 56, \"conc\": 56, \"n\": 56}}",
+   "name": "C2.h3 hyperoval pentagons: concurrent==nucleus==closed-form",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "C1.h4 hyperoval no-3-collinear",
+   "ok": true
+  },
+  {
+   "detail": "{\"par3+INF+N\": {\"at_nucleus\": 560, \"cf_checked\": 560, \"closed_form_ok\": 560, \"conc\": 560, \"conic_cf_ok\": 560, \"n\": 560}, \"par4+INF\": {\"at_nucleus\": 1820, \"cf_checked\": 1820, \"closed_form_ok\": 1820, \"conc\": 1820, \"n\": 1820}, \"par4+N\": {\"at_nucleus\": 1820, \"cf_checked\": 1820, \"closed_form_ok\": 1820, \"conc\": 1820, \"conic_cf_ok\": 1820, \"n\": 1820}, \"par5\": {\"at_nucleus\": 4368, \"cf_checked\": 4368, \"closed_form_ok\": 4368, \"conc\": 4368, \"n\": 4368}}",
+   "name": "C2.h4 hyperoval pentagons: concurrent==nucleus==closed-form",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "C1.h5 hyperoval no-3-collinear",
+   "ok": true
+  },
+  {
+   "detail": "{\"par3+INF+N\": {\"at_nucleus\": 4960, \"cf_checked\": 4960, \"closed_form_ok\": 4960, \"conc\": 4960, \"conic_cf_ok\": 4960, \"n\": 4960}, \"par4+INF\": {\"at_nucleus\": 35960, \"cf_checked\": 35960, \"closed_form_ok\": 35960, \"conc\": 35960, \"n\": 35960}, \"par4+N\": {\"at_nucleus\": 35960, \"cf_checked\": 35960, \"closed_form_ok\": 35960, \"conc\": 35960, \"conic_cf_ok\": 35960, \"n\": 35960}, \"par5\": {\"at_nucleus\": 201376, \"cf_checked\": 201376, \"closed_form_ok\": 201376, \"conc\": 201376, \"n\": 201376}}",
+   "name": "C2.h5 hyperoval pentagons: concurrent==nucleus==closed-form",
+   "ok": true
+  },
+  {
+   "detail": "35960/35960",
+   "name": "C3.q32 par4+N nucleus==(s3,s2,s1) full sweep",
+   "ok": true
+  },
+  {
+   "detail": "4960/4960",
+   "name": "C3.q32 par3+INF+N nucleus==(s2',s1',1) full sweep",
+   "ok": true
+  },
+  {
+   "detail": "3000/3000/3000",
+   "name": "C4.h4 generic 5-arcs concurrent==nucleus",
+   "ok": true
+  },
+  {
+   "detail": "3000/3000/3000",
+   "name": "C4.h5 generic 5-arcs concurrent==nucleus",
+   "ok": true
+  },
+  {
+   "detail": "3000/3000/3000",
+   "name": "C4.h6 generic 5-arcs concurrent==nucleus",
+   "ok": true
+  },
+  {
+   "detail": "narcs=1008",
+   "name": "C5.q4 complete sweep: 5-arc count == 1008",
+   "ok": true
+  },
+  {
+   "detail": "1008/1008/1008",
+   "name": "C5.q4 complete sweep: concurrent==nucleus",
+   "ok": true
+  },
+  {
+   "detail": "degen=84 expect=84 atN=84 nondegen=126 nondegen_collinear=0",
+   "name": "C6.h3 D6 degenerate count == C(q+1,6)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "C6.h3 D6 degenerate common point == N",
+   "ok": true
+  },
+  {
+   "detail": "degen=12376 expect=12376 atN=12376 nondegen=6188 nondegen_collinear=0",
+   "name": "C6.h4 D6 degenerate count == C(q+1,6)",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "C6.h4 D6 degenerate common point == N",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "C7.q16 4-arcs: 3 distinct collinear diagonal points (2000 samples)",
+   "ok": true
+  }
+ ]
+}

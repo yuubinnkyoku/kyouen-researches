@@ -1,0 +1,187 @@
+{
+ "all_ok": false,
+ "results": [
+  {
+   "file": "outputs/merged-main-q160-s250.json",
+   "q0": 160,
+   "s": 250,
+   "configs": 16,
+   "checks": [
+    {
+     "g": [
+      -11390,
+      19601
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      -9890,
+      20399
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      9890,
+      20399
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      12670,
+      -18799
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      12670,
+      18799
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      13201,
+      18430
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      15599,
+      16450
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      16450,
+      -15599
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      16450,
+      15599
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      18430,
+      -13201
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      18430,
+      13201
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      18799,
+      -12670
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      18799,
+      12670
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      19601,
+      -11390
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      19601,
+      11390
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    },
+    {
+     "g": [
+      20399,
+      9890
+     ],
+     "M": 513931301,
+     "nPoints_scan": 5,
+     "minSpan5_scan": 250,
+     "ok": true
+    }
+   ],
+   "ok": true,
+   "minSpan5_global_scan": 250,
+   "verdict_expected": "CONFIG_FOUND"
+  },
+  {
+   "file": "outputs/merged-bracket-q160-s249.json",
+   "q0": 160,
+   "s": 249,
+   "configs": 0,
+   "checks": [],
+   "ok": false,
+   "minSpan5_global_scan": null,
+   "verdict_expected": "NO_CONFIG",
+   "minSpan5_global_mismatch": true
+  }
+ ]
+}

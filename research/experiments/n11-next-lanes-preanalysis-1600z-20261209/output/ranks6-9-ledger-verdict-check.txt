@@ -1,0 +1,91 @@
+# Ranks 6-9 ledger-verdict check + 24-pin snapshot re-derivation (checklist step 2 of this kit)
+# Authored 2026-12-09 ~15:5xZ by the long-lane session, from repo data only (no mount access).
+# Closes the kit README's Limitations item: the 8 ledger-covered rows' own ledger verdicts
+# (ranks 6-9) were not directly inspected by the authoring session; this check inspects them.
+#
+# Sources (all sha256-verified against the published kit MANIFESTs, see integrity block):
+#   - Dec 7 ledger kit input/ledger-measured-rows.csv parts 1-2 (chain ledger, 1,259 rows;
+#     ledger rows are (probe_order = worklist row id, lo:hi = key, verdict, sources)).
+#   - 1445Z census raw-done-snapshot parts 1-5 (partner raws).
+#   - 1445Z census ledger-v2-report.txt (pending groups), class-planner.csv, closeout-queue.csv.
+#   - this kit's ranks3-5-backward-dup-pins.txt / ranks6-9-dup-pins.txt (the pins under test).
+
+## Source integrity (sha256 vs published pins)
+OK ledgerP1 d0d611de2b1730e43bfa42ba48d115921d0af3bd18172faace6e33f1cc4bc596
+OK ledgerP2 26ea737bdef5ab671c5d39c5ef56dcc9e25c724ce8e25a2f0596ce3ca7521add
+OK snap1 5af294aee9afb3d28e67929ba2f69536e379c134951a8c681240dd81674b7fed
+OK snap2 88d264198449c17d38f8e8dd28124b8456de0bd76c5ef76e81a52d7531b967b2
+OK snap3 a5e19aab604ec70f8f5c7e1e0dfb85b3379f9b6a5d2b93c1d9072d426000ee83
+OK snap4 1872ababeebe4c22f8f6252f61c130ee5ab8529ce3552fa15aa30af8d93fec1a
+OK snap5 335a42602f13fecb2d274f693a44a3e1606c887dfea483a29fc4a97224c0d6d1
+OK report 7e920e3aaf3d4acd57d607132e37457af66e411f165059f124e8dcb9e032319a
+OK pins69 28e795bdc7ac06bb2c1765e141b871069f7ab40a456fc581a5c1a862b2bcbb02
+OK pins35 a61123b2b3a8c57ccb0b3e1e04a1a170ec30c4230acc95e12c20225248ae7b99
+OK planner 6c7af2a863ab011987516992612e9442d36c351117a844e9ffbf85f5ab4106c0
+OK queue 1982784b879686007cd690be3b4509d6cfb0693ab50bbecc9c8e0d9f2d42f324
+INTEGRITY_OK=12 INTEGRITY_BAD=0
+
+## Check A: 24 pinned partner raws re-derived from the 1445Z snapshot (byte-exact vs pins)
+OK class=9001 row=7666 partner=r1748 gate="1 5235335 15000000" vs expect="1 5235335 15000000" third="1 6066105 15000000 pair-identical" vs expect="1 6066105 15000000 pair-identical" laneDirs=_n11-173rd-class6040-lane/output laneExpect=_n11-173rd-class6040-lane
+OK class=9001 row=7667 partner=r1709 gate="1 9724252 15000000" vs expect="1 9724252 15000000" third="1 11514405 15000000 pair-identical" vs expect="1 11514405 15000000 pair-identical" laneDirs=_n11-172nd-class5535-lane/output laneExpect=_n11-172nd-class5535-lane
+OK class=9001 row=7673 partner=r1896 gate="2 3262828 15000000" vs expect="2 3262828 15000000" third="2 3772538 15000000 pair-identical" vs expect="2 3772538 15000000 pair-identical" laneDirs=_n11-205th-class14338-lane/output laneExpect=_n11-205th-class14338-lane
+OK class=9001 row=7693 partner=r6407 gate="2 4816207 15000000" vs expect="2 4816207 15000000" third="2 5598757 15000000 pair-identical" vs expect="2 5598757 15000000 pair-identical" laneDirs=_n11-179th-class8583-lane/output laneExpect=_n11-179th-class8583-lane
+OK class=11426 row=7783 partner=r1682 gate="2 15410484 30000000" vs expect="2 15410484 30000000" third="2 17725822 30000000 pair-identical" vs expect="2 17725822 30000000 pair-identical" laneDirs=_n11-172nd-class5535-lane/output laneExpect=_n11-172nd-class5535-lane
+OK class=11426 row=7785 partner=r1779 gate="2 5507293 15000000" vs expect="2 5507293 15000000" third="2 6252973 15000000 pair-identical" vs expect="2 6252973 15000000 pair-identical" laneDirs=_n11-173rd-class6040-lane/output laneExpect=_n11-173rd-class6040-lane
+OK class=11426 row=7786 partner=r6389 gate="2 4003276 15000000" vs expect="2 4003276 15000000" third="2 4657487 15000000 pair-identical" vs expect="2 4657487 15000000 pair-identical" laneDirs=_n11-179th-class8583-lane/output laneExpect=_n11-179th-class8583-lane
+OK class=11426 row=7819 partner=r1901 gate="1 4103300 15000000" vs expect="1 4103300 15000000" third="1 4729846 15000000 pair-identical" vs expect="1 4729846 15000000 pair-identical" laneDirs=_n11-205th-class14338-lane/output laneExpect=_n11-205th-class14338-lane
+OK class=11779 row=7901 partner=r1738 gate="2 6015947 15000000" vs expect="2 6015947 15000000" third="2 7117839 15000000 pair-identical" vs expect="2 7117839 15000000 pair-identical" laneDirs=_n11-173rd-class6040-lane/output laneExpect=_n11-173rd-class6040-lane
+OK class=11779 row=7903 partner=r1697 gate="2 3089328 15000000" vs expect="2 3089328 15000000" third="2 3550888 15000000 pair-identical" vs expect="2 3550888 15000000 pair-identical" laneDirs=_n11-172nd-class5535-lane/output laneExpect=_n11-172nd-class5535-lane
+OK class=11779 row=7906 partner=r6416 gate="2 4004771 15000000" vs expect="2 4004771 15000000" third="2 4650316 15000000 pair-identical" vs expect="2 4650316 15000000 pair-identical" laneDirs=_n11-179th-class8583-lane/output laneExpect=_n11-179th-class8583-lane
+OK class=11779 row=7911 partner=r1899 gate="2 2922363 15000000" vs expect="2 2922363 15000000" third="2 3323757 15000000 pair-identical" vs expect="2 3323757 15000000 pair-identical" laneDirs=_n11-205th-class14338-lane/output laneExpect=_n11-205th-class14338-lane
+OK class=18683 row=6675 partner=r1964 gate="2 4808485 15000000" vs expect="2 4808485 15000000" third="2 5578960 15000000 pair-identical" vs expect="2 5578960 15000000 pair-identical" laneDirs=_n11-208th-class16686-lane/output laneExpect=_n11-208th-class16686-lane
+OK class=18683 row=6677 partner=r860 gate="1 5041501 15000000" vs expect="1 5041501 15000000" third="1 5829819 15000000 pair-identical" vs expect="1 5829819 15000000 pair-identical" laneDirs=_n11-153rd-class16901-lane/output laneExpect=_n11-153rd-class16901-lane
+OK class=18683 row=6706 partner=r888 gate="2 4569398 15000000" vs expect="2 4569398 15000000" third="2 5261541 15000000 pair-identical" vs expect="2 5261541 15000000 pair-identical" laneDirs=_n11-153rd-class19749-lane/output laneExpect=_n11-153rd-class19749-lane
+OK class=19299 row=6791 partner=r1973 gate="2 4408264 15000000" vs expect="2 4408264 15000000" third="2 5058506 15000000 pair-identical" vs expect="2 5058506 15000000 pair-identical" laneDirs=_n11-208th-class16686-lane/output laneExpect=_n11-208th-class16686-lane
+OK class=19299 row=6793 partner=r862 gate="2 3531578 15000000" vs expect="2 3531578 15000000" third="2 4022698 15000000 pair-identical" vs expect="2 4022698 15000000 pair-identical" laneDirs=_n11-153rd-class16901-lane/output laneExpect=_n11-153rd-class16901-lane
+OK class=19299 row=6822 partner=r894 gate="2 3240501 15000000" vs expect="2 3240501 15000000" third="2 3679363 15000000 pair-identical" vs expect="2 3679363 15000000 pair-identical" laneDirs=_n11-153rd-class19749-lane/output laneExpect=_n11-153rd-class19749-lane
+OK class=20417 row=6849 partner=r842 gate="2 6115460 15000000" vs expect="2 6115460 15000000" third="2 7010880 15000000 pair-identical" vs expect="2 7010880 15000000 pair-identical" laneDirs=_n11-153rd-class16901-lane/output laneExpect=_n11-153rd-class16901-lane
+OK class=20417 row=6851 partner=r1995 gate="2 4159179 15000000" vs expect="2 4159179 15000000" third="2 4778031 15000000 pair-identical" vs expect="2 4778031 15000000 pair-identical" laneDirs=_n11-208th-class16686-lane/output laneExpect=_n11-208th-class16686-lane
+OK class=20417 row=6884 partner=r912 gate="2 2448637 15000000" vs expect="2 2448637 15000000" third="2 2748333 15000000 pair-identical" vs expect="2 2748333 15000000 pair-identical" laneDirs=_n11-153rd-class19749-lane/output laneExpect=_n11-153rd-class19749-lane
+OK class=20423 row=6907 partner=r835 gate="2 5755092 15000000" vs expect="2 5755092 15000000" third="2 6623275 15000000 pair-identical" vs expect="2 6623275 15000000 pair-identical" laneDirs=_n11-153rd-class16901-lane/output laneExpect=_n11-153rd-class16901-lane
+OK class=20423 row=6909 partner=r1994 gate="2 5181462 15000000" vs expect="2 5181462 15000000" third="2 5984537 15000000 pair-identical" vs expect="2 5984537 15000000 pair-identical" laneDirs=_n11-208th-class16686-lane/output laneExpect=_n11-208th-class16686-lane
+OK class=20423 row=6942 partner=r914 gate="2 2731189 15000000" vs expect="2 2731189 15000000" third="2 3078646 15000000 pair-identical" vs expect="2 3078646 15000000 pair-identical" laneDirs=_n11-153rd-class19749-lane/output laneExpect=_n11-153rd-class19749-lane
+CHECK_A_OK=24 CHECK_A_BAD=0
+
+## Check B: ledger verdicts for the 8 ledger-covered rows (ranks 6-9) vs partner raw verdicts
+OK row=6677 key=1152922054362664960:288 ledger(row)=WIN(1) src=gate-16901 s5=560691 ledger(partner r860)=WIN(1) partnerRawGate=1 5041501 15000000
+OK row=6706 key=1152922123082141696:32 ledger(row)=LOSS(2) src=gate-19749 s5=624858 ledger(partner r888)=LOSS(2) partnerRawGate=2 4569398 15000000
+OK row=6793 key=1152922054379438080:288 ledger(row)=LOSS(2) src=gate-16901 s5=560734 ledger(partner r862)=LOSS(2) partnerRawGate=2 3531578 15000000
+OK row=6822 key=1152922123098914816:32 ledger(row)=LOSS(2) src=gate-19749 s5=644291 ledger(partner r894)=LOSS(2) partnerRawGate=2 3240501 15000000
+OK row=6849 key=1152921642045800448:66112 ledger(row)=LOSS(2) src=gate-16901 s5=556306 ledger(partner r842)=LOSS(2) partnerRawGate=2 6115460 15000000
+OK row=6884 key=1152922741557428224:66048 ledger(row)=LOSS(2) src=gate-19749 s5=657405 ledger(partner r912)=LOSS(2) partnerRawGate=2 2448637 15000000
+OK row=6907 key=1155454779414020096:131072 ledger(row)=LOSS(2) src=gate-16901 s5=547113 ledger(partner r835)=LOSS(2) partnerRawGate=2 5755092 15000000
+OK row=6942 key=1153062243168944128:589824 ledger(row)=LOSS(2) src=gate-19749 s5=657408 ledger(partner r914)=LOSS(2) partnerRawGate=2 2731189 15000000
+CHECK_B_OK=8 CHECK_B_BAD=0 VERDICT_CONFLICTS=0
+
+## Check B2: absence of ledger entries for the 16 unmeasured pinned rows (ranks 3-5 all 12,
+##            ranks 6-9 plain backward-dups 4)
+OK row=7666 key=1153484729438175232:544 ledger-entries-for-row=0 key-entries-total=0
+OK row=7667 key=1152921779484753920:672 ledger-entries-for-row=0 key-entries-total=0
+OK row=7673 key=1152921779484753952:544 ledger-entries-for-row=0 key-entries-total=0
+OK row=7693 key=6052838036624900096:131072 ledger-entries-for-row=0 key-entries-total=0
+OK row=7783 key=1155876991862374400:0 ledger-entries-for-row=0 key-entries-total=0
+OK row=7785 key=1155314041908953088:128 ledger-entries-for-row=0 key-entries-total=0
+OK row=7786 key=1155314316786860032:0 ledger-entries-for-row=0 key-entries-total=0
+OK row=7819 key=1224979236083728384:131074 ledger-entries-for-row=0 key-entries-total=0
+OK row=7901 key=1153484454560333824:544 ledger-entries-for-row=0 key-entries-total=0
+OK row=7903 key=1152921504606912512:672 ledger-entries-for-row=0 key-entries-total=0
+OK row=7906 key=1441152018197512192:131073 ledger-entries-for-row=0 key-entries-total=0
+OK row=7911 key=1152921504606912544:544 ledger-entries-for-row=0 key-entries-total=0
+OK row=6675 key=1153203529339375616:32 ledger-entries-for-row=0 key-entries-total=0
+OK row=6791 key=1153203529356148736:32 ledger-entries-for-row=0 key-entries-total=0
+OK row=6851 key=1154047541952643072:66048 ledger-entries-for-row=0 key-entries-total=0
+OK row=6909 key=1155173304437309440:131328 ledger-entries-for-row=0 key-entries-total=0
+CHECK_B2_OK=16 CHECK_B2_BAD=0
+
+## Verdict
+LEDGER_CHECK_OK=48 LEDGER_CHECK_BAD=0
+# All 8 ledger-covered rows' ledger verdicts equal the partner raw verdicts
+# (ledger propagation source = the partner lane's gate: gate-16901 / gate-19749).
+# WIN/LOSS conflicts: 0. The ranks 6-9 launch checklist step 2 is CLOSED from repo data.
+# No verdict is consumed here; 11x11 empty board UNKNOWN.

@@ -1,0 +1,13 @@
+q=3 NH=13 image order=216 (target 216 match=true) reduced gens=3 membership=ALL IN
+part211 total=324 = (q+1)*C(q,2)*C(q+1-1,2)*q^2 expected 324
+part211 orbits=2 sum=324 match=true
+all sizes divide image order: true
+refined purity ({I1,I2} exact + nu): true
+refined keys=2 orbits=2 COMPLETE=true
+
+orbit | size | stab | w64key || refined {I1,I2},nu
+0 | 216 | 1 | p0|part211|F1c1,F2x,F2x,F6x || {0,1,0}
+1 | 108 | 2 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_N || {1,1,2}
+
+w64 key groups: 2 (residual splits: 0 groups)
+residual splits fully resolved by refined key: true

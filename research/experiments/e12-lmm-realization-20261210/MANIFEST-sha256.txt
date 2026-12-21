@@ -1,0 +1,17 @@
+e12-lmm-realization-20261210 MANIFEST (sha256)
+scripts/make_e12.py              224fcacca12694e94bb6e593da1d2dec30d62888d3b8204e7e294040b41ca3e3
+scripts/e12_block.js             91df0e86a86c1167f39ef1fb59e7fe1632a5ac865c01737431c1a36757ae9982
+scripts/e11_corelock.js          41291ee2aea8cb81aeddaf4e016ad3d5770e5e92698fa336d6513085648093d8
+scripts/e12_lmm_realization.js   90fd47d958a709d08be61dcaf2ed06261cd389e916be8699f7915bc3a764d2a1
+output/run1/e12.log              f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d
+output/run2/e12.log              f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d
+inputs (pinned in script S0, identical to e11):
+  branches_110.txt   e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6
+  e10.log            b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8
+  e3_analysis.log    92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430
+  e3_search-1.log    f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf
+  e3_search-2.log    e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4
+  e3_search-3.log    e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec
+  e3_search-4.log    afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae
+  e3_search-5.log    d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e
+e11_corelock.js itself is pin-verified by make_e12.py before concatenation (sha256 above).

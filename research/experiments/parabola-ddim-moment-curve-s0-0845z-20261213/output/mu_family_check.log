@@ -1,0 +1,24 @@
+mu_family_check.py — witness family theory (K2264) + general-branch prediction (K2265) verification
+Run: 2026-12-13 0845z fastlane session, 6th push candidate (K2264/K2265).
+Amendment 1: m=4 sporadic family identified from the (8,4) mu7=40 witness.
+Amendment 2: Lemma R (right-extension family: window [-d,d+1] holes {2-u, d-1},
+u = d-m, increment 8d-4m-4 = 4d+4u-4, valid u>=1; u=1 is K2259's right
+extension) — with R in the candidate set the family-min prediction is EXACT on
+the WHOLE general branch 4<=m<=d-1 (region III + transition band + right edge),
+all d=2..50, 2162 residues, other=0.
+Single process, d=2..50 (F1-F3/F5/F5b/F7 constructions all d,m; F4 prediction
+on the whole general branch compared against layered exact values depth 6;
+F6 spectrum cross-check d=2..5 with margin 250).
+
+=== python3 mu_family_check.py 50 ===
+[F1(J)] constructions checked: 20825 ALL PASS
+[F2(H)] constructions checked: 9500 ALL PASS
+[F3(I)] constructions checked: 8924 ALL PASS
+[F4p(4d+2)] constructions checked: 1081 ALL PASS
+[F5(m=6)] constructions checked: 44 ALL PASS
+[F5b(m=4)] constructions checked: 47 ALL PASS
+[F7(R)] constructions checked: 1081 ALL PASS
+[F4] WHOLE-general-branch prediction d=2..50 (complete candidate set incl. Lemma R and sporadic m=4/m=6 families, region III + transition band): exact=2162 other=0 ALL PASS
+[F6] spectrum mu6/mu7 d=2..5 (32 residues): ALL PASS
+mu_family_check: ALL PASS (0 errors)
+SUMMARY: F1(J)=20825 F2(H)=9500 F3(I)=8924 F4p(4d+2)=1081 F5(m=6)=44 F5b(m=4)=47 F7(R)=1081 constructions (41502 total); F4 WHOLE-general-branch prediction exact=2162 other=0 (region III 1350 + transition band + right edge, no exceptions); F6 32 residues; ALL PASS (0 errors)

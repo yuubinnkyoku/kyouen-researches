@@ -1,0 +1,72 @@
+{
+ "F": [
+  0,
+  1,
+  5
+ ],
+ "cone_size": 57,
+ "impl": "py-shallow2",
+ "lines": 30,
+ "max_g": 2,
+ "maximal_counts": {
+  "5": 3,
+  "6": 10
+ },
+ "mechanism_E_mixed": {},
+ "q": 5,
+ "results": {
+  "E_kM_sechist": {
+   "classes": 6,
+   "mixed_classes": 0,
+   "mixed_detail": {},
+   "mixed_positions": 0
+  },
+  "F_k_sechist": {
+   "classes": 4,
+   "mixed_classes": 2,
+   "mixed_detail": {
+    "4|1:12.2:6": {
+     "0": 7,
+     "2": 6
+    },
+    "5|1:10.2:10": {
+     "0": 3,
+     "1": 30
+    }
+   },
+   "mixed_positions": 46
+  },
+  "G_kM_sechist_childM": {
+   "classes": 7,
+   "mixed_classes": 0,
+   "mixed_detail": {},
+   "mixed_positions": 0
+  },
+  "H_kM_sechist_profile": {
+   "classes": 7,
+   "mixed_classes": 0,
+   "mixed_detail": {},
+   "mixed_positions": 0
+  },
+  "I_kM_childProfile": {
+   "classes": 7,
+   "mixed_classes": 0,
+   "mixed_detail": {},
+   "mixed_positions": 0
+  },
+  "J_kM_childM_childProfile": {
+   "classes": 7,
+   "mixed_classes": 0,
+   "mixed_detail": {},
+   "mixed_positions": 0
+  },
+  "kM": {
+   "classes": 6,
+   "mixed_classes": 0,
+   "mixed_detail": {},
+   "mixed_positions": 0
+  }
+ },
+ "sechist_fn_of_kM": true,
+ "submask_work": 736
+}

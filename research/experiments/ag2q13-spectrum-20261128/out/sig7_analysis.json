@@ -1,0 +1,16 @@
+{
+ "G_distribution": {
+  "0": 1050,
+  "1": 1050,
+  "2": 525,
+  "3": 6090,
+  "4": 20265
+ },
+ "childMM_multiset_classes": 107,
+ "claim": "Within this 5-valued mixed signature class, the depth-1 child-M multiset fully determines G (107 key classes, zero mixed).",
+ "class": "7|9.10.11",
+ "mixed_classes": 0,
+ "note": "Raw dump (sig7_9_10_11.txt, 7.4MB) not committed to the repo; regenerate with: ./dump_sig 13 0,1,13 out/sig7_9_10_11.txt",
+ "positions": 28980,
+ "reproduce": "python3 analysis: group by sorted childMM multiset; count G values per group"
+}

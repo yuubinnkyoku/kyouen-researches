@@ -1,0 +1,14 @@
+{
+ "registered_at": "2026-12-08T09:00:00Z",
+ "registered_before": "N(45), N(46) computation (T=43..44 not yet started)",
+ "basis": "N(43), N(44) [follow-up 4]: A(m) peaked at m=43 (A=5.030032e-7) and decreased at m=44 (A=4.999592e-7); delta(m)=rho(m-1)-2(m-1) collapsed +0.1921 -> +0.0016 -> -0.5204; rho(43)=85.4796 < 2m=86 first observed. NEW STRUCTURAL OBSERVATION: the interval between the A minimum (m=32) and the A maximum (m=43) is exactly 11, reviving the early 'damped oscillation with period ~11' reading that follow-up 2/3 had moved away from. Delta decrements are accelerating (-0.0343, -0.1905, -0.5220).",
+ "predictions": {
+  "delta45": { "center": -1.1, "band": [-2.0, -0.3] },
+  "delta46": { "center": -1.2, "band": [-2.4, -0.2] },
+  "A45_ratio_minus_1": { "center": -0.025, "band": [-0.045, -0.007] },
+  "A46_ratio_minus_1": { "center": -0.027, "band": [-0.053, -0.005] },
+  "qualitative": "decrease continues: delta(45) < 0 and delta(46) < 0; A(45) < A(44) and A(46) < A(45) (if the oscillation reading is right, A heads toward a minimum near m~54; a rebound before m=46 is not expected but not excluded)"
+ },
+ "refutation_conditions": "delta(45) >= 0 (A turns back up at m=45), or delta(46) >= 0, or any ratio outside its band, or A(46) >= A(45)",
+ "note": "wide bands: the post-peak dynamics have a single observed step (m=44); the oscillation-revival reading (period ~11, A extrema at m=32/43, next minimum near m~54) is a hypothesis, not a claim. Convention: delta(m) = rho(m-1) - 2(m-1) (K1836 item convention); prediction keys delta45/delta46 use this convention directly (unlike prediction_A_m43_44.json whose keys were rho-indexed)."
+}

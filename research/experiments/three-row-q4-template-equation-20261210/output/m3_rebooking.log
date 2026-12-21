@@ -1,0 +1,29 @@
+[C1] comp3QP decomposition identity m=4..2000: ALL PASS (both parities)
+[C2] assembly-term split 216*comp3QP/(m-1)^3 = 13.5(m+1)+54/(m-1)+[even]13.5(6m-3)/(m-1)^3, m=4..2000: ALL PASS
+[C3] the amend-16 quantity 216*S/m^3 (window shadow of 13.5(m+1)):
+  m=33: 216*S/m^3 = 933.73
+  m=34: 216*S/m^3 = 933.99
+  m=35: 216*S/m^3 = 933.89
+  m=36: 216*S/m^3 = 937.51
+  m=37: 216*S/m^3 = 940.51
+[C4] per-family contrib*m^3 (weight-assembly, exact) from walk logs:
+  m=33: 1,2,2=1478.7 0,3,3=19.8 2,2,2=1024.0 1,3,3=246.8 2,2,3=692.0 2,3,3=1122.9 3,3,3=191.5 1,2,3=2.7 | colSum=4778.221 d3*m^3=4778.221 EXACT-MATCH
+  m=34: 1,2,2=1483.6 0,3,3=19.7 2,2,2=1021.5 1,3,3=239.5 2,2,3=670.0 2,3,3=1100.6 3,3,3=187.4 1,2,3=2.5 | colSum=4724.781 d3*m^3=4724.781 EXACT-MATCH
+  m=35: 1,2,2=1485.5 0,3,3=19.7 2,2,2=1018.7 1,3,3=232.4 2,2,3=648.5 2,3,3=1079.0 3,3,3=183.4 1,2,3=2.4 | colSum=4669.602 d3*m^3=4669.602 EXACT-MATCH
+  m=36: 1,2,2=1491.7 0,3,3=19.6 2,2,2=1020.2 1,3,3=226.0 2,2,3=629.6 2,3,3=1059.7 3,3,3=179.8 1,2,3=2.3 | colSum=4628.891 d3*m^3=4628.891 EXACT-MATCH
+  m=37: 1,2,2=1495.0 0,3,3=19.6 2,2,2=1021.1 1,3,3=219.7 2,2,3=611.0 2,3,3=1041.0 3,3,3=176.3 1,2,3=2.2 | colSum=4585.857 d3*m^3=4585.857 EXACT-MATCH
+[C5] (2,2,2) contrib*m^3 split: 216*comp3QP/(m-1)^3 vs 216*R/(m-1)^3 (R = T - comp3QP):
+  m=33: comp3 part=460.688 + R part=563.348 = 1024.036
+  m=34: comp3 part=474.212 + R part=547.282 = 1021.494
+  m=35: comp3 part=487.588 + R part=531.152 = 1018.740
+  m=36: comp3 part=501.110 + R part=519.075 = 1020.185
+  m=37: comp3 part=514.500 + R part=506.583 = 1021.083
+[C6] re-booked hierarchy (task-6 residual closed):
+  delta3 = 13.5/m^2 + [1667 + 18 + 13.5 (+big-class 0..350)]/m^3 + [21372 + 54 + ~59200..65100 + ~90]/m^4 + O(m^-5)
+  i.e.   = 13.5/m^2 + [1698.5 (+0..350)]/m^3 + [21426 + ~59200..65100 + ~90]/m^4 + O(m^-5)
+  - the 934/m^3 entry is DISSOLVED: 216*S/(m-1)^3 = 13.5(m+1) + 54/(m-1) + 216R/(m-1)^3 (exact),
+    so the old "S/m^3 -> 4.3236" limit was a window artifact of the 13.5(m+1) growth;
+    (2,2,2) books 13.5/m^2 (leading, = 216/16, unchanged) + 13.5/m^3 (NEW) + (54+21372)/m^4.
+  - m* = sqrt(kappa4/13.5) unchanged (leading term untouched).
+(node:1278) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

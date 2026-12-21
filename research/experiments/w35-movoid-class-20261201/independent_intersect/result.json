@@ -1,0 +1,720 @@
+{
+ "board": {
+  "name": "W(3,5) = GQ(5,5) symplectic polar space",
+  "points": 156,
+  "lines": 156,
+  "points_per_line": 6,
+  "lines_per_point": 6,
+  "field": "F_5",
+  "form": "B(x,y) = x0*y1 - x1*y0 + x2*y3 - x3*y2",
+  "point0": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "verification": {
+   "n_points": 156,
+   "n_lines": 156,
+   "points_per_line_all_6": true,
+   "lines_per_point_all_6": true,
+   "all_lines_isotropic": true,
+   "line_count_from_formula": 156,
+   "no_two_lines_share_2_points": true,
+   "n_collinear_pairs": 2340,
+   "n_collinear_pairs_expected": 2340,
+   "collinear_partners_per_point_all_30": true,
+   "all_checks_pass": true
+  }
+ },
+ "S3_source": {
+  "source": "computed here by exact randomised DFS (fix point 0 in S3, 2 further points on each of the 6 lines through it, propagate + backtrack)",
+  "repo_candidates_checked": [
+   "research/experiments/m-ovoid-moment-sieve-20261201/independent_cisfacts/m3_ovoid.json (does not exist)",
+   "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/ (contains only COUNTS: k = 302900000 3-ovoids through a point, N = 605800000 total; no explicit 78-point list)"
+  ],
+  "validation": {
+   "size": 78,
+   "every_line_exactly": 3,
+   "dfs_tries": 1
+  },
+  "S3_points": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   14,
+   17,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   33,
+   36,
+   37,
+   38,
+   39,
+   44,
+   49,
+   51,
+   52,
+   53,
+   54,
+   56,
+   59,
+   61,
+   63,
+   64,
+   65,
+   67,
+   68,
+   69,
+   72,
+   76,
+   80,
+   81,
+   82,
+   89,
+   90,
+   91,
+   95,
+   96,
+   98,
+   99,
+   103,
+   104,
+   105,
+   106,
+   107,
+   111,
+   112,
+   115,
+   116,
+   119,
+   120,
+   122,
+   125,
+   128,
+   130,
+   131,
+   134,
+   136,
+   139,
+   141,
+   147,
+   148,
+   149,
+   152,
+   153,
+   154,
+   155
+  ]
+ },
+ "sample_size": 3914,
+ "intersection_histogram": {
+  "10": 3,
+  "12": 5,
+  "14": 27,
+  "16": 76,
+  "18": 123,
+  "20": 296,
+  "22": 487,
+  "24": 610,
+  "26": 656,
+  "28": 608,
+  "30": 480,
+  "32": 308,
+  "34": 153,
+  "36": 55,
+  "38": 20,
+  "40": 5,
+  "42": 2
+ },
+ "min": 10,
+ "max": 42,
+ "mean": 25.992335207,
+ "std": 4.601097658,
+ "distinct_values": [
+  10,
+  12,
+  14,
+  16,
+  18,
+  20,
+  22,
+  24,
+  26,
+  28,
+  30,
+  32,
+  34,
+  36,
+  38,
+  40,
+  42
+ ],
+ "is_constant": false,
+ "clusters": {
+  "10": {
+   "count": 3,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 99.333333,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "12": {
+   "count": 5,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 88.2,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "14": {
+   "count": 27,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 77.62963,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "16": {
+   "count": 76,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 67.855263,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "18": {
+   "count": 123,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 58.918699,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "20": {
+   "count": 296,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 50.665541,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "22": {
+   "count": 487,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 42.811088,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "24": {
+   "count": 610,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 35.791803,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "26": {
+   "count": 656,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 29.384146,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "28": {
+   "count": 608,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 23.777961,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "30": {
+   "count": 480,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 18.685417,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "32": {
+   "count": 308,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 14.474026,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "34": {
+   "count": 153,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 11.013072,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "36": {
+   "count": 55,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 8.4,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "38": {
+   "count": 20,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 5.3,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "40": {
+   "count": 5,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 4.0,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  },
+  "42": {
+   "count": 2,
+   "triangles_S2_values": [
+    0
+   ],
+   "mean_overlap0_lines": 1.5,
+   "S2_induced_deg_range": [
+    6,
+    6
+   ]
+  }
+ },
+ "line_pattern_stats": {
+  "n_sampled_2ovoids_analysed": 25,
+  "aggregate_overlap_hist": {
+   "0": 712,
+   "1": 2416,
+   "2": 772
+  },
+  "per_sample": [
+   {
+    "S2_in_S3_count": 20,
+    "disjoint_count": 44,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 44,
+     "1": 92,
+     "2": 20
+    }
+   },
+   {
+    "S2_in_S3_count": 41,
+    "disjoint_count": 17,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 17,
+     "1": 98,
+     "2": 41
+    }
+   },
+   {
+    "S2_in_S3_count": 26,
+    "disjoint_count": 38,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 38,
+     "1": 92,
+     "2": 26
+    }
+   },
+   {
+    "S2_in_S3_count": 14,
+    "disjoint_count": 50,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 50,
+     "1": 92,
+     "2": 14
+    }
+   },
+   {
+    "S2_in_S3_count": 45,
+    "disjoint_count": 21,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 21,
+     "1": 90,
+     "2": 45
+    }
+   },
+   {
+    "S2_in_S3_count": 30,
+    "disjoint_count": 30,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 30,
+     "1": 96,
+     "2": 30
+    }
+   },
+   {
+    "S2_in_S3_count": 49,
+    "disjoint_count": 13,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 13,
+     "1": 94,
+     "2": 49
+    }
+   },
+   {
+    "S2_in_S3_count": 37,
+    "disjoint_count": 25,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 25,
+     "1": 94,
+     "2": 37
+    }
+   },
+   {
+    "S2_in_S3_count": 40,
+    "disjoint_count": 16,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 16,
+     "1": 100,
+     "2": 40
+    }
+   },
+   {
+    "S2_in_S3_count": 36,
+    "disjoint_count": 24,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 24,
+     "1": 96,
+     "2": 36
+    }
+   },
+   {
+    "S2_in_S3_count": 27,
+    "disjoint_count": 27,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 27,
+     "1": 102,
+     "2": 27
+    }
+   },
+   {
+    "S2_in_S3_count": 42,
+    "disjoint_count": 18,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 18,
+     "1": 96,
+     "2": 42
+    }
+   },
+   {
+    "S2_in_S3_count": 20,
+    "disjoint_count": 32,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 32,
+     "1": 104,
+     "2": 20
+    }
+   },
+   {
+    "S2_in_S3_count": 18,
+    "disjoint_count": 42,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 42,
+     "1": 96,
+     "2": 18
+    }
+   },
+   {
+    "S2_in_S3_count": 33,
+    "disjoint_count": 21,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 21,
+     "1": 102,
+     "2": 33
+    }
+   },
+   {
+    "S2_in_S3_count": 55,
+    "disjoint_count": 7,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 7,
+     "1": 94,
+     "2": 55
+    }
+   },
+   {
+    "S2_in_S3_count": 38,
+    "disjoint_count": 26,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 26,
+     "1": 92,
+     "2": 38
+    }
+   },
+   {
+    "S2_in_S3_count": 20,
+    "disjoint_count": 32,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 32,
+     "1": 104,
+     "2": 20
+    }
+   },
+   {
+    "S2_in_S3_count": 28,
+    "disjoint_count": 28,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 28,
+     "1": 100,
+     "2": 28
+    }
+   },
+   {
+    "S2_in_S3_count": 27,
+    "disjoint_count": 27,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 27,
+     "1": 102,
+     "2": 27
+    }
+   },
+   {
+    "S2_in_S3_count": 18,
+    "disjoint_count": 42,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 42,
+     "1": 96,
+     "2": 18
+    }
+   },
+   {
+    "S2_in_S3_count": 16,
+    "disjoint_count": 52,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 52,
+     "1": 88,
+     "2": 16
+    }
+   },
+   {
+    "S2_in_S3_count": 27,
+    "disjoint_count": 27,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 27,
+     "1": 102,
+     "2": 27
+    }
+   },
+   {
+    "S2_in_S3_count": 43,
+    "disjoint_count": 19,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 19,
+     "1": 94,
+     "2": 43
+    }
+   },
+   {
+    "S2_in_S3_count": 22,
+    "disjoint_count": 34,
+    "identical_mask_count": 0,
+    "complementary_mask_count": 0,
+    "overlap_hist": {
+     "0": 34,
+     "1": 100,
+     "2": 22
+    }
+   }
+  ],
+  "S2_in_S3_count_values": [
+   14,
+   16,
+   18,
+   20,
+   22,
+   26,
+   27,
+   28,
+   30,
+   33,
+   36,
+   37,
+   38,
+   40,
+   41,
+   42,
+   43,
+   45,
+   49,
+   55
+  ],
+  "disjoint_count_values": [
+   7,
+   13,
+   16,
+   17,
+   18,
+   19,
+   21,
+   24,
+   25,
+   26,
+   27,
+   28,
+   30,
+   32,
+   34,
+   38,
+   42,
+   44,
+   50,
+   52
+  ],
+  "identical_mask_count_values": [
+   0
+  ],
+  "complementary_mask_count_values": [
+   0
+  ],
+  "note": "a 6-bit line mask of S3 has weight 3 and of S2 has weight 2, so exact mask equality and exact complementarity are impossible; those counts are reported as the zero-consistency check. The meaningful joint descriptors are the overlap hist (|S3 cap S2 cap L| in {0,1,2}) and the containment/disjointness counts."
+ },
+ "consistency": {
+  "identity": "with u = 1_S3 - (3/6)*1 and v = 1_S2 - (2/6)*1, both lie in ker(A) (A = 156x156 point-line incidence, A*1 = 6*1); |S3 cap S2| = 26 + u.v",
+  "max_identity_error_over_200": 0.0,
+  "degenerate_invariants": {
+   "collinear_pairs_S3_S2": "= 936 - 6*I exactly (identity, verified on the sample); Pearson with I is -1 for structural reasons and is NOT evidence of clustering",
+   "sum_over_lines_of_|S3 cap S2 cap L|": "= 6*I exactly (identity)",
+   "induced_degree_of_a_point_of_S2": "= 6 always (identity for every m-ovoid of GQ(q,q))"
+  },
+  "population_mean_argument": "Sp(4,5) is transitive on points and permutes the set of 2-ovoids, and each point lies in a fraction 52/156 = 1/3 of all 2-ovoids, hence sum over ALL 2-ovoids of |S3 cap S2| = 78*N2/3, i.e. the exact population mean is 26; therefore a non-constant distribution must straddle 26 symmetrically",
+  "observed_sample_mean": 25.992335207,
+  "pearson_I_vs_triangles_S2": null,
+  "pearson_I_vs_lines_with_zero_overlap": -0.9735558055598593,
+  "pearson_I_vs_lines_with_full_overlap2": 0.972755898294081,
+  "triangles_induced_on_S3": 468,
+  "class_evidence": "the number of triangles of the graph induced on S2 is a class invariant; see clusters[*].triangles_S2_values"
+ },
+ "sampling": {
+  "target": 5000,
+  "seconds_budget": 75.0,
+  "attempts": 3916,
+  "failed_attempts": 0,
+  "method": "randomised DFS: each trial fixes one random point in the 2-ovoid, then branch-and-propagate with randomised branching order and randomised k-subsets; duplicates discarded"
+ },
+ "notes": {
+  "parity": "every observed intersection number is EVEN (17 distinct values, step 2, 10..42); empirical regularity, not proved",
+  "population_mean": "exactly 26 by point-transitivity of Sp(4,5); sample mean 25.992335 matches",
+  "symmetry": "histogram is symmetric about 26 (complement S3 is also a 3-ovoid and |S3 cap S2| + |S3^c cap S2| = 52)",
+  "triangle_free": "the graph induced on EVERY sampled 2-ovoid is 6-regular with 0 triangles (156 edges); the graph induced on the fixed 3-ovoid is 12-regular with 468 triangles"
+ }
+}

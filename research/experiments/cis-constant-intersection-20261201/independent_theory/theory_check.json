@@ -1,0 +1,1581 @@
+{
+  "metadata": {
+    "description": "Independent exact/numerical check of the CIS theory",
+    "script": "theory_check.py",
+    "w24_source": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\design-kyouen-witt-20261125\\output\\board_w24.txt",
+    "w24_source_readable": true,
+    "rank_method": "exact rank over Q from the RREF pivot count (sympy)",
+    "cis_method": "complete exact enumeration of two-valued kernel vectors via RREF",
+    "elapsed_seconds": 1.245,
+    "numpy": "2.5.1",
+    "sympy": "1.14.0"
+  },
+  "boards": [
+    {
+      "name": "doily GQ(2,2)",
+      "v": 15,
+      "b": 15,
+      "k": 3,
+      "r": 3,
+      "block_regular": true,
+      "point_regular": true,
+      "rank_A": 10,
+      "corank": 5,
+      "spectrum_AtA": [
+        [
+          9,
+          1
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "spectrum_rounding_error": 5.329070518200751e-15,
+      "counts": {
+        "0": 1,
+        "1": 6,
+        "2": 6,
+        "3": 1
+      },
+      "cis": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "method": "complete exact enumeration: y in ker(A), y_i in {-t,k-t}, via RREF free-variable parameterisation",
+      "bruteforce_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 6,
+        "3": 1
+      },
+      "bruteforce_matches": true,
+      "theory_expected": {
+        "rank_A": 10,
+        "corank": 5,
+        "spectrum_AtA": [
+          [
+            9,
+            1
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "counts": {
+          "0": 1,
+          "1": 6,
+          "2": 6,
+          "3": 1
+        }
+      },
+      "matches_theory": true,
+      "theory_checks": {
+        "v": true,
+        "b": true,
+        "k": true,
+        "r": true,
+        "rank": true,
+        "corank": true,
+        "spectrum": true,
+        "counts": true
+      },
+      "complement_symmetry_ok": true
+    },
+    {
+      "name": "W(3,3) GQ(3,3)",
+      "v": 40,
+      "b": 40,
+      "k": 4,
+      "r": 4,
+      "block_regular": true,
+      "point_regular": true,
+      "rank_A": 25,
+      "corank": 15,
+      "spectrum_AtA": [
+        [
+          16,
+          1
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "spectrum_rounding_error": 9.769962616701378e-15,
+      "counts": {
+        "0": 1,
+        "1": 0,
+        "2": 432,
+        "3": 0,
+        "4": 1
+      },
+      "cis": [
+        0,
+        2,
+        4
+      ],
+      "method": "complete exact enumeration: y in ker(A), y_i in {-t,k-t}, via RREF free-variable parameterisation",
+      "theory_expected": {
+        "rank_A": 25,
+        "corank": 15,
+        "spectrum_AtA": [
+          [
+            16,
+            1
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "counts": {
+          "0": 1,
+          "1": 0,
+          "2": 432,
+          "3": 0,
+          "4": 1
+        }
+      },
+      "matches_theory": true,
+      "theory_checks": {
+        "v": true,
+        "b": true,
+        "k": true,
+        "r": true,
+        "rank": true,
+        "corank": true,
+        "spectrum": true,
+        "counts": true
+      },
+      "complement_symmetry_ok": true
+    },
+    {
+      "name": "PG(2,2)",
+      "v": 7,
+      "b": 7,
+      "k": 3,
+      "r": 3,
+      "block_regular": true,
+      "point_regular": true,
+      "rank_A": 7,
+      "corank": 0,
+      "spectrum_AtA": [
+        [
+          9,
+          1
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "spectrum_rounding_error": 2.6645352591003757e-15,
+      "counts": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "cis": [
+        0,
+        3
+      ],
+      "method": "ker(A)=0; criterion forces CIS={0,k}",
+      "bruteforce_counts": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "bruteforce_matches": true,
+      "theory_expected": {
+        "rank_A": 7,
+        "corank": 0,
+        "spectrum_AtA": [
+          [
+            9,
+            1
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "counts": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 1
+        }
+      },
+      "matches_theory": true,
+      "theory_checks": {
+        "v": true,
+        "b": true,
+        "k": true,
+        "r": true,
+        "rank": true,
+        "corank": true,
+        "spectrum": true,
+        "counts": true
+      },
+      "complement_symmetry_ok": true
+    },
+    {
+      "name": "PG(2,3)",
+      "v": 13,
+      "b": 13,
+      "k": 4,
+      "r": 4,
+      "block_regular": true,
+      "point_regular": true,
+      "rank_A": 13,
+      "corank": 0,
+      "spectrum_AtA": [
+        [
+          16,
+          1
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "spectrum_rounding_error": 1.0658141036401503e-14,
+      "counts": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "cis": [
+        0,
+        4
+      ],
+      "method": "ker(A)=0; criterion forces CIS={0,k}",
+      "bruteforce_counts": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "bruteforce_matches": true,
+      "theory_expected": {
+        "rank_A": 13,
+        "corank": 0,
+        "spectrum_AtA": [
+          [
+            16,
+            1
+          ],
+          [
+            3,
+            12
+          ]
+        ],
+        "counts": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        }
+      },
+      "matches_theory": true,
+      "theory_checks": {
+        "v": true,
+        "b": true,
+        "k": true,
+        "r": true,
+        "rank": true,
+        "corank": true,
+        "spectrum": true,
+        "counts": true
+      },
+      "complement_symmetry_ok": true
+    },
+    {
+      "name": "AG(2,2)",
+      "v": 4,
+      "b": 6,
+      "k": 2,
+      "r": 3,
+      "block_regular": true,
+      "point_regular": true,
+      "rank_A": 4,
+      "corank": 0,
+      "spectrum_AtA": [
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "spectrum_rounding_error": 8.881784197001252e-16,
+      "counts": {
+        "0": 1,
+        "1": 0,
+        "2": 1
+      },
+      "cis": [
+        0,
+        2
+      ],
+      "method": "ker(A)=0; criterion forces CIS={0,k}",
+      "bruteforce_counts": {
+        "0": 1,
+        "1": 0,
+        "2": 1
+      },
+      "bruteforce_matches": true,
+      "theory_expected": {
+        "rank_A": 4,
+        "corank": 0,
+        "spectrum_AtA": [
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "counts": {
+          "0": 1,
+          "1": 0,
+          "2": 1
+        }
+      },
+      "matches_theory": true,
+      "theory_checks": {
+        "v": true,
+        "b": true,
+        "k": true,
+        "r": true,
+        "rank": true,
+        "corank": true,
+        "spectrum": true,
+        "counts": true
+      },
+      "complement_symmetry_ok": true
+    },
+    {
+      "name": "AG(2,3)",
+      "v": 9,
+      "b": 12,
+      "k": 3,
+      "r": 4,
+      "block_regular": true,
+      "point_regular": true,
+      "rank_A": 9,
+      "corank": 0,
+      "spectrum_AtA": [
+        [
+          12,
+          1
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "spectrum_rounding_error": 3.552713678800501e-15,
+      "counts": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "cis": [
+        0,
+        3
+      ],
+      "method": "ker(A)=0; criterion forces CIS={0,k}",
+      "bruteforce_counts": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "bruteforce_matches": true,
+      "theory_expected": {
+        "rank_A": 9,
+        "corank": 0,
+        "spectrum_AtA": [
+          [
+            12,
+            1
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "counts": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 1
+        }
+      },
+      "matches_theory": true,
+      "theory_checks": {
+        "v": true,
+        "b": true,
+        "k": true,
+        "r": true,
+        "rank": true,
+        "corank": true,
+        "spectrum": true,
+        "counts": true
+      },
+      "complement_symmetry_ok": true
+    },
+    {
+      "name": "W_24 S(5,8,24)",
+      "v": 24,
+      "b": 759,
+      "k": 8,
+      "r": 253,
+      "block_regular": true,
+      "point_regular": true,
+      "rank_A": 24,
+      "corank": 0,
+      "spectrum_AtA": [
+        [
+          2024,
+          1
+        ],
+        [
+          176,
+          23
+        ]
+      ],
+      "spectrum_rounding_error": 1.8189894035458565e-12,
+      "counts": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 1
+      },
+      "cis": [
+        0,
+        8
+      ],
+      "method": "ker(A)=0; criterion forces CIS={0,k}",
+      "theory_expected": {
+        "rank_A": 24,
+        "corank": 0,
+        "spectrum_AtA": [
+          [
+            2024,
+            1
+          ],
+          [
+            176,
+            23
+          ]
+        ],
+        "counts": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 1
+        }
+      },
+      "matches_theory": true,
+      "theory_checks": {
+        "v": true,
+        "b": true,
+        "k": true,
+        "r": true,
+        "rank": true,
+        "corank": true,
+        "spectrum": true,
+        "counts": true
+      },
+      "complement_symmetry_ok": true
+    }
+  ],
+  "gq_checks": [
+    {
+      "name": "doily GQ(2,2)",
+      "q": 2,
+      "v": 15,
+      "b": 15,
+      "k": 3,
+      "r": 3,
+      "AtA_equals_collinearity_plus_shift": true,
+      "collinearity_spectrum": [
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          -3,
+          5
+        ]
+      ],
+      "collinearity_spectrum_expected": [
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          -3,
+          5
+        ]
+      ],
+      "collinearity_spectrum_matches": true,
+      "AtA_spectrum": [
+        [
+          9,
+          1
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "AtA_spectrum_expected": [
+        [
+          9,
+          1
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "AtA_spectrum_matches": true,
+      "rank_A": 10,
+      "rank_from_spectrum": 10,
+      "corank_A": 5,
+      "corank_expected_multiplicity_of_minus_q_minus_1": 5,
+      "rounding_errors": [
+        2.220446049250313e-15,
+        5.329070518200751e-15
+      ]
+    },
+    {
+      "name": "W(3,3) GQ(3,3)",
+      "q": 3,
+      "v": 40,
+      "b": 40,
+      "k": 4,
+      "r": 4,
+      "AtA_equals_collinearity_plus_shift": true,
+      "collinearity_spectrum": [
+        [
+          12,
+          1
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          -4,
+          15
+        ]
+      ],
+      "collinearity_spectrum_expected": [
+        [
+          12,
+          1
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          -4,
+          15
+        ]
+      ],
+      "collinearity_spectrum_matches": true,
+      "AtA_spectrum": [
+        [
+          16,
+          1
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "AtA_spectrum_expected": [
+        [
+          16,
+          1
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "AtA_spectrum_matches": true,
+      "rank_A": 25,
+      "rank_from_spectrum": 25,
+      "corank_A": 15,
+      "corank_expected_multiplicity_of_minus_q_minus_1": 15,
+      "rounding_errors": [
+        5.773159728050814e-15,
+        9.769962616701378e-15
+      ]
+    }
+  ],
+  "design_checks": [
+    {
+      "name": "PG(2,2)",
+      "v": 7,
+      "b": 7,
+      "k": 3,
+      "r": 3,
+      "declared_strength": 2,
+      "pair_lambda_distribution": {
+        "1": 21
+      },
+      "is_2_design": true,
+      "design_lambdas": {
+        "1": 3,
+        "2": 1
+      },
+      "moment_rows": [
+        {
+          "t": 0,
+          "size": 0,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "2": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            }
+          },
+          "passes": true
+        },
+        {
+          "t": 1,
+          "size": "7/3",
+          "integer_size": false,
+          "passes": false
+        },
+        {
+          "t": 2,
+          "size": "14/3",
+          "integer_size": false,
+          "passes": false
+        },
+        {
+          "t": 3,
+          "size": 7,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "21",
+              "rhs": "21",
+              "ok": true
+            },
+            "2": {
+              "lhs": "21",
+              "rhs": "21",
+              "ok": true
+            }
+          },
+          "passes": true
+        }
+      ],
+      "t_that_pass_all_moments": [
+        0,
+        3
+      ]
+    },
+    {
+      "name": "PG(2,3)",
+      "v": 13,
+      "b": 13,
+      "k": 4,
+      "r": 4,
+      "declared_strength": 2,
+      "pair_lambda_distribution": {
+        "1": 78
+      },
+      "is_2_design": true,
+      "design_lambdas": {
+        "1": 4,
+        "2": 1
+      },
+      "moment_rows": [
+        {
+          "t": 0,
+          "size": 0,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "2": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            }
+          },
+          "passes": true
+        },
+        {
+          "t": 1,
+          "size": "13/4",
+          "integer_size": false,
+          "passes": false
+        },
+        {
+          "t": 2,
+          "size": "13/2",
+          "integer_size": false,
+          "passes": false
+        },
+        {
+          "t": 3,
+          "size": "39/4",
+          "integer_size": false,
+          "passes": false
+        },
+        {
+          "t": 4,
+          "size": 13,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "52",
+              "rhs": "52",
+              "ok": true
+            },
+            "2": {
+              "lhs": "78",
+              "rhs": "78",
+              "ok": true
+            }
+          },
+          "passes": true
+        }
+      ],
+      "t_that_pass_all_moments": [
+        0,
+        4
+      ]
+    },
+    {
+      "name": "AG(2,2)",
+      "v": 4,
+      "b": 6,
+      "k": 2,
+      "r": 3,
+      "declared_strength": 2,
+      "pair_lambda_distribution": {
+        "1": 6
+      },
+      "is_2_design": true,
+      "design_lambdas": {
+        "1": 3,
+        "2": 1
+      },
+      "moment_rows": [
+        {
+          "t": 0,
+          "size": 0,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "2": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            }
+          },
+          "passes": true
+        },
+        {
+          "t": 1,
+          "size": 2,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "6",
+              "rhs": "6",
+              "ok": true
+            },
+            "2": {
+              "lhs": "1",
+              "rhs": "0",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 2,
+          "size": 4,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "12",
+              "rhs": "12",
+              "ok": true
+            },
+            "2": {
+              "lhs": "6",
+              "rhs": "6",
+              "ok": true
+            }
+          },
+          "passes": true
+        }
+      ],
+      "t_that_pass_all_moments": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "AG(2,3)",
+      "v": 9,
+      "b": 12,
+      "k": 3,
+      "r": 4,
+      "declared_strength": 2,
+      "pair_lambda_distribution": {
+        "1": 36
+      },
+      "is_2_design": true,
+      "design_lambdas": {
+        "1": 4,
+        "2": 1
+      },
+      "moment_rows": [
+        {
+          "t": 0,
+          "size": 0,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "2": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            }
+          },
+          "passes": true
+        },
+        {
+          "t": 1,
+          "size": 3,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "12",
+              "rhs": "12",
+              "ok": true
+            },
+            "2": {
+              "lhs": "3",
+              "rhs": "0",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 2,
+          "size": 6,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "24",
+              "rhs": "24",
+              "ok": true
+            },
+            "2": {
+              "lhs": "15",
+              "rhs": "12",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 3,
+          "size": 9,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "36",
+              "rhs": "36",
+              "ok": true
+            },
+            "2": {
+              "lhs": "36",
+              "rhs": "36",
+              "ok": true
+            }
+          },
+          "passes": true
+        }
+      ],
+      "t_that_pass_all_moments": [
+        0,
+        3
+      ]
+    },
+    {
+      "name": "W_24 S(5,8,24)",
+      "v": 24,
+      "b": 759,
+      "k": 8,
+      "r": 253,
+      "declared_strength": 5,
+      "pair_lambda_distribution": {
+        "77": 276
+      },
+      "number_of_pairs_seen": 276,
+      "is_2_design": true,
+      "s5_subset_check": {
+        "all_5_subsets_exactly_once": true,
+        "distinct_5_subsets": 42504,
+        "expected_5_subsets": 42504,
+        "blocks_times_5_subsets": 42504
+      },
+      "design_lambdas": {
+        "1": 253,
+        "2": 77,
+        "3": 21,
+        "4": 5,
+        "5": 1
+      },
+      "moment_rows": [
+        {
+          "t": 0,
+          "size": 0,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "2": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "3": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "4": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "5": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            }
+          },
+          "passes": true
+        },
+        {
+          "t": 1,
+          "size": 3,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "759",
+              "rhs": "759",
+              "ok": true
+            },
+            "2": {
+              "lhs": "231",
+              "rhs": "0",
+              "ok": false
+            },
+            "3": {
+              "lhs": "21",
+              "rhs": "0",
+              "ok": false
+            },
+            "4": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "5": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 2,
+          "size": 6,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "1518",
+              "rhs": "1518",
+              "ok": true
+            },
+            "2": {
+              "lhs": "1155",
+              "rhs": "759",
+              "ok": false
+            },
+            "3": {
+              "lhs": "420",
+              "rhs": "0",
+              "ok": false
+            },
+            "4": {
+              "lhs": "75",
+              "rhs": "0",
+              "ok": false
+            },
+            "5": {
+              "lhs": "6",
+              "rhs": "0",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 3,
+          "size": 9,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "2277",
+              "rhs": "2277",
+              "ok": true
+            },
+            "2": {
+              "lhs": "2772",
+              "rhs": "2277",
+              "ok": false
+            },
+            "3": {
+              "lhs": "1764",
+              "rhs": "759",
+              "ok": false
+            },
+            "4": {
+              "lhs": "630",
+              "rhs": "0",
+              "ok": false
+            },
+            "5": {
+              "lhs": "126",
+              "rhs": "0",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 4,
+          "size": 12,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "3036",
+              "rhs": "3036",
+              "ok": true
+            },
+            "2": {
+              "lhs": "5082",
+              "rhs": "4554",
+              "ok": false
+            },
+            "3": {
+              "lhs": "4620",
+              "rhs": "3036",
+              "ok": false
+            },
+            "4": {
+              "lhs": "2475",
+              "rhs": "759",
+              "ok": false
+            },
+            "5": {
+              "lhs": "792",
+              "rhs": "0",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 5,
+          "size": 15,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "3795",
+              "rhs": "3795",
+              "ok": true
+            },
+            "2": {
+              "lhs": "8085",
+              "rhs": "7590",
+              "ok": false
+            },
+            "3": {
+              "lhs": "9555",
+              "rhs": "7590",
+              "ok": false
+            },
+            "4": {
+              "lhs": "6825",
+              "rhs": "3795",
+              "ok": false
+            },
+            "5": {
+              "lhs": "3003",
+              "rhs": "759",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 6,
+          "size": 18,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "4554",
+              "rhs": "4554",
+              "ok": true
+            },
+            "2": {
+              "lhs": "11781",
+              "rhs": "11385",
+              "ok": false
+            },
+            "3": {
+              "lhs": "17136",
+              "rhs": "15180",
+              "ok": false
+            },
+            "4": {
+              "lhs": "15300",
+              "rhs": "11385",
+              "ok": false
+            },
+            "5": {
+              "lhs": "8568",
+              "rhs": "4554",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 7,
+          "size": 21,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "5313",
+              "rhs": "5313",
+              "ok": true
+            },
+            "2": {
+              "lhs": "16170",
+              "rhs": "15939",
+              "ok": false
+            },
+            "3": {
+              "lhs": "27930",
+              "rhs": "26565",
+              "ok": false
+            },
+            "4": {
+              "lhs": "29925",
+              "rhs": "26565",
+              "ok": false
+            },
+            "5": {
+              "lhs": "20349",
+              "rhs": "15939",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 8,
+          "size": 24,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "6072",
+              "rhs": "6072",
+              "ok": true
+            },
+            "2": {
+              "lhs": "21252",
+              "rhs": "21252",
+              "ok": true
+            },
+            "3": {
+              "lhs": "42504",
+              "rhs": "42504",
+              "ok": true
+            },
+            "4": {
+              "lhs": "53130",
+              "rhs": "53130",
+              "ok": true
+            },
+            "5": {
+              "lhs": "42504",
+              "rhs": "42504",
+              "ok": true
+            }
+          },
+          "passes": true
+        }
+      ],
+      "t_that_pass_all_moments": [
+        0,
+        8
+      ]
+    }
+  ],
+  "gq_fake_design_obstruction": [
+    {
+      "name": "doily GQ(2,2)",
+      "pair_lambda_distribution": {
+        "0": 60,
+        "1": 45
+      },
+      "is_2_design": false,
+      "note": "A GQ is a partial linear space: collinear pairs lie on 1 line, non-collinear pairs on 0 lines, so lambda_2 is not constant and the 2-design moment equation is invalid. If lambda_2=1 is used anyway, even t=k fails.",
+      "fake_lambdas": {
+        "1": 3,
+        "2": 1
+      },
+      "fake_moment_rows": [
+        {
+          "t": 0,
+          "size": 0,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "2": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            }
+          },
+          "passes": true
+        },
+        {
+          "t": 1,
+          "size": 5,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "15",
+              "rhs": "15",
+              "ok": true
+            },
+            "2": {
+              "lhs": "10",
+              "rhs": "0",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 2,
+          "size": 10,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "30",
+              "rhs": "30",
+              "ok": true
+            },
+            "2": {
+              "lhs": "45",
+              "rhs": "15",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 3,
+          "size": 15,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "45",
+              "rhs": "45",
+              "ok": true
+            },
+            "2": {
+              "lhs": "105",
+              "rhs": "45",
+              "ok": false
+            }
+          },
+          "passes": false
+        }
+      ],
+      "fake_t_that_pass": [
+        0
+      ]
+    },
+    {
+      "name": "W(3,3) GQ(3,3)",
+      "pair_lambda_distribution": {
+        "0": 540,
+        "1": 240
+      },
+      "is_2_design": false,
+      "note": "A GQ is a partial linear space: collinear pairs lie on 1 line, non-collinear pairs on 0 lines, so lambda_2 is not constant and the 2-design moment equation is invalid. If lambda_2=1 is used anyway, even t=k fails.",
+      "fake_lambdas": {
+        "1": 4,
+        "2": 1
+      },
+      "fake_moment_rows": [
+        {
+          "t": 0,
+          "size": 0,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            },
+            "2": {
+              "lhs": "0",
+              "rhs": "0",
+              "ok": true
+            }
+          },
+          "passes": true
+        },
+        {
+          "t": 1,
+          "size": 10,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "40",
+              "rhs": "40",
+              "ok": true
+            },
+            "2": {
+              "lhs": "45",
+              "rhs": "0",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 2,
+          "size": 20,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "80",
+              "rhs": "80",
+              "ok": true
+            },
+            "2": {
+              "lhs": "190",
+              "rhs": "40",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 3,
+          "size": 30,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "120",
+              "rhs": "120",
+              "ok": true
+            },
+            "2": {
+              "lhs": "435",
+              "rhs": "120",
+              "ok": false
+            }
+          },
+          "passes": false
+        },
+        {
+          "t": 4,
+          "size": 40,
+          "integer_size": true,
+          "moment_checks": {
+            "1": {
+              "lhs": "160",
+              "rhs": "160",
+              "ok": true
+            },
+            "2": {
+              "lhs": "780",
+              "rhs": "240",
+              "ok": false
+            }
+          },
+          "passes": false
+        }
+      ],
+      "fake_t_that_pass": [
+        0
+      ]
+    }
+  ],
+  "w33_dfs_crosscheck": {
+    "enabled": false,
+    "note": "Generic backtracking cross-check skipped to respect the compute timebox; the exact RREF free-variable enumeration is complete."
+  },
+  "criterion_checks": [
+    {
+      "board": "doily GQ(2,2)",
+      "x_t_solves_Ax_t1": true
+    },
+    {
+      "board": "W(3,3) GQ(3,3)",
+      "x_t_solves_Ax_t1": true
+    },
+    {
+      "board": "PG(2,2)",
+      "x_t_solves_Ax_t1": true
+    },
+    {
+      "board": "PG(2,3)",
+      "x_t_solves_Ax_t1": true
+    },
+    {
+      "board": "AG(2,2)",
+      "x_t_solves_Ax_t1": true
+    },
+    {
+      "board": "AG(2,3)",
+      "x_t_solves_Ax_t1": true
+    },
+    {
+      "board": "W_24 S(5,8,24)",
+      "x_t_solves_Ax_t1": true
+    }
+  ],
+  "w24_consistency": {
+    "rank_forces_CIS": [
+      0,
+      8
+    ],
+    "moments_force": [
+      0,
+      8
+    ],
+    "consistent": true
+  },
+  "discrepancies": []
+}

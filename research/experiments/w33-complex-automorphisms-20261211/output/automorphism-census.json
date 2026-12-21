@@ -1,0 +1,1324 @@
+{
+ "boards": [
+  {
+   "alpha": 5,
+   "board": "doily",
+   "complexes": {
+    "delta": {
+     "aut_order": 720,
+     "certificate": {
+      "closed_order": 720,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 15,
+       "orbit": 15,
+       "vertex": 0
+      },
+      {
+       "candidates": 6,
+       "orbit": 6,
+       "vertex": 9
+      },
+      {
+       "candidates": 4,
+       "orbit": 4,
+       "vertex": 1
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 10
+      }
+     ],
+     "f_vector": [
+      15,
+      60,
+      80,
+      30,
+      6
+     ],
+     "faces": 191,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 1
+     },
+     "stored_is_subgroup": true
+    },
+    "maxcap": {
+     "aut_order": 720,
+     "certificate": {
+      "closed_order": 720,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 15,
+       "orbit": 15,
+       "vertex": 0
+      },
+      {
+       "candidates": 6,
+       "orbit": 6,
+       "vertex": 9
+      },
+      {
+       "candidates": 4,
+       "orbit": 4,
+       "vertex": 1
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 10
+      }
+     ],
+     "f_vector": [
+      15,
+      60,
+      60,
+      30,
+      6
+     ],
+     "faces": 171,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+     },
+     "stored_is_subgroup": true
+    }
+   },
+   "delta_equals_maxcap": true,
+   "delta_witnesses_preserve_maxcap": true,
+   "dual": false,
+   "maxcap_witnesses_preserve_delta": true,
+   "n": 15,
+   "spectrum": [
+    15,
+    60,
+    80,
+    30,
+    6
+   ],
+   "stored_generators": 4,
+   "stored_generators_on_graph": true,
+   "stored_label": "S_6 = Sp(4,2)",
+   "stored_order": 720
+  },
+  {
+   "alpha": 6,
+   "board": "GQ(2,4)",
+   "complexes": {
+    "delta": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 27,
+       "orbit": 27,
+       "vertex": 0
+      },
+      {
+       "candidates": 10,
+       "orbit": 10,
+       "vertex": 1
+      },
+      {
+       "candidates": 8,
+       "orbit": 8,
+       "vertex": 5
+      },
+      {
+       "candidates": 4,
+       "orbit": 4,
+       "vertex": 6
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 11
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 12
+      }
+     ],
+     "f_vector": [
+      27,
+      216,
+      720,
+      1080,
+      648,
+      72
+     ],
+     "faces": 2763,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 1
+     },
+     "stored_is_subgroup": true
+    },
+    "maxcap": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 27,
+       "orbit": 27,
+       "vertex": 0
+      },
+      {
+       "candidates": 10,
+       "orbit": 10,
+       "vertex": 1
+      },
+      {
+       "candidates": 8,
+       "orbit": 8,
+       "vertex": 5
+      },
+      {
+       "candidates": 4,
+       "orbit": 4,
+       "vertex": 6
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 11
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 12
+      }
+     ],
+     "f_vector": [
+      27,
+      216,
+      720,
+      1080,
+      432,
+      72
+     ],
+     "faces": 2547,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "stored_is_subgroup": true
+    }
+   },
+   "delta_equals_maxcap": true,
+   "delta_witnesses_preserve_maxcap": true,
+   "dual": false,
+   "maxcap_witnesses_preserve_delta": true,
+   "n": 27,
+   "spectrum": [
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "stored_generators": 4,
+   "stored_generators_on_graph": true,
+   "stored_label": "PGammaU(4,2) on the 27 lines",
+   "stored_order": 51840
+  },
+  {
+   "alpha": 7,
+   "board": "W(3,3)",
+   "complexes": {
+    "delta": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": 6,
+      "extra_preserves_lines": true,
+      "matches_aut": true,
+      "tried": 1
+     },
+     "chain": [
+      {
+       "candidates": 40,
+       "orbit": 40,
+       "vertex": 0
+      },
+      {
+       "candidates": 12,
+       "orbit": 12,
+       "vertex": 1
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 2
+      },
+      {
+       "candidates": 9,
+       "orbit": 9,
+       "vertex": 22
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 26
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 15
+      }
+     ],
+     "f_vector": [
+      40,
+      540,
+      3240,
+      9450,
+      13824,
+      10080,
+      2880
+     ],
+     "faces": 40054,
+     "index": 2,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 2,
+      "6": 2,
+      "7": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 2,
+      "6": 2,
+      "7": 1
+     },
+     "stored_is_subgroup": true
+    },
+    "maxcap": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": 6,
+      "extra_preserves_lines": true,
+      "matches_aut": true,
+      "tried": 1
+     },
+     "chain": [
+      {
+       "candidates": 40,
+       "orbit": 40,
+       "vertex": 0
+      },
+      {
+       "candidates": 12,
+       "orbit": 12,
+       "vertex": 1
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 2
+      },
+      {
+       "candidates": 9,
+       "orbit": 9,
+       "vertex": 22
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 26
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 15
+      }
+     ],
+     "f_vector": [
+      40,
+      540,
+      3240,
+      9360,
+      13824,
+      10080,
+      2880
+     ],
+     "faces": 39964,
+     "index": 2,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 1
+     },
+     "stored_is_subgroup": true
+    }
+   },
+   "delta_equals_maxcap": true,
+   "delta_witnesses_preserve_maxcap": true,
+   "dual": false,
+   "maxcap_witnesses_preserve_delta": true,
+   "n": 40,
+   "spectrum": [
+    40,
+    540,
+    3240,
+    9450,
+    13824,
+    10080,
+    2880
+   ],
+   "stored_generators": 3,
+   "stored_generators_on_graph": true,
+   "stored_label": "PSp(4,3)",
+   "stored_order": 25920
+  },
+  {
+   "alpha": 9,
+   "board": "H(3,4)",
+   "complexes": {
+    "delta": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 45,
+       "orbit": 45,
+       "vertex": 0
+      },
+      {
+       "candidates": 12,
+       "orbit": 12,
+       "vertex": 15
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 16
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 20
+      },
+      {
+       "candidates": 8,
+       "orbit": 8,
+       "vertex": 5
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 30
+      }
+     ],
+     "f_vector": [
+      45,
+      720,
+      5280,
+      19080,
+      34200,
+      29280,
+      11520,
+      1800,
+      200
+     ],
+     "faces": 102125,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 4,
+      "5": 7,
+      "6": 5,
+      "7": 4,
+      "8": 2
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 4,
+      "5": 7,
+      "6": 5,
+      "7": 4,
+      "8": 2
+     },
+     "stored_is_subgroup": true
+    },
+    "maxcap": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 45,
+       "orbit": 45,
+       "vertex": 0
+      },
+      {
+       "candidates": 12,
+       "orbit": 12,
+       "vertex": 15
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 16
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 20
+      },
+      {
+       "candidates": 8,
+       "orbit": 8,
+       "vertex": 5
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 30
+      }
+     ],
+     "f_vector": [
+      45,
+      720,
+      5280,
+      18000,
+      22320,
+      16320,
+      7200,
+      1800,
+      200
+     ],
+     "faces": 71885,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 3,
+      "8": 2
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 3,
+      "8": 2
+     },
+     "stored_is_subgroup": true
+    }
+   },
+   "delta_equals_maxcap": true,
+   "delta_witnesses_preserve_maxcap": true,
+   "dual": false,
+   "maxcap_witnesses_preserve_delta": true,
+   "n": 45,
+   "spectrum": [
+    45,
+    720,
+    5280,
+    19080,
+    34200,
+    29280,
+    11520,
+    1800,
+    200
+   ],
+   "stored_generators": 3,
+   "stored_generators_on_graph": true,
+   "stored_label": "PGammaU(4,2) on the 45 points",
+   "stored_order": 51840
+  },
+  {
+   "alpha": 5,
+   "board": "dual(doily)",
+   "complexes": {
+    "delta": {
+     "aut_order": 720,
+     "certificate": {
+      "closed_order": 720,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 15,
+       "orbit": 15,
+       "vertex": 0
+      },
+      {
+       "candidates": 6,
+       "orbit": 6,
+       "vertex": 1
+      },
+      {
+       "candidates": 4,
+       "orbit": 4,
+       "vertex": 5
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 6
+      }
+     ],
+     "f_vector": [
+      15,
+      60,
+      80,
+      30,
+      6
+     ],
+     "faces": 191,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 1
+     },
+     "stored_is_subgroup": true
+    },
+    "maxcap": {
+     "aut_order": 720,
+     "certificate": {
+      "closed_order": 720,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 15,
+       "orbit": 15,
+       "vertex": 0
+      },
+      {
+       "candidates": 6,
+       "orbit": 6,
+       "vertex": 1
+      },
+      {
+       "candidates": 4,
+       "orbit": 4,
+       "vertex": 5
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 6
+      }
+     ],
+     "f_vector": [
+      15,
+      60,
+      60,
+      30,
+      6
+     ],
+     "faces": 171,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+     },
+     "stored_is_subgroup": true
+    }
+   },
+   "delta_equals_maxcap": true,
+   "delta_witnesses_preserve_maxcap": true,
+   "dual": true,
+   "maxcap_witnesses_preserve_delta": true,
+   "n": 15,
+   "spectrum": [
+    15,
+    60,
+    80,
+    30,
+    6
+   ],
+   "stored_generators": 6,
+   "stored_generators_on_graph": true,
+   "stored_label": "S_6 = Sp(4,2) on the lines",
+   "stored_order": 720
+  },
+  {
+   "alpha": 9,
+   "board": "dual(GQ(2,4))",
+   "complexes": {
+    "delta": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 45,
+       "orbit": 45,
+       "vertex": 0
+      },
+      {
+       "candidates": 12,
+       "orbit": 12,
+       "vertex": 1
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 2
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 3
+      },
+      {
+       "candidates": 8,
+       "orbit": 8,
+       "vertex": 19
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 7
+      }
+     ],
+     "f_vector": [
+      45,
+      720,
+      5280,
+      19080,
+      34200,
+      29280,
+      11520,
+      1800,
+      200
+     ],
+     "faces": 102125,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 4,
+      "5": 7,
+      "6": 5,
+      "7": 4,
+      "8": 2
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 4,
+      "5": 7,
+      "6": 5,
+      "7": 4,
+      "8": 2
+     },
+     "stored_is_subgroup": true
+    },
+    "maxcap": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 45,
+       "orbit": 45,
+       "vertex": 0
+      },
+      {
+       "candidates": 12,
+       "orbit": 12,
+       "vertex": 1
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 2
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 3
+      },
+      {
+       "candidates": 8,
+       "orbit": 8,
+       "vertex": 19
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 7
+      }
+     ],
+     "f_vector": [
+      45,
+      720,
+      5280,
+      18000,
+      22320,
+      16320,
+      7200,
+      1800,
+      200
+     ],
+     "faces": 71885,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 3,
+      "8": 2
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 3,
+      "8": 2
+     },
+     "stored_is_subgroup": true
+    }
+   },
+   "delta_equals_maxcap": true,
+   "delta_witnesses_preserve_maxcap": true,
+   "dual": true,
+   "maxcap_witnesses_preserve_delta": true,
+   "n": 45,
+   "spectrum": [
+    45,
+    720,
+    5280,
+    19080,
+    34200,
+    29280,
+    11520,
+    1800,
+    200
+   ],
+   "stored_generators": 4,
+   "stored_generators_on_graph": true,
+   "stored_label": "PGammaU(4,2) on the 27 lines on the lines",
+   "stored_order": 51840
+  },
+  {
+   "alpha": 6,
+   "board": "dual(H(3,4))",
+   "complexes": {
+    "delta": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 27,
+       "orbit": 27,
+       "vertex": 0
+      },
+      {
+       "candidates": 10,
+       "orbit": 10,
+       "vertex": 1
+      },
+      {
+       "candidates": 8,
+       "orbit": 8,
+       "vertex": 5
+      },
+      {
+       "candidates": 4,
+       "orbit": 4,
+       "vertex": 6
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 11
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 12
+      }
+     ],
+     "f_vector": [
+      27,
+      216,
+      720,
+      1080,
+      648,
+      72
+     ],
+     "faces": 2763,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 1
+     },
+     "stored_is_subgroup": true
+    },
+    "maxcap": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": null,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 0
+     },
+     "chain": [
+      {
+       "candidates": 27,
+       "orbit": 27,
+       "vertex": 0
+      },
+      {
+       "candidates": 10,
+       "orbit": 10,
+       "vertex": 1
+      },
+      {
+       "candidates": 8,
+       "orbit": 8,
+       "vertex": 5
+      },
+      {
+       "candidates": 4,
+       "orbit": 4,
+       "vertex": 6
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 11
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 12
+      }
+     ],
+     "f_vector": [
+      27,
+      216,
+      720,
+      1080,
+      432,
+      72
+     ],
+     "faces": 2547,
+     "index": 1,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "stored_is_subgroup": true
+    }
+   },
+   "delta_equals_maxcap": true,
+   "delta_witnesses_preserve_maxcap": true,
+   "dual": true,
+   "maxcap_witnesses_preserve_delta": true,
+   "n": 27,
+   "spectrum": [
+    27,
+    216,
+    720,
+    1080,
+    648,
+    72
+   ],
+   "stored_generators": 4,
+   "stored_generators_on_graph": true,
+   "stored_label": "PGammaU(4,2) on the 45 points on the lines",
+   "stored_order": 51840
+  },
+  {
+   "alpha": 10,
+   "board": "dual(W(3,3))",
+   "complexes": {
+    "delta": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": 2,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 1
+     },
+     "chain": [
+      {
+       "candidates": 40,
+       "orbit": 40,
+       "vertex": 0
+      },
+      {
+       "candidates": 12,
+       "orbit": 12,
+       "vertex": 1
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 2
+      },
+      {
+       "candidates": 9,
+       "orbit": 9,
+       "vertex": 15
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 6
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 24
+      }
+     ],
+     "f_vector": [
+      40,
+      540,
+      3240,
+      9450,
+      13824,
+      10800,
+      5400,
+      1755,
+      360,
+      36
+     ],
+     "faces": 45445,
+     "index": 2,
+     "orbits_differ": {
+      "4": [
+       5,
+       4
+      ],
+      "5": [
+       6,
+       5
+      ]
+     },
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 4,
+      "5": 5,
+      "6": 4,
+      "7": 3,
+      "8": 2
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 5,
+      "5": 6,
+      "6": 4,
+      "7": 3,
+      "8": 2
+     },
+     "stored_is_subgroup": true
+    },
+    "maxcap": {
+     "aut_order": 51840,
+     "certificate": {
+      "closed_order": 51840,
+      "extra_element_order": 2,
+      "extra_preserves_lines": null,
+      "matches_aut": true,
+      "tried": 1
+     },
+     "chain": [
+      {
+       "candidates": 40,
+       "orbit": 40,
+       "vertex": 0
+      },
+      {
+       "candidates": 12,
+       "orbit": 12,
+       "vertex": 1
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 2
+      },
+      {
+       "candidates": 9,
+       "orbit": 9,
+       "vertex": 15
+      },
+      {
+       "candidates": 3,
+       "orbit": 3,
+       "vertex": 6
+      },
+      {
+       "candidates": 2,
+       "orbit": 2,
+       "vertex": 24
+      }
+     ],
+     "f_vector": [
+      40,
+      540,
+      3240,
+      7290,
+      9072,
+      7560,
+      4320,
+      1620,
+      360,
+      36
+     ],
+     "faces": 34078,
+     "index": 2,
+     "orbits_differ": {},
+     "orbits_full": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 3,
+      "6": 3,
+      "7": 2,
+      "8": 1
+     },
+     "orbits_stored": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 3,
+      "6": 3,
+      "7": 2,
+      "8": 1
+     },
+     "stored_is_subgroup": true
+    }
+   },
+   "delta_equals_maxcap": true,
+   "delta_witnesses_preserve_maxcap": true,
+   "dual": true,
+   "maxcap_witnesses_preserve_delta": true,
+   "n": 40,
+   "spectrum": [
+    40,
+    540,
+    3240,
+    9450,
+    13824,
+    10800,
+    5400,
+    1755,
+    360,
+    36
+   ],
+   "stored_generators": 4,
+   "stored_generators_on_graph": true,
+   "stored_label": "PSp(4,3) on the lines",
+   "stored_order": 25920
+  }
+ ]
+}

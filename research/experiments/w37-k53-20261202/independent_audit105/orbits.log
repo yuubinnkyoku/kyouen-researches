@@ -1,0 +1,16 @@
+NP=400 NL=400 DEG=8 NG=10 nspread=50
+GEN 0 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 1 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 2 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 3 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 4 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 5 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 6 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 7 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 8 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+GEN 9 bijection=OK lines_onto_lines=OK (400/400) spread_invariant=OK
+  bfs i=0 |K|so_far=11 (0 ms)
+GROUP_ORDER 235200 products=2352000 wall=6854 ms
+ALL_235200_ELEMENTS_PRESERVE_SPREAD YES (x 50 lines)
+TRIPLE_ORBITS 86 total=10586800 C(400,3)=10586800 wall=2667 ms
+ORBIT_SIZE_HISTOGRAM 3x400 2x800 6x19600 15x39200 2x58800 33x117600 25x235200

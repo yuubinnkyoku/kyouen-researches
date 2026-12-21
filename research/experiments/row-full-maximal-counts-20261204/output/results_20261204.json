@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-04",
+ "topic": "row-full (capacity) maximal safe configuration counts on fixed-width q-point boards",
+ "definition": {
+  "four_row_q8": "F(m) = number of 28-stone maximal safe configurations on 4 x m, q=8 (exactly 7 stones per row; automatically maximal; safe iff every >=8-point circle has >=1 empty). For m>=11 this equals the TOTAL number of maximal safe configurations (K0077: all maximals are 28 stones).",
+  "three_row_q": "F(q,m) = number of 3(q-1)-stone maximal safe configurations on 3 x m (exactly q-1 stones per row; automatically maximal; safe iff every catalog circle C with n_C grid points keeps >= q-1 stones, i.e. |C n E| >= n_C-(q-1)). For q=5,m>=12 (K0071), q=6,m>=9 (K0070) this equals the TOTAL number of maximal safe configurations."
+ },
+ "four_row_q8_F": {
+  "8": "388",
+  "9": "745056",
+  "10": "144984310",
+  "11": "9937600406",
+  "12": "358072722456",
+  "13": "8221815910621",
+  "14": "134443751573090",
+  "15": "1681968535782905",
+  "16": "16919740988829096",
+  "17": "141917798125619491",
+  "18": "1020244384547040366",
+  "19": "6422833371905657170",
+  "20": "36020740901248214600",
+  "21": "182489570558049923661",
+  "22": "844854700007280669946",
+  "23": "3608816607080847541421",
+  "24": "14339062736432759797400",
+  "25": "53366295977927894655675",
+  "26": "187154959281399597007846",
+  "27": "621694452930907897566894",
+  "28": "1964997785169608938358200",
+  "29": "5933158362666318710094365",
+  "30": "17174209204266851684899602",
+  "31": "47807019004223037418041649",
+  "32": "128333978055031731053598536",
+  "33": "333051882086177521875828371",
+  "34": "837488151621216755552738910",
+  "35": "2044671735279796468421998570",
+  "36": "4855628773262718589713525096",
+  "37": "11234932069488445345920938701",
+  "38": "25366500369041395241286510506",
+  "39": "55965590166041634501236546565",
+  "40": "120811127142555858554213208760",
+  "41": "255463018160054771553306158891",
+  "42": "529729462186183190015196293846",
+  "43": "1078248493178898845071615185606",
+  "44": "2156370723453358443179461189720",
+  "45": "4240721250803945534322420961245",
+  "46": "8207542743252071132169318640066",
+  "47": "15644621591754668461518755984681",
+  "48": "29389686905802173197461825254376",
+  "49": "54448063004161530878032018780675",
+  "50": "99537997147378525421349784205390",
+  "51": "179663197655505683634950759589506",
+  "52": "320348459493589952708157961265544",
+  "53": "564540312144705558832618268402125",
+  "54": "983736330245632238238868059033690",
+  "55": "1695761000855373712957991332302877",
+  "56": "2892894116986059861145499083083224",
+  "57": "4885983956342311935735253481034651",
+  "58": "8173035535536821704881061453428166",
+  "59": "13544972559426392450064503656402910",
+  "60": "22247423088736671247182999696575480",
+  "61": "36226307440065841082565319075359261",
+  "62": "58497878430314743483058433132063346",
+  "63": "93702299059097739426291167999567841",
+  "64": "148926079381976340921534480616668040",
+  "65": "234915807199466180530745865324409715",
+  "66": "367857796383171384956094823010497086",
+  "67": "571971249627714564310937862884691226",
+  "68": "883264005278201047209017914562160296",
+  "69": "1354940290831487062047163948173389645",
+  "70": "2065143036036113982583978626554996490",
+  "71": "3127977726144258595058210642280997621",
+  "72": "4709125070256899478463153166977409016"
+ },
+ "four_row_q8_complete_maximal_histograms": {
+  "note": "deficient part from K1656 (deficientHist), 28-stone part from F(m); for m>=11 all maximals are 28 stones (K0077)",
+  "8": {
+   "25": 3740,
+   "26": 2700,
+   "27": 400,
+   "28": 388,
+   "total": 7228
+  },
+  "9": {
+   "26": 38476,
+   "27": 1720,
+   "28": 745056,
+   "total": 785252
+  },
+  "10": {
+   "27": 6400,
+   "28": 144984310,
+   "total": 144990710
+  }
+ },
+ "three_row_q5_F": {
+  "4": "0",
+  "5": "0",
+  "6": "127",
+  "7": "8288",
+  "8": "123385",
+  "9": "931309",
+  "10": "5064210",
+  "11": "22571041",
+  "12": "84817527",
+  "13": "276837170",
+  "14": "801693538",
+  "15": "2121683866",
+  "16": "5180631143"
+ },
+ "three_row_q6_F": {
+  "5": "0",
+  "6": "16",
+  "7": "3278",
+  "8": "106488",
+  "9": "1525607",
+  "10": "13336920",
+  "11": "87159013",
+  "12": "456313620",
+  "13": "2008159511",
+  "14": "7687646440",
+  "15": "26246922745",
+  "16": "81328346564"
+ },
+ "three_row_q4_F": {
+  "5": "0",
+  "6": "0",
+  "7": "64",
+  "8": "976",
+  "9": "7672",
+  "10": "40464",
+  "11": "176142",
+  "12": "616932",
+  "13": "1893812",
+  "14": "5008216",
+  "15": "12101634"
+ },
+ "three_row_q5_complete_maximal_histograms": {
+  "note": "sizes <=11 from K1654 (cap=11 complete runs), 12-stone part from F; m>=12: total = F (K0071)",
+  "8": {
+   "10": 132,
+   "11": 2128,
+   "12": 123385,
+   "total": 125645
+  },
+  "9": {
+   "10": 8,
+   "11": 1372,
+   "12": 931309,
+   "total": 932689
+  },
+  "10": {
+   "10": 8,
+   "11": 368,
+   "12": 5064210,
+   "total": 5064586
+  },
+  "11": {
+   "11": 64,
+   "12": 22571041,
+   "total": 22571105
+  }
+ },
+ "capacity_existence_thresholds": {
+  "four_row_q8": "m >= 8 (F(8)=388 > 0; m<=7 impossible: 28 stones need row cap 7 to bind, and for m<=7 the full board is unsafe since the catalog is nonempty for m>=4)",
+  "three_row_q4": "m >= 7 (F=0 at m=5,6; 64 at m=7)",
+  "three_row_q5": "m >= 6 (F=0 at m=4,5; 127 at m=6)",
+  "three_row_q6": "m >= 6 (F=0 at m=5; 16 at m=6)"
+ },
+ "controls_reproduced": {
+  "note": "values reproduced exactly from K1654 complete-enumeration histograms and K1657 published capacity witnesses",
+  "q5_m6": [
+   "127",
+   "K1654 hist 12:127"
+  ],
+  "q5_m7": [
+   "8288",
+   "K1654 hist 12:8288"
+  ],
+  "q6_m6": [
+   "16",
+   "K1654 hist 15:16"
+  ],
+  "q6_m7": [
+   "3278",
+   "K1654 hist 15:3278"
+  ],
+  "q6_m8": [
+   "106488",
+   "K1654 hist 15:106488"
+  ],
+  "q6_m9": [
+   "1525607",
+   "K1654 hist 15:1525607 (all maximals)"
+  ],
+  "q4_m7": [
+   "64",
+   "K1654/K1183 9-stone count"
+  ],
+  "q4_m8": [
+   "976",
+   "K1654/K1183 9-stone count"
+  ],
+  "q4_m9": [
+   "7672",
+   "K1654 hist 9:7672"
+  ],
+  "q4_m10": [
+   "40464",
+   "K1654 hist 9:40464"
+  ],
+  "k1657_capacity_witnesses_m11_m15": "all 5 published witnesses satisfy the row-size and circle-hit conditions of this experiment (positive control)"
+ },
+ "verification": {
+  "catalog": "from-scratch exact integer derivation (catalog_exact.py); 4xm m=1..24 is exactly the local family C_s, s=0..m-4 (agrees with K0317 proved census m<=72 and K1657 m<=12); 3xm circle counts match K1654 exactly (q4 m=2..16: 3,14,26,47,83,138,218,311,431,578,762,979,1231,1526,1862; q5 m<=11; q6 m<=9)",
+  "four_row_systems": "IE-over-circles with G-DP (all m) == mask-pair SOS counting (m<=16) == direct quadruple enumeration (m<=10); full agreement at m=8..16 (three-way at m=8..10)",
+  "three_row_systems": "per-row count-vector grouping == direct triple enumeration (brute); agreement at q5 m=4..9, q6 m=5..9, q4 m=5..8",
+  "geometry": "catalog-free geometric verifier (verify_geometry.py): all 388 witnesses at 4x8; 20 samples each at 4x9,10,11; all 127 at 3x5 m=6; all 8288 at 3x5 m=7; 30 samples at 3x5 m=8; 10 samples each at 3x5 m=14, 3x6 m=13, 3x4 m=15; 0 failures. Negative control (valid row sizes, unhit circle) correctly fails.",
+  "bug_fixed": "v1 hit-only condition overcounts when catalog circles carry more than q points (q=5: 6-point circles need >=2 empties). Caught by published controls: v1 gave 35/2165/35143 at q=5 m=5,6,7 vs correct 0/127/8288. q=6 (all 6-point) and 4xm q=8 (all 8-point) were unaffected.",
+  "determinism": "all values re-computed byte-identically after a full sandbox reset (scripts rebuilt from source)"
+ },
+ "scope_and_limits": "4xm q=8: F(m) for m<=24 rests on the from-scratch catalog here; m=25..72 rests on K0317's proved complete chord census (local family only through m=72; second family starts at m=73). 3xm: catalogs derived from scratch for m<=16 only; q=4 counts at m=11..15 are 9-stone counts, NOT total maximal counts (deficient maximals exist there; K0302 gives totals only for m>=24). q=4 m>=16, q5 m>=17, q6 m>=17 not computed (cost)."
+}

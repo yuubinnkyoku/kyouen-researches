@@ -1,0 +1,25 @@
+determinism check (2100Z census, 2026-12-09)
+==================================================
+method: run_parsers_2100z.sh invoked twice from the same pinned inputs
+(input/raw-done-snapshot.txt line-aligned parts 1-6 of 6, worklist pin
+202992f5..., ledger parts, results-170th-kit.md, results-180th-shv.md);
+after run 1 the five parser outputs were copied aside and compared with
+cmp against the run 2 outputs.
+results: all 5 outputs byte-identical across runs
+  class-planner.csv      IDENTICAL
+  closed-groups.csv      IDENTICAL
+  closeout-queue.csv     IDENTICAL
+  key-secured-gain.txt   IDENTICAL
+  ledger-v2-report.txt   IDENTICAL
+rejoin check: cat input/raw-done-snapshot.txt.part1of6..part6of6 cmp
+input/raw-done-snapshot.txt byte-exact (both runs).
+note: the first parser invocation of this edition crashed before any
+output was written: the 1845Z runner's byte-boundary part split cut the
+line "1 13066851 15000000 pair-identical" (r3014.third.done, 34197
+lane) mid-line into "1 1306" + "6851 15000000 pair-identical"; the
+3-token fragment parsed as a third record with cap='pair-identical'
+and crashed dupkey_ledger_v4.py at best() (ValueError). The 1845Z
+runner had never been executed before this edition (latent bug). The
+2100Z runner now splits at LINE boundaries (2,259 lines x 5 + 2,259,
+6 parts) and adds a cmp rejoin guard; the split fix is disclosed in
+scripts/run_parsers_2100z.sh. No parser or input bytes were modified.

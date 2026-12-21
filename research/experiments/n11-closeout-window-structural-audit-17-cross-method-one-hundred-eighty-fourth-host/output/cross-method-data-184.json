@@ -1,0 +1,127 @@
+{
+ "audit": "closeout-window-structural-audit-17-cross-method",
+ "host_ordinal": "one-hundred-eighty-fourth",
+ "subject": {
+  "kit": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host",
+  "publish_commit": "f3ac471eedc0ac8fdf05c0eedbe4eca52b41457b",
+  "publish_commit_date": "2026-12-07T12:00:51Z",
+  "dataset_path": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host/output/window-audit-data-182.json",
+  "dataset_sha256": "c692219377b67efc825bf11a5341d95ab59a8b10b5199470498a1cad5661748e",
+  "driver_path": "research/experiments/n11-closeout-window-structural-audit-17-one-hundred-eighty-second-host/scripts/closeout-window-structural-audit-17-one-hundred-eighty-second-host.py",
+  "published_capture_sha256": "0fbef688dfbe38a3e4f23bca9038e08c05c9d73c62dd010ec144a8e8233d9fb7",
+  "published_capture_md5": "ed2d57a13aed1cdc191ddefc844c1c35"
+ },
+ "cross_method_agreement": {
+  "method_a": "182nd host: get_file_contents at pinned commit sha (sha parameter), git blob sha1 recomputed locally (Python hashlib) and compared with the connector banner sha",
+  "method_b": "183rd host (this kit): content reconstruction from get_commit detail=full_patch (commit-pinned, immutable) - added files from plus-lines, multi-commit paths via 11 patch chains from sha-pinned bases cross-anchored to the published audit-16 dataset",
+  "added_records_checked": 179,
+  "added_agree": 179,
+  "chain_steps_checked": 14,
+  "chain_steps_agree": 14,
+  "added_bases_checked": 6,
+  "added_bases_agree": 6,
+  "disagreements": 0
+ },
+ "subwindow_consistency": {
+  "window": "(fb394c58, 29ee2c12]",
+  "commits": 19,
+  "paths": 193,
+  "added": 179,
+  "modified": 14,
+  "additions": 9007,
+  "deletions": 24,
+  "per_commit_stats_date_message_agree": 19
+ },
+ "full_shas_verified_live": {
+  "edd3b647": "edd3b647a05acaf7d6295551e6c8dac7e5d623c6",
+  "3af0034e": "3af0034e236eee521a086f4aa1ceb25159d03658",
+  "45c2d099": "45c2d0999f931b534f978b22d921767c361268da",
+  "c95ca039": "c95ca039600d9278eb38b03deefdd969ef616953",
+  "ff553d40": "ff553d40185c3a3af071edb8ab9cc633f9a39c8a",
+  "4f50924e": "4f50924e3144f940ea77f068499dc0bf3597a5b5",
+  "f670f4bb": "f670f4bbefdad38eeb1114cec56c38db91e8a338",
+  "5ad8fdac": "5ad8fdac98bedd09dd8b68f0688de2fc7bf1c901",
+  "9fa41009": "9fa41009b25a61bf82de4d901d40f5f483bcf6e2",
+  "4ab34cdf": "4ab34cdf42f267a6b980b3a4e45fbcb133e2a3c9",
+  "71b31541": "71b3154100e8ee65f3ff58cfe2a1ed2a5db4be3e",
+  "7025cd06": "7025cd06d215e82ed8985e1b82d487b7997f6b9f",
+  "c852a9c7": "c852a9c77dd5f90bb793e301fd81ae01f4df579d",
+  "5681bec0": "5681bec012abc00732a547d923959e3e622757cd",
+  "c5a001a5": "c5a001a57e8a8a9789843cc7ed66c722d5e9a770",
+  "eb757e85": "eb757e85fc5f04721f299b555bf57890156e5c78",
+  "2614a220": "2614a220539466f5234ce78122d2e61f6f1a3f53",
+  "c0237577": "c02375778d4b5f869a4d59bb97deff1991ce847a",
+  "29ee2c12": "29ee2c12d8532de99cb7762c1e56d2782d966dd3"
+ },
+ "corrections": [
+  {
+   "what": "5ad8fdac full sha last digit",
+   "wrong": "5ad8fdac98bedd09dd8b68f0688de2fc7bf1c902",
+   "right": "5ad8fdac98bedd09dd8b68f0688de2fc7bf1c901",
+   "where": "commits[].sha (1) + census[].sha (2 records)",
+   "caught_by": "cross-check against the 182nd host published audit-17 dataset, confirmed against live list_commits",
+   "lesson": "full commit shas must be captured programmatically from list_commits output, never hand-transcribed"
+  }
+ ],
+ "connector_pinning_pitfall": {
+  "finding": "get_file_contents has no `branch` parameter in its schema; out-of-schema arguments are silently ignored and the fetch returns the default-branch HEAD content. The correct pinning parameter is `sha` (or `ref`).",
+  "impact_on_this_lane": "the 184-record collection of the 180th session passed commit shas in a `branch` argument; every census fetch was effectively unpinned (HEAD content at fetch time). Transport integrity (banner == local) still held, but version pinning did not.",
+  "validation": [
+   {
+    "path": "research/experiments/planar-k2d-column-exact-20261207/MANIFEST-sha256",
+    "pinned_at": "ad7b1e7967b1f2fdd1bcbff5750dd9b5fde9a22a",
+    "bannerBlob": "eeb0a0b1ea7ae45d519e8564e97e383f10f3e68c",
+    "lines": 259
+   },
+   {
+    "path": "research/experiments/planar-k2d-column-exact-20261207/README.md",
+    "pinned_at": "ad7b1e7967b1f2fdd1bcbff5750dd9b5fde9a22a",
+    "bannerBlob": "e17b8b89a9d3f90be15317fd6b3af455dfeb75a6",
+    "lines": 221
+   },
+   {
+    "path": "research/experiments/planar-k2d-column-exact-20261207/MANIFEST-sha256",
+    "pinned_at": "c8e6ee152f9fba580ca96ab861ef0fb7df508ff4",
+    "bannerBlob": "dc5f6edf132adf37e62c5c20c9545ce2685bb5f0",
+    "lines": 247
+   }
+  ],
+  "remedy": "every census record re-verified against immutable commit patches: added files via full_patch reconstruction (173 byte-exact, 6 added-then-in-window-modified covered by chains), all 14 modified records via 11 patch chains from sha-pinned bases cross-anchored to the published audit-16 dataset (179th host) and its 181st-host re-derivation; cross-method agreement with the 182nd sha-pinned census: 199/199 relevant records, 0 disagreements.",
+  "lesson": "pin past-commmit content with the `sha` parameter, and capture full commit shas programmatically (list_commits output), never by hand-transcription (see corrections)."
+ },
+ "note_183rd": "The 183rd host (cf83b256, 12:10:18Z) independently performed second-host verification of the 182nd kit (mirror 6/6, driver rerun byte-identical, tamper T1-T5, live re-collection 0 mismatches, 19-record census sample at pinned head). This kit adds what no prior host has: the full-coverage cross-method agreement (199 relevant records via patch reconstruction vs their sha-pinned fetch), the version-pinning layer with audit-16 cross-anchors, and the connector pinning-pitfall disclosure.",
+ "driver_rerun": {
+  "runs": 3,
+  "all_rc0": true,
+  "byte_identical_with_published": true,
+  "rerun_capture_sha256": "0fbef688dfbe38a3e4f23bca9038e08c05c9d73c62dd010ec144a8e8233d9fb7",
+  "rerun_capture_md5": "ed2d57a13aed1cdc191ddefc844c1c35",
+  "tamper_controls": {
+   "T1": [
+    "3.1",
+    "8.1",
+    "11.4",
+    "11.6"
+   ],
+   "T2": [
+    "2.1",
+    "2.3",
+    "11.3"
+   ],
+   "T3": [
+    "4.1"
+   ],
+   "T4": [
+    "7.1",
+    "8.1",
+    "9.1",
+    "10.1",
+    "11.6"
+   ],
+   "T5": [
+    "10.1"
+   ],
+   "all_rc1": true
+  }
+ }
+}

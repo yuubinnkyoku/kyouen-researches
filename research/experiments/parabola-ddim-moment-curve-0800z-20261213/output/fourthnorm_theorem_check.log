@@ -1,0 +1,52 @@
+=== 第4最小ノルム定理（一般 d ≥ 2）の機械検証 — 0800z 第3push ===
+--- U1: pred(P2w) 完全特徴づけ (d=4..12) ---
+U1 d=4: pred(P2w) norms [92] exact=True PASS
+U1 d=5: pred(P2w) norms [134, 144, 150] exact=True PASS
+U1 d=6: pred(P2w) norms [206, 212, 224, 230] exact=True PASS
+U1 d=7: pred(P2w) norms [310, 316, 330, 336] exact=True PASS
+U1 d=8: pred(P2w) norms [444, 450, 466, 472] exact=True PASS
+U1 d=9: pred(P2w) norms [612, 618, 636, 642] exact=True PASS
+U1 d=10: pred(P2w) norms [818, 824, 844, 850] exact=True PASS
+U1 d=11: pred(P2w) norms [1066, 1072, 1094, 1100] exact=True PASS
+U1 d=12: pred(P2w) norms [1360, 1366, 1390, 1396] exact=True PASS
+--- U2: pred(P1w) 完全特徴づけ (d=3..12) ---
+U2 d=3: pred(P1w) norms [58] exact=True PASS
+U2 d=4: pred(P1w) norms [84, 98] exact=True PASS
+U2 d=5: pred(P1w) norms [140, 156] exact=True PASS
+U2 d=6: pred(P1w) norms [218, 236] exact=True PASS
+U2 d=7: pred(P1w) norms [322, 342] exact=True PASS
+U2 d=8: pred(P1w) norms [456, 478] exact=True PASS
+U2 d=9: pred(P1w) norms [624, 648] exact=True PASS
+U2 d=10: pred(P1w) norms [830, 856] exact=True PASS
+U2 d=11: pred(P1w) norms [1078, 1106] exact=True PASS
+U2 d=12: pred(P1w) norms [1372, 1402] exact=True PASS
+--- U3: pred(C)/pred(P4w)/pred(自明鏡像) (d=2,3) ---
+U3 d=2: pred(C) norms [26, 30, 30, 34] exact=True PASS
+U3 d=2: pred(P4w) norms [38, 42] exact=True PASS
+U3 d=2: pred(self-mirror) norms [40] exact=True PASS
+U3 d=3: pred(C) norms [52, 56, 56, 60] exact=True PASS
+--- U4: スペクトル独立全数列挙 norm<=mu4 (d=2..7) ---
+U4 d=2: spectrum[min..mu4]=[10, 14, 20, 26] counts=[1, 2, 1, 3] (enum 7 sets) PASS
+U4 d=3: spectrum[min..mu4]=[28, 34, 40, 42] counts=[1, 2, 2, 1] (enum 6 sets) PASS
+U4 d=4: spectrum[min..mu4]=[60, 68, 72, 76] counts=[1, 2, 2, 2] (enum 7 sets) PASS
+U4 d=5: spectrum[min..mu4]=[110, 120, 126, 130] counts=[1, 2, 2, 2] (enum 7 sets) PASS
+U4 d=6: spectrum[min..mu4]=[182, 194, 202, 206] counts=[1, 2, 2, 4] (enum 9 sets) PASS
+U4 d=7: spectrum[min..mu4]=[280, 294, 304, 308] counts=[1, 2, 2, 2] (enum 7 sets) PASS
+--- U5: mu4 公式の pred 経由確認 (d=2..12) ---
+U5 d=2: mu4=26 (exp 26) witnesses=3 (exp 3) identity=True PASS
+U5 d=3: mu4=42 (exp 42) witnesses=1 (exp 1) identity=True PASS
+U5 d=4: mu4=76 (exp 76) witnesses=2 (exp 2) identity=True PASS
+U5 d=5: mu4=130 (exp 130) witnesses=2 (exp 2) identity=True PASS
+U5 d=6: mu4=206 (exp 206) witnesses=4 (exp 4) identity=True PASS
+U5 d=7: mu4=308 (exp 308) witnesses=2 (exp 2) identity=True PASS
+U5 d=8: mu4=440 (exp 440) witnesses=2 (exp 2) identity=True PASS
+U5 d=9: mu4=606 (exp 606) witnesses=2 (exp 2) identity=True PASS
+U5 d=10: mu4=810 (exp 810) witnesses=2 (exp 2) identity=True PASS
+U5 d=11: mu4=1056 (exp 1056) witnesses=2 (exp 2) identity=True PASS
+U5 d=12: mu4=1348 (exp 1348) witnesses=2 (exp 2) identity=True PASS
+--- U6: 枝刈り列挙の naive 交叉 (d=2..5) ---
+U6 d=2: pruned=7 naive=7 PASS
+U6 d=3: pruned=6 naive=6 PASS
+U6 d=4: pruned=7 naive=7 PASS
+U6 d=5: pruned=7 naive=7 PASS
+ALL PASS

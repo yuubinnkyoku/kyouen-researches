@@ -1,0 +1,8 @@
+rows_total=53 measured=53 pending=0
+win=4 loss=49 indef=0
+win_rows=[1136, 1137, 1170, 1180]
+indef_rows=[]
+pending_rows=[]
+two_impl_measured=53 agree=53
+dupkey cross-check: intra 0; cross vs rows 1..1127 = 2 (r1136=r668, r1137=r703; string-compared, machine-checked at prep 2026-12-06 and re-checkable via the awk one-liner in the lane README)
+BAD=0

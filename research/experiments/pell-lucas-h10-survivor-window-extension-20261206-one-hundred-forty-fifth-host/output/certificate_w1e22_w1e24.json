@@ -1,0 +1,317 @@
+{
+ "claim": "For the {1,2,5} Pell/Lucas crossing H=10 uniqueness structure: any additional solution (n,m) != (1,1) satisfies n > 10^22 and m > 10^24 (was 10^15 in K1725). If additionally n = 1 mod Lam_A(300) then n > 4.13e30; if m = 1 mod Lam_B(300) then m > 5.75e31.",
+ "epistemic_state": "H=10 uniqueness itself remains a CONJECTURE (UNKNOWN). 11x11 kyouen win/loss and all roots remain UNKNOWN; no verdict consumed.",
+ "method": "Windowed survivor sweep (children = s + t*Lam, rep <= W) over moduli M in [2,300] with greedy modulus ordering (order-independent final set, peak-class reduction), then per-survivor kill witnesses at moduli M > 300, plus obstacle-lemma machine check (poisoned class 1 passes all M <= killmax).",
+ "n_side": {
+  "W": "10000000000000000000000",
+  "order": "greedy",
+  "kmax": 300,
+  "Lam_A_300": "4133693270029798055180617617600",
+  "survivor_count": 580087,
+  "min_surviving_ge2": "41088919836444479",
+  "peak_class_count": 8552516,
+  "kill_moduli_range": [
+   311,
+   422
+  ],
+  "killed_count": 580086,
+  "unkilled_count": 0,
+  "kill_histogram_top": [
+   [
+    311,
+    290317
+   ],
+   [
+    331,
+    242822
+   ],
+   [
+    334,
+    7801
+   ],
+   [
+    347,
+    19628
+   ],
+   [
+    349,
+    9723
+   ],
+   [
+    359,
+    7448
+   ],
+   [
+    367,
+    1212
+   ],
+   [
+    373,
+    567
+   ]
+  ],
+  "survivors_sha256": "7b0b0b6134744867935d18524aceef8f4de718de4ca6dfb4e997cf07223600e3",
+  "kill_cert_sha256": "340b8a419989792237929bfc96dab9a2ff634f181d226b8efe67b6ff21b75f28",
+  "first_survivors_sample": [
+   "1",
+   "41088919836444479",
+   "57832744703413679",
+   "59992939347541201",
+   "63226612336567679"
+  ],
+  "first_kills_sample": [
+   {
+    "r": "41088919836444479",
+    "M": 331
+   },
+   {
+    "r": "57832744703413679",
+    "M": 311
+   },
+   {
+    "r": "59992939347541201",
+    "M": 331
+   },
+   {
+    "r": "63226612336567679",
+    "M": 331
+   },
+   {
+    "r": "65053550189627999",
+    "M": 311
+   }
+  ],
+  "kill_histogram_full": [
+   [
+    311,
+    290317
+   ],
+   [
+    331,
+    242822
+   ],
+   [
+    334,
+    7801
+   ],
+   [
+    347,
+    19628
+   ],
+   [
+    349,
+    9723
+   ],
+   [
+    359,
+    7448
+   ],
+   [
+    367,
+    1212
+   ],
+   [
+    373,
+    567
+   ],
+   [
+    383,
+    283
+   ],
+   [
+    397,
+    141
+   ],
+   [
+    421,
+    140
+   ],
+   [
+    422,
+    4
+   ]
+  ],
+  "kill_M_array_sha256": "dfefcddf3ca6406dbf09d8571a18117175f6093632ced6a7461042a309894cc4",
+  "kill_M_array_count": 580086
+ },
+ "m_side": {
+  "W": "1000000000000000000000000",
+  "order": "greedy",
+  "kmax": 300,
+  "Lam_B_300": "57551453370024962851683612432000",
+  "survivor_count": 549578,
+  "min_surviving_ge2": "104222951776944001",
+  "peak_class_count": 10668672,
+  "kill_moduli_range": [
+   311,
+   353
+  ],
+  "killed_count": 549577,
+  "unkilled_count": 0,
+  "kill_histogram_top": [
+   [
+    311,
+    425542
+   ],
+   [
+    313,
+    118554
+   ],
+   [
+    317,
+    2726
+   ],
+   [
+    337,
+    2546
+   ],
+   [
+    347,
+    76
+   ],
+   [
+    349,
+    70
+   ],
+   [
+    353,
+    63
+   ]
+  ],
+  "survivors_sha256": "979931afebc847f37359de58d4c96a505c425265ff95e784ae800bfa6889df61",
+  "kill_cert_sha256": "27dfedd1fd021788735b97b8eb81987c1427cb06d9e9fbe59259046fd2e38a3f",
+  "first_survivors_sample": [
+   "1",
+   "104222951776944001",
+   "2678220008648664481",
+   "4147518287227835519",
+   "5838122995168463999"
+  ],
+  "first_kills_sample": [
+   {
+    "r": "104222951776944001",
+    "M": 311
+   },
+   {
+    "r": "2678220008648664481",
+    "M": 311
+   },
+   {
+    "r": "4147518287227835519",
+    "M": 311
+   },
+   {
+    "r": "5838122995168463999",
+    "M": 311
+   },
+   {
+    "r": "6161941624754916001",
+    "M": 313
+   }
+  ],
+  "kill_histogram_full": [
+   [
+    311,
+    425542
+   ],
+   [
+    313,
+    118554
+   ],
+   [
+    317,
+    2726
+   ],
+   [
+    337,
+    2546
+   ],
+   [
+    347,
+    76
+   ],
+   [
+    349,
+    70
+   ],
+   [
+    353,
+    63
+   ]
+  ],
+  "kill_M_array_sha256": "e536381a6ea1c7c37a573b90d2b4ff4a2b9552262e26def0581b70898af6d818",
+  "kill_M_array_count": 549577
+ },
+ "verification_stack": {
+  "js_rerun_determinism": "byte-identical except elapsed_ms (both sides)",
+  "js_verify": {
+   "n": {
+    "mode": "verify",
+    "side": "n",
+    "survivors_pass_all_base_moduli": true,
+    "survivors_pass_violations": [],
+    "kills_reverified_by_direct_exponentiation": true,
+    "kills_checked": 580086,
+    "kill_violations": [],
+    "poison_class_1_direct_pass_all": true,
+    "elapsed_ms": 12412,
+    "generated_by": "h10win_kill.js"
+   },
+   "m": {
+    "mode": "verify",
+    "side": "m",
+    "survivors_pass_all_base_moduli": true,
+    "survivors_pass_violations": [],
+    "kills_reverified_by_direct_exponentiation": true,
+    "kills_checked": 549577,
+    "kill_violations": [],
+    "poison_class_1_direct_pass_all": true,
+    "elapsed_ms": 11213,
+    "generated_by": "h10win_kill.js"
+   }
+  },
+  "python_independent_scan": {
+   "n_w1e22_matches_js": true,
+   "m_w1e24_matches_js": true,
+   "also": "K=120 full, K=300 W=1e15 natural, K=300 W=1e18 greedy all match published/JS"
+  },
+  "python_independent_verify": {
+   "n": {
+    "side": "n",
+    "survivors_pass_all_base_moduli": true,
+    "survivor_violations": [],
+    "kills_confirmed_period_path": true,
+    "kill_violations": [],
+    "kill_sample_direct_exponentiation": true,
+    "kill_sample_size": 20000,
+    "kill_sample_violations": [],
+    "poison_class_1_direct_pass_all": true,
+    "generated_by": "independent_verify.py"
+   },
+   "m": {
+    "side": "m",
+    "survivors_pass_all_base_moduli": true,
+    "survivor_violations": [],
+    "kills_confirmed_period_path": true,
+    "kill_violations": [],
+    "kill_sample_direct_exponentiation": true,
+    "kill_sample_size": 20000,
+    "kill_sample_violations": [],
+    "poison_class_1_direct_pass_all": true,
+    "generated_by": "independent_verify.py"
+   }
+  },
+  "negative_controls": "all four detected (see controls_summary.json)"
+ },
+ "reproduce": [
+  "node scripts/h10win_scanw.js n greedy 300 10000000000000000000000 output/prod_n_greedy_k300_w1e22.json",
+  "node scripts/h10win_scanw.js m greedy 300 1000000000000000000000000 output/prod_m_greedy_k300_w1e24.json",
+  "node scripts/h10win_kill.js kill n 422 output/prod_n_greedy_k300_w1e22.json output/kill_n_w1e22.json",
+  "node scripts/h10win_kill.js kill m 353 output/prod_m_greedy_k300_w1e24.json output/kill_m_w1e24.json",
+  "node scripts/h10win_kill.js verify n output/prod_n_greedy_k300_w1e22.json output/kill_n_w1e22.json out.json",
+  "node scripts/h10win_kill.js verify m output/prod_m_greedy_k300_w1e24.json output/kill_m_w1e24.json out.json",
+  "python3 scripts/independent_scan.py ... ; python3 scripts/independent_verify.py SIDE SCAN KILL 20000 out.json"
+ ],
+ "limits": "n-side W=10^23 and m-side W=10^25 hit OOM (exit 137) in this environment; extension beyond 10^22/10^24 needs streaming survivor storage.",
+ "generated_by": "145th host, math lane, 2026-12-06"
+}

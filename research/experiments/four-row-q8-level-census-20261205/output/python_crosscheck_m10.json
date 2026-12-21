@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "script": "census_q8.py",
+  "stage": "m10",
+  "started": "2026-12-05T21:31:18Z",
+  "finished": "2026-12-05T21:31:22Z",
+  "totalMs": 4346
+ },
+ "boards": {
+  "m=10": {
+   "catalogCircles": 7,
+   "levels": {
+    "27": 6400
+   },
+   "serviceFirst": {
+    "e13_total": 6400,
+    "byDeficientRow": [
+     608,
+     2592,
+     2592,
+     608
+    ],
+    "ms": 4345
+   }
+  }
+ },
+ "expectedChecks": [
+  {
+   "board": "m=10",
+   "sigma": "27",
+   "expected": 6400,
+   "got": 6400,
+   "match": true
+  }
+ ]
+}

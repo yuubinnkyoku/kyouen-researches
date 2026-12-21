@@ -1,0 +1,45 @@
+{
+ "note": "this host ran the mu+2 m=10,11 censuses in parallel with (and independently of) the session that published four-row-q6-mu1p2-census-20261205 / K1699; both hosts used the byte-identical published scripts; all counts and full-list md5s agree",
+ "m10_s18": {
+  "N_this": 737814,
+  "md5_this": "a4a88050b2ee8b4747f313dcf0bb3997",
+  "N_k1699": 737814,
+  "md5_k1699_published": "a4a88050b2ee8b4747f313dcf0bb3997",
+  "byte_identical": true
+ },
+ "m11_s19": {
+  "N_this": 3636670,
+  "per_perm_md5_this": [
+   "4bc5239fbdb2ab0f35be323282e15ae4",
+   "5af78461bd60cebc937c90907748c825",
+   "81a2b52d257a39be5fbcd840dd487cb3",
+   "17a043a85d40eae6ec27a64df60791a1"
+  ],
+  "per_perm_md5_k1699_published": [
+   "4bc5239fbdb2ab0f35be323282e15ae4",
+   "5af78461bd60cebc937c90907748c825",
+   "81a2b52d257a39be5fbcd840dd487cb3",
+   "17a043a85d40eae6ec27a64df60791a1"
+  ],
+  "structure_match": {
+   "two_deficient_II_IO_OO": [
+    1972,
+    2328,
+    582
+   ],
+   "single_deficient_outer_inner_m10": [
+    411372,
+    321560
+   ],
+   "single_deficient_outer_inner_m11": [
+    2069740,
+    1566930
+   ],
+   "d2_size2_orbits_m10_m11": [
+    7,
+    41
+   ]
+  },
+  "byte_identical": true
+ }
+}

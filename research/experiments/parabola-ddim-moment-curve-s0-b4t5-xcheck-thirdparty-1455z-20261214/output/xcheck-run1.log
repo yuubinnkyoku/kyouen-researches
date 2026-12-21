@@ -1,0 +1,44 @@
+=== Third-party independent xcheck: B4T template kits K2334-K2338 ===
+=== X0: transport (MANIFEST-sha256 pins of the five kits) ===
+X0: 39 pins re-verified across the five kits
+=== X1: independent replay grid ===
+X1 b4t: 16224 replay points, min per-step inc 6
+X1 b4t30: 7650 replay points, min per-step inc 6
+X1 b4t18: 16224 replay points, min per-step inc 8
+X1 b4t15: 4902 replay points, min per-step inc 6
+X1 b4t12: 10302 replay points, min per-step inc 8
+X1 total points: 55302
+=== X2: independent census biconditional (own BFS) ===
+X2 m=12: 163 census states, state-function property OK
+X2 m=17: 343 census states, state-function property OK
+X2 m=23: 500 census states, state-function property OK
+X2 m=30: 394 census states, state-function property OK
+X2 m=45: 263 census states, state-function property OK
+X2 m=65: 225 census states, state-function property OK
+X2 m=90: 210 census states, state-function property OK
+X2 m=110: 208 census states, state-function property OK
+X2 b4t: 5973 biconditional points OK
+X2 b4t30: 2766 biconditional points OK
+X2 b4t18: 5973 biconditional points OK
+X2 b4t15: 1721 biconditional points OK
+X2 b4t12: 3704 biconditional points OK
+=== X3: algebra ===
+X3 b4t: inc/norm and cap-algebra polynomial identities OK
+X3 b4t: immortal 28, windowed 2676, one-point windows [((1, 15), 36), ((4, 10), 29)]
+X3 b4t30: inc/norm and cap-algebra polynomial identities OK
+X3 b4t30: immortal 9, windowed 1266, one-point windows []
+X3 b4t18: inc/norm and cap-algebra polynomial identities OK
+X3 b4t18: immortal 12, windowed 2692, one-point windows [((6, 5), 16), ((8, 2), 15)]
+X3 b4t15: inc/norm and cap-algebra polynomial identities OK
+X3 b4t15: immortal 3, windowed 814, one-point windows [((1, 10), 32), ((2, 6), 27), ((3, 2), 22)]
+X3 b4t12: inc/norm and cap-algebra polynomial identities OK
+X3 b4t12: immortal 5, windowed 1712, one-point windows []
+=== X4: footprint tie-in with b4-log.json ===
+X4 b4t: groups 69 (rays 67 + singletons 2 + off-lattice 0), immortal 28 -- OK
+X4 b4t30: groups 30 (rays 30 + singletons 0 + off-lattice 0), immortal 9 -- OK
+X4 b4t18: groups 20 (rays 18 + singletons 2 + off-lattice 0), immortal 12 -- OK
+X4 b4t15: groups 18 (rays 15 + singletons 3 + off-lattice 0), immortal 3 -- OK
+X4 b4t12: groups 16 (rays 12 + singletons 0 + off-lattice 4), immortal 5 -- OK
+X4 cumulative: 142/226 clean rays, 57/83 immortal (K2331 step 10 bookkeeping independently reproduced)
+checks: 3822562
+XCHECKB4T5_OK

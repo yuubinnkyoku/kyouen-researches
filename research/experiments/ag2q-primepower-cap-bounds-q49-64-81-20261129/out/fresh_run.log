@@ -1,0 +1,11 @@
+== field selftests (irreducibility = full field axioms)
+SELFTEST q=49 field-ok lines=2450
+SELFTEST q=64 field-ok lines=4160
+SELFTEST q=81 field-ok lines=6642
+== deterministic greedy (witness source, 40 restarts seed 1, exact scan)
+== 400-restart greedy (secondary context, seed 2)
+== lemma table (field-free)
+== calibration: K1414 published witnesses reproduced (p=5/3/2 code paths)
+== outputs + dual-implementation witness gate
+GATE-OK results.json written
+FRESH-RUN-OK

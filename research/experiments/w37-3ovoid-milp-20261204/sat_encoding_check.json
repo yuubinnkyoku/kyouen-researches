@@ -1,0 +1,40 @@
+{
+ "checks": [
+  {
+   "check": "known 2-ovoid accepted by the k=2 CNF",
+   "expected": "SAT",
+   "got": "SAT",
+   "passed": true,
+   "n_clauses": 19201,
+   "n_vars": 10000,
+   "seconds": 0.09
+  },
+  {
+   "check": "all-zero vector rejected by the k=3 CNF (a line needs 3 points)",
+   "expected": "UNSAT",
+   "got": "UNSAT",
+   "passed": true,
+   "n_clauses": 24001,
+   "n_vars": 12400,
+   "seconds": 0.07
+  },
+  {
+   "check": "arbitrary 150-point set rejected by the k=3 CNF",
+   "expected": "UNSAT (it cannot have all line sums = 3)",
+   "got": "UNSAT",
+   "line_sums_histogram": {
+    "1": 40,
+    "2": 35,
+    "3": 301,
+    "7": 5,
+    "8": 19
+   },
+   "passed": true,
+   "n_clauses": 24001,
+   "n_vars": 12400,
+   "seconds": 0.07
+  }
+ ],
+ "all_passed": true,
+ "meaning": "the cardinality encoding is correct on known objects and does reject invalid 0/1 vectors; this certifies the SAT plumbing only. It is NOT evidence about the existence of a 3-ovoid."
+}

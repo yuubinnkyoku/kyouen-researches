@@ -1,0 +1,25 @@
+verify/determinism-check.txt — e2-quartet-partner-orbits-second-host-reexec-0458z-20261210
+(determinism check: run1 vs run2 vs published, second host)
+
+Command (each run, separate process):
+  cd scripts && node quartet_partner_orbits.js > run{N}/quartet_partner_orbits.log
+
+run1: rc=0, real 4m17.8s, TOTAL_OK=1259 TOTAL_BAD=0, RESULT: PASS
+run2: rc=0, real 4m16.5s, TOTAL_OK=1259 TOTAL_BAD=0, RESULT: PASS
+
+cmp run1 run2                       -> identical (byte-exact)
+cmp run1 published                  -> identical (byte-exact)
+cmp run2 published                  -> identical (byte-exact)
+
+sha256 (all three equal):
+  69acc224abbcba4c57de214cc413d2ed447029915f271d08bf91665217ce5a83
+
+size: 72618 bytes, 361 lines each.
+
+Output is timing-free (no wall-clock or duration lines), so no normalization
+was needed; raw byte comparison is exact. Node stderr (UNDICI-EHPA
+experimental warning) is not part of stdout and matches the original kit's
+disclosure.
+
+Conclusion: run1 == run2 == published, byte-exact. Determinism and
+reproducibility of the original kit confirmed on a second host.

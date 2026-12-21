@@ -1,0 +1,14 @@
+PASS T0_SYMP_N :: q=5
+PASS T0_MASTER_ACTION :: q=5
+PASS T1_SOUND_ALL :: q=5 checks=10000 vMode=full
+PASS T2_COMPLETE_ENUM :: q=5 repsChecked=11
+PASS T3_LAW_A :: q=5 law=additive
+PASS T3_LAW_B :: q=5
+PASS T3_LAW_C :: q=5
+PASS T3_LAW_D :: q=5
+PASS T4_ORBIT_SIZE :: q=5
+PASS T5_KEY_CONSIST :: q=5
+PASS T6_E_PO :: q=5 |S|=500
+PASS T7_CONJ_LEMMA :: q=5 n=625
+q=5 done in 0.2s (all pass so far)
+ALL PASS

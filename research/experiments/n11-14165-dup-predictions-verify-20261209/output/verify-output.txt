@@ -1,0 +1,21 @@
+OK  D1 worklist sha256 pin | 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa
+# worklist data rows=63758 unique keys=59962 multi-row keys=3597
+OK  D2 r5830==r588 key equal | key=1152922604118474784:65538
+OK  D2 r5838==r641 key equal | key=1154047404513689632:65538
+OK  D2 r5844==r5791 key equal | key=1152921504606847008:65602
+OK  D2 r5850==r5906 key equal | key=1152921504606847008:67174402
+OK  D2 r5851==r2775 key equal | key=1152921504606847008:70368744243202
+OK  D2 r5853==r5964 key equal | key=1152921504606847008:68719542274
+OK  D2 r5813==r1285 key equal | key=1152921504607895584:65538
+OK  D3 dup map r5828..r5853 complete (no unlisted dup rows) | exactly the 6 pinned rows
+OK  D4 r5828 key unique (no partner) | key=1152921521786716192:65538
+OK  D5 r588.done == pinned | '2 4227341 15000000'
+OK  D5 r641.done == pinned | '2 4302131 15000000'
+OK  D5 r5791.done == pinned | '1 14107041 15000000'
+OK  D5 r5791.third.done == pinned | '1 16848100 30000000 pair-identical'
+OK  D5 r5906.done == pinned | '2 11864790 15000000'
+OK  D5 r5906.third.done == pinned | '2 13945250 15000000 pair-identical'
+OK  D5 r2775.done == pinned | '1 5114744 15000000'
+OK  D5 r2775.third.done == pinned | '1 5988723 15000000 pair-identical'
+OK  D6 r5964 still unmeasured (open prediction)
+VERIFY_OK=19 BAD=0

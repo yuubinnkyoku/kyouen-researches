@@ -1,0 +1,244 @@
+{
+ "collected_at_utc": "2026-12-06",
+ "main_head_at_collection": "b923c724a374b73cad31a92642fe9d5047de9710",
+ "collection_note": "All facts collected live from main via the connector API on 2026-12-06, sha-pinned at the 149th host kit 6 push e8a6f2de (the window head); the main HEAD observed at collection was b923c724 (a math-lane merge landed minutes after the head, outside the window), and further parallel-lane commits (5ec13ec2, 7696dafb) were observed after collection - all outside the window, which is frozen at the head. Window fixed as (22fd58ed, e8a6f2de]. Smallest window of the audit series so far: 2 commits, linear (no merges, no side arms, no bound bypass - the chain reaches the bound directly).",
+ "bound": "22fd58edd7bd588efab3b941863654d28d2eef8a",
+ "head": "e8a6f2de04c1ef5dec1943f505708c8f9711e883",
+ "window": {
+  "commits": 2,
+  "chain": 2,
+  "side": 0,
+  "path_instances": 8,
+  "adds_sum": 2947,
+  "dels_sum": 0
+ },
+ "chain_head_first": [
+  "e8a6f2de04c1ef5dec1943f505708c8f9711e883",
+  "71ce8c48deb52d2da17df8b8d629da06bf08e1ff"
+ ],
+ "side_arms": [],
+ "commit_records": [
+  {
+   "sha": "e8a6f2de04c1ef5dec1943f505708c8f9711e883",
+   "author_date": "2026-12-06T08:28:21Z",
+   "committer_date": "2026-12-06T08:28:21Z",
+   "msg_head": "n11 149th host kit 6: structural closeout chain audit of the window (fe859c39, 22fd58ed] - 9 commits, 2 merges, first bound-bypass window of the series (chain exits to 43e45348, the bound's parent; bound reached via side arm 34aa3cae; merge f3683529 second side includes the bound commit, carried as bound_commit_record); 30 gates ALL PASS, negative controls N1-N9 (N9: bypass erased) all detected, 3 runs byte-identical; audit-only, 11x11 UNKNOWN",
+   "stats": {
+    "additions": 2225,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/README.md",
+     "status": "added",
+     "additions": 140,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 96,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/output/window-audit-data-149-kit6.json",
+     "status": "added",
+     "additions": 721,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/scripts/closeout-window-structural-audit-5-one-hundred-forty-ninth-host.py",
+     "status": "added",
+     "additions": 1180,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host.md",
+     "status": "added",
+     "additions": 85,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "71ce8c48deb52d2da17df8b8d629da06bf08e1ff",
+   "author_date": "2026-12-06T08:17:02Z",
+   "committer_date": "2026-12-06T08:17:02Z",
+   "msg_head": "research(log): W57 C1/C2 window conjectures (C1 refuted as stated, C2 supported) and W58 X1/X2 lemmas (both open, Lemma S proved)",
+   "stats": {
+    "additions": 722,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/log/2026-12-06-c1-c2-window-conjectures-omp.md",
+     "status": "added",
+     "additions": 299,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-x1-x2-lemmas-omp.md",
+     "status": "added",
+     "additions": 423,
+     "deletions": 0
+    }
+   ]
+  }
+ ],
+ "bound_commit_record": {
+  "sha": "22fd58edd7bd588efab3b941863654d28d2eef8a",
+  "author_date": "2026-12-06T08:16:31Z",
+  "committer_date": "2026-12-06T08:16:31Z",
+  "msg_head": "n11 149th host kit 5: second-host verification of the 148th kit 5 (merge-bearing closeout audit (23801146, fe859c39]): triple agreement on window shape/15 records/106 paths/walks/4 merge signatures/4 probes/11 blob pins, window frozen at current-HEAD offset 5, driver x2 byte-identical to published capture, FAILURES: 0. 11x11 empty board UNKNOWN.",
+  "stats": {
+   "additions": 2000,
+   "deletions": 0
+  },
+  "files": [
+   {
+    "filename": "research/experiments/n11-148th-kit5-second-host-verification-one-hundred-forty-ninth-host/MANIFEST-sha256",
+    "status": "added",
+    "additions": 5,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-148th-kit5-second-host-verification-one-hundred-forty-ninth-host/README.md",
+    "status": "added",
+    "additions": 100,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-148th-kit5-second-host-verification-one-hundred-forty-ninth-host/output/live-recol-149-kit5.json",
+    "status": "added",
+    "additions": 1168,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-148th-kit5-second-host-verification-one-hundred-forty-ninth-host/output/second-host-verification.txt",
+    "status": "added",
+    "additions": 65,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-148th-kit5-second-host-verification-one-hundred-forty-ninth-host/scripts/verify-148th-kit5-second-host-one-hundred-forty-ninth-host.py",
+    "status": "added",
+    "additions": 579,
+    "deletions": 0
+   },
+   {
+    "filename": "research/log/2026-12-06-n11-148th-kit5-second-host-verification-one-hundred-forty-ninth-host.md",
+    "status": "added",
+    "additions": 83,
+    "deletions": 0
+   }
+  ]
+ },
+ "walks_perPage3": {
+  "e8a6f2de04c1ef5dec1943f505708c8f9711e883": [
+   "e8a6f2de04c1ef5dec1943f505708c8f9711e883",
+   "71ce8c48deb52d2da17df8b8d629da06bf08e1ff",
+   "22fd58edd7bd588efab3b941863654d28d2eef8a"
+  ],
+  "71ce8c48deb52d2da17df8b8d629da06bf08e1ff": [
+   "71ce8c48deb52d2da17df8b8d629da06bf08e1ff",
+   "22fd58edd7bd588efab3b941863654d28d2eef8a",
+   "2db7c4d6134ec047df911bb4f3dfa03d75378c0e"
+  ],
+  "22fd58edd7bd588efab3b941863654d28d2eef8a": [
+   "22fd58edd7bd588efab3b941863654d28d2eef8a",
+   "2db7c4d6134ec047df911bb4f3dfa03d75378c0e",
+   "386610a290f310611a36724d0549665092e1ad5a"
+  ]
+ },
+ "merges": [],
+ "probes": [],
+ "head_walk_perPage25": [
+  "e8a6f2de04c1ef5dec1943f505708c8f9711e883",
+  "71ce8c48deb52d2da17df8b8d629da06bf08e1ff",
+  "22fd58edd7bd588efab3b941863654d28d2eef8a",
+  "2db7c4d6134ec047df911bb4f3dfa03d75378c0e",
+  "386610a290f310611a36724d0549665092e1ad5a",
+  "b48ab02e674bdf4f06dbe36baf1d666d10487943",
+  "ba680fa3b372f2ba9582427f63713b2018d53a5e",
+  "fc481cbd09e09cbd6da1bc57cdb49e61f970e1a9",
+  "f368352942c75e66b75fccff1351f51fd91b098f",
+  "bd6c4f00bde7299cfb5ae72705b8477584d56686",
+  "34aa3cae55840afe51a5a39f5b25a724ff8e4965",
+  "fe859c391786ae3714530cf98c2fe9fb1e03c960",
+  "43e45348c87ac8e4a55f893fb4d98ca19477bf6f",
+  "947a0bdfbae707e534e7736ac1e63aee55e7f3cc",
+  "0f4e1c307a0577e1f7b99163c64f3c22c6215dd4",
+  "c2ffea745cd0889390fb0db17582cbdce17d1e01",
+  "103f0df65b2210571899faa36b37eed488d9f5ec",
+  "4055f2a945c7fad0946a8a8570d0459d84b8da67",
+  "17ede09545735eef3532d46ba427f3255f492174",
+  "50493fa5fadae3afd7961b480d087d0a433840f9",
+  "d3a6bf70864eb16442cd98e829e6e47b44340699",
+  "42e62ba0cd1dd06425cf908f16617029a2d640f3",
+  "07d6cacf5a6e8add1ac9d4627be3bb762f4b5ab9",
+  "0cd1084cdccbc79fb25c080abbd7dcce342f4ff1",
+  "674a23c20652e0fddc84f8f558c6577232398cab"
+ ],
+ "bound_walk_perPage15": [
+  "22fd58edd7bd588efab3b941863654d28d2eef8a",
+  "2db7c4d6134ec047df911bb4f3dfa03d75378c0e",
+  "386610a290f310611a36724d0549665092e1ad5a",
+  "b48ab02e674bdf4f06dbe36baf1d666d10487943",
+  "ba680fa3b372f2ba9582427f63713b2018d53a5e",
+  "fc481cbd09e09cbd6da1bc57cdb49e61f970e1a9",
+  "f368352942c75e66b75fccff1351f51fd91b098f",
+  "bd6c4f00bde7299cfb5ae72705b8477584d56686",
+  "34aa3cae55840afe51a5a39f5b25a724ff8e4965",
+  "fe859c391786ae3714530cf98c2fe9fb1e03c960",
+  "43e45348c87ac8e4a55f893fb4d98ca19477bf6f",
+  "947a0bdfbae707e534e7736ac1e63aee55e7f3cc",
+  "0f4e1c307a0577e1f7b99163c64f3c22c6215dd4",
+  "c2ffea745cd0889390fb0db17582cbdce17d1e01",
+  "103f0df65b2210571899faa36b37eed488d9f5ec"
+ ],
+ "blob_pins_at_head": [
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/README.md",
+   "api_blob_sha1": "cae2b409d15a3b00edc302419c7cd54c3136feb1",
+   "first_text": "successfully downloaded text file (SHA: cae2b409d15a3b00edc302419c7cd54c3136feb1)",
+   "local_git_blob_sha1": "cae2b409d15a3b00edc302419c7cd54c3136feb1"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/MANIFEST-sha256",
+   "api_blob_sha1": "a41e77049b8778414221d886f74bab1a62f4e683",
+   "first_text": "successfully downloaded text file (SHA: a41e77049b8778414221d886f74bab1a62f4e683)",
+   "local_git_blob_sha1": "a41e77049b8778414221d886f74bab1a62f4e683"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/scripts/closeout-window-structural-audit-5-one-hundred-forty-ninth-host.py",
+   "api_blob_sha1": "69219543804c9273ef253ffd4ed3911568019b4d",
+   "first_text": "successfully downloaded text file (SHA: 69219543804c9273ef253ffd4ed3911568019b4d)",
+   "local_git_blob_sha1": "69219543804c9273ef253ffd4ed3911568019b4d"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/output/window-audit-data-149-kit6.json",
+   "api_blob_sha1": "ab7146af871c6d02009be41dc7aff2889a8a288b",
+   "first_text": "successfully downloaded text file (SHA: ab7146af871c6d02009be41dc7aff2889a8a288b)",
+   "local_git_blob_sha1": "ab7146af871c6d02009be41dc7aff2889a8a288b"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host/output/structural-audit.txt",
+   "api_blob_sha1": "f253db273a70459c1c5d11d74379d034071d1b9a",
+   "first_text": "successfully downloaded text file (SHA: f253db273a70459c1c5d11d74379d034071d1b9a)",
+   "local_git_blob_sha1": "f253db273a70459c1c5d11d74379d034071d1b9a"
+  },
+  {
+   "path": "research/log/2026-12-06-n11-closeout-window-structural-audit-5-one-hundred-forty-ninth-host.md",
+   "api_blob_sha1": "a2f08c0f1d664e84562134c14c856435c35cb162",
+   "first_text": "successfully downloaded text file (SHA: a2f08c0f1d664e84562134c14c856435c35cb162)",
+   "local_git_blob_sha1": "a2f08c0f1d664e84562134c14c856435c35cb162"
+  }
+ ],
+ "kit6_dataset_sha256_at_head": "8730baf206981bf655f8fdbed1c2aa0a93a0848eaf2c1e25c372cd999abc53b3"
+}

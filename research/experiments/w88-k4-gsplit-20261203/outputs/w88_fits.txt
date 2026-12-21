@@ -1,0 +1,26 @@
+fits: the 8 constants c_r (r = q mod 24, odd q, char != 3) are pairwise distinct:
+  c_1=23, c_5=-5, c_7=17, c_11=-11, c_13=11, c_17=7, c_19=5, c_23=1
+  each satisfies c_r = -r (mod 24), so (q + c_r)/24 is integral for every prime q > 3.
+  period > 1: primes 73 (r=1, c=23) and 5 (r=5, c=-5) agree mod 1 but differ => no quasi-polynomial of period 1 (|24) works on primes.
+  period > 2: primes 73 (r=1, c=23) and 5 (r=5, c=-5) agree mod 2 but differ => no quasi-polynomial of period 2 (|24) works on primes.
+  period > 3: primes 73 (r=1, c=23) and 7 (r=7, c=17) agree mod 3 but differ => no quasi-polynomial of period 3 (|24) works on primes.
+  period > 4: primes 73 (r=1, c=23) and 5 (r=5, c=-5) agree mod 4 but differ => no quasi-polynomial of period 4 (|24) works on primes.
+  period > 6: primes 73 (r=1, c=23) and 7 (r=7, c=17) agree mod 6 but differ => no quasi-polynomial of period 6 (|24) works on primes.
+  period > 8: primes 73 (r=1, c=23) and 17 (r=17, c=7) agree mod 8 but differ => no quasi-polynomial of period 8 (|24) works on primes.
+  period > 12: primes 73 (r=1, c=23) and 13 (r=13, c=11) agree mod 12 but differ => no quasi-polynomial of period 12 (|24) works on primes.
+fits: hence the exact period of G_split(4,q) as a quasi-polynomial on primes is 24.
+  char 3 row: G_split(4,3^f) = (q - 3 + 18*[f even])/24:
+    f=1 q=3: G_split=0 (f odd -> +0) [Burnside agrees]
+    f=2 q=9: G_split=1 (f even -> +18) [Burnside agrees]
+    f=3 q=27: G_split=1 (f odd -> +0) [Burnside agrees]
+    f=4 q=81: G_split=4 (f even -> +18) [Burnside agrees]
+    f=5 q=243: G_split=10 (f odd -> +0) [Burnside agrees]
+    f=6 q=729: G_split=31 (f even -> +18) [Burnside agrees]
+    f=7 q=2187: G_split=91 (f odd -> +0) [Burnside agrees]
+    f=8 q=6561: G_split=274 (f even -> +18) [Burnside agrees]
+    f=9 q=19683: G_split=820 (f odd -> +0) [Burnside agrees]
+    f=10 q=59049: G_split=2461 (f even -> +18) [Burnside agrees]
+    f=11 q=177147: G_split=7381 (f odd -> +0) [Burnside agrees]
+    f=12 q=531441: G_split=22144 (f even -> +18) [Burnside agrees]
+  even row: G_split(4,2^f) = 0 for all 19 even prime powers q<=10^6 (PSL = PGL).
+  integrality + 0 <= G_split <= N_PGL holds for all 78734 prime powers q <= 10^6 (Burnside cross-check in sweep mode).

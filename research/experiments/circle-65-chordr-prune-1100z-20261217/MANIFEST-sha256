@@ -1,0 +1,14 @@
+bfc480b2ef3a8e9ed41b0f423fd7780be58a195e1801ab8ac977f94b0f3c78e3  README.md
+e8274fa302b57c49f663d8ee10494c9e06d8940060bdc9b2eba11ba0ff25d937  scripts/patch_canon65b.js
+194611e2ce82a61593bde7dce9c1e88f36e85ed6242dda93d9b414eb6c3d3bb9  output/selftest65b.json
+3ce13e5aa920bbb3cda952a80717288fb8965b0255c664832e0c177448d8f766  output/validate66on65b.json
+c88c7a0d108951168384e86e957de062124f75278ac511d23434dd0505d21bc0  output/ab-bench.json
+c845b7facbc2a26156383dde5902d19e5667b69740f686697d5ac21b012f94cc  output/ab-bench-ref.json
+52f83f49952c02ffd89701ea430e2094a966c38a8bd5ccbddb3aa746fe665659  output/ab-bench-pruned.json
+e1470ab456ef9d417047b8f1a848a7b2489920db5710d670b0011c9bb5a3376a  output/ab-tier3.json
+80c19287f19952ab70c2ecd8554320c59477989bb6ffc46d54589450f58ad6e2  output/patch-derive.json
+
+REGENERABLE (not in kit):
+- canon65.js: head -1421 grind65_precompute.js (blob e697ced8aa79fca4e6556707cf3ecf9b27f62aca) + canon_section.js (blob dbfad7a85ed45fc842130fd7b22ba4806c723a14), sha256 451556e152272cab4927d44b26fcf7960b75f7e49780d7b17018cd4eddd0f48c
+- canon65b.js: node scripts/patch_canon65b.js (from canon65.js), sha256 2d3b1916da5159fc2b9198c6da63852e082e5efc058c020d8264ad7c279b7fb6 (116,350 bytes)
+- run66on65.jsonl: circle-65-m66-closure-0435z-20261217 kit, sha256 2337d182077403c7fe1ebd1d5844cc6f7043af4c612f3d5ca26345778dac189d

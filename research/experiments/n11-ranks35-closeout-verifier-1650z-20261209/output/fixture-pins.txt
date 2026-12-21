@@ -1,0 +1,22 @@
+# fixture pins (ranks 3-5 closeout verifier, authored 2026-12-09T16:56:56Z)
+# All values machine-derived; fixtures rebuilt twice with byte-identical
+# results (see output/fixture*-run*.txt).
+
+== fixtureE35 (class 9001)
+host_bin   d802f9587e481c1de3502ca11840abcc246b4e6c403399a4d9c32fb33ad4e755
+third_impl 48e8ff036a1788c2a018cec5a145b33c464f3ca52558d90799eb98d838a8363e
+worklist   1d59d650008683381a7dd8f9ea365f7e0e252d7f1facae518454a95735d21091  rows=96  keys=90
+k18.input  fc1d8824cb7aa70a875d56da3f4b1821161b91517c078bd21dc67096f5aa7b04
+summary    SUMMARY CLOSEOUT9001V1_OK=584 BAD=0  identical-runs=yes
+== fixtureG35 (class 11426)
+host_bin   d802f9587e481c1de3502ca11840abcc246b4e6c403399a4d9c32fb33ad4e755
+third_impl 48e8ff036a1788c2a018cec5a145b33c464f3ca52558d90799eb98d838a8363e
+worklist   41dd82b1d5b7a1a7bfcf5218a45940cbad4904bb4c8a97ec75d60279d6fadd41  rows=96  keys=90
+k18.input  fc1d8824cb7aa70a875d56da3f4b1821161b91517c078bd21dc67096f5aa7b04
+summary    SUMMARY CLOSEOUT11426V1_OK=590 BAD=0  identical-runs=yes
+== fixtureH35 (class 11779)
+host_bin   d802f9587e481c1de3502ca11840abcc246b4e6c403399a4d9c32fb33ad4e755
+third_impl 48e8ff036a1788c2a018cec5a145b33c464f3ca52558d90799eb98d838a8363e
+worklist   2c5f147dd4b757274cfa0326e165cacce747c674227bfbedaf6524178d8331a3  rows=95  keys=90
+k18.input  fc1d8824cb7aa70a875d56da3f4b1821161b91517c078bd21dc67096f5aa7b04
+summary    SUMMARY CLOSEOUT11779V1_OK=562 BAD=11  identical-runs=yes

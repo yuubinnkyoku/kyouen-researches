@@ -1,0 +1,21 @@
+# Kit: parabola-ddim-moment-curve-s0-l3-k2338-corner-fullwedge-xcheck-thirdparty-1815z-20261214
+# Verifier: scripts/xcheck_k2338fw.py  (XCHECKK2338FW_OK checks=82 failures=0,
+# two runs byte-identical on stdout, stderr and output JSON, ~83 s per run)
+ce2aa4ad1b588b928fbe74f0208630021f2ce74e05ce6138be0f2e80f8107d64  scripts/xcheck_k2338fw.py
+ce07ee49c752c11c249cd3e648fd311843bcc9465d9c0dd03187c652256feceb  output/xcheck-log.json
+e67a5f0a5b30f10cfbdc81fa21b7d90f13ab9865c7ea90f3f0f7e246472c75cd  output/xcheck-run1.log
+e67a5f0a5b30f10cfbdc81fa21b7d90f13ab9865c7ea90f3f0f7e246472c75cd  output/xcheck-run2.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/xcheck-run1.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/xcheck-run2.err
+3e4dff4e16cea4e02963a3e56ff930c15f2ab721f8b92744cfe99a2f428facfb  output/published-rerun1.log
+3e4dff4e16cea4e02963a3e56ff930c15f2ab721f8b92744cfe99a2f428facfb  output/published-rerun2.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/published-rerun1.err
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  output/published-rerun2.err
+fecd0e7e858d01f72bbb962a0302e45b13893b0f792b307f71a583e118755629  README.md
+# Dependencies (published, pinned):
+#   K2338FW kit (commit 2936f0f05):
+dda583d987fe7b672790affb57dd6a6827a23825873f60ab22bf619f338b53c3  ../parabola-ddim-moment-curve-s0-l3-k2338-corner-fullwedge-1745z-20261214/MANIFEST-sha256
+06f582f3f3775cf5ad3ca9baf2af918bfa8da416505ae0ed7463a8ae27c2e4b0  ../parabola-ddim-moment-curve-s0-l3-k2338-corner-fullwedge-1745z-20261214/output/fw-log.json
+#   singcensus 1715z kit output / 1145z published census log:
+66c5e64fa3b50045010dd66afe8344948036af1ff5bd6a4662d521c9346d408a  ../parabola-ddim-moment-curve-s0-l3-singcensus-1715z-20261214/output/singcensus_output.json
+c32c178b9cb983110f2c1660a1c3637158d13d8b00aa6074069b35fd7aacb01d  ../parabola-ddim-moment-curve-s0-b4-residual-1145z-20261214/output/b4-log.json

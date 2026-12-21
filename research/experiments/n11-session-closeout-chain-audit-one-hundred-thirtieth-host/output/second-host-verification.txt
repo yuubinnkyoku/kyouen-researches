@@ -1,0 +1,63 @@
+[0] input integrity: the 130th-host mirror is git-blob-
+    sha1-exact at the repo root: 201 pins (the 156 pins
+    embedded in the 126th kit 1 script, the five published
+    files of each of the five window kit commits, and the
+    twenty published files of the two measurement
+    commits), 201/201 exact
+[1] window structure recount: 41 commits / 417 paths,
+    addsSum == stats.additions 39/41 exact, 2 removal-only
+    commits with absent stats.additions (all-null,
+    0-normalized, disclosed), 51 raw-null entries across 3
+    commits matched exactly, 10 deletion-carrying commits
+    recorded as an additions-only boundary observation, 3
+    multi-page commits (190/49/43 files), 5 kit commits
+    each exactly own namespace 4 + own log, 2 measurement
+    commits each exactly own namespace 9 + own log, 34
+    non-kit commits with zero n11 paths and zero kit/
+    measurement namespace touches
+[2] timestamp audit: 41 commits in chain order, 1
+    non-monotonic pair (65c4c257 09:26:02Z -> 2c07784a
+    09:25:48Z), a delayed-push instrument observation of
+    the same class as the da8a847d precedent
+[3] unchanged re-execution: the 126th kit 1 script re-runs
+    once from the repo root, rc=0, byte-identical to its
+    published output; single embedded re-run by design
+    (~107 s per run; the x2 determinism evidence is the
+    126th host's original four runs plus this host's two
+    session runs, all byte-identical, recorded in the
+    audit log)
+[4] delegation recount: the 126th kit's five published
+    files md5/line-verified, its 156 PINS are a sha-exact
+    subset of this kit's 201 pins, its 4/20 RECOL, 4/0
+    DATES, 0 RAW_NULLS, window (334b38aa, 0836487e], 4
+    KITS entries and 5 PUB125 entries re-verified, the 21
+    carried A125_* delegation constants re-derived from the
+    pinned 125th script's own constants, audited prose
+    phrases present in the published bytes
+[5] measurement-commit publication integrity (published
+    bytes only, no df-pn re-run, no verdict consumed):
+    MANIFEST-sha256 8/8 per commit, results CSVs 53 rows
+    each with complete ranges and verdict distributions
+    50 LOSS + 3 WIN (574/582/585) and 42 LOSS + 11 WIN
+    (598/599/601/608/617/618/622/635/636/638/649), queue
+    coverage, passA/passB final-line node identity, 15M
+    INDET lines matched with 30M escalations (2 and 8
+    rows), k18 calibration pairs at 3206199 nodes, cross-
+    host node-exact convergence against the 96th host's
+    pinned premeasure CSVs (53/53 for class 13758, 51/51
+    overlapping for class 14103 with fresh rows 648/650),
+    addsSum == stats.additions for both commits, and
+    measurement paths disjoint from the 156-pin mirror
+[6] controls: tamper pin / tamper RECOL / swap timestamps /
+    tamper output byte / tamper manifest sha / tamper
+    results verdict all fire; restores are no-ops
+FAILURES: 0
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone
+root {60,27}, third move {100,108}, and every closure class
+(12643, 13758, 14103, 16513 included) are UNKNOWN at all
+times. No verdict is consumed, all rows are adoption-pending
+scratch, WIN/LOSS adjudication belongs to the chain owner,
+nodes/wall_s are df-pn bookkeeping. This kit audits
+session-chain integrity, published arithmetic and
+measurement-publication integrity only; no measurement was
+made here.

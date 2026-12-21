@@ -1,0 +1,30 @@
+{"m":4,"famTot":2070,"pub":2070,"ok":true,"stairOk":true,"perIntOk":true,"nOk":true,"comps":[400,752,822,96],"comp3":96,"classes":63,"newCls":63,"mIndepViol":0,"ms":11,"valBad":0}
+{"m":5,"famTot":14324,"pub":14324,"ok":true,"stairOk":true,"perIntOk":true,"nOk":true,"comps":[3244,5154,5182,744],"comp3":744,"classes":841,"newCls":778,"mIndepViol":0,"ms":172,"valBad":0}
+{"m":6,"famTot":46456,"pub":46456,"ok":true,"stairOk":true,"perIntOk":true,"nOk":true,"comps":[8764,16068,18408,3216],"comp3":3216,"classes":4673,"newCls":3832,"mIndepViol":0,"ms":814,"valBad":0}
+{"m":7,"famTot":118782,"pub":118782,"ok":true,"stairOk":true,"perIntOk":true,"nOk":true,"comps":[19494,39090,49896,10302],"comp3":10302,"classes":16316,"newCls":11643,"mIndepViol":0,"ms":2072,"valBad":0}
+{"m":8,"famTot":258824,"pub":258824,"ok":true,"stairOk":true,"perIntOk":true,"nOk":true,"comps":[35314,79872,116134,27504],"comp3":27504,"classes":43804,"newCls":27488,"mIndepViol":0,"ms":2715,"valBad":0}
+{"m":9,"famTot":544388,"pub":544388,"ok":true,"stairOk":true,"perIntOk":true,"nOk":true,"comps":[66404,163730,250786,63468],"comp3":63468,"classes":105923,"newCls":62119,"mIndepViol":0,"ms":7576,"valBad":0}
+{"m":10,"famTot":1069150,"pub":1069150,"ok":true,"stairOk":true,"perIntOk":true,"nOk":true,"comps":[122446,314464,499376,132864],"comp3":132864,"classes":217439,"newCls":111516,"mIndepViol":0,"ms":21731,"valBad":0}
+{"m":11,"famTot":1875004,"pub":1875004,"ok":true,"stairOk":true,"perIntOk":true,"nOk":true,"comps":[195668,530030,894000,255306],"comp3":255306,"classes":375214,"newCls":157775,"mIndepViol":0,"ms":30379,"valBad":0}
+# (3,3,3) span table (m=4..11, classes=375214)
+span 2 -> n=1 B=0,8,20,6
+span 3 -> n=62 B=400,736,782,84
+span 4 -> n=778 B=2444,3658,3558,558
+span 5 -> n=3832 B=2676,6512,8866,1824
+span 6 -> n=11643 B=5210,12108,18262,4614
+span 7 -> n=27488 B=5090,17760,34750,10116
+span 8 -> n=62119 B=15270,43076,68414,18762
+span 9 -> n=111516 B=24952,66876,113938,33432
+span 10 -> n=157775 B=17180,64832,146034,53046
+staircase reconstruction at m=4: 2070 vs 2070 PASS
+staircase reconstruction at m=5: 14324 vs 14324 PASS
+staircase reconstruction at m=6: 46456 vs 46456 PASS
+staircase reconstruction at m=7: 118782 vs 118782 PASS
+staircase reconstruction at m=8: 258824 vs 258824 PASS
+staircase reconstruction at m=9: 544388 vs 544388 PASS
+staircase reconstruction at m=10: 1069150 vs 1069150 PASS
+staircase reconstruction at m=11: 1875004 vs 1875004 PASS
+# family trajectory: [{"m":4,"famTot":2070,"comps":[400,752,822,96]},{"m":5,"famTot":14324,"comps":[3244,5154,5182,744]},{"m":6,"famTot":46456,"comps":[8764,16068,18408,3216]},{"m":7,"famTot":118782,"comps":[19494,39090,49896,10302]},{"m":8,"famTot":258824,"comps":[35314,79872,116134,27504]},{"m":9,"famTot":544388,"comps":[66404,163730,250786,63468]},{"m":10,"famTot":1069150,"comps":[122446,314464,499376,132864]},{"m":11,"famTot":1875004,"comps":[195668,530030,894000,255306]}]
+VALIDATION ALL PASS
+(node:6601) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

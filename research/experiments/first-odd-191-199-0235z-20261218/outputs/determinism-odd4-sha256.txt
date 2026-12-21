@@ -1,0 +1,14 @@
+determinism-odd4: chunk r0 re-runs (same seed/args) byte-identical
+date: 2026-12-18 (0235z session)
+
+cross-reset note: the sha256 values below are IDENTICAL to the pre-reset first-run
+chunk hashes recorded in the session (da9fe251... / ce5653d3...) before the 03:33Z
+environment reset destroyed the first-run files - i.e. a 3-way byte-identical
+reproduction across two full environment resets (run1 / driver re-run / det re-run).
+
+da9fe251f3a95c5894a94f78d516bde9819b48f0a3f7a3b756a4d8fbd08abfdf  chunks/o199m-r0.json
+da9fe251f3a95c5894a94f78d516bde9819b48f0a3f7a3b756a4d8fbd08abfdf  chunks/o199m-r0-det.json
+ce5653d313466fdda0cf6a66dca4fab26bff3edbe5ea6a2f8c280c2c5f26a92c  chunks/o191m-r0.json
+ce5653d313466fdda0cf6a66dca4fab26bff3edbe5ea6a2f8c280c2c5f26a92c  chunks/o191m-r0-det.json
+
+verdict: DETERMINISTIC 2/2 (byte-identical, cross-reset)

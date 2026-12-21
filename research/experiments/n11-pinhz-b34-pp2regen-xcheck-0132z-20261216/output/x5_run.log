@@ -1,0 +1,76 @@
+OK B-worklist-rows
+OK B-worklist-sha256
+OK B-dup-groups
+OK A-std-done-files
+OK A-variant-files
+OK A-done-files-total
+OK A-third-files
+OK A-esc-files
+OK C-open-groups
+OK C-far-rows
+OK D-exclusions
+OK D-exclusion-partners
+OK D-exclusion-classes
+OK D-qual-15-groups
+OK D-qual-15-rows
+OK D-qual-30-groups
+OK D-qual-30-rows
+OK E-top6-rows
+OK E-top6-nodes
+OK E-key-44301
+OK E-legal-44301
+OK E-key-15854
+OK E-legal-15854
+OK E-key-48688
+OK E-legal-48688
+OK E-key-61005
+OK E-legal-61005
+OK E-key-9147
+OK E-legal-9147
+OK E-key-11142
+OK E-legal-11142
+OK E-unstaged-44301-cls23434
+OK E-unstaged-15854-cls26881
+OK E-unstaged-48688-cls15446
+OK E-unstaged-61005-cls31604
+OK E-unstaged-9147-cls34767
+OK E-unstaged-11142-cls8861
+OK F-30m-costlier
+OK G-qual-rows-count
+OK G-claims-partition-qualifying
+OK G-claims-pairwise-disjoint
+OK G-b35-in-qual15
+OK G-30m-in-qual30
+
+post-b33 qualifying 15M rows ranked by partner gate nodes:
+  44301 == 1037 cap=15000000 partner_gate_nodes=11138285
+  15854 == 1011 cap=15000000 partner_gate_nodes=11337927
+  48688 == 1600 cap=15000000 partner_gate_nodes=11526355
+  61005 == 742 cap=15000000 partner_gate_nodes=11566423
+  9147 == 1568 cap=15000000 partner_gate_nodes=11579026
+  11142 == 1787 cap=15000000 partner_gate_nodes=11598999
+  11371 == 2234 cap=15000000 partner_gate_nodes=11920289
+  37658 == 1047 cap=15000000 partner_gate_nodes=12465228
+  17382 == 1511 cap=15000000 partner_gate_nodes=12486325
+post-b33 qualifying 30M rows ranked by partner gate nodes:
+  41097 == 1654 cap=30000000 partner_gate_nodes=16292851
+  57155 == 1654 cap=30000000 partner_gate_nodes=16292851
+  48689 == 824 cap=30000000 partner_gate_nodes=16470187
+  57244 == 992 cap=30000000 partner_gate_nodes=16698884
+  31481 == 2067 cap=30000000 partner_gate_nodes=17754847
+  37333 == 732 cap=30000000 partner_gate_nodes=20070635
+  44392 == 2025 cap=30000000 partner_gate_nodes=22643388
+  59388 == 1008 cap=30000000 partner_gate_nodes=24702947
+exclusions:
+  partner 634 cls=gate-only far=['3338']
+  partner 740 cls=cross-cap far=['30418', '49628']
+  partner 1020 cls=cross-cap far=['16166']
+  partner 1033 cls=cross-cap far=['43784']
+  partner 1632 cls=cross-cap far=['8793']
+  partner 1749 cls=cross-cap far=['39243', '56312']
+  partner 1768 cls=cross-cap far=['27534', '39955']
+  partner 2026 cls=indef-third far=['30015']
+  partner 2037 cls=cross-cap far=['36032']
+  partner 2055 cls=cross-cap far=['54199']
+
+X5POSTB33_OK checks=43 BAD=0

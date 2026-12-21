@@ -1,0 +1,640 @@
+{
+ "engine": "census_forced",
+ "determined": [
+  {
+   "face": "2,6",
+   "cap": 6,
+   "T": 7,
+   "orients": [
+    "(6,2)"
+   ]
+  },
+  {
+   "face": "3,3",
+   "cap": 5,
+   "T": 6,
+   "orients": [
+    "(3,3)",
+    "(3,3)"
+   ]
+  },
+  {
+   "face": "3,4",
+   "cap": 6,
+   "T": 7,
+   "orients": [
+    "(3,4)",
+    "(4,3)"
+   ]
+  },
+  {
+   "face": "3,5",
+   "cap": 7,
+   "T": 8,
+   "orients": [
+    "(3,5)",
+    "(5,3)"
+   ]
+  },
+  {
+   "face": "3,6",
+   "cap": 8,
+   "T": 9,
+   "orients": [
+    "(3,6)",
+    "(6,3)"
+   ]
+  },
+  {
+   "face": "3,7",
+   "cap": 9,
+   "T": 10,
+   "orients": [
+    "(7,3)"
+   ]
+  },
+  {
+   "face": "4,5",
+   "cap": 9,
+   "T": 10,
+   "orients": [
+    "(5,4)"
+   ]
+  }
+ ],
+ "undetermined": [
+  {
+   "face": "7,10",
+   "lo": 16,
+   "hi": 20,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 19,
+     "orient": "(7,10)"
+    }
+   ]
+  },
+  {
+   "face": "7,11",
+   "lo": 17,
+   "hi": 20,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 20,
+     "orient": "(7,11)"
+    }
+   ]
+  },
+  {
+   "face": "7,12",
+   "lo": 18,
+   "hi": 20,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 21,
+     "orient": "(7,12)"
+    }
+   ]
+  },
+  {
+   "face": "8,9",
+   "lo": 15,
+   "hi": 23,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 20,
+     "orient": "(9,8)"
+    }
+   ]
+  },
+  {
+   "face": "8,11",
+   "lo": 15,
+   "hi": 23,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 23,
+     "orient": "(11,8)"
+    }
+   ]
+  },
+  {
+   "face": "9,9",
+   "lo": 15,
+   "hi": 26,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 21,
+     "orient": "(9,9)"
+    },
+    {
+     "T": 21,
+     "orient": "(9,9)"
+    }
+   ]
+  },
+  {
+   "face": "9,10",
+   "lo": 15,
+   "hi": 26,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 22,
+     "orient": "(9,10)"
+    }
+   ]
+  },
+  {
+   "face": "9,11",
+   "lo": 15,
+   "hi": 26,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 23,
+     "orient": "(9,11)"
+    },
+    {
+     "T": 24,
+     "orient": "(11,9)"
+    }
+   ]
+  },
+  {
+   "face": "9,12",
+   "lo": 15,
+   "hi": 26,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 24,
+     "orient": "(9,12)"
+    }
+   ]
+  },
+  {
+   "face": "9,13",
+   "lo": 15,
+   "hi": 26,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 25,
+     "orient": "(9,13)"
+    },
+    {
+     "T": 27,
+     "orient": "(13,9)"
+    }
+   ]
+  },
+  {
+   "face": "9,14",
+   "lo": 15,
+   "hi": 27,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 26,
+     "orient": "(9,14)"
+    }
+   ]
+  },
+  {
+   "face": "9,15",
+   "lo": 15,
+   "hi": 27,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 27,
+     "orient": "(9,15)"
+    }
+   ]
+  },
+  {
+   "face": "10,11",
+   "lo": 15,
+   "hi": 29,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 25,
+     "orient": "(11,10)"
+    }
+   ]
+  },
+  {
+   "face": "10,13",
+   "lo": 15,
+   "hi": 29,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 28,
+     "orient": "(13,10)"
+    }
+   ]
+  },
+  {
+   "face": "10,15",
+   "lo": 15,
+   "hi": 30,
+   "pinnable": false,
+   "routes": [
+    {
+     "T": 31,
+     "orient": "(15,10)"
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "minSigmaC": {
+   "checked": 1080,
+   "mismatches": 0
+  },
+  "locus": {
+   "checked": 168,
+   "mismatches": 0
+  },
+  "locusExamples": [
+   {
+    "a": 1,
+    "b": 2,
+    "T": [
+     2
+    ]
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "T": [
+     3
+    ]
+   },
+   {
+    "a": 2,
+    "b": 2,
+    "T": [
+     3
+    ]
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "T": [
+     4
+    ]
+   },
+   {
+    "a": 3,
+    "b": 3,
+    "T": [
+     6
+    ]
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "T": [
+     7
+    ]
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "T": [
+     8
+    ]
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "T": [
+     9
+    ]
+   },
+   {
+    "a": 4,
+    "b": 2,
+    "T": [
+     5
+    ]
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "T": [
+     7
+    ]
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "T": [
+     6
+    ]
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "T": [
+     8
+    ]
+   }
+  ],
+  "k2166unification": true
+ },
+ "a7row": [
+  {
+   "b": 10,
+   "interval": [
+    16,
+    20
+   ],
+   "locus": {
+    "(7,10)": [
+     19
+    ],
+    "(10,7)": []
+   },
+   "pinnableNow": false,
+   "routesInInterval": [
+    {
+     "T": 19,
+     "orient": "(7,10)"
+    }
+   ]
+  },
+  {
+   "b": 11,
+   "interval": [
+    17,
+    20
+   ],
+   "locus": {
+    "(7,11)": [
+     20
+    ],
+    "(11,7)": [
+     22
+    ]
+   },
+   "pinnableNow": false,
+   "routesInInterval": [
+    {
+     "T": 20,
+     "orient": "(7,11)"
+    }
+   ]
+  },
+  {
+   "b": 12,
+   "interval": [
+    18,
+    20
+   ],
+   "locus": {
+    "(7,12)": [
+     21
+    ],
+    "(12,7)": [
+     23
+    ]
+   },
+   "pinnableNow": false,
+   "routesInInterval": [
+    {
+     "T": 21,
+     "orient": "(7,12)"
+    }
+   ]
+  },
+  {
+   "b": 13,
+   "interval": [
+    18,
+    20
+   ],
+   "locus": {
+    "(7,13)": [],
+    "(13,7)": [
+     24
+    ]
+   },
+   "pinnableNow": false,
+   "routesInInterval": []
+  },
+  {
+   "b": 14,
+   "interval": [
+    18,
+    21
+   ],
+   "locus": {
+    "(7,14)": [],
+    "(14,7)": [
+     25
+    ]
+   },
+   "pinnableNow": false,
+   "routesInInterval": []
+  },
+  {
+   "b": 15,
+   "interval": [
+    18,
+    21
+   ],
+   "locus": {
+    "(7,15)": [],
+    "(15,7)": [
+     26
+    ]
+   },
+   "pinnableNow": false,
+   "routesInInterval": []
+  }
+ ],
+ "forcedCases": [
+  {
+   "label": "(3,3)@6",
+   "a": 3,
+   "b": 3,
+   "T": 6,
+   "profiles": [
+    [
+     0,
+     0,
+     3,
+     0
+    ]
+   ],
+   "nTrip": 0,
+   "nSing": 3,
+   "partitionsSumLevel": 1,
+   "partitionsYLevel": 1,
+   "columnOrderings": 6
+  },
+  {
+   "label": "(3,4)@7",
+   "a": 3,
+   "b": 4,
+   "T": 7,
+   "profiles": [
+    [
+     0,
+     0,
+     2,
+     1
+    ]
+   ],
+   "nTrip": 1,
+   "nSing": 2,
+   "partitionsSumLevel": 4,
+   "partitionsYLevel": 4,
+   "columnOrderings": 6
+  },
+  {
+   "label": "(3,5)@8",
+   "a": 3,
+   "b": 5,
+   "T": 8,
+   "profiles": [
+    [
+     0,
+     0,
+     1,
+     2
+    ]
+   ],
+   "nTrip": 2,
+   "nSing": 1,
+   "partitionsSumLevel": 3,
+   "partitionsYLevel": 4,
+   "columnOrderings": 6
+  },
+  {
+   "label": "(3,6)@9",
+   "a": 3,
+   "b": 6,
+   "T": 9,
+   "profiles": [
+    [
+     0,
+     0,
+     0,
+     3
+    ]
+   ],
+   "nTrip": 3,
+   "nSing": 0,
+   "partitionsSumLevel": 0,
+   "partitionsYLevel": 0,
+   "columnOrderings": 6
+  },
+  {
+   "label": "(6,2)@7",
+   "a": 6,
+   "b": 2,
+   "T": 7,
+   "profiles": [
+    [
+     0,
+     5,
+     1,
+     0
+    ]
+   ],
+   "nTrip": 0,
+   "nSing": 1,
+   "partitionsSumLevel": 1,
+   "partitionsYLevel": 1,
+   "columnOrderings": 1
+  },
+  {
+   "label": "(3,7)@10 (orient (7,3))",
+   "a": 7,
+   "b": 3,
+   "T": 10,
+   "profiles": [
+    [
+     0,
+     4,
+     3,
+     0
+    ]
+   ],
+   "nTrip": 0,
+   "nSing": 3,
+   "partitionsSumLevel": 1,
+   "partitionsYLevel": 1,
+   "columnOrderings": 6
+  },
+  {
+   "label": "(7,10)@19 route",
+   "a": 7,
+   "b": 10,
+   "T": 19,
+   "profiles": [
+    [
+     0,
+     0,
+     2,
+     5
+    ]
+   ],
+   "nTrip": 5,
+   "nSing": 2,
+   "partitionsSumLevel": 8360,
+   "partitionsYLevel": 35380,
+   "columnOrderings": 5040
+  },
+  {
+   "label": "(7,11)@20 route",
+   "a": 7,
+   "b": 11,
+   "T": 20,
+   "profiles": [
+    [
+     0,
+     0,
+     1,
+     6
+    ]
+   ],
+   "nTrip": 6,
+   "nSing": 1,
+   "partitionsSumLevel": 13902,
+   "partitionsYLevel": 28478,
+   "columnOrderings": 5040
+  },
+  {
+   "label": "(7,12)@21 (K2166)",
+   "a": 7,
+   "b": 12,
+   "T": 21,
+   "profiles": [
+    [
+     0,
+     0,
+     0,
+     7
+    ]
+   ],
+   "nTrip": 7,
+   "nSing": 0,
+   "partitionsSumLevel": 0,
+   "partitionsYLevel": 0,
+   "columnOrderings": 5040
+  }
+ ]
+}

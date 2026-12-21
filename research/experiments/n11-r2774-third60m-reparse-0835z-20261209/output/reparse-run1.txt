@@ -1,0 +1,11 @@
+R1 PASS: 13 kit files git-blob-SHA1-verified against the main listing
+R1 PASS: 9 MANIFEST-sha256 pins recomputed byte-exact
+R2 PASS: A/B third LOSS(2) @ 31,625,655 @ 60M clean, node-identical fields 1-8,10- (walls 213.18/210.92 excluded), key/legal/quads/tt/memo re-parsed
+R3 PASS: gate LOSS(2) @ 26,832,817 @ 30M re-derived 4/4 node-exact from lane pp raws; two-impl agreement with third LOSS(2)
+R4 PASS: third escalation raws present: 15M/30M both runlimit:cap INDET (result 0, no verdict value); 60M decisive
+R5 PASS: battery.log: 1 generation, start 07:51:26Z -> A done 07:55:00Z -> B done 07:58:34Z -> END 07:58:35Z; summary lines byte-equal raws; done-echo ttOverwrites prefix-truncation cosmetic (documented)
+R6 PASS: key 1152921504606847008:70368744210434 appears exactly once in the pinned worklist (row 2774, legal 106, serving class 14171): no dupkey partner
+R7 PASS: prereg linkage: kit engine == fleet pin 08ea958f..., kit driver script == prereg-pinned 8ec7fd98... (commit 640b90e3, 07:48:39Z) strictly BEFORE BATTERY_START 07:51:26Z
+R8 PASS: third/gate node ratio 1.179 consistent with the README claim (~1.18) and the r2770 LOSS(2) precedent (1.19)
+R9 PASS: .err files carry only the benign UNDICI EnvHttpProxyAgent experimental warning
+REPARSE_R2774_OK=10 REPARSE_R2774_BAD=0

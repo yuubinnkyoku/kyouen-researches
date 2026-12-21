@@ -1,0 +1,13 @@
+board {'npoints': 400, 'nlines': 400, 'line_sizes': [8], 'distinct_lines': 400, 'point_degrees': [56], 'pairs_on_two_plus_lines': 0, 'projection_counts': [1], 'lambda': [6], 'mu': [6, 8], 'perp_of_line_sizes': [8]}
+s1_partial_ovoid_33 33 {0: 136, 1: 264} 0 1 True
+m2_run_csp 100 {2: 400} 2 2 True
+s3_set_142_run 142 {2: 64, 3: 336} 2 3 True
+s5_set_run 243 {4: 56, 5: 344} 4 5 True
+s6_set_from_m2 300 {6: 400} 6 6 True
+s7_set_345 345 {2: 1, 4: 7, 5: 7, 7: 385} 2 7 True
+blocking_55_localsearch 55 {1: 385, 3: 7, 4: 7, 6: 1} 1 6 True
+blocking_55_ilp_twopencil 55 {1: 385, 3: 7, 4: 7, 6: 1} 1 6 True
+identities
+W(3,9) {'points': 820, 'lines': 820, 'line_sizes': [10], 'degrees': [10], 'pairs_on_two_lines': 0, 'projections': [1], 'lambda': [8], 'mu': [8, 10]}
+W(3,9) double plane {'x': 0, 'y': 10, 'D': 172, 'formula': 172, 'perp_inter': 10, 'U': 81, 'W': 81, 'degrees': [9], 'components': [(9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9)], 'all_K_qq': True, 'konig_min_vc': 81, 'predicted_min': 89, 'ilp': {'value': 89, 'gap': 0.0, 'covers_all': True, 'seconds': 0.10787296295166016}}
+WROTE a1518_results.json 84.1

@@ -1,0 +1,80 @@
+# lane independent read-only pre-verify (_n11-218th-class14171-lane)
+
+From-scratch parser; lane assemble/consolidate scripts NOT used.
+Lane dir: /home/user/knowledge/kyouen-research/_n11-218th-class14171-lane
+Queue rows: 56 (2724..2779)
+
+## Gate verdicts re-derived from raw pass transcripts
+- rows with gate .done: 26
+- WIN: 7 [2724, 2725, 2726, 2729, 2731, 2740, 2748]
+- LOSS: 19 [2727, 2728, 2730, 2732, 2733, 2734, 2735, 2736, 2737, 2738, 2739, 2741, 2742, 2743, 2744, 2745, 2746, 2747, 2749]
+- INDEF (gate-indef-30m): 0 []
+- PENDING (no .done yet): 30 [2750, 2751, 2752, 2753, 2754, 2755, 2756, 2757, 2758, 2759, 2760, 2761, 2762, 2763, 2764, 2765, 2766, 2767, 2768, 2769, 2770, 2771, 2772, 2773, 2774, 2775, 2776, 2777, 2778, 2779]
+
+## Third-impl pairs
+- rows with third .done: 26
+- third still pending: 0 []
+
+## Checks
+- BAD entries: 0
+
+Per-row table (gate | third | key_ok | node_exact):
+  r2724: WIN@15000000 | WIN@15000000 | key_ok=True | node_exact=True
+  r2725: WIN@15000000 | WIN@15000000 | key_ok=True | node_exact=True
+  r2726: WIN@30000000 | WIN@30000000 | key_ok=True | node_exact=True
+  r2727: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2728: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2729: WIN@15000000 | WIN@30000000 | key_ok=True | node_exact=True
+  r2730: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2731: WIN@15000000 | WIN@15000000 | key_ok=True | node_exact=True
+  r2732: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2733: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2734: LOSS@15000000 | LOSS@30000000 | key_ok=True | node_exact=True
+  r2735: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2736: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2737: LOSS@30000000 | LOSS@30000000 | key_ok=True | node_exact=True
+  r2738: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2739: LOSS@15000000 | LOSS@30000000 | key_ok=True | node_exact=True
+  r2740: WIN@30000000 | WIN@30000000 | key_ok=True | node_exact=True
+  r2741: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2742: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2743: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2744: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2745: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2746: LOSS@30000000 | INDEF@30000000 | key_ok=- | node_exact=-
+  r2747: LOSS@15000000 | LOSS@15000000 | key_ok=True | node_exact=True
+  r2748: WIN@15000000 | WIN@15000000 | key_ok=True | node_exact=True
+  r2749: LOSS@30000000 | LOSS@30000000 | key_ok=True | node_exact=True
+  r2750: PENDING | - | key_ok=- | node_exact=-
+  r2751: PENDING | - | key_ok=- | node_exact=-
+  r2752: PENDING | - | key_ok=- | node_exact=-
+  r2753: PENDING | - | key_ok=- | node_exact=-
+  r2754: PENDING | - | key_ok=- | node_exact=-
+  r2755: PENDING | - | key_ok=- | node_exact=-
+  r2756: PENDING | - | key_ok=- | node_exact=-
+  r2757: PENDING | - | key_ok=- | node_exact=-
+  r2758: PENDING | - | key_ok=- | node_exact=-
+  r2759: PENDING | - | key_ok=- | node_exact=-
+  r2760: PENDING | - | key_ok=- | node_exact=-
+  r2761: PENDING | - | key_ok=- | node_exact=-
+  r2762: PENDING | - | key_ok=- | node_exact=-
+  r2763: PENDING | - | key_ok=- | node_exact=-
+  r2764: PENDING | - | key_ok=- | node_exact=-
+  r2765: PENDING | - | key_ok=- | node_exact=-
+  r2766: PENDING | - | key_ok=- | node_exact=-
+  r2767: PENDING | - | key_ok=- | node_exact=-
+  r2768: PENDING | - | key_ok=- | node_exact=-
+  r2769: PENDING | - | key_ok=- | node_exact=-
+  r2770: PENDING | - | key_ok=- | node_exact=-
+  r2771: PENDING | - | key_ok=- | node_exact=-
+  r2772: PENDING | - | key_ok=- | node_exact=-
+  r2773: PENDING | - | key_ok=- | node_exact=-
+  r2774: PENDING | - | key_ok=- | node_exact=-
+  r2775: PENDING | - | key_ok=- | node_exact=-
+  r2776: PENDING | - | key_ok=- | node_exact=-
+  r2777: PENDING | - | key_ok=- | node_exact=-
+  r2778: PENDING | - | key_ok=- | node_exact=-
+  r2779: PENDING | - | key_ok=- | node_exact=-
+
+Verdicts NOT consumed; all rows adoption-pending scratch;
+11x11 empty board UNKNOWN. Read-only: lane dir untouched.

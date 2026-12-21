@@ -1,0 +1,53 @@
+# e2-master-equation-branches-20261209 (K1944) second-host re-exec determinism check
+# date: 2026-12-10T04:28Z  host: Vibe upgraded sandbox (fresh env after reset, node v22.23.5)
+# inputs: scripts fetched from repo main @71bcc91b, git-blob-verified vs fetch meta (6/6 OK)
+# published outputs fetched from same commit, git-blob-verified (6/6 OK)
+#
+# COMPARISON LAW (discovered this session, holds for all 12 files of the original kit):
+#   MANIFEST pin (original kit) = sha256(repo bytes + final LF)
+# i.e. the original kit's repo files lack the final trailing newline that the scripts
+# actually emit; the original MANIFEST pins record the TRUE pre-push script stdout.
+# This re-exec therefore compares against published+LF (the true script stdout),
+# and additionally checks raw sha256 against the original MANIFEST pins.
+#
+# Timing tokens ([N.Ns] per-root, (N.Ns) pass1, elapsed N.Ns, total N.Ns) are wall-clock
+# environmental noise -> normalized to Ts for the 3 files that contain them.
+#
+# RESULTS:
+#
+# e2_master_verify.log: run1==run2==published+LF BYTE-EXACT; sha256 == original MANIFEST pin
+# e2_w_census_1m.log: run1==run2==published+LF BYTE-EXACT; sha256 == original MANIFEST pin
+# e2_branch_table_1m.log: run1==run2==published+LF BYTE-EXACT; sha256 == original MANIFEST pin
+#   e2_master_verify.log  sha256 c3ee11cf558bf93b1eb2993acbae44db5067ff41b0d4ba2f3d2402010d589426 (pin c3ee11cf... MATCH)
+#   e2_w_census_1m.log    sha256 6e0094933b62c644622d6d1f51408ca99d6eb5d564ffd982e79f9bb8aff6a688 (pin 6e009493... MATCH)
+#   e2_branch_table_1m.log sha256 3a64309fbaf901cc03674c08971dcbc0dbf38eeac370b7968359ae984e53e65d (pin 3a64309f... MATCH)
+#
+# e2_census_60000.log: timing-normalized run1==run2==published+LF IDENTICAL; raw diffs are timing tokens only
+# e2_sporadic_scan_x.log: timing-normalized run1==run2==published+LF IDENTICAL; raw diffs are timing tokens only
+# e2_sporadic_scan_y.log: timing-normalized run1==run2==published+LF IDENTICAL; raw diffs are timing tokens only
+#   e2_census_60000.log    2 timing lines (pass1/elapsed); all 208 point lines + span table + 78 root-pair lines identical
+#   e2_sporadic_scan_x.log 38 timing tokens; all point/classification lines identical
+#   e2_sporadic_scan_y.log 38 timing tokens; all point/classification lines identical
+#
+# VERDICT: full cross-host reproduction of K1944 (root of the e2 chain) on a second host.
+# 11x11 empty-board verdict: UNKNOWN (unchanged; this kit is proof-infrastructure work).
+#
+# --- raw sha256 table ---
+run1 e2_master_verify.log c3ee11cf558bf93b1eb2993acbae44db5067ff41b0d4ba2f3d2402010d589426
+run2 e2_master_verify.log c3ee11cf558bf93b1eb2993acbae44db5067ff41b0d4ba2f3d2402010d589426
+pub  e2_master_verify.log d1dcae889dbc7dfd5a03d31e9bc063ad85903dd6c055094723196247ea0a83e4
+run1 e2_census_60000.log 1e3030c7fe39cbe384db8ae349f13ac9dac01ff7ff2d84c412321a1a2872323a
+run2 e2_census_60000.log fd7f08dee62c411087fcc0310725a0860741fb4812367d3b1ff5b8c8c30a6289
+pub  e2_census_60000.log c8d829bcddf3949c47a532ac1c1578ec9f32be83f2be78fa0e85904e9c440eb2
+run1 e2_w_census_1m.log 6e0094933b62c644622d6d1f51408ca99d6eb5d564ffd982e79f9bb8aff6a688
+run2 e2_w_census_1m.log 6e0094933b62c644622d6d1f51408ca99d6eb5d564ffd982e79f9bb8aff6a688
+pub  e2_w_census_1m.log d6a35008db8652ce9d11fb16c920f910809d92ed3b2fc0c918c6375f4f9beebb
+run1 e2_branch_table_1m.log 3a64309fbaf901cc03674c08971dcbc0dbf38eeac370b7968359ae984e53e65d
+run2 e2_branch_table_1m.log 3a64309fbaf901cc03674c08971dcbc0dbf38eeac370b7968359ae984e53e65d
+pub  e2_branch_table_1m.log 8c1d03da3ace83a8c06b1b896b5b6f90358a3ccbae5433c4bdd285488d8a326c
+run1 e2_sporadic_scan_x.log 9ebb01824fa9f6474e229c0a7fcb0acab42af1695daeb0e64e6c8ec586ebf174
+run2 e2_sporadic_scan_x.log 4ecf3ca3740150d0206dab62d456d4cd100cff4f74d8f56f110c71c3442084d3
+pub  e2_sporadic_scan_x.log 21f0716fc883b714af256dd7a1b60c057dba6891467dc39915a8e646cbb1b9f1
+run1 e2_sporadic_scan_y.log a1066a3e252adf7ae673584802ec5d5170bcdb770696304c579a29109471eaeb
+run2 e2_sporadic_scan_y.log 4b913e44a0b28bde293ef948b4c542b71163a3db7883bb5f2ff83007f6f35724
+pub  e2_sporadic_scan_y.log d568cf578369d5fb760095d91b279e97cca4b6be35c5d4792759c0ca6a5e766f

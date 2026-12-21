@@ -1,0 +1,66 @@
+{
+ "spread_census": {
+  "count": 300,
+  "nodes": 94862,
+  "timeout": false,
+  "hit_node_cap": false,
+  "complete": true,
+  "seconds": 0.27
+ },
+ "n_spreads": 300,
+ "verified_first": [
+  {
+   "n_lines": 26,
+   "pairwise_skew": true,
+   "n_points_covered": 156,
+   "covers_all": true
+  },
+  {
+   "n_lines": 26,
+   "pairwise_skew": true,
+   "n_points_covered": 156,
+   "covers_all": true
+  },
+  {
+   "n_lines": 26,
+   "pairwise_skew": true,
+   "n_points_covered": 156,
+   "covers_all": true
+  }
+ ],
+ "first_spread": [
+  [
+   0,
+   7,
+   14,
+   21,
+   28,
+   35,
+   58,
+   62,
+   66,
+   75,
+   79,
+   83,
+   87,
+   91,
+   100,
+   104,
+   108,
+   112,
+   116,
+   125,
+   129,
+   133,
+   137,
+   141,
+   150,
+   154
+  ]
+ ],
+ "per_spread_histogram_over_its_26_lines": {
+  "((2, 26),)": 300
+ },
+ "any_spread_with_all_2": true,
+ "seconds_total": null
+}

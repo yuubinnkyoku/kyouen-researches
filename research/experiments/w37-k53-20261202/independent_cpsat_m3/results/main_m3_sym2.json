@@ -1,0 +1,36 @@
+{
+ "status": "UNKNOWN",
+ "is_sat": false,
+ "is_infeasible": false,
+ "is_unknown": true,
+ "wall_solve_s": 1200.21,
+ "wall_build_s": 0.39,
+ "m": 3,
+ "mode": "exact",
+ "q": 7,
+ "sym": 2,
+ "p1": 8,
+ "perp_rows": true,
+ "total_row": true,
+ "workers": 7,
+ "seed": 1,
+ "time_limit_s": 1200.0,
+ "model": {
+  "num_booleans": 400,
+  "num_lines": 400
+ },
+ "stats": {
+  "num_booleans": 392,
+  "num_conflicts": 886479,
+  "num_branches": 12188487,
+  "num_binary_propagations": 69352951,
+  "num_integer_propagations": 54168943,
+  "deterministic_time": 1905.102,
+  "wall_time": 1200.2,
+  "user_time": 1200.2
+ },
+ "tag": "main_m3_sym2",
+ "board": "boards/w37_board_rebuilt.txt",
+ "p0": 0,
+ "implied_rows": 401
+}

@@ -1,0 +1,38 @@
+# census-expectations-18683.csv -- machine-readable pre-registered
+# expectations for the FIRST post-18683-lane coverage census, authored
+# 2026-12-12 ~04:4xZ BEFORE launch, from the 0415z post-drain census
+# baseline (commit 069cc6a8, stage-4 row: gate 2418 / third 2285 /
+# ledger-only 674 / rows 3092 / keys 2882 / row-secured 55 /
+# key-secured 55 / closed 64).
+#
+# Scenarios (the census parser detects which one occurred from the
+# 18683 lane's own new raw-row count; both are pre-registered):
+#   full58   = staged queue.txt (58 rows) run on a fresh lane dir:
+#              all 58 rows get fresh raws, INCLUDING the two
+#              ledger-covered rows r6677/r6706 (the driver skips only
+#              rows with .done+.third.done in the lane's OWN output,
+#              and the staged output/ is empty). r6677/r6706 move
+#              ledger-only -> raw, so ledger-only drops by 2 and all
+#              THREE backward groups close node-exactly. measured_rows
+#              gains only the 56 previously-unmeasured rows (the 2
+#              ledger-covered rows were already counted), so
+#              rows = raw_gate + ledger-only holds in every scenario.
+#   reduced56 = a successor rebuilds the queue without the two
+#              ledger-covered rows (56 fresh raws): ledger-only is
+#              unchanged, only the r1964/r6675 group closes (r6677 /
+#              r6706 groups keep 1 raw member + 1 ledger member and
+#              stay raw-open).
+# Both scenarios: 58 rows carry 58 keys, 3 of which are already
+# key-measured via the partners r1964/r860/r888, so new keys = 55;
+# class 18683 becomes row-secured 58/58 and key-secured 58/58 either
+# way (row-secured counts the raw+ledger union).
+#
+# A PARTIAL lane (deadline stop / env reset before all rows) matches
+# neither scenario; the census must report the partial state as such
+# and this file makes no prediction for it beyond the per-row
+# obligation values in obligations-18683.csv.
+#
+# Columns: scenario,raw_gate_after,raw_third_after,ledger_only_after,measured_rows_after,measured_keys_after,row_secured_after,key_secured_after,closed_groups_after,new_raw_rows,new_measured_keys,closed_delta
+baseline,2418,2285,674,3092,2882,55,55,64,0,0,0
+full58,2476,2343,672,3148,2937,56,56,67,58,55,3
+reduced56,2474,2341,674,3148,2937,56,56,65,56,55,1

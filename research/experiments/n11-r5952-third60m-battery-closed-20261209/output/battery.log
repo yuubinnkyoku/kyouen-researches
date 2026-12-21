@@ -1,0 +1,18 @@
+# RECONSTRUCTED 2026-12-09 09:28Z: the original battery.log was lost in an
+# execution-environment reset at ~09:27Z (the A raw output and .err survived;
+# the B run was killed mid-flight and its 0-byte output was lost). Lines below
+# the marker reproduce the original log content from the session record
+# (timestamps and verdict lines exact; original pid not recoverable).
+# --- original log content (reconstructed) ---
+2026-12-09 09:08:26 BATTERY_START pid=unknown deadline=1796816700 engine=08ea958ff59c3234 (prereg: research/log/2026-12-09-n11-r5931-r5952-third60m-prereg-0920z.md)
+09:17:22 r5952 A done: third,5952,5,108,108,2,35827250,17991619,535.16,1152991873351024672,68719476738,clean,quads=95670,ttOverwrites=31632946,
+# (B side launched ~09:17:22, killed by the env reset ~09:27Z, no output)
+# --- relaunch after reset (live) ---
+2026-12-09 09:28:40 BATTERY_START pid=337 deadline=1796816700 engine=08ea958ff59c3234 (prereg: research/log/2026-12-09-n11-r5931-r5952-third60m-prereg-0920z.md)
+09:28:40 r5952 A SKIP (done)
+09:39:35 r5952 B done: third,5952,5,108,108,2,35827250,17991619,653.97,1152991873351024672,68719476738,clean,quads=95670,ttOverwrites=31632946,
+third-60m summary (r5952)
+r5952 A: third,5952,5,108,108,2,35827250,17991619,535.16,1152991873351024672,68719476738,clean,quads=95670,ttOverwrites=31632946,memoPower=22
+r5952 B: third,5952,5,108,108,2,35827250,17991619,653.97,1152991873351024672,68719476738,clean,quads=95670,ttOverwrites=31632946,memoPower=22
+r5952 third pair node-identical (fields 1-8,10-): 2,35827250
+2026-12-09 09:39:36 BATTERY_END

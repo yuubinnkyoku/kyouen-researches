@@ -1,0 +1,88 @@
+{
+ "q": 9,
+ "sections": [
+  {
+   "name": "tangent(parabola)",
+   "pts": [
+    0,
+    10,
+    11,
+    21,
+    24,
+    32,
+    34,
+    58,
+    62
+   ],
+   "size": 9,
+   "isCap": true,
+   "u": 1,
+   "D": 9,
+   "complete": true,
+   "expected": {
+    "size": 9,
+    "cap": true,
+    "u": 1,
+    "D": 9,
+    "complete": true
+   }
+  },
+  {
+   "name": "external",
+   "pts": [
+    0,
+    1,
+    12,
+    16,
+    21,
+    25,
+    40,
+    42,
+    76,
+    78
+   ],
+   "size": 10,
+   "isCap": true,
+   "u": 0,
+   "D": 10,
+   "complete": true,
+   "expected": {
+    "size": 10,
+    "cap": true,
+    "u": 0,
+    "D": 10,
+    "complete": true
+   },
+   "line": [
+    1,
+    0,
+    4
+   ]
+  },
+  {
+   "name": "secant(hyperbola)",
+   "pts": [
+    10,
+    20,
+    33,
+    41,
+    49,
+    57,
+    71,
+    79
+   ],
+   "size": 8,
+   "isCap": true,
+   "u": 2,
+   "D": 8,
+   "complete": true,
+   "expected": {
+    "size": 8,
+    "cap": true,
+    "u": 2,
+    "D": 8,
+    "complete": true
+   }
+  }
+ ]
+}

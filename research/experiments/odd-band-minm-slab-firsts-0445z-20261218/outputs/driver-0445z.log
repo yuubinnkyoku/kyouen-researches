@@ -1,0 +1,95 @@
+2026-12-18T04:41:29Z DRIVER-0445Z start
+2026-12-18T04:41:29Z witness verify rc=0
+2026-12-18T04:41:31Z q101m r0 ux[1,20] rc=0 pairs=25176908
+2026-12-18T04:41:33Z q101m r1 ux[21,41] rc=0 pairs=73596480
+2026-12-18T04:41:37Z q101m r2 ux[42,61] rc=0 pairs=115009652
+2026-12-18T04:41:44Z q101m r3 ux[62,82] rc=0 pairs=167924092
+2026-12-18T04:41:50Z q101m r4 ux[83,103] rc=0 pairs=216241148
+2026-12-18T04:41:58Z q101m r5 ux[104,123] rc=0 pairs=250861664
+2026-12-18T04:42:08Z q101m r6 ux[124,144] rc=0 pairs=310568956
+2026-12-18T04:42:19Z q101m r7 ux[145,165] rc=0 pairs=358884240
+2026-12-18T04:42:19Z merge q101m: {"q0":101,"s":165,"coverageOK":true,"pairs":1518263140,"survivors":5443032,"dupKeys":3,"dupConflicts":0,"circles5":21,"configs":17,"minSpan5":165,"verdict":"CONFIG_FOUND"}
+(node:1319) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T04:42:20Z q109m r0 ux[1,20] rc=0 pairs=24272000
+2026-12-18T04:42:23Z q109m r1 ux[21,40] rc=0 pairs=66516696
+2026-12-18T04:42:27Z q109m r2 ux[41,60] rc=0 pairs=108764864
+2026-12-18T04:42:32Z q109m r3 ux[61,81] rc=0 pairs=159672952
+2026-12-18T04:42:38Z q109m r4 ux[82,101] rc=0 pairs=195376084
+2026-12-18T04:42:45Z q109m r5 ux[102,121] rc=0 pairs=237623612
+2026-12-18T04:42:54Z q109m r6 ux[122,141] rc=0 pairs=279873184
+2026-12-18T04:43:04Z q109m r7 ux[142,162] rc=0 pairs=339335558
+2026-12-18T04:43:04Z merge q109m: {"q0":109,"s":162,"coverageOK":true,"pairs":1411434950,"survivors":5189901,"dupKeys":1,"dupConflicts":0,"circles5":17,"configs":17,"minSpan5":162,"verdict":"CONFIG_FOUND"}
+(node:1460) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T04:43:07Z q107m r0 ux[1,24] rc=0 pairs=49501040
+2026-12-18T04:43:12Z q107m r1 ux[25,48] rc=0 pairs=137553208
+2026-12-18T04:43:20Z q107m r2 ux[49,73] rc=0 pairs=236921580
+2026-12-18T04:43:30Z q107m r3 ux[74,97] rc=0 pairs=317335888
+2026-12-18T04:43:44Z q107m r4 ux[98,121] rc=0 pairs=405394648
+2026-12-18T04:44:00Z q107m r5 ux[122,146] rc=0 pairs=515924646
+2026-12-18T04:44:19Z q107m r6 ux[147,170] rc=0 pairs=585178880
+2026-12-18T04:44:41Z q107m r7 ux[171,195] rc=0 pairs=703198692
+2026-12-18T04:44:41Z merge q107m: {"q0":107,"s":195,"coverageOK":true,"pairs":2951008582,"survivors":8395034,"dupKeys":8,"dupConflicts":0,"circles5":41,"configs":14,"minSpan5":195,"verdict":"CONFIG_FOUND"}
+(node:1929) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T04:44:43Z q131m r0 ux[1,25] rc=0 pairs=58512964
+2026-12-18T04:44:50Z q131m r1 ux[26,51] rc=0 pairs=171752260
+2026-12-18T04:44:59Z q131m r2 ux[52,76] rc=0 pairs=271785000
+2026-12-18T04:45:12Z q131m r3 ux[77,102] rc=0 pairs=393560376
+2026-12-18T04:45:28Z q131m r4 ux[103,127] rc=0 pairs=485066020
+2026-12-18T04:45:46Z q131m r5 ux[128,153] rc=0 pairs=615372740
+2026-12-18T04:46:07Z q131m r6 ux[154,178] rc=0 pairs=698344264
+2026-12-18T04:46:33Z q131m r7 ux[179,204] rc=0 pairs=837181672
+2026-12-18T04:46:33Z merge q131m: {"q0":131,"s":204,"coverageOK":true,"pairs":3531575296,"survivors":9339363,"dupKeys":3,"dupConflicts":0,"circles5":24,"configs":17,"minSpan5":204,"verdict":"CONFIG_FOUND"}
+(node:2120) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T04:46:33Z q101m minSpan5=165 -> bracket s=164
+2026-12-18T04:46:34Z q101b r0 ux[1,20] rc=0 pairs=24873480
+2026-12-18T04:46:37Z q101b r1 ux[21,41] rc=0 pairs=72709680
+2026-12-18T04:46:41Z q101b r2 ux[42,61] rc=0 pairs=113623944
+2026-12-18T04:46:46Z q101b r3 ux[62,82] rc=0 pairs=165900772
+2026-12-18T04:46:52Z q101b r4 ux[83,102] rc=0 pairs=202379608
+2026-12-18T04:47:00Z q101b r5 ux[103,123] rc=0 pairs=259095256
+2026-12-18T04:47:09Z q101b r6 ux[124,143] rc=0 pairs=291134732
+2026-12-18T04:47:20Z q101b r7 ux[144,164] rc=0 pairs=352286736
+2026-12-18T04:47:20Z merge q101b: {"q0":101,"s":164,"coverageOK":true,"pairs":1482004208,"survivors":5352583,"dupKeys":1,"dupConflicts":0,"circles5":15,"configs":0,"minSpan5":165,"verdict":"NO_CONFIG"}
+(node:2242) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T04:47:20Z q109m minSpan5=162 -> bracket s=161
+2026-12-18T04:47:22Z q109b r0 ux[1,20] rc=0 pairs=23974092
+2026-12-18T04:47:24Z q109b r1 ux[21,40] rc=0 pairs=65700428
+2026-12-18T04:47:28Z q109b r2 ux[41,60] rc=0 pairs=107430236
+2026-12-18T04:47:33Z q109b r3 ux[61,80] rc=0 pairs=149160188
+2026-12-18T04:47:39Z q109b r4 ux[81,100] rc=0 pairs=190891592
+2026-12-18T04:47:47Z q109b r5 ux[101,120] rc=0 pairs=232621604
+2026-12-18T04:47:55Z q109b r6 ux[121,140] rc=0 pairs=274352608
+2026-12-18T04:48:05Z q109b r7 ux[141,161] rc=0 pairs=332981584
+2026-12-18T04:48:05Z merge q109b: {"q0":109,"s":161,"coverageOK":true,"pairs":1377112332,"survivors":5081671,"dupKeys":0,"dupConflicts":0,"circles5":11,"configs":0,"minSpan5":162,"verdict":"NO_CONFIG"}
+(node:2343) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T04:48:05Z q107m minSpan5=195 -> bracket s=194
+2026-12-18T04:48:08Z q107b r0 ux[1,24] rc=0 pairs=48995800
+2026-12-18T04:48:12Z q107b r1 ux[25,48] rc=0 pairs=136149504
+2026-12-18T04:48:18Z q107b r2 ux[49,72] rc=0 pairs=223307296
+2026-12-18T04:48:23Z q107b r3 ux[73,97] rc=0 pairs=325294240
+2026-12-18T04:48:28Z q107b r4 ux[98,121] rc=0 pairs=401257824
+2026-12-18T04:48:36Z q107b r5 ux[122,145] rc=0 pairs=488417340
+2026-12-18T04:48:44Z q107b r6 ux[146,169] rc=0 pairs=575576736
+2026-12-18T04:48:54Z q107b r7 ux[170,194] rc=0 pairs=692240210
+2026-12-18T04:48:54Z merge q107b: {"q0":107,"s":194,"coverageOK":true,"pairs":2891238950,"survivors":8281447,"dupKeys":6,"dupConflicts":0,"circles5":36,"configs":0,"minSpan5":195,"verdict":"NO_CONFIG"}
+(node:2467) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T04:48:54Z q131m minSpan5=204 -> bracket s=203
+2026-12-18T04:48:55Z q131b r0 ux[1,25] rc=0 pairs=57942008
+2026-12-18T04:48:58Z q131b r1 ux[26,50] rc=0 pairs=161464506
+2026-12-18T04:49:02Z q131b r2 ux[51,76] rc=0 pairs=277745418
+2026-12-18T04:49:08Z q131b r3 ux[77,101] rc=0 pairs=372661168
+2026-12-18T04:49:14Z q131b r4 ux[102,126] rc=0 pairs=476191146
+2026-12-18T04:49:23Z q131b r5 ux[127,152] rc=0 pairs=605063230
+2026-12-18T04:49:33Z q131b r6 ux[153,177] rc=0 pairs=687389204
+2026-12-18T04:49:44Z q131b r7 ux[178,203] rc=0 pairs=824708414
+2026-12-18T04:49:45Z merge q131b: {"q0":131,"s":203,"coverageOK":true,"pairs":3463165094,"survivors":9148287,"dupKeys":2,"dupConflicts":0,"circles5":17,"configs":0,"minSpan5":204,"verdict":"NO_CONFIG"}
+(node:2568) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T04:49:45Z DRIVER-0445Z done

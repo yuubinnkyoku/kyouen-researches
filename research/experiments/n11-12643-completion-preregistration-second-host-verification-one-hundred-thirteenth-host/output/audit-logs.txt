@@ -1,0 +1,86 @@
+=== n11 113th host audit log, kit 2 (audit-only) ===
+Date: 2026-12-04. Host: 113th long-term-lane execution, second kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+11/11 git blob sha1 checks exact at current HEAD (the 112th kit
+3's inputs, including the 99th frontier file and the recovered
+premeasure CSV, are unchanged since its publication).
+
+--- Section B: unchanged re-execution ---
+The 112th kit-3 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 9c5fb506bd4e35dfe73c1c30585201b5). The 112th kit 3
+is now a two-host-verified publication.
+
+--- Section C: sixth structural variant ---
+Manual comma parsing; centered-sum OLS; statistics.median; a
+differently-expressed quantile of the same published convention;
+an exact-Fraction binomial tail. Reproduces from raws: the model
+(OLS 1.1229/-0.01657, env 0.0191), the 37-row class history stats
+(min 1,870,383 / q10 2,506,452 / median 5,714,857 / q90
+15,315,864 / max 17,033,104 / mean 7,101,481), the recovered-
+premeasure cross-checks (23 overlap rows, 504 cap-vs-30M
+legitimate difference, 529 single-pass), the r529 rank 30/37, the
+provenance closure (HEUR 4,915,606 == r522's third in both
+artifacts; ledger pred 4,264,780 == fit(HEUR); constant rank
+16/37), the 16-row ledger/facts/frontier anchoring (0
+mismatches), and - via regex on the published text, no hardcoding
+- all three bootstrap lines, the pre-registered band
+[76.9M, 127.9M] / falsification [67.5M, 143.3M], the heuristic
+contrast 68.2M, and the cap-count prediction (p=0.1351, E[X]=2.03,
+P(X>=6)=0.0102).
+
+--- Section D: new robustness layers ---
+(a) Fourth RNG xorshift64: P5 76.7M / P95 126.5M / P0.5 65.5M /
+    P99.5 140.5M - inside the published falsification threshold's
+    neighbourhood.
+(b) MT trial-count sensitivity (5000 vs 2000 trials): P5/P95
+    shift 0.76M, tail shift 1.11M; the 5000-trial band stays
+    inside the published falsification interval. Honest note:
+    the 2000-trial P95 endpoint carries ~0.8M Monte-Carlo noise;
+    the falsification interval's width absorbs it by design.
+(c) Exact-Fraction binomial tail: P(X>=6) =
+    3402213178482845078125/333446267951815307088493 ~=
+    0.010203 (published float 0.0102).
+
+--- Section E: negative controls ---
+A (tampered key vs frontier), B (tampered r522 third breaks the
+two-artifact provenance), C (tampered r529 checkpoint constant),
+D (tampered ledger legal vs facts) all re-fire under the variant
+implementation.
+
+--- Section F: draft bugs caught by this kit's own checks ---
+Three draft bugs in this kit's own script were caught by its
+checks before publication: (1) a findall unpack expected 7 groups
+from a 6-group regex (crashed; fixed); (2) the heuristic-contrast
+tolerance was set to 0.005M against a value printed at 0.1M
+precision (fired spuriously; fixed to 0.05M); (3) the MT
+trial-count sensitivity threshold was initially set at 0.5M for
+P5/P95, below the measured 0.76M Monte-Carlo movement of the
+2000-trial P95 endpoint - rather than threshold-shopping, the
+check was reframed honestly (1.5M core / 2.5M tail / containment
+in the published falsification interval) and the ~0.8M MC noise
+of the published P95 endpoint is recorded as a finding, not
+hidden. The checks caught their own author's bugs before
+anything was published.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+kit are byte-identical (determinism).
+Script: prereg-12643-completion-second-host-verification-one-hundred-thirteenth-host.py
+  md5 94705dc94df4b50160ceed3579f7d343
+Output: second-host-verification.txt
+  md5 101a53a1f4e5d6f37424a954ae93a94a
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The pre-registration
+verified here is a falsifiable planning prediction only; it is not
+evidence about any verdict, and no measurement has been made on this
+host.

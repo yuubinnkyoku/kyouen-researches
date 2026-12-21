@@ -1,0 +1,20 @@
+# orbit_structure.js NMAX=3000 (K2085 amend 3): <eps^2>-class decomposition of s^2-2u^2=-(n^2+8)
+# checks: formulaMismatch=0 (class count = A(n) = 2*prod_{q^f||n^2+8, q=1(8)}(f+1)), twoInBox=0 (window theorem), bLeqA_fail=0, swin=2*box+2 (n=1 edge), B/A histogram
+n=1 N=9 sols=2 classes=2 A=2 B=0 boxCls=0 swinCls=2
+n=3 N=17 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=8 N=72 sols=3 classes=2 A=2 B=0 boxCls=0 swinCls=0
+n=9 N=89 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=15 N=233 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=19 N=369 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=21 N=449 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=24 N=584 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=33 N=1097 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=35 N=1233 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=37 N=1377 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=1200 N=1440008 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=1800 N=3240008 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=2400 N=5760008 sols=22 classes=16 A=16 B=4 boxCls=4 swinCls=8
+n=2600 N=6760008 sols=4 classes=4 A=4 B=1 boxCls=1 swinCls=2
+n=3000 N=9000008 sols=6 classes=4 A=4 B=1 boxCls=1 swinCls=2
+# stats: {"n":0,"withSol":520,"boxTotal":736,"classTotal":2954,"boxHitClasses":736,"swinHitClasses":1474,"formulaMismatch":0,"twoInBox":0,"bLeqA_fail":0}
+# B/A histogram: {"0.000":3,"0.250":515,"0.167":2}

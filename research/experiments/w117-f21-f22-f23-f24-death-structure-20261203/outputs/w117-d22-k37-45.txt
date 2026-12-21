@@ -1,0 +1,40 @@
+# w117 Theorem D22 (generalized engine): dead_22 <=> flag_22 ∨ killer_22 ∨ collision_22
+# blocks {3,23} conflicts {5} slack {11} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw23(A23 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw11s(pin-aware j=1 ∧ v_11(m)=2 ∧ σ=ε_11)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,11}
+
+k=37 npgl M=46620 patterns=72 dead22=48 (flag=0 killerA=48 killerB=0 collision=0) sources=b3:24,s2:24 collapse-check=48
+k=37 gsplit M=93240 patterns=108 dead22=84 (flag=0 killerA=84 killerB=0 collision=0) sources=b3:24,s2:60 collapse-check=84
+k=38 npgl M=25308 patterns=36 dead22=28 (flag=12 killerA=16 killerB=0 collision=0) sources=b3:8,s2:8 collapse-check=28
+k=38 gsplit M=50616 patterns=54 dead22=46 (flag=30 killerA=16 killerB=0 collision=0) sources=b3:8,s2:8 collapse-check=46
+k=39 npgl M=54834 patterns=24 dead22=12 (flag=12 killerA=0 killerB=0 collision=0) sources=- collapse-check=12
+k=39 gsplit M=109668 patterns=48 dead22=36 (flag=24 killerA=12 killerB=0 collision=0) sources=s2:12 collapse-check=36
+k=40 npgl M=29640 patterns=96 dead22=88 (flag=48 killerA=36 killerB=0 collision=32) sources=b3:24,s2:12 collapse-check=88
+k=40 gsplit M=59280 patterns=144 dead22=128 (flag=72 killerA=48 killerB=0 collision=48) sources=b3:36,s2:12 collapse-check=128
+k=41 npgl M=63960 patterns=72 dead22=60 (flag=0 killerA=60 killerB=0 collision=0) sources=b3:36,s2:24 collapse-check=60
+k=41 gsplit M=127920 patterns=96 dead22=72 (flag=0 killerA=72 killerB=0 collision=0) sources=b3:36,s2:36 collapse-check=72
+k=42 npgl M=34440 patterns=72 dead22=64 (flag=48 killerA=16 killerB=0 collision=0) sources=s2:16 collapse-check=64
+k=42 gsplit M=68880 patterns=96 dead22=80 (flag=72 killerA=8 killerB=0 collision=0) sources=s2:8 collapse-check=80
+k=43 npgl M=74046 patterns=24 dead22=16 (flag=8 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=16
+k=43 gsplit M=148092 patterns=48 dead22=40 (flag=16 killerA=24 killerB=0 collision=0) sources=b3:8,s2:16 collapse-check=40
+k=44 npgl M=39732 patterns=48 dead22=40 (flag=32 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=40
+k=44 gsplit M=79464 patterns=96 dead22=88 (flag=64 killerA=24 killerB=0 collision=0) sources=b3:16,s2:8 collapse-check=88
+k=45 npgl M=85140 patterns=96 dead22=80 (flag=48 killerA=24 killerB=0 collision=32) sources=s2:24 collapse-check=80
+k=45 gsplit M=170280 patterns=144 dead22=128 (flag=72 killerA=48 killerB=0 collision=48) sources=s2:48 collapse-check=128
+
+# realized patterns: 1374 ; dead_22: 1138 (flag 558) ; alive_22: 236
+# D22 predicate (flag ∨ killer ∨ collision) vs truth: 1374 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 1374 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 1374 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j11(0/1/deep): 0/0/0
+# refined ⟹ dead (W22): 1102 OK, 0 VIOLATIONS
+# blocking rules B22 vs brute force: 24939 OK, 0 VIOLATIONS
+# construction: alive 236 OK / 0 FAIL ; non-flag dead: local-fail 80, verification-fail 500 (collision deaths 160, non-flag collision 80, non-flag killer-only 500)
+# killers: A-type 552, B-type 0 ; structure OK 552 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:316 b3:236 b23:0 s11:0
+# B-type killers by k: NONE
+# collisions: 5:160 (total 160; non-flag 5:80 = 80)
+# witnesses: 1138 OK, 0 VIOLATIONS (allowed {2,3,5,11,23})
+# monotonicity: 2=>22:OK 11=>22:OK
+# dead4 regression (k<=50 rows so far): 1250
+# transfer (2,11,22): AAA:236 DAD:1138
+# witness distribution: [2]:252 F:[2,3]:160 [2,3]:124 [3]:124 F:[2]:80 F:[3]:80 F:[2,3,5]:44 [2,5]:32 [5]:28 F:[2,5]:20 F:[2,7]:16 F:[2,3,7]:16 F:[2,3,11]:16 F:[2,11]:16 F:[3,5]:16 F:[2,19]:12 [3,5]:12 F:[7]:12 F:[3,7]:12 F:[19]:8 [2,3,5]:8 F:[43]:8 F:[3,43]:8 F:[3,11]:8 F:[11]:8 F:[2,3,19]:6 F:[3,19]:4 F:[2,3,43]:4 F:[2,43]:4

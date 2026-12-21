@@ -1,0 +1,237 @@
+{
+ "a": 27,
+ "b": 27,
+ "T": 42,
+ "status": "SAT",
+ "method": "core21 + greedy extras (150 random orders, full incremental verification, deterministic seed)",
+ "witness": [
+  0,
+  1,
+  5,
+  28,
+  29,
+  65,
+  66,
+  69,
+  84,
+  86,
+  108,
+  138,
+  139,
+  143,
+  162,
+  171,
+  175,
+  193,
+  195,
+  199,
+  219,
+  508,
+  676,
+  566,
+  292,
+  512,
+  237,
+  574,
+  525,
+  128,
+  721,
+  232,
+  530,
+  350,
+  376,
+  477,
+  510,
+  613,
+  718,
+  623,
+  655,
+  387
+ ],
+ "witnessXY": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   11
+  ],
+  [
+   2,
+   12
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   5,
+   3
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   7,
+   4
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   8,
+   3
+  ],
+  [
+   18,
+   22
+  ],
+  [
+   25,
+   1
+  ],
+  [
+   20,
+   26
+  ],
+  [
+   10,
+   22
+  ],
+  [
+   18,
+   26
+  ],
+  [
+   8,
+   21
+  ],
+  [
+   21,
+   7
+  ],
+  [
+   19,
+   12
+  ],
+  [
+   4,
+   20
+  ],
+  [
+   26,
+   19
+  ],
+  [
+   8,
+   16
+  ],
+  [
+   19,
+   17
+  ],
+  [
+   12,
+   26
+  ],
+  [
+   13,
+   25
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   18,
+   24
+  ],
+  [
+   22,
+   19
+  ],
+  [
+   26,
+   16
+  ],
+  [
+   23,
+   2
+  ],
+  [
+   24,
+   7
+  ],
+  [
+   14,
+   9
+  ]
+ ],
+ "compatiblePositions": 192,
+ "ablibFullScan": {
+  "bad": 0,
+  "quads": 111930
+ },
+ "hashVerify": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "verified": true,
+ "ms": 65517,
+ "hashVerifyFixed": {
+  "badLines": 0,
+  "badCircles": 0
+ },
+ "hashVerifyBugNote": "the original hashVerify field used a broken canonical form (radius reduced with the center denominator, merging concentric circles; false positive at (29,29)); superseded by hashVerifyFixed"
+}

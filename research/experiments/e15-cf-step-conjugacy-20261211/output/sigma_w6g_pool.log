@@ -1,0 +1,13 @@
+pool size: 2615
+
+one-directional witnesses sigma(S_k) ∩ pool (intra in parentheses):
+  #7 (86 states): pool hits = 2 (intra 2), non-div 0 — expected 2 OK
+  #8 (86 states): pool hits = 1 (intra 0), non-div 0 — expected 1 OK
+  #9 (86 states): pool hits = 1 (intra 0), non-div 0 — expected 1 OK
+  #10 (75 states): pool hits = 0 (intra 0), non-div 0 — expected 0 OK
+  #32 (75 states): pool hits = 2 (intra 0), non-div 0 — expected 2 OK
+  #33 (75 states): pool hits = 2 (intra 0), non-div 0 — expected 2 OK
+  #34 (90 states): pool hits = 0 (intra 0), non-div 0 — expected 0 OK
+  #35 (90 states): pool hits = 0 (intra 0), non-div 0 — expected 0 OK
+
+SIGMA_W6G_POOL_BAD=0

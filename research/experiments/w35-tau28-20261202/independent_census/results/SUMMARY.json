@@ -1,0 +1,94 @@
+{
+ "board": "156 pts/lines, 6/6, collinear pairs 2340/12090",
+ "task1_m1": {
+  "proven_unsat": [
+   0,
+   4
+  ],
+  "spread": "S1",
+  "per_case_cap_s": 25,
+  "attempted": 39,
+  "sat_witnesses": 0,
+  "extra_S0_refutation": [
+   0
+  ],
+  "status": "PARTIAL 3/156"
+ },
+ "task2_m3": {
+  "cases_total": 520,
+  "attempted": 147,
+  "cases_with_solutions": 43,
+  "model_records": 569,
+  "closed_unsat": 0,
+  "distinct_29_sets": 142,
+  "status": "PARTIAL 147/520"
+ },
+ "task3_types": {
+  "A_double_pencil": 94,
+  "B_sixfold_4pencil": 48,
+  "C_other": 0,
+  "profiles": {
+   "{\"1\": 150, \"4\": 6}": 48,
+   "{\"1\": 145, \"2\": 5, \"3\": 5, \"4\": 1}": 94
+  },
+  "typeB_centers": [
+   [
+    6,
+    5
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    31,
+    5
+   ],
+   [
+    51,
+    5
+   ],
+   [
+    56,
+    5
+   ],
+   [
+    71,
+    5
+   ],
+   [
+    76,
+    5
+   ],
+   [
+    84,
+    5
+   ],
+   [
+    106,
+    5
+   ],
+   [
+    134,
+    5
+   ]
+  ],
+  "conclusion": "double pencil is NOT the only type"
+ },
+ "task4": {
+  "count_found": 142,
+  "status": "LOWER BOUND (partial sweep)"
+ },
+ "W29_closed_form": "double pencil axis [24,39,77,95,108,146], x=77 (5x2), y=146 (5x3)",
+ "W29_reduction_check": {
+  "E": [
+   24,
+   39,
+   95
+  ],
+  "T_size": 26,
+  "required_lines": 115,
+  "unhit_lines": 0,
+  "valid": true
+ }
+}

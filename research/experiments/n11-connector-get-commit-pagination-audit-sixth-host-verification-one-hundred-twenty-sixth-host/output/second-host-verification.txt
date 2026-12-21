@@ -1,0 +1,53 @@
+[0] input integrity: the 126th-host mirror of the 124th
+    kit 4's re-execution closure is git-blob-sha1-exact at
+    the repo root: 28 pins (the kit's five published files
+    plus its 23 embedded pins -- the 121st kit 2's five,
+    the 120th kit 1's five, the 119th kit 1's five plus the
+    115th/116th/117th closeout outputs, and the 118th kit
+    1's five), 28/28 exact
+[1] self-claim recount: the 124th kit 4's five published
+    files recount exactly (script md5 d9dbd913 / 364 lines,
+    output md5 12939827 / 48 lines); its embedded claims
+    recount exactly (23 pins, each also a 126th-host pin
+    with the same sha, the 121st kit 2's published script
+    md5 1465029f / 272 lines and output md5 91c635af / 37 lines,
+    6 live entries with per-entry addsSum ==
+    stats.additions 6/6 over 255 paths, 3 raw-null entries),
+    all read from the pinned script module with no
+    transcription
+[2] unchanged re-execution: the 124th kit 4 script re-runs
+    twice from the repo root, both runs exit 0 and both
+    are byte-identical to its published output (md5 12939827 /
+    48 lines); sixth host for the pagination-audit
+    content (each run cascades 121st k2 x2 -> 120th k1 x2
+    -> 119th k1 x2 -> 118th k1 x2, sixteen leaf runs, ~2 s
+    per run on this profile)
+[3] sixth live re-collection: the six audited commits
+    (multi-page 70f5d345 [30,30,30,30,30,30,2], 0bb735da
+    [30,6], d297d74d [30,3] and single-page controls
+    4a3ae64b / e76848be / c158558e) re-collected
+    pagination-aware at the 126th-host verification HEAD
+    match the 124th kit 4's embedded RECOL5 exactly (6/6:
+    page sizes, stats.additions, complete file lists); the
+    raw-null set is identical (3 binary .npy entries of
+    0bb735da)
+[4] negative controls A-D all fire; no-op guards in place
+
+FAILURES: 0
+
+Audit stands: the 124th kit 4's published bytes are
+blob-exact at the current HEAD, its script re-executes
+byte-identically on a second host (the 126th; the
+pagination-audit content is now sixth-host verified
+after the 118th, 119th, 120th, 121st and 124th), its
+self-claims recount exactly (23 pins, 6 live entries,
+3 raw nulls, 6/255 audited set), and a fresh pagination-
+aware live re-collection matches its embedded data 6/6
+with an identical raw-null set.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

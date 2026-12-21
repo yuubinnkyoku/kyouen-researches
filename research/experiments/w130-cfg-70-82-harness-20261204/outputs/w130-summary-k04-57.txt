@@ -1,0 +1,400 @@
+# w130 f=70..82 CFG harness summaries (k=4..57, universe rows: 6917)
+# engine: w130.js = published w128.js + CFG entries f=70..82 only; logic unchanged
+# NOTE: per-instance "# NAIVE-FP" example lines are omitted here (counts are in the naive-form line); raw logs retained locally
+
+### mode d70 (k=4..57)
+# w128 Theorem D70 (generalized engine): dead_70 <=> flag_70 ∨ killer_70 ∨ collision_70
+# blocks {3,11,71} conflicts {5,29} slack {5, 7} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw11(A11 off) ∨ tw71(A71 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw29c(A29∧nsA29 off ∧ 29|k) ∨ tw5s(pin-aware j>=1 ∧ j<v_5(m)<=v_5(f)+1 ∧ σ=ε_5) ∨ tw7s(pin-aware j>=1 ∧ j<v_7(m)<=v_7(f)+1 ∧ σ=ε_7)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,5,7,10,14,35}
+# realized patterns: 6917 ; dead_70: 5942 (flag 2986) ; alive_70: 975
+# D70 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6814 OK, 103 FALSE-POSITIVE, 0 MISS ; FP j-classes: j5(0/1/deep): 45/0/32 j7(0/1/deep): 32/0/10
+# refined ⟹ dead (W70): 5794 OK, 0 VIOLATIONS
+# blocking rules B70 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 975 OK / 0 FAIL ; non-flag dead: local-fail 366, verification-fail 2590 (collision deaths 557, non-flag collision 366, non-flag killer-only 2590)
+# killers: A-type 2840, B-type 16 ; structure OK 2856 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1306 b3:1177 b11:243 b71:0 s5:72 s7:42
+# B-type killers by k: k=25:6 k=50:10
+# collisions: 5:517 29:40 (total 557; non-flag 5:326 29:40 = 366)
+# witnesses: 5942 OK, 0 VIOLATIONS (allowed {2,3,5,7,11,29,71})
+# monotonicity: 2=>10:OK 2=>14:OK 2=>70:OK 5=>10:OK 5=>35:OK 5=>70:OK 7=>14:OK 7=>35:OK 7=>70:OK 10=>70:OK 14=>70:OK 35=>70:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,5,7,10,14,35,70): AAAAAAA:975 AAAADAD:12 AAADAAD:153 AADADDD:32 ADADADD:139 ADDDDDD:16 DAADDAD:5025 DADDDDD:130 DDADDDD:397 DDDDDDD:38
+# witness distribution: [2]:789 F:[2,3]:624 [3]:501 F:[2]:452 [2,3]:399 F:[3]:320 [11]:215 F:[2,3,11]:171 [2,11]:168 [5]:165 F:[2,11]:155 [2,5]:124 F:[2,7]:124 F:[3,11]:106 [3,5]:102 [3,11]:99 F:[2,3,5]:94 F:[7]:86 F:[2,3,7]:86 [2,3,5]:79 F:[3,7]:78 F:[2,5]:65 [2,3,11]:64 F:[11]:62 F:[3,5]:48 F:[2,7,11]:46 F:[2,19]:32 [7]:32 F:[19]:28 [5,11]:28
+
+### mode d71 (k=4..57)
+# w128 Theorem D71 (generalized engine): dead_71 <=> killer_71 ∨ collision_71
+# blocks {} conflicts {3} slack {71} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw71s(pin-aware j>=1 ∧ j<v_71(m)<=v_71(f)+1 ∧ σ=ε_71)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {}
+# realized patterns: 6917 ; dead_71: 0 (flag 0) ; alive_71: 6917
+# D71 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j71(0/1/deep): 0/0/0
+# refined ⟹ dead (W71): 0 OK, 0 VIOLATIONS
+# blocking rules B71 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 6917 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 0 (collision deaths 0, non-flag collision 0, non-flag killer-only 0)
+# killers: A-type 0, B-type 0 ; structure OK 0 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s71:0
+# B-type killers by k: NONE
+# collisions: 3:0 (total 0; non-flag  = 0)
+# witnesses: 0 OK, 0 VIOLATIONS (allowed {2,3,71})
+# monotonicity: 
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (71): A:6917
+# witness distribution: 
+
+### mode d72 (k=4..57)
+# w128 Theorem D72 (generalized engine): dead_72 <=> flag_72 ∨ killer_72 ∨ collision_72
+# blocks {3,5,7,13,19,37,73} conflicts {17} slack {} (depth 2) 2-slack depth 5 flag mod 2^4
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3/A9/A27 off, blockDepth=3) ∨ tw5(A5 off) ∨ tw7(A7 off) ∨ tw13(A13 off) ∨ tw19(A19 off) ∨ tw37(A37 off) ∨ tw73(A73 off) ∨ tw17c(A17∧nsA17 off ∧ 17|k)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,3,4,6,8,9,12,18,24,36}
+# realized patterns: 6917 ; dead_72: 6641 (flag 3688) ; alive_72: 276
+# D72 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS
+# refined ⟹ dead (W72): 6595 OK, 0 VIOLATIONS
+# blocking rules B72 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 276 OK / 0 FAIL ; non-flag dead: local-fail 103, verification-fail 2850 (collision deaths 134, non-flag collision 103, non-flag killer-only 2850)
+# killers: A-type 2937, B-type 0 ; structure OK 2937 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1140 b3:1067 b5:442 b7:196 b13:64 b19:22 b37:6 b73:0
+# B-type killers by k: NONE
+# collisions: 17:134 (total 134; non-flag 17:103 = 103)
+# witnesses: 6641 OK, 0 VIOLATIONS (allowed {2,3,5,7,13,17,19,37,73})
+# monotonicity: 2=>4:OK 2=>6:OK 2=>8:OK 2=>12:OK 2=>18:OK 2=>24:OK 2=>36:OK 2=>72:OK 3=>6:OK 3=>9:OK 3=>12:OK 3=>18:OK 3=>24:OK 3=>36:OK 3=>72:OK 4=>8:OK 4=>12:OK 4=>24:OK 4=>36:OK 4=>72:OK 6=>12:OK 6=>18:OK 6=>24:OK 6=>36:OK 6=>72:OK 8=>24:OK 8=>72:OK 9=>18:OK 9=>36:OK 9=>72:OK 12=>24:OK 12=>36:OK 12=>72:OK 18=>36:OK 18=>72:OK 24=>72:OK 36=>72:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,3,4,6,8,9,12,18,24,36,72): AAAAAAAAAAA:276 AAAAAAAAADD:4 AAAAAAADADD:12 AAAAAADADDD:28 AAAAAADDDDD:2 AAAAADADADD:38 AAAAADDDDDD:10 AAAADAAADAD:60 AAAADADADDD:2 AAADAADDDDD:94 AAADADDDDDD:8 AAADDADDDDD:7 AADADADADDD:348 AADADADDDDD:18 AADADDDDDDD:30 AADDDADDDDD:72 AADDDDDDDDD:10 ADADADDDDDD:164 ADADDDDDDDD:4 ADDDDDDDDDD:140 DADDDADDDDD:4319 DADDDDDDDDD:312 DDDDDDDDDDD:959
+# witness distribution: F:[2,3]:408 [2]:391 [2,3]:354 F:[2,3,5]:317 [3]:284 F:[2,3,7]:243 F:[2,3,5,7]:189 [2,3,5]:178 F:[2,5]:171 [2,5]:169 F:[2]:166 [3,5]:160 F:[3,5]:150 [5]:138 F:[3]:128 F:[2,7]:121 [2,7]:110 [2,3,7]:109 [7]:94 F:[2,5,7]:93 [3,7]:92 F:[2,3,13]:92 F:[3,5,7]:82 F:[3,7]:80 [2,3,13]:60 [2,5,7]:59 F:[2,13]:58 F:[5]:54 [3,13]:54 [2,13]:54
+
+### mode d73 (k=4..57)
+# w128 Theorem D73 (generalized engine): dead_73 <=> killer_73 ∨ collision_73
+# blocks {} conflicts {3} slack {73} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw73s(pin-aware j>=1 ∧ j<v_73(m)<=v_73(f)+1 ∧ σ=ε_73)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {}
+# realized patterns: 6917 ; dead_73: 0 (flag 0) ; alive_73: 6917
+# D73 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j73(0/1/deep): 0/0/0
+# refined ⟹ dead (W73): 0 OK, 0 VIOLATIONS
+# blocking rules B73 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 6917 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 0 (collision deaths 0, non-flag collision 0, non-flag killer-only 0)
+# killers: A-type 0, B-type 0 ; structure OK 0 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s73:0
+# B-type killers by k: NONE
+# collisions: 3:0 (total 0; non-flag  = 0)
+# witnesses: 0 OK, 0 VIOLATIONS (allowed {2,3,73})
+# monotonicity: 
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (73): A:6917
+# witness distribution: 
+
+### mode d74 (k=4..57)
+# w128 Theorem D74 (generalized engine): dead_74 <=> flag_74 ∨ killer_74 ∨ collision_74
+# blocks {3} conflicts {5} slack {37} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw37s(pin-aware j>=1 ∧ j<v_37(m)<=v_37(f)+1 ∧ σ=ε_37)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,37}
+# realized patterns: 6917 ; dead_74: 5590 (flag 2986) ; alive_74: 1327
+# D74 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j37(0/1/deep): 0/0/0
+# refined ⟹ dead (W74): 5320 OK, 0 VIOLATIONS
+# blocking rules B74 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 1327 OK / 0 FAIL ; non-flag dead: local-fail 326, verification-fail 2278 (collision deaths 517, non-flag collision 326, non-flag killer-only 2278)
+# killers: A-type 2483, B-type 0 ; structure OK 2483 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1306 b3:1177 s37:0
+# B-type killers by k: NONE
+# collisions: 5:517 (total 517; non-flag 5:326 = 326)
+# witnesses: 5590 OK, 0 VIOLATIONS (allowed {2,3,5,37})
+# monotonicity: 2=>74:OK 37=>74:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,37,74): AAA:1327 DAD:5590
+# witness distribution: [2]:1059 F:[2,3]:803 [3]:687 F:[2]:584 [2,3]:532 F:[3]:426 F:[2,7]:168 [5]:121 F:[7]:112 F:[2,3,7]:96 [2,5]:94 F:[3,7]:80 F:[2,3,5]:70 [3,5]:66 F:[11]:62 F:[2,11]:52 F:[2,19]:48 [2,3,5]:45 F:[3,11]:42 F:[2,3,11]:42 F:[2,5]:41 F:[19]:40 F:[2,3,19]:40 F:[3,5]:32 F:[3,19]:32 F:[2,23]:28 F:[23]:24 F:[3,23]:16 F:[2,3,23]:16 F:[47]:16
+
+### mode d75 (k=4..57)
+# w128 Theorem D75 (generalized engine): dead_75 <=> killer_75 ∨ collision_75
+# blocks {} conflicts {3,7,11,31} slack {3, 5} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw7c(A7∧nsA7 off ∧ 7|k) ∨ tw11c(A11∧nsA11 off ∧ 11|k) ∨ tw31c(A31∧nsA31 off ∧ 31|k) ∨ tw3s(pin-aware j>=1 ∧ j<v_3(m)<=v_3(f)+1 ∧ σ=ε_3) ∨ tw5s(pin-aware j>=1 ∧ j<v_5(m)<=v_5(f)+1 ∧ σ=ε_5)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {3,5,15,25}
+# realized patterns: 6917 ; dead_75: 1845 (flag 0) ; alive_75: 5072
+# D75 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 5284 OK, 1633 FALSE-POSITIVE, 0 MISS ; FP j-classes: j3(0/1/deep): 443/0/734 j5(0/1/deep): 274/0/206
+# refined ⟹ dead (W75): 1845 OK, 0 VIOLATIONS
+# blocking rules B75 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 5072 OK / 0 FAIL ; non-flag dead: local-fail 690, verification-fail 1155 (collision deaths 690, non-flag collision 690, non-flag killer-only 1155)
+# killers: A-type 977, B-type 254 ; structure OK 1231 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s3:697 s5:280
+# B-type killers by k: k=9:14 k=18:18 k=25:28 k=27:12 k=36:48 k=45:60 k=50:54 k=54:20
+# collisions: 3:0 7:444 11:222 31:24 (total 690; non-flag 7:444 11:222 31:24 = 690)
+# witnesses: 1845 OK, 0 VIOLATIONS (allowed {2,3,5,7,11,31})
+# monotonicity: 3=>15:OK 3=>75:OK 5=>15:OK 5=>25:OK 5=>75:OK 15=>75:OK 25=>75:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (3,5,15,25,75): AAAAA:5072 AADAD:24 ADDDD:554 DADAD:1231 DDDDD:36
+# witness distribution: [3]:787 [7]:392 [5]:356 [11]:198 [3,7]:52 [3,11]:24 [31]:24 [3,5]:12
+
+### mode d76 (k=4..57)
+# w128 Theorem D76 (generalized engine): dead_76 <=> flag_76 ∨ killer_76 ∨ collision_76
+# blocks {3,5} conflicts {} slack {19} (depth 2) 2-slack depth 4 flag mod 2^3
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5(A5 off) ∨ tw19s(pin-aware j>=1 ∧ j<v_19(m)<=v_19(f)+1 ∧ σ=ε_19)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,4,19,38}
+# realized patterns: 6917 ; dead_76: 6208 (flag 3632) ; alive_76: 709
+# D76 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j19(0/1/deep): 0/0/0
+# refined ⟹ dead (W76): 6000 OK, 0 VIOLATIONS
+# blocking rules B76 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 709 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 2576 (collision deaths 0, non-flag collision 0, non-flag killer-only 2576)
+# killers: A-type 2576, B-type 0 ; structure OK 2576 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1165 b3:961 b5:450 s19:0
+# B-type killers by k: NONE
+# collisions:  (total 0; non-flag  = 0)
+# witnesses: 6208 OK, 0 VIOLATIONS (allowed {2,3,5,19})
+# monotonicity: 2=>4:OK 2=>38:OK 2=>76:OK 4=>76:OK 19=>38:OK 19=>76:OK 38=>76:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,4,19,38,76): AAAAA:709 ADAAD:618 DDADD:5590
+# witness distribution: [2]:770 F:[2,3]:557 F:[2,3,5]:430 [2,3]:392 [2,5]:381 F:[2,5]:371 F:[2]:366 [3]:349 [5]:340 F:[3]:246 F:[3,5]:214 [2,3,5]:186 [3,5]:158 F:[2,7]:123 F:[5]:120 F:[2,3,7]:75 F:[2,5,7]:73 F:[7]:58 F:[3,7]:42 F:[2,11]:42 F:[2,3,5,7]:41 F:[5,7]:38 F:[11]:38 F:[2,3,11]:37 F:[2,13]:36 F:[2,3,13]:36 F:[2,19]:36 F:[5,11]:32 F:[3,5,7]:30 F:[3,11]:28
+
+### mode d77 (k=4..57)
+# w128 Theorem D77 (generalized engine): dead_77 <=> killer_77 ∨ collision_77
+# blocks {} conflicts {3,23} slack {7, 11} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw23c(A23∧nsA23 off ∧ 23|k) ∨ tw7s(pin-aware j>=1 ∧ j<v_7(m)<=v_7(f)+1 ∧ σ=ε_7) ∨ tw11s(pin-aware j>=1 ∧ j<v_11(m)<=v_11(f)+1 ∧ σ=ε_11)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {7,11}
+# realized patterns: 6917 ; dead_77: 300 (flag 0) ; alive_77: 6617
+# D77 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6665 OK, 252 FALSE-POSITIVE, 0 MISS ; FP j-classes: j7(0/1/deep): 180/0/72 j11(0/1/deep): 0/0/0
+# refined ⟹ dead (W77): 300 OK, 0 VIOLATIONS
+# blocking rules B77 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 6617 OK / 0 FAIL ; non-flag dead: local-fail 84, verification-fail 216 (collision deaths 84, non-flag collision 84, non-flag killer-only 216)
+# killers: A-type 180, B-type 36 ; structure OK 216 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s7:180 s11:0
+# B-type killers by k: k=49:36
+# collisions: 3:0 23:84 (total 84; non-flag 23:84 = 84)
+# witnesses: 300 OK, 0 VIOLATIONS (allowed {2,3,7,11,23})
+# monotonicity: 7=>77:OK 11=>77:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (7,11,77): AAA:6617 ADD:84 DAD:216
+# witness distribution: [7]:216 [23]:84
+
+### mode d78 (k=4..57)
+# w128 Theorem D78 (generalized engine): dead_78 <=> flag_78 ∨ killer_78 ∨ collision_78
+# blocks {3,7,79} conflicts {5,13,53} slack {13} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3/A9 off, blockDepth=2) ∨ tw7(A7 off) ∨ tw79(A79 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw13c(A13∧nsA13 off ∧ 13|k) ∨ tw53c(A53∧nsA53 off ∧ 53|k) ∨ tw13s(pin-aware j>=1 ∧ j<v_13(m)<=v_13(f)+1 ∧ σ=ε_13)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,3,6,13,26,39}
+# realized patterns: 6917 ; dead_78: 6097 (flag 2986) ; alive_78: 820
+# D78 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j13(0/1/deep): 0/0/0
+# refined ⟹ dead (W78): 6003 OK, 0 VIOLATIONS
+# blocking rules B78 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 820 OK / 0 FAIL ; non-flag dead: local-fail 470, verification-fail 2641 (collision deaths 715, non-flag collision 470, non-flag killer-only 2641)
+# killers: A-type 2993, B-type 0 ; structure OK 2993 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1270 b3:1377 b7:346 b79:0 s13:0
+# B-type killers by k: NONE
+# collisions: 5:517 13:158 53:40 (total 715; non-flag 5:326 13:104 53:40 = 470)
+# witnesses: 6097 OK, 0 VIOLATIONS (allowed {2,3,5,7,13,53,79})
+# monotonicity: 2=>6:OK 2=>26:OK 2=>78:OK 3=>6:OK 3=>39:OK 3=>78:OK 6=>78:OK 13=>26:OK 13=>39:OK 13=>78:OK 26=>78:OK 39=>78:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,3,6,13,26,39,78): AAAAAAA:820 AAAADAD:8 AADAAAD:191 ADDAADD:308 DADADAD:4631 DDDADDD:959
+# witness distribution: [3]:698 F:[2,3]:656 [2]:629 [2,3]:549 F:[2,3,7]:362 F:[2]:342 F:[3]:318 F:[2,7]:245 [7]:244 [2,7]:201 F:[3,7]:196 [3,7]:178 [2,3,7]:142 F:[7]:96 [5]:77 [3,5]:76 F:[2,3,5]:68 [2,5]:60 [2,3,5]:59 F:[3,11]:46 F:[11]:42 F:[2,3,11]:34 [13]:33 F:[2,11]:32 F:[2,3,19]:32 F:[2,5]:31 F:[3,19]:28 F:[2,3,23]:26 [3,13]:25 [2,13]:25
+
+### mode d79 (k=4..57)
+# w128 Theorem D79 (generalized engine): dead_79 <=> killer_79 ∨ collision_79
+# blocks {} conflicts {3} slack {79} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw79s(pin-aware j>=1 ∧ j<v_79(m)<=v_79(f)+1 ∧ σ=ε_79)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {}
+# realized patterns: 6917 ; dead_79: 0 (flag 0) ; alive_79: 6917
+# D79 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j79(0/1/deep): 0/0/0
+# refined ⟹ dead (W79): 0 OK, 0 VIOLATIONS
+# blocking rules B79 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 6917 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 0 (collision deaths 0, non-flag collision 0, non-flag killer-only 0)
+# killers: A-type 0, B-type 0 ; structure OK 0 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s79:0
+# B-type killers by k: NONE
+# collisions: 3:0 (total 0; non-flag  = 0)
+# witnesses: 0 OK, 0 VIOLATIONS (allowed {2,3,79})
+# monotonicity: 
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (79): A:6917
+# witness distribution: 
+
+### mode d80 (k=4..57)
+# w128 Theorem D80 (generalized engine): dead_80 <=> flag_80 ∨ killer_80 ∨ collision_80
+# blocks {3,5,11,17,41} conflicts {} slack {} (depth 2) 2-slack depth 6 flag mod 2^5
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5(A5/A25 off, blockDepth=2) ∨ tw11(A11 off) ∨ tw17(A17 off) ∨ tw41(A41 off)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,4,5,8,10,16,20,40}
+# realized patterns: 6917 ; dead_80: 6497 (flag 3791) ; alive_80: 420
+# D80 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS
+# refined ⟹ dead (W80): 6379 OK, 0 VIOLATIONS
+# blocking rules B80 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 420 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 2706 (collision deaths 0, non-flag collision 0, non-flag killer-only 2706)
+# killers: A-type 2706, B-type 0 ; structure OK 2706 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1151 b3:901 b5:466 b11:114 b17:58 b41:16
+# B-type killers by k: NONE
+# collisions:  (total 0; non-flag  = 0)
+# witnesses: 6497 OK, 0 VIOLATIONS (allowed {2,3,5,11,17,41})
+# monotonicity: 2=>4:OK 2=>8:OK 2=>10:OK 2=>16:OK 2=>20:OK 2=>40:OK 2=>80:OK 4=>8:OK 4=>16:OK 4=>20:OK 4=>40:OK 4=>80:OK 5=>10:OK 5=>20:OK 5=>40:OK 5=>80:OK 8=>16:OK 8=>40:OK 8=>80:OK 10=>20:OK 10=>40:OK 10=>80:OK 16=>80:OK 20=>40:OK 20=>80:OK 40=>80:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,4,5,8,10,16,20,40,80): AAAAAAAAA:420 AAAAAAADD:12 AAAAAADDD:4 AAAAADAAD:52 AAAADADDD:60 AAAADDDDD:8 AAADADADD:51 AAADDDDDD:9 AADADADDD:68 AADADDDDD:12 AADDDDDDD:13 ADADADDDD:480 ADADDDDDD:76 ADDDDDDDD:62 DDADDDDDD:5155 DDDDDDDDD:435
+# witness distribution: [2]:535 F:[2,3]:392 F:[2,3,5]:348 [2,5]:311 F:[2,5]:305 [2,3]:262 F:[2]:261 [5]:252 [3]:190 [2,3,5]:179 F:[3,5]:160 F:[3]:142 F:[2,3,11]:140 [2,11]:119 [3,5]:116 F:[2,11]:110 F:[2,7]:95 [11]:92 F:[5]:82 F:[2,5,11]:79 F:[2,3,5,11]:77 [2,5,11]:73 F:[2,3,7]:63 [5,11]:62 F:[2,3,17]:59 F:[5,11]:56 [2,17]:54 F:[2,3,5,17]:49 F:[3,11]:48 F:[3,5,11]:48
+
+### mode d81 (k=4..57)
+# w128 Theorem D81 (generalized engine): dead_81 <=> killer_81 ∨ collision_81
+# blocks {} conflicts {3,7,19} slack {3} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw7c(A7∧nsA7 off ∧ 7|k) ∨ tw19c(A19∧nsA19 off ∧ 19|k) ∨ tw3s(pin-aware j>=1 ∧ j<v_3(m)<=v_3(f)+1 ∧ σ=ε_3)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {3,9,27}
+# realized patterns: 6917 ; dead_81: 1675 (flag 0) ; alive_81: 5242
+# D81 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 5956 OK, 961 FALSE-POSITIVE, 0 MISS ; FP j-classes: j3(0/1/deep): 451/0/510
+# refined ⟹ dead (W81): 1675 OK, 0 VIOLATIONS
+# blocking rules B81 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 5242 OK / 0 FAIL ; non-flag dead: local-fail 604, verification-fail 1071 (collision deaths 604, non-flag collision 604, non-flag killer-only 1071)
+# killers: A-type 975, B-type 216 ; structure OK 1191 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s3:975
+# B-type killers by k: k=9:14 k=18:18 k=27:36 k=36:48 k=45:60 k=54:40
+# collisions: 3:0 7:444 19:160 (total 604; non-flag 7:444 19:160 = 604)
+# witnesses: 1675 OK, 0 VIOLATIONS (allowed {2,3,7,19})
+# monotonicity: 3=>9:OK 3=>27:OK 3=>81:OK 9=>27:OK 9=>81:OK 27=>81:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (3,9,27,81): AAAA:5242 ADDD:408 DDDD:1267
+# witness distribution: [3]:1071 [7]:340 [19]:144 [3,7]:104 [3,19]:16
+
+### mode d82 (k=4..57)
+# w128 Theorem D82 (generalized engine): dead_82 <=> flag_82 ∨ killer_82 ∨ collision_82
+# blocks {3,83} conflicts {5} slack {41} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw83(A83 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw41s(pin-aware j>=1 ∧ j<v_41(m)<=v_41(f)+1 ∧ σ=ε_41)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,41}
+# realized patterns: 6917 ; dead_82: 5590 (flag 2986) ; alive_82: 1327
+# D82 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j41(0/1/deep): 0/0/0
+# refined ⟹ dead (W82): 5320 OK, 0 VIOLATIONS
+# blocking rules B82 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 1327 OK / 0 FAIL ; non-flag dead: local-fail 326, verification-fail 2278 (collision deaths 517, non-flag collision 326, non-flag killer-only 2278)
+# killers: A-type 2483, B-type 0 ; structure OK 2483 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1306 b3:1177 b83:0 s41:0
+# B-type killers by k: NONE
+# collisions: 5:517 (total 517; non-flag 5:326 = 326)
+# witnesses: 5590 OK, 0 VIOLATIONS (allowed {2,3,5,41})
+# monotonicity: 2=>82:OK 41=>82:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,41,82): AAA:1327 DAD:5590
+# witness distribution: [2]:1059 F:[2,3]:803 [3]:687 F:[2]:584 [2,3]:532 F:[3]:426 F:[2,7]:168 [5]:121 F:[7]:112 F:[2,3,7]:96 [2,5]:94 F:[3,7]:80 F:[2,3,5]:70 [3,5]:66 F:[11]:62 F:[2,11]:52 F:[2,19]:48 [2,3,5]:45 F:[3,11]:42 F:[2,3,11]:42 F:[2,5]:41 F:[19]:40 F:[2,3,19]:40 F:[3,5]:32 F:[3,19]:32 F:[2,23]:28 F:[23]:24 F:[3,23]:16 F:[2,3,23]:16 F:[47]:16
+
+### reference mode d27 (k=4..57; same harness run for witness-level family comparison)
+# w128 Theorem D27 (generalized engine): dead_27 <=> killer_27 ∨ collision_27
+# blocks {} conflicts {3,7,19} slack {3} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw7c(A7∧nsA7 off ∧ 7|k) ∨ tw19c(A19∧nsA19 off ∧ 19|k) ∨ tw3s(pin-aware j>=1 ∧ j<v_3(m)<=v_3(f)+1 ∧ σ=ε_3)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {3,9}
+# realized patterns: 6917 ; dead_27: 1675 (flag 0) ; alive_27: 5242
+# D27 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 5956 OK, 961 FALSE-POSITIVE, 0 MISS ; FP j-classes: j3(0/1/deep): 451/0/510
+# refined ⟹ dead (W27): 1675 OK, 0 VIOLATIONS
+# blocking rules B27 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 5242 OK / 0 FAIL ; non-flag dead: local-fail 604, verification-fail 1071 (collision deaths 604, non-flag collision 604, non-flag killer-only 1071)
+# killers: A-type 975, B-type 216 ; structure OK 1191 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s3:975
+# B-type killers by k: k=9:14 k=18:18 k=27:36 k=36:48 k=45:60 k=54:40
+# collisions: 3:0 7:444 19:160 (total 604; non-flag 7:444 19:160 = 604)
+# witnesses: 1675 OK, 0 VIOLATIONS (allowed {2,3,7,19})
+# monotonicity: 3=>9:OK 3=>27:OK 9=>27:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (3,9,27): AAA:5242 ADD:408 DDD:1267
+# witness distribution: [3]:1071 [7]:340 [19]:144 [3,7]:104 [3,19]:16
+
+### reference mode d34 (k=4..57; same harness run for witness-level family comparison)
+# w128 Theorem D34 (generalized engine): dead_34 <=> flag_34 ∨ killer_34 ∨ collision_34
+# blocks {3} conflicts {5} slack {17} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw17s(pin-aware j>=1 ∧ j<v_17(m)<=v_17(f)+1 ∧ σ=ε_17)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,17}
+# realized patterns: 6917 ; dead_34: 5590 (flag 2986) ; alive_34: 1327
+# D34 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j17(0/1/deep): 0/0/0
+# refined ⟹ dead (W34): 5320 OK, 0 VIOLATIONS
+# blocking rules B34 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 1327 OK / 0 FAIL ; non-flag dead: local-fail 326, verification-fail 2278 (collision deaths 517, non-flag collision 326, non-flag killer-only 2278)
+# killers: A-type 2483, B-type 0 ; structure OK 2483 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1306 b3:1177 s17:0
+# B-type killers by k: NONE
+# collisions: 5:517 (total 517; non-flag 5:326 = 326)
+# witnesses: 5590 OK, 0 VIOLATIONS (allowed {2,3,5,17})
+# monotonicity: 2=>34:OK 17=>34:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,17,34): AAA:1327 DAD:5590
+# witness distribution: [2]:1059 F:[2,3]:803 [3]:687 F:[2]:584 [2,3]:532 F:[3]:426 F:[2,7]:168 [5]:121 F:[7]:112 F:[2,3,7]:96 [2,5]:94 F:[3,7]:80 F:[2,3,5]:70 [3,5]:66 F:[11]:62 F:[2,11]:52 F:[2,19]:48 [2,3,5]:45 F:[3,11]:42 F:[2,3,11]:42 F:[2,5]:41 F:[19]:40 F:[2,3,19]:40 F:[3,5]:32 F:[3,19]:32 F:[2,23]:28 F:[23]:24 F:[3,23]:16 F:[2,3,23]:16 F:[47]:16
+
+### reference mode d36 (k=4..57; same harness run for witness-level family comparison)
+# w128 Theorem D36 (generalized engine): dead_36 <=> flag_36 ∨ killer_36 ∨ collision_36
+# blocks {3,5,7,13,19,37} conflicts {73} slack {} (depth 2) 2-slack depth 4 flag mod 2^3
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3/A9/A27 off, blockDepth=3) ∨ tw5(A5 off) ∨ tw7(A7 off) ∨ tw13(A13 off) ∨ tw19(A19 off) ∨ tw37(A37 off) ∨ tw73c(A73∧nsA73 off ∧ 73|k)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,3,4,6,9,12,18}
+# realized patterns: 6917 ; dead_36: 6581 (flag 3632) ; alive_36: 336
+# D36 predicate (flag ∨ killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6917 OK, 0 FALSE-POSITIVE, 0 MISS
+# refined ⟹ dead (W36): 6533 OK, 0 VIOLATIONS
+# blocking rules B36 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 336 OK / 0 FAIL ; non-flag dead: local-fail 0, verification-fail 2949 (collision deaths 0, non-flag collision 0, non-flag killer-only 2949)
+# killers: A-type 2949, B-type 0 ; structure OK 2949 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:1118 b3:1091 b5:450 b7:196 b13:66 b19:22 b37:6
+# B-type killers by k: NONE
+# collisions: 73:0 (total 0; non-flag  = 0)
+# witnesses: 6581 OK, 0 VIOLATIONS (allowed {2,3,5,7,13,19,37,73})
+# monotonicity: 2=>4:OK 2=>6:OK 2=>12:OK 2=>18:OK 2=>36:OK 3=>6:OK 3=>9:OK 3=>12:OK 3=>18:OK 3=>36:OK 4=>12:OK 4=>36:OK 6=>12:OK 6=>18:OK 6=>36:OK 9=>18:OK 9=>36:OK 12=>36:OK 18=>36:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (2,3,4,6,9,12,18,36): AAAAAAAA:336 AAAAAAAD:4 AAAAAADD:12 AAAAADAD:30 AAAAADDD:2 AAAADADD:38 AAAADDDD:10 AAADADDD:101 AAADDDDD:8 AADAADAD:348 AADAADDD:18 AADADDDD:30 AADDADDD:72 AADDDDDD:10 ADADDDDD:168 ADDDDDDD:140 DADDADDD:4319 DADDDDDD:312 DDDDDDDD:959
+# witness distribution: F:[2,3]:398 [2]:379 [2,3]:350 [3]:324 F:[2,3,5]:315 F:[2,3,7]:241 F:[2,3,5,7]:188 [2,3,5]:180 [3,5]:174 [2,5]:173 F:[2]:168 F:[2,5]:167 F:[3,5]:158 [5]:156 F:[3]:152 F:[2,7]:117 [2,7]:107 [2,3,7]:104 [7]:103 [3,7]:97 F:[2,3,13]:92 F:[2,5,7]:91 F:[3,7]:88 F:[3,5,7]:86 [2,3,13]:65 [2,13]:59 F:[5]:58 [2,5,7]:58 F:[2,13]:58 [3,13]:56
+
+### reference mode d45 (k=4..57; same harness run for witness-level family comparison)
+# w128 Theorem D45 (generalized engine): dead_45 <=> killer_45 ∨ collision_45
+# blocks {} conflicts {3,7,11,19,31} slack {3, 5} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw7c(A7∧nsA7 off ∧ 7|k) ∨ tw11c(A11∧nsA11 off ∧ 11|k) ∨ tw19c(A19∧nsA19 off ∧ 19|k) ∨ tw31c(A31∧nsA31 off ∧ 31|k) ∨ tw3s(pin-aware j>=1 ∧ j<v_3(m)<=v_3(f)+1 ∧ σ=ε_3) ∨ tw5s(pin-aware j>=1 ∧ j<v_5(m)<=v_5(f)+1 ∧ σ=ε_5)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {3,5,9,15}
+# realized patterns: 6917 ; dead_45: 2223 (flag 0) ; alive_45: 4694
+# D45 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 5542 OK, 1375 FALSE-POSITIVE, 0 MISS ; FP j-classes: j3(0/1/deep): 427/0/492 j5(0/1/deep): 262/0/206
+# refined ⟹ dead (W45): 2223 OK, 0 VIOLATIONS
+# blocking rules B45 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 4694 OK / 0 FAIL ; non-flag dead: local-fail 850, verification-fail 1373 (collision deaths 850, non-flag collision 850, non-flag killer-only 1373)
+# killers: A-type 1249, B-type 286 ; structure OK 1535 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s3:969 s5:280
+# B-type killers by k: k=9:14 k=18:18 k=25:28 k=27:24 k=36:48 k=45:60 k=50:54 k=54:40
+# collisions: 3:0 7:444 11:222 19:160 31:24 (total 850; non-flag 7:444 11:222 19:160 31:24 = 850)
+# witnesses: 2223 OK, 0 VIOLATIONS (allowed {2,3,5,7,11,19,31})
+# monotonicity: 3=>9:OK 3=>15:OK 3=>45:OK 5=>15:OK 5=>45:OK 9=>45:OK 15=>45:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (3,5,9,15,45): AAAAA:4694 AAADD:24 AADAD:378 ADADD:524 ADDDD:30 DADDD:1231 DDDDD:36
+# witness distribution: [3]:1005 [5]:344 [7]:340 [11]:180 [19]:144 [3,7]:104 [3,11]:42 [3,5]:24 [31]:24 [3,19]:16
+
+### reference mode d55 (k=4..57; same harness run for witness-level family comparison)
+# w128 Theorem D55 (generalized engine): dead_55 <=> killer_55 ∨ collision_55
+# blocks {} conflicts {3,11,23} slack {5, 11} (depth 2) (odd f: no flag, no 2-slack)
+# refined pattern form: tw3c(A3∧nsA3 off ∧ 3|k) ∨ tw11c(A11∧nsA11 off ∧ 11|k) ∨ tw23c(A23∧nsA23 off ∧ 23|k) ∨ tw5s(pin-aware j>=1 ∧ j<v_5(m)<=v_5(f)+1 ∧ σ=ε_5) ∨ tw11s(pin-aware j>=1 ∧ j<v_11(m)<=v_11(f)+1 ∧ σ=ε_11)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {5,11}
+# realized patterns: 6917 ; dead_55: 674 (flag 0) ; alive_55: 6243
+# D55 predicate (killer ∨ collision) vs truth: 6917 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 6917 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 6425 OK, 492 FALSE-POSITIVE, 0 MISS ; FP j-classes: j5(0/1/deep): 286/0/206 j11(0/1/deep): 0/0/0
+# refined ⟹ dead (W55): 674 OK, 0 VIOLATIONS
+# blocking rules B55 vs brute force: 111418 OK, 0 VIOLATIONS
+# construction: alive 6243 OK / 0 FAIL ; non-flag dead: local-fail 306, verification-fail 368 (collision deaths 306, non-flag collision 306, non-flag killer-only 368)
+# killers: A-type 286, B-type 82 ; structure OK 368 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:0 s5:286 s11:0
+# B-type killers by k: k=25:28 k=50:54
+# collisions: 3:0 11:222 23:84 (total 306; non-flag 11:222 23:84 = 306)
+# witnesses: 674 OK, 0 VIOLATIONS (allowed {2,3,5,11,23})
+# monotonicity: 5=>55:OK 11=>55:OK
+# dead4 regression (k<=50 rows so far): 4714
+# transfer (5,11,55): AAA:6243 ADD:84 DAD:590
+# witness distribution: [5]:368 [11]:222 [23]:84
+

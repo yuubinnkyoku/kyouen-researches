@@ -1,0 +1,8 @@
+rows_total=55 measured=55 pending=0
+win=2 loss=53 indef=0
+win_rows=[2065, 2102]
+indef_rows=[]
+pending_rows=[]
+two_impl_measured=55 agree=55
+dupkey cross-check: intra 0; cross vs rows 1..2055 = 4 (r2099 = r968 [measured frontier 704-1341, per the 2026-12-07 dupkey census ledger key 1152922604185583616:66560 rows=[968,2099] measured=r968, expected exact reproduction]; r2086 = r2047 [class-22637 lane, in flight at prep time, forward cross-check once both lanes complete]; r2065 = r6 and r2107 = r73 [both UNMEASURED rows 1..703 frontier, first measurements, no anchor]; string-compared, machine-checked at prep 2026-12-07 ~19:1xZ by awk and python independent derivations; re-checkable via the awk one-liner in the lane README)
+BAD=0

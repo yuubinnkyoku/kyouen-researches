@@ -1,0 +1,34 @@
+[0] input integrity: 8/8 git blob sha1 checks exact (same input set as kits 3-5)
+[1] full instrument rebuilt: 36 clean pairs, OLS 1.1229 -0.01657, LOO envelope 0.0191 (published values reproduced)
+[2] history-only refit (95th-wave 12643 clean pairs, 23): OLS 1.1385 -0.01759, envelope_h 0.0192 (identical to kit 5)
+[3] cross-class per-row test (history-only fit and envelope_h):
+    r580 t=   2511005 gate=   2208019 pred=   2208151 band=[   2159827,    2256476] IN  |rel|=0.0001  (95th-wave gate segment (contemporaneous, cross-class))
+    r574 t=  18493080 gate=  15412011 pred=  15613282 band=[  15257380,   15969184] IN  |rel|=0.0109  (97th-wave winrows (third > 15M, 30M budget row))
+    r582 t=   7907274 gate=   6807508 pred=   6794069 band=[   6641892,    6946246] IN  |rel|=0.0017  (97th-wave winrows)
+    r585 t=   3628170 gate=   3172022 pred=   3167093 band=[   3097268,    3236917] IN  |rel|=0.0014  (97th-wave winrows)
+    -> 4/4 INSIDE; worst relative residual 0.0109 = 57% of envelope_h
+    r574 note: third 18493080 > 15M, so r574 is outside the model pool and is a pure prediction target - the first published test of the per-row rule on an above-cap-third row (the battery contains the same configuration, e.g. r597 t=15,109,428)
+[4] reference, the registered full-fit bands for the same rows:
+    r580 pred=   2206495 band=[   2158498,    2254493] IN 
+    r574 pred=  15638608 band=[  15285118,   15992099] IN 
+    r582 pred=   6798071 band=[   6646925,    6949216] IN 
+    r585 pred=   3166057 band=[   3096705,    3235408] IN 
+[5] r580 checkpoint cross-reference: the history-only fit predicts 2208151 vs the measured 2208019 (+132 = +0.006%); the registered full-fit prediction was 2,206,495 (+0.069%); both are inside the registered checkpoint band [2158498, 2254493]
+[6] negative controls: A (+20% r574 gate tamper -> OUT), B (5% history tamper -> refit moves to 1.1883 -0.02070 env 0.0472), C (halved r574 third -> measured gate far outside the band) all fire
+
+FAILURES: 0
+
+Cross-class, out-of-wave validation of the per-row rule's TRANSFER
+credibility, on the four published 13758-class gate measurements.
+It does not measure anything new, does not consume any verdict, and
+does not change any registered battery number (those use the full
+36-pair fit). Four rows is a small sample; r574 is a single
+above-cap-third test point. The rules' misfire probability on the
+battery is not bounded by this kit.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. No measurement has been
+made on this host.

@@ -1,0 +1,15 @@
+fits: primes 5 <= q <= 1000000 (78496), 4215ms
+k=8 class 5 too few points: 1
+k=8 class 7 too few points: 1
+k=8: classes=386 fitOk=384 fitBad=2 minPts/class=186 | minimal periods: NPGL: 840 (divides M=1680), NPSL: 1680 (divides M=1680), Gsplit: 1680 (divides M=1680)
+  NPGL(q) for primes: top 4 coefficient(s) (x^5 .. x^2) are class-independent; class-dependence starts at x^1
+  Nsplit(q) for primes: top 3 coefficient(s) (x^5 .. x^3) are class-independent; class-dependence starts at x^2
+  sample class r=1: NPGL(q) = 1769/2016, 6119/40320, -71/2016, 13/2016, -1/2016, 1/40320
+  sample class r=1: Gsplit(q) = 7391/8064, 463/5040, -95/8064, 31/8064, -1/2016, 1/40320
+k=9 class 5 too few points: 1
+k=9 class 7 too few points: 1
+k=9: classes=1154 fitOk=1152 fitBad=2 minPts/class=53 | minimal periods: NPGL: 2520 (divides M=5040), NPSL: 5040 (divides M=5040), Gsplit: 5040 (divides M=5040)
+  NPGL(q) for primes: top 5 coefficient(s) (x^6 .. x^2) are class-independent; class-dependence starts at x^1
+  Nsplit(q) for primes: top 3 coefficient(s) (x^6 .. x^4) are class-independent; class-dependence starts at x^3
+  sample class r=1: NPGL(q) = 62611/72576, 57107/362880, -253/13440, -1/504, 59/72576, -1/13440, 1/362880
+  sample class r=1: Gsplit(q) = 62611/72576, 57107/362880, -253/13440, -1/504, 59/72576, -1/13440, 1/362880

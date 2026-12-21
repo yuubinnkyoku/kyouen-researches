@@ -1,0 +1,165 @@
+== lane: /home/user/knowledge/kyouen-research/_n11-186th-class9001-lane (class 9001)
+== P-block pins
+PASS P1.host_bin
+PASS P2.third_impl
+PASS P3.worklist
+PASS P4.k18-input
+STATE P5.preanalysis-kit absent from the repo checkout (git pull main; the S-block table below carries the expectations itself)
+STATE P6.k18cal-gate-ok absent (lane not yet calibrated/launched)
+STATE P7.k18cal-third absent (no calibration file on this lane; exact pin deferred to a mount session)
+PASS P8.segment-59-rows-class9001
+PASS P9.worklist-total-rows
+PASS P10.worklist-unique-keys
+STATE P11.per-lane-predictions-pin absent (preanalysis checklist step 3: publish it BEFORE launch, quoting dec6716e)
+== T-block generic per-row (class 9001 segment, derived from the pinned worklist)
+-- row r7663
+STATE r7663 PENDING (driver has not reached)
+-- row r7664
+STATE r7664 PENDING (driver has not reached)
+-- row r7665
+STATE r7665 PENDING (driver has not reached)
+-- row r7666
+STATE r7666 PENDING (driver has not reached)
+-- row r7667
+STATE r7667 PENDING (driver has not reached)
+-- row r7668
+STATE r7668 PENDING (driver has not reached)
+-- row r7669
+STATE r7669 PENDING (driver has not reached)
+-- row r7670
+STATE r7670 PENDING (driver has not reached)
+-- row r7671
+STATE r7671 PENDING (driver has not reached)
+-- row r7672
+STATE r7672 PENDING (driver has not reached)
+-- row r7673
+STATE r7673 PENDING (driver has not reached)
+-- row r7674
+STATE r7674 PENDING (driver has not reached)
+-- row r7675
+STATE r7675 PENDING (driver has not reached)
+-- row r7676
+STATE r7676 PENDING (driver has not reached)
+-- row r7677
+STATE r7677 PENDING (driver has not reached)
+-- row r7678
+STATE r7678 PENDING (driver has not reached)
+-- row r7679
+STATE r7679 PENDING (driver has not reached)
+-- row r7680
+STATE r7680 PENDING (driver has not reached)
+-- row r7681
+STATE r7681 PENDING (driver has not reached)
+-- row r7682
+STATE r7682 PENDING (driver has not reached)
+-- row r7683
+STATE r7683 PENDING (driver has not reached)
+-- row r7684
+STATE r7684 PENDING (driver has not reached)
+-- row r7685
+STATE r7685 PENDING (driver has not reached)
+-- row r7686
+STATE r7686 PENDING (driver has not reached)
+-- row r7687
+STATE r7687 PENDING (driver has not reached)
+-- row r7688
+STATE r7688 PENDING (driver has not reached)
+-- row r7689
+STATE r7689 PENDING (driver has not reached)
+-- row r7690
+STATE r7690 PENDING (driver has not reached)
+-- row r7691
+STATE r7691 PENDING (driver has not reached)
+-- row r7692
+STATE r7692 PENDING (driver has not reached)
+-- row r7693
+STATE r7693 PENDING (driver has not reached)
+-- row r7694
+STATE r7694 PENDING (driver has not reached)
+-- row r7695
+STATE r7695 PENDING (driver has not reached)
+-- row r7696
+STATE r7696 PENDING (driver has not reached)
+-- row r7697
+STATE r7697 PENDING (driver has not reached)
+-- row r7698
+STATE r7698 PENDING (driver has not reached)
+-- row r7699
+STATE r7699 PENDING (driver has not reached)
+-- row r7700
+STATE r7700 PENDING (driver has not reached)
+-- row r7701
+STATE r7701 PENDING (driver has not reached)
+-- row r7702
+STATE r7702 PENDING (driver has not reached)
+-- row r7703
+STATE r7703 PENDING (driver has not reached)
+-- row r7704
+STATE r7704 PENDING (driver has not reached)
+-- row r7705
+STATE r7705 PENDING (driver has not reached)
+-- row r7706
+STATE r7706 PENDING (driver has not reached)
+-- row r7707
+STATE r7707 PENDING (driver has not reached)
+-- row r7708
+STATE r7708 PENDING (driver has not reached)
+-- row r7709
+STATE r7709 PENDING (driver has not reached)
+-- row r7710
+STATE r7710 PENDING (driver has not reached)
+-- row r7711
+STATE r7711 PENDING (driver has not reached)
+-- row r7712
+STATE r7712 PENDING (driver has not reached)
+-- row r7713
+STATE r7713 PENDING (driver has not reached)
+-- row r7714
+STATE r7714 PENDING (driver has not reached)
+-- row r7715
+STATE r7715 PENDING (driver has not reached)
+-- row r7716
+STATE r7716 PENDING (driver has not reached)
+-- row r7717
+STATE r7717 PENDING (driver has not reached)
+-- row r7718
+STATE r7718 PENDING (driver has not reached)
+-- row r7719
+STATE r7719 PENDING (driver has not reached)
+-- row r7720
+STATE r7720 PENDING (driver has not reached)
+-- row r7721
+STATE r7721 PENDING (driver has not reached)
+== S-block pinned backward-dup expectations (hardcoded table = script-first preregistration)
+PASS S1.r7666.key-vs-worklist
+PASS S1.r7666.class-vs-worklist
+PASS S1.r7666.partner-class-vs-worklist
+STATE r7666 PENDING (backward-dup obligation vs partner r1748 not yet measured)
+PASS S1.r7667.key-vs-worklist
+PASS S1.r7667.class-vs-worklist
+PASS S1.r7667.partner-class-vs-worklist
+STATE r7667 PENDING (backward-dup obligation vs partner r1709 not yet measured)
+PASS S1.r7673.key-vs-worklist
+PASS S1.r7673.class-vs-worklist
+PASS S1.r7673.partner-class-vs-worklist
+STATE r7673 PENDING (backward-dup obligation vs partner r1896 not yet measured)
+PASS S1.r7693.key-vs-worklist
+PASS S1.r7693.class-vs-worklist
+PASS S1.r7693.partner-class-vs-worklist
+STATE r7693 PENDING (backward-dup obligation vs partner r6407 not yet measured)
+PASS S4.backward-pairs
+PASS S4.forward-pairs
+PASS S4.intra-pairs
+PASS S4.map-exact-vs-pin
+PASS S7.r7679.key-vs-worklist
+PASS S7.r7904.key-vs-worklist
+PASS S7.r7679.class-vs-worklist
+PASS S7.r7904.class-vs-worklist
+STATE S7.r7679 PENDING (cross-pair obligation vs r7904, class 11779)
+PASS S7.r7721.key-vs-worklist
+PASS S7.r7788.key-vs-worklist
+PASS S7.r7721.class-vs-worklist
+PASS S7.r7788.class-vs-worklist
+STATE S7.r7721 PENDING (cross-pair obligation vs r7788, class 11426)
+STATE S6.closeout-completeness LANE9001_DONE line not found (mid-lane run or lane log absent); PENDING=59 INFLIGHT=0 gate-done=0 third-done=0 recorded
+SUMMARY CLOSEOUT9001V1_OK=31 BAD=0

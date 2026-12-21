@@ -1,0 +1,30 @@
+=== (A) 混合偶奇: a+b 奇数 → G ≡ 3 or 7 (mod 8) ===
+  G mod 8 for mixed parity over (a,b) mod 16: [3, 7]
+=== (B)(C) a,b 奇数 ===
+  (B) a≢b mod 4: G mod 16 = [12]  (期待 {12})
+  (C) a≡b mod 4: G mod 16 = [0]  (期待 {0})
+=== (D) mod 3 二分法: a ≢ b (mod 3) → G ≡ 2 (mod 3) ===
+  a≢b mod 3 → G mod 3 = [2]  (期待 {2})
+=== (E) 系: a ≢ b (mod 6) → G mod 24 ∉ QR(24)（(a,b) mod 24 全域） ===
+  survivors (a≢b mod 6 with G mod 24 QR): 0
+  odd a≢b mod 12 → G mod 48 ∉ QR48: violations=0  (期待 0)
+=== (F) 対角: a = b → G = 4a⁴(a²+3) ===
+  identity 401 points OK: True・平方なのは a=±1 のみ（G(±1,±1)=16・a=0 は G=0 定義域外）: [-1, 0, 1]
+=== (G) |a+b| ≤ 2 閉包（|a|,|b| ≤ 3000 交叉・ab ≠ 0 定義域） ===
+  |s|<=2, ab!=0 で G 平方: [(-1, -1), (1, 1)]  (期待 [(1,1),(-1,-1)])
+=== (H) Pell 帰着恒等式: X² − (s²−4)G = s⁴(s²+12), X = (s²−4)p+4s² ===
+  20000 random (s,p): violations=0
+  s²−4 非平方 (3<=|s|<2000): violations=0
+=== (I) 正値窓: G > 0 ⟺ p ∉ [p₋, p₊] ===
+  3<=s<300, p in [-500, s²/4+1]: violations=0
+  有限窓 d 列挙整合 (3<=s<300): violations=0
+=== (J) ブルートフォース交叉 |a|,|b| <= B ===
+  B=3000 (ab!=0): [(-1, -1), (1, 1)]  (期待 [(1,1),(-1,-1)])
+  参考 B=200 ab 任意: [(-1, -1), (0, 0), (1, 1)]  ((0,0) の G=0 のみ追加)
+=== (K) 情報: 素数 q ごとの (a,b) mod q 生存类（G mod q ∈ QR） ===
+  q=5: survivors 19/25, of which a≡b mod q: 3
+  q=7: survivors 17/49, of which a≡b mod q: 5
+  q=11: survivors 53/121, of which a≡b mod q: 5
+  q=13: survivors 103/169, of which a≡b mod q: 7
+=== TOTAL VIOLATIONS: 0 ===
+ALL PASS

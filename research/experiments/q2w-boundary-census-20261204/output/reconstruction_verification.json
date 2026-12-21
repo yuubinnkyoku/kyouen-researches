@@ -1,0 +1,13 @@
+{
+ "description": "set-level check: circles reconstructed from chord types (center h=s/2, k=(4-c0^2+c1^2)/8, R2=c0^2/4+k^2) vs from-scratch brute-force set of 2w-point circles; exact BigInt rational keys",
+ "all_set_equal": true,
+ "runs": [
+  {
+   "w": 4,
+   "m": 16,
+   "brute_count": 13,
+   "recon_count": 13,
+   "set_equal": true
+  }
+ ]
+}

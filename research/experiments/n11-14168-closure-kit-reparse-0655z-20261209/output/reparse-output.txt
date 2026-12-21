@@ -1,0 +1,28 @@
+Q1 ok: 16 API-fetched kit files match the kit MANIFEST pins (2nd transport)
+Q1 ok: kit input pins == lane-side input copies byte-exact (59 files incl. k18)
+Q2 ok: probe worklist sha256 == pinned 202992f5434aeeaa...
+Q2 ok: segment 5854..5911: 58 rows, serving_class uniform 14168
+Q2 ok: kit facts file == pinned worklist (key/legal) for all 58 rows
+Q3 ok: gate: 58/58 rows 4/4 pp node-exact at the done cap, facts == worklist
+Q3 ok: gate distribution 6W/52L/0I; WIN rows {5856,5858,5861,5871,5874,5882} re-derived
+Q3 ok: gate 30M escalation rows re-derived: [5856, 5861, 5870, 5874, 5887, 5903]
+Q4 ok: third: 58/58 rows A/B node-identical (wall excluded), clean, nodes<cap, facts == worklist
+Q4 ok: third 30M caps re-derived: [5856, 5861, 5865, 5870, 5874, 5887, 5903, 5910] (6 gate-escalation rows + r5865, r5910 third-only)
+Q5 ok: two-impl agreement 58/58, 0 conflicts
+Q6 ok: k18cal: gate 2 passes node-exact (88,0,15000000,2,2794769) + third prefix third,k18cal,5,88,88,2,3206199,1825665 re-derived
+Q7 ok: kit results CSV == this re-derivation for all 58 rows (gate + third values, caps, pair=identical)
+Q8 ok: kit raw-gate-passes.txt: 256 replay lines byte-equal to the lane primary raws (58x4 @15M + 6 escalations x4 @30M)
+Q8 ok: kit raw-third.txt: 124 lines byte-equal to lane third raws
+Q8 ok: kit raw-k18cal.txt: tagged lines == lane k18cal raws (pp1/pp2/third bodies byte-equal)
+Q9 ok: kit MANIFEST: 76 pins; all resolvable pins recomputed and matched (kit-only raws covered by Q1/Q8 equality)
+Q10 ok: r5871 == r1275 (12857 lane): gate 1 @ 7055066 + third 1 @ 8238527 node-exact
+Q10 ok: r5889 == r593 (143rd gate lane): gate 2 @ 2504702 node-exact (anchor is gate-only; 14168 third 2847137 is the new two-impl measurement)
+Q10 ok: r5896 == r646 (143rd gate lane): gate 2 @ 3168656 node-exact (14168 third 3627942 new)
+Q10 ok: r5902 == r5786 (14161 lane): gate 2 @ 8010719 + third 2 @ 9523143 node-exact (closed dup-group candidate)
+Q10 ok: r5911 == r2777 (14171 lane, measured 06:40:05/06:44:32Z after kit publication): gate 2 @ 10287374 node-exact + third 2 @ 12166790 pair-identical node-exact == r5911 (LOSS(2) @ 10287374 / @ 12166790) - the kit's r5911==r2777 obligation is FULLY DISCHARGED both sides; new closed dup-group candidate for the next census
+Q10 note: r5910==r5967 (14170) partner unmeasured - open obligation, node-exact prediction gate 2 @ 14766033 + third 2 @ 17614366
+Q10 note: r5906==r5850 (14165) staged-unstarted, no obligation per kit
+Q11 ok: kit verify-output 14/14 PASS + verify-report tallies (58 measured, 6W/52L, two-impl 58/58) consistent with this re-derivation
+Q11 ok: owner's 2 verify runs byte-identical (same sha256)
+Q12 ok: boundary-row erratum candidate machine-derived: kit README claims '5853=11598 / 5912=14165' but the pinned worklist gives 5853 -> 14165 and 5912 -> 14170 (cosmetic, non-verdict; segment-internal claims unaffected)
+REPARSE_OK=25 REPARSE_BAD=0

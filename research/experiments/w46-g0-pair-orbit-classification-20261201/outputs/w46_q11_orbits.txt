@@ -1,0 +1,26 @@
+q=11 NP=1464 gens=133 pair-orbits=15 law(qodd)=15 match=true ms=2474
+  P1: orbits=1 pairs=15972
+  P2: orbits=1 pairs=7986
+  P3: orbits=1 pairs=660
+  P4: orbits=1 pairs=159720
+  P5: orbits=1 pairs=79860
+  P6: orbits=10 pairs=805255
+  full-sweep: impure-pairs=0 orbits-per-key!=1=0 size-mismatch-keys=0
+  P6: orbits=10 tclasses=5 expected=5
+  empty-orbit reps: (1,12) (1,133)
+  total-pairs-check: true
+  ORB lab=0 rep=1,2 size=660 pat=P3 tclass=- coll=-
+  ORB lab=1 rep=1,12 size=15972 pat=P1 tclass=- coll=-
+  ORB lab=2 rep=1,133 size=7986 pat=P2 tclass=- coll=-
+  ORB lab=3 rep=1,254 size=159720 pat=P4 tclass=- coll=-
+  ORB lab=4 rep=12,13 size=1331 pat=P6 tclass=1 coll=coll
+  ORB lab=5 rep=12,14 size=1331 pat=P6 tclass=2 coll=coll
+  ORB lab=6 rep=12,15 size=1331 pat=P6 tclass=3 coll=coll
+  ORB lab=7 rep=12,16 size=1331 pat=P6 tclass=4 coll=coll
+  ORB lab=8 rep=12,17 size=1331 pat=P6 tclass=5 coll=coll
+  ORB lab=9 rep=12,23 size=79860 pat=P5 tclass=- coll=-
+  ORB lab=10 rep=12,24 size=159720 pat=P6 tclass=1 coll=nc
+  ORB lab=11 rep=12,25 size=159720 pat=P6 tclass=2 coll=nc
+  ORB lab=12 rep=12,26 size=159720 pat=P6 tclass=3 coll=nc
+  ORB lab=13 rep=12,27 size=159720 pat=P6 tclass=4 coll=nc
+  ORB lab=14 rep=12,28 size=159720 pat=P6 tclass=5 coll=nc

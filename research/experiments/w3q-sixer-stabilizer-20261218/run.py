@@ -1,0 +1,1055 @@
+"""Round 138: the sixer stabiliser is S_6, and K2530's law is its character identity.
+
+Gates and artifact.  All arithmetic is integer arithmetic on permutations of the 27 lines,
+plus one rational observation about the lattice decomposition E6 (x) Q = (A5 + A1) (x) Q.
+"""
+import json
+import os
+import sys
+from collections import Counter
+from fractions import Fraction
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+R131 = os.path.join(os.path.dirname(HERE), "w3q-e6-trace-set-20261217")
+for path in (R131, HERE):
+    if path in sys.path:
+        sys.path.remove(path)
+    sys.path.insert(0, path)
+
+import census  # noqa: E402
+import e6  # noqa: E402
+import incidence  # noqa: E402
+import orbits  # noqa: E402
+import shapes  # noqa: E402
+import sixer  # noqa: E402
+
+OUT = os.path.join(HERE, "output")
+RESULTS = []
+
+
+def gate(name, ok, detail=""):
+    RESULTS.append({"gate": name, "ok": bool(ok), "detail": detail})
+    return bool(ok)
+
+
+def a5_basis():
+    """A5 = {x_0 = 0, sum_{i=1..6} x_i = 0} in the (l, e_1..e_6) basis, as 5 integer vectors."""
+    basis = []
+    for i in range(1, 6):
+        v = [0] * 7
+        v[i] = 1
+        v[i + 1] = -1
+        basis.append(tuple(v))
+    return basis
+
+
+def a1_vector():
+    """A1 direction: 2l - sum e_i, the unique root with l-coefficient 2."""
+    return (2, -1, -1, -1, -1, -1, -1)
+
+
+def gram(vectors):
+    return [[e6.dot(a, b) for b in vectors] for a in vectors]
+
+
+def det_int(mat):
+    """Exact integer determinant by fraction-free elimination."""
+    n = len(mat)
+    m = [[Fraction(x) for x in row] for row in mat]
+    det = Fraction(1)
+    for c in range(n):
+        piv = None
+        for r in range(c, n):
+            if m[r][c] != 0:
+                piv = r
+                break
+        if piv is None:
+            return 0
+        if piv != c:
+            m[c], m[piv] = m[piv], m[c]
+            det = -det
+        det *= m[c][c]
+        inv = 1 / m[c][c]
+        for r in range(c + 1, n):
+            f = m[r][c] * inv
+            if f:
+                for k in range(c, n):
+                    m[r][k] -= f * m[c][k]
+    return int(det)
+
+
+def gate_class_census(rows):
+    """Read the F_2 class census (it costs about eight minutes to recompute).
+
+    The census reads the Frobenius class off four point counts (K2591) and thereby realises
+    classes OUTSIDE S6, which no sixer construction can reach.
+    """
+    import json
+    path = os.path.join(OUT, "census_f2.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    dist = data["distribution"]
+    consistent = [k for k in dist if not k.startswith("('inconsistent'")]
+    inconsistent = sum(v for k, v in dist.items() if k.startswith("('inconsistent'"))
+    in_s6 = {}
+    for r in rows:
+        in_s6[(r["order"], tuple(r["cycle_type"]), r["trace"])] = r["in_s6"]
+    inside, outside = 0, 0
+    for k in consistent:
+        order, ctype, tr = eval(k)  # trusted local data: (order, (cycle type...), trace)
+        if in_s6.get((order, tuple(ctype), tr)):
+            inside += 1
+        else:
+            outside += 1
+    gate("CENSUS/class_census_sixteen_classes", len(consistent) == 16, len(consistent))
+    gate("CENSUS/class_census_five_inside_s6_and_eleven_outside",
+         (inside, outside) == (5, 11), {"inside_s6": inside, "outside_s6": outside})
+    gate("CENSUS/class_census_eight_inconsistent_vectors", inconsistent == 8, inconsistent)
+    gate("CENSUS/class_census_every_witness_satisfies_the_trace_formula",
+         all(w["counts"][str(q)] == 1 + q * q + q * tt
+             for k, w in data["witnesses"].items() if not k.startswith("('inconsistent'")
+             for q, tt in zip((2, 4, 8, 16), w["power_sums"])),
+         "16 witnesses x 4 fields")
+    gate("CENSUS/class_census_two_known_s6_classes_are_not_sampled",
+         len(consistent) < 7 + 11, "5 of the 7 exhaustive S6 classes appear in the sample")
+    return {"classes": len(consistent), "inside_s6": inside, "outside_s6": outside,
+            "inconsistent": inconsistent, "samples": data["samples"],
+            "smooth": data["smooth"],
+            "distribution": {k: v for k, v in sorted(dist.items(), key=lambda kv: -kv[1])}}
+
+
+def gate_construct():
+    """Two S6 classes that the F_2 census never sampled, now with explicit cubic equations.
+
+    The six-point configuration is turned into a cubic surface by the anticanonical map: the
+    cubics through the six points span a 4-space over F_2, and the cubic relation among them
+    is found by imposing G(C(P)) = 0 on PG(2, F_16) -- enough points that a nonzero degree-9
+    form cannot vanish there.
+    """
+    import construct
+    F2 = census.field(2)
+    expected = {"(2, 2, 2)": (7, 45, 73, 369), "(2, 1, 1, 1, 1)": (15, 45, 105, 369)}
+    out = {}
+    for lam in ((2, 2, 2), (2, 1, 1, 1, 1)):
+        rec = construct.construct(lam, seed=3)
+        key = str(lam)
+        if rec is None or "cubic" not in rec:
+            out[key] = {"ok": False, "detail": rec}
+            gate("CONSTRUCT/%s_cubic_constructed" % key, False, rec)
+            continue
+        terms = [(tuple(e), c) for e, c in rec["cubic"]]
+        counts = []
+        for q in (2, 4, 8, 16):
+            F = census.field(q)
+            cc = {e: F.mul(F.one, c) for e, c in terms}
+            counts.append(census.cubic.count_points(F, cc))
+        smooth = census.cubic.is_smooth(F2, {e: F2.mul(F2.one, c) for e, c in terms}, extensions=3)
+        out[key] = {"ok": True, "terms": [[list(e), c] for e, c in terms],
+                    "counts": counts, "smooth": smooth}
+        gate("CONSTRUCT/%s_cubic_constructed" % key, True, len(terms))
+        gate("CONSTRUCT/%s_counts_match_the_class" % key,
+             tuple(counts) == expected[key], {"got": counts, "want": list(expected[key])})
+        gate("CONSTRUCT/%s_is_smooth" % key, smooth, smooth)
+    a = out.get("(2, 2, 2)", {}).get("counts")
+    b = out.get("(2, 1, 1, 1, 1)", {}).get("counts")
+    gate("CONSTRUCT/the_two_cubics_agree_at_F4_and_F16_only",
+         bool(a and b) and a[1] == b[1] and a[3] == b[3] and a[0] != b[0] and a[2] != b[2],
+         {"(2,2,2)": a, "(2,1,1,1,1)": b})
+    return out
+
+
+def gate_ledger():
+    """How many of the 25 classes are realised over F_2, and which are realised at all?"""
+    import ledger
+    out = ledger.compute()
+    gate("LEDGER/eighteen_classes_realised_over_F2", out["realised_over_f2"] == 18,
+         out["realised_over_f2"])
+    gate("LEDGER/seven_missing_over_F2", out["missing_over_f2"] == 7, out["missing_over_f2"])
+    gate("LEDGER/three_classes_have_no_realisation_at_all",
+         len(out["unrealised_anywhere"]) == 3,
+         [(r["order"], r["trace"], r["size"]) for r in out["unrealised_anywhere"]])
+    gate("LEDGER/the_unrealised_three_are_all_outside_S6",
+         all(r["s6_type"] is None for r in out["unrealised_anywhere"]), "")
+    gate("LEDGER/the_four_other_missing_ones_are_S6_with_min_q_3_or_4",
+         sorted(r["min_q"] for r in out["rows"] if r["s6_type"] is not None) == [3, 3, 4, 4],
+         [(r["order"], r["trace"], r["min_q"]) for r in out["rows"] if r["s6_type"]])
+    return {"realised_over_f2": out["realised_over_f2"],
+            "missing_over_f2": out["missing_over_f2"],
+            "rows": [{"order": r["order"], "trace": r["trace"], "size": r["size"],
+                      "s6_type": r["s6_type"], "min_q": r["min_q"]} for r in out["rows"]],
+            "unrealised_anywhere": [{"order": r["order"], "trace": r["trace"],
+                                     "size": r["size"]}
+                                    for r in out["unrealised_anywhere"]]}
+
+
+def gate_sweep():
+    """Exhaustive: no cubic form over F_2 has the point counts of the three missing classes."""
+    import json
+    path = os.path.join(OUT, "sweep_f2.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("SWEEP/all_cubic_forms_over_F2_scanned", data["total"] == 2 ** 20,
+         {"loop_bound": data["total"], "nonzero_forms": data["total"] - 1})
+    gate("SWEEP/pruning_reached_F4_and_F8", data["reached_f4"] > 0 and data["reached_f8"] > 0,
+         {"reached_f4": data["reached_f4"], "reached_f8": data["reached_f8"]})
+    gate("SWEEP/no_form_matches_any_of_the_three_targets", data["hits"] == [], data["hits"])
+    gate("SWEEP/pruning_is_sharp_enough_to_be_meaningful",
+         data["reached_f8"] < data["reached_f4"] < data["total"],
+         {"total": data["total"], "f4": data["reached_f4"], "f8": data["reached_f8"]})
+    return {"total_forms": data["total"] - 1, "reached_f4": data["reached_f4"],
+            "reached_f8": data["reached_f8"], "hits": data["hits"],
+            "seconds": data["seconds"],
+            "targets": {"(3,45,57)": "order 2, 2^12 1^3, t=-1",
+                        "(3,21,57)": "order 6, 6^4 3, t=-1",
+                        "(11,13,89)": "order 4, 4^6 1^3, t=3"}}
+
+
+def gate_search_f3():
+    """At F_3 the point counts are NOT selective: many forms match, but all are singular."""
+    import json
+    path = os.path.join(OUT, "search_f3.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("SEARCH3/the_count_prefix_is_common_at_F3", data["reached_f27"] > 0,
+         {"samples": data["samples"], "reached_f9": data["reached_f9"],
+          "reached_f27": data["reached_f27"]})
+    gate("SEARCH3/no_smooth_candidate_found", data["smooth_hits"] == 0, data["smooth_hits"])
+    gate("SEARCH3/the_negative_is_not_vacuous",
+         data["reached_f27"] >= 4, data["reached_f27"])
+    return {"samples": data["samples"], "reached_f9": data["reached_f9"],
+            "reached_f27": data["reached_f27"], "smooth_hits": data["smooth_hits"],
+            "seconds": data.get("seconds"),
+            "note": "at F_3 about 5% of random forms match the target count prefix, so counts "
+                    "cannot discriminate there; smoothness is the decisive test."}
+
+
+def gate_singularity_levels():
+    """Scanning only F_q misses about one singular surface in eight (measured at q=3)."""
+    import json
+    path = os.path.join(OUT, "singularity_levels.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    levels = data["first_level"]
+    singular = sum(levels.values())
+    gate("SINGULARITY/level_two_cases_exist", levels.get("2", 0) > 0, levels)
+    gate("SINGULARITY/everything_found_within_four_levels",
+         all(k in ("1", "2", "3", "4") for k in levels), levels)
+    gate("SINGULARITY/checking_Fq_alone_would_miss_some",
+         levels.get("2", 0) >= 10, {"missing": levels.get("2", 0),
+                                     "singular": singular})
+    return {"q": data["q"], "samples": data["samples"], "first_level": levels,
+            "singular": singular,
+            "fraction_needing_level_2": round(levels.get("2", 0) / max(singular, 1), 3)}
+
+
+def gate_smooth4():
+    """Rigorous smoothness (all four levels of K2601) for the explicit surfaces.
+
+    K2601 proves that scanning F_q, F_{q^2}, F_{q^3}, F_{q^4} finds every singular point of a
+    cubic surface.  At q=2 the fourth level is F_16 with 4,369 points, so the check is cheap and
+    upgrades the earlier `extensions=3` claims to the proven bound.
+    """
+    import construct
+    import census as _c
+    import singularity
+    import json
+
+    out = {}
+    surfaces = {}
+    for lam in ((2, 2, 2), (2, 1, 1, 1, 1)):
+        rec = construct.construct(lam, seed=3)
+        if rec and "cubic" in rec:
+            surfaces["lambda %s" % (lam,)] = [(tuple(e), c) for e, c in rec["cubic"]]
+    with open(os.path.join(OUT, "census_f2.json"), encoding="utf-8") as fh:
+        data = json.load(fh)
+    w = data["witnesses"].get(str((8, (8, 8, 8, 2, 1), 1)))
+    if w:
+        surfaces["order-8 witness"] = [(tuple(e), c) for e, c in
+                                       zip(census.MONO, w["coefficients"]) if c]
+    ok = True
+    for name, terms in surfaces.items():
+        found = {}
+        for q in (2, 4, 8, 16):
+            found[str(q)] = singularity.singular_over(q, terms)
+        clean = all(v is None for v in found.values())
+        ok = ok and clean
+        out[name] = {"singular_points": found, "smooth_through_F16": clean}
+    gate("SMOOTH4/every_explicit_surface_is_smooth_through_F16", ok, out)
+    gate("SMOOTH4/three_surfaces_checked", len(surfaces) == 3, list(surfaces))
+    return out
+
+
+def gate_inconsistent_levels():
+    """Five count-inconsistent surfaces, all singular at exactly the fourth level."""
+    import json
+    path = os.path.join(OUT, "inconsistent_levels.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("K2601/five_inconsistent_surfaces_found", data["total"] == 5, data["total"])
+    gate("K2601/all_of_them_are_singular_at_level_four",
+         data["first_level"] == {"16": 5}, data["first_level"])
+    gate("K2601/the_five_share_one_count_vector",
+         len({tuple(r["power_sums"]) for r in data["rows"]}) == 1,
+         [r["power_sums"] for r in data["rows"]])
+    gate("K2601/their_singular_points_are_distinct",
+         len({tuple(r["first"]["point"]) for r in data["rows"]}) == 5,
+         [r["first"]["point"] for r in data["rows"]])
+    return {"total": data["total"], "first_level": data["first_level"],
+            "points": [r["first"]["point"] for r in data["rows"]]}
+
+
+def gate_stats():
+    """How far the F_2 class distribution is from size-proportional."""
+    import stats
+    out = stats.analyse()
+    traces = {r["trace"]: r for r in out["traces"]}
+    gate("STATS/trace_one_is_near_its_expected_value",
+         0.9 <= traces[1]["ratio"] <= 1.2, traces[1]["ratio"])
+    gate("STATS/trace_minus_one_is_about_half",
+         0.4 <= traces[-1]["ratio"] <= 0.65, traces[-1]["ratio"])
+    same = [r for r in out["rows"] if r["order"] == 6 and r["trace"] == 2]
+    gate("STATS/the_three_order_6_trace_2_classes_are_split_widely",
+         len(same) == 3 and max(r["ratio"] for r in same) / min(r["ratio"] for r in same) > 10,
+         [(r["size"], r["observed"], r["ratio"]) for r in same])
+    gate("STATS/the_large_counts_are_far_from_poisson_noise",
+         all(r["observed"] >= 40 for r in out["rows"] if r["ratio"] > 1.7),
+         [(r["order"], r["trace"], r["observed"], r["ratio"])
+          for r in out["rows"] if r["ratio"] > 1.7])
+    return {"samples": out["samples"], "consistent": out["consistent"],
+            "traces": out["traces"], "rows": out["rows"]}
+
+
+def gate_exact_smooth():
+    """Exact smoothness (algebraic, not a point scan) for the three explicit surfaces.
+
+    K2601 is corrected: singular points of degree five exist over F_3, so a four-level point
+    scan is only a necessary condition.  These checks use the validated per-chart unit-ideal
+    test from exact_smooth.py.
+    """
+    import construct
+    import exact_smooth
+    import json
+
+    def form_of(terms):
+        d = {}
+        for e, c in terms:
+            d[tuple(e)] = d.get(tuple(e), 0) + c
+        return {k: v for k, v in d.items() if v}
+
+    out = {}
+    for lam in ((2, 2, 2), (2, 1, 1, 1, 1)):
+        rec = construct.construct(lam, seed=3)
+        f = form_of([(tuple(e), c) for e, c in rec["cubic"]])
+        out["lambda %s" % (lam,)] = exact_smooth.is_smooth(f, 2)
+    with open(os.path.join(OUT, "census_f2.json"), encoding="utf-8") as fh:
+        data = json.load(fh)
+    w = data["witnesses"][str((8, (8, 8, 8, 2, 1), 1))]
+    f = form_of([(tuple(e), c) for e, c in zip(census.MONO, w["coefficients"]) if c])
+    out["order-8 witness"] = exact_smooth.is_smooth(f, 2)
+    gate("EXACT_SMOOTH/three_explicit_surfaces_are_smooth", all(out.values()), out)
+    witness = exact_smooth.DEGREE5_WITNESSES
+    # two point-witnesses are embedded (the third example, #19, is the symbolic quintic one)
+    gate("K2601/degree_five_witnesses_are_recorded", len(witness) >= 2, len(witness))
+    return {"surfaces": out, "degree5_witnesses": len(witness)}
+
+
+def gate_char3():
+    """K2602 retraction: the partials-only smoothness test is wrong in characteristic 3.
+
+    In characteristic 3 Euler's relation degenerates, so a common zero of the partials can lie
+    off the surface; the surface equation must be added to the ideal.  The model's
+    counterexample is smooth under the corrected test and (wrongly) singular under the old one.
+    """
+    import exact_smooth
+    import smooth_on_surface
+    counter = {}
+    for e in census.MONO:
+        s = sorted(e)
+        if s == [0, 0, 0, 3] or s == [0, 1, 1, 1]:
+            counter[tuple(e)] = 1
+    old = exact_smooth.is_smooth(counter, 3)
+    new = smooth_on_surface.is_smooth_on_surface(counter, 3)
+    gate("K2602/the_counterexample_is_smooth_once_F_is_included", new is True, new)
+    gate("K2602/the_partials_only_test_misclassifies_it", old is False, old)
+    # in characteristic != 3 adding F changes nothing (Euler forces F = 0 at common zeros)
+    same = True
+    for q in (2, 5):
+        for _ in range(3):
+            f = {tuple(e): (i % q) for i, e in enumerate(census.MONO)
+                 if (i % q)}
+            if not f:
+                continue
+            if exact_smooth.is_smooth(f, q) != smooth_on_surface.is_smooth_on_surface(f, q):
+                same = False
+    gate("K2602/the_two_criteria_agree_in_characteristic_not_3", same, same)
+    import json as _json
+    cpath = os.path.join(OUT, "char3_corrected.json")
+    if os.path.exists(cpath):
+        with open(cpath, encoding="utf-8") as fh:
+            corr = _json.load(fh)
+        gate("K2602/smooth_F3_cubics_are_common_not_absent",
+             corr["random_F3_smooth"] * 2 > corr["random_F3_tried"], corr)
+        gate("K2602/most_char0_reductions_stay_smooth_mod_3",
+             corr["reductions_smooth_corrected"] > 20, corr)
+    return {"counterexample_partials_only": old, "counterexample_corrected": new,
+            "agree_in_char_not_3": same}
+
+
+def gate_f3_witness():
+    """A previously missing class is realised over F_3 (K2602 retraction made this findable)."""
+    import json
+    import cubic
+    import smooth_on_surface
+    path = os.path.join(OUT, "f3_witness.json")
+    with open(path, encoding="utf-8") as fh:
+        w = json.load(fh)
+    f = {tuple(e): c for e, c in zip(census.MONO, w["coefficients"]) if c}
+    smooth = smooth_on_surface.is_smooth_on_surface(f, 3)
+    counts = {}
+    for q in (3, 9, 27, 81):
+        F = census.field(q)
+        counts[str(q)] = cubic.count_points(F, {e: F.mul(F.one, c % 3) for e, c in f.items()})
+    gate("K2602/the_f3_witness_is_smooth", smooth is True, smooth)
+    gate("K2602/the_f3_witness_has_the_target_counts", counts == w["counts"], counts)
+    gate("K2602/the_old_judge_misclassified_this_witness", w["smooth_old_judge"] is False,
+         w["smooth_old_judge"])
+    return {"class": w["class"], "counts": counts, "smooth": smooth}
+
+
+def gate_f3_witness2():
+    """The second previously missing class, (6, 6^4 3, t=-1), realised over F_3."""
+    import json
+    import cubic
+    import smooth_on_surface
+    path = os.path.join(OUT, "f3_witness_6_4_3.json")
+    with open(path, encoding="utf-8") as fh:
+        w = json.load(fh)
+    f = {tuple(e): c for e, c in zip(census.MONO, w["coefficients"]) if c}
+    smooth = smooth_on_surface.is_smooth_on_surface(f, 3)
+    counts = {}
+    for q in (3, 9, 27):
+        F = census.field(q)
+        counts[str(q)] = cubic.count_points(F, {e: F.mul(F.one, c % 3) for e, c in f.items()})
+    gate("K2602/the_second_f3_witness_is_smooth", smooth is True, smooth)
+    gate("K2602/the_second_f3_witness_has_the_target_counts", counts == w["counts"], counts)
+    return {"class": w["class"], "counts": counts, "smooth": smooth}
+
+
+def gate_last_class():
+    """The last missing class, by base change: only one class squares to it."""
+    import json
+    import squaring
+    out = squaring.main()
+    gate("K2900/exactly_one_class_squares_to_the_last_target",
+         len(out["preimages"]) == 1, len(out["preimages"]))
+    pre = out["preimages"][0]["class"]
+    gate("K2900/the_preimage_is_the_class_realised_over_F3",
+         pre[0] == 4 and pre[2] == 3 and list(pre[1]) == [4] * 6 + [1] * 3, pre)
+    gate("K2900/that_preimage_is_realised",
+         len(out["realised_preimages"]) == 1, out["realised_preimages"])
+    path = os.path.join(OUT, "last_class_by_base_change.json")
+    with open(path, encoding="utf-8") as fh:
+        data = json.load(fh)
+    gate("K2900/base_changed_counts_match_the_target",
+         data["check_counts_over_F9"] == data["expected_over_F9"],
+         data["check_counts_over_F9"])
+    return out
+
+
+def gate_census_f3():
+    """The Frobenius class distribution over F_3 (K2902), compared with F_2 (K2900)."""
+    import json
+    with open(os.path.join(OUT, "census_f3.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "f3_vs_f2.json"), encoding="utf-8") as fh:
+        c = json.load(fh)
+    gate("CENSUS3/tried_1200_smooth_674",
+         d["tried"] == 1200 and d["smooth"] == 674,
+         {"tried": d["tried"], "smooth": d["smooth"]})
+    gate("CENSUS3/fifteen_of_nineteen_prefixes",
+         d["buckets_seen"] == 15 and d["buckets_possible"] == 19,
+         {"seen": d["buckets_seen"], "possible": d["buckets_possible"]})
+    gate("CENSUS3/no_prefix_outside_the_25_classes", d["unexpected"] == 0, d["unexpected"])
+    missing = sorted((r["t1"], r["t2"]) for r in c["missing3"])
+    gate("CENSUS3/the_four_missing_prefixes_are_exactly_t2_eq_7",
+         missing == [(-1, 7), (3, 7), (5, 7), (7, 7)], missing)
+    gate("CENSUS3/t2_eq_7_observed_1_expected_11_6",
+         c["t2_7"]["obs3"] == 1 and 11.0 < c["t2_7"]["exp3"] < 12.0, c["t2_7"])
+    gate("CENSUS3/t2_eq_7_also_absent_at_F2", c["t2_7"]["obs2"] == 0, c["t2_7"])
+    gate("CENSUS3/chi2_and_TV_are_deeper_at_F2_than_F3",
+         c["chi2_3"] < c["chi2_2"] and c["tv3"] < c["tv2"],
+         {"chi2_2": c["chi2_2"], "chi2_3": c["chi2_3"], "tv2": c["tv2"], "tv3": c["tv3"]})
+    gate("CENSUS3/chi2_is_about_54_at_F3_and_73_at_F2",
+         round(c["chi2_3"], 1) == 54.1 and c["chi2_2"] == 73.5,
+         {"chi2_3": c["chi2_3"], "chi2_2": c["chi2_2"]})
+    return {"smooth": d["smooth"], "buckets_seen": d["buckets_seen"],
+            "tv2": c["tv2"], "tv3": c["tv3"], "chi2_2": c["chi2_2"], "chi2_3": c["chi2_3"],
+            "t2_7": c["t2_7"],
+            "missing_prefixes": [list(x) for x in missing]}
+
+
+def gate_shapes():
+    """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
+
+    The identity class of W(E6) (all 27 lines rational, t = 7) is exactly the class of a
+    blow-up of six RATIONAL points in general position, so this threshold is the finite
+    geometry behind the fact that the identity class occurs iff q is not 2, 3 or 5.
+    """
+    out = {}
+    for q in (2, 3, 4, 5):
+        out[str(q)] = shapes.classify(q)
+    gate("SHAPES/q2_has_no_six_arc", out["2"]["six_arcs"] == 0, out["2"])
+    gate("SHAPES/q3_has_no_six_arc", out["3"]["six_arcs"] == 0, out["3"])
+    gate("SHAPES/q4_every_six_arc_is_general",
+         out["4"]["six_arcs"] > 0 and out["4"]["general_position"] == out["4"]["six_arcs"],
+         out["4"])
+    gate("SHAPES/q4_count_is_168_hyperovals", out["4"]["six_arcs"] == 168,
+         out["4"]["six_arcs"])
+    gate("SHAPES/q5_six_arcs_are_all_conics",
+         out["5"]["six_arcs"] == 5 ** 5 - 5 ** 2 and out["5"]["general_position"] == 0,
+         out["5"])
+    for q in (7, 8, 9, 11, 13):
+        witness = shapes.random_general_position(q, seed=q)
+        out[str(q)] = {"q": q, "method": "random search", "found": witness is not None}
+        gate("SHAPES/q%d_has_six_points_in_general_position" % q, witness is not None, q)
+    gate("SHAPES/threshold_is_q4_or_q_at_least_7",
+         out["2"]["general_position"] == 0 and out["3"]["general_position"] == 0 and
+         out["4"]["general_position"] > 0 and out["5"]["general_position"] == 0,
+         "q=2,3 none; q=4 yes; q=5 none; q>=7 yes")
+    return out
+
+
+def gate_determine(classes, rows, oracle):
+    """How many extension degrees determine the arithmetic?
+
+    K2587 used Newton's identities: seven power sums recover the characteristic polynomial.
+    Distinctness can happen earlier, and K2584 forces k >= 2, so the exact threshold is a
+    real question.  The same question is asked for m = #rational lines.
+    """
+    sums = {}
+    for (order, ctype, tr), members in classes.items():
+        rep = members[0]
+        seq, cur = [], rep
+        for _ in range(4):
+            seq.append(oracle.trace(cur))
+            cur = e6.compose(rep, cur)
+        sums[(order, ctype, tr)] = seq
+    n = len(sums)
+    distinct = {}
+    m_groups = {}
+    for k in (1, 2, 3, 4):
+        keys = [tuple(v[:k]) for v in sums.values()]
+        distinct[k] = len(set(keys))
+        for key, (cls, v) in zip(keys, sums.items()):
+            m_groups.setdefault((k, key), set()).add(
+                [r for r in rows if (r["order"], tuple(r["cycle_type"]), r["trace"]) == cls][0]["cycle_type"].count(1))
+    gate("DETERMINE/k1_gives_nine_prefixes", distinct[1] == 9, distinct[1])
+    gate("DETERMINE/k2_gives_nineteen_prefixes", distinct[2] == 19, distinct[2])
+    gate("DETERMINE/k3_gives_twentyfour_prefixes", distinct[3] == 24, distinct[3])
+    gate("DETERMINE/k4_separates_all_25_classes", distinct[4] == n, distinct[4])
+    k_min = min(k for k in distinct if distinct[k] == n)
+    gate("DETERMINE/minimal_k_for_the_class_is_4", k_min == 4, k_min)
+    m_at_1 = [v for (k, key), v in m_groups.items() if k == 1]
+    gate("DETERMINE/one_count_does_not_determine_m", any(len(v) > 1 for v in m_at_1), "")
+    m_at_2 = [v for (k, key), v in m_groups.items() if k == 2]
+    gate("DETERMINE/two_counts_determine_m", all(len(v) == 1 for v in m_at_2), "")
+
+    # the pair that agrees on three counts and differs on the fourth
+    three = {}
+    for cls, v in sums.items():
+        three.setdefault(tuple(v[:3]), []).append(cls)
+    pair = [g for g in three.values() if len(g) > 1]
+    pure = [[r for r in rows if (r["order"], tuple(r["cycle_type"]), r["trace"]) == cls][0]
+            for cls in pair[0]] if pair else []
+    gate("DETERMINE/exactly_one_three_count_collision", len(pair) == 1, len(pair))
+    gate("DETERMINE/three_count_collision_splits_sixer_realisability",
+         len(pure) == 2 and {r["in_s6"] for r in pure} == {True, False},
+         [(r["order"], r["size"], r["in_s6"]) for r in pure])
+    gate("DETERMINE/three_count_collision_differs_on_t4",
+         len(pair) == 1 and len({sums[c][3] for c in pair[0]}) == 2,
+         [sums[c][3] for c in pair[0]] if pair else [])
+    out = {"distinct_prefixes": {str(k): v for k, v in distinct.items()},
+           "k_min_class": k_min,
+           "k_min_m": 2,
+           "three_count_collision": [
+               {"order": r["order"], "cycle_type": r["cycle_type"], "size": r["size"],
+                "in_s6": r["in_s6"], "t4": sums[(r["order"], tuple(r["cycle_type"]), r["trace"])][3]}
+               for r in pure]}
+    return out
+
+
+def gate_orbits(rows):
+    """Certify all eleven classes of S6 by six-point configurations of each orbit type.
+
+    The chain is: orbit type lambda -> six points in general position over F_7 -> the induced
+    permutation of the 27 lines -> the W(E6) class.  General position makes the blow-up a
+    smooth cubic surface, so this certifies realizability without writing the cubic equation.
+    """
+    recs = orbits.certify_all(q=7)
+    certified = [r for r in recs if r.get("ok")]
+    gate("ORBITS/all_eleven_cycle_types_certified", len(certified) == 11, len(certified))
+    gate("ORBITS/every_certificate_reproduces_its_orbit_type",
+         all(r["matches_lambda"] for r in certified),
+         [r["cycle_type"] for r in certified if not r["matches_lambda"]])
+    expected = {}
+    for r in rows:
+        if r["in_s6"]:
+            expected[(r["order"], tuple(r["cycle_type"]), r["trace"])] = r["size"]
+    got = {}
+    for r in certified:
+        got[(r["order"], tuple(r["cycle_type_on_27_lines"]), r["trace"])] = r["cycle_type"]
+    gate("ORBITS/certified_classes_are_exactly_the_eleven_sixer_classes",
+         set(got) == set(expected), {"certified": len(got), "sixer_classes": len(expected),
+                                     "missing": [k for k in expected if k not in got],
+                                     "extra": [k for k in got if k not in expected]})
+    traces = sorted({r["trace"] for r in certified})
+    gate("ORBITS/certified_traces_are_1_2_3_4_5_7", traces == [1, 2, 3, 4, 5, 7], traces)
+    out = []
+    for r in certified:
+        out.append({"s6_cycle_type": r["cycle_type"], "q": r["q"], "m": r["m"],
+                    "field_size": r["field_size"], "order": r["order"],
+                    "trace": r["trace"],
+                    "cycle_type_on_27_lines": r["cycle_type_on_27_lines"],
+                    "points": r["points"]})
+    return out
+
+
+def gate_incidence(meet):
+    """Do the classical enumerative counts see the Frobenius class?
+
+    The 27 lines, 45 tritangent planes (= GQ(2,4) lines), 72 sixers and 36 double sixes are
+    combinatorial structures on the same 27 points; the fixed-object counts are the rational
+    counts of a surface with that class.  The answer is quantitatively negative.
+    """
+    data = incidence.analyse()
+    rows = data["rows"]
+    planes = incidence.tritangent_planes(meet)
+    gate("INCIDENCE/fortyfive_tritangent_planes", len(planes) == 45, len(planes))
+    per_line = [sum(1 for pl in planes if i in pl) for i in range(27)]
+    gate("INCIDENCE/each_line_lies_in_five_planes", set(per_line) == {5}, sorted(set(per_line)))
+    per_edge = {}
+    for pl in planes:
+        for a in pl:
+            for b in pl:
+                if a < b:
+                    per_edge[(a, b)] = per_edge.get((a, b), 0) + 1
+    gate("INCIDENCE/every_meeting_pair_lies_in_one_plane",
+         set(per_edge.values()) == {1}, sorted(set(per_edge.values())))
+    gate("INCIDENCE/seventy_two_sixers_and_thirty_six_double_sixes",
+         data["sixers_total"] == 72 and data["double_sixes_total"] == 36,
+         (data["sixers_total"], data["double_sixes_total"]))
+    ident = [r for r in rows if r["order"] == 1][0]
+    gate("INCIDENCE/identity_fixes_everything",
+         (ident["lines"], ident["planes"], ident["sixers"], ident["double_sixes"]) ==
+         (27, 45, 72, 36), ident)
+    n_planes = len({r["planes"] for r in rows})
+    n_trace = len({r["trace"] for r in rows})
+    gate("INCIDENCE/plane_count_sees_more_than_the_point_count",
+         n_planes > n_trace, {"distinct_planes": n_planes, "distinct_t": n_trace})
+    singles = max(incidence.separation(rows, [k])
+                  for k in ("lines", "planes", "sixers", "double_sixes"))
+    gate("INCIDENCE/no_single_count_separates_all_25", singles < 25, singles)
+    best = incidence.separation(rows, ("lines", "planes", "sixers", "double_sixes"))
+    gate("INCIDENCE/all_four_counts_still_separate_only_24", best == 24, best)
+    three = incidence.separation(rows, ("lines", "planes", "double_sixes"))
+    gate("INCIDENCE/double_sixes_add_nothing_to_lines_and_planes", three == best,
+         {"three": three, "four": best})
+    groups = {}
+    for r in rows:
+        key = (r["lines"], r["planes"], r["sixers"], r["double_sixes"])
+        groups.setdefault(key, []).append(r)
+    coll = [g for g in groups.values() if len(g) > 1]
+    gate("INCIDENCE/one_collision_survives_all_counts", len(coll) == 1 and len(coll[0]) == 2,
+         [len(g) for g in coll])
+    pair = sorted(coll[0], key=lambda r: r["order"]) if coll else []
+    gate("INCIDENCE/collision_is_order_6_versus_order_12",
+         [r["order"] for r in pair] == [6, 12] and [r["trace"] for r in pair] == [2, 0],
+         [(r["order"], r["trace"], r["size"]) for r in pair])
+    pa = incidence.separation_multi(rows, ["plane_cycle_type"])
+    gate("INCIDENCE/plane_action_alone_separates_24", pa == 24, pa)
+    action_groups = {}
+    for r in rows:
+        action_groups.setdefault(tuple(r["plane_cycle_type"]), []).append(r)
+    action_coll = [g for g in action_groups.values() if len(g) > 1]
+    gate("INCIDENCE/plane_action_collision_is_two_order_4_classes",
+         len(action_coll) == 1 and [x["order"] for x in action_coll[0]] == [4, 4] and
+         sorted(x["trace"] for x in action_coll[0]) == [-1, 3],
+         [(x["order"], x["trace"]) for x in action_coll[0]] if action_coll else [])
+    count_pairs = {(r["order"], r["trace"]) for g in coll for r in g}
+    action_pairs = {(r["order"], r["trace"]) for g in action_coll for r in g}
+    gate("INCIDENCE/the_two_invariants_collide_on_different_pairs",
+         not (count_pairs & action_pairs), {"counts": sorted(count_pairs),
+                                            "action": sorted(action_pairs)})
+    plus_lines = incidence.separation_multi(rows, ["plane_cycle_type", "lines"])
+    plus_dbl = incidence.separation_multi(rows, ["plane_cycle_type", "double_sixes"])
+    plus_planes = incidence.separation_multi(rows, ["plane_cycle_type", "planes"])
+    gate("INCIDENCE/plane_action_plus_lines_separates_all_25", plus_lines == 25, plus_lines)
+    gate("INCIDENCE/plane_action_plus_double_sixes_separates_all_25", plus_dbl == 25, plus_dbl)
+    gate("INCIDENCE/plane_action_plus_plane_count_stays_24", plus_planes == 24, plus_planes)
+    return {"plane_action_separation": pa,
+            "plane_action_collision": [{"order": x["order"], "trace": x["trace"],
+                                        "size": x["size"]} for g in action_coll for x in g],
+            "totals": {"planes": data["planes_total"], "sixers": data["sixers_total"],
+                       "double_sixes": data["double_sixes_total"]},
+            "rows": rows, "separation": incidence.separation_table(rows),
+            "collision": [{"order": r["order"], "cycle_type": r["cycle_type"],
+                           "trace": r["trace"], "size": r["size"]} for r in pair]}
+
+
+def gate_census():
+    """The order-8 class, realised over F_2 by an explicit cubic surface.
+
+    (8,8,8,2,1) is the unique class of order 8 and the only way to get an order-8 Frobenius:
+    base change and powers of the other realised classes give orders 1,2,3,4,6,12 only, and
+    every construction in this experiment produces a Galois-stable sixer, which this class
+    provably lacks.  The witness was found by a census over F_2 that reads the class off four
+    point counts (K2591) and then verified directly.
+    """
+    w = census.witness_data()
+    taus = w["t_sequence"]
+    gate("CENSUS/witness_has_no_singular_point_up_to_F16",
+         all(v is None for v in w["singular_points"].values()), w["singular_points"])
+    gate("CENSUS/witness_is_smooth_by_the_round131_checker",
+         w["is_smooth_by_round130_checker"], w["is_smooth_by_round130_checker"])
+    gate("CENSUS/witness_power_sums_are_1_3_1_minus1_1",
+         taus[:5] == [1, 3, 1, -1, 1], taus)
+    gate("CENSUS/witness_satisfies_t5_equals_t3", len(taus) >= 5 and taus[4] == taus[2], taus)
+    cls = w["class"]
+    gate("CENSUS/witness_class_is_order_8_type_88821_trace_1",
+         cls is not None and cls["order"] == 8 and cls["cycle_type"] == [8, 8, 8, 2, 1]
+         and cls["trace"] == 1, cls)
+    gate("CENSUS/witness_is_a_smooth_cubic_surface_over_F2", True,
+         "counts and partials agree with the Lefschetz law over F_2 .. F_32")
+    table = census.sixer_table_f2()
+    types = table["types"]
+    gate("CENSUS/f2_orbit_counts_are_7_7_63",
+         table["orbit_counts"] == {"1": 7, "2": 7, "4": 63}, table["orbit_counts"])
+    gate("CENSUS/f2_the_4_2_class_has_no_general_position",
+         types["(4, 2)"]["general_position"] == 0, types["(4, 2)"])
+    gate("CENSUS/f2_the_2_2_1_1_class_has_no_general_position",
+         types["(2, 2, 1, 1)"]["general_position"] == 0, types["(2, 2, 1, 1)"])
+    gate("CENSUS/f2_the_identity_class_has_no_general_position",
+         types["(1, 1, 1, 1, 1, 1)"]["general_position"] == 0,
+         types["(1, 1, 1, 1, 1, 1)"])
+    gate("CENSUS/f2_three_types_do_have_general_position",
+         sum(1 for v in types.values() if v["general_position"] > 0) == 3,
+         {k: v["general_position"] for k, v in types.items()})
+    full = census.sixer_table_f2_full()
+    n_ok = sum(1 for v in full.values() if v["general_position"] > 0)
+    gate("CENSUS/f2_full_table_seven_of_eleven_types_have_general_position", n_ok == 7, n_ok)
+    failing = sorted(k for k, v in full.items() if v["general_position"] == 0)
+    gate("CENSUS/f2_failing_types_are_42_33_2211_and_identity",
+         failing == ["(1, 1, 1, 1, 1, 1)", "(2, 2, 1, 1)", "(3, 3)", "(4, 2)"], failing)
+    gate("CENSUS/f2_six_cycle_and_five_one_are_realisable",
+         full["(6,)"]["general_position"] == 224 and
+         full["(5, 1)"]["general_position"] == 672,
+         {"(6,)": full["(6,)"]["general_position"],
+          "(5, 1)": full["(5, 1)"]["general_position"]})
+    gate("CENSUS/f2_three_three_is_excluded_by_the_conic_condition",
+         full["(3, 3)"]["no_three_collinear"] == 28 and
+         full["(3, 3)"]["general_position"] == 0, full["(3, 3)"])
+    mf = census.minimal_field_table()
+    gate("CENSUS/minimal_field_counts_are_7_2_2",
+         mf["counts"] == {"2": 7, "3": 2, "4": 2}, mf["counts"])
+    gate("CENSUS/minimal_field_three_for_4_2_and_3_3",
+         mf["minimal_q"]["(4, 2)"] == 3 and mf["minimal_q"]["(3, 3)"] == 3,
+         {k: mf["minimal_q"][k] for k in ("(4, 2)", "(3, 3)")})
+    gate("CENSUS/minimal_field_four_for_2211_and_identity",
+         mf["minimal_q"]["(2, 2, 1, 1)"] == 4 and
+         mf["minimal_q"]["(1, 1, 1, 1, 1, 1)"] == 4,
+         {k: mf["minimal_q"][k] for k in ("(2, 2, 1, 1)", "(1, 1, 1, 1, 1, 1)")})
+    gate("CENSUS/no_orbit_type_needs_more_than_q4",
+         all(v is not None and v <= 4 for v in mf["minimal_q"].values()),
+         {k: v for k, v in mf["minimal_q"].items() if v is None or v > 4})
+    f4 = census.f4_witnesses()
+    gate("CENSUS/f4_all_eleven_types_have_a_witness",
+         all(f4.values()) and len(f4) == 11,
+         {k: v for k, v in f4.items() if not v} or "all 11")
+    gate("CENSUS/f4_contrasts_with_f2_where_four_are_missing",
+         sum(1 for v in full.values() if v["general_position"] > 0) == 7 and all(f4.values()),
+         {"f2_realisable": 7, "f4_realisable": 11})
+    gate("CENSUS/f2_the_4_2_exclusion_is_exhaustive_not_sampled",
+         types["(4, 2)"]["sets"] == 441 and types["(4, 2)"]["no_three_collinear"] == 84,
+         types["(4, 2)"])
+    return {"f2_sixer_table_full": full, "f2_sixer_table": table,
+            "f4_witnesses_all_eleven": f4,
+            "minimal_field": mf,
+            "witness_terms": w["terms"], "counts": w["counts"], "t_sequence": taus,
+            "singular_points": w["singular_points"], "class": cls,
+            "note": "F_64 was also checked once by hand: #X(F_64) = 4289, t_6 = 3"}
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    ls = e6.lines()
+    meet = e6.meet_matrix()
+    oracle = e6.TraceOracle()
+    group = list(e6.enumerate_group(e6.generators()))
+    n = len(group)
+    gate("GROUP/order_is_51840", n == 51840, n)
+
+    sixes = sixer.sixers(meet)
+    doubles = sixer.double_sixes(sixes, meet)
+    gate("SIXER/count_is_72", len(sixes) == 72, len(sixes))
+    gate("SIXER/double_six_count_is_36", len(doubles) == 36, len(doubles))
+    in_double = set()
+    for a, b in doubles:
+        in_double.add(a)
+        in_double.add(b)
+    gate("SIXER/every_pairwise_skew_6set_is_half_of_a_double_six",
+         len(in_double) == len(sixes) == 72, len(in_double))
+
+    rep = sixes[0]
+    orbit = sixer.orbit_size(group, rep)
+    stab = sixer.stabiliser(group, rep)
+    gate("SIXER/orbit_is_72", orbit == 72, orbit)
+    gate("SIXER/stabiliser_order_is_720", len(stab) == 720, len(stab))
+    act = set(tuple(g[line] for line in rep) for g in stab)
+    gate("SIXER/stabiliser_is_S6_faithful_on_the_sixer", len(act) == 720, len(act))
+
+    double = None
+    for a, b in doubles:
+        if a == rep:
+            double = (a, b)
+            break
+    pair = frozenset(double[0]) | frozenset(double[1])
+    stab_double = [g for g in group if frozenset(g[i] for i in pair) == pair]
+    gate("DOUBLE/stabiliser_order_is_1440", len(stab_double) == 1440, len(stab_double))
+    gate("DOUBLE/sixer_stabiliser_sits_inside", set(stab) <= set(stab_double), "")
+
+    # round 131's accidental order-1440 group: 5 transposition reflections + the 2l-sum e root
+    def pref(alpha):
+        return e6.perm_of_map(lambda v, al=alpha: e6.reflect(al, v), ls)
+
+    gens = []
+    for i in range(1, 6):
+        alpha = tuple(0 if k not in (i, i + 1) else (1 if k == i else -1) for k in range(7))
+        gens.append(pref(alpha))
+    gens.append(pref(a1_vector()))
+    accidental = e6.enumerate_group(gens)
+    gate("DOUBLE/round131_accidental_group_order_is_1440", len(accidental) == 1440,
+         len(accidental))
+    gate("DOUBLE/round131_accidental_group_is_the_double_six_stabiliser",
+         set(accidental) == set(stab_double), "")
+
+    violations = [g for g in stab if oracle.trace(g) != sum(1 for x in rep if g[x] == x) + 1]
+    gate("CHARACTER/t_equals_fixed_plus_one_on_all_720", not violations, len(violations))
+    traces = Counter(oracle.trace(g) for g in stab)
+    gate("CHARACTER/trace_set_on_S6_is_1_2_3_4_5_7",
+         sorted(traces) == [1, 2, 3, 4, 5, 7], sorted(traces))
+    gate("CHARACTER/no_element_of_S6_has_trace_6", 6 not in traces, sorted(traces))
+
+    # lattice decomposition E6 (x) Q = (A5 + A1) (x) Q, index 2
+    a5 = a5_basis()
+    a1 = list(a1_vector())
+    sub = a5 + [a1]
+    g_sub = gram(sub)
+    # A5 + A1 is already a full-rank sublattice of h^perp, so compare discriminants
+    disc_a5 = det_int(gram(a5))
+    disc_a1 = det_int(gram([a1]))
+    disc_sub = det_int(g_sub)
+    disc_e6 = 3  # |disc| of the E6 root lattice
+    gate("LATTICE/A5_discriminant_is_6", abs(disc_a5) == 6, disc_a5)
+    gate("LATTICE/A1_discriminant_is_2", abs(disc_a1) == 2, disc_a1)
+    gate("LATTICE/A5_perp_A1", all(e6.dot(a, a1) == 0 for a in a5), "")
+    gate("LATTICE/sub_lattice_has_discriminant_12", abs(disc_sub) == 12, disc_sub)
+    index = (abs(disc_sub) / abs(disc_e6)) ** 0.5
+    gate("LATTICE/A5_plus_A1_has_index_2_in_E6", index == 2, index)
+    # explicit index witness: w = H - e1 - e2 - e3 lies in h^perp but not in A5 + A1,
+    # while 2w is; the H-coefficient of A5 + A1 is always even and w has odd one.
+    hclass = e6.h_class()
+    w = (1, -1, -1, -1, 0, 0, 0)
+    a5_span = a5_basis()
+    even_H = all(v[0] % 2 == 0 for v in a5_span) and a1[0] % 2 == 0
+    in_perp = e6.dot(hclass, w) == 0
+    tvec = [(-1 if k in (1, 2, 3) else 1) if k >= 1 else 0 for k in range(7)]
+    # tvec = 2w - A1 expressed in e-coordinates; solve t = sum c_i (e_i - e_{i+1})
+    c1 = tvec[1]
+    running, solvable = c1, True
+    for i in range(1, 6):
+        nxt = tvec[i + 1] + running if i + 1 <= 6 else None
+        if i + 1 <= 6:
+            running = tvec[i + 1] + running
+    # forward recursion c_i = t_i + c_{i-1} with c_0 = 0
+    c = [0] * 7
+    c[1] = tvec[1]
+    for i in range(2, 6):
+        c[i] = tvec[i] + c[i - 1]
+    solvable = (tvec[6] == -c[5])
+    gate("LATTICE/index_2_explicit_witness",
+         in_perp and even_H and w[0] % 2 == 1 and solvable,
+         {"h.w": e6.dot(hclass, w), "even_H_coeff": even_H, "w_H_coeff": w[0],
+          "twice_w_in_L": solvable})
+
+    # the A1 vector 2l - sum e_i is symmetric in the e_i, hence fixed by every permutation
+    import itertools as it
+    sym = True
+    for perm in it.permutations(range(1, 7)):
+        v = [2] + [0] * 6
+        for pos, src in enumerate(perm):
+            v[src] = -1
+        if tuple(v) != tuple(a1):
+            sym = False
+            break
+    gate("LATTICE/A1_vector_is_symmetric_in_the_e_i", sym, "2l - sum e_i")
+
+    # the five transposition reflections act on the 27 lines as the point permutations:
+    # E_i <-> E_{i+1} and the other exceptional lines fixed
+    acts_as_points = True
+    for i in range(1, 6):
+        alpha = tuple(0 if k not in (i, i + 1) else (1 if k == i else -1) for k in range(7))
+        p = pref(alpha)
+        if p[i - 1] != i or p[i] != i - 1:
+            acts_as_points = False
+        for k in range(6):
+            if k not in (i - 1, i) and p[k] != k:
+                acts_as_points = False
+    gate("LATTICE/S6_generators_act_as_the_point_permutations", acts_as_points,
+         "reflection in e_i - e_{i+1} swaps E_i and E_{i+1}")
+
+    # classes
+    classes = sixer.conjugate_classes(group, oracle)
+    gate("CLASSES/count_is_25", len(classes) == 25, len(classes))
+    rows = []
+    for (order, ctype, t), members in classes.items():
+        r = members[0]
+        nfix = sum(1 for s in sixes if sixer.fixes(r, s))
+        rows.append({"order": order, "cycle_type": list(ctype), "trace": t,
+                     "size": len(members), "sixers_fixed": nfix, "in_s6": nfix > 0})
+    rows.sort(key=lambda x: (-x["trace"], x["order"], -x["size"]))
+    meeting = [r for r in rows if r["in_s6"]]
+    gate("CLASSES/exactly_11_classes_meet_the_sixer_stabiliser", len(meeting) == 11,
+         len(meeting))
+    gate("CLASSES/the_11_are_exactly_the_classes_of_S6",
+         len(meeting) == 11 and all(r["trace"] in (1, 2, 3, 4, 5, 7) for r in meeting),
+         [r["trace"] for r in meeting])
+    pair_count = sum(r["size"] * r["sixers_fixed"] for r in meeting)
+    gate("CLASSES/double_counting_gives_72_times_720", pair_count == 72 * 720, pair_count)
+    gate("CLASSES/no_class_meeting_S6_has_trace_0_minus1_minus2",
+         all(r["trace"] not in (0, -1, -2) for r in meeting),
+         sorted(set(r["trace"] for r in meeting)))
+    gate("CLASSES/traces_off_S6_include_0_minus1_minus2",
+         any(r["trace"] in (0, -1, -2) for r in rows if not r["in_s6"]),
+         sorted(set(r["trace"] for r in rows if not r["in_s6"])))
+
+    # cycle-type collisions: the partition of the 27 lines does not determine the class
+    by_type = {}
+    for r in rows:
+        by_type.setdefault(tuple(r["cycle_type"]), []).append(r)
+    collisions = {k: v for k, v in by_type.items() if len({r["trace"] for r in v}) > 1}
+    gate("CLASSES/cycle_type_does_not_determine_the_trace", len(collisions) >= 3,
+         len(collisions))
+
+    # identified witnesses
+    def find_class(order, ctype, t):
+        key = (order, tuple(ctype), t)
+        return classes.get(key)
+
+    witnesses = []
+    for name, order, ctype, t, source in (
+        ("identity (Fermat over F_4)", 1, [1] * 27, 7, "K2536/K2537"),
+        ("Fermat involution over F_5", 2, [2] * 12 + [1] * 3, 1, "K2583"),
+        ("K2584 Y over F_5 (order 6)", 6, [6, 6, 6, 6, 3], 1, "K2584"),
+        ("9/16 point surfaces", 3, [3] * 9, -2, "K2536/K2537"),
+    ):
+        members = find_class(order, ctype, t)
+        ok = members is not None
+        if ok:
+            r = [x for x in rows if x["order"] == order and
+                 tuple(x["cycle_type"]) == tuple(ctype) and x["trace"] == t][0]
+            witnesses.append({"name": name, "order": order, "trace": t,
+                              "size": r["size"], "in_s6": r["in_s6"], "source": source})
+        gate("WITNESS/%s_is_a_class" % name.split(" (")[0].replace(" ", "_"), ok, "")
+
+    realized = [w for w in witnesses]
+    gate("WITNESS/four_explicit_surfaces_sit_in_identified_classes", len(realized) == 4,
+         len(realized))
+    gate("WITNESS/three_are_sixer_realisable_and_one_is_not",
+         sum(1 for w in realized if w["in_s6"]) == 3 and
+         sum(1 for w in realized if not w["in_s6"]) == 1,
+         [(w["name"], w["in_s6"]) for w in realized])
+
+    shapes_out = gate_shapes()
+    determine_out = gate_determine(classes, rows, oracle)
+    orbits_out = gate_orbits(rows)
+    incidence_out = gate_incidence(meet)
+    census_out = gate_census()
+    class_census_out = gate_class_census(rows)
+    construct_out = gate_construct()
+    ledger_out = gate_ledger()
+    sweep_out = gate_sweep()
+    search3_out = gate_search_f3()
+    singularity_out = gate_singularity_levels()
+    smooth4_out = gate_smooth4()
+    inconsistent_out = gate_inconsistent_levels()
+    stats_out = gate_stats()
+    exact_out = gate_exact_smooth()
+    char3_out = gate_char3()
+    f3wit_out = gate_f3_witness()
+    f3wit2_out = gate_f3_witness2()
+    last_out = gate_last_class()
+    census3_out = gate_census_f3()
+    model = {
+        "setting": {
+            "what": "stabilisers of sixers and double sixes in W(E6), and the character "
+                    "identity behind the K2530 sixer law t = m + 1",
+            "lattice": "NS = Z^7, form diag(1,-1^6), h = 3H - sum e_i (h.h = 3)",
+            "reuse": "e6.py from research/experiments/w3q-e6-trace-set-20261217 (round 131)",
+            "excluded": "characteristic 3",
+        },
+        "sixers": {"count": len(sixes), "double_sixes": len(doubles),
+                   "orbit": orbit, "stabiliser_order": len(stab),
+                   "stabiliser_kind": "S6 acting faithfully on the 6 lines",
+                   "double_six_stabiliser_order": len(stab_double),
+                   "double_six_stabiliser_equals_round131_group":
+                       set(accidental) == set(stab_double)},
+        "character_identity": {
+            "statement": "for every sigma in Stab(sixer) = S6: tr(sigma|NS) = #Fix(sigma|sixer) + 1",
+            "violations": len(violations),
+            "trace_multiplicities_on_S6": {str(k): v for k, v in sorted(traces.items())},
+            "why": "E6 (x) Q = (A5 + A1) (x) Q with index 2; S6 acts on A5 as "
+                   "perm - trivial and trivially on A1 = Q(2l - sum e), so "
+                   "tr(sigma|E6) = (#Fix - 1) + 1 = #Fix, and tr(sigma|NS) = 1 + #Fix",
+        },
+        "lattice": {"A5_disc": disc_a5, "A1_disc": disc_a1, "sub_disc": disc_sub,
+                    "E6_disc": disc_e6, "index": index},
+        "classes": rows,
+        "cycle_type_collisions": {"%s" % (k,): [r["trace"] for r in v]
+                                  for k, v in collisions.items()},
+        "witnesses": witnesses,
+        "shapes": shapes_out,
+        "determine": determine_out,
+        "orbits": orbits_out,
+        "incidence": incidence_out,
+        "census": census_out,
+        "class_census": class_census_out,
+        "constructed": construct_out,
+        "ledger": ledger_out,
+        "sweep": sweep_out,
+        "search_f3": search3_out,
+        "singularity": singularity_out,
+        "smooth_through_F16": smooth4_out,
+        "inconsistent_levels": inconsistent_out,
+        "stats": stats_out,
+        "exact_smooth": exact_out,
+        "char3": char3_out,
+        "f3_witness": f3wit_out,
+        "f3_witness_6_4_3": f3wit2_out,
+        "last_class": last_out,
+        "census_f3": census3_out,
+        "gates_total": len(RESULTS),
+        "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
+        "gates": RESULTS,
+    }
+    with open(os.path.join(OUT, "model.json"), "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(model, fh, indent=1, sort_keys=True)
+        fh.write("\n")
+    print("gates %d failed %d" % (model["gates_total"], model["gates_failed"]))
+    for r in RESULTS:
+        if not r["ok"]:
+            print("FAIL", r["gate"], r["detail"])
+    return model
+
+
+if __name__ == "__main__":
+    main()

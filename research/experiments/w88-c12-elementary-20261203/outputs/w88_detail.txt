@@ -1,0 +1,116 @@
+# w88: elementary derivation of the K1559 Corollary D collapse (c12 closed form)
+# mode=detail date=2026-12-03T06:10:36.831Z
+# w88 detail: worked example class r = 1 (p === 1 mod 120) and mod-8 pair table
+== class r=1: G_split (twisted Burnside numerator terms, each exactly divisible by p^3-p) ==
+  Sigma term identity C(p+1,6): reduced 1/720*p^3 - 1/80*p^2 + 13/360*p - 1/30
+  Sigma term split d=2 (eps 1): reduced 1/96*p^2 - 1/48*p - 1/32
+  Sigma term split d=3 (eps +1): reduced 1/18*p - 2/9
+  Sigma term split d=4 (eps 1): reduced 1/4
+  Sigma term split d=5 (eps +1, 2 classes): reduced 4/5
+  Sigma term split d=6 (eps 1): reduced 1/6
+  Sigma term nonsplit d=2 (eps -1): reduced -1/96*p^2 + 1/24*p - 1/32
+  G_split = 1/720*p^3 - 1/80*p^2 + 9/80*p + 647/720
+== class r=1: NPGL (K1541 Burnside numerator terms) ==
+  NPGL term identity C(p+1,6): reduced 1/720*p^3 - 1/80*p^2 + 13/360*p - 1/30
+  NPGL term split d=2: reduced 1/96*p^2 - 1/48*p - 1/32
+  NPGL term split d=3: reduced 1/18*p - 2/9
+  NPGL term split d=4: reduced 1/4
+  NPGL term split d=5: reduced 4/5
+  NPGL term split d=6: reduced 1/6
+  NPGL term nonsplit d=2: reduced 1/96*p^2 - 1/24*p + 1/32
+  NPGL = 1/720*p^3 + 1/120*p^2 + 7/240*p + 173/180
+== class r=1: type-count polynomials ==
+  N_C5 = 1
+  N_D12sp = 1
+  N_D12ns = 0
+  N_S4 = 1
+  N_V4A = 1/8*p - 17/8
+  N_V4B = 1/8*p - 1/8
+  N_V4M = 0
+  N_C2s = 1/48*p^2 - 3/8*p + 161/48
+  N_C2n = 1/48*p^2 - 7/24*p + 13/48
+  splitSum = 1/48*p^2 - 1/6*p + 103/48
+  residSum = 1/24*p^2 - 1/4*p + 53/24
+  S3(2,2) = 1/12*p - 25/12
+  S3(2,0) = 1/12*p - 1/12
+  N_T1 (twisted route) = 1/720*p^3 - 1/30*p^2 + 67/240*p - 449/360
+  N_T1 (residual route) = 1/720*p^3 - 1/30*p^2 + 67/240*p - 449/360
+
+== mod-8 cancellation: component differences between pair classes (r, r+60) ==
+   (both classes share p mod 12 and p mod 5; only p mod 8 differs)
+ -- pair r=1 vs r=61 --
+  pair (1,61) G_split diff: 1/2
+  pair (1,61) splitSum diff: 1/2
+  pair (1,61) N_T1 diff (must be 0): 0
+ -- pair r=7 vs r=67 --
+  pair (7,67) G_split diff: 0
+  pair (7,67) splitSum diff: 0
+  pair (7,67) N_T1 diff (must be 0): 0
+ -- pair r=11 vs r=71 --
+  pair (11,71) G_split diff: 0
+  pair (11,71) splitSum diff: 0
+  pair (11,71) N_T1 diff (must be 0): 0
+ -- pair r=13 vs r=73 --
+  pair (13,73) G_split diff: -1/2
+  pair (13,73) splitSum diff: -1/2
+  pair (13,73) N_T1 diff (must be 0): 0
+ -- pair r=17 vs r=77 --
+  pair (17,77) G_split diff: 1/2
+  pair (17,77) splitSum diff: 1/2
+  pair (17,77) N_T1 diff (must be 0): 0
+ -- pair r=19 vs r=79 --
+  pair (19,79) G_split diff: 0
+  pair (19,79) splitSum diff: 0
+  pair (19,79) N_T1 diff (must be 0): 0
+ -- pair r=23 vs r=83 --
+  pair (23,83) G_split diff: 0
+  pair (23,83) splitSum diff: 0
+  pair (23,83) N_T1 diff (must be 0): 0
+ -- pair r=29 vs r=89 --
+  pair (29,89) G_split diff: -1/2
+  pair (29,89) splitSum diff: -1/2
+  pair (29,89) N_T1 diff (must be 0): 0
+ -- pair r=31 vs r=91 --
+  pair (31,91) G_split diff: 0
+  pair (31,91) splitSum diff: 0
+  pair (31,91) N_T1 diff (must be 0): 0
+ -- pair r=37 vs r=97 --
+  pair (37,97) G_split diff: -1/2
+  pair (37,97) splitSum diff: -1/2
+  pair (37,97) N_T1 diff (must be 0): 0
+ -- pair r=41 vs r=101 --
+  pair (41,101) G_split diff: 1/2
+  pair (41,101) splitSum diff: 1/2
+  pair (41,101) N_T1 diff (must be 0): 0
+ -- pair r=43 vs r=103 --
+  pair (43,103) G_split diff: 0
+  pair (43,103) splitSum diff: 0
+  pair (43,103) N_T1 diff (must be 0): 0
+ -- pair r=47 vs r=107 --
+  pair (47,107) G_split diff: 0
+  pair (47,107) splitSum diff: 0
+  pair (47,107) N_T1 diff (must be 0): 0
+ -- pair r=49 vs r=109 --
+  pair (49,109) G_split diff: 1/2
+  pair (49,109) splitSum diff: 1/2
+  pair (49,109) N_T1 diff (must be 0): 0
+ -- pair r=53 vs r=113 --
+  pair (53,113) G_split diff: -1/2
+  pair (53,113) splitSum diff: -1/2
+  pair (53,113) N_T1 diff (must be 0): 0
+ -- pair r=59 vs r=119 --
+  pair (59,119) G_split diff: 0
+  pair (59,119) splitSum diff: 0
+  pair (59,119) N_T1 diff (must be 0): 0
+# mod-8 sensitive constants cancel exactly between G_split and splitSum in all 16 pairs
+
+== constant-term trace: c decomposition per (p mod 12, 5|p-1) group ==
+  p mod 12 = 1:1 (representative r=1): c = 449  [G_split const 647/720 - splitSum const 103/48]
+  p mod 12 = 1:0 (representative r=13): c = 377  [G_split const -289/720 - splitSum const 31/48]
+  p mod 12 = 5:0 (representative r=17): c = 337  [G_split const -89/720 - splitSum const 13/16]
+  p mod 12 = 5:1 (representative r=41): c = 409  [G_split const 487/720 - splitSum const 29/16]
+  p mod 12 = 7:0 (representative r=7): c = 287  [G_split const -259/720 - splitSum const 7/16]
+  p mod 12 = 7:1 (representative r=31): c = 359  [G_split const 317/720 - splitSum const 23/16]
+  p mod 12 = 11:1 (representative r=11): c = 319  [G_split const 637/720 - splitSum const 85/48]
+  p mod 12 = 11:0 (representative r=23): c = 247  [G_split const 61/720 - splitSum const 37/48]
+# elapsed 27ms

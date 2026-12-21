@@ -1,0 +1,390 @@
+{
+ "items": {
+  "K1472-constant-intersection-spectrum.md": {
+   "file": "K1472-constant-intersection-spectrum.md",
+   "errors": [],
+   "warnings": [],
+   "fields": {
+    "id": "K1472",
+    "title": "定値交差スペクトル（CIS）— 2-設計は天井に届かない：中間の天井達成は 2-設計でない盤に限る",
+    "kind": "proposition",
+    "status": "computed",
+    "topics": [
+     "geometry",
+     "statistics",
+     "maximum-safe",
+     "certificates"
+    ],
+    "aliases": [
+     "constant-intersection spectrum of a board",
+     "2-designs have trivial constant-intersection spectrum",
+     "ceiling attainment requires leaving the 2-design class"
+    ],
+    "relations": [
+     {
+      "type": "depends_on",
+      "target": "K1470",
+      "note": "GQ の天井補題（|S| <= s·b/r、等号は全ブロックがちょうど s 点）"
+     },
+     {
+      "type": "related",
+      "target": "K1471",
+      "note": "W(3,3) の t=2（432 個のヘミシステム）は CIS の非自明な要素"
+     },
+     {
+      "type": "related",
+      "target": "K1365",
+      "note": "t = k−1 の定値交差はブロッキング集合の言語でも書ける"
+     },
+     {
+      "type": "related",
+      "target": "K1466",
+      "note": "一様盤のブロッキング数表と同じ「天井」の枠組み"
+     }
+    ],
+    "artifacts": [
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/independent_lit/LIT.md",
+      "role": "source",
+      "note": "m-ovoid・hemisystem・spectral problem の文献整理（Bamberg–Law–Penttila 2009、CCE-M 2008）"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+      "role": "certificate",
+      "note": "doily・W(3,3)・W(3,5) の rank と余階数（10/25/91、5/15/65）"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/independent_misc/result.json",
+      "role": "certificate",
+      "note": "M(3)・M(5)・3x3 rook・2x2x2 cube・AG(3,2)・AG(4,2) の CIS と rank"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_small_boards.py",
+      "role": "solver",
+      "note": "小盤 7 種の定値交差集合の完全列挙（単位伝播つき DFS）"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/output/cis_small_boards.json",
+      "role": "data",
+      "note": "各盤の t ごとの解数とスペクトル"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+      "role": "solver",
+      "note": "接続行列の有理階数と doily・W(3,3)・rook 盤のスペクトル"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/output/cis_ranks.json",
+      "role": "data",
+      "note": "階数・余階数・スペクトル・解数の表"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-20261201/independent_w34/result.json",
+      "role": "certificate",
+      "note": "W(3,4) の完全な CIS（1, 120, 28,800, 28,800, 120, 1）と rank 51・余階数 34"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-20261201/independent_w37/result.json",
+      "role": "certificate",
+      "note": "W(3,7) の 4-ovoid（200 点、全 400 直線ちょうど 4 点）の構成と検証、rank 225・余階数 175"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/independent_theory/THEORY.md",
+      "role": "verifier",
+      "note": "3 つの証明（判定条件・設計障害・GQ の余階数）と 7 盤の数値照合（不一致 0）"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/independent_w24/result.json",
+      "role": "certificate",
+      "note": "W_24 の rank 24（フルランク）と、モーメントによる t=1..7 の排除"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/independent_w2223/result.json",
+      "role": "certificate",
+      "note": "W_22 と W_23 の自明スペクトル（A^T A の正定値性による）"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/independent_small_designs/result.json",
+      "role": "certificate",
+      "note": "W_11（4-(11,5,1)）・W_12（S(5,6,12)）・AG(3,2)・AG(4,2) の自明スペクトル"
+     }
+    ]
+   },
+   "k_refs": [
+    "1470",
+    "1473"
+   ],
+   "n_artifacts": 13,
+   "n_relations": 4
+  },
+  "K1473-w35-two-ovoid.md": {
+   "file": "K1473-w35-two-ovoid.md",
+   "errors": [],
+   "warnings": [],
+   "fields": {
+    "id": "K1473",
+    "title": "W(3,5) に 2-ovoid（52 点、全 156 直線とちょうど 2 点で交わる）を構成 — CIS(W(3,5)) = {0,2,3,4,6}",
+    "kind": "computation",
+    "status": "computed",
+    "topics": [
+     "geometry",
+     "certificates",
+     "statistics"
+    ],
+    "aliases": [
+     "2-ovoid of W(3,5)",
+     "constant-intersection spectrum of W(3,5)",
+     "m-ovoids of W(3,5) beyond the hemisystem"
+    ],
+    "relations": [
+     {
+      "type": "related",
+      "target": "K1476",
+      "note": "W(3,5) の m=3 の全数 605,800,000（本項の m=2 の全数 4,950,000 と対）"
+     },
+     {
+      "type": "depends_on",
+      "target": "K1472",
+      "note": "定値交差スペクトル CIS の定義と 2-設計の障害定理"
+     },
+     {
+      "type": "related",
+      "target": "K1471",
+      "note": "W(3,3) では m=2 が唯一の非自明な m 値（432 個が単一軌道）で、奇 q の偶数 m の存在と対比される"
+     },
+     {
+      "type": "related",
+      "target": "K1470",
+      "note": "GQ の天井補題（|S| <= s(q^2+1)、等号は全直線がちょうど s 点）"
+     }
+    ],
+    "artifacts": [
+     {
+      "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+      "role": "data",
+      "note": "W(3,5) の 3-ovoid 全数 605,800,000（点安定群 30,000 の 228 軌道による完全数え上げ）"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-20261201/independent_lit/LIT.md",
+      "role": "source",
+      "note": "Bamberg–Law–Penttila 2009 定理 5.1・系 5.2（奇 q の 2-ovoid）と CCE-M 2008 の整理"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/output/w35_ovoid.json",
+      "role": "certificate",
+      "note": "構成した 52 点 2-ovoid（点インデックスと直線交差ヒストグラム {2:156}）"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-20261201/output/w35_2ovoid_characterisation.json",
+      "role": "data",
+      "note": "平面交差の 2 値性（7 が 52 面、12 が 104 面）と内部共線次数 6・誘導グラフ 52 頂点 156 辺"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/scripts/cis_ranks.py",
+      "role": "solver",
+      "note": "W(3,5) 盤の構成と厳密 t 点交差ソルバ（単位伝播つき DFS）"
+     },
+     {
+      "path": "research/experiments/cis-constant-intersection-20261201/independent_gq/result.json",
+      "role": "certificate",
+      "note": "W(3,5) の rank 91・余階数 65 = 固有値 −6 の重複度、t=1 が空、t=2,3,4 に解あり"
+     },
+     {
+      "path": "research/experiments/w33-hemisystem-20261201/independent_q5/result.json",
+      "role": "certificate",
+      "note": "78 点の 3-ovoid（各直線ちょうど 3 点）を MILP で構成した独立実装"
+     }
+    ]
+   },
+   "k_refs": [
+    "1472",
+    "1476"
+   ],
+   "n_artifacts": 7,
+   "n_relations": 4
+  },
+  "K1474-w37-three-ovoid-search.md": {
+   "file": "K1474-w37-three-ovoid-search.md",
+   "errors": [],
+   "warnings": [],
+   "fields": {
+    "id": "K1474",
+    "title": "W(3,7) の 3-ovoid は見つからない — F = 32 の局所極小とスペクトル恒等式 F = (16/25)(|S|−150)² + 56‖w₆‖²",
+    "kind": "computation",
+    "status": "computed",
+    "topics": [
+     "geometry",
+     "search-methods",
+     "statistics",
+     "certificates"
+    ],
+    "aliases": [
+     "no 3-ovoid of W(3,7) found",
+     "spectral identity for the m-ovoid penalty",
+     "localised near-misses for a hypothetical 3-ovoid"
+    ],
+    "relations": [
+     {
+      "type": "depends_on",
+      "target": "K1472",
+      "note": "CIS の枠組み（m-ovoid の存在問題）と rank/余階数の公式"
+     },
+     {
+      "type": "related",
+      "target": "K1473",
+      "note": "同じ手法で作った W(3,5) の 2-ovoid と W(3,7) の 2-ovoid"
+     },
+     {
+      "type": "related",
+      "target": "K1470",
+      "note": "GQ の天井補題（m(q²+1) 点というサイズの強制）"
+     }
+    ],
+    "artifacts": [
+     {
+      "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w39/result.json",
+      "role": "data",
+      "note": "W(3,9) の m=3 探索（128 シード・768M ステップ、F=0 なし、最良 F=80）と m=5/m=4 の対照"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/result.json",
+      "role": "data",
+      "note": "272 シードの m=3 探索（全 F=32）、近接解 282 個の構造、スペクトル恒等式"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/search.c",
+      "role": "solver",
+      "note": "z = 2x−1 上のタブー探索（増分更新、tenure 8–24、aspiration、kick）"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m3/SUMMARY.md",
+      "role": "data",
+      "note": "手法・近接解の分類・副次の完全 DFS の結果"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-class-20261201/independent_w37_m2/result.json",
+      "role": "certificate",
+      "note": "W(3,7) の 2-ovoid（100 点）の明示証明書（既知存在の再構成）"
+     }
+    ]
+   },
+   "k_refs": [],
+   "n_artifacts": 5,
+   "n_relations": 3
+  },
+  "K1475-moment-sieve-negative.md": {
+   "file": "K1475-moment-sieve-negative.md",
+   "errors": [],
+   "warnings": [],
+   "fields": {
+    "id": "K1475",
+    "title": "m-ovoid の平面交差モーメント筛（j ≤ 4）は何も排除しない — 非存在の障害はモーメントの外にある",
+    "kind": "computation",
+    "status": "computed",
+    "topics": [
+     "geometry",
+     "statistics",
+     "search-methods"
+    ],
+    "aliases": [
+     "plane-intersection moment sieve for m-ovoids",
+     "moments up to order four give no obstruction"
+    ],
+    "relations": [
+     {
+      "type": "related",
+      "target": "K1474",
+      "note": "W(3,7) の 3-ovoid 探索の失敗。その説明にモーメントは使えない"
+     },
+     {
+      "type": "depends_on",
+      "target": "K1472",
+      "note": "m-ovoid の存在問題（CIS）と 2-設計の障害定理"
+     },
+     {
+      "type": "related",
+      "target": "K1473",
+      "note": "W(3,5) の 2-ovoid の平面交差が 2 値 {7,12} であること"
+     }
+    ],
+    "artifacts": [
+     {
+      "path": "research/experiments/m-ovoid-moment-sieve-20261201/scripts/moment_sieve.py",
+      "role": "solver",
+      "note": "q ∈ {3,5,7,9,11} と全 m について j=1..4 のモーメント恒等式と上下界を厳密有理数で検査"
+     },
+     {
+      "path": "research/experiments/m-ovoid-moment-sieve-20261201/output/moment_sieve.json",
+      "role": "data",
+      "note": "全 (q,m) の t3・下界・M4 と flags（空）"
+     }
+    ]
+   },
+   "k_refs": [
+    "1474"
+   ],
+   "n_artifacts": 2,
+   "n_relations": 3
+  },
+  "K1476-w35-complete-movoid-census.md": {
+   "file": "K1476-w35-complete-movoid-census.md",
+   "errors": [],
+   "warnings": [],
+   "fields": {
+    "id": "K1476",
+    "title": "W(3,5) の m-ovoid 完全国勢 — m=2 が 4,950,000 個、m=3 が 605,800,000 個（文献の 8192 は極一部）",
+    "kind": "computation",
+    "status": "computed",
+    "topics": [
+     "geometry",
+     "statistics",
+     "certificates"
+    ],
+    "aliases": [
+     "complete m-ovoid census of W(3,5)",
+     "605800000 3-ovoids",
+     "regulus partitions do not exhaust the 3-ovoids"
+    ],
+    "relations": [
+     {
+      "type": "related",
+      "target": "K1473",
+      "note": "m=2 の全数 4,950,000 と軌道・クラス"
+     },
+     {
+      "type": "related",
+      "target": "K1475",
+      "note": "モーメント筛は存在を判定しない（この国勢は全数探索による）"
+     },
+     {
+      "type": "depends_on",
+      "target": "K1472",
+      "note": "CIS の枠組み（W(3,5) の CIS は {0,2,3,4,6}）"
+     }
+    ],
+    "artifacts": [
+     {
+      "path": "research/experiments/m-ovoid-moment-sieve-20261201/independent_w35_m3/result.json",
+      "role": "data",
+      "note": "3-ovoid の全数 605,800,000（1 点を通る 302,900,000）と不変量サンプル"
+     },
+     {
+      "path": "research/experiments/w35-2ovoid-class-20261201/independent_count/result.json",
+      "role": "data",
+      "note": "m=2 の全数 4,950,000（1 点を通る 1,650,000）"
+     }
+    ]
+   },
+   "k_refs": [
+    "1474"
+   ],
+   "n_artifacts": 2,
+   "n_relations": 3
+  }
+ },
+ "summary": {
+  "n_items": 5,
+  "items_with_errors": [],
+  "items_with_warnings": []
+ }
+}

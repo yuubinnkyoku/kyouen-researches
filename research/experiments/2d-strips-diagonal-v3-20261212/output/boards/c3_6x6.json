@@ -1,0 +1,50 @@
+{
+ "a": 6,
+ "b": 6,
+ "n": 36,
+ "nCol": 234,
+ "nCirc": 2257,
+ "levels": [
+  {
+   "T": 12,
+   "status": "UNSAT",
+   "nodes": 5881872,
+   "ms": 780
+  },
+  {
+   "T": 11,
+   "status": "SAT",
+   "nodes": 11773,
+   "ms": 6,
+   "witness": [
+    0,
+    1,
+    2,
+    7,
+    19,
+    21,
+    27,
+    29,
+    32,
+    33,
+    34
+   ],
+   "witnessOrig": [
+    0,
+    1,
+    2,
+    7,
+    19,
+    21,
+    27,
+    29,
+    32,
+    33,
+    34
+   ],
+   "verified3d": true
+  }
+ ],
+ "reordered": false,
+ "capacity": 11
+}

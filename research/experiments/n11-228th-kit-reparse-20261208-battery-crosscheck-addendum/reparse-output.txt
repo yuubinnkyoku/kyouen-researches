@@ -1,0 +1,9 @@
+G1 parts 44813+44813=89626 bytes
+G2/G3 gate: 55 rows, win=[1509, 1512, 1538, 1544, 1557], loss=50, indef=[]
+G4 third: 55 rows parsed, resolved=53, third-indef=[1538, 1560]
+G5 results CSV: all per-row verdicts/caps/nodes re-derived identically
+G6 two-impl: measured=53 agree=53 disagree=[] gate-only=[1538, 1560]
+G7 facts/queue/input: keys+legal agree
+G8 k18cal: gate passes=2 unique=1 third=ok
+G9 external 60M battery (230th kit, main, sha-pinned): r1538 WIN @31,141,527 pair-ok=True, r1560 LOSS @31,649,011 pair-ok=True, gate-agree=True
+REPARSE_BAD=0

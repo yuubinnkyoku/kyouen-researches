@@ -1,0 +1,78 @@
+{
+ "all_pass": true,
+ "total": 6,
+ "failed": 0,
+ "checks": [
+  {
+   "check": "V1_q9_six_arcs_and_witness_complete",
+   "pass": true,
+   "detail": {
+    "n": 6,
+    "witness_is_arc": true,
+    "n_points": 91
+   }
+  },
+  {
+   "check": "V2_q9_stab60_census_A5",
+   "pass": true,
+   "detail": {
+    "order": 60,
+    "census": {
+     "1": 1,
+     "2": 15,
+     "3": 20,
+     "5": 24
+    },
+    "transitive": true,
+    "point_stab": 10,
+    "point_stab_inv": 5
+   }
+  },
+  {
+   "check": "V3_q9_simple_and_cyc5",
+   "pass": true,
+   "detail": {
+    "normals": [
+     1,
+     60
+    ],
+    "cyc5_all_5_1": true,
+    "n_cyc5": 24
+   }
+  },
+  {
+   "check": "V4_q8_45_arcs_stab24_S4",
+   "pass": true,
+   "detail": {
+    "n": 45
+   }
+  },
+  {
+   "check": "V5_q8_census_S4",
+   "pass": true,
+   "detail": {
+    "order": 24,
+    "census": {
+     "1": 1,
+     "2": 9,
+     "3": 8,
+     "4": 6
+    },
+    "normals": [
+     1,
+     4,
+     12,
+     24
+    ]
+   }
+  },
+  {
+   "check": "V6_orbit_stabilizer_exact",
+   "pass": true,
+   "detail": {
+    "q9": "42456960 = 707616*60",
+    "q8": "16482816 = 686784*24; 2060352 = 3*686784"
+   }
+  }
+ ]
+}

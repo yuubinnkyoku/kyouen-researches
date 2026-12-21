@@ -1,0 +1,22 @@
+q=5 pencil family (family_pencil_bm.py 5 board5_kit.txt)
+instances per k: see PROOF.md; total instances: 140400 (all machine-verified blocking via line bitmasks)
+distinct point sets: 50700
+sets containing point 0: 9425
+sha256(family_q5.json) = 509635d93d1efef6b2a9a2e67889a1cd4229ccdb3571624ec218141192cdbd48 (6416150 bytes; too large for repo, regenerate with: python3 family_pencil_bm.py 5 boards/board_q5.txt)
+
+orbit-target table (Stab(0) pair-orbits on points 1..155, cf. outputs/orbits_q5.txt):
+  triple {0,a,b}   |O_i|   n_i = #family sets containing {0,a,b}
+  {0,1,2}   60    165
+  {0,1,6}   750   0
+  {0,1,31}  375   0
+  {0,1,56}  3000  150
+  {0,6,7}   125   615
+  {0,6,8}   125   615
+  {0,6,11}  1500  150
+  {0,6,12}  3000  454
+  {0,6,13}  3000  454
+
+identity: sum_i |O_i|*n_i = 3562650 = 9425*C(28,2) = 9425*378  [EXACT]
+(double-counts pairs {a,b} subset W\{0} over family sets W containing 0)
+
+k-profiles of the 106 published witnesses: 22 have decompositions with k in {1,4}; 84 with k in {2,3} (classify_k.py)

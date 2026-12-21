@@ -1,0 +1,272 @@
+leftover = 173, uncovered = 67
+R1: sporadic m<=4: 16; m>=5: 51 with m in [6..26]; uncovered in [27,110]: 0
+R2: grammar replays: 10568, step errors: 0, distinct intermediates: 240778
+R2: uncovered states that are grammar intermediates: 0 / 67
+R3: inc/cap ratios of the 51: min=0.455 max=1.000, >=0.70: 44, inc==cap: 3
+R4: Type A (b3 ends at 4m): 45, Type B: 6
+R4: fixed-b1 families (A,B,C,E,F) -> instances:
+   D(-3, -3, -1, 4, 10): 5 states [13, 16, 19, 22, 25]
+   D(-3, -2, 0, 4, 11): 4 states [14, 17, 20, 23]
+   D(-3, -1, 1, 4, 12): 4 states [15, 18, 21, 24]
+   D(-4, -3, 0, 4, 13): 3 states [16, 19, 22]
+   D(-4, -4, -1, 4, 11): 3 states [17, 20, 23]
+   D(-5, -5, -1, 4, 12): 2 states [18, 21]
+   D(-4, -2, 1, 4, 15): 2 states [18, 21]
+   D(-3, 0, 2, 4, 13): 2 states [19, 22]
+   D(-2, 0, 2, 3, 5): 1 states [11]
+   D(-4, -3, -1, 5, 17): 1 states [14]
+   D(-3, -1, 2, 3, 8): 1 states [14]
+   D(-2, 1, 3, 3, 5): 1 states [14]
+   D(-5, -4, -1, 5, 19): 1 states [16]
+   D(-5, -4, -2, 6, 23): 1 states [17]
+   D(-4, -4, -2, 5, 17): 1 states [17]
+   D(-4, -2, 2, 3, 11): 1 states [17]
+   D(-2, 2, 4, 3, 5): 1 states [17]
+   D(-5, -4, 0, 4, 15): 1 states [18]
+   D(-4, -3, -1, 5, 18): 1 states [18]
+   D(-3, 0, 3, 3, 9): 1 states [18]
+   D(-6, -6, -1, 4, 13): 1 states [19]
+   D(-4, -2, 0, 5, 19): 1 states [19]
+   D(-7, -7, -1, 4, 14): 1 states [20]
+   D(-2, 3, 5, 3, 5): 1 states [20]
+   D(-4, -4, -2, 5, 18): 1 states [21]
+   D(-3, 1, 4, 3, 10): 1 states [22]
+   D(-2, 4, 6, 3, 5): 1 states [23]
+   D(-2, 5, 7, 3, 5): 1 states [26]
+   fixed-b1 matched: 45 / 45
+R4: sliding-b1 families (A,u1,u2,E,F) -> instances:
+   Ds(-2, 2, 0, 3, 5): 6 states [11, 14, 17, 20, 23, 26]
+   Ds(-3, 4, 2, 4, 10): 1 states [13]
+   Ds(-4, 2, 0, 5, 17): 1 states [14]
+   Ds(-3, 3, 1, 4, 11): 1 states [14]
+   Ds(-3, 3, 0, 3, 8): 1 states [14]
+   Ds(-3, 2, 0, 4, 12): 1 states [15]
+   Ds(-5, 3, 0, 5, 19): 1 states [16]
+   Ds(-4, 4, 1, 4, 13): 1 states [16]
+   Ds(-3, 5, 3, 4, 10): 1 states [16]
+   Ds(-5, 2, 0, 6, 23): 1 states [17]
+   Ds(-4, 4, 2, 5, 17): 1 states [17]
+   Ds(-4, 6, 3, 4, 11): 1 states [17]
+   Ds(-4, 4, 0, 3, 11): 1 states [17]
+   Ds(-3, 4, 2, 4, 11): 1 states [17]
+   Ds(-5, 7, 3, 4, 12): 1 states [18]
+   Ds(-5, 5, 1, 4, 15): 1 states [18]
+   Ds(-4, 3, 1, 5, 18): 1 states [18]
+   Ds(-4, 3, 0, 4, 15): 1 states [18]
+   Ds(-3, 3, 1, 4, 12): 1 states [18]
+   Ds(-3, 3, 0, 3, 9): 1 states [18]
+   Ds(-6, 8, 3, 4, 13): 1 states [19]
+   Ds(-4, 5, 2, 4, 13): 1 states [19]
+   Ds(-4, 2, 0, 5, 19): 1 states [19]
+   Ds(-3, 6, 4, 4, 10): 1 states [19]
+   Ds(-3, 2, 0, 4, 13): 1 states [19]
+   Ds(-7, 9, 3, 4, 14): 1 states [20]
+   Ds(-4, 7, 4, 4, 11): 1 states [20]
+   Ds(-3, 5, 3, 4, 11): 1 states [20]
+   Ds(-5, 8, 4, 4, 12): 1 states [21]
+   Ds(-4, 5, 3, 5, 18): 1 states [21]
+   Ds(-4, 4, 1, 4, 15): 1 states [21]
+   Ds(-3, 4, 2, 4, 12): 1 states [21]
+   Ds(-4, 6, 3, 4, 13): 1 states [22]
+   Ds(-3, 7, 5, 4, 10): 1 states [22]
+   Ds(-3, 3, 1, 4, 13): 1 states [22]
+   Ds(-3, 3, 0, 3, 10): 1 states [22]
+   Ds(-4, 8, 5, 4, 11): 1 states [23]
+   Ds(-3, 6, 4, 4, 11): 1 states [23]
+   Ds(-3, 5, 3, 4, 12): 1 states [24]
+   Ds(-3, 8, 6, 4, 10): 1 states [25]
+   sliding-b1 matched: 45 / 45
+R4: Type B states:
+   m=6 [[-1, 2], [5, 23], [26, 26]]
+   m=8 [[-2, 0], [4, 31], [33, 33]]
+   m=8 [[-1, 3], [6, 31], [34, 34]]
+   m=11 [[-3, -1], [4, 43], [45, 45]]
+   m=11 [[-2, 1], [5, 43], [45, 45]]
+   m=14 [[-2, 2], [6, 55], [57, 57]]
+R5: D(-7, -7, -1, 4, 14): valid members in range: 34, visible: 4, in census: 4
+R5: D(-6, -6, -1, 4, 13): valid members in range: 34, visible: 4, in census: 4
+R5: D(-5, -5, -1, 4, 12): valid members in range: 34, visible: 5, in census: 5
+R5: D(-5, -4, -2, 6, 23): valid members in range: 32, visible: 1, in census: 1
+  BICONDITIONAL FAIL D(-5, -4, -1, 5, 19) t=0 m=19 inc=373 vis=True in_c=False
+R5: D(-5, -4, -1, 5, 19): valid members in range: 32, visible: 2, in census: 1
+R5: D(-5, -4, 0, 4, 15): valid members in range: 32, visible: 2, in census: 2
+  BICONDITIONAL FAIL D(-4, -4, -2, 5, 17) t=-2 m=11 inc=136 vis=True in_c=False
+  BICONDITIONAL FAIL D(-4, -4, -2, 5, 17) t=-1 m=14 inc=203 vis=True in_c=False
+  BICONDITIONAL FAIL D(-4, -4, -2, 5, 17) t=1 m=20 inc=367 vis=True in_c=False
+R5: D(-4, -4, -2, 5, 17): valid members in range: 34, visible: 4, in census: 1
+  BICONDITIONAL FAIL D(-4, -4, -2, 5, 18) t=-2 m=12 inc=159 vis=True in_c=False
+  BICONDITIONAL FAIL D(-4, -4, -2, 5, 18) t=-1 m=15 inc=232 vis=True in_c=False
+  BICONDITIONAL FAIL D(-4, -4, -2, 5, 18) t=0 m=18 inc=315 vis=True in_c=False
+R5: D(-4, -4, -2, 5, 18): valid members in range: 33, visible: 4, in census: 1
+R5: D(-4, -4, -1, 4, 11): valid members in range: 35, visible: 6, in census: 6
+  BICONDITIONAL FAIL D(-4, -3, -1, 5, 17) t=0 m=17 inc=285 vis=True in_c=False
+  BICONDITIONAL FAIL D(-4, -3, -1, 5, 17) t=1 m=20 inc=372 vis=True in_c=False
+R5: D(-4, -3, -1, 5, 17): valid members in range: 33, visible: 3, in census: 1
+  BICONDITIONAL FAIL D(-4, -3, -1, 5, 18) t=-1 m=15 inc=237 vis=True in_c=False
+  BICONDITIONAL FAIL D(-4, -3, -1, 5, 18) t=1 m=21 inc=413 vis=True in_c=False
+R5: D(-4, -3, -1, 5, 18): valid members in range: 32, visible: 3, in census: 1
+R5: D(-4, -3, 0, 4, 13): valid members in range: 33, visible: 4, in census: 4
+R5: D(-4, -2, 0, 5, 19): valid members in range: 31, visible: 1, in census: 1
+R5: D(-4, -2, 1, 4, 15): valid members in range: 31, visible: 2, in census: 2
+  BICONDITIONAL FAIL D(-4, -2, 2, 3, 11) t=3 m=20 inc=387 vis=True in_c=False
+R5: D(-4, -2, 2, 3, 11): valid members in range: 32, visible: 2, in census: 1
+R5: D(-3, -3, -1, 4, 10): valid members in range: 35, visible: 7, in census: 7
+R5: D(-3, -2, 0, 4, 11): valid members in range: 34, visible: 5, in census: 5
+R5: D(-3, -1, 1, 4, 12): valid members in range: 32, visible: 4, in census: 4
+  BICONDITIONAL FAIL D(-3, -1, 2, 3, 8) t=3 m=17 inc=261 vis=True in_c=False
+  BICONDITIONAL FAIL D(-3, -1, 2, 3, 8) t=4 m=20 inc=352 vis=True in_c=False
+  BICONDITIONAL FAIL D(-3, -1, 2, 3, 8) t=5 m=23 inc=457 vis=True in_c=False
+R5: D(-3, -1, 2, 3, 8): valid members in range: 33, visible: 4, in census: 1
+R5: D(-3, 0, 2, 4, 13): valid members in range: 31, visible: 2, in census: 2
+  BICONDITIONAL FAIL D(-3, 0, 3, 3, 9) t=4 m=21 inc=389 vis=True in_c=False
+R5: D(-3, 0, 3, 3, 9): valid members in range: 31, visible: 2, in census: 1
+R5: D(-3, 1, 4, 3, 10): valid members in range: 30, visible: 1, in census: 1
+  BICONDITIONAL FAIL D(-2, 0, 2, 3, 5) t=3 m=14 inc=159 vis=True in_c=False
+  BICONDITIONAL FAIL D(-2, 0, 2, 3, 5) t=4 m=17 inc=232 vis=True in_c=False
+  BICONDITIONAL FAIL D(-2, 0, 2, 3, 5) t=5 m=20 inc=319 vis=True in_c=False
+  BICONDITIONAL FAIL D(-2, 0, 2, 3, 5) t=6 m=23 inc=420 vis=True in_c=False
+R5: D(-2, 0, 2, 3, 5): valid members in range: 34, visible: 5, in census: 1
+  BICONDITIONAL FAIL D(-2, 1, 3, 3, 5) t=4 m=17 inc=229 vis=True in_c=False
+  BICONDITIONAL FAIL D(-2, 1, 3, 3, 5) t=5 m=20 inc=316 vis=True in_c=False
+  BICONDITIONAL FAIL D(-2, 1, 3, 3, 5) t=6 m=23 inc=417 vis=True in_c=False
+R5: D(-2, 1, 3, 3, 5): valid members in range: 33, visible: 4, in census: 1
+  BICONDITIONAL FAIL D(-2, 2, 4, 3, 5) t=5 m=20 inc=311 vis=True in_c=False
+  BICONDITIONAL FAIL D(-2, 2, 4, 3, 5) t=6 m=23 inc=412 vis=True in_c=False
+R5: D(-2, 2, 4, 3, 5): valid members in range: 32, visible: 3, in census: 1
+  BICONDITIONAL FAIL D(-2, 3, 5, 3, 5) t=6 m=23 inc=405 vis=True in_c=False
+  BICONDITIONAL FAIL D(-2, 3, 5, 3, 5) t=7 m=26 inc=520 vis=True in_c=False
+R5: D(-2, 3, 5, 3, 5): valid members in range: 31, visible: 3, in census: 1
+  BICONDITIONAL FAIL D(-2, 4, 6, 3, 5) t=7 m=26 inc=511 vis=True in_c=False
+R5: D(-2, 4, 6, 3, 5): valid members in range: 30, visible: 2, in census: 1
+R5: D(-2, 5, 7, 3, 5): valid members in range: 29, visible: 1, in census: 1
+R5: Ds(-7, 9, 3, 4, 14): valid members in range: 31, visible: 1, in census: 1
+R5: Ds(-6, 8, 3, 4, 13): valid members in range: 31, visible: 1, in census: 1
+  BICONDITIONAL FAIL Ds(-5, 2, 0, 6, 23) t=-3 m=14 inc=225 vis=True in_c=False
+R5: Ds(-5, 2, 0, 6, 23): valid members in range: 33, visible: 2, in census: 1
+  BICONDITIONAL FAIL Ds(-5, 3, 0, 5, 19) t=-2 m=13 inc=193 vis=True in_c=False
+R5: Ds(-5, 3, 0, 5, 19): valid members in range: 33, visible: 2, in census: 1
+  BICONDITIONAL FAIL Ds(-5, 5, 1, 4, 15) t=0 m=15 inc=237 vis=True in_c=False
+R5: Ds(-5, 5, 1, 4, 15): valid members in range: 32, visible: 2, in census: 1
+  BICONDITIONAL FAIL Ds(-5, 7, 3, 4, 12) t=3 m=21 inc=405 vis=True in_c=False
+R5: Ds(-5, 7, 3, 4, 12): valid members in range: 31, visible: 2, in census: 1
+R5: Ds(-5, 8, 4, 4, 12): valid members in range: 30, visible: 1, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 2, 0, 5, 17) t=-2 m=11 inc=136 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 2, 0, 5, 17) t=0 m=17 inc=288 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 2, 0, 5, 17) t=1 m=20 inc=376 vis=True in_c=False
+R5: Ds(-4, 2, 0, 5, 17): valid members in range: 34, visible: 4, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 2, 0, 5, 19) t=-2 m=13 inc=184 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 2, 0, 5, 19) t=-1 m=16 inc=268 vis=True in_c=False
+R5: Ds(-4, 2, 0, 5, 19): valid members in range: 33, visible: 3, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 3, 0, 4, 15) t=-1 m=12 inc=156 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 3, 0, 4, 15) t=0 m=15 inc=236 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 3, 0, 4, 15) t=2 m=21 inc=420 vis=True in_c=False
+R5: Ds(-4, 3, 0, 4, 15): valid members in range: 33, visible: 4, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 3, 1, 5, 18) t=-1 m=15 inc=232 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 3, 1, 5, 18) t=1 m=21 inc=416 vis=True in_c=False
+R5: Ds(-4, 3, 1, 5, 18): valid members in range: 32, visible: 3, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 4, 0, 3, 11) t=0 m=11 inc=132 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 4, 0, 3, 11) t=1 m=14 inc=208 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 4, 0, 3, 11) t=3 m=20 inc=384 vis=True in_c=False
+R5: Ds(-4, 4, 0, 3, 11): valid members in range: 34, visible: 4, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 4, 1, 4, 13) t=0 m=13 inc=172 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 4, 1, 4, 13) t=2 m=19 inc=340 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 4, 1, 4, 13) t=3 m=22 inc=436 vis=True in_c=False
+R5: Ds(-4, 4, 1, 4, 13): valid members in range: 33, visible: 4, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 4, 1, 4, 15) t=0 m=15 inc=228 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 4, 1, 4, 15) t=1 m=18 inc=320 vis=True in_c=False
+R5: Ds(-4, 4, 1, 4, 15): valid members in range: 32, visible: 3, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 4, 2, 5, 17) t=1 m=20 inc=372 vis=True in_c=False
+R5: Ds(-4, 4, 2, 5, 17): valid members in range: 32, visible: 2, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 5, 2, 4, 13) t=1 m=16 inc=244 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 5, 2, 4, 13) t=3 m=22 inc=436 vis=True in_c=False
+R5: Ds(-4, 5, 2, 4, 13): valid members in range: 32, visible: 3, in census: 1
+R5: Ds(-4, 5, 3, 5, 18): valid members in range: 30, visible: 1, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 6, 3, 4, 11) t=3 m=20 inc=348 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-4, 6, 3, 4, 11) t=4 m=23 inc=448 vis=True in_c=False
+R5: Ds(-4, 6, 3, 4, 11): valid members in range: 32, visible: 3, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 6, 3, 4, 13) t=2 m=19 inc=328 vis=True in_c=False
+R5: Ds(-4, 6, 3, 4, 13): valid members in range: 31, visible: 2, in census: 1
+  BICONDITIONAL FAIL Ds(-4, 7, 4, 4, 11) t=4 m=23 inc=444 vis=True in_c=False
+R5: Ds(-4, 7, 4, 4, 11): valid members in range: 31, visible: 2, in census: 1
+R5: Ds(-4, 8, 5, 4, 11): valid members in range: 30, visible: 1, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 12) t=-1 m=9 inc=86 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 12) t=0 m=12 inc=143 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 12) t=2 m=18 inc=287 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 12) t=3 m=21 inc=374 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 12) t=4 m=24 inc=471 vis=True in_c=False
+R5: Ds(-3, 2, 0, 4, 12): valid members in range: 34, visible: 6, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 13) t=-1 m=10 inc=105 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 13) t=0 m=13 inc=168 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 13) t=1 m=16 inc=241 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 2, 0, 4, 13) t=3 m=22 inc=417 vis=True in_c=False
+R5: Ds(-3, 2, 0, 4, 13): valid members in range: 34, visible: 5, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 8) t=0 m=8 inc=68 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 8) t=1 m=11 inc=121 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 8) t=3 m=17 inc=257 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 8) t=4 m=20 inc=340 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 8) t=5 m=23 inc=433 vis=True in_c=False
+R5: Ds(-3, 3, 0, 3, 8): valid members in range: 35, visible: 6, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 9) t=0 m=9 inc=85 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 9) t=1 m=12 inc=144 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 9) t=2 m=15 inc=213 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 9) t=4 m=21 inc=381 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 9) t=5 m=24 inc=480 vis=True in_c=False
+R5: Ds(-3, 3, 0, 3, 9): valid members in range: 34, visible: 6, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 10) t=0 m=10 inc=104 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 10) t=1 m=13 inc=169 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 10) t=2 m=16 inc=244 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 0, 3, 10) t=3 m=19 inc=329 vis=True in_c=False
+R5: Ds(-3, 3, 0, 3, 10): valid members in range: 34, visible: 5, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 11) t=0 m=11 inc=117 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 11) t=2 m=17 inc=253 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 11) t=3 m=20 inc=336 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 11) t=4 m=23 inc=429 vis=True in_c=False
+R5: Ds(-3, 3, 1, 4, 11): valid members in range: 34, visible: 5, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 12) t=0 m=12 inc=140 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 12) t=1 m=15 inc=209 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 12) t=3 m=21 inc=377 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 12) t=4 m=24 inc=476 vis=True in_c=False
+R5: Ds(-3, 3, 1, 4, 12): valid members in range: 33, visible: 5, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 13) t=0 m=13 inc=165 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 13) t=1 m=16 inc=240 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 3, 1, 4, 13) t=2 m=19 inc=325 vis=True in_c=False
+R5: Ds(-3, 3, 1, 4, 13): valid members in range: 33, visible: 4, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 10) t=2 m=16 inc=219 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 10) t=3 m=19 inc=298 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 10) t=4 m=22 inc=387 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 10) t=5 m=25 inc=486 vis=True in_c=False
+R5: Ds(-3, 4, 2, 4, 10): valid members in range: 33, visible: 5, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 11) t=1 m=14 inc=177 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 11) t=3 m=20 inc=337 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 11) t=4 m=23 inc=432 vis=True in_c=False
+R5: Ds(-3, 4, 2, 4, 11): valid members in range: 33, visible: 4, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 12) t=1 m=15 inc=206 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 12) t=2 m=18 inc=287 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 4, 2, 4, 12) t=4 m=24 inc=479 vis=True in_c=False
+R5: Ds(-3, 4, 2, 4, 12): valid members in range: 32, visible: 4, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 5, 3, 4, 10) t=3 m=19 inc=297 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 5, 3, 4, 10) t=4 m=22 inc=388 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 5, 3, 4, 10) t=5 m=25 inc=489 vis=True in_c=False
+R5: Ds(-3, 5, 3, 4, 10): valid members in range: 32, visible: 4, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 5, 3, 4, 11) t=2 m=17 inc=249 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 5, 3, 4, 11) t=4 m=23 inc=433 vis=True in_c=False
+R5: Ds(-3, 5, 3, 4, 11): valid members in range: 32, visible: 3, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 5, 3, 4, 12) t=2 m=18 inc=284 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 5, 3, 4, 12) t=3 m=21 inc=377 vis=True in_c=False
+R5: Ds(-3, 5, 3, 4, 12): valid members in range: 31, visible: 3, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 6, 4, 4, 10) t=4 m=22 inc=387 vis=True in_c=False
+  BICONDITIONAL FAIL Ds(-3, 6, 4, 4, 10) t=5 m=25 inc=490 vis=True in_c=False
+R5: Ds(-3, 6, 4, 4, 10): valid members in range: 31, visible: 3, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 6, 4, 4, 11) t=3 m=20 inc=333 vis=True in_c=False
+R5: Ds(-3, 6, 4, 4, 11): valid members in range: 31, visible: 2, in census: 1
+  BICONDITIONAL FAIL Ds(-3, 7, 5, 4, 10) t=5 m=25 inc=489 vis=True in_c=False
+R5: Ds(-3, 7, 5, 4, 10): valid members in range: 30, visible: 2, in census: 1
+R5: Ds(-3, 8, 6, 4, 10): valid members in range: 29, visible: 1, in census: 1
+R5: Ds(-2, 2, 0, 3, 5): valid members in range: 36, visible: 8, in census: 8
+R5: biconditional failures: 112
+R6: DX: valid members in range: 1881, visible: 50, biconditional failures: 0
+    visible member classification: {'family': 22, 'residue': 28}
+R6: Ds: valid members in range: 34, visible: 6, biconditional failures: 0
+    visible member classification: {'residue': 6}
+
+L3_RESID_OK

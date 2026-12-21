@@ -1,0 +1,40 @@
+[A] sample rebuilt: 36 clean pairs; fit ratio(t) = 1.1229 -0.01657 ln(t) (105th published values replicated)
+[B] LOO calibration (new): n=36  max|resid|=0.0191 (row 512)  RMS=0.0063  median=0.0037  p90=0.0118
+    the 105th's six held-out rows (max |resid| 0.0123) all lie inside the LOO envelope
+    relative node-level envelope: +-2.2% (ratio envelope / typical ratio)
+[C] 30M-escalation decisions under the LOO band (refines the 105th set):
+    r608: conditioned 23.75M  LOO band [23.20M, 24.29M]  -> 30M
+    r611: conditioned 17.00M  LOO band [16.62M, 17.39M]  -> 30M
+    r616: conditioned 14.83M  LOO band [14.50M, 15.17M]  -> 15M-then-30M
+    r617: conditioned 15.74M  LOO band [15.38M, 16.09M]  -> 30M
+    r644: conditioned 14.78M  LOO band [14.45M, 15.12M]  -> 15M-then-30M
+    robust 30M: [608, 611, 617]; borderline (LOO upper band > 15M, point est < 15M): [616, 644]
+    -> the 105th's ~1.5% margin on 616/644 is INSIDE the model's LOO error bar;
+       an escalation there would not falsify the model.
+    13758 battery: no row reaches 15M even at the LOO upper band (max r597 13.12M)
+[D] integrity: 175 frontier rows == facts CSV; classes 4x53; in-chain = 492-528;
+    one duplicate position: rows 580/628 (s5 473519, 13758+14103, byte-identical inputs,
+    node-identical premeasure 2,511,005) - re-derived independently, matches the 102nd's finding.
+    lo-only collisions: 7 lo values (33 extra rows) - row identity requires (lo,hi), not lo
+[E] ledger written: 175 rows -> research/experiments/n11-backlog-prediction-ledger-one-hundred-sixth-host/reaudit/output/prediction-ledger-529-703.csv
+[F] backlog roll-ups (gate side, 4 passes; hours at the flat 98,770 nodes/s are
+    host-dependent planning values - node counts are the only robust currency):
+    13758-battery   50 rows: third 289939989  pred gate/pass 250M  LOO band [244M, 255M]  4-pass ~2.81 h
+    14103-WIN       11 rows: third 136446993  pred gate/pass 115M  LOO band [113M, 118M]  4-pass ~1.30 h
+    14103-LOSS      40 rows: third 282001931  pred gate/pass 242M  LOO band [236M, 247M]  4-pass ~2.72 h
+    dedup: position 473519 (rows 580+628) is counted twice above; one copy is
+      gate/pass ~2206495 nodes (~8.83M 4-pass, ~0.0248 h) - subtract once for a
+      dedup-adjusted backlog: gate/pass 606M (4-pass 2424M, ~6.82 h flat-rate)
+    fresh rows: 529-544 heuristic (class-12643 transfer, third med 4.92M x16),
+      648/650 heuristic (14103 legal>=95 transfer, third med 6.78M x2),
+      651-703 bound-only (104th per-row observed-max 15M gate/pass)
+[G] negative controls:
+    +1% tamper on r608's third: prediction 23.75M -> 23.98M (detected)
+    one corrupted sample ratio (+0.05): fit a 1.1229 -> 1.1513 (shift +0.0284, detected)
+[H] scoring /tmp/real-580.csv against the ledger:
+    r580: measured 2208019 vs pred 2206495 (dev +0.07%)  LOO band IN  obs band IN
+    scored 1 rows: 1 inside / 0 outside the LOO band; 1 inside the observed band
+
+FAILURES: 0
+nodes/wall_s are df-pn bookkeeping; no verdict is consumed.
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending.

@@ -1,0 +1,232 @@
+{
+ "title": "XCHECK0315Z: independent second vantage of 0230z K2557 (first table 81..100) and K2558 (11x11 denominator set)",
+ "note": "Parallel fast-lane session started from the same K2554 resume list without knowledge of the 0230z run; discovered the overlap at publication time and repackaged as an independent cross-check. Verifiers: published 0130z kit scripts byte-identical (MANIFEST re-verified 11/11; environment reproduction q0=63 s=185 and denom-set s=40 sha256-identical). q0=99 closed via a DIFFERENT path: row-range chunked s=313 (3 commands + exact merge) vs the 0230z single s=304 run; both certify minSpan5=304 and the witness subset agrees point-for-point.",
+ "k2557TableAgreement": {
+  "n": 20,
+  "agree": 20,
+  "rows": [
+   {
+    "q0": 81,
+    "first0230z": 204,
+    "first0315z": 204,
+    "witnessM0230z": 102253385,
+    "witnessM0315z": 102253385,
+    "agree": true
+   },
+   {
+    "q0": 82,
+    "first0230z": 66,
+    "first0315z": 66,
+    "witnessM0230z": 8238050,
+    "witnessM0315z": 8238050,
+    "agree": true
+   },
+   {
+    "q0": 83,
+    "first0230z": 166,
+    "first0315z": 166,
+    "witnessM0230z": 62538325,
+    "witnessM0315z": 62538325,
+    "agree": true
+   },
+   {
+    "q0": 84,
+    "first0230z": 169,
+    "first0315z": 169,
+    "witnessM0230z": 58003465,
+    "witnessM0315z": 58003465,
+    "agree": true
+   },
+   {
+    "q0": 85,
+    "first0230z": 171,
+    "first0315z": 171,
+    "witnessM0230z": 65269129,
+    "witnessM0315z": 65269129,
+    "agree": true
+   },
+   {
+    "q0": 86,
+    "first0230z": 62,
+    "first0315z": 62,
+    "witnessM0230z": 8192210,
+    "witnessM0315z": 8192210,
+    "agree": true
+   },
+   {
+    "q0": 87,
+    "first0230z": 212,
+    "first0315z": 212,
+    "witnessM0230z": 86452805,
+    "witnessM0315z": 86452805,
+    "agree": true
+   },
+   {
+    "q0": 88,
+    "first0230z": 127,
+    "first0315z": 127,
+    "witnessM0230z": 32846125,
+    "witnessM0315z": 32846125,
+    "agree": true
+   },
+   {
+    "q0": 89,
+    "first0230z": 172,
+    "first0315z": 172,
+    "witnessM0230z": 65605465,
+    "witnessM0315z": 65605465,
+    "agree": true
+   },
+   {
+    "q0": 90,
+    "first0230z": 122,
+    "first0315z": 122,
+    "witnessM0230z": 31195034,
+    "witnessM0315z": 31195034,
+    "agree": true
+   },
+   {
+    "q0": 91,
+    "first0230z": 192,
+    "first0315z": 192,
+    "witnessM0230z": 86567605,
+    "witnessM0315z": 86567605,
+    "agree": true
+   },
+   {
+    "q0": 92,
+    "first0230z": 110,
+    "first0315z": 110,
+    "witnessM0230z": 25456925,
+    "witnessM0315z": 25456925,
+    "agree": true
+   },
+   {
+    "q0": 93,
+    "first0230z": 230,
+    "first0315z": 230,
+    "witnessM0230z": 124532525,
+    "witnessM0315z": 124532525,
+    "agree": true
+   },
+   {
+    "q0": 94,
+    "first0230z": 64,
+    "first0315z": 64,
+    "witnessM0230z": 11568050,
+    "witnessM0315z": 11568050,
+    "agree": true
+   },
+   {
+    "q0": 95,
+    "first0230z": 191,
+    "first0315z": 191,
+    "witnessM0230z": 99624529,
+    "witnessM0315z": 99624529,
+    "agree": true
+   },
+   {
+    "q0": 96,
+    "first0230z": 161,
+    "first0315z": 161,
+    "witnessM0230z": 78043205,
+    "witnessM0315z": 78043205,
+    "agree": true
+   },
+   {
+    "q0": 97,
+    "first0230z": 162,
+    "first0315z": 162,
+    "witnessM0230z": 77068225,
+    "witnessM0315z": 77068225,
+    "agree": true
+   },
+   {
+    "q0": 98,
+    "first0230z": 61,
+    "first0315z": 61,
+    "witnessM0230z": 12510002,
+    "witnessM0315z": 12510002,
+    "agree": true
+   },
+   {
+    "q0": 99,
+    "first0230z": 305,
+    "first0315z": 305,
+    "witnessM0230z": 245074505,
+    "witnessM0315z": 245074505,
+    "agree": true
+   },
+   {
+    "q0": 100,
+    "first0230z": 169,
+    "first0315z": 169,
+    "witnessM0230z": 84184477,
+    "witnessM0315z": 84184477,
+    "agree": true
+   }
+  ]
+ },
+ "q99WitnessIdentity": {
+  "g0230z": [
+   -3563,
+   15244
+  ],
+  "g0315z": [
+   -3563,
+   15244
+  ],
+  "M": 245074505,
+  "subset": [
+   [
+    0,
+    0
+   ],
+   [
+    -89,
+    5
+   ],
+   [
+    115,
+    107
+   ],
+   [
+    -186,
+    204
+   ],
+   [
+    14,
+    304
+   ]
+  ],
+  "pointForPointIdentical": true
+ },
+ "k2558Agreement": {
+  "s10_denomSet": [
+   1,
+   2,
+   4,
+   6
+  ],
+  "s12_denomSet": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   14
+  ],
+  "s13_denomSet": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   14
+  ],
+  "note": "s=12/13 agree with the 0230z board-wise sets (n<=13 adds 14; next new denominator is 10 at n=15 per first(10)=15); s=40 output byte-identical to the published 0130z denom-set-s40.json"
+ },
+ "chunkMechanism": {
+  "note": "row-range chunk + exact merge (config_enum_chunk.js / merge_chunks.js) validated 3/3 against published full runs (q0=93 s=229, q0=99 s=250, q0=98 s=60; counts and config records byte-equal), mutation 4/4 KILL; resolves the 0230z lesson-2 future need for s>=310 closures beyond the 300s command cap"
+ }
+}

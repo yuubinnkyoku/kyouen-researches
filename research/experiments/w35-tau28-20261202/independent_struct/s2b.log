@@ -1,0 +1,6 @@
+Q3 spread identity all_ok: True
+Q4 identity all_ok: True | K28: {'lhs': 156, '10E-84': 156, 'E': 24, 'ok': True}
+Q5 groups: [4, 10, 15] disjoint: True union: True solo5: True
+Q6 blocks: True hist: {1: 145, 2: 5, 3: 5, 4: 1} essential5: True
+Q6 ILP: {"min_blocking_size": 29, "min_blocking_status": 1, "min_blocking_message": "Time limit reached. (HiGHS Status 13: Time limit reached)", "min_blocking_dual_bound": 27.0, "min_blocking_seconds": 120.03, "min_blocking_witness_blocks": true, "q3_28set_with_4_on_a_line": {"lines_tested": 156, "lines_with_counterexample": [], "all_156_tested": true, "seconds": 4.31}, "max_partial_ovoid": {"primal": 18, "dual_bound_on_max": 18.000000000001062, "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "seconds": 38.82}}
+wrote identity_w29_control.json

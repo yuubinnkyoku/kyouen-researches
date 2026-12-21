@@ -1,0 +1,13 @@
+V1 PASS: engine pin 08ea958ff59c3234... (fleet pin 08ea958f)
+V2 PASS: A/B node-identical on fields 1-8,10- (wall 202.60/195.59 excluded)
+V3 PASS: third WIN(1) @ 30,197,281 @ 60M cap, clean, key 1152921504606847008:70368744194050, legal 100, quads=95670
+V4 PASS: r2773 worklist facts match (key/legal/serving_class 14171)
+V5 PASS: gate WIN(1) @ 25,271,613 @ 30M 4/4 node-exact re-derived; two-impl agreement with third WIN(1)
+V5 PASS: third escalation raws present: 15M/30M runlimit:cap INDET (no verdict value), 60M decisive
+V6 PASS: 1 BATTERY_START generation (single-session battery, start-to-end)
+V6 PASS: BATTERY_START 06:45:13Z strictly AFTER prereg push 8acce650 06:35:24Z (prereg BEFORE launch)
+V6 PASS: A done 06:48:37Z then B done 06:51:53Z
+V6 PASS: battery self-check pair node-identical line present
+V6 PASS: BATTERY_END present (clean termination)
+V7 PASS: 9 MANIFEST pins verified byte-exact
+VERIFY_250TH_OK=12 VERIFY_250TH_BAD=0

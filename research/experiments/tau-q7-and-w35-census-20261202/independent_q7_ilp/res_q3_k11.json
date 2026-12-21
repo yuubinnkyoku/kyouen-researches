@@ -1,0 +1,41 @@
+{
+  "q": 3,
+  "case": "form=fix q=3 k=11 cap=2 profile=False x0=1 obj=zero",
+  "n_vars": 40,
+  "n_rows": 41,
+  "status": 0,
+  "status_meaning": "optimal",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "seconds": 0.36,
+  "reported_objective": 0.0,
+  "mip_node_count": 1,
+  "mip_dual_bound": 0.0,
+  "mip_gap": 0.0,
+  "point_set": [
+    0,
+    1,
+    3,
+    8,
+    21,
+    24,
+    25,
+    26,
+    29,
+    30,
+    35
+  ],
+  "verification": {
+    "size": 11,
+    "blocking": true,
+    "uncovered_lines": 0,
+    "min_intersection": 1,
+    "max_intersection": 2,
+    "histogram_j_to_count": {
+      "1": 36,
+      "2": 4
+    },
+    "excess_sum": 4,
+    "excess_target_8k_minus_400": -312,
+    "size_matches_k": true
+  }
+}

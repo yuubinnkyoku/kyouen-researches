@@ -1,0 +1,19 @@
+=== 1. assembler
+rows_total=56 measured=56 pending=0
+win=56 loss=0 indef=0
+win_rows=[2388, 2389, 2390, 2391, 2392, 2393, 2394, 2395, 2396, 2397, 2398, 2399, 2400, 2401, 2402, 2403, 2404, 2405, 2406, 2407, 2408, 2409, 2410, 2411, 2412, 2413, 2414, 2415, 2416, 2417, 2418, 2419, 2420, 2421, 2422, 2423, 2424, 2425, 2426, 2427, 2428, 2429, 2430, 2431, 2432, 2433, 2434, 2435, 2436, 2437, 2438, 2439, 2440, 2441, 2442, 2443]
+indef_rows=[]
+pending_rows=[]
+two_impl_measured=56 agree=56
+dupkey cross-check: intra 0; cross vs all other worklist rows (backward 1..2387, forward 2444..63758): 0 — this segment is dup-zero (independently re-derived at staging 2026-12-14 by awk over the full pinned worklist; agrees with the 1250z dup-horizon census kit C4); no pincheck obligation at staging, launch, or completion
+BAD=0
+
+=== 2. consolidate
+gate lines: 896, third lines: 113, k18: 9
+=== 3. gather
+gathered 685 files -> /home/user/kwork/5596-completion-kit/input/lane-output-gather-5596.txt (205928 bytes)
+=== 4. parse-exact verify
+PARSE_EXACT_OK 685
+=== 5. kit outputs
+6e2eaa0d3c25a32e6089e5effba2936d12a31cf06188dae18147265f14260da1  /home/user/kwork/5596-completion-kit/input/lane-output-gather-5596.txt
+=== flow OK 18:06:01 -- next: write README/session-log, gen_manifest, publish

@@ -1,0 +1,57 @@
+=== rebuild_gather_7791_thirdparty.py (run 2026-12-13 13:36:36Z) ===
+bytes=212060 sections=684
+sha256=d205ff407396b65e5e0c589d7da13d62520289ac146316e054a40b35ce21373a
+blob_sha1=30afc3b23d0e2e3b9ac84837ffa2f75ed5f22966
+sha256_match=True blob_sha1_match=True
+GATHER_FULL_BYTE_EXACT_RECONSTRUCTION=PASS
+
+=== xcheck_7791_thirdparty.py ===
+PASS gate_line_count (896)
+PASS gate_rows_56 
+PASS gate_node_exact_4pass (fields order..key identical across pp1-4)
+PASS third_line_count (112)
+PASS third_rows_56 
+PASS third_AB_pair_identical_except_wallS 
+PASS log_4_starts (4)
+PASS log_56_start_rows 
+PASS log_done_line 13:16:36 LANE7791_DONE (queue complete)
+PASS log_skip_scan (111 skip lines across restarts)
+PASS cross_key_gate_third_start 
+PASS cross_legal_gate_third_start 
+PASS cross_verdict_gate_third (two-impl agreement gate vs third)
+PASS gate_cap_15M_all 
+PASS third_cap_30M_all (structural; cap literal in filename+prefix)
+PASS keys_unique_56 
+PASS verdicts_in_12 
+PASS csv_byte_identity (sha256 e7788b30668e8bfc vs pub e7788b30668e8bfc)
+PASS report_win_loss (win=1 loss=55 win_rows=[2502])
+PASS report_two_impl (agree=56)
+PASS report_measured 
+PASS k18cal_pin (stones=5 legal=88 is_or=0 budget=15M result=2 nodes=2794769)
+PASS k18cal_third_pin (third,k18cal,5,88,88,2,3206199,1825665)
+PASS r2502_win_ratio_band (gate=7829581 third=9229597 ratio=1.1788, band ~1.185)
+PASS forward_pin_r2504 (r3550 (class 6372) gate_nodes=2589016 third_nodes=2964101)
+PASS forward_pin_r2549 (r7149 (class 9330) gate_nodes=3322371 third_nodes=3804910)
+PASS done_wall_overrides_7 (7 pp1 files with wall_s +1s)
+
+XCHECK_FAILS=0
+THIRDPARTY_XCHECK_7791=ALL_PASS
+
+=== manifest_verify_7791_thirdparty.py ===
+PASS README.md ea44b2925b13ec83
+PASS input/lane-output-gather-7791.txt d205ff407396b65e
+PASS output/build.log 387e2d122b0b4a2a
+PASS output/lane7791.log c1c5cb156b5ead9b
+PASS output/raw-gate-passes.txt 50c50d800618164c
+PASS output/raw-k18cal.txt 2c322018b1f4fd9b
+PASS output/raw-third.txt aec7cab375e6434d
+PASS output/results-gate-7791.csv e7788b30668e8bfc
+PASS output/verify-report-7791.txt 89921d9456573d9f
+PASS scripts/assemble_lane7791.py 7381b49db7512393
+PASS scripts/build_gather_7791.sh 5a42acee2ffc2e1f
+PASS scripts/consolidate_lane7791.py b10b0af8dd360ded
+PASS scripts/gen_manifest.py 0b321235479462ac
+PASS scripts/lane7791.sh 4f967dbe64adae67
+PASS scripts/pincheck_7791_completion.sh 3c7849aa96c29a17
+PASS scripts/verify_gather_parse_exact.py 21a66c50fb424eab
+manifest_ok=16 bad=0 / 16

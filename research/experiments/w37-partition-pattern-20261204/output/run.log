@@ -1,0 +1,80 @@
+== stage 0: geometry rebuilt from scratch ==
+ q=7: 400 points, 400 isotropic lines of 2850 lines of PG(3,q); line sizes [8], point degrees [56]
+ q=5: 156 points, 156 isotropic lines of 806 lines of PG(3,q); line sizes [6], point degrees [30]
+ q=3: 40 points, 40 isotropic lines of 130 lines of PG(3,q); line sizes [4], point degrees [12]
+ q=7: counted directly 400 isotropic + 2450 non-isotropic 2-spaces = 2850 (Gaussian binomial, expected)
+== stage 1: infer the stored point enumeration ==
+ q=7: 24 of 864 (form,ordering) candidates accepted (all stored witnesses become true m-ovoids simultaneously)
+      first accepted: 01+23 / first-asc-0123; this is the standard convention (canonical reps, first nonzero = 1, lex order)
+ q=5: 24 of 864;  q=3: 26 of 864 accepted
+ discrimination: 0 of 200 random relabellings accepted (the inference is not passing by accident)
+== item 1: verify the 4-partition ==
+ 4 parts, sizes [100, 100, 100, 100], pairwise disjoint=True, union=400/400, each part a 2-ovoid=True  -> PASS
+== item 2: (a) sum_i k_i = m, 0<=k_i<=2 ; (b) #{i:k_i=2} <= floor(m/2) ==
+  part1                        m=2 |S|=100 m-ovoid=True  (a)=True  bounds=True  max t=1 <= 1 patterns=[('2,0,0,0', 400)]
+  part2                        m=2 |S|=100 m-ovoid=True  (a)=True  bounds=True  max t=1 <= 1 patterns=[('2,0,0,0', 400)]
+  part3                        m=2 |S|=100 m-ovoid=True  (a)=True  bounds=True  max t=1 <= 1 patterns=[('2,0,0,0', 400)]
+  part4                        m=2 |S|=100 m-ovoid=True  (a)=True  bounds=True  max t=1 <= 1 patterns=[('2,0,0,0', 400)]
+  m4_stored                    m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('1,1,1,1', 84), ('2,1,1,0', 277), ('2,2,0,0', 39)]
+  part1_union_part2            m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('2,2,0,0', 400)]
+  part1_union_part3            m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('2,2,0,0', 400)]
+  part3_union_part4            m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('2,2,0,0', 400)]
+  complement_of_m4_stored      m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('1,1,1,1', 84), ('2,1,1,0', 277), ('2,2,0,0', 39)]
+  part1_union_part2_union_part3 m=6 |S|=300 m-ovoid=True  (a)=True  bounds=True  max t=3 <= 3 patterns=[('2,2,2,0', 400)]
+  complement_of_part1          m=6 |S|=300 m-ovoid=True  (a)=True  bounds=True  max t=3 <= 3 patterns=[('2,2,2,0', 400)]
+  all_points                   m=8 |S|=400 m-ovoid=True  (a)=True  bounds=True  max t=4 <= 4 patterns=[('2,2,2,2', 400)]
+  empty_set                    m=0 |S|=  0 m-ovoid=True  (a)=True  bounds=True  max t=0 <= 0 patterns=[('0,0,0,0', 400)]
+  q=5 q5_m3: |S|=78 (expect 78) loadhist={'3': 156} m-ovoid=True complement m=3 ok=True
+  q=5 q5_m2: |S|=52 (expect 52) loadhist={'2': 156} m-ovoid=True complement m=4 ok=True
+  q=5 q5_m4: |S|=104 (expect 104) loadhist={'4': 156} m-ovoid=True complement m=2 ok=True
+  q=3 q3_m2: |S|=20 (expect 20) loadhist={'2': 40} m-ovoid=True complement m=2 ok=True
+  calibration (q=5,3 witnesses + complements) all genuine m-ovoids: True
+== item 3: (c) sum_i e_i  vs  #{L : some i has k_i = 2} ==
+ sum_i e_i = 355 (e_i = [82, 88, 97, 88]), #{L : some i k_i=2} = 316, gap = 39
+ lines with two parts at k=2: 39 (== gap: True);  true edges of W[S] = 2400 (within-part 355, cross-part 2045)
+   part1                            m=2: sum_i e_i= 400  rhs= 400  gap=0
+   part2                            m=2: sum_i e_i= 400  rhs= 400  gap=0
+   part3                            m=2: sum_i e_i= 400  rhs= 400  gap=0
+   part4                            m=2: sum_i e_i= 400  rhs= 400  gap=0
+   m4_stored                        m=4: sum_i e_i= 355  rhs= 316  gap=39
+   part1_union_part2                m=4: sum_i e_i= 800  rhs= 400  gap=400
+   part1_union_part3                m=4: sum_i e_i= 800  rhs= 400  gap=400
+   part3_union_part4                m=4: sum_i e_i= 800  rhs= 400  gap=400
+   complement_of_m4_stored          m=4: sum_i e_i= 355  rhs= 316  gap=39
+   part1_union_part2_union_part3    m=6: sum_i e_i=1200  rhs= 400  gap=800
+   complement_of_part1              m=6: sum_i e_i=1200  rhs= 400  gap=800
+   all_points                       m=8: sum_i e_i=1600  rhs= 400  gap=1200
+== item 4: derived table a_i^(j) = #{L : k_i(L) = j}, j = 2,1,0 ==
+ ordered patterns of the m4 witness: {'0,0,2,2': 6, '0,1,1,2': 20, '0,1,2,1': 19, '0,2,0,2': 6, '0,2,1,1': 23, '0,2,2,0': 8, '1,0,1,2': 31, '1,0,2,1': 28, '1,1,0,2': 19, '1,1,1,1': 84, '1,1,2,0': 26, '1,2,0,1': 26, '1,2,1,0': 22, '2,0,0,2': 6, '2,0,1,1': 23, '2,0,2,0': 10, '2,1,0,1': 21, '2,1,1,0': 19, '2,2,0,0': 3}
+ part-pairs with a (2,2) split: {'1+2': 3, '1+3': 10, '1+4': 6, '2+3': 8, '2+4': 6, '3+4': 6}
+ |S cap P_i| = [50, 48, 52, 50] -> the 4-ovoid is not a union of parts
+ part : a0(#k=2) a1(#k=1) a2(#k=0)  row  [|S cap P_i|]
+  P1  :       82      236       82   400  [50]
+  P2  :       88      208      104   400  [48]
+  P3  :       97      222       81   400  [52]
+  P4  :       88      224       88   400  [50]
+ sums  :      355      890      355  1600
+ claimed (400,400,800) hold: False;  forced identities all hold: True
+ alternative readings of a_i^(j): {'reading_A_used_here a_i^(j)=#{L:k_i=2-j}': [355, 890, 355], 'reading_B a_i^(j)=#{L:k_i=j}': [355, 890, 355], 'reading_C_multiplicity_of_other_parts_at_2 (s=0,1,2)': [277, 78, 0]}
+== item 5: induced graphs W[P_i] ==
+  P1: |V|=100 degrees=[8] edges=400 components=1 sizes=[100] connected=True
+  P2: |V|=100 degrees=[8] edges=400 components=1 sizes=[100] connected=True
+  P3: |V|=100 degrees=[8] edges=400 components=1 sizes=[100] connected=True
+  P4: |V|=100 degrees=[8] edges=400 components=1 sizes=[100] connected=True
+  W[m4_stored]: |V|=200 degrees=[24] edges=2400 components=1
+== invariance over every accepted labelling ==
+ all 24 accepted q=7 labelings give identical numbers: True
+ distinct labelled line sets among accepted candidates: {'q7': 1, 'q5': 1, 'q3': 2} (so the stored enumeration, as a labelled geometry, is unique)
+== cross-validation with a plain-set re-implementation ==
+  plain-set recomputation identical: True ({'2,1,1,0': 277, '1,1,1,1': 84, '2,2,0,0': 39}, sum e_i=355, rhs=316, e(W[S])=2400)
+== verdicts ==
+  1_partition_is_4_disjoint_2_ovoids_covering_all_points: PASS
+  2a_sum_i_k_i_=_m_and_0<=k_i<=2: PASS
+  2b_hash_i_k_i=2_<=_floor(m/2): PASS
+  2_calibration_q5_q3: PASS
+  3_claim_c_is_false_and_gap: PASS (claim refuted; gap = 39)
+  4_identities_400_400_800: FALSE for m=4 (actual 355/890/355); they are exactly the m=3 profile and are not forced by counting
+  4c_forced_general_identities: PASS
+  5_W[P_i]_8_regular_400_edges_connected: PASS
+  d_m3_pattern_is_always_(2,1,0,0): NOT IMPLIED by (a)+(b); not testable with stored data (existence of a q=7 3-ovoid is open, BLP Q9.1)
+wrote output/report.json  (18.8 s)

@@ -1,0 +1,48 @@
+X=30000 elapsed=0.2s
+  sanity: t8Fails=0 sanityFails=0  LOCK violations: multiplicative(s*q=t8)=0 classLock(q=1<=>pi~t8)=0
+  cofAll=18759 (P=0.625300)  cof1=9386 (P=0.312867)  cof3=9373 (P=0.312433)  split1=0.5003
+  per-2-adic-class P(cof) / P(cof=1(8)|cof): odd=0.6703/0.4962 8|n=0.5557/0.4962 n=2(4)=0.5960/0.5081 n=4(8)=0.5733/0.5079
+  pi(s): E[pi|cof]=0.9015 E[pi|cof,q1]=0.8686 E[pi|cof,q3]=0.9344 E[pi|all]=1.3004 P(pi even|all)=0.5297
+  log s: E|cof=3.8140 E|cof,q1=3.7838 E|cof,q3]=3.8442 (prediction: q3 branch needs pi>=1 odd => larger s)
+  Poisson model: E[lambda(s)|cof]=0.7296 modelP(odd|cof)=0.3432 measuredP(odd|cof)=0.4997 (lambda = sum_{q=3(8),q<=s} 2/(q+1))
+  size-bucket P(odd|cof) meas/model: [0] 0.000/0.000(n=2402) [1] 1.000/0.316(n=3368) [2] 0.362/0.346(n=2359) [3] 0.454/0.397(n=2429) [4] 0.528/0.419(n=1789) [5] 0.487/0.432(n=2037) [6] 0.484/0.443(n=1921) [7] 0.528/0.450(n=1299) [8] 0.526/0.456(n=829) [9] 0.509/0.460(n=326)
+  B3 diagnostic: sum_{q=3(8)<=X} 1/q - (1/4)loglogX = 0.1623
+  joint table (t8,cof)->[piEven,piOdd]: t8=1,nocof=[6611,0] t8=1,cof1=[6023,0] t8=1,cof3=[0,6116] t8=3,nocof=[0,4630] t8=3,cof1=[0,3363] t8=3,cof3=[3257,0]
+  joint-table determinism violations = 0 (0 expected: pi parity is a function of (t8, cofactor class))
+X=100000 elapsed=0.2s
+  sanity: t8Fails=0 sanityFails=0  LOCK violations: multiplicative(s*q=t8)=0 classLock(q=1<=>pi~t8)=0
+  cofAll=63223 (P=0.632230)  cof1=31703 (P=0.317030)  cof3=31520 (P=0.315200)  split1=0.5014
+  per-2-adic-class P(cof) / P(cof=1(8)|cof): odd=0.6718/0.5006 8|n=0.5785/0.4990 n=2(4)=0.6085/0.5035 n=4(8)=0.5750/0.5034
+  pi(s): E[pi|cof]=0.9556 E[pi|cof,q1]=0.9282 E[pi|cof,q3]=0.9831 E[pi|all]=1.3565 P(pi even|all)=0.5322
+  log s: E|cof=4.4353 E|cof,q1=4.4175 E|cof,q3]=4.4531 (prediction: q3 branch needs pi>=1 odd => larger s)
+  Poisson model: E[lambda(s)|cof]=0.7906 modelP(odd|cof)=0.3576 measuredP(odd|cof)=0.4986 (lambda = sum_{q=3(8),q<=s} 2/(q+1))
+  size-bucket P(odd|cof) meas/model: [0] 0.588/0.186(n=16976) [1] 0.000/0.316(n=3466) [2] 0.784/0.379(n=4742) [3] 0.402/0.403(n=8321) [4] 0.474/0.427(n=6620) [5] 0.496/0.439(n=7110) [6] 0.512/0.449(n=6498) [7] 0.490/0.456(n=5308) [8] 0.489/0.461(n=3044) [9] 0.490/0.464(n=1138)
+  B3 diagnostic: sum_{q=3(8)<=X} 1/q - (1/4)loglogX = 0.1623
+  joint table (t8,cof)->[piEven,piOdd]: t8=1,nocof=[21677,0] t8=1,cof1=[20425,0] t8=1,cof3=[0,20398] t8=3,nocof=[0,15100] t8=3,cof1=[0,11278] t8=3,cof3=[11122,0]
+  joint-table determinism violations = 0 (0 expected: pi parity is a function of (t8, cofactor class))
+X=300000 elapsed=0.6s
+  sanity: t8Fails=0 sanityFails=0  LOCK violations: multiplicative(s*q=t8)=0 classLock(q=1<=>pi~t8)=0
+  cofAll=191528 (P=0.638427)  cof1=95771 (P=0.319237)  cof3=95757 (P=0.319190)  split1=0.5000
+  per-2-adic-class P(cof) / P(cof=1(8)|cof): odd=0.6746/0.4985 8|n=0.5862/0.4995 n=2(4)=0.6172/0.5027 n=4(8)=0.5885/0.5022
+  pi(s): E[pi|cof]=0.9967 E[pi|cof,q1]=0.9715 E[pi|cof,q3]=1.0219 E[pi|all]=1.4015 P(pi even|all)=0.5325
+  log s: E|cof=5.0050 E|cof,q1=4.9912 E|cof,q3]=5.0188 (prediction: q3 branch needs pi>=1 odd => larger s)
+  Poisson model: E[lambda(s)|cof]=0.8410 modelP(odd|cof)=0.3681 measuredP(odd|cof)=0.5000 (lambda = sum_{q=3(8),q<=s} 2/(q+1))
+  size-bucket P(odd|cof) meas/model: [0] 0.583/0.184(n=45991) [1] 0.316/0.333(n=13735) [2] 0.409/0.389(n=16684) [3] 0.511/0.412(n=20962) [4] 0.517/0.433(n=20762) [5] 0.499/0.445(n=21773) [6] 0.498/0.453(n=20696) [7] 0.500/0.459(n=17162) [8] 0.504/0.464(n=10084) [9] 0.505/0.468(n=3679)
+  B3 diagnostic: sum_{q=3(8)<=X} 1/q - (1/4)loglogX = 0.1622
+  joint table (t8,cof)->[piEven,piOdd]: t8=1,nocof=[64327,0] t8=1,cof1=[61421,0] t8=1,cof3=[0,61752] t8=3,nocof=[0,44145] t8=3,cof1=[0,34350] t8=3,cof3=[34005,0]
+  joint-table determinism violations = 0 (0 expected: pi parity is a function of (t8, cofactor class))
+X=1000000 elapsed=0.9s
+  sanity: t8Fails=0 sanityFails=0  LOCK violations: multiplicative(s*q=t8)=0 classLock(q=1<=>pi~t8)=0
+  cofAll=643372 (P=0.643372)  cof1=321490 (P=0.321490)  cof3=321882 (P=0.321882)  split1=0.4997
+  per-2-adic-class P(cof) / P(cof=1(8)|cof): odd=0.6763/0.4984 8|n=0.5977/0.5006 n=2(4)=0.6242/0.5009 n=4(8)=0.5956/0.5021
+  pi(s): E[pi|cof]=1.0405 E[pi|cof,q1]=1.0165 E[pi|cof,q3]=1.0646 E[pi|all]=1.4472 P(pi even|all)=0.5330
+  log s: E|cof=5.6468 E|cof,q1=5.6328 E|cof,q3]=5.6608 (prediction: q3 branch needs pi>=1 odd => larger s)
+  Poisson model: E[lambda(s)|cof]=0.8929 modelP(odd|cof)=0.3783 measuredP(odd|cof)=0.5003 (lambda = sum_{q=3(8),q<=s} 2/(q+1))
+  size-bucket P(odd|cof) meas/model: [0] 0.582/0.184(n=138310) [1] 0.317/0.333(n=41122) [2] 0.461/0.393(n=73688) [3] 0.489/0.422(n=63623) [4] 0.505/0.439(n=69871) [5] 0.503/0.450(n=72653) [6] 0.500/0.457(n=71074) [7] 0.500/0.463(n=61644) [8] 0.498/0.467(n=37892) [9] 0.501/0.470(n=13495)
+  B3 diagnostic: sum_{q=3(8)<=X} 1/q - (1/4)loglogX = 0.1623
+  joint table (t8,cof)->[piEven,piOdd]: t8=1,nocof=[212123,0] t8=1,cof1=[205952,0] t8=1,cof3=[0,206925] t8=3,nocof=[0,144505] t8=3,cof1=[0,115538] t8=3,cof3=[114957,0]
+  joint-table determinism violations = 0 (0 expected: pi parity is a function of (t8, cofactor class))
+# cross-check vs published gap2_analysis.log: cofAll/X = P(cof|all) = 0.625300/0.632230/0.638427/0.643372,
+# and cof1/cofAll reproduces the published field labeled "P(cof=1(8)|all)" = 0.500347/0.501447/0.500037/0.499695,
+# which is actually the CONDITIONAL P(cof=1(8) | cof) (gap2_analysis.js line 280 prints cof1All/cofAll).
+# The joint is P(cof AND 1(8))/X = 0.312867/0.317030/0.319237/0.321490 (this run).

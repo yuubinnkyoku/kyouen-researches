@@ -1,0 +1,79 @@
+{
+ "m": 8,
+ "W": 13,
+ "slack": 1,
+ "options": 56,
+ "totalWitnesses": 128,
+ "distinctUnusedSets": 4,
+ "allSlackParityOK": true,
+ "zsumParity": {
+  "allOdd": true,
+  "allEven": false
+ },
+ "sets": [
+  {
+   "unused": [
+    9
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 1,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    161,
+    208,
+    42
+   ]
+  },
+  {
+   "unused": [
+    5
+   ],
+   "count": 40,
+   "zsumOdd": 40,
+   "zsumEven": 0,
+   "unusedSumMod2": 1,
+   "slackParityOK": true,
+   "exampleCols": [
+    7,
+    164,
+    208,
+    42
+   ]
+  },
+  {
+   "unused": [
+    13
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 1,
+   "slackParityOK": true,
+   "exampleCols": [
+    11,
+    82,
+    176,
+    69
+   ]
+  },
+  {
+   "unused": [
+    1
+   ],
+   "count": 24,
+   "zsumOdd": 24,
+   "zsumEven": 0,
+   "unusedSumMod2": 1,
+   "slackParityOK": true,
+   "exampleCols": [
+    13,
+    162,
+    208,
+    74
+   ]
+  }
+ ]
+}

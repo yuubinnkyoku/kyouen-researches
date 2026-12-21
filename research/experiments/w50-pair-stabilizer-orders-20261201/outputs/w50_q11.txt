@@ -1,0 +1,28 @@
+q=11 (prime)
+  field axioms (assoc/distrib/neg/inv): OK
+  keys=15 (orbit-count law q+4 expect 15) tclasses=5
+  |L|=1320 expect q(q^2-1)=1320
+  |K|=1331 expect q^3=1331
+  enumerated g=l*kappa count=1756920 expect q^4(q^2-1)=1756920 OK (uniqueness l*k: w49 |K cap L|=1)
+  P1: |Stab|=110 (pred 110 OK) fix=110 swap=0 orbit=|G0|/|Stab|=15972 ordered-stab=fix
+  P2: |Stab|=220 (pred 220 OK) fix=110 swap=110 orbit=|G0|/|Stab|=7986 ordered-stab=fix
+  P3: |Stab|=2662 (pred 2662 OK) fix=1331 swap=1331 orbit=|G0|/|Stab|=660 ordered-stab=fix
+  P4: |Stab|=11 (pred 11 OK) fix=11 swap=0 orbit=|G0|/|Stab|=159720 ordered-stab=fix
+  P5: |Stab|=22 (pred 22 OK) fix=11 swap=11 orbit=|G0|/|Stab|=79860 ordered-stab=fix
+  P6coll[t=1:10]: |Stab|=1320 (pred 1320 OK) fix=1320 swap=0 orbit=|G0|/|Stab|=1331 ordered-stab=fix
+  P6nc[t=1:10]: |Stab|=11 (pred 11 OK) fix=11 swap=0 orbit=|G0|/|Stab|=159720 ordered-stab=fix
+  P6coll[t=2:9]: |Stab|=1320 (pred 1320 OK) fix=1320 swap=0 orbit=|G0|/|Stab|=1331 ordered-stab=fix
+  P6nc[t=2:9]: |Stab|=11 (pred 11 OK) fix=11 swap=0 orbit=|G0|/|Stab|=159720 ordered-stab=fix
+  P6coll[t=3:8]: |Stab|=1320 (pred 1320 OK) fix=1320 swap=0 orbit=|G0|/|Stab|=1331 ordered-stab=fix
+  P6nc[t=3:8]: |Stab|=11 (pred 11 OK) fix=11 swap=0 orbit=|G0|/|Stab|=159720 ordered-stab=fix
+  P6coll[t=4:7]: |Stab|=1320 (pred 1320 OK) fix=1320 swap=0 orbit=|G0|/|Stab|=1331 ordered-stab=fix
+  P6nc[t=4:7]: |Stab|=11 (pred 11 OK) fix=11 swap=0 orbit=|G0|/|Stab|=159720 ordered-stab=fix
+  P6coll[t=5:6]: |Stab|=1320 (pred 1320 OK) fix=1320 swap=0 orbit=|G0|/|Stab|=1331 ordered-stab=fix
+  P6nc[t=5:6]: |Stab|=11 (pred 11 OK) fix=11 swap=0 orbit=|G0|/|Stab|=159720 ordered-stab=fix
+  orbit count=15 sum of orbit sizes=1069453 C(NP,2)=1069453 OK
+  swap in {0,fix} law: all OK
+  Stab(e2)=13310 pred 13310 OK
+  Stab(e1)=1320 pred 1320 OK
+  Stab(p0)=1756920 pred 1756920 OK
+  ALLSTAB=PASS
+

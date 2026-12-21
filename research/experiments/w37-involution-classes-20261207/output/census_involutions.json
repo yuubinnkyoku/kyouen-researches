@@ -1,0 +1,628 @@
+{
+ "binary": "quotient_search.exe (w37-quotient-exact-20261206)",
+ "cells": [
+  {
+   "forced": 0,
+   "m": 2,
+   "name": "W33-identity-m2",
+   "ncons": 41,
+   "note": "calibration: K1716 census, expect 432",
+   "nvars": 40,
+   "orbit_sizes": [
+    1
+   ],
+   "order": 1,
+   "parity_blocked": false,
+   "point_orbits": 40,
+   "q": 3,
+   "rhs": {
+    "2": 40,
+    "20": 1
+   },
+   "sizes": {
+    "4": 40,
+    "40": 1
+   },
+   "solution_checks": [
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    },
+    {
+     "bad": 0,
+     "size": 20
+    }
+   ],
+   "stats": {
+    "capped": "0",
+    "conflicts": "186",
+    "forced": "9688",
+    "limited": "0",
+    "ncons": "41",
+    "nodes": "805",
+    "nvars": "40",
+    "solutions": "432",
+    "status": "exhausted",
+    "timeout": "0"
+   },
+   "target_size": 20,
+   "trivial_fail": false,
+   "weights": {
+    "1": 200
+   }
+  },
+  {
+   "forced": 0,
+   "m": 3,
+   "name": "pseudo-m3",
+   "ncons": 205,
+   "note": "odd m, all orbits of size 2 -> parity",
+   "nvars": 200,
+   "orbit_sizes": [
+    2
+   ],
+   "order": 4,
+   "parity_blocked": false,
+   "point_orbits": 200,
+   "q": 7,
+   "rhs": {
+    "3": 204,
+    "150": 1
+   },
+   "sizes": {
+    "4": 8,
+    "8": 196,
+    "200": 1
+   },
+   "stats": {
+    "capped": "0",
+    "conflicts": "1",
+    "forced": "0",
+    "limited": "0",
+    "ncons": "205",
+    "nodes": "1",
+    "nvars": "200",
+    "solutions": "0",
+    "status": "exhausted",
+    "timeout": "0"
+   },
+   "target_size": 150,
+   "trivial_fail": false,
+   "weights": {
+    "1": 1568,
+    "2": 232
+   }
+  },
+  {
+   "forced": 0,
+   "m": 2,
+   "name": "pseudo-m2",
+   "ncons": 205,
+   "note": "the untested class at m=2",
+   "nvars": 200,
+   "orbit_sizes": [
+    2
+   ],
+   "order": 4,
+   "parity_blocked": false,
+   "point_orbits": 200,
+   "q": 7,
+   "rhs": {
+    "2": 204,
+    "100": 1
+   },
+   "sizes": {
+    "4": 8,
+    "8": 196,
+    "200": 1
+   },
+   "solution_checks": [
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    }
+   ],
+   "stats": {
+    "capped": "0",
+    "conflicts": "9320862",
+    "forced": "294209161",
+    "limited": "0",
+    "ncons": "205",
+    "nodes": "7035052",
+    "nvars": "200",
+    "solutions": "47040",
+    "status": "exhausted",
+    "timeout": "0"
+   },
+   "target_size": 100,
+   "trivial_fail": false,
+   "weights": {
+    "1": 1568,
+    "2": 232
+   }
+  },
+  {
+   "forced": 0,
+   "m": 3,
+   "name": "outer-m3",
+   "ncons": 206,
+   "note": "reproduce K1741's outer cell (208 vars, 21670 nodes)",
+   "nvars": 208,
+   "orbit_sizes": [
+    1,
+    2
+   ],
+   "order": 2,
+   "parity_blocked": false,
+   "point_orbits": 208,
+   "q": 7,
+   "rhs": {
+    "3": 205,
+    "150": 1
+   },
+   "sizes": {
+    "5": 8,
+    "8": 197,
+    "208": 1
+   },
+   "stats": {
+    "capped": "0",
+    "conflicts": "14580",
+    "forced": "23463",
+    "limited": "0",
+    "ncons": "206",
+    "nodes": "21670",
+    "nvars": "208",
+    "solutions": "0",
+    "status": "exhausted",
+    "timeout": "0"
+   },
+   "target_size": 150,
+   "trivial_fail": false,
+   "weights": {
+    "1": 1608,
+    "2": 216
+   }
+  },
+  {
+   "forced": 0,
+   "m": 2,
+   "name": "outer-m2",
+   "ncons": 206,
+   "note": "the untested class at m=2",
+   "nvars": 208,
+   "orbit_sizes": [
+    1,
+    2
+   ],
+   "order": 2,
+   "parity_blocked": false,
+   "point_orbits": 208,
+   "q": 7,
+   "rhs": {
+    "2": 205,
+    "100": 1
+   },
+   "sizes": {
+    "5": 8,
+    "8": 197,
+    "208": 1
+   },
+   "solution_checks": [
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    }
+   ],
+   "stats": {
+    "capped": "0",
+    "conflicts": "5051129",
+    "forced": "154692084",
+    "limited": "0",
+    "ncons": "206",
+    "nodes": "3522789",
+    "nvars": "208",
+    "solutions": "13104",
+    "status": "exhausted",
+    "timeout": "0"
+   },
+   "target_size": 100,
+   "trivial_fail": false,
+   "weights": {
+    "1": 1608,
+    "2": 216
+   }
+  },
+  {
+   "forced": 0,
+   "m": 3,
+   "name": "class4-m3",
+   "ncons": 226,
+   "note": "the fourth class (g^2=-I, similitude -1) at m=3",
+   "nvars": 200,
+   "orbit_sizes": [
+    2
+   ],
+   "order": 4,
+   "parity_blocked": false,
+   "point_orbits": 200,
+   "q": 7,
+   "rhs": {
+    "3": 225,
+    "150": 1
+   },
+   "sizes": {
+    "4": 50,
+    "8": 175,
+    "200": 1
+   },
+   "stats": {
+    "capped": "0",
+    "conflicts": "1",
+    "forced": "0",
+    "limited": "0",
+    "ncons": "226",
+    "nodes": "1",
+    "nvars": "200",
+    "solutions": "0",
+    "status": "exhausted",
+    "timeout": "0"
+   },
+   "target_size": 150,
+   "trivial_fail": false,
+   "weights": {
+    "1": 1400,
+    "2": 400
+   }
+  },
+  {
+   "forced": 0,
+   "m": 2,
+   "name": "class4-m2",
+   "ncons": 226,
+   "note": "the fourth class at m=2",
+   "nvars": 200,
+   "orbit_sizes": [
+    2
+   ],
+   "order": 4,
+   "parity_blocked": false,
+   "point_orbits": 200,
+   "q": 7,
+   "rhs": {
+    "2": 225,
+    "100": 1
+   },
+   "sizes": {
+    "4": 50,
+    "8": 175,
+    "200": 1
+   },
+   "solution_checks": [
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    },
+    {
+     "bad": 0,
+     "size": 100
+    }
+   ],
+   "stats": {
+    "capped": "0",
+    "conflicts": "1006701",
+    "forced": "37836003",
+    "limited": "0",
+    "ncons": "226",
+    "nodes": "983655",
+    "nvars": "200",
+    "solutions": "16464",
+    "status": "exhausted",
+    "timeout": "0"
+   },
+   "target_size": 100,
+   "trivial_fail": false,
+   "weights": {
+    "1": 1400,
+    "2": 400
+   }
+  }
+ ],
+ "model": "quotient.model_for(name, rep, q, m, force=..., side='points')"
+}

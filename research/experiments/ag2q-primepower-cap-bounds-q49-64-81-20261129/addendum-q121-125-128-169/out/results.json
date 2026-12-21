@@ -1,0 +1,16 @@
+{
+ "scope": "addendum q=121,125,128,169 (GF(11^2), GF(5^3), GF(2^7), GF(13^2)); exact minima open; 11x11 board UNKNOWN (bookkeeping only)",
+ "bounds": {
+  "AG(2,121)": {"lower": 18, "lower_reason": "field-free lemmas A/C (first_admissible_k=18)", "upper": 34, "upper_reason": "verified complete 34-cap (greedy terminal, both implementations, all 122 directions)"},
+  "PG(2,121)": {"lower": 18, "lower_reason": "D4 external-line reduction", "upper": 34, "upper_reason": "D2: witness covers all q+1 directions"},
+  "AG(2,125)": {"lower": 18, "lower_reason": "field-free lemmas A/C (first_admissible_k=18)", "upper": 36, "upper_reason": "verified complete 36-cap (greedy terminal, both implementations, all 126 directions)"},
+  "PG(2,125)": {"lower": 18, "lower_reason": "D4", "upper": 36, "upper_reason": "D2: witness covers all q+1 directions"},
+  "AG(2,128)": {"lower": 18, "lower_reason": "field-free lemmas A/C (first_admissible_k=18)", "upper": 32, "upper_reason": "verified complete 32-cap (greedy terminal, both implementations); covers only 31/129 directions"},
+  "PG(2,128)": {"lower": 18, "lower_reason": "D4", "upper": 38, "upper_reason": "D2: full-coverage 38-cap witness (the 32/37 caps cover 31/127 of 129 directions and do NOT transfer)"},
+  "AG(2,169)": {"lower": 20, "lower_reason": "field-free lemmas A/C (first_admissible_k=20)", "upper": 43, "upper_reason": "verified complete 43-cap (greedy terminal, both implementations, all 170 directions)"},
+  "PG(2,169)": {"lower": 20, "lower_reason": "D4", "upper": 43, "upper_reason": "D2: witness covers all q+1 directions"}
+ },
+ "structural_observation": {
+  "q128_direction_restriction": "Over GF(2^7), small complete caps found by greedy cover only ~31 of 129 secant directions (two independent 32-caps: 31/129; a 37-cap: 127/129; a 38-cap: 129/129). Direction coverage of small caps in even characteristic is markedly restricted; the PG transfer D2 needs an explicit all_dirs witness here, unlike q=49..169 odd/e=1 cases. Finite observation, no claim.",
+  "scope": "observation"}
+}

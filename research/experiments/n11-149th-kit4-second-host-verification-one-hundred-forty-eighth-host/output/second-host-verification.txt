@@ -1,0 +1,48 @@
+n11 148th host kit 9: second-host verification of the 149th
+host kit 4 (second-host verification of the 148th host kit 1,
+147th kit 1 closeout window (2f90acb9, a630ca6c] structural
+audit, 139 commits / 746 path-instances / 961 ancestry)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 149th kit 4 manifest has 5 entries (4 kit + log)] PASS  5 entries
+[1.2 149th kit 4 kit files sha256 match the manifest] PASS
+[1.3 149th kit 4 README sha256 pin] PASS
+[1.4 149th kit 4 driver sha256 pin] PASS
+[1.5 149th kit 4 published capture sha256 pin] PASS
+[1.6 149th kit 4 shipped live-recol sha256 pin] PASS
+[1.7 149th kit 4 session log manifest pin] PASS
+[1.8 149th kit 4 MANIFEST self-hash pin] PASS
+[1.9 all 5 mirror git blob sha1 match the live tree pins] PASS  []
+[2.1 148th kit 1 kit files sha256-exact vs the 149th driver pins] PASS
+[2.2 148th kit 1 MANIFEST self-hash pin] PASS
+[2.3 148th session log sha256 pin] PASS
+[2.4 all 5 mirror git blob sha1 match the live tree pins] PASS  []
+[3.1 147th kit 1 manifest has 4 entries (3 kit + log), kit files matching] PASS  4 entries
+[3.2 147th kit 1 file sha256 pins] PASS
+[3.3 147th session log sha256 pin] PASS
+[3.4 all 4 mirror git blob sha1 match the live tree pins] PASS  []
+[4.1 unchanged 149th driver rc=0 (run 1)] PASS  rc=0
+[4.2 unchanged 149th driver rc=0 (run 2)] PASS  rc=0
+[4.3 determinism (run 1 == run 2)] PASS
+[4.4 live run byte-identical with the 149th host's published capture] PASS  7d2ef5d0df40beae...
+[4.5 live run reports FAILURES: 0 with sections [0]-[9]] PASS
+[5.1 live run re-pinned the 148th kit 1 published capture sha256 (its [1] section)] PASS
+[5.2 live run re-reported the embedded DATA counts] PASS
+[5.3 live run re-reported the window positions] PASS
+[6.T1 tampered 148th recol rejected by the unchanged 149th driver (rc=1, exactly 8 FAIL lines, FAILURES: 8)] PASS  rc=1 fails=8
+[7.T2 tampered 149th kit 4 mirror detected by the manifest check] PASS  ['README.md']
+[7.T3 fail-closed self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a repository closeout-chain
+structural audit, its second-host verification, and a
+triple-agreement fresh re-collection; it performs no
+game-theoretic measurement and makes no claim about any
+verdict.

@@ -1,0 +1,21 @@
+witness T = [-20, -13, -9, -3, 0, 2, 3, 24, 28]
+board [-33,33]: m = 67 points, witness k = 9, outside = 58
+safety: direct check of all C(9,4)=126 4-subsets (both predicates) = 0 violations [see verify log V2]
+saturation: 58/58 outside points blocked
+block multiplicity over outside points: min=1 max=2 avg=1.2759
+multiplicity histogram (count -> #points): {1: 42, 2: 16}
+distinct triple sums: 68 (84 triples total)
+triples used for blocking: 74/84; non-blocking triples: 10
+non-blocking triple sums (no outside point p with -p==s): [-42, -36, 0, 13, 39, 43, 49, 52, 54, 55]
+  s=-42: -s=42 outside board [-33,33] (harmless)
+  s=-36: -s=36 outside board [-33,33] (harmless)
+  s=0: -s=0 is IN T; triples with this sum: [(-3, 0, 3)] (each contains 0 itself -> no 4-distinct-point quad; safety unaffected)
+  s=13: -s=-13 is IN T; triples with this sum: [(-13, 2, 24)] (each contains -13 itself -> no 4-distinct-point quad; safety unaffected)
+  s=39: -s=-39 outside board [-33,33] (harmless)
+  s=43: -s=-43 outside board [-33,33] (harmless)
+  s=49: -s=-49 outside board [-33,33] (harmless)
+  s=52: -s=-52 outside board [-33,33] (harmless)
+  s=54: -s=-54 outside board [-33,33] (harmless)
+  s=55: -s=-55 outside board [-33,33] (harmless)
+n=32 witness on the n=33 board: unblocked points = [-33] (consistent with 2254z published observation)
+maxSat(T) = 33 (saturated exactly up to board [-33,33]; does NOT extend to n=34)

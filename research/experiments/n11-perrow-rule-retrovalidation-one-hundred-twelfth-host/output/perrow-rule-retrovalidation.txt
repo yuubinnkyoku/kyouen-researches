@@ -1,0 +1,38 @@
+[0] input integrity: 8/8 git blob sha1 checks exact (same input set as kits 3-4; recovered premeasure connector-corroborated)
+[1] full instrument rebuilt: 36 clean pairs, OLS 1.1229 -0.01657, LOO envelope 0.0191 (published values reproduced)
+[2] history-only refit (95th wave, 23 clean pairs): OLS 1.1385 -0.01759, LOO envelope_h 0.0192
+    parameter drift vs the full 36-pair fit: a +0.0156, b -0.00102; the 9-row point moves by -0.02M (0.04% of the point)
+[3] per-row rule (registered form: gate in fit(t) +/- env*t), replayed with the history-only fit and envelope_h:
+    r520 t=  10567310 gate=   9046833 pred=   9025732 band=[   8822362,    9229101] IN  |rel|=0.0020
+    r521 t=   9650609 gate=   8175733 pred=   8258161 band=[   8072433,    8443888] IN  |rel|=0.0085
+    r522 t=   4915606 gate=   4263602 pred=   4264667 band=[   4170065,    4359268] IN  |rel|=0.0002
+    r523 t=   4080375 gate=   3546727 pred=   3553402 band=[   3474875,    3631929] IN  |rel|=0.0016
+    r524 t=   2585909 gate=   2262770 pred=   2272685 band=[   2222918,    2322451] IN  |rel|=0.0038
+    r525 t=   7357648 gate=   6377263 pred=   6331142 band=[   6189543,    6472741] IN  |rel|=0.0063
+    r526 t=   8871117 gate=   7707589 pred=   7604277 band=[   7433551,    7775003] IN  |rel|=0.0116
+    r527 t=   2600775 gate=   2284335 pred=   2285488 band=[   2235435,    2335540] IN  |rel|=0.0004
+    r528 t=   3885626 gate=   3366651 pred=   3387146 band=[   3312367,    3461926] IN  |rel|=0.0053
+    -> 9/9 INSIDE; worst fresh relative residual 0.0116 = 61% of envelope_h (the band is not vacuously wide on these rows)
+[4] decisive-subset total rule (registered form: point +/- env*sum(t), falsification at 2x), replayed with the history-only fit:
+    actual 47031503 = 47.03M; point_h 46.98M; envelope band [45.93M, 48.03M] -> INSIDE; falsification band [44.88M, 49.08M] -> INSIDE (not falsified)
+    reference, published envelope 0.0191 (in-sample for the constant): band [45.94M, 48.02M] -> INSIDE
+[5] control A: +20% gate tamper on r520 -> per-row OUT; total 48.84M outside the envelope band, still inside the falsification band - exactly the registered two-layer division of labor
+    control B: 5% gate tamper on history r492 moves the refit to OLS 1.1883 -0.02070 env 0.0472 - the instrument reads the history bytes
+    control C: x1.5 third tamper on r522 (under cap) -> per-row OUT; total point moves to 49.06M, actual 47.03M outside the envelope band
+    honest note: a third error big enough to trip the 15M cap removes the row from the decisive subset by design; detecting it is the measurement layer's job (pair A/B, r529 checkpoint), not the scoring layer's
+
+FAILURES: 0
+
+Retrospective validation of the RULES (per-row conditional band and
+decisive-subset total band), not of any future prediction. It does
+not measure anything new and does not consume any verdict. 9 rows is
+a small sample: this shows the registered rules had out-of-sample
+credibility on the one published wave-to-wave test the 12643 class
+affords; it does not show the rules cannot misfire later.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. No measurement has been
+made on this host.

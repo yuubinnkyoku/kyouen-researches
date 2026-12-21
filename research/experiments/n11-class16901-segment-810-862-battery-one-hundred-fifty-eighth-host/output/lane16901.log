@@ -1,0 +1,380 @@
+2026-12-06 14:24:09 LANE16901_START pid=886 deadline=1796577849 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+14:24:37 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+14:24:37 START r810 key=1152922054496878592:288 legal=79
+14:28:18 r810 15M 4/4 node-exact result=1 nodes=14141786
+14:34:06 r810 third pair node-identical cap=30000000 result=1 nodes=16630359
+14:34:06 START r811 key=3458765063576354816:288 legal=79
+14:35:54 r811 15M 4/4 node-exact result=1 nodes=7114167
+14:36:09 OPERATOR_NOTE: duplicate driver instance (earlier relaunch, pid 803, deadline 1796577782, its START log line lost in a log truncation at ~14:24) found racing pid 886 on the same queue/files; killed at 14:36:2xZ (TERM then KILL, tree 803/3508/3509). All raced writes were deterministic-identical (k18cal OK re-verified, r810 gate 4/4 node-exact, r810 third pair node-identical, r811 gate 4/4 node-exact); no content divergence observed. Single driver pid 886 continues.
+14:36:49 r811 third pair node-identical cap=15000000 result=1 nodes=8101109
+14:36:49 START r812 key=1152922329240567808:288 legal=87
+14:37:56 r812 15M 4/4 node-exact result=2 nodes=7520006
+14:38:54 r812 third pair node-identical cap=15000000 result=2 nodes=8666329
+14:38:54 START r813 key=5764608072790048768:288 legal=88
+14:39:09 r813 15M 4/4 node-exact result=2 nodes=1819814
+14:39:24 r813 third pair node-identical cap=15000000 result=2 nodes=2043151
+14:39:24 START r814 key=1152922054362726400:288 legal=88
+14:41:31 r814 15M 4/4 INDET -> 30M escalation
+14:44:21 r814 30M 4/4 node-exact result=1 nodes=20415335
+14:47:34 r814 third pair node-identical cap=30000000 result=1 nodes=24100086
+14:47:34 START r815 key=1152922054362660864:289 legal=93
+14:48:57 r815 15M 4/4 node-exact result=2 nodes=10048386
+14:50:07 r815 third pair node-identical cap=15000000 result=2 nodes=11656054
+14:50:07 START r816 key=1152922054362660864:290 legal=89
+14:50:52 r816 15M 4/4 node-exact result=2 nodes=5600697
+14:51:32 r816 third pair node-identical cap=15000000 result=2 nodes=6458683
+14:51:32 START r817 key=1155454779397242881:131072 legal=86
+14:52:02 r817 15M 4/4 node-exact result=1 nodes=3670429
+14:52:28 r817 third pair node-identical cap=15000000 result=1 nodes=4219297
+14:52:28 START r818 key=1155454779397242882:131072 legal=97
+14:54:36 r818 15M 4/4 INDET -> 30M escalation
+14:58:56 r818 30M 4/4 node-exact INDET (gate-indef-30m)
+15:01:08 r818 third INDET at 30M
+15:01:08 START r819 key=1155454779397242884:131072 legal=97
+15:02:57 r819 15M 4/4 node-exact result=2 nodes=12949375
+15:05:15 r819 third pair node-identical cap=30000000 result=2 nodes=15262670
+15:05:15 START r820 key=1152921642045800448:8768 legal=88
+15:07:24 r820 15M 4/4 INDET -> 30M escalation
+15:10:39 r820 30M 4/4 node-exact result=2 nodes=22075199
+2026-12-06 15:46:18 LANE16901_START pid=401 deadline=1796582778 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+15:46:31 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+15:46:31 r810 SKIP (done)
+15:46:31 r811 SKIP (done)
+15:46:31 r812 SKIP (done)
+15:46:31 r813 SKIP (done)
+15:46:31 r814 SKIP (done)
+15:46:32 r815 SKIP (done)
+15:46:32 r816 SKIP (done)
+15:46:33 r817 SKIP (done)
+15:46:33 r818 SKIP (done)
+15:46:33 r819 SKIP (done)
+15:46:33 START r820 key=1152921642045800448:8768 legal=88
+15:51:32 r820 third pair node-identical cap=30000000 result=2 nodes=26577191
+15:51:32 START r821 key=1152921642045800448:580 legal=79
+15:53:18 r821 15M 4/4 node-exact result=2 nodes=5727256
+15:54:47 r821 third pair node-identical cap=15000000 result=2 nodes=6588498
+15:54:47 START r822 key=1170936452872142848:288 legal=97
+15:56:38 r822 15M 4/4 node-exact result=2 nodes=6068972
+15:58:25 r822 third pair node-identical cap=15000000 result=2 nodes=7002576
+15:58:25 START r823 key=1152930850455683072:288 legal=95
+16:01:27 r823 15M 4/4 node-exact result=2 nodes=9734390
+16:04:05 r823 third pair node-identical cap=15000000 result=2 nodes=11241459
+16:04:05 START r824 key=1152922058657628160:288 legal=88
+16:09:02 r824 15M 4/4 INDET -> 30M escalation
+16:14:22 r824 30M 4/4 node-exact result=1 nodes=16470187
+16:20:28 r824 third pair node-identical cap=30000000 result=1 nodes=19541644
+16:20:29 START r825 key=1152922054364758016:288 legal=98
+16:23:41 r825 15M 4/4 node-exact result=2 nodes=10066402
+16:26:24 r825 third pair node-identical cap=15000000 result=2 nodes=11700608
+16:26:25 START r826 key=1152922054362661888:288 legal=93
+16:28:52 r826 15M 4/4 node-exact result=2 nodes=7319217
+16:31:00 r826 third pair node-identical cap=15000000 result=2 nodes=8487382
+16:31:00 START r827 key=1155454779397251072:131072 legal=88
+16:35:51 r827 15M 4/4 INDET -> 30M escalation
+16:41:31 r827 30M 4/4 node-exact result=2 nodes=17294851
+2026-12-06 16:57:11 LANE16901_START pid=377 deadline=1796587027 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+16:57:28 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+16:57:28 r810 SKIP (done)
+16:57:29 r811 SKIP (done)
+16:57:29 r812 SKIP (done)
+16:57:29 r813 SKIP (done)
+16:57:30 r814 SKIP (done)
+16:57:30 r815 SKIP (done)
+16:57:30 r816 SKIP (done)
+16:57:31 r817 SKIP (done)
+16:57:31 r818 SKIP (done)
+16:57:31 r819 SKIP (done)
+16:57:31 r820 SKIP (done)
+16:57:33 r821 SKIP (done)
+16:57:33 r822 SKIP (done)
+16:57:33 r823 SKIP (done)
+16:57:35 r824 SKIP (done)
+16:57:35 r825 SKIP (done)
+16:57:36 r826 SKIP (done)
+16:57:36 START r827 key=1155454779397251072:131072 legal=88
+17:02:08 r827 third pair node-identical cap=30000000 result=2 nodes=20220652
+17:02:08 START r828 key=1152921642045800448:16960 legal=94
+17:04:53 r828 15M 4/4 node-exact result=2 nodes=9141030
+17:07:05 r828 third pair node-identical cap=15000000 result=2 nodes=10574851
+17:07:05 START r829 key=1152921642045800448:584 legal=85
+17:10:02 r829 15M 4/4 node-exact result=2 nodes=10020818
+17:12:31 r829 third pair node-identical cap=15000000 result=2 nodes=11487122
+17:12:31 START r830 key=1161929253617401856:288 legal=88
+17:13:08 r830 15M 4/4 node-exact result=2 nodes=2291687
+17:13:45 r830 third pair node-identical cap=15000000 result=2 nodes=2592886
+17:13:45 START r831 key=1152926452409171968:288 legal=88
+17:14:23 r831 15M 4/4 node-exact result=2 nodes=1827764
+17:14:55 r831 third pair node-identical cap=15000000 result=2 nodes=2053193
+17:14:55 START r832 key=1152922056510144512:288 legal=92
+17:16:54 r832 15M 4/4 node-exact result=2 nodes=6470919
+17:18:42 r832 third pair node-identical cap=15000000 result=2 nodes=7507499
+17:18:42 START r833 key=1152922054363709440:288 legal=90
+17:20:00 r833 15M 4/4 node-exact result=2 nodes=4063166
+17:21:05 r833 third pair node-identical cap=15000000 result=2 nodes=4666367
+17:21:06 START r834 key=1152922054362661376:288 legal=91
+17:24:10 r834 15M 4/4 node-exact result=2 nodes=10170828
+17:26:45 r834 third pair node-identical cap=15000000 result=2 nodes=11766583
+17:26:45 START r835 key=1155454779414020096:131072 legal=90
+17:28:24 r835 15M 4/4 node-exact result=2 nodes=5755092
+17:29:52 r835 third pair node-identical cap=15000000 result=2 nodes=6623275
+17:29:52 START r836 key=1152921642045800448:33344 legal=90
+17:34:24 r836 15M 4/4 INDET -> 30M escalation
+17:39:36 r836 30M 4/4 node-exact result=1 nodes=16549228
+17:45:25 r836 third pair node-identical cap=30000000 result=1 nodes=18942281
+17:45:25 START r837 key=1152921642045800448:592 legal=82
+2026-12-06 17:55:01 LANE16901_START pid=417 deadline=1796590498 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+17:55:15 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+17:55:15 r810 SKIP (done)
+17:55:16 r811 SKIP (done)
+17:55:16 r812 SKIP (done)
+17:55:16 r813 SKIP (done)
+17:55:17 r814 SKIP (done)
+17:55:17 r815 SKIP (done)
+17:55:17 r816 SKIP (done)
+17:55:17 r817 SKIP (done)
+17:55:17 r818 SKIP (done)
+17:55:17 r819 SKIP (done)
+17:55:19 r820 SKIP (done)
+17:55:19 r821 SKIP (done)
+17:55:19 r822 SKIP (done)
+17:55:19 r823 SKIP (done)
+17:55:19 r824 SKIP (done)
+17:55:20 r825 SKIP (done)
+17:55:20 r826 SKIP (done)
+17:55:20 r827 SKIP (done)
+17:55:20 r828 SKIP (done)
+17:55:20 r829 SKIP (done)
+17:55:20 r830 SKIP (done)
+17:55:21 r831 SKIP (done)
+17:55:21 r832 SKIP (done)
+17:55:21 r833 SKIP (done)
+17:55:21 r834 SKIP (done)
+17:55:22 r835 SKIP (done)
+17:55:22 r836 SKIP (done)
+17:55:22 START r837 key=1152921642045800448:592 legal=82
+17:58:05 r837 15M 4/4 node-exact result=1 nodes=11378872
+18:00:56 r837 third pair node-identical cap=15000000 result=1 nodes=13251069
+18:00:57 START r838 key=1152924253385916416:288 legal=96
+18:05:00 r838 15M 4/4 node-exact result=2 nodes=13721534
+18:10:04 r838 third pair node-identical cap=30000000 result=2 nodes=15982442
+18:10:04 START r839 key=1152922055436402688:288 legal=85
+18:11:12 r839 15M 4/4 node-exact result=2 nodes=3755311
+18:12:10 r839 third pair node-identical cap=15000000 result=2 nodes=4360606
+18:12:10 START r840 key=1152922054363185152:288 legal=89
+18:13:25 r840 15M 4/4 node-exact result=2 nodes=4318073
+18:14:29 r840 third pair node-identical cap=15000000 result=2 nodes=4951819
+18:14:29 START r841 key=1152922054362661120:288 legal=94
+18:18:22 r841 15M 4/4 node-exact result=2 nodes=14946389
+18:20:13 EXPLORATORY r818 100M 4-pass start (not part of pinned battery)
+18:21:45 r841 third pair node-identical cap=30000000 result=2 nodes=17437964
+18:21:45 START r842 key=1152921642045800448:66112 legal=86
+2026-12-06 18:25:13 LANE16901_START pid=203 deadline=1796592311 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+18:25:25 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+18:25:25 r810 SKIP (done)
+18:25:25 r811 SKIP (done)
+18:25:29 r812 SKIP (done)
+18:25:29 r813 SKIP (done)
+18:25:29 r814 SKIP (done)
+18:25:29 r815 SKIP (done)
+18:25:29 r816 SKIP (done)
+18:25:29 r817 SKIP (done)
+18:25:30 r818 SKIP (done)
+18:25:30 r819 SKIP (done)
+18:25:30 r820 SKIP (done)
+18:25:30 r821 SKIP (done)
+18:25:30 r822 SKIP (done)
+18:25:30 r823 SKIP (done)
+18:25:31 r824 SKIP (done)
+18:25:31 r825 SKIP (done)
+18:25:31 r826 SKIP (done)
+18:25:31 r827 SKIP (done)
+18:25:31 r828 SKIP (done)
+18:25:32 r829 SKIP (done)
+18:25:32 r830 SKIP (done)
+18:25:32 r831 SKIP (done)
+18:25:32 r832 SKIP (done)
+18:25:32 r833 SKIP (done)
+18:25:32 r834 SKIP (done)
+18:25:33 r835 SKIP (done)
+18:25:33 r836 SKIP (done)
+18:25:33 r837 SKIP (done)
+18:25:33 r838 SKIP (done)
+18:25:33 r839 SKIP (done)
+18:25:33 r840 SKIP (done)
+18:25:34 r841 SKIP (done)
+18:25:34 START r842 key=1152921642045800448:66112 legal=86
+18:25:47 r842 15M 4/4 node-exact result=2 nodes=6115460
+18:26:31 r842 third pair node-identical cap=15000000 result=2 nodes=7010880
+18:26:31 START r843 key=1154047954269503488:288 legal=83
+18:27:28 r843 15M 4/4 node-exact result=1 nodes=6901024
+18:28:20 r843 third pair node-identical cap=15000000 result=1 nodes=7932947
+18:28:20 START r844 key=1155173854176346112:288 legal=89
+18:29:53 r844 15M 4/4 node-exact result=1 nodes=10735337
+18:31:14 r844 third pair node-identical cap=15000000 result=1 nodes=12445306
+18:31:15 START r845 key=1153203529339371520:288 legal=80
+18:31:39 r845 15M 4/4 node-exact result=1 nodes=2933699
+18:32:02 r845 third pair node-identical cap=15000000 result=1 nodes=3309259
+18:32:02 START r846 key=1152922054899531776:288 legal=82
+18:33:56 r846 15M 4/4 node-exact result=2 nodes=12830837
+18:35:24 r846 third pair node-identical cap=15000000 result=2 nodes=14658260
+18:35:25 START r847 key=1152922054362923008:288 legal=91
+18:37:23 r847 15M 4/4 INDET -> 30M escalation
+18:38:36 EXPLORATORY r818 100M 4-pass start (not part of pinned battery)
+18:44:48 r847 30M 4/4 node-exact INDET (gate-indef-30m)
+18:45:34 EXPLORATORY r818 100M 4/4 node-exact [97,0,100000000,2,31239701]
+18:47:25 r847 third INDET at 30M
+18:47:25 START r848 key=1152922054362660992:288 legal=97
+18:48:07 EXPLORATORY r847 100M 4-pass start (not part of pinned battery)
+18:49:35 r848 15M 4/4 node-exact result=2 nodes=10262860
+18:52:10 r848 third pair node-identical cap=15000000 result=2 nodes=11918692
+18:52:10 START r849 key=1152922054362660928:288 legal=87
+18:54:14 r849 15M 4/4 node-exact result=2 nodes=6866293
+18:56:00 r849 third pair node-identical cap=15000000 result=2 nodes=8000811
+18:56:00 START r850 key=1152922054362791936:288 legal=83
+18:57:30 r850 15M 4/4 node-exact result=2 nodes=5193883
+18:57:54 EXPLORATORY r847 100M 4/4 node-exact [91,0,100000000,1,33154651]
+18:58:41 r850 third pair node-identical cap=15000000 result=2 nodes=5982489
+18:58:42 START r851 key=1152922054362660880:288 legal=94
+18:59:27 r851 15M 4/4 node-exact result=2 nodes=2576786
+19:00:06 r851 third pair node-identical cap=15000000 result=2 nodes=2930924
+19:00:06 START r852 key=1152922054362693632:288 legal=90
+19:02:02 r852 15M 4/4 node-exact result=2 nodes=6629011
+19:03:43 r852 third pair node-identical cap=15000000 result=2 nodes=7571413
+19:03:43 START r853 key=1152922054429769728:288 legal=93
+19:04:20 r853 15M 4/4 node-exact result=2 nodes=2178839
+19:04:54 r853 third pair node-identical cap=15000000 result=2 nodes=2474713
+19:04:54 START r854 key=1152922191801614336:288 legal=91
+19:05:34 EXPLORATORY r818 thirdx pair node-identical cap=100000000 [2,36984239]
+19:09:33 r854 15M 4/4 INDET -> 30M escalation
+19:14:01 EXPLORATORY r847 thirdx pair node-identical cap=100000000 [1,38788872]
+19:14:44 r854 30M 4/4 node-exact result=1 nodes=20009209
+19:17:45 r854 third pair node-identical cap=30000000 result=1 nodes=23527474
+19:17:45 START r855 key=1152922054362660872:288 legal=94
+19:18:33 r855 15M 4/4 node-exact result=2 nodes=5684210
+19:19:13 r855 third pair node-identical cap=15000000 result=2 nodes=6583653
+19:19:13 START r856 key=1152922054362660868:288 legal=97
+19:19:56 r856 15M 4/4 node-exact result=2 nodes=5334807
+19:20:34 r856 third pair node-identical cap=15000000 result=2 nodes=6174479
+19:20:34 START r857 key=1152922054362660866:288 legal=97
+19:21:23 r857 15M 4/4 node-exact result=2 nodes=6233184
+19:22:07 r857 third pair node-identical cap=15000000 result=2 nodes=7284485
+19:22:07 START r858 key=1152922054362677248:288 legal=85
+19:22:55 r858 15M 4/4 node-exact result=1 nodes=6124999
+19:23:38 r858 third pair node-identical cap=15000000 result=1 nodes=7107593
+19:23:38 START r859 key=1152922054362669056:288 legal=93
+19:25:01 r859 15M 4/4 node-exact result=2 nodes=10204631
+2026-12-06 21:48:47 LANE16901_START pid=536 deadline=1796602718 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+21:49:00 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+21:49:00 r810 SKIP (done)
+21:49:00 r811 SKIP (done)
+21:49:01 r812 SKIP (done)
+21:49:01 r813 SKIP (done)
+21:49:02 r814 SKIP (done)
+21:49:02 r815 SKIP (done)
+21:49:02 r816 SKIP (done)
+21:49:02 r817 SKIP (done)
+21:49:02 r818 SKIP (done)
+21:49:02 r819 SKIP (done)
+21:49:03 r820 SKIP (done)
+21:49:03 r821 SKIP (done)
+21:49:03 r822 SKIP (done)
+21:49:03 r823 SKIP (done)
+21:49:03 r824 SKIP (done)
+21:49:03 r825 SKIP (done)
+21:49:03 r826 SKIP (done)
+21:49:05 r827 SKIP (done)
+21:49:06 r828 SKIP (done)
+21:49:06 r829 SKIP (done)
+21:49:06 r830 SKIP (done)
+21:49:06 r831 SKIP (done)
+21:49:07 r832 SKIP (done)
+21:49:07 r833 SKIP (done)
+21:49:08 r834 SKIP (done)
+21:49:08 r835 SKIP (done)
+21:49:08 r836 SKIP (done)
+21:49:08 r837 SKIP (done)
+21:49:09 r838 SKIP (done)
+21:49:09 r839 SKIP (done)
+21:49:09 r840 SKIP (done)
+21:49:10 r841 SKIP (done)
+21:49:10 r842 SKIP (done)
+21:49:10 r843 SKIP (done)
+21:49:10 r844 SKIP (done)
+21:49:10 r845 SKIP (done)
+21:49:10 r846 SKIP (done)
+21:49:10 r847 SKIP (done)
+21:49:10 r848 SKIP (done)
+21:49:11 r849 SKIP (done)
+21:49:12 r850 SKIP (done)
+21:49:12 r851 SKIP (done)
+21:49:12 r852 SKIP (done)
+21:49:12 r853 SKIP (done)
+21:49:12 r854 SKIP (done)
+21:49:13 r855 SKIP (done)
+21:49:13 r856 SKIP (done)
+21:49:13 r857 SKIP (done)
+21:49:13 r858 SKIP (done)
+21:49:13 START r859 key=1152922054362669056:288 legal=93
+2026-12-06 21:54:35 LANE16901_START pid=381 deadline=1796603072 bin=36542394eb3f7ab0 third=08ea958ff59c3234
+21:54:46 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+21:54:46 r810 SKIP (done)
+21:54:47 r811 SKIP (done)
+21:54:47 r812 SKIP (done)
+21:54:47 r813 SKIP (done)
+21:54:47 r814 SKIP (done)
+21:54:47 r815 SKIP (done)
+21:54:47 r816 SKIP (done)
+21:54:48 r817 SKIP (done)
+21:54:48 r818 SKIP (done)
+21:54:48 r819 SKIP (done)
+21:54:48 r820 SKIP (done)
+21:54:48 r821 SKIP (done)
+21:54:48 r822 SKIP (done)
+21:54:48 r823 SKIP (done)
+21:54:48 r824 SKIP (done)
+21:54:49 r825 SKIP (done)
+21:54:49 r826 SKIP (done)
+21:54:49 r827 SKIP (done)
+21:54:49 r828 SKIP (done)
+21:54:49 r829 SKIP (done)
+21:54:50 r830 SKIP (done)
+21:54:50 r831 SKIP (done)
+21:54:50 r832 SKIP (done)
+21:54:50 r833 SKIP (done)
+21:54:51 r834 SKIP (done)
+21:54:51 r835 SKIP (done)
+21:54:51 r836 SKIP (done)
+21:54:51 r837 SKIP (done)
+21:54:52 r838 SKIP (done)
+21:54:52 r839 SKIP (done)
+21:54:53 r840 SKIP (done)
+21:54:53 r841 SKIP (done)
+21:54:53 r842 SKIP (done)
+21:54:53 r843 SKIP (done)
+21:54:53 r844 SKIP (done)
+21:54:53 r845 SKIP (done)
+21:54:54 r846 SKIP (done)
+21:54:54 r847 SKIP (done)
+21:54:54 r848 SKIP (done)
+21:54:54 r849 SKIP (done)
+21:54:54 r850 SKIP (done)
+21:54:54 r851 SKIP (done)
+21:54:57 r852 SKIP (done)
+21:54:58 r853 SKIP (done)
+21:54:58 r854 SKIP (done)
+21:54:58 r855 SKIP (done)
+21:54:58 r856 SKIP (done)
+21:54:58 r857 SKIP (done)
+21:54:58 r858 SKIP (done)
+21:54:59 START r859 key=1152922054362669056:288 legal=93
+21:57:32 r859 third pair node-identical cap=15000000 result=2 nodes=11910002
+21:57:32 START r860 key=1152922054362664960:288 legal=88
+21:59:02 r860 15M 4/4 node-exact result=1 nodes=5041501
+22:00:20 r860 third pair node-identical cap=15000000 result=1 nodes=5829819
+22:00:43 START r861 key=1152922054396215296:288 legal=91
+22:02:37 r861 15M 4/4 node-exact result=2 nodes=6392821
+22:03:30 r861 third pair node-identical cap=15000000 result=2 nodes=7392424
+22:03:30 START r862 key=1152922054379438080:288 legal=82
+22:03:58 r862 15M 4/4 node-exact result=2 nodes=3531578
+22:04:23 r862 third pair node-identical cap=15000000 result=2 nodes=4022698
+22:04:23 LANE16901_DONE (queue complete)

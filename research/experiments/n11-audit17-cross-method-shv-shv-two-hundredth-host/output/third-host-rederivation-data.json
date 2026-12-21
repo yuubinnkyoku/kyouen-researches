@@ -1,0 +1,141 @@
+{
+ "window": {
+  "start_exclusive": "fb394c5848e1a59ca23df28ac568d3691faf9efe",
+  "end": "29ee2c12d8532de99cb7762c1e56d2782d966dd3"
+ },
+ "commits": [
+  {
+   "sha": "edd3b647a05acaf7d6295551e6c8dac7e5d623c6",
+   "date": "2026-12-07T10:43:14Z",
+   "message_first_line": "n11 178th host: class-34948 segment 1181-1233 battery [1/3] input (53 row inputs, k18, facts, queue)",
+   "additions": 160,
+   "deletions": null
+  },
+  {
+   "sha": "3af0034e236eee521a086f4aa1ceb25159d03658",
+   "date": "2026-12-07T10:45:12Z",
+   "message_first_line": "n11 179th host: closeout window structural audit 16 - window (19129fa5, fb394c58] 7 commits (includes this session's own audit-15 and indef-100M battery publishes, audited like any other commit), addsSum==additions 7/7 and deletions 7/7 exact, 0 raw-nulls, strictly increasing timestamps (0 reversals/0 ties), linear window (0 merges), FULL blob census: 64/64 changed paths (60 added + 4 modified) git sha1 exact + 60/60 added-file line counts (239,945 bytes, 0 transport failures), 29 gates + 5 tamper controls, 4 runs byte-identical (md5 660c5d9f846dad57f5b868a23ec08b3f); host ordinal moved 178->179 after the parallel 34948 battery took 178th; audit-only, verdicts NOT consumed, 11x11 UNKNOWN",
+   "additions": 1699,
+   "deletions": null
+  },
+  {
+   "sha": "45c2d0999f931b534f978b22d921767c361268da",
+   "date": "2026-12-07T10:47:42Z",
+   "message_first_line": "n11 178th host: class-34948 segment 1181-1233 battery [1/3r] facts repair - two transcription corruptions in the [1/3] push (r1185/r1213 key separator ':' -> ','), caught by the fetch-back blob-sha verification (published 89252cfe... vs local e65c5f43...); all other 55 [1/3] files verified byte-exact",
+   "additions": 2,
+   "deletions": 2
+  },
+  {
+   "sha": "c95ca039600d9278eb38b03deefdd969ef616953",
+   "date": "2026-12-07T10:48:28Z",
+   "message_first_line": "n11 178th host: class-34948 segment 1181-1233 battery [2/3a] scripts (consolidate, gen_manifest)",
+   "additions": 81,
+   "deletions": null
+  },
+  {
+   "sha": "ff553d40185c3a3af071edb8ab9cc633f9a39c8a",
+   "date": "2026-12-07T10:48:52Z",
+   "message_first_line": "n11 178th host: [2/3a-r] repair consolidate_lane34948.py transcription error (stray paren in k18cal.third.txt line)",
+   "additions": 1,
+   "deletions": 1
+  },
+  {
+   "sha": "4f50924e3144f940ea77f068499dc0bf3597a5b5",
+   "date": "2026-12-07T10:49:41Z",
+   "message_first_line": "n11 178th host: [2/3a-r2] repair consolidate_lane34948.py docstring word order (per-pass raw files)",
+   "additions": 1,
+   "deletions": 1
+  },
+  {
+   "sha": "f670f4bbefdad38eeb1114cec56c38db91e8a338",
+   "date": "2026-12-07T10:49:59Z",
+   "message_first_line": "n11 178th host: class-34948 segment 1181-1233 battery [2/3b] scripts (assemble, lane driver) -- pushed via zero-transcription cat pipeline",
+   "additions": 276,
+   "deletions": null
+  },
+  {
+   "sha": "5ad8fdac98bedd09dd8b68f0688de2fc7bf1c901",
+   "date": "2026-12-07T10:50:48Z",
+   "message_first_line": "n11 178th host: [2/3b-r] repair assemble + lane driver: restore trailing newline stripped by cat pipeline",
+   "additions": 2,
+   "deletions": 2
+  },
+  {
+   "sha": "9fa41009b25a61bf82de4d901d40f5f483bcf6e2",
+   "date": "2026-12-07T10:51:10Z",
+   "message_first_line": "n11 178th host: class-34948 segment 1181-1233 battery [2/3c] output: raw-k18cal, results CSV, verify report",
+   "additions": 71,
+   "deletions": null
+  },
+  {
+   "sha": "4ab34cdf42f267a6b980b3a4e45fbcb133e2a3c9",
+   "date": "2026-12-07T10:51:28Z",
+   "message_first_line": "n11 178th host: class-34948 segment 1181-1233 battery [2/3d] output: lane log, raw third",
+   "additions": 355,
+   "deletions": null
+  },
+  {
+   "sha": "71b3154100e8ee65f3ff58cfe2a1ed2a5db4be3e",
+   "date": "2026-12-07T10:51:45Z",
+   "message_first_line": "n11 178th host: class-34948 segment 1181-1233 battery [2/3e] output: raw gate passes (all rows, both caps, all passes)",
+   "additions": 864,
+   "deletions": null
+  },
+  {
+   "sha": "7025cd06d215e82ed8985e1b82d487b7997f6b9f",
+   "date": "2026-12-07T10:52:25Z",
+   "message_first_line": "n11 178th host: class-34948 segment 1181-1233 battery [3/3] README + MANIFEST-sha256 + session log (53/53 measured, 1 WIN / 52 LOSS / 0 indef, two-impl 53/53, BAD=0, env-reset resume disclosed; audit-only, verdicts NOT consumed, 11x11 UNKNOWN)",
+   "additions": 243,
+   "deletions": null
+  },
+  {
+   "sha": "c852a9c77dd5f90bb793e301fd81ae01f4df579d",
+   "date": "2026-12-07T10:56:25Z",
+   "message_first_line": "K1800: planar K_2D(9,13) >= 21 (a=9 column opening at the linear-regime prediction K=m+a-1; SA witness seed 1, Fraction 5985 quads 0 viol by two independent implementations; constructive extension negative for all 14 embeddable published bases, both modes, complete; second-host independent re-verification of 7 published witnesses all safe; upper bound 27 via K1758)",
+   "additions": 949,
+   "deletions": null
+  },
+  {
+   "sha": "5681bec012abc00732a547d923959e3e622757cd",
+   "date": "2026-12-07T10:56:34Z",
+   "message_first_line": "planar-k2d a8 sweep: (8,12) k=19 SA witness + (8,13) k=20 constructive-extension witness, Fraction-verified; (8,15) k=22 / (8,16) k=23 SA+ext all-negative (data); (8,10) k=18 SA negative; (8,11) third-witness cross-check; catalog pins 8x11/8x12/8x13/8x15/8x16; MANIFEST 259->293 (K1799 evidence backfill)",
+   "additions": 2330,
+   "deletions": 9
+  },
+  {
+   "sha": "c5a001a57e8a8a9789843cc7ed66c722d5e9a770",
+   "date": "2026-12-07T11:00:27Z",
+   "message_first_line": "K1801: planar K_2D(8,12) >= 19 (k=19 SA witness, 3876 quads 0 viol) + K_2D(8,13) >= 20 (constructive extension of (7,13) k19 witness +1pt, 4845 quads 0 viol); a=8 linear regime K=m+7 witnessed m=10..14; negatives (8,15) k=22 / (8,16) k=23 / (8,10) k=18 documented as non-proofs; (8,11) third-witness cross-check; K1799 errata 8x11 catalog pin 9d876bc1 -> 62c18a02 (item+log); README K1800->K1801 renumber + MANIFEST README sha update",
+   "additions": 262,
+   "deletions": 8
+  },
+  {
+   "sha": "eb757e85fc5f04721f299b555bf57890156e5c78",
+   "date": "2026-12-07T11:09:11Z",
+   "message_first_line": "n11 180th host kit 1: second-host verification of the 178th class-34948 battery + duplicate-driver race disclosure (64/67 byte-exact, 3 explained differs, verdicts independently confirmed 1 WIN r1191 / 52 LOSS BAD=0; published raw log carries 3rd driver pid 438 but no DONE line; race disclosed from the pid-438 side; verdict-neutral, 11x11 UNKNOWN)",
+   "additions": 463,
+   "deletions": null
+  },
+  {
+   "sha": "2614a220539466f5234ce78122d2e61f6f1a3f53",
+   "date": "2026-12-07T11:09:46Z",
+   "message_first_line": "planar-k2d-a9: independent second-host catalog audit (different algorithm: exact BigInt circumcircle-bucketing + line-bucketing) - 21 catalogs ALL PASS (expected==catalog exact, 0 missing / 0 extra), all 7 published sha256 pins byte-match; initial concentric-circle key-collision bug caught by 6x12 false-extras and fixed (r^2 added to key); audit script + 21 result records + local catalog hashes",
+   "additions": 246,
+   "deletions": 1
+  },
+  {
+   "sha": "c02375778d4b5f869a4d59bb97deff1991ce847a",
+   "date": "2026-12-07T11:10:11Z",
+   "message_first_line": "n11 180th host kit 2: class-31600 third-60M re-runs r724/r730 - both resolve with two-implementation agreement (r724 WIN(1) 31,766,947 nodes, r730 LOSS(2) 31,233,637 nodes, pairs node-identical, clean within 60M budget); closes the 163rd host third-cap backlog; verdicts NOT consumed, 11x11 UNKNOWN",
+   "additions": 655,
+   "deletions": null
+  },
+  {
+   "sha": "29ee2c12d8532de99cb7762c1e56d2782d966dd3",
+   "date": "2026-12-07T11:23:04Z",
+   "message_first_line": "n11 180th host kit 3: second-host verification of the 177th exploratory 100M battery class-5690 r1079/r1112/r1119 - all 27 published files byte-exact (sha256), G1-G8 independent re-derivation ALL PASS FAIL=0 (gate 4/4 node-exact result=2, third A/B node-identical, two-impl agreement, 30M-consistency), upstream 175th gate-indef-30m records cross-checked consistent; verdicts NOT consumed, 11x11 UNKNOWN",
+   "additions": 347,
+   "deletions": null
+  }
+ ]
+}

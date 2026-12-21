@@ -1,0 +1,385 @@
+{
+ "meta": {
+  "script": "sn_curvecap_split.js",
+  "desc": "curve-type-split counting necessary condition: lines <= n, circles <= K_P(n) (K2534 Barbier budget x K2533 prefix sum); LB'' ~ 1.109 n^{4/9} vs LB' ~ 1.817 n^{1/3}",
+  "B": "204835/46104",
+  "prim_vecs": 2344,
+  "amax_p": 1225,
+  "generated": "2026-12-16T16:49:40.797Z"
+ },
+ "checks": [
+  {
+   "name": "CHK-PI",
+   "pass": true,
+   "ms": 8,
+   "detail": {
+    "pi_le_355_113": true,
+    "pi_lo_ok": true
+   }
+  },
+  {
+   "name": "CHK-BUDGET",
+   "pass": true,
+   "ms": 4,
+   "detail": {
+    "B_eq_product": true,
+    "sqrt2_bound": true,
+    "pi_le_355_113": true,
+    "B_decimal": "4.442889987853",
+    "note": "B = 204835/46104 = 4.442889987853... >= pi*sqrt(2) = 4.4428829..."
+   }
+  },
+  {
+   "name": "CHK-PRIM-ENUM",
+   "pass": true,
+   "ms": 0,
+   "detail": {
+    "n_prim": 2344,
+    "mobius_cross": 2344,
+    "sortedOK": true,
+    "covers_rank_2000": true
+   }
+  },
+  {
+   "name": "CHK-KP",
+   "pass": true,
+   "ms": 1,
+   "detail": {
+    "all_n_89_5000_kp_le_n1": true,
+    "firstBad": -1,
+    "K_P_90": 89,
+    "K_P_664": 335,
+    "K_P_2000": 698,
+    "note": "K_P(90)=89 and K_P(664)=335 cross vs K2534 kit CHK-KTABLE-P"
+   }
+  },
+  {
+   "name": "CHK-LMAX",
+   "pass": true,
+   "ms": 0,
+   "detail": {
+    "range": "k=4..400",
+    "firstBad": -1,
+    "note": "3L <= C(k,2) (pair counting); L <= C(k,3)"
+   }
+  },
+  {
+   "name": "CHK-K2478-CROSS",
+   "pass": true,
+   "ms": 1,
+   "detail": {
+    "table_matches_k2533": true,
+    "mismatches": [],
+    "reduction_identity": true,
+    "checked": 26
+   }
+  },
+  {
+   "name": "CHK-LBPP-ORDER",
+   "pass": true,
+   "ms": 0,
+   "detail": {
+    "lbpp_ge_lbp_for_n_ge_89": true,
+    "firstBad_hi": -1,
+    "lbpp_le_lbp_for_17_88": true,
+    "firstBad_lo": -1
+   }
+  },
+  {
+   "name": "CHK-UPTABLE-NEW",
+   "pass": true,
+   "ms": 13,
+   "detail": {
+    "Nk_star": {
+     "12": 140,
+     "13": 175,
+     "14": 215,
+     "15": 258,
+     "16": 307,
+     "17": 359,
+     "18": 416,
+     "19": 478,
+     "20": 545,
+     "21": 615,
+     "22": 692,
+     "23": 774,
+     "24": 860,
+     "25": 952,
+     "26": 1049,
+     "27": 1151,
+     "28": 1257,
+     "29": 1369,
+     "30": 1486,
+     "31": 1609,
+     "32": 1737,
+     "33": 1870,
+     "34": 2009,
+     "35": 2153,
+     "36": 2304,
+     "37": 2459,
+     "38": 2621,
+     "39": 2788,
+     "40": 2962,
+     "41": 3140,
+     "42": 3325,
+     "43": 3516,
+     "44": 3711,
+     "45": 3915,
+     "46": 4123,
+     "47": 4337,
+     "48": 4557
+    },
+    "Nk_published": {
+     "12": 163,
+     "13": 218,
+     "14": 284,
+     "15": 362,
+     "16": 453,
+     "17": 558,
+     "18": 678,
+     "19": 814,
+     "20": 967,
+     "21": 1138,
+     "22": 1328,
+     "23": 1538,
+     "24": 1769,
+     "25": 2022,
+     "26": 2298,
+     "27": 2598,
+     "28": 2923,
+     "29": 3274,
+     "30": 3652,
+     "31": 4058,
+     "32": 4493,
+     "33": 4958,
+     "34": 5454,
+     "35": 5982,
+     "36": 6543,
+     "37": 7138,
+     "38": 7768,
+     "39": 8434,
+     "40": 9137
+    },
+    "improved": [
+     {
+      "k": 12,
+      "old": 163,
+      "new": 140
+     },
+     {
+      "k": 13,
+      "old": 218,
+      "new": 175
+     },
+     {
+      "k": 14,
+      "old": 284,
+      "new": 215
+     },
+     {
+      "k": 15,
+      "old": 362,
+      "new": 258
+     },
+     {
+      "k": 16,
+      "old": 453,
+      "new": 307
+     },
+     {
+      "k": 17,
+      "old": 558,
+      "new": 359
+     },
+     {
+      "k": 18,
+      "old": 678,
+      "new": 416
+     },
+     {
+      "k": 19,
+      "old": 814,
+      "new": 478
+     },
+     {
+      "k": 20,
+      "old": 967,
+      "new": 545
+     },
+     {
+      "k": 21,
+      "old": 1138,
+      "new": 615
+     },
+     {
+      "k": 22,
+      "old": 1328,
+      "new": 692
+     },
+     {
+      "k": 23,
+      "old": 1538,
+      "new": 774
+     },
+     {
+      "k": 24,
+      "old": 1769,
+      "new": 860
+     },
+     {
+      "k": 25,
+      "old": 2022,
+      "new": 952
+     },
+     {
+      "k": 26,
+      "old": 2298,
+      "new": 1049
+     },
+     {
+      "k": 27,
+      "old": 2598,
+      "new": 1151
+     },
+     {
+      "k": 28,
+      "old": 2923,
+      "new": 1257
+     },
+     {
+      "k": 29,
+      "old": 3274,
+      "new": 1369
+     },
+     {
+      "k": 30,
+      "old": 3652,
+      "new": 1486
+     },
+     {
+      "k": 31,
+      "old": 4058,
+      "new": 1609
+     },
+     {
+      "k": 32,
+      "old": 4493,
+      "new": 1737
+     },
+     {
+      "k": 33,
+      "old": 4958,
+      "new": 1870
+     },
+     {
+      "k": 34,
+      "old": 5454,
+      "new": 2009
+     },
+     {
+      "k": 35,
+      "old": 5982,
+      "new": 2153
+     },
+     {
+      "k": 36,
+      "old": 6543,
+      "new": 2304
+     },
+     {
+      "k": 37,
+      "old": 7138,
+      "new": 2459
+     },
+     {
+      "k": 38,
+      "old": 7768,
+      "new": 2621
+     },
+     {
+      "k": 39,
+      "old": 8434,
+      "new": 2788
+     },
+     {
+      "k": 40,
+      "old": 9137,
+      "new": 2962
+     }
+    ],
+    "n_improved": 29,
+    "note": "LB*(n) = max(LB'(n), LB''(n)); scan n in [17,10000]"
+   }
+  },
+  {
+   "name": "CHK-ASYMP",
+   "pass": true,
+   "ms": 0,
+   "detail": {
+    "rows": [
+     {
+      "n": 500,
+      "LBpp": 19,
+      "LBp": 16,
+      "ratio": "1.1875",
+      "n49": "1.1875"
+     },
+     {
+      "n": 1000,
+      "LBpp": 25,
+      "LBp": 20,
+      "ratio": "1.2500",
+      "n49": "1.1363"
+     },
+     {
+      "n": 2000,
+      "LBpp": 33,
+      "LBp": 24,
+      "ratio": "1.3750",
+      "n49": "1.1379"
+     },
+     {
+      "n": 5000,
+      "LBpp": 49,
+      "LBp": 33,
+      "ratio": "1.4848",
+      "n49": "1.1136"
+     },
+     {
+      "n": 10000,
+      "LBpp": 67,
+      "LBp": 41,
+      "ratio": "1.6341",
+      "n49": "1.1166"
+     }
+    ],
+    "note": "LBpp ~ 1.109 n^{4/9} vs LBp ~ 1.817 n^{1/3}; ratio LBpp/LBp grows with n"
+   }
+  },
+  {
+   "name": "MUT-1-KP-CORRUPT",
+   "pass": true,
+   "ms": 0,
+   "detail": {
+    "n12": 140,
+    "K_P_n12": 119,
+    "lb_star_n12": 12,
+    "lb_star_n12_corrupted": 11,
+    "n12_after_mutation": 141,
+    "killed": true
+   }
+  },
+  {
+   "name": "MUT-2-LMAX",
+   "pass": true,
+   "ms": 0,
+   "detail": {
+    "R_ok": "27192",
+    "R_overcounted": "27218",
+    "note": "Lmax+1 inflates the RHS: exclusion bound weakens (sanity of the worst-case direction)"
+   }
+  }
+ ],
+ "allPass": true,
+ "checkCount": 11
+}

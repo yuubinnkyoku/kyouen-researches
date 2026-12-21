@@ -1,0 +1,9 @@
+(1) 27|A and 9|B: 27 residue pairs, P = Q = 0 mod 81 for all: PASS
+(2) 27|A, 9∤B: 2916 solutions with 9|L, all sig19 PASS; 8748 total solutions, all sig19 have 9|L PASS
+(3) 9|B, 3∤A: 8748 solutions with 9|M, all sig19 PASS; 26244 total solutions, all sig19 have 9|M PASS
+(4) 27∤A, 9∤B: 69984 solutions mod 81, none sig19 PASS (K2062 re-verified)
+
+ALL SIG19 CHARACTERIZATION CHECKS PASS
+(19,0,0,19) realizability <=> a 27|A (9∤B) family has a
+member with 9|L, or a 9|B (3∤A) family has a member with
+9|M. Families with 27|A and 9|B are empty (81|P, 81|Q).

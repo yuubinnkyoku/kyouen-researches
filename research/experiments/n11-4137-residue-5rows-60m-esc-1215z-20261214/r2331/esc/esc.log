@@ -1,0 +1,13 @@
+11:12:27 R2331ESC_START mode=thirdonly bin=36542394eb3f7ab0 key=3459327463775010816:8192 legal=103
+11:12:28 lane gate verdict: result=2 nodes=26347125 (r2331 30M 4/4 node-exact result=2 nodes=26347125)
+11:18:32 restart after silent death (bash+node gone, no stderr logged; OOM suspected)
+11:18:43 R2331ESC_START mode=thirdonly bin=36542394eb3f7ab0 key=3459327463775010816:8192 legal=103
+11:18:44 lane gate verdict: result=2 nodes=26347125 (r2331 30M 4/4 node-exact result=2 nodes=26347125)
+(node:8396) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+11:25:57 third A@60000000: third,2331,5,103,103,2,31465090,15959808,432.03,3459327463775010816,8192,clean,quads=95670,ttOverwrites=27270786,memoPower=22
+(node:8537) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+11:33:26 third B@60000000: third,2331,5,103,103,2,31465090,15959808,447.21,3459327463775010816,8192,clean,quads=95670,ttOverwrites=27270786,memoPower=22
+11:33:48 R2331ESC third@60000000 pair node-identical result=2
+11:33:48 R2331ESC_DONE result=2 agrees with gate 2

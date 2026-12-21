@@ -1,0 +1,23 @@
+(0) seed chords = (95674445,1245870399,1759327287,2153664773)  census-SOL match=true  2ndDiff=(-8,-8)  QM²−PL²=8
+D=4919334012093203736865  a0=70137964128  P=93706829905 Q=52497070033
+(3) D mod 8 = 1  → 半整数単元なし → ε が場の基本単元
+(1) T=6264578 (even=true)  a_j saved: 6264578 (0.8s)
+(2) state at 2T: a=140275928256 (m,d)=(70137964128,1) expect (70137964128,1) MATCH — 周期確認 OK
+(4) materializing epsilon via product tree...
+  materialized in 7.4s
+(5) U²−D·V² = 1
+  == +1  EXACT OK（T 偶 → p_{T−1} が norm+1 基本単元・ε₊ = ε）
+  toString 2.1s
+  digits(U)=3228625  digits(V)=3228614
+  sha256(U) = 158736b7068d3890cfd12095ac0fb23906855fe35c20ac74088d0efcd9271130
+  sha256(V) = 9edbafcd926fabc256b9ebe9fddeb57755e40204843791a920a6d9bd8df275a7
+  U head=1205984640345060502248621150450773331916...  tail=...3222552180884909414818313688008253014529
+  V head=1719446316028323199897879349083300861117...  tail=...1317207419098910970941037081467843523104
+(6) next-gen (L',M'): QM'²−PL'² = 8  == 8  OK
+  chords 2ndDiff: e1=-8 e2=-8  OK
+  increasing=true allOdd=true
+  digits(d3_next)=3228634  sha256(d3_next)=4995d152c2983e9a86896560b8409cde2ae091f6e4502e4ee66d69c1d505763a
+  d3_next head=5194573273380462736878021375936762370740...  tail=...7306241274329472715603130865046357832933
+total 13.4s
+(node:1673) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

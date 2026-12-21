@@ -1,0 +1,18 @@
+# w137 CFG conflict/block completeness audit (rule: p=2g+1 prime, g|f; f/g even -> block, f/g odd -> conflict)
+# source: published w132.js CFG (78 entries), first-principles recomputation
+#   f=63: blocks OK ; conflicts DIFF  CFG [3,7,19,43] -> complete [3,7,19,43,127]  (missing [127])
+#   f=65: blocks OK ; conflicts DIFF  CFG [3,11] -> complete [3,11,131]  (missing [131])
+#   f=69: blocks OK ; conflicts DIFF  CFG [3,7,47] -> complete [3,7,47,139]  (missing [139])
+#   f=74: blocks OK ; conflicts DIFF  CFG [5] -> complete [5,149]  (missing [149])
+#   f=75: blocks OK ; conflicts DIFF  CFG [3,7,11,31] -> complete [3,7,11,31,151]  (missing [151])
+#   f=78: blocks OK ; conflicts DIFF  CFG [5,13,53] -> complete [5,13,53,157]  (missing [157])
+#   f=81: blocks OK ; conflicts DIFF  CFG [3,7,19] -> complete [3,7,19,163]  (missing [163])
+#   f=83: blocks OK ; conflicts DIFF  CFG [3] -> complete [3,167]  (missing [167])
+#   f=86: blocks OK ; conflicts DIFF  CFG [5] -> complete [5,173]  (missing [173])
+#   f=89: blocks OK ; conflicts DIFF  CFG [3] -> complete [3,179]  (missing [179])
+#   f=90: blocks OK ; conflicts DIFF  CFG [5,13,37,61] -> complete [5,13,37,61,181]  (missing [181])
+#   f=95: blocks OK ; conflicts DIFF  CFG [3,11] -> complete [3,11,191]  (missing [191])
+#   f=96: blocks OK ; conflicts DIFF  CFG [] -> complete [193]  (missing [193])
+# audited 78 entries; 13 with gaps; missing primes: [127,131,139,149,151,157,163,167,173,179,181,191,193]
+# every missing prime is p = 2f+1 (g=f, f/g=1 odd) with p >= 127; first firing at k = p.
+# all published k<=107 results unaffected (p >= 127 > 107); k=181 (f=90) is the first live consequence.

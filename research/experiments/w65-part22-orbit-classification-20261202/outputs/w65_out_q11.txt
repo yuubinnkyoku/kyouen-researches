@@ -1,0 +1,13 @@
+q=11 NH=133 image order=159720 reduced gens=3
+part22 sets=199650 (C(12,2)*C(11,2)^2=199650)
+orbits=5 (elapsed 0.3s)
+sum sizes=199650 match=true
+stabs: 4 (uniform)
+stab matches parity rule (odd 4 / even 8): true
+within-(pair,orbit) class unique: true
+direction-pair correction f(pair) consistent across orbits: true
+f(pair) == canon(D(dA,dB)) for ALL pairs: true
+invariant class(dhA*dhB/D) pure on all sets: true ; injective on orbits: true
+orbits=5 expected 5 match=true
+invariant values: 1,2,3,4,5
+DONE q=11

@@ -1,0 +1,144 @@
+{
+ "controls": [
+  {
+   "q": 3,
+   "m": 2,
+   "side": "point",
+   "n": 40,
+   "c": 0,
+   "hemisystem_value": 2.0,
+   "known_answer": "exists",
+   "steps": 12000,
+   "replicas": 256,
+   "runs": [
+    {
+     "seed": 0,
+     "energy": 0.0,
+     "exact_violations": 0,
+     "worst_deficit": 0,
+     "wall_s": 0.48,
+     "verified": true,
+     "size": 20,
+     "histogram": {
+      "2": 40
+     }
+    },
+    {
+     "seed": 1,
+     "energy": 0.0,
+     "exact_violations": 0,
+     "worst_deficit": 0,
+     "wall_s": 0.45,
+     "verified": true,
+     "size": 20,
+     "histogram": {
+      "2": 40
+     }
+    },
+    {
+     "seed": 2,
+     "energy": 0.0,
+     "exact_violations": 0,
+     "worst_deficit": 0,
+     "wall_s": 0.38,
+     "verified": true,
+     "size": 20,
+     "histogram": {
+      "2": 40
+     }
+    }
+   ],
+   "found": true,
+   "best_energy": 0.0
+  },
+  {
+   "q": 5,
+   "m": 3,
+   "side": "point",
+   "n": 156,
+   "c": 0,
+   "hemisystem_value": 3.0,
+   "known_answer": "exists",
+   "steps": 12000,
+   "replicas": 256,
+   "runs": [
+    {
+     "seed": 0,
+     "energy": 0.0,
+     "exact_violations": 0,
+     "worst_deficit": 0,
+     "wall_s": 6.92,
+     "verified": true,
+     "size": 78,
+     "histogram": {
+      "3": 156
+     }
+    },
+    {
+     "seed": 1,
+     "energy": 0.0,
+     "exact_violations": 0,
+     "worst_deficit": 0,
+     "wall_s": 8.34,
+     "verified": true,
+     "size": 78,
+     "histogram": {
+      "3": 156
+     }
+    },
+    {
+     "seed": 2,
+     "energy": 48.0,
+     "exact_violations": 12,
+     "worst_deficit": 2,
+     "wall_s": 12.31
+    }
+   ],
+   "found": true,
+   "best_energy": 0.0
+  },
+  {
+   "q": 7,
+   "m": 4,
+   "side": "point",
+   "n": 400,
+   "c": 0,
+   "hemisystem_value": 4.0,
+   "known_answer": "exists",
+   "steps": 12000,
+   "replicas": 256,
+   "runs": [
+    {
+     "seed": 0,
+     "energy": 320.0,
+     "exact_violations": 80,
+     "worst_deficit": 2,
+     "wall_s": 39.01
+    },
+    {
+     "seed": 1,
+     "energy": 424.0,
+     "exact_violations": 106,
+     "worst_deficit": 2,
+     "wall_s": 40.03
+    },
+    {
+     "seed": 2,
+     "energy": 424.0,
+     "exact_violations": 106,
+     "worst_deficit": 2,
+     "wall_s": 53.88
+    }
+   ],
+   "found": false,
+   "best_energy": 320.0
+  }
+ ],
+ "open_case": {
+  "q": 7,
+  "m": 3,
+  "c": -2,
+  "note": "not run in this batch; c = -2 is not the hemisystem case, so the zero-RHS kernel structure of K1689 does not apply"
+ },
+ "wall_s": 162.6
+}

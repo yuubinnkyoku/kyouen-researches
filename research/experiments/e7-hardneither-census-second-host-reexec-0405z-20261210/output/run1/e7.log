@@ -1,0 +1,370 @@
+=== S0: input pins ===
+branches_110.txt sha256 = e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+analysis.log sha256 = 92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+search-1.log sha256 = f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+search-2.log sha256 = e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+search-3.log sha256 = e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+search-4.log sha256 = afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+search-5.log sha256 = d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+e4.log sha256 = ab8eb2bd46d27c09c4d797c7d12a9ae23a393abcb0cb9db08645d4a8dc2e2039 [PIN OK]
+e5.log sha256 = 50462d03ba5de849a4f1a22577d7683715d2361bdaf132e80332f7aaaf74f02c [PIN OK]
+e5.log S9 rows parsed: 95
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+=== S2: T4' candidates (95) + unit scope classification ===
+impossible parsed: 15, candidates parsed: 95
+scooped branches: 95/95
+unscooped (0): 
+effUnits cross-check vs analysis.log: 95/95
+=== S3: census verification (412 points) ===
+points parsed: 412
+totals: main=180 flip=180 both=48 neither=4 beyond=4
+Lemma A' point checks (S3 census): 324
+e4.log parsed: S6b rows=95 PASS=9
+=== S4: z-class enumeration (95 branches) ===
+classes enumerated: 117170; bound match vs e4.log: 95/95; prime-power solution-list checks: 19721; dichotomy failures: 0
+=== S5: census classes + Lemma A/B verification ===
+e4-style (sign-inflated) known match: 95/95
+canonical known classes: sum=193
+Lemma A/B unit checks on census points: 1552, soft-both instances: 160
+neither points with class in MIXED (Corollary D', all scooped): 4/4
+=== S6: orbit walk (+-6 steps, known eps') ===
+walk branches: 35, orbits: 172, points verified: 2236
+Lemma A/B unit checks on walked points: 7384, soft-both: 520
+Lemma A' point checks (S6 walk): 1872
+distinct classes per orbit (+-6 window): min=1 max=1, single-class orbits: 172/172
+=== S7: brute-force scan (|w| <= 25000) ===
+brute points: 124 (branches with points: 30/95), in-census: 124
+Lemma A/B unit checks on brute points: 464, soft-both: 64
+Lemma A' point checks (S7 brute): 104
+=== S8: target tables (gap=23 OPEN) + hard/soft (OPEN gap<=80) ===
+--- pos(554,109) C=445 bound=27 counts=MIXED:6/PURE:21/OPEN:0 scooped=true
+  g=1 z=91783978608 [5^1:+1 89^1:-1] type=MIXED hardmask=ss census=-
+  g=1 z=310082380008 [5^1:+1 89^1:+1] type=PURE+1 hardmask=ss census=-
+  g=1 z=62016100192 [5^1:-1 89^1:-1] type=PURE-1 hardmask=ss census=-
+  g=1 z=280314501592 [5^1:-1 89^1:+1] type=MIXED hardmask=ss census=-
+  g=1 z=277833218708 [5^1:+1 89^1:-1] type=MIXED hardmask=ss census=-
+  g=1 z=124033139908 [5^1:+1 89^1:+1] type=PURE+1 hardmask=ss census=-
+  g=1 z=248065340292 [5^1:-1 89^1:-1] type=PURE-1 hardmask=ss census=-
+  g=1 z=94265261492 [5^1:-1 89^1:+1] type=MIXED hardmask=ss census=-
+  g=89 z=39460008 [5^1:+1 89^1:n] type=PURE+1 hardmask=s. census=Y
+  g=89 z=7516192 [5^1:-1 89^1:n] type=PURE-1 hardmask=s. census=Y
+  g=89 z=15971908 [5^1:+1 89^1:n] type=PURE+1 hardmask=s. census=-
+  g=89 z=31004292 [5^1:-1 89^1:n] type=PURE-1 hardmask=s. census=-
+  g=5 z=2480343360 [5^1:n 89^1:-1] type=PURE-1 hardmask=.s census=-
+  g=5 z=12403595848 [5^1:n 89^1:+1] type=PURE+1 hardmask=.s census=-
+  g=5 z=9922312964 [5^1:n 89^1:-1] type=PURE-1 hardmask=.s census=-
+  g=5 z=4961626244 [5^1:n 89^1:+1] type=PURE+1 hardmask=.s census=-
+  g=445 z=0 [5^1:n 89^1:n] type=PURE0 hardmask=.. census=-
+  g=445 z=939524 [5^1:n 89^1:n] type=PURE0 hardmask=.. census=-
+  g=2 z=91783978608 [5^1:+1 89^1:-1] type=MIXED hardmask=ss census=-
+  g=2 z=31008519858 [5^1:+1 89^1:+1] type=PURE+1 hardmask=ss census=-
+  g=2 z=62016100192 [5^1:-1 89^1:-1] type=PURE-1 hardmask=ss census=-
+  g=2 z=1240641442 [5^1:-1 89^1:+1] type=MIXED hardmask=ss census=-
+  g=178 z=4227858 [5^1:+1 89^1:n] type=PURE+1 hardmask=s. census=-
+  g=178 z=7516192 [5^1:-1 89^1:n] type=PURE-1 hardmask=s. census=-
+  g=10 z=2480343360 [5^1:n 89^1:-1] type=PURE-1 hardmask=.s census=-
+  g=10 z=1240641442 [5^1:n 89^1:+1] type=PURE+1 hardmask=.s census=-
+  g=890 z=0 [5^1:n 89^1:n] type=PURE0 hardmask=.. census=-
+--- pos(2957,10) C=2947 bound=27 counts=MIXED:6/PURE:21/OPEN:0 scooped=true
+  g=1 z=38551251327056 [7^1:+1 421^1:-1] type=MIXED hardmask=Hs census=-
+  g=1 z=255271844132136 [7^1:+1 421^1:+1] type=PURE+1 hardmask=Hs census=-
+  g=1 z=51054361772128 [7^1:-1 421^1:-1] type=PURE-1 hardmask=Hs census=-
+  g=1 z=267774954577208 [7^1:-1 421^1:+1] type=MIXED hardmask=Hs census=-
+  g=1 z=191714354279188 [7^1:+1 421^1:-1] type=MIXED hardmask=Hs census=-
+  g=1 z=102108741180004 [7^1:+1 421^1:+1] type=PURE+1 hardmask=Hs census=-
+  g=1 z=204217464724260 [7^1:-1 421^1:-1] type=PURE-1 hardmask=Hs census=-
+  g=1 z=114611851625076 [7^1:-1 421^1:+1] type=MIXED hardmask=Hs census=-
+  g=421 z=1446131336 [7^1:+1 421^1:n] type=PURE+1 hardmask=H. census=-
+  g=421 z=282171968 [7^1:-1 421^1:n] type=PURE-1 hardmask=H. census=-
+  g=421 z=581979684 [7^1:+1 421^1:n] type=PURE+1 hardmask=H. census=-
+  g=421 z=1146323620 [7^1:-1 421^1:n] type=PURE-1 hardmask=H. census=-
+  g=7 z=1041919991840 [7^1:n 421^1:-1] type=PURE-1 hardmask=.s census=Y
+  g=7 z=5209635230696 [7^1:n 421^1:+1] type=PURE+1 hardmask=.s census=Y
+  g=7 z=4167697603108 [7^1:n 421^1:-1] type=PURE-1 hardmask=.s census=-
+  g=7 z=2083857619428 [7^1:n 421^1:+1] type=PURE+1 hardmask=.s census=-
+  g=2947 z=0 [7^1:n 421^1:n] type=PURE0 hardmask=.. census=-
+  g=2947 z=17635748 [7^1:n 421^1:n] type=PURE0 hardmask=.. census=-
+  g=2 z=38551251327056 [7^1:+1 421^1:-1] type=MIXED hardmask=Hs census=-
+  g=2 z=25527189703938 [7^1:+1 421^1:+1] type=PURE+1 hardmask=Hs census=-
+  g=2 z=51054361772128 [7^1:-1 421^1:-1] type=PURE-1 hardmask=Hs census=-
+  g=2 z=38030300149010 [7^1:-1 421^1:+1] type=MIXED hardmask=Hs census=-
+  g=842 z=149903858 [7^1:+1 421^1:n] type=PURE+1 hardmask=H. census=-
+  g=842 z=282171968 [7^1:-1 421^1:n] type=PURE-1 hardmask=H. census=-
+  g=14 z=1041919991840 [7^1:n 421^1:-1] type=PURE-1 hardmask=.s census=-
+  g=14 z=520968813794 [7^1:n 421^1:+1] type=PURE+1 hardmask=.s census=-
+  g=5894 z=0 [7^1:n 421^1:n] type=PURE0 hardmask=.. census=-
+--- pos(9962,6997) C=2965 bound=27 counts=MIXED:6/PURE:21/OPEN:0 scooped=true
+  g=1 z=1889877191826208 [5^1:-1 593^1:-1] type=PURE-1 hardmask=ss census=-
+  g=1 z=5820822627915208 [5^1:-1 593^1:+1] type=MIXED hardmask=ss census=-
+  g=1 z=5518441812880992 [5^1:+1 593^1:-1] type=MIXED hardmask=ss census=-
+  g=1 z=9449387248969992 [5^1:+1 593^1:+1] type=PURE+1 hardmask=ss census=-
+  g=1 z=7559509412224308 [5^1:-1 593^1:-1] type=PURE-1 hardmask=ss census=-
+  g=1 z=151190407517108 [5^1:-1 593^1:+1] type=MIXED hardmask=ss census=-
+  g=1 z=11188074033279092 [5^1:+1 593^1:-1] type=MIXED hardmask=ss census=-
+  g=1 z=3779755028571892 [5^1:+1 593^1:+1] type=PURE+1 hardmask=ss census=-
+  g=593 z=5159355808 [5^1:-1 593^1:n] type=PURE-1 hardmask=s. census=Y
+  g=593 z=27086617992 [5^1:+1 593^1:n] type=PURE+1 hardmask=s. census=Y
+  g=593 z=21282342708 [5^1:-1 593^1:n] type=PURE-1 hardmask=s. census=-
+  g=593 z=10963631092 [5^1:+1 593^1:n] type=PURE+1 hardmask=s. census=-
+  g=5 z=75594881298816 [5^1:n 593^1:-1] type=PURE-1 hardmask=.s census=-
+  g=5 z=377975696333032 [5^1:n 593^1:+1] type=PURE+1 hardmask=.s census=-
+  g=5 z=302380170114740 [5^1:n 593^1:-1] type=PURE-1 hardmask=.s census=-
+  g=5 z=151190407517108 [5^1:n 593^1:+1] type=PURE+1 hardmask=.s census=-
+  g=2965 z=0 [5^1:n 593^1:n] type=PURE0 hardmask=.. census=-
+  g=2965 z=644919476 [5^1:n 593^1:n] type=PURE0 hardmask=.. census=-
+  g=2 z=1889877191826208 [5^1:-1 593^1:-1] type=PURE-1 hardmask=ss census=-
+  g=2 z=151190407517108 [5^1:-1 593^1:+1] type=MIXED hardmask=ss census=-
+  g=2 z=2683625702681942 [5^1:+1 593^1:-1] type=MIXED hardmask=ss census=-
+  g=2 z=944938918372842 [5^1:+1 593^1:+1] type=PURE+1 hardmask=ss census=-
+  g=1186 z=5159355808 [5^1:-1 593^1:n] type=PURE-1 hardmask=s. census=-
+  g=1186 z=2902137642 [5^1:+1 593^1:n] type=PURE+1 hardmask=s. census=-
+  g=10 z=75594881298816 [5^1:n 593^1:-1] type=PURE-1 hardmask=.s census=-
+  g=10 z=37797763109146 [5^1:n 593^1:+1] type=PURE+1 hardmask=.s census=-
+  g=5930 z=0 [5^1:n 593^1:n] type=PURE0 hardmask=.. census=-
+--- pos(121138,35369) C=85769 bound=27 counts=MIXED:6/PURE:21/OPEN:0 scooped=true
+  g=1 z=653160564711224736040 [199^1:+1 431^1:+1] type=PURE+1 hardmask=HH census=-
+  g=1 z=575937823737479987960 [199^1:+1 431^1:-1] type=MIXED hardmask=HH census=-
+  g=1 z=207854853894680330480 [199^1:-1 431^1:+1] type=MIXED hardmask=HH census=-
+  g=1 z=130632112920935582400 [199^1:-1 431^1:-1] type=PURE-1 hardmask=HH census=-
+  g=1 z=261264225895144576820 [199^1:+1 431^1:+1] type=PURE+1 hardmask=HH census=-
+  g=1 z=184041484921399828740 [199^1:+1 431^1:-1] type=MIXED hardmask=HH census=-
+  g=1 z=599751192710760489700 [199^1:-1 431^1:+1] type=MIXED hardmask=HH census=-
+  g=1 z=522528451737015741620 [199^1:-1 431^1:-1] type=PURE-1 hardmask=HH census=-
+  g=431 z=3516151740144040 [199^1:+1 431^1:n] type=PURE+1 hardmask=H. census=-
+  g=431 z=703209038664000 [199^1:-1 431^1:n] type=PURE-1 hardmask=H. census=-
+  g=431 z=1406471350740020 [199^1:+1 431^1:n] type=PURE+1 hardmask=H. census=-
+  g=431 z=2812889428068020 [199^1:-1 431^1:n] type=PURE-1 hardmask=H. census=-
+  g=199 z=16493554908216040 [199^1:n 431^1:+1] type=PURE+1 hardmask=.H census=Y
+  g=199 z=3298689672278400 [199^1:n 431^1:-1] type=PURE-1 hardmask=.H census=Y
+  g=199 z=6597432617968820 [199^1:n 431^1:+1] type=PURE+1 hardmask=.H census=-
+  g=199 z=13194811962525620 [199^1:n 431^1:-1] type=PURE-1 hardmask=.H census=-
+  g=85769 z=0 [199^1:n 431^1:n] type=PURE0 hardmask=.. census=-
+  g=85769 z=53273412020 [199^1:n 431^1:n] type=PURE0 hardmask=.. census=-
+  g=2 z=65316056487104497210 [199^1:+1 431^1:+1] type=PURE+1 hardmask=HH census=-
+  g=2 z=184041484921399828740 [199^1:+1 431^1:-1] type=MIXED hardmask=HH census=-
+  g=2 z=11906684486640250870 [199^1:-1 431^1:+1] type=MIXED hardmask=HH census=-
+  g=2 z=130632112920935582400 [199^1:-1 431^1:-1] type=PURE-1 hardmask=HH census=-
+  g=862 z=351631156038010 [199^1:+1 431^1:n] type=PURE+1 hardmask=H. census=-
+  g=862 z=703209038664000 [199^1:-1 431^1:n] type=PURE-1 hardmask=H. census=-
+  g=398 z=1649371472845210 [199^1:n 431^1:+1] type=PURE+1 hardmask=.H census=-
+  g=398 z=3298689672278400 [199^1:n 431^1:-1] type=PURE-1 hardmask=.H census=-
+  g=171538 z=0 [199^1:n 431^1:n] type=PURE0 hardmask=.. census=-
+  neg(1097,593) bound=75 DEAD=0 boundLive=75 MIXED=40 neitherOrbitBound=40 (e4 gap=71, canonicalKnown=2, canonicalGapLive=73) hard-neither-classes=0 soft=40
+  neg(377,197) bound=45 DEAD=0 boundLive=45 MIXED=22 neitherOrbitBound=22 (e4 gap=41, canonicalKnown=2, canonicalGapLive=43) hard-neither-classes=0 soft=22
+  neg(3809,3137) bound=45 DEAD=0 boundLive=45 MIXED=22 neitherOrbitBound=22 (e4 gap=43, canonicalKnown=2, canonicalGapLive=43) hard-neither-classes=2 soft=20
+  neg(5317,2965) bound=45 DEAD=0 boundLive=45 MIXED=22 neitherOrbitBound=22 (e4 gap=41, canonicalKnown=2, canonicalGapLive=43) hard-neither-classes=0 soft=22
+  neg(949,493) bound=45 DEAD=0 boundLive=45 MIXED=22 neitherOrbitBound=22 (e4 gap=43, canonicalKnown=2, canonicalGapLive=43) hard-neither-classes=2 soft=20
+  pos(121138,35369) bound=27 DEAD=0 boundLive=27 MIXED=6 neitherOrbitBound=6 (e4 gap=23, canonicalKnown=2, canonicalGapLive=25) hard-neither-classes=6 soft=0
+  pos(1465,2) bound=81 DEAD=0 boundLive=81 MIXED=36 neitherOrbitBound=36 (e4 gap=79, canonicalKnown=2, canonicalGapLive=79) hard-neither-classes=36 soft=0
+  pos(2957,10) bound=27 DEAD=0 boundLive=27 MIXED=6 neitherOrbitBound=6 (e4 gap=23, canonicalKnown=2, canonicalGapLive=25) hard-neither-classes=0 soft=6
+  pos(46705,24578) bound=81 DEAD=0 boundLive=81 MIXED=36 neitherOrbitBound=36 (e4 gap=77, canonicalKnown=2, canonicalGapLive=79) hard-neither-classes=0 soft=36
+  pos(554,109) bound=27 DEAD=0 boundLive=27 MIXED=6 neitherOrbitBound=6 (e4 gap=23, canonicalKnown=2, canonicalGapLive=25) hard-neither-classes=0 soft=6
+  pos(8875105,825266) bound=81 DEAD=0 boundLive=81 MIXED=36 neitherOrbitBound=36 (e4 gap=77, canonicalKnown=2, canonicalGapLive=79) hard-neither-classes=36 soft=0
+  pos(9962,6997) bound=27 DEAD=0 boundLive=27 MIXED=6 neitherOrbitBound=6 (e4 gap=23, canonicalKnown=2, canonicalGapLive=25) hard-neither-classes=0 soft=6
+--- structural global neither-freedom (MIXED=0, Corollary D' on all 95) ---
+structurally neither-free branches: 0 (new beyond e4 threshold PASS: 0)
+=== S9: summary (95 branches, all scooped under Lemma A') ===
+  pos(37,1) k3=2 bound=864 DEAD=324 boundLive=540 MIXED=144 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=144) PURE=396 neitherOrbitBound=144 canonicalKnown=4 structFree=- passByThreshold=Y
+  neg(260,181) k3=2 bound=240 DEAD=90 boundLive=150 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=114 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(100,89) k3=3 bound=198 DEAD=54 boundLive=144 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=108 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(101,52) k3=2 bound=864 DEAD=324 boundLive=540 MIXED=108 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=108) PURE=432 neitherOrbitBound=108 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(53,17) k3=2 bound=144 DEAD=54 boundLive=90 MIXED=24 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=24) PURE=66 neitherOrbitBound=24 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(181,116) k3=3 bound=198 DEAD=54 boundLive=144 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=108 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(1109,772) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=114 (e5MIXED=96 kept=60 lostToDead=36 newFromThree=54) PURE=156 neitherOrbitBound=114 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(1405,37) k3=2 bound=624 DEAD=234 boundLive=390 MIXED=198 (e5MIXED=192 kept=120 lostToDead=72 newFromThree=78) PURE=192 neitherOrbitBound=198 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(949,493) k3=0 bound=45 DEAD=0 boundLive=45 MIXED=22 (e5MIXED=22 kept=22 lostToDead=0 newFromThree=0) PURE=23 neitherOrbitBound=22 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(257,5) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=134 (e5MIXED=128 kept=80 lostToDead=48 newFromThree=54) PURE=136 neitherOrbitBound=134 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(229,13) k3=3 bound=286 DEAD=78 boundLive=208 MIXED=72 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=72) PURE=136 neitherOrbitBound=72 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(1949,1061) k3=0 bound=135 DEAD=0 boundLive=135 MIXED=88 (e5MIXED=88 kept=88 lostToDead=0 newFromThree=0) PURE=47 neitherOrbitBound=88 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(941,221) k3=2 bound=816 DEAD=306 boundLive=510 MIXED=262 (e5MIXED=256 kept=160 lostToDead=96 newFromThree=102) PURE=248 neitherOrbitBound=262 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(181,73) k3=3 bound=198 DEAD=54 boundLive=144 MIXED=48 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=48) PURE=96 neitherOrbitBound=48 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(85,13) k3=2 bound=208 DEAD=78 boundLive=130 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=94 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(554,109) k3=0 bound=27 DEAD=0 boundLive=27 MIXED=6 (e5MIXED=6 kept=6 lostToDead=0 newFromThree=0) PURE=21 neitherOrbitBound=6 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(500,337) k3=3 bound=198 DEAD=54 boundLive=144 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=108 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(2809,1921) k3=0 bound=135 DEAD=0 boundLive=135 MIXED=88 (e5MIXED=88 kept=88 lostToDead=0 newFromThree=0) PURE=47 neitherOrbitBound=88 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(577,145) k3=3 bound=6732 DEAD=1836 boundLive=4896 MIXED=1728 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=1728) PURE=3168 neitherOrbitBound=1728 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(773,17) k3=3 bound=594 DEAD=162 boundLive=432 MIXED=236 (e5MIXED=176 kept=128 lostToDead=48 newFromThree=108) PURE=196 neitherOrbitBound=236 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(41,5) k3=2 bound=144 DEAD=54 boundLive=90 MIXED=24 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=24) PURE=66 neitherOrbitBound=24 canonicalKnown=4 structFree=- passByThreshold=-
+  pos(365,149) k3=3 bound=286 DEAD=78 boundLive=208 MIXED=72 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=72) PURE=136 neitherOrbitBound=72 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(257,148) k3=4 bound=252 DEAD=54 boundLive=198 MIXED=54 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=54) PURE=144 neitherOrbitBound=54 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(11629,1369) k3=3 bound=1782 DEAD=486 boundLive=1296 MIXED=900 (e5MIXED=924 kept=672 lostToDead=252 newFromThree=228) PURE=396 neitherOrbitBound=900 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(377,197) k3=0 bound=45 DEAD=0 boundLive=45 MIXED=22 (e5MIXED=22 kept=22 lostToDead=0 newFromThree=0) PURE=23 neitherOrbitBound=22 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(932,661) k3=3 bound=198 DEAD=54 boundLive=144 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=108 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(53353,1405) k3=3 bound=1782 DEAD=486 boundLive=1296 MIXED=900 (e5MIXED=924 kept=672 lostToDead=252 newFromThree=228) PURE=396 neitherOrbitBound=900 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(661,500) k3=3 bound=198 DEAD=54 boundLive=144 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=108 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(3809,3137) k3=0 bound=45 DEAD=0 boundLive=45 MIXED=22 (e5MIXED=22 kept=22 lostToDead=0 newFromThree=0) PURE=23 neitherOrbitBound=22 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(36037,18721) k3=0 bound=135 DEAD=0 boundLive=135 MIXED=88 (e5MIXED=88 kept=88 lostToDead=0 newFromThree=0) PURE=47 neitherOrbitBound=88 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(689,5) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=134 (e5MIXED=128 kept=80 lostToDead=48 newFromThree=54) PURE=136 neitherOrbitBound=134 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(67076,46693) k3=2 bound=144 DEAD=54 boundLive=90 MIXED=18 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=18) PURE=72 neitherOrbitBound=18 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(5473,1) k3=2 bound=6048 DEAD=2268 boundLive=3780 MIXED=1956 (e5MIXED=1920 kept=1200 lostToDead=720 newFromThree=756) PURE=1824 neitherOrbitBound=1956 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(1972,1097) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=114 (e5MIXED=96 kept=60 lostToDead=36 newFromThree=54) PURE=156 neitherOrbitBound=114 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(1109,857) k3=2 bound=2592 DEAD=972 boundLive=1620 MIXED=804 (e5MIXED=768 kept=480 lostToDead=288 newFromThree=324) PURE=816 neitherOrbitBound=804 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(1601,17) k3=2 bound=816 DEAD=306 boundLive=510 MIXED=262 (e5MIXED=256 kept=160 lostToDead=96 newFromThree=102) PURE=248 neitherOrbitBound=262 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(2333,1636) k3=4 bound=420 DEAD=90 boundLive=330 MIXED=108 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=108) PURE=222 neitherOrbitBound=108 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(65,29) k3=2 bound=144 DEAD=54 boundLive=90 MIXED=24 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=24) PURE=66 neitherOrbitBound=24 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(1465,2) k3=0 bound=81 DEAD=0 boundLive=81 MIXED=36 (e5MIXED=36 kept=36 lostToDead=0 newFromThree=0) PURE=45 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(53954,5017) k3=0 bound=162 DEAD=0 boundLive=162 MIXED=36 (e5MIXED=36 kept=36 lostToDead=0 newFromThree=0) PURE=126 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(128644,98093) k3=2 bound=1296 DEAD=486 boundLive=810 MIXED=486 (e5MIXED=576 kept=360 lostToDead=216 newFromThree=126) PURE=324 neitherOrbitBound=486 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(4373,3293) k3=3 bound=858 DEAD=234 boundLive=624 MIXED=348 (e5MIXED=264 kept=192 lostToDead=72 newFromThree=156) PURE=276 neitherOrbitBound=348 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(1525,337) k3=3 bound=594 DEAD=162 boundLive=432 MIXED=236 (e5MIXED=176 kept=128 lostToDead=48 newFromThree=108) PURE=196 neitherOrbitBound=236 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(286117,199172) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=114 (e5MIXED=96 kept=60 lostToDead=36 newFromThree=54) PURE=156 neitherOrbitBound=114 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(409,13) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=134 (e5MIXED=128 kept=80 lostToDead=48 newFromThree=54) PURE=136 neitherOrbitBound=134 canonicalKnown=2 structFree=- passByThreshold=Y
+  neg(8465,8356) k3=3 bound=594 DEAD=162 boundLive=432 MIXED=204 (e5MIXED=132 kept=96 lostToDead=36 newFromThree=108) PURE=228 neitherOrbitBound=204 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(28225,1261) k3=2 bound=1296 DEAD=486 boundLive=810 MIXED=534 (e5MIXED=672 kept=420 lostToDead=252 newFromThree=114) PURE=276 neitherOrbitBound=534 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(1018,101) k3=0 bound=27 DEAD=0 boundLive=27 MIXED=6 (e5MIXED=6 kept=6 lostToDead=0 newFromThree=0) PURE=21 neitherOrbitBound=6 canonicalKnown=2 structFree=- passByThreshold=Y
+  neg(33973,17876) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=114 (e5MIXED=96 kept=60 lostToDead=36 newFromThree=54) PURE=156 neitherOrbitBound=114 canonicalKnown=1 structFree=- passByThreshold=Y
+  pos(89,17) k3=2 bound=208 DEAD=78 boundLive=130 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=94 neitherOrbitBound=36 canonicalKnown=4 structFree=- passByThreshold=-
+  pos(21865,3074) k3=0 bound=81 DEAD=0 boundLive=81 MIXED=36 (e5MIXED=36 kept=36 lostToDead=0 newFromThree=0) PURE=45 neitherOrbitBound=36 canonicalKnown=1 structFree=- passByThreshold=Y
+  pos(12385,109) k3=2 bound=1296 DEAD=486 boundLive=810 MIXED=534 (e5MIXED=672 kept=420 lostToDead=252 newFromThree=114) PURE=276 neitherOrbitBound=534 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(2137,1220) k3=2 bound=144 DEAD=54 boundLive=90 MIXED=18 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=18) PURE=72 neitherOrbitBound=18 canonicalKnown=2 structFree=- passByThreshold=Y
+  pos(2957,10) k3=0 bound=27 DEAD=0 boundLive=27 MIXED=6 (e5MIXED=6 kept=6 lostToDead=0 newFromThree=0) PURE=21 neitherOrbitBound=6 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(46804,28013) k3=3 bound=594 DEAD=162 boundLive=432 MIXED=204 (e5MIXED=132 kept=96 lostToDead=36 newFromThree=108) PURE=228 neitherOrbitBound=204 canonicalKnown=1 structFree=- passByThreshold=Y
+  pos(471745,99793) k3=4 bound=4284 DEAD=918 boundLive=3366 MIXED=2434 (e5MIXED=2296 kept=1804 lostToDead=492 newFromThree=630) PURE=932 neitherOrbitBound=2434 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(313921,113797) k3=3 bound=1782 DEAD=486 boundLive=1296 MIXED=900 (e5MIXED=924 kept=672 lostToDead=252 newFromThree=228) PURE=396 neitherOrbitBound=900 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(449,388) k3=3 bound=198 DEAD=54 boundLive=144 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=108 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(252601,127513) k3=0 bound=810 DEAD=0 boundLive=810 MIXED=528 (e5MIXED=528 kept=528 lostToDead=0 newFromThree=0) PURE=282 neitherOrbitBound=528 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(2026009,53353) k3=2 bound=7344 DEAD=2754 boundLive=4590 MIXED=3586 (e5MIXED=5056 kept=3160 lostToDead=1896 newFromThree=426) PURE=1004 neitherOrbitBound=3586 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(4181,3137) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=134 (e5MIXED=128 kept=80 lostToDead=48 newFromThree=54) PURE=136 neitherOrbitBound=134 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(949,157) k3=2 bound=624 DEAD=234 boundLive=390 MIXED=198 (e5MIXED=192 kept=120 lostToDead=72 newFromThree=78) PURE=192 neitherOrbitBound=198 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(1338397,1020548) k3=2 bound=3888 DEAD=1458 boundLive=2430 MIXED=1770 (e5MIXED=2400 kept=1500 lostToDead=900 newFromThree=270) PURE=660 neitherOrbitBound=1770 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(8149,949) k3=2 bound=1680 DEAD=630 boundLive=1050 MIXED=592 (e5MIXED=640 kept=400 lostToDead=240 newFromThree=192) PURE=458 neitherOrbitBound=592 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(142297,72164) k3=3 bound=990 DEAD=270 boundLive=720 MIXED=372 (e5MIXED=264 kept=192 lostToDead=72 newFromThree=180) PURE=348 neitherOrbitBound=372 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(24373,12356) k3=2 bound=1296 DEAD=486 boundLive=810 MIXED=486 (e5MIXED=576 kept=360 lostToDead=216 newFromThree=126) PURE=324 neitherOrbitBound=486 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(9962,6997) k3=0 bound=27 DEAD=0 boundLive=27 MIXED=6 (e5MIXED=6 kept=6 lostToDead=0 newFromThree=0) PURE=21 neitherOrbitBound=6 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(9685,73) k3=3 bound=594 DEAD=162 boundLive=432 MIXED=236 (e5MIXED=176 kept=128 lostToDead=48 newFromThree=108) PURE=196 neitherOrbitBound=236 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(10933,3265) k3=3 bound=594 DEAD=162 boundLive=432 MIXED=236 (e5MIXED=176 kept=128 lostToDead=48 newFromThree=108) PURE=196 neitherOrbitBound=236 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(13108,9113) k3=3 bound=198 DEAD=54 boundLive=144 MIXED=36 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=36) PURE=108 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(10996,7877) k3=4 bound=252 DEAD=54 boundLive=198 MIXED=54 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=54) PURE=144 neitherOrbitBound=54 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(48281,11237) k3=3 bound=1386 DEAD=378 boundLive=1008 MIXED=612 (e5MIXED=528 kept=384 lostToDead=144 newFromThree=228) PURE=396 neitherOrbitBound=612 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(697,356) k3=4 bound=252 DEAD=54 boundLive=198 MIXED=54 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=54) PURE=144 neitherOrbitBound=54 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(5317,2965) k3=0 bound=45 DEAD=0 boundLive=45 MIXED=22 (e5MIXED=22 kept=22 lostToDead=0 newFromThree=0) PURE=23 neitherOrbitBound=22 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(54793,38132) k3=2 bound=2160 DEAD=810 boundLive=1350 MIXED=858 (e5MIXED=1056 kept=660 lostToDead=396 newFromThree=198) PURE=492 neitherOrbitBound=858 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(43165,397) k3=5 bound=1734 DEAD=306 boundLive=1428 MIXED=856 (e5MIXED=544 kept=448 lostToDead=96 newFromThree=408) PURE=572 neitherOrbitBound=856 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(2992580,1533781) k3=6 bound=1080 DEAD=162 boundLive=918 MIXED=474 (e5MIXED=240 kept=204 lostToDead=36 newFromThree=270) PURE=444 neitherOrbitBound=474 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(1097,593) k3=0 bound=75 DEAD=0 boundLive=75 MIXED=40 (e5MIXED=40 kept=40 lostToDead=0 newFromThree=0) PURE=35 neitherOrbitBound=40 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(5849,233) k3=3 bound=1122 DEAD=306 boundLive=816 MIXED=460 (e5MIXED=352 kept=256 lostToDead=96 newFromThree=204) PURE=356 neitherOrbitBound=460 canonicalKnown=2 structFree=- passByThreshold=Y
+  pos(449,233) k3=3 bound=286 DEAD=78 boundLive=208 MIXED=72 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=72) PURE=136 neitherOrbitBound=72 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(247253,18833) k3=5 bound=2754 DEAD=486 boundLive=2268 MIXED=1632 (e5MIXED=1428 kept=1176 lostToDead=252 newFromThree=456) PURE=636 neitherOrbitBound=1632 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(17305348,12046613) k3=2 bound=18144 DEAD=6804 boundLive=11340 MIXED=4788 (e5MIXED=4032 kept=2520 lostToDead=1512 newFromThree=2268) PURE=6552 neitherOrbitBound=4788 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(823021,1537) k3=2 bound=1296 DEAD=486 boundLive=810 MIXED=534 (e5MIXED=672 kept=420 lostToDead=252 newFromThree=114) PURE=276 neitherOrbitBound=534 canonicalKnown=2 structFree=- passByThreshold=-
+  neg(244,197) k3=2 bound=1440 DEAD=540 boundLive=900 MIXED=216 (e5MIXED=0 kept=0 lostToDead=0 newFromThree=216) PURE=684 neitherOrbitBound=216 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(301729,60817) k3=2 bound=14688 DEAD=5508 boundLive=9180 MIXED=6180 (e5MIXED=7872 kept=4920 lostToDead=2952 newFromThree=1260) PURE=3000 neitherOrbitBound=6180 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(2062141,205) k3=4 bound=4284 DEAD=918 boundLive=3366 MIXED=2434 (e5MIXED=2296 kept=1804 lostToDead=492 newFromThree=630) PURE=932 neitherOrbitBound=2434 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(121138,35369) k3=0 bound=27 DEAD=0 boundLive=27 MIXED=6 (e5MIXED=6 kept=6 lostToDead=0 newFromThree=0) PURE=21 neitherOrbitBound=6 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(8875105,825266) k3=0 bound=81 DEAD=0 boundLive=81 MIXED=36 (e5MIXED=36 kept=36 lostToDead=0 newFromThree=0) PURE=45 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(8753,850) k3=0 bound=27 DEAD=0 boundLive=27 MIXED=6 (e5MIXED=6 kept=6 lostToDead=0 newFromThree=0) PURE=21 neitherOrbitBound=6 canonicalKnown=2 structFree=- passByThreshold=Y
+  pos(67405,17077) k3=3 bound=858 DEAD=234 boundLive=624 MIXED=348 (e5MIXED=264 kept=192 lostToDead=72 newFromThree=156) PURE=276 neitherOrbitBound=348 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(1313,521) k3=2 bound=624 DEAD=234 boundLive=390 MIXED=198 (e5MIXED=192 kept=120 lostToDead=72 newFromThree=78) PURE=192 neitherOrbitBound=198 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(46705,24578) k3=0 bound=81 DEAD=0 boundLive=81 MIXED=36 (e5MIXED=36 kept=36 lostToDead=0 newFromThree=0) PURE=45 neitherOrbitBound=36 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(45901,40933) k3=3 bound=858 DEAD=234 boundLive=624 MIXED=348 (e5MIXED=264 kept=192 lostToDead=72 newFromThree=156) PURE=276 neitherOrbitBound=348 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(2197,1945) k3=2 bound=432 DEAD=162 boundLive=270 MIXED=134 (e5MIXED=128 kept=80 lostToDead=48 newFromThree=54) PURE=136 neitherOrbitBound=134 canonicalKnown=2 structFree=- passByThreshold=-
+  pos(639097,575521) k3=2 bound=624 DEAD=234 boundLive=390 MIXED=198 (e5MIXED=192 kept=120 lostToDead=72 newFromThree=78) PURE=192 neitherOrbitBound=198 canonicalKnown=2 structFree=- passByThreshold=-
+total classes: 117170; total MIXED: 44254; total DEAD: 37974 (boundLive total: 79196)
+e5 exact replication (typeE5 counts + bound + known): 95/95; e5-MIXED kept-or-DEAD: 95/95 (kept 28960, lostToDead 13872, newFromThree 15294)
+e5-scooped 20: type-identical and DEAD-free: 20/20
+=== S10: hard-neither census (all 95) + window-confirmed neither-orbit lower bounds ===
+  neg(100,89) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  neg(101,52) gap=860 pass=- bound=864 DEAD=324 MIXED=108 hard-neither=0 soft=108 realizedMixed=0 realizedHardNeither=0
+  neg(1097,593) gap=71 pass=- bound=75 DEAD=0 MIXED=40 hard-neither=0 soft=40 realizedMixed=2 realizedHardNeither=0
+  neg(10996,7877) gap=250 pass=- bound=252 DEAD=54 MIXED=54 hard-neither=0 soft=54 realizedMixed=0 realizedHardNeither=0
+  neg(1109,772) gap=430 pass=- bound=432 DEAD=162 MIXED=114 hard-neither=114 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 114 MIXED classes all unrealized]
+  neg(128644,98093) gap=1292 pass=- bound=1296 DEAD=486 MIXED=486 hard-neither=114 soft=372 realizedMixed=0 realizedHardNeither=0
+  neg(13108,9113) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  neg(1338397,1020548) gap=3884 pass=- bound=3888 DEAD=1458 MIXED=1770 hard-neither=114 soft=1656 realizedMixed=0 realizedHardNeither=0
+  neg(142297,72164) gap=986 pass=- bound=990 DEAD=270 MIXED=372 hard-neither=204 soft=168 realizedMixed=0 realizedHardNeither=0
+  neg(17305348,12046613) gap=18142 pass=- bound=18144 DEAD=6804 MIXED=4788 hard-neither=0 soft=4788 realizedMixed=0 realizedHardNeither=0
+  neg(181,116) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  neg(1949,1061) gap=131 pass=- bound=135 DEAD=0 MIXED=88 hard-neither=2 soft=86 realizedMixed=2 realizedHardNeither=0
+  neg(1972,1097) gap=428 pass=- bound=432 DEAD=162 MIXED=114 hard-neither=114 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 114 MIXED classes all unrealized]
+  neg(2137,1220) gap=140 pass=Y bound=144 DEAD=54 MIXED=18 hard-neither=0 soft=18 realizedMixed=0 realizedHardNeither=0
+  neg(2333,1636) gap=418 pass=- bound=420 DEAD=90 MIXED=108 hard-neither=108 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 108 MIXED classes all unrealized]
+  neg(24373,12356) gap=1294 pass=- bound=1296 DEAD=486 MIXED=486 hard-neither=114 soft=372 realizedMixed=0 realizedHardNeither=0
+  neg(244,197) gap=1436 pass=- bound=1440 DEAD=540 MIXED=216 hard-neither=216 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 216 MIXED classes all unrealized]
+  neg(252601,127513) gap=808 pass=- bound=810 DEAD=0 MIXED=528 hard-neither=12 soft=516 realizedMixed=2 realizedHardNeither=0
+  neg(257,148) gap=250 pass=- bound=252 DEAD=54 MIXED=54 hard-neither=0 soft=54 realizedMixed=0 realizedHardNeither=0
+  neg(260,181) gap=238 pass=- bound=240 DEAD=90 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  neg(2809,1921) gap=131 pass=- bound=135 DEAD=0 MIXED=88 hard-neither=2 soft=86 realizedMixed=2 realizedHardNeither=0
+  neg(286117,199172) gap=430 pass=- bound=432 DEAD=162 MIXED=114 hard-neither=114 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 114 MIXED classes all unrealized]
+  neg(2992580,1533781) gap=1076 pass=- bound=1080 DEAD=162 MIXED=474 hard-neither=474 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 474 MIXED classes all unrealized]
+  neg(33973,17876) gap=431 pass=Y bound=432 DEAD=162 MIXED=114 hard-neither=114 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 114 MIXED classes all unrealized]
+  neg(36037,18721) gap=133 pass=- bound=135 DEAD=0 MIXED=88 hard-neither=12 soft=76 realizedMixed=0 realizedHardNeither=0
+  neg(377,197) gap=41 pass=- bound=45 DEAD=0 MIXED=22 hard-neither=0 soft=22 realizedMixed=2 realizedHardNeither=0
+  neg(3809,3137) gap=43 pass=- bound=45 DEAD=0 MIXED=22 hard-neither=2 soft=20 realizedMixed=2 realizedHardNeither=0
+  neg(449,388) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  neg(46804,28013) gap=593 pass=Y bound=594 DEAD=162 MIXED=204 hard-neither=36 soft=168 realizedMixed=0 realizedHardNeither=0
+  neg(500,337) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  neg(5317,2965) gap=41 pass=- bound=45 DEAD=0 MIXED=22 hard-neither=0 soft=22 realizedMixed=2 realizedHardNeither=0
+  neg(54793,38132) gap=2156 pass=- bound=2160 DEAD=810 MIXED=858 hard-neither=486 soft=372 realizedMixed=0 realizedHardNeither=0
+  neg(661,500) gap=196 pass=- bound=198 DEAD=54 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  neg(67076,46693) gap=142 pass=- bound=144 DEAD=54 MIXED=18 hard-neither=0 soft=18 realizedMixed=0 realizedHardNeither=0
+  neg(697,356) gap=248 pass=- bound=252 DEAD=54 MIXED=54 hard-neither=0 soft=54 realizedMixed=0 realizedHardNeither=0
+  neg(8465,8356) gap=590 pass=- bound=594 DEAD=162 MIXED=204 hard-neither=36 soft=168 realizedMixed=0 realizedHardNeither=0
+  neg(932,661) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  neg(949,493) gap=43 pass=- bound=45 DEAD=0 MIXED=22 hard-neither=2 soft=20 realizedMixed=0 realizedHardNeither=0
+  pos(1018,101) gap=23 pass=Y bound=27 DEAD=0 MIXED=6 hard-neither=6 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 6 MIXED classes all unrealized]
+  pos(10933,3265) gap=590 pass=- bound=594 DEAD=162 MIXED=236 hard-neither=12 soft=224 realizedMixed=0 realizedHardNeither=0
+  pos(1109,857) gap=2588 pass=- bound=2592 DEAD=972 MIXED=804 hard-neither=36 soft=768 realizedMixed=2 realizedHardNeither=0
+  pos(11629,1369) gap=1780 pass=- bound=1782 DEAD=486 MIXED=900 hard-neither=12 soft=888 realizedMixed=2 realizedHardNeither=0
+  pos(121138,35369) gap=23 pass=- bound=27 DEAD=0 MIXED=6 hard-neither=6 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 6 MIXED classes all unrealized]
+  pos(12385,109) gap=1294 pass=- bound=1296 DEAD=486 MIXED=534 hard-neither=38 soft=496 realizedMixed=0 realizedHardNeither=0
+  pos(1313,521) gap=622 pass=- bound=624 DEAD=234 MIXED=198 hard-neither=134 soft=64 realizedMixed=0 realizedHardNeither=0
+  pos(1405,37) gap=622 pass=- bound=624 DEAD=234 MIXED=198 hard-neither=134 soft=64 realizedMixed=0 realizedHardNeither=0
+  pos(1465,2) gap=79 pass=- bound=81 DEAD=0 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  pos(1525,337) gap=590 pass=- bound=594 DEAD=162 MIXED=236 hard-neither=12 soft=224 realizedMixed=0 realizedHardNeither=0
+  pos(1601,17) gap=814 pass=- bound=816 DEAD=306 MIXED=262 hard-neither=198 soft=64 realizedMixed=0 realizedHardNeither=0
+  pos(181,73) gap=196 pass=- bound=198 DEAD=54 MIXED=48 hard-neither=0 soft=48 realizedMixed=2 realizedHardNeither=0
+  pos(2026009,53353) gap=7342 pass=- bound=7344 DEAD=2754 MIXED=3586 hard-neither=2730 soft=856 realizedMixed=0 realizedHardNeither=0
+  pos(2062141,205) gap=4282 pass=- bound=4284 DEAD=918 MIXED=2434 hard-neither=498 soft=1936 realizedMixed=0 realizedHardNeither=0
+  pos(21865,3074) gap=80 pass=Y bound=81 DEAD=0 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  pos(2197,1945) gap=430 pass=- bound=432 DEAD=162 MIXED=134 hard-neither=6 soft=128 realizedMixed=0 realizedHardNeither=0
+  pos(229,13) gap=284 pass=- bound=286 DEAD=78 MIXED=72 hard-neither=48 soft=24 realizedMixed=2 realizedHardNeither=0
+  pos(247253,18833) gap=2750 pass=- bound=2754 DEAD=486 MIXED=1632 hard-neither=24 soft=1608 realizedMixed=2 realizedHardNeither=0
+  pos(257,5) gap=430 pass=- bound=432 DEAD=162 MIXED=134 hard-neither=6 soft=128 realizedMixed=0 realizedHardNeither=0
+  pos(28225,1261) gap=1292 pass=- bound=1296 DEAD=486 MIXED=534 hard-neither=38 soft=496 realizedMixed=2 realizedHardNeither=0
+  pos(2957,10) gap=23 pass=- bound=27 DEAD=0 MIXED=6 hard-neither=0 soft=6 realizedMixed=0 realizedHardNeither=0
+  pos(301729,60817) gap=14686 pass=- bound=14688 DEAD=5508 MIXED=6180 hard-neither=4692 soft=1488 realizedMixed=0 realizedHardNeither=0
+  pos(313921,113797) gap=1780 pass=- bound=1782 DEAD=486 MIXED=900 hard-neither=0 soft=900 realizedMixed=0 realizedHardNeither=0
+  pos(365,149) gap=282 pass=- bound=286 DEAD=78 MIXED=72 hard-neither=48 soft=24 realizedMixed=2 realizedHardNeither=0
+  pos(37,1) gap=860 pass=Y bound=864 DEAD=324 MIXED=144 hard-neither=0 soft=144 realizedMixed=0 realizedHardNeither=0
+  pos(409,13) gap=428 pass=Y bound=432 DEAD=162 MIXED=134 hard-neither=6 soft=128 realizedMixed=0 realizedHardNeither=0
+  pos(41,5) gap=140 pass=- bound=144 DEAD=54 MIXED=24 hard-neither=0 soft=24 realizedMixed=0 realizedHardNeither=0
+  pos(4181,3137) gap=430 pass=- bound=432 DEAD=162 MIXED=134 hard-neither=0 soft=134 realizedMixed=2 realizedHardNeither=0
+  pos(43165,397) gap=1730 pass=- bound=1734 DEAD=306 MIXED=856 hard-neither=648 soft=208 realizedMixed=2 realizedHardNeither=0
+  pos(4373,3293) gap=856 pass=- bound=858 DEAD=234 MIXED=348 hard-neither=48 soft=300 realizedMixed=2 realizedHardNeither=0
+  pos(449,233) gap=282 pass=- bound=286 DEAD=78 MIXED=72 hard-neither=48 soft=24 realizedMixed=2 realizedHardNeither=0
+  pos(45901,40933) gap=854 pass=- bound=858 DEAD=234 MIXED=348 hard-neither=236 soft=112 realizedMixed=0 realizedHardNeither=0
+  pos(46705,24578) gap=77 pass=- bound=81 DEAD=0 MIXED=36 hard-neither=0 soft=36 realizedMixed=0 realizedHardNeither=0
+  pos(471745,99793) gap=4282 pass=- bound=4284 DEAD=918 MIXED=2434 hard-neither=498 soft=1936 realizedMixed=0 realizedHardNeither=0
+  pos(48281,11237) gap=1382 pass=- bound=1386 DEAD=378 MIXED=612 hard-neither=36 soft=576 realizedMixed=0 realizedHardNeither=0
+  pos(53,17) gap=142 pass=- bound=144 DEAD=54 MIXED=24 hard-neither=0 soft=24 realizedMixed=2 realizedHardNeither=0
+  pos(53353,1405) gap=1780 pass=- bound=1782 DEAD=486 MIXED=900 hard-neither=0 soft=900 realizedMixed=0 realizedHardNeither=0
+  pos(53954,5017) gap=158 pass=- bound=162 DEAD=0 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  pos(5473,1) gap=6044 pass=- bound=6048 DEAD=2268 MIXED=1956 hard-neither=1572 soft=384 realizedMixed=0 realizedHardNeither=0
+  pos(554,109) gap=23 pass=- bound=27 DEAD=0 MIXED=6 hard-neither=0 soft=6 realizedMixed=0 realizedHardNeither=0
+  pos(577,145) gap=6728 pass=- bound=6732 DEAD=1836 MIXED=1728 hard-neither=1296 soft=432 realizedMixed=0 realizedHardNeither=0
+  pos(5849,233) gap=1118 pass=Y bound=1122 DEAD=306 MIXED=460 hard-neither=72 soft=388 realizedMixed=0 realizedHardNeither=0
+  pos(639097,575521) gap=622 pass=- bound=624 DEAD=234 MIXED=198 hard-neither=134 soft=64 realizedMixed=0 realizedHardNeither=0
+  pos(65,29) gap=140 pass=- bound=144 DEAD=54 MIXED=24 hard-neither=0 soft=24 realizedMixed=0 realizedHardNeither=0
+  pos(67405,17077) gap=854 pass=- bound=858 DEAD=234 MIXED=348 hard-neither=48 soft=300 realizedMixed=0 realizedHardNeither=0
+  pos(689,5) gap=428 pass=- bound=432 DEAD=162 MIXED=134 hard-neither=6 soft=128 realizedMixed=2 realizedHardNeither=0
+  pos(773,17) gap=592 pass=- bound=594 DEAD=162 MIXED=236 hard-neither=12 soft=224 realizedMixed=0 realizedHardNeither=0
+  pos(8149,949) gap=1676 pass=- bound=1680 DEAD=630 MIXED=592 hard-neither=262 soft=330 realizedMixed=0 realizedHardNeither=0
+  pos(823021,1537) gap=1292 pass=- bound=1296 DEAD=486 MIXED=534 hard-neither=6 soft=528 realizedMixed=0 realizedHardNeither=0
+  pos(85,13) gap=206 pass=- bound=208 DEAD=78 MIXED=36 hard-neither=24 soft=12 realizedMixed=2 realizedHardNeither=0
+  pos(8753,850) gap=23 pass=Y bound=27 DEAD=0 MIXED=6 hard-neither=0 soft=6 realizedMixed=0 realizedHardNeither=0
+  pos(8875105,825266) gap=77 pass=- bound=81 DEAD=0 MIXED=36 hard-neither=36 soft=0 realizedMixed=0 realizedHardNeither=0 [ALL-HARD: global neither-free <=> 36 MIXED classes all unrealized]
+  pos(89,17) gap=200 pass=- bound=208 DEAD=78 MIXED=36 hard-neither=24 soft=12 realizedMixed=2 realizedHardNeither=2 [window-confirmed neither orbits >= 2]
+  pos(941,221) gap=812 pass=- bound=816 DEAD=306 MIXED=262 hard-neither=36 soft=226 realizedMixed=2 realizedHardNeither=0
+  pos(949,157) gap=622 pass=- bound=624 DEAD=234 MIXED=198 hard-neither=134 soft=64 realizedMixed=2 realizedHardNeither=0
+  pos(9685,73) gap=592 pass=- bound=594 DEAD=162 MIXED=236 hard-neither=0 soft=236 realizedMixed=2 realizedHardNeither=0
+  pos(9962,6997) gap=23 pass=- bound=27 DEAD=0 MIXED=6 hard-neither=0 soft=6 realizedMixed=0 realizedHardNeither=0
+System F direct check (census points in hard-neither classes, all must be neither): 4 checked, 0 failures expected
+totals: hard-neither 16646 / MIXED 44254 (soft 27608); realizedMixed 50, realizedHardNeither (window-confirmed neither orbits) 2
+all-hard MIXED branches (full reduction): 21 -> neg(100,89), neg(1109,772), neg(13108,9113), neg(181,116), neg(1972,1097), neg(2333,1636), neg(244,197), neg(260,181), neg(286117,199172), neg(2992580,1533781), neg(33973,17876), neg(449,388), neg(500,337), neg(661,500), neg(932,661), pos(1018,101), pos(121138,35369), pos(1465,2), pos(21865,3074), pos(53954,5017), pos(8875105,825266)
+=== S10b: Proposition G check (C odd & all prime factors 3 mod 4 => all MIXED hard-neither) ===
+Proposition G: condition branches with MIXED>0 all-hard: 21/21 (vacuous MIXED=0: 0, failures: 0)
+Proposition G branch list: neg(100,89), neg(1109,772), neg(13108,9113), neg(181,116), neg(1972,1097), neg(2333,1636), neg(244,197), neg(260,181), neg(286117,199172), neg(2992580,1533781), neg(33973,17876), neg(449,388), neg(500,337), neg(661,500), neg(932,661), pos(1018,101), pos(121138,35369), pos(1465,2), pos(21865,3074), pos(53954,5017), pos(8875105,825266)
+accidental all-hard branches outside Proposition G condition: 0
+TOTAL_BAD=0

@@ -1,0 +1,39 @@
+{
+ "claim": "no 27-point safe set in B(2,5,14) contains any member of the published b=5 witness pools (pool-relative, NOT a full decide)",
+ "box": [2, 5, 14],
+ "target": 27,
+ "routes": [
+  {
+   "route": "23-point pool (T23_2510 census, 2158 witnesses) + k=4 extension",
+   "tool": "batch_extend.js cat_2_5_14.json pool k=4",
+   "bases_tried": 711,
+   "bases_with_ge4_addable": 711,
+   "witnesses_found": 0,
+   "complete_for_pool": true
+  },
+  {
+   "route": "24-point pool (pool_2_5_11_24.jsonl, 301 witnesses) + k=3 extension",
+   "tool": "batch_extend.js cat_2_5_14.json pool k=3",
+   "bases_tried": 102,
+   "witnesses_found": 0,
+   "complete_for_pool": true
+  },
+  {
+   "route": "25-point pools (32+5 witnesses) + chain DFS (all k)",
+   "tool": "addable-point DFS (chain_2_5_14_18_report.json)",
+   "best_chain_size": 26,
+   "witnesses_found_27": 0,
+   "complete_for_pool": true
+  },
+  {
+   "route": "greedy T=27 (warm start from 26-pt chain witness)",
+   "tool": "greedy_2bm_T2.js seed 20261208",
+   "restarts": 180000,
+   "best_size": 26,
+   "heuristic": true,
+   "note": "non-proof; consistent with K_circ(2,5,14)=26 (budget 27 not tight)"
+  }
+ ],
+ "epistemic_status": "pool-relative complete negatives + heuristic; K_circ(2,5,14) in {26,27} remains open pending a T=27 decide",
+ "date": "2026-12-08"
+}

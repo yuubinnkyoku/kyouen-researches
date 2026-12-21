@@ -1,0 +1,912 @@
+{
+ "perK": [
+  {
+   "k": 8,
+   "windows": {
+    "ep-": {
+     "spots": 39,
+     "uniAlways": 543,
+     "achAlways": 57,
+     "alwaysExpected": 57,
+     "alwaysOK": true,
+     "achCondCount": 1,
+     "condExpectedCount": 1,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f14+1": 24
+     },
+     "achNever": 65,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 43,
+     "uniAlways": 537,
+     "achAlways": 52,
+     "alwaysExpected": 52,
+     "alwaysOK": true,
+     "achCondCount": 2,
+     "condExpectedCount": 2,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g6+f10": 36,
+      "+g8+f10": 40
+     },
+     "achNever": 69,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 123,
+    "distinctGotEpM": 123,
+    "q0Expected": 142,
+    "q0Got": 142,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f12+f16"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g12-g16"
+     ]
+    },
+    "minFormExpectedEpM": "-f12+f16",
+    "minFormExpectedEpP": "+g12-g16",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 9,
+   "windows": {
+    "ep-": {
+     "spots": 44,
+     "uniAlways": 677,
+     "achAlways": 77,
+     "alwaysExpected": 77,
+     "alwaysOK": true,
+     "achCondCount": 1,
+     "condExpectedCount": 1,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f16+1": 29
+     },
+     "achNever": 79,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 39,
+     "uniAlways": 669,
+     "achAlways": 70,
+     "alwaysExpected": 70,
+     "alwaysOK": true,
+     "achCondCount": 4,
+     "condExpectedCount": 4,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "-f4+g8": 30,
+      "+g10+f12": 19,
+      "+g6+f12": 18,
+      "+g8+f12": 3
+     },
+     "achNever": 83,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 157,
+    "distinctGotEpM": 157,
+    "q0Expected": 226,
+    "q0Got": 226,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f14+f18"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g14-g18"
+     ]
+    },
+    "minFormExpectedEpM": "-f14+f18",
+    "minFormExpectedEpP": "+g14-g18",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 10,
+   "windows": {
+    "ep-": {
+     "spots": 41,
+     "uniAlways": 822,
+     "achAlways": 96,
+     "alwaysExpected": 96,
+     "alwaysOK": true,
+     "achCondCount": 4,
+     "condExpectedCount": 4,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f18+1": 30,
+      "+g8+f14": 26,
+      "+g10+f14": 25,
+      "-f4+g8": 4
+     },
+     "achNever": 95,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 43,
+     "uniAlways": 815,
+     "achAlways": 90,
+     "alwaysExpected": 90,
+     "alwaysOK": true,
+     "achCondCount": 3,
+     "condExpectedCount": 3,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "-f4+g6": 24,
+      "+g12+f14": 5,
+      "+g6+f14": 4
+     },
+     "achNever": 102,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 195,
+    "distinctGotEpM": 195,
+    "q0Expected": 338,
+    "q0Got": 338,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f16+f20"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g16-g20"
+     ]
+    },
+    "minFormExpectedEpM": "-f16+f20",
+    "minFormExpectedEpP": "+g16-g20",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 11,
+   "windows": {
+    "ep-": {
+     "spots": 37,
+     "uniAlways": 980,
+     "achAlways": 116,
+     "alwaysExpected": 116,
+     "alwaysOK": true,
+     "achCondCount": 7,
+     "condExpectedCount": 7,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f20+1": 26,
+      "+g6+f16": 32,
+      "+g14+f16": 31,
+      "+g8+f16": 5,
+      "+g12+f16": 1,
+      "-f4+g6": 26,
+      "-f4+g14": 17
+     },
+     "achNever": 114,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 42,
+     "uniAlways": 976,
+     "achAlways": 113,
+     "alwaysExpected": 113,
+     "alwaysOK": true,
+     "achCondCount": 1,
+     "condExpectedCount": 1,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g20+1": 1
+     },
+     "achNever": 123,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 237,
+    "distinctGotEpM": 237,
+    "q0Expected": 482,
+    "q0Got": 482,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f18+f22"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g18-g22"
+     ]
+    },
+    "minFormExpectedEpM": "-f18+f22",
+    "minFormExpectedEpP": "+g18-g22",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 12,
+   "windows": {
+    "ep-": {
+     "spots": 39,
+     "uniAlways": 1157,
+     "achAlways": 143,
+     "alwaysExpected": 143,
+     "alwaysOK": true,
+     "achCondCount": 4,
+     "condExpectedCount": 4,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f22+1": 33,
+      "+g6+f18": 31,
+      "+g16+f18": 28,
+      "-f4+g6": 16
+     },
+     "achNever": 136,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 42,
+     "uniAlways": 1153,
+     "achAlways": 140,
+     "alwaysExpected": 140,
+     "alwaysOK": true,
+     "achCondCount": 1,
+     "condExpectedCount": 1,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g22+1": 7
+     },
+     "achNever": 142,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 283,
+    "distinctGotEpM": 283,
+    "q0Expected": 662,
+    "q0Got": 662,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f20+f24"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g20-g24"
+     ]
+    },
+    "minFormExpectedEpM": "-f20+f24",
+    "minFormExpectedEpP": "+g20-g24",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 13,
+   "windows": {
+    "ep-": {
+     "spots": 42,
+     "uniAlways": 1349,
+     "achAlways": 173,
+     "alwaysExpected": 173,
+     "alwaysOK": true,
+     "achCondCount": 4,
+     "condExpectedCount": 4,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f24+1": 31,
+      "+g6+f20": 24,
+      "+g18+f20": 18,
+      "-f4+g6": 5
+     },
+     "achNever": 156,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 36,
+     "uniAlways": 1343,
+     "achAlways": 168,
+     "alwaysExpected": 168,
+     "alwaysOK": true,
+     "achCondCount": 3,
+     "condExpectedCount": 3,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g10+f18": 32,
+      "+g12+f18": 30,
+      "+g24+1": 5
+     },
+     "achNever": 162,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 333,
+    "distinctGotEpM": 333,
+    "q0Expected": 882,
+    "q0Got": 882,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f22+f26"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g22-g26"
+     ]
+    },
+    "minFormExpectedEpM": "-f22+f26",
+    "minFormExpectedEpP": "+g22-g26",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 14,
+   "windows": {
+    "ep-": {
+     "spots": 44,
+     "uniAlways": 1552,
+     "achAlways": 202,
+     "alwaysExpected": 202,
+     "alwaysOK": true,
+     "achCondCount": 7,
+     "condExpectedCount": 7,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g12+f20": 38,
+      "+g14+f20": 38,
+      "+f26+1": 33,
+      "-f6+g12": 32,
+      "-f6+g14": 31,
+      "+g6+f22": 21,
+      "+g20+f22": 13
+     },
+     "achNever": 178,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 40,
+     "uniAlways": 1545,
+     "achAlways": 196,
+     "alwaysExpected": 196,
+     "alwaysOK": true,
+     "achCondCount": 4,
+     "condExpectedCount": 4,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g4+f22": 39,
+      "+g16+f20": 16,
+      "+g10+f20": 12,
+      "+g26+1": 15
+     },
+     "achNever": 187,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 387,
+    "distinctGotEpM": 387,
+    "q0Expected": 1146,
+    "q0Got": 1146,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f24+f28"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g24-g28"
+     ]
+    },
+    "minFormExpectedEpM": "-f24+f28",
+    "minFormExpectedEpP": "+g24-g28",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 15,
+   "windows": {
+    "ep-": {
+     "spots": 40,
+     "uniAlways": 1768,
+     "achAlways": 232,
+     "alwaysExpected": 232,
+     "alwaysOK": true,
+     "achCondCount": 10,
+     "condExpectedCount": 10,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g10+f22": 37,
+      "+g18+f22": 36,
+      "-f6+g10": 32,
+      "+f28+1": 31,
+      "-f6+g18": 28,
+      "+g12+f22": 16,
+      "+g16+f22": 16,
+      "+g14+f22": 15,
+      "+g6+f24": 15,
+      "+g22+f24": 7
+     },
+     "achNever": 203,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 40,
+     "uniAlways": 1763,
+     "achAlways": 228,
+     "alwaysExpected": 228,
+     "alwaysOK": true,
+     "achCondCount": 3,
+     "condExpectedCount": 3,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g4+f24": 39,
+      "+g28+1": 16,
+      "-f6+g18": 7
+     },
+     "achNever": 214,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 445,
+    "distinctGotEpM": 445,
+    "q0Expected": 1458,
+    "q0Got": 1458,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f26+f30"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g26-g30"
+     ]
+    },
+    "minFormExpectedEpM": "-f26+f30",
+    "minFormExpectedEpP": "+g26-g30",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 16,
+   "windows": {
+    "ep-": {
+     "spots": 42,
+     "uniAlways": 2003,
+     "achAlways": 269,
+     "alwaysExpected": 269,
+     "alwaysOK": true,
+     "achCondCount": 6,
+     "condExpectedCount": 6,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f30+1": 33,
+      "+g10+f24": 27,
+      "+g20+f24": 25,
+      "+g6+f26": 12,
+      "-f6+g10": 9,
+      "+g12+f24": 5
+     },
+     "achNever": 232,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 39,
+     "uniAlways": 1997,
+     "achAlways": 264,
+     "alwaysExpected": 264,
+     "alwaysOK": true,
+     "achCondCount": 3,
+     "condExpectedCount": 3,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g8+f24": 27,
+      "+g4+f26": 34,
+      "+g30+1": 20
+     },
+     "achNever": 240,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 507,
+    "distinctGotEpM": 507,
+    "q0Expected": 1822,
+    "q0Got": 1822,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f28+f32"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g28-g32"
+     ]
+    },
+    "minFormExpectedEpM": "-f28+f32",
+    "minFormExpectedEpP": "+g28-g32",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 17,
+   "windows": {
+    "ep-": {
+     "spots": 42,
+     "uniAlways": 2253,
+     "achAlways": 309,
+     "alwaysExpected": 309,
+     "alwaysOK": true,
+     "achCondCount": 4,
+     "condExpectedCount": 4,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f32+1": 34,
+      "+g10+f26": 21,
+      "+g22+f26": 14,
+      "+g6+f28": 9
+     },
+     "achNever": 260,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 44,
+     "uniAlways": 2246,
+     "achAlways": 303,
+     "alwaysExpected": 303,
+     "alwaysOK": true,
+     "achCondCount": 4,
+     "condExpectedCount": 4,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g24+f26": 35,
+      "+g4+f28": 36,
+      "+g8+f26": 20,
+      "+g32+1": 24
+     },
+     "achNever": 266,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 573,
+    "distinctGotEpM": 573,
+    "q0Expected": 2242,
+    "q0Got": 2242,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f30+f34"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g30-g34"
+     ]
+    },
+    "minFormExpectedEpM": "-f30+f34",
+    "minFormExpectedEpP": "+g30-g34",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 18,
+   "windows": {
+    "ep-": {
+     "spots": 46,
+     "uniAlways": 2518,
+     "achAlways": 352,
+     "alwaysExpected": 352,
+     "alwaysOK": true,
+     "achCondCount": 4,
+     "condExpectedCount": 4,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f34+1": 39,
+      "+g10+f28": 15,
+      "+g6+f30": 10,
+      "+g24+f28": 7
+     },
+     "achNever": 287,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 41,
+     "uniAlways": 2507,
+     "achAlways": 342,
+     "alwaysExpected": 342,
+     "alwaysOK": true,
+     "achCondCount": 8,
+     "condExpectedCount": 8,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g20+f26": 32,
+      "+g14+f26": 27,
+      "+g16+f26": 12,
+      "+g18+f26": 12,
+      "+g26+f28": 20,
+      "+g8+f28": 14,
+      "+g4+f30": 33,
+      "+g34+1": 24
+     },
+     "achNever": 293,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 643,
+    "distinctGotEpM": 643,
+    "q0Expected": 2722,
+    "q0Got": 2722,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f32+f36"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g32-g36"
+     ]
+    },
+    "minFormExpectedEpM": "-f32+f36",
+    "minFormExpectedEpP": "+g32-g36",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 19,
+   "windows": {
+    "ep-": {
+     "spots": 39,
+     "uniAlways": 2792,
+     "achAlways": 392,
+     "alwaysExpected": 392,
+     "alwaysOK": true,
+     "achCondCount": 8,
+     "condExpectedCount": 8,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+f36+1": 29,
+      "+g16+f28": 28,
+      "+g18+f28": 28,
+      "+g20+f28": 28,
+      "-f8+g16": 11,
+      "+g10+f30": 4,
+      "+g6+f32": 4,
+      "-f8+g20": 4
+     },
+     "achNever": 317,
+     "partitionOK": true,
+     "ok": true
+    },
+    "ep+": {
+     "spots": 42,
+     "uniAlways": 2782,
+     "achAlways": 383,
+     "alwaysExpected": 383,
+     "alwaysOK": true,
+     "achCondCount": 7,
+     "condExpectedCount": 7,
+     "condSetOK": true,
+     "belowOK": true,
+     "belowGot": {
+      "+g12+f28": 41,
+      "+g14+f28": 4,
+      "+g22+f28": 4,
+      "+g28+f30": 10,
+      "+g8+f30": 6,
+      "+g4+f32": 32,
+      "+g36+1": 23
+     },
+     "achNever": 327,
+     "partitionOK": true,
+     "ok": true
+    }
+   },
+   "achieve": {
+    "distinctExpected": 717,
+    "distinctGotEpM": 717,
+    "q0Expected": 3266,
+    "q0Got": 3266,
+    "minCountExpected": 4,
+    "minEpM": {
+     "count": 4,
+     "forms": [
+      "-f34+f38"
+     ]
+    },
+    "minEpP": {
+     "count": 4,
+     "forms": [
+      "+g34-g38"
+     ]
+    },
+    "minFormExpectedEpM": "-f34+f38",
+    "minFormExpectedEpP": "+g34-g38",
+    "universeMiss": {
+     "ep-": 0,
+     "ep+": 0
+    },
+    "ambiguous": {
+     "ep-": 0,
+     "ep+": 0
+    }
+   },
+   "ok": true
+  }
+ ],
+ "allOK": true
+}

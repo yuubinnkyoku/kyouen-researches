@@ -1,0 +1,72 @@
+# w115 Theorem D14 (generalized engine): dead_14 <=> flag_14 ∨ killer_14 ∨ collision_14
+# blocks {3} conflicts {5,29} slack {7} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw29c(A29∧nsA29 off ∧ 29|k) ∨ tw7s(pin-aware j=1 ∧ v_7(m)=2 ∧ σ=ε_7)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,7}
+
+# NAIVE-FP k=49 npgl pat=1111111111100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 npgl pat=1110110100000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 npgl pat=1110111101000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 npgl pat=1110110110000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 npgl pat=1111110100100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 npgl pat=1110111111000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 npgl pat=1111111101100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 npgl pat=1111110110100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11111111111100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11110010000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11110110100000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11110111101000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11110010010000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11111010000100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11110110110000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11111110100100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11110111111000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11111111101100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11111010010100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=49 gsplit pat=11111110110100 j-classes=[[7,2]] (naive says dead, truth alive)
+# NAIVE-FP k=50 npgl pat=111101110100000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 npgl pat=111101111101000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 npgl pat=110101011101002200 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 npgl pat=110101010100002200 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 npgl pat=111101110110010000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 npgl pat=110101010100002222 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 npgl pat=111101111111010000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 npgl pat=110101011101002222 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11111001100000000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11111011101000000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11101010111010001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11101000100000001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11111011111010000000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11101010101000001000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11111001100100100000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11101000100000001010 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11111011101100100000 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11101010111010001010 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11101010101000001010 j-classes=[[7,0]] (naive says dead, truth alive)
+# NAIVE-FP k=50 gsplit pat=11111011111110100000 j-classes=[[7,0]] (naive says dead, truth alive)
+k=46 npgl M=45540 patterns=72 dead14=56 (flag=24 killerA=32 killerB=0 collision=0) sources=b3:16,s2:16 collapse-check=56
+k=46 gsplit M=91080 patterns=108 dead14=92 (flag=60 killerA=32 killerB=0 collision=0) sources=b3:16,s2:16 collapse-check=92
+k=47 npgl M=97290 patterns=36 dead14=20 (flag=12 killerA=8 killerB=0 collision=0) sources=b3:8 collapse-check=20
+k=47 gsplit M=194580 patterns=72 dead14=56 (flag=24 killerA=32 killerB=0 collision=0) sources=b3:8,s2:24 collapse-check=56
+k=48 npgl M=51888 patterns=48 dead14=40 (flag=36 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=40
+k=48 gsplit M=103776 patterns=64 dead14=52 (flag=48 killerA=4 killerB=0 collision=0) sources=s2:4 collapse-check=52
+k=49 npgl M=110544 patterns=80 dead14=72 (flag=32 killerA=40 killerB=0 collision=0) sources=b3:24,s2:12,s7:4 collapse-check=72
+k=49 gsplit M=221088 patterns=100 dead14=88 (flag=40 killerA=48 killerB=0 collision=0) sources=b3:24,s2:18,s7:6 collapse-check=88
+k=50 npgl M=58800 patterns=120 dead14=104 (flag=0 killerA=100 killerB=0 collision=24) sources=b3:60,s2:30,s7:10 collapse-check=104
+k=50 gsplit M=117600 patterns=150 dead14=126 (flag=30 killerA=90 killerB=0 collision=30) sources=b3:60,s2:15,s7:15 collapse-check=126
+
+# realized patterns: 850 ; dead_14: 706 (flag 306) ; alive_14: 144
+# D14 predicate (flag ∨ killer ∨ collision) vs truth: 850 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 850 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 810 OK, 40 FALSE-POSITIVE, 0 MISS ; FP j-classes: j7(0/1/deep): 30/0/10
+# refined ⟹ dead (W14): 664 OK, 0 VIOLATIONS
+# blocking rules B14 vs brute force: 14708 OK, 0 VIOLATIONS
+# construction: alive 144 OK / 0 FAIL ; non-flag dead: local-fail 48, verification-fail 352 (collision deaths 54, non-flag collision 48, non-flag killer-only 352)
+# killers: A-type 390, B-type 0 ; structure OK 390 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:139 b3:216 s7:35
+# B-type killers by k: NONE
+# collisions: 5:54 29:0 (total 54; non-flag 5:48 = 48)
+# witnesses: 706 OK, 0 VIOLATIONS (allowed {2,3,5,7,29})
+# monotonicity: 2=>14:OK 7=>14:OK
+# dead4 regression (k<=50 rows so far): 770
+# transfer (2,7,14): AAA:144 ADD:30 DAD:544 DDD:132
+# witness distribution: [2]:96 [3]:92 [2,3]:64 F:[2]:52 F:[2,3]:52 [3,7]:30 [7]:30 F:[2,23]:24 F:[3]:20 F:[2,7]:20 [2,3,7]:20 F:[3,7]:20 [2,7]:20 F:[2,3,7]:20 F:[7]:20 F:[23]:16 F:[47]:16 F:[2,3,23]:12 [3,5]:10 [5]:10 F:[3,23]:8 F:[3,47]:8 F:[2,47]:8 [2,5]:6 [2,3,5]:6 [3,5,7]:5 [5,7]:5 F:[2,3,47]:4 [2,5,7]:3 [2,3,5,7]:3

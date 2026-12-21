@@ -1,0 +1,281 @@
+{
+ "board": {
+  "points": 156,
+  "lines": 156,
+  "points_per_line": [
+   6
+  ],
+  "lines_per_point": [
+   6
+  ],
+  "all_lines_totally_isotropic": true,
+  "collinearity_degree": [
+   30
+  ],
+  "lambda_4": true,
+  "mu_6": true,
+  "collinear_pairs": 2340,
+  "noncollinear_pairs": 9750,
+  "unique_line_per_collinear_pair": true,
+  "index_convention": "sorted canonical reps, first nonzero coordinate = 1",
+  "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 (mod 5)",
+  "p": {
+   "index": 31,
+   "coords": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "q_collinear": {
+   "index": 1,
+   "coords": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "B_with_p": 0
+  },
+  "q_noncollinear": {
+   "index": 6,
+   "coords": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "B_with_p": 1
+  },
+  "transvection_pair_orbits": {
+   "collinear_ordered_pairs": 4680,
+   "noncollinear_ordered_pairs": 19500
+  },
+  "sp45_generator_set": {
+   "size": 10,
+   "all_symplectic": true,
+   "point_orbit": 156
+  },
+  "generated_group": {
+   "order": 4680000,
+   "name": "PSp(4,5)"
+  }
+ },
+ "case_collinear": {
+  "fixed_pair": [
+   31,
+   1
+  ],
+  "count": 130000,
+  "count_is_exact_for_known_orbits": true,
+  "count_conditional_on_two_orbits": 130000,
+  "orbit_split": {
+   "A_size_1170000_hist_684_504_138": 78000,
+   "B_size_780000_hist_720_432_174": 52000
+  },
+  "method": "full BFS of each Sp(4,5)-orbit, counting orbit members containing both fixed points",
+  "orbit_bfs_seconds": 5.7059999999999995
+ },
+ "case_noncollinear": {
+  "fixed_pair": [
+   31,
+   6
+  ],
+  "count": 234000,
+  "count_is_exact_for_known_orbits": true,
+  "count_conditional_on_two_orbits": 234000,
+  "orbit_split": {
+   "A_size_1170000_hist_684_504_138": 140400,
+   "B_size_780000_hist_720_432_174": 93600
+  },
+  "method": "full BFS of each Sp(4,5)-orbit, counting orbit members containing both fixed points",
+  "orbit_bfs_seconds": 5.7059999999999995
+ },
+ "method": "Two independent handles. (1) Primary: explicit full BFS census of the two known Sp(4,5)-orbits of 2-ovoids (1,170,000 and 780,000 images), using the 10-generator set from independent_struct; every orbit member is an explicit 52-point set, and membership of the fixed pair is tested bitwise. This is not a DFS over solutions. (2) Secondary: a from-scratch hand-written exact-cover DPLL on the 156 line constraints sum_{p in L} x_p = 2, with unit propagation and a min-C(avail,2-chosen) branching heuristic; its board verification and a guided-path correctness check passed, but exhaustive enumeration exceeded the compute budget and was superseded by the orbit census.",
+ "seconds": 5.706,
+ "solutions": {
+  "lists_stored": false,
+  "note": "130,000 / 234,000 solutions per case are too many to inline. One 52-point sample per invariant class is included; the orbit census counted every orbit member but did not persist the full lists.",
+  "orbit_A_sample_hist_684_504_138": [
+   1,
+   6,
+   7,
+   17,
+   18,
+   19,
+   29,
+   31,
+   32,
+   45,
+   48,
+   49,
+   50,
+   58,
+   60,
+   61,
+   62,
+   64,
+   68,
+   69,
+   72,
+   75,
+   77,
+   79,
+   81,
+   83,
+   88,
+   89,
+   90,
+   99,
+   107,
+   108,
+   111,
+   113,
+   117,
+   118,
+   119,
+   120,
+   125,
+   127,
+   130,
+   132,
+   135,
+   139,
+   140,
+   141,
+   142,
+   143,
+   147,
+   148,
+   149,
+   154
+  ],
+  "orbit_B_sample_hist_720_432_174": [
+   0,
+   6,
+   14,
+   15,
+   16,
+   20,
+   24,
+   31,
+   37,
+   38,
+   48,
+   51,
+   53,
+   58,
+   63,
+   64,
+   66,
+   68,
+   72,
+   73,
+   75,
+   76,
+   77,
+   80,
+   85,
+   87,
+   90,
+   91,
+   92,
+   94,
+   97,
+   100,
+   101,
+   104,
+   105,
+   110,
+   113,
+   115,
+   116,
+   117,
+   119,
+   121,
+   122,
+   124,
+   128,
+   130,
+   131,
+   136,
+   137,
+   142,
+   145,
+   148
+  ],
+  "counts": {
+   "case_collinear": 130000,
+   "case_noncollinear": 234000
+  }
+ },
+ "invariant_histograms": {
+  "case_collinear": {
+   "hist_0:684,1:504,2:138": {
+    "count": 78000,
+    "orbit_size": 1170000,
+    "orbit": "A"
+   },
+   "hist_0:720,1:432,2:174": {
+    "count": 52000,
+    "orbit_size": 780000,
+    "orbit": "B"
+   }
+  },
+  "case_noncollinear": {
+   "hist_0:684,1:504,2:138": {
+    "count": 140400,
+    "orbit_size": 1170000,
+    "orbit": "A"
+   },
+   "hist_0:720,1:432,2:174": {
+    "count": 93600,
+    "orbit_size": 780000,
+    "orbit": "B"
+   }
+  },
+  "definition": "multiset of |N_S(a) cap N_S(b)| over all unordered pairs {a,b} in S (induced collinearity graph)"
+ },
+ "prediction_two_orbit_hypothesis": {
+  "orbit_sizes": [
+   1170000,
+   780000
+  ],
+  "collinear_pairs_in_a_2ovoid": 156,
+  "noncollinear_pairs_in_a_2ovoid": 1170,
+  "collinear_pairs_total": 2340,
+  "noncollinear_pairs_total": 9750,
+  "m_A_collinear": 78000,
+  "m_B_collinear": 52000,
+  "m_collinear_total": 130000,
+  "m_A_noncollinear": 140400,
+  "m_B_noncollinear": 93600,
+  "m_noncollinear_total": 234000,
+  "total_2ovoids": 1950000,
+  "through_fixed_point": 650000
+ },
+ "consistency": {
+  "orbit_sizes_observed": [
+   1170000,
+   780000
+  ],
+  "pair_multiplicities_observed": {
+   "A_collinear": 78000,
+   "A_noncollinear": 140400,
+   "B_collinear": 52000,
+   "B_noncollinear": 93600
+  },
+  "match_double_counting_prediction": true,
+  "verdict": "Exact match: the two known Sp(4,5)-orbits contribute 78,000+52,000=130,000 collinear-pair solutions and 140,400+93,600=234,000 noncollinear-pair solutions. This is exactly the two-orbit prediction. The orbit census does not by itself exclude a third orbit; within the stated two-orbit hypothesis the fixed-pair counts are 130,000 and 234,000 and the total is 1,950,000."
+ },
+ "dpll_status": {
+  "implemented": true,
+  "board_verified": true,
+  "guided_path_validation": "reached the explicit target in 51 nodes",
+  "exhaustive_enumeration_completed": false,
+  "node_cap_tested_per_case": 30000000,
+  "observed": "0 complete solutions found before the 30M-node cap under heuristics 0-6; search tree too large",
+  "note": "The DPLL is exact but was not used for the final counts; the orbit BFS is the primary handle."
+ }
+}

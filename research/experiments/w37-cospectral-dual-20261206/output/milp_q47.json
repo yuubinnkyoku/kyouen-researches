@@ -1,0 +1,13 @@
+{
+ "milp": {
+  "has_solution": false,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "objective": null,
+  "seconds": 240.02,
+  "status": 1
+ },
+ "no_witness": true,
+ "note": "existence known from BLT 2009 Example 5; this is a machine-checkable witness attempt, not a new existence claim; no integral point returned within the time limit, which is not evidence either way",
+ "system": "N^T t = 3*1, t in {0,1}^400 (N = point-line incidence)",
+ "task": "3-cover of the lines of W(3,7) = 3-ovoid of Q(4,7)"
+}

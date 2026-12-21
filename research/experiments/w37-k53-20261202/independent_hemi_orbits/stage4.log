@@ -1,0 +1,45 @@
+
+S = P1+P2
+  -> P1+P2    frames= 4  verified= 4  (PSp 2 / PGSp-only 2)
+  -> P3+P4    frames= 4  verified= 4  (PSp 2 / PGSp-only 2)
+
+S = P1+P3
+  -> P1+P3    frames= 4  verified= 4  (PSp 2 / PGSp-only 2)
+  -> P2+P4    frames= 4  verified= 4  (PSp 2 / PGSp-only 2)
+
+S = P1+P4
+  -> P1+P4    frames=120  verified=120  (PSp 60 / PGSp-only 60)
+  -> P2+P3    frames=120  verified=120  (PSp 60 / PGSp-only 60)
+
+S = P2+P3
+  -> P1+P4    frames=120  verified=120  (PSp 60 / PGSp-only 60)
+  -> P2+P3    frames=120  verified=120  (PSp 60 / PGSp-only 60)
+
+S = P2+P4
+  -> P1+P3    frames= 4  verified= 4  (PSp 2 / PGSp-only 2)
+  -> P2+P4    frames= 4  verified= 4  (PSp 2 / PGSp-only 2)
+
+S = P3+P4
+  -> P1+P2    frames= 4  verified= 4  (PSp 2 / PGSp-only 2)
+  -> P3+P4    frames= 4  verified= 4  (PSp 2 / PGSp-only 2)
+
+=== Orbit/equivalence summary ===
+frames per projective element = 2 (lifts +-g); lam is well defined mod squares
+
+-- under PGSp(4,7) (order 276595200)
+   |Stab(P1+P2)| = 1 -> orbit size 276595200
+   |Stab(P1+P3)| = 1 -> orbit size 276595200
+   |Stab(P1+P4)| = 30 -> orbit size 9219840
+   |Stab(P2+P3)| = 30 -> orbit size 9219840
+   |Stab(P2+P4)| = 1 -> orbit size 276595200
+   |Stab(P3+P4)| = 1 -> orbit size 276595200
+   classes: [['P1+P2', 'P3+P4'], ['P1+P3', 'P2+P4'], ['P1+P4', 'P2+P3']]  -> 3 orbits represented
+
+-- under PSp(4,7) (order 138297600)
+   |Stab(P1+P2)| = 1 -> orbit size 138297600
+   |Stab(P1+P3)| = 1 -> orbit size 138297600
+   |Stab(P1+P4)| = 30 -> orbit size 4609920
+   |Stab(P2+P3)| = 30 -> orbit size 4609920
+   |Stab(P2+P4)| = 1 -> orbit size 138297600
+   |Stab(P3+P4)| = 1 -> orbit size 138297600
+   classes: [['P1+P2', 'P3+P4'], ['P1+P3', 'P2+P4'], ['P1+P4', 'P2+P3']]  -> 3 orbits represented

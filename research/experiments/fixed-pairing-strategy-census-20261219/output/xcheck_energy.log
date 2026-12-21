@@ -1,0 +1,39 @@
+python side: n=6 S0=[] forbidden_sets=2491
+  sample r=0: cpp=2868 python=2868 OK
+  sample r=1: cpp=2997 python=2997 OK
+  sample r=2: cpp=2715 python=2715 OK
+RESULT n=6 S0=[] samples=3 agree=3
+python side: n=7 S0=[24] forbidden_sets=6364
+  sample r=0: cpp=4372 python=4372 OK
+  sample r=1: cpp=3547 python=3547 OK
+  sample r=2: cpp=4539 python=4539 OK
+RESULT n=7 S0=[24] samples=3 agree=3
+python side: n=7 S0=[0] forbidden_sets=6364
+  sample r=0: cpp=5582 python=5582 OK
+  sample r=1: cpp=4707 python=4707 OK
+  sample r=2: cpp=4951 python=4951 OK
+RESULT n=7 S0=[0] samples=3 agree=3
+python side: n=8 S0=[] forbidden_sets=14564
+  sample r=0: cpp=24655 python=24655 OK
+  sample r=1: cpp=25342 python=25342 OK
+  sample r=2: cpp=26434 python=26434 OK
+RESULT n=8 S0=[] samples=3 agree=3
+python side: n=9 S0=[40] forbidden_sets=29152
+  sample r=0: cpp=29757 python=29757 OK
+  sample r=1: cpp=32536 python=32536 OK
+  sample r=2: cpp=30871 python=30871 OK
+RESULT n=9 S0=[40] samples=3 agree=3
+python side: n=9 S0=[0] forbidden_sets=29152
+  sample r=0: cpp=41587 python=41587 OK
+  sample r=1: cpp=40808 python=40808 OK
+  sample r=2: cpp=36325 python=36325 OK
+RESULT n=9 S0=[0] samples=3 agree=3
+python side: n=11 S0=[60] forbidden_sets=95670
+  sample r=0: cpp=158926 python=158926 OK
+  sample r=1: cpp=164539 python=164539 OK
+RESULT n=11 S0=[60] samples=2 agree=2
+python side: n=11 S0=[0] forbidden_sets=95670
+  sample r=0: cpp=171695 python=171695 OK
+  sample r=1: cpp=165822 python=165822 OK
+RESULT n=11 S0=[0] samples=2 agree=2
+ALL-DONE

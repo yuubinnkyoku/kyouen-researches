@@ -1,0 +1,46 @@
+n11 147th host kit 3: structural closeout chain audit of the
+window (a630ca6c, 451ff71a] - 9 commits
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  2 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 window has 9 commits] PASS  9
+[1.2 head is 451ff71a] PASS
+[1.3 first commit's parent is the bound a630ca6c] PASS
+[1.4 all shas distinct] PASS
+[2.1 per-file sums equal recorded stats (9/9)] PASS
+[2.2 window path-instances] PASS  97
+[2.3 window addsSum] PASS  29830
+[2.4 window delsSum] PASS  17
+[3.1 committer dates strictly increasing] PASS
+[3.2 author == committer date (9/9)] PASS
+[4.1 parent adjacency: linear chain (8 links + bound link)] PASS
+[5.1 bound walk has 35 entries] PASS  35
+[5.2 bound walk starts at the bound] PASS
+[5.3 deepest compared position] PASS
+[5.4 ancestry offset is 9 (window size)] PASS
+[5.5 all shas in the bound walk distinct] PASS
+[6.1 every experiment-touching commit stays in one experiment dir] PASS  {'998ed63f': ['exp:six-row-occupied-row-bound-mod9-20261206', 'knowledge', 'log'], '80e3be10': ['exp:n11-138th-kit5-second-host-verification-one-hundred-forty-sixth-host', 'log'], '14c627ca': ['exp:six-row-occupied-row-bound-mod9-20261206', 'knowledge', 'log'], '572b55bd': ['exp:n11-closeout-window-structural-audit-one-hundred-forty-seventh-host', 'log'], '23fcffd4': ['exp:six-row-occupied-row-bound-mod9-20261206', 'knowledge', 'log'], '33dea4eb': ['exp:parabola-p2647-113-split-pilot-20261117'], '105e91b0': ['exp:n11-w3q-spectrum-second-host-one-hundred-thirty-ninth-host'], '451ff71a': ['exp:n11-139th-kit1-second-host-verification-one-hundred-forty-seventh-host', 'log']}
+[6.2 the 3 K1728 commits share one experiment namespace (in-place updates, disclosed)] PASS
+[6.3 the in-place repair commit touches exactly 2 files in the 139th kit dir] PASS
+[7.1 five blob pins recorded] PASS  5
+[7.2 all pins are 40-hex git blob sha1s] PASS
+[7.3 the kit 1 README pin equals the one published inside the 147th kit 1 itself] PASS
+[8.T1 tampered per-file addition detected] PASS
+[8.T2 removed path-instance detected] PASS
+[8.T3 swapped dates detected] PASS
+[8.T4 broken parent link detected] PASS
+[8.T5 tampered ancestry position detected] PASS
+[8.T6 wrong blob pin detected] PASS
+[8.T7 duplicated commit sha detected] PASS
+[8.T8 tampered addsSum detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit is a structural audit of the repository closeout chain
+only; it performs no game-theoretic measurement and makes no
+claim about any verdict.

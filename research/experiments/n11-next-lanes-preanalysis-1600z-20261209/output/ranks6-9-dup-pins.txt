@@ -1,0 +1,36 @@
+# Dup pins for closeout-queue ranks 6-9 (classes 18683 / 19299 / 20417 / 20423)
+# Authored 2026-12-09 ~16:0xZ from repo data only (no mount access).
+# Sources: 1445Z census ledger-v2-report.txt (sha256 7e920e3a...) pending-groups
+#   sections; 1445Z census raw-done-snapshot parts 1-5 (sha256-verified).
+# Planner row (1445Z class-planner.csv): each class = 58 rows, 2 measured rows
+#   (ledger-covered: the chain ledger carries a verdict for that row, no raw),
+#   3 measured keys, 55 remaining keys.
+# Per class the 3 pinned rows are:
+#   - 2 ledger-covered rows whose dup group is "(1 raw + ledger-only member)":
+#     the partner row has a published raw; the lane's fresh measurement must
+#     reproduce the partner raw verdict node-exactly (and must also agree with
+#     the ledger verdict already recorded for the row).
+#   - 1 plain backward-dup row whose group is "(1 raw member)": partner raw
+#     published, row itself unmeasured, node-exact reproduction obligation.
+# Columns: class,row,ledger_group_key,partner_row,partner_lane,gate_expect,third_expect,kind
+18683,6675,1153203529339375616:32,1964,_n11-208th-class16686-lane,2 4808485 15000000,2 5578960 15000000 pair-identical,backward-dup
+18683,6677,1152922054362664960:288,860,_n11-153rd-class16901-lane,1 5041501 15000000,1 5829819 15000000 pair-identical,ledger-covered+raw-partner
+18683,6706,1152922123082141696:32,888,_n11-153rd-class19749-lane,2 4569398 15000000,2 5261541 15000000 pair-identical,ledger-covered+raw-partner
+19299,6791,1153203529356148736:32,1973,_n11-208th-class16686-lane,2 4408264 15000000,2 5058506 15000000 pair-identical,backward-dup
+19299,6793,1152922054379438080:288,862,_n11-153rd-class16901-lane,2 3531578 15000000,2 4022698 15000000 pair-identical,ledger-covered+raw-partner
+19299,6822,1152922123098914816:32,894,_n11-153rd-class19749-lane,2 3240501 15000000,2 3679363 15000000 pair-identical,ledger-covered+raw-partner
+20417,6849,1152921642045800448:66112,842,_n11-153rd-class16901-lane,2 6115460 15000000,2 7010880 15000000 pair-identical,ledger-covered+raw-partner
+20417,6851,1154047541952643072:66048,1995,_n11-208th-class16686-lane,2 4159179 15000000,2 4778031 15000000 pair-identical,backward-dup
+20417,6884,1152922741557428224:66048,912,_n11-153rd-class19749-lane,2 2448637 15000000,2 2748333 15000000 pair-identical,ledger-covered+raw-partner
+20423,6907,1155454779414020096:131072,835,_n11-153rd-class16901-lane,2 5755092 15000000,2 6623275 15000000 pair-identical,ledger-covered+raw-partner
+20423,6909,1155173304437309440:131328,1994,_n11-208th-class16686-lane,2 5181462 15000000,2 5984537 15000000 pair-identical,backward-dup
+20423,6942,1153062243168944128:589824,914,_n11-153rd-class19749-lane,2 2731189 15000000,2 3078646 15000000 pair-identical,ledger-covered+raw-partner
+# Row counts: 3 per class x 4 classes = 12; matches planner measured_keys=3 each
+#   (2 ledger-covered rows + 1 raw-partner key).
+# Verdict mix: WIN(1) x1 (r6677), LOSS(2) x11. All partners measured at 15M
+#   budget (no escalation flags in this set, unlike rank-4 r7783).
+# Caveat (mount session): for ledger-covered rows the expectation here is pinned
+#   from the PARTNER RAW; the ledger verdict recorded for the row itself was not
+#   directly inspected in this session (no mount access). Before launch, confirm
+#   ledger verdict == partner raw verdict for the 8 ledger-covered rows.
+# No verdict is consumed here; 11x11 empty board UNKNOWN.

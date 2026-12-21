@@ -1,0 +1,8 @@
+F1 PASS: rows 649 (14103) and 5954 (14170) share key 1154047404513689632:68719476738, legal 94, s5_index 482598 on the pinned worklist
+F2 PASS: gate .done both sides '1 4207891 15000000' (WIN(1) @ 4,207,891 @ 15M)
+F3 PASS: gate 4/4 node-exact both sides and across drivers: result=1 nodes=4207891 cap=15000000 (wall field excluded)
+F4 PASS: third .done on 14170 side: '1 4916116 15000000 pair-identical' (WIN(1) @ 4,916,116 @ 15M)
+F5 PASS: third A/B node-identical fields 1-8,10- (walls 29.56/30.03 excluded), WIN(1) @ 4,916,116 @ 15M clean, key/legal/quads/tt/memo re-parsed
+F6 PASS: two-impl agreement on the 14170 side: gate WIN(1) == third WIN(1)
+F7 PASS: 143rd gate lane carries no r649 third raws (gate-only pin; no third obligation on the 14103 side)
+SUPPF_OK=7 SUPPF_BAD=0

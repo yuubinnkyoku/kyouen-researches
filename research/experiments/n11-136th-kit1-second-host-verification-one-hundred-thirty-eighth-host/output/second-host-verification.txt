@@ -1,0 +1,76 @@
+n11 138th host kit 4: second-host verification of the 136th host
+kit 1 (second-host verification of the 134th kit 3, structural
+re-collection audit of the window (82cd61b6, b154f8d2])
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0] payload integrity (7 published files vs published MANIFEST)
+[0.1 7 payload pins embedded] PASS
+[0.2 pins well-formed sha256 hex] PASS
+[0.3 re-run output pin == published output pin] PASS
+[0.4 run1/run2 capture pins equal (mutually byte-identical)] PASS
+      (all 7 files re-fetched from main on this host and
+       sha256-verified against the published MANIFEST: 7/7)
+
+[1] mirror reconstruction (5 git-blob pins + 3 output pins)
+[1.1 5 mirror pins embedded] PASS
+[1.2 pins well-formed sha1 hex] PASS
+[1.3 5 unique paths] PASS
+[1.4 3 output pins embedded] PASS
+[1.5 output pins subset of payload pins] PASS
+[1.6 no mirror path appears in the window LIVE_RECOL] PASS
+[1.7 8 unique mirror paths] PASS
+      (each mirror file was re-fetched from main on this host;
+       the 5 recomputed git blob sha1s equal the published
+       script's embedded pins, the 3 outputs equal the
+       published MANIFEST sha256s; all 8 mirror files are
+       byte-identical to the connector fetches)
+
+[2] re-execution of the published script on this host
+[2.1 exit code 0 twice with the mirror as repo root (recorded)] PASS
+[2.2 run1 == run2 byte-identical (recorded)] PASS
+[2.3 runs == published output byte-identical] PASS
+
+[3] RECOL equality (live re-collection vs published RECOL2)
+[3.1 17/17 commits] PASS
+[3.2 window bounds (82cd61b6 exclusive, b154f8d2 newest)] PASS
+[3.3 243/243 path-instances] PASS
+[3.4 4 author-date-normalized commits embedded] PASS
+[3.5 LIVE_RECOL dates carry the live-verified author dates] PASS
+[3.6 normalization non-vacuous (author != committer for the 4)] PASS
+[3.7 13 remaining commits date-identical as collected] PASS
+      (the published RECOL2 was json-loaded from the fetched
+       published file on this host and compared field by field:
+       sha, date, additions, deletions after absent->0, and all
+       243 (path, status, additions) triples equal and in order)
+
+[4] arithmetic re-derivation from LIVE_RECOL
+[4.1 addsSum == stats.additions 17/17] PASS
+[4.2 window addsSum 20854] PASS
+[4.3 window delsSum 24] PASS
+[4.4 5 commits carry real deletions] PASS
+[4.5 timestamps strictly increasing (chronological)] PASS
+[4.6 first commit b5cc5020, last commit the right bound] PASS
+
+[5] pagination fact (986c35fa, live at perPage=30)
+[5.1 986c35fa present once] PASS
+[5.2 64 files in the LIVE_RECOL entry] PASS
+[5.3 stats.additions 2026] PASS
+[5.4 live pagination 30+30+4] PASS
+
+[6] negative controls (each must break its check)
+[6.T1 tampered mirror pin detected] PASS
+[6.T2 tampered live addition detected] PASS
+[6.T3 dropped path-instance detected] PASS
+[6.T4 tampered payload pin detected] PASS
+[6.T5 tampered (swapped) author dates detected] PASS
+[6.T6 tampered pagination constant detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits session-chain integrity and published arithmetic
+only; no measurement was made and no verdict was consumed.
+output-sha256: d133a53611ab7c8a01281768228a6be2de8709fb66f8fed218a12726357b0cbc

@@ -1,0 +1,47 @@
+{
+ "chain_rows": 7744,
+ "chain_state": "r528-end",
+ "frontier": 529,
+ "frontier_key": "1188967893811856384:4",
+ "frontier_legal": 88,
+ "remaining_rows_529_703_per_class": {
+  "12643": 16,
+  "13758": 53,
+  "14103": 53,
+  "16513": 53
+ },
+ "per_class": {
+  "12643": {
+   "rows": 25,
+   "gate_confirmed_loss_in_chain": 9,
+   "premeasure_single_pass": 1,
+   "none": 15
+  },
+  "13758": {
+   "rows": 53,
+   "premeasure_pair": 50,
+   "gate_confirmed_win_unpinned": 3
+  },
+  "14103": {
+   "rows": 53,
+   "premeasure_pair": 51,
+   "none": 2
+  },
+  "16513": {
+   "rows": 53,
+   "none": 53
+  }
+ },
+ "per_status": {
+  "gate_confirmed_loss_in_chain": 9,
+  "gate_confirmed_win_unpinned": 3,
+  "none": 70,
+  "premeasure_pair": 101,
+  "premeasure_single_pass": 1
+ },
+ "verdict_tally_unpinned_measured": {
+  "LOSS": 91,
+  "WIN": 14
+ },
+ "note": "Rows 520..528 are gate-confirmed LOSS(2) by the 97th host and are in the chain (adoption-pending scratch, chain owner adjudicates). Their status moved from premeasure_pair to gate_confirmed_loss_in_chain. All other statuses are carried over unchanged from the 98th host's r519end coverage map. Standard 11x11 empty board: UNKNOWN."
+}

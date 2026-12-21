@@ -1,0 +1,71 @@
+S40-PRESCAN determinism + execution-mode disclosure (kit research/experiments/s40-prescan-1315z-20261220)
+=====================================================================================
+
+Execution modes (disclosed; see also kit README)
+------------------------------------------------
+k=21 is C(86,5) = 34,826,302 subsets/spot, ~3.6-4.0 s/spot on this host
+(84 spots total: ep- 41 / ep+ 43). A single-window run (~160-175 s) fits the
+300 s shell cap, but the whole-window output is only emitted at process end,
+so a timeout would lose the window. prescan40.js therefore adds two modes on
+top of the s38 WINDOWS filter:
+
+  SPOTSLICE=a:b SPOTJSONL=file  run spots[a:b] of each filtered window,
+                                appending one full JSON record per spot to
+                                the JSONL file (append-only, per-spot flush;
+                                a timeout loses at most the in-flight spot).
+  MERGE=1 SPOTJSONL=f1[,f2...]  read all records, drop duplicate (window,A,B)
+                                keys, sort by t, aggregate both windows with
+                                the identical aggregateWindow() code, emit
+                                the final published JSON.
+
+The published outputs/prescan40.json is the MERGE of the run-1 JSONL.
+The in-script default (no SPOTSLICE) keeps the s38-compatible in-window
+aggregation path; it was NOT used for the published output.
+
+Slice layout actually run (both runs identical):
+  ep-  : 0:1 (benchmark) + 1:15 + 15:29 + 29:41   = 41 spots
+  ep+  : 0:14 + 14:28 + 28:43                     = 43 spots
+
+Determinism (run 1 vs run 2)
+----------------------------
+Run 2 repeated all slices into a fresh JSONL. Comparison after deleting the
+elapsedMs field per record:
+
+  run1.jsonl records: 84
+  run2.jsonl records: 84
+  stripped per-spot records byte-identical: true (84/84)
+
+Merged-output comparison (elapsedMs deleted from perSpot):
+
+  MERGE(run1) vs MERGE(run2) stripped byte-identical: true
+  sha256 of merged stripped output (run1 == run2):
+  e990fe9a509a781fac59ca8afca23f04df6b1414ab641033404f2b9f17fd19b7
+
+Independent cross-check (xcheck40.js)
+-------------------------------------
+Recursive-combination enumeration + model.js box5() (no incremental min/max),
+full value-multiset comparison, on 4 spots chosen from the run's own spot
+list (s34 lesson; all inWindow true, totalSubsets = 34,826,302 guard PASS):
+
+  ep- 280/11  distinct=877 q0count=4562 rank=482 minCount=4 match=exact
+  ep- 333/13  distinct=877 q0count=4562 rank=486 minCount=4 match=exact
+  ep+ 377/15  distinct=877 q0count=2   rank=478 minCount=4 match=exact
+  ep+ 509/20  distinct=877 q0count=2   rank=479 minCount=4 match=exact
+  allOK: true  (outputs/xcheck40.json)
+
+File hashes (sha256) at publication
+------------------------------------
+(see MANIFEST-sha256.txt; model.js is the canonical kit version,
+sha256 56eaf81da9aa30e626ab2e6f46ba89e84e3ca93ee1cbe823f874f21688d2f33a,
+byte-identical to the s12/s34/s36/s38/famdebut kits)
+
+Adaptation provenance
+---------------------
+prescan40.js was written fresh against the prescan38.js source (fetched
+byte-exact from the s38 kit, 16,650 bytes) and reviewed by full diff against
+it; every hunk is either a k=21 parameter change, the k=21 header, or the
+SPOTSLICE/MERGE execution-mode addition. The 5-deep enumeration loop and
+spotScan/aggregate logic are byte-identical to prescan38.js. xcheck40.js was
+produced from xcheck38.js by sed with a post-edit residual grep
+(K = 20 / old indices / old windows / old subset count / old spots: none
+remain; s34 corrigendum lesson).

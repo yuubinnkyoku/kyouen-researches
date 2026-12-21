@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 142, in <module>
+    main()
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 137, in main
+    run_k(k, sub)
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 97, in run_k
+    write_retry(proof_path, raw_proof)
+  File "/home/hatch/workspace/kyouen-omp/full/research/experiments/w85-taub-nonlocal-wstar-omp-20261217/w85_drat_finish.py", line 47, in write_retry
+    raise OSError(f"write failed: {path}: {err!r}")
+OSError: write failed: /tmp/w85_drat/k11.drat: OSError(38, 'Function not implemented')

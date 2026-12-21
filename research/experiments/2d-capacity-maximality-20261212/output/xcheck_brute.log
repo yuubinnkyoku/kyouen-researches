@@ -1,0 +1,28 @@
+{"a":1,"b":1,"T":2,"checked":0,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":1,"b":2,"T":3,"checked":0,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":1,"b":3,"T":4,"checked":0,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":1,"b":4,"T":4,"checked":1,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":2,"T":4,"checked":1,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":3,"T":5,"checked":6,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":4,"T":6,"checked":28,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":5,"T":7,"checked":120,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":6,"T":7,"checked":792,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":7,"T":7,"checked":3432,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":8,"T":7,"checked":11440,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":9,"T":7,"checked":31824,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":10,"T":7,"checked":77520,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":2,"b":12,"T":7,"checked":346104,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":3,"b":3,"T":6,"checked":84,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":3,"b":4,"T":7,"checked":792,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":3,"b":5,"T":8,"checked":6435,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":3,"b":6,"T":9,"checked":48620,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":3,"b":7,"T":10,"checked":352716,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":3,"b":8,"T":10,"checked":1961256,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":4,"b":4,"T":8,"checked":12870,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":4,"b":5,"T":10,"checked":184756,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":4,"b":6,"T":10,"checked":1961256,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":4,"b":7,"T":11,"checked":21474180,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":5,"b":5,"T":10,"checked":3268760,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+{"a":5,"b":6,"T":11,"checked":54627300,"safe":0,"firstSafe":null,"verdict":"UNSAT-CONFIRMED"}
+ALL: OK (every cap+1 level has zero safe subsets by direct enumeration)
+NOTE: (6,6)@12 not brute-checked here (C(36,12)=1.25G); cross-checked by degree-order DFS (twod_capacity2 deg mode) instead.

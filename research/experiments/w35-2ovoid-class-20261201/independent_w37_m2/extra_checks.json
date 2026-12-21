@@ -1,0 +1,60 @@
+{
+ "board_paths_agree": {
+  "same_point_list": true,
+  "same_line_set": true,
+  "n_points": 400,
+  "n_lines_sets": 400,
+  "n_planes": 400
+ },
+ "m2_lines_board_json": {
+  "2": 400
+ },
+ "m2_lines_independent": {
+  "2": 400
+ },
+ "m2_size": 100,
+ "m2_planes_board_json": {
+  "sum": 5700,
+  "expected": 5700,
+  "ok": true,
+  "planes_through_S": {
+   "9": 100
+  },
+  "other_planes": {
+   "16": 300
+  }
+ },
+ "m2_planes_independent": {
+  "sum": 5700,
+  "expected": 5700,
+  "ok": true,
+  "planes_through_S": {
+   "9": 100
+  },
+  "other_planes": {
+   "16": 300
+  }
+ },
+ "m6_lines_board_json": {
+  "6": 400
+ },
+ "m6_planes_board_json": {
+  "sum": 17100,
+  "expected": 17100,
+  "ok": true,
+  "planes_through_S": {
+   "41": 300
+  },
+  "other_planes": {
+   "48": 100
+  }
+ },
+ "m6_size": 300,
+ "m2_m6_complementary": true,
+ "n_tabu_m2_solutions": 93,
+ "n_bad_reruns": [],
+ "n_distinct_m2_solutions": 93,
+ "distinct_intersection_min": 8,
+ "distinct_intersection_max": 48,
+ "m2_complement_pairs": []
+}

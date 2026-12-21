@@ -1,0 +1,71 @@
+{
+ "q0": 101,
+ "s": 164,
+ "chunkFiles": [
+  "chunks/q101b-r0.json",
+  "chunks/q101b-r1.json",
+  "chunks/q101b-r2.json",
+  "chunks/q101b-r3.json",
+  "chunks/q101b-r4.json",
+  "chunks/q101b-r5.json",
+  "chunks/q101b-r6.json",
+  "chunks/q101b-r7.json"
+ ],
+ "coverageOK": true,
+ "ranges": [
+  [
+   1,
+   20
+  ],
+  [
+   21,
+   41
+  ],
+  [
+   42,
+   61
+  ],
+  [
+   62,
+   82
+  ],
+  [
+   83,
+   102
+  ],
+  [
+   103,
+   123
+  ],
+  [
+   124,
+   143
+  ],
+  [
+   144,
+   164
+  ]
+ ],
+ "vCount": 108240,
+ "pairs": 1482004208,
+ "survivors": 5352583,
+ "uniqueGLocalSum": 2659402,
+ "denomExactScans": 775992,
+ "uvOnCircleFails": 0,
+ "dupKeys": 1,
+ "dupConflicts": 0,
+ "circlesWith5Plus": 15,
+ "configsFound": 0,
+ "minSpan5OverCircles": 165,
+ "minSpan5Circle": {
+  "g": [
+   -2420,
+   8765
+  ],
+  "M": 82681625,
+  "nPoints": 5,
+  "minSpan5": 165
+ },
+ "verdict": "NO_CONFIG",
+ "configs": []
+}

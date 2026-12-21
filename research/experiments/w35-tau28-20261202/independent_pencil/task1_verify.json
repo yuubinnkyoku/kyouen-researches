@@ -1,0 +1,393 @@
+{
+ "board_matches_independent_rebuild": true,
+ "np": 156,
+ "nl": 156,
+ "B(x,y)": 0,
+ "x_collinear_y": true,
+ "line_xy_id": 122,
+ "line_id_122_points": [
+  24,
+  39,
+  77,
+  95,
+  108,
+  146
+ ],
+ "x_in_W29": false,
+ "y_in_W29": false,
+ "L_cap_W29": [
+  24,
+  39,
+  95,
+  108
+ ],
+ "L_cap_W29_size": 4,
+ "pencil_x": [
+  {
+   "line_id": 32,
+   "points": [
+    5,
+    56,
+    65,
+    69,
+    73,
+    77
+   ],
+   "size_S": 2,
+   "S_on_line": [
+    69,
+    73
+   ]
+  },
+  {
+   "line_id": 36,
+   "points": [
+    7,
+    51,
+    77,
+    103,
+    129,
+    155
+   ],
+   "size_S": 2,
+   "S_on_line": [
+    7,
+    103
+   ]
+  },
+  {
+   "line_id": 59,
+   "points": [
+    11,
+    47,
+    77,
+    82,
+    112,
+    142
+   ],
+   "size_S": 2,
+   "S_on_line": [
+    47,
+    112
+   ]
+  },
+  {
+   "line_id": 103,
+   "points": [
+    20,
+    43,
+    77,
+    86,
+    125,
+    134
+   ],
+   "size_S": 2,
+   "S_on_line": [
+    20,
+    125
+   ]
+  },
+  {
+   "line_id": 122,
+   "points": [
+    24,
+    39,
+    77,
+    95,
+    108,
+    146
+   ],
+   "size_S": 4,
+   "S_on_line": [
+    24,
+    39,
+    95,
+    108
+   ]
+  },
+  {
+   "line_id": 141,
+   "points": [
+    28,
+    35,
+    77,
+    99,
+    116,
+    138
+   ],
+   "size_S": 2,
+   "S_on_line": [
+    35,
+    99
+   ]
+  }
+ ],
+ "pencil_y": [
+  {
+   "line_id": 11,
+   "points": [
+    1,
+    131,
+    136,
+    141,
+    146,
+    151
+   ],
+   "size_S": 3,
+   "S_on_line": [
+    1,
+    131,
+    141
+   ]
+  },
+  {
+   "line_id": 49,
+   "points": [
+    9,
+    49,
+    72,
+    100,
+    123,
+    146
+   ],
+   "size_S": 3,
+   "S_on_line": [
+    49,
+    72,
+    123
+   ]
+  },
+  {
+   "line_id": 75,
+   "points": [
+    14,
+    54,
+    57,
+    90,
+    118,
+    146
+   ],
+   "size_S": 3,
+   "S_on_line": [
+    14,
+    57,
+    90
+   ]
+  },
+  {
+   "line_id": 96,
+   "points": [
+    19,
+    34,
+    67,
+    105,
+    113,
+    146
+   ],
+   "size_S": 3,
+   "S_on_line": [
+    19,
+    67,
+    113
+   ]
+  },
+  {
+   "line_id": 122,
+   "points": [
+    24,
+    39,
+    77,
+    95,
+    108,
+    146
+   ],
+   "size_S": 4,
+   "S_on_line": [
+    24,
+    39,
+    95,
+    108
+   ]
+  },
+  {
+   "line_id": 148,
+   "points": [
+    29,
+    44,
+    62,
+    85,
+    128,
+    146
+   ],
+   "size_S": 3,
+   "S_on_line": [
+    44,
+    62,
+    85
+   ]
+  }
+ ],
+ "pencil_x_sizes": {
+  "32": 2,
+  "36": 2,
+  "59": 2,
+  "103": 2,
+  "122": 4,
+  "141": 2
+ },
+ "pencil_y_sizes": {
+  "11": 3,
+  "49": 3,
+  "75": 3,
+  "96": 3,
+  "122": 4,
+  "148": 3
+ },
+ "x_line_sizes_multiset": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  4
+ ],
+ "y_line_sizes_multiset": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  4
+ ],
+ "S_subset_of_perp_x_union_perp_y": true,
+ "S_misses_perp_union": [],
+ "perp_x_size": 31,
+ "perp_y_size": 31,
+ "perp_x_cap_perp_y": true,
+ "n_components": 5,
+ "component_sizes": [
+  [
+   5,
+   5
+  ]
+ ],
+ "components_are_complete_bipartite": true,
+ "W_part_is_plane_line_through_x": true,
+ "component_picks": [
+  {
+   "U": [
+    5,
+    134,
+    138,
+    142,
+    155
+   ],
+   "W": [
+    19,
+    44,
+    90,
+    123,
+    131
+   ],
+   "U_all_in_S": false,
+   "W_all_in_S": true,
+   "U_count": 0,
+   "W_count": 5
+  },
+  {
+   "U": [
+    7,
+    47,
+    73,
+    99,
+    125
+   ],
+   "W": [
+    9,
+    54,
+    105,
+    128,
+    151
+   ],
+   "U_all_in_S": true,
+   "W_all_in_S": false,
+   "U_count": 5,
+   "W_count": 0
+  },
+  {
+   "U": [
+    11,
+    51,
+    56,
+    86,
+    116
+   ],
+   "W": [
+    1,
+    57,
+    62,
+    67,
+    72
+   ],
+   "U_all_in_S": false,
+   "W_all_in_S": true,
+   "U_count": 0,
+   "W_count": 5
+  },
+  {
+   "U": [
+    20,
+    35,
+    69,
+    103,
+    112
+   ],
+   "W": [
+    29,
+    34,
+    100,
+    118,
+    136
+   ],
+   "U_all_in_S": true,
+   "W_all_in_S": false,
+   "U_count": 5,
+   "W_count": 0
+  },
+  {
+   "U": [
+    28,
+    43,
+    65,
+    82,
+    129
+   ],
+   "W": [
+    14,
+    49,
+    85,
+    113,
+    141
+   ],
+   "U_all_in_S": false,
+   "W_all_in_S": true,
+   "U_count": 0,
+   "W_count": 5
+  }
+ ],
+ "every_component_fully_one_side": true,
+ "T_indices_where_U_taken": [
+  1,
+  3
+ ],
+ "reconstruction_size": 29,
+ "reconstruction_equals_W29": true,
+ "reconstruction_diff": [],
+ "hist_W29": {
+  "1": 145,
+  "2": 5,
+  "3": 5,
+  "4": 1
+ },
+ "blocks": true
+}

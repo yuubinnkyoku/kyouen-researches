@@ -1,0 +1,25 @@
+{
+ "35": {
+  "A_pred": 4.954643938141609e-7,
+  "ratio_used": 1.000939450939922,
+  "N_pred": 1.2565127812615086e+42,
+  "band_lo": 4.951671151778724e-7,
+  "band_hi": 4.957616724504494e-7,
+  "rho_pred": 68.0638826639147,
+  "prev_m": 34
+ },
+ "36": {
+  "A_pred": 4.960883061653113e-7,
+  "ratio_used": 1.001259247604752,
+  "N_pred": 8.806665293801567e+43,
+  "band_lo": 4.957906531816121e-7,
+  "band_hi": 4.963859591490105e-7,
+  "rho_pred": 70.08814733233264,
+  "prev_m": 35
+ },
+ "meta": {
+  "registered": "2026-12-08T04:24Z",
+  "rule": "A(m)=N(m)/(2^(m-2)(m-1)!); ratios A(m+1)/A(m): r(33)=1.0002998576, r(34)=1.0006196543 (increment +0.0003197967); extrapolate last ratio + k*last increment (linear trend); band = A_pred*(1 +/- 0.0006)",
+  "note": "registered BEFORE computing T=33..36 (m=35..36). Alternative reading (damped oscillation, peak deviation at m=34): predicts A(35)/A(34) approx 1.00056, i.e. ratio_used below the linear-trend value; the two readings separate at the ratio level."
+ }
+}

@@ -1,0 +1,46 @@
+# input-pins-verified.txt -- second-host staged inputs for the 1955z stage-1 census re-derivation kit
+# staging method: zero-transcription (batched GitHub-connector fetch -> saved tool-result
+#   JSON -> jq -j byte-exact extraction); pins are the 1955z kit README's input table +
+#   its MANIFEST-sha256 parser pin. CRLF inputs kept \r\n; SHV-F1 no-trailing-LF public
+#   blobs (raw-k18cal.txt, assemble-run1.txt) matched their content pins.
+# generated: 2026-12-09T20:14Z, second host (Vibe upgraded sandbox, python3 3.12.14)
+#
+input/census1445z/raw-done-snapshot.txt.part1of5: OK
+input/census1445z/raw-done-snapshot.txt.part2of5: OK
+input/census1445z/raw-done-snapshot.txt.part3of5: OK
+input/census1445z/raw-done-snapshot.txt.part4of5: OK
+input/census1445z/raw-done-snapshot.txt.part5of5: OK
+input/census1445z/class-planner.csv: OK
+input/census1445z/closed-groups.csv: OK
+input/census1445z/closeout-queue.csv: OK
+input/census1445z/key-secured-gain.txt: OK
+input/census1445z/ledger-v2-report.txt: OK
+input/census1445z/MANIFEST-sha256: OK
+input/ledger-measured-rows.csv.part1of2: OK
+input/ledger-measured-rows.csv.part2of2: OK
+input/results-gate-5746.csv: OK
+input/results-gate-1016.csv: OK
+input/raw-gate-passes.txt: OK
+input/raw-third.txt: OK
+input/raw-k18cal.txt: OK
+input/preverify-run1.txt: OK
+input/v2-run1.txt: OK
+input/assemble-run1.txt: OK
+input/lane1016.log: OK
+input/snapshot.txt: OK
+input/hashes-manifest.txt: OK
+input/MANIFEST-sha256-closeout: OK
+input/queue-drain-expectations.csv: OK
+input/r2182-remeasure-prediction.txt: OK
+input/partner-recheck.txt: OK
+input/indet-third-precedent.txt: OK
+input/delta-summary.csv: OK
+input/delta-census-report.txt: OK
+input/closeout-queue-delta.csv: OK
+scripts/stage1_rederive.py: OK
+#
+# published 1955z output blobs, re-fetched from main (bb302536) and re-hashed at staging:
+MATCH  507e504b22570039647dc79cceec8d243319ecf6b14b8b8b0a1f52fb83006c88  output/report.txt (published blob; == re-executed run1/run2, byte-identical)
+MATCH  b59e121000628a80cad788910b7a3f04791572e10f094b39e443ccd6c7abe186  output/stage1-summary.csv (published blob; == re-executed run1/run2, byte-identical)
+#
+# verdict: 33/33 staged files (32 inputs + parser) pin-OK, MISMATCH=0; 2/2 published output blobs MATCH

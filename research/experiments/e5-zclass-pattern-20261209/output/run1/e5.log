@@ -1,0 +1,259 @@
+=== S0: input pins ===
+branches_110.txt sha256 = e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+analysis.log sha256 = 92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+search-1.log sha256 = f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+search-2.log sha256 = e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+search-3.log sha256 = e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+search-4.log sha256 = afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+search-5.log sha256 = d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+e4.log sha256 = ab8eb2bd46d27c09c4d797c7d12a9ae23a393abcb0cb9db08645d4a8dc2e2039 [PIN OK]
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+=== S2: T4' candidates (95) + unit scope classification ===
+impossible parsed: 15, candidates parsed: 95
+scooped branches: 20/95
+unscooped (75): pos(37,1) neg(260,181) neg(100,89) neg(101,52) pos(53,17) neg(181,116) neg(1109,772) pos(1405,37) pos(257,5) pos(229,13) pos(941,221) pos(181,73) pos(85,13) neg(500,337) pos(577,145) pos(773,17) pos(41,5) pos(365,149) neg(257,148) pos(11629,1369) neg(932,661) pos(53353,1405) neg(661,500) pos(689,5) neg(67076,46693) pos(5473,1) neg(1972,1097) pos(1109,857) pos(1601,17) neg(2333,1636) pos(65,29) neg(128644,98093) pos(4373,3293) pos(1525,337) neg(286117,199172) pos(409,13) neg(8465,8356) pos(28225,1261) neg(33973,17876) pos(89,17) pos(12385,109) neg(2137,1220) neg(46804,28013) pos(471745,99793) pos(313921,113797) neg(449,388) pos(2026009,53353) pos(4181,3137) pos(949,157) neg(1338397,1020548) pos(8149,949) neg(142297,72164) neg(24373,12356) pos(9685,73) pos(10933,3265) neg(13108,9113) neg(10996,7877) pos(48281,11237) neg(697,356) neg(54793,38132) pos(43165,397) neg(2992580,1533781) pos(5849,233) pos(449,233) pos(247253,18833) neg(17305348,12046613) pos(823021,1537) neg(244,197) pos(301729,60817) pos(2062141,205) pos(67405,17077) pos(1313,521) pos(45901,40933) pos(2197,1945) pos(639097,575521)
+effUnits cross-check vs analysis.log: 95/95
+=== S3: census verification (412 points) ===
+points parsed: 412
+totals: main=180 flip=180 both=48 neither=4 beyond=4
+e4.log parsed: S6b rows=95 PASS=9
+=== S4: z-class enumeration (95 branches) ===
+classes enumerated: 117170; bound match vs e4.log: 95/95; prime-power solution-list checks: 19721; dichotomy failures: 0
+=== S5: census classes + Lemma A/B verification ===
+e4-style (sign-inflated) known match: 95/95
+canonical known classes: sum=193
+Lemma A/B unit checks on census points: 836, soft-both instances: 160
+neither points with class in MIXED|OPEN: 4/4
+=== S6: orbit walk (+-6 steps, known eps') ===
+walk branches: 35, orbits: 172, points verified: 2236
+Lemma A/B unit checks on walked points: 3328, soft-both: 520
+distinct classes per orbit (+-6 window): min=1 max=1, single-class orbits: 172/172
+=== S7: brute-force scan (|w| <= 25000) ===
+brute points: 124 (branches with points: 30/95), in-census: 124
+Lemma A/B unit checks on brute points: 216, soft-both: 64
+=== S8: target tables (gap=23 OPEN) + hard/soft (OPEN gap<=80) ===
+--- pos(554,109) C=445 bound=27 counts=MIXED:6/PURE:21/OPEN:0 scooped=true
+  g=1 z=91783978608 [5^1:+1 89^1:-1] type=MIXED hardmask=ss census=-
+  g=1 z=310082380008 [5^1:+1 89^1:+1] type=PURE+1 hardmask=ss census=-
+  g=1 z=62016100192 [5^1:-1 89^1:-1] type=PURE-1 hardmask=ss census=-
+  g=1 z=280314501592 [5^1:-1 89^1:+1] type=MIXED hardmask=ss census=-
+  g=1 z=277833218708 [5^1:+1 89^1:-1] type=MIXED hardmask=ss census=-
+  g=1 z=124033139908 [5^1:+1 89^1:+1] type=PURE+1 hardmask=ss census=-
+  g=1 z=248065340292 [5^1:-1 89^1:-1] type=PURE-1 hardmask=ss census=-
+  g=1 z=94265261492 [5^1:-1 89^1:+1] type=MIXED hardmask=ss census=-
+  g=89 z=39460008 [5^1:+1 89^1:n] type=PURE+1 hardmask=s. census=Y
+  g=89 z=7516192 [5^1:-1 89^1:n] type=PURE-1 hardmask=s. census=Y
+  g=89 z=15971908 [5^1:+1 89^1:n] type=PURE+1 hardmask=s. census=-
+  g=89 z=31004292 [5^1:-1 89^1:n] type=PURE-1 hardmask=s. census=-
+  g=5 z=2480343360 [5^1:n 89^1:-1] type=PURE-1 hardmask=.s census=-
+  g=5 z=12403595848 [5^1:n 89^1:+1] type=PURE+1 hardmask=.s census=-
+  g=5 z=9922312964 [5^1:n 89^1:-1] type=PURE-1 hardmask=.s census=-
+  g=5 z=4961626244 [5^1:n 89^1:+1] type=PURE+1 hardmask=.s census=-
+  g=445 z=0 [5^1:n 89^1:n] type=PURE0 hardmask=.. census=-
+  g=445 z=939524 [5^1:n 89^1:n] type=PURE0 hardmask=.. census=-
+  g=2 z=91783978608 [5^1:+1 89^1:-1] type=MIXED hardmask=ss census=-
+  g=2 z=31008519858 [5^1:+1 89^1:+1] type=PURE+1 hardmask=ss census=-
+  g=2 z=62016100192 [5^1:-1 89^1:-1] type=PURE-1 hardmask=ss census=-
+  g=2 z=1240641442 [5^1:-1 89^1:+1] type=MIXED hardmask=ss census=-
+  g=178 z=4227858 [5^1:+1 89^1:n] type=PURE+1 hardmask=s. census=-
+  g=178 z=7516192 [5^1:-1 89^1:n] type=PURE-1 hardmask=s. census=-
+  g=10 z=2480343360 [5^1:n 89^1:-1] type=PURE-1 hardmask=.s census=-
+  g=10 z=1240641442 [5^1:n 89^1:+1] type=PURE+1 hardmask=.s census=-
+  g=890 z=0 [5^1:n 89^1:n] type=PURE0 hardmask=.. census=-
+--- pos(2957,10) C=2947 bound=27 counts=MIXED:6/PURE:21/OPEN:0 scooped=true
+  g=1 z=38551251327056 [7^1:+1 421^1:-1] type=MIXED hardmask=Hs census=-
+  g=1 z=255271844132136 [7^1:+1 421^1:+1] type=PURE+1 hardmask=Hs census=-
+  g=1 z=51054361772128 [7^1:-1 421^1:-1] type=PURE-1 hardmask=Hs census=-
+  g=1 z=267774954577208 [7^1:-1 421^1:+1] type=MIXED hardmask=Hs census=-
+  g=1 z=191714354279188 [7^1:+1 421^1:-1] type=MIXED hardmask=Hs census=-
+  g=1 z=102108741180004 [7^1:+1 421^1:+1] type=PURE+1 hardmask=Hs census=-
+  g=1 z=204217464724260 [7^1:-1 421^1:-1] type=PURE-1 hardmask=Hs census=-
+  g=1 z=114611851625076 [7^1:-1 421^1:+1] type=MIXED hardmask=Hs census=-
+  g=421 z=1446131336 [7^1:+1 421^1:n] type=PURE+1 hardmask=H. census=-
+  g=421 z=282171968 [7^1:-1 421^1:n] type=PURE-1 hardmask=H. census=-
+  g=421 z=581979684 [7^1:+1 421^1:n] type=PURE+1 hardmask=H. census=-
+  g=421 z=1146323620 [7^1:-1 421^1:n] type=PURE-1 hardmask=H. census=-
+  g=7 z=1041919991840 [7^1:n 421^1:-1] type=PURE-1 hardmask=.s census=Y
+  g=7 z=5209635230696 [7^1:n 421^1:+1] type=PURE+1 hardmask=.s census=Y
+  g=7 z=4167697603108 [7^1:n 421^1:-1] type=PURE-1 hardmask=.s census=-
+  g=7 z=2083857619428 [7^1:n 421^1:+1] type=PURE+1 hardmask=.s census=-
+  g=2947 z=0 [7^1:n 421^1:n] type=PURE0 hardmask=.. census=-
+  g=2947 z=17635748 [7^1:n 421^1:n] type=PURE0 hardmask=.. census=-
+  g=2 z=38551251327056 [7^1:+1 421^1:-1] type=MIXED hardmask=Hs census=-
+  g=2 z=25527189703938 [7^1:+1 421^1:+1] type=PURE+1 hardmask=Hs census=-
+  g=2 z=51054361772128 [7^1:-1 421^1:-1] type=PURE-1 hardmask=Hs census=-
+  g=2 z=38030300149010 [7^1:-1 421^1:+1] type=MIXED hardmask=Hs census=-
+  g=842 z=149903858 [7^1:+1 421^1:n] type=PURE+1 hardmask=H. census=-
+  g=842 z=282171968 [7^1:-1 421^1:n] type=PURE-1 hardmask=H. census=-
+  g=14 z=1041919991840 [7^1:n 421^1:-1] type=PURE-1 hardmask=.s census=-
+  g=14 z=520968813794 [7^1:n 421^1:+1] type=PURE+1 hardmask=.s census=-
+  g=5894 z=0 [7^1:n 421^1:n] type=PURE0 hardmask=.. census=-
+--- pos(9962,6997) C=2965 bound=27 counts=MIXED:6/PURE:21/OPEN:0 scooped=true
+  g=1 z=1889877191826208 [5^1:-1 593^1:-1] type=PURE-1 hardmask=ss census=-
+  g=1 z=5820822627915208 [5^1:-1 593^1:+1] type=MIXED hardmask=ss census=-
+  g=1 z=5518441812880992 [5^1:+1 593^1:-1] type=MIXED hardmask=ss census=-
+  g=1 z=9449387248969992 [5^1:+1 593^1:+1] type=PURE+1 hardmask=ss census=-
+  g=1 z=7559509412224308 [5^1:-1 593^1:-1] type=PURE-1 hardmask=ss census=-
+  g=1 z=151190407517108 [5^1:-1 593^1:+1] type=MIXED hardmask=ss census=-
+  g=1 z=11188074033279092 [5^1:+1 593^1:-1] type=MIXED hardmask=ss census=-
+  g=1 z=3779755028571892 [5^1:+1 593^1:+1] type=PURE+1 hardmask=ss census=-
+  g=593 z=5159355808 [5^1:-1 593^1:n] type=PURE-1 hardmask=s. census=Y
+  g=593 z=27086617992 [5^1:+1 593^1:n] type=PURE+1 hardmask=s. census=Y
+  g=593 z=21282342708 [5^1:-1 593^1:n] type=PURE-1 hardmask=s. census=-
+  g=593 z=10963631092 [5^1:+1 593^1:n] type=PURE+1 hardmask=s. census=-
+  g=5 z=75594881298816 [5^1:n 593^1:-1] type=PURE-1 hardmask=.s census=-
+  g=5 z=377975696333032 [5^1:n 593^1:+1] type=PURE+1 hardmask=.s census=-
+  g=5 z=302380170114740 [5^1:n 593^1:-1] type=PURE-1 hardmask=.s census=-
+  g=5 z=151190407517108 [5^1:n 593^1:+1] type=PURE+1 hardmask=.s census=-
+  g=2965 z=0 [5^1:n 593^1:n] type=PURE0 hardmask=.. census=-
+  g=2965 z=644919476 [5^1:n 593^1:n] type=PURE0 hardmask=.. census=-
+  g=2 z=1889877191826208 [5^1:-1 593^1:-1] type=PURE-1 hardmask=ss census=-
+  g=2 z=151190407517108 [5^1:-1 593^1:+1] type=MIXED hardmask=ss census=-
+  g=2 z=2683625702681942 [5^1:+1 593^1:-1] type=MIXED hardmask=ss census=-
+  g=2 z=944938918372842 [5^1:+1 593^1:+1] type=PURE+1 hardmask=ss census=-
+  g=1186 z=5159355808 [5^1:-1 593^1:n] type=PURE-1 hardmask=s. census=-
+  g=1186 z=2902137642 [5^1:+1 593^1:n] type=PURE+1 hardmask=s. census=-
+  g=10 z=75594881298816 [5^1:n 593^1:-1] type=PURE-1 hardmask=.s census=-
+  g=10 z=37797763109146 [5^1:n 593^1:+1] type=PURE+1 hardmask=.s census=-
+  g=5930 z=0 [5^1:n 593^1:n] type=PURE0 hardmask=.. census=-
+--- pos(121138,35369) C=85769 bound=27 counts=MIXED:6/PURE:21/OPEN:0 scooped=true
+  g=1 z=653160564711224736040 [199^1:+1 431^1:+1] type=PURE+1 hardmask=HH census=-
+  g=1 z=575937823737479987960 [199^1:+1 431^1:-1] type=MIXED hardmask=HH census=-
+  g=1 z=207854853894680330480 [199^1:-1 431^1:+1] type=MIXED hardmask=HH census=-
+  g=1 z=130632112920935582400 [199^1:-1 431^1:-1] type=PURE-1 hardmask=HH census=-
+  g=1 z=261264225895144576820 [199^1:+1 431^1:+1] type=PURE+1 hardmask=HH census=-
+  g=1 z=184041484921399828740 [199^1:+1 431^1:-1] type=MIXED hardmask=HH census=-
+  g=1 z=599751192710760489700 [199^1:-1 431^1:+1] type=MIXED hardmask=HH census=-
+  g=1 z=522528451737015741620 [199^1:-1 431^1:-1] type=PURE-1 hardmask=HH census=-
+  g=431 z=3516151740144040 [199^1:+1 431^1:n] type=PURE+1 hardmask=H. census=-
+  g=431 z=703209038664000 [199^1:-1 431^1:n] type=PURE-1 hardmask=H. census=-
+  g=431 z=1406471350740020 [199^1:+1 431^1:n] type=PURE+1 hardmask=H. census=-
+  g=431 z=2812889428068020 [199^1:-1 431^1:n] type=PURE-1 hardmask=H. census=-
+  g=199 z=16493554908216040 [199^1:n 431^1:+1] type=PURE+1 hardmask=.H census=Y
+  g=199 z=3298689672278400 [199^1:n 431^1:-1] type=PURE-1 hardmask=.H census=Y
+  g=199 z=6597432617968820 [199^1:n 431^1:+1] type=PURE+1 hardmask=.H census=-
+  g=199 z=13194811962525620 [199^1:n 431^1:-1] type=PURE-1 hardmask=.H census=-
+  g=85769 z=0 [199^1:n 431^1:n] type=PURE0 hardmask=.. census=-
+  g=85769 z=53273412020 [199^1:n 431^1:n] type=PURE0 hardmask=.. census=-
+  g=2 z=65316056487104497210 [199^1:+1 431^1:+1] type=PURE+1 hardmask=HH census=-
+  g=2 z=184041484921399828740 [199^1:+1 431^1:-1] type=MIXED hardmask=HH census=-
+  g=2 z=11906684486640250870 [199^1:-1 431^1:+1] type=MIXED hardmask=HH census=-
+  g=2 z=130632112920935582400 [199^1:-1 431^1:-1] type=PURE-1 hardmask=HH census=-
+  g=862 z=351631156038010 [199^1:+1 431^1:n] type=PURE+1 hardmask=H. census=-
+  g=862 z=703209038664000 [199^1:-1 431^1:n] type=PURE-1 hardmask=H. census=-
+  g=398 z=1649371472845210 [199^1:n 431^1:+1] type=PURE+1 hardmask=.H census=-
+  g=398 z=3298689672278400 [199^1:n 431^1:-1] type=PURE-1 hardmask=.H census=-
+  g=171538 z=0 [199^1:n 431^1:n] type=PURE0 hardmask=.. census=-
+  neg(1097,593) bound=75 MIXED=40 neitherOrbitBound=40 (e4 gap=71, canonicalKnown=2, canonicalGap=73) hard-neither-classes=0 soft=40 scooped=true
+  neg(377,197) bound=45 MIXED=22 neitherOrbitBound=22 (e4 gap=41, canonicalKnown=2, canonicalGap=43) hard-neither-classes=0 soft=22 scooped=true
+  neg(3809,3137) bound=45 MIXED=22 neitherOrbitBound=22 (e4 gap=43, canonicalKnown=2, canonicalGap=43) hard-neither-classes=2 soft=20 scooped=true
+  neg(5317,2965) bound=45 MIXED=22 neitherOrbitBound=22 (e4 gap=41, canonicalKnown=2, canonicalGap=43) hard-neither-classes=0 soft=22 scooped=true
+  neg(949,493) bound=45 MIXED=22 neitherOrbitBound=22 (e4 gap=43, canonicalKnown=2, canonicalGap=43) hard-neither-classes=2 soft=20 scooped=true
+  pos(121138,35369) bound=27 MIXED=6 neitherOrbitBound=6 (e4 gap=23, canonicalKnown=2, canonicalGap=25) hard-neither-classes=6 soft=0 scooped=true
+  pos(1465,2) bound=81 MIXED=36 neitherOrbitBound=36 (e4 gap=79, canonicalKnown=2, canonicalGap=79) hard-neither-classes=36 soft=0 scooped=true
+  pos(2957,10) bound=27 MIXED=6 neitherOrbitBound=6 (e4 gap=23, canonicalKnown=2, canonicalGap=25) hard-neither-classes=0 soft=6 scooped=true
+  pos(46705,24578) bound=81 MIXED=36 neitherOrbitBound=36 (e4 gap=77, canonicalKnown=2, canonicalGap=79) hard-neither-classes=0 soft=36 scooped=true
+  pos(554,109) bound=27 MIXED=6 neitherOrbitBound=6 (e4 gap=23, canonicalKnown=2, canonicalGap=25) hard-neither-classes=0 soft=6 scooped=true
+  pos(8875105,825266) bound=81 MIXED=36 neitherOrbitBound=36 (e4 gap=77, canonicalKnown=2, canonicalGap=79) hard-neither-classes=36 soft=0 scooped=true
+  pos(9962,6997) bound=27 MIXED=6 neitherOrbitBound=6 (e4 gap=23, canonicalKnown=2, canonicalGap=25) hard-neither-classes=0 soft=6 scooped=true
+=== S9: summary (95 branches) ===
+  pos(37,1) bound=864 MIXED=0 PURE=0 OPEN=864 scooped=false neitherOrbitBound=864 canonicalKnown=4
+  neg(260,181) bound=240 MIXED=0 PURE=0 OPEN=240 scooped=false neitherOrbitBound=240 canonicalKnown=2
+  neg(100,89) bound=198 MIXED=0 PURE=0 OPEN=198 scooped=false neitherOrbitBound=198 canonicalKnown=2
+  neg(101,52) bound=864 MIXED=0 PURE=0 OPEN=864 scooped=false neitherOrbitBound=864 canonicalKnown=2
+  pos(53,17) bound=144 MIXED=0 PURE=0 OPEN=144 scooped=false neitherOrbitBound=144 canonicalKnown=2
+  neg(181,116) bound=198 MIXED=0 PURE=0 OPEN=198 scooped=false neitherOrbitBound=198 canonicalKnown=2
+  neg(1109,772) bound=432 MIXED=96 PURE=0 OPEN=336 scooped=false neitherOrbitBound=432 canonicalKnown=2
+  pos(1405,37) bound=624 MIXED=192 PURE=0 OPEN=432 scooped=false neitherOrbitBound=624 canonicalKnown=2
+  neg(949,493) bound=45 MIXED=22 PURE=23 OPEN=0 scooped=true neitherOrbitBound=22 canonicalKnown=2
+  pos(257,5) bound=432 MIXED=128 PURE=0 OPEN=304 scooped=false neitherOrbitBound=432 canonicalKnown=2
+  pos(229,13) bound=286 MIXED=0 PURE=0 OPEN=286 scooped=false neitherOrbitBound=286 canonicalKnown=2
+  neg(1949,1061) bound=135 MIXED=88 PURE=47 OPEN=0 scooped=true neitherOrbitBound=88 canonicalKnown=2
+  pos(941,221) bound=816 MIXED=256 PURE=0 OPEN=560 scooped=false neitherOrbitBound=816 canonicalKnown=2
+  pos(181,73) bound=198 MIXED=0 PURE=0 OPEN=198 scooped=false neitherOrbitBound=198 canonicalKnown=2
+  pos(85,13) bound=208 MIXED=0 PURE=0 OPEN=208 scooped=false neitherOrbitBound=208 canonicalKnown=2
+  pos(554,109) bound=27 MIXED=6 PURE=21 OPEN=0 scooped=true neitherOrbitBound=6 canonicalKnown=2
+  neg(500,337) bound=198 MIXED=0 PURE=0 OPEN=198 scooped=false neitherOrbitBound=198 canonicalKnown=2
+  neg(2809,1921) bound=135 MIXED=88 PURE=47 OPEN=0 scooped=true neitherOrbitBound=88 canonicalKnown=2
+  pos(577,145) bound=6732 MIXED=0 PURE=0 OPEN=6732 scooped=false neitherOrbitBound=6732 canonicalKnown=2
+  pos(773,17) bound=594 MIXED=176 PURE=0 OPEN=418 scooped=false neitherOrbitBound=594 canonicalKnown=2
+  pos(41,5) bound=144 MIXED=0 PURE=0 OPEN=144 scooped=false neitherOrbitBound=144 canonicalKnown=4
+  pos(365,149) bound=286 MIXED=0 PURE=0 OPEN=286 scooped=false neitherOrbitBound=286 canonicalKnown=2
+  neg(257,148) bound=252 MIXED=0 PURE=0 OPEN=252 scooped=false neitherOrbitBound=252 canonicalKnown=2
+  pos(11629,1369) bound=1782 MIXED=924 PURE=0 OPEN=858 scooped=false neitherOrbitBound=1782 canonicalKnown=2
+  neg(377,197) bound=45 MIXED=22 PURE=23 OPEN=0 scooped=true neitherOrbitBound=22 canonicalKnown=2
+  neg(932,661) bound=198 MIXED=0 PURE=0 OPEN=198 scooped=false neitherOrbitBound=198 canonicalKnown=2
+  pos(53353,1405) bound=1782 MIXED=924 PURE=0 OPEN=858 scooped=false neitherOrbitBound=1782 canonicalKnown=2
+  neg(661,500) bound=198 MIXED=0 PURE=0 OPEN=198 scooped=false neitherOrbitBound=198 canonicalKnown=2
+  neg(3809,3137) bound=45 MIXED=22 PURE=23 OPEN=0 scooped=true neitherOrbitBound=22 canonicalKnown=2
+  neg(36037,18721) bound=135 MIXED=88 PURE=47 OPEN=0 scooped=true neitherOrbitBound=88 canonicalKnown=2
+  pos(689,5) bound=432 MIXED=128 PURE=0 OPEN=304 scooped=false neitherOrbitBound=432 canonicalKnown=2
+  neg(67076,46693) bound=144 MIXED=0 PURE=0 OPEN=144 scooped=false neitherOrbitBound=144 canonicalKnown=2
+  pos(5473,1) bound=6048 MIXED=1920 PURE=0 OPEN=4128 scooped=false neitherOrbitBound=6048 canonicalKnown=2
+  neg(1972,1097) bound=432 MIXED=96 PURE=0 OPEN=336 scooped=false neitherOrbitBound=432 canonicalKnown=2
+  pos(1109,857) bound=2592 MIXED=768 PURE=0 OPEN=1824 scooped=false neitherOrbitBound=2592 canonicalKnown=2
+  pos(1601,17) bound=816 MIXED=256 PURE=0 OPEN=560 scooped=false neitherOrbitBound=816 canonicalKnown=2
+  neg(2333,1636) bound=420 MIXED=0 PURE=0 OPEN=420 scooped=false neitherOrbitBound=420 canonicalKnown=2
+  pos(65,29) bound=144 MIXED=0 PURE=0 OPEN=144 scooped=false neitherOrbitBound=144 canonicalKnown=2
+  pos(1465,2) bound=81 MIXED=36 PURE=45 OPEN=0 scooped=true neitherOrbitBound=36 canonicalKnown=2
+  pos(53954,5017) bound=162 MIXED=36 PURE=126 OPEN=0 scooped=true neitherOrbitBound=36 canonicalKnown=2
+  neg(128644,98093) bound=1296 MIXED=576 PURE=0 OPEN=720 scooped=false neitherOrbitBound=1296 canonicalKnown=2
+  pos(4373,3293) bound=858 MIXED=264 PURE=0 OPEN=594 scooped=false neitherOrbitBound=858 canonicalKnown=2
+  pos(1525,337) bound=594 MIXED=176 PURE=0 OPEN=418 scooped=false neitherOrbitBound=594 canonicalKnown=2
+  neg(286117,199172) bound=432 MIXED=96 PURE=0 OPEN=336 scooped=false neitherOrbitBound=432 canonicalKnown=2
+  pos(409,13) bound=432 MIXED=128 PURE=0 OPEN=304 scooped=false neitherOrbitBound=432 canonicalKnown=2
+  neg(8465,8356) bound=594 MIXED=132 PURE=0 OPEN=462 scooped=false neitherOrbitBound=594 canonicalKnown=2
+  pos(28225,1261) bound=1296 MIXED=672 PURE=0 OPEN=624 scooped=false neitherOrbitBound=1296 canonicalKnown=2
+  pos(1018,101) bound=27 MIXED=6 PURE=21 OPEN=0 scooped=true neitherOrbitBound=6 canonicalKnown=2
+  neg(33973,17876) bound=432 MIXED=96 PURE=0 OPEN=336 scooped=false neitherOrbitBound=432 canonicalKnown=1
+  pos(89,17) bound=208 MIXED=0 PURE=0 OPEN=208 scooped=false neitherOrbitBound=208 canonicalKnown=4
+  pos(21865,3074) bound=81 MIXED=36 PURE=45 OPEN=0 scooped=true neitherOrbitBound=36 canonicalKnown=1
+  pos(12385,109) bound=1296 MIXED=672 PURE=0 OPEN=624 scooped=false neitherOrbitBound=1296 canonicalKnown=2
+  neg(2137,1220) bound=144 MIXED=0 PURE=0 OPEN=144 scooped=false neitherOrbitBound=144 canonicalKnown=2
+  pos(2957,10) bound=27 MIXED=6 PURE=21 OPEN=0 scooped=true neitherOrbitBound=6 canonicalKnown=2
+  neg(46804,28013) bound=594 MIXED=132 PURE=0 OPEN=462 scooped=false neitherOrbitBound=594 canonicalKnown=1
+  pos(471745,99793) bound=4284 MIXED=2296 PURE=0 OPEN=1988 scooped=false neitherOrbitBound=4284 canonicalKnown=2
+  pos(313921,113797) bound=1782 MIXED=924 PURE=0 OPEN=858 scooped=false neitherOrbitBound=1782 canonicalKnown=2
+  neg(449,388) bound=198 MIXED=0 PURE=0 OPEN=198 scooped=false neitherOrbitBound=198 canonicalKnown=2
+  neg(252601,127513) bound=810 MIXED=528 PURE=282 OPEN=0 scooped=true neitherOrbitBound=528 canonicalKnown=2
+  pos(2026009,53353) bound=7344 MIXED=5056 PURE=0 OPEN=2288 scooped=false neitherOrbitBound=7344 canonicalKnown=2
+  pos(4181,3137) bound=432 MIXED=128 PURE=0 OPEN=304 scooped=false neitherOrbitBound=432 canonicalKnown=2
+  pos(949,157) bound=624 MIXED=192 PURE=0 OPEN=432 scooped=false neitherOrbitBound=624 canonicalKnown=2
+  neg(1338397,1020548) bound=3888 MIXED=2400 PURE=0 OPEN=1488 scooped=false neitherOrbitBound=3888 canonicalKnown=2
+  pos(8149,949) bound=1680 MIXED=640 PURE=0 OPEN=1040 scooped=false neitherOrbitBound=1680 canonicalKnown=2
+  neg(142297,72164) bound=990 MIXED=264 PURE=0 OPEN=726 scooped=false neitherOrbitBound=990 canonicalKnown=2
+  neg(24373,12356) bound=1296 MIXED=576 PURE=0 OPEN=720 scooped=false neitherOrbitBound=1296 canonicalKnown=2
+  pos(9962,6997) bound=27 MIXED=6 PURE=21 OPEN=0 scooped=true neitherOrbitBound=6 canonicalKnown=2
+  pos(9685,73) bound=594 MIXED=176 PURE=0 OPEN=418 scooped=false neitherOrbitBound=594 canonicalKnown=2
+  pos(10933,3265) bound=594 MIXED=176 PURE=0 OPEN=418 scooped=false neitherOrbitBound=594 canonicalKnown=2
+  neg(13108,9113) bound=198 MIXED=0 PURE=0 OPEN=198 scooped=false neitherOrbitBound=198 canonicalKnown=2
+  neg(10996,7877) bound=252 MIXED=0 PURE=0 OPEN=252 scooped=false neitherOrbitBound=252 canonicalKnown=2
+  pos(48281,11237) bound=1386 MIXED=528 PURE=0 OPEN=858 scooped=false neitherOrbitBound=1386 canonicalKnown=2
+  neg(697,356) bound=252 MIXED=0 PURE=0 OPEN=252 scooped=false neitherOrbitBound=252 canonicalKnown=2
+  neg(5317,2965) bound=45 MIXED=22 PURE=23 OPEN=0 scooped=true neitherOrbitBound=22 canonicalKnown=2
+  neg(54793,38132) bound=2160 MIXED=1056 PURE=0 OPEN=1104 scooped=false neitherOrbitBound=2160 canonicalKnown=2
+  pos(43165,397) bound=1734 MIXED=544 PURE=0 OPEN=1190 scooped=false neitherOrbitBound=1734 canonicalKnown=2
+  neg(2992580,1533781) bound=1080 MIXED=240 PURE=0 OPEN=840 scooped=false neitherOrbitBound=1080 canonicalKnown=2
+  neg(1097,593) bound=75 MIXED=40 PURE=35 OPEN=0 scooped=true neitherOrbitBound=40 canonicalKnown=2
+  pos(5849,233) bound=1122 MIXED=352 PURE=0 OPEN=770 scooped=false neitherOrbitBound=1122 canonicalKnown=2
+  pos(449,233) bound=286 MIXED=0 PURE=0 OPEN=286 scooped=false neitherOrbitBound=286 canonicalKnown=2
+  pos(247253,18833) bound=2754 MIXED=1428 PURE=0 OPEN=1326 scooped=false neitherOrbitBound=2754 canonicalKnown=2
+  neg(17305348,12046613) bound=18144 MIXED=4032 PURE=0 OPEN=14112 scooped=false neitherOrbitBound=18144 canonicalKnown=2
+  pos(823021,1537) bound=1296 MIXED=672 PURE=0 OPEN=624 scooped=false neitherOrbitBound=1296 canonicalKnown=2
+  neg(244,197) bound=1440 MIXED=0 PURE=0 OPEN=1440 scooped=false neitherOrbitBound=1440 canonicalKnown=2
+  pos(301729,60817) bound=14688 MIXED=7872 PURE=0 OPEN=6816 scooped=false neitherOrbitBound=14688 canonicalKnown=2
+  pos(2062141,205) bound=4284 MIXED=2296 PURE=0 OPEN=1988 scooped=false neitherOrbitBound=4284 canonicalKnown=2
+  pos(121138,35369) bound=27 MIXED=6 PURE=21 OPEN=0 scooped=true neitherOrbitBound=6 canonicalKnown=2
+  pos(8875105,825266) bound=81 MIXED=36 PURE=45 OPEN=0 scooped=true neitherOrbitBound=36 canonicalKnown=2
+  pos(8753,850) bound=27 MIXED=6 PURE=21 OPEN=0 scooped=true neitherOrbitBound=6 canonicalKnown=2
+  pos(67405,17077) bound=858 MIXED=264 PURE=0 OPEN=594 scooped=false neitherOrbitBound=858 canonicalKnown=2
+  pos(1313,521) bound=624 MIXED=192 PURE=0 OPEN=432 scooped=false neitherOrbitBound=624 canonicalKnown=2
+  pos(46705,24578) bound=81 MIXED=36 PURE=45 OPEN=0 scooped=true neitherOrbitBound=36 canonicalKnown=2
+  pos(45901,40933) bound=858 MIXED=264 PURE=0 OPEN=594 scooped=false neitherOrbitBound=858 canonicalKnown=2
+  pos(2197,1945) bound=432 MIXED=128 PURE=0 OPEN=304 scooped=false neitherOrbitBound=432 canonicalKnown=2
+  pos(639097,575521) bound=624 MIXED=192 PURE=0 OPEN=432 scooped=false neitherOrbitBound=624 canonicalKnown=2
+total classes: 117170; total MIXED: 42832
+scooped branches with improved bound: 20; scooped with MIXED=0 (globally neither-free): 0
+TOTAL_BAD=0

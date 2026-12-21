@@ -1,0 +1,191 @@
+{
+  "N_k": {
+    "30": 0,
+    "29": 360,
+    "28": 10480,
+    "27": 193360,
+    "26": 2433600,
+    "25": 20931552
+  },
+  "K": 29,
+  "count_maximum": 360,
+  "blocking_counts": {
+    "10": 0,
+    "11": 360,
+    "12": 10480,
+    "13": 193360
+  },
+  "completed_sizes": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "requested_sizes": [
+    27,
+    28,
+    29,
+    30
+  ],
+  "supplementary_sizes": [
+    25,
+    26
+  ],
+  "growth_ratio_Nk-1_over_Nk": {
+    "26": 8.601065,
+    "27": 12.58585,
+    "28": 18.450382,
+    "29": 29.111111,
+    "30": "inf"
+  },
+  "growth_ratio_note": "N(29)/N(30) is infinite because N(30)=0; for k>=30, N(k)=0 by monotonicity",
+  "nodes": {
+    "A_line_branching": {
+      "10": 1524,
+      "11": 24884,
+      "12": 172246,
+      "13": 838475,
+      "14": 3028838,
+      "15": 8314204
+    },
+    "A_line_branching_first_uncovered": {
+      "10": 1616,
+      "11": 30286,
+      "12": 236696,
+      "13": 1142673
+    },
+    "C_point_branching": {
+      "10": 3047,
+      "11": 49767,
+      "12": 344491,
+      "13": 1676949
+    },
+    "B_direct_superset": {
+      "30": 4030464,
+      "29": 4300800,
+      "28": 4292608,
+      "27": 4333568
+    },
+    "B_small_k_validation": {
+      "4": 102051,
+      "5": 758619,
+      "6": 4571799
+    }
+  },
+  "seconds": {
+    "total_run": 91.81,
+    "A": {
+      "10": 0.006,
+      "11": 0.077,
+      "12": 0.457,
+      "13": 1.901,
+      "14": 7.194,
+      "15": 18.698
+    },
+    "A_first_uncovered": {
+      "10": 0.002,
+      "11": 0.039,
+      "12": 0.392,
+      "13": 1.893
+    },
+    "C": {
+      "10": 0.016,
+      "11": 0.225,
+      "12": 0.991,
+      "13": 3.996
+    },
+    "B": {
+      "30": 10.018,
+      "29": 10.007,
+      "28": 10.007,
+      "27": 10.023
+    },
+    "B_small": {
+      "4": 0.147,
+      "5": 1.148,
+      "6": 7.145
+    }
+  },
+  "B_direct": {
+    "completed": false,
+    "reason": "line-free partial sets explode: ~7.7e7 line-free 8-sets already exceed the 2e7 node budget; k=27..30 need ~1e9+ nodes at depth ~20",
+    "max_depth_reached": {
+      "30": 29,
+      "29": 29,
+      "28": 28,
+      "27": 27
+    },
+    "status": {
+      "30": "cap:time",
+      "29": "cap:time",
+      "28": "cap:time",
+      "27": "cap:time"
+    },
+    "small_k_exact_check": {
+      "4": 91350,
+      "5": 656568,
+      "6": 3813180
+    }
+  },
+  "verification": {
+    "A_equals_C_on_10_13": true,
+    "A_two_branching_orders_equal": true,
+    "all_enumerated_sets_verified_blocking": {
+      "11": {
+        "sets": 360,
+        "distinct": 360,
+        "all_blocking": true
+      },
+      "12": {
+        "sets": 10480,
+        "distinct": 10480,
+        "all_blocking": true
+      },
+      "13": {
+        "sets": 193360,
+        "distinct": 193360,
+        "all_blocking": true
+      }
+    },
+    "max_partial_ovoid": 7,
+    "max_partial_ovoid_count": 2880,
+    "ovoids": 0,
+    "no_10_blocking_set_proof": "a 10-point blocking set would be an ovoid; the non-collinearity graph has clique number 7 < 10",
+    "clique_search_nodes": 7733
+  },
+  "board": {
+    "points": 40,
+    "lines": 40,
+    "points_per_line": 4,
+    "lines_per_point": 4,
+    "collinear_points_per_point": 12,
+    "form": "B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2 mod 3"
+  },
+  "method": {
+    "A": "exact count of blocking s-sets (s=40-k) by uncovered-line branching with partition case split and cardinality pruning uncovered>4*budget",
+    "B": "direct line-free superset search, increasing point order, reject as soon as a line is completed; node/time capped",
+    "C": "independent exact recount: binary include/exclude DPLL on points with unit propagation on uncovered lines"
+  },
+  "notes": [
+    "N(30)=0: W(3,3) has no ovoid; minimum blocking set size is 11.",
+    "Hence the maximum line-free set has K=29 points; N(29)=360 maximum sets.",
+    "N(k)=0 for all k>=30 by monotonicity (a k-set with k>30 contains a line-free 30-set).",
+    "Approach B cannot certify k=27..30 (search space explodes); its machinery was validated against the closed-form line-free counts for k=4,5,6."
+  ],
+  "completed_blocking_sizes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "requested_sizes_completed": [
+    27,
+    28,
+    29,
+    30
+  ]
+}

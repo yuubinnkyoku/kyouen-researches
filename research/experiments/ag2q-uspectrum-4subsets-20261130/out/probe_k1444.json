@@ -1,0 +1,750 @@
+{
+ "meta": {
+  "title": "K1444 probe: u-spectrum of 4-subsets in regular-hyperoval charts",
+  "date": "2026-11-30",
+  "deterministic": true,
+  "SEED": 73006,
+  "seedUsed": false
+ },
+ "parts": [
+  {
+   "h": 1,
+   "q": 2,
+   "tangent": {
+    "hist": {},
+    "count3": 0,
+    "minDet": null,
+    "heldHist": {
+     "4f": {},
+     "INF+3f": {},
+     "N+3f": {},
+     "INF+N+2f": {}
+    }
+   },
+   "secant": {
+    "hist": {},
+    "count3": 0,
+    "minDet": null,
+    "heldHist": {
+     "4f": {},
+     "INF+3f": {},
+     "N+3f": {},
+     "INF+N+2f": {}
+    }
+   },
+   "external": [
+    {
+     "c": 1,
+     "hist": {
+      "3": 1
+     },
+     "count3": 1,
+     "minDet": 3
+    }
+   ],
+   "expect": {
+    "tangentCount3": 0,
+    "secantCount3": 0,
+    "extCount3": 1
+   }
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "tangent": {
+    "hist": {
+     "3": 1
+    },
+    "count3": 1,
+    "minDet": 3,
+    "heldHist": {
+     "4f": {},
+     "INF+3f": {
+      "3": 1
+     },
+     "N+3f": {},
+     "INF+N+2f": {}
+    }
+   },
+   "secant": {
+    "hist": {
+     "3": 1
+    },
+    "count3": 1,
+    "minDet": 3,
+    "heldHist": {
+     "4f": {},
+     "INF+3f": {},
+     "N+3f": {},
+     "INF+N+2f": {
+      "3": 1
+     }
+    }
+   },
+   "external": [
+    {
+     "c": 2,
+     "hist": {
+      "5": 15
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 3,
+     "hist": {
+      "5": 15
+     },
+     "count3": 0,
+     "minDet": 5
+    }
+   ],
+   "expect": {
+    "tangentCount3": 1,
+    "secantCount3": 1,
+    "extCount3": 0
+   }
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "tangent": {
+    "hist": {
+     "3": 14,
+     "6": 56
+    },
+    "count3": 14,
+    "minDet": 3,
+    "heldHist": {
+     "4f": {
+      "0": 28,
+      "3": 7
+     },
+     "INF+3f": {
+      "0": 28,
+      "3": 7
+     },
+     "N+3f": {},
+     "INF+N+2f": {}
+    }
+   },
+   "secant": {
+    "hist": {
+     "5": 42,
+     "6": 28
+    },
+    "count3": 0,
+    "minDet": 5,
+    "heldHist": {
+     "4f": {
+      "0": 6,
+      "1": 9
+     },
+     "INF+3f": {
+      "0": 8,
+      "1": 12
+     },
+     "N+3f": {
+      "0": 8,
+      "1": 12
+     },
+     "INF+N+2f": {
+      "0": 6,
+      "1": 9
+     }
+    }
+   },
+   "external": [
+    {
+     "c": 1,
+     "hist": {
+      "3": 3,
+      "5": 81,
+      "6": 126
+     },
+     "count3": 3,
+     "minDet": 3
+    },
+    {
+     "c": 3,
+     "hist": {
+      "3": 3,
+      "5": 81,
+      "6": 126
+     },
+     "count3": 3,
+     "minDet": 3
+    },
+    {
+     "c": 5,
+     "hist": {
+      "3": 3,
+      "5": 81,
+      "6": 126
+     },
+     "count3": 3,
+     "minDet": 3
+    },
+    {
+     "c": 7,
+     "hist": {
+      "3": 3,
+      "5": 81,
+      "6": 126
+     },
+     "count3": 3,
+     "minDet": 3
+    }
+   ],
+   "expect": {
+    "tangentCount3": 14,
+    "secantCount3": 0,
+    "extCount3": 3
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "tangent": {
+    "hist": {
+     "3": 140,
+     "6": 1680
+    },
+    "count3": 140,
+    "minDet": 3,
+    "heldHist": {
+     "4f": {
+      "0": 1260,
+      "3": 105
+     },
+     "INF+3f": {
+      "0": 420,
+      "3": 35
+     },
+     "N+3f": {},
+     "INF+N+2f": {}
+    }
+   },
+   "secant": {
+    "hist": {
+     "3": 5,
+     "5": 405,
+     "6": 1410
+    },
+    "count3": 5,
+    "minDet": 3,
+    "heldHist": {
+     "4f": {
+      "0": 770,
+      "1": 231
+     },
+     "INF+3f": {
+      "0": 280,
+      "1": 84
+     },
+     "N+3f": {
+      "0": 288,
+      "1": 72,
+      "3": 4
+     },
+     "INF+N+2f": {
+      "0": 72,
+      "1": 18,
+      "3": 1
+     }
+    }
+   },
+   "external": [
+    {
+     "c": 8,
+     "hist": {
+      "5": 612,
+      "6": 2448
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 9,
+     "hist": {
+      "5": 612,
+      "6": 2448
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 10,
+     "hist": {
+      "5": 612,
+      "6": 2448
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 11,
+     "hist": {
+      "5": 612,
+      "6": 2448
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 12,
+     "hist": {
+      "5": 612,
+      "6": 2448
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 13,
+     "hist": {
+      "5": 612,
+      "6": 2448
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 14,
+     "hist": {
+      "5": 612,
+      "6": 2448
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 15,
+     "hist": {
+      "5": 612,
+      "6": 2448
+     },
+     "count3": 0,
+     "minDet": 5
+    }
+   ],
+   "expect": {
+    "tangentCount3": 140,
+    "secantCount3": 5,
+    "extCount3": 0
+   }
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "tangent": {
+    "hist": {
+     "3": 1240,
+     "6": 34720
+    },
+    "count3": 1240,
+    "minDet": 3,
+    "heldHist": {
+     "4f": {
+      "0": 30380,
+      "3": 1085
+     },
+     "INF+3f": {
+      "0": 4340,
+      "3": 155
+     },
+     "N+3f": {},
+     "INF+N+2f": {}
+    }
+   },
+   "secant": {
+    "hist": {
+     "5": 3720,
+     "6": 32240
+    },
+    "count3": 0,
+    "minDet": 5,
+    "heldHist": {
+     "4f": {
+      "0": 24570,
+      "1": 2835
+     },
+     "INF+3f": {
+      "0": 3640,
+      "1": 420
+     },
+     "N+3f": {
+      "0": 3640,
+      "1": 420
+     },
+     "INF+N+2f": {
+      "0": 390,
+      "1": 45
+     }
+    }
+   },
+   "external": [
+    {
+     "c": 1,
+     "hist": {
+      "3": 11,
+      "5": 4455,
+      "6": 41910
+     },
+     "count3": 11,
+     "minDet": 3
+    },
+    {
+     "c": 3,
+     "hist": {
+      "3": 11,
+      "5": 4455,
+      "6": 41910
+     },
+     "count3": 11,
+     "minDet": 3
+    },
+    {
+     "c": 5,
+     "hist": {
+      "3": 11,
+      "5": 4455,
+      "6": 41910
+     },
+     "count3": 11,
+     "minDet": 3
+    }
+   ],
+   "expect": {
+    "tangentCount3": 1240,
+    "secantCount3": 0,
+    "extCount3": 11
+   }
+  },
+  {
+   "h": 6,
+   "q": 64,
+   "tangent": {
+    "hist": {
+     "3": 10416,
+     "6": 624960
+    },
+    "count3": 10416,
+    "minDet": 3,
+    "heldHist": {
+     "4f": {
+      "0": 585900,
+      "3": 9765
+     },
+     "INF+3f": {
+      "0": 39060,
+      "3": 651
+     },
+     "N+3f": {},
+     "INF+N+2f": {}
+    }
+   },
+   "secant": {
+    "hist": {
+     "3": 21,
+     "5": 31185,
+     "6": 604170
+    },
+    "count3": 21,
+    "minDet": 3,
+    "heldHist": {
+     "4f": {
+      "0": 530410,
+      "1": 27435
+     },
+     "INF+3f": {
+      "0": 35960,
+      "1": 1860
+     },
+     "N+3f": {
+      "0": 36000,
+      "1": 1800,
+      "3": 20
+     },
+     "INF+N+2f": {
+      "0": 1800,
+      "1": 90,
+      "3": 1
+     }
+    }
+   },
+   "external": [
+    {
+     "c": 32,
+     "hist": {
+      "5": 34320,
+      "6": 686400
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 33,
+     "hist": {
+      "5": 34320,
+      "6": 686400
+     },
+     "count3": 0,
+     "minDet": 5
+    },
+    {
+     "c": 34,
+     "hist": {
+      "5": 34320,
+      "6": 686400
+     },
+     "count3": 0,
+     "minDet": 5
+    }
+   ],
+   "expect": {
+    "tangentCount3": 10416,
+    "secantCount3": 21,
+    "extCount3": 0
+   }
+  },
+  {
+   "h": 1,
+   "q": 2,
+   "uniformity": {
+    "tanFamilies": 1,
+    "secFamilies": 1,
+    "extFamilies": 1
+   }
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "uniformity": {
+    "tanFamilies": 1,
+    "secFamilies": 1,
+    "extFamilies": 1
+   }
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "uniformity": {
+    "tanFamilies": 1,
+    "secFamilies": 1,
+    "extFamilies": 1
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "uniformity": {
+    "tanFamilies": 1,
+    "secFamilies": null,
+    "extFamilies": 1
+   }
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "secantU5Witness": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "witnessVerify": true
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "secantU5Witness": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "witnessVerify": true
+  },
+  {
+   "h": 7,
+   "q": 128,
+   "secantU5Witness": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "witnessVerify": true
+  },
+  {
+   "h": 9,
+   "q": 512,
+   "secantU5Witness": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "witnessVerify": true
+  },
+  {
+   "h": 11,
+   "q": 2048,
+   "secantU5Witness": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "witnessVerify": true
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "extU5Witness": {
+    "c": 2,
+    "set": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "verify": true
+   }
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "extU5Witness": {
+    "c": 8,
+    "set": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "verify": true
+   }
+  },
+  {
+   "h": 6,
+   "q": 64,
+   "extU5Witness": {
+    "c": 32,
+    "set": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "verify": true
+   }
+  },
+  {
+   "h": 8,
+   "q": 256,
+   "extU5Witness": {
+    "c": 32,
+    "set": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "verify": true
+   }
+  },
+  {
+   "h": 10,
+   "q": 1024,
+   "extU5Witness": {
+    "c": 128,
+    "set": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "verify": true
+   }
+  },
+  {
+   "h": 11,
+   "q": 2048,
+   "extU5Witness": {
+    "c": 1,
+    "set": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "verify": true
+   }
+  },
+  {
+   "h": 1,
+   "q": 2,
+   "extLamOK": true,
+   "nCharts": 1
+  },
+  {
+   "h": 2,
+   "q": 4,
+   "extLamOK": true,
+   "nCharts": 2
+  },
+  {
+   "h": 3,
+   "q": 8,
+   "extLamOK": true,
+   "nCharts": 4
+  },
+  {
+   "h": 4,
+   "q": 16,
+   "extLamOK": true,
+   "nCharts": 8
+  },
+  {
+   "h": 5,
+   "q": 32,
+   "extLamOK": true,
+   "nCharts": 3
+  },
+  {
+   "h": 6,
+   "q": 64,
+   "extLamOK": true,
+   "nCharts": 3
+  },
+  {
+   "h": 7,
+   "q": 128,
+   "extLamOK": true,
+   "nCharts": 3
+  },
+  {
+   "h": 8,
+   "q": 256,
+   "extLamOK": true,
+   "nCharts": 3
+  }
+ ],
+ "checks": {
+  "tangentSpectrum": true,
+  "tangentCount3": true,
+  "secantSpectrum": true,
+  "secantCount3": true,
+  "extSpectrum": true,
+  "extCount3": true,
+  "tangentHeld03": true,
+  "secantHeldStructure": true,
+  "uniformity": true,
+  "secantU5Witnesses": true,
+  "extU5Witnesses": true,
+  "extLamAllOK": true,
+  "minDet": true
+ }
+}

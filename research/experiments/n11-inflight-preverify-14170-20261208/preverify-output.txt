@@ -1,0 +1,32 @@
+PASS P1.bin-pin 36542394... fleet
+PASS P1.third-pin 08ea958f... fleet
+PASS P1.worklist-pin 202992f5... fleet
+PASS P1.k18-pin 40a6aa78... fleet
+PASS P2.facts-rows 58 rows 5912..5969
+PASS P2.facts-vs-worklist 58/58 key+legal+serving_class match
+PASS P2.input-csv-vs-facts 58/58 field-exact
+PASS P3.gate-node-exact 24 rows re-derived, 0 in-flight/partial
+PASS P4.third-pairs 21/24 A/B node-identical @resolving cap, 2 third-INDET, 1 third-pending (in flight, disclosed)
+PASS P5.done-markers 21 rows consistent + 2 third-INDET markers
+PASS P6.k18cal gate 88,0,15000000,2,2794769 x2 + third 2 @3,206,199/1,825,665 (files=['k18cal.gate.ok', 'k18cal.pp1.err', 'k18cal.pp1.out', 'k18cal.pp2.err', 'k18cal.pp2.out', 'k18cal.third.txt'])
+PASS P7.dupkey-intra 0 intra
+PASS P7.dupkey-cross-backward vs rows 1..5911: {5947: [(597, 13758)], 5954: [(649, 14103)], 5929: [(1278, 12857)], 5969: [(2779, 14171)], 5960: [(5794, 14161)], 5964: [(5853, 14165)], 5967: [(5910, 14168)]}
+PASS P7.dupkey-forward forward partners={}
+PASS P7b.anchor-r5929-eq-r1278 gate (15000000, 1, 6295954) vs r1278 1@6295954, third (15000000, 1, 7348597) vs r1278 1@7348597 (node-exact; dup group CLOSED, re-derived)
+PASS P7b.obligation-r5947-eq-r597 r5947 pending here; when measured its gate MUST be LOSS(2) @12,769,284 @15M node-exact vs r597 (class-13758 anchor)
+PASS P7b.obligation-r5954-eq-r649 r5954 pending here; when measured its gate MUST be WIN(1) @4,207,891 @15M node-exact vs r649 (class-14103 anchor, WIN-keyed)
+INFO aggregate measured=24 win=7 loss=17 indef=0 two_impl=21
+INFO win_rows=[5913, 5914, 5916, 5919, 5929, 5930, 5931]
+INFO loss_rows=[5912, 5915, 5917, 5918, 5920, 5921, 5922, 5923, 5924, 5925, 5926, 5927, 5928, 5932, 5933, 5934, 5935]
+INFO indef_rows=[]
+INFO third_indet_rows=[5919, 5931]
+INFO third_pending_rows=[5935] (gate done, third in flight at snapshot, disclosed)
+INFO inflight_rows=[]
+INFO pending_rows=[5936, 5937, 5938, 5939, 5940, 5941, 5942, 5943, 5944, 5945, 5946, 5947, 5948, 5949, 5950, 5951, 5952, 5953, 5954, 5955, 5956, 5957, 5958, 5959, 5960, 5961, 5962, 5963, 5964, 5965, 5966, 5967, 5968, 5969]
+INFO cap_asymmetry_rows=[5912, 5934] (verdict-only cross-cap comparison per the ledger-v2 pair rule)
+INFO backward_unmeasured_partners: r5960=r5794 (14161 lane, running), r5964=r5853 (14165 lane, running), r5969=r2779 (14171 lane, running), r5967=r5910 (14168 lane, running). Whichever side measures first sets the node pin.
+PASS P8.lane-log 8 generations, 109 SKIP, last: 23:12:13 START r5935 key=1152921504606863392:68719476738 leg
+PASS P8.err-files 122 .err files, all 0 bytes
+
+PREVERIFY_BAD=0
+Epistemic state: 11x11 empty board UNKNOWN; all closure classes (incl. 14170) UNKNOWN; verdicts NOT consumed; rows adoption-pending scratch; WIN/LOSS adjudication chain-owner only; in-flight rows disclosed, not verdict-claimed.

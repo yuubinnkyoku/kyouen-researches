@@ -1,0 +1,12 @@
+# r3293 (partner, 185th lane) vs r26286 (far, this battery) pin comparison
+# gate replay line (fields identical, input byte-identical):
+r3293: replay,0,5,88,0,15000000,2,3694271,7,1154328879490400289,0
+r26286: replay,0,5,88,0,15000000,2,3694271,7,1154328879490400289,0
+# third A raw (row id and wallS differ; fields 3-8,10- identical):
+r3293: third,3293,5,88,88,2,4296829,2345023,12.09,1154328879490400289,0,clean,quads=95670,ttOverwrites=454819,memoPower=22
+r26286: third,26286,5,88,88,2,4296829,2345023,12.62,1154328879490400289,0,clean,quads=95670,ttOverwrites=454819,memoPower=22
+# done/third.done markers:
+r3293: 2 3694271 15000000 / 2 4296829 15000000 pair-identical
+r26286: 2 3694271 15000000 / 2 4296829 15000000 pair-identical
+# backward-side observation: 18 dup groups have unmeasured smaller-id members (early rows r6..r299+);
+# outside the post-b33 forward-side criterion (X5 closeout kit standard), unchanged by this battery.

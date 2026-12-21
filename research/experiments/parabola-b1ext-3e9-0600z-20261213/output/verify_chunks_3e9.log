@@ -1,0 +1,16 @@
+[c1] kmin=1000000001 kmax=2000000000 kcur=2000000001 surv=1
+[c1] V1 board accounting on processed [1000000001,2000000000] (kills+surv=750000000 vs budget-1=750000000, skipped=250000000 vs budget-0=250000000): PASS
+[c1] V2 hist sums to kills: PASS (hist={'no_inrange_root': 642857142, 'g_not_div_N': 107142857})
+[c1] V3 Theorem D exact: g_not_div_N=107142857 vs #{k=6 mod 7, k!=1 mod 4} in [1000000001,2000000000]=107142857: PASS
+[c1] V5 sweep complete (kcur==kmax+1): PASS
+[c2] kmin=2000000001 kmax=3000000000 kcur=3000000001 surv=1
+[c2] V1 board accounting on processed [2000000001,3000000000] (kills+surv=750000000 vs budget-1=750000000, skipped=250000000 vs budget-0=250000000): PASS
+[c2] V2 hist sums to kills: PASS (hist={'no_inrange_root': 642857142, 'g_not_div_N': 107142857})
+[c2] V3 Theorem D exact: g_not_div_N=107142857 vs #{k=6 mod 7, k!=1 mod 4} in [2000000001,3000000000]=107142857: PASS
+[c2] V5 sweep complete (kcur==kmax+1): PASS
+[c1] V4 survivors: log=[1663807492] expected=[1663807492] ckpt surv=1 lines=1: PASS
+[c1]   survivor record: k=1663807492 n=383820334732897613665042435 D=2768255362116292612 Smax=831903746 g=4 S=167550400 sumsq=27234319390826109946655036963963455167438970846035004032096270
+[c2] V4 survivors: log=[2389840764] expected=[2389840764] ckpt surv=1 lines=1: PASS
+[c2]   survivor record: k=2389840764 n=1137432537399867440256856563 D=5711338865326899884 Smax=1194920382 g=4 S=437476003 sumsq=343540347547232062522041987948250783009853218504246591655630473
+[V5] window continuity (1e9,2e9],(2e9,3e9]: PASS
+# verify_chunks_3e9: total failures: 0

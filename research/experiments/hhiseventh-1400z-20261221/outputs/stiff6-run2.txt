@@ -1,0 +1,50 @@
+stiff6.py - certified sup constant L_6 = sup|R_6(D,parity)|, D in [c0-chi0, c0-chi0+1] = [1.697373, 2.697373]
+
+=== mode A: R6 D-polynomial assembly vs R6_closed ===
+  R6 even: deg=7 max|poly-closed| = 1.00E-70 OK
+  R6 odd : deg=7 max|poly-closed| = 5.00E-71 OK
+  R6 even(1.6974) = +5.427035 vs published 5.4270 OK
+  R6 odd (1.6974) = +2.804010 vs published 2.8040 OK
+  R6 even(2.6974) = +11.627220 vs published 11.6272 OK
+  R6 odd (2.6974) = +6.861468 vs published 6.8615 OK
+  R6 odd (2.0000) = +3.652293 vs published 3.6523 OK
+  R6 even(2.5500) = +10.375242 vs published 10.3752 OK
+  modeA: ALL OK
+
+=== mode B: R_7 estimates (residual * j^7) ===
+  j=      375 even frac=0.9984 R7_est=-10.712
+  j=     5013 even frac=0.9999 R7_est=-10.752
+  j=    52404 even frac=1.0000 R7_est=-10.755
+  j=  2781506 odd  frac=1.0000 R7_est=-5.394
+  j=  1156027 odd  frac=1.0000 R7_est=-5.394
+  j=   958766 odd  frac=1.0000 R7_est=-5.394
+  ... (30 events)
+  R7_est range: [-21.212, -5.394] (bounded -> O(j^-7) remainder confirmed empirically)
+
+=== mode C: certified sup L_6 (Sturm isolation, exact rationals) ===
+  L_6 even = [11.627219690853996541797903947964, 11.627219690853996541797903947964] width=0.000000 at D*=2.697373051497
+  L_6 odd  = [6.861467566588553992174232706517, 6.861467566588553992174232706517] width=0.000000 at D*=2.697373051497
+  L_6 = [11.627219690853996541797903947964, 11.627219690853996541797903947964]
+  grid cross-check (20001 pts, must lie within certified bracket):
+    R6 even: grid max 11.627219691 at D=2.697373 OK
+    R6 odd : grid max 6.861467567 at D=2.697373 OK
+  modeC: ALL OK
+
+=== mode D: assembled 6-term inequality ===
+  m_hi*j >= C_step*D - L1/j - L2/j^2 - L3/j^3 - L4/j^4 - L5/j^5 - L6/j^6 - K7/j^7
+  (pointwise in D; L_k uniform over D in domain, both parities;
+   K7 = explicit O(j^-7) remainder constant - open)
+  (L1..L5 taken from K2783 certified values; L6 certified here)
+    L_1 = 377.54982169019196081590455685
+    L_2 = 727.27217292094267068211032445
+    L_3 = 1427.39801489888080363128697245
+    L_4 = 2842.31662541511978860600386334
+    L_5 = 5723.52241302364918643125817354
+    L_6 = 11.62721969085399654179790395
+  C_step*D_min = 0.126277406702716650674230025033129813544616385032003879707252591623848333
+  j >= 375: C_step*D_min - sum L_k/j^k = -0.885721043  -> allows K7 <= -9.237e+17
+  j >= 5013: C_step*D_min - sum L_k/j^k = 0.050934308  -> allows K7 <= 4.052e+24
+  j >= 1000000: C_step*D_min - sum L_k/j^k = 0.125899856  -> allows K7 <= 1.259e+41
+  empirical |R7| <= 21.21 on 30 events
+
+ALL MODES: ALL OK

@@ -1,0 +1,142 @@
+verify3019: pattern pair (11,-28|15,-54)/(15,-54|11,-28) complete parametrization
+  dumps: output/classes133_39.json (108212), output/classes133_40.json (114170)
+V1/V2: family vs census, spans 3..39
+  s=3 fam=0 target=0 (0/0) exc=0
+  s=4 fam=0 target=0 (0/0) exc=0
+  s=5 fam=0 target=0 (0/0) exc=0
+  s=6 fam=0 target=0 (0/0) exc=0
+  s=7 fam=0 target=0 (0/0) exc=0
+  s=8 fam=0 target=0 (0/0) exc=0
+  s=9 fam=0 target=0 (0/0) exc=0
+  s=10 fam=0 target=0 (0/0) exc=0
+  s=11 fam=0 target=0 (0/0) exc=0
+  s=12 fam=0 target=0 (0/0) exc=0
+  s=13 fam=0 target=0 (0/0) exc=0
+  s=14 fam=0 target=0 (0/0) exc=0
+  s=15 fam=112 target=108 (54/54) exc=4 [{"cls":"0,3,15|2,5,13|6","a":1,"m":3,"c":4,"d":-2,"arr":1,"perU":[6,13,5,0],"n211":5},{"cls":"6|2,5,13|0,3,15","a":1,"m":3,"c":4,"d":-2,"arr":2,"perU":[6,13,5,0],"n211":5},{"cls":"0,12,15|2,10,13|9","a":10,"m":8,"c":7,"d":2,"arr":1,"perU":[6,13,5,0],"n211":5},{"cls":"9|2,10,13|0,12,15","a":10,"m":8,"c":7,"d":2,"arr":2,"perU":[6,13,5,0],"n211":5}]
+  s=16 fam=32 target=32 (16/16) exc=0
+  s=17 fam=24 target=24 (12/12) exc=0
+  s=18 fam=32 target=32 (16/16) exc=0
+  s=19 fam=32 target=32 (16/16) exc=0
+  s=20 fam=32 target=32 (16/16) exc=0
+  s=21 fam=32 target=32 (16/16) exc=0
+  s=22 fam=32 target=32 (16/16) exc=0
+  s=23 fam=32 target=32 (16/16) exc=0
+  s=24 fam=32 target=32 (16/16) exc=0
+  s=25 fam=32 target=32 (16/16) exc=0
+  s=26 fam=24 target=24 (12/12) exc=0
+  s=27 fam=32 target=32 (16/16) exc=0
+  s=28 fam=24 target=24 (12/12) exc=0
+  s=29 fam=32 target=32 (16/16) exc=0
+  s=30 fam=32 target=32 (16/16) exc=0
+  s=31 fam=32 target=32 (16/16) exc=0
+  s=32 fam=32 target=32 (16/16) exc=0
+  s=33 fam=32 target=32 (16/16) exc=0
+  s=34 fam=32 target=32 (16/16) exc=0
+  s=35 fam=32 target=32 (16/16) exc=0
+  s=36 fam=32 target=32 (16/16) exc=0
+  s=37 fam=32 target=32 (16/16) exc=0
+  s=38 fam=32 target=32 (16/16) exc=0
+  s=39 fam=32 target=32 (16/16) exc=0
+  totals: fam=856 target=852 exc=4
+V4: extra-211 equations, exact universal solve via 2-point linearity (all a in Z, p=0 frame)
+  equations: 96 (each linear in the unknown -> exact rational solution)
+  integer solutions: 82
+    a=13 m=11 c=4 d=2 [B u=-2 x=0] EXCL-A EXCL-M
+    a=13 m=11 c=4 d=2 [B u=-2 x=11] EXCL-A EXCL-M
+    a=13 m=11 c=4 d=2 [B u=-2 x=m] EXCL-A EXCL-M
+    a=-2 m=-4 c=4 d=2 [B u=13 x=0] EXCL-A
+    a=-2 m=-4 c=4 d=2 [B u=13 x=11] EXCL-A
+    a=13 m=11 c=4 d=2 [A u=0 x=-2] EXCL-A EXCL-M
+    a=13 m=11 c=4 d=2 [A u=0 x=13] EXCL-A EXCL-M
+    a=13 m=11 c=4 d=2 [A u=0 x=a] EXCL-A EXCL-M
+    a=2 m=0 c=4 d=2 [A u=11 x=-2] EXCL-M
+    a=2 m=0 c=4 d=2 [A u=11 x=13] EXCL-M
+    a=13 m=11 c=7 d=2 [B u=-2 x=0] EXCL-A EXCL-M
+    a=13 m=11 c=7 d=2 [B u=-2 x=11] EXCL-A EXCL-M
+    a=13 m=11 c=7 d=2 [B u=-2 x=m] EXCL-A EXCL-M
+    a=-2 m=-4 c=7 d=2 [B u=13 x=0] EXCL-A
+    a=-2 m=-4 c=7 d=2 [B u=13 x=11] EXCL-A
+    a=10 m=8 c=7 d=2 [B u=13 x=m]
+    a=13 m=11 c=7 d=2 [A u=0 x=-2] EXCL-A EXCL-M
+    a=13 m=11 c=7 d=2 [A u=0 x=13] EXCL-A EXCL-M
+    a=13 m=11 c=7 d=2 [A u=0 x=a] EXCL-A EXCL-M
+    a=2 m=0 c=7 d=2 [A u=11 x=-2] EXCL-M
+    a=2 m=0 c=7 d=2 [A u=11 x=13] EXCL-M
+    a=13 m=15 c=4 d=-2 [B u=-2 x=0] EXCL-A
+    a=13 m=15 c=4 d=-2 [B u=-2 x=11] EXCL-A
+    a=1 m=3 c=4 d=-2 [B u=-2 x=m]
+    a=-2 m=0 c=4 d=-2 [B u=13 x=0] EXCL-A EXCL-M
+    a=-2 m=0 c=4 d=-2 [B u=13 x=11] EXCL-A EXCL-M
+    a=-2 m=0 c=4 d=-2 [B u=13 x=m] EXCL-A EXCL-M
+    a=9 m=11 c=4 d=-2 [A u=0 x=-2] EXCL-M
+    a=9 m=11 c=4 d=-2 [A u=0 x=13] EXCL-M
+    a=-2 m=0 c=4 d=-2 [A u=11 x=-2] EXCL-A EXCL-M
+    a=-2 m=0 c=4 d=-2 [A u=11 x=13] EXCL-A EXCL-M
+    a=-2 m=0 c=4 d=-2 [A u=11 x=a] EXCL-A EXCL-M
+    a=13 m=15 c=7 d=-2 [B u=-2 x=0] EXCL-A
+    a=13 m=15 c=7 d=-2 [B u=-2 x=11] EXCL-A
+    a=-2 m=0 c=7 d=-2 [B u=13 x=0] EXCL-A EXCL-M
+    a=-2 m=0 c=7 d=-2 [B u=13 x=11] EXCL-A EXCL-M
+    a=-2 m=0 c=7 d=-2 [B u=13 x=m] EXCL-A EXCL-M
+    a=9 m=11 c=7 d=-2 [A u=0 x=-2] EXCL-M
+    a=9 m=11 c=7 d=-2 [A u=0 x=13] EXCL-M
+    a=-2 m=0 c=7 d=-2 [A u=11 x=-2] EXCL-A EXCL-M
+    a=-2 m=0 c=7 d=-2 [A u=11 x=13] EXCL-A EXCL-M
+    a=-2 m=0 c=7 d=-2 [A u=11 x=a] EXCL-A EXCL-M
+    a=13 m=0 c=4 d=13 [B u=-2 x=0] EXCL-A EXCL-M
+    a=13 m=0 c=4 d=13 [B u=-2 x=11] EXCL-A EXCL-M
+    a=13 m=0 c=4 d=13 [B u=-2 x=m] EXCL-A EXCL-M
+    a=-2 m=-15 c=4 d=13 [B u=13 x=0] EXCL-A
+    a=-2 m=-15 c=4 d=13 [B u=13 x=11] EXCL-A
+    a=24 m=11 c=4 d=13 [A u=0 x=-2] EXCL-M
+    a=24 m=11 c=4 d=13 [A u=0 x=13] EXCL-M
+    a=13 m=0 c=4 d=13 [A u=11 x=-2] EXCL-A EXCL-M
+    a=13 m=0 c=4 d=13 [A u=11 x=13] EXCL-A EXCL-M
+    a=13 m=0 c=4 d=13 [A u=11 x=a] EXCL-A EXCL-M
+    a=13 m=0 c=7 d=13 [B u=-2 x=0] EXCL-A EXCL-M
+    a=13 m=0 c=7 d=13 [B u=-2 x=11] EXCL-A EXCL-M
+    a=13 m=0 c=7 d=13 [B u=-2 x=m] EXCL-A EXCL-M
+    a=-2 m=-15 c=7 d=13 [B u=13 x=0] EXCL-A
+    a=-2 m=-15 c=7 d=13 [B u=13 x=11] EXCL-A
+    a=24 m=11 c=7 d=13 [A u=0 x=-2] EXCL-M
+    a=24 m=11 c=7 d=13 [A u=0 x=13] EXCL-M
+    a=13 m=0 c=7 d=13 [A u=11 x=-2] EXCL-A EXCL-M
+    a=13 m=0 c=7 d=13 [A u=11 x=13] EXCL-A EXCL-M
+    a=13 m=0 c=7 d=13 [A u=11 x=a] EXCL-A EXCL-M
+    a=13 m=26 c=4 d=-13 [B u=-2 x=0] EXCL-A
+    a=13 m=26 c=4 d=-13 [B u=-2 x=11] EXCL-A
+    a=-2 m=11 c=4 d=-13 [B u=13 x=0] EXCL-A EXCL-M
+    a=-2 m=11 c=4 d=-13 [B u=13 x=11] EXCL-A EXCL-M
+    a=-2 m=11 c=4 d=-13 [B u=13 x=m] EXCL-A EXCL-M
+    a=-2 m=11 c=4 d=-13 [A u=0 x=-2] EXCL-A EXCL-M
+    a=-2 m=11 c=4 d=-13 [A u=0 x=13] EXCL-A EXCL-M
+    a=-2 m=11 c=4 d=-13 [A u=0 x=a] EXCL-A EXCL-M
+    a=-13 m=0 c=4 d=-13 [A u=11 x=-2] EXCL-M
+    a=-13 m=0 c=4 d=-13 [A u=11 x=13] EXCL-M
+    a=13 m=26 c=7 d=-13 [B u=-2 x=0] EXCL-A
+    a=13 m=26 c=7 d=-13 [B u=-2 x=11] EXCL-A
+    a=-2 m=11 c=7 d=-13 [B u=13 x=0] EXCL-A EXCL-M
+    a=-2 m=11 c=7 d=-13 [B u=13 x=11] EXCL-A EXCL-M
+    a=-2 m=11 c=7 d=-13 [B u=13 x=m] EXCL-A EXCL-M
+    a=-2 m=11 c=7 d=-13 [A u=0 x=-2] EXCL-A EXCL-M
+    a=-2 m=11 c=7 d=-13 [A u=0 x=13] EXCL-A EXCL-M
+    a=-2 m=11 c=7 d=-13 [A u=0 x=a] EXCL-A EXCL-M
+    a=-13 m=0 c=7 d=-13 [A u=11 x=-2] EXCL-M
+    a=-13 m=0 c=7 d=-13 [A u=11 x=13] EXCL-M
+  valid (non-excluded) extra-211 solutions: 2
+    a=10 m=8 c=7 d=2 [B u=13 x=m] span=15
+    a=1 m=3 c=4 d=-2 [B u=-2 x=m] span=15
+V4b: brute-force cross-check, a in [-120,120]
+  brute-force valid solutions: 2
+    {"a":1,"m":3,"c":4,"d":-2,"pair":"-2,1","x":3,"geo":"B"}
+    {"a":10,"m":8,"c":7,"d":2,"pair":"13,10","x":8,"geo":"B"}
+  V4b OK: exact solve and brute force agree on 2 solution(s)
+V5: N(s) formula vs census
+  V5 OK: N(s)=0 (s<=14), 108 (s=15), 24 (s=17,26,28), 32 (other s>=16); total 852 over spans 3..39
+  census total spans 3..37: 788 (K2082 census: 788 = 2 x 394; spans 38,39 contribute 64)
+V6: family-side extension, spans 40..80 (expect 32; sporadic enrichments per V4)
+  V6: enriched spans: none; total classes 40..80: 1312
+ALL CHECKS PASS
+(node:6082) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

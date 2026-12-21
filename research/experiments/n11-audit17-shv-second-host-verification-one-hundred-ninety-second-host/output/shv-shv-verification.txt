@@ -1,0 +1,29 @@
+[0.1 own kit layout] PASS  6 files expected at kit layout
+[0.2 own MANIFEST intake (every entry sha256-exact)] PASS  5 entries
+[1.1 183rd kit mirror git blob sha1 pins (5 files)] PASS  5/5
+[1.2 audit-17 kit mirror git blob sha1 pins (6 files, == 183rd driver pins)] PASS  6/6
+[1.3 183rd capture sha256 pin] PASS
+[1.4 183rd live-recol sha256 pin] PASS
+[1.5 audit-17 capture sha256 pin (== 183rd driver pin)] PASS
+[1.6 audit-17 dataset sha256 pin (== 183rd driver pin)] PASS
+[1.7 audit-17 MANIFEST intake (5 entries)] PASS
+[2.1 unmodified 183rd driver 3 runs rc=0] PASS  rcs=[0, 0, 0]
+[2.2 3 runs byte-identical] PASS
+[2.3 live run == published 183rd capture byte-identical] PASS
+[3.T1 tamper T1 (audit-17 mirror blob) rc=1 and pinned fail set] PASS  ['1.1', '1.4']
+[3.T2 tamper T2 (audit-17 capture flip) rc=1 and pinned fail set] PASS  ['1.1', '1.2', '1.4', '2.4', '2.5']
+[3.T3 tamper T3 (183rd live-recol bump) rc=1 and pinned fail set] PASS  ['0.2', '4.1', '4.3', '4.4']
+[3.T4 tamper T4 (183rd MANIFEST flip) rc=1 and pinned fail set] PASS  ['0.2']
+[3.T5 tamper T5 (audit-17 dataset bump) rc=1 and pinned fail set] PASS  ['1.1', '1.3', '1.4', '2.1', '2.2', '2.4', '3.T1', '3.T3', '3.T4', '3.T5', '4.3']
+[4.1 own live-recol file sha256 pin] PASS
+[4.2 live 20 commit shas oldest-first == 183rd live-recol order == dataset order] PASS
+[4.3 third-host per-commit agreement (dates/messages/stats/199 file records, mine == 183rd live-recol == dataset)] PASS  0 mismatches
+[4.4 live window totals (third host)] PASS  adds=10800 dels=24 paths=199
+[5.1 census sample blob agreement 19/19 (third-host banner == census pin == 183rd sample record, fetched at window head)] PASS  19/19
+[5.2 census sample set == 183rd sample set (same 19 filenames)] PASS
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and
+all closure classes remain UNKNOWN at every point of this
+kit. Audit-only: no verdict consumed, no measurement made.
+rc=0

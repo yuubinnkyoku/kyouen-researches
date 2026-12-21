@@ -1,0 +1,20 @@
+q=4 |G0|=3840 gens=6 ms=100
+  swap matrix (L1_c1):
+    [1,0,0,0]
+    [0,1,0,0]
+    [0,0,1,0]
+    [0,1,0,1]
+L1_c1 c=1 onLine=1 |Stab|=120 swaps=60 nP=3 expect=3 OK orbitSizes: 1x1 5x1 15x1 swap s-action: samples=16 s->-s:16 s->s:0 other:0 | 1->1 2->2 3->3 1->1 2->2 3->3 3->3 1->1 2->2 2->2 3->3 1->1
+  swap matrix (L0_c0):
+    [1,1,1,0]
+    [0,1,0,0]
+    [0,0,1,0]
+    [0,0,1,1]
+L0_c0 c=0 onLine=0 |Stab|=8 swaps=4 nP=7 expect=7 OK orbitSizes: 1x5 8x2 swap s-action: samples=16 s->-s:0 s->s:0 other:16 | 1->0 2->3 3->2 1->0 2->3 3->2 3->2 1->0 2->3 2->3 3->2 1->0
+  swap matrix (L0_c1):
+    [1,1,1,0]
+    [0,1,0,0]
+    [0,0,1,0]
+    [0,1,1,1]
+L0_c1 c=1 onLine=0 |Stab|=8 swaps=4 nP=7 expect=7 OK orbitSizes: 1x5 8x2 swap s-action: samples=16 s->-s:0 s->s:0 other:16 | 1->0 2->3 3->2 1->0 2->3 3->2 3->2 1->0 2->3 2->3 3->2 1->0
+diag63 q=4 done ms=195

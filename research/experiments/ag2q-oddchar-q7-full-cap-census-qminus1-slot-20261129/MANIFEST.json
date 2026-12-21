@@ -1,0 +1,86 @@
+{
+ "files": [
+  {
+   "bytes": 3547,
+   "path": "README.md",
+   "sha256": "d87795dab305aaff63616db20a4d5b8eeb6aeab76a40f075e4a01062652b983e"
+  },
+  {
+   "bytes": 9812,
+   "path": "PROOF.md",
+   "sha256": "5b226e7c1ccddfa89791e3abcc9e8e898ce7e81a9017c78f633d9cbdcaf46bf6"
+  },
+  {
+   "bytes": 1219,
+   "path": "DECLARATION.md",
+   "sha256": "7d82040981debf17de756055b4c490b457b69a30f19c5f66603cbf58268657c5"
+  },
+  {
+   "bytes": 1132,
+   "path": "fresh_run.sh",
+   "sha256": "1261cfdc52258b8f93fc28327c5f79bc97cb8657da05e7e3531c496d06ac3ca2"
+  },
+  {
+   "bytes": 735,
+   "path": "expected_sha256.txt",
+   "sha256": "17c6c8d5d0f6699508001beb1836512f4a1b66e59921c5bb35a9b5d3eed73ff9"
+  },
+  {
+   "bytes": 4463,
+   "path": "census_q7.js",
+   "sha256": "7100c96880a1e9b28c344f12a65fc81e2bf02b5957c77f52a9b458af2f6d3f40"
+  },
+  {
+   "bytes": 12202,
+   "path": "classify6_q7.js",
+   "sha256": "0b8db8982d852e9399cf094cd690dca9c641774443625d32e158209cc1520c3f"
+  },
+  {
+   "bytes": 15284,
+   "path": "verify_q7.py",
+   "sha256": "8eabe099983e24fcebbf27c2730c8214e09bfdea7cee446c0183c1ba878b67c3"
+  },
+  {
+   "bytes": 1012704,
+   "path": "input/dfs7_caps_published.txt",
+   "sha256": "05f014ed16c7304dce842209d45f8cb3123f6e11450313e628f7ab13fd0e8510"
+  },
+  {
+   "bytes": 1507,
+   "path": "out/census_q7.json",
+   "sha256": "d1dede9713f46fc559ab438690f9e913f13502b7b083b85b5033cb285d52c00e"
+  },
+  {
+   "bytes": 1801,
+   "path": "out/classify_q7.json",
+   "sha256": "70c1e3bb8d2d117c54bcd1052feebe5f71f1355d50fc5200bb74130722840aa8"
+  },
+  {
+   "bytes": 4384,
+   "path": "out/verify_q7_out.json",
+   "sha256": "5258b5f0eac8121e94f849717c4522e46d256c9c6f1a2d87c636ff24b8ce0363"
+  },
+  {
+   "bytes": 46032,
+   "path": "out/complete_caps_size7.txt",
+   "sha256": "8a8a130ccf5d7194f14076b02758a8a97f6d296a6eef99ddb58c547991f55f06"
+  },
+  {
+   "bytes": 138096,
+   "path": "out/complete_caps_size8.txt",
+   "sha256": "b259ca13f004811892f2b9963b84c66c94e92d128908c57b4b602346a44931c7"
+  },
+  {
+   "bytes": 138096,
+   "path": "out/secant_cuts_size6.txt",
+   "sha256": "27f4b41c7f89208b4df8f151f428391644e4c955becc3c9358e4a18f80566d8a"
+  },
+  {
+   "bytes": 1600,
+   "path": "out/nonconic_complete6_sample.txt",
+   "sha256": "00c4c88bb902c3ca26e3fa762c8d6b9ae38a9948882901ea3889bacdd1e0691c"
+  }
+ ],
+ "kit": "ag2q-oddchar-q7-full-cap-census-qminus1-slot-20261129",
+ "note": "sha256 of each published file (MANIFEST.json itself excluded); out/complete_caps_size6.txt (271,656 lines, 4.5MB) intentionally unpublished - regenerated and hash-checked by fresh_run.sh (see expected_sha256.txt)"
+}

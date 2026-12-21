@@ -1,0 +1,63 @@
+[0] input integrity: the 130th-host mirror of the 126th
+    kit 3's re-execution closure is git-blob-sha1-exact at
+    the repo root: 33 pins (the kit's five published files
+    plus its 28 embedded pins -- the 124th kit 4's five,
+    the 121st kit 2's five, the 120th kit 1's five, the
+    119th kit 1's five, the 118th kit 1's five, and the
+    115th/116th/117th closeout outputs),
+    33/33 exact
+[1] self-claim recount: the 126th kit 3's five published
+    files recount exactly (script md5 be73fc86 / 398 lines,
+    output md5 36c2fb8b / 53 lines, README md5 e853553f /
+    110 lines, audit-logs md5 9de6717d / 99 lines, session
+    log md5 ee1b01d2 / 74 lines); its embedded claims
+    recount exactly (28 pins, each also a 130th-host pin
+    with the same sha, the 124th kit 4's published script
+    md5 d9dbd913 / 364 lines and output md5 12939827 / 48 lines,
+    6 live entries with per-entry addsSum ==
+    stats.additions 6/6 over 255 paths, 3 raw-null entries),
+    all read from the pinned script module with no
+    transcription
+[2] unchanged re-execution: the 126th kit 3 script re-runs
+    twice from the repo root, both runs exit 0 and both
+    are byte-identical to its published output (md5 36c2fb8b /
+    53 lines); seventh host for the pagination-audit
+    content (each run cascades 124th k4 x2 -> 121st k2 x2
+    -> 120th k1 x2 -> 119th k1 x2 -> 118th k1 x2,
+    sixty-four leaf runs, ~4 s per run on this profile)
+[3] eighth live re-collection: the 6 window commits
+    (multi-page 70f5d345 [30, 30, 30, 30, 30, 30, 2],
+    0bb735da [30, 6], d297d74d [30, 3] and three single-
+    page controls) re-collected pagination-aware at the
+    130th-host verification HEAD (main, 2026-12-05,
+    2ed841da at collection time) match the 126th kit 3's
+    embedded RECOL7 exactly (6/6: page sizes,
+    stats.additions, complete file lists); the raw-null
+    set is identical (3 binary .npy entries in 0bb735da).
+    Embedded-chain consistency: RECOL7 also matches the
+    124th kit 4's embedded RECOL5 exactly (6/6) with an
+    identical raw-null set, all read from the pinned
+    script modules with no transcription
+[4] negative controls A, A2, B, B2, C, D all fire;
+    no-op guards in place
+
+FAILURES: 0
+
+Audit stands: the 126th kit 3's published bytes are
+blob-exact at the current HEAD, its script re-executes
+byte-identically on a second host (the 130th; the
+pagination-audit content is now seventh-host verified
+after the 118th, 119th, 120th, 121st, 124th and 126th),
+its self-claims recount exactly (28 pins, 6 live
+entries, 3 raw nulls, 6/255 audited set), its embedded
+RECOL7 matches the 124th kit 4's RECOL5 6/6, and a
+fresh pagination-aware live re-collection at the
+130th-host verification HEAD matches its embedded data
+6/6 with an identical raw-null set.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. This kit audits observation-instrument
+integrity and published path counts only; no measurement was made.

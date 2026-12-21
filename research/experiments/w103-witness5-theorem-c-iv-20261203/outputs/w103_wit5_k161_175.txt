@@ -1,0 +1,43 @@
+# w103 Theorem C(iv): 5 !| k  =>  5 is never a witness (F always contains a 5-square element).
+# constructive check: no pin at 5 => exists r*h0 in F with r*h0 = -1 (mod 5^a5) (h0 = 1 mod M/5^a5, -r^-1 mod 5^a5);
+#                        pin at 5 => every r in F satisfies r = 1 (mod 5).
+# also: witness-5 <=> tw5 over all dead patterns; starvation witness set == {2:tw2, 3:tw3, 5:tw5} exactly.
+
+k=161 npgl M=4095840 patterns=360 dead=312 forcing=200 starvation=112
+k=161 gsplit M=8191680 patterns=432 dead=368 forcing=240 starvation=128
+k=162 npgl M=2086560 patterns=320 dead=224 forcing=160 starvation=64
+k=162 gsplit M=4173120 patterns=384 dead=256 forcing=224 starvation=32
+k=163 npgl M=4251366 patterns=60 dead=28 forcing=20 starvation=8
+k=163 gsplit M=8502732 patterns=120 dead=88 forcing=40 starvation=48
+k=164 npgl M=2165292 patterns=60 dead=36 forcing=30 starvation=6
+k=164 gsplit M=4330584 patterns=120 dead=96 forcing=60 starvation=36
+k=165 npgl M=4410780 patterns=144 dead=128 forcing=96 starvation=32
+k=165 gsplit M=8821560 patterns=216 dead=200 forcing=144 starvation=56
+k=166 npgl M=2245980 patterns=96 dead=80 forcing=32 starvation=48
+k=166 gsplit M=4491960 patterns=144 dead=128 forcing=80 starvation=48
+k=167 npgl M=4574130 patterns=48 dead=32 forcing=16 starvation=16
+k=167 gsplit M=9148260 patterns=96 dead=80 forcing=32 starvation=48
+k=168 npgl M=2328648 patterns=96 dead=88 forcing=80 starvation=8
+k=168 gsplit M=4657296 patterns=144 dead=128 forcing=120 starvation=8
+k=169 npgl M=4741464 patterns=120 dead=100 forcing=0 starvation=100
+k=169 gsplit M=9482928 patterns=160 dead=120 forcing=0 starvation=120
+k=170 npgl M=2413320 patterns=324 dead=288 forcing=0 starvation=288
+k=170 gsplit M=4826640 patterns=432 dead=360 forcing=108 starvation=252
+k=171 npgl M=4912830 patterns=144 dead=96 forcing=96 starvation=0
+k=171 gsplit M=9825660 patterns=288 dead=240 forcing=192 starvation=48
+k=172 npgl M=2500020 patterns=144 dead=112 forcing=96 starvation=16
+k=172 gsplit M=5000040 patterns=288 dead=256 forcing=192 starvation=64
+k=173 npgl M=5088276 patterns=72 dead=48 forcing=0 starvation=48
+k=173 gsplit M=10176552 patterns=108 dead=84 forcing=0 starvation=84
+k=174 npgl M=2588772 patterns=48 dead=36 forcing=24 starvation=12
+k=174 gsplit M=5177544 patterns=72 dead=60 forcing=48 starvation=12
+k=175 npgl M=5267850 patterns=120 dead=88 forcing=40 starvation=48
+k=175 gsplit M=10535700 patterns=240 dead=208 forcing=80 starvation=128
+
+# realized patterns: 5400 ; dead: 4368 (forcing 2450, starvation 1918)
+# Theorem C(iv) scope (5 !| k, 5 | M): 2744 patterns (pin-at-5 1372, no-pin 1372)
+#   pin case: all r in F = 1 (mod 5): 1372 OK, 0 VIOLATIONS
+#   no-pin case: constructed r*h0 = -1 (mod 5^a5) inside F: 1372 OK, 0 VIOLATIONS
+# witness-5 <=> tw5 (all deaths): 4368 OK, 0 VIOLATIONS
+# starvation witness set == {2:tw2, 3:tw3, 5:tw5} exactly: 1918 OK, 0 VIOLATIONS
+# starvation witness-set distribution: {2}:724 {3}:492 {2,3}:398 {2,5}:86 {5}:86 {3,5}:70 {2,3,5}:62

@@ -1,0 +1,599 @@
+{
+ "w_points": 156,
+ "w_lines": 156,
+ "q_points": 156,
+ "q_lines": 156,
+ "duality_established": true,
+ "duality_method": "Klein correspondence.  Lambda^2(F_5^4) with Pluecker coordinates (p01,p02,p03,p12,p13,p23), Klein quadric K: p01*p23-p02*p13+p03*p12=0, non-tangent hyperplane H: p01+p23=0.  W-point A=<a> -> Q-line L_A=P(A^A^perp)={<a^s> : B(a,s)=0} inside K cap H; W-line pi=<u,v> -> Q-point <u^v>.  Projective isometry T(c01,c02,c03,c12,c13)=(c02,c13,c03,-c12,c01) from (H,K cap H) to the board model Q(x)=x0*x1+x2*x3+x4^2=0 satisfies Q(T(y))=-q(y), so it is an isomorphism of the two quadrics.  Incidence A in pi <=> P(pi) in L_A verified on all 156*156 pairs.",
+ "translated_lines": [
+  [
+   1,
+   6,
+   11,
+   16,
+   21,
+   26
+  ],
+  [
+   0,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  [
+   0,
+   57,
+   59,
+   61,
+   63,
+   65
+  ],
+  [
+   8,
+   45,
+   72,
+   94,
+   115,
+   144
+  ],
+  [
+   10,
+   37,
+   66,
+   89,
+   109,
+   139
+  ],
+  [
+   7,
+   53,
+   85,
+   105,
+   125,
+   152
+  ],
+  [
+   9,
+   50,
+   79,
+   100,
+   119,
+   147
+  ],
+  [
+   1,
+   31,
+   36,
+   41,
+   46,
+   51
+  ],
+  [
+   5,
+   31,
+   40,
+   45,
+   47,
+   52
+  ],
+  [
+   22,
+   41,
+   60,
+   100,
+   106,
+   154
+  ],
+  [
+   13,
+   51,
+   59,
+   86,
+   113,
+   149
+  ],
+  [
+   19,
+   46,
+   62,
+   92,
+   124,
+   140
+  ],
+  [
+   14,
+   36,
+   74,
+   97,
+   122,
+   129
+  ],
+  [
+   11,
+   35,
+   70,
+   95,
+   120,
+   155
+  ],
+  [
+   15,
+   35,
+   69,
+   94,
+   116,
+   151
+  ],
+  [
+   17,
+   44,
+   82,
+   87,
+   120,
+   128
+  ],
+  [
+   29,
+   52,
+   77,
+   95,
+   109,
+   131
+  ],
+  [
+   24,
+   42,
+   56,
+   98,
+   107,
+   155
+  ],
+  [
+   23,
+   47,
+   70,
+   102,
+   112,
+   127
+  ],
+  [
+   21,
+   49,
+   68,
+   104,
+   112,
+   132
+  ],
+  [
+   20,
+   43,
+   81,
+   88,
+   117,
+   134
+  ],
+  [
+   27,
+   39,
+   56,
+   102,
+   119,
+   145
+  ],
+  [
+   15,
+   38,
+   71,
+   99,
+   123,
+   131
+  ],
+  [
+   25,
+   34,
+   79,
+   90,
+   121,
+   141
+  ],
+  [
+   29,
+   55,
+   80,
+   93,
+   107,
+   126
+  ],
+  [
+   13,
+   53,
+   60,
+   88,
+   115,
+   146
+  ],
+  [
+   24,
+   34,
+   78,
+   89,
+   122,
+   142
+  ],
+  [
+   2,
+   128,
+   140,
+   145,
+   149,
+   152
+  ],
+  [
+   18,
+   48,
+   64,
+   91,
+   123,
+   137
+  ],
+  [
+   4,
+   58,
+   67,
+   75,
+   80,
+   84
+  ],
+  [
+   16,
+   42,
+   84,
+   86,
+   118,
+   130
+  ],
+  [
+   27,
+   54,
+   77,
+   92,
+   108,
+   132
+  ],
+  [
+   22,
+   49,
+   67,
+   103,
+   114,
+   129
+  ],
+  [
+   17,
+   33,
+   74,
+   101,
+   110,
+   147
+  ],
+  [
+   3,
+   134,
+   137,
+   143,
+   148,
+   154
+  ],
+  [
+   12,
+   38,
+   73,
+   97,
+   125,
+   126
+  ],
+  [
+   30,
+   40,
+   62,
+   103,
+   117,
+   141
+  ],
+  [
+   2,
+   135,
+   136,
+   144,
+   148,
+   153
+  ],
+  [
+   19,
+   33,
+   71,
+   105,
+   106,
+   150
+  ],
+  [
+   4,
+   65,
+   69,
+   73,
+   78,
+   81
+  ],
+  [
+   28,
+   55,
+   76,
+   91,
+   108,
+   133
+  ],
+  [
+   26,
+   37,
+   58,
+   101,
+   116,
+   143
+  ],
+  [
+   5,
+   130,
+   138,
+   142,
+   150,
+   153
+  ],
+  [
+   20,
+   44,
+   83,
+   90,
+   118,
+   127
+  ],
+  [
+   3,
+   61,
+   68,
+   75,
+   76,
+   83
+  ],
+  [
+   25,
+   48,
+   66,
+   104,
+   111,
+   135
+  ],
+  [
+   30,
+   32,
+   82,
+   99,
+   113,
+   139
+  ],
+  [
+   18,
+   50,
+   57,
+   93,
+   124,
+   138
+  ],
+  [
+   12,
+   39,
+   72,
+   96,
+   121,
+   133
+  ],
+  [
+   28,
+   32,
+   85,
+   98,
+   114,
+   136
+  ],
+  [
+   23,
+   43,
+   64,
+   96,
+   110,
+   151
+  ],
+  [
+   14,
+   54,
+   63,
+   87,
+   111,
+   146
+  ]
+ ],
+ "translated_line_indices": [
+  6,
+  0,
+  3,
+  45,
+  52,
+  38,
+  50,
+  7,
+  31,
+  112,
+  69,
+  99,
+  72,
+  56,
+  76,
+  88,
+  149,
+  122,
+  119,
+  109,
+  102,
+  138,
+  78,
+  126,
+  150,
+  70,
+  121,
+  16,
+  94,
+  26,
+  82,
+  140,
+  115,
+  86,
+  23,
+  62,
+  153,
+  17,
+  96,
+  27,
+  145,
+  132,
+  34,
+  103,
+  20,
+  130,
+  151,
+  95,
+  63,
+  141,
+  118,
+  75
+ ],
+ "w_source_points": [
+  0,
+  6,
+  16,
+  20,
+  24,
+  27,
+  28,
+  31,
+  36,
+  38,
+  44,
+  53,
+  55,
+  56,
+  61,
+  67,
+  70,
+  73,
+  80,
+  82,
+  87,
+  88,
+  90,
+  91,
+  92,
+  93,
+  96,
+  97,
+  98,
+  103,
+  107,
+  112,
+  115,
+  116,
+  117,
+  122,
+  123,
+  125,
+  126,
+  129,
+  130,
+  133,
+  137,
+  140,
+  144,
+  145,
+  146,
+  149,
+  150,
+  151,
+  153,
+  154
+ ],
+ "m_cover_verified": true,
+ "point_cover_histogram": {
+  "2": 156
+ },
+ "complement": {
+  "lines": 104,
+  "point_cover_histogram": {
+   "4": 156
+  },
+  "remark": "the 104 non-chosen lines form the dual 4-cover, mirroring the complement 4-ovoid of the 2-ovoid in W(3,5)"
+ },
+ "pairwise_intersection_distribution": {
+  "pairs": 1326,
+  "meet_in_one_point": 156,
+  "skew": 1170,
+  "identical": 0,
+  "per_line_meeting_partners": 6,
+  "intersection_size_histogram": {
+   "0": 1170,
+   "1": 156
+  }
+ },
+ "meet_graph": {
+  "vertices": 52,
+  "edges": 156,
+  "regular_degree": 6,
+  "degree_histogram": {
+   "6": 52
+  },
+  "triangles": 0,
+  "bipartite": false,
+  "components": 1,
+  "component_sizes": [
+   52
+  ],
+  "remark": "L_p meets L_q iff the ovoid points p,q are collinear in W(3,5); hence this graph is exactly the collinearity graph induced on the 52-point 2-ovoid (6-regular, 156 edges, 0 triangles, connected)."
+ },
+ "ovoid_check": {
+  "source": "experiments\\cis-constant-intersection-20261201\\output\\w35_ovoid.json",
+  "size": 52,
+  "w_line_intersection_histogram": {
+   "2": 156
+  },
+  "ordering": "natural lexicographic canonical reps (first nonzero = 1) of 1-spaces of F_5^4"
+ },
+ "checks": {
+  "w_6_points_per_line": true,
+  "w_6_lines_per_point": true,
+  "q_6_points_per_line": true,
+  "q_6_lines_per_point": true,
+  "point_line_pairs_W": 2340,
+  "point_line_pairs_Q": 2340,
+  "incidence_pairs_checked": 24336,
+  "incidence_mismatches": 0,
+  "w_point_to_q_line_injective": true,
+  "w_line_to_q_point_injective": true,
+  "q_line_images_are_generators": true,
+  "translated_lines_distinct": true,
+  "all_156_q_points_covered": true
+ },
+ "board_models": {
+  "W": "points = 1-spaces of F_5^4 with B(x,y)=x0*y1-x1*y0+x2*y3-x3*y2; lines = totally isotropic 2-spaces",
+  "Q": "PG(4,5) with Q(x)=x0*x1+x2*x3+x4^2; points = isotropic 1-spaces; lines = totally singular 2-spaces"
+ },
+ "seconds": 0.64
+}

@@ -1,0 +1,1690 @@
+{
+  "experiment": "w37-partition-pattern-20261204",
+  "generated_utc": "2026-12-04T11:19:12Z",
+  "data": {
+    "partition": "research/experiments/w37-k53-20261202/independent_m3_partitions/partition_2ovoids.json",
+    "m4": "research/experiments/w37-k53-20261202/independent_audit109/ovoid_q7_m4.json",
+    "calibration": [
+      "ovoid_q5_m3.json",
+      "ovoid_q5_m2.json",
+      "ovoid_q5_m4.json",
+      "ovoid_q3_m2.json"
+    ]
+  },
+  "stage0_geometry": {
+    "q7": {
+      "q": 7,
+      "form": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "n_points": 400,
+      "n_lines": 400,
+      "n_2spaces_in_PG(3,q)": 2850,
+      "n_isotropic_lines": 400,
+      "line_sizes": [
+        8
+      ],
+      "point_collinearity_degrees": [
+        56
+      ],
+      "all_lines_pairwise_distinct": true,
+      "expected_n_points": 400,
+      "expected_n_lines": 400,
+      "expected_n_2spaces": 2850,
+      "n_nonisotropic_2spaces_counted": 2450,
+      "isotropic_plus_nonisotropic": 2850
+    },
+    "q5": {
+      "q": 5,
+      "form": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "n_points": 156,
+      "n_lines": 156,
+      "n_2spaces_in_PG(3,q)": 806,
+      "n_isotropic_lines": 156,
+      "line_sizes": [
+        6
+      ],
+      "point_collinearity_degrees": [
+        30
+      ],
+      "all_lines_pairwise_distinct": true,
+      "expected_n_points": 156,
+      "expected_n_lines": 156,
+      "expected_n_2spaces": 806
+    },
+    "q3": {
+      "q": 3,
+      "form": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "n_points": 40,
+      "n_lines": 40,
+      "n_2spaces_in_PG(3,q)": 130,
+      "n_isotropic_lines": 40,
+      "line_sizes": [
+        4
+      ],
+      "point_collinearity_degrees": [
+        12
+      ],
+      "all_lines_pairwise_distinct": true,
+      "expected_n_points": 40,
+      "expected_n_lines": 40,
+      "expected_n_2spaces": 130
+    }
+  },
+  "stage1_labelling": {
+    "q7": {
+      "tried": 864,
+      "n_accepted": 24,
+      "accepted": [
+        "01+23/first-asc-0123",
+        "01+23/first-asc-1032",
+        "01+23/first-asc-2301",
+        "01+23/first-asc-3210",
+        "01-23/first-asc-0132",
+        "01-23/first-asc-1023",
+        "01-23/first-asc-2310",
+        "01-23/first-asc-3201",
+        "02+13/first-asc-0213",
+        "02+13/first-asc-1302",
+        "02+13/first-asc-2031",
+        "02+13/first-asc-3120",
+        "02-13/first-asc-0231",
+        "02-13/first-asc-1320",
+        "02-13/first-asc-2013",
+        "02-13/first-asc-3102",
+        "03+12/first-asc-0312",
+        "03+12/first-asc-1203",
+        "03+12/first-asc-2130",
+        "03+12/first-asc-3021",
+        "03-12/first-asc-0321",
+        "03-12/first-asc-1230",
+        "03-12/first-asc-2103",
+        "03-12/first-asc-3012"
+      ]
+    },
+    "q5": {
+      "tried": 864,
+      "n_accepted": 24,
+      "accepted": [
+        "01+23/first-asc-0123",
+        "01+23/first-asc-1032",
+        "01+23/first-asc-2301",
+        "01+23/first-asc-3210",
+        "01-23/first-asc-0132",
+        "01-23/first-asc-1023",
+        "01-23/first-asc-2310",
+        "01-23/first-asc-3201",
+        "02+13/first-asc-0213",
+        "02+13/first-asc-1302",
+        "02+13/first-asc-2031",
+        "02+13/first-asc-3120",
+        "02-13/first-asc-0231",
+        "02-13/first-asc-1320",
+        "02-13/first-asc-2013",
+        "02-13/first-asc-3102",
+        "03+12/first-asc-0312",
+        "03+12/first-asc-1203",
+        "03+12/first-asc-2130",
+        "03+12/first-asc-3021",
+        "03-12/first-asc-0321",
+        "03-12/first-asc-1230",
+        "03-12/first-asc-2103",
+        "03-12/first-asc-3012"
+      ]
+    },
+    "q3": {
+      "tried": 864,
+      "n_accepted": 26,
+      "accepted": [
+        "01+23/first-asc-0123",
+        "01+23/first-asc-1032",
+        "01+23/first-asc-2301",
+        "01+23/first-asc-3210",
+        "01-23/first-asc-0132",
+        "01-23/first-asc-1023",
+        "01-23/first-asc-2310",
+        "01-23/first-asc-3201",
+        "02+13/first-asc-0213",
+        "02+13/first-asc-1302",
+        "02+13/first-asc-2031",
+        "02+13/first-asc-3120",
+        "02-13/first-asc-0231",
+        "02-13/first-asc-1320",
+        "02-13/first-asc-2013",
+        "02-13/first-asc-3102",
+        "03+12/first-asc-0312",
+        "03+12/first-asc-1203",
+        "03+12/first-asc-2130",
+        "03+12/first-asc-3021",
+        "03-12/first-asc-0321",
+        "03-12/first-asc-1230",
+        "03-12/first-asc-2103",
+        "03-12/first-asc-3012",
+        "path/first-asc-1320",
+        "path/first-asc-2013"
+      ]
+    },
+    "random_labelings_tested": 200,
+    "random_labelings_accepted": 0,
+    "primary": "01+23/first-asc-0123"
+  },
+  "item1_partition": {
+    "n_parts": 4,
+    "part_sizes": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "all_size_100": true,
+    "pairwise_intersections": [
+      [
+        100,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        100,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        100
+      ]
+    ],
+    "pairwise_disjoint": true,
+    "union_size": 400,
+    "union_is_all_400_points": true,
+    "line_load_hist_per_part": [
+      {
+        "2": 400
+      },
+      {
+        "2": 400
+      },
+      {
+        "2": 400
+      },
+      {
+        "2": 400
+      }
+    ],
+    "every_part_is_2_ovoid": true,
+    "expected_2ovoid_size": 100,
+    "PASS": true
+  },
+  "item2_witnesses": [
+    {
+      "name": "part1",
+      "declared_m": 2,
+      "size": 100,
+      "expected_size": 100,
+      "size_ok": true,
+      "line_load_hist": {
+        "2": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,0,0,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "1": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part2": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part3": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part4": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 1,
+        "bound_floor_m_over_2": 1,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        400,
+        0,
+        0,
+        0
+      ],
+      "c_sum_i_e_i": 400,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 0,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 0,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 400,
+      "c_cross_edges_from_patterns": 0,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 0,
+      "c_identity_holds": true
+    },
+    {
+      "name": "part2",
+      "declared_m": 2,
+      "size": 100,
+      "expected_size": 100,
+      "size_ok": true,
+      "line_load_hist": {
+        "2": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,0,0,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "1": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part2": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part3": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part4": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 1,
+        "bound_floor_m_over_2": 1,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        0,
+        400,
+        0,
+        0
+      ],
+      "c_sum_i_e_i": 400,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 0,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 0,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 400,
+      "c_cross_edges_from_patterns": 0,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 0,
+      "c_identity_holds": true
+    },
+    {
+      "name": "part3",
+      "declared_m": 2,
+      "size": 100,
+      "expected_size": 100,
+      "size_ok": true,
+      "line_load_hist": {
+        "2": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,0,0,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "1": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part2": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part3": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part4": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 1,
+        "bound_floor_m_over_2": 1,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        0,
+        0,
+        400,
+        0
+      ],
+      "c_sum_i_e_i": 400,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 0,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 0,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 400,
+      "c_cross_edges_from_patterns": 0,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 0,
+      "c_identity_holds": true
+    },
+    {
+      "name": "part4",
+      "declared_m": 2,
+      "size": 100,
+      "expected_size": 100,
+      "size_ok": true,
+      "line_load_hist": {
+        "2": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,0,0,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "1": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part2": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part3": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part4": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 1,
+        "bound_floor_m_over_2": 1,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        0,
+        0,
+        0,
+        400
+      ],
+      "c_sum_i_e_i": 400,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 0,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 0,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 400,
+      "c_cross_edges_from_patterns": 0,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 0,
+      "c_identity_holds": true
+    },
+    {
+      "name": "m4_stored",
+      "declared_m": 4,
+      "size": 200,
+      "expected_size": 200,
+      "size_ok": true,
+      "line_load_hist": {
+        "4": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "1,1,1,1": 84,
+        "2,1,1,0": 277,
+        "2,2,0,0": 39
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "0": 84,
+        "1": 277,
+        "2": 39
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 82,
+          "a1_k=1": 236,
+          "a2_k=0": 82
+        },
+        "part2": {
+          "a0_k=2": 88,
+          "a1_k=1": 208,
+          "a2_k=0": 104
+        },
+        "part3": {
+          "a0_k=2": 97,
+          "a1_k=1": 222,
+          "a2_k=0": 81
+        },
+        "part4": {
+          "a0_k=2": 88,
+          "a1_k=1": 224,
+          "a2_k=0": 88
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 2,
+        "bound_floor_m_over_2": 2,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        82,
+        88,
+        97,
+        88
+      ],
+      "c_sum_i_e_i": 355,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 316,
+      "c_gap": 39,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 39,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 355,
+      "c_cross_edges_from_patterns": 2045,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 2400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 2045,
+      "c_identity_holds": false
+    },
+    {
+      "name": "part1_union_part2",
+      "declared_m": 4,
+      "size": 200,
+      "expected_size": 200,
+      "size_ok": true,
+      "line_load_hist": {
+        "4": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,2,0,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "2": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part2": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part3": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part4": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 2,
+        "bound_floor_m_over_2": 2,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        400,
+        400,
+        0,
+        0
+      ],
+      "c_sum_i_e_i": 800,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 400,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 400,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 800,
+      "c_cross_edges_from_patterns": 1600,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 2400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 1600,
+      "c_identity_holds": false
+    },
+    {
+      "name": "part1_union_part3",
+      "declared_m": 4,
+      "size": 200,
+      "expected_size": 200,
+      "size_ok": true,
+      "line_load_hist": {
+        "4": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,2,0,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "2": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part2": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part3": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part4": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 2,
+        "bound_floor_m_over_2": 2,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        400,
+        0,
+        400,
+        0
+      ],
+      "c_sum_i_e_i": 800,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 400,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 400,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 800,
+      "c_cross_edges_from_patterns": 1600,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 2400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 1600,
+      "c_identity_holds": false
+    },
+    {
+      "name": "part3_union_part4",
+      "declared_m": 4,
+      "size": 200,
+      "expected_size": 200,
+      "size_ok": true,
+      "line_load_hist": {
+        "4": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,2,0,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "2": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part2": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part3": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part4": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 2,
+        "bound_floor_m_over_2": 2,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "c_sum_i_e_i": 800,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 400,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 400,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 800,
+      "c_cross_edges_from_patterns": 1600,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 2400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 1600,
+      "c_identity_holds": false
+    },
+    {
+      "name": "complement_of_m4_stored",
+      "declared_m": 4,
+      "size": 200,
+      "expected_size": 200,
+      "size_ok": true,
+      "line_load_hist": {
+        "4": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "1,1,1,1": 84,
+        "2,1,1,0": 277,
+        "2,2,0,0": 39
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "0": 84,
+        "1": 277,
+        "2": 39
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 82,
+          "a1_k=1": 236,
+          "a2_k=0": 82
+        },
+        "part2": {
+          "a0_k=2": 104,
+          "a1_k=1": 208,
+          "a2_k=0": 88
+        },
+        "part3": {
+          "a0_k=2": 81,
+          "a1_k=1": 222,
+          "a2_k=0": 97
+        },
+        "part4": {
+          "a0_k=2": 88,
+          "a1_k=1": 224,
+          "a2_k=0": 88
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 2,
+        "bound_floor_m_over_2": 2,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        82,
+        104,
+        81,
+        88
+      ],
+      "c_sum_i_e_i": 355,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 316,
+      "c_gap": 39,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 39,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 355,
+      "c_cross_edges_from_patterns": 2045,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 2400,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 2045,
+      "c_identity_holds": false
+    },
+    {
+      "name": "part1_union_part2_union_part3",
+      "declared_m": 6,
+      "size": 300,
+      "expected_size": 300,
+      "size_ok": true,
+      "line_load_hist": {
+        "6": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,2,2,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "3": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part2": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part3": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part4": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 3,
+        "bound_floor_m_over_2": 3,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        400,
+        400,
+        400,
+        0
+      ],
+      "c_sum_i_e_i": 1200,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 800,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 0,
+      "c_gap_equals_t2_lines": false,
+      "c_within_edges_from_patterns": 1200,
+      "c_cross_edges_from_patterns": 4800,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 6000,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 4800,
+      "c_identity_holds": false
+    },
+    {
+      "name": "complement_of_part1",
+      "declared_m": 6,
+      "size": 300,
+      "expected_size": 300,
+      "size_ok": true,
+      "line_load_hist": {
+        "6": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,2,2,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "3": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part2": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part3": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part4": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 3,
+        "bound_floor_m_over_2": 3,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        0,
+        400,
+        400,
+        400
+      ],
+      "c_sum_i_e_i": 1200,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 800,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 0,
+      "c_gap_equals_t2_lines": false,
+      "c_within_edges_from_patterns": 1200,
+      "c_cross_edges_from_patterns": 4800,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 6000,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 4800,
+      "c_identity_holds": false
+    },
+    {
+      "name": "all_points",
+      "declared_m": 8,
+      "size": 400,
+      "expected_size": 400,
+      "size_ok": true,
+      "line_load_hist": {
+        "8": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "2,2,2,2": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "4": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part2": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part3": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        },
+        "part4": {
+          "a0_k=2": 400,
+          "a1_k=1": 0,
+          "a2_k=0": 0
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 2,
+        "max_t_over_lines": 4,
+        "bound_floor_m_over_2": 4,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        400,
+        400,
+        400,
+        400
+      ],
+      "c_sum_i_e_i": 1600,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 400,
+      "c_gap": 1200,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 0,
+      "c_gap_equals_t2_lines": false,
+      "c_within_edges_from_patterns": 1600,
+      "c_cross_edges_from_patterns": 9600,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 11200,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 9600,
+      "c_identity_holds": false
+    },
+    {
+      "name": "empty_set",
+      "declared_m": 0,
+      "size": 0,
+      "expected_size": 0,
+      "size_ok": true,
+      "line_load_hist": {
+        "0": 400
+      },
+      "is_m_ovoid": true,
+      "pattern_hist_multiset_top_i_to_i_low": {
+        "0,0,0,0": 400
+      },
+      "t_hist_count_of_parts_with_k_i_2": {
+        "0": 400
+      },
+      "a_i_j": {
+        "part1": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part2": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part3": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        },
+        "part4": {
+          "a0_k=2": 0,
+          "a1_k=1": 0,
+          "a2_k=0": 400
+        }
+      },
+      "ab": {
+        "sum_i_k_i_equals_m_on_every_line": true,
+        "offending_row": null,
+        "0_le_k_i_le_2_on_every_line": true,
+        "max_single_k_i": 0,
+        "max_t_over_lines": 0,
+        "bound_floor_m_over_2": 0,
+        "b_holds": true
+      },
+      "c_edges_within_parts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "c_sum_i_e_i": 0,
+      "c_a0_vector_equals_e_i": true,
+      "c_hash_L_some_i_k_i_2": 0,
+      "c_gap": 0,
+      "c_hash_L_exactly_two_parts_with_k_i_2": 0,
+      "c_gap_equals_t2_lines": true,
+      "c_within_edges_from_patterns": 0,
+      "c_cross_edges_from_patterns": 0,
+      "c_pattern_edge_counts_agree": true,
+      "c_edges_of_W_S_total": 0,
+      "c_cross_edges_agree_with_graph": true,
+      "c_edges_of_W_S_cross_part": 0,
+      "c_identity_holds": true
+    }
+  ],
+  "item2_summary": {
+    "all_a": true,
+    "all_b": true,
+    "all_true_m_ovoids": true,
+    "PASS_a": true,
+    "PASS_b": true,
+    "calibration_ok": true
+  },
+  "item2_calibration": {
+    "q5": {
+      "inferred": true,
+      "form": "01+23",
+      "ordering": "first-asc-0123",
+      "n_points": 156,
+      "n_lines": 156,
+      "witnesses": {
+        "q5_m3": {
+          "declared_m": 3,
+          "size": 78,
+          "expected_size": 78,
+          "size_ok": true,
+          "line_load_hist": {
+            "3": 156
+          },
+          "is_m_ovoid": true,
+          "complement_load_hist": {
+            "3": 156
+          },
+          "complement_is_m_ovoid_with_m": 3,
+          "complement_ok": true
+        },
+        "q5_m2": {
+          "declared_m": 2,
+          "size": 52,
+          "expected_size": 52,
+          "size_ok": true,
+          "line_load_hist": {
+            "2": 156
+          },
+          "is_m_ovoid": true,
+          "complement_load_hist": {
+            "4": 156
+          },
+          "complement_is_m_ovoid_with_m": 4,
+          "complement_ok": true
+        },
+        "q5_m4": {
+          "declared_m": 4,
+          "size": 104,
+          "expected_size": 104,
+          "size_ok": true,
+          "line_load_hist": {
+            "4": 156
+          },
+          "is_m_ovoid": true,
+          "complement_load_hist": {
+            "2": 156
+          },
+          "complement_is_m_ovoid_with_m": 2,
+          "complement_ok": true
+        }
+      }
+    },
+    "q3": {
+      "inferred": true,
+      "form": "01+23",
+      "ordering": "first-asc-0123",
+      "n_points": 40,
+      "n_lines": 40,
+      "witnesses": {
+        "q3_m2": {
+          "declared_m": 2,
+          "size": 20,
+          "expected_size": 20,
+          "size_ok": true,
+          "line_load_hist": {
+            "2": 40
+          },
+          "is_m_ovoid": true,
+          "complement_load_hist": {
+            "2": 40
+          },
+          "complement_is_m_ovoid_with_m": 2,
+          "complement_ok": true
+        }
+      }
+    }
+  },
+  "item3_failure": {
+    "witness": "m4_stored (200 points, genuine 4-ovoid)",
+    "e_i_per_part": [
+      82,
+      88,
+      97,
+      88
+    ],
+    "sum_i_e_i": 355,
+    "a_i_k=2_vector": [
+      82,
+      88,
+      97,
+      88
+    ],
+    "e_i_equals_hash_L_k_i_2": true,
+    "hash_L_some_i_k_i_2": 316,
+    "gap_sum_i_e_i_minus_rhs": 39,
+    "hash_L_exactly_two_parts_with_k_i_2": 39,
+    "gap_equals_that": true,
+    "edges_of_W_S_total": 2400,
+    "edges_of_W_S_cross_part": 2045,
+    "pattern_hist": {
+      "1,1,1,1": 84,
+      "2,1,1,0": 277,
+      "2,2,0,0": 39
+    },
+    "claim_c_identity_holds": false,
+    "PASS_claim_is_false_as_asserted": true,
+    "by_witness": {
+      "part1": {
+        "m": 2,
+        "sum_i_e_i": 400,
+        "rhs": 400,
+        "gap": 0
+      },
+      "part2": {
+        "m": 2,
+        "sum_i_e_i": 400,
+        "rhs": 400,
+        "gap": 0
+      },
+      "part3": {
+        "m": 2,
+        "sum_i_e_i": 400,
+        "rhs": 400,
+        "gap": 0
+      },
+      "part4": {
+        "m": 2,
+        "sum_i_e_i": 400,
+        "rhs": 400,
+        "gap": 0
+      },
+      "m4_stored": {
+        "m": 4,
+        "sum_i_e_i": 355,
+        "rhs": 316,
+        "gap": 39
+      },
+      "part1_union_part2": {
+        "m": 4,
+        "sum_i_e_i": 800,
+        "rhs": 400,
+        "gap": 400
+      },
+      "part1_union_part3": {
+        "m": 4,
+        "sum_i_e_i": 800,
+        "rhs": 400,
+        "gap": 400
+      },
+      "part3_union_part4": {
+        "m": 4,
+        "sum_i_e_i": 800,
+        "rhs": 400,
+        "gap": 400
+      },
+      "complement_of_m4_stored": {
+        "m": 4,
+        "sum_i_e_i": 355,
+        "rhs": 316,
+        "gap": 39
+      },
+      "part1_union_part2_union_part3": {
+        "m": 6,
+        "sum_i_e_i": 1200,
+        "rhs": 400,
+        "gap": 800
+      },
+      "complement_of_part1": {
+        "m": 6,
+        "sum_i_e_i": 1200,
+        "rhs": 400,
+        "gap": 800
+      },
+      "all_points": {
+        "m": 8,
+        "sum_i_e_i": 1600,
+        "rhs": 400,
+        "gap": 1200
+      }
+    },
+    "ordered_pattern_hist": {
+      "0,0,2,2": 6,
+      "0,1,1,2": 20,
+      "0,1,2,1": 19,
+      "0,2,0,2": 6,
+      "0,2,1,1": 23,
+      "0,2,2,0": 8,
+      "1,0,1,2": 31,
+      "1,0,2,1": 28,
+      "1,1,0,2": 19,
+      "1,1,1,1": 84,
+      "1,1,2,0": 26,
+      "1,2,0,1": 26,
+      "1,2,1,0": 22,
+      "2,0,0,2": 6,
+      "2,0,1,1": 23,
+      "2,0,2,0": 10,
+      "2,1,0,1": 21,
+      "2,1,1,0": 19,
+      "2,2,0,0": 3
+    },
+    "which_part_pairs_carry_2_2": {
+      "1+2": 3,
+      "1+3": 10,
+      "1+4": 6,
+      "2+3": 8,
+      "2+4": 6,
+      "3+4": 6
+    },
+    "all_S_cap_P_i": [
+      50,
+      48,
+      52,
+      50
+    ],
+    "S_is_union_of_parts": false
+  },
+  "item4_table": {
+    "witness": "m4_stored",
+    "m": 4,
+    "table": {
+      "part1": {
+        "a0_#k=2": 82,
+        "a1_#k=1": 236,
+        "a2_#k=0": 82,
+        "row_sum": 400,
+        "weighted_1a1_plus_2a2": 400,
+        "size_of_S_cap_P_i": 50
+      },
+      "part2": {
+        "a0_#k=2": 88,
+        "a1_#k=1": 208,
+        "a2_#k=0": 104,
+        "row_sum": 400,
+        "weighted_1a1_plus_2a2": 384,
+        "size_of_S_cap_P_i": 48
+      },
+      "part3": {
+        "a0_#k=2": 97,
+        "a1_#k=1": 222,
+        "a2_#k=0": 81,
+        "row_sum": 400,
+        "weighted_1a1_plus_2a2": 416,
+        "size_of_S_cap_P_i": 52
+      },
+      "part4": {
+        "a0_#k=2": 88,
+        "a1_#k=1": 224,
+        "a2_#k=0": 88,
+        "row_sum": 400,
+        "weighted_1a1_plus_2a2": 400,
+        "size_of_S_cap_P_i": 50
+      }
+    },
+    "sum_a0_#k=2": 355,
+    "sum_a1_#k=1": 890,
+    "sum_a2_#k=0": 355,
+    "claimed_values": {
+      "sum_a0": 400,
+      "sum_a1": 400,
+      "sum_a2": 800
+    },
+    "claimed_identities_hold": false,
+    "forced_always": {
+      "row_sum_a0+a1+a2 = n_lines = 400 (each i)": true,
+      "a0 - a2 = 8|S cap P_i| - 400 (each i)": true,
+      "sum_i a0 - sum_i a2 = 400 (m - 4)": true,
+      "sum_i a1 = 1600 - sum_i a0 - sum_i a2": true,
+      "sum_i a0 + sum_i a1 + sum_i a2 = 1600": true
+    },
+    "m_forced_values": {
+      "general": "sum_i a0 - sum_i a2 = 400*(m-4)  and  sum_i a0 + sum_i a1 + sum_i a2 = 1600",
+      "m=3": "sum_i a0 = 400 - x, sum_i a1 = 400 + 2x, sum_i a2 = 800 - x, x = #lines whose pattern is a permutation of (1,1,1,0)",
+      "m=4": "sum_i a0 = sum_i a2 = A and sum_i a1 = 1600 - 2A, A free",
+      "m=2": "sum_i a0 - sum_i a2 = -800"
+    },
+    "alternative_readings": {
+      "reading_A_used_here a_i^(j)=#{L:k_i=2-j}": [
+        355,
+        890,
+        355
+      ],
+      "reading_B a_i^(j)=#{L:k_i=j}": [
+        355,
+        890,
+        355
+      ],
+      "reading_C_multiplicity_of_other_parts_at_2 (s=0,1,2)": [
+        277,
+        78,
+        0
+      ]
+    },
+    "no_reading_gives_400_400_800": true,
+    "m3_profile_x_parametrisation": "write x = #lines whose pattern is a permutation of (1,1,1,0); then sum_i a_i^(0) = 400-x, sum_i a_i^(1) = 400+2x, sum_i a_i^(2) = 800-x, so the claimed triple (400,400,800) is exactly x = 0, i.e. claim (d)",
+    "PASS_claim_as_literal_identities": false
+  },
+  "item5_part_graphs": {
+    "parts": {
+      "part1": {
+        "n_vertices": 100,
+        "degree_multiset": [
+          8
+        ],
+        "is_8_regular": true,
+        "n_edges": 400,
+        "expected_edges_100x8/2": 400,
+        "n_components": 1,
+        "component_sizes": [
+          100
+        ],
+        "connected": true
+      },
+      "part2": {
+        "n_vertices": 100,
+        "degree_multiset": [
+          8
+        ],
+        "is_8_regular": true,
+        "n_edges": 400,
+        "expected_edges_100x8/2": 400,
+        "n_components": 1,
+        "component_sizes": [
+          100
+        ],
+        "connected": true
+      },
+      "part3": {
+        "n_vertices": 100,
+        "degree_multiset": [
+          8
+        ],
+        "is_8_regular": true,
+        "n_edges": 400,
+        "expected_edges_100x8/2": 400,
+        "n_components": 1,
+        "component_sizes": [
+          100
+        ],
+        "connected": true
+      },
+      "part4": {
+        "n_vertices": 100,
+        "degree_multiset": [
+          8
+        ],
+        "is_8_regular": true,
+        "n_edges": 400,
+        "expected_edges_100x8/2": 400,
+        "n_components": 1,
+        "component_sizes": [
+          100
+        ],
+        "connected": true
+      }
+    },
+    "PASS": true,
+    "W_of_m4_stored": {
+      "n_vertices": 200,
+      "degree_multiset": [
+        24
+      ],
+      "n_edges": 2400,
+      "n_components": 1,
+      "component_sizes": [
+        200
+      ]
+    }
+  },
+  "invariance": {
+    "n_accepted_labelings_q7": 24,
+    "all_give_identical_numbers": true,
+    "n_distinct_labelled_line_sets_among_accepted": {
+      "q7": 1,
+      "q5": 1,
+      "q3": 2
+    },
+    "signature": {
+      "m4_patterns": {
+        "1,1,1,1": 84,
+        "2,1,1,0": 277,
+        "2,2,0,0": 39
+      },
+      "m4_sum_e": 355,
+      "part_components": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "part_edges": [
+        400,
+        400,
+        400,
+        400
+      ]
+    }
+  },
+  "cross_validation": {
+    "m4_pattern_hist_plain": {
+      "2,1,1,0": 277,
+      "1,1,1,1": 84,
+      "2,2,0,0": 39
+    },
+    "m4_e_i_plain": [
+      82,
+      88,
+      97,
+      88
+    ],
+    "m4_sum_e_i_plain": 355,
+    "m4_rhs_plain": 316,
+    "m4_edges_W_S_plain": 2400,
+    "a_table_plain_k0_k1_k2": [
+      [
+        82,
+        236,
+        82
+      ],
+      [
+        104,
+        208,
+        88
+      ],
+      [
+        81,
+        222,
+        97
+      ],
+      [
+        88,
+        224,
+        88
+      ]
+    ],
+    "parts_degrees_plain": [
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ]
+    ],
+    "parts_edges_plain": [
+      400,
+      400,
+      400,
+      400
+    ],
+    "agrees_with_bitmask_layer": true
+  },
+  "verdicts": {
+    "1_partition_is_4_disjoint_2_ovoids_covering_all_points": "PASS",
+    "2a_sum_i_k_i_=_m_and_0<=k_i<=2": "PASS",
+    "2b_hash_i_k_i=2_<=_floor(m/2)": "PASS",
+    "2_calibration_q5_q3": "PASS",
+    "3_claim_c_is_false_and_gap": "PASS (claim refuted; gap = 39)",
+    "4_identities_400_400_800": "FALSE for m=4 (actual 355/890/355); they are exactly the m=3 profile and are not forced by counting",
+    "4c_forced_general_identities": "PASS",
+    "5_W[P_i]_8_regular_400_edges_connected": "PASS",
+    "d_m3_pattern_is_always_(2,1,0,0)": "NOT IMPLIED by (a)+(b); not testable with stored data (existence of a q=7 3-ovoid is open, BLP Q9.1)"
+  },
+  "elapsed_seconds": 18.8,
+  "log": [
+    "== stage 0: geometry rebuilt from scratch ==",
+    " q=7: 400 points, 400 isotropic lines of 2850 lines of PG(3,q); line sizes [8], point degrees [56]",
+    " q=5: 156 points, 156 isotropic lines of 806 lines of PG(3,q); line sizes [6], point degrees [30]",
+    " q=3: 40 points, 40 isotropic lines of 130 lines of PG(3,q); line sizes [4], point degrees [12]",
+    " q=7: counted directly 400 isotropic + 2450 non-isotropic 2-spaces = 2850 (Gaussian binomial, expected)",
+    "== stage 1: infer the stored point enumeration ==",
+    " q=7: 24 of 864 (form,ordering) candidates accepted (all stored witnesses become true m-ovoids simultaneously)",
+    "      first accepted: 01+23 / first-asc-0123; this is the standard convention (canonical reps, first nonzero = 1, lex order)",
+    " q=5: 24 of 864;  q=3: 26 of 864 accepted",
+    " discrimination: 0 of 200 random relabellings accepted (the inference is not passing by accident)",
+    "== item 1: verify the 4-partition ==",
+    " 4 parts, sizes [100, 100, 100, 100], pairwise disjoint=True, union=400/400, each part a 2-ovoid=True  -> PASS",
+    "== item 2: (a) sum_i k_i = m, 0<=k_i<=2 ; (b) #{i:k_i=2} <= floor(m/2) ==",
+    "  part1                        m=2 |S|=100 m-ovoid=True  (a)=True  bounds=True  max t=1 <= 1 patterns=[('2,0,0,0', 400)]",
+    "  part2                        m=2 |S|=100 m-ovoid=True  (a)=True  bounds=True  max t=1 <= 1 patterns=[('2,0,0,0', 400)]",
+    "  part3                        m=2 |S|=100 m-ovoid=True  (a)=True  bounds=True  max t=1 <= 1 patterns=[('2,0,0,0', 400)]",
+    "  part4                        m=2 |S|=100 m-ovoid=True  (a)=True  bounds=True  max t=1 <= 1 patterns=[('2,0,0,0', 400)]",
+    "  m4_stored                    m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('1,1,1,1', 84), ('2,1,1,0', 277), ('2,2,0,0', 39)]",
+    "  part1_union_part2            m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('2,2,0,0', 400)]",
+    "  part1_union_part3            m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('2,2,0,0', 400)]",
+    "  part3_union_part4            m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('2,2,0,0', 400)]",
+    "  complement_of_m4_stored      m=4 |S|=200 m-ovoid=True  (a)=True  bounds=True  max t=2 <= 2 patterns=[('1,1,1,1', 84), ('2,1,1,0', 277), ('2,2,0,0', 39)]",
+    "  part1_union_part2_union_part3 m=6 |S|=300 m-ovoid=True  (a)=True  bounds=True  max t=3 <= 3 patterns=[('2,2,2,0', 400)]",
+    "  complement_of_part1          m=6 |S|=300 m-ovoid=True  (a)=True  bounds=True  max t=3 <= 3 patterns=[('2,2,2,0', 400)]",
+    "  all_points                   m=8 |S|=400 m-ovoid=True  (a)=True  bounds=True  max t=4 <= 4 patterns=[('2,2,2,2', 400)]",
+    "  empty_set                    m=0 |S|=  0 m-ovoid=True  (a)=True  bounds=True  max t=0 <= 0 patterns=[('0,0,0,0', 400)]",
+    "  q=5 q5_m3: |S|=78 (expect 78) loadhist={'3': 156} m-ovoid=True complement m=3 ok=True",
+    "  q=5 q5_m2: |S|=52 (expect 52) loadhist={'2': 156} m-ovoid=True complement m=4 ok=True",
+    "  q=5 q5_m4: |S|=104 (expect 104) loadhist={'4': 156} m-ovoid=True complement m=2 ok=True",
+    "  q=3 q3_m2: |S|=20 (expect 20) loadhist={'2': 40} m-ovoid=True complement m=2 ok=True",
+    "  calibration (q=5,3 witnesses + complements) all genuine m-ovoids: True",
+    "== item 3: (c) sum_i e_i  vs  #{L : some i has k_i = 2} ==",
+    " sum_i e_i = 355 (e_i = [82, 88, 97, 88]), #{L : some i k_i=2} = 316, gap = 39",
+    " lines with two parts at k=2: 39 (== gap: True);  true edges of W[S] = 2400 (within-part 355, cross-part 2045)",
+    "   part1                            m=2: sum_i e_i= 400  rhs= 400  gap=0",
+    "   part2                            m=2: sum_i e_i= 400  rhs= 400  gap=0",
+    "   part3                            m=2: sum_i e_i= 400  rhs= 400  gap=0",
+    "   part4                            m=2: sum_i e_i= 400  rhs= 400  gap=0",
+    "   m4_stored                        m=4: sum_i e_i= 355  rhs= 316  gap=39",
+    "   part1_union_part2                m=4: sum_i e_i= 800  rhs= 400  gap=400",
+    "   part1_union_part3                m=4: sum_i e_i= 800  rhs= 400  gap=400",
+    "   part3_union_part4                m=4: sum_i e_i= 800  rhs= 400  gap=400",
+    "   complement_of_m4_stored          m=4: sum_i e_i= 355  rhs= 316  gap=39",
+    "   part1_union_part2_union_part3    m=6: sum_i e_i=1200  rhs= 400  gap=800",
+    "   complement_of_part1              m=6: sum_i e_i=1200  rhs= 400  gap=800",
+    "   all_points                       m=8: sum_i e_i=1600  rhs= 400  gap=1200",
+    "== item 4: derived table a_i^(j) = #{L : k_i(L) = j}, j = 2,1,0 ==",
+    " ordered patterns of the m4 witness: {'0,0,2,2': 6, '0,1,1,2': 20, '0,1,2,1': 19, '0,2,0,2': 6, '0,2,1,1': 23, '0,2,2,0': 8, '1,0,1,2': 31, '1,0,2,1': 28, '1,1,0,2': 19, '1,1,1,1': 84, '1,1,2,0': 26, '1,2,0,1': 26, '1,2,1,0': 22, '2,0,0,2': 6, '2,0,1,1': 23, '2,0,2,0': 10, '2,1,0,1': 21, '2,1,1,0': 19, '2,2,0,0': 3}",
+    " part-pairs with a (2,2) split: {'1+2': 3, '1+3': 10, '1+4': 6, '2+3': 8, '2+4': 6, '3+4': 6}",
+    " |S cap P_i| = [50, 48, 52, 50] -> the 4-ovoid is not a union of parts",
+    " part : a0(#k=2) a1(#k=1) a2(#k=0)  row  [|S cap P_i|]",
+    "  P1  :       82      236       82   400  [50]",
+    "  P2  :       88      208      104   400  [48]",
+    "  P3  :       97      222       81   400  [52]",
+    "  P4  :       88      224       88   400  [50]",
+    " sums  :      355      890      355  1600",
+    " claimed (400,400,800) hold: False;  forced identities all hold: True",
+    " alternative readings of a_i^(j): {'reading_A_used_here a_i^(j)=#{L:k_i=2-j}': [355, 890, 355], 'reading_B a_i^(j)=#{L:k_i=j}': [355, 890, 355], 'reading_C_multiplicity_of_other_parts_at_2 (s=0,1,2)': [277, 78, 0]}",
+    "== item 5: induced graphs W[P_i] ==",
+    "  P1: |V|=100 degrees=[8] edges=400 components=1 sizes=[100] connected=True",
+    "  P2: |V|=100 degrees=[8] edges=400 components=1 sizes=[100] connected=True",
+    "  P3: |V|=100 degrees=[8] edges=400 components=1 sizes=[100] connected=True",
+    "  P4: |V|=100 degrees=[8] edges=400 components=1 sizes=[100] connected=True",
+    "  W[m4_stored]: |V|=200 degrees=[24] edges=2400 components=1",
+    "== invariance over every accepted labelling ==",
+    " all 24 accepted q=7 labelings give identical numbers: True",
+    " distinct labelled line sets among accepted candidates: {'q7': 1, 'q5': 1, 'q3': 2} (so the stored enumeration, as a labelled geometry, is unique)",
+    "== cross-validation with a plain-set re-implementation ==",
+    "  plain-set recomputation identical: True ({'2,1,1,0': 277, '1,1,1,1': 84, '2,2,0,0': 39}, sum e_i=355, rhs=316, e(W[S])=2400)"
+  ]
+}

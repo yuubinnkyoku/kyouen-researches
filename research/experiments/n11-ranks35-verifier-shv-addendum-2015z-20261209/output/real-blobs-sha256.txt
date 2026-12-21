@@ -1,0 +1,32 @@
+# real-blobs-sha256.txt -- published output blobs of the ranks 3-5 kit that the
+# second host CANNOT re-execute (their inputs are the REAL staged lane dirs on
+# the authoring host's mount, not published in the repo), verified instead by
+# lossless re-hash: each blob was fetched from main (6fd2caca) through the
+# GitHub connector and hashed in-sandbox with a pure-TS SHA-256 implementation
+# (verify/sha256_purets.ts; FIPS 180 test-vector self-check PASS before use).
+# No transcription of file content through the assistant occurred for these
+# hashes; this table is a manual transcription of the sandbox tool output
+# (disclosed; the verifying session-log carries the same values).
+# generated: 2026-12-09T19:55Z second-host SHV session
+#
+PIN-MATCH 098b8dc89fbb4dad93d031306ccfcd9b18cfb9f492a5635b24d44f3e6ca33425 output/real-9001-run1.txt (5665 bytes)
+PIN-MATCH 098b8dc89fbb4dad93d031306ccfcd9b18cfb9f492a5635b24d44f3e6ca33425 output/real-9001-run2.txt (5665 bytes)
+PIN-MATCH 080bee69f761032435a2a5e742283bbf52bab6184653df52dc18ec0ca81d17b8 output/real-11426-run1.txt (5729 bytes)
+PIN-MATCH 080bee69f761032435a2a5e742283bbf52bab6184653df52dc18ec0ca81d17b8 output/real-11426-run2.txt (5729 bytes)
+PIN-MATCH c3486438ae1970b09c82e85c1e126a4cffca1fae87fb02791662b09186cefd09 output/real-11779-run1.txt (5670 bytes)
+PIN-MATCH c3486438ae1970b09c82e85c1e126a4cffca1fae87fb02791662b09186cefd09 output/real-11779-run2.txt (5670 bytes)
+PIN-MATCH 8e8cdf6210605c9f9e23af7f31df9c7c05e231825624af9188701547fa14cd60 output/fixture-pins.txt (1445 bytes; timestamped, not re-executable)
+#
+# verdict: 7/7 published non-re-executable blobs match the published
+# MANIFEST-sha256 pins. Unlike the 1850z closeout kit (whose SHV found F1/F2/F3
+# provenance defects), the ranks 3-5 kit's manifest is fully consistent with its
+# published blobs: all 19 entries verified (6 staged kit files + 6 re-executed
+# fixture outputs + 7 blobs above). run1==run2 pair-identity holds for all
+# three real baselines and all three fixture pairs.
+#
+# Cross-read of the real baselines (content, not re-execution): each class
+# shows P1-P4 PASS, P5/P6/P7/P11 STATE (pre-launch, no calibration), P8-P10
+# PASS, all 59 rows PENDING, S1 12/12 PASS per class (4 rows x 3 checks),
+# S4 4/4 PASS, S7 key/class 8/8 PASS per class with the obligation STATEs,
+# S6 mid-lane STATE, and SUMMARY ...OK=31 BAD=0 -- consistent with the
+# published claims and with the queue-order obligations (9001 first).

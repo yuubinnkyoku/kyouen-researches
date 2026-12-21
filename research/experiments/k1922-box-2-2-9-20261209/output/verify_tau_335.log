@@ -1,0 +1,24 @@
+# verify_tau_335.log — guard_3_3_5.json のτ証人独立検証（TS第3経路・2026-12-09 05:5xZ）
+# 検証器: scripts/verify_tau_335_ts.js（数学はverify_tau_general.pyと同一・
+# 幾何述語はD²倍整数化・(3,3,5)座標範囲で全中間値≤~2e8<2^53のためdouble整数厳密）
+#
+# 実行環境の開示: bash不通のためTSサンドボックスで同一ロジックを実行
+# （決定論的・乱数なし）。通常環境では node scripts/verify_tau_335_ts.js
+# output/guard_3_3_5.json で再現可能。
+
+box=(3,3,5) n=45 forbidden_quads=1981 (guard said 1981)
+（禁止組の独立再導出1981 = guard.quads = census_3_3_5.json.quads・三方一致）
+
+[tau=3] V1 safe=true V2 maximal=true V3 b=6/6 V3b jsonTriples=true idx=x*15+y*5+z V4 tau=3/3 V5 |G|=0 dich=true => VERIFIED
+[tau=4] V1 safe=true V2 maximal=true V3 b=8/8 V3b jsonTriples=true idx=x*15+y*5+z V4 tau=4/4 V5 |G|=0 dich=true => VERIFIED
+[tau=5] V1 safe=true V2 maximal=true V3 b=9/9 V3b jsonTriples=true idx=x*15+y*5+z V4 tau=5/5 V5 |G|=0 dich=true => VERIFIED
+
+ALL TAU WITNESSES VERIFIED
+
+補足:
+- V3bはguard JSONのtriples配列（フラット3n個）を全体点インデックス規約
+  idx=x*(B*C)+y*C+z（(3,3,5)ではidx=x*15+y*5+z）で復号し、再導出三つ組
+  集合との完全一致を検査（verify_tau_general.pyのV3b強化版）。
+- τ証人: τ=3は|S|=13・b=6、τ=4は|S|=13・b=8、τ=5は|S|=14・b=9。
+- クロス一致: maximal_total=16,199,896 は census_3_3_5.json と一致。
+  dichotomy_pass=true（guard自身の全点二分法検査）とも整合。

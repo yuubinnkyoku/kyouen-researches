@@ -1,0 +1,200 @@
+{
+ "AG(2,3)|s=1": {
+  "M_by_size_grundy": {
+   "0": {
+    "1": 1
+   },
+   "1": {
+    "0": 9
+   }
+  },
+  "grundy_values": [
+   0,
+   1
+  ],
+  "line_size": [
+   3
+  ],
+  "max_grundy": 1,
+  "maximal_by_size": {
+   "1": 9
+  },
+  "n_lines": 12,
+  "n_points": 9,
+  "n_safe": 10,
+  "s": 1
+ },
+ "AG(2,3)|s=2": {
+  "M_by_size_grundy": {
+   "0": {
+    "0": 1
+   },
+   "1": {
+    "1": 9
+   },
+   "2": {
+    "0": 36
+   },
+   "3": {
+    "1": 72
+   },
+   "4": {
+    "0": 54
+   }
+  },
+  "grundy_values": [
+   0,
+   1
+  ],
+  "line_size": [
+   3
+  ],
+  "max_grundy": 1,
+  "maximal_by_size": {
+   "4": 54
+  },
+  "n_lines": 12,
+  "n_points": 9,
+  "n_safe": 172,
+  "s": 2
+ },
+ "PG(2,2)|s=1": {
+  "M_by_size_grundy": {
+   "0": {
+    "1": 1
+   },
+   "1": {
+    "0": 7
+   }
+  },
+  "grundy_values": [
+   0,
+   1
+  ],
+  "line_size": [
+   3
+  ],
+  "max_grundy": 1,
+  "maximal_by_size": {
+   "1": 7
+  },
+  "n_lines": 7,
+  "n_points": 7,
+  "n_safe": 8,
+  "s": 1
+ },
+ "PG(2,2)|s=2": {
+  "M_by_size_grundy": {
+   "0": {
+    "0": 1
+   },
+   "1": {
+    "1": 7
+   },
+   "2": {
+    "0": 21
+   },
+   "3": {
+    "1": 28
+   },
+   "4": {
+    "0": 7
+   }
+  },
+  "grundy_values": [
+   0,
+   1
+  ],
+  "line_size": [
+   3
+  ],
+  "max_grundy": 1,
+  "maximal_by_size": {
+   "4": 7
+  },
+  "n_lines": 7,
+  "n_points": 7,
+  "n_safe": 64,
+  "s": 2
+ },
+ "grid3x3|s=1": {
+  "M_by_size_grundy": {
+   "0": {
+    "1": 1
+   },
+   "1": {
+    "0": 9
+   },
+   "2": {
+    "1": 18
+   },
+   "3": {
+    "0": 6
+   }
+  },
+  "grundy_values": [
+   0,
+   1
+  ],
+  "line_size": [
+   3
+  ],
+  "max_grundy": 1,
+  "maximal_by_size": {
+   "3": 6
+  },
+  "n_lines": 6,
+  "n_points": 9,
+  "n_safe": 34,
+  "s": 1
+ },
+ "grid3x3|s=2": {
+  "M_by_size_grundy": {
+   "0": {
+    "0": 1
+   },
+   "1": {
+    "1": 9
+   },
+   "2": {
+    "0": 18,
+    "2": 18
+   },
+   "3": {
+    "0": 6,
+    "1": 36,
+    "3": 36
+   },
+   "4": {
+    "0": 45,
+    "1": 9,
+    "2": 36
+   },
+   "5": {
+    "0": 9,
+    "1": 36
+   },
+   "6": {
+    "0": 6
+   }
+  },
+  "grundy_values": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "line_size": [
+   3
+  ],
+  "max_grundy": 3,
+  "maximal_by_size": {
+   "5": 9,
+   "6": 6
+  },
+  "n_lines": 6,
+  "n_points": 9,
+  "n_safe": 265,
+  "s": 2
+ }
+}

@@ -1,0 +1,14 @@
+# MANIFEST-sha256: parabola-ddim-moment-curve-s0-l3-b4t30-universal-1303z-20261214
+# All kit files (content sha256) + pinned dependency blobs (published main).
+
+scripts/l3_b4t30.py 911da19b4317978b3d2e22e0a3e58b79d8c02d67dc337ab9791c4f2be9eadab7
+output/b4t30_output.json b2cd71cb33be802956173bb2af6a31bd50657cacf9ffc38f0adc4b26b27ae928
+output/l3_b4t30_stdout.txt 35ad702f643c2974df3ba2362aec277c8a2e622d3ee790812f0c5c8d2031c369
+README.md c79cf9a8bd16ae2e500a096e60bf8d508a54ceec3ea5fd1cf8f3900172652852
+
+# Dependencies (sibling kits, published blobs on main):
+# 0930z kit scripts (proof machine + published sym_apply/bfs):
+../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/q20_extract.py de8329e27bb7becc823d7fd6c0371df656feb7468cf808069fee5fb20104e191
+../parabola-ddim-moment-curve-s0-l3-dx-ds-universal-0930z-20261214/scripts/pair_push_family.py f2cee9c7ade81b1953c75563a947c9b96eceee1cb9ae47d6c2588e1a0a73ea65
+# 1145z kit R3 input (K2331 machine log, published):
+../parabola-ddim-moment-curve-s0-b4-residual-1145z-20261214/output/b4-log.json c32c178b9cb983110f2c1660a1c3637158d13d8b00aa6074069b35fd7aacb01d

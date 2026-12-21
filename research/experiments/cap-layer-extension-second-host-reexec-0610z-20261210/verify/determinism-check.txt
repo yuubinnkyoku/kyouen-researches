@@ -1,0 +1,47 @@
+determinism-check: cap-layer-extension second-host re-exec (0610z, 2026-12-10)
+==============================================================================
+
+Protocol: identical staged input tree, two independent full runs (run1, run2)
+in separate output directories, byte comparison of every emitted artifact and
+of the log data lines.
+
+1. extension.json (primary artifact)
+   run1 output/extension.json  sha256 674f237efd0d81e14ad7fd8213ba276b6eff073c97fbca598c0f19347fd51d86  24,533 bytes
+   run2 output/extension.json  sha256 674f237efd0d81e14ad7fd8213ba276b6eff073c97fbca598c0f19347fd51d86  24,533 bytes
+   repo main (published)       sha256 674f237efd0d81e14ad7fd8213ba276b6eff073c97fbca598c0f19347fd51d86  blob 48e0a1b9
+   => run1 == run2 == published, byte-identical (3-way match). Both copies are
+   shipped in this kit (24.5 KB each).
+
+2. run.log
+   Raw diff: exactly one line differs, the W(3,4) header line's wall-clock
+   token: run1 "(24.2s)" vs run2 "(24.1s)". All data tokens (v, alpha, maxcaps,
+   saturation, trap, and every j-row: caps, spectrum, uncovered, maximal) are
+   raw-identical between runs. After normalizing timing tokens
+   ("([0-9.]*s)" -> "(Ts)"), run.log run1 == run2 byte-identical.
+   The final "wrote extension.json sha256=674f237efd0d81e" line is identical
+   in both runs (artifact hash embedded in the log).
+
+3. unittest
+   run1: 18/18 OK  (12.847s)
+   run2: 18/18 OK  (12.824s)
+   Logs identical except the final wall-clock line; same test set as the target
+   kit's recorded suite (test_extension.py).
+
+4. Wall-clock per run: ~26 s (single-threaded python3; W(3,4) dominates).
+
+Reproduced data (spot values, identical in both runs):
+doily v=15 alpha=5 maxcaps=6 saturation {'3':20,'5':6} trap=3;
+GQ(2,4) v=27 alpha=6 maxcaps=72 saturation {'5':216,'6':72} trap=5;
+W(3,3) v=40 alpha=7 maxcaps=2880 saturation {'4':90,'7':2880} trap=4;
+H(3,4) v=45 alpha=9 maxcaps=200 saturation {'5':216,'7':4320,'9':200} trap=4;
+W(3,4) v=85 alpha=17 maxcaps=120 saturation {'5':272,'17':120} trap=3;
+layer rows e.g. W(3,4) j=4 caps=388,960 spectrum {'0':123760,'1':244800,
+'2':20400} uncovered=123760 maximal=0.
+
+Conclusion: the published cap-layer-extension result is exactly reproducible
+on an independent host. The only nondeterministic tokens are wall-clock
+timings; every data token and the artifact bytes are identical across runs and
+match the repo's published blob.
+
+Environment: Python 3.12.14 (stdlib-only path; no numpy exercised), sandbox
+host, GitHub API only, no repo checkout. check.py / build.py not run.

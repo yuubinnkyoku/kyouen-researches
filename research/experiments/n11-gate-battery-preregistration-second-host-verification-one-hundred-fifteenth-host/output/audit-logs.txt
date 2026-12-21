@@ -1,0 +1,76 @@
+=== n11 115th host audit log, kit 1 (audit-only) ===
+Date: 2026-12-04. Host: 115th long-term-lane execution, first kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: input integrity ---
+All 24 input git blob sha1s the 114th kit-1 verified are exact at
+current HEAD (23 unique blobs; the r580/r628 battery inputs are
+byte-identical as published), plus the 114th kit-1 script, output
+and audit-log blobs. The 114th script/output md5 self-claims
+(script c4eb3696..., output fcc1fbff...) and the 39-line output
+claim all match this host's recomputation.
+
+--- Section B: unchanged re-execution ---
+The 114th kit-1 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 fcc1fbff5c1eb62f492f8ec4c3f21ee8). Each run internally
+re-fires the 113th and 112th chains once more, all byte-identical.
+The 114th kit 1 is now a two-host-verified publication.
+
+--- Section C: twelfth structural variant ---
+Exact rational (Fraction) arithmetic end-to-end: hand-rolled
+quoted-field CSV splitting (no csv module), Cramer-rule OLS on
+exact-rational normal equations, exact Theil-Sen and Siegel
+repeated medians, exact LOO envelope (variants 1-11 were all
+floating-point routes). The only float ingress is ln(); the float
+intrinsic's value is taken as an exact rational input. Comparison
+discipline: the SAME tolerance convention the chain published
+(5e-5 on 4-decimal OLS values, 5e-6 on 5-decimal slopes, 5e-3M on
+RNG order statistics); no tolerance was adjusted after seeing a
+comparison. Re-derived and matched against the 114th's published
+text: the model line under print-convention string equality
+(OLS 1.1229 -0.01657, exact TS 1.1195 -0.01634, LOO env 0.0191,
+exact Siegel RM 1.1286 -0.01696), the three xorshift64 CI lines,
+the three half-split lines and the RM-jackknife line. Domain
+anchors under the exact fit: 50/11/40 row sets, 4-artifact
+keys/legals/basis 0 mismatch, notes 51/51, ledger pred_gate
+101/101.
+
+--- Section D: new robustness layers ---
+(a) xoshiro256++ as a SEVENTH generator (canonical ++ scrambler
+    rotl(s0+s3, 23)+s0, SplitMix64-seeded), 2000 trials per
+    pre-registration: fit-CI [249.52M, 250.80M],
+    [115.41M, 116.53M], [241.38M, 242.92M] - deviations vs the
+    published MT bands 0.031M / 0.014M / 0.032M, all inside the
+    pre-registered bands.
+(b) seed-111 MT fit-CI (a second Mersenne stream): deviations vs
+    the published seed-110 bands 0.013M / 0.008M / 0.014M.
+(c) rounding-boundary distance audit: min distance 6.91e-07 over
+    the 7 print-convention anchors (threshold 1e-7).
+
+--- Section E: negative controls ---
+A/B/C re-fired under the exact variant; NEW published-text
+controls D (RM-jackknife 0.15M -> 0.16M in the 114th's published
+text) and E (a tampered xorshift64 CI endpoint) are both detected
+by this kit's own reverifiers, proving they read the published
+bytes. No-op replace guards throughout.
+
+--- Section F: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism).
+Script: gate-battery-preregistration-second-host-verification-one-hundred-fifteenth-host.py
+  md5 d2c3d9e7dda4ae35a9862be5a0c4e8c4
+Output: second-host-verification.txt (39 lines)
+  md5 0b79f13235643f1d08d3054304f558a2
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit verifies published
+arithmetic and adds robustness layers only; the pre-registrations
+verified here are falsifiable planning predictions, not evidence about
+any verdict, and no measurement has been made on this host.

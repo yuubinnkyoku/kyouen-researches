@@ -1,0 +1,16 @@
+w60 E3 q=3 NX=27 |G0|=648 minGens=4
+family L3: classes=1 closed-form=1 OK
+family M: classes=3 closed-form=3 OK
+family C: classes=2 closed-form=2 OK
+family P: classes=2 closed-form=2 OK
+family V: classes=3 closed-form=3 OK
+n3(x^2-x+1 roots in F_q*)=1
+labeling-independence spot checks done, failures=0
+family L3: orbits=1 (closed 1 OK) triples=9 (closed 9 OK) sizes={"9(s=3)":1}
+family M: orbits=3 (closed 3 OK) triples=648 (closed 648 OK) sizes={"216":3}
+family C: orbits=2 (closed 2 OK) triples=108 (closed 108 OK) sizes={"36(s=6)":1,"72(s=3)":1}
+family P: orbits=2 (closed 2 OK) triples=216 (closed 216 OK) sizes={"108(s=2)":2}
+family V: orbits=3 (closed 3 OK) triples=1944 (closed 1944 OK) sizes={"648":3}
+BFS total=2925 expected=2925 ok=true
+total E3 orbits=11 (sum of closed forms=11)
+RESULT w60 q=3: ALL PASS ms=78

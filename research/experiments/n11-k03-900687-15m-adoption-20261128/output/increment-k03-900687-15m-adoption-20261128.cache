@@ -1,0 +1,38 @@
+# n11 k03 900687 15M canonical adoption increment
+#   (n11-k03-900687-15m-adoption-20261128, 2026-11-28) -
+#   fresh 1-row increment: 1 WIN (k03 1152921504624672768:68720525312,
+#   s5 index 900687, serving class 34269).  The canonical head of
+#   record advances from merged-exact-s5-chain-plus-k01-355050-l50m
+#   (sha256 3b83d82a..., 6,910 rows WIN 228 / LOSS 6,682) by consuming
+#   exactly the 1 published k03 900687 15M WIN row.  Sources of
+#   record (all re-verified live by this maker against published
+#   bytes): the twenty-third remainder reescalation kit (replica
+#   15M cold pair WIN(1) nodes 2,593,751), the C++ scrutiny gate kit
+#   (GATE-PASS with live runner re-run at the 15M budget, anchors
+#   3/3) and the third-impl corroboration kit (third_impl.js pin
+#   08ea958f, WIN(1) expansions 1,665,279, nodes 2,962,456 x2
+#   identical; NOTE the published k03 ti line lists nodes before
+#   expansions, the maker parses positions 6/7 accordingly).
+# Every adopted key is fresh to BASE 3b83d82a... (absent from the
+#   canonical head), quarantine-free and canonical-safe per
+#   s5_evidence_policy; adopted node total 2,593,751
+#   (bookkeeping, never verdicts).
+# NO root verdict is consumed. This adoption resolves one
+#   cost-unknown of the serving class 34269 (unknown_now 6 -> 5,
+#   ladder stay expected, NO class exit), so the follow-up
+#   flip-census reaudit measures the k03 owner-class flips
+#   (owner union precheck [30341, 34269], recomputed on the
+#   adoption host from the frozen graph 54f9c364 AND inherited
+#   from the published twenty-third remainder reescalation
+#   batch-summary with exact agreement; measured at BASE
+#   3b83d82a on this host (graph + update8 b658290a + head
+#   cache; census recount 34,344/176/39/390 identical to the
+#   published k01 reaudit SCEN census): 30341 unknown and 34269
+#   already excluded_now, so the naive flip prediction is exactly
+#   1 flip (30341 unknown -> excluded_now)); the measured census
+#   replaces the naive prediction; nodes are bookkeeping, never
+#   verdicts;
+#   the standard 11x11 empty board, every central-reply root, the
+#   two-stone root {60,27} and its remaining third moves
+#   {100,108} stay UNKNOWN.
+s5verdict,1152921504624672768,68720525312,5,1,2593751

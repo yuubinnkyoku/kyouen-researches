@@ -1,0 +1,1377 @@
+{
+ "theorem1": {
+  "n_tests": 72,
+  "n_named": 12,
+  "n_random": 60,
+  "failures": [],
+  "regular_failures": [],
+  "rows": [
+   {
+    "name": "K3",
+    "n": 3,
+    "degrees": [
+     2
+    ],
+    "T": 1,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 30,
+    "tr3": 6,
+    "rhs": 30,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 30
+   },
+   {
+    "name": "K4",
+    "n": 4,
+    "degrees": [
+     3
+    ],
+    "T": 4,
+    "tri_deg_sum": 12,
+    "C5": 0,
+    "tr5": 240,
+    "tr3": 24,
+    "rhs": 240,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 240
+   },
+   {
+    "name": "C5",
+    "n": 5,
+    "degrees": [
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 1,
+    "tr5": 10,
+    "tr3": 0,
+    "rhs": 10,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 10
+   },
+   {
+    "name": "C6",
+    "n": 6,
+    "degrees": [
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 0
+   },
+   {
+    "name": "C7",
+    "n": 7,
+    "degrees": [
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 0
+   },
+   {
+    "name": "K33",
+    "n": 6,
+    "degrees": [
+     3
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 0
+   },
+   {
+    "name": "Petersen",
+    "n": 10,
+    "degrees": [
+     3
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 12,
+    "tr5": 120,
+    "tr3": 0,
+    "rhs": 120,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 120
+   },
+   {
+    "name": "P3",
+    "n": 3,
+    "degrees": [
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "P5",
+    "n": 5,
+    "degrees": [
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "P8",
+    "n": 8,
+    "degrees": [
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "empty5",
+    "n": 5,
+    "degrees": [
+     0
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 0
+   },
+   {
+    "name": "K6",
+    "n": 6,
+    "degrees": [
+     5
+    ],
+    "T": 20,
+    "tri_deg_sum": 180,
+    "C5": 72,
+    "tr5": 3120,
+    "tr3": 120,
+    "rhs": 3120,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 3120
+   },
+   {
+    "name": "rand0_n8_p0.1",
+    "n": 8,
+    "degrees": [
+     0,
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand1_n10_p0.3",
+    "n": 10,
+    "degrees": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "T": 4,
+    "tri_deg_sum": 21,
+    "C5": 2,
+    "tr5": 350,
+    "tr3": 24,
+    "rhs": 350,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand2_n8_p0.9",
+    "n": 8,
+    "degrees": [
+     6,
+     7
+    ],
+    "T": 44,
+    "tri_deg_sum": 604,
+    "C5": 448,
+    "tr5": 11840,
+    "tr3": 264,
+    "rhs": 11840,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand3_n8_p0.3",
+    "n": 8,
+    "degrees": [
+     1,
+     2,
+     5
+    ],
+    "T": 1,
+    "tri_deg_sum": 3,
+    "C5": 0,
+    "tr5": 60,
+    "tr3": 6,
+    "rhs": 60,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand4_n10_p0.1",
+    "n": 10,
+    "degrees": [
+     0,
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand5_n10_p0.5",
+    "n": 10,
+    "degrees": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "T": 16,
+    "tri_deg_sum": 167,
+    "C5": 133,
+    "tr5": 3480,
+    "tr3": 96,
+    "rhs": 3480,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand6_n10_p0.8",
+    "n": 10,
+    "degrees": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "T": 55,
+    "tri_deg_sum": 870,
+    "C5": 784,
+    "tr5": 18190,
+    "tr3": 330,
+    "rhs": 18190,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand7_n9_p0.5",
+    "n": 9,
+    "degrees": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "T": 5,
+    "tri_deg_sum": 33,
+    "C5": 22,
+    "tr5": 700,
+    "tr3": 30,
+    "rhs": 700,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand8_n10_p0.8",
+    "n": 10,
+    "degrees": [
+     7,
+     8,
+     9
+    ],
+    "T": 82,
+    "tri_deg_sum": 1502,
+    "C5": 1608,
+    "tr5": 33560,
+    "tr3": 492,
+    "rhs": 33560,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand9_n6_p0.9",
+    "n": 6,
+    "degrees": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "T": 8,
+    "tri_deg_sum": 49,
+    "C5": 10,
+    "tr5": 830,
+    "tr3": 48,
+    "rhs": 830,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand10_n6_p0.1",
+    "n": 6,
+    "degrees": [
+     0,
+     1
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand11_n7_p0.1",
+    "n": 7,
+    "degrees": [
+     0,
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand12_n8_p0.2",
+    "n": 8,
+    "degrees": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "T": 1,
+    "tri_deg_sum": 2,
+    "C5": 0,
+    "tr5": 50,
+    "tr3": 6,
+    "rhs": 50,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand13_n10_p0.7",
+    "n": 10,
+    "degrees": [
+     5,
+     7,
+     8
+    ],
+    "T": 52,
+    "tri_deg_sum": 818,
+    "C5": 698,
+    "tr5": 16720,
+    "tr3": 312,
+    "rhs": 16720,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand14_n5_p0.9",
+    "n": 5,
+    "degrees": [
+     3,
+     4
+    ],
+    "T": 4,
+    "tri_deg_sum": 16,
+    "C5": 4,
+    "tr5": 320,
+    "tr3": 24,
+    "rhs": 320,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand15_n7_p0.1",
+    "n": 7,
+    "degrees": [
+     0,
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand16_n6_p0.7",
+    "n": 6,
+    "degrees": [
+     3,
+     4
+    ],
+    "T": 4,
+    "tri_deg_sum": 18,
+    "C5": 8,
+    "tr5": 380,
+    "tr3": 24,
+    "rhs": 380,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand17_n10_p0.5",
+    "n": 10,
+    "degrees": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "T": 17,
+    "tri_deg_sum": 193,
+    "C5": 135,
+    "tr5": 3790,
+    "tr3": 102,
+    "rhs": 3790,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand18_n9_p0.2",
+    "n": 9,
+    "degrees": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand19_n5_p0.5",
+    "n": 5,
+    "degrees": [
+     0,
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand20_n5_p0.4",
+    "n": 5,
+    "degrees": [
+     0,
+     1,
+     2
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand21_n6_p0.8",
+    "n": 6,
+    "degrees": [
+     3,
+     4,
+     5
+    ],
+    "T": 13,
+    "tri_deg_sum": 99,
+    "C5": 30,
+    "tr5": 1680,
+    "tr3": 78,
+    "rhs": 1680,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand22_n8_p0.4",
+    "n": 8,
+    "degrees": [
+     1,
+     2,
+     3
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 1,
+    "tr5": 10,
+    "tr3": 0,
+    "rhs": 10,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand23_n7_p0.5",
+    "n": 7,
+    "degrees": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "T": 3,
+    "tri_deg_sum": 11,
+    "C5": 1,
+    "tr5": 210,
+    "tr3": 18,
+    "rhs": 210,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand24_n6_p0.8",
+    "n": 6,
+    "degrees": [
+     3,
+     4,
+     5
+    ],
+    "T": 10,
+    "tri_deg_sum": 68,
+    "C5": 18,
+    "tr5": 1160,
+    "tr3": 60,
+    "rhs": 1160,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand25_n5_p0.4",
+    "n": 5,
+    "degrees": [
+     0,
+     3
+    ],
+    "T": 4,
+    "tri_deg_sum": 12,
+    "C5": 0,
+    "tr5": 240,
+    "tr3": 24,
+    "rhs": 240,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand26_n5_p0.5",
+    "n": 5,
+    "degrees": [
+     1,
+     2,
+     3
+    ],
+    "T": 1,
+    "tri_deg_sum": 1,
+    "C5": 0,
+    "tr5": 40,
+    "tr3": 6,
+    "rhs": 40,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand27_n9_p0.2",
+    "n": 9,
+    "degrees": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "T": 2,
+    "tri_deg_sum": 10,
+    "C5": 2,
+    "tr5": 180,
+    "tr3": 12,
+    "rhs": 180,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand28_n5_p0.5",
+    "n": 5,
+    "degrees": [
+     0,
+     2
+    ],
+    "T": 1,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 30,
+    "tr3": 6,
+    "rhs": 30,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand29_n8_p0.5",
+    "n": 8,
+    "degrees": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "T": 5,
+    "tri_deg_sum": 29,
+    "C5": 11,
+    "tr5": 550,
+    "tr3": 30,
+    "rhs": 550,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand30_n10_p0.2",
+    "n": 10,
+    "degrees": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand31_n9_p0.2",
+    "n": 9,
+    "degrees": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 1,
+    "tr5": 10,
+    "tr3": 0,
+    "rhs": 10,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand32_n10_p0.8",
+    "n": 10,
+    "degrees": [
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "T": 50,
+    "tri_deg_sum": 777,
+    "C5": 619,
+    "tr5": 15460,
+    "tr3": 300,
+    "rhs": 15460,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand33_n7_p0.1",
+    "n": 7,
+    "degrees": [
+     0
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 0
+   },
+   {
+    "name": "rand34_n7_p0.2",
+    "n": 7,
+    "degrees": [
+     0,
+     1,
+     2
+    ],
+    "T": 1,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 30,
+    "tr3": 6,
+    "rhs": 30,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand35_n10_p0.4",
+    "n": 10,
+    "degrees": [
+     1,
+     3,
+     4,
+     5
+    ],
+    "T": 7,
+    "tri_deg_sum": 50,
+    "C5": 19,
+    "tr5": 900,
+    "tr3": 42,
+    "rhs": 900,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand36_n10_p0.5",
+    "n": 10,
+    "degrees": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "T": 3,
+    "tri_deg_sum": 18,
+    "C5": 6,
+    "tr5": 330,
+    "tr3": 18,
+    "rhs": 330,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand37_n7_p0.6",
+    "n": 7,
+    "degrees": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "T": 6,
+    "tri_deg_sum": 39,
+    "C5": 10,
+    "tr5": 670,
+    "tr3": 36,
+    "rhs": 670,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand38_n7_p0.1",
+    "n": 7,
+    "degrees": [
+     0
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 0
+   },
+   {
+    "name": "rand39_n8_p0.1",
+    "n": 8,
+    "degrees": [
+     0,
+     1
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand40_n8_p0.8",
+    "n": 8,
+    "degrees": [
+     3,
+     5,
+     6,
+     7
+    ],
+    "T": 21,
+    "tri_deg_sum": 225,
+    "C5": 111,
+    "tr5": 3990,
+    "tr3": 126,
+    "rhs": 3990,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand41_n7_p0.8",
+    "n": 7,
+    "degrees": [
+     4,
+     5,
+     6
+    ],
+    "T": 14,
+    "tri_deg_sum": 118,
+    "C5": 53,
+    "tr5": 2130,
+    "tr3": 84,
+    "rhs": 2130,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand42_n6_p0.1",
+    "n": 6,
+    "degrees": [
+     0,
+     1
+    ],
+    "T": 0,
+    "tri_deg_sum": 0,
+    "C5": 0,
+    "tr5": 0,
+    "tr3": 0,
+    "rhs": 0,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand43_n8_p0.6",
+    "n": 8,
+    "degrees": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "T": 21,
+    "tri_deg_sum": 223,
+    "C5": 106,
+    "tr5": 3920,
+    "tr3": 126,
+    "rhs": 3920,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand44_n8_p0.8",
+    "n": 8,
+    "degrees": [
+     5,
+     7
+    ],
+    "T": 31,
+    "tri_deg_sum": 375,
+    "C5": 226,
+    "tr5": 6940,
+    "tr3": 186,
+    "rhs": 6940,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand45_n8_p0.9",
+    "n": 8,
+    "degrees": [
+     5,
+     6,
+     7
+    ],
+    "T": 45,
+    "tri_deg_sum": 625,
+    "C5": 452,
+    "tr5": 12120,
+    "tr3": 270,
+    "rhs": 12120,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand46_n6_p0.6",
+    "n": 6,
+    "degrees": [
+     1,
+     2,
+     3
+    ],
+    "T": 1,
+    "tri_deg_sum": 2,
+    "C5": 1,
+    "tr5": 60,
+    "tr3": 6,
+    "rhs": 60,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand47_n9_p0.4",
+    "n": 9,
+    "degrees": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "T": 2,
+    "tri_deg_sum": 7,
+    "C5": 3,
+    "tr5": 160,
+    "tr3": 12,
+    "rhs": 160,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand48_n5_p0.9",
+    "n": 5,
+    "degrees": [
+     3,
+     4
+    ],
+    "T": 7,
+    "tri_deg_sum": 36,
+    "C5": 6,
+    "tr5": 630,
+    "tr3": 42,
+    "rhs": 630,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand49_n5_p0.9",
+    "n": 5,
+    "degrees": [
+     4
+    ],
+    "T": 10,
+    "tri_deg_sum": 60,
+    "C5": 12,
+    "tr5": 1020,
+    "tr3": 60,
+    "rhs": 1020,
+    "formula_ok": true,
+    "regular": true,
+    "regular_formula_ok": true,
+    "regular_pred": 1020
+   },
+   {
+    "name": "rand50_n9_p0.9",
+    "n": 9,
+    "degrees": [
+     5,
+     6,
+     7
+    ],
+    "T": 36,
+    "tri_deg_sum": 471,
+    "C5": 380,
+    "tr5": 9590,
+    "tr3": 216,
+    "rhs": 9590,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand51_n8_p0.7",
+    "n": 8,
+    "degrees": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "T": 12,
+    "tri_deg_sum": 100,
+    "C5": 61,
+    "tr5": 1970,
+    "tr3": 72,
+    "rhs": 1970,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand52_n6_p0.4",
+    "n": 6,
+    "degrees": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "T": 3,
+    "tri_deg_sum": 13,
+    "C5": 1,
+    "tr5": 230,
+    "tr3": 18,
+    "rhs": 230,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand53_n7_p0.7",
+    "n": 7,
+    "degrees": [
+     5,
+     6
+    ],
+    "T": 20,
+    "tri_deg_sum": 192,
+    "C5": 108,
+    "tr5": 3600,
+    "tr3": 120,
+    "rhs": 3600,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand54_n6_p0.5",
+    "n": 6,
+    "degrees": [
+     1,
+     3,
+     4
+    ],
+    "T": 7,
+    "tri_deg_sum": 39,
+    "C5": 6,
+    "tr5": 660,
+    "tr3": 42,
+    "rhs": 660,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand55_n10_p0.8",
+    "n": 10,
+    "degrees": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "T": 52,
+    "tri_deg_sum": 800,
+    "C5": 667,
+    "tr5": 16230,
+    "tr3": 312,
+    "rhs": 16230,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand56_n10_p0.9",
+    "n": 10,
+    "degrees": [
+     7,
+     8,
+     9
+    ],
+    "T": 90,
+    "tri_deg_sum": 1708,
+    "C5": 1850,
+    "tr5": 38280,
+    "tr3": 540,
+    "rhs": 38280,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand57_n9_p0.3",
+    "n": 9,
+    "degrees": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "T": 1,
+    "tri_deg_sum": 3,
+    "C5": 3,
+    "tr5": 90,
+    "tr3": 6,
+    "rhs": 90,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand58_n9_p0.4",
+    "n": 9,
+    "degrees": [
+     0,
+     2,
+     3,
+     5
+    ],
+    "T": 4,
+    "tri_deg_sum": 25,
+    "C5": 8,
+    "tr5": 450,
+    "tr3": 24,
+    "rhs": 450,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   },
+   {
+    "name": "rand59_n10_p0.8",
+    "n": 10,
+    "degrees": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "T": 65,
+    "tri_deg_sum": 1091,
+    "C5": 1059,
+    "tr5": 23450,
+    "tr3": 390,
+    "rhs": 23450,
+    "formula_ok": true,
+    "regular": false,
+    "regular_formula_ok": null,
+    "regular_pred": null
+   }
+  ]
+ }
+}

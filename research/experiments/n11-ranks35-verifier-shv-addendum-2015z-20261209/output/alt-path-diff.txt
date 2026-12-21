@@ -1,0 +1,26 @@
+# alt-path-diff.txt -- staging-path sensitivity of the fixture outputs
+# A full third rebuild+run at an ALTERNATE path (/home/user/work/alt/kit) was
+# diffed against the canonical-path outputs. Differences are confined to the
+# two lines that embed the staging path (the '== lane:' header and the S6 line);
+# every check line (PASS/FAIL/STATE/SUMMARY) is path-independent.
+# generated: 2026-12-09T19:58:35Z
+#
+== fixtureE35-run1: changed diff lines: 4 (4 = the 2 embedded-path lines x2 sides; all else identical)
+   alt summary: SUMMARY CLOSEOUT9001V1_OK=584 BAD=0
+   alt sha256: 476d41ad63ebb23472070900f41421b0c290067b293e74c4a4ce1d0af100c7e9
+== fixtureG35-run1: changed diff lines: 4 (4 = the 2 embedded-path lines x2 sides; all else identical)
+   alt summary: SUMMARY CLOSEOUT11426V1_OK=590 BAD=0
+   alt sha256: f599fae15a0a770ad4acbf1870927a254d8068c5680c1e00df12e31c3df81c0d
+== fixtureH35-run1: changed diff lines: 4 (4 = the 2 embedded-path lines x2 sides; all else identical)
+   alt summary: SUMMARY CLOSEOUT11779V1_OK=562 BAD=11
+   alt sha256: fcccc19076797ff463cb54541a529dc77d6deaff9f2562d43bd03790a5aabbba
+#
+# full diff for fixtureE35-run1 (representative; < canonical, > alt):
+  1c1
+  < == lane: /home/user/work/r35/kit/fixtures/fixtureE35/_n11-217th-class9001-lane (class 9001)
+  ---
+  > == lane: /home/user/work/alt/kit/fixtures/fixtureE35/_n11-217th-class9001-lane (class 9001)
+  712c712
+  < STATE S6 LANE9001_DONE found in /home/user/work/r35/kit/fixtures/fixtureE35/_n11-217th-class9001-lane/output/lane9001.log; completeness enforced
+  ---
+  > STATE S6 LANE9001_DONE found in /home/user/work/alt/kit/fixtures/fixtureE35/_n11-217th-class9001-lane/output/lane9001.log; completeness enforced

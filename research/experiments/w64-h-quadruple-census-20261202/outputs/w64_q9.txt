@@ -1,0 +1,135 @@
+q=9 NH=91 image order=58320 reduced gens=6 membership=ALL IN
+4-sets total=2672670 (C(91,4) expected 2672670)
+orbits=67
+all sizes divide image order: true
+sum of orbit sizes=2672670 match=true
+sieve keys=45 (complete iff == orbits)
+purity=true (all sets in each orbit share the sieve key)
+q=9 NH=91 |image|=58320 gens=6 membership=ALL
+total 4-sets=2672670 orbits=67 stabOK=true sumOK=true
+sieve keys=45 orbits=67 allKeysSingleOrbit=false
+
+orbit | size | stab | key | rep(pts as d:h / p0)
+0 | 720 | 81 | p0|part4|F5a2,F5a3,F5a3,F5a3 | 0:0 0:1 0:2 0:3
+1 | 180 | 324 | p0|part4|F5a3,F5a3,F5a3,F5a3 | 0:0 0:1 0:3 0:4
+2 | 360 | 162 | p0|part4|F5a3,F5a3,F5a3,F5a3 | 0:0 0:2 0:3 0:4
+3 | 9720 | 6 | p0|part31|F2x,F2x,F2x,F5a2 | 0:0 0:1 0:2 1:0
+4 | 58320 | 1 | p0|part31|F2x,F2x,F2x,F5a3 | 0:0 0:1 0:3 1:0
+5 | 14580 | 4 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:1 1:0 1:1
+6 | 14580 | 4 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:3 1:0 1:1
+7 | 14580 | 4 | p0|part22|F2x,F2x,F2x,F2x | 0:1 0:3 1:0 1:1
+8 | 14580 | 4 | p0|part22|F2x,F2x,F2x,F2x | 0:2 0:3 1:0 1:1
+9 | 58320 | 1 | p0|part211|F1c1,F2x,F2x,F6P | 0:0 0:1 1:0 2:0
+10 | 29160 | 2 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_P | 0:1 0:2 1:0 2:0
+11 | 58320 | 1 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_P | 0:1 0:3 1:0 2:0
+12 | 58320 | 1 | p0|part211|F1c3,F2x,F2x,F6P | 0:0 0:4 1:0 2:0
+13 | 58320 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N | 0:1 0:4 1:0 2:0
+14 | 58320 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N | 0:2 0:4 1:0 2:0
+15 | 58320 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N | 0:3 0:4 1:0 2:0
+16 | 58320 | 1 | p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N | 0:1 0:5 1:0 2:0
+17 | 58320 | 1 | p0|part211|F1c3,F1c3,F2x,F2x|chiTT_P | 0:4 0:5 1:0 2:0
+18 | 29160 | 2 | p0|part211|F1c3,F1c3,F2x,F2x|chiTT_P | 0:5 0:7 1:0 2:0
+19 | 58320 | 1 | p0|part211|F1c4,F2x,F2x,F6N | 0:0 0:1 1:0 3:0
+20 | 29160 | 2 | p0|part211|F1c4,F1c4,F2x,F2x|chiTT_P | 0:1 0:2 1:0 3:0
+21 | 58320 | 1 | p0|part211|F1c4,F1c4,F2x,F2x|chiTT_P | 0:1 0:3 1:0 3:0
+22 | 58320 | 1 | p0|part211|F1c5,F2x,F2x,F6N | 0:0 0:4 1:0 3:0
+23 | 58320 | 1 | p0|part211|F1c4,F1c5,F2x,F2x|chiTT_N | 0:1 0:4 1:0 3:0
+24 | 58320 | 1 | p0|part211|F1c4,F1c5,F2x,F2x|chiTT_N | 0:2 0:4 1:0 3:0
+25 | 58320 | 1 | p0|part211|F1c4,F1c5,F2x,F2x|chiTT_N | 0:3 0:4 1:0 3:0
+26 | 58320 | 1 | p0|part211|F1c4,F1c5,F2x,F2x|chiTT_N | 0:1 0:5 1:0 3:0
+27 | 58320 | 1 | p0|part211|F1c5,F1c5,F2x,F2x|chiTT_P | 0:4 0:5 1:0 3:0
+28 | 29160 | 2 | p0|part211|F1c5,F1c5,F2x,F2x|chiTT_P | 0:5 0:7 1:0 3:0
+29 | 14580 | 4 | p0|part1111|F6N,F6N,F6P,F6P | 0:0 1:0 2:0 3:0
+30 | 58320 | 1 | p0|part1111|F1c1,F1c4,F1c5,F6P | 0:1 1:0 2:0 3:0
+31 | 58320 | 1 | p0|part1111|F1c1,F1c4,F1c5,F6P | 0:3 1:0 2:0 3:0
+32 | 58320 | 1 | p0|part1111|F1c3,F1c4,F1c5,F6P | 0:4 1:0 2:0 3:0
+33 | 58320 | 1 | p0|part1111|F1c3,F1c4,F1c5,F6P | 0:5 1:0 2:0 3:0
+34 | 58320 | 1 | p0|part1111|F1c1,F1c3,F1c5,F6N | 0:0 1:1 2:0 3:0
+35 | 58320 | 1 | p0|part1111|F1c1,F1c3,F1c5,F1c5 | 0:1 1:1 2:0 3:0
+36 | 58320 | 1 | p0|part1111|F1c3,F1c3,F1c4,F1c5 | 0:3 1:1 2:0 3:0
+37 | 58320 | 1 | p0|part1111|F1c3,F1c3,F1c4,F1c4 | 0:4 1:1 2:0 3:0
+38 | 58320 | 1 | p0|part1111|F1c1,F1c3,F1c4,F6N | 0:5 1:1 2:0 3:0
+39 | 58320 | 1 | p0|part1111|F1c3,F1c3,F1c5,F1c5 | 0:6 1:1 2:0 3:0
+40 | 58320 | 1 | p0|part1111|F1c1,F1c3,F1c4,F1c4 | 0:8 1:1 2:0 3:0
+41 | 58320 | 1 | p0|part1111|F1c1,F1c3,F1c5,F6N | 0:0 1:3 2:0 3:0
+42 | 58320 | 1 | p0|part1111|F1c3,F1c3,F1c4,F1c5 | 0:2 1:3 2:0 3:0
+43 | 58320 | 1 | p0|part1111|F1c1,F1c3,F1c5,F1c5 | 0:3 1:3 2:0 3:0
+44 | 58320 | 1 | p0|part1111|F1c1,F1c3,F1c4,F1c4 | 0:7 1:3 2:0 3:0
+45 | 58320 | 1 | p0|part1111|F1c1,F1c3,F1c4,F6N | 0:8 1:3 2:0 3:0
+46 | 58320 | 1 | p0|part1111|F1c1,F1c1,F1c4,F1c5 | 0:2 1:4 2:0 3:0
+47 | 58320 | 1 | p0|part1111|F1c1,F1c1,F1c5,F1c5 | 0:6 1:4 2:0 3:0
+48 | 58320 | 1 | p0|part1111|F1c1,F1c1,F1c4,F1c4 | 0:7 1:4 2:0 3:0
+49 | 58320 | 1 | p0|part1111|F1c1,F1c1,F1c4,F1c5 | 0:6 1:5 2:0 3:0
+50 | 1215 | 48 | p0|part1111|F6N,F6N,F6N,F6N | 0:0 1:0 3:0 4:0
+51 | 19440 | 3 | p0|part1111|F1c4,F1c4,F1c4,F6N | 0:1 1:0 3:0 4:0
+52 | 19440 | 3 | p0|part1111|F1c5,F1c5,F1c5,F6N | 0:4 1:0 3:0 4:0
+53 | 58320 | 1 | p0|part1111|F1c4,F1c4,F1c5,F1c5 | 0:1 1:1 3:0 4:0
+54 | 1215 | 48 | p0|part1111|F6P,F6P,F6P,F6P | 1:0 2:0 3:0 6:0
+55 | 19440 | 3 | p0|part1111|F1c3,F1c3,F1c3,F6P | 1:1 2:0 3:0 6:0
+56 | 19440 | 3 | p0|part1111|F1c1,F1c1,F1c1,F6P | 1:4 2:0 3:0 6:0
+57 | 58320 | 1 | p0|part1111|F1c1,F1c1,F1c3,F1c3 | 1:1 2:1 3:0 6:0
+58 | 120 | 486 | p1|part3|F4x,F4x,F4x,F5a2 | 0:0 0:1 0:2 p0
+59 | 720 | 81 | p1|part3|F4x,F4x,F4x,F5a3 | 0:0 0:1 0:3 p0
+60 | 29160 | 2 | p1|part21|F2x,F3x,F3x,F4x | 0:0 0:1 1:0 p0
+61 | 4860 | 12 | p1|part111|F3x,F3x,F3x,F6P | 0:0 1:0 2:0 p0
+62 | 19440 | 3 | p1|part111|F1c1,F3x,F3x,F3x | 0:1 1:0 2:0 p0
+63 | 19440 | 3 | p1|part111|F1c3,F3x,F3x,F3x | 0:4 1:0 2:0 p0
+64 | 4860 | 12 | p1|part111|F3x,F3x,F3x,F6N | 0:0 1:0 3:0 p0
+65 | 19440 | 3 | p1|part111|F1c4,F3x,F3x,F3x | 0:1 1:0 3:0 p0
+66 | 19440 | 3 | p1|part111|F1c5,F3x,F3x,F3x | 0:4 1:0 3:0 p0
+
+=== key groups with >1 orbit (candidate splits) ===
+KEY p0|part4|F5a3,F5a3,F5a3,F5a3 orbits=2 sizes=180,360
+  id=1 size=180 stab=324 rep=0:0 0:1 0:3 0:4 heights={"0":[0,1,3,4]}
+  id=2 size=360 stab=162 rep=0:0 0:2 0:3 0:4 heights={"0":[0,2,3,4]}
+KEY p0|part22|F2x,F2x,F2x,F2x orbits=4 sizes=14580,14580,14580,14580
+  id=5 size=14580 stab=4 rep=0:0 0:1 1:0 1:1 heights={"0":[0,1],"1":[0,1]}
+  id=6 size=14580 stab=4 rep=0:0 0:3 1:0 1:1 heights={"0":[0,3],"1":[0,1]}
+  id=7 size=14580 stab=4 rep=0:1 0:3 1:0 1:1 heights={"0":[1,3],"1":[0,1]}
+  id=8 size=14580 stab=4 rep=0:2 0:3 1:0 1:1 heights={"0":[2,3],"1":[0,1]}
+KEY p0|part211|F1c1,F1c1,F2x,F2x|chiTT_P orbits=2 sizes=29160,58320
+  id=10 size=29160 stab=2 rep=0:1 0:2 1:0 2:0 heights={"0":[1,2],"1":[0],"2":[0]}
+  id=11 size=58320 stab=1 rep=0:1 0:3 1:0 2:0 heights={"0":[1,3],"1":[0],"2":[0]}
+KEY p0|part211|F1c1,F1c3,F2x,F2x|chiTT_N orbits=4 sizes=58320,58320,58320,58320
+  id=13 size=58320 stab=1 rep=0:1 0:4 1:0 2:0 heights={"0":[1,4],"1":[0],"2":[0]}
+  id=14 size=58320 stab=1 rep=0:2 0:4 1:0 2:0 heights={"0":[2,4],"1":[0],"2":[0]}
+  id=15 size=58320 stab=1 rep=0:3 0:4 1:0 2:0 heights={"0":[3,4],"1":[0],"2":[0]}
+  id=16 size=58320 stab=1 rep=0:1 0:5 1:0 2:0 heights={"0":[1,5],"1":[0],"2":[0]}
+KEY p0|part211|F1c3,F1c3,F2x,F2x|chiTT_P orbits=2 sizes=58320,29160
+  id=17 size=58320 stab=1 rep=0:4 0:5 1:0 2:0 heights={"0":[4,5],"1":[0],"2":[0]}
+  id=18 size=29160 stab=2 rep=0:5 0:7 1:0 2:0 heights={"0":[5,7],"1":[0],"2":[0]}
+KEY p0|part211|F1c4,F1c4,F2x,F2x|chiTT_P orbits=2 sizes=29160,58320
+  id=20 size=29160 stab=2 rep=0:1 0:2 1:0 3:0 heights={"0":[1,2],"1":[0],"3":[0]}
+  id=21 size=58320 stab=1 rep=0:1 0:3 1:0 3:0 heights={"0":[1,3],"1":[0],"3":[0]}
+KEY p0|part211|F1c4,F1c5,F2x,F2x|chiTT_N orbits=4 sizes=58320,58320,58320,58320
+  id=23 size=58320 stab=1 rep=0:1 0:4 1:0 3:0 heights={"0":[1,4],"1":[0],"3":[0]}
+  id=24 size=58320 stab=1 rep=0:2 0:4 1:0 3:0 heights={"0":[2,4],"1":[0],"3":[0]}
+  id=25 size=58320 stab=1 rep=0:3 0:4 1:0 3:0 heights={"0":[3,4],"1":[0],"3":[0]}
+  id=26 size=58320 stab=1 rep=0:1 0:5 1:0 3:0 heights={"0":[1,5],"1":[0],"3":[0]}
+KEY p0|part211|F1c5,F1c5,F2x,F2x|chiTT_P orbits=2 sizes=58320,29160
+  id=27 size=58320 stab=1 rep=0:4 0:5 1:0 3:0 heights={"0":[4,5],"1":[0],"3":[0]}
+  id=28 size=29160 stab=2 rep=0:5 0:7 1:0 3:0 heights={"0":[5,7],"1":[0],"3":[0]}
+KEY p0|part1111|F1c1,F1c4,F1c5,F6P orbits=2 sizes=58320,58320
+  id=30 size=58320 stab=1 rep=0:1 1:0 2:0 3:0 heights={"0":[1],"1":[0],"2":[0],"3":[0]}
+  id=31 size=58320 stab=1 rep=0:3 1:0 2:0 3:0 heights={"0":[3],"1":[0],"2":[0],"3":[0]}
+KEY p0|part1111|F1c3,F1c4,F1c5,F6P orbits=2 sizes=58320,58320
+  id=32 size=58320 stab=1 rep=0:4 1:0 2:0 3:0 heights={"0":[4],"1":[0],"2":[0],"3":[0]}
+  id=33 size=58320 stab=1 rep=0:5 1:0 2:0 3:0 heights={"0":[5],"1":[0],"2":[0],"3":[0]}
+KEY p0|part1111|F1c1,F1c3,F1c5,F6N orbits=2 sizes=58320,58320
+  id=34 size=58320 stab=1 rep=0:0 1:1 2:0 3:0 heights={"0":[0],"1":[1],"2":[0],"3":[0]}
+  id=41 size=58320 stab=1 rep=0:0 1:3 2:0 3:0 heights={"0":[0],"1":[3],"2":[0],"3":[0]}
+KEY p0|part1111|F1c1,F1c3,F1c5,F1c5 orbits=2 sizes=58320,58320
+  id=35 size=58320 stab=1 rep=0:1 1:1 2:0 3:0 heights={"0":[1],"1":[1],"2":[0],"3":[0]}
+  id=43 size=58320 stab=1 rep=0:3 1:3 2:0 3:0 heights={"0":[3],"1":[3],"2":[0],"3":[0]}
+KEY p0|part1111|F1c3,F1c3,F1c4,F1c5 orbits=2 sizes=58320,58320
+  id=36 size=58320 stab=1 rep=0:3 1:1 2:0 3:0 heights={"0":[3],"1":[1],"2":[0],"3":[0]}
+  id=42 size=58320 stab=1 rep=0:2 1:3 2:0 3:0 heights={"0":[2],"1":[3],"2":[0],"3":[0]}
+KEY p0|part1111|F1c1,F1c3,F1c4,F6N orbits=2 sizes=58320,58320
+  id=38 size=58320 stab=1 rep=0:5 1:1 2:0 3:0 heights={"0":[5],"1":[1],"2":[0],"3":[0]}
+  id=45 size=58320 stab=1 rep=0:8 1:3 2:0 3:0 heights={"0":[8],"1":[3],"2":[0],"3":[0]}
+KEY p0|part1111|F1c1,F1c3,F1c4,F1c4 orbits=2 sizes=58320,58320
+  id=40 size=58320 stab=1 rep=0:8 1:1 2:0 3:0 heights={"0":[8],"1":[1],"2":[0],"3":[0]}
+  id=44 size=58320 stab=1 rep=0:7 1:3 2:0 3:0 heights={"0":[7],"1":[3],"2":[0],"3":[0]}
+KEY p0|part1111|F1c1,F1c1,F1c4,F1c5 orbits=2 sizes=58320,58320
+  id=46 size=58320 stab=1 rep=0:2 1:4 2:0 3:0 heights={"0":[2],"1":[4],"2":[0],"3":[0]}
+  id=49 size=58320 stab=1 rep=0:6 1:5 2:0 3:0 heights={"0":[6],"1":[5],"2":[0],"3":[0]}

@@ -1,0 +1,12 @@
+V1-manifest-pins: PASS 16 ok, 0 bad
+V2-gate-100M-4of4-node-exact: PASS result=1 @32,535,891 orders=[0, 0, 0, 0]
+V3-third-pair: PASS node-identical result=1 nodes=39,178,595 clean (wall A=581.11 B=589.57)
+V4-done-markers: PASS gate='90,0,100000000,1,32535891' third='1 39178595 100000000 pair-identical'
+V5-k18cal: PASS gate 2x result=2 @2,794,769, third result=2 @3,206,199, input csv match
+V6-key-legal: PASS key=1152921504607928320:34359740416 legal=90 class=25835
+V7-two-impl+log: PASS gate WIN(1) @32,535,891 @100M + third WIN(1) @39,178,595 @100M, banners + fleet pins present
+V8-lane-30m-record-consistency: PASS 241st kit raws show r1019 gate 4/4 runlimit @30M + third A runlimit (budget insufficiency; resolved here at 100M)
+
+REPARSE_BAD=0 (240th kit second-host re-parse ALL PASS)
+r1019 = WIN(1) two-impl @100M (adoption-pending scratch, verdict NOT consumed)
+Standard 11x11 empty board: UNKNOWN

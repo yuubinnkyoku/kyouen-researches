@@ -1,0 +1,17 @@
+fixture fleet pins: HB=d802f9587e481c1de3502ca11840abcc246b4e6c403399a4d9c32fb33ad4e755 TI=48e8ff036a1788c2a018cec5a145b33c464f3ca52558d90799eb98d838a8363e K18=fc1d8824cb7aa70a875d56da3f4b1821161b91517c078bd21dc67096f5aa7b04
+fixtureE35 run1 exit=0
+fixtureE35 run2 exit=0
+fixtureE35 runs byte-identical: yes
+fixtureE35 summary: BAD=0 (expected BAD=0)
+fixtureG35 run1 exit=0
+fixtureG35 run2 exit=0
+fixtureG35 runs byte-identical: yes
+fixtureG35 summary: BAD=0 (expected BAD=0)
+fixtureH35 run1 exit=1
+fixtureH35 run2 exit=1
+fixtureH35 runs byte-identical: yes
+fixtureH35 summary: BAD=11 (expected BAD=11)
+== all summaries ==
+fixtureE35-run1.txt: SUMMARY CLOSEOUT9001V1_OK=584 BAD=0
+fixtureG35-run1.txt: SUMMARY CLOSEOUT11426V1_OK=590 BAD=0
+fixtureH35-run1.txt: SUMMARY CLOSEOUT11779V1_OK=562 BAD=11

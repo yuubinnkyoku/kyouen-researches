@@ -1,0 +1,490 @@
+{
+ "census_points": 14492,
+ "checks": 148411,
+ "coverage": {
+  "P_classified": {
+   "T_t": 1081
+  },
+  "P_in_R3": 883,
+  "P_in_uncovered": 883,
+  "P_vis_states": 1964,
+  "R3": 2529,
+  "covered3": 1473,
+  "leftover": 173,
+  "new_slice_states": 25,
+  "new_slices": [
+   {
+    "inc_form": "2(r+1)d*m - r(r+1)d(d+1) = 24m-84 at r=1 d=6",
+    "n_states": 7,
+    "slice": [
+     1,
+     6
+    ],
+    "window": [
+     15,
+     21
+    ],
+    "windowed": true
+   },
+   {
+    "inc_form": "2(r+1)d*m - r(r+1)d(d+1) = 30m-240 at r=4 d=3",
+    "n_states": 4,
+    "slice": [
+     4,
+     3
+    ],
+    "window": [
+     21,
+     24
+    ],
+    "windowed": true
+   },
+   {
+    "inc_form": "2(r+1)d*m - r(r+1)d(d+1) = 28m-252 at r=6 d=2",
+    "n_states": 10,
+    "slice": [
+     6,
+     2
+    ],
+    "window": [
+     22,
+     31
+    ],
+    "windowed": true
+   },
+   {
+    "inc_form": "2(r+1)d*m - r(r+1)d(d+1) = 32m-336 at r=7 d=2",
+    "n_states": 4,
+    "slice": [
+     7,
+     2
+    ],
+    "window": [
+     25,
+     28
+    ],
+    "windowed": true
+   }
+  ],
+  "survey11_states": 858,
+  "uncovered": 1056
+ },
+ "leftover": {
+  "depth_hist": {
+   "1": 2,
+   "10": 13,
+   "11": 15,
+   "12": 15,
+   "13": 17,
+   "14": 20,
+   "15": 14,
+   "16": 14,
+   "17": 8,
+   "2": 7,
+   "3": 4,
+   "4": 9,
+   "5": 7,
+   "6": 6,
+   "7": 5,
+   "8": 8,
+   "9": 9
+  },
+  "m_ge_12": 124,
+  "m_lt_12": 49,
+  "n": 173,
+  "top_prefixes": [
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    101
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    40
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    12
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    1
+   ]
+  ]
+ },
+ "lemmas": {
+  "D_first": {
+   "domain": "m >= 2r+3+(r+1)d, r,d >= 1",
+   "grammar": "(0,1)",
+   "inc_step": "2m-2rd",
+   "maps": "P(r,d) -> I_D(1)"
+  },
+  "D_last": {
+   "domain": "m >= 2r+3+(r+1)d, r,d >= 1",
+   "grammar": "(1,2)",
+   "inc_step": "2m-2rd-4r",
+   "maps": "I_D(r) -> P(r,d+1)"
+  },
+  "D_mid": {
+   "domain": "m >= 2r+3+(r+1)d, r >= s+1, s >= 1, d >= 1",
+   "grammar": "(1,2)",
+   "inc_step": "2m-2rd-4s",
+   "maps": "I_D(s) -> I_D(s+1)"
+  },
+  "R1": {
+   "domain": "m >= 2r+5, r >= 1",
+   "grammar": "(1,1)",
+   "inc_step": "2m-4r-4",
+   "maps": "P(r,1) -> P(r+1,1)"
+  },
+  "entry": {
+   "domain": "m >= 5",
+   "grammar": "(0,0),(1,1)",
+   "inc_steps": [
+    "2m",
+    "2m-4"
+   ],
+   "inc_total": "4m-4",
+   "target": "P(1,1) = T_1"
+  }
+ },
+ "log": [
+  "T1 entry: (0,0),(1,1): W -> P(1,1)=T_1 proved on m>=5 (inc 2m + 2m-4 = 4m-4)",
+  "T1 R1: (1,1): P(r,1) -> P(r+1,1) proved on m>=2r+5 (inc 2m-4r-4 >= 4)",
+  "T1 D_first: (0,1): P(r,d) -> I_D(1) proved on m>=2r+3+(r+1)d (inc 2m-2rd >= 4)",
+  "T1 D_mid: (1,2): I_D(s) -> I_D(s+1) proved on m>=2r+3+(r+1)d, 1<=s<=r-1 (inc 2m-2rd-4s >= 4)",
+  "T1 D_last: (1,2): I_D(r) -> P(r,d+1) proved on m>=2r+3+(r+1)d (inc 2m-2rd-4r >= 4; remainder drops, singleton merges)",
+  "T2: Faulhaber norm identity + entry/R/D telescopes verified as exact polynomial identities in (m,r,d)",
+  "T3b: P(r,1) == T_r (published K2298 Theorem T template, states + inc forms 2(t+1)(m-t)) verified for t=1..12",
+  "T3b: classify(P(r,1)) == T_t at sample points (published any-solver-hit convention)",
+  "T4: concrete replay of the published sym_apply: 965 points (all (r,d) with domain<=110 x m in [dom,dom+2], plus 36 beyond-the-window spots up to m=500); every intermediate valid, per-step incs match the symbolic forms, final states and totals match the closed forms",
+  "T5: census biconditional on [1,110]: 14492 (r,d,m) points, membership <=> inc<=20m exact, BFS inc == closed form (0 mismatches)",
+  "T6: R3=2529, K2313 3-block ladder covered=1473, uncovered=1056; P(r,d) census-visible states=1964, in uncovered=883 (survey 11 lines=858, NEW slices=[[1, 6], [4, 3], [6, 2], [7, 2]] covering 25); leftover=173",
+  "T7: leftover 173 states: 49 at m<12, 124 at m>=12; depth (canon path length) histogram {1: 2, 2: 7, 3: 4, 4: 9, 5: 7, 6: 6, 7: 5, 8: 8, 9: 9, 10: 13, 11: 15, 12: 15, 13: 17, 14: 20, 15: 14, 16: 14, 17: 8}; top canon 3-prefixes [([(0, 0), (0, 1), (0, 1)], 101), ([(0, 0), (0, 1), (1, 1)], 40), ([(0, 0), (1, 1), (1, 1)], 12), ([(0, 0), (1, 1), (1, 2)], 3), ([(1, 1), (1, 1), (1, 1)], 3), ([(1, 1), (1, 1), (1, 2)], 2), ([(0, 0), (0, 1)], 1), ([(0, 0), (0, 1), (1, 2)], 1), ([(0, 0), (1, 2)], 1), ([(0, 0), (1, 2), (1, 2)], 1), ([(0, 0), (1, 2), (1, 3)], 1), ([(0, 1)], 1)]"
+ ],
+ "replay_points": 965,
+ "survey11": {
+  "U1": {
+   "inc_form": "8m-12",
+   "n_in_uncovered": 104,
+   "n_states": 104,
+   "slice": [
+    1,
+    2
+   ],
+   "window": [
+    7,
+    110
+   ]
+  },
+  "U2": {
+   "inc_form": "12m-24",
+   "n_in_uncovered": 102,
+   "n_states": 102,
+   "slice": [
+    1,
+    3
+   ],
+   "window": [
+    9,
+    110
+   ]
+  },
+  "U3": {
+   "inc_form": "12m-36",
+   "n_in_uncovered": 101,
+   "n_states": 101,
+   "slice": [
+    2,
+    2
+   ],
+   "window": [
+    10,
+    110
+   ]
+  },
+  "U4": {
+   "inc_form": "16m-40",
+   "n_in_uncovered": 100,
+   "n_states": 100,
+   "slice": [
+    1,
+    4
+   ],
+   "window": [
+    11,
+    110
+   ]
+  },
+  "U5": {
+   "inc_form": "16m-72",
+   "n_in_uncovered": 98,
+   "n_states": 98,
+   "slice": [
+    3,
+    2
+   ],
+   "window": [
+    13,
+    110
+   ]
+  },
+  "U6": {
+   "inc_form": "18m-72",
+   "n_in_uncovered": 98,
+   "n_states": 98,
+   "slice": [
+    2,
+    3
+   ],
+   "window": [
+    13,
+    110
+   ]
+  },
+  "U7": {
+   "inc_form": "20m-60",
+   "n_in_uncovered": 98,
+   "n_states": 98,
+   "slice": [
+    1,
+    5
+   ],
+   "window": [
+    13,
+    110
+   ]
+  },
+  "U8": {
+   "inc_form": "20m-120",
+   "n_in_uncovered": 95,
+   "n_states": 95,
+   "slice": [
+    4,
+    2
+   ],
+   "window": [
+    16,
+    110
+   ]
+  },
+  "V1": {
+   "inc_form": "24m-180",
+   "n_in_uncovered": 27,
+   "n_states": 27,
+   "slice": [
+    5,
+    2
+   ],
+   "window": [
+    19,
+    45
+   ]
+  },
+  "V2": {
+   "inc_form": "24m-144",
+   "n_in_uncovered": 20,
+   "n_states": 20,
+   "slice": [
+    3,
+    3
+   ],
+   "window": [
+    17,
+    36
+   ]
+  },
+  "V3": {
+   "inc_form": "24m-120",
+   "n_in_uncovered": 15,
+   "n_states": 15,
+   "slice": [
+    2,
+    4
+   ],
+   "window": [
+    16,
+    30
+   ]
+  }
+ },
+ "theorem": {
+  "domain": "r >= 1, d >= 1, m >= r+2+(r+1)d",
+  "family": "P(r,d)(m) = [-d, r-d] u [r+1, m-1-(r+1)d] u [m-(r+1)d+1, 4m]",
+  "grammar": "entry (0,0),(1,1) to P(1,1)=T_1; r-loop (1,1) x (r-1); d-loop x (d-1): (0,1),(1,2)^r",
+  "inc_closed_form": "(r+1)d(2m - r(d+1))",
+  "steps_total": "(r+1)d",
+  "visibility_cap_cm": "inc <= c*m; at c=20: whole line iff 2(r+1)d <= 20, else m <= r(r+1)d(d+1)/(2(r+1)d-20)"
+ }
+}

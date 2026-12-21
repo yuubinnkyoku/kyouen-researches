@@ -1,0 +1,98 @@
+{
+ "kit": "K1447",
+ "verifier": "verify_k1447.py",
+ "all_ok": true,
+ "checks": [
+  {
+   "id": "W1",
+   "desc": "q=4 full brute: N=2520, T3=2520, T5=15120, T6=0, per-arc histogram {1,0,6,0}, u=6-held",
+   "ok": true,
+   "payload": {
+    "q": 4,
+    "n_arcs": 2520,
+    "arcs_match": true,
+    "N": 2520,
+    "T3": 2520,
+    "T5": 15120,
+    "T6": 0,
+    "totals_match": true,
+    "histogram_bad_arcs": 0
+   }
+  },
+  {
+   "id": "W2",
+   "desc": "q=8 exhaustive arc count N=686784 (extension method, different enumeration)",
+   "ok": true,
+   "payload": {
+    "q": 8,
+    "n_arcs": 686784,
+    "arcs_match": true,
+    "n_arcs_expected": 686784
+   }
+  },
+  {
+   "id": "W3",
+   "desc": "q=8 sampled histogram {1,0,18,24}",
+   "ok": true,
+   "payload": {
+    "q": 8,
+    "samples": 2000,
+    "bad_histogram": 0
+   }
+  },
+  {
+   "id": "W4",
+   "desc": "q=16 sampled histogram {1,0,42,168}",
+   "ok": true,
+   "payload": {
+    "q": 16,
+    "samples": 500,
+    "bad_histogram": 0
+   }
+  },
+  {
+   "id": "W5",
+   "desc": "polynomial identity 1+3(q-2)+(q-2)(q-4) == q^2-3q+3 (exact rationals)",
+   "ok": true,
+   "payload": null
+  },
+  {
+   "id": "W6",
+   "desc": "probe out/probe_k1447.json cell-by-cell cross-check",
+   "ok": true,
+   "payload": []
+  }
+ ],
+ "data": {
+  "full_brute_q4": {
+   "q": 4,
+   "n_arcs": 2520,
+   "arcs_match": true,
+   "N": 2520,
+   "T3": 2520,
+   "T5": 15120,
+   "T6": 0,
+   "totals_match": true,
+   "histogram_bad_arcs": 0
+  },
+  "arc_count_q8": {
+   "q": 8,
+   "n_arcs": 686784,
+   "arcs_match": true,
+   "n_arcs_expected": 686784
+  },
+  "sampled": [
+   {
+    "q": 8,
+    "samples": 2000,
+    "bad_histogram": 0
+   },
+   {
+    "q": 16,
+    "samples": 500,
+    "bad_histogram": 0
+   }
+  ],
+  "identity": true
+ }
+}

@@ -1,0 +1,105 @@
+[
+ {
+  "label": "(6,14)@18 witness -> cap(a,14)=3a for a<=6",
+  "ap": 6,
+  "b": 14,
+  "results": [
+   {
+    "a": 1,
+    "pts": 3,
+    "threeEach": true,
+    "valid": true,
+    "quadsChecked": 0
+   },
+   {
+    "a": 2,
+    "pts": 6,
+    "threeEach": true,
+    "valid": true,
+    "quadsChecked": 15
+   },
+   {
+    "a": 3,
+    "pts": 9,
+    "threeEach": true,
+    "valid": true,
+    "quadsChecked": 126
+   },
+   {
+    "a": 4,
+    "pts": 12,
+    "threeEach": true,
+    "valid": true,
+    "quadsChecked": 495
+   },
+   {
+    "a": 5,
+    "pts": 15,
+    "threeEach": true,
+    "valid": true,
+    "quadsChecked": 1365
+   },
+   {
+    "a": 6,
+    "pts": 18,
+    "threeEach": true,
+    "valid": true,
+    "quadsChecked": 3060
+   }
+  ]
+ },
+ {
+  "label": "(5,12)@15 witness -> cap(a,12)=3a for a<=5",
+  "ap": 5,
+  "b": 12,
+  "results": [
+   {
+    "a": 1,
+    "pts": 5,
+    "threeEach": false,
+    "valid": false,
+    "quadsChecked": 1
+   },
+   {
+    "a": 2,
+    "pts": 8,
+    "threeEach": false,
+    "valid": false,
+    "quadsChecked": 1
+   },
+   {
+    "a": 3,
+    "pts": 11,
+    "threeEach": false,
+    "valid": false,
+    "quadsChecked": 1
+   },
+   {
+    "a": 4,
+    "pts": 13,
+    "threeEach": false,
+    "valid": false,
+    "quadsChecked": 1
+   },
+   {
+    "a": 5,
+    "pts": 14,
+    "threeEach": false,
+    "valid": false,
+    "quadsChecked": 1
+   }
+  ]
+ },
+ {
+  "label": "full (6,14)@18 witness valid",
+  "ok": true,
+  "quads": 3060,
+  "pts": 18
+ },
+ {
+  "label": "full (5,12)@15 witness valid",
+  "ok": false,
+  "quads": 1,
+  "pts": 15
+ }
+]

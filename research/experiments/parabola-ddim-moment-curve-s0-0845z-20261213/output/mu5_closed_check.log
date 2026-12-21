@@ -1,0 +1,32 @@
+mu5_closed_check.py — mu5 complete determination (machine-established) verification
+Run: 2026-12-13 0845z fastlane session, 5th push candidate (K2259).
+Executed in 3 chunks (single process per chunk; C2 spectrum only in chunk 1;
+C3 family constructions in all chunks).
+
+=== chunk 1: python3 mu5_closed_check.py 2 20 ===
+mu5_closed_check: d=2..20
+[C1] OK d=2..20 residues=437 closed-form match
+[C2] OK spectrum d=2..6 residues=45
+[C3] OK explicit family constructions valid d=2..20 checks=152
+mu5_closed_check: ALL PASS
+
+=== chunk 2: python3 mu5_closed_check.py 21 40 ===
+mu5_closed_check: d=21..40
+[C1] OK d=21..40 residues=1240 closed-form match
+[C3] OK explicit family constructions valid d=21..40 checks=550
+mu5_closed_check: ALL PASS
+
+=== chunk 3: python3 mu5_closed_check.py 41 50 ===
+mu5_closed_check: d=41..50
+[C1] OK d=41..50 residues=920 closed-form match
+[C3] OK explicit family constructions valid d=41..50 checks=425
+mu5_closed_check: ALL PASS
+
+SUMMARY: C1 closed form vs layered BFS (exact by containment hierarchy
+theorem K2258): 2597 residues (d=2..50, all k) ALL MATCH.
+C2 spectrum full-window enumeration (independent) d=2..6: 45 residues ALL MATCH.
+C3 explicit fam-family constructions (m>=7: window [-d-1,d] holes {-d+2, m-d-3};
+m=6: window [-d-2,d] holes {-d-1,-d+1,-d+3}; m=5: holes {-d-1,-d+1,-d+2};
+m=4: window [-d-3,d] holes {-d-2..-d+1}) + m=d-1 right-extension family
+(window [-d,d+1] holes {d-m,d-1}, inc 4d): 1127 checks ALL VALID.
+mu5_closed_check: ALL PASS

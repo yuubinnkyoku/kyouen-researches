@@ -1,0 +1,25 @@
+# X2 rerun transcripts (2026-12-12 16:10-16:14Z, post-reset coherent run)
+# node verify_q4_deficiency.js (rerun, wall 85s):
+checks: {"T22_quasipoly_matches_K2054":true,"fits_found":true,"lead_parity_agree":true,"T22poly_verified":true,"classification_exact_all":true,"pair_counts_ok":true,"k1671_atoms_all":true,"k1671_d1_maxdiff":1.000000082740371e-10,"k1671_d2_maxdiff":0,"k1671_tsplit_maxdiff":4.3000000088389e-10,"bonf_all":true}
+constants: {"a_I":"3/2","a_II":"27/40","a_IIb":"3/8","c2_220x220":"702/5","c2_decimal":140.4,"periods":{"OrdI":6,"OrdII":4,"OrdIIb":2},"degrees":{"OrdI":4,"OrdII":5,"OrdIIb":4}}
+elapsed 37593 ms
+
+# MMAX=18 node verify_q4_delta3.js (rerun, wall 3m26s):
+checks: {"naive_match_all":true,"bonf3_all":true,"config_bound_all":true}
+elapsed 94690 ms
+
+# node verify_delta3_family.js (rerun, m=4..18, last row):
+m=18 family=6728820 family/m^6=0.197835 contrib*m^3=72.225 (1622ms)
+
+# x2_compare.py at 16:14Z: regenerated output/ vs published copies (elapsed_ms masked):
+published_output/q4_deficiency_constants.json: content-equal(excl elapsed_ms)=True  differing-keys=['elapsed_ms']
+published_output/q4_deficiency_brute.json: content-equal(excl elapsed_ms)=True  differing-keys=['elapsed_ms']
+published_output/q4_delta3_exact.json: content-equal(excl elapsed_ms)=True  differing-keys=['elapsed_ms']
+published_output/delta3_family.json: content-equal(excl elapsed_ms)=True  differing-keys=[]
+X2: ALL-PASS
+
+# note: q4_delta3_exact.json requires MMAX=18 (published run used env MMAX=18; default is 12).
+# note: delta3_family.json contains no elapsed field -> fully identical.
+
+# X1 manifest sha256 (pre-rerun fetch, 16:05Z): ok=7 bad=0
+# X1 manifest re-verify after restoring published copies: ok=7 bad=0

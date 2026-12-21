@@ -1,0 +1,11 @@
+# staging pin verification for e2-master-validity-criterion second-host re-exec 0433z
+# fetched from repo main on 2026-12-10T04:30Z (batch M5)
+# git blob sha1 vs fetch meta: 5/5 OK
+# sha256 vs kit MANIFEST pins: 5/5 DIRECT MATCH (this kit's pins equal repo bytes; the +LF law
+# discovered for the 79ba75b5 kit does NOT apply here - different authoring session)
+#
+scripts/master_validity_criterion.js  d42dee701130bc987cfaaa34787404423e8a19660665a1d8dda192b1eee8926d  OK
+scripts/e2_w_census_span16m.log      ef6249ba1dbf8349ff06eaa9295cb0baab75e5ad1a9d6173df26c00702f84b57  OK (= K1947 census original, same bytes as the e2-wcensus re-exec census output)
+scripts/branches_110.txt             e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  OK
+output/run1.log                       91c7b1a802c36d3225284c4f7857d822d5823c7c060fc0754a66c8f9be27eca3  OK
+output/run2.log                       91c7b1a802c36d3225284c4f7857d822d5823c7c060fc0754a66c8f9be27eca3  OK

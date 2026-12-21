@@ -1,0 +1,374 @@
+{
+ "q2": {
+  "q": 2,
+  "field": "GF(2)",
+  "checks": {
+   "points": 15,
+   "points_expected": 15,
+   "lines": 15,
+   "points_per_line": [
+    3
+   ],
+   "lines_per_point": [
+    3
+   ],
+   "pairs_on_two_lines": 0,
+   "collinear_pairs": 45,
+   "ok": true
+  },
+  "LP_A": {
+   "value": 5.0,
+   "exact": "5",
+   "q2_plus_1": 5,
+   "primal_uniform_x": 0.3333333333333333,
+   "uniform_objective": 5.0,
+   "dual_certificate": "y_L = 1/(q+1) for every line: each point lies on q+1 lines, so every point constraint is tight; dual objective = #lines/(q+1) = q^2+1",
+   "integral": true,
+   "max_dev_from_01": 0.0,
+   "support_size_of_lp_optimum": 5,
+   "status": 0,
+   "witness_set_size": 5,
+   "witness_max_line_hits": 1,
+   "witness_valid": true
+  },
+  "LP_C": {
+   "value": 5.0,
+   "exact": "5",
+   "q2_plus_1": 5,
+   "uniform_objective": 5.0,
+   "dual_certificate": "y_p = 1/(q+1) for every point satisfies sum_{L\u220bp} y_p = 1, so LP_C >= #lines/(q+1) = q^2+1, and uniform x attains it",
+   "integral": true,
+   "max_dev_from_01": 0.0,
+   "support_size_of_lp_optimum": 5,
+   "status": 0,
+   "witness_set_size": 5,
+   "witness_min_line_hits": 1,
+   "witness_valid": true
+  },
+  "theta": {
+   "theta": 5.0,
+   "n": 15,
+   "k": 6,
+   "r": 1.0,
+   "s": -3.0,
+   "primal_objective": 5.0,
+   "primal_min_eig": -3.2400545849137496e-17,
+   "primal_max_edge_entry": 0.0,
+   "dual_lambda_max": 5.000000000000002,
+   "spectrum": {
+    "-3.0": 5,
+    "1.0": 9,
+    "6.0": 1
+   },
+   "primal_psd": true,
+   "primal_trace": 0.9999999999999999,
+   "dual_ok": true,
+   "numeric_sdp": 5.000000000067338,
+   "numeric_gap": 6.73381350679847e-11,
+   "numeric_iterations": 1500
+  },
+  "alpha_MILP": {
+   "status": "optimal",
+   "value": 5.0,
+   "proven": true,
+   "dual_bound": 5.0
+  },
+  "tau_MILP": {
+   "status": "optimal",
+   "value": 5.0,
+   "proven": true,
+   "dual_bound": 5.0
+  },
+  "K1_known": 5,
+  "K1_range": null,
+  "K1_note": "ovoid of the doily, K1470 (ceiling 5 attained)",
+  "tau_known": 5,
+  "tau_range": null,
+  "tau_note": "K1466/K1470: doily tau=5 (=|P|-K=15-10? no: 15-10); recorded tau=5",
+  "tight": {
+   "LP_A_equals_K1": true,
+   "theta_equals_K1": true,
+   "LP_C_equals_tau": true,
+   "LP_A_equals_theta": true
+  },
+  "closes_K1": false,
+  "closes_tau": false,
+  "seconds": 0.58
+ },
+ "q3": {
+  "q": 3,
+  "field": "GF(3)",
+  "checks": {
+   "points": 40,
+   "points_expected": 40,
+   "lines": 40,
+   "points_per_line": [
+    4
+   ],
+   "lines_per_point": [
+    4
+   ],
+   "pairs_on_two_lines": 0,
+   "collinear_pairs": 240,
+   "ok": true
+  },
+  "LP_A": {
+   "value": 10.0,
+   "exact": "10",
+   "q2_plus_1": 10,
+   "primal_uniform_x": 0.25,
+   "uniform_objective": 10.0,
+   "dual_certificate": "y_L = 1/(q+1) for every line: each point lies on q+1 lines, so every point constraint is tight; dual objective = #lines/(q+1) = q^2+1",
+   "integral": false,
+   "max_dev_from_01": 0.3333333333333337,
+   "support_size_of_lp_optimum": 10,
+   "status": 0
+  },
+  "LP_C": {
+   "value": 10.0,
+   "exact": "10",
+   "q2_plus_1": 10,
+   "uniform_objective": 10.0,
+   "dual_certificate": "y_p = 1/(q+1) for every point satisfies sum_{L\u220bp} y_p = 1, so LP_C >= #lines/(q+1) = q^2+1, and uniform x attains it",
+   "integral": false,
+   "max_dev_from_01": 0.5,
+   "support_size_of_lp_optimum": 10,
+   "status": 0
+  },
+  "theta": {
+   "theta": 10.0,
+   "n": 40,
+   "k": 12,
+   "r": 2.0,
+   "s": -4.0,
+   "primal_objective": 10.0,
+   "primal_min_eig": -4.442765253312874e-17,
+   "primal_max_edge_entry": 0.0,
+   "dual_lambda_max": 10.000000000000012,
+   "spectrum": {
+    "-4.0": 15,
+    "2.0": 24,
+    "12.0": 1
+   },
+   "primal_psd": true,
+   "primal_trace": 1.0,
+   "dual_ok": true,
+   "numeric_sdp": 10.000000000217593,
+   "numeric_gap": 2.1759305468549428e-10,
+   "numeric_iterations": 1500
+  },
+  "alpha_MILP": {
+   "status": "optimal",
+   "value": 7.000000000000024,
+   "proven": true,
+   "dual_bound": 7.000000000000024
+  },
+  "tau_MILP": {
+   "status": "optimal",
+   "value": 10.99999999999994,
+   "proven": true,
+   "dual_bound": 10.99999999999994
+  },
+  "K1_known": 7,
+  "K1_range": null,
+  "K1_note": "K1463: max partial ovoid of W(3,3) is 7 (q^2-q+1), no ovoid",
+  "tau_known": 11,
+  "tau_range": null,
+  "tau_note": "K1465: tau(W(3,3))=11 (360 minimum blocking sets)",
+  "tight": {
+   "LP_A_equals_K1": false,
+   "theta_equals_K1": false,
+   "LP_C_equals_tau": false,
+   "LP_A_equals_theta": true
+  },
+  "closes_K1": false,
+  "closes_tau": false,
+  "seconds": 5.44
+ },
+ "q4": {
+  "q": 4,
+  "field": "GF(4)",
+  "checks": {
+   "points": 85,
+   "points_expected": 85,
+   "lines": 85,
+   "points_per_line": [
+    5
+   ],
+   "lines_per_point": [
+    5
+   ],
+   "pairs_on_two_lines": 0,
+   "collinear_pairs": 850,
+   "ok": true
+  },
+  "LP_A": {
+   "value": 17.0,
+   "exact": "17",
+   "q2_plus_1": 17,
+   "primal_uniform_x": 0.2,
+   "uniform_objective": 17.0,
+   "dual_certificate": "y_L = 1/(q+1) for every line: each point lies on q+1 lines, so every point constraint is tight; dual objective = #lines/(q+1) = q^2+1",
+   "integral": false,
+   "max_dev_from_01": 0.5,
+   "support_size_of_lp_optimum": 17,
+   "status": 0
+  },
+  "LP_C": {
+   "value": 17.000000000000004,
+   "exact": "17",
+   "q2_plus_1": 17,
+   "uniform_objective": 17.0,
+   "dual_certificate": "y_p = 1/(q+1) for every point satisfies sum_{L\u220bp} y_p = 1, so LP_C >= #lines/(q+1) = q^2+1, and uniform x attains it",
+   "integral": false,
+   "max_dev_from_01": 0.3333333333333336,
+   "support_size_of_lp_optimum": 17,
+   "status": 0
+  },
+  "theta": {
+   "theta": 17.0,
+   "n": 85,
+   "k": 20,
+   "r": 3.0,
+   "s": -5.0,
+   "primal_objective": 17.000000000000004,
+   "primal_min_eig": -9.714451465470168e-17,
+   "primal_max_edge_entry": 0.0,
+   "dual_lambda_max": 17.000000000000025,
+   "spectrum": {
+    "-5.0": 34,
+    "3.0": 50,
+    "20.0": 1
+   },
+   "primal_psd": true,
+   "primal_trace": 0.9999999999999998,
+   "dual_ok": true,
+   "numeric_sdp": 17.000000000085624,
+   "numeric_gap": 8.562395237277087e-11,
+   "numeric_iterations": 1500
+  },
+  "alpha_MILP": {
+   "status": "optimal",
+   "value": 17.00000000000001,
+   "proven": true,
+   "dual_bound": 17.00000000000001
+  },
+  "tau_MILP": {
+   "status": "optimal",
+   "value": 17.0,
+   "proven": true,
+   "dual_bound": 17.0
+  },
+  "K1_known": 17,
+  "K1_range": null,
+  "K1_note": "q^2+1: ovoid exists (even q); CIS(W(3,4)) contains t=1, K1472",
+  "tau_known": 17,
+  "tau_range": null,
+  "tau_note": "even q: ovoid is a blocking set, tau=q^2+1=17; K1466",
+  "tight": {
+   "LP_A_equals_K1": true,
+   "theta_equals_K1": true,
+   "LP_C_equals_tau": true,
+   "LP_A_equals_theta": true
+  },
+  "closes_K1": false,
+  "closes_tau": false,
+  "seconds": 25.06
+ },
+ "q5": {
+  "q": 5,
+  "field": "GF(5)",
+  "checks": {
+   "points": 156,
+   "points_expected": 156,
+   "lines": 156,
+   "points_per_line": [
+    6
+   ],
+   "lines_per_point": [
+    6
+   ],
+   "pairs_on_two_lines": 0,
+   "collinear_pairs": 2340,
+   "ok": true
+  },
+  "LP_A": {
+   "value": 26.000000000000014,
+   "exact": "26",
+   "q2_plus_1": 26,
+   "primal_uniform_x": 0.16666666666666666,
+   "uniform_objective": 26.0,
+   "dual_certificate": "y_L = 1/(q+1) for every line: each point lies on q+1 lines, so every point constraint is tight; dual objective = #lines/(q+1) = q^2+1",
+   "integral": false,
+   "max_dev_from_01": 0.4920634920635055,
+   "support_size_of_lp_optimum": 26,
+   "status": 0
+  },
+  "LP_C": {
+   "value": 26.000000000000007,
+   "exact": "26",
+   "q2_plus_1": 26,
+   "uniform_objective": 26.0,
+   "dual_certificate": "y_p = 1/(q+1) for every point satisfies sum_{L\u220bp} y_p = 1, so LP_C >= #lines/(q+1) = q^2+1, and uniform x attains it",
+   "integral": false,
+   "max_dev_from_01": 0.4999999999999976,
+   "support_size_of_lp_optimum": 26,
+   "status": 0
+  },
+  "theta": {
+   "theta": 26.0,
+   "n": 156,
+   "k": 30,
+   "r": 4.0,
+   "s": -6.0,
+   "primal_objective": 26.0,
+   "primal_min_eig": -5.898059818321144e-17,
+   "primal_max_edge_entry": 0.0,
+   "dual_lambda_max": 26.00000000000004,
+   "spectrum": {
+    "-6.0": 65,
+    "4.0": 90,
+    "30.0": 1
+   },
+   "primal_psd": true,
+   "primal_trace": 0.9999999999999998,
+   "dual_ok": true,
+   "numeric_sdp": 26.000000000152443,
+   "numeric_gap": 1.524433912436507e-10,
+   "numeric_iterations": 1500
+  },
+  "alpha_MILP": {
+   "status": "feasible_not_proven",
+   "value": 18.000000000000156,
+   "proven": false,
+   "dual_bound": 25.999999999995396
+  },
+  "tau_MILP": {
+   "status": "feasible_not_proven",
+   "value": 29.000000000000014,
+   "proven": false,
+   "dual_bound": 26.00000000000087
+  },
+  "K1_known": null,
+  "K1_range": [
+   18,
+   25
+  ],
+  "K1_note": "task-provided range [18,25]; K1473: no ovoid (t=1 empty)",
+  "tau_known": null,
+  "tau_range": [
+   27,
+   29
+  ],
+  "tau_note": "task-provided {27,28,29}; K1465 cites the classical odd-q bound tau > q^2+1+(q-1)/3 = 27.33, i.e. tau >= 28",
+  "tight": {
+   "LP_A_equals_K1": false,
+   "theta_equals_K1": false,
+   "LP_C_equals_tau": false,
+   "LP_A_equals_theta": true
+  },
+  "closes_K1": false,
+  "closes_tau": false,
+  "seconds": 50.6
+ }
+}

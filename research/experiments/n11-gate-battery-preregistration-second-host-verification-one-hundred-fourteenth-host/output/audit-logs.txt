@@ -1,0 +1,112 @@
+=== n11 114th host audit log, kit 1 (audit-only) ===
+Date: 2026-12-04. Host: 114th long-term-lane execution, first kit
+of the session. Audit-only (no compiler toolchain, no git binary,
+direct network 403, python3 only, GitHub via the connector API).
+No measurements; everything below is machine-verified arithmetic on
+published bytes only.
+
+--- Section A: session start ---
+Session-start HEAD: ea86bc9d (fast-lane harvest commit, 15:10:44Z;
+the 113th host kits 1-6 were published 14:42-14:59Z and no later
+host had verified them yet, so this session takes the
+second-host-verification role for the 113th chain, starting with
+kit 1).
+
+--- Section B: input integrity ---
+21/21 git blob sha1 checks exact at current HEAD: the 16 shared
+inputs of the 112th kit 2 (unchanged since the 113th publication),
+plus the 113th kit-1 script (8f799c81...), output (a9284abb...),
+audit-log (899e0d51...), and the 112th kit-2 script (dec6ae25...)
+and output (4cd5151d...). 20 unique blobs across 21 entries; the
+r580/r628 input CSVs are byte-identical (shared blob bfaa04c5...,
+byte-compared, not just sha-compared). The 113th script md5
+38ec9da8..., the 113th output md5 6182609a... and its audit-log's
+"28 lines" claim, and the 112th output md5 5ede1d61... are all
+machine-checked.
+
+--- Section C: unchanged re-execution ---
+The 113th kit-1 script was re-executed UNCHANGED twice on this
+host: both runs exit 0 and are byte-identical to the published
+output (md5 6182609a3680f424f597177ac6619640). The 113th kit 1 is
+now a two-host-verified publication; by transitivity the 112th
+kit-2 pre-registrations it verified are re-confirmed on a third
+host.
+
+--- Section D: seventh structural variant ---
+csv.reader quoted-field parsing (no manual comma splits, no
+DictReader); OLS via 2x2 normal equations solved by Gaussian
+elimimation with partial pivoting (no centered sums, no
+statistics.linear_regression); Theil-Sen and repeated-median
+medians via the (s[(n-1)//2]+s[n//2])/2 expression (no
+statistics.median); a divmod-expressed quantile of the same
+published i/j/w convention; math.fsum as the primary summator.
+Reproduces from the 112th published text: OLS 1.1229/-0.01657, TS
+1.1195/-0.01634, LOO env 0.0191, the 50/11/40 row sets, the
+4-artifact anchors (0 mismatch), notes 51/51, the 101-cell ledger
+pred_gate anchor, all 101 per-row cells (t, pred, band, cap
+flags), all 9 bootstrap fit-CI endpoints (MT/LCG64/SplitMix64),
+the 3 fit-LOO ranges, the 3 totals + estimator layers, the 3
+pre-registered bands and falsification thresholds, and the
+648/650 predictions. Reproduces from the 113th published text:
+the sixth-variant model line (OLS/TS/env) and the Siegel RM model
+1.1286/-0.01696, the three RM totals 250.10M/115.91M/242.06M with
+OLS-RM layers 0.09M/0.08M/0.12M and inside-band True x3, and the
+three MT 5000-trial fit-CI pairs [249.50M, 250.81M] / [115.40M,
+116.54M] / [241.34M, 242.95M] with shifts 0.018M/0.002M/0.009M.
+
+--- Section E: new robustness layers (not in the 112th/113th chain) ---
+(a) xorshift64 as a FOURTH generator (Marsaglia triple 13/7/17
+    with a multiplicative output mix), 2000 trials, all three
+    sections: fit-CIs [249.49M, 250.80M] / [115.40M, 116.54M] /
+    [241.33M, 242.94M], max deviation vs the published MT
+    endpoints 0.029M - the fit-CI layer is generator-robust.
+(b) Half-split stability of the 5000-trial MT sensitivity set:
+    first 2500 vs last 2500 trials independently reproduce the
+    full-set endpoints within 0.013M on all three sections - the
+    trial-count layer is not an artifact of one half of the
+    stream.
+(c) Siegel RM jackknife: 36 leave-one-out refits of the repeated
+    median; all 36 x 3 refit totals stay inside the
+    pre-registered envelope bands; max |jackknife RM total -
+    full RM total| = 0.15M.
+
+--- Section F: negative controls ---
+A (tampered r580 third -> per-row ledger anchor), B (tampered
+manifest legal -> 4-artifact cross-check), C (largest battery
+third x3 -> total escapes the falsification band) all re-fire
+under the seventh-variant implementation. New published-text
+controls: D (the 113th published "Siegel RM total 250.10M" is
+tampered to 250.11M - this kit's regex reverifier detects it) and
+E (the 113th published "shift vs published 2000: 0.018M" is
+tampered to 0.081M - detected). D/E prove the reverifier reads
+the published bytes, not a cached copy.
+
+--- Section G: draft bugs caught by this kit's own checks ---
+Three draft bugs were caught before publication by the kit's own
+discipline (each surfaced as a crash or FAILURES line on the
+first run): (1) an operator-precedence bug in the draft xorshift
+index ((x*mix) >> 33 % 36 parsed as >> (33 % 36) with the modulo
+dropped - the generator would have returned 31-bit raw words
+instead of indices); (2) a swapped divmod unpack in the draft
+quantile (the fractional part was int()-cast and used as the
+index); (3) a wrong unique-blob count (18 written for what is
+mechanically 20 unique blobs across the 21 entries). All three
+were fixed before any publication; the fixed script is
+deterministic.
+
+--- Section H: result ---
+FAILURES: 0 in every section. Two consecutive runs of the fixed
+kit are byte-identical (determinism).
+Script: gate-battery-preregistration-second-host-verification-one-hundred-fourteenth-host.py
+  md5 c4eb3696f521559f34f5131bb3894307
+Output: second-host-verification.txt (39 lines)
+  md5 fcc1fbff5c1eb62f492f8ec4c3f21ee8
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. The pre-registrations
+verified here are falsifiable planning predictions only; they are not
+evidence about any verdict, and no measurement has been made on this
+host.

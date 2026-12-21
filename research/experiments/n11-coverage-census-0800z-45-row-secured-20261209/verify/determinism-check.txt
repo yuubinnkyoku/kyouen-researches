@@ -1,0 +1,21 @@
+Determinism check, 0800Z census edition (2026-12-09)
+
+dupkey_ledger_v4.py:
+  run1 -> verify/parser-run1.log
+  run2 -> verify/parser-run2.log
+  cmp parser-run1.log parser-run2.log : byte-identical (rc=0)
+
+class_planner_v4.py:
+  run1 -> verify/planner-run1.log ; outputs copied to /tmp/planner-run1/
+  run2 -> verify/planner-run2.log
+  cmp planner-run1.log planner-run2.log : byte-identical (rc=0)
+  cmp output/class-planner.csv   (run1 copy vs run2) : byte-identical
+  cmp output/closeout-queue.csv  (run1 copy vs run2) : byte-identical
+  cmp output/key-secured-gain.txt (run1 copy vs run2): byte-identical
+
+Snapshot rejoin:
+  cat input/raw-done-snapshot.txt.part{1..5}of5 | cmp - input/raw-done-snapshot.txt
+  : byte-identical (rc=0), 12,285 lines split 2457 x 5
+
+All five parser/planner outputs byte-identical across re-runs from the
+pinned inputs. Same-row gate true conflicts: 0 (both runs).

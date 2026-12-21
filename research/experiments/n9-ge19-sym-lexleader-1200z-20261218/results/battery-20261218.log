@@ -1,0 +1,69 @@
+Phase 1: n=4 quads F=194
+ground truth: max safe size = 7; existsK: 1:S 2:S 3:S 4:S 5:S 6:S 7:S 8:U 9:U 10:U 11:U 12:U 13:U 14:U 15:U 16:U 17:U
+PASS n4_ge1_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=1
+PASS n4_ge1_sym model safe+>=K+lexmin | cnt=1
+PASS n4_ge1_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=1
+PASS n4_ge2_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=3
+PASS n4_ge2_sym model safe+>=K+lexmin | cnt=2
+PASS n4_ge2_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=3
+PASS n4_ge3_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=1
+PASS n4_ge3_sym model safe+>=K+lexmin | cnt=3
+PASS n4_ge3_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=1
+PASS n4_ge4_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=1
+PASS n4_ge4_sym model safe+>=K+lexmin | cnt=4
+PASS n4_ge4_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=1
+PASS n4_ge5_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=2
+PASS n4_ge5_sym model safe+>=K+lexmin | cnt=5
+PASS n4_ge5_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=2
+PASS n4_ge6_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=16
+PASS n4_ge6_sym model safe+>=K+lexmin | cnt=6
+PASS n4_ge6_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=16
+PASS n4_ge7_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=63
+PASS n4_ge7_sym model safe+>=K+lexmin | cnt=7
+PASS n4_ge7_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=63
+PASS n4_ge8_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=93
+PASS n4_ge8_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=102
+PASS n4_ge9_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=75
+PASS n4_ge9_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=64
+PASS n4_ge10_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=43
+PASS n4_ge10_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=45
+PASS n4_ge11_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=24
+PASS n4_ge11_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=24
+PASS n4_ge12_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=18
+PASS n4_ge12_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=18
+PASS n4_ge13_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=10
+PASS n4_ge13_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=10
+PASS n4_ge14_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=9
+PASS n4_ge14_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=9
+PASS n4_ge15_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=3
+PASS n4_ge15_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=3
+PASS n4_ge16_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=0
+PASS n4_ge16_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=0
+n5_ge9_sym: 366 vars, 2454 clauses (base 1549 + LL 905), F=826, bytes=35490, FNV-1a-64 7df64507e07589f4
+LL per sigma: rot90:24v/143c rot180:24v/143c rot270:24v/143c transpose:20v/119c antitranspose:20v/119c vflip:20v/119c hflip:20v/119c
+PASS n5_ge9_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=584 wall=0.029s
+PASS n5_ge9_sym cdcl2.js model safe+>=K+lexmin | cnt=9
+PASS n5_ge9_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=302 wall=0.018s
+PASS n5_ge9_sym minicdcl.js model safe+>=K+lexmin | cnt=9
+n5_ge10_sym: 382 vars, 2517 clauses (base 1612 + LL 905), F=826, bytes=36346, FNV-1a-64 9ffcdfd94733e1bb
+LL per sigma: rot90:24v/143c rot180:24v/143c rot270:24v/143c transpose:20v/119c antitranspose:20v/119c vflip:20v/119c hflip:20v/119c
+PASS n5_ge10_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=1526 wall=0.06s
+PASS n5_ge10_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=1361 wall=0.082s
+n7_ge14_sym: 956 vars, 10547 clauses (base 8682 + LL 1865), F=6364, bytes=168304, FNV-1a-64 93791c4e5f401e0b
+LL per sigma: rot90:48v/287c rot180:48v/287c rot270:48v/287c transpose:42v/251c antitranspose:42v/251c vflip:42v/251c hflip:42v/251c
+PASS n7_ge14_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=53772 wall=1.798s
+PASS n7_ge14_sym cdcl2.js model safe+>=K+lexmin | cnt=14
+PASS n7_ge14_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=3976 wall=0.194s
+PASS n7_ge14_sym minicdcl.js model safe+>=K+lexmin | cnt=14
+n7_ge15_sym: 991 vars, 10686 clauses (base 8821 + LL 1865), F=6364, bytes=170210, FNV-1a-64 bfd182cb61579e61
+LL per sigma: rot90:48v/287c rot180:48v/287c rot270:48v/287c transpose:42v/251c antitranspose:42v/251c vflip:42v/251c hflip:42v/251c
+PASS n7_ge15_sym cdcl2.js verdict+rc === UNSAT | got UNSAT conflicts=319410 wall=14.143s
+PASS n7_ge15_sym minicdcl.js verdict+rc === UNSAT | got UNSAT conflicts=263258 wall=25.339s
+n8_ge15_sym: 1351 vars, 20491 clauses (base 17906 + LL 2585), F=14564, bytes=340771, FNV-1a-64 3ca4a7749237740b
+LL per sigma: rot90:64v/383c rot180:64v/383c rot270:64v/383c transpose:56v/335c antitranspose:56v/335c vflip:64v/383c hflip:64v/383c
+PASS n8_ge15_sym cdcl2.js verdict+rc === SAT | got SAT conflicts=123267 wall=5.229s
+PASS n8_ge15_sym cdcl2.js model safe+>=K+lexmin | cnt=15
+PASS n8_ge15_sym minicdcl.js verdict+rc === SAT | got SAT conflicts=170534 wall=18.902s
+PASS n8_ge15_sym minicdcl.js model safe+>=K+lexmin | cnt=15
+
+BATTERY: 55/55 PASS

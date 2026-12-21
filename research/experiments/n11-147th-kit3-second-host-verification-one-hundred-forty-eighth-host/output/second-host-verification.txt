@@ -1,0 +1,39 @@
+n11 148th host kit 2: second-host verification of the 147th host
+kit 3 (structural closeout chain audit of the window
+(a630ca6c, 451ff71a]) - 9 commits
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  3 entries
+[0.2 own manifest sha256 all match] PASS
+[0.3 shipped live-recol JSON sha256 == pinned constant] PASS
+[1.1 mirror facts: 2 manifest entries, both sha256 pinned] PASS
+[1.2 mirror facts: verifier 2 runs rc=0 byte-identical, output == published] PASS
+[1.3 mirror facts: published output sha256 well-formed] PASS
+[2.1 live window shape (9 commits, bound->head, distinct, order)] PASS  head 451ff71a
+[2.2 live collection head recorded] PASS
+[3.1 commit records live == claimed (9/9, all fields)] PASS
+[3.2 live path-instances] PASS  97
+[4.1 per-commit per-file sums equal recorded stats (9/9)] PASS
+[4.2 window aggregates re-derived from live per-file data] PASS  97 / 29830 / 17
+[5.1 committer dates strictly increasing; author == committer (9/9)] PASS
+[6.1 live parent walks equal claimed parents (9/9, linear chain)] PASS
+[6.2 linear first-parent chain with the bound link] PASS
+[7.1 ancestry: head walk prefix at offset 9, deepest 837be1b9] PASS  837be1b9
+[8.1 blob pins: claimed == API@451ff71a == local git sha1 (5/5)] PASS  5
+[9.N1 tampered per-file addition detected] PASS
+[9.N2 removed path-instance detected] PASS
+[9.N3 swapped dates detected] PASS
+[9.N4 broken parent link detected] PASS
+[9.N5 tampered ancestry position detected] PASS
+[9.N6 wrong blob pin detected] PASS
+[9.N7 tampered window aggregate detected] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit is a structural second-host verification of a repository
+closeout-chain audit only; it performs no game-theoretic
+measurement and makes no claim about any verdict.

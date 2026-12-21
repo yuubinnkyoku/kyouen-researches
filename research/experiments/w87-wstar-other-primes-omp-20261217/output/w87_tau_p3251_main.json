@@ -1,0 +1,251 @@
+{
+  "10": {
+    "p": 3251,
+    "k": 10,
+    "h": 1625,
+    "tau_B": 1487,
+    "max_sat_W": 1486,
+    "elapsed_seconds": 0.0,
+    "verify": {
+      "max_sat": true,
+      "min_unsat": true,
+      "sat_check": {
+        "k": 10,
+        "W": 1486,
+        "empty_pairs": [
+          1620,
+          1623,
+          1625
+        ],
+        "n_empty": 3,
+        "clauses_checked": 53152,
+        "quad_clause_violations": 0,
+        "cnf_clause_violations": 0,
+        "model_sha": "3d7eb30547c7ed42a3340ec542696c7a4bcf2d8af1f6d695f196c1ded6224cb2",
+        "ok": true
+      },
+      "witness_path": "witness/w87_lp_p3251_k10_W1486.json"
+    },
+    "wstar_clauses": 63549,
+    "wstar_pair_vars": 1487,
+    "wstar_conflicts": 226712,
+    "new_at_wstar": {
+      "threshold_pair": 138,
+      "added_clauses": 12,
+      "all_added_contain_threshold_pair": true,
+      "added_pairs_count": 19,
+      "added_pairs": [
+        138,
+        187,
+        188,
+        271,
+        320,
+        363,
+        413,
+        448,
+        463,
+        513,
+        563,
+        638,
+        818,
+        903,
+        945,
+        988,
+        1413,
+        1531,
+        1583
+      ]
+    }
+  },
+  "11": {
+    "p": 3251,
+    "k": 11,
+    "h": 1625,
+    "tau_B": 1472,
+    "max_sat_W": 1471,
+    "elapsed_seconds": 209.27,
+    "verify": {
+      "max_sat": true,
+      "min_unsat": true,
+      "sat_check": {
+        "k": 11,
+        "W": 1471,
+        "empty_pairs": [
+          1620,
+          1624,
+          1625
+        ],
+        "n_empty": 3,
+        "clauses_checked": 52280,
+        "quad_clause_violations": 0,
+        "cnf_clause_violations": 0,
+        "model_sha": "d40c56a61a877fcbb8e86096911de13839dbbbc89b50dd379dcae25d915b28cd",
+        "ok": true
+      },
+      "witness_path": "witness/w87_lp_p3251_k11_W1471.json"
+    },
+    "wstar_clauses": 62798,
+    "wstar_pair_vars": 1472,
+    "wstar_conflicts": 235714,
+    "new_at_wstar": {
+      "threshold_pair": 153,
+      "added_clauses": 238,
+      "all_added_contain_threshold_pair": true,
+      "added_pairs_count": 41,
+      "added_pairs": [
+        153,
+        173,
+        191,
+        303,
+        324,
+        348,
+        362,
+        370,
+        478,
+        495,
+        498,
+        533,
+        617,
+        628,
+        666,
+        673,
+        704,
+        803,
+        823,
+        837,
+        875,
+        930,
+        953,
+        998,
+        1008,
+        1046,
+        1128,
+        1148,
+        1179,
+        1217,
+        1278,
+        1323,
+        1334,
+        1350,
+        1388,
+        1453,
+        1473,
+        1521,
+        1559,
+        1602,
+        1603
+      ]
+    }
+  },
+  "12": {
+    "p": 3251,
+    "k": 12,
+    "h": 1625,
+    "tau_B": 1469,
+    "max_sat_W": 1468,
+    "elapsed_seconds": 54.22,
+    "verify": {
+      "max_sat": true,
+      "min_unsat": true,
+      "sat_check": {
+        "k": 12,
+        "W": 1468,
+        "empty_pairs": [
+          1623,
+          1624,
+          1625
+        ],
+        "n_empty": 3,
+        "clauses_checked": 52242,
+        "quad_clause_violations": 0,
+        "cnf_clause_violations": 0,
+        "model_sha": "c25021bf67676f08b89204e63ccf5daef103724e169165a82f4f8cffa868284d",
+        "ok": true
+      },
+      "witness_path": "witness/w87_lp_p3251_k12_W1468.json"
+    },
+    "wstar_clauses": 62515,
+    "wstar_pair_vars": 1469,
+    "wstar_conflicts": 220959,
+    "new_at_wstar": {
+      "threshold_pair": 156,
+      "added_clauses": 14,
+      "all_added_contain_threshold_pair": true,
+      "added_pairs_count": 21,
+      "added_pairs": [
+        156,
+        193,
+        276,
+        298,
+        496,
+        637,
+        772,
+        781,
+        822,
+        845,
+        927,
+        1044,
+        1079,
+        1204,
+        1277,
+        1322,
+        1393,
+        1396,
+        1470,
+        1533,
+        1615
+      ]
+    }
+  },
+  "13": {
+    "p": 3251,
+    "k": 13,
+    "h": 1625,
+    "tau_B": 11,
+    "max_sat_W": 10,
+    "elapsed_seconds": 0.33,
+    "verify": {
+      "max_sat": true,
+      "min_unsat": true,
+      "sat_check": {
+        "k": 13,
+        "W": 10,
+        "empty_pairs": [
+          1617,
+          1622,
+          1623
+        ],
+        "n_empty": 3,
+        "clauses_checked": 240,
+        "quad_clause_violations": 0,
+        "cnf_clause_violations": 0,
+        "model_sha": "bbe335e6a1aefd8fbc9e11b9455e5a5c68149c457aaa8fee3bc25e8a174d4486",
+        "ok": true
+      },
+      "witness_path": "witness/w87_lp_p3251_k13_W10.json"
+    },
+    "wstar_clauses": 386,
+    "wstar_pair_vars": 12,
+    "wstar_conflicts": 618,
+    "new_at_wstar": {
+      "threshold_pair": 1614,
+      "added_clauses": 86,
+      "all_added_contain_threshold_pair": true,
+      "added_pairs_count": 12,
+      "added_pairs": [
+        1614,
+        1615,
+        1616,
+        1617,
+        1618,
+        1619,
+        1620,
+        1621,
+        1622,
+        1623,
+        1624,
+        1625
+      ]
+    }
+  }
+}

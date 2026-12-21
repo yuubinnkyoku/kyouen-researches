@@ -1,0 +1,52 @@
+{
+ "report": "independent second-session verification (r17-2513 session) of the b=6 column extension witnesses published by the parallel round17-addendum session (commit range after 8a0cf469)",
+ "method": "witness_check.py - catalog-free Fraction-exact geometry pipeline (independent of box_catalog.js), every 4-subset of the witness checked",
+ "verified_at": "2026-12-08T08:28Z",
+ "results": [
+  {
+   "file": "witness_2_6_15_30_fetched.json",
+   "box": [
+    2,
+    6,
+    15
+   ],
+   "size": 30,
+   "distinct": 30,
+   "quads_checked": 27405,
+   "forbidden_quads": 0,
+   "safe": true
+  },
+  {
+   "file": "witness_2_6_17_32_fetched.json",
+   "box": [
+    2,
+    6,
+    17
+   ],
+   "size": 32,
+   "distinct": 32,
+   "quads_checked": 35960,
+   "forbidden_quads": 0,
+   "safe": true
+  },
+  {
+   "file": "witness_2_6_18_33_fetched.json",
+   "box": [
+    2,
+    6,
+    18
+   ],
+   "size": 33,
+   "distinct": 33,
+   "quads_checked": 40920,
+   "forbidden_quads": 0,
+   "safe": true
+  }
+ ],
+ "all_safe": true,
+ "conclusions": [
+  "K_circ(2,6,15) >= 30 (30-pt witness safe: 27405 quads, 0 forbidden) - independently confirmed",
+  "K_circ(2,6,17) >= 32 (32-pt witness safe: 35960 quads, 0 forbidden) - independently confirmed",
+  "K_circ(2,6,18) >= 33 (33-pt witness safe: 40920 quads, 0 forbidden) - independently confirmed"
+ ]
+}

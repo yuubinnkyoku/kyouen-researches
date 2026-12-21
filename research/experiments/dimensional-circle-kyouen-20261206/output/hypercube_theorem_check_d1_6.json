@@ -1,0 +1,76 @@
+{
+ "theorem_check": [
+  {
+   "d": 1,
+   "N": 2,
+   "quads": 0,
+   "forbidden": 0,
+   "rectangles": 0,
+   "forbidden_and_rectangle": 0,
+   "collinear_quads": 0,
+   "mismatches": 0,
+   "rectangles_match_closed_form": true,
+   "status": "PASS"
+  },
+  {
+   "d": 2,
+   "N": 4,
+   "quads": 1,
+   "forbidden": 1,
+   "rectangles": 1,
+   "forbidden_and_rectangle": 1,
+   "collinear_quads": 0,
+   "mismatches": 0,
+   "rectangles_match_closed_form": true,
+   "status": "PASS"
+  },
+  {
+   "d": 3,
+   "N": 8,
+   "quads": 70,
+   "forbidden": 12,
+   "rectangles": 12,
+   "forbidden_and_rectangle": 12,
+   "collinear_quads": 0,
+   "mismatches": 0,
+   "rectangles_match_closed_form": true,
+   "status": "PASS"
+  },
+  {
+   "d": 4,
+   "N": 16,
+   "quads": 1820,
+   "forbidden": 100,
+   "rectangles": 100,
+   "forbidden_and_rectangle": 100,
+   "collinear_quads": 0,
+   "mismatches": 0,
+   "rectangles_match_closed_form": true,
+   "status": "PASS"
+  },
+  {
+   "d": 5,
+   "N": 32,
+   "quads": 35960,
+   "forbidden": 720,
+   "rectangles": 720,
+   "forbidden_and_rectangle": 720,
+   "collinear_quads": 0,
+   "mismatches": 0,
+   "rectangles_match_closed_form": true,
+   "status": "PASS"
+  },
+  {
+   "d": 6,
+   "N": 64,
+   "quads": 635376,
+   "forbidden": 4816,
+   "rectangles": 4816,
+   "forbidden_and_rectangle": 4816,
+   "collinear_quads": 0,
+   "mismatches": 0,
+   "rectangles_match_closed_form": true,
+   "status": "PASS"
+  }
+ ]
+}

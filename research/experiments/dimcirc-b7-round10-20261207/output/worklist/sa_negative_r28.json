@@ -1,0 +1,17 @@
+{
+ "tool": "anneal_2bm_any2.js (r25 fix 2b, 0..3 row-pattern space)",
+ "kind": "SA negative results (heuristic, NOT a proof; decide is long-lane)",
+ "runs": [
+  {"box": [2,8,12], "T": 33, "seed": 12345,  "iters": 8000000, "found": false, "best_viol": 1},
+  {"box": [2,8,12], "T": 33, "seed": 777,   "iters": 8000000, "found": false, "best_viol": 3, "note": "best from session-recorded prog lines; log block lost (disclosed)"},
+  {"box": [2,8,12], "T": 33, "seed": 31337, "iters": 8000000, "found": false, "best_viol": 3},
+  {"box": [2,8,12], "T": 33, "seed": 121212,"iters": 8000000, "found": false, "best_viol": 2},
+  {"box": [2,8,12], "T": 33, "seed": 424242,"iters": 8000000, "found": false, "best_viol": 3},
+  {"box": [2,8,12], "T": 33, "seed": 999983,"iters": 8000000, "found": false, "best_viol": 2},
+  {"box": [2,8,13], "T": 35, "seed": 12345, "iters": 8000000, "found": false, "best_viol": 4, "note": "cap-cell cold, chain v2 continues (cold 777/31337 + full-cover warm)"}
+ ],
+ "prediction_verdict": {
+  "primary_m12_T33_found_at_8M": false,
+  "comment": "round28 pre-reg primary prediction 'm=12 T=33 found at 8M+' REFUTED (heuristic); strengthens (2,8,12) in {32,33} possibility (non-proof)"
+ }
+}

@@ -1,0 +1,59 @@
+Second-host re-parse of the 239th host kit (r5931 third-60M battery,
+class-14170 second gate-decisive-WIN row), executed 2026-12-08
+~21:50Z by a session that is NOT the kit publisher (239th kit
+published in 69f265d7, preregistration a8f1fc83 BEFORE launch).
+
+Kit-side provenance (6/6 fetched-file pins verified, byte-exact):
+
+- README.md, output/r5931.third.A.60000000 (+ .err),
+  output/r5931.third.B.60000000 (+ .err), output/third60m.log
+  fetched from latest main via the GitHub API and sha256-verified
+  against the kit's published MANIFEST-sha256: 6/6 match
+  (parser gate V1, re-runnable).
+- The kit's scripts/ pins were not re-fetched; the parser does
+  not depend on them. The kit's scripts/third_impl.js pin
+  (08ea958ff59c3234...) equals the fleet third pin, and the
+  178th class-14170 lane's own third/third_impl.js on the
+  persistent knowledge mount was sha256-verified equal to that
+  same fleet pin (parser gate V2).
+
+Lane-side provenance (gate evidence, read-only):
+
+- 178th class-14170 lane transcripts on the persistent
+  knowledge mount: r5931 15M pp1-4 (all runlimit), 30M pp1-4
+  (all result=1 @26,656,768 node-exact), r5931.done
+  ("1 26656768 30000000"), r5931.third.A.15000000/.30000000
+  (runlimit:cap), r5931.third.done ("0 30000001 30000000 indef"),
+  input/r5931.input.csv, and the lane log (r5931 measured twice
+  identically by the two drivers of the disclosed double-driver
+  incident 0e902321 - both 30M passes node-exact identical).
+- probe-worklist.csv (fleet pin 202992f5434aeeaa...) row 5931:
+  lo=1152921504606851104, hi=68719476738, legal=104,
+  serving_class=14170.
+
+Parser provenance:
+
+- reparse_239th.py (published alongside this record) is the
+  actual parser executed (py_compile clean, exit 0). It does NOT
+  use the kit's own verify-third60m-239th.py and re-derives the
+  verdict chain from the raw evidence (gates V1-V8).
+
+Honest disclosures:
+
+1. check.py / build.py not run (no repo checkout; standing
+   disclosure).
+2. Scheduled long-term-lane run WITHOUT desktop-app access: the
+   user's computer was unreachable all session. All evidence came
+   from latest main (GitHub API) and the persistent knowledge
+   mount.
+
+Result: REPARSE_BAD=0, all gates PASS (see
+output-reparse-239th-report.txt). r5931 = WIN(1) two-impl: gate
+30M 4/4 node-exact WIN(1) @26,656,768 (after a 15M 4/4 runlimit
+escalation) + kit third-60M A/B pair node-identical WIN(1)
+@31,921,560 (wall 90.22/88.36, clean). The lane's own third @30M
+was runlimit:cap (budget insufficiency, the r989/r1016 pattern;
+not a conflict), which is exactly what the 60M battery resolves.
+
+Standard 11x11 empty board: UNKNOWN. r5931 stays adoption-pending
+scratch; verdict NOT consumed.

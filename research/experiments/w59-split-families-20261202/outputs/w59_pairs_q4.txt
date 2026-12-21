@@ -1,0 +1,11 @@
+w59 pairs q=4 NX=64 |G0|=3840
+pairs total=2016 expected=2016 ok=true
+predicted: tp1 classes=3 ; tp0 classes=4 (per-class sizes as derived)
+tp0c0: count=480 (pred 480 OK) orbits=1 OK stab=8 stab-div=true
+tp0c1: count=480 (pred 480 OK) orbits=1 OK stab=8 stab-div=true
+tp0c2: count=480 (pred 480 OK) orbits=1 OK stab=8 stab-div=true
+tp0c3: count=480 (pred 480 OK) orbits=1 OK stab=8 stab-div=true
+tp1c1: count=32 (pred 32 OK) orbits=1 OK stab=120 stab-div=true
+tp1c2: count=32 (pred 32 OK) orbits=1 OK stab=120 stab-div=true
+tp1c3: count=32 (pred 32 OK) orbits=1 OK stab=120 stab-div=true
+RESULT w59 pairs q=4: ALL PASS ms=9

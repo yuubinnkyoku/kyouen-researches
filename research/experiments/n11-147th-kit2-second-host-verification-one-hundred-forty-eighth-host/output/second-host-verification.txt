@@ -1,0 +1,45 @@
+n11 148th host kit 4: second-host verification of the 147th
+host kit 2 (second-host verification of the 139th host kit 1,
+w3q-both-sides-spectrum-20261206 K1716/K1717, after repair
+commit 105e91b0)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 own manifest covers exactly the payload files] PASS  4 entries
+[0.2 own manifest sha256 all match] PASS
+[1.1 147th kit 2 mirror has 8 files] PASS  8
+[1.2 147th kit 2 manifest has 6 entries] PASS  6 entries
+[1.3 all 6 mirror sha256 match its manifest] PASS  []
+[1.4 147th kit 2 manifest sha256 pin] PASS
+[1.5 147th kit 2 manifest git blob sha1 pin] PASS
+[1.6 147th kit 2 driver script sha256 pin] PASS
+[1.7 147th kit 2 published capture present and pinned] PASS
+[1.8 all 8 mirror git blob sha1 match the live tree pins] PASS  []
+[2.1 139th kit mirror manifest has 31 entries] PASS  31 entries
+[2.2 every manifest file exists in the mirror] PASS  []
+[2.3 all 31 mirror sha256 match the manifest] PASS  []
+[2.4 repaired manifest sha256 pin] PASS
+[2.5 repaired manifest git blob sha1 pin] PASS
+[2.6 all 33 mirror git blob sha1 match the live tree pins] PASS  []
+[2.7 live-trees json sha256 pin] PASS
+[3.1 unchanged 147th driver rc=0 (run 1)] PASS  rc=0
+[3.2 unchanged 147th driver rc=0 (run 2)] PASS  rc=0
+[3.3 determinism (run 1 == run 2)] PASS
+[3.4 live run byte-identical with the 147th host's published capture] PASS  7ccf3372185ee60c...
+[3.5 live run reports ALL GATES PASS (26 gates)] PASS  26 gates
+[4.1 live run re-derived the 139th driver's post-repair capture sha256 on this third host] PASS
+[4.2 live run re-verified the 139th-vs-repaired one-line cross-host diff (32 vs 31 entries)] PASS
+[5.T1 tampered 139th payload rejected by the unchanged 147th driver (rc=1, exactly gates 1.3/4.1/4.2/4.4/4.5/5.2)] PASS  rc=1 fails=['1.3', '4.1', '4.2', '4.4', '4.5', '5.2']
+[5.T2 tampered 147th kit 2 mirror detected by the manifest check] PASS  ['README.md']
+[5.T3 fail-closed self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a W(3,q) incidence-counting and
+ILP-feasibility experiment, the payload repair of its publishing
+kit, and the second-host verification of that repair; it performs
+no game-theoretic measurement and makes no claim about any
+verdict.

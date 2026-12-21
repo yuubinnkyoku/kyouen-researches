@@ -1,0 +1,322 @@
+[
+ {
+  "m": 1,
+  "N": 6,
+  "budget": 0,
+  "pairs": 0,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 0,
+  "k3cols": 0,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 2,
+  "N": 10,
+  "budget": 1,
+  "pairs": 1,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 1,
+  "k3cols": 0,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 3,
+  "N": 13,
+  "budget": 3,
+  "pairs": 3,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 3,
+  "k3cols": 0,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 4,
+  "N": 15,
+  "budget": 5,
+  "pairs": 5,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 2,
+  "k3cols": 1,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 5,
+  "N": 18,
+  "budget": 7,
+  "pairs": 6,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   1
+  ],
+  "u": 1,
+  "uParity": "odd",
+  "allK3": false,
+  "k2cols": 6,
+  "k3cols": 0,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 6,
+  "N": 20,
+  "budget": 9,
+  "pairs": 8,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   8
+  ],
+  "u": 8,
+  "uParity": "even",
+  "allK3": false,
+  "k2cols": 8,
+  "k3cols": 0,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 7,
+  "N": 22,
+  "budget": 11,
+  "pairs": 10,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   4
+  ],
+  "u": 4,
+  "uParity": "even",
+  "allK3": false,
+  "k2cols": 10,
+  "k3cols": 0,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 8,
+  "N": 24,
+  "budget": 13,
+  "pairs": 12,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   4
+  ],
+  "u": 4,
+  "uParity": "even",
+  "allK3": false,
+  "k2cols": 12,
+  "k3cols": 0,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 9,
+  "N": 25,
+  "budget": 15,
+  "pairs": 15,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 9,
+  "k3cols": 2,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 10,
+  "N": 26,
+  "budget": 17,
+  "pairs": 16,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   17
+  ],
+  "u": 17,
+  "uParity": "odd",
+  "allK3": false,
+  "k2cols": 10,
+  "k3cols": 2,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 11,
+  "N": 27,
+  "budget": 19,
+  "pairs": 19,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 7,
+  "k3cols": 4,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 12,
+  "N": 28,
+  "budget": 21,
+  "pairs": 20,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   6
+  ],
+  "u": 6,
+  "uParity": "even",
+  "allK3": false,
+  "k2cols": 8,
+  "k3cols": 4,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 13,
+  "N": 29,
+  "budget": 23,
+  "pairs": 23,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 5,
+  "k3cols": 6,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 14,
+  "N": 30,
+  "budget": 25,
+  "pairs": 25,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 4,
+  "k3cols": 7,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 15,
+  "N": 31,
+  "budget": 27,
+  "pairs": 26,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   24
+  ],
+  "u": 24,
+  "uParity": "even",
+  "allK3": false,
+  "k2cols": 5,
+  "k3cols": 7,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 16,
+  "N": 32,
+  "budget": 29,
+  "pairs": 29,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 2,
+  "k3cols": 9,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 17,
+  "N": 33,
+  "budget": 31,
+  "pairs": 31,
+  "budgetPerfect": true,
+  "slack1": false,
+  "unusedSums": [],
+  "u": null,
+  "uParity": null,
+  "allK3": false,
+  "k2cols": 1,
+  "k3cols": 10,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 18,
+  "N": 34,
+  "budget": 33,
+  "pairs": 32,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   32
+  ],
+  "u": 32,
+  "uParity": "even",
+  "allK3": false,
+  "k2cols": 2,
+  "k3cols": 10,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 19,
+  "N": 35,
+  "budget": 35,
+  "pairs": 34,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   16
+  ],
+  "u": 16,
+  "uParity": "even",
+  "allK3": false,
+  "k2cols": 1,
+  "k3cols": 11,
+  "allK3Slack1ParityCheck": null
+ },
+ {
+  "m": 20,
+  "N": 36,
+  "budget": 37,
+  "pairs": 36,
+  "budgetPerfect": false,
+  "slack1": true,
+  "unusedSums": [
+   17
+  ],
+  "u": 17,
+  "uParity": "odd",
+  "allK3": true,
+  "k2cols": 0,
+  "k3cols": 12,
+  "allK3Slack1ParityCheck": "PASS (odd as proven)"
+ }
+]

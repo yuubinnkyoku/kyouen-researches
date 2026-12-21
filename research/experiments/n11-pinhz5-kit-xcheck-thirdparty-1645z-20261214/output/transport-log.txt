@@ -1,0 +1,34 @@
+X-TRANSPORT (published kit output/ vs durable bank, git blob SHA-1)
+  bank files compared: 79/79 byte-exact
+  added files: output/verify-run1.txt, output/verify-run2.txt
+    (fetched; sha256 re-hashed vs published MANIFEST: PASS)
+X-INPUT (published kit input/ vs local re-derivation, git blob SHA-1)
+  16/16 byte-exact, no fetch needed
+    6 input.csv (r24342, r32524, r44971, r40247, r13404, r12655)
+    5 witness (r2173, r2198, r2197, r935, r2245)
+    5 worklist-lines (r2173-r24342, r2198-r32524-r44971,
+      r2197-r12655, r2245-r13404, r935-r40247)
+  sources: _n11-230th-class5596-lane/input/probe-worklist.csv
+    (sha256 202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa)
+    + partner lane banks (_n11-172nd-class1016-lane,
+    _n11-154th-class23482-lane, _n11-173rd-class6203-lane)
+X-MANIFEST (published MANIFEST-sha256 vs local re-hash)
+  100/100 entries PASS (no stale pins; contrast the 1545z
+  stale-pin FINDING repaired in 392db783)
+X-KIT (published verifier re-run on the assembled local kit)
+  run1: PINHZ5_OK checks=423 BAD=0
+  run2: PINHZ5_OK checks=423 BAD=0
+  run1 == run2 byte-identical
+  run1 == published output/verify-run1.txt (byte-exact)
+  run2 == published output/verify-run2.txt (byte-exact)
+X-BANK (independent, own code scripts/xcheck_pinhz5bank_1645z.py)
+  run1: XCHECKPINHZ5BANK_OK checks=240 BAD=0
+  run2: XCHECKPINHZ5BANK_OK checks=240 BAD=0
+  run1 == run2 byte-identical
+Notes
+  - local fetch of README.md through a text write path introduced CRLF
+    expansion (5530 -> 5544 bytes); repaired with tr -d '\r' and
+    confirmed by the MANIFEST re-hash. Transport artifact of this
+    xcheck environment, not a kit finding.
+  - 11x11 empty-board status: UNKNOWN (unchanged). result=1/2 are
+    per-row df-pn gate results, not board verdicts.

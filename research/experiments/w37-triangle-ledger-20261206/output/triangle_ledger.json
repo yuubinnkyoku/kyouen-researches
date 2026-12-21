@@ -1,0 +1,229 @@
+{
+ "_note": "Triangle ledger: X(m,q) = [sum_planes C(n_plane,3) - C(m(q^2+1),3)]/q is forced by the plane type. An m-ovoid has exactly 400*C(m,3) collinear triples on isotropic lines, so the non-isotropic part is forced too. At m=3,q=7 that is 8100 = 400 + 7700. All 56 unions of three Ebert quadrics reach the same plane type and the same collinear-pair count, but not the same triangle count, so the ledger is strictly finer than the whole plane-type package.",
+ "ebert_quadrics": {
+  "count": 8,
+  "each_is_a_cap": true,
+  "partition": true,
+  "sizes": [
+   50
+  ],
+  "union_of_delta_orbits_plane_type": {
+   "1": {
+    "plane_type": [
+     1,
+     8
+    ],
+    "size": 50
+   },
+   "2": {
+    "plane_type": [
+     9,
+     16
+    ],
+    "size": 100
+   },
+   "3": {
+    "plane_type": [
+     17,
+     24
+    ],
+    "size": 150
+   },
+   "4": {
+    "plane_type": [
+     25,
+     32
+    ],
+    "size": 200
+   },
+   "5": {
+    "plane_type": [
+     33,
+     40
+    ],
+    "size": 250
+   },
+   "6": {
+    "plane_type": [
+     41,
+     48
+    ],
+    "size": 300
+   },
+   "7": {
+    "plane_type": [
+     49,
+     56
+    ],
+    "size": 350
+   }
+  }
+ },
+ "ledger_real_objects": {
+  "complement_of_m6": {
+   "X_formula": 2100,
+   "is_exactly_m_ovoid": true,
+   "iso_C2": 400,
+   "iso_C3": 0,
+   "iso_C3_expected": 0,
+   "iso_hist": {
+    "2": 400
+   },
+   "m": 2,
+   "non_C2": 4550,
+   "non_C2_predicted": 4550,
+   "non_C3": 2100,
+   "noniso_C3_predicted": 2100,
+   "plane_type": [
+    9,
+    16
+   ],
+   "size": 100,
+   "sum_planes_C3": 176400,
+   "sum_planes_C3_formula": 176400,
+   "total_C3": 2100,
+   "total_C3_matches_formula": true
+  },
+  "stored_m2": {
+   "X_formula": 2100,
+   "is_exactly_m_ovoid": true,
+   "iso_C2": 400,
+   "iso_C3": 0,
+   "iso_C3_expected": 0,
+   "iso_hist": {
+    "2": 400
+   },
+   "m": 2,
+   "non_C2": 4550,
+   "non_C2_predicted": 4550,
+   "non_C3": 2100,
+   "noniso_C3_predicted": 2100,
+   "plane_type": [
+    9,
+    16
+   ],
+   "size": 100,
+   "sum_planes_C3": 176400,
+   "sum_planes_C3_formula": 176400,
+   "total_C3": 2100,
+   "total_C3_matches_formula": true
+  },
+  "stored_m6": {
+   "X_formula": 67500,
+   "is_exactly_m_ovoid": true,
+   "iso_C2": 6000,
+   "iso_C3": 8000,
+   "iso_C3_expected": 8000,
+   "iso_hist": {
+    "6": 400
+   },
+   "m": 6,
+   "non_C2": 38850,
+   "non_C2_predicted": 38850,
+   "non_C3": 59500,
+   "noniso_C3_predicted": 59500,
+   "plane_type": [
+    41,
+    48
+   ],
+   "size": 300,
+   "sum_planes_C3": 4927600,
+   "sum_planes_C3_formula": 4927600,
+   "total_C3": 67500,
+   "total_C3_matches_formula": true
+  }
+ },
+ "m3_forced_ledger": {
+  "X_total_collinear_triples": 8100,
+  "iso_C2_forced": 1200,
+  "on_isotropic_lines": 400,
+  "on_nonisotropic_lines": 7700,
+  "plane_type": [
+   17,
+   24
+  ],
+  "size": 150,
+  "sum_planes_C3": 608000
+ },
+ "model": {
+  "lines_isotropic": 400,
+  "lines_nonisotropic": 2450,
+  "lines_total": 2850,
+  "points": 400,
+  "points_per_line": [
+   8
+  ]
+ },
+ "unions_of_three_ebert_quadrics": {
+  "all_iso_C2": [
+   1508,
+   1515,
+   1529,
+   1536,
+   1543,
+   1550,
+   1557,
+   1564,
+   1571,
+   1578,
+   1585,
+   1592,
+   1599,
+   1620,
+   1627
+  ],
+  "all_plane_type_17_24": true,
+  "all_size_150": true,
+  "all_total_C3_equal_8100": [
+   8100
+  ],
+  "any_equal_400": false,
+  "any_is_3_ovoid": false,
+  "count": 56,
+  "distinct_iso_histograms": 56,
+  "iso_C3_values": [
+   1008,
+   1024,
+   1026,
+   1034,
+   1036,
+   1044,
+   1070,
+   1072,
+   1082,
+   1092,
+   1096,
+   1098,
+   1100,
+   1102,
+   1104,
+   1108,
+   1110,
+   1112,
+   1118,
+   1126,
+   1128,
+   1130,
+   1140,
+   1144,
+   1146,
+   1150,
+   1154,
+   1156,
+   1164,
+   1168,
+   1170,
+   1176,
+   1178,
+   1180,
+   1186,
+   1198,
+   1216,
+   1218,
+   1230,
+   1250,
+   1252,
+   1256
+  ]
+ }
+}

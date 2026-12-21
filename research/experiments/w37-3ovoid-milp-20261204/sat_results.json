@@ -1,0 +1,44 @@
+{
+ "note": "SAT attack. Bounds are enforced by killing the child process; a killed run is UNKNOWN, never UNSAT.",
+ "runs": [
+  {
+   "k": 2,
+   "solver": "cadical195",
+   "encoding": "seqcounter",
+   "budget_seconds": 60.0,
+   "command": "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe sat_attempt.py --solver cadical195 --encoding seqcounter --k 2",
+   "seconds": 60.98,
+   "status": "UNKNOWN",
+   "killed": true,
+   "reason": "hard-killed at the 60s wall-clock budget; the child never returned. UNKNOWN, not UNSAT.",
+   "child_report_before_kill": {
+    "solver": "cadical195",
+    "k": 2,
+    "expected_size": 100,
+    "pysat_version": "1.9.dev25",
+    "encoding": "seqcounter",
+    "budget_seconds": 150.0,
+    "n_clauses": 19201,
+    "n_vars": 10000,
+    "seconds_encoding": 0.21,
+    "size_constraint_implied": "global size row omitted: summing the 400 line equalities counts each point 8 times, so |S| = 1200/8 = 150 automatically",
+    "status": "RUNNING"
+   },
+   "purpose": "positive control: prove the SAT encoding/solver plumbing can find a known-feasible object (a 2-ovoid)",
+   "control_passed": false
+  },
+  {
+   "k": 3,
+   "solver": "cadical195",
+   "encoding": "seqcounter",
+   "budget_seconds": 150.0,
+   "command": "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe sat_attempt.py --solver cadical195 --encoding seqcounter --k 3",
+   "seconds": 150.1,
+   "status": "UNKNOWN",
+   "killed": true,
+   "reason": "hard-killed at the 150s wall-clock budget; the child never returned. UNKNOWN, not UNSAT.",
+   "purpose": "the actual 3-ovoid question"
+  }
+ ],
+ "main_outcome": "UNKNOWN"
+}

@@ -1,0 +1,36 @@
+[0] input integrity: 13/13 git blob sha1 checks exact at current HEAD;
+    113th kit-3 script/output md5 and 112th kit-4 output md5 machine-checked
+[1] unchanged re-execution x2 of the 113th kit-3 script: both byte-identical
+    to the published output (md5 7a587b061213c20840f554c55f54ee90, exit 0 both times)
+[2] eighth structural variant: model OLS 1.1229 -0.01657; waves 28+9; actual 9-row total 47.00M; fresh sum 54514975; history min 1870383 / median 5760788 / max 17033104 / caps 5/28
+[3] 112th kit-4 published output regex-parsed: model line, history stats,
+    actual total, fresh sum, 9 quantile positions, 3/3 RNG band lines with
+    verdicts, percentile note, retro cap-count all match the eighth variant
+[4] 113th kit-3 published output regex-parsed: sixth-variant [2] line,
+    xorshift64 band, MT 5000-trial line, exact-Fraction tail all match the
+    eighth-variant recomputation (Decimal cross-check to 1e-12)
+[5] new layers: (a) fifth RNG xoshiro256**: P5 36.8M P95 79.5M P0.5 28.9M P99.5 91.6M -> actual 47.00M INSIDE
+    (b) history-LOO retro sensitivity: 28 refits, P5 range [35.3M, 39.6M], P95 range [74.7M, 82.0M], actual 47.00M inside all 28 core bands
+    (c) percentile-rank stability: actual at percentiles ['21.6', '20.9', '20.8', '21.5'] of the MT retro-prediction for trial counts 1000/2000/5000/10000 (spread 0.8)
+    (d) Decimal tail: P(X>=4) = 0.0599888320464725346221838360075222024142724094032040308069606 (60-digit context) ~= 0.059988832, published float 0.0600, exact Fraction 22663900625/377801998336
+[6] negative controls A/B re-fired under the eighth variant; new published-text
+    controls C (112th actual 47.00M->48.00M) and D (113th xorshift P5 36.8M->46.8M)
+    both detected
+
+FAILURES: 0
+
+Second-host verification of the 113th kit 3 stands: unchanged re-execution
+byte-identical, every number in both published layers reproduced by an eighth
+structural variant (regex parsing, Kahan covariance OLS, exact-Fraction
+quantile, Decimal tail), and four new robustness layers (xoshiro256** fifth
+RNG, history-LOO retro sensitivity 28/28, percentile-rank stability, Decimal
+cross-check) leave the retro verdicts (actual INSIDE under every generator,
+trial count and history refit) intact.
+
+Retrospective validation of the METHOD only; no measurement was made.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping.

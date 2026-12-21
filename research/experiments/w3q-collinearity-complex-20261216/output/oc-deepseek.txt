@@ -1,0 +1,27 @@
+[0m
+> orchestrator · deepseek-v4.1-flash-free
+> orchestrator · deepseek-v4.1-flash-free
+## Verdict per item
+
+**A1 — OK.** `f_{k−1}=L·C(s+1,k)` is right for k≥2 (every ≥2-face sits on a unique line); the k=1 term is *not* `L(s+1)`, so writing `f_0=(s+1)(st+1)` separately is correct. The alternating sum then gives `χ=(st+1)(1−st)`. Verified symbolically.
+
+**A2 — OK, every row checks.** Both computations agree: doily 15−45+15=−15; GQ(2,4) −63; W(3,3) −80; H(3,4) −63; W(3,4) −255; W(3,5) −624; W(3,7) −2400. All equal `(st+1)(1−st)`. No row disagrees.
+
+**A3 — OK; the CM step is correct.** Link is `(t+1)` disjoint `(s−1)`-simplices: table (6,3),(10,5),(12,12),(12,18),(20,30) all verified. For s≥2 the link is disconnected with dim `s−1≥1`, so `H̃_0≠0<dim` ⇒ not CM. "Links of CM complexes are CM" is a standard localization fact, so Λ (pure of dim s, facets=lines) is not CM. Correct as stated.
+
+**A4 — OK algebraically.** `1−(st+1)(1−st)=1−(1−s²t²)=s²t²`. Values 16,64,81,64,256,625,2401 = s²t². Note: `b_1=1−χ` presupposes `H_k=0 (k≥2)`, which is exactly what A5's collapse supplies — internally consistent.
+
+**A5 — OK, numbers consistent; deduction valid with one proviso.** Each row: edges−vertices+1 = b₁ and vertices−edges = χ (both verified). Collapse f-vectors are arithmetically consistent with removing one coface+face per free-face step. Deduction: a simplicial collapse is a homotopy equivalence, and a connected graph ≃ wedge of (E−V+1) circles, so `Λ ≃ ∨_{b₁}S¹` — valid. **Proviso:** each greedy step must be a *genuine* elementary collapse (remove a face together with its unique coface); a partial collapse that stops at dim 1 is still a homotopy equivalence (exhaustiveness is not needed), but an *invalid* greedy step would not be.
+
+**A6 — OK.** Dowker on point–line incidence gives (points side)=Λ, (lines side)=pencil complex ⇒ `Λ ≃ pencil`. Pencil = dual's clique complex because pairwise-concurrent ⇒ concurrent lines: if ℓ₁,ℓ₂,ℓ₃ are pairwise concurrent at three distinct points `p₁₂,p₁₃,p₂₃`, those three are pairwise collinear, so the GQ axiom forces one common line, contradiction. So the step *is* implied by the GQ axioms (equivalently, the dual is a GQ). Consequences Z⊕Z⁶⁴ and Z⊕Z⁸¹ correct.
+
+**A7 — inference OK; cap numbers not hand-verified.** W(3,3)≇Q(4,3) is a genuine non-isomorphism (they are duals, non-self-dual), and A6 gives homotopy equivalence, so "Λ's homotopy type does not reconstruct the GQ" is valid. Q(4,3) having 10-caps is right (W(3,3) has spreads ⇒ Q(4,3) has ovoids, size q²+1=10); W(3,3) has no ovoid (q=3 odd) so max cap <10. I could not hand-check "36" nor whether W(3,3)'s max cap is 7 vs 6 — treat both as **reported, unverified**.
+
+## Most serious issues (first = worst)
+1. **W(3,7) b₁=2401 is extrapolated, not computed** — it is absent from A4's computed set *and* from A5's collapse table. Stated as fact; it is an assumption.
+2. **"H_k=0, no torsion" is asserted in A4 for the four small boards but really follows from A5's collapse**, not from independent homology computation. Fine for those boards, but A4's framing ("exact homology") overstates for the uncomputed boards.
+3. **A5's greedy validity is load-bearing and unstated** — the result is only a homotopy equivalence if every step is a true free-face collapse.
+4. **A7's "36" and "7" are unverified** specifics; the argument survives without them.
+
+## One next experiment
+Fully implement the greedy free-face collapse on W(3,4), W(3,5), W(3,7) with a freeness check per step, record the terminal f-vector, and confirm `edges−vertices+1=s²t²` for *all* boards (not just ≤W(3,5)). This upgrades the W(3,7) b₁ from extrapolation to proof and settles whether the "collapse-to-a-graph" phenomenon is universal for GQ(s,t).

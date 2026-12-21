@@ -1,0 +1,10 @@
+2026-12-16 12:58:48 GATEESC1250Z_START pid=6487 deadline=1797428628 bin=36542394eb3f7ab0 third=08ea958ff59c3234 claim=2b3068f3
+12:59:10 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+12:59:10 GATE_START r3326 cap=40000000 (4 fresh-cold passes)
+2026-12-16 13:01:02 ENV_RESET_DEATH record: execution environment reset at ~12:59-13:0xZ killed battery pid=6487 mid r3326 40M pp-pass (k18cal PASS retained, bank intact); relaunching same claimed battery (claim 2b3068f3), resume-safe per-pass markers
+2026-12-16 13:01:03 GATEESC1250Z_START pid=245 deadline=1797429062 bin=36542394eb3f7ab0 third=08ea958ff59c3234 claim=2b3068f3
+13:01:03 GATE_START r3326 cap=40000000 (4 fresh-cold passes)
+13:05:26 r3326 cap=40000000 4/4 node-exact result=2 nodes=30494320 -- ESC_RESOLVED, CROSS_IMPL_AGREE (third result=2 nodes=36263631 cap=40000000)
+13:05:26 GATE_START r3310 cap=40000000 (4 fresh-cold passes)
+13:11:02 r3310 cap=40000000 4/4 node-exact result=1 nodes=35015097 -- ESC_RESOLVED, CROSS_IMPL_AGREE (third result=1 nodes=42089949 cap=60000000)
+2026-12-16 13:11:02 GATEESC1250Z_DONE

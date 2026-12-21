@@ -1,0 +1,6 @@
+=== mutation test (MMAX=200000 baseline vs 4 mutations) ===
+m1 (minWindow5 returns lo+1): KILLED — slack hists shift by +1, minSlackByType +1, lowSlackCount 36->0
+m2 (ndiag transform u=x+y,v=x+y): KILLED — slack hists completely different
+m3 (failure condition n===d): KILLED — oddFailures/evenFailures 4->0
+m4 (residue key z -> -z): KILLED by built-in assertion 'L1 parity violated' (exit 1)
+baseline hashes: summary 23696af60bd9f580 odd b5d9b4ea20cf77b6 even ee6bde5de80b9950 (sha256 head16)

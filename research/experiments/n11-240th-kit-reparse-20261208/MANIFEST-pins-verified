@@ -1,0 +1,61 @@
+Second-host re-parse of the 240th host kit (r1019 indef-100M
+battery, class-25835 gate-indef-30m row), executed 2026-12-08
+~21:55Z by a session that is NOT the kit publisher (240th kit
+published in a847c45c, preregistration 8163fa85 BEFORE launch).
+
+Kit-side provenance (16/16 evidence pins verified, byte-exact):
+
+- All 16 non-script kit files (README, both input CSVs,
+  battery100m.log, the full k18cal chain, r1019 100M gate
+  pp1-4, r1019.done, third A/B raws, r1019.third.done) fetched
+  from latest main via the GitHub API and sha256-verified against
+  the kit's published MANIFEST-sha256: 16/16 match (parser gate
+  V1, re-runnable).
+- The kit's 2 script pins (battery100m_r1019.sh,
+  verify-indef100m-240th.py) were not re-fetched; the parser does
+  not depend on them.
+
+Cross-kit provenance (gate V8):
+
+- The in-lane r1019 record (gate 15M/30M 4/4 runlimit, third A
+  runlimit:cap @30M) was cross-checked against the 241st kit's
+  pinned raws (raw-gate-passes parts, raw-third.txt), whose
+  sha256 pins are published in the 241st kit MANIFEST and were
+  verified byte-exact in this session's 241st re-parse (259b0c74).
+- probe-worklist.csv (fleet pin 202992f5434aeeaa...) row 1019:
+  lo=1152921504607928320, hi=34359740416, legal=90,
+  serving_class=25835.
+
+Parser provenance:
+
+- reparse_240th.py (published alongside this record) is the
+  actual parser executed (py_compile clean, exit 0). It does NOT
+  use the kit's own verify-indef100m-240th.py and re-derives the
+  verdict chain from raw evidence (gates V1-V8).
+
+Honest disclosures:
+
+1. The kit log shows a first BATTERY100M_START at 19:33:34Z
+   (pid 2085) with no completion lines, then a second start at
+   19:48:45Z (pid 276) that completed cleanly (4/4 node-exact
+   19:52:54Z, third pair 20:12:27Z, ALL_COMPLETE). This matches
+   the disclosed ~19:47Z env-reset interruption pattern; the
+   second run re-verified k18cal before measuring.
+2. check.py / build.py not run (no repo checkout; standing
+   disclosure).
+3. Scheduled long-term-lane run WITHOUT desktop-app access: the
+   user's computer was unreachable all session. All evidence came
+   from latest main (GitHub API) and the persistent knowledge
+   mount.
+
+Result: REPARSE_BAD=0, all gates PASS (see
+output-reparse-240th-report.txt). r1019 = WIN(1) two-impl @100M:
+gate 4/4 node-exact WIN(1) @32,535,891 + third A/B pair
+node-identical WIN(1) @39,178,595 (wall 581.11/589.57, clean).
+The lane's own 30M records are runlimit (budget insufficiency,
+the r985/r1009 pattern; not a conflict), which is exactly what
+this 100M battery resolves. Consistent with the 241st kit README
+and the 2100Z census row-secured confirmation of class 25835.
+
+Standard 11x11 empty board: UNKNOWN. r1019 stays adoption-pending
+scratch; verdict NOT consumed.

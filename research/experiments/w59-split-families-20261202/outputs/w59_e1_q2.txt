@@ -1,0 +1,11 @@
+w59 e1 q=2 NP=15 NX=8 NH=7 |G0|=48
+E1 triples total=168 expected=168 ok=true
+p00: count=24 (pred 24 OK) orbits=1 (pred 1 OK) sizes={"24":1} (pred {"24":1} OK) stab=2 stabOK=true
+p01: count=24 (pred 24 OK) orbits=1 (pred 1 OK) sizes={"24":1} (pred {"24":1} OK) stab=2 stabOK=true
+s1: count=24 (pred 24 OK) orbits=1 (pred 1 OK) sizes={"24":1} (pred {"24":1} OK) stab=2 stabOK=true
+s0: count=0 (predicted 0) OK
+d2: count=24 (pred 24 OK) orbits=1 (pred 1 OK) sizes={"24":1} (pred {"24":1} OK) stab=2 stabOK=true
+d1: count=48 (pred 48 OK) orbits=1 (pred 1 OK) sizes={"48":1} (pred {"48":1} OK) stab=1 stabOK=true
+d0: count=24 (pred 24 OK) orbits=1 (pred 1 OK) sizes={"24":1} (pred {"24":1} OK) stab=2 stabOK=true
+d0: classes=1 per-class orbits=[1] class-counts=[24] bijection=OK
+RESULT w59 e1 q=2: ALL PASS ms=6

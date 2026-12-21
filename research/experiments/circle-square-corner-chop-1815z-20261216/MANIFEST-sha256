@@ -1,0 +1,7 @@
+MANIFEST-sha256 — circle-square-corner-chop-1815z-20261216
+kit: research/experiments/circle-square-corner-chop-1815z-20261216/
+scripts/circle_square_corner_chop.js: ea8bb711c906be9b11247943eefe52e9d8a271e1b529b2c6e8f8ca4d44bd8b5b
+output/log.json: e0766c25ff915563b9905c15ee452929f5a36e83fa3924015a4c4e0c47c9343f
+README.md: ac6e0a6f9b4e916c4cd320abde67e8ebef932130ea44530cd9ada6d58c4d62cf
+repro: 4+2 runs allPass=true checks=11, content-identical (diff = meta.generated timestamp + per-check ms only)
+note: atanBounds uses directed rounding (certified pi interval; removes the K2538 1720z-xcheck pi-lower-bound erratum class) and Lemma A is proved for all k (sorted-prefix argument; tail closed for ALL n>2000)

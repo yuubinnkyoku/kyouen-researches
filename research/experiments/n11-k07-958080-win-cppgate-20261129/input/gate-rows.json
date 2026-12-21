@@ -1,0 +1,54 @@
+{
+ "anchors": {
+  "anchor-af039": {
+   "budget": "30000000",
+   "expected": "89,30000000,2,19234232",
+   "input_pin": "e51a3c9de08c62a54d80547c520876af4245394d05e37bbebf01d74204f64691"
+  },
+  "anchor-aj001": {
+   "budget": "30000000",
+   "expected": "84,30000000,2,5156075",
+   "input_pin": "2f6daea5ca3b3fe6b7713c8d450af3f3c9f203acacb8a1340255d8e8f656496c"
+  },
+  "anchor-at2m": {
+   "budget": "2000000",
+   "expected": "98,2000000,0,2000000",
+   "input_pin": "ecc0299b8142abde201fcc40ea9666dac7368d0888d0600abc717af66ddfe348"
+  }
+ },
+ "declaration": "research/log/2026-11-29-n11-k07-958080-pillars-declaration.md (commit 331daebb)",
+ "escalation_basis": {
+  "commit": "fe6636869fe53aafaf3e91bb1dac86c60f0d8e32",
+  "kit": "n11-k07-958080-15m-reescalation-20261129",
+  "raw_sha256_at15m_p1": "51942f2c1a542f9674c5e48805babb6a7d83d334356bdd84ea886b74de56034a",
+  "raw_sha256_at15m_p2": "51942f2c1a542f9674c5e48805babb6a7d83d334356bdd84ea886b74de56034a"
+ },
+ "gate_source": {
+  "build": "zig 0.13.0 c++ -std=c++20 -O2 (tarball pin d45312e61ebcc48032b77bc4cf7fd6915c11fa16e4aad116b66c9468211230ea)",
+  "built_binary_sha256_disclosed": "6a4971e090e576a7824607a30aeab291436fdc18e9142b0a16752b202e11b41a (built pre-declaration from the pinned sources; runs executed after publication; binary sha is host-dependent bookkeeping - byte-identical to the k06 adoption G1 live-gate build on this same host; the k06 pillars host produced a6ea68c4 from the same pins, earlier hosts 0131b0f7 / 636094e6 / b04ecdb0 / 39c70d65)",
+  "kyouen_dfpn_root.cpp": "9193f5b6065e0fbcad2ef7c65f386187701cafa1f5b718cc35a5cbb0d138f92e",
+  "kyouen_residual_micro.hpp": "5976935dcfccb9b5a26fa68f8de20868ce45363dd8c372dcd67d9b841167e7f5",
+  "n11_s5_quarantine.hpp": "2e36d69481fafcde7aede8ae4fedf3d5477f91ee9846bcd4ae2975f32a4ba1a5"
+ },
+ "head_basis": {
+  "cache": "merged-exact-s5-chain-plus-k06-957713-15m-20261129.cache",
+  "loss": 6682,
+  "rows": 6914,
+  "sha256_prefix": "30c2e418",
+  "target_absent_from_head": true,
+  "win": 232
+ },
+ "schema": "n11-k07-958080-cppgate-rows-v1",
+ "status_guard": "pillar bookkeeping only; NO verdict consumed; 11x11 UNKNOWN",
+ "targets": {
+  "k07": {
+   "budget": "15000000",
+   "class_index": 34269,
+   "expected": "76,15000000,1,4701704",
+   "input_pin": "6ab85ee01f98a9cd9d80fe927fbd4aba430decf3d5256a777addcf683de194ad",
+   "key": "1152921508919640064:68719476736",
+   "legal": 76,
+   "s5_index": 958080
+  }
+ }
+}

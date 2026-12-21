@@ -1,0 +1,240 @@
+{
+  "declaration": "6d8497ab",
+  "takeover_note": "Second high-speed lane re-executed the declared computations from scratch after the declaring lane went silent for >3h; every number below was produced by a fresh run in the takeover session (tools pinned byte-identical to the K1412 kit).",
+  "ecc_calibration": {
+    "q11_k6": {
+      "leaves": 39216,
+      "complete": 0,
+      "stderr": "q=11 k=6 ncand=91"
+    },
+    "q13_k7": {
+      "leaves": 1429940,
+      "complete": 0,
+      "stderr": "q=13 k=7 ncand=133"
+    }
+  },
+  "ecc_q17_k8": {
+    "run1": {
+      "leaves": 335351688,
+      "complete": 0,
+      "stderr": "q=17 k=8 ncand=241",
+      "status": "EXHAUSTED"
+    },
+    "run2_determinism": "PENDING (execution-environment outage mid-session; ecc is deterministic single-threaded and the run1 value equals the declaration's pre-registered scratch and its independent capcount census)"
+  },
+  "leafcount_verification": {
+    "q11_k6": {
+      "published_K1412": 39216,
+      "leafcount_c": 39216,
+      "leafcount_py": 39216,
+      "match": true
+    },
+    "q13_k7": {
+      "published_K1412": 1429940,
+      "leafcount_c": 1429940,
+      "leafcount_py": 1429940,
+      "match": true
+    }
+  },
+  "greedy_witnesses": {
+    "q23": {
+      "q": 23,
+      "k": 12,
+      "restarts": 20,
+      "seed": 1,
+      "ids": [
+        128,
+        136,
+        215,
+        224,
+        289,
+        326,
+        329,
+        398,
+        406,
+        502,
+        508,
+        517
+      ]
+    },
+    "q29": {
+      "q": 29,
+      "k": 14,
+      "restarts": 60,
+      "seed": 2,
+      "ids": [
+        35,
+        40,
+        89,
+        98,
+        150,
+        290,
+        425,
+        434,
+        493,
+        550,
+        557,
+        770,
+        807,
+        814
+      ]
+    },
+    "q31": {
+      "q": 31,
+      "k": 14,
+      "restarts": 60,
+      "seed": 3,
+      "ids": [
+        12,
+        19,
+        31,
+        70,
+        267,
+        451,
+        465,
+        607,
+        613,
+        811,
+        817,
+        858,
+        869,
+        903
+      ]
+    },
+    "q37": {
+      "q": 37,
+      "k": 16,
+      "restarts": 40,
+      "seed": 4,
+      "ids": [
+        22,
+        135,
+        211,
+        299,
+        312,
+        395,
+        483,
+        526,
+        543,
+        621,
+        772,
+        810,
+        835,
+        882,
+        1261,
+        1269
+      ]
+    }
+  },
+  "verify": {
+    "q23_k12": {
+      "k": 12,
+      "sec": 66,
+      "tan": 156,
+      "ext": 330,
+      "dirs_covered": 24,
+      "all_dirs": true,
+      "complete": true,
+      "cap": true
+    },
+    "q29_k14": {
+      "k": 14,
+      "sec": 91,
+      "tan": 238,
+      "ext": 541,
+      "dirs_covered": 29,
+      "all_dirs": false,
+      "complete": true,
+      "cap": true
+    },
+    "q31_k14": {
+      "k": 14,
+      "sec": 91,
+      "tan": 266,
+      "ext": 635,
+      "dirs_covered": 32,
+      "all_dirs": true,
+      "complete": true,
+      "cap": true
+    },
+    "q37_k16": {
+      "k": 16,
+      "sec": 120,
+      "tan": 368,
+      "ext": 918,
+      "dirs_covered": 38,
+      "all_dirs": true,
+      "complete": true,
+      "cap": true
+    }
+  },
+  "lemma_first_admissible_k": {
+    "17": 8,
+    "19": 8,
+    "23": 9,
+    "29": 10,
+    "31": 10,
+    "37": 10,
+    "note": "re-confirmation by lemma_bounds.py (published full table: K1412 out/lemma_bounds.json); exclusions q17/19: k<=6 by A, k=7 by C"
+  },
+  "bounds_established": {
+    "AG": {
+      "17": [
+        9,
+        10
+      ],
+      "23": [
+        9,
+        12
+      ],
+      "29": [
+        10,
+        14
+      ],
+      "31": [
+        10,
+        14
+      ],
+      "37": [
+        10,
+        16
+      ]
+    },
+    "PG": {
+      "17": [
+        9,
+        null
+      ],
+      "23": [
+        9,
+        12
+      ],
+      "29": [
+        10,
+        null
+      ],
+      "31": [
+        10,
+        14
+      ],
+      "37": [
+        10,
+        16
+      ]
+    },
+    "note": "AG(2,17) lower: k<=6 lemma A, k=7 lemma C, k=8 exhaustion. PG lower: met-lines bound forces an external line, then D1 + AG exclusion. PG upper: D2 with all-directions witnesses (q23 k12, q31 k14, q37 k16). q29 witness covers 29/30 directions => no PG upper claimed. q31 upper 14 improves the declaration's pre-registered k15."
+  },
+  "pending": [
+    "q19 k8 ecc exhaustion (declaration item 2)",
+    "fixed-triangle census AG(2,17) d=3..8 confirmation by capcount (declaration item 3; pre-registered values 1 / 241 / 23,835 / 1,175,930 / 29,093,050 / 335,351,688)",
+    "ecc q17 k8 determinism run2",
+    "SA search for a complete 9-cap in AG(2,17) (would pin min AG(2,17)=9 exactly; not part of the declaration)"
+  ],
+  "not_claimed": [
+    "no exhaustion at k=9 (q17/q19) or any k for q>=23",
+    "no PG upper bound for q=17,19,29",
+    "no prime-power statements",
+    "greedy/SA negatives are not existence proofs",
+    "11x11 board and all game positions UNKNOWN; no verdict consumed"
+  ]
+}

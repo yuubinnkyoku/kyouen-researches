@@ -1,0 +1,50 @@
+{
+ "a5_sum_identities": {
+  "n_prime_powers": 27,
+  "pass": true
+ },
+ "a6_dichotomy": {
+  "bad": [],
+  "pass": true
+ },
+ "a7_even_counts": {
+  "4": [
+   2520,
+   2520
+  ],
+  "8": [
+   686784,
+   686784
+  ]
+ },
+ "a7_even_counts_pass": true,
+ "phase": "p4",
+ "q16_sample": {
+  "N_arcs": 3000,
+  "T3": 3000,
+  "T4": 0,
+  "T5": 126000,
+  "T6": 504000,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "pass": true,
+  "q": 16
+ },
+ "q32_sample": {
+  "N_arcs": 1000,
+  "T3": 1000,
+  "T4": 0,
+  "T5": 90000,
+  "T6": 840000,
+  "bad_dcollinear": 0,
+  "bad_ddist": 0,
+  "bad_delta_avoid": 0,
+  "bad_hist": 0,
+  "bad_pairs": 0,
+  "pass": true,
+  "q": 32
+ }
+}

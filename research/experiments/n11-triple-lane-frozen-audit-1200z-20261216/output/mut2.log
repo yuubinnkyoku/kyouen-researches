@@ -1,0 +1,12 @@
+FROZEN_AUDIT_START lanes=3 mount=/tmp/mutstage
+LANE 8816 rows 2612..2667
+INFO 8816 inflight r2633: 0 files, 0 partial-without-replay_done []
+LANE 10237 rows 3060..3115
+INFO 10237 inflight r3077: 9 files, 0 partial-without-replay_done []
+LANE 8247 rows 2556..2611
+BAD 8247-r2558-third-pair-node-identical@15000000 
+INFO 8247 inflight r2596: 10 files, 0 partial-without-replay_done []
+FROZEN_AUDIT_OK PASS=3090 BAD=1
+SUMMARY 8816 gate_done=21 third_done=21
+SUMMARY 10237 gate_done=18 third_done=17
+SUMMARY 8247 gate_done=41 third_done=40

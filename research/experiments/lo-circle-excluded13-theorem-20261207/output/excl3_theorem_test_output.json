@@ -1,0 +1,2792 @@
+{
+ "summary": {
+  "population": {
+   "QMAX": 8,
+   "R2MAX": 100,
+   "note": "identical enumeration to K1828/K1829"
+  },
+  "counts": {
+   "lo_circles": 211,
+   "hi_circles": 18184
+  },
+  "lo_m_census": {
+   "2": 12,
+   "4": 107,
+   "6": 8,
+   "8": 70,
+   "12": 7,
+   "16": 7
+  },
+  "tangent_lo_m_values": {
+   "2": 12,
+   "4": 8,
+   "6": 8,
+   "8": 0,
+   "12": 2,
+   "16": 0
+  },
+  "lo": {
+   "checked_tangent_free_m5plus": 82,
+   "checked_tangent_m5plus": 10,
+   "violations": {
+    "tangent_ue_equivalence": 0,
+    "odd_m": 0,
+    "tangent_parity": 0,
+    "class_sizes": 0,
+    "corners": 0,
+    "spectrum": 0,
+    "m1_iff_ue": 0,
+    "m4_corner": 0,
+    "check0_brute_vs_quad": 0
+   }
+  },
+  "check0": {
+   "circles_brute_validated": 185,
+   "note": "brute sweep n<=spanD+3 vs complete quad spectrum, containment"
+  },
+  "m8_lo": {
+   "count": 70,
+   "tangent": 0
+  },
+  "m8_lo_spectra": [
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 5,
+    "hasTangent": false,
+    "span": 4,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 10,
+    "hasTangent": false,
+    "span": 6,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 13,
+    "hasTangent": false,
+    "span": 6,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 17,
+    "hasTangent": false,
+    "span": 8,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 20,
+    "hasTangent": false,
+    "span": 8,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 26,
+    "hasTangent": false,
+    "span": 10,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 29,
+    "hasTangent": false,
+    "span": 10,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 34,
+    "hasTangent": false,
+    "span": 10,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 37,
+    "hasTangent": false,
+    "span": 12,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 40,
+    "hasTangent": false,
+    "span": 12,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 41,
+    "hasTangent": false,
+    "span": 10,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 45,
+    "hasTangent": false,
+    "span": 12,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 52,
+    "hasTangent": false,
+    "span": 12,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 53,
+    "hasTangent": false,
+    "span": 14,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 58,
+    "hasTangent": false,
+    "span": 14,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 61,
+    "hasTangent": false,
+    "span": 12,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 68,
+    "hasTangent": false,
+    "span": 16,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 73,
+    "hasTangent": false,
+    "span": 16,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 74,
+    "hasTangent": false,
+    "span": 14,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 80,
+    "hasTangent": false,
+    "span": 16,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 82,
+    "hasTangent": false,
+    "span": 18,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 89,
+    "hasTangent": false,
+    "span": 16,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 90,
+    "hasTangent": false,
+    "span": 18,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 1,
+    "a": 0,
+    "b": 0,
+    "p": 97,
+    "hasTangent": false,
+    "span": 18,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 65,
+    "hasTangent": false,
+    "span": 8,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 85,
+    "hasTangent": false,
+    "span": 9,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 125,
+    "hasTangent": false,
+    "span": 11,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 145,
+    "hasTangent": false,
+    "span": 12,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 185,
+    "hasTangent": false,
+    "span": 13,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 205,
+    "hasTangent": false,
+    "span": 14,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 221,
+    "hasTangent": false,
+    "span": 14,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 265,
+    "hasTangent": false,
+    "span": 16,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 305,
+    "hasTangent": false,
+    "span": 17,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 365,
+    "hasTangent": false,
+    "span": 19,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 0,
+    "b": 1,
+    "p": 377,
+    "hasTangent": false,
+    "span": 19,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 65,
+    "hasTangent": false,
+    "span": 8,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 85,
+    "hasTangent": false,
+    "span": 9,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 125,
+    "hasTangent": false,
+    "span": 11,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 145,
+    "hasTangent": false,
+    "span": 12,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 185,
+    "hasTangent": false,
+    "span": 13,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 205,
+    "hasTangent": false,
+    "span": 14,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 221,
+    "hasTangent": false,
+    "span": 14,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 265,
+    "hasTangent": false,
+    "span": 16,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 305,
+    "hasTangent": false,
+    "span": 17,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 365,
+    "hasTangent": false,
+    "span": 19,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 0,
+    "p": 377,
+    "hasTangent": false,
+    "span": 19,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 10,
+    "hasTangent": false,
+    "span": 3,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 26,
+    "hasTangent": false,
+    "span": 5,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 34,
+    "hasTangent": false,
+    "span": 5,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 58,
+    "hasTangent": false,
+    "span": 7,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 74,
+    "hasTangent": false,
+    "span": 7,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 82,
+    "hasTangent": false,
+    "span": 9,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 90,
+    "hasTangent": false,
+    "span": 9,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 106,
+    "hasTangent": false,
+    "span": 9,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 122,
+    "hasTangent": false,
+    "span": 11,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 146,
+    "hasTangent": false,
+    "span": 11,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 178,
+    "hasTangent": false,
+    "span": 13,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 194,
+    "hasTangent": false,
+    "span": 13,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 202,
+    "hasTangent": false,
+    "span": 11,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 218,
+    "hasTangent": false,
+    "span": 13,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 226,
+    "hasTangent": false,
+    "span": 15,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 234,
+    "hasTangent": false,
+    "span": 15,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 274,
+    "hasTangent": false,
+    "span": 15,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 298,
+    "hasTangent": false,
+    "span": 17,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 306,
+    "hasTangent": false,
+    "span": 15,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 314,
+    "hasTangent": false,
+    "span": 17,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 346,
+    "hasTangent": false,
+    "span": 15,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 362,
+    "hasTangent": false,
+    "span": 19,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 386,
+    "hasTangent": false,
+    "span": 19,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   },
+   {
+    "q": 2,
+    "a": 1,
+    "b": 1,
+    "p": 394,
+    "hasTangent": false,
+    "span": 15,
+    "single_axis_sums": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     null
+    ],
+    "complete_spectrum": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "spectrum_n32": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ],
+    "kinds_n32_incl0": 7
+   }
+  ],
+  "hi_m8": {
+   "count": 12,
+   "tangent": 0,
+   "records": [
+    {
+     "q": 4,
+     "a": 0,
+     "b": 1,
+     "p": 1105,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 4,
+     "a": 0,
+     "b": 3,
+     "p": 1105,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 4,
+     "a": 1,
+     "b": 0,
+     "p": 1105,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 4,
+     "a": 3,
+     "b": 0,
+     "p": 1105,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 6,
+     "a": 1,
+     "b": 1,
+     "p": 2210,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 6,
+     "a": 1,
+     "b": 3,
+     "p": 3250,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 6,
+     "a": 1,
+     "b": 5,
+     "p": 2210,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 6,
+     "a": 3,
+     "b": 1,
+     "p": 3250,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 6,
+     "a": 3,
+     "b": 5,
+     "p": 3250,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 6,
+     "a": 5,
+     "b": 1,
+     "p": 2210,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 6,
+     "a": 5,
+     "b": 3,
+     "p": 3250,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    },
+    {
+     "q": 6,
+     "a": 5,
+     "b": 5,
+     "p": 2210,
+     "hasTangent": false,
+     "hasUE": true,
+     "complete_spectrum": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "has5": true,
+     "has7": true
+    }
+   ]
+  },
+  "m4_corner_crosstab": {
+   "tangent=1,corner=0,count1=1": 8,
+   "tangent=0,corner=1,count1=1": 99
+  },
+  "m4_lo_total": 107,
+  "out_of_sample": {
+   "definition": "lo circles (q<=2) with 100 < true r^2 <= 400, m >= 5 (NEW circles only)",
+   "new_circles_m5plus": 298,
+   "tangent": 14,
+   "tangent_m_values": {
+    "6": 8,
+    "10": 2,
+    "12": 4
+   },
+   "violations": {
+    "parity": 0,
+    "spectrum": 0,
+    "class": 0,
+    "corner": 0,
+    "tangent_ue": 0,
+    "check0": 0
+   },
+   "m8_tangent_free_new": 218,
+   "m8_tangent": 0,
+   "m8_tangent_free_has5_or_7": 0,
+   "m6_tangent_free": 0,
+   "m6_tangent_free_records": []
+  }
+ },
+ "first_violations": [],
+ "total_violations": 0
+}

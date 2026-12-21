@@ -1,0 +1,47 @@
+PASS V0.manifest-pins 89/91 byte-exact + 2 disclosed 0-byte empty-sha pins
+PASS V1.queue 55 rows 1561..1615 ordered
+PASS V1.facts 55 rows
+PASS V1.facts-vs-input 55/55 field-exact
+PASS V1.k18-input-pin fleet pin 40a6aa78...
+PASS V2.split-linecounts 352+352+352=1056 line-aligned
+PASS V2.gate-4pass-node-exact 55/55 rows derived
+PASS V2.gate-unknown-rows extra=[]
+PASS V2.escalations 11 gate-30M rows=[1564, 1571, 1572, 1585, 1590, 1593, 1594, 1596, 1597, 1604, 1606]
+PASS V2.r1572-gate-indef-30m r1572 30M 4/4 INDET nodes=30,000,000 (budget hit) -> external 100M
+PASS V2.r1564-gate-win-30m r1564 30M 4/4 WIN(1) @26,023,001
+PASS V3.third-pairs 53/53 A/B node-identical @resolving cap (r1564/r1572 external)
+PASS V3.third-unknown-rows extra=[]
+PASS V3.third-line-structure 120 third lines = 43x2 @15M + 9x3 gate-esc + r1610x3 third-esc + r1564x2 + r1572x2
+PASS V3.r1610-third-side-escalation r1610 gate 1 @13,348,106 @15M; third A runlimit @15M -> pair 1 @15,829,793 @30M
+PASS V4.k18cal gate 88,0,15000000,2,2794769 x2 + third 2 @3,206,199 (second 1,825,665)
+PASS V5.csv-header ['row', 'key', 'legal', 'cap', 'verdict', 'nodes', 'third_verdict', 'third_nodes', 'third_cap', 'third_pair']
+PASS V5.csv-vs-rederived 55/55 rows 0 mismatches (53 pairs + r1564/r1572 None)
+PASS V6.aggregate-inlane in-lane WIN=18 LOSS=36 INDET=1
+PASS V6.third-30M third-30M rows=[1571, 1585, 1590, 1593, 1594, 1596, 1597, 1604, 1606, 1610] (9 gate-esc + r1610 third-esc)
+PASS V7.dupkey-intra 0 intra-segment dups
+PASS V7.worklist-pin 202992f5434aeeaa... (fleet copy)
+PASS V7.worklist-vs-facts 55/55 key+legal+serving_class match (all class 15453)
+PASS V7.dupkey-cross-backward vs rows 1..1560: []
+PASS V7.dupkey-forward 11 forward groups: [(1568, 9147, 34767), (1578, 22674, 34812), (1584, 17006, 34138), (1591, 19965, 30026), (1592, 35229, 15402), (1600, 48688, 15446), (1608, 22801, 34849), (1611, 22737, 34848), (1613, 9030, 34306), (1614, 20217, 30541), (1615, 15030, 16609)]
+PASS V7.forward-node-pins r1568 gate 1@11,579,026 third 1@13,702,161; r1578 gate 2@5,342,188 third 2@6,210,000; r1584 gate 2@5,833,289 third 2@6,815,027; r1591 gate 1@5,954,043 third 1@6,941,782; r1592 gate 2@7,835,644 third 2@9,201,207; r1600 gate 1@11,526,355 third 1@13,552,513; r1608 gate 2@7,617,785 third 2@8,803,337; r1611 gate 2@10,603,748 third 2@12,458,404; r1613 gate 1@2,985,233 third 1@3,434,613; r1614 gate 2@10,679,198 third 2@12,636,200; r1615 gate 1@2,080,248 third 1@2,398,693
+PASS V8.log-row-completions every row exactly 1 gate completion; 53 third completions; r1564/r1572 one 'third INDET at 30M' each
+PASS V8.log-generations 19 LANE15453_START lines (README says 19)
+PASS V8.log-first-gen 2026-12-08 07:38:55 LANE15453_START pid=1086 deadline=179672
+PASS V8.log-skip 668 SKIP lines
+PASS V8.log-done 22:11:40 LANE15453_DONE (queue complete)
+PASS V8.log-r1604-interruption 3 escalation lines (17:29:03, 18:12:05, 18:16:07), 1 final completion 2 @25,294,641 node-exact across restarts
+PASS V8.log-k18cal 07:39:41 k18cal OK gate[88,0,15000000,2,2794769] third-pair-prefix-ok
+PASS V8.log-start-rows 55 distinct rows started, all in queue
+PASS V9.verify-report consistent
+PASS V10.r1572-crosskit-pins 12/12 content files byte-identical to the 242nd kit MANIFEST pins (k18cal.pp2.out = 5adcbadc..., the publisher-amended value)
+PASS V10.r1572-gate-100m gate 4/4 node-exact WIN(1) @32,567,492 @100M
+PASS V10.r1572-third-100m third A/B node-identical WIN(1) @38,920,541 @100M
+PASS V10.r1572-k18cal-chain battery k18cal gate x2 + third prefix consistent with the fleet pin
+PASS V10.r1564-crosskit-pins A/B/err 4/4 files byte-identical to the 234rd kit MANIFEST pins
+PASS V10.r1564-third-60m third A/B node-identical WIN(1) @31,268,647 (second 16,296,455) @60M
+PASS V10.third60m-superset first 421B = 234th original (sha 45105295...); +191B = the 22:17:20Z prereg-relaunch SKIP block (4 lines). README's 'verbatim raw copies' is imprecise for this one file -> disclosed as a strict superset, Erratum item
+PASS V10.aggregate-with-external 19 WIN / 36 LOSS / 0 unresolved across all 55 rows (r1572 WIN via 242nd 100M battery, r1564 WIN already gate-decisive + 234th 60M third)
+
+REPARSE_BAD=0
+NOTE ERRATUM (minor): README 'Verbatim raw copies in output/r1564-60m-battery/' - third60m.log is a superset (234th original + disclosed 22:17:20Z SKIP block), not a verbatim copy. All other 4 files verbatim. Kit MANIFEST pins the superset correctly.
+Epistemic state: 11x11 empty board UNKNOWN; all closure classes (incl. 15453) UNKNOWN; verdicts NOT consumed; rows adoption-pending scratch; WIN/LOSS adjudication chain-owner only. Class 15453 is a row-secured-class CANDIDATE pending the next coverage census.

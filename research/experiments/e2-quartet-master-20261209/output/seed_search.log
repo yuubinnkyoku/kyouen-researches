@@ -1,0 +1,19 @@
+# seed_search.js - additional master-identity seeds per eligible pair-2 (K1952 next-issue c)
+# Pell-type: a2*s^2 - 9*b2*t^2 = 18*G1^2/g02; brute force t <= T_MAX per pair-2
+# T_MAX = 50000000
+pair-2 neg(5,4) (a2=9, b2=10, g02=2): 6 seed(s) with t<=50000000
+  KNOWN neg(1,1): (s,t)=(2,0) w=-3 r1=1 r2=0 span=3 equalSpan=true
+  KNOWN neg(25,13): (s,t)=(38,12) w=-57 r1=19 r2=54 span=62 equalSpan=true
+  KNOWN neg(949,493): (s,t)=(1442,456) w=-2163 r1=721 r2=2052 span=2354 equalSpan=true
+  KNOWN neg(36037,18721): (s,t)=(54758,17316) w=-82137 r1=27379 r2=77922 span=89390 equalSpan=true
+  KNOWN neg(1368457,710905): (s,t)=(2079362,657552) w=-3119043 r1=1039681 r2=2958984 span=3394466 equalSpan=true
+  NEW neg(51965329,26995669): (s,t)=(78960998,24969660) w=-118441497 r1=39480499 r2=112363470 span=128900318 equalSpan=true
+pair-2 neg(33973,17876) (a2=44537265, b2=303650674, g02=2): 1 seed(s) with t<=50000000
+  KNOWN neg(53,41): (s,t)=(94,12) w=-812301 r1=756559 r2=311094 span=891686 equalSpan=true
+pair-2 neg(46804,28013) (a2=302458545, b2=655560226, g02=2): 1 seed(s) with t<=50000000
+  KNOWN neg(65,41): (s,t)=(106,24) w=-1321767 r1=995923 r2=897804 span=1495001 equalSpan=true
+
+eligible pair-2 branches (3|s2, G2=1): 32
+total seeds found (t<=50000000): 8; NEW beyond known 7: 1
+TOTAL_BAD=0
+SEED_SEARCH_PASS

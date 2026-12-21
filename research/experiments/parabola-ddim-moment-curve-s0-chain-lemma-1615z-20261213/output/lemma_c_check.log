@@ -1,0 +1,35 @@
+== V0: candidate relative structure, m in 5..300
+  V0 registers: 296  PASS
+== V1: all valid params, m in 5..30 (relative coords)
+  V1 chains: G=5915 G2=8048 H=2561 total=16524  PASS
+== V2: deep m 31..120, params <= 8
+  V2 chains: 96861  errors so far +0
+== V3: random valid params, m in 121..300 (3000 trials)
+  V3 chains: 3000  errors so far +0
+== V4: absolute coords vs repo canonical_witness, 16 census samples
+  V4 chains checked: 224 (of 224 tag-sample pairs; invalid params skipped)  errors +0
+== V5: BFS agreement at m=58 (cap 16m)
+  G(1,2,2): MATCH
+  G(1,2,3): MATCH
+  G2(1,2;1,2): MATCH
+  G(1,3,2): MATCH
+  H(1;2): MATCH
+  H(2;1): MATCH
+  H(3;0): MATCH
+  G(2,3,2): MATCH
+== V6: step-increment decomposition at m=58
+  G(1,2,2): total=556 steps=5 incs=[116, 116, 110, 110, 104] OK
+  F(1,3)=G(1,3,1): total=564 steps=5 incs=[116, 116, 116, 108, 108] OK
+  G(1,2,3): total=656 steps=6 incs=[116, 116, 110, 110, 104, 100] OK
+  G2(1,2;1,2): total=660 steps=6 incs=[116, 116, 110, 110, 104, 104] OK
+  G(1,3,2): total=666 steps=6 incs=[116, 116, 116, 108, 108, 102] OK
+  F(2,3)=G(2,3,1): total=672 steps=6 incs=[116, 116, 116, 108, 108, 108] OK
+  F(1,4)=G(1,4,1): total=676 steps=6 incs=[116, 116, 116, 116, 106, 106] OK
+  H(1;2): total=690 steps=3 incs=[116, 112, 462] OK
+  H(2;1): total=696 steps=3 incs=[116, 116, 464] OK
+  H(3;0): total=702 steps=3 incs=[116, 116, 470] OK
+  GA=H(1;1): total=580 steps=2 incs=[116, 464] OK
+  GC=H(2;0): total=584 steps=2 incs=[116, 468] OK
+  GB=F(2)=G(1,2,1): total=452 steps=4 incs=[116, 116, 110, 110] OK
+
+LEMMA C CHECK: ALL PASS

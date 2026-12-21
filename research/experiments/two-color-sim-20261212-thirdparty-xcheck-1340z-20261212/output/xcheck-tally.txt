@@ -1,0 +1,7 @@
+# two-color-sim kit third-party xcheck tally (1340z session)
+# S1 transport: 7/7 git blob SHA match (README 0b5a66db, brute.py 636b0f09, run_all.py 3c9b100f, test_brute.py f7de4077, results.json 78f90db1, go.mod e8a3556c, main.go e1b0c407); results.json sha256 == README pin 4e781b59
+# S2 test_brute.py rerun: 5 tests OK (incl. 300-trial mirror simulation: P2 never completes, P1 always loses)
+# S3 brute.solve(2)/(3) rerun: exact match to results.json (draw 35/52/1/0/0/35; draw 5702/18697/14/0/3192/2510)
+# S4 brute.count_graph(4) rerun: states=2790043 edges=20650824 nquads=194 exact match
+# S5 independent retrograde (indep_sim.py, zero code shared): n=2 draw 35/52/1/0/0/35; n=3 draw 5702/18697/14/0/3192/2510; n=4 SECOND 2790043/20650824/194 p1win=581860 p2win=2208183 draw_states=0 — every field of the Go solver's published n=4 entry reproduced; 2 runs byte-identical
+XCHECK-TWOCOLORSIM OK

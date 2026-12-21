@@ -1,0 +1,34 @@
+[1] k18 source closure: third 3206199 pair node-identical clean (96th,
+    second source 93rd agrees); gate 2794769 4/4 node-exact (raws agree);
+    the 108th/109th hardcoded pair matches both sources
+[2] rebuild: 36 clean pairs, normal-equation OLS 1.1229 -0.01657, LOO env 0.0191;
+    ledger anchor: 101 MEASURED_THIRD rows x 6 prediction cells, 0 mismatches
+[3] Theil-Sen: a=1.1195 b=-0.01634 (OLS 1.1229 -0.01657); leave-two-out envelope 0.0197
+[4] pairs bootstrap (seed 110, 2000 trials): a in [1.0831, 1.1649], b in [-0.01938, -0.01390];
+    Theil-Sen inside the CI (estimator choice is not a hidden systematic)
+[5] decision stability under the estimator change:
+    r608: OLS 23.75M TS 23.76M TS-LOO-lo 23.22M boot q05 23.57M -> robust 30M STABLE
+    r611: OLS 17.00M TS 17.01M TS-LOO-lo 16.63M boot q05 16.90M -> robust 30M STABLE
+    r617: OLS 15.74M TS 15.74M TS-LOO-lo 15.39M boot q05 15.64M -> robust 30M STABLE
+    r616: OLS 14.83M TS 14.84M TS-LOO-hi 15.17M boot-fit q95 14.91M -> borderline RETAINED (point<15M, LOO-hi>15M)
+    r644: OLS 14.78M TS 14.79M TS-LOO-hi 15.13M boot-fit q95 14.86M -> borderline RETAINED (point<15M, LOO-hi>15M)
+    13758 battery (50 LOSS rows): OLS max 12.83M, TS max 12.83M, TS LOO-hi 13.12M, boot q95 12.89M
+    16513 battery total: OLS 323M, TS 323M, bootstrap fit-CI [322M, 324M] vs pre-registered [264M, 414M], falsification at 414M
+    (the bootstrap fit-CI is parameter uncertainty only; the dominant
+     uncertainty remains the class-transfer systematic already covered
+     by the pre-registered band)
+[5b] legal-conditioned model (529-544 scoring secondary): OLS a=10.1246 b=0.06146, lc80 0.849;
+    addendum lc anchor: 16 rows exact; Theil-Sen (638 of 666 pairs usable, same-legal pairs skipped) a=10.3868 b=0.05734;
+    max TS-vs-OLS lc shift 0.129 in log space = 15% of the lc80 band -> the scoring band absorbs the estimator systematic
+[6] negative controls A (k18 gate pass), B (ledger third), C (pool median):
+    all fire on this host's own verifiers
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The robustness results above qualify
+the published planning predictions only; they are not evidence about any
+verdict.

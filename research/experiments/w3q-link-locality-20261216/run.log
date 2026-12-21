@@ -1,0 +1,126 @@
+doily       0.0s  {'delta/exact': 4, 'delta/mod2': 0, 'delta/trivial': 2, 'delta/dimension': 0, 'delta/defect': 5, 'delta/sphere': 1, 'delta/faces': 191, 'M/exact': 4, 'M/mod2': 0, 'M/trivial': 1, 'M/dimension': 0, 'M/defect': 4, 'M/sphere': 1, 'M/faces': 171}
+GQ(2,4)    15.5s  {'delta/exact': 5, 'delta/mod2': 0, 'delta/trivial': 2, 'delta/dimension': 0, 'delta/defect': 6, 'delta/sphere': 1, 'delta/faces': 2763, 'M/exact': 5, 'M/mod2': 0, 'M/trivial': 1, 'M/dimension': 0, 'M/defect': 5, 'M/sphere': 1, 'M/faces': 2547}
+W(3,3)     10.9s  {'delta/exact': 9, 'delta/mod2': 1, 'delta/trivial': 2, 'delta/dimension': 0, 'delta/defect': 4, 'delta/sphere': 8, 'delta/faces': 40054, 'M/exact': 9, 'M/mod2': 1, 'M/trivial': 1, 'M/dimension': 0, 'M/defect': 0, 'M/sphere': 11, 'M/faces': 39964}
+H(3,4)     22.1s  {'delta/exact': 19, 'delta/mod2': 2, 'delta/trivial': 4, 'delta/dimension': 4, 'delta/defect': 27, 'delta/sphere': 2, 'delta/faces': 102125, 'M/exact': 20, 'M/mod2': 1, 'M/trivial': 2, 'M/dimension': 0, 'M/defect': 21, 'M/sphere': 2, 'M/faces': 71885}
+gates done after 82.5s
+gates {
+ "M_fvector": {
+  "GQ(2,4)": true,
+  "H(3,4)": true,
+  "W(3,3)": true,
+  "doily": true
+ },
+ "clique_is_delta": {
+  "GQ(2,4)": true,
+  "H(3,4)": true,
+  "W(3,3)": true,
+  "doily": true
+ },
+ "doily_dense": {
+  "M": {
+   "agree": true,
+   "free_ranks": [
+    1,
+    10,
+    0,
+    0,
+    0
+   ],
+   "published": [
+    1,
+    10,
+    0,
+    0,
+    0
+   ],
+   "torsion": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "delta": {
+   "agree": true,
+   "free_ranks": [
+    1,
+    0,
+    10,
+    0,
+    0
+   ],
+   "published": [
+    1,
+    0,
+    10,
+    0,
+    0
+   ],
+   "torsion": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ },
+ "euler": {
+  "GQ(2,4)": {
+   "M": {
+    "agree": true,
+    "chi_f": -189,
+    "chi_published_betti": -189
+   },
+   "delta": {
+    "agree": true,
+    "chi_f": 27,
+    "chi_published_betti": 27
+   }
+  },
+  "H(3,4)": {
+   "M": {
+    "agree": true,
+    "chi_f": -1795,
+    "chi_published_betti": -1795
+   },
+   "delta": {
+    "agree": true,
+    "chi_f": 365,
+    "chi_published_betti": 365
+   }
+  },
+  "W(3,3)": {
+   "M": {
+    "agree": true,
+    "chi_f": 4,
+    "chi_published_betti": 4
+   },
+   "delta": {
+    "agree": true,
+    "chi_f": -86,
+    "chi_published_betti": -86
+   }
+  },
+  "doily": {
+   "M": {
+    "agree": true,
+    "chi_f": -9,
+    "chi_published_betti": -9
+   },
+   "delta": {
+    "agree": true,
+    "chi_f": 11,
+    "chi_published_betti": 11
+   }
+  }
+ },
+ "spectrum": {
+  "GQ(2,4)": true,
+  "H(3,4)": true,
+  "W(3,3)": true,
+  "doily": true
+ }
+}
+elapsed 82.5s

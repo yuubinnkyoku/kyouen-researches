@@ -1,0 +1,13 @@
+q=4 NH=21 image order=960 reduced gens=5
+part22 sets=360 (C(5,2)*C(4,2)^2=360)
+orbits=3 (elapsed 0.0s)
+sum sizes=360 match=true
+stabs: 8 (uniform)
+stab matches parity rule (odd 4 / even 8): true
+within-(pair,orbit) class unique: true
+direction-pair correction f(pair) consistent across orbits: true
+f(pair) == canon(D(dA,dB)) for ALL pairs: true
+invariant class(dhA*dhB/D) pure on all sets: true ; injective on orbits: true
+orbits=3 expected 3 match=true
+invariant values: 1,2,3
+DONE q=4

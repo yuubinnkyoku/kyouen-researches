@@ -1,0 +1,205 @@
+{
+ "representatives": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   0,
+   31
+  ],
+  [
+   0,
+   36
+  ],
+  [
+   0,
+   51
+  ]
+ ],
+ "orbit_sizes": [
+  78,
+  156,
+  156,
+  1950,
+  1950,
+  3900,
+  3900
+ ],
+ "orbit_sizes_sum": 12090,
+ "results": [
+  {
+   "pair": [
+    0,
+    1
+   ],
+   "mode": "relaxed",
+   "status": "UNSAT",
+   "sec": 135.76,
+   "conflicts": 814156,
+   "conflicts_total_vars": 172
+  },
+  {
+   "pair": [
+    0,
+    1
+   ],
+   "mode": "strict",
+   "status": "UNSAT",
+   "sec": 84.44,
+   "conflicts": 630415,
+   "conflicts_total_vars": 172
+  },
+  {
+   "pair": [
+    0,
+    6
+   ],
+   "mode": "relaxed",
+   "status": "UNSAT",
+   "sec": 84.27,
+   "conflicts": 685465,
+   "conflicts_total_vars": 165
+  },
+  {
+   "pair": [
+    0,
+    6
+   ],
+   "mode": "strict",
+   "status": "UNSAT",
+   "sec": 117.86,
+   "conflicts": 729200,
+   "conflicts_total_vars": 165
+  },
+  {
+   "pair": [
+    0,
+    7
+   ],
+   "mode": "relaxed",
+   "status": "UNSAT",
+   "sec": 116.01,
+   "conflicts": 733996,
+   "conflicts_total_vars": 165
+  },
+  {
+   "pair": [
+    0,
+    7
+   ],
+   "mode": "strict",
+   "status": "UNSAT",
+   "sec": 113.04,
+   "conflicts": 678588,
+   "conflicts_total_vars": 165
+  },
+  {
+   "pair": [
+    0,
+    9
+   ],
+   "mode": "relaxed",
+   "status": "UNSAT",
+   "sec": 98.29,
+   "conflicts": 625041,
+   "conflicts_total_vars": 165
+  },
+  {
+   "pair": [
+    0,
+    9
+   ],
+   "mode": "strict",
+   "status": "UNSAT",
+   "sec": 126.81,
+   "conflicts": 735717,
+   "conflicts_total_vars": 165
+  },
+  {
+   "pair": [
+    0,
+    31
+   ],
+   "mode": "relaxed",
+   "status": "UNSAT",
+   "sec": 137.59,
+   "conflicts": 809560,
+   "conflicts_total_vars": 172
+  },
+  {
+   "pair": [
+    0,
+    31
+   ],
+   "mode": "strict",
+   "status": "UNSAT",
+   "sec": 91.52,
+   "conflicts": 630944,
+   "conflicts_total_vars": 172
+  },
+  {
+   "pair": [
+    0,
+    36
+   ],
+   "mode": "relaxed",
+   "status": "UNSAT",
+   "sec": 51.38,
+   "conflicts": 322399,
+   "conflicts_total_vars": 172
+  },
+  {
+   "pair": [
+    0,
+    36
+   ],
+   "mode": "strict",
+   "status": "UNSAT",
+   "sec": 75.19,
+   "conflicts": 421927,
+   "conflicts_total_vars": 172
+  },
+  {
+   "pair": [
+    0,
+    51
+   ],
+   "mode": "relaxed",
+   "status": "UNSAT",
+   "sec": 43.59,
+   "conflicts": 403637,
+   "conflicts_total_vars": 172
+  },
+  {
+   "pair": [
+    0,
+    51
+   ],
+   "mode": "strict",
+   "status": "UNSAT",
+   "sec": 41.25,
+   "conflicts": 339259,
+   "conflicts_total_vars": 172
+  }
+ ],
+ "unsat_counts": {
+  "relaxed": 7,
+  "strict": 7
+ },
+ "n_reps": 7,
+ "seconds": 143.5,
+ "verdict": "EXHAUSTIVE-UNSAT: no blocking set of size <= 28 in W(3,5); tau = 29"
+}

@@ -1,0 +1,29 @@
+MODE self-contained
+INPUT_DIR /home/user/work/obd-pins/kit/input
+WORKLIST /home/user/work/obd-pins/kit/input/probe-worklist.csv
+VERIFY_OK r6832 gate 4/4 node-exact legal=100 is_or=0 budget=15000000 result=2 nodes=5752841 key=1153062242095203328:67633152
+VERIFY_OK r6832 gate fields match EXPECT (legal 100, result 2, nodes 5752841, key 1153062242095203328:67633152)
+VERIFY_OK r6832 done marker '2 5752841 15000000'
+VERIFY_OK r6832 third A/B pair-identical (fields 1-8,10-; wall_s 19.80 vs 19.81)
+VERIFY_OK r6832 third fields match EXPECT (result 2, nodes 6767729, key 1153062242095203328:67633152)
+VERIFY_OK r6832 cross-impl result agree 2 (decisive, not INDET)
+VERIFY_OK r6832 third.done marker '2 6767729 15000000 pair-identical'
+VERIFY_OK r6837 gate 4/4 node-exact legal=98 is_or=0 budget=15000000 result=2 nodes=5494263 key=1152921643119542272:67109376
+VERIFY_OK r6837 gate fields match EXPECT (legal 98, result 2, nodes 5494263, key 1152921643119542272:67109376)
+VERIFY_OK r6837 done marker '2 5494263 15000000'
+VERIFY_OK r6837 third A/B pair-identical (fields 1-8,10-; wall_s 19.09 vs 19.35)
+VERIFY_OK r6837 third fields match EXPECT (result 2, nodes 6297139, key 1152921643119542272:67109376)
+VERIFY_OK r6837 cross-impl result agree 2 (decisive, not INDET)
+VERIFY_OK r6837 third.done marker '2 6297139 15000000 pair-identical'
+VERIFY_OK r6838 gate 4/4 node-exact legal=100 is_or=0 budget=15000000 result=2 nodes=5873953 key=1152921643119542272:66048
+VERIFY_OK r6838 gate fields match EXPECT (legal 100, result 2, nodes 5873953, key 1152921643119542272:66048)
+VERIFY_OK r6838 done marker '2 5873953 15000000'
+VERIFY_OK r6838 third A/B pair-identical (fields 1-8,10-; wall_s 21.13 vs 19.62)
+VERIFY_OK r6838 third fields match EXPECT (result 2, nodes 6805505, key 1152921643119542272:66048)
+VERIFY_OK r6838 cross-impl result agree 2 (decisive, not INDET)
+VERIFY_OK r6838 third.done marker '2 6805505 15000000 pair-identical'
+NOTE worklist not present (3.7MB, kit-excluded); worklist cross-checks skipped -- see live-mount transcript
+VERIFY_OK PIN r8232 (lane 20418) := gate '2 5752841 15000000' third '2 6767729 15000000 pair-identical' (source r6832, s5_index 645311, key 1153062242095203328:67633152, legal 100)
+VERIFY_OK PIN r6936 (lane 20423) := gate '2 5494263 15000000' third '2 6297139 15000000 pair-identical' (source r6837, s5_index 645316, key 1152921643119542272:67109376, legal 98)
+VERIFY_OK PIN r6876 (lane 20417) := gate '2 5873953 15000000' third '2 6805505 15000000 pair-identical' (source r6838, s5_index 645318, key 1152921643119542272:66048, legal 100)
+VERIFY_OK=24 VERIFY_BAD=0

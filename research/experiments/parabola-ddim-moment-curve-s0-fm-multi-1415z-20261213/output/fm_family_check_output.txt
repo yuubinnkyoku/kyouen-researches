@@ -1,0 +1,37 @@
+== V1: F(u) chain at sample registers
+  d=26 k=13 m=13 u=2: incs=[26, 26, 20, 20] total=92 OK
+  d=26 k=39 m=13 u=2: incs=[26, 26, 20, 20] total=92 OK
+  d=14 k=7 m=7 u=3: incs=[14, 14, 14, 6, 6] total=54 OK
+  d=18 k=9 m=9 u=3: incs=[18, 18, 18, 10, 10] total=74 OK
+  d=26 k=13 m=13 u=3: incs=[26, 26, 26, 18, 18] total=114 OK
+  d=26 k=13 m=13 u=4: incs=[26, 26, 26, 26, 16, 16] total=136 OK
+  d=34 k=17 m=17 u=4: incs=[34, 34, 34, 34, 24, 24] total=184 OK
+  d=42 k=21 m=21 u=5: incs=[42, 42, 42, 42, 42, 30, 30] total=270 OK
+  d=30 k=15 m=15 u=2: incs=[30, 30, 24, 24] total=108 OK
+  d=8 k=7 m=7 u=2: incs=[14, 14, 8, 8] total=44 OK
+  d=40 k=9 m=9 u=2: incs=[18, 18, 12, 12] total=60 OK
+  d=100 k=40 m=40 u=3: incs=[80, 80, 80, 72, 72] total=384 OK
+  d=20 k=13 m=13 u=2: incs=[26, 26, 20, 20] total=92 OK
+  d=20 k=27 m=13 u=3: incs=[26, 26, 26, 18, 18] total=114 OK
+  d=50 k=25 m=25 u=5: incs=[50, 50, 50, 50, 50, 38, 38] total=326 OK
+V1 PASS (15 chains)
+== V2: F(u) chain box u=2..6, m=u+4..30, d=m..40, both branches
+V2 PASS (5455 chains)
+== V3: symbolic identities (Fraction linear forms)
+V3 PASS (phase increments, totals, witness sum/norm identities; all A-free)
+== V4: witness-set direct check, u=2..8, m=u+4..40, d=m..80, both branches
+V4 PASS (25116 witness sets)
+== V5: T(m)-membership of F(2)=8m-12 and F(3)=10m-16
+  F(2) in T(m) exactly for m in [2, 3, 6, 9, 12, 14] (m<=500); none for m>=19
+  F(3) in T(m) exactly for m in [2, 4, 8, 10, 16, 17, 22] (m<=500); none for m>=28
+V5 PASS
+== V6: F never affects mu2..mu8 (box d=7..60, all registers m>=7)
+V6 PASS (2916 registers: mu7 <= Es[5] < F(2) <= F(u) and mu8 <= Es[6] < F(2))
+== V7: two-parameter extension F(p,q) (set level + closure samples)
+  set-level validity + closed form: 3810 witnesses
+  closure membership: (d=18,k=9) F(2,3) inc=84 FOUND
+  closure membership: (d=26,k=13) F(2,3) inc=132 FOUND
+  closure membership: (d=26,k=13) F(3,4) inc=168 FOUND
+  closure membership: (d=34,k=17) F(2,5) inc=236 FOUND
+V7 PASS
+ALL PASS

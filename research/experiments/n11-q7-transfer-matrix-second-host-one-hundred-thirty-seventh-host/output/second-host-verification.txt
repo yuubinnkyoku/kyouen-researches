@@ -1,0 +1,14 @@
+[0] checksums.txt: 14/14 sha256 exact against the repo-root
+    files, coverage exact
+[1] the 24 dp cells (m=7..30) and the 3 published determinism
+    cells are ms-excluded identical with the constants this
+    host reproduced by unchanged re-execution of wall_q7_dp.js
+[2] brute m=7,8 counts, the m=7..30 catalog characterization
+    and the independent python DP all reproduce; the python DP
+    rerun additionally covers m=7..9 (new second-host values)
+[3] the published 84-check arithmetic stack output and the
+    catalog python verification output hash to the md5s of this
+    host's byte-identical re-executions (ee36acdca363c27930797bc1f9b0cd70 / d5454154f925eeda0923dcb824f654e0)
+[4] internal consistency and negative controls all behave as
+    designed
+FAILURES: 0

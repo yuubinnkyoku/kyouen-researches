@@ -1,0 +1,12 @@
+q=8 char=2 |SL2|=504 exp|SL2|=504
+P1: FAM ok |S|=56 CLO ok abelian=no EXH ord=56=56 seteq=ok unord=56=56*1 ok
+P2: FAM ok |S|=56 CLO ok abelian=yes EXH ord=56=56 seteq=ok unord=112=56*2 ok
+P3: FAM ok |S|=512 CLO ok abelian=yes EXH ord=512=512 seteq=ok unord=1024=512*2 ok
+P4: FAM ok |S|=8 CLO ok abelian=yes EXH ord=8=8 seteq=ok unord=8=8*1 ok
+P5: FAM ok |S|=8 CLO ok abelian=yes EXH ord=8=8 seteq=ok unord=16=8*2 ok
+P6c: FAM ok |S|=504 CLO ok abelian=no EXH ord=504=504 seteq=ok unord=1008=504*2 ok
+P6n: FAM ok |S|=8 CLO ok abelian=yes EXH ord=8=8 seteq=ok unord=16=8*2 ok
+P5set==P6nset: true
+ALL PASS
+(q=8 done in 2.1s)
+

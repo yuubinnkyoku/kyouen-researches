@@ -1,0 +1,95 @@
+{
+ "a_lp": {
+  "name": "a",
+  "K": 28,
+  "blocks": [
+   "cover",
+   "card",
+   "spread<=3"
+  ],
+  "nvars": 156,
+  "status": 0,
+  "verdict": "optimal (LP feasible)",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "seconds": 0.02,
+  "fun": 0.0,
+  "n_frac": 81,
+  "sum_x": 28.000000000000007,
+  "max_line_load": 2.1545984487160963
+ },
+ "b_lp": {
+  "name": "b",
+  "K": 28,
+  "blocks": [
+   "cover",
+   "card",
+   "spread<=3",
+   "pairs[12<=E<=18]"
+  ],
+  "nvars": 2496,
+  "status": 0,
+  "verdict": "optimal (LP feasible)",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "seconds": 0.296,
+  "fun": 0.0,
+  "n_frac": 189,
+  "sum_x": 28.0,
+  "max_line_load": 1.476966482351688
+ },
+ "d_lp": {
+  "name": "d",
+  "K": 28,
+  "blocks": [
+   "cover",
+   "card",
+   "spread<=3",
+   "profile t3<=6"
+  ],
+  "nvars": 624,
+  "status": 0,
+  "verdict": "optimal (LP feasible)",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "seconds": 0.111,
+  "fun": 0.0,
+  "n_frac": 176,
+  "sum_x": 28.0,
+  "max_line_load": 2.177489177489157
+ },
+ "c_lp": {
+  "name": "c",
+  "K": 28,
+  "blocks": [
+   "cover",
+   "card",
+   "spread<=3",
+   "pairs[12<=E<=18]"
+  ],
+  "nvars": 2496,
+  "status": 0,
+  "verdict": "optimal (LP feasible)",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "seconds": 0.205,
+  "fun": 0.0,
+  "n_frac": 133,
+  "sum_x": 27.999999999999986,
+  "max_line_load": 2.9722222222222325
+ },
+ "ctrl26_lp": {
+  "name": "ctrl26",
+  "K": 26,
+  "blocks": [
+   "cover",
+   "card",
+   "spread<=1"
+  ],
+  "nvars": 156,
+  "status": 0,
+  "verdict": "optimal (LP feasible)",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "seconds": 0.022,
+  "fun": 0.0,
+  "n_frac": 90,
+  "sum_x": 26.000000000000007,
+  "max_line_load": 1.0000000000000049
+ }
+}

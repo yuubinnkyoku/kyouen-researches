@@ -1,0 +1,7 @@
+X=30000 X2=900000000 primes(q=3(8)) in (X,X2]: 11502006 elapsed=19.8s
+Pi_{X<q<=X^2}((q-1)/(q+1)) = 0.7070367748
+predicted uncond/naive = (1-ln2/2)/Pi = 0.924176
+asymptotic limit (1-ln2/2)*sqrt(2) = 0.924084
+measured (published table): uncond=0.089485 naive=0.0968254 ratio=0.924189 (published 4dp: 0.9242)
+|pred - meas| = 1.34e-5  MATCH (<=2e-5)
+CHECK PASS

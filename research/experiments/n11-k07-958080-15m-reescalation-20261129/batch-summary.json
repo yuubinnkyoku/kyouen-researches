@@ -1,0 +1,68 @@
+{
+ "batch_summary_schema": "n11-k07-958080-15m-reescalation-summary-v1",
+ "calibration": "none this Part; the runner sha 84585617 is byte-identical to the twenty-fourth remainder kit's pinned runner, whose @2M calibration raw 05ce2090 (fq 95,670) stands",
+ "claim_status": "escalation bookkeeping only; no verdict claimed or consumed; 11x11 empty board, all 19 central-reply roots, two-stone root {60,27}, third-move pair {100,108} and every closure class (34269, 34255, 34266 included) remain UNKNOWN",
+ "declaration_commit": "15fe8eee1753f561c9155d95b6fcc82ec536733b",
+ "disclosures": [
+  "stage-1 was not repeated: the published twentieth escalation kit 44290797 stage-1 2M cold pairs remain the standing stage-1 record for k07-k08",
+  "pre-declaration scratch pair disclosed in the declaration and republished here (raws/scratch-k07-at15m-disclosed-p1.raw d19a7d15, -p2.raw 51942f2c); the fresh post-publication pair reproduces the scratch values exactly (result 1, nodes 4,701,704, fq 95,670); both fresh raws are byte-identical to scratch p2, scratch p1 differs only in wall_s (23 vs 22)",
+  "input row byte-identical to the published k06 reescalation kit input (MANIFEST sha match: k07 6ab85ee0; k08 9413c81e republished for the parked record)",
+  "the head basis of this Part is 30c2e418 (6914/232/6682, k06 957713 15M adoption kit bba7f133, reaudited kit a6730f67, completion log 8aef9f2b); concurrently-owned lanes may move the head in parallel - path-independent of this Part",
+  "owner union inherited from the published twenty-third remainder escalation batch-summary (graph-invariant, recomputed there from graph 54f9c364), not recomputed on this host",
+  "k07 resolved at nodes 4,701,704 = 31.3% of the 15M budget (chain so far: k01 36.4% @50M-budget lane, k02 53.6%, k03 17.3%, k04 99.0%, k05 73.1%, k06 16.9%); recorded as an experiment fact, not a prediction about k08",
+  "adoption-side premeasure registered for a LATER Part: the published k06/k07/k08 owner-status premeasure (192331f3, measured at d1d68c24) says k07's non-serving owners 34255 and 34266 are unknown -> naive 2-flip prediction [34255, 34266]; statuses MUST be re-measured fresh at the then-current head before any k07 adoption declaration (the k06 reaudit moved the ladder: 34912 entered at rank 46, 721 exited)",
+  "no parallel-lane commit landed between the declaration push and this kit push (HEAD moved only by this lane's own declaration commit 15fe8eee)"
+ ],
+ "head_basis": {
+  "loss": 6682,
+  "rows": 6914,
+  "sha256": "30c2e418",
+  "win": 232
+ },
+ "keys": {
+  "k06": {
+   "at15m": "resolved WIN(1) nodes 2,530,544 at the k06 reescalation kit 62de7a88; pillars fc1b17a9, canonical adoption bba7f133 (new head 30c2e418), reaudit a6730f67",
+   "key": "1152921504624676864:68719476736",
+   "legal": 88,
+   "owner_union": [
+    "34207",
+    "34269",
+    "34912"
+   ],
+   "s5_index": 957713,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k07": {
+   "at15m": {
+    "nodes": 4701704,
+    "pair": "node-identical",
+    "result": 1,
+    "wall_s_pair": [
+     "22",
+     "22"
+    ]
+   },
+   "key": "1152921508919640064:68719476736",
+   "legal": 76,
+   "owner_union": [
+    "34255",
+    "34266",
+    "34269"
+   ],
+   "s5_index": 958080,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  },
+  "k08": {
+   "at15m": "not escalated (WIN-stop fired at k07)",
+   "key": "1152921504607899648:73014444032",
+   "legal": 76,
+   "owner_union": [
+    "34269",
+    "34912"
+   ],
+   "s5_index": 958143,
+   "stage1_2m": "published in twentieth escalation kit 44290797 (UNKNOWN(0), nodes 2,000,000, pair node-identical)"
+  }
+ },
+ "runner": "jsreplay replica sha256 84585617 (byte-identical to the twenty-fourth remainder kit's pinned runner on this host), fresh cold solver per row, budget-pinned --only=5 --memo=22"
+}

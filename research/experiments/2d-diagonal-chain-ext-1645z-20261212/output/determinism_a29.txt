@@ -1,0 +1,5 @@
+determinism check: the a=28 -> 29 step was re-run from the same seed
+(kit input/extdiag_28x28_35.json) with the pinned extdiag_fast.js; the
+output witness and method string are byte-identical to the recorded
+output/extdiag_29x29_36.json (compared with JSON.stringify on witness +
+method). Recorded 2026-12-12 1640z fastlane session.

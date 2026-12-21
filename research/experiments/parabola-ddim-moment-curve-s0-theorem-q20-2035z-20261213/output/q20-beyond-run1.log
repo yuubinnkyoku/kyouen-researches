@@ -1,0 +1,10 @@
+== B1 box coverage: max a1+a2+f1+f2 among c in [2,20] witnesses = 7 (box bound 44)
+== B2 valid witnesses with form <= cap (box): 17 = J 13 + N 2 + beyond 2
+== B3 labeled-pattern matches: 17 (expect 17) = J 13 (expect 13) + N 2 (expect 2) + beyond 2 (expect 2)
+== B4 beyond witnesses with STABLE forms: 2
+  a=[1, 3] f=[1, 2] e=0 g=1 b=6 inc=20m-40 shared_with=['P106', 'P168'] IN S20
+  a=[0, 1] f=[1, 2] e=1 g=1 b=2 inc=20m+0 shared_with=['P029', 'P041', 'P043', 'P086', 'P165'] IN S20
+== B5 beyond forms NOT among the 159 stable forms: 0
+== B6 J: 13 witnesses, 13 with stable forms, 0 with unstable forms
+== B6 N: 2 witnesses, 2 with stable forms, 0 with unstable forms
+BEYOND OK

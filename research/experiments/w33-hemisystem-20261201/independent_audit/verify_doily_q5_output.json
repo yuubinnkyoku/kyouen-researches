@@ -1,0 +1,151 @@
+{
+ "board_w35": {
+  "collinear_pairs": 2340,
+  "collinearity_degree_distinct": [
+   30
+  ],
+  "line_size_distinct": [
+   6
+  ],
+  "lines": 156,
+  "lines_per_point_distinct": [
+   6
+  ],
+  "max_lines_per_point_pair": 1,
+  "pairs_with_two_lines": 0,
+  "point_pairs_total": 12090,
+  "points": 156,
+  "srg_lambda_set": [
+   4
+  ],
+  "srg_mu_set": [
+   6
+  ]
+ },
+ "doily": {
+  "facts": {
+   "collinear_iff_disjoint": true,
+   "collinear_pairs": 45,
+   "line_sizes": [
+    3
+   ],
+   "lines": 15,
+   "lines_per_point": [
+    3
+   ],
+   "max_lines_per_point_pair": 1,
+   "pairs_on_two_lines": 0,
+   "points": 15
+  },
+  "ladder": {
+   "0": {
+    "K": 0,
+    "attained": true,
+    "ceiling": 0,
+    "count_attaining_K": 1,
+    "count_every_line_exactly_s": 1,
+    "safe_histogram": {
+     "0": 1
+    }
+   },
+   "1": {
+    "K": 5,
+    "attained": true,
+    "ceiling": 5,
+    "count_attaining_K": 6,
+    "count_every_line_exactly_s": 6,
+    "safe_histogram": {
+     "0": 1,
+     "1": 15,
+     "2": 60,
+     "3": 80,
+     "4": 30,
+     "5": 6
+    }
+   },
+   "2": {
+    "K": 10,
+    "attained": true,
+    "ceiling": 10,
+    "count_attaining_K": 6,
+    "count_every_line_exactly_s": 6,
+    "safe_histogram": {
+     "0": 1,
+     "1": 15,
+     "10": 6,
+     "2": 105,
+     "3": 440,
+     "4": 1185,
+     "5": 2058,
+     "6": 2215,
+     "7": 1380,
+     "8": 465,
+     "9": 75
+    }
+   },
+   "3": {
+    "K": 15,
+    "attained": true,
+    "ceiling": 15,
+    "count_attaining_K": 1,
+    "count_every_line_exactly_s": 1,
+    "safe_histogram": {
+     "0": 1,
+     "1": 15,
+     "10": 3003,
+     "11": 1365,
+     "12": 455,
+     "13": 105,
+     "14": 15,
+     "15": 1,
+     "2": 105,
+     "3": 455,
+     "4": 1365,
+     "5": 3003,
+     "6": 5005,
+     "7": 6435,
+     "8": 6435,
+     "9": 5005
+    }
+   }
+  },
+  "ovoids": {
+   "all_complements_exactly_2": true,
+   "all_lines_exactly_1": true,
+   "complement_count_equals_ovoid_count": true,
+   "complements": 6,
+   "count": 6
+  }
+ },
+ "q5_arithmetic": {
+  "b": 156,
+  "line_size": 6,
+  "mid_ceiling": 78,
+  "mid_s": 3,
+  "q2_plus_1": 26,
+  "s1_ceiling": 26,
+  "s5_ceiling": 130,
+  "v": 156,
+  "v_over_2": 78
+ },
+ "q5_check": {
+  "all_lines_exactly_3": true,
+  "complement_all_lines_exactly_3": true,
+  "distinct": 78,
+  "in_range": true,
+  "line_intersection_histogram": {
+   "3": 156
+  },
+  "list_length": 78,
+  "num_lines": 156,
+  "recorded_line_intersection_check": {
+   "3": 156
+  },
+  "recorded_method": "exact mixed-integer program (SciPy/HiGHS): 156 binary variables, 156 incidence equalities A x = 3, x in {0,1}^156; stage-1 order-13 symmetry reduction over random order-13 elements of Sp(4,5) found no invariant solution; the MILP solution was then verified by direct counting on all 156 lines",
+  "recorded_size": 78,
+  "recorded_verification": {
+   "all_lines_have_3": true,
+   "lines_checked": 156
+  }
+ }
+}

@@ -1,0 +1,531 @@
+{
+ "positive_control": {
+  "witness": "..\\w37-k53-20261202\\independent_audit101\\audit_movoid_q7_m2_verified.json",
+  "size": 100,
+  "iso_profile": {
+   "2": 400
+  },
+  "polar_profile": {
+   "0": 388,
+   "2": 578,
+   "3": 548,
+   "4": 388,
+   "1": 548
+  },
+  "complement_size": 300,
+  "complement_iso_profile": {
+   "6": 400
+  },
+  "PASS_2_per_line_on_all_400": true
+ },
+ "L2_plane_section_census": {
+  "pg27_points": 57,
+  "pg27_lines": 57,
+  "three_line_product_sizes": {
+   "8": 57,
+   "15": 3192,
+   "21": 26068,
+   "22": 3192
+  },
+  "n_three_line_multisets": 32509,
+  "four_line_product_sizes": {
+   "8": 57,
+   "15": 4788,
+   "21": 78204,
+   "22": 9576,
+   "26": 234612,
+   "27": 156408,
+   "29": 3990
+  },
+  "n_four_line_multisets": 487635,
+  "other_plane_cubics": {
+   "2 lines": 15,
+   "1 line": 8,
+   "conic+line": "<=15",
+   "irreducible cubic": "<=13"
+  },
+  "other_plane_quartics": {
+   "conic+conic": "<=16",
+   "line+cubic": "<=15+21",
+   "irreducible": "<=24 (Weil)"
+  },
+  "max_plane_cubic": 22,
+  "max_plane_quartic": 29
+ },
+ "L1_every_plane_has_iso_line": {
+  "n_planes": 400,
+  "iso_lines_in_a_plane_min": 8,
+  "iso_lines_in_a_plane_max": 8,
+  "histogram": {
+   "8": 400
+  }
+ },
+ "deg2_general_sampled": {
+  "label": "deg2 general (sampled)",
+  "n_samples": 4000,
+  "size_min": 8,
+  "size_max": 106,
+  "size_mean": 57.25725,
+  "size_hist": {
+   "8": 4,
+   "50": 1642,
+   "57": 585,
+   "64": 1761,
+   "106": 8
+  },
+  "line_count_histogram_all_samples": {
+   "0": 586194,
+   "1": 223580,
+   "2": 785526,
+   "8": 4700
+  },
+  "max_abs_intersection_over_all_lines": 8,
+  "n_candidates_with_150_points": 0,
+  "profiles_of_150_point_sets": []
+ },
+ "deg3_three_plane_unions_exhaustive": {
+  "n_multisets": 10746800,
+  "size_histogram": {
+   "57": 400,
+   "106": 159600,
+   "148": 10427200,
+   "155": 159600
+  },
+  "any_150": false,
+  "profile_census_per_size": {
+   "57": {
+    "n_sampled": 1,
+    "distinct_profiles_(min,max,bad_lines)": {
+     "1,8,400": 1
+    },
+    "best_profile": {
+     "min": 1,
+     "max": 8,
+     "hist": {
+      "1": 392,
+      "8": 8
+     },
+     "bad_lines": 400,
+     "is_3ovoid": false
+    }
+   },
+   "106": {
+    "n_sampled": 183,
+    "distinct_profiles_(min,max,bad_lines)": {
+     "1,8,400": 183
+    },
+    "best_profile": {
+     "min": 1,
+     "max": 8,
+     "hist": {
+      "1": 42,
+      "2": 343,
+      "8": 15
+     },
+     "bad_lines": 400,
+     "is_3ovoid": false
+    }
+   },
+   "148": {
+    "n_sampled": 300,
+    "distinct_profiles_(min,max,bad_lines)": {
+     "1,8,148": 96,
+     "1,8,155": 199,
+     "2,8,148": 5
+    },
+    "best_profile": {
+     "min": 1,
+     "max": 8,
+     "hist": {
+      "1": 6,
+      "2": 119,
+      "3": 252,
+      "8": 23
+     },
+     "bad_lines": 148,
+     "is_3ovoid": false
+    }
+   },
+   "155": {
+    "n_sampled": 300,
+    "distinct_profiles_(min,max,bad_lines)": {
+     "1,8,57": 47,
+     "1,8,64": 253
+    },
+    "best_profile": {
+     "min": 1,
+     "max": 8,
+     "hist": {
+      "1": 35,
+      "3": 343,
+      "8": 22
+     },
+     "bad_lines": 57,
+     "is_3ovoid": false
+    }
+   }
+  },
+  "note": "a 3-plane union always contains 3 planes, and every plane of PG(3,7) contains 8 isotropic lines (checked in L1), so such a set is never a 3-ovoid: it has 8 points on each of those lines"
+ },
+ "deg3_general_sampled": {
+  "label": "deg3 general (sampled)",
+  "n_samples": 20000,
+  "size_min": 36,
+  "size_max": 92,
+  "size_mean": 57.1981,
+  "size_hist": {
+   "36": 45,
+   "43": 1086,
+   "50": 4751,
+   "57": 7856,
+   "64": 5037,
+   "71": 1101,
+   "78": 112,
+   "85": 11,
+   "92": 1
+  },
+  "line_count_histogram_all_samples": {
+   "0": 2236443,
+   "1": 3517791,
+   "2": 1120163,
+   "3": 1122249,
+   "8": 3354
+  },
+  "max_abs_intersection_over_all_lines": 8,
+  "n_candidates_with_150_points": 0,
+  "profiles_of_150_point_sets": []
+ },
+ "deg3_plane_times_quadric_sampled": {
+  "label": "deg3 plane x random quadric (sampled)",
+  "n_samples": 20000,
+  "size_min": 64,
+  "size_max": 155,
+  "size_mean": 106.0616,
+  "size_hist": {
+   "64": 28,
+   "99": 7486,
+   "106": 4883,
+   "113": 7558,
+   "148": 43,
+   "155": 2
+  },
+  "line_count_histogram_all_samples": {
+   "1": 3011912,
+   "2": 1923345,
+   "3": 2881338,
+   "8": 183405
+  },
+  "n_candidates_with_150_points": 0,
+  "example": {
+   "size": 148,
+   "profile": {
+    "min": 1,
+    "max": 8,
+    "hist": {
+     "1": 5,
+     "2": 126,
+     "3": 245,
+     "8": 24
+    },
+    "bad_lines": 155,
+    "is_3ovoid": false
+   }
+  }
+ },
+ "deg3_cone_sampled": {
+  "label": "cone over plane curve of degree 3 (sampled)",
+  "n_samples": 10000,
+  "size_min": 1,
+  "size_max": 155,
+  "size_hist": {
+   "1": 4,
+   "8": 1,
+   "22": 224,
+   "29": 798,
+   "36": 618,
+   "43": 1185,
+   "50": 1336,
+   "57": 1373,
+   "64": 1427,
+   "71": 1234,
+   "78": 593,
+   "85": 799,
+   "92": 216,
+   "99": 87,
+   "106": 26,
+   "113": 70,
+   "148": 8,
+   "155": 1
+  },
+  "line_count_histogram_all_samples": {
+   "0": 1099392,
+   "1": 1790657,
+   "2": 545664,
+   "3": 551341,
+   "8": 12946
+  },
+  "n_candidates_with_150_points": 0
+ },
+ "L3_projection_identity_deg3": {
+  "degree": 3,
+  "forms": 30,
+  "identity_holds_everywhere": true,
+  "max_plane_section_observed": 21,
+  "count_of_maximal_sections": 97,
+  "sampled_sizes": {
+   "min": 43,
+   "max": 71
+  },
+  "bound_if_sections_le": {
+   "21": 143,
+   "15": 100
+  }
+ },
+ "deg4_four_distinct_plane_unions": {
+  "n_samples": 200000,
+  "observed_sizes": {
+   "183": 17886,
+   "184": 170147,
+   "190": 11925,
+   "204": 42
+  },
+  "inclusion_exclusion_cases": {
+   "4 distinct planes, all through one common line": 204,
+   "4 distinct planes, exactly one triple through a common line": 190,
+   "4 distinct planes, no triple on a line, common point": 183,
+   "4 distinct planes, no triple on a line, no common point": 184
+  }
+ },
+ "deg4_general_sampled": {
+  "label": "deg4 general (sampled)",
+  "n_samples": 20000,
+  "size_min": 30,
+  "size_max": 88,
+  "size_mean": 57.1428,
+  "size_hist": {
+   "30": 1,
+   "31": 1,
+   "33": 3,
+   "34": 1,
+   "35": 1,
+   "36": 8,
+   "37": 8,
+   "38": 24,
+   "39": 26,
+   "40": 47,
+   "41": 70,
+   "42": 108,
+   "43": 144,
+   "44": 171,
+   "45": 260,
+   "46": 332,
+   "47": 420,
+   "48": 483,
+   "49": 587,
+   "50": 714,
+   "51": 867,
+   "52": 904,
+   "53": 986,
+   "54": 1057,
+   "55": 1043,
+   "56": 1143,
+   "57": 1200,
+   "58": 1130,
+   "59": 1081,
+   "60": 980,
+   "61": 944,
+   "62": 879,
+   "63": 778,
+   "64": 688,
+   "65": 552,
+   "66": 473,
+   "67": 434,
+   "68": 328,
+   "69": 252,
+   "70": 209,
+   "71": 157,
+   "72": 153,
+   "73": 111,
+   "74": 69,
+   "75": 53,
+   "76": 44,
+   "77": 29,
+   "78": 19,
+   "79": 11,
+   "80": 4,
+   "81": 5,
+   "82": 2,
+   "83": 1,
+   "84": 1,
+   "85": 1,
+   "86": 1,
+   "87": 1,
+   "88": 1
+  },
+  "line_count_histogram_all_samples": {
+   "0": 2339274,
+   "1": 3059270,
+   "2": 1922245,
+   "3": 479724,
+   "4": 198995,
+   "8": 492
+  },
+  "max_abs_intersection_over_all_lines": 8,
+  "n_candidates_with_150_points": 0,
+  "profiles_of_150_point_sets": []
+ },
+ "deg4_quadric_times_quadric_sampled": {
+  "label": "deg4 product of two quadrics (sampled)",
+  "n_samples": 20000,
+  "size_min": 56,
+  "size_max": 156,
+  "size_mean": 105.98645,
+  "size_hist": {
+   "56": 13,
+   "57": 2,
+   "58": 14,
+   "63": 3,
+   "64": 1,
+   "65": 5,
+   "70": 9,
+   "71": 1,
+   "72": 12,
+   "84": 3,
+   "85": 1,
+   "86": 19,
+   "88": 30,
+   "89": 63,
+   "90": 166,
+   "91": 291,
+   "92": 463,
+   "93": 547,
+   "94": 661,
+   "95": 466,
+   "96": 789,
+   "97": 385,
+   "98": 399,
+   "99": 308,
+   "100": 538,
+   "101": 456,
+   "102": 735,
+   "103": 651,
+   "104": 1097,
+   "105": 1131,
+   "106": 1286,
+   "107": 1234,
+   "108": 1017,
+   "109": 685,
+   "110": 738,
+   "111": 408,
+   "112": 707,
+   "113": 328,
+   "114": 504,
+   "115": 362,
+   "116": 814,
+   "117": 501,
+   "118": 673,
+   "119": 536,
+   "120": 380,
+   "121": 248,
+   "122": 170,
+   "123": 42,
+   "124": 30,
+   "126": 18,
+   "127": 8,
+   "128": 1,
+   "140": 5,
+   "141": 1,
+   "142": 19,
+   "147": 5,
+   "148": 3,
+   "149": 5,
+   "154": 7,
+   "155": 2,
+   "156": 4
+  },
+  "line_count_histogram_all_samples": {
+   "0": 1083697,
+   "1": 842315,
+   "2": 3360091,
+   "3": 1644553,
+   "4": 1023269,
+   "8": 46075
+  },
+  "n_candidates_with_150_points": 0,
+  "n_samples_with_a_linear_factor": 5387,
+  "max_size_among_products_without_linear_factor": 128,
+  "best_by_size": {
+   "size": 149,
+   "profile": {
+    "min": 1,
+    "max": 8,
+    "hist": {
+     "1": 10,
+     "2": 147,
+     "3": 148,
+     "4": 79,
+     "8": 16
+    },
+    "bad_lines": 252,
+    "is_3ovoid": false
+   }
+  }
+ },
+ "deg4_cone_sampled": {
+  "label": "cone over plane curve of degree 4 (sampled)",
+  "n_samples": 10000,
+  "size_min": 8,
+  "size_max": 141,
+  "size_hist": {
+   "8": 16,
+   "15": 61,
+   "22": 206,
+   "29": 485,
+   "36": 840,
+   "43": 1189,
+   "50": 1453,
+   "57": 1477,
+   "64": 1258,
+   "71": 1139,
+   "78": 764,
+   "85": 532,
+   "92": 315,
+   "99": 142,
+   "106": 79,
+   "113": 20,
+   "120": 16,
+   "127": 4,
+   "134": 1,
+   "141": 3
+  },
+  "line_count_histogram_all_samples": {
+   "0": 1146432,
+   "1": 1566144,
+   "2": 939771,
+   "3": 237454,
+   "4": 98518,
+   "8": 11681
+  },
+  "n_candidates_with_150_points": 0
+ },
+ "L3_projection_identity_deg4": {
+  "degree": 4,
+  "forms": 30,
+  "identity_holds_everywhere": true,
+  "max_plane_section_observed": 21,
+  "count_of_maximal_sections": 41,
+  "sampled_sizes": {
+   "min": 44,
+   "max": 72
+  },
+  "bound_if_sections_le": {
+   "27": 186,
+   "21": 143
+  }
+ },
+ "verdict": {
+  "deg2": "impossible for any quadratic form: binary quadratic has <= 2 roots",
+  "deg3": "impossible for every cubic form: with no linear factor |S| <= 143 (L1-L3); the only cubic zero sets with more points are (multiset) unions of 3 planes with 148 or 155 points (exhaustive), which contain planes and therefore meet some isotropic line in 8 points",
+  "deg4": "NOT excluded in general. No quartic zero set with exactly 150 points found; sampled quartics have <= 95 points, unions of >=4 planes have 183/184/190/204 points and contain planes (hence excluded); cones over a plane quartic have 1+7*m points, never 150"
+ }
+}

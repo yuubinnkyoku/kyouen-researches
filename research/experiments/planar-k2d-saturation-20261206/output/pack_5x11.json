@@ -1,0 +1,18 @@
+{
+ "a": 5,
+ "m": 11,
+ "target": 15,
+ "with_y_reflection": {
+  "found": false,
+  "nodes": 4076755,
+  "leaves": 1836545,
+  "wall_ms": 4356
+ },
+ "without_y_reflection": {
+  "found": false,
+  "nodes": 8017782,
+  "leaves": 3617292,
+  "wall_ms": 9310
+ },
+ "conclusion": "no 15-point safe set exists in the 5x11 plane => K_2D(5,11) <= 14; with published K_2D(5,10)=14 and monotonicity K_2D(5,11) = 14 exactly; m_stab(5) >= 12"
+}

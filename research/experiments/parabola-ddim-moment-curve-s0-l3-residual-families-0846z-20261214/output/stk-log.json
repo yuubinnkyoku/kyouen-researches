@@ -1,0 +1,38 @@
+{
+ "by_(k,a)": {
+  "2,1": 10,
+  "2,2": 6,
+  "2,3": 2,
+  "3,1": 8,
+  "3,2": 3,
+  "4,1": 6,
+  "5,1": 4,
+  "6,1": 2
+ },
+ "checks": 21,
+ "leftover_covered": 41,
+ "log": [
+  "ok: STK/S0: valid, apply exact, inc=(2)*m >= 4 ",
+  "ok: STK/Smid: valid, apply exact, inc=(2)*m >= 4 loop s in [0, a-1]",
+  "ok: STK/seam: Seed(a) == B_1 (polynomial equality)",
+  "ok: STK/C11: valid, apply exact, inc=(-4)*d + (-2)*r*d + (2)*m >= 4 cycle c, the (1,1) step",
+  "ok: STK/C12mid: valid, apply exact, inc=(-4)*d + (-2)*r*d + (2)*m >= 4 cycle c, (1,2) step b+1 in [1, a-1]",
+  "ok: STK/C12end: valid, apply exact, inc=(-4)*d + (-2)*r*d + (2)*m >= 4 cycle c, last (1,2) step",
+  "ok: STK/F1: valid, apply exact, inc=(-4)*1 + (-4)*d + (-2)*r + (-2)*r*d + (2)*m >= 4 final (1,1) step (c = k+1)",
+  "ok: STK/F2mid: valid, apply exact, inc=(-8)*1 + (-4)*s + (-4)*d + (-2)*r + (-2)*r*d + (2)*m >= 4 final (2,2) step t+1 in [1, j-1]",
+  "ok: STK/F2last: valid, apply exact, inc=(4)*1 >= 4 last (2,2): block [k+1+j, k+j+2] collapses",
+  "ok: STK/G1 (seed domain): polynomial nonnegative on shifted orthant",
+  "ok: STK/G2 (C11/F1 domain): polynomial nonnegative on shifted orthant",
+  "ok: STK/G3 (C12mid domain): polynomial nonnegative on shifted orthant",
+  "ok: STK/G4 (C12end domain): polynomial nonnegative on shifted orthant",
+  "ok: STK/G5 (F2mid domain): polynomial nonnegative on shifted orthant",
+  "ok: STK/inc: norm(STK) - norm(W) == m^2 + G3(k-a-1) - G3(-a-2) + G3(k+j) - G3(k-1) - G3(k+j+2)",
+  "ok: STK/inc: diagonal inc >= 4 on a>=1, k>=2, j>=1",
+  "ok: baseline: R3=2529, leftover=173 (published 2529/173)",
+  "ok: STK biconditional: 4197 points, 0 failures",
+  "ok: STK covers 41/173 leftover states {(2, 1): 10, (2, 2): 6, (2, 3): 2, (3, 1): 8, (3, 2): 3, (4, 1): 6, (5, 1): 4, (6, 1): 2}",
+  "ok: replay STK: 86 points (grid + census members), 0 bad",
+  "ok: STK inc spot-check: 41 visible members, 0 bad"
+ ],
+ "visible_members": 41
+}

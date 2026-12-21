@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "description": "Exact tau(AG(2,q)) for q=2..5 computed from scratch",
+  "field": "GF(q); GF(4)=GF(2)[a]/(a^2+a+1)",
+  "total_runtime_seconds": 2.251,
+  "python": "stdlib only"
+ },
+ "results": {
+  "2": {
+   "q": 2,
+   "points": 4,
+   "lines": 6,
+   "tau": 3,
+   "count_minimum": 4,
+   "max_no_line": 1,
+   "count_max_no_line": 4,
+   "min_line_count_histogram": {
+    "3": 4
+   },
+   "blocking_size_histogram": {
+    "3": 4,
+    "4": 1
+   },
+   "runtime_seconds": 0.0,
+   "method": "exhaustive 2^(q^2) enumeration",
+   "sanity": {
+    "line_count_ok": true,
+    "regular_degree": 3,
+    "every_pair_on_exactly_one_line": true
+   }
+  },
+  "3": {
+   "q": 3,
+   "points": 9,
+   "lines": 12,
+   "tau": 5,
+   "count_minimum": 54,
+   "max_no_line": 4,
+   "count_max_no_line": 54,
+   "min_line_count_histogram": {
+    "2": 54
+   },
+   "blocking_size_histogram": {
+    "5": 54,
+    "6": 72,
+    "7": 36,
+    "8": 9,
+    "9": 1
+   },
+   "runtime_seconds": 0.001,
+   "method": "exhaustive 2^(q^2) enumeration",
+   "sanity": {
+    "line_count_ok": true,
+    "regular_degree": 4,
+    "every_pair_on_exactly_one_line": true
+   }
+  },
+  "4": {
+   "q": 4,
+   "points": 16,
+   "lines": 20,
+   "tau": 7,
+   "count_minimum": 1120,
+   "max_no_line": 9,
+   "count_max_no_line": 1120,
+   "min_line_count_histogram": {
+    "1": 960,
+    "2": 160
+   },
+   "blocking_size_histogram": {
+    "7": 1120,
+    "8": 4440,
+    "9": 7200,
+    "10": 6688,
+    "11": 4128,
+    "12": 1800,
+    "13": 560,
+    "14": 120,
+    "15": 16,
+    "16": 1
+   },
+   "runtime_seconds": 0.194,
+   "method": "exhaustive 2^(q^2) enumeration",
+   "sanity": {
+    "line_count_ok": true,
+    "regular_degree": 5,
+    "every_pair_on_exactly_one_line": true
+   }
+  },
+  "5": {
+   "q": 5,
+   "points": 25,
+   "lines": 30,
+   "tau": 9,
+   "count_minimum": 28375,
+   "max_no_line": 16,
+   "count_max_no_line": 28375,
+   "min_line_count_histogram": {
+    "0": 10000,
+    "1": 18000,
+    "2": 375
+   },
+   "blocking_8_subsets": 0,
+   "subsets_checked_8": 1081575,
+   "subsets_checked_9": 2042975,
+   "runtime_seconds": 1.206,
+   "runtime_seconds_size8": 0.359,
+   "runtime_seconds_size9": 0.846,
+   "method": "exhaustive C(25,8) (tau>=9: no 8-subset blocks) and C(25,9) (all minimum blocking sets), pair-mask speedup",
+   "max_no_line_verified_by": "complement bijection (max no-line = 25 - tau) and no blocking 8-set <=> every 17-subset contains a line",
+   "sanity": {
+    "line_count_ok": true,
+    "regular_degree": 6,
+    "every_pair_on_exactly_one_line": true
+   }
+  }
+ }
+}

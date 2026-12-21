@@ -1,0 +1,14 @@
+q=11 NH=133 |Gamma|=159720 expected=159720 OK=true
+|dir image (proj gens)|=660 |SL2 mat gens|=660 expected |PSL|=660 OK=true
+K3: q=11 PSL 3-set orbits=1 expect=1 OK=true |stabS3|=6 stab∩PSL|=3 all-in-PSL=false criterionOK=true dets=1,10,10,1,1,10
+P4: q=11 PSL 4-set orbits=2 classes=2 splitClasses=0 predicted=2 OK=true perClassOK=true criterionInvariant=true
+  class lambda=3 type=generic |stab|=4 |stab∩PSL|=2 predictN=1 censusN=1 size=330 critSplit=1 OK=true
+  class lambda=2 type=harmonic |stab|=8 |stab∩PSL|=4 predictN=1 censusN=1 size=165 critSplit=1 OK=true
+k=2: Lambda=7986 GammaOrbits=1 PSLorbits=1 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+k=3: Lambda=26620 GammaOrbits=1 PSLorbits=1 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+k=4: Lambda=59895 GammaOrbits=2 PSLorbits=2 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+  k4 orbit id=0 size=39930 stab_Gamma=4 pslSize=330 pslOrbit=0 dirs=0,1,2,3
+  k4 orbit id=1 size=19965 stab_Gamma=8 pslSize=165 pslOrbit=1 dirs=0,1,2,5
+  k4 stab relation stab_Gamma = 2*stab_PSL OK=true
+k=5: Lambda=95832 GammaOrbits=2 PSLorbits=2 sumOK=true nMatch=true sizeOK=true bijectionOK=true dirPurity=true stabDivOK=true
+ALL OK=true

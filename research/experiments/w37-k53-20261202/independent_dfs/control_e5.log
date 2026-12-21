@@ -1,0 +1,9 @@
+# positive controls for w37k53.exe (gcc 15.2.0 -O3 -march=native)
+# flags: 0 = none, 1 = exactly-one-coverer case split, 2 = forced-future-waste bound, 3 = both
+m=5 E=71 78 85 92 99 flags=0 cap=5000000 :: status=TIMEOUT nodes=5000001 (also TIMEOUT at 55 115 776 nodes / 120 s with no cap)
+m=5 E=71 78 85 92 99 flags=1 cap=5000000 :: E 5 71 78 85 92 99 status=SAT nodes=433 wall_ms=2 :: VERIFY OK MAX_LINE_HIT 6
+m=5 E=71 78 85 92 99 flags=2 cap=5000000 :: E 5 71 78 85 92 99 status=SAT nodes=141520 wall_ms=436 :: VERIFY OK MAX_LINE_HIT 6
+m=5 E=71 78 85 92 99 flags=3 cap=5000000 :: E 5 71 78 85 92 99 status=SAT nodes=60 wall_ms=0 :: VERIFY OK MAX_LINE_HIT 6
+m=6 E=8 9 10 11 12 13 (C = perp(0)\{0}) :: E 6 8 9 10 11 12 13 status=SAT nodes=6696 wall_ms=20 :: VERIFY OK MAX_LINE_HIT 7
+# the two 400-line-verified witnesses (W55 = K1483 double pencil, W56 = perp(0)\{0})
+W55 WITNESS n=55 0 1 154 202 4 298 6 7 65 58 332 215 318 195 77 68 61 380 311 366 147 74 69 133 101 95 86 81 35 66 59 236 359 222 291 76 67 181 103 98 87 84 49 70 277 100 97 89 83 56 71 78 85 92 99

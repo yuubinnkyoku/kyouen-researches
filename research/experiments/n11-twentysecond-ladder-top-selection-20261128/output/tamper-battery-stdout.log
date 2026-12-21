@@ -1,0 +1,7 @@
+T1: rc=1 overall=FAIL fails=['P2:closure-unknown-recomputed-797', 'P2:top5-ladder-rows'] expected~['P2:closure-unknown-recomputed-797', 'P2:top5-ladder-rows'] -> FAIL-CLOSED OK
+T2: rc=1 overall=FAIL fails=['P2:closure-unknown-recomputed-797', 'P3:class34269-adopted', 'P4:selection-class', 'P4:selection-keys', 'P4:selection-s5-index'] expected~['P2:closure-unknown-recomputed-797', 'P3:class34269-adopted'] -> FAIL-CLOSED OK
+T3: rc=1 overall=FAIL fails=['P3:class34269-adopted', 'P4:selection-class', 'P4:selection-keys', 'P4:selection-s5-index'] expected~['P3:class34269-adopted', 'P4:selection-class', 'P4:selection-keys', 'P4:selection-s5-index'] -> FAIL-CLOSED OK
+T4: rc=1 overall=FAIL fails=['P2:closure-unknown-recomputed-797', 'P4:selection-keys', 'P4:selection-s5-index'] expected~['P2:closure-unknown-recomputed-797', 'P4:selection-keys', 'P4:selection-s5-index'] -> FAIL-CLOSED OK
+T5: rc=1 overall=FAIL fails=['P2:closure-unknown-recomputed-797'] expected~['P2:closure-unknown-recomputed-797'] -> FAIL-CLOSED OK
+CLEAN: rc=0 overall=PASS run sha a3e2bb4c == run1 a3e2bb4c -> RE-PASS OK
+ALL: 5/5 FAIL-CLOSED + CLEAN CONTROL

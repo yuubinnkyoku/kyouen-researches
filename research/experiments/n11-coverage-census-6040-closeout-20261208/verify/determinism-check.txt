@@ -1,0 +1,28 @@
+Determinism check (2026-12-08 ~06:2xZ, this session)
+
+Both sha-pinned scripts re-run on the frozen 4-part raw snapshot
+(input/raw-done-snapshot.txt.part1of4..part4of4, direct concatenation
+cmp-verified byte-exact against input/raw-done-snapshot.txt):
+
+  python3 scripts/dupkey_ledger_v2.py
+  python3 scripts/class_planner.py
+
+All 5 outputs byte-identical to the first run (cmp):
+
+  IDENTICAL class-planner.csv
+  IDENTICAL closed-groups.csv
+  IDENTICAL closeout-queue.csv
+  IDENTICAL key-secured-gain.txt
+  IDENTICAL ledger-v2-report.txt
+
+Script pins (sha256, identical to the 11490-closeout census kit
+n11-coverage-census-11490-closeout-20261208):
+
+  f935090d4350e02b48aa37aef1b483e23a6f1f6e0fa6f1ef85afa162e6d40f97  scripts/dupkey_ledger_v2.py
+  1c2b071db103192f918e0b09438835b1e04ead56e8d5f28d771658c69c958173  scripts/class_planner.py
+
+gather_snapshot_v2.sh differs from the pinned 11490-closeout copy
+ONLY in the DIRS list (12 new entries, disclosed in README); its
+per-directory logic is byte-identical. Worklist sha256 re-asserted by
+both scripts at run time: 202992f5434aeeaa8f35e145b5842d7cf8499413c
+090c5a9d0b0cd9811fdb0aa.

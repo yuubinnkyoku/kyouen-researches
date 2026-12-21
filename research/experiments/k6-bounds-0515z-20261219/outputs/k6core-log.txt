@@ -1,0 +1,19 @@
+NSUB = 65780
+x1^s = [0, -2, 0, -10, 0, -20, 0, -20, 0, -10, 0, -2, 0]
+x2^s = [0, 4, 0, 12, 0, 8, 0, -8, 0, -12, 0, -4, 0]
+x3^s = [0, -6, 0, 2, 0, 36, 0, 36, 0, 2, 0, -6, 0]
+x4^s = [0, 8, 0, -40, 0, -48, 0, 48, 0, 40, 0, -8, 0]
+x5^s = [0, -10, 0, 110, 0, -132, 0, -132, 0, 110, 0, -10, 0]
+x6^s = [0, 12, 0, -220, 0, 792, 0, -792, 0, 220, 0, -12, 0]
+H0   = [1, 0, 6, 0, 15, 0, 20, 0, 15, 0, 6, 0, 1]
+p=5 u=1 A=2 B=1: npts=26 set_match=True W_int=10250==W_fast=10250==W_dir=10250 D_int=16250==D_fast=16250==D_dir=16250 match=True
+p=13 u=1 A=3 B=2: npts=26 set_match=True W_int=2636400==W_fast=2636400==W_dir=2636400 D_int=3787368==D_fast=3787368==D_dir=3787368 match=True
+p=17 u=1 A=4 B=1: npts=26 set_match=True W_int=17494800==W_fast=17494800==W_dir=17494800 D_int=22717712==D_fast=22717712==D_dir=22717712 match=True
+p=29 u=1 A=5 B=2: npts=26 set_match=True W_int=439638550==W_fast=439638550==W_dir=439638550 D_int=613703090==D_fast=613703090==D_dir=613703090 match=True
+p=41 u=1 A=5 B=4: npts=26 set_match=True W_int=3149798400==W_fast=3149798400==W_dir=3149798400 D_int=4253520400==D_fast=4253520400==D_dir=4253520400 match=True
+p=5 u=3 A=2 B=1: npts=26 set_match=True
+p=13 u=3 A=3 B=2: npts=26 set_match=True
+p=37 u=1 A=6 B=1: npts=26 set_match=True W_int=1612679040==W_fast=1612679040==W_dir=1612679040 D_int=1792983768==D_fast=1792983768==D_dir=1792983768 match=True
+p=53 u=1 A=7 B=2: npts=26 set_match=True W_int=15524016480==W_fast=15524016480==W_dir=15524016480 D_int=15557606008==D_fast=15557606008==D_dir=15557606008 match=True
+p=61 u=1 A=6 B=5: npts=26 set_match=True W_int=27353148240==W_fast=27353148240==W_dir=27353148240 D_int=50194396560==D_fast=50194396560==D_dir=50194396560 match=True
+CALIBRATE OK (10 ok / 0 bad)

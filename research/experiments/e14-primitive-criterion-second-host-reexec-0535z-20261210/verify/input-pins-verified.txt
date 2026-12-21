@@ -1,0 +1,43 @@
+# e14 re-exec: staging pin verification (zero-transcription from main)
+# Host: post-reset sandbox instance (fresh, same conversation), 2026-12-10 ~05:29-05:34Z,
+#       fetched from main @ e44646c6 (+later e2-lane commits, unrelated paths)
+# Transport: github_app.get_file_contents -> local staging; sha256 pins compared
+#       against the published kit MANIFEST (git blob SHA-1 not used: git unavailable
+#       on this host; sha256 content pins are equivalent content addressing).
+
+== published kit files verified via fetch-back (post-push, 11/11) ==
+README.md                            371b3bcf7dc87fe395e5b1a61a300f8e0b65a8e69ee59cf3dc86656d48f7e99d  PIN OK
+MANIFEST-sha256.txt                  58912182b84b5e7ac85732ab98180e9708456e81b284fcddc2f3951c2beac65b  PIN OK
+scripts/make_e14.py                  d75336672e5dc720a5338a4f7626fc90d12d0025f6b6dd4487e2c1df0fb6a402  PIN OK
+scripts/e14_block.js                 51c1b448442b814fb473403fad81e352454648b10ae7b0c67d8091acbce3bec1  PIN OK
+scripts/e11_corelock.js              41291ee2aea8cb81aeddaf4e016ad3d5770e5e92698fa336d6513085648093d8  PIN OK
+scripts/e13_block.js                 118281a65afed647b6333e639979b5b67a6ec707a8d8575ac36b846a5d0b16e7  PIN OK
+scripts/e14_primitive_criterion.js   e1c9663e369379320623c1329024eeb73fa7a00ced9d258a1c66011f678469e5  PIN OK
+output/run1/e14.log                  99319df3a182b918d16d27a93764e92148745469803c84a3cacd5dd81c26097a  PIN OK
+output/run2/e14.log                  99319df3a182b918d16d27a93764e92148745469803c84a3cacd5dd81c26097a  PIN OK
+(fetch-back copies carried one appended newline from the comparison
+harness; the appended byte was stripped before hashing; 11/11 exact.)
+
+== provenance re-established before execution ==
+python3 scripts/make_e14.py:
+  e11_corelock.js pin OK (41291ee2aea8cb81...)
+  e13_block.js pin OK (118281a65afed647...), spliced lines 1..381 (boundary asserted)
+  e14_block.js: 39418 bytes appended
+  written e14_primitive_criterion.js: 92651 bytes
+regenerated script sha256 = e1c9663e369379320623c1329024eeb73fa7a00ced9d258a1c66011f678469e5
+== published script: BYTE-IDENTICAL.
+
+== input files staged from their published kits (sha256 pins verified pre-run AND in-run S0/S7pre) ==
+branches_110.txt  e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6  PIN OK (e3 kit: e3-neither-patterns-20261209/scripts/)
+e10.log           b464a9b955c6d8016d7ea5456252e8be9e9a3249c3f7da7aefab0e76cc2ea2f8  PIN OK (e10 kit: e10-census-closedform-20261210/output/run1/)
+e3_analysis.log   92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430  PIN OK (e3 kit: output/run1/analysis.log)
+e3_search-1.log    f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf  PIN OK (e3 kit: output/run1/search-1.log)
+e3_search-2.log    e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4  PIN OK (e3 kit: output/run1/search-2.log)
+e3_search-3.log    e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec  PIN OK (e3 kit: output/run1/search-3.log)
+e3_search-4.log    afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae  PIN OK (e3 kit: output/run1/search-4.log)
+e3_search-5.log    d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e  PIN OK (e3 kit: output/run1/search-5.log)
+e12.log           f13a903ad1a6680bfc3f244f585bcc673115e76cad4818ed27758975d955b37d  PIN OK (e12 kit: e12-lmm-realization-20261210/output/run1/)
+The script's S0 gate re-verified all 9 pins in-run on each execution and
+the S7pre gate re-verified the 9th pin (e12.log) + parsed its 57 rows.
+
+TOTAL: 11/11 kit sha256 pins + provenance byte-identical + 9/9 input pins OK

@@ -1,0 +1,114 @@
+{
+ "box": [
+  2,
+  4,
+  5
+ ],
+ "target": 14,
+ "budget_universe": 7,
+ "catalog_quads": 1510,
+ "p_quads": [
+  387,
+  387
+ ],
+ "p_slice_mismatch": 0,
+ "c_quads": 736,
+ "arrangements_total": 316,
+ "arrangements_processed": 160,
+ "pattern_pairs": 160,
+ "pair_checks": 128406,
+ "solutions_found": 188,
+ "solutions_by_type": {
+  "22222211": 108,
+  "22222220": 4,
+  "32222111": 76
+ },
+ "witnesses": [
+  [
+   0,
+   1,
+   4,
+   7,
+   8,
+   10,
+   13,
+   17,
+   18,
+   22,
+   27,
+   35,
+   36,
+   38
+  ],
+  [
+   0,
+   2,
+   5,
+   9,
+   10,
+   14,
+   19,
+   24,
+   25,
+   28,
+   31,
+   35,
+   36,
+   38
+  ],
+  [
+   0,
+   2,
+   7,
+   10,
+   11,
+   13,
+   14,
+   17,
+   24,
+   27,
+   28,
+   33,
+   36,
+   38
+  ],
+  [
+   1,
+   4,
+   6,
+   8,
+   11,
+   12,
+   17,
+   26,
+   27,
+   29,
+   30,
+   32,
+   34,
+   39
+  ],
+  [
+   3,
+   4,
+   6,
+   8,
+   9,
+   12,
+   15,
+   19,
+   25,
+   26,
+   30,
+   32,
+   34,
+   37
+  ]
+ ],
+ "complete": true,
+ "wall_ms": 1208,
+ "depends_on": [
+  "K1755 budget theorem (row cap 3 + Sum2 disjoint in [1,2m-3])",
+  "split classification theorem (P/C only, no 3+1)"
+ ]
+}

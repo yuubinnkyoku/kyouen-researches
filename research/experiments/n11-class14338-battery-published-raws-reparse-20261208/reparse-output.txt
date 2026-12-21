@@ -1,0 +1,18 @@
+A: published-pin checks=13 lane-local-pin checks=57 pins=70
+B: replay blocks parsed=224
+B: rows with gate verdict=55; 30M escalations=[1942] [(1942, (30000000, 1, 17980263))]
+D: k18cal gate 2/2 exact (88,0,15000000,2,2794769)
+C: rows with third verdict=55; pairs identical unless F above
+D: k18cal third prefix exact
+E: facts-vs-transcript key/legal checked (unless F above)
+F: two-impl agreement=55/55
+G: results CSV field-exact rows=55/55
+H: tally win=7 [1893, 1894, 1898, 1901, 1940, 1941, 1942]
+H: tally loss=48 indef=0 []
+H: verify-report tokens checked
+I: dup r1893=r1732 gate node-exact (4642734 nodes, verdict 1, cap 15000000, key 1153484454560268320:544)
+I: dup r1893=r1732 third node-exact (nodes 5385620, verdict 1)
+I: dup r1895=r1717 gate node-exact (1738765 nodes, verdict 2, cap 15000000, key 1152921504606847008:672)
+I: dup r1895=r1717 third node-exact (nodes 1964626, verdict 2)
+
+TOTAL FAILS: 0

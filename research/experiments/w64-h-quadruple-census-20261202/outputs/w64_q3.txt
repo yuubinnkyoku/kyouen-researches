@@ -1,0 +1,24 @@
+q=3 NH=13 image order=216 reduced gens=3 membership=ALL IN
+4-sets total=715 (C(13,4) expected 715)
+orbits=10
+all sizes divide image order: true
+sum of orbit sizes=715 match=true
+sieve keys=10 (complete iff == orbits)
+purity=true (all sets in each orbit share the sieve key)
+q=3 NH=13 |image|=216 gens=3 membership=ALL
+total 4-sets=715 orbits=10 stabOK=true sumOK=true
+sieve keys=10 orbits=10 allKeysSingleOrbit=true
+
+orbit | size | stab | key | rep(pts as d:h / p0)
+0 | 36 | 6 | p0|part31|F2x,F2x,F2x,F5a2 | 0:0 0:1 0:2 1:0
+1 | 54 | 4 | p0|part22|F2x,F2x,F2x,F2x | 0:0 0:1 1:0 1:1
+2 | 216 | 1 | p0|part211|F1c1,F2x,F2x,F6x | 0:0 0:1 1:0 2:0
+3 | 108 | 2 | p0|part211|F1c1,F1c1,F2x,F2x|chiTT_N | 0:1 0:2 1:0 2:0
+4 | 9 | 24 | p0|part1111|F6x,F6x,F6x,F6x | 0:0 1:0 2:0 3:0
+5 | 72 | 3 | p0|part1111|F1c1,F1c1,F1c1,F6x | 0:1 1:0 2:0 3:0
+6 | 4 | 54 | p1|part3|F4x,F4x,F4x,F5a2 | 0:0 0:1 0:2 p0
+7 | 108 | 2 | p1|part21|F2x,F3x,F3x,F4x | 0:0 0:1 1:0 p0
+8 | 36 | 6 | p1|part111|F3x,F3x,F3x,F6x | 0:0 1:0 2:0 p0
+9 | 72 | 3 | p1|part111|F1c1,F3x,F3x,F3x | 0:1 1:0 2:0 p0
+
+=== key groups with >1 orbit (candidate splits) ===

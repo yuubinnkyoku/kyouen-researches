@@ -1,0 +1,28 @@
+[0] input integrity: 11/11 git blob sha1 checks exact (111th fetch-back list re-verified by kit 2; frontier file corroborated by the connector)
+[1] model rebuilt from raws: 36 clean pairs, OLS 1.1229 -0.01657, LOO envelope 0.0191 (published values reproduced)
+[2] 12643 class history (492-528, 37 thirds; 5 capped rows resolved at 30M A/B node-identical): min 1,870,383 / q10 2,506,452 / median 5,714,857 / q90 15,315,864 / max 17,033,104 / mean 7101481
+    r529 recovered third 10,897,398 ranks 30/37 (81st percentile, consistent with the 108th's p81 watch-flag note)
+[3] heuristic provenance closed: HEURISTIC:4915606 == r522's measured third (both artifacts); ledger pred_gate 4,264,780 == fit(4915606) under the rebuilt model; the constant sits at rank 16/37 of the class history (below the median 5,714,857)
+[4] all 16 rows anchored on key/hi/legal/s5/class across the 106th ledger, the 97th facts and the 99th frontier inputs (0 mismatches; all fresh in_chain_r528end=0, class 12643)
+[5] distributional pre-registration for the 16-row model-expected total fit(third) sum (r529 third known = 10,897,398 -> fit 9.31M; 15 fresh thirds treated as exchangeable draws from the 37-row class history, with replacement, 2000 trials each):
+    MT seed 110: P5 76.9M P50 99.9M P95 127.9M P0.5 67.5M P99.5 143.3M
+    LCG64: P5 77.1M P50 100.0M P95 126.4M P0.5 64.2M P99.5 141.4M
+    SplitMix64: P5 77.1M P50 100.1M P95 126.9M P0.5 67.2M P99.5 144.6M
+    PRE-REGISTERED (exchangeability band): the 16-row all-decisive model-expected total sum_i fit(third_i) predicted in [76.9M, 127.9M] (P5-P95); OUTSIDE [67.5M, 143.3M] (P0.5-P99.5) falsifies the exchangeability assumption (or a transcription), never a verdict
+    (contrast: the ledger's heuristic-constant total would be 16 x 4,264,780 = 68.2M; the transfer constant sits below the class median, so the exchangeability band sits higher - both are planning numbers only)
+[6] cap-count pre-registration: class history has 5/37 thirds above the 15M cap (p=0.1351); for the 15 fresh thirds X ~ Binomial(15, p): E[X]=2.03, P(X>=6)=0.0102 -> PRE-REGISTERED band [0, 5] capped rows among 530-544; 6 or more falsifies the exchangeability assumption. Plan ~2 x 30M third escalations (and 30M gate escalation on cap/INDET per the 102nd protocol).
+[7] r529 determinism checkpoint (PRE-REGISTERED): the recovered value is single-pass (A only, B missing); the 97th precedent is 9/9 fresh pairs (520-528) reproducing recovered values node-identically. A fresh r529 third pair must be A=B AND equal 10897398 exactly; any deviation falsifies engine/chain-state identity (the 529-544 run must stop and be re-anchored before any row is scored).
+    conditional scoring rule (post-measurement, identical in form to kit 2):
+    per row i with measured third t_i: gate 4-pass total g_i within fit(t_i) x (1 +/- 0.0191); decisive-subset total within
+    [sum fit(t_i) - 2 x 0.0191 x sum t_i, sum fit(t_i) + 2 x 0.0191 x sum t_i]; capped/INDET rows are excluded from the subset sum, not scored.
+[8] negative controls A (tampered key), B (tampered r522 third), C (tampered r529 checkpoint), D (tampered legal) all fire
+
+FAILURES: 0
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. Everything pre-registered above is a
+falsifiable planning prediction only; it is not evidence about any verdict,
+and no measurement has been made on this host.

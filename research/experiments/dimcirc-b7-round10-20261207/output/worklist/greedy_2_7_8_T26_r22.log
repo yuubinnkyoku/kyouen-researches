@@ -1,0 +1,50 @@
+=== r22 greedy (2,7,8) T=26 sweep START 10:44:07 ===
+[2026-12-08T10:44:10.345Z] restart=0 new best=1 (flushed, full-catalog verified)
+[2026-12-08T10:44:11.182Z] restart=0 new best=2 (flushed, full-catalog verified)
+[2026-12-08T10:44:11.807Z] restart=0 new best=3 (flushed, full-catalog verified)
+[2026-12-08T10:44:12.392Z] restart=0 new best=4 (flushed, full-catalog verified)
+[2026-12-08T10:44:12.771Z] restart=0 new best=5 (flushed, full-catalog verified)
+[2026-12-08T10:44:13.328Z] restart=0 new best=6 (flushed, full-catalog verified)
+[2026-12-08T10:44:13.979Z] restart=0 new best=7 (flushed, full-catalog verified)
+[2026-12-08T10:44:14.542Z] restart=0 new best=8 (flushed, full-catalog verified)
+[2026-12-08T10:44:15.427Z] restart=0 new best=9 (flushed, full-catalog verified)
+[2026-12-08T10:44:15.966Z] restart=0 new best=10 (flushed, full-catalog verified)
+[2026-12-08T10:44:16.427Z] restart=0 new best=11 (flushed, full-catalog verified)
+[2026-12-08T10:44:18.009Z] restart=0 new best=12 (flushed, full-catalog verified)
+[2026-12-08T10:44:18.443Z] restart=0 new best=13 (flushed, full-catalog verified)
+[2026-12-08T10:44:19.031Z] restart=0 new best=14 (flushed, full-catalog verified)
+[2026-12-08T10:44:19.569Z] restart=0 new best=15 (flushed, full-catalog verified)
+[2026-12-08T10:44:19.968Z] restart=0 new best=16 (flushed, full-catalog verified)
+[2026-12-08T10:44:20.445Z] restart=0 new best=17 (flushed, full-catalog verified)
+[2026-12-08T10:44:21.028Z] restart=0 new best=18 (flushed, full-catalog verified)
+[2026-12-08T10:44:21.690Z] restart=0 new best=19 (flushed, full-catalog verified)
+[2026-12-08T10:44:22.229Z] restart=4 new best=20 (flushed, full-catalog verified)
+[2026-12-08T10:44:23.926Z] restart=8 new best=21 (flushed, full-catalog verified)
+[2026-12-08T10:44:24.549Z] restart=32 new best=22 (flushed, full-catalog verified)
+[2026-12-08T10:44:25.983Z] restart=1310 new best=23 (flushed, full-catalog verified)
+r=20000 best=23 t=30s
+r=40000 best=23 t=36s
+[2026-12-08T10:44:49.161Z] restart=44518 new best=24 (flushed, full-catalog verified)
+r=60000 best=24 t=46s
+r=80000 best=24 t=52s
+r=100000 best=24 t=59s
+r=120000 best=24 t=66s
+r=140000 best=24 t=72s
+r=160000 best=24 t=78s
+r=180000 best=24 t=84s
+RUN1 (cold 200k seed 278001) done 10:45:43: best_size=24 reached_target=false wall=91094ms
+warm start from base_2_7_8_from_2_6_8_23.json: best=23 (full-catalog verified)
+r=20000 best=23 t=7s
+r=40000 best=23 t=13s
+r=60000 best=23 t=20s
+r=80000 best=23 t=26s
+r=100000 best=23 t=32s
+r=120000 best=23 t=39s
+r=140000 best=23 t=45s
+r=160000 best=23 t=51s
+[2026-12-08T10:46:44.837Z] restart=164920 new best=24 (flushed, full-catalog verified)
+r=180000 best=24 t=67s
+RUN2 (warm 200k seed 278002) done 10:47:10: best_size=24 reached_target=false wall=79713ms
+RUN3 (cold 300k seed 278003) done 10:49:18: best_size=23 reached_target=false wall=122268ms
+(best=24 witnesses: witness_check.py catalog-free Fraction safe; ties published LB 24 [K1787], no novelty)
+=== r22 greedy sweep END 10:49:18 ===

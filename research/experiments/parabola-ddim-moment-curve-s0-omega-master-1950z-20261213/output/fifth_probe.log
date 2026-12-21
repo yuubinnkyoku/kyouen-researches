@@ -1,0 +1,28 @@
+m=67: unexplained=[1202, 1328, 1332, 1336]
+  v=1202 (-138 vs 20m; -4 vs 18m):
+    remove(rel)=[2, 66, 267] add(rel)=[-1, 67, 269] preserved=True
+    blocks(rel)=[(-1, 1), (3, 65), (67, 266), (268, 269)]
+  v=1328 (-12 vs 20m; +122 vs 18m):
+    remove(rel)=[3, 65, 267] add(rel)=[-1, 67, 269] preserved=True
+    blocks(rel)=[(-1, 2), (4, 64), (66, 266), (268, 269)]
+  v=1332 (-8 vs 20m; +126 vs 18m):
+    remove(rel)=[3, 65, 268] add(rel)=[-1, 67, 270] preserved=True
+    blocks(rel)=[(-1, 2), (4, 64), (66, 267), (270, 270)]
+  v=1336 (-4 vs 20m; +130 vs 18m):
+    remove(rel)=[2, 65, 267] add(rel)=[-2, 67, 269] preserved=True
+    blocks(rel)=[(-2, -2), (0, 1), (3, 64), (66, 266), (268, 269)]
+
+m=100: unexplained=[1796, 1988, 1992, 1996]
+  v=1796 (-204 vs 20m; -4 vs 18m):
+    remove(rel)=[2, 99, 399] add(rel)=[-1, 100, 401] preserved=True
+    blocks(rel)=[(-1, 1), (3, 98), (100, 398), (400, 401)]
+  v=1988 (-12 vs 20m; +188 vs 18m):
+    remove(rel)=[3, 98, 399] add(rel)=[-1, 100, 401] preserved=True
+    blocks(rel)=[(-1, 2), (4, 97), (99, 398), (400, 401)]
+  v=1992 (-8 vs 20m; +192 vs 18m):
+    remove(rel)=[3, 98, 400] add(rel)=[-1, 100, 402] preserved=True
+    blocks(rel)=[(-1, 2), (4, 97), (99, 399), (402, 402)]
+  v=1996 (-4 vs 20m; +196 vs 18m):
+    remove(rel)=[2, 98, 399] add(rel)=[-2, 100, 401] preserved=True
+    blocks(rel)=[(-2, -2), (0, 1), (3, 97), (99, 398), (400, 401)]
+

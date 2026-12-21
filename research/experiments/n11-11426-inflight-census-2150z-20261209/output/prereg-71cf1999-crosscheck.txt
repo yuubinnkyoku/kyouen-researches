@@ -1,0 +1,50 @@
+# Cross-check: mount-side r7784 third-60M preregistration (71cf1999) vs this kit's freeze manifest
+
+The parallel mount-side session (continuation of the 2100z census session,
+same sandbox that launched the 11426 lane driver) published the r7784
+third-60M battery PREREGISTRATION at 21:34:19Z, commit 71cf1999
+(`research/log/2026-12-09-n11-r7784-third60m-prereg-2140z.md`), BEFORE this
+kit was pushed and BEFORE any 60M battery launch. That prereg is the primary
+script-first preregistration for the r7784 battery; this kit does NOT
+duplicate it. This file records the independent cross-check.
+
+## Baseline pin cross-confirmation (4/4 MATCH)
+
+The 71cf1999 prereg pins four r7784 raw files by sha256 ("re-hashed this
+session from the lane dir"). This kit's freeze manifest
+(input/freeze-manifest-11426.csv) was generated INDEPENDENTLY by this
+repo-side session from the synced lane copy, before reading the prereg.
+All four match exactly:
+
+  r7784.done               cfb0345c4344b98fd55c7fd9735138838d24987998efa17af6bd4adb058c5bd5  MATCH
+  r7784.third.done         e77bc591f4353cabf5625c485f9aa68615a6fd6ae6e1c9dd9ad6b84263c74104  MATCH
+  r7784.third.A.15000000   eabd9452bdee4ef1a5dec3390c36619e2288984cd9ce1ef6a284efbf653ec8cb  MATCH
+  r7784.third.A.30000000   2715368be1b0db2de7ad79f14dd0e1aa3e46c3dc55936c17300269eceb0e711d  MATCH
+
+Two sessions on two hosts derived identical hashes from the same lane
+artifacts: the synced copy is byte-faithful for the frozen rows, and both
+sides pinned the same baseline before the battery runs.
+
+## Driver-liveness resolution
+
+This session observed no synced artifacts after r7805's pp1 pair
+(21:31:10Z, wall_s=6) through ~21:43Z and recorded two hypotheses (driver
+death vs sync lag). The 71cf1999 prereg resolves it: the lane driver
+(pid 470, deadline 1796862837) was alive and concurrently running the
+remaining rows at ~21:40Z on the mount. The observation was therefore
+knowledge-root sync lag toward this sandbox, NOT driver death. The
+mid-flight census and freeze manifest are unaffected (frozen rows are
+immutable; the verifier and census are read-only).
+
+## Ownership / non-duplication disclosure
+
+- The r7784 60M battery plan, invocation, expected forms (decisive ==
+  gate verdict OR deterministic indef at 60M), and claim file
+  (_claim-r7784-third60m-20261209.md) belong to the mount session's
+  prereg (71cf1999). This kit's S5 census line ("REGISTER ... external 60M
+  battery candidate") is an observation of the same facts, published
+  concurrently and independently; no battery was launched by this session.
+- The mount session's protocol defers verify_closeout_ranks35.sh 11426 to
+  post-LANE11426_DONE on its side; this kit's live mid-flight verifier run
+  is an independent, read-only third-party execution from a different host
+  and does not interfere with the driver.

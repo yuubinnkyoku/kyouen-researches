@@ -1,0 +1,48 @@
+chunk 1 sorted, uniques 15851
+dedup w11/keys_k1.bin keys=190212 uniques=15851
+node:internal/buffer:88
+  throw new ERR_OUT_OF_RANGE(type || 'offset',
+  ^
+
+RangeError [ERR_OUT_OF_RANGE]: The value of "offset" is out of range. It must be >= 0 and <= 8388604. Received 8388608
+    at boundsError (node:internal/buffer:88:9)
+    at checkBounds (node:internal/buffer:57:5)
+    at checkInt (node:internal/buffer:76:3)
+    at writeU_Int32LE (node:internal/buffer:694:3)
+    at Buffer.writeUInt32LE (node:internal/buffer:707:10)
+    at Object.<anonymous> (/home/user/kfast48/kit/w44.js:375:39)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12) {
+  code: 'ERR_OUT_OF_RANGE'
+}
+
+Node.js v22.20.0
+bash: line 1:   973 Killed                  node kit/w44.js 11 dedup w11/keys_k$k.bin
+bash: line 1:   980 Killed                  node kit/w44.js 11 dedup w11/keys_k$k.bin
+bash: line 1:   987 Killed                  node kit/w44.js 11 dedup w11/keys_k$k.bin
+bash: line 1:   994 Killed                  node kit/w44.js 11 dedup w11/keys_k$k.bin
+bash: line 1:  1001 Killed                  node kit/w44.js 11 dedup w11/keys_k$k.bin
+bash: line 1:  1008 Killed                  node kit/w44.js 11 dedup w11/keys_k$k.bin
+node:internal/buffer:88
+  throw new ERR_OUT_OF_RANGE(type || 'offset',
+  ^
+
+RangeError [ERR_OUT_OF_RANGE]: The value of "offset" is out of range. It must be >= 0 and <= 8388604. Received 8388608
+    at boundsError (node:internal/buffer:88:9)
+    at checkBounds (node:internal/buffer:57:5)
+    at checkInt (node:internal/buffer:76:3)
+    at writeU_Int32LE (node:internal/buffer:694:3)
+    at Buffer.writeUInt32LE (node:internal/buffer:707:10)
+    at Object.<anonymous> (/home/user/kfast48/kit/w44.js:375:39)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12) {
+  code: 'ERR_OUT_OF_RANGE'
+}
+
+Node.js v22.20.0
+chunk 1 sorted, uniques 15851
+dedup w11/keys_k10.bin keys=190212 uniques=15851

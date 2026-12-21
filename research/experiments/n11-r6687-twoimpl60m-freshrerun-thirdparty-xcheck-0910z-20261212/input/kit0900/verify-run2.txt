@@ -1,0 +1,33 @@
+NOTE S1 pin host_bin absent from the kit (mount-only, not republished); pin 36542394eb3f7ab0134d063626afde375f31f9569fb9254f6e28ffed4702b7fb
+OK S1 pin third_impl.js 08ea958ff59c3234
+OK S1 pin k18.input.csv 40a6aa78aa4eb769
+OK S1 pin r6687.input.csv 082b2bab126871f6
+OK S7 input target line target,0,5,1152922054363713536,32,103,0,0,0,0,0
+OK S2 k18 gate pp1 88,0,15000000,2,2794769
+OK S2 k18 gate pp2 88,0,15000000,2,2794769
+OK S3 k18 third prefix third,k18cal,5,88,88,2,3206199,1825665,9.93,
+OK S3 k18 third ttOverwrites 
+OK S4 r6687 @30M INDET-form repro 103,0,30000000,0,30000000
+OK S7 gate pp1 key/legal echo 
+OK S7 gate pp2 key/legal echo 
+OK S7 gate pp3 key/legal echo 
+OK S7 gate pp4 key/legal echo 
+OK S5 gate 4/4 @60M node-exact ['103,0,60000000,1,30861702', '103,0,60000000,1,30861702', '103,0,60000000,1,30861702', '103,0,60000000,1,30861702']
+OK S6 third A/B pair-identical (fields 1-8,10-) 
+OK S6 third result/nodes 1,36948460
+OK S6 third clean clean
+OK S6 third ttOverwrites/memoPower 
+OK S7 third key/legal echo 
+OK S8 log START 
+OK S8 log START engine prefixes 
+OK S8 log k18 gate line 
+OK S8 log k18 third line 
+OK S8 log 30M repro line 
+OK S8 log pp1 line 
+OK S8 log pp2 line 
+OK S8 log pp3 line 
+OK S8 log pp4 line 
+OK S8 log third lines 
+OK S8 log ALL_COMPLETE 
+OK S8 log no ABORT 
+VERIFY_OK=31 VERIFY_BAD=0

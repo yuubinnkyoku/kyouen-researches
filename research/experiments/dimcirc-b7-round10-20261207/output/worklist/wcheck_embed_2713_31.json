@@ -1,0 +1,77 @@
+{
+ "round": "round27 (2026-12-08)",
+ "method": "catalog cross-check + structure on top of catalog-free Fraction checks (all 4-subsets)",
+ "note": "id-preserving embeddings of the (2,7,13) 31-point witness into B(2,7,14..17): independent re-verification of the >=31 lower bounds for the new sweep cells",
+ "fraction_checks": {
+  "witness_2_7_14_31_embed.json": {
+   "quads_checked": 31465,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_7_15_31_embed.json": {
+   "quads_checked": 31465,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_7_16_31_embed.json": {
+   "quads_checked": 31465,
+   "forbidden": 0,
+   "safe": true
+  },
+  "witness_2_7_17_31_embed.json": {
+   "quads_checked": 31465,
+   "forbidden": 0,
+   "safe": true
+  }
+ },
+ "checks": [
+  {
+   "file": "witness_2_7_14_31_embed.json",
+   "size": 31,
+   "catalog_quads": 137803,
+   "contained": 0,
+   "row_sizes": "3,3,3,2,2,2,2,2,2,2,2,2,2,2",
+   "sum2": 20,
+   "distinct": 20,
+   "max": 23,
+   "bound": 25,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_7_15_31_embed.json",
+   "size": 31,
+   "catalog_quads": 165796,
+   "contained": 0,
+   "row_sizes": "3,3,3,2,2,2,2,2,2,2,2,2,2,2",
+   "sum2": 20,
+   "distinct": 20,
+   "max": 23,
+   "bound": 27,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_7_16_31_embed.json",
+   "size": 31,
+   "catalog_quads": 197528,
+   "contained": 0,
+   "row_sizes": "3,3,3,2,2,2,2,2,2,2,2,2,2,2",
+   "sum2": 20,
+   "distinct": 20,
+   "max": 23,
+   "bound": 29,
+   "verdict": "PASS"
+  },
+  {
+   "file": "witness_2_7_17_31_embed.json",
+   "size": 31,
+   "catalog_quads": 232907,
+   "contained": 0,
+   "row_sizes": "3,3,3,2,2,2,2,2,2,2,2,2,2,2",
+   "sum2": 20,
+   "distinct": 20,
+   "max": 23,
+   "bound": 31,
+   "verdict": "PASS"
+  }
+ ]
+}

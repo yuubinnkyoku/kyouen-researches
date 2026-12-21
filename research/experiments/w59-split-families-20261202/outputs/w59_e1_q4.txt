@@ -1,0 +1,12 @@
+w59 e1 q=4 NP=85 NX=64 NH=21 |G0|=3840
+E1 triples total=13440 expected=13440 ok=true
+p00: count=960 (pred 960 OK) orbits=1 (pred 1 OK) sizes={"960":1} (pred {"960":1} OK) stab=4 stabOK=true
+p01: count=320 (pred 320 OK) orbits=1 (pred 1 OK) sizes={"320":1} (pred {"320":1} OK) stab=12 stabOK=true
+s1: count=960 (pred 960 OK) orbits=1 (pred 1 OK) sizes={"960":1} (pred {"960":1} OK) stab=4 stabOK=true
+s0: count=960 (pred 960 OK) orbits=1 (pred 1 OK) sizes={"960":1} (pred {"960":1} OK) stab=4 stabOK=true
+d2: count=640 (pred 640 OK) orbits=1 (pred 1 OK) sizes={"640":1} (pred {"640":1} OK) stab=6 stabOK=true
+d1: count=3840 (pred 3840 OK) orbits=1 (pred 1 OK) sizes={"3840":1} (pred {"3840":1} OK) stab=1 stabOK=true
+d0: count=5760 (pred 5760 OK) orbits=3 (pred 3 OK) sizes={"1920":3} (pred {"1920":3} OK) stab=2,2,2 stabOK=true
+s0: classes=1 per-class orbits=[1] class-counts=[960] bijection=OK
+d0: classes=3 per-class orbits=[1,1,1] class-counts=[1920,1920,1920] bijection=OK
+RESULT w59 e1 q=4: ALL PASS ms=30

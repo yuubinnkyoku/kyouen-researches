@@ -1,0 +1,51 @@
+n11 169th host: second-host verification of the 154th host
+kit 3 (the second-host verification of the 150th host kit 9,
+itself the second-host verification of the 149th host kit 12,
+itself the second-host verification of the 148th host kit 8,
+itself the second-host verification of the 149th host kit 3,
+itself the second-host verification of the 148th host kit 3,
+merge-aware closeout window (451ff71a, 23801146] structural
+audit, published as push f7f6fd2a).
+Audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s
+are df-pn bookkeeping.
+
+[0.1 mirror154k3 layout (4 files)] PASS  4/4
+[0.2 mirror154k3 MANIFEST recompute (3 entries)] PASS  3 entries
+[0.3 embedded sha256 pins of the 154th kit 3 payload (README/MANIFEST/driver/capture)] PASS
+[0.4 embedded git blob sha1 pins of the mirror154k3 files (fetch-banner provenance)] PASS
+[1.1 mirror-of-150th-kit9 layout (4 files)] PASS  4/4
+[1.2 mirror-of-150th-kit9 sha256 pins (README/MANIFEST/driver/capture)] PASS
+[1.3 mirror-of-150th-kit9 git blob sha1 pins (4 files)] PASS
+[2.1 mirror-of-149th-kit12 layout (4 files)] PASS  4/4
+[2.2 mirror-of-149th-kit12 sha256 pins (README/MANIFEST/driver/capture)] PASS
+[2.3 mirror-of-149th-kit12 git blob sha1 pins (4 files)] PASS
+[3.1 mirror-of-148th-kit8 layout (4 files)] PASS  4/4
+[3.2 mirror-of-148th-kit8 sha256 pins (README/MANIFEST/driver/capture)] PASS
+[3.3 mirror-of-148th-kit8 git blob sha1 pins (4 files)] PASS
+[4.1 mirror-of-149th-kit3 layout (5 files)] PASS  5/5
+[4.2 mirror-of-149th-kit3 sha256 pins (README/MANIFEST/driver/dataset/capture)] PASS
+[4.3 mirror-of-149th-kit3 git blob sha1 pins (5 files)] PASS
+[5.1 mirror-of-148th-kit3 layout (5 files)] PASS  5/5
+[5.2 mirror-of-148th-kit3 sha256 pins (README/MANIFEST/driver/dataset/capture)] PASS
+[5.3 mirror-of-148th-kit3 git blob sha1 pins (5 files)] PASS
+[6.1 unchanged 154th kit 3 driver rc=0 (2 runs)] PASS  rc=0,0
+[6.2 determinism (2 runs byte-identical)] PASS
+[6.3 live run byte-identical with the 154th host's published capture] PASS  11b6d565104fc327...
+[6.4 live run reports 34 gate lines and ALL GATES PASS] PASS  34 gate lines
+[7.1 chain fact: the 149th kit 12 mirror capture sha256 equals the published pin c7600971a1746cd4... and the live run's own gate 7.1 passes (the k12 capture is now reproduced by 4 independent host lineages: 149th -> 150th k9 -> 154th k3 -> this kit; inside each run the unchanged 148th kit 8 driver is spawned twice per kit 12 execution, a fifth host lineage for the kit 8 capture b6b4226f..., each kit 8 run executes the unchanged 149th kit 3 driver twice, a sixth host lineage for the k3 capture 9808b402..., and each kit 3 run re-verifies the unchanged 148th kit 3 window-audit facts, a seventh host lineage for the structural-audit capture 868beb2d...)] PASS
+[7.2 chain fact: the 148th kit 8 mirror capture sha256 equals the published pin b6b4226fc3465118... and the live run's own gate 7.2 passes] PASS
+[7.3 chain fact: 148th kit 3 window-audit data first additions == 1247 (the 154th driver's internal gate 7.3 precondition)] PASS  additions=1247
+[8.T1 tampered mirror154k3 README detected by the 154th driver's own manifest check (rc=1, exactly {0.2}, 34 gate lines)] PASS  rc=1 fails=['0.2'] lines=34
+[8.T2 tampered mirror-of-150th-kit9 README rejected (rc=1, exactly {1.2,1.3,1.4,6.1,6.2,6.4,6.5,8.T1a,8.T1b,8.T3}, 34 gate lines: kit 9 manifest/sha/blob pins, both internal live runs, byte-identity, gate count, the 154th driver's own T1a/T1b controls contaminated, its T3 wrong-pin self-check reading the tampered mirror)] PASS  rc=1 fails=['1.2', '1.3', '1.4', '6.1', '6.2', '6.4', '6.5', '8.T1a', '8.T1b', '8.T3'] lines=34
+[8.T3 usage error (no arguments) -> rc=2 (the 154th driver's own usage convention)] PASS  rc=2
+[9.1 fail-closed wrong-pin self-checks (wrong pins rejected)] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a repository closeout chain
+structural audit and its layers of second-host verification;
+it performs no game-theoretic measurement and makes no claim
+about any verdict.

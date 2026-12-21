@@ -1,0 +1,7 @@
+PASS A0_input_pins 7/7 pinned inputs sha-verified
+PASS A1_graph_counts graph counts ok
+PASS A2_merged_cache 5857 rows
+PASS A3_bracket_classes max_unknown=56 classes=32 unknown_range=47-56
+PASS A4_unknown_counts_match_viable_r5 32 classes re-derived from graph+sources, counts equal
+PASS A5_keys_unmeasured_canonical keys=1712 known=0 noncanonical=0 universe_mismatch=0 quarantined=0
+PASS A6_board_child_attribution key-class pairs checked=1718 misses=0

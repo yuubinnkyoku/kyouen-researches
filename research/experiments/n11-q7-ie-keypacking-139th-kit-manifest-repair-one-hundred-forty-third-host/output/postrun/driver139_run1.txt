@@ -1,0 +1,37 @@
+n11 139th host kit 2: second-host verification of the q=7 all-full
+IE key-packing fix (979102fc, four-row-q7-allfull-bonferroni-20261205)
+audit-only; no measurement; standard 11x11 empty board UNKNOWN;
+all rows adoption-pending; verdict not consumed; nodes/wall_s are
+df-pn bookkeeping.
+
+[0.1 manifest covers exactly the payload files] PASS  17 entries
+[0.2 all manifest sha256 match] PASS
+[1.1 blob sha1 orders_all_published.jsonl] PASS  da1b655938e2c5d148ebb88ad16041c646fcac6d
+[1.2 blob sha1 orders_m20_broken_keypacking_published.jsonl] PASS  52681f4e2c41b78ae0102ad7b3a5bff8a96d600e
+[1.3 blob sha1 orders_m20_published.jsonl] PASS  93786315a5d3735a3af30101a97d953ef150734d
+[1.4 blob sha1 orders_allfull_fixed_published.js] PASS  5b2b73fbfa8bd29650071a5a19efd494a0bad0b9
+[1.5 blob sha1 orders_allfull_prefix_published.js] PASS  9689d29d3f42de84c823974ad74e1cd043aa04c5
+[1.6 published orders_all.jsonl carries m=7..20] PASS
+[2.1 published fixed script exits nonzero] PASS  rc=1
+[2.2 failure is ReferenceError: POW is not defined] PASS
+[3.1 repaired script reproduces published m=7..14 live] PASS
+[4.1 kit-recorded repaired m=15..19 equal published] PASS
+[5.1 pre-fix script equals published on m=7..14 live (safe range)] PASS
+[6.1 kit-recorded pre-fix m=17..19 equal published; m=19 is the NC=16 boundary cell of the NC<=16 safety claim] PASS
+[7.1 32-bit shift truncate at NC=17: broken key collides with Smask=0, Number key does not] PASS  {"broken":0,"num":4294967296,"collides":true,"num_differs":true}
+[8.1 m=20 attempts note records two cap-exceeded attempts] PASS
+[8.2 published m=20 fixed record equals the transfer-matrix value] PASS
+[8.3 published broken-keypacking m=20 record is the distinct Bonferroni violator] PASS
+[8.4 no rerun_m20 artifact is claimed] PASS
+[9.T1 tampered published record detected] PASS
+[9.T2 tampered S array detected] PASS
+[9.T3 wrong pinned blob detected] PASS
+[9.T4 tampered key arithmetic detected at m=8] PASS
+
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and all
+closure classes remain UNKNOWN at every point of this kit. This
+kit audits reproducibility of a q=7 wall-counting IE experiment
+only; it performs no game-theoretic measurement and makes no
+claim about any verdict.

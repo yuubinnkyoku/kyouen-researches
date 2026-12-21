@@ -1,0 +1,65 @@
+n11 149th host kit 5: second-host verification of the 148th kit 5
+merge-bearing closeout window (23801146, fe859c39] - fresh re-collection, walk anchor ba680fa3
+audit-only; no measurements; verdicts not consumed
+
+[0] payload integrity of the 148th kit 5:
+  3/3 MANIFEST entries sha256-exact; capture pinned separately (disclosed);
+  MANIFEST self-hash exact
+
+[1] 148th kit 5 driver re-run unchanged (x2) from the mirror:
+  rc=0 x2, runs byte-identical, byte-identical to the published capture,
+  sha256 358a6c87d896a9a3e61e40450cec46f7cacfd13908c2f923ad01c148f2d788d1
+
+[2] embedded DATA extraction and shipped-JSON agreement:
+  shape 15/10/5/4/4/11, walks 25/15; shipped JSON == embedded DATA
+
+[3] this host's fresh live re-collection (output/live-recol-149-kit5.json):
+  sha256 pin exact; 15 get_commit stats, 15 walks perPage=3, head/bound
+  walks 25/15, current-HEAD walk 30 (window head at offset 5), 11 blob
+  pins, 4 x 3-point merge probes
+
+[4] window shape and dates (fresh):
+  15 distinct shas; spine(10)+side(5); head fe859c39; bound 23801146;
+  spine dates strictly decreasing; author == committer 15/15; dates distinct
+
+[5] commit records, triple agreement (embedded / shipped / fresh):
+  15/15 x 3 records equal (dates, msg_head, stats, files in order);
+  per-file sums == stats 15/15; aggregates re-derived 106 / 14,744 / 15
+
+[6] walks, spine/side/bound links, ancestry (fresh):
+  15/15 perPage=3 walks; spine links 9/9 + bound link; side-arm links 5/5;
+  head walk 25 == shipped; bound walk 15 == shipped; head walk contains
+  the bound walk prefix at offset 15 (10 positions, deepest bf3e4eeb);
+  current-HEAD walk suffix [5,30) == head walk with all 15 window shas
+
+[7] merge characterizations re-derived from the fresh records:
+  4/4 both parents in walk(M, perPage=3); merge per-file diff == side net
+  changes (07d6cacf==80e5564e+674a23c2, 50493fa5==42e62ba0,
+  c2ffea74==4055f2a9, 43e45348==0f4e1c30)
+
+[8] content probes re-collected live (fresh):
+  4/4 absent at first parent, present at second parent and merge,
+  byte lengths equal, bytes equal
+
+[9] blob pins at the window head (fresh):
+  11/11 API sha == local git-blob-sha1 recompute; paths equal the shipped
+  pin list (includes the three 149th-host kit READMEs)
+
+[10] negative controls (each must be flagged):
+  N1 per-file addition tamper flagged (3)
+  N2 spine date tamper flagged (2)
+  N3 side-arm link tamper flagged (1)
+  N4 merge signature tamper flagged (1)
+  N5 ancestry position tamper flagged (2)
+  N6 blob sha tamper flagged (1)
+  N7 window aggregate tamper flagged (1)
+  N8 on-disk recol tamper flagged by the sha256 pin
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root
+{60,27}, third move {100,108}, S2 and all closure classes
+(12643/13758/14103/16513 included) are UNKNOWN at all times.
+Verdicts are not consumed; all rows are adoption-pending scratch;
+WIN/LOSS adjudication belongs to the chain owner; nodes/wall_s are
+df-pn bookkeeping.
+FAILURES: 0
+output-sha256: b6e07b4a6a4b98968eaf9ee08340a6ad9545b7dd94b74f7b1894617005212146

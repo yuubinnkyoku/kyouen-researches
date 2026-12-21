@@ -1,0 +1,21 @@
+== input pins verified before execution (second host, 2026-12-10 ~0112Z) ==
+
+all 13 files fetched zero-transcription (github_app batch fetch, pad-forced
+tool-result save, byte-extract, sha256 before use); the script additionally
+re-verifies every input in-run (S0 PIN OK, abort on mismatch):
+
+  e10_census_closedform.js            5b0999748212b73227edc86f586dd514c1037a098db21f2b49078fa38ce3477a  MATCH (kit MANIFEST)
+  e3 scripts/branches_110.txt         in-script PIN, S0 OK
+  e3 output/run1/analysis.log        in-script PIN, S0 OK
+  e3 output/run1/search-1..5.log     in-script PINs, S0 OK (5 files)
+  e4 output/run1/e4.log               ab8eb2bd...  MATCH (also e9 kit input pin)
+  e7 output/run1/e7.log               d633ef9d...  MATCH
+  e8 output/run1/e8.log               3b695da5...  MATCH
+  e9 output/run1/e9.log               4c7c672239549de70f60435b20adf98ea4c9246994e37dc15703582bb21a81b7  MATCH
+  published e10.log (for comparison)  b464a9b9...  MATCH (kit MANIFEST)
+
+staged layout: sibling kit directories resolved relative to the script
+(__dirname/../..), exactly as the source kit README specifies. The e9.log
+character count (33,194 chars) vs GitHub blob size (33,200 bytes) differs by
+the 3 in-file em dashes (U+2014, 3 UTF-8 bytes each); the staged file is
+byte-exact (sha256 above), so this is a char-vs-byte counting note only.

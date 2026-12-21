@@ -1,0 +1,16 @@
+w61 E2 q=2 NX=8 NH=7 |G0|=48 minGens=4
+E2 triples total=196 expected=196 ok=true
+E2 total orbits=11
+key L0c0|p0&p0 -> orbits=1 sizes=12
+key L0c0|r2r3|a0b0|rhox&r2r3|a0b0|rhox -> orbits=1 sizes=12
+key L0c0|r3r3|a1b1|rho1&r3r3|a1b1|rho1 -> orbits=1 sizes=12
+key L0c0|r3r4|a0b1|rhox&r3r4|a1b0|rhox -> orbits=1 sizes=48
+key L0c1|p0&p0 -> orbits=1 sizes=12
+key L0c1|r2r3|a1b1|rho1&r2r3|a1b1|rho1 -> orbits=1 sizes=12
+key L0c1|r3r3|a0b0|rhox&r3r3|a0b0|rhox -> orbits=1 sizes=12
+key L0c1|r3r4|a0b1|rhox&r3r4|a1b0|rhox -> orbits=1 sizes=48
+key L1c1|p0&p0 -> orbits=1 sizes=4
+key L1c1|r3r3|a0b0|rhox&r3r3|a0b0|rhox -> orbits=1 sizes=12
+key L1c1|r3r3|a1b1|rho1&r3r3|a1b1|rho1 -> orbits=1 sizes=12
+keys=11 multi-orbit keys=0 key-constancy failures=0
+RESULT w61 q=2: ALL PASS ms=10

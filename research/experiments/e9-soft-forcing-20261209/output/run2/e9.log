@@ -1,0 +1,243 @@
+=== S0: input pins ===
+branches_110.txt sha256 = e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6 [PIN OK]
+analysis.log sha256 = 92a3d66cff630ea29703a6aafc49eb0e95a1eb05fb8000929dcc3937a2a3b430 [PIN OK]
+search-1.log sha256 = f5eaff9fb9457459f659af4f91757c5e499e13010487f503c9d3eed0b9894ddf [PIN OK]
+search-2.log sha256 = e6f1c4bbc8652f2ab1ce71e20c7fabe4321e847d4c2fb57c74232c94b3682af4 [PIN OK]
+search-3.log sha256 = e92bbba886726a1242a1fa193663844205c2b719ca81e31d623645d24f2362ec [PIN OK]
+search-4.log sha256 = afe250a64a5e3104bd3862a373daf381b566dd8a2e51948ab9319ffcdf8a04ae [PIN OK]
+search-5.log sha256 = d10a098ee772c40d60bed7ff2bc485fb2279be0c4d1218b27400721eac68097e [PIN OK]
+e4.log sha256 = ab8eb2bd46d27c09c4d797c7d12a9ae23a393abcb0cb9db08645d4a8dc2e2039 [PIN OK]
+e7.log sha256 = d633ef9d15359b43a77e62ae55fd5728266a605c1e5b1d1bca566ead944921d4 [PIN OK]
+e8.log sha256 = 3b695da53b79183cdb599c854d03cb016c58ec5ad366661eaa6f3398c9850367 [PIN OK]
+e8.log parsed: S8 rows=95 totals hardFpp=39390/44254 allHardFpp=40 cont rows=6
+e7.log parsed: S9 rows=95 S10 rows=95 allHard=21 gList=21 accidental=0
+=== S1: branch table (110) ===
+branches parsed: 110
+gcd(C,pq)=1: 110/110
+=== S2: T4' candidates (95) + unit scope classification ===
+impossible parsed: 15, candidates parsed: 95
+scooped branches: 95/95
+unscooped (0): 
+effUnits cross-check vs analysis.log: 95/95
+=== S3: census verification (412 points) ===
+points parsed: 412
+totals: main=180 flip=180 both=48 neither=4 beyond=4
+Lemma A' point checks (S3 census): 324
+e4.log parsed: S6b rows=95 PASS=9
+=== S4: z-class enumeration (95 branches) ===
+classes enumerated: 117170; bound match vs e4.log: 95/95; prime-power solution-list checks: 19721; dichotomy failures: 0
+=== S5: census classes + Lemma A/B verification ===
+realizedMixed match vs e7.log S10: 95/95
+canonical known classes: sum=193
+Lemma A/B unit checks on census points: 1552, soft-both instances: 160
+neither points with class in MIXED (Corollary D', all scooped): 4/4
+=== S6: orbit walk (+-6 steps, known eps') + per-unit escape flags ===
+walk branches: 35, orbits: 172, points verified: 2236
+Lemma A/B unit checks on walked points: 7384, soft-both: 520
+Lemma A' point checks (S6 walk): 1872
+per-orbit constancy: validity 172/172 (T5), per-unit escape flag 172/172, per-unit v(w^2+1) 172/172 (finite observation)
+=== S7: brute-force scan (|w| <= 25000) ===
+brute points: 124 (branches with points: 30/95), in-census: 124
+Lemma A/B unit checks on brute points: 464, soft-both: 64
+Lemma A' point checks (S7 brute): 104
+=== S8: sharpened hard-neither census (F-prime: hard decided unit on EACH side) ===
+  neg(100,89) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  neg(101,52) gap=860 pass=- bound=864 DEAD=324 MIXED=108 hardF=0 hardFprime=0 hardFpp=108 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 108 MIXED classes all unrealized]
+  neg(1097,593) gap=71 pass=- bound=75 DEAD=0 MIXED=40 hardF=0 hardFprime=0 hardFpp=20 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  neg(10996,7877) gap=250 pass=- bound=252 DEAD=54 MIXED=54 hardF=0 hardFprime=0 hardFpp=54 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 54 MIXED classes all unrealized]
+  neg(1109,772) gap=430 pass=- bound=432 DEAD=162 MIXED=114 hardF=114 hardFprime=114 hardFpp=114 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 114 MIXED classes all unrealized]
+  neg(128644,98093) gap=1292 pass=- bound=1296 DEAD=486 MIXED=486 hardF=114 hardFprime=342 hardFpp=486 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 486 MIXED classes all unrealized]
+  neg(13108,9113) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  neg(1338397,1020548) gap=3884 pass=- bound=3888 DEAD=1458 MIXED=1770 hardF=114 hardFprime=1026 hardFpp=1770 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 1770 MIXED classes all unrealized]
+  neg(142297,72164) gap=986 pass=- bound=990 DEAD=270 MIXED=372 hardF=204 hardFprime=276 hardFpp=372 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 372 MIXED classes all unrealized]
+  neg(17305348,12046613) gap=18142 pass=- bound=18144 DEAD=6804 MIXED=4788 hardF=0 hardFprime=0 hardFpp=4788 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 4788 MIXED classes all unrealized]
+  neg(181,116) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  neg(1949,1061) gap=131 pass=- bound=135 DEAD=0 MIXED=88 hardF=2 hardFprime=30 hardFpp=60 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  neg(1972,1097) gap=428 pass=- bound=432 DEAD=162 MIXED=114 hardF=114 hardFprime=114 hardFpp=114 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 114 MIXED classes all unrealized]
+  neg(2137,1220) gap=140 pass=Y bound=144 DEAD=54 MIXED=18 hardF=0 hardFprime=0 hardFpp=18 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 18 MIXED classes all unrealized]
+  neg(2333,1636) gap=418 pass=- bound=420 DEAD=90 MIXED=108 hardF=108 hardFprime=108 hardFpp=108 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 108 MIXED classes all unrealized]
+  neg(24373,12356) gap=1294 pass=- bound=1296 DEAD=486 MIXED=486 hardF=114 hardFprime=342 hardFpp=486 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 486 MIXED classes all unrealized]
+  neg(244,197) gap=1436 pass=- bound=1440 DEAD=540 MIXED=216 hardF=216 hardFprime=216 hardFpp=216 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 216 MIXED classes all unrealized]
+  neg(252601,127513) gap=808 pass=- bound=810 DEAD=0 MIXED=528 hardF=12 hardFprime=180 hardFpp=360 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  neg(257,148) gap=250 pass=- bound=252 DEAD=54 MIXED=54 hardF=0 hardFprime=0 hardFpp=54 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 54 MIXED classes all unrealized]
+  neg(260,181) gap=238 pass=- bound=240 DEAD=90 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  neg(2809,1921) gap=131 pass=- bound=135 DEAD=0 MIXED=88 hardF=2 hardFprime=30 hardFpp=60 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  neg(286117,199172) gap=430 pass=- bound=432 DEAD=162 MIXED=114 hardF=114 hardFprime=114 hardFpp=114 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 114 MIXED classes all unrealized]
+  neg(2992580,1533781) gap=1076 pass=- bound=1080 DEAD=162 MIXED=474 hardF=474 hardFprime=474 hardFpp=474 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 474 MIXED classes all unrealized]
+  neg(33973,17876) gap=431 pass=Y bound=432 DEAD=162 MIXED=114 hardF=114 hardFprime=114 hardFpp=114 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 114 MIXED classes all unrealized]
+  neg(36037,18721) gap=133 pass=- bound=135 DEAD=0 MIXED=88 hardF=12 hardFprime=60 hardFpp=60 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  neg(377,197) gap=41 pass=- bound=45 DEAD=0 MIXED=22 hardF=0 hardFprime=0 hardFpp=10 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  neg(3809,3137) gap=43 pass=- bound=45 DEAD=0 MIXED=22 hardF=2 hardFprime=10 hardFpp=10 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  neg(449,388) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  neg(46804,28013) gap=593 pass=Y bound=594 DEAD=162 MIXED=204 hardF=36 hardFprime=108 hardFpp=204 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 204 MIXED classes all unrealized]
+  neg(500,337) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  neg(5317,2965) gap=41 pass=- bound=45 DEAD=0 MIXED=22 hardF=0 hardFprime=0 hardFpp=10 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  neg(54793,38132) gap=2156 pass=- bound=2160 DEAD=810 MIXED=858 hardF=486 hardFprime=714 hardFpp=858 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 858 MIXED classes all unrealized]
+  neg(661,500) gap=196 pass=- bound=198 DEAD=54 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  neg(67076,46693) gap=142 pass=- bound=144 DEAD=54 MIXED=18 hardF=0 hardFprime=0 hardFpp=18 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 18 MIXED classes all unrealized]
+  neg(697,356) gap=248 pass=- bound=252 DEAD=54 MIXED=54 hardF=0 hardFprime=0 hardFpp=54 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 54 MIXED classes all unrealized]
+  neg(8465,8356) gap=590 pass=- bound=594 DEAD=162 MIXED=204 hardF=36 hardFprime=108 hardFpp=204 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 204 MIXED classes all unrealized]
+  neg(932,661) gap=194 pass=- bound=198 DEAD=54 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  neg(949,493) gap=43 pass=- bound=45 DEAD=0 MIXED=22 hardF=2 hardFprime=10 hardFpp=10 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(1018,101) gap=23 pass=Y bound=27 DEAD=0 MIXED=6 hardF=6 hardFprime=6 hardFpp=6 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 6 MIXED classes all unrealized]
+  pos(10933,3265) gap=590 pass=- bound=594 DEAD=162 MIXED=236 hardF=12 hardFprime=108 hardFpp=172 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(1109,857) gap=2588 pass=- bound=2592 DEAD=972 MIXED=804 hardF=36 hardFprime=324 hardFpp=564 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(11629,1369) gap=1780 pass=- bound=1782 DEAD=486 MIXED=900 hardF=12 hardFprime=324 hardFpp=756 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(121138,35369) gap=23 pass=- bound=27 DEAD=0 MIXED=6 hardF=6 hardFprime=6 hardFpp=6 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 6 MIXED classes all unrealized]
+  pos(12385,109) gap=1294 pass=- bound=1296 DEAD=486 MIXED=534 hardF=38 hardFprime=342 hardFpp=438 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(1313,521) gap=622 pass=- bound=624 DEAD=234 MIXED=198 hardF=134 hardFprime=158 hardFpp=158 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(1405,37) gap=622 pass=- bound=624 DEAD=234 MIXED=198 hardF=134 hardFprime=158 hardFpp=158 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(1465,2) gap=79 pass=- bound=81 DEAD=0 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  pos(1525,337) gap=590 pass=- bound=594 DEAD=162 MIXED=236 hardF=12 hardFprime=108 hardFpp=172 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(1601,17) gap=814 pass=- bound=816 DEAD=306 MIXED=262 hardF=198 hardFprime=222 hardFpp=222 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(181,73) gap=196 pass=- bound=198 DEAD=54 MIXED=48 hardF=0 hardFprime=0 hardFpp=24 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(2026009,53353) gap=7342 pass=- bound=7344 DEAD=2754 MIXED=3586 hardF=2730 hardFprime=3378 hardFpp=3378 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(2062141,205) gap=4282 pass=- bound=4284 DEAD=918 MIXED=2434 hardF=498 hardFprime=1710 hardFpp=2242 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(21865,3074) gap=80 pass=Y bound=81 DEAD=0 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  pos(2197,1945) gap=430 pass=- bound=432 DEAD=162 MIXED=134 hardF=6 hardFprime=54 hardFpp=94 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(229,13) gap=284 pass=- bound=286 DEAD=78 MIXED=72 hardF=48 hardFprime=48 hardFpp=48 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(247253,18833) gap=2750 pass=- bound=2754 DEAD=486 MIXED=1632 hardF=24 hardFprime=648 hardFpp=1392 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(257,5) gap=430 pass=- bound=432 DEAD=162 MIXED=134 hardF=6 hardFprime=54 hardFpp=94 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(28225,1261) gap=1292 pass=- bound=1296 DEAD=486 MIXED=534 hardF=38 hardFprime=342 hardFpp=438 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(2957,10) gap=23 pass=- bound=27 DEAD=0 MIXED=6 hardF=0 hardFprime=0 hardFpp=6 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 6 MIXED classes all unrealized]
+  pos(301729,60817) gap=14686 pass=- bound=14688 DEAD=5508 MIXED=6180 hardF=4692 hardFprime=5604 hardFpp=5604 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(313921,113797) gap=1780 pass=- bound=1782 DEAD=486 MIXED=900 hardF=0 hardFprime=0 hardFpp=756 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(365,149) gap=282 pass=- bound=286 DEAD=78 MIXED=72 hardF=48 hardFprime=48 hardFpp=48 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(37,1) gap=860 pass=Y bound=864 DEAD=324 MIXED=144 hardF=0 hardFprime=0 hardFpp=72 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(409,13) gap=428 pass=Y bound=432 DEAD=162 MIXED=134 hardF=6 hardFprime=54 hardFpp=94 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(41,5) gap=140 pass=- bound=144 DEAD=54 MIXED=24 hardF=0 hardFprime=0 hardFpp=12 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(4181,3137) gap=430 pass=- bound=432 DEAD=162 MIXED=134 hardF=0 hardFprime=0 hardFpp=94 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(43165,397) gap=1730 pass=- bound=1734 DEAD=306 MIXED=856 hardF=648 hardFprime=744 hardFpp=744 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(4373,3293) gap=856 pass=- bound=858 DEAD=234 MIXED=348 hardF=48 hardFprime=144 hardFpp=284 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(449,233) gap=282 pass=- bound=286 DEAD=78 MIXED=72 hardF=48 hardFprime=48 hardFpp=48 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(45901,40933) gap=854 pass=- bound=858 DEAD=234 MIXED=348 hardF=236 hardFprime=284 hardFpp=284 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(46705,24578) gap=77 pass=- bound=81 DEAD=0 MIXED=36 hardF=0 hardFprime=0 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  pos(471745,99793) gap=4282 pass=- bound=4284 DEAD=918 MIXED=2434 hardF=498 hardFprime=1710 hardFpp=2242 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(48281,11237) gap=1382 pass=- bound=1386 DEAD=378 MIXED=612 hardF=36 hardFprime=324 hardFpp=468 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(53,17) gap=142 pass=- bound=144 DEAD=54 MIXED=24 hardF=0 hardFprime=0 hardFpp=12 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(53353,1405) gap=1780 pass=- bound=1782 DEAD=486 MIXED=900 hardF=0 hardFprime=0 hardFpp=756 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(53954,5017) gap=158 pass=- bound=162 DEAD=0 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  pos(5473,1) gap=6044 pass=- bound=6048 DEAD=2268 MIXED=1956 hardF=1572 hardFprime=1716 hardFpp=1716 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(554,109) gap=23 pass=- bound=27 DEAD=0 MIXED=6 hardF=0 hardFprime=0 hardFpp=6 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 6 MIXED classes all unrealized]
+  pos(577,145) gap=6728 pass=- bound=6732 DEAD=1836 MIXED=1728 hardF=1296 hardFprime=1296 hardFpp=1296 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(5849,233) gap=1118 pass=Y bound=1122 DEAD=306 MIXED=460 hardF=72 hardFprime=216 hardFpp=396 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(639097,575521) gap=622 pass=- bound=624 DEAD=234 MIXED=198 hardF=134 hardFprime=158 hardFpp=158 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(65,29) gap=140 pass=- bound=144 DEAD=54 MIXED=24 hardF=0 hardFprime=0 hardFpp=12 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(67405,17077) gap=854 pass=- bound=858 DEAD=234 MIXED=348 hardF=48 hardFprime=144 hardFpp=284 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(689,5) gap=428 pass=- bound=432 DEAD=162 MIXED=134 hardF=6 hardFprime=54 hardFpp=94 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(773,17) gap=592 pass=- bound=594 DEAD=162 MIXED=236 hardF=12 hardFprime=108 hardFpp=172 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(8149,949) gap=1676 pass=- bound=1680 DEAD=630 MIXED=592 hardF=262 hardFprime=382 hardFpp=524 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(823021,1537) gap=1292 pass=- bound=1296 DEAD=486 MIXED=534 hardF=6 hardFprime=162 hardFpp=438 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(85,13) gap=206 pass=- bound=208 DEAD=78 MIXED=36 hardF=24 hardFprime=24 hardFpp=24 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(8753,850) gap=23 pass=Y bound=27 DEAD=0 MIXED=6 hardF=0 hardFprime=0 hardFpp=6 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 6 MIXED classes all unrealized]
+  pos(8875105,825266) gap=77 pass=- bound=81 DEAD=0 MIXED=36 hardF=36 hardFprime=36 hardFpp=36 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 36 MIXED classes all unrealized]
+  pos(89,17) gap=200 pass=- bound=208 DEAD=78 MIXED=36 hardF=24 hardFprime=24 hardFpp=24 realizedHardF=2 realizedHardFprime=2 realizedHardFpp=2
+  pos(941,221) gap=812 pass=- bound=816 DEAD=306 MIXED=262 hardF=36 hardFprime=108 hardFpp=222 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(949,157) gap=622 pass=- bound=624 DEAD=234 MIXED=198 hardF=134 hardFprime=158 hardFpp=158 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(9685,73) gap=592 pass=- bound=594 DEAD=162 MIXED=236 hardF=0 hardFprime=0 hardFpp=172 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0
+  pos(9962,6997) gap=23 pass=- bound=27 DEAD=0 MIXED=6 hardF=0 hardFprime=0 hardFpp=6 realizedHardF=0 realizedHardFprime=0 realizedHardFpp=0 [CAP ALL-HARD: full reduction <=> 6 MIXED classes all unrealized]
+totals: hardF 16646 / hardFprime 26422 / hardFpp 39390 (deltas 9776 / 12968) over MIXED 44254
+realizedHardF 2 / realizedHardFprime 2 / realizedHardFpp 2 (window-confirmed neither orbits under each criterion)
+all-hard under F: 21 (e7: 21; match: true)
+all-hard under F-prime: 21 -> neg(100,89), neg(1109,772), neg(13108,9113), neg(181,116), neg(1972,1097), neg(2333,1636), neg(244,197), neg(260,181), neg(286117,199172), neg(2992580,1533781), neg(33973,17876), neg(449,388), neg(500,337), neg(661,500), neg(932,661), pos(1018,101), pos(121138,35369), pos(1465,2), pos(21865,3074), pos(53954,5017), pos(8875105,825266)
+NEW refined all-hard branches beyond F-all-hard: 0
+all-hard under F-double-prime (cap): 40
+NEW cap all-hard branches beyond F-all-hard: 19 -> neg(101,52), neg(10996,7877), neg(128644,98093), neg(1338397,1020548), neg(142297,72164), neg(17305348,12046613), neg(2137,1220), neg(24373,12356), neg(257,148), neg(46804,28013), neg(54793,38132), neg(67076,46693), neg(697,356), neg(8465,8356), pos(2957,10), pos(46705,24578), pos(554,109), pos(8753,850), pos(9962,6997)
+Proposition G-double-prime (C odd => cap-all-hard): odd-C branches 40, all-hard 40, failures 0
+  odd-C branch list: neg(100,89), neg(101,52), neg(10996,7877), neg(1109,772), neg(128644,98093), neg(13108,9113), neg(1338397,1020548), neg(142297,72164), neg(17305348,12046613), neg(181,116), neg(1972,1097), neg(2137,1220), neg(2333,1636), neg(24373,12356), neg(244,197), neg(257,148), neg(260,181), neg(286117,199172), neg(2992580,1533781), neg(33973,17876), neg(449,388), neg(46804,28013), neg(500,337), neg(54793,38132), neg(661,500), neg(67076,46693), neg(697,356), neg(8465,8356), neg(932,661), pos(1018,101), pos(121138,35369), pos(1465,2), pos(21865,3074), pos(2957,10), pos(46705,24578), pos(53954,5017), pos(554,109), pos(8753,850), pos(8875105,825266), pos(9962,6997)
+direct check over census+brute+walked points: F-classes 56 (violations 0), F-prime classes 56 (violations 0), F-double-prime classes 56 (violations 0)
+pos(89,17): MIXED=36 hardFprime=24 realizedHardFprime=2 => 2 <= #neither orbits <= 36 (Corollary H, sharpened criterion leaves this branch unchanged)
+--- delta classes (F-soft, F-prime-hard), first 40 in enumeration order ---
+  neg(128644,98093) g=3 z=91456345009461032400 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=53063025517668726660 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=111464850639216728460 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=73071531147424422720 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=78874960948998447000 [3^2:-1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=40481641457206141260 [3^2:-1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=464630204862981600 [3^2:+1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=84910125699278044440 [3^2:+1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=90713555500852068720 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=52320236009059762980 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=110722061130607764780 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=72328741638815459040 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=9563801685322786680 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=94009297179737849520 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=29572307315078482740 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=114017802809493545580 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=119821232611067569860 [3^2:-1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=81427913119275264120 [3^2:-1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=41410901866932104460 [3^2:+1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=3017582375139798720 [3^2:+1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=8821012176713823000 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=93266507671128885840 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=28829517806469519060 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=113275013300884581900 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=50510073347391909540 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=12116753855599603800 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=70518578977147605600 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=32125259485355299860 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=37928689286929324140 [3^2:-1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=122374184781344386980 [3^2:-1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=82357173529001227320 [3^2:+1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=43963854037208921580 [3^2:+1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=49767283838782945860 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=11373964346990640120 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=69775789468538641920 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=31382469976746336180 [3^2:+1(j=1,H) 7^1:-1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=30036937516357348110 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=114482433010772410950 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:-1(j=0,H) 61^1:-1(j=0,s)]
+  neg(128644,98093) g=3 z=50045443146113044170 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:+1(j=0,H) 61^1:+1(j=0,s)]
+  neg(128644,98093) g=3 z=11652123654320738430 [3^2:-1(j=1,H) 7^1:+1(j=0,H) 59^1:+1(j=0,H) 61^1:-1(j=0,s)]
+branches with delta>0: 44 -> neg(128644,98093)(228) neg(1338397,1020548)(912) neg(142297,72164)(72) neg(1949,1061)(28) neg(24373,12356)(228) neg(252601,127513)(168) neg(2809,1921)(28) neg(36037,18721)(48) neg(3809,3137)(8) neg(46804,28013)(72) neg(54793,38132)(228) neg(8465,8356)(72) neg(949,493)(8) pos(10933,3265)(96) pos(1109,857)(288) pos(11629,1369)(312) pos(12385,109)(304) pos(1313,521)(24) pos(1405,37)(24) pos(1525,337)(96) pos(1601,17)(24) pos(2026009,53353)(648) pos(2062141,205)(1212) pos(2197,1945)(48) pos(247253,18833)(624) pos(257,5)(48) pos(28225,1261)(304) pos(301729,60817)(912) pos(409,13)(48) pos(43165,397)(96) pos(4373,3293)(96) pos(45901,40933)(48) pos(471745,99793)(1212) pos(48281,11237)(288) pos(5473,1)(144) pos(5849,233)(144) pos(639097,575521)(24) pos(67405,17077)(96) pos(689,5)(48) pos(773,17)(96) pos(8149,949)(120) pos(823021,1537)(156) pos(941,221)(72) pos(949,157)(24)
+=== S8c: Lemma K (j=v2(g)=t-1 => v2(w)=v2(r)=t-1, v2(s+-)>=t) ===
+class-level: j=t-1 classes 24216 (z odd 24216, v2(M)=3 24216, 2-unit decided 24216, soft 24216)
+j2 histogram over classes of 2-unit branches: 0:24216 1:23334 2:15708 3:11800 4:3932 5:368
+point-level: 704 points in j=t-1 classes (v2(w)=t-1: 704, v2(r)=t-1: 704, v2(s+)>=t: 704, v2(s-)>=t: 704)
+Lemma J 2-unit point check: 632 points with hard decided 2-unit, blocked-side v2<t violations 0
+=== S9: PURE-class validity law (Corollary I) direct check ===
+contingency (class type x point validity) over census+brute+walked points:
+  PURE+1: main=0 flip=884 both=146 neither=0
+  PURE-1: main=884 flip=0 both=146 neither=0
+  PURE0: main=0 flip=0 both=156 neither=0
+  MIXED: main=164 flip=164 both=0 neither=56
+Corollary I checked PURE-class points: 2216, violations: 0
+refined contingency (class type x hard/capopen x validity), theorem-backed cells bad-checked:
+  MIXED: main=164 flip=164 both=0 neither=56
+  PURE+1/capopen: main=0 flip=0 both=146 neither=0
+  PURE+1/hard: main=0 flip=884 both=0 neither=0
+  PURE-1/capopen: main=0 flip=0 both=146 neither=0
+  PURE-1/hard: main=884 flip=0 both=0 neither=0
+  PURE0: main=0 flip=0 both=156 neither=0
+refined Corollary I violations: 0
+PURE classes with a lone soft 2-unit as their only decided unit: PURE+1 692 (realized 9) PURE-1 692 (realized 9) - Corollary I cap-open cases; total Corollary I violations on all points: 0
+  examples: neg(1097,593) g=845 z=142489 PURE-1 | neg(1097,593) g=845 z=427467 PURE+1 | neg(1097,593) g=845 z=712445 PURE-1 | neg(1097,593) g=845 z=997423 PURE+1 | neg(1949,1061) g=1505 z=490801 PURE-1 | neg(1949,1061) g=1505 z=1472403 PURE+1 | neg(1949,1061) g=1505 z=2454005 PURE-1 | neg(1949,1061) g=1505 z=3435607 PURE+1 | neg(252601,127513) g=190057 z=915895825 PURE-1 | neg(252601,127513) g=190057 z=6777629105 PURE-1
+=== S9b: Corollary L/M — soft MIXED classes force exactly main / exactly flip ===
+trichotomy class counts: hard-neither 39390 / main-forced 2432 / flip-forced 2432 (sum 44254 of MIXED 44254)
+point trichotomy cross-tab (census+brute+walked): hard-> neither=56 (main=0 flip=0 both=0); softMain(sigma=+1 side soft)-> main=164 (flip=0 both=0 neither=0); softFlip(sigma=-1 side soft)-> flip=164 (main=0 both=0 neither=0); violations 0
+=== S9c: Corollary N — cap-open PURE+-1 (sole decided unit = soft 2-unit) => exactly both ===
+cap-open PURE classes: PURE+1 692 (realized 9) PURE-1 692 (realized 9)
+cap-open PURE points: 292 checked exactly-both, violations 0
+=== S10: Proposition G under F-prime (C odd & all prime factors 3 mod 4 => refined all-hard) ===
+Proposition G under F-prime: condition branches with MIXED>0 refined-all-hard: 21/21 (vacuous MIXED=0: 0, failures: 0)
+Proposition G branch list (F-prime): neg(100,89), neg(1109,772), neg(13108,9113), neg(181,116), neg(1972,1097), neg(2333,1636), neg(244,197), neg(260,181), neg(286117,199172), neg(2992580,1533781), neg(33973,17876), neg(449,388), neg(500,337), neg(661,500), neg(932,661), pos(1018,101), pos(121138,35369), pos(1465,2), pos(21865,3074), pos(53954,5017), pos(8875105,825266)
+accidental refined-all-hard branches outside Proposition G condition: 0
+=== S10b: Corollary M — neither-orbit bounds under the complete trichotomy ===
+per-branch neither-orbit bound #neither <= hardFpp tightens (soft>0) on 55 of 95 branches:
+  neg(1097,593) 40->20 neg(1949,1061) 88->60 neg(252601,127513) 528->360 neg(2809,1921) 88->60 neg(36037,18721) 88->60 neg(377,197) 22->10 neg(3809,3137) 22->10 neg(5317,2965) 22->10 neg(949,493) 22->10 pos(10933,3265) 236->172 pos(1109,857) 804->564 pos(11629,1369) 900->756 pos(12385,109) 534->438 pos(1313,521) 198->158 pos(1405,37) 198->158 pos(1525,337) 236->172 pos(1601,17) 262->222 pos(181,73) 48->24 pos(2026009,53353) 3586->3378 pos(2062141,205) 2434->2242 pos(2197,1945) 134->94 pos(229,13) 72->48 pos(247253,18833) 1632->1392 pos(257,5) 134->94 pos(28225,1261) 534->438 pos(301729,60817) 6180->5604 pos(313921,113797) 900->756 pos(365,149) 72->48 pos(37,1) 144->72 pos(409,13) 134->94 pos(41,5) 24->12 pos(4181,3137) 134->94 pos(43165,397) 856->744 pos(4373,3293) 348->284 pos(449,233) 72->48 pos(45901,40933) 348->284 pos(471745,99793) 2434->2242 pos(48281,11237) 612->468 pos(53,17) 24->12 pos(53353,1405) 900->756 pos(5473,1) 1956->1716 pos(577,145) 1728->1296 pos(5849,233) 460->396 pos(639097,575521) 198->158 pos(65,29) 24->12 pos(67405,17077) 348->284 pos(689,5) 134->94 pos(773,17) 236->172 pos(8149,949) 592->524 pos(823021,1537) 534->438 pos(85,13) 36->24 pos(89,17) 36->24 pos(941,221) 262->222 pos(949,157) 198->158 pos(9685,73) 236->172
+hardFpp=0 branches with MIXED>0 (would be unconditionally neither-free given scooped): 0
+pos(89,17): MIXED=36 hardFpp=24 (soft 6 main-forced + 6 flip-forced) realizedHardFpp=2 => 2 <= #neither orbits <= 24 (Corollary M: the 12 soft classes are exactly main/flip, never neither; bound 36 -> 24)
+global: #neither orbits <= 39390 (sharpened from 44254 = #MIXED by Corollary M); window-confirmed realized hard-neither classes 2
+=== S11: summary ===
+inputs: e3 kit (7 files) + e4.log + e7.log + e8.log, all sha256 PIN OK
+enumeration: 117170 classes, bound match 95/95, dichotomy failures 0
+census: 412 points verified; brute: 124; walk: 2236 (172 orbits, 35 branches)
+hard-neither: F 16646 / F-prime 26422 / F-double-prime 39390, MIXED total 44254
+all-hard branches: F 21 / F-prime 21 / F-double-prime 40 (new beyond F: 19)
+realized hard-neither: F 2 / F-prime 2 / F-double-prime 2 (window-confirmed neither orbits)
+Corollary I violations: 0; Proposition G failures (F-prime): 0
+Lemma K: j=t-1 classes 24216 (z odd 24216/v2(M)=3 24216/decided 24216/soft 24216); points in such classes 704 (v2(w)=t-1 704, v2(r)=t-1 704, v2(s+)>=t 704, v2(s-)>=t 704)
+Lemma J 2-unit point check: 632 hard-2-unit points, blocked-side violations 0
+trichotomy: hard-neither 39390 / main-forced 2432 / flip-forced 2432 of MIXED 44254; point cross-tab hard->neither 56, softMain->main 164, softFlip->flip 164, violations 0
+cap-open PURE: 692 PURE+1 / 692 PURE-1 classes (realized 9+9), 292 points exactly both, violations 0
+neither-orbit bound: global <= 39390 (from 44254); pos(89,17) 2 <= #neither orbits <= 24 (was 36)
+TOTAL_BAD=0

@@ -1,0 +1,509 @@
+{
+  "board": {
+    "dual_point_graph": [
+      27,
+      10,
+      1,
+      5
+    ],
+    "lines": 27,
+    "perp_union_collinear": 21,
+    "perp_union_formula": 21,
+    "point_graph": [
+      45,
+      12,
+      3,
+      3
+    ],
+    "points": 45,
+    "q": 2,
+    "s": 4,
+    "t": 2
+  },
+  "doily": {
+    "counts": {
+      "3": 20,
+      "5": 6
+    },
+    "name": "GQ(2,2) point graph K(6,2)",
+    "profiles": {
+      "3": {
+        "distinct": 1,
+        "profile": [
+          [
+            0,
+            9,
+            0,
+            3
+          ],
+          20
+        ]
+      },
+      "5": {
+        "distinct": 1,
+        "profile": [
+          [
+            0,
+            0,
+            0,
+            10
+          ],
+          6
+        ]
+      }
+    },
+    "sizes": [
+      3,
+      5
+    ],
+    "verified": 26
+  },
+  "forced_profiles": {},
+  "interval_checks": [
+    {
+      "board": "H(3,4)",
+      "inside": true,
+      "interval": [
+        5,
+        9
+      ],
+      "sizes": [
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "board": "GQ(2,4)",
+      "inside": true,
+      "interval": [
+        3,
+        9
+      ],
+      "sizes": [
+        5,
+        6
+      ]
+    },
+    {
+      "board": "GQ(2,2)",
+      "inside": true,
+      "interval": [
+        3,
+        5
+      ],
+      "sizes": [
+        3,
+        5
+      ]
+    }
+  ],
+  "line_side": {
+    "counts": {
+      "5": 216,
+      "6": 72
+    },
+    "name": "GQ(2,4) = maximal partial spreads of H(3,4)",
+    "profiles": {
+      "5": {
+        "distinct": 1,
+        "profile": [
+          [
+            0,
+            10,
+            0,
+            10,
+            0,
+            2
+          ],
+          216
+        ]
+      },
+      "6": {
+        "distinct": 1,
+        "profile": [
+          [
+            0,
+            0,
+            15,
+            0,
+            0,
+            6
+          ],
+          72
+        ]
+      }
+    },
+    "sizes": [
+      5,
+      6
+    ],
+    "verified": 288
+  },
+  "literature": {
+    "dual_measured": {
+      "5": 216,
+      "6": 72
+    },
+    "dual_reported": {
+      "5": 216,
+      "6": 72
+    },
+    "spectrum_interval": [
+      5,
+      9
+    ],
+    "spectrum_measured": [
+      5,
+      7,
+      9
+    ]
+  },
+  "moment_floor": [
+    {
+      "first_feasible": 5,
+      "q": 2,
+      "rows": [
+        {
+          "feasible": false,
+          "k": 1,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 2,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 3,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 4,
+          "profile": null
+        },
+        {
+          "feasible": true,
+          "k": 5,
+          "profile": [
+            30,
+            0,
+            10
+          ]
+        },
+        {
+          "feasible": true,
+          "k": 6,
+          "profile": [
+            18,
+            9,
+            12
+          ]
+        },
+        {
+          "feasible": true,
+          "k": 7,
+          "profile": [
+            9,
+            12,
+            17
+          ]
+        }
+      ],
+      "s": 4,
+      "s_plus_1": 5,
+      "st_plus_1": 9,
+      "t": 2,
+      "v": 45
+    },
+    {
+      "first_feasible": 10,
+      "q": 3,
+      "rows": [
+        {
+          "feasible": false,
+          "k": 1,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 2,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 3,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 4,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 5,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 6,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 7,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 8,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 9,
+          "profile": null
+        },
+        {
+          "feasible": true,
+          "k": 10,
+          "profile": [
+            240,
+            0,
+            0,
+            30
+          ]
+        },
+        {
+          "feasible": true,
+          "k": 11,
+          "profile": [
+            215,
+            1,
+            33,
+            20
+          ]
+        },
+        {
+          "feasible": true,
+          "k": 12,
+          "profile": [
+            192,
+            0,
+            64,
+            12
+          ]
+        }
+      ],
+      "s": 9,
+      "s_plus_1": 10,
+      "st_plus_1": 28,
+      "t": 3,
+      "v": 280
+    },
+    {
+      "first_feasible": 17,
+      "q": 4,
+      "rows": [
+        {
+          "feasible": false,
+          "k": 1,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 2,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 3,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 4,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 5,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 6,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 7,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 8,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 9,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 10,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 11,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 12,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 13,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 14,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 15,
+          "profile": null
+        },
+        {
+          "feasible": false,
+          "k": 16,
+          "profile": null
+        },
+        {
+          "feasible": true,
+          "k": 17,
+          "profile": [
+            1020,
+            0,
+            0,
+            0,
+            68
+          ]
+        },
+        {
+          "feasible": true,
+          "k": 18,
+          "profile": [
+            969,
+            1,
+            58,
+            0,
+            59
+          ]
+        },
+        {
+          "feasible": true,
+          "k": 19,
+          "profile": [
+            920,
+            0,
+            115,
+            0,
+            51
+          ]
+        }
+      ],
+      "s": 16,
+      "s_plus_1": 17,
+      "st_plus_1": 65,
+      "t": 4,
+      "v": 1105
+    }
+  ],
+  "ovoids": {
+    "count": 200,
+    "in_hermitian_plane_section": 40,
+    "meet_every_line_once": 200,
+    "not_in_any_section": 160,
+    "not_ovoids": 0,
+    "size": 9,
+    "span_dim_histogram": {
+      "3": 40,
+      "4": 160
+    }
+  },
+  "planes": {
+    "hermitian_planes": 40,
+    "num_planes": 85,
+    "section_size_histogram": {
+      "13": 45,
+      "9": 40
+    }
+  },
+  "point_side": {
+    "counts": {
+      "5": 216,
+      "7": 4320,
+      "9": 200
+    },
+    "name": "H(3,4)",
+    "profiles": {
+      "5": {
+        "distinct": 1,
+        "profile": [
+          [
+            0,
+            30,
+            0,
+            10
+          ],
+          216
+        ]
+      },
+      "7": {
+        "distinct": 1,
+        "profile": [
+          [
+            0,
+            9,
+            12,
+            17
+          ],
+          4320
+        ]
+      },
+      "9": {
+        "distinct": 1,
+        "profile": [
+          [
+            0,
+            0,
+            0,
+            36
+          ],
+          200
+        ]
+      }
+    },
+    "sizes": [
+      5,
+      7,
+      9
+    ],
+    "verified": 4736
+  },
+  "spreads": {
+    "lines": 27,
+    "spread_size": 9,
+    "spreads": 0
+  }
+}

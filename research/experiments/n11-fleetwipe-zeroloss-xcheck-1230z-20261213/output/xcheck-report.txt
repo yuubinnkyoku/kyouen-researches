@@ -1,0 +1,33 @@
+# n11 fleet-wipe zero-loss xcheck (1230z third-party, 2026-12-13)
+# Claim-time run (2026-12-13T12:30:50Z, quoted in takeover claim 4d8155f6):
+#   lane 4137: MATCH=136 BAD=0 | 7791: 194 | 20418: 156 | 4725: 29 -> TOTAL MATCH=515 BAD=0
+# (that run's full per-line counts are preserved in the takeover claim and the session log;
+#  the runs below re-execute the same pinned checker on the live lanes)
+# fresh run 1: 2026-12-13T12:45:01Z
+lane 4137: MATCH=159 BAD=0 restarts=7 counts={'gate': 20, 'third': 16, 'thirdindef': 5, 'gateindef': 2, 'esc': 12, 'start': 28, 'skip': 76} skip/done=(21, 21)
+lane 7791: MATCH=247 BAD=0 restarts=4 counts={'gate': 44, 'third': 44, 'thirdindef': 0, 'gateindef': 0, 'esc': 0, 'start': 48, 'skip': 111} skip/done=(40, 44)
+lane 20418: MATCH=192 BAD=0 restarts=4 counts={'gate': 33, 'third': 33, 'thirdindef': 0, 'gateindef': 0, 'esc': 1, 'start': 37, 'skip': 88} skip/done=(32, 33)
+lane 4725: MATCH=33 BAD=0 restarts=2 counts={'gate': 8, 'third': 8, 'thirdindef': 0, 'gateindef': 0, 'esc': 3, 'start': 10, 'skip': 4} skip/done=(4, 8)
+TOTAL MATCH=631 BAD=0
+# exit=0
+# fresh run 2 (reproducibility): 2026-12-13T12:45:05Z
+lane 4137: MATCH=159 BAD=0 restarts=7 counts={'gate': 20, 'third': 16, 'thirdindef': 5, 'gateindef': 2, 'esc': 12, 'start': 28, 'skip': 76} skip/done=(21, 21)
+lane 7791: MATCH=247 BAD=0 restarts=4 counts={'gate': 44, 'third': 44, 'thirdindef': 0, 'gateindef': 0, 'esc': 0, 'start': 48, 'skip': 111} skip/done=(40, 44)
+lane 20418: MATCH=192 BAD=0 restarts=4 counts={'gate': 33, 'third': 33, 'thirdindef': 0, 'gateindef': 0, 'esc': 1, 'start': 37, 'skip': 88} skip/done=(32, 33)
+lane 4725: MATCH=33 BAD=0 restarts=2 counts={'gate': 8, 'third': 8, 'thirdindef': 0, 'gateindef': 0, 'esc': 3, 'start': 10, 'skip': 4} skip/done=(4, 8)
+TOTAL MATCH=631 BAD=0
+# exit=0
+# fresh run 3 (publication-time): 2026-12-13T12:55:49Z
+lane 4137: MATCH=164 BAD=0 restarts=7 counts={'gate': 21, 'third': 18, 'thirdindef': 5, 'gateindef': 2, 'esc': 12, 'start': 30, 'skip': 76} skip/done=(21, 23)
+lane 7791: MATCH=259 BAD=0 restarts=4 counts={'gate': 48, 'third': 48, 'thirdindef': 0, 'gateindef': 0, 'esc': 0, 'start': 52, 'skip': 111} skip/done=(40, 48)
+lane 20418: MATCH=202 BAD=0 restarts=4 counts={'gate': 37, 'third': 36, 'thirdindef': 0, 'gateindef': 0, 'esc': 1, 'start': 40, 'skip': 88} skip/done=(32, 36)
+lane 4725: MATCH=36 BAD=0 restarts=2 counts={'gate': 8, 'third': 8, 'thirdindef': 1, 'gateindef': 1, 'esc': 3, 'start': 11, 'skip': 4} skip/done=(4, 9)
+TOTAL MATCH=661 BAD=0
+# exit=0
+# fresh run 4 (reproducibility): 2026-12-13T12:56:04Z
+lane 4137: MATCH=164 BAD=0 restarts=7 counts={'gate': 21, 'third': 18, 'thirdindef': 5, 'gateindef': 2, 'esc': 12, 'start': 30, 'skip': 76} skip/done=(21, 23)
+lane 7791: MATCH=259 BAD=0 restarts=4 counts={'gate': 48, 'third': 48, 'thirdindef': 0, 'gateindef': 0, 'esc': 0, 'start': 52, 'skip': 111} skip/done=(40, 48)
+lane 20418: MATCH=202 BAD=0 restarts=4 counts={'gate': 37, 'third': 36, 'thirdindef': 0, 'gateindef': 0, 'esc': 1, 'start': 40, 'skip': 88} skip/done=(32, 36)
+lane 4725: MATCH=36 BAD=0 restarts=2 counts={'gate': 8, 'third': 8, 'thirdindef': 1, 'gateindef': 1, 'esc': 3, 'start': 11, 'skip': 4} skip/done=(4, 9)
+TOTAL MATCH=661 BAD=0
+# exit=0

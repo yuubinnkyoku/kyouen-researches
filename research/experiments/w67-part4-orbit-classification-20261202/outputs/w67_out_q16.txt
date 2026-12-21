@@ -1,0 +1,13 @@
+q=16 NH=273 image order=1044480 match=true reduced gens=7 membership=ALL IN
+
+=== family k=4 np0=0 total sets=30940 (17 dirs x 1820 height-sets) ===
+orbits=10 closedForm=10 miniCensus=10 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL class sizes (mini)=20,60,60,240,240,240,240,240,240,240  (main, per direction)=20,60,60,240,240,240,240,240,240,240  agree=true
+special orbits (stabAGL>1): 3 -> id0/rep{0,1,2,3}/stabAGL=4 id5/rep{0,1,4,5}/stabAGL=4 id8/rep{2,3,4,5}/stabAGL=12
+
+=== family k=3 np0=1 total sets=9520 (17 dirs x 560 height-sets) ===
+orbits=3 closedForm=3 miniCensus=3 sumOK=true purity=true injective=true dirBalanceOK=true stabRelationOK=true
+AGL class sizes (mini)=80,240,240  (main, per direction)=80,240,240  agree=true
+special orbits (stabAGL>1): 1 -> id2/rep{2,3,4}/stabAGL=3
+
+VERDICT q=16: ALL PASS

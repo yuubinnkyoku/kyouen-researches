@@ -1,0 +1,59 @@
+=== disp probe b: ['cover', 'card', 'spread<=3', 'pairs[12<=E<=18]'] nvars=2496 rows=7334 tl=120.0
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 7334 rows; 2496 cols; 20748 nonzeros; 2496 integer variables (2496 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [0e+00, 0e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 3e+01]
+Presolving model
+7334 rows, 2496 cols, 20748 nonzeros  0s
+7178 rows, 2496 cols, 19812 nonzeros  0s
+Presolve reductions: rows 7178(-156); columns 2496(-0); nonzeros 19812(-936) 
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   7178 rows
+   2496 cols (2496 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   19812 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     1.6s
+         0       0         0   0.00%   0               inf                  inf        0      0      7       504     2.5s
+         0       0         0   0.00%   0               inf                  inf        0      0    308      9134    36.2s
+
+Symmetry detection completed in 0.3s
+Found 7 generator(s)
+
+         2       0         1  50.00%   0               inf                  inf        0      0    315     24228    84.3s
+        33       0        13  51.17%   0               inf                  inf       12      0    331     27379    89.3s
+        70       0        29  52.05%   0               inf                  inf       28      0    353     30501    94.8s
+       117       5        50  52.73%   0               inf                  inf       52      1    379     35078    99.9s
+       172       5        78  53.32%   0               inf                  inf       80      1    416     41173   105.1s
+       221      11        99  54.38%   0               inf                  inf      423      2    445     46956   110.1s
+       271       5       126  54.95%   0               inf                  inf      417      2    497     52869   115.2s
+       325       9       154  55.12%   0               inf                  inf      444      2    537     58430   120.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      inf
+  Dual bound        0
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            120.00
+  Max sub-MIP depth 3
+  Nodes             325
+  Repair LPs        0
+  LP iterations     58430
+                    0 (strong br.)
+                    198 (separation)
+                    23724 (heuristics)
+=== disp probe b done status=1 121.5s msg=Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)

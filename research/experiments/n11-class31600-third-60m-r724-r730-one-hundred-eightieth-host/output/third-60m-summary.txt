@@ -1,0 +1,29 @@
+=== class-31600 third-60M re-runs: r724 / r730 (180th host, 2026-12-07) ===
+
+Backlog item (163rd host): r724 and r730 resolved on the gate at the 30M cap
+but the third implementation exhausted the 30M cap (runlimit:cap, 30,000,001
+nodes) -- third-side budget insufficiency, NOT a verdict conflict. This kit
+re-runs the pinned third_impl.js pair at the 60M cap.
+
+--- published 30M state (163rd kit raws, for reference) ---
+r724 gate: WIN(1), 26,474,935 nodes @30M (4/4 node-exact)
+third,724,5,93,93,0,30000001,15373442,85.62,1170935903669977088,32768,runlimit:cap,quads=95670,ttOverwrites=25805687,memoPower=22
+r730 gate: LOSS(2), 25,735,327 nodes @30M (4/4 node-exact)
+third,730,5,94,94,0,30000001,15262677,87.37,1152921505160495232,32768,runlimit:cap,quads=95670,ttOverwrites=25805686,memoPower=22
+
+--- this kit: 60M third pairs (A/B independent runs, node-identical) ---
+r724:
+third,724,5,93,93,1,31766947,16278021,231.14,1170935903669977088,32768,clean,quads=95670,ttOverwrites=27572643,memoPower=22
+third,724,5,93,93,1,31766947,16278021,230.89,1170935903669977088,32768,clean,quads=95670,ttOverwrites=27572643,memoPower=22
+r730:
+third,730,5,94,94,2,31233637,15911160,218.39,1152921505160495232,32768,clean,quads=95670,ttOverwrites=27039333,memoPower=22
+third,730,5,94,94,2,31233637,15911160,219.47,1152921505160495232,32768,clean,quads=95670,ttOverwrites=27039333,memoPower=22
+
+--- resolution ---
+r724: third resolves WIN(1) at 31,766,947 nodes, status clean (within the 60M
+  budget) -- two-implementation agreement with the gate WIN(1).
+r730: third resolves LOSS(2) at 31,233,637 nodes, status clean -- two-implementation
+  agreement with the gate LOSS(2).
+Both pairs node-identical on fields 1-8,10- (wallS excluded); both verdicts
+now carry full two-implementation agreement. The 163rd host's third-cap
+backlog item is closed.

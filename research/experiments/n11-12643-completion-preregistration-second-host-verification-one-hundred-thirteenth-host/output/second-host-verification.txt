@@ -1,0 +1,24 @@
+[0] input integrity: 11/11 git blob sha1 checks exact at current HEAD
+[1] unchanged re-execution x2: both byte-identical to the published output
+    (md5 9c5fb506bd4e35dfe73c1c30585201b5, exit 0 both times)
+[2] sixth structural variant: model OLS 1.1229 -0.01657 env 0.0191; history 37 rows (min 1870383 / q10 2506452 / median 5714857 / q90 15315864 / max 17033104 / mean 7101481); r529 rank 30/37; provenance closed (HEUR==r522 third, pred 4264780 == fit(HEUR), rank 16/37); 16-row anchoring 0 mismatches
+[3] published output regex-parsed: model line, history stats, r529 rank, provenance (pred + rank), heuristic contrast, 3/3 bootstrap lines, pre-registered band + falsification threshold, cap-count (p, E[X], P(X>=6) via exact Fraction arithmetic) all match the variant
+[4] new layers: (a) fourth RNG xorshift64: P5 76.7M P95 126.5M P0.5 65.5M P99.5 140.5M
+    (b) MT 5000-trial: P5 77.0M P95 127.1M P0.5 67.2M P99.5 142.2M (P5/P95 shift 0.76M, tail shift 1.11M)
+    (c) exact-Fraction binomial tail: P(X>=6) = 3402213178482845078125/333446267951815307088493 ~= 0.010203 (float published 0.0102)
+[5] negative controls A/B/C/D re-fired under the variant implementation
+
+FAILURES: 0
+
+Second-host verification of the 112th kit 3 stands: unchanged re-execution
+byte-identical, all published numbers reproduced by a sixth structural
+variant (with an exact-Fraction binomial tail), and three new robustness
+layers (xorshift64 fourth RNG, MT trial-count sensitivity, exact tail)
+leave the pre-registered exchangeability band and cap-count intact.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain owner;
+nodes/wall_s are df-pn bookkeeping. The pre-registration verified here is
+a falsifiable planning prediction only; no measurement was made.

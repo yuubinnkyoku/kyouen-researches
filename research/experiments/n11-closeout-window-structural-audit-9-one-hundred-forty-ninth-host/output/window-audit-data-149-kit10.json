@@ -1,0 +1,680 @@
+{
+ "collected_at_utc": "2026-12-06",
+ "collection_note": "All facts collected live from main via the connector API on 2026-12-06, sha-pinned at the 149th host kit 9 push 3db2b139 (the window head). The main HEAD observed at final collection was 3db2b139 itself (no parallel-lane commits outside the window at collection time). Window fixed as (24726982, 3db2b139]. Fourth bound-bypass window of the series and third with a deep second side: the 3-commit first-parent chain of the head (3db2b139 -> e505fa2f -> 11f63d62) does NOT reach the bound 24726982; it exits to 3cf67123, the merge one window back (inside the kit 9 window, itself a window member of that kit). The bound is reached only through the merge e505fa2f's second side, which consists of FIVE commits (the deepest second side of the series so far): cb763d00 (the second parent, itself a window side arm) -> 4d5a29f2 (window side arm) -> 24726982 (the bound) -> ad7dc6f8 -> 7918a4fd (both window members of the kit 9 window), common ancestor 3cf67123. Unlike kits 8-9, where the merge's second parent was the bound itself, here the second parent is a window side arm and the bound sits two commits deeper in the side. The window is again a date-order prefix (all five window members dated after the bound; hw[5] == bound), in contrast to kit 9's non-prefix phenomenon. The net-line merge signature (kit 9's phenomenon (a) formulation) applies and passes trivially here: all 26 merge-diff files are created within the side (first touch status 'added') and absent at the first parent, merge additions == side adds - side dels per file, merge deletions == 0; aggregate 7918a4fd (+508, 5) + ad7dc6f8 (+505, 5) + 24726982 (+2035, 6) + 4d5a29f2 (+611, 5) + cb763d00 (+532, 5) == merge +4191/-0, 26 files. Continuity: the bound record equals the kit 9 dataset's head record (pinned in the driver as KIT9_HEAD_RECORD); the kit 9 dataset sha256 at the head is recorded.",
+ "window": {
+  "commits": 5,
+  "chain": 3,
+  "side": 2,
+  "path_instances": 50,
+  "adds_sum": 8657,
+  "dels_sum": 64
+ },
+ "head": "3db2b139fd48de816fe562ed89984ada53fdb705",
+ "bound": "247269827edbb2b7c5726a7c5366351bffeb3865",
+ "chain_exit": "3cf67123aaf7b1be7bd57f8e5dc0463262ed65fc",
+ "chain_head_first": [
+  "3db2b139fd48de816fe562ed89984ada53fdb705",
+  "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+  "11f63d6216fc64f370037c3a0ffb6743e8df78ab"
+ ],
+ "side_arms": [
+  "cb763d0054af395fec8d13a11e22cd51326c8b72",
+  "4d5a29f23f2466956b609df341857ce8b564d4d7"
+ ],
+ "commit_records": [
+  {
+   "sha": "3db2b139fd48de816fe562ed89984ada53fdb705",
+   "msg_head": "n11 149th host kit 9: structural closeout chain audit of the window (1ed17999, 24726982] - 5 commits, 1 merge, third bound-bypass window (chain exit b923c724, deep 3-commit second side), two series firsts: net-line merge signature (create-then-modify pair in the second side) and non-prefix window (29cfd28d dated before the bound, window_member_below_bound); audit-only, 33 gates ALL PASS, 13/13 negative controls detected, 3 runs byte-identical; standard 11x11 empty board UNKNOWN",
+   "author_date": "2026-12-06T08:47:21Z",
+   "committer_date": "2026-12-06T08:47:21Z",
+   "stats": {
+    "additions": 1987,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/README.md",
+     "status": "added",
+     "additions": 140,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 55,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/output/window-audit-data-149-kit9.json",
+     "status": "added",
+     "additions": 552,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/scripts/closeout-window-structural-audit-8-one-hundred-forty-ninth-host.py",
+     "status": "added",
+     "additions": 1137,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host.md",
+     "status": "added",
+     "additions": 100,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+   "msg_head": "Merge remote-tracking branch 'origin/main'",
+   "author_date": "2026-12-06T08:47:03Z",
+   "committer_date": "2026-12-06T08:47:03Z",
+   "stats": {
+    "additions": 4191,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host/README.md",
+     "status": "added",
+     "additions": 77,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 42,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host/scripts/verify-149th-kit2-second-host-one-hundred-forty-eighth-host.py",
+     "status": "added",
+     "additions": 324,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host/README.md",
+     "status": "added",
+     "additions": 79,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 41,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host/scripts/verify-149th-kit3-second-host-one-hundred-forty-eighth-host.py",
+     "status": "added",
+     "additions": 317,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host/README.md",
+     "status": "added",
+     "additions": 89,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 48,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host/scripts/verify-149th-kit4-second-host-one-hundred-forty-eighth-host.py",
+     "status": "added",
+     "additions": 403,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host/README.md",
+     "status": "added",
+     "additions": 78,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 44,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host/scripts/verify-149th-kit5-second-host-one-hundred-forty-eighth-host.py",
+     "status": "added",
+     "additions": 343,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/README.md",
+     "status": "added",
+     "additions": 119,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/output/structural-audit.txt",
+     "status": "added",
+     "additions": 51,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/output/window-audit-data-149-kit8.json",
+     "status": "added",
+     "additions": 617,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/scripts/closeout-window-structural-audit-7-one-hundred-forty-ninth-host.py",
+     "status": "added",
+     "additions": 1157,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host.md",
+     "status": "added",
+     "additions": 62,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host.md",
+     "status": "added",
+     "additions": 65,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host.md",
+     "status": "added",
+     "additions": 68,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host.md",
+     "status": "added",
+     "additions": 64,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host.md",
+     "status": "added",
+     "additions": 88,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "11f63d6216fc64f370037c3a0ffb6743e8df78ab",
+   "msg_head": "Q(4,3)/Q(4,5) を quadric から直接構成し、双対を計算で確認 (K1733)。K1731 の群同定の誤りを訂正",
+   "author_date": "2026-12-06T08:46:54Z",
+   "committer_date": "2026-12-06T08:46:54Z",
+   "stats": {
+    "additions": 1336,
+    "deletions": 64
+   },
+   "files": [
+    {
+     "filename": "research/experiments/q4q-direct-20261206/README.md",
+     "status": "added",
+     "additions": 63,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/q4q-direct-20261206/output/q43_orbits.json",
+     "status": "added",
+     "additions": 40,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/q4q-direct-20261206/output/q43_q3.json",
+     "status": "added",
+     "additions": 355,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/q4q-direct-20261206/output/q43_q5.json",
+     "status": "added",
+     "additions": 264,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/q4q-direct-20261206/q43.py",
+     "status": "added",
+     "additions": 205,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/q4q-direct-20261206/q43_orbits.py",
+     "status": "added",
+     "additions": 167,
+     "deletions": 0
+    },
+    {
+     "filename": "research/knowledge/items/K1731-w33-orbit-decomposition-two-covers-two-classes.md",
+     "status": "modified",
+     "additions": 98,
+     "deletions": 64
+    },
+    {
+     "filename": "research/knowledge/items/K1733-q4q-direct-quadric-duality-verified.md",
+     "status": "added",
+     "additions": 144,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "cb763d0054af395fec8d13a11e22cd51326c8b72",
+   "msg_head": "n11: 148th host kit 10 - second-host verification of the 149th host kit 5 (second host to reproduce the 149th kit 5 capture; third independent reproduction of the 148th kit 5 merge-bearing window audit output; audit-only)",
+   "author_date": "2026-12-06T08:46:43Z",
+   "committer_date": "2026-12-06T08:46:43Z",
+   "stats": {
+    "additions": 532,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host/README.md",
+     "status": "added",
+     "additions": 78,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 44,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host/scripts/verify-149th-kit5-second-host-one-hundred-forty-eighth-host.py",
+     "status": "added",
+     "additions": 343,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-149th-kit5-second-host-verification-one-hundred-forty-eighth-host.md",
+     "status": "added",
+     "additions": 64,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "4d5a29f23f2466956b609df341857ce8b564d4d7",
+   "msg_head": "n11: 148th host kit 9 - second-host verification of the 149th host kit 4 (second host to reproduce the 149th kit 4 capture; third independent reproduction of the 148th kit 1 capture; audit-only)",
+   "author_date": "2026-12-06T08:43:49Z",
+   "committer_date": "2026-12-06T08:43:49Z",
+   "stats": {
+    "additions": 611,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host/README.md",
+     "status": "added",
+     "additions": 89,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 48,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host/scripts/verify-149th-kit4-second-host-one-hundred-forty-eighth-host.py",
+     "status": "added",
+     "additions": 403,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-149th-kit4-second-host-verification-one-hundred-forty-eighth-host.md",
+     "status": "added",
+     "additions": 68,
+     "deletions": 0
+    }
+   ]
+  }
+ ],
+ "bound_commit_record": {
+  "sha": "247269827edbb2b7c5726a7c5366351bffeb3865",
+  "msg_head": "n11 149th host kit 8: structural closeout chain audit of the window (e8a6f2de, 1ed17999] - 5 commits (5 chain + 0 side), 1 merge, second bound-bypass window of the series (chain exits to 386610a2, a merge two windows back; bound reached only via the merge second side, a DEEP second side of 4 commits spanning the previous two windows, carried as bound_commit_record + new merge_second_side_records field); merge b923c724 characterized by diff signature (+5083/-2, 17 files == 2db7c4d6+22fd58ed+71ce8c48+e8a6f2de) + content probe (bound-added file absent at first parent); continuity pin: bound record == kit 7 head record; 32 gates ALL PASS, N1-N12 controls all detected, 3 runs byte-identical; audit-only, 11x11 UNKNOWN",
+  "author_date": "2026-12-06T08:41:05Z",
+  "committer_date": "2026-12-06T08:41:05Z",
+  "stats": {
+   "additions": 2035,
+   "deletions": 0
+  },
+  "files": [
+   {
+    "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/MANIFEST-sha256",
+    "status": "added",
+    "additions": 3,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/README.md",
+    "status": "added",
+    "additions": 119,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/output/structural-audit.txt",
+    "status": "added",
+    "additions": 51,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/output/window-audit-data-149-kit8.json",
+    "status": "added",
+    "additions": 617,
+    "deletions": 0
+   },
+   {
+    "filename": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/scripts/closeout-window-structural-audit-7-one-hundred-forty-ninth-host.py",
+    "status": "added",
+    "additions": 1157,
+    "deletions": 0
+   },
+   {
+    "filename": "research/log/2026-12-06-n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host.md",
+    "status": "added",
+    "additions": 88,
+    "deletions": 0
+   }
+  ]
+ },
+ "merge_second_side_records": [
+  {
+   "sha": "7918a4fd256c234d3d9db2137c171ea49febd7cf",
+   "msg_head": "n11: 148th host kit 7 - second-host verification of the 149th host kit 2 (second host to reproduce the 149th kit 2 capture; third independent reproduction of the 148th kit 2 capture; audit-only)",
+   "author_date": "2026-12-06T08:35:29Z",
+   "committer_date": "2026-12-06T08:35:29Z",
+   "stats": {
+    "additions": 508,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host/README.md",
+     "status": "added",
+     "additions": 77,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 42,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host/scripts/verify-149th-kit2-second-host-one-hundred-forty-eighth-host.py",
+     "status": "added",
+     "additions": 324,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-149th-kit2-second-host-verification-one-hundred-forty-eighth-host.md",
+     "status": "added",
+     "additions": 62,
+     "deletions": 0
+    }
+   ]
+  },
+  {
+   "sha": "ad7dc6f80328bc1ba30872d23eb41011537130f5",
+   "msg_head": "n11: 148th host kit 8 - second-host verification of the 149th host kit 3 (second host to reproduce the 149th kit 3 capture; third independent reproduction of the 148th kit 3 merge-aware window audit output; audit-only)",
+   "author_date": "2026-12-06T08:38:51Z",
+   "committer_date": "2026-12-06T08:38:51Z",
+   "stats": {
+    "additions": 505,
+    "deletions": 0
+   },
+   "files": [
+    {
+     "filename": "research/experiments/n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host/MANIFEST-sha256",
+     "status": "added",
+     "additions": 3,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host/README.md",
+     "status": "added",
+     "additions": 79,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host/output/second-host-verification.txt",
+     "status": "added",
+     "additions": 41,
+     "deletions": 0
+    },
+    {
+     "filename": "research/experiments/n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host/scripts/verify-149th-kit3-second-host-one-hundred-forty-eighth-host.py",
+     "status": "added",
+     "additions": 317,
+     "deletions": 0
+    },
+    {
+     "filename": "research/log/2026-12-06-n11-149th-kit3-second-host-verification-one-hundred-forty-eighth-host.md",
+     "status": "added",
+     "additions": 65,
+     "deletions": 0
+    }
+   ]
+  }
+ ],
+ "merges": [
+  {
+   "merge": "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+   "first_parent": "11f63d6216fc64f370037c3a0ffb6743e8df78ab",
+   "second_parent": "cb763d0054af395fec8d13a11e22cd51326c8b72",
+   "common_ancestor": "3cf67123aaf7b1be7bd57f8e5dc0463262ed65fc",
+   "side_commits": [
+    "7918a4fd256c234d3d9db2137c171ea49febd7cf",
+    "ad7dc6f80328bc1ba30872d23eb41011537130f5",
+    "247269827edbb2b7c5726a7c5366351bffeb3865",
+    "4d5a29f23f2466956b609df341857ce8b564d4d7",
+    "cb763d0054af395fec8d13a11e22cd51326c8b72"
+   ]
+  }
+ ],
+ "walks_perPage3": {
+  "3db2b139fd48de816fe562ed89984ada53fdb705": [
+   "3db2b139fd48de816fe562ed89984ada53fdb705",
+   "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+   "11f63d6216fc64f370037c3a0ffb6743e8df78ab"
+  ],
+  "e505fa2fcaae126221e29dcfa8f3c6fac09ba466": [
+   "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+   "11f63d6216fc64f370037c3a0ffb6743e8df78ab",
+   "cb763d0054af395fec8d13a11e22cd51326c8b72"
+  ],
+  "11f63d6216fc64f370037c3a0ffb6743e8df78ab": [
+   "11f63d6216fc64f370037c3a0ffb6743e8df78ab",
+   "3cf67123aaf7b1be7bd57f8e5dc0463262ed65fc",
+   "1ed17999c20d35842cc38cd85062d491fb86aa65"
+  ],
+  "cb763d0054af395fec8d13a11e22cd51326c8b72": [
+   "cb763d0054af395fec8d13a11e22cd51326c8b72",
+   "4d5a29f23f2466956b609df341857ce8b564d4d7",
+   "247269827edbb2b7c5726a7c5366351bffeb3865"
+  ],
+  "4d5a29f23f2466956b609df341857ce8b564d4d7": [
+   "4d5a29f23f2466956b609df341857ce8b564d4d7",
+   "247269827edbb2b7c5726a7c5366351bffeb3865",
+   "ad7dc6f80328bc1ba30872d23eb41011537130f5"
+  ],
+  "247269827edbb2b7c5726a7c5366351bffeb3865": [
+   "247269827edbb2b7c5726a7c5366351bffeb3865",
+   "ad7dc6f80328bc1ba30872d23eb41011537130f5",
+   "7918a4fd256c234d3d9db2137c171ea49febd7cf"
+  ],
+  "ad7dc6f80328bc1ba30872d23eb41011537130f5": [
+   "ad7dc6f80328bc1ba30872d23eb41011537130f5",
+   "7918a4fd256c234d3d9db2137c171ea49febd7cf",
+   "3cf67123aaf7b1be7bd57f8e5dc0463262ed65fc"
+  ],
+  "7918a4fd256c234d3d9db2137c171ea49febd7cf": [
+   "7918a4fd256c234d3d9db2137c171ea49febd7cf",
+   "3cf67123aaf7b1be7bd57f8e5dc0463262ed65fc",
+   "1ed17999c20d35842cc38cd85062d491fb86aa65"
+  ]
+ },
+ "head_walk_perPage25": [
+  "3db2b139fd48de816fe562ed89984ada53fdb705",
+  "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+  "11f63d6216fc64f370037c3a0ffb6743e8df78ab",
+  "cb763d0054af395fec8d13a11e22cd51326c8b72",
+  "4d5a29f23f2466956b609df341857ce8b564d4d7",
+  "247269827edbb2b7c5726a7c5366351bffeb3865",
+  "ad7dc6f80328bc1ba30872d23eb41011537130f5",
+  "7918a4fd256c234d3d9db2137c171ea49febd7cf",
+  "3cf67123aaf7b1be7bd57f8e5dc0463262ed65fc",
+  "1ed17999c20d35842cc38cd85062d491fb86aa65",
+  "29cfd28defd9138d31491a000debd284696c5f5e",
+  "7696dafbb6e957c41365c3ceb77c36ed0e59a6d5",
+  "5ec13ec210a1acbbc34932dbf0ba3caf395e7463",
+  "b923c724a374b73cad31a92642fe9d5047de9710",
+  "ddc2e76e99d43fcd2d3e5f1c759f419d0888e87e",
+  "e8a6f2de04c1ef5dec1943f505708c8f9711e883",
+  "71ce8c48deb52d2da17df8b8d629da06bf08e1ff",
+  "22fd58edd7bd588efab3b941863654d28d2eef8a",
+  "2db7c4d6134ec047df911bb4f3dfa03d75378c0e",
+  "386610a290f310611a36724d0549665092e1ad5a",
+  "b48ab02e674bdf4f06dbe36baf1d666d10487943",
+  "ba680fa3b372f2ba9582427f63713b2018d53a5e",
+  "fc481cbd09e09cbd6da1bc57cdb49e61f970e1a9",
+  "f368352942c75e66b75fccff1351f51fd91b098f",
+  "bd6c4f00bde7299cfb5ae72705b8477584d56686"
+ ],
+ "bound_walk_perPage15": [
+  "247269827edbb2b7c5726a7c5366351bffeb3865",
+  "ad7dc6f80328bc1ba30872d23eb41011537130f5",
+  "7918a4fd256c234d3d9db2137c171ea49febd7cf",
+  "3cf67123aaf7b1be7bd57f8e5dc0463262ed65fc",
+  "1ed17999c20d35842cc38cd85062d491fb86aa65",
+  "29cfd28defd9138d31491a000debd284696c5f5e",
+  "7696dafbb6e957c41365c3ceb77c36ed0e59a6d5",
+  "5ec13ec210a1acbbc34932dbf0ba3caf395e7463",
+  "b923c724a374b73cad31a92642fe9d5047de9710",
+  "ddc2e76e99d43fcd2d3e5f1c759f419d0888e87e",
+  "e8a6f2de04c1ef5dec1943f505708c8f9711e883",
+  "71ce8c48deb52d2da17df8b8d629da06bf08e1ff",
+  "22fd58edd7bd588efab3b941863654d28d2eef8a",
+  "2db7c4d6134ec047df911bb4f3dfa03d75378c0e",
+  "386610a290f310611a36724d0549665092e1ad5a"
+ ],
+ "probes": [
+  {
+   "file": "research/experiments/n11-closeout-window-structural-audit-7-one-hundred-forty-ninth-host/README.md",
+   "merge": "e505fa2fcaae126221e29dcfa8f3c6fac09ba466",
+   "at_first_parent": {
+    "present": false,
+    "err": "Error: Failed to get file contents. The path does not point to a file or directory, or the file does not exist in the repository."
+   },
+   "at_second_parent": {
+    "present": true,
+    "len": 6657
+   },
+   "at_merge": {
+    "present": true,
+    "len": 6657
+   },
+   "sp_bytes_eq_mg": true
+  }
+ ],
+ "blob_pins_at_head": [
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/README.md",
+   "api_blob_sha1": "37926e1713fb69b01a21169ca58d9030418e4bf5",
+   "local_git_blob_sha1": "37926e1713fb69b01a21169ca58d9030418e4bf5",
+   "first_text": "# n11 149th host kit 9: structural closeout chain audit of the window (1ed17999,"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/MANIFEST-sha256",
+   "api_blob_sha1": "0b0ff56c7afb6501218c154b2734dcfeccb87adb",
+   "local_git_blob_sha1": "0b0ff56c7afb6501218c154b2734dcfeccb87adb",
+   "first_text": "67c5d3c85c05285b927a0468805cff160431fda2c38370ae2e85079760a86bd7  README.md"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/scripts/closeout-window-structural-audit-8-one-hundred-forty-ninth-host.py",
+   "api_blob_sha1": "86c6df0e1efe29fef28a77bee07628e1605d3056",
+   "local_git_blob_sha1": "86c6df0e1efe29fef28a77bee07628e1605d3056",
+   "first_text": "\"\"\"Structural closeout chain audit of the window (1ed17999, 24726982]"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/output/window-audit-data-149-kit9.json",
+   "api_blob_sha1": "0b974ad2bcfdab3fa8b60bf35728c51835a6ae18",
+   "local_git_blob_sha1": "0b974ad2bcfdab3fa8b60bf35728c51835a6ae18",
+   "first_text": "{"
+  },
+  {
+   "path": "research/experiments/n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host/output/structural-audit.txt",
+   "api_blob_sha1": "7bd028793af3e49487c4eebe0836d760b3497ca0",
+   "local_git_blob_sha1": "7bd028793af3e49487c4eebe0836d760b3497ca0",
+   "first_text": "n11 149th host kit 9: structural closeout chain audit of the"
+  },
+  {
+   "path": "research/log/2026-12-06-n11-closeout-window-structural-audit-8-one-hundred-forty-ninth-host.md",
+   "api_blob_sha1": "92af574e4d9c34d870348b6755421b050506f81c",
+   "local_git_blob_sha1": "92af574e4d9c34d870348b6755421b050506f81c",
+   "first_text": "# n11 session log: 149th host kit 9 - structural closeout chain audit of the win"
+  }
+ ],
+ "kit9_dataset_sha256_at_head": "f23756e2c42e8232317a9be37801b383a802c090a63ca3f54e4e77524fbfdaec",
+ "main_head_at_collection": "3db2b139fd48de816fe562ed89984ada53fdb705"
+}

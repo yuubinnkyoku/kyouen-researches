@@ -1,0 +1,21 @@
+board ok 156 156 0.05s
+coset reps 156 gens 7 tries 1144 0.20s
+|PSp_0| = 30000 1.07s
+generators 7
+MERGE 0 23 via q = 20
+MERGE 4 14 via q = 41
+MERGE 6 9 via q = 110
+MERGE 17 18 via q = 17
+MERGE 22 25 via q = 15
+{
+ "234000": 1,
+ "936000": 1,
+ "1170000": 1,
+ "1560000": 1,
+ "2340000": 8,
+ "4680000": 19
+}
+orbits: 31 sum: 111540000 merges: 5
+separation: 25 / 31 collisions: [[1, 3], [8, 29, 34], [15, 17, 20], [10, 33]]
+spectra: 29 [[8, 29], [15, 20]]
+seconds 57.9

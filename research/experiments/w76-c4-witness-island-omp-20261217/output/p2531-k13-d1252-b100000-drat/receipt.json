@@ -1,0 +1,38 @@
+{
+  "p": 2531,
+  "h": 1265,
+  "k": 13,
+  "d": 1252,
+  "class": [
+    1,
+    1,
+    3
+  ],
+  "size": 1264,
+  "solver": "Cadical195",
+  "solver_version": "python-sat Cadical195 (unit B_d, with_proof)",
+  "protocol": "class CNF + unit clause B_d (fresh solver, conf_budget, with_proof)",
+  "budget": 100000,
+  "conflicts": 524,
+  "build_seconds": 7.813,
+  "solve_seconds": 0.383,
+  "variables": 16426,
+  "clauses": 73541,
+  "kept_edge_clauses": 38160,
+  "edges_path": "/home/hatch/workspace/kyouen-omp/bin/kyouen-parabola/edges_2531.txt",
+  "edges_sha256": "79c020891273178321112657b198f8e8b1a3fdf62c27bc748a8ba7d5e032d3ba",
+  "edges_count": 837640,
+  "cnf_sha256": "e81174e4a76492734318237aca9af0e2379e799eba5eaa74225d85f0ee99d0c6",
+  "assumption_unit": 5005,
+  "status": "UNSAT",
+  "proof_lines": 40971,
+  "proof_bytes": 681240,
+  "proof_sha256": "4a335b8960690ed592a0b1f645b89f95ba40938db9c17efe91ad64ab43de717a",
+  "check": {
+    "checker": "drat-trim",
+    "checker_sha256": "92f0aa9575ed519d66a99b8b1b3dde6ece4618ae4c202a3a4b200265dda0aa7a",
+    "verdict": "VERIFIED",
+    "check_seconds": 1.628,
+    "tail": "c verification time: 1.603 seconds"
+  }
+}

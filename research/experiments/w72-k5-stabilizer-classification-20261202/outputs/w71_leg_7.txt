@@ -1,0 +1,8 @@
+q=7 PSL generator-closure size=168 expected=168 OK
+   PSLWALK per-orbit (PSL-only BFS, reached == count or count/2): ALL OK
+q=7 p=7 k=5 |PGL|=336 |PSL|=168 orbitsPGL=1 cfPGL=1 nsplit=0 orbitsPSL=1 cfPSL=1 cfGsplit=0 COUNTS OK orbitstab=OK hom=OK oddlaw=OK involaw=OK typelaw=OK => ALL OK
+   orbit stab=6 stabPSL=3 split=0 count=56 orders={"1":1,"2":3,"3":2} fp={"2":5,"8":1} rep=[0,1,2,3,4]
+q=7 p=7 k=7 |PGL|=336 |PSL|=168 orbitsPGL=1 cfPGL=1 nsplit=0 orbitsPSL=1 cfPSL=1 cfGsplit=0 COUNTS OK orbitstab=OK hom=OK oddlaw=OK involaw=OK typelaw=OK => ALL OK
+   orbit stab=42 stabPSL=21 split=0 count=8 orders={"1":1,"2":7,"3":14,"6":14,"7":6} fp={"1":6,"2":35,"8":1} rep=[0,1,2,3,4,5,6]
+elapsed_ms=49
+EXIT=0

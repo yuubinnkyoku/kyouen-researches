@@ -1,0 +1,74 @@
+-- row r5963
+PASS T1.5963.done-format
+PASS T2.5963.gate-4pass-at-max-budget
+PASS T3.5963.gate-node-exact-at-max
+PASS T4.5963.done-vs-replay
+PASS T6.5963.pp-err-empty
+PASS T7.5963.third-AB-identical@15000000
+PASS T8.5963.third-done-prefix
+PASS T8.5963.third-done-suffix
+PASS T9.5963.two-impl-agreement
+STATE r5963 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5964
+PASS T1.5964.done-format
+PASS T2.5964.gate-4pass-at-max-budget
+PASS T3.5964.gate-node-exact-at-max
+PASS T4.5964.done-vs-replay
+PASS T5.5964.esc-15000000-4pass
+PASS T5.5964.esc-15000000-node-exact
+PASS T5.5964.esc-15000000-indef
+PASS T6.5964.pp-err-empty
+PASS T7.5964.no-B-expected-indef@30000000
+PASS T8.5964.third-done-prefix
+PASS T8.5964.third-indef-nodes
+PASS T9.5964.third-indef-format
+STATE r5964 TWO-IMPL-OPEN (gate 2 decisive @30000000, third indef @30000000; external battery path)
+-- row r5965
+PASS T1.5965.done-format
+PASS T2.5965.gate-4pass-at-max-budget
+PASS T3.5965.gate-node-exact-at-max
+PASS T4.5965.done-vs-replay
+PASS T5.5965.esc-15000000-4pass
+PASS T5.5965.esc-15000000-node-exact
+PASS T5.5965.esc-15000000-indef
+PASS T6.5965.pp-err-empty
+PASS T7.5965.no-B-expected-indef@30000000
+PASS T8.5965.third-done-prefix
+PASS T8.5965.third-indef-nodes
+PASS T9.5965.third-indef-format
+STATE r5965 TWO-IMPL-OPEN (gate 1 decisive @30000000, third indef @30000000; external battery path)
+-- row r5966
+PASS T1.5966.done-format
+PASS T2.5966.gate-4pass-at-max-budget
+PASS T3.5966.gate-node-exact-at-max
+PASS T4.5966.done-vs-replay
+PASS T5.5966.esc-15000000-4pass
+PASS T5.5966.esc-15000000-node-exact
+PASS T5.5966.esc-15000000-indef
+PASS T6.5966.pp-err-empty
+PASS T7.5966.no-B-expected-indef@30000000
+PASS T8.5966.third-done-prefix
+PASS T8.5966.third-indef-nodes
+PASS T9.5966.third-indef-format
+STATE r5966 TWO-IMPL-OPEN (gate 2 decisive @30000000, third indef @30000000; external battery path)
+-- row r5967
+PASS T1.5967.done-format
+PASS T2.5967.gate-4pass-at-max-budget
+PASS T3.5967.gate-node-exact-at-max
+PASS T4.5967.done-vs-replay
+PASS T6.5967.pp-err-empty
+PASS T7.5967.third-AB-identical@30000000
+PASS T8.5967.third-done-prefix
+PASS T8.5967.third-done-suffix
+PASS T9.5967.two-impl-agreement
+STATE r5967 CLOSED (gate 2 == third 2 decisive; 4/4 node-exact + pair-identical)
+-- row r5968
+PASS T1.5968.done-format
+PASS T2.5968.gate-4pass-at-max-budget
+PASS T3.5968.gate-node-exact-at-max
+PASS T4.5968.done-vs-replay
+PASS T6.5968.pp-err-empty
+STATE r5968 INFLIGHT (gate done, third in flight)
+-- row r5969
+STATE r5969 PENDING (driver has not reached)
+SUMMARY TAILSEGMENT_OK=59 BAD=0

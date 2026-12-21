@@ -1,0 +1,38 @@
+PASS V1 q initial run == [2,5,1,-9,-11,7]
+PASS V1 t initial run == [2,-3,-7,-1,13]
+PASS V1 both satisfy u_{d+2}=u_{d+1}-2u_d
+PASS V1 pair arithmetic == scalar recurrence for d<5000 (mod 2^60)
+PASS P2 rho*rhobar = 23 (rho = 3+2w = 4+sqrt(-7))
+PASS P2 w*wbar = 2
+PASS V2 K=26 q: state(26) == state(26+2^24) mod 2^26 (cycle from d=26)
+PASS V2 K=26 t: state(26) == state(26+2^24) mod 2^26 (cycle from d=26)
+PASS V2 K=28 q: state(28) == state(28+2^26) mod 2^28 (cycle from d=28)
+PASS V2 K=28 t: state(28) == state(28+2^26) mod 2^28 (cycle from d=28)
+PASS V2b state(28) q mod 2^28 == [6469, 268360583] (published anchor)
+PASS V3 q preperiod hits in [0,26) == {2}
+PASS V3 t preperiod hits in [0,26) == {3}
+PASS V3 q cycle window [26,26+2^24) hits == {530211} (got [530211])
+PASS V3 t cycle window [26,26+2^24) hits == {12664569} (got [12664569])
+PASS V3 no extra q hits beyond window end
+PASS V3 no extra t hits beyond window end
+PASS V3 delta=530211 odd; eta=12664569 == 1 mod 4
+PASS V3 eta_28=62996217 == eta_26 mod 2^24 (62996217-12664569 == 3*2^24)
+PASS V4 q hits mod 2^28 among 8 candidates == {2, 530211} (delta K-independent) (got [2, 530211])
+PASS V4 t hits mod 2^28 among 8 candidates == {3, 62996217} (eta_28) (got [3, 62996217])
+PASS V4 |q_d|,|t_d| < 2^28 for d<28 (preperiod exact reasoning valid; growth ~2^(d/2))
+PASS V4 preperiod [0,28) mod 2^28 hits: q {2}, t {3} only
+PASS V5 mod 11 q pass set == {2,8} all even (got [2, 8])
+PASS V5 mod 11 state(10) == state(0) (period | 10; pattern excludes 1,2,5 => exact 10)
+PASS V5 mod 29 t pass set == {3} (3 mod 4) (got [3])
+PASS V5 mod 29 state(28) == state(0) (period | 28; pattern => exact 28)
+PASS V6 q: d>=26 hits all odd (delta odd, period 2^24 even) + mod 11 needs d even => only d=2
+PASS V6 t: d>=26 hits all 1 mod 4 (eta 1 mod 4, 2^24 = 0 mod 4) + mod 29 needs 3 mod 4 => only d=3
+PASS V7 q hit d=2: x = 2p_2+q_2 = -19 (expect -19), c=4
+PASS V7 t hit d=3: x = 2s_3+t_3 = -27 (expect -27), c=5
+PASS V7 19^2+7 == 23*16, 27^2+7 == 23*32, 4^2+7 == 23*1
+PASS V8 brute force c<=200 == 6 claimed solutions (got [(-27, 5), (-19, 4), (-4, 0), (4, 0), (19, 4), (27, 5)])
+PASS V9 exact |q_d|=1 d<=2000 only at (2,1) (got [(2, 1)])
+PASS V9 exact |t_d|=1 d<=2000 only at (3,-1) (got [(3, -1)])
+PASS P1 parity lemma core: w^a*wbar^b*rho^eps*rhobar^(1-eps) (1<=a,b<=8) has EVEN w-coeff and norm 2^(a+b)*23
+
+OVERALL: XCHECK-0434Z-EQ23 OK (4th system)

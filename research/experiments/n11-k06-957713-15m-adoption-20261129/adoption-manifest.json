@@ -1,0 +1,33 @@
+{
+ "schema": "n11-k06-957713-15m-win-adoption-manifest-v1",
+ "base": {
+  "path": "merged-exact-s5-chain-plus-k05-956329-15m-20261128.cache",
+  "sha256": "dadd3d4d8f615e7d024354d07605fc935ee601303c3905ec7090e648f262813f",
+  "rows": 6913,
+  "win": 231,
+  "loss": 6682
+ },
+ "rows": [
+  {
+   "name": "k06",
+   "key": "1152921504624676864:68719476736",
+   "result": 1,
+   "nodes": 2530544,
+   "class_index": 34269
+  }
+ ],
+ "expected_merged_shape": {
+  "rows": 6914,
+  "win": 232,
+  "loss": 6682
+ },
+ "merger_sha256": "907119610034fb2aebfde012550a4129dfa3b086c6de11194e856747ac74606a",
+ "kits": {
+  "replica": "n11-k06-957713-15m-reescalation-20261128 (62de7a88)",
+  "cppgate": "n11-k06-957713-win-cppgate-20261129 (fc1b17a9)",
+  "thirdimpl": "n11-k06-957713-thirdimpl-20261129 (fc1b17a9; flat thirdimpl-summary v1 format; ti line lists nodes before expansions)"
+ },
+ "owner_union_precheck": "[34207, 34269, 34912] INHERITED from the published k06 957713 15M reescalation batch-summary (graph-invariant from the frozen graph 54f9c364), NOT recomputed on this host; the published owner-status premeasure (commit 192331f3, measured at BASE d1d68c24 with the k05-k07 non-serving owner unions pairwise disjoint) says class 34207 unknown, class 34912 pre-excluded, serving class 34269 excluded_now with ladder unknown_now 4 -> 3 expected - naive 1-flip prediction [34207] to be confirmed at the follow-up reaudit (shared-owner pre-exclusion caveat applies)",
+ "nodes_total_bookkeeping": 2530544,
+ "status_guard": "adoption bookkeeping only; NO verdict consumed; 11x11 UNKNOWN"
+}

@@ -1,0 +1,42 @@
+{
+ "N": 7,
+ "K": 9,
+ "done": {
+  "status": "DONE",
+  "nodes": 17523397,
+  "leaves": 162015,
+  "witnesses": 162015
+ },
+ "prunes": "F=8467464 skip=1901521 force=0 width=0 canon=7395488 U=0",
+ "depthNodes": [
+  1,
+  10,
+  171,
+  2397,
+  25930,
+  204481,
+  1099717,
+  3711197,
+  7114462,
+  5365031
+ ],
+ "elapsed_s": 2142.4,
+ "orbits": 162015,
+ "orbit_size_histogram": {
+  "4": 75,
+  "8": 161940
+ },
+ "total_configurations": 1295820,
+ "witnesses_note": "full witness list (162,015 orbits) split into maximal_n7_k9_w1.json..w8.json (this file was first published truncated at 64,000 bytes by a tool read cap in commit d75479c1; republished as this valid header + 8 part files)",
+ "witnesses_parts": [
+  "maximal_n7_k9_w1.json",
+  "maximal_n7_k9_w2.json",
+  "maximal_n7_k9_w3.json",
+  "maximal_n7_k9_w4.json",
+  "maximal_n7_k9_w5.json",
+  "maximal_n7_k9_w6.json",
+  "maximal_n7_k9_w7.json",
+  "maximal_n7_k9_w8.json"
+ ],
+ "witnesses_total": 162015
+}

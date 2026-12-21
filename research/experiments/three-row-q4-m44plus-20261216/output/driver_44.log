@@ -1,0 +1,30 @@
+driver start m=44 2026-12-16T02:48:59Z engine=85cf4ab88a0af9f4b54542a02abc81a7 nchunks=8
+nsub=13244 bounds=[0 1655 3310 4965 6620 8275 9930 11585 13244]
+skip existing family_44_Y0_c0.raw
+skip existing family_44_Y0_c1.raw
+skip existing family_44_Y0_c2.raw
+skip existing family_44_Y0_c3.raw
+skip existing family_44_Y0_c4.raw
+skip existing family_44_Y0_c5.raw
+skip existing family_44_Y0_c6.raw
+skip existing family_44_Y0_c7.raw
+skip existing family_44_Y1_c1.raw
+skip existing family_44_Y1_c0.raw
+skip existing family_44_Y1_c3.raw
+skip existing family_44_Y1_c2.raw
+skip existing family_44_Y1_c5.raw
+skip existing family_44_Y1_c4.raw
+skip existing family_44_Y1_c7.raw
+skip existing family_44_Y1_c6.raw
+skip existing family_44_Y2_c1.raw
+skip existing family_44_Y2_c0.raw
+skip existing family_44_Y2_c3.raw
+skip existing family_44_Y2_c2.raw
+skip existing family_44_Y2_c4.raw
+skip existing family_44_Y2_c5.raw
+skip existing family_44_Y2_c6.raw
+skip existing family_44_Y2_c7.raw
+family m=44 all chunks done 02:48:59
+{"m": 44, "family": {"rows": [{"m": 44, "Y": 0, "chunks": 8, "ia_ranges": [[0, 1655], [1655, 3310], [3310, 4965], [4965, 6620], [6620, 8275], [8275, 9930], [9930, 11585], [11585, 13244]], "configs": 175403536, "safe": 152016620, "deep": 324, "a0": 0, "a1": 0, "a2": 0, "ms": 30065, "nSub": 13244}, {"m": 44, "Y": 1, "chunks": 8, "ia_ranges": [[0, 1655], [1655, 3310], [3310, 4965], [4965, 6620], [6620, 8275], [8275, 9930], [9930, 11585], [11585, 13244]], "configs": 175403536, "safe": 152016620, "deep": 1418, "a0": 0, "a1": 0, "a2": 0, "ms": 30438, "nSub": 13244}, {"m": 44, "Y": 2, "chunks": 8, "ia_ranges": [[0, 1655], [1655, 3310], [3310, 4965], [4965, 6620], [6620, 8275], [8275, 9930], [9930, 11585], [11585, 13244]], "configs": 175403536, "safe": 152016620, "deep": 324, "a0": 0, "a1": 0, "a2": 0, "ms": 31330, "nSub": 13244}], "partition_completeness": true, "all_zero": true, "per_row": {"Y0": [0, 0, 0], "Y1": [0, 0, 0], "Y2": [0, 0, 0]}}, "fast": {"cross_engine_identical": null, "all_zero": null}, "closure_closed": true, "verdict": "INCOMPLETE OR WITNESS"}
+driver m=44 done 2026-12-16T02:48:59Z
+{"m": 44, "family": {"rows": [{"m": 44, "Y": 0, "chunks": 8, "ia_ranges": [[0, 1655], [1655, 3310], [3310, 4965], [4965, 6620], [6620, 8275], [8275, 9930], [9930, 11585], [11585, 13244]], "configs": 175403536, "safe": 152016620, "deep": 324, "a0": 0, "a1": 0, "a2": 0, "ms": 30065, "nSub": 13244}, {"m": 44, "Y": 1, "chunks": 8, "ia_ranges": [[0, 1655], [1655, 3310], [3310, 4965], [4965, 6620], [6620, 8275], [8275, 9930], [9930, 11585], [11585, 13244]], "configs": 175403536, "safe": 152016620, "deep": 1418, "a0": 0, "a1": 0, "a2": 0, "ms": 30438, "nSub": 13244}, {"m": 44, "Y": 2, "chunks": 8, "ia_ranges": [[0, 1655], [1655, 3310], [3310, 4965], [4965, 6620], [6620, 8275], [8275, 9930], [9930, 11585], [11585, 13244]], "configs": 175403536, "safe": 152016620, "deep": 324, "a0": 0, "a1": 0, "a2": 0, "ms": 31330, "nSub": 13244}], "partition_completeness": true, "all_zero": true, "per_row": {"Y0": [0, 0, 0], "Y1": [0, 0, 0], "Y2": [0, 0, 0]}}, "fast": {"cross_engine_identical": true, "all_zero": true, "engine": "two-word-only (pinned impossible at m>=33; equivalence secured by m<=32 calibration lineage)"}, "closure_closed": true, "verdict": "WITNESS-FREE (P(44) established: family 9/9 zero, fast 13/13 zero via two-word engine, lemma 41/41 killed)"}

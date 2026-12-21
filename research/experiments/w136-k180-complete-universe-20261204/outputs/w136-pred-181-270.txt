@@ -1,0 +1,94 @@
+# w136pred: pre-registered only-f_b growth-row predictions, k=181..270 (PREDICTION, not measurement)
+# union==growth equivalence machine-verified up to k=180 (w136); beyond that this is the
+# K1632 window theorem applied forward. lcm pre-check per predicted row follows.
+# pair (44,88) wins {16,32,89} divs {17} flagdiff p%8=1 & p%16!=1
+#   predicted growth rows: 187(div:17) 192(win:16) 193(win:16) 194(win:16) 204(div:17) 205(flagdiff:p=41) 208(win:16) 209(win:16) 210(win:16) 219(flagdiff:p=73) 221(div:17) 224(win:16) 225(win:16) 226(win:16) 233(flagdiff:p=233) 238(div:17) 240(win:16) 241(win:16) 242(win:16) 246(flagdiff:p=41) 255(div:17) 256(win:16) 257(win:16) 258(win:16) 267(win:89) 268(win:89) 269(win:89)
+# pair (34,82) wins {83,1681} divs {}
+#   predicted growth rows: 249(win:83) 250(win:83) 251(win:83)
+# pair (42,84) wins {5,8,13,16,29} divs {} flagdiff p%4=1 & p%8!=1
+#   predicted growth rows: 181(win:5) 182(win:5) 183(win:13) 184(win:8) 185(win:5) 186(win:5) 187(win:5) 190(win:5) 191(win:5) 192(win:5) 193(win:8) 194(win:8) 195(win:5) 196(win:5) 197(win:5) 200(win:5) 201(win:5) 202(win:5) 203(win:29) 204(win:29) 205(win:5) 206(win:5) 207(win:5) 208(win:8) 209(win:8) 210(win:5) 211(win:5) 212(win:5) 215(win:5) 216(win:5) 217(win:5) 218(win:8) 220(win:5) 221(win:5) 222(win:5) 223(win:13) 224(win:8) 225(win:5) 226(win:5) 227(win:5) 229(flagdiff:p=229) 230(win:5) 231(win:5) 232(win:5) 233(win:8) 234(win:8) 235(win:5) 236(win:5) 237(win:5) 240(win:5) 241(win:5) 242(win:5) 244(flagdiff:p=61) 245(win:5) 246(win:5) 247(win:5) 248(win:8) 249(win:8) 250(win:5) 251(win:5) 252(win:5) 255(win:5) 256(win:5) 257(win:5) 258(win:8) 259(flagdiff:p=37) 260(win:5) 261(win:5) 262(win:5) 263(win:29) 264(win:8) 265(win:5) 266(win:5) 267(win:5) 269(flagdiff:p=269) 270(win:5)
+# pair (30,90) wins {19,27} divs {37}
+#   predicted growth rows: 185(div:37) 189(win:27) 190(win:19) 191(win:19) 192(win:19) 209(win:19) 210(win:19) 211(win:19) 216(win:27) 217(win:27) 218(win:27) 222(div:37) 228(win:19) 229(win:19) 230(win:19) 243(win:27) 244(win:27) 245(win:27) 247(win:19) 248(win:19) 249(win:19) 259(div:37) 266(win:19) 267(win:19) 268(win:19) 270(win:27)
+# lcm pre-check (sD u nD, engine convention; max measured so far k=179: L=5,639,574):
+#   k=187: L=6434670  (ABOVE k=179 max — check feasibility)
+#   k=192: L=3483840
+#   k=193: L=7077696  (ABOVE k=179 max — check feasibility)
+#   k=194: L=3594432
+#   k=204: L=4182612
+#   k=205: L=8489460  (ABOVE k=179 max — check feasibility)
+#   k=208: L=4434768
+#   k=209: L=8998704  (ABOVE k=179 max — check feasibility)
+#   k=210: L=4564560
+#   k=219: L=10360014  (ABOVE k=179 max — check feasibility)
+#   k=221: L=10647780  (ABOVE k=179 max — check feasibility)
+#   k=224: L=5544672
+#   k=225: L=11239200  (ABOVE k=179 max — check feasibility)
+#   k=226: L=5695200  (ABOVE k=179 max — check feasibility)
+#   k=233: L=12486936  (ABOVE k=179 max — check feasibility)
+#   k=238: L=6655908  (ABOVE k=179 max — check feasibility)
+#   k=240: L=6825840  (ABOVE k=179 max — check feasibility)
+#   k=241: L=13823760  (ABOVE k=179 max — check feasibility)
+#   k=242: L=6998640  (ABOVE k=179 max — check feasibility)
+#   k=246: L=7352940  (ABOVE k=179 max — check feasibility)
+#   k=255: L=16386810  (ABOVE k=179 max — check feasibility)
+#   k=256: L=8290560  (ABOVE k=179 max — check feasibility)
+#   k=257: L=16776960  (ABOVE k=179 max — check feasibility)
+#   k=258: L=8487168  (ABOVE k=179 max — check feasibility)
+#   k=267: L=18820830  (ABOVE k=179 max — check feasibility)
+#   k=268: L=9516948  (ABOVE k=179 max — check feasibility)
+#   k=269: L=19248564  (ABOVE k=179 max — check feasibility)
+#   k=249: L=15252744  (ABOVE k=179 max — check feasibility)
+#   k=250: L=7719000  (ABOVE k=179 max — check feasibility)
+#   k=251: L=15624750  (ABOVE k=179 max — check feasibility)
+#   k=181: L=5831820  (ABOVE k=179 max — check feasibility)
+#   k=182: L=2964780
+#   k=183: L=6028386  (ABOVE k=179 max — check feasibility)
+#   k=184: L=3064152
+#   k=185: L=6229320  (ABOVE k=179 max — check feasibility)
+#   k=186: L=3165720
+#   k=190: L=3375540
+#   k=191: L=6858810  (ABOVE k=179 max — check feasibility)
+#   k=195: L=7301190  (ABOVE k=179 max — check feasibility)
+#   k=196: L=3707340
+#   k=197: L=7529340  (ABOVE k=179 max — check feasibility)
+#   k=200: L=3940200
+#   k=201: L=7999800  (ABOVE k=179 max — check feasibility)
+#   k=202: L=4060200
+#   k=203: L=8242206  (ABOVE k=179 max — check feasibility)
+#   k=206: L=4307460
+#   k=207: L=8741610  (ABOVE k=179 max — check feasibility)
+#   k=211: L=9260790  (ABOVE k=179 max — check feasibility)
+#   k=212: L=4696860
+#   k=215: L=9800130  (ABOVE k=179 max — check feasibility)
+#   k=216: L=4969080
+#   k=217: L=10077480  (ABOVE k=179 max — check feasibility)
+#   k=218: L=5109048
+#   k=220: L=5251620
+#   k=222: L=5396820
+#   k=223: L=10940826  (ABOVE k=179 max — check feasibility)
+#   k=227: L=11542950  (ABOVE k=179 max — check feasibility)
+#   k=229: L=11852124  (ABOVE k=179 max — check feasibility)
+#   k=230: L=6004380  (ABOVE k=179 max — check feasibility)
+#   k=231: L=12166770  (ABOVE k=179 max — check feasibility)
+#   k=232: L=6163080  (ABOVE k=179 max — check feasibility)
+#   k=234: L=6324552  (ABOVE k=179 max — check feasibility)
+#   k=235: L=12812670  (ABOVE k=179 max — check feasibility)
+#   k=236: L=6488820  (ABOVE k=179 max — check feasibility)
+#   k=237: L=13144020  (ABOVE k=179 max — check feasibility)
+#   k=244: L=7174332  (ABOVE k=179 max — check feasibility)
+#   k=245: L=14526540  (ABOVE k=179 max — check feasibility)
+#   k=247: L=14886690  (ABOVE k=179 max — check feasibility)
+#   k=248: L=7534488  (ABOVE k=179 max — check feasibility)
+#   k=252: L=7906500  (ABOVE k=179 max — check feasibility)
+#   k=259: L=17173254  (ABOVE k=179 max — check feasibility)
+#   k=260: L=8686860  (ABOVE k=179 max — check feasibility)
+#   k=261: L=17575740  (ABOVE k=179 max — check feasibility)
+#   k=262: L=8889660  (ABOVE k=179 max — check feasibility)
+#   k=263: L=17984466  (ABOVE k=179 max — check feasibility)
+#   k=264: L=9095592  (ABOVE k=179 max — check feasibility)
+#   k=265: L=18399480  (ABOVE k=179 max — check feasibility)
+#   k=266: L=9304680  (ABOVE k=179 max — check feasibility)
+#   k=270: L=9732420  (ABOVE k=179 max — check feasibility)
+#   k=189: L=6644484  (ABOVE k=179 max — check feasibility)
+#   k=228: L=5848428  (ABOVE k=179 max — check feasibility)
+#   k=243: L=14172246  (ABOVE k=179 max — check feasibility)

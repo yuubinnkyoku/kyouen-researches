@@ -1,0 +1,102 @@
+{
+ "147": {
+  "k": 3234,
+  "t": 1029,
+  "minTT": {
+   "sha256": "2ac53aed95d5a2259b411d04f57c31029e6e130b6d8ef0da91da386d9c65d2b9",
+   "digits": 19482
+  },
+  "Xw": {
+   "sha256": "b0468c8c7772015bb964a0f0d8a149e41e29f991af791d22565326b5a4912336",
+   "digits": 19482
+  },
+  "Xd": {
+   "sha256": "2ac53aed95d5a2259b411d04f57c31029e6e130b6d8ef0da91da386d9c65d2b9",
+   "digits": 19482
+  },
+  "fail_conj": false,
+  "verdict": "CERT-NOFAIL",
+  "cert_fail": false,
+  "cert_nofail": true,
+  "tt_pair": [
+   3233,
+   1616
+  ],
+  "tt_valid": true,
+  "T1": true,
+  "T2": true,
+  "minTT_over_m": 0.0013602681322779447,
+  "Xw_over_m": 0.0013602611366238496,
+  "Xd_over_m": 0.0013602681322779447,
+  "winW_i": 3224,
+  "winD_i": 3232,
+  "x_frac": 1617.6500708858318,
+  "elapsed": 0.5343620777130127,
+  "j": 147,
+  "build_s": 3.9429564476013184,
+  "winW_pts": [
+   "r2(-+)",
+   "r3231(++)",
+   "r1618(+-)",
+   "r1615(--)",
+   "r3234(-+)"
+  ],
+  "winD_pts": [
+   "r1616(--)",
+   "r3233(-+)",
+   "r0+",
+   "r3233(++)",
+   "r1616(+-)"
+  ]
+ },
+ "226": {
+  "k": 4972,
+  "t": 1582,
+  "minTT": {
+   "sha256": "97bb3ce83f4a022bdb8a49440384132f0f3109ca81d80f4d146efd86a4200367",
+   "digits": 31807
+  },
+  "Xw": {
+   "sha256": "5d9c9be9b69d2c45905a5f9de4a72fee8b60ba6664e9341040f9fb6e4790ec3c",
+   "digits": 31807
+  },
+  "Xd": {
+   "sha256": "97bb3ce83f4a022bdb8a49440384132f0f3109ca81d80f4d146efd86a4200367",
+   "digits": 31807
+  },
+  "fail_conj": false,
+  "verdict": "CERT-NOFAIL",
+  "cert_fail": false,
+  "cert_nofail": true,
+  "tt_pair": [
+   2485,
+   4970
+  ],
+  "tt_valid": true,
+  "T1": true,
+  "T2": true,
+  "minTT_over_m": 6.066354112672229e-07,
+  "Xw_over_m": 6.06633472148327e-07,
+  "Xd_over_m": 6.066354112672229e-07,
+  "winW_i": 4960,
+  "winD_i": 4970,
+  "x_frac": 2486.9998800378316,
+  "elapsed": 1.2815196514129639,
+  "j": 226,
+  "build_s": 13.064130783081055,
+  "winW_pts": [
+   "r4968(++)",
+   "r2483(--)",
+   "r2(-+)",
+   "r2487(+-)",
+   "r4972(-+)"
+  ],
+  "winD_pts": [
+   "r4970(++)",
+   "r2485(--)",
+   "r0+",
+   "r2485(+-)",
+   "r4970(-+)"
+  ]
+ }
+}

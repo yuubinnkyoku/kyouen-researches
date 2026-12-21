@@ -1,0 +1,6 @@
+stage 1: spread #1 found (limit, 150.05s, nodes=73, weight=82)
+stage 2: spread #2 found (limit, 150.96s, nodes=101, weight=82)
+stage 3: spread #3 found (limit, 150.07s, nodes=2, weight=82)
+stage 4: spread #4 found (optimal, 114.3s, nodes=47, weight=82)
+stage 5: {'status': 'infeasible', 'seconds': 59.21, 'nodes': -1} -> stop
+j = 4; written output/q9_milp_chain_chainA.json

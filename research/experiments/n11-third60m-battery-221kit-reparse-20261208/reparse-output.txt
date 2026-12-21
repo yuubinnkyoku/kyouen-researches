@@ -1,0 +1,20 @@
+PASS V1 manifest-sha256 19/19
+PASS V2 r989 A/B pair node-identical (1-8,10-)  A wallS=228.17 B wallS=209.59
+PASS V3 r989 facts+verdict  result=1 nodes=31602512 key=1152921504606982208:8 legal=91
+PASS V4 r989 gate agreement (lane marker)  lane gate=(1,26328003,30000000) third result=1 nodes=31602512
+PASS V5 r989 lane-local mirror byte-identical
+PASS V6 r989 stderr benign
+PASS V2 r1814 A/B pair node-identical (1-8,10-)  A wallS=216.03 B wallS=206.38
+PASS V3 r1814 facts+verdict  result=1 nodes=33084666 key=1152921504606912512:12292 legal=99
+PASS V4 r1814 gate agreement (lane marker)  lane gate=(1,27612566,30000000) third result=1 nodes=33084666
+PASS V5 r1814 lane-local mirror byte-identical
+PASS V6 r1814 stderr benign
+PASS V2 r2026 A/B pair node-identical (1-8,10-)  A wallS=225.40 B wallS=221.84
+PASS V3 r2026 facts+verdict  result=1 nodes=34311625 key=1152921504875548672:16 legal=90
+PASS V4 r2026 gate agreement (lane marker)  lane gate=(1,29074428,30000000) third result=1 nodes=34311625
+PASS V5 r2026 lane-local mirror byte-identical
+PASS V6 r2026 stderr benign
+PASS V7 log consistency (relaunch generation, reset disclosed)
+PASS V8 summary==raws
+
+ALL PASS

@@ -1,0 +1,72 @@
+Second-host re-parse of the 238th host kit (class-16008 closeout,
+rows 1616-1670, 55 rows), executed 2026-12-08 ~21:45Z by a session
+that is NOT the kit publisher (238th kit published in
+0caf8a9a..38808395 by the ~18:52Z session that reclaimed the lane
+at 18:58:38Z per efc0417a).
+
+Kit-side provenance (9/9 evidence pins verified, byte-exact):
+
+- The 9 evidence files consumed by reparse_238th.py (queue.txt,
+  input/rows1616-1670-facts.txt, output/raw-gate-passes.txt
+  parts 1-2 of 2, raw-third.txt, results-gate-16008.csv,
+  verify-report-16008.txt, raw-k18cal.txt, lane16008.log) were
+  fetched from latest main via the GitHub API and sha256-verified
+  against the kit's published MANIFEST-sha256: 9/9 match
+  (gate V0 of the parser, re-runnable).
+- The remaining kit MANIFEST entries (55 per-row input CSVs,
+  scripts, README) were not fetched for this re-parse; the parser
+  does not depend on them. The kit README's own claims were read
+  for cross-reference only.
+
+Worklist-side provenance (read-only):
+
+- probe-worklist.csv taken from the persistent knowledge mount
+  (_n11-219th-class15601-lane/input/probe-worklist.csv),
+  sha256 == fleet pin
+  202992f5434aeeaa8f35e145b5842d7cf8499413c090c5a9d0b0cd9811fdb0aa.
+- k18.input.csv from the same mount, sha256 == fleet pin
+  40a6aa78... (k18 calibration input; byte-identical to the
+  kit's input/k18.input.csv pin).
+
+Parser provenance:
+
+- reparse_238th.py (published alongside this record) is the
+  actual parser executed (py_compile clean, exit 0). It is
+  adapted from the 241st re-parse parser published in 259b0c74
+  (same field-index conventions, validated against the raw files'
+  own header comment lines) and does NOT use the kit's own
+  assemble/consolidate/verify scripts. It re-derives every
+  verdict from the raw evidence: gate 4-pass node-exactness per
+  (row, cap), 15M->30M escalation legality, third A/B pair
+  node-identity (wall_s excluded), two-impl agreement, worklist
+  row identity, dupkey (intra + cross vs rows 1..1615), the k18
+  calibration chain, and the lane log counts.
+
+Honest disclosures:
+
+1. check.py / build.py not run (no repo checkout on this host;
+   standing disclosure).
+2. Scheduled long-term-lane run WITHOUT desktop-app access: the
+   user's computer was unreachable for the whole session. All
+   evidence came from latest main (GitHub API) and the persistent
+   knowledge mount.
+3. The 238th kit README lists 11 forward-dup anchors (segment rows
+   whose keys recur in later, unmeasured worklist rows, e.g.
+   r1623=r21098, r1632=r8793, r1670=r15161). These are future
+   cross-check obligations, not verifiable against measured
+   output yet; this re-parse does not adjudicate them.
+
+Result: REPARSE_BAD=0, all gates PASS (see
+output-reparse-238th-report.txt). In-lane 12 WIN / 43 LOSS /
+0 INDET re-derived identically to the kit's verify-report
+(win_rows = r1618, r1621, r1624, r1632, r1635, r1646, r1653,
+r1659, r1660, r1664, r1666, r1669); two-impl 55/55; CSV 0
+mismatches; dupkey intra 0 / cross 0; k18cal chain consistent;
+lane log consistent (START=66 = 55 distinct rows + 11 re-STARTs
+after the disclosed driver death/reclaim history, SKIP=371 resume
+scans, 6 rows escalated 15M->30M all resolving, thirdPairs=55,
+LANE16008_DONE banner present). Consistent with the 2100Z census
+(0fe2f8af) machine-confirmation of class 16008 as row-secured.
+
+Standard 11x11 empty board: UNKNOWN. All rows adoption-pending
+scratch; verdicts NOT consumed.

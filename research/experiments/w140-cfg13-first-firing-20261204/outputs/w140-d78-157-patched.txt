@@ -1,0 +1,24 @@
+# w128 Theorem D78 (generalized engine): dead_78 <=> flag_78 ∨ killer_78 ∨ collision_78
+# blocks {3,7,79} conflicts {5,13,53,157} slack {13} (depth 2) 2-slack depth 3 flag mod 2^2
+# refined pattern form: flag ∨ tw2 ∨ tw3(A3/A9 off, blockDepth=2) ∨ tw7(A7 off) ∨ tw79(A79 off) ∨ tw5c(A5∧nsA5 off ∧ 5|k) ∨ tw13c(A13∧nsA13 off ∧ 13|k) ∨ tw53c(A53∧nsA53 off ∧ 53|k) ∨ tw157c(A157∧nsA157 off ∧ 157|k) ∨ tw13s(pin-aware j>=1 ∧ j<v_13(m)<=v_13(f)+1 ∧ σ=ε_13)
+# naive form replaces each pin-aware slack term twps by A_d/B_d off for p²|d; partners (monotonicity g|f): {2,3,6,13,26,39}
+
+k=157 npgl M=3796260 patterns=96 dead78=80 (flag=0 killerA=72 killerB=0 collision=32) sources=b3:48,s2:24 collapse-check=80
+k=157 gsplit M=7592520 patterns=144 dead78=128 (flag=0 killerA=120 killerB=0 collision=48) sources=b3:48,s2:72 collapse-check=128
+
+# realized patterns: 240 ; dead_78: 208 (flag 0) ; alive_78: 32
+# D78 predicate (flag ∨ killer ∨ collision) vs truth: 240 OK, 0 VIOLATIONS
+# refined pattern form vs truth: 240 OK, 0 VIOLATIONS
+# naive pattern form vs truth: 240 OK, 0 FALSE-POSITIVE, 0 MISS ; FP j-classes: j13(0/1/deep): 0/0/0
+# refined ⟹ dead (W78): 208 OK, 0 VIOLATIONS
+# blocking rules B78 vs brute force: 4976 OK, 0 VIOLATIONS
+# construction: alive 32 OK / 0 FAIL ; non-flag dead: local-fail 80, verification-fail 128 (collision deaths 80, non-flag collision 80, non-flag killer-only 128)
+# killers: A-type 192, B-type 0 ; structure OK 192 fail 0 ; pinned-only 0 (predicted 0) ; multi-source 0
+# killer sources: s2:96 b3:96 b7:0 b79:0 s13:0
+# B-type killers by k: NONE
+# collisions: 5:0 13:0 53:0 157:80 (total 80; non-flag 157:80 = 80)
+# witnesses: 208 OK, 0 VIOLATIONS (allowed {2,3,5,7,13,53,79,157})
+# monotonicity: 2=>6:OK 2=>26:OK 2=>78:OK 3=>6:OK 3=>39:OK 3=>78:OK 6=>78:OK 13=>26:OK 13=>39:OK 13=>78:OK 26=>78:OK 39=>78:OK
+# dead4 regression (k<=50 rows so far): 0
+# transfer (2,3,6,13,26,39,78): AAAAAAA:32 AAAAAAD:16 DADADAD:192
+# witness distribution: [2]:48 [2,3]:48 [3]:32 [2,157]:24 [2,3,157]:24 [3,157]:16 [157]:16

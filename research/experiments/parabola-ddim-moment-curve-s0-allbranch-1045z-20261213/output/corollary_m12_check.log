@@ -1,0 +1,8 @@
+# corollary_m12_check.py — 系T-m1 / 系T-m2 の機械交叉検証
+# 定理T (K2266) の parametric Ê（type_A_values/type_BC_values を使用）で
+#   系T-m1 (d>=6, k=1): Ê ∩ [1, 8d+2] == {4d-2, 4d+2, 8d-8, 8d-4}
+#   系T-m2 (d>=6, k=2): Ê ∩ [1, 8d-8] == {4, 4d-4, 4d+2, 8d-12, 8d-8}
+# を d=6..70 で確認（README の紙証明との交叉）。
+$ python3 corollary_m12_check.py 70
+corollary_m12 cross-check d=6..70: violations=0
+exit=0

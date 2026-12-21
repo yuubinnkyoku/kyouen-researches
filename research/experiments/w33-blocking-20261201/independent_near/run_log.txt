@@ -1,0 +1,36 @@
+A s=10 mode=min   count=0 nodes=1524 sec=0.01 status=ok
+A s=10 mode=first count=0 nodes=1616 sec=0.00 status=ok
+A s=11 mode=min   count=360 nodes=24884 sec=0.08 status=ok
+A s=11 mode=first count=360 nodes=30286 sec=0.04 status=ok
+A s=12 mode=min   count=10480 nodes=172246 sec=0.46 status=ok
+A s=12 mode=first count=10480 nodes=236696 sec=0.39 status=ok
+A s=13 mode=min   count=193360 nodes=838475 sec=1.90 status=ok
+A s=13 mode=first count=193360 nodes=1142673 sec=1.89 status=ok
+A s=14 mode=min   count=2433600 nodes=3028838 sec=7.19 status=ok
+A s=15 mode=min   count=20931552 nodes=8314204 sec=18.70 status=ok
+C s=10 count=0 nodes=3047 sec=0.02 status=ok
+C s=11 count=360 nodes=49767 sec=0.22 status=ok
+C s=12 count=10480 nodes=344491 sec=0.99 status=ok
+C s=13 count=193360 nodes=1676949 sec=4.00 status=ok
+verify s=11: 360 distinct blocking sets verified
+verify s=12: 10480 distinct blocking sets verified
+verify s=13: 193360 distinct blocking sets verified
+non-collinearity clique number=7 maxcliques=2880 10-clique ovoids=0
+B k=30 count=None nodes=4030464 maxdepth=29 sec=10.02 status=cap:time
+B k=29 count=None nodes=4300800 maxdepth=29 sec=10.01 status=cap:time
+B k=28 count=None nodes=4292608 maxdepth=28 sec=10.01 status=cap:time
+B k=27 count=None nodes=4333568 maxdepth=27 sec=10.02 status=cap:time
+B k= 4 count=91350 nodes=102051 maxdepth=4 sec=0.15 status=ok
+B k= 5 count=656568 nodes=758619 maxdepth=5 sec=1.15 status=ok
+B k= 6 count=3813180 nodes=4571799 maxdepth=6 sec=7.15 status=ok
+
+N_k table
+  N(30) =            0   ratio N(k-1)/N(k) = 
+  N(29) =          360   ratio N(k-1)/N(k) = inf
+  N(28) =        10480   ratio N(k-1)/N(k) = 29.111111
+  N(27) =       193360   ratio N(k-1)/N(k) = 18.450382
+  N(26) =      2433600   ratio N(k-1)/N(k) = 12.58585
+  N(25) =     20931552   ratio N(k-1)/N(k) = 8.601065
+K = 29, count_maximum = 360
+blocking counts 10..13: [0, 360, 10480, 193360]
+total run seconds: 91.81

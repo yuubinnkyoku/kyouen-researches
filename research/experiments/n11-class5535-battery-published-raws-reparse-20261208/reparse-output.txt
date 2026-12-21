@@ -1,0 +1,16 @@
+[1] MANIFEST pins (post-repair): 8/8 fetched files match sha256-exact (missing pins: 0)
+[1b] DEFECT FOUND pre-repair: README.md pin was stale (9f663f3f7618466a... pinned, actual d8b0725c96387b3e...); repaired by this session's MANIFEST commit
+[1c] input/scripts: published git blobs vs lane-local 61 same / 0 differ / 0 missing; MANIFEST sha256 pins vs lane-local 61 ok / 0 bad (61 files)
+[2] published-vs-lane-local: 6 byte-identical, 0 differ, 0 missing (of 6 output files)
+[3] queue rows: 55 rows, contiguous 1671..1725 OK
+[4] gate re-parse: 55/55 rows parsed with 4/4 node-exact passes per cap (wall_s excluded); BAD=0
+[5] k18cal: gate 2 passes OK, third prefix OK
+[6] third re-parse: 55/55 rows consistent (A/B node-identical for resolved rows, single-A INDET ladders for INDET rows); BAD=0
+[7] results CSV cross-check: 55/55 rows agree with independent re-derivation; BAD=0
+[8] tally: win=9 loss=45 indef=1 win_rows=[1672, 1692, 1693, 1694, 1696, 1703, 1704, 1709, 1722] indef_rows=[1690]
+    claim 'win=9 loss=45 indef=1': PASS
+    claim 'win_rows list': PASS
+    claim 'indef_rows=[1690]': PASS
+    claim 'two_impl 54/54': PASS
+    claim 'measured=55 pending=0': PASS
+[9] OVERALL: ALL PASS (verdicts NOT consumed; rows remain adoption-pending scratch; the INDET row r1690 remains covered separately by the 211th indef-100m battery kit)

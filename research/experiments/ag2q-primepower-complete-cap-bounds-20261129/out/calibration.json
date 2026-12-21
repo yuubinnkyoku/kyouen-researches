@@ -1,0 +1,192 @@
+{
+ "K1410_q16_k9": {
+  "census_c": {
+   "dirs": 17,
+   "ext": 155,
+   "k": 9,
+   "lines": 272,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 36,
+   "tan": 81,
+   "unatt": 0
+  },
+  "ids": [
+   0,
+   1,
+   16,
+   17,
+   36,
+   40,
+   70,
+   133,
+   138
+  ],
+  "params": {
+   "e": 4,
+   "k": 9,
+   "mod": "1,1,0,0,1",
+   "p": 2,
+   "q": 16
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 17,
+   "e": 4,
+   "ext": 155,
+   "k": 9,
+   "lines": 272,
+   "p": 2,
+   "q": 16,
+   "sec": 36,
+   "tan": 81
+  }
+ },
+ "K1412_q11_k7": {
+  "census_c": {
+   "dirs": 12,
+   "ext": 69,
+   "k": 7,
+   "lines": 132,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 21,
+   "tan": 42,
+   "unatt": 0
+  },
+  "ids": [
+   18,
+   34,
+   35,
+   48,
+   90,
+   117,
+   118
+  ],
+  "params": {
+   "e": 1,
+   "k": 7,
+   "mod": "0,1",
+   "p": 11,
+   "q": 11
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 12,
+   "e": 1,
+   "ext": 69,
+   "k": 7,
+   "lines": 132,
+   "p": 11,
+   "q": 11,
+   "sec": 21,
+   "tan": 42
+  }
+ },
+ "K1412_q13_k8": {
+  "census_c": {
+   "dirs": 14,
+   "ext": 98,
+   "k": 8,
+   "lines": 182,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 28,
+   "tan": 56,
+   "unatt": 0
+  },
+  "ids": [
+   4,
+   110,
+   112,
+   117,
+   126,
+   152,
+   157,
+   160
+  ],
+  "params": {
+   "e": 1,
+   "k": 8,
+   "mod": "0,1",
+   "p": 13,
+   "q": 13
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 14,
+   "e": 1,
+   "ext": 98,
+   "k": 8,
+   "lines": 182,
+   "p": 13,
+   "q": 13,
+   "sec": 28,
+   "tan": 56
+  }
+ },
+ "K1412_q7_k6": {
+  "census_c": {
+   "dirs": 8,
+   "ext": 23,
+   "k": 6,
+   "lines": 56,
+   "maxcnt": 2,
+   "result": {
+    "all_dirs": true,
+    "cap": true,
+    "complete": true
+   },
+   "sec": 15,
+   "tan": 18,
+   "unatt": 0
+  },
+  "ids": [
+   0,
+   1,
+   7,
+   8,
+   17,
+   18
+  ],
+  "params": {
+   "e": 1,
+   "k": 6,
+   "mod": "0,1",
+   "p": 7,
+   "q": 7
+  },
+  "verify_python": {
+   "all_dirs": true,
+   "cap": true,
+   "complete": true,
+   "dirs_covered": 8,
+   "e": 1,
+   "ext": 23,
+   "k": 6,
+   "lines": 56,
+   "p": 7,
+   "q": 7,
+   "sec": 15,
+   "tan": 18
+  }
+ }
+}

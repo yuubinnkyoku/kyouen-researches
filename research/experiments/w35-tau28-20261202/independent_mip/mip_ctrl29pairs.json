@@ -1,0 +1,22 @@
+{
+ "name": "ctrl29pairs",
+ "K": 29,
+ "time_limit": 150.0,
+ "blocks": [
+  "cover",
+  "card",
+  "spread<=4",
+  "pairs[18<=E<=36]"
+ ],
+ "nvars": 2496,
+ "nrows": 7334,
+ "status": 1,
+ "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+ "fun": null,
+ "mip_node_count": null,
+ "mip_dual_bound": null,
+ "mip_gap": null,
+ "seconds": 150.033,
+ "scipy": "1.18.0",
+ "verdict": "time limit / iteration limit (no verdict)"
+}

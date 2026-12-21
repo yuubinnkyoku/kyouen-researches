@@ -1,0 +1,54 @@
+# MANIFEST - n11-11598-battery-0625z-20261219
+# class-11598 battery kit (0625z session, claim 2026-12-19-0625z-11598-battery-claim.md)
+# All files ASCII; sha1 = git blob sha (printf 'blob <size>\0' + content).
+#
+3e7809d8b435bdb0d1c5f9bcb6a2723e967a8901  9534  scripts/measure_11598.sh
+70e7204d21cf27db322e483578139c3b7d391331  3609  scripts/build_verdict_11598.py
+12eac69518c92725ff9c4ac4f6479550b8cd390d  21995  scripts/jsreplay.js
+75fe206adf8fba5a37b4154b43ffaeb7d1bfc385  17387  scripts/third_impl.js
+e1d4811b947456f27d3b8fdc20c9b712f0990a60  1964  input/keys-11598.txt
+4be52271c04fb555a27a922a874476b6c9d2e0c8  56  input/k18.csv
+39bac0679e37ac2067f000a8602e7ed8896a62da  50  input/gate-404200.csv
+e4c840471a80c70ed2cfe16aa30ca43f77acb1b1  50  input/gate-404221.csv
+2e21f039b0ffe4553516f3ace681b9a1c522891b  50  input/gate-404243.csv
+ad689ddf5b1452a2010022b794c650e6fde3a91f  59  input/gate-404246.csv
+37dd692f2bbcc41f4c0ee12a232de917d6f91aad  59  input/gate-404247.csv
+0b53f8bd14a125f43d25837cb1d30a250569b156  52  input/gate-404248.csv
+67dc39d2c5b2d26c11f6ead286bac2de1b7152c4  56  input/gate-404249.csv
+7254c1d48b375172afafc76c470d4f4a2583d372  56  input/gate-404250.csv
+25b4bca8a06e23758f1a918cf5324d57a6bbadae  56  input/gate-404251.csv
+38e6c98f20eed53e1ce28e0fb185506d7e9b7f9a  53  input/gate-404252.csv
+b666c73be95bd06677441a596e2b3a658d05330c  53  input/gate-404253.csv
+18dd31221fb7a465cbd724b46b8592454c030367  52  input/gate-404254.csv
+54609905fa755d971c4b617c8f9dbf45a3300c7c  1175  output/costchild-verdict-11598.csv
+3be1ed0033be8b2139ded5aaeac2f5f70af99ee2  17180  output/raw/raw-gate-passes.txt
+e017a52079ef1872c738576ccbc70285bd8fd702  3428  output/raw/raw-third.txt
+c53d897222527214c8f61d2b32048066da401fb5  1440  output/raw/raw-k18cal-gate.txt
+365a29167e652e58ddc92e422a7d65b6e3f48967  292  output/raw/raw-k18cal-third.txt
+47765ad3d5654b6f2dab8f867d9d73b2ad2d9129  32  output/raw/stop-first-win.txt
+e69de29bb2d1d6434b8b29ae775ad8c2e48c5391  0  output/raw/k18cal-start.done
+e69de29bb2d1d6434b8b29ae775ad8c2e48c5391  0  output/raw/k18cal-end.done
+1ad7bce6be89c8bfdc1fb6940ae6960ea49623eb  50  output/raw/done-404200.txt
+522c2a084c84857856b15af270273819b7e045fe  50  output/raw/done-404221.txt
+24e0066f64fb3ba5161d34b8d165c498a65da93a  50  output/raw/done-404243.txt
+169f49129ecfedd4e33d4242bd7263c638d9d20e  50  output/raw/done-404246.txt
+e0d43f0fde6203e6c542b96b48c85d5b8b58046d  50  output/raw/done-404247.txt
+12415127dff28c1f713e2e3f2c3b8283210cc401  50  output/raw/done-404248.txt
+d819ebf9d14e7a802868de25c8a777237b3ae2c6  50  output/raw/done-404249.txt
+ce08832e761bf5937ffb2a9262030e8dd7b9a4c5  50  output/raw/done-404250.txt
+9c72c389351a311a49534d3ead969294d693d463  50  output/raw/done-404251.txt
+e672c4f48b5f19d3c40f6e414c9ecde42a2a9821  50  output/raw/done-404252.txt
+95ef40a992befae9aca67d65d5e632dee7ce8ca4  50  output/raw/done-404253.txt
+926e8e50d8905f12088e6cb75a159d2b3d799003  50  output/raw/done-404254.txt
+d6273c812e3f01e5558af37f103d24bae9fc771d  109  output/raw/legal-404200.txt
+e047bbb6637a8b9087c174b4047c0f650cff5b71  109  output/raw/legal-404221.txt
+71bfc4657cdc400148dd5239b71b5c2c2d58d31f  109  output/raw/legal-404243.txt
+b8b84164e796869e39fb6581085ba445b859218b  118  output/raw/legal-404246.txt
+9f763d16ab42b17381aa963fd914d3c27946e97c  118  output/raw/legal-404247.txt
+2a2612e55d2a9bab156df5cf892c7ea6e7ed90a5  111  output/raw/legal-404248.txt
+8fb9b2b4c623d68d8e5165777b03e6613cd9b12f  115  output/raw/legal-404249.txt
+ceaa26930ca1a5e4481842003e670a3097116201  115  output/raw/legal-404250.txt
+625b779e8703e262ca99456e981b00d1c93ec7e8  115  output/raw/legal-404251.txt
+7e63ae51f1521cb9ef6d8de3df5c3bdc57660610  112  output/raw/legal-404252.txt
+8cce9fec566d2d6f942535cc8cfd68af3632c631  112  output/raw/legal-404253.txt
+084420d66ce3d2773280787c8c9d951a97e58a00  111  output/raw/legal-404254.txt

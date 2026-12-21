@@ -1,0 +1,27 @@
+d2 n=3: s=4, saturated 4-sets=6 (published: 4, exactly 6) OK
+d2 n=3 naive cross: s=4 OK
+d2 n=7: s=6 naive=6 (published 6) OK
+d2 n=12: s=7 naive=7 (published 7) OK
+d2 n=25 published k=9 witness: safe=True saturated=True OK; theoremB bound rhs=33.0 vs 2n+1=51: holds=False (d=2 では定理Bは不成立であることを確認)
+G3(0,42) n=0: s=1 witness=[0] theoremB_rhs=1.0 OK
+G3(0,42) n=1: s=3 witness=[-1, 0, 1] theoremB_rhs=3.0 OK
+G3(0,42) n=2: s=5 witness=[-2, -1, 0, 1, 2] theoremB_rhs=7.0 OK
+G3(0,42) n=3: s=7 witness=[-3, -2, -1, 0, 1, 2, 3] theoremB_rhs=21.0 OK
+G3(0,42) n=4: s=8 witness=[-4, -3, -2, -1, 0, 1, 2, 3] theoremB_rhs=36.0 OK
+G3(0,42) n=5: s=10 witness=[-5, -4, -3, -2, -1, 0, 1, 2, 3, 5] theoremB_rhs=94.0 OK
+G3(0,42) n=6: s=12 witness=[-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 5, 6] theoremB_rhs=210.0 OK
+G3(0,42) n=7: s=14 witness=[-7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 5, 6, 7] theoremB_rhs=414.4 OK
+G3(0,42) n=8: s=16 witness=[-8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 5, 6, 7, 8] theoremB_rhs=744.0 OK
+G3(0,42) n=9: s=18 witness=[-9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 5, 6, 7, 8, 9] theoremB_rhs=1242.0 OK
+G3(0,42) n=10: s=20 witness=[-10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 5, 6, 7, 8, 9, 10] theoremB_rhs=1958.0 OK
+G3(0,42) n=11: s=22 witness=[-11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11] theoremB_rhs=2948.0 OK
+G3(0,42) n=0 naive cross: s=1 OK
+G3(0,42) n=1 naive cross: s=3 OK
+G3(0,42) n=2 naive cross: s=5 OK
+G3(0,42) n=3 naive cross: s=7 OK
+G3(0,42) n=4 naive cross: s=8 OK
+G3(0,42) n=5 naive cross: s=10 OK
+G3(0,42) n=6 naive cross: s=12 OK
+G3(0,42) n=7 naive cross: s=14 OK
+G3(0,42) n=8 naive cross: s=16 OK
+# fixednorm_census (nmax=11): fails=0 ALL PASS

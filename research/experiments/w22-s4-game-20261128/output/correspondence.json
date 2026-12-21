@@ -1,0 +1,224 @@
+{
+ "experiment": "w22-s4-game-20261128",
+ "board": "research/experiments/design-kyouen-witt-20261125/output/board_w22.txt",
+ "game": "W_22 s=4 kyouen game (positions = 22-point sets meeting every hexad in <= 4 points)",
+ "safe_total": 311543,
+ "grundy_histogram": {
+  "0": 164077,
+  "1": 147466
+ },
+ "root_grundy": 0,
+ "implementations": [
+  "scripts/grundy_dp_s4.c (2^22 mask scan, bottom-up DP)",
+  "scripts/grundy_s_stats_published.c (published K1341-era engine, s=4)"
+ ],
+ "n_checks": 41,
+ "all_checks_pass": true,
+ "checks": [
+  {
+   "name": "board_sha_equals_origin_main",
+   "ok": true,
+   "detail": "sha256(nl-normalized) c1c018e67bf79e77"
+  },
+  {
+   "name": "impl_agree_safe",
+   "ok": true,
+   "detail": "311543"
+  },
+  {
+   "name": "impl_agree_root",
+   "ok": true,
+   "detail": "G(empty)=0"
+  },
+  {
+   "name": "impl_agree_size_rows",
+   "ok": true,
+   "detail": "11 size rows"
+  },
+  {
+   "name": "impl_agree_grundy_rows",
+   "ok": true,
+   "detail": "{0: 164077, 1: 147466}"
+  },
+  {
+   "name": "impl_agree_gsize_rows",
+   "ok": true,
+   "detail": "11 GSIZE rows"
+  },
+  {
+   "name": "k1376_safe_by_size_match",
+   "ok": true,
+   "detail": "{0: 1, 1: 22, 2: 231, 3: 1540, 4: 7315, 5: 25872, 6: 67144, 7: 113872, 8: 88770, 9: 6160, 10: 616}"
+  },
+  {
+   "name": "k1376_maximal_by_size_match",
+   "ok": true,
+   "detail": "{8: 61050, 10: 616}"
+  },
+  {
+   "name": "k1376_non_graded_confirmed",
+   "ok": true,
+   "detail": "maximal 8: 61050, 10: 616"
+  },
+  {
+   "name": "k1376_max4caps_masks_equal",
+   "ok": true,
+   "detail": "61666 masks"
+  },
+  {
+   "name": "uniform_parity_G_equals_k_mod_2_all_sizes",
+   "ok": true,
+   "detail": "G=k mod 2 for k=0..10, no exceptions"
+  },
+  {
+   "name": "grundy_values_only_0_1",
+   "ok": true,
+   "detail": "{0: 164077, 1: 147466}"
+  },
+  {
+   "name": "grundy_total_equals_safe",
+   "ok": true,
+   "detail": "311543"
+  },
+  {
+   "name": "empty_position_G0_second_player_win",
+   "ok": true,
+   "detail": "ROOT G=0"
+  },
+  {
+   "name": "w10_words_616",
+   "ok": true,
+   "detail": "616"
+  },
+  {
+   "name": "w10_is_3design_k0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "w10_is_3design_k1",
+   "ok": true,
+   "detail": "616*10/22=280"
+  },
+  {
+   "name": "w10_is_3design_k2",
+   "ok": true,
+   "detail": "280*9/21=120"
+  },
+  {
+   "name": "w10_is_3design_k3",
+   "ok": true,
+   "detail": "120*8/20=48"
+  },
+  {
+   "name": "layer_G0_at_8_partition",
+   "ok": true,
+   "detail": "61050 terminal (no W10) + 27720 W10 8-subsets = 88770"
+  },
+  {
+   "name": "w10_8subsets_616xC10_8_distinct",
+   "ok": true,
+   "detail": "616*C(10,8)=27720, multiplicity 1 each (W10 pairwise intersections <= 6)"
+  },
+  {
+   "name": "layer_G1_at_9_equals_w10_9subsets",
+   "ok": true,
+   "detail": "616*C(10,9)=6160, multiplicity 1 each"
+  },
+  {
+   "name": "layer_G0_at_10_equals_w10_words",
+   "ok": true,
+   "detail": "safe 10-sets = W10 words = terminal caps"
+  },
+  {
+   "name": "identity_w8sub_plus_t8_equals_safe8",
+   "ok": true,
+   "detail": "27720+61050=88770"
+  },
+  {
+   "name": "identity_w9sub_equals_616xC10_9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unsafe5_subsets_of_hexads",
+   "ok": true,
+   "detail": "C(22,5)-safe5 = 462 = 77*6"
+  },
+  {
+   "name": "mex_k8_terminal_no_children",
+   "ok": true,
+   "detail": "T8: mex{} = 0; W10 8-subsets: children {G1:2} -> mex{1} = 0"
+  },
+  {
+   "name": "mex_k9_single_child_w10",
+   "ok": true,
+   "detail": "children {G0:1} -> mex{0} = 1"
+  },
+  {
+   "name": "mex_k10_terminal",
+   "ok": true,
+   "detail": "no children -> 0"
+  },
+  {
+   "name": "profile_split_k4_both_G0",
+   "ok": true,
+   "detail": "6160+1155=7315, mex{1}=0 both"
+  },
+  {
+   "name": "profile_split_k5_both_G1",
+   "ok": true,
+   "detail": "18480+7392=25872, mex{0}=1 both"
+  },
+  {
+   "name": "profile_split_k6_all_G0",
+   "ok": true,
+   "detail": "55440+9240+2464=67144, mex{1}=0 all"
+  },
+  {
+   "name": "profile_split_k7_all_G1",
+   "ok": true,
+   "detail": "73920+36960+2640+352=113872, mex{0}=1 all; 352 = heptads (blocking 7-sets)"
+  },
+  {
+   "name": "bipartite_children_odd_see_only_G0_even_see_only_G1",
+   "ok": true,
+   "detail": "G1 positions: children all G0; G0 positions: children all G1 or none"
+  },
+  {
+   "name": "ext_k8_mutually_exclusive",
+   "ok": true,
+   "detail": "T8 contains itself; W10 8-subsets in no terminal 8-cap"
+  },
+  {
+   "name": "ext_k9_in_single_w10",
+   "ok": true,
+   "detail": "each safe 9-set extends to exactly one W10 word"
+  },
+  {
+   "name": "ext_k10_self",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ext_k7_four_classes",
+   "ok": true,
+   "detail": "W10 7-subsets: 3 terminal 8-caps + 1 W10; 352 heptads: all 15 moves terminal"
+  },
+  {
+   "name": "ext_k7_mean_moves_vs_mean_t8",
+   "ok": true,
+   "detail": "mean moves 6.236, mean t8 4.289"
+  },
+  {
+   "name": "census_internal_checks_fail_0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "safe_total_311543",
+   "ok": true,
+   "detail": "311543"
+  }
+ ]
+}

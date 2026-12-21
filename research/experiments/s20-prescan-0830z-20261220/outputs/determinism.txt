@@ -1,0 +1,10 @@
+prescan20.js run1 vs run2 (NSPOTS=999, elapsedMs excluded): BYTE-EQUAL
+compact-form sha256 (run1, single-line): efb3b9621f5a748b997e6b12c2dd91530db55861652bae2ce6b200499031408e
+published outputs/prescan20.json = pretty-printed rendering (JSON.stringify indent 1) of run1.
+semantic equality compact vs pretty verified (JSON.stringify equality true).
+pretty-form sha256: c0cf8db8055504976ca24a97435dcb369192bf08533448758f75a76fce0845b8
+outputs/xcheck20.json sha256: 2e02193ed4988350e402d1925cb3b7fb1a1c2b6706af6e346412786f9965ba49
+note: the initial commit (0cecf924) published the compact form truncated at
+64,000 bytes by the file-read cap (invalid JSON). Repaired by re-publishing
+the complete pretty rendering in the repair commit (this file's sha row in
+MANIFEST refers to the pretty form).

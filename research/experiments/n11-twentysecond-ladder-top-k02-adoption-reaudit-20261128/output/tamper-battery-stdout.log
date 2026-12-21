@@ -1,0 +1,15 @@
+=== twenty-second k02 adoption reaudit external tamper battery ===
+2026-11-28T13:59:43Z
+T1-scen-verdict-flip rc=1 err=bash: line 8: cd: too many arguments
+T2-base-closure-tamper rc=1 err=bash: line 12: cd: too many arguments
+T3-manifest-tamper rc=1 err=bash: line 16: cd: too many arguments
+T4-worklist-row-delete rc=1 err=bash: line 19: cd: too many arguments
+clean-control rc=1
+sha256sum: /home/user/lane25/root/research/experiments/n11-twentysecond-ladder-top-k02-adoption-reaudit-20261128/output/census-deltas-twentysecond-k02-adoption.json: No such file or directory
+### retry with run_meas function (first attempt's RUN variable did not re-parse '&&' as an operator - the probes never ran the measurer; disclosed)
+T1-scen-verdict-flip rc=1 err=AssertionError
+T2-base-closure-tamper rc=1 err=AssertionError: base_closure
+T3-manifest-tamper rc=1 err=AssertionError
+T4-worklist-row-delete rc=1 err=AssertionError: {'sha256': '481e194d09e6a84a41265c0bcdceff29f7e51c261358415cdd853f8b53f6a2d2', 'size': 3713758}
+clean-control rc=0
+97d5cbd588a327d5148cdd6df6a807e06eb43f805aad2e77741676e83872eb6d

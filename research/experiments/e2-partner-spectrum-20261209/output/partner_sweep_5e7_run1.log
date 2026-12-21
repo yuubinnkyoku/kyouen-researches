@@ -1,0 +1,142 @@
+# partner_sweep.js  bound(d2)<=50000000  centers=49 census neg + 2 pullback
+# input branches_110.txt sha256=e9935149076205fe3ac390981f2d36e322cb132bd823133522a23b19808dcbc6
+# input branches_110.txt fnv1a64=aec548e3ef2e41a9
+# table: 110 rows = 49 neg + 61 pos  OK
+S1 min-point on-branch check: 49/49 neg rows OK (a*w^2-b*r^2=8d^2)
+S2 centers: 51 (49 census neg + 2 pullback) constructed OK (gcd=1, d>3n verified)
+S3 sweep: n2 in [0,16666666], d2 <= 50000000, per center (Q: a1*d2^2-9*b1*n2^2=72)
+  center 1,1 (census) type=D0 a1=1 b1=1 hits=1
+  center 5,4 (census) type=OO a1=72 b1=80 hits=6
+  center 25,13 (census) type=EO a1=37 b1=325 hits=1
+  center 52,29 (census) type=OO a1=1800 b1=6032 hits=0
+  center 260,181 (census) type=OO a1=138312 b1=188240 hits=0
+  center 100,89 (census) type=OO a1=34632 b1=35600 hits=0
+  center 101,52 (census) type=OO a1=1800 b1=21008 hits=0
+  center 181,116 (census) type=OO a1=50184 b1=83984 hits=0
+  center 1109,772 (census) type=OO a1=2516040 b1=3424592 hits=0
+  center 949,493 (census) type=EO a1=51985 b1=467857 hits=1
+  center 1949,1061 (census) type=EO a1=490801 b1=2067889 hits=0
+  center 500,337 (census) type=OO a1=461448 b1=674000 hits=0
+  center 2809,1921 (census) type=EO a1=3819001 b1=5396089 hits=0
+  center 257,148 (census) type=OO a1=57096 b1=152144 hits=0
+  center 377,197 (census) type=EO a1=9469 b1=74269 hits=0
+  center 29,17 (census) type=EO a1=205 b1=493 hits=0
+  center 932,661 (census) type=OO a1=1876680 b1=2464208 hits=0
+  center 661,500 (census) type=OO a1=1114632 b1=1322000 hits=0
+  center 3809,3137 (census) type=EO a1=11045665 b1=11948833 hits=0
+  center 36037,18721 (census) type=EO a1=74960965 b1=674648677 hits=1
+  center 67076,46693 (census) type=OO a1=9204185160 b1=12527918672 hits=0
+  center 1972,1097 (census) type=OO a1=2528136 b1=8653136 hits=0
+  center 2333,1636 (census) type=OO a1=11380680 b1=15267152 hits=0
+  center 128644,98093 (census) type=OO a1=43009394760 b1=50476303568 hits=0
+  center 286117,199172 (census) type=OO a1=167470516296 b1=227945980496 hits=0
+  center 8465,8356 (census) type=OO a1=282839112 b1=282934160 hits=0
+  center 277,145 (census) type=EO a1=5317 b1=40165 hits=0
+  center 33973,17876 (census) type=OO a1=356298120 b1=2429205392 hits=1
+  center 53,41 (census) type=EO a1=1885 b1=2173 hits=1
+  center 2137,1220 (census) type=OO a1=3701448 b1=10428560 hits=0
+  center 46804,28013 (census) type=OO a1=2419668360 b1=5244481808 hits=1
+  center 65,41 (census) type=EO a1=1513 b1=2665 hits=1
+  center 449,388 (census) type=OO a1=667080 b1=696848 hits=0
+  center 252601,127513 (census) type=EO a1=915895825 b1=32209911313 hits=0
+  center 1368457,710905 (census) type=EO a1=108093658177 b1=972842923585 hits=1
+  center 1338397,1020548 (census) type=OO a1=4655369631816 b1=5463593526224 hits=0
+  center 142297,72164 (census) type=OO a1=1725781320 b1=41074882832 hits=0
+  center 24373,12356 (census) type=OO a1=49344840 b1=1204611152 hits=0
+  center 13108,9113 (census) type=OO a1=350132616 b1=477812816 hits=0
+  center 10996,7877 (census) type=OO a1=268636680 b1=346461968 hits=0
+  center 697,356 (census) type=OO a1=62280 b1=992528 hits=0
+  center 5317,2965 (census) type=EO a1=4701097 b1=15764905 hits=0
+  center 436,293 (census) type=OO a1=347400 b1=510992 hits=0
+  center 54793,38132 (census) type=OO a1=6136755336 b1=8357466704 hits=0
+  center 2992580,1533781 (census) type=OO a1=1335093200712 b1=18359849379920 hits=0
+  center 1097,593 (census) type=EO a1=142489 b1=650521 hits=0
+  center 3977,2105 (census) type=EO a1=1362817 b1=8371585 hits=0
+  center 17305348,12046613 (census) type=OO a1=612648970343496 b1=833883320745296 hits=0
+  center 244,197 (census) type=OO a1=174600 b1=192272 hits=0
+  center 548,325 (pullback) type=OO a1=314568 b1=712400 hits=1
+  center 221425,141121 (pullback) type=EO a1=18350252593 b1=31247717425 hits=1
+S3 filters: iter=850000017 modpass=37905135 sqpass=17 beyond=0 nonprim=0 invalid=0
+S3 hits: 17
+S4 quartet structure verification:
+  HIT neg(1,1) x neg(5,4) | w=-3 r1=1 r2=0 | h1=-1 h2=2 span=3 | types=D0xOO | revQ=72(SYM) | in-census=true
+  HIT neg(5,4) x neg(1,1) | w=-3 r1=0 r2=1 | h1=-1 h2=2 span=3 | types=OOxD0 | revQ=72(SYM) | in-census=true
+  HIT neg(5,4) x neg(25,13) | w=-57 r1=54 r2=19 | h1=5 h2=62 span=62 | types=OOxEO | revQ=72(SYM) | in-census=true
+  HIT neg(5,4) x neg(949,493) | w=-2163 r1=2052 r2=721 | h1=191 h2=2354 span=2354 | types=OOxEO | revQ=72(SYM) | in-census=true
+  HIT neg(5,4) x neg(36037,18721) | w=-82137 r1=77922 r2=27379 | h1=7253 h2=89390 span=89390 | types=OOxEO | revQ=72(SYM) | in-census=true
+  HIT neg(5,4) x neg(1368457,710905) | w=-3119043 r1=2958984 r2=1039681 | h1=275423 h2=3394466 span=3394466 | types=OOxEO | revQ=72(SYM) | in-census=true
+  HIT neg(5,4) x neg(51965329,26995669) | w=-118441497 r1=112363470 r2=39480499 | h1=10458821 h2=128900318 span=128900318 | types=OOxEO | revQ=72(SYM) | in-census=false
+  HIT neg(25,13) x neg(5,4) | w=-57 r1=19 r2=54 | h1=5 h2=62 span=62 | types=EOxOO | revQ=72(SYM) | in-census=true
+  HIT neg(949,493) x neg(5,4) | w=-2163 r1=721 r2=2052 | h1=191 h2=2354 span=2354 | types=EOxOO | revQ=72(SYM) | in-census=true
+  HIT neg(36037,18721) x neg(5,4) | w=-82137 r1=27379 r2=77922 | h1=7253 h2=89390 span=89390 | types=EOxOO | revQ=72(SYM) | in-census=true
+  HIT neg(33973,17876) x neg(53,41) | w=-812301 r1=311094 r2=756559 | h1=79385 h2=891686 span=891686 | types=OOxEO | revQ=72(SYM) | in-census=true
+  HIT neg(53,41) x neg(33973,17876) | w=-812301 r1=756559 r2=311094 | h1=79385 h2=891686 span=891686 | types=EOxOO | revQ=72(SYM) | in-census=true
+  HIT neg(46804,28013) x neg(65,41) | w=-1321767 r1=897804 r2=995923 | h1=173234 h2=1495001 span=1495001 | types=OOxEO | revQ=72(SYM) | in-census=true
+  HIT neg(65,41) x neg(46804,28013) | w=-1321767 r1=995923 r2=897804 | h1=173234 h2=1495001 span=1495001 | types=EOxOO | revQ=72(SYM) | in-census=true
+  HIT neg(1368457,710905) x neg(5,4) | w=-3119043 r1=1039681 r2=2958984 | h1=275423 h2=3394466 span=3394466 | types=EOxOO | revQ=72(SYM) | in-census=true
+  HIT neg(548,325) x neg(221425,141121) | w=-52750443 r1=35052696 r2=40423879 | h1=6886118 h2=59636561 span=59636561 | types=OOxEO | revQ=72(SYM) | in-census=false
+  HIT neg(221425,141121) x neg(548,325) | w=-52750443 r1=40423879 r2=35052696 | h1=6886118 h2=59636561 span=59636561 | types=EOxOO | revQ=72(SYM) | in-census=false
+S4 verified hits: 17/17 (structural BADs counted in TOTAL_BAD)
+S4b Q-symmetry check (Q(A1,A2)=Q(A2,A1), algebraic identity, machine-verified per hit):
+  symmetric hits: 17/17
+S5 known-pair rediscovery check (unordered, bound-aware):
+  neg(1,1) x neg(5,4) [K1952 n=0 degenerate] minD2=9 : REDISCOVERED (expected FOUND)
+  neg(5,4) x neg(25,13) [K1952 family n=1] minD2=19 : REDISCOVERED (expected FOUND)
+  neg(5,4) x neg(949,493) [K1952 family n=2] minD2=721 : REDISCOVERED (expected FOUND)
+  neg(5,4) x neg(36037,18721) [K1952 family n=3] minD2=27379 : REDISCOVERED (expected FOUND)
+  neg(5,4) x neg(1368457,710905) [K1952 family n=4] minD2=1039681 : REDISCOVERED (expected FOUND)
+  neg(53,41) x neg(33973,17876) [Q1] minD2=51849 : REDISCOVERED (expected FOUND)
+  neg(65,41) x neg(46804,28013) [Q2] minD2=74817 : REDISCOVERED (expected FOUND)
+  neg(548,325) x neg(221425,141121) [K1953 pullback quartet] minD2=181273 : REDISCOVERED (expected FOUND)
+  neg(5,4) x neg(51965329,26995669) [K1952/K1953 box-external prediction family n=5] minD2=39480499 : REDISCOVERED (expected FOUND)
+S6 new species (partner outside census 110 and outside pullback centers):
+  NEW: center=neg(5,4) partner=neg(51965329,26995669) (n2=12484830,d2=39480499) w=-118441497 span=128900318 types=OOxEO symmetric=true
+S6 new species count: 1
+S7 OO+OO quartets in sweep range: 0 (none at or below bound)
+S7b OO centers among 51: neg(5,4), neg(52,29), neg(260,181), neg(100,89), neg(101,52), neg(181,116), neg(1109,772), neg(500,337), neg(257,148), neg(932,661), neg(661,500), neg(67076,46693), neg(1972,1097), neg(2333,1636), neg(128644,98093), neg(286117,199172), neg(8465,8356), neg(33973,17876), neg(2137,1220), neg(46804,28013), neg(449,388), neg(1338397,1020548), neg(142297,72164), neg(24373,12356), neg(13108,9113), neg(10996,7877), neg(697,356), neg(436,293), neg(54793,38132), neg(2992580,1533781), neg(17305348,12046613), neg(244,197), neg(548,325)
+S7c 2-adic OO-filter on OO centers ((a1-b1)/8 mod 8, OO partner possible iff ===1):
+  neg(5,4) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(52,29) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(260,181) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(100,89) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(101,52) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(181,116) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(1109,772) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(500,337) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(257,148) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(932,661) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(661,500) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(67076,46693) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(1972,1097) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(2333,1636) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(128644,98093) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(286117,199172) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(8465,8356) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(33973,17876) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(2137,1220) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(46804,28013) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(449,388) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(1338397,1020548) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(142297,72164) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(24373,12356) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(13108,9113) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(10996,7877) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(697,356) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(436,293) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(54793,38132) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(2992580,1533781) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(17305348,12046613) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(244,197) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+  neg(548,325) (a1-b1)/8 mod 8 = 7  -> OO partner IMPOSSIBLE (mod 8)
+S7c OO centers passing 2-adic filter: 0/33
+S7d EO centers with a1===b1 (mod 8): 17/17 (OO partner 2-adically unobstructed)
+S7e OE centers among 51: 0 (OE neg branch: b=d^2-n^2 with n odd d even => b===3 mod 4 => empty by K1951 T2)
+S8 neg(5,4) family completeness (partner eq reduces to Pell(10)):
+  neg(5,4) x neg(1,1) : Pell(10) OK, family index k=0
+  neg(5,4) x neg(25,13) : Pell(10) OK, family index k=1
+  neg(5,4) x neg(949,493) : Pell(10) OK, family index k=2
+  neg(5,4) x neg(36037,18721) : Pell(10) OK, family index k=3
+  neg(5,4) x neg(1368457,710905) : Pell(10) OK, family index k=4
+  neg(5,4) x neg(51965329,26995669) : Pell(10) OK, family index k=5
+  Pell(10) orbit generated k=0..6 (up to d=1499219281)
+TOTAL_BAD=0

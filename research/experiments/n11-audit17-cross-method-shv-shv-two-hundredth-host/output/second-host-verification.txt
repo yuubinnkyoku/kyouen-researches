@@ -1,0 +1,25 @@
+[0.1] PASS  own kit layout (5 files)
+[0.2] PASS  own MANIFEST intake 4 entries
+[1.1] PASS  mirror-184 layout (11 files)
+[1.2] PASS  mirror-184 MANIFEST sha256 10/10
+[1.3] PASS  mirror MANIFEST self-hash e72362344b594c0e
+[2.1] PASS  184th driver 3 runs rc=0 ([0, 0, 0])
+[2.2] PASS  3 runs byte-identical
+[2.3] PASS  rerun byte-identical with published capture
+[3.1] PASS  window shape pins (fb394c58, 29ee2c12]
+[3.2] PASS  19 records, unique shas
+[3.3] PASS  live records field-exact vs dataset 19/19
+[3.4] PASS  live canonical digest == pin
+[3.5] PASS  totals re-derived: 19 commits, +9007/-24
+[3.6] PASS  timestamp reversals/ties == 0 (0)
+[4.1] PASS  dataset totals pins (19 commits, 193 paths, +9007/-24)
+[4.2] PASS  dataset per-commit sums == totals (9007/24)
+FAILURES: 0
+summary: ALL GATES PASS
+epistemic state: standard 11x11 empty board, 19 central-reply
+roots, two-stone root {60,27}, third move {100,108}, S2 and
+all closure classes remain UNKNOWN at every point of this
+kit. Audit-only: no verdict consumed, no measurement made;
+nodes/wall_s figures in the audited commits are df-pn
+bookkeeping owned by their respective lanes.
+rc=0

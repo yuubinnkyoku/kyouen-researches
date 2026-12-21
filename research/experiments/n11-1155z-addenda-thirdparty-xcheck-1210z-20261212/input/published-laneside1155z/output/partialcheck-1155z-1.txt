@@ -1,0 +1,10 @@
+OK r6890 gate .done == 2 3558141 15000000 (result=2)
+OK r6890 gate 4/4 node-exact @cap=15000000 result=2 nodes=3558141 legal=92
+OK r6890 gate key echo identical (1152921642045800448/74240)
+OK r6890 third A/B pair-identical clean result=2 nodes=4033719 @cap=15000000
+OK r6890 third.done marker ABSENT at snapshot boundary (disclosed; row complete-pending-marker, not BAD)
+OK r6921 15M battery 4/4 node-exact INDET form result=0 nodes=15000000 legal=90
+OK r6921 15M key echo identical (1155173306584793088/131072)
+OK r6921 30M pp1/pp2 node-exact pair result=1 nodes=23876171 (WIN-form gate value, third pair pending)
+OK r6921 30M pp3/pp4 + .done absent (in flight at snapshot boundary, disclosed)
+PARTIALCHECK1155Z_OK=9 BAD=0

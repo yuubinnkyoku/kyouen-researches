@@ -1,0 +1,20 @@
+box=(2,3,7) n=42 forbidden_quads=1466
+[tau=3] V1 S safe: PASS
+[tau=3] V2 S maximal: PASS
+[tau=3] V3 b=6 (JS said 6): PASS
+[tau=3] V4 tau=3 (JS said 3): PASS
+[tau=3] V5 |G|=0 (dichotomy consistent): PASS
+[tau=3] WITNESS VERIFIED
+[tau=4] V1 S safe: PASS
+[tau=4] V2 S maximal: PASS
+[tau=4] V3 b=6 (JS said 6): PASS
+[tau=4] V4 tau=4 (JS said 4): PASS
+[tau=4] V5 |G|=0 (dichotomy consistent): PASS
+[tau=4] WITNESS VERIFIED
+[tau=5] V1 S safe: PASS
+[tau=5] V2 S maximal: PASS
+[tau=5] V3 b=10 (JS said 10): PASS
+[tau=5] V4 tau=5 (JS said 5): PASS
+[tau=5] V5 |G|=0 (dichotomy consistent): PASS
+[tau=5] WITNESS VERIFIED
+ALL TAU WITNESSES VERIFIED

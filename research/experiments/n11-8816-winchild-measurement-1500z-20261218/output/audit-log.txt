@@ -1,0 +1,19 @@
+PASS A0 k18cal gate bracket 4 passes (START+END) node-exact vs pin n=4
+PASS A0 k18cal third bracket 2 runs (START+END) node-exact vs pin (incl ttOverwrites) n=2
+PASS A10a next-bracket worklist sha256 pin
+PASS A10b 1015z ledger sha256 pin
+PASS A10c residual5 CSV sha256 pin
+PASS A10d s5_index 313364 is a fail-closed unknown cost child of class 8816 in the pinned worklist rows=1
+PASS A11a key absent from 1015z ledger measured rows ledger_rows=3015
+PASS A11c class 8816 has exactly 1 prior ledger row, LOSS(2) prior=[('6052838174063853568', '64', '2')]
+PASS A11b key absent from 1300z residual-children verdicts r5_rows=5
+PASS A1 gate 4 fresh-cold passes @15M present n=4
+PASS A2 gate 15M node-exact across passes (legal,is_or,budget,result,nodes,key) distinct=1
+PASS A3 gate key/stones match worklist row
+PASS A9 verdict is WIN(1) proven under the 15M cap (nodes < budget) verdict=1 nodes=6846580 cap=15000000
+PASS A4 third A/B pair present at resolving cap 15M tags=['A', 'B']
+PASS A5 third A/B node-identical (wallS excluded)
+PASS A6 third key/legal match gate
+PASS A7 gate vs third verdict agreement (both WIN(1)) at cap 15M gate=1 third=1
+PASS A8 third reason clean reason=clean
+TOTAL PASS fails=0

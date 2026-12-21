@@ -1,0 +1,28 @@
+# Independent re-parse of the 5160 closeout preverify kit (second session)
+# kit commit fb0eed93; verifier reparse_5160_closeout.py (kit preverify_5160.py NOT used)
+PASS R1: 6/6 kit MANIFEST sha256 pins recomputed byte-exact
+PASS R2: kit preverify-output.txt == run2 byte-identical (2-run claim)
+PASS R3: lane probe-worklist sha256 == fleet pin 202992f5434aeeaa
+PASS R3: class-5160 worklist rows = exactly 55 (r1396-r1450)
+PASS R4: 55/55 gate verdicts re-derived from 4/4 pp replays at done cap, node-exact, key/legal == worklist (15M escalations 4/4 runlimit)
+PASS R4: gate distribution re-derived 41W/14L/0I (kit: 41W/14L/0I)
+PASS R5: 55/55 thirds re-derived from A/B raws (resolved: pair node-identical fields 1-8,10-; INDET: runlimit:cap at done cap)
+PASS R5: third distribution re-derived 40W/13L/2I (kit: 40W/13L/2I)
+PASS R6: two-impl agreement 53/53 resolved-third rows, 0 conflicts
+PASS R6: two-impl-open rows exactly [r1399, r1449] (gate-decided @30M, third INDET @30M)
+PASS R6: open-row gates re-read r1399 LOSS(2) @25,884,778 / r1449 WIN(1) @26,964,405 @30M (external battery prereg 20480378 in flight at re-parse time)
+PASS R7: dup map recomputed = exactly [(1415,2558),(1416,3625),(1430,2464)]
+PASS R7: dup-row pinned gate values re-read byte-exact (r1415 '1 4318696 15000000', r1416 '1 4005442 15000000', r1430 '1 3826299 15000000')
+PASS R8: partners r2558/r3625/r2464 absent from 2230Z raw-done-snapshot (unmeasured at census time; byte-check obligations recorded)
+PASS R8: partners absent from 2230Z ledger-measured-rows (both parts)
+PASS R8: 2230Z census-snapshot copies of r1415/r1416 .done byte-equal lane raws (measured before the census)
+PASS R8: r1430.done absent from 2230Z snapshot (measured after census; kit pinned its lane values from the raws)
+PASS R9: lane log has exactly 79 START lines (kit S7)
+PASS R9: all 79 START lines key/legal == pinned worklist (incl. dead 09:31:00 + relaunch 10:03:30 START r1450, no drift)
+PASS R9: LANE5160_DONE line present (queue complete 10:10:31Z)
+PASS R10: kit snapshot.txt (826 entries) == current lane output dir listing (826 files), names and sizes identical
+PASS R11: 448/448 hashes-manifest entries recomputed byte-exact (lane raws + worklist + 2230Z census inputs)
+PASS R12: kit self-reported PREVERIFY_OK=174 BAD=0
+PASS R12: kit SUMMARY distributions agree with this re-derivation (41W/14L/0I gate, 40W/13L/2I third, 53/53 two-impl)
+
+REPARSE_OK=24 REPARSE_BAD=0

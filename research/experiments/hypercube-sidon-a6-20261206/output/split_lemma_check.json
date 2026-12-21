@@ -1,0 +1,109 @@
+{
+ "lemma": "a(d+1) <= 2*a(d): both coordinate-halves of a Sidon set are Sidon (after dropping the split coordinate)",
+ "checks": {
+  "d6_15witness": [
+   {
+    "coord": 0,
+    "sizeB": 8,
+    "sizeT": 7,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 1,
+    "sizeB": 8,
+    "sizeT": 7,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 2,
+    "sizeB": 9,
+    "sizeT": 6,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 3,
+    "sizeB": 9,
+    "sizeT": 6,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 4,
+    "sizeB": 8,
+    "sizeT": 7,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 5,
+    "sizeB": 8,
+    "sizeT": 7,
+    "B_sidon": true,
+    "T_sidon": true
+   }
+  ],
+  "d7_24witness": [
+   {
+    "coord": 0,
+    "sizeB": 10,
+    "sizeT": 14,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 1,
+    "sizeB": 12,
+    "sizeT": 12,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 2,
+    "sizeB": 12,
+    "sizeT": 12,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 3,
+    "sizeB": 14,
+    "sizeT": 10,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 4,
+    "sizeB": 12,
+    "sizeT": 12,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 5,
+    "sizeB": 12,
+    "sizeT": 12,
+    "B_sidon": true,
+    "T_sidon": true
+   },
+   {
+    "coord": 6,
+    "sizeB": 12,
+    "sizeT": 12,
+    "B_sidon": true,
+    "T_sidon": true
+   }
+  ],
+  "all_max_d4": {
+   "sets": 240,
+   "split_violations": 0
+  },
+  "all_max_d5": {
+   "sets": 192,
+   "split_violations": 0
+  }
+ },
+ "ALL_PASS": true
+}

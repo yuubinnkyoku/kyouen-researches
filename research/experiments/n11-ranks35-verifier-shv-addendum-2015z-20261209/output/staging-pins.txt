@@ -1,0 +1,13 @@
+# staging-pins.txt -- second-host staged kit files sha256 vs the published MANIFEST-sha256
+# original kit: research/experiments/n11-ranks35-closeout-verifier-1650z-20261209 (main 6fd2caca)
+# staged from the GitHub connector fetch (byte transfer verified by sha256 below)
+# generated: 2026-12-09T19:58:23Z
+#
+MATCH  43e5b5cccc58abbd9afb7f74f0fee34c2d6efa27f426bb332ca16238314c0f56  README.md
+MATCH  a61123b2b3a8c57ccb0b3e1e04a1a170ec30c4230acc95e12c20225248ae7b99  input/ranks3-5-backward-dup-pins.txt
+MATCH  62a7427956ef4a75129116fb68ccee0fc31f3aabe7fe62aae2f0d5f545b296e4  input/ranks35-cross-pair-addendum.md
+MATCH  dab680e60ca9d678ab3aba5d668711c8627d6de4e1be31bf71add4cae02bb51f  scripts/build_fixtures_r35.sh
+MATCH  f18a58e0083380cdd0722e148a39894a8910cde08673af2c2a74d1c9e5f312fa  scripts/run_all_r35.sh
+MATCH  c083eeb69f49633b28dc017ea03edc98ae521fc0d4130920c9e0179bbfd24cff  verify_closeout_ranks35.sh
+#
+# verdict: 6 staged files checked, MISMATCH=0

@@ -1,0 +1,51 @@
+# e14 re-exec: determinism and byte-comparison record
+# Host: post-reset sandbox instance (fresh, same conversation), node v22.23.5,
+#       python 3.12.14, 2026-12-10 ~05:32-05:34Z
+
+== runs ==
+node --no-warnings scripts/e14_primitive_criterion.js > run1  (exit 0, ~100s, stderr = per-branch progress lines with wall-clock ms only)
+node --no-warnings scripts/e14_primitive_criterion.js > run2  (exit 0, ~98s, stderr = same form)
+
+run1 == run2 byte-identical (cmp): IDENTICAL
+sha256(run1) = sha256(run2) = 99319df3a182b918d16d27a93764e92148745469803c84a3cacd5dd81c26097a  (9,766 B)
+
+== comparison with the published kit logs ==
+published output/run1/e14.log == published output/run2/e14.log (sha256 99319df3...)
+run1 == published run1: IDENTICAL (cmp, 0 bytes differ)
+run2 == published run2: IDENTICAL (cmp, 0 bytes differ)
+No trailing-newline divergence: published e14 logs keep the raw stdout bytes.
+(stderr progress lines carry wall-clock ms and are not part of the
+deterministic log; stdout is fully deterministic.)
+
+== in-run gates (both runs) ==
+S0 input pins 9/9 PIN OK; e11 S0-S6 verbatim re-run: E11_TOTAL_BAD=0;
+  census reproduction 95/95 each column; classes 117,170; hardFpp 39,390; DEAD2 1,458;
+S7pre: e12.log pin OK, 57 branch rows parsed;
+S14a fixed machine (e14Exact, evW alignment fix) vs pinned e12.log:
+  57/57 branch rows ALL MATCH (machine columns, e12/e13 semantics);
+  principal-live 1,060, census 301/301/46/412, DEAD-principal 580,
+  nolock-principal 89, j2t-principal 0;
+S14b never-primitive hypothesis test: EMPTY (0 classes; direct modular
+  walk 0/0 never classes, 0 far firing occurrences re-derived);
+S14c far firstPrimHit: 35 classes (idx 205..281,659, all <= 400,000);
+  independent mod-walk verification 35/35 (all earlier firings
+  imprimitive, the hit primitive); 6 minimal classes fully verified
+  constructively (EQ+GCD+CONG+E+GCDX+ZC+CLS OK);
+S14d errata vs published e13 (S8 conditions): published firstPrimHit
+  unchanged 50, non-minimal 0, SKIP 6 all resolved
+  (firstPrimHit 3,057/3,739/4,081/4,729/5,065/5,415; constructive
+  points 6/6 fully verified); sweep constructive count 570 / skipped
+  434 unchanged;
+S14e census confirmation: never-primitive corrections 0;
+  realized 1,060 = main 301 / flip 301 / both 46 / neither 412;
+  unrealized-live 11,912; neither-orbit bound exact 412 + boundD3
+  20,020 = 20,432 CONFIRMED unchanged;
+E14_TOTAL_BAD=0 (both runs).
+
+== reproduced headline numbers (K2038) ==
+the fixed machine reproduces e12's full 57-branch ledger column-for-column
+(ALL MATCH); never-primitive is 0 on the whole in-scope corpus
+(machine-principal = form-principal); all 56 target classes carry explicit
+constructive points (50 published unchanged + 6 SKIP resolved); the
+neither-orbit bound 20,432 is confirmed with form-principal justification.
+No claims changed; 11x11 UNKNOWN; verdicts not consumed.

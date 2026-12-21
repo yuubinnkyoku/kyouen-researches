@@ -1,0 +1,40 @@
+W3-2         rank=3 r= 2 R2=1/4          box=      2 affdim=1 known segment (Z^3 facet)
+W3-3         rank=3 r= 3 R2=3/4          box=      8 affdim=2 known triangle (FCC 2-face)
+W3-4         rank=3 r= 4 R2=3/4          box=      8 affdim=3 known tetrahedron (FCC cell)
+W3-5         rank=3 r= 5 R2=9/16         box=      8 affdim=3 known square pyramid (PYR cell)
+W3-6         rank=3 r= 6 R2=1            box=      8 affdim=3 known octahedron (FCC cell)
+W3-8         rank=3 r= 8 R2=3/4          box=      8 affdim=3 known cube (Z^3 cell)
+A4-3         rank=4 r= 3 R2=25/64        box=      4 affdim=2 known ascent 2+1 (cross-check)
+A4-4         rank=4 r= 4 R2=1            box=     16 affdim=3 known ascent 3+1 (cross-check)
+A4-5         rank=4 r= 5 R2=1            box=     16 affdim=4 known ascent 4+1 (cross-check)
+A4-6         rank=4 r= 6 R2=225/256      box=     16 affdim=4 known ascent 5+1 (cross-check)
+A4-7         rank=4 r= 7 R2=25/16        box=     16 affdim=4 NEW ascent 6+1: 7 in ach(4), closes first open value
+A4-9         rank=4 r= 9 R2=1            box=     16 affdim=4 known ascent 8+1 (cross-check vs product 3*3)
+W4-7         rank=4 r= 7 R2=25/16        box=     16 affdim=4 NEW octahedron+apex cell (7 in ach(4))
+W4-9         rank=4 r= 9 R2=361/256      box=     16 affdim=4 NEW cube-pyramid cell: direct non-product 9 in ach(4)
+W4-10        rank=4 r=10 R2=13/16        box=     16 affdim=4 known pyramid x segment cell (10 in ach(4), product 5*2)
+W4-12        rank=4 r=12 R2=5/4          box=     16 affdim=4 known octahedron x segment cell (12 in ach(4), product 6*2)
+W4-16        rank=4 r=16 R2=1            box=     16 affdim=4 known 4-cube cell (16 in ach(4), RECT-POWERS)
+A5-8         rank=5 r= 8 R2=625/256      box=    108 affdim=5 known ascent 7+1 (cross-check)
+A5-10        rank=5 r=10 R2=180625/65536 box=    108 affdim=5 known ascent 9+1 (cross-check)
+A5-11        rank=5 r=11 R2=49/16        box=    384 affdim=5 NEW ascent 10+1: 11 in ach(5)
+A5-13        rank=5 r=13 R2=9/4          box=    162 affdim=5 NEW ascent 12+1: 13 in ach(5)
+A5-17        rank=5 r=17 R2=25/16        box=     32 affdim=5 NEW ascent 16+1: 17 in ach(5)
+W5-18        rank=5 r=18 R2=425/256      box=    108 affdim=5 known segment x cube-pyramid (18 in ach(5), product 2*9)
+W5-20        rank=5 r=20 R2=17/16        box=     32 affdim=5 known segment x pyramid x segment (20 in ach(5), product 2*10)
+W5-32        rank=5 r=32 R2=5/4          box=     32 affdim=5 known 5-cube cell (32 in ach(5), RECT-POWERS)
+A6-14        rank=6 r=14 R2=169/64       box=    324 affdim=6 NEW ascent 13+1: 14 in ach(6)
+A6-19        rank=6 r=19 R2=239121/65536 box=   1024 affdim=6 NEW ascent 18+1: 19 in ach(6)
+A6-21        rank=6 r=21 R2=81/16        box=   6250 affdim=6 NEW ascent 20+1: 21 in ach(6)
+A6-33        rank=6 r=33 R2=9/4          box=    486 affdim=6 NEW ascent 32+1: 33 in ach(6)
+
+=== ASCENT-ACH summary ===
+rank-3 bases verified: 2,3,4,5,6,8 (ach(3) frontier)
+rank-4 ascent: 3,4,5,6,7,9  -> NEW: 7 in ach(4)
+    rank-4 open values shrink {7,11,13,14,15} -> {11,13,14,15}
+rank-4 direct: 7 (octahedron+apex cell), 9 (cube-pyramid cell, new direct route), 10, 12, 16
+rank-5 ascent: 8,10,11,13,17 -> NEW: 11,13,17 in ach(5)
+rank-6 ascent: 14,19,21,33   -> NEW: 14,19,21,33 in ach(6)
+theorem ASCENT (SHIFT-APEX) hand-proved in item; all witness instances machine-verified here
+
+ASCENTACH_OK checks=109070 failures=0

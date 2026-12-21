@@ -1,0 +1,10 @@
+[board] {'q': 7, 'points': 400, 'lines': 400, 'seconds_build': 2.9, 'points_per_line': [8], 'lines_per_point': [8], 'degrees': [56], 'incidences': 3200, 'lambda': [6], 'mu': [8]}
+[board] input file w37_board.txt matches the coordinate construction exactly
+[board] collinearity graph rebuilt from file is identical
+[transitivity] orbit of p0 under 400 transvections: 400/400 in 3 passes
+[transitivity] distinct degree sequences of local graphs over all 400 base points: 1
+[H] |perp(p0)| = 57, |V(H)| = 343, |E(H)| = 8232, degree 48
+[H] |N(x) cap perp(p0)| over x in H = [8]
+[LP-400] line-constraint LP optimum = 49.99999999999999 (status 0)
+[spectrum] min eigenvalue -8.000000; Hoffman bound alpha(W(3,7)) <= 50.0000
+[done] {"H_degree": 48, "H_edges": 8232, "H_mu_into_perp": [8], "H_vertices": 343, "board": {"degrees": [56], "incidences": 3200, "lambda": [6], "lines": 400, "lines_per_point": [8], "mu": [8], "points": 400, "points_per_line": [8], "q": 7, "seconds_build": 2.9}, "board_file_matches_coordinates": true, "collinearity_identical": true, "hoffman_bound": 50.000000000000156, "local_degree_sequences": 1, "lp_400_optimum": 49.99999999999999, "orbit_size": 400, "p0": [1, 0, 0, 0], "perp_size": 57, "seconds": 18.68, "spectrum_max": 55.99999999999999, "spectrum_min": -8.000000000000028, "transitivity_passes": 3, "transvection_symplectic": true}

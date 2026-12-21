@@ -1,0 +1,48 @@
+{
+ "round": "round34 (2,7,22) T=41 SA negative summary (heuristic, NOT a nonexistence proof)",
+ "box": [
+  2,
+  7,
+  22
+ ],
+ "target": 41,
+ "cap": 41,
+ "tool": "anneal_2bm_any2.js (published, git blob sha1 42fb10733c4018076432533a7aede8bfe23184e0)",
+ "catalog": "cat_2_7_22.json generated locally (308 points, 478,263 quads; box_catalog.js calibrated on (2,7,10)=140/56,225 and (2,7,19)=266/316,278 published values)",
+ "runs": [
+  {
+   "seed": 12345,
+   "iters": 2000000,
+   "found": false,
+   "best": 4
+  },
+  {
+   "seed": 777,
+   "iters": 2000000,
+   "found": false,
+   "best": 2
+  },
+  {
+   "seed": 31337,
+   "iters": 2000000,
+   "found": false,
+   "best": 5
+  },
+  {
+   "seed": 121212,
+   "iters": 2000000,
+   "found": false,
+   "best": 3
+  }
+ ],
+ "total_iters": 8000000,
+ "note": "no flush file produced by any run (flush files materialize only for safe states); all runs ended without FOUND. Heuristic only; K_circ(2,7,22)=40 is a conjecture-level prediction, not claimed.",
+ "necessary_profiles_T41": {
+  "note": "row-size patterns with 3n3+2n2+n1=41 over R=14 rows, Sum2 budget U=2m-3=41: only (13,1,0) (Sum2 40/41, 13 of 14 rows triple-filled). A SINGLE feasible profile - the tightest k=0 cell in the b=7 column so far. Consistent with the K1877 k=0 profile count."
+ },
+ "necessary_profiles_T40": {
+  "note": "for the attained T=40: (12,2,0) Sum2 38 and (13,0,1) Sum2 39. The found witness realizes (12,2,0)."
+ },
+ "w40_maximality": "the 40-point witness is maximal in B(2,7,22): scan_addable.js complete k=1 scan, addable=0 (scan_addable_2722_40cap.json, pool=1 maximal=1)",
+ "provenance_note": "witness found pre-environment-reset (seed 777, iter 512,974, wall ~34s); the sandbox was reset before staging, so the witness was reconstructed from the SA stdout id list and ALL checks (catalog regeneration, catalog-free Fraction, catalog cross, structure, maximality) were re-run from scratch post-reset with identical results."
+}

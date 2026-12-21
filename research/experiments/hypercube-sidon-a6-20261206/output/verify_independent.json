@@ -1,0 +1,141 @@
+{
+ "V1_max_and_dec_d1_5": {
+  "d1": {
+   "maxSize": 2,
+   "witness": [
+    0,
+    1
+   ],
+   "nodes": 4,
+   "matchesKnown": true,
+   "dec_plus1_no_witness": null
+  },
+  "d2": {
+   "maxSize": 3,
+   "witness": [
+    0,
+    1,
+    2
+   ],
+   "nodes": 10,
+   "matchesKnown": true,
+   "dec_plus1_no_witness": null
+  },
+  "d3": {
+   "maxSize": 5,
+   "witness": [
+    0,
+    1,
+    2,
+    4,
+    7
+   ],
+   "nodes": 90,
+   "matchesKnown": true,
+   "dec_plus1_no_witness": true
+  },
+  "d4": {
+   "maxSize": 7,
+   "witness": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    9,
+    14
+   ],
+   "nodes": 5555,
+   "matchesKnown": true,
+   "dec_plus1_no_witness": true
+  },
+  "d5": {
+   "maxSize": 12,
+   "witness": [
+    0,
+    1,
+    6,
+    10,
+    13,
+    15,
+    19,
+    20,
+    23,
+    25,
+    26,
+    28
+   ],
+   "nodes": 2498888,
+   "matchesKnown": true,
+   "dec_plus1_no_witness": true
+  }
+ },
+ "V2_witnesses": {
+  "d5_K1742": {
+   "d": 5,
+   "size": 12,
+   "sidon": true,
+   "pairs": 66
+  },
+  "d6_15": {
+   "d": 6,
+   "size": 15,
+   "sidon": true,
+   "pairs": 105
+  },
+  "d7_24": {
+   "d": 7,
+   "size": 24,
+   "sidon": true,
+   "pairs": 276
+  },
+  "d8_32": {
+   "d": 8,
+   "size": 32,
+   "sidon": true,
+   "pairs": 496
+  }
+ },
+ "V3_budget_bounds": {
+  "d6": {
+   "value_or_lb": 15,
+   "budgetBound": 27,
+   "consistent": true
+  },
+  "d7": {
+   "value_or_lb": 24,
+   "budgetBound": 47,
+   "consistent": true
+  },
+  "d8": {
+   "value_or_lb": 32,
+   "budgetBound": 81,
+   "consistent": true
+  }
+ },
+ "V6_symmetry_invariance": {
+  "d4": {
+   "trials": 300,
+   "fails": 0
+  },
+  "d5": {
+   "trials": 300,
+   "fails": 0
+  },
+  "d6": {
+   "trials": 300,
+   "fails": 0
+  }
+ },
+ "V7_bb3_coverage_all_max_sets": {
+  "d4": {
+   "maxSets": 240,
+   "uncovered": 0
+  },
+  "d5": {
+   "maxSets": 192,
+   "uncovered": 0
+  }
+ },
+ "ALL_PASS": true
+}

@@ -1,0 +1,10 @@
+# w98 fit3: per-pattern rational polynomials in q = p^3, fit + full verification (k=17..19, p<4000000)
+# NPGL patterns keyed by p mod L; GSPLIT patterns keyed by p mod 2L (odd f needs the 2L space).
+# For each k and each f=3 pattern: fit degree-(k-3) rational polynomial from the first k-2
+# primes of that pattern, then verify EXACTLY on every other prime k<p<4000000 with that pattern.
+k=17: patterns NPGL/GSPLIT=48/60 distinct polys=32/40 merges N(expected,observed,broken)=(16,16,0) merges G(expected,observed,broken)=(20,20,0) evals=566278 fails=0 unexpectedEqualities=0
+k=18: patterns NPGL/GSPLIT=16/20 distinct polys=16/20 merges N(expected,observed,broken)=(0,0,0) merges G(expected,observed,broken)=(0,0,0) evals=566278 fails=0 unexpectedEqualities=0
+k=19: patterns NPGL/GSPLIT=12/24 distinct polys=8/16 merges N(expected,observed,broken)=(4,4,0) merges G(expected,observed,broken)=(8,8,0) evals=566276 fails=0 unexpectedEqualities=0
+
+# total: 180 pattern-polynomials fitted, 1698832 exact evaluations, 0 failures
+# verification range: primes k<p<4000000 at q=p^3 (fit uses first k-2 primes per pattern).

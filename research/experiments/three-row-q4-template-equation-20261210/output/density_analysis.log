@@ -1,0 +1,10 @@
+# density_analysis.js: D(X) = #{(x,y,u): 1<=y<x, x+y<=X, x^2+y^2+4=u^2} (exact)
+# analytic c = (1/pi + 3/(2pi)) * asinh(1)/(2sqrt2) = 5*asinh(1)/(4*sqrt(2)*pi) = 0.2479734
+#   c_odd = 0.0991894 (odd y), c_even = 0.1487841 (y=2z)
+# X=20000 must give D=4949 (published template file, reform_check.js byte-exact)
+X=1000: D=247 (odd=99 even=148) D/X=0.247000 H/X=0.246724 Hodd/X=0.0998147 Hex/X=0.1469089 [0.0s]
+X=20000: D=4949 (odd=1993 even=2956) D/X=0.247450 H/X=0.247918 Hodd/X=0.0992172 Hex/X=0.1487003 [0.1s]
+X=100000: D=24808 (odd=9920 even=14888) D/X=0.248080 H/X=0.247975 Hodd/X=0.0991982 Hex/X=0.1487766 [0.2s]
+X=1000000: D=247880 (odd=99087 even=148793) D/X=0.247880 H/X=0.247973 Hodd/X=0.0991897 Hex/X=0.1487830 [1.0s]
+X=3000000: D=744191 (odd=297670 even=446521) D/X=0.248064 H/X=0.247974 Hodd/X=0.0991895 Hex/X=0.1487841 [1.6s]
+X=10000000: D=2479507 (odd=991755 even=1487752) D/X=0.247951 H/X=0.247974 Hodd/X=0.0991896 Hex/X=0.1487839 [5.2s]

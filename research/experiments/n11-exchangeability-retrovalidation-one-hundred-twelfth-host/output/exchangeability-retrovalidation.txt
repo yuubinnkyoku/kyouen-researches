@@ -1,0 +1,26 @@
+[0] input integrity: 8/8 git blob sha1 checks exact (subset of the 111th fetch-back list; recovered premeasure connector-corroborated by kit 3)
+[1] model rebuilt from raws: 36 clean pairs, OLS 1.1229 -0.01657 (published values reproduced)
+[2] waves: history = 95th-host rows 492-519 (28 thirds, capped rows at 30M); fresh = 97th-host rows 520-528 (9 thirds, all clean, pair-verified, node-identical to the recovered premeasure)
+    history stats: min 1,870,383 / median 5,760,788 / max 17,033,104; above-15M cap: 5/28
+[3] actual 9-row model-expected total 47.00M (fresh thirds sum 54,514,975; quantile positions of the fresh thirds within the history: 0.14, 0.14, 0.36, 0.36, 0.43, 0.57, 0.68, 0.75, 0.75)
+    MT seed 110: P5 38.2M P50 57.2M P95 78.7M | P0.5 29.0M P99.5 90.6M -> actual 47.00M INSIDE P5-P95 and P0.5-P99.5
+    LCG64: P5 36.9M P50 57.1M P95 78.7M | P0.5 28.0M P99.5 90.0M -> actual 47.00M INSIDE P5-P95 and P0.5-P99.5
+    SplitMix64: P5 37.8M P50 57.3M P95 80.4M | P0.5 29.9M P99.5 91.7M -> actual 47.00M INSIDE P5-P95 and P0.5-P99.5
+    actual sits at percentile 21 of the MT retro-prediction distribution (below the median: the 97th wave was slightly easier than the history median, well within the band)
+[4] retro cap-count: history p(>15M) = 0.1786; X ~ Binomial(9, p), P(X>=4) = 0.0600; actual capped rows among 520-528 = 0 -> the [0, 3] band holds
+[5] negative controls A (x10 tampered fresh third -> beyond P99.5), B (tampered history -> band endpoint moves) both fire
+
+FAILURES: 0
+
+Retrospective validation of the METHOD only. It does not measure
+anything new, does not consume any verdict, and does not make the
+529-544 pre-registration more likely to hold - it shows the
+exchangeability band has out-of-sample credibility on the one
+published wave-to-wave test the 12643 class affords.
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. No measurement has been
+made on this host.

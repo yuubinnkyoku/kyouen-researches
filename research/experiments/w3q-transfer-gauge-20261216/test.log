@@ -1,0 +1,38 @@
+test_determinants (test_gauge.Bareiss.test_determinants) ... ok
+test_free_module_counterexample (test_gauge.ExponentBound.test_free_module_counterexample)
+Fails if ``Z[C_2] --(2+t)--> Z[C_2]`` did not give ``Z/3`` with ``|H| = 2``. ... ok
+test_h34_degree_four_determinants (test_gauge.ExponentBound.test_h34_degree_four_determinants)
+Fails if ``det dH * |W| != det A * |O|`` on ``H(3,4)/M/G``. ... ok
+test_h34_degree_four_homology_types (test_gauge.ExponentBound.test_h34_degree_four_homology_types)
+Fails if the gauge did not move ``Z/9`` to ``Z/6`` by the factor ``3``. ... ok
+test_h34_delta_degree_four_homology_types (test_gauge.ExponentBound.test_h34_delta_degree_four_homology_types)
+Fails if the gauge did not move ``Z/18`` to ``Z/30`` on the delta side. ... ok
+test_naive_rule_fails_for_a_lattice_complex (test_gauge.ExponentBound.test_naive_rule_fails_for_a_lattice_complex)
+Fails if ``exp(tor H_n(C_H)) | |H|`` held for every lattice complex. ... ok
+test_transfer_bound_is_sharp (test_gauge.ExponentBound.test_transfer_bound_is_sharp)
+Fails if ``m = |H| m'`` is not attained by ``(Z --8--> Z)``. ... ok
+test_trivial_action_transfer_is_multiplication_by_the_group_order (test_gauge.ExponentBound.test_trivial_action_transfer_is_multiplication_by_the_group_order)
+Fails if ``t_*`` were not ``x n`` with image of order ``k / gcd(k, n)``. ... ok
+test_dead_to_live_block_is_zero (test_gauge.GaugeIdentity.test_dead_to_live_block_is_zero)
+Fails if a dead source orbit reaches a live one (round 88's claim). ... ok
+test_entrywise_on_two_boards (test_gauge.GaugeIdentity.test_entrywise_on_two_boards)
+Fails if ``|O| A[W][O] != |W| dH[W][O]`` anywhere on these rows. ... ok
+test_gate_rejects_a_perturbation (test_gauge.GaugeIdentity.test_gate_rejects_a_perturbation)
+Fails if ``gauge_scan`` accepted a wrong column. ... ok
+test_some_pairs_have_unequal_orbit_sizes (test_gauge.GaugeIdentity.test_some_pairs_have_unequal_orbit_sizes)
+Fails if the gauge is only checked where ``|O| == |W|`` (a tautology). ... ok
+test_sparse_matches_the_dense_reader (test_gauge.GaugeIdentity.test_sparse_matches_the_dense_reader)
+An implementation cross-check, not evidence: ``invariant_matrix`` reads the ... ok
+test_trivial_subgroup_makes_the_gauge_trivial (test_gauge.GaugeIdentity.test_trivial_subgroup_makes_the_gauge_trivial)
+Fails if the orbit sizes are not all one for the trivial subgroup. ... ok
+test_dead_columns_vanish (test_gauge.TransferDiagonal.test_dead_columns_vanish)
+Fails if a dead orbit had a nonzero norm (``sum of stabiliser signs``). ... ok
+test_transfer_column_is_the_stabiliser_order (test_gauge.TransferDiagonal.test_transfer_column_is_the_stabiliser_order)
+Fails if ``t([r_O])`` is not ``|Stab_O| x_O`` with ``|Stab_O| = |H|/|O|``. ... ok
+test_triangle_fixed_edge_is_dead_with_zero_norm (test_gauge.TransferDiagonal.test_triangle_fixed_edge_is_dead_with_zero_norm)
+Fails if an orientation-reversed fixed edge were live. ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 295.811s
+
+OK

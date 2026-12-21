@@ -1,0 +1,10 @@
+PASS L1.gathered-byte-exact 6/6 gathered files byte-exact kit vs mount (incl. 3-part line-aligned split reconstruction)
+PASS L2.gate-rebuild raw-gate-passes.txt rebuilt byte-exactly from 264 primary per-pass .out transcripts (264 passes = 55x4 @15M + 11x4 @30M)
+PASS L3.third-rebuild raw-third.txt rebuilt byte-exactly from 120 primary per-side third files (55 A@15M + 12 A@30M + 43 B@15M + 10 B@30M)
+PASS L4.done-markers 55 gate .done + 55 .third.done markers consistent (53 pair-identical, r1564/r1572 indef)
+PASS L4.markers-vs-csv primary .done markers == kit results CSV on all 55 rows
+PASS L5.err-files 266 .err files (264 gate passes + 2 k18cal), all 0 bytes
+PASS L6.inventory 770 files, all accounted for (264 pp .out + 264 pp .err + 120 third + 55 .done + 55 .third.done + 6 k18cal + 1 lane log + 5 gathered)
+
+CROSSCHECK_BAD=0
+Epistemic state: 11x11 empty board UNKNOWN; all closure classes (incl. 15453) UNKNOWN; verdicts NOT consumed; rows adoption-pending scratch; WIN/LOSS adjudication chain-owner only.

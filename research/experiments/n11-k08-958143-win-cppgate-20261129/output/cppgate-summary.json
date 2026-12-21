@@ -1,0 +1,19 @@
+{
+ "declaration_commit": "8749d5dc",
+ "gate": "GATE-PASS",
+ "gate_source_sha256": {
+  "build": "zig 0.13.0 c++ -std=c++20 -O2 (tarball pin d45312e61ebcc48032b77bc4cf7fd6915c11fa16e4aad116b66c9468211230ea); host-built binary (host-dependent sha, rebuilt from the pinned trio)",
+  "kyouen_dfpn_root.cpp": "9193f5b6065e0fbcad2ef7c65f386187701cafa1f5b718cc35a5cbb0d138f92e",
+  "kyouen_residual_micro.hpp": "5976935dcfccb9b5a26fa68f8de20868ce45363dd8c372dcd67d9b841167e7f5",
+  "n11_s5_quarantine.hpp": "2e36d69481fafcde7aede8ae4fedf3d5477f91ee9846bcd4ae2975f32a4ba1a5"
+ },
+ "k08_raw_pair_node_exact": "raws byte-identical (sha256 40cb2665 both fresh post-declaration passes, byte-identical to the 4 reescalation-Part passes: pre-declaration scratch pair AND fresh post-publication pair); all replay-row fields byte-equal (legal 76, budget 15000000, result 1 WIN, nodes 2236690, wall_s 4)",
+ "results": {
+  "k08": "76,15000000,1,2236690"
+ },
+ "runner_pair_determinism": true,
+ "runner_sha256": "9e483210a5ef68f3058c3c1cc22f0dd145ce7e1514952b81851634ce8e00bc02 (comment-block adaptation only; body machine-identical to the published k07 cppgate runner 4059a64e, diff-verified)",
+ "schema": "n11-k08-958143-cppgate-summary-v1",
+ "status_guard": "pillar bookkeeping only; NO verdict consumed; 11x11 UNKNOWN",
+ "tamper_battery": "NOT RUN this Part (disclosed + pre-registered in the declaration): the runner body is machine-identical to the k07-validated runner whose battery.sh is 5/5 fail-closed on the published k07 cppgate kit; the k08 adoption maker re-runs this gate live (G1) and its own 8-case battery covers kit-integrity, live-gate and freshness tampering fail-closed"
+}

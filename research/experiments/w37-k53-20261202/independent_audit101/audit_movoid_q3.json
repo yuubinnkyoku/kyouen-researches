@@ -1,0 +1,149 @@
+{
+ "q": 3,
+ "points": 40,
+ "lines": 40,
+ "trivial": {
+  "m=0": "empty set",
+  "m=q+1": "all points"
+ },
+ "complement_symmetry": "m <-> q+1-m",
+ "runs": {
+  "m=0": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.7,
+   "m": 0,
+   "witness": {
+    "size": 0,
+    "expected_size": 0,
+    "min_k": 0,
+    "max_k": 0,
+    "is_m_ovoid": true
+   },
+   "witness_points": [],
+   "complement_is_x_ovoid": {
+    "size": 40,
+    "expected_size": 40,
+    "min_k": 4,
+    "max_k": 4,
+    "is_m_ovoid": true
+   }
+  },
+  "m=1": {
+   "status": 2,
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 0.6,
+   "m": 1
+  },
+  "m=2": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.1,
+   "m": 2,
+   "witness": {
+    "size": 20,
+    "expected_size": 20,
+    "min_k": 2,
+    "max_k": 2,
+    "is_m_ovoid": true
+   },
+   "witness_points": [
+    2,
+    4,
+    6,
+    10,
+    11,
+    13,
+    14,
+    19,
+    20,
+    23,
+    24,
+    25,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    34,
+    38
+   ],
+   "complement_is_x_ovoid": {
+    "size": 20,
+    "expected_size": 20,
+    "min_k": 2,
+    "max_k": 2,
+    "is_m_ovoid": true
+   }
+  },
+  "m=3": {
+   "status": 2,
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "seconds": 0.6,
+   "m": 3
+  },
+  "m=4": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "seconds": 0.0,
+   "m": 4,
+   "witness": {
+    "size": 40,
+    "expected_size": 40,
+    "min_k": 4,
+    "max_k": 4,
+    "is_m_ovoid": true
+   },
+   "witness_points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "complement_is_x_ovoid": {
+    "size": 0,
+    "expected_size": 0,
+    "min_k": 0,
+    "max_k": 0,
+    "is_m_ovoid": true
+   }
+  }
+ }
+}

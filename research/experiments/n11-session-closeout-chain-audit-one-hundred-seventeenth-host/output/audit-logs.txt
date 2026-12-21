@@ -1,0 +1,93 @@
+=== n11 117th host audit log, kit 7 (audit-only) ===
+Date: 2026-12-04. Host: 117th long-term-lane execution, seventh and
+closing kit of the session. Audit-only (no compiler toolchain, no git
+binary, direct network 403, python3 only, GitHub via the connector
+API). No measurements; machine-verified arithmetic on published bytes
+and connector-observed commit metadata only.
+
+--- Section A: session-window commit graph ---
+12 distinct commits in [start 1268917e, closeout HEAD a6ecd56e]
+(both inclusive; the start is the 116th host's own kit-7 closeout
+commit of the previous session, the head is this session's kit-6
+commit), timestamps strictly increasing 19:10:16Z -> 20:10:05Z.
+The 6 kit commits each touched exactly their own namespace (4
+files) plus their own log, 30 distinct paths. The 5 interleaved
+non-n11 commits (57 paths: K1668 annotation, four-row q6
+mu(4,15)=19 two-deficient search, q2w census w=8..11 + prefix
+induction, K1669/K1670/K1662 items, 3xm q4 F table m=16..19)
+touch 0 paths containing 'n11'; the path sets are disjoint. NEW
+for this window: ZERO other-lane n11 commits sit inside the
+window (the 116th window had two) - the window is fully
+classified as start / own kits / non-n11, so no other lane
+touched any n11 path between the start and the HEAD. NEW: the
+116th closeout namespace (the start commit's own 5 paths) is
+machine-checked untouched by every other window commit.
+
+--- Section B: published artifacts at the closeout HEAD ---
+The 18 published artifacts (6 kits x script/output/audit-log) are
+git-blob-sha1 exact against the SHAs the connector returned at the
+closeout HEAD. The 12 md5 self-claims (script + output) stated in
+the six audit logs and the 6 published line counts (39/39/38/47/
+50/40) all match this host's recomputation. NEW: the 5 artifacts
+of the 116th closeout kit are blob-exact at this HEAD too
+(connector-observed at HEAD, byte-identical to their publication
+at 1268917e), so the previous session's closeout record remains
+byte-valid.
+
+--- Section C: unchanged re-execution ---
+Each of the six published kit scripts was re-executed UNCHANGED,
+once, on this host: 6/6 exit 0 and byte-identical to the published
+outputs. Each script already ran twice at publication and
+internally re-executes its 116th target twice per run, so this
+closeout re-fires the whole 116th verification chain once more,
+kit 6's recursive cascade (115th/114th/113th/112th scripts)
+included.
+
+--- Section D: cross-kit consistency ---
+The six outputs share the exact 4-line UNKNOWN footer, the shared
+instrument line '1.1229 -0.01657', and 'FAILURES: 0'. Each kit's
+[1]-line 116th-target md5 (75ab747f/efa21aba/5131485d/29da2139/
+6212f0e3/8dde541d) is re-verified against the 116th published
+bytes at HEAD.
+
+--- Section E: new layers (not in the 116th closeout kit) ---
+(a) each kit commit's connector-reported additions equals the line
+    sum of its five published files (937/935/926/762/814/1101),
+    6/6 - the commit-graph observation and the published bytes are
+    two independent records of the same content;
+(b) zero-other-lane classification: the window is fully classified
+    as start / own kits / non-n11 with 0/57 non-n11 paths
+    containing 'n11', proving no other lane touched any n11 path
+    in this window (the 116th window needed a three-way
+    classification with two other-lane commits);
+(c) previous-closeout preservation: the 116th closeout namespace
+    is untouched by every other window commit AND its 5 artifacts
+    are blob-exact at this HEAD (connector-observed), so the
+    previous session's machine-checked closeout record remains
+    byte-valid at the new HEAD.
+
+--- Section F: negative controls ---
+A (tampered blob-table SHA -> flagged 1/18), B (tampered audit-log
+md5 claim -> mismatch caught), C (fake n11 path injected into a
+non-n11 commit -> isolation fires), D (tampered 'FAILURES: 0' in a
+published output -> consistency fires), E (tampered additions
+observation -> line-sum check fires), F (NEW: a 116th-closeout
+namespace path injected into a non-n11 commit's list ->
+untouched-namespace check fires), G (NEW: kit path-list tamper ->
+union check fires) all work; A-G carry no-op replace guards.
+
+--- Section G: result ---
+FAILURES: 0 in every section. Two consecutive runs of the kit are
+byte-identical (determinism). Kit runtime ~6 m per run.
+Script: session-closeout-chain-audit-one-hundred-seventeenth-host.py
+  md5 ad6dfdcb27ca5fcac0785007a0b4f2d9
+Output: second-host-verification.txt (59 lines)
+  md5 d3d587329ef25ceec875ad8e84a18952
+
+Standard 11x11 empty board: UNKNOWN. 19 roots, two-stone root {60,27},
+third move {100,108}, and every closure class (12643, 13758, 14103, 16513
+included) are UNKNOWN at all times. No verdict is consumed; all rows are
+adoption-pending scratch; WIN/LOSS adjudication belongs to the chain
+owner; nodes/wall_s are df-pn bookkeeping. This kit audits publication
+integrity and cross-kit consistency only; it is not evidence about any
+verdict, and no measurement has been made on this host.

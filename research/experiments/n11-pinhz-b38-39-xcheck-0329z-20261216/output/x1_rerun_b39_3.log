@@ -1,0 +1,77 @@
+PASS A: output inventory exact (27 files) | extra=[] missing=[]
+PASS A: no conflict/mismatch marker files
+PASS B r39243: partner lane raws found (13 files)
+PASS B r39243 pp1: replay_done + single replay line
+PASS B r39243 pp1: stderr empty
+PASS B r39243 pp2: replay_done + single replay line
+PASS B r39243 pp2: stderr empty
+PASS B r39243 pp3: replay_done + single replay line
+PASS B r39243 pp3: stderr empty
+PASS B r39243 pp4: replay_done + single replay line
+PASS B r39243 pp4: stderr empty
+PASS B r39243: gate 4/4 node-exact (fields 4-8) | got ['91', '0', '15000000', '1', '14876707']
+PASS B r39243: .gate.fields4-8 == gate value
+PASS B r39243: .done == "res nodes 15000000"
+PASS C r39243: partner gate 4 passes present + identical
+PASS C r39243: far gate == partner gate ledger (node-exact) | far=91,0,15000000,1,14876707 partner=91,0,15000000,1,14876707
+PASS C r39243: partner gate .done res/nodes agree
+PASS B r39243: third A/B prefix + result field
+PASS B r39243: third pair node-identical (fields 1-8,10-)
+PASS B r39243: third.done == "res nodes 30000000 pair-identical"
+PASS C r39243: partner third A/B @30M present
+PASS C r39243: partner third pair identical
+PASS C r39243: far third == partner third ledger (fields 3-8,10-) | far=5,91,91,1,17710573,9195582,1155314041908887552,132,clean,qua
+PASS C r39243: partner third.done res/nodes agree
+PASS B r39243: input.csv == printf form
+PASS B r39243: worklist line lo/hi/legal agree
+PASS B r56312: partner lane raws found (13 files)
+PASS B r56312 pp1: replay_done + single replay line
+PASS B r56312 pp1: stderr empty
+PASS B r56312 pp2: replay_done + single replay line
+PASS B r56312 pp2: stderr empty
+PASS B r56312 pp3: replay_done + single replay line
+PASS B r56312 pp3: stderr empty
+PASS B r56312 pp4: replay_done + single replay line
+PASS B r56312 pp4: stderr empty
+PASS B r56312: gate 4/4 node-exact (fields 4-8) | got ['91', '0', '15000000', '1', '14876707']
+PASS B r56312: .gate.fields4-8 == gate value
+PASS B r56312: .done == "res nodes 15000000"
+PASS C r56312: partner gate 4 passes present + identical
+PASS C r56312: far gate == partner gate ledger (node-exact) | far=91,0,15000000,1,14876707 partner=91,0,15000000,1,14876707
+PASS C r56312: partner gate .done res/nodes agree
+PASS B r56312: third A/B prefix + result field
+PASS B r56312: third pair node-identical (fields 1-8,10-)
+PASS B r56312: third.done == "res nodes 30000000 pair-identical"
+PASS C r56312: partner third A/B @30M present
+PASS C r56312: partner third pair identical
+PASS C r56312: far third == partner third ledger (fields 3-8,10-) | far=5,91,91,1,17710573,9195582,1155314041908887552,132,clean,qua
+PASS C r56312: partner third.done res/nodes agree
+PASS B r56312: input.csv == printf form
+PASS B r56312: worklist line lo/hi/legal agree
+PASS D: driver sha256 == pinned | 371eef5c313dc3e464f327e9a4f9131a1d19aaa9ddfbaf5675b79856dbd15e6b
+PASS D: driver BANK/WORK constants
+PASS D: driver gate cap 15M / third cap 30M
+PASS D r39243: driver pinned egate == lane raws | 91,0,15000000,1,14876707
+PASS D r39243: driver pinned ethird == lane raws
+PASS D r56312: driver pinned egate == lane raws | 91,0,15000000,1,14876707
+PASS D r56312: driver pinned ethird == lane raws
+PASS E: START line exactly 1 + pins + claim ref
+PASS E: claim-before-measure (claim 03:33:10Z < START 03:33:25)
+PASS E r39243: START count 1
+PASS E r39243: SKIP count 0
+PASS E r39243: gate 4/4 count 1
+PASS E r39243: GATE_PARTNER_MATCH count 1
+PASS E r39243: third pair identical line
+PASS E r39243: THIRD_PARTNER_MATCH line
+PASS E r56312: START count 1
+PASS E r56312: SKIP count 0
+PASS E r56312: gate 4/4 count 1
+PASS E r56312: GATE_PARTNER_MATCH count 1
+PASS E r56312: third pair identical line
+PASS E r56312: THIRD_PARTNER_MATCH line
+PASS E: PINHZ39_DONE (2 rows) exactly 1 and last
+PASS E: no findings (CONFLICT/NOT_NODE_EXACT/PAIR_MISMATCH/HARD_ERROR/PARSE_FAIL/CORRUPT/DEADLINE_STOP)
+PASS F: SRC host_bin pin
+PASS F: SRC third_impl.js pin
+
+PINHZ39_OK checks=75 BAD=0

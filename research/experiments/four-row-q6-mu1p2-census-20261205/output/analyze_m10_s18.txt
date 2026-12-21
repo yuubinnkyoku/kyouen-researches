@@ -1,0 +1,6 @@
+m=10 sigma=18: census solutions = 737814  (dedup 737814)
+profile distribution: {'3,5,5,5': 205686, '4,4,5,5': 680, '4,5,4,5': 484, '4,5,5,4': 582, '5,3,5,5': 160780, '5,4,4,5': 1972, '5,4,5,4': 484, '5,5,3,5': 160780, '5,5,4,4': 680, '5,5,5,3': 205686}
+deficiency multiset->count: {((3,), 1): 732932, ((4, 4), 2): 4882}
+single-deficient: outer 411372, inner 321560; two-deficient-row configs: 4882
+two-deficient-row (position-type, sizes)->count: {(('I', 'I'), (4, 4)): 1972, (('I', 'O'), (4, 4)): 2328, (('O', 'O'), (4, 4)): 582}
+D2 orbits: {4: 184450, 2: 7} total 737814 size2-orbits 7
