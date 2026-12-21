@@ -47,10 +47,17 @@ resume, COMPLETE 2/59 STOP_AT_WIN, WIN child 158676 two-impl, closure
 
 ## Status
 
-- **IN PROGRESS (0/59 published at kit staging).**
-- k18cal START PASS at staging on this host (both pins node-exact: gate
-  `88,0,15000000,2,2794769` 2 passes, third
-  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- **IN PROGRESS (5/59 published at ck1, 0 WIN).**
+- 348751 / 167027 / 378050 / 378063 / 378042: all LOSS(2) two-impl @15M
+  (gate 4/4 fresh-cold node-exact; third A/B pair-identical; legal probes
+  all match expected).
+- **Dual-service cross-kit verification PASS (both keys node-exact against
+  the partner batteries' published rows)**: 348751 gate 2,319,264 / third
+  2,630,131-1,568,214 ttOverwrites=19,178 == the 13397 battery (0150z kit)
+  rows; 167027 gate 1,601,389 / third 1,813,368-1,079,422 ttOverwrites=268
+  == the 4763 battery (0920z kit) rows. Cross-kit determinism confirmed on
+  both dual-service keys.
+- k18cal START PASS at staging (pins node-exact on this host).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
