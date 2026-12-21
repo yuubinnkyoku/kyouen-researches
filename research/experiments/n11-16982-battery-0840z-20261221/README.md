@@ -88,6 +88,15 @@ From-scratch start; claim pushed before measurement
   (first third-INDET-at-cap escalation of this battery, mechanized per
   the 0015z protocol note). 533703: gate 4/4 node-exact 9,736,102,
   third A/B pair-identical 11,303,068 clean. 0 legal mismatch.
+- ck3 (09:33Z): 9/59 measured, all LOSS(2) two-impl, 0 WIN, 0 legal
+  mismatch, STOP_AT_WIN not fired. Keys 4-9: 548363 (gate 4/4 node-exact
+  4,200,948, third pair-identical 4,906,357), 556225 (5,749,297 /
+  6,749,243), 503376 (8,078,573 / 9,519,803), 531094 (gate 4/4
+  node-exact 13,420,466; third A/B @15M INDET runlimit:cap
+  pair-identical 15,000,001 -> A30/B30 @30M both LOSS(2) node-identical
+  15,743,197 clean; second third-INDET-at-cap escalation), 547045
+  (3,656,342 / 4,241,724), 499198 (10,823,864 / 13,047,982). Gate nodes
+  so far (9 keys): min 2,830,165 (561738) / max 14,607,460 (507364).
 - Staging note: the first kit push (0e65d841) published this README with a
   UTF-8 encoding corruption of the title em dash (blob db959c7f; the
   base64->atob push route mangles non-ASCII bytes). Repaired by re-push with
