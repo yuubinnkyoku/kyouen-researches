@@ -403,6 +403,13 @@
   "samples": 2200,
   "smooth": 662
  },
+ "class_level_f2": {
+  "N": 654,
+  "exact_p_tv": 0.3752,
+  "exact_tv": 0.0539,
+  "n_observed_classes": 16,
+  "prop_tv": 0.272
+ },
  "classes": [
   {
    "cycle_type": [
@@ -3751,10 +3758,54 @@
    },
    "gate": "LINECENSUS/q5_292_smooth_of_400_exact_tv_0.0412_p_0.472",
    "ok": true
+  },
+  {
+   "detail": [
+    654,
+    16
+   ],
+   "gate": "CLSF2/N654_and_16_observed_classes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 14.3,
+    "df": 17,
+    "p_chi2": 0.5855,
+    "p_tv": 0.3752,
+    "tv": 0.0539
+   },
+   "gate": "CLSF2/exact_tv_0.0539_chi2_14.3_p_0.375",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 274.9,
+    "df": 24,
+    "p_chi2": 0.0,
+    "p_tv": 0.0,
+    "tv": 0.272
+   },
+   "gate": "CLSF2/proportional_rejected_tv_0.272_p_zero",
+   "ok": true
+  },
+  {
+   "detail": [
+    25,
+    9,
+    7
+   ],
+   "gate": "CLSF2/nine_zero_observed_of_which_seven_have_zero_exact_probability",
+   "ok": true
+  },
+  {
+   "detail": 1.87,
+   "gate": "CLSF2/max_abs_residual_z_1.87",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 241,
+ "gates_total": 246,
  "incidence": {
   "collision": [
    {

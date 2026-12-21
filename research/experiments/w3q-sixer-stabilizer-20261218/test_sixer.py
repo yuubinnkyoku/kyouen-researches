@@ -1054,6 +1054,38 @@ class LineCountCensusTests(unittest.TestCase):
         self.assertEqual(self.d["5"]["exact"]["p_tv"], 0.472)
 
 
+class ClassLevelF2Tests(unittest.TestCase):
+    """Class-level (25-class) test of the exact formula on the F_2 census (K2915)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_f2_test.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_N654_16_classes(self):
+        self.assertEqual(self.d["N"], 654)
+        self.assertEqual(self.d["n_observed_classes"], 16)
+
+    def test_exact_fit(self):
+        self.assertEqual(self.d["exact"]["tv"], 0.0539)
+        self.assertEqual(self.d["exact"]["p_tv"], 0.3752)
+        self.assertEqual(self.d["exact"]["chi2"], 14.3)
+
+    def test_proportional_rejected(self):
+        self.assertEqual(self.d["proportional"]["tv"], 0.272)
+        self.assertEqual(self.d["proportional"]["p_tv"], 0.0)
+
+    def test_zero_observed_classes(self):
+        rs = self.d["residuals"]
+        z0 = [r for r in rs if r["obs"] == 0]
+        self.assertEqual(len(z0), 9)
+        self.assertEqual(sum(1 for r in z0 if r["exp"] == 0.0), 7)
+
+    def test_max_abs_z(self):
+        self.assertEqual(round(max(abs(r["z"]) for r in self.d["residuals"]), 2), 1.87)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

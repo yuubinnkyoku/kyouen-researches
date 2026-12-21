@@ -933,6 +933,34 @@ def gate_line_count_census():
             "witness_fermat_F2": 3}
 
 
+def gate_class_level_f2():
+    """Class-level (25-class) test of the exact formula on the F_2 census (K2915)."""
+    import json
+    with open(os.path.join(OUT, "class_level_f2_test.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("CLSF2/N654_and_16_observed_classes",
+         d["N"] == 654 and d["n_observed_classes"] == 16,
+         [d["N"], d["n_observed_classes"]])
+    gate("CLSF2/exact_tv_0.0539_chi2_14.3_p_0.375",
+         d["exact"]["tv"] == 0.0539 and d["exact"]["chi2"] == 14.3
+         and d["exact"]["p_tv"] == 0.3752 and d["exact"]["p_chi2"] == 0.5855,
+         d["exact"])
+    gate("CLSF2/proportional_rejected_tv_0.272_p_zero",
+         d["proportional"]["tv"] == 0.272 and d["proportional"]["p_tv"] == 0.0,
+         d["proportional"])
+    rs = d["residuals"]
+    z0 = [r for r in rs if r["obs"] == 0]
+    gate("CLSF2/nine_zero_observed_of_which_seven_have_zero_exact_probability",
+         len(rs) == 25 and len(z0) == 9
+         and sum(1 for r in z0 if r["exp"] == 0.0) == 7,
+         [len(rs), len(z0), sum(1 for r in z0 if r["exp"] == 0.0)])
+    gate("CLSF2/max_abs_residual_z_1.87",
+         round(max(abs(r["z"]) for r in rs), 2) == 1.87,
+         max(abs(r["z"]) for r in rs))
+    return {"N": d["N"], "exact_tv": d["exact"]["tv"], "exact_p_tv": d["exact"]["p_tv"],
+            "prop_tv": d["proportional"]["tv"], "n_observed_classes": 16}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1444,6 +1472,7 @@ def main():
     dasc_out = gate_das_consistency()
     cross_out = gate_table_crosscheck()
     linecount_out = gate_line_count_census()
+    clsf2_out = gate_class_level_f2()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1502,6 +1531,7 @@ def main():
         "das_consistency": dasc_out,
         "table_crosscheck": cross_out,
         "line_count_census": linecount_out,
+        "class_level_f2": clsf2_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
