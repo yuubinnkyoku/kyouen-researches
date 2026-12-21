@@ -70,7 +70,7 @@ K2749/K2750 の j=0 flicker OPEN 項目クローズ。
 ## エピステミック状態
 
 - DECOMP・BAND-NEG・E+・FLICKER-CLOSE は全称 PROVED（証明の本体は
-  PROOF.md の手証明・機械検証・補助確認）。
+  PROOF.md の手証明・機械検証は補助確認）。
 - 例外 (0,3,1) の端点は BigInt 有理数認証。census・large-k spot check
   (k <= 10^6) は有限計算 [COMPUTED]。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
