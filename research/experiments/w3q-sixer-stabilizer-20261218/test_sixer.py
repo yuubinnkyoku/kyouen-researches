@@ -1112,6 +1112,32 @@ class JointLinesTraceTests(unittest.TestCase):
             self.assertEqual(self.d[q]["proportional"]["p_tv"], 0.0)
 
 
+class ArxivTableTests(unittest.TestCase):
+    """Direct check of the arXiv (ar5iv) Table 1 against the model transcriptions (K2917)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "arxiv_table1_comparison.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_25_rows(self):
+        self.assertEqual(self.d["n_paper_rows"], 25)
+
+    def test_paper_matches_muse(self):
+        self.assertEqual(self.d["paper_vs_muse_mismatch"], [])
+        self.assertTrue(self.d["paper_muse_sets_equal"])
+
+    def test_paper_differs_from_deepseek_in_three(self):
+        self.assertEqual(self.d["paper_vs_deepseek_mismatch_count"], 3)
+        self.assertEqual(set(self.d["paper_vs_deepseek_mismatch_labels"]),
+                         {"(3^2)", "(1^-1,2,5)", "(1,2^-1,3^-1,4,6)"})
+
+    def test_zeros_column(self):
+        self.assertEqual(self.d["zeros_consistent"], 25)
+        self.assertEqual(self.d["zeros_inconsistent"], [])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

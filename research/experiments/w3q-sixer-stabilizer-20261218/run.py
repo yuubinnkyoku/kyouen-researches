@@ -985,6 +985,29 @@ def gate_joint_lines_trace():
             "q2_p": d["2"]["exact"]["p_tv"], "q3_p": d["3"]["exact"]["p_tv"]}
 
 
+def gate_arxiv_table():
+    """Direct check of the arXiv (ar5iv) Table 1 against the model transcriptions (K2917)."""
+    import json
+    with open(os.path.join(OUT, "arxiv_table1_comparison.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("ARXIV/table_has_25_rows_expanded_to_monic_quartics", d["n_paper_rows"] == 25,
+         d["n_paper_rows"])
+    gate("ARXIV/paper_matches_muse_25_of_25",
+         d["paper_vs_muse_mismatch"] == [] and d["paper_muse_sets_equal"] is True,
+         d["paper_vs_muse_mismatch"])
+    gate("ARXIV/paper_differs_from_deepseek_in_the_three_expected_classes",
+         d["paper_vs_deepseek_mismatch_count"] == 3
+         and set(d["paper_vs_deepseek_mismatch_labels"])
+         == {"(3^2)", "(1^-1,2,5)", "(1,2^-1,3^-1,4,6)"},
+         d["paper_vs_deepseek_mismatch_labels"])
+    gate("ARXIV/zeros_column_matches_computed_zeros_25_of_25",
+         d["zeros_consistent"] == 25 and d["zeros_inconsistent"] == [],
+         d["zeros_consistent"])
+    return {"n_rows": d["n_paper_rows"], "muse_mismatches": len(d["paper_vs_muse_mismatch"]),
+            "deepseek_mismatches": d["paper_vs_deepseek_mismatch_count"],
+            "zeros_consistent": d["zeros_consistent"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1498,6 +1521,7 @@ def main():
     linecount_out = gate_line_count_census()
     clsf2_out = gate_class_level_f2()
     joint_out = gate_joint_lines_trace()
+    arxiv_out = gate_arxiv_table()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1558,6 +1582,7 @@ def main():
         "line_count_census": linecount_out,
         "class_level_f2": clsf2_out,
         "joint_lines_trace": joint_out,
+        "arxiv_table": arxiv_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
