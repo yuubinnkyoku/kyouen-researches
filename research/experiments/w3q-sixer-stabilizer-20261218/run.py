@@ -651,8 +651,8 @@ def gate_lines_verification():
     gate("LINES/total_lines_match_gauss_binomial",
          d["total_lines"] == d["gauss_binom"],
          d["total_lines"])
-    gate("LINES/fermat_over_F4_has_27_lines_and_over_F2_7",
-         d["sanity"]["fermat_lines_F4"] == 27 and d["sanity"]["fermat_lines_F2"] == 7,
+    gate("LINES/fermat_over_F4_has_27_lines_and_over_F2_3",
+         d["sanity"]["fermat_lines_F4"] == 27 and d["sanity"]["fermat_lines_F2"] == 3,
          d["sanity"])
     w1 = d["witnesses"]["w1"]
     w2 = d["witnesses"]["w2"]
@@ -888,6 +888,40 @@ def gate_table_crosscheck():
             "deepseek_sum_rule_ok": all(d["sum_rule"][q]["deepseek_ok"] for q in "23457"),
             "zero_q2_muse_matches": d["zero_q2"]["muse_matches"],
             "c9_expected_in_654": c9["expected_in_654"]}
+
+
+def gate_line_count_census():
+    """Distribution of the number of rational lines against the exact prediction (K2914)."""
+    import json
+    with open(os.path.join(OUT, "line_count_census.json"), encoding="utf-8") as fh:
+        d = json.load(fh)["by_q"]
+    gate("LINECENSUS/q2_461_smooth_of_1500",
+         d["2"]["smooth"] == 461 and d["2"]["tried"] == 1500,
+         [d["2"]["smooth"], d["2"]["tried"]])
+    gate("LINECENSUS/q3_458_smooth_of_800",
+         d["3"]["smooth"] == 458 and d["3"]["tried"] == 800,
+         [d["3"]["smooth"], d["3"]["tried"]])
+    gate("LINECENSUS/q2_exact_tv_0.0392_p_0.294",
+         d["2"]["exact"]["tv"] == 0.0392 and d["2"]["exact"]["p_tv"] == 0.294
+         and d["2"]["exact"]["chi2"] == 4.0,
+         d["2"]["exact"])
+    gate("LINECENSUS/q2_proportional_rejected_p_0.0003",
+         d["2"]["proportional"]["tv"] == 0.0968
+         and d["2"]["proportional"]["p_tv"] == 0.0003,
+         d["2"]["proportional"])
+    gate("LINECENSUS/q3_exact_tv_0.029_p_0.5757",
+         d["3"]["exact"]["tv"] == 0.029 and d["3"]["exact"]["p_tv"] == 0.5757,
+         d["3"]["exact"])
+    gate("LINECENSUS/mean_lines_1.091_and_1.015_vs_1.000",
+         d["2"]["mean_obs"] == 1.091 and d["3"]["mean_obs"] == 1.015
+         and d["2"]["mean_exact"] == 1.0 and d["3"]["mean_exact"] == 1.0,
+         [d["2"]["mean_obs"], d["3"]["mean_obs"], d["2"]["mean_exact"]])
+    gate("LINECENSUS/q2_histogram_has_only_possible_values",
+         set(d["2"]["hist"]) == {"0", "1", "2", "3", "5", "9"},
+         d["2"]["hist"])
+    return {"q2_tv": d["2"]["exact"]["tv"], "q2_p": d["2"]["exact"]["p_tv"],
+            "q3_tv": d["3"]["exact"]["tv"], "q3_p": d["3"]["exact"]["p_tv"],
+            "witness_fermat_F2": 3}
 
 
 def gate_shapes():
@@ -1400,6 +1434,7 @@ def main():
     f3b_out = gate_f3b_and_trace()
     dasc_out = gate_das_consistency()
     cross_out = gate_table_crosscheck()
+    linecount_out = gate_line_count_census()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1457,6 +1492,7 @@ def main():
         "f3_second_batch": f3b_out,
         "das_consistency": dasc_out,
         "table_crosscheck": cross_out,
+        "line_count_census": linecount_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

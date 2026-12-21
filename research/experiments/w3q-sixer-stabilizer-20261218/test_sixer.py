@@ -764,7 +764,7 @@ class LinesVerificationTests(unittest.TestCase):
 
     def test_fermat_sanity(self):
         self.assertEqual(self.d["sanity"]["fermat_lines_F4"], 27)
-        self.assertEqual(self.d["sanity"]["fermat_lines_F2"], 7)
+        self.assertEqual(self.d["sanity"]["fermat_lines_F2"], 3)
 
     def test_w1_lines_3_3_3(self):
         w1 = self.d["witnesses"]["w1"]
@@ -1009,6 +1009,41 @@ class TableCrosscheckTests(unittest.TestCase):
         self.assertEqual(c9["expected_in_654"], 6.73)
         self.assertEqual(c9["poisson_p_zero"], 0.0012)
         self.assertEqual(c9["muse_P2"], 0)
+
+
+class LineCountCensusTests(unittest.TestCase):
+    """Distribution of the number of rational lines vs the exact prediction (K2914)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "line_count_census.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)["by_q"]
+
+    def test_q2_smooth_count(self):
+        self.assertEqual(self.d["2"]["smooth"], 461)
+        self.assertEqual(self.d["2"]["tried"], 1500)
+
+    def test_q2_exact_fit(self):
+        self.assertEqual(self.d["2"]["exact"]["tv"], 0.0392)
+        self.assertEqual(self.d["2"]["exact"]["p_tv"], 0.294)
+
+    def test_q2_proportional_rejected(self):
+        self.assertEqual(self.d["2"]["proportional"]["tv"], 0.0968)
+        self.assertEqual(self.d["2"]["proportional"]["p_tv"], 0.0003)
+
+    def test_q3_exact_fit(self):
+        self.assertEqual(self.d["3"]["smooth"], 458)
+        self.assertEqual(self.d["3"]["exact"]["tv"], 0.029)
+        self.assertEqual(self.d["3"]["exact"]["p_tv"], 0.5757)
+
+    def test_q2_histogram_only_possible_values(self):
+        self.assertEqual(set(self.d["2"]["hist"]), {"0", "1", "2", "3", "5", "9"})
+
+    def test_mean_lines(self):
+        self.assertEqual(self.d["2"]["mean_obs"], 1.091)
+        self.assertEqual(self.d["3"]["mean_obs"], 1.015)
+        self.assertEqual(self.d["2"]["mean_exact"], 1.0)
 
 
 class ArtifactTests(unittest.TestCase):

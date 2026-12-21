@@ -68,21 +68,29 @@ def _eval(terms, pt, F):
 
 
 def count_lines(form, q, verbose=False):
-    """Number of F_q-rational lines contained in {F = 0}."""
+    """Number of F_q-rational lines contained in {F = 0}.
+
+    A cubic restricted to a line is a degree <= 3 polynomial in the line parameter, so it
+    vanishes identically iff it vanishes at 4 distinct points of the line.  For q >= 3 the
+    line has q+1 >= 4 rational points, but for **q = 2 it has only 3** -- not enough.  At
+    q=2 we therefore evaluate on the F_4-points of the line (5 points of the base-changed
+    line; the F_2-line applies to the base-changed surface).
+    """
     F = census.field(q)
+    Fe = census.field(4) if q == 2 else F
     terms = _make_terms(form)
-    els = _elements(F)
+    els = _elements(Fe)
     count = 0
     total = 0
     for u, v in rref_lines(F):
         total += 1
         ok = True
         for t in els:
-            pt = tuple(F.add(u[k], F.mul(t, v[k])) for k in range(4))
-            if _eval(terms, pt, F) != F.zero:
+            pt = tuple(Fe.add(u[k], Fe.mul(t, v[k])) for k in range(4))
+            if _eval(terms, pt, Fe) != Fe.zero:
                 ok = False
                 break
-        if ok and _eval(terms, v, F) != F.zero:
+        if ok and _eval(terms, v, Fe) != Fe.zero:
             ok = False
         if ok:
             count += 1
