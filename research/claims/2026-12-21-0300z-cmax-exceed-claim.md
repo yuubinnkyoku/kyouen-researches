@@ -10,7 +10,7 @@
     (52404,229735,114868)→c=114867（cForm = 824/10990/114866）。
     η/s₁ = 0.99839/0.99993/0.999993。j=375・5013 はメンバー全列挙
     （全生存窓 k ≤ 445622/78,999,944）で超過 witness は r* のみと完全確定。
-    j=52404 は witness 検証済み（全列挙は次回）。s_max は3件とも不変。
+    j=52404 は witness + tail 3 段ブロック（m ≤ 12・m ≤ 3.4j が PROVED・中間帯は tailblock.js の格子検証で COMPUTED-grid・114 j 値・単調減少違反 0・マージン 42%）で c_max(52404) = 114867・s_max = sForm と確定。s_max は3件とも不変。
   - EXCEED-EVENT 還元 [PROVED]: 超過候補は鏡映中心 (k−1)/2 の近傍整数のみ。
     最小オフセット位相は厳密に c 側 (7u/4, w)・s 側 (3u/4, w/2)（有理恒等式）。
     超過 ⟺ BAD_c(j) := [K_lo′ 偶 ∧ T_lo(j,K_lo′+1) > cos(7u/4) ∧ T_hi(j,K_lo′+1) < cos(w)]
@@ -31,13 +31,15 @@
     badscan j ≤ 2×10⁶: BAD_c 発火 3（375, 5013, 52404）・BAD_s 発火 0
     （sLo min margin +7.88e-15 at j=1156027）・window-cover (1)(a) 不成立 0
     （min margin 2.59e-8 at j=1999974）。K2757 パリティ則メンバーベース 1000/1000。
+  - tailblock（COMPUTED-grid）: 114 j 値で中間帯の c/s 両側上界ブロック確認
+    （g = k−holeR < ⌈K_lo′/2⌉・holeL < ⌊K_lo′/2⌋+1・格子単調減少・違反 0）。
   - 機械: census/census1/diag/badscan 決定的 2 回 byte 一致・
     verify375/verifyfires 60 桁区間演算。
   - バグ修正 2件: census.js 帯分離（c = k−r は右帯 r > k/2 のみ）・
     badscan.js h_hi 側符号（fire ⟺ cos(w) − T_hi > 0）。
 - published: research/experiments/cmax-exceed-0300z-20261221/ (README・PROOF・
   verify375.py・verifyfires.py・census.js・census1.js・diag.js・badscan.js・
-  outputs 10 件・MANIFEST) + K2758-cmax-exceed.md (computed) + K2756 追補4 +
-  log + 本 claim CLOSED。
+  tailblock.js・outputs 11 件・MANIFEST) + K2758-cmax-exceed.md (computed) +
+  K2756 追補4 + log + 本 claim CLOSED。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。
