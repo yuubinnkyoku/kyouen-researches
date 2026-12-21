@@ -44,7 +44,7 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0345z). 14/59 banked (ck4) + env-reset ~04:44Z recovery complete (kit restage 71/71 PASS, k18cal RESUME pins node-exact, driver relaunched 04:49:04Z); 162783/162784 deterministic re-measurement under way.**
+- **IN PROGRESS (0345z). 17/59 banked (ck5), all LOSS(2) two-impl (16 @15M + 162793 A30/B30 @30M), 0 WIN, 0 legal mismatch; post-reset re-measurements 162783/162784 node-identical to pre-reset session records (cross-reset determinism); 162786/162787 in flight.**
 - k18cal START PASS (see output/raw/raw-k18cal-gate.txt /
   raw-k18cal-third.txt; both pins node-exact on this host).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
