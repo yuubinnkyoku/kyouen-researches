@@ -44,7 +44,7 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0345z). 14/59 banked (ck4), all LOSS(2) two-impl (13 @15M + 162793 A30/B30 @30M), 0 WIN, 0 legal mismatch; 162783 (third B in flight)/162784 launched. Heavy band: 158444 10.4M/162775 10.0M gate nodes.**
+- **IN PROGRESS (0345z). 14/59 banked (ck4) + env-reset ~04:44Z recovery complete (kit restage 71/71 PASS, k18cal RESUME pins node-exact, driver relaunched 04:49:04Z); 162783/162784 deterministic re-measurement under way.**
 - k18cal START PASS (see output/raw/raw-k18cal-gate.txt /
   raw-k18cal-third.txt; both pins node-exact on this host).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
