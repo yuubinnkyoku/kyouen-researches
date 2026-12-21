@@ -42,7 +42,12 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0/59 published at kit staging).**
+- **IN PROGRESS (6/59 banked at ck1, 04:18Z).** All 6 keys LOSS(2)
+  two-impl @15M: gate 4/4 fresh-cold node-exact, third A/B
+  pair-identical, 0 legal mismatch, 0 INDET escalation, 0 WIN
+  (329237/334252/339011/343782/343783/343745). In-flight partials
+  beyond the published snapshot are disclosed per lane convention
+  (append-only raws; the next checkpoint is a superset).
 - k18cal START PASS at 04:09Z (both pins node-exact on this host: gate
   `88,0,15000000,2,2794769` 2 passes, third
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
