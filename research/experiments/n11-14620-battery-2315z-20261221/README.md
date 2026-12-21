@@ -1,4 +1,4 @@
-# n11-14620 battery (2315z session, 2026-12-21) â class 14620@58 cost-child battery
+# n11-14620 battery (2315z session, 2026-12-21) — class 14620@58 cost-child battery
 
 Class 14620 (viable_rank 62 under ifadopted_r6, u59 band scan, groups_served 3;
 per-class-summary row `62,14620,58,58` of the published u59 band scan in

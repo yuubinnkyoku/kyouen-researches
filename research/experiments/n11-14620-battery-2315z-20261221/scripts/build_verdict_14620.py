@@ -69,7 +69,7 @@ for kid in done:
         tB60 = third.get((kid, "60000000", "B60"))
         if tA60 is not None and tA60[5] != "0":
             tA, tB, tcap = tA60, tB60, "60000000"
-            note = "thirjï¿½INDET-at-30M-escalated-60M-supp"
+            note = "thirj�INDET-at-30M-escalated-60M-supp"
     if tA is None or tB is None:
         print(f"ERROR: missing third pair for {kid}", file=sys.stderr)
         sys.exit(1)
