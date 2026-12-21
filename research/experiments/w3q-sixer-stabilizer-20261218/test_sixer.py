@@ -660,6 +660,51 @@ class F4CensusTests(unittest.TestCase):
         self.assertTrue(all(x["verified"] for x in self.v["disputed_certificates"]))
 
 
+class F5CensusTests(unittest.TestCase):
+    """The F_5 class distribution and its size-proportional null calibration (K2906)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "census_f5.json"), encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        with open(os.path.join(HERE, "output", "census_compare.json"), encoding="utf-8") as fh:
+            cls.c = json.load(fh)["by_q"]
+        with open(os.path.join(HERE, "output", "census_null_pvalues.json"), encoding="utf-8") as fh:
+            cls.p = json.load(fh)
+
+    def test_300_tried_223_smooth(self):
+        self.assertEqual(self.d["tried"], 300)
+        self.assertEqual(self.d["smooth"], 223)
+
+    def test_11_of_19_prefixes_17_classes(self):
+        self.assertEqual(self.d["buckets_seen"], 11)
+        self.assertEqual(self.d["classes_in_seen_buckets"], 17)
+
+    def test_q5_tv_and_chi2(self):
+        self.assertEqual(self.c["5"]["N"], 223)
+        self.assertEqual(self.c["5"]["tv"], 0.071)
+        self.assertEqual(self.c["5"]["chi2"], 12.9)
+
+    def test_q5_is_consistent_with_size_proportional(self):
+        self.assertGreater(self.p["5"]["p_tv"], 0.05)
+        self.assertGreater(self.p["5"]["p_chi2"], 0.05)
+
+    def test_q2_to_q4_deviate(self):
+        for q in "234":
+            self.assertLess(self.p[q]["p_tv"], 0.01)
+
+    def test_1_1_deficit_vanishes_at_q5(self):
+        r4 = self.c["4"]["per_bucket"]["1,1"]
+        r5 = self.c["5"]["per_bucket"]["1,1"]
+        self.assertLess(r4[0] / r4[1], 0.8)
+        self.assertGreater(r5[0] / r5[1], 0.9)
+        self.assertLess(r5[0] / r5[1], 1.3)
+
+    def test_t2_7_at_q5(self):
+        self.assertEqual(self.c["5"]["t2_7_obs"], 0)
+        self.assertEqual(self.c["5"]["t2_7_exp"], 3.8)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

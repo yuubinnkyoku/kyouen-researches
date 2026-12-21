@@ -1,0 +1,185 @@
+{
+ "buckets": [
+  {
+   "classes": [
+    {
+     "order": 3,
+     "size": 480,
+     "trace": 1
+    },
+    {
+     "order": 6,
+     "size": 4320,
+     "trace": 1
+    },
+    {
+     "order": 9,
+     "size": 5760,
+     "trace": 1
+    }
+   ],
+   "expected": 45.4,
+   "observed": 49,
+   "t1": 1,
+   "t2": 1
+  },
+  {
+   "classes": [
+    {
+     "order": 10,
+     "size": 5184,
+     "trace": 0
+    },
+    {
+     "order": 12,
+     "size": 4320,
+     "trace": 0
+    }
+   ],
+   "expected": 40.9,
+   "observed": 48,
+   "t1": 0,
+   "t2": 2
+  },
+  {
+   "classes": [
+    {
+     "order": 4,
+     "size": 3240,
+     "trace": 1
+    },
+    {
+     "order": 8,
+     "size": 6480,
+     "trace": 1
+    }
+   ],
+   "expected": 41.8,
+   "observed": 41,
+   "t1": 1,
+   "t2": 3
+  },
+  {
+   "classes": [
+    {
+     "order": 5,
+     "size": 5184,
+     "trace": 2
+    }
+   ],
+   "expected": 22.3,
+   "observed": 20,
+   "t1": 2,
+   "t2": 2
+  },
+  {
+   "classes": [
+    {
+     "order": 12,
+     "size": 4320,
+     "trace": 2
+    }
+   ],
+   "expected": 18.6,
+   "observed": 18,
+   "t1": 2,
+   "t2": 0
+  },
+  {
+   "classes": [
+    {
+     "order": 6,
+     "size": 1440,
+     "trace": 2
+    },
+    {
+     "order": 6,
+     "size": 1440,
+     "trace": 2
+    }
+   ],
+   "expected": 12.4,
+   "observed": 14,
+   "t1": 2,
+   "t2": 4
+  },
+  {
+   "classes": [
+    {
+     "order": 6,
+     "size": 1440,
+     "trace": -1
+    },
+    {
+     "order": 6,
+     "size": 1440,
+     "trace": -1
+    }
+   ],
+   "expected": 12.4,
+   "observed": 13,
+   "t1": -1,
+   "t2": 1
+  },
+  {
+   "classes": [
+    {
+     "order": 4,
+     "size": 1620,
+     "trace": 3
+    }
+   ],
+   "expected": 7.0,
+   "observed": 10,
+   "t1": 3,
+   "t2": 3
+  },
+  {
+   "classes": [
+    {
+     "order": 6,
+     "size": 2160,
+     "trace": 0
+    }
+   ],
+   "expected": 9.3,
+   "observed": 7,
+   "t1": 0,
+   "t2": 4
+  },
+  {
+   "classes": [
+    {
+     "order": 4,
+     "size": 540,
+     "trace": 3
+    }
+   ],
+   "expected": 2.3,
+   "observed": 2,
+   "t1": 3,
+   "t2": -1
+  },
+  {
+   "classes": [
+    {
+     "order": 6,
+     "size": 720,
+     "trace": 2
+    }
+   ],
+   "expected": 3.1,
+   "observed": 1,
+   "t1": 2,
+   "t2": -2
+  }
+ ],
+ "buckets_possible": 19,
+ "buckets_seen": 11,
+ "classes_in_seen_buckets": 17,
+ "samples": 300,
+ "seconds": 551.6,
+ "smooth": 223,
+ "tried": 300,
+ "unexpected": 0
+}

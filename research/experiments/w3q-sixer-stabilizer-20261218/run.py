@@ -537,6 +537,48 @@ def gate_census_f4():
             "missing": [list(x) for x in missing4]}
 
 
+def gate_census_f5():
+    """The F_5 Frobenius class distribution and the size-proportional null calibration (K2906)."""
+    import json
+    with open(os.path.join(OUT, "census_f5.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "census_compare.json"), encoding="utf-8") as fh:
+        c = json.load(fh)["by_q"]
+    with open(os.path.join(OUT, "census_null_pvalues.json"), encoding="utf-8") as fh:
+        p = json.load(fh)
+    gate("CENSUS5/tried_300_smooth_223",
+         d["tried"] == 300 and d["smooth"] == 223,
+         {"tried": d["tried"], "smooth": d["smooth"]})
+    gate("CENSUS5/11_of_19_prefixes_17_classes",
+         d["buckets_seen"] == 11 and d["classes_in_seen_buckets"] == 17,
+         {"buckets": d["buckets_seen"], "classes": d["classes_in_seen_buckets"]})
+    gate("CENSUS5/no_unexpected_prefix", d["unexpected"] == 0, d["unexpected"])
+    gate("CENSUS5/q5_tv_0.071_chi2_12.9_N223",
+         c["5"]["tv"] == 0.071 and c["5"]["chi2"] == 12.9 and c["5"]["N"] == 223,
+         [c["5"]["N"], c["5"]["tv"], c["5"]["chi2"]])
+    gate("CENSUS5/q5_consistent_with_size_proportional_but_q2_q4_not",
+         p["5"]["p_tv"] > 0.05 and p["5"]["p_chi2"] > 0.05
+         and all(p[q]["p_tv"] < 0.01 for q in "234"),
+         {q: p[q] for q in "2345"})
+    r11 = [c[q]["per_bucket"]["1,1"][0] / c[q]["per_bucket"]["1,1"][1] for q in "2345"]
+    r13 = [c[q]["per_bucket"]["1,3"][0] / c[q]["per_bucket"]["1,3"][1] for q in "2345"]
+    gate("CENSUS5/1_1_deficit_and_1_3_excess_vanish_at_q5",
+         r11[0] < 0.8 and r11[1] < 0.8 and r11[2] < 0.8 and 0.9 < r11[3] < 1.3
+         and r13[3] < 1.05,
+         {"1,1": [round(x, 2) for x in r11], "1,3": [round(x, 2) for x in r13]})
+    gate("CENSUS5/t2_eq_7_at_q5_is_0_of_3.8",
+         c["5"]["t2_7_obs"] == 0 and c["5"]["t2_7_exp"] == 3.8,
+         [c["5"]["t2_7_obs"], c["5"]["t2_7_exp"]])
+    r33 = [c[q]["per_bucket"]["3,3"][0] / c[q]["per_bucket"]["3,3"][1] for q in "2345"]
+    gate("CENSUS5/3_3_excess_persists_across_all_four_fields",
+         all(x > 1.25 for x in r33), [round(x, 2) for x in r33])
+    return {"smooth": d["smooth"], "buckets_seen": d["buckets_seen"],
+            "classes_seen": d["classes_in_seen_buckets"],
+            "tv": c["5"]["tv"], "chi2": c["5"]["chi2"], "N": c["5"]["N"],
+            "p_tv": p["5"]["p_tv"], "p_chi2": p["5"]["p_chi2"],
+            "t2_7_obs": c["5"]["t2_7_obs"], "t2_7_exp": c["5"]["t2_7_exp"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1039,6 +1081,7 @@ def main():
     last_out = gate_last_class()
     census3_out = gate_census_f3()
     census4_out = gate_census_f4()
+    census5_out = gate_census_f5()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1088,6 +1131,7 @@ def main():
         "last_class": last_out,
         "census_f3": census3_out,
         "census_f4": census4_out,
+        "census_f5": census5_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

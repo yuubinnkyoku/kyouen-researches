@@ -40,8 +40,12 @@ def build():
     tab = census_f3.class_prefix_table()
     out = {'buckets': len(tab), 'by_q': {}}
     obs2 = _q2_buckets(tab)
-    for q, obs in ((2, obs2), (3, None), (4, None)):
-        if q == 3:
+    for q, obs in ((2, obs2), (3, None), (4, None), (5, None)):
+        if q == 5:
+            d = json.load(open(os.path.join(HERE, 'output', 'census_f5.json')))
+            obs = {(b['t1'], b['t2']): b['observed'] for b in d['buckets']}
+            N = d['smooth']
+        elif q == 3:
             d = json.load(open(os.path.join(HERE, 'output', 'census_f3.json')))
             obs = {(b['t1'], b['t2']): b['observed'] for b in d['buckets']}
             N = d['smooth']
@@ -69,7 +73,7 @@ def build():
 
 if __name__ == '__main__':
     out = build()
-    for q in ('2', '3', '4'):
+    for q in ('2', '3', '4', '5'):
         b = out['by_q'][q]
         print('q=%s N=%d TV=%.3f chi2=%.1f buckets=%d/19 t2=7 obs %d exp %.1f'
               % (q, b['N'], b['tv'], b['chi2'], b['buckets_seen'],

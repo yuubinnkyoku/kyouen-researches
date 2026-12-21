@@ -346,6 +346,18 @@
   "t2_7_obs": 3,
   "tv": 0.121
  },
+ "census_f5": {
+  "N": 223,
+  "buckets_seen": 11,
+  "chi2": 12.9,
+  "classes_seen": 17,
+  "p_chi2": 0.7133,
+  "p_tv": 0.7843,
+  "smooth": 223,
+  "t2_7_exp": 3.8,
+  "t2_7_obs": 0,
+  "tv": 0.071
+ },
  "char3": {
   "agree_in_char_not_3": true,
   "counterexample_corrected": true,
@@ -2728,10 +2740,106 @@
    ],
    "gate": "GF4/disputed_form_unit_certificates_verify_on_all_four_charts",
    "ok": true
+  },
+  {
+   "detail": {
+    "smooth": 223,
+    "tried": 300
+   },
+   "gate": "CENSUS5/tried_300_smooth_223",
+   "ok": true
+  },
+  {
+   "detail": {
+    "buckets": 11,
+    "classes": 17
+   },
+   "gate": "CENSUS5/11_of_19_prefixes_17_classes",
+   "ok": true
+  },
+  {
+   "detail": 0,
+   "gate": "CENSUS5/no_unexpected_prefix",
+   "ok": true
+  },
+  {
+   "detail": [
+    223,
+    0.071,
+    12.9
+   ],
+   "gate": "CENSUS5/q5_tv_0.071_chi2_12.9_N223",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": {
+     "nsim": 4000,
+     "p_chi2": 0.0,
+     "p_tv": 0.0,
+     "seed": 999
+    },
+    "3": {
+     "nsim": 4000,
+     "p_chi2": 0.0003,
+     "p_tv": 0.0,
+     "seed": 999
+    },
+    "4": {
+     "nsim": 4000,
+     "p_chi2": 0.0123,
+     "p_tv": 0.0005,
+     "seed": 999
+    },
+    "5": {
+     "nsim": 4000,
+     "p_chi2": 0.7133,
+     "p_tv": 0.7843,
+     "seed": 999
+    }
+   },
+   "gate": "CENSUS5/q5_consistent_with_size_proportional_but_q2_q4_not",
+   "ok": true
+  },
+  {
+   "detail": {
+    "1,1": [
+     0.75,
+     0.68,
+     0.64,
+     1.08
+    ],
+    "1,3": [
+     1.21,
+     1.06,
+     1.29,
+     0.98
+    ]
+   },
+   "gate": "CENSUS5/1_1_deficit_and_1_3_excess_vanish_at_q5",
+   "ok": true
+  },
+  {
+   "detail": [
+    0,
+    3.8
+   ],
+   "gate": "CENSUS5/t2_eq_7_at_q5_is_0_of_3.8",
+   "ok": true
+  },
+  {
+   "detail": [
+    1.32,
+    1.61,
+    1.34,
+    1.43
+   ],
+   "gate": "CENSUS5/3_3_excess_persists_across_all_four_fields",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 171,
+ "gates_total": 179,
  "incidence": {
   "collision": [
    {
