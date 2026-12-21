@@ -1,0 +1,44 @@
+bandneg.js 2350z ep+ band universal sign - modes [0,1,2,3,4,5,6]
+== mode [0] DECOMP identity: h^+_c(th) === 2*(T1(c) - T2) for ALL valid c ==
+   T1(c) = sin(c*th)*g(x'-c*th) [member part], T2 = sin((j+2)*th)*g((j+2)*th-x') [fixed part]
+grid points: 41048, max |h^+ - 2(T1(c)-T2)| = 1.110223e-15
+DECOMP identity: OK
+excluded member is exactly c = j+2 for all (j,k,c): OK
+== mode [1] BAND census: h^+ < 0 on open ep+ window for all 1 <= c <= j+1 ==
+(exception (j,k,c) = (0,3,1): expect h_lo < 0 < h_hi)
+evaluations: 2586893, max h^+ over non-exception band = -2.614855e-3 at j=0,k=600,c=1,i=96
+BAND-NEG (h^+ < 0 everywhere): OK
+exception (0,3,1) h_lo < 0 < h_hi: OK
+== mode [2] E+ universal census: edge-sign (h_lo<0<h_hi) vs root scan ==
+   root scan includes endpoint sign changes (roots in boundary slivers are caught)
+   degenerate member (j,r)=(0,1) (shared-boundary value identically 0) excluded on BOTH windows, see mode 5
+ep+: members 48974, mismatches 0 -> E+ universal: OK
+ep-: members 48974, mismatches 0 -> OK
+degenerate (j=0,r=1) skipped on both windows: 117 (k=4..120 valid)
+endpoint margins over counted members: min -h_lo = 6.513e-6, min h_hi = 5.462e-6 (strict sign comparison safe: OK)
+== mode [3] exception (j,k,c) = (0,3,1) endpoint certification (BigInt rational) ==
+sin(pi/7) in [65068397753485396904405084688019902376886755745205602511985205324875469106853096853784171034514638752528906309/149971059662570534600850086143342397022806383778624633078697565092530599719112644920009130606282376478720000000 , 50900631255093268147096619435264288359577606360756628252828641499328403440105400177422092145935994221065218404245/117313977542970494920988467462018036124487148672418121849989639379945591552617718495357991496773128545276478357504]
+h_hi interval: [39229840334059517006761263826186332930854466507850757572493969693795409479681205883019865688417952992451583717211889268281946172276976638668812036688173651275410462261932287903/914342152865570727950495240643459286329344445251759370095852669831624130549431654438621478661158316896911735410602305348105209116311394027429382810686593030383355213905920000000 , 16691795806026176916433768867102038059559991523436107362124584396699634253758247677770779560694947691017866982653228861290870487660353615883261935513190851367531652000390235449/388155597913204054927078853416198937655231719583849462561995183408748907551883819774068118124998936644088254051702064215020053503962317530679636266554709150669583983575040000000]
+h_hi interval (decimal): [0.042904989353 , 0.043002847043]
+h_hi > 0 certified: OK
+h_lo = 1 - sqrt(2) < 0 certified (1414^2/10^6 = 1.999394 < 2): OK
+float cross-check h_hi = 4.298118e-2
+== mode [4] proof components (all elementary inequalities used in PROOF.md) ==
+(a) x'/th in (2,2.5), delta in (0,v/2), 2delta<th: OK
+(b) gamma/beta ranges per case: OK
+(c) c=1,j=1: (3-4sin^2)g(beta) > sqrt2 >= g(gamma): OK
+(d) j=0,c=1: tan(delta) < R(th), R decreasing: OK
+(e) certified rational constants (14/97<1/4, 14/47<1/3, 131/49>sqrt2, pi<22/7): OK
+(f) endpoint-lo cross-check (MIRROR-style bound, both branches): OK
+total component violations: 0
+== mode [5] FLICKER: j=0, r=1 (s=1 member) never conditional on EITHER window ==
+   unique degenerate member: shared-boundary value 2cos((j+r)w)-2cos w = 0 iff (j,r)=(0,1)
+   ep-: h_lo = f(3u/2)-f(5u/2) < 0 (f increasing), h_hi = 0 identically, M- => h < 0 on open window
+   ep+: h_lo = 0 identically (member = 2cos w, box = 2 sin(kw) = 2cos w), caseA M+ (r=1<=k-3, k>=4) => h > 0 on open window
+ep- k=4..2000: h_lo max = -3.931549e-4 (all < 0: OK), |h_hi| max = 8.881784e-16 (==0: OK), formula matches: OK
+ep- full-window scan (k=4..600, 96 pts): max h = -1.354709e-5 -> never conditional: OK
+ep+ k=4..2000: |h_lo| max = 4.440892e-16 (==0: OK), closed-form 2cos w = 2cos w matches: OK
+ep+ full-window scan (k=4..600, 96 pts): min h = 6.814686e-6 -> h > 0 inside, never conditional: OK
+== mode [6] large-k band spot checks ==
+max h^+ = -1.570795e-6 at j=0,k=1000000,c=1 -> OK
+ALL DONE
