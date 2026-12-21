@@ -6,12 +6,12 @@ status: computed
 topics: [geometry, verification]
 aliases:
 - the distribution of the number of F_q-rational lines matches the exact prediction
-- counting lines over F_2: a line has only 3 rational points (three-point trap)
+- "counting lines over F_2: a line has only 3 rational points (three-point trap)"
 relations:
 - type: extends
   target: K2910
   note: "exact formula の新しい観測量への検定: #有理直線 = #Fix(g) = 1-サイクルの数"
-- type: corrects
+- type: supersedes
   target: K2908
   note: "q=2 の直線数え上げは 3 点判定で過剰カウントだった。Fermat over F2 は 7 → 3 本。witness の q=3,9,27 の数値は不変"
 artifacts:
