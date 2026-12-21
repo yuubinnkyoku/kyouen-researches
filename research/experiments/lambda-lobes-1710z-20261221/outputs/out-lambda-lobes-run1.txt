@@ -1,0 +1,89 @@
+-- (1) r-lobe values Lb_r(s) (machine, prec130):
+   s   Lambda_s        r0          r1          r2          r3          r4
+   10  +3.0035  -10.6495  +5.2598  +7.5691  +0.8122  +0.0119
+   11  -3.7235  +19.3673  -3.4763  -16.7073  -2.8230  -0.0840
+   12  +3.2291  -33.9973  -5.7799  +33.9964  +8.5741  +0.4320
+   13  +1.5417  +58.0507  +32.9047  -64.0837  -23.4888  -1.8098
+   14  -18.6170  -96.9108  -99.0873  +111.4371  +59.2092  +6.5434
+   15  +68.0247  +158.7323  +245.9485  -175.4687  -139.1136  -21.1328
+   16  -198.1804  -255.7239  -553.0377  +237.1781  +307.0924  +62.3495
+   17  +523.6484  +405.9469  +1169.2460  -226.6260  -639.4818  -170.6336
+   18  -1311.4240  -635.7935  -2368.6823  -51.1474  +1256.1321  +437.7805
+
+-- (2) lobe growth ratios |Lb_r(s+1)/Lb_r(s)|:
+   r=0: 1.8186  1.7554  1.7075  1.6694  1.6379  1.6110  1.5874  1.5662
+   r=1: 0.6609  1.6626  5.6929  3.0113  2.4821  2.2486  2.1142  2.0258
+   r=2: 2.2073  2.0348  1.8850  1.7389  1.5746  1.3517  0.9555  0.2257
+   |L|: 1.2397  0.8672  0.4774  12.0755  3.6539  2.9134  2.6423  2.5044
+   (r0 ratio declines 1.82 -> 1.57; r1 ratio tends to ~2.0-2.1, tracking
+    the growth of X_p''(c0) in p — numerically consistent with the
+    e-drift ratio ~2.13, inheritance vs coincidence open;
+    |L| ratio is heading toward the same ~2.1)
+
+-- (3) s=12 r0 vs r2 near-cancellation:
+   Lb_0(12) = X'12(c0)      = -33.99729186
+   Lb_2(12)                 = 33.99643901
+   sum                      = -0.00085285  (rel 0.000025 of |Lb_0|)
+   -> the |L| dip below 1 at L12/L11 = 0.867 is this cancellation [observation]
+
+-- (4) sign phases: sign(Lambda_s) vs sign(Lb_0) vs sign(Lb_1):
+   s    : 10  11  12  13  14  15  16  17  18
+   L    : +  -  +  +  -  +  -  +  -
+   r0   : -  +  -  +  -  +  -  +  -
+   r1   : +  -  -  +  -  +  -  +  -
+   r2   : +  -  +  -  +  -  +  -  -
+   (s=10..12: L has the OPPOSITE phase of r0 — the r2/r3 side wins;)
+    s=13: r0 flips to + aligning with r1 -> L13 keeps the L12 sign;
+    s>=14: r0 and r1 share sign and dominate -> alternation resumes)
+
+-- (5) top-3 single terms per s (p, r, multiset):
+   L10 total = +3.00347
+        p=10 r=0 ms=()                     -10.64951
+        p=9  r=1 ms=(1,)                   -2.62059
+        p=4  r=1 ms=(6,)                   +2.03741
+   L11 total = -3.72353
+        p=11 r=0 ms=()                     +19.36733
+        p=10 r=1 ms=(1,)                   +7.41629
+        p=4  r=1 ms=(7,)                   -3.72670
+   L12 total = +3.22906
+        p=12 r=0 ms=()                     -33.99729
+        p=11 r=1 ms=(1,)                   -17.43476
+        p=10 r=1 ms=(2,)                   -10.14886
+   L13 total = +1.54171
+        p=13 r=0 ms=()                     +58.05069
+        p=12 r=1 ms=(1,)                   +37.08668
+        p=11 r=1 ms=(2,)                   +23.85869
+   L14 total = -18.61698
+        p=14 r=0 ms=()                     -96.91075
+        p=13 r=1 ms=(1,)                   -73.92760
+        p=12 r=1 ms=(2,)                   -50.75145
+   L15 total = +68.02472
+        p=15 r=0 ms=()                     +158.73231
+        p=14 r=1 ms=(1,)                   +140.62264
+        p=13 r=1 ms=(2,)                   +101.16659
+   L16 total = -198.18039
+        p=15 r=1 ms=(1,)                   -257.99987
+        p=16 r=0 ms=()                     -255.72394
+        p=14 r=1 ms=(2,)                   -192.43576
+   L17 total = +523.64836
+        p=16 r=1 ms=(1,)                   +459.72145
+        p=17 r=0 ms=()                     +405.94693
+        p=15 r=1 ms=(2,)                   +353.06121
+   L18 total = -1311.42402
+        p=17 r=1 ms=(1,)                   -799.31561
+        p=18 r=0 ms=()                     -635.79352
+        p=16 r=1 ms=(2,)                   -629.10812
+
+=== SUMMARY (lambda_lobes) ===
+   Lb_0 = X_s'(c0): alternating, ratio 1.82 -> 1.57 (declines)
+   Lb_1: ratio -> ~2.0-2.1 (dominant terms = small-weight
+         factors gamma/delta/e_4 x the largest X_p''(c0);
+         numerically consistent with the e-drift ratio ~2.13,
+         inheritance vs coincidence open)
+   s=12: Lb_0 + Lb_2 = -0.000853 (rel 2.6e-5 of |Lb_0|) — the |L| dip
+   s=13 sign break: r0 phase aligns with r1; from s=14 the
+         r0+r1 lobes dominate with shared alternating phase
+   |L| ratios heading toward the e-drift ratio ~2.13:
+        1.2397  0.8672  0.4774  12.0755  3.6539  2.9134  2.6423  2.5044
+   [all COMPUTED from the machine; the asymptotic claim and
+    the s=12 cancellation are OBSERVATIONS, not theorems]
