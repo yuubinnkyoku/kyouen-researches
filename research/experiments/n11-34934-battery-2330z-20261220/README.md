@@ -42,6 +42,17 @@ From-scratch start; claim pushed before measurement
 - IN PROGRESS (2330z session). k18cal START PASS at 23:29:05Z
   (output/raw/raw-k18cal-gate.txt 2 passes node-exact, pin match;
   output/raw/raw-k18cal-third.txt pin match ttOverwrites=66792).
+- ck1 (00:1xZ): 7/59 done, STOP_AT_WIN fired. Measured keys:
+  353108 LOSS(2) two-impl @15M (gate 4/4 node-exact 6,381,061; third A/B
+  pair-identical 7,551,766), 438596 LOSS(2) (5,680,438 / 6,707,329),
+  **546106 WIN(1) two-impl @30M** (gate 4/4 INDET @15M -> 30M battery 4/4
+  WIN node-exact 16,906,252; third A/B pair-identical WIN 20,343,948 /
+  10,376,286) - first WIN, STOP_FIRST_WIN at 00:10:30Z, 628063 LOSS(2),
+  734198 LOSS(2), 811924 LOSS(2), 867567 LOSS(2). In-flight workers
+  (901174, 921919) run to completion per the lane convention; their rows
+  are included when done. Class 34934 WIN-excluded projection via WIN
+  child 546106 (adjudication is the chain owner's only; verdicts are NOT
+  consumed).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
