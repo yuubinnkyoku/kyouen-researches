@@ -54,3 +54,12 @@ Coverage gaps now: 7x7 maximals of sizes 9-11 (size-9 full enumeration in flight
 New finite evidence: the complete 7x7 size-9 maximal-safe row is now fully enumerated (K1919: 162,015 D4 orbits, 1,295,820 configurations, every witness independently re-verified for safety, maximality and orbit distinctness) and censused for rho (K1917 addendum): **all 1,295,820 configurations are rho=1** (JS catalog-based and Python catalog-free integer-geometry implementations agree on every aggregate field). This closes the size-9 part of the gap below. On 7x7, rho=2 remains confined to sizes 12-14 (2026-10-17 measurements: 16 max 14-stone all rho=2; 568 of 1,952 13-stone; 3,768 of 152,776 12-stone), while sizes 7, 8 and 9 (complete enumerations, two implementations) contain no rho=2 witness; rho>=3 remains absent across all 1,693,028 censused configurations.
 
 Coverage gaps now: 7x7 maximals of sizes 10-11 and 8x8 maximals of sizes 9-14 not enumerated. Status remains open.
+
+## 2026-12-21 bounded advance (round 5, K2793)
+
+New finite evidence (K2793): **ALL 7x7 maximal-safe rows (k=7..14) are now completely enumerated and censused for rho**, closing the remaining 7x7 size 10-11 gap. Zero-pruning C++20 bitboard DFS and an independent Rust implementation (zero shared code, i128 4x4 cofactor determinant, matching canonical SplitMix64 XOR/SUM digests and every rho/minb/tau/b/guard aggregate bit-for-bit) agree across all 179,810,350 safe subsets (`1,044,780` D4 orbits, `8,357,312` configurations). Newly closed rows:
+- `k=10`: `593,210` orbits (`4,745,296` configs) — largest row on 7x7; **all `rho=1`** (`minb`: `{1:591850, 2:1360}`, `max_tau=4`, `max_b=11`).
+- `k=11`: `266,479` orbits (`2,131,684` configs) — **`rho=2` first appears on 7x7** (`rho`: `{1:266426, 2:53}`, `412` configs, `0.0199%`; `minb`: `{1:251655, 2:14810, 3:14}`, `max_tau=4`, `max_b=12`).
+All previously published 7x7 rows (`k=7,8,9,12,13,14`) are reproduced identically. Across ALL `8,357,312` maximal safe configurations on 7x7: `rho=1` has `1,044,182` orbits (`8,352,548` configs), `rho=2` has `598` orbits (`4,764` configs), and **`rho>=3` is absent (`0`)**. Python catalog-free bigint 4x4 determinant verification checked 606 unique witness configs (768 checks) ALL PASS.
+
+Coverage gaps now: 8x8 maximals of sizes 9-14 not enumerated (and n>=9). Status remains open.
