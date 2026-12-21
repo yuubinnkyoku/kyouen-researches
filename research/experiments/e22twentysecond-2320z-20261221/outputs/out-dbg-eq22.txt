@@ -1,0 +1,103 @@
+=== rest(j) = j^22*(T_lo(x_trunc20)-1), e22 = rest/G' (Richardson) ===
+-- prec62 (valid j <~ 300; one-j-power-per-order law: e21 was j <~ 1e3 marginal):
+  j=     100: rest=-21766.255976  e22_raw=+292573.765092
+  j=    1000: rest=-141729403.712860  e22_raw=+1905072940.191618  [MARGINAL: tLoX noise ~1e-61*1e66 ~ 1e5 rest ~ 1.4e6 e22-units vs signal 2.3e4: informational]
+  rich(1e2,1e3): e22 = +2116715203.127899  [informational: noise-limited at j=1e3]
+-- prec130 (primary pair (3e4,3e5) truncation-limited ~1e-5; (1e5,1e6) NOISE-GARBAGE ~3e1 rel; (3e5,3e6) garbage):
+  j=      10000: rest=-22542.9075711617  e22_raw=+303013.2215476479
+  j=      30000: rest=-22548.2797315767  e22_raw=+303085.4320923124
+  j=     100000: rest=-22550.1604481204  e22_raw=+303110.7119714455
+  j=     300000: rest=-22550.6978411576  e22_raw=+303117.9354050211
+  j=    1000000: rest=-531400.0000000000  e22_raw=+7142877.4403710328  [NOISE-GARBAGE: noise ~9.7e6 abs vs signal 3.0e5: the order-21 marginal pair DIED]
+  j=    3000000: rest=-15960406917137400.0000000000  e22_raw=+214533742016489504.0000000000  [NOISE-GARBAGE: ~9.7e-126*1.4e149 ~ 1e24: excluded]
+  rich(1e4,1e5):  e22 = +303121.54424076  [truncation-scaling witness ~9x the primary truncation]
+  rich(3e4,3e5):  e22 = +303121.54688421  [PRIMARY; truncation-limited ~1e-5]
+  rich(1e5,1e6):  e22 = +7902851.5213  [noise-garbage, informational]
+  rich(3e5,3e6):  e22 = +238370824462732416.0000  [noise-garbage, informational]
+  closed form e22 = +303121.5471879022
+  (the (1e5,1e6) pair that was noise-limited (~7e-5) at order 21 is
+   NOISE-GARBAGE at order 22 -- 8th quantitative confirmation of the
+   one-j-power-per-order law; the primary (3e4,3e5) survives one more
+   order, truncation-limited as before)
+
+=== C22 extraction and the K2791 relation C_n = G'e_{n+1} + H'(c0)e_n ===
+  C22 = (rest - G'e22)*j at j=1e4/3e4/1e5/3e5 (1e6 garbage ~1e7):
+    j=      10000: C22 = +80589.714316  [noise ~7.2e-127*j^23: <=1e-3 here; truncation C22'/j]
+    j=      30000: C22 = +80604.330496  [noise ~7.2e-127*j^23: <=1e-3 here; truncation C22'/j]
+    j=     100000: C22 = +80609.447288  [noise ~7.2e-127*j^23: <=1e-3 here; truncation C22'/j]
+    j=     300000: C22 = +80610.430701  [noise ~7.2e-127*j^23: <=1e-3 here; truncation C22'/j]
+  K2791 relation at n=21 CLOSED: C21 = G'e22 + H'(c0)*e21
+    = -38461.290213043  vs K2800 RAW extraction -38460.940000000
+    raw |diff| = 3.50e-01  (raw extraction carries C21'/j ~ +0.35 at j=3e5;
+    the K2800 extraction sequence -38450.85/-38457.81/-38460.25/-38460.94 converges to the closed value from above)
+  C21 Richardson re-extraction (rest21 route, prec130):
+    raw  C21(3e4)  = -38457.809378   C21(3e5) = -38460.942106
+    rich(3e4,3e5)   = -38461.290186   closed = -38461.290213
+    |diff| = 2.66e-05  rel = 6.92e-10  -> PASS (the e21 kit PREDICTED e22 from this relation; now verified)
+  H'-route e23 prediction: e23 = (C22 - H'(c0)*e22)/G' = -636159.89
+
+=== Newton e22_j at prec130 (end-to-end; deviation = e23/j) ===
+  j=     100000: e22_j = +303115.185560  (closed +303121.547188, diff -6.362e+00)
+  j=     300000: e22_j = +303119.426637  (closed +303121.547188, diff -2.121e+00)
+  j=    1000000: e22_j = +7137553.943443  (closed +303121.547188, diff +6.834e+06)  [GARBAGE: j^20-amplified Newton noise ~1e7: excluded]
+  j=    3000000: e22_j = +214696146942356640.000000  (closed +303121.547188, diff +2.147e+17)  [GARBAGE: noise ~1e17: excluded]
+
+=== first sharp e23 estimate (e23_j at prec130) ===
+  j=      10000: e23_j = -636042.2587
+  j=      30000: e23_j = -636131.5120
+  j=     100000: e23_j = -636162.7565
+  j=     300000: e23_j = -636165.2546
+  j=    1000000: e23_j = +6834432396255.0752  [GARBAGE: noise ~2e13: excluded]
+  -> e23 (H'-route)  = -636159.89
+  -> e23 (Newton 3e5) = -636165.25   |diff| = 5.37  -> PASS (triple agreement with the drift law e23 ~ e22*(-2.092) ~ -6.34e5)
+  -> ratio e22/e21 = -2.091901  (e18/e17 = -2.057113, e19/e18 = -2.067145, e20/e19 = -2.076200, e21/e20 = -2.084415)
+  -> ratio drift: -0.0082 -> -0.0075 (new)  (drift law ~ x0.89/step predicted ~ -0.0073: confirmed)
+
+=== route (b): per-letter Decimal convolution of the d-array ===
+  C_H(pos  2) = +25311.75346221
+  C_K(pos  3) = +24633.85020335
+  C_L(pos  4) = +21477.48881604
+  C_M(pos  5) = +16701.09844906
+  C_N(pos  6) = +11053.04000189
+  C_P(pos  7) = +5165.05942729
+  C_Q(pos  8) = -451.86909909
+  C_R(pos  9) = -5408.74295759
+  C_S(pos 10) = -9436.34956742
+  C_T(pos 11) = -12379.45696429
+  C_U(pos 12) = -14187.33567704
+  C_V(pos 13) = -14900.79623567
+  C_W(pos 14) = -14636.15995669
+  C_X(pos 15) = -13566.80898518
+  C_Y(pos 16) = -11903.17013368
+  C_Z(pos 17) = -9872.16001154
+  C_J(pos 18) = -7697.24020391
+  C_E(pos 19) = -5580.28549389
+  C_EA(pos 20) = -3686.44188799
+  C_EB(pos 21) = -2133.03430264
+  C_EC(pos 22) = -1053.40542582
+  sum_p C_p (route b)      = -22550.9665425932
+G'(c0) * e22 (D-form)     = -22550.9665425932
+  |route-b - D-form| = 3.95e-57  (prec62 noise floor ~1e-52)
+
+=== cross-validation vs the e21 kit prec130 published constants ===
+-- my prec130 constants vs K2800 published (prefix-100 match):
+  33 constants cross-validation: PASS  (NMAX=22 extension: identical below ~1e-115)
+-- my prec130 closed-form e22 vs the K2800 estimates:
+  H'-route prediction +303116.87: diff = +4.68  (= the C21 raw-extraction truncation 0.35/|G'|, now explained)
+  Newton e22_j(3e5) +303119.43: diff = +2.12  (= the e23/j deviation ~ -2.1)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  EC(c0)      : prec130 - prec62 = -1.6848e-55
+  EB'(c0)     : prec130 - prec62 = +1.8819e-54
+  EA"(c0)     : prec130 - prec62 = -5.8232e-54
+  E3rd(c0)    : prec130 - prec62 = +1.1508e-53
+  J4th(c0)    : prec130 - prec62 = -1.5603e-53
+  Z5th(c0)    : prec130 - prec62 = +1.3816e-53
+  Y6th(c0)    : prec130 - prec62 = -6.3070e-54
+  X7th(c0)    : prec130 - prec62 = -7.3615e-55
+  W8th(c0)    : prec130 - prec62 = +2.5204e-54
+  V9th(c0)    : prec130 - prec62 = -1.1216e-54
+  U10th(c0)   : prec130 - prec62 = +1.5796e-55
+  e22         : prec130 - prec62 = +1.9334e-52
+  (in-run prec62 arithmetic noise; extends the K2790/K2798/K2800 tables)
+DBG-EQ22: PASS
