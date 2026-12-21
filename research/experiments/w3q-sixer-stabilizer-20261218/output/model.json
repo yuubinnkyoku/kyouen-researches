@@ -1134,6 +1134,20 @@
   },
   "smooth": true
  },
+ "f4_second_batch": {
+  "batch2_N": 425,
+  "combined_chi2": 41.7,
+  "combined_p_tv": 0.0,
+  "combined_tv": 0.0942,
+  "homogeneity_chi2": 15.56,
+  "trace_p_tv": 0.1373,
+  "tv_sequence": [
+   0.144,
+   0.119,
+   0.0942,
+   0.071
+  ]
+ },
  "gates": [
   {
    "detail": 51840,
@@ -3073,10 +3087,116 @@
    ],
    "gate": "LINES/signature_partition_of_25_classes",
    "ok": true
+  },
+  {
+   "detail": {
+    "smooth": 425,
+    "tried": 600
+   },
+   "gate": "F4B/batch2_tried_600_smooth_425",
+   "ok": true
+  },
+  {
+   "detail": [
+    15,
+    21
+   ],
+   "gate": "F4B/batch2_15_buckets_21_classes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 15.56,
+    "df": 14
+   },
+   "gate": "F4B/homogeneous_with_batch1",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 831,
+    "chi2": 41.7,
+    "p_chi2": 0.02,
+    "p_tv": 0.0,
+    "tv": 0.0942
+   },
+   "gate": "F4B/combined_831_tv_0.0942_chi2_41.7_rejects",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 8.4,
+    "p_chi2": 0.2875,
+    "p_tv": 0.1373,
+    "tv": 0.0383
+   },
+   "gate": "F4B/combined_trace_is_consistent",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     17,
+     18
+    ],
+    1.35
+   ],
+   "gate": "F4B/3_3_excess_replicated_in_both_batches",
+   "ok": true
+  },
+  {
+   "detail": {
+    "3,-1": {
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "size": 540,
+     "trace": 3
+    },
+    "3,3": {
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "size": 1620,
+     "trace": 3
+    }
+   },
+   "gate": "F4B/composition_3_3_is_4_5_2_1_5_not_the_witness_class",
+   "ok": true
+  },
+  {
+   "detail": [
+    0.144,
+    0.119,
+    0.0942,
+    0.071
+   ],
+   "gate": "F4B/tv_sequence_decreasing_144_119_094_071",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 194,
+ "gates_total": 202,
  "incidence": {
   "collision": [
    {

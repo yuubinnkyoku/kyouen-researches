@@ -680,6 +680,56 @@ def gate_lines_verification():
             "signature_unique": d["signature_unique_count"]}
 
 
+def gate_f4b():
+    """Independent F_4 re-sample, combined N=831 stats, and the (3,3) label correction (K2909)."""
+    import json
+    with open(os.path.join(OUT, "census_f4b.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "bucket_residuals.json"), encoding="utf-8") as fh:
+        r = json.load(fh)
+    with open(os.path.join(OUT, "census_compare.json"), encoding="utf-8") as fh:
+        c = json.load(fh)["by_q"]
+    gate("F4B/batch2_tried_600_smooth_425",
+         d["tried"] == 600 and d["smooth"] == 425 and d["unexpected"] == 0,
+         {"tried": d["tried"], "smooth": d["smooth"]})
+    gate("F4B/batch2_15_buckets_21_classes",
+         d["buckets_seen"] == 15 and d["classes_in_seen_buckets"] == 21,
+         [d["buckets_seen"], d["classes_in_seen_buckets"]])
+    b = r["f4_batches"]
+    gate("F4B/homogeneous_with_batch1",
+         b["chi2"] == 15.56 and b["df"] == 14 and b["batch1_N"] == 406
+         and b["batch2_N"] == 425,
+         {"chi2": b["chi2"], "df": b["df"]})
+    cb = r["f4_combined"]
+    gate("F4B/combined_831_tv_0.0942_chi2_41.7_rejects",
+         cb["tv"] == 0.0942 and cb["chi2"] == 41.7 and cb["N"] == 831
+         and cb["p_tv"] == 0.0 and cb["p_chi2"] == 0.02,
+         {k: cb[k] for k in ("N", "tv", "chi2", "p_tv", "p_chi2")})
+    ct = r["f4_combined_trace"]
+    gate("F4B/combined_trace_is_consistent",
+         ct["tv"] == 0.0383 and ct["chi2"] == 8.4 and ct["p_tv"] == 0.1373
+         and ct["p_chi2"] == 0.2875,
+         {k: ct[k] for k in ("tv", "chi2", "p_tv", "p_chi2")})
+    gate("F4B/3_3_excess_replicated_in_both_batches",
+         b["per_bucket"]["3,3"] == [17, 18] and cb["ratio"]["3,3"] == 1.35,
+         [b["per_bucket"]["3,3"], cb["ratio"]["3,3"]])
+    comp = r["composition"]
+    c33 = comp["3,3"][0]
+    cm1 = comp["3,-1"][0]
+    gate("F4B/composition_3_3_is_4_5_2_1_5_not_the_witness_class",
+         c33["cycle_type"] == [4, 4, 4, 4, 4, 2, 1, 1, 1, 1, 1] and c33["size"] == 1620
+         and c33["trace"] == 3
+         and cm1["cycle_type"] == [4, 4, 4, 4, 4, 4, 1, 1, 1] and cm1["size"] == 540,
+         {"3,3": c33, "3,-1": cm1})
+    seq = [c["2"]["tv"], c["3"]["tv"], cb["tv"], c["5"]["tv"]]
+    gate("F4B/tv_sequence_decreasing_144_119_094_071",
+         seq == [0.144, 0.119, 0.0942, 0.071], seq)
+    return {"batch2_N": d["smooth"], "homogeneity_chi2": b["chi2"],
+            "combined_tv": cb["tv"], "combined_chi2": cb["chi2"],
+            "combined_p_tv": cb["p_tv"], "trace_p_tv": ct["p_tv"],
+            "tv_sequence": seq}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1185,6 +1235,7 @@ def main():
     census5_out = gate_census_f5()
     trace_out = gate_trace_census()
     lines_out = gate_lines_verification()
+    f4b_out = gate_f4b()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1237,6 +1288,7 @@ def main():
         "census_f5": census5_out,
         "trace_census": trace_out,
         "lines_verification": lines_out,
+        "f4_second_batch": f4b_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -787,6 +787,61 @@ class LinesVerificationTests(unittest.TestCase):
         self.assertEqual(sum(1 for c in sig if c["trace"] == -1), 1)
 
 
+class F4SecondBatchTests(unittest.TestCase):
+    """Independent F_4 re-sample, combined stats and the (3,3) label correction (K2909)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "census_f4b.json"), encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        with open(os.path.join(HERE, "output", "bucket_residuals.json"), encoding="utf-8") as fh:
+            cls.r = json.load(fh)
+        with open(os.path.join(HERE, "output", "census_compare.json"), encoding="utf-8") as fh:
+            cls.c = json.load(fh)["by_q"]
+
+    def test_batch2_600_tried_425_smooth(self):
+        self.assertEqual(self.d["tried"], 600)
+        self.assertEqual(self.d["smooth"], 425)
+        self.assertEqual(self.d["buckets_seen"], 15)
+        self.assertEqual(self.d["classes_in_seen_buckets"], 21)
+
+    def test_homogeneous_with_batch1(self):
+        b = self.r["f4_batches"]
+        self.assertEqual(b["chi2"], 15.56)
+        self.assertEqual(b["df"], 14)
+
+    def test_combined_rejects_size_proportional(self):
+        cb = self.r["f4_combined"]
+        self.assertEqual(cb["N"], 831)
+        self.assertEqual(cb["tv"], 0.0942)
+        self.assertEqual(cb["chi2"], 41.7)
+        self.assertEqual(cb["p_tv"], 0.0)
+        self.assertEqual(cb["p_chi2"], 0.02)
+
+    def test_combined_trace_is_consistent(self):
+        ct = self.r["f4_combined_trace"]
+        self.assertEqual(ct["tv"], 0.0383)
+        self.assertEqual(ct["p_tv"], 0.1373)
+
+    def test_3_3_excess_replicated(self):
+        b = self.r["f4_batches"]
+        self.assertEqual(b["per_bucket"]["3,3"], [17, 18])
+        self.assertEqual(self.r["f4_combined"]["ratio"]["3,3"], 1.35)
+
+    def test_3_3_is_not_the_witness_class(self):
+        c33 = self.r["composition"]["3,3"][0]
+        cm1 = self.r["composition"]["3,-1"][0]
+        self.assertEqual(c33["cycle_type"], [4, 4, 4, 4, 4, 2, 1, 1, 1, 1, 1])
+        self.assertEqual(c33["size"], 1620)
+        self.assertEqual(cm1["cycle_type"], [4, 4, 4, 4, 4, 4, 1, 1, 1])
+        self.assertEqual(cm1["size"], 540)
+
+    def test_tv_sequence(self):
+        seq = [self.c["2"]["tv"], self.c["3"]["tv"],
+               self.r["f4_combined"]["tv"], self.c["5"]["tv"]]
+        self.assertEqual(seq, [0.144, 0.119, 0.0942, 0.071])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
