@@ -1,4 +1,4 @@
-# claim: 2145z fast lane — e20 closed form (twentieth-order crossing constant, K2798) STAKED
+# claim: 2145z fast lane — e20 closed form (twentieth-order crossing constant, K2798) CLOSED
 
 - status: CLOSED (2026-12-21 2145z session — published as K2798;
   staked 2026-12-21T21:51Z)
