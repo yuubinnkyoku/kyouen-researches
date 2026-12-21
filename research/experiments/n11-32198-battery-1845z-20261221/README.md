@@ -14,14 +14,13 @@ From-scratch start; claim pushed before measurement
 - Machine-checked at staging (from the published CSV, not by hand): 59 keys,
   0 duplicate key ids, 0 duplicate keys, 0 1500z winchild keys. Mean legal
   99.4746 (min 84, max 107).
-- Dual-service keys disclosed (3): 930538 (also serves 32595, viable_rank 89,
-  unclaimed, no partner battery in flight), 930859 (also serves 32858,
+- Dual-service keys disclosed (3): 930538 (also serves 32595, viable_rank
+  89, unclaimed, no partner battery in flight), 930859 (also serves 32858,
   COMPLETE 0845z 2026-12-19) and 886915 (also serves 30208, in flight under
-  the 1850z takeover session; 886915 was already measured LOSS(2) two-impl
-  @15M in the 30208 battery ck1). Per the 29892 dual-service convention all
-  three are re-measured in this battery so the class-32198 raw set stays
-  self-contained; the 886915 re-measurement doubles as a cross-battery
-  determinism check (node-exact expected).
+  the 1850z takeover session at staging; 886915 was already measured LOSS(2)
+  two-impl @15M in the 30208 battery ck1). Per the 29892 dual-service
+  convention all three were re-measured in this battery so the class-32198
+  raw set stays self-contained.
 
 ## Protocol (unchanged n11 lane convention)
 
@@ -50,8 +49,31 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (1845z session; k18cal START PASS 18:44:50Z, measurement
-  launched from priority 13 = 930538).**
-- Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+- **COMPLETE 4/59 STOP_AT_WIN (1845z session; k18cal START 18:44:50Z /
+  END 18:58:59Z both PASS; measurement 18:45:54Z-18:55:25Z elapsed=571s,
+  maxpar=2, kill 0; budget stop not reached).**
+- WIN child (two-impl, adoption-pending): **930859** (gate 4/4 WIN(1)
+  6,805,957 @15M node-exact; third A/B @15M WIN(1) 8,087,130/4,261,558
+  pair-identical clean). STOP_FIRST_WIN fired at 930859 18:53:19Z.
+- Post-stop in-flight completions disclosed (both launched before the stop
+  marker appeared, in the known stop-marker race window): 886915 LOSS(2)
+  two-impl @15M (gate 4/4 node-exact 4,295,317; third A/B pair-identical
+  4,958,194/2,793,795 ttOverwrites=907133 clean) and 930208 LOSS(2)
+  two-impl @15M (gate 4/4 node-exact 3,774,218; third A/B pair-identical
+  4,368,876/2,380,932 clean). 930538 LOSS(2) two-impl @15M (gate 4/4
+  node-exact 3,047,831; third A/B pair-identical 3,547,252/1,905,049
+  clean) completed before the stop marker.
+- **Cross-battery determinism check (886915, dual-service with the 30208
+  battery): node-exact PASS** — gate 4/4 result=2 nodes=4,295,317 and third
+  A/B result=2 4,958,194/2,793,795 ttOverwrites=907133 identical to the
+  published 30208 battery ck1 raws (fresh-cold re-measurement on a separate
+  host instance, different wall times).
+- Verdict CSV: output/costchild-verdict-32198.csv (4 rows, 0 gate==third
+  mismatches, 0 pair mismatches; builder deterministic
+  md5 690518f3cbf734eeb4507e47d237df14 on both runs). Merged raws:
+  16 gate rows / 8 third rows. Gate node sum 71,693,292
+  (resolving-pass sum 17,963,323).
+- Verdicts are NOT consumed. Every row is adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's only (WIN-excluded
+  projection candidate under ifadopted_r6).
 - 11x11 empty board: UNKNOWN (unchanged).
