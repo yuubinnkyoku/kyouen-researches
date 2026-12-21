@@ -39,20 +39,25 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- IN PROGRESS (2330z session). k18cal START PASS at 23:29:05Z
-  (output/raw/raw-k18cal-gate.txt 2 passes node-exact, pin match;
-  output/raw/raw-k18cal-third.txt pin match ttOverwrites=66792).
-- ck1 (00:1xZ): 7/59 done, STOP_AT_WIN fired. Measured keys:
-  353108 LOSS(2) two-impl @15M (gate 4/4 node-exact 6,381,061; third A/B
-  pair-identical 7,551,766), 438596 LOSS(2) (5,680,438 / 6,707,329),
-  **546106 WIN(1) two-impl @30M** (gate 4/4 INDET @15M -> 30M battery 4/4
-  WIN node-exact 16,906,252; third A/B pair-identical WIN 20,343,948 /
-  10,376,286) - first WIN, STOP_FIRST_WIN at 00:10:30Z, 628063 LOSS(2),
-  734198 LOSS(2), 811924 LOSS(2), 867567 LOSS(2). In-flight workers
-  (901174, 921919) run to completion per the lane convention; their rows
-  are included when done. Class 34934 WIN-excluded projection via WIN
-  child 546106 (adjudication is the chain owner's only; verdicts are NOT
-  consumed).
+- **COMPLETE 9/59 STOP_AT_WIN (2330z session, closed 00:2xZ).**
+- k18cal START PASS at 23:29:05Z and END PASS at 00:19:59Z (both brackets
+  node-exact on the lane pins: gate `88,0,15000000,2,2794769` 2 passes,
+  third `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- Measured keys (9): 353108 LOSS(2) two-impl @15M (gate 4/4 node-exact
+  6,381,061; third A/B pair-identical 7,551,766), 438596 LOSS(2)
+  (5,680,438 / 6,707,329), **546106 WIN(1) two-impl @30M** (gate 4/4 INDET
+  @15M -> 30M battery 4/4 WIN node-exact 16,906,252; third A/B
+  pair-identical WIN 20,343,948 / 10,376,286) - first WIN, STOP_FIRST_WIN
+  at 00:10:30Z, 628063 LOSS(2) (8,066,148 / 9,521,656), 734198 LOSS(2)
+  (4,552,599 / 5,308,554), 811924 LOSS(2) (5,573,165 / 6,555,576),
+  867567 LOSS(2) (4,651,414 / 5,433,963), 901174 LOSS(2) (9,186,542 /
+  10,847,067, in-flight worker completed after the stop marker), 921919
+  LOSS(2) (5,675,363 / 6,694,853, in-flight worker completed after the
+  stop marker). 0 INDET-unresolved, 0 legal mismatch, 0 gate==third
+  verdict mismatch, 0 third pair mismatch (verdict CSV 9 rows,
+  builder deterministic, md5 82979e8a58a0055d4c1f501e87ab44e5).
+- **Class 34934 WIN-excluded projection via WIN child 546106** (under
+  ifadopted_r6; adjudication is the chain owner's only).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
