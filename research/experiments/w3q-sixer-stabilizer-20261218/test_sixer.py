@@ -749,6 +749,44 @@ class TraceCensusTests(unittest.TestCase):
             self.assertEqual(self.d["by_q"][q]["obs"].get("7", 0), 0)
 
 
+class LinesVerificationTests(unittest.TestCase):
+    """Direct 27-line count check of the F_3 witnesses (K2908)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "lines_verification.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_total_lines_match_gauss_binomial(self):
+        self.assertEqual(self.d["total_lines"], self.d["gauss_binom"])
+        self.assertEqual(self.d["total_lines"]["27"], 552610)
+
+    def test_fermat_sanity(self):
+        self.assertEqual(self.d["sanity"]["fermat_lines_F4"], 27)
+        self.assertEqual(self.d["sanity"]["fermat_lines_F2"], 7)
+
+    def test_w1_lines_3_3_3(self):
+        w1 = self.d["witnesses"]["w1"]
+        self.assertEqual(w1["lines"], {"3": 3, "9": 3, "27": 3})
+        self.assertTrue(w1["match"])
+
+    def test_w2_lines_0_0_3(self):
+        w2 = self.d["witnesses"]["w2"]
+        self.assertEqual(w2["lines"], {"3": 0, "9": 0, "27": 3})
+        self.assertTrue(w2["match"])
+
+    def test_fix_signature_3_3_3_unique(self):
+        sig = self.d["signature_classes"]["3,3,3"]
+        self.assertEqual(len(sig), 1)
+        self.assertEqual(sig[0]["trace"], 3)
+
+    def test_fix_signature_0_0_3_four_classes(self):
+        sig = self.d["signature_classes"]["0,0,3"]
+        self.assertEqual(len(sig), 4)
+        self.assertEqual(sum(1 for c in sig if c["trace"] == -1), 1)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

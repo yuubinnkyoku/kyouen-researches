@@ -2954,10 +2954,129 @@
    "detail": 5.03,
    "gate": "TRACE/two_F5_samples_are_homogeneous",
    "ok": true
+  },
+  {
+   "detail": {
+    "2": 35,
+    "27": 552610,
+    "3": 130,
+    "4": 357,
+    "9": 7462
+   },
+   "gate": "LINES/total_lines_match_gauss_binomial",
+   "ok": true
+  },
+  {
+   "detail": {
+    "fermat_lines_F2": 7,
+    "fermat_lines_F4": 27
+   },
+   "gate": "LINES/fermat_over_F4_has_27_lines_and_over_F2_7",
+   "ok": true
+  },
+  {
+   "detail": {
+    "27": 3,
+    "3": 3,
+    "9": 3
+   },
+   "gate": "LINES/w1_lines_are_3_3_3_and_match_the_cycle_type",
+   "ok": true
+  },
+  {
+   "detail": {
+    "27": 3,
+    "3": 0,
+    "9": 0
+   },
+   "gate": "LINES/w2_lines_are_0_0_3_and_match_the_cycle_type",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "size": 540,
+     "trace": 3
+    }
+   ],
+   "gate": "LINES/fix_signature_3_3_3_is_unique_to_the_witness_class",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "size": 4320,
+     "trace": 1
+    },
+    {
+     "cycle_type": [
+      12,
+      12,
+      3
+     ],
+     "order": 12,
+     "size": 4320,
+     "trace": 0
+    },
+    {
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "size": 720,
+     "trace": 2
+    },
+    {
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "size": 1440,
+     "trace": -1
+    }
+   ],
+   "gate": "LINES/fix_signature_0_0_3_has_four_classes_with_one_trace_minus_1",
+   "ok": true
+  },
+  {
+   "detail": [
+    19,
+    15
+   ],
+   "gate": "LINES/signature_partition_of_25_classes",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 187,
+ "gates_total": 194,
  "incidence": {
   "collision": [
    {
@@ -4260,6 +4379,20 @@
     "trace": -1
    }
   ]
+ },
+ "lines_verification": {
+  "signature_total": 19,
+  "signature_unique": 15,
+  "w1_lines": {
+   "27": 3,
+   "3": 3,
+   "9": 3
+  },
+  "w2_lines": {
+   "27": 3,
+   "3": 0,
+   "9": 0
+  }
  },
  "orbits": [
   {

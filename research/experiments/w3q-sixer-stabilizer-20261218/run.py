@@ -643,6 +643,43 @@ def gate_trace_census():
             "t3_ratio": ratios_t3, "homogeneity_chi2": round(chi, 2)}
 
 
+def gate_lines_verification():
+    """Direct 27-line count check of the F_3 witnesses (K2908)."""
+    import json
+    with open(os.path.join(OUT, "lines_verification.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("LINES/total_lines_match_gauss_binomial",
+         d["total_lines"] == d["gauss_binom"],
+         d["total_lines"])
+    gate("LINES/fermat_over_F4_has_27_lines_and_over_F2_7",
+         d["sanity"]["fermat_lines_F4"] == 27 and d["sanity"]["fermat_lines_F2"] == 7,
+         d["sanity"])
+    w1 = d["witnesses"]["w1"]
+    w2 = d["witnesses"]["w2"]
+    gate("LINES/w1_lines_are_3_3_3_and_match_the_cycle_type",
+         w1["lines"] == {"3": 3, "9": 3, "27": 3} and w1["match"] is True,
+         w1["lines"])
+    gate("LINES/w2_lines_are_0_0_3_and_match_the_cycle_type",
+         w2["lines"] == {"3": 0, "9": 0, "27": 3} and w2["match"] is True,
+         w2["lines"])
+    sig = d["signature_classes"]
+    gate("LINES/fix_signature_3_3_3_is_unique_to_the_witness_class",
+         len(sig["3,3,3"]) == 1 and sig["3,3,3"][0]["trace"] == 3
+         and sig["3,3,3"][0]["order"] == 4,
+         sig["3,3,3"])
+    gate("LINES/fix_signature_0_0_3_has_four_classes_with_one_trace_minus_1",
+         len(sig["0,0,3"]) == 4
+         and sum(1 for c in sig["0,0,3"] if c["trace"] == -1) == 1,
+         sig["0,0,3"])
+    gate("LINES/signature_partition_of_25_classes",
+         d["signature_total_signatures"] == 19 and d["signature_unique_count"] == 15
+         and sum(len(v) for v in sig.values()) == 25,
+         [d["signature_total_signatures"], d["signature_unique_count"]])
+    return {"w1_lines": w1["lines"], "w2_lines": w2["lines"],
+            "signature_total": d["signature_total_signatures"],
+            "signature_unique": d["signature_unique_count"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1147,6 +1184,7 @@ def main():
     census4_out = gate_census_f4()
     census5_out = gate_census_f5()
     trace_out = gate_trace_census()
+    lines_out = gate_lines_verification()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1198,6 +1236,7 @@ def main():
         "census_f4": census4_out,
         "census_f5": census5_out,
         "trace_census": trace_out,
+        "lines_verification": lines_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
