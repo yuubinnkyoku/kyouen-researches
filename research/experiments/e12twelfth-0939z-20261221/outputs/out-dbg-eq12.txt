@@ -1,0 +1,65 @@
+=== rest(j) = j^12*(T_lo(x_trunc10)-1), e12 = rest/G' (Richardson) ===
+-- prec62 (valid j <~ 1e4):
+  j=    1000: rest=-17.477529  e12_raw=+234.926316
+  j=   10000: rest=-17.531995  e12_raw=+235.658433
+  rich(1e3,1e4): e12 = +235.73977916
+-- prec130:
+  j=   10000000: rest=-17.53805665  e12_raw=+235.73991189
+  j=  100000000: rest=-17.53806211  e12_raw=+235.73998531
+  j= 1000000000: rest=-17.53806266  e12_raw=+235.73999266
+  j= 2000000000: rest=-17.53806269  e12_raw=+235.73999306
+  rich(1e7,1e8):  e12 = +235.7399934726
+  rich(1e8,1e9):  e12 = +235.7399934726
+  rich(1e9,2e9):  e12 = +235.7399934726
+  closed form e12 = +235.7399934726
+
+=== Newton e12_j at prec130 (end-to-end; deviation = e13/j) ===
+  j=   10000000: e12_j = +235.73994668  (closed +235.73999347, diff -4.68e-05)
+  j=  100000000: e12_j = +235.73998879  (closed +235.73999347, diff -4.68e-06)
+  j= 1000000000: e12_j = +235.73999300  (closed +235.73999347, diff -4.68e-07)
+
+=== first e13 estimate (e13_j at prec130) ===
+  j=   10000000: e13_j = -467.8943
+  j=  100000000: e13_j = -467.8944
+  j= 1000000000: e13_j = -467.8944
+
+=== display-formula literal re-code (validates substitution algebra) ===
+  display-form e12 = +235.739993472601
+  D-form      e12 = +235.739993472601
+  |diff| = 1.41e-59
+  prec130 D-form vs prec62 D-form |diff| = 3.63e-56
+
+=== cross-validation vs K2771 (independent routes) ===
+-- my prec130 constants vs K2771 published constants (prefix match):
+  gamma : PASS  (my prec130: 0.9399008873754018863276660999749214370305777480632493329548...)
+  delta : PASS  (my prec130: -1.286212071467741006954506639716712351819858714613912137645...)
+  E4    : PASS  (my prec130: 1.9357585188332613287586244979242837274891261655393655152192...)
+  E5    : PASS  (my prec130: -3.130081125101938496044238453228439089098128298757694904231...)
+  E6    : PASS  (my prec130: 5.3378681382206101487107979926387324541517450425140436159872...)
+  E7    : PASS  (my prec130: -9.472127500279982554967859060418285814060094692605124242576...)
+  E8    : PASS  (my prec130: 17.325808578744591702471047342654115919519151924994389289133...)
+  E9    : PASS  (my prec130: -32.45049447913338615975516765177756497278272239626535848993...)
+  E10   : PASS  (my prec130: 61.939298222635166077972410126213239141528279761914018720389...)
+  E11   : PASS  (my prec130: -120.0647373512116855185853881626660973041604810240626302722...)
+  constants cross-validation: PASS
+-- my prec130 closed-form e12 vs recorded observation +235.7400(4pt flat):
+  mine (prec130 D-form): +235.7399934726
+  recorded (K2771)    : +235.7400
+  |diff| = 6.53e-06  -> PASS
+-- my prec130 closed-form e11 vs K2771 published e11:
+  |diff| = 2.722e-52  (must be < 1e-51: 56-digit truncation tail)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  GAMMA : prec130 - prec62 = -5.5685e-58
+  DELTA : prec130 - prec62 = +1.6105e-58
+  E4    : prec130 - prec62 = -2.6908e-58
+  E5    : prec130 - prec62 = +3.8587e-58
+  E6    : prec130 - prec62 = -5.1380e-58
+  E7    : prec130 - prec62 = +5.6435e-58
+  E8    : prec130 - prec62 = -3.7000e-58
+  E9    : prec130 - prec62 = -6.7678e-58
+  E10   : prec130 - prec62 = +4.0212e-57
+  E11   : prec130 - prec62 = -1.3086e-56
+  E12   : prec130 - prec62 = +3.6292e-56
+  (in-run prec62 arithmetic noise; extends the K2771 table)
+DBG-EQ12: PASS
