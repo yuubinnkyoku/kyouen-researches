@@ -928,6 +928,43 @@ class F3SecondBatchTests(unittest.TestCase):
         self.assertLess(self.t["4"]["exact"]["tv"], self.t["4"]["proportional"]["tv"])
 
 
+class DasConsistencyTests(unittest.TestCase):
+    """Smooth-form fraction and q=3 trace after batch 2 (K2912)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "das_consistency_checks.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_smooth_fraction_within_one_sigma(self):
+        sf = self.d["smooth_fraction"]
+        for q in "2345":
+            self.assertLess(abs(sf[q]["z"]), 1.0)
+
+    def test_smooth_fraction_values(self):
+        sf = self.d["smooth_fraction"]
+        self.assertEqual([sf[q]["obs_frac"] for q in "2345"],
+                         [0.3009, 0.5642, 0.6925, 0.7489])
+        self.assertEqual(sf["2"]["pred"], 0.307617)
+
+    def test_predicted_q2_smooth_count(self):
+        sf = self.d["smooth_fraction"]
+        self.assertEqual(sf["2"]["pred_count"], 322560)
+        self.assertEqual(sf["2"]["total"], 1048576)
+
+    def test_q3_trace_batch2_fits(self):
+        qt = self.d["q3_trace"]
+        self.assertEqual(qt["batch1"]["p_tv"], 0.007)
+        self.assertEqual(qt["batch2"]["p_tv"], 0.473)
+        self.assertEqual(qt["combined"]["p_tv"], 0.643)
+
+    def test_q3_trace_combined_beats_proportional(self):
+        qt = self.d["q3_trace"]
+        self.assertEqual(qt["combined"]["tv"], 0.0174)
+        self.assertEqual(qt["combined_prop"]["tv"], 0.0347)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -820,6 +820,35 @@ def gate_f3b_and_trace():
             "q7_exact_tv": t["7"]["exact"]["tv"], "q7_exact_p_tv": t["7"]["exact"]["p_tv"]}
 
 
+def gate_das_consistency():
+    """Smooth-form fraction and q=3 trace after batch 2 (K2912)."""
+    import json
+    with open(os.path.join(OUT, "das_consistency_checks.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    sf = d["smooth_fraction"]
+    gate("DASCHK/smooth_fraction_matches_at_all_four_q",
+         all(abs(sf[q]["z"]) < 1.0 for q in "2345"),
+         {q: sf[q]["z"] for q in "2345"})
+    gate("DASCHK/smooth_fraction_values",
+         [sf[q]["obs_frac"] for q in "2345"] == [0.3009, 0.5642, 0.6925, 0.7489]
+         and [sf[q]["pred"] for q in "2345"] == [0.307617, 0.5636, 0.689435, 0.760637],
+         {q: [sf[q]["obs_frac"], sf[q]["pred"]] for q in "2345"})
+    gate("DASCHK/predicted_smooth_count_at_q2_is_322560_of_1048576",
+         sf["2"]["pred_count"] == 322560 and sf["2"]["total"] == 1048576,
+         [sf["2"]["pred_count"], sf["2"]["total"]])
+    qt = d["q3_trace"]
+    gate("DASCHK/q3_trace_batch2_fits_and_combined_643",
+         qt["batch1"]["p_tv"] == 0.007 and qt["batch2"]["p_tv"] == 0.473
+         and qt["combined"]["p_tv"] == 0.643,
+         {k: qt[k]["p_tv"] for k in ("batch1", "batch2", "combined")})
+    gate("DASCHK/q3_trace_combined_beats_proportional",
+         qt["combined"]["tv"] == 0.0174 and qt["combined_prop"]["tv"] == 0.0347
+         and qt["combined"]["p_tv"] > qt["combined_prop"]["p_tv"],
+         [qt["combined"]["tv"], qt["combined_prop"]["tv"]])
+    return {"smooth_z": {q: sf[q]["z"] for q in "2345"},
+            "q3_trace_combined_p": qt["combined"]["p_tv"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1328,6 +1357,7 @@ def main():
     f4b_out = gate_f4b()
     das_out = gate_das()
     f3b_out = gate_f3b_and_trace()
+    dasc_out = gate_das_consistency()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1383,6 +1413,7 @@ def main():
         "f4_second_batch": f4b_out,
         "das_exact": das_out,
         "f3_second_batch": f3b_out,
+        "das_consistency": dasc_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

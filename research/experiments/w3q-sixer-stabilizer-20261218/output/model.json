@@ -1055,6 +1055,15 @@
    -1
   ]
  },
+ "das_consistency": {
+  "q3_trace_combined_p": 0.643,
+  "smooth_z": {
+   "2": -0.68,
+   "3": 0.06,
+   "4": 0.23,
+   "5": -0.83
+  }
+ },
  "das_exact": {
   "exact": {
    "2": 0.0473,
@@ -3415,10 +3424,67 @@
    },
    "gate": "TRACEDAS/q3_trace_remains_borderline",
    "ok": true
+  },
+  {
+   "detail": {
+    "2": -0.68,
+    "3": 0.06,
+    "4": 0.23,
+    "5": -0.83
+   },
+   "gate": "DASCHK/smooth_fraction_matches_at_all_four_q",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": [
+     0.3009,
+     0.307617
+    ],
+    "3": [
+     0.5642,
+     0.5636
+    ],
+    "4": [
+     0.6925,
+     0.689435
+    ],
+    "5": [
+     0.7489,
+     0.760637
+    ]
+   },
+   "gate": "DASCHK/smooth_fraction_values",
+   "ok": true
+  },
+  {
+   "detail": [
+    322560,
+    1048576
+   ],
+   "gate": "DASCHK/predicted_smooth_count_at_q2_is_322560_of_1048576",
+   "ok": true
+  },
+  {
+   "detail": {
+    "batch1": 0.007,
+    "batch2": 0.473,
+    "combined": 0.643
+   },
+   "gate": "DASCHK/q3_trace_batch2_fits_and_combined_643",
+   "ok": true
+  },
+  {
+   "detail": [
+    0.0174,
+    0.0347
+   ],
+   "gate": "DASCHK/q3_trace_combined_beats_proportional",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 221,
+ "gates_total": 226,
  "incidence": {
   "collision": [
    {
