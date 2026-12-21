@@ -43,6 +43,12 @@ artifacts:
 - path: research/experiments/cmax-reduction-0140z-20261221/outputs/asym-results.txt
   role: verification-output
   note: 追補の最終実行出力（決定的・md5 2362183c6e597db8dad08c02870969d4）
+- path: research/experiments/cmax-reduction-0140z-20261221/second.js
+  role: verification-script
+  note: 追補2 第2次交点定数用。mode 0: 閉形式+収束表 / 1: D/dropHi→実gap定数 / 2: 整数gapチェック（決定的・2回実行 byte 一致）
+- path: research/experiments/cmax-reduction-0140z-20261221/outputs/second-results.txt
+  role: verification-output
+  note: 追補2の最終実行出力（決定的・md5 2fe9cb4003e2c840740682e927bc9e51）
 ---
 
 ## 概要
@@ -194,3 +200,36 @@ T_lo−T_hi = O(1/k)（K2754）と同一 F 収束から O(1) gap は自然。
 **残る次課題（更新）**: (1) の (a)(b) は不変。第2次定数の決定
 （K_lo′−α\*j ≈ 6.9 の O(1) 有界性の証明と閉形式・摂動展開の次項）。
 gap ∈ {0,1} の全称化。
+
+## 追補2（2026-12-21 0140z 第5成果・同セッション）: 第2次交点定数の閉形式
+
+第2次定数が閉形式で完全決定された（追補1の残課題をクローズ）。
+
+**第2次展開** [PROVED・漸近展開]: k = α\*j+c（c 固定・j → ∞）で
+T_lo = F(t\*)+(t\*/j)G(c)+O(1/j²)・T_hi = F(t\*)+(t\*/j)G_hi(c)+O(1/j²)。
+G・G_hi は c の一次関数で、交点定数は G(c₀) = 0・G_hi(chi0) = 0 の根。
+
+1. **chi0 = α\*+1 が厳密に成立** [PROVED・三角恒等式]:
+   √2+4cos(π/4+t\*)sin t\* = 2sin(π/4+2t\*)（恒等式）により約分されて
+   **K_hi(j) = α\*(j+1)+1+O(1/j)**。出生点の閉形式が異常に綺麗。
+   数値: j=10⁷ で実交点 5.383786431 vs 閉形式 5.383785949（誤差 4.8e-7）。
+2. **c₀ = α\*+3/4+α\*sin(π/4+t\*)cos t\*/(2sin(π/4+2t\*)) ≈ 7.081159000**
+   [PROVED・漸近]: **K_lo′(j) = α\*j+c₀+O(1/j)**。
+   数値: j=10⁷ で実交点 7.081159403（誤差 4.0e-7・O(1/j) ✓）。
+   （追補1で観測した「K_lo′−α\*j ≈ 6.9」の揺れは frac(α\*j) による。
+   実交点は 7.081 で K_lo′ = ⌊α\*j+7.081⌋。）
+3. **実gap定数 1.697373051 = mode-4 の「D/dropHi ≈ 1.70」の正体** [PROVED]:
+   G−G_hi が c 非依存（両曲線は O(1/j) で平行）なので交点の実gap =
+   D/|slope| = c₀−chi0 = α\*·sin(π/4+t\*)cos t\*/(2sin(π/4+2t\*))−1/4 が厳密に成立。
+   D/dropHi は j=25600 で 1.697377 → 1.697373 へ収束。
+4. **整数gap K_lo′−K_hi ∈ {0,1} の機構** [PROVED（大 j）+ COMPUTED j≤400]:
+   実gap 1.697 ∈ (1,2) の floor/ceil 圧縮（K_lo′ = ⌊x+c₀⌋・
+   K_hi = ⌊x+chi0⌋+1 ⟹ gap = ⌊x+c₀⌋−⌊x+chi0⌋−1 ∈ {0,1}）。
+   分布 {0: 118, 1: 282}。
+
+**帰結**: c_max(j) ≈ (α\*/2)j+c₀/2−1 ≈ 2.191893j+2.54。
+F_j 族の出生・最大・gap が全て t\* = (π/4+asin(1−√2))/2 だけで書ける
+閉形式で決定された（追補1・2で次課題2と「第2次定数」をクローズ）。
+
+残る次課題（更新2）: (1)(a) window-cover の全 j 証明・(b) k > K_lo′ 側
+等号の全称証明。第3次展開（O(1/j) 項の閉形式）。
