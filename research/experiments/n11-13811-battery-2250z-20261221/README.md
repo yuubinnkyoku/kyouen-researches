@@ -46,8 +46,24 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (2250z session; k18cal START bracket, measurement launched
-  from priority 1 = 29727).**
+- **COMPLETE 5/58 STOP_AT_WIN (2250z session, closed 23:16:36Z, elapsed 814s
+  wall).** k18cal START bracket PASS (gate pp1/pp2 node-exact 2794769 @15M,
+  third 3206199/1825665 ttOv=66792, all pins match). Slice1 measured 5 keys
+  in published priority order (29727, 251002, 144007, 221274, 474845) and
+  stopped at the first WIN: key 221274 (priority 4, dual-service also
+  serving class 6271) measured WIN by both engines (gate 4/4 result=1
+  node-exact 4794086; third A/B pair-identical result=1 5542846/3110038
+  ttOv=1400222); stop-first-win marker written at 4/58 with 474845 already
+  in flight (it ran to completion: gate 4/4 result=2 node-exact 9713387,
+  third pair-identical result=2 11331409/5964010). k18cal END bracket PASS
+  after the terminal (same pins; unlike the 34917 STOP_AT_WIN closure the
+  END bracket was run here since wall budget remained).
+- costchild-verdict-13811.csv: 5 rows, 0 gate-vs-third verdict mismatches,
+  0 pair mismatches (all "identical"), deterministic across rebuilds.
+  audit-output.txt: 4 PASS; the one flagged row is the expected terminal
+  signature (221274 WIN-gate-row / WIN-third-row = the STOP_AT_WIN terminal
+  key).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+  adjudication is the chain owner's only. The 221274 WIN measurement is
+  adoption-pending, not an adjudicated verdict.
 - 11x11 empty board: UNKNOWN (unchanged).
