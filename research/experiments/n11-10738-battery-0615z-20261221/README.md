@@ -47,9 +47,9 @@ resume, COMPLETE 2/59 STOP_AT_WIN, WIN child 158676 two-impl, closure
 
 ## Status
 
-- **IN PROGRESS (11/59 published at ck2, 0 WIN).**
+- **IN PROGRESS (18/59 published at ck3, 0 WIN).**
 - Keys 348751/167027/378050/378063/378042/378043/378047/378044/378077/
-  378078/326204: all LOSS(2) two-impl @15M (gate 4/4 fresh-cold
+  378078/326204/331113/335966/340655/345185/351356/355126/358991: all LOSS(2) two-impl @15M (gate 4/4 fresh-cold
   node-exact; third A/B pair-identical; legal probes all match expected).
 - Dual-service cross-kit verification PASS (both keys node-exact against
   the partner batteries' published rows): 348751 gate 2,319,264 / third
