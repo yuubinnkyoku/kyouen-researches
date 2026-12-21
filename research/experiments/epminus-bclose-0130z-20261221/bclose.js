@@ -225,6 +225,37 @@ for (let j = 0; j <= 20; j++) {
   say('    [8] G_j crossing reproduces k_off(j) (same predicate, machine-consistent)');
 }
 
+// ---------- [9] PAIR-DOMINANCE (s-generalized ARM-DOMINANCE) ----------
+// For s >= 2, k >= 2j+2s+2 (both members valid, r2 strictly right of r1):
+//   h_lo(k-j-s-1) - h_lo(j+s) = 2 sin(u/4) sin((k-2j-2s-1)u) > 0
+//   h_hi(k-j-s-1) = h_hi(j+s)  (MIRROR pair: k-1-(k-j-s-1) = j+s)
+// Hence: right member (c = j+s+1) conditional => left member (s) conditional.
+{
+  let maxRes = 0, maxMirror = 0, violPos = 0, violImpl = 0, minDiff = Infinity, pairs = 0;
+  for (let j = 0; j <= 20; j++) for (let s = 2; s <= 6; s++) for (let k = 2 * j + 5; k <= 600; k++) {
+    const r1 = j + s, r2 = k - j - s - 1;
+    if (r2 < j + 2 || r2 > k - j - 3) continue;
+    const u = uOf(k);
+    const lhs = hlo(j, k, r2) - hlo(j, k, r1);
+    const rhs = 2 * Math.sin(u / 4) * Math.sin((k - 2 * j - 2 * s - 1) * u);
+    if (Math.abs(lhs - rhs) > maxRes) maxRes = Math.abs(lhs - rhs);
+    const dm = Math.abs(hhi(j, k, r2) - hhi(j, k, r1));
+    if (dm > maxMirror) maxMirror = dm;
+    if (k >= 2 * j + 2 * s + 2) {
+      pairs++;
+      if (!(lhs > 0)) violPos++;
+      if (lhs < minDiff) minDiff = lhs;
+      const rightCond = hlo(j, k, r2) < 0 && hhi(j, k, r2) > 0;
+      const leftCond = hlo(j, k, r1) < 0 && hhi(j, k, r1) > 0;
+      if (rightCond && !leftCond) violImpl++;
+    }
+  }
+  check('[9] PAIR-DOMINANCE identity (s=2..6, resid)', maxRes < 1e-14, 'max resid = ' + maxRes.toExponential(3));
+  check('[9] PAIR-DOMINANCE MIRROR pair h_hi equality', maxMirror < 1e-14, 'max |diff| = ' + maxMirror.toExponential(3));
+  check('[9] PAIR-DOMINANCE strict > 0 for k >= 2j+2s+2', violPos === 0, 'violations = ' + violPos + ', min diff = ' + minDiff.toExponential(3) + ', pairs = ' + pairs);
+  check('[9] right(c=j+s+1) conditional => left(s) conditional', violImpl === 0, 'violations = ' + violImpl);
+}
+
 say('');
 say('ALL ' + (allOK ? 'OK' : 'FAILED'));
 const out = L.join('\n') + '\n';
