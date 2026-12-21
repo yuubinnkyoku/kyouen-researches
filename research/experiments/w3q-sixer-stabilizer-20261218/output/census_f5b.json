@@ -1,0 +1,250 @@
+{
+ "buckets": [
+  {
+   "classes": [
+    {
+     "order": 4,
+     "size": 3240,
+     "trace": 1
+    },
+    {
+     "order": 8,
+     "size": 6480,
+     "trace": 1
+    }
+   ],
+   "expected": 84.6,
+   "observed": 103,
+   "t1": 1,
+   "t2": 3
+  },
+  {
+   "classes": [
+    {
+     "order": 3,
+     "size": 480,
+     "trace": 1
+    },
+    {
+     "order": 6,
+     "size": 4320,
+     "trace": 1
+    },
+    {
+     "order": 9,
+     "size": 5760,
+     "trace": 1
+    }
+   ],
+   "expected": 91.9,
+   "observed": 85,
+   "t1": 1,
+   "t2": 1
+  },
+  {
+   "classes": [
+    {
+     "order": 10,
+     "size": 5184,
+     "trace": 0
+    },
+    {
+     "order": 12,
+     "size": 4320,
+     "trace": 0
+    }
+   ],
+   "expected": 82.7,
+   "observed": 83,
+   "t1": 0,
+   "t2": 2
+  },
+  {
+   "classes": [
+    {
+     "order": 5,
+     "size": 5184,
+     "trace": 2
+    }
+   ],
+   "expected": 45.1,
+   "observed": 49,
+   "t1": 2,
+   "t2": 2
+  },
+  {
+   "classes": [
+    {
+     "order": 12,
+     "size": 4320,
+     "trace": 2
+    }
+   ],
+   "expected": 37.6,
+   "observed": 31,
+   "t1": 2,
+   "t2": 0
+  },
+  {
+   "classes": [
+    {
+     "order": 6,
+     "size": 1440,
+     "trace": 2
+    },
+    {
+     "order": 6,
+     "size": 1440,
+     "trace": 2
+    }
+   ],
+   "expected": 25.1,
+   "observed": 27,
+   "t1": 2,
+   "t2": 4
+  },
+  {
+   "classes": [
+    {
+     "order": 6,
+     "size": 1440,
+     "trace": -1
+    },
+    {
+     "order": 6,
+     "size": 1440,
+     "trace": -1
+    }
+   ],
+   "expected": 25.1,
+   "observed": 22,
+   "t1": -1,
+   "t2": 1
+  },
+  {
+   "classes": [
+    {
+     "order": 4,
+     "size": 1620,
+     "trace": 3
+    }
+   ],
+   "expected": 14.1,
+   "observed": 18,
+   "t1": 3,
+   "t2": 3
+  },
+  {
+   "classes": [
+    {
+     "order": 6,
+     "size": 2160,
+     "trace": 0
+    }
+   ],
+   "expected": 18.8,
+   "observed": 17,
+   "t1": 0,
+   "t2": 4
+  },
+  {
+   "classes": [
+    {
+     "order": 4,
+     "size": 540,
+     "trace": 3
+    }
+   ],
+   "expected": 4.7,
+   "observed": 6,
+   "t1": 3,
+   "t2": -1
+  },
+  {
+   "classes": [
+    {
+     "order": 6,
+     "size": 720,
+     "trace": 2
+    }
+   ],
+   "expected": 6.3,
+   "observed": 3,
+   "t1": 2,
+   "t2": -2
+  },
+  {
+   "classes": [
+    {
+     "order": 3,
+     "size": 240,
+     "trace": 4
+    }
+   ],
+   "expected": 2.1,
+   "observed": 2,
+   "t1": 4,
+   "t2": 4
+  },
+  {
+   "classes": [
+    {
+     "order": 2,
+     "size": 540,
+     "trace": 1
+    }
+   ],
+   "expected": 4.7,
+   "observed": 2,
+   "t1": 1,
+   "t2": 7
+  },
+  {
+   "classes": [
+    {
+     "order": 2,
+     "size": 270,
+     "trace": 3
+    }
+   ],
+   "expected": 2.3,
+   "observed": 1,
+   "t1": 3,
+   "t2": 7
+  },
+  {
+   "classes": [
+    {
+     "order": 4,
+     "size": 540,
+     "trace": -1
+    }
+   ],
+   "expected": 4.7,
+   "observed": 1,
+   "t1": -1,
+   "t2": 3
+  },
+  {
+   "classes": [
+    {
+     "order": 3,
+     "size": 80,
+     "trace": -2
+    }
+   ],
+   "expected": 0.7,
+   "observed": 1,
+   "t1": -2,
+   "t2": -2
+  }
+ ],
+ "buckets_possible": 19,
+ "buckets_seen": 16,
+ "classes_in_seen_buckets": 22,
+ "samples": 600,
+ "seconds": 1116.4,
+ "smooth": 451,
+ "tried": 600,
+ "unexpected": 0
+}

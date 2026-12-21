@@ -730,6 +730,50 @@ def gate_f4b():
             "tv_sequence": seq}
 
 
+def gate_das():
+    """The exact finite-q formula of Das (2020) against the censuses (K2910)."""
+    import json
+    with open(os.path.join(OUT, "das_exact_prediction.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("DAS/matched_all_25_classes", d["matched"] == 25 and d["unmatched"] == [],
+         d["unmatched"])
+    gate("DAS/sum_identity_holds", all(d["sum_identity"].values()), d["sum_identity"])
+    gate("DAS/zero_prob_classes_at_q2_match_the_F2_absent_ledger",
+         d["zero_q2_matches_ledger_missing"] is True and d["ledger_missing_count"] == 7,
+         d["ledger_missing_count"])
+    gate("DAS/zero_prob_class_counts_7_3_0_1",
+         [len(d["zero_prob_classes"][q]) for q in ("2", "3", "4", "5")] == [7, 3, 0, 1],
+         {q: len(d["zero_prob_classes"][q]) for q in ("2", "3", "4", "5")})
+    ex = d["by_q"]
+    gate("DAS/exact_tv_is_smaller_than_proportional_at_all_four_q",
+         all(ex[q]["exact"]["tv"] < ex[q]["proportional"]["tv"] for q in "2345"),
+         {q: [ex[q]["exact"]["tv"], ex[q]["proportional"]["tv"]] for q in "2345"})
+    gate("DAS/q2_exact_tv_0.0473_p_tv_0.377_vs_prop_0.1442",
+         ex["2"]["exact"]["tv"] == 0.0473 and ex["2"]["exact"]["p_tv"] == 0.377
+         and ex["2"]["proportional"]["tv"] == 0.1442,
+         [ex["2"]["exact"]["tv"], ex["2"]["exact"]["p_tv"]])
+    gate("DAS/q4_exact_tv_0.0596_p_tv_0.069_vs_prop_0.0942",
+         ex["4"]["exact"]["tv"] == 0.0596 and ex["4"]["exact"]["p_tv"] == 0.069
+         and ex["4"]["proportional"]["tv"] == 0.0942,
+         [ex["4"]["exact"]["tv"], ex["4"]["exact"]["p_tv"]])
+    gate("DAS/q5_combined_674_exact_tv_0.0392_p_0.789",
+         ex["5"]["N"] == 674 and ex["5"]["exact"]["tv"] == 0.0392
+         and ex["5"]["exact"]["p_tv"] == 0.789,
+         [ex["5"]["N"], ex["5"]["exact"]["tv"], ex["5"]["exact"]["p_tv"]])
+    gate("DAS/q3_remains_the_one_borderline_case",
+         ex["3"]["exact"]["p_tv"] == 0.0097 and ex["3"]["exact"]["p_chi2"] == 0.1623,
+         ex["3"]["exact"])
+    gate("DAS/q5_second_batch_451_of_600_homogeneous",
+         d["q5_batch2"]["smooth"] == 451 and d["q5_batch2"]["tried"] == 600
+         and d["q5_homogeneity"]["chi2"] == 8.04 and d["q5_homogeneity"]["df"] == 15,
+         d["q5_homogeneity"])
+    return {"matched": d["matched"],
+            "zero_q2_matches_ledger": d["zero_q2_matches_ledger_missing"],
+            "exact": {q: ex[q]["exact"]["tv"] for q in "2345"},
+            "proportional": {q: ex[q]["proportional"]["tv"] for q in "2345"},
+            "q5_N": ex["5"]["N"], "q5_batch2_smooth": d["q5_batch2"]["smooth"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1236,6 +1280,7 @@ def main():
     trace_out = gate_trace_census()
     lines_out = gate_lines_verification()
     f4b_out = gate_f4b()
+    das_out = gate_das()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1289,6 +1334,7 @@ def main():
         "trace_census": trace_out,
         "lines_verification": lines_out,
         "f4_second_batch": f4b_out,
+        "das_exact": das_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -1055,6 +1055,24 @@
    -1
   ]
  },
+ "das_exact": {
+  "exact": {
+   "2": 0.0473,
+   "3": 0.0761,
+   "4": 0.0596,
+   "5": 0.0392
+  },
+  "matched": 25,
+  "proportional": {
+   "2": 0.1442,
+   "3": 0.1186,
+   "4": 0.0942,
+   "5": 0.0566
+  },
+  "q5_N": 674,
+  "q5_batch2_smooth": 451,
+  "zero_q2_matches_ledger": true
+ },
  "determine": {
   "distinct_prefixes": {
    "1": 9,
@@ -3193,10 +3211,110 @@
    ],
    "gate": "F4B/tv_sequence_decreasing_144_119_094_071",
    "ok": true
+  },
+  {
+   "detail": [],
+   "gate": "DAS/matched_all_25_classes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "7": true
+   },
+   "gate": "DAS/sum_identity_holds",
+   "ok": true
+  },
+  {
+   "detail": 7,
+   "gate": "DAS/zero_prob_classes_at_q2_match_the_F2_absent_ledger",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": 7,
+    "3": 3,
+    "4": 0,
+    "5": 1
+   },
+   "gate": "DAS/zero_prob_class_counts_7_3_0_1",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": [
+     0.0473,
+     0.1442
+    ],
+    "3": [
+     0.0761,
+     0.1186
+    ],
+    "4": [
+     0.0596,
+     0.0942
+    ],
+    "5": [
+     0.0392,
+     0.0566
+    ]
+   },
+   "gate": "DAS/exact_tv_is_smaller_than_proportional_at_all_four_q",
+   "ok": true
+  },
+  {
+   "detail": [
+    0.0473,
+    0.377
+   ],
+   "gate": "DAS/q2_exact_tv_0.0473_p_tv_0.377_vs_prop_0.1442",
+   "ok": true
+  },
+  {
+   "detail": [
+    0.0596,
+    0.069
+   ],
+   "gate": "DAS/q4_exact_tv_0.0596_p_tv_0.069_vs_prop_0.0942",
+   "ok": true
+  },
+  {
+   "detail": [
+    674,
+    0.0392,
+    0.789
+   ],
+   "gate": "DAS/q5_combined_674_exact_tv_0.0392_p_0.789",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 20.7,
+    "df": 18,
+    "p_chi2": 0.1623,
+    "p_tv": 0.0097,
+    "tv": 0.0761
+   },
+   "gate": "DAS/q3_remains_the_one_borderline_case",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 674,
+    "Na": 223,
+    "Nb": 451,
+    "chi2": 8.04,
+    "df": 15
+   },
+   "gate": "DAS/q5_second_batch_451_of_600_homogeneous",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 202,
+ "gates_total": 212,
  "incidence": {
   "collision": [
    {

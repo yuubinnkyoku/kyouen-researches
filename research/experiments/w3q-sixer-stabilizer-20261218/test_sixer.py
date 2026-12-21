@@ -842,6 +842,48 @@ class F4SecondBatchTests(unittest.TestCase):
         self.assertEqual(seq, [0.144, 0.119, 0.0942, 0.071])
 
 
+class DasExactPredictionTests(unittest.TestCase):
+    """The exact finite-q formula (Das 2020) against the censuses (K2910)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "das_exact_prediction.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_matched_all_25_classes(self):
+        self.assertEqual(self.d["matched"], 25)
+        self.assertEqual(self.d["unmatched"], [])
+
+    def test_sum_identity(self):
+        self.assertTrue(all(self.d["sum_identity"].values()))
+
+    def test_zero_q2_classes_match_the_ledger(self):
+        self.assertTrue(self.d["zero_q2_matches_ledger_missing"])
+        self.assertEqual(self.d["ledger_missing_count"], 7)
+
+    def test_zero_class_counts(self):
+        self.assertEqual([len(self.d["zero_prob_classes"][q]) for q in "2345"],
+                         [7, 3, 0, 1])
+
+    def test_exact_beats_proportional(self):
+        for q in "2345":
+            self.assertLess(self.d["by_q"][q]["exact"]["tv"],
+                            self.d["by_q"][q]["proportional"]["tv"])
+
+    def test_headline_numbers(self):
+        ex = self.d["by_q"]
+        self.assertEqual(ex["2"]["exact"]["tv"], 0.0473)
+        self.assertEqual(ex["2"]["exact"]["p_tv"], 0.377)
+        self.assertEqual(ex["4"]["exact"]["tv"], 0.0596)
+        self.assertEqual(ex["5"]["exact"]["tv"], 0.0392)
+        self.assertEqual(ex["5"]["N"], 674)
+
+    def test_q3_is_borderline(self):
+        self.assertEqual(self.d["by_q"]["3"]["exact"]["p_tv"], 0.0097)
+        self.assertEqual(self.d["by_q"]["3"]["exact"]["p_chi2"], 0.1623)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
