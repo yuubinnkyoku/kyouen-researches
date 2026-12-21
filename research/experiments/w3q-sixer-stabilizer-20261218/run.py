@@ -961,6 +961,30 @@ def gate_class_level_f2():
             "prop_tv": d["proportional"]["tv"], "n_observed_classes": 16}
 
 
+def gate_joint_lines_trace():
+    """Joint (t_1, #lines) distribution test of the exact formula (K2916)."""
+    import json
+    with open(os.path.join(OUT, "joint_lines_trace.json"), encoding="utf-8") as fh:
+        d = json.load(fh)["by_q"]
+    gate("JOINT/q2_N619_13cells_exact_tv_0.0630_p_0.0877",
+         d["2"]["smooth"] == 619 and len(d["2"]["hist"]) == 13
+         and d["2"]["exact"]["tv"] == 0.063 and d["2"]["exact"]["p_tv"] == 0.0877,
+         d["2"]["exact"])
+    gate("JOINT/q3_N570_15cells_exact_tv_0.0671_p_0.0960",
+         d["3"]["smooth"] == 570 and len(d["3"]["hist"]) == 15
+         and d["3"]["exact"]["tv"] == 0.0671 and d["3"]["exact"]["p_tv"] == 0.096,
+         d["3"]["exact"])
+    gate("JOINT/proportional_rejected_at_both_q",
+         d["2"]["proportional"]["tv"] == 0.1354 and d["2"]["proportional"]["p_tv"] == 0.0
+         and d["3"]["proportional"]["tv"] == 0.1138 and d["3"]["proportional"]["p_tv"] == 0.0,
+         {q: d[q]["proportional"] for q in ("2", "3")})
+    gate("JOINT/exact_chi2_p_above_0.25",
+         d["2"]["exact"]["p_chi2"] == 0.3547 and d["3"]["exact"]["p_chi2"] == 0.2513,
+         [d["2"]["exact"]["p_chi2"], d["3"]["exact"]["p_chi2"]])
+    return {"q2_tv": d["2"]["exact"]["tv"], "q3_tv": d["3"]["exact"]["tv"],
+            "q2_p": d["2"]["exact"]["p_tv"], "q3_p": d["3"]["exact"]["p_tv"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1473,6 +1497,7 @@ def main():
     cross_out = gate_table_crosscheck()
     linecount_out = gate_line_count_census()
     clsf2_out = gate_class_level_f2()
+    joint_out = gate_joint_lines_trace()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1532,6 +1557,7 @@ def main():
         "table_crosscheck": cross_out,
         "line_count_census": linecount_out,
         "class_level_f2": clsf2_out,
+        "joint_lines_trace": joint_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

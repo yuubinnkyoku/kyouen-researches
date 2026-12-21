@@ -3802,10 +3802,60 @@
    "detail": 1.87,
    "gate": "CLSF2/max_abs_residual_z_1.87",
    "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 15.0,
+    "df": 14,
+    "p_chi2": 0.3547,
+    "p_tv": 0.0877,
+    "tv": 0.063
+   },
+   "gate": "JOINT/q2_N619_13cells_exact_tv_0.0630_p_0.0877",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 17.9,
+    "df": 15,
+    "p_chi2": 0.2513,
+    "p_tv": 0.096,
+    "tv": 0.0671
+   },
+   "gate": "JOINT/q3_N570_15cells_exact_tv_0.0671_p_0.0960",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": {
+     "chi2": 71.0,
+     "df": 18,
+     "p_chi2": 0.0113,
+     "p_tv": 0.0,
+     "tv": 0.1354
+    },
+    "3": {
+     "chi2": 46.5,
+     "df": 18,
+     "p_chi2": 0.0113,
+     "p_tv": 0.0,
+     "tv": 0.1138
+    }
+   },
+   "gate": "JOINT/proportional_rejected_at_both_q",
+   "ok": true
+  },
+  {
+   "detail": [
+    0.3547,
+    0.2513
+   ],
+   "gate": "JOINT/exact_chi2_p_above_0.25",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 246,
+ "gates_total": 250,
  "incidence": {
   "collision": [
    {
@@ -4961,6 +5011,12 @@
    ]
   ],
   "total": 5
+ },
+ "joint_lines_trace": {
+  "q2_p": 0.0877,
+  "q2_tv": 0.063,
+  "q3_p": 0.096,
+  "q3_tv": 0.0671
  },
  "last_class": {
   "preimages": [

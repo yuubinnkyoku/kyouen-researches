@@ -1086,6 +1086,32 @@ class ClassLevelF2Tests(unittest.TestCase):
         self.assertEqual(round(max(abs(r["z"]) for r in self.d["residuals"]), 2), 1.87)
 
 
+class JointLinesTraceTests(unittest.TestCase):
+    """Joint (t_1, #lines) distribution test of the exact formula (K2916)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "joint_lines_trace.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)["by_q"]
+
+    def test_q2(self):
+        self.assertEqual(self.d["2"]["smooth"], 619)
+        self.assertEqual(len(self.d["2"]["hist"]), 13)
+        self.assertEqual(self.d["2"]["exact"]["tv"], 0.063)
+        self.assertEqual(self.d["2"]["exact"]["p_tv"], 0.0877)
+
+    def test_q3(self):
+        self.assertEqual(self.d["3"]["smooth"], 570)
+        self.assertEqual(len(self.d["3"]["hist"]), 15)
+        self.assertEqual(self.d["3"]["exact"]["tv"], 0.0671)
+        self.assertEqual(self.d["3"]["exact"]["p_tv"], 0.096)
+
+    def test_proportional_rejected(self):
+        for q in ("2", "3"):
+            self.assertEqual(self.d[q]["proportional"]["p_tv"], 0.0)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

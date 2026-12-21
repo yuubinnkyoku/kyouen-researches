@@ -1,3 +1,6 @@
+> 追記: 2026-12-22 時点の後継ログは `research/log/2026-12-22-cubic-surface-classes-handover.md`。
+> このログの「残っている問い」の一部は後継で解決済み（全 25 類の実現、exact formula 等）。
+
 # 射影直線から三次曲面へ: クラス・実現性・判定器（2026-12-18 引き継ぎ）
 
 このログは `research/experiments/w3q-sixer-stabilizer-20261218/` を中心に進んだ
