@@ -5,14 +5,6 @@ per-class-summary row `76,6490,59,59` of the published u59 band scan in
 n11-next-bracket-r6-u58-worklist-0040z-20261220/output/band-scan-u59).
 From-scratch start; claim pushed before measurement
 (research/claims/2026-12-21-0400z-6490-battery-claim.md, 7e30818e).
-**Takeover resume by the 0545z session**
-(research/claims/2026-12-21-0545z-6490-resume-claim.md, 43fd9ecf): the
-0400z claimant went silent for ~1h40m across two env resets with zero
-measured keys published; kit re-staged from published blobs (MANIFEST
-sha256 10/10 OK on the takeover host), k18cal reset-recovery bracket
-rr1/rr2+thirdRR run on the takeover host BEFORE the first key, both pins
-node-exact (gate `88,0,15000000,2,2794769` rr1/rr2, third
-`third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792 thirdRR).
 
 ## Keys
 
@@ -24,9 +16,9 @@ node-exact (gate `88,0,15000000,2,2794769` rr1/rr2, third
   102.949 (min 92, max 110).
 - Dual-service keys (3): 221610 (6490+7397, partner unmeasured -
   measurement-order optimization), 158676 (4270+6490, partner is the
-  completed 0345z 4270 battery - independent re-measurement cross-check,
+  in-flight 0045z 4270 battery - independent re-measurement cross-check,
   append-only separate kit, disturbs nothing), 168519 (6490+12213, partner
-  unmeasured - measurement-order optimization). No key serves the
+  unmeasured - measurement-order optimization). No key serves the in-flight
   34922/4364 batteries (machine-checked).
 
 ## Protocol (unchanged n11 lane convention)
@@ -53,12 +45,23 @@ node-exact (gate `88,0,15000000,2,2794769` rr1/rr2, third
 
 ## Status
 
-- **IN PROGRESS (1/59 published, 0545z takeover). 0 WIN so far.**
+- **HALTED AT FIRST WIN (2/59 measured, STOP_AT_WIN fired 05:57:20Z).**
 - 221610: LOSS(2) two-impl @15M (gate 4/4 fresh-cold node-exact 2,537,911;
   third A/B pair-identical 2,877,806/1,707,101 clean; legal 92 = expected).
-- k18cal START PASS at 03:58:47Z (0400z host); reset-recovery bracket
-  rr1/rr2+thirdRR PASS at ~05:41Z (0545z takeover host, both pins
-  node-exact).
+- **158676: WIN(1) two-impl — WIN child.** gate 4/4 INDET @15M (nodes
+  15,000,000 runlimit) -> 30M battery b1..b4 all WIN(1) node-exact
+  19,399,480; third A/B @30M pair-identical WIN(1) 23,283,634/11,684,543
+  clean ttOverwrites=19,089,330; legal 100 = expected. STOP_FIRST_WIN
+  written, driver halted as claimed. 158676 is the dual-service key
+  4270+6490: the 0045z 4270 battery measured the same key (its ck2
+  recorded a 158676 30M battery) - cross-kit node comparison pending at
+  closure.
+- Class-level projection (adjudication chain-owner only): if adopted under
+  ifadopted_r6, class 6490 is WIN-excluded via WIN child 158676.
+- k18cal START PASS 03:58:47Z (0400z host); reset-recovery bracket
+  rr1/rr2+thirdRR PASS ~05:41Z (0545z takeover host); END bracket to be
+  run manually at halt (2315z/2330z known gap: the stop-at-first-WIN exit
+  bypasses the driver's END block).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
