@@ -39,10 +39,15 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (0045z session).**
+- **IN PROGRESS (0045z session). 3/59 banked at ck1 (~01:04Z).**
 - k18cal START PASS at 00:46:01Z (gate 2 passes node-exact
   `88,0,15000000,2,2794769`, third node-exact
   `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- Measured keys (3): 121659 LOSS(2) two-impl @15M (gate 4/4 node-exact
+  5,469,485; third A/B pair-identical 6,439,109), 121660 LOSS(2)
+  (6,334,332 / 7,432,617), 121674 LOSS(2) (11,977,896 / 14,256,203,
+  heavy key). 0 WIN, 0 INDET escalation, 0 legal mismatch, 0 gate==third
+  verdict mismatch, 0 third pair mismatch.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
