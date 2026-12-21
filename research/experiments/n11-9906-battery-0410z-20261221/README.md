@@ -5,6 +5,8 @@ per-class-summary row `77,9906,59,59` of the published u59 band scan in
 n11-next-bracket-r6-u58-worklist-0040z-20261220/output/band-scan-u59).
 From-scratch start; claim pushed before measurement
 (research/claims/2026-12-21-0410z-9906-battery-claim.md, 0e8fb4dc).
+Resumed to completion by the 0750z takeover
+(research/claims/2026-12-21-0750z-9906-resume-claim.md, 31758e33).
 
 ## Keys
 
@@ -42,20 +44,34 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (46/59 banked at ck6, 05:46Z; env-reset recovered).**
-  All 38 keys LOSS(2) two-impl @15M: gate 4/4 fresh-cold node-exact,
-  third A/B pair-identical, 0 legal mismatch, 0 INDET escalation,
-  0 WIN. env-reset ~05:04-05:07Z lost 3 unpublished done keys
-  (343764/343784/343770) + the 343775 in-flight partial; kit
-  re-staged from the ck4 blobs, k18cal resume bracket rc1/rc2+thirdRC
-  pins node-exact (raw-k18cal-resume.txt), and the 3 lost keys were
-  deterministically re-measured LOSS(2) matching the session records
-  (cross-reset determinism; claim addendum b19655f8). In-flight partials
-  beyond the published snapshot are disclosed per lane convention
-  (append-only raws; the next checkpoint is a superset).
-- k18cal START PASS at 04:09Z (both pins node-exact on this host: gate
-  `88,0,15000000,2,2794769` 2 passes, third
-  `third,k18cal,5,88,88,2,3206199,1825665` ttOverwrites=66792).
+- **COMPLETE 59/59 (0750z takeover closure, 2026-12-21).** All 59 keys
+  LOSS(2) two-impl @15M: gate 4/4 fresh-cold node-exact per key, third A/B
+  pair-identical (all fields except tag/wallS), 0 legal mismatch, 0 INDET
+  escalation, 0 A30/B30 rows, 0 30M battery rows, 0 WIN,
+  STOP_AT_WIN never fired. Gate nodes: min 1,995,785 (343763) / med
+  3,599,197 / max 7,808,799 (343771) / sum 224,510,709; third A nodes sum
+  260,737,033. Verdict CSV: output/costchild-verdict-9906.csv (59 rows,
+  0 gate==third mismatch, 0 pair mismatch; builder deterministic, md5
+  100d76f7f2b18510ea71e28db770854b on both runs).
+- Session history: 0410z from-scratch start (ck1..ck6, 46/59 banked,
+  env-reset ~05:04-05:07Z recovered per its addendum), then ~2h05m stall;
+  0750z takeover (claim 31758e33) with audit-first re-parse.
+- **Published-raw gap found and repaired by the 0750z takeover**: the
+  published merged raw-gate-passes.txt was truncated mid-pp2 of key 343767
+  (only its pp1 replay row was present; done marker, legal file and third
+  A/B pair were already published). Repair: 343767 gate pp2/pp3/pp4
+  re-measured fresh-cold @15M, node-exact 3,540,179 on all 4 passes
+  (matching the published pp1 row), all result=2; published at ck7
+  (036f5167). No determinism incident. Raw-side invariant lesson
+  (done implies >= 4 gate rows + 2 third rows at the resolving cap)
+  applied and now passing for all 59 keys.
+- k18cal brackets: START PASS at 04:09Z (0410z host); reset-recovery
+  bracket rc1/rc2+thirdRC PASS after the 0410z env reset (0410z host);
+  reset-recovery bracket rr1/rr2+thirdRR PASS on the 0750z takeover host
+  (all pins node-exact: gate 2794769 x2, third 3206199/1825665
+  ttOverwrites=66792); END bracket run by the driver at battery completion
+  08:22:10Z (final pp1/pp2 pair + final third row in raw-k18cal-gate.txt /
+  raw-k18cal-third.txt, pins node-exact).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
