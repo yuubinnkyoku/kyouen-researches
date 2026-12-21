@@ -616,6 +616,50 @@ class CensusF3Tests(unittest.TestCase):
         self.assertLess(self.c["tv3"], self.c["tv2"])
 
 
+class F4CensusTests(unittest.TestCase):
+    """The F_4 class distribution (K2904) and the GF(4) judge validation (K2905)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "census_f4.json"), encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        with open(os.path.join(HERE, "output", "census_compare.json"), encoding="utf-8") as fh:
+            cls.c = json.load(fh)["by_q"]
+        with open(os.path.join(HERE, "output", "gf4_validation.json"), encoding="utf-8") as fh:
+            cls.v = json.load(fh)
+
+    def test_600_tried_406_smooth(self):
+        self.assertEqual(self.d["tried"], 600)
+        self.assertEqual(self.d["smooth"], 406)
+
+    def test_14_of_19_prefixes_20_classes(self):
+        self.assertEqual(self.d["buckets_seen"], 14)
+        self.assertEqual(self.d["classes_in_seen_buckets"], 20)
+
+    def test_tv_and_chi2_table(self):
+        self.assertEqual([self.c[q]["tv"] for q in "234"], [0.144, 0.119, 0.121])
+        self.assertEqual([self.c[q]["chi2"] for q in "234"], [73.5, 54.1, 34.6])
+        self.assertEqual([self.c[q]["N"] for q in "234"], [654, 674, 406])
+
+    def test_t2_eq_7_grows(self):
+        self.assertEqual([self.c[q]["t2_7_obs"] for q in "234"], [0, 1, 3])
+        self.assertEqual([self.c[q]["t2_7_exp"] for q in "234"], [11.3, 11.6, 7.0])
+
+    def test_missing_at_q4(self):
+        got = sorted(tuple(x) for x in self.c["4"]["missing"])
+        self.assertEqual(got, [(-1, 3), (-1, 7), (3, 7), (5, 7), (7, 7)])
+
+    def test_gf4_judge_validated(self):
+        self.assertTrue(self.v["fermat_smooth_F4"])
+        self.assertEqual(self.v["f2_basechange_agree"], 20)
+        self.assertEqual(self.v["f2_basechange_total"], 20)
+        self.assertFalse(self.v["disputed_f2_buchberger"])
+        self.assertFalse(self.v["disputed_f2_linear"])
+        self.assertTrue(self.v["disputed_gf4_smooth"])
+        self.assertEqual(len(self.v["disputed_certificates"]), 4)
+        self.assertTrue(all(x["verified"] for x in self.v["disputed_certificates"]))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

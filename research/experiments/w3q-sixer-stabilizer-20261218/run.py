@@ -488,6 +488,55 @@ def gate_census_f3():
             "missing_prefixes": [list(x) for x in missing]}
 
 
+def gate_census_f4():
+    """The F_4 Frobenius class distribution (K2904) and the GF(4) judge validation (K2905)."""
+    import json
+    with open(os.path.join(OUT, "census_f4.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "census_compare.json"), encoding="utf-8") as fh:
+        c = json.load(fh)["by_q"]
+    with open(os.path.join(OUT, "gf4_validation.json"), encoding="utf-8") as fh:
+        v = json.load(fh)
+    gate("CENSUS4/tried_600_smooth_406",
+         d["tried"] == 600 and d["smooth"] == 406,
+         {"tried": d["tried"], "smooth": d["smooth"]})
+    gate("CENSUS4/fourteen_of_nineteen_prefixes_20_of_25_classes",
+         d["buckets_seen"] == 14 and d["buckets_possible"] == 19
+         and d["classes_in_seen_buckets"] == 20,
+         {"buckets": d["buckets_seen"], "classes": d["classes_in_seen_buckets"]})
+    gate("CENSUS4/no_unexpected_prefix", d["unexpected"] == 0, d["unexpected"])
+    gate("CENSUS4/tv_chi2_table",
+         [c[q]["tv"] for q in "234"] == [0.144, 0.119, 0.121]
+         and [c[q]["chi2"] for q in "234"] == [73.5, 54.1, 34.6]
+         and [c[q]["N"] for q in "234"] == [654, 674, 406],
+         {q: [c[q]["N"], c[q]["tv"], c[q]["chi2"]] for q in "234"})
+    gate("CENSUS4/t2_eq_7_grows_0_1_3",
+         [c[q]["t2_7_obs"] for q in "234"] == [0, 1, 3]
+         and [c[q]["t2_7_exp"] for q in "234"] == [11.3, 11.6, 7.0],
+         {q: [c[q]["t2_7_obs"], c[q]["t2_7_exp"]] for q in "234"})
+    missing4 = sorted(tuple(x) for x in c["4"]["missing"])
+    gate("CENSUS4/missing_at_q4_are_the_four_t2_7_plus_minus1_3",
+         missing4 == [(-1, 3), (-1, 7), (3, 7), (5, 7), (7, 7)], missing4)
+    gate("GF4/fermat_smooth", v["fermat_smooth_F4"] is True, v["fermat_smooth_F4"])
+    gate("GF4/f2_basechange_agrees_20_of_20",
+         v["f2_basechange_agree"] == 20 and v["f2_basechange_total"] == 20,
+         [v["f2_basechange_agree"], v["f2_basechange_total"]])
+    gate("GF4/disputed_form_f2_linear_agrees_with_buchberger",
+         v["disputed_f2_buchberger"] is False and v["disputed_f2_linear"] is False,
+         [v["disputed_f2_buchberger"], v["disputed_f2_linear"]])
+    gate("GF4/disputed_form_is_gf4_smooth", v["disputed_gf4_smooth"] is True,
+         v["disputed_gf4_smooth"])
+    gate("GF4/disputed_form_unit_certificates_verify_on_all_four_charts",
+         len(v["disputed_certificates"]) == 4
+         and all(x["verified"] is True for x in v["disputed_certificates"]),
+         v["disputed_certificates"])
+    return {"smooth": d["smooth"], "buckets_seen": d["buckets_seen"],
+            "classes_seen": d["classes_in_seen_buckets"],
+            "tv": c["4"]["tv"], "chi2": c["4"]["chi2"],
+            "t2_7_obs": c["4"]["t2_7_obs"], "t2_7_exp": c["4"]["t2_7_exp"],
+            "missing": [list(x) for x in missing4]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -989,6 +1038,7 @@ def main():
     f3wit2_out = gate_f3_witness2()
     last_out = gate_last_class()
     census3_out = gate_census_f3()
+    census4_out = gate_census_f4()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1037,6 +1087,7 @@ def main():
         "f3_witness_6_4_3": f3wit2_out,
         "last_class": last_out,
         "census_f3": census3_out,
+        "census_f4": census4_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

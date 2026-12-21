@@ -322,10 +322,14 @@ def _has_unit_at_degree(gens, p, deg, nvars):
     monos = monomials_upto(nvars, deg)
     index = {m: k for k, m in enumerate(monos)}
     const = (0,) * nvars
-    multipliers = monomials_upto(nvars, deg - 2)
     basis = {}
     for q in gens:
-        for m in multipliers:
+        # NOT a shared deg-2 multiplier cap: a generator of degree d may only be
+        # multiplied by forms of degree <= deg - d, otherwise m*q has terms above
+        # `deg` which would be silently truncated -- a truncated product is not
+        # an ideal multiple and can give a spurious certificate for 1 in the ideal.
+        dq = max((sum(e) for e in q), default=0)
+        for m in monomials_upto(nvars, deg - dq):
             row = {}
             for e, c in q.items():
                 ee = tuple(a + b for a, b in zip(m, e))
