@@ -282,6 +282,39 @@
    ]
   ]
  },
+ "census_f3": {
+  "buckets_seen": 15,
+  "chi2_2": 73.5,
+  "chi2_3": 54.1,
+  "missing_prefixes": [
+   [
+    -1,
+    7
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    7,
+    7
+   ]
+  ],
+  "smooth": 674,
+  "t2_7": {
+   "exp2": 11.3,
+   "exp3": 11.6,
+   "obs2": 0,
+   "obs3": 1,
+   "size": 892
+  },
+  "tv2": 0.144,
+  "tv3": 0.119
+ },
  "char3": {
   "agree_in_char_not_3": true,
   "counterexample_corrected": true,
@@ -2387,7 +2420,7 @@
   },
   {
    "detail": 1,
-   "gate": "K2793/exactly_one_class_squares_to_the_last_target",
+   "gate": "K2900/exactly_one_class_squares_to_the_last_target",
    "ok": true
   },
   {
@@ -2406,7 +2439,7 @@
     ],
     3
    ],
-   "gate": "K2793/the_preimage_is_the_class_realised_over_F3",
+   "gate": "K2900/the_preimage_is_the_class_realised_over_F3",
    "ok": true
   },
   {
@@ -2433,7 +2466,7 @@
      "realised_over": "F_3"
     }
    ],
-   "gate": "K2793/that_preimage_is_realised",
+   "gate": "K2900/that_preimage_is_realised",
    "ok": true
   },
   {
@@ -2441,12 +2474,95 @@
     "81": 7129,
     "9": 73
    },
-   "gate": "K2793/base_changed_counts_match_the_target",
+   "gate": "K2900/base_changed_counts_match_the_target",
+   "ok": true
+  },
+  {
+   "detail": {
+    "smooth": 674,
+    "tried": 1200
+   },
+   "gate": "CENSUS3/tried_1200_smooth_674",
+   "ok": true
+  },
+  {
+   "detail": {
+    "possible": 19,
+    "seen": 15
+   },
+   "gate": "CENSUS3/fifteen_of_nineteen_prefixes",
+   "ok": true
+  },
+  {
+   "detail": 0,
+   "gate": "CENSUS3/no_prefix_outside_the_25_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     -1,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "gate": "CENSUS3/the_four_missing_prefixes_are_exactly_t2_eq_7",
+   "ok": true
+  },
+  {
+   "detail": {
+    "exp2": 11.3,
+    "exp3": 11.6,
+    "obs2": 0,
+    "obs3": 1,
+    "size": 892
+   },
+   "gate": "CENSUS3/t2_eq_7_observed_1_expected_11_6",
+   "ok": true
+  },
+  {
+   "detail": {
+    "exp2": 11.3,
+    "exp3": 11.6,
+    "obs2": 0,
+    "obs3": 1,
+    "size": 892
+   },
+   "gate": "CENSUS3/t2_eq_7_also_absent_at_F2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2_2": 73.5,
+    "chi2_3": 54.1,
+    "tv2": 0.144,
+    "tv3": 0.119
+   },
+   "gate": "CENSUS3/chi2_and_TV_are_deeper_at_F2_than_F3",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2_2": 73.5,
+    "chi2_3": 54.1
+   },
+   "gate": "CENSUS3/chi2_is_about_54_at_F3_and_73_at_F2",
    "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 152,
+ "gates_total": 160,
  "incidence": {
   "collision": [
    {
