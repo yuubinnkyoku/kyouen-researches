@@ -62,6 +62,9 @@ artifacts:
 - path: research/experiments/epplus-band-2350z-20261220/README.md
   role: writeup
   note: 追補⑩: j=0 flicker の完全特徴化・edge-sign の両窓全称化（証明は同 kit PROOF.md・詳細は K2752）
+- path: research/experiments/epminus-confine-0100z-20261221/README.md
+  role: writeup
+  note: 追補⑪: PHASE-EXACT 再定式化・LEFT-GATE・死後符号構造法則・閉じ込め census（証明は同 kit PROOF.md・詳細は K2753）
 ---
 
 ## 概要
@@ -205,6 +208,23 @@ ep− linger [k_off+1, k_death] → 死」と1本の root の窓横断として
    48974+48974 member・不一致 0・端点符号変化込み root-scan・端点
    マージン ≥ 5.46e-6）。K2750 の band/flicker [OPEN] はクローズ。
    残る未解決: (b) 死後の内部根不在の全称化・(c) 一般 s ≥ 3 の端点評価。
+11. **PHASE-EXACT 再定式化・LEFT-GATE・死後符号構造** [PROVED+COMPUTED・0100z・
+   epminus-confine kit・K2753]: 両窓端が単一余弦形 (A)/(B) に落ち
+   （h_lo/√2 = cos(2ru−π/4)−cos(2u−π/4)−2sin((j+2)u+π/4)sin((2j+1)u/2)・
+   h_hi/√2 = cos(rw−π/4)−cos(w−π/4)−2sin((j+2)w/2+π/4)sin(jw/2)・機械 1.11e-15）、
+   条件付き ⟺ cos(2ru−π/4) < T_lo ∧ cos(rw−π/4) > T_hi（T_lo, T_hi は r 非依存・
+   census 489544 eval 不一致 0・T_lo > T_hi ~ √2π/(8k)・sliver 幅 → 1/2 メンバー
+   = 右腕 c=j+3 ちょうどの機構）。**LEFT-GATE** [PROVED・全称・1行]:
+   T_hi−cos((j+1)w−π/4) = 2√2sin(jw/2)sin((j+2)w/2) > 0 (j ≥ 1) ⟹ r ≤ j+1
+   全メンバーで h_hi < 0（s ≤ 1 の ep− 非条件のクリーンレンジなし一行再導出・
+   j=0 は右辺 ≡ 0 で退化 flicker h_hi(1) ≡ 0 がちょうど再現）。
+   **大 k 符号構造法則** [COMPUTED]: h_lo<0 ⟺ r ≤ j+1 ∨ c ≤ j+1・h_hi>0 ⟺
+   r ≥ j+2 ∧ c ≥ j+3 が k ∈ (k_death(j), 1000]・j=0..12 の全 k（と k ∈ {10⁴..10⁶}・
+   j=0..6）で完全成立 ⟹ **(b) の有限検証を j=0..12・k ≤ 1000 に拡張**。
+   閉じ込め census [COMPUTED・j=0..30・k≤600]: 左 s ≤ 2j+5（s_max = j+3+round(j/5)）・
+   右 c ≤ 3j+5（c_max = 2j+3+⌊(j−1)/5⌋ が j=1..30 で正確一致）・非コア最後は
+   s=3 の死（k_death(j,3) ±1.5・j=2..21）・j=26..28 は s=3 の ep− interval 開始が
+   > 600（k_off(j,3) 増大の初観測）で範囲内最後は s=4。
 
 ## 未解決（次課題）
 
@@ -212,7 +232,9 @@ ep− linger [k_off+1, k_death] → 死」と1本の root の窓横断として
   h_hi 側も PROVED（k_off(j,2) 単一交叉）。(a) k_off < k_death の順序は追補⑨・K2750 で全称 PROVED
   （M− の点別 h_lo < h_hi + 追補⑥単一交叉 + 連続性・bisection 30/30・
   実測整数 = floor(実数交叉 k*) 12/12）。残る:
-  (b) 死後の内部根の不在の全称化（全家走査は j=3,5 の有限検証）、
+  (b) 死後の内部根の不在の全称化（有限検証は追補⑪で j=0..12・k ≤ 1000 に拡張・
+  PHASE-EXACT/LEFT-GATE/符号構造法則で構造化。全称には符号構造法則の k ≥ K(j)
+  証明と T_lo > T_hi の全称証明が残る）、
   (c) 一般 s ≥ 3 の端点評価の全称化（現状は有限チェック）]。
 - ~~3次項（k_death ずれ ±0.5・k_on ずれ +1..+6 と同種の系統的成分）~~
   [追補⑨・K2751: u³ 係数 −(3j²+39j/4+175/24) は k* を +πD/(4A²) ≤ 0.026
