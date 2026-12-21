@@ -1,0 +1,15 @@
+sgraze full-range rigorous scan: j in [1, 2000000], 40-digit rigorous interval arithmetic (Decimal Taylor + Machin pi, enveloping remainders)
+per-j: double seed for K_hi/K_lo' + rigorous boundary verification (seed adj +-3); every fire/cover sign decision made only when margin > rigorous error bound (~1e-28)
+chunks: 5 x 400000 j, ambiguity count total 0 (all Klo/Khi/event/cover decisions rigorous)
+Klo even/odd total: 999999/1000001
+BAD_c fires (c-exceed, c_max = ceil(Klo/2)): 3 [375, 5013, 52404]   [PROVED-grade: exactly these, no others, j<=2e6]
+BAD_s fires (s-exceed): 0 []   [PROVED-grade: none, j<=2e6; double scan was reliable only to ~1.2e6]
+cLo min margin: -2.916749E-8 at j=375   (negative = h_lo fires; j=375 is the deepest)
+sLo min margin: 7.916205E-15 at j=1156027   (rigorously POSITIVE => s-side grazing, no fire; also global eta/s1 max and global min s1 at the same j)
+h_hi fire margins: cHi min 6.313977E-8  sHi min 6.316052E-8   (positive = h_hi always fires, j<=2e6)
+window-cover (K2756 (1)(a)) at k=K_lo': fails 0, min margin 2.594140E-8 at j=1999974   [PROVED-grade hold, j<=2e6]
+eta/s1 global max: 0.9999997720 at j=1156027
+boundary grazings: min T_lo(Klo)-1 = 2.381E-14 (j=1091108), min 1-T_lo(Klo+1) = 1.467E-14 (j=1156027), min 1-T_hi(Khi) = 1.980E-14 (j=1560559)
+
+cross-check vs double-precision badscan.js (j<=1e6 output): cLo min -2.916749e-8 (j=375) OK; sLo min 1.068701e-12 (j=958766) vs rigorous chunk2 sLo 1.233e-12 (j=699090) + chunk3 7.916e-15 (j=1156027): double ranking unreliable below ~1e-13, rigorous values supersede; cover min 5.196e-8 (j=998645) vs rigorous 4.330e-8 (j=1198410) consistent (double noise)
+log-law: c-fires 3 up to 2e6 => empirical constant 3/ln(2e6) = 0.2068 (vs 0.2171 at 1e6); s-fires still 0

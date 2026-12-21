@@ -63,6 +63,18 @@ fast lane 0300z セッション（famladder 系）。K2756 CROSSING-REDUCTION �
   最大は常に左端（j=52404 で g_max = 66519 vs target 114867・マージン 42%）。
 - **verify375.py / verifyfires.py**: 60 桁区間演算による反例の厳密検証
   （K_lo′/K_hi 同定・BAD_c 両側発火・witness 妥当性・c−cForm = 1）。
+- **sgraze.py**（40 桁厳密区間演算による全域スキャン・倍精度 badscan の
+  PROVED 級格上げ）: j ≤ 2×10⁶ を 5 chunk×400000 で全走査。
+  全 K_lo′/K_hi 同定・イベント・cover 符号判定が誤差界（~1e-28）超過の
+  マージンで決着、**曖昧判定 0**。結果: **BAD_c 発火はちょうど 3件
+  （375, 5013, 52404）・BAD_s 発火 0・window-cover (1)(a) 不成立 0**
+  （min margin 2.594140e-8 at j=1999974）がいずれも PROVED 級で確定。
+  **s 側グレージング j=1156027 は厳密に正**（sLo margin = +7.916205e-15
+  ≫ 誤差 1e-28 → 非発火）。同 j は全域 η/s₁ max（0.9999997720）かつ
+  全域 min s₁（1.467e-14）でもあり、gap=0・η→1⁻ 構造の s 側現出。
+  境界グレージング: min T_lo(K_lo′)−1 = 2.381e-14（j=1091108）・
+  min 1−T_hi(K_hi) = 1.980e-14（j=1560559）。倍精度 badscan の
+  c 側一致（cLo min −2.916749e-8 at j=375）を交叉検証。
 
 ## ファイル
 
@@ -76,6 +88,7 @@ fast lane 0300z セッション（famladder 系）。K2756 CROSSING-REDUCTION �
 | tailblock.js | 中間帯上界 g/holeL の格子検証（`node tailblock.js`・決定的・COMPUTED-grid） |
 | verify375.py | 反例 j=375 の 60 桁区間演算検証 |
 | verifyfires.py | 反例 j=5013, 52404 の 60 桁区間演算検証 |
+| sgraze.py | 40 桁厳密区間演算による BAD_c/BAD_s/cover 全域スキャン（`python3 sgraze.py J0 J1 [detail]`・決定的・倍精度 seed + 境界厳密検証） |
 | outputs/census380.txt | census j ≤ 380 出力 |
 | outputs/census1000.txt | census j ≤ 1000 出力 |
 | outputs/census5013.txt | census1 j=5013 出力（全生存窓・witness） |
@@ -87,13 +100,17 @@ fast lane 0300z セッション（famladder 系）。K2756 CROSSING-REDUCTION �
 | outputs/verify375.txt | verify375.py 出力 |
 | outputs/verifyfires.txt | verifyfires.py 出力 |
 | outputs/tailblock.txt | tailblock.js 出力（114 j 値・中間帯ブロック） |
+| outputs/sgraze.txt | sgraze グレージング窓 [1146027, 1166027] 出力（detail 付き・j=1156027 の厳密値） |
+| outputs/sgraze-c1.txt〜sgraze-c5.txt | sgraze 5 chunk（各 400000 j）の JSON サマリ |
+| outputs/sgraze-full.txt | sgraze 全域結合サマリ（j ≤ 2×10⁶・PROVED 級） |
 | MANIFEST-sha256.txt | 全ファイル sha256 |
 
 ## 決定性
 
 - census.js・census1.js・diag.js・badscan.js・tailblock.js は日時・乱数・並列性を
   出力に含まない。2 回実行で byte-identical（md5 は MANIFEST 参照）。
-  verify375.py・verifyfires.py も決定的（decimal 60 桁・固定式）。
+  verify375.py・verifyfires.py・sgraze.py も決定的（decimal・固定式・
+  sgraze はグレージング窓で 2 回実行 byte 一致を確認済み）。
 - census.js の帯分離バグ（c = k−r を r > k/2 の右帯のみに限定しない
   初期版）は本セッションで発見・修正済み。修正前の「全 j 超過」はアーティファクト。
 - badscan.js の h_hi 側符号バグ（fire ⟺ cos(w) − T_hi > 0 を誤実装）も
@@ -110,6 +127,8 @@ fast lane 0300z セッション（famladder 系）。K2756 CROSSING-REDUCTION �
 | tail ブロック m ≤ 5/7/12・m ≲ 3.4j・漸近 | PROVED |
 | tail 中間帯（3.4j < m < k_death） | COMPUTED（j ≤ 1000 全生存窓 0 違反） |
 | 反例 j = 375, 5013, 52404 | PROVED級（60 桁区間演算・3/3 gap=0） |
+| BAD_c 発火ちょうど 3件・BAD_s 0・cover 成立（j ≤ 2×10⁶） | PROVED級（sgraze 40 桁厳密区間・曖昧 0・倍精度 badscan と交叉検証） |
+| s 側グレージング j=1156027 非発火 | PROVED級（sLo = +7.916205e-15 > 誤差 1e-28） |
 | c_max(375) = 825・c_max(5013) = 10991 完全確定 | COMPUTED（メンバー全列挙・全生存窓） |
 | c_max(52404) = 114867・s_max = sForm | PROVED級 witness + tail 3 段ブロック（中間帯は COMPUTED-grid） |
 | 修正式 c_max/s_max | PROVED 部 + COMPUTED 部 |
@@ -123,9 +142,11 @@ fast lane 0300z セッション（famladder 系）。K2756 CROSSING-REDUCTION �
 
 1. TAIL 中間帯ブロックの PROVED 昇格（g(k) = k − holeR(k)・holeL(k) の単調減少の
    全称証明・tailblock.js の格子検証が 114 j 値で支持）。
-2. BAD_c の拡張精度（double-double / Decimal）による j ≤ 10⁷⁺ 分布スキャン
-   （倍精度は j ~ 2×10⁶ が限界・経験定数の確定）。
-3. BAD_s の s 側発火監視（j ≈ 1.16×10⁶ で margin 7.9e-15・倍精度では判定不能）。
+2. BAD_c の更なる拡張（j > 2×10⁶・sgraze 方式の chunk 継続・~180s/400000 j。
+   経験定数は 3/ln(2×10⁶) = 0.2068・ln(1e8) まで走れば累積期待 ~3.9件）。
+3. ~~BAD_s の s 側発火監視（j ≈ 1.16×10⁶ で判定不能）~~ → **クローズ**
+   （sgraze 40 桁厳密で +7.916205e-15・非発火と確定。次は j > 2×10⁶ の
+   s 側グレージング監視を sgraze chunk で継続）。
 4. K2756 (1)(a) window-cover 全称化への EXCEED-EVENT 手法の適用
    （cover 条件も中心直近整数の位相条件に統一される。
    badscan は j ≤ 2×10⁶ で cover 不成立 0・min margin 2.6e-8 を測定済み）。

@@ -33,13 +33,20 @@
     （min margin 2.59e-8 at j=1999974）。K2757 パリティ則メンバーベース 1000/1000。
   - tailblock（COMPUTED-grid）: 114 j 値で中間帯の c/s 両側上界ブロック確認
     （g = k−holeR < ⌈K_lo′/2⌉・holeL < ⌊K_lo′/2⌋+1・格子単調減少・違反 0）。
+  - sgraze（40 桁厳密区間演算・PROVED級格上げ）: j ≤ 2×10⁶ を 5 chunk で全走査
+    （倍精度 seed + 境界厳密検証・曖昧判定 0）。**BAD_c 発火はちょうど 3件・
+    BAD_s 0・cover (1)(a) 成立が PROVED 級で確定**（倍精度 s 側限界 ~1.2×10⁶ を解消）。
+    s 側グレージング j=1156027 は sLo = +7.916205e-15 ≫ 誤差 1e-28 で厳密に非発火
+    （同 j は全域 η/s₁ max 0.9999997720・gap=0 構造の s 側現出）。
+    経験定数 3/ln(2×10⁶) = 0.2068。バグ修正 2件（cos/sin 割当・atan term 更新）は
+    double との成分比較で検出。
   - 機械: census/census1/diag/badscan 決定的 2 回 byte 一致・
     verify375/verifyfires 60 桁区間演算。
   - バグ修正 2件: census.js 帯分離（c = k−r は右帯 r > k/2 のみ）・
     badscan.js h_hi 側符号（fire ⟺ cos(w) − T_hi > 0）。
 - published: research/experiments/cmax-exceed-0300z-20261221/ (README・PROOF・
   verify375.py・verifyfires.py・census.js・census1.js・diag.js・badscan.js・
-  tailblock.js・outputs 11 件・MANIFEST) + K2758-cmax-exceed.md (computed) +
+  tailblock.js・sgraze.py・outputs 18 件・MANIFEST) + K2758-cmax-exceed.md (computed) +
   K2756 追補4 + log + 本 claim CLOSED。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。
