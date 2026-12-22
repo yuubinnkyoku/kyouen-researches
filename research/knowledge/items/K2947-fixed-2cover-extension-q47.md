@@ -69,6 +69,12 @@ artifacts:
 - path: research/experiments/w37-3ovoid-satcl-20261205/local_search_exact.py
   role: solver
   note: "同じ instance の局所探索 (SA)。120 s・47 restart・5.98M 反復で最良 L1 コスト 112（0 が解）、解なし"
+- path: research/experiments/w37-3ovoid-satcl-20261205/ga_exact.py
+  role: solver
+  note: "同じ instance の遺伝的アルゴリズム。120 s・5,349 世代・pop 40 で最良 L1 コスト 360、解なし"
+- path: research/experiments/w37-3ovoid-satcl-20261205/maxsat_exact.py
+  role: solver
+  note: "同じ instance の MaxSAT (RC2+Glucose4)。60 s でタイムアウト、最適値なし（構築 0.09 s、25,600 hard / 800 soft）"
 - path: research/experiments/w37-3ovoid-satcl-20261205/README.md
   role: source
   note: "拡張 CNF の定義、対照 3 件、3 個の 2-cover の m=3/m=4 の表、限界"

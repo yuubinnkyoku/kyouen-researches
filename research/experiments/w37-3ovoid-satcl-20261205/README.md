@@ -141,6 +141,13 @@ Local search on the same instance (local_search_exact.py, simulated annealing,
 120 s, 47 restarts, 5.98M iterations) reaches a best L1 cost of 112 (0 would
 be a solution) and finds none.
 
+MaxSAT on the same instance (maxsat_exact.py, RC2 with Glucose4, 60 s, 25,600
+hard clauses, 800 soft unit weights) times out with no optimum found (build
+0.09 s, solve 61.57 s).
+
+Genetic algorithm on the same instance (ga_exact.py, population 40, 5,349
+generations, 120 s) reaches a best L1 cost of 360 and finds no solution.
+
 Limits: m=4 is still open.  The UNSAT claims for m=3 are verified by
 drat-trim; m=4 has no proof either way.  `interrupt()` works for glucose4
 with `use_timer=True` and `solve_limited`; cadical195 is not interruptible.
