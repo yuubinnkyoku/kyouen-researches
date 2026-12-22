@@ -1,0 +1,4 @@
+12213 verdict rows: 57 (1 WIN 45072 gate 6085603 third 7042124; 56 LOSS(2) two-impl)
+new verdict rows: 57 (0 duplicates vs the 1,993-row union baseline; baseline = 0900z registry 1,927 + 1450z addendum 66)
+45072 WIN row: verdict-CSV-backed as of 15:25Z (was raws-derived); independently reproduced node-exact by the 1500z xcheck kit (gate 4x 6085603, third A/B 7042124/3900816 ttOv 2850107)
+in-flight sweep: 14 kits re-verified this session (done counts unchanged vs the 1450z sweep; 0 stop-first-win markers)
