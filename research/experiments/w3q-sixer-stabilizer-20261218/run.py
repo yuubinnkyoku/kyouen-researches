@@ -1163,6 +1163,34 @@ def gate_final_witnesses():
             "f5_2_2_1_1": {"counts": counts5, "smooth": smooth5}}
 
 
+def gate_q3_class_level():
+    """Class-level (bucket (1,1), via t3) test at q=3: unbiased N=110 sample (K2923)."""
+    import json
+    with open(os.path.join(OUT, "class_level_q3_bucket11_summary.json"),
+              encoding="utf-8") as fh:
+        s = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q3_bucket11.json"),
+              encoding="utf-8") as fh:
+        r = json.load(fh)
+    gate("Q3CLS/raw_1200_samples_693_smooth_110_bucket11",
+         r["samples"] == 1200 and r["smooth"] == 693 and r["bucket_11"] == 110
+         and r["t3hist"] == {"-2": 80, "1": 30},
+         {k: r[k] for k in ("samples", "smooth", "bucket_11", "t3hist")})
+    gate("Q3CLS/unbiased_hist_0_30_80",
+         s["N"] == 110 and s["obs"] == {"C9": 0, "C23": 30, "C14": 80}, s["obs"])
+    gate("Q3CLS/exact_chi2_1.83_p_0.328",
+         s["exact_chi2"] == 1.83 and s["exact_p"] == 0.3283,
+         [s["exact_chi2"], s["exact_p"]])
+    gate("Q3CLS/proportional_rejected_chi2_16.67_p_0.0006",
+         s["prop_chi2"] == 16.67 and s["prop_p"] == 0.0006,
+         [s["prop_chi2"], s["prop_p"]])
+    gate("Q3CLS/stopped_sample_prob_at_least_one_C9_is_0.162",
+         s["stopped_sample"]["prob_at_least_one_C9_under_exact"] == 0.162,
+         s["stopped_sample"])
+    return {"N": s["N"], "exact_chi2": s["exact_chi2"], "exact_p": s["exact_p"],
+            "prop_chi2": s["prop_chi2"], "prop_p": s["prop_p"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1682,6 +1710,7 @@ def main():
     bigq2_out = gate_big_q_trace_followup()
     realstat_out = gate_realisation_status()
     finw_out = gate_final_witnesses()
+    q3cls_out = gate_q3_class_level()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1748,6 +1777,7 @@ def main():
         "big_q_trace_followup": bigq2_out,
         "realisation_status": realstat_out,
         "final_witnesses": finw_out,
+        "q3_class_level": q3cls_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

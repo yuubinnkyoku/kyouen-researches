@@ -1286,6 +1286,34 @@ class FinalWitnessesTests(unittest.TestCase):
         self.assertTrue(s["found"])
 
 
+class Q3ClassLevelTests(unittest.TestCase):
+    """Class-level (bucket (1,1), via t3) test at q=3 (K2923)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q3_bucket11_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+        with open(os.path.join(HERE, "output", "class_level_q3_bucket11.json"),
+                  encoding="utf-8") as fh:
+            cls.r = json.load(fh)
+
+    def test_raw_sample(self):
+        self.assertEqual(self.r["smooth"], 693)
+        self.assertEqual(self.r["bucket_11"], 110)
+        self.assertEqual(self.r["t3hist"], {"-2": 80, "1": 30})
+
+    def test_exact_fits_and_prop_rejected(self):
+        self.assertEqual(self.s["obs"], {"C9": 0, "C23": 30, "C14": 80})
+        self.assertEqual(self.s["exact_chi2"], 1.83)
+        self.assertEqual(self.s["exact_p"], 0.3283)
+        self.assertEqual(self.s["prop_chi2"], 16.67)
+        self.assertEqual(self.s["prop_p"], 0.0006)
+
+    def test_stopped_sample_caveat(self):
+        self.assertEqual(self.s["stopped_sample"]["prob_at_least_one_C9_under_exact"], 0.162)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
