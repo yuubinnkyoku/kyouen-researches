@@ -1,4 +1,4 @@
-# claim (2105z): class-3984 battery from-scratch stake (u62 band rank 139, the first u62-band queue item after u61 exhaustion) — STAKED
+# claim (2105z): class-3984 battery from-scratch stake (u62 band rank 139, the first u62-band queue item after u61 exhaustion) — CLOSED (STOP_AT_WIN terminal 1/62, WIN child 145989)
 
 - Session context: 2105z long-lane session. Self-label 2105z. This
   session first prepared a 34337 stake (extraction + kit staging +
@@ -59,3 +59,26 @@
 - Read-only planning context: verdicts NOT consumed, all rows
   adoption-pending scratch, WIN/LOSS adjudication is the chain
   owner's alone. 11x11 empty board UNKNOWN (unchanged).
+
+## Closure addendum (2105z, 21:10:07Z terminal)
+
+- STOP_AT_WIN terminal 1/62: **WIN child 145989** (dual-service
+  3984 + 6439), first key in published priority order. Gate 4/4
+  fresh-cold WIN node-exact @15M (nodes 4,251,242), third A/B
+  pair-identical WIN @15M (nodes 4,962,344), legal 90 == expected,
+  verdict CSV row identical-pair, 0 mismatches.
+- k18cal END bracket PASS at 21:11:30Z (manual run; STOP_AT_WIN
+  bypasses the END block): gate 2x node-exact 2794769, third
+  3,206,199 ttOverwrites=66,792. START bracket PASS at 21:03:09Z.
+- 61 keys unmeasured, completeness not claimed. In-flight partials
+  disclosed (142892: legal + gate pp1/pp2 LOSS-result
+  10,179,644 node-identical, incomplete; 145579: legal probe only).
+- 145989 is adoption-pending scratch; adjudication is the chain
+  owner's alone. Cross-host xcheck pending per the 1500z convention.
+  6439 already holds WIN 223358 (its own 0600z battery): 145989 is a
+  second independent cross-battery WIN witness for 6439 and the
+  first for 3984 (adoption-pending projections).
+- audit_3984.py latent path bug recorded, unfixed (pinned
+  stake-time scripts; disclosure only). Closure audit per the 29828
+  convention. 11x11 empty board UNKNOWN (unchanged); verdicts NOT
+  consumed.
