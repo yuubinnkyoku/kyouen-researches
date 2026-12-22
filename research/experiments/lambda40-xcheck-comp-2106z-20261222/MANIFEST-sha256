@@ -1,0 +1,15 @@
+MANIFEST-sha256 — lambda40-xcheck-comp-2106z-20261222 (K2849)
+5 pins (sha256, byte-exact):
+
+9e7ea79806f6da1cb8d2da8c66dd4dd20e2bf8b26315498d9f9d3d0b5e8ac655  xcheck_comp40.py
+d3dae74bd6d15b4371ba7ff7378838f47795ccf12888e9e17de87fca397995e4  e40fortieth.py
+5cef0b537bae4000e4146805a237741476005e5f6708636653d6d286613ad7aa  outputs/out-xcheck-comp40-run1.txt
+5cef0b537bae4000e4146805a237741476005e5f6708636653d6d286613ad7aa  outputs/out-xcheck-comp40-run2.txt
+82144151fd273d235686c29efda184c519ef42a9f310d06d87d2d15cd192973f  README.md
+
+notes:
+- outputs run1/run2 identical sha256 = 2-run byte-exact determinism.
+- e40fortieth.py sha256 = the e40 kit (K2844) / dform40 (K2847) /
+  lambda40 (K2848) kit pin (same blob; included for self-containment).
+- xcheck_comp40.py finds e40fortieth.py via same-dir / work-dir / cwd
+  search paths; run from the kit directory.
