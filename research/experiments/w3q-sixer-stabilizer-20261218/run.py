@@ -1617,6 +1617,37 @@ def gate_q11_seventh_sample():
             "combined7_p_tv": c["exact"]["p_tv"], "combined7_p_chi2": c["exact"]["p_chi2"]}
 
 
+def gate_fast_lines_and_q5_bucket13():
+    """fast_lines validation and the q=5 bucket (1,3) class-level test (K2937)."""
+    import json
+    with open(os.path.join(OUT, "fast_lines_validation.json"), encoding="utf-8") as fh:
+        v = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q5_bucket13_summary.json"),
+              encoding="utf-8") as fh:
+        s = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q5_bucket13.json"), encoding="utf-8") as fh:
+        r = json.load(fh)
+    gate("FASTLINES/matches_count_lines_at_q9_q16",
+         v["9"]["match"] is True and v["16"]["match"] is True,
+         [v["9"], v["16"]])
+    gate("FASTLINES/q16_4.84s_to_0.54s",
+         v["16"]["slow_s"] == 4.84 and v["16"]["fast_s"] == 0.54,
+         [v["16"]["slow_s"], v["16"]["fast_s"]])
+    gate("QC5B13/sample_600_464_smooth_96_bucket13_hist_69_27",
+         r["smooth"] == 464 and r["bucket_13"] == 96
+         and r["f25_line_hist"] == {"3": 69, "7": 27},
+         r["f25_line_hist"])
+    gate("QC5B13/exact_chi2_1.38_p_0.2763",
+         s["N"] == 96 and s["obs"] == [27, 69]
+         and s["exact_chi2"] == 1.38 and s["exact_p"] == 0.2763,
+         s["obs"])
+    gate("QC5B13/proportional_chi2_1.17_p_0.332_also_fits",
+         s["prop_chi2"] == 1.17 and s["prop_p"] == 0.332,
+         [s["prop_chi2"], s["prop_p"]])
+    return {"q5_bucket13_N": s["N"], "exact_p": s["exact_p"], "prop_p": s["prop_p"],
+            "fast_lines_match": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2150,6 +2181,7 @@ def main():
     qc5_out = gate_q5_class_level()
     qc4b13_out = gate_q4_bucket13_class_level()
     q11sev_out = gate_q11_seventh_sample()
+    qc5b13_out = gate_fast_lines_and_q5_bucket13()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2230,6 +2262,7 @@ def main():
         "q5_class_level": qc5_out,
         "q4_bucket13_class_level": qc4b13_out,
         "q11_seventh_sample": q11sev_out,
+        "q5_bucket13_class_level": qc5b13_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -5212,10 +5212,62 @@
    },
    "gate": "Q11SEV/combined7_proportional_p_0.0033",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "fast": 1,
+     "fast_s": 0.07,
+     "match": true,
+     "slow": 1,
+     "slow_s": 0.51
+    },
+    {
+     "fast": 0,
+     "fast_s": 0.54,
+     "match": true,
+     "slow": 0,
+     "slow_s": 4.84
+    }
+   ],
+   "gate": "FASTLINES/matches_count_lines_at_q9_q16",
+   "ok": true
+  },
+  {
+   "detail": [
+    4.84,
+    0.54
+   ],
+   "gate": "FASTLINES/q16_4.84s_to_0.54s",
+   "ok": true
+  },
+  {
+   "detail": {
+    "3": 69,
+    "7": 27
+   },
+   "gate": "QC5B13/sample_600_464_smooth_96_bucket13_hist_69_27",
+   "ok": true
+  },
+  {
+   "detail": [
+    27,
+    69
+   ],
+   "gate": "QC5B13/exact_chi2_1.38_p_0.2763",
+   "ok": true
+  },
+  {
+   "detail": [
+    1.17,
+    0.332
+   ],
+   "gate": "QC5B13/proportional_chi2_1.17_p_0.332_also_fits",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 340,
+ "gates_total": 345,
  "incidence": {
   "collision": [
    {
@@ -7280,6 +7332,12 @@
   "combined3_11_N": 320,
   "combined3_11_exact_p": 0.0203,
   "combined3_11_prop_p": 0.2386
+ },
+ "q5_bucket13_class_level": {
+  "exact_p": 0.2763,
+  "fast_lines_match": true,
+  "prop_p": 0.332,
+  "q5_bucket13_N": 96
  },
  "q5_class_level": {
   "q5_bucket_02_p": 0.9143,

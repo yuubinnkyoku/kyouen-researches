@@ -1662,6 +1662,42 @@ class Q11SeventhTests(unittest.TestCase):
         self.assertEqual(self.d["combined7"]["homogeneity"]["df"], 36)
 
 
+class FastLinesTests(unittest.TestCase):
+    """fast_lines validated against count_lines (K2937)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "fast_lines_validation.json"),
+                  encoding="utf-8") as fh:
+            cls.v = json.load(fh)
+
+    def test_matches(self):
+        self.assertTrue(self.v["9"]["match"])
+        self.assertTrue(self.v["16"]["match"])
+
+    def test_q16_speedup(self):
+        self.assertEqual(self.v["16"]["slow_s"], 4.84)
+        self.assertEqual(self.v["16"]["fast_s"], 0.54)
+
+
+class Q5Bucket13Tests(unittest.TestCase):
+    """q=5 bucket (1,3) class-level test via F25-lines (K2937)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q5_bucket13_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+
+    def test_fits_both(self):
+        self.assertEqual(self.s["N"], 96)
+        self.assertEqual(self.s["obs"], [27, 69])
+        self.assertEqual(self.s["exact_chi2"], 1.38)
+        self.assertEqual(self.s["exact_p"], 0.2763)
+        self.assertEqual(self.s["prop_chi2"], 1.17)
+        self.assertEqual(self.s["prop_p"], 0.332)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
