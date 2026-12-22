@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 # Generate outputs/prec130-e32-values.txt: all-digit prec130 values for the
 # e32thirtysecond kit (gamma..e32, the 17 new constants incl. the two-char
-# EM(c0) and EL'(c0)/EK''(c0), the TRUE TOP Y16th(c0) FIRST ALIVE at
-# n=32=2p (K2802 general law 6th verification point, denominator
-# 16! = 20922789888000), the first two-item consumption X15th(c0) THIRD
-# time (multisets (1^14,3),(1^13,2^2); the TRUE TOP X15th was first
-# alive at n=30=2p), G'(c0), c0).
+# EM(c0) and EL'(c0), the TRUE TOP Y16th(c0) (Y deg 16: FIRST ALIVE at
+# n=32=2p, K2802 general law 6th verification point, denominator
+# 16! = 20922789888000), the X15th(c0) THIRD time (2 items:
+# (1^14,3),(1^13,2,2); the TRUE TOP X15th was first alive at n=30=2p),
+# G'(c0), c0).
 # Mirrors prec130-e31-values.txt format (the e31 kit, K2820).
 import os
 from decimal import getcontext
@@ -13,7 +13,7 @@ from decimal import getcontext
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _CANDS = [
     os.path.join(_HERE, 'e32thirtysecond.py'),
-    '/home/user/work/e32regen/e32thirtysecond.py',
+    '/home/user/work/e32kit/e32thirtysecond.py',
     'e32thirtysecond.py',
 ]
 SRC = None
@@ -68,7 +68,7 @@ print('written', len(rows), 'rows')
 _sum = None
 for _p in (os.path.join(_HERE, 'out-e32-run1.txt'),
            os.path.join(_HERE, 'outputs', 'out-e32-run1.txt'),
-           '/home/user/work/e32regen/out-e32-run1.txt'):
+           '/home/user/work/e31kit/out-e32-run1.txt'):
     if os.path.exists(_p):
         for line in open(_p):
             if line.startswith('SUMMARY: e32 = '):
@@ -87,7 +87,7 @@ _e31p = None
 for _p in (os.path.join(_HERE, 'prec130-e31-values.txt'),
            os.path.join(_HERE, 'out-prec130-e31-values.txt'),
            os.path.join(_HERE, 'outputs', 'prec130-e31-values.txt'),
-           '/home/user/work/e32regen/outputs/prec130-e31-values.txt'):
+           '/home/user/work/e32kit/outputs/prec130-e31-values.txt'):
     if os.path.exists(_p):
         _e31p = _p
         break

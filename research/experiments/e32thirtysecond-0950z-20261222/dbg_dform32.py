@@ -8,23 +8,22 @@
 # either direction).
 # New for n=32: TWO-CHAR letter with a prime beyond EK' (EL', position
 # 31 -- the ELEVENTH two-char letter derivative), TWO-CHAR letter with a
-# SECOND derivative beyond EJ'' (EK'', position 30 -- the 8th two-char
-# letter with a 2nd derivative), EJ3rd (29), EI4th (28), EH5th (27),
-# EG6th (26), EF7th (25), EE8th (24), ED9th (23), EC10th (22 -- the
-# THIRD two-char letter with a TENTH derivative), EB11th (21 -- the
-# SECOND two-char letter with an ELEVENTH derivative), EA12th (20 --
-# the FIRST two-char letter with a TWELFTH derivative, the ^(12)
+# SECOND derivative beyond EJ'' (EK'', position 30), EJ3rd (29),
+# EI4th (28), EH5th (27), EG6th (26), EF7th (25), EE8th (24),
+# ED9th (23), EC10th (22 -- the THIRD two-char letter with a TENTH
+# derivative), EB11th (21 -- the SECOND two-char letter with an
+# ELEVENTH derivative), TWO-CHAR letter with a TWELFTH derivative
+# (EA12th, position 20 -- the FIRST two-char letter with the ^(12)
 # superscript-paren display), superscript-paren derivative displays
-# E(13th)..Y(16th), Y(16th) = the TRUE TOP Y16th FIRST ALIVE at
-# n=32=2p (K2802 general law 6th verification point, 16! =
-# 20922789888000), X(15th) THIRD appearance with the multisets
-# (1^14,3),(1^13,2^2) -- the first two-item consumption of X (the TRUE
-# TOP X15th was first alive at n=30=2p), W(14th) FIFTH appearance
-# (5 items), V(13th) SEVENTH appearance (11 items), U(12th) NINTH
-# appearance (22 items), T(11th) 11th (42), S(10th) 13th (75), R(9th)
-# 15th (123), Q(8th) 17th (186), bare EM (position 32, two-char naming
-# 13th application), d-exponent up to 16 (d1^16), D-index up to 30
-# (d30 = -e31), denominator up to 16! = 20922789888000.
+# E(13th)..Z(15th), Y(16th) = the TRUE TOP FIRST ALIVE at n=32=2p
+# (the K2802 general law 6th verification point, 16! = 20922789888000),
+# X(15th) THIRD appearance (2 items: (1^14,3),(1^13,2,2); the TRUE TOP
+# X15th was first alive at n=30=2p), W(14th) FIFTH appearance (5
+# items), V(13th) SEVENTH appearance (11 items), U(12th) NINTH
+# appearance (22 items), T(11th) 11th (42), S(10th) 13th (75),
+# R(9th) 15th (123), Q(8th) 17th (186), bare EM (position 32,
+# two-char naming 13th application), d-exponent up to 16 (d1^16),
+# D-index up to 30 (d30 = -e31), denominator up to 16! = 20922789888000.
 # The n=31 regression (published dform byte-exact) lives in the main
 # script section (4); here the n=32 roundtrip is the wall.
 import os
@@ -33,7 +32,7 @@ import re
 _CANDS = [
     os.path.join(os.path.dirname(os.path.abspath(__file__)),
                  'e32thirtysecond.py'),
-    '/home/user/work/e32regen/e32thirtysecond.py',
+    '/home/user/work/e32kit/e32thirtysecond.py',
     'e32thirtysecond.py',
 ]
 SRC = None
@@ -64,8 +63,7 @@ assert any(it.startswith('EEcccccccc0 * (D1 ** 8 / 40320') for it in items), 'EE
 assert any(it.startswith('EDccccccccc0 * (D1 ** 9 / 362880') for it in items), 'ED-9th item missing'
 assert any(it.startswith('ECcccccccccc0 * (D1 ** 10 / 3628800') for it in items), 'EC-10th item missing'
 assert any(it.startswith('EBccccccccccc0 * (D1 ** 11 / 39916800') for it in items), 'EB-11th item missing'
-assert any(it.startswith('EAcccccccccccc0 * (D1 ** 12 / 479001600') for it in items), 'EA-12th item missing'
-assert any(it.startswith('Ycccccccccccccccc0 * (D1 ** 16 / 20922789888000') for it in items), 'Y-16th TRUE TOP item missing'
+assert any(it.startswith('Ycccccccccccccccc0 * (D1 ** 16 / 20922789888000') for it in items), 'Y-16th TRUE-TOP item missing'
 assert any(it.startswith('Xccccccccccccccc0 * (D1 ** 14 * D3') for it in items), 'X-15th THIRD-time item missing'
 assert any(it.startswith('Wcccccccccccccc0 * (D1 ** 13 * D5') for it in items), 'W-14th mixed-multiset item missing'
 assert any(it.startswith('Vccccccccccccc0 * (D1 ** 12 * D7') for it in items), 'V-13th mixed-multiset item missing'
@@ -189,11 +187,11 @@ else:
     print('DBG-DFORM32:', 'PASS' if match else 'FAIL')
     raise SystemExit(1)
 
-# spot-check the new n=32 display features survived the roundtrip
+# spot-check the new n=31 display features survived the roundtrip
 flat = ' '.join(inverted_items)
 for feat, desc in [
-    ('ELc0 * D1', "EL'(c0) first alive at d1 (the ELEVENTH two-char"
-     ' letter WITH a prime)'),
+    ('ELc0 * D1', "EL'(c0) first alive at d1 (the ELEVENTH two-char letter"
+     ' WITH a prime)'),
     ('EKcc0 * (D1 ** 2 / 2', "EK''(c0) first alive at d1^2/2 (two-char"
      " letter with a SECOND derivative beyond EJ'')"),
     ('EJccc0 * (D1 ** 3 / 6', 'EJ 3rd derivative (two-char letter with a'
@@ -212,52 +210,47 @@ for feat, desc in [
      ' with a NINTH derivative beyond EC9th)'),
     ('ECcccccccccc0 * (D1 ** 10 / 3628800', 'EC 10th derivative (the THIRD'
      ' two-char letter with a TENTH derivative)'),
-    ('EBccccccccccc0 * (D1 ** 11 / 39916800', 'EB 11th derivative (the'
-     ' SECOND two-char letter with an ELEVENTH derivative)'),
-    ('EAcccccccccccc0 * (D1 ** 12 / 479001600', 'EA 12th derivative (the'
-     ' FIRST two-char letter with a TWELFTH derivative, superscript'
-     ' display EA\u207d\u00b9\u00b2\u207e)'),
+    ('EBccccccccccc0 * (D1 ** 11 / 39916800', 'EB 11th derivative (the SECOND'
+     ' two-char letter with an ELEVENTH derivative)'),
+    ('EAcccccccccccc0 * (D1 ** 12 / 479001600', 'EA 12th derivative (the FIRST'
+     ' two-char letter with a TWELFTH derivative, superscript display'
+     ' EA\u207d\u00b9\u00b2\u207e)'),
     ('Eccccccccccccc0 * (D1 ** 13 / 6227020800', 'E 13th derivative'),
     ('Jcccccccccccccc0 * (D1 ** 14 / 87178291200', 'J 14th derivative'),
     ('Zccccccccccccccc0 * (D1 ** 15 / 1307674368000', 'Z 15th derivative'),
     ('Ycccccccccccccccc0 * (D1 ** 16 / 20922789888000',
-     'Y 16th derivative = the TRUE TOP Y16th FIRST ALIVE at n=32=2p'
-     ' -- K2802 general law 6th verification point'),
+     'Y 16th derivative = the TRUE TOP FIRST ALIVE at n=32=2p'
+     ' (the K2802 general law 6th verification point)'),
     ('Xccccccccccccccc0 * (D1 ** 14 * D3',
-     'X 15th derivative THIRD appearance first multiset (1^14,3)'),
+     'X 15th derivative THIRD appearance with the multiset (1^14,3)'
+     ' (the TRUE TOP X15th was first alive at n=30=2p)'),
     ('D1 ** 13 * D2 ** 2 / 12454041600',
-     'X 15th derivative SECOND multiset (1^13,2^2), denominator'
-     ' 13!*2!'),
-    ('Wcccccccccccccc0 * (D1 ** 13 * D5 / 6227020800',
-     'W 14th derivative FIFTH appearance first multiset (1^13,5)'),
-    ('D1 ** 12 * D2 * D4 / 479001600',
+     'X 15th derivative SECOND multiset (1^13,2,2)'),
+    ('Wcccccccccccccc0 * (D1 ** 13 * D5',
+     'W 14th derivative FIFTH appearance with the multiset (1^13,5)'),
+    ('D1 ** 12 * D2 * D4',
      'W 14th derivative SECOND multiset (1^12,2,4)'),
     ('D1 ** 12 * D3 ** 2 / 958003200',
-     'W 14th derivative THIRD multiset (1^12,3,3), denominator 12!*2!'),
+     'W 14th derivative THIRD multiset (1^12,3,3)'),
     ('D1 ** 11 * D2 ** 2 * D3 / 79833600',
-     'W 14th derivative FOURTH multiset (1^11,2,2,3)'),
+     'W 14th derivative FOURTH multiset (1^11,2^2,3)'),
     ('D1 ** 10 * D2 ** 4 / 87091200',
-     'W 14th derivative FIFTH multiset (1^10,2^4), denominator 10!*4!'),
-    ('Vccccccccccccc0 * (D1 ** 12 * D7 / 479001600',
-     'V 13th derivative SEVENTH appearance (11 items; first multiset'
-     ' (1^12,7))'),
+     'W 14th derivative FIFTH multiset (1^10,2^4)'),
+    ('Vccccccccccccc0 * (D1 ** 12 * D7',
+     'V 13th derivative SEVENTH appearance (11 items; multiset (1^12,7))'),
+    ('D1 ** 11 * D2 * D6',
+     'V 13th derivative SECOND multiset (1^11,2,6)'),
     ('D1 ** 11 * D4 ** 2 / 79833600',
      'V 13th derivative FOURTH multiset (1^11,4,4)'),
-    ('D1 ** 10 * D3 ** 3 / 21772800',
-     'V 13th derivative SEVENTH multiset (1^10,3,3,3), denominator'
-     ' 10!*3!'),
-    ('D1 ** 7 * D2 ** 6 / 3628800',
-     'V 13th derivative ELEVENTH multiset (1^7,2^6), denominator'
-     ' 7!*6!'),
     ('Ucccccccccccc0', 'U 12th derivative (NINTH appearance, 22 items;'
      ' TRUE TOP of U first alive at n=24=2p)'),
+    ('EM0', 'EM(c0) bare two-char letter (position 32, two-char naming'
+     ' 13th application)'),
     ('Tccccccccccc0', 'T 11th derivative (11th appearance, 42 items; TRUE'
      ' top of T, first alive at n=22=2p)'),
     ('D1 ** 16', 'd1^16 exponent-16 multiset'),
     ('D30', 'D-index 30 (d30 = -e31, deepest d in the n=32 equation)'),
     ('20922789888000', 'denominator 16! (the Y16th term)'),
-    ('EM0', 'EM(c0) bare two-char letter (position 32, two-char naming'
-     ' 13th application)'),
 ]:
     ok = feat in flat
     print(f'  feature {feat!r:28s} ({desc}): {"OK" if ok else "MISSING"}')

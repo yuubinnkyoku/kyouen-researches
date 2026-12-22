@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Independent check of a31/b31/w31/EM_poly via mechanical truncated-series
+# Independent check of a31/b31/w31/EL_poly via mechanical truncated-series
 # multiplication (float64).  This route does NOT use the partition/
 # composition table: pw(u,m)[31] is computed by repeated convolution, so a
 # wrong multinomial coefficient (the K2768 1/36-vs-1/12 class of bug)
@@ -7,17 +7,17 @@
 #   p_k = tau*(b+2)*b^(k-1), q_k = tau*(b+1/2)*b^(k-1), r_k = 2*tau*b^(k-1)
 #   a31 = sA*[cos p]_31 + cA*[sin p]_31, b31 same with q/B
 #   w31 = [cos R + sin R]_31 (R = 2u series), cos31 = w31
-#   EM  = SQ2/2 * w31 + 2 * sum_{i+j=32} SA[i]*SB[j]
+#   EM  = SQ2/2 * w32 + 2 * sum_{i+j=32} SA[i]*SB[j]
 #         where SA = [sin(A+p)] series, SB = [sin(B+q)] series.
-# Regression of the checker itself at order 31 (a31/b31/w31/EL_poly,
-# published in the e31 kit (e31thirtyfirst-0850z-20261222)) must also pass.
+# Regression of the checker itself at order 31 (a30/b30/w30/EL_poly,
+# published in the e31 kit (e32thirtysecond-0850z-20261222)) must also pass.
 import math
 import os
 
 _CANDS = [
     os.path.join(os.path.dirname(os.path.abspath(__file__)),
                  'e32thirtysecond.py'),
-    '/home/user/work/e32regen/e32thirtysecond.py',
+    '/home/user/work/e32kit/e32thirtysecond.py',
     'e32thirtysecond.py',
 ]
 SRC = None
@@ -29,7 +29,6 @@ assert SRC is not None, 'e32thirtysecond.py not found'
 src = SRC.replace('if __name__ == "__main__":\n    main()', '')
 src = src.replace("if __name__ == '__main__':\n    main()", '')
 ns = {}
-
 exec(src, ns)
 
 D = ns['D']
