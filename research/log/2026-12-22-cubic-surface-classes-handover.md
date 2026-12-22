@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (458 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (255 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (465 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (257 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -280,5 +280,31 @@ uv run --locked python -m unittest test_sixer   # テスト (255 個, ~35 秒)
   新ゲート `F8BASE/*` 6 + `VERIFYF8/*` 2 = 8 → **458 ゲート / 255 テスト**。
 - 残る問い: 5 衝突群の F8-同型性 (特に 66912/67195 はどちらも F8-split);
   F16 底変換 (7 類)、F8-Aut、twist 等。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 6): F8 同型類はちょうど 30 (K2955)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f8-isomorphism-classes.md`。
+
+- F8 の 5 衝突群を **structured frame search** で解決 (`f8_isom_search.py`;
+  eck4 / H_out / line_type / G1_plane の 4 モード: F8-Eckardt 点・F8 直線・
+  接平面型・13 Eckardt 点の載る平面 H で候補を制限)。
+  6 個の明示同型 (λ∈F8*) を全 585 点で検証 (homogeneous: `Fval(T,Mp)=λFval(S,p)`、
+  正規化すると s³ 倍のバグ → 修正)。
+- **36 F2 類 → 30 F8-同型類**: 3 重 {66880,67144,69968} + 4 対
+  {66913,67194}, {66912,67195}, {66881,67145}, {66891,69969} + 25 単独。
+  **F8 接平面プロファイル 30 値 = 30 類** (完全分離)。
+- F4-同型と F8-同型は互いに包含しない (両方向の反例: 66912/66913 は F4 同型・F8 非同型;
+  66912/67195 は F8 同型・F4 非同型)。
+- 新規: `f8_isom_search.py`, `f8_isom_summary.py`, `opencode_brief_f8iso_20261222.md`,
+  `verify_f8_iso.py` (subagent); 出力 `output/f8_isom_<mode>_<S>_<T>.json` (6),
+  `output/f8_isomorphism_classes.json`, `output/verify_f8_iso.json`,
+  `output/opencode_f8iso_answers_20261222.md`。
+  subagent verifyf8iso: 31 チェック全通過 (6 同型・30 類・構造監査・合成写像)。
+  新ゲート `F8ISO/*` 4 + `VERIFYF8ISO/*` 3 = 7 → **465 ゲート / 257 テスト**。
+  K2954 を更新、K2955 を追加。
+- 残る問い: F16 底変換 (7 F16-Frobenius 類)、F8-Aut、twist/descent、F8 全 census、
+  Karaoğlu の 20 types との対応。
 - 残る問い: 36 類の幾何的分類 (名前・線配置); q=3 の同型類; 文献値照合;
   特異 106 軌道の分類; Aut=720 の群の同定 (aut_structures 参照)。

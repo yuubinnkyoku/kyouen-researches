@@ -2540,6 +2540,69 @@ def gate_verify_f8_geometry():
     return {"n_checks": 69, "n_failed": 0, "n_rows": 36}
 
 
+def gate_f8_isomorphism_classes():
+    """F8-isomorphism classes among the 36 base changes: exactly 30 (K2955)."""
+    import json
+    with open(os.path.join(OUT, "f8_isomorphism_classes.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    merged = sorted(sorted(m["members"]) for m in d["merged_groups"])
+    exp = sorted([[66880, 67144, 69968], [66881, 67145], [66891, 69969],
+                  [66912, 67195], [66913, 67194]])
+    gate("F8ISO/30_classes_30_profiles_complete",
+         d["n_f2_orbits"] == 36
+         and d["n_f8_isomorphism_classes"] == 30
+         and d["n_f8_tangent_profiles"] == 30
+         and d["profile_complete_for_these_classes"] is True
+         and d["profile_groups_split_into_several_classes"] == []
+         and all(d["checks"].values()),
+         [d["n_f8_isomorphism_classes"], d["n_f8_tangent_profiles"]])
+    gate("F8ISO/5_merged_groups_expected_25_singletons",
+         d["n_merged_groups"] == 5 and d["n_singletons"] == 25
+         and merged == exp,
+         merged)
+    gate("F8ISO/6_isomorphisms_verified_homogeneously",
+         len(d["isomorphisms"]) == 6
+         and all(x.get("found") and x.get("verified") is True
+                 and x.get("homogeneous_bad") == 0 for x in d["isomorphisms"])
+         and sorted(x["lambda"] for x in d["isomorphisms"]) == [1, 1, 1, 1, 6, 6],
+         [len(d["isomorphisms"]), sorted(x["lambda"] for x in d["isomorphisms"])])
+    gate("F8ISO/no_missing_search_results",
+         d["missing_search_results"] == [],
+         d["missing_search_results"])
+    return {"n_f8_isomorphism_classes": 30, "n_merged_groups": 5}
+
+
+def gate_verify_f8_iso():
+    """Independent verification of the F8-isomorphism-class result (verify_f8_iso.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f8_iso.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    uf = d["union_find_partition"]
+    comp = d["completeness"]
+    gate("VERIFYF8ISO/all_31_checks_passed",
+         d["all_checks_pass"] is True and len(ch) == 31
+         and all(ch.values()) and d["discrepancies"] == [],
+         [len(ch), d["discrepancies"]])
+    gate("VERIFYF8ISO/union_find_30_classes_and_completeness_both_bounds",
+         uf["n_classes"] == 30
+         and uf["matches_f8_isomorphism_classes_json"]["all_checks_true"] is True
+         and comp["at_least_30"]["holds"] is True
+         and comp["at_most_30"]["holds"] is True
+         and d["f8_tangent_profile"]["bijection_30_profiles_30_classes"] is True
+         and d["isomorphism_summary"]["all_verified"] is True,
+         [uf["n_classes"], comp["at_least_30"]["holds"],
+          comp["at_most_30"]["holds"]])
+    gate("VERIFYF8ISO/structural_audit_alternative_bases_and_composition",
+         d["structural_audit"]["all_four_modes_coverage_valid"] is True
+         and d["structural_audit"]["basis_independence"]
+             ["all_alternative_basis_tests_ok"] is True
+         and d["three_group_composition"]["ok"] is True,
+         [d["structural_audit"]["all_four_modes_coverage_valid"],
+          d["three_group_composition"]["ok"]])
+    return {"all_checks_pass": True, "n_checks": 31, "n_classes": 30}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3097,6 +3160,8 @@ def main():
     verifyf4_out = gate_verify_f4_merge()
     f8_out = gate_f8_base_change()
     verifyf8_out = gate_verify_f8_geometry()
+    f8iso_out = gate_f8_isomorphism_classes()
+    verifyf8iso_out = gate_verify_f8_iso()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3201,6 +3266,8 @@ def main():
         "verify_f4_merge": verifyf4_out,
         "f8_base_change_geometry": f8_out,
         "verify_f8_geometry": verifyf8_out,
+        "f8_isomorphism_classes": f8iso_out,
+        "verify_f8_iso": verifyf8iso_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

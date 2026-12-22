@@ -2240,6 +2240,34 @@ class F8BaseChangeTests(unittest.TestCase):
                           "15": 4, "27": 2})
 
 
+class F8IsomorphismTests(unittest.TestCase):
+    """F8-isomorphism classes among the 36 q=2 base changes: exactly 30 (K2955)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f8_isomorphism_classes.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_exactly_30_classes(self):
+        self.assertEqual(self.d["n_f8_isomorphism_classes"], 30)
+        self.assertEqual(self.d["n_f8_tangent_profiles"], 30)
+        self.assertTrue(self.d["profile_complete_for_these_classes"])
+        self.assertEqual(self.d["n_merged_groups"], 5)
+        self.assertEqual(self.d["n_singletons"], 25)
+        self.assertEqual(self.d["profile_groups_split_into_several_classes"], [])
+
+    def test_merged_groups_and_isos(self):
+        merged = sorted(sorted(m["members"]) for m in self.d["merged_groups"])
+        self.assertEqual(merged, sorted([[66880, 67144, 69968], [66881, 67145],
+                                         [66891, 69969], [66912, 67195],
+                                         [66913, 67194]]))
+        self.assertEqual(len(self.d["isomorphisms"]), 6)
+        self.assertTrue(all(x["found"] and x["verified"] is True
+                            and x["homogeneous_bad"] == 0
+                            for x in self.d["isomorphisms"]))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

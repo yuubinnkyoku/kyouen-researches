@@ -1,0 +1,4923 @@
+{
+ "all_checks_pass": true,
+ "audited_sources_sha256": {
+  "f8_base_change_geometry.py": "42345657237d491524dd50f50e209e258ea6c2d00105bbd393730d4db96cbfc8",
+  "f8_isom_search.py": "a71384cdebb0d7c6c7aef49a4e7ea7514baee60fcaa97db2a0e01787f567b156",
+  "f8_isom_summary.py": "142720c6a9f639b65ca1796a7464b606b5595c2677852ae6b3bbd7a2852ee7c5"
+ },
+ "checks": {
+  "30_distinct_f8_tangent_profiles": true,
+  "30_profiles_bijective_with_30_classes": true,
+  "G1_plane_basis_from_scratch_valid": true,
+  "G1_plane_mapping_checks_ok": true,
+  "all_alternative_basis_tests_ok": true,
+  "all_four_modes_structural_coverage_valid": true,
+  "all_mode_preconditions_hold": true,
+  "all_six_M_invertible": true,
+  "all_six_coefficient_proportional": true,
+  "all_six_found_true": true,
+  "all_six_homogeneous_585_points_ok": true,
+  "all_six_lambdas_match_json_and_claim": true,
+  "all_six_verified_all_585_flag_true": true,
+  "each_class_in_one_profile_group": true,
+  "exactly_30_warranted": true,
+  "geo_json_all_profiles_reproduced": true,
+  "geo_json_checks_all_true": true,
+  "geo_json_collision_groups_equal_recomputed": true,
+  "geo_json_n_distinct_30": true,
+  "lambda_values_are_1_and_6": true,
+  "profile_constant_in_each_class": true,
+  "profile_groups_equal_union_find_classes": true,
+  "summary_json_partition_merged_isos_match": true,
+  "three_group_transitive_composition_ok": true,
+  "three_point_filter_necessary_and_passing": true,
+  "two_point_no_refinement_and_same_partition": true,
+  "union_find_25_singletons": true,
+  "union_find_30_classes": true,
+  "union_find_5_merged_groups_as_claimed": true,
+  "union_find_all_36_covered": true,
+  "union_find_class_sizes_1x25_2x4_3x1": true
+ },
+ "claim": "F2 -> F8 base change of the 36 F2-isomorphism classes yields exactly 30 F8-isomorphism classes",
+ "completeness": {
+  "assumptions": [
+   "The 36 representatives in output/f2_isomorphism_classes.json are the complete, irredundant list of F2-isomorphism classes of smooth cubic surfaces over F2 (verified here: 36 distinct reps/classes, mask and coefficient data consistent, all smooth on F8-points); the F2 census itself was not re-enumerated.",
+   "F8-isomorphism means projective equivalence over F8: T(Mx) = lambda S(x) for M in GL(4,F8), lambda in F8* (for smooth cubic surfaces an abstract F8-isomorphism is induced by such M).",
+   "The statement is about the 36 F2 base changes only; it does not classify all smooth cubic surfaces over F8."
+  ],
+  "at_least_30": {
+   "holds": true,
+   "n_distinct_profiles": 30,
+   "profile_constant_on_union_find_classes": true,
+   "profile_values_match_geo_json": true,
+   "reason": "The F8 tangent profile (multiset over P in X(F8) of (#F8-lines in T_P X, #F8-points in T_P X)) is invariant under every F8-isomorphism: M maps X(F8), F8-lines and tangent planes T_P X to those at M P. The 36 reps take 30 distinct profile values (recomputed independently), and the profile is constant on each union-find class. Hence the 30 classes are pairwise non-isomorphic: at least 30."
+  },
+  "at_most_30": {
+   "holds": true,
+   "n_classes_from_union_find": 30,
+   "reason": "The 6 explicit F8-isomorphisms (all verified) identify the 36 representatives in 5 nontrivial groups (one 3-group, four 2-groups) and 25 singletons: 36 - 2 - 4 = 30 classes. F8-isomorphism is an equivalence relation, so at most 30.",
+   "verified_isomorphisms": true
+  },
+  "claim": "the F2 -> F8 base change of the 36 F2-isomorphism classes yields exactly 30 F8-isomorphism classes",
+  "conclusion": "Fully warranted (up to the standard input that the 36 F2 classes are complete): exactly 30 F8-isomorphism classes, and the F8 tangent profile is a complete invariant on these 30 classes.",
+  "exactly_30": true,
+  "no_unfilled_gap": {
+   "all_pairs_within_a_class_connected": true,
+   "any_uncovered_pair_cannot_be_f8_isomorphic": true,
+   "detail": "Every pair of distinct reps lies either (i) in one of the 30 union-find classes (all members connected by verified isomorphisms, or a singleton), or (ii) in two different classes whose F8 tangent profiles differ. Case (i) is F8-isomorphic; case (ii) is impossible because tangent profile is an F8-isomorphism invariant. There is no pair left uncovered.",
+   "pairs_across_classes_separated_by_profile": true,
+   "two_profile_classes_cannot_be_f8_isomorphic": true
+  },
+  "search_completeness_is_not_load_bearing": "The exactly-30 conclusion uses only (a) the 6 explicit verified isomorphisms (upper bound) and (b) profile invariance plus 30 distinct profiles (lower bound). The structural search audit passes for all four modes, but even if one distrusted the search's completeness, the count would still follow from (a)+(b)."
+ },
+ "discrepancies": [],
+ "elapsed_seconds": 7.01,
+ "f8_tangent_profile": {
+  "all_36_eckardt_counts_match_geo_json": true,
+  "all_36_line_counts_match_geo_json": true,
+  "all_36_point_counts_match_geo_json": true,
+  "all_36_tangent_profiles_match_geo_json": true,
+  "all_36_two_point_profiles_match_geo_json": true,
+  "bijection_30_profiles_30_classes": true,
+  "class_profiles": [
+   {
+    "members": [
+     66880,
+     67144,
+     69968
+    ],
+    "n_members": 3,
+    "tangent_profile_f8": [
+     [
+      1,
+      17,
+      90
+     ],
+     [
+      3,
+      25,
+      15
+     ]
+    ]
+   },
+   {
+    "members": [
+     66881,
+     67145
+    ],
+    "n_members": 2,
+    "tangent_profile_f8": [
+     [
+      0,
+      9,
+      48
+     ],
+     [
+      1,
+      9,
+      6
+     ],
+     [
+      1,
+      17,
+      18
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     66882
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      9,
+      48
+     ],
+     [
+      1,
+      9,
+      1
+     ],
+     [
+      1,
+      17,
+      38
+     ],
+     [
+      3,
+      25,
+      2
+     ]
+    ]
+   },
+   {
+    "members": [
+     66891,
+     69969
+    ],
+    "n_members": 2,
+    "tangent_profile_f8": [
+     [
+      0,
+      9,
+      48
+     ],
+     [
+      1,
+      9,
+      3
+     ],
+     [
+      1,
+      17,
+      6
+     ]
+    ]
+   },
+   {
+    "members": [
+     66904
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      9,
+      64
+     ],
+     [
+      1,
+      9,
+      1
+     ],
+     [
+      1,
+      17,
+      8
+     ]
+    ]
+   },
+   {
+    "members": [
+     66912,
+     67195
+    ],
+    "n_members": 2,
+    "tangent_profile_f8": [
+     [
+      1,
+      17,
+      12
+     ],
+     [
+      3,
+      24,
+      96
+     ],
+     [
+      3,
+      25,
+      13
+     ]
+    ]
+   },
+   {
+    "members": [
+     66913,
+     67194
+    ],
+    "n_members": 2,
+    "tangent_profile_f8": [
+     [
+      0,
+      10,
+      32
+     ],
+     [
+      1,
+      9,
+      12
+     ],
+     [
+      1,
+      17,
+      12
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     66920
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      24
+     ],
+     [
+      1,
+      9,
+      4
+     ],
+     [
+      1,
+      10,
+      8
+     ],
+     [
+      1,
+      16,
+      16
+     ],
+     [
+      1,
+      17,
+      4
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     66921
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      8
+     ],
+     [
+      0,
+      10,
+      24
+     ],
+     [
+      1,
+      9,
+      2
+     ],
+     [
+      1,
+      16,
+      48
+     ],
+     [
+      1,
+      17,
+      4
+     ],
+     [
+      3,
+      25,
+      3
+     ]
+    ]
+   },
+   {
+    "members": [
+     67176
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      16
+     ],
+     [
+      0,
+      10,
+      48
+     ],
+     [
+      1,
+      17,
+      24
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     67920
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      15
+     ],
+     [
+      0,
+      9,
+      6
+     ],
+     [
+      0,
+      10,
+      27
+     ],
+     [
+      1,
+      10,
+      1
+     ],
+     [
+      1,
+      16,
+      26
+     ],
+     [
+      1,
+      17,
+      10
+     ],
+     [
+      3,
+      24,
+      3
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     67928
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      28
+     ],
+     [
+      0,
+      9,
+      8
+     ],
+     [
+      0,
+      10,
+      28
+     ],
+     [
+      1,
+      9,
+      1
+     ],
+     [
+      1,
+      17,
+      8
+     ]
+    ]
+   },
+   {
+    "members": [
+     68105
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      22
+     ],
+     [
+      0,
+      9,
+      3
+     ],
+     [
+      0,
+      10,
+      39
+     ],
+     [
+      1,
+      9,
+      1
+     ],
+     [
+      1,
+      16,
+      8
+     ]
+    ]
+   },
+   {
+    "members": [
+     68109
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      17
+     ],
+     [
+      0,
+      9,
+      13
+     ],
+     [
+      0,
+      10,
+      34
+     ],
+     [
+      1,
+      9,
+      1
+     ],
+     [
+      1,
+      16,
+      8
+     ]
+    ]
+   },
+   {
+    "members": [
+     68121
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      15
+     ],
+     [
+      0,
+      9,
+      1
+     ],
+     [
+      0,
+      10,
+      6
+     ],
+     [
+      1,
+      9,
+      1
+     ],
+     [
+      1,
+      10,
+      11
+     ],
+     [
+      1,
+      16,
+      18
+     ],
+     [
+      1,
+      17,
+      2
+     ],
+     [
+      3,
+      24,
+      3
+     ]
+    ]
+   },
+   {
+    "members": [
+     68125
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      9,
+      7
+     ],
+     [
+      0,
+      10,
+      27
+     ],
+     [
+      1,
+      9,
+      1
+     ],
+     [
+      1,
+      10,
+      1
+     ],
+     [
+      1,
+      16,
+      38
+     ],
+     [
+      1,
+      17,
+      6
+     ],
+     [
+      3,
+      24,
+      9
+     ]
+    ]
+   },
+   {
+    "members": [
+     68169
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      12
+     ],
+     [
+      0,
+      9,
+      3
+     ],
+     [
+      0,
+      10,
+      27
+     ],
+     [
+      1,
+      10,
+      6
+     ],
+     [
+      1,
+      16,
+      24
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     68173
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      1
+     ],
+     [
+      0,
+      9,
+      1
+     ],
+     [
+      0,
+      10,
+      12
+     ],
+     [
+      1,
+      16,
+      36
+     ],
+     [
+      1,
+      17,
+      12
+     ],
+     [
+      3,
+      24,
+      42
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     68185
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      25
+     ],
+     [
+      0,
+      9,
+      3
+     ],
+     [
+      0,
+      10,
+      36
+     ],
+     [
+      1,
+      16,
+      24
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     68189
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      20
+     ],
+     [
+      0,
+      9,
+      13
+     ],
+     [
+      0,
+      10,
+      31
+     ],
+     [
+      1,
+      16,
+      24
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     69936
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      24
+     ],
+     [
+      0,
+      9,
+      7
+     ],
+     [
+      0,
+      10,
+      32
+     ],
+     [
+      1,
+      16,
+      8
+     ],
+     [
+      1,
+      17,
+      10
+     ]
+    ]
+   },
+   {
+    "members": [
+     70162
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      9,
+      65
+     ]
+    ]
+   },
+   {
+    "members": [
+     70178
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      25
+     ],
+     [
+      0,
+      9,
+      6
+     ],
+     [
+      0,
+      10,
+      34
+     ],
+     [
+      1,
+      16,
+      18
+     ],
+     [
+      1,
+      17,
+      3
+     ],
+     [
+      3,
+      24,
+      3
+     ]
+    ]
+   },
+   {
+    "members": [
+     70179
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      28
+     ],
+     [
+      0,
+      9,
+      8
+     ],
+     [
+      0,
+      10,
+      9
+     ],
+     [
+      1,
+      10,
+      3
+     ],
+     [
+      1,
+      16,
+      8
+     ],
+     [
+      1,
+      17,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     70192
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      28
+     ],
+     [
+      0,
+      9,
+      8
+     ],
+     [
+      0,
+      10,
+      27
+     ],
+     [
+      1,
+      10,
+      1
+     ],
+     [
+      1,
+      16,
+      8
+     ],
+     [
+      1,
+      17,
+      1
+     ]
+    ]
+   },
+   {
+    "members": [
+     70193
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      30
+     ],
+     [
+      0,
+      9,
+      9
+     ],
+     [
+      0,
+      10,
+      10
+     ]
+    ]
+   },
+   {
+    "members": [
+     72226
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      28
+     ],
+     [
+      0,
+      9,
+      4
+     ],
+     [
+      0,
+      10,
+      17
+     ]
+    ]
+   },
+   {
+    "members": [
+     73248
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      27
+     ],
+     [
+      0,
+      9,
+      2
+     ],
+     [
+      0,
+      10,
+      34
+     ],
+     [
+      1,
+      16,
+      16
+     ],
+     [
+      1,
+      17,
+      2
+     ]
+    ]
+   },
+   {
+    "members": [
+     73250
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      30
+     ],
+     [
+      0,
+      9,
+      14
+     ],
+     [
+      0,
+      10,
+      21
+     ]
+    ]
+   },
+   {
+    "members": [
+     78091
+    ],
+    "n_members": 1,
+    "tangent_profile_f8": [
+     [
+      0,
+      8,
+      30
+     ],
+     [
+      0,
+      9,
+      13
+     ],
+     [
+      0,
+      10,
+      20
+     ],
+     [
+      1,
+      10,
+      1
+     ],
+     [
+      1,
+      16,
+      8
+     ],
+     [
+      1,
+      17,
+      1
+     ]
+    ]
+   }
+  ],
+  "classes_equal_profile_groups": true,
+  "collision_groups_equal": true,
+  "collision_groups_equal_union_find_merged_groups": true,
+  "collision_groups_geo_json": [
+   [
+    66880,
+    67144,
+    69968
+   ],
+   [
+    66881,
+    67145
+   ],
+   [
+    66891,
+    69969
+   ],
+   [
+    66912,
+    67195
+   ],
+   [
+    66913,
+    67194
+   ]
+  ],
+  "collision_groups_recomputed": [
+   [
+    66880,
+    67144,
+    69968
+   ],
+   [
+    66881,
+    67145
+   ],
+   [
+    66891,
+    69969
+   ],
+   [
+    66912,
+    67195
+   ],
+   [
+    66913,
+    67194
+   ]
+  ],
+  "each_class_lies_in_one_profile_group": true,
+  "eckardt_set_equals_type_3_25_set_all_36": true,
+  "geo_checks_all_true": true,
+  "geo_json_fields": {
+   "checks": {
+    "all_36_rows": true,
+    "all_f4_merged_groups_split_at_f8": true,
+    "f8_eckardt_equals_(3,25)_count": true,
+    "f8_lines_equal_1_plus_3_cycles": true,
+    "f8_points_equal_65_plus_8_t3": true,
+    "five_f8_profile_collision_groups": true,
+    "thirty_distinct_f8_tangent_profiles": true,
+    "twelve_f8_frobenius_classes": true,
+    "two_point_no_refinement": true
+   },
+   "f8_tangent_profile_n_distinct": 30,
+   "f8_tangent_profile_sizes_histogram": {
+    "1": 25,
+    "2": 4,
+    "3": 1
+   },
+   "f8_two_point_profile_n_distinct": 30,
+   "f8_two_point_refines": false,
+   "f8_two_point_same_partition": true,
+   "n_f2_orbits": 36
+  },
+  "geo_n_distinct_is_30": true,
+  "geo_sizes_histogram_is_expected": true,
+  "n_distinct_profiles": 30,
+  "n_reps": 36,
+  "profile_constant_inside_each_class": true,
+  "profile_group_sizes_histogram": {
+   "1": 25,
+   "2": 4,
+   "3": 1
+  },
+  "profile_groups_split_across_classes": [],
+  "profiles_by_rep": {
+   "66880": [
+    [
+     1,
+     17,
+     90
+    ],
+    [
+     3,
+     25,
+     15
+    ]
+   ],
+   "66881": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    [
+     1,
+     17,
+     18
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "66882": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     17,
+     38
+    ],
+    [
+     3,
+     25,
+     2
+    ]
+   ],
+   "66891": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     3
+    ],
+    [
+     1,
+     17,
+     6
+    ]
+   ],
+   "66904": [
+    [
+     0,
+     9,
+     64
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     17,
+     8
+    ]
+   ],
+   "66912": [
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     24,
+     96
+    ],
+    [
+     3,
+     25,
+     13
+    ]
+   ],
+   "66913": [
+    [
+     0,
+     10,
+     32
+    ],
+    [
+     1,
+     9,
+     12
+    ],
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "66920": [
+    [
+     0,
+     8,
+     24
+    ],
+    [
+     1,
+     9,
+     4
+    ],
+    [
+     1,
+     10,
+     8
+    ],
+    [
+     1,
+     16,
+     16
+    ],
+    [
+     1,
+     17,
+     4
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "66921": [
+    [
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     10,
+     24
+    ],
+    [
+     1,
+     9,
+     2
+    ],
+    [
+     1,
+     16,
+     48
+    ],
+    [
+     1,
+     17,
+     4
+    ],
+    [
+     3,
+     25,
+     3
+    ]
+   ],
+   "67144": [
+    [
+     1,
+     17,
+     90
+    ],
+    [
+     3,
+     25,
+     15
+    ]
+   ],
+   "67145": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    [
+     1,
+     17,
+     18
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "67176": [
+    [
+     0,
+     8,
+     16
+    ],
+    [
+     0,
+     10,
+     48
+    ],
+    [
+     1,
+     17,
+     24
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "67194": [
+    [
+     0,
+     10,
+     32
+    ],
+    [
+     1,
+     9,
+     12
+    ],
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "67195": [
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     24,
+     96
+    ],
+    [
+     3,
+     25,
+     13
+    ]
+   ],
+   "67920": [
+    [
+     0,
+     8,
+     15
+    ],
+    [
+     0,
+     9,
+     6
+    ],
+    [
+     0,
+     10,
+     27
+    ],
+    [
+     1,
+     10,
+     1
+    ],
+    [
+     1,
+     16,
+     26
+    ],
+    [
+     1,
+     17,
+     10
+    ],
+    [
+     3,
+     24,
+     3
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "67928": [
+    [
+     0,
+     8,
+     28
+    ],
+    [
+     0,
+     9,
+     8
+    ],
+    [
+     0,
+     10,
+     28
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     17,
+     8
+    ]
+   ],
+   "68105": [
+    [
+     0,
+     8,
+     22
+    ],
+    [
+     0,
+     9,
+     3
+    ],
+    [
+     0,
+     10,
+     39
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     16,
+     8
+    ]
+   ],
+   "68109": [
+    [
+     0,
+     8,
+     17
+    ],
+    [
+     0,
+     9,
+     13
+    ],
+    [
+     0,
+     10,
+     34
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     16,
+     8
+    ]
+   ],
+   "68121": [
+    [
+     0,
+     8,
+     15
+    ],
+    [
+     0,
+     9,
+     1
+    ],
+    [
+     0,
+     10,
+     6
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     10,
+     11
+    ],
+    [
+     1,
+     16,
+     18
+    ],
+    [
+     1,
+     17,
+     2
+    ],
+    [
+     3,
+     24,
+     3
+    ]
+   ],
+   "68125": [
+    [
+     0,
+     9,
+     7
+    ],
+    [
+     0,
+     10,
+     27
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     10,
+     1
+    ],
+    [
+     1,
+     16,
+     38
+    ],
+    [
+     1,
+     17,
+     6
+    ],
+    [
+     3,
+     24,
+     9
+    ]
+   ],
+   "68169": [
+    [
+     0,
+     8,
+     12
+    ],
+    [
+     0,
+     9,
+     3
+    ],
+    [
+     0,
+     10,
+     27
+    ],
+    [
+     1,
+     10,
+     6
+    ],
+    [
+     1,
+     16,
+     24
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "68173": [
+    [
+     0,
+     8,
+     1
+    ],
+    [
+     0,
+     9,
+     1
+    ],
+    [
+     0,
+     10,
+     12
+    ],
+    [
+     1,
+     16,
+     36
+    ],
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     24,
+     42
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "68185": [
+    [
+     0,
+     8,
+     25
+    ],
+    [
+     0,
+     9,
+     3
+    ],
+    [
+     0,
+     10,
+     36
+    ],
+    [
+     1,
+     16,
+     24
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "68189": [
+    [
+     0,
+     8,
+     20
+    ],
+    [
+     0,
+     9,
+     13
+    ],
+    [
+     0,
+     10,
+     31
+    ],
+    [
+     1,
+     16,
+     24
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "69936": [
+    [
+     0,
+     8,
+     24
+    ],
+    [
+     0,
+     9,
+     7
+    ],
+    [
+     0,
+     10,
+     32
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     17,
+     10
+    ]
+   ],
+   "69968": [
+    [
+     1,
+     17,
+     90
+    ],
+    [
+     3,
+     25,
+     15
+    ]
+   ],
+   "69969": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     3
+    ],
+    [
+     1,
+     17,
+     6
+    ]
+   ],
+   "70162": [
+    [
+     0,
+     9,
+     65
+    ]
+   ],
+   "70178": [
+    [
+     0,
+     8,
+     25
+    ],
+    [
+     0,
+     9,
+     6
+    ],
+    [
+     0,
+     10,
+     34
+    ],
+    [
+     1,
+     16,
+     18
+    ],
+    [
+     1,
+     17,
+     3
+    ],
+    [
+     3,
+     24,
+     3
+    ]
+   ],
+   "70179": [
+    [
+     0,
+     8,
+     28
+    ],
+    [
+     0,
+     9,
+     8
+    ],
+    [
+     0,
+     10,
+     9
+    ],
+    [
+     1,
+     10,
+     3
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     17,
+     1
+    ]
+   ],
+   "70192": [
+    [
+     0,
+     8,
+     28
+    ],
+    [
+     0,
+     9,
+     8
+    ],
+    [
+     0,
+     10,
+     27
+    ],
+    [
+     1,
+     10,
+     1
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     17,
+     1
+    ]
+   ],
+   "70193": [
+    [
+     0,
+     8,
+     30
+    ],
+    [
+     0,
+     9,
+     9
+    ],
+    [
+     0,
+     10,
+     10
+    ]
+   ],
+   "72226": [
+    [
+     0,
+     8,
+     28
+    ],
+    [
+     0,
+     9,
+     4
+    ],
+    [
+     0,
+     10,
+     17
+    ]
+   ],
+   "73248": [
+    [
+     0,
+     8,
+     27
+    ],
+    [
+     0,
+     9,
+     2
+    ],
+    [
+     0,
+     10,
+     34
+    ],
+    [
+     1,
+     16,
+     16
+    ],
+    [
+     1,
+     17,
+     2
+    ]
+   ],
+   "73250": [
+    [
+     0,
+     8,
+     30
+    ],
+    [
+     0,
+     9,
+     14
+    ],
+    [
+     0,
+     10,
+     21
+    ]
+   ],
+   "78091": [
+    [
+     0,
+     8,
+     30
+    ],
+    [
+     0,
+     9,
+     13
+    ],
+    [
+     0,
+     10,
+     20
+    ],
+    [
+     1,
+     10,
+     1
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     17,
+     1
+    ]
+   ]
+  },
+  "two_point_collision_groups": [
+   [
+    66880,
+    67144,
+    69968
+   ],
+   [
+    66881,
+    67145
+   ],
+   [
+    66891,
+    69969
+   ],
+   [
+    66912,
+    67195
+   ],
+   [
+    66913,
+    67194
+   ]
+  ],
+  "two_point_n_distinct": 30,
+  "two_point_partition_same_as_tangent_profile": true,
+  "two_point_partition_same_as_union_find": true
+ },
+ "field_and_pg": {
+  "field_checks": {
+   "F2_is_prime_subfield": true,
+   "addition_is_xor": true,
+   "commutative_associative_distributive": true,
+   "definition": "GF(8) = F_2[t]/(t^3+t+1); label = a0 + 2*a1 + 4*a2 for a0 + a1 t + a2 t^2",
+   "inv_table": [
+    null,
+    1,
+    5,
+    6,
+    7,
+    2,
+    3,
+    4
+   ],
+   "modulus": "t^3 + t + 1 (irreducible: no roots in F_2)",
+   "mul_table": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     4,
+     6,
+     3,
+     1,
+     7,
+     5
+    ],
+    [
+     0,
+     3,
+     6,
+     5,
+     7,
+     4,
+     1,
+     2
+    ],
+    [
+     0,
+     4,
+     3,
+     7,
+     6,
+     2,
+     5,
+     1
+    ],
+    [
+     0,
+     5,
+     1,
+     4,
+     2,
+     7,
+     3,
+     6
+    ],
+    [
+     0,
+     6,
+     7,
+     1,
+     5,
+     3,
+     2,
+     4
+    ],
+    [
+     0,
+     7,
+     5,
+     2,
+     1,
+     6,
+     4,
+     3
+    ]
+   ],
+   "t_is_generator_of_F8_star": true,
+   "unit_and_inverses": true
+  },
+  "input_reps": {
+   "all_36_reps_smooth_on_f8_points": true,
+   "f2_summary_n_iso_classes": 36,
+   "n_distinct_f2_class_labels": 18,
+   "n_orbits": 36,
+   "rep_mask_matches_rep_coefficients": true,
+   "reps": [
+    66880,
+    66881,
+    66882,
+    66891,
+    66904,
+    66912,
+    66913,
+    66920,
+    66921,
+    67144,
+    67145,
+    67176,
+    67194,
+    67195,
+    67920,
+    67928,
+    68105,
+    68109,
+    68121,
+    68125,
+    68169,
+    68173,
+    68185,
+    68189,
+    69936,
+    69968,
+    69969,
+    70162,
+    70178,
+    70179,
+    70192,
+    70193,
+    72226,
+    73248,
+    73250,
+    78091
+   ]
+  },
+  "monomial_order": [
+   [
+    0,
+    0,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    0,
+    2,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    2
+   ],
+   [
+    0,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    2,
+    0
+   ],
+   [
+    0,
+    2,
+    0,
+    1
+   ],
+   [
+    0,
+    2,
+    1,
+    0
+   ],
+   [
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    2
+   ],
+   [
+    1,
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    2,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    1
+   ],
+   [
+    2,
+    0,
+    1,
+    0
+   ],
+   [
+    2,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    0,
+    0,
+    0
+   ]
+  ],
+  "pg_checks": {
+   "every_line_has_9_points": true,
+   "every_pair_of_distinct_points_on_unique_line": true,
+   "n_lines": 4745,
+   "n_point_pairs": 170820,
+   "n_points": 585
+  }
+ },
+ "g1_plane_sanity_check": {
+  "H_definition": "unique plane (73 points) containing the 13 F8-Eckardt points (their span has F8-rank 3; unique normal up to scalar).",
+  "all_mapping_checks_ok": true,
+  "basis_66912_from_G1_plane_json": [
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    7,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "basis_66912_valid": true,
+  "basis_66912_validity": {
+   "P0_is_centre": true,
+   "P1_on_line_in_H_not_centre": true,
+   "P2_on_different_line_in_H_not_centre": true,
+   "P3_outside_H": true,
+   "all_basis_points_on_X_66912": true,
+   "basis_rank_4": true
+  },
+  "centre_definition": "unique common point of the 3 F8-lines of X contained in H.",
+  "mapping_checks": {
+   "H_maps_onto_H": true,
+   "centre_maps_to_centre": true,
+   "eckardt_set_maps_onto_eckardt_set": true,
+   "three_lines_map_onto_three_lines": true
+  },
+  "pair": [
+   66912,
+   67195
+  ],
+  "recomputed_geometry": {
+   "66912": {
+    "centre_in_eckardt_set": true,
+    "centre_tangent_type": [
+     3,
+     25
+    ],
+    "common_centre": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "eckardt_point_distribution": "centre + 4 on each of the 3 lines (total 13)",
+    "eckardt_points_per_line": [
+     5,
+     5,
+     5
+    ],
+    "eckardt_points_subset_H": true,
+    "eckardt_span_rank": 3,
+    "line_sizes": [
+     9,
+     9,
+     9
+    ],
+    "n_common_points_of_3_lines": 1,
+    "n_eckardt_f8": 13,
+    "n_lines_f8": 27,
+    "n_lines_in_H": 3,
+    "n_normal_candidates": 1,
+    "n_points_f8": 121,
+    "n_points_f8_in_H": 25,
+    "normal_candidates": [
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "outside_H_count": 96,
+    "plane_H_normal": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "plane_H_size": 73,
+    "rep": 66912,
+    "tangent_plane_at_centre_plane_equals_H": true,
+    "tangent_plane_at_centre_xpts_equals_union_of_3_lines": true,
+    "union_of_3_lines_size": 25,
+    "xpts_in_H_equals_union_of_3_lines": true
+   },
+   "67195": {
+    "centre_in_eckardt_set": true,
+    "centre_tangent_type": [
+     3,
+     25
+    ],
+    "common_centre": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "eckardt_point_distribution": "centre + 4 on each of the 3 lines (total 13)",
+    "eckardt_points_per_line": [
+     5,
+     5,
+     5
+    ],
+    "eckardt_points_subset_H": true,
+    "eckardt_span_rank": 3,
+    "line_sizes": [
+     9,
+     9,
+     9
+    ],
+    "n_common_points_of_3_lines": 1,
+    "n_eckardt_f8": 13,
+    "n_lines_f8": 27,
+    "n_lines_in_H": 3,
+    "n_normal_candidates": 1,
+    "n_points_f8": 121,
+    "n_points_f8_in_H": 25,
+    "normal_candidates": [
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "outside_H_count": 96,
+    "plane_H_normal": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "plane_H_size": 73,
+    "rep": 67195,
+    "tangent_plane_at_centre_plane_equals_H": true,
+    "tangent_plane_at_centre_xpts_equals_union_of_3_lines": true,
+    "union_of_3_lines_size": 25,
+    "xpts_in_H_equals_union_of_3_lines": true
+   }
+  },
+  "target_Q_from_M": [
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    6,
+    1,
+    0
+   ],
+   [
+    1,
+    1,
+    5,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    7
+   ]
+  ],
+  "target_Q_in_G1_family": true
+ },
+ "inputs_sha256": {
+  "f2_isomorphism_classes.json": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac",
+  "f8_base_change_geometry.json": "aeb19a7b43811ad7fea0e0b5ea2e1ce2ea1b86c3d19386866d00bde2c683e24d",
+  "f8_isom_G1_plane_66912_67195.json": "7394b5570ceb11192c732dbcfa82a79097a1a0a1c1310acd20cd0e79fed4a82a",
+  "f8_isom_H_out_66881_67145.json": "69a7f0bb9e2446d180769c67eb4673fdf43bf674d460a283c059e8afde4792ef",
+  "f8_isom_H_out_66913_67194.json": "150bfe2cebb62943db01e013d357241dfcf2a9d990396b5c95110c4a27e1c0b4",
+  "f8_isom_eck4_66880_67144.json": "7303122a74d79f538193eaacf6e85083655f625e3f977507bc679b1e05554d8b",
+  "f8_isom_eck4_66880_69968.json": "ae262b047c1e8b249b35dd2c2338c0600e51fbbbf5fefc178b8aba947626570c",
+  "f8_isom_line_type_66891_69969.json": "33478f1b1ae6fa49ada0d4ae945ac0cc2284ffb56ff3f3e0e024d1199f29c47f",
+  "f8_isomorphism_classes.json": "bdb8dfe697a496974c0f7b8b678927ababfcab83e233d054e624ccfdd2ad666b"
+ },
+ "isomorphism_summary": {
+  "all_M_invertible": true,
+  "all_coefficient_proportional": true,
+  "all_homogeneous_585_ok": true,
+  "all_tangent_plane_maps_ok": true,
+  "all_verified": true,
+  "lambda_set_is_1_and_6": true,
+  "lambda_values": [
+   1,
+   6
+  ],
+  "lambdas_per_pair": [
+   [
+    66880,
+    67144,
+    1
+   ],
+   [
+    66880,
+    69968,
+    6
+   ],
+   [
+    66913,
+    67194,
+    1
+   ],
+   [
+    66881,
+    67145,
+    1
+   ],
+   [
+    66891,
+    69969,
+    6
+   ],
+   [
+    66912,
+    67195,
+    1
+   ]
+  ],
+  "n_pairs": 6
+ },
+ "isomorphisms": [
+  {
+   "M": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     6,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "M_invertible": true,
+   "M_maps_eck_S_onto_eck_T": true,
+   "M_times_Minv_is_identity": true,
+   "basis": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "basis_all_on_S": true,
+   "basis_rank": 4,
+   "coefficient_mismatch_details": [],
+   "coefficient_mismatched_monomials": 0,
+   "coefficient_proportionality_holds": true,
+   "det_M": 1,
+   "diag_c": [
+    1,
+    2,
+    4,
+    1
+   ],
+   "diag_c0_is_one": true,
+   "file": "output/f8_isom_eck4_66880_67144.json",
+   "from": 66880,
+   "homogeneous_bad_examples": [],
+   "homogeneous_bad_points": 0,
+   "homogeneous_holds": true,
+   "homogeneous_points_checked": 585,
+   "image_Q_of_basis": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     3,
+     0
+    ],
+    [
+     0,
+     1,
+     5,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "json_found": true,
+   "json_mode_matches": true,
+   "json_pair_matches": true,
+   "json_verified_all_585_points": true,
+   "lambda_claimed": 1,
+   "lambda_json": 1,
+   "lambda_matches_claim": true,
+   "lambda_matches_json": true,
+   "lambda_recomputed": 1,
+   "mode": "eck4",
+   "mode_condition_checks": {
+    "P_all_eck_S": true,
+    "Q_all_eck_T": true,
+    "eck_S_ge_4": true,
+    "eck_T_ge_4": true
+   },
+   "mode_conditions_all_hold": true,
+   "normalisation_note": {
+    "bad_count_if_one_normalised_Mp_before_comparing": 40,
+    "comment": "the homogeneous check is performed without normalising M p",
+    "n_points": 585,
+    "n_points_where_Mp_already_normalised": 521
+   },
+   "tangent_plane_masks_mapped_correctly": true,
+   "to": 67144,
+   "verified": true
+  },
+  {
+   "M": [
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     3
+    ]
+   ],
+   "M_invertible": true,
+   "M_maps_eck_S_onto_eck_T": true,
+   "M_times_Minv_is_identity": true,
+   "basis": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "basis_all_on_S": true,
+   "basis_rank": 4,
+   "coefficient_mismatch_details": [],
+   "coefficient_mismatched_monomials": 0,
+   "coefficient_proportionality_holds": true,
+   "det_M": 3,
+   "diag_c": [
+    1,
+    2,
+    3,
+    1
+   ],
+   "diag_c0_is_one": true,
+   "file": "output/f8_isom_eck4_66880_69968.json",
+   "from": 66880,
+   "homogeneous_bad_examples": [],
+   "homogeneous_bad_points": 0,
+   "homogeneous_holds": true,
+   "homogeneous_points_checked": 585,
+   "image_Q_of_basis": [
+    [
+     0,
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     0,
+     1,
+     5
+    ],
+    [
+     1,
+     7,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     0,
+     0
+    ]
+   ],
+   "json_found": true,
+   "json_mode_matches": true,
+   "json_pair_matches": true,
+   "json_verified_all_585_points": true,
+   "lambda_claimed": 6,
+   "lambda_json": 6,
+   "lambda_matches_claim": true,
+   "lambda_matches_json": true,
+   "lambda_recomputed": 6,
+   "mode": "eck4",
+   "mode_condition_checks": {
+    "P_all_eck_S": true,
+    "Q_all_eck_T": true,
+    "eck_S_ge_4": true,
+    "eck_T_ge_4": true
+   },
+   "mode_conditions_all_hold": true,
+   "normalisation_note": {
+    "bad_count_if_one_normalised_Mp_before_comparing": 432,
+    "comment": "the homogeneous check is performed without normalising M p",
+    "n_points": 585,
+    "n_points_where_Mp_already_normalised": 66
+   },
+   "tangent_plane_masks_mapped_correctly": true,
+   "to": 69968,
+   "verified": true
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     6,
+     1
+    ],
+    [
+     0,
+     4,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     6,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "M_invertible": true,
+   "M_maps_eck_S_onto_eck_T": true,
+   "M_times_Minv_is_identity": true,
+   "basis": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     7,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1
+    ]
+   ],
+   "basis_all_on_S": true,
+   "basis_rank": 4,
+   "coefficient_mismatch_details": [],
+   "coefficient_mismatched_monomials": 0,
+   "coefficient_proportionality_holds": true,
+   "det_M": 1,
+   "diag_c": [
+    1,
+    6,
+    1,
+    7
+   ],
+   "diag_c0_is_one": true,
+   "file": "output/f8_isom_H_out_66913_67194.json",
+   "from": 66913,
+   "homogeneous_bad_examples": [],
+   "homogeneous_bad_points": 0,
+   "homogeneous_holds": true,
+   "homogeneous_points_checked": 585,
+   "image_Q_of_basis": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     6,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     5,
+     0
+    ],
+    [
+     1,
+     3,
+     6,
+     4
+    ]
+   ],
+   "json_found": true,
+   "json_mode_matches": true,
+   "json_pair_matches": true,
+   "json_verified_all_585_points": true,
+   "lambda_claimed": 1,
+   "lambda_json": 1,
+   "lambda_matches_claim": true,
+   "lambda_matches_json": true,
+   "lambda_recomputed": 1,
+   "mode": "H_out",
+   "mode_condition_checks": {
+    "P0_is_E": true,
+    "P1_P2_distinct_lines_through_E": true,
+    "P3_outside_union_S": true,
+    "Q0_is_ET": true,
+    "Q1_Q2_distinct_lines_through_ET": true,
+    "Q3_outside_union_T": true,
+    "eck_S_is_singleton": true,
+    "eck_T_is_singleton": true,
+    "n_lines_through_ET_T": 3,
+    "n_lines_through_E_S": 3,
+    "tangent_plane_at_ET_equals_union_T": true,
+    "tangent_plane_at_E_equals_union_S": true
+   },
+   "mode_conditions_all_hold": true,
+   "normalisation_note": {
+    "bad_count_if_one_normalised_Mp_before_comparing": 462,
+    "comment": "the homogeneous check is performed without normalising M p",
+    "n_points": 585,
+    "n_points_where_Mp_already_normalised": 83
+   },
+   "tangent_plane_masks_mapped_correctly": true,
+   "to": 67194,
+   "verified": true
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     4,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     6,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "M_invertible": true,
+   "M_maps_eck_S_onto_eck_T": true,
+   "M_times_Minv_is_identity": true,
+   "basis": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     7,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     2,
+     5
+    ]
+   ],
+   "basis_all_on_S": true,
+   "basis_rank": 4,
+   "coefficient_mismatch_details": [],
+   "coefficient_mismatched_monomials": 0,
+   "coefficient_proportionality_holds": true,
+   "det_M": 1,
+   "diag_c": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "diag_c0_is_one": true,
+   "file": "output/f8_isom_H_out_66881_67145.json",
+   "from": 66881,
+   "homogeneous_bad_examples": [],
+   "homogeneous_bad_points": 0,
+   "homogeneous_holds": true,
+   "homogeneous_points_checked": 585,
+   "image_Q_of_basis": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     6,
+     0
+    ],
+    [
+     1,
+     1,
+     5,
+     0
+    ],
+    [
+     1,
+     1,
+     2,
+     7
+    ]
+   ],
+   "json_found": true,
+   "json_mode_matches": true,
+   "json_pair_matches": true,
+   "json_verified_all_585_points": true,
+   "lambda_claimed": 1,
+   "lambda_json": 1,
+   "lambda_matches_claim": true,
+   "lambda_matches_json": true,
+   "lambda_recomputed": 1,
+   "mode": "H_out",
+   "mode_condition_checks": {
+    "P0_is_E": true,
+    "P1_P2_distinct_lines_through_E": true,
+    "P3_outside_union_S": true,
+    "Q0_is_ET": true,
+    "Q1_Q2_distinct_lines_through_ET": true,
+    "Q3_outside_union_T": true,
+    "eck_S_is_singleton": true,
+    "eck_T_is_singleton": true,
+    "n_lines_through_ET_T": 3,
+    "n_lines_through_E_S": 3,
+    "tangent_plane_at_ET_equals_union_T": true,
+    "tangent_plane_at_E_equals_union_S": true
+   },
+   "mode_conditions_all_hold": true,
+   "normalisation_note": {
+    "bad_count_if_one_normalised_Mp_before_comparing": 433,
+    "comment": "the homogeneous check is performed without normalising M p",
+    "n_points": 585,
+    "n_points_where_Mp_already_normalised": 90
+   },
+   "tangent_plane_masks_mapped_correctly": true,
+   "to": 67145,
+   "verified": true
+  },
+  {
+   "M": [
+    [
+     2,
+     1,
+     3,
+     2
+    ],
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     0,
+     2,
+     1
+    ]
+   ],
+   "M_invertible": true,
+   "M_maps_eck_S_onto_eck_T": true,
+   "M_times_Minv_is_identity": true,
+   "basis": [
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     0,
+     1,
+     5
+    ]
+   ],
+   "basis_all_on_S": true,
+   "basis_rank": 4,
+   "coefficient_mismatch_details": [],
+   "coefficient_mismatched_monomials": 0,
+   "coefficient_proportionality_holds": true,
+   "det_M": 3,
+   "diag_c": [
+    1,
+    2,
+    5,
+    2
+   ],
+   "diag_c0_is_one": true,
+   "file": "output/f8_isom_line_type_66891_69969.json",
+   "from": 66891,
+   "homogeneous_bad_examples": [],
+   "homogeneous_bad_points": 0,
+   "homogeneous_holds": true,
+   "homogeneous_points_checked": 585,
+   "image_Q_of_basis": [
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     1,
+     5,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     0,
+     1,
+     6
+    ]
+   ],
+   "json_found": true,
+   "json_mode_matches": true,
+   "json_pair_matches": true,
+   "json_verified_all_585_points": true,
+   "lambda_claimed": 6,
+   "lambda_json": 6,
+   "lambda_matches_claim": true,
+   "lambda_matches_json": true,
+   "lambda_recomputed": 6,
+   "mode": "line_type",
+   "mode_condition_checks": {
+    "P0_P1_distinct_on_line_type19": true,
+    "P2_P3_off_line_distinct": true,
+    "Q0_Q1_distinct_on_line_type19": true,
+    "Q2_Q3_off_line_distinct": true,
+    "no_eck_S": true,
+    "no_eck_T": true,
+    "unique_line_S": true,
+    "unique_line_T": true
+   },
+   "mode_conditions_all_hold": true,
+   "normalisation_note": {
+    "bad_count_if_one_normalised_Mp_before_comparing": 455,
+    "comment": "the homogeneous check is performed without normalising M p",
+    "n_points": 585,
+    "n_points_where_Mp_already_normalised": 81
+   },
+   "tangent_plane_masks_mapped_correctly": true,
+   "to": 69969,
+   "verified": true
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     6,
+     0
+    ],
+    [
+     0,
+     4,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     6,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "M_invertible": true,
+   "M_maps_eck_S_onto_eck_T": true,
+   "M_times_Minv_is_identity": true,
+   "basis": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     7,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "basis_all_on_S": true,
+   "basis_rank": 4,
+   "coefficient_mismatch_details": [],
+   "coefficient_mismatched_monomials": 0,
+   "coefficient_proportionality_holds": true,
+   "det_M": 1,
+   "diag_c": [
+    1,
+    6,
+    1,
+    4
+   ],
+   "diag_c0_is_one": true,
+   "file": "output/f8_isom_G1_plane_66912_67195.json",
+   "from": 66912,
+   "homogeneous_bad_examples": [],
+   "homogeneous_bad_points": 0,
+   "homogeneous_holds": true,
+   "homogeneous_points_checked": 585,
+   "image_Q_of_basis": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     6,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     5,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     7
+    ]
+   ],
+   "json_found": true,
+   "json_mode_matches": true,
+   "json_pair_matches": true,
+   "json_verified_all_585_points": true,
+   "lambda_claimed": 1,
+   "lambda_json": 1,
+   "lambda_matches_claim": true,
+   "lambda_matches_json": true,
+   "lambda_recomputed": 1,
+   "mode": "G1_plane",
+   "mode_condition_checks": {
+    "P0_is_centre_S": true,
+    "P1_P2_distinct_lines_through_centre_S": true,
+    "P3_outside_H_S": true,
+    "Q0_is_centre_T": true,
+    "Q1_Q2_distinct_lines_through_centre_T": true,
+    "Q3_outside_H_T": true,
+    "eck_S_is_13": true,
+    "eck_T_is_13": true
+   },
+   "mode_conditions_all_hold": true,
+   "normalisation_note": {
+    "bad_count_if_one_normalised_Mp_before_comparing": 401,
+    "comment": "the homogeneous check is performed without normalising M p",
+    "n_points": 585,
+    "n_points_where_Mp_already_normalised": 83
+   },
+   "tangent_plane_masks_mapped_correctly": true,
+   "to": 67195,
+   "verified": true
+  }
+ ],
+ "method": "Self-contained stdlib-only reimplementation: GF(8)=F2[t]/(t^3+t+1), PG(3,8) (585 points, 4745 lines), cubic evaluation/gradient, tangent-plane profiles, union-find; no experiment modules imported.",
+ "script": "verify_f8_iso.py",
+ "structural_audit": {
+  "all_four_modes_coverage_valid": true,
+  "basis_independence": {
+   "all_alternative_basis_tests_ok": true,
+   "alternative_bases_tested": 6,
+   "statement": "The completeness argument does not single out the particular basis P in the JSON: any P satisfying the mode's structural conditions is a vector-space basis of F8^4 on X_S(F8), and every isomorphism maps it to a permitted ordered Q tuple. The JSON P choices are merely the first valid bases; all modes' candidate families were derived from invariants, not from P.",
+   "tests": [
+    {
+     "Q_alt_in_enumerated_family": true,
+     "basis_alt": [
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ]
+     ],
+     "basis_alt_distinct_from_json_basis": true,
+     "basis_alt_rank": 4,
+     "c0_is_one": true,
+     "coefficient_mismatches_alt": 0,
+     "diag_c_alt": [
+      1,
+      2,
+      4,
+      1
+     ],
+     "homogeneous_bad_points_alt": 0,
+     "image_Q_alt": [
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       3,
+       0
+      ],
+      [
+       0,
+       1,
+       5,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ]
+     ],
+     "lambda_alt": 1,
+     "lambda_scaling_expected": 1,
+     "lambda_scaling_ok": true,
+     "mode": "eck4",
+     "ok": true,
+     "pair": [
+      66880,
+      67144
+     ],
+     "scaling_s": 1,
+     "tested": true
+    },
+    {
+     "Q_alt_in_enumerated_family": true,
+     "basis_alt": [
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ]
+     ],
+     "basis_alt_distinct_from_json_basis": true,
+     "basis_alt_rank": 4,
+     "c0_is_one": true,
+     "coefficient_mismatches_alt": 0,
+     "diag_c_alt": [
+      1,
+      2,
+      3,
+      1
+     ],
+     "homogeneous_bad_points_alt": 0,
+     "image_Q_alt": [
+      [
+       0,
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       0,
+       1,
+       5
+      ],
+      [
+       1,
+       7,
+       0,
+       0
+      ],
+      [
+       1,
+       3,
+       1,
+       3
+      ]
+     ],
+     "lambda_alt": 6,
+     "lambda_scaling_expected": 6,
+     "lambda_scaling_ok": true,
+     "mode": "eck4",
+     "ok": true,
+     "pair": [
+      66880,
+      69968
+     ],
+     "scaling_s": 1,
+     "tested": true
+    },
+    {
+     "Q_alt_in_enumerated_family": true,
+     "basis_alt": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       7,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       4
+      ]
+     ],
+     "basis_alt_distinct_from_json_basis": true,
+     "basis_alt_rank": 4,
+     "c0_is_one": true,
+     "coefficient_mismatches_alt": 0,
+     "diag_c_alt": [
+      1,
+      6,
+      1,
+      3
+     ],
+     "homogeneous_bad_points_alt": 0,
+     "image_Q_alt": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       6,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       5,
+       0
+      ],
+      [
+       1,
+       2,
+       3,
+       5
+      ]
+     ],
+     "lambda_alt": 1,
+     "lambda_scaling_expected": 1,
+     "lambda_scaling_ok": true,
+     "mode": "H_out",
+     "ok": true,
+     "pair": [
+      66913,
+      67194
+     ],
+     "scaling_s": 1,
+     "tested": true
+    },
+    {
+     "Q_alt_in_enumerated_family": true,
+     "basis_alt": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       7,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       3,
+       5
+      ]
+     ],
+     "basis_alt_distinct_from_json_basis": true,
+     "basis_alt_rank": 4,
+     "c0_is_one": true,
+     "coefficient_mismatches_alt": 0,
+     "diag_c_alt": [
+      1,
+      1,
+      1,
+      3
+     ],
+     "homogeneous_bad_points_alt": 0,
+     "image_Q_alt": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       6,
+       0
+      ],
+      [
+       1,
+       1,
+       5,
+       0
+      ],
+      [
+       1,
+       0,
+       7,
+       3
+      ]
+     ],
+     "lambda_alt": 1,
+     "lambda_scaling_expected": 1,
+     "lambda_scaling_ok": true,
+     "mode": "H_out",
+     "ok": true,
+     "pair": [
+      66881,
+      67145
+     ],
+     "scaling_s": 1,
+     "tested": true
+    },
+    {
+     "Q_alt_in_enumerated_family": true,
+     "basis_alt": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       0,
+       1,
+       7
+      ]
+     ],
+     "basis_alt_distinct_from_json_basis": true,
+     "basis_alt_rank": 4,
+     "c0_is_one": true,
+     "coefficient_mismatches_alt": 0,
+     "diag_c_alt": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "homogeneous_bad_points_alt": 0,
+     "image_Q_alt": [
+      [
+       1,
+       3,
+       0,
+       0
+      ],
+      [
+       1,
+       5,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       1,
+       4
+      ]
+     ],
+     "lambda_alt": 6,
+     "lambda_scaling_expected": 6,
+     "lambda_scaling_ok": true,
+     "mode": "line_type",
+     "ok": true,
+     "pair": [
+      66891,
+      69969
+     ],
+     "scaling_s": 1,
+     "tested": true
+    },
+    {
+     "Q_alt_in_enumerated_family": true,
+     "basis_alt": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       7,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ],
+     "basis_alt_distinct_from_json_basis": true,
+     "basis_alt_rank": 4,
+     "c0_is_one": true,
+     "coefficient_mismatches_alt": 0,
+     "diag_c_alt": [
+      1,
+      6,
+      1,
+      6
+     ],
+     "homogeneous_bad_points_alt": 0,
+     "image_Q_alt": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       6,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       5,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       3
+      ]
+     ],
+     "lambda_alt": 1,
+     "lambda_scaling_expected": 1,
+     "lambda_scaling_ok": true,
+     "mode": "G1_plane",
+     "ok": true,
+     "pair": [
+      66912,
+      67195
+     ],
+     "scaling_s": 1,
+     "tested": true
+    }
+   ]
+  },
+  "diagonal_parameterisation": {
+   "c0_fixed": 1,
+   "c1_c2_c3_each_in": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "comment": "c0=1 is WLOG by scalar redundancy of M; scaling M by s multiplies T(Mx) by s^3, absorbed into lambda.",
+   "covers_all_F8_star_cubes": true,
+   "n_diagonals": 343
+  },
+  "documentation_note": "f8_isom_search.py's module docstring is stale: it describes a mode `eck_lines` and lists `Modes: eck4, eck_lines, line_type`, but the implemented modes are eck4, H_out, G1_plane, line_type (eck_lines is not accepted by q_iter/basis_for). This is a docstring-only issue; the four executed modes and their JSON outputs are consistent.",
+  "enumeration_logic_audit": {
+   "candidate_counts_recomputed": {
+    "G1_plane": {
+     "66912->67195": 36864
+    },
+    "H_out": {
+     "66881->67145": 18432,
+     "66913->67194": 12288
+    },
+    "eck4": {
+     "66880->67144": 20160,
+     "66880->69968": 20160
+    },
+    "line_type": {
+     "66891->69969": 11520
+    }
+   },
+   "found_true_all_six": true,
+   "notes": [
+    "eck4: q_iter enumerates itertools.permutations(ET, 4) with rank 4 (all ordered independent 4-tuples of F8-Eckardt points).",
+    "H_out: q_iter enumerates 3! line permutations, Q1 in line1\\{E}, Q2 in line2\\{E}, Q3 outside the 3-line star; basis_for uses distinct lines and an outside point, matching the same family.",
+    "G1_plane: same star pattern with the unique centre C of the 3 lines in H; _plane_star computes H as the unique plane through the 13 F8-Eckardt points (rank 3, one normal candidate).",
+    "line_type: q_iter enumerates ordered distinct type-(1,9) points on the unique line and ordered distinct off-line points; basis_for uses the same sets.",
+    "In every mode, the rank-4 condition on Q is necessary for M to be invertible and is applied in q_iter."
+   ],
+   "q_iter_covers_all_ordered_allowed_tuples": true,
+   "verified_all_585_flag_true_all_six": true
+  },
+  "frame_search_principle": "Let P0..P3 be an F8-basis of F8^4 consisting of points of X_S(F8), and M an F8-isomorphism, T(Mx)=lambda S(x). Write M P_i = d_i Q_i with Q_i the normalised point representatives of the image points and d_i in F8*. Then M = [d_i Q_i] [P_i]^{-1}. Scaling M by d_0^{-1} (which does not change the projective map) replaces lambda by d_0^{-3} lambda and gives c_0=1. The search enumerates all c_1,c_2,c_3 in F8* (7^3=343 diagonals) and all Q tuples allowed by the mode; every F8-isomorphism therefore occurs among the enumerated candidates for any valid P in the mode family.",
+  "modes": {
+   "G1_plane": {
+    "all_alternative_basis_tests_ok": true,
+    "all_found_Q_in_enumerated_family": true,
+    "all_preconditions_hold": true,
+    "alternative_basis_tests": [
+     {
+      "Q_alt_in_enumerated_family": true,
+      "basis_alt": [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        7,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      "basis_alt_distinct_from_json_basis": true,
+      "basis_alt_rank": 4,
+      "c0_is_one": true,
+      "coefficient_mismatches_alt": 0,
+      "diag_c_alt": [
+       1,
+       6,
+       1,
+       6
+      ],
+      "homogeneous_bad_points_alt": 0,
+      "image_Q_alt": [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        6,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        5,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        3
+       ]
+      ],
+      "lambda_alt": 1,
+      "lambda_scaling_expected": 1,
+      "lambda_scaling_ok": true,
+      "mode": "G1_plane",
+      "ok": true,
+      "pair": [
+       66912,
+       67195
+      ],
+      "scaling_s": 1,
+      "tested": true
+     }
+    ],
+    "candidate_family": {
+     "66912->67195": {
+      "candidate_family_size": 36864,
+      "found_Q_in_family": true
+     }
+    },
+    "coverage_holds_for_every_f8_isomorphism": true,
+    "pairs": [
+     [
+      66912,
+      67195
+     ]
+    ],
+    "preconditions_and_basis_conditions": {
+     "66912->67195": {
+      "P0_is_centre_S": true,
+      "P1_P2_distinct_lines_through_centre_S": true,
+      "P3_outside_H_S": true,
+      "Q0_is_centre_T": true,
+      "Q1_Q2_distinct_lines_through_centre_T": true,
+      "Q3_outside_H_T": true,
+      "eck_S_is_13": true,
+      "eck_T_is_13": true
+     }
+    },
+    "structural_description": "S,T have 13 F8-Eckardt points, spanning a unique plane H; X(F8) cap H is the union of 3 lines through a unique centre C. P = (C, P1, P2, P3): P1,P2 on two distinct lines through C minus C, P3 outside H. Q: C', Q1,Q2 on two distinct lines through C' minus C', Q3 outside H'. Invariant: the Eckardt set, its span H, the 3 lines X cap H and their common point C are all preserved."
+   },
+   "H_out": {
+    "all_alternative_basis_tests_ok": true,
+    "all_found_Q_in_enumerated_family": true,
+    "all_preconditions_hold": true,
+    "alternative_basis_tests": [
+     {
+      "Q_alt_in_enumerated_family": true,
+      "basis_alt": [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        7,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        2,
+        4
+       ]
+      ],
+      "basis_alt_distinct_from_json_basis": true,
+      "basis_alt_rank": 4,
+      "c0_is_one": true,
+      "coefficient_mismatches_alt": 0,
+      "diag_c_alt": [
+       1,
+       6,
+       1,
+       3
+      ],
+      "homogeneous_bad_points_alt": 0,
+      "image_Q_alt": [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        6,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        5,
+        0
+       ],
+       [
+        1,
+        2,
+        3,
+        5
+       ]
+      ],
+      "lambda_alt": 1,
+      "lambda_scaling_expected": 1,
+      "lambda_scaling_ok": true,
+      "mode": "H_out",
+      "ok": true,
+      "pair": [
+       66913,
+       67194
+      ],
+      "scaling_s": 1,
+      "tested": true
+     },
+     {
+      "Q_alt_in_enumerated_family": true,
+      "basis_alt": [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        7,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        3,
+        5
+       ]
+      ],
+      "basis_alt_distinct_from_json_basis": true,
+      "basis_alt_rank": 4,
+      "c0_is_one": true,
+      "coefficient_mismatches_alt": 0,
+      "diag_c_alt": [
+       1,
+       1,
+       1,
+       3
+      ],
+      "homogeneous_bad_points_alt": 0,
+      "image_Q_alt": [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        1,
+        2,
+        6,
+        0
+       ],
+       [
+        1,
+        1,
+        5,
+        0
+       ],
+       [
+        1,
+        0,
+        7,
+        3
+       ]
+      ],
+      "lambda_alt": 1,
+      "lambda_scaling_expected": 1,
+      "lambda_scaling_ok": true,
+      "mode": "H_out",
+      "ok": true,
+      "pair": [
+       66881,
+       67145
+      ],
+      "scaling_s": 1,
+      "tested": true
+     }
+    ],
+    "candidate_family": {
+     "66881->67145": {
+      "candidate_family_size": 18432,
+      "found_Q_in_family": true
+     },
+     "66913->67194": {
+      "candidate_family_size": 12288,
+      "found_Q_in_family": true
+     }
+    },
+    "coverage_holds_for_every_f8_isomorphism": true,
+    "pairs": [
+     [
+      66913,
+      67194
+     ],
+     [
+      66881,
+      67145
+     ]
+    ],
+    "preconditions_and_basis_conditions": {
+     "66881->67145": {
+      "P0_is_E": true,
+      "P1_P2_distinct_lines_through_E": true,
+      "P3_outside_union_S": true,
+      "Q0_is_ET": true,
+      "Q1_Q2_distinct_lines_through_ET": true,
+      "Q3_outside_union_T": true,
+      "eck_S_is_singleton": true,
+      "eck_T_is_singleton": true,
+      "n_lines_through_ET_T": 3,
+      "n_lines_through_E_S": 3,
+      "tangent_plane_at_ET_equals_union_T": true,
+      "tangent_plane_at_E_equals_union_S": true
+     },
+     "66913->67194": {
+      "P0_is_E": true,
+      "P1_P2_distinct_lines_through_E": true,
+      "P3_outside_union_S": true,
+      "Q0_is_ET": true,
+      "Q1_Q2_distinct_lines_through_ET": true,
+      "Q3_outside_union_T": true,
+      "eck_S_is_singleton": true,
+      "eck_T_is_singleton": true,
+      "n_lines_through_ET_T": 3,
+      "n_lines_through_E_S": 3,
+      "tangent_plane_at_ET_equals_union_T": true,
+      "tangent_plane_at_E_equals_union_S": true
+     }
+    },
+    "structural_description": "S,T have a unique F8-Eckardt point E; the 3 F8-lines through E form a star H of 25 F8-points (E plus 3*8), equal to X(F8) cap T_E X. P = (E, P1, P2, P3): P1,P2 on two distinct lines through E minus E, P3 outside H. Q: E', Q1,Q2 on two distinct lines through E' minus E', Q3 outside H'. Invariant: E, the 3-line star through it (tangent plane section), and its complement are intrinsic."
+   },
+   "eck4": {
+    "all_alternative_basis_tests_ok": true,
+    "all_found_Q_in_enumerated_family": true,
+    "all_preconditions_hold": true,
+    "alternative_basis_tests": [
+     {
+      "Q_alt_in_enumerated_family": true,
+      "basis_alt": [
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ]
+      ],
+      "basis_alt_distinct_from_json_basis": true,
+      "basis_alt_rank": 4,
+      "c0_is_one": true,
+      "coefficient_mismatches_alt": 0,
+      "diag_c_alt": [
+       1,
+       2,
+       4,
+       1
+      ],
+      "homogeneous_bad_points_alt": 0,
+      "image_Q_alt": [
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        3,
+        0
+       ],
+       [
+        0,
+        1,
+        5,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ]
+      ],
+      "lambda_alt": 1,
+      "lambda_scaling_expected": 1,
+      "lambda_scaling_ok": true,
+      "mode": "eck4",
+      "ok": true,
+      "pair": [
+       66880,
+       67144
+      ],
+      "scaling_s": 1,
+      "tested": true
+     },
+     {
+      "Q_alt_in_enumerated_family": true,
+      "basis_alt": [
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ]
+      ],
+      "basis_alt_distinct_from_json_basis": true,
+      "basis_alt_rank": 4,
+      "c0_is_one": true,
+      "coefficient_mismatches_alt": 0,
+      "diag_c_alt": [
+       1,
+       2,
+       3,
+       1
+      ],
+      "homogeneous_bad_points_alt": 0,
+      "image_Q_alt": [
+       [
+        0,
+        0,
+        1,
+        3
+       ],
+       [
+        0,
+        0,
+        1,
+        5
+       ],
+       [
+        1,
+        7,
+        0,
+        0
+       ],
+       [
+        1,
+        3,
+        1,
+        3
+       ]
+      ],
+      "lambda_alt": 6,
+      "lambda_scaling_expected": 6,
+      "lambda_scaling_ok": true,
+      "mode": "eck4",
+      "ok": true,
+      "pair": [
+       66880,
+       69968
+      ],
+      "scaling_s": 1,
+      "tested": true
+     }
+    ],
+    "candidate_family": {
+     "66880->67144": {
+      "candidate_family_size": 20160,
+      "found_Q_in_family": true
+     },
+     "66880->69968": {
+      "candidate_family_size": 20160,
+      "found_Q_in_family": true
+     }
+    },
+    "coverage_holds_for_every_f8_isomorphism": true,
+    "pairs": [
+     [
+      66880,
+      67144
+     ],
+     [
+      66880,
+      69968
+     ]
+    ],
+    "preconditions_and_basis_conditions": {
+     "66880->67144": {
+      "P_all_eck_S": true,
+      "Q_all_eck_T": true,
+      "eck_S_ge_4": true,
+      "eck_T_ge_4": true
+     },
+     "66880->69968": {
+      "P_all_eck_S": true,
+      "Q_all_eck_T": true,
+      "eck_S_ge_4": true,
+      "eck_T_ge_4": true
+     }
+    },
+    "structural_description": "P: 4 independent F8-Eckardt points (points on exactly 3 F8-lines; equivalently profile type (3,25)). Q: any ordered independent 4-tuple of F8-Eckardt points of T. Invariant: an F8-isomorphism maps F8-lines and X(F8) bijectively, hence maps the F8-Eckardt set bijectively."
+   },
+   "line_type": {
+    "all_alternative_basis_tests_ok": true,
+    "all_found_Q_in_enumerated_family": true,
+    "all_preconditions_hold": true,
+    "alternative_basis_tests": [
+     {
+      "Q_alt_in_enumerated_family": true,
+      "basis_alt": [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        3
+       ],
+       [
+        0,
+        0,
+        1,
+        7
+       ]
+      ],
+      "basis_alt_distinct_from_json_basis": true,
+      "basis_alt_rank": 4,
+      "c0_is_one": true,
+      "coefficient_mismatches_alt": 0,
+      "diag_c_alt": [
+       1,
+       2,
+       5,
+       6
+      ],
+      "homogeneous_bad_points_alt": 0,
+      "image_Q_alt": [
+       [
+        1,
+        3,
+        0,
+        0
+       ],
+       [
+        1,
+        5,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        2
+       ],
+       [
+        1,
+        0,
+        1,
+        4
+       ]
+      ],
+      "lambda_alt": 6,
+      "lambda_scaling_expected": 6,
+      "lambda_scaling_ok": true,
+      "mode": "line_type",
+      "ok": true,
+      "pair": [
+       66891,
+       69969
+      ],
+      "scaling_s": 1,
+      "tested": true
+     }
+    ],
+    "candidate_family": {
+     "66891->69969": {
+      "candidate_family_size": 11520,
+      "found_Q_in_family": true
+     }
+    },
+    "coverage_holds_for_every_f8_isomorphism": true,
+    "pairs": [
+     [
+      66891,
+      69969
+     ]
+    ],
+    "preconditions_and_basis_conditions": {
+     "66891->69969": {
+      "P0_P1_distinct_on_line_type19": true,
+      "P2_P3_off_line_distinct": true,
+      "Q0_Q1_distinct_on_line_type19": true,
+      "Q2_Q3_off_line_distinct": true,
+      "no_eck_S": true,
+      "no_eck_T": true,
+      "unique_line_S": true,
+      "unique_line_T": true
+     }
+    },
+    "structural_description": "S,T have a unique F8-line L and no F8-Eckardt point. On L: 3 points of tangent type (1,9), 6 of (1,17); the 48 off-line points all have type (0,9). P = (P0, P1, P2, P3): P0,P1 the two distinct type-(1,9) points on L, P2,P3 off L. Q: two distinct type-(1,9) points on L' plus two distinct off-L' points. Invariant: L is the unique F8-line and tangent type (a,b) = (#F8-lines in T_P, #F8-points in T_P) is preserved."
+   }
+  },
+  "three_point_filter": {
+   "all_filter_images_zero_for_verified_isos": true,
+   "all_filter_points_on_S": true,
+   "necessary": true,
+   "per_pair": {
+    "66880->67144": {
+     "filter_points": [
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       1,
+       3
+      ]
+     ],
+     "filter_points_on_X_S_F8": true,
+     "images_under_M_on_X_T_F8": true,
+     "n_filter_points": 3
+    },
+    "66880->69968": {
+     "filter_points": [
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       1,
+       3
+      ]
+     ],
+     "filter_points_on_X_S_F8": true,
+     "images_under_M_on_X_T_F8": true,
+     "n_filter_points": 3
+    },
+    "66881->67145": {
+     "filter_points": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       3,
+       5
+      ]
+     ],
+     "filter_points_on_X_S_F8": true,
+     "images_under_M_on_X_T_F8": true,
+     "n_filter_points": 3
+    },
+    "66891->69969": {
+     "filter_points": [
+      [
+       0,
+       0,
+       1,
+       7
+      ],
+      [
+       0,
+       1,
+       1,
+       3
+      ],
+      [
+       0,
+       1,
+       1,
+       5
+      ]
+     ],
+     "filter_points_on_X_S_F8": true,
+     "images_under_M_on_X_T_F8": true,
+     "n_filter_points": 3
+    },
+    "66912->67195": {
+     "filter_points": [
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       1,
+       3
+      ]
+     ],
+     "filter_points_on_X_S_F8": true,
+     "images_under_M_on_X_T_F8": true,
+     "n_filter_points": 3
+    },
+    "66913->67194": {
+     "filter_points": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2,
+       4
+      ]
+     ],
+     "filter_points_on_X_S_F8": true,
+     "images_under_M_on_X_T_F8": true,
+     "n_filter_points": 3
+    }
+   },
+   "reason": "If T(Mx)=lambda S(x) with lambda in F8*, then every p in X_S(F8) satisfies T(M p)=lambda S(p)=0. The 3 filter points lie in X_S(F8), so the filter cannot reject an isomorphism (it is a necessary condition, followed by the full check)."
+  }
+ },
+ "three_group_composition": {
+  "M_composed": [
+   [
+    1,
+    1,
+    6,
+    0
+   ],
+   [
+    3,
+    7,
+    4,
+    0
+   ],
+   [
+    0,
+    4,
+    3,
+    1
+   ],
+   [
+    0,
+    2,
+    4,
+    3
+   ]
+  ],
+  "coefficient_mismatches": 0,
+  "comment": "M_comp = M(66880->69968) * inverse(M(66880->67144)); composition of F8-isomorphisms, so 67144 and 69968 are F8-isomorphic.",
+  "det_M_composed": 3,
+  "from": 67144,
+  "homogeneous_bad_points": 0,
+  "homogeneous_points_checked": 585,
+  "lambda_expected_from_lambda2_over_lambda1": 6,
+  "lambda_matches": true,
+  "lambda_recomputed": 6,
+  "ok": true,
+  "to": 69968,
+  "via": [
+   66880,
+   67144,
+   69968
+  ]
+ },
+ "union_find_partition": {
+  "all_36_covered_once": true,
+  "class_sizes_expected": {
+   "1": 25,
+   "2": 4,
+   "3": 1
+  },
+  "class_sizes_histogram": {
+   "1": 25,
+   "2": 4,
+   "3": 1
+  },
+  "class_sizes_ok": true,
+  "classes": [
+   [
+    66880,
+    67144,
+    69968
+   ],
+   [
+    66881,
+    67145
+   ],
+   [
+    66882
+   ],
+   [
+    66891,
+    69969
+   ],
+   [
+    66904
+   ],
+   [
+    66912,
+    67195
+   ],
+   [
+    66913,
+    67194
+   ],
+   [
+    66920
+   ],
+   [
+    66921
+   ],
+   [
+    67176
+   ],
+   [
+    67920
+   ],
+   [
+    67928
+   ],
+   [
+    68105
+   ],
+   [
+    68109
+   ],
+   [
+    68121
+   ],
+   [
+    68125
+   ],
+   [
+    68169
+   ],
+   [
+    68173
+   ],
+   [
+    68185
+   ],
+   [
+    68189
+   ],
+   [
+    69936
+   ],
+   [
+    70162
+   ],
+   [
+    70178
+   ],
+   [
+    70179
+   ],
+   [
+    70192
+   ],
+   [
+    70193
+   ],
+   [
+    72226
+   ],
+   [
+    73248
+   ],
+   [
+    73250
+   ],
+   [
+    78091
+   ]
+  ],
+  "edges_used": [
+   [
+    66880,
+    67144
+   ],
+   [
+    66880,
+    69968
+   ],
+   [
+    66913,
+    67194
+   ],
+   [
+    66881,
+    67145
+   ],
+   [
+    66891,
+    69969
+   ],
+   [
+    66912,
+    67195
+   ]
+  ],
+  "matches_f8_isomorphism_classes_json": {
+   "all_checks_true": true,
+   "class_partition_equal": true,
+   "isomorphism_records_match": true,
+   "merged_groups_equal": true,
+   "missing_search_results_empty": true,
+   "n_f8_isomorphism_classes": 30,
+   "n_f8_isomorphism_classes_is_30": true,
+   "n_f8_tangent_profiles_is_30": true,
+   "n_merged_groups_is_5": true,
+   "n_singletons_is_25": true,
+   "profile_complete_flag_true": true,
+   "profile_groups_split_empty": true
+  },
+  "merged_groups": [
+   [
+    66880,
+    67144,
+    69968
+   ],
+   [
+    66881,
+    67145
+   ],
+   [
+    66891,
+    69969
+   ],
+   [
+    66912,
+    67195
+   ],
+   [
+    66913,
+    67194
+   ]
+  ],
+  "merged_groups_match_claim": true,
+  "n_classes": 30,
+  "n_classes_ok": true,
+  "n_merged_groups": 5,
+  "n_nodes": 36,
+  "n_singletons": 25,
+  "n_singletons_ok": true,
+  "singleton_members": [
+   66882,
+   66904,
+   66920,
+   66921,
+   67176,
+   67920,
+   67928,
+   68105,
+   68109,
+   68121,
+   68125,
+   68169,
+   68173,
+   68185,
+   68189,
+   69936,
+   70162,
+   70178,
+   70179,
+   70192,
+   70193,
+   72226,
+   73248,
+   73250,
+   78091
+  ]
+ }
+}
