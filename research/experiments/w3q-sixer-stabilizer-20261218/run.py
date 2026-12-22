@@ -1528,6 +1528,46 @@ def gate_q4_class_level_fourth():
             "combined4_11_prop_p": c["1,1"]["prop_p"]}
 
 
+def gate_q5_class_level():
+    """First q=5 class-level tests via fast_count (#X(F125)) (K2934)."""
+    import json
+    with open(os.path.join(OUT, "class_level_q5_buckets_summary.json"),
+              encoding="utf-8") as fh:
+        s = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q5_buckets.json"), encoding="utf-8") as fh:
+        r = json.load(fh)
+    gate("QC5/sample_600_438_smooth_bad0_hists",
+         r["smooth"] == 438 and r["bad"] == 0
+         and r["hists"] == {"1,1": {"-2": 60, "1": 21, "7": 3},
+                            "0,2": {"0": 42, "3": 46},
+                            "-1,1": {"-1": 10, "5": 16},
+                            "2,4": {"-1": 14, "5": 10}},
+         r["hists"])
+    b = s["by_bucket"]
+    gate("QC5/all_four_buckets_consistent_with_exact",
+         all(b[k]["exact_p"] > 0.05 for k in b),
+         {k: b[k]["exact_p"] for k in b})
+    gate("QC5/bucket_11_N84_exact_chi2_5.39_p_0.0675_prop_p_0.0097",
+         b["1,1"]["N"] == 84 and b["1,1"]["obs"] == [3, 21, 60]
+         and b["1,1"]["exact_chi2"] == 5.39 and b["1,1"]["exact_p"] == 0.0675
+         and b["1,1"]["prop_chi2"] == 9.76 and b["1,1"]["prop_p"] == 0.0097,
+         b["1,1"])
+    gate("QC5/bucket_02_N88_exact_0.04_p_0.9143",
+         b["0,2"]["N"] == 88 and b["0,2"]["obs"] == [42, 46]
+         and b["0,2"]["exact_chi2"] == 0.04 and b["0,2"]["exact_p"] == 0.9143,
+         b["0,2"])
+    gate("QC5/bucket_m11_N26_exact_0.01_p_1.0",
+         b["-1,1"]["N"] == 26 and b["-1,1"]["obs"] == [16, 10]
+         and b["-1,1"]["exact_chi2"] == 0.01 and b["-1,1"]["exact_p"] == 1.0,
+         b["-1,1"])
+    gate("QC5/bucket_24_N24_exact_1.44_p_0.2675",
+         b["2,4"]["N"] == 24 and b["2,4"]["obs"] == [10, 14]
+         and b["2,4"]["exact_chi2"] == 1.44 and b["2,4"]["exact_p"] == 0.2675,
+         b["2,4"])
+    return {"q5_bucket_11_p": b["1,1"]["exact_p"], "q5_bucket_02_p": b["0,2"]["exact_p"],
+            "q5_bucket_m11_p": b["-1,1"]["exact_p"], "q5_bucket_24_p": b["2,4"]["exact_p"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2058,6 +2098,7 @@ def main():
     qc4b3_out = gate_q4_class_level_third()
     c9swap_out = gate_c9_swap_check()
     qc4b4_out = gate_q4_class_level_fourth()
+    qc5_out = gate_q5_class_level()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2135,6 +2176,7 @@ def main():
         "q4_class_level_third": qc4b3_out,
         "c9_swap_check": c9swap_out,
         "q4_class_level_fourth": qc4b4_out,
+        "q5_class_level": qc5_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

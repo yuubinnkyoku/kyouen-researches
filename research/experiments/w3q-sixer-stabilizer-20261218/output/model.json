@@ -5019,10 +5019,138 @@
    },
    "gate": "QC4B4/all_four_q4_buckets_support_exact_after_4_samples",
    "ok": true
+  },
+  {
+   "detail": {
+    "-1,1": {
+     "-1": 10,
+     "5": 16
+    },
+    "0,2": {
+     "0": 42,
+     "3": 46
+    },
+    "1,1": {
+     "-2": 60,
+     "1": 21,
+     "7": 3
+    },
+    "2,4": {
+     "-1": 14,
+     "5": 10
+    }
+   },
+   "gate": "QC5/sample_600_438_smooth_bad0_hists",
+   "ok": true
+  },
+  {
+   "detail": {
+    "-1,1": 1.0,
+    "0,2": 0.9143,
+    "1,1": 0.0675,
+    "2,4": 0.2675
+   },
+   "gate": "QC5/all_four_buckets_consistent_with_exact",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 84,
+    "exact_chi2": 5.39,
+    "exact_p": 0.0675,
+    "exact_share": [
+     0.0205,
+     0.3655,
+     0.614
+    ],
+    "obs": [
+     3,
+     21,
+     60
+    ],
+    "prop_chi2": 9.76,
+    "prop_p": 0.0097,
+    "prop_share": [
+     0.0455,
+     0.4091,
+     0.5455
+    ]
+   },
+   "gate": "QC5/bucket_11_N84_exact_chi2_5.39_p_0.0675_prop_p_0.0097",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 88,
+    "exact_chi2": 0.04,
+    "exact_p": 0.9143,
+    "exact_share": [
+     0.4878,
+     0.5122
+    ],
+    "obs": [
+     42,
+     46
+    ],
+    "prop_chi2": 1.65,
+    "prop_p": 0.2369,
+    "prop_share": [
+     0.5455,
+     0.4545
+    ]
+   },
+   "gate": "QC5/bucket_02_N88_exact_0.04_p_0.9143",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 26,
+    "exact_chi2": 0.01,
+    "exact_p": 1.0,
+    "exact_share": [
+     0.6066,
+     0.3934
+    ],
+    "obs": [
+     16,
+     10
+    ],
+    "prop_chi2": 1.38,
+    "prop_p": 0.3252,
+    "prop_share": [
+     0.5,
+     0.5
+    ]
+   },
+   "gate": "QC5/bucket_m11_N26_exact_0.01_p_1.0",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 24,
+    "exact_chi2": 1.44,
+    "exact_p": 0.2675,
+    "exact_share": [
+     0.304,
+     0.696
+    ],
+    "obs": [
+     10,
+     14
+    ],
+    "prop_chi2": 0.67,
+    "prop_p": 0.5439,
+    "prop_share": [
+     0.5,
+     0.5
+    ]
+   },
+   "gate": "QC5/bucket_24_N24_exact_1.44_p_0.2675",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 327,
+ "gates_total": 333,
  "incidence": {
   "collision": [
    {
@@ -7070,6 +7198,12 @@
   "combined3_11_N": 320,
   "combined3_11_exact_p": 0.0203,
   "combined3_11_prop_p": 0.2386
+ },
+ "q5_class_level": {
+  "q5_bucket_02_p": 0.9143,
+  "q5_bucket_11_p": 0.0675,
+  "q5_bucket_24_p": 0.2675,
+  "q5_bucket_m11_p": 1.0
  },
  "realisation_status": {
   "fields": {

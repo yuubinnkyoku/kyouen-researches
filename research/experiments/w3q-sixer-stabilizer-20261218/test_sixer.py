@@ -1595,6 +1595,29 @@ class Q4FourthSampleTests(unittest.TestCase):
         self.assertEqual(c["2,4"]["exact_p"], 0.4979)
 
 
+class Q5ClassLevelTests(unittest.TestCase):
+    """First q=5 class-level tests via fast_count (#X(F125)) (K2934)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q5_buckets_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+
+    def test_bucket_11_marginal(self):
+        b = self.s["by_bucket"]["1,1"]
+        self.assertEqual(b["N"], 84)
+        self.assertEqual(b["obs"], [3, 21, 60])
+        self.assertEqual(b["exact_p"], 0.0675)
+        self.assertEqual(b["prop_p"], 0.0097)
+
+    def test_other_buckets(self):
+        b = self.s["by_bucket"]
+        self.assertEqual(b["0,2"]["exact_p"], 0.9143)
+        self.assertEqual(b["-1,1"]["exact_p"], 1.0)
+        self.assertEqual(b["2,4"]["exact_p"], 0.2675)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
