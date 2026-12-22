@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (566 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (308 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (572 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (312 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -747,3 +747,23 @@ uv run --locked python -m unittest test_sixer   # テスト (308 個, ~35 秒)
 - **同一 Frobenius 分割の組**: {F2,F128,F2048,F8192,F131072}, {F4,F16384}, {F256,F65536}。
 - 新ゲート `TOWER/*` 3 → **564 ゲート / 308 テスト**。K2977 追加。
 - 残る問い: bounds 改善、F524288 以降、Aut_F1024、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 29): F2 → F524288 と F1048576 (K2978); タワー 20 体に拡張 (K2977)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f524288-f1048576-base-change.md`。
+
+- **F524288** = F_{2^19} (部分体 F2 のみ): g¹⁹ (19 mod ord; k=7→g⁷≡g, k=9→cls9) →
+  **18 Frob 類 = F128 と同じ分割** (g¹⁹≡g 全 25 類); #X=274877906945+524288·t19;
+  直線 = c1; 27 直線なし → **18 ≤ N ≤ 36**。same_partition_groups に F524288 が加わった。
+- **F1048576** = F_{2^20} (F4・F16・F32・F1024 を含む): g²⁰=(g¹⁰)² → **6 Frob 類**
+  (C1:9, C3:6, C6:9, C9:4, C11:6, C14:2); #X=1099511627777+1048576·t20;
+  直線 {0:12,3:6,9:9,27:9}; 27 直線 9 軌道; F1024∪F16 closure 21 → **6 ≤ N ≤ 21**。
+- 新規: `f524288_f1048576_census.py`; 出力 `output/f524288_base_change_geometry.json`,
+  `output/f1048576_base_change_geometry.json` (+log), `output/verify_f524288_f1048576_geometry.json`。
+  `tower_summary.py` / `output/tower_summary.json` を 20 体に拡張。K2977 表更新, K2978 追加。
+  subagent verifyf524288: 108 チェック全通過 (W(E6) g¹⁹・g²⁰, closure, 20 体タワー)。
+  新ゲート 4 個 + VERIFYF524288 2 = 6 → **572 ゲート / 312 テスト**。
+- 残る問い: bounds 改善、F2097152 以降、Aut_F1024、twist。

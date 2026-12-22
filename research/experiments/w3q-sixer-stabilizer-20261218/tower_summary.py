@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
 
 QS = [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192,
-      16384, 32768, 65536, 131072, 262144]
+      16384, 32768, 65536, 131072, 262144, 524288, 1048576]
 
 # exact isomorphism-class counts (complete invariant separation)
 ISO_EXACT = {2: 36, 4: 25, 8: 30, 16: 22, 32: 35, 64: 21}
@@ -26,6 +26,7 @@ BOUNDS = {
     128: (18, 36), 256: (6, 22), 512: (11, 30), 1024: (9, 24),
     2048: (18, 36), 4096: (4, 19), 8192: (18, 36), 16384: (10, 25),
     32768: (10, 29), 65536: (6, 22), 131072: (18, 36), 262144: (5, 21),
+    524288: (18, 36), 1048576: (6, 21),
 }
 
 INVARIANTS = {
@@ -63,7 +64,7 @@ def main():
     f4 = load("f4_base_change_geometry.json")
     parts[4] = [sorted(e["reps"]) for e in f4["partition_by_square_class"]]
     for q in (8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384,
-              32768, 65536, 131072, 262144):
+              32768, 65536, 131072, 262144, 524288, 1048576):
         d = load("f%d_base_change_geometry.json" % q)
         key = "f%d_frobenius_classes" % q
         c2r = d[key]["class_to_reps"]
