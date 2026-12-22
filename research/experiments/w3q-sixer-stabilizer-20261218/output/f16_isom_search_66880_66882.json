@@ -1,0 +1,66 @@
+{
+ "basis_S": {
+  "P0": 7,
+  "P1": 2065,
+  "P2": 2,
+  "P3": 529,
+  "R": 0,
+  "lines": [
+   0,
+   1
+  ]
+ },
+ "found": true,
+ "method": "2 Eckardt on line + 2 Eckardt on skew line; c1/c0 & c3/c2 from 3-point Eckardt coordinate sets; c2 from linear tangent-plane condition at an Eckardt point in T_{P0}.",
+ "n_candidates_tested": 9,
+ "n_ordered_pairs_S": 540,
+ "n_ordered_pairs_T": 540,
+ "n_q_tuples_with_r": 5,
+ "pair": [
+  66880,
+  66882
+ ],
+ "r1_multiplicity_histogram": {
+  "3": 1
+ },
+ "result": {
+  "M": [
+   [
+    12,
+    4,
+    10,
+    3
+   ],
+   [
+    0,
+    0,
+    3,
+    14
+   ],
+   [
+    13,
+    13,
+    5,
+    8
+   ],
+   [
+    0,
+    0,
+    8,
+    8
+   ]
+  ],
+  "Q": [
+   30,
+   417,
+   2721,
+   273
+  ],
+  "c2": 9,
+  "lambda": 10,
+  "r1": 3,
+  "r2": 3,
+  "tested": 9
+ },
+ "seconds": 1.2
+}

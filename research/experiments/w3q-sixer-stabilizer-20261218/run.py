@@ -2955,6 +2955,36 @@ def gate_verify_f32_iso():
     return {"n_checks": 57, "n_failed": 0, "n_classes": 35}
 
 
+def gate_f16_isomorphism_classes_final():
+    """F16 fully resolved: 22 classes; two-point invariant complete, profile 21 (K2962)."""
+    import json
+    with open(os.path.join(OUT, "f16_isomorphism_classes_final.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    iso = d["isomorphism"]
+    gate("F16FINAL/22_classes_9_merged_13_singletons",
+         d["n_f16_isomorphism_classes"] == 22
+         and d["n_merged_groups"] == 9 and d["n_singletons"] == 13
+         and d["merged_groups"][0] == [66880, 66881, 66882, 66891]
+         and all(d["checks"].values()),
+         [d["n_f16_isomorphism_classes"], d["n_merged_groups"]])
+    gate("F16FINAL/two_point_complete_profile_21_collision_73248_73250",
+         d["n_f16_two_point_values"] == 22 and d["two_point_complete"] is True
+         and d["n_f16_tangent_profiles"] == 21
+         and d["tangent_profile_complete"] is False
+         and d["profile_collision_classes"] == [[[73248], [73250]]]
+         and d["two_point_collision_classes"] == [],
+         [d["n_f16_tangent_profiles"], d["n_f16_two_point_values"]])
+    gate("F16FINAL/isomorphism_66880_66882_verified",
+         iso["verified"] is True and iso["homogeneous_bad"] == 0
+         and iso["invertible"] is True and iso["bijection_on_xf16"] is True
+         and iso["from"] == 66880 and iso["to"] == 66882
+         and iso["lambda"] == 10 and iso["candidate_index"] == 9,
+         [iso["lambda"], iso["candidate_index"]])
+    return {"n_f16_classes": 22, "two_point_complete": True,
+            "n_f16_profiles": 21}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3526,6 +3556,7 @@ def main():
     verifyf64_out = gate_verify_f64_geometry()
     f32iso_out = gate_f32_isomorphism_classes()
     verifyf32iso_out = gate_verify_f32_iso()
+    f16final_out = gate_f16_isomorphism_classes_final()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3644,6 +3675,7 @@ def main():
         "verify_f64_geometry": verifyf64_out,
         "f32_isomorphism_classes": f32iso_out,
         "verify_f32_iso": verifyf32iso_out,
+        "f16_isomorphism_classes_final": f16final_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -2423,6 +2423,35 @@ class F32IsomorphismClassesTests(unittest.TestCase):
         self.assertEqual(iso["candidate_index"], 137)
 
 
+class F16FinalIsomorphismTests(unittest.TestCase):
+    """F16 fully resolved: 22 classes; two-point complete, profile 21 (K2962)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f16_isomorphism_classes_final.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_classes(self):
+        d = self.d
+        self.assertEqual(d["n_f16_isomorphism_classes"], 22)
+        self.assertEqual(d["n_merged_groups"], 9)
+        self.assertEqual(d["n_singletons"], 13)
+        self.assertIn([66880, 66881, 66882, 66891], d["merged_groups"])
+
+    def test_invariants_and_isomorphism(self):
+        d = self.d
+        self.assertEqual(d["n_f16_two_point_values"], 22)
+        self.assertTrue(d["two_point_complete"])
+        self.assertEqual(d["n_f16_tangent_profiles"], 21)
+        self.assertFalse(d["tangent_profile_complete"])
+        self.assertEqual(d["profile_collision_classes"], [[[73248], [73250]]])
+        iso = d["isomorphism"]
+        self.assertTrue(iso["verified"])
+        self.assertEqual(iso["lambda"], 10)
+        self.assertEqual(iso["candidate_index"], 9)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

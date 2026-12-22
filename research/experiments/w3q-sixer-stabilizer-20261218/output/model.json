@@ -1218,6 +1218,11 @@
    ]
   ]
  },
+ "f16_isomorphism_classes_final": {
+  "n_f16_classes": 22,
+  "n_f16_profiles": 21,
+  "two_point_complete": true
+ },
  "f2_iso_aut_structures": {
   "aut720_polynomial": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
   "aut_orders": [
@@ -6987,10 +6992,34 @@
    ],
    "gate": "VERIFYF32ISO/isomorphism_35_classes_search_logic_sound",
    "ok": true
+  },
+  {
+   "detail": [
+    22,
+    9
+   ],
+   "gate": "F16FINAL/22_classes_9_merged_13_singletons",
+   "ok": true
+  },
+  {
+   "detail": [
+    21,
+    22
+   ],
+   "gate": "F16FINAL/two_point_complete_profile_21_collision_73248_73250",
+   "ok": true
+  },
+  {
+   "detail": [
+    10,
+    9
+   ],
+   "gate": "F16FINAL/isomorphism_66880_66882_verified",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 494,
+ "gates_total": 497,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,

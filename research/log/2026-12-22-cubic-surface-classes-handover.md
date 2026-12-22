@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (494 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (270 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (497 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (272 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -444,3 +444,26 @@ uv run --locked python -m unittest test_sixer   # テスト (270 個, ~35 秒)
   `output/verify_f32_iso.json`。新ゲート `F32ISO/*` 2 → **492 ゲート / 270 テスト**。
   K2961 追加、K2959 更新。
 - 残る問い: F16 候補 A (22≤N≤23)、F64 (6≤N≤21)、F128 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 13): F16 同型類 22 ちょうど (K2962)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f16-isomorphism-classes-22.md`。
+
+- K2957 の最後の候補 A (F4 類 {66880,66881} ~ {66882,66891}) を structured search で合流:
+  F16 幾何 = GQ(4,2) (27 直線, 45 Eckardt, 各直線 5 Eckardt, 10 交差)。
+  基底 = 直線上の 2 Eckardt + skew 直線上の 2 Eckardt; c1/c0・c3/c2 は残り 3 Eckardt の
+  座標集合から; c2 は T_{P0} 内 Eckardt 点 R の像が T_{Q0} に入る線形条件。
+  **候補 9** で発見 (1.2 s): λ=10, c2=9, r1=3, r2=3, Q=[30,417,2721,273],
+  M=[[12,4,10,3],[0,0,3,14],[13,13,5,8],[0,0,8,8]]。
+  検証: F(T,Mp)=10·F(S,p) 全 4369 点 (bad 0)・可逆・全単射・27 直線・45 Eckardt 保存。
+- → **#F16-同型類 = 22 ちょうど** (9 合流群 + 13 単独)。
+  **F16 2 点不変量 (22 値) が完全**; **F16 接平面プロファイル (21 値) は不完全**
+  (唯一の衝突類 [73248], [73250])。
+- 新規: `f16_pair_isom_search.py`, `f16_isom_resolution.py`; 出力
+  `output/f16_isom_search_66880_66882.json`, `output/f16_isomorphism_classes_final.json`,
+  `output/verify_f16_final.json`。新ゲート `F16FINAL/*` 3 → **497 ゲート / 272 テスト**。
+  K2962 追加、K2957 更新。
+- 残る問い: F64 は 6〜21、F128 以降、Aut、twist。

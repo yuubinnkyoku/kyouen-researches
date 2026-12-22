@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K2955
   note: "F8-同型類 30。F8-同型と F16-同型は互いに包含しない (F8 合流 5 群は F16 で分離; F16 合流の 2 対は F8 で別類)"
+- type: related
+  target: K2962
+  note: "残る候補 A ({66880,66881}~{66882,66891}) が F16-同型であることを structured search で発見 (66880→66882, λ=10) → F16-同型類 22 ちょうど; 2 点不変量が完全、profile は 21 値で不完全"
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/f16_isom_search.py
   role: solver
@@ -112,6 +115,7 @@ A の 4 軌道 (66880,66881,66882,66891) は以下すべて一致:
 
 ## 限界
 
-- 残る候補 A の F16-同型性は未決 → N は 22 か 23。
+- **K2962 で決着**: 残る候補 A は F16-同型 (明示 M, λ=10) → #F16-同型類 = 22 ちょうど;
+  F16 2 点不変量 (22 値) が完全不変量、F16 接平面プロファイル (21 値) は不完全。
 - F16 の Aut、F32 以降、twist/descent は未計算。
 - 対象は 36 F2 軌道の F16 底変換のみ。
