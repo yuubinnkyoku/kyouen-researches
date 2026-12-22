@@ -66,7 +66,34 @@ no 31157 claim exists.
 
 ## Status
 
-- IN PROGRESS (0750z session; k18cal START bracket pending).
+- COMPLETE (0750z session; STOP_AT_WIN terminal 8/60). Two slices: slice1
+  08:13:08Z-08:35Z (5 keys) interrupted by env reset #6 at ~08:43Z (work
+  tree lost, in-flight 907132/908550 lost with no published loss, fresh
+  re-measured), slice1b resume 08:50:15Z-09:28:58Z done=8/60 elapsed=2323s
+  after full kit + raws reconstruction from commit patches (kit 13/13
+  sha256-MANIFEST verified, raws 27 files, k18cal RR bracket PASS,
+  rck0 f958ffda).
+- WIN child: 907132 (prio 28, single-service, first cold-start, legal 94)
+  = WIN(1) two-impl via 30M battery: 15M gate 4/4 INDET (runlimit), 30M
+  battery b1-b4 node-exact 16458712 res=1, third A/B pair-identical
+  WIN(1) 19612104/10061232 @30M. STOP_FIRST_WIN 09:21:44Z (rck1 6aea0381).
+  NEW WIN discovery; adoption-pending scratch, not an adjudicated verdict.
+- LOSS children (7, all two-impl): 916088 (gate 2811035, third 3208134/
+  1837641 @15M), 896882 (4286500, 4988663/2711521 @15M), 904096 (4811761,
+  5652394/2967986 @15M), 905632 (7897128, 9377850/4737125 @15M), 916578
+  (heavy legal 100: gate 13848101 @15M, third INDET at 15M cap escalated
+  A30/B30 @30M pair-identical 16465117/8143598), 908550 (15M 4/4 INDET,
+  30M battery 18401316, third 22270918/11109786 @30M), 858412 (11262078,
+  13391307/6740796 @15M). Both dual-service keys (916088 also serves
+  31542, 896882 also serves 30409) are first cold-start records.
+- Closure pipeline: k18cal START PASS 08:12:41Z, RR PASS 08:50:03Z, END
+  PASS 09:30:37Z (all brackets node-exact on the pins); merge_raw 40 gate
+  rows / 18 third rows; build_verdict 8 rows, 0 mismatch, md5
+  965f3d75a5134e5f380dc7de0783f4c0 stable across 2 runs (LF), NOTE
+  916578 third-INDET-at-gate-cap-escalated-30M; audit 6 PASS + 2 expected
+  signatures (916578 third-result-vs-gate escalation signature, same
+  pattern as the 9450 closure's 199224; 907132 WIN-gate-row/WIN-third-row
+  terminal signature), REMAINING 52 keys.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
