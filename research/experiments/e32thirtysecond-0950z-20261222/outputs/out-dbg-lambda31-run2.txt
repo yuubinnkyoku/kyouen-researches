@@ -1,0 +1,34 @@
+=== dbg_lambda31 (K2823): numerical T_lo_x verification of Lambda_31 ===
+
+-- sanity anchor: in-process machine Lambda_31 vs published K2823
+   string (gen_lambdas31 run1): common prefix = 131 chars  [PASS]
+
+-- controls (extraction vs published machine values):
+   s=29 j1=250   est = 11911901.15070780   machine = 11912134.42791005   rel 1.96e-05  [PASS]  (K2819 published prec130 string)
+   s=29 j1=1000  est = 11912119.72674076   machine = 11912134.42791005   rel 1.23e-06  [PASS]  (K2819 published prec130 string)
+   s=30 j1=250   est = -26522456.30920487   machine = -26522974.33115244   rel 1.95e-05  [PASS]  (K2821 published prec130 string)
+   s=30 j1=1000  est = -26522941.68580666   machine = -26522974.33115244   rel 1.23e-06  [PASS]  (K2821 published prec130 string)
+   controls: ALL PASS
+
+-- target s = 31 (published K2823 machine Lambda_31 = 58967976.29939598):
+   j1=250   est = 58966827.99726133   machine = 58967976.29939598   rel 1.95e-05  [PASS]
+   j1=1000  est = 58967903.89350010   machine = 58967976.29939598   rel 1.23e-06  [PASS]
+   j1=4000  est = 58967972.05217344   machine = 58967976.29939598   rel 7.20e-08  [PASS]
+   Lambda_31 numerical check: PASS
+   [d-array through d31 = -e32 (one order deeper than the K2821
+    verifier); the numerical route uses NO multiset formula and NO
+    new derivatives -- an independent wall against gen_lambdas31:
+    the machine route consumes EL'(c0)..Y16th(c0), this route
+    consumes e32 itself]
+   K2820 numerical prediction was +58967971.73 (weak, spread
+   rel 1.24e-6): the machine value above CONFIRMS it (diff 4.57)]
+
+-- bonus s = 32 (numerical estimate of Lambda_32; machine value
+   needs EM'(c0) = n=33 grade -- prediction for the e33 kit):
+   j1=1000:  Lambda_32 ~ -130943412.61105749
+   j1=4000:  Lambda_32 ~ -130938962.27575693
+   spread rel = 3.40e-05  [COMPUTED-weak, truncation ~Lambda_34/j^2]
+   [sign: -;  |L32/L31| ~ 2.2205 -- extends the decreasing ratio
+    series 2.2354 -> 2.2305 -> 2.2266 -> 2.2233 -> ...]
+
+DBG-LAMBDA31: PASS

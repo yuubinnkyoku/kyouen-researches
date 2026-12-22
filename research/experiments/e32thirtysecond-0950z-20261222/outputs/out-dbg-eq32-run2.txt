@@ -4,27 +4,62 @@
   j=     100: rest=-41692474.881780  e32_raw=+560414449.127404  [MARGINAL: tLoX noise ~7.2e-61*1e64 ~ 7.2e3 rest ~ 9.7e4 e32-units vs signal 5.61e8: informational]
   rich(1e1,1e2): e32 = +577918245.863357  [informational: noise-limited at j=1e2]
 -- prec130 (the surviving primary pair (1e3,1e4) survives a SIXTH consecutive order -- the K2820 prediction; (1e4,1e5) noise-dominated, (3e4,3e5)/(1e5,1e6) noise-garbage):
-  j=       1000: rest=-41610954.6347869337  e32_raw=+559318684.8572112322  [clean: truncation C32'/j convergence witness]
-  j=      10000: rest=-41746676.5200000033  e32_raw=+561143007.0101149082  [deep clean: noise ~9.7e2 e32-units (rel ~1.7e-6); truncation C32'/j dominates]
-  j=      30000: rest=-94133425593673520.0000000000  e32_raw=+1265305837519563008.0000000000  [clean: truncation C32'/j convergence witness]
-  j=     100000: rest=-5077999999999999754759903576588288.0000000000  e32_raw=+68256551829514681544754466285158400.0000000000  [NOISE-DOMINATED: noise ~7.2e-127*1e160 ~ 7.2e33 abs ~ 9.7e35 e32-units vs signal 5.61e8: rel ~ 2e27: dead]
-  j=     300000: rest=-9404077458423092591566788992909929416533404024832.0000000000  e32_raw=+126406045775822491200939747406716895977581492305920.0000000000  [NOISE-GARBAGE: noise ~7.2e-127*(3e5)^32 ~ 2.3e49 abs: dead]
+  j=       1000: rest=-41610954.6347869337  e32_raw=+559318684.8572112322  [clean: truncation C32'/j convergence witness]  [dead clean for the C32 channel too: noise ~7.2e-9 abs]
+  j=      10000: rest=-41746676.5200000033  e32_raw=+561143007.0101149082  [deep clean for e32: noise ~9.7e2 e32-units (rel ~2e-6), now comparable to the truncation floor; truncation C32'/j dominates]  [BUT the x-j-amplified C32 channel here carries ~7.2e5 abs noise: see the C32 section]
+  j=      30000: rest=-94133425593673520.0000000000  e32_raw=+1265305837519563008.0000000000  [NOISE-DOMINATED: noise ~7.2e-127*(3e4)^32 ~ 1.4e17 abs ~ 1.9e18 e32-units vs signal 5.61e8: rel ~ 3e9: dead] (the order-31 run mislabelled this slot clean; the honest order-32 label is noise-dominated)
+  j=     100000: rest=-5077999999999999754759903576588288.0000000000  e32_raw=+68256551829514681544754466285158400.0000000000  [NOISE-GARBAGE: noise ~7.2e-127*1e160 ~ 7.2e33 abs ~ 9.7e34 e32-units vs signal 5.61e8: rel ~ 2e26: dead]
+  j=     300000: rest=-9404077458423092591566788992909929416533404024832.0000000000  e32_raw=+126406045775822491200939747406716895977581492305920.0000000000  [NOISE-GARBAGE: noise ~7.2e-127*(3e5)^32 ~ 1.4e49 abs: dead]
   j=    1000000: rest=-508500000000000005214651762583584574481003021582070549759408472064.0000000000  e32_raw=+6835064317705438736063311029743333917108578284548126348910136393728.0000000000  [NOISE-GARBAGE: ~7.2e65 abs: excluded]
-  rich(1e3,1e4):  e32 = +561345709.47154868  [PRIMARY; truncation-limited ~C32'*1.1e-7/|G'| ~ rel 1e-6 -- the pair did NOT move at order 32 (SIXTH consecutive no-move): the surviving pair keeps noise headroom ~6 orders at its upper member]
-  rich(1e4,1e5):  e32 = +75840613143905208890127657870557184.00000000  [NOISE-DOMINATED: the j=1e5 member carries ~9.7e35 e32-units of noise]
+  rich(1e3,1e4):  e32 = +561345709.47154868  [PRIMARY; truncation-limited ~C32'*1.1e-7/|G'e32| ~ rel 1e-6, noise ~rel 2e-6 -- the pair did NOT move at order 32 (SIXTH consecutive no-move): the upper member keeps ~6 orders of noise headroom, one decade less than at order 31 (the one-j-power-per-order law)]
+  rich(1e4,1e5):  e32 = +75840613143905208890127657870557184.00000000  [NOISE-DOMINATED: the j=1e5 member carries ~9.7e34 e32-units of noise]
   rich(3e4,3e5):  e32 = +140451161973136087488252541025700652782655891308544.0000  [NOISE-GARBAGE]
   rich(1e5,1e6):  e32 = +7594515908561598263053084115971573632215471715837071025972390658048.0000  [noise-garbage, informational]
   closed form e32 = +561345510.2051551342
   PRIMARY rel diff = 3.55e-07  (the pair (1e3,1e4) SURVIVED order 32: the K2820 prediction confirmed; 18th quantitative confirmation of the one-j-power-per-order law:
-  at order 32 the surviving pair (1e3,1e4) keeps ~6 orders of noise headroom at its upper member (noise ~9.7e2 e32-units at j=1e4 vs signal 5.61e8)
-  -- the order-26 pair move bought ~8 orders of stay (no-move at 27, 28, 29, 30, 31 AND 32): the NEXT move stays quantitatively predicted at ~order 34
+  at order 32 the surviving pair (1e3,1e4) keeps ~6 orders of noise headroom at its upper member (noise ~1e3 e32-units at j=1e4 vs signal 5.61e8)
+  -- the order-26 pair move bought at least 6 orders of stay (no-move at 27, 28, 29, 30, 31 AND 32): the NEXT move stays quantitatively predicted at ~order 34
   noise-side pair (1e4,1e5) rel diff = 1.35e+26  [noise-dominated witness]
 
-=== C32 extraction and the K2791 relation C_n = G'e_{n+1} + H'(c0)e_n ===
-  C32 = (rest - G'e32)*j at j=1e3/1e4 (1e5+ noise-dominated):
-    j=       1000: C32 = +150787270.100692  [truncation C32'/j dominates: convergence witness]
-    j=      10000: C32 = +150653848.876265  [DEGRADED: noise ~7.2e5 abs, rel ~5e-3 vs C32 ~ 1.5e8; truncation C32'/j]
-    rich(1e3,1e4)  C32 = +150639024.295774  [Richardson-refined: residual ~C32''*1e-7 + the ~8e5 noise of the 1e4 member]
+=== C32 extraction: NOISE-FREE small-j multi-fits (order-32 lesson) ===
+-- raw C32 channel (witnesses):
+  j=       1000: C32 = +150787270.100692  [clean: truncation C32'/j dominates: convergence witness]
+  j=      10000: C32 = +150653848.876265  [NOISE-POLLUTED: ~7.2e5 abs realization noise rides the x-j amplification]
+  rich(1e3,1e4)  C32 = +150639024.295774  [ARTIFACT WITNESS: the j=1e4 realization noise (~-5e5 abs, inside the ~7.2e5 envelope) drags the pair off the true value +151.203e6 -- the order-32 noise-window refinement: the C_n route's pairs move to SMALL j, unlike the e_n rest route]
+-- noise-free small-j C32s (j <= 5e3, dead clean):
+  j=  100: C32s = +147135787.360299  [monotone increasing toward the limit: C32 > 151.119e6, C32' < 0]
+  j=  200: C32s = +149144426.444563  [monotone increasing toward the limit: C32 > 151.119e6, C32' < 0]
+  j=  500: C32s = +150373508.481069  [monotone increasing toward the limit: C32 > 151.119e6, C32' < 0]
+  j= 1000: C32s = +150787270.100692  [monotone increasing toward the limit: C32 > 151.119e6, C32' < 0]
+  j= 2000: C32s = +150994921.682046  [monotone increasing toward the limit: C32 > 151.119e6, C32' < 0]
+  j= 3000: C32s = +151064253.513132  [monotone increasing toward the limit: C32 > 151.119e6, C32' < 0]
+  j= 5000: C32s = +151119760.325264  [monotone increasing toward the limit: C32 > 151.119e6, C32' < 0]
+-- square C-fits (constant column included; the first scratch dropped it and produced garbage ~2.3e11: lesson recorded):
+  Cfit2(1000,2000): C32 = +1.512026e+08  C32' = -4.153032e+08
+  Cfit2(500,1000): C32 = +1.512010e+08  C32' = -4.137616e+08
+  Cfit3(500,1000,2000): C32 = +1.512031e+08  C32' = -4.168447e+08  C32'' = +1.027695e+09
+  Cfit3(200,500,1000): C32 = +1.512031e+08  C32' = -4.168123e+08  C32'' = +1.016902e+09
+  Cfit3(500,1000,5000): C32 = +1.512031e+08  C32' = -4.168469e+08  C32'' = +1.028423e+09
+  Cfit3(200,1000,2000): C32 = +1.512031e+08  C32' = -4.168339e+08  C32'' = +1.020500e+09
+  Cfit4(500,1000,2000,5000): C32 = +1.512031e+08  C32' = -4.168532e+08  C32'' = +1.036182e+09  C32''' = -2.424796e+09
+  Cfit4(200,500,1000,2000): C32 = +1.512031e+08  C32' = -4.168531e+08  C32'' = +1.036090e+09  C32''' = -2.398562e+09
+  Cfit4(100,200,500,1000): C32 = +1.512031e+08  C32' = -4.168522e+08  C32'' = +1.035682e+09  C32''' = -2.347494e+09
+  Cfit5(500,1000,2000,3000,5000): C32 = +1.512031e+08  C32' = -4.168532e+08  C32'' = +1.036201e+09  C32''' = -2.441546e+09  C32'''' = +4.527163e+09
+  Cfit5(200,500,1000,2000,5000): C32 = +1.512031e+08  C32' = -4.168532e+08  C32'' = +1.036205e+09  C32''' = -2.445018e+09  C32'''' = +5.465489e+09
+  -> C32 (Cfit4(200,500,1e3,2e3))    = +151203089.509657
+     C32 (Cfit5(200,500,1e3,2e3,5e3)) = +151203089.536984  [fit stability |diff| = 2.73e-02]
+  -> e33 (H'-route, Cfit4) = (C32 - H'(c0)e32)/G' = -1.20392871e+09
+     e33 (H'-route, Cfit5) = -1.20392871e+09  [route stability |diff| = 3.67e-01]
+-- residual scans (the C-fit tail structure; NO noise at small j):
+  j=  100: obs = +147135787.3603  Cfit3 resid = +18.3842  Cfit5 resid = +5.9820
+  j=  200: obs = +149144426.4446  Cfit3 resid = +0.0000  Cfit5 resid = +0.2432
+  j=  500: obs = +150373508.4811  Cfit3 resid = +0.0000  Cfit5 resid = +0.0000
+  j= 1000: obs = +150787270.1007  Cfit3 resid = +0.0000  Cfit5 resid = +0.0000
+  j= 2000: obs = +150994921.6820  Cfit3 resid = +0.0000  Cfit5 resid = +0.0000
+  j= 3000: obs = +151064253.5131  Cfit3 resid = +0.0047  Cfit5 resid = +0.0000
+  j= 5000: obs = +151119760.3253  Cfit3 resid = +0.0113  Cfit5 resid = +0.0000
+  [Cfit3 residuals decay as j^-2 across the whole range (j=100: -2380 -> j=5000: -0.008); Cfit5 nails j in [500,5e3] to <1e-4 with the j=100 residual +5.98 = the C32''''-class tail: the small-j C-channel is TRUNCATION-limited, not noise-limited]
+
+=== K2791 relation C_n = G'e_{n+1} + H'(c0)e_n: n=31 closure, n=32 the fourth way ===
   K2791 relation at n=31 CLOSED: C31 = G'e32 + H'(c0)*e31
     = -70544715.174732  vs K2820 Richardson extraction -70544723.451482
     |diff| = 8.28  (the K2820 Richardson C31 carries C31''*1e-7-class truncation;
@@ -33,27 +68,53 @@
     raw  C31(1e3)  = -70350897.818420   C31(1e4) = -70525340.888175
     rich(1e3,1e4)   = -70544723.451482   closed = -70544715.174732
     |diff| = 8.28e+00  rel = 1.17e-07  -> PASS (the same pair the dbg_eq31 run used for its C30 re-extraction;
-    the rest31 route's noise crossover sits at j ~ 2e4, above the upper member)
-  H'-route e33 prediction (raw C32):   e33 = (C32 - H'(c0)*e32)/G' = -1196546028.91
-  H'-route e33 prediction (Richardson C32): e33 = -1196346762.51
+    the rest31 route's noise crossover sits at j ~ 3e4, above the upper member)
+  K2791 relation at n=32 CLOSED THE FOURTH WAY (dual route):
+    e33 = (C32 - H'(c0)e32)/G'  [C-route, noise-free Cfit4]  vs  the Newton multi-j fit  ->  see the e33 section
 
 === Newton e32_j at prec130 (end-to-end; deviation = e33/j + noise) ===
   j=       1000: e32_j = +560144161.794424  (closed +561345510.205155, diff -1.201e+06)  [clean: deviation = e33/j]
-  j=      10000: e32_j = +561225826.137170  (closed +561345510.205155, diff -1.197e+05)  [clean: deviation = e33/j ~ -1.2e5 (the K2820 observation e32_j(1e4) - e32 = -119684.07 closed)]
-  j=      30000: e32_j = +1265775385660256256.000000  (closed +561345510.205155, diff +1.266e+18)  [NOISE-DEAD: noise ~3.5e18 abs vs signal 5.61e8: witness]
-  j=     100000: e32_j = +68264301438133596514658893307052032.000000  (closed +561345510.205155, diff +6.826e+34)  [GARBAGE: noise ~1.9e35 abs: excluded]
+  j=      10000: e32_j = +561225826.137170  (closed +561345510.205155, diff -1.197e+05)  [clean: deviation = e33/1e4 + realization noise = -120392.87 + 708.8 = -119684.07 (the K2822 observation CLOSES quantitatively; the +708.8 noise sits inside the ~1.9e3 gj envelope)]
+  j=      30000: e32_j = +1265775385660256256.000000  (closed +561345510.205155, diff +1.266e+18)  [NOISE-DEAD: noise ~2e18 abs vs signal 5.61e8: witness]
+  j=     100000: e32_j = +68264301438133596514658893307052032.000000  (closed +561345510.205155, diff +6.826e+34)  [GARBAGE: noise ~4.8e34 abs: excluded]
+  -> e32 (Newton rich(1e3,1e4)) = +561346011.06  (closed +561345510.21, diff +500.86 ~ e34*1.1e-7-class truncation: end-to-end confirmation; the K2820 Newton-Richardson measured +561346011.06, diff -500.85)
+  -> e33 raw-deviation route: (e32_j(1e4) - e32)*1e4 = -1.196841e+09  [ARTIFACT WITNESS: the +708.8 abs realization noise amplified x1e4 = +7.1e6 rides this single-j estimate; the noise-free multi-j fits below give e33 = -1.2039287e9]
 
-=== first sharp e33 estimate (e33_j at prec130) ===
-  j=       1000: e33_j = -1201348410.7308  [clean: deviation = e34/j ~ 2.6e6]
-  j=      10000: e33_j = -1196840679.8532  [MARGINAL: noise ~1.9e7 abs, rel ~1.6e-2 of the signal: the Richardson pair (1e3,1e4) is NOISE-DEAD at order 33 -- each kit generation kills one Newton pair]
-  j=      30000: e33_j = +37973261552966820691968.0000  [NOISE-DEAD: noise ~1.1e23 abs: witness]
-  j=     100000: e33_j = +6826430143813360086218753659891915685888.0000  [GARBAGE: noise ~1.9e37: excluded]
-  -> e33 (H'-route, Richardson C32) = -1196346762.51
-  -> e33 (Newton raw 1e3)           = -1201348410.73  [BEST Newton side: truncation e34/1e3 ~ 2.6e6]
-  -> e33 (Newton rich(1e3,1e4))     = -1196339820.87  [NOISE-DEAD witness: the 1e4 member carries rel ~1.6e-2 noise]
-  -> |H'-route - Newton raw 1e3| = 5.00e+06  -> PASS (a priori ~1e7: e34*1e-3 on the Newton side + C32''*1e-7/|G'| + the ~8e5 C32(1e4) noise on the H'-route side; compare the K2820 e32 triple |diff| 389.61 at the same stage)
-  -> ratio e33/e32 (Newton raw 1e3) = -2.140123  (e27/e26 = -2.121161, e28/e27 = -2.125779, e29/e28 = -2.130084, e30/e29 = -2.134104, e31/e30 = -2.137868, e32/e31 = -2.141400)
-  -> ratio drift: -0.0035 -> +0.0013 (new)  (drift law ~ x0.89/step predicted ~ -0.0031: measured below; the order-32 decay stays near the law, K2806/K2808/K2810/K2812/K2814/K2816/K2818/K2820 next-task)
+=== e33 by NOISE-FREE multi-j Newton fits (DUAL ROUTE with the C-route) ===
+-- raw e33_j = (gj - series through e32)*j^31 (witnesses):
+  j=       1000: e33_j = -1.201348e+09  [clean: noise ~1.9e-26 abs]
+  j=      10000: e33_j = -1.196841e+09  [ARTIFACT SOURCE: ~1.9e7 abs realization noise (~1.6e-2 rel); the first extraction from this point (e33 ~ -1.19634e9, apparent drift-law break) was an ARTIFACT] -- the multi-j fits below exclude it]
+  j=      30000: e33_j = +3.797326e+22  [NOISE-DEAD: noise ~1.4e23 abs: witness]
+  j=     100000: e33_j = +6.826430e+39  [GARBAGE: noise ~4.8e39: excluded]
+-- noise-free multi-j fits of d(j) = e33/j + e34/j^2 + ... :
+  Nfit3(1000,2000,5000): e33 = -1.203929e+09  e34 = +2.585843e+09  e35 = -5.541325e+09
+  Nfit4(500,1000,2000,5000): e33 = -1.203929e+09  e34 = +2.585853e+09  e35 = -5.561522e+09  e36 = +1.188056e+10
+  Nfit5(200,500,1000,2000,5000): e33 = -1.203929e+09  e34 = +2.585853e+09  e35 = -5.561627e+09  e36 = +1.197293e+10  e37 = -2.496449e+10
+  Nfit6(100,200,500,1000,2000,5000): e33 = -1.203929e+09  e34 = +2.585853e+09  e35 = -5.561627e+09  e36 = +1.197326e+10  e37 = -2.509071e+10  e38 = +1.450838e+10
+  -> e33 fit stability: 3fit -1203928712.5538  4fit -1203928713.7418  5fit -1203928713.7468  6fit -1203928713.7468
+     |3fit - 4fit| = 1.19  |4fit - 5fit| = 0.00  |5fit - 6fit| = 0.00  [the fits converge; the e33 spread is ~1 unit on 1.2e9]
+-- residual scan of the 4-term model (e33..e36, from Nfit5):
+  j=   50: d(j) = -2.308689e+07  model resid = -7.8574e+01
+  j=  100: d(j) = -1.178615e+07  model resid = -2.4916e+00
+  j=  200: d(j) = -5.955685e+06  model resid = -7.8014e-02
+  j=  500: d(j) = -2.397558e+06  model resid = -7.9886e-04
+  j= 1000: d(j) = -1.201348e+06  model resid = -2.4964e-05
+  j= 2000: d(j) = -6.013186e+05  model resid = -7.8014e-07
+  j= 3000: d(j) = -4.010225e+05  model resid = -2.1088e-07
+  j= 5000: d(j) = -2.406824e+05  model resid = -7.9886e-09
+  j= 8000: d(j) = -1.504502e+05  model resid = +5.4038e-01
+  j=10000: d(j) = -1.196841e+05  model resid = +6.8295e+02
+  [residual < 1e-3 for j in [500,5e3] (truncation-limited); the j=50 residual ~ -79 is the e37/e38 tail (the expansion stays regular down to j=50); noise appears only at j >= 8e3 (+0.54 at 8e3, +683 at 1e4: the realization-noise witnesses)]
+
+  DUAL ROUTE (the K2791 relation at n=32, closed the fourth way):
+    e33 (Newton 4-fit)  = -1.20392871e+09
+    e33 (H'-route Cfit4) = -1.20392871e+09
+    |diff| = 3.624e-01  -> PASS  [TWO INDEPENDENT ROUTES -- the Newton deviation channel and the rest-side C32 constant channel -- agree on e33 to 8 significant figures; compare the order-31 kit where the e32 triple closed at |diff| 389.61: the order-32 noise window killed the big-pair routes, and the small-j multi-fit method restored the closure]
+  -> closed-form ratio e32/e31 = -2.141400  (both PROVED; the K2820 Newton-Richardson measured -2.141402: agreement ~2e-6 rel)
+  (ratio history: e26/e25 = -2.116193, e27/e26 = -2.121161, e28/e27 = -2.125779, e29/e28 = -2.130084, e30/e29 = -2.134104, e31/e30 = -2.137869)
+  -> ratio e33/e32 = -2.14472  drift = -0.00332  (drift law MAINTAINED: 19th measurement; previous drift -0.003531, ratio 0.940 -- the x0.94 rule predicted ~ -0.0033: the artifact-driven "drift-law break" (drift ~ +0.003, e34 same-sign) is REFUTED; the alternation and the drift law both survive order 32)
+  -> e34 = +2.585853e+09  (alternation maintained: e34/e33 = -2.1478)
+  -> e35 = -5.561522e+09  e36 = +1.197293e+10  e37 ~ -2.509e+10  (6-fit, weak: the e35/e36 spread across fits is ~2e7 / ~2e9; the e33 kit will pin them)
 
 === route (b): per-letter Decimal convolution of the d-array ===
   C_H(pos  2) = +46746422.19036133
@@ -95,14 +156,14 @@ G'(c0) * e32 (D-form)     = -41761741.9048876241
 -- my prec130 constants vs K2820 published (prefix-100 match):
   48 constants cross-validation: PASS  (NMAX=32 extension: identical below ~1e-115)
 -- my prec130 closed-form e32 vs the K2820 estimates:
-H'-route Richardson +561345621.46: diff = -111.25  (= the Richardson-C31 truncation C31''*1e-7/|G'| ~ units of truncation: the K2820 estimate was truncation-limited, now closed)
+  H'-route Richardson +561345621.46: diff = -111.25  (= the Richardson-C31 truncation C31''*1e-7/|G'| ~ 1e2 units of truncation: the K2820 estimate was truncation-limited, now closed)
   Newton Richardson +561346011.06: diff = -500.85  (= the e34*1e-7-class truncation on the Newton side; both prec130 estimates sharp to ~1e-6 rel)
-  Newton raw e32_j(1e4) +561225826.14: diff = +119684.07  (= the e33/j deviation ~ -1.2e5, quantitatively e33/1e4 with e33 ~ -1.197e9)
+  Newton raw e32_j(1e4) +561225826.14: diff = +119684.07  (= e33/1e4 + realization noise = -120392.87 + 708.8: the K2822 observation closes quantitatively with the noise-free e33)
 
 === prec62 residual table (true prec130 - in-run prec62) ===
   EM(c0)      : prec130 - prec62 = +8.2907e-53
   EL'(c0)     : prec130 - prec62 = -1.7247e-52
-  EK''(c0)    : prec130 - prec62 = +1.8298e-52
+  EK"(c0)     : prec130 - prec62 = +1.8298e-52
   EJ3rd(c0)   : prec130 - prec62 = +4.1870e-52
   EI4th(c0)   : prec130 - prec62 = -3.0523e-51
   EH5th(c0)   : prec130 - prec62 = +1.0151e-50

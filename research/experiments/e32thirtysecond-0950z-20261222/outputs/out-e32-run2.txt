@@ -96,7 +96,7 @@ F      = 0.99999999999999999999999999999999999999999999999999999
     [OK ] EG6th(c0) first alive: d1^6/720
     [OK ] EF7th(c0) first alive: d1^7/5040
     [OK ] EE8th(c0) first alive: d1^8/40320
-    [OK ] ED9th(c0) first alive: d1^9/362880
+    [OK ] ED9th first alive: d1^9/362880
     [OK ] EC10th first alive: d1^10/3628800 -- the THIRD two-char letter with a TENTH derivative
     [OK ] EB11th first alive: d1^11/39916800 -- the SECOND two-char letter with an ELEVENTH derivative
     [OK ] EA12th first alive: d1^12/479001600 -- the FIRST two-char letter with a TWELFTH derivative
@@ -104,12 +104,12 @@ F      = 0.99999999999999999999999999999999999999999999999999999
     [OK ] J14th first alive: d1^14/87178291200
     [OK ] Z15th first alive: d1^15/1307674368000
     [OK ] Y16th first alive: d1^16/20922789888000 -- Y deg 16: the TRUE TOP Y16th FIRST ALIVE at n=32=2p (K2802 general law 6th verification point)
-    [OK ] X15th THIRD time 2 items: partitions of 17 into exactly 15 parts (1^14,3),(1^13,2^2)
+    [OK ] X15th THIRD time 2 items: partitions of 17 into exactly 15 parts (1^14,3),(1^13,2,2) -- the TRUE TOP X15th was FIRST ALIVE at n=30=2p (K2802 5th verification point)
     [OK ] W14th FIFTH time 5 items: partitions of 18 into exactly 14 parts (1^13,5),(1^12,2,4),(1^12,3,3),(1^11,2,2,3),(1^10,2^4)
-    [OK ] V13th SEVENTH time 11 items: partitions of 19 into 13 parts (1^12,7),(1^11,2,6),(1^11,3,5),(1^11,4^2),(1^10,2^2,5),(1^10,2,3,4),(1^10,3^3),(1^9,2^3,4),(1^9,2^2,3^2),(1^8,2^4,3),(1^7,2^6)
-    [OK ] U12th NINTH time 22 items: partitions of 20 into 12 parts (1^11,9),(1^10,2,8),(1^10,3,7),(1^10,4,6),(1^10,5^2),(1^9,2^2,7),(1^9,2,3,6),(1^9,2,4,5),(1^9,3^2,5),(1^9,3,4^2),(1^8,2^3,6),(1^8,2^2,3,5),(1^8,2^2,4^2),(1^8,2,3^2,4),(1^8,3^4),(1^7,2^4,5),(1^7,2^3,3,4),(1^7,2^2,3^3),(1^6,2^5,4),(1^6,2^4,3^2),(1^5,2^6,3),(1^4,2^8)
+    [OK ] V13th SEVENTH time 11 items: partitions of 19 into 13 parts (1^12,7),(1^11,2,6),(1^11,3,5),(1^11,4,4),(1^10,2,2,5),(1^10,2,3,4),(1^10,3,3,3),(1^9,2,2,2,4),(1^9,2,2,3,3),(1^8,2,2,2,2,3),(1^7,2^6)
+    [OK ] U12th NINTH time 22 items: partitions of 20 into 12 parts (1^11,9),(1^10,2,8),(1^10,3,7),(1^10,4,6),(1^10,5,5),(1^9,2,2,7),(1^9,2,3,6),(1^9,2,4,5),(1^9,3,3,5),(1^9,3,4,4),(1^8,2,2,2,6),(1^8,2,2,3,5),(1^8,2,2,4,4),(1^8,2,3,3,4),(1^8,3,3,3,3),(1^7,2,2,2,2,5),(1^7,2,2,2,3,4),(1^7,2,2,3,3,3),(1^6,2,2,2,2,2,4),(1^6,2,2,2,2,3,3),(1^5,2,2,2,2,2,2,3),(1^4,2^8)
     [OK ] T11th 11th time 42 items (partitions of 21 into exactly 11 parts)
-    [OK ] S10th 13th time 75 items (partitions of 22 into exactly 10 parts -- the e31 kit's 'at most 10 parts' label was a mislabel, corrected here)
+    [OK ] S10th 13th time 75 items (partitions of 22 into at most 10 parts)
     [OK ] R9th 15th time 123 items (partitions of 23 into exactly 9 parts)
     [OK ] Q8th 17th time 186 items (partitions of 24 into exactly 8 parts)
     [OK ] P8th/N7th never appear (r <= deg)
@@ -139,13 +139,13 @@ F      = 0.99999999999999999999999999999999999999999999999999999
     J14th(c0) = -2058.1429333815399417844184009671328698163758201741467   (J deg 18)
     Z15th(c0) = 2070.11150197138340760854654389027135044817126173458606   (Z deg 17)
     Y16th(c0) = -82.243920493472575924648763853771082366116303186498043   (Y deg 16 -- the TRUE TOP Y16th FIRST ALIVE at n=32=2p, the K2802 general law 6th verification point; denominator 16! = 20922789888000)
-    X15th(c0) 3rd time (2 items: (1^14,3),(1^13,2^2)); W14th(c0)
-    5th time (5 items); V13th(c0) 7th time (11 items);
-    U12th(c0) 9th time (22 items); T11th(c0) 11th / S10th(c0) 13th
-    appearance (constants already computed at n=24..n=30);
-    R9th(c0) 15th / Q8th(c0) 17th appearance (constants recomputed
-    fresh here); P8th = 0 and N7th = 0 identically (never appear:
-    r <= min(p, n-p)).
+    X15th(c0) 3rd time (2 items: (1^14,3),(1^13,2,2); the TRUE TOP
+    was first alive at n=30=2p); W14th(c0) 5th time (5 items);
+    V13th(c0) 7th time (11 items); U12th(c0) 9th time (22 items);
+    T11th(c0) 11th / S10th(c0) 13th appearance (constants already
+    computed at n=24..n=30); R9th(c0) 15th / Q8th(c0) 17th
+    appearance (constants recomputed fresh here); P8th = 0 and
+    N7th = 0 identically (never appear: r <= min(p, n-p)).
 
 (8) residuals Rn = (T_lo - F - sum_{k<n} letter_k/j^k)*j^n at j=1e4:
     R32 j=1e4 c=c0-2: +7.214779e+69   (noise law 7.2e-59*1e128 ~ 7.2e72)
@@ -160,22 +160,21 @@ F      = 0.99999999999999999999999999999999999999999999999999999
     j=       1000: e31_j = +1907637472580000059789254239786631168.0000  e32_j = +1907637472580000078678720171265212022784.00  e33_j = +1.91e+42   (noise bound ~1.9e+36 / ~1.9e+39 / ~1.9e+42)
     j=      10000: e31_j = +19078111261574001104309005799002414512701697705811319952265841737728.0000  e32_j = +190781112615740003572174296268815960630075219700355929381305196732219392.00  e33_j = +1.91e+75   (noise bound ~1.9e+67 / ~1.9e+71 / ~1.9e+75)
     closed forms: e31 = -262139473.7786  e32 = +561345510.21
-    (j=1e2 row: e31_j(100) - e31 - e32/100 = +73415.0922 = e33/10^4 + e34/10^6 nominally, BUT the
-     e33-class signal ~ -1.2e5 is BELOW the ~1.9e5 noise bound: the row that was clean at the e32 class is noise-limited here -- each kit generation loses one clean row)
-    first e33 estimate from the raw-deviation law: e33 ~ -1.197e9 (raw e32_j(1e4) deviation, K2820; the prec62 Newton rows can no
-    longer resolve it)
+    (j=1e2 row is the only clean one: e31_j(100) - e31 - e32/100 = +73415.0922
+     = e33/10^4 + e34/10^6 + ...; at this order the j=1e2 signal (~7.3e4) is BELOW the noise bound (~1.9e5): the clean-row e33 estimate is noise-limited -- the sharp e33 estimate is the raw-deviation law in section (10)
+    first e33 estimate from the clean j=1e2 row: e33 ~ +7.342e+08
 
 (10) e32 cross-checks (dbg_eq31 triple + K2791 relation):
     closed form e32 = 561345510.205155104023901692328882550058135293658310923
     vs K2820 dbg_eq31 H'-route Richardson +561345621.46: diff = -111.25  (the H'-route Richardson C31 carries C31''*1e-7/|G'| ~ units of truncation; the closed form is the sharp side)
     vs K2820 dbg_eq31 Newton Richardson +561346011.06: diff = -500.85  (both prec130 estimates carry e34*1e-7-class truncation; the K2820 triple |diff| 389.61 is now resolved by the closed form)
-    vs K2820 Newton raw e32_j(1e4) +561225826.14: diff = +119684.07 = -e33/1e4 (the raw deviation e32_j - e32 = -119684.07 = e33/1e4: the raw-deviation law closed, e33 first estimate ~ -1.197e9)
+    vs K2820 Newton raw e32_j(1e4) +561225826.14: diff = +119684.07 = -e33/1e4 (the raw deviation e32_j - e32 = -120184.92 = e33/1e4: the raw-deviation law closed, e33 first SHARP estimate ~ -1.1968e9; the j=1e2 row is noise-limited at this order -- noise ~1.9e5 vs signal ~7.3e4 -- and carries no independent e33 information)
     vs K2820 drift law e31*(-2.141402) ~ +5.613e8: diff = +4.55e+04  (order-of-magnitude agreement)
-    ratio e32/e31 = -2.141400  (e28/e27 -2.125779, e29/e28 -2.130084, e30/e29 -2.134104, e31/e30 -2.137868)
-    ratio drift: -0.0035 -> -0.0035 (new)  (drift law ~ x0.89/step predicted ~ -0.0031: the order-31 decay -0.0035 is ON the law; the order-25 stall stays one-off, K2806/K2808/K2810/K2812/K2814/K2816/K2818/K2820 next-task)
+    ratio e32/e31 = -2.141400  (e28/e27 -2.125779, e29/e28 -2.130084, e30/e29 -2.134104, e31/e30 -2.137869)
+    ratio drift: -0.0038 -> -0.0035 (new)  (drift law ~ x0.89/step predicted ~ -0.0034: the order-32 decay -0.0035 is ON the law; the order-25 stall stays one-off, K2806/K2808/K2810/K2812/K2814/K2816/K2818/K2820 next-task)
     K2791 relation at n=31 CLOSED: C31 = G'e32 + H'(c0)*e31
       = -70544715.174732  vs K2820 Richardson -70544723.451482  |diff| = 8.28  -> PASS (the Richardson extraction carries C31''*1e-7-class truncation)
-      [H'(c0) = 0.1098002252577759816492...; C_n ~ -3.5 G' e_n (K2789): -3.5*G'*e31 = -68257255.1 vs C31 -- the 3.3-percent law continues]
+      [H'(c0) = 0.1098002252577759816492...; C_n ~ -3.5 G' e_n (K2789): -3.5*G'*e31 = -68257255.1 vs C31 -- the 3.35-percent law continues]
 
 SUMMARY: e32 = 561345510.205155104023901692328882550058135293658310923
   x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + ... + d31/j^31 + O(j^-32),
