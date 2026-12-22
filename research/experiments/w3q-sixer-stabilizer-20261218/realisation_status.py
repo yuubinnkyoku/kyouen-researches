@@ -1,12 +1,13 @@
-"""Accurate realisation status of the 25 W(E6) Frobenius classes.
+"""Realisation status of the 25 W(E6) Frobenius classes: all 25 now have an explicit cubic.
 
-Corrects the overstatement in K2900 addendum 3: the number of classes with an **explicit
-cubic equation** is 21 = 18 (F_2 witnesses) + 2 (F_3 witnesses) + 1 (F_9 base change of the
-(4,4^6 1^3) F_3 witness).  The remaining 4 S_6 classes ((1^6), (2,2,1,1), (3,3), (4,2) orbit
-types) are realised only through the existence of Galois-stable general-position six-point
-configurations (K2593), with no explicit cubic equation written down.
+History (K2920): the count was corrected to 21 explicit (18 F2 + 2 F3 + 1 F9) and 4
+existence-only S6 classes (1^6, 2^2 1^2, 3^3, 4·2).  Then:
+  * K2921: (3,3) over F3 by search (t3 = 7)
+  * K2922: identity (1^27) = Fermat over F4;  (4·2) over F3 by search (F9-lines 7);
+           (2^2 1^2) over F5 by search (bucket (3,7))
+So now explicit 25 / existence-only 0:
+  F2 18, F3 4, F4 1, F5 1, F9 1.
 
-Reads class_ledger.json, f3_witness.json, f3_witness_6_4_3.json, last_class_by_base_change.json.
 Writes output/realisation_status.json.
 """
 import json
@@ -42,61 +43,61 @@ def main():
     f2 = {(o, tuple(ct), t) for o, ct, t in led["realised_over_f2"]}
     f3a = json.load(open(os.path.join(HERE, "output", "f3_witness.json")))
     f3b = json.load(open(os.path.join(HERE, "output", "f3_witness_6_4_3.json")))
-    f9 = json.load(open(os.path.join(HERE, "output", "last_class_by_base_change.json")))
     f3c = json.load(open(os.path.join(HERE, "output", "f3_witness_3_3.json")))
+    f3d = json.load(open(os.path.join(HERE, "output", "f3_witness_4_2.json")))
+    f5 = json.load(open(os.path.join(HERE, "output", "f5_witness_2_2_1_1.json")))
+    f9 = json.load(open(os.path.join(HERE, "output", "last_class_by_base_change.json")))
+    fermat = json.load(open(os.path.join(HERE, "output", "fermat_identity.json")))
 
-    f3a_key = key_of(f3a["class"])
-    f3b_key = key_of(f3b["class"])
-    f3c_key = key_of(f3c["class"])
-    f9_key = key_of(f9["target"])
+    identity_key = (1, (1,) * 27, 7)
 
     explicit = {}
+    field_of = {}
     for k in f2:
         explicit[k] = "F_2 explicit cubic (census witness or K2901 construction)"
-    explicit[f3a_key] = "F_3 explicit cubic (f3_witness.json)"
-    explicit[f3b_key] = "F_3 explicit cubic (f3_witness_6_4_3.json)"
-    explicit[f9_key] = "F_9: base change of the F_3 (4,4^6 1^3) witness (last_class_by_base_change.json)"
-    explicit[f3c_key] = "F_3 explicit cubic (f3_witness_3_3.json, search_class_33.py)"
+        field_of[k] = "F2"
+    for k, desc in (
+        (key_of(f3a["class"]), "F_3 explicit cubic (f3_witness.json)"),
+        (key_of(f3b["class"]), "F_3 explicit cubic (f3_witness_6_4_3.json)"),
+        (key_of(f3c["class"]), "F_3 explicit cubic (f3_witness_3_3.json, K2921)"),
+        (key_of(f3d["class"]), "F_3 explicit cubic (f3_witness_4_2.json, K2922)"),
+    ):
+        explicit[k] = desc
+        field_of[k] = "F3"
+    explicit[key_of(f5["class"])] = "F_5 explicit cubic (f5_witness_2_2_1_1.json, K2922)"
+    field_of[key_of(f5["class"])] = "F5"
+    explicit[identity_key] = "F_4 Fermat cubic x^3+y^3+z^3+w^3 (fermat_identity.json, K2922)"
+    field_of[identity_key] = "F4"
+    explicit[key_of(f9["target"])] = ("F_9: base change of the F_3 (4,4^6 1^3) witness "
+                                       "(last_class_by_base_change.json)")
+    field_of[key_of(f9["target"])] = "F9"
 
     remaining = sorted(allkeys - set(explicit))
-    assert len(explicit) == 22 and len(remaining) == 3
+    assert len(explicit) == 25 and len(remaining) == 0, (len(explicit), remaining)
 
-    # metadata for the remaining 4: six-point configuration existence (K2593)
-    meta = {}
-    for m in led["missing_over_f2"]:
-        c = m["class"]
-        k = (c[0][0], tuple(c[0][1]), c[1])
-        meta[k] = m
-
-    existence = []
-    for k in remaining:
-        m = meta[k]
-        existence.append({
-            "order": k[0], "cycle_type": list(k[1]), "trace": k[2],
-            "size": matched[k]["size"],
-            "s6_type": m.get("s6_type"), "min_q": m.get("min_q"),
-            "status": "existence-only (general-position six-point configuration, K2593; no explicit cubic)",
-        })
+    counts = {}
+    for f in field_of.values():
+        counts[f] = counts.get(f, 0) + 1
+    assert counts == {"F2": 18, "F3": 4, "F4": 1, "F5": 1, "F9": 1}, counts
 
     out = {
         "n_classes": 25,
         "n_explicit_cubic": len(explicit),
-        "n_existence_only": len(existence),
-        "n_explicit_f2": len(f2),
-        "n_explicit_f3": 3,
-        "n_explicit_f9": 1,
+        "n_existence_only": 0,
+        "n_explicit_f2": counts["F2"],
+        "n_explicit_f3": counts["F3"],
+        "n_explicit_f4": counts["F4"],
+        "n_explicit_f5": counts["F5"],
+        "n_explicit_f9": counts["F9"],
         "explicit": [{"order": k[0], "cycle_type": list(k[1]), "trace": k[2],
-                      "size": matched[k]["size"], "how": v}
+                      "size": matched[k]["size"], "field": field_of[k], "how": v}
                      for k, v in sorted(explicit.items())],
-        "existence_only": existence,
+        "existence_only": [],
     }
     with open(os.path.join(HERE, "output", "realisation_status.json"), "w",
               encoding="utf-8", newline="\n") as fh:
         json.dump(out, fh, indent=1, sort_keys=True)
-    print("explicit:", len(explicit), "| existence-only:", len(existence))
-    for e in existence:
-        print("  ", e["order"], e["cycle_type"], "trace", e["trace"], "size", e["size"],
-              "| s6_type", e["s6_type"], "min_q", e["min_q"])
+    print("explicit:", len(explicit), "existence-only:", len(remaining), "fields:", counts)
 
 
 if __name__ == "__main__":

@@ -1225,6 +1225,24 @@
    0.071
   ]
  },
+ "final_witnesses": {
+  "f3_4_2": {
+   "counts": {
+    "3": 13,
+    "9": 109
+   },
+   "f9_lines": 7,
+   "smooth": true
+  },
+  "f5_2_2_1_1": {
+   "counts": {
+    "25": 801,
+    "5": 41
+   },
+   "smooth": true
+  },
+  "fermat_identity": true
+ },
  "gates": [
   {
    "detail": 51840,
@@ -4045,33 +4063,68 @@
   {
    "detail": [
     25,
-    22,
-    3
+    25,
+    0
    ],
-   "gate": "REALSTAT/25_classes_22_explicit_3_existence_only",
+   "gate": "REALSTAT/all_25_classes_explicit_no_existence_only_left",
    "ok": true
   },
   {
    "detail": [
     18,
-    3,
+    4,
+    1,
+    1,
     1
    ],
-   "gate": "REALSTAT/explicit_split_18_f2_3_f3_1_f9",
+   "gate": "REALSTAT/explicit_split_18_f2_4_f3_1_f4_1_f5_1_f9",
    "ok": true
   },
   {
-   "detail": [
-    "(1, (1, 1, 1, 1, 1, 1), 4)",
-    "(2, (2, 2, 1, 1), 4)",
-    "(4, (4, 2), 3)"
-   ],
-   "gate": "REALSTAT/existence_only_are_the_three_S6_types",
+   "detail": {
+    "check": true,
+    "class": {
+     "cycle_type": "1^27",
+     "order": 1,
+     "size": 1,
+     "trace": 7
+    },
+    "form": "x^3 + y^3 + z^3 + w^3 over F_4",
+    "lines_F4": 27,
+    "points_F4": 45,
+    "smooth": true,
+    "sort": "fermat",
+    "trace": 7
+   },
+   "gate": "K2922/fermat_over_F4_identity_45_points_trace7_27_lines",
+   "ok": true
+  },
+  {
+   "detail": {
+    "counts": {
+     "3": 13,
+     "9": 109
+    },
+    "f9_lines": 7,
+    "smooth": true
+   },
+   "gate": "K2922/f3_witness_4_2_smooth_13_109_and_f9_lines_7",
+   "ok": true
+  },
+  {
+   "detail": {
+    "counts": {
+     "25": 801,
+     "5": 41
+    },
+    "smooth": true
+   },
+   "gate": "K2922/f5_witness_2_2_1_1_smooth_41_801",
    "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 271,
+ "gates_total": 273,
  "incidence": {
   "collision": [
    {
@@ -6062,13 +6115,15 @@
   }
  ],
  "realisation_status": {
-  "existence_s6_types": [
-   "[1, 1, 1, 1, 1, 1]",
-   "[2, 2, 1, 1]",
-   "[4, 2]"
-  ],
-  "n_existence_only": 3,
-  "n_explicit": 22
+  "fields": {
+   "F2": 18,
+   "F3": 4,
+   "F4": 1,
+   "F5": 1,
+   "F9": 1
+  },
+  "n_existence_only": 0,
+  "n_explicit": 25
  },
  "search_f3": {
   "note": "at F_3 about 5% of random forms match the target count prefix, so counts cannot discriminate there; smoothness is the decisive test.",

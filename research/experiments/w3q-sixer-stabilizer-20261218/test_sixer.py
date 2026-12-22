@@ -1210,19 +1210,16 @@ class RealisationStatusTests(unittest.TestCase):
 
     def test_counts(self):
         self.assertEqual(self.d["n_classes"], 25)
-        self.assertEqual(self.d["n_explicit_cubic"], 22)
-        self.assertEqual(self.d["n_existence_only"], 3)
+        self.assertEqual(self.d["n_explicit_cubic"], 25)
+        self.assertEqual(self.d["n_existence_only"], 0)
+        self.assertEqual(self.d["existence_only"], [])
 
     def test_explicit_split(self):
         self.assertEqual(self.d["n_explicit_f2"], 18)
-        self.assertEqual(self.d["n_explicit_f3"], 3)
+        self.assertEqual(self.d["n_explicit_f3"], 4)
+        self.assertEqual(self.d["n_explicit_f4"], 1)
+        self.assertEqual(self.d["n_explicit_f5"], 1)
         self.assertEqual(self.d["n_explicit_f9"], 1)
-
-    def test_existence_only_are_the_three_s6_types(self):
-        got = {(e["order"], tuple(e["s6_type"]), e["min_q"])
-               for e in self.d["existence_only"]}
-        self.assertEqual(got, {(1, (1, 1, 1, 1, 1, 1), 4), (2, (2, 2, 1, 1), 4),
-                               (4, (4, 2), 3)})
 
 
 class F3Class33Tests(unittest.TestCase):
@@ -1250,6 +1247,43 @@ class F3Class33Tests(unittest.TestCase):
         self.assertTrue(s["found"])
         self.assertEqual(s["bucket_11_candidates"], 44)
         self.assertEqual(s["t3hist"], {"-2": 25, "1": 18, "7": 1})
+
+
+class FinalWitnessesTests(unittest.TestCase):
+    """Fermat/F4 identity; F3 (4,2) witness; F5 (2^2 1^2) witness (K2922)."""
+
+    def test_fermat_identity(self):
+        with open(os.path.join(HERE, "output", "fermat_identity.json"),
+                  encoding="utf-8") as fh:
+            d = json.load(fh)
+        self.assertTrue(d["check"])
+        self.assertEqual(d["points_F4"], 45)
+        self.assertEqual(d["trace"], 7)
+        self.assertEqual(d["lines_F4"], 27)
+
+    def test_f3_witness_4_2(self):
+        with open(os.path.join(HERE, "output", "f3_witness_4_2.json"),
+                  encoding="utf-8") as fh:
+            w = json.load(fh)
+        self.assertEqual(w["counts"], {"3": 13, "9": 109})
+        self.assertEqual(w["f9_lines"], 7)
+        self.assertEqual(w["class"]["cycle_type"], "4^5 2^3 1")
+        with open(os.path.join(HERE, "output", "search_class_42_summary.json"),
+                  encoding="utf-8") as fh:
+            s = json.load(fh)
+        self.assertTrue(s["found"])
+        self.assertEqual(s["f9_line_hist"], {"3": 2, "7": 1})
+
+    def test_f5_witness_2_2_1_1(self):
+        with open(os.path.join(HERE, "output", "f5_witness_2_2_1_1.json"),
+                  encoding="utf-8") as fh:
+            w = json.load(fh)
+        self.assertEqual(w["counts"], {"5": 41, "25": 801})
+        self.assertEqual(w["class"]["cycle_type"], "2^10 1^7")
+        with open(os.path.join(HERE, "output", "search_class_2211_summary.json"),
+                  encoding="utf-8") as fh:
+            s = json.load(fh)
+        self.assertTrue(s["found"])
 
 
 class ArtifactTests(unittest.TestCase):

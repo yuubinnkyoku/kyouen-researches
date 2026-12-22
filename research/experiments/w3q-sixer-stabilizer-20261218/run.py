@@ -1100,26 +1100,67 @@ def gate_big_q_trace_followup():
 
 
 def gate_realisation_status():
-    """Accurate realisation status: 21 explicit cubic equations, 4 existence-only (K2920)."""
+    """All 25 classes now have explicit cubic equations (K2920/K2921/K2922)."""
     import json
     with open(os.path.join(OUT, "realisation_status.json"), encoding="utf-8") as fh:
         d = json.load(fh)
-    gate("REALSTAT/25_classes_22_explicit_3_existence_only",
-         d["n_classes"] == 25 and d["n_explicit_cubic"] == 22
-         and d["n_existence_only"] == 3,
+    gate("REALSTAT/all_25_classes_explicit_no_existence_only_left",
+         d["n_classes"] == 25 and d["n_explicit_cubic"] == 25
+         and d["n_existence_only"] == 0 and d["existence_only"] == [],
          [d["n_classes"], d["n_explicit_cubic"], d["n_existence_only"]])
-    gate("REALSTAT/explicit_split_18_f2_3_f3_1_f9",
-         d["n_explicit_f2"] == 18 and d["n_explicit_f3"] == 3
+    gate("REALSTAT/explicit_split_18_f2_4_f3_1_f4_1_f5_1_f9",
+         d["n_explicit_f2"] == 18 and d["n_explicit_f3"] == 4
+         and d["n_explicit_f4"] == 1 and d["n_explicit_f5"] == 1
          and d["n_explicit_f9"] == 1,
-         [d["n_explicit_f2"], d["n_explicit_f3"], d["n_explicit_f9"]])
-    got = {(e["order"], tuple(e["s6_type"]), e["min_q"]) for e in d["existence_only"]}
-    gate("REALSTAT/existence_only_are_the_three_S6_types",
-         got == {(1, (1, 1, 1, 1, 1, 1), 4), (2, (2, 2, 1, 1), 4),
-                 (4, (4, 2), 3)},
-         sorted(str(x) for x in got))
+         [d["n_explicit_f2"], d["n_explicit_f3"], d["n_explicit_f4"],
+          d["n_explicit_f5"], d["n_explicit_f9"]])
     return {"n_explicit": d["n_explicit_cubic"],
             "n_existence_only": d["n_existence_only"],
-            "existence_s6_types": sorted(str(e["s6_type"]) for e in d["existence_only"])}
+            "fields": {"F2": d["n_explicit_f2"], "F3": d["n_explicit_f3"],
+                       "F4": d["n_explicit_f4"], "F5": d["n_explicit_f5"],
+                       "F9": d["n_explicit_f9"]}}
+
+
+def gate_final_witnesses():
+    """Fermat/F4 for identity; F3 witness for (4,2); F5 witness for (2^2 1^2) (K2922)."""
+    import json
+    import cubic
+    import lines_on_surface as L
+    import smooth_on_surface
+    with open(os.path.join(OUT, "fermat_identity.json"), encoding="utf-8") as fh:
+        fi = json.load(fh)
+    gate("K2922/fermat_over_F4_identity_45_points_trace7_27_lines",
+         fi["smooth"] is True and fi["points_F4"] == 45 and fi["trace"] == 7
+         and fi["lines_F4"] == 27 and fi["check"] is True,
+         fi)
+
+    with open(os.path.join(OUT, "f3_witness_4_2.json"), encoding="utf-8") as fh:
+        w = json.load(fh)
+    f = {tuple(e): c for e, c in zip(census.MONO, w["coefficients"]) if c}
+    smooth = smooth_on_surface.is_smooth_on_surface(f, 3)
+    counts = {}
+    for q in (3, 9):
+        F = census.field(q)
+        counts[str(q)] = cubic.count_points(F, {e: F.mul(F.one, c % 3) for e, c in f.items()})
+    nl = L.count_lines(f, 9)
+    gate("K2922/f3_witness_4_2_smooth_13_109_and_f9_lines_7",
+         smooth is True and counts == {"3": 13, "9": 109} and nl == 7,
+         {"smooth": smooth, "counts": counts, "f9_lines": nl})
+
+    with open(os.path.join(OUT, "f5_witness_2_2_1_1.json"), encoding="utf-8") as fh:
+        w5 = json.load(fh)
+    f5 = {tuple(e): c for e, c in zip(census.MONO, w5["coefficients"]) if c}
+    smooth5 = smooth_on_surface.is_smooth_on_surface(f5, 5)
+    counts5 = {}
+    for q in (5, 25):
+        F = census.field(q)
+        counts5[str(q)] = cubic.count_points(F, {e: F.mul(F.one, c % 5) for e, c in f5.items()})
+    gate("K2922/f5_witness_2_2_1_1_smooth_41_801",
+         smooth5 is True and counts5 == {"5": 41, "25": 801},
+         {"smooth": smooth5, "counts": counts5})
+    return {"fermat_identity": fi["check"],
+            "f3_4_2": {"counts": counts, "f9_lines": nl, "smooth": smooth},
+            "f5_2_2_1_1": {"counts": counts5, "smooth": smooth5}}
 
 
 def gate_shapes():
@@ -1640,6 +1681,7 @@ def main():
     bigq_out = gate_big_q_trace()
     bigq2_out = gate_big_q_trace_followup()
     realstat_out = gate_realisation_status()
+    finw_out = gate_final_witnesses()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1705,6 +1747,7 @@ def main():
         "big_q_trace": bigq_out,
         "big_q_trace_followup": bigq2_out,
         "realisation_status": realstat_out,
+        "final_witnesses": finw_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
