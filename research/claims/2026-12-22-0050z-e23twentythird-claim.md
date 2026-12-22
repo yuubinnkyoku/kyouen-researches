@@ -1,14 +1,12 @@
-# e23 閉形式キット出版 claim (0050z) — K2804 — **CLOSED**
+# e23 閉形式キット出版 claim (0050z) — K2804 + K2805 (downstream) — **CLOSED**
 
 - 日時: 2026-12-22 0050z セッション (高速レーン)
 - 主張: 二十三次交差定数 e23 の閉形式 (j⁻²³ 方程式経由) を K2802 キット
-  (e22twentysecond.py) の NMAX=23 パラメータ拡張として導出・出版する。
-- K2802 の次課題 1 を解決 (三重一致推定 e23 ≈ −6.36e5 の閉形式昇格)。
-- 併せて K2791 関係 C_n = G'e_{n+1} + H'(c0)e_n の n=22 閉環
-  (C22 = +80611.640378, Richardson 再抽出 rel 6.60e-6) と
-  e24 の最初の鋭い三重一致推定 (≈ +1.339e6) を含む。
-- K番号: K2804 (e23 閉形式キット)。K2805 は lambda22 に後続割当予定
-  (本 claim では stake しない)。
+  (e22twentysecond.py) の NMAX=23 パラメータ拡張として導入・出版する。
+  downstream 第 2 パッケージとして K2803 次課題1 (Λ₂₂ の機械生成) も
+  同セッションで完了。
+- K2802 の次課題 1 + K2803 の次課題 1 を解決。
+- K番号: K2804 (e23 閉形式キット)・K2805 (Λ₂₂ 機械生成)。
 
 ## 結果 (CLOSED)
 
@@ -22,6 +20,13 @@
   dbg_dform23 11528 トークン完全一致・全 2 回実行 byte-exact (決定性)。
 - 出版: research/experiments/e23twentythird-0050z-20261222/ (21 ファイル)。
   **fetch-back blob sha 照合 21/21** (byte-exact 出版)。
+- **K2805 (downstream): Λ₂₂ = −40455.270539918331825994960234126224418982…**
+  [PROVED級・prec130 全桁・機械生成] (K2803 数値予言 −40455.27 と
+  diff −0.0036 で一致・|Λ₂₂/Λ₂₁| = 2.3052 は予言どおり・数値独立検証
+  rel 8.10e-8・rung_21 解放)。出版:
+  research/experiments/lambda22-0050z-20261222/ (8 ファイル・blob sha
+  8/8 照合)。**副産物: Λ₂₃ ≈ +92451.74** [COMPUTED-weak・e24 キット
+  への定量予言]。
 - エピステミック開示: Lean 形式化未実施 (慣例開示)・check.py/build.py
   未実施 (repo checkout なし・慣例開示)・11×11 空盤 UNKNOWN 不変・
   verdicts 不消費。
@@ -33,5 +38,9 @@
 - [x] キット出版 (experiments・3 コミット 70064c03/b992bb39/5dac3bd6・
       blob sha 21/21 照合)
 - [x] K2804 item (knowledge/items・9c07d1f5)
-- [x] log (research/log/2026-12-22-e23twentythird-0050z.md・dc2d8437)
-- [x] claim CLOSED 更新 (本コミット)
+- [x] log (research/log/2026-12-22-e23twentythird-0050z.md)
+- [x] claim CLOSED 更新 (9cb0df3a)
+- [x] 第 2 パッケージ K2805: lambda22 キット出版 (976f47a6・8/8 照合)・
+      item (685877fb)・log 更新 (3158a292)
+- [x] 0100z 並走 stake (e2087e8e・同一 2 パッケージ) への調整通知
+      (9c63b205・superseded)
