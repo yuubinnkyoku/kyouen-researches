@@ -1669,6 +1669,31 @@ def gate_joint_lines_trace_q4():
             "prop_tv": d["proportional"]["tv"]}
 
 
+def gate_q11_eighth_sample():
+    """Eighth q=11 trace sample: the tension is resolved at N=2694 (K2939)."""
+    import json
+    with open(os.path.join(OUT, "q11_eighth_sample.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    c = d["combined8"]
+    gate("Q11EIG/eighth_sample_600_539_tv_0.0653_p_0.0153",
+         d["samples"] == 600 and d["smooth"] == 539
+         and d["exact"]["tv"] == 0.0653 and d["exact"]["p_tv"] == 0.0153,
+         d["exact"])
+    gate("Q11EIG/combined8_N2694_tv_0.0232_p_tv_0.0897_p_chi2_0.3613",
+         c["N"] == 2694 and c["exact"]["tv"] == 0.0232 and c["exact"]["chi2"] == 7.5
+         and c["exact"]["p_tv"] == 0.0897 and c["exact"]["p_chi2"] == 0.3613,
+         c["exact"])
+    gate("Q11EIG/combined8_homogeneity_68.57_df49",
+         c["homogeneity"]["chi2"] == 68.57 and c["homogeneity"]["df"] == 49,
+         c["homogeneity"])
+    gate("Q11EIG/combined8_proportional_also_fits_p_0.162",
+         c["proportional"]["p_tv"] == 0.162,
+         c["proportional"])
+    return {"eighth_N": d["smooth"], "combined8_N": c["N"],
+            "combined8_tv": c["exact"]["tv"], "combined8_p_tv": c["exact"]["p_tv"],
+            "combined8_p_chi2": c["exact"]["p_chi2"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2204,6 +2229,7 @@ def main():
     q11sev_out = gate_q11_seventh_sample()
     qc5b13_out = gate_fast_lines_and_q5_bucket13()
     joint4_out = gate_joint_lines_trace_q4()
+    q11eig_out = gate_q11_eighth_sample()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2286,6 +2312,7 @@ def main():
         "q11_seventh_sample": q11sev_out,
         "q5_bucket13_class_level": qc5b13_out,
         "joint_lines_trace_q4": joint4_out,
+        "q11_eighth_sample": q11eig_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

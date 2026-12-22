@@ -1720,6 +1720,32 @@ class JointQ4Tests(unittest.TestCase):
                          {"checked": 10, "agree": 10, "disagree": 0})
 
 
+class Q11EighthTests(unittest.TestCase):
+    """Eighth q=11 trace sample: the tension is resolved at N=2694 (K2939)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "q11_eighth_sample.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_eighth_sample(self):
+        self.assertEqual(self.d["smooth"], 539)
+        self.assertEqual(self.d["exact"]["tv"], 0.0653)
+        self.assertEqual(self.d["exact"]["p_tv"], 0.0153)
+
+    def test_combined8_resolved(self):
+        c = self.d["combined8"]
+        self.assertEqual(c["N"], 2694)
+        self.assertEqual(c["exact"]["tv"], 0.0232)
+        self.assertEqual(c["exact"]["p_tv"], 0.0897)
+        self.assertEqual(c["exact"]["p_chi2"], 0.3613)
+
+    def test_homogeneity(self):
+        self.assertEqual(self.d["combined8"]["homogeneity"]["chi2"], 68.57)
+        self.assertEqual(self.d["combined8"]["homogeneity"]["df"], 49)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
