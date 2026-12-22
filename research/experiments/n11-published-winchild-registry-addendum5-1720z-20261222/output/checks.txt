@@ -1,0 +1,13 @@
+baseline (addendum-4 post-state): 2064 pair-unique rows / 2019 unique kids / 94 WIN rows / 100 kit names / 99 verdict-CSV kits
+delta: 18 rows = 28750 closure 5 (WIN 873751 gate 12109804 third 14368816; WIN 873840 gate 5852387 third 6727698; LOSS 395857/561715/855096) + 23763 closure 9 (WIN 753380 gate 11628652 third 13713509; LOSS 549345/684015/716705/739699/760060/760112/760113/760114) + 29004 in-flight raws-derived 4 (562437/840450/858742/870734, all LOSS(2) two-impl)
+  0 overlapping (kid,kit_class) pairs within the delta, machine-checked
+  29004 raws-derived per the 1450z raws-read convention (16831 precedent): gate pp1-pp4 uniform 4/4, third A/B pair-identical, third==gate verdict, legal cross-checked vs legal-<kid>.txt
+  23763 closure rows independently xchecked 9/9 against the published raws this session (gate 4/4 uniform node-exact, third A/B pair-identical)
+  855096 (28750) is a node-exact re-measurement of the 28003-battery published row (gate 2526106 / third 2881227, two independent implementations)
+  716705/739699 (23763) are the pre-measured dual-service keys, consistent with the 22150/22886 kit published rows (1750z closure audit + 1720z stake xcheck 6fc40edb29)
+  840450/858742 (29004) are pre-measured dual-service keys (1750z-b ck1 99e9ee7e26)
+new WIN rows: 3 (873751, 873840 - 28750 closure; 753380 - 23763 closure; all verdict-CSV-backed; adoption-pending scratch, verdicts NOT consumed)
+post-state: 2082 pair-unique rows / 2032 unique kids / 97 WIN rows (all adoption-pending, verdicts NOT consumed) / 103 distinct kit names of which 101 with a published verdict CSV (16831 and 29004 raws-derived only)
+new kids: 13 (395857, 549345, 561715, 562437, 684015, 753380, 760060, 760112, 760113, 760114, 870734, 873751, 873840)
+stage 2 (in-repo full chain): baseline sibling kit not present at build time; the same assertions (2054 -> 2064/2019/94/100/99, 0 delta dups, post-state 2082/2032/97/103/101, new kids 13) were verified in-session against the published files via the GitHub API (1720z, 2026-12-22) and are re-derivable by running this script inside the repository
+in-flight sweep (re-verified 18:30-18:41Z): 14 legacy kits done counts unchanged vs the addendum-4 sweep, 0 stop-first-win markers; 16831 (4 done, incorporated in addendum-3/4); 17180 (0 done); 29004 (4 done, incorporated here); 23763 closed 9 done + stop-first-win (closure published 93592a6815/126362aeef); 28750 closed 5 done + stop-first-win (closure published b39b0b5171/71d8257646); 29828 staked 18:35:29Z by the 1830z session (not yet in raws-derived accounting)
