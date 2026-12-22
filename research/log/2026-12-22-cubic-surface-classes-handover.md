@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (422 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (245 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (434 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (248 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -192,5 +192,37 @@ uv run --locked python -m unittest test_sixer   # テスト (245 個, ~35 秒)
 - 独立検証 `verify_f2_iso.py` は 107/107 チェック通過 (別生成元・全 GL4 軌道一致・mass・
   Burnside・exact smooth 標本 25+36+500)。文献: Vikulova arXiv:2312.17032 の式・命題を確認;
   Dickson (1914/15)・Karaoğlu (2021) の「36」は muse の指摘で原典未確認。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 3): 36 同型類の有理幾何と接平面プロファイル (K2952)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-geometric-fingerprints.md`。
+
+- 36 軌道代表それぞれの **F2-有理幾何** (`q2_geometric_fingerprints.py`): 有理点,
+  F2-有理直線 (F4 の 5 点で判定), 接平面, **接平面プロファイル**
+  (P∈X(F2) ごとの (T_P 内の有理直線数, T_P 内の有理点数) の多重集合), F2-Eckardt 点,
+  split 三接平面 (star/triangle), 非 split, sixer, Aut 作用プロファイル。
+- **接平面プロファイルは 36 軌道で 36 通りに異なる → q=2 の F2-同型類の完全不変量**。
+  分離数: クラス 18 → クラス+Aut 30 → 接平面プロファイル 36。
+  b 周辺分布だけで 35/36 (唯一 C14/72226 vs C20/68105)、a 周辺分布は 21/36、
+  **#(0,3) 点** が残る 5 衝突群すべてを分離。最小セット {class,aut_order,#(0,3)}。
+- 接平面型: (3,7)=F2-Eckardt 点 (star), (3,6)=split triangle の頂点 (3/三角形)。
+  幾何的 star centre は X(F2) 内 58 = 25+22+11 ((3,7),(1,3),(0,1))。
+  三角形頂点の総数 20。三接平面 81 = split 29 (star 25+triangle 4) + 非 split 52。
+- **C16 (Aut=720)**: プロファイル `{(3,7):15}` — 全 15 有理点が Eckardt、15 直線、
+  15 split 三接平面 (全て star)、30 sixer。**C17 (Fermat)**: `{(3,7):1,(1,3):6}`。
+- Eckardt 数と star/triangle 内訳はクラス関数でない (C7: 0 vs 1; C18: 1 vs 2);
+  split 総数・直線数・sixer 数はクラス関数。直線入射プロファイルは 18 値だが非クラス関数。
+- 独立検証 verifygeom: 432 比較不一致 0、T を平面三次曲線の F4/F8 分解から直接再計算
+  (81=29+52)、PG(3,4) 別ルート (有理直線 64)、3 点判定の罠は 187 vs 64。
+- 新規: `q2_geometric_fingerprints.py`, `verify_geom_f2.py`, `geom_separation_analysis.py`,
+  `opencode_brief_geom_20261222.md`; 出力 `output/q2_geometric_fingerprints.json`,
+  `output/verify_geom_f2.json`, `output/geom_separation_analysis.json`,
+  `output/opencode_geom_answers_20261222.md`。
+  新ゲート `GEOM2/*` 8 + `SEP2/*` 4 → **434 ゲート / 248 テスト**。
+- 残る問い: F4/F8 への base change と twist の合流 (両 opencode モデルの一押し;
+  C16+C17 → Fermat over F4 等)、36 類の Dickson/Karaoğlu normal form 対応、
+  q=3 の同型類、接平面プロファイルの理論的意味。
 - 残る問い: 36 類の幾何的分類 (名前・線配置); q=3 の同型類; 文献値照合;
   特異 106 軌道の分類; Aut=720 の群の同定 (aut_structures 参照)。

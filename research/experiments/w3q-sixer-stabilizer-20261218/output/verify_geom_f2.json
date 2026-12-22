@@ -1,0 +1,9486 @@
+{
+ "alternate_routes": {
+  "PG(3,4)_all_lines_enumeration": {
+   "F2_line_count_mismatches": [],
+   "F2_line_count_vs_1_cycles_of_27_line_cycle_type_mismatches": [],
+   "F4_line_count_vs_fixed_lines_of_Frob_squared_mismatches": [],
+   "all_agree": true,
+   "method": "85 points, 85 choose 2 pairs -> 357 lines of PG(3,4); count lines contained in X(F_4); count F_2-rational ones (3 F_2-points)",
+   "n_lines_PG34": 357,
+   "n_points_PG34": 85,
+   "n_rows": 36
+  },
+  "direct_tritangent_factorisation_over_F4_F8": {
+   "T_mismatch_count": 0,
+   "all_rows_agree_with_class_function": true,
+   "component_histogram": {
+    "0": 384,
+    "1": 75,
+    "3": 81
+   },
+   "method": "for each of the 15 F_2-planes, count line components of the restricted ternary cubic over F_2, F_4 and F_8; every line component is defined over F_4 or F_8 (Frobenius orbits of size 1,2,3); #components = r4 + r8 - r2; H is tritangent iff #components == 3",
+   "n_planes": 540,
+   "split_mismatch_count": 0
+  },
+  "euler_identity": {
+   "method": "sum_i x_i d_i F(x) = 3 F(x) = F(x) in char 2, checked for all 16 F_2^4 vectors",
+   "n_checks": 576,
+   "n_failures": 0
+  },
+  "gradient_via_F4_finite_difference": {
+   "method": "dF/dx_i(P) = sum_{t in F_4} t^2 F(P + t e_i)",
+   "n_failures": 0,
+   "n_points_checked": 258
+  },
+  "tangent_plane_as_unique_plane_through_P_with_singular_section": {
+   "method": "for each rational P and each of the 7 F_2-planes H through P, test whether the plane cubic H cap X is singular at P via F_4 coefficients sum_{t in F_4*} F(P+t v)/t; exactly one plane should pass, and it should be ker(grad(P))",
+   "n_failures": 0,
+   "n_points_checked": 258
+  }
+ },
+ "checks": {
+  "F4_rational_lines_equal_lines_fixed_by_Frob_squared": true,
+  "all_36_reps_have_nonzero_gradient_at_rational_points": true,
+  "all_36_rows_agree_with_q2": true,
+  "all_36_tangent_profiles_distinct": true,
+  "all_checks_pass": true,
+  "all_detail_checks_hold": true,
+  "all_q2_summary_fields_match": true,
+  "all_separation_counts_match_q2": true,
+  "burnside_totals_51840": true,
+  "class_labels_map_to_unique_tritangent_fixed_counts_rows": true,
+  "direct_nonsplit_count_equals_T_minus_split": true,
+  "direct_split_count_equals_rational_line_plane_count": true,
+  "direct_tritangent_count_equals_class_function_all_rows": true,
+  "eckardt_equals_count_of_(3,7)_profile_entries": true,
+  "euler_identity_holds_on_all_F2_vectors": true,
+  "gradient_equals_F4_finite_difference": true,
+  "max_rational_lines_through_a_point_le_3": true,
+  "n_lines_equals_1_cycles_of_27_line_cycle_type": true,
+  "n_lines_equals_F2_rational_lines_from_PG(3,4)_enumeration": true,
+  "n_lines_equals_iso_per_class_rational_lines": true,
+  "naive_3_F2_point_line_test_overcounts": true,
+  "naive_line_count_ge_true_line_count": true,
+  "no_plane_with_2_components": true,
+  "no_plane_with_exactly_2_rational_lines": true,
+  "orbit_sizes_sum_322560_and_mass_16": true,
+  "pg32_counts_ok": true,
+  "rep_coefficients_match_20bit_encoding": true,
+  "split_equals_stars_plus_triangles": true,
+  "split_minus_eckardt_equals_triangles": true,
+  "stars_equal_eckardt": true,
+  "sum_profile_counts_equals_n_points": true,
+  "tangent_plane_is_unique_plane_through_P_singular_at_P": true,
+  "three_n_lines_equals_incidence_double_count": true,
+  "three_triangles_equals_count_of_(3,6)_profile_entries": true,
+  "tritangents_total_minus_split_nonnegative": true
+ },
+ "class_function_analysis": {
+  "constant_on_each_Frobenius_class": {
+   "n_lines": true,
+   "n_points": true,
+   "n_sixers": true,
+   "n_tritangents_split": true,
+   "n_tritangents_total": true
+  },
+  "note": "n_eckardt and the star/triangle split (n_stars, n_triangles) are not class functions; n_tritangents_split itself is constant on each class (it is not claimed otherwise), but its star/triangle decomposition varies (C7, C18).",
+  "varying_details": {
+   "line_incidence_profile": {
+    "C18": {
+     "66882": {
+      "1": 9,
+      "3": 2
+     },
+     "67920": {
+      "0": 1,
+      "1": 6,
+      "2": 3,
+      "3": 1
+     }
+    },
+    "C7": {
+     "66913": {
+      "0": 2,
+      "1": 6,
+      "3": 1
+     },
+     "66920": {
+      "0": 2,
+      "1": 6,
+      "3": 1
+     },
+     "68121": {
+      "0": 3,
+      "1": 3,
+      "2": 3
+     }
+    }
+   },
+   "n_eckardt": {
+    "C18": {
+     "66882": 2,
+     "67920": 1
+    },
+    "C7": {
+     "66913": 1,
+     "66920": 1,
+     "68121": 0
+    }
+   },
+   "n_stars": {
+    "C18": {
+     "66882": 2,
+     "67920": 1
+    },
+    "C7": {
+     "66913": 1,
+     "66920": 1,
+     "68121": 0
+    }
+   },
+   "n_triangles": {
+    "C18": {
+     "66882": 0,
+     "67920": 1
+    },
+    "C7": {
+     "66913": 0,
+     "66920": 0,
+     "68121": 1
+    }
+   },
+   "tangent_profile": {
+    "C13": {
+     "67176": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       4
+      ]
+     ],
+     "68185": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       3
+      ]
+     ],
+     "68189": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "70178": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       3
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ]
+    },
+    "C14": {
+     "70193": [
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       3,
+       3
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "72226": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       4
+      ],
+      [
+       0,
+       4,
+       2
+      ]
+     ]
+    },
+    "C15": {
+     "69936": [
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       2
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       4
+      ]
+     ],
+     "73248": [
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       4,
+       4
+      ],
+      [
+       1,
+       5,
+       2
+      ]
+     ]
+    },
+    "C18": {
+     "66882": [
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       5,
+       8
+      ],
+      [
+       3,
+       7,
+       2
+      ]
+     ],
+     "67920": [
+      [
+       1,
+       4,
+       3
+      ],
+      [
+       1,
+       5,
+       4
+      ],
+      [
+       3,
+       6,
+       3
+      ],
+      [
+       3,
+       7,
+       1
+      ]
+     ]
+    },
+    "C20": {
+     "66904": [
+      [
+       0,
+       3,
+       4
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       5,
+       2
+      ]
+     ],
+     "67928": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       5,
+       2
+      ]
+     ],
+     "68105": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       3
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       2
+      ]
+     ],
+     "68109": [
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       2
+      ]
+     ],
+     "70192": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       1,
+       4,
+       3
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "78091": [
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       2
+      ],
+      [
+       1,
+       4,
+       3
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ]
+    },
+    "C22": {
+     "67144": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "68173": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ]
+     ]
+    },
+    "C23": {
+     "67145": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       3,
+       6
+      ]
+     ],
+     "68169": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       3,
+       3
+      ],
+      [
+       0,
+       4,
+       3
+      ]
+     ]
+    },
+    "C24": {
+     "69969": [
+      [
+       0,
+       3,
+       6
+      ],
+      [
+       1,
+       5,
+       3
+      ]
+     ],
+     "70179": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       0,
+       4,
+       3
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ]
+    },
+    "C25": {
+     "70162": [
+      [
+       0,
+       3,
+       5
+      ]
+     ],
+     "73250": [
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       3,
+       2
+      ]
+     ]
+    },
+    "C7": {
+     "66913": [
+      [
+       0,
+       4,
+       2
+      ],
+      [
+       1,
+       3,
+       3
+      ],
+      [
+       1,
+       5,
+       3
+      ],
+      [
+       3,
+       7,
+       1
+      ]
+     ],
+     "66920": [
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       6
+      ],
+      [
+       1,
+       5,
+       1
+      ],
+      [
+       3,
+       7,
+       1
+      ]
+     ],
+     "68121": [
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       2
+      ],
+      [
+       3,
+       6,
+       3
+      ]
+     ]
+    },
+    "C8": {
+     "66921": [
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       1,
+       3,
+       2
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "68125": [
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       3
+      ]
+     ]
+    }
+   }
+  },
+  "varying_within_some_class": {
+   "line_incidence_profile": true,
+   "n_eckardt": true,
+   "n_stars": true,
+   "n_triangles": true,
+   "tangent_profile": true
+  }
+ },
+ "comparison_with_q2": {
+  "all_rows_match": true,
+  "compared_fields": [
+   "n_points",
+   "n_lines",
+   "n_eckardt",
+   "n_tritangents_total",
+   "n_tritangents_split",
+   "n_stars",
+   "n_triangles",
+   "n_tritangents_nonsplit",
+   "n_sixers",
+   "line_incidence_profile",
+   "tangent_profile",
+   "aut_order",
+   "tangent_profile_id"
+  ],
+  "mismatches": [],
+  "n_field_comparisons": 432,
+  "n_mismatches": 0,
+  "n_rows_compared": 36,
+  "source": "output/q2_geometric_fingerprints.json",
+  "summary_matches": true,
+  "summary_mismatches": {},
+  "tangent_profile_id_mismatches": []
+ },
+ "definition_notes": {
+  "class_functions": "n_tritangents_total and n_sixers are class functions read from tritangent_fixed_counts.json via field_spectrum.json class labels; n_tritangents_total was additionally reproduced geometrically for every rep.",
+  "eckardt": "n_eckardt = # rational points with 3 F_2-rational lines through them = # split-star centres = # points with tangent type (3,7) (verified pointwise, both directions).",
+  "eckardt_geometric_caveat": "If 'Eckardt point' is read geometrically over Fbar (a point through which 3 of the 27 lines pass), the count is LARGER: besides the 25 rational split-star centres, there are 22 rational centres of nonsplit stars with 1 rational line + conjugate pair over F_4 (tangent type (1,3)) and 11 rational centres of stars of 3 conjugate F_8-lines (tangent type (0,1)).  Total geometric Eckardt centres among X(F_2): 58 = 25 + 22 + 11.  So 'Eckardt = (3,7)' is true only for the rational-lines-only convention used in q2_geometric_fingerprints.py; the 3-line star centres are exactly the points of type (3,7), (1,3), (0,1).",
+  "nonsplit_tritangent": "An F_2-plane H with H cap X = 3 lines over Fbar not all rational, T - split: 52 total = 30 with 1 rational line + F_4 conjugate pair (star centred at rational point: 22; triangle with 1 rational vertex: 8) + 22 with 3 F_8-conjugate lines (star with rational centre: 11; triangle with no rational point: 11).  Verified by direct factorisation over F_4/F_8 against the class-function value T.",
+  "q2_trap": "A line is tested over its 5 F_4-points, not its 3 F_2-points; see q2_trap.",
+  "split_tritangent": "F_2-plane H that is the union of 3 F_2-rational lines.  Directly verified: such H has exactly 3 rational lines; a star (3 concurrent lines) covers all 7 points of H and has |X(F_2) cap H| = 7; a triangle covers 6 points, |X(F_2) cap H| = 6 and the 7th plane point is not on X.",
+  "tangent_plane": "T_P X = {q : sum_i q_i d_i F(P) = 0}.  Verified: (a) sum x_i d_i F = F at all F_2 vectors; (b) formal gradient = F_4 finite-difference gradient at all rational points; (c) for each P the unique plane H through P whose section H cap X is singular at P is ker(grad(P)).",
+  "triangle_vertices": "Split triangles: 4, each with 3 rational vertices => 12 points of type (3,6); these are exactly the rational points with 2 rational lines through them.  There are also 8 rational points that are the unique rational vertex of a nonsplit triangle tritangent (1 rational line + F_4 conjugate pair; tangent type (1,4)), plus 11 conjugate F_8-triangle tritangents with no rational point.  So '(3,6) = triangle tritangent vertices' holds for SPLIT triangle tritangents; all rational triangle tritangent vertices number 20."
+ },
+ "full_detail": {
+  "C16_66880": {
+   "aut_order": 720,
+   "class": "C16",
+   "direct_T": 15,
+   "n_eckardt": 15,
+   "n_lines": 15,
+   "n_points": 15,
+   "n_sixers": 30,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 15,
+   "n_tritangents_total": 15,
+   "nonsplit_tritangent_planes": [],
+   "plane_section_kind_counts": {
+    "split_star": 15
+   },
+   "points": [
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "rational_lines_xyzw": [
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "rep": 66880,
+   "split_tritangent_planes": [
+    {
+     "center_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "vertices_xyzw": []
+    }
+   ],
+   "tangent_plane_section_profile": {
+    "split_star": 15
+   },
+   "tangent_profile": [
+    [
+     3,
+     7,
+     15
+    ]
+   ]
+  },
+  "C17_66881": {
+   "aut_order": 48,
+   "class": "C17",
+   "direct_T": 7,
+   "n_eckardt": 1,
+   "n_lines": 3,
+   "n_points": 7,
+   "n_sixers": 2,
+   "n_tritangents_nonsplit": 6,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 7,
+   "nonsplit_tritangent_planes": [
+    {
+     "center_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "kind": "nonsplit_star_F4_rational_centre",
+     "n_rational_points": 3,
+     "normal_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "kind": "nonsplit_star_F4_rational_centre",
+     "n_rational_points": 3,
+     "normal_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "kind": "nonsplit_star_F4_rational_centre",
+     "n_rational_points": 3,
+     "normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "kind": "nonsplit_star_F4_rational_centre",
+     "n_rational_points": 3,
+     "normal_xyzw": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "kind": "nonsplit_star_F4_rational_centre",
+     "n_rational_points": 3,
+     "normal_xyzw": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "kind": "nonsplit_star_F4_rational_centre",
+     "n_rational_points": 3,
+     "normal_xyzw": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": []
+    }
+   ],
+   "plane_section_kind_counts": {
+    "nonsplit_star_F4_rational_centre": 6,
+    "split_star": 1,
+    "zero_line_components": 8
+   },
+   "points": [
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "nonsplit_star_F4_rational_centre",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      3
+     ],
+     "xyzw": [
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "nonsplit_star_F4_rational_centre",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      3
+     ],
+     "xyzw": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "nonsplit_star_F4_rational_centre",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      3
+     ],
+     "xyzw": [
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "nonsplit_star_F4_rational_centre",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      3
+     ],
+     "xyzw": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "nonsplit_star_F4_rational_centre",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      3
+     ],
+     "xyzw": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "nonsplit_star_F4_rational_centre",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      3
+     ],
+     "xyzw": [
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   ],
+   "rational_lines_xyzw": [
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0
+     ]
+    ]
+   ],
+   "rep": 66881,
+   "split_tritangent_planes": [
+    {
+     "center_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "vertices_xyzw": []
+    }
+   ],
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 6,
+    "split_star": 1
+   },
+   "tangent_profile": [
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ]
+  },
+  "C20_70192": {
+   "aut_order": 1,
+   "class": "C20",
+   "direct_T": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "nonsplit_tritangent_planes": [
+    {
+     "center_xyzw": null,
+     "kind": "nonsplit_triangle_F4_1_rational_vertex",
+     "n_rational_points": 4,
+     "normal_xyzw": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": [
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "plane_section_kind_counts": {
+    "nonsplit_triangle_F4_1_rational_vertex": 1,
+    "one_line_component": 2,
+    "zero_line_components": 12
+   },
+   "points": [
+    {
+     "n_rational_lines_through": 0,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "zero_line_components",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "tangent_type": [
+      0,
+      3
+     ],
+     "xyzw": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "one_line_component",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      4
+     ],
+     "xyzw": [
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 0,
+     "tangent_normal_xyzw": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "nonsplit_triangle_F4_1_rational_vertex",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      4
+     ],
+     "xyzw": [
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "one_line_component",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      5
+     ],
+     "xyzw": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 0,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "zero_line_components",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ]
+     ],
+     "tangent_type": [
+      0,
+      3
+     ],
+     "xyzw": [
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "one_line_component",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      4
+     ],
+     "xyzw": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 0,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "zero_line_components",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      0,
+      2
+     ],
+     "xyzw": [
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "rational_lines_xyzw": [
+    [
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   ],
+   "rep": 70192,
+   "split_tritangent_planes": [],
+   "tangent_plane_section_profile": {
+    "nonsplit_triangle_F4_1_rational_vertex": 1,
+    "one_line_component": 3,
+    "zero_line_components": 3
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ]
+  },
+  "C6_66912": {
+   "aut_order": 12,
+   "class": "C6",
+   "direct_T": 6,
+   "n_eckardt": 4,
+   "n_lines": 9,
+   "n_points": 13,
+   "n_sixers": 12,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 6,
+   "n_tritangents_total": 6,
+   "nonsplit_tritangent_planes": [],
+   "plane_section_kind_counts": {
+    "one_line_component": 9,
+    "split_star": 4,
+    "split_triangle": 2
+   },
+   "points": [
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "one_line_component",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      5
+     ],
+     "xyzw": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "one_line_component",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      5
+     ],
+     "xyzw": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 3,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "split_star",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      7
+     ],
+     "xyzw": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "one_line_component",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      5
+     ],
+     "xyzw": [
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "rational_lines_xyzw": [
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ]
+    ]
+   ],
+   "rep": 66912,
+   "split_tritangent_planes": [
+    {
+     "center_xyzw": null,
+     "kind": "split_triangle",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "vertices_xyzw": [
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "center_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "vertices_xyzw": []
+    },
+    {
+     "center_xyzw": null,
+     "kind": "split_triangle",
+     "lines_xyzw": [
+      [
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "vertices_xyzw": [
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "center_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "kind": "split_star",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ],
+       [
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "vertices_xyzw": []
+    }
+   ],
+   "tangent_plane_section_profile": {
+    "one_line_component": 3,
+    "split_star": 4,
+    "split_triangle": 6
+   },
+   "tangent_profile": [
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     3,
+     6,
+     6
+    ],
+    [
+     3,
+     7,
+     4
+    ]
+   ]
+  },
+  "C7_68121": {
+   "aut_order": 2,
+   "class": "C7",
+   "direct_T": 4,
+   "n_eckardt": 0,
+   "n_lines": 3,
+   "n_points": 9,
+   "n_sixers": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 4,
+   "nonsplit_tritangent_planes": [
+    {
+     "center_xyzw": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "kind": "nonsplit_star_F4_rational_centre",
+     "n_rational_points": 3,
+     "normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": []
+    },
+    {
+     "center_xyzw": null,
+     "kind": "nonsplit_triangle_F4_1_rational_vertex",
+     "n_rational_points": 4,
+     "normal_xyzw": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": [
+      [
+       1,
+       0,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "center_xyzw": null,
+     "kind": "nonsplit_triangle_F4_1_rational_vertex",
+     "n_rational_points": 4,
+     "normal_xyzw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "r2": 1,
+     "r4": 3,
+     "r8": 1,
+     "rational_vertices_xyzw": [
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "plane_section_kind_counts": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "nonsplit_triangle_F4_1_rational_vertex": 2,
+    "one_line_component": 3,
+    "split_triangle": 1,
+    "zero_line_components": 8
+   },
+   "points": [
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "nonsplit_star_F4_rational_centre",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "tangent_type": [
+      1,
+      3
+     ],
+     "xyzw": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "n_rational_lines_through": 2,
+     "tangent_normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "split_triangle",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      3,
+      6
+     ],
+     "xyzw": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 0,
+     "tangent_normal_xyzw": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "tangent_plane_kind": "zero_line_components",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ]
+     ],
+     "tangent_type": [
+      0,
+      3
+     ],
+     "xyzw": [
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 0,
+     "tangent_normal_xyzw": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "nonsplit_triangle_F4_1_rational_vertex",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      4
+     ],
+     "xyzw": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 0,
+     "tangent_normal_xyzw": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "nonsplit_triangle_F4_1_rational_vertex",
+     "tangent_plane_points_xyzw": [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      4
+     ],
+     "xyzw": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "tangent_plane_kind": "one_line_component",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      5
+     ],
+     "xyzw": [
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "n_rational_lines_through": 1,
+     "tangent_normal_xyzw": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "tangent_plane_kind": "one_line_component",
+     "tangent_plane_points_xyzw": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "tangent_type": [
+      1,
+      5
+     ],
+     "xyzw": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "rational_lines_xyzw": [
+    [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "rep": 68121,
+   "split_tritangent_planes": [
+    {
+     "center_xyzw": null,
+     "kind": "split_triangle",
+     "lines_xyzw": [
+      [
+       [
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       [
+        1,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       [
+        0,
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ],
+     "normal_xyzw": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "vertices_xyzw": [
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "nonsplit_triangle_F4_1_rational_vertex": 2,
+    "one_line_component": 2,
+    "split_triangle": 3,
+    "zero_line_components": 1
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     5,
+     2
+    ],
+    [
+     3,
+     6,
+     3
+    ]
+   ]
+  }
+ },
+ "identities_and_checks": {
+  "F4_rational_lines_equal_lines_fixed_by_Frob_squared": true,
+  "all_36_rows_agree_with_q2": true,
+  "all_36_tangent_profiles_distinct": true,
+  "direct_nonsplit_count_equals_T_minus_split": true,
+  "direct_split_count_equals_rational_line_plane_count": true,
+  "direct_tritangent_count_equals_class_function_all_rows": true,
+  "eckardt_equals_count_of_(3,7)_profile_entries": true,
+  "euler_identity_holds_on_all_F2_vectors": true,
+  "gradient_equals_F4_finite_difference": true,
+  "max_rational_lines_through_a_point_le_3": true,
+  "n_lines_equals_1_cycles_of_27_line_cycle_type": true,
+  "n_lines_equals_F2_rational_lines_from_PG(3,4)_enumeration": true,
+  "n_lines_equals_iso_per_class_rational_lines": true,
+  "naive_3_F2_point_line_test_overcounts": true,
+  "naive_line_count_ge_true_line_count": true,
+  "no_plane_with_exactly_2_rational_lines": true,
+  "split_equals_stars_plus_triangles": true,
+  "split_minus_eckardt_equals_triangles": true,
+  "stars_equal_eckardt": true,
+  "sum_profile_counts_equals_n_points": true,
+  "tangent_plane_is_unique_plane_through_P_singular_at_P": true,
+  "three_n_lines_equals_incidence_double_count": true,
+  "three_triangles_equals_count_of_(3,6)_profile_entries": true,
+  "tritangents_total_minus_split_nonnegative": true
+ },
+ "key_numbers": {
+  "total_eckardt": 25,
+  "total_geometric_star_centres_on_X(F_2)": 58,
+  "total_naive_3_point_lines": 187,
+  "total_nonsplit_tritangents": 52,
+  "total_rational_lines_over_36_orbits": 64,
+  "total_rational_points_over_36_orbits": 258,
+  "total_rational_triangle_vertices_all_tritangents": 20,
+  "total_sixers": 66,
+  "total_split_tritangents": 29,
+  "total_stars": 25,
+  "total_triangles": 4,
+  "total_tritangents": 81
+ },
+ "meta": {
+  "conventions": {
+   "F4": "F_2[w]/(w^2+w+1), elements 0,1,w,w+1 = 0,1,2,3, addition XOR",
+   "F8": "F_2[a]/(a^3+a+1), elements 0..7, addition XOR",
+   "monomials": "20-degree-3 monomials in census.MONO order: a outer then b,c,d; x3^3 ... x0^3",
+   "normal": "4-bit int g, linear form sum_k g_k x_k; T_P X = ker(grad(P))",
+   "point": "4-bit int p = x0 + 2 x1 + 4 x2 + 8 x3; xyzw = [x0,x1,x2,x3]",
+   "tritangents_total_and_sixers": "class functions from tritangent_fixed_counts.json mapped via field_spectrum.json cycle_type_27"
+  },
+  "independent": "does not import q2_geometric_fingerprints.py, census.py or any project module; PG(3,2), F_4, F_8, gradients, line tests, plane-section factorisation all re-implemented",
+  "inputs": [
+   "output/f2_isomorphism_classes.json",
+   "output/q2_geometric_fingerprints.json",
+   "output/field_spectrum.json",
+   "output/tritangent_fixed_counts.json",
+   "output/sixer_fixed_counts.json"
+  ],
+  "n_orbits": 36,
+  "purpose": "independent verification of the F_2-rational geometry claims of output/q2_geometric_fingerprints.json (K2952)",
+  "script": "verify_geom_f2.py",
+  "seconds": 0.6
+ },
+ "plane_section_classification": {
+  "all_observed_tangent_types": {
+   "(0, 1)": 11,
+   "(0, 2)": 24,
+   "(0, 3)": 57,
+   "(0, 4)": 28,
+   "(1, 3)": 22,
+   "(1, 4)": 32,
+   "(1, 5)": 47,
+   "(3, 6)": 12,
+   "(3, 7)": 25
+  },
+  "kind_counts": {
+   "nonsplit_star_F4_rational_centre": 22,
+   "nonsplit_star_F8_rational_centre": 11,
+   "nonsplit_triangle_F4_1_rational_vertex": 8,
+   "nonsplit_triangle_F8_0_rational_vertices": 11,
+   "one_line_component": 75,
+   "split_star": 25,
+   "split_triangle": 4,
+   "zero_line_components": 384
+  },
+  "n_nonsplit_tritangent_planes": 52,
+  "n_planes": 540,
+  "n_split_tritangent_planes": 29,
+  "n_tritangent_planes": 81,
+  "point_tangent_type_to_tangent_plane_section_kind": {
+   "(0, 1)": {
+    "nonsplit_star_F8_rational_centre": 11
+   },
+   "(0, 2)": {
+    "zero_line_components": 24
+   },
+   "(0, 3)": {
+    "zero_line_components": 57
+   },
+   "(0, 4)": {
+    "zero_line_components": 28
+   },
+   "(1, 3)": {
+    "nonsplit_star_F4_rational_centre": 22
+   },
+   "(1, 4)": {
+    "nonsplit_triangle_F4_1_rational_vertex": 8,
+    "one_line_component": 24
+   },
+   "(1, 5)": {
+    "one_line_component": 47
+   },
+   "(3, 6)": {
+    "split_triangle": 12
+   },
+   "(3, 7)": {
+    "split_star": 25
+   }
+  },
+  "point_tangent_type_totals": {
+   "(0, 1)": 11,
+   "(0, 2)": 24,
+   "(0, 3)": 57,
+   "(0, 4)": 28,
+   "(1, 3)": 22,
+   "(1, 4)": 32,
+   "(1, 5)": 47,
+   "(3, 6)": 12,
+   "(3, 7)": 25
+  }
+ },
+ "q2_trap": {
+  "examples": [
+   {
+    "F4_values_on_[1:0],[0:1],[1:1],[1:w],[1:w+1]": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C12",
+    "line_xyzw": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ]
+    ],
+    "rep": 67194
+   },
+   {
+    "F4_values_on_[1:0],[0:1],[1:1],[1:w],[1:w+1]": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C13",
+    "line_xyzw": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ]
+    ],
+    "rep": 68185
+   },
+   {
+    "F4_values_on_[1:0],[0:1],[1:1],[1:w],[1:w+1]": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C13",
+    "line_xyzw": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "rep": 68189
+   },
+   {
+    "F4_values_on_[1:0],[0:1],[1:1],[1:w],[1:w+1]": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C13",
+    "line_xyzw": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ]
+    ],
+    "rep": 67176
+   },
+   {
+    "F4_values_on_[1:0],[0:1],[1:1],[1:w],[1:w+1]": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C14",
+    "line_xyzw": [
+     [
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    "rep": 70193
+   },
+   {
+    "F4_values_on_[1:0],[0:1],[1:1],[1:w],[1:w+1]": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C14",
+    "line_xyzw": [
+     [
+      1,
+      1,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "rep": 72226
+   },
+   {
+    "F4_values_on_[1:0],[0:1],[1:1],[1:w],[1:w+1]": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C15",
+    "line_xyzw": [
+     [
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      0
+     ]
+    ],
+    "rep": 69936
+   },
+   {
+    "F4_values_on_[1:0],[0:1],[1:1],[1:w],[1:w+1]": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C15",
+    "line_xyzw": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      1
+     ]
+    ],
+    "rep": 73248
+   }
+  ],
+  "explanation": "The 3 F_2-points of a line are not sufficient to decide whether the line lies on X: the restriction of F to the line is a binary cubic, and a nonzero binary cubic can vanish at all 3 F_2-points, e.g. of the form s t (s+t) in suitable coordinates, while not vanishing at [1:w] or [1:w+1] over F_4.  Testing all 5 F_4-points is equivalent to F|_line == 0 (a nonzero binary cubic has at most 3 roots in P^1).",
+  "n_rows_where_naive_3_point_count_exceeds_true": 30,
+  "total_naive_3_point_lines": 187,
+  "total_true_rational_lines": 64
+ },
+ "recomputed_pg32": {
+  "F4_size": 4,
+  "F8_size": 8,
+  "lines_per_plane": 7,
+  "lines_through_point": 7,
+  "n_lines": 35,
+  "n_planes": 15,
+  "n_points": 15,
+  "planes_through_point": 7,
+  "points_per_line": 3
+ },
+ "rows": [
+  {
+   "aut_order": 24,
+   "class": "C11",
+   "line_incidence_profile": {
+    "0": 1
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 0,
+   "n_points": 1,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 9,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 9,
+   "rep": 67195,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 1
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ]
+   ],
+   "tangent_profile_id": 1
+  },
+  {
+   "aut_order": 24,
+   "class": "C12",
+   "line_incidence_profile": {
+    "0": 9
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 4,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 67194,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 1,
+    "zero_line_components": 8
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     8
+    ]
+   ],
+   "tangent_profile_id": 8
+  },
+  {
+   "aut_order": 1,
+   "class": "C13",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 0,
+   "n_points": 5,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 70178,
+   "tangent_plane_section_profile": {
+    "zero_line_components": 5
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "tangent_profile_id": 13
+  },
+  {
+   "aut_order": 2,
+   "class": "C13",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 1,
+   "n_points": 5,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68185,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 1,
+    "zero_line_components": 4
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     3
+    ]
+   ],
+   "tangent_profile_id": 3
+  },
+  {
+   "aut_order": 2,
+   "class": "C13",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 1,
+   "n_points": 5,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68189,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 1,
+    "zero_line_components": 4
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "tangent_profile_id": 4
+  },
+  {
+   "aut_order": 4,
+   "class": "C13",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 2,
+   "n_points": 5,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 67176,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 1,
+    "zero_line_components": 4
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     4
+    ]
+   ],
+   "tangent_profile_id": 5
+  },
+  {
+   "aut_order": 1,
+   "class": "C14",
+   "line_incidence_profile": {
+    "0": 7
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 3,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 70193,
+   "tangent_plane_section_profile": {
+    "zero_line_components": 7
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "tangent_profile_id": 19
+  },
+  {
+   "aut_order": 1,
+   "class": "C14",
+   "line_incidence_profile": {
+    "0": 7
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 2,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 72226,
+   "tangent_plane_section_profile": {
+    "zero_line_components": 7
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     4,
+     2
+    ]
+   ],
+   "tangent_profile_id": 15
+  },
+  {
+   "aut_order": 1,
+   "class": "C15",
+   "line_incidence_profile": {
+    "0": 3,
+    "1": 6
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 2,
+   "n_lines_naive_f2_points_only": 6,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 2,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 69936,
+   "tangent_plane_section_profile": {
+    "one_line_component": 6,
+    "zero_line_components": 3
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     5,
+     4
+    ]
+   ],
+   "tangent_profile_id": 20
+  },
+  {
+   "aut_order": 1,
+   "class": "C15",
+   "line_incidence_profile": {
+    "0": 3,
+    "1": 6
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 2,
+   "n_lines_naive_f2_points_only": 7,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 2,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 73248,
+   "tangent_plane_section_profile": {
+    "one_line_component": 6,
+    "zero_line_components": 3
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     1,
+     4,
+     4
+    ],
+    [
+     1,
+     5,
+     2
+    ]
+   ],
+   "tangent_profile_id": 24
+  },
+  {
+   "aut_order": 720,
+   "class": "C16",
+   "line_incidence_profile": {
+    "3": 15
+   },
+   "max_lines_through_a_rational_point": 3,
+   "n_eckardt": 15,
+   "n_lines": 15,
+   "n_lines_naive_f2_points_only": 35,
+   "n_points": 15,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 30,
+   "n_stars": 15,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 15,
+   "n_tritangents_total": 15,
+   "rep": 66880,
+   "tangent_plane_section_profile": {
+    "split_star": 15
+   },
+   "tangent_profile": [
+    [
+     3,
+     7,
+     15
+    ]
+   ],
+   "tangent_profile_id": 36
+  },
+  {
+   "aut_order": 48,
+   "class": "C17",
+   "line_incidence_profile": {
+    "1": 6,
+    "3": 1
+   },
+   "max_lines_through_a_rational_point": 3,
+   "n_eckardt": 1,
+   "n_lines": 3,
+   "n_lines_naive_f2_points_only": 7,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 2,
+   "n_stars": 1,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 6,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 7,
+   "rep": 66881,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 6,
+    "split_star": 1
+   },
+   "tangent_profile": [
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "tangent_profile_id": 32
+  },
+  {
+   "aut_order": 2,
+   "class": "C18",
+   "line_incidence_profile": {
+    "0": 1,
+    "1": 6,
+    "2": 3,
+    "3": 1
+   },
+   "max_lines_through_a_rational_point": 3,
+   "n_eckardt": 1,
+   "n_lines": 5,
+   "n_lines_naive_f2_points_only": 13,
+   "n_points": 11,
+   "n_points_with_2_rational_lines": 3,
+   "n_sixers": 4,
+   "n_stars": 1,
+   "n_triangles": 1,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 2,
+   "n_tritangents_total": 3,
+   "rep": 67920,
+   "tangent_plane_section_profile": {
+    "nonsplit_triangle_F4_1_rational_vertex": 1,
+    "one_line_component": 6,
+    "split_star": 1,
+    "split_triangle": 3
+   },
+   "tangent_profile": [
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     5,
+     4
+    ],
+    [
+     3,
+     6,
+     3
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "tangent_profile_id": 33
+  },
+  {
+   "aut_order": 16,
+   "class": "C18",
+   "line_incidence_profile": {
+    "1": 9,
+    "3": 2
+   },
+   "max_lines_through_a_rational_point": 3,
+   "n_eckardt": 2,
+   "n_lines": 5,
+   "n_lines_naive_f2_points_only": 13,
+   "n_points": 11,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 4,
+   "n_stars": 2,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 2,
+   "n_tritangents_total": 3,
+   "rep": 66882,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "one_line_component": 8,
+    "split_star": 2
+   },
+   "tangent_profile": [
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     3,
+     7,
+     2
+    ]
+   ],
+   "tangent_profile_id": 30
+  },
+  {
+   "aut_order": 48,
+   "class": "C19",
+   "line_incidence_profile": {
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 1,
+   "n_points": 3,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 3,
+   "rep": 66891,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 3
+   },
+   "tangent_profile": [
+    [
+     1,
+     3,
+     3
+    ]
+   ],
+   "tangent_profile_id": 31
+  },
+  {
+   "aut_order": 1,
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 3,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 70192,
+   "tangent_plane_section_profile": {
+    "nonsplit_triangle_F4_1_rational_vertex": 1,
+    "one_line_component": 3,
+    "zero_line_components": 3
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   "tangent_profile_id": 12
+  },
+  {
+   "aut_order": 1,
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 2,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 78091,
+   "tangent_plane_section_profile": {
+    "nonsplit_triangle_F4_1_rational_vertex": 1,
+    "one_line_component": 3,
+    "zero_line_components": 3
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   "tangent_profile_id": 21
+  },
+  {
+   "aut_order": 2,
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 3,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 67928,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "one_line_component": 2,
+    "zero_line_components": 4
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     5,
+     2
+    ]
+   ],
+   "tangent_profile_id": 10
+  },
+  {
+   "aut_order": 2,
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 4,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68105,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "one_line_component": 2,
+    "zero_line_components": 4
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     2
+    ]
+   ],
+   "tangent_profile_id": 14
+  },
+  {
+   "aut_order": 2,
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 4,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68109,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "one_line_component": 2,
+    "zero_line_components": 4
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     2
+    ]
+   ],
+   "tangent_profile_id": 16
+  },
+  {
+   "aut_order": 4,
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 3,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 66904,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "one_line_component": 2,
+    "zero_line_components": 4
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     5,
+     2
+    ]
+   ],
+   "tangent_profile_id": 25
+  },
+  {
+   "aut_order": 18,
+   "class": "C21",
+   "line_incidence_profile": {
+    "1": 9
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 3,
+   "n_lines_naive_f2_points_only": 6,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 6,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 69968,
+   "tangent_plane_section_profile": {
+    "one_line_component": 9
+   },
+   "tangent_profile": [
+    [
+     1,
+     5,
+     9
+    ]
+   ],
+   "tangent_profile_id": 35
+  },
+  {
+   "aut_order": 2,
+   "class": "C22",
+   "line_incidence_profile": {
+    "0": 3
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 0,
+   "n_points": 3,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 3,
+   "rep": 68173,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 1,
+    "zero_line_components": 2
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ]
+   ],
+   "tangent_profile_id": 2
+  },
+  {
+   "aut_order": 18,
+   "class": "C22",
+   "line_incidence_profile": {
+    "0": 3
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 1,
+   "n_points": 3,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 3,
+   "rep": 67144,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 3
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     3
+    ]
+   ],
+   "tangent_profile_id": 9
+  },
+  {
+   "aut_order": 2,
+   "class": "C23",
+   "line_incidence_profile": {
+    "0": 7
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 2,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 2,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68169,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 1,
+    "zero_line_components": 6
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     4,
+     3
+    ]
+   ],
+   "tangent_profile_id": 6
+  },
+  {
+   "aut_order": 6,
+   "class": "C23",
+   "line_incidence_profile": {
+    "0": 7
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 3,
+   "n_points": 7,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 2,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 67145,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F8_rational_centre": 1,
+    "zero_line_components": 6
+   },
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     3,
+     6
+    ]
+   ],
+   "tangent_profile_id": 7
+  },
+  {
+   "aut_order": 1,
+   "class": "C24",
+   "line_incidence_profile": {
+    "0": 6,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 6,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 70179,
+   "tangent_plane_section_profile": {
+    "one_line_component": 3,
+    "zero_line_components": 6
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     3
+    ],
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   "tangent_profile_id": 11
+  },
+  {
+   "aut_order": 6,
+   "class": "C24",
+   "line_incidence_profile": {
+    "0": 6,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 6,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 69969,
+   "tangent_plane_section_profile": {
+    "one_line_component": 3,
+    "zero_line_components": 6
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     1,
+     5,
+     3
+    ]
+   ],
+   "tangent_profile_id": 27
+  },
+  {
+   "aut_order": 1,
+   "class": "C25",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 1,
+   "n_points": 5,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 73250,
+   "tangent_plane_section_profile": {
+    "zero_line_components": 5
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     3,
+     2
+    ]
+   ],
+   "tangent_profile_id": 18
+  },
+  {
+   "aut_order": 5,
+   "class": "C25",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "max_lines_through_a_rational_point": 0,
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_lines_naive_f2_points_only": 0,
+   "n_points": 5,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 70162,
+   "tangent_plane_section_profile": {
+    "zero_line_components": 5
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     5
+    ]
+   ],
+   "tangent_profile_id": 26
+  },
+  {
+   "aut_order": 12,
+   "class": "C6",
+   "line_incidence_profile": {
+    "1": 3,
+    "2": 6,
+    "3": 4
+   },
+   "max_lines_through_a_rational_point": 3,
+   "n_eckardt": 4,
+   "n_lines": 9,
+   "n_lines_naive_f2_points_only": 22,
+   "n_points": 13,
+   "n_points_with_2_rational_lines": 6,
+   "n_sixers": 12,
+   "n_stars": 4,
+   "n_triangles": 2,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 6,
+   "n_tritangents_total": 6,
+   "rep": 66912,
+   "tangent_plane_section_profile": {
+    "one_line_component": 3,
+    "split_star": 4,
+    "split_triangle": 6
+   },
+   "tangent_profile": [
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     3,
+     6,
+     6
+    ],
+    [
+     3,
+     7,
+     4
+    ]
+   ],
+   "tangent_profile_id": 34
+  },
+  {
+   "aut_order": 2,
+   "class": "C7",
+   "line_incidence_profile": {
+    "0": 3,
+    "1": 3,
+    "2": 3
+   },
+   "max_lines_through_a_rational_point": 2,
+   "n_eckardt": 0,
+   "n_lines": 3,
+   "n_lines_naive_f2_points_only": 7,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 3,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 1,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 4,
+   "rep": 68121,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "nonsplit_triangle_F4_1_rational_vertex": 2,
+    "one_line_component": 2,
+    "split_triangle": 3,
+    "zero_line_components": 1
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     5,
+     2
+    ],
+    [
+     3,
+     6,
+     3
+    ]
+   ],
+   "tangent_profile_id": 22
+  },
+  {
+   "aut_order": 4,
+   "class": "C7",
+   "line_incidence_profile": {
+    "0": 2,
+    "1": 6,
+    "3": 1
+   },
+   "max_lines_through_a_rational_point": 3,
+   "n_eckardt": 1,
+   "n_lines": 3,
+   "n_lines_naive_f2_points_only": 8,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 1,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 4,
+   "rep": 66920,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "nonsplit_triangle_F4_1_rational_vertex": 2,
+    "one_line_component": 5,
+    "split_star": 1
+   },
+   "tangent_profile": [
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     6
+    ],
+    [
+     1,
+     5,
+     1
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "tangent_profile_id": 29
+  },
+  {
+   "aut_order": 12,
+   "class": "C7",
+   "line_incidence_profile": {
+    "0": 2,
+    "1": 6,
+    "3": 1
+   },
+   "max_lines_through_a_rational_point": 3,
+   "n_eckardt": 1,
+   "n_lines": 3,
+   "n_lines_naive_f2_points_only": 8,
+   "n_points": 9,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 1,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 4,
+   "rep": 66913,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 3,
+    "one_line_component": 3,
+    "split_star": 1,
+    "zero_line_components": 2
+   },
+   "tangent_profile": [
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "tangent_profile_id": 28
+  },
+  {
+   "aut_order": 2,
+   "class": "C8",
+   "line_incidence_profile": {
+    "0": 2,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 1,
+   "n_points": 5,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 2,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 2,
+   "rep": 68125,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 1,
+    "nonsplit_triangle_F4_1_rational_vertex": 1,
+    "one_line_component": 2,
+    "zero_line_components": 1
+   },
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     3
+    ]
+   ],
+   "tangent_profile_id": 23
+  },
+  {
+   "aut_order": 4,
+   "class": "C8",
+   "line_incidence_profile": {
+    "0": 2,
+    "1": 3
+   },
+   "max_lines_through_a_rational_point": 1,
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_lines_naive_f2_points_only": 2,
+   "n_points": 5,
+   "n_points_with_2_rational_lines": 0,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 2,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 2,
+   "rep": 66921,
+   "tangent_plane_section_profile": {
+    "nonsplit_star_F4_rational_centre": 2,
+    "one_line_component": 1,
+    "zero_line_components": 2
+   },
+   "tangent_profile": [
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     1,
+     3,
+     2
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   "tangent_profile_id": 17
+  }
+ ],
+ "separation": {
+  "class_plus_aut_order_collision_details": [
+   {
+    "aut_order": 2,
+    "class": "C20",
+    "n_eckardt": [
+     0,
+     0,
+     0
+    ],
+    "n_triangles": [
+     0,
+     0,
+     0
+    ],
+    "profiles_distinct": true,
+    "reps": [
+     67928,
+     68105,
+     68109
+    ],
+    "tangent_profiles": [
+     [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       5,
+       2
+      ]
+     ],
+     [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       3
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       2
+      ]
+     ],
+     [
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       2
+      ]
+     ]
+    ]
+   },
+   {
+    "aut_order": 2,
+    "class": "C13",
+    "n_eckardt": [
+     0,
+     0
+    ],
+    "n_triangles": [
+     0,
+     0
+    ],
+    "profiles_distinct": true,
+    "reps": [
+     68185,
+     68189
+    ],
+    "tangent_profiles": [
+     [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       3
+      ]
+     ],
+     [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "aut_order": 1,
+    "class": "C15",
+    "n_eckardt": [
+     0,
+     0
+    ],
+    "n_triangles": [
+     0,
+     0
+    ],
+    "profiles_distinct": true,
+    "reps": [
+     69936,
+     73248
+    ],
+    "tangent_profiles": [
+     [
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       2
+      ],
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       1,
+       5,
+       4
+      ]
+     ],
+     [
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       4,
+       4
+      ],
+      [
+       1,
+       5,
+       2
+      ]
+     ]
+    ]
+   },
+   {
+    "aut_order": 1,
+    "class": "C20",
+    "n_eckardt": [
+     0,
+     0
+    ],
+    "n_triangles": [
+     0,
+     0
+    ],
+    "profiles_distinct": true,
+    "reps": [
+     70192,
+     78091
+    ],
+    "tangent_profiles": [
+     [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       1,
+       4,
+       3
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     [
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       2
+      ],
+      [
+       1,
+       4,
+       3
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "aut_order": 1,
+    "class": "C14",
+    "n_eckardt": [
+     0,
+     0
+    ],
+    "n_triangles": [
+     0,
+     0
+    ],
+    "profiles_distinct": true,
+    "reps": [
+     70193,
+     72226
+    ],
+    "tangent_profiles": [
+     [
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       3,
+       3
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       4
+      ],
+      [
+       0,
+       4,
+       2
+      ]
+     ]
+    ]
+   }
+  ],
+  "class_plus_aut_order_still_has_collisions": true,
+  "comparison_with_q2": {
+   "(n_points,n_lines)": {
+    "agree": true,
+    "q2_n_distinct": 15,
+    "recomputed_n_distinct": 15
+   },
+   "(n_points,n_lines,n_eckardt,n_split,n_nonsplit)": {
+    "agree": true,
+    "q2_n_distinct": 20,
+    "recomputed_n_distinct": 20
+   },
+   "class_alone": {
+    "agree": true,
+    "q2_n_distinct": 18,
+    "recomputed_n_distinct": 18
+   },
+   "class_and_aut_order": {
+    "agree": true,
+    "q2_n_distinct": 30,
+    "recomputed_n_distinct": 30
+   },
+   "line_incidence_profile": {
+    "agree": true,
+    "q2_n_distinct": 18,
+    "recomputed_n_distinct": 18
+   },
+   "tangent_profile": {
+    "agree": true,
+    "q2_n_distinct": 36,
+    "recomputed_n_distinct": 36
+   },
+   "tangent_profile_plus_class_aut": {
+    "agree": true,
+    "q2_n_distinct": 36,
+    "recomputed_n_distinct": 36
+   }
+  },
+  "definitions": "n_distinct = number of distinct signature values over the 36 orbits; collisions = groups of reps sharing a value",
+  "q2_aut_point_action_profile_n_distinct_not_recomputed": 26,
+  "recomputed": {
+   "(n_points,n_lines)": {
+    "collisions": [
+     [
+      66882,
+      67920
+     ],
+     [
+      66904,
+      67928,
+      68105,
+      68109,
+      70192,
+      78091
+     ],
+     [
+      66913,
+      66920,
+      68121,
+      69968
+     ],
+     [
+      66921,
+      68125
+     ],
+     [
+      67144,
+      68173
+     ],
+     [
+      67145,
+      68169,
+      70193,
+      72226
+     ],
+     [
+      67176,
+      68185,
+      68189,
+      70162,
+      70178,
+      73250
+     ],
+     [
+      69936,
+      73248
+     ],
+     [
+      69969,
+      70179
+     ]
+    ],
+    "n_distinct": 15
+   },
+   "(n_points,n_lines,n_eckardt,n_split,n_nonsplit)": {
+    "collisions": [
+     [
+      66904,
+      67928,
+      68105,
+      68109,
+      70192,
+      78091
+     ],
+     [
+      66913,
+      66920
+     ],
+     [
+      66921,
+      68125
+     ],
+     [
+      67144,
+      68173
+     ],
+     [
+      67145,
+      68169
+     ],
+     [
+      67176,
+      68185,
+      68189,
+      70178
+     ],
+     [
+      69936,
+      73248
+     ],
+     [
+      69969,
+      70179
+     ],
+     [
+      70162,
+      73250
+     ],
+     [
+      70193,
+      72226
+     ]
+    ],
+    "n_distinct": 20
+   },
+   "class_alone": {
+    "collisions": [
+     [
+      66882,
+      67920
+     ],
+     [
+      66904,
+      67928,
+      68105,
+      68109,
+      70192,
+      78091
+     ],
+     [
+      66913,
+      66920,
+      68121
+     ],
+     [
+      66921,
+      68125
+     ],
+     [
+      67144,
+      68173
+     ],
+     [
+      67145,
+      68169
+     ],
+     [
+      67176,
+      68185,
+      68189,
+      70178
+     ],
+     [
+      69936,
+      73248
+     ],
+     [
+      69969,
+      70179
+     ],
+     [
+      70162,
+      73250
+     ],
+     [
+      70193,
+      72226
+     ]
+    ],
+    "n_distinct": 18
+   },
+   "class_and_aut_order": {
+    "collisions": [
+     [
+      67928,
+      68105,
+      68109
+     ],
+     [
+      68185,
+      68189
+     ],
+     [
+      69936,
+      73248
+     ],
+     [
+      70192,
+      78091
+     ],
+     [
+      70193,
+      72226
+     ]
+    ],
+    "n_distinct": 30
+   },
+   "line_incidence_profile": {
+    "collisions": [
+     [
+      66904,
+      67928,
+      68105,
+      68109,
+      70192,
+      78091
+     ],
+     [
+      66913,
+      66920
+     ],
+     [
+      66921,
+      68125
+     ],
+     [
+      67144,
+      68173
+     ],
+     [
+      67145,
+      68169,
+      70193,
+      72226
+     ],
+     [
+      67176,
+      68185,
+      68189,
+      70162,
+      70178,
+      73250
+     ],
+     [
+      69936,
+      73248
+     ],
+     [
+      69969,
+      70179
+     ]
+    ],
+    "n_distinct": 18
+   },
+   "tangent_profile": {
+    "collisions": [],
+    "n_distinct": 36
+   },
+   "tangent_profile_plus_class_aut": {
+    "collisions": [],
+    "n_distinct": 36
+   }
+  }
+ }
+}

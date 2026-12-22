@@ -2117,6 +2117,47 @@ class F2AutStructureTests(unittest.TestCase):
         self.assertEqual(sm[1]["count"], 9)
 
 
+class Q2GeometricFingerprintTests(unittest.TestCase):
+    """Rational-geometric fingerprints of the 36 q=2 classes (K2952)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "q2_geometric_fingerprints.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        cls.rows = cls.d["rows"]
+        cls.by = {r["rep"]: r for r in cls.rows}
+
+    def test_tangent_profile_complete(self):
+        sep = self.d["separation"]
+        self.assertEqual(sep["tangent_profile"]["n_distinct"], 36)
+        self.assertEqual(sep["tangent_profile"]["collisions"], [])
+        self.assertEqual(sep["class_alone"]["n_distinct"], 18)
+        self.assertEqual(sep["class_and_aut_order"]["n_distinct"], 30)
+        self.assertEqual(self.d["n_orbits"], 36)
+
+    def test_c16_and_c17(self):
+        c16 = self.by[66880]
+        self.assertEqual(c16["class"], "C16")
+        self.assertEqual(c16["tangent_profile"], [[3, 7, 15]])
+        self.assertEqual(c16["n_eckardt"], 15)
+        self.assertEqual(c16["n_lines"], 15)
+        self.assertEqual(c16["n_sixers"], 30)
+        c17 = self.by[66881]
+        self.assertEqual(c17["class"], "C17")
+        self.assertEqual(c17["tangent_profile"], [[1, 3, 6], [3, 7, 1]])
+        self.assertEqual(c17["n_tritangents_total"], 7)
+
+    def test_histograms(self):
+        s = self.d["summary"]
+        self.assertEqual(s["n_eckardt_histogram"],
+                         {"0": 29, "1": 4, "2": 1, "4": 1, "15": 1})
+        self.assertEqual(s["n_split_tritangents_histogram"],
+                         {"0": 28, "1": 4, "2": 2, "6": 1, "15": 1})
+        self.assertEqual(s["n_orbits_with_eckardt_points"], 7)
+        self.assertEqual(s["n_orbits_with_split_tritangents"], 8)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

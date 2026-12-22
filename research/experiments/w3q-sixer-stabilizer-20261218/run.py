@@ -2212,6 +2212,117 @@ def gate_f2_aut_structures():
             "aut_orders": [s["aut_order"] for s in d["summary_by_aut_order"]]}
 
 
+def gate_q2_geometric_fingerprints():
+    """Rational-geometric fingerprints of the 36 q=2 classes (K2952)."""
+    import json
+    with open(os.path.join(OUT, "q2_geometric_fingerprints.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    rows = d["rows"]
+    sep = d["separation"]
+    by = {r["rep"]: r for r in rows}
+    gate("GEOM2/36_orbits_and_tangent_profiles_all_distinct",
+         d["n_orbits"] == 36 and len(rows) == 36
+         and sep["tangent_profile"]["n_distinct"] == 36
+         and sep["tangent_profile"]["collisions"] == []
+         and d["checks"]["all_36_tangent_profiles_distinct"] is True,
+         sep["tangent_profile"]["n_distinct"])
+    gate("GEOM2/separation_counts_class18_classaut30_tangent36",
+         sep["class_alone"]["n_distinct"] == 18
+         and sep["class_and_aut_order"]["n_distinct"] == 30
+         and sep["line_incidence_profile"]["n_distinct"] == 18
+         and sep["aut_point_action_profile"]["n_distinct"] == 26,
+         [sep["class_alone"]["n_distinct"],
+          sep["class_and_aut_order"]["n_distinct"],
+          sep["tangent_profile"]["n_distinct"]])
+    gate("GEOM2/eckardt_and_split_histograms",
+         d["summary"]["n_eckardt_histogram"]
+             == {"0": 29, "1": 4, "2": 1, "4": 1, "15": 1}
+         and d["summary"]["n_split_tritangents_histogram"]
+             == {"0": 28, "1": 4, "2": 2, "6": 1, "15": 1}
+         and d["summary"]["n_nonsplit_tritangents_histogram"]
+             == {"0": 11, "1": 15, "2": 2, "3": 6, "6": 1, "9": 1}
+         and d["summary"]["n_orbits_with_eckardt_points"] == 7
+         and d["summary"]["n_orbits_with_split_tritangents"] == 8
+         and d["summary"]["n_orbits_with_nonsplit_tritangents"] == 25,
+         d["summary"]["n_eckardt_histogram"])
+    gate("GEOM2/C16_all_15_points_Eckardt_constant_profile",
+         by[66880]["class"] == "C16" and by[66880]["aut_order"] == 720
+         and by[66880]["tangent_profile"] == [[3, 7, 15]]
+         and by[66880]["n_points"] == 15 and by[66880]["n_lines"] == 15
+         and by[66880]["n_eckardt"] == 15
+         and by[66880]["n_tritangents_split"] == 15
+         and by[66880]["n_tritangents_nonsplit"] == 0
+         and by[66880]["n_sixers"] == 30,
+         by[66880]["tangent_profile"])
+    gate("GEOM2/C17_fermat_profile_1_3_6_and_3_7_1",
+         by[66881]["class"] == "C17" and by[66881]["aut_order"] == 48
+         and by[66881]["tangent_profile"] == [[1, 3, 6], [3, 7, 1]]
+         and by[66881]["n_points"] == 7 and by[66881]["n_lines"] == 3
+         and by[66881]["n_eckardt"] == 1
+         and by[66881]["n_tritangents_total"] == 7,
+         by[66881]["tangent_profile"])
+    eck_by_class = {}
+    for r in rows:
+        eck_by_class.setdefault(r["class"], set()).add(r["n_eckardt"])
+    gate("GEOM2/eckardt_not_class_function_C7_C18",
+         eck_by_class["C7"] == {0, 1} and eck_by_class["C18"] == {1, 2},
+         {k: sorted(v) for k, v in eck_by_class.items() if len(v) > 1})
+    ok = True
+    for r in rows:
+        tp = r["tangent_profile"]
+        e = sum(c for a, b, c in tp if (a, b) == (3, 7))
+        tri = sum(c for a, b, c in tp if (a, b) == (3, 6))
+        if e != r["n_eckardt"] or tri != 3 * r["n_triangles"]:
+            ok = False
+        if r["n_tritangents_split"] != r["n_stars"] + r["n_triangles"]:
+            ok = False
+        if r["n_tritangents_nonsplit"] != r["n_tritangents_total"] - r["n_tritangents_split"]:
+            ok = False
+        if e != r["n_stars"]:
+            ok = False
+    gate("GEOM2/profile_identities_all_rows", ok, "ok")
+    gate("GEOM2/collisions_after_class_aut_5_groups",
+         sorted(sorted(c) for c in sep["class_and_aut_order"]["collisions"])
+             == sorted([[68185, 68189], [70193, 72226], [69936, 73248],
+                        [70192, 78091], [67928, 68105, 68109]]),
+         sep["class_and_aut_order"]["collisions"])
+    return {"n_orbits": 36, "tangent_profiles_distinct": 36,
+            "eckardt_histogram": d["summary"]["n_eckardt_histogram"]}
+
+
+def gate_geom_separation_analysis():
+    """Separation analysis for the q=2 geometric fingerprints (K2952)."""
+    import json
+    with open(os.path.join(OUT, "geom_separation_analysis.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    con = d["conclusions"]
+    rc = con["recomputed_separation_counts"]
+    gate("SEP2/analysis_checks_and_table_match",
+         all(ch.values()) and con["recorded_table_matches"] is True,
+         [k for k, v in ch.items() if not v])
+    gate("SEP2/marginals_npoints_35_nlines_21_profile_36",
+         rc["npoints_marginal_histogram_alone"] == 35
+         and rc["nlines_marginal_histogram_alone"] == 21
+         and rc["tangent_profile_alone"] == 36
+         and rc["npoints_plus_nlines_marginal_histograms"] == 36,
+         [rc["npoints_marginal_histogram_alone"],
+          rc["nlines_marginal_histogram_alone"]])
+    gate("SEP2/single_scalar_count_(0,3)_with_class_aut_separates_36",
+         rc["class_aut_order_plus_count_(0,3)"] == 36
+         and rc["count_(0,3)_alone"] == 7,
+         rc["class_aut_order_plus_count_(0,3)"])
+    gate("SEP2/residual_groups_5_and_marginals_behaviour",
+         len(con["residual_class_aut_collision_groups"]) == 5
+         and all(g["nlines_marginal_histogram_separates"] is False
+                 for g in con["residual_class_aut_collision_groups"])
+         and all(g["npoints_marginal_histogram_separates"] is True
+                 for g in con["residual_class_aut_collision_groups"]),
+         [g["group"] for g in con["residual_class_aut_collision_groups"]])
+    return {"checks_ok": all(ch.values()), "npoints_marginal": 35,
+            "count03_with_class_aut": 36}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2761,6 +2872,8 @@ def main():
     exsmooth_out = gate_exact_smooth_f2()
     verifyiso_out = gate_verify_f2_iso()
     aut2_out = gate_f2_aut_structures()
+    geom2_out = gate_q2_geometric_fingerprints()
+    geomsep_out = gate_geom_separation_analysis()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2857,6 +2970,8 @@ def main():
         "exact_smooth_f2_all": exsmooth_out,
         "verify_f2_iso": verifyiso_out,
         "f2_iso_aut_structures": aut2_out,
+        "q2_geometric_fingerprints": geom2_out,
+        "geom_separation_analysis": geomsep_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

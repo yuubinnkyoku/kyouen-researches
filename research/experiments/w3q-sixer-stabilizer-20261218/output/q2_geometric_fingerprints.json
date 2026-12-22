@@ -1,0 +1,1784 @@
+{
+ "checks": {
+  "all_36_orbit_reps_analysed": true,
+  "all_36_tangent_profiles_distinct": true,
+  "all_planes_with_2_rational_lines_are_split_3": true,
+  "eckardt_count_equals_tangent_(3,7)_count": true,
+  "incidence_double_count_3_times_lines": true,
+  "split_minus_eckardt_equals_triangle_count": true,
+  "triangle_count_times_3_equals_tangent_(3,6)_count": true,
+  "tritangents_total_minus_split_nonnegative": true
+ },
+ "definitions": {
+  "aut_point_action_profile": "cycle types of Aut_{F_2}(X) elements on X(F_2)",
+  "line_incidence_profile": "multiset over P in X(F_2) of #F_2-lines of X through P",
+  "n_sixers": "F_2-rational sixers, class function K2945",
+  "n_stars": "#Eckardt points (3 concurrent rational lines); T_P=(3,7)",
+  "n_triangles": "split tritangents that are triangles; vertices counted by (3,6) / 3",
+  "n_tritangents_nonsplit": "T - split",
+  "n_tritangents_split": "F_2-planes that are unions of 3 F_2-rational lines of X",
+  "n_tritangents_total": "F_2-rational tritangent planes, class function K2946",
+  "tangent_profile": "multiset over P in X(F_2) of (#F_2-lines of X in T_P X, #F_2-points of X in T_P X)"
+ },
+ "n_orbits": 36,
+ "rows": [
+  {
+   "aut_order": 24,
+   "aut_point_action_profile": {
+    "1": 24
+   },
+   "class": "C11",
+   "line_incidence_profile": {
+    "0": 1
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 1,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 9,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 9,
+   "rep": 67195,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ]
+   ],
+   "tangent_profile_id": 1
+  },
+  {
+   "aut_order": 24,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1,
+    "2 2 2 2 1": 1,
+    "3 3 1 1 1": 8,
+    "4 4 1": 6,
+    "6 2 1": 8
+   },
+   "class": "C12",
+   "line_incidence_profile": {
+    "0": 9
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 9,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 67194,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     8
+    ]
+   ],
+   "tangent_profile_id": 8
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1": 1
+   },
+   "class": "C13",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 5,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 70178,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "tangent_profile_id": 13
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1": 1,
+    "2 1 1 1": 1
+   },
+   "class": "C13",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 5,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68185,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     3
+    ]
+   ],
+   "tangent_profile_id": 3
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1": 1,
+    "2 1 1 1": 1
+   },
+   "class": "C13",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 5,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68189,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "tangent_profile_id": 4
+  },
+  {
+   "aut_order": 4,
+   "aut_point_action_profile": {
+    "1 1 1 1 1": 1,
+    "2 2 1": 1,
+    "4 1": 2
+   },
+   "class": "C13",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 5,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 67176,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     4
+    ]
+   ],
+   "tangent_profile_id": 5
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1
+   },
+   "class": "C14",
+   "line_incidence_profile": {
+    "0": 7
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 70193,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "tangent_profile_id": 19
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1
+   },
+   "class": "C14",
+   "line_incidence_profile": {
+    "0": 7
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 72226,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     4,
+     2
+    ]
+   ],
+   "tangent_profile_id": 15
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1
+   },
+   "class": "C15",
+   "line_incidence_profile": {
+    "0": 3,
+    "1": 6
+   },
+   "n_eckardt": 0,
+   "n_lines": 2,
+   "n_points": 9,
+   "n_sixers": 2,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 69936,
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     5,
+     4
+    ]
+   ],
+   "tangent_profile_id": 20
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1
+   },
+   "class": "C15",
+   "line_incidence_profile": {
+    "0": 3,
+    "1": 6
+   },
+   "n_eckardt": 0,
+   "n_lines": 2,
+   "n_points": 9,
+   "n_sixers": 2,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 73248,
+   "tangent_profile": [
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     1,
+     4,
+     4
+    ],
+    [
+     1,
+     5,
+     2
+    ]
+   ],
+   "tangent_profile_id": 24
+  },
+  {
+   "aut_order": 720,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1 1 1 1 1 1 1": 1,
+    "2 2 2 2 1 1 1 1 1 1 1": 15,
+    "2 2 2 2 2 2 1 1 1": 60,
+    "3 3 3 3 1 1 1": 40,
+    "3 3 3 3 3": 40,
+    "4 4 4 2 1": 180,
+    "5 5 5": 144,
+    "6 3 3 2 1": 120,
+    "6 6 3": 120
+   },
+   "class": "C16",
+   "line_incidence_profile": {
+    "3": 15
+   },
+   "n_eckardt": 15,
+   "n_lines": 15,
+   "n_points": 15,
+   "n_sixers": 30,
+   "n_stars": 15,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 15,
+   "n_tritangents_total": 15,
+   "rep": 66880,
+   "tangent_profile": [
+    [
+     3,
+     7,
+     15
+    ]
+   ],
+   "tangent_profile_id": 36
+  },
+  {
+   "aut_order": 48,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 2,
+    "2 2 1 1 1": 18,
+    "3 3 1": 16,
+    "4 2 1": 12
+   },
+   "class": "C17",
+   "line_incidence_profile": {
+    "1": 6,
+    "3": 1
+   },
+   "n_eckardt": 1,
+   "n_lines": 3,
+   "n_points": 7,
+   "n_sixers": 2,
+   "n_stars": 1,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 6,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 7,
+   "rep": 66881,
+   "tangent_profile": [
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "tangent_profile_id": 32
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1 1 1": 1,
+    "2 2 2 1 1 1 1 1": 1
+   },
+   "class": "C18",
+   "line_incidence_profile": {
+    "0": 1,
+    "1": 6,
+    "2": 3,
+    "3": 1
+   },
+   "n_eckardt": 1,
+   "n_lines": 5,
+   "n_points": 11,
+   "n_sixers": 4,
+   "n_stars": 1,
+   "n_triangles": 1,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 2,
+   "n_tritangents_total": 3,
+   "rep": 67920,
+   "tangent_profile": [
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     5,
+     4
+    ],
+    [
+     3,
+     6,
+     3
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "tangent_profile_id": 33
+  },
+  {
+   "aut_order": 16,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1 1 1": 1,
+    "2 2 1 1 1 1 1 1 1": 2,
+    "2 2 2 2 1 1 1": 5,
+    "4 4 2 1": 8
+   },
+   "class": "C18",
+   "line_incidence_profile": {
+    "1": 9,
+    "3": 2
+   },
+   "n_eckardt": 2,
+   "n_lines": 5,
+   "n_points": 11,
+   "n_sixers": 4,
+   "n_stars": 2,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 2,
+   "n_tritangents_total": 3,
+   "rep": 66882,
+   "tangent_profile": [
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     3,
+     7,
+     2
+    ]
+   ],
+   "tangent_profile_id": 30
+  },
+  {
+   "aut_order": 48,
+   "aut_point_action_profile": {
+    "1 1 1": 8,
+    "2 1": 24,
+    "3": 16
+   },
+   "class": "C19",
+   "line_incidence_profile": {
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 3,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 3,
+   "rep": 66891,
+   "tangent_profile": [
+    [
+     1,
+     3,
+     3
+    ]
+   ],
+   "tangent_profile_id": 31
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1
+   },
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 70192,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   "tangent_profile_id": 12
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1
+   },
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 78091,
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   "tangent_profile_id": 21
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1,
+    "2 1 1 1 1 1": 1
+   },
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 67928,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     5,
+     2
+    ]
+   ],
+   "tangent_profile_id": 10
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1,
+    "2 2 1 1 1": 1
+   },
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68105,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     2
+    ]
+   ],
+   "tangent_profile_id": 14
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1,
+    "2 2 1 1 1": 1
+   },
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68109,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     2
+    ]
+   ],
+   "tangent_profile_id": 16
+  },
+  {
+   "aut_order": 4,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1,
+    "2 2 1 1 1": 1,
+    "4 2 1": 2
+   },
+   "class": "C20",
+   "line_incidence_profile": {
+    "0": 4,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 7,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 66904,
+   "tangent_profile": [
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     5,
+     2
+    ]
+   ],
+   "tangent_profile_id": 25
+  },
+  {
+   "aut_order": 18,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1,
+    "2 2 2 1 1 1": 3,
+    "3 3 3": 8,
+    "6 3": 6
+   },
+   "class": "C21",
+   "line_incidence_profile": {
+    "1": 9
+   },
+   "n_eckardt": 0,
+   "n_lines": 3,
+   "n_points": 9,
+   "n_sixers": 6,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 69968,
+   "tangent_profile": [
+    [
+     1,
+     5,
+     9
+    ]
+   ],
+   "tangent_profile_id": 35
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1": 2
+   },
+   "class": "C22",
+   "line_incidence_profile": {
+    "0": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 3,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 3,
+   "rep": 68173,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ]
+   ],
+   "tangent_profile_id": 2
+  },
+  {
+   "aut_order": 18,
+   "aut_point_action_profile": {
+    "1 1 1": 3,
+    "2 1": 9,
+    "3": 6
+   },
+   "class": "C22",
+   "line_incidence_profile": {
+    "0": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 3,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 3,
+   "rep": 67144,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     3
+    ]
+   ],
+   "tangent_profile_id": 9
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1,
+    "2 2 1 1 1": 1
+   },
+   "class": "C23",
+   "line_incidence_profile": {
+    "0": 7
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 7,
+   "n_sixers": 2,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 68169,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     4,
+     3
+    ]
+   ],
+   "tangent_profile_id": 6
+  },
+  {
+   "aut_order": 6,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1": 1,
+    "2 2 2 1": 1,
+    "3 3 1": 2,
+    "6 1": 2
+   },
+   "class": "C23",
+   "line_incidence_profile": {
+    "0": 7
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 7,
+   "n_sixers": 2,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 1,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 1,
+   "rep": 67145,
+   "tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     3,
+     6
+    ]
+   ],
+   "tangent_profile_id": 7
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1
+   },
+   "class": "C24",
+   "line_incidence_profile": {
+    "0": 6,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 9,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 70179,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     3
+    ],
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   "tangent_profile_id": 11
+  },
+  {
+   "aut_order": 6,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1,
+    "2 2 2 1 1 1": 1,
+    "3 3 3": 2,
+    "6 3": 2
+   },
+   "class": "C24",
+   "line_incidence_profile": {
+    "0": 6,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 9,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 69969,
+   "tangent_profile": [
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     1,
+     5,
+     3
+    ]
+   ],
+   "tangent_profile_id": 27
+  },
+  {
+   "aut_order": 1,
+   "aut_point_action_profile": {
+    "1 1 1 1 1": 1
+   },
+   "class": "C25",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 5,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 73250,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     3,
+     2
+    ]
+   ],
+   "tangent_profile_id": 18
+  },
+  {
+   "aut_order": 5,
+   "aut_point_action_profile": {
+    "1 1 1 1 1": 1,
+    "5": 4
+   },
+   "class": "C25",
+   "line_incidence_profile": {
+    "0": 5
+   },
+   "n_eckardt": 0,
+   "n_lines": 0,
+   "n_points": 5,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 0,
+   "rep": 70162,
+   "tangent_profile": [
+    [
+     0,
+     3,
+     5
+    ]
+   ],
+   "tangent_profile_id": 26
+  },
+  {
+   "aut_order": 12,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1 1 1 1 1": 1,
+    "2 2 2 1 1 1 1 1 1 1": 1,
+    "2 2 2 2 1 1 1 1 1": 3,
+    "2 2 2 2 2 1 1 1": 3,
+    "3 3 3 3 1": 2,
+    "6 3 3 1": 2
+   },
+   "class": "C6",
+   "line_incidence_profile": {
+    "1": 3,
+    "2": 6,
+    "3": 4
+   },
+   "n_eckardt": 4,
+   "n_lines": 9,
+   "n_points": 13,
+   "n_sixers": 12,
+   "n_stars": 4,
+   "n_triangles": 2,
+   "n_tritangents_nonsplit": 0,
+   "n_tritangents_split": 6,
+   "n_tritangents_total": 6,
+   "rep": 66912,
+   "tangent_profile": [
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     3,
+     6,
+     6
+    ],
+    [
+     3,
+     7,
+     4
+    ]
+   ],
+   "tangent_profile_id": 34
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1,
+    "2 2 2 1 1 1": 1
+   },
+   "class": "C7",
+   "line_incidence_profile": {
+    "0": 3,
+    "1": 3,
+    "2": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 3,
+   "n_points": 9,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 1,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 4,
+   "rep": 68121,
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     1,
+     5,
+     2
+    ],
+    [
+     3,
+     6,
+     3
+    ]
+   ],
+   "tangent_profile_id": 22
+  },
+  {
+   "aut_order": 4,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1,
+    "2 2 1 1 1 1 1": 1,
+    "2 2 2 1 1 1": 2
+   },
+   "class": "C7",
+   "line_incidence_profile": {
+    "0": 2,
+    "1": 6,
+    "3": 1
+   },
+   "n_eckardt": 1,
+   "n_lines": 3,
+   "n_points": 9,
+   "n_sixers": 0,
+   "n_stars": 1,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 4,
+   "rep": 66920,
+   "tangent_profile": [
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     6
+    ],
+    [
+     1,
+     5,
+     1
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "tangent_profile_id": 29
+  },
+  {
+   "aut_order": 12,
+   "aut_point_action_profile": {
+    "1 1 1 1 1 1 1 1 1": 1,
+    "2 1 1 1 1 1 1 1": 1,
+    "2 2 1 1 1 1 1": 3,
+    "2 2 2 1 1 1": 3,
+    "3 3 1 1 1": 2,
+    "3 3 2 1": 2
+   },
+   "class": "C7",
+   "line_incidence_profile": {
+    "0": 2,
+    "1": 6,
+    "3": 1
+   },
+   "n_eckardt": 1,
+   "n_lines": 3,
+   "n_points": 9,
+   "n_sixers": 0,
+   "n_stars": 1,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 3,
+   "n_tritangents_split": 1,
+   "n_tritangents_total": 4,
+   "rep": 66913,
+   "tangent_profile": [
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "tangent_profile_id": 28
+  },
+  {
+   "aut_order": 2,
+   "aut_point_action_profile": {
+    "1 1 1 1 1": 1,
+    "2 1 1 1": 1
+   },
+   "class": "C8",
+   "line_incidence_profile": {
+    "0": 2,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 5,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 2,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 2,
+   "rep": 68125,
+   "tangent_profile": [
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     3
+    ]
+   ],
+   "tangent_profile_id": 23
+  },
+  {
+   "aut_order": 4,
+   "aut_point_action_profile": {
+    "1 1 1 1 1": 2,
+    "2 1 1 1": 2
+   },
+   "class": "C8",
+   "line_incidence_profile": {
+    "0": 2,
+    "1": 3
+   },
+   "n_eckardt": 0,
+   "n_lines": 1,
+   "n_points": 5,
+   "n_sixers": 0,
+   "n_stars": 0,
+   "n_triangles": 0,
+   "n_tritangents_nonsplit": 2,
+   "n_tritangents_split": 0,
+   "n_tritangents_total": 2,
+   "rep": 66921,
+   "tangent_profile": [
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     1,
+     3,
+     2
+    ],
+    [
+     1,
+     5,
+     1
+    ]
+   ],
+   "tangent_profile_id": 17
+  }
+ ],
+ "separation": {
+  "(n_points,n_lines)": {
+   "collisions": [
+    [
+     70178,
+     68185,
+     68189,
+     67176,
+     73250,
+     70162
+    ],
+    [
+     70193,
+     72226,
+     68169,
+     67145
+    ],
+    [
+     69936,
+     73248
+    ],
+    [
+     67920,
+     66882
+    ],
+    [
+     70192,
+     78091,
+     67928,
+     68105,
+     68109,
+     66904
+    ],
+    [
+     69968,
+     68121,
+     66920,
+     66913
+    ],
+    [
+     68173,
+     67144
+    ],
+    [
+     70179,
+     69969
+    ],
+    [
+     68125,
+     66921
+    ]
+   ],
+   "n_distinct": 15
+  },
+  "(n_points,n_lines,n_eckardt,n_split,n_nonsplit)": {
+   "collisions": [
+    [
+     70178,
+     68185,
+     68189,
+     67176
+    ],
+    [
+     70193,
+     72226
+    ],
+    [
+     69936,
+     73248
+    ],
+    [
+     70192,
+     78091,
+     67928,
+     68105,
+     68109,
+     66904
+    ],
+    [
+     68173,
+     67144
+    ],
+    [
+     68169,
+     67145
+    ],
+    [
+     70179,
+     69969
+    ],
+    [
+     73250,
+     70162
+    ],
+    [
+     66920,
+     66913
+    ],
+    [
+     68125,
+     66921
+    ]
+   ],
+   "n_distinct": 20
+  },
+  "aut_point_action_profile": {
+   "collisions": [
+    [
+     70178,
+     73250
+    ],
+    [
+     68185,
+     68189,
+     68125
+    ],
+    [
+     70193,
+     72226,
+     70192,
+     78091
+    ],
+    [
+     69936,
+     73248,
+     70179
+    ],
+    [
+     68105,
+     68109,
+     68169
+    ]
+   ],
+   "n_distinct": 26
+  },
+  "class_alone": {
+   "collisions": [
+    [
+     70178,
+     68185,
+     68189,
+     67176
+    ],
+    [
+     70193,
+     72226
+    ],
+    [
+     69936,
+     73248
+    ],
+    [
+     67920,
+     66882
+    ],
+    [
+     70192,
+     78091,
+     67928,
+     68105,
+     68109,
+     66904
+    ],
+    [
+     68173,
+     67144
+    ],
+    [
+     68169,
+     67145
+    ],
+    [
+     70179,
+     69969
+    ],
+    [
+     73250,
+     70162
+    ],
+    [
+     68121,
+     66920,
+     66913
+    ],
+    [
+     68125,
+     66921
+    ]
+   ],
+   "n_distinct": 18
+  },
+  "class_and_aut_order": {
+   "collisions": [
+    [
+     68185,
+     68189
+    ],
+    [
+     70193,
+     72226
+    ],
+    [
+     69936,
+     73248
+    ],
+    [
+     70192,
+     78091
+    ],
+    [
+     67928,
+     68105,
+     68109
+    ]
+   ],
+   "n_distinct": 30
+  },
+  "line_incidence_profile": {
+   "collisions": [
+    [
+     70178,
+     68185,
+     68189,
+     67176,
+     73250,
+     70162
+    ],
+    [
+     70193,
+     72226,
+     68169,
+     67145
+    ],
+    [
+     69936,
+     73248
+    ],
+    [
+     70192,
+     78091,
+     67928,
+     68105,
+     68109,
+     66904
+    ],
+    [
+     68173,
+     67144
+    ],
+    [
+     70179,
+     69969
+    ],
+    [
+     66920,
+     66913
+    ],
+    [
+     68125,
+     66921
+    ]
+   ],
+   "n_distinct": 18
+  },
+  "tangent_profile": {
+   "collisions": [],
+   "n_distinct": 36
+  },
+  "tangent_profile_plus_class_aut": {
+   "collisions": [],
+   "n_distinct": 36
+  }
+ },
+ "source": "output/f2_isomorphism_classes.json, output/field_spectrum.json, output/tritangent_fixed_counts.json",
+ "summary": {
+  "C16_tangent_profile": [
+   [
+    3,
+    7,
+    15
+   ]
+  ],
+  "n_eckardt_histogram": {
+   "0": 29,
+   "1": 4,
+   "15": 1,
+   "2": 1,
+   "4": 1
+  },
+  "n_nonsplit_tritangents_histogram": {
+   "0": 11,
+   "1": 15,
+   "2": 2,
+   "3": 6,
+   "6": 1,
+   "9": 1
+  },
+  "n_orbits_with_eckardt_points": 7,
+  "n_orbits_with_nonsplit_tritangents": 25,
+  "n_orbits_with_split_tritangents": 8,
+  "n_split_tritangents_histogram": {
+   "0": 28,
+   "1": 4,
+   "15": 1,
+   "2": 2,
+   "6": 1
+  }
+ },
+ "tangent_profile_separation": {
+  "collisions": [],
+  "n_distinct": 36
+ }
+}

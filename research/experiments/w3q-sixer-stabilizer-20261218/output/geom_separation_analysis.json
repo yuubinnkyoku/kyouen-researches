@@ -1,0 +1,5108 @@
+{
+  "analysis": "geom_separation_analysis",
+  "generated_by": "geom_separation_analysis.py",
+  "input": "output/q2_geometric_fingerprints.json",
+  "output": "output/geom_separation_analysis.json",
+  "n_orbits": 36,
+  "feature_definitions": {
+    "count_(a,b)": "number of rational points P in X(F2) whose tangent type is (a,b): a = #F2-lines of X in T_P X, b = #F2-points of X in T_P X",
+    "n_points": "row field n_points = |X(F2)|",
+    "n_lines": "row field n_lines = #F2-rational lines on X",
+    "n_eckardt": "row field n_eckardt = #Eckardt points = count_(3,7) = n_stars",
+    "n_tritangents_total": "row field n_tritangents_total = # rational tritangent planes",
+    "n_tritangents_split": "row field n_tritangents_split = # split rational tritangents (stars + triangles) = n_eckardt + n_triangles",
+    "n_tritangents_nonsplit": "row field n_tritangents_nonsplit = n_tritangents_total - n_tritangents_split",
+    "n_triangles": "row field n_triangles = # triangle tritangents = count_(3,6)/3",
+    "n_stars": "row field n_stars = # star tritangents = n_eckardt",
+    "n_sixers": "row field n_sixers = # F2-rational sixers",
+    "aut_order": "row field aut_order = |Aut_{F2}(X)|",
+    "npoints_hist_count_k": "number of P in X(F2) with |X(F2) cap T_P X| = k (bucket of the npoints marginal histogram)",
+    "nlines_hist_count_k": "number of P in X(F2) with #(F2-lines of X in T_P X) = k (bucket of the nlines marginal histogram)",
+    "class": "row field class: Frobenius class of W(E6) (categorical, not a geometric scalar)",
+    "count_(0,1)": "number of rational points P in X(F2) with tangent type (0,1): 0 F2-line(s) of X in T_P X, 1 F2-point(s) of X in T_P X",
+    "count_(0,2)": "number of rational points P in X(F2) with tangent type (0,2): 0 F2-line(s) of X in T_P X, 2 F2-point(s) of X in T_P X",
+    "count_(0,3)": "number of rational points P in X(F2) with tangent type (0,3): 0 F2-line(s) of X in T_P X, 3 F2-point(s) of X in T_P X",
+    "count_(0,4)": "number of rational points P in X(F2) with tangent type (0,4): 0 F2-line(s) of X in T_P X, 4 F2-point(s) of X in T_P X",
+    "count_(1,3)": "number of rational points P in X(F2) with tangent type (1,3): 1 F2-line(s) of X in T_P X, 3 F2-point(s) of X in T_P X",
+    "count_(1,4)": "number of rational points P in X(F2) with tangent type (1,4): 1 F2-line(s) of X in T_P X, 4 F2-point(s) of X in T_P X",
+    "count_(1,5)": "number of rational points P in X(F2) with tangent type (1,5): 1 F2-line(s) of X in T_P X, 5 F2-point(s) of X in T_P X",
+    "count_(3,6)": "number of rational points P in X(F2) with tangent type (3,6): 3 F2-line(s) of X in T_P X, 6 F2-point(s) of X in T_P X",
+    "count_(3,7)": "number of rational points P in X(F2) with tangent type (3,7): 3 F2-line(s) of X in T_P X, 7 F2-point(s) of X in T_P X",
+    "npoints_hist_count_1": "number of P in X(F2) whose tangent plane contains exactly 1 F2-points of X",
+    "npoints_hist_count_2": "number of P in X(F2) whose tangent plane contains exactly 2 F2-points of X",
+    "npoints_hist_count_3": "number of P in X(F2) whose tangent plane contains exactly 3 F2-points of X",
+    "npoints_hist_count_4": "number of P in X(F2) whose tangent plane contains exactly 4 F2-points of X",
+    "npoints_hist_count_5": "number of P in X(F2) whose tangent plane contains exactly 5 F2-points of X",
+    "npoints_hist_count_6": "number of P in X(F2) whose tangent plane contains exactly 6 F2-points of X",
+    "npoints_hist_count_7": "number of P in X(F2) whose tangent plane contains exactly 7 F2-points of X",
+    "nlines_hist_count_0": "number of P in X(F2) whose tangent plane contains exactly 0 F2-lines of X",
+    "nlines_hist_count_1": "number of P in X(F2) whose tangent plane contains exactly 1 F2-lines of X",
+    "nlines_hist_count_3": "number of P in X(F2) whose tangent plane contains exactly 3 F2-lines of X"
+  },
+  "checks": {
+    "n_rows_is_36": true,
+    "reps_unique": true,
+    "all_36_tangent_profiles_distinct": true,
+    "tangent_profile_ids_are_bijection_to_1_to_36": true,
+    "tangent_profile_id_equals_lexicographic_rank": true,
+    "recorded_separation_table_matches_recomputation": true,
+    "recorded_source_checks_reproduced": true
+  },
+  "tangent_profile_checks": {
+    "n_distinct_tangent_profiles": 36,
+    "all_36_tangent_profiles_distinct": true,
+    "tangent_profile_id_multiplicities": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 1,
+      "26": 1,
+      "27": 1,
+      "28": 1,
+      "29": 1,
+      "30": 1,
+      "31": 1,
+      "32": 1,
+      "33": 1,
+      "34": 1,
+      "35": 1,
+      "36": 1
+    },
+    "tangent_profile_ids_are_bijection_to_1_to_36": true,
+    "tangent_profile_id_equals_lexicographic_rank_of_canonical_profile": true,
+    "tangent_profile_id_to_rep": {
+      "1": 67195,
+      "2": 68173,
+      "3": 68185,
+      "4": 68189,
+      "5": 67176,
+      "6": 68169,
+      "7": 67145,
+      "8": 67194,
+      "9": 67144,
+      "10": 67928,
+      "11": 70179,
+      "12": 70192,
+      "13": 70178,
+      "14": 68105,
+      "15": 72226,
+      "16": 68109,
+      "17": 66921,
+      "18": 73250,
+      "19": 70193,
+      "20": 69936,
+      "21": 78091,
+      "22": 68121,
+      "23": 68125,
+      "24": 73248,
+      "25": 66904,
+      "26": 70162,
+      "27": 69969,
+      "28": 66913,
+      "29": 66920,
+      "30": 66882,
+      "31": 66891,
+      "32": 66881,
+      "33": 67920,
+      "34": 66912,
+      "35": 69968,
+      "36": 66880
+    },
+    "rep_to_tangent_profile_id": {
+      "66880": 36,
+      "66881": 32,
+      "66882": 30,
+      "66891": 31,
+      "66904": 25,
+      "66912": 34,
+      "66913": 28,
+      "66920": 29,
+      "66921": 17,
+      "67144": 9,
+      "67145": 7,
+      "67176": 5,
+      "67194": 8,
+      "67195": 1,
+      "67920": 33,
+      "67928": 10,
+      "68105": 14,
+      "68109": 16,
+      "68121": 22,
+      "68125": 23,
+      "68169": 6,
+      "68173": 2,
+      "68185": 3,
+      "68189": 4,
+      "69936": 20,
+      "69968": 35,
+      "69969": 27,
+      "70162": 26,
+      "70178": 13,
+      "70179": 11,
+      "70192": 12,
+      "70193": 19,
+      "72226": 15,
+      "73248": 24,
+      "73250": 18,
+      "78091": 21
+    },
+    "profile_shape": "list of [nlines_in_T_P, npoints_in_T_P, multiplicity], canonical form sorted lexicographically",
+    "id_definition_recovered": "id = 1 + rank of the canonical profile tuple sorted lexicographically (Python tuple order on (nlines, npoints, multiplicity))"
+  },
+  "source_checks": {
+    "recorded": {
+      "all_36_orbit_reps_analysed": true,
+      "all_36_tangent_profiles_distinct": true,
+      "all_planes_with_2_rational_lines_are_split_3": true,
+      "eckardt_count_equals_tangent_(3,7)_count": true,
+      "incidence_double_count_3_times_lines": true,
+      "split_minus_eckardt_equals_triangle_count": true,
+      "triangle_count_times_3_equals_tangent_(3,6)_count": true,
+      "tritangents_total_minus_split_nonnegative": true
+    },
+    "recomputed": {
+      "all_36_orbit_reps_analysed": true,
+      "all_36_tangent_profiles_distinct": true,
+      "all_planes_with_2_rational_lines_are_split_3": true,
+      "eckardt_count_equals_tangent_(3,7)_count": true,
+      "incidence_double_count_3_times_lines": true,
+      "split_minus_eckardt_equals_triangle_count": true,
+      "triangle_count_times_3_equals_tangent_(3,6)_count": true,
+      "tritangents_total_minus_split_nonnegative": true,
+      "tangent_profile_counts_sum_to_n_points": true
+    },
+    "match": true,
+    "note": "all_planes_with_2_rational_lines_are_split_3 is hard-coded in the source generator; here it is recomputed only as the data-level proxy 'no observed tangent type has first coordinate 2'. incidence_double_count_3_times_lines is recomputed from line_incidence_profile (lines through P), not from the tangent profile."
+  },
+  "separation": {
+    "class_alone": {
+      "features": [
+        "class"
+      ],
+      "n_distinct_signatures": 18,
+      "n_collision_groups": 11,
+      "largest_collision_group": 6,
+      "collision_groups": [
+        [
+          66904,
+          67928,
+          68105,
+          68109,
+          70192,
+          78091
+        ],
+        [
+          67176,
+          68185,
+          68189,
+          70178
+        ],
+        [
+          66913,
+          66920,
+          68121
+        ],
+        [
+          66882,
+          67920
+        ],
+        [
+          66921,
+          68125
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          67145,
+          68169
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ],
+        [
+          70162,
+          73250
+        ],
+        [
+          70193,
+          72226
+        ]
+      ],
+      "recorded_in_input": {
+        "recorded_n_distinct": 18,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 11
+      }
+    },
+    "class_and_aut_order": {
+      "features": [
+        "class",
+        "aut_order"
+      ],
+      "n_distinct_signatures": 30,
+      "n_collision_groups": 5,
+      "largest_collision_group": 3,
+      "collision_groups": [
+        [
+          67928,
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ],
+      "recorded_in_input": {
+        "recorded_n_distinct": 30,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 5
+      }
+    },
+    "aut_point_action_profile": {
+      "features": [
+        "aut_point_action_profile"
+      ],
+      "n_distinct_signatures": 26,
+      "n_collision_groups": 5,
+      "largest_collision_group": 4,
+      "collision_groups": [
+        [
+          70192,
+          70193,
+          72226,
+          78091
+        ],
+        [
+          68105,
+          68109,
+          68169
+        ],
+        [
+          68125,
+          68185,
+          68189
+        ],
+        [
+          69936,
+          70179,
+          73248
+        ],
+        [
+          70178,
+          73250
+        ]
+      ],
+      "recorded_in_input": {
+        "recorded_n_distinct": 26,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 5
+      }
+    },
+    "line_incidence_profile": {
+      "features": [
+        "line_incidence_profile"
+      ],
+      "n_distinct_signatures": 18,
+      "n_collision_groups": 8,
+      "largest_collision_group": 6,
+      "collision_groups": [
+        [
+          66904,
+          67928,
+          68105,
+          68109,
+          70192,
+          78091
+        ],
+        [
+          67176,
+          68185,
+          68189,
+          70162,
+          70178,
+          73250
+        ],
+        [
+          67145,
+          68169,
+          70193,
+          72226
+        ],
+        [
+          66913,
+          66920
+        ],
+        [
+          66921,
+          68125
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ]
+      ],
+      "recorded_in_input": {
+        "recorded_n_distinct": 18,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 8
+      }
+    },
+    "tangent_profile": {
+      "features": [
+        "tangent_profile"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": [],
+      "recorded_in_input": {
+        "recorded_n_distinct": 36,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 0
+      }
+    },
+    "tangent_profile_plus_class_aut": {
+      "features": [
+        "tangent_profile",
+        "class",
+        "aut_order"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": [],
+      "recorded_in_input": {
+        "recorded_n_distinct": 36,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 0
+      }
+    },
+    "(n_points,n_lines)": {
+      "features": [
+        "n_points",
+        "n_lines"
+      ],
+      "n_distinct_signatures": 15,
+      "n_collision_groups": 9,
+      "largest_collision_group": 6,
+      "collision_groups": [
+        [
+          66904,
+          67928,
+          68105,
+          68109,
+          70192,
+          78091
+        ],
+        [
+          67176,
+          68185,
+          68189,
+          70162,
+          70178,
+          73250
+        ],
+        [
+          66913,
+          66920,
+          68121,
+          69968
+        ],
+        [
+          67145,
+          68169,
+          70193,
+          72226
+        ],
+        [
+          66882,
+          67920
+        ],
+        [
+          66921,
+          68125
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ]
+      ],
+      "recorded_in_input": {
+        "recorded_n_distinct": 15,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 9
+      }
+    },
+    "(n_points,n_lines,n_eckardt,n_split,n_nonsplit)": {
+      "features": [
+        "n_points",
+        "n_lines",
+        "n_eckardt",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit"
+      ],
+      "n_distinct_signatures": 20,
+      "n_collision_groups": 10,
+      "largest_collision_group": 6,
+      "collision_groups": [
+        [
+          66904,
+          67928,
+          68105,
+          68109,
+          70192,
+          78091
+        ],
+        [
+          67176,
+          68185,
+          68189,
+          70178
+        ],
+        [
+          66913,
+          66920
+        ],
+        [
+          66921,
+          68125
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          67145,
+          68169
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ],
+        [
+          70162,
+          73250
+        ],
+        [
+          70193,
+          72226
+        ]
+      ],
+      "recorded_in_input": {
+        "recorded_n_distinct": 20,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 10
+      }
+    },
+    "class+aut_order+n_eckardt+n_tritangents_split+n_tritangents_nonsplit": {
+      "features": [
+        "class",
+        "aut_order",
+        "n_eckardt",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit"
+      ],
+      "n_distinct_signatures": 30,
+      "n_collision_groups": 5,
+      "largest_collision_group": 3,
+      "collision_groups": [
+        [
+          67928,
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+aut_order+n_eckardt+n_tritangents_split+n_tritangents_nonsplit+aut_point_action_profile": {
+      "features": [
+        "class",
+        "aut_order",
+        "n_eckardt",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit",
+        "aut_point_action_profile"
+      ],
+      "n_distinct_signatures": 31,
+      "n_collision_groups": 5,
+      "largest_collision_group": 2,
+      "collision_groups": [
+        [
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+aut_order+n_eckardt+n_tritangents_split+n_tritangents_nonsplit+line_incidence_profile": {
+      "features": [
+        "class",
+        "aut_order",
+        "n_eckardt",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit",
+        "line_incidence_profile"
+      ],
+      "n_distinct_signatures": 30,
+      "n_collision_groups": 5,
+      "largest_collision_group": 3,
+      "collision_groups": [
+        [
+          67928,
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+aut_order+n_eckardt+n_tritangents_split+n_tritangents_nonsplit+aut_point_action_profile+line_incidence_profile": {
+      "features": [
+        "class",
+        "aut_order",
+        "n_eckardt",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit",
+        "aut_point_action_profile",
+        "line_incidence_profile"
+      ],
+      "n_distinct_signatures": 31,
+      "n_collision_groups": 5,
+      "largest_collision_group": 2,
+      "collision_groups": [
+        [
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+aut_order+aut_point_action_profile": {
+      "features": [
+        "class",
+        "aut_order",
+        "aut_point_action_profile"
+      ],
+      "n_distinct_signatures": 31,
+      "n_collision_groups": 5,
+      "largest_collision_group": 2,
+      "collision_groups": [
+        [
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+aut_order+line_incidence_profile": {
+      "features": [
+        "class",
+        "aut_order",
+        "line_incidence_profile"
+      ],
+      "n_distinct_signatures": 30,
+      "n_collision_groups": 5,
+      "largest_collision_group": 3,
+      "collision_groups": [
+        [
+          67928,
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "all_basic_scalar_fields_alone": {
+      "features": [
+        "n_points",
+        "n_lines",
+        "n_eckardt",
+        "n_tritangents_total",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit",
+        "n_triangles",
+        "n_stars",
+        "n_sixers"
+      ],
+      "n_distinct_signatures": 20,
+      "n_collision_groups": 10,
+      "largest_collision_group": 6,
+      "collision_groups": [
+        [
+          66904,
+          67928,
+          68105,
+          68109,
+          70192,
+          78091
+        ],
+        [
+          67176,
+          68185,
+          68189,
+          70178
+        ],
+        [
+          66913,
+          66920
+        ],
+        [
+          66921,
+          68125
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          67145,
+          68169
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ],
+        [
+          70162,
+          73250
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+all_basic_scalar_fields": {
+      "features": [
+        "class",
+        "n_points",
+        "n_lines",
+        "n_eckardt",
+        "n_tritangents_total",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit",
+        "n_triangles",
+        "n_stars",
+        "n_sixers"
+      ],
+      "n_distinct_signatures": 20,
+      "n_collision_groups": 10,
+      "largest_collision_group": 6,
+      "collision_groups": [
+        [
+          66904,
+          67928,
+          68105,
+          68109,
+          70192,
+          78091
+        ],
+        [
+          67176,
+          68185,
+          68189,
+          70178
+        ],
+        [
+          66913,
+          66920
+        ],
+        [
+          66921,
+          68125
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          67145,
+          68169
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ],
+        [
+          70162,
+          73250
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+aut_order+all_basic_scalar_fields": {
+      "features": [
+        "class",
+        "aut_order",
+        "n_points",
+        "n_lines",
+        "n_eckardt",
+        "n_tritangents_total",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit",
+        "n_triangles",
+        "n_stars",
+        "n_sixers"
+      ],
+      "n_distinct_signatures": 30,
+      "n_collision_groups": 5,
+      "largest_collision_group": 3,
+      "collision_groups": [
+        [
+          67928,
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+aut_order+all_basic_scalar_fields+aut_point_action_profile": {
+      "features": [
+        "class",
+        "aut_order",
+        "n_points",
+        "n_lines",
+        "n_eckardt",
+        "n_tritangents_total",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit",
+        "n_triangles",
+        "n_stars",
+        "n_sixers",
+        "aut_point_action_profile"
+      ],
+      "n_distinct_signatures": 31,
+      "n_collision_groups": 5,
+      "largest_collision_group": 2,
+      "collision_groups": [
+        [
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "class+aut_order+all_basic_scalar_fields+aut_point_action_profile+line_incidence_profile": {
+      "features": [
+        "class",
+        "aut_order",
+        "n_points",
+        "n_lines",
+        "n_eckardt",
+        "n_tritangents_total",
+        "n_tritangents_split",
+        "n_tritangents_nonsplit",
+        "n_triangles",
+        "n_stars",
+        "n_sixers",
+        "aut_point_action_profile",
+        "line_incidence_profile"
+      ],
+      "n_distinct_signatures": 31,
+      "n_collision_groups": 5,
+      "largest_collision_group": 2,
+      "collision_groups": [
+        [
+          68105,
+          68109
+        ],
+        [
+          68185,
+          68189
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "npoints_marginal_histogram_alone": {
+      "features": [
+        "npoints_marginal_histogram"
+      ],
+      "n_distinct_signatures": 35,
+      "n_collision_groups": 1,
+      "largest_collision_group": 2,
+      "collision_groups": [
+        [
+          68105,
+          72226
+        ]
+      ]
+    },
+    "nlines_marginal_histogram_alone": {
+      "features": [
+        "nlines_marginal_histogram"
+      ],
+      "n_distinct_signatures": 21,
+      "n_collision_groups": 7,
+      "largest_collision_group": 6,
+      "collision_groups": [
+        [
+          67176,
+          68185,
+          68189,
+          70162,
+          70178,
+          73250
+        ],
+        [
+          66904,
+          67928,
+          68105,
+          68109
+        ],
+        [
+          67145,
+          68169,
+          70193,
+          72226
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ],
+        [
+          70192,
+          78091
+        ]
+      ]
+    },
+    "npoints_marginal+nlines_marginal_histograms": {
+      "features": [
+        "npoints_marginal_histogram",
+        "nlines_marginal_histogram"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "class+npoints_marginal_histogram": {
+      "features": [
+        "class",
+        "npoints_marginal_histogram"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "class+nlines_marginal_histogram": {
+      "features": [
+        "class",
+        "nlines_marginal_histogram"
+      ],
+      "n_distinct_signatures": 23,
+      "n_collision_groups": 9,
+      "largest_collision_group": 4,
+      "collision_groups": [
+        [
+          66904,
+          67928,
+          68105,
+          68109
+        ],
+        [
+          67176,
+          68185,
+          68189,
+          70178
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          67145,
+          68169
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ],
+        [
+          70162,
+          73250
+        ],
+        [
+          70192,
+          78091
+        ],
+        [
+          70193,
+          72226
+        ]
+      ]
+    },
+    "aut_order+npoints_marginal_histogram": {
+      "features": [
+        "aut_order",
+        "npoints_marginal_histogram"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "npoints_marginal_histogram+count_(0,3)": {
+      "features": [
+        "npoints_marginal_histogram",
+        "count_(0,3)"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "npoints_marginal_histogram+n_lines": {
+      "features": [
+        "npoints_marginal_histogram",
+        "n_lines"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "npoints_marginal_histogram+n_tritangents_nonsplit": {
+      "features": [
+        "npoints_marginal_histogram",
+        "n_tritangents_nonsplit"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "class+aut_order+npoints_marginal_histogram": {
+      "features": [
+        "class",
+        "aut_order",
+        "npoints_marginal_histogram"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "count_(0,3)_alone": {
+      "features": [
+        "count_(0,3)"
+      ],
+      "n_distinct_signatures": 7,
+      "n_collision_groups": 6,
+      "largest_collision_group": 14,
+      "collision_groups": [
+        [
+          66880,
+          66881,
+          66882,
+          66891,
+          66912,
+          66913,
+          66920,
+          66921,
+          67144,
+          67176,
+          67194,
+          67195,
+          67920,
+          69968
+        ],
+        [
+          68109,
+          68121,
+          68125,
+          68173,
+          68189,
+          69936,
+          78091
+        ],
+        [
+          67928,
+          70179,
+          70192,
+          73248,
+          73250
+        ],
+        [
+          68105,
+          68169,
+          68185,
+          70178,
+          70193
+        ],
+        [
+          66904,
+          72226
+        ],
+        [
+          67145,
+          69969
+        ]
+      ]
+    },
+    "class+count_(0,3)": {
+      "features": [
+        "class",
+        "count_(0,3)"
+      ],
+      "n_distinct_signatures": 31,
+      "n_collision_groups": 5,
+      "largest_collision_group": 2,
+      "collision_groups": [
+        [
+          66882,
+          67920
+        ],
+        [
+          66913,
+          66920
+        ],
+        [
+          67928,
+          70192
+        ],
+        [
+          68109,
+          78091
+        ],
+        [
+          68185,
+          70178
+        ]
+      ]
+    },
+    "aut_order+count_(0,3)": {
+      "features": [
+        "aut_order",
+        "count_(0,3)"
+      ],
+      "n_distinct_signatures": 18,
+      "n_collision_groups": 11,
+      "largest_collision_group": 5,
+      "collision_groups": [
+        [
+          68109,
+          68121,
+          68125,
+          68173,
+          68189
+        ],
+        [
+          70179,
+          70192,
+          73248,
+          73250
+        ],
+        [
+          66920,
+          66921,
+          67176
+        ],
+        [
+          68105,
+          68169,
+          68185
+        ],
+        [
+          66881,
+          66891
+        ],
+        [
+          66912,
+          66913
+        ],
+        [
+          67144,
+          69968
+        ],
+        [
+          67145,
+          69969
+        ],
+        [
+          67194,
+          67195
+        ],
+        [
+          69936,
+          78091
+        ],
+        [
+          70178,
+          70193
+        ]
+      ]
+    },
+    "class+aut_order+count_(0,3)": {
+      "features": [
+        "class",
+        "aut_order",
+        "count_(0,3)"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "class+aut_order+npoints_hist_count_4": {
+      "features": [
+        "class",
+        "aut_order",
+        "npoints_hist_count_4"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    },
+    "class+aut_order+npoints_hist_count_3": {
+      "features": [
+        "class",
+        "aut_order",
+        "npoints_hist_count_3"
+      ],
+      "n_distinct_signatures": 36,
+      "n_collision_groups": 0,
+      "largest_collision_group": 1,
+      "collision_groups": []
+    }
+  },
+  "recorded_table_check": {
+    "description": "Recomputation of the eight 'separation' entries stored in output/q2_geometric_fingerprints.json.",
+    "n_entries": 8,
+    "all_n_distinct_match": true,
+    "all_collision_groups_match": true,
+    "all_match": true,
+    "details": {
+      "(n_points,n_lines)": {
+        "recorded_n_distinct": 15,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 9
+      },
+      "(n_points,n_lines,n_eckardt,n_split,n_nonsplit)": {
+        "recorded_n_distinct": 20,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 10
+      },
+      "aut_point_action_profile": {
+        "recorded_n_distinct": 26,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 5
+      },
+      "class_alone": {
+        "recorded_n_distinct": 18,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 11
+      },
+      "class_and_aut_order": {
+        "recorded_n_distinct": 30,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 5
+      },
+      "line_incidence_profile": {
+        "recorded_n_distinct": 18,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 8
+      },
+      "tangent_profile": {
+        "recorded_n_distinct": 36,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 0
+      },
+      "tangent_profile_plus_class_aut": {
+        "recorded_n_distinct": 36,
+        "matches_recorded_n_distinct": true,
+        "matches_recorded_collision_groups": true,
+        "recorded_collision_groups_count": 0
+      }
+    }
+  },
+  "residual_class_aut_collision_groups": [
+    {
+      "group": "C13/2",
+      "class": "C13",
+      "aut_order": 2,
+      "reps": [
+        68185,
+        68189
+      ],
+      "n_members": 2,
+      "all_basic_scalar_fields_constant_within_group": true,
+      "differing_basic_scalar_fields": [],
+      "aut_point_action_profile_identical": true,
+      "line_incidence_profile_identical": true,
+      "tangent_profiles": {
+        "68185": {
+          "tangent_profile_id": 3,
+          "type_counts": {
+            "(0,1)": 1,
+            "(0,2)": 1,
+            "(0,3)": 3
+          },
+          "nlines_marginal_histogram": {
+            "0": 5
+          },
+          "npoints_marginal_histogram": {
+            "1": 1,
+            "2": 1,
+            "3": 3
+          }
+        },
+        "68189": {
+          "tangent_profile_id": 4,
+          "type_counts": {
+            "(0,1)": 1,
+            "(0,2)": 2,
+            "(0,3)": 1,
+            "(0,4)": 1
+          },
+          "nlines_marginal_histogram": {
+            "0": 5
+          },
+          "npoints_marginal_histogram": {
+            "1": 1,
+            "2": 2,
+            "3": 1,
+            "4": 1
+          }
+        }
+      },
+      "tangent_types_differing": {
+        "(0,2)": {
+          "68185": 1,
+          "68189": 2
+        },
+        "(0,3)": {
+          "68185": 3,
+          "68189": 1
+        },
+        "(0,4)": {
+          "68185": 0,
+          "68189": 1
+        }
+      },
+      "pairwise_deltas": [
+        {
+          "from": 68185,
+          "to": 68189,
+          "delta": {
+            "(0,2)": 1,
+            "(0,3)": -2,
+            "(0,4)": 1
+          }
+        }
+      ],
+      "marginals": {
+        "nlines_histogram_identical_within_group": true,
+        "nlines_histogram_separates_group": false,
+        "npoints_histogram_identical_within_group": false,
+        "npoints_histogram_separates_group": true
+      },
+      "single_scalars_that_separate_this_group": {
+        "count_(0,2)": {
+          "68185": 1,
+          "68189": 2
+        },
+        "count_(0,3)": {
+          "68185": 3,
+          "68189": 1
+        },
+        "count_(0,4)": {
+          "68185": 0,
+          "68189": 1
+        },
+        "npoints_hist_count_2": {
+          "68185": 1,
+          "68189": 2
+        },
+        "npoints_hist_count_3": {
+          "68185": 3,
+          "68189": 1
+        },
+        "npoints_hist_count_4": {
+          "68185": 0,
+          "68189": 1
+        }
+      },
+      "interpretation": "All 5 points are line-free (nlines histogram {0:5} in both). 68185 = (0,1)^1 (0,2)^1 (0,3)^3; 68189 = (0,1)^1 (0,2)^2 (0,3)^1 (0,4)^1. 68189 trades two (0,3) points for one (0,2) and one (0,4): it has a point with 4 rational points in its tangent plane, 68185 has none. count_(0,2) 1 vs 2, count_(0,3) 3 vs 1, count_(0,4) 0 vs 1."
+    },
+    {
+      "group": "C14/1",
+      "class": "C14",
+      "aut_order": 1,
+      "reps": [
+        70193,
+        72226
+      ],
+      "n_members": 2,
+      "all_basic_scalar_fields_constant_within_group": true,
+      "differing_basic_scalar_fields": [],
+      "aut_point_action_profile_identical": true,
+      "line_incidence_profile_identical": true,
+      "tangent_profiles": {
+        "70193": {
+          "tangent_profile_id": 19,
+          "type_counts": {
+            "(0,2)": 3,
+            "(0,3)": 3,
+            "(0,4)": 1
+          },
+          "nlines_marginal_histogram": {
+            "0": 7
+          },
+          "npoints_marginal_histogram": {
+            "2": 3,
+            "3": 3,
+            "4": 1
+          }
+        },
+        "72226": {
+          "tangent_profile_id": 15,
+          "type_counts": {
+            "(0,2)": 1,
+            "(0,3)": 4,
+            "(0,4)": 2
+          },
+          "nlines_marginal_histogram": {
+            "0": 7
+          },
+          "npoints_marginal_histogram": {
+            "2": 1,
+            "3": 4,
+            "4": 2
+          }
+        }
+      },
+      "tangent_types_differing": {
+        "(0,2)": {
+          "70193": 3,
+          "72226": 1
+        },
+        "(0,3)": {
+          "70193": 3,
+          "72226": 4
+        },
+        "(0,4)": {
+          "70193": 1,
+          "72226": 2
+        }
+      },
+      "pairwise_deltas": [
+        {
+          "from": 70193,
+          "to": 72226,
+          "delta": {
+            "(0,2)": -2,
+            "(0,3)": 1,
+            "(0,4)": 1
+          }
+        }
+      ],
+      "marginals": {
+        "nlines_histogram_identical_within_group": true,
+        "nlines_histogram_separates_group": false,
+        "npoints_histogram_identical_within_group": false,
+        "npoints_histogram_separates_group": true
+      },
+      "single_scalars_that_separate_this_group": {
+        "count_(0,2)": {
+          "70193": 3,
+          "72226": 1
+        },
+        "count_(0,3)": {
+          "70193": 3,
+          "72226": 4
+        },
+        "count_(0,4)": {
+          "70193": 1,
+          "72226": 2
+        },
+        "npoints_hist_count_2": {
+          "70193": 3,
+          "72226": 1
+        },
+        "npoints_hist_count_3": {
+          "70193": 3,
+          "72226": 4
+        },
+        "npoints_hist_count_4": {
+          "70193": 1,
+          "72226": 2
+        }
+      },
+      "interpretation": "All 7 points are line-free (nlines histogram {0:7} in both) and there are no rational tritangents. 70193 = (0,2)^3 (0,3)^3 (0,4)^1; 72226 = (0,2)^1 (0,3)^4 (0,4)^2. 72226 trades two (0,2) points for one (0,3) and one (0,4). count_(0,2) 3 vs 1, count_(0,3) 3 vs 4, count_(0,4) 1 vs 2."
+    },
+    {
+      "group": "C15/1",
+      "class": "C15",
+      "aut_order": 1,
+      "reps": [
+        69936,
+        73248
+      ],
+      "n_members": 2,
+      "all_basic_scalar_fields_constant_within_group": true,
+      "differing_basic_scalar_fields": [],
+      "aut_point_action_profile_identical": true,
+      "line_incidence_profile_identical": true,
+      "tangent_profiles": {
+        "69936": {
+          "tangent_profile_id": 20,
+          "type_counts": {
+            "(0,3)": 1,
+            "(0,4)": 2,
+            "(1,4)": 2,
+            "(1,5)": 4
+          },
+          "nlines_marginal_histogram": {
+            "0": 3,
+            "1": 6
+          },
+          "npoints_marginal_histogram": {
+            "3": 1,
+            "4": 4,
+            "5": 4
+          }
+        },
+        "73248": {
+          "tangent_profile_id": 24,
+          "type_counts": {
+            "(0,3)": 2,
+            "(0,4)": 1,
+            "(1,4)": 4,
+            "(1,5)": 2
+          },
+          "nlines_marginal_histogram": {
+            "0": 3,
+            "1": 6
+          },
+          "npoints_marginal_histogram": {
+            "3": 2,
+            "4": 5,
+            "5": 2
+          }
+        }
+      },
+      "tangent_types_differing": {
+        "(0,3)": {
+          "69936": 1,
+          "73248": 2
+        },
+        "(0,4)": {
+          "69936": 2,
+          "73248": 1
+        },
+        "(1,4)": {
+          "69936": 2,
+          "73248": 4
+        },
+        "(1,5)": {
+          "69936": 4,
+          "73248": 2
+        }
+      },
+      "pairwise_deltas": [
+        {
+          "from": 69936,
+          "to": 73248,
+          "delta": {
+            "(0,3)": 1,
+            "(0,4)": -1,
+            "(1,4)": 2,
+            "(1,5)": -2
+          }
+        }
+      ],
+      "marginals": {
+        "nlines_histogram_identical_within_group": true,
+        "nlines_histogram_separates_group": false,
+        "npoints_histogram_identical_within_group": false,
+        "npoints_histogram_separates_group": true
+      },
+      "single_scalars_that_separate_this_group": {
+        "count_(0,3)": {
+          "69936": 1,
+          "73248": 2
+        },
+        "count_(0,4)": {
+          "69936": 2,
+          "73248": 1
+        },
+        "count_(1,4)": {
+          "69936": 2,
+          "73248": 4
+        },
+        "count_(1,5)": {
+          "69936": 4,
+          "73248": 2
+        },
+        "npoints_hist_count_3": {
+          "69936": 1,
+          "73248": 2
+        },
+        "npoints_hist_count_4": {
+          "69936": 4,
+          "73248": 5
+        },
+        "npoints_hist_count_5": {
+          "69936": 4,
+          "73248": 2
+        }
+      },
+      "interpretation": "Two rational lines, 9 points; both have nlines histogram {0:3, 1:6}. 69936 = (0,3)^1 (0,4)^2 (1,4)^2 (1,5)^4; 73248 = (0,3)^2 (0,4)^1 (1,4)^4 (1,5)^2. 69936 -> 73248 moves two (1,5) points to (1,4) and one (0,4) point to (0,3) (each moved point loses one rational tangent-plane point; total point incidences 39 -> 36). count_(1,5) 4 vs 2, count_(1,4) 2 vs 4, count_(0,3) 1 vs 2, count_(0,4) 2 vs 1."
+    },
+    {
+      "group": "C20/1",
+      "class": "C20",
+      "aut_order": 1,
+      "reps": [
+        70192,
+        78091
+      ],
+      "n_members": 2,
+      "all_basic_scalar_fields_constant_within_group": true,
+      "differing_basic_scalar_fields": [],
+      "aut_point_action_profile_identical": true,
+      "line_incidence_profile_identical": true,
+      "tangent_profiles": {
+        "70192": {
+          "tangent_profile_id": 12,
+          "type_counts": {
+            "(0,2)": 1,
+            "(0,3)": 2,
+            "(1,4)": 3,
+            "(1,5)": 1
+          },
+          "nlines_marginal_histogram": {
+            "0": 3,
+            "1": 4
+          },
+          "npoints_marginal_histogram": {
+            "2": 1,
+            "3": 2,
+            "4": 3,
+            "5": 1
+          }
+        },
+        "78091": {
+          "tangent_profile_id": 21,
+          "type_counts": {
+            "(0,3)": 1,
+            "(0,4)": 2,
+            "(1,4)": 3,
+            "(1,5)": 1
+          },
+          "nlines_marginal_histogram": {
+            "0": 3,
+            "1": 4
+          },
+          "npoints_marginal_histogram": {
+            "3": 1,
+            "4": 5,
+            "5": 1
+          }
+        }
+      },
+      "tangent_types_differing": {
+        "(0,2)": {
+          "70192": 1,
+          "78091": 0
+        },
+        "(0,3)": {
+          "70192": 2,
+          "78091": 1
+        },
+        "(0,4)": {
+          "70192": 0,
+          "78091": 2
+        }
+      },
+      "pairwise_deltas": [
+        {
+          "from": 70192,
+          "to": 78091,
+          "delta": {
+            "(0,2)": -1,
+            "(0,3)": -1,
+            "(0,4)": 2
+          }
+        }
+      ],
+      "marginals": {
+        "nlines_histogram_identical_within_group": true,
+        "nlines_histogram_separates_group": false,
+        "npoints_histogram_identical_within_group": false,
+        "npoints_histogram_separates_group": true
+      },
+      "single_scalars_that_separate_this_group": {
+        "count_(0,2)": {
+          "70192": 1,
+          "78091": 0
+        },
+        "count_(0,3)": {
+          "70192": 2,
+          "78091": 1
+        },
+        "count_(0,4)": {
+          "70192": 0,
+          "78091": 2
+        },
+        "npoints_hist_count_2": {
+          "70192": 1,
+          "78091": 0
+        },
+        "npoints_hist_count_3": {
+          "70192": 2,
+          "78091": 1
+        },
+        "npoints_hist_count_4": {
+          "70192": 3,
+          "78091": 5
+        }
+      },
+      "interpretation": "One rational line, 7 points; the line-point types agree: (1,4)^3 (1,5)^1 in both. The difference is on the 3 line-free points: 70192 has (0,2)^1 (0,3)^2, 78091 has (0,3)^1 (0,4)^2. 78091 trades one (0,2) and one (0,3) for two (0,4). count_(0,2) 1 vs 0, count_(0,3) 2 vs 1, count_(0,4) 0 vs 2 (total point incidences 25 vs 28)."
+    },
+    {
+      "group": "C20/2",
+      "class": "C20",
+      "aut_order": 2,
+      "reps": [
+        67928,
+        68105,
+        68109
+      ],
+      "n_members": 3,
+      "all_basic_scalar_fields_constant_within_group": true,
+      "differing_basic_scalar_fields": [],
+      "aut_point_action_profile_identical": false,
+      "line_incidence_profile_identical": true,
+      "tangent_profiles": {
+        "67928": {
+          "tangent_profile_id": 10,
+          "type_counts": {
+            "(0,2)": 1,
+            "(0,3)": 2,
+            "(0,4)": 1,
+            "(1,3)": 1,
+            "(1,5)": 2
+          },
+          "nlines_marginal_histogram": {
+            "0": 4,
+            "1": 3
+          },
+          "npoints_marginal_histogram": {
+            "2": 1,
+            "3": 3,
+            "4": 1,
+            "5": 2
+          }
+        },
+        "68105": {
+          "tangent_profile_id": 14,
+          "type_counts": {
+            "(0,2)": 1,
+            "(0,3)": 3,
+            "(1,3)": 1,
+            "(1,4)": 2
+          },
+          "nlines_marginal_histogram": {
+            "0": 4,
+            "1": 3
+          },
+          "npoints_marginal_histogram": {
+            "2": 1,
+            "3": 4,
+            "4": 2
+          }
+        },
+        "68109": {
+          "tangent_profile_id": 16,
+          "type_counts": {
+            "(0,2)": 2,
+            "(0,3)": 1,
+            "(0,4)": 1,
+            "(1,3)": 1,
+            "(1,4)": 2
+          },
+          "nlines_marginal_histogram": {
+            "0": 4,
+            "1": 3
+          },
+          "npoints_marginal_histogram": {
+            "2": 2,
+            "3": 2,
+            "4": 3
+          }
+        }
+      },
+      "tangent_types_differing": {
+        "(0,2)": {
+          "67928": 1,
+          "68105": 1,
+          "68109": 2
+        },
+        "(0,3)": {
+          "67928": 2,
+          "68105": 3,
+          "68109": 1
+        },
+        "(0,4)": {
+          "67928": 1,
+          "68105": 0,
+          "68109": 1
+        },
+        "(1,4)": {
+          "67928": 0,
+          "68105": 2,
+          "68109": 2
+        },
+        "(1,5)": {
+          "67928": 2,
+          "68105": 0,
+          "68109": 0
+        }
+      },
+      "pairwise_deltas": [
+        {
+          "from": 67928,
+          "to": 68105,
+          "delta": {
+            "(0,3)": 1,
+            "(0,4)": -1,
+            "(1,4)": 2,
+            "(1,5)": -2
+          }
+        },
+        {
+          "from": 67928,
+          "to": 68109,
+          "delta": {
+            "(0,2)": 1,
+            "(0,3)": -1,
+            "(1,4)": 2,
+            "(1,5)": -2
+          }
+        },
+        {
+          "from": 68105,
+          "to": 68109,
+          "delta": {
+            "(0,2)": 1,
+            "(0,3)": -2,
+            "(0,4)": 1
+          }
+        }
+      ],
+      "marginals": {
+        "nlines_histogram_identical_within_group": true,
+        "nlines_histogram_separates_group": false,
+        "npoints_histogram_identical_within_group": false,
+        "npoints_histogram_separates_group": true
+      },
+      "single_scalars_that_separate_this_group": {
+        "count_(0,3)": {
+          "67928": 2,
+          "68105": 3,
+          "68109": 1
+        },
+        "npoints_hist_count_3": {
+          "67928": 3,
+          "68105": 4,
+          "68109": 2
+        },
+        "npoints_hist_count_4": {
+          "67928": 1,
+          "68105": 2,
+          "68109": 3
+        }
+      },
+      "interpretation": "One rational line, 7 points, Aut order 2; all three have nlines histogram {0:4, 1:3} and share (1,3)^1. 67928 = (0,2)^1 (0,3)^2 (0,4)^1 (1,3)^1 (1,5)^2; 68105 = (0,2)^1 (0,3)^3 (1,3)^1 (1,4)^2; 68109 = (0,2)^2 (0,3)^1 (0,4)^1 (1,3)^1 (1,4)^2. count_(0,3) = 2, 3, 1 separates all three with one scalar (also #points with |X(F2) cap T_P X| = 4: 1, 2, 3). Pairwise: 67928 -> 68105 is two (1,5) -> (1,4) plus one (0,4) -> (0,3) (the C15 trade); 67928 -> 68109 is two (1,5) -> (1,4) plus one (0,3) -> (0,2); 68105 -> 68109 is two (0,3) -> one (0,2) + one (0,4) (the C13 trade). The Aut action profile splits 67928 (cycle type 2 1^5) from 68105/68109 (2^2 1^3) but not 68105 from 68109.",
+      "aut_point_action_profile_by_rep": {
+        "67928": {
+          "1 1 1 1 1 1 1": 1,
+          "2 1 1 1 1 1": 1
+        },
+        "68105": {
+          "1 1 1 1 1 1 1": 1,
+          "2 2 1 1 1": 1
+        },
+        "68109": {
+          "1 1 1 1 1 1 1": 1,
+          "2 2 1 1 1": 1
+        }
+      }
+    }
+  ],
+  "marginal_histogram_analysis": {
+    "nlines_marginal_histogram": {
+      "definition": "histogram over P in X(F2) of nlines(T_P) = # F2-lines of X contained in T_P X (first-coordinate marginal of the tangent profile)",
+      "n_distinct_histograms": 21,
+      "collision_groups": [
+        [
+          67176,
+          68185,
+          68189,
+          70162,
+          70178,
+          73250
+        ],
+        [
+          66904,
+          67928,
+          68105,
+          68109
+        ],
+        [
+          67145,
+          68169,
+          70193,
+          72226
+        ],
+        [
+          67144,
+          68173
+        ],
+        [
+          69936,
+          73248
+        ],
+        [
+          69969,
+          70179
+        ],
+        [
+          70192,
+          78091
+        ]
+      ],
+      "collision_details": [
+        {
+          "reps": [
+            67176,
+            68185,
+            68189,
+            70162,
+            70178,
+            73250
+          ],
+          "shared_histogram": {
+            "0": 5
+          }
+        },
+        {
+          "reps": [
+            66904,
+            67928,
+            68105,
+            68109
+          ],
+          "shared_histogram": {
+            "0": 4,
+            "1": 3
+          }
+        },
+        {
+          "reps": [
+            67145,
+            68169,
+            70193,
+            72226
+          ],
+          "shared_histogram": {
+            "0": 7
+          }
+        },
+        {
+          "reps": [
+            67144,
+            68173
+          ],
+          "shared_histogram": {
+            "0": 3
+          }
+        },
+        {
+          "reps": [
+            69936,
+            73248
+          ],
+          "shared_histogram": {
+            "0": 3,
+            "1": 6
+          }
+        },
+        {
+          "reps": [
+            69969,
+            70179
+          ],
+          "shared_histogram": {
+            "0": 6,
+            "1": 3
+          }
+        },
+        {
+          "reps": [
+            70192,
+            78091
+          ],
+          "shared_histogram": {
+            "0": 3,
+            "1": 4
+          }
+        }
+      ],
+      "separates_all_36": false,
+      "separates_every_residual_class_aut_group": false,
+      "constant_within_each_residual_group": true,
+      "class_plus_this_histogram_n_distinct": 23,
+      "verdict": "Not enough: only 21/36 distinct histograms, and it is identical within every residual (class,aut_order) group. Class+nlines histogram still only 23/36."
+    },
+    "npoints_marginal_histogram": {
+      "definition": "histogram over P in X(F2) of npoints(T_P) = # F2-points of X in T_P X (second-coordinate marginal of the tangent profile)",
+      "n_distinct_histograms": 35,
+      "collision_groups": [
+        [
+          68105,
+          72226
+        ]
+      ],
+      "collision_details": [
+        {
+          "reps": [
+            68105,
+            72226
+          ],
+          "shared_histogram": {
+            "2": 1,
+            "3": 4,
+            "4": 2
+          }
+        }
+      ],
+      "separates_all_36": false,
+      "separates_every_residual_class_aut_group": true,
+      "constant_within_each_residual_group": false,
+      "verdict": "Almost enough: 35/36 distinct histograms and it separates every residual (class,aut_order) group. The only collision is 68105 (C20, aut 2) vs 72226 (C14, aut 1), both with {2:1, 3:4, 4:2}; any of class, aut_order, n_lines, n_tritangents_nonsplit or count_(0,3) splits that pair."
+    },
+    "combined_marginals": {
+      "n_distinct": 36,
+      "verdict": "The pair (npoints marginal histogram, nlines marginal histogram) is a complete invariant: 36/36."
+    },
+    "npoints_histogram_plus_one_scalar": {
+      "class": 36,
+      "aut_order": 36,
+      "n_lines": 36,
+      "n_tritangents_nonsplit": 36,
+      "count_(0,3)": 36
+    }
+  },
+  "single_scalar_analysis": {
+    "question": "Does one scalar split all five residual (class,aut_order) groups?",
+    "features_that_separate_all_five_residual_groups": [
+      "count_(0,3)",
+      "npoints_hist_count_3",
+      "npoints_hist_count_4"
+    ],
+    "feature_vs_residual_group_matrix": {
+      "count_(0,1)": {
+        "varies_in": [],
+        "separates": []
+      },
+      "count_(0,2)": {
+        "varies_in": [
+          "C13/2",
+          "C14/1",
+          "C20/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C13/2",
+          "C14/1",
+          "C20/1"
+        ]
+      },
+      "count_(0,3)": {
+        "varies_in": [
+          "C13/2",
+          "C14/1",
+          "C15/1",
+          "C20/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C13/2",
+          "C14/1",
+          "C15/1",
+          "C20/1",
+          "C20/2"
+        ]
+      },
+      "count_(0,4)": {
+        "varies_in": [
+          "C13/2",
+          "C14/1",
+          "C15/1",
+          "C20/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C13/2",
+          "C14/1",
+          "C15/1",
+          "C20/1"
+        ]
+      },
+      "count_(1,3)": {
+        "varies_in": [],
+        "separates": []
+      },
+      "count_(1,4)": {
+        "varies_in": [
+          "C15/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C15/1"
+        ]
+      },
+      "count_(1,5)": {
+        "varies_in": [
+          "C15/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C15/1"
+        ]
+      },
+      "count_(3,6)": {
+        "varies_in": [],
+        "separates": []
+      },
+      "count_(3,7)": {
+        "varies_in": [],
+        "separates": []
+      },
+      "npoints_hist_count_1": {
+        "varies_in": [],
+        "separates": []
+      },
+      "npoints_hist_count_2": {
+        "varies_in": [
+          "C13/2",
+          "C14/1",
+          "C20/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C13/2",
+          "C14/1",
+          "C20/1"
+        ]
+      },
+      "npoints_hist_count_3": {
+        "varies_in": [
+          "C13/2",
+          "C14/1",
+          "C15/1",
+          "C20/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C13/2",
+          "C14/1",
+          "C15/1",
+          "C20/1",
+          "C20/2"
+        ]
+      },
+      "npoints_hist_count_4": {
+        "varies_in": [
+          "C13/2",
+          "C14/1",
+          "C15/1",
+          "C20/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C13/2",
+          "C14/1",
+          "C15/1",
+          "C20/1",
+          "C20/2"
+        ]
+      },
+      "npoints_hist_count_5": {
+        "varies_in": [
+          "C15/1",
+          "C20/2"
+        ],
+        "separates": [
+          "C15/1"
+        ]
+      },
+      "npoints_hist_count_6": {
+        "varies_in": [],
+        "separates": []
+      },
+      "npoints_hist_count_7": {
+        "varies_in": [],
+        "separates": []
+      },
+      "nlines_hist_count_0": {
+        "varies_in": [],
+        "separates": []
+      },
+      "nlines_hist_count_1": {
+        "varies_in": [],
+        "separates": []
+      },
+      "nlines_hist_count_3": {
+        "varies_in": [],
+        "separates": []
+      }
+    },
+    "values_by_group": {
+      "count_(0,3)": {
+        "C13/2": {
+          "68185": 3,
+          "68189": 1
+        },
+        "C14/1": {
+          "70193": 3,
+          "72226": 4
+        },
+        "C15/1": {
+          "69936": 1,
+          "73248": 2
+        },
+        "C20/1": {
+          "70192": 2,
+          "78091": 1
+        },
+        "C20/2": {
+          "67928": 2,
+          "68105": 3,
+          "68109": 1
+        }
+      },
+      "npoints_hist_count_3": {
+        "C13/2": {
+          "68185": 3,
+          "68189": 1
+        },
+        "C14/1": {
+          "70193": 3,
+          "72226": 4
+        },
+        "C15/1": {
+          "69936": 1,
+          "73248": 2
+        },
+        "C20/1": {
+          "70192": 2,
+          "78091": 1
+        },
+        "C20/2": {
+          "67928": 3,
+          "68105": 4,
+          "68109": 2
+        }
+      },
+      "npoints_hist_count_4": {
+        "C13/2": {
+          "68185": 0,
+          "68189": 1
+        },
+        "C14/1": {
+          "70193": 1,
+          "72226": 2
+        },
+        "C15/1": {
+          "69936": 4,
+          "73248": 5
+        },
+        "C20/1": {
+          "70192": 3,
+          "78091": 5
+        },
+        "C20/2": {
+          "67928": 1,
+          "68105": 2,
+          "68109": 3
+        }
+      }
+    },
+    "basic_scalar_counts_are_constant_within_each_residual_group": true,
+    "note": "Every basic scalar field (n_points, n_lines, n_eckardt, all n_tritangents_* counts, n_triangles, n_stars, n_sixers) and aut_order is constant within each residual group; so no function of those scalars can resolve any of the five groups. The residual differences live only in the joint tangent profile (tangent-type counts / npoints marginal)."
+  },
+  "aggregate_scalar_analysis": {
+    "sum_over_P_of_npoints_in_T_P": {
+      "definition": "sum_{P in X(F2)} |X(F2) cap T_P X| = sum of (second coordinate * multiplicity)",
+      "n_distinct_values": 19,
+      "values_by_residual_group": {
+        "C13/2": {
+          "68185": 12,
+          "68189": 12
+        },
+        "C14/1": {
+          "70193": 19,
+          "72226": 22
+        },
+        "C15/1": {
+          "69936": 39,
+          "73248": 36
+        },
+        "C20/1": {
+          "70192": 25,
+          "78091": 28
+        },
+        "C20/2": {
+          "67928": 25,
+          "68105": 22,
+          "68109": 22
+        }
+      },
+      "note": "Separates C14/1 (19 vs 22), C15/1 (39 vs 36) and C20/1 (25 vs 28), but not C13/2 (12 = 12) and only partly C20/2 (25, 22, 22)."
+    },
+    "sum_over_P_of_nlines_in_T_P": {
+      "definition": "sum_{P in X(F2)} #(F2-lines of X in T_P X) = sum of (first coordinate * multiplicity); note a line in T_P need not pass through P, so this is not 3*n_lines (the file's incidence_double_count check uses line_incidence_profile, i.e. lines through P, instead)",
+      "n_distinct_values": 11,
+      "values_by_residual_group": {
+        "C13/2": {
+          "68185": 0,
+          "68189": 0
+        },
+        "C14/1": {
+          "70193": 0,
+          "72226": 0
+        },
+        "C15/1": {
+          "69936": 6,
+          "73248": 6
+        },
+        "C20/1": {
+          "70192": 4,
+          "78091": 4
+        },
+        "C20/2": {
+          "67928": 3,
+          "68105": 3,
+          "68109": 3
+        }
+      },
+      "note": "Constant within every residual group (as expected from the nlines marginal)."
+    }
+  },
+  "five_tuple_analysis": {
+    "combination": [
+      "class",
+      "aut_order",
+      "n_eckardt",
+      "n_tritangents_split",
+      "n_tritangents_nonsplit"
+    ],
+    "n_distinct_signatures": 30,
+    "collision_groups": [
+      [
+        67928,
+        68105,
+        68109
+      ],
+      [
+        68185,
+        68189
+      ],
+      [
+        69936,
+        73248
+      ],
+      [
+        70192,
+        78091
+      ],
+      [
+        70193,
+        72226
+      ]
+    ],
+    "sufficient": false,
+    "why": "Same 30 distinct signatures and exactly the same five collision groups as (class, aut_order) alone: n_eckardt, n_tritangents_split and n_tritangents_nonsplit are constant within each residual group. In fact all nine basic scalar fields are.",
+    "refinements": {
+      "plus_aut_point_action_profile": {
+        "n_distinct": 31,
+        "collision_groups": [
+          [
+            68105,
+            68109
+          ],
+          [
+            68185,
+            68189
+          ],
+          [
+            69936,
+            73248
+          ],
+          [
+            70192,
+            78091
+          ],
+          [
+            70193,
+            72226
+          ]
+        ],
+        "note": "Splits 67928 off the C20/2 triple (its involution has cycle type 2 1^5 vs 2^2 1^3); still 31/36 and {68105,68109} remains."
+      },
+      "plus_line_incidence_profile": {
+        "n_distinct": 30,
+        "collision_groups": [
+          [
+            67928,
+            68105,
+            68109
+          ],
+          [
+            68185,
+            68189
+          ],
+          [
+            69936,
+            73248
+          ],
+          [
+            70192,
+            78091
+          ],
+          [
+            70193,
+            72226
+          ]
+        ],
+        "note": "No effect: line_incidence_profile is constant within every residual group (30/36)."
+      },
+      "plus_both_profiles": {
+        "n_distinct": 31,
+        "collision_groups": [
+          [
+            68105,
+            68109
+          ],
+          [
+            68185,
+            68189
+          ],
+          [
+            69936,
+            73248
+          ],
+          [
+            70192,
+            78091
+          ],
+          [
+            70193,
+            72226
+          ]
+        ],
+        "note": "Same as adding only aut_point_action_profile: 31/36."
+      },
+      "plus_all_basic_scalar_fields": {
+        "n_distinct": 30,
+        "note": "Still 30/36; no scalar count in the data refines the residual partition."
+      }
+    }
+  },
+  "feature_search": {
+    "method": "Exhaustive subset search over the stated candidate pools (not just greedy). A subset separates iff all 36 orbit reps get distinct tuples of its values. Minimality is relative to the candidate pool.",
+    "pool_definitions": {
+      "type_counts_only": {
+        "n_features": 9,
+        "features": [
+          "count_(0,1)",
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)",
+          "count_(1,4)",
+          "count_(1,5)",
+          "count_(3,6)",
+          "count_(3,7)"
+        ]
+      },
+      "basic_counts_only": {
+        "n_features": 9,
+        "features": [
+          "n_points",
+          "n_lines",
+          "n_eckardt",
+          "n_tritangents_total",
+          "n_tritangents_split",
+          "n_tritangents_nonsplit",
+          "n_triangles",
+          "n_stars",
+          "n_sixers"
+        ]
+      },
+      "type_counts_plus_basic_counts": {
+        "n_features": 18,
+        "features": [
+          "count_(0,1)",
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)",
+          "count_(1,4)",
+          "count_(1,5)",
+          "count_(3,6)",
+          "count_(3,7)",
+          "n_points",
+          "n_lines",
+          "n_eckardt",
+          "n_tritangents_total",
+          "n_tritangents_split",
+          "n_tritangents_nonsplit",
+          "n_triangles",
+          "n_stars",
+          "n_sixers"
+        ]
+      },
+      "type_counts_plus_basic_counts_plus_aut_order": {
+        "n_features": 19,
+        "features": [
+          "count_(0,1)",
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)",
+          "count_(1,4)",
+          "count_(1,5)",
+          "count_(3,6)",
+          "count_(3,7)",
+          "n_points",
+          "n_lines",
+          "n_eckardt",
+          "n_tritangents_total",
+          "n_tritangents_split",
+          "n_tritangents_nonsplit",
+          "n_triangles",
+          "n_stars",
+          "n_sixers",
+          "aut_order"
+        ]
+      },
+      "type_counts_plus_marginal_bucket_counts": {
+        "n_features": 19,
+        "features": [
+          "count_(0,1)",
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)",
+          "count_(1,4)",
+          "count_(1,5)",
+          "count_(3,6)",
+          "count_(3,7)",
+          "npoints_hist_count_1",
+          "npoints_hist_count_2",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4",
+          "npoints_hist_count_5",
+          "npoints_hist_count_6",
+          "npoints_hist_count_7",
+          "nlines_hist_count_0",
+          "nlines_hist_count_1",
+          "nlines_hist_count_3"
+        ]
+      },
+      "marginal_bucket_counts_only": {
+        "n_features": 10,
+        "features": [
+          "npoints_hist_count_1",
+          "npoints_hist_count_2",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4",
+          "npoints_hist_count_5",
+          "npoints_hist_count_6",
+          "npoints_hist_count_7",
+          "nlines_hist_count_0",
+          "nlines_hist_count_1",
+          "nlines_hist_count_3"
+        ]
+      },
+      "all_geometric_scalars": {
+        "n_features": 29,
+        "features": [
+          "count_(0,1)",
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)",
+          "count_(1,4)",
+          "count_(1,5)",
+          "count_(3,6)",
+          "count_(3,7)",
+          "n_points",
+          "n_lines",
+          "n_eckardt",
+          "n_tritangents_total",
+          "n_tritangents_split",
+          "n_tritangents_nonsplit",
+          "n_triangles",
+          "n_stars",
+          "n_sixers",
+          "aut_order",
+          "npoints_hist_count_1",
+          "npoints_hist_count_2",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4",
+          "npoints_hist_count_5",
+          "npoints_hist_count_6",
+          "npoints_hist_count_7",
+          "nlines_hist_count_0",
+          "nlines_hist_count_1",
+          "nlines_hist_count_3"
+        ]
+      },
+      "all_geometric_scalars_plus_class": {
+        "n_features": 30,
+        "features": [
+          "count_(0,1)",
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)",
+          "count_(1,4)",
+          "count_(1,5)",
+          "count_(3,6)",
+          "count_(3,7)",
+          "n_points",
+          "n_lines",
+          "n_eckardt",
+          "n_tritangents_total",
+          "n_tritangents_split",
+          "n_tritangents_nonsplit",
+          "n_triangles",
+          "n_stars",
+          "n_sixers",
+          "aut_order",
+          "npoints_hist_count_1",
+          "npoints_hist_count_2",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4",
+          "npoints_hist_count_5",
+          "npoints_hist_count_6",
+          "npoints_hist_count_7",
+          "nlines_hist_count_0",
+          "nlines_hist_count_1",
+          "nlines_hist_count_3",
+          "class"
+        ]
+      }
+    },
+    "results": {
+      "type_counts_only": {
+        "minimal_separating_size": 6,
+        "n_minimal_separating_sets": 2,
+        "minimal_sets": [
+          [
+            "count_(0,1)",
+            "count_(0,2)",
+            "count_(0,3)",
+            "count_(0,4)",
+            "count_(1,3)",
+            "count_(1,5)"
+          ],
+          [
+            "count_(0,1)",
+            "count_(0,2)",
+            "count_(0,3)",
+            "count_(0,4)",
+            "count_(1,5)",
+            "count_(3,7)"
+          ]
+        ]
+      },
+      "basic_counts_only": {
+        "minimal_separating_size": null,
+        "n_minimal_separating_sets": 0,
+        "minimal_sets": [],
+        "all_features_n_distinct": 20,
+        "note": "No subset of this pool separates all 36 orbits."
+      },
+      "type_counts_plus_basic_counts": {
+        "minimal_separating_size": 4,
+        "n_minimal_separating_sets": 1,
+        "minimal_sets": [
+          [
+            "count_(0,3)",
+            "count_(0,4)",
+            "count_(1,3)",
+            "n_points"
+          ]
+        ]
+      },
+      "type_counts_plus_basic_counts_plus_aut_order": {
+        "minimal_separating_size": 4,
+        "n_minimal_separating_sets": 6,
+        "minimal_sets": [
+          [
+            "count_(0,2)",
+            "count_(0,3)",
+            "n_points",
+            "aut_order"
+          ],
+          [
+            "count_(0,2)",
+            "count_(0,4)",
+            "n_points",
+            "aut_order"
+          ],
+          [
+            "count_(0,2)",
+            "count_(1,4)",
+            "n_points",
+            "aut_order"
+          ],
+          [
+            "count_(0,2)",
+            "count_(1,5)",
+            "n_points",
+            "aut_order"
+          ],
+          [
+            "count_(0,3)",
+            "count_(0,4)",
+            "count_(1,3)",
+            "n_points"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "n_lines",
+            "aut_order"
+          ]
+        ]
+      },
+      "type_counts_plus_marginal_bucket_counts": {
+        "minimal_separating_size": 4,
+        "n_minimal_separating_sets": 15,
+        "minimal_sets": [
+          [
+            "count_(0,1)",
+            "count_(1,5)",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,1)",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,1)",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,4)",
+            "count_(1,5)",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,4)",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,4)",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(1,5)",
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(1,5)",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(3,7)",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "npoints_hist_count_7",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0",
+            "nlines_hist_count_3"
+          ]
+        ]
+      },
+      "marginal_bucket_counts_only": {
+        "minimal_separating_size": 4,
+        "n_minimal_separating_sets": 6,
+        "minimal_sets": [
+          [
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "npoints_hist_count_7",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0",
+            "nlines_hist_count_3"
+          ]
+        ]
+      },
+      "all_geometric_scalars": {
+        "minimal_separating_size": 4,
+        "n_minimal_separating_sets": 125,
+        "minimal_sets": [
+          [
+            "count_(0,1)",
+            "count_(0,3)",
+            "n_points",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,1)",
+            "count_(1,5)",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,1)",
+            "n_points",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,1)",
+            "n_points",
+            "npoints_hist_count_3",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,1)",
+            "n_lines",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,1)",
+            "n_tritangents_total",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,1)",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,1)",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,2)",
+            "count_(0,3)",
+            "n_points",
+            "aut_order"
+          ],
+          [
+            "count_(0,2)",
+            "count_(0,4)",
+            "n_points",
+            "aut_order"
+          ],
+          [
+            "count_(0,2)",
+            "count_(0,4)",
+            "n_tritangents_total",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,2)",
+            "count_(1,4)",
+            "n_points",
+            "aut_order"
+          ],
+          [
+            "count_(0,2)",
+            "count_(1,5)",
+            "n_points",
+            "aut_order"
+          ],
+          [
+            "count_(0,2)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(0,2)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_4"
+          ],
+          [
+            "count_(0,2)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_5"
+          ],
+          [
+            "count_(0,2)",
+            "n_points",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,2)",
+            "n_points",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,2)",
+            "n_tritangents_total",
+            "aut_order",
+            "npoints_hist_count_4"
+          ],
+          [
+            "count_(0,2)",
+            "n_tritangents_total",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,2)",
+            "n_sixers",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,3)",
+            "count_(0,4)",
+            "count_(1,3)",
+            "n_points"
+          ],
+          [
+            "count_(0,3)",
+            "count_(0,4)",
+            "n_points",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(0,3)",
+            "count_(0,4)",
+            "n_points",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,3)",
+            "count_(0,4)",
+            "n_tritangents_total",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,3)",
+            "count_(0,4)",
+            "n_tritangents_nonsplit",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "n_lines",
+            "aut_order"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "n_lines",
+            "npoints_hist_count_4"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_2"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "aut_order",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "aut_order",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "npoints_hist_count_1",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,3)",
+            "n_points",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,3)",
+            "n_lines",
+            "n_tritangents_total",
+            "npoints_hist_count_4"
+          ],
+          [
+            "count_(0,3)",
+            "n_lines",
+            "n_tritangents_nonsplit",
+            "npoints_hist_count_4"
+          ],
+          [
+            "count_(0,3)",
+            "n_lines",
+            "aut_order",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,3)",
+            "n_tritangents_total",
+            "aut_order",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,3)",
+            "n_tritangents_total",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,3)",
+            "n_tritangents_nonsplit",
+            "aut_order",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,3)",
+            "n_tritangents_nonsplit",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,3)",
+            "n_sixers",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,3)",
+            "aut_order",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,4)",
+            "count_(1,3)",
+            "n_points",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(0,4)",
+            "count_(1,5)",
+            "n_tritangents_total",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(0,4)",
+            "count_(1,5)",
+            "n_tritangents_nonsplit",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(0,4)",
+            "count_(1,5)",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,4)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_2"
+          ],
+          [
+            "count_(0,4)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(0,4)",
+            "n_points",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,4)",
+            "n_points",
+            "npoints_hist_count_3",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,4)",
+            "n_lines",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,4)",
+            "n_tritangents_total",
+            "aut_order",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(0,4)",
+            "n_tritangents_total",
+            "npoints_hist_count_2",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,4)",
+            "n_tritangents_total",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5"
+          ],
+          [
+            "count_(0,4)",
+            "n_tritangents_total",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,4)",
+            "n_tritangents_total",
+            "npoints_hist_count_3",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,4)",
+            "n_tritangents_nonsplit",
+            "aut_order",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(0,4)",
+            "n_tritangents_nonsplit",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5"
+          ],
+          [
+            "count_(0,4)",
+            "n_tritangents_nonsplit",
+            "npoints_hist_count_3",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(0,4)",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(0,4)",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "count_(1,4)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_2"
+          ],
+          [
+            "count_(1,4)",
+            "aut_order",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(1,5)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_2"
+          ],
+          [
+            "count_(1,5)",
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_3"
+          ],
+          [
+            "count_(1,5)",
+            "n_tritangents_total",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4"
+          ],
+          [
+            "count_(1,5)",
+            "n_tritangents_nonsplit",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4"
+          ],
+          [
+            "count_(1,5)",
+            "aut_order",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(1,5)",
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(1,5)",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "count_(3,7)",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_points",
+            "n_lines",
+            "aut_order",
+            "npoints_hist_count_3"
+          ],
+          [
+            "n_points",
+            "n_lines",
+            "aut_order",
+            "npoints_hist_count_4"
+          ],
+          [
+            "n_points",
+            "n_sixers",
+            "aut_order",
+            "npoints_hist_count_3"
+          ],
+          [
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_2",
+            "npoints_hist_count_3"
+          ],
+          [
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_2",
+            "npoints_hist_count_4"
+          ],
+          [
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_2",
+            "npoints_hist_count_5"
+          ],
+          [
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5"
+          ],
+          [
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_3",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_points",
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_points",
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_points",
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_points",
+            "npoints_hist_count_2",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_points",
+            "npoints_hist_count_2",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_points",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_points",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_lines",
+            "n_tritangents_total",
+            "aut_order",
+            "npoints_hist_count_4"
+          ],
+          [
+            "n_lines",
+            "n_tritangents_nonsplit",
+            "aut_order",
+            "npoints_hist_count_4"
+          ],
+          [
+            "n_lines",
+            "aut_order",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_lines",
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_lines",
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_lines",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_eckardt",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_tritangents_total",
+            "aut_order",
+            "npoints_hist_count_2",
+            "npoints_hist_count_4"
+          ],
+          [
+            "n_tritangents_total",
+            "aut_order",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_tritangents_total",
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_tritangents_total",
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_tritangents_total",
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_tritangents_total",
+            "npoints_hist_count_2",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_tritangents_total",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "npoints_hist_count_5"
+          ],
+          [
+            "n_tritangents_total",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_tritangents_total",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_tritangents_split",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_tritangents_nonsplit",
+            "aut_order",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_tritangents_nonsplit",
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_tritangents_nonsplit",
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_tritangents_nonsplit",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "npoints_hist_count_5"
+          ],
+          [
+            "n_tritangents_nonsplit",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_1"
+          ],
+          [
+            "n_stars",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_sixers",
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_sixers",
+            "npoints_hist_count_2",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "n_sixers",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "aut_order",
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0"
+          ],
+          [
+            "aut_order",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "aut_order",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "aut_order",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_1",
+            "npoints_hist_count_3",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "npoints_hist_count_5",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "npoints_hist_count_7",
+            "nlines_hist_count_0"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0",
+            "nlines_hist_count_1"
+          ],
+          [
+            "npoints_hist_count_3",
+            "npoints_hist_count_4",
+            "nlines_hist_count_0",
+            "nlines_hist_count_3"
+          ]
+        ]
+      },
+      "all_geometric_scalars_plus_class": {
+        "minimal_separating_size": 3,
+        "n_minimal_separating_sets": 4,
+        "minimal_sets": [
+          [
+            "count_(0,3)",
+            "aut_order",
+            "class"
+          ],
+          [
+            "count_(0,3)",
+            "npoints_hist_count_4",
+            "class"
+          ],
+          [
+            "aut_order",
+            "npoints_hist_count_3",
+            "class"
+          ],
+          [
+            "aut_order",
+            "npoints_hist_count_4",
+            "class"
+          ]
+        ]
+      }
+    },
+    "recommended_sets": {
+      "with_class": {
+        "features": [
+          "class",
+          "aut_order",
+          "count_(0,3)"
+        ],
+        "n_distinct_signatures": 36,
+        "separates_all_36": true,
+        "minimal_size_in_all_geometric_scalars_plus_class": 3,
+        "note": "Smallest possible in the 30-feature pool: no 1- or 2-feature set separates 36. All 4 minimal 3-sets are listed under all_geometric_scalars_plus_class."
+      },
+      "without_class": {
+        "features": [
+          "aut_order",
+          "n_points",
+          "n_lines",
+          "count_(0,3)"
+        ],
+        "n_distinct_signatures": 36,
+        "separates_all_36": true,
+        "minimal_size_in_all_geometric_scalars": 4,
+        "note": "Class-free geometric set: |Aut|, #points, #lines and the number of points with tangent type (0,3). Minimum is 4 over the 29-feature pool."
+      },
+      "without_class_or_aut_order": {
+        "features": [
+          "n_points",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)"
+        ],
+        "n_distinct_signatures": 36,
+        "separates_all_36": true,
+        "note": "Unique 4-set among the 18 features 'tangent-type counts + basic counts' (does not use aut_order)."
+      },
+      "marginal_bucket_counts_only": {
+        "features": [
+          "npoints_hist_count_3",
+          "npoints_hist_count_4",
+          "nlines_hist_count_0",
+          "nlines_hist_count_1"
+        ],
+        "n_distinct_signatures": 36,
+        "separates_all_36": true,
+        "note": "One of the six minimal 4-sets using only marginal-bucket counts."
+      }
+    },
+    "key_observations": {
+      "no_single_scalar_or_pair_separates_36": "Even with class included, no 1- or 2-feature subset of the 30-feature pool separates all 36; the minimum is 3 (class, aut_order, count_(0,3) etc.).",
+      "type_counts_only_minimum_is_6": "The 9 tangent-type counts alone need 6 of them: {count_(0,1), count_(0,2), count_(0,3), count_(0,4), count_(1,3), count_(1,5)}, {count_(0,1), count_(0,2), count_(0,3), count_(0,4), count_(1,5), count_(3,7)}.",
+      "basic_counts_only_never_separate": "No subset of the nine basic scalar counts separates all 36 orbits (even all nine give only 20 distinct signatures).",
+      "type_counts_plus_basic_has_unique_minimum": "With the nine basic counts added, the unique minimal 4-set is {n_points, count_(0,3), count_(0,4), count_(1,3)}.",
+      "marginal_buckets_only_minimum_is_4": "Four bucket counts of the two marginal histograms suffice, e.g. {npoints_hist_count_3, npoints_hist_count_4, nlines_hist_count_0, nlines_hist_count_1}."
+    }
+  },
+  "orbit_table": [
+    {
+      "rep": 66912,
+      "class": "C6",
+      "aut_order": 12,
+      "tangent_profile_id": 34,
+      "tangent_type_counts": {
+        "(1,5)": 3,
+        "(3,6)": 6,
+        "(3,7)": 4
+      },
+      "n_points": 13,
+      "n_lines": 9,
+      "n_eckardt": 4,
+      "n_tritangents_total": 6,
+      "n_tritangents_split": 6,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 2,
+      "n_stars": 4,
+      "n_sixers": 12,
+      "npoints_marginal_histogram": {
+        "5": 3,
+        "6": 6,
+        "7": 4
+      },
+      "nlines_marginal_histogram": {
+        "1": 3,
+        "3": 10
+      }
+    },
+    {
+      "rep": 68121,
+      "class": "C7",
+      "aut_order": 2,
+      "tangent_profile_id": 22,
+      "tangent_type_counts": {
+        "(0,3)": 1,
+        "(1,3)": 1,
+        "(1,4)": 2,
+        "(1,5)": 2,
+        "(3,6)": 3
+      },
+      "n_points": 9,
+      "n_lines": 3,
+      "n_eckardt": 0,
+      "n_tritangents_total": 4,
+      "n_tritangents_split": 1,
+      "n_tritangents_nonsplit": 3,
+      "n_triangles": 1,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 3
+      },
+      "nlines_marginal_histogram": {
+        "0": 1,
+        "1": 5,
+        "3": 3
+      }
+    },
+    {
+      "rep": 66920,
+      "class": "C7",
+      "aut_order": 4,
+      "tangent_profile_id": 29,
+      "tangent_type_counts": {
+        "(1,3)": 1,
+        "(1,4)": 6,
+        "(1,5)": 1,
+        "(3,7)": 1
+      },
+      "n_points": 9,
+      "n_lines": 3,
+      "n_eckardt": 1,
+      "n_tritangents_total": 4,
+      "n_tritangents_split": 1,
+      "n_tritangents_nonsplit": 3,
+      "n_triangles": 0,
+      "n_stars": 1,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 1,
+        "4": 6,
+        "5": 1,
+        "7": 1
+      },
+      "nlines_marginal_histogram": {
+        "1": 8,
+        "3": 1
+      }
+    },
+    {
+      "rep": 66913,
+      "class": "C7",
+      "aut_order": 12,
+      "tangent_profile_id": 28,
+      "tangent_type_counts": {
+        "(0,4)": 2,
+        "(1,3)": 3,
+        "(1,5)": 3,
+        "(3,7)": 1
+      },
+      "n_points": 9,
+      "n_lines": 3,
+      "n_eckardt": 1,
+      "n_tritangents_total": 4,
+      "n_tritangents_split": 1,
+      "n_tritangents_nonsplit": 3,
+      "n_triangles": 0,
+      "n_stars": 1,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 3,
+        "4": 2,
+        "5": 3,
+        "7": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 2,
+        "1": 6,
+        "3": 1
+      }
+    },
+    {
+      "rep": 68125,
+      "class": "C8",
+      "aut_order": 2,
+      "tangent_profile_id": 23,
+      "tangent_type_counts": {
+        "(0,3)": 1,
+        "(1,3)": 1,
+        "(1,4)": 3
+      },
+      "n_points": 5,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 2,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 2,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 2,
+        "4": 3
+      },
+      "nlines_marginal_histogram": {
+        "0": 1,
+        "1": 4
+      }
+    },
+    {
+      "rep": 66921,
+      "class": "C8",
+      "aut_order": 4,
+      "tangent_profile_id": 17,
+      "tangent_type_counts": {
+        "(0,2)": 2,
+        "(1,3)": 2,
+        "(1,5)": 1
+      },
+      "n_points": 5,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 2,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 2,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 2,
+        "3": 2,
+        "5": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 2,
+        "1": 3
+      }
+    },
+    {
+      "rep": 67195,
+      "class": "C11",
+      "aut_order": 24,
+      "tangent_profile_id": 1,
+      "tangent_type_counts": {
+        "(0,1)": 1
+      },
+      "n_points": 1,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 9,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 9,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "1": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 1
+      }
+    },
+    {
+      "rep": 67194,
+      "class": "C12",
+      "aut_order": 24,
+      "tangent_profile_id": 8,
+      "tangent_type_counts": {
+        "(0,1)": 1,
+        "(0,4)": 8
+      },
+      "n_points": 9,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "1": 1,
+        "4": 8
+      },
+      "nlines_marginal_histogram": {
+        "0": 9
+      }
+    },
+    {
+      "rep": 70178,
+      "class": "C13",
+      "aut_order": 1,
+      "tangent_profile_id": 13,
+      "tangent_type_counts": {
+        "(0,2)": 1,
+        "(0,3)": 3,
+        "(0,4)": 1
+      },
+      "n_points": 5,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 1,
+        "3": 3,
+        "4": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 5
+      }
+    },
+    {
+      "rep": 68185,
+      "class": "C13",
+      "aut_order": 2,
+      "tangent_profile_id": 3,
+      "tangent_type_counts": {
+        "(0,1)": 1,
+        "(0,2)": 1,
+        "(0,3)": 3
+      },
+      "n_points": 5,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "1": 1,
+        "2": 1,
+        "3": 3
+      },
+      "nlines_marginal_histogram": {
+        "0": 5
+      }
+    },
+    {
+      "rep": 68189,
+      "class": "C13",
+      "aut_order": 2,
+      "tangent_profile_id": 4,
+      "tangent_type_counts": {
+        "(0,1)": 1,
+        "(0,2)": 2,
+        "(0,3)": 1,
+        "(0,4)": 1
+      },
+      "n_points": 5,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 5
+      }
+    },
+    {
+      "rep": 67176,
+      "class": "C13",
+      "aut_order": 4,
+      "tangent_profile_id": 5,
+      "tangent_type_counts": {
+        "(0,1)": 1,
+        "(0,2)": 4
+      },
+      "n_points": 5,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "1": 1,
+        "2": 4
+      },
+      "nlines_marginal_histogram": {
+        "0": 5
+      }
+    },
+    {
+      "rep": 70193,
+      "class": "C14",
+      "aut_order": 1,
+      "tangent_profile_id": 19,
+      "tangent_type_counts": {
+        "(0,2)": 3,
+        "(0,3)": 3,
+        "(0,4)": 1
+      },
+      "n_points": 7,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 3,
+        "3": 3,
+        "4": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 7
+      }
+    },
+    {
+      "rep": 72226,
+      "class": "C14",
+      "aut_order": 1,
+      "tangent_profile_id": 15,
+      "tangent_type_counts": {
+        "(0,2)": 1,
+        "(0,3)": 4,
+        "(0,4)": 2
+      },
+      "n_points": 7,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 1,
+        "3": 4,
+        "4": 2
+      },
+      "nlines_marginal_histogram": {
+        "0": 7
+      }
+    },
+    {
+      "rep": 69936,
+      "class": "C15",
+      "aut_order": 1,
+      "tangent_profile_id": 20,
+      "tangent_type_counts": {
+        "(0,3)": 1,
+        "(0,4)": 2,
+        "(1,4)": 2,
+        "(1,5)": 4
+      },
+      "n_points": 9,
+      "n_lines": 2,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 2,
+      "npoints_marginal_histogram": {
+        "3": 1,
+        "4": 4,
+        "5": 4
+      },
+      "nlines_marginal_histogram": {
+        "0": 3,
+        "1": 6
+      }
+    },
+    {
+      "rep": 73248,
+      "class": "C15",
+      "aut_order": 1,
+      "tangent_profile_id": 24,
+      "tangent_type_counts": {
+        "(0,3)": 2,
+        "(0,4)": 1,
+        "(1,4)": 4,
+        "(1,5)": 2
+      },
+      "n_points": 9,
+      "n_lines": 2,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 2,
+      "npoints_marginal_histogram": {
+        "3": 2,
+        "4": 5,
+        "5": 2
+      },
+      "nlines_marginal_histogram": {
+        "0": 3,
+        "1": 6
+      }
+    },
+    {
+      "rep": 66880,
+      "class": "C16",
+      "aut_order": 720,
+      "tangent_profile_id": 36,
+      "tangent_type_counts": {
+        "(3,7)": 15
+      },
+      "n_points": 15,
+      "n_lines": 15,
+      "n_eckardt": 15,
+      "n_tritangents_total": 15,
+      "n_tritangents_split": 15,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 15,
+      "n_sixers": 30,
+      "npoints_marginal_histogram": {
+        "7": 15
+      },
+      "nlines_marginal_histogram": {
+        "3": 15
+      }
+    },
+    {
+      "rep": 66881,
+      "class": "C17",
+      "aut_order": 48,
+      "tangent_profile_id": 32,
+      "tangent_type_counts": {
+        "(1,3)": 6,
+        "(3,7)": 1
+      },
+      "n_points": 7,
+      "n_lines": 3,
+      "n_eckardt": 1,
+      "n_tritangents_total": 7,
+      "n_tritangents_split": 1,
+      "n_tritangents_nonsplit": 6,
+      "n_triangles": 0,
+      "n_stars": 1,
+      "n_sixers": 2,
+      "npoints_marginal_histogram": {
+        "3": 6,
+        "7": 1
+      },
+      "nlines_marginal_histogram": {
+        "1": 6,
+        "3": 1
+      }
+    },
+    {
+      "rep": 67920,
+      "class": "C18",
+      "aut_order": 2,
+      "tangent_profile_id": 33,
+      "tangent_type_counts": {
+        "(1,4)": 3,
+        "(1,5)": 4,
+        "(3,6)": 3,
+        "(3,7)": 1
+      },
+      "n_points": 11,
+      "n_lines": 5,
+      "n_eckardt": 1,
+      "n_tritangents_total": 3,
+      "n_tritangents_split": 2,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 1,
+      "n_stars": 1,
+      "n_sixers": 4,
+      "npoints_marginal_histogram": {
+        "4": 3,
+        "5": 4,
+        "6": 3,
+        "7": 1
+      },
+      "nlines_marginal_histogram": {
+        "1": 7,
+        "3": 4
+      }
+    },
+    {
+      "rep": 66882,
+      "class": "C18",
+      "aut_order": 16,
+      "tangent_profile_id": 30,
+      "tangent_type_counts": {
+        "(1,3)": 1,
+        "(1,5)": 8,
+        "(3,7)": 2
+      },
+      "n_points": 11,
+      "n_lines": 5,
+      "n_eckardt": 2,
+      "n_tritangents_total": 3,
+      "n_tritangents_split": 2,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 2,
+      "n_sixers": 4,
+      "npoints_marginal_histogram": {
+        "3": 1,
+        "5": 8,
+        "7": 2
+      },
+      "nlines_marginal_histogram": {
+        "1": 9,
+        "3": 2
+      }
+    },
+    {
+      "rep": 66891,
+      "class": "C19",
+      "aut_order": 48,
+      "tangent_profile_id": 31,
+      "tangent_type_counts": {
+        "(1,3)": 3
+      },
+      "n_points": 3,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 3,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 3,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 3
+      },
+      "nlines_marginal_histogram": {
+        "1": 3
+      }
+    },
+    {
+      "rep": 70192,
+      "class": "C20",
+      "aut_order": 1,
+      "tangent_profile_id": 12,
+      "tangent_type_counts": {
+        "(0,2)": 1,
+        "(0,3)": 2,
+        "(1,4)": 3,
+        "(1,5)": 1
+      },
+      "n_points": 7,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 3,
+        "1": 4
+      }
+    },
+    {
+      "rep": 78091,
+      "class": "C20",
+      "aut_order": 1,
+      "tangent_profile_id": 21,
+      "tangent_type_counts": {
+        "(0,3)": 1,
+        "(0,4)": 2,
+        "(1,4)": 3,
+        "(1,5)": 1
+      },
+      "n_points": 7,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 1,
+        "4": 5,
+        "5": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 3,
+        "1": 4
+      }
+    },
+    {
+      "rep": 67928,
+      "class": "C20",
+      "aut_order": 2,
+      "tangent_profile_id": 10,
+      "tangent_type_counts": {
+        "(0,2)": 1,
+        "(0,3)": 2,
+        "(0,4)": 1,
+        "(1,3)": 1,
+        "(1,5)": 2
+      },
+      "n_points": 7,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 1,
+        "3": 3,
+        "4": 1,
+        "5": 2
+      },
+      "nlines_marginal_histogram": {
+        "0": 4,
+        "1": 3
+      }
+    },
+    {
+      "rep": 68105,
+      "class": "C20",
+      "aut_order": 2,
+      "tangent_profile_id": 14,
+      "tangent_type_counts": {
+        "(0,2)": 1,
+        "(0,3)": 3,
+        "(1,3)": 1,
+        "(1,4)": 2
+      },
+      "n_points": 7,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 1,
+        "3": 4,
+        "4": 2
+      },
+      "nlines_marginal_histogram": {
+        "0": 4,
+        "1": 3
+      }
+    },
+    {
+      "rep": 68109,
+      "class": "C20",
+      "aut_order": 2,
+      "tangent_profile_id": 16,
+      "tangent_type_counts": {
+        "(0,2)": 2,
+        "(0,3)": 1,
+        "(0,4)": 1,
+        "(1,3)": 1,
+        "(1,4)": 2
+      },
+      "n_points": 7,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 2,
+        "3": 2,
+        "4": 3
+      },
+      "nlines_marginal_histogram": {
+        "0": 4,
+        "1": 3
+      }
+    },
+    {
+      "rep": 66904,
+      "class": "C20",
+      "aut_order": 4,
+      "tangent_profile_id": 25,
+      "tangent_type_counts": {
+        "(0,3)": 4,
+        "(1,3)": 1,
+        "(1,5)": 2
+      },
+      "n_points": 7,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 5,
+        "5": 2
+      },
+      "nlines_marginal_histogram": {
+        "0": 4,
+        "1": 3
+      }
+    },
+    {
+      "rep": 69968,
+      "class": "C21",
+      "aut_order": 18,
+      "tangent_profile_id": 35,
+      "tangent_type_counts": {
+        "(1,5)": 9
+      },
+      "n_points": 9,
+      "n_lines": 3,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 6,
+      "npoints_marginal_histogram": {
+        "5": 9
+      },
+      "nlines_marginal_histogram": {
+        "1": 9
+      }
+    },
+    {
+      "rep": 68173,
+      "class": "C22",
+      "aut_order": 2,
+      "tangent_profile_id": 2,
+      "tangent_type_counts": {
+        "(0,1)": 1,
+        "(0,2)": 1,
+        "(0,3)": 1
+      },
+      "n_points": 3,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 3,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 3,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 3
+      }
+    },
+    {
+      "rep": 67144,
+      "class": "C22",
+      "aut_order": 18,
+      "tangent_profile_id": 9,
+      "tangent_type_counts": {
+        "(0,1)": 3
+      },
+      "n_points": 3,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 3,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 3,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "1": 3
+      },
+      "nlines_marginal_histogram": {
+        "0": 3
+      }
+    },
+    {
+      "rep": 68169,
+      "class": "C23",
+      "aut_order": 2,
+      "tangent_profile_id": 6,
+      "tangent_type_counts": {
+        "(0,1)": 1,
+        "(0,3)": 3,
+        "(0,4)": 3
+      },
+      "n_points": 7,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 2,
+      "npoints_marginal_histogram": {
+        "1": 1,
+        "3": 3,
+        "4": 3
+      },
+      "nlines_marginal_histogram": {
+        "0": 7
+      }
+    },
+    {
+      "rep": 67145,
+      "class": "C23",
+      "aut_order": 6,
+      "tangent_profile_id": 7,
+      "tangent_type_counts": {
+        "(0,1)": 1,
+        "(0,3)": 6
+      },
+      "n_points": 7,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 1,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 1,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 2,
+      "npoints_marginal_histogram": {
+        "1": 1,
+        "3": 6
+      },
+      "nlines_marginal_histogram": {
+        "0": 7
+      }
+    },
+    {
+      "rep": 70179,
+      "class": "C24",
+      "aut_order": 1,
+      "tangent_profile_id": 11,
+      "tangent_type_counts": {
+        "(0,2)": 1,
+        "(0,3)": 2,
+        "(0,4)": 3,
+        "(1,4)": 2,
+        "(1,5)": 1
+      },
+      "n_points": 9,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 1
+      },
+      "nlines_marginal_histogram": {
+        "0": 6,
+        "1": 3
+      }
+    },
+    {
+      "rep": 69969,
+      "class": "C24",
+      "aut_order": 6,
+      "tangent_profile_id": 27,
+      "tangent_type_counts": {
+        "(0,3)": 6,
+        "(1,5)": 3
+      },
+      "n_points": 9,
+      "n_lines": 1,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 6,
+        "5": 3
+      },
+      "nlines_marginal_histogram": {
+        "0": 6,
+        "1": 3
+      }
+    },
+    {
+      "rep": 73250,
+      "class": "C25",
+      "aut_order": 1,
+      "tangent_profile_id": 18,
+      "tangent_type_counts": {
+        "(0,2)": 3,
+        "(0,3)": 2
+      },
+      "n_points": 5,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "2": 3,
+        "3": 2
+      },
+      "nlines_marginal_histogram": {
+        "0": 5
+      }
+    },
+    {
+      "rep": 70162,
+      "class": "C25",
+      "aut_order": 5,
+      "tangent_profile_id": 26,
+      "tangent_type_counts": {
+        "(0,3)": 5
+      },
+      "n_points": 5,
+      "n_lines": 0,
+      "n_eckardt": 0,
+      "n_tritangents_total": 0,
+      "n_tritangents_split": 0,
+      "n_tritangents_nonsplit": 0,
+      "n_triangles": 0,
+      "n_stars": 0,
+      "n_sixers": 0,
+      "npoints_marginal_histogram": {
+        "3": 5
+      },
+      "nlines_marginal_histogram": {
+        "0": 5
+      }
+    }
+  ],
+  "conclusions": {
+    "recomputed_separation_counts": {
+      "class_alone": 18,
+      "class_and_aut_order": 30,
+      "class_aut_order_n_eckardt_split_nonsplit": 30,
+      "class_aut_order_eckardt_split_nonsplit_plus_aut_action_profile": 31,
+      "class_aut_order_eckardt_split_nonsplit_plus_line_incidence_profile": 30,
+      "class_aut_order_eckardt_split_nonsplit_plus_both_profiles": 31,
+      "n_points_n_lines": 15,
+      "n_points_n_lines_eckardt_split_nonsplit": 20,
+      "aut_point_action_profile_alone": 26,
+      "line_incidence_profile_alone": 18,
+      "tangent_profile_alone": 36,
+      "tangent_profile_plus_class_aut": 36,
+      "npoints_marginal_histogram_alone": 35,
+      "nlines_marginal_histogram_alone": 21,
+      "npoints_plus_nlines_marginal_histograms": 36,
+      "class_plus_npoints_marginal_histogram": 36,
+      "npoints_marginal_histogram_plus_aut_order": 36,
+      "count_(0,3)_alone": 7,
+      "class_plus_count_(0,3)": 31,
+      "aut_order_plus_count_(0,3)": 18,
+      "class_aut_order_plus_count_(0,3)": 36,
+      "class_aut_order_plus_npoints_hist_count_4": 36,
+      "basic_scalar_fields_alone": 20,
+      "class_plus_basic_scalar_fields": 20,
+      "class_aut_order_plus_basic_scalar_fields": 30
+    },
+    "recorded_table_matches": true,
+    "residual_class_aut_collision_groups": [
+      {
+        "group": "C13/2",
+        "reps": [
+          68185,
+          68189
+        ],
+        "count_(0,3)_values": {
+          "68185": 3,
+          "68189": 1
+        },
+        "npoints_hist_count_4_values": {
+          "68185": 0,
+          "68189": 1
+        },
+        "npoints_marginal_histogram_separates": true,
+        "nlines_marginal_histogram_separates": false,
+        "single_scalar_separators": [
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "npoints_hist_count_2",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4"
+        ]
+      },
+      {
+        "group": "C14/1",
+        "reps": [
+          70193,
+          72226
+        ],
+        "count_(0,3)_values": {
+          "70193": 3,
+          "72226": 4
+        },
+        "npoints_hist_count_4_values": {
+          "70193": 1,
+          "72226": 2
+        },
+        "npoints_marginal_histogram_separates": true,
+        "nlines_marginal_histogram_separates": false,
+        "single_scalar_separators": [
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "npoints_hist_count_2",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4"
+        ]
+      },
+      {
+        "group": "C15/1",
+        "reps": [
+          69936,
+          73248
+        ],
+        "count_(0,3)_values": {
+          "69936": 1,
+          "73248": 2
+        },
+        "npoints_hist_count_4_values": {
+          "69936": 4,
+          "73248": 5
+        },
+        "npoints_marginal_histogram_separates": true,
+        "nlines_marginal_histogram_separates": false,
+        "single_scalar_separators": [
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,4)",
+          "count_(1,5)",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4",
+          "npoints_hist_count_5"
+        ]
+      },
+      {
+        "group": "C20/1",
+        "reps": [
+          70192,
+          78091
+        ],
+        "count_(0,3)_values": {
+          "70192": 2,
+          "78091": 1
+        },
+        "npoints_hist_count_4_values": {
+          "70192": 3,
+          "78091": 5
+        },
+        "npoints_marginal_histogram_separates": true,
+        "nlines_marginal_histogram_separates": false,
+        "single_scalar_separators": [
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "npoints_hist_count_2",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4"
+        ]
+      },
+      {
+        "group": "C20/2",
+        "reps": [
+          67928,
+          68105,
+          68109
+        ],
+        "count_(0,3)_values": {
+          "67928": 2,
+          "68105": 3,
+          "68109": 1
+        },
+        "npoints_hist_count_4_values": {
+          "67928": 1,
+          "68105": 2,
+          "68109": 3
+        },
+        "npoints_marginal_histogram_separates": true,
+        "nlines_marginal_histogram_separates": false,
+        "single_scalar_separators": [
+          "count_(0,3)",
+          "npoints_hist_count_3",
+          "npoints_hist_count_4"
+        ]
+      }
+    ],
+    "answers": {
+      "which_coordinate_differs": "All five residual groups have identical nlines marginal histograms, so the first coordinate never carries the within-group distinction. All five have distinct npoints marginal histograms within the group, so the second coordinate (npoints in T_P) always does. The joint tangent types differ in every group (see tangent_types_differing / pairwise_deltas).",
+      "nlines_histogram_alone": "Not enough (21/36 distinct; constant on every residual group).",
+      "npoints_histogram_alone": "Separates every residual group and gives 35/36 distinct histograms; its only collision is {68105, 72226} (both {2:1,3:4,4:2}), split by class, aut_order, n_lines, n_tritangents_nonsplit or count_(0,3).",
+      "five_tuple": "Not enough: 30/36, same five residual collisions as (class,aut_order). Adding aut_point_action_profile gives 31/36 (splits 67928 out of C20/2); adding line_incidence_profile gives 30/36 (no effect); both give 31/36.",
+      "single_scalars_encoding_residual_variation": "count_(0,3) = #points P with tangent type (0,3) separates all five residual groups by itself (values per group: C13/2 3 vs 1; C14/1 3 vs 4; C15/1 1 vs 2; C20/1 2 vs 1; C20/2 2,3,1). The npoints marginal buckets 'number of points whose tangent plane contains 3 (resp. 4) rational points' also do.",
+      "recommended_minimal_set": {
+        "with_class": [
+          "class",
+          "aut_order",
+          "count_(0,3)"
+        ],
+        "class_free": [
+          "aut_order",
+          "n_points",
+          "n_lines",
+          "count_(0,3)"
+        ],
+        "class_free_no_aut_order": [
+          "n_points",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)"
+        ],
+        "type_counts_only": [
+          "count_(0,1)",
+          "count_(0,2)",
+          "count_(0,3)",
+          "count_(0,4)",
+          "count_(1,3)",
+          "count_(1,5)"
+        ],
+        "marginal_histogram_based": [
+          "class",
+          "npoints_marginal_histogram"
+        ]
+      },
+      "tangent_profile": "36/36 distinct; tangent_profile_id is a bijection to 1..36 and equals the lexicographic rank of the canonical profile tuple."
+    }
+  }
+}

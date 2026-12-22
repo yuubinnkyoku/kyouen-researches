@@ -6156,10 +6156,142 @@
    ],
    "gate": "AUT2/C17_aut48_is_C2xS4_fermat",
    "ok": true
+  },
+  {
+   "detail": 36,
+   "gate": "GEOM2/36_orbits_and_tangent_profiles_all_distinct",
+   "ok": true
+  },
+  {
+   "detail": [
+    18,
+    30,
+    36
+   ],
+   "gate": "GEOM2/separation_counts_class18_classaut30_tangent36",
+   "ok": true
+  },
+  {
+   "detail": {
+    "0": 29,
+    "1": 4,
+    "15": 1,
+    "2": 1,
+    "4": 1
+   },
+   "gate": "GEOM2/eckardt_and_split_histograms",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     3,
+     7,
+     15
+    ]
+   ],
+   "gate": "GEOM2/C16_all_15_points_Eckardt_constant_profile",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     3,
+     7,
+     1
+    ]
+   ],
+   "gate": "GEOM2/C17_fermat_profile_1_3_6_and_3_7_1",
+   "ok": true
+  },
+  {
+   "detail": {
+    "C18": [
+     1,
+     2
+    ],
+    "C7": [
+     0,
+     1
+    ]
+   },
+   "gate": "GEOM2/eckardt_not_class_function_C7_C18",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "GEOM2/profile_identities_all_rows",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     68185,
+     68189
+    ],
+    [
+     70193,
+     72226
+    ],
+    [
+     69936,
+     73248
+    ],
+    [
+     70192,
+     78091
+    ],
+    [
+     67928,
+     68105,
+     68109
+    ]
+   ],
+   "gate": "GEOM2/collisions_after_class_aut_5_groups",
+   "ok": true
+  },
+  {
+   "detail": [],
+   "gate": "SEP2/analysis_checks_and_table_match",
+   "ok": true
+  },
+  {
+   "detail": [
+    35,
+    21
+   ],
+   "gate": "SEP2/marginals_npoints_35_nlines_21_profile_36",
+   "ok": true
+  },
+  {
+   "detail": 36,
+   "gate": "SEP2/single_scalar_count_(0,3)_with_class_aut_separates_36",
+   "ok": true
+  },
+  {
+   "detail": [
+    "C13/2",
+    "C14/1",
+    "C15/1",
+    "C20/1",
+    "C20/2"
+   ],
+   "gate": "SEP2/residual_groups_5_and_marginals_behaviour",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 422,
+ "gates_total": 434,
+ "geom_separation_analysis": {
+  "checks_ok": true,
+  "count03_with_class_aut": 36,
+  "npoints_marginal": 35
+ },
  "incidence": {
   "collision": [
    {
@@ -8208,6 +8340,17 @@
   "N": 146,
   "exact_p_tv": 0.7727,
   "exact_tv": 0.0448
+ },
+ "q2_geometric_fingerprints": {
+  "eckardt_histogram": {
+   "0": 29,
+   "1": 4,
+   "15": 1,
+   "2": 1,
+   "4": 1
+  },
+  "n_orbits": 36,
+  "tangent_profiles_distinct": 36
  },
  "q3_class_level": {
   "N": 110,
