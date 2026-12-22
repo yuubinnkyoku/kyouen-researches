@@ -1,4 +1,4 @@
-# claim (1750z-b): class-29004 battery from-scratch stake (u61 band rank 134, next unclaimed after the 28750 stake)
+# claim (1750z-b): class-29004 battery from-scratch stake (u61 band rank 134, next unclaimed after the 28750 stake) — CLOSED (STOP_AT_WIN terminal 38/61, WIN child 140131, resumed and closed by the 2130z session)
 
 - Session context: 1750z-b long-lane session (same session as the
   17180 kit xcheck 24290ab002, the registry addendum-4 canonical merge
@@ -47,3 +47,22 @@
 - Read-only planning context: verdicts NOT consumed, all rows
   adoption-pending scratch, WIN/LOSS adjudication is the chain
   owner's alone. 11x11 empty board UNKNOWN (unchanged).
+
+## Closure addendum (2130z)
+
+- STOP_AT_WIN terminal 38/61 at 22:40:36Z: **WIN child 140131**
+  (gate 4/4 node-exact 11,321,357 @15M, third A/B pair-identical
+  13,440,605 ttOv 9,246,301 clean, legal 89==89), the first WIN
+  witness for the class 29004 (140131 is not dual-service). Verdict
+  CSV 38 rows 0 mismatches (1 WIN + 37 LOSS(2)), merged raws 152/76
+  rows, k18cal START/RESUME-2130z/RESUME-2130z-B/END brackets all
+  pin-matched. 23 keys unmeasured, completeness not claimed.
+- Resume disclosure: 1750z-b last commit ck8 20:01:49Z (25/61); the
+  2130z session measured keys 26-38 per-slice (ck9-ck16), one
+  environment reset disclosed (workspace rebuilt from published
+  sources, post-reset calibration bracket PASS), six killed-slice
+  resume events all skip-grep with zero data loss.
+- Cross-host xcheck of the terminal key pending per the 1500z
+  convention. Verdicts NOT consumed; the WIN row is adoption-pending
+  scratch; adjudication is the chain owner's alone.
+- 11x11 empty board UNKNOWN (unchanged).
