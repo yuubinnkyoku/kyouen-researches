@@ -34,9 +34,11 @@
 
 ## 検証
 
-- ゲート `F64BASE/*` 3 個、テスト `F64BaseChangeTests` 2 個。
+- ゲート `F64BASE/*` 3 個 + `VERIFYF64/*` 2 個、テスト `F64BaseChangeTests` 2 個。
 - 点の直接評価と公式一致、closure 21 成分、各成分が 1 つの F64-Frobenius 類に
   含まれること、bounds を assert。
+- subagent verifyf64: **67 チェック全通過** (0 failed)。別表現 GF(64)=F2[a]/(a^6+a+1) で
+  266305 点を直接評価し 36 行一致、6 類、closure 21、bounds 6..21 を再確認。
 
 ## 残る問い
 

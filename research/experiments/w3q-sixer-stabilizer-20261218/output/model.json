@@ -6925,10 +6925,26 @@
    ],
    "gate": "F64BASE/closure_21_components_bounds_6_21",
    "ok": true
+  },
+  {
+   "detail": [
+    67,
+    0
+   ],
+   "gate": "VERIFYF64/all_67_checks_passed",
+   "ok": true
+  },
+  {
+   "detail": [
+    21,
+    67
+   ],
+   "gate": "VERIFYF64/36_rows_6_classes_21_components_bounds",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 488,
+ "gates_total": 490,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9456,6 +9472,11 @@
  "verify_f4_merge": {
   "holes_found": [],
   "n_checks": 102,
+  "n_failed": 0
+ },
+ "verify_f64_geometry": {
+  "n_checks": 67,
+  "n_components": 21,
   "n_failed": 0
  },
  "verify_f8_geometry": {

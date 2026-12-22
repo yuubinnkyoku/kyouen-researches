@@ -33,7 +33,13 @@ artifacts:
   note: "rows 36, f64_frobenius_classes (6), point/line histograms, isomorphism_closure (21 components), bounds 6..21, summary, checks"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
   role: verifier
-  note: "F64BASE/* 3 ゲート"
+  note: "F64BASE/* 3 ゲート + VERIFYF64/* 2 ゲート"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/verify_f64_geometry.json
+  role: verifier
+  note: "subagent verifyf64 の独立検証: 67 チェック全通過 (36 行直接再計算・6 類・closure 21・bounds)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/verify_f64_geometry.py
+  role: verifier
+  note: "subagent の独立検証スクリプト (自前 GF(64)=F2[a]/(a^6+a+1), PG(3,64), 独立点評価・closure)"
 ---
 
 ## 設定
@@ -91,6 +97,10 @@ F4-同型 (25 類) と F8-同型 (30 類) はともに F64 でも同型。両者
 - #X(F64) は 266305 点の直接評価と 4097+64t6 の一致を全 36 行で assert。
 - F64 直線数は公式 (F64 直線の直接列挙はしていない)。
 - closure 21 成分・各成分の F64-Frobenius 類内包・bounds を assert。
+- 独立検証 (subagent verifyf64; verify_f64_geometry.json): **67 チェック全通過**,
+  0 failed。別表現 GF(64)=F2[a]/(a^6+a+1) で 266305 点を直接評価して 36 行一致、
+  6 類・closure 21 成分・bounds 6..21・F64 が F4/F8 を含み F16/F32 を含まないことを再確認。
+  F64 直線数は公式のみ (直接列挙なし); bounds は tight でない (F64 固有同型は未探索)。
 
 ## 限界
 

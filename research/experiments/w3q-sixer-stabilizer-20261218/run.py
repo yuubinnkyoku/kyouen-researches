@@ -2876,6 +2876,34 @@ def gate_f64_base_change():
             "bounds": [6, 21]}
 
 
+def gate_verify_f64_geometry():
+    """Independent verification of the F64 base change (verify_f64_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f64_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    c = d["comparison_with_reported"]
+    gate("VERIFYF64/all_67_checks_passed",
+         s["all_checks_passed"] is True and s["n_checks"] == 67
+         and s["n_failed"] == 0 and len(d["checks"]) == 67
+         and all(x["ok"] for x in d["checks"])
+         and d["verdict"] == "AGREEMENT",
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF64/36_rows_6_classes_21_components_bounds",
+         c["all_match"] is True and c["n_rows_compared"] == 36
+         and c["n_mismatches"] == 0
+         and s["n_f64_frobenius_classes"] == 6
+         and s["n_closure_components"] == 21
+         and s["n_orbits_with_27_f64_lines"] == 15
+         and s["lower_bound_f64_isomorphism_classes"] == 6
+         and s["upper_bound_f64_isomorphism_classes"] == 21
+         and d["lead_claims_cross_check"]["f64_contains_f4_and_f8"] is True
+         and d["lead_claims_cross_check"]
+             ["closure_each_component_inside_one_f64_frobenius_class"] is True,
+         [s["n_closure_components"], s["n_checks"]])
+    return {"n_checks": 67, "n_failed": 0, "n_components": 21}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3444,6 +3472,7 @@ def main():
     f32prof_out = gate_f32_tangent_profiles()
     verifyf32prof_out = gate_verify_f32_profiles()
     f64_out = gate_f64_base_change()
+    verifyf64_out = gate_verify_f64_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3559,6 +3588,7 @@ def main():
         "f32_tangent_profiles": f32prof_out,
         "verify_f32_profiles": verifyf32prof_out,
         "f64_base_change_geometry": f64_out,
+        "verify_f64_geometry": verifyf64_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

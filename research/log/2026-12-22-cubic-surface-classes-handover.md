@@ -107,7 +107,7 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (488 個, ~2 分)
+uv run --locked python run.py                  # ゲート (490 個, ~2 分)
 uv run --locked python -m unittest test_sixer   # テスト (268 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
@@ -416,6 +416,7 @@ uv run --locked python -m unittest test_sixer   # テスト (268 個, ~35 秒)
 - **F4∪F8 同型の推移閉包 = 21 成分** (各成分は 1 つの F64-Frobenius 類の中)
   → **6 ≤ #F64-同型類 ≤ 21**。
 - 新規: `f64_base_change_geometry.py`; 出力 `output/f64_base_change_geometry.json`。
-  新ゲート `F64BASE/*` 3 → **488 ゲート / 268 テスト**。K2960 追加。
+  subagent verifyf64: 67 チェック全通過 (36 行再計算・6 類・closure 21・bounds)。
+  新ゲート `F64BASE/*` 3 + `VERIFYF64/*` 2 = 5 → **490 ゲート / 268 テスト**。K2960 追加。
 - 残る問い: F64 同型類の正確な数、F16 候補 A、F32 候補 {66880,70162}、F64 プロファイル、
   Aut、twist。
