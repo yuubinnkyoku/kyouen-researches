@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- cost wall for class-level q>=4 tests: measured point-count times
+- "cost wall for class-level q>=4 tests: measured point-count times"
 - why q=4, q=5 class-level tests were abandoned
 relations:
 - type: related
