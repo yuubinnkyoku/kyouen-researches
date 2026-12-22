@@ -1199,6 +1199,32 @@ class BigQ2Tests(unittest.TestCase):
         self.assertEqual(self.d["q11_all4"]["homogeneity"]["df"], 21)
 
 
+class RealisationStatusTests(unittest.TestCase):
+    """Accurate realisation status: 21 explicit cubic equations, 4 existence-only (K2920)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "realisation_status.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_counts(self):
+        self.assertEqual(self.d["n_classes"], 25)
+        self.assertEqual(self.d["n_explicit_cubic"], 21)
+        self.assertEqual(self.d["n_existence_only"], 4)
+
+    def test_explicit_split(self):
+        self.assertEqual(self.d["n_explicit_f2"], 18)
+        self.assertEqual(self.d["n_explicit_f3"], 2)
+        self.assertEqual(self.d["n_explicit_f9"], 1)
+
+    def test_existence_only_are_the_four_s6_types(self):
+        got = {(e["order"], tuple(e["s6_type"]), e["min_q"])
+               for e in self.d["existence_only"]}
+        self.assertEqual(got, {(1, (1, 1, 1, 1, 1, 1), 4), (2, (2, 2, 1, 1), 4),
+                               (3, (3, 3), 3), (4, (4, 2), 3)})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

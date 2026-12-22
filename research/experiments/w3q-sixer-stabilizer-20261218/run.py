@@ -1075,6 +1075,29 @@ def gate_big_q_trace_followup():
             "q11_all4_homogeneity_chi2": d["q11_all4"]["homogeneity"]["chi2"]}
 
 
+def gate_realisation_status():
+    """Accurate realisation status: 21 explicit cubic equations, 4 existence-only (K2920)."""
+    import json
+    with open(os.path.join(OUT, "realisation_status.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("REALSTAT/25_classes_21_explicit_4_existence_only",
+         d["n_classes"] == 25 and d["n_explicit_cubic"] == 21
+         and d["n_existence_only"] == 4,
+         [d["n_classes"], d["n_explicit_cubic"], d["n_existence_only"]])
+    gate("REALSTAT/explicit_split_18_f2_2_f3_1_f9",
+         d["n_explicit_f2"] == 18 and d["n_explicit_f3"] == 2
+         and d["n_explicit_f9"] == 1,
+         [d["n_explicit_f2"], d["n_explicit_f3"], d["n_explicit_f9"]])
+    got = {(e["order"], tuple(e["s6_type"]), e["min_q"]) for e in d["existence_only"]}
+    gate("REALSTAT/existence_only_are_the_four_S6_types",
+         got == {(1, (1, 1, 1, 1, 1, 1), 4), (2, (2, 2, 1, 1), 4),
+                 (3, (3, 3), 3), (4, (4, 2), 3)},
+         sorted(str(x) for x in got))
+    return {"n_explicit": d["n_explicit_cubic"],
+            "n_existence_only": d["n_existence_only"],
+            "existence_s6_types": sorted(str(e["s6_type"]) for e in d["existence_only"])}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1591,6 +1614,7 @@ def main():
     arxiv_out = gate_arxiv_table()
     bigq_out = gate_big_q_trace()
     bigq2_out = gate_big_q_trace_followup()
+    realstat_out = gate_realisation_status()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1654,6 +1678,7 @@ def main():
         "arxiv_table": arxiv_out,
         "big_q_trace": bigq_out,
         "big_q_trace_followup": bigq2_out,
+        "realisation_status": realstat_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
