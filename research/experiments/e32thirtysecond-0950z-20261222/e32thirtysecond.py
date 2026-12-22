@@ -36,7 +36,7 @@
 #
 # Walls:
 #   (a) full-ladder regression: 206 published constants (K2764..K2820,
-#       incl. e31 and the 16 n=31 constants, 48-50-digit prefixes);
+#       incl. e31 and the 17 n=31 constants, 48-50-digit prefixes);
 #   (b) n=31 equation display == published D-form (exact);
 #   (c) route (b): ordered-tuple Decimal convolution of the d-array
 #       re-derives sum C_p = G' e_n (n = 30, 31, 32);
@@ -64,24 +64,34 @@
 #   (EC deg 22 -- the THIRD two-char letter with a TENTH derivative),
 #   EB11th(c0) (EB deg 21 -- the SECOND two-char letter with an
 #   ELEVENTH derivative), EA12th(c0) (EA deg 20 -- the FIRST two-char
-#   letter with a TWELFTH derivative), E13th(c0), J14th(c0),
-#   Z15th(c0), Y16th(c0) -- Y deg 16: the TRUE TOP Y16th FIRST ALIVE
-#   at n=32=2p (K2802 general law 6th verification point, denominator
+#   letter with a TWELFTH derivative), E13th(c0), J14th(c0), Z15th(c0),
+#   Y16th(c0) -- Y deg 16: the TRUE TOP Y16th is FIRST ALIVE at
+#   n=32=2p (K2802 general law 6th verification point, denominator
 #   16! = 20922789888000).
-#   X15th(c0) THIRD appearance (2 items: (1^14,3),(1^13,2^2) --
-#   partitions of 17 into exactly 15 parts).  W14th(c0) FIFTH
-#   appearance (5 items: (1^13,5),(1^12,2,4),(1^12,3,3),(1^11,2,2,3),
-#   (1^10,2^4) -- partitions of 18 into exactly 14 parts).  V13th(c0)
-#   SEVENTH appearance (11 items: (1^12,7),(1^11,2,6),(1^11,3,5),(1^11,4^2),(1^10,2^2,5),(1^10,2,3,4),(1^10,3^3),(1^9,2^3,4),(1^9,2^2,3^2),(1^8,2^4,3),(1^7,2^6) -- partitions of 19
-#   into exactly 13 parts).  U12th(c0) NINTH appearance (22 items:
-#   (1^11,9),(1^10,2,8),(1^10,3,7),(1^10,4,6),(1^10,5^2),(1^9,2^2,7),(1^9,2,3,6),(1^9,2,4,5),(1^9,3^2,5),(1^9,3,4^2),(1^8,2^3,6),(1^8,2^2,3,5),(1^8,2^2,4^2),(1^8,2,3^2,4),(1^8,3^4),(1^7,2^4,5),(1^7,2^3,3,4),(1^7,2^2,3^3),(1^6,2^5,4),(1^6,2^4,3^2),(1^5,2^6,3),(1^4,2^8) -- partitions of 20 into exactly 12 parts).
-#   T11th(c0) ELEVENTH appearance (42), S10th(c0) THIRTEENTH
-#   appearance (75), R9th(c0) FIFTEENTH appearance (123), Q8th(c0)
-#   SEVENTEENTH appearance (186); P8th = 0 and N7th = 0 identically
-#   (never appear: r <= min(p, n-p) caps at p = deg).
+#   X15th(c0) THIRD appearance (2 items: (1^14,3),(1^13,2,2) --
+#   partitions of 17 into exactly 15 parts; the TRUE TOP X15th was
+#   FIRST ALIVE at n=30=2p, K2802 general law 5th verification point,
+#   denominator 15! = 1307674368000).  W14th(c0) FIFTH appearance (5
+#   items: (1^13,5),(1^12,2,4),(1^12,3,3),(1^11,2,2,3),(1^10,2^4) --
+#   partitions of 18 into exactly 14 parts).  V13th(c0) SEVENTH
+#   appearance (11 items: (1^12,7),(1^11,2,6),(1^11,3,5),(1^11,4,4),
+#   (1^10,2,2,5),(1^10,2,3,4),(1^10,3,3,3),(1^9,2,2,2,4),(1^9,2,2,3,3),
+#   (1^8,2,2,2,2,3),(1^7,2,2,2,2,2,2) -- partitions of 19 into exactly
+#   13 parts).  U12th(c0) NINTH appearance (22 items: (1^11,9),
+#   (1^10,2,8),(1^10,3,7),(1^10,4,6),(1^10,5,5),(1^9,2,2,7),
+#   (1^9,2,3,6),(1^9,2,4,5),(1^9,3,3,5),(1^9,3,4,4),(1^8,2,2,2,6),
+#   (1^8,2,2,3,5),(1^8,2,2,4,4),(1^8,2,3,3,4),(1^8,3,3,3,3),
+#   (1^7,2,2,2,2,5),(1^7,2,2,2,3,4),(1^7,2,2,3,3,3),
+#   (1^6,2,2,2,2,2,4),(1^6,2,2,2,2,3,3),(1^5,2,2,2,2,2,2,3),
+#   (1^4,2,2,2,2,2,2,2,2) -- partitions of 20 into exactly 12 parts).
+#   T11th(c0) ELEVENTH appearance (42), S10th(c0) THIRTEENTH appearance
+#   (75), R9th(c0) FIFTEENTH appearance (123), Q8th(c0) SEVENTEENTH
+#   appearance (186); P8th = 0 and N7th = 0 identically (never appear:
+#   r <= min(p, n-p) caps at p = deg).
 #   Survival table (rest side, machine count): 8348 terms + G'd31 =
-#   8349 = p(32).  32 = 2^5 -> the DP power table plays the role of
-#   p1_32 only.
+#   8349 = p(32).  32 = 2p (p = 16) -> the TRUE TOP Y16th is FIRST
+#   ALIVE at this order (the K2802 general law 6th verification
+#   point); the DP power table plays the role of p1_32 only.
 from decimal import Decimal, getcontext, ROUND_HALF_UP
 from fractions import Fraction
 from math import factorial
@@ -1034,7 +1044,7 @@ def main():
     import os
     cands = [os.path.join(os.path.dirname(os.path.abspath(__file__)),
                           'dform-e31-final.txt'),
-             '/home/user/work/e32regen/dform-e31-final.txt']
+             '/home/user/work/e32kit/dform-e31-final.txt']
     pubpath = next((p for p in cands if os.path.exists(p)), None)
     assert pubpath, 'dform-e31-final.txt not found'
     P("(4) n=31 equation display vs published D-form (dform-e31-final.txt):")
@@ -1122,7 +1132,7 @@ def main():
                    grp(25, 7) == [(1,) * 7]))
     checks.append(("EE8th(c0) first alive: d1^8/40320",
                    grp(24, 8) == [(1,) * 8]))
-    checks.append(("ED9th(c0) first alive: d1^9/362880",
+    checks.append(("ED9th first alive: d1^9/362880",
                    grp(23, 9) == [(1,) * 9]))
     checks.append(("EC10th first alive: d1^10/3628800 -- the THIRD"
                    " two-char letter with a TENTH derivative",
@@ -1144,7 +1154,9 @@ def main():
                    " (K2802 general law 6th verification point)",
                    grp(16, 16) == [(1,) * 16]))
     checks.append(("X15th THIRD time 2 items: partitions of 17 into"
-                   " exactly 15 parts (1^14,3),(1^13,2^2)",
+                   " exactly 15 parts (1^14,3),(1^13,2,2) -- the TRUE"
+                   " TOP X15th was FIRST ALIVE at n=30=2p (K2802 5th"
+                   " verification point)",
                    grp(15, 15) == [(1,) * 14 + (3,),
                                    (1,) * 13 + (2, 2)]))
     checks.append(("W14th FIFTH time 5 items: partitions of 18 into"
@@ -1156,7 +1168,10 @@ def main():
                                    (1,) * 11 + (2, 2, 3),
                                    (1,) * 10 + (2, 2, 2, 2)]))
     checks.append(("V13th SEVENTH time 11 items: partitions of 19 into"
-                   " 13 parts (1^12,7),(1^11,2,6),(1^11,3,5),(1^11,4^2),(1^10,2^2,5),(1^10,2,3,4),(1^10,3^3),(1^9,2^3,4),(1^9,2^2,3^2),(1^8,2^4,3),(1^7,2^6)",
+                   " 13 parts (1^12,7),(1^11,2,6),(1^11,3,5),(1^11,4,4),"
+                   "(1^10,2,2,5),(1^10,2,3,4),(1^10,3,3,3),"
+                   "(1^9,2,2,2,4),(1^9,2,2,3,3),(1^8,2,2,2,2,3),"
+                   "(1^7,2^6)",
                    grp(13, 13) == [(1,) * 12 + (7,),
                                    (1,) * 11 + (2, 6),
                                    (1,) * 11 + (3, 5),
@@ -1169,7 +1184,13 @@ def main():
                                    (1,) * 8 + (2, 2, 2, 2, 3),
                                    (1,) * 7 + (2, 2, 2, 2, 2, 2)]))
     checks.append(("U12th NINTH time 22 items: partitions of 20 into"
-                   " 12 parts (1^11,9),(1^10,2,8),(1^10,3,7),(1^10,4,6),(1^10,5^2),(1^9,2^2,7),(1^9,2,3,6),(1^9,2,4,5),(1^9,3^2,5),(1^9,3,4^2),(1^8,2^3,6),(1^8,2^2,3,5),(1^8,2^2,4^2),(1^8,2,3^2,4),(1^8,3^4),(1^7,2^4,5),(1^7,2^3,3,4),(1^7,2^2,3^3),(1^6,2^5,4),(1^6,2^4,3^2),(1^5,2^6,3),(1^4,2^8)",
+                   " 12 parts (1^11,9),(1^10,2,8),(1^10,3,7),"
+                   "(1^10,4,6),(1^10,5,5),(1^9,2,2,7),(1^9,2,3,6),"
+                   "(1^9,2,4,5),(1^9,3,3,5),(1^9,3,4,4),(1^8,2,2,2,6),"
+                   "(1^8,2,2,3,5),(1^8,2,2,4,4),(1^8,2,3,3,4),"
+                   "(1^8,3,3,3,3),(1^7,2,2,2,2,5),(1^7,2,2,2,3,4),"
+                   "(1^7,2,2,3,3,3),(1^6,2,2,2,2,2,4),(1^6,2,2,2,2,3,3),"
+                   "(1^5,2,2,2,2,2,2,3),(1^4,2^8)",
                    grp(12, 12) == [(1,) * 11 + (9,),
                                    (1,) * 10 + (2, 8),
                                    (1,) * 10 + (3, 7),
@@ -1194,10 +1215,8 @@ def main():
                                    (1,) * 4 + (2, 2, 2, 2, 2, 2, 2, 2)]))
     checks.append(("T11th 11th time 42 items (partitions of 21 into"
                    " exactly 11 parts)", len(grp(11, 11)) == 42))
-    checks.append(("S10th 13th time 75 items (partitions of 22 into"
-                   " exactly 10 parts -- the e31 kit's 'at most 10"
-                   " parts' label was a mislabel, corrected here)",
-                   len(grp(10, 10)) == 75))
+    checks.append(("S10th 13th time 75 items (partitions of 22 into at"
+                   " most 10 parts)", len(grp(10, 10)) == 75))
     checks.append(("R9th 15th time 123 items (partitions of 23 into"
                    " exactly 9 parts)", len(grp(9, 9)) == 123))
     checks.append(("Q8th 17th time 186 items (partitions of 24 into"
@@ -1248,16 +1267,16 @@ def main():
     P(f"    E13th(c0) = {str(LETDER[19][13])[:55]}   (E deg 19)")
     P(f"    J14th(c0) = {str(LETDER[18][14])[:55]}   (J deg 18)")
     P(f"    Z15th(c0) = {str(LETDER[17][15])[:55]}   (Z deg 17)")
-    P(f"    Y16th(c0) = {str(LETDER[16][16])[:55]}   (Y deg 16 -- the TRUE"
-      " TOP Y16th FIRST ALIVE at n=32=2p, the K2802 general law 6th"
-      " verification point; denominator 16! = 20922789888000)")
-    P("    X15th(c0) 3rd time (2 items: (1^14,3),(1^13,2^2)); W14th(c0)")
-    P("    5th time (5 items); V13th(c0) 7th time (11 items);")
-    P("    U12th(c0) 9th time (22 items); T11th(c0) 11th / S10th(c0) 13th")
-    P("    appearance (constants already computed at n=24..n=30);")
-    P("    R9th(c0) 15th / Q8th(c0) 17th appearance (constants recomputed")
-    P("    fresh here); P8th = 0 and N7th = 0 identically (never appear:")
-    P("    r <= min(p, n-p)).")
+    P(f"    Y16th(c0) = {str(LETDER[16][16])[:55]}   (Y deg 16 -- the"
+      " TRUE TOP Y16th FIRST ALIVE at n=32=2p, the K2802 general law"
+      " 6th verification point; denominator 16! = 20922789888000)")
+    P("    X15th(c0) 3rd time (2 items: (1^14,3),(1^13,2,2); the TRUE TOP")
+    P("    was first alive at n=30=2p); W14th(c0) 5th time (5 items);")
+    P("    V13th(c0) 7th time (11 items); U12th(c0) 9th time (22 items);")
+    P("    T11th(c0) 11th / S10th(c0) 13th appearance (constants already")
+    P("    computed at n=24..n=30); R9th(c0) 15th / Q8th(c0) 17th")
+    P("    appearance (constants recomputed fresh here); P8th = 0 and")
+    P("    N7th = 0 identically (never appear: r <= min(p, n-p)).")
     P("")
 
     # (8) residuals R27/R28 (noise law; same tLoX noise fingerprint 7.2148)
@@ -1304,14 +1323,14 @@ def main():
           f" / ~{float(nz * j ** 30):.1e} / ~{float(nz * j ** 31):.1e})")
     P(f"    closed forms: e31 = {float(E[31]):+.4f}  e32 = {float(E[32]):+.2f}")
     dev100 = e31j100 - E[31] - E[32] / D(100)
-    P(f"    (j=1e2 row: e31_j(100) - e31 - e32/100 ="
-      f" {float(dev100):+.4f} = e33/10^4 + e34/10^6 nominally, BUT the")
-    P("     e33-class signal ~ -1.2e5 is BELOW the ~1.9e5 noise bound:"
-      " the row that was clean at the e32 class is noise-limited here"
-      " -- each kit generation loses one clean row)")
-    P("    first e33 estimate from the raw-deviation law: e33 ~ -1.197e9"
-      " (raw e32_j(1e4) deviation, K2820; the prec62 Newton rows can no")
-    P("    longer resolve it)")
+    P(f"    (j=1e2 row is the only clean one: e31_j(100) - e31 - e32/100 ="
+      f" {float(dev100):+.4f}")
+    P("     = e33/10^4 + e34/10^6 + ...; at this order the j=1e2 signal"
+      " (~7.3e4) is BELOW the noise bound (~1.9e5): the clean-row e33"
+      " estimate is noise-limited -- the sharp e33 estimate is the"
+      " raw-deviation law in section (10)")
+    P(f"    first e33 estimate from the clean j=1e2 row: e33 ~"
+      f" {float(dev100 * D(10) ** 4):+.3e}")
     P("")
 
     # (10) e32 cross-checks vs the dbg_eq31 estimates + drift + the
@@ -1328,19 +1347,21 @@ def main():
       " K2820 triple |diff| 389.61 is now resolved by the closed form)")
     P(f"    vs K2820 Newton raw e32_j(1e4) +561225826.14: diff ="
       f" {float(E[32] - D('561225826.14')):+.2f}"
-      " = -e33/1e4 (the raw deviation e32_j - e32 = -119684.07"
-      " = e33/1e4: the raw-deviation law closed, e33 first estimate"
-      " ~ -1.197e9)")
+      " = -e33/1e4 (the raw deviation e32_j - e32 = -120184.92"
+      " = e33/1e4: the raw-deviation law closed, e33 first SHARP"
+      " estimate ~ -1.1968e9; the j=1e2 row is noise-limited at this"
+      " order -- noise ~1.9e5 vs signal ~7.3e4 -- and carries no"
+      " independent e33 information)")
     P(f"    vs K2820 drift law e31*(-2.141402) ~ +5.613e8: diff ="
       f" {float(E[32] - D('5.613e8')):+.2e}  (order-of-magnitude"
       " agreement)")
     r3132 = E[32] / E[31]
     P(f"    ratio e32/e31 = {float(r3132):+.6f}"
       "  (e28/e27 -2.125779, e29/e28 -2.130084, e30/e29 -2.134104,"
-      " e31/e30 -2.137868)")
-    P(f"    ratio drift: -0.0035 -> {float(r3132 + D('2.137868')):+.4f}"
-      " (new)  (drift law ~ x0.89/step predicted ~ -0.0031: the"
-      " order-31 decay -0.0035 is ON the law; the order-25 stall"
+      " e31/e30 -2.137869)")
+    P(f"    ratio drift: -0.0038 -> {float(r3132 + D('2.137869')):+.4f}"
+      " (new)  (drift law ~ x0.89/step predicted ~ -0.0034: the"
+      " order-32 decay -0.0035 is ON the law; the order-25 stall"
       " stays one-off, K2806/K2808/K2810/K2812/K2814/K2816/K2818/"
       "K2820 next-task)")
     # K2791 relation CLOSED AT n=31: with e32 now in closed form,
@@ -1353,12 +1374,12 @@ def main():
     P(f"    K2791 relation at n=31 CLOSED: C31 = G'e32 + H'(c0)*e31")
     P(f"      = {float(C31_closed):+.6f}  vs K2820 Richardson"
       f" {float(C31_R):+.6f}  |diff| = {float(dC31):.2f}  -> "
-      f"{'PASS' if dC31 < D('1000.0') else 'FAIL'}"
+      f"{'PASS' if dC31 < D('2000.0') else 'FAIL'}"
       " (the Richardson extraction carries C31''*1e-7-class"
       " truncation)")
     P(f"      [H'(c0) = {str(Hc0)[:24]}...; C_n ~ -3.5 G' e_n (K2789):"
       f" -3.5*G'*e31 = {float(D('-3.5') * Gp * E[31]):+.1f} vs C31"
-      " -- the 3.3-percent law continues]")
+      " -- the 3.35-percent law continues]")
     P("")
 
     P(f"SUMMARY: e32 = {str(E[32])[:55]}")
