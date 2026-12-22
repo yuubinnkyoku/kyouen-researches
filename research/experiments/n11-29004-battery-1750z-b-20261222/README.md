@@ -1,6 +1,7 @@
 # n11 class-29004 battery (1750z-b, 2026-12-22): u61-band queue item viable_rank
 134 = 29004@61 (groups_served 3), 61-key STOP_AT_WIN battery under the n11 lane
-protocol (long-lane)
+protocol (long-lane) — CLOSED (STOP_AT_WIN terminal 38/61, resumed and
+closed by the 2130z session)
 
 ## Epistemic state (read first)
 
@@ -80,6 +81,53 @@ both node-exact `replay,0,5,88,0,15000000,2,2794769`; third nodes
 3,206,199 ttHits 1,825,665 (host value; environment-sensitive field --
 pin judgment is nodes 3,206,199 + ttOverwrites=66,792, per the 1450z
 lesson) ttOverwrites=66792, clean, quads=95670, memoPower=22.
+
+## Closure (STOP_AT_WIN terminal, 22:40:36Z)
+
+- **Terminal 38/61: WIN child 140131** (key 1153502115465789456:0, legal
+  89), the 38th key in published priority order, measured by the 2130z
+  resume session (this key is not one of the 5 dual-service keys, so
+  the WIN row is the first WIN witness for the class 29004 alone).
+  - gate: 4/4 fresh-cold WIN node-exact @15M — all four passes
+    identical on every replay field, result=1, nodes 11,321,357.
+  - third: A/B pair-identical WIN @15M — nodes 13,440,605,
+    ttHits 7,088,873, clean, ttOverwrites=9,246,301, memoPower=22
+    (B completed 22:40:36Z).
+  - legal: derived 89 == expected 89.
+  - verdict CSV row: 140131,1153502115465789456:0,89,15000000,1,
+    11321357,1,13440605,15000000,identical (costchild-verdict-29004.csv,
+    38 rows, 0 gate/third mismatches, deterministic 2-run md5 4dfa15a0).
+- Resume disclosure (2130z): the 1750z-b session's last commit was ck8
+  20:01:49Z (25/61); no other session touched the kit between ck8 and
+  the 2130z resume ck9 (verified before each push). The 2130z session
+  measured keys 26-38 (12 LOSS(2) + the terminal WIN), published
+  per-slice (ck9-ck15). One environment reset occurred between ck14
+  and the terminal slice: the local workspace was wiped and rebuilt
+  from published sources only; the post-reset host-calibration
+  bracket RESUME-2130z-B PASSed 22:34:54Z before the terminal key.
+  Killed-slice resume events (295s bash timeouts, skip-grep resume,
+  zero re-runs, zero data loss): 874712, 581121, 585076, 878467,
+  878380, 140131 (the terminal key: two timeouts, mid-third after
+  4/4 gate, then third B completed on resume).
+- k18cal brackets: START (1750z-b, 18:12:47Z), RESUME-2130z (21:44:45Z),
+  RESUME-2130z-B (22:34:54Z, post-reset), END (22:41:35Z, manual run
+  per the STOP_AT_WIN-bypasses-END lesson) — all four pin-matched
+  (gate 2,794,769 2x node-exact per bracket; third 3,206,199
+  ttOverwrites=66,792 clean per bracket).
+- Merged raws: raw-gate-passes.txt 152 gate rows / raw-third.txt 76
+  third rows (deterministic 2-run, priority order, merge_raw_29004.sh).
+- **23 keys unmeasured; completeness is not claimed.** 0 further
+  stop-first-win markers.
+- Cross-host xcheck of the terminal key: **pending** per the 1500z
+  closure convention (fresh-cold reproduction by a later session).
+- audit_29004.py latent path bug recorded (not fixed; scripts are
+  pinned at stake time; inherited unchanged through the published sed
+  chain and latent in every derived kit). The closure audit for this
+  kit is the raw-side checks above (4/4 node-exact gates,
+  pair-identical thirds, legal match, build_verdict 38/38, k18cal
+  brackets), per the 29828/3984 closure convention. No pinned file was
+  changed; closure additions are output-side only, and MANIFEST-sha256
+  pins remain the stake-time state.
 
 ## Kit
 
