@@ -2396,6 +2396,33 @@ class F64BaseChangeTests(unittest.TestCase):
         self.assertEqual(self.d["summary"]["max_points"], 4545)
 
 
+class F32IsomorphismClassesTests(unittest.TestCase):
+    """F32 fully resolved: 35 classes; last collision {66880,70162} is one class (K2961)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f32_isomorphism_classes.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_classes(self):
+        d = self.d
+        self.assertEqual(d["n_f32_isomorphism_classes"], 35)
+        self.assertEqual(d["merged_classes"], [[66880, 70162]])
+        self.assertEqual(d["n_singletons"], 34)
+        self.assertEqual(d["n_f32_tangent_profiles"], 35)
+        self.assertTrue(d["profile_complete_for_these_classes"])
+
+    def test_isomorphism_verified(self):
+        iso = self.d["isomorphism"]
+        self.assertTrue(iso["verified"])
+        self.assertEqual(iso["homogeneous_bad"], 0)
+        self.assertTrue(iso["invertible"])
+        self.assertTrue(iso["bijection_on_xf32"])
+        self.assertEqual(iso["lambda"], 19)
+        self.assertEqual(iso["candidate_index"], 137)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

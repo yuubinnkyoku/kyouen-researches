@@ -1256,6 +1256,15 @@
   "lower_bound": 17,
   "n_f32_classes": 17
  },
+ "f32_isomorphism_classes": {
+  "merged": [
+   [
+    66880,
+    70162
+   ]
+  ],
+  "n_f32_classes": 35
+ },
  "f32_tangent_profiles": {
   "n_f32_profiles": 35,
   "open_pair": [
@@ -6941,10 +6950,47 @@
    ],
    "gate": "VERIFYF64/36_rows_6_classes_21_components_bounds",
    "ok": true
+  },
+  {
+   "detail": [
+    35,
+    [
+     [
+      66880,
+      70162
+     ]
+    ]
+   ],
+   "gate": "F32ISO/35_classes_exactly_one_pair_and_34_singletons",
+   "ok": true
+  },
+  {
+   "detail": [
+    19,
+    137
+   ],
+   "gate": "F32ISO/isomorphism_verified_homogeneous_and_bijective",
+   "ok": true
+  },
+  {
+   "detail": [
+    57,
+    0
+   ],
+   "gate": "VERIFYF32ISO/all_57_checks_passed",
+   "ok": true
+  },
+  {
+   "detail": [
+    35,
+    57
+   ],
+   "gate": "VERIFYF32ISO/isomorphism_35_classes_search_logic_sound",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 490,
+ "gates_total": 494,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9462,6 +9508,11 @@
  "verify_f32_geometry": {
   "lines_enumerated_all_36": true,
   "n_checks": 46,
+  "n_failed": 0
+ },
+ "verify_f32_iso": {
+  "n_checks": 57,
+  "n_classes": 35,
   "n_failed": 0
  },
  "verify_f32_profiles": {

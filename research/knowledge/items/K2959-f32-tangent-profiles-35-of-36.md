@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K2957
   note: "F16 では 23 類 (22≤N≤23; 残る候補 A); F32 は F16 を含まないので独立 (F16 の A とは別問題)"
+- type: related
+  target: K2961
+  note: "K2959 の 35≤N≤36 を決着: 唯一の衝突 {66880,70162} が F32-同型 (structured search, 明示 M) → #F32-同型類 = 35 ちょうど; F32 接平面プロファイルは完全不変量"
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/f32_tangent_profiles.py
   role: solver
@@ -89,6 +92,7 @@ K2958 の F32 点・直線データ (verifyf32 が全 36 行の F32 直線を pa
 
 ## 限界
 
-- 未決の 1 対 {66880,70162} (N=35 or 36)。profile・2 点とも一致。
+- **K2961 で決着**: 唯一の候補 {66880,70162} は F32-同型 (明示 M, λ=19, 候補 137)
+  → #F32-同型類 = **35 ちょうど**; F32 接平面プロファイルはこの 36 類で完全不変量。
 - F32 の Aut、F64 以降、twist/descent は未計算。
 - F32 プロファイルは 36 代表についての計算。F32 一般の定理ではない。

@@ -1,0 +1,59 @@
+{
+ "basis_S": {
+  "P0": 34,
+  "P1": 1089,
+  "P2": 66,
+  "P3": 1090,
+  "t1_third": 1,
+  "t2_third": 1
+ },
+ "found": true,
+ "method": "basis: 2 Eckardt points on a line + 2 Eckardt points on a skew line; ratio c1/c0 and c3/c2 fixed by the third Eckardt point; c2 in F32* enumerated (31).",
+ "n_candidates_tested": 137,
+ "n_q_tuples": 4320,
+ "pair": [
+  66880,
+  70162
+ ],
+ "result": {
+  "M": [
+   [
+    31,
+    16,
+    12,
+    17
+   ],
+   [
+    19,
+    29,
+    28,
+    31
+   ],
+   [
+    29,
+    15,
+    30,
+    16
+   ],
+   [
+    13,
+    28,
+    19,
+    18
+   ]
+  ],
+  "Q": [
+   4111,
+   11381,
+   29195,
+   10119
+  ],
+  "c2": 13,
+  "full_check_ok": true,
+  "lambda": 19,
+  "r1": 19,
+  "r2": 30,
+  "tested": 137
+ },
+ "seconds": 2.0
+}

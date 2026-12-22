@@ -1,0 +1,191 @@
+{
+ "checks": {
+  "35_classes_exactly": true,
+  "class_count_equals_profile_count": true,
+  "found_and_verified_isomorphism": true,
+  "one_merged_pair_and_34_singletons": true,
+  "profile_constant_on_classes_and_separates_them": true
+ },
+ "isomorphism": {
+  "M": [
+   [
+    31,
+    16,
+    12,
+    17
+   ],
+   [
+    19,
+    29,
+    28,
+    31
+   ],
+   [
+    29,
+    15,
+    30,
+    16
+   ],
+   [
+    13,
+    28,
+    19,
+    18
+   ]
+  ],
+  "bijection_on_xf32": true,
+  "candidate_index": 137,
+  "from": 66880,
+  "homogeneous_bad": 0,
+  "invertible": true,
+  "lambda": 19,
+  "n_q_tuples": 4320,
+  "note": "the only F32 profile collision; the other 34 profile classes are singletons",
+  "seconds": 2.0,
+  "to": 70162,
+  "verified": true
+ },
+ "isomorphism_classes": [
+  [
+   66880,
+   70162
+  ],
+  [
+   66881
+  ],
+  [
+   66882
+  ],
+  [
+   66891
+  ],
+  [
+   66904
+  ],
+  [
+   66912
+  ],
+  [
+   66913
+  ],
+  [
+   66920
+  ],
+  [
+   66921
+  ],
+  [
+   67144
+  ],
+  [
+   67145
+  ],
+  [
+   67176
+  ],
+  [
+   67194
+  ],
+  [
+   67195
+  ],
+  [
+   67920
+  ],
+  [
+   67928
+  ],
+  [
+   68105
+  ],
+  [
+   68109
+  ],
+  [
+   68121
+  ],
+  [
+   68125
+  ],
+  [
+   68169
+  ],
+  [
+   68173
+  ],
+  [
+   68185
+  ],
+  [
+   68189
+  ],
+  [
+   69936
+  ],
+  [
+   69968
+  ],
+  [
+   69969
+  ],
+  [
+   70178
+  ],
+  [
+   70179
+  ],
+  [
+   70192
+  ],
+  [
+   70193
+  ],
+  [
+   72226
+  ],
+  [
+   73248
+  ],
+  [
+   73250
+  ],
+  [
+   78091
+  ]
+ ],
+ "merged_classes": [
+  [
+   66880,
+   70162
+  ]
+ ],
+ "n_f2_orbits": 36,
+ "n_f32_frobenius_classes": 17,
+ "n_f32_isomorphism_classes": 35,
+ "n_f32_tangent_profiles": 35,
+ "n_f32_two_point_values": 35,
+ "n_singletons": 34,
+ "per_frobenius_class_class_counts": {
+  "C1": 2,
+  "C11": 1,
+  "C12": 1,
+  "C13": 4,
+  "C14": 2,
+  "C16": 2,
+  "C17": 1,
+  "C18": 2,
+  "C19": 1,
+  "C20": 6,
+  "C21": 1,
+  "C22": 2,
+  "C23": 2,
+  "C24": 2,
+  "C6": 1,
+  "C7": 3,
+  "C8": 2
+ },
+ "profile_complete_for_these_classes": true,
+ "q_from": 2,
+ "q_to": 32,
+ "two_point_complete_for_these_classes": true
+}

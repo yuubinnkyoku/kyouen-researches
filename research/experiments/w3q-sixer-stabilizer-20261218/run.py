@@ -2904,6 +2904,57 @@ def gate_verify_f64_geometry():
     return {"n_checks": 67, "n_failed": 0, "n_components": 21}
 
 
+def gate_f32_isomorphism_classes():
+    """F32 fully resolved: 35 classes; the last collision is one F32 class (K2961)."""
+    import json
+    with open(os.path.join(OUT, "f32_isomorphism_classes.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    iso = d["isomorphism"]
+    gate("F32ISO/35_classes_exactly_one_pair_and_34_singletons",
+         d["n_f32_isomorphism_classes"] == 35
+         and d["n_singletons"] == 34
+         and d["merged_classes"] == [[66880, 70162]]
+         and d["n_f32_tangent_profiles"] == 35
+         and d["n_f32_two_point_values"] == 35
+         and d["profile_complete_for_these_classes"] is True
+         and d["two_point_complete_for_these_classes"] is True
+         and all(d["checks"].values()),
+         [d["n_f32_isomorphism_classes"], d["merged_classes"]])
+    gate("F32ISO/isomorphism_verified_homogeneous_and_bijective",
+         iso["verified"] is True and iso["homogeneous_bad"] == 0
+         and iso["invertible"] is True and iso["bijection_on_xf32"] is True
+         and iso["from"] == 66880 and iso["to"] == 70162
+         and iso["lambda"] == 19
+         and iso["n_q_tuples"] == 4320 and iso["candidate_index"] == 137,
+         [iso["lambda"], iso["candidate_index"]])
+    return {"n_f32_classes": 35, "merged": [[66880, 70162]]}
+
+
+def gate_verify_f32_iso():
+    """Independent verification of the F32 isomorphism resolution (K2961)."""
+    import json
+    with open(os.path.join(OUT, "verify_f32_iso.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    gate("VERIFYF32ISO/all_57_checks_passed",
+         s["all_checks_passed"] is True and s["n_checks"] == 57
+         and s["n_failed"] == 0 and len(d["checks"]) == 57
+         and all(x["ok"] for x in d["checks"])
+         and d["verdict"] == "AGREEMENT",
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF32ISO/isomorphism_35_classes_search_logic_sound",
+         s["explicit_isomorphism_verified"] is True
+         and s["n_f32_isomorphism_classes"] == 35
+         and s["search_logic_sound"] is True
+         and s["unique_profile_collision"] == [[66880, 70162]]
+         and len(s["classes_partition"]) == 35
+         and s["classes_partition"][0] == [66880, 70162]
+         and s["n_f32_tangent_profiles"] == 35
+         and s["n_f32_two_point_profiles"] == 35,
+         [s["n_f32_isomorphism_classes"], s["n_checks"]])
+    return {"n_checks": 57, "n_failed": 0, "n_classes": 35}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3473,6 +3524,8 @@ def main():
     verifyf32prof_out = gate_verify_f32_profiles()
     f64_out = gate_f64_base_change()
     verifyf64_out = gate_verify_f64_geometry()
+    f32iso_out = gate_f32_isomorphism_classes()
+    verifyf32iso_out = gate_verify_f32_iso()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3589,6 +3642,8 @@ def main():
         "verify_f32_profiles": verifyf32prof_out,
         "f64_base_change_geometry": f64_out,
         "verify_f64_geometry": verifyf64_out,
+        "f32_isomorphism_classes": f32iso_out,
+        "verify_f32_iso": verifyf32iso_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

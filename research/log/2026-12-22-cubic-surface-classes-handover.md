@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (490 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (268 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (494 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (270 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -420,3 +420,27 @@ uv run --locked python -m unittest test_sixer   # テスト (268 個, ~35 秒)
   新ゲート `F64BASE/*` 3 + `VERIFYF64/*` 2 = 5 → **490 ゲート / 268 テスト**。K2960 追加。
 - 残る問い: F64 同型類の正確な数、F16 候補 A、F32 候補 {66880,70162}、F64 プロファイル、
   Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 12): F32 同型類 35 ちょうど (K2961)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f32-isomorphism-classes.md`。
+
+- K2959 の唯一の F32 衝突 {66880,70162} を **structured search** で合流:
+  {66880,70162} の F32 幾何は 1185 点・15 直線・15 Eckardt (doily GQ(2,2);
+  各直線 3 Eckardt・6 交差)。基底 = 直線上の 2 Eckardt + skew 直線上の 2 Eckardt;
+  c1/c0・c3/c2 は第 3 Eckardt 点の座標 t'/t で確定; c2∈F32* の 31 通り。
+  90×48×31=133,920 候補中 **137 番目**で発見 (2.0 s): λ=19, c2=13,
+  M=[[31,16,12,17],[19,29,28,31],[29,15,30,16],[13,28,19,18]]。
+  検証: F(T,Mp)=19·F(S,p) 全 33825 点 (bad 0)・可逆・X(F32) 上の全単射。
+- → **#F32-同型類 = 35 ちょうど** (1 合流対 {66880,70162} + 34 単独)。
+  **F32 接平面プロファイル (35 値) はこの 36 類で完全不変量** (2 点不変量も同様)。
+- F32-Frobenius 類 C16 [66880,73250,70162] → {66880,70162} と {73250} の 2 類。
+- F32 は F16 を含まないので独立: F32-同型の {66880,70162} は F16 では別類。
+- 新規: `f32_pair_isom_search.py`, `f32_isom_summary.py`; 出力
+  `output/f32_isom_search_66880_70162.json`, `output/f32_isomorphism_classes.json`,
+  `output/verify_f32_iso.json`。新ゲート `F32ISO/*` 2 → **492 ゲート / 270 テスト**。
+  K2961 追加、K2959 更新。
+- 残る問い: F16 候補 A (22≤N≤23)、F64 (6≤N≤21)、F128 以降、Aut、twist。
