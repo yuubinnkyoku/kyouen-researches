@@ -57,7 +57,10 @@ From-scratch start; claim pushed before measurement
 
 ## Status
 
-- **IN PROGRESS (33/59 published at ck3, 0 WIN).**
+- **COMPLETE (1450z closure, 2026-12-22): STOP_AT_WIN terminal 57/59,
+  WIN child 45072; see the Closure section and
+  research/claims/2026-12-22-1450z-12213-closure.md.** (Earlier state:
+  IN PROGRESS 33/59 published at ck3, 0 WIN.)
 - k18cal START PASS at staging (both pins node-exact on this host:
   gate 2,794,769 x2 passes, third 3,206,199/1,825,665 ttOverwrites=66792).
 - Keys 265118/158684/168519/350122/414203/413860/412438/409651/404952/403653/396069/385386/371516/353709/328506/414223/414014/412825/410314/406061/387272/397820/387733/374608/357500/333571/414135/413145/410942/407083/76454/399329/390027 (33): all LOSS(2) two-impl (gate 4/4
@@ -78,6 +81,46 @@ From-scratch start; claim pushed before measurement
 - Dual-service cross-kit verification pending: 158684 (4270 in flight),
   168519 (6490 COMPLETE 2/59 STOP_AT_WIN, no prior row), 265118 (7397
   u57-band kit has no serves_count-2 keys).
+- Verdicts are NOT consumed. Every row is adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
+  UNKNOWN (unchanged).
+
+## Closure (1450z, 2026-12-22)
+
+- **STOP_AT_WIN terminal 57/59: WIN child 45072** (key
+  1297036709862572032:16385, legal 92, single-service, 57th of 59 in
+  priority order) = WIN(1) two-impl @15M: gate 4/4 fresh-cold node-exact
+  WIN(1) 6,085,603, third A/B pair-identical WIN(1) 7,042,124/3,900,816
+  @15M clean. STOP_FIRST_WIN 14:14:10Z 2026-12-21. 56 LOSS(2) two-impl
+  children (55 @15M gate + 380211 @30M battery after 4/4 INDET @15M;
+  third-side A30/B30 escalations: 158684 16,189,049, 402353 17,036,629).
+  REMAINING 2 keys (274269, 54839) unmeasured (STOP_AT_WIN terminal; no
+  completeness claim).
+- 1450z closure takeover after ~36h post-stop silence (verdict CSV
+  unpublished). Raw-side gaps found and repaired (all disclosed, fresh-cold
+  re-measured on this host, same engines/pins/invocation; comment lines
+  mark the repairs in raw-gate-passes.txt):
+  - 343083 / 414246 / 414237: ALL 4 gate rows were missing from the
+    published raw-gate-passes.txt (done markers 12:59:54Z / 13:03:42Z /
+    13:05:41Z 2026-12-21; third rows were published). Repaired 4/4
+    node-exact LOSS(2): 9,315,232 / 7,861,249 / 4,378,911
+    (scripts/repair_gate_1450z.sh).
+  - 364744: its pp4 block was truncated to the first comment line by the
+    ~13:2xZ 2026-12-21 env reset (pp1..pp3 complete node-exact 2,075,473;
+    slice4 console shows pp4 done 12:55:14Z pre-reset). Repaired pp4
+    node-exact 2,075,473 (scripts/repair_364744_pp4_1450z.sh). The
+    truncated comment line is left in place as reset evidence.
+- Closure pipeline: build_verdict 57 rows, 0 mismatch, deterministic (md5
+  477557117ebb130ff18328896ea8db3c stable across 2 runs); audit
+  (scripts/audit_12213_closure.py) 56 PASS + 1 expected terminal
+  signature (45072), 0 FAIL; k18cal END bracket PASS 15:21:15Z (end1/end2
+  gate 2,794,769 node-exact, thirdEND 3,206,199/1,825,665
+  ttOverwrites=66792; the whole published k18cal chain START/rr/rc/rc2
+  is pin-consistent).
+- The 1450z published-winchild registry addendum (f19e1edc05) already
+  carries 45072 as a raws-derived WIN row; this closure publishes the
+  verdict CSV (output/costchild-verdict-12213.csv) and the repaired gate
+  raws that the registry row rests on.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only. 11x11 empty board:
   UNKNOWN (unchanged).
