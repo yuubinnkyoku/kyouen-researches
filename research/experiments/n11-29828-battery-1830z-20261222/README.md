@@ -1,6 +1,7 @@
 # n11 class-29828 battery (1830z, 2026-12-22): u61-band queue item viable_rank
 135 = 29828@61 (groups_served 3), 61-key STOP_AT_WIN battery under the n11 lane
-protocol (long-lane)
+protocol (long-lane) — COMPLETE (STOP_AT_WIN terminal 3/61, same-session
+closure)
 
 ## Epistemic state (read first)
 
@@ -77,7 +78,39 @@ both node-exact `replay,0,5,88,0,15000000,2,2794769`; third nodes
 pin judgment is nodes 3,206,199 + ttOverwrites=66,792, per the 1450z
 lesson) ttOverwrites=66792, clean, quads=95670, memoPower=22.
 
+## Closure (1830z, same session) — COMPLETE
+
+STOP_AT_WIN terminal 3/61 (18:42:38Z), measured in published priority
+order (first 3 keys), 58 keys unmeasured, completeness not claimed:
+
+- **889273 = WIN(1)** @15M two-impl: gate 4/4 fresh-cold node-exact
+  5,755,173, third A/B pair-identical 6,789,250, both implementations
+  result=1. **Dual-service 29828+34796** (priority 43): this is a WIN
+  witness for both classes under ifadopted_r6. Adoption-pending
+  scratch, verdict NOT consumed, WIN/LOSS adjudication is the chain
+  owner's alone.
+- 886604 = LOSS(2) @15M two-impl (priority 42): gate 4/4 node-exact
+  2,916,921, third A/B pair-identical 3,330,528.
+- 889588 = LOSS(2) @15M two-impl (priority 45): gate 4/4 node-exact
+  3,794,437, third A/B pair-identical 4,368,389. Post-stop in-flight
+  completion: launched 18:39:01Z before the 18:42:38Z STOP_FIRST_WIN
+  marker, completed 18:43:08Z, disclosed per the 16246 convention.
+
+k18cal END bracket PASS 18:44:42Z (gate 4/4 passes START+END
+node-exact 2,794,769; third 2/2 rows nodes 3,206,199
+ttOverwrites=66,792 clean). WIN-aware closure audit 45/45 PASS
+(2-run byte-exact); **the WIN-aware closure audit script is published
+alongside its output** (output/audit_29828_closure.py +
+output/audit-29828-closure.txt), closing the reproducibility gap
+left by the 28750/23763 closures whose WIN-aware audit scripts stayed
+session-local. Verdict CSV 3 rows (CRLF) 0 mismatches. Killed-slice
+resume events disclosed in output/completion-console-1830z.txt
+(300s bash timeout mid-third/mid-gate, skip-grep resume, zero data
+loss, zero re-runs of completed passes).
+
 ## Kit
 
 research/experiments/n11-29828-battery-1830z-20261222/
-(MANIFEST-sha256 13 lines, self-line true-empty-hash convention).
+(MANIFEST-sha256 13 lines, self-line true-empty-hash convention;
+MANIFEST pins the stake-time state, closure additions are
+output-side only per the lane convention).
