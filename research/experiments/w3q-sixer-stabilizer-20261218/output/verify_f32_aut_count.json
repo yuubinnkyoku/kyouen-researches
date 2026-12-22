@@ -1,0 +1,264 @@
+{
+ "basis_audit": {
+  "P_equals_file_basis": true,
+  "all_basis_points_eckardt": true,
+  "basis": [
+   34,
+   1089,
+   66,
+   1090
+  ],
+  "basis_inverse_ok": true,
+  "basis_matrix_rank_4": true,
+  "basis_points_distinct": true,
+  "lines": [
+   9,
+   13
+  ],
+  "lines_skew": true,
+  "t1_third_coordinate": 1,
+  "t2_third_coordinate": 1
+ },
+ "claim": "|Aut_F32(66880)| = 720 (K2969)",
+ "completeness_audit": {
+  "a_basis_is_projective_frame": "P0,P1 are distinct Eckardt points on a line l1; P2,P3 are distinct Eckardt points on a line l2 skew to l1.  l2 disjoint from l1 spans PG3, so the four vectors are independent (4x4 basis matrix rank 4, inverse checked).  Verified: rank 4, lines skew, all four Eckardt.",
+  "b_every_automorphism_maps_P_to_enumerated_Q": "For a smooth cubic surface the anticanonical class is O(1), so every F32-automorphism is induced by a unique PGL4(F32) element.  It maps F32-lines to F32-lines and F32-Eckardt points to F32-Eckardt points; the image of (P0,P1) is an ordered collinear Eckardt pair and the image of (P2,P3) an ordered pair on a skew line.  All 90*48=4320 such Q tuples are enumerated; Q frames are independent (4320/4320).",
+  "c_parameterization_exact_once": "Fix c0=1 (unique scaling).  Then M P1 = r1 Q1 with r1 forced by the third Eckardt point, M P2 = c2 Q2, M P3 = c2*r2 Q3 with r2 also forced.  (Q,r1,r2,c2) determines M uniquely, and M determines Q=image of P and c2 uniquely.  Enumerated 4320*31=133920 tuples -> 133920 DISTINCT projective matrices (checked by canonicalization); each of the 720 hits reconstructs exactly from its stored (Q,r1,r2,c2).",
+  "d_ratio_rule": "On each line there are exactly 3 Eckardt points, so for an ordered pair (E0,E1) there is a unique third E2 ~ E0 + t E1 with t in F32*.  M(E2) ~ Q0 + t*(c1/c0) Q1 must equal the third Eckardt point of the target line, so c1/c0 = t'/t; similarly c3/c2 = t'/t for l2.  Here all 90 ordered pairs have t=1 (the 15 Eckardt points are exactly the 15 F2-points; each line is an F2-line, third = E0+E1), so r1=r2=1 for all 4320 Q.  Verified on all 720 hits that M maps the third Eckardt point of each basis line to the target third Eckardt point; all hit r1,r2 equal t'/t.",
+  "e_c2": "c2 runs over all 31 elements of F32* for every Q tuple: 4320*31=133920 candidates, 133920 distinct projective matrices, candidate count matches file; no linear-condition shortcut is applied in f32_aut_count.py (loop `for c2 in range(1,32)`).  All 720 hits happen to have c2=1, r1=r2=1 (all hit matrices have {0,1} entries), i.e. the group is the F2-rational one; this is a result, not a pruning of the enumeration.",
+  "f_sample_filter_safe": "All 12 sample points lie in X(F32) (original zidx order == our X).  Any F32-automorphism maps X(F32) into X(F32), so the necessary sample filter cannot discard a true automorphism.  All 720 hits pass it.  Alternate frame A re-tests the complete candidate space with the exact polynomial identity and NO sample filter and gets the same 720.",
+  "g_exact_test": "F(Mx) is expanded coefficient-wise (degree 3 < 32).  F(Mx)=lambda*F(x), lambda!=0, is equivalent to M inducing an automorphism of X.  Independently recomputed lambda for all 720 hits: all 1.  For 30 random hits, directly checked F(Mx)=F(x) at all 33825 points of PG(3,32) (0 failures) and bijection on the 1185 X points.",
+  "h_no_known_flaw": "No flaw found.  The only standard inputs not re-proved here are smoothness of the cubic surface and the fact that Aut(X) embeds in PGL4 via the anticanonical embedding."
+ },
+ "concerns": [
+  "not a flaw: all 90 ordered-pair third-Eckardt coordinates are t=1 and all 720 hits have r1=r2=c2=1 (matrices in GL4(F2)); the c2 loop over all 31 nonzero values is nevertheless complete and was executed in full."
+ ],
+ "enumeration_audit": {
+  "all_31_c2_tested_for_every_Q_no_early_condition": true,
+  "c2_values_are_all_of_F32_star": true,
+  "matches_file": true,
+  "n_Q_tuples": 4320,
+  "n_Q_tuples_are_frames": 4320,
+  "n_Q_tuples_distinct": 4320,
+  "n_c2_values": 31,
+  "n_candidates_tested_file": 133920,
+  "n_candidates_tested_recomputed": 133920,
+  "n_distinct_projective_matrices_in_candidate_space": 133920,
+  "n_hit_classes_not_in_candidate_space": 0,
+  "n_hit_projective_classes_in_candidate_space": 720,
+  "n_ordered_collinear_eck_pairs": 90,
+  "n_ordered_pairs_on_skew_line": 6,
+  "n_skew_lines_per_line": 8,
+  "parameterization_injective": true
+ },
+ "f16_sanity": {
+  "25920_over_720": 36,
+  "720_divides_25920": true,
+  "F4_contained_in_F16": true,
+  "F4_contained_in_F32": false,
+  "four_divides_16": true,
+  "four_does_not_divide_32": true,
+  "n_aut_f16_from_file": 25920,
+  "note": "|Aut_F16(66880)|=25920=36*720 agrees with the Fermat/Hermitian surface picture: the geometric automorphism group has order 25920 and is defined over F4, so F16 (containing F4) sees all of it, while F32 has subfields only F2,F32 (F4 not contained) and sees only the 720 F2-rational automorphisms.  The direct GL4(F2) enumeration gives 720 = |S6|, matching K2968 context.",
+  "ratio_f16_over_f32": 36,
+  "subfields_of_F16": [
+   "F2",
+   "F4",
+   "F16"
+  ],
+  "subfields_of_F32": [
+   "F2",
+   "F32"
+  ]
+ },
+ "f2_sanity": {
+  "aut_f2_count_direct_enumeration": 720,
+  "aut_f2_orbit_size_in_f2_isomorphism_classes": 28,
+  "aut_f2_order_in_f2_isomorphism_classes": 720,
+  "aut_f2_order_times_orbit_size": 20160,
+  "aut_f2_set_equals_f32_hits": true,
+  "f2_aut_structures_element_order_distribution": {
+   "1": 1,
+   "2": 75,
+   "3": 80,
+   "4": 180,
+   "5": 144,
+   "6": 240
+  },
+  "f2_aut_structures_identified_tentative": "S6",
+  "f32_hits_all_in_gl4_f2": true,
+  "gl4_f2_invertible_count": 20160,
+  "gl4_f2_order": 20160,
+  "gl4_f2_over_aut_f2": 28
+ },
+ "field": {
+  "add_assoc_all_32_cubed": true,
+  "fval_formula_matches_prior_evaluator_on_all_points": true,
+  "mul_assoc_all_32_cubed": true,
+  "mul_distributive_all_32_cubed": true,
+  "n_f2_points_on_X": 15,
+  "n_points_pg3": 33825,
+  "n_xpts_f32": 1185,
+  "nonzero_inverse_ok": true
+ },
+ "hit_verification": {
+  "Q_tuple_in_enumeration_bad": 0,
+  "all_720_map_1185_X_points_into_X": true,
+  "all_entries_in_F2": true,
+  "all_entries_in_F32": true,
+  "all_inverse_closure": true,
+  "all_invertible": true,
+  "all_lambda_1": true,
+  "basis_image_relation_bad": 0,
+  "c2_field_bad": 0,
+  "element_order_distribution": {
+   "1": 1,
+   "2": 75,
+   "3": 80,
+   "4": 180,
+   "5": 144,
+   "6": 240
+  },
+  "element_order_distribution_equals_S6": true,
+  "element_order_distribution_matches_f2_iso_aut_structures": true,
+  "full_point_identity_sample": {
+   "bad": 0,
+   "n_hits": 30,
+   "n_points": 33825,
+   "x_bijection_bad": 0
+  },
+  "generated_subgroup_equals_hit_set": true,
+  "generated_subgroup_size": 720,
+  "generators_found": 6,
+  "group_status": "all 720 hits invertible and inverse-closed; all 720 generated by 6 elements; set is a group of order 720",
+  "identity_in_set": true,
+  "inverse_exact_matrix_missing": 0,
+  "inverse_projective_class_missing": 0,
+  "lambda_field_agrees_with_file": true,
+  "lambda_recomputed_histogram": {
+   "1": 720
+  },
+  "n_distinct_matrices_exact": 720,
+  "n_distinct_projective_classes": 720,
+  "n_hits": 720,
+  "n_invertible": 720,
+  "original_12_point_sample_filter_bad_all_hits": 0,
+  "random_products_2000_failures": 0,
+  "ratio_rule_bad": 0,
+  "reconstruction_from_Q_r1_r2_c2_bad": 0,
+  "third_eckardt_image_bad": 0,
+  "x_image_bad_count_over_all_720": 0
+ },
+ "independent_alternate_basis_reruns": [
+  {
+   "basis": [
+    33,
+    34,
+    2113,
+    2
+   ],
+   "exact_identity_on_all_candidates": true,
+   "hits_equal_original_720_set": true,
+   "hits_minus_original": 0,
+   "identity_in_set": true,
+   "lambdas": {
+    "1": 720
+   },
+   "lines": [
+    0,
+    5
+   ],
+   "n_candidates_tested": 133920,
+   "n_hits": 720,
+   "n_sample_survivors": 133920,
+   "original_minus_hits": 0,
+   "t1_third_coordinate": 1,
+   "t2_third_coordinate": 1
+  },
+  {
+   "basis": [
+    65,
+    66,
+    2113,
+    2
+   ],
+   "exact_identity_on_all_candidates": false,
+   "hits_equal_original_720_set": true,
+   "hits_minus_original": 0,
+   "identity_in_set": true,
+   "lambdas": {
+    "1": 720
+   },
+   "lines": [
+    1,
+    5
+   ],
+   "n_candidates_tested": 133920,
+   "n_hits": 720,
+   "n_sample_survivors": 720,
+   "original_minus_hits": 0,
+   "t1_third_coordinate": 1,
+   "t2_third_coordinate": 1
+  }
+ ],
+ "independent_geometry": {
+  "all_xpts_on_some_line": true,
+  "eckardt_equals_f2_points": true,
+  "eckardt_on_three_lines": true,
+  "eckardt_per_line": {
+   "3": 15
+  },
+  "expected_contained_pairs_15_times_C33_2": 7920,
+  "geometry_matches_f32_pair_isom_search_geom": true,
+  "line_intersection_size_histogram": {
+   "0": 60,
+   "1": 45
+  },
+  "line_sizes": {
+   "33": 15
+  },
+  "lines_meeting_6_others": {
+   "6": 15
+  },
+  "n_contained_xpoint_pairs": 7920,
+  "n_eckardt_points": 15,
+  "n_f2_points": 15,
+  "n_lines": 15,
+  "n_xpts": 1185,
+  "through_count_histogram": {
+   "0": 33360,
+   "1": 450,
+   "3": 15
+  }
+ },
+ "not_checked_here": "rank/status flags already in K2958/K2961/K2968 context; the standard Aut(S) -> PGL4 embedding and smoothness are taken as given (geometry re-derived).",
+ "ordered_pair_audit": {
+  "all_lines_have_8_skew_partners": true,
+  "all_t_nonzero": true,
+  "n_ordered_collinear_eckardt_pairs": 90,
+  "skew_lines_per_line": {
+   "0": 8,
+   "1": 8,
+   "10": 8,
+   "11": 8,
+   "12": 8,
+   "13": 8,
+   "14": 8,
+   "2": 8,
+   "3": 8,
+   "4": 8,
+   "5": 8,
+   "6": 8,
+   "7": 8,
+   "8": 8,
+   "9": 8
+  },
+  "t_coordinate_histogram": {
+   "1": 90
+  }
+ },
+ "rep": 66880,
+ "runtime_seconds": 31.4,
+ "source": "output/f32_aut_count_66880.json",
+ "verdict": "AGREES: independent recomputation of geometry, full candidate-space audit, all-720-hit checks, direct GL4(F2) enumeration, and two alternate-frame re-enumerations all give |Aut_F32(66880)| = 720; the 720 F32 automorphisms are exactly the 720 F2 automorphisms (all matrices have entries in {0,1}), with lambda=1 for all."
+}

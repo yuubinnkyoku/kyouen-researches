@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (523 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (284 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (527 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (286 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -590,3 +590,19 @@ uv run --locked python -m unittest test_sixer   # テスト (284 個, ~35 秒)
   新ゲート `F16AUT/*` 2 + `VERIFYF16AUT/*` 2 = 4 → **523 ゲート / 284 テスト**。K2968 追加。
 - 残る問い: 他の F16 類 (67920 は Eckardt 5 点で同法不可)・F32/F64 の Aut、twist、
   F128 同型類数、F1024 以降。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 20): F32 自己同型 |Aut_F32(66880)| = 720 (K2969)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f32-aut-720.md`。
+
+- F32 同型類 {66880,70162} (15 直線・15 Eckardt の doily) の自己同型を
+  構造化全列挙 (4320 Q × 31 c2 = 133,920 候補) で計算: **|Aut_F32(66880)| = 720**
+  (相異なる 720, すべて λ=1, 恒等含む)。|Aut_F2(66880)|=720 と同じ →
+  **F32 は自己同型を増やさない** (F16 の 25920 と対照; F32 は F4 を含まない)。
+- 新規: `f32_aut_count.py`; 出力 `output/f32_aut_count_66880.json` (+log),
+  `output/verify_f32_aut_count.json`。新ゲート `F32AUT/*` 2 →
+  **525 ゲート / 286 テスト**。K2969 追加。
+- 残る問い: Aut_F64 (F4 を含む → 25920 と予想)、twist/descent、F128 同型類数。

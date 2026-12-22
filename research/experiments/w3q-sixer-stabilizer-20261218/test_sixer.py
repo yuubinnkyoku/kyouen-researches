@@ -2602,6 +2602,30 @@ class F16AutCountTests(unittest.TestCase):
         self.assertEqual(25920 // 720, 36)
 
 
+class F32AutCountTests(unittest.TestCase):
+    """|Aut_F32(66880)| = 720 = |Aut_F2(66880)| (no growth over F32) (K2969)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f32_aut_count_66880.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_count(self):
+        d = self.d
+        self.assertEqual(d["n_aut_f32"], 720)
+        self.assertEqual(len(d["all_hits"]), 720)
+        self.assertEqual(d["lambdas"], {"1": 720})
+        self.assertEqual(d["n_candidates_tested"], 133920)
+        mats = {tuple(map(tuple, h["M"])) for h in d["all_hits"]}
+        self.assertEqual(len(mats), 720)
+        self.assertIn(((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)),
+                      mats)
+
+    def test_no_growth(self):
+        self.assertEqual(self.d["n_aut_f32"], 720)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

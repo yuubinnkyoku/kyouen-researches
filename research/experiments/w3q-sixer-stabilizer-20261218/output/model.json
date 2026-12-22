@@ -1273,6 +1273,9 @@
   "n_iso_classes": 36,
   "total_orbits_all_forms": 142
  },
+ "f32_aut_count": {
+  "n_aut_f32_66880": 720
+ },
  "f32_base_change_geometry": {
   "lower_bound": 17,
   "n_f32_classes": 17
@@ -7312,10 +7315,42 @@
    ],
    "gate": "VERIFYF16AUT/candidate_count_4665600_and_subset_rerun_exact",
    "ok": true
+  },
+  {
+   "detail": [
+    720,
+    720
+   ],
+   "gate": "F32AUT/Aut_F32_66880_720_distinct_lambda_1",
+   "ok": true
+  },
+  {
+   "detail": [
+    720,
+    720
+   ],
+   "gate": "F32AUT/equals_Aut_F2_720_no_growth_over_F32",
+   "ok": true
+  },
+  {
+   "detail": [
+    720,
+    720
+   ],
+   "gate": "VERIFYF32AUT/agrees_720_hits_are_exactly_the_F2_automorphisms",
+   "ok": true
+  },
+  {
+   "detail": [
+    133920,
+    2
+   ],
+   "gate": "VERIFYF32AUT/enumeration_133920_and_alternate_frames_agree",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 523,
+ "gates_total": 527,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9850,6 +9885,11 @@
  "verify_f2_iso": {
   "all_passed": true,
   "n_checks": 107
+ },
+ "verify_f32_aut_count": {
+  "all_hits_are_F2_automorphisms": true,
+  "n_aut_f32": 720,
+  "n_checks": 2
  },
  "verify_f32_geometry": {
   "lines_enumerated_all_36": true,

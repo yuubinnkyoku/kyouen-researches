@@ -3355,6 +3355,59 @@ def gate_verify_f16_aut():
     return {"n_checks": 2, "n_aut_f16": 25920}
 
 
+def gate_f32_aut_count():
+    """|Aut_F32(66880)| = 720 = |Aut_F2(66880)| (no growth over F32) (K2969)."""
+    import json
+    with open(os.path.join(OUT, "f32_aut_count_66880.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    hits = d["all_hits"]
+    mats = {tuple(map(tuple, h["M"])) for h in hits}
+    ident = tuple(map(tuple, [[1, 0, 0, 0], [0, 1, 0, 0],
+                              [0, 0, 1, 0], [0, 0, 0, 1]]))
+    gate("F32AUT/Aut_F32_66880_720_distinct_lambda_1",
+         d["n_aut_f32"] == 720 and len(hits) == 720 and len(mats) == 720
+         and ident in mats and d["lambdas"] == {"1": 720}
+         and d["n_candidates_tested"] == 133920,
+         [d["n_aut_f32"], len(mats)])
+    with open(os.path.join(OUT, "f2_isomorphism_classes.json"), encoding="utf-8") as fh:
+        iso = json.load(fh)
+    aut720 = next(o["aut_order"] for o in iso["orbits"] if o["rep"] == 66880)
+    gate("F32AUT/equals_Aut_F2_720_no_growth_over_F32",
+         aut720 == 720 and d["n_aut_f32"] == 720,
+         [aut720, d["n_aut_f32"]])
+    return {"n_aut_f32_66880": 720}
+
+
+def gate_verify_f32_aut():
+    """Independent verification of |Aut_F32(66880)|=720 (verify_f32_aut_count.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f32_aut_count.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    hv = d["hit_verification"]
+    ea = d["enumeration_audit"]
+    alt = d["independent_alternate_basis_reruns"]
+    gate("VERIFYF32AUT/agrees_720_hits_are_exactly_the_F2_automorphisms",
+         d["verdict"].startswith("AGREES")
+         and hv["all_lambda_1"] is True and hv["all_invertible"] is True
+         and hv["all_inverse_closure"] is True
+         and hv["all_720_map_1185_X_points_into_X"] is True
+         and hv["all_entries_in_F2"] is True
+         and d["f2_sanity"]["aut_f2_set_equals_f32_hits"] is True
+         and d["f2_sanity"]["aut_f2_count_direct_enumeration"] == 720,
+         [d["f2_sanity"]["aut_f2_count_direct_enumeration"], 720])
+    gate("VERIFYF32AUT/enumeration_133920_and_alternate_frames_agree",
+         ea["n_candidates_tested_recomputed"] == 133920
+         and ea["matches_file"] is True
+         and ea["n_Q_tuples"] == 4320
+         and d["basis_audit"]["basis_matrix_rank_4"] is True
+         and len(alt) >= 2
+         and all(a["hits_equal_original_720_set"] is True for a in alt)
+         and d["independent_geometry"]["geometry_matches_f32_pair_isom_search_geom"] is True,
+         [ea["n_candidates_tested_recomputed"], len(alt)])
+    return {"n_checks": 2, "n_aut_f32": 720,
+            "all_hits_are_F2_automorphisms": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3940,6 +3993,8 @@ def main():
     verifyf512_out = gate_verify_f512_geometry()
     f16aut_out = gate_f16_aut_count()
     verifyf16aut_out = gate_verify_f16_aut()
+    f32aut_out = gate_f32_aut_count()
+    verifyf32aut_out = gate_verify_f32_aut()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -4072,6 +4127,8 @@ def main():
         "verify_f512_geometry": verifyf512_out,
         "f16_aut_count": f16aut_out,
         "verify_f16_aut_count": verifyf16aut_out,
+        "f32_aut_count": f32aut_out,
+        "verify_f32_aut_count": verifyf32aut_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
