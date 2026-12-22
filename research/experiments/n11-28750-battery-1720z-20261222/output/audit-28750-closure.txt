@@ -1,0 +1,11 @@
+PASS 561715 capres=15000000 res15=2 result=2 nodes=3696957
+PASS 855096 capres=15000000 res15=2 result=2 nodes=2526106
+PASS 873840 capres=15000000 res15=1 result=1 nodes=5852387
+PASS 873751 capres=15000000 res15=1 result=1 nodes=12109804
+PASS 395857 capres=15000000 res15=2 result=2 nodes=3242664
+PASS terminal: STOP_FIRST_WIN 873840 at 18:11:59Z (terminal 3/61)
+PASS terminal: post-stop completion 873751 (WIN, disclosed); 395857 completed LOSS post-stop without a marker
+PASS k18cal gate: 4/4 passes (START pp1/pp2 + END pp1/pp2) node-exact 2,794,769 result=2
+PASS k18cal third: 2/2 (START + END) nodes 3,206,199 ttHits 1,825,665 ttOverwrites=66,792 clean
+AUDIT done-keys=5 PASS=9 FAIL=0
+REMAINING 56 keys (battery terminal, not measured)
