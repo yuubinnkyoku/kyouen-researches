@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (475 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (262 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (481 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (264 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -359,3 +359,25 @@ uv run --locked python -m unittest test_sixer   # テスト (262 個, ~35 秒)
 - 残る問い: A の F16-同型性 (N=22 or 23)、F16 Aut、F32 以降、twist。
 - 残る問い: 36 類の幾何的分類 (名前・線配置); q=3 の同型類; 文献値照合;
   特異 106 軌道の分類; Aut=720 の群の同定 (aut_structures 参照)。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 9): F2 → F32 底変換 (K2958)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f32-base-change.md`。
+
+- F32-Frobenius = g⁵ (`power[5]`)。36 類は **17 F32-Frobenius 類** に分かれる
+  (C1:2, C6:1, C7:3, C8:2, C11:1, C12:1, C13:4, C14:2, C16:3, C17:1, C18:2,
+  C19:1, C20:6, C21:1, C22:2, C23:2, C24:2)。→ 17 が F32-同型類の下界。
+- #X(F32) を PG(3,32) 33825 点の直接評価で全 36 行計算: 961〜1249 点
+  (`1025+32t5` と一致)。#F32 直線 = c1+5c5 (公式): 0(12),1(11),3(5),5(2),9(1),
+  15(3),27(2)。27 直線は 69936, 73248 のみ (g⁵=1 split; F32 同型の候補、未検定)。
+  66880(C16) と 73250,70162(C25) が同じ F32 類 C16 に入る。
+- F32 は F4・F8・F16 を含まない (部分体は F2 のみ) → 独立な関係。
+- 候補 A (F16) は 4 点・5 点接平面交差ヒストのランダムサンプル比較でも分離できず
+  → **未決のまま** (N=22 or 23)。
+- 新規: `f32_base_change_geometry.py`; 出力 `output/f32_base_change_geometry.json`。
+  subagent verifyf32: 46 チェック全通過 (36 行・17 類・全 36 行の F32 直線を直接列挙)。
+  新ゲート `F32BASE/*` 2 + `VERIFYF32/*` 2 = 4 → **481 ゲート / 264 テスト**。
+  出力 `output/verify_f32_geometry.json`。K2958 追加。
+- 残る問い: F16 候補 A、F32 同型類の数 (17 以上)・プロファイル、F64 以降、Aut、twist。

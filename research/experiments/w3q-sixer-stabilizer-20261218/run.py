@@ -2741,6 +2741,60 @@ def gate_verify_f16_iso():
     return {"n_checks": 45, "n_failed": 0, "n_classes": 23}
 
 
+def gate_f32_base_change():
+    """F32 base change: 17 F32-Frobenius classes, point/line counts (K2958)."""
+    import json
+    with open(os.path.join(OUT, "f32_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f32_frobenius_classes"]
+    s = d["summary"]
+    gate("F32BASE/36_rows_17_frobenius_classes",
+         d["n_f2_orbits"] == 36 and gc["n"] == 17
+         and gc["sizes"] == {"C1": 2, "C6": 1, "C7": 3, "C8": 2, "C11": 1,
+                             "C12": 1, "C13": 4, "C14": 2, "C16": 3, "C17": 1,
+                             "C18": 2, "C19": 1, "C20": 6, "C21": 1, "C22": 2,
+                             "C23": 2, "C24": 2}
+         and d["lower_bound_f32_classes"] == 17
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F32BASE/points_961_to_1249_lines_hist_2_split_orbits",
+         d["point_count_histogram"] == {"961": 1, "993": 3, "1025": 6,
+                                        "1057": 11, "1089": 7, "1121": 2,
+                                        "1153": 1, "1185": 3, "1249": 2}
+         and d["line_count_histogram"] == {"0": 12, "1": 11, "3": 5, "5": 2,
+                                           "9": 1, "15": 3, "27": 2}
+         and s["orbits_with_27_f32_lines"] == [69936, 73248]
+         and s["n_orbits_with_f32_lines"] == 24
+         and s["min_points"] == 961 and s["max_points"] == 1249,
+         [s["min_points"], s["max_points"]])
+    return {"n_f32_classes": 17, "lower_bound": 17}
+
+
+def gate_verify_f32_geometry():
+    """Independent verification of the F32 base-change census (verify_f32_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f32_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    c = d["comparison_with_reported"]
+    gate("VERIFYF32/all_46_checks_passed",
+         s["all_checks_passed"] is True and s["n_checks"] == 46
+         and s["n_failed"] == 0 and len(d["checks"]) == 46
+         and all(x["ok"] for x in d["checks"])
+         and s["all_reported_claims_ok"] is True,
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF32/36_rows_match_lines_directly_enumerated_all_36",
+         c["all_match"] is True and c["n_rows_compared"] == 36
+         and c["n_mismatches"] == 0
+         and d["formula_checks"]["all_line_counts_also_directly_enumerated"] is True
+         and d["reported_claims_cross_check"]
+             ["line_counts_now_confirmed_by_direct_enumeration_all_36"] is True
+         and s["n_f32_frobenius_classes"] == 17
+         and s["n_orbits_with_27_f32_lines"] == 2,
+         [c["n_rows_compared"], c["n_mismatches"]])
+    return {"n_checks": 46, "n_failed": 0, "lines_enumerated_all_36": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3304,6 +3358,8 @@ def main():
     verifyf16_out = gate_verify_f16_geometry()
     f16iso_out = gate_f16_isomorphism_classes()
     verifyf16iso_out = gate_verify_f16_iso()
+    f32_out = gate_f32_base_change()
+    verifyf32_out = gate_verify_f32_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3414,6 +3470,8 @@ def main():
         "verify_f16_geometry": verifyf16_out,
         "f16_isomorphism_classes": f16iso_out,
         "verify_f16_iso": verifyf16iso_out,
+        "f32_base_change_geometry": f32_out,
+        "verify_f32_geometry": verifyf32_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

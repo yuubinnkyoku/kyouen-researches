@@ -2326,6 +2326,29 @@ class F16IsomorphismTests(unittest.TestCase):
                             for x in d["isomorphisms"]))
 
 
+class F32BaseChangeTests(unittest.TestCase):
+    """F32 base change: 17 F32-Frobenius classes, point/line counts (K2958)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f32_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        self.assertEqual(self.d["f32_frobenius_classes"]["n"], 17)
+        self.assertEqual(self.d["lower_bound_f32_classes"], 17)
+        self.assertEqual(self.d["f32_frobenius_classes"]["sizes"]["C20"], 6)
+
+    def test_counts(self):
+        s = self.d["summary"]
+        self.assertEqual(s["orbits_with_27_f32_lines"], [69936, 73248])
+        self.assertEqual(s["n_orbits_with_f32_lines"], 24)
+        self.assertEqual(s["min_points"], 961)
+        self.assertEqual(s["max_points"], 1249)
+        self.assertEqual(self.d["line_count_histogram"]["27"], 2)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

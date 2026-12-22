@@ -1,0 +1,391 @@
+{
+ "checks": {
+  "all_36_rows": true,
+  "f32_points_equal_1025_plus_32_t5": true,
+  "line_formula_c1_plus_5c5_used": true,
+  "seventeen_f32_frobenius_classes": true
+ },
+ "f32_frobenius_classes": {
+  "class_to_reps": {
+   "C1": [
+    69936,
+    73248
+   ],
+   "C11": [
+    67195
+   ],
+   "C12": [
+    67194
+   ],
+   "C13": [
+    67176,
+    68185,
+    68189,
+    70178
+   ],
+   "C14": [
+    70193,
+    72226
+   ],
+   "C16": [
+    66880,
+    70162,
+    73250
+   ],
+   "C17": [
+    66881
+   ],
+   "C18": [
+    66882,
+    67920
+   ],
+   "C19": [
+    66891
+   ],
+   "C20": [
+    66904,
+    67928,
+    68105,
+    68109,
+    70192,
+    78091
+   ],
+   "C21": [
+    69968
+   ],
+   "C22": [
+    67144,
+    68173
+   ],
+   "C23": [
+    67145,
+    68169
+   ],
+   "C24": [
+    69969,
+    70179
+   ],
+   "C6": [
+    66912
+   ],
+   "C7": [
+    66913,
+    66920,
+    68121
+   ],
+   "C8": [
+    66921,
+    68125
+   ]
+  },
+  "n": 17,
+  "sizes": {
+   "C1": 2,
+   "C11": 1,
+   "C12": 1,
+   "C13": 4,
+   "C14": 2,
+   "C16": 3,
+   "C17": 1,
+   "C18": 2,
+   "C19": 1,
+   "C20": 6,
+   "C21": 1,
+   "C22": 2,
+   "C23": 2,
+   "C24": 2,
+   "C6": 1,
+   "C7": 3,
+   "C8": 2
+  }
+ },
+ "line_count_histogram": {
+  "0": 12,
+  "1": 11,
+  "15": 3,
+  "27": 2,
+  "3": 5,
+  "5": 2,
+  "9": 1
+ },
+ "lower_bound_f32_classes": 17,
+ "n_f2_orbits": 36,
+ "point_count_histogram": {
+  "1025": 6,
+  "1057": 11,
+  "1089": 7,
+  "1121": 2,
+  "1153": 1,
+  "1185": 3,
+  "1249": 2,
+  "961": 1,
+  "993": 3
+ },
+ "q_from": 2,
+ "q_to": 32,
+ "rows": [
+  {
+   "class_f2": "C11",
+   "class_f32": "C11",
+   "n_lines_f32": 0,
+   "n_points_f32": 961,
+   "rep": 67195
+  },
+  {
+   "class_f2": "C12",
+   "class_f32": "C12",
+   "n_lines_f32": 0,
+   "n_points_f32": 1089,
+   "rep": 67194
+  },
+  {
+   "class_f2": "C13",
+   "class_f32": "C13",
+   "n_lines_f32": 0,
+   "n_points_f32": 1025,
+   "rep": 70178
+  },
+  {
+   "class_f2": "C13",
+   "class_f32": "C13",
+   "n_lines_f32": 0,
+   "n_points_f32": 1025,
+   "rep": 68185
+  },
+  {
+   "class_f2": "C13",
+   "class_f32": "C13",
+   "n_lines_f32": 0,
+   "n_points_f32": 1025,
+   "rep": 68189
+  },
+  {
+   "class_f2": "C13",
+   "class_f32": "C13",
+   "n_lines_f32": 0,
+   "n_points_f32": 1025,
+   "rep": 67176
+  },
+  {
+   "class_f2": "C14",
+   "class_f32": "C14",
+   "n_lines_f32": 0,
+   "n_points_f32": 1057,
+   "rep": 70193
+  },
+  {
+   "class_f2": "C14",
+   "class_f32": "C14",
+   "n_lines_f32": 0,
+   "n_points_f32": 1057,
+   "rep": 72226
+  },
+  {
+   "class_f2": "C15",
+   "class_f32": "C1",
+   "n_lines_f32": 27,
+   "n_points_f32": 1249,
+   "rep": 69936
+  },
+  {
+   "class_f2": "C15",
+   "class_f32": "C1",
+   "n_lines_f32": 27,
+   "n_points_f32": 1249,
+   "rep": 73248
+  },
+  {
+   "class_f2": "C16",
+   "class_f32": "C16",
+   "n_lines_f32": 15,
+   "n_points_f32": 1185,
+   "rep": 66880
+  },
+  {
+   "class_f2": "C17",
+   "class_f32": "C17",
+   "n_lines_f32": 3,
+   "n_points_f32": 1057,
+   "rep": 66881
+  },
+  {
+   "class_f2": "C18",
+   "class_f32": "C18",
+   "n_lines_f32": 5,
+   "n_points_f32": 1121,
+   "rep": 67920
+  },
+  {
+   "class_f2": "C18",
+   "class_f32": "C18",
+   "n_lines_f32": 5,
+   "n_points_f32": 1121,
+   "rep": 66882
+  },
+  {
+   "class_f2": "C19",
+   "class_f32": "C19",
+   "n_lines_f32": 1,
+   "n_points_f32": 993,
+   "rep": 66891
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "n_lines_f32": 1,
+   "n_points_f32": 1057,
+   "rep": 70192
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "n_lines_f32": 1,
+   "n_points_f32": 1057,
+   "rep": 78091
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "n_lines_f32": 1,
+   "n_points_f32": 1057,
+   "rep": 67928
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "n_lines_f32": 1,
+   "n_points_f32": 1057,
+   "rep": 68105
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "n_lines_f32": 1,
+   "n_points_f32": 1057,
+   "rep": 68109
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "n_lines_f32": 1,
+   "n_points_f32": 1057,
+   "rep": 66904
+  },
+  {
+   "class_f2": "C21",
+   "class_f32": "C21",
+   "n_lines_f32": 3,
+   "n_points_f32": 1089,
+   "rep": 69968
+  },
+  {
+   "class_f2": "C22",
+   "class_f32": "C22",
+   "n_lines_f32": 0,
+   "n_points_f32": 993,
+   "rep": 68173
+  },
+  {
+   "class_f2": "C22",
+   "class_f32": "C22",
+   "n_lines_f32": 0,
+   "n_points_f32": 993,
+   "rep": 67144
+  },
+  {
+   "class_f2": "C23",
+   "class_f32": "C23",
+   "n_lines_f32": 0,
+   "n_points_f32": 1057,
+   "rep": 68169
+  },
+  {
+   "class_f2": "C23",
+   "class_f32": "C23",
+   "n_lines_f32": 0,
+   "n_points_f32": 1057,
+   "rep": 67145
+  },
+  {
+   "class_f2": "C24",
+   "class_f32": "C24",
+   "n_lines_f32": 1,
+   "n_points_f32": 1089,
+   "rep": 70179
+  },
+  {
+   "class_f2": "C24",
+   "class_f32": "C24",
+   "n_lines_f32": 1,
+   "n_points_f32": 1089,
+   "rep": 69969
+  },
+  {
+   "class_f2": "C25",
+   "class_f32": "C16",
+   "n_lines_f32": 15,
+   "n_points_f32": 1185,
+   "rep": 73250
+  },
+  {
+   "class_f2": "C25",
+   "class_f32": "C16",
+   "n_lines_f32": 15,
+   "n_points_f32": 1185,
+   "rep": 70162
+  },
+  {
+   "class_f2": "C6",
+   "class_f32": "C6",
+   "n_lines_f32": 9,
+   "n_points_f32": 1153,
+   "rep": 66912
+  },
+  {
+   "class_f2": "C7",
+   "class_f32": "C7",
+   "n_lines_f32": 3,
+   "n_points_f32": 1089,
+   "rep": 68121
+  },
+  {
+   "class_f2": "C7",
+   "class_f32": "C7",
+   "n_lines_f32": 3,
+   "n_points_f32": 1089,
+   "rep": 66920
+  },
+  {
+   "class_f2": "C7",
+   "class_f32": "C7",
+   "n_lines_f32": 3,
+   "n_points_f32": 1089,
+   "rep": 66913
+  },
+  {
+   "class_f2": "C8",
+   "class_f32": "C8",
+   "n_lines_f32": 1,
+   "n_points_f32": 1025,
+   "rep": 68125
+  },
+  {
+   "class_f2": "C8",
+   "class_f32": "C8",
+   "n_lines_f32": 1,
+   "n_points_f32": 1025,
+   "rep": 66921
+  }
+ ],
+ "source": "output/f2_isomorphism_classes.json, output/field_spectrum.json, output/class_power_map.json",
+ "summary": {
+  "max_points": 1249,
+  "min_points": 961,
+  "n_orbits_with_27_f32_lines": 2,
+  "n_orbits_with_f32_lines": 24,
+  "orbits_with_27_f32_lines": [
+   69936,
+   73248
+  ]
+ }
+}
