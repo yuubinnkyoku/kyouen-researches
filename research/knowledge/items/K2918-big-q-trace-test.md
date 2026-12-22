@@ -18,14 +18,14 @@ artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/census_trace_big.py
   role: solver
   note: "q=11 300 標本 (N=270), q=13 200 標本 (N=187)。#X(F_q) から t1"
-- path: research/experiments/w3q-sixer-stabilizer-20261218/census_trace_11b.json
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/census_trace_11b.json
   role: data
   note: "q=11 第2標本 (seed 2222): N=266"
-- path: research/experiments/w3q-sixer-stabilizer-20261218/census_trace_11c.json
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/census_trace_11c.json
   role: data
   note: "q=11 第3標本 (seed 3333): N=279"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/census_trace_big_summary.py
-  role: analyzer
+  role: solver
   note: "3 標本の統合・均質性・q=13 → output/census_trace_big_summary.json"
 ---
 
