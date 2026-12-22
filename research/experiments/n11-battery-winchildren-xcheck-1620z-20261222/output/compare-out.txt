@@ -1,0 +1,79 @@
+PASS k18cal-gate-rows n=2
+PASS k18cal-gate-node-exact ['2794769']
+PASS k18cal-gate-pin result=['2']
+PASS k18cal-gate-fields pp1 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS k18cal-gate-fields pp2 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS k18cal-third-rows n=2
+PASS k18cal-third-fields A row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS k18cal-third-fields B row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS k18cal-third-pin nodes={'3206199'} ttOv={'ttOverwrites=66792'} result={'2'} status={'clean'} ttHits(unpinned)={'1825665'}
+PASS legal-rows 392668 n=1
+PASS legal-fields 392668 ['third', '392668', '5', '-1', '98', '0', '2', '1225119836133130240', '34', 'runlimit:cap', 'quads=95670', 'ttOverwrites=0', 'memoPower=22']
+PASS gate-4pass 392668 n=4
+PASS gate-fields 392668 pp1 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 392668 pp2 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 392668 pp3 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 392668 pp4 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-node-exact 392668 ['11207327']
+PASS gate-uniform 392668 ['1']
+PASS third-AB 392668 n=2
+PASS third-AB-pair-identical 392668 
+PASS third-fields 392668 B row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS third-fields 392668 A row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS legal-rows 547560 n=1
+PASS legal-fields 547560 ['third', '547560', '5', '-1', '84', '0', '2', '1153203082696327168', '0', 'runlimit:cap', 'quads=95670', 'ttOverwrites=0', 'memoPower=22']
+PASS gate-4pass 547560 n=4
+PASS gate-fields 547560 pp1 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 547560 pp2 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 547560 pp3 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 547560 pp4 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-node-exact 547560 ['2839890']
+PASS gate-uniform 547560 ['1']
+PASS third-AB 547560 n=2
+PASS third-AB-pair-identical 547560 
+PASS third-fields 547560 B row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS third-fields 547560 A row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS legal-rows 528105 n=1
+PASS legal-fields 528105 ['third', '528105', '5', '-1', '88', '0', '2', '1153203013976854528', '0', 'runlimit:cap', 'quads=95670', 'ttOverwrites=0', 'memoPower=22']
+PASS gate-4pass 528105 n=4
+PASS gate-fields 528105 pp1 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 528105 pp2 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 528105 pp4 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 528105 pp3 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-node-exact 528105 ['6911397']
+PASS gate-uniform 528105 ['1']
+PASS third-AB 528105 n=2
+PASS third-AB-pair-identical 528105 
+PASS third-fields 528105 B row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS third-fields 528105 A row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS legal-rows 547566 n=1
+PASS legal-fields 547566 ['third', '547566', '5', '-1', '103', '0', '2', '1152921504606847488', '134250560', 'runlimit:cap', 'quads=95670', 'ttOverwrites=0', 'memoPower=22']
+PASS gate-4pass 547566 n=4
+PASS gate-fields 547566 pp1 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 547566 pp2 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 547566 pp4 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 547566 pp3 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-node-exact 547566 ['13537472']
+PASS gate-uniform 547566 ['1']
+PASS third-AB 547566 n=2
+PASS third-AB-pair-identical 547566 
+PASS third-fields 547566 B row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS third-fields 547566 A row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS A30B30-escalation 547566 n=2
+PASS A30B30-pair-identical 547566 
+PASS A30B30-fields 547566 A30 row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS A30B30-fields 547566 B30 row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS legal-rows 546529 n=1
+PASS legal-fields 546529 ['third', '546529', '5', '-1', '84', '0', '2', '1153203013993627648', '0', 'runlimit:cap', 'quads=95670', 'ttOverwrites=0', 'memoPower=22']
+PASS gate-4pass 546529 n=4
+PASS gate-fields 546529 pp1 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 546529 pp2 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 546529 pp3 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-fields 546529 pp4 order,stones,legal,is_or,budget,result,nodes,lo,hi (wall exempt)
+PASS gate-node-exact 546529 ['3307940']
+PASS gate-uniform 546529 ['2']
+PASS third-AB 546529 n=2
+PASS third-AB-pair-identical 546529 
+PASS third-fields 546529 B row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+PASS third-fields 546529 A row,stones,legal,legalX,result,nodes,ttHits,lo,hi,status,quads,ttOv,memo (wall exempt)
+COMPARE_XCHECK_1620Z checks=78 PASS=78 FAIL=0
