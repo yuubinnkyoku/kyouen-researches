@@ -7761,10 +7761,64 @@
    ],
    "gate": "VERIFYF131072/partitions_bounds_closure_reproduced",
    "ok": true
+  },
+  {
+   "detail": [
+    4,
+    5
+   ],
+   "gate": "TOWER/18_fields_frobenius_counts_and_27line_orbits",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": 36,
+    "4": 25,
+    "8": 30,
+    "16": 22,
+    "32": 35,
+    "64": 21
+   },
+   "gate": "TOWER/exact_iso_classes_for_q_le_64_else_bounds",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     2,
+     128,
+     2048,
+     8192,
+     131072
+    ],
+    [
+     4,
+     16384
+    ],
+    [
+     256,
+     65536
+    ]
+   ],
+   "gate": "TOWER/same_partition_groups",
+   "ok": true
+  },
+  {
+   "detail": [
+    81,
+    0
+   ],
+   "gate": "VERIFYTOWER/81_checks_pass_all_numeric_rows_agree",
+   "ok": true
+  },
+  {
+   "detail": "2 definitional defects recorded; tower_summary.json corrected",
+   "gate": "VERIFYTOWER/q2_definitional_defects_identified_then_fixed",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 561,
+ "gates_total": 566,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -10232,6 +10286,10 @@
   "muse_sum_rule_ok": true,
   "zero_q2_muse_matches": true
  },
+ "tower_summary": {
+  "n_groups": 3,
+  "n_rows": 18
+ },
  "trace_census": {
   "homogeneity_chi2": 5.03,
   "p_tv": {
@@ -10398,6 +10456,10 @@
   "all_checks_pass": true,
   "n_checks": 31,
   "n_classes": 30
+ },
+ "verify_tower_summary": {
+  "defects_fixed": 2,
+  "n_checks": 81
  },
  "witness_table": {
   "field_counts": {

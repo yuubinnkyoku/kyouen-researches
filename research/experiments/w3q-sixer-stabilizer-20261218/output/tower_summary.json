@@ -1,0 +1,558 @@
+{
+ "notes": {
+  "aut": "computed: F2=720, F16=F64=25920 (=|PSU4(2)|, geometric group), F32=720; F4=25920 (Fermat class, mass); F1024 predicted 25920 (F4 subset F1024, sandwich) - not enumerated.",
+  "n_27_line_orbits": "reps whose 27 lines are all defined over F_q (= Frob class C1).",
+  "n_iso_classes": "exact for q<=64; otherwise [lower, upper] where lower = #Frobenius classes and upper = closure bound."
+ },
+ "q_values": [
+  2,
+  4,
+  8,
+  16,
+  32,
+  64,
+  128,
+  256,
+  512,
+  1024,
+  2048,
+  4096,
+  8192,
+  16384,
+  32768,
+  65536,
+  131072,
+  262144
+ ],
+ "rows": [
+  {
+   "aut": 720,
+   "degree": 1,
+   "invariants_complete": "tangent profile complete (36 values)",
+   "iso_classes_exact": true,
+   "max_points": 15,
+   "min_points": 1,
+   "n_27_line_orbits": 0,
+   "n_frobenius_classes": 18,
+   "n_iso_classes_lower": 36,
+   "n_iso_classes_upper": 36,
+   "partition_sizes": {
+    "1": 7,
+    "2": 8,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   },
+   "q": 2,
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "aut": 25920,
+   "degree": 2,
+   "invariants_complete": "two-point complete (25 values)",
+   "iso_classes_exact": true,
+   "max_points": 45,
+   "min_points": 9,
+   "n_27_line_orbits": 2,
+   "n_frobenius_classes": 10,
+   "n_iso_classes_lower": 25,
+   "n_iso_classes_upper": 25,
+   "partition_sizes": {
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "6": 1,
+    "7": 1
+   },
+   "q": 4,
+   "t_values": [
+    -2,
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 3,
+   "invariants_complete": "tangent profile complete (30 values)",
+   "iso_classes_exact": true,
+   "max_points": 121,
+   "min_points": 49,
+   "n_27_line_orbits": 2,
+   "n_frobenius_classes": 12,
+   "n_iso_classes_lower": 30,
+   "n_iso_classes_upper": 30,
+   "partition_sizes": {
+    "2": 6,
+    "3": 2,
+    "4": 3,
+    "6": 1
+   },
+   "q": 8,
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "aut": 25920,
+   "degree": 4,
+   "invariants_complete": "two-point complete (22 values); tangent profile 21 values (incomplete)",
+   "iso_classes_exact": true,
+   "max_points": 369,
+   "min_points": 225,
+   "n_27_line_orbits": 5,
+   "n_frobenius_classes": 7,
+   "n_iso_classes_lower": 22,
+   "n_iso_classes_upper": 22,
+   "partition_sizes": {
+    "2": 1,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "9": 1
+   },
+   "q": 16,
+   "t_values": [
+    -2,
+    -1,
+    1,
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "aut": 720,
+   "degree": 5,
+   "invariants_complete": "tangent profile complete (35 values)",
+   "iso_classes_exact": true,
+   "max_points": 1249,
+   "min_points": 961,
+   "n_27_line_orbits": 2,
+   "n_frobenius_classes": 17,
+   "n_iso_classes_lower": 35,
+   "n_iso_classes_upper": 35,
+   "partition_sizes": {
+    "1": 6,
+    "2": 7,
+    "3": 2,
+    "4": 1,
+    "6": 1
+   },
+   "q": 32,
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "aut": 25920,
+   "degree": 6,
+   "invariants_complete": "two-point complete (21 values); tangent profile 19 values (incomplete)",
+   "iso_classes_exact": true,
+   "max_points": 4545,
+   "min_points": 3969,
+   "n_27_line_orbits": 15,
+   "n_frobenius_classes": 6,
+   "n_iso_classes_lower": 21,
+   "n_iso_classes_upper": 21,
+   "partition_sizes": {
+    "15": 1,
+    "2": 1,
+    "4": 2,
+    "5": 1,
+    "6": 1
+   },
+   "q": 64,
+   "t_values": [
+    -2,
+    -1,
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 7,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 17025,
+   "min_points": 16129,
+   "n_27_line_orbits": 0,
+   "n_frobenius_classes": 18,
+   "n_iso_classes_lower": 18,
+   "n_iso_classes_upper": 36,
+   "partition_sizes": {
+    "1": 7,
+    "2": 8,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   },
+   "q": 128,
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 8,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 67329,
+   "min_points": 65025,
+   "n_27_line_orbits": 11,
+   "n_frobenius_classes": 6,
+   "n_iso_classes_lower": 6,
+   "n_iso_classes_upper": 22,
+   "partition_sizes": {
+    "11": 1,
+    "2": 1,
+    "4": 2,
+    "6": 1,
+    "9": 1
+   },
+   "q": 256,
+   "t_values": [
+    -2,
+    1,
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 9,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 265729,
+   "min_points": 261633,
+   "n_27_line_orbits": 4,
+   "n_frobenius_classes": 11,
+   "n_iso_classes_lower": 11,
+   "n_iso_classes_upper": 30,
+   "partition_sizes": {
+    "2": 4,
+    "3": 2,
+    "4": 4,
+    "6": 1
+   },
+   "q": 512,
+   "t_values": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 10,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 1055745,
+   "min_points": 1046529,
+   "n_27_line_orbits": 6,
+   "n_frobenius_classes": 9,
+   "n_iso_classes_lower": 9,
+   "n_iso_classes_upper": 24,
+   "partition_sizes": {
+    "2": 3,
+    "3": 1,
+    "4": 2,
+    "6": 2,
+    "7": 1
+   },
+   "q": 1024,
+   "t_values": [
+    -2,
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 11,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 4204545,
+   "min_points": 4190209,
+   "n_27_line_orbits": 0,
+   "n_frobenius_classes": 18,
+   "n_iso_classes_lower": 18,
+   "n_iso_classes_upper": 36,
+   "partition_sizes": {
+    "1": 7,
+    "2": 8,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   },
+   "q": 2048,
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 12,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 16805889,
+   "min_points": 16769025,
+   "n_27_line_orbits": 24,
+   "n_frobenius_classes": 4,
+   "n_iso_classes_lower": 4,
+   "n_iso_classes_upper": 19,
+   "partition_sizes": {
+    "2": 1,
+    "24": 1,
+    "4": 1,
+    "6": 1
+   },
+   "q": 4096,
+   "t_values": [
+    -2,
+    -1,
+    2,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 13,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 67149825,
+   "min_points": 67092481,
+   "n_27_line_orbits": 0,
+   "n_frobenius_classes": 18,
+   "n_iso_classes_lower": 18,
+   "n_iso_classes_upper": 36,
+   "partition_sizes": {
+    "1": 7,
+    "2": 8,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   },
+   "q": 8192,
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 14,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 268550145,
+   "min_points": 268402689,
+   "n_27_line_orbits": 2,
+   "n_frobenius_classes": 10,
+   "n_iso_classes_lower": 10,
+   "n_iso_classes_upper": 25,
+   "partition_sizes": {
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "6": 1,
+    "7": 1
+   },
+   "q": 16384,
+   "t_values": [
+    -2,
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 15,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 1073971201,
+   "min_points": 1073676289,
+   "n_27_line_orbits": 4,
+   "n_frobenius_classes": 10,
+   "n_iso_classes_lower": 10,
+   "n_iso_classes_upper": 29,
+   "partition_sizes": {
+    "2": 3,
+    "3": 2,
+    "4": 3,
+    "6": 2
+   },
+   "q": 32768,
+   "t_values": [
+    -2,
+    -1,
+    1,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 16,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 4295426049,
+   "min_points": 4294836225,
+   "n_27_line_orbits": 11,
+   "n_frobenius_classes": 6,
+   "n_iso_classes_lower": 6,
+   "n_iso_classes_upper": 22,
+   "partition_sizes": {
+    "11": 1,
+    "2": 1,
+    "4": 2,
+    "6": 1,
+    "9": 1
+   },
+   "q": 65536,
+   "t_values": [
+    -2,
+    1,
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 17,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 17180524545,
+   "min_points": 17179607041,
+   "n_27_line_orbits": 0,
+   "n_frobenius_classes": 18,
+   "n_iso_classes_lower": 18,
+   "n_iso_classes_upper": 36,
+   "partition_sizes": {
+    "1": 7,
+    "2": 8,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   },
+   "q": 131072,
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 18,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 68721311745,
+   "min_points": 68719214593,
+   "n_27_line_orbits": 17,
+   "n_frobenius_classes": 5,
+   "n_iso_classes_lower": 5,
+   "n_iso_classes_upper": 21,
+   "partition_sizes": {
+    "17": 1,
+    "4": 2,
+    "5": 1,
+    "6": 1
+   },
+   "q": 262144,
+   "t_values": [
+    -1,
+    2,
+    3,
+    7
+   ]
+  }
+ ],
+ "same_partition_groups": [
+  [
+   2,
+   128,
+   2048,
+   8192,
+   131072
+  ],
+  [
+   4,
+   16384
+  ],
+  [
+   256,
+   65536
+  ]
+ ],
+ "source": "per-field base-change JSONs in research/experiments/w3q-sixer-stabilizer-20261218/output/"
+}

@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (561 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (306 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (566 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (308 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -733,3 +733,17 @@ uv run --locked python -m unittest test_sixer   # テスト (306 個, ~35 秒)
   subagent verifyf131072: 88 チェック全通過 (W(E6) literal g¹⁷・g¹⁸, closure, F128 一致)。
   新ゲート 4 個 + VERIFYF131072 2 = 6 → **561 ゲート / 306 テスト**。K2976 追加。
 - 残る問い: bounds 改善、F524288 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 28): 底変換タワー総覧 (K2977)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-tower-summary.md`。
+
+- `tower_summary.py` で 18 体 (q=2..262144) の表を `output/tower_summary.json` に集約。
+  #Frob 類 (18,10,12,7,17,6,18,6,11,9,18,4,18,10,10,6,18,5; q=2 は 18; 非単調) と
+  #同型類 (q≤64 完全: 36,25,30,22,35,21; q≥128 は [下界,上界]) を分けて記載。
+- **同一 Frobenius 分割の組**: {F2,F128,F2048,F8192,F131072}, {F4,F16384}, {F256,F65536}。
+- 新ゲート `TOWER/*` 3 → **564 ゲート / 308 テスト**。K2977 追加。
+- 残る問い: bounds 改善、F524288 以降、Aut_F1024、twist。

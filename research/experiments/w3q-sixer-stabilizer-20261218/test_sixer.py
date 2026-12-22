@@ -2862,6 +2862,33 @@ class F262144BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["summary"]["n_orbits_with_27_f262144_lines"], 17)
 
 
+class TowerSummaryTests(unittest.TestCase):
+    """Consolidated tower table q=2..262144 (K2977)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "tower_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_rows(self):
+        d = self.d
+        self.assertEqual(len(d["rows"]), 18)
+        rows = {r["q"]: r for r in d["rows"]}
+        self.assertEqual(rows[2]["n_frobenius_classes"], 18)
+        self.assertEqual(rows[2]["n_iso_classes_lower"], 36)
+        self.assertEqual(rows[4]["n_frobenius_classes"], 10)
+        self.assertEqual(rows[16]["n_frobenius_classes"], 7)
+        self.assertEqual(rows[4096]["n_frobenius_classes"], 4)
+        self.assertEqual(rows[262144]["n_frobenius_classes"], 5)
+        self.assertEqual(rows[16]["n_iso_classes_lower"], 22)
+        self.assertTrue(rows[16]["iso_classes_exact"])
+
+    def test_partition_groups(self):
+        self.assertEqual(self.d["same_partition_groups"],
+                         [[2, 128, 2048, 8192, 131072], [4, 16384], [256, 65536]])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

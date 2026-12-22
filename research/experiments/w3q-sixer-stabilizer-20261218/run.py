@@ -3919,6 +3919,65 @@ def gate_verify_f131072_f262144_geometry():
     return {"n_checks": 88, "n_f131072": 18, "n_f262144": 5}
 
 
+def gate_tower_summary():
+    """Consolidated tower table (q=2..262144) from per-field JSONs (K2977)."""
+    import json
+    with open(os.path.join(OUT, "tower_summary.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    rows = {r["q"]: r for r in d["rows"]}
+    frob = {2: 18, 4: 10, 8: 12, 16: 7, 32: 17, 64: 6, 128: 18, 256: 6,
+            512: 11, 1024: 9, 2048: 18, 4096: 4, 8192: 18, 16384: 10,
+            32768: 10, 65536: 6, 131072: 18, 262144: 5}
+    n27 = {2: 0, 4: 2, 8: 2, 16: 5, 32: 2, 64: 15, 128: 0, 256: 11, 512: 4,
+           1024: 6, 2048: 0, 4096: 24, 8192: 0, 16384: 2, 32768: 4,
+           65536: 11, 131072: 0, 262144: 17}
+    gate("TOWER/18_fields_frobenius_counts_and_27line_orbits",
+         len(d["rows"]) == 18
+         and all(rows[q]["n_frobenius_classes"] == frob[q] for q in frob)
+         and all(rows[q]["n_27_line_orbits"] == n27[q] for q in n27),
+         [rows[4096]["n_frobenius_classes"], rows[262144]["n_frobenius_classes"]])
+    exact = {q: rows[q]["n_iso_classes_lower"] for q in (2, 4, 8, 16, 32, 64)}
+    gate("TOWER/exact_iso_classes_for_q_le_64_else_bounds",
+         exact == {2: 36, 4: 25, 8: 30, 16: 22, 32: 35, 64: 21}
+         and all(rows[q]["iso_classes_exact"] for q in exact)
+         and not any(rows[q]["iso_classes_exact"] for q in frob if q > 64)
+         and rows[4096]["n_iso_classes_lower"] == 4
+         and rows[4096]["n_iso_classes_upper"] == 19
+         and rows[262144]["n_iso_classes_lower"] == 5
+         and rows[262144]["n_iso_classes_upper"] == 21,
+         exact)
+    gate("TOWER/same_partition_groups",
+         d["same_partition_groups"]
+             == [[2, 128, 2048, 8192, 131072], [4, 16384], [256, 65536]],
+         d["same_partition_groups"])
+    return {"n_rows": 18, "n_groups": len(d["same_partition_groups"])}
+
+
+def gate_verify_tower_summary():
+    """Independent verification of the tower summary (verify_tower_summary.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_tower_summary.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    w = d["w_e6"]
+    gate("VERIFYTOWER/81_checks_pass_all_numeric_rows_agree",
+         d["checks_all_pass"] is True and len(d["checks"]) == 81
+         and d["numeric_row_mismatches"] == [] and d["discrepancies"] == []
+         and w["group_order"] == 51840 and w["n_classes"] == 25
+         and w["g7_eq_g"] is True and w["g11_eq_g"] is True
+         and w["g13_eq_g"] is True and w["g17_eq_g"] is True
+         and w["g14_eq_g2_all25"] is True and w["g16_eq_g8"] is True,
+         [len(d["checks"]), len(d["numeric_row_mismatches"])])
+    errs = d["errors_and_misstatements"]
+    gate("VERIFYTOWER/q2_definitional_defects_identified_then_fixed",
+         len(errs) >= 2
+         and errs[0]["tower_value"] == 36
+         and errs[0]["correct_frobenius_class_count"] == 18
+         and errs[1]["frobenius_class_groups"]
+             == [[2, 128, 2048, 8192, 131072], [4, 16384], [256, 65536]],
+         "2 definitional defects recorded; tower_summary.json corrected")
+    return {"n_checks": 81, "defects_fixed": 2}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -4523,6 +4582,8 @@ def main():
     f131072_out = gate_f131072_base_change()
     f262144_out = gate_f262144_base_change()
     verifyf131072_out = gate_verify_f131072_f262144_geometry()
+    towersum_out = gate_tower_summary()
+    verifytower_out = gate_verify_tower_summary()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -4674,6 +4735,8 @@ def main():
         "f131072_base_change_geometry": f131072_out,
         "f262144_base_change_geometry": f262144_out,
         "verify_f131072_f262144_geometry": verifyf131072_out,
+        "tower_summary": towersum_out,
+        "verify_tower_summary": verifytower_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
