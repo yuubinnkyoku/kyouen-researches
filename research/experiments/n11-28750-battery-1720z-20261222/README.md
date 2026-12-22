@@ -118,3 +118,39 @@ published sources (no local-only state).
 research/log/2026-12-22-28750-battery-stake-1720z.md (checkpoint/closure-time
 updates).
 Claim: research/claims/2026-12-22-1720z-28750-battery-claim.md.
+
+## Closure (1720z, same session)
+
+- **STOP_AT_WIN terminal 3/61**: STOP_FIRST_WIN 873840 at 18:11:59Z
+  (the 3rd measured key; keys measured before it: 561715 LOSS(2),
+  855096 LOSS(2) fresh re-measurement node-exact against the
+  published 28003 battery row). **WIN child 873840** (dual-service
+  28750 + 29231): gate result=1 nodes 5,852,387 @15M 4/4 fresh-cold
+  node-exact; third A/B pair-identical nodes 6,727,698 result=1,
+  clean. Verdict form WIN(1), adoption-pending scratch.
+- Post-stop in-flight completions (disclosed): **873751 WIN(1)**
+  (dual-service 28750 + 29046; gate 12,109,804 4/4 node-exact, third
+  A/B pair-identical 14,368,816, clean; its own STOP_FIRST_WIN marker
+  at 18:20:30Z is the second marker line, the terminal remains
+  873840) and **395857 LOSS(2)** (gate 3,242,664, third A/B
+  pair-identical 3,740,496, clean).
+- Battery totals: 5 keys measured (3 pre-terminal + 2 post-stop),
+  2 WIN(1) + 3 LOSS(2), 0 gate/third mismatches, 0 pair mismatches,
+  0 legal mismatches, 0 escalations (all resolved @15M).
+- k18cal END bracket PASS 18:21:29Z (gate 2,794,769 2x node-exact,
+  third 3,206,199 ttHits 1,825,665 ttOverwrites=66,792 clean).
+- Closure audit (audit_28750_closure.py, WIN-aware 16246-lineage
+  variant of the staged audit): **9/9 PASS, 0 FAIL** (5 done keys
+  gate 4/4 fresh-cold node-exact + third pair-identical + legal
+  match; terminal marker structure; k18cal START/END pins).
+- Verdict CSV: output/costchild-verdict-28750.csv (5 rows, CRLF,
+  build_verdict_28750.py, 0 mismatches).
+- **Dual-service disclosure**: the WIN on 873840 also serves class
+  29231 (in-flight kit with another session) and the WIN on 873751
+  also serves class 29046 (earlier-band); both are read-only facts
+  for those lanes, incorporation is theirs. Under ifadopted_r6,
+  28750 has WIN children (873840 first) and is a projection input;
+  not citation-closable before, it is now WIN-child-bearing.
+- REMAINING 56 keys unmeasured (battery terminal); completeness over
+  the full 61 is NOT claimed.
+- **11x11 empty board: UNKNOWN (unchanged). Verdicts NOT consumed.**
