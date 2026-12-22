@@ -1752,6 +1752,27 @@ def gate_q23_trace_test():
             "exact_p_tv": d["exact"]["p_tv"]}
 
 
+def gate_witness_table():
+    """Canonical explicit-witness table for all 25 classes: #X(F_field) re-checked (K2943)."""
+    import json
+    from collections import Counter
+    with open(os.path.join(OUT, "witness_table.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ws = d["witnesses"]
+    gate("WITNESSTAB/25_rows_all_points_ok",
+         d["n"] == 25 and d["all_points_ok"] is True and all(w["points_ok"] for w in ws),
+         [d["n"], d["all_points_ok"]])
+    cnt = Counter(w["field"] for w in ws)
+    gate("WITNESSTAB/field_split_18_f2_4_f3_1_f4_1_f5_1_f9",
+         cnt == {2: 18, 3: 4, 4: 1, 5: 1, 9: 1},
+         dict(cnt))
+    pairs = {(w["field"], w["points_F"]) for w in ws}
+    gate("WITNESSTAB/spot_fermat_45_f9_73_f3_19_f5_41",
+         (4, 45) in pairs and (9, 73) in pairs and (3, 19) in pairs and (5, 41) in pairs,
+         sorted(pairs))
+    return {"n": d["n"], "field_counts": dict(cnt)}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2290,6 +2311,7 @@ def main():
     q11eig_out = gate_q11_eighth_sample()
     qc5s2_out = gate_q5_class_level_second()
     q23_out = gate_q23_trace_test()
+    witnesstab_out = gate_witness_table()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2375,6 +2397,7 @@ def main():
         "q11_eighth_sample": q11eig_out,
         "q5_class_level_second": qc5s2_out,
         "q23_trace_test": q23_out,
+        "witness_table": witnesstab_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

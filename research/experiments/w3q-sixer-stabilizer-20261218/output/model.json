@@ -5488,10 +5488,91 @@
    },
    "gate": "Q23/proportional_tv_0.0417_p_0.8127",
    "ok": true
+  },
+  {
+   "detail": [
+    25,
+    true
+   ],
+   "gate": "WITNESSTAB/25_rows_all_points_ok",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": 18,
+    "3": 4,
+    "4": 1,
+    "5": 1,
+    "9": 1
+   },
+   "gate": "WITNESSTAB/field_split_18_f2_4_f3_1_f4_1_f5_1_f9",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     13
+    ],
+    [
+     2,
+     15
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     3,
+     19
+    ],
+    [
+     4,
+     45
+    ],
+    [
+     5,
+     41
+    ],
+    [
+     9,
+     73
+    ]
+   ],
+   "gate": "WITNESSTAB/spot_fermat_45_f9_73_f3_19_f5_41",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 360,
+ "gates_total": 363,
  "incidence": {
   "collision": [
    {
@@ -7947,6 +8028,16 @@
    "5": 0.019,
    "7": 0.0379
   }
+ },
+ "witness_table": {
+  "field_counts": {
+   "2": 18,
+   "3": 4,
+   "4": 1,
+   "5": 1,
+   "9": 1
+  },
+  "n": 25
  },
  "witnesses": [
   {

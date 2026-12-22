@@ -1785,6 +1785,26 @@ class Q23TraceTests(unittest.TestCase):
         self.assertEqual(self.d["exact"]["p_tv"], 0.7727)
 
 
+class WitnessTableTests(unittest.TestCase):
+    """Canonical explicit-witness table for all 25 classes (K2943)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "witness_table.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_25_rows_points_ok(self):
+        self.assertEqual(self.d["n"], 25)
+        self.assertTrue(self.d["all_points_ok"])
+        self.assertTrue(all(w["points_ok"] for w in self.d["witnesses"]))
+
+    def test_field_split(self):
+        from collections import Counter
+        cnt = Counter(w["field"] for w in self.d["witnesses"])
+        self.assertEqual(cnt, {2: 18, 3: 4, 4: 1, 5: 1, 9: 1})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
