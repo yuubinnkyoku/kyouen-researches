@@ -1,0 +1,2529 @@
+{
+ "aggregate_checks": {
+  "collision_groups": [
+   [
+    66880,
+    66881,
+    67144,
+    67145,
+    69968
+   ],
+   [
+    66882,
+    66891,
+    69969
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921,
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125,
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    73248,
+    73250
+   ]
+  ],
+  "eckardt_histogram": {
+   "0": 10,
+   "1": 12,
+   "13": 6,
+   "3": 3,
+   "45": 5
+  },
+  "line_count_histogram_matches_K2960": true,
+  "n_closure_components": 21,
+  "n_distinct_profiles": 19,
+  "n_f2_orbits": 36,
+  "n_f4_classes": 25,
+  "n_f64_frobenius_classes": 6,
+  "n_f8_classes": 30,
+  "n_lines_histogram": {
+   "0": 2,
+   "2": 4,
+   "27": 15,
+   "3": 10,
+   "7": 5
+  },
+  "n_points_formula_4097_plus_64_t6": true,
+  "n_points_histogram": {
+   "3969": 2,
+   "4033": 4,
+   "4225": 4,
+   "4289": 11,
+   "4545": 15
+  },
+  "note": "profile constant on F4/F8 closure components (21), F4 classes (25), F8 classes (30); not claimed/not true for the 6 Frobenius classes",
+  "profile_constant_on_closure_components": true,
+  "profile_constant_on_f4_classes": true,
+  "profile_constant_on_f8_classes": true,
+  "profile_constant_on_frobenius_classes": false,
+  "profile_sums_equal_npoints": true,
+  "sizes_histogram": {
+   "1": 12,
+   "2": 3,
+   "3": 1,
+   "4": 1,
+   "5": 1,
+   "6": 1
+  }
+ },
+ "all_pass": true,
+ "bounds": {
+  "logic": "different profiles => non-isomorphic over F64, so N_F64 >= number of profile values (19 >= 6 Frobenius classes); each F4/F8 closure component lies inside one F64-isomorphism class, so N_F64 <= number of closure components (21).",
+  "lower": 19,
+  "lower_via_distinct_profiles": 19,
+  "lower_via_frobenius_classes": 6,
+  "statement": "19 <= N_F64 <= 21",
+  "upper_via_closure_components": 21
+ },
+ "candidate_groups": {
+  "G1": {
+   "class_f64": [
+    "C1"
+   ],
+   "closure_components": [
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ]
+   ],
+   "n_eckardt_f64": [
+    1
+   ],
+   "n_lines_f64": [
+    27
+   ],
+   "n_orbits": 4,
+   "n_points_f64": [
+    4545
+   ],
+   "profile_same_for_all_members": true,
+   "reps": [
+    68121,
+    68125,
+    68169,
+    68173
+   ],
+   "tangent_profile_f64": [
+    [
+     0,
+     64,
+     1269
+    ],
+    [
+     0,
+     65,
+     31
+    ],
+    [
+     0,
+     66,
+     1624
+    ],
+    [
+     1,
+     128,
+     1464
+    ],
+    [
+     1,
+     129,
+     24
+    ],
+    [
+     3,
+     192,
+     132
+    ],
+    [
+     3,
+     193,
+     1
+    ]
+   ]
+  },
+  "G2": {
+   "class_f64": [
+    "C15"
+   ],
+   "closure_components": [
+    [
+     73248
+    ],
+    [
+     73250
+    ]
+   ],
+   "n_eckardt_f64": [
+    0
+   ],
+   "n_lines_f64": [
+    2
+   ],
+   "n_orbits": 2,
+   "n_points_f64": [
+    4225
+   ],
+   "profile_same_for_all_members": true,
+   "reps": [
+    73248,
+    73250
+   ],
+   "tangent_profile_f64": [
+    [
+     0,
+     64,
+     1997
+    ],
+    [
+     0,
+     65,
+     54
+    ],
+    [
+     0,
+     66,
+     2044
+    ],
+    [
+     1,
+     128,
+     128
+    ],
+    [
+     1,
+     129,
+     2
+    ]
+   ]
+  },
+  "candidate_pairs": [
+   [
+    68121,
+    68169
+   ],
+   [
+    68121,
+    68173
+   ],
+   [
+    68125,
+    68169
+   ],
+   [
+    68125,
+    68173
+   ],
+   [
+    73248,
+    73250
+   ]
+  ],
+  "n_profile_groups_merging_multiple_closure_components": 2,
+  "only_G1_G2_merge_closure_components": true
+ },
+ "checks": {
+  "G1_4545pts_27lines_1eckardt": {
+   "ok": true
+  },
+  "G1_is_merging_group": {
+   "ok": true
+  },
+  "G2_4225pts_2lines_0eckardt": {
+   "ok": true
+  },
+  "G2_is_merging_group": {
+   "ok": true
+  },
+  "NORM_table_complete_2pow24_minus_1": {
+   "detail": {
+    "filled": 16777215,
+    "nonzero_vectors": 16777215
+   },
+   "ok": true
+  },
+  "all_other_profile_groups_single_closure_component": {
+   "ok": true
+  },
+  "all_points_have_nonzero_gradient": {
+   "detail": {
+    "zero_gradients": 0
+   },
+   "ok": true
+  },
+  "alpha2_and_alpha5_tests_select_same_lines": {
+   "detail": {
+    "lines_times_2080": 994240,
+    "non_lines": 0,
+    "passes_alpha2": 994240,
+    "passes_alpha5": 994240,
+    "total_lines": 478
+   },
+   "ok": true
+  },
+  "bounds_consistent": {
+   "ok": true
+  },
+  "bounds_lower_19": {
+   "detail": {
+    "lower": 19
+   },
+   "ok": true
+  },
+  "bounds_statement_exact": {
+   "ok": true
+  },
+  "bounds_upper_21": {
+   "detail": {
+    "upper": 21
+   },
+   "ok": true
+  },
+  "candidate_pairs_5": {
+   "detail": {
+    "pairs": [
+     [
+      68121,
+      68169
+     ],
+     [
+      68121,
+      68173
+     ],
+     [
+      68125,
+      68169
+     ],
+     [
+      68125,
+      68173
+     ],
+     [
+      73248,
+      73250
+     ]
+    ]
+   },
+   "ok": true
+  },
+  "closure_components_21": {
+   "detail": {
+    "n": 21
+   },
+   "ok": true
+  },
+  "closure_components_partition_36": {
+   "ok": true
+  },
+  "closure_inside_one_f64_frobenius_class": {
+   "ok": true
+  },
+  "collision_groups_exact": {
+   "detail": {
+    "groups": [
+     [
+      66880,
+      66881,
+      67144,
+      67145,
+      69968
+     ],
+     [
+      66882,
+      66891,
+      69969
+     ],
+     [
+      66912,
+      66913,
+      66920,
+      66921,
+      67194,
+      67195
+     ],
+     [
+      68105,
+      68109
+     ],
+     [
+      68121,
+      68125,
+      68169,
+      68173
+     ],
+     [
+      68185,
+      68189
+     ],
+     [
+      73248,
+      73250
+     ]
+    ]
+   },
+   "ok": true
+  },
+  "eckardt_equals_profile_3_193": {
+   "ok": true
+  },
+  "eckardt_histogram": {
+   "detail": {
+    "0": 10,
+    "1": 12,
+    "13": 6,
+    "3": 3,
+    "45": 5
+   },
+   "ok": true
+  },
+  "engine_all_36_reps_parsed": {
+   "ok": true
+  },
+  "exactly_two_profile_groups_merge_closure_components": {
+   "detail": {
+    "groups": [
+     [
+      [
+       68121,
+       68125,
+       68169,
+       68173
+      ],
+      [
+       [
+        68121,
+        68125
+       ],
+       [
+        68169,
+        68173
+       ]
+      ]
+     ],
+     [
+      [
+       73248,
+       73250
+      ],
+      [
+       [
+        73248
+       ],
+       [
+        73250
+       ]
+      ]
+     ]
+    ]
+   },
+   "ok": true
+  },
+  "f4_classes_25": {
+   "detail": {
+    "n": 25
+   },
+   "ok": true
+  },
+  "f8_classes_30": {
+   "detail": {
+    "n": 30
+   },
+   "ok": true
+  },
+  "gradient_formula_matches_finite_differences": {
+   "detail": {
+    "mismatches": 0
+   },
+   "ok": true
+  },
+  "independent_eckardt_counts_match_all_36": {
+   "ok": true
+  },
+  "independent_eckardt_histogram_matches": {
+   "detail": {
+    "0": 10,
+    "1": 12,
+    "13": 6,
+    "3": 3,
+    "45": 5
+   },
+   "ok": true
+  },
+  "independent_line_counts_match_all_36": {
+   "ok": true
+  },
+  "independent_line_histogram_matches_K2960": {
+   "detail": {
+    "0": 2,
+    "2": 4,
+    "27": 15,
+    "3": 10,
+    "7": 5
+   },
+   "ok": true
+  },
+  "independent_point_counts_match_all_36": {
+   "ok": true
+  },
+  "independent_profile_groups_exact": {
+   "ok": true
+  },
+  "independent_profile_sums_equal_points": {
+   "ok": true
+  },
+  "independent_profiles_match_all_36": {
+   "ok": true
+  },
+  "json_line_count_histogram_matches_K2960": {
+   "detail": {
+    "0": 2,
+    "2": 4,
+    "27": 15,
+    "3": 10,
+    "7": 5
+   },
+   "ok": true
+  },
+  "json_point_count_histogram": {
+   "detail": {
+    "3969": 2,
+    "4033": 4,
+    "4225": 4,
+    "4289": 11,
+    "4545": 15
+   },
+   "ok": true
+  },
+  "n_distinct_profiles_19": {
+   "detail": {
+    "n": 19
+   },
+   "ok": true
+  },
+  "n_frobenius_classes_6": {
+   "detail": {
+    "sizes": {
+     "C1": 15,
+     "C11": 2,
+     "C15": 4,
+     "C2": 5,
+     "C3": 4,
+     "C4": 6
+    }
+   },
+   "ok": true
+  },
+  "n_points_equal_4097_plus_64_t6": {
+   "detail": {
+    "trace6_hist": {
+     "-2": 2,
+     "-1": 4,
+     "2": 4,
+     "3": 11,
+     "7": 15
+    }
+   },
+   "ok": true
+  },
+  "no_diagonal_isomorphism_on_candidate_pairs": {
+   "detail": {
+    "candidate_pairs_different_support": true
+   },
+   "ok": true
+  },
+  "no_perm_diag_isomorphism_on_candidate_pairs": {
+   "detail": {
+    "note": "perm*diag can only work if some perm maps support(A) to support(B)"
+   },
+   "ok": true
+  },
+  "no_perm_isomorphism_on_candidate_pairs": {
+   "detail": {
+    "point_set_zero_mismatch": 0,
+    "support_matches": 0
+   },
+   "ok": true
+  },
+  "no_perm_pointset_bijection_on_candidate_pairs": {
+   "detail": {
+    "min_mismatch": 8160,
+    "zero_mismatch": 0
+   },
+   "ok": true
+  },
+  "no_transvection_isomorphism_on_candidate_pairs": {
+   "detail": {
+    "hits": 0,
+    "tested": 3780
+   },
+   "ok": true
+  },
+  "points_match_f64_geometry": {
+   "ok": true
+  },
+  "profile_constant_on_closure_components": {
+   "ok": true
+  },
+  "profile_constant_on_f4_classes": {
+   "ok": true
+  },
+  "profile_constant_on_f8_classes": {
+   "ok": true
+  },
+  "profile_sums_equal_npoints": {
+   "ok": true
+  },
+  "reps_match_all_inputs": {
+   "ok": true
+  },
+  "sizes_histogram": {
+   "detail": {
+    "1": 12,
+    "2": 3,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "ok": true
+  },
+  "swap23_bad_4401_identified": {
+   "detail": {
+    "matches": [
+     {
+      "agreement": 261904,
+      "convention": "0based_2_3",
+      "one_sided_bad": 4401,
+      "pair": [
+       68121,
+       68169
+      ],
+      "perm": [
+       0,
+       1,
+       3,
+       2
+      ],
+      "symmetric_difference_bad": 8802
+     }
+    ]
+   },
+   "ok": true
+  }
+ },
+ "engine_audit": {
+  "NORM": {
+   "complete": true,
+   "filled_entries": 16777215,
+   "nonzero_24bit_vectors": 16777215,
+   "note": "266305*63 = 16777215 = 2^24-1 nonzero packed vectors; every scaled vector is inserted once (collision-checked) and the table has no missing nonzero entry. NORM[0] is never read: P+tQ=0 would mean P,Q are proportional, i.e. the same projective point, impossible for distinct entries of X(F64).",
+   "table_entries": 16777216
+  },
+  "committed_bugs": {
+   "confirmed_by_independent_recompute": true,
+   "global_bitset_size": "fixed: (npts+63)/64 words in global bitset; (m+63)/64 local",
+   "line_point_construction": "fixed: adds all t in F64 (no t=1 overwrite) and Q"
+  },
+  "four_point_test": {
+   "criterion": "F(P)=F(Q)=F(P+Q)=F(P+2Q)=0 (P != Q, both in X)",
+   "empirical_alpha2_passes": 994240,
+   "identical_line_sets_for_alpha2_and_alpha5": true,
+   "independent_alpha5_passes": 994240,
+   "lines_times_C(65,2)": 994240,
+   "reason": "F(P+tQ) is cubic in t; t^0 coefficient F(P)=0 (P in X) and t^3 coefficient F(Q)=0 (Q in X), so it has degree <= 2 in t. The values at t=0,1,2 (three distinct elements of F64) are 0, hence F(P+tQ)=0 identically. Therefore the whole line {P+tQ : t in F64} union {Q} lies on X.",
+   "total_lines": 478,
+   "valid": true
+  },
+  "gradient": {
+   "formula": "sum over monomials whose exponent in x_d is odd of the monomial with that exponent reduced by 1, in char 2",
+   "independent_check": "finite differences on F(P+t e_d): g = (F(P+5e_d) + 25 F(P+e_d) + (5^3+5^2) F(e_d)) / (5+25)",
+   "mismatches_formula_vs_finite_difference": 0,
+   "zero_gradients": 0
+  },
+  "line_point_set": {
+   "all_line_sets_have_65_distinct_points": true,
+   "construction": "{P+tQ : t in F64} union {Q}; 64+1=65 distinct points",
+   "full_65_point_check_performed": true,
+   "non_lines_from_alpha5_filter": 0,
+   "note": "the committed engine also builds this set; both t=0..63 and Q are added"
+  },
+  "packing": {
+   "addition": "XOR of packed words is field addition coordinate-wise",
+   "bits_per_coordinate": 6,
+   "pack4": "a | b<<6 | c<<12 | d<<18",
+   "packed_point_bits": 24
+  },
+  "points": {
+   "PG(3,64)_size": 266305,
+   "direct_evaluation": "zero set of the 20-term F2 cubic form at every point",
+   "independent_point_counts_match_all_36": true
+  },
+  "tangent_masks": {
+   "a_count": "#{lines L: every one of the 65 points Q of L has grad(P).Q = 0}",
+   "b_count": "#{Q in X(F64): grad(P).Q = 0}",
+   "echeck": "(3,193) = star tritangent: 1+3*64=193 points; 3 lines",
+   "independent_a_count": "all 65 points of L tested point by point"
+  },
+  "verdict": "engine code audited and independently reproduced"
+ },
+ "independent_recompute": {
+  "collision_groups_recomputed": [
+   [
+    66880,
+    66881,
+    67144,
+    67145,
+    69968
+   ],
+   [
+    66882,
+    66891,
+    69969
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921,
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125,
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    73248,
+    73250
+   ]
+  ],
+  "eckardt_histogram_recomputed": {
+   "0": 10,
+   "1": 12,
+   "13": 6,
+   "3": 3,
+   "45": 5
+  },
+  "field": "GF(64) = F2[z]/(z^6+z^3+1); different irreducible polynomial from census/engine",
+  "field_checks": {
+   "all_nonzero_have_inverse": true,
+   "associative": true,
+   "commutative": true,
+   "different_from_original": true,
+   "distributive": true,
+   "inverse_count_distinct": true,
+   "irreducibility": {
+    "irreducible": true,
+    "must_be_1": [
+     1,
+     1,
+     1
+    ],
+    "x_pow_64_equals_x": true
+   },
+   "original_irreducibility": {
+    "irreducible": true,
+    "must_be_1": [
+     1,
+     1,
+     1
+    ],
+    "x_pow_64_equals_x": true
+   },
+   "original_polynomial": "z^6 + z + 1 (census/engine)",
+   "polynomial": "z^6 + z^3 + 1 (bits 0,3,6)"
+  },
+  "gradient_formula_mismatches": 0,
+  "line_histogram_recomputed": {
+   "0": 2,
+   "2": 4,
+   "27": 15,
+   "3": 10,
+   "7": 5
+  },
+  "line_test_counts": {
+   "alpha2_passes": 994240,
+   "alpha5_passes": 994240,
+   "lines_times_2080": 994240
+  },
+  "method": "all 36 reps: X(F64) by direct evaluation at all 266305 points of PG(3,64); lines by alpha=5 filter (P,Q,P+Q,P+5Q in X) plus full 65-point verification; gradient by finite differences in char 2; b = #points Q with g.Q=0; a = #lines whose all 65 points satisfy g.Q=0; multiset (a,b).",
+  "n_distinct_profiles_recomputed": 19,
+  "n_eckardt_match_all_36": true,
+  "n_lines_match_all_36": true,
+  "n_points_match_all_36": true,
+  "profiles_match_all_36": true,
+  "reps_checked": 36,
+  "rows": [
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 45,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 66880,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      2880
+     ],
+     [
+      1,
+      129,
+      1620
+     ],
+     [
+      3,
+      193,
+      45
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 45,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 66881,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      2880
+     ],
+     [
+      1,
+      129,
+      1620
+     ],
+     [
+      3,
+      193,
+      45
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 3,
+    "n_lines_f64": 7,
+    "n_points_f64": 4289,
+    "rep": 66882,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      3840
+     ],
+     [
+      1,
+      65,
+      2
+     ],
+     [
+      1,
+      129,
+      444
+     ],
+     [
+      3,
+      193,
+      3
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 3,
+    "n_lines_f64": 7,
+    "n_points_f64": 4289,
+    "rep": 66891,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      3840
+     ],
+     [
+      1,
+      65,
+      2
+     ],
+     [
+      1,
+      129,
+      444
+     ],
+     [
+      3,
+      193,
+      3
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 3,
+    "n_points_f64": 4289,
+    "rep": 66904,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      4096
+     ],
+     [
+      1,
+      129,
+      192
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 13,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 66912,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1760
+     ],
+     [
+      0,
+      66,
+      1152
+     ],
+     [
+      1,
+      128,
+      1344
+     ],
+     [
+      1,
+      129,
+      180
+     ],
+     [
+      3,
+      192,
+      96
+     ],
+     [
+      3,
+      193,
+      13
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 13,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 66913,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1760
+     ],
+     [
+      0,
+      66,
+      1152
+     ],
+     [
+      1,
+      128,
+      1344
+     ],
+     [
+      1,
+      129,
+      180
+     ],
+     [
+      3,
+      192,
+      96
+     ],
+     [
+      3,
+      193,
+      13
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 13,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 66920,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1760
+     ],
+     [
+      0,
+      66,
+      1152
+     ],
+     [
+      1,
+      128,
+      1344
+     ],
+     [
+      1,
+      129,
+      180
+     ],
+     [
+      3,
+      192,
+      96
+     ],
+     [
+      3,
+      193,
+      13
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 13,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 66921,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1760
+     ],
+     [
+      0,
+      66,
+      1152
+     ],
+     [
+      1,
+      128,
+      1344
+     ],
+     [
+      1,
+      129,
+      180
+     ],
+     [
+      3,
+      192,
+      96
+     ],
+     [
+      3,
+      193,
+      13
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 45,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 67144,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      2880
+     ],
+     [
+      1,
+      129,
+      1620
+     ],
+     [
+      3,
+      193,
+      45
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 45,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 67145,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      2880
+     ],
+     [
+      1,
+      129,
+      1620
+     ],
+     [
+      3,
+      193,
+      45
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 3,
+    "n_points_f64": 4033,
+    "rep": 67176,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1920
+     ],
+     [
+      0,
+      66,
+      1920
+     ],
+     [
+      1,
+      65,
+      12
+     ],
+     [
+      1,
+      129,
+      180
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 13,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 67194,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1760
+     ],
+     [
+      0,
+      66,
+      1152
+     ],
+     [
+      1,
+      128,
+      1344
+     ],
+     [
+      1,
+      129,
+      180
+     ],
+     [
+      3,
+      192,
+      96
+     ],
+     [
+      3,
+      193,
+      13
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 13,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 67195,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1760
+     ],
+     [
+      0,
+      66,
+      1152
+     ],
+     [
+      1,
+      128,
+      1344
+     ],
+     [
+      1,
+      129,
+      180
+     ],
+     [
+      3,
+      192,
+      96
+     ],
+     [
+      3,
+      193,
+      13
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 7,
+    "n_points_f64": 4289,
+    "rep": 67920,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1830
+     ],
+     [
+      0,
+      65,
+      60
+     ],
+     [
+      0,
+      66,
+      1950
+     ],
+     [
+      1,
+      66,
+      2
+     ],
+     [
+      1,
+      128,
+      372
+     ],
+     [
+      1,
+      129,
+      68
+     ],
+     [
+      3,
+      192,
+      6
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 3,
+    "n_points_f64": 4289,
+    "rep": 67928,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1952
+     ],
+     [
+      0,
+      65,
+      64
+     ],
+     [
+      0,
+      66,
+      2080
+     ],
+     [
+      1,
+      128,
+      128
+     ],
+     [
+      1,
+      129,
+      64
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 3,
+    "n_points_f64": 4289,
+    "rep": 68105,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1893
+     ],
+     [
+      0,
+      65,
+      55
+     ],
+     [
+      0,
+      66,
+      2148
+     ],
+     [
+      1,
+      128,
+      192
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 3,
+    "n_points_f64": 4289,
+    "rep": 68109,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1893
+     ],
+     [
+      0,
+      65,
+      55
+     ],
+     [
+      0,
+      66,
+      2148
+     ],
+     [
+      1,
+      128,
+      192
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 68121,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1269
+     ],
+     [
+      0,
+      65,
+      31
+     ],
+     [
+      0,
+      66,
+      1624
+     ],
+     [
+      1,
+      128,
+      1464
+     ],
+     [
+      1,
+      129,
+      24
+     ],
+     [
+      3,
+      192,
+      132
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 68125,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1269
+     ],
+     [
+      0,
+      65,
+      31
+     ],
+     [
+      0,
+      66,
+      1624
+     ],
+     [
+      1,
+      128,
+      1464
+     ],
+     [
+      1,
+      129,
+      24
+     ],
+     [
+      3,
+      192,
+      132
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 68169,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1269
+     ],
+     [
+      0,
+      65,
+      31
+     ],
+     [
+      0,
+      66,
+      1624
+     ],
+     [
+      1,
+      128,
+      1464
+     ],
+     [
+      1,
+      129,
+      24
+     ],
+     [
+      3,
+      192,
+      132
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 68173,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1269
+     ],
+     [
+      0,
+      65,
+      31
+     ],
+     [
+      0,
+      66,
+      1624
+     ],
+     [
+      1,
+      128,
+      1464
+     ],
+     [
+      1,
+      129,
+      24
+     ],
+     [
+      3,
+      192,
+      132
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 3,
+    "n_points_f64": 4033,
+    "rep": 68185,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      2113
+     ],
+     [
+      0,
+      65,
+      55
+     ],
+     [
+      0,
+      66,
+      1660
+     ],
+     [
+      1,
+      66,
+      12
+     ],
+     [
+      1,
+      128,
+      192
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 1,
+    "n_lines_f64": 3,
+    "n_points_f64": 4033,
+    "rep": 68189,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      2113
+     ],
+     [
+      0,
+      65,
+      55
+     ],
+     [
+      0,
+      66,
+      1660
+     ],
+     [
+      1,
+      66,
+      12
+     ],
+     [
+      1,
+      128,
+      192
+     ],
+     [
+      3,
+      193,
+      1
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 2,
+    "n_points_f64": 4225,
+    "rep": 69936,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1984
+     ],
+     [
+      0,
+      65,
+      63
+     ],
+     [
+      0,
+      66,
+      2048
+     ],
+     [
+      1,
+      128,
+      64
+     ],
+     [
+      1,
+      129,
+      66
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 45,
+    "n_lines_f64": 27,
+    "n_points_f64": 4545,
+    "rep": 69968,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      2880
+     ],
+     [
+      1,
+      129,
+      1620
+     ],
+     [
+      3,
+      193,
+      45
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 3,
+    "n_lines_f64": 7,
+    "n_points_f64": 4289,
+    "rep": 69969,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      3840
+     ],
+     [
+      1,
+      65,
+      2
+     ],
+     [
+      1,
+      129,
+      444
+     ],
+     [
+      3,
+      193,
+      3
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 2,
+    "n_points_f64": 4225,
+    "rep": 70162,
+    "tangent_profile_f64": [
+     [
+      0,
+      65,
+      4095
+     ],
+     [
+      1,
+      129,
+      130
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 3,
+    "n_points_f64": 4033,
+    "rep": 70178,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1995
+     ],
+     [
+      0,
+      65,
+      62
+     ],
+     [
+      0,
+      66,
+      1772
+     ],
+     [
+      1,
+      66,
+      12
+     ],
+     [
+      1,
+      128,
+      186
+     ],
+     [
+      1,
+      129,
+      3
+     ],
+     [
+      3,
+      192,
+      3
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 7,
+    "n_points_f64": 4289,
+    "rep": 70179,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1833
+     ],
+     [
+      0,
+      65,
+      58
+     ],
+     [
+      0,
+      66,
+      1950
+     ],
+     [
+      1,
+      66,
+      2
+     ],
+     [
+      1,
+      128,
+      430
+     ],
+     [
+      1,
+      129,
+      7
+     ],
+     [
+      3,
+      192,
+      9
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 3,
+    "n_points_f64": 4289,
+    "rep": 70192,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1955
+     ],
+     [
+      0,
+      65,
+      62
+     ],
+     [
+      0,
+      66,
+      2080
+     ],
+     [
+      1,
+      128,
+      186
+     ],
+     [
+      1,
+      129,
+      3
+     ],
+     [
+      3,
+      192,
+      3
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 0,
+    "n_points_f64": 3969,
+    "rep": 70193,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      2024
+     ],
+     [
+      0,
+      65,
+      65
+     ],
+     [
+      0,
+      66,
+      1880
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 0,
+    "n_points_f64": 3969,
+    "rep": 72226,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      2033
+     ],
+     [
+      0,
+      65,
+      56
+     ],
+     [
+      0,
+      66,
+      1880
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 2,
+    "n_points_f64": 4225,
+    "rep": 73248,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1997
+     ],
+     [
+      0,
+      65,
+      54
+     ],
+     [
+      0,
+      66,
+      2044
+     ],
+     [
+      1,
+      128,
+      128
+     ],
+     [
+      1,
+      129,
+      2
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 2,
+    "n_points_f64": 4225,
+    "rep": 73250,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      1997
+     ],
+     [
+      0,
+      65,
+      54
+     ],
+     [
+      0,
+      66,
+      2044
+     ],
+     [
+      1,
+      128,
+      128
+     ],
+     [
+      1,
+      129,
+      2
+     ]
+    ]
+   },
+   {
+    "matches_committed_json": true,
+    "n_eckardt_f64": 0,
+    "n_lines_f64": 3,
+    "n_points_f64": 4289,
+    "rep": 78091,
+    "tangent_profile_f64": [
+     [
+      0,
+      64,
+      2072
+     ],
+     [
+      0,
+      65,
+      53
+     ],
+     [
+      0,
+      66,
+      1972
+     ],
+     [
+      1,
+      128,
+      186
+     ],
+     [
+      1,
+      129,
+      3
+     ],
+     [
+      3,
+      192,
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "claim": "K2963: F64 tangent profiles of the 36 q=2 orbit base changes",
+  "engine_under_test": "f64_profile_engine.cpp + f64_tangent_profiles.py",
+  "independent_engine_seconds": 44.8,
+  "independent_field": "GF(64) = F2[z]/(z^6+z^3+1) (census/engine: F2[z]/(z^6+z+1))",
+  "inputs": [
+   "output/f64_tangent_profiles.json",
+   "output/f64_base_change_geometry.json",
+   "output/f2_isomorphism_classes.json",
+   "output/f4_isomorphism_classes.json",
+   "output/f8_isomorphism_classes.json",
+   "output/field_spectrum.json",
+   "output/class_power_map.json"
+  ],
+  "runtime_seconds": 50.1,
+  "script": "verify_f64_profiles.py"
+ },
+ "simple_families": {
+  "candidate_pairs": {
+   "definition": "same F64 tangent profile, different F4/F8 closure component (the only unresolved F64-isomorphism candidates)",
+   "n": 5,
+   "pairs": [
+    [
+     68121,
+     68169
+    ],
+    [
+     68121,
+     68173
+    ],
+    [
+     68125,
+     68169
+    ],
+    [
+     68125,
+     68173
+    ],
+    [
+     73248,
+     73250
+    ]
+   ]
+  },
+  "diag": {
+   "candidate_pairs_with_equal_support": [],
+   "family_size": 250047,
+   "how": "all 5 candidate pairs have different monomial supports; a diagonal map preserves the monomial support, so no diagonal can be an isomorphism (for any scalar); the remaining supports (if any) would be brute-forced over 63^3 diagonals",
+   "isomorphisms": 0
+  },
+  "per_pair": [
+   {
+    "diag": {
+     "hits": [],
+     "note": "monomial supports differ; diagonal maps preserve support",
+     "possible": false,
+     "tested": 0
+    },
+    "pair": [
+     68121,
+     68169
+    ],
+    "perm_support_matches": [],
+    "same_closure_component": false,
+    "same_support": false,
+    "support_size_a": 6,
+    "support_size_b": 6,
+    "transvection_hits": [],
+    "transvections_tested": 756
+   },
+   {
+    "diag": {
+     "hits": [],
+     "note": "monomial supports differ; diagonal maps preserve support",
+     "possible": false,
+     "tested": 0
+    },
+    "pair": [
+     68121,
+     68173
+    ],
+    "perm_support_matches": [],
+    "same_closure_component": false,
+    "same_support": false,
+    "support_size_a": 6,
+    "support_size_b": 7,
+    "transvection_hits": [],
+    "transvections_tested": 756
+   },
+   {
+    "diag": {
+     "hits": [],
+     "note": "monomial supports differ; diagonal maps preserve support",
+     "possible": false,
+     "tested": 0
+    },
+    "pair": [
+     68125,
+     68169
+    ],
+    "perm_support_matches": [],
+    "same_closure_component": false,
+    "same_support": false,
+    "support_size_a": 7,
+    "support_size_b": 6,
+    "transvection_hits": [],
+    "transvections_tested": 756
+   },
+   {
+    "diag": {
+     "hits": [],
+     "note": "monomial supports differ; diagonal maps preserve support",
+     "possible": false,
+     "tested": 0
+    },
+    "pair": [
+     68125,
+     68173
+    ],
+    "perm_support_matches": [],
+    "same_closure_component": false,
+    "same_support": false,
+    "support_size_a": 7,
+    "support_size_b": 7,
+    "transvection_hits": [],
+    "transvections_tested": 756
+   },
+   {
+    "diag": {
+     "hits": [],
+     "note": "monomial supports differ; diagonal maps preserve support",
+     "possible": false,
+     "tested": 0
+    },
+    "pair": [
+     73248,
+     73250
+    ],
+    "perm_support_matches": [],
+    "same_closure_component": false,
+    "same_support": false,
+    "support_size_a": 6,
+    "support_size_b": 7,
+    "transvection_hits": [],
+    "transvections_tested": 756
+   }
+  ],
+  "perm": {
+   "family_size": 24,
+   "isomorphisms": 0,
+   "min_point_set_mismatch_among_permutations": 8160,
+   "point_set_zero_mismatch": 0,
+   "tested": 120
+  },
+  "perm_diag": {
+   "family_size": 6001128,
+   "how": "a permutation must first map support(A) to support(B); no permutation does so for any candidate pair",
+   "isomorphisms": 0
+  },
+  "swap23": {
+   "all_pairs_perms_with_4401_one_sided": [
+    {
+     "one_sided_bad": 4401,
+     "pair": [
+      68121,
+      68169
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8802
+    }
+   ],
+   "detail": [
+    {
+     "agreement": 261863,
+     "convention": "0based_2_3",
+     "one_sided_bad": 4442,
+     "pair": [
+      68121,
+      68125
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8884
+    },
+    {
+     "agreement": 262053,
+     "convention": "1based_2_3",
+     "one_sided_bad": 4252,
+     "pair": [
+      68121,
+      68125
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "symmetric_difference_bad": 8504
+    },
+    {
+     "agreement": 261904,
+     "convention": "0based_2_3",
+     "one_sided_bad": 4401,
+     "pair": [
+      68121,
+      68169
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8802
+    },
+    {
+     "agreement": 261840,
+     "convention": "1based_2_3",
+     "one_sided_bad": 4465,
+     "pair": [
+      68121,
+      68169
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "symmetric_difference_bad": 8930
+    },
+    {
+     "agreement": 261858,
+     "convention": "0based_2_3",
+     "one_sided_bad": 4447,
+     "pair": [
+      68121,
+      68173
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8894
+    },
+    {
+     "agreement": 261813,
+     "convention": "1based_2_3",
+     "one_sided_bad": 4492,
+     "pair": [
+      68121,
+      68173
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "symmetric_difference_bad": 8984
+    },
+    {
+     "agreement": 261849,
+     "convention": "0based_2_3",
+     "one_sided_bad": 4456,
+     "pair": [
+      68125,
+      68169
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8912
+    },
+    {
+     "agreement": 261833,
+     "convention": "1based_2_3",
+     "one_sided_bad": 4472,
+     "pair": [
+      68125,
+      68169
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "symmetric_difference_bad": 8944
+    },
+    {
+     "agreement": 261913,
+     "convention": "0based_2_3",
+     "one_sided_bad": 4392,
+     "pair": [
+      68125,
+      68173
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8784
+    },
+    {
+     "agreement": 261850,
+     "convention": "1based_2_3",
+     "one_sided_bad": 4455,
+     "pair": [
+      68125,
+      68173
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "symmetric_difference_bad": 8910
+    },
+    {
+     "agreement": 261852,
+     "convention": "0based_2_3",
+     "one_sided_bad": 4453,
+     "pair": [
+      68169,
+      68173
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8906
+    },
+    {
+     "agreement": 261842,
+     "convention": "1based_2_3",
+     "one_sided_bad": 4463,
+     "pair": [
+      68169,
+      68173
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "symmetric_difference_bad": 8926
+    },
+    {
+     "agreement": 262167,
+     "convention": "0based_2_3",
+     "one_sided_bad": 4138,
+     "pair": [
+      73248,
+      73250
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8276
+    },
+    {
+     "agreement": 262160,
+     "convention": "1based_2_3",
+     "one_sided_bad": 4145,
+     "pair": [
+      73248,
+      73250
+     ],
+     "perm": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "symmetric_difference_bad": 8290
+    }
+   ],
+   "interpretation": "the pair/convention matching the lead's report is (68121, 68169) with swap of coordinates 2 and 3 (0-based, perm [0,1,3,2]): symmetric difference 8802, one-sided bad 4401 of 266305 (261904 agreements). A fixed sample of 8 points can miss them, so the earlier sampled 'perm hit' was a false positive; swap(2,3) is not an isomorphism.",
+   "matches_4401_one_sided": [
+    {
+     "agreement": 261904,
+     "convention": "0based_2_3",
+     "one_sided_bad": 4401,
+     "pair": [
+      68121,
+      68169
+     ],
+     "perm": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "symmetric_difference_bad": 8802
+    }
+   ],
+   "note_on_4401": "the symmetric difference of the two F64-zero sets is 2*4401 = 8802 because both sets have the same size; the lead's '4401 bad of 266305' is the one-sided count (points of one surface mapped off the other)."
+  },
+  "transvection": {
+   "definition": "x_i -> x_i + c x_j, ordered i != j, c in F64^*; proportionality to target allowed (lambda in F64^*)",
+   "family_size": 756,
+   "isomorphisms": 0,
+   "tested": 3780
+  },
+  "within_closure_pairs_for_context": {
+   "note": "pairs inside one F4/F8 closure component are already isomorphic over F64; simple transvections do realize the F4 isomorphisms, so they are NOT part of the unresolved candidate pairs",
+   "rows": [
+    {
+     "diag": {
+      "hits": [],
+      "note": "monomial supports differ; diagonal maps preserve support",
+      "possible": false,
+      "tested": 0
+     },
+     "pair": [
+      68121,
+      68125
+     ],
+     "perm_support_matches": [],
+     "same_closure_component": true,
+     "same_support": false,
+     "support_size_a": 6,
+     "support_size_b": 7,
+     "transvection_hits": [
+      [
+       0,
+       2,
+       8
+      ],
+      [
+       0,
+       2,
+       9
+      ]
+     ],
+     "transvections_tested": 756
+    },
+    {
+     "diag": {
+      "hits": [],
+      "note": "monomial supports differ; diagonal maps preserve support",
+      "possible": false,
+      "tested": 0
+     },
+     "pair": [
+      68169,
+      68173
+     ],
+     "perm_support_matches": [],
+     "same_closure_component": true,
+     "same_support": false,
+     "support_size_a": 6,
+     "support_size_b": 7,
+     "transvection_hits": [
+      [
+       0,
+       2,
+       8
+      ],
+      [
+       0,
+       2,
+       9
+      ]
+     ],
+     "transvections_tested": 756
+    }
+   ]
+  }
+ }
+}

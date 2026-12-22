@@ -2452,6 +2452,32 @@ class F16FinalIsomorphismTests(unittest.TestCase):
         self.assertEqual(iso["candidate_index"], 9)
 
 
+class F64TangentProfileTests(unittest.TestCase):
+    """F64 tangent profiles: 19 distinct values, bounds 19<=N<=21 (K2963)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f64_tangent_profiles.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_profiles(self):
+        d = self.d
+        self.assertEqual(d["f64_tangent_profile"]["n_distinct"], 19)
+        self.assertEqual(d["f64_tangent_profile"]["sizes_histogram"],
+                         {"1": 12, "2": 3, "3": 1, "4": 1, "5": 1, "6": 1})
+        self.assertEqual(len(d["f64_tangent_profile"]["collision_groups"]), 7)
+        self.assertTrue(d["profile_constant_on_closure_components"])
+        self.assertEqual(d["n_closure_components"], 21)
+
+    def test_bounds_and_eckardt(self):
+        d = self.d
+        self.assertEqual((d["bounds_f64_classes"]["lower"],
+                          d["bounds_f64_classes"]["upper"]), (19, 21))
+        self.assertEqual(d["n_eckardt_f64_histogram"],
+                         {"0": 10, "1": 12, "3": 3, "13": 6, "45": 5})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

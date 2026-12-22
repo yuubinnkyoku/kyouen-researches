@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (499 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (272 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (503 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (274 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -468,3 +468,25 @@ uv run --locked python -m unittest test_sixer   # テスト (272 個, ~35 秒)
   subagent verifyf16final: 62 チェック中 61 合格 (1 件は c2 一意性の記述への指摘 → K2962 修正済み)。
   K2962 追加、K2957 更新。
 - 残る問い: F64 は 6〜21、F128 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 14): F64 接平面プロファイル 19 値 → 19≤N_F64≤21 (K2963)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f64-tangent-profiles.md`。
+
+- F64 接平面プロファイルを **C++ エンジン** (266305 点直接評価・packed 24-bit 4 点ペア法の
+  F64 直線列挙・gradient 接平面マスク) で計算: **19 値** (size hist {1:12,2:3,3:1,4:1,5:1,6:1})。
+- 衝突群 7。profile は F4/F8 closure 21 成分で定数 → closure の 2 組を合流させる候補:
+  **G1** = {68121,68125,68169,68173} (4545 点・27 直線・1 Eckardt),
+  **G2** = {73248,73250} (4225 点・2 直線・0 Eckardt)。
+  → **19 ≤ #F64-同型類 ≤ 21** (下界 profile 19 値、上界 closure 21 成分)。
+- F64-Eckardt (3,193) 分布 {0:10,1:12,3:3,13:6,45:5}。
+- simple family (perm/transvection/diag) では G1・G2 の同型なし (固定 8 点サンプルの
+  perm 偽陽性に注意; 全 266305 点で bad 4401)。
+- 新規: `f64_profile_engine.cpp`, `f64_tangent_profiles.py`; 出力
+  `output/f64_tangent_profiles.json` (+log), `output/verify_f64_profiles.json`。
+  subagent verifyf64prof: 50 チェック全通過 (独自 GF(64) エンジンで 19 値・衝突群・Eckardt 分布)。
+  新ゲート `F64PROF/*` 2 + `VERIFYF64PROF/*` 2 = 4 → **503 ゲート / 274 テスト**。K2963 追加。
+- 残る問い: G1・G2 の F64-同型性 (N=19,20,21)、F64 2 点不変量、F128 以降、Aut、twist。

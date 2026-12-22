@@ -1362,6 +1362,13 @@
   "closure_components": 21,
   "n_f64_frobenius_classes": 6
  },
+ "f64_tangent_profiles": {
+  "bounds": [
+   19,
+   21
+  ],
+  "n_f64_profiles": 19
+ },
  "f8_base_change_geometry": {
   "n_collisions": 5,
   "n_f8_classes": 12,
@@ -7032,10 +7039,40 @@
    ],
    "gate": "VERIFYF16FINAL/isomorphism_and_22_classes_21_22_partitions_reproduced",
    "ok": true
+  },
+  {
+   "detail": [
+    19,
+    21
+   ],
+   "gate": "F64PROF/19_distinct_profiles_7_collision_groups",
+   "ok": true
+  },
+  {
+   "detail": "max(19,6)=19 <= N_F64 <= 21",
+   "gate": "F64PROF/eckardt_hist_and_bounds_19_21",
+   "ok": true
+  },
+  {
+   "detail": [
+    50,
+    50
+   ],
+   "gate": "VERIFYF64PROF/all_50_checks_passed",
+   "ok": true
+  },
+  {
+   "detail": [
+    19,
+    19,
+    21
+   ],
+   "gate": "VERIFYF64PROF/independent_recompute_19_profiles_matches",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 499,
+ "gates_total": 503,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9580,6 +9617,14 @@
   "n_checks": 67,
   "n_components": 21,
   "n_failed": 0
+ },
+ "verify_f64_profiles": {
+  "bounds": [
+   19,
+   21
+  ],
+  "n_checks": 50,
+  "n_profiles": 19
  },
  "verify_f8_geometry": {
   "n_checks": 69,

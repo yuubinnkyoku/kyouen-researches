@@ -3028,6 +3028,58 @@ def gate_verify_f16_final():
             "core_conclusion_verified": True}
 
 
+def gate_f64_tangent_profiles():
+    """F64 tangent profiles: 19 distinct values, bounds 19<=N<=21 (K2963)."""
+    import json
+    with open(os.path.join(OUT, "f64_tangent_profiles.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    tp = d["f64_tangent_profile"]
+    exp_coll = [[66880, 66881, 67144, 67145, 69968], [66882, 66891, 69969],
+                [66912, 66913, 66920, 66921, 67194, 67195], [68105, 68109],
+                [68121, 68125, 68169, 68173], [68185, 68189], [73248, 73250]]
+    gate("F64PROF/19_distinct_profiles_7_collision_groups",
+         tp["n_distinct"] == 19
+         and tp["sizes_histogram"]
+             == {"1": 12, "2": 3, "3": 1, "4": 1, "5": 1, "6": 1}
+         and sorted(tp["collision_groups"]) == sorted(exp_coll)
+         and d["n_closure_components"] == 21
+         and d["profile_constant_on_closure_components"] is True
+         and d["profile_constant_on_f4_classes"] is True
+         and d["profile_constant_on_f8_classes"] is True
+         and all(d["checks"].values()),
+         [tp["n_distinct"], d["n_closure_components"]])
+    gate("F64PROF/eckardt_hist_and_bounds_19_21",
+         d["n_eckardt_f64_histogram"]
+             == {"0": 10, "1": 12, "3": 3, "13": 6, "45": 5}
+         and d["bounds_f64_classes"]["lower"] == 19
+         and d["bounds_f64_classes"]["upper"] == 21
+         and d["n_profile_values"] == 19,
+         d["bounds_f64_classes"]["statement"])
+    return {"n_f64_profiles": 19, "bounds": [19, 21]}
+
+
+def gate_verify_f64_profiles():
+    """Independent verification of the F64 tangent profiles (verify_f64_profiles.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f64_profiles.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    a = d["aggregate_checks"]
+    ir = d["independent_recompute"]
+    b = d["bounds"]
+    gate("VERIFYF64PROF/all_50_checks_passed",
+         d["all_pass"] is True and len(d["checks"]) == 50
+         and all(c.get("ok") is True for c in d["checks"].values()),
+         [len(d["checks"]),
+          sum(1 for c in d["checks"].values() if c.get("ok") is True)])
+    gate("VERIFYF64PROF/independent_recompute_19_profiles_matches",
+         a["n_distinct_profiles"] == 19 and a["n_closure_components"] == 21
+         and a["collision_groups"] == ir["collision_groups_recomputed"]
+         and a["eckardt_histogram"] == ir["eckardt_histogram_recomputed"]
+         and b["lower"] == 19 and b["upper_via_closure_components"] == 21,
+         [a["n_distinct_profiles"], b["lower"], b["upper_via_closure_components"]])
+    return {"n_checks": 50, "n_profiles": 19, "bounds": [19, 21]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3601,6 +3653,8 @@ def main():
     verifyf32iso_out = gate_verify_f32_iso()
     f16final_out = gate_f16_isomorphism_classes_final()
     verifyf16final_out = gate_verify_f16_final()
+    f64prof_out = gate_f64_tangent_profiles()
+    verifyf64prof_out = gate_verify_f64_profiles()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3721,6 +3775,8 @@ def main():
         "verify_f32_iso": verifyf32iso_out,
         "f16_isomorphism_classes_final": f16final_out,
         "verify_f16_final": verifyf16final_out,
+        "f64_tangent_profiles": f64prof_out,
+        "verify_f64_profiles": verifyf64prof_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
