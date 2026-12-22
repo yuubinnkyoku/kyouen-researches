@@ -1211,6 +1211,14 @@
   "closure": 21,
   "n_f1048576_classes": 6
  },
+ "f1073741824_base_change_geometry": {
+  "bounds": [
+   5,
+   20
+  ],
+  "closure": 20,
+  "n_f1073741824_classes": 5
+ },
  "f128_base_change_geometry": {
   "max_points": 17025,
   "min_points": 16129,
@@ -1499,6 +1507,14 @@
    36
   ],
   "n_f524288_classes": 18,
+  "same_partition_as_F128": true
+ },
+ "f536870912_base_change_geometry": {
+  "bounds": [
+   18,
+   36
+  ],
+  "n_f536870912_classes": 18,
   "same_partition_as_F128": true
  },
  "f64_aut_count": {
@@ -7849,7 +7865,7 @@
     4,
     5
    ],
-   "gate": "TOWER/28_fields_frobenius_counts_and_27line_orbits",
+   "gate": "TOWER/30_fields_frobenius_counts_and_27line_orbits",
    "ok": true
   },
   {
@@ -7873,7 +7889,8 @@
      8192,
      131072,
      524288,
-     8388608
+     8388608,
+     536870912
     ],
     [
      4,
@@ -8257,10 +8274,84 @@
    ],
    "gate": "VERIFYF134217728/partitions_bounds_and_28_field_tower_reproduced",
    "ok": true
+  },
+  {
+   "detail": {
+    "C11": 1,
+    "C12": 1,
+    "C13": 4,
+    "C14": 2,
+    "C15": 2,
+    "C16": 1,
+    "C17": 1,
+    "C18": 2,
+    "C19": 1,
+    "C20": 6,
+    "C21": 1,
+    "C22": 2,
+    "C23": 2,
+    "C24": 2,
+    "C25": 2,
+    "C6": 1,
+    "C7": 3,
+    "C8": 2
+   },
+   "gate": "F536870912BASE/36_rows_18_classes_same_as_F128",
+   "ok": true
+  },
+  {
+   "detail": [
+    288230375077969921,
+    288230378836066305
+   ],
+   "gate": "F536870912BASE/points_lines_hist_no_27_orbits_bounds_18_36",
+   "ok": true
+  },
+  {
+   "detail": {
+    "C1": 19,
+    "C11": 2,
+    "C2": 5,
+    "C3": 4,
+    "C4": 6
+   },
+   "gate": "F1073741824BASE/36_rows_5_classes_closure20_bounds_5_20",
+   "ok": true
+  },
+  {
+   "detail": [
+    1152921502459363329,
+    1152921512123039745
+   ],
+   "gate": "F1073741824BASE/points_lines_hist_27_orbits_t30",
+   "ok": true
+  },
+  {
+   "detail": [
+    78,
+    0
+   ],
+   "gate": "VERIFYF536870912/agreement_all_78_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     18,
+     36
+    ],
+    [
+     5,
+     20
+    ],
+    30
+   ],
+   "gate": "VERIFYF536870912/partitions_bounds_and_30_field_tower_reproduced",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 596,
+ "gates_total": 602,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -10730,7 +10821,7 @@
  },
  "tower_summary": {
   "n_groups": 7,
-  "n_rows": 28
+  "n_rows": 30
  },
  "trace_census": {
   "homogeneity_chi2": 5.03,
@@ -10880,6 +10971,11 @@
   "n_checks": 108,
   "n_f1048576": 6,
   "n_f524288": 18
+ },
+ "verify_f536870912_f1073741824_geometry": {
+  "n_checks": 78,
+  "n_f1073741824": 5,
+  "n_f536870912": 18
  },
  "verify_f64_aut_count": {
   "n_aut_f64": 25920,
