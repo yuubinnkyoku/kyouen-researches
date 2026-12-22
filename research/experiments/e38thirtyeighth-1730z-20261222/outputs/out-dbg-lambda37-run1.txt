@@ -1,0 +1,54 @@
+=== dbg_lambda37 (K2839): numerical T_lo_x verification of Lambda_37 ===
+
+-- sanity anchor: in-process machine Lambda_37 vs published K2839
+   string (gen_lambdas37 run1): common prefix = 131 chars  [PASS]
+
+-- controls (extraction vs published machine values):
+   s=35 j1=250   est = 1426161994.54585385   machine = 1426189634.40304995   rel 1.94e-05  [PASS]  (K2833 published prec130 string)
+   s=35 j1=1000  est = 1426187892.59033561   machine = 1426189634.40304995   rel 1.22e-06  [PASS]  (K2833 published prec130 string)
+   s=36 j1=250   est = -3157253408.28494549   machine = -3157314547.97872734   rel 1.94e-05  [PASS]  (K2836 published prec130 string)
+   s=36 j1=1000  est = -3157310694.84375238   machine = -3157314547.97872734   rel 1.22e-06  [PASS]  (K2836 published prec130 string)
+   controls: ALL PASS
+
+-- target s = 37 (published K2839 machine Lambda_37 = 6986524029.77271271):
+   j1=250   est = 6986388916.24519062   machine = 6986524029.77271271   rel 1.93e-05  [PASS]
+   j1=1000  est = 6986516532.69897079   machine = 6986524029.77271271   rel 1.07e-06  [PASS]
+   [the j1=2000 point is EXCLUDED at s=37: the 4j=8000 member
+    would carry ~2e13 abs j^37-amplified realized noise, three
+    orders BEYOND the ~7e9 signal -- the same deterministic
+    dtlo_du offset the K2830/K2833/K2836 verifiers measured
+    reproducibly (the realized-noise lesson extended one more
+    power); the j1=4000 pair (4j=16000) stays EXCLUDED as always]
+   Lambda_37 numerical check: PASS
+   [d-array through d37 = -e38 (one order deeper than the K2836
+    verifier); the numerical route uses NO multiset formula and NO
+    new derivatives -- an independent wall against gen_lambdas37:
+    the machine route consumes ER'(c0)..E19th(c0), this route
+    consumes e38 itself -- and e38 is the PROVED closed form of
+    this kit, so both walls are anchored to proved constants and
+    PIN-INDEPENDENT (no e39+ estimate enters)]
+   K2836 bonus numerical prediction was +6986516022.77511978
+   (j1=1000, weak, declared spread rel 1.93e-05): the machine
+   value +6986524029.77 lands +8007.00 abs = 1.15e-06 rel away
+   (j1=1000) and +143180.64 abs = 2.05e-05 rel away (j1=250) --
+   confirmed at its declared accuracy (the j1=1000 Richardson
+   point was truncation-limited ~Lambda_39/j^2 and landed
+   remarkably close), and this verifier re-closes the same
+   constant from the n=38 abscissa]
+
+-- bonus s = 38 (numerical estimate of Lambda_38; machine value
+   needs ES'(c0) = LETDER[38][1] = n=39 grade -- prediction for the
+   e39 kit):
+   j1=250:   Lambda_38 ~ -15453815354.82452011   [truncation ~Lambda_40/(4*250^2),
+   rel ~2e-5 class; 4j=1000 member clean (<=1.5e-17 abs)]
+   j1=1000:  Lambda_38 ~ -15450025267.91217422   [truncation ~Lambda_40/(4*10^6),
+   rel ~2e-6 class; 4j=4000 member carries ~8e5 abs ~ 5e-05
+   rel of the ~1.5e10 signal -- still the finer point;
+   j1=2000 (4j=8000, three orders BEYOND the signal, the
+   K2825/K2830/K2833/K2836 realized-noise lesson extended one
+   more power) EXCLUDED]
+   spread rel = 2.45e-04  [COMPUTED-weak, truncation ~Lambda_40/j^2]
+   [sign: -;  |L38/L37| ~ 2.2114 -- extends the decreasing ratio
+    series 2.2165 -> 2.2150 -> 2.2138 -> 2.2128 -> ...]
+
+DBG-LAMBDA37: PASS

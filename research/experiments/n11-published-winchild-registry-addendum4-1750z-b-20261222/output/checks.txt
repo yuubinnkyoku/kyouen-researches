@@ -1,0 +1,11 @@
+baseline rows: 2054 (0900z registry 1927 + 1450z addendum 66 + addendum2 57 + 16246 closure 4)
+merged addendum-3 deltas: 10 rows = 1650z addendum-3 8 rows + 1720z addendum-3 2 rows (0 overlapping (kid,kit_class) pairs, machine-checked)
+  14568 closure CSV: 2 rows (WIN 392668; LOSS 474840 @30M escalation)
+  17004 closure CSV: 2 rows (WIN 561903; LOSS 561868 @30M battery)
+  17044 closure CSV: 2 rows (WIN 556350; LOSS 495295)
+  16831 in-flight raws-derived: 4 rows (559751/495097/533570/507216, all LOSS(2) two-impl)
+new verdict rows vs baseline: 10 (0 duplicates vs baseline, machine-checked on kid+kit_class)
+post-state: 2064 pair-unique rows / 2019 unique kids / 94 WIN rows (all adoption-pending, verdicts NOT consumed) / 100 distinct kit names of which 99 with a published verdict CSV (16831 raws-derived only)
+reconciliation cross-check (1720z log 2026-12-22-registry-addendum3-dual-publication-reconciliation-1720z.md): 2064/2019/94/99 all reproduced machine-checked this session from the published files
+in-flight sweep: 14 legacy kits re-verified this session via directory listings (done counts unchanged vs the 1650z addendum-3 sweep; 0 stop-first-win markers) + 16831 (4 done, incorporated) + 17180 (0 measured, staked 17:43:26Z) + 23763 (0 measured, staked 17:47:50Z)
+0 new raws-derived rows beyond the merged addendum-3 deltas (17180/23763 batteries have no measured keys at build time)

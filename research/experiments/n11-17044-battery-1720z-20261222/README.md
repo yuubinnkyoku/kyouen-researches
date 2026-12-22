@@ -95,6 +95,36 @@ its published MANIFEST pins before sed.
 - audit_17044.py is run from scripts/ with scripts/input and
   scripts/output symlinks (ROOT=dirname(__file__), lane convention).
 
+## Closure (1720z, same session)
+
+**COMPLETE: STOP_AT_WIN terminal 2/61, WIN child 556350 (adoption-pending
+scratch; adjudication is the chain owner's alone).**
+
+- Slice 1 (parallel_slice_17044.sh 200 2) launched keys 495295 (priority
+  130) and 556350 (priority 141) at 17:28:16Z; the session's 295s tool
+  timeout stopped the call mid-run (workers killed; per-key raws are
+  resume-safe, no data loss). Completion runs (same engines/pins/
+  invocation, disclosed in output/completion-console-1720z.txt):
+  556350 finished 17:33:44Z (STOP_FIRST_WIN), 495295 finished 17:36:42Z
+  as a disclosed post-stop in-flight completion (launched 17:28:16Z,
+  before the stop marker).
+- **WIN child 556350 = 1161928703861719040:65600 (dual-service: serves
+  17044 + 26776)**: gate 4/4 fresh-cold node-exact 5,021,573 @15M
+  (result=1), third A/B pair-identical 5,834,486 @15M
+  (result=1, two-impl). Under ifadopted_r6 this is a projection input,
+  not an adjudicated verdict.
+- LOSS(2) 495295 = 1154047404513690624:549755813896 (dual-service:
+  serves 17044 + 26782): gate 4/4 node-exact 9,513,026 @15M, third A/B
+  pair-identical 11,622,139 @15M (two-impl).
+- k18cal END bracket PASS 17:38:03Z (gate node-exact 2,794,769 both
+  passes, third 3,206,199 ttOv=66,792 clean). Closure audit
+  (audit_17044_closure.py, closure-time file outside the ck0 MANIFEST,
+  8825/16246 convention; 2-run byte-exact): **34/34 PASS** (output/
+  audit-17044-closure.txt). Verdict CSV output/costchild-verdict-17044.csv
+  (2 rows, CRLF, 0 gate-vs-third mismatches). 59 keys unmeasured;
+  **completeness is NOT claimed.**
+- 11x11 empty board: UNKNOWN (unchanged). Verdicts NOT consumed.
+
 ## Session log
 
 research/log/2026-12-22-17044-battery-1720z.md (checkpoint/closure-time

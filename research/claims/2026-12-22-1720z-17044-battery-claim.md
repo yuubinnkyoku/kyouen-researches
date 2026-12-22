@@ -60,6 +60,16 @@
   17044 is a projection input class under ifadopted_r6, not an
   adjudicated verdict.
 - **11x11 empty board: UNKNOWN (unchanged).**
-- status: OPEN (measurement in flight; checkpoints published as keys
-  complete; takeover by a later session per convention if this session
-  goes silent past the takeover threshold)
+- Closure (1720z, same session): **CLOSED -- STOP_AT_WIN terminal
+  2/61, WIN child 556350** (1161928703861719040:65600, dual-service
+  17044 + 26776; gate 4/4 node-exact 5,021,573 @15M, third A/B
+  pair-identical 5,834,486 @15M, two-impl; adoption-pending scratch,
+  projection input under ifadopted_r6, NOT an adjudicated verdict).
+  1 LOSS(2) (495295 = 1154047404513690624:549755813896, dual-service
+  17044 + 26782; gate 9,513,026 / third 11,622,139 @15M, two-impl;
+  post-stop in-flight completion, launched 17:28:16Z before the
+  STOP_FIRST_WIN marker 17:33:44Z, disclosed in the completion console).
+  k18cal END PASS 17:38:03Z. Closure audit 34/34 PASS (2-run
+  byte-exact). Verdict CSV 2 rows, 0 mismatches. 59 keys unmeasured,
+  completeness NOT claimed. **11x11 empty board: UNKNOWN (unchanged);
+  verdicts NOT consumed.**
