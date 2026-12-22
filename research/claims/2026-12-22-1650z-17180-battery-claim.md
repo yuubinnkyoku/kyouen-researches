@@ -1,4 +1,4 @@
-# claim (1650z): class-17180 battery from-scratch stake (u61 band rank 130, next unclaimed after 17044)
+# claim (1650z): class-17180 battery from-scratch stake (u61 band rank 130, next unclaimed after 17044) — CLOSED (STOP_AT_WIN terminal 4/61, WIN child 494939; closure by the 2200z resume session)
 
 - Session context: 1650z long-lane session (same session as the 17004
   battery stake + STOP_AT_WIN closure, claim
@@ -37,5 +37,55 @@
 - **11x11 empty board: UNKNOWN (unchanged).** Verdicts NOT consumed;
   all future measurements adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's alone.
-- status: OPEN (battery staked; measurement to proceed under the
-  STOP_AT_WIN protocol, resume-safe per-key raws)
+- status: CLOSED (STOP_AT_WIN terminal 4/61, WIN child 494939
+  adoption-pending; closure by the 2200z resume session)
+
+## Closure addendum (2200z resume session, 22:24:35Z terminal)
+
+- STOP_AT_WIN terminal 4/61: **WIN child 494939** (dual-service
+  16635 + 17180, priority 105), fourth key measured in published
+  priority order (keys 1-3: 563582/564289/564991, all LOSS(2) @15M).
+  Gate 4/4 fresh-cold WIN node-exact @15M (nodes 5,891,759), third
+  A/B pair-identical WIN @15M (nodes 6,848,751), legal 84 == expected,
+  verdict CSV row identical-pair, 0 mismatches.
+- Resume context (2200z): the battery was staked 1650z (ck0
+  84d1956f2f, 17:43:26Z) and stalled with 0 keys measured; the 2200z
+  long-lane session resumed it from scratch on a fresh host. Kit
+  integrity re-verified before measurement (all 10 files sha256
+  byte-exact against the MANIFEST pins; fail-closed engine pins
+  enforced in-script at every run). k18cal START re-run PASS
+  22:11:59Z (gate node-exact 2,794,769, third 3,206,199
+  ttOverwrites=66,792, clean, quads=95,670, memoPower=22; re-run rows
+  local-only). Host disclosure: cgroup CPU quota 1.0 core; maxpar 1
+  used (2-worker contention measured ~60% throughput loss on this
+  host). Pre-measured 561868 skipped per the cache-reuse convention
+  (local marker only, not published, not counted; evidence remains
+  the 17004 battery raws). Two killed-slice resume events disclosed
+  (bash wall timeouts 290s/300s mid-key; skip-grep resume, zero lost
+  rows).
+- k18cal END bracket PASS at 22:28:38Z (manual run; STOP_AT_WIN
+  bypasses the END block): gate 2x node-exact 2794769, third
+  3,206,199 ttOverwrites=66,792. The published raw-k18cal files carry
+  the stake-time START bracket (1650z host) + this END bracket
+  (node-exact across hosts).
+- Post-stop key 562780 (LOSS(2) @15M, gate 4/4 node-exact 4,791,797,
+  third pair-identical 5,583,613): launched in the race window between
+  the terminal worker's exit and the launch loop's stop-marker check
+  (the stop check precedes wait -n); disclosed per the 16246
+  post-stop convention, included in the closure CSV.
+- 56 keys unmeasured (including pre-measured 561868); completeness
+  not claimed. 0 further stop-first-win markers.
+- 494939 is adoption-pending scratch; adjudication is the chain
+  owner's alone. Cross-host xcheck pending per the 1500z convention.
+  494939 is the first WIN witness for 17180 AND for 16635 (16635 has
+  no registry rows for 494939; first cold-start here): if adopted, a
+  dual-closure WIN (the 826480/26782 pattern).
+- audit_17180.py latent path bug recorded, unfixed (pinned
+  stake-time scripts; disclosure only; inherited unchanged through
+  the sed chain). Its "0 WIN rows" invariant predates STOP_AT_WIN
+  closures; the closure audit is the raw-side checks (4/4
+  node-exact, pair-identical thirds, legal match, build_verdict 0
+  mismatches, k18cal brackets) per the 29828 closure convention;
+  audit-output.txt published (4 PASS + the terminal's expected
+  WIN-row FAIL). 11x11 empty board UNKNOWN (unchanged); verdicts NOT
+  consumed.
