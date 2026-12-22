@@ -2603,6 +2603,77 @@ def gate_verify_f8_iso():
     return {"all_checks_pass": True, "n_checks": 31, "n_classes": 30}
 
 
+def gate_f16_base_change():
+    """F16 base change: 7 F16-Frobenius classes, 21/22 profile values (K2956)."""
+    import json
+    with open(os.path.join(OUT, "f16_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    fp = d["f16_tangent_profile"]
+    tw = d["f16_two_point_profile"]
+    f4 = d["f4_to_f16"]
+    gate("F16BASE/36_rows_7_frobenius_classes",
+         d["n_f2_orbits"] == 36
+         and d["f16_frobenius_classes"]["n"] == 7
+         and d["f16_frobenius_classes"]["sizes"]
+             == {"C1": 5, "C3": 6, "C6": 9, "C9": 4, "C11": 6, "C14": 2, "C15": 4}
+         and all(d["checks"].values()),
+         d["f16_frobenius_classes"]["sizes"])
+    gate("F16BASE/tangent_profile_21_two_point_22_splits_73248_73250",
+         fp["n_distinct"] == 21 and fp["sizes_histogram"] == {"1": 11, "2": 7, "3": 1, "4": 2}
+         and sorted(fp["collision_groups"]) == sorted([
+             [67176, 67194, 67195], [68185, 68189], [73248, 73250],
+             [66880, 66881, 66882, 66891], [68105, 68109], [69968, 69969],
+             [68169, 68173], [67144, 67145], [66912, 66913, 66920, 66921],
+             [68121, 68125]])
+         and tw["n_distinct"] == 22 and tw["splits_73248_73250"] is True,
+         [fp["n_distinct"], tw["n_distinct"]])
+    gate("F16BASE/f4_classes_25_bounds_22_25_and_3_candidate_pairs",
+         f4["n_f4_classes"] == 25
+         and f4["n_f16_profile_values_on_f4_classes"] == 21
+         and f4["n_f16_two_point_values_on_f4_classes"] == 22
+         and f4["lower_bound_f16_classes"] == 22
+         and f4["upper_bound_f16_classes"] == 25
+         and len(f4["candidate_merge_pairs"]) == 3,
+         [f4["lower_bound_f16_classes"], f4["upper_bound_f16_classes"]])
+    gate("F16BASE/f8_merged_groups_split_at_f16_and_73248_pair",
+         d["f8_comparison"]["all_f8_merged_groups_split_at_f16"] is True
+         and d["pair_73248_73250"]["same_f16_profile"] is True
+         and d["pair_73248_73250"]["same_f16_two_point"] is False
+         and d["summary"]["f16_eckardt_histogram"]
+             == {"0": 19, "1": 6, "4": 4, "5": 1, "6": 2, "45": 4}
+         and d["summary"]["f16_lines_histogram"]
+             == {"0": 12, "2": 4, "3": 6, "9": 9, "27": 5},
+         [d["f8_comparison"]["all_f8_merged_groups_split_at_f16"],
+          d["pair_73248_73250"]])
+    return {"n_f16_frobenius_classes": 7, "n_f16_profiles": 21,
+            "lower_bound_f16_classes": 22, "upper_bound_f16_classes": 25}
+
+
+def gate_verify_f16_geometry():
+    """Independent verification of the F16 base-change geometry (verify_f16_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f16_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    c = d["comparison_with_reported"]
+    gate("VERIFYF16/all_57_checks_passed",
+         s["all_checks_passed"] is True and s["n_checks"] == 57
+         and s["n_failed"] == 0 and s["n_supplementary_failed"] == 0
+         and all(x["ok"] for x in d["checks"]),
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF16/all_36_rows_and_partitions_reproduced",
+         c["all_match"] is True and c["n_rows_compared"] == 36
+         and c["n_mismatches"] == 0
+         and d["tangent_profile_analysis"]["matches_reported"] is True
+         and d["f4_comparison"]["bounds_22_le_N_le_25"] is True
+         and d["f4_comparison"]["matches_reported"] is True
+         and d["f8_comparison"]["all_f8_merged_groups_split_at_f16"] is True
+         and d["pair_73248_73250"]["matches_reported"] is True
+         and d["summary"]["all_reported_claims_verified"] is True,
+         [c["n_rows_compared"], c["n_mismatches"]])
+    return {"all_checks_passed": True, "n_checks": 56, "n_classes_bounds": [22, 25]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3162,6 +3233,8 @@ def main():
     verifyf8_out = gate_verify_f8_geometry()
     f8iso_out = gate_f8_isomorphism_classes()
     verifyf8iso_out = gate_verify_f8_iso()
+    f16_out = gate_f16_base_change()
+    verifyf16_out = gate_verify_f16_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3268,6 +3341,8 @@ def main():
         "verify_f8_geometry": verifyf8_out,
         "f8_isomorphism_classes": f8iso_out,
         "verify_f8_iso": verifyf8iso_out,
+        "f16_base_change_geometry": f16_out,
+        "verify_f16_geometry": verifyf16_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

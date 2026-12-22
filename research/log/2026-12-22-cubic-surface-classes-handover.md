@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (465 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (257 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (471 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (260 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -306,5 +306,31 @@ uv run --locked python -m unittest test_sixer   # テスト (257 個, ~35 秒)
   K2954 を更新、K2955 を追加。
 - 残る問い: F16 底変換 (7 F16-Frobenius 類)、F8-Aut、twist/descent、F8 全 census、
   Karaoğlu の 20 types との対応。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 7): F2 → F16 底変換 (K2956)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f16-base-change.md`。
+
+- F16-Frobenius = g⁴。36 類は **7 F16-Frobenius 類** に分かれる
+  (C1:5, C3:6, C6:9, C9:4, C11:6, C14:2, C15:4)。
+  PG(3,16) 4369 点; F16-有理直線は高々 27 本 (g⁴ の固定点; 0,2,3,9,27) なので
+  ペア法 (P,Q,P+Q,P+2Q の 4 点判定; 正規化必須 — 忘れると F4 で 72 vs 9) で列挙。
+- **F16 接平面プロファイル 21 値** (10 衝突群)、**F16 2 点不変量 22 値**
+  ({73248,73250} を分離)。F16-Eckardt 分布 {0:19,1:6,4:4,5:1,6:2,45:4};
+  F16 直線数 {0:12,2:4,3:6,9:9,27:5}; 45 Eckardt の 4 軌道 = 66880,66881,66882,66891。
+- **F4 → F16**: F4⊂F16 なので 25 F4 類は F16 同型のまま。F16 プロファイルは 21 値、
+  2 点は 22 値 → **候補合流 3 対** (下記)、**22 ≤ #F16-同型類 ≤ 25**。
+  - {66880,66881} ~ {66882,66891}
+  - {67176} ~ {67194,67195}
+  - {69968} ~ {69969}
+- F8 合流 5 群は全て F16 で分離 (F8⊄F16)。73248/73250 は F4・F8・F16 すべてで非同型。
+- 新規: `f16_base_change_geometry.py`, `opencode_brief_f16_20261222.md`,
+  `verify_f16_geometry.py` (subagent); 出力 `output/f16_base_change_geometry.json`,
+  `output/verify_f16_geometry.json`。opencode deepseek は free usage limit (429) で実行不可。
+  subagent verifyf16: 57 チェック全通過 (36 行再計算・別 GF(16) モデル・未正規化 8x 再現)。
+  新ゲート `F16BASE/*` 4 + `VERIFYF16/*` 2 = 6 → **471 ゲート / 260 テスト**。
+- 残る問い: 3 候補合流対の F16-同型性 (正確な N)、F32 以降、F16 Aut、twist 等。
 - 残る問い: 36 類の幾何的分類 (名前・線配置); q=3 の同型類; 文献値照合;
   特異 106 軌道の分類; Aut=720 の群の同定 (aut_structures 参照)。

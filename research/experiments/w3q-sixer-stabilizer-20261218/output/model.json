@@ -1195,6 +1195,12 @@
   "n_forms": 322560,
   "seconds": 167.8
  },
+ "f16_base_change_geometry": {
+  "lower_bound_f16_classes": 22,
+  "n_f16_frobenius_classes": 7,
+  "n_f16_profiles": 21,
+  "upper_bound_f16_classes": 25
+ },
  "f2_iso_aut_structures": {
   "aut720_polynomial": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
   "aut_orders": [
@@ -6616,10 +6622,70 @@
    ],
    "gate": "VERIFYF8ISO/structural_audit_alternative_bases_and_composition",
    "ok": true
+  },
+  {
+   "detail": {
+    "C1": 5,
+    "C11": 6,
+    "C14": 2,
+    "C15": 4,
+    "C3": 6,
+    "C6": 9,
+    "C9": 4
+   },
+   "gate": "F16BASE/36_rows_7_frobenius_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    21,
+    22
+   ],
+   "gate": "F16BASE/tangent_profile_21_two_point_22_splits_73248_73250",
+   "ok": true
+  },
+  {
+   "detail": [
+    22,
+    25
+   ],
+   "gate": "F16BASE/f4_classes_25_bounds_22_25_and_3_candidate_pairs",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    {
+     "reps": [
+      73248,
+      73250
+     ],
+     "same_f16_profile": true,
+     "same_f16_two_point": false
+    }
+   ],
+   "gate": "F16BASE/f8_merged_groups_split_at_f16_and_73248_pair",
+   "ok": true
+  },
+  {
+   "detail": [
+    57,
+    0
+   ],
+   "gate": "VERIFYF16/all_57_checks_passed",
+   "ok": true
+  },
+  {
+   "detail": [
+    36,
+    0
+   ],
+   "gate": "VERIFYF16/all_36_rows_and_partitions_reproduced",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 465,
+ "gates_total": 471,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9116,6 +9182,14 @@
  "tritangent_fixed_counts": {
   "n_planes": 45,
   "total_fixed_planes": 51840
+ },
+ "verify_f16_geometry": {
+  "all_checks_passed": true,
+  "n_checks": 56,
+  "n_classes_bounds": [
+   22,
+   25
+  ]
  },
  "verify_f2_iso": {
   "all_passed": true,

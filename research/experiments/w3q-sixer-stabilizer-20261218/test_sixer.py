@@ -2268,6 +2268,36 @@ class F8IsomorphismTests(unittest.TestCase):
                             for x in self.d["isomorphisms"]))
 
 
+class F16BaseChangeTests(unittest.TestCase):
+    """F16 base change: 7 F16-Frobenius classes, 21/22 profile values (K2956)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f16_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_frobenius_partition(self):
+        self.assertEqual(self.d["f16_frobenius_classes"]["n"], 7)
+        self.assertEqual(self.d["f16_frobenius_classes"]["sizes"],
+                         {"C1": 5, "C3": 6, "C6": 9, "C9": 4, "C11": 6,
+                          "C14": 2, "C15": 4})
+
+    def test_profiles_and_bounds(self):
+        self.assertEqual(self.d["f16_tangent_profile"]["n_distinct"], 21)
+        self.assertEqual(self.d["f16_two_point_profile"]["n_distinct"], 22)
+        self.assertTrue(self.d["f16_two_point_profile"]["splits_73248_73250"])
+        f4 = self.d["f4_to_f16"]
+        self.assertEqual((f4["lower_bound_f16_classes"],
+                          f4["upper_bound_f16_classes"]), (22, 25))
+        self.assertEqual(len(f4["candidate_merge_pairs"]), 3)
+
+    def test_f8_and_pair(self):
+        self.assertTrue(self.d["f8_comparison"]["all_f8_merged_groups_split_at_f16"])
+        self.assertTrue(self.d["pair_73248_73250"]["same_f16_profile"])
+        self.assertFalse(self.d["pair_73248_73250"]["same_f16_two_point"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
