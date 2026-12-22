@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- further large-q trace samples: q=17, q=19 and a fourth q=11 batch
+- "further large-q trace samples: q=17, q=19 and a fourth q=11 batch"
 - the q=11 tension after four batches
 relations:
 - type: extends
