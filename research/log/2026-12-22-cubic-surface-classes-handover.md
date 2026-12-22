@@ -5,28 +5,40 @@
 
 ## いまどこにいるか
 
-- **25 類すべてに明示的な三次方程式**（F_2 18、F_3 4、F_4 1 = Fermat、F_5 1、F_9 底変換 1; `K2920`・`K2921`・`K2922`）。existence-only は 0。
-- **Frobenius 類の分布を q=2,3,4,5 で測定**（(t1,t2) 接頭辞, 19 バケット）:
-  N = 654, 1348(674+680), 831(406+425), 674(223+451)。trace レベルは q=7 まで (N=506)。
-- **exact な有限 q 公式**（`K2910`）を導入し、**すべての測定量がこれと整合**することを確認:
-  - 19 接頭辞: q=2 TV .0473 (p .377)、q=4 .0596 (p .069)、q=5 .0392 (p .79)。q=3 は第2標本で再現せず (K2911)。
-  - trace レベル（q=2..5,7; q=7 は out-of-sample）: 整合（K2911）。
-  - 滑らかな形式の割合 |GL4(F_q)|q⁴/q²⁰: q=2..5 で |z|≤0.83（K2912）。
-  - 有理直線の本数の分布: q=2..5 で整合（q=2 では size 比例を p=.0003 で棄却）（K2914）。
-  - クラス解像度 (25 類) の q=2 検定: exact TV .0539 p .375、size 比例 .272 (p≈0)（K2915）。
-  - 結合分布 (t1, #lines): q=2,3 で整合（K2916）。
+- **25 類すべてに明示的な三次方程式**（F_2 18、F_3 4、F_4 1 = Fermat、F_5 1、F_9 底変換 1;
+  `K2920`–`K2922`）。existence-only は 0。`output/realisation_status.json`。
+- **分布の測定**:
+  - (t1,t2) 接頭辞 19 バケット: q=2,3,4,5（N = 654, 1348(674+680), 831(406+425), 674(223+451)）。
+  - trace レベル: q=2..5,7（N=506）、さらに q=11 (5 標本 N=1346), q=13, 17, 19。
+  - **クラス解像度**: q=2 (25 類, `K2915`)、q=3 は全 19 バケット (`K2923`–`K2925`)。
+- **exact な有限 q 公式**（`K2910`）は **arXiv 本文 (ar5iv HTML) の Table 1 を直接照合**して確認
+  （`K2917`: muse の転記 25/25 一致、deepseek は 3 類で不一致; 和則・ゼロ列も一致）。
+- **整合性の一覧**（すべて exact formula と整合）:
+  - 19 接頭辞: q=2 TV .0473 (p .377)、q=4 .0596 (p .069)、q=5 .0392 (p .79)。q=3 第2標本で
+    第1標本の残差は再現せず (`K2911`)。
+  - trace レベル: q=2..5,7,13,17,19 は整合。q=11 は 5 標本 N=1346 で TV .0437, p_tv .010,
+    p_χ² .113; 新標本は p .775 で整合、3 エンジン一致 → 揺れの可能性大 (`K2926`)。
+  - 滑らかな形式の割合 |GL4(F_q)|q⁴/q²⁰: q=2..5 で |z|≤0.83 (`K2912`)。
+  - 有理直線の本数の分布: q=2..5 で整合（q=2 では size 比例を p=.0003 で棄却）(`K2914`)。
+  - クラス解像度 q=2: exact TV .0539 p .375、size 比例 .272 (p≈0) (`K2915`)。
+  - クラス解像度 q=3: (1,1) N=110 → exact χ² 1.83 p .33, prop 棄却 (`K2923`)；
+    (1,3) N=147 → exact χ² 0.06 p .908, prop 棄却 (`K2924`)；
+    残り (-1,1),(2,4),(0,2) → (2,4),(0,2) exact と整合し prop 棄却、(-1,1) 両方と整合 (`K2925`)。
+  - 結合分布 (t1, #lines): q=2,3 で整合 (`K2916`)。
 - **size 比例 |C|/|W(E6)| は q→∞ の leading term にすぎない**。有限 q の正しい基準は
   `Pr_C(q) = |C|·P_C(q)/(51840 q⁴)`、`P_C(q)=q⁴+a_Cq³+b_Cq²+c_Cq+d_C`（Das 2020, Table 1）。
-  muse-ember 1.1 の転記を採用（和則・ゼロ類・census で整合; deepseek の転記は 3 類で誤り, `K2913`）。
 
-## exact formula（K2910）
+## exact formula（K2910, K2917）
 
 - Bergvall–Gounelas 2019（marked cubic surfaces の W(E6) 等変コホモロジー）+ Das 2020
   (arXiv:2002.11183) Thm 1.1 / Table 1:
   `#{S: Frob∈C} = |PGL4(F_q)|·(|C|/|W|)·P_C(q)`、`Σ_C |C|P_C(q)=51840q⁴`。
-- 表は `output/das_table1_muse.txt`（25 類の (a,b,c,d)）。
+- 表は `output/das_table1_muse.txt`（25 類の (a,b,c,d)）。arXiv の ar5iv HTML を直接取得して
+  Table 1 を展開・照合 (`arxiv_table_compare.py`, `output/arxiv_table1_raw.txt`)。
+  ゼロ列も 25/25 一致。
 - こちらで確認した整合性: 25 類が (cycle type, trace, size) で一致、和則、`P_C(2)=0` の 7 類が
   F_2 不在の 7 類と完全一致、`|GL4(F_q)|q⁴/q²⁰`、ゼロ類、census への当てはまり。
+- deepseek の転記は C9, C24, C25 の 3 類で誤り (`K2913`) → 論文の表で muse が正しいと確定。
 
 ## 重要な落とし穴（この期間に踏んだもの）
 
@@ -40,31 +52,46 @@
    witness の類 `(4,4^6 1^3) t=3` (540) は接頭辞 (3,-1)。
 5. **deepseek の Das 表は 3 類で誤り**（`K2913`）: C9, C24, C25。和則を破る。
 6. **サンプルの揺れ**: q=3 の第1標本の残差 (p .0097) は第2標本で再現せず（`K2911`）。
+7. **停止標本バイアス**（`K2921` → `K2923`）: 「最初のヒットで break」する探索のヒストグラムは
+   iid でない。無作為の固定本数標本で取り直すこと（(1,1) の 44 候補の C9 1 個は偶然）。
+8. **「25 類すべてに明示的」の数え間違い**（`K2920`）: 明示式は 21 類、残り 4 類は存在のみだった
+   （後に `K2921`–`K2922` で 22, 25 へ）。
+9. **alias にコロンを入れると YAML が壊れる** / artifact role は `analyzer` 等不可（`solver`/`verifier` 等）。
 
 ## ファイル（主要）
 
-- 判定: `exact_smooth.py`（prime field, 2 エンジン）, `smooth_on_surface.py`（char 3 で F を追加）,
-  `gf4_smooth.py`（GF(4) 版）, `lines_on_surface.py`（直線の直接数え上げ）。
-- census: `census_f2..f5.py`（+ `census_f3b, f4b, f5b` 第2標本）, `census_trace.py`, `census_compare.py`,
-  `census_null.py`, `line_count_census.py`, `class_level_f2_test.py`, `joint_lines_trace_census.py`。
+- 判定: `exact_smooth.py`（prime field, 3 エンジン buchberger/grevlex/linear）,
+  `smooth_on_surface.py`（char 3 で F を追加）, `gf4_smooth.py`（GF(4) 版）,
+  `lines_on_surface.py`（直線の直接数え上げ）。
+- census: `census_f2..f5.py`（+ `census_f3b, f4b, f5b` 第2標本）, `census_trace.py`,
+  `census_compare.py`, `census_null.py`, `line_count_census.py`, `class_level_f2_test.py`,
+  `joint_lines_trace_census.py`, `class_level_q3_bucket11.py`, `class_level_q3_bucket13.py`,
+  `class_level_q3_remaining.py`, `class_level_q3_*_summary.py`。
 - exact formula: `das_exact_prediction.py`, `table_crosscheck.py`, `das_consistency_checks.py`,
-  `das_trace_test.py`, `f3_batch2_test.py`。
-- 出力: `output/*.json`（census_*, das_*, line_count_census, class_level_f2_test, joint_lines_trace, ...）。
-- モデル提供表: `output/das_table1_muse.txt`, `output/das_table1_deepseek.txt`。
+  `das_trace_test.py`, `f3_batch2_test.py`, `arxiv_table_compare.py`。
+- 大 q: `census_trace_big.py`, `census_trace_big2.py`, `census_trace_big*_summary.py`,
+  `q11_engine_agreement.py`, `q11_combined_all.py`。
+- 明示化: `realisation_status.py`, `fermat_identity.py`, `search_class_33.py`,
+  `search_class_42.py`, `search_class_2211.py`。
+- 出力: `output/*.json`（census_*, das_*, line_count_census, class_level_*, joint_lines_trace,
+  realisation_status, fermat_identity, f3_witness_*, f5_witness_*, q11_*, arxiv_table1_*）。
+- 表: `output/das_table1_muse.txt`, `output/das_table1_deepseek.txt`, `output/arxiv_table1_raw.txt`。
 
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (~4 分)
-uv run --locked python -m unittest test_sixer   # テスト (~1 分)
+uv run --locked python run.py                  # ゲート (292 個, ~3–4 分)
+uv run --locked python -m unittest test_sixer   # テスト (184 個, ~1 分)
 ```
-`run.py` が全ゲートを回し `output/model.json` を書く（現在 246 前後のゲート）。`make_readme.py` は
-モデルから README を生成。モデルは `e6.py`（`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`
+`run.py` が全ゲートを回し `output/model.json` を書く。`make_readme.py` はモデルから README を生成。
+モデルは `e6.py`（`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`
 （`w3q-arithmetic-defect-20261217/`）に依存。
 
 ## 残っている問い
 
-1. S₆ の外の類の構成法（探索/底変換で witness は得たが、一般的構成法は未着手）。
-2. **Das の論文本文の直接確認**（表はモデル提供）。ただし整合性チェックは非常に多い。
-3. **q≥3 のクラス解像度**のデータ（q=2 のみ class-level 分類を保存）。
-4. 大きな q での挙動（q=11, 13 など trace のみ）。
+1. **S₆ の外の類の一般的構成法**（witness はすべて探索/底変換で得た。統一的な構成法は未着手）。
+2. **q≥4 のクラス解像度データ**（q=2 は 25 類、q=3 は全 19 バケットを class 解像度で検定済み。
+   q=4,5 は bucket レベルのみ）。
+3. **q=11 の trace の軽い緊張**（5 標本 N=1346 で p_tv .010、χ² p .113。新標本は p .775、
+   3 エンジン一致 → 揺れの可能性大。追加サンプルで決着させたい）。
+4. より大きい q の trace / 他の観測量（#lines の q≥6、条件付き分布など）。
