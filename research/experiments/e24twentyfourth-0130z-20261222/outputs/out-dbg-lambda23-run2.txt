@@ -1,0 +1,29 @@
+=== dbg_lambda23 (K2807): numerical T_lo_x verification of Lambda_23 ===
+
+-- controls (extraction vs published machine values):
+   s=21 j1=250   est = 17549.11821592   machine = 17549.48386491   rel 2.08e-05  [PASS]  (K2803 machine output)
+   s=21 j1=1000  est = 17549.46081740   machine = 17549.48386491   rel 1.31e-06  [PASS]  (K2803 machine output)
+   s=22 j1=250   est = -40454.44043385   machine = -40455.27053992   rel 2.05e-05  [PASS]  (K2805 machine output)
+   s=22 j1=1000  est = -40455.21821967   machine = -40455.27053992   rel 1.29e-06  [PASS]  (K2805 machine output)
+   controls: ALL PASS
+
+-- target s = 23 (machine Lambda_23 = 92451.75199732):
+   j1=250   est = 92449.87938563   machine = 92451.75199732   rel 2.03e-05  [PASS]
+   j1=1000  est = 92451.63387677   machine = 92451.75199732   rel 1.28e-06  [PASS]
+   j1=4000  est = 92451.74459771   machine = 92451.75199732   rel 8.00e-08  [PASS]
+   Lambda_23 numerical check: PASS
+   [d-array through d23 = -e24 (one order deeper than the K2805
+    verifier); the numerical route uses NO multiset formula and NO
+    new derivatives -- an independent wall against gen_lambdas23:
+    the machine route consumes ED'(c0)..U12th(c0), this route
+    consumes e24 itself]
+
+-- bonus s = 24 (numerical estimate of Lambda_24; machine value
+   needs EE(c0) = n=25 grade -- prediction for the e25 kit):
+   j1=1000:  Lambda_24 ~ -209871.61021709
+   j1=4000:  Lambda_24 ~ -209871.88345067
+   spread rel = 1.30e-06  [COMPUTED-weak, truncation ~Lambda_26/j^2]
+   [sign: -;  |L24/L23| ~ 2.2701 -- extends the decreasing ratio
+    series 2.31 -> 2.29 -> ...]
+
+DBG-LAMBDA23: PASS
