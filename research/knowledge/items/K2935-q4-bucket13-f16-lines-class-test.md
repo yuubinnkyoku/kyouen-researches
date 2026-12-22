@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- class-level q=4 bucket (1,3) via F16-line counts: (4,2) vs order-8
+- "class-level q=4 bucket (1,3) via F16-line counts: (4,2) vs order-8"
 - all five q=4 multi-class buckets now support the exact formula
 relations:
 - type: extends
