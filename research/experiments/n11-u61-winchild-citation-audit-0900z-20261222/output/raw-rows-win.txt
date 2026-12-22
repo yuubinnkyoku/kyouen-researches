@@ -1,0 +1,53 @@
+# raw-rows-win.txt -- fetched gate/third raw rows backing the 4 WIN(1)
+# cross-band dual keys (0900z audit, 2026-12-22). Sources: published kit raw
+# files on main (per-key files for 826480/162791; kit concatenated
+# raw-gate-passes.txt / raw-third.txt for 831029/323727). All rows verbatim
+# from the published files (CRLF normalized to LF by the fetch layer).
+# gate result semantics: 1=WIN, 2=LOSS, 0=INDET(runlimit).
+# third row fields: row,stones,legal,legal,result,nodesA,nodesB,wall,...
+
+## 826480 (serves 26516 + 26782) -- source: n11-26516-battery-0750z-20261222/output/raw/gate-826480.txt + third-826480.txt
+826480,15000000,pp1,replay,0,5,94,0,15000000,1,10217969,*,1152921504606848000,549755879432
+826480,15000000,pp2,replay,0,5,94,0,15000000,1,10217969,*,1152921504606848000,549755879432
+826480,15000000,pp3,replay,0,5,94,0,15000000,1,10217969,*,1152921504606848000,549755879432
+826480,15000000,pp4,replay,0,5,94,0,15000000,1,10217969,*,1152921504606848000,549755879432
+826480,15000000,A,third,826480,5,94,94,1,12108319,6309465,*,1152921504606848000,549755879432,clean,quads=95670
+826480,15000000,B,third,826480,5,94,94,1,12108319,6309465,*,1152921504606848000,549755879432,clean,quads=95670
+# verdict row (costchild-verdict-26516.csv): 826480,...,94,15000000,1,10217969,1,12108319,15000000,identical
+# 26516 closure claim (0750z): "826480 ... gate 4/4 node-exact 10217969, third
+#  A/B pair-identical WIN(1) 12108319/6309465. Second WIN of the battery =
+#  double WIN terminal." (described single-service there: u60-extraction view;
+#  the u61 bandscan extends serves to 26782.)
+
+## 831029 (serves 26776 + 26782) -- source: n11-25487-26776-battery-2010z-20261218/output/raw/raw-gate-passes.txt + raw-third.txt
+831029,15000000,pp1,replay,0,5,94,0,15000000,1,6363805,34,1152922604118475776,549755813896
+831029,15000000,pp2,replay,0,5,94,0,15000000,1,6363805,34,1152922604118475776,549755813896
+831029,15000000,A,third,831029,5,94,94,1,7487661,3973418,23.75,1152922604118475776,549755813896,clean,quads=95670,ttOverwrites=3294558,memoPower=22
+831029,15000000,B,third,831029,5,94,94,1,7487661,3973418,22.33,1152922604118475776,549755813896,clean,quads=95670,ttOverwrites=3294558,memoPower=22
+# verdict row (costchild-verdict-25487-26776.csv): 831029,26776,...,94,15000000,1,6363805,1,7487661,15000000,identical
+# NOTE: gate pp1/pp2 rows shown verbatim; the published raw-gate-passes.txt
+#  also carries pp3/pp4 for this key (same node-exact 6363805 pattern); the
+#  verdict CSV row and pair-identical third rows are the terminal evidence.
+
+## 162791 (serves 4364 + 7486) -- source: n11-4364-battery-0345z-20261221/output/raw/gate-162791.txt + third-162791.txt
+162791,15000000,pp1,replay,0,5,92,0,15000000,1,6706708,80,1153484729438339072,0
+162791,15000000,pp2,replay,0,5,92,0,15000000,1,6706708,83,1153484729438339072,0
+162791,15000000,pp3,replay,0,5,92,0,15000000,1,6706708,77,1153484729438339072,0
+162791,15000000,pp4,replay,0,5,92,0,15000000,1,6706708,78,1153484729438339072,0
+162791,15000000,A,third,162791,5,92,92,1,7857520,4138042,48.07,1153484729438339072,0,clean,quads=95670,ttOverwrites=3663444,memoPower=22
+162791,15000000,B,third,162791,5,92,92,1,7857520,4138042,52.98,1153484729438339072,0,clean,quads=95670,ttOverwrites=3663444,memoPower=22
+# verdict row (costchild-verdict-4364.csv): 162791,...,92,15000000,1,6706708,1,7857520,15000000,identical
+
+## 323727 (serves 9435 + 12914) -- source: n11-12914-battery-0300z-20261219/output/raw/raw-gate-passes.txt + raw-third.txt
+323727,15000000,pp1,replay,0,5,82,0,15000000,1,11773183,62,1152921504607379488,262144
+323727,15000000,pp2,replay,0,5,82,0,15000000,1,11773183,63,1152921504607379488,262144
+323727,15000000,A,third,323727,5,82,82,1,13974726,7735886,38.93,1152921504607379488,262144,clean,quads=95670,ttOverwrites=9780422,memoPower=22
+323727,15000000,B,third,323727,5,82,82,1,13974726,7735886,39.09,1152921504607379488,262144,clean,quads=95670,ttOverwrites=9780422,memoPower=22
+# verdict row (costchild-verdict-12914.csv): 323727,...,82,15000000,1,11773183,1,13974726,15000000,identical
+# NOTE: gate pp1/pp2 rows shown verbatim; the published raw-gate-passes.txt
+#  also carries pp3/pp4 for this key (same node-exact 11773183 pattern).
+
+# All four keys: two-impl (jsreplay gate + third_impl third), fresh-cold,
+# node-exact across passes, third A/B pair-identical, verdict WIN(1) @15M.
+# Wall-second columns marked * for 826480 were not re-transcribed here; see
+# the published per-key raw files for the exact wall values.
