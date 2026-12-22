@@ -3469,6 +3469,60 @@ def gate_verify_f1024_geometry():
     return {"n_checks": 57, "n_classes": 9, "closure": 24}
 
 
+def gate_f64_aut_count():
+    """|Aut_F64(66880)| = 25920 = |Aut_F16(66880)| (same geometric group) (K2971)."""
+    import json
+    with open(os.path.join(OUT, "f64_aut_count_66880.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    hits = d["all_hits"]
+    mats = {tuple(map(tuple, h["M"])) for h in hits}
+    ident = tuple(map(tuple, [[1, 0, 0, 0], [0, 1, 0, 0],
+                              [0, 0, 1, 0], [0, 0, 0, 1]]))
+    gate("F64AUT/Aut_F64_66880_25920_distinct_lambda_1",
+         d["n_aut_f64"] == 25920 and len(hits) == 25920 and len(mats) == 25920
+         and ident in mats and d["lambdas"] == {"1": 25920}
+         and d["n_candidates_tested"] == 19595520 and d["n_xpts"] == 4545,
+         [d["n_aut_f64"], len(mats)])
+    with open(os.path.join(OUT, "f16_aut_count_66880.json"), encoding="utf-8") as fh:
+        f16 = json.load(fh)
+    gate("F64AUT/equals_Aut_F16_25920_geometric_group",
+         d["n_aut_f64"] == 25920 and f16["n_aut_f16"] == 25920,
+         [d["n_aut_f64"], f16["n_aut_f16"]])
+    return {"n_aut_f64_66880": 25920}
+
+
+def gate_verify_f64_aut():
+    """Independent verification of |Aut_F64(66880)|=25920 (verify_f64_aut_count.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f64_aut_count.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    hv = d["hit_verification"]
+    ea = d["enumeration_audit"]
+    cmp = d["f16_comparison"]
+    gate("VERIFYF64AUT/agrees_25920_hits_group_all_in_F4",
+         d["verdict"].startswith("AGREES")
+         and hv["n_hits"] == 25920 and hv["n_distinct_exact_matrices"] == 25920
+         and hv["identity_in_hit_set"] is True and hv["all_invertible"] is True
+         and hv["all_inverse_closure"] is True and hv["all_entries_in_F4"] is True
+         and hv["coefficient_identity_bad_all_hits"] == 0
+         and hv["coefficient_identity_lambda_distribution"] == {"1": 25920}
+         and hv["random_product_failures"] == 0
+         and hv["generated_subgroup_equals_hit_set"] is True,
+         [hv["n_hits"], hv["n_distinct_exact_matrices"]])
+    gate("VERIFYF64AUT/candidates_19595520_and_equals_mapped_F16_hits",
+         ea["n_candidates_tested_recomputed"] == 19595520
+         and ea["matches_file"] is True
+         and ea["branch_counts"] == {"degenerate_c2_free_63": 311040,
+                                     "fixed_zero_c2_excluded": 1244160}
+         and cmp["f64_hits_equal_mapped_f16_hits_projectively"] is True
+         and cmp["f64_all_entries_in_its_F4"] is True
+         and cmp["f64_minus_mapped_f16"] == 0
+         and cmp["mapped_f16_minus_f64"] == 0,
+         [ea["n_candidates_tested_recomputed"], cmp["f64_minus_mapped_f16"]])
+    return {"n_checks": 2, "n_aut_f64": 25920,
+            "same_group_as_F16_on_F4": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -4058,6 +4112,8 @@ def main():
     verifyf32aut_out = gate_verify_f32_aut()
     f1024_out = gate_f1024_base_change()
     verifyf1024_out = gate_verify_f1024_geometry()
+    f64aut_out = gate_f64_aut_count()
+    verifyf64aut_out = gate_verify_f64_aut()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -4194,6 +4250,8 @@ def main():
         "verify_f32_aut_count": verifyf32aut_out,
         "f1024_base_change_geometry": f1024_out,
         "verify_f1024_geometry": verifyf1024_out,
+        "f64_aut_count": f64aut_out,
+        "verify_f64_aut_count": verifyf64aut_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

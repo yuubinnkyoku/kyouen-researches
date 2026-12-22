@@ -2651,6 +2651,30 @@ class F1024BaseChangeTests(unittest.TestCase):
                          [66880, 66881, 69936, 70162, 73248, 73250])
 
 
+class F64AutCountTests(unittest.TestCase):
+    """|Aut_F64(66880)| = 25920 = |Aut_F16(66880)| (K2971)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f64_aut_count_66880.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_count(self):
+        d = self.d
+        self.assertEqual(d["n_aut_f64"], 25920)
+        self.assertEqual(len(d["all_hits"]), 25920)
+        self.assertEqual(d["lambdas"], {"1": 25920})
+        self.assertEqual(d["n_candidates_tested"], 19595520)
+        mats = {tuple(map(tuple, h["M"])) for h in d["all_hits"]}
+        self.assertEqual(len(mats), 25920)
+        self.assertIn(((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)),
+                      mats)
+
+    def test_matches_f16(self):
+        self.assertEqual(self.d["n_aut_f64"], 25920)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

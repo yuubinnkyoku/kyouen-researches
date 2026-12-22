@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (531 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (288 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (535 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (290 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -623,3 +623,20 @@ uv run --locked python -m unittest test_sixer   # テスト (288 個, ~35 秒)
   `output/verify_f1024_geometry.json`。新ゲート `F1024BASE/*` 2 → **529 ゲート / 288 テスト**。
   K2970 追加。
 - 残る問い: F1024 同型類数・profile、F2048 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 22): F64 自己同型 |Aut_F64(66880)| = 25920 (K2971)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f64-aut-25920.md`。
+
+- F64 クラス [66880,66881,67144,67145,69968] (4545 点・27 直線・45 Eckardt) の
+  自己同型を F64 構造化全列挙 (19,595,520 候補, 548 s) で計算:
+  **|Aut_F64(66880)| = 25920** (= |Aut_F16(66880)|, λ=1, 相異なる)。
+  F4 ⊂ F16, F64 → 幾何自己同型群 25920 が両方で定義; F32=720 と対照。
+- 新規: `f64_geom_dump.cpp`, `f64_aut_count.py`; 出力
+  `output/f64_aut_count_66880.json` (+log), `output/verify_f64_aut_count.json`。
+  subagent verifyf64aut: AGREES (全ヒット F4 由来; F16 ヒットと F4 同型で完全一致)。
+  新ゲート `F64AUT/*` 2 + `VERIFYF64AUT/*` 2 = 4 → **535 ゲート / 290 テスト**。K2971 追加。
+- 残る問い: 他の F64 類の Aut、F1024 Aut、twist、F2048 以降。

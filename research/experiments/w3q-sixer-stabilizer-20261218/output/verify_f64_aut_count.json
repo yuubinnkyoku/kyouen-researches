@@ -1,0 +1,346 @@
+{
+ "basis_audit": {
+  "A1S": [
+   1,
+   58,
+   59
+  ],
+  "A2S": [
+   1,
+   58,
+   59
+  ],
+  "Euler_gQ_dot_Q_eq_0_for_all_Eckardt_Q0": true,
+  "P0_P1_on_L1": true,
+  "P2_P3_on_L2": true,
+  "R": 0,
+  "R_in_TP0_not_on_L1": true,
+  "TP0_eck_count": 13,
+  "all_ordered_pairs_per_line_have_3_point_coordinate_set": true,
+  "basis": [
+   129,
+   4161,
+   130,
+   4225
+  ],
+  "basis_equals_file": true,
+  "basis_frame_det_nonzero_rank_4": true,
+  "basis_inverse_checked": true,
+  "basis_lines_skew": true,
+  "basis_points_all_eckardt": true,
+  "basis_points_distinct": true,
+  "cR": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "cR_equals_1_0_1_0": true,
+  "cR_reconstructs_R_up_to_scale": true,
+  "lines": [
+   0,
+   2
+  ],
+  "n_ordered_collinear_eck_pairs": 540,
+  "n_skew_lines_per_line": {
+   "0": 16,
+   "1": 16,
+   "10": 16,
+   "11": 16,
+   "12": 16,
+   "13": 16,
+   "14": 16,
+   "15": 16,
+   "16": 16,
+   "17": 16,
+   "18": 16,
+   "19": 16,
+   "2": 16,
+   "20": 16,
+   "21": 16,
+   "22": 16,
+   "23": 16,
+   "24": 16,
+   "25": 16,
+   "26": 16,
+   "3": 16,
+   "4": 16,
+   "5": 16,
+   "6": 16,
+   "7": 16,
+   "8": 16,
+   "9": 16
+  }
+ },
+ "claim": "|Aut_F64(66880)| = 25920 (K2971)",
+ "completeness_audit": {
+  "a_basis_is_projective_frame": "P0,P1 are distinct Eckardt points on line L1; P2,P3 are distinct Eckardt points on a line L2 skew to L1.  Two distinct points on each of two skew lines give four linearly independent vectors in 4-space (matrix rank 4 and inverse checked), so P is a projective frame.",
+  "b_every_automorphism_appears": "For a smooth cubic surface, Aut(X) is the stabilizer of X in PGL4(F64) (from the anticanonical embedding).  It permutes F64-lines and F64-Eckardt points, so the image of (P0,P1,P2,P3) is an ordered collinear Eckardt pair and an ordered pair on a skew line: one of 540*16*20=172800 enumerated Q tuples.",
+  "c_parameterization_covers_exactly_once": "Scale M so c0=1.  Then c1=r1 and c3=c2*r2, with r1,r2 forced by the 3-point coordinate sets of the remaining Eckardt points on the two lines.  The tangent condition at R gives alpha+c2*beta=0.  Here cR=(1,0,1,0), so R=P0+P2, alpha=gQ0.Q0=0 (Euler on X) and beta=gQ0.Q2.  Thus beta!=0 forces c2=0 (excluded), while beta=0 allows all 63 nonzero c2.  Reconstruction from (Q,r1,r2,c2) matches every stored hit exactly; all 25920 projective matrices are distinct.",
+  "d_linear_tangent_condition": "R is the minimum-index Eckardt point in T_P0 outside L1; for this basis R=0, cR=(1,0,1,0).  All 13 Eckardt points in T_P0 satisfy the tangent condition for every stored hit (0 failures), and TP0 is independently computed from the gradient.",
+  "e_ratio_rule": "E2 ~ P0+t P1 => M E2 ~ Q0+t*r1 Q1; checked for every other Eckardt point on L1,L2 for all 25920 hits (0 failures), and every r1/r2 candidate set has size 3 for every ordered line pair.  Stored r1,r2 all belong to the appropriate candidate sets.",
+  "f_sample_filter_safe": "All 12 deterministic sample points lie on X(F64); an automorphism sends X(F64) into X(F64), so a true automorphism cannot be discarded by this necessary filter.  All 25920 stored hits were rechecked against the original 12-point filter (0 failures). The alternate-frame rerun uses a different 12-point sample sample and exact identity.",
+  "g_polynomial_identity_exact": "F_rep is homogeneous degree 3 in four variables, with degree 3<64 in each variable. The coefficient expansion of F(Mx) is exact over F64; comparing all 20 coefficients with F(x) gives lambda=1 for every hit.  For 40 random hits we also evaluated F(Mx)=F(x) directly at all 4545 points of X(F64) and checked bijection on X (0 failures).",
+  "h_f16_comparison": "All F16 hits also have entries in the F4 subfield; under the unique field isomorphism between the F4 subfields, their canonical projective matrices equal the F64 hit set exactly.  Since F4 is contained in both F16 and F64, this identifies Aut_F64 with Aut_F16 and with the F4-defined geometric automorphism group of order 25920.",
+  "i_no_known_flaw": "No flaw found in the enumeration or in the claim.  Standard inputs not re-proved from first principles: smoothness/nondegeneracy of the cubic and the fact Aut(X) embeds in PGL4 via the anticanonical embedding.  Completeness of the C++ line dump is audited from its exhaustive 4-point pair test and verified against direct Fval."
+ },
+ "concerns": [],
+ "enumeration_audit": {
+  "branch_counts": {
+   "degenerate_c2_free_63": 311040,
+   "fixed_zero_c2_excluded": 1244160
+  },
+  "candidate_arithmetic": "172800 Q tuples * 3 r1 * 3 r2 = 1555200 combos; 311040 degenerate combos * 63 nonzero c2 = 19595520 candidates; 1244160 combos have beta!=0, alpha=0 so forced c2=0 (non-invertible) and are excluded.",
+  "expected_r1_candidates": "3 for every 540 ordered collinear pairs",
+  "expected_r2_candidates": "3 for every 172800 ordered pair on skew target lines",
+  "expected_target_tuples": 172800,
+  "matches_file": true,
+  "n_Q_r1_r2_combos": 1555200,
+  "n_candidates_tested_file": 19595520,
+  "n_candidates_tested_recomputed": 19595520,
+  "r1_candidate_count_distribution": {
+   "3": 540
+  },
+  "r2_candidate_count_distribution": {
+   "3": 172800
+  },
+  "target_tuples": 172800
+ },
+ "f16_comparison": {
+  "F4_element_mapping_F16_to_F64": {
+   "0": 0,
+   "1": 1,
+   "6": 58,
+   "7": 59
+  },
+  "F4_mapping_preserves_field_operations": true,
+  "f16_all_entries_in_its_F4": true,
+  "f16_distinct_exact": 25920,
+  "f16_distinct_projective": 25920,
+  "f16_entry_set": [
+   0,
+   1,
+   6,
+   7
+  ],
+  "f64_all_entries_in_its_F4": true,
+  "f64_entry_set": [
+   0,
+   1,
+   58,
+   59
+  ],
+  "f64_hits_equal_mapped_f16_hits_projectively": true,
+  "f64_minus_mapped_f16": 0,
+  "mapped_f16_minus_f64": 0,
+  "n_aut_f16_field": 25920,
+  "n_aut_f16_file": 25920,
+  "n_mapped_f16_projective_hits": 25920,
+  "note": "Both enumerations normalize representatives to c0=1 in their own basis, so the same projective automorphism can appear as different scalar multiples; canonicalization gives exact equality of all 25920 projective matrices after the F4 field isomorphism. Thus Aut_F64(66880)=Aut_F16(66880) inside PGL4(F4); all hits are defined over F4 (which is contained in both F16 and F64), not merely over F16."
+ },
+ "field_audit": {
+  "F16_F4_subfield": [
+   0,
+   1,
+   6,
+   7
+  ],
+  "F16_fixed_field_x_pow_16_eq_x": [
+   0,
+   1,
+   58,
+   59
+  ],
+  "F16_is_subfield_of_F64": false,
+  "F16_subfield_reason": "F64=F_{2^6} has subfields F2,F4,F8,F64 only; 16 does not divide 64",
+  "F16_to_F64_F4_isomorphism": {
+   "0": 0,
+   "1": 1,
+   "6": 58,
+   "7": 59
+  },
+  "F16_to_F64_F4_isomorphism_preserves_add_mul": true,
+  "F4_fixed_field_x_pow_4_eq_x": [
+   0,
+   1,
+   58,
+   59
+  ],
+  "F4_is_subfield": true,
+  "F8_fixed_field_x_pow_8_eq_x_size": 8,
+  "add_associative": true,
+  "addition_is_xor_of_coordinates": true,
+  "additive_identity_0_multiplicative_identity_1": true,
+  "all_nonzero_have_inverse": true,
+  "mul_associative": true,
+  "mul_distributive_over_add": true,
+  "size": 64
+ },
+ "geometry_audit": {
+  "all_line_points_are_X_points": true,
+  "all_other_X_points_on_one_line": false,
+  "all_xpts_lie_on_a_line": false,
+  "cpp_dump_audit": "f64_geom_dump.cpp enumerates X points by Fval==0 over all 266305 PG(3,64) points; for every unordered pair a<b of X points it tests P_a, P_b, P_a+P_b, P_a+2P_b in X (packed field coordinates; ADD is XOR, verified above), and if all four lie on X builds the 64 projective points on the line and deduplicates bitsets.  The 4-point criterion for a degree-3 restriction to a line is complete.  Here we independently recomputed the 4545 X points and checked all dumped incidence data; 27 lines and 45 Eckardt points.",
+  "eck_per_line_distribution": {
+   "5": 27
+  },
+  "eckardt_are_exactly_points_on_three_lines": false,
+  "line_intersection_sizes": {
+   "0": 216,
+   "1": 135
+  },
+  "line_pair_intersections": "135 pairs meet in one point; 216 pairs are skew (27 lines on a smooth cubic)",
+  "line_size_distribution": {
+   "65": 27
+  },
+  "n_eckardt": 45,
+  "n_lines": 27,
+  "n_xpts": 4545,
+  "n_xpts_recomputed_by_direct_Fval_over_all_PG3_64": 4545,
+  "point_count_equals_1_plus_q_plus_q2_plus_q_trace_t6": true,
+  "through_count_distribution": {
+   "0": 2880,
+   "1": 1620,
+   "3": 45
+  },
+  "trace_t6_from_point_count": 6,
+  "xpts_dump_equals_direct_evaluation": true
+ },
+ "hit_verification": {
+  "Q_tuple_or_skew_bad": 0,
+  "all_entries_in_F4": true,
+  "all_entries_valid_F64": true,
+  "all_inverse_closure": true,
+  "all_invertible": true,
+  "all_lambda_1": true,
+  "coefficient_identity_bad_all_hits": 0,
+  "coefficient_identity_lambda_distribution": {
+   "1": 25920
+  },
+  "entry_set": [
+   0,
+   1,
+   58,
+   59
+  ],
+  "file_all_lambda_1": true,
+  "file_lambdas": {
+   "1": 25920
+  },
+  "full_4545_point_checks_on_40_random_hits": {
+   "bad": 0,
+   "direct_Fval_identity_mismatch": 0,
+   "n_hits": 40,
+   "not_bijective_on_4545_F64_points": 0
+  },
+  "generated_subgroup_equals_hit_set": true,
+  "generated_subgroup_generators": 2,
+  "generated_subgroup_outside_hit_set": 0,
+  "generated_subgroup_size": 25920,
+  "group_status": "all 25920 are invertible automorphisms; all inverses projectively in set; 3000/3000 random products projectively in set; generated subgroup equals the full 25920-element hit set (so it is a group); completeness audited separately",
+  "identity_in_hit_set": true,
+  "inverse_missing_projectively": 0,
+  "n_aut_f64_field": 25920,
+  "n_distinct_exact_matrices": 25920,
+  "n_distinct_projective_matrices": 25920,
+  "n_entries_in_F4": 414720,
+  "n_hits": 25920,
+  "n_invertible": 25920,
+  "n_matrix_entries_total": 414720,
+  "original_sample_filter_bad_all_hits": 0,
+  "random_product_closure_3000": true,
+  "random_product_failures": 0,
+  "ratio_coordinate_rule_bad_all_hits": 0,
+  "ratio_membership_bad": 0,
+  "reconstruction_from_Q_r1_r2_c2_bad": 0,
+  "tangent_condition_bad_all_hits_all_TP0_ECK": 0
+ },
+ "independent_alternate_frame_subset": {
+  "alternate_A1S": [
+   1,
+   58,
+   59
+  ],
+  "alternate_A2S": [
+   1,
+   58,
+   59
+  ],
+  "alternate_R": 0,
+  "alternate_basis": [
+   187,
+   7938,
+   129,
+   4161
+  ],
+  "alternate_cR": [
+   59,
+   0,
+   59,
+   0
+  ],
+  "alternate_full_count_matches_original": true,
+  "alternate_full_dry_count": {
+   "branch_counts": {
+    "degenerate_c2_free_63": 311040,
+    "fixed_zero_c2_excluded": 1244160
+   },
+   "n_Q_r1_r2_combos": 1555200,
+   "n_candidates_tested_recomputed": 19595520,
+   "r1_candidate_count_distribution": {
+    "3": 540
+   },
+   "r2_candidate_count_distribution": {
+    "3": 172800
+   },
+   "target_tuples": 172800
+  },
+  "alternate_lines": [
+   5,
+   0
+  ],
+  "alternate_lines_skew": true,
+  "candidates_tested_subset": 103194,
+  "comment": "Independent implementation in a different projective frame (lines 5,0; P=[187, 7938, 129, 4161]): for every selected target tuple it regenerates all r1,r2 and tangent-condition c2 candidates, applies a different 12-point sample filter, then exact coefficient identity, and compares the canonical projective matrices with those expected from the original 25920 hits.",
+  "exact_identity_failures_subset": 0,
+  "expected_mapping_failures": 0,
+  "expected_minus_found": 0,
+  "found_equals_expected_projectively": true,
+  "found_minus_expected": 0,
+  "lambda_distribution_subset": {
+   "1": 136
+  },
+  "n_expected_original_hits_in_subset": 136,
+  "n_found_hits_in_subset": 136,
+  "sample_size": 12,
+  "sample_survivors_subset": 136,
+  "selection": {
+   "n_selected_target_tuples": 900,
+   "selection_rule": "target-tuple index divisible by step in deterministic loop order",
+   "step": 192
+  }
+ },
+ "rep": 66880,
+ "runtime_seconds": 60.7,
+ "sanity": {
+  "25920_divisible_by_5": true,
+  "25920_divisible_by_720": true,
+  "25920_equals_2p6_3p4_5": true,
+  "25920_factorization": {
+   "2": 6,
+   "3": 4,
+   "5": 1
+  },
+  "25920_over_27": 960,
+  "25920_over_45": 576,
+  "25920_over_720": 36,
+  "Aut_F16_66880": 25920,
+  "Aut_F32_66880_context": 720,
+  "F16_not_subfield_of_F64": true,
+  "F4_is_subfield_of_F16_and_F64": true,
+  "PSU4_2_order_claimed": 25920,
+  "f36_class_size_context": 5,
+  "note": "Order equality with PSU4(2)=25920 is checked numerically; the isomorphism of the generated group with PSU4(2) is not constructed here.  |Aut_F2|=720 and the class size are context values, not re-derived here."
+ },
+ "verdict": "AGREES: all independent checks pass; no discrepancies"
+}
