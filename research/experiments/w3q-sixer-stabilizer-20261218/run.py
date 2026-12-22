@@ -1732,6 +1732,26 @@ def gate_q5_class_level_second():
             "combined2_24_p": c["2,4"]["exact_p"]}
 
 
+def gate_q23_trace_test():
+    """Trace-level census over F_23 (K2942)."""
+    import json
+    with open(os.path.join(OUT, "census_trace_q23.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("Q23/sample_150_146_smooth_hist",
+         d["samples"] == 150 and d["smooth"] == 146
+         and d["hist"] == {"-1": 13, "0": 31, "1": 61, "2": 33, "3": 7, "4": 1},
+         d["hist"])
+    gate("Q23/exact_tv_0.0448_chi2_2.4_p_0.7727",
+         d["exact"]["tv"] == 0.0448 and d["exact"]["chi2"] == 2.4
+         and d["exact"]["p_tv"] == 0.7727 and d["exact"]["p_chi2"] == 0.878,
+         d["exact"])
+    gate("Q23/proportional_tv_0.0417_p_0.8127",
+         d["proportional"]["tv"] == 0.0417 and d["proportional"]["p_tv"] == 0.8127,
+         d["proportional"])
+    return {"N": d["smooth"], "exact_tv": d["exact"]["tv"],
+            "exact_p_tv": d["exact"]["p_tv"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2269,6 +2289,7 @@ def main():
     joint4_out = gate_joint_lines_trace_q4()
     q11eig_out = gate_q11_eighth_sample()
     qc5s2_out = gate_q5_class_level_second()
+    q23_out = gate_q23_trace_test()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2353,6 +2374,7 @@ def main():
         "joint_lines_trace_q4": joint4_out,
         "q11_eighth_sample": q11eig_out,
         "q5_class_level_second": qc5s2_out,
+        "q23_trace_test": q23_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -1770,6 +1770,21 @@ class Q5SecondSampleTests(unittest.TestCase):
         self.assertEqual(c["2,4"]["prop_p"], 0.0065)
 
 
+class Q23TraceTests(unittest.TestCase):
+    """Trace-level census over F_23 (K2942)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "census_trace_q23.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_q23_fits(self):
+        self.assertEqual(self.d["smooth"], 146)
+        self.assertEqual(self.d["exact"]["tv"], 0.0448)
+        self.assertEqual(self.d["exact"]["p_tv"], 0.7727)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
