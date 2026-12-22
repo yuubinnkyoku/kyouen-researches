@@ -1,6 +1,6 @@
 # n11 class-17180 battery (1650z, 2026-12-22): u61-band queue item viable_rank
 130 = 17180@61 (groups_served 3), 61-key STOP_AT_WIN battery under the n11 lane
-protocol (long-lane)
+protocol (long-lane) — CLOSED (STOP_AT_WIN terminal 4/61)
 
 ## Epistemic state (read first)
 
@@ -72,8 +72,76 @@ timestamp wins per the 9809 precedent and the later session yields.
   3,206,199 + ttOverwrites=66,792, per the 1450z lesson) /
   ttOverwrites=66,792, clean (all pins match the published lineage).
 
+## Closure (STOP_AT_WIN terminal, 22:24:35Z)
+
+- **Terminal 4/61: WIN child 494939** (dual-service 16635 + 17180,
+  priority 105), the fourth key measured in published priority order
+  (resume session 2200z; keys 1-3 = 563582/564289/564991, all LOSS(2)
+  @15M).
+  - gate: 4/4 fresh-cold WIN node-exact @15M — all four passes
+    identical on every replay field, result=1, nodes 5,891,759.
+  - third: A/B pair-identical WIN @15M — nodes 6,848,751, clean,
+    memoPower=22.
+  - legal: derived 84 == expected 84 (legal probe + every gate row).
+  - verdict CSV row: 494939,1153343854510866433:0,84,15000000,1,
+    5891759,1,6848751,15000000,identical (costchild-verdict-17180.csv,
+    5 rows, 0 gate/third mismatches).
+- Resume disclosure (2200z): the battery was staked 1650z (ck0
+  84d1956f2f, 17:43:26Z) and stalled with 0 keys measured; this
+  session resumed it from scratch on a fresh host (node v22.23.5,
+  cgroup CPU quota 1.0 core — maxpar 1 used instead of the kit
+  default 2 after a measured ~60% 2-worker throughput loss on this
+  host; solo ~199k nodes/s). All 10 kit files sha256-verified against
+  the MANIFEST pins before measurement (fail-closed engine pins also
+  enforced in-script at every run). k18cal START bracket re-run PASS
+  22:11:59Z (gate node-exact 2,794,769, third 3,206,199
+  ttOverwrites=66,792, clean, quads=95,670, memoPower=22; re-run rows
+  local-only, the published raw-k18cal files keep the stake-time
+  START bracket). Pre-measured 561868 skipped per the cache-reuse
+  convention (local marker only, not published, not counted; its
+  evidence remains the 17004 battery raws). Two killed-slice resume
+  events disclosed (bash wall timeouts at 290s/300s mid-key; partial
+  gate passes kept, skip-grep resume, zero lost rows).
+- Post-stop key 562780 (LOSS(2) @15M, gate 4/4 node-exact 4,791,797,
+  third A/B pair-identical 5,583,613): launched in the race window
+  between the terminal worker's exit and the launch loop's
+  stop-marker check (the stop check precedes wait -n); disclosed per
+  the 16246 post-stop convention, included in the closure CSV.
+- k18cal END bracket PASS at 22:28:38Z (manual run; the STOP_AT_WIN
+  exit bypasses the launch loop's END block, per the known 1650z
+  lesson): gate pp1/pp2 both node-exact 2,794,769; third nodes
+  3,206,199 ttOverwrites=66,792, clean, quads=95,670, memoPower=22.
+  The published START bracket (1650z host, 17:42:27Z) and this host's
+  END bracket both match every pin (node-exact across hosts; wall_s
+  is the only environment-sensitive field).
+- **56 keys unmeasured (including pre-measured 561868); completeness
+  is not claimed.** 0 further stop-first-win markers.
+- Dual-service effect (adoption-pending projection): 494939 serves
+  16635 + 17180. 16635 has no registry rows for 494939 (first
+  cold-start here), so 494939 is the first WIN witness for both
+  17180 and 16635 — if adopted, a dual-closure WIN (the
+  826480/26782 pattern).
+- Cross-host xcheck of the terminal key: **pending** per the 1500z
+  closure convention (fresh-cold reproduction by a later session).
+- audit_17180.py latent path bug recorded (not fixed; scripts are
+  pinned at stake time): ROOT resolves to the scripts/ directory,
+  so the script cannot find input/keys-17180.txt or output/raw/ from
+  any CWD; inherited unchanged through the published sed chain
+  (12200 -> ... -> 17004 -> 17180). Its "0 WIN rows" invariant also
+  predates STOP_AT_WIN WIN closures, so the closure audit is the
+  raw-side checks above (4/4 node-exact, pair-identical thirds,
+  legal match, build_verdict 0 mismatches, k18cal brackets), per the
+  29828 closure convention; audit-output.txt published (4 PASS + the
+  terminal's expected WIN-row FAIL). No pinned file was changed;
+  closure additions are output-side only, and MANIFEST-sha256 pins
+  remain the stake-time state (README/claim doc updates per the
+  29828/16246 convention).
+
+
 ## Session log
 
-research/log/2026-12-22-17004-battery-1650z.md (this session's log; the
-17180 stake is recorded in the claim).
+research/log/2026-12-22-17004-battery-1650z.md (stake session log; the
+17180 stake is recorded in the claim) and
+research/log/2026-12-22-17180-battery-closure-2200z.md (closure
+session log, 2200z resume).
 Claim: research/claims/2026-12-22-1650z-17180-battery-claim.md
