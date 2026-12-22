@@ -1,0 +1,187 @@
+pi = 3.141592653589793238462643383279502884197169399375 err<=4.8E-58
+t*     = 0.17915978850248609206750698125045943087297809948139201
+alpha* = 4.38378594863405866402389253661821735213845186061412821
+S      = 0.910179721124454682608715515644937139240380756966
+c0     = 7.08115900013084562103232329212931615586048931452241693
+G'(c0) = -0.0743957885930626768533748175928733406361568687469858   (two ways: poly -G_b/alpha == -2 t* S/alpha)
+F      = 0.99999999999999999999999999999999999999999999999999999
+
+(1) polynomial path vs Decimal-value DP path (G..EN at b0, b0+-1):
+    b0-1: worst |diff| = 9.0E-49  (thr 4.4E-47, amp x3.5e+07)
+    b0+0: worst |diff| = 4.9E-56  (thr 1.3E-54, amp x1.0e+00)
+    b0+1: worst |diff| = 1.0E-62  (thr 1.3E-54, amp x1.0e+00)
+    two-path agreement: PASS
+
+(2) closed-form ladder (n = 2..33, NMAX=33 extension of K2822):
+    gamma = 0.93990088737540188632766609997492143703057774806324933
+    delta = -1.2862120714677410069545066397167123518198587146139121
+    e4   = 1.93575851883326132875862449792428372748912616553936551
+    e5   = -3.1300811251019384960442384532284390890981282987576949
+    e6   = 5.33786813822061014871079799263873245415174504251404361
+    e7   = -9.4721275002799825549678590604182858140600946926051242
+    e8   = 17.3258085787445917024710473426541159195191519249943892
+    e9   = -32.450494479133386159755167651777564972782722396265358
+    e10  = 61.9392982226351660779724101262132391415282797619140187
+    e11  = -120.06473735121168551858538816266609730416048102406263
+    e12  = 235.739993472600993427393588806846992957136590880136802
+    e13  = -467.89439837484309316866589666831911899995028125866624
+    e14  = 937.295045840953819643834958076060950948598747259090230
+    e15  = -1892.6669678060564502447955897048963883372200611341461
+    e16  = 3848.58003624785041843764318671641037384077628594471739
+    e17  = -7873.9603652101009731537661135035012597510139512746425
+    e18  = 16197.6277802499517237014378115241202135124721074957538
+    e19  = -33482.843191101836121835812009608363406647729763475365
+    e20  = 69517.0901415383248884652946160715274560036207307530232
+    e21  = -144902.46839746455068430110137273261951502282345607483
+    e22  = 303121.547187902201701548679276683782127137434275530471
+    e23  = -636176.14801894796109054174902246983161220684315502406
+    e24  = 1339175.67477966067987421664143862865248580595107518173
+    e25  = -2826779.2507586860842141271987276733161743715347577040
+    e26  = 5982011.70288027075935892319526730808581391754916883733
+    e27  = -12688810.982460320923061466010170178806941052559303484
+    e28  = 26973613.0895623681413908168195853525059484077846580789
+    e29  = -57456048.942247047221151156600329442883485623582120237
+    e30  = 122617202.100901236525741801228157819029382623151305834
+    e31  = -262139473.77859186741306064924378824895504685257465982
+    e32  = 561345510.205155104023901692328882550058135293658310923
+    e33  = -1203928713.7487738231200470039240950407967754898632825
+
+(3) regression vs K2764..K2822 published values (48-50-digit prefix):
+    224 constants cross-validation: PASS  (e33 itself is NEW: no published target)
+
+(4) n=32 equation display vs published D-form (dform-e32-final.txt):
+    published: 257 lines; mine: 257 lines
+    n=32 D-form token-exact match: PASS
+
+(5) n=33 equation structure (survival table):
+     H (pos  2): 16
+     K (pos  3): 91
+     L (pos  4): 270
+     M (pos  5): 540
+     N (pos  6): 811
+     P (pos  7): 1009
+     Q (pos  8): 1090
+     R (pos  9): 1076
+     S (pos 10): 984
+     T (pos 11): 863
+     U (pos 12): 725
+     V (pos 13): 597
+     W (pos 14): 478
+     X (pos 15): 381
+     Y (pos 16): 296
+     Z (pos 17): 231
+     J (pos 18): 176
+     E (pos 19): 135
+    EA (pos 20): 101
+    EB (pos 21): 77
+    EC (pos 22): 56
+    ED (pos 23): 42
+    EE (pos 24): 30
+    EF (pos 25): 22
+    EG (pos 26): 15
+    EH (pos 27): 11
+    EI (pos 28): 7
+    EJ (pos 29): 5
+    EK (pos 30): 3
+    EL (pos 31): 2
+    EM (pos 32): 1
+    EN (pos 33): 1
+    rest-side terms = 10142; + G'd32 = 10143  (p(33) = 10143, machine-confirmed by the K2810/K2812/K2814/K2816/K2818/K2820/K2822 independent partition DP)
+    per-group counts vs independent partition DP (272 groups): PASS
+    p(33) via independent DP = 10143  (rest 10142 + G'd32 = 10143)
+    [OK ] EN(c0) new letter (pos 33, r=0)
+    [OK ] EM'(c0) first alive: d1 -- the TWELFTH two-char letter derivative
+    [OK ] EL''(c0) first alive: d1^2/2
+    [OK ] EK3rd(c0) first alive: d1^3/6
+    [OK ] EJ4th(c0) first alive: d1^4/24
+    [OK ] EI5th(c0) first alive: d1^5/120
+    [OK ] EH6th(c0) first alive: d1^6/720
+    [OK ] EG7th(c0) first alive: d1^7/5040
+    [OK ] EF8th(c0) first alive: d1^8/40320
+    [OK ] EE9th(c0) first alive: d1^9/362880
+    [OK ] ED10th first alive: d1^10/3628800 -- the FOURTH two-char letter with a TENTH derivative
+    [OK ] EC11th first alive: d1^11/39916800 -- the THIRD two-char letter with an ELEVENTH derivative
+    [OK ] EB12th first alive: d1^12/479001600 -- the SECOND two-char letter with a TWELFTH derivative
+    [OK ] EA13th first alive: d1^13/6227020800 -- the FIRST two-char letter with a THIRTEENTH derivative (a new record)
+    [OK ] E14th first alive: d1^14/87178291200
+    [OK ] J15th first alive: d1^15/1307674368000
+    [OK ] Z16th first alive: d1^16/20922789888000 -- Z deg 17: pre-top #5, the TRUE TOP Z17th is predicted FIRST ALIVE at n=34=2p (K2802 general law 7th verification point)
+    [OK ] Y16th SECOND time 1 item: partitions of 17 into exactly 16 parts (1^15,2) -- the TRUE TOP Y16th was FIRST ALIVE at n=32=2p (K2802 6th verification point); second NON-first-alive consumption of a TRUE TOP letter (the first was X15th 2nd time at n=31)
+    [OK ] X15th FOURTH time 3 items: partitions of 18 into exactly 15 parts (1^14,4),(1^13,2,3),(1^12,2^3)
+    [OK ] W14th SIXTH time 7 items: partitions of 19 into exactly 14 parts (1^13,6),(1^12,2,5),(1^12,3,4),(1^11,2^2,4),(1^11,2,3^2),(1^10,2^3,3),(1^9,2^5)
+    [OK ] V13th EIGHTH time 15 items: partitions of 20 into 13 parts (1^12,8),(1^11,2,7),(1^11,3,6),(1^11,4,5),(1^10,2^2,6),(1^10,2,3,5),(1^10,2,4^2),(1^10,3^2,4),(1^9,2^3,5),(1^9,2^2,3,4),(1^9,2,3^3),(1^8,2^4,4),(1^8,2^3,3^2),(1^7,2^5,3),(1^6,2^7)
+    [OK ] U12th TENTH time 30 items: partitions of 21 into 12 parts (1^11,10),(1^10,2,9),(1^10,3,8),(1^10,4,7),(1^10,5,6),(1^9,2^2,8),(1^9,2,3,7),(1^9,2,4,6),(1^9,2,5^2),(1^9,3^2,6),(1^9,3,4,5),(1^9,4^3),(1^8,2^3,7),(1^8,2^2,3,6),(1^8,2^2,4,5),(1^8,2,3^2,5),(1^8,2,3,4^2),(1^8,3^3,4),(1^7,2^4,6),(1^7,2^3,3,5),(1^7,2^3,4^2),(1^7,2^2,3^2,4),(1^7,2,3^4),(1^6,2^5,5),(1^6,2^4,3,4),(1^6,2^3,3^3),(1^5,2^6,4),(1^5,2^5,3^2),(1^4,2^7,3),(1^3,2^9)
+    [OK ] T11th 12th time 56 items (partitions of 22 into exactly 11 parts)
+    [OK ] S10th 14th time 97 items (partitions of 23 into at most 10 parts)
+    [OK ] R9th 16th time 157 items (partitions of 24 into exactly 9 parts)
+    [OK ] Q8th 18th time 230 items (partitions of 25 into exactly 8 parts)
+    [OK ] P8th/N7th never appear (r <= deg)
+    [OK ] total 10142 + 1 = 10143 = p(33)
+    survival prediction check: PASS
+
+(6) route (b): ordered-tuple Decimal convolution (no multiset table):
+    n=31: route_b - multiset-route = 2.00e-54  (prec62 noise floor ~1e-51)
+    n=32: route_b - multiset-route = 5.00e-54  (prec62 noise floor ~1e-51)
+    n=33: route_b - multiset-route = 1.00e-53  (prec62 noise floor ~1e-51)
+
+(7) new constants of the thirty-third order:
+    EN(c0)    = 6592.94924426844024281505483867491640430038059782356406   (new letter, position 33, degree-33 poly, two-letter naming 14th application)
+    EM'(c0)   = -64087.179283079860968414516075338401158142544157489515   (EM deg 32, first alive; the TWELFTH two-char letter derivative)
+    EL''(c0)  = 301288.823581297091514732111058677102644321973775317282   (EL deg 31, first alive; the 9th two-char letter with a 2nd derivative)
+    EK3rd(c0) = -1052674.9782826746620477494870089287670329276543465308   (EK deg 30, first alive)
+    EJ4th(c0) = 2963307.49198104281923278811807635676151867984258851027   (EJ deg 29, first alive)
+    EI5th(c0) = -6869438.4932792982260189112215057108136518657975382054   (EI deg 28, first alive)
+    EH6th(c0) = 13127438.8895581510695718507615590942151618875387085562   (EH deg 27, first alive)
+    EG7th(c0) = -20468335.841014349250520679280715280644274208720977945   (EG deg 26, first alive)
+    EF8th(c0) = 25544005.8613715793017767382528242397977306129752797169   (EF deg 25, first alive)
+    EE9th(c0) = -24800205.858581911603149158791284517733086644434211147   (EE deg 24, first alive)
+    ED10th(c0) = 18008672.7395974863514577416459782629540264579910781438   (ED deg 23 -- the FOURTH two-char letter with a TENTH derivative)
+    EC11th(c0) = -9290423.1608293942271871157347328679618565094103265526   (EC deg 22 -- the THIRD two-char letter with an ELEVENTH derivative)
+    EB12th(c0) = 3230237.10707087942478191122194959267347996388079812303   (EB deg 21 -- the SECOND two-char letter with a TWELFTH derivative)
+    EA13th(c0) = -774382.13092230603099362828522571544891727677170920643   (EA deg 20 -- the FIRST two-char letter with a THIRTEENTH derivative, a new record)
+    E14th(c0) = 166473.651890007993203405449308591080452139927902250807   (E deg 19)
+    J15th(c0) = -31978.360903842116964854664137856625007555794525617167   (J deg 18)
+    Z16th(c0) = 2308.29767348848443079206234614528062518739128770258301   (Z deg 17 -- pre-top #5; the TRUE TOP Z17th is predicted first alive at n=34=2p, the K2802 general law 7th verification point)
+    Y16th(c0) 2nd time (1 item: (1^15,2); the TRUE TOP was first
+    alive at n=32=2p -- second NON-first-alive consumption of a
+    TRUE TOP letter, the first was X15th 2nd time at n=31);
+    X15th(c0) 4th time (3 items); W14th(c0) 6th time (7 items);
+    V13th(c0) 8th time (15 items); U12th(c0) 10th time (30 items);
+    T11th(c0) 12th / S10th(c0) 14th appearance (constants already
+    computed at n=24..n=31); R9th(c0) 16th / Q8th(c0) 18th
+    appearance (constants recomputed fresh here); P8th = 0 and
+    N7th = 0 identically (never appear: r <= min(p, n-p)).
+
+(8) residuals Rn = (T_lo - F - sum_{k<n} letter_k/j^k)*j^n at j=1e4:
+    R33 j=1e4 c=c0-2: +7.214779e+73   (noise law 7.2e-59*1e132 ~ 7.2e76)
+    R33 j=1e4 c=c0+0: +7.215785e+73   (noise law 7.2e-59*1e132 ~ 7.2e76)
+    R33 j=1e4 c=c0+2: +7.219114e+73   (noise law 7.2e-59*1e132 ~ 7.2e76)
+    R34 j=1e4 c=c0-2: +7.214779e+77   (noise law 7.2e-59*1e136 ~ 7.2e80)
+    R34 j=1e4 c=c0+0: +7.215785e+77   (noise law 7.2e-59*1e136 ~ 7.2e80)
+    R34 j=1e4 c=c0+2: +7.219114e+77   (noise law 7.2e-59*1e136 ~ 7.2e80)
+
+(9) Newton crossings at prec62 (informational; noise model 1.9e-49*(j/1e4)^2*j^(n-2)):
+    j=        100: e32_j = +568687019.4300  e33_j = +734150922.48  e34_j = +1.94e+11   (noise bound ~1.9e+07 / ~1.9e+09 / ~1.9e+11)
+    j=       1000: e32_j = +1907637472580000078678720171265212022784.0000  e33_j = +1907637472580000059335907057431145227485184.00  e34_j = +1.91e+45   (noise bound ~1.9e+39 / ~1.9e+42 / ~1.9e+45)
+    j=      10000: e32_j = +190781112615740003572174296268815960630075219700355929381305196732219392.0000  e33_j = +1907811126157399961965797571894660631230226474313478904610375494869788393472.00  e34_j = +1.91e+79   (noise bound ~1.9e+71 / ~1.9e+75 / ~1.9e+79)
+    closed forms: e32 = +561345510.2052  e33 = -1203928713.75
+    (j=1e2 row: e32_j(100) - e32 - e33/100 = +19380796.3623
+     = e34/10^4 + e35/10^6 + ...; at this order the j=1e2 signal (~+2.6e5) is BELOW the noise bound (~1.9e7) by a factor ~73: the clean-row disappearance law -- the j=1e2 row died for the e33 channel at order 32 and stays dead for the e34 channel; the sharp e34 estimate is the raw-deviation law in section (10)
+    first e34 estimate from the j=1e2 row: e34 ~ +1.938e+11
+
+(10) e33 cross-checks (K2822 dual route + K2791 relation):
+    closed form e33 = -1203928713.7487738231200470039240950407967754898632825
+    vs K2822 Newton noise-free multi-j 4-fit -1203928713.7418: diff = -0.01  (the fits converge: 3fit -1203928712.5538, 5fit/6fit -1203928713.7468, spread ~1 unit on 1.2e9; the closed form is the sharp side)
+    vs K2822 H'-route Cfit4 -1203928713.3794: diff = -0.37  (e33 = (C32 - H'(c0)e32)/G' with the noise-free small-j Cfit4 C32 = +151203089.509657; DUAL-ROUTE |diff| 0.36 -- two independent routes, the Newton deviation channel and the rest-side C32 constant channel)
+    vs K2822 Newton raw e33_j(1e3) -1201348410.73: diff = -2580303.02 = -e34/1e3 (the raw deviation e33_j - e33 = +2580303 ~ e34/1e3 = +2585853: the raw-deviation law continues, e34 first estimate ~ +2.585853e9)
+    vs K2822 drift law e32*(-2.14472) ~ -1.204e9: diff = +7.13e+04  (order-of-magnitude agreement)
+    ratio e33/e32 = -2.144720  (e29/e28 -2.130084, e30/e29 -2.134104, e31/e30 -2.137869, e32/e31 -2.141400)
+    ratio drift: -0.0035 -> -0.0033 (new)  (drift law ~ x0.94/step predicted ~ -0.0033: the order-33 decay -0.0033 is ON the law; the order-25 stall stays one-off, K2806/K2808/K2810/K2812/K2814/K2816/K2818/K2820/K2822 next-task)
+    K2791 relation at n=32 CLOSED: C32 = G'e33 + H'(c0)*e32
+      = +151203089.537139  vs K2822 Cfit4 +151203089.510000  |diff| = 0.03  -> PASS (the Cfit4 extraction carries C32-fit truncation ~ C32''''' units)
+      [H'(c0) = 0.1098002252577759816492...; C_n ~ -3.5 G' e_n (K2789): -3.5*G'*e32 = +146166096.7 vs C32 -- the 3.45-percent law continues]
+
+SUMMARY: e33 = -1203928713.7487738231200470039240950407967754898632825
+  x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + ... + d32/j^32 + O(j^-33),
+  d32 = -e33 = 1203928713.748773813248
+  gamma_j = gamma + delta/j + e4/j^2 + ... + e32/j^30 + e33/j^31 + O(j^-32)  [PROVED-level derivation, NMAX=33 extension of the K2822 independent reimplementation, 60-digit]
