@@ -1208,6 +1208,14 @@
   "min_points": 16129,
   "n_f128_classes": 18
  },
+ "f131072_base_change_geometry": {
+  "bounds": [
+   18,
+   36
+  ],
+  "n_f131072_classes": 18,
+  "same_partition_as_F128": true
+ },
  "f16384_base_change_geometry": {
   "bounds": [
    10,
@@ -1262,6 +1270,14 @@
    22
   ],
   "n_f256_classes": 6
+ },
+ "f262144_base_change_geometry": {
+  "bounds": [
+   5,
+   21
+  ],
+  "closure": 21,
+  "n_f262144_classes": 5
  },
  "f2_iso_aut_structures": {
   "aut720_polynomial": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
@@ -7678,10 +7694,77 @@
    ],
    "gate": "VERIFYF32768/partitions_bounds_closure_F256_match_reproduced",
    "ok": true
+  },
+  {
+   "detail": {
+    "C11": 1,
+    "C12": 1,
+    "C13": 4,
+    "C14": 2,
+    "C15": 2,
+    "C16": 1,
+    "C17": 1,
+    "C18": 2,
+    "C19": 1,
+    "C20": 6,
+    "C21": 1,
+    "C22": 2,
+    "C23": 2,
+    "C24": 2,
+    "C25": 2,
+    "C6": 1,
+    "C7": 3,
+    "C8": 2
+   },
+   "gate": "F131072BASE/36_rows_18_classes_same_as_F128",
+   "ok": true
+  },
+  {
+   "detail": [
+    17179607041,
+    17180524545
+   ],
+   "gate": "F131072BASE/points_lines_hist_no_27_orbits_bounds_18_36",
+   "ok": true
+  },
+  {
+   "detail": {
+    "C1": 17,
+    "C15": 4,
+    "C2": 5,
+    "C3": 4,
+    "C4": 6
+   },
+   "gate": "F262144BASE/36_rows_5_classes_closure21_bounds_5_21",
+   "ok": true
+  },
+  {
+   "detail": [
+    68719214593,
+    68721311745
+   ],
+   "gate": "F262144BASE/points_lines_hist_27_orbits_t18",
+   "ok": true
+  },
+  {
+   "detail": [
+    88,
+    88
+   ],
+   "gate": "VERIFYF131072/agreement_88_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    18,
+    5
+   ],
+   "gate": "VERIFYF131072/partitions_bounds_closure_reproduced",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 555,
+ "gates_total": 561,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -10187,6 +10270,11 @@
  "verify_f128_geometry": {
   "n_checks": 2,
   "n_points": 2113665
+ },
+ "verify_f131072_f262144_geometry": {
+  "n_checks": 88,
+  "n_f131072": 18,
+  "n_f262144": 5
  },
  "verify_f16_aut_count": {
   "n_aut_f16": 25920,

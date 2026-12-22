@@ -2816,6 +2816,52 @@ class F65536BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["summary"]["n_orbits_with_27_f65536_lines"], 11)
 
 
+class F131072BaseChangeTests(unittest.TestCase):
+    """F131072 base change: 18 Frobenius classes, same partition as F128 (K2976)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f131072_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f131072_frobenius_classes"]["n"], 18)
+        self.assertTrue(d["partition_equals_f128"])
+        self.assertEqual(d["bounds_f131072_classes"]["lower"], 18)
+        self.assertEqual(d["bounds_f131072_classes"]["upper"], 36)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 17179607041)
+        self.assertEqual(d["summary"]["max_points"], 17180524545)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f131072_lines"], 0)
+
+
+class F262144BaseChangeTests(unittest.TestCase):
+    """F262144 base change: 5 Frobenius classes, F8/F64 closure 21 (K2976)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f262144_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f262144_frobenius_classes"]["n"], 5)
+        self.assertEqual(d["isomorphism_closure"]["n_components"], 21)
+        self.assertEqual(d["bounds_f262144_classes"]["lower"], 5)
+        self.assertEqual(d["bounds_f262144_classes"]["upper"], 21)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 68719214593)
+        self.assertEqual(d["summary"]["max_points"], 68721311745)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f262144_lines"], 17)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
