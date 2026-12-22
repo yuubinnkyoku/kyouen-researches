@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- third q=4 class-level sample: (1,1) tension persists at N=320; other buckets support exact
+- "third q=4 class-level sample: (1,1) tension persists at N=320; other buckets support exact"
 relations:
 - type: extends
   target: K2930
