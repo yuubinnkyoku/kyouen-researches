@@ -4348,10 +4348,62 @@
    },
    "gate": "Q11ENG/combined5_proportional_rejected",
    "ok": true
+  },
+  {
+   "detail": {
+    "-1": 21,
+    "0": 66,
+    "1": 95,
+    "2": 75,
+    "3": 7
+   },
+   "gate": "Q11SIX/sixth_sample_264_smooth_hist",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 7.9,
+    "df": 8,
+    "p_chi2": 0.3193,
+    "p_tv": 0.152,
+    "tv": 0.0659
+   },
+   "gate": "Q11SIX/sixth_sample_exact_tv_0.0659_p_0.152",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 13.6,
+    "df": 8,
+    "p_chi2": 0.0663,
+    "p_tv": 0.005,
+    "tv": 0.0414
+   },
+   "gate": "Q11SIX/combined6_N1610_tv_0.0414_p_tv_0.005_chi2_13.6_p_chi2_0.0663",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 17.3,
+    "df": 8,
+    "p_chi2": 0.049,
+    "p_tv": 0.0007,
+    "tv": 0.0486
+   },
+   "gate": "Q11SIX/combined6_proportional_rejected",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 35.26,
+    "df": 30
+   },
+   "gate": "Q11SIX/combined6_homogeneity_35.26_df30",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 292,
+ "gates_total": 297,
  "incidence": {
   "collision": [
    {
@@ -6349,6 +6401,14 @@
   "engine_disagreements": 0,
   "fresh_N": 260,
   "fresh_p_tv": 0.7753
+ },
+ "q11_sixth_sample": {
+  "combined6_N": 1610,
+  "combined6_p_chi2": 0.0663,
+  "combined6_p_tv": 0.005,
+  "combined6_tv": 0.0414,
+  "sixth_N": 264,
+  "sixth_p_tv": 0.152
  },
  "q3_class_level": {
   "N": 110,

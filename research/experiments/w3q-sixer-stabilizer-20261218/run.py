@@ -1282,6 +1282,36 @@ def gate_q11_engine_and_combined():
             "engine_disagreements": e["disagreements"]}
 
 
+def gate_q11_sixth_sample():
+    """Sixth q=11 trace sample and the six-sample combined test (K2927)."""
+    import json
+    with open(os.path.join(OUT, "q11_sixth_sample.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    c = d["combined6"]
+    gate("Q11SIX/sixth_sample_264_smooth_hist",
+         d["samples"] == 300 and d["smooth"] == 264
+         and d["hist"] == {"-1": 21, "0": 66, "1": 95, "2": 75, "3": 7},
+         d["hist"])
+    gate("Q11SIX/sixth_sample_exact_tv_0.0659_p_0.152",
+         d["exact"]["tv"] == 0.0659 and d["exact"]["chi2"] == 7.9
+         and d["exact"]["p_tv"] == 0.152,
+         d["exact"])
+    gate("Q11SIX/combined6_N1610_tv_0.0414_p_tv_0.005_chi2_13.6_p_chi2_0.0663",
+         c["N"] == 1610 and c["exact"]["tv"] == 0.0414 and c["exact"]["chi2"] == 13.6
+         and c["exact"]["p_tv"] == 0.005 and c["exact"]["p_chi2"] == 0.0663,
+         c["exact"])
+    gate("Q11SIX/combined6_proportional_rejected",
+         c["proportional"]["tv"] == 0.0486 and c["proportional"]["p_tv"] == 0.0007,
+         c["proportional"])
+    gate("Q11SIX/combined6_homogeneity_35.26_df30",
+         c["homogeneity"]["chi2"] == 35.26 and c["homogeneity"]["df"] == 30,
+         c["homogeneity"])
+    return {"sixth_N": d["smooth"], "sixth_p_tv": d["exact"]["p_tv"],
+            "combined6_N": c["N"], "combined6_tv": c["exact"]["tv"],
+            "combined6_p_tv": c["exact"]["p_tv"],
+            "combined6_p_chi2": c["exact"]["p_chi2"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1805,6 +1835,7 @@ def main():
     q3cls13_out = gate_q3_class_level_bucket13()
     q3clsrem_out = gate_q3_class_level_remaining()
     q11eng_out = gate_q11_engine_and_combined()
+    q11six_out = gate_q11_sixth_sample()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1875,6 +1906,7 @@ def main():
         "q3_class_level_bucket13": q3cls13_out,
         "q3_class_level_remaining": q3clsrem_out,
         "q11_engine_and_combined": q11eng_out,
+        "q11_sixth_sample": q11six_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

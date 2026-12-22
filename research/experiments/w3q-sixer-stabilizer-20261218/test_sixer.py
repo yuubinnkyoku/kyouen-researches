@@ -1411,6 +1411,32 @@ class Q11EngineTests(unittest.TestCase):
         self.assertEqual(self.c["homogeneity"]["df"], 24)
 
 
+class Q11SixthTests(unittest.TestCase):
+    """Sixth q=11 trace sample and the six-sample combined test (K2927)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "q11_sixth_sample.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_sixth_sample(self):
+        self.assertEqual(self.d["smooth"], 264)
+        self.assertEqual(self.d["hist"], {"-1": 21, "0": 66, "1": 95, "2": 75, "3": 7})
+        self.assertEqual(self.d["exact"]["tv"], 0.0659)
+        self.assertEqual(self.d["exact"]["p_tv"], 0.152)
+
+    def test_combined6(self):
+        c = self.d["combined6"]
+        self.assertEqual(c["N"], 1610)
+        self.assertEqual(c["exact"]["tv"], 0.0414)
+        self.assertEqual(c["exact"]["p_tv"], 0.005)
+        self.assertEqual(c["exact"]["p_chi2"], 0.0663)
+
+    def test_combined6_prop_rejected(self):
+        self.assertEqual(self.d["combined6"]["proportional"]["p_tv"], 0.0007)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
