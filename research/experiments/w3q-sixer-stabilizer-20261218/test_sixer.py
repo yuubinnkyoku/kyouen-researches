@@ -1314,6 +1314,34 @@ class Q3ClassLevelTests(unittest.TestCase):
         self.assertEqual(self.s["stopped_sample"]["prob_at_least_one_C9_under_exact"], 0.162)
 
 
+class Q3Bucket13Tests(unittest.TestCase):
+    """Class-level test in q=3 bucket (1,3) via #F9-lines, unbiased N=147 (K2924)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q3_bucket13_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+        with open(os.path.join(HERE, "output", "class_level_q3_bucket13.json"),
+                  encoding="utf-8") as fh:
+            cls.r = json.load(fh)
+
+    def test_raw_sample(self):
+        self.assertEqual(self.r["smooth"], 679)
+        self.assertEqual(self.r["bucket_13"], 147)
+        self.assertEqual(self.r["f9_line_hist"], {"3": 127, "7": 20})
+
+    def test_exact_fits_and_prop_rejected(self):
+        self.assertEqual(self.s["obs"], {"7": 20, "3": 127})
+        self.assertEqual(self.s["exact_chi2"], 0.06)
+        self.assertEqual(self.s["exact_p"], 0.9081)
+        self.assertEqual(self.s["prop_chi2"], 25.74)
+        self.assertEqual(self.s["prop_p"], 0.0)
+
+    def test_stopped_sample_caveat(self):
+        self.assertEqual(self.s["stopped_sample"]["prob_at_least_one_42_under_exact"], 0.37)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

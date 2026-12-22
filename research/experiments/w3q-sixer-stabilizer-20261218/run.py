@@ -1191,6 +1191,34 @@ def gate_q3_class_level():
             "prop_chi2": s["prop_chi2"], "prop_p": s["prop_p"]}
 
 
+def gate_q3_class_level_bucket13():
+    """Class-level test in q=3 bucket (1,3) via #F9-lines: unbiased N=147 sample (K2924)."""
+    import json
+    with open(os.path.join(OUT, "class_level_q3_bucket13_summary.json"),
+              encoding="utf-8") as fh:
+        s = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q3_bucket13.json"),
+              encoding="utf-8") as fh:
+        r = json.load(fh)
+    gate("Q3CLS2/raw_1200_samples_679_smooth_147_bucket13",
+         r["samples"] == 1200 and r["smooth"] == 679 and r["bucket_13"] == 147
+         and r["f9_line_hist"] == {"3": 127, "7": 20},
+         {k: r[k] for k in ("samples", "smooth", "bucket_13", "f9_line_hist")})
+    gate("Q3CLS2/unbiased_hist_20_127",
+         s["N"] == 147 and s["obs"] == {"7": 20, "3": 127}, s["obs"])
+    gate("Q3CLS2/exact_chi2_0.06_p_0.9081",
+         s["exact_chi2"] == 0.06 and s["exact_p"] == 0.9081,
+         [s["exact_chi2"], s["exact_p"]])
+    gate("Q3CLS2/proportional_rejected_chi2_25.74_p_zero",
+         s["prop_chi2"] == 25.74 and s["prop_p"] == 0.0,
+         [s["prop_chi2"], s["prop_p"]])
+    gate("Q3CLS2/stopped_sample_prob_at_least_one_42_is_0.37",
+         s["stopped_sample"]["prob_at_least_one_42_under_exact"] == 0.37,
+         s["stopped_sample"])
+    return {"N": s["N"], "exact_chi2": s["exact_chi2"], "exact_p": s["exact_p"],
+            "prop_chi2": s["prop_chi2"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1711,6 +1739,7 @@ def main():
     realstat_out = gate_realisation_status()
     finw_out = gate_final_witnesses()
     q3cls_out = gate_q3_class_level()
+    q3cls13_out = gate_q3_class_level_bucket13()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1778,6 +1807,7 @@ def main():
         "realisation_status": realstat_out,
         "final_witnesses": finw_out,
         "q3_class_level": q3cls_out,
+        "q3_class_level_bucket13": q3cls13_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

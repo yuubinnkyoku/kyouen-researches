@@ -4172,10 +4172,59 @@
    },
    "gate": "Q3CLS/stopped_sample_prob_at_least_one_C9_is_0.162",
    "ok": true
+  },
+  {
+   "detail": {
+    "bucket_13": 147,
+    "f9_line_hist": {
+     "3": 127,
+     "7": 20
+    },
+    "samples": 1200,
+    "smooth": 679
+   },
+   "gate": "Q3CLS2/raw_1200_samples_679_smooth_147_bucket13",
+   "ok": true
+  },
+  {
+   "detail": {
+    "3": 127,
+    "7": 20
+   },
+   "gate": "Q3CLS2/unbiased_hist_20_127",
+   "ok": true
+  },
+  {
+   "detail": [
+    0.06,
+    0.9081
+   ],
+   "gate": "Q3CLS2/exact_chi2_0.06_p_0.9081",
+   "ok": true
+  },
+  {
+   "detail": [
+    25.74,
+    0.0
+   ],
+   "gate": "Q3CLS2/proportional_rejected_chi2_25.74_p_zero",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 3,
+    "obs": {
+     "3": 2,
+     "7": 1
+    },
+    "prob_at_least_one_42_under_exact": 0.37
+   },
+   "gate": "Q3CLS2/stopped_sample_prob_at_least_one_42_is_0.37",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 278,
+ "gates_total": 283,
  "incidence": {
   "collision": [
    {
@@ -6171,6 +6220,12 @@
   "exact_p": 0.3283,
   "prop_chi2": 16.67,
   "prop_p": 0.0006
+ },
+ "q3_class_level_bucket13": {
+  "N": 147,
+  "exact_chi2": 0.06,
+  "exact_p": 0.9081,
+  "prop_chi2": 25.74
  },
  "realisation_status": {
   "fields": {
