@@ -1,0 +1,134 @@
+=== gen_lambdas33 (K2827): Lambda_33 from the e34 kit constants ===
+
+-- regression vs published Lambda_3..Lambda_9 closed forms (K2789/K2791):
+   L3  machine = -0.164400  pub = -0.164400  [PASS]
+   L4  machine = 0.250453673345707394926051847506  pub = 0.250453673345707394926051847506  [PASS]
+   L5  machine = -0.386857378250350492088216469710  pub = -0.386857378250350492088216469710  [PASS]
+   L6  machine = 0.601911691485866762185708012112  pub = 0.601911691485866762185708012112  [PASS]
+   L7  machine = -0.935282469660427273616676302481  pub = -0.935282469660427273616676302481  [PASS]
+   L8  machine = 1.435029465413796279094071906002  pub = 1.435029465413796279094071906002  [PASS]
+   L9  machine = -2.138042050219352230300273731700  pub = -2.138042050219352230300273731700  [PASS]
+   closed-form regression: 7/7 PASS
+
+-- regression vs K2792 published machine values Lambda_10..Lambda_18:
+   L10 mine = 3.003472750635379107109201868298  K2792 = 3.003472750635379107109201868298  [PASS]
+   L11 mine = -3.723530003134269517062193699530  K2792 = -3.723530003134269517062193699530  [PASS]
+   L12 mine = 3.229064700989355163329719289322  K2792 = 3.229064700989355163329719289322  [PASS]
+   L13 mine = 1.541708479247844376658349574427  K2792 = 1.541708479247844376658349574427  [PASS]
+   L14 mine = -18.616976207958579436763102421537  K2792 = -18.616976207958579436763102421537  [PASS]
+   L15 mine = 68.024723882088366622156172525138  K2792 = 68.024723882088366622156172525138  [PASS]
+   L16 mine = -198.180386052609975422456045635045  K2792 = -198.180386052609975422456045635045  [PASS]
+   L17 mine = 523.648359671819662253255955874920  K2792 = 523.648359671819662253255955874920  [PASS]
+   L18 mine = -1311.424015165078799327602609992027  K2792 = -1311.424015165078799327602609992027  [PASS]
+   K2792 machine regression: 9/9 PASS
+
+-- regression vs K2799 machine output Lambda_19 (full prec130 string):
+   L19 mine  common prefix vs K2799 = 129 chars  [PASS]
+-- regression vs K2801 machine output Lambda_20 (full prec130 string):
+   L20 mine  common prefix vs K2801 = 132 chars  [PASS]
+-- regression vs K2803 machine output Lambda_21 (full prec130 string):
+   L21 mine  common prefix vs K2803 = 131 chars  [PASS]
+-- regression vs K2805 machine output Lambda_22 (full prec130 string):
+   L22 mine  common prefix vs K2805 = 132 chars  [PASS]
+-- regression vs K2807 machine output Lambda_23 (full prec130 string):
+   L23 mine  common prefix vs K2807 = 131 chars  [PASS]
+-- regression vs K2809 machine output Lambda_24 (full prec130 string):
+   L24 mine  common prefix vs K2809 = 132 chars  [PASS]
+-- regression vs K2811 machine output Lambda_25 (full prec130 string):
+   L25 mine  common prefix vs K2811 = 131 chars  [PASS]
+-- regression vs K2813 machine output Lambda_26 (full prec130 string):
+   L26 mine  common prefix vs K2813 = 132 chars  [PASS]
+-- regression vs K2815 machine output Lambda_27 (full prec130 string):
+   L27 mine  common prefix vs K2815 = 131 chars  [PASS]
+-- regression vs K2817 machine output Lambda_28 (full prec130 string):
+   L28 mine  common prefix vs K2817 = 132 chars  [PASS]
+
+-- regression vs K2819 machine output Lambda_29 (full prec130 string):
+   L29 mine  = 11912134.42791005016481648193602417943288237367186315825218653502640131259226694574390782290663946778331232711429705311969364204342
+   L29 K2819 = 11912134.42791005016481648193602417943288237367186315825218653502640131259226694574390782290663946778331232711429705311969364204342
+   common prefix = 131 chars  [PASS]
+-- regression vs K2821 machine output Lambda_30 (full prec130 string):
+   L30 mine  = -26522974.33115244206778913713986587894213797050962138791574316567516306252035863845967123856293486120194030494559044674897255327724
+   L30 K2821 = -26522974.33115244206778913713986587894213797050962138791574316567516306252035863845967123856293486120194030494559044674897255327724
+   common prefix = 132 chars  [PASS]
+-- regression vs K2823 machine output Lambda_31 (full prec130 string):
+   L31 mine  = 58967976.29939597784637247412971203676971600900220240453826907611126914747129445148113921898670578039547379932536866553686905788926
+   L31 K2823 = 58967976.29939597784637247412971203676971600900220240453826907611126914747129445148113921898670578039547379932536866553686905788926
+   common prefix = 131 chars  [PASS]
+-- regression vs K2825 machine output Lambda_32 (full prec130 string):
+   L32 mine  = -130943584.1114710640726873133160257855960826869407136865609674070671248153398633589298559290776234957504507787558184635500029514886
+   L32 K2825 = -130943584.1114710640726873133160257855960826869407136865609674070671248153398633589298559290776234957504507787558184635500029514886
+   common prefix = 132 chars  [PASS]
+
+-- NEW: Lambda_33 (prec130, machine):
+   L33 = 290481497.091336727142333984375000000000   [float64-formatted, ~16-digit guarantee, K2792 convention]
+   L33 full prec130 = 290481497.0913367303287542497478064341944015849736902473629871856349363065282689333359887170933694851214006265399787692828898729686
+   K2825 numerical prediction (weak, declared spread rel 2.03e-1):
+     j1=1000: +290481117.94780731   j1=4000: +364255276.42974216
+   machine vs j1=1000 diff = 379.143529  (rel 1.31e-06)
+   [prediction confirmed at its declared weak accuracy: the j1=1000
+    Richardson point is truncation-limited (~Lambda_35/j^2, rel
+    ~1e-6 class); the j1=4000 point is REALIZED-NOISE-DEAD (the 4j
+    member j=16000 carries ~5e7 abs j^33-amplified noise, the K2825
+    lesson -- the dbg_lambda33 verifier re-measures this channel at
+    j <= 8000 where the prec130 cliff is not yet hit)]
+   |L33/L32| = 2.2184  [K2825 numerical predicted ~2.2184; the decreasing
+    ratio series 2.2489 -> 2.2414 -> 2.2354 -> 2.2305 -> 2.2266 ->
+    2.2233 -> 2.2205 continues (K2795 lobe decomposition)]
+   sign of L33 = +  [sign alternation from s = 14 continues]
+
+-- derivative set Lambda_33 needs (survival r+1 <= min(p, 34-p)):
+   r = 0 term of L33: EN'(c0) = 60748.066799693464417941868305206299
+   (the n = 34 first-alive set, exactly the 17 new e34-kit
+   derivatives; EO (p = 34 > s = 33) and e33/e34 (products reach
+   only weight 31 -> e32) are NOT needed by the machine route -- e34
+   enters the numerical verifier dbg_lambda33 through d33 = -e34
+   instead, two independent walls, and e34 is a PROVED closed form):
+   EN'(p=33) = 60748.06679969346587572889257645271828098499898761   <-- FIRST derivative of a TWO-LETTER (EN deg 33),
+   first alive at n=34, consumed at first-alive order
+   EM''(p=32) = -373295.434351473854904133210782645675708777883362   <-- 2nd appearance (EM' first alive at n=33,
+   consumed by Lambda_32)
+   EL3rd(p=31) = 1482686.933269092039645246528739641178487466169072   <-- 2nd appearance (EL'' consumed by Lambda_32)
+   EK4th(p=30) = -4587303.01410263403602023241069825090081298288267
+   EJ5th(p=29) = 11581204.79791138341300970331819682422449614794279
+   EI6th(p=28) = -24127076.8498593619838007505487513060616591413230
+   EH7th(p=27) = 41323919.69524911595417542439102343453378196368395
+   EG8th(p=26) = -57449684.3030187054085208425760749177803431291901
+   EF9th(p=25) = 63538973.61701890274634688446306374273914972841372
+   EE10th(p=24) = -54439065.8455644275595092412186542978324851386918
+   ED11th(p=23) = 35037274.67149050450380152408367832156746023545877
+   EC12th(p=22) = -16515083.1874259305191785798107679741085028947416
+   EB13th(p=21) = 5742485.972443316120424126206404774145070393890620
+   EA14th(p=20) = -1563808.33365968984156758720022485821714257465523   <-- first FOURTEENTH-order derivative of a
+   two-char letter (EA deg 20) consumed by the machine, a new record
+   E15th(p=19) = 323641.3466750891593422372422100336907023561771238
+   J16th(p=18) = -34801.5361731844976919553225445812825466355128626
+   Z17th(p=17) = 695.5138533689141674237277304620961802233214887433   <-- the TRUE TOP (Z deg 17): FIRST ALIVE at
+   n=34=2p (the K2802 general law 7th verification point,
+   17! = 355687428096000) -- consumed HERE at its first-alive order,
+   the TRUE TOP first-alive consumption series X15th (n=30) ->
+   Y16th (n=32) -> Z17th (n=34) continues on the even lattice
+   Y16th(p=16) = -82.2439204934725759246487638537710823661163031864   <-- 3rd appearance (TRUE TOP of Y, first alive
+   at n=32=2p, consumed at first-alive order by Lambda_31)
+   X15th(p=15) = -2.04380649159842423114877718046021249275925635324   <-- 5th appearance; reused: W14th(p=14) 7th,
+   V13th(p=13) 9th, U12th(p=12) 11th, T11th(p=11) 13th,
+   S10th(p=10) 15th, R9th(p=9) 17th, Q8th(p=8) 19th; top-alive
+   nonzero P7th(p=7)/N6th(p=6).
+   survival rule r+1 <= min(p, 34-p): every derivative L33 needs is
+   alive in the j^-34 equation (e34 kit defines all of them).
+   rung_31(rest_n) = sum_{s=1..33} Lambda_s * e_{n+33-s} is now
+   machine-computable wherever the e-values exist.
+
+-- series structure (L3..L33):
+   signs: - + - + - + - + - + + - + - + - + - + - + - + - + - + - + - +
+   |L| ratios: 1.5234 1.5446 1.5559 1.5539 1.5343 1.4899 1.4048 1.2397 0.8672 0.4774 12.0755 3.6539 2.9134 2.6423 2.5044 2.4224 2.3690 2.3319 2.3052 2.2853 2.2701 2.2582 2.2489 2.2414 2.2354 2.2305 2.2266 2.2233 2.2206 2.2184
+   [L33/L32 = 2.2184; sign of L33 = + -- the sign alternation from
+    s = 14 continues; the decreasing ratio series 2.29 -> 2.31 ->
+    2.29 -> 2.2853 -> 2.2701 -> 2.2582 -> 2.2489 -> 2.2414 ->
+    2.2354 -> 2.2305 -> 2.2266 -> 2.2233 -> 2.2205 -> 2.2184 continues
+    (K2795 lobe decomposition material)]
+
+SUMMARY: L3..L32 regression ALL PASS; L33 = 290481497.091336727142  [PROVED-level derivation,
+  prec130 full digits above; machine generation, K2792 multiset
+  formula, e34 kit (K2826) constants incl. the 17 new derivatives]
+
