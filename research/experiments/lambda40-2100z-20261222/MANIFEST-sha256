@@ -1,0 +1,16 @@
+MANIFEST-sha256 — lambda40-2100z-20261222 (K2848)
+5 pins (sha256, byte-exact):
+
+d67f5ca42f86cf39602cb4cae87ce6cf72afef5f0c9e49881de27f315bfc4dbe  gen_lambdas40.py
+d3dae74bd6d15b4371ba7ff7378838f47795ccf12888e9e17de87fca397995e4  e40fortieth.py
+91c51b3a0a0457cd2cc06b871c1339116cba26246e66e6ce6b765d6643e256e2  outputs/out-gen-lambdas40-run1.txt
+91c51b3a0a0457cd2cc06b871c1339116cba26246e66e6ce6b765d6643e256e2  outputs/out-gen-lambdas40-run2.txt
+92dab428c17dfb7412fd464074bfba1a0a9a580427cdd5cfe8d69fed4ab0c165  README.md
+
+notes:
+- outputs run1/run2 identical sha256 = 2-run byte-exact determinism.
+- e40fortieth.py sha256 = the e40 kit (K2844) / dform40 kit (K2847)
+  MANIFEST pin (same blob as research/experiments/dform40-2050z-20261222/
+  e40fortieth.py; included here so the kit is self-contained).
+- gen_lambdas40.py finds e40fortieth.py via same-dir / work-dir / cwd
+  search paths; run from the kit directory.
