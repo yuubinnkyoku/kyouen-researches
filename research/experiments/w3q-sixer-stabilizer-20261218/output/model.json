@@ -1208,6 +1208,14 @@
   "min_points": 16129,
   "n_f128_classes": 18
  },
+ "f16384_base_change_geometry": {
+  "bounds": [
+   10,
+   25
+  ],
+  "closure": 25,
+  "n_f16384_classes": 10
+ },
  "f16_aut_count": {
   "growth_over_aut_f2": 36,
   "n_aut_f16_66880": 25920
@@ -1428,6 +1436,14 @@
    21
   ],
   "n_f64_classes": 21
+ },
+ "f8192_base_change_geometry": {
+  "bounds": [
+   18,
+   36
+  ],
+  "n_f8192_classes": 18,
+  "same_partition_as_F128": true
  },
  "f8_base_change_geometry": {
   "n_collisions": 5,
@@ -7512,10 +7528,83 @@
    ],
    "gate": "VERIFYF4096/partition_closure19_bounds_4_19_hists",
    "ok": true
+  },
+  {
+   "detail": {
+    "C11": 1,
+    "C12": 1,
+    "C13": 4,
+    "C14": 2,
+    "C15": 2,
+    "C16": 1,
+    "C17": 1,
+    "C18": 2,
+    "C19": 1,
+    "C20": 6,
+    "C21": 1,
+    "C22": 2,
+    "C23": 2,
+    "C24": 2,
+    "C25": 2,
+    "C6": 1,
+    "C7": 3,
+    "C8": 2
+   },
+   "gate": "F8192BASE/36_rows_18_classes_same_as_F128_g13_identity",
+   "ok": true
+  },
+  {
+   "detail": [
+    67092481,
+    67149825
+   ],
+   "gate": "F8192BASE/points_lines_no_13_cycles_bounds_18_36",
+   "ok": true
+  },
+  {
+   "detail": {
+    "C1": 2,
+    "C11": 2,
+    "C12": 4,
+    "C14": 2,
+    "C15": 4,
+    "C2": 3,
+    "C4": 6,
+    "C6": 7,
+    "C8": 2,
+    "C9": 4
+   },
+   "gate": "F16384BASE/36_rows_10_classes_F4_closure_25_bounds_10_25",
+   "ok": true
+  },
+  {
+   "detail": [
+    268402689,
+    268550145
+   ],
+   "gate": "F16384BASE/points_lines_hist_27_orbits_66880_66881",
+   "ok": true
+  },
+  {
+   "detail": [
+    69,
+    0
+   ],
+   "gate": "VERIFYF8192/agreement_all_69_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    18,
+    10,
+    25
+   ],
+   "gate": "VERIFYF8192/F8192_and_F16384_partitions_bounds_closure_reproduced",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 543,
+ "gates_total": 549,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -10123,6 +10212,12 @@
  "verify_f64_two_point": {
   "N_F64": 21,
   "n_checks": 96
+ },
+ "verify_f8192_f16384_geometry": {
+  "closure": 25,
+  "n_checks": 69,
+  "n_f16384": 10,
+  "n_f8192": 18
  },
  "verify_f8_geometry": {
   "n_checks": 69,

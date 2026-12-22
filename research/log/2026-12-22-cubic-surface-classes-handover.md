@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (543 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (294 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (549 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (298 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -676,3 +676,21 @@ uv run --locked python -m unittest test_sixer   # テスト (294 個, ~35 秒)
   `output/verify_f4096_geometry.json`。新ゲート `F4096BASE/*` 2 → **541 ゲート / 294 テスト**。
   K2973 追加。
 - 残る問い: F4096 同型類数・profile、F8192 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 25): F2 → F8192 と F16384 の底変換 (K2974)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f8192-f16384-base-change.md`。
+
+- **F8192** = F_{2^13} (部分体 F2 のみ): g¹³ ≡ g (全 25 類) → **18 Frob 類 = F128 と同じ分割**;
+  #X=67108865+8192·t13; 直線 = c1; 27 直線なし → **18 ≤ N ≤ 36**。
+- **F16384** = F_{2^14} (F4・F128 を含む): g¹⁴≡g² (g⁷≡g より) → **10 Frob 類**;
+  #X=268435457+16384·t14; 直線 {0:12,1:2,2:4,3:6,7:3,9:7,27:2}; 27 直線 [66880,66881];
+  F4 closure 25 → **10 ≤ N_F16384 ≤ 25**。
+- 新規: `f8192_f16384_census.py`; 出力 `output/f8192_base_change_geometry.json`,
+  `output/f16384_base_change_geometry.json` (+log), `output/verify_f8192_f16384_geometry.json`。
+  subagent verifyf8192: 69 チェック全通過 (W(E6) g¹³・g¹⁴, partition, closure, small-q)。
+  新ゲート 4 個 + VERIFYF8192 2 = 6 → **549 ゲート / 298 テスト**。K2974 追加。
+- 残る問い: bounds 改善、F32768 以降、Aut、twist。
