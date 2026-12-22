@@ -9,9 +9,8 @@ From-scratch start; claim pushed before measurement
 Selection note: u60 ranks 95-100 are in flight under other sessions (11605,
 3717, 5947, 6397, 6419, 6475); ranks 101-103 (6532, 9450, 11172) were closed
 COMPLETE (STOP_AT_WIN terminals) and rank 104 = 11941 is in flight under the
-0550z session (5/60 at 06:45Z). Next unclaimed in the published rank order is
-u60 rank 105 = 14756@60. Claims listing re-checked at stake time: no 14756
-claim exists.
+0550z session. Next unclaimed in the published rank order was u60 rank 105 =
+14756@60. Claims listing re-checked at stake time: no 14756 claim existed.
 
 ## Keys
 
@@ -26,29 +25,9 @@ claim exists.
 - Machine-checked at staging (from the published CSV, not by hand): 60 keys,
   0 duplicate key ids, 0 duplicate keys, 0 1500z winchild keys. Mean legal
   104.8167 (min 94, max 112).
-- Dual-service keys: 5.
-  - 350122 (prio 20, also serves 12213): the 12213 battery has a PUBLISHED
-    measurement of this kid - LOSS(2) two-impl @15M, gate 4/4 node-exact
-    6066594, third A/B pair-identical 7159052/3688409. Re-measured here per
-    the dual-service convention; cross-battery determinism is checked at
-    audit time (LOSS side).
-  - 265100 (prio 91, also serves 7397): the 7397 battery has a PUBLISHED
-    measurement of this kid - WIN(1) two-impl @15M, gate 4/4 node-exact
-    7755941, third A/B pair-identical 9117516/4739799. Per the STOP_AT_WIN
-    design this key is expected to terminate the battery; the re-measure is
-    a cross-battery WIN reproduction check (same pattern as 168462 in the
-    6532 closure reproducing the 12249 published WIN).
-  - 158665 (prio 93, also serves 4270): no published partner measurement
-    (4270 kit has 3 done markers, none for this kid) - first cold-start
-    record.
-  - 145084 (prio 96, also serves 6490): no published partner measurement
-    (6490 kit has 2 done markers, none for this kid) - first cold-start
-    record.
-  - 252023 (prio 106, also serves 9450): the 9450 battery has a PUBLISHED
-    measurement of this kid - LOSS(2) two-impl @15M, gate 4/4 node-exact
-    8004522, third A/B pair-identical 9359519/4917539. Likely unreached if
-    the stop marker fires at 265100 (launching stops at the marker;
-    already-launched workers run to completion per the lane convention).
+- Dual-service keys: 5 (350122 also serves 12213, 265100 also serves 7397,
+  158665 also serves 4270, 145084 also serves 6490, 252023 also serves
+  9450).
 
 ## Protocol (unchanged n11 lane convention)
 
@@ -73,15 +52,56 @@ claim exists.
 - build_verdict_14756.py includes the disclosed 60M supplementary-escalation
   rule from the 3502 closure (consumes an A60/B60 pair only when the 30M
   pair is INDET; third_cap=60000000).
-- Publication policy (env-reset lessons): publish per-key raws at every key
-  completion / small batch, and publish a WIN child's raws immediately at
+- Publication policy (env-reset lessons): per-key raws published at every
+  key completion / small batch; a WIN child's raws published immediately at
   the stop marker before any supplementary measurement. No k18cal done
-  markers are published into output/raw (9450 closure lesson: they crash
-  build_verdict's done-*.txt glob).
+  markers are published into output/raw (9450 closure lesson).
 
 ## Status
 
-- IN PROGRESS (0650z session; k18cal START bracket pending).
+- **COMPLETE (0650z session; STOP_AT_WIN terminal at 4/60 measured, 0
+  budget stop; SLICE_END 07:20:59Z, slice1 elapsed 1137s wall, maxpar=2 on a
+  2-core host, budget 3000s not exhausted).**
+- k18cal START bracket PASS before measurement (ck0 01b82aa6) and k18cal END
+  bracket PASS after the terminal (07:22:36Z); all pins match the published
+  calibration (gate pp1/pp2 node-exact 2794769, third 3206199/1825665,
+  ttOv=66792) on both brackets.
+- WIN child (STOP_AT_WIN terminal):
+  - key 265100 (1441151897938427904:16386, legal 94, published priority 91,
+    dual-service also serving class 7397): gate 4/4 fresh-cold passes
+    result=1 node-exact 7755941 @15M, third A/B pair-identical result=1
+    9117516/4739799 at the 15M cap (no escalation needed).
+    STOP_FIRST_WIN 07:10:21Z; raws published immediately at the stop marker
+    (ck1 10e59f38), before any supplementary measurement.
+  - **Cross-battery WIN reproduction: every replay field of the 265100
+    measurement matches the published 7397 battery measurement of the same
+    kid (gate 7755941, third 9117516/4739799, ttOverwrites=4923219,
+    quads=95670) - the second cross-battery WIN reproduction in the u60
+    band after 168462 (6532 vs 12249), here across a different host
+    instance.**
+- Cross-battery LOSS reproduction: key 350122 (prio 20, dual also serving
+  12213) - LOSS(2) two-impl @15M, gate 4/4 node-exact 6066594, third A/B
+  pair-identical 7159052/3688409, matching every replay field of the
+  published 12213 battery measurement of the same kid.
+- First cold-start records: keys 158665 (prio 93, dual also serving 4270)
+  and 145084 (prio 96, dual also serving 6490), both LOSS(2) two-impl @15M
+  (gate 4/4 fresh-cold node-exact 11750200 / 9178478, third A/B
+  pair-identical res=2 13766256/7024909 and 10969391/5659622); launched
+  before the stop marker and ran to completion per the lane convention.
+  Partner batteries 4270 and 6490 have no published measurement of these
+  kids; cross-battery determinism checks remain open on the partner sides.
+- 252023 (prio 106, dual also serving 9450, published partner LOSS(2)
+  measurement in the 9450 kit) was not reached: the stop marker fired at
+  265100 before its launch.
+- costchild-verdict-14756.csv: 4 rows, 0 gate-vs-third verdict mismatches,
+  0 pair mismatches, deterministic rebuild (md5
+  a711449148e7abdcf889a9c6be03ea9a stable across two runs; LF, byte-exact
+  build_verdict output). audit-output.txt: 3 PASS plus one expected
+  terminal signature (265100 WIN-gate-row / WIN-third-row = STOP_AT_WIN
+  terminal, same pattern as 221274 in the 13811 closure, 528015 in the
+  34917 closure, 168462 in the 6532 closure, 199224 in the 9450 closure
+  and 221289/273233 in the 11172 closure; resolved at the 15M third cap
+  with no escalation flag).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
