@@ -1,0 +1,34 @@
+=== dbg_lambda30 (K2821): numerical T_lo_x verification of Lambda_30 ===
+
+-- sanity anchor: in-process machine Lambda_30 vs published K2821
+   string (gen_lambdas30 run1): common prefix = 132 chars  [PASS]
+
+-- controls (extraction vs published machine values):
+   s=28 j1=250   est = -5340366.42759692   machine = -5340471.35102922   rel 1.96e-05  [PASS]  (K2817 published prec130 string)
+   s=28 j1=1000  est = -5340464.73867027   machine = -5340471.35102922   rel 1.24e-06  [PASS]  (K2817 published prec130 string)
+   s=29 j1=250   est = 11911901.14899726   machine = 11912134.42791005   rel 1.96e-05  [PASS]  (K2819 published prec130 string)
+   s=29 j1=1000  est = 11912119.72673402   machine = 11912134.42791005   rel 1.23e-06  [PASS]  (K2819 published prec130 string)
+   controls: ALL PASS
+
+-- target s = 30 (published K2821 machine Lambda_30 = -26522974.33115244):
+   j1=250   est = -26522456.71629458   machine = -26522974.33115244   rel 1.95e-05  [PASS]
+   j1=1000  est = -26522941.69222631   machine = -26522974.33115244   rel 1.23e-06  [PASS]
+   j1=4000  est = -26522972.28665896   machine = -26522974.33115244   rel 7.71e-08  [PASS]
+   Lambda_30 numerical check: PASS
+   [d-array through d30 = -e31 (one order deeper than the K2819
+    verifier); the numerical route uses NO multiset formula and NO
+    new derivatives -- an independent wall against gen_lambdas30:
+    the machine route consumes EK'(c0)..Y15th(c0), this route
+    consumes e31 itself]
+   K2819 numerical prediction was -26522972.14 (weak, spread
+   rel 1.24e-6): the machine value above CONFIRMS it (diff 2.19)]
+
+-- bonus s = 31 (numerical estimate of Lambda_31; machine value
+   needs EL'(c0) = n=32 grade -- prediction for the e32 kit):
+   j1=1000:  Lambda_31 ~ 58967898.76079172
+   j1=4000:  Lambda_31 ~ 58967971.73043671
+   spread rel = 1.24e-06  [COMPUTED-weak, truncation ~Lambda_33/j^2]
+   [sign: +;  |L31/L30| ~ 2.2233 -- extends the decreasing ratio
+    series 2.2354 -> 2.2305 -> 2.2266 -> ...]
+
+DBG-LAMBDA30: PASS
