@@ -1,0 +1,210 @@
+pi = 3.141592653589793238462643383279502884197169399375 err<=4.8E-58
+t*     = 0.17915978850248609206750698125045943087297809948139201
+alpha* = 4.38378594863405866402389253661821735213845186061412821
+S      = 0.910179721124454682608715515644937139240380756966
+c0     = 7.08115900013084562103232329212931615586048931452241693
+G'(c0) = -0.0743957885930626768533748175928733406361568687469858   (two ways: poly -G_b/alpha == -2 t* S/alpha)
+F      = 0.99999999999999999999999999999999999999999999999999999
+
+(1) polynomial path vs Decimal-value DP path (G..ES at b0, b0+-1):
+    b0-1: worst |diff| = 1.5E-46  (thr 6.2E-46, amp x4.8e+08)
+    b0+0: worst |diff| = 5.2E-55  (thr 1.3E-54, amp x1.0e+00)
+    b0+1: worst |diff| = 1.0E-62  (thr 1.3E-54, amp x1.0e+00)
+    two-path agreement: PASS
+
+(2) closed-form ladder (n = 2..38, NMAX=38 extension of K2835):
+    gamma = 0.93990088737540188632766609997492143703057774806324933
+    delta = -1.2862120714677410069545066397167123518198587146139121
+    e4   = 1.93575851883326132875862449792428372748912616553936551
+    e5   = -3.1300811251019384960442384532284390890981282987576949
+    e6   = 5.33786813822061014871079799263873245415174504251404361
+    e7   = -9.4721275002799825549678590604182858140600946926051242
+    e8   = 17.3258085787445917024710473426541159195191519249943892
+    e9   = -32.450494479133386159755167651777564972782722396265358
+    e10  = 61.9392982226351660779724101262132391415282797619140187
+    e11  = -120.06473735121168551858538816266609730416048102406263
+    e12  = 235.739993472600993427393588806846992957136590880136802
+    e13  = -467.89439837484309316866589666831911899995028125866624
+    e14  = 937.295045840953819643834958076060950948598747259090230
+    e15  = -1892.6669678060564502447955897048963883372200611341461
+    e16  = 3848.58003624785041843764318671641037384077628594471739
+    e17  = -7873.9603652101009731537661135035012597510139512746425
+    e18  = 16197.6277802499517237014378115241202135124721074957538
+    e19  = -33482.843191101836121835812009608363406647729763475365
+    e20  = 69517.0901415383248884652946160715274560036207307530232
+    e21  = -144902.46839746455068430110137273261951502282345607483
+    e22  = 303121.547187902201701548679276683782127137434275530471
+    e23  = -636176.14801894796109054174902246983161220684315502406
+    e24  = 1339175.67477966067987421664143862865248580595107518173
+    e25  = -2826779.2507586860842141271987276733161743715347577040
+    e26  = 5982011.70288027075935892319526730808581391754916883733
+    e27  = -12688810.982460320923061466010170178806941052559303484
+    e28  = 26973613.0895623681413908168195853525059484077846580789
+    e29  = -57456048.942247047221151156600329442883485623582120237
+    e30  = 122617202.100901236525741801228157819029382623151305834
+    e31  = -262139473.77859186741306064924378824895504685257465982
+    e32  = 561345510.205155104023901692328882550058135293658310923
+    e33  = -1203928713.7487738231200470039240950407967754898632825
+    e34  = 2585852702.21096790422371650562202120600447335012139802
+    e35  = -5561635935.8584305992813738609782899195921694165315245
+    e36  = 11977424756.3900588255578499458493029047223244713497105
+    e37  = -25825906345.966046941882723162299523110732662416186939
+    e38  = 55750720107.1024829281235019144607534917025852408904832
+
+(3) regression vs K2764..K2835 published values (48-50-digit prefix):
+    320 constants cross-validation: PASS  (e38 itself is NEW: no published target)
+
+(4) n=37 equation display vs published D-form (dform-e37-final.txt):
+    published: 343 lines; mine: 343 lines
+    n=37 D-form token-exact match: PASS
+
+(5) n=38 equation structure (survival table):
+     H (pos  2): 19
+     K (pos  3): 120
+     L (pos  4): 411
+     M (pos  5): 918
+     N (pos  6): 1540
+     P (pos  7): 2093
+     Q (pos  8): 2462
+     R (pos  9): 2592
+     S (pos 10): 2534
+     T (pos 11): 2331
+     U (pos 12): 2063
+     V (pos 13): 1763
+     W (pos 14): 1478
+     X (pos 15): 1210
+     Y (pos 16): 983
+     Z (pos 17): 785
+     J (pos 18): 625
+     E (pos 19): 490
+    EA (pos 20): 385
+    EB (pos 21): 297
+    EC (pos 22): 231
+    ED (pos 23): 176
+    EE (pos 24): 135
+    EF (pos 25): 101
+    EG (pos 26): 77
+    EH (pos 27): 56
+    EI (pos 28): 42
+    EJ (pos 29): 30
+    EK (pos 30): 22
+    EL (pos 31): 15
+    EM (pos 32): 11
+    EN (pos 33): 7
+    EO (pos 34): 5
+    EP (pos 35): 3
+    EQ (pos 36): 2
+    ER (pos 37): 1
+    ES (pos 38): 1
+    rest-side terms = 26014; + G'd37 = 26015  (p(38) = 26015, machine-confirmed by the K2810/K2812/K2814/K2816/K2818/K2820/K2822/K2824/K2826/K2829/K2832/K2835 independent partition DP)
+    per-group counts vs independent partition DP (361 groups): PASS
+    p(38) via independent DP = 26015  (rest 26014 + G'd37 = 26015)
+    [OK ] ES(c0) new letter (pos 38, r=0)
+    [OK ] ER'(c0) first alive: d1 -- the SEVENTEENTH two-char letter derivative
+    [OK ] EQ''(c0) first alive: d1^2/2 -- the 14th two-char letter with a 2nd derivative
+    [OK ] EP3rd(c0) first alive: d1^3/6
+    [OK ] EO4th(c0) first alive: d1^4/24
+    [OK ] EN5th(c0) first alive: d1^5/120
+    [OK ] EM6th(c0) first alive: d1^6/720
+    [OK ] EL7th(c0) first alive: d1^7/5040
+    [OK ] EK8th(c0) first alive: d1^8/40320
+    [OK ] EJ9th(c0) first alive: d1^9/362880
+    [OK ] EI10th(c0) first alive: d1^10/3628800
+    [OK ] EH11th(c0) first alive: d1^11/39916800
+    [OK ] EG12th(c0) first alive: d1^12/479001600
+    [OK ] EF13th first alive: d1^13/6227020800 -- the EIGHTH two-char letter with a THIRTEENTH derivative
+    [OK ] EE14th first alive: d1^14/87178291200 -- the SEVENTH two-char letter with a FOURTEENTH derivative
+    [OK ] ED15th first alive: d1^15/1307674368000 -- the SIXTH two-char letter with a FIFTEENTH derivative
+    [OK ] EC16th first alive: d1^16/20922789888000 -- the FIFTH two-char letter with a SIXTEENTH derivative
+    [OK ] EB17th first alive: d1^17/355687428096000 -- the FOURTH two-char letter with a SEVENTEENTH derivative
+    [OK ] EA18th first alive: d1^18/6402373705728000 -- the FIRST two-char letter with an EIGHTEENTH derivative (a new record, the EC12th->EB13th->EA14th->EA15th->EA16th->EA17th->EA18th seven-kit streak)
+    [OK ] E19th first alive: d1^19/121645100408832000 -- the TRUE TOP first alive at n=38=2p (the K2802 general law 9th verification point)
+    [OK ] J18th THIRD time 2 items: partitions of 20 into exactly 18 parts (1^17,3),(1^16,2^2) -- the SEVENTH NON-first-alive consumption of a TRUE TOP letter (after X15th 2nd at n=31, Y16th 2nd at n=33, Y16th 3rd at n=34, Z17th 2nd at n=35, Z17th 3rd at n=36, J18th 2nd at n=37); the next TRUE TOP first alive is EA20th at n=40=2p (the K2802 general law 10th verification point, denominator 20!)
+    [OK ] Y16th SEVENTH time 11 items: partitions of 22 into exactly 16 parts (1^15,7),(1^14,2,6),(1^14,3,5),(1^14,4^2),(1^13,2^2,5),(1^13,2,3,4),(1^13,3^3),(1^12,2^3,4),(1^12,2^2,3^2),(1^11,2^4,3),(1^10,2^6)
+    [OK ] X15th NINTH time 22 items: partitions of 23 into exactly 15 parts (1^14,9),(1^13,2,8),(1^13,3,7),(1^13,4,6),(1^13,5^2),(1^12,2^2,7),(1^12,2,3,6),(1^12,2,4,5),(1^12,3^2,5),(1^12,3,4^2),(1^11,2^3,6),(1^11,2^2,3,5),(1^11,2^2,4^2),(1^11,2,3^2,4),(1^11,3^4),(1^10,2^4,5),(1^10,2^3,3,4),(1^10,2^2,3^3),(1^9,2^5,4),(1^9,2^4,3^2),(1^8,2^6,3),(1^7,2^8)
+    [OK ] W14th ELEVENTH time 42 items: partitions of 24 into 14 parts (1^13,11),(1^12,2,10),(1^12,3,9),(1^12,4,8),(1^12,5,7),(1^12,6^2),(1^11,2^2,9),(1^11,2,3,8),(1^11,2,4,7),(1^11,2,5,6),(1^11,3^2,7),(1^11,3,4,6),(1^11,3,5^2),(1^11,4^2,5),(1^10,2^3,8),(1^10,2^2,3,7),(1^10,2^2,4,6),(1^10,2^2,5^2),(1^10,2,3^2,6),(1^10,2,3,4,5),(1^10,2,4^3),(1^10,3^3,5),(1^10,3^2,4^2),(1^9,2^4,7),(1^9,2^3,3,6),(1^9,2^3,4,5),(1^9,2^2,3^2,5),(1^9,2^2,3,4^2),(1^9,2,3^3,4),(1^9,3^5),(1^8,2^5,6),(1^8,2^4,3,5),(1^8,2^4,4^2),(1^8,2^3,3^2,4),(1^8,2^2,3^4),(1^7,2^6,5),(1^7,2^5,3,4),(1^7,2^4,3^3),(1^6,2^7,4),(1^6,2^6,3^2),(1^5,2^8,3),(1^4,2^10)
+    [OK ] V13th THIRTEENTH time 77 items: partitions of 25 into 13 parts (1^12,13),(1^11,2,12),(1^11,3,11),(1^11,4,10),(1^11,5,9),(1^11,6,8),(1^11,7^2),(1^10,2^2,11),(1^10,2,3,10),(1^10,2,4,9),(1^10,2,5,8),(1^10,2,6,7),(1^10,3^2,9),(1^10,3,4,8),(1^10,3,5,7),(1^10,3,6^2),(1^10,4^2,7),(1^10,4,5,6),(1^10,5^3),(1^9,2^3,10),(1^9,2^2,3,9),(1^9,2^2,4,8),(1^9,2^2,5,7),(1^9,2^2,6^2),(1^9,2,3^2,8),(1^9,2,3,4,7),(1^9,2,3,5,6),(1^9,2,4^2,6),(1^9,2,4,5^2),(1^9,3^3,7),(1^9,3^2,4,6),(1^9,3^2,5^2),(1^9,3,4^2,5),(1^9,4^4),(1^8,2^4,9),(1^8,2^3,3,8),(1^8,2^3,4,7),(1^8,2^3,5,6),(1^8,2^2,3^2,7),(1^8,2^2,3,4,6),(1^8,2^2,3,5^2),(1^8,2^2,4^2,5),(1^8,2,3^3,6),(1^8,2,3^2,4,5),(1^8,2,3,4^3),(1^8,3^4,5),(1^8,3^3,4^2),(1^7,2^5,8),(1^7,2^4,3,7),(1^7,2^4,4,6),(1^7,2^4,5^2),(1^7,2^3,3^2,6),(1^7,2^3,3,4,5),(1^7,2^3,4^3),(1^7,2^2,3^3,5),(1^7,2^2,3^2,4^2),(1^7,2,3^4,4),(1^7,3^6),(1^6,2^6,7),(1^6,2^5,3,6),(1^6,2^5,4,5),(1^6,2^4,3^2,5),(1^6,2^4,3,4^2),(1^6,2^3,3^3,4),(1^6,2^2,3^5),(1^5,2^7,6),(1^5,2^6,3,5),(1^5,2^6,4^2),(1^5,2^5,3^2,4),(1^5,2^4,3^4),(1^4,2^8,5),(1^4,2^7,3,4),(1^4,2^6,3^3),(1^3,2^9,4),(1^3,2^8,3^2),(1^2,2^10,3),(1,2^12)
+    [OK ] U12th FIFTEENTH time 133 items: partitions of 26 into 12 parts (1^11,15),(1^10,2,14),(1^10,3,13),(1^10,4,12),(1^10,5,11),(1^10,6,10),(1^10,7,9),(1^10,8^2),(1^9,2^2,13),(1^9,2,3,12),(1^9,2,4,11),(1^9,2,5,10),(1^9,2,6,9),(1^9,2,7,8),(1^9,3^2,11),(1^9,3,4,10),(1^9,3,5,9),(1^9,3,6,8),(1^9,3,7^2),(1^9,4^2,9),(1^9,4,5,8),(1^9,4,6,7),(1^9,5^2,7),(1^9,5,6^2),(1^8,2^3,12),(1^8,2^2,3,11),(1^8,2^2,4,10),(1^8,2^2,5,9),(1^8,2^2,6,8),(1^8,2^2,7^2),(1^8,2,3^2,10),(1^8,2,3,4,9),(1^8,2,3,5,8),(1^8,2,3,6,7),(1^8,2,4^2,8),(1^8,2,4,5,7),(1^8,2,4,6^2),(1^8,2,5^2,6),(1^8,3^3,9),(1^8,3^2,4,8),(1^8,3^2,5,7),(1^8,3^2,6^2),(1^8,3,4^2,7),(1^8,3,4,5,6),(1^8,3,5^3),(1^8,4^3,6),(1^8,4^2,5^2),(1^7,2^4,11),(1^7,2^3,3,10),(1^7,2^3,4,9),(1^7,2^3,5,8),(1^7,2^3,6,7),(1^7,2^2,3^2,9),(1^7,2^2,3,4,8),(1^7,2^2,3,5,7),(1^7,2^2,3,6^2),(1^7,2^2,4^2,7),(1^7,2^2,4,5,6),(1^7,2^2,5^3),(1^7,2,3^3,8),(1^7,2,3^2,4,7),(1^7,2,3^2,5,6),(1^7,2,3,4^2,6),(1^7,2,3,4,5^2),(1^7,2,4^3,5),(1^7,3^4,7),(1^7,3^3,4,6),(1^7,3^3,5^2),(1^7,3^2,4^2,5),(1^7,3,4^4),(1^6,2^5,10),(1^6,2^4,3,9),(1^6,2^4,4,8),(1^6,2^4,5,7),(1^6,2^4,6^2),(1^6,2^3,3^2,8),(1^6,2^3,3,4,7),(1^6,2^3,3,5,6),(1^6,2^3,4^2,6),(1^6,2^3,4,5^2),(1^6,2^2,3^3,7),(1^6,2^2,3^2,4,6),(1^6,2^2,3^2,5^2),(1^6,2^2,3,4^2,5),(1^6,2^2,4^4),(1^6,2,3^4,6),(1^6,2,3^3,4,5),(1^6,2,3^2,4^3),(1^6,3^5,5),(1^6,3^4,4^2),(1^5,2^6,9),(1^5,2^5,3,8),(1^5,2^5,4,7),(1^5,2^5,5,6),(1^5,2^4,3^2,7),(1^5,2^4,3,4,6),(1^5,2^4,3,5^2),(1^5,2^4,4^2,5),(1^5,2^3,3^3,6),(1^5,2^3,3^2,4,5),(1^5,2^3,3,4^3),(1^5,2^2,3^4,5),(1^5,2^2,3^3,4^2),(1^5,2,3^5,4),(1^5,3^7),(1^4,2^7,8),(1^4,2^6,3,7),(1^4,2^6,4,6),(1^4,2^6,5^2),(1^4,2^5,3^2,6),(1^4,2^5,3,4,5),(1^4,2^5,4^3),(1^4,2^4,3^3,5),(1^4,2^4,3^2,4^2),(1^4,2^3,3^4,4),(1^4,2^2,3^6),(1^3,2^8,7),(1^3,2^7,3,6),(1^3,2^7,4,5),(1^3,2^6,3^2,5),(1^3,2^6,3,4^2),(1^3,2^5,3^3,4),(1^3,2^4,3^5),(1^2,2^9,6),(1^2,2^8,3,5),(1^2,2^8,4^2),(1^2,2^7,3^2,4),(1^2,2^6,3^4),(1,2^10,5),(1,2^9,3,4),(1,2^8,3^3),(2^11,4),(2^10,3^2)
+    [OK ] T11th 17th time 219 items (partitions of 27 into exactly 11 parts)
+    [OK ] S10th 19th time 340 items (partitions of 28 into exactly 10 parts)
+    [OK ] R9th 21st time 488 items (partitions of 29 into exactly 9 parts)
+    [OK ] Q8th 23rd time 638 items (partitions of 30 into exactly 8 parts)
+    [OK ] P8th/N7th never appear (r <= deg)
+    [OK ] total 26014 + 1 = 26015 = p(38)
+    survival prediction check: PASS
+
+(6) route (b): ordered-tuple Decimal convolution (no multiset table):
+    n=36: route_b - multiset-route = 4.00e-53  (prec62 noise floor ~1e-51)
+    n=37: route_b - multiset-route = 1.00e-52  (prec62 noise floor ~1e-51)
+    n=38: route_b - multiset-route = 3.00e-52  (prec62 noise floor ~1e-51)
+
+(7) new constants of the thirty-eighth order:
+    ES(c0)    = 238559.482541793223113921725187877578455411394694521832   (new letter, position 38, degree-38 poly, two-letter naming 19th application)
+    ER'(c0)   = -506560.66552744469837464083191613814939386685855511518   (ER deg 37, first alive; the SEVENTEENTH two-char letter derivative)
+    EQ''(c0)  = 434661.552408484554944836860460676272179882114536254747   (EQ deg 36, first alive; the 14th two-char letter with a 2nd derivative)
+    EP3rd(c0) = 2597354.62505656115526353605426484000993589785281451861   (EP deg 35, first alive)
+    EO4th(c0) = -18065340.185616587636775596179631344615163885664492284   (EO deg 34, first alive)
+    EN5th(c0) = 71559978.5843271762945491681394546053418003480169145770   (EN deg 33, first alive)
+    EM6th(c0) = -215550740.28480644985713595065582961910344981241138440   (EM deg 32, first alive)
+    EL7th(c0) = 526582959.317896825679046040391282259384455664404322400   (EL deg 31, first alive)
+    EK8th(c0) = -1063085581.4478796343635065369086619060475928315720728   (EK deg 30, first alive)
+    EJ9th(c0) = 1777731563.50544415790874762107827501697352757329048233   (EJ deg 29, first alive)
+    EI10th(c0) = -2448831437.4433798071845933790439268289260466949209427   (EI deg 28, first alive)
+    EH11th(c0) = 2751516826.37021623446841283383398866447537988741390071   (EH deg 27, first alive)
+    EG12th(c0) = -2491304333.2351718975248388343142079300976729886308622   (EG deg 26, first alive)
+    EF13th(c0) = 1793073945.94316823568162193956267888443631053189981195   (EF deg 25 -- the EIGHTH two-char letter with a THIRTEENTH derivative)
+    EE14th(c0) = -1007961040.2909868362374582818203680101159386954569793   (EE deg 24 -- the SEVENTH two-char letter with a FOURTEENTH derivative)
+    ED15th(c0) = 428425696.492004196977263307897758369242579986843299124   (ED deg 23 -- the SIXTH two-char letter with a FIFTEENTH derivative)
+    EC16th(c0) = -128171446.98579418946871313611616560508318370478658069   (EC deg 22 -- the FIFTH two-char letter with a SIXTEENTH derivative)
+    EB17th(c0) = 23226167.8819821121114813660088345289271825531123954633   (EB deg 21 -- the FOURTH two-char letter with a SEVENTEENTH derivative)
+    EA18th(c0) = -1868982.1350867913645332444256225397679046033879044541   (EA deg 20 -- the FIRST two-char letter with an EIGHTEENTH derivative, a new record)
+    E19th(c0) = 27185.4724219531120155388359495866281151851956199239128   (E deg 19 -- the TRUE TOP first alive at n=38=2p, the K2802 general law 9th verification point)
+    J18th(c0) 3rd time (2 items: (1^17,3),(1^16,2^2); the SEVENTH
+    NON-first-alive consumption of a TRUE TOP letter; the next
+    TRUE TOP first alive is EA20th at n=40=2p, the e40 kit
+    target);
+    Y16th(c0) 7th time (11 items); X15th(c0) 9th time (22 items);
+    W14th(c0) 11th time (42 items); V13th(c0) 13th time (77 items);
+    U12th(c0) 15th time (133 items);
+    T11th(c0) 17th / S10th(c0) 19th appearance (constants already
+    computed at n=24..n=36); R9th(c0) 21st / Q8th(c0) 23rd
+    appearance (constants recomputed fresh here); P8th = 0 and
+    N7th = 0 identically (never appear: r <= min(p, n-p)).
+
+(8) residuals Rn = (T_lo - F - sum_{k<n} letter_k/j^k)*j^n at j=1e4:
+    R38 j=1e4 c=c0-2: +7.214779e+93   (noise law 7.2e-59*1e152 ~ 7.2e96)
+    R38 j=1e4 c=c0+0: +7.215785e+93   (noise law 7.2e-59*1e152 ~ 7.2e96)
+    R38 j=1e4 c=c0+2: +7.219114e+93   (noise law 7.2e-59*1e152 ~ 7.2e96)
+    R39 j=1e4 c=c0-2: +7.214779e+97   (noise law 7.2e-59*1e156 ~ 7.2e100)
+    R39 j=1e4 c=c0+0: +7.215785e+97   (noise law 7.2e-59*1e156 ~ 7.2e100)
+    R39 j=1e4 c=c0+2: +7.219114e+97   (noise law 7.2e-59*1e156 ~ 7.2e100)
+
+(9) Newton crossings at prec62 (informational; noise model 1.9e-49*(j/1e4)^2*j^(n-2)):
+    j=        100: e37_j = +191276529600000000.0000  e38_j = +19127655542590636032.00  e39_j = +1.91e+21   (noise bound ~1.9e+17 / ~1.9e+19 / ~1.9e+21)
+    j=       1000: e37_j = +1907637472580000011539326252813388965544608159965904896.0000  e38_j = +1907637472579999834592495453925387964589812295446434938880.00  e39_j = +1.91e+60   (noise bound ~1.9e+54 / ~1.9e+57 / ~1.9e+60)
+    j=      10000: e37_j = +19078111261574001166402836926272466088367698518879861466142054138034473068964696887541104640.0000  e38_j = +190781112615739994816279385233218226754098666424708022010637772529642662948568495724050683789312.00  e39_j = +1.91e+99   (noise bound ~1.9e+91 / ~1.9e+95 / ~1.9e+99)
+    closed forms: e37 = -25825906345.9660  e38 = +55750720107.10
+    (j=1e2 row: e37_j(100) - e37 - e38/100 = +191276554868399136.0000
+     = e39/10^4 + e40/10^6 + ...; at this order the j=1e2 signal is BELOW the noise bound: the clean-row disappearance law -- the j=1e2 row died for the e38 channel at order 37 and stays dead for the e39 channel;
+     the sharp e39 estimate is the raw-deviation law in section (10) and the noise-free prec200 multi-j fits in dbg_eq38.py (the K2828 operational rule: order-38 prec130 fits at j <= 2000 or prec200)
+    first e39 estimate from the j=1e2 row: e39 ~ +1.913e+21  [noise-dominated witness]
+
+(10) e38 cross-checks (K2837 clean pin + K2791 relation):
+    closed form e38 = 55750720107.1024829281235019144607534917025852408904832
+    vs the K2837 CLEAN PIN +5.575072e10 (three prec200 routes): diff = +107.10  (the pin rounds at +-500: the closed form is the sharp side)
+    vs K2837 route-1 d37 Newton 7-fit +55750720107.1025: diff = -0.00  (the prec200 fit floor; the closed form lands inside it)
+    vs K2837 route-2 identity route d37(j) = j*d36(j) - e37 +55750720106.8781: diff = +0.22
+    vs K2837 route-3 H'-route Cfit4 (C37 - H'(c0)e37)/G' = +55750720089.7533: diff = +17.35  (with the noise-free Cfit4 C37 = -6983309120.39; the K2837 three-route |diff| was 17.35 -- the K2791 relation closed at n=37 the TENTH WAY: the Newton deviation channel and the rest-side C37 constant channel, and the closed form is the sharp anchor)
+    vs K2837 raw e38_j(1e3) +55630498247.8555: diff = +1.20e+08 = -e39/1e3 - ... (the raw deviation e38_j - e38 ~ e39/1e3 = -1.20e8: the raw-deviation law, e39 first estimate ~ -1.204819e11, the K2837 pin)
+    vs K2837 clean-pin ratio law e37*(-2.156215) ~ +5.569e+10: diff = +6.45e+07  (order-of-magnitude agreement)
+    ratio e38/e37 = -2.158713  (e32/e31 -2.141400, e33/e32 -2.144720, e34/e33 -2.147845, e35/e34 -2.150794, e36/e35 -2.153579, e37/e36 -2.156215)
+    ratio drift: -0.002636 -> -0.0025 (new)  (drift law ~ x0.94/step predicted ~ -0.002478; the K2837 fit-level measurement was -0.002498 (25th ON) -- the closed-form re-measurement is the e38 kit verification point; the order-25 stall stays one-off, K2806/K2808/K2810/K2812/K2814/K2816/K2818/K2820/K2822/K2824/K2826/K2829/K2832/K2835 next-task)
+    K2791 relation at n=37 CLOSED: C37 = G'e38 + H'(c0)*e37
+      = -6983309121.272303  vs K2837 noise-free Cfit4 -6983309120.390000  |diff| = 0.88  -> PASS (the Cfit4 extraction carries C37-fit truncation ~ C37''''' units)
+      [H'(c0) = 0.1098002252577759816492...; C_n ~ -3.5 G' e_n (K2789): -3.5*G'*e37 = -6724685340.6 vs C37 -- the -3.70-percent law at n=37 (the K2837 measurement); the n=38 gap lands with the C38 extraction in dbg_eq38.py]
+
+
+SUMMARY: e38 = 55750720107.1024829281235019144607534917025852408904832
+  x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + ... + d37/j^37 + O(j^-38),
+  d37 = -e38 = -55750720107.102485656738
+  gamma_j = gamma + delta/j + e4/j^2 + ... + e37/j^35 + e38/j^36 + O(j^-37)  [PROVED-level derivation, NMAX=38 extension of the K2835 independent reimplementation, 60-digit]
