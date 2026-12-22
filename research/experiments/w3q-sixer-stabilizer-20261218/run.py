@@ -1791,6 +1791,32 @@ def gate_joint_lines_trace_q5():
             "exact_tv": d["exact"]["tv"], "exact_p_chi2": d["exact"]["p_chi2"]}
 
 
+def gate_sixer_fixed_counts():
+    """S6 classes are exactly the classes fixing a sixer (K2945)."""
+    import json
+    with open(os.path.join(OUT, "sixer_fixed_counts.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    rows = d["rows"]
+    gate("SIXFIX/sixers_72_group_51840_classes_25",
+         d["n_sixers"] == 72 and d["group"] == 51840 and d["n_classes"] == 25
+         and d["total_fixed_sum"] == 51840,
+         [d["n_sixers"], d["group"], d["n_classes"], d["total_fixed_sum"]])
+    gate("SIXFIX/s6_classes_exactly_fix_a_sixer",
+         d["all_match_orbits"] is True
+         and all(r["has_fixed_sixer"] == r["is_s6_from_orbits"] for r in rows)
+         and sum(1 for r in rows if r["is_s6_from_orbits"]) == 11,
+         sum(1 for r in rows if r["is_s6_from_orbits"]))
+    gate("SIXFIX/identity_72_and_no_non_s6_fixed",
+         any(r["trace"] == 7 and r["fixed_hist"] == {"72": 1} for r in rows)
+         and all(r["with_fixed_sixer"] == 0 for r in rows if not r["is_s6_from_orbits"]),
+         "ok")
+    gate("SIXFIX/17371_elements_fix_some_sixer",
+         sum(r["with_fixed_sixer"] for r in rows) == 17371,
+         sum(r["with_fixed_sixer"] for r in rows))
+    return {"n_sixers": d["n_sixers"], "group": d["group"],
+            "n_s6": sum(1 for r in rows if r["is_s6_from_orbits"])}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2331,6 +2357,7 @@ def main():
     q23_out = gate_q23_trace_test()
     witnesstab_out = gate_witness_table()
     joint5_out = gate_joint_lines_trace_q5()
+    sixfix_out = gate_sixer_fixed_counts()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2418,6 +2445,7 @@ def main():
         "q23_trace_test": q23_out,
         "witness_table": witnesstab_out,
         "joint_lines_trace_q5": joint5_out,
+        "sixer_fixed_counts": sixfix_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

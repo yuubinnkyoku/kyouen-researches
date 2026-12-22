@@ -5596,10 +5596,35 @@
    },
    "gate": "JOINT5/proportional_tv_0.1753_p_0.0825",
    "ok": true
+  },
+  {
+   "detail": [
+    72,
+    51840,
+    25,
+    51840
+   ],
+   "gate": "SIXFIX/sixers_72_group_51840_classes_25",
+   "ok": true
+  },
+  {
+   "detail": 11,
+   "gate": "SIXFIX/s6_classes_exactly_fix_a_sixer",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "SIXFIX/identity_72_and_no_non_s6_fixed",
+   "ok": true
+  },
+  {
+   "detail": 17371,
+   "gate": "SIXFIX/17371_elements_fix_some_sixer",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 366,
+ "gates_total": 370,
  "incidence": {
   "collision": [
    {
@@ -7793,6 +7818,11 @@
   "q": 3,
   "samples": 120,
   "singular": 113
+ },
+ "sixer_fixed_counts": {
+  "group": 51840,
+  "n_s6": 11,
+  "n_sixers": 72
  },
  "sixers": {
   "count": 72,

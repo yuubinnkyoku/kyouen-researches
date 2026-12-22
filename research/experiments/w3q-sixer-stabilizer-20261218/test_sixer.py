@@ -1823,6 +1823,29 @@ class JointQ5Tests(unittest.TestCase):
         self.assertEqual(self.d["exact"]["p_chi2"], 0.465)
 
 
+class SixerFixedTests(unittest.TestCase):
+    """S6 classes are exactly the classes fixing a sixer (K2945)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "sixer_fixed_counts.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_counts(self):
+        self.assertEqual(self.d["n_sixers"], 72)
+        self.assertEqual(self.d["group"], 51840)
+        self.assertEqual(self.d["total_fixed_sum"], 51840)
+        self.assertEqual(len(self.d["rows"]), 25)
+
+    def test_s6_iff_fixes_sixer(self):
+        self.assertTrue(self.d["all_match_orbits"])
+        rows = self.d["rows"]
+        self.assertEqual(sum(1 for r in rows if r["is_s6_from_orbits"]), 11)
+        self.assertTrue(all(r["has_fixed_sixer"] == r["is_s6_from_orbits"] for r in rows))
+        self.assertEqual(sum(r["with_fixed_sixer"] for r in rows), 17371)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
