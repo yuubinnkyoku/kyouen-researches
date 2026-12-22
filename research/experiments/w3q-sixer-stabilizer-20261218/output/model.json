@@ -5336,10 +5336,128 @@
    },
    "gate": "Q11EIG/combined8_proportional_also_fits_p_0.162",
    "ok": true
+  },
+  {
+   "detail": {
+    "-1,1": {
+     "-1": 8,
+     "5": 12
+    },
+    "0,2": {
+     "0": 37,
+     "3": 60
+    },
+    "1,1": {
+     "-2": 35,
+     "1": 36,
+     "7": 1
+    },
+    "2,4": {
+     "-1": 24,
+     "5": 7
+    }
+   },
+   "gate": "QC5S2/sample2_600_462_smooth_bad0_hists",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 156,
+    "exact_chi2": 0.21,
+    "exact_p": 0.925,
+    "exact_share": [
+     0.0205,
+     0.3655,
+     0.614
+    ],
+    "obs": [
+     4,
+     57,
+     95
+    ],
+    "prop_chi2": 3.23,
+    "prop_p": 0.2019,
+    "prop_share": [
+     0.0455,
+     0.4091,
+     0.5455
+    ]
+   },
+   "gate": "QC5S2/combined2_11_N156_obs_4_57_95_exact_chi2_0.21_p_0.925",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 185,
+    "exact_chi2": 2.74,
+    "exact_p": 0.1093,
+    "exact_share": [
+     0.4878,
+     0.5122
+    ],
+    "obs": [
+     79,
+     106
+    ],
+    "prop_chi2": 10.47,
+    "prop_p": 0.0018,
+    "prop_share": [
+     0.5455,
+     0.4545
+    ]
+   },
+   "gate": "QC5S2/combined2_02_N185_exact_2.74_p_0.1093_prop_rejected",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 46,
+    "exact_chi2": 0.0,
+    "exact_p": 1.0,
+    "exact_share": [
+     0.6066,
+     0.3934
+    ],
+    "obs": [
+     28,
+     18
+    ],
+    "prop_chi2": 2.17,
+    "prop_p": 0.1887,
+    "prop_share": [
+     0.5,
+     0.5
+    ]
+   },
+   "gate": "QC5S2/combined2_m11_N46_exact_p_1.0",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 55,
+    "exact_chi2": 0.01,
+    "exact_p": 1.0,
+    "exact_share": [
+     0.304,
+     0.696
+    ],
+    "obs": [
+     17,
+     38
+    ],
+    "prop_chi2": 8.02,
+    "prop_p": 0.0065,
+    "prop_share": [
+     0.5,
+     0.5
+    ]
+   },
+   "gate": "QC5S2/combined2_24_N55_exact_p_1.0_prop_rejected",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 352,
+ "gates_total": 357,
  "incidence": {
   "collision": [
    {
@@ -7430,6 +7548,12 @@
   "q5_bucket_11_p": 0.0675,
   "q5_bucket_24_p": 0.2675,
   "q5_bucket_m11_p": 1.0
+ },
+ "q5_class_level_second": {
+  "combined2_02_p": 0.1093,
+  "combined2_11_N": 156,
+  "combined2_11_p": 0.925,
+  "combined2_24_p": 1.0
  },
  "realisation_status": {
   "fields": {

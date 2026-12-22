@@ -1746,6 +1746,30 @@ class Q11EighthTests(unittest.TestCase):
         self.assertEqual(self.d["combined8"]["homogeneity"]["df"], 49)
 
 
+class Q5SecondSampleTests(unittest.TestCase):
+    """Second q=5 class-level sample and the combined q=5 tests (K2941)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q5_buckets2_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+
+    def test_combined_11(self):
+        c = self.s["combined2"]["1,1"]
+        self.assertEqual(c["N"], 156)
+        self.assertEqual(c["obs"], [4, 57, 95])
+        self.assertEqual(c["exact_chi2"], 0.21)
+        self.assertEqual(c["exact_p"], 0.925)
+
+    def test_other_buckets(self):
+        c = self.s["combined2"]
+        self.assertEqual(c["0,2"]["exact_p"], 0.1093)
+        self.assertEqual(c["-1,1"]["exact_p"], 1.0)
+        self.assertEqual(c["2,4"]["exact_p"], 1.0)
+        self.assertEqual(c["2,4"]["prop_p"], 0.0065)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
