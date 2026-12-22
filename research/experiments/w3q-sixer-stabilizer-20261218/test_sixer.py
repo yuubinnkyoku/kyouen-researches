@@ -1636,6 +1636,32 @@ class Q4Bucket13Tests(unittest.TestCase):
         self.assertEqual(self.s["prop_p"], 0.0193)
 
 
+class Q11SeventhTests(unittest.TestCase):
+    """Seventh q=11 trace sample and the seven-sample combined test (K2936)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "q11_seventh_sample.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_seventh_sample(self):
+        self.assertEqual(self.d["smooth"], 545)
+        self.assertEqual(self.d["exact"]["tv"], 0.0423)
+        self.assertEqual(self.d["exact"]["p_tv"], 0.2197)
+
+    def test_combined7(self):
+        c = self.d["combined7"]
+        self.assertEqual(c["N"], 2155)
+        self.assertEqual(c["exact"]["tv"], 0.0295)
+        self.assertEqual(c["exact"]["p_tv"], 0.0363)
+        self.assertEqual(c["exact"]["p_chi2"], 0.1527)
+
+    def test_homogeneity(self):
+        self.assertEqual(self.d["combined7"]["homogeneity"]["chi2"], 46.25)
+        self.assertEqual(self.d["combined7"]["homogeneity"]["df"], 36)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

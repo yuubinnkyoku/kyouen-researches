@@ -1592,6 +1592,31 @@ def gate_q4_bucket13_class_level():
             "prop_p": s["prop_p"]}
 
 
+def gate_q11_seventh_sample():
+    """Seventh q=11 trace sample and the seven-sample combined test (K2936)."""
+    import json
+    with open(os.path.join(OUT, "q11_seventh_sample.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    c = d["combined7"]
+    gate("Q11SEV/seventh_sample_600_545_tv_0.0423_p_0.2197",
+         d["samples"] == 600 and d["smooth"] == 545
+         and d["exact"]["tv"] == 0.0423 and d["exact"]["p_tv"] == 0.2197,
+         d["exact"])
+    gate("Q11SEV/combined7_N2155_tv_0.0295_p_tv_0.0363_p_chi2_0.1527",
+         c["N"] == 2155 and c["exact"]["tv"] == 0.0295 and c["exact"]["chi2"] == 10.9
+         and c["exact"]["p_tv"] == 0.0363 and c["exact"]["p_chi2"] == 0.1527,
+         c["exact"])
+    gate("Q11SEV/combined7_homogeneity_46.25_df36",
+         c["homogeneity"]["chi2"] == 46.25 and c["homogeneity"]["df"] == 36,
+         c["homogeneity"])
+    gate("Q11SEV/combined7_proportional_p_0.0033",
+         c["proportional"]["p_tv"] == 0.0033,
+         c["proportional"])
+    return {"seventh_N": d["smooth"], "seventh_p_tv": d["exact"]["p_tv"],
+            "combined7_N": c["N"], "combined7_tv": c["exact"]["tv"],
+            "combined7_p_tv": c["exact"]["p_tv"], "combined7_p_chi2": c["exact"]["p_chi2"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2124,6 +2149,7 @@ def main():
     qc4b4_out = gate_q4_class_level_fourth()
     qc5_out = gate_q5_class_level()
     qc4b13_out = gate_q4_bucket13_class_level()
+    q11sev_out = gate_q11_seventh_sample()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2203,6 +2229,7 @@ def main():
         "q4_class_level_fourth": qc4b4_out,
         "q5_class_level": qc5_out,
         "q4_bucket13_class_level": qc4b13_out,
+        "q11_seventh_sample": q11sev_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
