@@ -1,0 +1,174 @@
+pi = 3.141592653589793238462643383279502884197169399375 err<=4.8E-58
+t*     = 0.17915978850248609206750698125045943087297809948139201
+alpha* = 4.38378594863405866402389253661821735213845186061412821
+S      = 0.910179721124454682608715515644937139240380756966
+c0     = 7.08115900013084562103232329212931615586048931452241693
+G'(c0) = -0.0743957885930626768533748175928733406361568687469858   (two ways: poly -G_b/alpha == -2 t* S/alpha)
+F      = 0.99999999999999999999999999999999999999999999999999999
+
+(1) polynomial path vs Decimal-value DP path (G..EK at b0, b0+-1):
+    b0-1: worst |diff| = 2.3E-50  (thr 1.1E-48, amp x7.2e+06)
+    b0+0: worst |diff| = 1.2E-56  (thr 1.6E-55, amp x1.0e+00)
+    b0+1: worst |diff| = 1.0E-62  (thr 1.6E-55, amp x1.0e+00)
+    two-path agreement: PASS
+
+(2) closed-form ladder (n = 2..30, NMAX=30 extension of K2816):
+    gamma = 0.93990088737540188632766609997492143703057774806324933
+    delta = -1.2862120714677410069545066397167123518198587146139121
+    e4   = 1.93575851883326132875862449792428372748912616553936551
+    e5   = -3.1300811251019384960442384532284390890981282987576949
+    e6   = 5.33786813822061014871079799263873245415174504251404361
+    e7   = -9.4721275002799825549678590604182858140600946926051242
+    e8   = 17.3258085787445917024710473426541159195191519249943892
+    e9   = -32.450494479133386159755167651777564972782722396265358
+    e10  = 61.9392982226351660779724101262132391415282797619140187
+    e11  = -120.06473735121168551858538816266609730416048102406263
+    e12  = 235.739993472600993427393588806846992957136590880136802
+    e13  = -467.89439837484309316866589666831911899995028125866624
+    e14  = 937.295045840953819643834958076060950948598747259090230
+    e15  = -1892.6669678060564502447955897048963883372200611341461
+    e16  = 3848.58003624785041843764318671641037384077628594471739
+    e17  = -7873.9603652101009731537661135035012597510139512746425
+    e18  = 16197.6277802499517237014378115241202135124721074957538
+    e19  = -33482.843191101836121835812009608363406647729763475365
+    e20  = 69517.0901415383248884652946160715274560036207307530232
+    e21  = -144902.46839746455068430110137273261951502282345607483
+    e22  = 303121.547187902201701548679276683782127137434275530471
+    e23  = -636176.14801894796109054174902246983161220684315502406
+    e24  = 1339175.67477966067987421664143862865248580595107518173
+    e25  = -2826779.2507586860842141271987276733161743715347577040
+    e26  = 5982011.70288027075935892319526730808581391754916883733
+    e27  = -12688810.982460320923061466010170178806941052559303484
+    e28  = 26973613.0895623681413908168195853525059484077846580789
+    e29  = -57456048.942247047221151156600329442883485623582120237
+    e30  = 122617202.100901236525741801228157819029382623151305834
+
+(3) regression vs K2764..K2816 published values (48-50-digit prefix):
+    172 constants cross-validation: PASS  (e30 itself is NEW: no published target)
+
+(4) n=29 equation display vs published D-form (dform-e29-final.txt):
+    published: 211 lines; mine: 211 lines
+    n=29 D-form token-exact match: PASS
+
+(5) n=30 equation structure (survival table):
+     H (pos  2): 15
+     K (pos  3): 75
+     L (pos  4): 206
+     M (pos  5): 377
+     N (pos  6): 532
+     P (pos  7): 618
+     Q (pos  8): 638
+     R (pos  9): 598
+     S (pos 10): 530
+     T (pos 11): 445
+     U (pos 12): 366
+     V (pos 13): 290
+     W (pos 14): 229
+     X (pos 15): 176
+     Y (pos 16): 135
+     Z (pos 17): 101
+     J (pos 18): 77
+     E (pos 19): 56
+    EA (pos 20): 42
+    EB (pos 21): 30
+    EC (pos 22): 22
+    ED (pos 23): 15
+    EE (pos 24): 11
+    EF (pos 25): 7
+    EG (pos 26): 5
+    EH (pos 27): 3
+    EI (pos 28): 2
+    EJ (pos 29): 1
+    EK (pos 30): 1
+    rest-side terms = 5603; + G'd29 = 5604  (p(30) = 5604, machine-confirmed by the K2810/K2812/K2814/K2816 independent partition DP)
+    per-group counts vs independent partition DP (225 groups): PASS
+    p(30) via independent DP = 5604  (rest 5603 + G'd29 = 5604)
+    [OK ] EK(c0) new letter (pos 30, r=0)
+    [OK ] EJ'(c0) first alive: d1 -- the NINTH two-char letter derivative
+    [OK ] EI''(c0) first alive: d1^2/2
+    [OK ] EH3rd(c0) first alive: d1^3/6
+    [OK ] EG4th(c0) first alive: d1^4/24
+    [OK ] EF5th(c0) first alive: d1^5/120
+    [OK ] EE6th(c0) first alive: d1^6/720
+    [OK ] ED7th(c0) first alive: d1^7/5040
+    [OK ] EC8th(c0) first alive: d1^8/40320
+    [OK ] EB9th first alive: d1^9/362880 -- the SECOND two-char letter with a NINTH derivative
+    [OK ] EA10th first alive: d1^10/3628800 -- the FIRST two-char letter with a TENTH derivative
+    [OK ] E11th first alive: d1^11/39916800
+    [OK ] J12th first alive: d1^12/479001600
+    [OK ] Z13th first alive: d1^13/6227020800
+    [OK ] Y14th first alive: d1^14/87178291200
+    [OK ] X15th first alive: d1^15/1307674368000 -- X deg 15: the TRUE TOP X15th FIRST ALIVE at n=30=2p (K2802 general law 5th verification point)
+    [OK ] W14th THIRD time 2 items: partitions of 16 into exactly 14 parts (1^13,3),(1^12,2^2)
+    [OK ] V13th FIFTH time 5 items: partitions of 17 into 13 parts (1^12,5),(1^11,2,4),(1^11,3,3),(1^10,2,2,3),(1^9,2^4)
+    [OK ] U12th SEVENTH time 11 items: partitions of 18 into 12 parts (1^11,7),(1^10,2,6),(1^10,3,5),(1^10,4,4),(1^9,2,2,5),(1^9,2,3,4),(1^9,3,3,3),(1^8,2,2,2,4),(1^8,2,2,3,3),(1^7,2,2,2,2,3),(1^6,2^6)
+    [OK ] T11th 9th time 22 items (partitions of 19 into exactly 11 parts)
+    [OK ] S10th 11th time 42 items (partitions of 20 into at most 10 parts)
+    [OK ] R9th 13th time 73 items (partitions of 21 into exactly 9 parts)
+    [OK ] Q8th 15th time 116 items (partitions of 22 into exactly 8 parts)
+    [OK ] P8th/N7th never appear (r <= deg)
+    [OK ] total 5603 + 1 = 5604 = p(30)
+    survival prediction check: PASS
+
+(6) route (b): ordered-tuple Decimal convolution (no multiset table):
+    n=28: route_b - multiset-route = 3.00e-55  (prec62 noise floor ~1e-51)
+    n=29: route_b - multiset-route = 1.80e-54  (prec62 noise floor ~1e-51)
+    n=30: route_b - multiset-route = 3.00e-54  (prec62 noise floor ~1e-51)
+
+(7) new constants of the thirtieth order:
+    EK(c0)    = -9140.2964966074274126048902423156675535746774948098744   (new letter, position 30, degree-30 poly, two-letter naming 11th application)
+    EJ'(c0)   = 37010.2449830639367954139299698455923148605869542077406   (EJ deg 29, first alive; the NINTH two-char letter derivative)
+    EI''(c0)  = -119395.92313985309187296739383763898634711988958168808   (EI deg 28, first alive; the 6th two-char letter with a 2nd derivative)
+    EH3rd(c0) = 316966.510023879844068969859639339773892142154671021379   (EH deg 27, first alive)
+    EG4th(c0) = -695996.50879033582040197234980532152887904956941724614   (EG deg 26, first alive)
+    EF5th(c0) = 1253084.10209058981479859082988860764266610664938612710   (EF deg 25, first alive)
+    EE6th(c0) = -1813497.3170689391178323927894245173270850675369109829   (EE deg 24, first alive)
+    ED7th(c0) = 2040339.94615379224538305445314881585539720829088662211   (ED deg 23, first alive)
+    EC8th(c0) = -1685804.4040644984253475157767707140704515142145277230   (EC deg 22, first alive)
+    EB9th(c0) = 911225.066624824531349566693665743880460121599190249595   (EB deg 21 -- the SECOND two-char letter with a NINTH derivative)
+    EA10th(c0) = -216664.60087885338634393980479782277344388706449836822   (EA deg 20 -- the FIRST two-char letter with a TENTH derivative)
+    E11th(c0) = -69607.019766215719601176557458048757082888273798520132   (E deg 19)
+    J12th(c0) = 63991.9804081125977648870728880186643877311094761958713   (J deg 18)
+    Z13th(c0) = -14994.376625097566060898279250564459690846271771752187   (Z deg 17)
+    Y14th(c0) = 957.381999673389316829342856382492292085268528368513724   (Y deg 16)
+    X15th(c0) = -2.0438064915984242311487771804602124927592563532401355   (X deg 15 -- the TRUE TOP X15th FIRST ALIVE at n=30=2p, the K2802 general law 5th verification point; denominator 15! = 1307674368000)
+    W14th(c0) 3rd time (2 items: (1^13,3),(1^12,2^2)); V13th(c0)
+    5th time (5 items); U12th(c0) 7th time (11 items); T11th(c0)
+    9th / S10th(c0) 11th appearance (constants already computed at
+    n=24..n=28); R9th(c0) 13th / Q8th(c0) 15th appearance
+    (constants recomputed fresh here); P8th = 0 and N7th = 0
+    identically (never appear: r <= min(p, n-p)).
+
+(8) residuals Rn = (T_lo - F - sum_{k<n} letter_k/j^k)*j^n at j=1e4:
+    R30 j=1e4 c=c0-2: +7.214779e+61   (noise law 7.2e-59*1e120 ~ 7.2e64)
+    R30 j=1e4 c=c0+0: +7.215785e+61   (noise law 7.2e-59*1e120 ~ 7.2e64)
+    R30 j=1e4 c=c0+2: +7.219114e+61   (noise law 7.2e-59*1e120 ~ 7.2e64)
+    R31 j=1e4 c=c0-2: +7.214779e+65   (noise law 7.2e-59*1e124 ~ 7.2e68)
+    R31 j=1e4 c=c0+0: +7.215785e+65   (noise law 7.2e-59*1e124 ~ 7.2e68)
+    R31 j=1e4 c=c0+2: +7.219114e+65   (noise law 7.2e-59*1e124 ~ 7.2e68)
+
+(9) Newton crossings at prec62 (informational; noise model 1.9e-49*(j/1e4)^2*j^(n-2)):
+    j=        100: e29_j = -56255522.1816  e30_j = +120052676.07  e31_j = -2.56e+08   (noise bound ~1.9e+01 / ~1.9e+03 / ~1.9e+05)
+    j=       1000: e29_j = +1907637472580000135413699182592.0000  e30_j = +1907637472579999923744516696178688.00  e31_j = +1.91e+36   (noise bound ~1.9e+30 / ~1.9e+33 / ~1.9e+36)
+    j=      10000: e29_j = +190781112615739993641058570180212984150032471631864860246016.0000  e30_j = +1907811126157399828653384902502158821599734022881765805562789888.00  e31_j = +1.91e+67   (noise bound ~1.9e+59 / ~1.9e+63 / ~1.9e+67)
+    closed forms: e29 = -57456048.9422  e30 = +122617202.10
+    (j=1e2 row is the only clean one: e29_j(100) - e29 - e30/100 = -25645.2604
+     = e31/10^4 exactly; from j>=1e3 the Newton route is noise-limited -- confirming the (j/1e4)^2 scaling)
+    first e31 estimate from the clean j=1e2 row: e31 ~ -2.565e+08
+
+(10) e30 cross-checks (dbg_eq29 triple + K2791 relation):
+    closed form e30 = 122617202.100901236525741801228157819029382623151305834
+    vs K2816 dbg_eq29 H'-route Richardson +122617061.20: diff = +140.90  (the H'-route Richardson C29 carries C29''*1e-7/|G'| ~ units of truncation; the closed form is the sharp side)
+    vs K2816 dbg_eq29 Newton Richardson +122617146.10: diff = +56.00  (both prec130 estimates carry e32*1e-7-class truncation; the K2816 triple |diff| 84.89 is now resolved by the closed form)
+    vs K2816 Newton raw e30_j(1e4) +122590993.77: diff = +26208.33 = e31/1e4: the raw-deviation law closed (e31 first estimate)
+    vs K2816 drift law e29*(-2.134103) ~ +1.226e8: diff = +1.72e+04  (order-of-magnitude agreement)
+    ratio e30/e29 = -2.134104  (e26/e25 -2.116193, e27/e26 -2.121161, e28/e27 -2.125779, e29/e28 -2.130084)
+    ratio drift: -0.0040 -> -0.0040 (new)  (drift law ~ x0.89/step predicted ~ -0.0036: the order-29 decay -0.0040 is ON the law; the order-25 stall stays one-off, K2806/K2808/K2810/K2812/K2814/K2816 next-task)
+    K2791 relation at n=29 CLOSED: C29 = G'e30 + H'(c0)*e29
+      = -15430890.561652  vs K2816 Richardson -15430880.079484  |diff| = 10.48  -> PASS (the Richardson extraction carries C29''*1e-7-class truncation)
+      [H'(c0) = 0.1098002252577759816492...; C_n ~ -3.5 G' e_n (K2789): -3.5*G'*e29 = -14960708.2 vs C29 -- the 3.1-percent law continues]
+
+SUMMARY: e30 = 122617202.100901236525741801228157819029382623151305834
+  x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + ... + d29/j^29 + O(j^-30),
+  d29 = -e30 = -122617202.100901231170
+  gamma_j = gamma + delta/j + e4/j^2 + ... + e29/j^27 + e30/j^28 + O(j^-29)  [PROVED-level derivation, NMAX=30 extension of the K2816 independent reimplementation, 60-digit]
