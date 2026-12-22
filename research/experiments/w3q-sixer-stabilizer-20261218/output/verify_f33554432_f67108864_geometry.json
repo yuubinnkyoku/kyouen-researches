@@ -1,0 +1,4872 @@
+{
+ "agreement": true,
+ "checks": {
+  "25_class_signatures_order_trace_cycletype_unique": true,
+  "25_mod_order_values_are_0_1_5_7": true,
+  "all_26_stored_per_field_partitions_equal_literal_g_e": true,
+  "all_26_tower_rows_equal_independent_rebuild": true,
+  "all_bounds_lower_frob_upper_closure_consistent": true,
+  "each_f32_iso_component_inside_one_f335_frobenius_class": true,
+  "each_f4_iso_component_inside_one_f671_frobenius_class": true,
+  "every_51840_element_labeled_by_signature_no_unknown": true,
+  "every_class_has_representative": true,
+  "every_f335_frobenius_class_is_union_of_f32_components": true,
+  "every_f671_frobenius_class_is_union_of_f4_components": true,
+  "exact_iso_counts_consistent_with_prior_round_artifacts": true,
+  "f16384_is_not_a_subfield_of_f67108864_14_not_divide_26": true,
+  "f16384_stored_closure_equals_f4_iso_components": true,
+  "f16384_stored_partition_equals_literal_g14": true,
+  "f2_36_orbits_and_present_classes_match_P_at_2_positive": true,
+  "f32_closure_35_components_cover_36_reps": true,
+  "f335_17_frobenius_classes": true,
+  "f335_27_line_orbits_equal_claim": true,
+  "f335_27_line_orbits_equal_reps_of_frobenius_class_C1": true,
+  "f335_bounds_block_equals_claim": true,
+  "f335_bounds_valid_17_le_N_le_35": true,
+  "f335_checks_block_all_true": true,
+  "f335_contains_f32_5_divides_25": true,
+  "f335_equals_2_to_25_and_f32_equals_2_to_5": true,
+  "f335_frobenius_class_sizes_equal_claim": true,
+  "f335_header_fields_correct": true,
+  "f335_line_formula_c1_plus_5c5_plus_25c25_equals_literal_fixed_lines": true,
+  "f335_line_histogram_equals_claim": true,
+  "f335_partition_equals_f32_g5_partition": true,
+  "f335_partition_equals_stored_f32_partition": true,
+  "f335_point_counts_q2_plus_1_plus_q_t_all36": true,
+  "f335_point_histogram_equals_claim": true,
+  "f335_rebuilt_rows_equal_stored_rows": true,
+  "f335_row_count_36": true,
+  "f335_stored_closure_components_equal_f32_iso_classes": true,
+  "f335_stored_closure_metadata_correct": true,
+  "f335_stored_f32_partition_equals_literal_g5": true,
+  "f335_stored_frobenius_block_equals_recomputed": true,
+  "f335_stored_line_histogram_equals_recomputed": true,
+  "f335_stored_point_histogram_equals_recomputed": true,
+  "f335_summary_block_equals_recomputed": true,
+  "f335_t25_values_equal_claim": true,
+  "f4_closure_25_components_cover_36_reps": true,
+  "f4_stored_partition_equals_literal_g2": true,
+  "f671_10_frobenius_classes": true,
+  "f671_27_line_orbits_equal_claim": true,
+  "f671_27_line_orbits_equal_reps_of_frobenius_class_C1": true,
+  "f671_bounds_block_equals_claim": true,
+  "f671_bounds_valid_10_le_N_le_25": true,
+  "f671_checks_block_all_true": true,
+  "f671_contains_f4_and_f8192_2_and_13_divide_26": true,
+  "f671_frobenius_class_sizes_equal_claim": true,
+  "f671_header_fields_correct": true,
+  "f671_line_formula_c1_2c2_13c13_26c26_equals_literal_fixed_lines": true,
+  "f671_line_histogram_equals_claim": true,
+  "f671_partition_differs_from_f32_g5_partition": true,
+  "f671_partition_equals_f16384_g14_partition": true,
+  "f671_partition_equals_f4_g2_partition": true,
+  "f671_partition_equals_stored_f16384_partition": true,
+  "f671_partition_equals_stored_f4_square_partition": true,
+  "f671_point_counts_q2_plus_1_plus_q_t_all36": true,
+  "f671_point_histogram_equals_claim": true,
+  "f671_rebuilt_rows_equal_stored_rows": true,
+  "f671_row_count_36": true,
+  "f671_stored_frobenius_block_equals_recomputed": true,
+  "f671_stored_line_histogram_equals_recomputed": true,
+  "f671_stored_partition_equals_f16384_flag": true,
+  "f671_stored_point_histogram_equals_recomputed": true,
+  "f671_summary_block_equals_recomputed": true,
+  "f671_t26_values_equal_claim": true,
+  "field_spectrum_25_classes_sizes_sum_51840": true,
+  "first_24_tower_rows_agree_with_round31_verifier_evidence": true,
+  "g13_class_equals_g_class_all_25": true,
+  "g14_class_equals_g2_class_all_25": true,
+  "g25_class_equals_g5_class_all_25": true,
+  "g26_class_equals_g2_class_all_25": true,
+  "g7_class_equals_g_class_all_25_K2972": true,
+  "g_order_identity_for_all_25_classes": true,
+  "gf4_projective_points_85_distinct": true,
+  "literal_class_sizes_equal_field_spectrum_sizes": true,
+  "literal_g25_equals_k_rule_formula_all_25": true,
+  "literal_g25_g26_traces_orders_cycletypes_equal_target_class": true,
+  "literal_power_class_map_constant_on_all_51840_elements_k1_26": true,
+  "literal_powers_g1_to_g26_all_51840_stay_in_25_classes": true,
+  "small_q_F2_counts_all_odd": true,
+  "small_q_direct_F2_and_F4_point_counts_match_all36": true,
+  "step5_literal_class_map_method_matches_every_stored_field": true,
+  "stored_class_power_map_k1_equals_literal": true,
+  "stored_class_power_map_k2_equals_literal": true,
+  "stored_class_power_map_k3_equals_literal": true,
+  "stored_class_power_map_k4_equals_literal": true,
+  "stored_class_power_map_k5_equals_literal": true,
+  "stored_class_power_map_k6_equals_literal": true,
+  "tower_n27_C1_reps_equivalent_to_27_fixed_lines_all_26": true,
+  "tower_new_groups_exact": true,
+  "tower_new_row_33554432_exact": true,
+  "tower_new_row_67108864_exact": true,
+  "tower_non_singleton_groups_cover_correct_fields": true,
+  "tower_q_values_26_rows_all_powers_2_to_2pow26": true,
+  "tower_same_partition_groups_equal_claim": true,
+  "tower_stored_same_partition_groups_equal_recomputed": true,
+  "w_e6_group_order_51840_from_6_reflections": true
+ },
+ "concerns": [
+  "F16384 is NOT a subfield of F67108864 (14 does not divide 26). The equality of the F67108864 and F16384 Frobenius partitions is a class-map coincidence: literal class(g^14) = class(g^2) = class(g^26) for all 25 classes.  It is not used as a persistence argument; the closure upper bound 25 comes from F4 (2 | 26).",
+  "The F33554432 upper bound 35 uses the F32 isomorphism classes (35, from the prior tangent-profile/two-point classification) and 5 | 25; the lower bound 17 is the literal Frobenius-class count. Likewise the F67108864 upper bound 25 uses the 25 F4 isomorphism classes and 2 | 26.  These bounds are only as strong as those stored prior-round isomorphism classifications, which this verifier does not re-derive.",
+  "The F67108864 closure bound is not claimed to be attained; 10 <= N <= 25 is a pair of bounds, and the JSON does not assert N = 10 or N = 25.  Same for 17 <= N_F33554432 <= 35.",
+  "The q=2..64 exact iso counts and the invariants_complete/aut metadata in tower_summary are prior-round results; this verifier checks them against prior-round artifacts/verifier evidence where available but does not redo those classifications."
+ ],
+ "elapsed_seconds": 21.668,
+ "failures": [],
+ "info": {
+  "class_power_maps_literal": {
+   "1": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C25",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   },
+   "13": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C25",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   },
+   "14": {
+    "C1": "C1",
+    "C10": "C9",
+    "C11": "C11",
+    "C12": "C11",
+    "C13": "C12",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C2",
+    "C19": "C2",
+    "C2": "C1",
+    "C20": "C4",
+    "C21": "C6",
+    "C22": "C9",
+    "C23": "C9",
+    "C24": "C8",
+    "C25": "C15",
+    "C3": "C1",
+    "C4": "C3",
+    "C5": "C2",
+    "C6": "C6",
+    "C7": "C6",
+    "C8": "C6",
+    "C9": "C9"
+   },
+   "2": {
+    "C1": "C1",
+    "C10": "C9",
+    "C11": "C11",
+    "C12": "C11",
+    "C13": "C12",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C2",
+    "C19": "C2",
+    "C2": "C1",
+    "C20": "C4",
+    "C21": "C6",
+    "C22": "C9",
+    "C23": "C9",
+    "C24": "C8",
+    "C25": "C15",
+    "C3": "C1",
+    "C4": "C3",
+    "C5": "C2",
+    "C6": "C6",
+    "C7": "C6",
+    "C8": "C6",
+    "C9": "C9"
+   },
+   "25": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C1",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C16",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   },
+   "26": {
+    "C1": "C1",
+    "C10": "C9",
+    "C11": "C11",
+    "C12": "C11",
+    "C13": "C12",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C2",
+    "C19": "C2",
+    "C2": "C1",
+    "C20": "C4",
+    "C21": "C6",
+    "C22": "C9",
+    "C23": "C9",
+    "C24": "C8",
+    "C25": "C15",
+    "C3": "C1",
+    "C4": "C3",
+    "C5": "C2",
+    "C6": "C6",
+    "C7": "C6",
+    "C8": "C6",
+    "C9": "C9"
+   },
+   "5": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C1",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C16",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   },
+   "7": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C25",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   }
+  },
+  "f33554432": {
+   "bounds": [
+    17,
+    35
+   ],
+   "closure_n_components": 35,
+   "frobenius_class_sizes": {
+    "C1": 2,
+    "C11": 1,
+    "C12": 1,
+    "C13": 4,
+    "C14": 2,
+    "C16": 3,
+    "C17": 1,
+    "C18": 2,
+    "C19": 1,
+    "C20": 6,
+    "C21": 1,
+    "C22": 2,
+    "C23": 2,
+    "C24": 2,
+    "C6": 1,
+    "C7": 3,
+    "C8": 2
+   },
+   "frobenius_class_to_reps": {
+    "C1": [
+     69936,
+     73248
+    ],
+    "C11": [
+     67195
+    ],
+    "C12": [
+     67194
+    ],
+    "C13": [
+     67176,
+     68185,
+     68189,
+     70178
+    ],
+    "C14": [
+     70193,
+     72226
+    ],
+    "C16": [
+     66880,
+     70162,
+     73250
+    ],
+    "C17": [
+     66881
+    ],
+    "C18": [
+     66882,
+     67920
+    ],
+    "C19": [
+     66891
+    ],
+    "C20": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ],
+    "C21": [
+     69968
+    ],
+    "C22": [
+     67144,
+     68173
+    ],
+    "C23": [
+     67145,
+     68169
+    ],
+    "C24": [
+     69969,
+     70179
+    ],
+    "C6": [
+     66912
+    ],
+    "C7": [
+     66913,
+     66920,
+     68121
+    ],
+    "C8": [
+     66921,
+     68125
+    ]
+   },
+   "line_histogram": {
+    "0": 12,
+    "1": 11,
+    "15": 3,
+    "27": 2,
+    "3": 5,
+    "5": 2,
+    "9": 1
+   },
+   "max_points": 1125900141723649,
+   "min_points": 1125899839733761,
+   "n_frobenius_classes": 17,
+   "orbits_with_27_lines": [
+    69936,
+    73248
+   ],
+   "partition_equals_f32": true,
+   "point_histogram": {
+    "1125899839733761": 1,
+    "1125899873288193": 3,
+    "1125899906842625": 6,
+    "1125899940397057": 11,
+    "1125899973951489": 7,
+    "1125900007505921": 2,
+    "1125900041060353": 1,
+    "1125900074614785": 3,
+    "1125900141723649": 2
+   },
+   "t25_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  "f67108864": {
+   "bounds": [
+    10,
+    25
+   ],
+   "f4_closure_n_components": 25,
+   "frobenius_class_sizes": {
+    "C1": 2,
+    "C11": 2,
+    "C12": 4,
+    "C14": 2,
+    "C15": 4,
+    "C2": 3,
+    "C4": 6,
+    "C6": 7,
+    "C8": 2,
+    "C9": 4
+   },
+   "frobenius_class_to_reps": {
+    "C1": [
+     66880,
+     66881
+    ],
+    "C11": [
+     67194,
+     67195
+    ],
+    "C12": [
+     67176,
+     68185,
+     68189,
+     70178
+    ],
+    "C14": [
+     70193,
+     72226
+    ],
+    "C15": [
+     69936,
+     70162,
+     73248,
+     73250
+    ],
+    "C2": [
+     66882,
+     66891,
+     67920
+    ],
+    "C4": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ],
+    "C6": [
+     66912,
+     66913,
+     66920,
+     66921,
+     68121,
+     68125,
+     69968
+    ],
+    "C8": [
+     69969,
+     70179
+    ],
+    "C9": [
+     67144,
+     67145,
+     68169,
+     68173
+    ]
+   },
+   "line_histogram": {
+    "0": 12,
+    "1": 2,
+    "2": 4,
+    "27": 2,
+    "3": 6,
+    "7": 3,
+    "9": 7
+   },
+   "max_points": 4503600097132545,
+   "min_points": 4503599493152769,
+   "n_frobenius_classes": 10,
+   "orbits_with_27_lines": [
+    66880,
+    66881
+   ],
+   "partition_equals_f16384": true,
+   "partition_equals_f4": true,
+   "point_histogram": {
+    "4503599493152769": 2,
+    "4503599627370497": 2,
+    "4503599694479361": 6,
+    "4503599761588225": 8,
+    "4503599828697089": 9,
+    "4503599895805953": 7,
+    "4503600097132545": 2
+   },
+   "t26_values": [
+    -2,
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  "inputs_sha256": {
+   "class_power_map.json": "774da2673c3b0f098e14819b33a1f35bf41bb5d14155870492e7f74c39be6a5d",
+   "f1024_base_change_geometry.json": "1d2babd5b3377794f3161550bdc79f94aae171a03de045d483e7b8c73c5ac3cb",
+   "f1048576_base_change_geometry.json": "cfd9ca0385b8475964ad9430f99ee158a4072c499cd32af7742ab9b1520f9128",
+   "f128_base_change_geometry.json": "9c7082a68aa779242085458ce080775983a1d2235943715171e9d33cb9b83f6c",
+   "f131072_base_change_geometry.json": "e4c437d2776bc9f41f6356df8054ef04ece5adbcdebd32ad7361f3fa270743fa",
+   "f16384_base_change_geometry.json": "59c721e7f5e01ddd96b14b2bfaaeee6dbb6ba6f97a4947beb87543cc6aefaed2",
+   "f16777216_base_change_geometry.json": "09e6496d1ecf517174325726b661d77f2734a5c04faf1828fcac0acd9def10f4",
+   "f16_base_change_geometry.json": "7f1a919bb606fb79a92c093bdf96aff5276d83b06f3ad82842e6086db146fbd2",
+   "f16_isomorphism_classes_final.json": "1ead826ee9853306ceafcd57d26e74e3da8ec6c5789fe402324efdfdb3a53d90",
+   "f2048_base_change_geometry.json": "841c48d1dc3cb502ea933e82d7901c5678325c5d3f7daf24f9250c2dbc9b27c7",
+   "f2097152_base_change_geometry.json": "c24c51ce7d1ec3a9fe4f4d5316879bfd101cce921d5995ae9886c33a5fe5d7d6",
+   "f256_base_change_geometry.json": "e9a5379366cf98b1e2a09f662211c482dd331181ee735222e73a7a48ccf64ac4",
+   "f262144_base_change_geometry.json": "f431415aad22cb0d62362831fc951388d5a8aef1f856ffcc2946faa910ddeee9",
+   "f2_isomorphism_classes.json": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac",
+   "f32768_base_change_geometry.json": "2726d3b569ce1b963f4975e8cde3a334c2048824c31fab7053afa64a97e45ced",
+   "f32_base_change_geometry.json": "37acf337023fd7d14ea6e1de7788a81c728098e2c5462d5dd87c21841b04caa5",
+   "f32_isomorphism_classes.json": "f2ebe19b1a47d9c0282b000f4452432151e46314f96cea85eda273fc7dd0e169",
+   "f33554432_base_change_geometry.json": "9c4d1ed0514fea4d38e8f1fa7c43a8ebc3cb3109f0678023e8b68df1c0815e21",
+   "f33554432_f67108864_census.py": "c9c81200c8970f06dd56caa8940409b149834fc5e6fb86a53342f8863cfe0a21",
+   "f4096_base_change_geometry.json": "fa8f387a4d1a0a16ed5b50938afca44560958e20630e1ffdd1024dbb68a5df69",
+   "f4194304_base_change_geometry.json": "5cf63127a1f04fae442ce6a24a39125c28faabd13159a8c99937669b1438e6d6",
+   "f4_base_change_geometry.json": "15217092d931b742cb98013c96b1a84b9933d557b52f3cc331056337ae205bc5",
+   "f4_isomorphism_classes.json": "ce8f9f55c6327c29f9ef5390c4f798f90c983a85bf8b1da92b4ae607caaff528",
+   "f512_base_change_geometry.json": "ffa23f5c71624005bb26dc84a88cb4a080c87bcea6a4b6326c68dbbbf76a418b",
+   "f524288_base_change_geometry.json": "c14d6d980c6ea49c1001a93bc7cc594fe5f22c5c6926d534ee3f037b78579ddb",
+   "f64_base_change_geometry.json": "d36ff4adbc2bc4392a7813adccaa83754be910beb1a7eace1e6e6a9fa83d3771",
+   "f65536_base_change_geometry.json": "27259f62156f614a4fbd2a5ccaec494863bc2174bdd6610622f53497ee042c4f",
+   "f67108864_base_change_geometry.json": "f15ac649e5e16471e2a37d5f3344ede20c96803763c7111ed339625cce4490de",
+   "f8192_base_change_geometry.json": "30ac16901f48a9bb5ca0ac9fcba9385b37c101fa639a1a6397a6ea6c8bbd3daf",
+   "f8388608_base_change_geometry.json": "39c85f8fbdad8fff939159f20e609a38a4f6f835f4851481f1a5b6818d92bde8",
+   "f8_base_change_geometry.json": "aeb19a7b43811ad7fea0e0b5ea2e1ce2ea1b86c3d19386866d00bde2c683e24d",
+   "f8_isomorphism_classes.json": "bdb8dfe697a496974c0f7b8b678927ababfcab83e233d054e624ccfdd2ad666b",
+   "field_spectrum.json": "e9c923c6625d56b6c2169e9aac232743fc024e077ac02059a3fe3b739f7e6bb0",
+   "q2_geometric_fingerprints.json": "6113d7e4d1e8e85241a9dca5d8b9626b97998c6aaddd666a7ab3473d464db740",
+   "tower_summary.json": "f0e7743d94111969940f8b221874ea722a8865fee9622f7c70428128a55e2cd7",
+   "tower_summary.py": "144499991802c212d35fbae651c58ff13d481f08f63a0c7d340c9025a0d7f6e5",
+   "verify_f8388608_f16777216_geometry.json": "8b26213d5d6019be2a99defa5642083acb75ac8e4e6e2c77fcb1c229434ddb03"
+  },
+  "literal_g25_g26_representatives": {
+   "C1": {
+    "class": "C1",
+    "cycle_type": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g14": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g2": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g25": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g26": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g5": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g7": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "order": 1,
+    "trace": 7
+   },
+   "C10": {
+    "class": "C10",
+    "cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "g13": {
+     "class": "C10",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": -1
+    },
+    "g14": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g2": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g25": {
+     "class": "C10",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": -1
+    },
+    "g26": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g5": {
+     "class": "C10",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": -1
+    },
+    "g7": {
+     "class": "C10",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": -1
+    },
+    "order": 6,
+    "trace": -1
+   },
+   "C11": {
+    "class": "C11",
+    "cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "g13": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g14": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g2": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g25": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g26": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g5": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g7": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "order": 3,
+    "trace": -2
+   },
+   "C12": {
+    "class": "C12",
+    "cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "g13": {
+     "class": "C12",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g14": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g2": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g25": {
+     "class": "C12",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g26": {
+     "class": "C11",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": -2
+    },
+    "g5": {
+     "class": "C12",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g7": {
+     "class": "C12",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "order": 6,
+    "trace": 2
+   },
+   "C13": {
+    "class": "C13",
+    "cycle_type": [
+     12,
+     12,
+     3
+    ],
+    "g13": {
+     "class": "C13",
+     "cycle_type": [
+      12,
+      12,
+      3
+     ],
+     "order": 12,
+     "trace": 0
+    },
+    "g14": {
+     "class": "C12",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g2": {
+     "class": "C12",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g25": {
+     "class": "C13",
+     "cycle_type": [
+      12,
+      12,
+      3
+     ],
+     "order": 12,
+     "trace": 0
+    },
+    "g26": {
+     "class": "C12",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g5": {
+     "class": "C13",
+     "cycle_type": [
+      12,
+      12,
+      3
+     ],
+     "order": 12,
+     "trace": 0
+    },
+    "g7": {
+     "class": "C13",
+     "cycle_type": [
+      12,
+      12,
+      3
+     ],
+     "order": 12,
+     "trace": 0
+    },
+    "order": 12,
+    "trace": 0
+   },
+   "C14": {
+    "class": "C14",
+    "cycle_type": [
+     9,
+     9,
+     9
+    ],
+    "g13": {
+     "class": "C14",
+     "cycle_type": [
+      9,
+      9,
+      9
+     ],
+     "order": 9,
+     "trace": 1
+    },
+    "g14": {
+     "class": "C14",
+     "cycle_type": [
+      9,
+      9,
+      9
+     ],
+     "order": 9,
+     "trace": 1
+    },
+    "g2": {
+     "class": "C14",
+     "cycle_type": [
+      9,
+      9,
+      9
+     ],
+     "order": 9,
+     "trace": 1
+    },
+    "g25": {
+     "class": "C14",
+     "cycle_type": [
+      9,
+      9,
+      9
+     ],
+     "order": 9,
+     "trace": 1
+    },
+    "g26": {
+     "class": "C14",
+     "cycle_type": [
+      9,
+      9,
+      9
+     ],
+     "order": 9,
+     "trace": 1
+    },
+    "g5": {
+     "class": "C14",
+     "cycle_type": [
+      9,
+      9,
+      9
+     ],
+     "order": 9,
+     "trace": 1
+    },
+    "g7": {
+     "class": "C14",
+     "cycle_type": [
+      9,
+      9,
+      9
+     ],
+     "order": 9,
+     "trace": 1
+    },
+    "order": 9,
+    "trace": 1
+   },
+   "C15": {
+    "class": "C15",
+    "cycle_type": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C15",
+     "cycle_type": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      1,
+      1
+     ],
+     "order": 5,
+     "trace": 2
+    },
+    "g14": {
+     "class": "C15",
+     "cycle_type": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      1,
+      1
+     ],
+     "order": 5,
+     "trace": 2
+    },
+    "g2": {
+     "class": "C15",
+     "cycle_type": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      1,
+      1
+     ],
+     "order": 5,
+     "trace": 2
+    },
+    "g25": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g26": {
+     "class": "C15",
+     "cycle_type": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      1,
+      1
+     ],
+     "order": 5,
+     "trace": 2
+    },
+    "g5": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g7": {
+     "class": "C15",
+     "cycle_type": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      1,
+      1
+     ],
+     "order": 5,
+     "trace": 2
+    },
+    "order": 5,
+    "trace": 2
+   },
+   "C16": {
+    "class": "C16",
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C16",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 5
+    },
+    "g14": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g2": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g25": {
+     "class": "C16",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 5
+    },
+    "g26": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g5": {
+     "class": "C16",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 5
+    },
+    "g7": {
+     "class": "C16",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 5
+    },
+    "order": 2,
+    "trace": 5
+   },
+   "C17": {
+    "class": "C17",
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C17",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 1
+    },
+    "g14": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g2": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g25": {
+     "class": "C17",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 1
+    },
+    "g26": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g5": {
+     "class": "C17",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 1
+    },
+    "g7": {
+     "class": "C17",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 1
+    },
+    "order": 2,
+    "trace": 1
+   },
+   "C18": {
+    "class": "C18",
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C18",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g14": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g2": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g25": {
+     "class": "C18",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g26": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g5": {
+     "class": "C18",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g7": {
+     "class": "C18",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "order": 4,
+    "trace": 3
+   },
+   "C19": {
+    "class": "C19",
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1
+    ],
+    "g13": {
+     "class": "C19",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 4,
+     "trace": -1
+    },
+    "g14": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g2": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g25": {
+     "class": "C19",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 4,
+     "trace": -1
+    },
+    "g26": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g5": {
+     "class": "C19",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 4,
+     "trace": -1
+    },
+    "g7": {
+     "class": "C19",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 4,
+     "trace": -1
+    },
+    "order": 4,
+    "trace": -1
+   },
+   "C2": {
+    "class": "C2",
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g14": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g2": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g25": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g26": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g5": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g7": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "order": 2,
+    "trace": 3
+   },
+   "C20": {
+    "class": "C20",
+    "cycle_type": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "g13": {
+     "class": "C20",
+     "cycle_type": [
+      8,
+      8,
+      8,
+      2,
+      1
+     ],
+     "order": 8,
+     "trace": 1
+    },
+    "g14": {
+     "class": "C4",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g2": {
+     "class": "C4",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g25": {
+     "class": "C20",
+     "cycle_type": [
+      8,
+      8,
+      8,
+      2,
+      1
+     ],
+     "order": 8,
+     "trace": 1
+    },
+    "g26": {
+     "class": "C4",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g5": {
+     "class": "C20",
+     "cycle_type": [
+      8,
+      8,
+      8,
+      2,
+      1
+     ],
+     "order": 8,
+     "trace": 1
+    },
+    "g7": {
+     "class": "C20",
+     "cycle_type": [
+      8,
+      8,
+      8,
+      2,
+      1
+     ],
+     "order": 8,
+     "trace": 1
+    },
+    "order": 8,
+    "trace": 1
+   },
+   "C21": {
+    "class": "C21",
+    "cycle_type": [
+     6,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C21",
+     "cycle_type": [
+      6,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g14": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g2": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g25": {
+     "class": "C21",
+     "cycle_type": [
+      6,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g26": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g5": {
+     "class": "C21",
+     "cycle_type": [
+      6,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g7": {
+     "class": "C21",
+     "cycle_type": [
+      6,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "order": 6,
+    "trace": 2
+   },
+   "C22": {
+    "class": "C22",
+    "cycle_type": [
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "g13": {
+     "class": "C22",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 6,
+     "trace": -1
+    },
+    "g14": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g2": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g25": {
+     "class": "C22",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 6,
+     "trace": -1
+    },
+    "g26": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g5": {
+     "class": "C22",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 6,
+     "trace": -1
+    },
+    "g7": {
+     "class": "C22",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 6,
+     "trace": -1
+    },
+    "order": 6,
+    "trace": -1
+   },
+   "C23": {
+    "class": "C23",
+    "cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "g13": {
+     "class": "C23",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 1
+    },
+    "g14": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g2": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g25": {
+     "class": "C23",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 1
+    },
+    "g26": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g5": {
+     "class": "C23",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 1
+    },
+    "g7": {
+     "class": "C23",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      6,
+      3
+     ],
+     "order": 6,
+     "trace": 1
+    },
+    "order": 6,
+    "trace": 1
+   },
+   "C24": {
+    "class": "C24",
+    "cycle_type": [
+     12,
+     6,
+     4,
+     4,
+     1
+    ],
+    "g13": {
+     "class": "C24",
+     "cycle_type": [
+      12,
+      6,
+      4,
+      4,
+      1
+     ],
+     "order": 12,
+     "trace": 2
+    },
+    "g14": {
+     "class": "C8",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 6,
+     "trace": 0
+    },
+    "g2": {
+     "class": "C8",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 6,
+     "trace": 0
+    },
+    "g25": {
+     "class": "C24",
+     "cycle_type": [
+      12,
+      6,
+      4,
+      4,
+      1
+     ],
+     "order": 12,
+     "trace": 2
+    },
+    "g26": {
+     "class": "C8",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 6,
+     "trace": 0
+    },
+    "g5": {
+     "class": "C24",
+     "cycle_type": [
+      12,
+      6,
+      4,
+      4,
+      1
+     ],
+     "order": 12,
+     "trace": 2
+    },
+    "g7": {
+     "class": "C24",
+     "cycle_type": [
+      12,
+      6,
+      4,
+      4,
+      1
+     ],
+     "order": 12,
+     "trace": 2
+    },
+    "order": 12,
+    "trace": 2
+   },
+   "C25": {
+    "class": "C25",
+    "cycle_type": [
+     10,
+     5,
+     5,
+     5,
+     2
+    ],
+    "g13": {
+     "class": "C25",
+     "cycle_type": [
+      10,
+      5,
+      5,
+      5,
+      2
+     ],
+     "order": 10,
+     "trace": 0
+    },
+    "g14": {
+     "class": "C15",
+     "cycle_type": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      1,
+      1
+     ],
+     "order": 5,
+     "trace": 2
+    },
+    "g2": {
+     "class": "C15",
+     "cycle_type": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      1,
+      1
+     ],
+     "order": 5,
+     "trace": 2
+    },
+    "g25": {
+     "class": "C16",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 5
+    },
+    "g26": {
+     "class": "C15",
+     "cycle_type": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      1,
+      1
+     ],
+     "order": 5,
+     "trace": 2
+    },
+    "g5": {
+     "class": "C16",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 5
+    },
+    "g7": {
+     "class": "C25",
+     "cycle_type": [
+      10,
+      5,
+      5,
+      5,
+      2
+     ],
+     "order": 10,
+     "trace": 0
+    },
+    "order": 10,
+    "trace": 0
+   },
+   "C3": {
+    "class": "C3",
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C3",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": -1
+    },
+    "g14": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g2": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g25": {
+     "class": "C3",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": -1
+    },
+    "g26": {
+     "class": "C1",
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 1,
+     "trace": 7
+    },
+    "g5": {
+     "class": "C3",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": -1
+    },
+    "g7": {
+     "class": "C3",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": -1
+    },
+    "order": 2,
+    "trace": -1
+   },
+   "C4": {
+    "class": "C4",
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C4",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g14": {
+     "class": "C3",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": -1
+    },
+    "g2": {
+     "class": "C3",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": -1
+    },
+    "g25": {
+     "class": "C4",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g26": {
+     "class": "C3",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": -1
+    },
+    "g5": {
+     "class": "C4",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "g7": {
+     "class": "C4",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      1,
+      1,
+      1
+     ],
+     "order": 4,
+     "trace": 3
+    },
+    "order": 4,
+    "trace": 3
+   },
+   "C5": {
+    "class": "C5",
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1
+    ],
+    "g13": {
+     "class": "C5",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 4,
+     "trace": 1
+    },
+    "g14": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g2": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g25": {
+     "class": "C5",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 4,
+     "trace": 1
+    },
+    "g26": {
+     "class": "C2",
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 2,
+     "trace": 3
+    },
+    "g5": {
+     "class": "C5",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 4,
+     "trace": 1
+    },
+    "g7": {
+     "class": "C5",
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 4,
+     "trace": 1
+    },
+    "order": 4,
+    "trace": 1
+   },
+   "C6": {
+    "class": "C6",
+    "cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g14": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g2": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g25": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g26": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g5": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g7": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "order": 3,
+    "trace": 4
+   },
+   "C7": {
+    "class": "C7",
+    "cycle_type": [
+     6,
+     6,
+     6,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "g13": {
+     "class": "C7",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g14": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g2": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g25": {
+     "class": "C7",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g26": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g5": {
+     "class": "C7",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "g7": {
+     "class": "C7",
+     "cycle_type": [
+      6,
+      6,
+      6,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": 6,
+     "trace": 2
+    },
+    "order": 6,
+    "trace": 2
+   },
+   "C8": {
+    "class": "C8",
+    "cycle_type": [
+     6,
+     6,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "g13": {
+     "class": "C8",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 6,
+     "trace": 0
+    },
+    "g14": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g2": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g25": {
+     "class": "C8",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 6,
+     "trace": 0
+    },
+    "g26": {
+     "class": "C6",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": 3,
+     "trace": 4
+    },
+    "g5": {
+     "class": "C8",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 6,
+     "trace": 0
+    },
+    "g7": {
+     "class": "C8",
+     "cycle_type": [
+      6,
+      6,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": 6,
+     "trace": 0
+    },
+    "order": 6,
+    "trace": 0
+   },
+   "C9": {
+    "class": "C9",
+    "cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "g13": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g14": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g2": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g25": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g26": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g5": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "g7": {
+     "class": "C9",
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "order": 3,
+     "trace": 1
+    },
+    "order": 3,
+    "trace": 1
+   }
+  },
+  "order_and_moduli": {
+   "25_mod_order_set": [
+    0,
+    1,
+    5,
+    7
+   ],
+   "26_mod_order_set": [
+    0,
+    1,
+    2,
+    6,
+    8
+   ],
+   "g14_equals_g2": true,
+   "g25_equals_g5": true,
+   "g26_equals_g2": true,
+   "orders": {
+    "C1": 1,
+    "C10": 6,
+    "C11": 3,
+    "C12": 6,
+    "C13": 12,
+    "C14": 9,
+    "C15": 5,
+    "C16": 2,
+    "C17": 2,
+    "C18": 4,
+    "C19": 4,
+    "C2": 2,
+    "C20": 8,
+    "C21": 6,
+    "C22": 6,
+    "C23": 6,
+    "C24": 12,
+    "C25": 10,
+    "C3": 2,
+    "C4": 4,
+    "C5": 4,
+    "C6": 3,
+    "C7": 6,
+    "C8": 6,
+    "C9": 3
+   }
+  },
+  "small_q": {
+   "2": {
+    "all_36_match": true,
+    "formula": "5 + 2*t1",
+    "point_histogram": {
+     "1": 1,
+     "11": 2,
+     "13": 1,
+     "15": 1,
+     "3": 3,
+     "5": 8,
+     "7": 11,
+     "9": 9
+    },
+    "source": "direct evaluation of all 36 stored F2 cubic forms at all 15 nonzero F2^4 points"
+   },
+   "4": {
+    "all_36_match": true,
+    "formula": "17 + 4*t2",
+    "point_histogram": {
+     "17": 2,
+     "21": 6,
+     "25": 8,
+     "29": 9,
+     "33": 7,
+     "45": 2,
+     "9": 2
+    },
+    "source": "direct evaluation of the same 36 F2 forms at all 85 points of P^3(F4) over GF(4)=F2[t]/(t^2+t+1)"
+   },
+   "method": "literal g^e partitions checked against every stored per-field partition (all 26 fields) and against the stored Round-31 verifier evidence for the 24 old rows"
+  },
+  "tower_summary": {
+   "n_27_line_orbits": [
+    0,
+    2,
+    2,
+    5,
+    2,
+    15,
+    0,
+    11,
+    4,
+    6,
+    0,
+    24,
+    0,
+    2,
+    4,
+    11,
+    0,
+    17,
+    0,
+    9,
+    2,
+    2,
+    0,
+    30,
+    2,
+    2
+   ],
+   "n_frobenius_classes": [
+    18,
+    10,
+    12,
+    7,
+    17,
+    6,
+    18,
+    6,
+    11,
+    9,
+    18,
+    4,
+    18,
+    10,
+    10,
+    6,
+    18,
+    5,
+    18,
+    6,
+    12,
+    10,
+    18,
+    3,
+    17,
+    10
+   ],
+   "n_rows": 26,
+   "new_rows": {
+    "33554432": {
+     "aut": null,
+     "degree": 25,
+     "invariants_complete": null,
+     "iso_classes_exact": false,
+     "max_points": 1125900141723649,
+     "min_points": 1125899839733761,
+     "n_27_line_orbits": 2,
+     "n_frobenius_classes": 17,
+     "n_iso_classes_lower": 17,
+     "n_iso_classes_upper": 35,
+     "partition_sizes": {
+      "1": 6,
+      "2": 7,
+      "3": 2,
+      "4": 1,
+      "6": 1
+     },
+     "q": 33554432,
+     "t_values": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    "67108864": {
+     "aut": null,
+     "degree": 26,
+     "invariants_complete": null,
+     "iso_classes_exact": false,
+     "max_points": 4503600097132545,
+     "min_points": 4503599493152769,
+     "n_27_line_orbits": 2,
+     "n_frobenius_classes": 10,
+     "n_iso_classes_lower": 10,
+     "n_iso_classes_upper": 25,
+     "partition_sizes": {
+      "2": 4,
+      "3": 1,
+      "4": 3,
+      "6": 1,
+      "7": 1
+     },
+     "q": 67108864,
+     "t_values": [
+      -2,
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    }
+   },
+   "row_mismatches": [],
+   "same_partition_groups": [
+    [
+     2,
+     128,
+     2048,
+     8192,
+     131072,
+     524288,
+     8388608
+    ],
+    [
+     4,
+     16384,
+     4194304,
+     67108864
+    ],
+    [
+     8,
+     2097152
+    ],
+    [
+     32,
+     33554432
+    ],
+    [
+     256,
+     65536
+    ]
+   ],
+   "t_values": {
+    "1024": [
+     -2,
+     0,
+     1,
+     2,
+     3,
+     4,
+     7
+    ],
+    "1048576": [
+     -2,
+     -1,
+     1,
+     4,
+     7
+    ],
+    "128": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "131072": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "16": [
+     -2,
+     -1,
+     1,
+     2,
+     4,
+     7
+    ],
+    "16384": [
+     -2,
+     0,
+     1,
+     2,
+     3,
+     4,
+     7
+    ],
+    "16777216": [
+     -2,
+     2,
+     7
+    ],
+    "2": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "2048": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "2097152": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "256": [
+     -2,
+     1,
+     2,
+     4,
+     7
+    ],
+    "262144": [
+     -1,
+     2,
+     3,
+     7
+    ],
+    "32": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "32768": [
+     -2,
+     -1,
+     1,
+     3,
+     5,
+     7
+    ],
+    "33554432": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "4": [
+     -2,
+     0,
+     1,
+     2,
+     3,
+     4,
+     7
+    ],
+    "4096": [
+     -2,
+     -1,
+     2,
+     7
+    ],
+    "4194304": [
+     -2,
+     0,
+     1,
+     2,
+     3,
+     4,
+     7
+    ],
+    "512": [
+     -1,
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "524288": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "64": [
+     -2,
+     -1,
+     2,
+     3,
+     7
+    ],
+    "65536": [
+     -2,
+     1,
+     2,
+     4,
+     7
+    ],
+    "67108864": [
+     -2,
+     0,
+     1,
+     2,
+     3,
+     4,
+     7
+    ],
+    "8": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "8192": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "8388608": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "upper_bounds": {
+    "1024": 24,
+    "1048576": 21,
+    "128": 36,
+    "131072": 36,
+    "16384": 25,
+    "16777216": 19,
+    "2048": 36,
+    "2097152": 30,
+    "256": 22,
+    "262144": 21,
+    "32768": 29,
+    "33554432": 35,
+    "4096": 19,
+    "4194304": 25,
+    "512": 30,
+    "524288": 36,
+    "65536": 22,
+    "67108864": 25,
+    "8192": 36,
+    "8388608": 36
+   }
+  }
+ },
+ "n_checks": 103,
+ "n_checks_passed": 103,
+ "subject": "Round-32 independent verification: F33554432 (K2981), F67108864 (K2981), 26-field tower_summary (K2977)",
+ "verifier": "verify_f33554432_f67108864_geometry.py"
+}
