@@ -1,0 +1,105 @@
+=== gen_lambdas26 (K2813): Lambda_26 from the e27 kit constants ===
+
+-- regression vs published Lambda_3..Lambda_9 closed forms (K2789/K2791):
+   L3  machine = -0.164400  pub = -0.164400  [PASS]
+   L4  machine = 0.250453673345707394926051847506  pub = 0.250453673345707394926051847506  [PASS]
+   L5  machine = -0.386857378250350492088216469710  pub = -0.386857378250350492088216469710  [PASS]
+   L6  machine = 0.601911691485866762185708012112  pub = 0.601911691485866762185708012112  [PASS]
+   L7  machine = -0.935282469660427273616676302481  pub = -0.935282469660427273616676302481  [PASS]
+   L8  machine = 1.435029465413796279094071906002  pub = 1.435029465413796279094071906002  [PASS]
+   L9  machine = -2.138042050219352230300273731700  pub = -2.138042050219352230300273731700  [PASS]
+   closed-form regression: 7/7 PASS
+
+-- regression vs K2792 published machine values Lambda_10..Lambda_18:
+   L10 mine = 3.003472750635379107109201868298  K2792 = 3.003472750635379107109201868298  [PASS]
+   L11 mine = -3.723530003134269517062193699530  K2792 = -3.723530003134269517062193699530  [PASS]
+   L12 mine = 3.229064700989355163329719289322  K2792 = 3.229064700989355163329719289322  [PASS]
+   L13 mine = 1.541708479247844376658349574427  K2792 = 1.541708479247844376658349574427  [PASS]
+   L14 mine = -18.616976207958579436763102421537  K2792 = -18.616976207958579436763102421537  [PASS]
+   L15 mine = 68.024723882088366622156172525138  K2792 = 68.024723882088366622156172525138  [PASS]
+   L16 mine = -198.180386052609975422456045635045  K2792 = -198.180386052609975422456045635045  [PASS]
+   L17 mine = 523.648359671819662253255955874920  K2792 = 523.648359671819662253255955874920  [PASS]
+   L18 mine = -1311.424015165078799327602609992027  K2792 = -1311.424015165078799327602609992027  [PASS]
+   K2792 machine regression: 9/9 PASS
+
+-- regression vs K2799 machine output Lambda_19 (full prec130 string):
+   L19 mine  common prefix vs K2799 = 129 chars  [PASS]
+
+-- regression vs K2801 machine output Lambda_20 (full prec130 string):
+   L20 mine  common prefix vs K2801 = 132 chars  [PASS]
+
+-- regression vs K2803 machine output Lambda_21 (full prec130 string):
+   L21 mine  common prefix vs K2803 = 131 chars  [PASS]
+
+-- regression vs K2805 machine output Lambda_22 (full prec130 string):
+   L22 mine  common prefix vs K2805 = 132 chars  [PASS]
+
+-- regression vs K2807 machine output Lambda_23 (full prec130 string):
+   L23 mine  common prefix vs K2807 = 131 chars  [PASS]
+
+-- regression vs K2809 machine output Lambda_24 (full prec130 string):
+   L24 mine  common prefix vs K2809 = 132 chars  [PASS]
+
+-- regression vs K2811 machine output Lambda_25 (full prec130 string):
+   L25 mine  = 473940.3962608718552677379083054556778799802262093543450659060932457706704098056438936320522914896676478609972869503360201186638077
+   L25 K2811 = 473940.3962608718552677379083054556778799802262093543450659060932457706704098056438936320522914896676478609972869503360201186638077
+   common prefix = 131 chars  [PASS]
+
+-- NEW: Lambda_26 (prec130, machine):
+   L26 = -1065842.896675273310393095016479492188   [float64-formatted, ~16-digit guarantee, K2792 convention]
+   L26 full prec130 = -1065842.896675273270052316253105163784491513483905223964974323652146841101464340424049296803054803572561490522724534440448212772814
+   K2811 numerical prediction: -1065842.81 (weak, spread rel 1.27e-6,
+     j1=1000/4000 Richardson pair: -1065841.44955790 /
+     -1065842.80602207)
+   machine vs prediction diff = -0.090653  [prediction confirmed]
+   |L26/L25| = 2.2489  [K2811 predicted 2.2489; the decreasing ratio
+    series 2.29 -> 2.2853 -> 2.2701 -> 2.2582 continues (K2795
+    lobe decomposition)]
+   sign of L26 = -  [sign alternation from s = 14 continues]
+
+-- derivative set Lambda_26 needs (survival r+1 <= min(p, 27-p)):
+   r = 0 term of L26: EG'(c0) = -14779.645511397879090509377419948578
+   (the n = 27 first-alive set, exactly the 13 new e27-kit
+   derivatives; EH (p = 27 > s = 26) and e25/e26/e27 (products
+   reach only e24) are NOT needed by the machine route -- e27
+   enters the numerical verifier dbg_lambda26 through d26 = -e27
+   instead, two independent walls):
+   EG'(p=26)  = -14779.6455113978790771401542797705613201718981514
+   EF"(p=25) = 37628.76620742941750863405125990186086284723956212
+   EE3rd(p=24) = -79251.4895099586790446979726620155652508997558103
+   ED4th(p=23) = 135874.5941987435105684688082809794271427908311842
+   EC5th(p=22) = -184197.567509029249579156921128883294610273982783
+   EB6th(p=21) = 187664.7850544385468675251053859263637895564967928
+   EA7th(p=20) = -129450.523739565105556588319843518485670155720736   <-- first SEVEN-order derivative of a
+   two-char letter (EA deg 20) consumed by the machine
+   E8th(p=19) = 42462.07195681563330039933972888703334523684181693
+   J9th(p=18) = 15306.63875684964964639711052110964738571036104789
+   Z10th(p=17) = -23314.0734717706089785767686272538686031688229480
+   Y11th(p=16) = 9835.530063585112021960150929822093849965554360610
+   X12th(p=15) = -1625.14415562330941392615323928841461529123623393
+   W13th(p=14) = 70.76952191590999268384862537873076315627436768937   <-- pre-top #2 (W deg 14; the TRUE TOP
+   W14th is first alive only at n=28=2p, the K2802 general law
+   4th verification point)
+   V13th(p=13) = -4.09005093179267063895405010537025395580188165518   <-- 2nd appearance (TRUE TOP of V, first
+   alive at n=26=2p, consumed at first-alive order by Lambda_25)
+   U12th(p=12) = 1.931664014091976685687111627501984976611753760668   <-- 4th appearance (top at n=24, reused)
+   T11th(p=11) = -0.88076363483745639161981721042664058621635765503   <-- 6th appearance; reused: S10th(p=10) 8th,
+   R9th(p=9) 10th, Q8th(p=8) 12th; top-alive nonzero P7th(p=7)/
+   N6th(p=6).
+   survival rule r+1 <= min(p, 27-p): every derivative L26 needs is
+   alive in the j^-27 equation (e27 kit defines all of them).
+   rung_25(rest_n) = sum_{s=1..26} Lambda_s * e_{n+26-s} is now
+   machine-computable wherever the e-values exist.
+
+-- series structure (L3..L26):
+   signs: - + - + - + - + - + + - + - + - + - + - + - + -
+   |L| ratios: 1.5234 1.5446 1.5559 1.5539 1.5343 1.4899 1.4048 1.2397 0.8672 0.4774 12.0755 3.6539 2.9134 2.6423 2.5044 2.4224 2.3690 2.3319 2.3052 2.2853 2.2701 2.2582 2.2489
+   [L26/L25 = 2.2489; sign of L26 = - -- the sign alternation from
+    s = 14 continues; the decreasing ratio series 2.29 -> 2.31 ->
+    2.29 -> 2.2853 -> 2.2701 -> 2.2582 continues (K2795 lobe
+    decomposition material)]
+
+SUMMARY: L3..L25 regression ALL PASS; L26 = -1065842.896675273310  [PROVED-level derivation,
+  prec130 full digits above; machine generation, K2792 multiset
+  formula, e27 kit (K2812) constants incl. the 13 new derivatives]
+

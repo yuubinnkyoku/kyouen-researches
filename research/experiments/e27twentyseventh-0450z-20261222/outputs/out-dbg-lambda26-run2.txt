@@ -1,0 +1,34 @@
+=== dbg_lambda26 (K2813): numerical T_lo_x verification of Lambda_26 ===
+
+-- sanity anchor: in-process machine Lambda_26 vs published K2813
+   string (gen_lambdas26 run1): common prefix = 132 chars  [PASS]
+
+-- controls (extraction vs published machine values):
+   s=24 j1=250   est = -209867.68567617   machine = -209871.90171162   rel 2.01e-05  [PASS]  (K2809 machine output)
+   s=24 j1=1000  est = -209871.63599572   machine = -209871.90171162   rel 1.27e-06  [PASS]  (K2809 machine output)
+   s=25 j1=250   est = 473930.94591791   machine = 473940.39626087   rel 1.99e-05  [PASS]  (K2811 published prec130 string)
+   s=25 j1=1000  est = 473939.80067059   machine = 473940.39626087   rel 1.26e-06  [PASS]  (K2811 published prec130 string)
+   controls: ALL PASS
+
+-- target s = 26 (published K2813 machine Lambda_26 = -1065842.89667527):
+   j1=250   est = -1065821.79021228   machine = -1065842.89667527   rel 1.98e-05  [PASS]
+   j1=1000  est = -1065841.56557908   machine = -1065842.89667527   rel 1.25e-06  [PASS]
+   j1=4000  est = -1065842.81329337   machine = -1065842.89667527   rel 7.82e-08  [PASS]
+   Lambda_26 numerical check: PASS
+   [d-array through d26 = -e27 (one order deeper than the K2811
+    verifier); the numerical route uses NO multiset formula and NO
+    new derivatives -- an independent wall against gen_lambdas26:
+    the machine route consumes EG'(c0)..W13th(c0), this route
+    consumes e27 itself]
+   K2811 numerical prediction was -1065842.81 (weak, spread rel
+   1.27e-6): the machine value above CONFIRMS it]
+
+-- bonus s = 27 (numerical estimate of Lambda_27; machine value
+   needs EH'(c0) = n=28 grade -- prediction for the e28 kit):
+   j1=1000:  Lambda_27 ~ 2389016.58905463
+   j1=4000:  Lambda_27 ~ 2389019.60335438
+   spread rel = 1.26e-06  [COMPUTED-weak, truncation ~Lambda_29/j^2]
+   [sign: +;  |L27/L26| ~ 2.2414 -- extends the decreasing ratio
+    series 2.2853 -> 2.2701 -> 2.2582 -> 2.2489 -> ...]
+
+DBG-LAMBDA26: PASS
