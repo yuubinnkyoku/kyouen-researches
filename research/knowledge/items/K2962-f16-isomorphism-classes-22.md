@@ -27,7 +27,7 @@ relations:
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/f16_pair_isom_search.py
   role: solver
-  note: "structured F16 search: 2 Eckardt on line + 2 Eckardt on skew line; c1/c0・c3/c2 は 5 Eckardt の残り 3 点座標集合から; c2 は T_{P0} 内の Eckardt 点 R の像が T_{Q0} に入る線形条件で決定; 候補 9 で発見 (1.2 s)"
+  note: "structured F16 search: 2 Eckardt on line + 2 Eckardt on skew line; c1/c0・c3/c2 は 5 Eckardt の残り 3 点座標集合から; c2 は T_{P0} 内の Eckardt 点 R の像が T_{Q0} に入る線形条件 (発見タプルでは退化 ga=gb=0 → c2 15 通り列挙); 候補 9 で発見 (1.2 s)"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/f16_isom_resolution.py
   role: solver
   note: "同型の再検証 (homogeneous 4369 点, 可逆, 全単射) + K2957 の 23 類から 22 類へ合流; 2 点完全性・profile 衝突の確認"
@@ -45,7 +45,10 @@ artifacts:
   note: "F16FINAL/* 3 ゲート"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/verify_f16_final.json
   role: verifier
-  note: "subagent による独立検証"
+  note: "subagent verifyf16final: 62 チェック中 61 合格 (1 件は c2 一意性の記述への指摘 → K2962 修正済み; 同型・22 類・21/22 partition は再現)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/verify_f16_final.py
+  role: verifier
+  note: "subagent の独立検証スクリプト (自前 GF(16), 独自幾何, 同型検証, 時間制限つき)"
 ---
 
 ## 設定
@@ -66,7 +69,9 @@ F16 幾何 (66880, 66882 とも同じ): 369 点、**27 F16 直線**、**45 F16-E
 - **c1/c0**: 直線 ℓ1 の 5 Eckardt 点の座標は {0,∞} ∪ A (|A|=3); M は t→(c1/c0)t と
   作用するので、c1/c0 は A を ℓ1' の A' に写す (r·A=A') もの。同様に c3/c2。
 - **c2**: T_{P0} 内の Eckardt 点 R (ℓ1 上にない) をとる。M(T_{P0})=T_{Q0} なので
-  M(c2)R ∈ T_{Q0}。これは c2 について**線形**条件 (通常 一意に c2 が決まる)。
+  M(c2)R ∈ T_{Q0}。これは c2 について**線形**条件 ga + c2·gb = 0 (必要条件)。
+  **発見したタプルでは ga=gb=0 で条件が恒等 (退化) になり**、c2∈F16* の 15 通りを
+  列挙して c2=9 を発見した (candidate 9)。(条件が非退化なら c2 は一意に決まる。)
 - 列挙: 540 順序付き共線 Eckardt 対 × (16 skew 直線 × 20 順序対)= 最大 172,800 Q タプル。
   検索は**候補 9** で発見 (1.2 s)。
 - **結果**: λ=10, c2=9, r1=3, r2=3, Q=[30,417,2721,273],
@@ -94,7 +99,13 @@ F16 幾何 (66880, 66882 とも同じ): 369 点、**27 F16 直線**、**45 F16-E
 - ゲート `F16FINAL/*` 3 個、テスト `F16FinalIsomorphismTests` 2 個。
 - 同型: homogeneous 4369 点 (bad 0)・可逆・全単射・直線 27/27・Eckardt 45/45。
 - 22 類・2 点完全・profile 衝突 [73248],[73250] を assert。
-- 独立検証 (subagent verifyf16final; verify_f16_final.json) を依頼。
+- 独立検証 (subagent verifyf16final; verify_f16_final.json): 62 チェック中 **61 合格**。
+  同型 (homogeneous 4369 点 bad 0, 逆方向 inverse_bad 0, 可逆, 全単射, 直線 27/27,
+  Eckardt 45/45), search logic (比の法則・基底), GQ(4,2) 幾何, 22 類 (9+13), 21/22
+  partition は再現。
+  1 件の「不合格」は **c2 一意性の記述**への指摘: 発見タプルは ga=gb=0 で線形条件が
+  恒等になり「通常一意」の記述が当てはまらない → 上記の通り修正 (数学的結論は不変)。
+  時間制限のため他 34 代表の profile は保存行から再集計 (立方体からは未再計算)。
 
 ## 限界
 

@@ -45,7 +45,11 @@ K2957 の 23 類・残る候補 1 対 (F4 類 {66880,66881} ~ {66882,66891}) を
 - ゲート `F16FINAL/*` 3 個、テスト `F16FinalIsomorphismTests` 2 個。
 - 同型: homogeneous 4369 点 (bad 0)・可逆・全単射・直線 27/27・Eckardt 45/45。
 - 22 類・9 合流群 + 13 単独・2 点完全・profile 衝突 [73248],[73250] を assert。
-- subagent verifyf16final: `verify_f16_final.py` → `output/verify_f16_final.json`。
+- subagent verifyf16final: `verify_f16_final.py` → `output/verify_f16_final.json`:
+  62 チェック中 **61 合格**。同型 (homogeneous 4369・逆方向・可逆・全単射・直線・Eckardt),
+  search logic, GQ(4,2) 幾何, 22 類, 21/22 partition を再現。1 件の不合格は
+  **c2 一意性の記述**への指摘 (発見タプルは ga=gb=0 で線形条件が恒等) → K2962 の
+  記述を修正 (数学的結論は不変)。時間制限のため他 34 代表の profile は未再計算。
 
 ## 残る問い
 

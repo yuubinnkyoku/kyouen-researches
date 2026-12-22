@@ -2985,6 +2985,49 @@ def gate_f16_isomorphism_classes_final():
             "n_f16_profiles": 21}
 
 
+def gate_verify_f16_final():
+    """Independent verification of the F16 resolution (verify_f16_final.json).
+
+    61 of 62 checks pass; the single failure is a method-description correction
+    (the c2 linear tangent-plane condition is degenerate at the found candidate:
+    ga=gb=0, so c2 is enumerated over 1..15 and c2=9 is candidate 9).  The
+    mathematical result (isomorphism, 22 classes, 21/22 partitions) is confirmed.
+    """
+    import json
+    with open(os.path.join(OUT, "verify_f16_final.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    iso = d["isomorphism"]
+    fc = d["final_classes"]
+    part = d["K2956_partitions"]
+    gate("VERIFYF16FINAL/61_of_62_pass_only_c2_method_wording_rejected",
+         s["n_checks"] == 62 and s["n_failed"] == 1
+         and s["failed"]
+             == ["claim_c2_uniquely_determined_by_linear_tangent_condition"]
+         and s["core_conclusion_verified"] is True
+         and sum(1 for c in d["checks"] if c["ok"]) == 61,
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF16FINAL/isomorphism_and_22_classes_21_22_partitions_reproduced",
+         iso["homogeneous_identity_all_4369"] is True
+         and iso["homogeneous_bad"] == 0
+         and iso["inverse_identity_all_4369"] is True and iso["inverse_bad"] == 0
+         and iso["invertible"] is True and iso["bijection_on_X_F16"] is True
+         and iso["lines_map_bijectively"] is True
+         and iso["Eckardt_map_bijectively"] is True
+         and iso["from"] == 66880 and iso["to"] == 66882 and iso["lambda"] == 10
+         and fc["n_f16_classes"] == 22 and fc["n_merged_groups"] == 9
+         and fc["n_singletons"] == 13
+         and fc["merged_group"] == [66880, 66881, 66882, 66891]
+         and part["class_level_tangent_profile_values"] == 21
+         and part["class_level_two_point_values"] == 22
+         and part["tangent_profile_collision_classes_22"] == [[[73248], [73250]]]
+         and part["tangent_profile_complete_on_22_classes"] is False
+         and part["two_point_complete_on_22_classes"] is True,
+         [fc["n_f16_classes"], fc["n_singletons"]])
+    return {"n_checks": 62, "n_failed": 1, "n_classes": 22,
+            "core_conclusion_verified": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3557,6 +3600,7 @@ def main():
     f32iso_out = gate_f32_isomorphism_classes()
     verifyf32iso_out = gate_verify_f32_iso()
     f16final_out = gate_f16_isomorphism_classes_final()
+    verifyf16final_out = gate_verify_f16_final()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3676,6 +3720,7 @@ def main():
         "f32_isomorphism_classes": f32iso_out,
         "verify_f32_iso": verifyf32iso_out,
         "f16_isomorphism_classes_final": f16final_out,
+        "verify_f16_final": verifyf16final_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

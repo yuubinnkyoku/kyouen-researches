@@ -1,0 +1,957 @@
+{
+ "K2956_partitions": {
+  "class_level_tangent_profile_values": 21,
+  "class_level_two_point_values": 22,
+  "rows": 36,
+  "tangent_profile_collision_classes_22": [
+   [
+    [
+     73248
+    ],
+    [
+     73250
+    ]
+   ]
+  ],
+  "tangent_profile_collision_groups_36": [
+   [
+    66880,
+    66881,
+    66882,
+    66891
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67176,
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    69968,
+    69969
+   ],
+   [
+    73248,
+    73250
+   ]
+  ],
+  "tangent_profile_complete_on_22_classes": false,
+  "tangent_profile_values": 21,
+  "two_point_collision_classes_22": [],
+  "two_point_collision_groups_36": [
+   [
+    66880,
+    66881,
+    66882,
+    66891
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67176,
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    69968,
+    69969
+   ]
+  ],
+  "two_point_complete_on_22_classes": true,
+  "two_point_values": 22
+ },
+ "checks": [
+  {
+   "detail": "own tables: comm/assoc/distrib, 15 inverses, unit; x^4+x+1 bit arithmetic",
+   "name": "field_own_axioms",
+   "ok": true
+  },
+  {
+   "detail": "census.field(16).modulus=[1, 1, 0, 0, 1] (low-first x^4+x+1); all 256 add/mul pairs equal",
+   "name": "field_encoding_matches_census_field16",
+   "ok": true
+  },
+  {
+   "detail": "own enumeration: first nonzero coordinate = 1",
+   "name": "pg316_4369_canonical_points",
+   "ok": true
+  },
+  {
+   "detail": "search JSON result: lambda=10 c2=9 r1=3 r2=3 Q=[30, 417, 2721, 273]",
+   "name": "claimed_lambda_c2_r1_r2_Q_M_values",
+   "ok": true
+  },
+  {
+   "detail": "final JSON isomorphism equals search JSON result",
+   "name": "final_json_carries_same_isomorphism",
+   "ok": true
+  },
+  {
+   "detail": "own Gaussian elimination: M invertible = True",
+   "name": "M_invertible",
+   "ok": true
+  },
+  {
+   "detail": "M*Minv = Minv*M = I",
+   "name": "M_inverse_is_two_sided_inverse",
+   "ok": true
+  },
+  {
+   "detail": "Fval(66882, M p) = 10 * Fval(66880, p) on all 4369 points; bad=0",
+   "name": "homogeneous_identity_all_4369_PG_points",
+   "ok": true
+  },
+  {
+   "detail": "Fval(66880, M^-1 q) = 10^-1 * Fval(66882, q) on all 4369 points; bad=0",
+   "name": "inverse_direction_homogeneous_all_4369_points",
+   "ok": true
+  },
+  {
+   "detail": "|X_S(F16)|=369 |X_T(F16)|=369 |image|=369 image=X_T:True",
+   "name": "bijection_on_X_F16_369_points",
+   "ok": true
+  },
+  {
+   "detail": "S lines=27 T lines=27; distinct target lines=27",
+   "name": "27_F16_lines_map_bijectively_to_27_lines",
+   "ok": true
+  },
+  {
+   "detail": "|Eck_S|=45 |Eck_T|=45 |distinct images in Eck_T|=45",
+   "name": "45_Eckardt_map_bijectively_to_45_Eckardt",
+   "ok": true
+  },
+  {
+   "detail": "66880: 369 pts/27 lines/45 Eckardt; 66882: 369/27/45",
+   "name": "geometry_369_points_27_lines_45_Eckardt",
+   "ok": true
+  },
+  {
+   "detail": "66880 eck/line set=[5]; 66882 set=[5]",
+   "name": "geometry_5_Eckardt_per_line_both",
+   "ok": true
+  },
+  {
+   "detail": "meet-count sets: [10] / [10]",
+   "name": "geometry_each_line_meets_10_others_both",
+   "ok": true
+  },
+  {
+   "detail": "66880: 135/351 intersect, 216 skew; 66882: 135/351",
+   "name": "geometry_135_intersecting_pairs_of_351_and_216_skew",
+   "ok": true
+  },
+  {
+   "detail": "66880 {'5': 216}; 66882 {'5': 216}",
+   "name": "geometry_5_common_transversals_per_skew_pair",
+   "ok": true
+  },
+  {
+   "detail": "66880 [[1, 33, 324], [3, 49, 45]]; 66882 [[1, 33, 324], [3, 49, 45]]; (3,49) set == 3-line set: True/True",
+   "name": "geometry_tangent_profile_matches_K2956",
+   "ok": true
+  },
+  {
+   "detail": "66880 {'1': 12960, '2': 5184, '3': 46080, '17': 3672}; 66882 {'1': 12960, '2': 5184, '3': 46080, '17': 3672}",
+   "name": "geometry_two_point_histogram_matches_K2956",
+   "ok": true
+  },
+  {
+   "detail": "66880 {3: 45, 1: 324}; 66882 {1: 324, 3: 45}",
+   "name": "geometry_line_incidence_324_on_1_line_45_on_3_lines",
+   "ok": true
+  },
+  {
+   "detail": "basis_S={'P0': 7, 'P1': 2065, 'P2': 2, 'P3': 529, 'R': 0}",
+   "name": "basis_indices_match_search_json",
+   "ok": true
+  },
+  {
+   "detail": "det(columns P0..P3) nonzero; rank=4",
+   "name": "basis_is_projective_basis",
+   "ok": true
+  },
+  {
+   "detail": "S lines 7,5 skew; T lines 8,12 skew; all basis pts Eckardt",
+   "name": "basis_is_2_Eckardt_on_line_plus_2_on_skew_line",
+   "ok": true
+  },
+  {
+   "detail": "A1S=[1, 6, 7] A1T=[3, 9, 10] r1=3; r*A1S == A1T: True",
+   "name": "ratio_rule_r1_3_maps_3_point_coordinate_set",
+   "ok": true
+  },
+  {
+   "detail": "A2S=[1, 6, 7] A2T=[3, 9, 10] r2=3; r*A2S == A2T: True",
+   "name": "ratio_rule_r2_3_maps_3_point_coordinate_set",
+   "ok": true
+  },
+  {
+   "detail": "r1 candidates=[3, 9, 10]; r2 candidates=[3, 9, 10]",
+   "name": "ratio_candidate_lists_contain_r1_r2",
+   "ok": true
+  },
+  {
+   "detail": "R=0 point=(0, 0, 0, 1); Eckardt=True; on l1=False; in T_P0=True",
+   "name": "R_is_Eckardt_in_T_P0_not_on_l1",
+   "ok": true
+  },
+  {
+   "detail": "cR=(6, 0, 6, 0)",
+   "name": "cR_are_coordinates_of_R_in_basis",
+   "ok": true
+  },
+  {
+   "detail": "ga=0 gb=0, c2=9: ga + c2*gb = 0",
+   "name": "c2_linear_condition_holds_for_claimed_c2",
+   "ok": true
+  },
+  {
+   "detail": "found Q=(30,417,2721,273), r1=r2=3: ga=0 gb=0; ALL c2 in F16* satisfy the condition (solutions=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]).  R=0 is not isolated: all 8 Eckardt points in T_P0 not on l1 give ga=gb=0 (scratch check).",
+   "name": "c2_linear_condition_degenerate_at_found_tuple",
+   "ok": true
+  },
+  {
+   "detail": "DISCREPANCY WITH CLAIM WORDING: gb=0 so c2 is NOT uniquely determined; ga=gb=0 gives 0=0 for every c2. c2=9 was found by the solver's degenerate branch enumerating c2=1..15 and is candidate 9 (c2=9); the full homogeneous check then verifies it. Search coverage is not lost because all 15 nonzero c2 are tried.",
+   "name": "claim_c2_uniquely_determined_by_linear_tangent_condition",
+   "ok": false
+  },
+  {
+   "detail": "for the found Q tuple the linear condition is vacuous; solver code takes c2list=range(1,16); replay: tested=9, c2=9, so the 9th candidate is c2=9 (earlier 4 Q tuples have ga=0,gb=2 => c2=0 only, excluded as non-invertible).",
+   "name": "c2_degenerate_branch_enumerates_all_15_nonzero_values",
+   "ok": true
+  },
+  {
+   "detail": "C*B^-1 reconstruction equals claimed M: True",
+   "name": "M_reconstructed_from_Q_r1_r2_c2_basis",
+   "ok": true
+  },
+  {
+   "detail": "row grad_T(Q0) * M == 10 * grad_S(P0) (both tangent linear forms); M(T_P0)=T_Q0 hence R in T_P0 => M R in T_Q0",
+   "name": "gradient_identity_gradT_Q0_M_equals_lambda_gradS_P0",
+   "ok": true
+  },
+  {
+   "detail": "grad_T(Q0).M(R)=0",
+   "name": "M_maps_R_into_T_Q0",
+   "ok": true
+  },
+  {
+   "detail": "ordered collinear Eckardt pairs S=540 T=540; skew lines per S line set=[16]; Q tuples bound 540*16*20=172800",
+   "name": "enumeration_ordered_Eckardt_pairs_540_and_16_skew_lines",
+   "ok": true
+  },
+  {
+   "detail": "solver.main() replay in temp dir; error=",
+   "name": "search_replay_ran",
+   "ok": true
+  },
+  {
+   "detail": "n_candidates_tested=9 result.tested=9 found=True",
+   "name": "search_replay_first_found_at_candidate_9",
+   "ok": true
+  },
+  {
+   "detail": "replayed M/lambda/c2/r1/r2/Q equal search JSON",
+   "name": "search_replay_result_matches_claimed_M_lambda_Q_c2_r",
+   "ok": true
+  },
+  {
+   "detail": "tuple_cnt=5 r1_hist={'3': 1} ordered pairs=540/540",
+   "name": "search_replay_counts_tuple_and_r1_histogram",
+   "ok": true
+  },
+  {
+   "detail": "sha256 before==after: True",
+   "name": "search_replay_did_not_modify_repo_search_json",
+   "ok": true
+  },
+  {
+   "detail": "own PTS == f16_base_change_geometry.PTS (needed to read P0..P3,Q,R indices)",
+   "name": "own_PG316_point_order_matches_search_index_convention",
+   "ok": true
+  },
+  {
+   "detail": "own cubic evaluation agrees with f16_base_change_geometry.Fval for both reps",
+   "name": "own_Fval_matches_search_Fval_on_all_4369_points",
+   "ok": true
+  },
+  {
+   "detail": "reps=[66880, 66881, 66882, 66891, 66904, 66912, 66913, 66920, 66921, 67144, 67145, 67176, 67194, 67195, 67920, 67928, 68105, 68109, 68121, 68125, 68169, 68173, 68185, 68189, 69936, 69968, 69969, 70162, 70178, 70179, 70192, 70193, 72226, 73248, 73250, 78091]",
+   "name": "geometry_rows_36_orbits",
+   "ok": true
+  },
+  {
+   "detail": "tangent profile counts sum to n_points; two-point counts sum to C(n,2) for all 36 rows",
+   "name": "K2956_rows_internal_sums",
+   "ok": true
+  },
+  {
+   "detail": "distinct tangent profiles=21; collision sizes={1: 11, 2: 7, 3: 1, 4: 2}",
+   "name": "K2956_tangent_profile_21_values_on_36",
+   "ok": true
+  },
+  {
+   "detail": "distinct two-point values=22; collision sizes={1: 13, 2: 6, 3: 1, 4: 2}",
+   "name": "K2956_two_point_22_values_on_36",
+   "ok": true
+  },
+  {
+   "detail": "f16_base_change_geometry.json: n_distinct tangent=21 two-point=22 splits_73248_73250=True",
+   "name": "K2956_JSON_reports_match",
+   "ok": true
+  },
+  {
+   "detail": "profile constant=True two-point constant=True",
+   "name": "profiles_constant_on_22_final_classes",
+   "ok": true
+  },
+  {
+   "detail": "22 classes -> 22 distinct two-point values",
+   "name": "two_point_invariant_complete_on_22_classes",
+   "ok": true
+  },
+  {
+   "detail": "22 classes -> 21 distinct tangent profile values",
+   "name": "tangent_profile_not_complete_on_22_classes",
+   "ok": true
+  },
+  {
+   "detail": "class-level profile collision groups=[[[73248], [73250]]]",
+   "name": "only_tangent_profile_collision_is_73248_vs_73250",
+   "ok": true
+  },
+  {
+   "detail": "class-level two-point collision groups=[]",
+   "name": "no_two_point_collision_between_final_classes",
+   "ok": true
+  },
+  {
+   "detail": "same profile=True; same two-point=False",
+   "name": "73248_73250_same_profile_different_two_point",
+   "ok": true
+  },
+  {
+   "detail": "classes=23 total=36 cover=True",
+   "name": "K2957_has_23_classes_covering_36_orbits",
+   "ok": true
+  },
+  {
+   "detail": "class(66880)=[66880, 66881] class(66882)=[66882, 66891]",
+   "name": "K2957_open_pair_is_66880_66881_vs_66882_66891",
+   "ok": true
+  },
+  {
+   "detail": "merged pair class=[66880, 66881, 66882, 66891]; final classes=22",
+   "name": "final_22_classes_equal_K2957_merge_of_two_classes",
+   "ok": true
+  },
+  {
+   "detail": "n=22 total=36",
+   "name": "final_classes_22_cover_36_disjoint",
+   "ok": true
+  },
+  {
+   "detail": "K2957: 10 merged + 13 singletons = 23; final: 9 merged + 13 singletons = 22 (10 - 2 + 1 = 9)",
+   "name": "final_classes_9_merged_groups_13_singletons",
+   "ok": true
+  },
+  {
+   "detail": "merged_groups=[[66880, 66881, 66882, 66891], [66912, 66913, 66920, 66921], [67144, 67145], [67176, 67194, 67195], [68105, 68109], [68121, 68125], [68169, 68173], [68185, 68189], [69968, 69969]]",
+   "name": "merged_group_66880_66881_66882_66891_present",
+   "ok": true
+  },
+  {
+   "detail": "all counts/flags in f16_isomorphism_classes_final.json agree with recomputation",
+   "name": "final_JSON_counts_and_flags_consistent",
+   "ok": true
+  },
+  {
+   "detail": "final JSON isomorphism booleans all true, homogeneous_bad=0",
+   "name": "final_JSON_claim_isomorphism_verified_boolean",
+   "ok": true
+  }
+ ],
+ "discrepancies": [
+  {
+   "claim": "c2 is uniquely determined by the linear tangent-plane condition (image of an Eckardt R in T_{P0} not on l1 lies in T_{Q0}); c2=9 from that condition",
+   "impact": "Method wording inaccurate, NOT a gap in the search: the degenerate branch still enumerates all nonzero c2, so the candidate enumeration remains exhaustive. The explicit M, isomorphism, geometry, 22-class count and 21/22 partitions are all independently confirmed.",
+   "observed": "At the found Q=(30,417,2721,273), r1=r2=3: ga=gb=0, so the condition is 0=0 for every c2 in F16*. The same holds for all 8 Eckardt points R in T_{P0} not on l1. The solver's degenerate branch (ga==0 and gb==0) tries c2=1..15; the first 4 Q tuples have ga=0,gb=2 (c2=0 only, excluded), then candidate 9 is c2=9 and passes the full 4369-point check."
+  }
+ ],
+ "elapsed_seconds": 2.35,
+ "f16_geometry": {
+  "66880": {
+   "common_transversals_hist": {
+    "5": 216
+   },
+   "eck_per_line": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "intersecting_pairs": 135,
+   "line_neighbours": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "n_eckardt": 45,
+   "n_lines": 27,
+   "n_points": 369,
+   "skew_pairs": 216,
+   "tangent_profile": [
+    [
+     1,
+     33,
+     324
+    ],
+    [
+     3,
+     49,
+     45
+    ]
+   ],
+   "total_pairs": 351,
+   "two_point": {
+    "1": 12960,
+    "17": 3672,
+    "2": 5184,
+    "3": 46080
+   }
+  },
+  "66882": {
+   "common_transversals_hist": {
+    "5": 216
+   },
+   "eck_per_line": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "intersecting_pairs": 135,
+   "line_neighbours": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "n_eckardt": 45,
+   "n_lines": 27,
+   "n_points": 369,
+   "skew_pairs": 216,
+   "tangent_profile": [
+    [
+     1,
+     33,
+     324
+    ],
+    [
+     3,
+     49,
+     45
+    ]
+   ],
+   "total_pairs": 351,
+   "two_point": {
+    "1": 12960,
+    "17": 3672,
+    "2": 5184,
+    "3": 46080
+   }
+  }
+ },
+ "field": {
+  "add_mul_tables_equal_census_field16": true,
+  "census_field16_modulus": [
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "model": "F2[x]/(x^4+x+1), elements 0..15 = bit vectors low-degree-first"
+ },
+ "final_classes": {
+  "classes": [
+   [
+    66880,
+    66881,
+    66882,
+    66891
+   ],
+   [
+    66904
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67176,
+    67194,
+    67195
+   ],
+   [
+    67920
+   ],
+   [
+    67928
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    69936
+   ],
+   [
+    69968,
+    69969
+   ],
+   [
+    70162
+   ],
+   [
+    70178
+   ],
+   [
+    70179
+   ],
+   [
+    70192
+   ],
+   [
+    70193
+   ],
+   [
+    72226
+   ],
+   [
+    73248
+   ],
+   [
+    73250
+   ],
+   [
+    78091
+   ]
+  ],
+  "conclusion": "22 F16-isomorphism classes = 9 merged groups + 13 singletons; K2957's 23 classes merge exactly the pair [66880,66881] and [66882,66891] into [66880,66881,66882,66891].",
+  "merged_group": [
+   66880,
+   66881,
+   66882,
+   66891
+  ],
+  "merged_groups": [
+   [
+    66880,
+    66881,
+    66882,
+    66891
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67176,
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    69968,
+    69969
+   ]
+  ],
+  "n_K2957_classes": 23,
+  "n_f16_classes": 22,
+  "n_f2_orbits": 36,
+  "n_merged_groups": 9,
+  "n_singletons": 13,
+  "singletons": [
+   [
+    66904
+   ],
+   [
+    67920
+   ],
+   [
+    67928
+   ],
+   [
+    69936
+   ],
+   [
+    70162
+   ],
+   [
+    70178
+   ],
+   [
+    70179
+   ],
+   [
+    70192
+   ],
+   [
+    70193
+   ],
+   [
+    72226
+   ],
+   [
+    73248
+   ],
+   [
+    73250
+   ],
+   [
+    78091
+   ]
+  ]
+ },
+ "generated_by": "subagent verifyf16final",
+ "geometry_seconds": 0.74,
+ "isomorphism": {
+  "Eckardt_map_bijectively": true,
+  "M": [
+   [
+    12,
+    4,
+    10,
+    3
+   ],
+   [
+    0,
+    0,
+    3,
+    14
+   ],
+   [
+    13,
+    13,
+    5,
+    8
+   ],
+   [
+    0,
+    0,
+    8,
+    8
+   ]
+  ],
+  "Q": [
+   30,
+   417,
+   2721,
+   273
+  ],
+  "bijection_on_X_F16": true,
+  "c2": 9,
+  "from": 66880,
+  "homogeneous_bad": 0,
+  "homogeneous_identity_all_4369": true,
+  "inverse_bad": 0,
+  "inverse_identity_all_4369": true,
+  "invertible": true,
+  "lambda": 10,
+  "lines_map_bijectively": true,
+  "n_Eckardt_S": 45,
+  "n_Eckardt_T": 45,
+  "n_lines_S": 27,
+  "n_lines_T": 27,
+  "r1": 3,
+  "r2": 3,
+  "to": 66882
+ },
+ "limitations": [
+  "Time-boxed pass: per-row tangent profiles and two-point histograms for the other 34 reps were NOT re-evaluated from their cubic forms; the K2956 21/22 partition facts were recomputed from the stored 36 geometry rows (with internal sum checks). Geometry of 66880 and 66882 and the isomorphism were computed from scratch.",
+  "The 'candidate 9' count was verified by replaying f16_pair_isom_search.main() with its OUT redirected to a temp directory (solver helpers used for that audit order); all mathematical claims were checked with own arithmetic and own geometry.",
+  "No proof that the 36 F2 orbits exhaust all F16 forms / no F16-Aut computed."
+ ],
+ "script": "verify_f16_final.py",
+ "search_logic": {
+  "A1S": [
+   1,
+   6,
+   7
+  ],
+  "A1T": [
+   3,
+   9,
+   10
+  ],
+  "A2S": [
+   1,
+   6,
+   7
+  ],
+  "A2T": [
+   3,
+   9,
+   10
+  ],
+  "Q_tuple_upper_bound": 172800,
+  "R": 0,
+  "basis_S": [
+   7,
+   2065,
+   2,
+   529
+  ],
+  "basis_is_projective": true,
+  "basis_lines_S": [
+   7,
+   5
+  ],
+  "basis_lines_T": [
+   8,
+   12
+  ],
+  "c2_linear_condition_degenerate": true,
+  "c2_linear_condition_is_necessary": "T_{Q0} linear form is grad_T(Q0); grad_T(Q0) M = lambda grad_S(P0) so M(T_P0)=T_Q0 and R in T_P0 forces M(R) in T_Q0: ga + c2 gb = 0. Necessary: TRUE. It is NOT sufficient to determine c2 at the found tuple: ga=gb=0 gives 0=0; c2=9 came from the exhaustive c2=1..15 branch (candidate 9), then the full check.",
+  "c2_solutions_of_linear_condition": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "c2_uniquely_determined_by_linear_condition": false,
+  "cR": [
+   6,
+   0,
+   6,
+   0
+  ],
+  "ga": 0,
+  "gb": 0,
+  "note": "Any F16-isomorphism mapping the chosen S frame sends the two Eckardt points on l1 to an ordered collinear Eckardt pair on a T line and the two on the skew l2 to an ordered pair on a skew T line; after scaling columns so c0=1, r1=c1/c0 and r2=c3/c2 must satisfy the 3-point coordinate-set ratio rule and c2 the linear tangent-plane equation. The enumeration runs over all 540 T ordered pairs, all 16 skew lines and their 20 ordered pairs, so it covers every isomorphism mapping the S basis.",
+  "ordered_collinear_Eckardt_pairs": [
+   540,
+   540
+  ],
+  "r1_candidates": [
+   3,
+   9,
+   10
+  ],
+  "r2_candidates": [
+   3,
+   9,
+   10
+  ],
+  "replay_first_found_tested": 9,
+  "replay_found": true,
+  "skew_lines_per_line": [
+   16
+  ]
+ },
+ "summary": {
+  "all_checks_passed": false,
+  "core_conclusion_verified": true,
+  "failed": [
+   "claim_c2_uniquely_determined_by_linear_tangent_condition"
+  ],
+  "n_checks": 62,
+  "n_failed": 1,
+  "verdict": "CORE CLAIMS VERIFIED, one method-description discrepancy: the c2 linear tangent-plane condition is degenerate at the found candidate (ga=gb=0); c2=9 is found by exhaustive enumeration of c2=1..15 (candidate 9) and then fully verified. Isomorphism, geometry, search coverage, 22 classes and 21/22 invariant partitions all independently confirmed."
+ },
+ "title": "Independent verification of the round-13 F16-final claims (K2962)"
+}

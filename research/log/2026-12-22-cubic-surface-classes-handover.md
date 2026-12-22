@@ -107,7 +107,7 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (497 個, ~2 分)
+uv run --locked python run.py                  # ゲート (499 個, ~2 分)
 uv run --locked python -m unittest test_sixer   # テスト (272 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
@@ -464,6 +464,7 @@ uv run --locked python -m unittest test_sixer   # テスト (272 個, ~35 秒)
   (唯一の衝突類 [73248], [73250])。
 - 新規: `f16_pair_isom_search.py`, `f16_isom_resolution.py`; 出力
   `output/f16_isom_search_66880_66882.json`, `output/f16_isomorphism_classes_final.json`,
-  `output/verify_f16_final.json`。新ゲート `F16FINAL/*` 3 → **497 ゲート / 272 テスト**。
+  `output/verify_f16_final.json`。新ゲート `F16FINAL/*` 3 + `VERIFYF16FINAL/*` 2 = 5 → **499 ゲート / 272 テスト**。
+  subagent verifyf16final: 62 チェック中 61 合格 (1 件は c2 一意性の記述への指摘 → K2962 修正済み)。
   K2962 追加、K2957 更新。
 - 残る問い: F64 は 6〜21、F128 以降、Aut、twist。
