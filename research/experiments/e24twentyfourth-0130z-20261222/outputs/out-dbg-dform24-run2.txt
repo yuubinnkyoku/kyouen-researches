@@ -1,0 +1,21 @@
+source tokens: 14798   inverted tokens: 14798
+TOKEN-SEQUENCE EXACT MATCH: 14798 tokens
+  feature 'EDc0 * D1'                  (ED'(c0) first alive at d1 (the THIRD two-char letter WITH a prime)): OK
+  feature 'ECcc0 * (D1 ** 2 / 2'       (EC''(c0) first alive at d1^2/2 (two-char letter with a SECOND derivative beyond EB'')): OK
+  feature 'EBccc0 * (D1 ** 3 / 6'      (EB 3rd derivative (the FIRST two-char letter with a THIRD derivative beyond EA3rd)): OK
+  feature 'EAcccc0 * (D1 ** 4 / 24'    (EA 4th derivative (the FIRST two-char letter with the E⁗ prime display)): OK
+  feature 'Eccccc0 * (D1 ** 5 / 120'   (E 5th derivative (superscript-paren display E⁵)): OK
+  feature 'Jcccccc0 * (D1 ** 6 / 720'  (J 6th derivative): OK
+  feature 'Zccccccc0 * (D1 ** 7 / 5040' (Z 7th derivative): OK
+  feature 'Ycccccccc0 * (D1 ** 8 / 40320' (Y 8th derivative): OK
+  feature 'Xccccccccc0 * (D1 ** 9 / 362880' (X 9th derivative): OK
+  feature 'Wcccccccccc0 * (D1 ** 10 / 3628800' (W 10th derivative): OK
+  feature 'Vccccccccccc0 * (D1 ** 11 / 39916800' (V 11th derivative): OK
+  feature 'Ucccccccccccc0 * (D1 ** 12 / 479001600' (U 12th derivative (TRUE TOP of U, first alive at n=24=2p -- the K2802 general law verified at its first two-char-order test point; the highest derivative ever displayed in a D-form)): OK
+  feature 'EE0'                        (EE(c0) bare two-char letter (position 24, 5th application)): OK
+  feature 'Tccccccccccc0'              (T 11th derivative (3rd appearance; TRUE top of T, first alive at n=22=2p)): OK
+  feature 'D1 ** 12'                   (d1^12 exponent-12 multiset): OK
+  feature 'D22'                        (D-index 22 (d22 = -e23, deepest d in the n=24 equation)): OK
+  feature '479001600'                  (denominator 12! (the U12th TRUE-TOP term)): OK
+DBG-DFORM24: PASS
+dform-e24-final.txt written, 145 lines
