@@ -71,7 +71,27 @@ pending). Next unclaimed in the published rank order is u60 rank 107 =
 
 ## Status
 
-- IN PROGRESS (0750z session; k18cal START bracket pending).
+- COMPLETE (0750z session; STOP_AT_WIN terminal 6/60, elapsed 917s,
+  SLICE_END 08:05:10Z). Double WIN terminal (same pattern as the 11172
+  closure): WIN children 826476 (prio 83, dual also serves 26776, first
+  cold-start, legal 74 = battery min) and 826480 (prio 81, single-service,
+  launched pre-marker run-to-completion), both WIN(1) two-impl @15M
+  (826476: gate 4/4 fresh-cold node-exact 3983360, third A/B pair-identical
+  4516057/2686386; 826480: gate 4/4 node-exact 10217969, third A/B
+  pair-identical 12108319/6309465). STOP_FIRST_WIN fired on 826476 at
+  07:57:14Z; 826480 completed after the marker per the pre-marker
+  run-to-completion convention.
+- Cross-battery reproductions: 799986 LOSS(2) node-exact reproduces the
+  published 25487/26776 kit measurement (gate 2232522, third 2514255);
+  815927 LOSS(2) node-exact reproduces the published 26060 kit measurement
+  (gate 2897094, third 3332072). 535040 and 773473 are first cold-start
+  LOSS(2) records.
+- Closure pipeline: k18cal START PASS (07:48:50Z) and END PASS (08:08:54Z),
+  both brackets node-exact on the pins; merge_raw 24 gate rows / 12 third
+  rows; build_verdict 6 rows, 0 mismatch, md5 ad0fbefa2328097cf5090508f07dc570
+  stable across 2 runs (LF); audit 4 PASS + 2 expected terminal signatures
+  (826476/826480 WIN-gate-row/WIN-third-row), REMAINING 54 keys.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch;
-  WIN/LOSS adjudication is the chain owner's only.
+  WIN/LOSS adjudication is the chain owner's only. The 2 WIN(1) rows are
+  adoption-pending scratch measurements, not adjudicated verdicts.
 - 11x11 empty board: UNKNOWN (unchanged).
