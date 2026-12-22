@@ -1,0 +1,33 @@
+completion console (1750z): post-stop in-flight completion of key 760060
+=======================================================================
+
+Context: the STOP_FIRST_WIN marker for WIN child 753380 was written at
+18:22:04Z. Two LOSS keys were still in flight from slice calls launched
+before the marker: 760113 (completed in the slice window at 18:24:35Z)
+and 760060 (third A done at full result, third B pending when the
+295s tool timeout stopped the slice call). This dedicated completion
+run (same engines, same sha pins, same invocation as the slice
+workers; resume-safe per-key raws, no re-computation of completed
+passes) finished 760060's third B pass and wrote its done marker.
+
+Invocation (18:25:39Z):
+  bash scripts/measure_one_23763.sh 760060 1157425104502652928:65540 110
+
+Console (grep -E "ONE_START|LEGAL|GATE|THIRD|KEY_DONE|BATTERY|ESCALATION"
+filtered stdout of the completion invocation; the underlying run prints
+the same UNDICI-EHPA experimental-warning and "# forbidden quadruples:
+95670" banner lines as every engine invocation in this kit):
+
+completing 760060 key=1157425104502652928:65540 legal=110
+ONE_START 760060 18:25:39Z
+LEGAL 760060 derived=110 expected=110 18:25:39Z
+THIRD 760060 B done 18:25:56Z
+KEY_DONE 760060 capres=15000000 res15=2 18:25:56Z
+
+Result: 760060 = 1157425104502652928:65540, LOSS(2) @15M two-impl
+(gate 4/4 fresh-cold node-exact 4,719,947 from the pre-stop slice
+window; third A/B pair-identical 5,518,985 @15M). Post-stop in-flight
+completion disclosed per the 17044 closure convention (495295
+precedent); no measurement after the stop marker was newly launched,
+and the battery remains STOP_AT_WIN terminal 9/61 with 52 keys
+unmeasured (completeness NOT claimed).
