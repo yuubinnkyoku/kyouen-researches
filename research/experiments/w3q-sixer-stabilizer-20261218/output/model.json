@@ -1280,6 +1280,14 @@
   },
   "smooth": true
  },
+ "f4_base_change_geometry": {
+  "n_profiles_distinct": 24,
+  "n_square_classes": 10
+ },
+ "f4_isomorphism_classes": {
+  "n_f4_isomorphism_classes": 25,
+  "n_profiles": 24
+ },
  "f4_second_batch": {
   "batch2_N": 425,
   "combined_chi2": 41.7,
@@ -1293,6 +1301,10 @@
    0.0942,
    0.071
   ]
+ },
+ "f4_two_point_invariant": {
+  "certificate": "73248 != 73250",
+  "n_distinct": 25
  },
  "fast_count": {
   "match_all": true,
@@ -6283,10 +6295,173 @@
    ],
    "gate": "SEP2/residual_groups_5_and_marginals_behaviour",
    "ok": true
+  },
+  {
+   "detail": {
+    "C1": 2,
+    "C11": 2,
+    "C12": 4,
+    "C14": 2,
+    "C15": 4,
+    "C2": 3,
+    "C4": 6,
+    "C6": 7,
+    "C8": 2,
+    "C9": 4
+   },
+   "gate": "F4BASE/36_classes_10_square_classes_partition",
+   "ok": true
+  },
+  {
+   "detail": [
+    24,
+    10
+   ],
+   "gate": "F4BASE/f4_tangent_profiles_24_distinct_10_collisions",
+   "ok": true
+  },
+  {
+   "detail": 13,
+   "gate": "F4BASE/f4_line_incidence_profile_13_distinct",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     3,
+     13,
+     45
+    ]
+   ],
+   "gate": "F4BASE/C16_C17_equal_f4_profile_3_13_45_fermat",
+   "ok": true
+  },
+  {
+   "detail": "1/25920",
+   "gate": "F4BASE/identity_class_mass_argument_1_over_25920",
+   "ok": true
+  },
+  {
+   "detail": [],
+   "gate": "F4BASE/geometry_checks_all_true",
+   "ok": true
+  },
+  {
+   "detail": 25,
+   "gate": "F4ISO/25_f4_classes_9_merged_16_singletons",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     66880,
+     66881
+    ],
+    [
+     66882,
+     66891
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921
+    ],
+    [
+     67144,
+     67145
+    ],
+    [
+     67194,
+     67195
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ]
+   ],
+   "gate": "F4ISO/merged_groups_expected",
+   "ok": true
+  },
+  {
+   "detail": 11,
+   "gate": "F4ISO/11_isomorphisms_verified_lambda_1",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     73248,
+     73250
+    ]
+   ],
+   "gate": "F4ISO/f4_profile_24_values_one_unmerged_collision",
+   "ok": true
+  },
+  {
+   "detail": [
+    303600,
+    490.4
+   ],
+   "gate": "F4ISO/frame_search_exhaustive_counts",
+   "ok": true
+  },
+  {
+   "detail": [
+    25,
+    9
+   ],
+   "gate": "F4PAIR/25_distinct_equals_25_f4_classes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "0": 78,
+    "1": 196,
+    "2": 234,
+    "3": 52,
+    "5": 32,
+    "8": 8
+   },
+   "gate": "F4PAIR/certificate_73248_vs_73250",
+   "ok": true
+  },
+  {
+   "detail": [
+    102,
+    0
+   ],
+   "gate": "VERIFYF4/all_102_checks_passed",
+   "ok": true
+  },
+  {
+   "detail": [
+    25,
+    []
+   ],
+   "gate": "VERIFYF4/partition_25_classes_11_edges_and_no_hole",
+   "ok": true
+  },
+  {
+   "detail": "1/25920",
+   "gate": "VERIFYF4/fermat_mass_1_over_25920_aut_rederived",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 434,
+ "gates_total": 450,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -8787,6 +8962,11 @@
  "verify_f2_iso": {
   "all_passed": true,
   "n_checks": 107
+ },
+ "verify_f4_merge": {
+  "holes_found": [],
+  "n_checks": 102,
+  "n_failed": 0
  },
  "witness_table": {
   "field_counts": {

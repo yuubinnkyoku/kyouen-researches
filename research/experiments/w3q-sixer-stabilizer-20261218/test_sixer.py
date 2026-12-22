@@ -2158,6 +2158,56 @@ class Q2GeometricFingerprintTests(unittest.TestCase):
         self.assertEqual(s["n_orbits_with_split_tritangents"], 8)
 
 
+class F4BaseChangeTests(unittest.TestCase):
+    """F4 base change of the 36 q=2 classes: 25 F4-isomorphism classes (K2953)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f4_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.geo = json.load(fh)
+        with open(os.path.join(HERE, "output", "f4_isomorphism_classes.json"),
+                  encoding="utf-8") as fh:
+            cls.iso = json.load(fh)
+        with open(os.path.join(HERE, "output", "f4_two_point_invariant.json"),
+                  encoding="utf-8") as fh:
+            cls.pairinv = json.load(fh)
+        cls.rows = {r["rep"]: r for r in cls.geo["rows"]}
+
+    def test_square_classes(self):
+        part = {p["square_class"]: p["n_f2_orbits"]
+                for p in self.geo["partition_by_square_class"]}
+        self.assertEqual(part, {"C1": 2, "C2": 3, "C4": 6, "C6": 7, "C8": 2,
+                                "C9": 4, "C11": 2, "C12": 4, "C14": 2, "C15": 4})
+        self.assertEqual(self.geo["f4_tangent_profile"]["n_distinct"], 24)
+
+    def test_merges_and_unmerged(self):
+        self.assertEqual(self.iso["n_f4_isomorphism_classes"], 25)
+        self.assertEqual(self.iso["n_merged_groups"], 9)
+        self.assertEqual(self.iso["n_f4_tangent_profiles"], 24)
+        self.assertEqual(self.iso["unmerged_profile_collisions"], [[73248, 73250]])
+        self.assertTrue(self.iso["checks"]["frame_search_73248_73250_exhaustive"])
+        self.assertEqual(len(self.iso["isomorphisms"]), 11)
+
+    def test_fermat_merge(self):
+        self.assertEqual(self.rows[66880]["tangent_profile_f4"], [[3, 13, 45]])
+        self.assertEqual(self.rows[66881]["tangent_profile_f4"], [[3, 13, 45]])
+        self.assertEqual(self.geo["identity_class_mass_argument"]["mass_at_4"],
+                         "1/25920")
+        self.assertEqual(self.rows[66880]["n_eckardt_f4"], 45)
+        self.assertEqual(self.rows[66880]["n_lines_f4"], 27)
+
+    def test_two_point_invariant(self):
+        self.assertEqual(self.pairinv["n_distinct"], 25)
+        self.assertEqual(self.pairinv["n_collision_groups"], 9)
+        cert = self.pairinv["certificate_73248_vs_73250"]
+        self.assertTrue(cert["distinct"])
+        self.assertEqual(cert["73248"],
+                         {"0": 78, "1": 196, "2": 234, "3": 52, "5": 32, "8": 8})
+        self.assertEqual(cert["73250"],
+                         {"0": 74, "1": 200, "2": 238, "3": 48, "5": 32, "8": 8})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

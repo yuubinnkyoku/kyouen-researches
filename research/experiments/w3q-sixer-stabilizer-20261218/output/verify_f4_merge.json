@@ -1,0 +1,3646 @@
+{
+ "title": "Independent verification of the F2 -> F4 base-change merge (round 4): 11 isomorphisms, 25 classes, frame-search audit, geometry, C1 mass argument",
+ "script": "verify_f4_merge.py",
+ "generated_from": {
+  "f2_isomorphism_classes.json": {
+   "sha256": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac",
+   "bytes": 20300
+  },
+  "field_spectrum.json": {
+   "sha256": "e9c923c6625d56b6c2169e9aac232743fc024e077ac02059a3fe3b739f7e6bb0",
+   "bytes": 90725
+  },
+  "class_power_map.json": {
+   "sha256": "774da2673c3b0f098e14819b33a1f35bf41bb5d14155870492e7f74c39be6a5d",
+   "bytes": 11584
+  },
+  "f4_base_change_geometry.json": {
+   "sha256": "15217092d931b742cb98013c96b1a84b9933d557b52f3cc331056337ae205bc5",
+   "bytes": 21404
+  },
+  "f4_isomorphism_classes.json": {
+   "sha256": "ce8f9f55c6327c29f9ef5390c4f798f90c983a85bf8b1da92b4ae607caaff528",
+   "bytes": 17024
+  },
+  "f4_isom_73248_73250.json": {
+   "sha256": "d01fcad622115be60eaa0457eda3972c037e06ee0fd70a87ec224793dc13edd2",
+   "bytes": 139
+  },
+  "f4_isom_66882_66891.json": {
+   "sha256": "acb1eaa776b0bf78838a18ad76e7cf0daaddd20dc2e4601d7d22cd2a335bbb70",
+   "bytes": 302
+  },
+  "f4_isom_66912_66920.json": {
+   "sha256": "131251efa1f0a68c47118f5fce8a632fd065ccd8dc1b720c7136e0bde01b150f",
+   "bytes": 304
+  }
+ },
+ "environment": {
+  "python": "3.13.12",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seconds": 5.22,
+  "geometry_recompute_seconds": 0.07
+ },
+ "summary": {
+  "all_checks_passed": true,
+  "n_checks": 102,
+  "n_failed": 0,
+  "failed_checks": [],
+  "verdict": "All independently recomputed checks agree with the round-4 claims; no discrepancy found."
+ },
+ "f4_field": {
+  "definition": "F2[w]/(w^2+w+1); elements 0,1,2,3 = 0,1,w,w+1; addition is XOR",
+  "mul_table": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    0,
+    2,
+    3,
+    1
+   ],
+   [
+    0,
+    3,
+    1,
+    2
+   ]
+  ],
+  "inv": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "axioms_checked": true
+ },
+ "pg34": {
+  "n_points": 85,
+  "n_lines": 357,
+  "points_per_line": 5,
+  "lines_through_each_point": 21,
+  "unique_line_through_each_pair_of_points": true,
+  "incidence_total": 1785,
+  "construction": "all 255 nonzero vectors normalised so the first nonzero coordinate is 1; lines are all spans of pairs of points"
+ },
+ "isomorphisms": {
+  "n_reported": 11,
+  "n_verified_unconditionally": 11,
+  "all_invertible": true,
+  "all_polynomial_identity": true,
+  "all_85_points_ok": true,
+  "all_lambda_reproduced": true,
+  "lambdas": [
+   1
+  ],
+  "n_transvections": 9,
+  "n_frame_search": 2,
+  "rows": [
+   {
+    "from": 67194,
+    "to": 67195,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 8,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 68185,
+    "to": 68189,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 7,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 68105,
+    "to": 68109,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 5,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 68169,
+    "to": 68173,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 6,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 67144,
+    "to": 67145,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 5,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 68121,
+    "to": 68125,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 6,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 66912,
+    "to": 66913,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 5,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 66920,
+    "to": 66921,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 6,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 66880,
+    "to": 66881,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 1,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 4,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "transvection x0 -> x0 + 2 xj"
+   },
+   {
+    "from": 66912,
+    "to": 66920,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 2,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 5,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "frame search (exhaustive)"
+   },
+   {
+    "from": 66882,
+    "to": 66891,
+    "lambda_reported": 1,
+    "shape_ok": true,
+    "entries_in_F4": true,
+    "det": 2,
+    "invertible": true,
+    "lambda_from_polynomial": 1,
+    "polynomial_identity": true,
+    "n_polynomial_monomials_T": 5,
+    "n_points_checked": 85,
+    "n_point_mismatches": 0,
+    "all_85_points_ok": true,
+    "evaluation_lambdas": [
+     1
+    ],
+    "lambda_consistent_at_all_points": true,
+    "verified_unconditionally": true,
+    "method_reported": "frame search (exhaustive)"
+   }
+  ],
+  "reported_verified_all_85_points_flags": [
+   {
+    "pair": [
+     66882,
+     66891
+    ],
+    "reported_verified_all_85_points": true,
+    "recomputed_all_85_points_ok": true,
+    "agree": true
+   },
+   {
+    "pair": [
+     66912,
+     66920
+    ],
+    "reported_verified_all_85_points": true,
+    "recomputed_all_85_points_ok": true,
+    "agree": true
+   }
+  ],
+  "summary_all_85_flag_reported": true
+ },
+ "partition": {
+  "n_f2_orbits": 36,
+  "n_isomorphism_edges": 11,
+  "edges_forest": true,
+  "cycle_edges": [],
+  "n_recomputed_f4_classes": 25,
+  "component_size_histogram": {
+   "1": 16,
+   "2": 8,
+   "4": 1
+  },
+  "n_merged_groups": 9,
+  "n_singletons": 16,
+  "singletons": [
+   66904,
+   67176,
+   67920,
+   67928,
+   69936,
+   69968,
+   69969,
+   70162,
+   70178,
+   70179,
+   70192,
+   70193,
+   72226,
+   73248,
+   73250,
+   78091
+  ],
+  "merged_groups": [
+   {
+    "members": [
+     66880,
+     66881
+    ],
+    "classes_f2": [
+     "C16",
+     "C17"
+    ],
+    "aut_f2": [
+     720,
+     48
+    ]
+   },
+   {
+    "members": [
+     66882,
+     66891
+    ],
+    "classes_f2": [
+     "C18",
+     "C19"
+    ],
+    "aut_f2": [
+     16,
+     48
+    ]
+   },
+   {
+    "members": [
+     66912,
+     66913,
+     66920,
+     66921
+    ],
+    "classes_f2": [
+     "C6",
+     "C7",
+     "C7",
+     "C8"
+    ],
+    "aut_f2": [
+     12,
+     12,
+     4,
+     4
+    ]
+   },
+   {
+    "members": [
+     67144,
+     67145
+    ],
+    "classes_f2": [
+     "C22",
+     "C23"
+    ],
+    "aut_f2": [
+     18,
+     6
+    ]
+   },
+   {
+    "members": [
+     67194,
+     67195
+    ],
+    "classes_f2": [
+     "C12",
+     "C11"
+    ],
+    "aut_f2": [
+     24,
+     24
+    ]
+   },
+   {
+    "members": [
+     68105,
+     68109
+    ],
+    "classes_f2": [
+     "C20",
+     "C20"
+    ],
+    "aut_f2": [
+     2,
+     2
+    ]
+   },
+   {
+    "members": [
+     68121,
+     68125
+    ],
+    "classes_f2": [
+     "C7",
+     "C8"
+    ],
+    "aut_f2": [
+     2,
+     2
+    ]
+   },
+   {
+    "members": [
+     68169,
+     68173
+    ],
+    "classes_f2": [
+     "C23",
+     "C22"
+    ],
+    "aut_f2": [
+     2,
+     2
+    ]
+   },
+   {
+    "members": [
+     68185,
+     68189
+    ],
+    "classes_f2": [
+     "C13",
+     "C13"
+    ],
+    "aut_f2": [
+     2,
+     2
+    ]
+   }
+  ],
+  "reported_f4_classes_match": true,
+  "reported_merged_groups_match": true,
+  "n_f4_tangent_profiles": 24,
+  "profile_group_size_histogram": {
+   "1": 14,
+   "2": 9,
+   "4": 1
+  },
+  "n_collision_groups": 10,
+  "collision_groups": [
+   [
+    66880,
+    66881
+   ],
+   [
+    66882,
+    66891
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    73248,
+    73250
+   ]
+  ],
+  "collision_groups_match_reported": true,
+  "profile_class_count_histogram": {
+   "1": 23,
+   "2": 1
+  },
+  "profile_groups_splitting_into_multiple_f4_classes": [
+   [
+    73248,
+    73250
+   ]
+  ],
+  "only_split_profile_group_is_73248_73250": true,
+  "every_f4_class_lies_in_one_profile_group": true,
+  "reported_unmerged_profile_collisions": [
+   [
+    73248,
+    73250
+   ]
+  ],
+  "square_class_partition": {
+   "n_square_classes": 10,
+   "sizes": {
+    "C1": 2,
+    "C2": 3,
+    "C4": 6,
+    "C6": 7,
+    "C8": 2,
+    "C9": 4,
+    "C11": 2,
+    "C12": 4,
+    "C14": 2,
+    "C15": 4
+   },
+   "groups": {
+    "C1": [
+     66880,
+     66881
+    ],
+    "C2": [
+     66882,
+     66891,
+     67920
+    ],
+    "C4": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ],
+    "C6": [
+     66912,
+     66913,
+     66920,
+     66921,
+     68121,
+     68125,
+     69968
+    ],
+    "C9": [
+     67144,
+     67145,
+     68169,
+     68173
+    ],
+    "C12": [
+     67176,
+     68185,
+     68189,
+     70178
+    ],
+    "C11": [
+     67194,
+     67195
+    ],
+    "C15": [
+     69936,
+     70162,
+     73248,
+     73250
+    ],
+    "C8": [
+     69969,
+     70179
+    ],
+    "C14": [
+     70193,
+     72226
+    ]
+   },
+   "matches_reported": true
+  }
+ },
+ "geometry": {
+  "method": "enumerated all 85 points of PG(3,4) and all 357 lines from scratch; xpts = zeros of the form; xlines = lines all of whose 5 points vanish; tangent plane at p = kernel of the formal gradient (non-zero on all F4-points); profile = multiset over xpts of (#xlines in T_p, #xpts in T_p)",
+  "n_reps_recomputed": 36,
+  "mismatches_vs_reported": {
+   "n_points_f4": [],
+   "n_lines_f4": [],
+   "n_eckardt_f4": [],
+   "tangent_profile_f4": [],
+   "line_incidence_profile_f4": []
+  },
+  "all_36_match_reported": true,
+  "points_eq_17_plus_4_t2_all_36": true,
+  "lines_eq_1cycles_plus_2_twocycles_all_36": true,
+  "eckardt_equals_(3,13)_count_all_36": true,
+  "tangent_plane_sizes": true,
+  "named_reps": {
+   "66880": {
+    "rep": 66880,
+    "class_f2": "C16",
+    "aut_f2": 720,
+    "square_class_f4": "C1",
+    "t_prefix": [
+     5,
+     7,
+     5,
+     7
+    ],
+    "t2": 7,
+    "cycle_type_27": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "expected_points_17_plus_4_t2": 45,
+    "recomputed_n_points_f4": 45,
+    "reported_n_points_f4": 45,
+    "points_agree": true,
+    "expected_lines_1cycles_plus_2_twocycles": 27,
+    "recomputed_n_lines_f4": 27,
+    "reported_n_lines_f4": 27,
+    "lines_agree": true,
+    "recomputed_n_eckardt_f4": 45,
+    "reported_n_eckardt_f4": 45,
+    "eckardt_agree": true,
+    "recomputed_tangent_profile_f4": [
+     [
+      3,
+      13,
+      45
+     ]
+    ],
+    "reported_tangent_profile_f4": [
+     [
+      3,
+      13,
+      45
+     ]
+    ],
+    "tangent_profile_agree": true,
+    "recomputed_line_incidence_profile_f4": {
+     "3": 45
+    },
+    "reported_line_incidence_profile_f4": {
+     "3": 45
+    },
+    "line_incidence_profile_agree": true
+   },
+   "66881": {
+    "rep": 66881,
+    "class_f2": "C17",
+    "aut_f2": 48,
+    "square_class_f4": "C1",
+    "t_prefix": [
+     1,
+     7,
+     1,
+     7
+    ],
+    "t2": 7,
+    "cycle_type_27": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "expected_points_17_plus_4_t2": 45,
+    "recomputed_n_points_f4": 45,
+    "reported_n_points_f4": 45,
+    "points_agree": true,
+    "expected_lines_1cycles_plus_2_twocycles": 27,
+    "recomputed_n_lines_f4": 27,
+    "reported_n_lines_f4": 27,
+    "lines_agree": true,
+    "recomputed_n_eckardt_f4": 45,
+    "reported_n_eckardt_f4": 45,
+    "eckardt_agree": true,
+    "recomputed_tangent_profile_f4": [
+     [
+      3,
+      13,
+      45
+     ]
+    ],
+    "reported_tangent_profile_f4": [
+     [
+      3,
+      13,
+      45
+     ]
+    ],
+    "tangent_profile_agree": true,
+    "recomputed_line_incidence_profile_f4": {
+     "3": 45
+    },
+    "reported_line_incidence_profile_f4": {
+     "3": 45
+    },
+    "line_incidence_profile_agree": true
+   },
+   "73248": {
+    "rep": 73248,
+    "class_f2": "C15",
+    "aut_f2": 1,
+    "square_class_f4": "C15",
+    "t_prefix": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "t2": 2,
+    "cycle_type_27": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     1,
+     1
+    ],
+    "expected_points_17_plus_4_t2": 25,
+    "recomputed_n_points_f4": 25,
+    "reported_n_points_f4": 25,
+    "points_agree": true,
+    "expected_lines_1cycles_plus_2_twocycles": 2,
+    "recomputed_n_lines_f4": 2,
+    "reported_n_lines_f4": 2,
+    "lines_agree": true,
+    "recomputed_n_eckardt_f4": 0,
+    "reported_n_eckardt_f4": 0,
+    "eckardt_agree": true,
+    "recomputed_tangent_profile_f4": [
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      5,
+      6
+     ],
+     [
+      0,
+      6,
+      4
+     ],
+     [
+      1,
+      8,
+      8
+     ],
+     [
+      1,
+      9,
+      2
+     ]
+    ],
+    "reported_tangent_profile_f4": [
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      5,
+      6
+     ],
+     [
+      0,
+      6,
+      4
+     ],
+     [
+      1,
+      8,
+      8
+     ],
+     [
+      1,
+      9,
+      2
+     ]
+    ],
+    "tangent_profile_agree": true,
+    "recomputed_line_incidence_profile_f4": {
+     "0": 15,
+     "1": 10
+    },
+    "reported_line_incidence_profile_f4": {
+     "0": 15,
+     "1": 10
+    },
+    "line_incidence_profile_agree": true
+   },
+   "73250": {
+    "rep": 73250,
+    "class_f2": "C25",
+    "aut_f2": 1,
+    "square_class_f4": "C15",
+    "t_prefix": [
+     0,
+     2,
+     0,
+     2
+    ],
+    "t2": 2,
+    "cycle_type_27": [
+     10,
+     5,
+     5,
+     5,
+     2
+    ],
+    "expected_points_17_plus_4_t2": 25,
+    "recomputed_n_points_f4": 25,
+    "reported_n_points_f4": 25,
+    "points_agree": true,
+    "expected_lines_1cycles_plus_2_twocycles": 2,
+    "recomputed_n_lines_f4": 2,
+    "reported_n_lines_f4": 2,
+    "lines_agree": true,
+    "recomputed_n_eckardt_f4": 0,
+    "reported_n_eckardt_f4": 0,
+    "eckardt_agree": true,
+    "recomputed_tangent_profile_f4": [
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      5,
+      6
+     ],
+     [
+      0,
+      6,
+      4
+     ],
+     [
+      1,
+      8,
+      8
+     ],
+     [
+      1,
+      9,
+      2
+     ]
+    ],
+    "reported_tangent_profile_f4": [
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      5,
+      6
+     ],
+     [
+      0,
+      6,
+      4
+     ],
+     [
+      1,
+      8,
+      8
+     ],
+     [
+      1,
+      9,
+      2
+     ]
+    ],
+    "tangent_profile_agree": true,
+    "recomputed_line_incidence_profile_f4": {
+     "0": 15,
+     "1": 10
+    },
+    "reported_line_incidence_profile_f4": {
+     "0": 15,
+     "1": 10
+    },
+    "line_incidence_profile_agree": true
+   },
+   "66912": {
+    "rep": 66912,
+    "class_f2": "C6",
+    "aut_f2": 12,
+    "square_class_f4": "C6",
+    "t_prefix": [
+     4,
+     4,
+     7,
+     4
+    ],
+    "t2": 4,
+    "cycle_type_27": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "expected_points_17_plus_4_t2": 33,
+    "recomputed_n_points_f4": 33,
+    "reported_n_points_f4": 33,
+    "points_agree": true,
+    "expected_lines_1cycles_plus_2_twocycles": 9,
+    "recomputed_n_lines_f4": 9,
+    "reported_n_lines_f4": 9,
+    "lines_agree": true,
+    "recomputed_n_eckardt_f4": 4,
+    "reported_n_eckardt_f4": 4,
+    "eckardt_agree": true,
+    "recomputed_tangent_profile_f4": [
+     [
+      0,
+      4,
+      2
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      1,
+      9,
+      9
+     ],
+     [
+      3,
+      12,
+      6
+     ],
+     [
+      3,
+      13,
+      4
+     ]
+    ],
+    "reported_tangent_profile_f4": [
+     [
+      0,
+      4,
+      2
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      1,
+      9,
+      9
+     ],
+     [
+      3,
+      12,
+      6
+     ],
+     [
+      3,
+      13,
+      4
+     ]
+    ],
+    "tangent_profile_agree": true,
+    "recomputed_line_incidence_profile_f4": {
+     "0": 2,
+     "1": 21,
+     "2": 6,
+     "3": 4
+    },
+    "reported_line_incidence_profile_f4": {
+     "0": 2,
+     "1": 21,
+     "2": 6,
+     "3": 4
+    },
+    "line_incidence_profile_agree": true
+   }
+  },
+  "all_36_recomputed": [
+   {
+    "rep": 66880,
+    "class_f2": "C16",
+    "square_class_f4": "C1",
+    "n_points_f4": 45,
+    "n_lines_f4": 27,
+    "n_eckardt_f4": 45,
+    "tangent_profile_f4": [
+     [
+      3,
+      13,
+      45
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "3": 45
+    }
+   },
+   {
+    "rep": 66881,
+    "class_f2": "C17",
+    "square_class_f4": "C1",
+    "n_points_f4": 45,
+    "n_lines_f4": 27,
+    "n_eckardt_f4": 45,
+    "tangent_profile_f4": [
+     [
+      3,
+      13,
+      45
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "3": 45
+    }
+   },
+   {
+    "rep": 66882,
+    "class_f2": "C18",
+    "square_class_f4": "C2",
+    "n_points_f4": 29,
+    "n_lines_f4": 7,
+    "n_eckardt_f4": 3,
+    "tangent_profile_f4": [
+     [
+      1,
+      5,
+      2
+     ],
+     [
+      1,
+      9,
+      24
+     ],
+     [
+      3,
+      13,
+      3
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "1": 26,
+     "3": 3
+    }
+   },
+   {
+    "rep": 66891,
+    "class_f2": "C19",
+    "square_class_f4": "C2",
+    "n_points_f4": 29,
+    "n_lines_f4": 7,
+    "n_eckardt_f4": 3,
+    "tangent_profile_f4": [
+     [
+      1,
+      5,
+      2
+     ],
+     [
+      1,
+      9,
+      24
+     ],
+     [
+      3,
+      13,
+      3
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "1": 26,
+     "3": 3
+    }
+   },
+   {
+    "rep": 66904,
+    "class_f2": "C20",
+    "square_class_f4": "C4",
+    "n_points_f4": 29,
+    "n_lines_f4": 3,
+    "n_eckardt_f4": 1,
+    "tangent_profile_f4": [
+     [
+      0,
+      5,
+      16
+     ],
+     [
+      1,
+      9,
+      12
+     ],
+     [
+      3,
+      13,
+      1
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 16,
+     "1": 12,
+     "3": 1
+    }
+   },
+   {
+    "rep": 66912,
+    "class_f2": "C6",
+    "square_class_f4": "C6",
+    "n_points_f4": 33,
+    "n_lines_f4": 9,
+    "n_eckardt_f4": 4,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      2
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      1,
+      9,
+      9
+     ],
+     [
+      3,
+      12,
+      6
+     ],
+     [
+      3,
+      13,
+      4
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 2,
+     "1": 21,
+     "2": 6,
+     "3": 4
+    }
+   },
+   {
+    "rep": 66913,
+    "class_f2": "C7",
+    "square_class_f4": "C6",
+    "n_points_f4": 33,
+    "n_lines_f4": 9,
+    "n_eckardt_f4": 4,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      2
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      1,
+      9,
+      9
+     ],
+     [
+      3,
+      12,
+      6
+     ],
+     [
+      3,
+      13,
+      4
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 2,
+     "1": 21,
+     "2": 6,
+     "3": 4
+    }
+   },
+   {
+    "rep": 66920,
+    "class_f2": "C7",
+    "square_class_f4": "C6",
+    "n_points_f4": 33,
+    "n_lines_f4": 9,
+    "n_eckardt_f4": 4,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      2
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      1,
+      9,
+      9
+     ],
+     [
+      3,
+      12,
+      6
+     ],
+     [
+      3,
+      13,
+      4
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 2,
+     "1": 21,
+     "2": 6,
+     "3": 4
+    }
+   },
+   {
+    "rep": 66921,
+    "class_f2": "C8",
+    "square_class_f4": "C6",
+    "n_points_f4": 33,
+    "n_lines_f4": 9,
+    "n_eckardt_f4": 4,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      2
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      1,
+      9,
+      9
+     ],
+     [
+      3,
+      12,
+      6
+     ],
+     [
+      3,
+      13,
+      4
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 2,
+     "1": 21,
+     "2": 6,
+     "3": 4
+    }
+   },
+   {
+    "rep": 67144,
+    "class_f2": "C22",
+    "square_class_f4": "C9",
+    "n_points_f4": 21,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      0,
+      5,
+      18
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 21
+    }
+   },
+   {
+    "rep": 67145,
+    "class_f2": "C23",
+    "square_class_f4": "C9",
+    "n_points_f4": 21,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      3
+     ],
+     [
+      0,
+      5,
+      18
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 21
+    }
+   },
+   {
+    "rep": 67176,
+    "class_f2": "C13",
+    "square_class_f4": "C12",
+    "n_points_f4": 25,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      4,
+      24
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 25
+    }
+   },
+   {
+    "rep": 67194,
+    "class_f2": "C12",
+    "square_class_f4": "C11",
+    "n_points_f4": 9,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      4,
+      8
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 9
+    }
+   },
+   {
+    "rep": 67195,
+    "class_f2": "C11",
+    "square_class_f4": "C11",
+    "n_points_f4": 9,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      4,
+      8
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 9
+    }
+   },
+   {
+    "rep": 67920,
+    "class_f2": "C18",
+    "square_class_f4": "C2",
+    "n_points_f4": 29,
+    "n_lines_f4": 7,
+    "n_eckardt_f4": 1,
+    "tangent_profile_f4": [
+     [
+      1,
+      6,
+      2
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      1,
+      9,
+      8
+     ],
+     [
+      3,
+      12,
+      6
+     ],
+     [
+      3,
+      13,
+      1
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 2,
+     "1": 20,
+     "2": 6,
+     "3": 1
+    }
+   },
+   {
+    "rep": 67928,
+    "class_f2": "C20",
+    "square_class_f4": "C4",
+    "n_points_f4": 29,
+    "n_lines_f4": 3,
+    "n_eckardt_f4": 1,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      2
+     ],
+     [
+      0,
+      5,
+      4
+     ],
+     [
+      0,
+      6,
+      10
+     ],
+     [
+      1,
+      8,
+      8
+     ],
+     [
+      1,
+      9,
+      4
+     ],
+     [
+      3,
+      13,
+      1
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 16,
+     "1": 12,
+     "3": 1
+    }
+   },
+   {
+    "rep": 68105,
+    "class_f2": "C20",
+    "square_class_f4": "C4",
+    "n_points_f4": 29,
+    "n_lines_f4": 3,
+    "n_eckardt_f4": 1,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      9
+     ],
+     [
+      0,
+      5,
+      7
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      3,
+      13,
+      1
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 16,
+     "1": 12,
+     "3": 1
+    }
+   },
+   {
+    "rep": 68109,
+    "class_f2": "C20",
+    "square_class_f4": "C4",
+    "n_points_f4": 29,
+    "n_lines_f4": 3,
+    "n_eckardt_f4": 1,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      9
+     ],
+     [
+      0,
+      5,
+      7
+     ],
+     [
+      1,
+      8,
+      12
+     ],
+     [
+      3,
+      13,
+      1
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 16,
+     "1": 12,
+     "3": 1
+    }
+   },
+   {
+    "rep": 68121,
+    "class_f2": "C7",
+    "square_class_f4": "C6",
+    "n_points_f4": 33,
+    "n_lines_f4": 9,
+    "n_eckardt_f4": 1,
+    "tangent_profile_f4": [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      0,
+      6,
+      4
+     ],
+     [
+      1,
+      8,
+      6
+     ],
+     [
+      1,
+      9,
+      6
+     ],
+     [
+      3,
+      12,
+      15
+     ],
+     [
+      3,
+      13,
+      1
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 5,
+     "1": 12,
+     "2": 15,
+     "3": 1
+    }
+   },
+   {
+    "rep": 68125,
+    "class_f2": "C8",
+    "square_class_f4": "C6",
+    "n_points_f4": 33,
+    "n_lines_f4": 9,
+    "n_eckardt_f4": 1,
+    "tangent_profile_f4": [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      0,
+      6,
+      4
+     ],
+     [
+      1,
+      8,
+      6
+     ],
+     [
+      1,
+      9,
+      6
+     ],
+     [
+      3,
+      12,
+      15
+     ],
+     [
+      3,
+      13,
+      1
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 5,
+     "1": 12,
+     "2": 15,
+     "3": 1
+    }
+   },
+   {
+    "rep": 68169,
+    "class_f2": "C23",
+    "square_class_f4": "C9",
+    "n_points_f4": 21,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      4,
+      3
+     ],
+     [
+      0,
+      5,
+      7
+     ],
+     [
+      0,
+      6,
+      10
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 21
+    }
+   },
+   {
+    "rep": 68173,
+    "class_f2": "C22",
+    "square_class_f4": "C9",
+    "n_points_f4": 21,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      4,
+      3
+     ],
+     [
+      0,
+      5,
+      7
+     ],
+     [
+      0,
+      6,
+      10
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 21
+    }
+   },
+   {
+    "rep": 68185,
+    "class_f2": "C13",
+    "square_class_f4": "C12",
+    "n_points_f4": 25,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      4,
+      7
+     ],
+     [
+      0,
+      5,
+      7
+     ],
+     [
+      0,
+      6,
+      10
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 25
+    }
+   },
+   {
+    "rep": 68189,
+    "class_f2": "C13",
+    "square_class_f4": "C12",
+    "n_points_f4": 25,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      4,
+      7
+     ],
+     [
+      0,
+      5,
+      7
+     ],
+     [
+      0,
+      6,
+      10
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 25
+    }
+   },
+   {
+    "rep": 69936,
+    "class_f2": "C15",
+    "square_class_f4": "C15",
+    "n_points_f4": 25,
+    "n_lines_f4": 2,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      4
+     ],
+     [
+      0,
+      5,
+      3
+     ],
+     [
+      0,
+      6,
+      8
+     ],
+     [
+      1,
+      8,
+      4
+     ],
+     [
+      1,
+      9,
+      6
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 15,
+     "1": 10
+    }
+   },
+   {
+    "rep": 69968,
+    "class_f2": "C21",
+    "square_class_f4": "C6",
+    "n_points_f4": 33,
+    "n_lines_f4": 9,
+    "n_eckardt_f4": 6,
+    "tangent_profile_f4": [
+     [
+      1,
+      9,
+      27
+     ],
+     [
+      3,
+      13,
+      6
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "1": 27,
+     "3": 6
+    }
+   },
+   {
+    "rep": 69969,
+    "class_f2": "C24",
+    "square_class_f4": "C8",
+    "n_points_f4": 17,
+    "n_lines_f4": 1,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      5,
+      12
+     ],
+     [
+      1,
+      5,
+      2
+     ],
+     [
+      1,
+      9,
+      3
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 12,
+     "1": 5
+    }
+   },
+   {
+    "rep": 70162,
+    "class_f2": "C25",
+    "square_class_f4": "C15",
+    "n_points_f4": 25,
+    "n_lines_f4": 2,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      5,
+      15
+     ],
+     [
+      1,
+      9,
+      10
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 15,
+     "1": 10
+    }
+   },
+   {
+    "rep": 70178,
+    "class_f2": "C13",
+    "square_class_f4": "C12",
+    "n_points_f4": 25,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      6
+     ],
+     [
+      0,
+      5,
+      5
+     ],
+     [
+      0,
+      6,
+      14
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 25
+    }
+   },
+   {
+    "rep": 70179,
+    "class_f2": "C24",
+    "square_class_f4": "C8",
+    "n_points_f4": 17,
+    "n_lines_f4": 1,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      6
+     ],
+     [
+      0,
+      5,
+      4
+     ],
+     [
+      1,
+      6,
+      2
+     ],
+     [
+      1,
+      8,
+      4
+     ],
+     [
+      1,
+      9,
+      1
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 12,
+     "1": 5
+    }
+   },
+   {
+    "rep": 70192,
+    "class_f2": "C20",
+    "square_class_f4": "C4",
+    "n_points_f4": 29,
+    "n_lines_f4": 3,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      5,
+      2
+     ],
+     [
+      0,
+      6,
+      10
+     ],
+     [
+      1,
+      8,
+      6
+     ],
+     [
+      1,
+      9,
+      3
+     ],
+     [
+      3,
+      12,
+      3
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 17,
+     "1": 9,
+     "2": 3
+    }
+   },
+   {
+    "rep": 70193,
+    "class_f2": "C14",
+    "square_class_f4": "C14",
+    "n_points_f4": 21,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      14
+     ],
+     [
+      0,
+      5,
+      5
+     ],
+     [
+      0,
+      6,
+      2
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 21
+    }
+   },
+   {
+    "rep": 72226,
+    "class_f2": "C14",
+    "square_class_f4": "C14",
+    "n_points_f4": 21,
+    "n_lines_f4": 0,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      5,
+      8
+     ],
+     [
+      0,
+      6,
+      8
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 21
+    }
+   },
+   {
+    "rep": 73248,
+    "class_f2": "C15",
+    "square_class_f4": "C15",
+    "n_points_f4": 25,
+    "n_lines_f4": 2,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      5,
+      6
+     ],
+     [
+      0,
+      6,
+      4
+     ],
+     [
+      1,
+      8,
+      8
+     ],
+     [
+      1,
+      9,
+      2
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 15,
+     "1": 10
+    }
+   },
+   {
+    "rep": 73250,
+    "class_f2": "C25",
+    "square_class_f4": "C15",
+    "n_points_f4": 25,
+    "n_lines_f4": 2,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      0,
+      5,
+      6
+     ],
+     [
+      0,
+      6,
+      4
+     ],
+     [
+      1,
+      8,
+      8
+     ],
+     [
+      1,
+      9,
+      2
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 15,
+     "1": 10
+    }
+   },
+   {
+    "rep": 78091,
+    "class_f2": "C20",
+    "square_class_f4": "C4",
+    "n_points_f4": 29,
+    "n_lines_f4": 3,
+    "n_eckardt_f4": 0,
+    "tangent_profile_f4": [
+     [
+      0,
+      4,
+      2
+     ],
+     [
+      0,
+      5,
+      5
+     ],
+     [
+      0,
+      6,
+      10
+     ],
+     [
+      1,
+      8,
+      6
+     ],
+     [
+      1,
+      9,
+      3
+     ],
+     [
+      3,
+      12,
+      3
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "0": 17,
+     "1": 9,
+     "2": 3
+    }
+   }
+  ]
+ },
+ "exhaustiveness_audit": {
+  "pair": [
+   73248,
+   73250
+  ],
+  "reported_search_json": {
+   "found": false,
+   "n_candidates": 1023840,
+   "n_q_tuples": 303600,
+   "pair": [
+    73248,
+    73250
+   ],
+   "seconds": 490.4,
+   "timeout": false
+  },
+  "n_q_tuples_expected": 303600,
+  "reconstructed_original_basis_P": {
+   "indices": [
+    0,
+    1,
+    10,
+    21
+   ],
+   "points": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ]
+   ],
+   "det": 1
+  },
+  "reconstructed_independent_variant_basis_P2": {
+   "indices": [
+    64,
+    73,
+    76,
+    83
+   ],
+   "points": [
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     3,
+     1,
+     0
+    ],
+    [
+     1,
+     3,
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     3,
+     2
+    ]
+   ]
+  },
+  "first_3_filter_points": [
+   [
+    0,
+    0,
+    1,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    0,
+    1,
+    3
+   ]
+  ],
+  "counts": {
+   "n_4_subsets_of_XT": 12650,
+   "n_independent_4_subsets_of_XT": 9528,
+   "n_ordered_4_tuples_of_XT": 303600,
+   "n_independent_ordered_4_tuples_of_XT": 228672,
+   "n_diagonal_scalings_per_tuple": 81,
+   "n_independent_tuple_scaling_pairs": 18522432,
+   "n_candidates_reported": 1023840
+  },
+  "evaluation_ranks": {
+   "all_85_points": 20,
+   "XS_25_points": 19,
+   "XT_25_points": 19,
+   "interpretation": "rank 20 on 85 points => evaluation of cubics is injective; rank 19 on the 25 F4-points of either surface => the cubics vanishing there are exactly the multiples of the surface form."
+  },
+  "code_audit": {
+   "source_file": "f4_isom_search.py",
+   "method": "frame search: choose basis P0..P3 of F4^4 inside X_S(F4); enumerate ordered independent 4-tuples Q0..Q3 of X_T(F4) and diagonals c_i in F4*; M = [c_i Q_i] [P_i]^{-1}.",
+   "coverage_argument": [
+    "Every F4-linear isomorphism of smooth cubic surfaces is induced by a matrix M in GL4(F4) (anticanonical embedding), and the map searched is T(Mx) = lambda S(x).",
+    "For any such M, the images Q_i = M(P_i) of the ordered basis P of F4^4 are four distinct linearly independent points of X_T(F4); M is determined by them. After normalising each Q_i to the canonical representative in build_pg34, M(P_i) = c_i Q_i with a unique c_i in F4* = {1,2,3}; the tuple (c_0..c_3) is one of the 81 DIAGS.",
+    "Conversely, every enumerated (Q,c) with Q independent gives an invertible M = Qm diag(c) Pinv, hence a map in PGL4(F4). So the enumeration is a (3-to-1, because global scalar c gives c^3=1 and T(cMx)=T(Mx)) cover of all PGL4(F4) maps in the searched form; it is exhaustive, with no missing transformation.",
+    "The 3-point filter is necessary for an isomorphism (it maps X_S(F4) into X_T(F4)), so it cannot discard a true isomorphism; the final coefficient check T(Mx) ~ S(x) is exactly the isomorphism condition. All found isomorphisms are additionally evaluated on all 85 points."
+   ],
+   "line_references": {
+    "basis_P_first_rank4_combination": "f4_isom_search.py:208-214",
+    "rest_and_first_3_filter_points": "f4_isom_search.py:217-220",
+    "DIAGS_81_scalings": "f4_isom_search.py:221",
+    "permutations_over_XT": "f4_isom_search.py:225",
+    "rank4_skip_dependent_Q": "f4_isom_search.py:231-232",
+    "M_eq_Q_diag_c_Pinv": "f4_isom_search.py:245-246",
+    "polynomial_check_and_all85": "f4_isom_search.py:247-262",
+    "completion_return": "f4_isom_search.py:264-265",
+    "timeout_only_at_multiples_of_20000": "f4_isom_search.py:227-229"
+   },
+   "n_q_tuples_semantics": "nQ counts every ordered 4-tuple of distinct points of X_T(F4) visited (303600 = 25P4), including the 74,928 dependent tuples skipped by rank4; the 81 scalings are tried on the 228,672 independent ones.",
+   "timeout_argument": "The only early return is the timeout branch (nQ a multiple of 20000 and elapsed > max_seconds); a found map returns found=true. The JSON has found=false, timeout=false and nQ=303600 = 25P4, i.e. the loop ran to its natural end. seconds=490.4 < default 900.",
+   "no_holes_found": true,
+   "caveats": [
+    "n_q_tuples in the JSON is the number of permutations tried, not the number of independent bases (228,672) on which scalings are tried.",
+    "DIAGS has 81 = 3*27 entries; the factor 3 is redundant (global scalar) but harmless. The independent C++ mode_b uses only c0=1 (27).",
+    "The search relies on the standard fact that every isomorphism of smooth cubic surfaces is induced by a projective linear map; this is not an extra restriction (anticanonical embedding is canonical)."
+   ]
+  },
+  "known_isomorphisms_in_enumeration_form": [
+   {
+    "from": 67194,
+    "to": 67195,
+    "c": [
+     2,
+     2,
+     2,
+     1
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 68185,
+    "to": 68189,
+    "c": [
+     2,
+     2,
+     3,
+     1
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 68105,
+    "to": 68109,
+    "c": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 68169,
+    "to": 68173,
+    "c": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 67144,
+    "to": 67145,
+    "c": [
+     2,
+     1,
+     2,
+     2
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 68121,
+    "to": 68125,
+    "c": [
+     2,
+     2,
+     2,
+     1
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 66912,
+    "to": 66913,
+    "c": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 66920,
+    "to": 66921,
+    "c": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 66880,
+    "to": 66881,
+    "c": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 66912,
+    "to": 66920,
+    "c": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   },
+   {
+    "from": 66882,
+    "to": 66891,
+    "c": [
+     1,
+     3,
+     2,
+     2
+    ],
+    "Q_points_on_XT": true,
+    "Q_independent": true,
+    "reconstructed_M_equals_reported": true,
+    "in_enumeration_form": true
+   }
+  ],
+  "spot_check": {
+   "n_sampled": 20,
+   "all_form_ok": true,
+   "all_invertible": true,
+   "all_same_under_global_scalar": true,
+   "all_actually_Q_on_XT": true
+  },
+  "embedded_cpp_rerun": {
+   "skipped": false,
+   "language": "C++17",
+   "compiler": "C:\\msys64\\ucrt64\\bin\\g++.EXE",
+   "source_sha256": "1971a4dd39572f597db6c21520aba952ea298dd12df58d0dd859b4ea9352ab18",
+   "temporary_directory_cleaned": true,
+   "modes": {
+    "mode_a": {
+     "n_q_tuples": 303600,
+     "n_independent": 228672,
+     "n_candidates": 1023840,
+     "n_found": 0,
+     "seconds": 0.758
+    },
+    "mode_b": {
+     "n_q_tuples": 303600,
+     "n_independent": 228672,
+     "n_candidates": 0,
+     "n_found": 0,
+     "seconds": 0.222
+    }
+   },
+   "negative_pair_stdout": "pair 73248 73250 nX_S 25 nX_T 25\nmode_a n_q_tuples=303600 n_independent=228672 n_candidates=1023840 n_found=0 seconds=0.758\nmode_b n_q_tuples=303600 n_independent=228672 n_candidates=0 n_found=0 seconds=0.222",
+   "positive_control_stdout": "pair 66880 66881 nX_S 45 nX_T 45\nmode_b n_q_tuples=933 n_independent=703 n_candidates=1 n_found=1 seconds=0.030\nmode_b found_lambda=1 found_M=1,0,0,2,2,2,3,1,2,3,2,1,0,3,3,1",
+   "positive_control": {
+    "n_q_tuples": 933,
+    "n_independent": 703,
+    "n_candidates": 1,
+    "n_found": 1,
+    "seconds": 0.03,
+    "found_M": [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     [
+      2,
+      2,
+      3,
+      1
+     ],
+     [
+      2,
+      3,
+      2,
+      1
+     ],
+     [
+      0,
+      3,
+      3,
+      1
+     ]
+    ],
+    "found_lambda": 1,
+    "verified_with_python_checker": {
+     "from": 66880,
+     "to": 66881,
+     "lambda_reported": 1,
+     "shape_ok": true,
+     "entries_in_F4": true,
+     "det": 1,
+     "invertible": true,
+     "lambda_from_polynomial": 1,
+     "polynomial_identity": true,
+     "n_polynomial_monomials_T": 4,
+     "n_points_checked": 85,
+     "n_point_mismatches": 0,
+     "all_85_points_ok": true,
+     "evaluation_lambdas": [
+      1
+     ],
+     "lambda_consistent_at_all_points": true,
+     "verified_unconditionally": true
+    }
+   }
+  },
+  "cpp_rerun_checks": {
+   "mode_a_n_q_tuples_match_303600": true,
+   "mode_a_n_independent_match_228672": true,
+   "mode_a_n_candidates_match_1023840": true,
+   "mode_a_n_found_is_0": true,
+   "mode_b_n_q_tuples_match_303600": true,
+   "mode_b_n_independent_match_228672": true,
+   "mode_b_n_found_is_0": true
+  },
+  "holes_found": [],
+  "conclusion": "No hole found in the frame-search exhaustiveness argument. The JSON's found=false/timeout=false/n_q_tuples=303600 is consistent with a complete run over all 25P4 ordered tuples; the embedded independent C++17 rerun (different arithmetic, different basis/filter in mode_b) finds no isomorphism either."
+ },
+ "mass_argument": {
+  "class": "C1",
+  "c1_table_row": {
+   "size": 1,
+   "P_at_4": 2,
+   "order": 1,
+   "trace": 7,
+   "t_prefix": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "cycle_type_27": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "mass_formula": "sum_{F4-isomorphism classes [S] in C} 1/|Aut_F4(S)| = sum_{orbits in C} 1/|Aut_F2| (at q=2) = |C| P_C(q) / 51840",
+  "identity_mass_computation": {
+   "formula": "|C1| * P_C1(4) / 51840 = 1 * 2 / 51840",
+   "exact": "1/25920",
+   "float": 3.8580246913580246e-05,
+   "equals_1_over_25920": true
+  },
+  "normalization_51840": {
+   "51840_is_order_of_W(E6)": true,
+   "sum_C_size_P_C(4)": 13271040,
+   "sum_C_size_P_C(4)_expected": 13271040,
+   "total_mass_q4": "256/1",
+   "q2_mass_identity_from_36_orbits": [
+    {
+     "class": "C1",
+     "mass_from_orbits": "0/1",
+     "expected": "0/1",
+     "ok": true
+    },
+    {
+     "class": "C2",
+     "mass_from_orbits": "0/1",
+     "expected": "0/1",
+     "ok": true
+    },
+    {
+     "class": "C3",
+     "mass_from_orbits": "0/1",
+     "expected": "0/1",
+     "ok": true
+    },
+    {
+     "class": "C4",
+     "mass_from_orbits": "0/1",
+     "expected": "0/1",
+     "ok": true
+    },
+    {
+     "class": "C5",
+     "mass_from_orbits": "0/1",
+     "expected": "0/1",
+     "ok": true
+    },
+    {
+     "class": "C6",
+     "mass_from_orbits": "1/12",
+     "expected": "1/12",
+     "ok": true
+    },
+    {
+     "class": "C7",
+     "mass_from_orbits": "5/6",
+     "expected": "5/6",
+     "ok": true
+    },
+    {
+     "class": "C8",
+     "mass_from_orbits": "3/4",
+     "expected": "3/4",
+     "ok": true
+    },
+    {
+     "class": "C9",
+     "mass_from_orbits": "0/1",
+     "expected": "0/1",
+     "ok": true
+    },
+    {
+     "class": "C10",
+     "mass_from_orbits": "0/1",
+     "expected": "0/1",
+     "ok": true
+    },
+    {
+     "class": "C11",
+     "mass_from_orbits": "1/24",
+     "expected": "1/24",
+     "ok": true
+    },
+    {
+     "class": "C12",
+     "mass_from_orbits": "1/24",
+     "expected": "1/24",
+     "ok": true
+    },
+    {
+     "class": "C13",
+     "mass_from_orbits": "9/4",
+     "expected": "9/4",
+     "ok": true
+    },
+    {
+     "class": "C14",
+     "mass_from_orbits": "2/1",
+     "expected": "2/1",
+     "ok": true
+    },
+    {
+     "class": "C15",
+     "mass_from_orbits": "2/1",
+     "expected": "2/1",
+     "ok": true
+    },
+    {
+     "class": "C16",
+     "mass_from_orbits": "1/720",
+     "expected": "1/720",
+     "ok": true
+    },
+    {
+     "class": "C17",
+     "mass_from_orbits": "1/48",
+     "expected": "1/48",
+     "ok": true
+    },
+    {
+     "class": "C18",
+     "mass_from_orbits": "9/16",
+     "expected": "9/16",
+     "ok": true
+    },
+    {
+     "class": "C19",
+     "mass_from_orbits": "1/48",
+     "expected": "1/48",
+     "ok": true
+    },
+    {
+     "class": "C20",
+     "mass_from_orbits": "15/4",
+     "expected": "15/4",
+     "ok": true
+    },
+    {
+     "class": "C21",
+     "mass_from_orbits": "1/18",
+     "expected": "1/18",
+     "ok": true
+    },
+    {
+     "class": "C22",
+     "mass_from_orbits": "5/9",
+     "expected": "5/9",
+     "ok": true
+    },
+    {
+     "class": "C23",
+     "mass_from_orbits": "2/3",
+     "expected": "2/3",
+     "ok": true
+    },
+    {
+     "class": "C24",
+     "mass_from_orbits": "7/6",
+     "expected": "7/6",
+     "ok": true
+    },
+    {
+     "class": "C25",
+     "mass_from_orbits": "6/5",
+     "expected": "6/5",
+     "ok": true
+    }
+   ],
+   "q2_mass_identity_all_ok": true,
+   "q2_total_mass": "16/1",
+   "pgl4_2_order": 20160,
+   "pgl4_4_order": 987033600,
+   "n_forms_C1_at_q4": 38080,
+   "n_forms_C1_at_q4_expected": 38080
+  },
+  "fermat_over_F4": {
+   "form": "x0^3+x1^3+x2^3+x3^3 = x^T x^(2) (Hermitian form over F4)",
+   "bitmask": 524809,
+   "f2_class_from_f2_smooth_forms_txt": "C17",
+   "f4_geometry": {
+    "n_points_f4": 45,
+    "n_lines_f4": 27,
+    "n_eckardt_f4": 45,
+    "tangent_profile_f4": [
+     [
+      3,
+      13,
+      45
+     ]
+    ],
+    "line_incidence_profile_f4": {
+     "3": 45
+    }
+   },
+   "f4_geometry_equals_66880_66881": true,
+   "f4_frobenius_class_is_C1": "all 27 lines are F4-rational, so Frob4 fixes all 27 lines and is the identity of W(E6) (faithful on the 27 lines); C1 is the identity class (order 1, 27-line cycle type 1^27). Also Fermat over F2 is in C17 and C17^2 = C1.",
+   "all_27_lines_F4_rational": true
+  },
+  "aut_F4_fermat": {
+   "derivation": [
+    "F = x^T x^(2) is Hermitian; for M in GL4(F4), F(Mx) = x^T (M^T M^(2)) x^(2).",
+    "Any automorphism of a smooth cubic surface is induced by a projective linear map, so F(Mx) = lambda F(x) for all x.",
+    "Two Hermitian forms with the same values on F4^4 have the same matrix (evaluation map on the 16-dim F2-space of Hermitian matrices is injective, rank 16 checked). Hence M^T M^(2) = lambda I.",
+    "h(v,v) in F2 for all v, so lambda = h(v1,v1) in F2* = {1}; M in U4(2). Conversely every M in U4(2) preserves F.",
+    "|U4(2)| = 2^6*(2+1)(4-1)(8+1)(16-1) = 77760, confirmed by explicitly counting ordered orthonormal bases over F4.",
+    "The scalar subgroup has order 3 and acts trivially on PG(3,4), and |U4(2)|/3 = 25920 = |PGU4(2)| = |PSU4(2)|."
+   ],
+   "u4_2_order_counted": 77760,
+   "u4_2_order_formula": 77760,
+   "scalar_subgroup_order": 3,
+   "aut_f4_order": 25920,
+   "hermitian_evaluation_rank": 16,
+   "hermitian_diagonal_value_histogram": {
+    "0": 136,
+    "1": 120
+   }
+  },
+  "conclusion": "mass(C1, q=4) = 1/25920 = 1/|Aut_F4(Fermat)|. Fermat is an F4-class in C1 (all 27 lines F4-rational -> Frobenius identity -> C1), so its class already contributes the whole mass 1/25920. Since every F4-isomorphism class has positive mass 1/|Aut_F4(S)|, C1 consists of exactly one F4-isomorphism class, namely the Fermat class. The base changes of C16 and C17 both lie in C1 (C16^2 = C17^2 = C1, both order 2), hence are both F4-isomorphic to Fermat and to each other. An explicit transvection x0 -> x0 + 2 x3 realises 66880 -> 66881."
+ },
+ "reported_claims_cross_check": {
+  "n_f2_orbits_36": true,
+  "n_f4_isomorphism_classes_25": true,
+  "n_merged_groups_9": true,
+  "n_singletons_16": true,
+  "n_f4_tangent_profiles_24": true,
+  "profile_histogram_matches": true,
+  "unmerged_collisions_73248_73250": true,
+  "isomorphisms_11": true,
+  "reported_checks_all_true": true,
+  "reported_checks": {
+   "25_f4_classes_vs_24_profiles": true,
+   "all_36_orbits_covered": true,
+   "all_found_isomorphisms_verified_all_85_points": true,
+   "f2_subclass_within_same_square_class": true,
+   "frame_search_73248_73250_exhaustive": true,
+   "profile_constant_inside_each_f4_class": true,
+   "unique_unmerged_profile_collision_is_73248_73250": true
+  },
+  "recomputed_equivalents": {
+   "all_found_isomorphisms_verified_all_85_points": true,
+   "all_36_orbits_covered": true,
+   "f2_subclass_within_same_square_class": true,
+   "profile_constant_inside_each_f4_class": true,
+   "25_f4_classes_vs_24_profiles": true,
+   "unique_unmerged_profile_collision_is_73248_73250": true,
+   "frame_search_73248_73250_exhaustive": true
+  }
+ },
+ "checks": [
+  {
+   "name": "field.F4_axioms",
+   "ok": true,
+   "detail": "F4 = F2[w]/(w^2+w+1); addition XOR, multiplication from bit table"
+  },
+  {
+   "name": "pg34.85_points_357_lines",
+   "ok": true
+  },
+  {
+   "name": "pg34.each_line_has_5_points",
+   "ok": true
+  },
+  {
+   "name": "pg34.each_point_on_21_lines",
+   "ok": true
+  },
+  {
+   "name": "pg34.unique_line_through_each_point_pair",
+   "ok": true
+  },
+  {
+   "name": "monomials.20_degree3",
+   "ok": true
+  },
+  {
+   "name": "monomials.rep_bits_match_rep_coefficients_all_36",
+   "ok": true
+  },
+  {
+   "name": "geometry.all_36_match_reported.n_points_f4",
+   "ok": true
+  },
+  {
+   "name": "geometry.all_36_match_reported.n_lines_f4",
+   "ok": true
+  },
+  {
+   "name": "geometry.all_36_match_reported.n_eckardt_f4",
+   "ok": true
+  },
+  {
+   "name": "geometry.all_36_match_reported.tangent_profile_f4",
+   "ok": true
+  },
+  {
+   "name": "geometry.all_36_match_reported.line_incidence_profile_f4",
+   "ok": true
+  },
+  {
+   "name": "geometry.points_eq_17_plus_4_t2_all_36",
+   "ok": true
+  },
+  {
+   "name": "geometry.lines_eq_1cycles_plus_2_twocycles_all_36",
+   "ok": true
+  },
+  {
+   "name": "geometry.eckardt_equals_(3,13)_count_all_36",
+   "ok": true
+  },
+  {
+   "name": "geometry.all_tangent_planes_have_21_points_all_36",
+   "ok": true
+  },
+  {
+   "name": "geometry.gradient_nonzero_and_orthogonal_all_36",
+   "ok": true
+  },
+  {
+   "name": "geometry.class_f2_matches_f2_isomorphism_classes",
+   "ok": true
+  },
+  {
+   "name": "geometry.aut_f2_matches_f2_isomorphism_classes",
+   "ok": true
+  },
+  {
+   "name": "geometry.square_class_f4_eq_power_map_square",
+   "ok": true
+  },
+  {
+   "name": "geometry.square_class_partition_10_classes_sizes",
+   "ok": true,
+   "detail": {
+    "C1": 2,
+    "C2": 3,
+    "C4": 6,
+    "C6": 7,
+    "C8": 2,
+    "C9": 4,
+    "C11": 2,
+    "C12": 4,
+    "C14": 2,
+    "C15": 4
+   }
+  },
+  {
+   "name": "geometry.square_class_partition_matches_reported",
+   "ok": true
+  },
+  {
+   "name": "geometry.n_points_and_lines_constant_within_square_class",
+   "ok": true
+  },
+  {
+   "name": "geometry.square_partition_has_10_classes",
+   "ok": true
+  },
+  {
+   "name": "iso.count_is_11",
+   "ok": true,
+   "detail": 11
+  },
+  {
+   "name": "iso.all_invertible",
+   "ok": true
+  },
+  {
+   "name": "iso.all_polynomial_identity_T(Mx)=lambda*S(x)",
+   "ok": true
+  },
+  {
+   "name": "iso.all_85_point_evaluations_ok",
+   "ok": true
+  },
+  {
+   "name": "iso.all_lambda_reproduced",
+   "ok": true
+  },
+  {
+   "name": "iso.endpoints_are_36_reps",
+   "ok": true
+  },
+  {
+   "name": "iso.no_self_loop_or_duplicate_edge",
+   "ok": true
+  },
+  {
+   "name": "iso.all_pairs_share_recomputed_geometry",
+   "ok": true
+  },
+  {
+   "name": "iso.transvection_matrices_have_declared_x0_form",
+   "ok": true
+  },
+  {
+   "name": "iso.frame_search_count_2",
+   "ok": true
+  },
+  {
+   "name": "iso.reported_verified_all_85_points_flags_agree",
+   "ok": true,
+   "detail": [
+    {
+     "pair": [
+      66882,
+      66891
+     ],
+     "reported_verified_all_85_points": true,
+     "recomputed_all_85_points_ok": true,
+     "agree": true
+    },
+    {
+     "pair": [
+      66912,
+      66920
+     ],
+     "reported_verified_all_85_points": true,
+     "recomputed_all_85_points_ok": true,
+     "agree": true
+    }
+   ]
+  },
+  {
+   "name": "iso.summary_flag_all_found_isomorphisms_verified_true",
+   "ok": true,
+   "detail": {
+    "reported_flag": true
+   }
+  },
+  {
+   "name": "partition.n_classes_is_25",
+   "ok": true,
+   "detail": 25
+  },
+  {
+   "name": "partition.all_36_reps_covered_once",
+   "ok": true
+  },
+  {
+   "name": "partition.n_merged_groups_is_9",
+   "ok": true,
+   "detail": 9
+  },
+  {
+   "name": "partition.n_singletons_is_16",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "name": "partition.component_size_histogram__1x16__2x8__4x1",
+   "ok": true,
+   "detail": {
+    "2": 8,
+    "1": 16,
+    "4": 1
+   }
+  },
+  {
+   "name": "partition.edges_form_forest_(11_edges_reduce_36_to_25)",
+   "ok": true,
+   "detail": {
+    "cycle_edges": []
+   }
+  },
+  {
+   "name": "partition.components_match_reported_f4_isomorphism_classes",
+   "ok": true
+  },
+  {
+   "name": "partition.merged_groups_match_reported",
+   "ok": true
+  },
+  {
+   "name": "partition.reported_merged_group_class_and_aut_data_match",
+   "ok": true
+  },
+  {
+   "name": "partition.reported_class_fields_match_recomputed",
+   "ok": true
+  },
+  {
+   "name": "partition.n_f4_tangent_profiles_is_24",
+   "ok": true,
+   "detail": 24
+  },
+  {
+   "name": "partition.profile_group_size_histogram__1x14__2x9__4x1",
+   "ok": true,
+   "detail": {
+    "2": 9,
+    "1": 14,
+    "4": 1
+   }
+  },
+  {
+   "name": "partition.n_profile_collision_groups_is_10",
+   "ok": true,
+   "detail": 10
+  },
+  {
+   "name": "partition.profile_collision_groups_match_reported",
+   "ok": true
+  },
+  {
+   "name": "partition.profile_n_distinct_and_histogram_match_reported",
+   "ok": true
+  },
+  {
+   "name": "partition.every_f4_class_lies_in_one_tangent_profile_group",
+   "ok": true
+  },
+  {
+   "name": "partition.only_profile_group_splitting_into_multiple_classes_is_73248_73250",
+   "ok": true,
+   "detail": [
+    [
+     73248,
+     73250
+    ]
+   ]
+  },
+  {
+   "name": "partition.reported_unmerged_profile_collisions_match",
+   "ok": true
+  },
+  {
+   "name": "partition.other_9_collision_groups_are_single_f4_classes",
+   "ok": true
+  },
+  {
+   "name": "exhaust.recomputed_XS_XT_have_25_points",
+   "ok": true,
+   "detail": {
+    "n_XS": 25,
+    "n_XT": 25
+   }
+  },
+  {
+   "name": "exhaust.search_json_found_is_false",
+   "ok": true
+  },
+  {
+   "name": "exhaust.search_json_timeout_is_false",
+   "ok": true
+  },
+  {
+   "name": "exhaust.search_json_n_q_tuples_equals_303600",
+   "ok": true,
+   "detail": 303600
+  },
+  {
+   "name": "exhaust.search_json_n_q_tuples_equals_25_24_23_22",
+   "ok": true
+  },
+  {
+   "name": "exhaust.search_json_pair_is_73248_73250",
+   "ok": true,
+   "detail": [
+    73248,
+    73250
+   ]
+  },
+  {
+   "name": "exhaust.search_json_matches_f4_isomorphism_classes_summary",
+   "ok": true
+  },
+  {
+   "name": "exhaust.search_json_n_candidates_1023840",
+   "ok": true,
+   "detail": 1023840
+  },
+  {
+   "name": "exhaust.reconstructed_P_is_a_basis_of_F4^4",
+   "ok": true,
+   "detail": {
+    "P_indices": [
+     0,
+     1,
+     10,
+     21
+    ],
+    "P": [
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "exhaust.reconstructed_P_points_lie_on_XS",
+   "ok": true
+  },
+  {
+   "name": "exhaust.Pinv_is_two_sided_inverse",
+   "ok": true
+  },
+  {
+   "name": "exhaust.reconstructed_basis_differs_for_independent_mode_b",
+   "ok": true
+  },
+  {
+   "name": "exhaust.rest_points_count_21",
+   "ok": true,
+   "detail": 21
+  },
+  {
+   "name": "exhaust.n_4_subsets_of_XT_12650",
+   "ok": true,
+   "detail": 12650
+  },
+  {
+   "name": "exhaust.n_independent_4_subsets_9528",
+   "ok": true,
+   "detail": 9528
+  },
+  {
+   "name": "exhaust.n_independent_ordered_4_tuples_228672",
+   "ok": true,
+   "detail": 228672
+  },
+  {
+   "name": "exhaust.all_11_known_isomorphisms_have_(Q,c)_enumeration_form",
+   "ok": true,
+   "detail": {
+    "n": 11
+   }
+  },
+  {
+   "name": "exhaust.spot_check_20_random_enumeration_transformations",
+   "ok": true,
+   "detail": {
+    "n_sampled": 20,
+    "all_form_ok": true,
+    "all_invertible": true,
+    "all_same_under_global_scalar": true,
+    "all_actually_Q_on_XT": true
+   }
+  },
+  {
+   "name": "exhaust.evaluation_map_on_all_85_points_has_rank_20_(injective)",
+   "ok": true,
+   "detail": 20
+  },
+  {
+   "name": "exhaust.cubics_vanishing_on_XS(25)_are_1_dim_(rank_19)",
+   "ok": true,
+   "detail": 19
+  },
+  {
+   "name": "exhaust.cubics_vanishing_on_XT(25)_are_1_dim_(rank_19)",
+   "ok": true,
+   "detail": 19
+  },
+  {
+   "name": "exhaust.cpp_rerun_mode_a_matches_original_counts",
+   "ok": true,
+   "detail": {
+    "mode_a_n_q_tuples_match_303600": true,
+    "mode_a_n_independent_match_228672": true,
+    "mode_a_n_candidates_match_1023840": true,
+    "mode_a_n_found_is_0": true,
+    "mode_b_n_q_tuples_match_303600": true,
+    "mode_b_n_independent_match_228672": true,
+    "mode_b_n_found_is_0": true
+   }
+  },
+  {
+   "name": "exhaust.cpp_rerun_mode_b_independent_no_isomorphism",
+   "ok": true,
+   "detail": {
+    "mode_a_n_q_tuples_match_303600": true,
+    "mode_a_n_independent_match_228672": true,
+    "mode_a_n_candidates_match_1023840": true,
+    "mode_a_n_found_is_0": true,
+    "mode_b_n_q_tuples_match_303600": true,
+    "mode_b_n_independent_match_228672": true,
+    "mode_b_n_found_is_0": true
+   }
+  },
+  {
+   "name": "exhaust.cpp_rerun_positive_control_66880_66881_verified",
+   "ok": true,
+   "detail": {
+    "M": [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     [
+      2,
+      2,
+      3,
+      1
+     ],
+     [
+      2,
+      3,
+      2,
+      1
+     ],
+     [
+      0,
+      3,
+      3,
+      1
+     ]
+    ],
+    "lambda": 1
+   }
+  },
+  {
+   "name": "mass.C1_size_1_and_P_at_4_2",
+   "ok": true,
+   "detail": {
+    "size": 1,
+    "P_at_4": 2
+   }
+  },
+  {
+   "name": "mass.C1_mass_equals_1_over_25920",
+   "ok": true,
+   "detail": "1/25920"
+  },
+  {
+   "name": "mass.sum_C_size_times_P_C(4)_equals_51840_times_4^4",
+   "ok": true,
+   "detail": {
+    "sum": 13271040,
+    "expected": 13271040
+   }
+  },
+  {
+   "name": "mass.total_mass_at_q4_equals_256",
+   "ok": true,
+   "detail": "256/1"
+  },
+  {
+   "name": "mass.q2_mass_identity_validated_on_all_25_classes",
+   "ok": true
+  },
+  {
+   "name": "mass.q2_total_mass_equals_16_and_forms_322560",
+   "ok": true,
+   "detail": {
+    "q2_total": "16/1",
+    "n_forms": 322560
+   }
+  },
+  {
+   "name": "mass.pgl4_4_order_987033600",
+   "ok": true,
+   "detail": 987033600
+  },
+  {
+   "name": "mass.forms_in_C1_at_q4_equals_38080",
+   "ok": true,
+   "detail": 38080
+  },
+  {
+   "name": "mass.fermat_mask_is_524809",
+   "ok": true,
+   "detail": 524809
+  },
+  {
+   "name": "mass.fermat_F4_geometry_equals_recomputed_66880_and_66881",
+   "ok": true,
+   "detail": {
+    "fermat": {
+     "n_points_f4": 45,
+     "n_lines_f4": 27,
+     "n_eckardt_f4": 45,
+     "tangent_profile_f4": [
+      [
+       3,
+       13,
+       45
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "name": "mass.fermat_has_45_points_27_F4_lines_all_eckardt_profile_(3,13)x45",
+   "ok": true
+  },
+  {
+   "name": "mass.fermat_is_F2_class_C17_in_f2_smooth_forms",
+   "ok": true,
+   "detail": "C17"
+  },
+  {
+   "name": "mass.fermat_in_C1_over_F4_(via_C17_squared_and_27_rational_lines)",
+   "ok": true
+  },
+  {
+   "name": "mass.C16_C17_both_square_to_C1_and_have_order_2",
+   "ok": true
+  },
+  {
+   "name": "mass.C16_C17_t2_7_giving_45_F4_points",
+   "ok": true
+  },
+  {
+   "name": "mass.hermitian_diagonal_values_are_in_F2",
+   "ok": true,
+   "detail": {
+    "0": 136,
+    "1": 120
+   }
+  },
+  {
+   "name": "mass.U4(2)_count_is_77760",
+   "ok": true,
+   "detail": 77760
+  },
+  {
+   "name": "mass.U4(2)_count_equals_formula_2^6*3*3*9*15",
+   "ok": true,
+   "detail": 77760
+  },
+  {
+   "name": "mass.three_scalars_are_in_U4(2)",
+   "ok": true
+  },
+  {
+   "name": "mass.Aut_F4(Fermat)=U4(2)/scalars=25920",
+   "ok": true,
+   "detail": 25920
+  },
+  {
+   "name": "mass.mass_C1_equals_1_over_Aut_F4(Fermat)",
+   "ok": true
+  },
+  {
+   "name": "mass.hermitian_forms_determined_by_values_(evaluation_rank_16)",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "name": "reported.checks_all_true_and_match_recomputed_equivalents",
+   "ok": true,
+   "detail": {
+    "all_found_isomorphisms_verified_all_85_points": true,
+    "all_36_orbits_covered": true,
+    "f2_subclass_within_same_square_class": true,
+    "profile_constant_inside_each_f4_class": true,
+    "25_f4_classes_vs_24_profiles": true,
+    "unique_unmerged_profile_collision_is_73248_73250": true,
+    "frame_search_73248_73250_exhaustive": true
+   }
+  }
+ ],
+ "concerns": [
+  "No hole found in the exhaustiveness of the frame search: the basis-image + 81 diagonal scalings parameterises every PGL4(F4) map of the form T(Mx)=lambda S(x); the 3-point filter is necessary; nQ=303600 is the full 25P4 permutation count.",
+  "n_q_tuples counts dependent tuples too; only 228672 of 303600 are independent and receive the 81 scalings. n_candidates=1023840 is reproduced exactly by the independent C++ mode_a.",
+  "Global scalar redundancy: the 81 diagonal scalings are 3 copies of 27 (c -> t c gives c^3=1 and T(tMx)=T(Mx)); harmless, not a gap.",
+  "The tangent-profile partition of the 36 base changes is computed here from scratch for all 36 reps; it is a complete invariant only modulo the one collision pair, whose non-isomorphism is established by the exhaustive negative search (confirmed independently).",
+  "Prior-round inputs taken as given (but sanity-checked here): the classification of the 36 smooth F2-orbits, the power map C->C^2 (used for square classes; C16,C17 have order 2 so C^2=C1), and the field-spectrum table P_C(4)/cycle types. The mass normalization 51840 was validated at q=2 directly against the 36 orbit automorphism orders.",
+  "Aut_F4(Fermat)=25920 was re-derived here by counting U4(2) and proving the projective stabilizer is U4(2) (Hermitian rigidity); no literature value was needed."
+ ],
+ "total_seconds": 5.22
+}

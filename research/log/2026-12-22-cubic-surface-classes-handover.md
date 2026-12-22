@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (434 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (248 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (450 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (252 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -224,5 +224,35 @@ uv run --locked python -m unittest test_sixer   # テスト (248 個, ~35 秒)
 - 残る問い: F4/F8 への base change と twist の合流 (両 opencode モデルの一押し;
   C16+C17 → Fermat over F4 等)、36 類の Dickson/Karaoğlu normal form 対応、
   q=3 の同型類、接平面プロファイルの理論的意味。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 4): F2 → F4 底変換と 25 F4-同型類 (K2953)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f4-base-change.md`。
+
+- F4 Frobenius = g² (平方)。36 の F2 類は **10 平方クラス** に分かれる
+  (C1:2, C2:3, C4:6, C6:7, C8:2, C9:4, C11:2, C12:4, C14:2, C15:4)。
+  F4 有理点・直線 (PG(3,4) 85 点・357 直線)・F4 接平面プロファイルを計算。
+- **F4 接平面プロファイルは 24 値** (10 衝突群) → q=2 の完全性 (36 値) は失われる。
+- **9 衝突群は F4 同型** (8 対 + 4 重 {66912,66913,66920,66921}; 大半は
+  transvection x0→x0+2x2 / x0→x0+2x3 (λ=1)、66912→66920 と 66882→66891 は
+  frame search)。**未合流は {73248 (C15,1), 73250 (C25,1)} の 1 対のみ**
+  (frame search 303,600 組全数・timeout なし)。
+- **36 F2 類 → 25 F4-同型類** (9 合流群 + 16 単独)。**2 点接平面不変量**
+  (順序対 (P,Q) ごとの |X(F4)∩T_P∩T_Q|) は 25 値・衝突群=合流群で、73248/73250 を
+  分離 (73248 {0:78,1:196,2:234,3:52,5:32,8:8} vs 73250 {0:74,1:200,2:238,3:48,5:32,8:8})。
+- **C16,C17 → Fermat** (平方 C1, mass 1/25920 = 1/Aut_F4(Fermat)=1/25920;
+  Vikulova Thm 1.2/1.4(i), Cor 1.7(ii) を arXiv HTML で確認)。F4 で 45 点・27 直線・
+  全 45 点が F4-Eckardt、プロファイル {(3,13):45}。明示: x0→x0+2x3 が 66880→66881。
+- 新規: `f4_base_change_geometry.py`, `f4_isom_search.py`, `f4_isom_summary.py`,
+  `f4_two_point_invariant.py`, `verify_f4_merge.py` (subagent), `opencode_brief_f4_20261222.md`;
+  出力 `output/f4_base_change_geometry.json`, `output/f4_isom_*.json` (3 件),
+  `output/f4_isomorphism_classes.json`, `output/f4_two_point_invariant.json`,
+  `output/verify_f4_merge.json`, `output/opencode_f4_answers_20261222.md`。
+  新ゲート `F4BASE/*` 6 + `F4ISO/*` 5 + `F4PAIR/*` 2 + `VERIFYF4/*` 3 = 16 →
+  **450 ゲート / 252 テスト**。
+- 残る問い: 73248/73250 の真の違い (F2 27 直線型・F4 Aut・twist)、F8/F16 底変換、
+  F4-同型類の Aut_F4、F4 全 census、Dickson/Karaoğlu normal form 対応。
 - 残る問い: 36 類の幾何的分類 (名前・線配置); q=3 の同型類; 文献値照合;
   特異 106 軌道の分類; Aut=720 の群の同定 (aut_structures 参照)。

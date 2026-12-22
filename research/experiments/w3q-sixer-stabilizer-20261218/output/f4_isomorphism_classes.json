@@ -1,0 +1,1592 @@
+{
+ "checks": {
+  "25_f4_classes_vs_24_profiles": true,
+  "all_36_orbits_covered": true,
+  "all_found_isomorphisms_verified_all_85_points": true,
+  "f2_subclass_within_same_square_class": true,
+  "frame_search_73248_73250_exhaustive": true,
+  "profile_constant_inside_each_f4_class": true,
+  "unique_unmerged_profile_collision_is_73248_73250": true
+ },
+ "f4_isomorphism_classes": [
+  {
+   "aut_f2": [
+    720,
+    48
+   ],
+   "classes_f2": [
+    "C16",
+    "C17"
+   ],
+   "f4_tangent_profile": [
+    [
+     3,
+     13,
+     45
+    ]
+   ],
+   "members": [
+    66880,
+    66881
+   ],
+   "merged": true,
+   "n_eckardt_f4": 45,
+   "n_lines_f4": 27,
+   "n_members": 2,
+   "n_points_f4": 45,
+   "square_class_f4": "C1"
+  },
+  {
+   "aut_f2": [
+    16,
+    48
+   ],
+   "classes_f2": [
+    "C18",
+    "C19"
+   ],
+   "f4_tangent_profile": [
+    [
+     1,
+     5,
+     2
+    ],
+    [
+     1,
+     9,
+     24
+    ],
+    [
+     3,
+     13,
+     3
+    ]
+   ],
+   "members": [
+    66882,
+    66891
+   ],
+   "merged": true,
+   "n_eckardt_f4": 3,
+   "n_lines_f4": 7,
+   "n_members": 2,
+   "n_points_f4": 29,
+   "square_class_f4": "C2"
+  },
+  {
+   "aut_f2": [
+    4
+   ],
+   "classes_f2": [
+    "C20"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     5,
+     16
+    ],
+    [
+     1,
+     9,
+     12
+    ],
+    [
+     3,
+     13,
+     1
+    ]
+   ],
+   "members": [
+    66904
+   ],
+   "merged": false,
+   "n_eckardt_f4": 1,
+   "n_lines_f4": 3,
+   "n_members": 1,
+   "n_points_f4": 29,
+   "square_class_f4": "C4"
+  },
+  {
+   "aut_f2": [
+    12,
+    12,
+    4,
+    4
+   ],
+   "classes_f2": [
+    "C6",
+    "C7",
+    "C7",
+    "C8"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     1,
+     8,
+     12
+    ],
+    [
+     1,
+     9,
+     9
+    ],
+    [
+     3,
+     12,
+     6
+    ],
+    [
+     3,
+     13,
+     4
+    ]
+   ],
+   "members": [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   "merged": true,
+   "n_eckardt_f4": 4,
+   "n_lines_f4": 9,
+   "n_members": 4,
+   "n_points_f4": 33,
+   "square_class_f4": "C6"
+  },
+  {
+   "aut_f2": [
+    18,
+    6
+   ],
+   "classes_f2": [
+    "C22",
+    "C23"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     5,
+     18
+    ]
+   ],
+   "members": [
+    67144,
+    67145
+   ],
+   "merged": true,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 0,
+   "n_members": 2,
+   "n_points_f4": 21,
+   "square_class_f4": "C9"
+  },
+  {
+   "aut_f2": [
+    4
+   ],
+   "classes_f2": [
+    "C13"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     24
+    ]
+   ],
+   "members": [
+    67176
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 0,
+   "n_members": 1,
+   "n_points_f4": 25,
+   "square_class_f4": "C12"
+  },
+  {
+   "aut_f2": [
+    24,
+    24
+   ],
+   "classes_f2": [
+    "C12",
+    "C11"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     8
+    ]
+   ],
+   "members": [
+    67194,
+    67195
+   ],
+   "merged": true,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 0,
+   "n_members": 2,
+   "n_points_f4": 9,
+   "square_class_f4": "C11"
+  },
+  {
+   "aut_f2": [
+    2
+   ],
+   "classes_f2": [
+    "C18"
+   ],
+   "f4_tangent_profile": [
+    [
+     1,
+     6,
+     2
+    ],
+    [
+     1,
+     8,
+     12
+    ],
+    [
+     1,
+     9,
+     8
+    ],
+    [
+     3,
+     12,
+     6
+    ],
+    [
+     3,
+     13,
+     1
+    ]
+   ],
+   "members": [
+    67920
+   ],
+   "merged": false,
+   "n_eckardt_f4": 1,
+   "n_lines_f4": 7,
+   "n_members": 1,
+   "n_points_f4": 29,
+   "square_class_f4": "C2"
+  },
+  {
+   "aut_f2": [
+    2
+   ],
+   "classes_f2": [
+    "C20"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     0,
+     6,
+     10
+    ],
+    [
+     1,
+     8,
+     8
+    ],
+    [
+     1,
+     9,
+     4
+    ],
+    [
+     3,
+     13,
+     1
+    ]
+   ],
+   "members": [
+    67928
+   ],
+   "merged": false,
+   "n_eckardt_f4": 1,
+   "n_lines_f4": 3,
+   "n_members": 1,
+   "n_points_f4": 29,
+   "square_class_f4": "C4"
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C20",
+    "C20"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     5,
+     7
+    ],
+    [
+     1,
+     8,
+     12
+    ],
+    [
+     3,
+     13,
+     1
+    ]
+   ],
+   "members": [
+    68105,
+    68109
+   ],
+   "merged": true,
+   "n_eckardt_f4": 1,
+   "n_lines_f4": 3,
+   "n_members": 2,
+   "n_points_f4": 29,
+   "square_class_f4": "C4"
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C7",
+    "C8"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     5,
+     1
+    ],
+    [
+     0,
+     6,
+     4
+    ],
+    [
+     1,
+     8,
+     6
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    [
+     3,
+     12,
+     15
+    ],
+    [
+     3,
+     13,
+     1
+    ]
+   ],
+   "members": [
+    68121,
+    68125
+   ],
+   "merged": true,
+   "n_eckardt_f4": 1,
+   "n_lines_f4": 9,
+   "n_members": 2,
+   "n_points_f4": 33,
+   "square_class_f4": "C6"
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C23",
+    "C22"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     3
+    ],
+    [
+     0,
+     5,
+     7
+    ],
+    [
+     0,
+     6,
+     10
+    ]
+   ],
+   "members": [
+    68169,
+    68173
+   ],
+   "merged": true,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 0,
+   "n_members": 2,
+   "n_points_f4": 21,
+   "square_class_f4": "C9"
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C13",
+    "C13"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     7
+    ],
+    [
+     0,
+     5,
+     7
+    ],
+    [
+     0,
+     6,
+     10
+    ]
+   ],
+   "members": [
+    68185,
+    68189
+   ],
+   "merged": true,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 0,
+   "n_members": 2,
+   "n_points_f4": 25,
+   "square_class_f4": "C12"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C15"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     4
+    ],
+    [
+     0,
+     5,
+     3
+    ],
+    [
+     0,
+     6,
+     8
+    ],
+    [
+     1,
+     8,
+     4
+    ],
+    [
+     1,
+     9,
+     6
+    ]
+   ],
+   "members": [
+    69936
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 2,
+   "n_members": 1,
+   "n_points_f4": 25,
+   "square_class_f4": "C15"
+  },
+  {
+   "aut_f2": [
+    18
+   ],
+   "classes_f2": [
+    "C21"
+   ],
+   "f4_tangent_profile": [
+    [
+     1,
+     9,
+     27
+    ],
+    [
+     3,
+     13,
+     6
+    ]
+   ],
+   "members": [
+    69968
+   ],
+   "merged": false,
+   "n_eckardt_f4": 6,
+   "n_lines_f4": 9,
+   "n_members": 1,
+   "n_points_f4": 33,
+   "square_class_f4": "C6"
+  },
+  {
+   "aut_f2": [
+    6
+   ],
+   "classes_f2": [
+    "C24"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     5,
+     12
+    ],
+    [
+     1,
+     5,
+     2
+    ],
+    [
+     1,
+     9,
+     3
+    ]
+   ],
+   "members": [
+    69969
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 1,
+   "n_members": 1,
+   "n_points_f4": 17,
+   "square_class_f4": "C8"
+  },
+  {
+   "aut_f2": [
+    5
+   ],
+   "classes_f2": [
+    "C25"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     5,
+     15
+    ],
+    [
+     1,
+     9,
+     10
+    ]
+   ],
+   "members": [
+    70162
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 2,
+   "n_members": 1,
+   "n_points_f4": 25,
+   "square_class_f4": "C15"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C13"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     6
+    ],
+    [
+     0,
+     5,
+     5
+    ],
+    [
+     0,
+     6,
+     14
+    ]
+   ],
+   "members": [
+    70178
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 0,
+   "n_members": 1,
+   "n_points_f4": 25,
+   "square_class_f4": "C12"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C24"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     6
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     6,
+     2
+    ],
+    [
+     1,
+     8,
+     4
+    ],
+    [
+     1,
+     9,
+     1
+    ]
+   ],
+   "members": [
+    70179
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 1,
+   "n_members": 1,
+   "n_points_f4": 17,
+   "square_class_f4": "C8"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C20"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     5,
+     2
+    ],
+    [
+     0,
+     6,
+     10
+    ],
+    [
+     1,
+     8,
+     6
+    ],
+    [
+     1,
+     9,
+     3
+    ],
+    [
+     3,
+     12,
+     3
+    ]
+   ],
+   "members": [
+    70192
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 3,
+   "n_members": 1,
+   "n_points_f4": 29,
+   "square_class_f4": "C4"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C14"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     14
+    ],
+    [
+     0,
+     5,
+     5
+    ],
+    [
+     0,
+     6,
+     2
+    ]
+   ],
+   "members": [
+    70193
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 0,
+   "n_members": 1,
+   "n_points_f4": 21,
+   "square_class_f4": "C14"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C14"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     5,
+     8
+    ],
+    [
+     0,
+     6,
+     8
+    ]
+   ],
+   "members": [
+    72226
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 0,
+   "n_members": 1,
+   "n_points_f4": 21,
+   "square_class_f4": "C14"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C15"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     5,
+     6
+    ],
+    [
+     0,
+     6,
+     4
+    ],
+    [
+     1,
+     8,
+     8
+    ],
+    [
+     1,
+     9,
+     2
+    ]
+   ],
+   "members": [
+    73248
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 2,
+   "n_members": 1,
+   "n_points_f4": 25,
+   "square_class_f4": "C15"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C25"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     5,
+     6
+    ],
+    [
+     0,
+     6,
+     4
+    ],
+    [
+     1,
+     8,
+     8
+    ],
+    [
+     1,
+     9,
+     2
+    ]
+   ],
+   "members": [
+    73250
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 2,
+   "n_members": 1,
+   "n_points_f4": 25,
+   "square_class_f4": "C15"
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C20"
+   ],
+   "f4_tangent_profile": [
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     0,
+     5,
+     5
+    ],
+    [
+     0,
+     6,
+     10
+    ],
+    [
+     1,
+     8,
+     6
+    ],
+    [
+     1,
+     9,
+     3
+    ],
+    [
+     3,
+     12,
+     3
+    ]
+   ],
+   "members": [
+    78091
+   ],
+   "merged": false,
+   "n_eckardt_f4": 0,
+   "n_lines_f4": 3,
+   "n_members": 1,
+   "n_points_f4": 29,
+   "square_class_f4": "C4"
+  }
+ ],
+ "f4_tangent_profile_group_size_histogram": {
+  "1": 14,
+  "2": 9,
+  "4": 1
+ },
+ "frame_search_results": {
+  "66882-66891": {
+   "M": [
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ]
+   ],
+   "found": true,
+   "lambda": 1,
+   "n_candidates": 432158,
+   "n_q_tuples": 21848,
+   "pair": [
+    66882,
+    66891
+   ],
+   "seconds": 84.5,
+   "verified_all_85_points": true
+  },
+  "66912-66920": {
+   "M": [
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     2,
+     1
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "found": true,
+   "lambda": 1,
+   "n_candidates": 1075775,
+   "n_q_tuples": 90907,
+   "pair": [
+    66912,
+    66920
+   ],
+   "seconds": 232.2,
+   "verified_all_85_points": true
+  },
+  "73248-73250": {
+   "found": false,
+   "n_candidates": 1023840,
+   "n_q_tuples": 303600,
+   "pair": [
+    73248,
+    73250
+   ],
+   "seconds": 490.4,
+   "timeout": false
+  }
+ },
+ "isomorphisms": [
+  {
+   "M": [
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 67194,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 67195
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 68185,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 68189
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 68105,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 68109
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 68169,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 68173
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 67144,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 67145
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 68121,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 68125
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 66912,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 66913
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 66920,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 66921
+  },
+  {
+   "M": [
+    [
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "from": 66880,
+   "lambda": 1,
+   "method": "transvection x0 -> x0 + 2 xj",
+   "to": 66881
+  },
+  {
+   "M": [
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     3,
+     2,
+     1
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "from": 66912,
+   "lambda": 1,
+   "method": "frame search (exhaustive)",
+   "to": 66920
+  },
+  {
+   "M": [
+    [
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ]
+   ],
+   "from": 66882,
+   "lambda": 1,
+   "method": "frame search (exhaustive)",
+   "to": 66891
+  }
+ ],
+ "merged_groups": [
+  {
+   "aut_f2": [
+    720,
+    48
+   ],
+   "classes_f2": [
+    "C16",
+    "C17"
+   ],
+   "members": [
+    66880,
+    66881
+   ]
+  },
+  {
+   "aut_f2": [
+    16,
+    48
+   ],
+   "classes_f2": [
+    "C18",
+    "C19"
+   ],
+   "members": [
+    66882,
+    66891
+   ]
+  },
+  {
+   "aut_f2": [
+    12,
+    12,
+    4,
+    4
+   ],
+   "classes_f2": [
+    "C6",
+    "C7",
+    "C7",
+    "C8"
+   ],
+   "members": [
+    66912,
+    66913,
+    66920,
+    66921
+   ]
+  },
+  {
+   "aut_f2": [
+    18,
+    6
+   ],
+   "classes_f2": [
+    "C22",
+    "C23"
+   ],
+   "members": [
+    67144,
+    67145
+   ]
+  },
+  {
+   "aut_f2": [
+    24,
+    24
+   ],
+   "classes_f2": [
+    "C12",
+    "C11"
+   ],
+   "members": [
+    67194,
+    67195
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C20",
+    "C20"
+   ],
+   "members": [
+    68105,
+    68109
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C7",
+    "C8"
+   ],
+   "members": [
+    68121,
+    68125
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C23",
+    "C22"
+   ],
+   "members": [
+    68169,
+    68173
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C13",
+    "C13"
+   ],
+   "members": [
+    68185,
+    68189
+   ]
+  }
+ ],
+ "n_f2_orbits": 36,
+ "n_f4_isomorphism_classes": 25,
+ "n_f4_tangent_profiles": 24,
+ "n_merged_groups": 9,
+ "n_singletons": 16,
+ "q_from": 2,
+ "q_to": 4,
+ "summary": "The 36 F2-isomorphism classes base-change to 25 F4-isomorphism classes: 9 merged groups (one 4-fold: 66912,66913,66920,66921; eight 2-fold) and 16 singletons. The F4 tangent profile has only 24 distinct values: 73248 (C15, aut 1) and 73250 (C25, aut 1) have the same F4 tangent profile but are NOT F4-isomorphic (exhaustive search). C16 and C17 merge into the Fermat class (explicit transvection x0->x0+2x3).",
+ "unmerged_profile_collisions": [
+  [
+   73248,
+   73250
+  ]
+ ]
+}

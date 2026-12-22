@@ -2323,6 +2323,136 @@ def gate_geom_separation_analysis():
             "count03_with_class_aut": 36}
 
 
+def gate_f4_base_change():
+    """F4 base change of the 36 q=2 classes: square classes and F4 geometry (K2953)."""
+    import json
+    with open(os.path.join(OUT, "f4_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    g = d["f4_tangent_profile"]
+    part = {p["square_class"]: p["n_f2_orbits"] for p in d["partition_by_square_class"]}
+    rows = d["rows"]
+    c16 = [r for r in rows if r["rep"] == 66880][0]
+    c17 = [r for r in rows if r["rep"] == 66881][0]
+    gate("F4BASE/36_classes_10_square_classes_partition",
+         d["n_orbits"] == 36 and d["n_square_classes_f4"] == 10
+         and part == {"C1": 2, "C2": 3, "C4": 6, "C6": 7, "C8": 2,
+                      "C9": 4, "C11": 2, "C12": 4, "C14": 2, "C15": 4},
+         part)
+    gate("F4BASE/f4_tangent_profiles_24_distinct_10_collisions",
+         g["n_distinct"] == 24 and g["n_collision_groups"] == 10
+         and g["group_size_histogram"] == {"1": 14, "2": 9, "4": 1},
+         [g["n_distinct"], g["n_collision_groups"]])
+    gate("F4BASE/f4_line_incidence_profile_13_distinct",
+         d["f4_line_incidence_profile"]["n_distinct"] == 13,
+         d["f4_line_incidence_profile"]["n_distinct"])
+    gate("F4BASE/C16_C17_equal_f4_profile_3_13_45_fermat",
+         c16["tangent_profile_f4"] == [[3, 13, 45]]
+         and c17["tangent_profile_f4"] == [[3, 13, 45]]
+         and c16["n_points_f4"] == 45 and c16["n_lines_f4"] == 27
+         and c16["n_eckardt_f4"] == 45
+         and c17["n_points_f4"] == 45 and c17["n_lines_f4"] == 27
+         and c17["square_class_f4"] == "C1" and c16["square_class_f4"] == "C1",
+         c16["tangent_profile_f4"])
+    gate("F4BASE/identity_class_mass_argument_1_over_25920",
+         d["identity_class_mass_argument"]["mass_at_4"] == "1/25920"
+         and d["identity_class_mass_argument"]["aut_fermat_f4"] == 25920
+         and d["identity_class_mass_argument"]["merging_reps"] == [66880, 66881],
+         d["identity_class_mass_argument"]["mass_at_4"])
+    gate("F4BASE/geometry_checks_all_true", all(d["checks"].values()),
+         [k for k, v in d["checks"].items() if not v])
+    return {"n_square_classes": 10, "n_profiles_distinct": 24}
+
+
+def gate_f4_isomorphism_classes():
+    """Explicit F4-isomorphisms among the 36 base changes: 25 classes (K2953)."""
+    import json
+    with open(os.path.join(OUT, "f4_isomorphism_classes.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    merged = sorted(sorted(m["members"]) for m in d["merged_groups"])
+    exp = sorted([[66880, 66881], [66882, 66891], [66912, 66913, 66920, 66921],
+                  [67144, 67145], [67194, 67195], [68105, 68109], [68121, 68125],
+                  [68169, 68173], [68185, 68189]])
+    gate("F4ISO/25_f4_classes_9_merged_16_singletons",
+         d["n_f4_isomorphism_classes"] == 25 and d["n_merged_groups"] == 9
+         and d["n_singletons"] == 16 and all(ch.values()),
+         d["n_f4_isomorphism_classes"])
+    gate("F4ISO/merged_groups_expected", merged == exp, merged)
+    gate("F4ISO/11_isomorphisms_verified_lambda_1",
+         len(d["isomorphisms"]) == 11
+         and all(x.get("lambda") == 1 for x in d["isomorphisms"]),
+         len(d["isomorphisms"]))
+    gate("F4ISO/f4_profile_24_values_one_unmerged_collision",
+         d["n_f4_tangent_profiles"] == 24
+         and d["unmerged_profile_collisions"] == [[73248, 73250]]
+         and d["f4_tangent_profile_group_size_histogram"] == {"1": 14, "2": 9, "4": 1}
+         and ch["frame_search_73248_73250_exhaustive"] is True,
+         d["unmerged_profile_collisions"])
+    fs = d["frame_search_results"]
+    gate("F4ISO/frame_search_exhaustive_counts",
+         fs["73248-73250"]["found"] is False
+         and fs["73248-73250"]["timeout"] is False
+         and fs["73248-73250"]["n_q_tuples"] == 303600
+         and fs["66912-66920"]["found"] is True
+         and fs["66882-66891"]["found"] is True,
+         [fs["73248-73250"]["n_q_tuples"], fs["73248-73250"]["seconds"]])
+    return {"n_f4_isomorphism_classes": 25, "n_profiles": 24}
+
+
+def gate_f4_two_point_invariant():
+    """F4 2-point tangent-plane invariant: complete for the 25 base-change classes (K2953)."""
+    import json
+    with open(os.path.join(OUT, "f4_two_point_invariant.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    cert = d["certificate_73248_vs_73250"]
+    merged = sorted(c["members"] for c in
+                    json.load(open(os.path.join(OUT, "f4_isomorphism_classes.json"),
+                                   encoding="utf-8"))["f4_isomorphism_classes"]
+                    if c["merged"])
+    gate("F4PAIR/25_distinct_equals_25_f4_classes",
+         d["n_distinct"] == 25 and d["n_collision_groups"] == 9
+         and d["equals_f4_isomorphism_classes"] is True
+         and sorted(d["collisions"]) == merged
+         and all(d["checks"].values()),
+         [d["n_distinct"], d["n_collision_groups"]])
+    gate("F4PAIR/certificate_73248_vs_73250",
+         cert["distinct"] is True
+         and cert["73248"] == {"0": 78, "1": 196, "2": 234, "3": 52, "5": 32, "8": 8}
+         and cert["73250"] == {"0": 74, "1": 200, "2": 238, "3": 48, "5": 32, "8": 8},
+         cert["73248"])
+    return {"n_distinct": 25, "certificate": "73248 != 73250"}
+
+
+def gate_verify_f4_merge():
+    """Independent verification of the F4 base-change merge (verify_f4_merge.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f4_merge.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    e = d["exhaustiveness_audit"]
+    p = d["partition"]
+    gate("VERIFYF4/all_102_checks_passed",
+         s["all_checks_passed"] is True and s["n_checks"] == 102
+         and s["n_failed"] == 0 and len(d["checks"]) == 102
+         and all(c["ok"] for c in d["checks"]),
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF4/partition_25_classes_11_edges_and_no_hole",
+         p["n_recomputed_f4_classes"] == 25
+         and p["n_isomorphism_edges"] == 11
+         and p["only_split_profile_group_is_73248_73250"] is True
+         and p["reported_f4_classes_match"] is True
+         and p["reported_merged_groups_match"] is True
+         and e["holes_found"] == []
+         and all(e["cpp_rerun_checks"].values()),
+         [p["n_recomputed_f4_classes"], e["holes_found"]])
+    gate("VERIFYF4/fermat_mass_1_over_25920_aut_rederived",
+         d["mass_argument"]["identity_mass_computation"]["equals_1_over_25920"] is True
+         and "1/25920" in d["mass_argument"]["conclusion"]
+         and d["mass_argument"]["normalization_51840"]["q2_mass_identity_all_ok"] is True,
+         d["mass_argument"]["identity_mass_computation"]["exact"])
+    return {"n_checks": 102, "n_failed": 0, "holes_found": e["holes_found"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2874,6 +3004,10 @@ def main():
     aut2_out = gate_f2_aut_structures()
     geom2_out = gate_q2_geometric_fingerprints()
     geomsep_out = gate_geom_separation_analysis()
+    f4geo_out = gate_f4_base_change()
+    f4iso_out = gate_f4_isomorphism_classes()
+    f4pair_out = gate_f4_two_point_invariant()
+    verifyf4_out = gate_verify_f4_merge()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2972,6 +3106,10 @@ def main():
         "f2_iso_aut_structures": aut2_out,
         "q2_geometric_fingerprints": geom2_out,
         "geom_separation_analysis": geomsep_out,
+        "f4_base_change_geometry": f4geo_out,
+        "f4_isomorphism_classes": f4iso_out,
+        "f4_two_point_invariant": f4pair_out,
+        "verify_f4_merge": verifyf4_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
