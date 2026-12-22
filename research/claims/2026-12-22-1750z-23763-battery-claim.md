@@ -67,3 +67,20 @@
   23763 is a projection input class under ifadopted_r6, not an
   adjudicated verdict.
 - **11x11 empty board: UNKNOWN (unchanged).**
+
+- Closure (1750z, same session): **CLOSED -- STOP_AT_WIN terminal
+  9/61, WIN child 753380** (1157426204014280704:65536, dual-service
+  23426 + 23763; gate 4/4 node-exact 11,628,652 @15M, third A/B
+  pair-identical 13,711,509 @15M, two-impl; adoption-pending scratch,
+  projection input under ifadopted_r6, NOT an adjudicated verdict).
+  8 LOSS(2) two-impl @15M (684015/716705/739699/549345/760060/760112/
+  760113/760114, 0 gate-vs-third mismatches); 716705 and 739699
+  reproduce the published 22150/22886 battery rows node-exact
+  (cross-host, fresh cold-start). Post-stop in-flight completions
+  disclosed: 760113 (18:24:35Z) and 760060 (18:25:56Z, dedicated
+  completion run in output/completion-console-1750z.txt), both
+  launched before the STOP_FIRST_WIN marker 18:22:04Z. k18cal END
+  PASS 18:26:38Z. Closure audit 118/118 PASS (2-run byte-exact).
+  Verdict CSV 9 rows, 0 mismatches. 52 keys unmeasured, completeness
+  NOT claimed. **11x11 empty board: UNKNOWN (unchanged); verdicts NOT
+  consumed.**

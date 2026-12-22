@@ -1,6 +1,6 @@
 # n11 class-23763 battery (1750z, 2026-12-22): u61-band queue item viable_rank
 131 = 23763@61 (groups_served 3), 61-key STOP_AT_WIN battery under the n11 lane
-protocol (long-lane)
+protocol (long-lane) - CLOSED (STOP_AT_WIN terminal 9/61 at 18:22:04Z, WIN child 753380)
 
 ## Epistemic state (read first)
 
@@ -107,6 +107,48 @@ below (the published 17004 kit) was fetched fresh and sha256-verified
   3,206,199 + ttOverwrites=66,792) ttOverwrites=66792, clean.
 - audit_23763.py is run from scripts/ with scripts/input and
   scripts/output symlinks (ROOT=dirname(__file__), lane convention).
+
+## Closure (1750z, same session)
+
+**COMPLETE: STOP_AT_WIN terminal 9/61, WIN child 753380 (adoption-pending
+scratch; adjudication is the chain owner's alone).**
+
+- Battery slices (parallel_slice_23763.sh, maxpar 2, 240s budgets,
+  resume-safe across 295s tool-timeout stops) measured 9 keys in
+  published priority order: 684015 (p136, LOSS(2)), 716705 (p137,
+  LOSS(2)), 739699 (p138, LOSS(2)), **753380 (p139, WIN(1) --
+  STOP_FIRST_WIN 18:22:04Z)**, 549345 (p140, LOSS(2)), 760112, 760113,
+  760114, 760060 (LOSS(2), priorities after 140).
+- **WIN child 753380 = 1157426204014280704:65536 (dual-service: serves
+  23426 + 23763)**: gate 4/4 fresh-cold node-exact 11,628,652 @15M
+  (result=1), third A/B pair-identical 13,711,509 @15M (result=1,
+  two-impl). Under ifadopted_r6 this is a projection input, not an
+  adjudicated verdict.
+- 8 LOSS(2) two-impl keys, all @15M, 0 gate-vs-third mismatches:
+  684015 (gate 6,934,319 / third 8,029,707), 716705 (5,261,667 /
+  6,086,268), 739699 (2,830,771 / 3,187,004), 549345 (4,344,658 /
+  4,984,420), 760060 (4,719,947 / 5,518,985), 760112 (6,868,009 /
+  7,987,982), 760113 (6,169,658 / 7,229,148), 760114 (3,143,734 /
+  3,634,464).
+- **Cross-host reproduction of both pre-measured dual keys**: 716705
+  reproduces the published 22150 battery row node-exact (gate
+  5,261,667 / third 6,086,268) and 739699 reproduces the published
+  22886 battery row node-exact (gate 2,830,771 / third 3,187,004) --
+  fresh cold-start on this host, two independent earlier hosts.
+- **Post-stop in-flight completions disclosed**: 760113 (done
+  18:24:35Z) and 760060 (done 18:25:56Z) were launched by slice calls
+  before the STOP_FIRST_WIN marker (18:22:04Z) and completed after it;
+  760060 finished in a dedicated completion run (output/
+  completion-console-1750z.txt). No key was launched after the stop
+  marker.
+- k18cal END bracket PASS 18:26:38Z (gate node-exact 2,794,769 both
+  passes, third 3,206,199 ttOv=66,792 clean). Closure audit
+  (audit_23763_closure.py, closure-time file outside the ck0 MANIFEST,
+  8825/16246/17044 convention; 2-run byte-exact): **118/118 PASS**
+  (output/audit-23763-closure.txt). Verdict CSV
+  output/costchild-verdict-23763.csv (9 rows, CRLF, 0 gate-vs-third
+  mismatches). 52 keys unmeasured; **completeness is NOT claimed.**
+- 11x11 empty board: UNKNOWN (unchanged). Verdicts NOT consumed.
 
 ## Session log
 

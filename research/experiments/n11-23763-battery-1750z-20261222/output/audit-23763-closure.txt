@@ -1,0 +1,120 @@
+PASS gate-4pass 684015 pp=4
+PASS gate-node-exact 684015 ['6934319']
+PASS gate-uniform 684015 ['2']
+PASS res15-consistent 684015 res15=2 resfin=2
+PASS gate-legal 684015 
+PASS third-AB 684015 rows=2
+PASS third-AB-pair-identical 684015 
+PASS third-legal 684015 
+PASS third-vs-gate 684015 third=2 gate=2
+PASS gate-4pass 716705 pp=4
+PASS gate-node-exact 716705 ['5261667']
+PASS gate-uniform 716705 ['2']
+PASS res15-consistent 716705 res15=2 resfin=2
+PASS gate-legal 716705 
+PASS third-AB 716705 rows=2
+PASS third-AB-pair-identical 716705 
+PASS third-legal 716705 
+PASS third-vs-gate 716705 third=2 gate=2
+PASS gate-4pass 739699 pp=4
+PASS gate-node-exact 739699 ['2830771']
+PASS gate-uniform 739699 ['2']
+PASS res15-consistent 739699 res15=2 resfin=2
+PASS gate-legal 739699 
+PASS third-AB 739699 rows=2
+PASS third-AB-pair-identical 739699 
+PASS third-legal 739699 
+PASS third-vs-gate 739699 third=2 gate=2
+PASS gate-4pass 753380 pp=4
+PASS gate-node-exact 753380 ['11628652']
+PASS gate-uniform 753380 ['1']
+PASS res15-consistent 753380 res15=1 resfin=1
+PASS gate-legal 753380 
+PASS third-AB 753380 rows=2
+PASS third-AB-pair-identical 753380 
+PASS third-legal 753380 
+PASS third-vs-gate 753380 third=1 gate=1
+PASS gate-4pass 549345 pp=4
+PASS gate-node-exact 549345 ['4344658']
+PASS gate-uniform 549345 ['2']
+PASS res15-consistent 549345 res15=2 resfin=2
+PASS gate-legal 549345 
+PASS third-AB 549345 rows=2
+PASS third-AB-pair-identical 549345 
+PASS third-legal 549345 
+PASS third-vs-gate 549345 third=2 gate=2
+PASS gate-4pass 760112 pp=4
+PASS gate-node-exact 760112 ['6868009']
+PASS gate-uniform 760112 ['2']
+PASS res15-consistent 760112 res15=2 resfin=2
+PASS gate-legal 760112 
+PASS third-AB 760112 rows=2
+PASS third-AB-pair-identical 760112 
+PASS third-legal 760112 
+PASS third-vs-gate 760112 third=2 gate=2
+PASS gate-4pass 760114 pp=4
+PASS gate-node-exact 760114 ['3143734']
+PASS gate-uniform 760114 ['2']
+PASS res15-consistent 760114 res15=2 resfin=2
+PASS gate-legal 760114 
+PASS third-AB 760114 rows=2
+PASS third-AB-pair-identical 760114 
+PASS third-legal 760114 
+PASS third-vs-gate 760114 third=2 gate=2
+PASS gate-4pass 760113 pp=4
+PASS gate-node-exact 760113 ['6169658']
+PASS gate-uniform 760113 ['2']
+PASS res15-consistent 760113 res15=2 resfin=2
+PASS gate-legal 760113 
+PASS third-AB 760113 rows=2
+PASS third-AB-pair-identical 760113 
+PASS third-legal 760113 
+PASS third-vs-gate 760113 third=2 gate=2
+PASS gate-4pass 760060 pp=4
+PASS gate-node-exact 760060 ['4719947']
+PASS gate-uniform 760060 ['2']
+PASS res15-consistent 760060 res15=2 resfin=2
+PASS gate-legal 760060 
+PASS third-AB 760060 rows=2
+PASS third-AB-pair-identical 760060 
+PASS third-legal 760060 
+PASS third-vs-gate 760060 third=2 gate=2
+PASS done-keys-subset done=['684015', '716705', '739699', '753380', '549345', '760112', '760114', '760113', '760060']
+PASS completeness-not-claimed done=9/61
+PASS stop-lines-are-win-keys stop=['753380'] win=['753380']
+PASS first-win-is-earliest-stop first=['STOP_FIRST_WIN', '753380', '18:22:04Z']
+PASS stop-count n=1
+PASS verdict-csv-rows csv=['549345', '684015', '716705', '739699', '753380', '760060', '760112', '760113', '760114']
+PASS verdict-cap 684015 15000000 vs 15000000
+PASS verdict-pair 684015 
+PASS verdict-key-legal 684015 
+PASS verdict-cap 716705 15000000 vs 15000000
+PASS verdict-pair 716705 
+PASS verdict-key-legal 716705 
+PASS verdict-cap 739699 15000000 vs 15000000
+PASS verdict-pair 739699 
+PASS verdict-key-legal 739699 
+PASS verdict-cap 753380 15000000 vs 15000000
+PASS verdict-pair 753380 
+PASS verdict-key-legal 753380 
+PASS verdict-cap 549345 15000000 vs 15000000
+PASS verdict-pair 549345 
+PASS verdict-key-legal 549345 
+PASS verdict-cap 760112 15000000 vs 15000000
+PASS verdict-pair 760112 
+PASS verdict-key-legal 760112 
+PASS verdict-cap 760114 15000000 vs 15000000
+PASS verdict-pair 760114 
+PASS verdict-key-legal 760114 
+PASS verdict-cap 760113 15000000 vs 15000000
+PASS verdict-pair 760113 
+PASS verdict-key-legal 760113 
+PASS verdict-cap 760060 15000000 vs 15000000
+PASS verdict-pair 760060 
+PASS verdict-key-legal 760060 
+PASS k18cal-gate-4passes n=4
+PASS k18cal-gate-pin 
+PASS k18cal-third-2brackets n=2
+PASS k18cal-third-pin 
+AUDIT_23763_CLOSURE checks=118 PASS=118 FAIL=0
+TERMINAL: STOP_AT_WIN 9/61, WIN child 753380 (first and only WIN @15M two-impl; gate 4/4 node-exact 11628652, third A/B pair-identical 13713509 @15M), 8 LOSS(2) (760113 and 760060 are post-stop in-flight completions, launched before the STOP_FIRST_WIN marker 18:22:04Z; 716705/739699 additionally reproduce the published 22150/22886 battery rows node-exact), 52 keys unmeasured, completeness not claimed
