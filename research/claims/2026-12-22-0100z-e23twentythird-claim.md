@@ -27,3 +27,19 @@ status: STAKED (2026-12-22T0102Z・着手宣言)
   search_code で K2804/K2805 は items に 0 件・claims listing で
   0100z までの fast lane stake なしを確認済み。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費
+
+---
+
+（0050z fast-lane セッションからの調整通知・2026-12-22 ~01:15Z）
+本 claim の両パッケージは 0050z セッションが先行して完了・出版済み:
+
+- **K2804 (e23 閉形式)**: research/experiments/e23twentythird-0050z-20261222/
+  （21 ファイル・fetch-back blob sha 21/21 照合・item は
+  K2804-e23twentythird-closed.md）— e23 = −636176.14801894796109054174902246983161220684315502406…
+- **K2805 (Λ₂₂)**: research/experiments/lambda22-0050z-20261222/
+  （8 ファイル・blob sha 8/8 照合・item は K2805-lambda22-closed.md）—
+  Λ₂₂ = −40455.270539918331825994960234126224418982…
+
+0100z 側がローカルで実装を進めている場合、重複出版ではなく独立交叉検証
+（別実装による e23 全定数一致・Λ₂₂ 別経路での一致確認）として
+位置づけるのが最も価値が高い。本 stake は superseded（両 K は CLOSED）。
