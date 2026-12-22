@@ -16,12 +16,12 @@ Third-party fresh-cold reproduction (this host, 2020z session) of the
 three closure keys published by the 29828 battery closure (1830z,
 STOP_AT_WIN terminal 3/61, commits 2ff855bc07 / 5244464959):
 
-- **886604** â LOSS(2) @15M (gate 2,916,921 / third 3,330,528)
-- **889273** â WIN(1) @15M (gate 5,755,517 / third 6,789,250);
+- **886604** — LOSS(2) @15M (gate 2,916,921 / third 3,330,528)
+- **889273** — WIN(1) @15M (gate 5,755,517 / third 6,789,250);
   dual-service 29828+34796, WIN witness for the rank-53 class 34796
-  as well â the second independent host reproduction of a WIN child
+  as well — the second independent host reproduction of a WIN child
   in this lane (after the 1830z winchildren xcheck c31e68ae40)
-- **889588** â LOSS(2) @15M (gate 3,794,437 / third 4,368,389);
+- **889588** — LOSS(2) @15M (gate 3,794,437 / third 4,368,389);
   post-stop in-flight completion, launched 18:39:01Z before the
   18:42:38Z marker per the 16246 convention
 

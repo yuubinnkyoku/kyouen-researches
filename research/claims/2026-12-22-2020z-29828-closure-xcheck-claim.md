@@ -1,4 +1,4 @@
-# claim (2020z): 29828-closure cross-host xcheck â 3 closure keys reproduced node-exact on a second host, 67/67 checks PASS (adoption unchanged, verdicts not consumed)
+# claim (2020z): 29828-closure cross-host xcheck — 3 closure keys reproduced node-exact on a second host, 67/67 checks PASS (adoption unchanged, verdicts not consumed)
 
 - Third-party fresh-cold reproduction of the 29828 battery closure
   (1830z, STOP_AT_WIN terminal 3/61, commits 2ff855bc07 /
@@ -8,7 +8,7 @@
   in this lane); 889588 LOSS(2) gate 3,794,437 / third 4,368,389
   (post-stop in-flight completion).
 - Protocol: gate 4 fresh-cold @15M + third A/B @15M, sha-pinned
-  engines (jsreplay 845856175d3câ¦, third_impl 08ea958ff59câ¦),
+  engines (jsreplay 845856175d3c…, third_impl 08ea958ff59c…),
   STOP_AT_WIN disabled, published measure_one_29828.sh.
 - Result: 67/67 checks PASS, 0 FAIL; published-vs-fresh field diff
   wall_s-only; compare output 2-run byte-exact; killed-slice resume
