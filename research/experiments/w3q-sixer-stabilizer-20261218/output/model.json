@@ -1224,6 +1224,14 @@
   "n_f131072_classes": 18,
   "same_partition_as_F128": true
  },
+ "f134217728_base_change_geometry": {
+  "bounds": [
+   11,
+   30
+  ],
+  "n_f134217728_classes": 11,
+  "same_partition_as_F512": true
+ },
  "f16384_base_change_geometry": {
   "bounds": [
    10,
@@ -1302,6 +1310,14 @@
   ],
   "closure": 21,
   "n_f262144_classes": 5
+ },
+ "f268435456_base_change_geometry": {
+  "bounds": [
+   7,
+   22
+  ],
+  "closure": 22,
+  "n_f268435456_classes": 7
  },
  "f2_iso_aut_structures": {
   "aut720_polynomial": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
@@ -7833,7 +7849,7 @@
     4,
     5
    ],
-   "gate": "TOWER/26_fields_frobenius_counts_and_27line_orbits",
+   "gate": "TOWER/28_fields_frobenius_counts_and_27line_orbits",
    "ok": true
   },
   {
@@ -7870,12 +7886,20 @@
      2097152
     ],
     [
+     16,
+     268435456
+    ],
+    [
      32,
      33554432
     ],
     [
      256,
      65536
+    ],
+    [
+     512,
+     134217728
     ]
    ],
    "gate": "TOWER/same_partition_groups",
@@ -8167,10 +8191,76 @@
    ],
    "gate": "VERIFYF33554432/partitions_bounds_and_26_field_tower_reproduced",
    "ok": true
+  },
+  {
+   "detail": {
+    "C1": 4,
+    "C15": 2,
+    "C16": 4,
+    "C17": 3,
+    "C18": 2,
+    "C19": 3,
+    "C2": 2,
+    "C20": 6,
+    "C25": 2,
+    "C3": 4,
+    "C4": 4
+   },
+   "gate": "F134217728BASE/36_rows_11_classes_same_as_F512",
+   "ok": true
+  },
+  {
+   "detail": [
+    18014398375264257,
+    18014399449006081
+   ],
+   "gate": "F134217728BASE/points_lines_hist_27_orbits_t27",
+   "ok": true
+  },
+  {
+   "detail": {
+    "C1": 5,
+    "C11": 6,
+    "C14": 2,
+    "C15": 4,
+    "C3": 6,
+    "C6": 9,
+    "C9": 4
+   },
+   "gate": "F268435456BASE/36_rows_7_classes_closure22_bounds_7_22",
+   "ok": true
+  },
+  {
+   "detail": [
+    72057593501057025,
+    72057595916976129
+   ],
+   "gate": "F268435456BASE/points_lines_hist_27_orbits_t28",
+   "ok": true
+  },
+  {
+   "detail": [
+    101,
+    0
+   ],
+   "gate": "VERIFYF134217728/agreement_all_101_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "lower": 11,
+     "statement": "11 <= N_F134217728 <= 30 (F134217728-Frobenius classes; F8 closure 30)",
+     "upper": 30
+    },
+    28
+   ],
+   "gate": "VERIFYF134217728/partitions_bounds_and_28_field_tower_reproduced",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 590,
+ "gates_total": 596,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -10639,8 +10729,8 @@
   "zero_q2_muse_matches": true
  },
  "tower_summary": {
-  "n_groups": 5,
-  "n_rows": 26
+  "n_groups": 7,
+  "n_rows": 28
  },
  "trace_census": {
   "homogeneity_chi2": 5.03,
@@ -10685,6 +10775,11 @@
   "n_checks": 88,
   "n_f131072": 18,
   "n_f262144": 5
+ },
+ "verify_f134217728_f268435456_geometry": {
+  "n_checks": 101,
+  "n_f134217728": 11,
+  "n_f268435456": 7
  },
  "verify_f16_aut_count": {
   "n_aut_f16": 25920,

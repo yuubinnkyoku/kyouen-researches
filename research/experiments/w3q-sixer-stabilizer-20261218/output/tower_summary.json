@@ -30,7 +30,9 @@
   8388608,
   16777216,
   33554432,
-  67108864
+  67108864,
+  134217728,
+  268435456
  ],
  "rows": [
   {
@@ -770,6 +772,62 @@
     4,
     7
    ]
+  },
+  {
+   "aut": null,
+   "degree": 27,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 18014399449006081,
+   "min_points": 18014398375264257,
+   "n_27_line_orbits": 4,
+   "n_frobenius_classes": 11,
+   "n_iso_classes_lower": 11,
+   "n_iso_classes_upper": 30,
+   "partition_sizes": {
+    "2": 4,
+    "3": 2,
+    "4": 4,
+    "6": 1
+   },
+   "q": 134217728,
+   "t_values": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 28,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 72057595916976129,
+   "min_points": 72057593501057025,
+   "n_27_line_orbits": 5,
+   "n_frobenius_classes": 7,
+   "n_iso_classes_lower": 7,
+   "n_iso_classes_upper": 22,
+   "partition_sizes": {
+    "2": 1,
+    "4": 2,
+    "5": 1,
+    "6": 2,
+    "9": 1
+   },
+   "q": 268435456,
+   "t_values": [
+    -2,
+    -1,
+    1,
+    2,
+    4,
+    7
+   ]
   }
  ],
  "same_partition_groups": [
@@ -793,12 +851,20 @@
    2097152
   ],
   [
+   16,
+   268435456
+  ],
+  [
    32,
    33554432
   ],
   [
    256,
    65536
+  ],
+  [
+   512,
+   134217728
   ]
  ],
  "source": "per-field base-change JSONs in research/experiments/w3q-sixer-stabilizer-20261218/output/"
