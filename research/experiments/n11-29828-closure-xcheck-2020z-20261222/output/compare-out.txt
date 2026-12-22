@@ -1,0 +1,6 @@
+PASS 886604: gate 4/4 node-exact 2916921 verdict 2 legal 92 | third A/B pair-identical 3330528 | legal probe match (wall_s-excluded) | done res15=2
+PASS 889273: gate 4/4 node-exact 5755173 verdict 1 legal 86 | third A/B pair-identical 6789250 | legal probe match (wall_s-excluded) | done res15=1
+PASS 889588: gate 4/4 node-exact 3794437 verdict 2 legal 92 | third A/B pair-identical 4368389 | legal probe match (wall_s-excluded) | done res15=2
+CHECKS: 67 total, 0 FAIL
+published-vs-fresh field diff: wall_s-only (done timestamps excluded as host wall-clock metadata)
+XCHECK-29828-CLOSURE: PASS
