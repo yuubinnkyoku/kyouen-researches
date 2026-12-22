@@ -51,3 +51,17 @@ status: CLOSED（2026-12-22 1230z セッション・完了）
   （K2829/K2830）+ log + 本 claim の STAKED→CLOSED 更新。全ファイル
   fetch-back git blob SHA 照合。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費
+
+## addendum (1310z セッション・2026-12-22)
+
+- 次課題 1「dbg_eq35」の繰り越し（1330z 指定）は **1310z セッションが
+  解決**（K2831・research/experiments/e35-dbg-eq35-1310z-20261222/）。
+  e36 ピン +1.19774248e10（prec200 3 独立ルート一致）・C₃₅ =
+  −1501738838.35・K2789 gap n=35 = −3.57%（拡大トレンド確定）・
+  K2791 n=35 第七の道閉環・drift35 = −0.002786（本 claim の予測
+  −0.002772 に回答）。
+- 出版切断（e35thirtyfifth.py 63,941 bytes・構文エラー）を 1310z
+  セッションが検出し、build_e35.py による独立再生で切断を数学的に
+  確定（再生完全版 sha256 = MANIFEST pin 59fcb57d…・先頭 63,941
+  bytes の git blob SHA 9296ec55… が出版切断版と一致）。commit
+  294d09f558 の自己修復と byte-exact 一致を確認し再 push 不要。
