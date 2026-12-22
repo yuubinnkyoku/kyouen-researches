@@ -4221,10 +4221,88 @@
    },
    "gate": "Q3CLS2/stopped_sample_prob_at_least_one_42_is_0.37",
    "ok": true
+  },
+  {
+   "detail": {
+    "-1,1": 34,
+    "0,2": 158,
+    "2,4": 37
+   },
+   "gate": "Q3CLS3/1200_samples_682_smooth_counts_34_158_37",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 37,
+    "exact_chi2": 0.61,
+    "exact_p": 0.5299,
+    "exact_share": [
+     0.1852,
+     0.8148
+    ],
+    "obs": [
+     5,
+     32
+    ],
+    "prop_chi2": 19.7,
+    "prop_p": 0.0,
+    "prop_share": [
+     0.5,
+     0.5
+    ]
+   },
+   "gate": "Q3CLS3/bucket_24_N37_obs_5_32_exact_0.61_p_0.5299_prop_rejected",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 158,
+    "exact_chi2": 2.48,
+    "exact_p": 0.1295,
+    "exact_share": [
+     0.4355,
+     0.5645
+    ],
+    "obs": [
+     59,
+     99
+    ],
+    "prop_chi2": 18.86,
+    "prop_p": 0.0,
+    "prop_share": [
+     0.5455,
+     0.4545
+    ]
+   },
+   "gate": "Q3CLS3/bucket_02_N158_obs_59_99_exact_2.48_p_0.1295_prop_rejected",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 34,
+    "exact_chi2": 2.37,
+    "exact_p": 0.1305,
+    "exact_share": [
+     0.7083,
+     0.2917
+    ],
+    "obs": [
+     20,
+     14
+    ],
+    "prop_chi2": 1.06,
+    "prop_p": 0.3901,
+    "prop_share": [
+     0.5,
+     0.5
+    ]
+   },
+   "gate": "Q3CLS3/bucket_m11_N34_obs_20_14_consistent_with_both",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 283,
+ "gates_total": 287,
  "incidence": {
   "collision": [
    {
@@ -6226,6 +6304,11 @@
   "exact_chi2": 0.06,
   "exact_p": 0.9081,
   "prop_chi2": 25.74
+ },
+ "q3_class_level_remaining": {
+  "bucket_02_p": 0.1295,
+  "bucket_24_p": 0.5299,
+  "bucket_m11_p": 0.1305
  },
  "realisation_status": {
   "fields": {

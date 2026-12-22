@@ -1342,6 +1342,43 @@ class Q3Bucket13Tests(unittest.TestCase):
         self.assertEqual(self.s["stopped_sample"]["prob_at_least_one_42_under_exact"], 0.37)
 
 
+class Q3RemainingTests(unittest.TestCase):
+    """Class-level q=3 tests for the remaining multi-class buckets (K2925)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q3_remaining_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+        with open(os.path.join(HERE, "output", "class_level_q3_remaining.json"),
+                  encoding="utf-8") as fh:
+            cls.r = json.load(fh)
+
+    def test_raw_sample(self):
+        self.assertEqual(self.r["smooth"], 682)
+        self.assertEqual(self.r["bucket_counts"], {"-1,1": 34, "0,2": 158, "2,4": 37})
+
+    def test_bucket_24(self):
+        b = self.s["by_bucket"]["2,4"]
+        self.assertEqual(b["obs"], [5, 32])
+        self.assertEqual(b["exact_chi2"], 0.61)
+        self.assertEqual(b["exact_p"], 0.5299)
+        self.assertEqual(b["prop_p"], 0.0)
+
+    def test_bucket_02(self):
+        b = self.s["by_bucket"]["0,2"]
+        self.assertEqual(b["obs"], [59, 99])
+        self.assertEqual(b["exact_chi2"], 2.48)
+        self.assertEqual(b["exact_p"], 0.1295)
+        self.assertEqual(b["prop_p"], 0.0)
+
+    def test_bucket_m11(self):
+        b = self.s["by_bucket"]["-1,1"]
+        self.assertEqual(b["obs"], [20, 14])
+        self.assertEqual(b["exact_p"], 0.1305)
+        self.assertEqual(b["prop_p"], 0.3901)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

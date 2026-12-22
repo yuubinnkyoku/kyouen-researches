@@ -1219,6 +1219,37 @@ def gate_q3_class_level_bucket13():
             "prop_chi2": s["prop_chi2"]}
 
 
+def gate_q3_class_level_remaining():
+    """Class-level q=3 tests for the remaining multi-class buckets (K2925)."""
+    import json
+    with open(os.path.join(OUT, "class_level_q3_remaining_summary.json"),
+              encoding="utf-8") as fh:
+        s = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q3_remaining.json"), encoding="utf-8") as fh:
+        r = json.load(fh)
+    gate("Q3CLS3/1200_samples_682_smooth_counts_34_158_37",
+         r["smooth"] == 682 and r["bucket_counts"] == {"-1,1": 34, "0,2": 158, "2,4": 37},
+         r["bucket_counts"])
+    b = s["by_bucket"]
+    gate("Q3CLS3/bucket_24_N37_obs_5_32_exact_0.61_p_0.5299_prop_rejected",
+         b["2,4"]["N"] == 37 and b["2,4"]["obs"] == [5, 32]
+         and b["2,4"]["exact_chi2"] == 0.61 and b["2,4"]["exact_p"] == 0.5299
+         and b["2,4"]["prop_chi2"] == 19.7 and b["2,4"]["prop_p"] == 0.0,
+         b["2,4"])
+    gate("Q3CLS3/bucket_02_N158_obs_59_99_exact_2.48_p_0.1295_prop_rejected",
+         b["0,2"]["N"] == 158 and b["0,2"]["obs"] == [59, 99]
+         and b["0,2"]["exact_chi2"] == 2.48 and b["0,2"]["exact_p"] == 0.1295
+         and b["0,2"]["prop_chi2"] == 18.86 and b["0,2"]["prop_p"] == 0.0,
+         b["0,2"])
+    gate("Q3CLS3/bucket_m11_N34_obs_20_14_consistent_with_both",
+         b["-1,1"]["N"] == 34 and b["-1,1"]["obs"] == [20, 14]
+         and b["-1,1"]["exact_chi2"] == 2.37 and b["-1,1"]["exact_p"] == 0.1305
+         and b["-1,1"]["prop_chi2"] == 1.06,
+         b["-1,1"])
+    return {"bucket_24_p": b["2,4"]["exact_p"], "bucket_02_p": b["0,2"]["exact_p"],
+            "bucket_m11_p": b["-1,1"]["exact_p"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1740,6 +1771,7 @@ def main():
     finw_out = gate_final_witnesses()
     q3cls_out = gate_q3_class_level()
     q3cls13_out = gate_q3_class_level_bucket13()
+    q3clsrem_out = gate_q3_class_level_remaining()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1808,6 +1840,7 @@ def main():
         "final_witnesses": finw_out,
         "q3_class_level": q3cls_out,
         "q3_class_level_bucket13": q3cls13_out,
+        "q3_class_level_remaining": q3clsrem_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
