@@ -3523,6 +3523,73 @@ def gate_verify_f64_aut():
             "same_group_as_F16_on_F4": True}
 
 
+def gate_f2048_base_change():
+    """F2048 base change via W(E6) g^11: 18 Frobenius classes, same partition as F128 (K2972)."""
+    import json
+    with open(os.path.join(OUT, "f2048_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "f128_base_change_geometry.json"), encoding="utf-8") as fh:
+        e = json.load(fh)
+    gc = d["f2048_frobenius_classes"]
+    s = d["summary"]
+    b = d["bounds_f2048_classes"]
+    part2048 = sorted(sorted(v) for v in
+                      d["f2048_frobenius_classes"]["class_to_reps"].values())
+    part128 = sorted(sorted(v) for v in e["f128_frobenius_classes"]["class_to_reps"].values())
+    gate("F2048BASE/36_rows_18_frobenius_classes_same_partition_as_F128",
+         d["n_f2_orbits"] == 36 and gc["n"] == 18
+         and part2048 == part128
+         and gc["sizes"] == e["f128_frobenius_classes"]["sizes"]
+         and all(d["checks"].values()),
+         [gc["n"], len(part2048) == len(part128)])
+    gate("F2048BASE/points_lines_no_11_cycles_bounds_18_36",
+         d["point_count_histogram"] == {"4190209": 1, "4192257": 3,
+                                        "4194305": 8, "4196353": 11,
+                                        "4198401": 9, "4200449": 2,
+                                        "4202497": 1, "4204545": 1}
+         and d["line_count_histogram"] == {"0": 14, "1": 11, "2": 2, "3": 5,
+                                           "5": 2, "9": 1, "15": 1}
+         and s["t11_values"] == [-2, -1, 0, 1, 2, 3, 4, 5]
+         and s["n_orbits_with_27_f2048_lines"] == 0
+         and s["lines_equal_f2_lines"] is True
+         and b["lower"] == 18 and b["upper"] == 36,
+         [s["min_points"], s["max_points"]])
+    return {"n_f2048_classes": 18, "bounds": [18, 36],
+            "same_partition_as_F128": True}
+
+
+def gate_verify_f2048_geometry():
+    """Independent verification of the F2048 base change (verify_f2048_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f2048_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    p = d["f2048_partition"]
+    pw = d["power11"]
+    b = d["bounds"]
+    gate("VERIFYF2048/agree_partition_matches_F128_18_classes",
+         d["verdict"] == "AGREE" and d["discrepancies"] == []
+         and p["matches_claimed_partition"] is True
+         and p["matches_f128_partition"] is True
+         and p["our_n_classes"] == 18 and p["rows_checked"] == 36
+         and p["point_histogram_matches"] is True
+         and p["line_histogram_matches"] is True
+         and p["no_27_line_orbits"] is True,
+         [p["our_n_classes"], p["rows_checked"]])
+    gate("VERIFYF2048/W_E6_g11_all_51840_identity_and_bounds",
+         pw["all_elements_consistent"] is True
+         and pw["elements_checked"] == 51840
+         and pw["map11_identity_all_25"] is True
+         and pw["g7_equals_g11_all_25"] is True
+         and pw["cycle_type_preserved_all_elements"] is True
+         and pw["no_11_cycles_in_g"] is True
+         and pw["t11_eq_t7_all_25"] is True
+         and b["lower"] == 18 and b["upper"] == 36
+         and b["lower_matches_claimed"] is True
+         and b["upper_matches_claimed"] is True,
+         [pw["elements_checked"], b["lower"], b["upper"]])
+    return {"n_checks": 2, "n_classes": 18, "bounds": [18, 36]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -4114,6 +4181,8 @@ def main():
     verifyf1024_out = gate_verify_f1024_geometry()
     f64aut_out = gate_f64_aut_count()
     verifyf64aut_out = gate_verify_f64_aut()
+    f2048_out = gate_f2048_base_change()
+    verifyf2048_out = gate_verify_f2048_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -4252,6 +4321,8 @@ def main():
         "verify_f1024_geometry": verifyf1024_out,
         "f64_aut_count": f64aut_out,
         "verify_f64_aut_count": verifyf64aut_out,
+        "f2048_base_change_geometry": f2048_out,
+        "verify_f2048_geometry": verifyf2048_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

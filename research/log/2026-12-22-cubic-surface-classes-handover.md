@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (535 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (290 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (539 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (292 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -640,3 +640,21 @@ uv run --locked python -m unittest test_sixer   # テスト (290 個, ~35 秒)
   subagent verifyf64aut: AGREES (全ヒット F4 由来; F16 ヒットと F4 同型で完全一致)。
   新ゲート `F64AUT/*` 2 + `VERIFYF64AUT/*` 2 = 4 → **535 ゲート / 290 テスト**。K2971 追加。
 - 残る問い: 他の F64 類の Aut、F1024 Aut、twist、F2048 以降。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 23): F2 → F2048 底変換 (K2972)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f2048-base-change.md`。
+
+- F2048 = F_{2^11} (部分体は F2 のみ)。F2048-Frobenius = g¹¹; g¹¹ のクラスは
+  class_power_map に無いので W(E6) 51840 元の群計算で直接同定。
+  11 はどの元の位数も割らない → cycle type 保存・11-サイクルなし → 直線 = c1。
+- **18 F2048-Frobenius 類** — **F128 の 18 類と同じ分割** (g¹¹ のクラス = g⁷ のクラス)。
+  #X(F2048)=4194305+2048·t11 (4190209〜4204545); 直線ヒスト {0:14,1:11,2:2,3:5,5:2,9:1,15:1};
+  27 直線の軌道なし → **18 ≤ N_F2048 ≤ 36** (上界は自明)。
+- 新規: `f2048_base_change_geometry.py`; 出力 `output/f2048_base_change_geometry.json` (+log),
+  `output/verify_f2048_geometry.json`。新ゲート `F2048BASE/*` 2 → **537 ゲート / 292 テスト**。
+  K2972 追加。
+- 残る問い: F2048 同型類数、F4096 以降、Aut、twist。
