@@ -66,6 +66,9 @@ artifacts:
 - path: research/experiments/w37-3ovoid-satcl-20261205/exact_cover_m4.py
   role: solver
   note: "点行と平面行を列にした exact cover with multiplicity (XCC)、unit propagation 付き。m=3 は 10,008 ノード・12.18 s で UNSAT を再現、m=4 は 244,145 ノード・180 s で未決"
+- path: research/experiments/w37-3ovoid-satcl-20261205/local_search_exact.py
+  role: solver
+  note: "同じ instance の局所探索 (SA)。120 s・47 restart・5.98M 反復で最良 L1 コスト 112（0 が解）、解なし"
 - path: research/experiments/w37-3ovoid-satcl-20261205/README.md
   role: source
   note: "拡張 CNF の定義、対照 3 件、3 個の 2-cover の m=3/m=4 の表、限界"

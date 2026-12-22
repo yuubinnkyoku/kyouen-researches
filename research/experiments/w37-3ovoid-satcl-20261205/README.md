@@ -137,6 +137,10 @@ including unit propagation).  The m=4 case explores 244,145 nodes (branch plus
 forced moves) in 180 s without a solution and without a proof of
 unsatisfiability; XCC has no clause learning, so it cannot certify UNSAT.
 
+Local search on the same instance (local_search_exact.py, simulated annealing,
+120 s, 47 restarts, 5.98M iterations) reaches a best L1 cost of 112 (0 would
+be a solution) and finds none.
+
 Limits: m=4 is still open.  The UNSAT claims for m=3 are verified by
 drat-trim; m=4 has no proof either way.  `interrupt()` works for glucose4
 with `use_timer=True` and `solve_limited`; cadical195 is not interruptible.
