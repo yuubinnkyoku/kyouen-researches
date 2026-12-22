@@ -1,0 +1,5139 @@
+{
+ "meta": {
+  "title": "Field-of-definition spectrum of the 25 Frobenius classes of smooth cubic surfaces",
+  "formula": "Pr[C](q) = |C| * P_C(q) / (51840 * q^4); P_C(q) = q^4 + a q^3 + b q^2 + c q + d",
+  "criterion": "C occurs over F_q (q a prime power, q != 3 not required) iff P_C(q) > 0",
+  "prime_powers_scanned": [
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   11,
+   13,
+   16,
+   17,
+   19,
+   23,
+   25,
+   27,
+   29,
+   31,
+   32
+  ],
+  "count_qs_requested": [
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   11,
+   13,
+   16,
+   17,
+   19,
+   23,
+   25
+  ],
+  "denominator_q4": 13271040,
+  "factorisation_convention": "factorisation is a list of integer coefficient lists in descending degree order, with multiplicity repeated, so their product is exactly P_C; factors are irreducible over Q.  factorisation_text is the same factorisation with powers grouped.  factorisation_distinct lists the distinct factors with multiplicities.  Two classes have an irreducible cubic residual (C9, C12), all others are products of linear and quadratic factors.",
+  "inputs": [
+   "output/das_exact_prediction.json (class_prediction)",
+   "output/model.json (classes, census_f3.missing_prefixes)",
+   "output/das_table1_muse.txt (label -> 27-line cycle type)",
+   "output/census_f2.json",
+   "output/census_f3.json",
+   "output/arxiv_table1_comparison.json",
+   "census.class_table() (t1..t4 prefixes)"
+  ]
+ },
+ "summary": {
+  "n_classes": 25,
+  "n_classes_by_min_q": {
+   "2": 18,
+   "3": 4,
+   "4": 3
+  },
+  "classes_by_min_q": {
+   "2": [
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "3": [
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)"
+   ],
+   "4": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)"
+   ]
+  },
+  "classes_by_min_q_short": {
+   "2": [
+    "C6",
+    "C7",
+    "C8",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25"
+   ],
+   "3": [
+    "C4",
+    "C5",
+    "C9",
+    "C10"
+   ],
+   "4": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  "min_q_histogram_matches_expected_18_4_3": true,
+  "missing_counts_by_q_2_3_4_5": {
+   "2": 7,
+   "3": 3,
+   "4": 0,
+   "5": 1
+  },
+  "missing_counts_expected_2_3_4_5": {
+   "2": 7,
+   "3": 3,
+   "4": 0,
+   "5": 1
+  },
+  "missing_counts_match_expected": true,
+  "missing_classes_by_q_2_3_4_5": {
+   "2": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)"
+   ],
+   "3": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)"
+   ],
+   "4": [],
+   "5": [
+    "C1=(1^6)"
+   ]
+  },
+  "present_class_counts": {
+   "2": 18,
+   "3": 22,
+   "4": 25,
+   "5": 24,
+   "7": 25,
+   "8": 25,
+   "9": 25,
+   "11": 25,
+   "13": 25,
+   "16": 25,
+   "17": 25,
+   "19": 25,
+   "23": 25,
+   "25": 25,
+   "27": 25,
+   "29": 25,
+   "31": 25,
+   "32": 25
+  },
+  "present_class_counts_2_3_4_5_7_8_9_11_13_16_17_19_23_25": {
+   "2": 18,
+   "3": 22,
+   "4": 25,
+   "5": 24,
+   "7": 25,
+   "8": 25,
+   "9": 25,
+   "11": 25,
+   "13": 25,
+   "16": 25,
+   "17": 25,
+   "19": 25,
+   "23": 25,
+   "25": 25
+  },
+  "all_integer_q_ge_7_positive": true,
+  "q4_c1_probability": 1.5070408950617284e-07,
+  "q4_c2_probability": 0.0010172526041666667,
+  "q4_c3_probability": 6.781684027777777e-06,
+  "census_f2_observed_distinct_classes": 16,
+  "census_f2_predicted_present_classes": 18,
+  "census_f2_observed_support_equals_predicted_18": false,
+  "census_f2_unobserved_positive_classes": [
+   "C16=(1^4,2)",
+   "C17=(2^3)"
+  ],
+  "census_f2_observed_any_P2_zero": false,
+  "census_f3_buckets_possible": 19,
+  "census_f3_buckets_seen": 15,
+  "census_f3_zero_buckets_observed_total": 0,
+  "census_f3_fourth_unseen_bucket": [
+   5,
+   7
+  ],
+  "census_f3_fourth_unseen_expected_exact_q3": 0.06934156378600823,
+  "census_f3_fourth_unseen_labels": [
+   "C16=(1^4,2)"
+  ]
+ },
+ "per_class": [
+  {
+   "label": "C1=(1^6)",
+   "short_label": "C1",
+   "type_label": "(1^6)",
+   "size": 1,
+   "trace": 7,
+   "order": 1,
+   "cycle_type_27": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 72,
+   "t_prefix": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "t1": 7,
+   "t2": 7,
+   "abcd": [
+    -15,
+    81,
+    -185,
+    150
+   ],
+   "factorisation": [
+    [
+     1,
+     -2
+    ],
+    [
+     1,
+     -3
+    ],
+    [
+     1,
+     -5
+    ],
+    [
+     1,
+     -5
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      -2
+     ],
+     "multiplicity": 1,
+     "text": "q - 2"
+    },
+    {
+     "coeffs": [
+      1,
+      -3
+     ],
+     "multiplicity": 1,
+     "text": "q - 3"
+    },
+    {
+     "coeffs": [
+      1,
+      -5
+     ],
+     "multiplicity": 2,
+     "text": "q - 5"
+    }
+   ],
+   "factorisation_text": "(q - 2)(q - 3)(q - 5)^2",
+   "integer_roots": [
+    2,
+    3,
+    5,
+    5
+   ],
+   "irreducible_residual": null,
+   "factorisation_verified": true,
+   "zeros_small_q": [
+    2,
+    3,
+    5
+   ],
+   "positive_integer_zeros": [
+    2,
+    3,
+    5
+   ],
+   "min_q": 4,
+   "P_at_2": 0,
+   "P_at_3": 0,
+   "P_at_4": 2,
+   "P_at_5": 0,
+   "probability_at_q4": 1.5070408950617284e-07,
+   "probability_at_q4_exact": "1/6635520",
+   "min_P_7_100": {
+    "value": 80,
+    "q": 7
+   }
+  },
+  {
+   "label": "C2=(1^2,2^2)",
+   "short_label": "C2",
+   "type_label": "(1^2,2^2)",
+   "size": 270,
+   "trace": 3,
+   "order": 2,
+   "cycle_type_27": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 12,
+   "t_prefix": [
+    3,
+    7,
+    3,
+    7
+   ],
+   "t1": 3,
+   "t2": 7,
+   "abcd": [
+    -3,
+    -3,
+    7,
+    6
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     -2
+    ],
+    [
+     1,
+     -3
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 2,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      -2
+     ],
+     "multiplicity": 1,
+     "text": "q - 2"
+    },
+    {
+     "coeffs": [
+      1,
+      -3
+     ],
+     "multiplicity": 1,
+     "text": "q - 3"
+    }
+   ],
+   "factorisation_text": "(q + 1)^2(q - 2)(q - 3)",
+   "integer_roots": [
+    -1,
+    -1,
+    2,
+    3
+   ],
+   "irreducible_residual": null,
+   "factorisation_verified": true,
+   "zeros_small_q": [
+    2,
+    3
+   ],
+   "positive_integer_zeros": [
+    2,
+    3
+   ],
+   "min_q": 4,
+   "P_at_2": 0,
+   "P_at_3": 0,
+   "P_at_4": 50,
+   "P_at_5": 216,
+   "probability_at_q4": 0.0010172526041666667,
+   "probability_at_q4_exact": "25/24576",
+   "min_P_7_100": {
+    "value": 1280,
+    "q": 7
+   }
+  },
+  {
+   "label": "C3=(1^-2,2^4)",
+   "short_label": "C3",
+   "type_label": "(1^-2,2^4)",
+   "size": 45,
+   "trace": -1,
+   "order": 2,
+   "cycle_type_27": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    -1,
+    7,
+    -1,
+    7
+   ],
+   "t1": -1,
+   "t2": 7,
+   "abcd": [
+    -7,
+    9,
+    23,
+    -42
+   ],
+   "factorisation": [
+    [
+     1,
+     -2
+    ],
+    [
+     1,
+     -3
+    ],
+    [
+     1,
+     -2,
+     -7
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      -2
+     ],
+     "multiplicity": 1,
+     "text": "q - 2"
+    },
+    {
+     "coeffs": [
+      1,
+      -3
+     ],
+     "multiplicity": 1,
+     "text": "q - 3"
+    },
+    {
+     "coeffs": [
+      1,
+      -2,
+      -7
+     ],
+     "multiplicity": 1,
+     "text": "q^2 - 2q - 7"
+    }
+   ],
+   "factorisation_text": "(q - 2)(q - 3)(q^2 - 2q - 7)",
+   "integer_roots": [
+    2,
+    3
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     -2,
+     -7
+    ],
+    "reason": "discriminant 32 is not a perfect square"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [
+    2,
+    3
+   ],
+   "positive_integer_zeros": [
+    2,
+    3
+   ],
+   "min_q": 4,
+   "P_at_2": 0,
+   "P_at_3": 0,
+   "P_at_4": 2,
+   "P_at_5": 48,
+   "probability_at_q4": 6.781684027777777e-06,
+   "probability_at_q4_exact": "1/147456",
+   "min_P_7_100": {
+    "value": 560,
+    "q": 7
+   }
+  },
+  {
+   "label": "C4=(1^2,2^-2,4^2)",
+   "short_label": "C4",
+   "type_label": "(1^2,2^-2,4^2)",
+   "size": 540,
+   "trace": 3,
+   "order": 4,
+   "cycle_type_27": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    3,
+    -1,
+    3,
+    7
+   ],
+   "t1": 3,
+   "t2": -1,
+   "abcd": [
+    1,
+    -3,
+    -5,
+    -2
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     -2
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 3,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      -2
+     ],
+     "multiplicity": 1,
+     "text": "q - 2"
+    }
+   ],
+   "factorisation_text": "(q + 1)^3(q - 2)",
+   "integer_roots": [
+    -1,
+    -1,
+    -1,
+    2
+   ],
+   "irreducible_residual": null,
+   "factorisation_verified": true,
+   "zeros_small_q": [
+    2
+   ],
+   "positive_integer_zeros": [
+    2
+   ],
+   "min_q": 3,
+   "P_at_2": 0,
+   "P_at_3": 64,
+   "P_at_4": 250,
+   "P_at_5": 648,
+   "probability_at_q4": 0.010172526041666666,
+   "probability_at_q4_exact": "125/12288",
+   "min_P_7_100": {
+    "value": 2560,
+    "q": 7
+   }
+  },
+  {
+   "label": "C5=(2,4)",
+   "short_label": "C5",
+   "type_label": "(2,4)",
+   "size": 3240,
+   "trace": 1,
+   "order": 4,
+   "cycle_type_27": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 2,
+   "t_prefix": [
+    1,
+    3,
+    1,
+    7
+   ],
+   "t1": 1,
+   "t2": 3,
+   "abcd": [
+    -1,
+    -1,
+    -1,
+    -2
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     -2
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      -2
+     ],
+     "multiplicity": 1,
+     "text": "q - 2"
+    },
+    {
+     "coeffs": [
+      1,
+      0,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 + 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)(q - 2)(q^2 + 1)",
+   "integer_roots": [
+    -1,
+    2
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     0,
+     1
+    ],
+    "reason": "discriminant -4 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [
+    2
+   ],
+   "positive_integer_zeros": [
+    2
+   ],
+   "min_q": 3,
+   "P_at_2": 0,
+   "P_at_3": 40,
+   "P_at_4": 170,
+   "P_at_5": 468,
+   "probability_at_q4": 0.04150390625,
+   "probability_at_q4_exact": "85/2048",
+   "min_P_7_100": {
+    "value": 2000,
+    "q": 7
+   }
+  },
+  {
+   "label": "C6=(1^3,3)",
+   "short_label": "C6",
+   "type_label": "(1^3,3)",
+   "size": 240,
+   "trace": 4,
+   "order": 3,
+   "cycle_type_27": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 12,
+   "t_prefix": [
+    4,
+    4,
+    7,
+    4
+   ],
+   "t1": 4,
+   "t2": 4,
+   "abcd": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1,
+     1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 - q + 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)q(q^2 - q + 1)",
+   "integer_roots": [
+    -1,
+    0
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     -1,
+     1
+    ],
+    "reason": "discriminant -3 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 18,
+   "P_at_3": 84,
+   "P_at_4": 260,
+   "P_at_5": 630,
+   "probability_at_q4": 0.004701967592592593,
+   "probability_at_q4_exact": "65/13824",
+   "min_P_7_100": {
+    "value": 2408,
+    "q": 7
+   }
+  },
+  {
+   "label": "C7=(1,2,3^-1,6)",
+   "short_label": "C7",
+   "type_label": "(1,2,3^-1,6)",
+   "size": 1440,
+   "trace": 2,
+   "order": 6,
+   "cycle_type_27": [
+    6,
+    6,
+    6,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    2,
+    4,
+    -1,
+    4
+   ],
+   "t1": 2,
+   "t2": 4,
+   "abcd": [
+    2,
+    0,
+    -1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     -1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 + q - 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)q(q^2 + q - 1)",
+   "integer_roots": [
+    -1,
+    0
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     1,
+     -1
+    ],
+    "reason": "discriminant 5 is not a perfect square"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 30,
+   "P_at_3": 132,
+   "P_at_4": 380,
+   "P_at_5": 870,
+   "probability_at_q4": 0.04123263888888889,
+   "probability_at_q4_exact": "95/2304",
+   "min_P_7_100": {
+    "value": 3080,
+    "q": 7
+   }
+  },
+  {
+   "label": "C8=(1^-1,2^2,3)",
+   "short_label": "C8",
+   "type_label": "(1^-1,2^2,3)",
+   "size": 2160,
+   "trace": 0,
+   "order": 6,
+   "cycle_type_27": [
+    6,
+    6,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    0,
+    4,
+    3,
+    4
+   ],
+   "t1": 0,
+   "t2": 4,
+   "abcd": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1,
+     1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 - q + 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)q(q^2 - q + 1)",
+   "integer_roots": [
+    -1,
+    0
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     -1,
+     1
+    ],
+    "reason": "discriminant -3 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 18,
+   "P_at_3": 84,
+   "P_at_4": 260,
+   "P_at_5": 630,
+   "probability_at_q4": 0.042317708333333336,
+   "probability_at_q4_exact": "65/1536",
+   "min_P_7_100": {
+    "value": 2408,
+    "q": 7
+   }
+  },
+  {
+   "label": "C9=(3^2)",
+   "short_label": "C9",
+   "type_label": "(3^2)",
+   "size": 480,
+   "trace": 1,
+   "order": 3,
+   "cycle_type_27": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "in_s6": true,
+   "sixers_fixed": 6,
+   "t_prefix": [
+    1,
+    1,
+    7,
+    1
+   ],
+   "t1": 1,
+   "t2": 1,
+   "abcd": [
+    -3,
+    0,
+    -2,
+    12
+   ],
+   "factorisation": [
+    [
+     1,
+     -2
+    ],
+    [
+     1,
+     -1,
+     -2,
+     -6
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      -2
+     ],
+     "multiplicity": 1,
+     "text": "q - 2"
+    },
+    {
+     "coeffs": [
+      1,
+      -1,
+      -2,
+      -6
+     ],
+     "multiplicity": 1,
+     "text": "q^3 - q^2 - 2q - 6"
+    }
+   ],
+   "factorisation_text": "(q - 2)(q^3 - q^2 - 2q - 6)",
+   "integer_roots": [
+    2
+   ],
+   "irreducible_residual": {
+    "degree": 3,
+    "coeffs": [
+     1,
+     -1,
+     -2,
+     -6
+    ],
+    "reason": "no rational root (rational-root test exhausted divisors)"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [
+    2
+   ],
+   "positive_integer_zeros": [
+    2
+   ],
+   "min_q": 3,
+   "P_at_2": 0,
+   "P_at_3": 6,
+   "P_at_4": 68,
+   "P_at_5": 252,
+   "probability_at_q4": 0.002459490740740741,
+   "probability_at_q4_exact": "17/6912",
+   "min_P_7_100": {
+    "value": 1370,
+    "q": 7
+   }
+  },
+  {
+   "label": "C10=(1^-2,2,6)",
+   "short_label": "C10",
+   "type_label": "(1^-2,2,6)",
+   "size": 1440,
+   "trace": -1,
+   "order": 6,
+   "cycle_type_27": [
+    6,
+    6,
+    6,
+    6,
+    3
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "t1": -1,
+   "t2": 1,
+   "abcd": [
+    -1,
+    0,
+    -4,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -2
+    ],
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -2
+     ],
+     "multiplicity": 1,
+     "text": "q - 2"
+    },
+    {
+     "coeffs": [
+      1,
+      1,
+      2
+     ],
+     "multiplicity": 1,
+     "text": "q^2 + q + 2"
+    }
+   ],
+   "factorisation_text": "q(q - 2)(q^2 + q + 2)",
+   "integer_roots": [
+    0,
+    2
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     1,
+     2
+    ],
+    "reason": "discriminant -7 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [
+    2
+   ],
+   "positive_integer_zeros": [
+    2
+   ],
+   "min_q": 3,
+   "P_at_2": 0,
+   "P_at_3": 42,
+   "P_at_4": 176,
+   "P_at_5": 480,
+   "probability_at_q4": 0.019097222222222224,
+   "probability_at_q4_exact": "11/576",
+   "min_P_7_100": {
+    "value": 2030,
+    "q": 7
+   }
+  },
+  {
+   "label": "C11=(1^-3,3^3)",
+   "short_label": "C11",
+   "type_label": "(1^-3,3^3)",
+   "size": 80,
+   "trace": -2,
+   "order": 3,
+   "cycle_type_27": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    -2,
+    -2,
+    7,
+    -2
+   ],
+   "t1": -2,
+   "t2": -2,
+   "abcd": [
+    3,
+    0,
+    -5,
+    -3
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -3
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 2,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      1,
+      -3
+     ],
+     "multiplicity": 1,
+     "text": "q^2 + q - 3"
+    }
+   ],
+   "factorisation_text": "(q + 1)^2(q^2 + q - 3)",
+   "integer_roots": [
+    -1,
+    -1
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     1,
+     -3
+    ],
+    "reason": "discriminant 13 is not a perfect square"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 27,
+   "P_at_3": 144,
+   "P_at_4": 425,
+   "P_at_5": 972,
+   "probability_at_q4": 0.0025619695216049384,
+   "probability_at_q4_exact": "425/165888",
+   "min_P_7_100": {
+    "value": 3392,
+    "q": 7
+   }
+  },
+  {
+   "label": "C12=(1,2^-2,3^-1,6^2)",
+   "short_label": "C12",
+   "type_label": "(1,2^-2,3^-1,6^2)",
+   "size": 720,
+   "trace": 2,
+   "order": 6,
+   "cycle_type_27": [
+    6,
+    6,
+    6,
+    6,
+    3
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    2,
+    -2,
+    -1,
+    -2
+   ],
+   "t1": 2,
+   "t2": -2,
+   "abcd": [
+    -1,
+    0,
+    -1,
+    -3
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     -2,
+     2,
+     -3
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      -2,
+      2,
+      -3
+     ],
+     "multiplicity": 1,
+     "text": "q^3 - 2q^2 + 2q - 3"
+    }
+   ],
+   "factorisation_text": "(q + 1)(q^3 - 2q^2 + 2q - 3)",
+   "integer_roots": [
+    -1
+   ],
+   "irreducible_residual": {
+    "degree": 3,
+    "coeffs": [
+     1,
+     -2,
+     2,
+     -3
+    ],
+    "reason": "no rational root (rational-root test exhausted divisors)"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 3,
+   "P_at_3": 48,
+   "P_at_4": 185,
+   "P_at_5": 492,
+   "probability_at_q4": 0.010036892361111112,
+   "probability_at_q4_exact": "185/18432",
+   "min_P_7_100": {
+    "value": 2048,
+    "q": 7
+   }
+  },
+  {
+   "label": "C13=(1^-1,2,3,4^-1,6^-1,12)",
+   "short_label": "C13",
+   "type_label": "(1^-1,2,3,4^-1,6^-1,12)",
+   "size": 4320,
+   "trace": 0,
+   "order": 12,
+   "cycle_type_27": [
+    12,
+    12,
+    3
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    0,
+    2,
+    3,
+    -2
+   ],
+   "t1": 0,
+   "t2": 2,
+   "abcd": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 2,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      -1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 - q + 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)^2(q^2 - q + 1)",
+   "integer_roots": [
+    -1,
+    -1
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     -1,
+     1
+    ],
+    "reason": "discriminant -3 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 27,
+   "P_at_3": 112,
+   "P_at_4": 325,
+   "P_at_5": 756,
+   "probability_at_q4": 0.10579427083333333,
+   "probability_at_q4_exact": "325/3072",
+   "min_P_7_100": {
+    "value": 2752,
+    "q": 7
+   }
+  },
+  {
+   "label": "C14=(3^-1,9)",
+   "short_label": "C14",
+   "type_label": "(3^-1,9)",
+   "size": 5760,
+   "trace": 1,
+   "order": 9,
+   "cycle_type_27": [
+    9,
+    9,
+    9
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    1,
+    1,
+    -2,
+    1
+   ],
+   "t1": 1,
+   "t2": 1,
+   "abcd": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1,
+     1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 - q + 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)q(q^2 - q + 1)",
+   "integer_roots": [
+    -1,
+    0
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     -1,
+     1
+    ],
+    "reason": "discriminant -3 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 18,
+   "P_at_3": 84,
+   "P_at_4": 260,
+   "P_at_5": 630,
+   "probability_at_q4": 0.11284722222222222,
+   "probability_at_q4_exact": "65/576",
+   "min_P_7_100": {
+    "value": 2408,
+    "q": 7
+   }
+  },
+  {
+   "label": "C15=(1,5)",
+   "short_label": "C15",
+   "type_label": "(1,5)",
+   "size": 5184,
+   "trace": 2,
+   "order": 5,
+   "cycle_type_27": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 2,
+   "t_prefix": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "t1": 2,
+   "t2": 2,
+   "abcd": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 2,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      0,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 + 1"
+    }
+   ],
+   "factorisation_text": "q^2(q^2 + 1)",
+   "integer_roots": [
+    0,
+    0
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     0,
+     1
+    ],
+    "reason": "discriminant -4 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 20,
+   "P_at_3": 90,
+   "P_at_4": 272,
+   "P_at_5": 650,
+   "probability_at_q4": 0.10625,
+   "probability_at_q4_exact": "17/160",
+   "min_P_7_100": {
+    "value": 2450,
+    "q": 7
+   }
+  },
+  {
+   "label": "C16=(1^4,2)",
+   "short_label": "C16",
+   "type_label": "(1^4,2)",
+   "size": 36,
+   "trace": 5,
+   "order": 2,
+   "cycle_type_27": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 30,
+   "t_prefix": [
+    5,
+    7,
+    5,
+    7
+   ],
+   "t1": 5,
+   "t2": 7,
+   "abcd": [
+    -5,
+    9,
+    -5,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     -4,
+     5
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q - 1"
+    },
+    {
+     "coeffs": [
+      1,
+      -4,
+      5
+     ],
+     "multiplicity": 1,
+     "text": "q^2 - 4q + 5"
+    }
+   ],
+   "factorisation_text": "q(q - 1)(q^2 - 4q + 5)",
+   "integer_roots": [
+    0,
+    1
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     -4,
+     5
+    ],
+    "reason": "discriminant -4 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 2,
+   "P_at_3": 12,
+   "P_at_4": 60,
+   "P_at_5": 200,
+   "probability_at_q4": 0.00016276041666666666,
+   "probability_at_q4_exact": "1/6144",
+   "min_P_7_100": {
+    "value": 1092,
+    "q": 7
+   }
+  },
+  {
+   "label": "C17=(2^3)",
+   "short_label": "C17",
+   "type_label": "(2^3)",
+   "size": 540,
+   "trace": 1,
+   "order": 2,
+   "cycle_type_27": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 2,
+   "t_prefix": [
+    1,
+    7,
+    1,
+    7
+   ],
+   "t1": 1,
+   "t2": 7,
+   "abcd": [
+    -1,
+    -3,
+    3,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0,
+     -3
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q - 1"
+    },
+    {
+     "coeffs": [
+      1,
+      0,
+      -3
+     ],
+     "multiplicity": 1,
+     "text": "q^2 - 3"
+    }
+   ],
+   "factorisation_text": "q(q - 1)(q^2 - 3)",
+   "integer_roots": [
+    0,
+    1
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     0,
+     -3
+    ],
+    "reason": "discriminant 12 is not a perfect square"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 2,
+   "P_at_3": 36,
+   "P_at_4": 156,
+   "P_at_5": 440,
+   "probability_at_q4": 0.00634765625,
+   "probability_at_q4_exact": "13/2048",
+   "min_P_7_100": {
+    "value": 1932,
+    "q": 7
+   }
+  },
+  {
+   "label": "C18=(1^2,4)",
+   "short_label": "C18",
+   "type_label": "(1^2,4)",
+   "size": 1620,
+   "trace": 3,
+   "order": 4,
+   "cycle_type_27": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 4,
+   "t_prefix": [
+    3,
+    3,
+    3,
+    7
+   ],
+   "t1": 3,
+   "t2": 3,
+   "abcd": [
+    1,
+    -1,
+    -1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 2,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q - 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)^2q(q - 1)",
+   "integer_roots": [
+    -1,
+    -1,
+    0,
+    1
+   ],
+   "irreducible_residual": null,
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 18,
+   "P_at_3": 96,
+   "P_at_4": 300,
+   "P_at_5": 720,
+   "probability_at_q4": 0.03662109375,
+   "probability_at_q4_exact": "75/2048",
+   "min_P_7_100": {
+    "value": 2688,
+    "q": 7
+   }
+  },
+  {
+   "label": "C19=(1^-2,2^2,4)",
+   "short_label": "C19",
+   "type_label": "(1^-2,2^2,4)",
+   "size": 540,
+   "trace": -1,
+   "order": 4,
+   "cycle_type_27": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    1
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    -1,
+    3,
+    -1,
+    7
+   ],
+   "t1": -1,
+   "t2": 3,
+   "abcd": [
+    -3,
+    3,
+    -1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 3,
+     "text": "q - 1"
+    }
+   ],
+   "factorisation_text": "q(q - 1)^3",
+   "integer_roots": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "irreducible_residual": null,
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 2,
+   "P_at_3": 24,
+   "P_at_4": 108,
+   "P_at_5": 320,
+   "probability_at_q4": 0.00439453125,
+   "probability_at_q4_exact": "9/2048",
+   "min_P_7_100": {
+    "value": 1512,
+    "q": 7
+   }
+  },
+  {
+   "label": "C20=(2,4^-1,8)",
+   "short_label": "C20",
+   "type_label": "(2,4^-1,8)",
+   "size": 6480,
+   "trace": 1,
+   "order": 8,
+   "cycle_type_27": [
+    8,
+    8,
+    8,
+    2,
+    1
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    1,
+    3,
+    1,
+    -1
+   ],
+   "t1": 1,
+   "t2": 3,
+   "abcd": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      0,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 + 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)q(q^2 + 1)",
+   "integer_roots": [
+    -1,
+    0
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     0,
+     1
+    ],
+    "reason": "discriminant -4 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 30,
+   "P_at_3": 120,
+   "P_at_4": 340,
+   "P_at_5": 780,
+   "probability_at_q4": 0.166015625,
+   "probability_at_q4_exact": "85/512",
+   "min_P_7_100": {
+    "value": 2800,
+    "q": 7
+   }
+  },
+  {
+   "label": "C21=(1,2,3)",
+   "short_label": "C21",
+   "type_label": "(1,2,3)",
+   "size": 1440,
+   "trace": 2,
+   "order": 6,
+   "cycle_type_27": [
+    6,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "in_s6": true,
+   "sixers_fixed": 6,
+   "t_prefix": [
+    2,
+    4,
+    5,
+    4
+   ],
+   "t1": 2,
+   "t2": 4,
+   "abcd": [
+    -2,
+    0,
+    1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q - 1"
+    },
+    {
+     "coeffs": [
+      1,
+      -1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 - q - 1"
+    }
+   ],
+   "factorisation_text": "q(q - 1)(q^2 - q - 1)",
+   "integer_roots": [
+    0,
+    1
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     -1,
+     -1
+    ],
+    "reason": "discriminant 5 is not a perfect square"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 2,
+   "P_at_3": 30,
+   "P_at_4": 132,
+   "P_at_5": 380,
+   "probability_at_q4": 0.014322916666666666,
+   "probability_at_q4_exact": "11/768",
+   "min_P_7_100": {
+    "value": 1722,
+    "q": 7
+   }
+  },
+  {
+   "label": "C22=(1^-2,2,3^2)",
+   "short_label": "C22",
+   "type_label": "(1^-2,2,3^2)",
+   "size": 1440,
+   "trace": -1,
+   "order": 6,
+   "cycle_type_27": [
+    6,
+    6,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    -1,
+    1,
+    5,
+    1
+   ],
+   "t1": -1,
+   "t2": 1,
+   "abcd": [
+    1,
+    0,
+    -2,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     2,
+     2
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q - 1"
+    },
+    {
+     "coeffs": [
+      1,
+      2,
+      2
+     ],
+     "multiplicity": 1,
+     "text": "q^2 + 2q + 2"
+    }
+   ],
+   "factorisation_text": "q(q - 1)(q^2 + 2q + 2)",
+   "integer_roots": [
+    0,
+    1
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     2,
+     2
+    ],
+    "reason": "discriminant -4 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 20,
+   "P_at_3": 102,
+   "P_at_4": 312,
+   "P_at_5": 740,
+   "probability_at_q4": 0.033854166666666664,
+   "probability_at_q4_exact": "13/384",
+   "min_P_7_100": {
+    "value": 2730,
+    "q": 7
+   }
+  },
+  {
+   "label": "C23=(6)",
+   "short_label": "C23",
+   "type_label": "(6)",
+   "size": 4320,
+   "trace": 1,
+   "order": 6,
+   "cycle_type_27": [
+    6,
+    6,
+    6,
+    6,
+    3
+   ],
+   "in_s6": true,
+   "sixers_fixed": 2,
+   "t_prefix": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "t1": 1,
+   "t2": 1,
+   "abcd": [
+    -1,
+    0,
+    0,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 3,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q - 1"
+    }
+   ],
+   "factorisation_text": "q^3(q - 1)",
+   "integer_roots": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "irreducible_residual": null,
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 8,
+   "P_at_3": 54,
+   "P_at_4": 192,
+   "P_at_5": 500,
+   "probability_at_q4": 0.0625,
+   "probability_at_q4_exact": "1/16",
+   "min_P_7_100": {
+    "value": 2058,
+    "q": 7
+   }
+  },
+  {
+   "label": "C24=(1,2^-1,3^-1,4,6)",
+   "short_label": "C24",
+   "type_label": "(1,2^-1,3^-1,4,6)",
+   "size": 4320,
+   "trace": 2,
+   "order": 12,
+   "cycle_type_27": [
+    12,
+    6,
+    4,
+    4,
+    1
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    2,
+    0,
+    -1,
+    4
+   ],
+   "t1": 2,
+   "t2": 0,
+   "abcd": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 1,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q - 1"
+    },
+    {
+     "coeffs": [
+      1,
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q^2 + q + 1"
+    }
+   ],
+   "factorisation_text": "q(q - 1)(q^2 + q + 1)",
+   "integer_roots": [
+    0,
+    1
+   ],
+   "irreducible_residual": {
+    "degree": 2,
+    "coeffs": [
+     1,
+     1,
+     1
+    ],
+    "reason": "discriminant -3 < 0"
+   },
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 14,
+   "P_at_3": 78,
+   "P_at_4": 252,
+   "P_at_5": 620,
+   "probability_at_q4": 0.08203125,
+   "probability_at_q4_exact": "21/256",
+   "min_P_7_100": {
+    "value": 2394,
+    "q": 7
+   }
+  },
+  {
+   "label": "C25=(1^-1,2,5)",
+   "short_label": "C25",
+   "type_label": "(1^-1,2,5)",
+   "size": 5184,
+   "trace": 0,
+   "order": 10,
+   "cycle_type_27": [
+    10,
+    5,
+    5,
+    5,
+    2
+   ],
+   "in_s6": false,
+   "sixers_fixed": 0,
+   "t_prefix": [
+    0,
+    2,
+    0,
+    2
+   ],
+   "t1": 0,
+   "t2": 2,
+   "abcd": [
+    0,
+    -1,
+    0,
+    0
+   ],
+   "factorisation": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "factorisation_distinct": [
+    {
+     "coeffs": [
+      1,
+      1
+     ],
+     "multiplicity": 1,
+     "text": "q + 1"
+    },
+    {
+     "coeffs": [
+      1,
+      0
+     ],
+     "multiplicity": 2,
+     "text": "q"
+    },
+    {
+     "coeffs": [
+      1,
+      -1
+     ],
+     "multiplicity": 1,
+     "text": "q - 1"
+    }
+   ],
+   "factorisation_text": "(q + 1)q^2(q - 1)",
+   "integer_roots": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "irreducible_residual": null,
+   "factorisation_verified": true,
+   "zeros_small_q": [],
+   "positive_integer_zeros": [],
+   "min_q": 2,
+   "P_at_2": 12,
+   "P_at_3": 72,
+   "P_at_4": 240,
+   "P_at_5": 600,
+   "probability_at_q4": 0.09375,
+   "probability_at_q4_exact": "3/32",
+   "min_P_7_100": {
+    "value": 2352,
+    "q": 7
+   }
+  }
+ ],
+ "integer_positivity": {
+  "claim": "P_C(q) > 0 for every class C and every integer q >= 7",
+  "explicit_check": {
+   "q_lo": 7,
+   "q_hi": 100,
+   "n_pairs_checked": 2350,
+   "failures": [],
+   "min_value": {
+    "value": 80,
+    "q": 7,
+    "label": "C1=(1^6)"
+   }
+  },
+  "tail_bound": {
+   "valid_for_integers_q_ge": 100,
+   "coefficient_envelope_abs": {
+    "a": 15,
+    "b": 81,
+    "c": 185,
+    "d": 150
+   },
+   "lower_bound": "q^4 - 15 q^3 - 81 q^2 - 185 q - 150",
+   "argument": "For every class, |a|<=15, |b|<=81, |c|<=185, |d|<=150, so P_C(q) >= q^4 - 15q^3 - 81q^2 - 185q - 150. For q>=100, 81q^2 + 185q + 150 <= (81/100 + 185/10000 + 150/1000000) q^3 = (828650/1000000) q^3, hence P_C(q) >= q^4 - (15 + 828650/1000000) q^3 > q^4 - 16q^3 = q^3(q-16) > 0.",
+   "exact_ratio": {
+    "numerator": 15828650,
+    "denominator": 1000000,
+    "less_than": 16
+   },
+   "lower_bound_at_q100": 84171350,
+   "q_cubed_times_q_minus_16_at_q100": 84000000,
+   "numeric_sanity_100_to_1000": true,
+   "verified": true
+  },
+  "all_positive_for_q_ge_7": true,
+  "failures": []
+ },
+ "per_q": [
+  {
+   "q": 2,
+   "present_count": 18,
+   "missing_count": 7,
+   "missing_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)"
+   ],
+   "missing_short_labels": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C9",
+    "C10"
+   ],
+   "present_labels": [
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 829440,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 3,
+   "present_count": 22,
+   "missing_count": 3,
+   "missing_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)"
+   ],
+   "missing_short_labels": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "present_labels": [
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 4199040,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 4,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 13271040,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 5,
+   "present_count": 24,
+   "missing_count": 1,
+   "missing_labels": [
+    "C1=(1^6)"
+   ],
+   "missing_short_labels": [
+    "C1"
+   ],
+   "present_labels": [
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 32400000,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 7,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 124467840,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 8,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 212336640,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 9,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 340122240,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 11,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 758989440,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 13,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 1480602240,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 16,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 3397386240,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 17,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 4329728640,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 19,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 6755840640,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 23,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 14506957440,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 25,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 20250000000,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": true
+  },
+  {
+   "q": 27,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 27549901440,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": false
+  },
+  {
+   "q": 29,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 36665447040,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": false
+  },
+  {
+   "q": 31,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 47875328640,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": false
+  },
+  {
+   "q": 32,
+   "present_count": 25,
+   "missing_count": 0,
+   "missing_labels": [],
+   "missing_short_labels": [],
+   "present_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "sum_size_times_P": 54358179840,
+   "sum_identity_holds": true,
+   "requested_in_prompt_counts": false
+  }
+ ],
+ "q4_rarest": {
+  "denominator": 13271040,
+  "formula": "|C| * P_C(4) / (51840 * 4^4)",
+  "sorted_all_classes_rarest_first": [
+   {
+    "label": "C1=(1^6)",
+    "short_label": "C1",
+    "size": 1,
+    "P_at_4": 2,
+    "probability_at_q4": 1.5070408950617284e-07,
+    "probability_at_q4_exact": "1/6635520",
+    "rank_rarest_at_q4": 1
+   },
+   {
+    "label": "C3=(1^-2,2^4)",
+    "short_label": "C3",
+    "size": 45,
+    "P_at_4": 2,
+    "probability_at_q4": 6.781684027777777e-06,
+    "probability_at_q4_exact": "1/147456",
+    "rank_rarest_at_q4": 2
+   },
+   {
+    "label": "C16=(1^4,2)",
+    "short_label": "C16",
+    "size": 36,
+    "P_at_4": 60,
+    "probability_at_q4": 0.00016276041666666666,
+    "probability_at_q4_exact": "1/6144",
+    "rank_rarest_at_q4": 3
+   },
+   {
+    "label": "C2=(1^2,2^2)",
+    "short_label": "C2",
+    "size": 270,
+    "P_at_4": 50,
+    "probability_at_q4": 0.0010172526041666667,
+    "probability_at_q4_exact": "25/24576",
+    "rank_rarest_at_q4": 4
+   },
+   {
+    "label": "C9=(3^2)",
+    "short_label": "C9",
+    "size": 480,
+    "P_at_4": 68,
+    "probability_at_q4": 0.002459490740740741,
+    "probability_at_q4_exact": "17/6912",
+    "rank_rarest_at_q4": 5
+   },
+   {
+    "label": "C11=(1^-3,3^3)",
+    "short_label": "C11",
+    "size": 80,
+    "P_at_4": 425,
+    "probability_at_q4": 0.0025619695216049384,
+    "probability_at_q4_exact": "425/165888",
+    "rank_rarest_at_q4": 6
+   },
+   {
+    "label": "C19=(1^-2,2^2,4)",
+    "short_label": "C19",
+    "size": 540,
+    "P_at_4": 108,
+    "probability_at_q4": 0.00439453125,
+    "probability_at_q4_exact": "9/2048",
+    "rank_rarest_at_q4": 7
+   },
+   {
+    "label": "C6=(1^3,3)",
+    "short_label": "C6",
+    "size": 240,
+    "P_at_4": 260,
+    "probability_at_q4": 0.004701967592592593,
+    "probability_at_q4_exact": "65/13824",
+    "rank_rarest_at_q4": 8
+   },
+   {
+    "label": "C17=(2^3)",
+    "short_label": "C17",
+    "size": 540,
+    "P_at_4": 156,
+    "probability_at_q4": 0.00634765625,
+    "probability_at_q4_exact": "13/2048",
+    "rank_rarest_at_q4": 9
+   },
+   {
+    "label": "C12=(1,2^-2,3^-1,6^2)",
+    "short_label": "C12",
+    "size": 720,
+    "P_at_4": 185,
+    "probability_at_q4": 0.010036892361111112,
+    "probability_at_q4_exact": "185/18432",
+    "rank_rarest_at_q4": 10
+   },
+   {
+    "label": "C4=(1^2,2^-2,4^2)",
+    "short_label": "C4",
+    "size": 540,
+    "P_at_4": 250,
+    "probability_at_q4": 0.010172526041666666,
+    "probability_at_q4_exact": "125/12288",
+    "rank_rarest_at_q4": 11
+   },
+   {
+    "label": "C21=(1,2,3)",
+    "short_label": "C21",
+    "size": 1440,
+    "P_at_4": 132,
+    "probability_at_q4": 0.014322916666666666,
+    "probability_at_q4_exact": "11/768",
+    "rank_rarest_at_q4": 12
+   },
+   {
+    "label": "C10=(1^-2,2,6)",
+    "short_label": "C10",
+    "size": 1440,
+    "P_at_4": 176,
+    "probability_at_q4": 0.019097222222222224,
+    "probability_at_q4_exact": "11/576",
+    "rank_rarest_at_q4": 13
+   },
+   {
+    "label": "C22=(1^-2,2,3^2)",
+    "short_label": "C22",
+    "size": 1440,
+    "P_at_4": 312,
+    "probability_at_q4": 0.033854166666666664,
+    "probability_at_q4_exact": "13/384",
+    "rank_rarest_at_q4": 14
+   },
+   {
+    "label": "C18=(1^2,4)",
+    "short_label": "C18",
+    "size": 1620,
+    "P_at_4": 300,
+    "probability_at_q4": 0.03662109375,
+    "probability_at_q4_exact": "75/2048",
+    "rank_rarest_at_q4": 15
+   },
+   {
+    "label": "C7=(1,2,3^-1,6)",
+    "short_label": "C7",
+    "size": 1440,
+    "P_at_4": 380,
+    "probability_at_q4": 0.04123263888888889,
+    "probability_at_q4_exact": "95/2304",
+    "rank_rarest_at_q4": 16
+   },
+   {
+    "label": "C5=(2,4)",
+    "short_label": "C5",
+    "size": 3240,
+    "P_at_4": 170,
+    "probability_at_q4": 0.04150390625,
+    "probability_at_q4_exact": "85/2048",
+    "rank_rarest_at_q4": 17
+   },
+   {
+    "label": "C8=(1^-1,2^2,3)",
+    "short_label": "C8",
+    "size": 2160,
+    "P_at_4": 260,
+    "probability_at_q4": 0.042317708333333336,
+    "probability_at_q4_exact": "65/1536",
+    "rank_rarest_at_q4": 18
+   },
+   {
+    "label": "C23=(6)",
+    "short_label": "C23",
+    "size": 4320,
+    "P_at_4": 192,
+    "probability_at_q4": 0.0625,
+    "probability_at_q4_exact": "1/16",
+    "rank_rarest_at_q4": 19
+   },
+   {
+    "label": "C24=(1,2^-1,3^-1,4,6)",
+    "short_label": "C24",
+    "size": 4320,
+    "P_at_4": 252,
+    "probability_at_q4": 0.08203125,
+    "probability_at_q4_exact": "21/256",
+    "rank_rarest_at_q4": 20
+   },
+   {
+    "label": "C25=(1^-1,2,5)",
+    "short_label": "C25",
+    "size": 5184,
+    "P_at_4": 240,
+    "probability_at_q4": 0.09375,
+    "probability_at_q4_exact": "3/32",
+    "rank_rarest_at_q4": 21
+   },
+   {
+    "label": "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "short_label": "C13",
+    "size": 4320,
+    "P_at_4": 325,
+    "probability_at_q4": 0.10579427083333333,
+    "probability_at_q4_exact": "325/3072",
+    "rank_rarest_at_q4": 22
+   },
+   {
+    "label": "C15=(1,5)",
+    "short_label": "C15",
+    "size": 5184,
+    "P_at_4": 272,
+    "probability_at_q4": 0.10625,
+    "probability_at_q4_exact": "17/160",
+    "rank_rarest_at_q4": 23
+   },
+   {
+    "label": "C14=(3^-1,9)",
+    "short_label": "C14",
+    "size": 5760,
+    "P_at_4": 260,
+    "probability_at_q4": 0.11284722222222222,
+    "probability_at_q4_exact": "65/576",
+    "rank_rarest_at_q4": 24
+   },
+   {
+    "label": "C20=(2,4^-1,8)",
+    "short_label": "C20",
+    "size": 6480,
+    "P_at_4": 340,
+    "probability_at_q4": 0.166015625,
+    "probability_at_q4_exact": "85/512",
+    "rank_rarest_at_q4": 25
+   }
+  ],
+  "C1": {
+   "label": "C1=(1^6)",
+   "short_label": "C1",
+   "size": 1,
+   "P_at_4": 2,
+   "probability_at_q4": 1.5070408950617284e-07,
+   "probability_at_q4_exact": "1/6635520",
+   "rank_rarest_at_q4": 1
+  },
+  "C2": {
+   "label": "C2=(1^2,2^2)",
+   "short_label": "C2",
+   "size": 270,
+   "P_at_4": 50,
+   "probability_at_q4": 0.0010172526041666667,
+   "probability_at_q4_exact": "25/24576",
+   "rank_rarest_at_q4": 4
+  },
+  "C3": {
+   "label": "C3=(1^-2,2^4)",
+   "short_label": "C3",
+   "size": 45,
+   "P_at_4": 2,
+   "probability_at_q4": 6.781684027777777e-06,
+   "probability_at_q4_exact": "1/147456",
+   "rank_rarest_at_q4": 2
+  }
+ },
+ "identities": {
+  "sum_sizes_equals_51840": {
+   "value": 51840,
+   "ok": true
+  },
+  "sum_C_size_times_P_C_equals_51840_q4": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "7": true,
+   "8": true,
+   "9": true,
+   "11": true,
+   "13": true,
+   "16": true,
+   "17": true,
+   "19": true,
+   "23": true,
+   "25": true,
+   "27": true,
+   "29": true,
+   "31": true,
+   "32": true
+  },
+  "sum_q4_probabilities_equals_1": true,
+  "class_prediction_ratio_rounding_check": {
+   "n_checked": 125,
+   "mismatches": [],
+   "ok": true
+  },
+  "zero_prob_classes_match_das_exact_prediction_json": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "7": true
+  }
+ },
+ "census_crosscheck": {
+  "f2": {
+   "source": "output/census_f2.json",
+   "census": {
+    "samples": 2200,
+    "tried": 2200,
+    "smooth": 662,
+    "consistent": 654,
+    "inconsistent_vectors": 8
+   },
+   "observed_distinct_classes": 16,
+   "observed_consistent_count_sum": 654,
+   "inconsistent_vectors_counted": 8,
+   "predicted_present_count": 18,
+   "predicted_absent_count": 7,
+   "predicted_present_labels": [
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "predicted_absent_labels": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)",
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)"
+   ],
+   "observed_labels": {
+    "C6=(1^3,3)": 5,
+    "C7=(1,2,3^-1,6)": 45,
+    "C8=(1^-1,2^2,3)": 21,
+    "C11=(1^-3,3^3)": 1,
+    "C12=(1,2^-2,3^-1,6^2)": 3,
+    "C13=(1^-1,2,3,4^-1,6^-1,12)": 96,
+    "C14=(3^-1,9)": 75,
+    "C15=(1,5)": 95,
+    "C18=(1^2,4)": 27,
+    "C19=(1^-2,2^2,4)": 1,
+    "C20=(2,4^-1,8)": 148,
+    "C21=(1,2,3)": 2,
+    "C22=(1^-2,2,3^2)": 21,
+    "C23=(6)": 25,
+    "C24=(1,2^-1,3^-1,4,6)": 45,
+    "C25=(1^-1,2,5)": 44
+   },
+   "observed_vs_expected": [
+    {
+     "label": "C6=(1^3,3)",
+     "observed": 5,
+     "expected_exact_in_N_consistent": 3.40625,
+     "P_at_2": 18,
+     "probability_at_q2": 0.005208333333333333
+    },
+    {
+     "label": "C7=(1,2,3^-1,6)",
+     "observed": 45,
+     "expected_exact_in_N_consistent": 34.0625,
+     "P_at_2": 30,
+     "probability_at_q2": 0.052083333333333336
+    },
+    {
+     "label": "C8=(1^-1,2^2,3)",
+     "observed": 21,
+     "expected_exact_in_N_consistent": 30.65625,
+     "P_at_2": 18,
+     "probability_at_q2": 0.046875
+    },
+    {
+     "label": "C11=(1^-3,3^3)",
+     "observed": 1,
+     "expected_exact_in_N_consistent": 1.703125,
+     "P_at_2": 27,
+     "probability_at_q2": 0.0026041666666666665
+    },
+    {
+     "label": "C12=(1,2^-2,3^-1,6^2)",
+     "observed": 3,
+     "expected_exact_in_N_consistent": 1.703125,
+     "P_at_2": 3,
+     "probability_at_q2": 0.0026041666666666665
+    },
+    {
+     "label": "C13=(1^-1,2,3,4^-1,6^-1,12)",
+     "observed": 96,
+     "expected_exact_in_N_consistent": 91.96875,
+     "P_at_2": 27,
+     "probability_at_q2": 0.140625
+    },
+    {
+     "label": "C14=(3^-1,9)",
+     "observed": 75,
+     "expected_exact_in_N_consistent": 81.75,
+     "P_at_2": 18,
+     "probability_at_q2": 0.125
+    },
+    {
+     "label": "C15=(1,5)",
+     "observed": 95,
+     "expected_exact_in_N_consistent": 81.75,
+     "P_at_2": 20,
+     "probability_at_q2": 0.125
+    },
+    {
+     "label": "C18=(1^2,4)",
+     "observed": 27,
+     "expected_exact_in_N_consistent": 22.9921875,
+     "P_at_2": 18,
+     "probability_at_q2": 0.03515625
+    },
+    {
+     "label": "C19=(1^-2,2^2,4)",
+     "observed": 1,
+     "expected_exact_in_N_consistent": 0.8515625,
+     "P_at_2": 2,
+     "probability_at_q2": 0.0013020833333333333
+    },
+    {
+     "label": "C20=(2,4^-1,8)",
+     "observed": 148,
+     "expected_exact_in_N_consistent": 153.28125,
+     "P_at_2": 30,
+     "probability_at_q2": 0.234375
+    },
+    {
+     "label": "C21=(1,2,3)",
+     "observed": 2,
+     "expected_exact_in_N_consistent": 2.2708333333333335,
+     "P_at_2": 2,
+     "probability_at_q2": 0.003472222222222222
+    },
+    {
+     "label": "C22=(1^-2,2,3^2)",
+     "observed": 21,
+     "expected_exact_in_N_consistent": 22.708333333333332,
+     "P_at_2": 20,
+     "probability_at_q2": 0.034722222222222224
+    },
+    {
+     "label": "C23=(6)",
+     "observed": 25,
+     "expected_exact_in_N_consistent": 27.25,
+     "P_at_2": 8,
+     "probability_at_q2": 0.041666666666666664
+    },
+    {
+     "label": "C24=(1,2^-1,3^-1,4,6)",
+     "observed": 45,
+     "expected_exact_in_N_consistent": 47.6875,
+     "P_at_2": 14,
+     "probability_at_q2": 0.07291666666666667
+    },
+    {
+     "label": "C25=(1^-1,2,5)",
+     "observed": 44,
+     "expected_exact_in_N_consistent": 49.05,
+     "P_at_2": 12,
+     "probability_at_q2": 0.075
+    }
+   ],
+   "observed_but_P2_zero": [],
+   "predicted_present_but_not_observed": [
+    {
+     "label": "C16=(1^4,2)",
+     "size": 36,
+     "P_at_2": 2,
+     "probability_at_q2": 8.680555555555556e-05,
+     "expected_count_in_N_consistent": 0.05677083333333333,
+     "observed": 0
+    },
+    {
+     "label": "C17=(2^3)",
+     "size": 540,
+     "P_at_2": 2,
+     "probability_at_q2": 0.0013020833333333333,
+     "expected_count_in_N_consistent": 0.8515625,
+     "observed": 0
+    }
+   ],
+   "unknown_observed_keys": [],
+   "observed_support_equals_predicted_18": false,
+   "observed_support_is_subset_of_predicted_present": true,
+   "predicted_absent_matches_das_json_zero_q2_classes": true,
+   "discrepancies": [
+    "census_f2.json observed 16 distinct classes, not the 18 with P_C(2)>0: C16, C17 were not sampled. Both have positive probability (expected counts in N=654 consistent surfaces: C16=0.0568, C17=0.8516). No class with P_C(2)=0 was observed. The ledger's 18 F2 classes include explicit constructions for these two from K2901 (see realisation_status.json)."
+   ],
+   "expected_count_sum_all_25": 654.0,
+   "expected_count_sum_equals_N_consistent": true
+  },
+  "f3": {
+   "source": "output/census_f3.json",
+   "census": {
+    "samples": 1200,
+    "tried": 1200,
+    "smooth": 674,
+    "buckets_possible": 19,
+    "buckets_seen": 15,
+    "classes_in_seen_buckets": 21
+   },
+   "scalar_checks": {
+    "buckets_possible": {
+     "file": 19,
+     "recomputed": 19,
+     "ok": true
+    },
+    "buckets_seen": {
+     "file": 15,
+     "recomputed": 15,
+     "ok": true
+    },
+    "classes_in_seen_buckets": {
+     "file": 21,
+     "recomputed": 21,
+     "ok": true
+    },
+    "smooth": {
+     "file": 674,
+     "recomputed": 674,
+     "ok": true
+    }
+   },
+   "n_buckets_recomputed": 19,
+   "n_buckets_seen": 15,
+   "n_buckets_unseen": 4,
+   "unseen_buckets": [
+    [
+     -1,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "unseen_matches_model_json_missing_prefixes": true,
+   "bucket_composition_mismatches": [],
+   "buckets": [
+    {
+     "t1": -2,
+     "t2": -2,
+     "labels": [
+      "C11=(1^-3,3^3)"
+     ],
+     "short_labels": [
+      "C11"
+     ],
+     "classes": [
+      {
+       "label": "C11=(1^-3,3^3)",
+       "short_label": "C11",
+       "order": 3,
+       "trace": -2,
+       "size": 80,
+       "cycle_type_27": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+       ],
+       "P_at_3": 144,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 1,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 1.8491083676268862,
+     "expected_exact_q3_fraction": "1348/729",
+     "expected_size_proportional": 1.0401234567901234,
+     "census_file_expected": 1.0,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": -1,
+     "t2": 1,
+     "labels": [
+      "C10=(1^-2,2,6)",
+      "C22=(1^-2,2,3^2)"
+     ],
+     "short_labels": [
+      "C10",
+      "C22"
+     ],
+     "classes": [
+      {
+       "label": "C10=(1^-2,2,6)",
+       "short_label": "C10",
+       "order": 6,
+       "trace": -1,
+       "size": 1440,
+       "cycle_type_27": [
+        6,
+        6,
+        6,
+        6,
+        3
+       ],
+       "P_at_3": 42,
+       "zero_at_3": false
+      },
+      {
+       "label": "C22=(1^-2,2,3^2)",
+       "short_label": "C22",
+       "order": 6,
+       "trace": -1,
+       "size": 1440,
+       "cycle_type_27": [
+        6,
+        6,
+        3,
+        3,
+        3,
+        3,
+        3
+       ],
+       "P_at_3": 102,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 42,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 33.28395061728395,
+     "expected_exact_q3_fraction": "2696/81",
+     "expected_size_proportional": 37.44444444444444,
+     "census_file_expected": 37.4,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": -1,
+     "t2": 3,
+     "labels": [
+      "C19=(1^-2,2^2,4)"
+     ],
+     "short_labels": [
+      "C19"
+     ],
+     "classes": [
+      {
+       "label": "C19=(1^-2,2^2,4)",
+       "short_label": "C19",
+       "order": 4,
+       "trace": -1,
+       "size": 540,
+       "cycle_type_27": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        1
+       ],
+       "P_at_3": 24,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 3,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 2.080246913580247,
+     "expected_exact_q3_fraction": "337/162",
+     "expected_size_proportional": 7.020833333333333,
+     "census_file_expected": 7.0,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": -1,
+     "t2": 7,
+     "labels": [
+      "C3=(1^-2,2^4)"
+     ],
+     "short_labels": [
+      "C3"
+     ],
+     "classes": [
+      {
+       "label": "C3=(1^-2,2^4)",
+       "short_label": "C3",
+       "order": 2,
+       "trace": -1,
+       "size": 45,
+       "cycle_type_27": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 0,
+       "zero_at_3": true
+      }
+     ],
+     "observed": 0,
+     "in_census_buckets": false,
+     "seen": false,
+     "all_classes_P3_zero": true,
+     "present_at_q3": false,
+     "expected_exact_q3": 0.0,
+     "expected_exact_q3_fraction": "0/1",
+     "expected_size_proportional": 0.5850694444444444,
+     "census_file_expected": null,
+     "census_file_expected_matches_size_prop": null
+    },
+    {
+     "t1": 0,
+     "t2": 2,
+     "labels": [
+      "C13=(1^-1,2,3,4^-1,6^-1,12)",
+      "C25=(1^-1,2,5)"
+     ],
+     "short_labels": [
+      "C13",
+      "C25"
+     ],
+     "classes": [
+      {
+       "label": "C13=(1^-1,2,3,4^-1,6^-1,12)",
+       "short_label": "C13",
+       "order": 12,
+       "trace": 0,
+       "size": 4320,
+       "cycle_type_27": [
+        12,
+        12,
+        3
+       ],
+       "P_at_3": 112,
+       "zero_at_3": false
+      },
+      {
+       "label": "C25=(1^-1,2,5)",
+       "short_label": "C25",
+       "order": 10,
+       "trace": 0,
+       "size": 5184,
+       "cycle_type_27": [
+        10,
+        5,
+        5,
+        5,
+        2
+       ],
+       "P_at_3": 72,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 155,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 137.57366255144032,
+     "expected_exact_q3_fraction": "167152/1215",
+     "expected_size_proportional": 123.56666666666666,
+     "census_file_expected": 123.6,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 0,
+     "t2": 4,
+     "labels": [
+      "C8=(1^-1,2^2,3)"
+     ],
+     "short_labels": [
+      "C8"
+     ],
+     "classes": [
+      {
+       "label": "C8=(1^-1,2^2,3)",
+       "short_label": "C8",
+       "order": 6,
+       "trace": 0,
+       "size": 2160,
+       "cycle_type_27": [
+        6,
+        6,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+       ],
+       "P_at_3": 84,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 34,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 29.123456790123456,
+     "expected_exact_q3_fraction": "2359/81",
+     "expected_size_proportional": 28.083333333333332,
+     "census_file_expected": 28.1,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 1,
+     "t2": 1,
+     "labels": [
+      "C9=(3^2)",
+      "C14=(3^-1,9)",
+      "C23=(6)"
+     ],
+     "short_labels": [
+      "C9",
+      "C14",
+      "C23"
+     ],
+     "classes": [
+      {
+       "label": "C9=(3^2)",
+       "short_label": "C9",
+       "order": 3,
+       "trace": 1,
+       "size": 480,
+       "cycle_type_27": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+       ],
+       "P_at_3": 6,
+       "zero_at_3": false
+      },
+      {
+       "label": "C14=(3^-1,9)",
+       "short_label": "C14",
+       "order": 9,
+       "trace": 1,
+       "size": 5760,
+       "cycle_type_27": [
+        9,
+        9,
+        9
+       ],
+       "P_at_3": 84,
+       "zero_at_3": false
+      },
+      {
+       "label": "C23=(6)",
+       "short_label": "C23",
+       "order": 6,
+       "trace": 1,
+       "size": 4320,
+       "cycle_type_27": [
+        6,
+        6,
+        6,
+        6,
+        3
+       ],
+       "P_at_3": 54,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 94,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 115.56927297668038,
+     "expected_exact_q3_fraction": "84250/729",
+     "expected_size_proportional": 137.2962962962963,
+     "census_file_expected": 137.3,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 1,
+     "t2": 3,
+     "labels": [
+      "C5=(2,4)",
+      "C20=(2,4^-1,8)"
+     ],
+     "short_labels": [
+      "C5",
+      "C20"
+     ],
+     "classes": [
+      {
+       "label": "C5=(2,4)",
+       "short_label": "C5",
+       "order": 4,
+       "trace": 1,
+       "size": 3240,
+       "cycle_type_27": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        1
+       ],
+       "P_at_3": 40,
+       "zero_at_3": false
+      },
+      {
+       "label": "C20=(2,4^-1,8)",
+       "short_label": "C20",
+       "order": 8,
+       "trace": 1,
+       "size": 6480,
+       "cycle_type_27": [
+        8,
+        8,
+        8,
+        2,
+        1
+       ],
+       "P_at_3": 120,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 134,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 145.6172839506173,
+     "expected_exact_q3_fraction": "11795/81",
+     "expected_size_proportional": 126.375,
+     "census_file_expected": 126.4,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 1,
+     "t2": 7,
+     "labels": [
+      "C17=(2^3)"
+     ],
+     "short_labels": [
+      "C17"
+     ],
+     "classes": [
+      {
+       "label": "C17=(2^3)",
+       "short_label": "C17",
+       "order": 2,
+       "trace": 1,
+       "size": 540,
+       "cycle_type_27": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 36,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 1,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 3.1203703703703702,
+     "expected_exact_q3_fraction": "337/108",
+     "expected_size_proportional": 7.020833333333333,
+     "census_file_expected": 7.0,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 2,
+     "t2": -2,
+     "labels": [
+      "C12=(1,2^-2,3^-1,6^2)"
+     ],
+     "short_labels": [
+      "C12"
+     ],
+     "classes": [
+      {
+       "label": "C12=(1,2^-2,3^-1,6^2)",
+       "short_label": "C12",
+       "order": 6,
+       "trace": 2,
+       "size": 720,
+       "cycle_type_27": [
+        6,
+        6,
+        6,
+        6,
+        3
+       ],
+       "P_at_3": 48,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 6,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 5.5473251028806585,
+     "expected_exact_q3_fraction": "1348/243",
+     "expected_size_proportional": 9.36111111111111,
+     "census_file_expected": 9.4,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 2,
+     "t2": 0,
+     "labels": [
+      "C24=(1,2^-1,3^-1,4,6)"
+     ],
+     "short_labels": [
+      "C24"
+     ],
+     "classes": [
+      {
+       "label": "C24=(1,2^-1,3^-1,4,6)",
+       "short_label": "C24",
+       "order": 12,
+       "trace": 2,
+       "size": 4320,
+       "cycle_type_27": [
+        12,
+        6,
+        4,
+        4,
+        1
+       ],
+       "P_at_3": 78,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 51,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 54.08641975308642,
+     "expected_exact_q3_fraction": "4381/81",
+     "expected_size_proportional": 56.166666666666664,
+     "census_file_expected": 56.2,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 2,
+     "t2": 2,
+     "labels": [
+      "C15=(1,5)"
+     ],
+     "short_labels": [
+      "C15"
+     ],
+     "classes": [
+      {
+       "label": "C15=(1,5)",
+       "short_label": "C15",
+       "order": 5,
+       "trace": 2,
+       "size": 5184,
+       "cycle_type_27": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        1,
+        1
+       ],
+       "P_at_3": 90,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 84,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 74.88888888888889,
+     "expected_exact_q3_fraction": "674/9",
+     "expected_size_proportional": 67.4,
+     "census_file_expected": 67.4,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 2,
+     "t2": 4,
+     "labels": [
+      "C7=(1,2,3^-1,6)",
+      "C21=(1,2,3)"
+     ],
+     "short_labels": [
+      "C7",
+      "C21"
+     ],
+     "classes": [
+      {
+       "label": "C7=(1,2,3^-1,6)",
+       "short_label": "C7",
+       "order": 6,
+       "trace": 2,
+       "size": 1440,
+       "cycle_type_27": [
+        6,
+        6,
+        6,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 132,
+       "zero_at_3": false
+      },
+      {
+       "label": "C21=(1,2,3)",
+       "short_label": "C21",
+       "order": 6,
+       "trace": 2,
+       "size": 1440,
+       "cycle_type_27": [
+        6,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 30,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 27,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 37.44444444444444,
+     "expected_exact_q3_fraction": "337/9",
+     "expected_size_proportional": 37.44444444444444,
+     "census_file_expected": 37.4,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 3,
+     "t2": -1,
+     "labels": [
+      "C4=(1^2,2^-2,4^2)"
+     ],
+     "short_labels": [
+      "C4"
+     ],
+     "classes": [
+      {
+       "label": "C4=(1^2,2^-2,4^2)",
+       "short_label": "C4",
+       "order": 4,
+       "trace": 3,
+       "size": 540,
+       "cycle_type_27": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 64,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 4,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 5.5473251028806585,
+     "expected_exact_q3_fraction": "1348/243",
+     "expected_size_proportional": 7.020833333333333,
+     "census_file_expected": 7.0,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 3,
+     "t2": 3,
+     "labels": [
+      "C18=(1^2,4)"
+     ],
+     "short_labels": [
+      "C18"
+     ],
+     "classes": [
+      {
+       "label": "C18=(1^2,4)",
+       "short_label": "C18",
+       "order": 4,
+       "trace": 3,
+       "size": 1620,
+       "cycle_type_27": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 96,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 34,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 24.962962962962962,
+     "expected_exact_q3_fraction": "674/27",
+     "expected_size_proportional": 21.0625,
+     "census_file_expected": 21.1,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 3,
+     "t2": 7,
+     "labels": [
+      "C2=(1^2,2^2)"
+     ],
+     "short_labels": [
+      "C2"
+     ],
+     "classes": [
+      {
+       "label": "C2=(1^2,2^2)",
+       "short_label": "C2",
+       "order": 2,
+       "trace": 3,
+       "size": 270,
+       "cycle_type_27": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 0,
+       "zero_at_3": true
+      }
+     ],
+     "observed": 0,
+     "in_census_buckets": false,
+     "seen": false,
+     "all_classes_P3_zero": true,
+     "present_at_q3": false,
+     "expected_exact_q3": 0.0,
+     "expected_exact_q3_fraction": "0/1",
+     "expected_size_proportional": 3.5104166666666665,
+     "census_file_expected": null,
+     "census_file_expected_matches_size_prop": null
+    },
+    {
+     "t1": 4,
+     "t2": 4,
+     "labels": [
+      "C6=(1^3,3)"
+     ],
+     "short_labels": [
+      "C6"
+     ],
+     "classes": [
+      {
+       "label": "C6=(1^3,3)",
+       "short_label": "C6",
+       "order": 3,
+       "trace": 4,
+       "size": 240,
+       "cycle_type_27": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 84,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 4,
+     "in_census_buckets": true,
+     "seen": true,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 3.235939643347051,
+     "expected_exact_q3_fraction": "2359/729",
+     "expected_size_proportional": 3.1203703703703702,
+     "census_file_expected": 3.1,
+     "census_file_expected_matches_size_prop": true
+    },
+    {
+     "t1": 5,
+     "t2": 7,
+     "labels": [
+      "C16=(1^4,2)"
+     ],
+     "short_labels": [
+      "C16"
+     ],
+     "classes": [
+      {
+       "label": "C16=(1^4,2)",
+       "short_label": "C16",
+       "order": 2,
+       "trace": 5,
+       "size": 36,
+       "cycle_type_27": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 12,
+       "zero_at_3": false
+      }
+     ],
+     "observed": 0,
+     "in_census_buckets": false,
+     "seen": false,
+     "all_classes_P3_zero": false,
+     "present_at_q3": true,
+     "expected_exact_q3": 0.06934156378600823,
+     "expected_exact_q3_fraction": "337/4860",
+     "expected_size_proportional": 0.46805555555555556,
+     "census_file_expected": null,
+     "census_file_expected_matches_size_prop": null
+    },
+    {
+     "t1": 7,
+     "t2": 7,
+     "labels": [
+      "C1=(1^6)"
+     ],
+     "short_labels": [
+      "C1"
+     ],
+     "classes": [
+      {
+       "label": "C1=(1^6)",
+       "short_label": "C1",
+       "order": 1,
+       "trace": 7,
+       "size": 1,
+       "cycle_type_27": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "P_at_3": 0,
+       "zero_at_3": true
+      }
+     ],
+     "observed": 0,
+     "in_census_buckets": false,
+     "seen": false,
+     "all_classes_P3_zero": true,
+     "present_at_q3": false,
+     "expected_exact_q3": 0.0,
+     "expected_exact_q3_fraction": "0/1",
+     "expected_size_proportional": 0.013001543209876544,
+     "census_file_expected": null,
+     "census_file_expected_matches_size_prop": null
+    }
+   ],
+   "zero_expectation_buckets": [
+    {
+     "t1": -1,
+     "t2": 7,
+     "labels": [
+      "C3=(1^-2,2^4)"
+     ],
+     "short_labels": [
+      "C3"
+     ],
+     "observed": 0,
+     "expected_exact_q3": 0.0,
+     "expected_size_proportional": 0.5850694444444444,
+     "in_census_buckets": false
+    },
+    {
+     "t1": 3,
+     "t2": 7,
+     "labels": [
+      "C2=(1^2,2^2)"
+     ],
+     "short_labels": [
+      "C2"
+     ],
+     "observed": 0,
+     "expected_exact_q3": 0.0,
+     "expected_size_proportional": 3.5104166666666665,
+     "in_census_buckets": false
+    },
+    {
+     "t1": 7,
+     "t2": 7,
+     "labels": [
+      "C1=(1^6)"
+     ],
+     "short_labels": [
+      "C1"
+     ],
+     "observed": 0,
+     "expected_exact_q3": 0.0,
+     "expected_size_proportional": 0.013001543209876544,
+     "in_census_buckets": false
+    }
+   ],
+   "zero_buckets_all_absent_from_census": true,
+   "zero_buckets_observed_total": 0,
+   "fourth_unseen_bucket": {
+    "t1": 5,
+    "t2": 7,
+    "labels": [
+     "C16=(1^4,2)"
+    ],
+    "short_labels": [
+     "C16"
+    ],
+    "observed": 0,
+    "expected_exact_q3": 0.06934156378600823,
+    "expected_size_proportional": 0.46805555555555556,
+    "in_census_buckets": false,
+    "P_at_3": [
+     12
+    ]
+   },
+   "seen_buckets_all_positive_exact_expectation": true,
+   "observed_total_over_seen_buckets": 674,
+   "expected_exact_sum_over_all_buckets": 674.0,
+   "expected_exact_sum_equals_smooth": true
+  }
+ },
+ "paper_crosscheck": {
+  "source": "output/arxiv_table1_comparison.json",
+  "n_rows": 25,
+  "abcd_match_count": 25,
+  "zeros_match_count": 25,
+  "mismatches": [],
+  "all_match": true
+ },
+ "witness_field_notes": [
+  {
+   "label": "C2=(1^2,2^2)",
+   "min_q_from_formula": 4,
+   "explicit_witness_field": "F5",
+   "note": "witness field is above the minimal field; not a contradiction"
+  },
+  {
+   "label": "C3=(1^-2,2^4)",
+   "min_q_from_formula": 4,
+   "explicit_witness_field": "F9",
+   "note": "witness field is above the minimal field; not a contradiction"
+  }
+ ],
+ "q3_validity_note": "q=3 is included: K2910 contains no q != 3 restriction and uses q=3 (sum identity, zero_prob_classes['3'] = C1,C2,C3); K2911 concludes the exact formula holds at q=3; K2917 records that the arXiv Table 1 zero column matches all 25 rows (including q=3).  The only 'excluded: characteristic 3' flag in model.json is the setting of the W(E6)/27-line/sixer dictionary, not of Das's class-count formula. Das's Theorem 1.1 and Corollary 1.3 (arXiv:2002.11183) are stated over every finite field; its exception list is exactly the P_C(q)=0 list found here (modulo an apparent label typo in Corollary 1.3, see below).",
+ "notes": [
+  "q=3 is included: K2910 contains no q != 3 restriction and uses q=3 (sum identity, zero_prob_classes['3'] = C1,C2,C3); K2911 concludes the exact formula holds at q=3; K2917 records that the arXiv Table 1 zero column matches all 25 rows (including q=3).  The only 'excluded: characteristic 3' flag in model.json is the setting of the W(E6)/27-line/sixer dictionary, not of Das's class-count formula. Das's Theorem 1.1 and Corollary 1.3 (arXiv:2002.11183) are stated over every finite field; its exception list is exactly the P_C(q)=0 list found here (modulo an apparent label typo in Corollary 1.3, see below).",
+  "A smooth cubic surface over F_q with Frobenius class C exists iff P_C(q) > 0, because the exact count is |PGL_4(F_q)| * (|C|/51840) * P_C(q) and each factor other than P_C(q) is a positive integer.",
+  "census_f2.json's random sample observed 16 distinct classes (654 consistent surfaces), a strict subset of the 18 classes with P_C(2)>0: C16=(1^4,2) and C17=(2^3) were not sampled (expected counts 0.0568 and 0.8516 in N=654).  No class with P_C(2)=0 was observed.  The '18 F2 classes' in the ledger/realisation status include explicit constructions for those two (K2901), so this is a sampling gap, not a contradiction.",
+  "census_f3.json (674 smooth, 15 seen buckets, 21 classes in seen buckets) is consistent: the three buckets whose classes all have P_C(3)=0, (7,7)=C1, (3,7)=C2 and (-1,7)=C3, are all absent (0 observed; exact expectation 0); the fourth unseen bucket (5,7)=C16 has small positive exact expectation 0.06934 (size-proportional 0.46806), so its absence is expected.  All 15 seen buckets have positive exact expectation.",
+  "realisation_status.json records explicit witnesses for C2 over F5 and C3 over F9 (and C1 over F4); these are explicit-witness fields, not claims of minimality. The formula predicts C2 and C3 already over F4 (expected numbers of surfaces: |PGL_4(F4)|*270*50/51840 = 257040000 and |PGL_4(F4)|*45*2/51840 = 1713600), so the minimal prime power is 4 for both.  This is not a contradiction: an explicit-witness ledger is not a minimality claim.",
+  "Literature note: Das's Corollary 1.3 as rendered in the arXiv HTML of 2002.11183 lists (1^-2,2^2,4) among the q=2 exceptions, but Table 1's P_C for (1^-2,2^2,4)=C19 is q(q-1)^3, which is 2 at q=2 (and the q=2 census observed C19 once).  The class that Table 1 makes vanish at q=2 is C4=(1^2,2^-2,4^2), (q+1)^3(q-2).  This appears to be a label typo in Corollary 1.3, not a formula contradiction: the Table 1 zero column and our factorisations agree 25/25."
+ ],
+ "contradictions": []
+}

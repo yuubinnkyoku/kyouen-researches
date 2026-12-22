@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (375 個, ~3–4 分)
-uv run --locked python -m unittest test_sixer   # テスト (226 個, ~1 分)
+uv run --locked python run.py                  # ゲート (400 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (235 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -122,3 +122,36 @@ uv run --locked python -m unittest test_sixer   # テスト (226 個, ~1 分)
 3. q=5 の class-level は第2標本で改善 (N=46–185, (1,1) p .925)。さらに詰める余地はある。
 4. q≥6 の class-level（点数カウンタのコスト次第）、結合分布の q=5、その他の観測量。
    総括は `K2940`。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 1): 定義体スペクトルと最小体 witness (K2948, K2949)
+
+分布ではなく「どの q でどの類が存在するか」の層を確定した。ラウンドの記録は
+`research/log/2026-12-22-cubic-field-of-definition.md`。
+
+- **判定定理**: 任意の素数べき q で `C が F_q 上実現 ⟺ P_C(q)>0` (q=3 も含む)。
+  `P_C` は全 25 個が 1・2・3 次因子に分解する (3 次既約残差は C9, C12 のみ)。
+- **零点**: q=2: C1,C2,C3,C4,C5,C9,C10 (7 類); q=3: C1,C2,C3; q=5: C1 のみ;
+  q=4 と q≥7: なし。存在類数は q=2: 18, q=3: 22, q=4: 25, q=5: 24, q≥7: 25。
+  最小体: 18 類が q=2、C4,C5,C9,C10 が q=3、C1,C2,C3 が q=4。
+- **C1**: `P_C1=(q−2)(q−3)(q−5)^2` → 分割類は q=4 または q≥7 のときだけ
+  (K2586 の 6-arc 閾値と一致)。
+- **最小体 witness 25 個** (K2949): F2 18, F3 4, F4 3 = C1 Fermat・C2 (C18 witness の
+  底変換; C18²=C2)・C3 (F4 探索 12,409 形式)。C3 係数
+  `[3,2,3,3,0,0,3,3,0,1,2,0,1,0,0,2,0,0,3,3]`、点数 13/369/4033/67329、
+  t=(−1,7,−1,7)、直線数 F4 3 本・F16 27 本。sha256 375615ea…。
+- **底変換**: A_2 の平方の像は 10 類 {C1,C2,C4,C6,C8,C9,C11,C12,C14,C15}。
+  C3 は F2 からの 2 次底変換では来ない (平方根は C4 のみ, C4∉A_2)。F8 へは
+  C7/C12 の 3 乗として来る。べき乗写像はモノイド作用。
+- **census 照合**: F2 census は 16/18 類 (C16, C17 未標本, 期待 .057/.852; 零点類 0 観測)。
+  F3 census の未観測 4 バケット = 零点 3 バケット (7,7),(3,7),(−1,7) + (5,7)=C16 (期待 .069)。
+- 新規: `field_spectrum.py`, `minimal_field_witnesses.py`, `search_c3_f4.py`,
+  `class_power_map.py`, `verify_minimal_witnesses.py`, `opencode_brief_20261222.md`;
+  新ゲート 25 個 (FIELDSPEC/* 10, MINWIT/* 7, POWERMAP/* 8) → **400 ゲート / 235 テスト**。
+  新出力: `output/field_spectrum.json`, `output/minimal_field_witnesses.json`,
+  `output/c3_f4_witness.json`, `output/c3_f4_search.log`, `output/class_power_map.json`,
+  `output/verify_minimal_witnesses.json`, `output/opencode_field_answers_20261222.md`。
+- 残る問い: 非 S6 14 類の一般的構成法 (C3 は探索 witness のまま); mass 公式
+  `Σ_{[X]:C} 1/|Aut| = |C|P_C(q)/51840` と同型類の数; q=5 / q≥6 の class-level;
+  P_C の因子の幾何的意味。

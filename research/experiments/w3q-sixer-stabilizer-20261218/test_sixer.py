@@ -1869,6 +1869,131 @@ class TritangentFixedTests(unittest.TestCase):
         self.assertTrue(any(r["fixed_planes"] == 0 and r["fixed_sixers"] == 2 for r in rows))
 
 
+class FieldSpectrumTests(unittest.TestCase):
+    """Field-of-definition spectrum of the 25 classes (K2948)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "field_spectrum.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        cls.s = cls.d["summary"]
+        cls.pc = {r["short_label"]: r for r in cls.d["per_class"]}
+
+    def test_minimal_fields(self):
+        self.assertEqual(self.s["n_classes_by_min_q"], {"2": 18, "3": 4, "4": 3})
+        self.assertEqual(self.s["classes_by_min_q_short"]["3"],
+                         ["C4", "C5", "C9", "C10"])
+        self.assertEqual(self.s["classes_by_min_q_short"]["4"],
+                         ["C1", "C2", "C3"])
+
+    def test_presence_and_zeros(self):
+        self.assertEqual(self.s["missing_counts_by_q_2_3_4_5"],
+                         {"2": 7, "3": 3, "4": 0, "5": 1})
+        self.assertEqual([self.s["present_class_counts"][str(q)]
+                          for q in (2, 3, 4, 5)], [18, 22, 25, 24])
+        self.assertEqual(self.pc["C1"]["zeros_small_q"], [2, 3, 5])
+        self.assertEqual(self.pc["C1"]["factorisation_text"],
+                         "(q - 2)(q - 3)(q - 5)^2")
+        self.assertEqual(self.pc["C2"]["zeros_small_q"], [2, 3])
+        self.assertEqual(self.pc["C3"]["zeros_small_q"], [2, 3])
+        self.assertTrue(all(self.pc[k]["P_at_4"] > 0 for k in self.pc))
+
+    def test_positivity_and_census(self):
+        self.assertTrue(self.d["integer_positivity"]["all_positive_for_q_ge_7"])
+        self.assertEqual(self.d["integer_positivity"]["explicit_check"]["failures"], [])
+        self.assertEqual(self.s["census_f2_observed_distinct_classes"], 16)
+        self.assertFalse(self.s["census_f2_observed_any_P2_zero"])
+        f3 = self.d["census_crosscheck"]["f3"]
+        self.assertEqual(f3["unseen_buckets"],
+                         [[-1, 7], [3, 7], [5, 7], [7, 7]])
+        self.assertEqual(f3["zero_buckets_observed_total"], 0)
+
+
+class MinimalFieldWitnessTests(unittest.TestCase):
+    """Explicit cubics over the minimal field of definition (K2949)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "minimal_field_witnesses.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        with open(os.path.join(HERE, "output", "c3_f4_witness.json"),
+                  encoding="utf-8") as fh:
+            cls.c3 = json.load(fh)
+        with open(os.path.join(HERE, "output", "witness_table.json"),
+                  encoding="utf-8") as fh:
+            cls.wt = json.load(fh)["witnesses"]
+        cls.by = {r["label"]: r for r in cls.d["rows"]}
+
+    def test_field_split(self):
+        self.assertEqual(self.d["n"], 25)
+        self.assertEqual(self.d["field_counts"], {"2": 18, "3": 4, "4": 3})
+        self.assertTrue(self.d["q_min_matches_field_all"])
+        self.assertTrue(self.d["all_points_ok"])
+        self.assertTrue(self.d["all_prefixes_pin_the_class"])
+        self.assertEqual(self.d["minimal_q_breakdown"]["4"], ["C1", "C2", "C3"])
+
+    def test_f4_witness_counts(self):
+        self.assertEqual(self.by["C1"]["counts"],
+                         {"1": 45, "2": 369, "3": 4545})
+        self.assertEqual(self.by["C2"]["counts"],
+                         {"1": 29, "2": 369, "3": 4289})
+        self.assertEqual(self.by["C3"]["counts"],
+                         {"1": 13, "2": 369, "3": 4033})
+        self.assertEqual(self.by["C1"]["t_values"], [7, 7, 7])
+        self.assertEqual(self.by["C2"]["t_values"], [3, 7, 3])
+        self.assertEqual(self.by["C3"]["t_values"], [-1, 7, -1])
+        for k in ("C1", "C2", "C3"):
+            self.assertIs(self.by[k].get("smooth_over_F4"), True)
+
+    def test_c2_is_base_change_and_c3_is_search(self):
+        c18 = [w for w in self.wt if w["order"] == 4 and w["trace"] == 3
+               and tuple(sorted(w["cycle_type"], reverse=True))
+               == (4, 4, 4, 4, 4, 2, 1, 1, 1, 1, 1)]
+        self.assertEqual(len(c18), 1)
+        self.assertEqual(self.by["C2"]["coefficients"], c18[0]["coefficients"])
+        self.assertEqual(self.by["C3"]["coefficients"], self.c3["coefficients"])
+        self.assertEqual(self.c3["trace_sequence"], [-1, 7, -1, 7])
+        self.assertEqual(self.c3["verification"]["F256_fast_count"], 67329)
+        self.assertEqual(self.c3["counts"],
+                         {"4": 13, "16": 369, "64": 4033})
+        self.assertTrue(self.c3["verification"]["smooth"]["all_certificates_verified"])
+
+
+class PowerMapTests(unittest.TestCase):
+    """Power maps on the 25 classes and base change (K2948)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_power_map.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_base_change_images(self):
+        bc = self.d["base_change"]
+        self.assertEqual(bc["2->4"]["image"],
+                         ["C1", "C2", "C4", "C6", "C8", "C9", "C11", "C12",
+                          "C14", "C15"])
+        self.assertEqual(len(bc["2->4"]["not_base_change_from_A2"]), 15)
+        self.assertIn("C3", bc["2->8"]["image"])
+
+    def test_roots(self):
+        roots = self.d["roots"]
+        self.assertEqual(roots["C3"]["square_roots"], ["C4"])
+        self.assertEqual(roots["C2"]["square_roots"], ["C5", "C18", "C19"])
+        self.assertNotIn("C4", self.d["A"]["2"])
+
+    def test_power_monoid(self):
+        p = self.d["power"]
+        for a in (1, 2, 3):
+            for b in (1, 2, 3):
+                if a * b > 6:
+                    continue
+                for l in p["1"]:
+                    self.assertEqual(p[str(b)][p[str(a)][l]], p[str(a * b)][l])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

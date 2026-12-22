@@ -1,0 +1,2314 @@
+{
+ "all_checks_passed": true,
+ "check_summary": {
+  "failed": 0,
+  "passed": 135,
+  "total": 135
+ },
+ "discrepancies": [],
+ "part_A": {
+  "class_check": {
+   "class_table_key": [
+    3,
+    7,
+    3,
+    7
+   ],
+   "descriptor": {
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "order": 2,
+    "size": 270,
+    "trace": 3
+   },
+   "expected_C2": {
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "order": 2,
+    "size": 270,
+    "trace": 3
+   },
+   "label": "C2=(1^2,2^2)",
+   "matches_expected_C2": true,
+   "matching_keys_t1_t2": [
+    [
+     3,
+     7,
+     3,
+     7
+    ]
+   ],
+   "matching_keys_t1_t2_t3": [
+    [
+     3,
+     7,
+     3,
+     7
+    ]
+   ],
+   "n_classes_with_prefix_t1_t2": 1,
+   "n_classes_with_prefix_t1_t2_t3": 1,
+   "predicted_points_F256_not_counted": 67329,
+   "predicted_t4": 7,
+   "t1_t2": [
+    3,
+    7
+   ],
+   "t1_t2_t3": [
+    3,
+    7,
+    3
+   ]
+  },
+  "conclusion": "The same integer coefficient vector, viewed over F_4, has #X(F4)=29, #X(F16)=369, #X(F64)=4289, i.e. t=(3,7,3). The unique class_table entry with (t1,t2)=(3,7) is (3,7,3,7): order 2, trace 3, size 270, cycle type 2^10,1^7, i.e. C2. This confirms the base-change claim C18 -> C2.",
+  "count_details": {
+   "16": {
+    "fast_count": 369,
+    "independent_count": 369,
+    "independent_method": "full F_q^4 vector enumeration / (q-1)",
+    "points": 369,
+    "t": 7
+   },
+   "2": {
+    "fast_count": 11,
+    "independent_count": 11,
+    "independent_method": "full F_q^4 vector enumeration / (q-1)",
+    "points": 11,
+    "t": 3
+   },
+   "4": {
+    "fast_count": 29,
+    "independent_count": 29,
+    "independent_method": "full F_q^4 vector enumeration / (q-1)",
+    "points": 29,
+    "t": 3
+   },
+   "64": {
+    "fast_count": 4289,
+    "independent_count": 4289,
+    "independent_method": "normalised projective charts, direct monomial evaluation",
+    "points": 4289,
+    "t": 3
+   },
+   "8": {
+    "fast_count": 89,
+    "independent_count": 89,
+    "independent_method": "full F_q^4 vector enumeration / (q-1)",
+    "points": 89,
+    "t": 3
+   }
+  },
+  "counts": {
+   "16": 369,
+   "2": 11,
+   "4": 29,
+   "64": 4289,
+   "8": 89
+  },
+  "discrepancies": [],
+  "embeddings": {
+   "coeff_embedding_equals_integer_labels_for_every_q": true,
+   "f16_image_of_2": 6,
+   "f16_image_of_3": 7,
+   "f16_w_plus_1": 7,
+   "f16_w_squared": 7,
+   "f2_to_f16_is_field_homomorphism": true,
+   "f2_to_f4_is_field_homomorphism": true,
+   "f2_to_f64_is_field_homomorphism": true,
+   "f2_to_f8_is_field_homomorphism": true,
+   "f4_to_f16": {
+    "0": 0,
+    "1": 1,
+    "2": 6,
+    "3": 7
+   },
+   "f4_to_f16_is_field_homomorphism": true,
+   "f4_to_f64": {
+    "0": 0,
+    "1": 1,
+    "2": 58,
+    "3": 59
+   },
+   "f4_to_f64_is_field_homomorphism": true,
+   "f64_alternate_root": 59,
+   "f64_w": 58,
+   "f64_w_cubed": 1,
+   "f64_w_fourth": 58,
+   "f64_w_plus_1": 59,
+   "f64_w_squared": 59,
+   "naive_identity_map_on_f4_is_not_a_homomorphism_into_f16": true,
+   "naive_identity_map_on_f4_is_not_a_homomorphism_into_f64": true,
+   "note": "The witness coefficients are only 0/1, so the F4->F16 remap (0,1,2,3)->(0,1,6,7) and the F4->F64 remap (0,1,2,3)->(0,1,58,59) fix them pointwise; both maps were verified to be injective field homomorphisms. The naive identity map 0,1,2,3->0,1,2,3 is not a field homomorphism into F16 or F64.",
+   "witness_coefficients_are_binary_so_embedding_is_pointwise_identity": true
+  },
+  "original_F2_class_check": {
+   "descriptor": {
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "order": 4,
+    "size": 1620,
+    "trace": 3
+   },
+   "expected_C18": {
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "order": 4,
+    "size": 1620,
+    "trace": 3
+   },
+   "label": "C18=(1^2,4)",
+   "matches_expected_C18": true,
+   "table_key": [
+    3,
+    3,
+    3,
+    7
+   ],
+   "witness_table_cycle_type": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "t_sequence_over_F2": [
+   3,
+   3,
+   3,
+   7
+  ],
+  "t_sequence_over_F4": {
+   "t1": 3,
+   "t2": 7,
+   "t3": 3
+  },
+  "witness_selection": {
+   "all_field2_order4_trace3_rows": [
+    {
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "index": 10,
+     "source": "census_f2 witness"
+    }
+   ],
+   "coefficients": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "cycle_type": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "field": 2,
+   "nonzero_terms": [
+    [
+     [
+      0,
+      0,
+      0,
+      3
+     ],
+     1
+    ],
+    [
+     [
+      0,
+      0,
+      1,
+      2
+     ],
+     1
+    ],
+    [
+     [
+      0,
+      1,
+      2,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      0,
+      2,
+      0,
+      1
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      0,
+      2,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      1,
+      0,
+      1
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      1,
+      1,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      1,
+      2,
+      0,
+      0
+     ],
+     1
+    ],
+    [
+     [
+      2,
+      1,
+      0,
+      0
+     ],
+     1
+    ]
+   ],
+   "order": 4,
+   "points_F": 11,
+   "points_expected": 11,
+   "size": 1620,
+   "source": "census_f2 witness",
+   "table_index": 10,
+   "trace": 3
+  }
+ },
+ "part_B": {
+  "C1_factor_identity": {
+   "P_values": {
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 0,
+    "7": 80
+   },
+   "abcd": [
+    -15,
+    81,
+    -185,
+    150
+   ],
+   "coefficients_match": true,
+   "expansion_abcd": [
+    -15,
+    81,
+    -185,
+    150
+   ],
+   "expected_values": {
+    "4": 2,
+    "5": 0,
+    "7": 80
+   },
+   "expected_values_match": true,
+   "factor_values": {
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 0,
+    "7": 80
+   },
+   "factorization": "(q-2)(q-3)(q-5)^2",
+   "label": "C1=(1^6)",
+   "minimal_q": 4,
+   "values_match": true,
+   "zeros_among_q_values": [
+    2,
+    3,
+    5
+   ]
+  },
+  "P4_min": {
+   "labels": [
+    "C1=(1^6)",
+    "C3=(1^-2,2^4)"
+   ],
+   "value": 2
+  },
+  "P4_positive_all_25": true,
+  "all_P_nonnegative": true,
+  "class_polynomials": {
+   "C10=(1^-2,2,6)": {
+    "P": {
+     "2": 0,
+     "3": 42,
+     "4": 176,
+     "5": 480,
+     "7": 2030
+    },
+    "abcd": [
+     -1,
+     0,
+     -4,
+     0
+    ],
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "label": "C10=(1^-2,2,6)",
+    "minimal_q": 3,
+    "order": 6,
+    "positive_q": [
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 1440,
+    "trace": -1,
+    "zeros": [
+     2
+    ]
+   },
+   "C11=(1^-3,3^3)": {
+    "P": {
+     "2": 27,
+     "3": 144,
+     "4": 425,
+     "5": 972,
+     "7": 3392
+    },
+    "abcd": [
+     3,
+     0,
+     -5,
+     -3
+    ],
+    "cycle_type_27": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "label": "C11=(1^-3,3^3)",
+    "minimal_q": 2,
+    "order": 3,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 80,
+    "trace": -2,
+    "zeros": []
+   },
+   "C12=(1,2^-2,3^-1,6^2)": {
+    "P": {
+     "2": 3,
+     "3": 48,
+     "4": 185,
+     "5": 492,
+     "7": 2048
+    },
+    "abcd": [
+     -1,
+     0,
+     -1,
+     -3
+    ],
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "label": "C12=(1,2^-2,3^-1,6^2)",
+    "minimal_q": 2,
+    "order": 6,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 720,
+    "trace": 2,
+    "zeros": []
+   },
+   "C13=(1^-1,2,3,4^-1,6^-1,12)": {
+    "P": {
+     "2": 27,
+     "3": 112,
+     "4": 325,
+     "5": 756,
+     "7": 2752
+    },
+    "abcd": [
+     1,
+     0,
+     1,
+     1
+    ],
+    "cycle_type_27": [
+     12,
+     12,
+     3
+    ],
+    "label": "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "minimal_q": 2,
+    "order": 12,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 4320,
+    "trace": 0,
+    "zeros": []
+   },
+   "C14=(3^-1,9)": {
+    "P": {
+     "2": 18,
+     "3": 84,
+     "4": 260,
+     "5": 630,
+     "7": 2408
+    },
+    "abcd": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "cycle_type_27": [
+     9,
+     9,
+     9
+    ],
+    "label": "C14=(3^-1,9)",
+    "minimal_q": 2,
+    "order": 9,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 5760,
+    "trace": 1,
+    "zeros": []
+   },
+   "C15=(1,5)": {
+    "P": {
+     "2": 20,
+     "3": 90,
+     "4": 272,
+     "5": 650,
+     "7": 2450
+    },
+    "abcd": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "cycle_type_27": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     1,
+     1
+    ],
+    "label": "C15=(1,5)",
+    "minimal_q": 2,
+    "order": 5,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 5184,
+    "trace": 2,
+    "zeros": []
+   },
+   "C16=(1^4,2)": {
+    "P": {
+     "2": 2,
+     "3": 12,
+     "4": 60,
+     "5": 200,
+     "7": 1092
+    },
+    "abcd": [
+     -5,
+     9,
+     -5,
+     0
+    ],
+    "cycle_type_27": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "label": "C16=(1^4,2)",
+    "minimal_q": 2,
+    "order": 2,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 36,
+    "trace": 5,
+    "zeros": []
+   },
+   "C17=(2^3)": {
+    "P": {
+     "2": 2,
+     "3": 36,
+     "4": 156,
+     "5": 440,
+     "7": 1932
+    },
+    "abcd": [
+     -1,
+     -3,
+     3,
+     0
+    ],
+    "cycle_type_27": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "C17=(2^3)",
+    "minimal_q": 2,
+    "order": 2,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 540,
+    "trace": 1,
+    "zeros": []
+   },
+   "C18=(1^2,4)": {
+    "P": {
+     "2": 18,
+     "3": 96,
+     "4": 300,
+     "5": 720,
+     "7": 2688
+    },
+    "abcd": [
+     1,
+     -1,
+     -1,
+     0
+    ],
+    "cycle_type_27": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "label": "C18=(1^2,4)",
+    "minimal_q": 2,
+    "order": 4,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 1620,
+    "trace": 3,
+    "zeros": []
+   },
+   "C19=(1^-2,2^2,4)": {
+    "P": {
+     "2": 2,
+     "3": 24,
+     "4": 108,
+     "5": 320,
+     "7": 1512
+    },
+    "abcd": [
+     -3,
+     3,
+     -1,
+     0
+    ],
+    "cycle_type_27": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1
+    ],
+    "label": "C19=(1^-2,2^2,4)",
+    "minimal_q": 2,
+    "order": 4,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 540,
+    "trace": -1,
+    "zeros": []
+   },
+   "C1=(1^6)": {
+    "P": {
+     "2": 0,
+     "3": 0,
+     "4": 2,
+     "5": 0,
+     "7": 80
+    },
+    "abcd": [
+     -15,
+     81,
+     -185,
+     150
+    ],
+    "cycle_type_27": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "label": "C1=(1^6)",
+    "minimal_q": 4,
+    "order": 1,
+    "positive_q": [
+     4,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 1,
+    "trace": 7,
+    "zeros": [
+     2,
+     3,
+     5
+    ]
+   },
+   "C20=(2,4^-1,8)": {
+    "P": {
+     "2": 30,
+     "3": 120,
+     "4": 340,
+     "5": 780,
+     "7": 2800
+    },
+    "abcd": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "cycle_type_27": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "label": "C20=(2,4^-1,8)",
+    "minimal_q": 2,
+    "order": 8,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 6480,
+    "trace": 1,
+    "zeros": []
+   },
+   "C21=(1,2,3)": {
+    "P": {
+     "2": 2,
+     "3": 30,
+     "4": 132,
+     "5": 380,
+     "7": 1722
+    },
+    "abcd": [
+     -2,
+     0,
+     1,
+     0
+    ],
+    "cycle_type_27": [
+     6,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "C21=(1,2,3)",
+    "minimal_q": 2,
+    "order": 6,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 1440,
+    "trace": 2,
+    "zeros": []
+   },
+   "C22=(1^-2,2,3^2)": {
+    "P": {
+     "2": 20,
+     "3": 102,
+     "4": 312,
+     "5": 740,
+     "7": 2730
+    },
+    "abcd": [
+     1,
+     0,
+     -2,
+     0
+    ],
+    "cycle_type_27": [
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "label": "C22=(1^-2,2,3^2)",
+    "minimal_q": 2,
+    "order": 6,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 1440,
+    "trace": -1,
+    "zeros": []
+   },
+   "C23=(6)": {
+    "P": {
+     "2": 8,
+     "3": 54,
+     "4": 192,
+     "5": 500,
+     "7": 2058
+    },
+    "abcd": [
+     -1,
+     0,
+     0,
+     0
+    ],
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "label": "C23=(6)",
+    "minimal_q": 2,
+    "order": 6,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 4320,
+    "trace": 1,
+    "zeros": []
+   },
+   "C24=(1,2^-1,3^-1,4,6)": {
+    "P": {
+     "2": 14,
+     "3": 78,
+     "4": 252,
+     "5": 620,
+     "7": 2394
+    },
+    "abcd": [
+     0,
+     0,
+     -1,
+     0
+    ],
+    "cycle_type_27": [
+     12,
+     6,
+     4,
+     4,
+     1
+    ],
+    "label": "C24=(1,2^-1,3^-1,4,6)",
+    "minimal_q": 2,
+    "order": 12,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 4320,
+    "trace": 2,
+    "zeros": []
+   },
+   "C25=(1^-1,2,5)": {
+    "P": {
+     "2": 12,
+     "3": 72,
+     "4": 240,
+     "5": 600,
+     "7": 2352
+    },
+    "abcd": [
+     0,
+     -1,
+     0,
+     0
+    ],
+    "cycle_type_27": [
+     10,
+     5,
+     5,
+     5,
+     2
+    ],
+    "label": "C25=(1^-1,2,5)",
+    "minimal_q": 2,
+    "order": 10,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 5184,
+    "trace": 0,
+    "zeros": []
+   },
+   "C2=(1^2,2^2)": {
+    "P": {
+     "2": 0,
+     "3": 0,
+     "4": 50,
+     "5": 216,
+     "7": 1280
+    },
+    "abcd": [
+     -3,
+     -3,
+     7,
+     6
+    ],
+    "cycle_type_27": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "label": "C2=(1^2,2^2)",
+    "minimal_q": 4,
+    "order": 2,
+    "positive_q": [
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 270,
+    "trace": 3,
+    "zeros": [
+     2,
+     3
+    ]
+   },
+   "C3=(1^-2,2^4)": {
+    "P": {
+     "2": 0,
+     "3": 0,
+     "4": 2,
+     "5": 48,
+     "7": 560
+    },
+    "abcd": [
+     -7,
+     9,
+     23,
+     -42
+    ],
+    "cycle_type_27": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "C3=(1^-2,2^4)",
+    "minimal_q": 4,
+    "order": 2,
+    "positive_q": [
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 45,
+    "trace": -1,
+    "zeros": [
+     2,
+     3
+    ]
+   },
+   "C4=(1^2,2^-2,4^2)": {
+    "P": {
+     "2": 0,
+     "3": 64,
+     "4": 250,
+     "5": 648,
+     "7": 2560
+    },
+    "abcd": [
+     1,
+     -3,
+     -5,
+     -2
+    ],
+    "cycle_type_27": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     1,
+     1,
+     1
+    ],
+    "label": "C4=(1^2,2^-2,4^2)",
+    "minimal_q": 3,
+    "order": 4,
+    "positive_q": [
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 540,
+    "trace": 3,
+    "zeros": [
+     2
+    ]
+   },
+   "C5=(2,4)": {
+    "P": {
+     "2": 0,
+     "3": 40,
+     "4": 170,
+     "5": 468,
+     "7": 2000
+    },
+    "abcd": [
+     -1,
+     -1,
+     -1,
+     -2
+    ],
+    "cycle_type_27": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1
+    ],
+    "label": "C5=(2,4)",
+    "minimal_q": 3,
+    "order": 4,
+    "positive_q": [
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 3240,
+    "trace": 1,
+    "zeros": [
+     2
+    ]
+   },
+   "C6=(1^3,3)": {
+    "P": {
+     "2": 18,
+     "3": 84,
+     "4": 260,
+     "5": 630,
+     "7": 2408
+    },
+    "abcd": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "cycle_type_27": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "label": "C6=(1^3,3)",
+    "minimal_q": 2,
+    "order": 3,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 240,
+    "trace": 4,
+    "zeros": []
+   },
+   "C7=(1,2,3^-1,6)": {
+    "P": {
+     "2": 30,
+     "3": 132,
+     "4": 380,
+     "5": 870,
+     "7": 3080
+    },
+    "abcd": [
+     2,
+     0,
+     -1,
+     0
+    ],
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "C7=(1,2,3^-1,6)",
+    "minimal_q": 2,
+    "order": 6,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 1440,
+    "trace": 2,
+    "zeros": []
+   },
+   "C8=(1^-1,2^2,3)": {
+    "P": {
+     "2": 18,
+     "3": 84,
+     "4": 260,
+     "5": 630,
+     "7": 2408
+    },
+    "abcd": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "cycle_type_27": [
+     6,
+     6,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "label": "C8=(1^-1,2^2,3)",
+    "minimal_q": 2,
+    "order": 6,
+    "positive_q": [
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 2160,
+    "trace": 0,
+    "zeros": []
+   },
+   "C9=(3^2)": {
+    "P": {
+     "2": 0,
+     "3": 6,
+     "4": 68,
+     "5": 252,
+     "7": 1370
+    },
+    "abcd": [
+     -3,
+     0,
+     -2,
+     12
+    ],
+    "cycle_type_27": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "label": "C9=(3^2)",
+    "minimal_q": 3,
+    "order": 3,
+    "positive_q": [
+     3,
+     4,
+     5,
+     7
+    ],
+    "ratio_consistent": true,
+    "size": 480,
+    "trace": 1,
+    "zeros": [
+     2
+    ]
+   }
+  },
+  "label_cycle_type_note": "class_prediction labels are Das virtual Frame types, not 27-line cycle types. label -> 27-line cycle type / #C / trace / abcd was read from output/das_table1_muse.txt, matched uniquely to the 25 census.class_table() descriptors via (27-line cycle type, trace), and the class_prediction abcd/size/trace were re-checked against both class_table() and the raw table.",
+  "ledger_min_q_consistency": {
+   "all_match": true,
+   "rows_with_ledger_min_q": [
+    {
+     "P_C(2)": 0,
+     "P_C(4)": 2,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C1=(1^6)",
+     "ledger_min_q": 4,
+     "minimal_q": 4,
+     "order": 1,
+     "s6_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "size": 1,
+     "trace": 7
+    },
+    {
+     "P_C(2)": 0,
+     "P_C(4)": 50,
+     "cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C2=(1^2,2^2)",
+     "ledger_min_q": 4,
+     "minimal_q": 4,
+     "order": 2,
+     "s6_type": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "size": 270,
+     "trace": 3
+    },
+    {
+     "P_C(2)": 0,
+     "P_C(4)": 170,
+     "cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+     ],
+     "label": "C5=(2,4)",
+     "ledger_min_q": 3,
+     "minimal_q": 3,
+     "order": 4,
+     "s6_type": [
+      4,
+      2
+     ],
+     "size": 3240,
+     "trace": 1
+    },
+    {
+     "P_C(2)": 0,
+     "P_C(4)": 68,
+     "cycle_type": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "label": "C9=(3^2)",
+     "ledger_min_q": 3,
+     "minimal_q": 3,
+     "order": 3,
+     "s6_type": [
+      3,
+      3
+     ],
+     "size": 480,
+     "trace": 1
+    }
+   ]
+  },
+  "ledger_missing_mapping": [
+   {
+    "P_C(2)": 0,
+    "P_C(4)": 2,
+    "cycle_type": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "label": "C1=(1^6)",
+    "ledger_min_q": 4,
+    "minimal_q": 4,
+    "order": 1,
+    "s6_type": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "size": 1,
+    "trace": 7
+   },
+   {
+    "P_C(2)": 0,
+    "P_C(4)": 50,
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "label": "C2=(1^2,2^2)",
+    "ledger_min_q": 4,
+    "minimal_q": 4,
+    "order": 2,
+    "s6_type": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "size": 270,
+    "trace": 3
+   },
+   {
+    "P_C(2)": 0,
+    "P_C(4)": 2,
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "C3=(1^-2,2^4)",
+    "ledger_min_q": null,
+    "minimal_q": 4,
+    "order": 2,
+    "s6_type": null,
+    "size": 45,
+    "trace": -1
+   },
+   {
+    "P_C(2)": 0,
+    "P_C(4)": 250,
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     1,
+     1,
+     1
+    ],
+    "label": "C4=(1^2,2^-2,4^2)",
+    "ledger_min_q": null,
+    "minimal_q": 3,
+    "order": 4,
+    "s6_type": null,
+    "size": 540,
+    "trace": 3
+   },
+   {
+    "P_C(2)": 0,
+    "P_C(4)": 170,
+    "cycle_type": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1
+    ],
+    "label": "C5=(2,4)",
+    "ledger_min_q": 3,
+    "minimal_q": 3,
+    "order": 4,
+    "s6_type": [
+     4,
+     2
+    ],
+    "size": 3240,
+    "trace": 1
+   },
+   {
+    "P_C(2)": 0,
+    "P_C(4)": 68,
+    "cycle_type": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "label": "C9=(3^2)",
+    "ledger_min_q": 3,
+    "minimal_q": 3,
+    "order": 3,
+    "s6_type": [
+     3,
+     3
+    ],
+    "size": 480,
+    "trace": 1
+   },
+   {
+    "P_C(2)": 0,
+    "P_C(4)": 176,
+    "cycle_type": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "label": "C10=(1^-2,2,6)",
+    "ledger_min_q": null,
+    "minimal_q": 3,
+    "order": 6,
+    "s6_type": null,
+    "size": 1440,
+    "trace": -1
+   }
+  ],
+  "minimal_q_breakdown": {
+   "2": {
+    "count": 18,
+    "labels": [
+     "C6=(1^3,3)",
+     "C7=(1,2,3^-1,6)",
+     "C8=(1^-1,2^2,3)",
+     "C11=(1^-3,3^3)",
+     "C12=(1,2^-2,3^-1,6^2)",
+     "C13=(1^-1,2,3,4^-1,6^-1,12)",
+     "C14=(3^-1,9)",
+     "C15=(1,5)",
+     "C16=(1^4,2)",
+     "C17=(2^3)",
+     "C18=(1^2,4)",
+     "C19=(1^-2,2^2,4)",
+     "C20=(2,4^-1,8)",
+     "C21=(1,2,3)",
+     "C22=(1^-2,2,3^2)",
+     "C23=(6)",
+     "C24=(1,2^-1,3^-1,4,6)",
+     "C25=(1^-1,2,5)"
+    ]
+   },
+   "3": {
+    "count": 4,
+    "labels": [
+     "C4=(1^2,2^-2,4^2)",
+     "C5=(2,4)",
+     "C9=(3^2)",
+     "C10=(1^-2,2,6)"
+    ]
+   },
+   "4": {
+    "count": 3,
+    "labels": [
+     "C1=(1^6)",
+     "C2=(1^2,2^2)",
+     "C3=(1^-2,2^4)"
+    ]
+   },
+   "5": {
+    "count": 0,
+    "labels": []
+   },
+   "7": {
+    "count": 0,
+    "labels": []
+   }
+  },
+  "minimal_q_breakdown_matches_expected": true,
+  "minimal_q_by_class": {
+   "C10=(1^-2,2,6)": 3,
+   "C11=(1^-3,3^3)": 2,
+   "C12=(1,2^-2,3^-1,6^2)": 2,
+   "C13=(1^-1,2,3,4^-1,6^-1,12)": 2,
+   "C14=(3^-1,9)": 2,
+   "C15=(1,5)": 2,
+   "C16=(1^4,2)": 2,
+   "C17=(2^3)": 2,
+   "C18=(1^2,4)": 2,
+   "C19=(1^-2,2^2,4)": 2,
+   "C1=(1^6)": 4,
+   "C20=(2,4^-1,8)": 2,
+   "C21=(1,2,3)": 2,
+   "C22=(1^-2,2,3^2)": 2,
+   "C23=(6)": 2,
+   "C24=(1,2^-1,3^-1,4,6)": 2,
+   "C25=(1^-1,2,5)": 2,
+   "C2=(1^2,2^2)": 4,
+   "C3=(1^-2,2^4)": 4,
+   "C4=(1^2,2^-2,4^2)": 3,
+   "C5=(2,4)": 3,
+   "C6=(1^3,3)": 2,
+   "C7=(1,2,3^-1,6)": 2,
+   "C8=(1^-1,2^2,3)": 2,
+   "C9=(3^2)": 3
+  },
+  "n_classes": 25,
+  "q_values": [
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "source": "output/das_exact_prediction.json class_prediction",
+  "sum_identity": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "7": true
+  },
+  "total_class_size": 51840,
+  "zero_q2_equals_das_zero_q2_keys": true,
+  "zero_q2_equals_ledger_missing_over_f2": true,
+  "zero_sets": {
+   "2": {
+    "class_keys": [
+     [
+      1,
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      7
+     ],
+     [
+      2,
+      [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      3
+     ],
+     [
+      2,
+      [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       1,
+       1,
+       1
+      ],
+      -1
+     ],
+     [
+      4,
+      [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       1,
+       1,
+       1
+      ],
+      3
+     ],
+     [
+      4,
+      [
+       4,
+       4,
+       4,
+       4,
+       4,
+       2,
+       2,
+       2,
+       1
+      ],
+      1
+     ],
+     [
+      3,
+      [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      6,
+      [
+       6,
+       6,
+       6,
+       6,
+       3
+      ],
+      -1
+     ]
+    ],
+    "count": 7,
+    "labels": [
+     "C1=(1^6)",
+     "C2=(1^2,2^2)",
+     "C3=(1^-2,2^4)",
+     "C4=(1^2,2^-2,4^2)",
+     "C5=(2,4)",
+     "C9=(3^2)",
+     "C10=(1^-2,2,6)"
+    ]
+   },
+   "3": {
+    "class_keys": [
+     [
+      1,
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      7
+     ],
+     [
+      2,
+      [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      3
+     ],
+     [
+      2,
+      [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       1,
+       1,
+       1
+      ],
+      -1
+     ]
+    ],
+    "count": 3,
+    "labels": [
+     "C1=(1^6)",
+     "C2=(1^2,2^2)",
+     "C3=(1^-2,2^4)"
+    ]
+   },
+   "4": {
+    "class_keys": [],
+    "count": 0,
+    "labels": []
+   },
+   "5": {
+    "class_keys": [
+     [
+      1,
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      7
+     ]
+    ],
+    "count": 1,
+    "labels": [
+     "C1=(1^6)"
+    ]
+   },
+   "7": {
+    "class_keys": [],
+    "count": 0,
+    "labels": []
+   }
+  },
+  "zero_sets_match_das_zero_prob_classes": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "7": true
+  }
+ },
+ "summary": {
+  "C1_values": {
+   "2": 0,
+   "3": 0,
+   "4": 2,
+   "5": 0,
+   "7": 80
+  },
+  "F2_C18_witness_viewed_over_F4": {
+   "class": {
+    "cycle_type": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "order": 2,
+    "size": 270,
+    "trace": 3
+   },
+   "counts": {
+    "16": 369,
+    "2": 11,
+    "4": 29,
+    "64": 4289,
+    "8": 89
+   },
+   "is_C2": true,
+   "t_over_F4": {
+    "t1": 3,
+    "t2": 7,
+    "t3": 3
+   }
+  },
+  "P_C_2_zero_labels": [
+   "C1=(1^6)",
+   "C2=(1^2,2^2)",
+   "C3=(1^-2,2^4)",
+   "C4=(1^2,2^-2,4^2)",
+   "C5=(2,4)",
+   "C9=(3^2)",
+   "C10=(1^-2,2,6)"
+  ],
+  "P_C_2_zero_matches_ledger_missing": true,
+  "P_C_4_positive_all_25": true,
+  "all_checks_passed": true,
+  "minimal_q_breakdown": {
+   "2": [
+    "C6=(1^3,3)",
+    "C7=(1,2,3^-1,6)",
+    "C8=(1^-1,2^2,3)",
+    "C11=(1^-3,3^3)",
+    "C12=(1,2^-2,3^-1,6^2)",
+    "C13=(1^-1,2,3,4^-1,6^-1,12)",
+    "C14=(3^-1,9)",
+    "C15=(1,5)",
+    "C16=(1^4,2)",
+    "C17=(2^3)",
+    "C18=(1^2,4)",
+    "C19=(1^-2,2^2,4)",
+    "C20=(2,4^-1,8)",
+    "C21=(1,2,3)",
+    "C22=(1^-2,2,3^2)",
+    "C23=(6)",
+    "C24=(1,2^-1,3^-1,4,6)",
+    "C25=(1^-1,2,5)"
+   ],
+   "3": [
+    "C4=(1^2,2^-2,4^2)",
+    "C5=(2,4)",
+    "C9=(3^2)",
+    "C10=(1^-2,2,6)"
+   ],
+   "4": [
+    "C1=(1^6)",
+    "C2=(1^2,2^2)",
+    "C3=(1^-2,2^4)"
+   ]
+  }
+ },
+ "task": "Independent verification: C18 -> C2 base change and zero-probability minimal fields"
+}

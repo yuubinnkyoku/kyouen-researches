@@ -1851,6 +1851,193 @@ def gate_tritangent_fixed_counts():
     return {"n_planes": d["n_planes"], "total_fixed_planes": d["total_fixed_planes"]}
 
 
+def gate_field_spectrum():
+    """Field-of-definition spectrum: class C occurs over F_q iff P_C(q) > 0 (K2948)."""
+    import json
+    with open(os.path.join(OUT, "field_spectrum.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    pc = {r["short_label"]: r for r in d["per_class"]}
+    present = s["present_class_counts"]
+    gate("FIELDSPEC/25_classes_min_q_18_at_2_4_at_3_3_at_4",
+         s["n_classes"] == 25
+         and s["n_classes_by_min_q"] == {"2": 18, "3": 4, "4": 3}
+         and s["classes_by_min_q_short"]["3"] == ["C4", "C5", "C9", "C10"]
+         and s["classes_by_min_q_short"]["4"] == ["C1", "C2", "C3"],
+         s["n_classes_by_min_q"])
+    gate("FIELDSPEC/missing_counts_7_3_0_1_at_q_2_3_4_5",
+         s["missing_counts_by_q_2_3_4_5"] == {"2": 7, "3": 3, "4": 0, "5": 1}
+         and s["missing_classes_by_q_2_3_4_5"]["3"]
+             == ["C1=(1^6)", "C2=(1^2,2^2)", "C3=(1^-2,2^4)"]
+         and s["missing_classes_by_q_2_3_4_5"]["5"] == ["C1=(1^6)"],
+         s["missing_counts_by_q_2_3_4_5"])
+    gate("FIELDSPEC/present_18_22_25_24_then_25_for_q_ge_7",
+         [present[str(q)] for q in (2, 3, 4, 5)] == [18, 22, 25, 24]
+         and all(present[str(q)] == 25
+                 for q in (7, 8, 9, 11, 13, 16, 17, 19, 23, 25)),
+         [present[str(q)] for q in (2, 3, 4, 5)])
+    gate("FIELDSPEC/C1_factorisation_and_zeros_(q-2)(q-3)(q-5)^2",
+         pc["C1"]["factorisation_text"] == "(q - 2)(q - 3)(q - 5)^2"
+         and pc["C1"]["zeros_small_q"] == [2, 3, 5]
+         and pc["C1"]["min_q"] == 4 and pc["C1"]["P_at_4"] == 2,
+         pc["C1"]["factorisation_text"])
+    gate("FIELDSPEC/C2_C3_zeros_at_2_3_min_q_4",
+         pc["C2"]["zeros_small_q"] == [2, 3] and pc["C2"]["min_q"] == 4
+         and pc["C3"]["zeros_small_q"] == [2, 3] and pc["C3"]["min_q"] == 4,
+         [pc["C2"]["min_q"], pc["C3"]["min_q"]])
+    gate("FIELDSPEC/all_P_positive_for_integers_q_ge_7",
+         d["integer_positivity"]["all_positive_for_q_ge_7"] is True
+         and d["integer_positivity"]["failures"] == []
+         and d["integer_positivity"]["explicit_check"]["n_pairs_checked"] == 2350,
+         d["integer_positivity"]["claim"])
+    gate("FIELDSPEC/sum_rule_and_zero_classes_match_das_json",
+         all(d["identities"]["sum_C_size_times_P_C_equals_51840_q4"].values())
+         and d["identities"]["sum_q4_probabilities_equals_1"] is True
+         and d["identities"]["zero_prob_classes_match_das_exact_prediction_json"]["2"] is True,
+         "ok")
+    gate("FIELDSPEC/q2_census_16_of_18_seen_no_zero_class_observed",
+         s["census_f2_observed_any_P2_zero"] is False
+         and s["census_f2_observed_distinct_classes"] == 16
+         and s["census_f2_unobserved_positive_classes"]
+             == ["C16=(1^4,2)", "C17=(2^3)"],
+         [s["census_f2_observed_distinct_classes"],
+          s["census_f2_unobserved_positive_classes"]])
+    f3 = d["census_crosscheck"]["f3"]
+    gate("FIELDSPEC/q3_unseen_buckets_3_zero_buckets_plus_5_7",
+         f3["unseen_buckets"] == [[-1, 7], [3, 7], [5, 7], [7, 7]]
+         and f3["zero_buckets_all_absent_from_census"] is True
+         and f3["zero_buckets_observed_total"] == 0
+         and f3["fourth_unseen_bucket"]["t1"] == 5
+         and f3["fourth_unseen_bucket"]["t2"] == 7
+         and f3["fourth_unseen_bucket"]["short_labels"] == ["C16"]
+         and f3["fourth_unseen_bucket"]["observed"] == 0
+         and sorted(b["short_labels"][0] for b in f3["zero_expectation_buckets"])
+             == ["C1", "C2", "C3"]
+         and all(b["observed"] == 0 for b in f3["zero_expectation_buckets"]),
+         f3["unseen_buckets"])
+    gate("FIELDSPEC/no_contradictions", d["contradictions"] == [], d["contradictions"])
+    return {"min_q": s["n_classes_by_min_q"],
+            "present_2_3_4_5": [present[str(q)] for q in (2, 3, 4, 5)],
+            "q4_C1_C2_C3_probability": [s["q4_c1_probability"],
+                                         s["q4_c2_probability"],
+                                         s["q4_c3_probability"]]}
+
+
+def gate_minimal_field_witnesses():
+    """Explicit cubics over the minimal field of definition (K2949)."""
+    import json
+    import hashlib
+    with open(os.path.join(OUT, "minimal_field_witnesses.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "witness_table.json"), encoding="utf-8") as fh:
+        wt = json.load(fh)["witnesses"]
+    with open(os.path.join(OUT, "c3_f4_witness.json"), encoding="utf-8") as fh:
+        c3 = json.load(fh)
+    with open(os.path.join(OUT, "verify_minimal_witnesses.json"), encoding="utf-8") as fh:
+        vb = json.load(fh)
+    rows = d["rows"]
+    by = {r["label"]: r for r in rows}
+    gate("MINWIT/25_rows_field_split_18_4_3",
+         d["n"] == 25 and d["field_counts"] == {"2": 18, "3": 4, "4": 3}
+         and d["q_min_matches_field_all"] is True
+         and d["all_points_ok"] is True
+         and d["all_prefixes_pin_the_class"] is True,
+         d["field_counts"])
+    gate("MINWIT/minimal_field_breakdown",
+         d["minimal_q_breakdown"]["4"] == ["C1", "C2", "C3"]
+         and d["minimal_q_breakdown"]["3"] == ["C4", "C5", "C9", "C10"]
+         and len(d["minimal_q_breakdown"]["2"]) == 18,
+         {k: len(v) for k, v in d["minimal_q_breakdown"].items()})
+    gate("MINWIT/F4_three_witnesses_counts_45_29_13",
+         by["C1"]["counts"] == {"1": 45, "2": 369, "3": 4545}
+         and by["C2"]["counts"] == {"1": 29, "2": 369, "3": 4289}
+         and by["C3"]["counts"] == {"1": 13, "2": 369, "3": 4033},
+         [by["C1"]["counts"], by["C2"]["counts"], by["C3"]["counts"]])
+    gate("MINWIT/F4_witnesses_smooth_and_t_prefixes",
+         by["C1"].get("smooth_over_F4") is True
+         and by["C2"].get("smooth_over_F4") is True
+         and by["C3"].get("smooth_over_F4") is True
+         and by["C1"]["t_values"] == [7, 7, 7]
+         and by["C2"]["t_values"] == [3, 7, 3]
+         and by["C3"]["t_values"] == [-1, 7, -1],
+         [by["C1"].get("smooth_over_F4"), by["C2"].get("smooth_over_F4"),
+          by["C3"].get("smooth_over_F4")])
+    c18 = [w for w in wt
+           if w["order"] == 4 and w["trace"] == 3
+           and tuple(sorted(w["cycle_type"], reverse=True))
+               == (4, 4, 4, 4, 4, 2, 1, 1, 1, 1, 1)]
+    gate("MINWIT/C2_F4_is_base_change_of_F2_C18_witness",
+         len(c18) == 1 and c18[0]["field"] == 2
+         and by["C2"]["coefficients"] == c18[0]["coefficients"]
+         and by["C2"]["counts"] == {"1": 29, "2": 369, "3": 4289}
+         and "C18" in by["C2"]["source"],
+         [c18[0]["source"] if c18 else None, by["C2"]["counts"]])
+    cs = by["C3"]["coefficients"]
+    sha = hashlib.sha256(
+        json.dumps(cs, separators=(",", ":")).encode("utf-8")).hexdigest()
+    gate("MINWIT/C3_F4_search_witness_matches_c3_f4_witness_json",
+         cs == c3["coefficients"] and sha == c3["sha256"]
+         and by["C3"]["counts"] == {"1": 13, "2": 369, "3": 4033}
+         and c3["verification"]["F256_fast_count"] == 67329
+         and c3["trace_sequence"] == [-1, 7, -1, 7]
+         and c3["verification"]["smooth"]["all_certificates_verified"] is True
+         and c3["verification"]["rational_lines"]
+             == {"F16": 27, "F4": 3, "cycle_type_2^12_1^3_confirmed": True},
+         [sha, c3["samples_tried"], c3["seconds"]])
+    gate("MINWIT/independent_base_change_verification_all_checks_passed",
+         vb["all_checks_passed"] is True and vb["discrepancies"] == []
+         and vb["part_A"]["class_check"]["matches_expected_C2"] is True
+         and vb["summary"]["C1_values"] == {"2": 0, "3": 0, "4": 2, "5": 0, "7": 80},
+         sorted(vb["summary"]["minimal_q_breakdown"]))
+    return {"n": d["n"], "field_counts": d["field_counts"],
+            "c3_samples_tried": c3["samples_tried"], "c3_seconds": c3["seconds"]}
+
+
+def gate_class_power_map():
+    """Power maps on the 25 classes and base change (K2948, section)."""
+    import json
+    with open(os.path.join(OUT, "class_power_map.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    A = d["A"]
+    power = d["power"]
+    bc = d["base_change"]
+    gate("POWERMAP/A_2_A_3_A_4_A_5_sizes_18_22_25_24",
+         [len(A[str(q)]) for q in (2, 3, 4, 5)] == [18, 22, 25, 24]
+         and [len(A[str(q)]) for q in (7, 8, 9)] == [25, 25, 25],
+         [len(A[str(q)]) for q in (2, 3, 4, 5)])
+    gate("POWERMAP/A2_squares_are_10_classes",
+         bc["2->4"]["image"]
+             == ["C1", "C2", "C4", "C6", "C8", "C9", "C11", "C12", "C14", "C15"]
+         and bc["2->4"]["image_size"] == 10
+         and len(bc["2->4"]["not_base_change_from_A2"]) == 15,
+         bc["2->4"]["image"])
+    gate("POWERMAP/C3_squareroot_only_C4_which_is_absent_at_q2",
+         d["roots"]["C3"]["square_roots"] == ["C4"]
+         and "C4" not in A["2"],
+         d["roots"]["C3"]["square_roots"])
+    gate("POWERMAP/C2_squareroots_C5_C18_C19_and_C18_is_present_at_q2",
+         d["roots"]["C2"]["square_roots"] == ["C5", "C18", "C19"]
+         and "C18" in A["2"] and "C19" in A["2"],
+         d["roots"]["C2"]["square_roots"])
+    gate("POWERMAP/C3_is_a_cube_from_A2",
+         "C3" in bc["2->8"]["image"], bc["2->8"]["image"])
+    ok = True
+    for a in (1, 2, 3):
+        for b in (1, 2, 3):
+            if a * b > 6:
+                continue
+            for l in power["1"]:
+                if power[str(b)][power[str(a)][l]] != power[str(a * b)][l]:
+                    ok = False
+    gate("POWERMAP/power_maps_compose_as_a_monoid_action", ok, "power[n*m] = power[n] o power[m]")
+    gate("POWERMAP/power_1_is_identity",
+         all(power["1"][l] == l for l in power["1"]), "ok")
+    gate("POWERMAP/base_change_images_stay_in_A_qn",
+         all(v["image_is_subset_of_A_qn"] for v in bc.values()), "ok")
+    return {"A_sizes": {q: len(v) for q, v in A.items()},
+            "A2_square_image": bc["2->4"]["image"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2393,6 +2580,9 @@ def main():
     joint5_out = gate_joint_lines_trace_q5()
     sixfix_out = gate_sixer_fixed_counts()
     trit45_out = gate_tritangent_fixed_counts()
+    fieldspec_out = gate_field_spectrum()
+    minwit_out = gate_minimal_field_witnesses()
+    powmap_out = gate_class_power_map()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2482,6 +2672,9 @@ def main():
         "joint_lines_trace_q5": joint5_out,
         "sixer_fixed_counts": sixfix_out,
         "tritangent_fixed_counts": trit45_out,
+        "field_spectrum": fieldspec_out,
+        "minimal_field_witnesses": minwit_out,
+        "class_power_map": powmap_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

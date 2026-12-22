@@ -1,0 +1,60 @@
+# opencode field-of-definition brief: model answers (2026-12-22)
+
+Brief: `opencode_brief_20261222.md`. Models: muse-ember-1.1-free and deepseek-v4.1-flash-free via opencode CLI.
+
+## muse-ember-1.1-free (final answer)
+
+## 1. Occurrence $\iff P_C(q)>0$: valid, with two caveats
+
+Yes. Das Thm 1.1 (Table 1) gives, for every prime power $q$,
+$$
+\#\{S\in X(\mathbf F_q):\mathrm{Frob}_S\sim C\}
+=|\mathrm{PGL}_4(\mathbf F_q)|\,\frac{|C|}{51840}\,P_C(q)\in\mathbf Z_{\ge0},
+$$
+where $X=\mathbf P^{19}\setminus\Sigma$ is the space of smooth cubic *surfaces* (projective forms). The prefactor is $>0$, so the count is $>0$ iff $P_C(q)>0$, and $=0$ iff $P_C(q)=0$. Negativity cannot occur for prime powers in the theorem's domain (it would contradict the count being $\ge0$ — a useful sanity check on any implemented table). Your (5) is exactly this; for affine forms multiply by $q-1$, probabilities unchanged.
+
+Caveats:
+
+- **Forms vs. surfaces vs. isomorphism classes.** Existence is unaffected: a form defines an embedded surface, and $\mathrm{PGL}_4(\mathbf F_q)$-orbits partition the forms, so "some form in class $C$" $\iff$ "some $\mathbf F_q$-isomorphism class in class $C$". But the *probability* formula does **not** hold for uniform sampling over isomorphism classes (that needs $1/|\mathrm{Aut}|$ weighting). State (1) for projective forms, existence in either sense.
+- **The $q\ne3$ hypothesis is not in Das.** Thm 1.1 is stated over $\mathbf F_q$ for every finite field, and Loughran–Trepalin Thm 1.1 independently gives the same exceptions over *every* prime power, $q=3$ included. If $\mathrm{char}\ne3$ is a restriction of your pipeline (e.g. normal forms dividing by 3, Fermat-type models), it is a pipeline restriction, not a theorem restriction: either drop it, or quarantine the $q=3$ clauses of (2)–(3) as following from Das/LT (or your $q=3$ census), not from the $q\ne3$ statement. Note char $2$ is genuinely included in Das despite automorphism jumps (e.g. Fermat over $\mathbf F_4$) — those affect iso-class counts, not form counts.
+- **Positivity for $q\ge7$ must be checked, not inferred from asymptotics.** It is however immediate from the factored forms in Das Table 1. The only non-obvious factors are $q^2-2q-7$ ($>0$ for $q\ge4$), $q^3-q^2-2q-6$ ($>0$ for $q\ge3$), $q^3-2q^2+2q-3$ ($>0$ for $q\ge2$; derivative $3q^2-4q+2$ has negative discriminant), $q^2-q-1$, $q^2-3$; everything else is a product of positive linear/quadratic factors, except $P_{C_1}=(q-2)(q-3)(q-5)^2$. Hence: at $q=4$ all $25$ are $>0$; at $q=5$ only $C_1$ vanishes; at $q=2,3,5$ the remaining factors are $>0$ by direct substitution. So (2) and (3) are correct, with "minimal field" understood as smallest prime-power cardinality. Evaluating $P_C$ at non-prime-powers (e.g. $q=6$: $P_{C_1}=12$) is meaningless for occurrence.
+
+## 2. Split cubic $\iff$ non-conical 6-arc $\iff q\notin\{2,3,5\}$: correct
+
+$P_{C_1}=(q-2)(q-3)(q-5)^2$ gives existence iff $q\notin\{2,3,5\}$ ($=2,80,270,672$ at $q=4,7,8,9$). The arc equivalence is classical (Hirschfeld 1967; Stanton 2021) and independent of Das:
+
+- ($\Rightarrow$) Split $\Rightarrow$ every geometric sixer consists of rational lines. Contracting one gives $\mathbf P^2_{\mathbf F_q}$ blown up at 6 rational points. No 3 collinear and not all 6 on a conic, else the strict transform would be a $(-2)$-curve ($H-E_i-E_j-E_k$ resp. $2H-\sum E_i$), contradicting $-K$ ample/smooth cubic embedding.
+- ($\Leftarrow$) A non-conical 6-arc blows up to a smooth cubic over $\mathbf F_q$ whose 27 lines (exceptional, joins, conics through 5 points) are all rational, i.e. class $C_1$.
+
+Two wording points: "not on a conic" may be read over $\bar{\mathbf F}_q$ — equivalent, since a singular conic containing an arc would force 3 collinear by pigeonhole. And the equivalence uses splitness essentially: for a general $S_6$-class, sixer contraction gives a *Galois-stable* arc in $\mathrm{PG}(2,\bar{\mathbf F}_q)$, not 6 rational points.
+
+Case check: $q=2$: max arc $q+2=4$; $q=3$: max arc $q+1=4$ (Bose, $q$ odd) — no 6-arc at all. $q=5$: a 6-arc is an oval ($6=q+1$), and Segre's theorem ($q$ odd) says every oval is a conic — correct as you state it, and this is the *only* case where Segre applies literally ($6=q+1$); for $q\ge7$ odd, 6-arcs are sub-ovals and Segre imposes nothing. $q=4$: a hyperoval (conic + nucleus) is a 6-arc not on a conic, since a smooth conic through 5 of its points would be an $\mathbf F_4$-conic with only $q+1=5$ rational points. This hyperoval argument is special to $q=4$ (for $q=8$ a conic has 9 points, so existence there is counting/Das, not the slogan). Nothing is wrong at $q=7,8,9$.
+
+## 3. New directions, ranked by novelty × feasibility
+
+**1. Galois-arc models for the $11$ $S_6$-classes (constructive witnesses via sixer contraction).** For each $S_6$-class, read off from your $W(E_6)$ action the Frobenius cycle partition on a fixed sixer's 6 lines. Then search for Galois-stable 6-point sets in $\mathrm{PG}(2,\bar{\mathbf F}_q)$ with that partition, no 3 collinear, not on a conic; blow up via $|3H-\sum E_i|$ (defined over $\mathbf F_q$ since the set is stable) and verify the class by traces. This replaces blind form-search: for $C_3/\mathbf F_4$ (currently $\Pr\approx6.8\times10^{-6}$) the partition is an involution's, so the search is over $\mathrm{PG}(2,\mathbf F_{16})$ point-orbits (21 rational + 32 pairs) — thousands of candidates, not $10^5$ random forms. Preliminary group check worth doing first: $C_3$'s unique square-root class in $W(E_6)$ is $(1^2,2^{-2},4^2)$, which does not occur over $\mathbf F_2$, so the base-change trick that worked for $C_2/\mathbf F_4$ **provably cannot** produce $C_3/\mathbf F_4$ — arc search is necessary, a clean structural explanation. Novelty: high (Betten/Hirschfeld classify only the split case, partition $1^6$; LT existence is non-constructive for the hard classes). Feasibility: high for involution classes / targeted witnesses; full atlas needs $\mathrm{PGL}_3$-normalisation for partitions with 5- or 6-cycles (points in $\mathrm{PG}(2,\mathbf F_{q^6})$) — do those last.
+
+**2. Mass rigidity: isomorphism classes and $\mathrm{Aut}$ for rare classes.** Das implies $\sum_{[X]:C}1/|\mathrm{Aut}_{\mathbf F_q}(X)|=|C|P_C(q)/51840$. For $C_3/\mathbf F_4$ this is $45\cdot2/51840=1/576$: if the arc search in (1) yields a single $\mathrm{PGL}_3(\mathbf F_4)$-orbit, there is exactly one iso class and $|\mathrm{Aut}|=576$ is *forced* by mass — no direct $\mathrm{Aut}$ computation needed. Stretch version: exhaustive iso-class census over $\mathbf F_2$ (322{,}560 smooth forms, $|\mathrm{PGL}_4(\mathbf F_2)|=20160$; total mass $q^4=16$), extracting representatives, classes, Aut orders, and checking the per-class masses. Novelty: medium — do **not** redo $C_1$ (Betten/Orbiter classify split surfaces for $q\le97$); the non-split rare classes are the new content. Feasibility: medium (canonical orbit representatives need bitmask/lookup optimisation; the $C_3/\mathbf F_4$ targeted case is cheap).
+
+**3. Which fixed-configuration statistics separate the 25 classes?** Extending K2945/K2946: compute, for each class representative, fixed counts on lines (27), tritangent planes (45), sixers (72), double-sixes (36) — all generatable from your line-class list (tritangents = triples summing to $-K$; sixers = 6-cliques in the disjointness graph; double-sixes = matched sixer pairs). Deliverable: the collision table (which pairs of classes each statistic or tuple fails to distinguish, and *why* tritangents fail for $S_6$), the minimal separating tuple, and the grouped polynomials $\sum_{C\in\text{group}}|C|P_C(q)$ giving exact joint distributions over forms. Novelty: modest (permutation characters are in principle derivable from Das's Table 7, but the explicit separation analysis is not standard). Feasibility: highest — pure group computation on data you already have; do this first in calendar time even though it ranks third in novelty.
+
+## deepseek-v4.1-flash-free (final answer; Q1/Q2 were produced in thinking only, Q3 is the emitted text)
+
+**Q3 — New directions (ranked by novelty × feasibility)**
+
+**A. Arithmetic statistics of configurations, and whether they refine the class. (Feasibility: high, ~hours; novelty: moderate–high.)**
+For each natural W(E6)-set S (27 lines, 45 tritangent planes, 72 sixers, the 216 "tritangent-plane/line" flags, etc.) compute the permutation character π_S on the 25 classes and form the exact expectation
+  E[#S-rational elements] = Σ_C Pr[C](q)·π_S(C) = Σ_C |C|P_C(q)π_S(C) / (51840 q^4),
+a rational function of q. Two concrete outputs: (i) exact rational-function formulas (Burnside forces the q→∞ limit to be 1 for each of 27/45/72, since W(E6) is transitive on each — so each expectation is 1 + O(1/q), and the finite-q corrections are new explicit polynomials); (ii) the full distribution of the line-count 0…27 (and plane/sixer counts) per q, not just its mean. The sharp question: **is C determined by the triple (π_27, π_45, π_72)?** π_27 alone cannot be (classes with 0 fixed lines collide), and K2946 shows 45 planes alone fail for S6; the triple is a crisp, decidable refinement test that would either certify "these counts are a complete arithmetic fingerprint" or exhibit explicit ambiguous classes. Critical caveat: the *mean* is essentially Burnside and likely folklore; the novelty is in the joint distribution, the refinement question, and the exact q-dependence — frame it that way.
+
+**B. A Lefschetz/marked-moduli explanation of P_C(q). (Feasibility: moderate (scoped version ~hours–day); novelty: high.)**
+The moduli of *marked* cubic surfaces is a W(E6)-cover of M. Since the number of F_q-markings of a class-C surface is |C_{W(E6)}(Frob)| = 51840/|C|, the marked count is
+  #marked = Σ_C |PGL_4|(|C|/51840)P_C(q)·(51840/|C|) = |PGL_4|·Σ_C P_C(q).
+This is an independent handle on Σ_C P_C(q) and suggests P_C(q) is a genuine Lefschetz number of an explicit variety. A feasible slice: compute point counts of moduli of surfaces with a *fixed flag* (a marked line; two skew lines; a sixer; a tritangent plane) at small q and match them to the character-theoretic predictions of A. That would turn "Das's polynomial" from a black box into an equivariant point count and expose which W(E6)-isotypic pieces contribute each a_C,b_C,c_C,d_C. Critical: the full cohomological story is multi-day; only the flag-count slice is realistically a few hours.
+
+**C. The same questions for lower-degree del Pezzo surfaces / a split-existence "periodic table." (Feasibility: high; novelty: low–moderate.)**
+Degree 9−n del Pezzo = blow-up of n points in P² in general position; the split object exists iff an admissible n-arc exists (n=5: 5-arc, no 3 collinear; n=6: 6-arc, no 3 collinear and not on a conic; n=7,8: more conditions). Weyl groups are W(D5), W(A4), W(A2×A1), etc., with known (smaller) Frobenius-class distributions. Produce the analogue of the cubic table: minimal q per class, split-existence thresholds, and the arc dictionary. Feasible and clean, but largely a repackaging of classical arc facts + known distributions; rank it third. A sharper variant worth folding in: for the cubic case, compute the **field of definition of the 27 lines** m(C) = order of Frob on the 27 points and the induced stratification (density of surfaces whose lines are rational exactly over F_{q^m}); this is a genuine arithmetic invariant of the class not visible in (t1,…,t4) and is a quick permutation-character computation.
+
+**Recommendation:** do A first (cheap, immediately publishable statistics + a real refinement test of K2946), then the flag-count slice of B (it explains *why* the distribution is what it is), and keep C as a completeness/context section.
+
+Caveats carried over: all of A–C inherit the same q-range issue — state results for q where Das's formula is exact (q≠3), and make "P_C(q)>0 for all q≥7" rigorous by bounding |a_C|,|b_C|,|c_C|,|d_C| to get a threshold B, then checking the finitely many prime powers in [7,B].

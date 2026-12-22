@@ -438,6 +438,29 @@
   "n_observed_classes": 16,
   "prop_tv": 0.272
  },
+ "class_power_map": {
+  "A2_square_image": [
+   "C1",
+   "C2",
+   "C4",
+   "C6",
+   "C8",
+   "C9",
+   "C11",
+   "C12",
+   "C14",
+   "C15"
+  ],
+  "A_sizes": {
+   "2": 18,
+   "3": 22,
+   "4": 25,
+   "5": 24,
+   "7": 25,
+   "8": 25,
+   "9": 25
+  }
+ },
  "classes": [
   {
    "cycle_type": [
@@ -1236,6 +1259,24 @@
   "match_all": true,
   "q64_new_s": 0.16,
   "q64_old_s": 69.63
+ },
+ "field_spectrum": {
+  "min_q": {
+   "2": 18,
+   "3": 4,
+   "4": 3
+  },
+  "present_2_3_4_5": [
+   18,
+   22,
+   25,
+   24
+  ],
+  "q4_C1_C2_C3_probability": [
+   1.5070408950617284e-07,
+   0.0010172526041666667,
+   6.781684027777777e-06
+  ]
  },
  "final_witnesses": {
   "f3_4_2": {
@@ -5650,10 +5691,253 @@
    "detail": "ok",
    "gate": "TRIT45/s6_not_characterised_by_planes",
    "ok": true
+  },
+  {
+   "detail": {
+    "2": 18,
+    "3": 4,
+    "4": 3
+   },
+   "gate": "FIELDSPEC/25_classes_min_q_18_at_2_4_at_3_3_at_4",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": 7,
+    "3": 3,
+    "4": 0,
+    "5": 1
+   },
+   "gate": "FIELDSPEC/missing_counts_7_3_0_1_at_q_2_3_4_5",
+   "ok": true
+  },
+  {
+   "detail": [
+    18,
+    22,
+    25,
+    24
+   ],
+   "gate": "FIELDSPEC/present_18_22_25_24_then_25_for_q_ge_7",
+   "ok": true
+  },
+  {
+   "detail": "(q - 2)(q - 3)(q - 5)^2",
+   "gate": "FIELDSPEC/C1_factorisation_and_zeros_(q-2)(q-3)(q-5)^2",
+   "ok": true
+  },
+  {
+   "detail": [
+    4,
+    4
+   ],
+   "gate": "FIELDSPEC/C2_C3_zeros_at_2_3_min_q_4",
+   "ok": true
+  },
+  {
+   "detail": "P_C(q) > 0 for every class C and every integer q >= 7",
+   "gate": "FIELDSPEC/all_P_positive_for_integers_q_ge_7",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "FIELDSPEC/sum_rule_and_zero_classes_match_das_json",
+   "ok": true
+  },
+  {
+   "detail": [
+    16,
+    [
+     "C16=(1^4,2)",
+     "C17=(2^3)"
+    ]
+   ],
+   "gate": "FIELDSPEC/q2_census_16_of_18_seen_no_zero_class_observed",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     -1,
+     7
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "gate": "FIELDSPEC/q3_unseen_buckets_3_zero_buckets_plus_5_7",
+   "ok": true
+  },
+  {
+   "detail": [],
+   "gate": "FIELDSPEC/no_contradictions",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": 18,
+    "3": 4,
+    "4": 3
+   },
+   "gate": "MINWIT/25_rows_field_split_18_4_3",
+   "ok": true
+  },
+  {
+   "detail": {
+    "2": 18,
+    "3": 4,
+    "4": 3
+   },
+   "gate": "MINWIT/minimal_field_breakdown",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "1": 45,
+     "2": 369,
+     "3": 4545
+    },
+    {
+     "1": 29,
+     "2": 369,
+     "3": 4289
+    },
+    {
+     "1": 13,
+     "2": 369,
+     "3": 4033
+    }
+   ],
+   "gate": "MINWIT/F4_three_witnesses_counts_45_29_13",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true,
+    true
+   ],
+   "gate": "MINWIT/F4_witnesses_smooth_and_t_prefixes",
+   "ok": true
+  },
+  {
+   "detail": [
+    "census_f2 witness",
+    {
+     "1": 29,
+     "2": 369,
+     "3": 4289
+    }
+   ],
+   "gate": "MINWIT/C2_F4_is_base_change_of_F2_C18_witness",
+   "ok": true
+  },
+  {
+   "detail": [
+    "375615eafa6497ea545f53952b965fa6a358f3536221b386b6a7357ad2c2275f",
+    12409,
+    1.17
+   ],
+   "gate": "MINWIT/C3_F4_search_witness_matches_c3_f4_witness_json",
+   "ok": true
+  },
+  {
+   "detail": [
+    "2",
+    "3",
+    "4"
+   ],
+   "gate": "MINWIT/independent_base_change_verification_all_checks_passed",
+   "ok": true
+  },
+  {
+   "detail": [
+    18,
+    22,
+    25,
+    24
+   ],
+   "gate": "POWERMAP/A_2_A_3_A_4_A_5_sizes_18_22_25_24",
+   "ok": true
+  },
+  {
+   "detail": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C8",
+    "C9",
+    "C11",
+    "C12",
+    "C14",
+    "C15"
+   ],
+   "gate": "POWERMAP/A2_squares_are_10_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    "C4"
+   ],
+   "gate": "POWERMAP/C3_squareroot_only_C4_which_is_absent_at_q2",
+   "ok": true
+  },
+  {
+   "detail": [
+    "C5",
+    "C18",
+    "C19"
+   ],
+   "gate": "POWERMAP/C2_squareroots_C5_C18_C19_and_C18_is_present_at_q2",
+   "ok": true
+  },
+  {
+   "detail": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C11",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C25"
+   ],
+   "gate": "POWERMAP/C3_is_a_cube_from_A2",
+   "ok": true
+  },
+  {
+   "detail": "power[n*m] = power[n] o power[m]",
+   "gate": "POWERMAP/power_maps_compose_as_a_monoid_action",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "POWERMAP/power_1_is_identity",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "POWERMAP/base_change_images_stay_in_A_qn",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 375,
+ "gates_total": 400,
  "incidence": {
   "collision": [
    {
@@ -6998,6 +7282,16 @@
    "3": 0,
    "9": 0
   }
+ },
+ "minimal_field_witnesses": {
+  "c3_samples_tried": 12409,
+  "c3_seconds": 1.17,
+  "field_counts": {
+   "2": 18,
+   "3": 4,
+   "4": 3
+  },
+  "n": 25
  },
  "orbits": [
   {
