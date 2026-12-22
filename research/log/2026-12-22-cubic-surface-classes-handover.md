@@ -34,6 +34,8 @@
     (1,3) N=96 via #F25 直線 exact p .276 (`K2937`)。q=5 も exact 支持。
   - 結合分布 (t1, #lines): q=2 (N=619), q=3 (N=570) (`K2916`), q=4 (N=566) (`K2938`), q=5 (N=94, `K2944`)。
 - 25 類の明示的 witness の統合表 (`K2943`): `output/witness_table.json` (25 行、全件 #X=q²+1+q·trace を再確認)。
+- **S6 類の特徴づけ** (`K2945`): 72 sixers を固定する類 ⟺ S6 の 11 類 (全 51840 元の全数計算で一致)。
+  非 S6 14 類は固定 sixer 0。45 tritangent 平面の固定数 (`K2946`) は S6 を特徴づけない。
 - **size 比例 |C|/|W(E6)| は q→∞ の leading term にすぎない**。有限 q の正しい基準は
   `Pr_C(q) = |C|·P_C(q)/(51840 q⁴)`、`P_C(q)=q⁴+a_Cq³+b_Cq²+c_Cq+d_C`（Das 2020, Table 1）。
 
@@ -105,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (366 個, ~3–4 分)
-uv run --locked python -m unittest test_sixer   # テスト (222 個, ~1 分)
+uv run --locked python run.py                  # ゲート (375 個, ~3–4 分)
+uv run --locked python -m unittest test_sixer   # テスト (226 個, ~1 分)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -114,6 +116,7 @@ uv run --locked python -m unittest test_sixer   # テスト (222 個, ~1 分)
 ## 残っている問い
 
 1. **S₆ の外の類の一般的構成法**（witness はすべて探索/底変換で得た。統一的な構成法は未着手）。
+   非 S6 類 = sixer を固定しない元 (`K2945`) という特徴づけは得た。
 2. **q=11 の trace の軽い緊張**（7 標本 N=2155 で p_tv .036, χ² p .153）。弱まってはいるが
    まだ .05 を切る水準。追加サンプルがあれば。
 3. q=5 の class-level は第2標本で改善 (N=46–185, (1,1) p .925)。さらに詰める余地はある。
