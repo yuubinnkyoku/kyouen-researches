@@ -1042,6 +1042,39 @@ def gate_big_q_trace():
             "q11_homogeneity_chi2": q11["homogeneity"]["chi2"]}
 
 
+def gate_big_q_trace_followup():
+    """q=17,19 and the 4th q=11 batch; combined q=11 over four batches (K2919)."""
+    import json
+    with open(os.path.join(OUT, "census_trace_big2_summary.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("BIGQ2/q17_N96_exact_tv_0.0809_p_0.406",
+         d["q17"]["N"] == 96 and d["q17"]["exact"]["tv"] == 0.0809
+         and d["q17"]["exact"]["p_tv"] == 0.406,
+         d["q17"]["exact"])
+    gate("BIGQ2/q19_N57_exact_tv_0.0972_p_0.507",
+         d["q19"]["N"] == 57 and d["q19"]["exact"]["tv"] == 0.0972
+         and d["q19"]["exact"]["p_tv"] == 0.507,
+         d["q19"]["exact"])
+    gate("BIGQ2/q11_batch4_N271_tv_0.0447_p_0.4977",
+         d["q11_batch4"]["N"] == 271 and d["q11_batch4"]["exact"]["tv"] == 0.0447
+         and d["q11_batch4"]["exact"]["p_tv"] == 0.4977,
+         d["q11_batch4"]["exact"])
+    gate("BIGQ2/q11_all4_N1086_tv_0.0548_p_tv_0.002_chi2p_0.0607",
+         d["q11_all4"]["N"] == 1086 and d["q11_all4"]["exact"]["tv"] == 0.0548
+         and d["q11_all4"]["exact"]["p_tv"] == 0.002
+         and d["q11_all4"]["exact"]["p_chi2"] == 0.0607,
+         d["q11_all4"]["exact"])
+    gate("BIGQ2/q11_all4_homogeneous_chi2_21.51_df21",
+         d["q11_all4"]["homogeneity"]["chi2"] == 21.51
+         and d["q11_all4"]["homogeneity"]["df"] == 21,
+         d["q11_all4"]["homogeneity"])
+    return {"q17_N": d["q17"]["N"], "q19_N": d["q19"]["N"],
+            "q11_all4_N": d["q11_all4"]["N"],
+            "q11_all4_tv": d["q11_all4"]["exact"]["tv"],
+            "q11_all4_p_tv": d["q11_all4"]["exact"]["p_tv"],
+            "q11_all4_homogeneity_chi2": d["q11_all4"]["homogeneity"]["chi2"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1557,6 +1590,7 @@ def main():
     joint_out = gate_joint_lines_trace()
     arxiv_out = gate_arxiv_table()
     bigq_out = gate_big_q_trace()
+    bigq2_out = gate_big_q_trace_followup()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1619,6 +1653,7 @@ def main():
         "joint_lines_trace": joint_out,
         "arxiv_table": arxiv_out,
         "big_q_trace": bigq_out,
+        "big_q_trace_followup": bigq2_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

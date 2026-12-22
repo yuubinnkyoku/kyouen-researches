@@ -1168,6 +1168,37 @@ class BigQTraceTests(unittest.TestCase):
         self.assertEqual(self.d["q13"]["exact"]["p_tv"], 0.23)
 
 
+class BigQ2Tests(unittest.TestCase):
+    """q=17,19 and the 4th q=11 batch; combined q=11 over four batches (K2919)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "census_trace_big2_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_q17_and_q19_consistent(self):
+        self.assertEqual(self.d["q17"]["N"], 96)
+        self.assertEqual(self.d["q17"]["exact"]["p_tv"], 0.406)
+        self.assertEqual(self.d["q19"]["N"], 57)
+        self.assertEqual(self.d["q19"]["exact"]["p_tv"], 0.507)
+
+    def test_q11_batch4_fits(self):
+        self.assertEqual(self.d["q11_batch4"]["N"], 271)
+        self.assertEqual(self.d["q11_batch4"]["exact"]["p_tv"], 0.4977)
+
+    def test_q11_all4_combined(self):
+        c = self.d["q11_all4"]
+        self.assertEqual(c["N"], 1086)
+        self.assertEqual(c["exact"]["tv"], 0.0548)
+        self.assertEqual(c["exact"]["p_tv"], 0.002)
+        self.assertEqual(c["exact"]["p_chi2"], 0.0607)
+
+    def test_q11_all4_homogeneous(self):
+        self.assertEqual(self.d["q11_all4"]["homogeneity"]["chi2"], 21.51)
+        self.assertEqual(self.d["q11_all4"]["homogeneity"]["df"], 21)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
