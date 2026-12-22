@@ -1,0 +1,22 @@
+source tokens: 18816   inverted tokens: 18816
+TOKEN-SEQUENCE EXACT MATCH: 18816 tokens
+  feature 'EEc0 * D1'                  (EE'(c0) first alive at d1 (the FOURTH two-char letter WITH a prime)): OK
+  feature 'EDcc0 * (D1 ** 2 / 2'       (ED''(c0) first alive at d1^2/2 (two-char letter with a SECOND derivative beyond EC'')): OK
+  feature 'ECccc0 * (D1 ** 3 / 6'      (EC 3rd derivative (the SECOND two-char letter with a THIRD derivative beyond EB3rd)): OK
+  feature 'EBcccc0 * (D1 ** 4 / 24'    (EB 4th derivative (the SECOND two-char letter with the E⁗ prime display, after EA4th)): OK
+  feature 'EAccccc0 * (D1 ** 5 / 120'  (EA 5th derivative (superscript-paren display EA⁵)): OK
+  feature 'Ecccccc0 * (D1 ** 6 / 720'  (E 6th derivative): OK
+  feature 'Jccccccc0 * (D1 ** 7 / 5040' (J 7th derivative): OK
+  feature 'Zcccccccc0 * (D1 ** 8 / 40320' (Z 8th derivative): OK
+  feature 'Yccccccccc0 * (D1 ** 9 / 362880' (Y 9th derivative): OK
+  feature 'Xcccccccccc0 * (D1 ** 10 / 3628800' (X 10th derivative): OK
+  feature 'Wccccccccccc0 * (D1 ** 11 / 39916800' (W 11th derivative): OK
+  feature 'Vcccccccccccc0 * (D1 ** 12 / 479001600' (V 12th derivative (V deg 13: TRUE TOP V13th only at n=26=2p; V12th is the last new derivative before the top)): OK
+  feature 'Ucccccccccccc0'             (U 12th derivative (SECOND appearance; TRUE TOP of U first alive at n=24=2p)): OK
+  feature 'EF0'                        (EF(c0) bare two-char letter (position 25, 6th application)): OK
+  feature 'Tccccccccccc0'              (T 11th derivative (4th appearance; TRUE top of T, first alive at n=22=2p)): OK
+  feature 'D1 ** 12'                   (d1^12 exponent-12 multiset): OK
+  feature 'D23'                        (D-index 23 (d23 = -e24, deepest d in the n=25 equation)): OK
+  feature '479001600'                  (denominator 12! (the V12th and U12th terms)): OK
+DBG-DFORM25: PASS
+dform-e25-final.txt written, 157 lines
