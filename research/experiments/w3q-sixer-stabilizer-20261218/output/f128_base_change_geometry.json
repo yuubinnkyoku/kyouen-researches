@@ -1,0 +1,497 @@
+{
+ "checks": {
+  "all_36_rows": true,
+  "f128_points_equal_16385_plus_128_t7": true,
+  "n_f128_frobenius_classes": 18,
+  "power_map_crosscheck_20_of_20": true,
+  "t7_identifies_class_with_order_preserved": true
+ },
+ "class_f2_to_class_f128": {
+  "C11": [
+   "C11"
+  ],
+  "C12": [
+   "C12"
+  ],
+  "C13": [
+   "C13"
+  ],
+  "C14": [
+   "C14"
+  ],
+  "C15": [
+   "C15"
+  ],
+  "C16": [
+   "C16"
+  ],
+  "C17": [
+   "C17"
+  ],
+  "C18": [
+   "C18"
+  ],
+  "C19": [
+   "C19"
+  ],
+  "C20": [
+   "C20"
+  ],
+  "C21": [
+   "C21"
+  ],
+  "C22": [
+   "C22"
+  ],
+  "C23": [
+   "C23"
+  ],
+  "C24": [
+   "C24"
+  ],
+  "C25": [
+   "C25"
+  ],
+  "C6": [
+   "C6"
+  ],
+  "C7": [
+   "C7"
+  ],
+  "C8": [
+   "C8"
+  ]
+ },
+ "f128_frobenius_classes": {
+  "class_to_reps": {
+   "C11": [
+    67195
+   ],
+   "C12": [
+    67194
+   ],
+   "C13": [
+    67176,
+    68185,
+    68189,
+    70178
+   ],
+   "C14": [
+    70193,
+    72226
+   ],
+   "C15": [
+    69936,
+    73248
+   ],
+   "C16": [
+    66880
+   ],
+   "C17": [
+    66881
+   ],
+   "C18": [
+    66882,
+    67920
+   ],
+   "C19": [
+    66891
+   ],
+   "C20": [
+    66904,
+    67928,
+    68105,
+    68109,
+    70192,
+    78091
+   ],
+   "C21": [
+    69968
+   ],
+   "C22": [
+    67144,
+    68173
+   ],
+   "C23": [
+    67145,
+    68169
+   ],
+   "C24": [
+    69969,
+    70179
+   ],
+   "C25": [
+    70162,
+    73250
+   ],
+   "C6": [
+    66912
+   ],
+   "C7": [
+    66913,
+    66920,
+    68121
+   ],
+   "C8": [
+    66921,
+    68125
+   ]
+  },
+  "n": 18,
+  "sizes": {
+   "C11": 1,
+   "C12": 1,
+   "C13": 4,
+   "C14": 2,
+   "C15": 2,
+   "C16": 1,
+   "C17": 1,
+   "C18": 2,
+   "C19": 1,
+   "C20": 6,
+   "C21": 1,
+   "C22": 2,
+   "C23": 2,
+   "C24": 2,
+   "C25": 2,
+   "C6": 1,
+   "C7": 3,
+   "C8": 2
+  }
+ },
+ "line_count_histogram": {
+  "0": 14,
+  "1": 11,
+  "15": 1,
+  "2": 2,
+  "3": 5,
+  "5": 2,
+  "9": 1
+ },
+ "n_f2_orbits": 36,
+ "point_count_histogram": {
+  "16129": 1,
+  "16257": 3,
+  "16385": 8,
+  "16513": 11,
+  "16641": 9,
+  "16769": 2,
+  "16897": 1,
+  "17025": 1
+ },
+ "power_map_crosscheck": {
+  "agree": 20,
+  "bad": 0,
+  "skipped_order_gt6": 16
+ },
+ "q_from": 2,
+ "q_to": 128,
+ "rows": [
+  {
+   "class_f128": "C16",
+   "class_f2": "C16",
+   "n_lines_f128": 15,
+   "n_points_f128": 17025,
+   "rep": 66880,
+   "t7": 5
+  },
+  {
+   "class_f128": "C17",
+   "class_f2": "C17",
+   "n_lines_f128": 3,
+   "n_points_f128": 16513,
+   "rep": 66881,
+   "t7": 1
+  },
+  {
+   "class_f128": "C18",
+   "class_f2": "C18",
+   "n_lines_f128": 5,
+   "n_points_f128": 16769,
+   "rep": 66882,
+   "t7": 3
+  },
+  {
+   "class_f128": "C19",
+   "class_f2": "C19",
+   "n_lines_f128": 1,
+   "n_points_f128": 16257,
+   "rep": 66891,
+   "t7": -1
+  },
+  {
+   "class_f128": "C20",
+   "class_f2": "C20",
+   "n_lines_f128": 1,
+   "n_points_f128": 16513,
+   "rep": 66904,
+   "t7": 1
+  },
+  {
+   "class_f128": "C6",
+   "class_f2": "C6",
+   "n_lines_f128": 9,
+   "n_points_f128": 16897,
+   "rep": 66912,
+   "t7": 4
+  },
+  {
+   "class_f128": "C7",
+   "class_f2": "C7",
+   "n_lines_f128": 3,
+   "n_points_f128": 16641,
+   "rep": 66913,
+   "t7": 2
+  },
+  {
+   "class_f128": "C7",
+   "class_f2": "C7",
+   "n_lines_f128": 3,
+   "n_points_f128": 16641,
+   "rep": 66920,
+   "t7": 2
+  },
+  {
+   "class_f128": "C8",
+   "class_f2": "C8",
+   "n_lines_f128": 1,
+   "n_points_f128": 16385,
+   "rep": 66921,
+   "t7": 0
+  },
+  {
+   "class_f128": "C22",
+   "class_f2": "C22",
+   "n_lines_f128": 0,
+   "n_points_f128": 16257,
+   "rep": 67144,
+   "t7": -1
+  },
+  {
+   "class_f128": "C23",
+   "class_f2": "C23",
+   "n_lines_f128": 0,
+   "n_points_f128": 16513,
+   "rep": 67145,
+   "t7": 1
+  },
+  {
+   "class_f128": "C13",
+   "class_f2": "C13",
+   "n_lines_f128": 0,
+   "n_points_f128": 16385,
+   "rep": 67176,
+   "t7": 0
+  },
+  {
+   "class_f128": "C12",
+   "class_f2": "C12",
+   "n_lines_f128": 0,
+   "n_points_f128": 16641,
+   "rep": 67194,
+   "t7": 2
+  },
+  {
+   "class_f128": "C11",
+   "class_f2": "C11",
+   "n_lines_f128": 0,
+   "n_points_f128": 16129,
+   "rep": 67195,
+   "t7": -2
+  },
+  {
+   "class_f128": "C18",
+   "class_f2": "C18",
+   "n_lines_f128": 5,
+   "n_points_f128": 16769,
+   "rep": 67920,
+   "t7": 3
+  },
+  {
+   "class_f128": "C20",
+   "class_f2": "C20",
+   "n_lines_f128": 1,
+   "n_points_f128": 16513,
+   "rep": 67928,
+   "t7": 1
+  },
+  {
+   "class_f128": "C20",
+   "class_f2": "C20",
+   "n_lines_f128": 1,
+   "n_points_f128": 16513,
+   "rep": 68105,
+   "t7": 1
+  },
+  {
+   "class_f128": "C20",
+   "class_f2": "C20",
+   "n_lines_f128": 1,
+   "n_points_f128": 16513,
+   "rep": 68109,
+   "t7": 1
+  },
+  {
+   "class_f128": "C7",
+   "class_f2": "C7",
+   "n_lines_f128": 3,
+   "n_points_f128": 16641,
+   "rep": 68121,
+   "t7": 2
+  },
+  {
+   "class_f128": "C8",
+   "class_f2": "C8",
+   "n_lines_f128": 1,
+   "n_points_f128": 16385,
+   "rep": 68125,
+   "t7": 0
+  },
+  {
+   "class_f128": "C23",
+   "class_f2": "C23",
+   "n_lines_f128": 0,
+   "n_points_f128": 16513,
+   "rep": 68169,
+   "t7": 1
+  },
+  {
+   "class_f128": "C22",
+   "class_f2": "C22",
+   "n_lines_f128": 0,
+   "n_points_f128": 16257,
+   "rep": 68173,
+   "t7": -1
+  },
+  {
+   "class_f128": "C13",
+   "class_f2": "C13",
+   "n_lines_f128": 0,
+   "n_points_f128": 16385,
+   "rep": 68185,
+   "t7": 0
+  },
+  {
+   "class_f128": "C13",
+   "class_f2": "C13",
+   "n_lines_f128": 0,
+   "n_points_f128": 16385,
+   "rep": 68189,
+   "t7": 0
+  },
+  {
+   "class_f128": "C15",
+   "class_f2": "C15",
+   "n_lines_f128": 2,
+   "n_points_f128": 16641,
+   "rep": 69936,
+   "t7": 2
+  },
+  {
+   "class_f128": "C21",
+   "class_f2": "C21",
+   "n_lines_f128": 3,
+   "n_points_f128": 16641,
+   "rep": 69968,
+   "t7": 2
+  },
+  {
+   "class_f128": "C24",
+   "class_f2": "C24",
+   "n_lines_f128": 1,
+   "n_points_f128": 16641,
+   "rep": 69969,
+   "t7": 2
+  },
+  {
+   "class_f128": "C25",
+   "class_f2": "C25",
+   "n_lines_f128": 0,
+   "n_points_f128": 16385,
+   "rep": 70162,
+   "t7": 0
+  },
+  {
+   "class_f128": "C13",
+   "class_f2": "C13",
+   "n_lines_f128": 0,
+   "n_points_f128": 16385,
+   "rep": 70178,
+   "t7": 0
+  },
+  {
+   "class_f128": "C24",
+   "class_f2": "C24",
+   "n_lines_f128": 1,
+   "n_points_f128": 16641,
+   "rep": 70179,
+   "t7": 2
+  },
+  {
+   "class_f128": "C20",
+   "class_f2": "C20",
+   "n_lines_f128": 1,
+   "n_points_f128": 16513,
+   "rep": 70192,
+   "t7": 1
+  },
+  {
+   "class_f128": "C14",
+   "class_f2": "C14",
+   "n_lines_f128": 0,
+   "n_points_f128": 16513,
+   "rep": 70193,
+   "t7": 1
+  },
+  {
+   "class_f128": "C14",
+   "class_f2": "C14",
+   "n_lines_f128": 0,
+   "n_points_f128": 16513,
+   "rep": 72226,
+   "t7": 1
+  },
+  {
+   "class_f128": "C15",
+   "class_f2": "C15",
+   "n_lines_f128": 2,
+   "n_points_f128": 16641,
+   "rep": 73248,
+   "t7": 2
+  },
+  {
+   "class_f128": "C25",
+   "class_f2": "C25",
+   "n_lines_f128": 0,
+   "n_points_f128": 16385,
+   "rep": 73250,
+   "t7": 0
+  },
+  {
+   "class_f128": "C20",
+   "class_f2": "C20",
+   "n_lines_f128": 1,
+   "n_points_f128": 16513,
+   "rep": 78091,
+   "t7": 1
+  }
+ ],
+ "source": "output/f2_isomorphism_classes.json, output/field_spectrum.json, direct evaluation at all 2113665 points of PG(3,128)",
+ "summary": {
+  "lower_bound_f128_classes": 18,
+  "max_points": 17025,
+  "min_points": 16129,
+  "n_orbits_with_27_f128_lines": 0,
+  "orbits_with_27_f128_lines": [],
+  "t7_values": [
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ }
+}

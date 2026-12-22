@@ -3080,6 +3080,60 @@ def gate_verify_f64_profiles():
     return {"n_checks": 50, "n_profiles": 19, "bounds": [19, 21]}
 
 
+def gate_f128_base_change():
+    """F128 base change: 18 F128-Frobenius classes, direct point counts (K2964)."""
+    import json
+    with open(os.path.join(OUT, "f128_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f128_frobenius_classes"]
+    s = d["summary"]
+    gate("F128BASE/36_rows_18_frobenius_classes",
+         d["n_f2_orbits"] == 36 and gc["n"] == 18
+         and gc["sizes"] == {"C6": 1, "C7": 3, "C8": 2, "C11": 1, "C12": 1,
+                             "C13": 4, "C14": 2, "C15": 2, "C16": 1, "C17": 1,
+                             "C18": 2, "C19": 1, "C20": 6, "C21": 1, "C22": 2,
+                             "C23": 2, "C24": 2, "C25": 2}
+         and s["lower_bound_f128_classes"] == 18
+         and d["power_map_crosscheck"] == {"agree": 20, "bad": 0,
+                                           "skipped_order_gt6": 16}
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F128BASE/points_16129_17025_lines_hist_no_27_line_orbit",
+         d["point_count_histogram"] == {"16129": 1, "16257": 3, "16385": 8,
+                                        "16513": 11, "16641": 9, "16769": 2,
+                                        "16897": 1, "17025": 1}
+         and d["line_count_histogram"] == {"0": 14, "1": 11, "2": 2, "3": 5,
+                                           "5": 2, "9": 1, "15": 1}
+         and s["n_orbits_with_27_f128_lines"] == 0
+         and s["min_points"] == 16129 and s["max_points"] == 17025
+         and s["t7_values"] == [-2, -1, 0, 1, 2, 3, 4, 5],
+         [s["min_points"], s["max_points"]])
+    return {"n_f128_classes": 18, "min_points": 16129, "max_points": 17025}
+
+
+def gate_verify_f128_geometry():
+    """Independent verification of the F128 base change (verify_f128_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f128_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("VERIFYF128/all_checks_pass_no_discrepancy",
+         d["all_checks_pass"] is True and d["discrepancies"] == [],
+         d["all_checks_pass"])
+    gate("VERIFYF128/point_counts_class_id_lines_lower_bound",
+         d["point_counts"]["all_36_point_counts_match"] is True
+         and d["point_counts"]["all_36_t7_match"] is True
+         and d["class_identification"]["all_36_lookup_match"] is True
+         and d["f128_frobenius_partition"]["all_36_rows_labels_identical"] is True
+         and d["f128_frobenius_partition"]["class_f2_to_f128_is_identity"] is True
+         and d["line_formula_and_histogram"]["all_36_match"] is True
+         and d["line_formula_and_histogram"]["claim_n_orbits_with_27_f128_lines_0"] is True
+         and d["lower_bound"]["lower_bound_holds"] is True
+         and d["power_map_crosscheck_order_le_6"]["matches_claim_20_of_20"] is True
+         and d["group_power7_check"]["all_36_rows_t7_equal_group_trace_g7"] is True,
+         [d["lower_bound"]["lower_bound_recomputed"]])
+    return {"n_checks": 2, "n_points": 2113665}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3655,6 +3709,8 @@ def main():
     verifyf16final_out = gate_verify_f16_final()
     f64prof_out = gate_f64_tangent_profiles()
     verifyf64prof_out = gate_verify_f64_profiles()
+    f128_out = gate_f128_base_change()
+    verifyf128_out = gate_verify_f128_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3777,6 +3833,8 @@ def main():
         "verify_f16_final": verifyf16final_out,
         "f64_tangent_profiles": f64prof_out,
         "verify_f64_profiles": verifyf64prof_out,
+        "f128_base_change_geometry": f128_out,
+        "verify_f128_geometry": verifyf128_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

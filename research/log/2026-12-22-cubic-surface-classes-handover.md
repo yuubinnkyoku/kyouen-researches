@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (503 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (274 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (507 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (276 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -490,3 +490,25 @@ uv run --locked python -m unittest test_sixer   # テスト (274 個, ~35 秒)
   subagent verifyf64prof: 50 チェック全通過 (独自 GF(64) エンジンで 19 値・衝突群・Eckardt 分布)。
   新ゲート `F64PROF/*` 2 + `VERIFYF64PROF/*` 2 = 4 → **503 ゲート / 274 テスト**。K2963 追加。
 - 残る問い: G1・G2 の F64-同型性 (N=19,20,21)、F64 2 点不変量、F128 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 15): F2 → F128 底変換 (K2964)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f128-base-change.md`。
+
+- F128 = F_{2^7} (部分体は F2 のみ)。F128-Frobenius = g⁷。
+  #X(F128)=16385+128·t7 を PG(3,128) 2113665 点の**直接評価** (C++ エンジン) で
+  全 36 行計算 (16129〜17025; t7∈{−2..5})。
+  g⁷ のクラスは (t7, cycle type) で同定 (7 はどの元の位数も割らない →
+  cycle type 保存); order≤6 の 20 行は power map と 20/20 一致。
+- **F128-Frobenius 類 18 類**; 全クラスで class_f2→class_f128 は同一ラベル
+  (g⁷ は g と同クラス) → F128 類 = F2 類 (18)。
+- #F128 直線 = c1+7c7: {0:14,1:11,2:2,3:5,5:2,9:1,15:1}; **27 直線の軌道なし**。
+- → **18 ≤ #F128-同型類** (下界のみ)。
+- 新規: `f128_point_engine.cpp`, `f128_base_change_geometry.py`; 出力
+  `output/f128_base_change_geometry.json` (+log), `output/verify_f128_geometry.json`。
+  subagent verifyf128: all_checks_pass true (別 GF(128) モデル・W(E6) 群計算で g⁷ を直接確認)。
+  新ゲート `F128BASE/*` 2 + `VERIFYF128/*` 2 = 4 → **507 ゲート / 276 テスト**。K2964 追加。
+- 残る問い: F64 の G1・G2 (19≤N≤21)、F128 同型類数・profile、F256 以降、Aut、twist。

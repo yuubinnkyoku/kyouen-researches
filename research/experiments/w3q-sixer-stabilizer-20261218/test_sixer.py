@@ -2478,6 +2478,31 @@ class F64TangentProfileTests(unittest.TestCase):
                          {"0": 10, "1": 12, "3": 3, "13": 6, "45": 5})
 
 
+class F128BaseChangeTests(unittest.TestCase):
+    """F128 base change: 18 F128-Frobenius classes, direct point counts (K2964)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f128_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f128_frobenius_classes"]["n"], 18)
+        self.assertEqual(d["summary"]["lower_bound_f128_classes"], 18)
+        self.assertEqual(d["power_map_crosscheck"]["bad"], 0)
+        self.assertEqual(d["power_map_crosscheck"]["agree"], 20)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 16129)
+        self.assertEqual(d["summary"]["max_points"], 17025)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f128_lines"], 0)
+        self.assertEqual(d["line_count_histogram"]["0"], 14)
+        self.assertEqual(d["point_count_histogram"]["16385"], 8)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

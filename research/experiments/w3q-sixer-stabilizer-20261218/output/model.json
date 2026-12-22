@@ -1195,6 +1195,11 @@
   "n_forms": 322560,
   "seconds": 167.8
  },
+ "f128_base_change_geometry": {
+  "max_points": 17025,
+  "min_points": 16129,
+  "n_f128_classes": 18
+ },
  "f16_base_change_geometry": {
   "lower_bound_f16_classes": 22,
   "n_f16_frobenius_classes": 7,
@@ -7069,10 +7074,54 @@
    ],
    "gate": "VERIFYF64PROF/independent_recompute_19_profiles_matches",
    "ok": true
+  },
+  {
+   "detail": {
+    "C11": 1,
+    "C12": 1,
+    "C13": 4,
+    "C14": 2,
+    "C15": 2,
+    "C16": 1,
+    "C17": 1,
+    "C18": 2,
+    "C19": 1,
+    "C20": 6,
+    "C21": 1,
+    "C22": 2,
+    "C23": 2,
+    "C24": 2,
+    "C25": 2,
+    "C6": 1,
+    "C7": 3,
+    "C8": 2
+   },
+   "gate": "F128BASE/36_rows_18_frobenius_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    16129,
+    17025
+   ],
+   "gate": "F128BASE/points_16129_17025_lines_hist_no_27_line_orbit",
+   "ok": true
+  },
+  {
+   "detail": true,
+   "gate": "VERIFYF128/all_checks_pass_no_discrepancy",
+   "ok": true
+  },
+  {
+   "detail": [
+    18
+   ],
+   "gate": "VERIFYF128/point_counts_class_id_lines_lower_bound",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 503,
+ "gates_total": 507,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9569,6 +9618,10 @@
  "tritangent_fixed_counts": {
   "n_planes": 45,
   "total_fixed_planes": 51840
+ },
+ "verify_f128_geometry": {
+  "n_checks": 2,
+  "n_points": 2113665
  },
  "verify_f16_final": {
   "core_conclusion_verified": true,
