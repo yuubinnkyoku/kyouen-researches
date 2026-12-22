@@ -1256,6 +1256,13 @@
   "lower_bound": 17,
   "n_f32_classes": 17
  },
+ "f32_tangent_profiles": {
+  "n_f32_profiles": 35,
+  "open_pair": [
+   66880,
+   70162
+  ]
+ },
  "f3_second_batch": {
   "batch2_smooth": 680,
   "combined_N": 1354,
@@ -6846,10 +6853,46 @@
    ],
    "gate": "VERIFYF32/36_rows_match_lines_directly_enumerated_all_36",
    "ok": true
+  },
+  {
+   "detail": [
+    35,
+    35
+   ],
+   "gate": "F32PROF/35_distinct_profiles_35_two_point_single_collision",
+   "ok": true
+  },
+  {
+   "detail": {
+    "0": 27,
+    "1": 4,
+    "15": 2,
+    "2": 1,
+    "4": 1,
+    "5": 1
+   },
+   "gate": "F32PROF/eckardt_hist_and_bounds_35_36",
+   "ok": true
+  },
+  {
+   "detail": [
+    48,
+    0
+   ],
+   "gate": "VERIFYF32PROF/all_48_checks_passed",
+   "ok": true
+  },
+  {
+   "detail": [
+    35,
+    35
+   ],
+   "gate": "VERIFYF32PROF/36_rows_35_profiles_unique_collision_bounds",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 481,
+ "gates_total": 485,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9368,6 +9411,11 @@
   "lines_enumerated_all_36": true,
   "n_checks": 46,
   "n_failed": 0
+ },
+ "verify_f32_profiles": {
+  "n_checks": 48,
+  "n_failed": 0,
+  "n_profiles": 35
  },
  "verify_f4_merge": {
   "holes_found": [],

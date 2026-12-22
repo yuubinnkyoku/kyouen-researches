@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (481 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (264 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (485 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (266 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -381,3 +381,22 @@ uv run --locked python -m unittest test_sixer   # テスト (264 個, ~35 秒)
   新ゲート `F32BASE/*` 2 + `VERIFYF32/*` 2 = 4 → **481 ゲート / 264 テスト**。
   出力 `output/verify_f32_geometry.json`。K2958 追加。
 - 残る問い: F16 候補 A、F32 同型類の数 (17 以上)・プロファイル、F64 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 10): F32 接平面プロファイル 35 値 (K2959)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f32-tangent-profiles.md`。
+
+- F32 の接平面プロファイル・2 点不変量を計算 (`f32_tangent_profiles.py`, 48 s):
+  **35 値** (34 単独 + 唯一の衝突 {66880,70162})。2 点不変量も同じ 35 値で細分せず。
+  F32-Eckardt 分布 {0:27,1:4,2:1,4:1,5:1,15:2}。
+  → **35 ≤ #F32-同型類 ≤ 36**; 未決は {66880(C16), 70162(C25)} の 1 対のみ
+  (共に F32-Frobenius 類 C16; 73250 は別 profile)。
+  {66880,70162} は perm/diag/transvection/perm·diag の simple family では同型なし。
+- 分離力: q=2:36, q=4:24, q=8:30, q=16:21, q=32:35。
+- 新規: `f32_tangent_profiles.py`; 出力 `output/f32_tangent_profiles.json` (+log),
+  `output/verify_f32_profiles.json`。新ゲート `F32PROF/*` 2 → **483 ゲート / 266 テスト**。
+  K2959 追加。
+- 残る問い: {66880,70162} の F32-同型性、F16 の候補 A (未決)、F64 以降、Aut、twist。

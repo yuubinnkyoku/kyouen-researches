@@ -2349,6 +2349,31 @@ class F32BaseChangeTests(unittest.TestCase):
         self.assertEqual(self.d["line_count_histogram"]["27"], 2)
 
 
+class F32TangentProfileTests(unittest.TestCase):
+    """F32 tangent/two-point profiles: 35 distinct values, one open pair (K2959)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f32_tangent_profiles.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_profiles(self):
+        d = self.d
+        self.assertEqual(d["f32_tangent_profile"]["n_distinct"], 35)
+        self.assertEqual(d["f32_tangent_profile"]["collision_groups"],
+                         [[66880, 70162]])
+        self.assertEqual(d["f32_two_point_profile"]["n_distinct"], 35)
+        self.assertFalse(d["f32_two_point_profile"]["refines_tangent_profile"])
+
+    def test_eckardt_and_bounds(self):
+        s = self.d["summary"]
+        self.assertEqual(s["e32_eckardt_histogram"],
+                         {"0": 27, "1": 4, "2": 1, "4": 1, "5": 1, "15": 2})
+        self.assertEqual(s["lower_bound_f32_classes_tangent"], 35)
+        self.assertEqual(s["lower_bound_f32_classes_two_point"], 35)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

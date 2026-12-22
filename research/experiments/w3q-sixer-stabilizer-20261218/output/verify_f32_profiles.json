@@ -1,0 +1,3628 @@
+{
+ "checks": [
+  {
+   "detail": "degree 5 is prime, so a reducible polynomial has a factor of degree 1 or 2; neither exists",
+   "name": "gf32_t5_plus_t3_plus_1_irreducible_own_arithmetic",
+   "ok": true
+  },
+  {
+   "detail": "commutative/associative/distributive/identity/inverses all checked",
+   "name": "gf32_field_axioms",
+   "ok": true
+  },
+  {
+   "detail": "order of element 2 = t is 31",
+   "name": "gf32_generator_t_has_order_31",
+   "ok": true
+  },
+  {
+   "detail": "len=33825 distinct=33825",
+   "name": "pg332_33825_points",
+   "ok": true
+  },
+  {
+   "detail": "each point has first nonzero coordinate 1",
+   "name": "pg332_all_points_canonical_first_nonzero_1",
+   "ok": true
+  },
+  {
+   "detail": "distinct packed encodings=33825",
+   "name": "packed_20bit_encoding_injective",
+   "ok": true
+  },
+  {
+   "detail": "assigned=1048575, expected 31*33825=1048575",
+   "name": "norm_table_bijection_on_nonzero_vectors",
+   "ok": true
+  },
+  {
+   "detail": "n=36 distinct=36",
+   "name": "36_f2_orbits_with_distinct_reps",
+   "ok": true
+  },
+  {
+   "detail": "rep bit j <-> MONO[j] in lexicographic (a,b,c,d) order",
+   "name": "monomial_order_matches_rep_coefficients_all_36",
+   "ok": true
+  },
+  {
+   "detail": "geometry rows=36",
+   "name": "geometry_rows_cover_all_36_orbits",
+   "ok": true
+  },
+  {
+   "detail": "reported rows=36",
+   "name": "reported_profile_rows_cover_all_36_orbits",
+   "ok": true
+  },
+  {
+   "detail": "36*33825 direct evaluations; n_points in [961,1249]",
+   "name": "all_36_reps_evaluated_at_all_33825_pg332_points",
+   "ok": true
+  },
+  {
+   "detail": "point counts match K2958",
+   "name": "f32_points_match_geometry_all_36",
+   "ok": true
+  },
+  {
+   "detail": "{961: 1, 993: 3, 1025: 6, 1057: 11, 1089: 7, 1121: 2, 1153: 1, 1185: 3, 1249: 2}",
+   "name": "point_count_histogram_matches_geometry",
+   "ok": true
+  },
+  {
+   "detail": "min=961 max=1249",
+   "name": "point_count_range_961_to_1249",
+   "ok": true
+  },
+  {
+   "detail": "4-point pair test, packed 20-bit encoding, own normalisation table",
+   "name": "f32_lines_directly_enumerated_all_36",
+   "ok": true
+  },
+  {
+   "detail": "direct enumeration equals K2958 n_lines_f32 for all 36",
+   "name": "f32_line_counts_match_geometry_all_36",
+   "ok": true
+  },
+  {
+   "detail": "{0: 12, 1: 11, 3: 5, 5: 2, 9: 1, 15: 3, 27: 2}",
+   "name": "line_count_histogram_matches_geometry",
+   "ok": true
+  },
+  {
+   "detail": "class_f2, class_f32",
+   "name": "all_classes_match_geometry_and_reported",
+   "ok": true
+  },
+  {
+   "detail": "exact multiset equality row by row",
+   "name": "all_36_reps_tangent_profiles_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "exact histogram equality row by row",
+   "name": "all_36_reps_two_point_profiles_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "(3,97) counts",
+   "name": "all_36_reps_eckardt_counts_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "class_f2, class_f32, n_points, n_lines, n_eckardt, tangent, two-point",
+   "name": "all_36_rows_all_compared_fields_match",
+   "ok": true
+  },
+  {
+   "detail": "sum of tangent-profile multiplicities = #X(F32)",
+   "name": "all_36_profile_sums_equal_n_points",
+   "ok": true
+  },
+  {
+   "detail": "n_eckardt_f32 = tangent profile (3,97) multiplicity",
+   "name": "all_36_eckardt_equals_profile_3_97",
+   "ok": true
+  },
+  {
+   "detail": "sum of two-point histogram = n(n-1)/2",
+   "name": "all_36_two_point_totals_equal_choose2",
+   "ok": true
+  },
+  {
+   "detail": "each 33-point line contributes C(33,2)=528 passing pairs; no spurious pairs",
+   "name": "all_36_passes_equal_528_times_lines",
+   "ok": true
+  },
+  {
+   "detail": "every enumerated line has 33 distinct F32 points in X(F32)",
+   "name": "all_36_lines_have_33_points_and_all_on_X",
+   "ok": true
+  },
+  {
+   "detail": "every line is counted at each of its 33 points; any excess is lines in T_P X not through P",
+   "name": "all_36_through_line_incidences_equal_33_times_lines",
+   "ok": true
+  },
+  {
+   "detail": "Euler identity gives P in T_P X",
+   "name": "all_36_tangent_planes_contain_their_point",
+   "ok": true
+  },
+  {
+   "detail": "all F32 points are smooth",
+   "name": "all_36_gradients_nonzero_on_X",
+   "ok": true
+  },
+  {
+   "detail": "sum_i x_i dF/dx_i = F = 0 on X(F32)",
+   "name": "all_36_euler_identity_holds",
+   "ok": true
+  },
+  {
+   "detail": "8 random P per rep, direct scalar linear-form evaluation",
+   "name": "tangent_masks_equal_direct_scalar_evaluation_on_samples",
+   "ok": true
+  },
+  {
+   "detail": "4 random unordered pairs per rep, direct scalar evaluation",
+   "name": "two_point_counts_equal_direct_scalar_evaluation_on_samples",
+   "ok": true
+  },
+  {
+   "detail": "reported profile sums/eckardt/two-point totals",
+   "name": "reported_rows_internally_consistent",
+   "ok": true
+  },
+  {
+   "detail": "tangent/two-point partition, eckardt histogram, lower bounds, reported checks",
+   "name": "reported_top_level_summary_checks_match_ours",
+   "ok": true
+  },
+  {
+   "detail": "n_distinct=35",
+   "name": "35_distinct_tangent_profiles",
+   "ok": true
+  },
+  {
+   "detail": "{1: 34, 2: 1}",
+   "name": "tangent_profile_sizes_histogram_1x34_2x1",
+   "ok": true
+  },
+  {
+   "detail": "[[66880, 70162]]",
+   "name": "unique_tangent_profile_collision_66880_70162",
+   "ok": true
+  },
+  {
+   "detail": "n_distinct=35",
+   "name": "two_point_profile_also_35_distinct",
+   "ok": true
+  },
+  {
+   "detail": "[[66880, 70162]]",
+   "name": "two_point_profile_same_collision_66880_70162",
+   "ok": true
+  },
+  {
+   "detail": "same partition of the 36 reps as tangent profile",
+   "name": "two_point_profile_no_refinement",
+   "ok": true
+  },
+  {
+   "detail": "{0: 27, 1: 4, 2: 1, 4: 1, 5: 1, 15: 2}",
+   "name": "eckardt_histogram_0_27_1_4_2_1_4_1_5_1_15_2",
+   "ok": true
+  },
+  {
+   "detail": "[66880, 70162, 73250]",
+   "name": "f32_class_C16_has_three_members_66880_70162_73250",
+   "ok": true
+  },
+  {
+   "detail": "class_f2: 66880 C16, 70162 C25, 73250 C25",
+   "name": "66880_C16_70162_C25_73250_C25_but_all_f32_class_C16",
+   "ok": true
+  },
+  {
+   "detail": "73250 tangent profile differs from both 66880 and 70162",
+   "name": "73250_has_different_profile_from_collision_pair",
+   "ok": true
+  },
+  {
+   "detail": "629 of 630 pairs separated by tangent profile (and by two-point profile)",
+   "name": "invariances_only_leave_pair_66880_70162_undecided",
+   "ok": true
+  },
+  {
+   "detail": "35 <= #F32-isomorphism classes <= 36",
+   "name": "bounds_35_le_classes_le_36",
+   "ok": true
+  }
+ ],
+ "comparison_with_geometry": {
+  "all_match": true,
+  "f32_frobenius_class_sizes_match": true,
+  "fields_compared": [
+   "class_f2",
+   "class_f32",
+   "n_points_f32",
+   "n_lines_f32"
+  ],
+  "line_count_histogram_matches": true,
+  "n_f32_frobenius_classes": 17,
+  "n_mismatches": 0,
+  "n_rows_compared": 36,
+  "point_count_histogram_matches": true,
+  "source": "output/f32_base_change_geometry.json"
+ },
+ "comparison_with_reported": {
+  "all_match": true,
+  "fields_compared": [
+   "class_f2",
+   "class_f32",
+   "n_points_f32",
+   "n_lines_f32",
+   "n_eckardt_f32",
+   "tangent_profile_f32",
+   "two_point_profile_f32"
+  ],
+  "mismatches": [],
+  "n_mismatches": 0,
+  "n_rows_compared": 36,
+  "reported_rows_internally_consistent": true,
+  "reported_top_level_matches": {
+   "eckardt_histogram": true,
+   "n_f2_orbits": true,
+   "q_from_q_to": true,
+   "reported_checks_all_true": true,
+   "summary_f32_profile_values": true,
+   "summary_f32_two_point_values": true,
+   "summary_lower_bound_tangent": true,
+   "summary_lower_bound_two_point": true,
+   "tangent_collision_groups": true,
+   "tangent_n_distinct": true,
+   "tangent_sizes_histogram": true,
+   "two_point_collision_groups": true,
+   "two_point_n_distinct": true,
+   "two_point_refines_tangent_profile": true
+  },
+  "source": "output/f32_tangent_profiles.json"
+ },
+ "concerns": [
+  "No discrepancy: every recomputed tangent profile, two-point histogram, Eckardt count, F32 point count and F32 line count agrees row by row with the report; all aggregate claims reproduce.",
+  "The collision pair {66880,70162} is not resolved by these invariants: they share both the tangent profile and the two-point histogram. The invariants only give 35 <= #F32-isomorphism classes <= 36. The lead's 'simple families (perming/diag/single transvection/perm*diag) found no isomorphism' claim was NOT independently re-run here, and no script or output artifact for such an F32 isomorphism search was found in the experiment directory; that negative search remains lead-supplied evidence, not part of this verification.",
+  "GF(32) was rebuilt with the different irreducible modulus t^5+t^3+1 (census/geometry use t^5+t^2+1). Exact agreement of every integer multiset shows the invariants are representation independent; the two fields are isomorphic and all coefficients lie in F_2.",
+  "For 69936, 73248, 67920, 70192, 78091, 73250, 66912, 68121, 66920, 68125 some F32-lines counted in T_P X do not pass through P (sum_P a_P exceeds 33*n_lines there); this is consistent with the definition ('#F32-lines in T_P X', not only lines through P) and with the reported profiles, and is not a discrepancy."
+ ],
+ "conclusion": "AGREEMENT: all 36 recomputed F_32 tangent profiles, two-point histograms and F32-Eckardt counts equal output/f32_tangent_profiles.json row by row; point and line counts equal output/f32_base_change_geometry.json; 35 distinct tangent profiles (sizes {1:34,2:1}), unique collision {66880,70162}; the two-point invariant gives the same 35 values and the same collision; Eckardt histogram {0:27,1:4,2:1,4:1,5:1,15:2}.",
+ "discrepancies": [],
+ "eckardt": {
+  "equals_tangent_profile_3_97_count_all_36": true,
+  "histogram": {
+   "0": 27,
+   "1": 4,
+   "15": 2,
+   "2": 1,
+   "4": 1,
+   "5": 1
+  },
+  "matches_reported": true
+ },
+ "environment": {
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.12",
+  "seconds_line_enumeration": 7.15,
+  "seconds_monomial_tables": null,
+  "seconds_point_evaluation": 0.1,
+  "seconds_setup_gf32": 0.008,
+  "seconds_tangent_profiles": 0.52,
+  "seconds_total": 15.1,
+  "seconds_two_point_profiles": 6.25
+ },
+ "generated_from": {
+  "f2_isomorphism_classes.json": {
+   "bytes": 20300,
+   "file": "f2_isomorphism_classes.json",
+   "sha256": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac"
+  },
+  "f32_base_change_geometry.json": {
+   "bytes": 5949,
+   "file": "f32_base_change_geometry.json",
+   "sha256": "37acf337023fd7d14ea6e1de7788a81c728098e2c5462d5dd87c21841b04caa5"
+  },
+  "f32_tangent_profiles.json": {
+   "bytes": 17355,
+   "file": "f32_tangent_profiles.json",
+   "sha256": "db712d0979b6ec7a735a8dc018fba0ef989c151291ccae7d994899a57b19d6cb"
+  }
+ },
+ "gf32": {
+  "additive_identity_XOR": true,
+  "all_axioms_ok": true,
+  "associative": true,
+  "census_modulus_polynomial": "t^5 + t^2 + 1",
+  "commutative": true,
+  "definition": "F_32 = F_2[t]/(t^5+t^3+1), elements 0..31 are 5-bit polynomial coefficients; addition = XOR, multiplication = clmul_mod",
+  "differs_from_census_modulus": true,
+  "distributive": true,
+  "identity_1": true,
+  "irreducibility_reason": "degree 5 is prime, so a reducible polynomial has a factor of degree 1 or 2; neither exists",
+  "irreducible": true,
+  "modulus_int": 41,
+  "modulus_polynomial": "t^5 + t^3 + 1",
+  "multiplicative_inverses": true,
+  "no_root_in_F2": true,
+  "not_divisible_by_t2_plus_t_plus_1": true,
+  "order_of_t_element_2": 31
+ },
+ "isomorphism_invariance": {
+  "argument": [
+   "Let g in PGL(4, F_32) map X onto X'. Then g is a bijection PG(3,32)->PG(3,32) and restricts to a bijection X(F_32)->X'(F_32).",
+   "g maps F_32-rational lines to F_32-rational lines and tangent planes to tangent planes: T_{g(P)} X' = g(T_P X) by the chain rule for the defining cubic.",
+   "Hence P -> g(P) is a bijection matching the multiset over P of (#F_32-lines in T_P X, #F_32-points of X(F_32) in T_P X); the tangent profile is an F_32-isomorphism invariant.",
+   "For each unordered pair {P,Q}, g maps X(F_32) cap T_P X cap T_Q X bijectively to X'(F_32) cap T_{g(P)} X' cap T_{g(Q)} X'; the two-point histogram is also an F_32-isomorphism invariant.",
+   "Therefore different tangent profiles (or different two-point profiles) imply non-isomorphic surfaces over F_32; equal profiles are only a necessary condition."
+  ],
+  "conclusion": "Every pair except {66880,70162} has a different tangent profile and a different two-point profile, so those 629 pairs cannot be F_32-isomorphic. Only {66880,70162} remains undecided by these invariants; 35 <= #F_32-isomorphism classes among the 36 <= 36.",
+  "pairs_different_tangent_profile": 629,
+  "pairs_different_two_point_profile": 629,
+  "pairs_not_separated_by_either_invariant": [
+   [
+    66880,
+    70162
+   ]
+  ],
+  "pairs_same_tangent_profile": 1,
+  "pairs_same_two_point_profile": 1,
+  "pairs_total": 630,
+  "residual_pair_evidence": {
+   "66880": {
+    "class_f2": "C16",
+    "class_f32": "C16",
+    "n_eckardt_f32": 15,
+    "n_lines_f32": 15,
+    "n_points_f32": 1185,
+    "tangent_profile_f32": [
+     [
+      0,
+      33,
+      720
+     ],
+     [
+      1,
+      65,
+      450
+     ],
+     [
+      3,
+      97,
+      15
+     ]
+    ],
+    "two_point_profile_f32": {
+     "0": 118800,
+     "1": 281520,
+     "2": 36720,
+     "3": 256560,
+     "33": 7920
+    }
+   },
+   "70162": {
+    "class_f2": "C25",
+    "class_f32": "C16",
+    "n_eckardt_f32": 15,
+    "n_lines_f32": 15,
+    "n_points_f32": 1185,
+    "tangent_profile_f32": [
+     [
+      0,
+      33,
+      720
+     ],
+     [
+      1,
+      65,
+      450
+     ],
+     [
+      3,
+      97,
+      15
+     ]
+    ],
+    "two_point_profile_f32": {
+     "0": 118800,
+     "1": 281520,
+     "2": 36720,
+     "3": 256560,
+     "33": 7920
+    }
+   },
+   "73250": {
+    "class_f2": "C25",
+    "class_f32": "C16",
+    "n_eckardt_f32": 0,
+    "n_lines_f32": 15,
+    "n_points_f32": 1185,
+    "tangent_profile_f32": [
+     [
+      0,
+      32,
+      283
+     ],
+     [
+      0,
+      33,
+      7
+     ],
+     [
+      0,
+      34,
+      445
+     ],
+     [
+      1,
+      64,
+      390
+     ],
+     [
+      1,
+      65,
+      15
+     ],
+     [
+      3,
+      96,
+      45
+     ]
+    ],
+    "two_point_profile_f32": {
+     "0": 97301,
+     "1": 297367,
+     "2": 65302,
+     "3": 232190,
+     "33": 9120,
+     "64": 195,
+     "96": 45
+    }
+   }
+  },
+  "residual_pair_note": "{66880,70162} share both invariants; the invariants alone do not prove they are non-isomorphic. 73250 (the third F32-Frobenius C16 member) has a different tangent profile.",
+  "tangent_profile_is_invariant": true,
+  "two_point_profile_is_invariant": true
+ },
+ "methods": {
+  "line_enumeration": "4-point pair test: line(P,Q) on X iff F(P+Q)=0 and F(P+2Q)=0; P,Q,P+Q,P+2Q are four distinct points of the F32-line and F restricted to the line is degree 3, so the test is iff; packed 20-bit encoding (5 bits/coord, P+Q = XOR), NORM table over 2^20 raw vectors; passing pair gives all 33 points {P+tQ:t in F32} union {Q}",
+  "point_evaluation": "direct evaluation of the cubic at all 33825 PG(3,32) points; monomial value bytes XORed as Python ints (bytewise XOR = field addition)",
+  "tangent_plane": "gradient of the cubic at P; T_P X = zero set of the linear form sum_i dF/dx_i(P) x_i on X(F32), evaluated by bit-sliced linear form (5 bit planes, XOR) and packed into a Python-int bit mask",
+  "tangent_profile": "multiset over P in X(F32) of (#F32-lines contained in T_P X, #F32-points of X(F32) in T_P X); line containment checked with bit masks",
+  "two_point_invariant": "multiset over unordered pairs {P,Q}, P != Q, of popcount(mask[P] & mask[Q]) = |X(F32) cap T_P X cap T_Q X|"
+ },
+ "monomial_order": {
+  "matches_rep_coefficients_all_36": true,
+  "n_monomials": 20,
+  "order": "lexicographic (a,b,c,d) with a+b+c+d=3; rep bit j is the coefficient of MONO[j]"
+ },
+ "partition": {
+  "same_partition": true,
+  "tangent_profile": {
+   "collision_groups": [
+    [
+     66880,
+     70162
+    ]
+   ],
+   "n_distinct": 35,
+   "partition": [
+    [
+     66880,
+     70162
+    ],
+    [
+     66881
+    ],
+    [
+     66882
+    ],
+    [
+     66891
+    ],
+    [
+     66904
+    ],
+    [
+     66912
+    ],
+    [
+     66913
+    ],
+    [
+     66920
+    ],
+    [
+     66921
+    ],
+    [
+     67144
+    ],
+    [
+     67145
+    ],
+    [
+     67176
+    ],
+    [
+     67194
+    ],
+    [
+     67195
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     68105
+    ],
+    [
+     68109
+    ],
+    [
+     68121
+    ],
+    [
+     68125
+    ],
+    [
+     68169
+    ],
+    [
+     68173
+    ],
+    [
+     68185
+    ],
+    [
+     68189
+    ],
+    [
+     69936
+    ],
+    [
+     69968
+    ],
+    [
+     69969
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "sizes_histogram": {
+    "1": 34,
+    "2": 1
+   }
+  },
+  "two_point_profile": {
+   "collision_groups": [
+    [
+     66880,
+     70162
+    ]
+   ],
+   "n_distinct": 35,
+   "partition": [
+    [
+     66880,
+     70162
+    ],
+    [
+     66881
+    ],
+    [
+     66882
+    ],
+    [
+     66891
+    ],
+    [
+     66904
+    ],
+    [
+     66912
+    ],
+    [
+     66913
+    ],
+    [
+     66920
+    ],
+    [
+     66921
+    ],
+    [
+     67144
+    ],
+    [
+     67145
+    ],
+    [
+     67176
+    ],
+    [
+     67194
+    ],
+    [
+     67195
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     68105
+    ],
+    [
+     68109
+    ],
+    [
+     68121
+    ],
+    [
+     68125
+    ],
+    [
+     68169
+    ],
+    [
+     68173
+    ],
+    [
+     68185
+    ],
+    [
+     68189
+    ],
+    [
+     69936
+    ],
+    [
+     69968
+    ],
+    [
+     69969
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "sizes_histogram": {
+    "1": 34,
+    "2": 1
+   }
+  },
+  "two_point_refines_tangent_profile": false
+ },
+ "pg332": {
+  "construction": "projective points = non-zero 4-tuples over F_32 modulo scalars, canonical representative with first non-zero coordinate 1",
+  "n_nonzero_vectors": 1048575,
+  "n_nonzero_vectors_equals_31_times_points": true,
+  "n_points": 33825,
+  "norm_table_entries_assigned": 1048575,
+  "packed_bits_per_point": 20
+ },
+ "reported_claim_checks": {
+  "35_distinct_tangent_profiles": true,
+  "35_le_classes_le_36": true,
+  "73250_third_C16_member_has_different_profile": true,
+  "eckardt_equals_profile_3_97_all_36": true,
+  "eckardt_histogram_0_27_1_4_2_1_4_1_5_1_15_2": true,
+  "line_counts_match_K2958_all_36": true,
+  "only_tangent_collision_66880_70162": true,
+  "point_counts_match_K2958_all_36": true,
+  "profile_is_F32_isomorphism_invariant": true,
+  "profile_sum_equals_n_points_all_36": true,
+  "sizes_histogram_1_34_2_1": true,
+  "two_point_no_refinement": true,
+  "two_point_same_35_values": true,
+  "two_point_same_collision_66880_70162": true
+ },
+ "rows": [
+  {
+   "class_f2": "C11",
+   "class_f32": "C11",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 961,
+   "profile_sum": 961,
+   "profile_sum_a": 0,
+   "rep": 67195,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     32,
+     480
+    ],
+    [
+     0,
+     34,
+     480
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 139920,
+    "1": 206160,
+    "2": 44400,
+    "3": 70800
+   },
+   "two_point_total": 461280
+  },
+  {
+   "class_f2": "C12",
+   "class_f32": "C12",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1089,
+   "profile_sum": 1089,
+   "profile_sum_a": 0,
+   "rep": 67194,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     32,
+     480
+    ],
+    [
+     0,
+     34,
+     608
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 198912,
+    "1": 275760,
+    "2": 49824,
+    "3": 67920
+   },
+   "two_point_total": 592416
+  },
+  {
+   "class_f2": "C13",
+   "class_f32": "C13",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1025,
+   "profile_sum": 1025,
+   "profile_sum_a": 0,
+   "rep": 70178,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     556
+    ],
+    [
+     0,
+     33,
+     33
+    ],
+    [
+     0,
+     34,
+     436
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 163780,
+    "1": 241829,
+    "2": 46246,
+    "3": 72945
+   },
+   "two_point_total": 524800
+  },
+  {
+   "class_f2": "C13",
+   "class_f32": "C13",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1025,
+   "profile_sum": 1025,
+   "profile_sum_a": 0,
+   "rep": 68185,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     32,
+     461
+    ],
+    [
+     0,
+     33,
+     43
+    ],
+    [
+     0,
+     34,
+     520
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 161087,
+    "1": 240539,
+    "2": 46789,
+    "3": 76385
+   },
+   "two_point_total": 524800
+  },
+  {
+   "class_f2": "C13",
+   "class_f32": "C13",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1025,
+   "profile_sum": 1025,
+   "profile_sum_a": 0,
+   "rep": 68189,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     32,
+     472
+    ],
+    [
+     0,
+     33,
+     21
+    ],
+    [
+     0,
+     34,
+     531
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 163317,
+    "1": 242437,
+    "2": 46916,
+    "3": 72130
+   },
+   "two_point_total": 524800
+  },
+  {
+   "class_f2": "C13",
+   "class_f32": "C13",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1025,
+   "profile_sum": 1025,
+   "profile_sum_a": 0,
+   "rep": 67176,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     32,
+     544
+    ],
+    [
+     0,
+     34,
+     480
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 169776,
+    "1": 239804,
+    "2": 46360,
+    "3": 68860
+   },
+   "two_point_total": 524800
+  },
+  {
+   "class_f2": "C14",
+   "class_f32": "C14",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 0,
+   "rep": 70193,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     468
+    ],
+    [
+     0,
+     33,
+     33
+    ],
+    [
+     0,
+     34,
+     556
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 179471,
+    "1": 255367,
+    "2": 48313,
+    "3": 74945
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C14",
+   "class_f32": "C14",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 0,
+   "rep": 72226,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     536
+    ],
+    [
+     0,
+     33,
+     44
+    ],
+    [
+     0,
+     34,
+     477
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 178928,
+    "1": 256177,
+    "2": 47281,
+    "3": 75710
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C15",
+   "class_f32": "C1",
+   "expected_line_incidences": 891,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 5,
+   "n_lines_f32": 27,
+   "n_passes": 14256,
+   "n_points_f32": 1249,
+   "profile_sum": 1249,
+   "profile_sum_a": 1011,
+   "rep": 69936,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 120,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     200
+    ],
+    [
+     0,
+     33,
+     16
+    ],
+    [
+     0,
+     34,
+     272
+    ],
+    [
+     1,
+     64,
+     592
+    ],
+    [
+     1,
+     65,
+     44
+    ],
+    [
+     3,
+     96,
+     120
+    ],
+    [
+     3,
+     97,
+     5
+    ]
+   ],
+   "through_line_incidences": 891,
+   "two_point_profile_f32": {
+    "0": 43616,
+    "1": 265508,
+    "2": 69920,
+    "3": 382136,
+    "33": 17780,
+    "64": 296,
+    "96": 120
+   },
+   "two_point_total": 779376
+  },
+  {
+   "class_f2": "C15",
+   "class_f32": "C1",
+   "expected_line_incidences": 891,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 27,
+   "n_passes": 14256,
+   "n_points_f32": 1249,
+   "profile_sum": 1249,
+   "profile_sum_a": 1026,
+   "rep": 73248,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 135,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     170
+    ],
+    [
+     0,
+     33,
+     17
+    ],
+    [
+     0,
+     34,
+     306
+    ],
+    [
+     1,
+     64,
+     594
+    ],
+    [
+     1,
+     65,
+     27
+    ],
+    [
+     3,
+     96,
+     135
+    ]
+   ],
+   "through_line_incidences": 891,
+   "two_point_profile_f32": {
+    "0": 45811,
+    "1": 263183,
+    "2": 70345,
+    "3": 381326,
+    "33": 18279,
+    "64": 297,
+    "96": 135
+   },
+   "two_point_total": 779376
+  },
+  {
+   "class_f2": "C16",
+   "class_f32": "C16",
+   "expected_line_incidences": 495,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 15,
+   "n_lines_f32": 15,
+   "n_passes": 7920,
+   "n_points_f32": 1185,
+   "profile_sum": 1185,
+   "profile_sum_a": 495,
+   "rep": 66880,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     33,
+     720
+    ],
+    [
+     1,
+     65,
+     450
+    ],
+    [
+     3,
+     97,
+     15
+    ]
+   ],
+   "through_line_incidences": 495,
+   "two_point_profile_f32": {
+    "0": 118800,
+    "1": 281520,
+    "2": 36720,
+    "3": 256560,
+    "33": 7920
+   },
+   "two_point_total": 701520
+  },
+  {
+   "class_f2": "C17",
+   "class_f32": "C17",
+   "expected_line_incidences": 99,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 1,
+   "n_lines_f32": 3,
+   "n_passes": 1584,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 99,
+   "rep": 66881,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     33,
+     960
+    ],
+    [
+     1,
+     33,
+     6
+    ],
+    [
+     1,
+     65,
+     90
+    ],
+    [
+     3,
+     97,
+     1
+    ]
+   ],
+   "through_line_incidences": 99,
+   "two_point_profile_f32": {
+    "0": 158400,
+    "1": 256032,
+    "2": 32640,
+    "3": 109440,
+    "33": 1584
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C18",
+   "class_f32": "C18",
+   "expected_line_incidences": 165,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 1,
+   "n_lines_f32": 5,
+   "n_passes": 2640,
+   "n_points_f32": 1121,
+   "profile_sum": 1121,
+   "profile_sum_a": 169,
+   "rep": 67920,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 4,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     435
+    ],
+    [
+     0,
+     33,
+     30
+    ],
+    [
+     0,
+     34,
+     495
+    ],
+    [
+     1,
+     34,
+     1
+    ],
+    [
+     1,
+     64,
+     122
+    ],
+    [
+     1,
+     65,
+     34
+    ],
+    [
+     3,
+     96,
+     3
+    ],
+    [
+     3,
+     97,
+     1
+    ]
+   ],
+   "through_line_incidences": 165,
+   "two_point_profile_f32": {
+    "0": 153540,
+    "1": 286677,
+    "2": 54716,
+    "3": 130060,
+    "33": 2703,
+    "64": 61,
+    "96": 3
+   },
+   "two_point_total": 627760
+  },
+  {
+   "class_f2": "C18",
+   "class_f32": "C18",
+   "expected_line_incidences": 165,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 2,
+   "n_lines_f32": 5,
+   "n_passes": 2640,
+   "n_points_f32": 1121,
+   "profile_sum": 1121,
+   "profile_sum_a": 165,
+   "rep": 66882,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     33,
+     960
+    ],
+    [
+     1,
+     33,
+     1
+    ],
+    [
+     1,
+     65,
+     158
+    ],
+    [
+     3,
+     97,
+     2
+    ]
+   ],
+   "through_line_incidences": 165,
+   "two_point_profile_f32": {
+    "0": 158400,
+    "1": 303552,
+    "2": 34816,
+    "3": 128352,
+    "33": 2640
+   },
+   "two_point_total": 627760
+  },
+  {
+   "class_f2": "C19",
+   "class_f32": "C19",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 993,
+   "profile_sum": 993,
+   "profile_sum_a": 33,
+   "rep": 66891,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     33,
+     960
+    ],
+    [
+     1,
+     33,
+     3
+    ],
+    [
+     1,
+     65,
+     30
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 158400,
+    "1": 208320,
+    "2": 30720,
+    "3": 94560,
+    "33": 528
+   },
+   "two_point_total": 492528
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 34,
+   "rep": 70192,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 1,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     496
+    ],
+    [
+     0,
+     33,
+     32
+    ],
+    [
+     0,
+     34,
+     495
+    ],
+    [
+     1,
+     34,
+     1
+    ],
+    [
+     1,
+     64,
+     32
+    ],
+    [
+     1,
+     65,
+     1
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 168791,
+    "1": 256403,
+    "2": 48291,
+    "3": 84050,
+    "33": 545,
+    "64": 16
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 34,
+   "rep": 78091,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 1,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     530
+    ],
+    [
+     0,
+     33,
+     21
+    ],
+    [
+     0,
+     34,
+     472
+    ],
+    [
+     1,
+     34,
+     1
+    ],
+    [
+     1,
+     64,
+     32
+    ],
+    [
+     1,
+     65,
+     1
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 171985,
+    "1": 254822,
+    "2": 48518,
+    "3": 82210,
+    "33": 545,
+    "64": 16
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 33,
+   "rep": 67928,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     496
+    ],
+    [
+     0,
+     33,
+     32
+    ],
+    [
+     0,
+     34,
+     496
+    ],
+    [
+     1,
+     33,
+     1
+    ],
+    [
+     1,
+     65,
+     32
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 163660,
+    "1": 255860,
+    "2": 48452,
+    "3": 89596,
+    "33": 528
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 33,
+   "rep": 68105,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     446
+    ],
+    [
+     0,
+     33,
+     43
+    ],
+    [
+     0,
+     34,
+     535
+    ],
+    [
+     1,
+     33,
+     1
+    ],
+    [
+     1,
+     64,
+     32
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 166152,
+    "1": 255569,
+    "2": 49407,
+    "3": 86440,
+    "33": 512,
+    "64": 16
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 33,
+   "rep": 68109,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     457
+    ],
+    [
+     0,
+     33,
+     21
+    ],
+    [
+     0,
+     34,
+     546
+    ],
+    [
+     1,
+     33,
+     1
+    ],
+    [
+     1,
+     64,
+     32
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 169943,
+    "1": 255485,
+    "2": 49455,
+    "3": 82685,
+    "33": 512,
+    "64": 16
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C20",
+   "class_f32": "C20",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 33,
+   "rep": 66904,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     33,
+     1024
+    ],
+    [
+     1,
+     33,
+     1
+    ],
+    [
+     1,
+     65,
+     32
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 168960,
+    "1": 271360,
+    "2": 32768,
+    "3": 84480,
+    "33": 528
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C21",
+   "class_f32": "C21",
+   "expected_line_incidences": 99,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 3,
+   "n_passes": 1584,
+   "n_points_f32": 1089,
+   "profile_sum": 1089,
+   "profile_sum_a": 99,
+   "rep": 69968,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     33,
+     990
+    ],
+    [
+     1,
+     65,
+     99
+    ]
+   ],
+   "through_line_incidences": 99,
+   "two_point_profile_f32": {
+    "0": 179190,
+    "1": 262350,
+    "2": 33858,
+    "3": 115434,
+    "33": 1584
+   },
+   "two_point_total": 592416
+  },
+  {
+   "class_f2": "C22",
+   "class_f32": "C22",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 993,
+   "profile_sum": 993,
+   "profile_sum_a": 0,
+   "rep": 68173,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     32,
+     531
+    ],
+    [
+     0,
+     33,
+     21
+    ],
+    [
+     0,
+     34,
+     440
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 150955,
+    "1": 224752,
+    "2": 44311,
+    "3": 72510
+   },
+   "two_point_total": 492528
+  },
+  {
+   "class_f2": "C22",
+   "class_f32": "C22",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 993,
+   "profile_sum": 993,
+   "profile_sum_a": 0,
+   "rep": 67144,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     33,
+     990
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 148998,
+    "1": 238590,
+    "2": 30690,
+    "3": 74250
+   },
+   "two_point_total": 492528
+  },
+  {
+   "class_f2": "C23",
+   "class_f32": "C23",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 0,
+   "rep": 68169,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     32,
+     520
+    ],
+    [
+     0,
+     33,
+     43
+    ],
+    [
+     0,
+     34,
+     493
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 179259,
+    "1": 255337,
+    "2": 48480,
+    "3": 75020
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C23",
+   "class_f32": "C23",
+   "expected_line_incidences": 0,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 0,
+   "n_passes": 0,
+   "n_points_f32": 1057,
+   "profile_sum": 1057,
+   "profile_sum_a": 0,
+   "rep": 67145,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     33,
+     1056
+    ]
+   ],
+   "through_line_incidences": 0,
+   "two_point_profile_f32": {
+    "0": 191664,
+    "1": 254496,
+    "2": 32736,
+    "3": 79200
+   },
+   "two_point_total": 558096
+  },
+  {
+   "class_f2": "C24",
+   "class_f32": "C24",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1089,
+   "profile_sum": 1089,
+   "profile_sum_a": 33,
+   "rep": 70179,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     496
+    ],
+    [
+     0,
+     33,
+     32
+    ],
+    [
+     0,
+     34,
+     528
+    ],
+    [
+     1,
+     64,
+     32
+    ],
+    [
+     1,
+     65,
+     1
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 185951,
+    "1": 271623,
+    "2": 50389,
+    "3": 83925,
+    "33": 512,
+    "64": 16
+   },
+   "two_point_total": 592416
+  },
+  {
+   "class_f2": "C24",
+   "class_f32": "C24",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1089,
+   "profile_sum": 1089,
+   "profile_sum_a": 33,
+   "rep": 69969,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     33,
+     1056
+    ],
+    [
+     1,
+     65,
+     33
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 191136,
+    "1": 279840,
+    "2": 33792,
+    "3": 87120,
+    "33": 528
+   },
+   "two_point_total": 592416
+  },
+  {
+   "class_f2": "C25",
+   "class_f32": "C16",
+   "expected_line_incidences": 495,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 15,
+   "n_passes": 7920,
+   "n_points_f32": 1185,
+   "profile_sum": 1185,
+   "profile_sum_a": 540,
+   "rep": 73250,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 45,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     283
+    ],
+    [
+     0,
+     33,
+     7
+    ],
+    [
+     0,
+     34,
+     445
+    ],
+    [
+     1,
+     64,
+     390
+    ],
+    [
+     1,
+     65,
+     15
+    ],
+    [
+     3,
+     96,
+     45
+    ]
+   ],
+   "through_line_incidences": 495,
+   "two_point_profile_f32": {
+    "0": 97301,
+    "1": 297367,
+    "2": 65302,
+    "3": 232190,
+    "33": 9120,
+    "64": 195,
+    "96": 45
+   },
+   "two_point_total": 701520
+  },
+  {
+   "class_f2": "C25",
+   "class_f32": "C16",
+   "expected_line_incidences": 495,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 15,
+   "n_lines_f32": 15,
+   "n_passes": 7920,
+   "n_points_f32": 1185,
+   "profile_sum": 1185,
+   "profile_sum_a": 495,
+   "rep": 70162,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     33,
+     720
+    ],
+    [
+     1,
+     65,
+     450
+    ],
+    [
+     3,
+     97,
+     15
+    ]
+   ],
+   "through_line_incidences": 495,
+   "two_point_profile_f32": {
+    "0": 118800,
+    "1": 281520,
+    "2": 36720,
+    "3": 256560,
+    "33": 7920
+   },
+   "two_point_total": 701520
+  },
+  {
+   "class_f2": "C6",
+   "class_f32": "C6",
+   "expected_line_incidences": 297,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 4,
+   "n_lines_f32": 9,
+   "n_passes": 4752,
+   "n_points_f32": 1153,
+   "profile_sum": 1153,
+   "profile_sum_a": 303,
+   "rep": 66912,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 6,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     390
+    ],
+    [
+     0,
+     34,
+     480
+    ],
+    [
+     1,
+     64,
+     180
+    ],
+    [
+     1,
+     65,
+     93
+    ],
+    [
+     3,
+     96,
+     6
+    ],
+    [
+     3,
+     97,
+     4
+    ]
+   ],
+   "through_line_incidences": 297,
+   "two_point_profile_f32": {
+    "0": 122880,
+    "1": 299538,
+    "2": 58728,
+    "3": 178044,
+    "33": 4842,
+    "64": 90,
+    "96": 6
+   },
+   "two_point_total": 664128
+  },
+  {
+   "class_f2": "C7",
+   "class_f32": "C7",
+   "expected_line_incidences": 99,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 3,
+   "n_passes": 1584,
+   "n_points_f32": 1089,
+   "profile_sum": 1089,
+   "profile_sum_a": 104,
+   "rep": 68121,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 5,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     475
+    ],
+    [
+     0,
+     33,
+     41
+    ],
+    [
+     0,
+     34,
+     475
+    ],
+    [
+     1,
+     33,
+     1
+    ],
+    [
+     1,
+     34,
+     2
+    ],
+    [
+     1,
+     64,
+     90
+    ],
+    [
+     1,
+     65,
+     2
+    ],
+    [
+     3,
+     96,
+     3
+    ]
+   ],
+   "through_line_incidences": 99,
+   "two_point_profile_f32": {
+    "0": 162110,
+    "1": 272898,
+    "2": 51203,
+    "3": 104460,
+    "33": 1697,
+    "64": 45,
+    "96": 3
+   },
+   "two_point_total": 592416
+  },
+  {
+   "class_f2": "C7",
+   "class_f32": "C7",
+   "expected_line_incidences": 99,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 1,
+   "n_lines_f32": 3,
+   "n_passes": 1584,
+   "n_points_f32": 1089,
+   "profile_sum": 1089,
+   "profile_sum_a": 101,
+   "rep": 66920,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 2,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     480
+    ],
+    [
+     0,
+     34,
+     510
+    ],
+    [
+     1,
+     33,
+     1
+    ],
+    [
+     1,
+     34,
+     2
+    ],
+    [
+     1,
+     64,
+     64
+    ],
+    [
+     1,
+     65,
+     31
+    ],
+    [
+     3,
+     97,
+     1
+    ]
+   ],
+   "through_line_incidences": 99,
+   "two_point_profile_f32": {
+    "0": 164080,
+    "1": 271146,
+    "2": 51800,
+    "3": 103740,
+    "33": 1618,
+    "64": 32
+   },
+   "two_point_total": 592416
+  },
+  {
+   "class_f2": "C7",
+   "class_f32": "C7",
+   "expected_line_incidences": 99,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 1,
+   "n_lines_f32": 3,
+   "n_passes": 1584,
+   "n_points_f32": 1089,
+   "profile_sum": 1089,
+   "profile_sum_a": 99,
+   "rep": 66913,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     480
+    ],
+    [
+     0,
+     34,
+     512
+    ],
+    [
+     1,
+     33,
+     3
+    ],
+    [
+     1,
+     65,
+     93
+    ],
+    [
+     3,
+     97,
+     1
+    ]
+   ],
+   "through_line_incidences": 99,
+   "two_point_profile_f32": {
+    "0": 152100,
+    "1": 273900,
+    "2": 49596,
+    "3": 115236,
+    "33": 1584
+   },
+   "two_point_total": 592416
+  },
+  {
+   "class_f2": "C8",
+   "class_f32": "C8",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1025,
+   "profile_sum": 1025,
+   "profile_sum_a": 34,
+   "rep": 68125,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 1,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     515
+    ],
+    [
+     0,
+     33,
+     21
+    ],
+    [
+     0,
+     34,
+     455
+    ],
+    [
+     1,
+     33,
+     1
+    ],
+    [
+     1,
+     34,
+     1
+    ],
+    [
+     1,
+     64,
+     32
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 156060,
+    "1": 238846,
+    "2": 47878,
+    "3": 81455,
+    "33": 545,
+    "64": 16
+   },
+   "two_point_total": 524800
+  },
+  {
+   "class_f2": "C8",
+   "class_f32": "C8",
+   "expected_line_incidences": 33,
+   "match_geometry": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true
+   },
+   "match_reported": {
+    "class_f2": true,
+    "class_f32": true,
+    "n_eckardt_f32": true,
+    "n_lines_f32": true,
+    "n_points_f32": true,
+    "tangent_profile_f32": true,
+    "two_point_profile_f32": true
+   },
+   "n_eckardt_f32": 0,
+   "n_lines_f32": 1,
+   "n_passes": 528,
+   "n_points_f32": 1025,
+   "profile_sum": 1025,
+   "profile_sum_a": 33,
+   "rep": 66921,
+   "sanity": {
+    "all_line_points_on_X": true,
+    "all_lines_have_33_points": true,
+    "all_tangent_planes_through_P": true,
+    "direct_scalar_tangent_sample": true,
+    "direct_scalar_two_point_sample": true,
+    "eckardt_equals_3_97_count": true,
+    "euler_identity_all_P": true,
+    "gradient_nonzero_all_P": true,
+    "n_sampled_pairs": 4,
+    "n_sampled_tangent_points": 8,
+    "passes_equals_528_times_lines": true,
+    "profile_sum_equals_n_points": true,
+    "through_incidences_equal_33_times_lines": true,
+    "two_point_total_equals_choose2": true
+   },
+   "tangent_plane_line_incidences_not_through_P": 0,
+   "tangent_profile_f32": [
+    [
+     0,
+     32,
+     512
+    ],
+    [
+     0,
+     34,
+     480
+    ],
+    [
+     1,
+     33,
+     2
+    ],
+    [
+     1,
+     65,
+     31
+    ]
+   ],
+   "through_line_incidences": 33,
+   "two_point_profile_f32": {
+    "0": 154320,
+    "1": 238420,
+    "2": 46312,
+    "3": 85220,
+    "33": 528
+   },
+   "two_point_total": 524800
+  }
+ ],
+ "script": "verify_f32_profiles.py",
+ "summary": {
+  "all_checks_passed": true,
+  "collision_groups": [
+   [
+    66880,
+    70162
+   ]
+  ],
+  "eckardt_histogram": {
+   "0": 27,
+   "1": 4,
+   "15": 2,
+   "2": 1,
+   "4": 1,
+   "5": 1
+  },
+  "failed_checks": [],
+  "line_count_histogram": {
+   "0": 12,
+   "1": 11,
+   "15": 3,
+   "27": 2,
+   "3": 5,
+   "5": 2,
+   "9": 1
+  },
+  "lower_bound_f32_classes": 35,
+  "n_checks": 48,
+  "n_distinct_tangent_profiles": 35,
+  "n_distinct_two_point_profiles": 35,
+  "n_failed": 0,
+  "n_mismatches_vs_reported": 0,
+  "n_rows_compared": 36,
+  "open_pair": [
+   66880,
+   70162
+  ],
+  "point_count_histogram": {
+   "1025": 6,
+   "1057": 11,
+   "1089": 7,
+   "1121": 2,
+   "1153": 1,
+   "1185": 3,
+   "1249": 2,
+   "961": 1,
+   "993": 3
+  },
+  "reps_with_tangent_lines_not_through_P": [
+   69936,
+   73248,
+   67920,
+   70192,
+   78091,
+   73250,
+   66912,
+   68121,
+   66920,
+   68125
+  ],
+  "tangent_sizes_histogram": {
+   "1": 34,
+   "2": 1
+  },
+  "two_point_collision_groups": [
+   [
+    66880,
+    70162
+   ]
+  ],
+  "two_point_same_partition": true,
+  "upper_bound_f32_classes": 36
+ },
+ "title": "Independent verification of the F_32 tangent-plane profiles and two-point invariants for the 36 q=2 orbit base changes (round 10, K2959)",
+ "verdict": "AGREEMENT"
+}

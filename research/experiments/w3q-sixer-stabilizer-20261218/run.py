@@ -2795,6 +2795,57 @@ def gate_verify_f32_geometry():
     return {"n_checks": 46, "n_failed": 0, "lines_enumerated_all_36": True}
 
 
+def gate_f32_tangent_profiles():
+    """F32 tangent/two-point profiles: 35 distinct values, one open pair (K2959)."""
+    import json
+    with open(os.path.join(OUT, "f32_tangent_profiles.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    pr = d["f32_tangent_profile"]
+    tw = d["f32_two_point_profile"]
+    s = d["summary"]
+    gate("F32PROF/35_distinct_profiles_35_two_point_single_collision",
+         pr["n_distinct"] == 35 and pr["sizes_histogram"] == {"1": 34, "2": 1}
+         and pr["collision_groups"] == [[66880, 70162]]
+         and tw["n_distinct"] == 35 and tw["refines_tangent_profile"] is False
+         and tw["collision_groups"] == [[66880, 70162]]
+         and all(d["checks"].values()),
+         [pr["n_distinct"], tw["n_distinct"]])
+    gate("F32PROF/eckardt_hist_and_bounds_35_36",
+         s["e32_eckardt_histogram"]
+             == {"0": 27, "1": 4, "2": 1, "4": 1, "5": 1, "15": 2}
+         and s["lower_bound_f32_classes_tangent"] == 35
+         and s["lower_bound_f32_classes_two_point"] == 35,
+         s["e32_eckardt_histogram"])
+    return {"n_f32_profiles": 35, "open_pair": [66880, 70162]}
+
+
+def gate_verify_f32_profiles():
+    """Independent verification of the F32 tangent/two-point profiles (K2959)."""
+    import json
+    with open(os.path.join(OUT, "verify_f32_profiles.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    c = d["comparison_with_reported"]
+    gate("VERIFYF32PROF/all_48_checks_passed",
+         s["all_checks_passed"] is True and s["n_checks"] == 48
+         and s["n_failed"] == 0 and len(d["checks"]) == 48
+         and all(x["ok"] for x in d["checks"])
+         and d["discrepancies"] == [],
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF32PROF/36_rows_35_profiles_unique_collision_bounds",
+         c["all_match"] is True and c["n_rows_compared"] == 36
+         and c["n_mismatches"] == 0
+         and s["n_distinct_tangent_profiles"] == 35
+         and s["collision_groups"] == [[66880, 70162]]
+         and s["n_distinct_two_point_profiles"] == 35
+         and s["two_point_same_partition"] is True
+         and s["lower_bound_f32_classes"] == 35
+         and s["upper_bound_f32_classes"] == 36
+         and s["n_mismatches_vs_reported"] == 0,
+         [s["n_distinct_tangent_profiles"], s["n_distinct_two_point_profiles"]])
+    return {"n_checks": 48, "n_failed": 0, "n_profiles": 35}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3360,6 +3411,8 @@ def main():
     verifyf16iso_out = gate_verify_f16_iso()
     f32_out = gate_f32_base_change()
     verifyf32_out = gate_verify_f32_geometry()
+    f32prof_out = gate_f32_tangent_profiles()
+    verifyf32prof_out = gate_verify_f32_profiles()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3472,6 +3525,8 @@ def main():
         "verify_f16_iso": verifyf16iso_out,
         "f32_base_change_geometry": f32_out,
         "verify_f32_geometry": verifyf32_out,
+        "f32_tangent_profiles": f32prof_out,
+        "verify_f32_profiles": verifyf32prof_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
