@@ -1,0 +1,33 @@
+{
+ "cadical195_planes_b50000": {
+  "status": "limit",
+  "wall_s": 5.9,
+  "conflicts": null,
+  "proof_lines": null,
+  "proof_literals": null,
+  "vars": 26000,
+  "clauses": 51300
+ },
+ "cadical195_planes_b500000": {
+  "status": "limit",
+  "wall_s": 79.97,
+  "conflicts": null,
+  "proof_lines": null,
+  "proof_literals": null,
+  "vars": 26000,
+  "clauses": 51300
+ },
+ "glucose4_planes_120s": {
+  "status": "limit",
+  "wall_s": 120.23,
+  "limit_s": 120.0,
+  "vars": 26000,
+  "clauses": 51300,
+  "conflicts": 257256,
+  "decisions": 310515
+ },
+ "kissat404_planes": {
+  "status": "finished",
+  "wall_s": 3.44
+ }
+}

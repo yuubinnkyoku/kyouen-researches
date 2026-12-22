@@ -1,6 +1,6 @@
 ---
 id: K2947
-title: "Q(4,7) の固定 2-ovoid（100 直線）は m=3 に拡張できない: 固定 2-cover CNF（各点で残り 7 本からちょうど 1 本）を cadical195 が 0.26 秒・2,328 衝突で UNSAT。種の違う 3 個の 2-ovoid すべてで m=3 は 0.25–0.33 秒・2,225–2,509 衝突で UNSAT。m=4（残り 7 本からちょうど 2 本）は 300 秒・約 46–62 万衝突で未決（cadical195 は 700 秒でも未決）。拡張の同値: 3-cover は 2-cover + 素な spread、4-cover は 2 つの素な 2-cover"
+title: "Q(4,7) の固定 2-ovoid（100 直線）は m=3 に拡張できない: 固定 2-cover CNF（各点で残り 6 本からちょうど 1 本）を cadical195 が 0.26 秒・2,328 衝突で UNSAT。種の違う 3 個の 2-ovoid すべてで m=3 は 0.25–0.33 秒・2,225–2,509 衝突で UNSAT。m=4（残り 6 本からちょうど 2 本）は未決: cadical195 で 1,500 s、glucose4 で 120 s / 257,256 衝突まで未決。m=3 の 3 件の UNSAT は drat-trim で検証済み。拡張の同値: 3-cover は 2-cover + 素な spread、4-cover は 2 つの素な 2-cover"
 kind: proposition
 status: computed
 topics: [geometry, verification, search-methods, maximum-safe]
@@ -22,11 +22,11 @@ relations:
   note: "補集合対称 m ↔ q+1−m より、m=3 の拡張可能性は m=5 の拡張可能性と同値（3-cover の補集合は 5-cover）"
 - type: related
   target: K1680
-  note: "K1680 の MILP と同じ直線行 Aᵀy = m·1 を、固定した 2-cover を unit clause にして残り 7 本の cardinality 行に縮約した。q=5 の較正では 2-cover は m=3, m=4 とも拡張しない"
+  note: "K1680 の MILP と同じ直線行 Aᵀy = m·1 を、固定した 2-cover を unit clause にして残り 6 本の cardinality 行に縮約した。q=5 の較正では 2-cover は m=3, m=4 とも拡張しない"
 artifacts:
 - path: research/experiments/w37-3ovoid-satcl-20261205/extend_cnf.py
   role: solver
-  note: "固定 2-cover 拡張 CNF。固定直線は unit clause、各点の残り 7 本にちょうど (m−2) 本の totalizer。--gen2 --seed で種の違う 2-cover も生成。glucose4 は --limit でタイマー中断して衝突数を記録"
+  note: "固定 2-cover 拡張 CNF。固定直線は unit clause、各点の残り 6 本にちょうど (m−2) 本の totalizer。--gen2 --seed で種の違う 2-cover も生成。glucose4 は --limit でタイマー中断して衝突数を記録"
 - path: research/experiments/w37-3ovoid-satcl-20261205/sample_extend.py
   role: solver
   note: "種 1..5 の 2-cover 生成（ランダムに 2 本を 1・2 本を 0 に固定）と拡張テストの反復。output/scan_extend.json に集約"
@@ -48,6 +48,21 @@ artifacts:
 - path: research/experiments/w37-3ovoid-satcl-20261205/output/scan_extend.log
   role: log
   note: "種 1, 2 の 2-cover 生成の記録（種 1 は 100 直線 {2:400}、種 2 は 980.7 s・3,321,160 衝突で生成）と拡張結果"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/extend_q7_m2_m3.drat
+  role: certificate
+  note: "K2903 2-ovoid の m=3 拡張 UNSAT の DRAT 証明（16,424 行、406,797 B）"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/extend_q7_m2_m3_drat_trim.log
+  role: log
+  note: "drat-trim による検証成功ログ: s VERIFIED, 0.242 s"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/extend_q7_m2_seed1_m3_drat_trim.log
+  role: log
+  note: "drat-trim による検証成功ログ: s VERIFIED, 0.261 s"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/extend_q7_m2_seed2_m3_drat_trim.log
+  role: log
+  note: "drat-trim による検証成功ログ: s VERIFIED, 0.232 s"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/m4_obstacle.json
+  role: data
+  note: "m=4 の障害数値（cadical 50k/500k 衝突、glucose4 257,256 衝突、kissat segfault、1,500 s で未決）"
 - path: research/experiments/w37-3ovoid-satcl-20261205/README.md
   role: source
   note: "拡張 CNF の定義、対照 3 件、3 個の 2-cover の m=3/m=4 の表、限界"
@@ -55,7 +70,7 @@ scope: "W(3,7) の直線側（Q(4,7) の直線、400 本の等方直線）。固
 evidence: |
   符号化（extend_cnf.py、厳密な 0/1 cardinality、緩和なし）
     固定 2-cover Y0（100 直線、全 400 点がちょうど 2 本の上）を unit clause にする。
-    各点 p について、p を通る 8 直線のうち Y0 に無い 7 本から ちょうど (m−2) 本。
+    各点 p について、p を通る 8 直線のうち Y0 に無い 6 本から ちょうど (m−2) 本。
     これは拡張問題と厳密に同値:
       m=3: 3-cover = Y0 ∪ Z, Z は spread（50 直線、各点 1 本）で Y0 と素。
       m=4: 4-cover = Y0 ∪ Z', Z' は 2-cover（100 直線、各点 2 本）で Y0 と素。
@@ -87,7 +102,15 @@ evidence: |
       使うとタイマースレッドの interrupt() で止まり、accum_stats() で中断時の
       衝突数が読める。cadical195 は同じ方法で止まらないので、時間制限は外側の
       timeout で行い衝突数は取れない（K2903 の記録を更新する）。
-      UNSAT は求解器の出力で、DRAT 検証はしていない。
+            m=3 の 3 件の UNSAT は drat-trim で検証済み（各 0.23–0.26 s、
+      16,182–16,693 行、393–422 KB）。m=4 は 1,500 s まで未決。
+      新恒等式: m-cover の等方直線は各平面 p^⊥ にちょうど m 本入る
+      （50m 本 + 7*s = 57m → s = m）。固定 2-cover があると各平面の残り 6 本の
+      合計は m−2 = 2。この冗長行は cadical の衝突率を 4 倍にしたが決着はしない。
+      障害の数値: cadical195 1,500 s / glucose4 120 s (257,256 衝突) / MILP HiGHS
+      150 s で primal なし / local search 最良残差 48 (27 restart, 152 s) /
+      kissat404 は segfault。対称性: 1,000 個のランダム PSp(4,7) 元のうち
+      Y0 を固定するものは 0 個。
 ---
 
 調べた 3 個の 2-ovoid（K2903 のものと種を変えた 2 個）は、どれも m=3 に拡張しない

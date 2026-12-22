@@ -1,0 +1,23 @@
+{
+ "q": 7,
+ "m": 3,
+ "fix": "output/q7_m2_seed2.json",
+ "fixed_size": 100,
+ "fixed_profile": {
+  "2": 400
+ },
+ "solver": "cadical195",
+ "vars": 6800,
+ "clauses": 13300,
+ "limit_s": 0.0,
+ "proof": "output/extend_q7_m2_seed2_m3.drat",
+ "proof_lines": 16182,
+ "status": "unsat",
+ "wall_s": 0.12,
+ "stats": {
+  "restarts": 51,
+  "conflicts": 2225,
+  "decisions": 2687,
+  "propagations": 382484
+ }
+}
