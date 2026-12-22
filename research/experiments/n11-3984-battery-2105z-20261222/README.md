@@ -1,6 +1,6 @@
 # n11 class-3984 battery (2105z, 2026-12-22): u62-band queue item viable_rank
 139 = 3984@62 (groups_served 3), 62-key STOP_AT_WIN battery under the n11
-lane protocol (long-lane) — STAKED
+lane protocol (long-lane) — CLOSED (STOP_AT_WIN terminal 1/62)
 
 ## Epistemic state (read first)
 
@@ -79,6 +79,53 @@ both node-exact `replay,0,5,88,0,15000000,2,2794769`; third nodes
 3,206,199 ttHits 1,825,665 (host value; environment-sensitive field —
 pin judgment is nodes 3,206,199 + ttOverwrites=66,792, per the 1450z
 lesson) ttOverwrites=66792, clean, quads=95670, memoPower=22.
+
+## Closure (STOP_AT_WIN terminal, 21:10:07Z)
+
+- **Terminal 1/62: WIN child 145989** (dual-service 3984 + 6439), the
+  first key measured in published priority order.
+  - gate: 4/4 fresh-cold WIN node-exact @15M — all four passes
+    identical on every replay field, result=1, nodes 4,251,242
+    (pp1 21:06:32Z .. pp4 21:08:58Z).
+  - third: A/B pair-identical WIN @15M — nodes 4,962,344,
+    ttHits 2,659,331, clean, ttOverwrites=894,027, memoPower=22
+    (A 21:09:34Z, B 21:10:07Z).
+  - legal: derived 90 == expected 90 (legal probe + every gate row).
+  - verdict CSV row: 145989,1153484454562367488:128,90,15000000,1,
+    4251242,1,4962344,15000000,identical (costchild-verdict-3984.csv,
+    1 row, 0 gate/third mismatches).
+- k18cal END bracket PASS at 21:11:30Z (manual run; the STOP_AT_WIN
+  exit bypasses the launch loop's END block, per the known 1650z
+  lesson): gate pp1/pp2 both node-exact
+  `replay,0,5,88,0,15000000,2,2794769`; third nodes 3,206,199
+  ttOverwrites=66,792, clean, quads=95,670, memoPower=22. START
+  (21:03:09Z) and END brackets both match every pin.
+- In-flight partial disclosure (killed at the slice wall, not
+  resumed after the terminal): **142892** legal probe done (102 ==
+  expected) + gate pp1/pp2 both result=2, node-identical 10,179,644
+  @15M — key incomplete, no third, not in the verdict CSV;
+  **145579** legal probe only (86 == expected). **61 keys
+  unmeasured; completeness is not claimed.** 0 further
+  stop-first-win markers.
+- Dual-service effect (adoption-pending projection): 145989 serves
+  3984 + 6439; 6439 (carried u62 rank 56) already holds a WIN row
+  (223358, n11-6439-battery-0600z-20261220), so 145989 is a second
+  independent cross-battery WIN witness for 6439 (the 26782
+  double-WIN pattern), and the first WIN witness for 3984.
+- Cross-host xcheck of the terminal key: **pending** per the 1500z
+  closure convention (fresh-cold reproduction by a later session).
+- audit_3984.py latent path bug recorded (not fixed; scripts are
+  pinned at stake time): ROOT resolves to the scripts/ directory,
+  so the script cannot find input/keys-3984.txt or output/raw/ from
+  any CWD; inherited unchanged through the published sed chain
+  (12200 -> ... -> 34138 -> 3984) and latent in every derived kit.
+  Its "0 WIN rows" invariant also predates STOP_AT_WIN WIN
+  closures, so the closure audit for this kit is the raw-side
+  checks above (4/4 node-exact, pair-identical thirds, legal
+  match, build_verdict, k18cal brackets), per the 29828 closure
+  convention. No pinned file was changed; closure additions are
+  output-side only, and MANIFEST-sha256 pins remain the stake-time
+  state (README/claim doc updates per the 29828/16246 convention).
 
 ## Kit
 
