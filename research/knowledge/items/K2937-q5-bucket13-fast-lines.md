@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- fast_lines: table-based 4-point line containment probe
+- "fast_lines: table-based 4-point line containment probe"
 - q=5 bucket (1,3) class-level test via F25-line counts
 relations:
 - type: extends
