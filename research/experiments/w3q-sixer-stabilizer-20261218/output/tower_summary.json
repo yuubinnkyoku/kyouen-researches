@@ -42,7 +42,9 @@
   34359738368,
   68719476736,
   137438953472,
-  274877906944
+  274877906944,
+  549755813888,
+  1099511627776
  ],
  "rows": [
   {
@@ -1122,6 +1124,61 @@
     4,
     7
    ]
+  },
+  {
+   "aut": null,
+   "degree": 39,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 302231454907505584373761,
+   "min_points": 302231454902557782048769,
+   "n_27_line_orbits": 2,
+   "n_frobenius_classes": 12,
+   "n_iso_classes_lower": 12,
+   "n_iso_classes_upper": 30,
+   "partition_sizes": {
+    "2": 6,
+    "3": 2,
+    "4": 3,
+    "6": 1
+   },
+   "q": 549755813888,
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "aut": null,
+   "degree": 40,
+   "invariants_complete": null,
+   "iso_classes_exact": false,
+   "max_points": 1208925819622325756100609,
+   "min_points": 1208925819612430151450625,
+   "n_27_line_orbits": 15,
+   "n_frobenius_classes": 5,
+   "n_iso_classes_lower": 5,
+   "n_iso_classes_upper": 21,
+   "partition_sizes": {
+    "15": 1,
+    "2": 1,
+    "4": 1,
+    "6": 1,
+    "9": 1
+   },
+   "q": 1099511627776,
+   "t_values": [
+    -2,
+    1,
+    4,
+    7
+   ]
   }
  ],
  "same_partition_groups": [
@@ -1148,7 +1205,8 @@
   [
    8,
    2097152,
-   8589934592
+   8589934592,
+   549755813888
   ],
   [
    16,
