@@ -1618,6 +1618,24 @@ class Q5ClassLevelTests(unittest.TestCase):
         self.assertEqual(b["2,4"]["exact_p"], 0.2675)
 
 
+class Q4Bucket13Tests(unittest.TestCase):
+    """q=4 bucket (1,3) via F16-lines: (4,2) [7] vs order-8 [3] (K2935)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q4_bucket13_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+
+    def test_exact_fit_and_prop_rejected(self):
+        self.assertEqual(self.s["N"], 85)
+        self.assertEqual(self.s["obs"], [18, 67])
+        self.assertEqual(self.s["exact_chi2"], 0.07)
+        self.assertEqual(self.s["exact_p"], 0.8899)
+        self.assertEqual(self.s["prop_chi2"], 5.65)
+        self.assertEqual(self.s["prop_p"], 0.0193)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

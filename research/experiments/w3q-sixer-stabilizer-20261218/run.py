@@ -1568,6 +1568,30 @@ def gate_q5_class_level():
             "q5_bucket_m11_p": b["-1,1"]["exact_p"], "q5_bucket_24_p": b["2,4"]["exact_p"]}
 
 
+def gate_q4_bucket13_class_level():
+    """q=4 bucket (1,3) via F16-lines: (4,2) [7] vs order-8 [3] (K2935)."""
+    import json
+    with open(os.path.join(OUT, "class_level_q4_bucket13_summary.json"),
+              encoding="utf-8") as fh:
+        s = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q4_bucket13.json"), encoding="utf-8") as fh:
+        r = json.load(fh)
+    gate("QC4B13/sample_600_419_smooth_85_bucket13_hist_67_18",
+         r["smooth"] == 419 and r["bucket_13"] == 85
+         and r["f16_line_hist"] == {"3": 67, "7": 18},
+         r["f16_line_hist"])
+    gate("QC4B13/obs_18_67_vs_exact_17_68_chi2_0.07_p_0.8899",
+         s["N"] == 85 and s["obs"] == [18, 67]
+         and s["exact_chi2"] == 0.07 and s["exact_p"] == 0.8899
+         and s["exact_share"] == [0.2, 0.8],
+         s["obs"])
+    gate("QC4B13/size_proportional_rejected_chi2_5.65_p_0.0193",
+         s["prop_chi2"] == 5.65 and s["prop_p"] == 0.0193,
+         [s["prop_chi2"], s["prop_p"]])
+    return {"N": s["N"], "obs": s["obs"], "exact_p": s["exact_p"],
+            "prop_p": s["prop_p"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2099,6 +2123,7 @@ def main():
     c9swap_out = gate_c9_swap_check()
     qc4b4_out = gate_q4_class_level_fourth()
     qc5_out = gate_q5_class_level()
+    qc4b13_out = gate_q4_bucket13_class_level()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2177,6 +2202,7 @@ def main():
         "c9_swap_check": c9swap_out,
         "q4_class_level_fourth": qc4b4_out,
         "q5_class_level": qc5_out,
+        "q4_bucket13_class_level": qc4b13_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
