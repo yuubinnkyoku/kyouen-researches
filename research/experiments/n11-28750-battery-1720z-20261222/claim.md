@@ -73,3 +73,24 @@
   owner's. 28750 is a projection input class under ifadopted_r6, not
   an adjudicated verdict.
 - **11x11 empty board: UNKNOWN (unchanged).**
+
+## Closure (appended 1720z, same session)
+
+- **CLOSED: STOP_AT_WIN terminal 3/61, WIN child 873840**
+  (dual-service 28750 + 29231; gate 5,852,387 4/4 fresh-cold
+  node-exact @15M, third A/B pair-identical 6,727,698, clean;
+  STOP_FIRST_WIN 18:11:59Z). Post-stop in-flight completions
+  disclosed: 873751 WIN(1) (dual-service 28750 + 29046; gate
+  12,109,804, third pair-identical 14,368,816) and 395857 LOSS(2)
+  (gate 3,242,664, third pair-identical 3,740,496). 855096 fresh
+  re-measurement reproduced the published 28003 battery row
+  node-exact (gate 2,526,106 / third 2,881,227). Battery totals:
+  5 measured, 2 WIN(1) + 3 LOSS(2), 0 mismatches, 0 escalations.
+  k18cal END PASS 18:21:29Z. Closure audit 9/9 PASS (WIN-aware
+  16246-lineage variant). Verdict CSV published (5 rows, CRLF).
+  REMAINING 56 keys unmeasured; completeness NOT claimed.
+- Under ifadopted_r6, 28750 is WIN-child-bearing (projection input,
+  adoption-pending scratch; adjudication is the chain owner's).
+  Dual-service read-only disclosure: 873840's WIN also serves 29231
+  (in-flight with another session), 873751's WIN also serves 29046.
+- **11x11 empty board: UNKNOWN (unchanged). Verdicts NOT consumed.**
