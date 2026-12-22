@@ -1,0 +1,7 @@
+MATCH 907132 gate: 8 rows identical on replay fields
+MATCH 907132 third: 2 rows identical on replay fields
+MATCH 908550 gate: 8 rows identical on replay fields
+MATCH 908550 third: 2 rows identical on replay fields
+MATCH 907132 legal derived=94
+MATCH 908550 legal derived=103
+COMPARE done checks=6 fails=0
