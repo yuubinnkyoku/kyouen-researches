@@ -1317,3 +1317,269 @@ def main():
                                   (1,) * 8 + (2, 2, 2, 3, 5),
                                   (1,) * 8 + (2, 2, 2, 4, 4),
                                   (1,) * 8 + (2, 2, 3, 3, 4),
+                                  (1,) * 8 + (2, 3, 3, 3, 3),
+                                  (1,) * 7 + (2, 2, 2, 2, 2, 5),
+                                  (1,) * 7 + (2, 2, 2, 2, 3, 4),
+                                  (1,) * 7 + (2, 2, 2, 3, 3, 3),
+                                  (1,) * 6 + (2, 2, 2, 2, 2, 2, 4),
+                                  (1,) * 6 + (2, 2, 2, 2, 2, 3, 3),
+                                  (1,) * 5 + (2, 2, 2, 2, 2, 2, 2, 3),
+                                  (1,) * 4 + (2, 2, 2, 2, 2, 2, 2, 2, 2)]))
+    checks.append(("U12th TWELFTH time 56 items: partitions of 23 into 12 parts (1^11,12),"
+                   "(1^10,2,11),(1^10,3,10),(1^10,4,9),(1^10,5,8),(1^10,6,7),(1^9,2^2,10),"
+                   "(1^9,2,3,9),(1^9,2,4,8),(1^9,2,5,7),(1^9,2,6^2),(1^9,3^2,8),(1^9,3,4,7),"
+                   "(1^9,3,5,6),(1^9,4^2,6),(1^9,4,5^2),(1^8,2^3,9),(1^8,2^2,3,8),"
+                   "(1^8,2^2,4,7),(1^8,2^2,5,6),(1^8,2,3^2,7),(1^8,2,3,4,6),(1^8,2,3,5^2),"
+                   "(1^8,2,4^2,5),(1^8,3^3,6),(1^8,3^2,4,5),(1^8,3,4^3),(1^7,2^4,8),"
+                   "(1^7,2^3,3,7),(1^7,2^3,4,6),(1^7,2^3,5^2),(1^7,2^2,3^2,6),"
+                   "(1^7,2^2,3,4,5),(1^7,2^2,4^3),(1^7,2,3^3,5),(1^7,2,3^2,4^2),(1^7,3^4,4),"
+                   "(1^6,2^5,7),(1^6,2^4,3,6),(1^6,2^4,4,5),(1^6,2^3,3^2,5),(1^6,2^3,3,4^2),"
+                   "(1^6,2^2,3^3,4),(1^6,2,3^5),(1^5,2^6,6),(1^5,2^5,3,5),(1^5,2^5,4^2),"
+                   "(1^5,2^4,3^2,4),(1^5,2^3,3^4),(1^4,2^7,5),(1^4,2^6,3,4),(1^4,2^5,3^3),"
+                   "(1^3,2^8,4),(1^3,2^7,3^2),(1^2,2^9,3),(1,2^11)",
+                   grp(12, 12) == [(1,) * 11 + (12,),(1,) * 10 + (2, 11),
+                                  (1,) * 10 + (3, 10),(1,) * 10 + (4, 9),
+                                  (1,) * 10 + (5, 8),(1,) * 10 + (6, 7),
+                                  (1,) * 9 + (2, 2, 10),(1,) * 9 + (2, 3, 9),
+                                  (1,) * 9 + (2, 4, 8),(1,) * 9 + (2, 5, 7),
+                                  (1,) * 9 + (2, 6, 6),(1,) * 9 + (3, 3, 8),
+                                  (1,) * 9 + (3, 4, 7),(1,) * 9 + (3, 5, 6),
+                                  (1,) * 9 + (4, 4, 6),(1,) * 9 + (4, 5, 5),
+                                  (1,) * 8 + (2, 2, 2, 9),
+                                  (1,) * 8 + (2, 2, 3, 8),
+                                  (1,) * 8 + (2, 2, 4, 7),
+                                  (1,) * 8 + (2, 2, 5, 6),
+                                  (1,) * 8 + (2, 3, 3, 7),
+                                  (1,) * 8 + (2, 3, 4, 6),
+                                  (1,) * 8 + (2, 3, 5, 5),
+                                  (1,) * 8 + (2, 4, 4, 5),
+                                  (1,) * 8 + (3, 3, 3, 6),
+                                  (1,) * 8 + (3, 3, 4, 5),
+                                  (1,) * 8 + (3, 4, 4, 4),
+                                  (1,) * 7 + (2, 2, 2, 2, 8),
+                                  (1,) * 7 + (2, 2, 2, 3, 7),
+                                  (1,) * 7 + (2, 2, 2, 4, 6),
+                                  (1,) * 7 + (2, 2, 2, 5, 5),
+                                  (1,) * 7 + (2, 2, 3, 3, 6),
+                                  (1,) * 7 + (2, 2, 3, 4, 5),
+                                  (1,) * 7 + (2, 2, 4, 4, 4),
+                                  (1,) * 7 + (2, 3, 3, 3, 5),
+                                  (1,) * 7 + (2, 3, 3, 4, 4),
+                                  (1,) * 7 + (3, 3, 3, 3, 4),
+                                  (1,) * 6 + (2, 2, 2, 2, 2, 7),
+                                  (1,) * 6 + (2, 2, 2, 2, 3, 6),
+                                  (1,) * 6 + (2, 2, 2, 2, 4, 5),
+                                  (1,) * 6 + (2, 2, 2, 3, 3, 5),
+                                  (1,) * 6 + (2, 2, 2, 3, 4, 4),
+                                  (1,) * 6 + (2, 2, 3, 3, 3, 4),
+                                  (1,) * 6 + (2, 3, 3, 3, 3, 3),
+                                  (1,) * 5 + (2, 2, 2, 2, 2, 2, 6),
+                                  (1,) * 5 + (2, 2, 2, 2, 2, 3, 5),
+                                  (1,) * 5 + (2, 2, 2, 2, 2, 4, 4),
+                                  (1,) * 5 + (2, 2, 2, 2, 3, 3, 4),
+                                  (1,) * 5 + (2, 2, 2, 3, 3, 3, 3),
+                                  (1,) * 4 + (2, 2, 2, 2, 2, 2, 2, 5),
+                                  (1,) * 4 + (2, 2, 2, 2, 2, 2, 3, 4),
+                                  (1,) * 4 + (2, 2, 2, 2, 2, 3, 3, 3),
+                                  (1,) * 3 + (2, 2, 2, 2, 2, 2, 2, 2, 4),
+                                  (1,) * 3 + (2, 2, 2, 2, 2, 2, 2, 3, 3),
+                                  (1,) * 2 + (2, 2, 2, 2, 2, 2, 2, 2, 2, 3),
+                                  (1,) + (2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)]))
+    checks.append(("T11th 14th time 99 items (partitions of 24 into exactly 11 parts)",
+                   len(grp(11, 11)) == 99))
+    checks.append(("S10th 16th time 164 items (partitions of 25 into at most 10 parts)",
+                   len(grp(10, 10)) == 164))
+    checks.append(("R9th 18th time 252 items (partitions of 26 into exactly 9 parts)",
+                   len(grp(9, 9)) == 252))
+    checks.append(("Q8th 20th time 352 items (partitions of 27 into exactly 8 parts)",
+                   len(grp(8, 8)) == 352))
+    checks.append(("P8th/N7th never appear (r <= deg)",
+                   grp(7, 8) is None and grp(6, 7) is None))
+    checks.append(("total 14882 + 1 = 14883 = p(35)",
+                   nterms == 14882))
+    for label, good in checks:
+        P(f"    [{'OK ' if good else 'BAD'}] {label}")
+    P(f"    survival prediction check: "
+      f"{'PASS' if all(g for _, g in checks) else 'FAIL'}")
+    P("")
+
+    # (6) route (b): ordered-tuple convolution vs multiset route
+    P("(6) route (b): ordered-tuple Decimal convolution (no multiset table):")
+    for n in (33, 34, 35):
+        rb = route_b(n)
+        mult = ZERO
+        for p in range(2, n + 1):
+            mult += C_p(n, p)
+        d = abs(rb - mult)
+        P(f"    n={n}: route_b - multiset-route = {float(d):.2e}"
+          f"  (prec62 noise floor ~1e-51)")
+    P("")
+
+    # (7) new constants of the thirty-fifth order (prec62 in-run;
+    #     prec130 in outputs/prec130-e35-values.txt via gen_prec130_e35.py)
+    P("(7) new constants of the thirty-fifth order:")
+    P(f"    EP(c0)    = {str(LETVAL[35])[:55]}   (new letter, position 35,"
+      " degree-35 poly, two-letter naming 16th application)")
+    P(f"    EO'(c0)   = {str(LETDER[34][1])[:55]}   (EO deg 34, first alive;"
+      " the FOURTEENTH two-char letter derivative)")
+    P(f"    EN''(c0)  = {str(LETDER[33][2])[:55]}   (EN deg 33, first alive;"
+      " the 11th two-char letter with a 2nd derivative)")
+    P(f"    EM3rd(c0) = {str(LETDER[32][3])[:55]}   (EM deg 32, first alive)")
+    P(f"    EL4th(c0) = {str(LETDER[31][4])[:55]}   (EL deg 31, first alive)")
+    P(f"    EK5th(c0) = {str(LETDER[30][5])[:55]}   (EK deg 30, first alive)")
+    P(f"    EJ6th(c0) = {str(LETDER[29][6])[:55]}   (EJ deg 29, first alive)")
+    P(f"    EI7th(c0) = {str(LETDER[28][7])[:55]}   (EI deg 28, first alive)")
+    P(f"    EH8th(c0) = {str(LETDER[27][8])[:55]}   (EH deg 27, first alive)")
+    P(f"    EG9th(c0) = {str(LETDER[26][9])[:55]}   (EG deg 26, first alive)")
+    P(f"    EF10th(c0) = {str(LETDER[25][10])[:55]}   (EF deg 25, first alive)")
+    P(f"    EE11th(c0) = {str(LETDER[24][11])[:55]}   (EE deg 24 -- the"
+      " FIFTH two-char letter with an ELEVENTH derivative)")
+    P(f"    ED12th(c0) = {str(LETDER[23][12])[:55]}   (ED deg 23 -- the"
+      " FOURTH two-char letter with a TWELFTH derivative)")
+    P(f"    EC13th(c0) = {str(LETDER[22][13])[:55]}   (EC deg 22 -- the"
+      " THIRD two-char letter with a THIRTEENTH derivative)")
+    P(f"    EB14th(c0) = {str(LETDER[21][14])[:55]}   (EB deg 21 -- the"
+      " SECOND two-char letter with a FOURTEENTH derivative)")
+    P(f"    EA15th(c0) = {str(LETDER[20][15])[:55]}   (EA deg 20 -- the"
+      " FIRST two-char letter with a FIFTEENTH derivative, a new record)")
+    P(f"    E16th(c0) = {str(LETDER[19][16])[:55]}   (E deg 19)")
+    P(f"    J17th(c0) = {str(LETDER[18][17])[:55]}   (J deg 18)")
+    P("    Z17th(c0) 2nd time (1 item: (1^16,2); the TRUE TOP was first")
+    P("    alive at n=34=2p -- the FOURTH NON-first-alive consumption of")
+    P("    a TRUE TOP letter and the FIRST for Z; the next TRUE TOP")
+    P("    first alive is J18th at n=36=2p, the e36 kit target);")
+    P("    Y16th(c0) 4th time (3 items); X15th(c0) 6th time (7 items);")
+    P("    W14th(c0) 8th time (15 items); V13th(c0) 10th time (30 items);")
+    P("    U12th(c0) 12th time (56 items);")
+    P("    T11th(c0) 14th / S10th(c0) 16th appearance (constants already")
+    P("    computed at n=24..n=33); R9th(c0) 18th / Q8th(c0) 20th")
+    P("    appearance (constants recomputed fresh here); P8th = 0 and")
+    P("    N7th = 0 identically (never appear: r <= min(p, n-p)).")
+    P("")
+
+    # (8) residuals R27/R28 (noise law; same tLoX noise fingerprint 7.2148)
+    P("(8) residuals Rn = (T_lo - F - sum_{k<n} letter_k/j^k)*j^n at j=1e4:")
+    for n in (35, 36):
+        for dc in (-2, 0, 2):
+            j = 10 ** 4
+            c = C0 + dc
+            b = beta_of(c)
+            lv = letter_values(b)
+            T, Te = tLoX(j, ALPHA * j + c)
+            R = T - F
+            for k in range(1, n):
+                R -= lv[k] / j ** k
+            R *= j ** n
+            P(f"    R{n} j=1e4 c=c0{dc:+d}: {float(R):+.6e}"
+              f"   (noise law 7.2e-59*1e{4 * n} ~ 7.2e{4 * n - 59 + 3:.0f})")
+    P("")
+
+    # (9) Newton e34_j/e35_j/e36_j at prec62 (informational; the real
+    # extraction is dbg_eq35.py at prec130/prec200 with multi-j fits).
+    # sub carries the series only through e34/j^32, so that
+    # e35_j = (gj - sub)*j^33 = e35 + e36/j + e37/j^2 + ...
+    # Noise model (observed fingerprint at j=1e4): noise(gj) ~ 1.9e-49*(j/1e4)^2
+    # so noise(e_n_j) ~ 1.9e-49*(j/1e4)^2*j^(n-2).
+    P("(9) Newton crossings at prec62 (informational; noise model"
+      " 1.9e-49*(j/1e4)^2*j^(n-2)):")
+    e34j100 = None
+    for j in (10 ** 2, 10 ** 3, 10 ** 4):
+        x, res = newton_crossing(j)
+        gj = -j * (x - ALPHA * j - C0)
+        sub = GAMMA + DELTA / j
+        for k in range(4, 34):
+            sub += E[k] / j ** (k - 2)
+        e34j = (gj - sub) * j ** 32
+        e35j = (gj - sub - E[34] / j ** 32) * j ** 33
+        e36j = (gj - sub - E[34] / j ** 32 - E[35] / j ** 33) * j ** 34
+        if j == 10 ** 2:
+            e34j100 = e34j
+        nz = D('1.9e-49') * (D(j) / D(10) ** 4) ** 2
+        P(f"    j={j:>11}: e34_j = {float(e34j):+.4f}"
+          f"  e35_j = {float(e35j):+.2f}  e36_j = {float(e36j):+.2e}"
+          f"   (noise bound ~{float(nz * j ** 32):.1e}"
+          f" / ~{float(nz * j ** 33):.1e} / ~{float(nz * j ** 34):.1e})")
+    P(f"    closed forms: e34 = {float(E[34]):+.4f}  e35 = {float(E[35]):+.2f}")
+    dev100 = e34j100 - E[34] - E[35] / D(100)
+    P(f"    (j=1e2 row: e34_j(100) - e34 - e35/100 ="
+      f" {float(dev100):+.4f}")
+    P("     = e36/10^4 + e37/10^6 + ...; at this order the j=1e2 signal"
+      " (~+1.2e6) is BELOW the noise bound (~1.9e11) by a factor"
+      " ~1.6e5: the clean-row disappearance law -- the j=1e2 row died"
+      " for the e35 channel at order 34 and stays dead for the e36"
+      " channel;")
+    P("     the sharp e36 estimate is the raw-deviation law in section"
+      " (10) and the noise-free prec200 multi-j fits in dbg_eq35.py"
+      " (the K2828 operational rule: order-35 prec130 fits at j <= 3000"
+      " or prec200)")
+    P(f"    first e36 estimate from the j=1e2 row: e36 ~"
+      f" {float(dev100 * D(10) ** 4):+.3e}  [noise-dominated witness]")
+    P("")
+
+    # (10) e35 cross-checks vs the K2826/K2828 CLEAN PIN + drift +
+    #      the K2791 relation CLOSED AT n=34
+    P("(10) e35 cross-checks (K2826 clean pin + K2791 relation):")
+    P(f"    closed form e35 = {str(E[35])[:55]}")
+    P(f"    vs the K2826 CLEAN PIN -5.561636e9 (three prec200 routes):"
+      f" diff = {float(E[35] + D('5561636000')):+.2f}"
+      "  (the pin rounds at +-500: the closed form is the sharp side)")
+    P(f"    vs K2826 route-1 d34 Newton 7-fit -5561635935.8584:"
+      f" diff = {float(E[35] + D('5561635935.8584')):+.2f}"
+      "  (the prec200 fit floor; the closed form lands inside it)")
+    P(f"    vs K2826 route-3 H'-route Cfit4 (C34 - H'(c0)e34)/G' ="
+      f" -5561635934.1415: diff = {float(E[35] + D('5561635934.1415')):+.2f}"
+      "  (with the noise-free Cfit4 C34 = +697689500.374165; the"
+      " K2826 three-route |diff| was 1.72 -- the K2791 relation closed"
+      " at n=34 the SIXTH WAY: the Newton deviation channel and the"
+      " rest-side C34 constant channel, and the closed form is the"
+      " sharp anchor)")
+    P(f"    vs K2826 raw e35_j(1e3) -5.549684e9: diff ="
+      f" {float(E[35] + D('5549684281.3779')):+.2e}"
+      " = -e36/1e3 - ... (the raw deviation e35_j - e35 ~ +e36/1e3 ="
+      " +1.198e7: the raw-deviation law, e36 first estimate ~"
+      " +1.197742e10, the K2828 clean pin)")
+    dl35 = -D('2.150794') * E[34]
+    P(f"    vs K2826 clean-pin ratio law e34*(-2.150794) ~"
+      f" {float(dl35):+.3e}: diff = {float(E[35] - dl35):+.2e}"
+      "  (order-of-magnitude agreement)")
+    r3435 = E[35] / E[34]
+    P(f"    ratio e35/e34 = {float(r3435):+.6f}"
+      "  (e30/e29 -2.134104, e31/e30 -2.137869, e32/e31 -2.141400,"
+      " e33/e32 -2.144720, e34/e33 -2.147845)")
+    P(f"    ratio drift: -0.002948 -> {float(r3435 + D('2.147845')):+.4f}"
+      " (new)  (drift law ~ x0.94/step predicted ~ -0.002772: the"
+      " order-35 decay measured against the K2826 clean-pin ratio"
+      " e35/e34 = -2.150794; the order-25 stall stays one-off,"
+      " K2806/K2808/K2810/K2812/K2814/K2816/K2818/K2820/K2822/K2824/"
+      "K2826 next-task)")
+    # K2791 relation CLOSED AT n=34: with e35 now in closed form,
+    # C34 = G'e35 + H'(c0)*e34 must reproduce the K2826 noise-free
+    # Cfit4 extraction +697689500.374165.
+    Hc0 = LETDER[2][1]
+    C34_closed = Gp * E[35] + Hc0 * E[34]
+    C34_R = D('697689500.374165')
+    dC34 = abs(C34_closed - C34_R)
+    P(f"    K2791 relation at n=34 CLOSED: C34 = G'e35 + H'(c0)*e34")
+    P(f"      = {float(C34_closed):+.6f}  vs K2826 noise-free Cfit4"
+      f" {float(C34_R):+.6f}  |diff| = {float(dC34):.2f}  -> "
+      f"{'PASS' if dC34 < D('2000.0') else 'FAIL'}"
+      " (the Cfit4 extraction carries C34-fit truncation ~ C34'''''"
+      " units)")
+    P(f"      [H'(c0) = {str(Hc0)[:24]}...; C_n ~ -3.5 G' e_n (K2789):"
+      f" -3.5*G'*e34 = {float(D('-3.5') * Gp * E[34]):+.1f} vs C34"
+      " -- the -3.49-percent law at n=34 (the K2826 measurement);"
+      " the n=35 gap lands with the C35 extraction in dbg_eq35.py]")
+    P("")
+    P("")
+
+    P(f"SUMMARY: e35 = {str(E[35])[:55]}")
+    P(f"  x*(j) = alpha* j + c0 - gamma/j + d2/j^2 + ... + d34/j^34 + O(j^-35),")
+    P(f"  d34 = -e35 = {float(-E[35]):.12f}")
+    P(f"  gamma_j = gamma + delta/j + e4/j^2 + ... + e34/j^32 + e35/j^33"
+      " + O(j^-34)  [PROVED-level derivation, NMAX=35 extension of the"
+      " K2826 independent reimplementation, 60-digit]")
+    sys.stdout.write('\n'.join(out) + '\n')
+
+
+if __name__ == '__main__':
+    main()
