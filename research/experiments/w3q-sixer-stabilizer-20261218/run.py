@@ -3300,6 +3300,61 @@ def gate_verify_f512_geometry():
     return {"n_checks": 118, "n_classes": 11, "bounds": [11, 30]}
 
 
+def gate_f16_aut_count():
+    """|Aut_F16(66880)| = 25920 by complete structured enumeration (K2968)."""
+    import json
+    with open(os.path.join(OUT, "f16_aut_count_66880.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    hits = d["all_hits"]
+    mats = {tuple(map(tuple, h["M"])) for h in hits}
+    ident = tuple(map(tuple, [[1, 0, 0, 0], [0, 1, 0, 0],
+                              [0, 0, 1, 0], [0, 0, 0, 1]]))
+    gate("F16AUT/Aut_F16_66880_25920_distinct_automorphisms",
+         d["n_aut_f16"] == 25920 and len(hits) == 25920
+         and len(mats) == 25920 and ident in mats
+         and d["lambdas"] == {"1": 25920}
+         and d["n_candidates_tested"] == 4665600,
+         [d["n_aut_f16"], len(mats)])
+    with open(os.path.join(OUT, "f2_isomorphism_classes.json"), encoding="utf-8") as fh:
+        iso = json.load(fh)
+    aut720 = next(o["aut_order"] for o in iso["orbits"] if o["rep"] == 66880)
+    gate("F16AUT/contains_Aut_F2_720_divides_25920",
+         aut720 == 720 and 25920 % 720 == 0 and 25920 // 720 == 36,
+         [aut720, 25920 // 720])
+    return {"n_aut_f16_66880": 25920, "growth_over_aut_f2": 36}
+
+
+def gate_verify_f16_aut():
+    """Independent verification of |Aut_F16(66880)|=25920 (verify_f16_aut_count.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f16_aut_count.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    hv = d["hit_verification"]
+    ea = d["enumeration_audit"]
+    sub = d["independent_subset_rerun"]
+    gate("VERIFYF16AUT/all_25920_hits_automorphisms_distinct_and_closed",
+         d["verdict"].startswith("AGREES")
+         and hv["coefficient_identity_bad_all_hits"] == 0
+         and hv["coefficient_identity_lambda_distribution"] == {"1": 25920}
+         and hv["all_invertible"] is True and hv["all_inverse_closure"] is True
+         and hv["identity_in_set"] is True
+         and hv["n_distinct_matrices_exact"] == 25920
+         and hv["random_product_failures"] == 0
+         and hv["full_4369_point_checks_on_50_random_hits"]["bad"] == 0
+         and hv["all_lambda_1"] is True,
+         [hv["n_hits"], hv["n_distinct_matrices_exact"]])
+    gate("VERIFYF16AUT/candidate_count_4665600_and_subset_rerun_exact",
+         ea["n_candidates_tested_recomputed"] == 4665600
+         and ea["matches_file"] is True and ea["target_tuples"] == 172800
+         and sub["found_equals_expected"] is True
+         and sub["exact_identity_failures_subset"] == 0
+         and d["geometry"]["all_checks"] is True
+         and d["sanity"]["25920_divisible_by_720"] is True,
+         [ea["n_candidates_tested_recomputed"],
+          sub["n_found_hits_in_subset"]])
+    return {"n_checks": 2, "n_aut_f16": 25920}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3883,6 +3938,8 @@ def main():
     verifyf256_out = gate_verify_f256_geometry()
     f512_out = gate_f512_base_change()
     verifyf512_out = gate_verify_f512_geometry()
+    f16aut_out = gate_f16_aut_count()
+    verifyf16aut_out = gate_verify_f16_aut()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -4013,6 +4070,8 @@ def main():
         "verify_f256_geometry": verifyf256_out,
         "f512_base_change_geometry": f512_out,
         "verify_f512_geometry": verifyf512_out,
+        "f16_aut_count": f16aut_out,
+        "verify_f16_aut_count": verifyf16aut_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

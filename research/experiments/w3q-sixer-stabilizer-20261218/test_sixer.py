@@ -2577,6 +2577,31 @@ class F512BaseChangeTests(unittest.TestCase):
                          [66912, 67195, 70193, 72226])
 
 
+class F16AutCountTests(unittest.TestCase):
+    """|Aut_F16(66880)| = 25920 by complete structured enumeration (K2968)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f16_aut_count_66880.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_count(self):
+        d = self.d
+        self.assertEqual(d["n_aut_f16"], 25920)
+        self.assertEqual(len(d["all_hits"]), 25920)
+        self.assertEqual(d["lambdas"], {"1": 25920})
+        self.assertEqual(d["n_candidates_tested"], 4665600)
+        mats = {tuple(map(tuple, h["M"])) for h in d["all_hits"]}
+        self.assertEqual(len(mats), 25920)
+        self.assertIn(((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)),
+                      mats)
+
+    def test_growth(self):
+        self.assertEqual(25920 % 720, 0)
+        self.assertEqual(25920 // 720, 36)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

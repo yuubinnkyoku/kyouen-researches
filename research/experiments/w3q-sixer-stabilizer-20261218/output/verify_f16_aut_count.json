@@ -1,0 +1,213 @@
+{
+ "basis": {
+  "A1S": [
+   1,
+   6,
+   7
+  ],
+  "A2S": [
+   1,
+   6,
+   7
+  ],
+  "R": 0,
+  "TP0_eck_count": 13,
+  "all_basis_points_eckardt": true,
+  "basis": [
+   7,
+   2065,
+   2,
+   529
+  ],
+  "basis_distinct": true,
+  "basis_matrix_determinant_nonzero": true,
+  "basis_matrix_rank_4": true,
+  "basis_points_on_lines": [
+   [
+    true,
+    true
+   ],
+   [
+    true,
+    true
+   ]
+  ],
+  "cR": [
+   6,
+   0,
+   6,
+   0
+  ],
+  "label_1_2": "l1=0 l2=1 P=[7,2065,2,529]",
+  "line1_skew_to_line2": true,
+  "lines": [
+   0,
+   1
+  ],
+  "n_ordered_collinear_eck_pairs": 540,
+  "n_skew_lines_for_l1": 16,
+  "n_target_tuples": 172800,
+  "no_three_collinear_no_four_coplanar": true,
+  "cR_has_only_c0_c2_nonzero": true
+ },
+ "claim": "|Aut_F16(66880)| = 25920 (K2968)",
+ "completeness_audit": {
+  "a_basis_is_projective_frame": "P0,P1 Eckardt on l1, P2,P3 Eckardt on skew l2 => no 3 collinear, 4 vectors independent (matrix rank 4 checked); l1,l2 skew checked.",
+  "b_every_automorphism_hits_an_enumerated_Q": "Aut of a smooth cubic surface preserves the anticanonical embedding, hence is induced by a unique PGL4(F16) element; it permutes lines and Eckardt points, so Q0,Q1 are an ordered collinear Eckardt pair and Q2,Q3 an ordered pair on a skew line; all 540*16*20=172800 Q tuples are enumerated.",
+  "b_parameterization_covers_exactly_once": "Given Q, M is determined by (c0,c1,c2,c3) up to overall scalar; fix c0=1. Then c1=r1, c3=c2*r2 and c2 is fixed by the tangent condition, so each automorphism appears exactly once. Verified: all 25920 records reconstruct their M and c's, distinct.",
+  "c_ratio_rule": "E2 ~ P0+tP1 => M E2 ~ Q0 + t*c1/c0 Q1, so coordinate set A1 maps to r1*A1; similarly A2 maps to r2*A2. Checked on all hits for every remaining Eckardt point on l1,l2 (0 failures); all ratio candidate sets have size 3 for every ordered line pair.",
+  "d_c2_tangent_plane": "R in T_P0 and g(R) in T_Q0 gives alpha + c2*beta = 0; if beta != 0, c2=alpha/beta (c2=0 excluded); if beta=0, alpha=0, c2 free over F16* (15 values). For this basis cR=(6,0,6,0) so alpha=gQ0.Q0=3F(Q0)=0 in char 2; the only nonzero branch is beta=0 i.e. Q2 in T_Q0, leaving 15 values of c2. All 13 Eckardt points in T_P0 satisfy the tangent condition for every hit (0 failures).",
+  "e_sample_filter_safe": "All sample points lie on X(F16); an automorphism maps them to X(F16), so it cannot be discarded. All 25920 hits pass the original 12-point sample filter.",
+  "f_polynomial_identity_exact": "The coefficient transform of F_rep(Mx) is compared coefficient-by-coefficient with F_rep(x) (degree 3 < 16 in each variable); lambda!=0 gives a projective automorphism and invertibility checked separately. Independent transform matches the original transform_cubic on 20 random hits; all 25920 have lambda=1.",
+  "no_known_flaw": "No flaw found. The only logical input not re-proved from first principles here is smoothness/geometric nondegeneracy of the cubic surface and the standard fact Aut(S) embeds in PGL4; the 369/27/45 geometry and all candidate counts are recomputed."
+ },
+ "concerns": [],
+ "enumeration_audit": {
+  "all_r_sets_size_3": true,
+  "branch_counts": {
+   "degenerate_c2_free_15": 311040,
+   "fixed_zero_c2_excluded": 1244160
+  },
+  "matches_file": true,
+  "n_Q_r1_r2_combos": 1555200,
+  "n_candidates_tested_file": 4665600,
+  "n_candidates_tested_recomputed": 4665600,
+  "r1_candidate_count_distribution": {
+   "3": 540
+  },
+  "r2_candidate_count_distribution": {
+   "3": 172800
+  },
+  "target_tuples": 172800
+ },
+ "geometry": {
+  "all_checks": true,
+  "all_xpts_on_a_line": true,
+  "eck_on_three_lines": true,
+  "eck_per_line_distribution": {
+   "5": 27
+  },
+  "line_intersection_sizes": {
+   "0": 216,
+   "1": 135
+  },
+  "line_size_distribution": {
+   "17": 27
+  },
+  "n_eckardt": 45,
+  "n_lines": 27,
+  "n_xpts": 369,
+  "non_eck_on_one_line": true,
+  "through_count_distribution": {
+   "1": 324,
+   "3": 45
+  }
+ },
+ "hit_verification": {
+  "Q_tuple_bad": 0,
+  "all_entries_in_F16": true,
+  "all_inverse_closure": true,
+  "all_invertible": true,
+  "all_lambda_1": true,
+  "basis_image_bad": 0,
+  "coefficient_identity_bad_all_hits": 0,
+  "coefficient_identity_lambda_distribution": {
+   "1": 25920
+  },
+  "full_4369_point_checks_on_50_random_hits": {
+   "bad": 0,
+   "n_hits": 50,
+   "not_bijective_on_369_F16_points": 0
+  },
+  "group_status": "all 25920 are invertible automorphisms; all inverses in set; 2000/2000 random products in set; completeness + all-in-Aut implies set=Aut_F16 is a group",
+  "identity_in_set": true,
+  "inverse_missing_count": 0,
+  "n_aut_f16_field": 25920,
+  "n_distinct_matrices_exact": 25920,
+  "n_distinct_projective_classes": 25920,
+  "n_hits": 25920,
+  "n_invertible": 25920,
+  "original_sample_filter_bad_all_hits": 0,
+  "original_transform_crosscheck_20_hits_bad": 0,
+  "random_product_closure_2000": true,
+  "random_product_failures": 0,
+  "ratio_coordinate_rule_bad_all_hits": 0,
+  "ratio_membership_bad": 0,
+  "reconstruction_from_Q_r1_r2_c2_bad": 0,
+  "tangent_condition_bad_all_hits": 0
+ },
+ "independent_subset_rerun": {
+  "alternate_A1S": [
+   1,
+   6,
+   7
+  ],
+  "alternate_A2S": [
+   1,
+   6,
+   7
+  ],
+  "alternate_R": 1,
+  "alternate_basis": [
+   289,
+   2168,
+   0,
+   1
+  ],
+  "alternate_cR": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "alternate_dry_count": {
+   "branch_counts": {
+    "degenerate_c2_free_15": 311040,
+    "fixed_zero_c2_excluded": 1244160
+   },
+   "matches_original_candidate_count": true,
+   "n_Q_r1_r2_combos": 1555200,
+   "n_candidates_tested": 4665600
+  },
+  "alternate_lines": [
+   13,
+   3
+  ],
+  "candidates_tested_subset": 81540,
+  "exact_identity_failures_subset": 0,
+  "expected_minus_found": 0,
+  "found_equals_expected": true,
+  "found_minus_expected": 0,
+  "lambda_distribution_subset": {
+   "1": 453
+  },
+  "n_expected_original_hits_in_subset": 453,
+  "n_found_hits_in_subset": 453,
+  "sample_size": 12,
+  "sample_survivors_subset": 453,
+  "selection": {
+   "n_selected_target_tuples": 2980,
+   "step": 58
+  }
+ },
+ "rep": 66880,
+ "runtime_seconds": 47.0,
+ "sanity": {
+  "25920_divisible_by_720": true,
+  "25920_divisible_by_class_size": true,
+  "25920_equals_2p6_3p4_5": true,
+  "25920_factorization": {
+   "2": 6,
+   "3": 4,
+   "5": 1
+  },
+  "25920_over_27_lines": 960,
+  "25920_over_45_eckardt": 576,
+  "25920_over_720": 36,
+  "Aut_F2_66880_claimed": 720,
+  "F16_class_size_claimed": 4,
+  "PSU4_2_order_claimed": 25920,
+  "not_checked_here": "isomorphism of the found group with PSU4(2) (only order equality); |Aut_F2| and F16 class size are taken from K2950/K2962 context"
+ },
+ "verdict": "AGREES: all independent checks pass; no discrepancies"
+}

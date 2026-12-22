@@ -1200,6 +1200,10 @@
   "min_points": 16129,
   "n_f128_classes": 18
  },
+ "f16_aut_count": {
+  "growth_over_aut_f2": 36,
+  "n_aut_f16_66880": 25920
+ },
  "f16_base_change_geometry": {
   "lower_bound_f16_classes": 22,
   "n_f16_frobenius_classes": 7,
@@ -7276,10 +7280,42 @@
    ],
    "gate": "VERIFYF512/direct_point_counts_partition_11_classes_bounds_11_30",
    "ok": true
+  },
+  {
+   "detail": [
+    25920,
+    25920
+   ],
+   "gate": "F16AUT/Aut_F16_66880_25920_distinct_automorphisms",
+   "ok": true
+  },
+  {
+   "detail": [
+    720,
+    36
+   ],
+   "gate": "F16AUT/contains_Aut_F2_720_divides_25920",
+   "ok": true
+  },
+  {
+   "detail": [
+    25920,
+    25920
+   ],
+   "gate": "VERIFYF16AUT/all_25920_hits_automorphisms_distinct_and_closed",
+   "ok": true
+  },
+  {
+   "detail": [
+    4665600,
+    453
+   ],
+   "gate": "VERIFYF16AUT/candidate_count_4665600_and_subset_rerun_exact",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 519,
+ "gates_total": 523,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9780,6 +9816,10 @@
  "verify_f128_geometry": {
   "n_checks": 2,
   "n_points": 2113665
+ },
+ "verify_f16_aut_count": {
+  "n_aut_f16": 25920,
+  "n_checks": 2
  },
  "verify_f16_final": {
   "core_conclusion_verified": true,

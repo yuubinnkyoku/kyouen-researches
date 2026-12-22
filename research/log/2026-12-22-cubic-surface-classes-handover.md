@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (519 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (282 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (523 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (284 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -569,3 +569,24 @@ uv run --locked python -m unittest test_sixer   # テスト (282 個, ~35 秒)
   `output/verify_f512_geometry.json`。新ゲート `F512BASE/*` 2 → **517 ゲート / 282 テスト**。
   K2967 追加。
 - 残る問い: F512 同型類数・profile、F1024 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 19): F16 自己同型 |Aut_F16(66880)| = 25920 (K2968)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f16-aut-25920.md`。
+
+- F16 同型類 [66880,66881,66882,66891] (Fermat 66881 を含む 27 直線・45 Eckardt の
+  クラス) の自己同型群を、構造化 frame の**全列挙** (4,665,600 候補) で計算:
+  **|Aut_F16(66880)| = 25920** (相異なる 25920, すべて λ=1, 恒等含む)。
+  25920 = |PSU4(2)| = Fermat の幾何自己同型群の位数 → 幾何自己同型は全て F16 上。
+  |Aut_F2(66880)|=720 → 36 倍。
+- 方法: f16_pair_isom_search と同じ基底/比/c2 を全列挙 (早期打ち切りなし)、sample 12 点 →
+  多項式恒等式の係数変換で厳密検証。156 s。
+- 新規: `f16_aut_count.py`; 出力 `output/f16_aut_count_66880.json` (全 25920 ヒット),
+  `output/f16_aut_count_66880.log`, `output/verify_f16_aut_count.json`。
+  subagent verifyf16aut: AGREES (候補数 4,665,600 再集計・25920 ヒット全数検証・別基底部分再実行 453=453)。
+  新ゲート `F16AUT/*` 2 + `VERIFYF16AUT/*` 2 = 4 → **523 ゲート / 284 テスト**。K2968 追加。
+- 残る問い: 他の F16 類 (67920 は Eckardt 5 点で同法不可)・F32/F64 の Aut、twist、
+  F128 同型類数、F1024 以降。
