@@ -24,6 +24,9 @@ relations:
 - type: related
   target: K2955
   note: "F8 同型 (30 類) は F64 でも同型 (closure の一部); F64 profile は closure 上で定数 (確認済み)"
+- type: related
+  target: K2965
+  note: "19≤N_F64≤21 を決着: G1・G2 を F64 2 点不変量が分離 → #F64-同型類 = 21 ちょうど"
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/f64_profile_engine.cpp
   role: solver
@@ -102,7 +105,7 @@ F64 (266305 点) では xpts が最大 4545 点、F64 直線は最大 27 本。�
 
 ## 限界
 
-- F64-同型類の数は 19〜21 のみ。G1・G2 の同型性は未決 (構造化 search は未実施)。
+- **K2965 で確定**: G1・G2 は F64 2 点不変量で分離 → #F64-同型類 = 21 ちょうど。
 - F64 2 点不変量は未計算 (O(m²) ビット交差が重い)。
 - F64 の Aut、F128 以降、twist/descent は未計算。
 - 対象は 36 F2 軌道の F64 底変換のみ。

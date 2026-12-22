@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (507 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (276 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (511 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (278 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -512,3 +512,21 @@ uv run --locked python -m unittest test_sixer   # テスト (276 個, ~35 秒)
   subagent verifyf128: all_checks_pass true (別 GF(128) モデル・W(E6) 群計算で g⁷ を直接確認)。
   新ゲート `F128BASE/*` 2 + `VERIFYF128/*` 2 = 4 → **507 ゲート / 276 テスト**。K2964 追加。
 - 残る問い: F64 の G1・G2 (19≤N≤21)、F128 同型類数・profile、F256 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 16): F64 同型類 21 ちょうど (K2965)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f64-isomorphism-classes-21.md`。
+
+- K2963 の候補 G1={68121,68125}∪{68169,68173} と G2={73248,73250} を
+  **F64 2 点接平面不変量** (と local profile) が分離 (6 候補代表を C++ で計算, 116 s)。
+  → 追加合流なし → **#F64-同型類 = 21 ちょうど** (closure 21 成分 = F64-同型関係)。
+- F64 接平面プロファイル (19 値) は不完全; 2 点不変量が候補を分離。
+- 新規: `f64_two_point_engine.cpp`, `f64_two_point_candidates.py`; 出力
+  `output/f64_two_point_candidates.json` (+log), `output/verify_f64_two_point.json`。
+  subagent verifyf64two: 96 チェック全通過 (別 GF(64) モデルで 6 候補の 2pt 再現)。
+  新ゲート `F64TWOPT/*` 2 + `VERIFYF64TWO/*` 2 = 4 → **511 ゲート / 278 テスト**。
+  K2965 追加、K2963 更新。
+- 残る問い: F128 同型類数・profile、F256 以降、Aut、twist。

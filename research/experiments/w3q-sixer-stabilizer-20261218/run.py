@@ -3134,6 +3134,56 @@ def gate_verify_f128_geometry():
     return {"n_checks": 2, "n_points": 2113665}
 
 
+def gate_f64_two_point_candidates():
+    """F64 two-point invariant separates the two candidate groups -> N_F64=21 (K2965)."""
+    import json
+    with open(os.path.join(OUT, "f64_two_point_candidates.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    sep = d["separation"]
+    g1 = sep["G1_components_[68121,68125]_vs_[68169,68173]"]
+    g2 = sep["G2_73248_vs_73250"]
+    groups = [[68121, 68125], [68169, 68173], [73248], [73250]]
+    gate("F64TWOPT/2pt_and_local_separate_G1_and_G2",
+         g1["separated_by_2pt_or_local"] is True
+         and g1["global_2pt_differs"] is True
+         and g1["local_profile_differs"] is True
+         and g2["separated_by_2pt_or_local"] is True
+         and g2["global_2pt_differs"] is True
+         and g2["local_profile_differs"] is True
+         and d["global_2pt_groups"] == groups
+         and d["local_profile_groups"] == groups
+         and all(d["checks"].values()),
+         [d["global_2pt_groups"]])
+    gate("F64TWOPT/bounds_N_F64_21_exact",
+         d["bounds_f64_classes"]["exact"] is True
+         and d["bounds_f64_classes"]["lower"] == 21
+         and d["bounds_f64_classes"]["upper"] == 21,
+         d["bounds_f64_classes"]["statement"])
+    return {"n_f64_classes": 21, "bounds": [21, 21]}
+
+
+def gate_verify_f64_two_point():
+    """Independent verification of the F64 two-point separation (K2965)."""
+    import json
+    with open(os.path.join(OUT, "verify_f64_two_point.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    groups = [[68121, 68125], [68169, 68173], [73248], [73250]]
+    gate("VERIFYF64TWO/all_96_checks_pass_no_discrepancy",
+         d["all_checks_pass"] is True and d["discrepancies"] == []
+         and len(d["checks"]) == 96
+         and all(v is True for v in d["checks"].values()),
+         [len(d["checks"]),
+          sum(1 for v in d["checks"].values() if v is True)])
+    gate("VERIFYF64TWO/independent_2pt_groups_and_N_F64_21",
+         d["independent_global_2pt_groups"] == groups
+         and d["independent_local_profile_groups"] == groups
+         and d["checks"]["N_F64_exact_21"] is True
+         and d["checks"]["G1_histograms_differ_between_the_two_components"] is True
+         and d["checks"]["G2_histograms_differ_between_the_two_components"] is True,
+         [d["independent_global_2pt_groups"]])
+    return {"n_checks": 96, "N_F64": 21}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3711,6 +3761,8 @@ def main():
     verifyf64prof_out = gate_verify_f64_profiles()
     f128_out = gate_f128_base_change()
     verifyf128_out = gate_verify_f128_geometry()
+    f64two_out = gate_f64_two_point_candidates()
+    verifyf64two_out = gate_verify_f64_two_point()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3835,6 +3887,8 @@ def main():
         "verify_f64_profiles": verifyf64prof_out,
         "f128_base_change_geometry": f128_out,
         "verify_f128_geometry": verifyf128_out,
+        "f64_two_point_candidates": f64two_out,
+        "verify_f64_two_point": verifyf64two_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

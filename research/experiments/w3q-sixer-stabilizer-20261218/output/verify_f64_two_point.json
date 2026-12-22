@@ -1,0 +1,654 @@
+{
+ "all_checks_pass": true,
+ "bounds_f64_classes": {
+  "candidate_component_pairs": [
+   {
+    "G": "G1",
+    "separated": true,
+    "sides": [
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ]
+    ]
+   },
+   {
+    "G": "G2",
+    "separated": true,
+    "sides": [
+     [
+      73248
+     ],
+     [
+      73250
+     ]
+    ]
+   }
+  ],
+  "exact": true,
+  "lower_from_tangent_profiles": 19,
+  "possible_component_merges": 2,
+  "statement": "19 <= N_F64 <= 21 from the 19 tangent profiles and the 21 F4/F8 closure components; the only two profile groups containing two closure components are G1 and G2; both are separated by the F64 two-point invariant (global histogram and local profile), so no further merge is possible: N_F64 = 21.",
+  "upper_from_f4_f8_closure": 21,
+  "value": 21
+ },
+ "candidate_json_audit": {
+  "C_m_2": {
+   "68121": 10326240,
+   "68125": 10326240,
+   "68169": 10326240,
+   "68173": 10326240,
+   "73248": 8923200,
+   "73250": 8923200
+  },
+  "candidate_reps": [
+   68121,
+   68125,
+   68169,
+   68173,
+   73248,
+   73250
+  ],
+  "delta_68169_minus_68121": {
+   "0": -243,
+   "1": 1285,
+   "128": 0,
+   "192": 0,
+   "2": -1905,
+   "3": 863,
+   "65": 0
+  },
+  "delta_73250_minus_73248": {
+   "0": -2421,
+   "1": 3875,
+   "128": 0,
+   "2": -487,
+   "3": -967,
+   "65": 0
+  },
+  "histogram_sum_equals_C_m_2": {
+   "68121": 10326240,
+   "68125": 10326240,
+   "68169": 10326240,
+   "68173": 10326240,
+   "73248": 8923200,
+   "73250": 8923200
+  },
+  "histogram_support_G1": [
+   0,
+   1,
+   2,
+   3,
+   65,
+   128,
+   192
+  ],
+  "histogram_support_G2": [
+   0,
+   1,
+   2,
+   3,
+   65,
+   128
+  ],
+  "log_histograms_equal_json": true,
+  "log_local_totals_equal_2x_hist": true,
+  "n_points": {
+   "68121": 4545,
+   "68125": 4545,
+   "68169": 4545,
+   "68173": 4545,
+   "73248": 4225,
+   "73250": 4225
+  }
+ },
+ "caveats": [
+  "The two-point invariant is not claimed to be a complete isomorphism invariant; only its inequality is used.",
+  "The 19-profile count and closure are taken as inputs from the K2963/K2960 JSON artefacts; this script re-audits their internal consistency, recomputes the closure from the F4/F8 class files, and independently recomputes the full 2pt data for the 6 candidate reps (including the b-marginal of the tangent profiles). It does not recompute the 27-line counts or the tangent profiles of the other 30 orbits.",
+  "Two distinct tangent planes meet in a line of 65 points, so a value > 65 forces T_P = T_Q; the independent run confirms this for every such pair and finds no counterexample.",
+  "The independent GF(64) uses a different irreducible polynomial (t^6+t^5+1 instead of t^6+t+1) and a different enumeration of PG(3,64); all 6 recomputed histograms still match the JSON exactly."
+ ],
+ "checks": {
+  "27_line_orbits_match_rows": true,
+  "36_orbits_36_rows": true,
+  "G1_histograms_differ_between_the_two_components": true,
+  "G1_histograms_equal_within_closure_components": true,
+  "G2_histograms_differ_between_the_two_components": true,
+  "N_F64_exact_21": true,
+  "all_36_profile_sums_equal_n_points": true,
+  "all_other_profile_groups_equal_one_closure_component": true,
+  "both_candidate_component_pairs_separated_by_independent_2pt_invariant": true,
+  "candidate_component_pairs_are_exactly_G1_and_G2": true,
+  "candidate_histogram_support_matches_tangent_plane_counts": true,
+  "candidate_histograms_sum_to_C(m,2)": true,
+  "candidate_json_declared_bounds_is_exact_21": true,
+  "candidate_json_declared_checks_true": true,
+  "candidate_json_declared_separation_matches_independent": true,
+  "candidate_n_points_match_tangent_rows": true,
+  "candidate_reps_are_6_expected": true,
+  "closure_components_inside_one_f64_frobenius_class": true,
+  "closure_has_21_components": true,
+  "closure_partitions_all_36": true,
+  "closure_recomputed_from_f4_f8_classes": true,
+  "closure_upper_bound_equals_21": true,
+  "delta_histograms_sum_to_zero": true,
+  "eckardt_histogram_matches_rows": true,
+  "f4_classes_partition_36": true,
+  "f64_frobenius_partition_matches": true,
+  "f8_classes_partition_36": true,
+  "independent_68121_bdist_equals_tangent_profile_b_marginal": true,
+  "independent_68121_c_gt_65_implies_equal_tangent_planes": true,
+  "independent_68121_equal_plane_pair_counts_within_hist": true,
+  "independent_68121_histogram_equals_json": true,
+  "independent_68121_local_profile_equals_log": true,
+  "independent_68121_point_count": true,
+  "independent_68121_transpose_crosscheck_zero_diffs": true,
+  "independent_68125_bdist_equals_tangent_profile_b_marginal": true,
+  "independent_68125_c_gt_65_implies_equal_tangent_planes": true,
+  "independent_68125_equal_plane_pair_counts_within_hist": true,
+  "independent_68125_histogram_equals_json": true,
+  "independent_68125_local_profile_equals_log": true,
+  "independent_68125_point_count": true,
+  "independent_68125_transpose_crosscheck_zero_diffs": true,
+  "independent_68169_bdist_equals_tangent_profile_b_marginal": true,
+  "independent_68169_c_gt_65_implies_equal_tangent_planes": true,
+  "independent_68169_equal_plane_pair_counts_within_hist": true,
+  "independent_68169_histogram_equals_json": true,
+  "independent_68169_local_profile_equals_log": true,
+  "independent_68169_point_count": true,
+  "independent_68169_transpose_crosscheck_zero_diffs": true,
+  "independent_68173_bdist_equals_tangent_profile_b_marginal": true,
+  "independent_68173_c_gt_65_implies_equal_tangent_planes": true,
+  "independent_68173_equal_plane_pair_counts_within_hist": true,
+  "independent_68173_histogram_equals_json": true,
+  "independent_68173_local_profile_equals_log": true,
+  "independent_68173_point_count": true,
+  "independent_68173_transpose_crosscheck_zero_diffs": true,
+  "independent_73248_bdist_equals_tangent_profile_b_marginal": true,
+  "independent_73248_c_gt_65_implies_equal_tangent_planes": true,
+  "independent_73248_equal_plane_pair_counts_within_hist": true,
+  "independent_73248_histogram_equals_json": true,
+  "independent_73248_local_profile_equals_log": true,
+  "independent_73248_point_count": true,
+  "independent_73248_transpose_crosscheck_zero_diffs": true,
+  "independent_73250_bdist_equals_tangent_profile_b_marginal": true,
+  "independent_73250_c_gt_65_implies_equal_tangent_planes": true,
+  "independent_73250_equal_plane_pair_counts_within_hist": true,
+  "independent_73250_histogram_equals_json": true,
+  "independent_73250_local_profile_equals_log": true,
+  "independent_73250_point_count": true,
+  "independent_73250_transpose_crosscheck_zero_diffs": true,
+  "independent_G1_sides_equal_and_distinct": true,
+  "independent_G2_sides_distinct": true,
+  "independent_field_modulus_t6_t5_1_is_field_with_primitive_t": true,
+  "independent_global_2pt_groups_match_json": true,
+  "independent_local_profile_groups_match_json": true,
+  "independent_pg364_rebuilt_266305_unique_points": true,
+  "json_global_groups_match_json_histograms": true,
+  "json_local_signature_counts_match_log": true,
+  "log_histograms_match_json": true,
+  "log_local_profile_counts_sum_to_m": true,
+  "log_local_profile_groups_match_json": true,
+  "log_local_totals_equal_2x_global_hist": true,
+  "log_reps_match_candidates": true,
+  "only_two_profile_groups_span_multiple_components": true,
+  "point_and_line_histograms_match_rows": true,
+  "profile_lower_bound_equals_19": true,
+  "rep_set_equals_f2_orbits": true,
+  "support_G1_is_0_1_2_3_65_128_192": true,
+  "support_G2_is_0_1_2_3_65_128": true,
+  "tangent_collision_groups_match_recomputed": true,
+  "tangent_profile_has_19_distinct_values": true,
+  "tangent_profile_sizes_histogram_matches": true,
+  "tangent_profiles_constant_on_closure_components": true,
+  "tangent_profiles_constant_on_f4_classes": true,
+  "tangent_profiles_constant_on_f8_classes": true,
+  "tangent_rows_match_geometry_counts": true,
+  "tangent_rows_match_geometry_rows": true
+ },
+ "closure_audit": {
+  "all_components_inside_one_f64_frobenius_class": true,
+  "closure_recomputed_from_f4_f8_equal_stored": true,
+  "components": [
+   [
+    66912,
+    66913,
+    66920,
+    66921,
+    67194,
+    67195
+   ],
+   [
+    66880,
+    66881,
+    67144,
+    67145,
+    69968
+   ],
+   [
+    66882,
+    66891,
+    69969
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    66904
+   ],
+   [
+    67176
+   ],
+   [
+    67920
+   ],
+   [
+    67928
+   ],
+   [
+    69936
+   ],
+   [
+    70162
+   ],
+   [
+    70178
+   ],
+   [
+    70179
+   ],
+   [
+    70192
+   ],
+   [
+    70193
+   ],
+   [
+    72226
+   ],
+   [
+    73248
+   ],
+   [
+    73250
+   ],
+   [
+    78091
+   ]
+  ],
+  "f4_classes_cover_all_orbits": true,
+  "f8_classes_cover_all_orbits": true,
+  "n_closure_components": 21,
+  "n_f64_frobenius_classes": 6,
+  "n_orbits": 36
+ },
+ "compile_seconds": 5.4,
+ "delta_68169_minus_68121": {
+  "0": -243,
+  "1": 1285,
+  "128": 0,
+  "192": 0,
+  "2": -1905,
+  "3": 863,
+  "65": 0
+ },
+ "delta_73250_minus_73248": {
+  "0": -2421,
+  "1": 3875,
+  "128": 0,
+  "2": -487,
+  "3": -967,
+  "65": 0
+ },
+ "discrepancies": [],
+ "independent_engine_seconds": 45.52,
+ "independent_global_2pt_groups": [
+  [
+   68121,
+   68125
+  ],
+  [
+   68169,
+   68173
+  ],
+  [
+   73248
+  ],
+  [
+   73250
+  ]
+ ],
+ "independent_local_profile_groups": [
+  [
+   68121,
+   68125
+  ],
+  [
+   68169,
+   68173
+  ],
+  [
+   73248
+  ],
+  [
+   73250
+  ]
+ ],
+ "independent_method": {
+  "crosscheck": "transpose accumulation: for each R in X increment all unordered pairs {P,Q} with R in T_P cap T_Q; the full count matrices must agree entry by entry",
+  "field": "GF(2)[t]/(t^6+t^5+1), modulus 0x61; t has order 63; different modulus from census.field(64)'s t^6+t+1",
+  "local_profile": "per-P multiset over Q != P, then multiset of profiles; compared with output log",
+  "monomials": "20 degree-3 monomials in 4 variables re-derived in the census.MONO order",
+  "points": "PG(3,64) re-enumerated with first nonzero coordinate 1 (different order from f64_base_change_geometry.PTS)",
+  "tangent_plane": "T_P = {Q in PG(3,64) : sum_d dF/dx_d(P) Q_d = 0}, formal derivative in characteristic 2",
+  "two_point": "|X(F64) cap T_P cap T_Q| for all unordered pairs, incidence bitmask popcount in an independently written C++ helper compiled to a temp directory"
+ },
+ "independent_recomputation": {
+  "68121": {
+   "bdist": {
+    "128": 1464,
+    "129": 24,
+    "192": 132,
+    "193": 1,
+    "64": 1269,
+    "65": 31,
+    "66": 1624
+   },
+   "bdist_matches_tangent_profile_b_marginal": true,
+   "equal_plane_pairs_with_size_le_65": 0,
+   "equal_tangent_plane_pair_counts_by_plane_size": {
+    "128": 732,
+    "192": 132
+   },
+   "histogram_matches_json": true,
+   "local_profile_matches_log": true,
+   "local_profile_signature_count": 4545,
+   "n_points": 4545,
+   "pairs_gt_65_without_equal_tangent_planes": 0,
+   "transpose_crosscheck_diffs": 0,
+   "two_point_histogram": {
+    "0": 1528338,
+    "1": 4551685,
+    "128": 732,
+    "192": 132,
+    "2": 506380,
+    "3": 3675103,
+    "65": 63870
+   },
+   "zero_gradients": 0
+  },
+  "68125": {
+   "bdist": {
+    "128": 1464,
+    "129": 24,
+    "192": 132,
+    "193": 1,
+    "64": 1269,
+    "65": 31,
+    "66": 1624
+   },
+   "bdist_matches_tangent_profile_b_marginal": true,
+   "equal_plane_pairs_with_size_le_65": 0,
+   "equal_tangent_plane_pair_counts_by_plane_size": {
+    "128": 732,
+    "192": 132
+   },
+   "histogram_matches_json": true,
+   "local_profile_matches_log": true,
+   "local_profile_signature_count": 4545,
+   "n_points": 4545,
+   "pairs_gt_65_without_equal_tangent_planes": 0,
+   "transpose_crosscheck_diffs": 0,
+   "two_point_histogram": {
+    "0": 1528338,
+    "1": 4551685,
+    "128": 732,
+    "192": 132,
+    "2": 506380,
+    "3": 3675103,
+    "65": 63870
+   },
+   "zero_gradients": 0
+  },
+  "68169": {
+   "bdist": {
+    "128": 1464,
+    "129": 24,
+    "192": 132,
+    "193": 1,
+    "64": 1269,
+    "65": 31,
+    "66": 1624
+   },
+   "bdist_matches_tangent_profile_b_marginal": true,
+   "equal_plane_pairs_with_size_le_65": 0,
+   "equal_tangent_plane_pair_counts_by_plane_size": {
+    "128": 732,
+    "192": 132
+   },
+   "histogram_matches_json": true,
+   "local_profile_matches_log": true,
+   "local_profile_signature_count": 4545,
+   "n_points": 4545,
+   "pairs_gt_65_without_equal_tangent_planes": 0,
+   "transpose_crosscheck_diffs": 0,
+   "two_point_histogram": {
+    "0": 1528095,
+    "1": 4552970,
+    "128": 732,
+    "192": 132,
+    "2": 504475,
+    "3": 3675966,
+    "65": 63870
+   },
+   "zero_gradients": 0
+  },
+  "68173": {
+   "bdist": {
+    "128": 1464,
+    "129": 24,
+    "192": 132,
+    "193": 1,
+    "64": 1269,
+    "65": 31,
+    "66": 1624
+   },
+   "bdist_matches_tangent_profile_b_marginal": true,
+   "equal_plane_pairs_with_size_le_65": 0,
+   "equal_tangent_plane_pair_counts_by_plane_size": {
+    "128": 732,
+    "192": 132
+   },
+   "histogram_matches_json": true,
+   "local_profile_matches_log": true,
+   "local_profile_signature_count": 4545,
+   "n_points": 4545,
+   "pairs_gt_65_without_equal_tangent_planes": 0,
+   "transpose_crosscheck_diffs": 0,
+   "two_point_histogram": {
+    "0": 1528095,
+    "1": 4552970,
+    "128": 732,
+    "192": 132,
+    "2": 504475,
+    "3": 3675966,
+    "65": 63870
+   },
+   "zero_gradients": 0
+  },
+  "73248": {
+   "bdist": {
+    "128": 128,
+    "129": 2,
+    "64": 1997,
+    "65": 54,
+    "66": 2044
+   },
+   "bdist_matches_tangent_profile_b_marginal": true,
+   "equal_plane_pairs_with_size_le_65": 0,
+   "equal_tangent_plane_pair_counts_by_plane_size": {
+    "128": 64
+   },
+   "histogram_matches_json": true,
+   "local_profile_matches_log": true,
+   "local_profile_signature_count": 4225,
+   "n_points": 4225,
+   "pairs_gt_65_without_equal_tangent_planes": 0,
+   "transpose_crosscheck_diffs": 0,
+   "two_point_histogram": {
+    "0": 2803617,
+    "1": 4258622,
+    "128": 64,
+    "2": 404421,
+    "3": 1452380,
+    "65": 4096
+   },
+   "zero_gradients": 0
+  },
+  "73250": {
+   "bdist": {
+    "128": 128,
+    "129": 2,
+    "64": 1997,
+    "65": 54,
+    "66": 2044
+   },
+   "bdist_matches_tangent_profile_b_marginal": true,
+   "equal_plane_pairs_with_size_le_65": 0,
+   "equal_tangent_plane_pair_counts_by_plane_size": {
+    "128": 64
+   },
+   "histogram_matches_json": true,
+   "local_profile_matches_log": true,
+   "local_profile_signature_count": 4225,
+   "n_points": 4225,
+   "pairs_gt_65_without_equal_tangent_planes": 0,
+   "transpose_crosscheck_diffs": 0,
+   "two_point_histogram": {
+    "0": 2801196,
+    "1": 4262497,
+    "128": 64,
+    "2": 403934,
+    "3": 1451413,
+    "65": 4096
+   },
+   "zero_gradients": 0
+  }
+ },
+ "inputs": [
+  "output/f64_two_point_candidates.json",
+  "output/f64_two_point_candidates.log",
+  "output/f64_tangent_profiles.json",
+  "output/f64_base_change_geometry.json",
+  "output/f4_isomorphism_classes.json",
+  "output/f8_isomorphism_classes.json",
+  "output/f2_isomorphism_classes.json"
+ ],
+ "logic": {
+  "direction_used": "only inequality of the invariant is used as a non-isomorphism certificate; equality is never used to infer isomorphism, so incompleteness of the invariant would not affect the conclusion.",
+  "step_1_upper_bound": "Every F4- or F8-isomorphism is defined over F64 and hence is an F64-isomorphism. Therefore each closure component is contained in one F64-isomorphism class and N_F64 <= 21.",
+  "step_2_which_merges_possible": "If two surfaces are F64-isomorphic their F64 tangent profiles and two-point invariants are equal (a PGL(4,F64) change of coordinates permutes X(F64) and its tangent planes). The 19 profile groups partition the 21 components; only the G1 and G2 groups contain two components, and every other profile group is exactly one component. So only G1's and G2's two components could merge; N_F64 is 19, 20 or 21.",
+  "step_3_separation": "For G1, the global two-point histograms of 68121 and 68169 differ (and the local profiles differ); for G2, those of 73248 and 73250 differ. Equal histograms are necessary for isomorphism, so both merges are blocked.",
+  "step_4_conclusion": "No two distinct closure components are F64-isomorphic, while every component is F64-isomorphic internally: the 21 components are exactly the F64-isomorphism classes, N_F64 = 21."
+ },
+ "q_from": 2,
+ "q_to": 64,
+ "runtime_seconds": 51.0,
+ "tangent_profile_audit": {
+  "all_other_profile_groups_equal_one_component": true,
+  "collision_groups_with_ge2_orbits": [
+   [
+    66912,
+    66913,
+    66920,
+    66921,
+    67194,
+    67195
+   ],
+   [
+    66880,
+    66881,
+    67144,
+    67145,
+    69968
+   ],
+   [
+    68121,
+    68125,
+    68169,
+    68173
+   ],
+   [
+    66882,
+    66891,
+    69969
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    73248,
+    73250
+   ]
+  ],
+  "n_closure_components": 21,
+  "n_distinct_profiles": 19,
+  "profile_groups_spanning_multiple_closure_components": [
+   {
+    "components": [
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ]
+    ],
+    "profile_group": [
+     68121,
+     68125,
+     68169,
+     68173
+    ]
+   },
+   {
+    "components": [
+     [
+      73248
+     ],
+     [
+      73250
+     ]
+    ],
+    "profile_group": [
+     73248,
+     73250
+    ]
+   }
+  ]
+ },
+ "verdict": "AGREES: independent recomputation reproduces all 6 F64 two-point histograms and local profiles; G1 and G2 are separated; N_F64 = 21 is supported."
+}

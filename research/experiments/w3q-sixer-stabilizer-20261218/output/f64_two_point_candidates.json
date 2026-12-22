@@ -1,0 +1,137 @@
+{
+ "bounds_f64_classes": {
+  "exact": true,
+  "lower": 21,
+  "note": "21 closure components give the upper bound; the only possible extra merges are the same-profile candidate pairs G1, G2; both are separated by the 2-point invariant, so N_F64 = 21.",
+  "statement": "N_F64 = 21 exactly (21 closure components; both candidate pairs separated)",
+  "upper": 21
+ },
+ "candidate_reps": [
+  68121,
+  68125,
+  68169,
+  68173,
+  73248,
+  73250
+ ],
+ "checks": {
+  "all_6_reps_present": true,
+  "profile_sums_equal_npoints": true
+ },
+ "global_2pt_groups": [
+  [
+   68121,
+   68125
+  ],
+  [
+   68169,
+   68173
+  ],
+  [
+   73248
+  ],
+  [
+   73250
+  ]
+ ],
+ "local_profile_groups": [
+  [
+   68121,
+   68125
+  ],
+  [
+   68169,
+   68173
+  ],
+  [
+   73248
+  ],
+  [
+   73250
+  ]
+ ],
+ "local_profile_signature_count": {
+  "68121": 4545,
+  "68125": 4545,
+  "68169": 4545,
+  "68173": 4545,
+  "73248": 4225,
+  "73250": 4225
+ },
+ "n_points": {
+  "68121": 4545,
+  "68125": 4545,
+  "68169": 4545,
+  "68173": 4545,
+  "73248": 4225,
+  "73250": 4225
+ },
+ "q_from": 2,
+ "q_to": 64,
+ "separation": {
+  "G1_components_[68121,68125]_vs_[68169,68173]": {
+   "global_2pt_differs": true,
+   "local_profile_differs": true,
+   "separated_by_2pt_or_local": true
+  },
+  "G2_73248_vs_73250": {
+   "global_2pt_differs": true,
+   "local_profile_differs": true,
+   "separated_by_2pt_or_local": true
+  }
+ },
+ "two_point_histograms": {
+  "68121": {
+   "0": 1528338,
+   "1": 4551685,
+   "128": 732,
+   "192": 132,
+   "2": 506380,
+   "3": 3675103,
+   "65": 63870
+  },
+  "68125": {
+   "0": 1528338,
+   "1": 4551685,
+   "128": 732,
+   "192": 132,
+   "2": 506380,
+   "3": 3675103,
+   "65": 63870
+  },
+  "68169": {
+   "0": 1528095,
+   "1": 4552970,
+   "128": 732,
+   "192": 132,
+   "2": 504475,
+   "3": 3675966,
+   "65": 63870
+  },
+  "68173": {
+   "0": 1528095,
+   "1": 4552970,
+   "128": 732,
+   "192": 132,
+   "2": 504475,
+   "3": 3675966,
+   "65": 63870
+  },
+  "73248": {
+   "0": 2803617,
+   "1": 4258622,
+   "128": 64,
+   "2": 404421,
+   "3": 1452380,
+   "65": 4096
+  },
+  "73250": {
+   "0": 2801196,
+   "1": 4262497,
+   "128": 64,
+   "2": 403934,
+   "3": 1451413,
+   "65": 4096
+  }
+ }
+}

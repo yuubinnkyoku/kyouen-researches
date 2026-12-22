@@ -2503,6 +2503,31 @@ class F128BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["point_count_histogram"]["16385"], 8)
 
 
+class F64TwoPointTests(unittest.TestCase):
+    """F64 two-point invariant separates G1/G2 -> N_F64 = 21 exactly (K2965)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f64_two_point_candidates.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_separation(self):
+        d = self.d
+        groups = [[68121, 68125], [68169, 68173], [73248], [73250]]
+        self.assertEqual(d["global_2pt_groups"], groups)
+        self.assertEqual(d["local_profile_groups"], groups)
+        sep = d["separation"]
+        self.assertTrue(sep["G1_components_[68121,68125]_vs_[68169,68173]"]
+                        ["separated_by_2pt_or_local"])
+        self.assertTrue(sep["G2_73248_vs_73250"]["separated_by_2pt_or_local"])
+
+    def test_bounds(self):
+        b = self.d["bounds_f64_classes"]
+        self.assertTrue(b["exact"])
+        self.assertEqual((b["lower"], b["upper"]), (21, 21))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

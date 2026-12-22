@@ -1374,6 +1374,13 @@
   ],
   "n_f64_profiles": 19
  },
+ "f64_two_point_candidates": {
+  "bounds": [
+   21,
+   21
+  ],
+  "n_f64_classes": 21
+ },
  "f8_base_change_geometry": {
   "n_collisions": 5,
   "n_f8_classes": 12,
@@ -7118,10 +7125,67 @@
    ],
    "gate": "VERIFYF128/point_counts_class_id_lines_lower_bound",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ]
+    ]
+   ],
+   "gate": "F64TWOPT/2pt_and_local_separate_G1_and_G2",
+   "ok": true
+  },
+  {
+   "detail": "N_F64 = 21 exactly (21 closure components; both candidate pairs separated)",
+   "gate": "F64TWOPT/bounds_N_F64_21_exact",
+   "ok": true
+  },
+  {
+   "detail": [
+    96,
+    96
+   ],
+   "gate": "VERIFYF64TWO/all_96_checks_pass_no_discrepancy",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ]
+    ]
+   ],
+   "gate": "VERIFYF64TWO/independent_2pt_groups_and_N_F64_21",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 507,
+ "gates_total": 511,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9678,6 +9742,10 @@
   ],
   "n_checks": 50,
   "n_profiles": 19
+ },
+ "verify_f64_two_point": {
+  "N_F64": 21,
+  "n_checks": 96
  },
  "verify_f8_geometry": {
   "n_checks": 69,
