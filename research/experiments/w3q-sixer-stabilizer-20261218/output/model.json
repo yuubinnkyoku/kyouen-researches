@@ -5569,10 +5569,37 @@
    ],
    "gate": "WITNESSTAB/spot_fermat_45_f9_73_f3_19_f5_41",
    "ok": true
+  },
+  {
+   "detail": 11,
+   "gate": "JOINT5/sample_120_94_smooth_11_cells",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 14.3,
+    "df": 17,
+    "p_chi2": 0.465,
+    "p_tv": 0.0635,
+    "tv": 0.1782
+   },
+   "gate": "JOINT5/exact_tv_0.1782_p_0.0635_chi2_14.3_p_chi2_0.465",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 15.2,
+    "df": 18,
+    "p_chi2": 0.4968,
+    "p_tv": 0.0825,
+    "tv": 0.1753
+   },
+   "gate": "JOINT5/proportional_tv_0.1753_p_0.0825",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 363,
+ "gates_total": 366,
  "incidence": {
   "collision": [
    {
@@ -6741,6 +6768,12 @@
   "exact_p_tv": 0.421,
   "exact_tv": 0.0541,
   "prop_tv": 0.0882
+ },
+ "joint_lines_trace_q5": {
+  "N": 94,
+  "cells": 11,
+  "exact_p_chi2": 0.465,
+  "exact_tv": 0.1782
  },
  "last_class": {
   "preimages": [

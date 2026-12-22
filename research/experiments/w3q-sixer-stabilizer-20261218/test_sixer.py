@@ -1805,6 +1805,24 @@ class WitnessTableTests(unittest.TestCase):
         self.assertEqual(cnt, {2: 18, 3: 4, 4: 1, 5: 1, 9: 1})
 
 
+class JointQ5Tests(unittest.TestCase):
+    """Joint (t1, #F5-lines) distribution at q=5 (K2944)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "joint_lines_trace_q5.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_fits(self):
+        self.assertEqual(self.d["smooth"], 94)
+        self.assertEqual(len(self.d["hist"]), 11)
+        self.assertEqual(self.d["exact"]["tv"], 0.1782)
+        self.assertEqual(self.d["exact"]["p_tv"], 0.0635)
+        self.assertEqual(self.d["exact"]["chi2"], 14.3)
+        self.assertEqual(self.d["exact"]["p_chi2"], 0.465)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

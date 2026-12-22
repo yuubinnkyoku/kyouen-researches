@@ -1773,6 +1773,24 @@ def gate_witness_table():
     return {"n": d["n"], "field_counts": dict(cnt)}
 
 
+def gate_joint_lines_trace_q5():
+    """Joint (t1, #F5-lines) distribution at q=5 (K2944)."""
+    import json
+    with open(os.path.join(OUT, "joint_lines_trace_q5.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("JOINT5/sample_120_94_smooth_11_cells",
+         d["smooth"] == 94 and len(d["hist"]) == 11, len(d["hist"]))
+    gate("JOINT5/exact_tv_0.1782_p_0.0635_chi2_14.3_p_chi2_0.465",
+         d["exact"]["tv"] == 0.1782 and d["exact"]["chi2"] == 14.3
+         and d["exact"]["p_tv"] == 0.0635 and d["exact"]["p_chi2"] == 0.465,
+         d["exact"])
+    gate("JOINT5/proportional_tv_0.1753_p_0.0825",
+         d["proportional"]["tv"] == 0.1753 and d["proportional"]["p_tv"] == 0.0825,
+         d["proportional"])
+    return {"N": d["smooth"], "cells": len(d["hist"]),
+            "exact_tv": d["exact"]["tv"], "exact_p_chi2": d["exact"]["p_chi2"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2312,6 +2330,7 @@ def main():
     qc5s2_out = gate_q5_class_level_second()
     q23_out = gate_q23_trace_test()
     witnesstab_out = gate_witness_table()
+    joint5_out = gate_joint_lines_trace_q5()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2398,6 +2417,7 @@ def main():
         "q5_class_level_second": qc5s2_out,
         "q23_trace_test": q23_out,
         "witness_table": witnesstab_out,
+        "joint_lines_trace_q5": joint5_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
