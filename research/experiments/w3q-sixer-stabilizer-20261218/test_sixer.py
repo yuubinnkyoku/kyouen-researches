@@ -1564,6 +1564,37 @@ class C9SwapTests(unittest.TestCase):
         self.assertEqual(self.d["swapC9_4_3240"]["bucket_13_expected"], 140.0)
 
 
+class Q4FourthSampleTests(unittest.TestCase):
+    """Fourth q=4 class-level sample: the (1,1) tension is resolved (K2933)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q4_buckets4_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+
+    def test_sample4_11_fits(self):
+        b = self.s["by_bucket"]["1,1"]
+        self.assertEqual(b["obs"], [3, 62, 124])
+        self.assertEqual(b["exact_chi2"], 0.49)
+        self.assertEqual(b["exact_p"], 0.7895)
+        self.assertEqual(b["prop_p"], 0.0053)
+
+    def test_combined4_11_resolved(self):
+        c = self.s["combined4"]["1,1"]
+        self.assertEqual(c["N"], 509)
+        self.assertEqual(c["obs"], [12, 188, 309])
+        self.assertEqual(c["exact_chi2"], 4.56)
+        self.assertEqual(c["exact_p"], 0.0978)
+        self.assertEqual(c["prop_p"], 0.0045)
+
+    def test_combined4_all_buckets_support_exact(self):
+        c = self.s["combined4"]
+        self.assertEqual(c["0,2"]["exact_p"], 0.1164)
+        self.assertEqual(c["-1,1"]["exact_p"], 0.3379)
+        self.assertEqual(c["2,4"]["exact_p"], 0.4979)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

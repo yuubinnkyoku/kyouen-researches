@@ -1482,6 +1482,52 @@ def gate_c9_swap_check():
             "swap_chi2": [d["swapC9_2_540"]["chi2"], d["swapC9_4_3240"]["chi2"]]}
 
 
+def gate_q4_class_level_fourth():
+    """Fourth q=4 class-level sample: the (1,1) tension is resolved (K2933)."""
+    import json
+    with open(os.path.join(OUT, "class_level_q4_buckets4_summary.json"),
+              encoding="utf-8") as fh:
+        s = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q4_buckets4.json"), encoding="utf-8") as fh:
+        r = json.load(fh)
+    gate("QC4B4/sample4_1500_992_smooth_hists",
+         r["smooth"] == 992
+         and r["hists"] == {"1,1": {"-2": 124, "1": 62, "7": 3},
+                            "0,2": {"0": 82, "3": 111},
+                            "-1,1": {"-1": 20, "5": 37},
+                            "2,4": {"-1": 35, "5": 14}},
+         r["hists"])
+    b = s["by_bucket"]
+    gate("QC4B4/sample4_11_N189_exact_chi2_0.49_p_0.7895_prop_rejected",
+         b["1,1"]["N"] == 189 and b["1,1"]["obs"] == [3, 62, 124]
+         and b["1,1"]["exact_chi2"] == 0.49 and b["1,1"]["exact_p"] == 0.7895
+         and b["1,1"]["prop_p"] == 0.0053,
+         b["1,1"])
+    c = s["combined4"]
+    gate("QC4B4/combined4_11_N509_obs_12_188_309_exact_4.56_p_0.0978_prop_rejected",
+         c["1,1"]["N"] == 509 and c["1,1"]["obs"] == [12, 188, 309]
+         and c["1,1"]["exact_chi2"] == 4.56 and c["1,1"]["exact_p"] == 0.0978
+         and c["1,1"]["prop_chi2"] == 10.87 and c["1,1"]["prop_p"] == 0.0045,
+         c["1,1"])
+    gate("QC4B4/combined4_02_N530_exact_2.46_p_0.1164",
+         c["0,2"]["N"] == 530 and c["0,2"]["obs"] == [231, 299]
+         and c["0,2"]["exact_chi2"] == 2.46 and c["0,2"]["exact_p"] == 0.1164,
+         c["0,2"])
+    gate("QC4B4/combined4_m11_N143_exact_0.94_p_0.3379",
+         c["-1,1"]["N"] == 143 and c["-1,1"]["obs"] == [97, 46]
+         and c["-1,1"]["exact_chi2"] == 0.94 and c["-1,1"]["exact_p"] == 0.3379,
+         c["-1,1"])
+    gate("QC4B4/combined4_24_N135_exact_0.56_p_0.4979",
+         c["2,4"]["N"] == 135 and c["2,4"]["obs"] == [31, 104]
+         and c["2,4"]["exact_chi2"] == 0.56 and c["2,4"]["exact_p"] == 0.4979,
+         c["2,4"])
+    gate("QC4B4/all_four_q4_buckets_support_exact_after_4_samples",
+         all(c[k]["exact_p"] > 0.05 for k in c),
+         {k: c[k]["exact_p"] for k in c})
+    return {"combined4_11_N": c["1,1"]["N"], "combined4_11_exact_p": c["1,1"]["exact_p"],
+            "combined4_11_prop_p": c["1,1"]["prop_p"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2011,6 +2057,7 @@ def main():
     qc4b2_out = gate_q4_class_level_second()
     qc4b3_out = gate_q4_class_level_third()
     c9swap_out = gate_c9_swap_check()
+    qc4b4_out = gate_q4_class_level_fourth()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2087,6 +2134,7 @@ def main():
         "q4_class_level_second": qc4b2_out,
         "q4_class_level_third": qc4b3_out,
         "c9_swap_check": c9swap_out,
+        "q4_class_level_fourth": qc4b4_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -63,3 +63,7 @@ artifacts:
 ## 検証
 
 - ゲート `QC4B3/*`、テスト `Q4ThirdSampleTests`。
+
+## 追記 (K2933)
+
+第4標本 (N=189) を追加 → 4 標本統合 (1,1) N=509: exact χ² 4.56 p .098、size 比例 10.87 p .0045。以前の p .020 は揺れと判明。q=4 の 4 bucket すべて exact 支持。
