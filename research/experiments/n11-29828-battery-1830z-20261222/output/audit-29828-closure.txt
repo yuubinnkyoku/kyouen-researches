@@ -1,0 +1,47 @@
+PASS gate-4pass 886604 cap=15000000
+PASS gate-node-exact 886604 ['2916921']
+PASS gate-uniform 886604 ['2']
+PASS res15-consistent 886604 res15=2 resfin=2
+PASS gate-legal 886604
+PASS third-AB 886604 rows=2
+PASS third-AB-pair-identical 886604
+PASS third-legal 886604
+PASS third-vs-gate 886604 third=2 gate=2
+PASS gate-4pass 889273 cap=15000000
+PASS gate-node-exact 889273 ['5755173']
+PASS gate-uniform 889273 ['1']
+PASS res15-consistent 889273 res15=1 resfin=1
+PASS gate-legal 889273
+PASS third-AB 889273 rows=2
+PASS third-AB-pair-identical 889273
+PASS third-legal 889273
+PASS third-vs-gate 889273 third=1 gate=1
+PASS gate-4pass 889588 cap=15000000
+PASS gate-node-exact 889588 ['3794437']
+PASS gate-uniform 889588 ['2']
+PASS res15-consistent 889588 res15=2 resfin=2
+PASS gate-legal 889588
+PASS third-AB 889588 rows=2
+PASS third-AB-pair-identical 889588
+PASS third-legal 889588
+PASS third-vs-gate 889588 third=2 gate=2
+PASS terminal: STOP_FIRST_WIN marker exists
+PASS terminal: marker parse
+PASS terminal: 889273 has a done marker
+PASS terminal: 889273 gate result=1 (WIN)
+PASS terminal: 889273 res15=1
+PASS terminal: STOP_FIRST_WIN 889273 at 18:42:38Z (terminal 3/61)
+PASS terminal: post-stop in-flight completion 889588 (done 18:43:08Z, launched-before-marker=True, disclosed)
+PASS k18cal gate: 4/4 passes (START+END) got 4
+PASS k18cal gate: node-exact 2,794,769 all passes
+PASS k18cal gate: result=2 all passes
+PASS k18cal third: 2/2 rows got 2
+PASS k18cal third: nodes 3,206,199
+PASS k18cal third: ttOverwrites=66,792
+PASS k18cal third: clean
+PASS verdict CSV: 3 rows == 3 done keys
+PASS verdict CSV: 0 pair mismatches
+PASS verdict CSV: 0 gate==third mismatches
+PASS verdict CSV: exactly 1 WIN row = terminal key
+AUDIT done-keys=3 PASS=45 FAIL=0
+REMAINING 58 keys (battery terminal, not measured)

@@ -1,0 +1,62 @@
+completion console (1830z) — n11-29828 battery, 2026-12-22
+(all times UTC; console assembled from the slice logs, done/stop markers and
+the raw files; the two killed-slice resume events are disclosed inline)
+
+P29828_SLICE_START 18:35:53Z budget=240 maxpar=2 pid=2248
+P29828_LAUNCH 886604 18:35:53Z elapsed=0 running=1
+P29828_LAUNCH 889273 18:35:53Z elapsed=0 running=2
+ONE_START 886604 18:35:53Z
+LEGAL 886604 derived=92 expected=92 18:35:54Z
+GATE 886604 pp1 done 18:36:28Z
+GATE 886604 pp2 done 18:37:00Z
+GATE 886604 pp3 done 18:37:38Z
+GATE 886604 pp4 done 18:38:14Z
+THIRD 886604 A done 18:38:38Z
+THIRD 886604 B done 18:39:01Z
+KEY_DONE 886604 capres=15000000 res15=2 18:39:01Z
+ONE_END 886604 18:39:01Z
+P29828_LAUNCH 889588 18:39:01Z elapsed=188 running=2
+ONE_START 889588 18:39:01Z
+LEGAL 889588 derived=92 expected=92 18:39:01Z
+GATE 889588 pp1 done (killed-slice partial, row in gate-889588.txt)
+GATE 889588 pp2 done (killed-slice partial, row in gate-889588.txt)
+[18:40:53Z the hosting bash call hit its 300s timeout and the two
+ in-flight workers (889273 mid-third, 889588 mid-gate-pp3) were killed;
+ resume-safe skip-grep design: zero re-run of completed passes, zero
+ data loss. Both workers resumed manually at 18:41:08Z; the slice-*.log
+ files for 889273/889588 were overwritten by the resume runs and now
+ contain only the resume portion -- the pre-kill launch timeline above
+ is reconstructed from the killed slice console and slice-886604.log.]
+ONE_START 889273 18:41:08Z (resume)
+LEGAL 889273 derived=86 expected=86 18:41:08Z (probe file existed, skip)
+GATE 889273 pp1..pp4 (existed, skip-grep honored)
+THIRD 889273 A done 18:41:52Z
+THIRD 889273 B done 18:42:37Z
+KEY_DONE 889273 capres=15000000 res15=1 18:42:37Z
+STOP_FIRST_WIN 889273 18:42:38Z
+ONE_END 889273 18:42:38Z
+ONE_START 889588 18:41:08Z (resume)
+GATE 889588 pp3 done 18:41:53Z
+GATE 889588 pp4 done 18:42:39Z
+THIRD 889588 A done 18:42:53Z
+THIRD 889588 B done 18:43:08Z
+KEY_DONE 889588 capres=15000000 res15=2 18:43:08Z
+ONE_END 889588 18:43:08Z
+K18CAL_END 18:44:42Z
+merged: 12 gate rows, 6 third rows
+verdict CSV: 3 rows, 0 gate==third mismatches, 0 pair mismatches
+closure audit: AUDIT done-keys=3 PASS=45 FAIL=0 (2-run byte-exact)
+REMAINING 58 keys (battery terminal, not measured)
+
+terminal summary: STOP_AT_WIN terminal 3/61
+- 886604 LOSS(2) @15M two-impl (gate 4/4 node-exact 2,916,921,
+  third A/B pair-identical 3,330,528)
+- 889273 WIN(1) @15M two-impl (gate 4/4 node-exact 5,755,173,
+  third A/B pair-identical 6,789,250) -- dual-service 29828+34796,
+  adoption-pending scratch, verdict NOT consumed
+- 889588 LOSS(2) @15M two-impl (gate 4/4 node-exact 3,794,437,
+  third A/B pair-identical 4,368,389) -- post-stop in-flight
+  completion, launched 18:39:01Z before the 18:42:38Z marker,
+  disclosed per the 16246 convention
+completeness not claimed; 11x11 empty board UNKNOWN unchanged;
+verdicts not consumed
