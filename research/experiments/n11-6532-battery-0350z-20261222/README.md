@@ -53,8 +53,27 @@ re-checked at stake time: no 6532 claim exists.
 
 ## Status
 
-- **IN PROGRESS (0350z session; k18cal START bracket, measurement launched
-  from priority 1 = 168462).**
+- **COMPLETE (0350z session; STOP_AT_WIN terminal at 3/60, slice1
+  elapsed 1652s, budget 3000s not exhausted).**
+- WIN child: 168462 (priority 1, dual-service also serving 12249) measured
+  WIN(1) by both engines, node-exact on every replay field vs the published
+  12249-battery WIN measurement (2215z closure): gate 4/4 fresh-cold
+  node-exact 7228855 @15M, third A/B pair-identical WIN(1) 8485829/4519629
+  ttOv=4291568. STOP_FIRST_WIN 04:16:01Z; raws published immediately
+  (commit ce0ae5ab).
+- Other measured keys: 202556 LOSS(2) two-impl @15M (gate node-exact
+  3752945, third pair-identical 4336141/2373548); 200600 INDET at the full
+  30M escalation (gate 4/4 INDET @15M -> 30M battery 4/4 INDET at the 30M
+  budget -> third A/B INDET -> A30/B30 INDET, runlimit:cap 30000001,
+  recorded as verdict 0, adoption-pending). Both were launched before the
+  stop marker was detected and ran to completion per the lane convention.
+- k18cal START and END brackets both PASS (gate pp1/pp2 node-exact 2794769
+  @15M, third 3206199/1825665 ttOv=66792).
+- costchild-verdict-6532.csv: 3 rows, 0 gate-vs-third mismatches, 0 pair
+  mismatches, deterministic rebuild (md5 stable across two runs).
+  audit-output.txt: 2 PASS plus the one expected terminal signature
+  (168462 WIN rows = STOP_AT_WIN terminal).
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+  adjudication is the chain owner's only. Nothing here asserts or projects
+  a class-6532 verdict.
 - 11x11 empty board: UNKNOWN (unchanged).
