@@ -1,0 +1,83 @@
+PASS pin scripts/jsreplay.js
+PASS pin scripts/third_impl.js
+PASS pin input/k18.csv
+PASS 563582 legal-derived
+PASS 563582 legal-pub-match
+PASS 563582 gate-4-rows
+PASS 563582 gate-pp1-row
+PASS 563582 gate-pp2-row
+PASS 563582 gate-pp3-row
+PASS 563582 gate-pp4-row
+PASS 563582 gate-uniform
+PASS 563582 third-A-row
+PASS 563582 third-B-row
+PASS 563582 third-pair-identical
+PASS 563582 done-marker
+PASS 564289 legal-derived
+PASS 564289 legal-pub-match
+PASS 564289 gate-4-rows
+PASS 564289 gate-pp1-row
+PASS 564289 gate-pp2-row
+PASS 564289 gate-pp3-row
+PASS 564289 gate-pp4-row
+PASS 564289 gate-uniform
+PASS 564289 third-A-row
+PASS 564289 third-B-row
+PASS 564289 third-pair-identical
+PASS 564289 done-marker
+PASS 564991 legal-derived
+PASS 564991 legal-pub-match
+PASS 564991 gate-4-rows
+PASS 564991 gate-pp1-row
+PASS 564991 gate-pp2-row
+PASS 564991 gate-pp3-row
+PASS 564991 gate-pp4-row
+PASS 564991 gate-uniform
+PASS 564991 third-A-row
+PASS 564991 third-B-row
+PASS 564991 third-pair-identical
+PASS 564991 done-marker
+PASS 494939 legal-derived
+PASS 494939 legal-pub-match
+PASS 494939 gate-4-rows
+PASS 494939 gate-pp1-row
+PASS 494939 gate-pp2-row
+PASS 494939 gate-pp3-row
+PASS 494939 gate-pp4-row
+PASS 494939 gate-uniform
+PASS 494939 third-A-row
+PASS 494939 third-B-row
+PASS 494939 third-pair-identical
+PASS 494939 done-marker
+PASS 562780 legal-derived
+PASS 562780 legal-pub-match
+PASS 562780 gate-4-rows
+PASS 562780 gate-pp1-row
+PASS 562780 gate-pp2-row
+PASS 562780 gate-pp3-row
+PASS 562780 gate-pp4-row
+PASS 562780 gate-uniform
+PASS 562780 third-A-row
+PASS 562780 third-B-row
+PASS 562780 third-pair-identical
+PASS 562780 done-marker
+PASS stop-first-win-equivalence
+PASS stop-first-win-pub-row
+PASS k18cal gate rows == 4 (START pp1/pp2 + END pp1/pp2)
+PASS k18cal gate pp1 pin
+PASS k18cal gate pp2 pin
+PASS k18cal gate pp1 pin
+PASS k18cal gate pp2 pin
+PASS k18cal third rows == 2 (START + END)
+PASS k18cal third third pin
+PASS k18cal third third pin
+PASS verdict-csv header
+PASS verdict-csv row 563582
+PASS verdict-csv row 564289
+PASS verdict-csv row 564991
+PASS verdict-csv row 494939
+PASS verdict-csv row 562780
+PASS verdict-csv row count
+PASS no-legal-mismatch-log
+TOTAL 81 checks, 81 PASS, 0 FAIL
+COMPARE_XCHECK_17180: PASS
