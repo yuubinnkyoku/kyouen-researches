@@ -1,0 +1,31 @@
+=== dbg_lambda22 (K2805): numerical T_lo_x verification of Lambda_22 ===
+
+-- controls (extraction vs published machine values):
+   s=19 j1=250   est = 3176.72729162   machine = 3176.79668814   rel 2.18e-05  [PASS]  (K2799 machine output)
+   s=19 j1=1000  est = 3176.79231338   machine = 3176.79668814   rel 1.38e-06  [PASS]  (K2799 machine output)
+   s=20 j1=250   est = -7525.52221435   machine = -7525.68220385   rel 2.13e-05  [PASS]  (K2801 machine output)
+   s=20 j1=1000  est = -7525.67211885   machine = -7525.68220385   rel 1.34e-06  [PASS]  (K2801 machine output)
+   s=21 j1=250   est = 17549.11821184   machine = 17549.48386491   rel 2.08e-05  [PASS]  (K2803 machine output)
+   s=21 j1=1000  est = 17549.46081739   machine = 17549.48386491   rel 1.31e-06  [PASS]  (K2803 machine output)
+   controls: ALL PASS
+
+-- target s = 22 (machine Lambda_22 = -40455.27053992):
+   j1=250   est = -40454.44140503   machine = -40455.27053992   rel 2.05e-05  [PASS]
+   j1=1000  est = -40455.21823498   machine = -40455.27053992   rel 1.29e-06  [PASS]
+   j1=4000  est = -40455.26726322   machine = -40455.27053992   rel 8.10e-08  [PASS]
+   Lambda_22 numerical check: PASS
+   [d-array through d22 = -e23 (one order deeper than the K2803
+    verifier); the numerical route uses NO multiset formula -- an
+    independent wall against gen_lambdas22]
+
+-- bonus s = 23 (numerical estimate of Lambda_23; machine value
+   needs the r = 0 term ED'(c0) -- the position-23 letter's first
+   derivative, alive only in the j^-24 equation, n=24 grade --
+   prediction for the e24 kit):
+   j1=1000:  Lambda_23 ~ 92451.62163191
+   j1=4000:  Lambda_23 ~ 92451.74383029
+   spread rel = 1.32e-06  [COMPUTED-weak, truncation ~Lambda_25/j^2]
+   [sign: +;  |L23/L22| ~ 2.2853 -- extends the decreasing ratio
+    series 2.37 -> 2.33 -> 2.31 -> ...]
+
+DBG-LAMBDA22: PASS
