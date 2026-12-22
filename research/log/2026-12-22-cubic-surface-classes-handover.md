@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (626 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (348 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (630 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (350 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -946,3 +946,19 @@ uv run --locked python -m unittest test_sixer   # テスト (348 個, ~35 秒)
   subagent verifyf137438953472: 121 チェック全通過 (W(E6) g³⁷・g³⁸, closure, 38 体タワー)。
   新ゲート 4 個 + VERIFYF137438953472 2 = 6 → **626 ゲート / 348 テスト**。K2987 追加。
 - 残る問い: bounds 改善、F549755813888 以降、Aut_F1024、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 39): F8 自己同型 |Aut_F8(66880)| = 720 (K2988)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f8-aut-720.md`。
+
+- F8 クラス 66880 の F8 幾何 (105 点・15 直線・15 Eckardt・3/直線 の doily GQ(2,2)) で
+  doily 基底の全列挙 (4320 Q × 7 c2 = 30,240 候補) → **|Aut_F8(66880)| = 720**。
+- 全ヒットが GL4(F2) の元で **F32 ヒット集合と完全一致**, |Aut_F2|=720 と同じ。
+  → Aut_F8 = Aut_F32 = Aut_F2 (S6)。F4 を含む F16/F64 の 25920 と対照。
+- 新規: `f8_aut_count.py`; 出力 `output/f8_aut_count_66880.json` (+log),
+  `output/verify_f8_aut_count.json`。新ゲート `F8AUT/*` 2 → **628 ゲート / 350 テスト**。
+  K2988 追加。
+- 残る問い: 他の F8 類・F128 等の Aut、twist。

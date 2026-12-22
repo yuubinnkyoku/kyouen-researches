@@ -5022,6 +5022,67 @@ def gate_verify_f137438953472_f274877906944_geometry():
     return {"n_checks": 121, "n_f137438953472": 18, "n_f274877906944": 10}
 
 
+def gate_f8_aut_count():
+    """|Aut_F8(66880)| = 720 = |Aut_F2(66880)| (no growth over F8) (K2988)."""
+    import json
+    with open(os.path.join(OUT, "f8_aut_count_66880.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    hits = d["all_hits"]
+    mats = {tuple(map(tuple, h["M"])) for h in hits}
+    ident = tuple(map(tuple, [[1, 0, 0, 0], [0, 1, 0, 0],
+                              [0, 0, 1, 0], [0, 0, 0, 1]]))
+    all_f2 = all(x in (0, 1) for h in hits for row in h["M"] for x in row)
+    gate("F8AUT/Aut_F8_66880_720_distinct_lambda_1_all_F2",
+         d["n_aut_f8"] == 720 and d["n_distinct_matrices"] == 720
+         and len(hits) == 720 and len(mats) == 720 and ident in mats
+         and d["lambdas"] == {"1": 720} and d["n_candidates_tested"] == 30240
+         and d["n_xpts"] == 105 and d["n_lines"] == 15 and d["n_eckardt"] == 15
+         and all_f2,
+         [d["n_aut_f8"], len(mats), all_f2])
+    with open(os.path.join(OUT, "f32_aut_count_66880.json"), encoding="utf-8") as fh:
+        f32 = json.load(fh)
+    f32m = {tuple(map(tuple, h["M"])) for h in f32["all_hits"]}
+    with open(os.path.join(OUT, "f2_isomorphism_classes.json"), encoding="utf-8") as fh:
+        iso = json.load(fh)
+    aut720 = next(o["aut_order"] for o in iso["orbits"] if o["rep"] == 66880)
+    gate("F8AUT/equals_Aut_F2_720_and_equals_F32_hit_set",
+         aut720 == 720 and d["n_aut_f8"] == 720 and mats == f32m,
+         [aut720, len(mats & f32m)])
+    return {"n_aut_f8_66880": 720, "equals_F32_hit_set": True}
+
+
+def gate_verify_f8_aut_count():
+    """Independent verification of |Aut_F8(66880)|=720 (verify_f8_aut_count.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f8_aut_count.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    hv = d["hit_verification"]
+    ea = d["enumeration_audit"]
+    cmp = d["f2_f32_comparison"]
+    gate("VERIFYF8AUT/agrees_all_720_hits_automorphisms_group",
+         d["verdict"].startswith("AGREES")
+         and hv["n_hits"] == 720 and hv["n_distinct_matrices_exact"] == 720
+         and hv["identity_in_set"] is True and hv["all_invertible"] is True
+         and hv["all_lambda_1"] is True and hv["all_entries_in_F2"] is True
+         and hv["all_inverse_closure"] is True
+         and hv["random_products_2000_failures"] == 0
+         and hv["generated_subgroup_equals_hit_set"] is True
+         and hv["x_fvalue_bad_count_over_all_720"] == 0
+         and hv["all_720_map_105_X_points_and_F_invariant"] is True,
+         [hv["n_hits"], hv["n_distinct_matrices_exact"]])
+    gate("VERIFYF8AUT/enumeration_30240_all_frames_and_equals_F32_set",
+         ea["n_Q_tuples"] == 4320 and ea["n_c2_values"] == 7
+         and ea["n_candidates_recomputed"] == 30240
+         and ea["matches_file_candidate_count"] is True
+         and ea["all_5_enumerations_equal_stored_720"] is True
+         and cmp["f8_hit_set_equals_f32_hit_set"] is True
+         and cmp["f32_minus_f8"] == 0 and cmp["f8_minus_f32"] == 0
+         and cmp["aut_f2_count_direct_enumeration"] == 720
+         and cmp["aut_f2_set_equals_f8_and_f32_hit_sets"] is True,
+         [ea["n_candidates_recomputed"], ea["n_Q_tuples"]])
+    return {"n_checks": 2, "n_aut_f8": 720, "same_set_as_F32": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -5658,6 +5719,8 @@ def main():
     f137438953472_out = gate_f137438953472_base_change()
     f274877906944_out = gate_f274877906944_base_change()
     verifyf137438953472_out = gate_verify_f137438953472_f274877906944_geometry()
+    f8aut_out = gate_f8_aut_count()
+    verifyf8aut_out = gate_verify_f8_aut_count()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -5841,6 +5904,8 @@ def main():
         "f137438953472_base_change_geometry": f137438953472_out,
         "f274877906944_base_change_geometry": f274877906944_out,
         "verify_f137438953472_f274877906944_geometry": verifyf137438953472_out,
+        "f8_aut_count": f8aut_out,
+        "verify_f8_aut_count": verifyf8aut_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

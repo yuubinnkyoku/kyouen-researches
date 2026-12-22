@@ -3395,6 +3395,36 @@ class F274877906944BaseChangeTests(unittest.TestCase):
                          [66880, 66881])
 
 
+class F8AutCountTests(unittest.TestCase):
+    """|Aut_F8(66880)| = 720 = |Aut_F2(66880)| (no growth over F8) (K2988)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f8_aut_count_66880.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_count(self):
+        d = self.d
+        self.assertEqual(d["n_aut_f8"], 720)
+        self.assertEqual(d["n_distinct_matrices"], 720)
+        self.assertEqual(d["lambdas"], {"1": 720})
+        self.assertEqual(d["n_candidates_tested"], 30240)
+        self.assertEqual(d["n_xpts"], 105)
+        self.assertEqual(d["n_lines"], 15)
+        self.assertEqual(d["n_eckardt"], 15)
+        self.assertTrue(all(x in (0, 1) for h in d["all_hits"]
+                            for row in h["M"] for x in row))
+
+    def test_equals_f32_hits(self):
+        with open(os.path.join(HERE, "output", "f32_aut_count_66880.json"),
+                  encoding="utf-8") as fh:
+            f32 = json.load(fh)
+        a = {tuple(map(tuple, h["M"])) for h in self.d["all_hits"]}
+        b = {tuple(map(tuple, h["M"])) for h in f32["all_hits"]}
+        self.assertEqual(a, b)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
