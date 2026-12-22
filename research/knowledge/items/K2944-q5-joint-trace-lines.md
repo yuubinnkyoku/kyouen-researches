@@ -6,7 +6,7 @@ status: computed
 topics: [geometry, verification]
 aliases:
 - joint (trace, number of lines) distribution at q=5
-- fix: count F5-lines (not F25) for the q=5 joint test
+- "fix: count F5-lines (not F25) for the q=5 joint test"
 relations:
 - type: extends
   target: K2938
