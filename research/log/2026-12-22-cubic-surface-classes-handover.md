@@ -9,7 +9,7 @@
   `K2920`–`K2922`）。existence-only は 0。`output/realisation_status.json`。
 - **分布の測定**:
   - (t1,t2) 接頭辞 19 バケット: q=2,3,4,5（N = 654, 1348(674+680), 831(406+425), 674(223+451)）。
-  - trace レベル: q=2..5,7（N=506）、さらに q=11 (**7 標本 N=2155**), q=13, 17, 19。
+  - trace レベル: q=2..5,7（N=506）、さらに q=11 (**8 標本 N=2694**), q=13, 17, 19, 23。
   - **クラス解像度**: q=2 は 25 類 (`K2915`)、q=3 は全 19 バケット (`K2923`–`K2925`)、
     **q=4 は全 5 多類バケット** (`K2929`–`K2935`)、**q=5 は全 5 多類バケット**（`K2934`・`K2937`・`K2941`）。
 - **exact な有限 q 公式**（`K2910`）は **arXiv 本文 (ar5iv HTML) の Table 1 を直接照合**して確認
@@ -32,7 +32,8 @@
   - クラス解像度 q=5: 第1標本 (`K2934`) + 第2標本 (`K2941`)。統合: (1,1) N=156 exact p .925 (prop .20)、
     (0,2) 185 p .109 (prop .0018 棄却)、 (-1,1) 46 p 1.0、 (2,4) 55 p 1.0 (prop .0065 棄却)；
     (1,3) N=96 via #F25 直線 exact p .276 (`K2937`)。q=5 も exact 支持。
-  - 結合分布 (t1, #lines): q=2 (N=619), q=3 (N=570) (`K2916`), q=4 (N=566) (`K2938`)。
+  - 結合分布 (t1, #lines): q=2 (N=619), q=3 (N=570) (`K2916`), q=4 (N=566) (`K2938`), q=5 (N=94, `K2944`)。
+- 25 類の明示的 witness の統合表 (`K2943`): `output/witness_table.json` (25 行、全件 #X=q²+1+q·trace を再確認)。
 - **size 比例 |C|/|W(E6)| は q→∞ の leading term にすぎない**。有限 q の正しい基準は
   `Pr_C(q) = |C|·P_C(q)/(51840 q⁴)`、`P_C(q)=q⁴+a_Cq³+b_Cq²+c_Cq+d_C`（Das 2020, Table 1）。
 
@@ -104,8 +105,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (348 個, ~3–4 分)
-uv run --locked python -m unittest test_sixer   # テスト (213 個, ~1 分)
+uv run --locked python run.py                  # ゲート (366 個, ~3–4 分)
+uv run --locked python -m unittest test_sixer   # テスト (222 個, ~1 分)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
