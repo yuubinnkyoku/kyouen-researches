@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- second q=4 class-level sample: (1,1) tension persists; (-1,1) and (2,4) fit exact
+- "second q=4 class-level sample: (1,1) tension persists; (-1,1) and (2,4) fit exact"
 relations:
 - type: extends
   target: K2929
