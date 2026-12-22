@@ -146,6 +146,26 @@ e22 と n=22 新定数 12 個を含む）+ 35 公刊 prec130 定数（100 桁
   未実施（repo checkout なし・慣例開示）。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費。
 
+## 独立交叉検証（0100z 並走セッション・2026-12-22 0135Z 確定）
+
+0100z fast-lane セッションが**別実装**（e23twentythird.py・NMAX=23・
+LSEQ += ED・0050z キットとは独立に構築・2 回実行 byte-exact）で本
+item の全結果を再現した（claim: research/claims/2026-12-22-0100z-
+e23twentythird-claim.md・log: research/log/2026-12-22-e23twentythird-0100z.md）:
+
+- dform-e23-final.txt: git blob sha
+  0bb0f65e3a2ee51574b23153c7bc16d71c61648c が両キットで一致
+  （133 行・11528 トークン・byte-exact）。
+- prec130-e23-values.txt: 36/36 行一致（35 行 FNV-1a byte-exact・
+  EA‴(c0) 行は 0100z 側のラベル表記 EA3rd(c0) の差のみで値部分
+  132 文字 FNV 一致）。e23 60 桁・新定数 12 個は全桁一致。
+- 副産物（e24 三重一致 +1.339e6・C₂₂ = +80611.640378・K2791 n=22
+  閉環・ratio e23/e22 = −2.098749・ノイズ窓 9 回目）も独立に同一値。
+- 0100z 側の転送プロトコル注記: b64 全文転送の mangle により一時
+  SHA-1 DIFF を誤検出したが、per-line FNV 照合で公刊ファイルは
+  36/36 行健全と確定（DIFF は 0100z 側転送の問題・公刊キットの
+  品質問題ではない）。
+
 ## 次課題
 
 1. **二十四次定数 e24 の閉形式**（j⁻²⁴ 方程式。観測値は e24 ≈
