@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- q=11 recheck: three smoothness engines agree; a fresh sample fits; combined tension weakens
+- "q=11 recheck: three smoothness engines agree; a fresh sample fits; combined tension weakens"
 relations:
 - type: extends
   target: K2918
