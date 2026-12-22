@@ -1,0 +1,34 @@
+MANIFEST-sha256 â e41fortyfirst-2110z-20261222 (K2982)
+21 pins (sha256, byte-exact):
+
+de03b29bba5843d18c2fc29b07b728437f5ab0ef096736950b82b2d331419f81  README.md
+208ad2dbfb83263f1b35a708479db19be3b1b034d38ee59e2f33d05436cd9c15  build_e41.py
+3c24c9c1c73f81197e75ef968aa1a2fbb946c6a9bceb1dcd6ee408f435e5255e  e41fortyfirst.py
+d3dae74bd6d15b4371ba7ff7378838f47795ccf12888e9e17de87fca397995e4  e40fortieth.py
+e996dae127cd31b5df92ecc40f4182a2b1ef9c7969a4bd9fc982b1188c7e0c80  dbg_a41.py
+92397522978458daa78a83d1f00c5af0c2c3a812f300bd5ae8a8307b2500a6c1  dbg_col2714.py
+2dfb7d0f9345a6e0f76570262e5987811c71bfc22ec231c2c419367a1570147d  gen_prec130_e41.py
+7dddf27819184def6ca162440075b52c3796857e57b1e368c90f53a850925732  gen_lambdas41.py
+399c495a924da7a60d8ee406ee769e78b4a90a672cadf625edfa7a055c2e62e8  dform-e40-final.txt
+4603aa0ed1612f5c071997e435367a9955a300f5ce7f33ed83535d617a547272  outputs/out-e41-run1.txt
+4603aa0ed1612f5c071997e435367a9955a300f5ce7f33ed83535d617a547272  outputs/out-e41-run2.txt
+5e8a13fd5182bb79b492bf82f2c1bad45dbecb9812912c5fc910c8a4265fc6ab  outputs/out-dbg-a41-run1.txt
+5e8a13fd5182bb79b492bf82f2c1bad45dbecb9812912c5fc910c8a4265fc6ab  outputs/out-dbg-a41-run2.txt
+0f75ee72d4b2abab7ea03f064f5e98f03f0783013af234c312dd8a4b66d2fd45  outputs/out-dbg-col2714.txt
+456d5516e832a10bdfcc9ea3f6e956f2453e6f06c14c4c683fc82c13cf736592  outputs/out-gen-prec130-e41-run1.txt
+456d5516e832a10bdfcc9ea3f6e956f2453e6f06c14c4c683fc82c13cf736592  outputs/out-gen-prec130-e41-run2.txt
+3104bbcff42e025f6ddaa531435ecacd4e9c1454b290b7611caf50bb3d4c6324  outputs/out-gen-lambdas41-run1.txt
+3104bbcff42e025f6ddaa531435ecacd4e9c1454b290b7611caf50bb3d4c6324  outputs/out-gen-lambdas41-run2.txt
+b6db76f3d6aaef634c16c195d37bb3cf3404ab8af6517959b4520aca02114dae  outputs/prec130-e41-values.txt
+3d8ffcfc22525bbbade38346d3e020f8379696e34f6b83861eb2d61dbd33fbfc  outputs/prec130-e40-values.txt
+91c51b3a0a0457cd2cc06b871c1339116cba26246e66e6ce6b765d6643e256e2  outputs/out-gen-lambdas40-run1.txt
+
+notes:
+- outputs run1/run2 identical sha256 = 2-run byte-exact determinism
+  (main body, dbg_a41, gen_prec130_e41, gen_lambdas41).
+- e40fortieth.py sha256 = the e40 kit (K2844) / dform40 kit (K2847) /
+  lambda40 kit (K2848) MANIFEST pin (bundled: dbg_col2714 dependency).
+- dform-e40-final.txt sha256 399c495a... = the dform40 kit (K2847) pin.
+- outputs/prec130-e40-values.txt sha256 3d8ffcfc... = the e40 kit pin;
+  outputs/out-gen-lambdas40-run1.txt sha256 91c51b3a... = the lambda40
+  kit pin (regression targets, bundled for kit self-containment).

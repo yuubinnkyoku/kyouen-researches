@@ -1,0 +1,121 @@
+=== gen_lambdas41 (e41 kit): Lambda_40 numerical closure + Lambda_41 ===
+
+-- extension self-check: the extension code reproduces five EXISTING
+   native columns exactly (p,k) = (40,1),(39,2),(30,11),(21,20),(20,20):
+   5/5 EXACT [the machinery is the kit's own, only the rmax cap is
+   lifted]
+
+-- regression vs published Lambda_3..Lambda_9 closed forms (K2789/K2791):
+   L3  machine = -0.164400  pub = -0.164400  [PASS]
+   L4  machine = 0.250453673345707394926051847506  pub = 0.250453673345707394926051847506  [PASS]
+   L5  machine = -0.386857378250350492088216469710  pub = -0.386857378250350492088216469710  [PASS]
+   L6  machine = 0.601911691485866762185708012112  pub = 0.601911691485866762185708012112  [PASS]
+   L7  machine = -0.935282469660427273616676302481  pub = -0.935282469660427273616676302481  [PASS]
+   L8  machine = 1.435029465413796279094071906002  pub = 1.435029465413796279094071906002  [PASS]
+   L9  machine = -2.138042050219352230300273731700  pub = -2.138042050219352230300273731700  [PASS]
+   closed-form regression: 7/7 PASS
+
+-- regression vs K2792 published machine values Lambda_10..Lambda_18:
+   L10 mine = 3.003472750635379107109201868298  K2792 = 3.003472750635379107109201868298  [PASS]
+   L11 mine = -3.723530003134269517062193699530  K2792 = -3.723530003134269517062193699530  [PASS]
+   L12 mine = 3.229064700989355163329719289322  K2792 = 3.229064700989355163329719289322  [PASS]
+   L13 mine = 1.541708479247844376658349574427  K2792 = 1.541708479247844376658349574427  [PASS]
+   L14 mine = -18.616976207958579436763102421537  K2792 = -18.616976207958579436763102421537  [PASS]
+   L15 mine = 68.024723882088366622156172525138  K2792 = 68.024723882088366622156172525138  [PASS]
+   L16 mine = -198.180386052609975422456045635045  K2792 = -198.180386052609975422456045635045  [PASS]
+   L17 mine = 523.648359671819662253255955874920  K2792 = 523.648359671819662253255955874920  [PASS]
+   L18 mine = -1311.424015165078799327602609992027  K2792 = -1311.424015165078799327602609992027  [PASS]
+   K2792 machine regression: 9/9 PASS
+
+-- regression vs K2799 machine output Lambda_19 (full prec130 string):
+   L19 mine  common prefix vs K2799 = 129 chars  [PASS]
+-- regression vs K2801 machine output Lambda_20 (full prec130 string):
+   L20 mine  common prefix vs K2801 = 132 chars  [PASS]
+-- regression vs K2803 machine output Lambda_21 (full prec130 string):
+   L21 mine  common prefix vs K2803 = 131 chars  [PASS]
+-- regression vs K2805 machine output Lambda_22 (full prec130 string):
+   L22 mine  common prefix vs K2805 = 132 chars  [PASS]
+-- regression vs K2807 machine output Lambda_23 (full prec130 string):
+   L23 mine  common prefix vs K2807 = 131 chars  [PASS]
+-- regression vs K2809 machine output Lambda_24 (full prec130 string):
+   L24 mine  common prefix vs K2809 = 132 chars  [PASS]
+-- regression vs K2811 machine output Lambda_25 (full prec130 string):
+   L25 mine  common prefix vs K2811 = 131 chars  [PASS]
+-- regression vs K2813 machine output Lambda_26 (full prec130 string):
+   L26 mine  common prefix vs K2813 = 132 chars  [PASS]
+-- regression vs K2815 machine output Lambda_27 (full prec130 string):
+   L27 mine  common prefix vs K2815 = 131 chars  [PASS]
+-- regression vs K2817 machine output Lambda_28 (full prec130 string):
+   L28 mine  common prefix vs K2817 = 132 chars  [PASS]
+-- regression vs K2819 machine output Lambda_29 (full prec130 string):
+   L29 mine  common prefix vs K2819 = 131 chars  [PASS]
+-- regression vs K2821 machine output Lambda_30 (full prec130 string):
+   L30 mine  common prefix vs K2821 = 132 chars  [PASS]
+-- regression vs K2823 machine output Lambda_31 (full prec130 string):
+   L31 mine  common prefix vs K2823 = 131 chars  [PASS]
+-- regression vs K2825 machine output Lambda_32 (full prec130 string):
+   L32 mine  common prefix vs K2825 = 132 chars  [PASS]
+-- regression vs K2827 machine output Lambda_33 (full prec130 string):
+   L33 mine  common prefix vs K2827 = 131 chars  [PASS]
+-- regression vs K2830 machine output Lambda_34 (full prec130 string):
+   L34 mine  common prefix vs K2830 = 132 chars  [PASS]
+-- regression vs K2833 machine output Lambda_35 (full prec130 string):
+   L35 mine  common prefix vs K2833 = 131 chars  [PASS]
+-- regression vs K2836 machine output Lambda_36 (full prec130 string):
+   L36 mine  common prefix vs K2836 = 132 chars  [PASS]
+-- regression vs K2839 machine output Lambda_37 (full prec130 string):
+   L37 mine  common prefix vs K2839 = 131 chars  [PASS]
+-- regression vs K2842 machine output Lambda_38 (full prec130 string):
+   L38 mine  common prefix vs K2842 = 132 chars  [PASS]
+-- regression vs K2846 machine output Lambda_39 (full prec130 string):
+   L39 mine  common prefix vs K2846 = 131 chars  [PASS]
+   L19..L39 prec130 regression: 21/21 PASS
+
+-- Lambda_40 NUMERICAL CLOSURE (the K2848 DEFERRED wall): the e41
+   kit's own NMAX=41 ladder (all 20 n=41-grade columns NATIVE, no
+   extension) re-derives L40 through the K2792 multiset formula vs
+   the K2848 lightweight-route published full prec130 string:
+   L40 mine  = -75553380619.17459393864928224285802490706381368287761093545915774473925454700264290694259412736343246505762367600769471325989077750
+   L40 K2848 = -75553380619.17459393864928224285802490706381368287761093545915774473925454700264290694259412736343246505762367600769471325989077750
+   common prefix = 132 chars  [PASS]  (the K2848 deferral CLOSED)
+
+-- NEW: Lambda_41 (prec130, machine, via the 21 n=42-grade extension
+   columns on the e41 kit):
+   L41 = 167005066919.564819335937500000000000000000   [float64-formatted, ~16-digit guarantee, K2792 convention]
+   L41 full prec130 = 167005066919.5648160295694352380435453193626639893791485835113867133352569930564900846227586571231602650547497316311502332220979179
+   |L41/L40| = 2.2104  [the decreasing ratio series 2.2128 -> 2.2120 ->
+    2.2113 -> 2.2108 continues (K2795 lobe decomposition)]
+   sign of L41 = +  [sign alternation from s = 14 continues]
+
+-- the 21 n=42-grade extension columns (the e42 kit QUANTITATIVE
+   PREDICTION set; each first alive at n=42):
+   EV'(p=41,k=1) = -7196303.74704594441672991628129532717323767638137
+   EU2nd(p=40,k=2) = 19730430.23476786466618827256237440157421297029713
+   ET3rd(p=39,k=3) = -41386442.6876843125611808816795607813375677685890
+   ES4th(p=38,k=4) = 41572162.46267697533315428011230735634111322823210
+   ER5th(p=37,k=5) = 149253015.5852165667386815253418375407996559827880
+   EQ6th(p=36,k=6) = -1114763278.32123209239254648980073717476206327438
+   EP7th(p=35,k=7) = 4352220711.600319980518949209676852357164216444146
+   EO8th(p=34,k=8) = -12772675904.1891385994795239364638254623222723324
+   EN9th(p=33,k=9) = 30383991738.05494451301355089316236757441042204842
+   EM10th(p=32,k=10) = -59967778844.3665214482533966275568202535196523814
+   EL11th(p=31,k=11) = 98745797803.11666218346713606963140612589103428947
+   EK12th(p=30,k=12) = -135278339891.117929250817068382189713325875969156
+   EJ13th(p=29,k=13) = 152936002375.2082713549891790860286485086821764932
+   EI14th(p=28,k=14) = -140813974131.946578421610318259951449764209594053
+   EH15th(p=27,k=15) = 103488790666.9572542147443057896242912149826458156
+   EG16th(p=26,k=16) = -58802731485.3237286892068598935295328226750033180
+   EF17th(p=25,k=17) = 24514838942.64626931330923382307996393977336908966
+   EE18th(p=24,k=18) = -6871177218.45669379453734334951153183036847665176
+   ED19th(p=23,k=19) = 1112850958.257617876041999342943106703513764140049
+   EC20th(p=22,k=20) = -77313614.9397140789638443971732334360653168679322
+   EB21st(p=21,k=21) = 953205.2109546098987802046944436112766934945170180
+   EB21st(p=21,k=21) = the EB TRUE TOP, first alive at n=42=2p --
+   the K2802 general law 11th verification point, denominator 21!
+   (the e42 kit must reproduce all 21 values from its own NMAX=42
+   LETDER -- the second quantitative gate of the lineage)
+
+SUMMARY: L3..L39 regression ALL PASS; L40 numerical closure PASS;
+  L41 = 167005066919.564819335938  [machine generation, K2792 multiset formula, e41 kit
+  constants + the 21 n=42-grade extension columns (self-checked
+  against 5 existing native columns)]
