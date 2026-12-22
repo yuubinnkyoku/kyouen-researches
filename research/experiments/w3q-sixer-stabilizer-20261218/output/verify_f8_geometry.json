@@ -1,0 +1,3723 @@
+{
+ "alternate_field_model": {
+  "all_36_rows_match_primary_model": true,
+  "alpha_order_7": true,
+  "definition": "F8' = F2[b]/(b^3+b^2+1); same construction, different irreducible polynomial (field-isomorphic model)",
+  "field_isomorphism_map_phi_F8prime_to_F8": [
+   0,
+   1,
+   3,
+   2,
+   5,
+   4,
+   6,
+   7
+  ],
+  "fields_checked": [
+   "n_points_f8",
+   "n_lines_f8",
+   "n_eckardt_f8",
+   "tangent_profile_f8",
+   "two_point_profile_f8"
+  ],
+  "isomorphism_to_primary_field": true,
+  "line_set_is_phi_image_of_primary": true,
+  "mismatches": [],
+  "n_lines": 4745,
+  "x8_identity": true
+ },
+ "checks": [
+  {
+   "detail": "a^3+a+1 has no roots in F2; degree 3 => irreducible",
+   "name": "field.polynomial_irreducible",
+   "ok": true
+  },
+  {
+   "detail": "commutativity/associativity/distributivity/identity/inverse on all 8^2 or 8^3 tuples",
+   "name": "field.F8_axioms",
+   "ok": true
+  },
+  {
+   "detail": "x -> x^2 preserves XOR and multiplication (verified on all pairs)",
+   "name": "field.frobenius_square_is_automorphism",
+   "ok": true
+  },
+  {
+   "detail": "x^8 = x for all x in F8 (so the F8 Frobenius is g^3 with g the F2 Frobenius)",
+   "name": "field.x_to_the_8_is_identity",
+   "ok": true
+  },
+  {
+   "detail": "powers of a=2 run through all 7 nonzero elements",
+   "name": "field.alpha_has_order_7",
+   "ok": true
+  },
+  {
+   "detail": "585 = 1+8+64+512",
+   "name": "pg38.point_count_585",
+   "ok": true
+  },
+  {
+   "detail": "4745 = (8^2+1)(8^2+8+1); RREF enumeration",
+   "name": "pg38.line_count_4745",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "pg38.every_line_has_9_points",
+   "ok": true
+  },
+  {
+   "detail": "73 = 8^2+8+1 lines through a point of PG(3,8)",
+   "name": "pg38.every_point_on_73_lines",
+   "ok": true
+  },
+  {
+   "detail": "170820 pairs = 4745 * C(9,2) = 170820",
+   "name": "pg38.unique_line_through_each_pair",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "pg38.incidence_total_42705",
+   "ok": true
+  },
+  {
+   "detail": "bit i of rep = rep_coefficients[i] for all 36 orbits",
+   "name": "input.rep_bit_convention_matches_rep_coefficients",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "input.36_distinct_reps",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "input.len_MONO_20",
+   "ok": true
+  },
+  {
+   "detail": "reported n=36; recomputed n=36",
+   "name": "rows.same_36_reps_as_reported",
+   "ok": true
+  },
+  {
+   "detail": "0 field mismatches among 36 rows x 8 fields",
+   "name": "rows.all_fields_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "65+8*t_prefix[2] per class vs enumerated X(F8) points",
+   "name": "formulas.points_eq_65_plus_8_t3_all_36",
+   "ok": true
+  },
+  {
+   "detail": "#1-cycles + 3*#3-cycles of cycle_type_27 vs enumerated F8-lines",
+   "name": "formulas.lines_eq_fixed_lines_of_g_cubed_all_36",
+   "ok": true
+  },
+  {
+   "detail": "smoothness; formal gradient != 0 at every F8-rational point",
+   "name": "rows.gradient_nonzero_at_all_X(F8)_points_all_36",
+   "ok": true
+  },
+  {
+   "detail": "for homogeneous cubic in char 2: g(P).P = F(P) = 0",
+   "name": "rows.euler_identity_g_dot_P_eq_0_all_36",
+   "ok": true
+  },
+  {
+   "detail": "c1 = sum_{t in F8*} t^-1 F(P+t v) equals g(P).v on sampled (rep,P,v)",
+   "name": "rows.gradient_verified_by_finite_difference",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "rows.eckardt_is_(3,25)_count_all_36",
+   "ok": true
+  },
+  {
+   "detail": "ordered pairs P != Q: 14520 for n=121, 10920 for n=105, ...",
+   "name": "rows.two_point_profiles_sum_to_n(n-1)_all_36",
+   "ok": true
+  },
+  {
+   "detail": "fibers of power[3] on 36 reps: 12 classes",
+   "name": "frobenius.n_classes_12",
+   "ok": true
+  },
+  {
+   "detail": "{\"C1\": 2, \"C11\": 2, \"C15\": 2, \"C16\": 4, \"C17\": 3, \"C18\": 2, \"C19\": 3, \"C2\": 2, \"C20\": 6, \"C25\": 2, \"C3\": 4, \"C4\": 4}",
+   "name": "frobenius.sizes_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "12 classes, sizes 2x6, 3x2, 4x3, 6x1",
+   "name": "frobenius.class_to_reps_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "36 reps cover 18 F2-Frobenius classes; fibers of C -> power[3][C]",
+   "name": "frobenius.fibers_are_well_defined",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "frobenius.reported_rows_class_f8_eq_cube",
+   "ok": true
+  },
+  {
+   "detail": "3rd power of cycle_type_27(g) equals cycle_type_27(power[3][g]) for all 18 classes",
+   "name": "frobenius.power3_cycle_type_is_g_cubed",
+   "ok": true
+  },
+  {
+   "detail": "trace(power[3][g]) == t_prefix[2](g) for all 18 classes",
+   "name": "frobenius.power3_trace_eq_t3",
+   "ok": true
+  },
+  {
+   "detail": "36 reps -> 30 distinct F8 tangent profiles",
+   "name": "tangent.n_distinct_30",
+   "ok": true
+  },
+  {
+   "detail": "[[66881, 67145], [66891, 69969], [66912, 67195], [66913, 67194], [66880, 67144, 69968]]",
+   "name": "tangent.collision_groups_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "5 collision groups: [66912,67195] [66913,67194] [66880,67144,69968] [66881,67145] [66891,69969]",
+   "name": "tangent.collision_groups_match_lead_list",
+   "ok": true
+  },
+  {
+   "detail": "25 singleton profiles + 4 pairs + 1 triple = 30",
+   "name": "tangent.sizes_histogram_matches_reported",
+   "ok": true
+  },
+  {
+   "detail": "36 reps -> 30 distinct F8 two-point tangent invariants",
+   "name": "two_point.n_distinct_30",
+   "ok": true
+  },
+  {
+   "detail": "the partition of the 36 reps is identical to the tangent-profile partition",
+   "name": "two_point.same_partition_as_tangent",
+   "ok": true
+  },
+  {
+   "detail": "refines_tangent_profile=false, same_partition_as_tangent_profile=true in reported JSON; recomputed the same",
+   "name": "two_point.no_refinement",
+   "ok": true
+  },
+  {
+   "detail": "[[66881, 67145], [66891, 69969], [66912, 67195], [66913, 67194], [66880, 67144, 69968]]",
+   "name": "two_point.collision_groups_same_as_tangent",
+   "ok": true
+  },
+  {
+   "detail": "members #2 all have the same F8 tangent profile",
+   "name": "tangent.group_66881-67145_shared_profile",
+   "ok": true
+  },
+  {
+   "detail": "members #2 all have the same F8 tangent profile",
+   "name": "tangent.group_66891-69969_shared_profile",
+   "ok": true
+  },
+  {
+   "detail": "members #2 all have the same F8 tangent profile",
+   "name": "tangent.group_66912-67195_shared_profile",
+   "ok": true
+  },
+  {
+   "detail": "members #2 all have the same F8 tangent profile",
+   "name": "tangent.group_66913-67194_shared_profile",
+   "ok": true
+  },
+  {
+   "detail": "members #3 all have the same F8 tangent profile",
+   "name": "tangent.group_66880-67144-69968_shared_profile",
+   "ok": true
+  },
+  {
+   "detail": "{\"0\": 18, \"1\": 11, \"2\": 1, \"3\": 1, \"13\": 2, \"15\": 3}",
+   "name": "histograms.f8_eckardt_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "{\"0\": 4, \"1\": 9, \"2\": 2, \"3\": 11, \"5\": 2, \"7\": 2, \"15\": 4, \"27\": 2}",
+   "name": "histograms.f8_lines_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "[66912, 67195]",
+   "name": "histograms.orbits_with_27_f8_lines",
+   "ok": true
+  },
+  {
+   "detail": "[1, 15, 15, 15]",
+   "name": "histograms.orbits_with_15_f8_lines_eckardt_counts",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "histograms.orbits_with_27_lines_have_13_eckardt",
+   "ok": true
+  },
+  {
+   "detail": "n_orbits_with_eckardt_f8=18, max_eckardt_f8=15",
+   "name": "histograms.other_summary_fields_match",
+   "ok": true
+  },
+  {
+   "detail": "15 Eckardt: 66880,67144,69968; 13 Eckardt: 66912,67195",
+   "name": "histograms.eckardt_15_orbit_identities",
+   "ok": true
+  },
+  {
+   "detail": "25 F4 classes: 16 singletons + 9 merged groups",
+   "name": "f4.partition_covers_all_36_once",
+   "ok": true
+  },
+  {
+   "detail": "9 merged groups: one 4-fold + eight 2-fold; 16 singletons",
+   "name": "f4.merged_groups_consistent",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "f4.merged_flag_iff_multi_member",
+   "ok": true
+  },
+  {
+   "detail": "11 isomorphism edges (9 transvections + 2 exhaustive frame searches) have the 9 merged groups as connected components",
+   "name": "f4.isomorphism_edges_generate_merged_groups",
+   "ok": true
+  },
+  {
+   "detail": "for each merged group: all members pairwise different F8 tangent AND two-point profiles (incl. the 4-fold group)",
+   "name": "f4.all_9_merged_groups_have_pairwise_distinct_f8_profiles",
+   "ok": true
+  },
+  {
+   "detail": "|F4 pairs|=14, |F8 tangent-profile collision pairs|=7, |intersection|=0",
+   "name": "f4.f4_merge_pairs_disjoint_from_f8_tangent_collision_pairs",
+   "ok": true
+  },
+  {
+   "detail": "same with the two-point partition (it equals the tangent partition)",
+   "name": "f4.f4_merge_pairs_disjoint_from_f8_two_point_collision_pairs",
+   "ok": true
+  },
+  {
+   "detail": "all 7 collision pairs lie in different F4-isomorphism classes",
+   "name": "f4.every_f8_collision_pair_is_f4_distinct",
+   "ok": true
+  },
+  {
+   "detail": "reported per_group lists all 9 merged groups, any_equal_f8_profile=false",
+   "name": "f4.reported_comparison_flags_match",
+   "ok": true
+  },
+  {
+   "detail": "F4-isomorphic (same class) but #X(F8)=121 vs 57, class_f8 C1 vs C3, F8 tangent profiles differ",
+   "name": "f4.example_66912_vs_66913",
+   "ok": true
+  },
+  {
+   "detail": "F4-profile-equal pair 73248/73250: F8 #points 81 vs 65, different profiles",
+   "name": "f4.unmerged_profile_collision_73248_73250_separated_at_f8",
+   "ok": true
+  },
+  {
+   "detail": "66912: {(3,24):96,(3,25):13,(1,17):12}; 27 F8-lines, 13 Eckardt",
+   "name": "examples.66912_profile",
+   "ok": true
+  },
+  {
+   "detail": "66880: {(3,25):15,(1,17):90}; 15 F8-lines, 15 Eckardt",
+   "name": "examples.66880_profile",
+   "ok": true
+  },
+  {
+   "detail": "66912 (F2 class C6) and 67195 (C11): same F8 profile, both class_f8=C1, 27 lines, 13 Eckardt",
+   "name": "examples.66912_and_67195_are_split_orbit_pair",
+   "ok": true
+  },
+  {
+   "detail": "the 3-member collision group has the (3,25):15,(1,17):90 profile",
+   "name": "examples.collision_triple_66880_67144_69968",
+   "ok": true
+  },
+  {
+   "detail": "F4-merged {66880,66881} (#points 105 vs 73 at F8)",
+   "name": "examples.66880_vs_66881_f4_merge_but_split_at_f8",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "name": "examples.any_rep_values_in_claim_list",
+   "ok": true
+  },
+  {
+   "detail": "{\"12_f8_frobenius_classes_sizes_match\": true, \"30_distinct_f8_tangent_profiles\": true, \"36_recomputed_rows\": true, \"all_9_f4_merged_groups_split_at_f8\": true, \"f4_merge_pairs_disjoint_from_f8_collision_pairs\": true, \"f8_eckardt_histogram_match\": true, \"f8_lines_histogram_match\": true, \"five_f8_profile_collision_groups_match\": true, \"lines_eq_1_plus_3_cycles_all_36\": true, \"only_66912_67195_have_27_lines_13_eckardt\": true, \"pg38_585_points_4745_lines\": true, \"points_eq_65_plus_8_t3_all_36\": true, \"reported_checks_all_true\": true, \"two_point_30_and_same_partition\": true}",
+   "name": "reported_claims.all_true",
+   "ok": true
+  },
+  {
+   "detail": "all 9 reported check flags recomputed to the same boolean",
+   "name": "reported_checks.each_recomputed_flag",
+   "ok": true
+  }
+ ],
+ "comparison_with_reported": {
+  "all_eckardt_match": true,
+  "all_lines_match": true,
+  "all_points_match": true,
+  "all_tangent_profiles_match": true,
+  "all_two_point_profiles_match": true,
+  "fields_compared": [
+   "class_f2",
+   "class_f8",
+   "aut_f2",
+   "n_points_f8",
+   "n_lines_f8",
+   "n_eckardt_f8",
+   "tangent_profile_f8",
+   "two_point_profile_f8"
+  ],
+  "mismatches": [],
+  "n_mismatches": 0,
+  "n_rows_compared": 36,
+  "source": "output/f8_base_change_geometry.json"
+ },
+ "concerns": [
+  "No discrepancy: every recomputed row field, the 12-class F8-Frobenius partition, the 30-profile/5-collision partition, the 2-point invariant and the F4 comparison match output/f8_base_change_geometry.json.",
+  "'F4-isomorphism does not pass to F8' is correct: F4 is not a subfield of F8 (F4 cap F8 = F2, compositum F64) and there is a concrete witness: 66912 and 66913 are F4-isomorphic but #X(F8)=121 vs 57 and class_f8=C1 vs C3 holds; their F8 profiles differ.",
+  "What is rigorously established about the two relations is DISJOINTNESS outside F2-isomorphism: any F8-isomorphism preserves the F8 tangent profile, the only F8-profile-equal pairs are the 7 pairs inside the 5 collision groups, and none of those pairs is F4-isomorphic. Hence no pair of distinct F2-isomorphism classes is both F4- and F8-isomorphic.",
+  "Do NOT conclude 'incomparable' (in the sense that neither equivalence relation refines the other). One direction is witnessed by the 9 F4-merged groups (14 pairs, all F8-profile-distinct -> not F8-isomorphic). The converse direction needs an F8-isomorphic non-F2 pair; the 5 collision groups are only profile-equal candidates and no F8-isomorphism was constructed (frame search open). If none of the collision groups is F8-isomorphic, the F8 relation would equal the F2-isomorphism relation and be strictly finer than the F4 relation (comparable, not incomparable).",
+  "Terminology: the '12 F8-Frobenius classes' are conjugacy classes of g^3 in W(E6) (Frobenius types, fibers of power[3]); they are not F8-isomorphism classes. The number of F8-isomorphism classes among the 36 base changes is only known to be at least 30 (30 distinct invariant values).",
+  "The F4 merged-group partition is taken from output/f4_isomorphism_classes.json (whose exhaustive search was independently verified in round 4, verify_f4_merge.json); the F2 orbit table, field spectrum and power map are inputs taken as given here. No F8 isomorphism search was attempted.",
+  "The 2-point invariant does not refine the tangent profile (same 30-value partition); this is a verified non-separation result, not a proof that the 5 collision groups are F8-isomorphic."
+ ],
+ "conclusion": "AGREEMENT: all 36 recomputed rows (points, lines, tangent profile, Eckardt count, two-point profile) equal output/f8_base_change_geometry.json; the 12-class F8-Frobenius partition from power[3], the 30-value tangent partition with its 5 collision groups, the non-refining 2-point invariant, the two histograms and the F4 separation comparison are all reproduced.  No discrepancy found.  Caveat: 'F4-iso vs F8-iso' is only shown to be disjoint outside F2-isomorphism; 'incomparable' is not established because F8-isomorphism of collision groups is open.",
+ "environment": {
+  "note": "own GF(8) arithmetic and RREF line construction; census/fields not imported",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.12",
+  "seconds_geometry": 0.48,
+  "seconds_total": 1.49
+ },
+ "f4_comparison": {
+  "all_f4_merged_groups_pairwise_distinct_f8_profiles": true,
+  "every_f8_collision_pair_is_f4_distinct": true,
+  "example_66912_vs_66913": {
+   "f2_classes": [
+    "C6",
+    "C7"
+   ],
+   "f4_class_members": [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   "f4_isomorphic": true,
+   "f8_frobenius_classes": [
+    "C1",
+    "C3"
+   ],
+   "n_eckardt_f8": [
+    13,
+    1
+   ],
+   "n_lines_f8": [
+    27,
+    3
+   ],
+   "n_points_f8": [
+    121,
+    57
+   ],
+   "tangent_profiles": [
+    [
+     [
+      1,
+      17,
+      12
+     ],
+     [
+      3,
+      24,
+      96
+     ],
+     [
+      3,
+      25,
+      13
+     ]
+    ],
+    [
+     [
+      0,
+      10,
+      32
+     ],
+     [
+      1,
+      9,
+      12
+     ],
+     [
+      1,
+      17,
+      12
+     ],
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   ]
+  },
+  "f4_merge_pairs_count": 14,
+  "f4_pairs_and_f8_tangent_collision_pairs_disjoint": true,
+  "f4_pairs_and_f8_two_point_collision_pairs_disjoint": true,
+  "f4_unmerged_profile_collision_pair": {
+   "f8_profiles_differ": true,
+   "n_lines_f8": [
+    2,
+    0
+   ],
+   "n_points_f8": [
+    81,
+    65
+   ],
+   "pair": [
+    73248,
+    73250
+   ]
+  },
+  "f8_tangent_collision_pairs_count": 7,
+  "f8_two_point_collision_pairs_count": 7,
+  "intersection_f4_vs_f8_tangent_pairs": [],
+  "merged_groups": [
+   [
+    66880,
+    66881
+   ],
+   [
+    66882,
+    66891
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ]
+  ],
+  "n_f4_classes": 25,
+  "n_f4_merged_groups": 9,
+  "per_merged_group": [
+   {
+    "group": [
+     66880,
+     66881
+    ],
+    "n_distinct_f8_tangent_profiles": 2,
+    "n_distinct_f8_two_point_profiles": 2,
+    "n_members": 2,
+    "pairwise_distinct_f8_profiles": true
+   },
+   {
+    "group": [
+     66882,
+     66891
+    ],
+    "n_distinct_f8_tangent_profiles": 2,
+    "n_distinct_f8_two_point_profiles": 2,
+    "n_members": 2,
+    "pairwise_distinct_f8_profiles": true
+   },
+   {
+    "group": [
+     67144,
+     67145
+    ],
+    "n_distinct_f8_tangent_profiles": 2,
+    "n_distinct_f8_two_point_profiles": 2,
+    "n_members": 2,
+    "pairwise_distinct_f8_profiles": true
+   },
+   {
+    "group": [
+     67194,
+     67195
+    ],
+    "n_distinct_f8_tangent_profiles": 2,
+    "n_distinct_f8_two_point_profiles": 2,
+    "n_members": 2,
+    "pairwise_distinct_f8_profiles": true
+   },
+   {
+    "group": [
+     68105,
+     68109
+    ],
+    "n_distinct_f8_tangent_profiles": 2,
+    "n_distinct_f8_two_point_profiles": 2,
+    "n_members": 2,
+    "pairwise_distinct_f8_profiles": true
+   },
+   {
+    "group": [
+     68121,
+     68125
+    ],
+    "n_distinct_f8_tangent_profiles": 2,
+    "n_distinct_f8_two_point_profiles": 2,
+    "n_members": 2,
+    "pairwise_distinct_f8_profiles": true
+   },
+   {
+    "group": [
+     68169,
+     68173
+    ],
+    "n_distinct_f8_tangent_profiles": 2,
+    "n_distinct_f8_two_point_profiles": 2,
+    "n_members": 2,
+    "pairwise_distinct_f8_profiles": true
+   },
+   {
+    "group": [
+     68185,
+     68189
+    ],
+    "n_distinct_f8_tangent_profiles": 2,
+    "n_distinct_f8_two_point_profiles": 2,
+    "n_members": 2,
+    "pairwise_distinct_f8_profiles": true
+   },
+   {
+    "group": [
+     66912,
+     66913,
+     66920,
+     66921
+    ],
+    "n_distinct_f8_tangent_profiles": 4,
+    "n_distinct_f8_two_point_profiles": 4,
+    "n_members": 4,
+    "pairwise_distinct_f8_profiles": true
+   }
+  ]
+ },
+ "f8_field": {
+  "alpha_order": 7,
+  "axioms_checked": {
+   "associative": true,
+   "commutative": true,
+   "distributive": true,
+   "frobenius_square_automorphism": true,
+   "multiplicative_identity": true,
+   "multiplicative_inverse": true,
+   "x8_identity": true
+  },
+  "definition": "GF(8) = F2[a]/(a^3+a+1); element k in 0..7 is the bit vector (k0,k1,k2) = k0 + k1*a + k2*a^2; addition = XOR",
+  "frobenius_square_is_field_automorphism": true,
+  "inv": [
+   0,
+   1,
+   5,
+   6,
+   7,
+   2,
+   3,
+   4
+  ],
+  "irreducible_checked": true,
+  "irreducible_polynomial_bits": "0b1011 (a^3+a+1); no roots in F2, degree 3",
+  "mul_table": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    3,
+    1,
+    7,
+    5
+   ],
+   [
+    0,
+    3,
+    6,
+    5,
+    7,
+    4,
+    1,
+    2
+   ],
+   [
+    0,
+    4,
+    3,
+    7,
+    6,
+    2,
+    5,
+    1
+   ],
+   [
+    0,
+    5,
+    1,
+    4,
+    2,
+    7,
+    3,
+    6
+   ],
+   [
+    0,
+    6,
+    7,
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   [
+    0,
+    7,
+    5,
+    2,
+    1,
+    6,
+    4,
+    3
+   ]
+  ],
+  "x_to_the_8_is_identity": true
+ },
+ "formula_checks": {
+  "all_lines_ok": true,
+  "all_points_ok": true,
+  "line_formula": "#1-cycles + 3*#3-cycles of cycle_type_27 (fixed lines of g^3)",
+  "point_formula": "65 + 8 * t_prefix[2]  (=(8^2+8*t3+1) with t3 = trace(g^3 on NS))",
+  "rows": [
+   {
+    "class_f2": "C11",
+    "cycle_type_27": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "expected_lines": 27,
+    "expected_points": 121,
+    "lines_ok": true,
+    "n_lines_f8": 27,
+    "n_points_f8": 121,
+    "points_ok": true,
+    "rep": 67195,
+    "t3": 7,
+    "t_prefix": [
+     -2,
+     -2,
+     7,
+     -2
+    ]
+   },
+   {
+    "class_f2": "C12",
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "expected_lines": 3,
+    "expected_points": 57,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 57,
+    "points_ok": true,
+    "rep": 67194,
+    "t3": -1,
+    "t_prefix": [
+     2,
+     -2,
+     -1,
+     -2
+    ]
+   },
+   {
+    "class_f2": "C13",
+    "cycle_type_27": [
+     12,
+     12,
+     3
+    ],
+    "expected_lines": 3,
+    "expected_points": 89,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 89,
+    "points_ok": true,
+    "rep": 70178,
+    "t3": 3,
+    "t_prefix": [
+     0,
+     2,
+     3,
+     -2
+    ]
+   },
+   {
+    "class_f2": "C13",
+    "cycle_type_27": [
+     12,
+     12,
+     3
+    ],
+    "expected_lines": 3,
+    "expected_points": 89,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 89,
+    "points_ok": true,
+    "rep": 68185,
+    "t3": 3,
+    "t_prefix": [
+     0,
+     2,
+     3,
+     -2
+    ]
+   },
+   {
+    "class_f2": "C13",
+    "cycle_type_27": [
+     12,
+     12,
+     3
+    ],
+    "expected_lines": 3,
+    "expected_points": 89,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 89,
+    "points_ok": true,
+    "rep": 68189,
+    "t3": 3,
+    "t_prefix": [
+     0,
+     2,
+     3,
+     -2
+    ]
+   },
+   {
+    "class_f2": "C13",
+    "cycle_type_27": [
+     12,
+     12,
+     3
+    ],
+    "expected_lines": 3,
+    "expected_points": 89,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 89,
+    "points_ok": true,
+    "rep": 67176,
+    "t3": 3,
+    "t_prefix": [
+     0,
+     2,
+     3,
+     -2
+    ]
+   },
+   {
+    "class_f2": "C14",
+    "cycle_type_27": [
+     9,
+     9,
+     9
+    ],
+    "expected_lines": 0,
+    "expected_points": 49,
+    "lines_ok": true,
+    "n_lines_f8": 0,
+    "n_points_f8": 49,
+    "points_ok": true,
+    "rep": 70193,
+    "t3": -2,
+    "t_prefix": [
+     1,
+     1,
+     -2,
+     1
+    ]
+   },
+   {
+    "class_f2": "C14",
+    "cycle_type_27": [
+     9,
+     9,
+     9
+    ],
+    "expected_lines": 0,
+    "expected_points": 49,
+    "lines_ok": true,
+    "n_lines_f8": 0,
+    "n_points_f8": 49,
+    "points_ok": true,
+    "rep": 72226,
+    "t3": -2,
+    "t_prefix": [
+     1,
+     1,
+     -2,
+     1
+    ]
+   },
+   {
+    "class_f2": "C15",
+    "cycle_type_27": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     1,
+     1
+    ],
+    "expected_lines": 2,
+    "expected_points": 81,
+    "lines_ok": true,
+    "n_lines_f8": 2,
+    "n_points_f8": 81,
+    "points_ok": true,
+    "rep": 69936,
+    "t3": 2,
+    "t_prefix": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "class_f2": "C15",
+    "cycle_type_27": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     1,
+     1
+    ],
+    "expected_lines": 2,
+    "expected_points": 81,
+    "lines_ok": true,
+    "n_lines_f8": 2,
+    "n_points_f8": 81,
+    "points_ok": true,
+    "rep": 73248,
+    "t3": 2,
+    "t_prefix": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "class_f2": "C16",
+    "cycle_type_27": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 15,
+    "expected_points": 105,
+    "lines_ok": true,
+    "n_lines_f8": 15,
+    "n_points_f8": 105,
+    "points_ok": true,
+    "rep": 66880,
+    "t3": 5,
+    "t_prefix": [
+     5,
+     7,
+     5,
+     7
+    ]
+   },
+   {
+    "class_f2": "C17",
+    "cycle_type_27": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 3,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 66881,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     7,
+     1,
+     7
+    ]
+   },
+   {
+    "class_f2": "C18",
+    "cycle_type_27": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 5,
+    "expected_points": 89,
+    "lines_ok": true,
+    "n_lines_f8": 5,
+    "n_points_f8": 89,
+    "points_ok": true,
+    "rep": 67920,
+    "t3": 3,
+    "t_prefix": [
+     3,
+     3,
+     3,
+     7
+    ]
+   },
+   {
+    "class_f2": "C18",
+    "cycle_type_27": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 5,
+    "expected_points": 89,
+    "lines_ok": true,
+    "n_lines_f8": 5,
+    "n_points_f8": 89,
+    "points_ok": true,
+    "rep": 66882,
+    "t3": 3,
+    "t_prefix": [
+     3,
+     3,
+     3,
+     7
+    ]
+   },
+   {
+    "class_f2": "C19",
+    "cycle_type_27": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 57,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 57,
+    "points_ok": true,
+    "rep": 66891,
+    "t3": -1,
+    "t_prefix": [
+     -1,
+     3,
+     -1,
+     7
+    ]
+   },
+   {
+    "class_f2": "C20",
+    "cycle_type_27": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 70192,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     3,
+     1,
+     -1
+    ]
+   },
+   {
+    "class_f2": "C20",
+    "cycle_type_27": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 78091,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     3,
+     1,
+     -1
+    ]
+   },
+   {
+    "class_f2": "C20",
+    "cycle_type_27": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 67928,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     3,
+     1,
+     -1
+    ]
+   },
+   {
+    "class_f2": "C20",
+    "cycle_type_27": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 68105,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     3,
+     1,
+     -1
+    ]
+   },
+   {
+    "class_f2": "C20",
+    "cycle_type_27": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 68109,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     3,
+     1,
+     -1
+    ]
+   },
+   {
+    "class_f2": "C20",
+    "cycle_type_27": [
+     8,
+     8,
+     8,
+     2,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 66904,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     3,
+     1,
+     -1
+    ]
+   },
+   {
+    "class_f2": "C21",
+    "cycle_type_27": [
+     6,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 15,
+    "expected_points": 105,
+    "lines_ok": true,
+    "n_lines_f8": 15,
+    "n_points_f8": 105,
+    "points_ok": true,
+    "rep": 69968,
+    "t3": 5,
+    "t_prefix": [
+     2,
+     4,
+     5,
+     4
+    ]
+   },
+   {
+    "class_f2": "C22",
+    "cycle_type_27": [
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "expected_lines": 15,
+    "expected_points": 105,
+    "lines_ok": true,
+    "n_lines_f8": 15,
+    "n_points_f8": 105,
+    "points_ok": true,
+    "rep": 68173,
+    "t3": 5,
+    "t_prefix": [
+     -1,
+     1,
+     5,
+     1
+    ]
+   },
+   {
+    "class_f2": "C22",
+    "cycle_type_27": [
+     6,
+     6,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "expected_lines": 15,
+    "expected_points": 105,
+    "lines_ok": true,
+    "n_lines_f8": 15,
+    "n_points_f8": 105,
+    "points_ok": true,
+    "rep": 67144,
+    "t3": 5,
+    "t_prefix": [
+     -1,
+     1,
+     5,
+     1
+    ]
+   },
+   {
+    "class_f2": "C23",
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "expected_lines": 3,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 68169,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "class_f2": "C23",
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     6,
+     3
+    ],
+    "expected_lines": 3,
+    "expected_points": 73,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 73,
+    "points_ok": true,
+    "rep": 67145,
+    "t3": 1,
+    "t_prefix": [
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "class_f2": "C24",
+    "cycle_type_27": [
+     12,
+     6,
+     4,
+     4,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 57,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 57,
+    "points_ok": true,
+    "rep": 70179,
+    "t3": -1,
+    "t_prefix": [
+     2,
+     0,
+     -1,
+     4
+    ]
+   },
+   {
+    "class_f2": "C24",
+    "cycle_type_27": [
+     12,
+     6,
+     4,
+     4,
+     1
+    ],
+    "expected_lines": 1,
+    "expected_points": 57,
+    "lines_ok": true,
+    "n_lines_f8": 1,
+    "n_points_f8": 57,
+    "points_ok": true,
+    "rep": 69969,
+    "t3": -1,
+    "t_prefix": [
+     2,
+     0,
+     -1,
+     4
+    ]
+   },
+   {
+    "class_f2": "C25",
+    "cycle_type_27": [
+     10,
+     5,
+     5,
+     5,
+     2
+    ],
+    "expected_lines": 0,
+    "expected_points": 65,
+    "lines_ok": true,
+    "n_lines_f8": 0,
+    "n_points_f8": 65,
+    "points_ok": true,
+    "rep": 73250,
+    "t3": 0,
+    "t_prefix": [
+     0,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "class_f2": "C25",
+    "cycle_type_27": [
+     10,
+     5,
+     5,
+     5,
+     2
+    ],
+    "expected_lines": 0,
+    "expected_points": 65,
+    "lines_ok": true,
+    "n_lines_f8": 0,
+    "n_points_f8": 65,
+    "points_ok": true,
+    "rep": 70162,
+    "t3": 0,
+    "t_prefix": [
+     0,
+     2,
+     0,
+     2
+    ]
+   },
+   {
+    "class_f2": "C6",
+    "cycle_type_27": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 27,
+    "expected_points": 121,
+    "lines_ok": true,
+    "n_lines_f8": 27,
+    "n_points_f8": 121,
+    "points_ok": true,
+    "rep": 66912,
+    "t3": 7,
+    "t_prefix": [
+     4,
+     4,
+     7,
+     4
+    ]
+   },
+   {
+    "class_f2": "C7",
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 3,
+    "expected_points": 57,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 57,
+    "points_ok": true,
+    "rep": 68121,
+    "t3": -1,
+    "t_prefix": [
+     2,
+     4,
+     -1,
+     4
+    ]
+   },
+   {
+    "class_f2": "C7",
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 3,
+    "expected_points": 57,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 57,
+    "points_ok": true,
+    "rep": 66920,
+    "t3": -1,
+    "t_prefix": [
+     2,
+     4,
+     -1,
+     4
+    ]
+   },
+   {
+    "class_f2": "C7",
+    "cycle_type_27": [
+     6,
+     6,
+     6,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "expected_lines": 3,
+    "expected_points": 57,
+    "lines_ok": true,
+    "n_lines_f8": 3,
+    "n_points_f8": 57,
+    "points_ok": true,
+    "rep": 66913,
+    "t3": -1,
+    "t_prefix": [
+     2,
+     4,
+     -1,
+     4
+    ]
+   },
+   {
+    "class_f2": "C8",
+    "cycle_type_27": [
+     6,
+     6,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "expected_lines": 7,
+    "expected_points": 89,
+    "lines_ok": true,
+    "n_lines_f8": 7,
+    "n_points_f8": 89,
+    "points_ok": true,
+    "rep": 68125,
+    "t3": 3,
+    "t_prefix": [
+     0,
+     4,
+     3,
+     4
+    ]
+   },
+   {
+    "class_f2": "C8",
+    "cycle_type_27": [
+     6,
+     6,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "expected_lines": 7,
+    "expected_points": 89,
+    "lines_ok": true,
+    "n_lines_f8": 7,
+    "n_points_f8": 89,
+    "points_ok": true,
+    "rep": 66921,
+    "t3": 3,
+    "t_prefix": [
+     0,
+     4,
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ "frobenius_partition": {
+  "class_f2_to_class_f8": {
+   "C11": "C1",
+   "C12": "C3",
+   "C13": "C4",
+   "C14": "C11",
+   "C15": "C15",
+   "C16": "C16",
+   "C17": "C17",
+   "C18": "C18",
+   "C19": "C19",
+   "C20": "C20",
+   "C21": "C16",
+   "C22": "C16",
+   "C23": "C17",
+   "C24": "C19",
+   "C25": "C25",
+   "C6": "C1",
+   "C7": "C3",
+   "C8": "C2"
+  },
+  "class_to_reps": {
+   "C1": [
+    66912,
+    67195
+   ],
+   "C11": [
+    70193,
+    72226
+   ],
+   "C15": [
+    69936,
+    73248
+   ],
+   "C16": [
+    66880,
+    67144,
+    68173,
+    69968
+   ],
+   "C17": [
+    66881,
+    67145,
+    68169
+   ],
+   "C18": [
+    66882,
+    67920
+   ],
+   "C19": [
+    66891,
+    69969,
+    70179
+   ],
+   "C2": [
+    66921,
+    68125
+   ],
+   "C20": [
+    66904,
+    67928,
+    68105,
+    68109,
+    70192,
+    78091
+   ],
+   "C25": [
+    70162,
+    73250
+   ],
+   "C3": [
+    66913,
+    66920,
+    67194,
+    68121
+   ],
+   "C4": [
+    67176,
+    68185,
+    68189,
+    70178
+   ]
+  },
+  "copy_of_reported_class_to_reps": {
+   "C1": [
+    66912,
+    67195
+   ],
+   "C11": [
+    70193,
+    72226
+   ],
+   "C15": [
+    69936,
+    73248
+   ],
+   "C16": [
+    66880,
+    67144,
+    68173,
+    69968
+   ],
+   "C17": [
+    66881,
+    67145,
+    68169
+   ],
+   "C18": [
+    66882,
+    67920
+   ],
+   "C19": [
+    66891,
+    69969,
+    70179
+   ],
+   "C2": [
+    66921,
+    68125
+   ],
+   "C20": [
+    66904,
+    67928,
+    68105,
+    68109,
+    70192,
+    78091
+   ],
+   "C25": [
+    70162,
+    73250
+   ],
+   "C3": [
+    66913,
+    66920,
+    67194,
+    68121
+   ],
+   "C4": [
+    67176,
+    68185,
+    68189,
+    70178
+   ]
+  },
+  "cube_cycle_and_trace_checks": [
+   {
+    "class_f2": "C6",
+    "class_f8": "C1",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C7",
+    "class_f8": "C3",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C8",
+    "class_f8": "C2",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C11",
+    "class_f8": "C1",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C12",
+    "class_f8": "C3",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C13",
+    "class_f8": "C4",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C14",
+    "class_f8": "C11",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C15",
+    "class_f8": "C15",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C16",
+    "class_f8": "C16",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C17",
+    "class_f8": "C17",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C18",
+    "class_f8": "C18",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C19",
+    "class_f8": "C19",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C20",
+    "class_f8": "C20",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C21",
+    "class_f8": "C16",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C22",
+    "class_f8": "C16",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C23",
+    "class_f8": "C17",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C24",
+    "class_f8": "C19",
+    "cycle_ok": true,
+    "trace_ok": true
+   },
+   {
+    "class_f2": "C25",
+    "class_f8": "C25",
+    "cycle_ok": true,
+    "trace_ok": true
+   }
+  ],
+  "matches_reported": true,
+  "n_classes": 12,
+  "present_f2_classes": [
+   "C6",
+   "C7",
+   "C8",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C25"
+  ],
+  "size_histogram": {
+   "2": 6,
+   "3": 2,
+   "4": 3,
+   "6": 1
+  },
+  "sizes": {
+   "C1": 2,
+   "C11": 2,
+   "C15": 2,
+   "C16": 4,
+   "C17": 3,
+   "C18": 2,
+   "C19": 3,
+   "C2": 2,
+   "C20": 6,
+   "C25": 2,
+   "C3": 4,
+   "C4": 4
+  },
+  "source": "class_power_map.json power['3'] applied to the 36 F2-isomorphism classes"
+ },
+ "generated_from": {
+  "class_power_map.json": "power['3'] (F8 Frobenius = g^3)",
+  "f2_isomorphism_classes.json": "36 F2-isomorphism orbits (rep, class, aut_order)",
+  "f4_isomorphism_classes.json": "9 F4-merged groups for the F4 comparison",
+  "f8_base_change_geometry.json": "reported round-5 rows and summary",
+  "field_spectrum.json": "per_class t_prefix[2] and cycle_type_27 (formula checks)"
+ },
+ "histograms": {
+  "f8_eckardt_histogram": {
+   "0": 18,
+   "1": 11,
+   "13": 2,
+   "15": 3,
+   "2": 1,
+   "3": 1
+  },
+  "f8_lines_histogram": {
+   "0": 4,
+   "1": 9,
+   "15": 4,
+   "2": 2,
+   "27": 2,
+   "3": 11,
+   "5": 2,
+   "7": 2
+  },
+  "orbits_with_15_f8_lines": [
+   66880,
+   67144,
+   68173,
+   69968
+  ],
+  "orbits_with_27_f8_lines": [
+   66912,
+   67195
+  ],
+  "orbits_with_27_f8_lines_eckardt": [
+   13,
+   13
+  ]
+ },
+ "named_examples": {
+  "66880": {
+   "class_f2": "C16",
+   "class_f8": "C16",
+   "n_eckardt_f8": 15,
+   "n_lines_f8": 15,
+   "n_points_f8": 105,
+   "tangent_profile_f8": [
+    [
+     1,
+     17,
+     90
+    ],
+    [
+     3,
+     25,
+     15
+    ]
+   ]
+  },
+  "66912": {
+   "class_f2": "C6",
+   "class_f8": "C1",
+   "n_eckardt_f8": 13,
+   "n_lines_f8": 27,
+   "n_points_f8": 121,
+   "tangent_profile_f8": [
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     24,
+     96
+    ],
+    [
+     3,
+     25,
+     13
+    ]
+   ]
+  },
+  "66913": {
+   "class_f2": "C7",
+   "class_f8": "C3",
+   "n_points_f8": 57,
+   "tangent_profile_f8": [
+    [
+     0,
+     10,
+     32
+    ],
+    [
+     1,
+     9,
+     12
+    ],
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ]
+  }
+ },
+ "pg38": {
+  "construction": "points: first nonzero projective coordinate = 1; lines: row spaces of all RREF 2x4 matrices over F8 (6 pivot pairs; 4096+512+64+64+8+1 = 4745)",
+  "incidence_total": 42705,
+  "lines_through_each_point": [
+   73
+  ],
+  "n_lines": 4745,
+  "n_point_pairs": 170820,
+  "n_points": 585,
+  "points_per_line": [
+   9
+  ],
+  "unique_line_through_each_pair_of_points": true
+ },
+ "recomputed_rows": [
+  {
+   "aut_f2": 24,
+   "class_f2": "C11",
+   "class_f8": "C1",
+   "n_eckardt_f8": 13,
+   "n_lines_f8": 27,
+   "n_points_f8": 121,
+   "rep": 67195,
+   "tangent_profile_f8": [
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     24,
+     96
+    ],
+    [
+     3,
+     25,
+     13
+    ]
+   ],
+   "two_point_profile_f8": {
+    "1": 96,
+    "2": 576,
+    "24": 192,
+    "3": 10272,
+    "9": 3384
+   }
+  },
+  {
+   "aut_f2": 24,
+   "class_f2": "C12",
+   "class_f8": "C3",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 57,
+   "rep": 67194,
+   "tangent_profile_f8": [
+    [
+     0,
+     10,
+     32
+    ],
+    [
+     1,
+     9,
+     12
+    ],
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "1": 1344,
+    "2": 576,
+    "3": 1056,
+    "9": 216
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C13",
+   "class_f8": "C4",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 3,
+   "n_points_f8": 89,
+   "rep": 70178,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     25
+    ],
+    [
+     0,
+     9,
+     6
+    ],
+    [
+     0,
+     10,
+     34
+    ],
+    [
+     1,
+     16,
+     18
+    ],
+    [
+     1,
+     17,
+     3
+    ],
+    [
+     3,
+     24,
+     3
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1572,
+    "1": 3068,
+    "16": 18,
+    "2": 1956,
+    "24": 6,
+    "3": 978,
+    "9": 234
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C13",
+   "class_f8": "C4",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 89,
+   "rep": 68185,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     25
+    ],
+    [
+     0,
+     9,
+     3
+    ],
+    [
+     0,
+     10,
+     36
+    ],
+    [
+     1,
+     16,
+     24
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1572,
+    "1": 3254,
+    "16": 24,
+    "2": 2024,
+    "3": 766,
+    "9": 192
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C13",
+   "class_f8": "C4",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 89,
+   "rep": 68189,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     20
+    ],
+    [
+     0,
+     9,
+     13
+    ],
+    [
+     0,
+     10,
+     31
+    ],
+    [
+     1,
+     16,
+     24
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1524,
+    "1": 3056,
+    "16": 24,
+    "2": 2126,
+    "3": 910,
+    "9": 192
+   }
+  },
+  {
+   "aut_f2": 4,
+   "class_f2": "C13",
+   "class_f8": "C4",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 89,
+   "rep": 67176,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     16
+    ],
+    [
+     0,
+     10,
+     48
+    ],
+    [
+     1,
+     17,
+     24
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 864,
+    "1": 3056,
+    "2": 2208,
+    "3": 1488,
+    "9": 216
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C14",
+   "class_f8": "C11",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 0,
+   "n_points_f8": 49,
+   "rep": 70193,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     30
+    ],
+    [
+     0,
+     9,
+     9
+    ],
+    [
+     0,
+     10,
+     10
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 282,
+    "1": 882,
+    "2": 834,
+    "3": 354
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C14",
+   "class_f8": "C11",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 0,
+   "n_points_f8": 49,
+   "rep": 72226,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     28
+    ],
+    [
+     0,
+     9,
+     4
+    ],
+    [
+     0,
+     10,
+     17
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 318,
+    "1": 782,
+    "2": 928,
+    "3": 324
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C15",
+   "class_f8": "C15",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 2,
+   "n_points_f8": 81,
+   "rep": 69936,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     24
+    ],
+    [
+     0,
+     9,
+     7
+    ],
+    [
+     0,
+     10,
+     32
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     17,
+     10
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1176,
+    "1": 2286,
+    "16": 8,
+    "2": 1868,
+    "3": 1006,
+    "9": 136
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C15",
+   "class_f8": "C15",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 2,
+   "n_points_f8": 81,
+   "rep": 73248,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     27
+    ],
+    [
+     0,
+     9,
+     2
+    ],
+    [
+     0,
+     10,
+     34
+    ],
+    [
+     1,
+     16,
+     16
+    ],
+    [
+     1,
+     17,
+     2
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1290,
+    "1": 2642,
+    "16": 16,
+    "2": 1698,
+    "3": 706,
+    "9": 128
+   }
+  },
+  {
+   "aut_f2": 720,
+   "class_f2": "C16",
+   "class_f8": "C16",
+   "n_eckardt_f8": 15,
+   "n_lines_f8": 15,
+   "n_points_f8": 105,
+   "rep": 66880,
+   "tangent_profile_f8": [
+    [
+     1,
+     17,
+     90
+    ],
+    [
+     3,
+     25,
+     15
+    ]
+   ],
+   "two_point_profile_f8": {
+    "1": 2160,
+    "2": 1440,
+    "3": 6240,
+    "9": 1080
+   }
+  },
+  {
+   "aut_f2": 48,
+   "class_f2": "C17",
+   "class_f8": "C17",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 73,
+   "rep": 66881,
+   "tangent_profile_f8": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    [
+     1,
+     17,
+     18
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 864,
+    "1": 2064,
+    "2": 960,
+    "3": 1152,
+    "9": 216
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C18",
+   "class_f8": "C18",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 5,
+   "n_points_f8": 89,
+   "rep": 67920,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     15
+    ],
+    [
+     0,
+     9,
+     6
+    ],
+    [
+     0,
+     10,
+     27
+    ],
+    [
+     1,
+     10,
+     1
+    ],
+    [
+     1,
+     16,
+     26
+    ],
+    [
+     1,
+     17,
+     10
+    ],
+    [
+     3,
+     24,
+     3
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 744,
+    "1": 2846,
+    "16": 26,
+    "2": 2088,
+    "24": 6,
+    "3": 1732,
+    "9": 390
+   }
+  },
+  {
+   "aut_f2": 16,
+   "class_f2": "C18",
+   "class_f8": "C18",
+   "n_eckardt_f8": 2,
+   "n_lines_f8": 5,
+   "n_points_f8": 89,
+   "rep": 66882,
+   "tangent_profile_f8": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     17,
+     38
+    ],
+    [
+     3,
+     25,
+     2
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 864,
+    "1": 3360,
+    "2": 1280,
+    "3": 1968,
+    "9": 360
+   }
+  },
+  {
+   "aut_f2": 48,
+   "class_f2": "C19",
+   "class_f8": "C19",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 57,
+   "rep": 66891,
+   "tangent_profile_f8": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     3
+    ],
+    [
+     1,
+     17,
+     6
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 864,
+    "1": 672,
+    "2": 768,
+    "3": 816,
+    "9": 72
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C20",
+   "class_f8": "C20",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 73,
+   "rep": 70192,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     28
+    ],
+    [
+     0,
+     9,
+     8
+    ],
+    [
+     0,
+     10,
+     27
+    ],
+    [
+     1,
+     10,
+     1
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     17,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1176,
+    "1": 1978,
+    "16": 8,
+    "2": 1512,
+    "3": 500,
+    "9": 82
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C20",
+   "class_f8": "C20",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 73,
+   "rep": 78091,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     30
+    ],
+    [
+     0,
+     9,
+     13
+    ],
+    [
+     0,
+     10,
+     20
+    ],
+    [
+     1,
+     10,
+     1
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     17,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1116,
+    "1": 1972,
+    "16": 8,
+    "2": 1526,
+    "3": 552,
+    "9": 82
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C20",
+   "class_f8": "C20",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 73,
+   "rep": 67928,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     28
+    ],
+    [
+     0,
+     9,
+     8
+    ],
+    [
+     0,
+     10,
+     28
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     17,
+     8
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1056,
+    "1": 1964,
+    "2": 1424,
+    "3": 740,
+    "9": 72
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C20",
+   "class_f8": "C20",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 73,
+   "rep": 68105,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     22
+    ],
+    [
+     0,
+     9,
+     3
+    ],
+    [
+     0,
+     10,
+     39
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     16,
+     8
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1176,
+    "1": 1998,
+    "16": 8,
+    "2": 1526,
+    "3": 484,
+    "9": 64
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C20",
+   "class_f8": "C20",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 73,
+   "rep": 68109,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     17
+    ],
+    [
+     0,
+     9,
+     13
+    ],
+    [
+     0,
+     10,
+     34
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     16,
+     8
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 966,
+    "1": 1934,
+    "16": 8,
+    "2": 1654,
+    "3": 630,
+    "9": 64
+   }
+  },
+  {
+   "aut_f2": 4,
+   "class_f2": "C20",
+   "class_f8": "C20",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 73,
+   "rep": 66904,
+   "tangent_profile_f8": [
+    [
+     0,
+     9,
+     64
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     17,
+     8
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1152,
+    "1": 2432,
+    "2": 1024,
+    "3": 576,
+    "9": 72
+   }
+  },
+  {
+   "aut_f2": 18,
+   "class_f2": "C21",
+   "class_f8": "C16",
+   "n_eckardt_f8": 15,
+   "n_lines_f8": 15,
+   "n_points_f8": 105,
+   "rep": 69968,
+   "tangent_profile_f8": [
+    [
+     1,
+     17,
+     90
+    ],
+    [
+     3,
+     25,
+     15
+    ]
+   ],
+   "two_point_profile_f8": {
+    "1": 2160,
+    "2": 1440,
+    "3": 6240,
+    "9": 1080
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C22",
+   "class_f8": "C16",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 15,
+   "n_points_f8": 105,
+   "rep": 68173,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     1
+    ],
+    [
+     0,
+     9,
+     1
+    ],
+    [
+     0,
+     10,
+     12
+    ],
+    [
+     1,
+     16,
+     36
+    ],
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     24,
+     42
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 90,
+    "1": 1438,
+    "16": 36,
+    "2": 2210,
+    "24": 84,
+    "3": 5436,
+    "9": 1626
+   }
+  },
+  {
+   "aut_f2": 18,
+   "class_f2": "C22",
+   "class_f8": "C16",
+   "n_eckardt_f8": 15,
+   "n_lines_f8": 15,
+   "n_points_f8": 105,
+   "rep": 67144,
+   "tangent_profile_f8": [
+    [
+     1,
+     17,
+     90
+    ],
+    [
+     3,
+     25,
+     15
+    ]
+   ],
+   "two_point_profile_f8": {
+    "1": 2160,
+    "2": 1440,
+    "3": 6240,
+    "9": 1080
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C23",
+   "class_f8": "C17",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 73,
+   "rep": 68169,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     12
+    ],
+    [
+     0,
+     9,
+     3
+    ],
+    [
+     0,
+     10,
+     27
+    ],
+    [
+     1,
+     10,
+     6
+    ],
+    [
+     1,
+     16,
+     24
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 528,
+    "1": 2018,
+    "16": 24,
+    "2": 1598,
+    "3": 782,
+    "9": 306
+   }
+  },
+  {
+   "aut_f2": 6,
+   "class_f2": "C23",
+   "class_f8": "C17",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 73,
+   "rep": 67145,
+   "tangent_profile_f8": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    [
+     1,
+     17,
+     18
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 864,
+    "1": 2064,
+    "2": 960,
+    "3": 1152,
+    "9": 216
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C24",
+   "class_f8": "C19",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 57,
+   "rep": 70179,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     28
+    ],
+    [
+     0,
+     9,
+     8
+    ],
+    [
+     0,
+     10,
+     9
+    ],
+    [
+     1,
+     10,
+     3
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     17,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 438,
+    "1": 1070,
+    "16": 8,
+    "2": 1042,
+    "3": 510,
+    "9": 124
+   }
+  },
+  {
+   "aut_f2": 6,
+   "class_f2": "C24",
+   "class_f8": "C19",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 1,
+   "n_points_f8": 57,
+   "rep": 69969,
+   "tangent_profile_f8": [
+    [
+     0,
+     9,
+     48
+    ],
+    [
+     1,
+     9,
+     3
+    ],
+    [
+     1,
+     17,
+     6
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 864,
+    "1": 672,
+    "2": 768,
+    "3": 816,
+    "9": 72
+   }
+  },
+  {
+   "aut_f2": 1,
+   "class_f2": "C25",
+   "class_f8": "C25",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 0,
+   "n_points_f8": 65,
+   "rep": 73250,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     30
+    ],
+    [
+     0,
+     9,
+     14
+    ],
+    [
+     0,
+     10,
+     21
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 918,
+    "1": 1634,
+    "2": 1192,
+    "3": 416
+   }
+  },
+  {
+   "aut_f2": 5,
+   "class_f2": "C25",
+   "class_f8": "C25",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 0,
+   "n_points_f8": 65,
+   "rep": 70162,
+   "tangent_profile_f8": [
+    [
+     0,
+     9,
+     65
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 1170,
+    "1": 1690,
+    "2": 910,
+    "3": 390
+   }
+  },
+  {
+   "aut_f2": 12,
+   "class_f2": "C6",
+   "class_f8": "C1",
+   "n_eckardt_f8": 13,
+   "n_lines_f8": 27,
+   "n_points_f8": 121,
+   "rep": 66912,
+   "tangent_profile_f8": [
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     24,
+     96
+    ],
+    [
+     3,
+     25,
+     13
+    ]
+   ],
+   "two_point_profile_f8": {
+    "1": 96,
+    "2": 576,
+    "24": 192,
+    "3": 10272,
+    "9": 3384
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C7",
+   "class_f8": "C3",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 3,
+   "n_points_f8": 57,
+   "rep": 68121,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     15
+    ],
+    [
+     0,
+     9,
+     1
+    ],
+    [
+     0,
+     10,
+     6
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     10,
+     11
+    ],
+    [
+     1,
+     16,
+     18
+    ],
+    [
+     1,
+     17,
+     2
+    ],
+    [
+     3,
+     24,
+     3
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 84,
+    "1": 1168,
+    "16": 18,
+    "2": 754,
+    "24": 6,
+    "3": 678,
+    "9": 484
+   }
+  },
+  {
+   "aut_f2": 4,
+   "class_f2": "C7",
+   "class_f8": "C3",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 57,
+   "rep": 66920,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     24
+    ],
+    [
+     1,
+     9,
+     4
+    ],
+    [
+     1,
+     10,
+     8
+    ],
+    [
+     1,
+     16,
+     16
+    ],
+    [
+     1,
+     17,
+     4
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 96,
+    "1": 1432,
+    "16": 16,
+    "2": 704,
+    "3": 576,
+    "9": 368
+   }
+  },
+  {
+   "aut_f2": 12,
+   "class_f2": "C7",
+   "class_f8": "C3",
+   "n_eckardt_f8": 1,
+   "n_lines_f8": 3,
+   "n_points_f8": 57,
+   "rep": 66913,
+   "tangent_profile_f8": [
+    [
+     0,
+     10,
+     32
+    ],
+    [
+     1,
+     9,
+     12
+    ],
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     3,
+     25,
+     1
+    ]
+   ],
+   "two_point_profile_f8": {
+    "1": 1344,
+    "2": 576,
+    "3": 1056,
+    "9": 216
+   }
+  },
+  {
+   "aut_f2": 2,
+   "class_f2": "C8",
+   "class_f8": "C2",
+   "n_eckardt_f8": 0,
+   "n_lines_f8": 7,
+   "n_points_f8": 89,
+   "rep": 68125,
+   "tangent_profile_f8": [
+    [
+     0,
+     9,
+     7
+    ],
+    [
+     0,
+     10,
+     27
+    ],
+    [
+     1,
+     9,
+     1
+    ],
+    [
+     1,
+     10,
+     1
+    ],
+    [
+     1,
+     16,
+     38
+    ],
+    [
+     1,
+     17,
+     6
+    ],
+    [
+     3,
+     24,
+     9
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 420,
+    "1": 2198,
+    "16": 38,
+    "2": 2064,
+    "24": 18,
+    "3": 2490,
+    "9": 604
+   }
+  },
+  {
+   "aut_f2": 4,
+   "class_f2": "C8",
+   "class_f8": "C2",
+   "n_eckardt_f8": 3,
+   "n_lines_f8": 7,
+   "n_points_f8": 89,
+   "rep": 66921,
+   "tangent_profile_f8": [
+    [
+     0,
+     8,
+     8
+    ],
+    [
+     0,
+     10,
+     24
+    ],
+    [
+     1,
+     9,
+     2
+    ],
+    [
+     1,
+     16,
+     48
+    ],
+    [
+     1,
+     17,
+     4
+    ],
+    [
+     3,
+     25,
+     3
+    ]
+   ],
+   "two_point_profile_f8": {
+    "0": 288,
+    "1": 2848,
+    "16": 48,
+    "2": 2368,
+    "3": 1824,
+    "9": 456
+   }
+  }
+ ],
+ "reported_claims_cross_check": {
+  "12_f8_frobenius_classes_sizes_match": true,
+  "30_distinct_f8_tangent_profiles": true,
+  "36_recomputed_rows": true,
+  "all_9_f4_merged_groups_split_at_f8": true,
+  "f4_merge_pairs_disjoint_from_f8_collision_pairs": true,
+  "f8_eckardt_histogram_match": true,
+  "f8_lines_histogram_match": true,
+  "five_f8_profile_collision_groups_match": true,
+  "lines_eq_1_plus_3_cycles_all_36": true,
+  "only_66912_67195_have_27_lines_13_eckardt": true,
+  "pg38_585_points_4745_lines": true,
+  "points_eq_65_plus_8_t3_all_36": true,
+  "reported_checks_all_true": true,
+  "two_point_30_and_same_partition": true
+ },
+ "script": "verify_f8_geometry.py",
+ "summary": {
+  "all_checks_passed": true,
+  "all_supplementary_checks_passed": true,
+  "failed_checks": [],
+  "n_checks": 69,
+  "n_failed": 0,
+  "n_supplementary_checks": 5,
+  "n_supplementary_failed": 0,
+  "supplementary_failed_checks": [],
+  "verdict": "All independently recomputed checks agree with the round-5 F8 claims; no discrepancy found."
+ },
+ "supplementary_checks": [
+  {
+   "detail": "12 F8-Frobenius classes with the member lists stated in the brief; sizes 2x6, 3x2, 4x3, 6x1",
+   "name": "frobenius.claimed_sizes_and_member_lists_match",
+   "ok": true
+  },
+  {
+   "detail": "F8' = F2[b]/(b^3+b^2+1): field axioms, b order 7, x^8=x",
+   "name": "alt_model.field_is_F8",
+   "ok": true
+  },
+  {
+   "detail": "phi: F8' -> F8, b -> 3 (3^3+3^2+1=0 in F2[a]/(a^3+a+1)); phi is a field isomorphism (checked on all pairs)",
+   "name": "alt_model.isomorphism_to_primary_field",
+   "ok": true
+  },
+  {
+   "detail": "coordinatewise phi maps the alt 4745 lines bijectively onto the primary line set",
+   "name": "alt_model.4745_line_set_is_phi_image_of_primary",
+   "ok": true
+  },
+  {
+   "detail": "0 mismatches over 36 reps x 5 fields (points, lines, Eckardt, tangent, 2-point)",
+   "name": "alt_model.all_36_rows_match_primary_model",
+   "ok": true
+  }
+ ],
+ "tangent_profile_analysis": {
+  "collision_groups": [
+   [
+    66881,
+    67145
+   ],
+   [
+    66891,
+    69969
+   ],
+   [
+    66912,
+    67195
+   ],
+   [
+    66913,
+    67194
+   ],
+   [
+    66880,
+    67144,
+    69968
+   ]
+  ],
+  "matches_lead_list": true,
+  "matches_reported": true,
+  "n_distinct": 30,
+  "sizes_histogram": {
+   "1": 25,
+   "2": 4,
+   "3": 1
+  }
+ },
+ "title": "Independent verification of the F2 -> F8 base change (round 5, K2954): 12 F8-Frobenius classes, 30 F8 tangent profiles, F8 geometry, F4 comparison",
+ "total_seconds": 1.49,
+ "two_point_invariant": {
+  "collision_groups": [
+   [
+    66881,
+    67145
+   ],
+   [
+    66891,
+    69969
+   ],
+   [
+    66912,
+    67195
+   ],
+   [
+    66913,
+    67194
+   ],
+   [
+    66880,
+    67144,
+    69968
+   ]
+  ],
+  "definition": "multiset over ordered pairs (P,Q), P != Q, of |X(F8) cap T_P X cap T_Q X| via local bit masks",
+  "matches_reported_flags": true,
+  "n_distinct": 30,
+  "refines_tangent_profile": false,
+  "same_partition_as_tangent": true
+ }
+}

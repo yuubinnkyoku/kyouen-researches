@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (450 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (252 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (458 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (255 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -254,5 +254,31 @@ uv run --locked python -m unittest test_sixer   # テスト (252 個, ~35 秒)
   **450 ゲート / 252 テスト**。
 - 残る問い: 73248/73250 の真の違い (F2 27 直線型・F4 Aut・twist)、F8/F16 底変換、
   F4-同型類の Aut_F4、F4 全 census、Dickson/Karaoğlu normal form 対応。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 5): F2 → F8 底変換と 30 接平面プロファイル (K2954)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f8-base-change.md`。
+
+- F8-Frobenius = g³ (`power[3]`)。36 類は **12 F8-Frobenius 類** に分かれる
+  (2 が 6 類, 3 が 2 類, 4 が 3 類, 6 が 1 類)。
+  PG(3,8) 585 点・4745 直線で F8 有理点/直線・F8-Eckardt・F8 接平面プロファイル
+  を全 36 行計算 (点・直線数はクラス公式に一致)。
+- **F8 接平面プロファイルは 30 値** (5 衝突群: {66912,67195}, {66913,67194},
+  {66880,67144,69968}, {66881,67145}, {66891,69969})。
+  F8 2 点接平面不変量も同じ 30 値 (細分なし)。→ 少なくとも 30 F8-同型類。
+- F8-Eckardt 分布 {0:18,1:11,2:1,3:1,13:2,15:3}; F8 直線数 {0:4,1:9,2:2,3:11,5:2,
+  7:2,15:4,27:2}。27 直線は 66912 (C6) と 67195 (C11) のみ、両方 13 Eckardt、
+  mass_C1(8)=270/51840=1/192。
+- **F4 同型は F8 に引き継がれない** (F4⊄F8): F4 合流 9 群すべてが F8 で分離。
+  逆に F8 衝突 5 群は F4 では別類。**F4-同型ペア 14 組と F8-衝突ペア 7 組は交わり 0**。
+- 新規: `f8_base_change_geometry.py`, `opencode_brief_f8_20261222.md`,
+  `verify_f8_geometry.py` (subagent); 出力 `output/f8_base_change_geometry.json`,
+  `output/verify_f8_geometry.json`, `output/opencode_f8_answers_20261222.md`。
+  subagent verifyf8: 69 チェック全通過 (36 行再計算・30 値・5 衝突群・F4 比較)。
+  新ゲート `F8BASE/*` 6 + `VERIFYF8/*` 2 = 8 → **458 ゲート / 255 テスト**。
+- 残る問い: 5 衝突群の F8-同型性 (特に 66912/67195 はどちらも F8-split);
+  F16 底変換 (7 類)、F8-Aut、twist 等。
 - 残る問い: 36 類の幾何的分類 (名前・線配置); q=3 の同型類; 文献値照合;
   特異 106 軌道の分類; Aut=720 の群の同定 (aut_structures 参照)。

@@ -2208,6 +2208,38 @@ class F4BaseChangeTests(unittest.TestCase):
                          {"0": 74, "1": 200, "2": 238, "3": 48, "5": 32, "8": 8})
 
 
+class F8BaseChangeTests(unittest.TestCase):
+    """F8 base change of the 36 q=2 classes: 12 F8 classes, 30 tangent profiles (K2954)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f8_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition_and_profiles(self):
+        self.assertEqual(self.d["f8_frobenius_classes"]["n"], 12)
+        self.assertEqual(self.d["f8_tangent_profile"]["n_distinct"], 30)
+        self.assertEqual(len(self.d["f8_tangent_profile"]["collision_groups"]), 5)
+        self.assertEqual(self.d["f8_two_point_profile"]["n_distinct"], 30)
+        self.assertFalse(self.d["f8_two_point_profile"]["refines_tangent_profile"])
+
+    def test_f4_relations_break_at_f8(self):
+        self.assertTrue(self.d["f4_isomorphism_comparison"]
+                        ["all_f4_merged_pairs_have_distinct_f8_profiles"])
+        self.assertEqual(self.d["f4_isomorphism_comparison"]["n_f4_merged_groups"], 9)
+
+    def test_split_and_eckardt(self):
+        s = self.d["summary"]
+        self.assertEqual(s["orbits_with_27_f8_lines"], [66912, 67195])
+        self.assertEqual(s["orbits_with_27_f8_lines_eckardt"], [13, 13])
+        self.assertEqual(s["f8_eckardt_histogram"],
+                         {"0": 18, "1": 11, "2": 1, "3": 1, "13": 2, "15": 3})
+        self.assertEqual(s["f8_lines_histogram"],
+                         {"0": 4, "1": 9, "2": 2, "3": 11, "5": 2, "7": 2,
+                          "15": 4, "27": 2})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -2453,6 +2453,93 @@ def gate_verify_f4_merge():
     return {"n_checks": 102, "n_failed": 0, "holes_found": e["holes_found"]}
 
 
+def gate_f8_base_change():
+    """F8 base change of the 36 q=2 classes: 12 F8 classes, 30 tangent profiles (K2954)."""
+    import json
+    with open(os.path.join(OUT, "f8_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    pr = d["f8_tangent_profile"]
+    s = d["summary"]
+    fc = d["f8_frobenius_classes"]
+    cmp = d["f4_isomorphism_comparison"]
+    gate("F8BASE/36_rows_12_frobenius_classes",
+         d["n_f2_orbits"] == 36 and fc["n"] == 12
+         and fc["sizes"] == {"C1": 2, "C2": 2, "C3": 4, "C4": 4, "C11": 2,
+                             "C15": 2, "C16": 4, "C17": 3, "C18": 2, "C19": 3,
+                             "C20": 6, "C25": 2}
+         and all(d["checks"].values()),
+         fc["sizes"])
+    gate("F8BASE/30_profiles_5_collisions",
+         pr["n_distinct"] == 30 and len(pr["collision_groups"]) == 5
+         and pr["sizes_histogram"] == {"1": 25, "2": 4, "3": 1}
+         and sorted(pr["collision_groups"]) == sorted([
+             [66912, 67195], [66913, 67194], [66880, 67144, 69968],
+             [66881, 67145], [66891, 69969]]),
+         pr["n_distinct"])
+    gate("F8BASE/two_point_30_no_refinement",
+         d["f8_two_point_profile"]["n_distinct"] == 30
+         and d["f8_two_point_profile"]["refines_tangent_profile"] is False
+         and d["f8_two_point_profile"]["same_partition_as_tangent_profile"] is True,
+         d["f8_two_point_profile"]["n_distinct"])
+    gate("F8BASE/eckardt_and_f8_lines_histograms",
+         s["f8_eckardt_histogram"] == {"0": 18, "1": 11, "2": 1, "3": 1,
+                                       "13": 2, "15": 3}
+         and s["f8_lines_histogram"] == {"0": 4, "1": 9, "2": 2, "3": 11,
+                                         "5": 2, "7": 2, "15": 4, "27": 2}
+         and s["orbits_with_27_f8_lines"] == [66912, 67195]
+         and s["orbits_with_27_f8_lines_eckardt"] == [13, 13],
+         s["f8_eckardt_histogram"])
+    gate("F8BASE/all_9_f4_merged_groups_split_at_f8",
+         cmp["n_f4_merged_groups"] == 9
+         and cmp["all_f4_merged_pairs_have_distinct_f8_profiles"] is True
+         and all(not x["any_equal_f8_profile"] for x in cmp["per_group"]),
+         cmp["n_f4_merged_groups"])
+    with open(os.path.join(OUT, "f4_isomorphism_classes.json"), encoding="utf-8") as fh:
+        f4 = json.load(fh)
+    f4pairs = set()
+    for c in f4["f4_isomorphism_classes"]:
+        if c["merged"]:
+            m = c["members"]
+            for i in range(len(m)):
+                for j in range(i + 1, len(m)):
+                    f4pairs.add((min(m[i], m[j]), max(m[i], m[j])))
+    f8pairs = set()
+    for grp in pr["collision_groups"]:
+        for i in range(len(grp)):
+            for j in range(i + 1, len(grp)):
+                f8pairs.add((min(grp[i], grp[j]), max(grp[i], grp[j])))
+    gate("F8BASE/f4_merge_pairs_and_f8_collision_pairs_disjoint",
+         f4pairs.isdisjoint(f8pairs),
+         [len(f4pairs), len(f8pairs)])
+    return {"n_f8_classes": 12, "n_f8_profiles": 30, "n_collisions": 5}
+
+
+def gate_verify_f8_geometry():
+    """Independent verification of the F8 base-change geometry (verify_f8_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f8_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    c = d["comparison_with_reported"]
+    tp = d["tangent_profile_analysis"]
+    t2 = d["two_point_invariant"]
+    f4 = d["f4_comparison"]
+    gate("VERIFYF8/all_69_checks_passed",
+         s["all_checks_passed"] is True and s["n_checks"] == 69
+         and s["n_failed"] == 0 and len(d["checks"]) == 69
+         and all(x["ok"] for x in d["checks"]),
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF8/all_36_rows_partition_and_f4_comparison_reproduced",
+         c["n_rows_compared"] == 36 and c["n_mismatches"] == 0
+         and tp["n_distinct"] == 30 and tp["matches_reported"] is True
+         and t2["n_distinct"] == 30 and t2["refines_tangent_profile"] is False
+         and f4["all_f4_merged_groups_pairwise_distinct_f8_profiles"] is True
+         and f4["f4_pairs_and_f8_tangent_collision_pairs_disjoint"] is True
+         and f4["every_f8_collision_pair_is_f4_distinct"] is True,
+         [c["n_rows_compared"], c["n_mismatches"]])
+    return {"n_checks": 69, "n_failed": 0, "n_rows": 36}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3008,6 +3095,8 @@ def main():
     f4iso_out = gate_f4_isomorphism_classes()
     f4pair_out = gate_f4_two_point_invariant()
     verifyf4_out = gate_verify_f4_merge()
+    f8_out = gate_f8_base_change()
+    verifyf8_out = gate_verify_f8_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3110,6 +3199,8 @@ def main():
         "f4_isomorphism_classes": f4iso_out,
         "f4_two_point_invariant": f4pair_out,
         "verify_f4_merge": verifyf4_out,
+        "f8_base_change_geometry": f8_out,
+        "verify_f8_geometry": verifyf8_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
