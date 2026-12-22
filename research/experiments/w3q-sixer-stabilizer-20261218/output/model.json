@@ -1225,6 +1225,11 @@
    0.071
   ]
  },
+ "fast_count": {
+  "match_all": true,
+  "q64_new_s": 0.16,
+  "q64_old_s": 69.63
+ },
  "final_witnesses": {
   "f3_4_2": {
    "counts": {
@@ -4400,10 +4405,124 @@
    },
    "gate": "Q11SIX/combined6_homogeneity_35.26_df30",
    "ok": true
+  },
+  {
+   "detail": {
+    "16": [
+     305,
+     305
+    ],
+    "25": [
+     701,
+     701
+    ],
+    "27": [
+     757,
+     757
+    ],
+    "4": [
+     21,
+     21
+    ],
+    "64": [
+     4097,
+     4097
+    ],
+    "9": [
+     82,
+     82
+    ]
+   },
+   "gate": "FASTC/matches_cubic_count_points_at_4_9_16_25_27_64",
+   "ok": true
+  },
+  {
+   "detail": [
+    69.63,
+    0.16
+   ],
+   "gate": "FASTC/q64_69.63s_to_0.16s",
+   "ok": true
+  },
+  {
+   "detail": {
+    "16": 0.005,
+    "25": 0.008,
+    "27": 0.011,
+    "4": 0.0,
+    "64": 0.16,
+    "9": 0.001
+   },
+   "gate": "FASTC/new_counter_under_0.5s_for_all_q",
+   "ok": true
+  },
+  {
+   "detail": {
+    "0,2": {
+     "0": 25,
+     "3": 38
+    },
+    "1,1": {
+     "-2": 33,
+     "1": 27,
+     "7": 3
+    }
+   },
+   "gate": "QC4/sample_500_349_smooth_hists",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 63,
+    "exact_chi2": 7.48,
+    "exact_p": 0.0239,
+    "exact_share": [
+     0.0138,
+     0.3515,
+     0.6347
+    ],
+    "obs": [
+     3,
+     27,
+     33
+    ],
+    "prop_chi2": 0.12,
+    "prop_p": 0.9519,
+    "prop_share": [
+     0.0455,
+     0.4091,
+     0.5455
+    ]
+   },
+   "gate": "QC4/bucket_11_N63_obs3_27_33_exact_chi2_7.48_p_0.0239_prop_fits",
+   "ok": true
+  },
+  {
+   "detail": {
+    "N": 63,
+    "exact_chi2": 1.35,
+    "exact_p": 0.2601,
+    "exact_share": [
+     0.4698,
+     0.5302
+    ],
+    "obs": [
+     25,
+     38
+    ],
+    "prop_chi2": 5.61,
+    "prop_p": 0.0227,
+    "prop_share": [
+     0.5455,
+     0.4545
+    ]
+   },
+   "gate": "QC4/bucket_02_N63_obs25_38_exact_fits_prop_rejected",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 297,
+ "gates_total": 303,
  "incidence": {
   "collision": [
    {
@@ -6427,6 +6546,12 @@
   "bucket_02_p": 0.1295,
   "bucket_24_p": 0.5299,
   "bucket_m11_p": 0.1305
+ },
+ "q4_class_level": {
+  "bucket_02_exact_p": 0.2601,
+  "bucket_02_prop_p": 0.0227,
+  "bucket_11_exact_p": 0.0239,
+  "bucket_11_prop_p": 0.9519
  },
  "realisation_status": {
   "fields": {

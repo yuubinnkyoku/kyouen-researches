@@ -1437,6 +1437,48 @@ class Q11SixthTests(unittest.TestCase):
         self.assertEqual(self.d["combined6"]["proportional"]["p_tv"], 0.0007)
 
 
+class FastCountTests(unittest.TestCase):
+    """Fast point counter matches cubic.count_points and is 435x faster at q=64 (K2929)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "fast_count_validation.json"),
+                  encoding="utf-8") as fh:
+            cls.v = json.load(fh)
+
+    def test_matches_at_all_q(self):
+        for q in ("4", "9", "16", "25", "27", "64"):
+            self.assertTrue(self.v[q]["match"])
+
+    def test_q64_speedup(self):
+        self.assertEqual(self.v["64"]["old_s"], 69.63)
+        self.assertEqual(self.v["64"]["new_s"], 0.16)
+
+
+class Q4ClassLevelTests(unittest.TestCase):
+    """First class-level q=4 tests: buckets (1,1) and (0,2) (K2929)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_level_q4_buckets_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.s = json.load(fh)
+
+    def test_bucket_11(self):
+        b = self.s["by_bucket"]["1,1"]
+        self.assertEqual(b["N"], 63)
+        self.assertEqual(b["obs"], [3, 27, 33])
+        self.assertEqual(b["exact_p"], 0.0239)
+        self.assertEqual(b["prop_p"], 0.9519)
+
+    def test_bucket_02(self):
+        b = self.s["by_bucket"]["0,2"]
+        self.assertEqual(b["N"], 63)
+        self.assertEqual(b["obs"], [25, 38])
+        self.assertEqual(b["exact_p"], 0.2601)
+        self.assertEqual(b["prop_p"], 0.0227)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
