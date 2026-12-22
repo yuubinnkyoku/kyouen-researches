@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- second q=5 class-level sample: combined (1,1) fits exact at p .925
+- "second q=5 class-level sample: combined (1,1) fits exact at p .925"
 relations:
 - type: extends
   target: K2934
