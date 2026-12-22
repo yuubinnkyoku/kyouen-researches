@@ -1410,6 +1410,53 @@ def gate_q4_class_level_second():
             "bucket_m11_p": b["-1,1"]["exact_p"], "bucket_24_p": b["2,4"]["exact_p"]}
 
 
+def gate_q4_class_level_third():
+    """Third q=4 class-level sample and the 3-sample combined tests (K2931)."""
+    import json
+    with open(os.path.join(OUT, "class_level_q4_buckets3_summary.json"),
+              encoding="utf-8") as fh:
+        s = json.load(fh)
+    with open(os.path.join(OUT, "class_level_q4_buckets3.json"), encoding="utf-8") as fh:
+        r = json.load(fh)
+    gate("QC4B3/sample3_1000_707_smooth_hists",
+         r["smooth"] == 707
+         and r["hists"] == {"1,1": {"-2": 79, "1": 55, "7": 2},
+                            "-1,1": {"-1": 11, "5": 29},
+                            "0,2": {"0": 57, "3": 70},
+                            "2,4": {"-1": 33, "5": 10}},
+         r["hists"])
+    b = s["by_bucket"]
+    gate("QC4B3/sample3_all_four_buckets_fit_exact",
+         b["1,1"]["exact_p"] == 0.4441 and b["0,2"]["exact_p"] == 0.6552
+         and b["-1,1"]["exact_p"] == 0.3228 and b["2,4"]["exact_p"] == 0.7308,
+         {k: b[k]["exact_p"] for k in b})
+    c = s["combined3"]
+    gate("QC4B3/combined3_11_N320_obs_9_126_185_exact_p_0.0203_prop_p_0.2386",
+         c["1,1"]["N"] == 320 and c["1,1"]["obs"] == [9, 126, 185]
+         and c["1,1"]["exact_chi2"] == 7.96 and c["1,1"]["exact_p"] == 0.0203
+         and c["1,1"]["prop_chi2"] == 2.92 and c["1,1"]["prop_p"] == 0.2386,
+         c["1,1"])
+    gate("QC4B3/combined3_02_N337_exact_1.04_p_0.321_prop_rejected",
+         c["0,2"]["N"] == 337 and c["0,2"]["obs"] == [149, 188]
+         and c["0,2"]["exact_chi2"] == 1.04 and c["0,2"]["exact_p"] == 0.3207
+         and c["0,2"]["prop_chi2"] == 14.51 and c["0,2"]["prop_p"] == 0.0001,
+         c["0,2"])
+    gate("QC4B3/combined3_m11_N86_exact_1.27_p_0.264_prop_rejected",
+         c["-1,1"]["N"] == 86 and c["-1,1"]["obs"] == [60, 26]
+         and c["-1,1"]["exact_chi2"] == 1.27 and c["-1,1"]["exact_p"] == 0.2637
+         and c["-1,1"]["prop_p"] == 0.0004,
+         c["-1,1"])
+    gate("QC4B3/combined3_24_N86_exact_1.63_p_0.219_prop_rejected",
+         c["2,4"]["N"] == 86 and c["2,4"]["obs"] == [17, 69]
+         and c["2,4"]["exact_chi2"] == 1.63 and c["2,4"]["exact_p"] == 0.2194
+         and c["2,4"]["prop_chi2"] == 31.44,
+         c["2,4"])
+    return {"combined3_11_exact_p": c["1,1"]["exact_p"],
+            "combined3_11_prop_p": c["1,1"]["prop_p"],
+            "combined3_11_N": c["1,1"]["N"],
+            "combined3_02_exact_p": c["0,2"]["exact_p"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1937,6 +1984,7 @@ def main():
     fastc_out = gate_fast_count()
     qc4_out = gate_q4_class_level()
     qc4b2_out = gate_q4_class_level_second()
+    qc4b3_out = gate_q4_class_level_third()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2011,6 +2059,7 @@ def main():
         "fast_count": fastc_out,
         "q4_class_level": qc4_out,
         "q4_class_level_second": qc4b2_out,
+        "q4_class_level_third": qc4b3_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
