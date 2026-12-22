@@ -65,7 +65,7 @@ artifacts:
   note: "m=4 の障害数値（cadical 50k/500k 衝突、glucose4 257,256 衝突、kissat segfault、1,500 s で未決）"
 - path: research/experiments/w37-3ovoid-satcl-20261205/exact_cover_m4.py
   role: solver
-  note: "点行と平面行を列にした exact cover with multiplicity (XCC)。m=3 は 10,008 ノード・6.31 s で UNSAT を再現、m=4 は 85,666 ノード・180 s で未決"
+  note: "点行と平面行を列にした exact cover with multiplicity (XCC)、unit propagation 付き。m=3 は 10,008 ノード・12.18 s で UNSAT を再現、m=4 は 244,145 ノード・180 s で未決"
 - path: research/experiments/w37-3ovoid-satcl-20261205/README.md
   role: source
   note: "拡張 CNF の定義、対照 3 件、3 個の 2-cover の m=3/m=4 の表、限界"
@@ -112,7 +112,7 @@ evidence: |
       合計は m−2 = 2。この冗長行は cadical の衝突率を 4 倍にしたが決着はしない。
       障害の数値: cadical195 1,500 s / glucose4 120 s (257,256 衝突) / MILP HiGHS
       150 s で primal なし / local search 最良残差 48 (27 restart, 152 s) /
-      kissat404 は segfault。XCC 85,666 ノード・180 s で未決。対称性: 1,000 個の
+      kissat404 は segfault。XCC 244,145 ノード・180 s で未決。対称性: 1,000 個の
       ランダム PSp(4,7) 元のうち Y0 を固定するものは 0 個。
 ---
 

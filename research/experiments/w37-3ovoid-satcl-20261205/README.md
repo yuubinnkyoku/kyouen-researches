@@ -129,11 +129,12 @@ the plane identity above, so every point and every plane is a column.
 
 | case | demand | columns | rows | nodes | time | outcome |
 |---|---|---|---|---|---|---|
-| q=7 Y0, m=3 | 1 | 800 | 300 | 10,008 | 6.31 s | **UNSAT** (reproduces CDCL) |
-| q=7 Y0, m=4 | 2 | 800 | 300 | 85,666 | 180 s | limit, no solution |
+| q=7 Y0, m=3 | 1 | 800 | 300 | 10,008 | 12.18 s | **UNSAT** (reproduces CDCL) |
+| q=7 Y0, m=4 | 2 | 800 | 300 | 244,145 | 180 s | limit, no solution |
 
-The m=3 case validates the reformulation (UNSAT in 6.31 s).  The m=4 case
-explores 85,666 nodes in 180 s without a solution and without a proof of
+The m=3 case validates the reformulation (UNSAT in 12.18 s, 10,008 nodes,
+including unit propagation).  The m=4 case explores 244,145 nodes (branch plus
+forced moves) in 180 s without a solution and without a proof of
 unsatisfiability; XCC has no clause learning, so it cannot certify UNSAT.
 
 Limits: m=4 is still open.  The UNSAT claims for m=3 are verified by
