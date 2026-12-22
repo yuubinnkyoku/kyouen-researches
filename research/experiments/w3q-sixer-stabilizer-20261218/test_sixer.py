@@ -1698,6 +1698,28 @@ class Q5Bucket13Tests(unittest.TestCase):
         self.assertEqual(self.s["prop_p"], 0.332)
 
 
+class JointQ4Tests(unittest.TestCase):
+    """Joint (t1, #lines) distribution at q=4 (K2938)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "joint_lines_trace_q4.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_exact_fit_and_prop_rejected(self):
+        self.assertEqual(self.d["smooth"], 566)
+        self.assertEqual(len(self.d["hist"]), 15)
+        self.assertEqual(self.d["exact"]["tv"], 0.0541)
+        self.assertEqual(self.d["exact"]["p_tv"], 0.421)
+        self.assertEqual(self.d["proportional"]["tv"], 0.0882)
+        self.assertEqual(self.d["proportional"]["p_tv"], 0.0083)
+
+    def test_fast_lines_agreement(self):
+        self.assertEqual(self.d["fast_lines_agreement_q4"],
+                         {"checked": 10, "agree": 10, "disagree": 0})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -5264,10 +5264,41 @@
    ],
    "gate": "QC5B13/proportional_chi2_1.17_p_0.332_also_fits",
    "ok": true
+  },
+  {
+   "detail": {
+    "agree": 10,
+    "checked": 10,
+    "disagree": 0
+   },
+   "gate": "JOINT4/sample_800_566_smooth_15_cells_fast_lines_10_of_10",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 16.0,
+    "df": 18,
+    "p_chi2": 0.425,
+    "p_tv": 0.421,
+    "tv": 0.0541
+   },
+   "gate": "JOINT4/exact_tv_0.0541_chi2_16.0_p_0.421",
+   "ok": true
+  },
+  {
+   "detail": {
+    "chi2": 27.1,
+    "df": 18,
+    "p_chi2": 0.073,
+    "p_tv": 0.0083,
+    "tv": 0.0882
+   },
+   "gate": "JOINT4/proportional_rejected_tv_0.0882_p_0.0083",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 345,
+ "gates_total": 348,
  "incidence": {
   "collision": [
    {
@@ -6429,6 +6460,13 @@
   "q2_tv": 0.063,
   "q3_p": 0.096,
   "q3_tv": 0.0671
+ },
+ "joint_lines_trace_q4": {
+  "N": 566,
+  "cells": 15,
+  "exact_p_tv": 0.421,
+  "exact_tv": 0.0541,
+  "prop_tv": 0.0882
  },
  "last_class": {
   "preimages": [

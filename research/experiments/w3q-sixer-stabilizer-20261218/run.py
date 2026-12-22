@@ -1648,6 +1648,27 @@ def gate_fast_lines_and_q5_bucket13():
             "fast_lines_match": True}
 
 
+def gate_joint_lines_trace_q4():
+    """Joint (t1, #lines) distribution at q=4 (K2938)."""
+    import json
+    with open(os.path.join(OUT, "joint_lines_trace_q4.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("JOINT4/sample_800_566_smooth_15_cells_fast_lines_10_of_10",
+         d["smooth"] == 566 and len(d["hist"]) == 15
+         and d["fast_lines_agreement_q4"] == {"checked": 10, "agree": 10, "disagree": 0},
+         d["fast_lines_agreement_q4"])
+    gate("JOINT4/exact_tv_0.0541_chi2_16.0_p_0.421",
+         d["exact"]["tv"] == 0.0541 and d["exact"]["chi2"] == 16.0
+         and d["exact"]["p_tv"] == 0.421 and d["exact"]["p_chi2"] == 0.425,
+         d["exact"])
+    gate("JOINT4/proportional_rejected_tv_0.0882_p_0.0083",
+         d["proportional"]["tv"] == 0.0882 and d["proportional"]["p_tv"] == 0.0083,
+         d["proportional"])
+    return {"N": d["smooth"], "cells": len(d["hist"]),
+            "exact_tv": d["exact"]["tv"], "exact_p_tv": d["exact"]["p_tv"],
+            "prop_tv": d["proportional"]["tv"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2182,6 +2203,7 @@ def main():
     qc4b13_out = gate_q4_bucket13_class_level()
     q11sev_out = gate_q11_seventh_sample()
     qc5b13_out = gate_fast_lines_and_q5_bucket13()
+    joint4_out = gate_joint_lines_trace_q4()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2263,6 +2285,7 @@ def main():
         "q4_bucket13_class_level": qc4b13_out,
         "q11_seventh_sample": q11sev_out,
         "q5_bucket13_class_level": qc5b13_out,
+        "joint_lines_trace_q4": joint4_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
