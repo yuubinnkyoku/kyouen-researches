@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (511 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (278 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (515 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (280 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -530,3 +530,23 @@ uv run --locked python -m unittest test_sixer   # テスト (278 個, ~35 秒)
   新ゲート `F64TWOPT/*` 2 + `VERIFYF64TWO/*` 2 = 4 → **511 ゲート / 278 テスト**。
   K2965 追加、K2963 更新。
 - 残る問い: F128 同型類数・profile、F256 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 17): F2 → F256 底変換 (K2966)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f256-base-change.md`。
+
+- F256 = F_{2^8} (F4・F16 を含む; F8・F32・F64 は含まない)。F256-Frobenius = g⁸=(g⁴)²,
+  クラスは power[2]∘power[4]。t8=trace → #X(F256)=65537+256·t8 を
+  PG(3,256) 16843009 点の直接評価 (C++ エンジン, 22 s) で全 36 行検証
+  (65025〜67329; t8∈{−2,1,2,4,7})。
+- **F256-Frobenius 類 6 類** (C1:11, C6:9, C9:4, C11:6, C14:2, C15:4)。
+  #F256 直線 = c1+2c2+4c4+8c8: {0:12,2:4,9:9,27:11}; 27 直線は C1 の 11 軌道。
+- F16⊂F256 → F16-同型 closure (22) が上界 → **6 ≤ N_F256 ≤ 22**。
+- 新規: `f256_point_engine.cpp`, `f256_base_change_geometry.py`; 出力
+  `output/f256_base_change_geometry.json` (+log), `output/verify_f256_geometry.json`。
+  subagent verifyf256: 92 チェック全通過 (別 GF(256) モデル + 独自 C++ で 16843009 点再計算)。
+  新ゲート `F256BASE/*` 2 + `VERIFYF256/*` 2 = 4 → **515 ゲート / 280 テスト**。K2966 追加。
+- 残る問い: F256 同型類数・profile、F512 以降、Aut、twist。

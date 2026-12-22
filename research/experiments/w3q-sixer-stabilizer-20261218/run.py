@@ -3184,6 +3184,61 @@ def gate_verify_f64_two_point():
     return {"n_checks": 96, "N_F64": 21}
 
 
+def gate_f256_base_change():
+    """F256 base change: 6 F256-Frobenius classes, 6<=N<=22, direct counts (K2966)."""
+    import json
+    with open(os.path.join(OUT, "f256_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f256_frobenius_classes"]
+    b = d["bounds_f256_classes"]
+    s = d["summary"]
+    gate("F256BASE/36_rows_6_frobenius_classes",
+         d["n_f2_orbits"] == 36 and gc["n"] == 6
+         and gc["sizes"] == {"C1": 11, "C6": 9, "C9": 4, "C11": 6,
+                             "C14": 2, "C15": 4}
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F256BASE/points_lines_hist_27_line_orbits_bounds_6_22",
+         d["point_count_histogram"] == {"65025": 6, "65793": 6, "66049": 4,
+                                        "66561": 9, "67329": 11}
+         and d["line_count_histogram"] == {"0": 12, "2": 4, "9": 9, "27": 11}
+         and s["n_orbits_with_27_f256_lines"] == 11
+         and s["orbits_with_27_f256_lines"]
+             == [66880, 66881, 66882, 66891, 66904, 67920, 67928, 68105,
+                 68109, 70192, 78091]
+         and s["t8_values"] == [-2, 1, 2, 4, 7]
+         and s["min_points"] == 65025 and s["max_points"] == 67329
+         and b["lower"] == 6 and b["upper"] == 22,
+         [s["min_points"], s["max_points"]])
+    return {"n_f256_classes": 6, "bounds": [6, 22]}
+
+
+def gate_verify_f256_geometry():
+    """Independent verification of the F256 base change (verify_f256_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f256_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    gate("VERIFYF256/all_92_checks_pass_no_failures",
+         len(d["checks"]) == 92
+         and all(v is True for v in d["checks"].values())
+         and d["failures"] == [] and d["reported_checks_all_true"] is True,
+         [len(d["checks"]),
+          sum(1 for v in d["checks"].values() if v is True)])
+    gate("VERIFYF256/partition_point_line_hist_bounds_reproduced",
+         d["f256_frobenius_partition"]["n"] == 6
+         and d["direct_point_counts"]["all_36_equal_json"] is True
+         and d["point_counts"]["all_36_verified"] is True
+         and d["line_counts"]["all_36_verified"] is True
+         and s["point_histogram"] == {"65025": 6, "65793": 6, "66049": 4,
+                                      "66561": 9, "67329": 11}
+         and s["line_histogram"] == {"0": 12, "2": 4, "9": 9, "27": 11}
+         and s["lower_bound"] == 6 and s["upper_bound"] == 22
+         and s["min_points"] == 65025 and s["max_points"] == 67329,
+         [s["min_points"], s["max_points"], s["lower_bound"], s["upper_bound"]])
+    return {"n_checks": 92, "bounds": [6, 22]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3763,6 +3818,8 @@ def main():
     verifyf128_out = gate_verify_f128_geometry()
     f64two_out = gate_f64_two_point_candidates()
     verifyf64two_out = gate_verify_f64_two_point()
+    f256_out = gate_f256_base_change()
+    verifyf256_out = gate_verify_f256_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3889,6 +3946,8 @@ def main():
         "verify_f128_geometry": verifyf128_out,
         "f64_two_point_candidates": f64two_out,
         "verify_f64_two_point": verifyf64two_out,
+        "f256_base_change_geometry": f256_out,
+        "verify_f256_geometry": verifyf256_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

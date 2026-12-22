@@ -1228,6 +1228,13 @@
   "n_f16_profiles": 21,
   "two_point_complete": true
  },
+ "f256_base_change_geometry": {
+  "bounds": [
+   6,
+   22
+  ],
+  "n_f256_classes": 6
+ },
  "f2_iso_aut_structures": {
   "aut720_polynomial": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
   "aut_orders": [
@@ -7182,10 +7189,48 @@
    ],
    "gate": "VERIFYF64TWO/independent_2pt_groups_and_N_F64_21",
    "ok": true
+  },
+  {
+   "detail": {
+    "C1": 11,
+    "C11": 6,
+    "C14": 2,
+    "C15": 4,
+    "C6": 9,
+    "C9": 4
+   },
+   "gate": "F256BASE/36_rows_6_frobenius_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    65025,
+    67329
+   ],
+   "gate": "F256BASE/points_lines_hist_27_line_orbits_bounds_6_22",
+   "ok": true
+  },
+  {
+   "detail": [
+    92,
+    92
+   ],
+   "gate": "VERIFYF256/all_92_checks_pass_no_failures",
+   "ok": true
+  },
+  {
+   "detail": [
+    65025,
+    67329,
+    6,
+    22
+   ],
+   "gate": "VERIFYF256/partition_point_line_hist_bounds_reproduced",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 511,
+ "gates_total": 515,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9705,6 +9750,13 @@
   "n_checks": 45,
   "n_classes": 23,
   "n_failed": 0
+ },
+ "verify_f256_geometry": {
+  "bounds": [
+   6,
+   22
+  ],
+  "n_checks": 92
  },
  "verify_f2_iso": {
   "all_passed": true,

@@ -2528,6 +2528,31 @@ class F64TwoPointTests(unittest.TestCase):
         self.assertEqual((b["lower"], b["upper"]), (21, 21))
 
 
+class F256BaseChangeTests(unittest.TestCase):
+    """F256 base change: 6 F256-Frobenius classes, 6<=N<=22 (K2966)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f256_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f256_frobenius_classes"]["n"], 6)
+        self.assertEqual(d["f256_frobenius_classes"]["sizes"],
+                         {"C1": 11, "C6": 9, "C9": 4, "C11": 6, "C14": 2, "C15": 4})
+        self.assertEqual(d["bounds_f256_classes"]["lower"], 6)
+        self.assertEqual(d["bounds_f256_classes"]["upper"], 22)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 65025)
+        self.assertEqual(d["summary"]["max_points"], 67329)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f256_lines"], 11)
+        self.assertEqual(d["line_count_histogram"]["27"], 11)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
