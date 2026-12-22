@@ -9,22 +9,29 @@
   `K2920`–`K2922`）。existence-only は 0。`output/realisation_status.json`。
 - **分布の測定**:
   - (t1,t2) 接頭辞 19 バケット: q=2,3,4,5（N = 654, 1348(674+680), 831(406+425), 674(223+451)）。
-  - trace レベル: q=2..5,7（N=506）、さらに q=11 (6 標本 N=1610), q=13, 17, 19。
-  - **クラス解像度**: q=2 (25 類, `K2915`)、q=3 は全 19 バケット (`K2923`–`K2925`)。
+  - trace レベル: q=2..5,7（N=506）、さらに q=11 (**7 標本 N=2155**), q=13, 17, 19。
+  - **クラス解像度**: q=2 は 25 類 (`K2915`)、q=3 は全 19 バケット (`K2923`–`K2925`)、
+    **q=4 は全 5 多類バケット** (`K2929`–`K2935`)、**q=5 は全 5 多類バケット**（`K2934`・`K2937`、検出力低い）。
 - **exact な有限 q 公式**（`K2910`）は **arXiv 本文 (ar5iv HTML) の Table 1 を直接照合**して確認
   （`K2917`: muse の転記 25/25 一致、deepseek は 3 類で不一致; 和則・ゼロ列も一致）。
 - **整合性の一覧**（すべて exact formula と整合）:
   - 19 接頭辞: q=2 TV .0473 (p .377)、q=4 .0596 (p .069)、q=5 .0392 (p .79)。q=3 第2標本で
     第1標本の残差は再現せず (`K2911`)。
-  - trace レベル: q=2..5,7,13,17,19 は整合。q=11 は 6 標本 N=1610 で TV .0414, p_tv .005,
-    p_χ² .066 (均質性 χ² 35.26/df 30)。各標本は概ね整合、3 エンジン一致 (`K2926`・`K2927`)。
+  - trace レベル: q=2..5,7,13,17,19 は整合。q=11 は 7 標本 N=2155 で TV .0295, **p_tv .036**,
+    p_χ² .153（均質性 χ² 46.25/36）。p_tv の推移: .0007(N=815)→.002→.010→.005→.036。
+    3 エンジン一致 (`K2926`)、第6 (`K2927`)・第7 (`K2936`) 標本。
   - 滑らかな形式の割合 |GL4(F_q)|q⁴/q²⁰: q=2..5 で |z|≤0.83 (`K2912`)。
   - 有理直線の本数の分布: q=2..5 で整合（q=2 では size 比例を p=.0003 で棄却）(`K2914`)。
   - クラス解像度 q=2: exact TV .0539 p .375、size 比例 .272 (p≈0) (`K2915`)。
-  - クラス解像度 q=3: (1,1) N=110 → exact χ² 1.83 p .33, prop 棄却 (`K2923`)；
-    (1,3) N=147 → exact χ² 0.06 p .908, prop 棄却 (`K2924`)；
-    残り (-1,1),(2,4),(0,2) → (2,4),(0,2) exact と整合し prop 棄却、(-1,1) 両方と整合 (`K2925`)。
-  - 結合分布 (t1, #lines): q=2,3 で整合 (`K2916`)。
+  - クラス解像度 q=3: 全 19 bucket 中 多類 5 を検定 (`K2923`–`K2925`)、すべて exact と整合、
+    size 比例は弁別可能な所で棄却。
+  - クラス解像度 q=4: 全 5 多類 bucket — (1,1) N=509 (`K2929`–`K2933`; 一時 p .020 は揺れで解消)、
+    (0,2) N=530, (-1,1) N=143, (2,4) N=135, (1,3) N=85 (via #F16 直線) (`K2935`)。
+    すべて exact 支持、size 比例はすべて棄却。 (1,1) の C9 異常はスワップ仮説を検定 (`K2932`) し
+    第4標本で解消 (`K2933`)。
+  - クラス解像度 q=5: (1,1) N=84 exact p .067 (prop .010)、 (0,2) 88, (-1,1) 26, (2,4) 24 (`K2934`)；
+    (1,3) N=96 via #F25 直線、exact p .276 / prop p .332 両方整合 (`K2937`)。全体に N 小さく検出力低い。
+  - 結合分布 (t1, #lines): q=2 (N=619), q=3 (N=570) (`K2916`), q=4 (N=566) (`K2938`)。
 - **size 比例 |C|/|W(E6)| は q→∞ の leading term にすぎない**。有限 q の正しい基準は
   `Pr_C(q) = |C|·P_C(q)/(51840 q⁴)`、`P_C(q)=q⁴+a_Cq³+b_Cq²+c_Cq+d_C`（Das 2020, Table 1）。
 
@@ -40,6 +47,15 @@
   F_2 不在の 7 類と完全一致、`|GL4(F_q)|q⁴/q²⁰`、ゼロ類、census への当てはまり。
 - deepseek の転記は C9, C24, C25 の 3 類で誤り (`K2913`) → 論文の表で muse が正しいと確定。
 
+## 速い道具（この期間に追加）
+
+- **`fast_count.py`**: 射影点 (先頭非零=1) を chart 分割、加算/乗算テーブル + w の Horner。
+  `cubic.count_points` と q=4,9,16,25,27,64 で完全一致。q=64: 69.6 s → 0.16 s (435×);
+  q=125: 0.7 s (`K2929`, `K2934`)。
+- **`fast_lines.py`**: 直線への制限は t の 3 次以下 → t=0,1,2,3 の 4 点プローブ + 表引き。
+  q=9,16 で `count_lines` と一致 (q=16: 4.8→0.54 s; q=4 でも 10/10 一致)。q=25: 3.6 s (`K2937`)。
+- これで q=4 / q=5 の class-level 検定、q=4 の結合分布が安価に回る (800 標本 33 秒など)。
+
 ## 重要な落とし穴（この期間に踏んだもの）
 
 1. **q=2 の直線は 3 点しかない**（`K2914`）。「q+1 点で 0 なら直線全体で 0」は 3 次式には
@@ -48,52 +64,55 @@
 2. **linear エンジンの切り詰めバグ**（`K2905`）: 三次の F を生成元に加えると multipliers の
    次数上限が切り詰めを起こし偽の単位イデアル証明を出した → 生成元ごとの上限に修正。
 3. **F_16 の F_4 部分体は {0,1,6,7}**（`K2904`）: 整数 0..3 のまま埋め込むと点数が誤る。
+   F_64 では w=58。**q=4 の class-level / #F16 直線で 2 度踏んだ** (`K2935`)。
 4. **接頭辞 (3,3) のクラス取り違え**（`K2909`）: (3,3) は `(4,4^5 2 1^5) t=3` サイズ 1620。
    witness の類 `(4,4^6 1^3) t=3` (540) は接頭辞 (3,-1)。
 5. **deepseek の Das 表は 3 類で誤り**（`K2913`）: C9, C24, C25。和則を破る。
 6. **サンプルの揺れ**: q=3 の第1標本の残差 (p .0097) は第2標本で再現せず（`K2911`）。
+   q=4 (1,1) の p .020 (N=320) も第4標本で解消 (`K2933`)。
 7. **停止標本バイアス**（`K2921` → `K2923`）: 「最初のヒットで break」する探索のヒストグラムは
-   iid でない。無作為の固定本数標本で取り直すこと（(1,1) の 44 候補の C9 1 個は偶然）。
+   iid でない。無作為の固定本数標本で取り直すこと。
 8. **「25 類すべてに明示的」の数え間違い**（`K2920`）: 明示式は 21 類、残り 4 類は存在のみだった
    （後に `K2921`–`K2922` で 22, 25 へ）。
-9. **alias にコロンを入れると YAML が壊れる** / artifact role は `analyzer` 等不可（`solver`/`verifier` 等）。
+9. **YAML の alias にコロンを入れると壊れる** / artifact role は `analyzer` 等不可。
+10. **fast_count 実装のバグ**: アフィン点 (q⁴) を列挙していた / Horner の係数順を逆に unpack。
 
 ## ファイル（主要）
 
 - 判定: `exact_smooth.py`（prime field, 3 エンジン buchberger/grevlex/linear）,
   `smooth_on_surface.py`（char 3 で F を追加）, `gf4_smooth.py`（GF(4) 版）,
   `lines_on_surface.py`（直線の直接数え上げ）。
+- 高速化: `fast_count.py`, `fast_lines.py`, `fast_count_check.py`, `fast_lines_check.py`。
 - census: `census_f2..f5.py`（+ `census_f3b, f4b, f5b` 第2標本）, `census_trace.py`,
   `census_compare.py`, `census_null.py`, `line_count_census.py`, `class_level_f2_test.py`,
-  `joint_lines_trace_census.py`, `class_level_q3_bucket11.py`, `class_level_q3_bucket13.py`,
-  `class_level_q3_remaining.py`, `class_level_q3_*_summary.py`。
+  `joint_lines_trace_census.py`, `joint_lines_trace_q4.py`,
+  `class_level_q3_bucket11.py`, `class_level_q3_bucket13.py`, `class_level_q3_remaining.py`,
+  `class_level_q4_buckets{,2,3,4}.py`, `class_level_q4_bucket13.py`,
+  `class_level_q5_buckets.py`, `class_level_q5_bucket13.py`（各 `*_summary.py`）。
 - exact formula: `das_exact_prediction.py`, `table_crosscheck.py`, `das_consistency_checks.py`,
-  `das_trace_test.py`, `f3_batch2_test.py`, `arxiv_table_compare.py`。
-- 大 q: `census_trace_big.py`, `census_trace_big2.py`, `census_trace_big*_summary.py`,
-  `q11_engine_agreement.py`, `q11_combined_all.py`。
+  `das_trace_test.py`, `f3_batch2_test.py`, `arxiv_table_compare.py`, `c9_swap_check.py`。
+- 大 q: `census_trace_big.py`, `census_trace_big2.py`, `q11_engine_agreement.py`,
+  `q11_combined_all.py`, `q11_sixth_sample.py`, `q11_seventh_sample.py`。
 - 明示化: `realisation_status.py`, `fermat_identity.py`, `search_class_33.py`,
   `search_class_42.py`, `search_class_2211.py`。
-- 出力: `output/*.json`（census_*, das_*, line_count_census, class_level_*, joint_lines_trace,
-  realisation_status, fermat_identity, f3_witness_*, f5_witness_*, q11_*, arxiv_table1_*）。
+- 出力: `output/*.json`（census_*, das_*, line_count_census, class_level_*, joint_lines_trace*,
+  realisation_status, fermat_identity, f3_witness_*, f5_witness_*, q11_*, arxiv_table1_*,
+  fast_count_validation, fast_lines_validation, c9_swap_check）。
 - 表: `output/das_table1_muse.txt`, `output/das_table1_deepseek.txt`, `output/arxiv_table1_raw.txt`。
 
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (297 個, ~3–4 分)
-uv run --locked python -m unittest test_sixer   # テスト (187 個, ~1 分)
+uv run --locked python run.py                  # ゲート (348 個, ~3–4 分)
+uv run --locked python -m unittest test_sixer   # テスト (213 個, ~1 分)
 ```
-`run.py` が全ゲートを回し `output/model.json` を書く。`make_readme.py` はモデルから README を生成。
-モデルは `e6.py`（`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`
-（`w3q-arithmetic-defect-20261217/`）に依存。
+`run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
+（`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
 
 ## 残っている問い
 
 1. **S₆ の外の類の一般的構成法**（witness はすべて探索/底変換で得た。統一的な構成法は未着手）。
-2. **q≥4 のクラス解像度データ**（q=2 は 25 類、q=3 は全 19 バケット）。`fast_count` でコスト壁を
-   解消 (`K2929`: F64 69.6→0.16 s)。q=4 の多類 4 bucket を class 解像度で検定 (4 標本、N=509 等):
-   すべて exact を支持 (`K2929`–`K2933`)。q=4 の全 5 多類 bucket を class 解像度で検定 (K2929–K2935) → すべて exact 支持。
-   q=5 は 4 bucket を初検定 (K2934; 検出力低い)、 (1,3) のみ未検定。
-3. **q=11 の trace の軽い緊張**（6 標本 N=1610 で p_tv .005、χ² p .066。各標本は概ね整合、
-   3 エンジン一致 → 原因不明。追加サンプルで決着させたい）。
-4. より大きい q の trace / 他の観測量（#lines の q≥6、条件付き分布など）。
+2. **q=11 の trace の軽い緊張**（7 標本 N=2155 で p_tv .036, χ² p .153）。弱まってはいるが
+   まだ .05 を切る水準。追加サンプルがあれば。
+3. **q=5 の class-level は検出力が低い**（N=24–96）。追加標本で (1,1) などをもう少し詰めたい。
+4. q≥6 の class-level（点数カウンタのコスト次第）、結合分布の q=5、その他の観測量。
