@@ -1,0 +1,49 @@
+# completion-console-1720z.txt -- console transcript of the class-17044 battery
+# completion runs (1720z session). Slice 1 was launched with
+# parallel_slice_17044.sh 200 2 at 17:27:5xZ; the session tool timeout
+# stopped the call at ~295s (workers killed mid-run, partial raws retained,
+# per-key files resume-safe). The two in-flight keys were then completed by
+# direct measure_one_17044.sh invocations (same engines, same pins, same
+# protocol; the per-key skip-grep resumes exactly at the first missing pass).
+
+P17004_SLICE_START -> P17044_SLICE_START 17:27:5xZ budget=200 maxpar=2
+P17044_LAUNCH 495295 17:28:16Z elapsed=~0 running=1
+P17044_LAUNCH 556350 17:28:16Z elapsed=~0 running=2
+[tool timeout at ~295s: workers killed; gate-495295 pp1-pp2 done,
+ gate-556350 pp1-pp4 + third A done, no done markers]
+
+== completion run 1: measure_one_17044.sh 556350 1161928703861719040:65600 92
+ONE_START 556350 17:33:27Z
+LEGAL 556350 derived=92 expected=92 17:33:27Z
+THIRD 556350 B done 17:33:44Z
+KEY_DONE 556350 capres=15000000 res15=1 17:33:44Z
+STOP_FIRST_WIN 556350 17:33:44Z
+ONE_END 556350 17:33:44Z
+
+== completion run 2: measure_one_17044.sh 495295 1154047404513690624:549755813896 104
+ONE_START 495295 17:33:48Z
+LEGAL 495295 derived=104 expected=104 17:33:48Z
+GATE 495295 pp3 done 17:34:41Z
+GATE 495295 pp4 done 17:35:33Z
+THIRD 495295 A done 17:36:08Z
+THIRD 495295 B done 17:36:42Z
+KEY_DONE 495295 capres=15000000 res15=2 17:36:42Z
+ONE_END 495295 17:36:42Z
+
+== k18cal END bracket
+K18CAL_END 17:38:03Z
+(gate pp1/pp2 node-exact 88,0,15000000,2,2794769; third 3206199
+ttHits 1825665 ttOverwrites=66792 clean)
+
+== closure audit (audit_17044_closure.py, 2-run byte-exact)
+AUDIT_17044_CLOSURE checks=34 PASS=34 FAIL=0
+TERMINAL: STOP_AT_WIN 2/61, WIN child 556350 (first and only WIN @15M
+two-impl; gate 4/4 node-exact 5021573, third A/B pair-identical 5834486
+@15M), 1 LOSS(2) (495295, post-stop in-flight completion, gate 9513026 /
+third 11622139 @15M two-impl), 59 keys unmeasured, completeness not claimed
+
+# Determinism notes: pp1/pp2 (slice 1, 2 workers) and pp3/pp4 (completion
+# run, 1 worker) are node-exact per key (9513026 / 5021573) -- cross-
+# invocation determinism; wall_s differs (host load), wall is not a pin.
+# 495295 was launched before the stop marker (17:28:16Z < 17:33:44Z) and
+# completed after it: disclosed post-stop in-flight completion.

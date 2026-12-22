@@ -1,0 +1,36 @@
+PASS gate-4pass 495295 pp=4
+PASS gate-node-exact 495295 ['9513026']
+PASS gate-uniform 495295 ['2']
+PASS res15-consistent 495295 res15=2 resfin=2
+PASS gate-legal 495295 
+PASS third-AB 495295 rows=2
+PASS third-AB-pair-identical 495295 
+PASS third-legal 495295 
+PASS third-vs-gate 495295 third=2 gate=2
+PASS gate-4pass 556350 pp=4
+PASS gate-node-exact 556350 ['5021573']
+PASS gate-uniform 556350 ['1']
+PASS res15-consistent 556350 res15=1 resfin=1
+PASS gate-legal 556350 
+PASS third-AB 556350 rows=2
+PASS third-AB-pair-identical 556350 
+PASS third-legal 556350 
+PASS third-vs-gate 556350 third=1 gate=1
+PASS done-keys-subset done=['495295', '556350']
+PASS completeness-not-claimed done=2/61
+PASS stop-lines-are-win-keys stop=['556350'] win=['556350']
+PASS first-win-is-earliest-stop first=['STOP_FIRST_WIN', '556350', '17:33:44Z']
+PASS stop-count n=1
+PASS verdict-csv-rows csv=['495295', '556350']
+PASS verdict-cap 495295 15000000 vs 15000000
+PASS verdict-pair 495295 
+PASS verdict-key-legal 495295 
+PASS verdict-cap 556350 15000000 vs 15000000
+PASS verdict-pair 556350 
+PASS verdict-key-legal 556350 
+PASS k18cal-gate-4passes n=4
+PASS k18cal-gate-pin 
+PASS k18cal-third-2brackets n=2
+PASS k18cal-third-pin 
+AUDIT_17044_CLOSURE checks=34 PASS=34 FAIL=0
+TERMINAL: STOP_AT_WIN 2/61, WIN child 556350 (first and only WIN @15M two-impl; gate 4/4 node-exact 5021573, third A/B pair-identical 5834486 @15M), 1 LOSS(2) (495295, post-stop in-flight completion, gate 9513026 / third 11622139 @15M two-impl), 59 keys unmeasured, completeness not claimed
