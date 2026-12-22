@@ -1,0 +1,20 @@
+{
+ "q": 5,
+ "m": 3,
+ "fix": "output/dual_q5_m2.json",
+ "fixed_size": 52,
+ "fixed_profile": {
+  "2": 156
+ },
+ "solver": "cadical195",
+ "vars": 1404,
+ "clauses": 2548,
+ "status": "unsat",
+ "wall_s": 0.01,
+ "stats": {
+  "restarts": 0,
+  "conflicts": 30,
+  "decisions": 37,
+  "propagations": 2924
+ }
+}

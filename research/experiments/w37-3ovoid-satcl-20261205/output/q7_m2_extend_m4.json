@@ -1,0 +1,21 @@
+{
+ "q": 7,
+ "m": 4,
+ "fix": "output/dual_q7_m2.json",
+ "fixed_size": 100,
+ "fixed_profile": {
+  "2": 400
+ },
+ "solver": "glucose4",
+ "vars": 13200,
+ "clauses": 25700,
+ "limit_s": 300.0,
+ "status": "limit",
+ "wall_s": 301.12,
+ "stats": {
+  "restarts": 476,
+  "conflicts": 462169,
+  "decisions": 559296,
+  "propagations": 494014429
+ }
+}

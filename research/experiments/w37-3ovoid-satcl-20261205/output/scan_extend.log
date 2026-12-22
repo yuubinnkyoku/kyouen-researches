@@ -1,0 +1,73 @@
+{
+ "seed": 1,
+ "gen": {
+  "seed": 1,
+  "status": "sat",
+  "gen_wall_s": 73.9,
+  "gen_conflicts": 406049,
+  "forced_one": [
+   68,
+   291
+  ],
+  "forced_zero": [
+   391,
+   32
+  ],
+  "size": 100,
+  "profile": {
+   "2": 400
+  },
+  "valid": true
+ },
+ "ext_m3": {
+  "m": 3,
+  "status": "unsat",
+  "wall_s": 0.33,
+  "conflicts": 2509,
+  "size": null,
+  "profile": null,
+  "includes_fixed": null
+ },
+ "ext_m4": {
+  "m": 4,
+  "status": "limit",
+  "wall_s": 60.08
+ }
+}
+{
+ "seed": 2,
+ "gen": {
+  "seed": 2,
+  "status": "sat",
+  "gen_wall_s": 980.69,
+  "gen_conflicts": 3321160,
+  "forced_one": [
+   28,
+   46
+  ],
+  "forced_zero": [
+   43,
+   184
+  ],
+  "size": 100,
+  "profile": {
+   "2": 400
+  },
+  "valid": true
+ },
+ "ext_m3": {
+  "m": 3,
+  "status": "unsat",
+  "wall_s": 0.25,
+  "conflicts": 2225,
+  "size": null,
+  "profile": null,
+  "includes_fixed": null
+ },
+ "ext_m4": {
+  "m": 4,
+  "status": "error",
+  "wall_s": 49.88,
+  "stderr": ""
+ }
+}

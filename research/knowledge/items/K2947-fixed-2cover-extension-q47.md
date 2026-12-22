@@ -1,0 +1,95 @@
+---
+id: K2947
+title: "Q(4,7) の固定 2-ovoid（100 直線）は m=3 に拡張できない: 固定 2-cover CNF（各点で残り 7 本からちょうど 1 本）を cadical195 が 0.26 秒・2,328 衝突で UNSAT。種の違う 3 個の 2-ovoid すべてで m=3 は 0.25–0.33 秒・2,225–2,509 衝突で UNSAT。m=4（残り 7 本からちょうど 2 本）は 300 秒・約 46–62 万衝突で未決（cadical195 は 700 秒でも未決）。拡張の同値: 3-cover は 2-cover + 素な spread、4-cover は 2 つの素な 2-cover"
+kind: proposition
+status: computed
+topics: [geometry, verification, search-methods, maximum-safe]
+aliases:
+- a fixed 2-ovoid of Q(4,7) does not extend to m=3
+- fixed 2-cover extension CNF of the W(3,7) line side
+- every tested 2-cover of W(3,7) is spread-blocking
+- extending a line-side 2-cover to m=3 asks for a disjoint spread
+- extending a line-side 2-cover to m=4 asks for a disjoint 2-cover
+relations:
+- type: depends_on
+  target: K2903
+  note: "K2903 の直線側 (7,2) の解（100 直線、output/dual_q7_m2.json）を固定して拡張を試した。K2903 が未決と記録した直線側 (7,3) を、固定 2-ovoid 経由で部分的に前進させる"
+- type: related
+  target: K1663
+  note: "K1663 の直線側国勢調査は (7,3) を time limit と記録した。本項は『与えられた 2-ovoid は 3-cover に拡張しない』ことを示す。3-cover の存在自体は未決のまま"
+- type: related
+  target: K1642
+  note: "補集合対称 m ↔ q+1−m より、m=3 の拡張可能性は m=5 の拡張可能性と同値（3-cover の補集合は 5-cover）"
+- type: related
+  target: K1680
+  note: "K1680 の MILP と同じ直線行 Aᵀy = m·1 を、固定した 2-cover を unit clause にして残り 7 本の cardinality 行に縮約した。q=5 の較正では 2-cover は m=3, m=4 とも拡張しない"
+artifacts:
+- path: research/experiments/w37-3ovoid-satcl-20261205/extend_cnf.py
+  role: solver
+  note: "固定 2-cover 拡張 CNF。固定直線は unit clause、各点の残り 7 本にちょうど (m−2) 本の totalizer。--gen2 --seed で種の違う 2-cover も生成。glucose4 は --limit でタイマー中断して衝突数を記録"
+- path: research/experiments/w37-3ovoid-satcl-20261205/sample_extend.py
+  role: solver
+  note: "種 1..5 の 2-cover 生成（ランダムに 2 本を 1・2 本を 0 に固定）と拡張テストの反復。output/scan_extend.json に集約"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/q7_m2_extend_m3.json
+  role: certificate
+  note: "K2903 の 2-ovoid を固定した m=3 拡張 CNF（6,800 変数 / 13,300 節）の UNSAT 記録: 0.26 s、2,328 衝突（cadical195）"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/q7_m2_extend_m4.json
+  role: certificate
+  note: "同じ 2-ovoid の m=4 拡張 CNF（13,200 変数 / 25,700 節）: 300 s 打ち切り、301.12 s、462,169 衝突（glucose4）"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/q7_m2_seed1_m3.json
+  role: certificate
+  note: "種 1 の 2-ovoid（100 直線、{2:400} 検算済み）の m=3 拡張: UNSAT 0.33 s、2,509 衝突"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/q7_m2_seed2_m3.json
+  role: certificate
+  note: "種 2 の 2-ovoid（100 直線、{2:400} 検算済み）の m=3 拡張: UNSAT 0.25 s、2,225 衝突"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/q7_m2_seed2_m4.json
+  role: certificate
+  note: "種 2 の 2-ovoid の m=4 拡張: 300 s 打ち切り、302.37 s、620,369 衝突（glucose4）"
+- path: research/experiments/w37-3ovoid-satcl-20261205/output/scan_extend.log
+  role: log
+  note: "種 1, 2 の 2-cover 生成の記録（種 1 は 100 直線 {2:400}、種 2 は 980.7 s・3,321,160 衝突で生成）と拡張結果"
+- path: research/experiments/w37-3ovoid-satcl-20261205/README.md
+  role: source
+  note: "拡張 CNF の定義、対照 3 件、3 個の 2-cover の m=3/m=4 の表、限界"
+scope: "W(3,7) の直線側（Q(4,7) の直線、400 本の等方直線）。固定した 2-cover（K2903 の 100 直線と、種を変えた 2 個）の m=3・m=4 への拡張可否だけ。一般の 3-cover の存在、m=4 の存在は未決。"
+evidence: |
+  符号化（extend_cnf.py、厳密な 0/1 cardinality、緩和なし）
+    固定 2-cover Y0（100 直線、全 400 点がちょうど 2 本の上）を unit clause にする。
+    各点 p について、p を通る 8 直線のうち Y0 に無い 7 本から ちょうど (m−2) 本。
+    これは拡張問題と厳密に同値:
+      m=3: 3-cover = Y0 ∪ Z, Z は spread（50 直線、各点 1 本）で Y0 と素。
+      m=4: 4-cover = Y0 ∪ Z', Z' は 2-cover（100 直線、各点 2 本）で Y0 と素。
+    モデルから直線変数だけを取り出し、全 400 点の荷重を再計算して検算。
+
+  **(1) 対照（すべて期待どおり）**
+      ```
+        q=7 Y0 を m=2 に拡張（必要 0 本）  SAT  0.01 s  0 衝突   100 直線 {2:400}、Y0 を含む
+        q=5 2-cover（52 直線）を m=3 に拡張 UNSAT 0.01 s  30 衝突
+        q=5 2-cover（52 直線）を m=4 に拡張 UNSAT 0.05 s 475 衝突
+      ```
+      q=5 では直線側 m=3（78 直線）は存在するが、この 2-cover はそこに含まれない。
+
+  **(2) q=7: 3 個の種独立な 2-cover の拡張（各 2-cover は全 400 点の荷重 {2:400} を再計算）**
+      ```
+        2-cover                  m=3           m=3 秒  m=3 衝突   m=4        m=4 秒   m=4 衝突
+        K2903 dual_q7_m2.json    UNSAT          0.26    2,328      limit      301.1    462,169
+        種 1 q7_m2_seed1.json    UNSAT          0.33    2,509      limit      304.2    467,015
+        種 2 q7_m2_seed2.json    UNSAT          0.25    2,225      limit      302.4    620,369
+      ```
+      m=3 は cadical195（6,800 変数 / 13,300 節）、m=4 は glucose4（13,200 変数 /
+      25,700 節、300 s タイマー中断）。K2903 の 2-cover は m=4 を cadical195 でも
+      700 秒試して未決。
+      結論: **調べた 3 個の 2-ovoid はどれも m=3 に拡張しない。** m=4 は 300 秒では
+      どれも決まらない（SAT も UNSAT も出ない）。
+
+  **(3) 実装の知見**
+      glucose4 は use_timer=True の Solver に solve_limited(expect_interrupt=True) を
+      使うとタイマースレッドの interrupt() で止まり、accum_stats() で中断時の
+      衝突数が読める。cadical195 は同じ方法で止まらないので、時間制限は外側の
+      timeout で行い衝突数は取れない（K2903 の記録を更新する）。
+      UNSAT は求解器の出力で、DRAT 検証はしていない。
+---
+
+調べた 3 個の 2-ovoid（K2903 のものと種を変えた 2 個）は、どれも m=3 に拡張しない
+（0.25–0.33 秒で UNSAT）。m=4 は 300 秒では決まらない（46–62 万衝突で打ち切り）。
+3-cover の存在と m=4 の存在は未決のまま。
