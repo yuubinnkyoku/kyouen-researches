@@ -2553,6 +2553,30 @@ class F256BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["line_count_histogram"]["27"], 11)
 
 
+class F512BaseChangeTests(unittest.TestCase):
+    """F512 base change by formula: 11 Frobenius classes, 11<=N<=30 (K2967)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f512_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f512_frobenius_classes"]["n"], 11)
+        self.assertEqual(d["bounds_f512_classes"]["lower"], 11)
+        self.assertEqual(d["bounds_f512_classes"]["upper"], 30)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 261633)
+        self.assertEqual(d["summary"]["max_points"], 265729)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f512_lines"], 4)
+        self.assertEqual(d["summary"]["orbits_with_27_f512_lines"],
+                         [66912, 67195, 70193, 72226])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

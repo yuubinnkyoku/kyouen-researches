@@ -3239,6 +3239,67 @@ def gate_verify_f256_geometry():
     return {"n_checks": 92, "bounds": [6, 22]}
 
 
+def gate_f512_base_change():
+    """F512 base change by formula: 11 F512-Frobenius classes, 11<=N<=30 (K2967)."""
+    import json
+    with open(os.path.join(OUT, "f512_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f512_frobenius_classes"]
+    b = d["bounds_f512_classes"]
+    s = d["summary"]
+    gate("F512BASE/36_rows_11_frobenius_classes",
+         d["n_f2_orbits"] == 36 and gc["n"] == 11
+         and gc["sizes"] == {"C1": 4, "C2": 2, "C3": 4, "C4": 4, "C15": 2,
+                             "C16": 4, "C17": 3, "C18": 2, "C19": 3, "C20": 6,
+                             "C25": 2}
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F512BASE/points_lines_hist_27_orbits_bounds_11_30",
+         d["point_count_histogram"] == {"261633": 7, "262145": 2, "262657": 9,
+                                        "263169": 2, "263681": 8, "264705": 4,
+                                        "265729": 4}
+         and d["line_count_histogram"] == {"0": 2, "1": 9, "2": 2, "3": 11,
+                                           "5": 2, "7": 2, "15": 4, "27": 4}
+         and s["t9_values"] == [-1, 0, 1, 2, 3, 5, 7]
+         and s["n_orbits_with_27_f512_lines"] == 4
+         and s["orbits_with_27_f512_lines"] == [66912, 67195, 70193, 72226]
+         and s["min_points"] == 261633 and s["max_points"] == 265729
+         and b["lower"] == 11 and b["upper"] == 30,
+         [s["min_points"], s["max_points"]])
+    return {"n_f512_classes": 11, "bounds": [11, 30]}
+
+
+def gate_verify_f512_geometry():
+    """Independent verification of the F512 base change (verify_f512_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f512_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    part = d["f512_frobenius_partition"]
+    b = d["bounds"]
+    gate("VERIFYF512/all_118_checks_pass_no_failures",
+         len(d["checks"]) == 118
+         and all(v is True for v in d["checks"].values())
+         and d["failures"] == []
+         and d["verdict"].startswith("AGREEMENT"),
+         [len(d["checks"]),
+          sum(1 for v in d["checks"].values() if v is True)])
+    gate("VERIFYF512/direct_point_counts_partition_11_classes_bounds_11_30",
+         d["direct_point_counts"]["all_36_counted"] is True
+         and d["point_counts"]["all_36_formula_verified"] is True
+         and d["line_counts"]["all_36_verified"] is True
+         and d["line_counts"]["27_line_orbits"] == [66912, 67195, 70193, 72226]
+         and part["n"] == 11 and part["matches_json"] is True
+         and part["sizes"] == {"C1": 4, "C2": 2, "C3": 4, "C4": 4, "C15": 2,
+                               "C16": 4, "C17": 3, "C18": 2, "C19": 3, "C20": 6,
+                               "C25": 2}
+         and b["lower_from_f512_frobenius_classes"] == 11
+         and b["upper_from_f8_isomorphism_classes"] == 30
+         and d["checks"]["bounds_11_le_N_F512_le_30"] is True,
+         [part["n"], b["lower_from_f512_frobenius_classes"],
+          b["upper_from_f8_isomorphism_classes"]])
+    return {"n_checks": 118, "n_classes": 11, "bounds": [11, 30]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3820,6 +3881,8 @@ def main():
     verifyf64two_out = gate_verify_f64_two_point()
     f256_out = gate_f256_base_change()
     verifyf256_out = gate_verify_f256_geometry()
+    f512_out = gate_f512_base_change()
+    verifyf512_out = gate_verify_f512_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3948,6 +4011,8 @@ def main():
         "verify_f64_two_point": verifyf64two_out,
         "f256_base_change_geometry": f256_out,
         "verify_f256_geometry": verifyf256_out,
+        "f512_base_change_geometry": f512_out,
+        "verify_f512_geometry": verifyf512_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

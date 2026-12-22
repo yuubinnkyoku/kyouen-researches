@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (515 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (280 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (519 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (282 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -550,3 +550,22 @@ uv run --locked python -m unittest test_sixer   # テスト (280 個, ~35 秒)
   subagent verifyf256: 92 チェック全通過 (別 GF(256) モデル + 独自 C++ で 16843009 点再計算)。
   新ゲート `F256BASE/*` 2 + `VERIFYF256/*` 2 = 4 → **515 ゲート / 280 テスト**。K2966 追加。
 - 残る問い: F256 同型類数・profile、F512 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 18): F2 → F512 底変換 (K2967)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f512-base-change.md`。
+
+- F512 = F_{2^9} (F8 を含む; F4/F16/F32/F64/F128/F256 は含まない)。
+  F512-Frobenius = g⁹=(g³)³, cls9=power[3]∘power[3]; t9=trace.
+  #X(F512)=262145+512·t9 (261633〜265729); #F512 直線=c1+3c3+9c9
+  {0:2,1:9,2:2,3:11,5:2,7:2,15:4,27:4}; 27 直線は C1 の 4 軌道
+  [66912,67195,70193,72226]。**公式のみ** (134M 点の直接評価は未実施)。
+- **F512-Frobenius 類 11 類**; F8⊂F512 → F8-同型 closure (30) が上界
+  → **11 ≤ N_F512 ≤ 30**。
+- 新規: `f512_base_change_geometry.py`; 出力 `output/f512_base_change_geometry.json` (+log),
+  `output/verify_f512_geometry.json`。新ゲート `F512BASE/*` 2 → **517 ゲート / 282 テスト**。
+  K2967 追加。
+- 残る問い: F512 同型類数・profile、F1024 以降、Aut、twist。
