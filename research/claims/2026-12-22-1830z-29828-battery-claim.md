@@ -1,4 +1,4 @@
-# claim (1830z): class-29828 battery from-scratch stake (u61 band rank 135, next unclaimed after the 29004 stake)
+# claim (1830z): class-29828 battery from-scratch stake (u61 band rank 135, next unclaimed after the 29004 stake) — CLOSED (same-session STOP_AT_WIN closure)
 
 - Session context: 1830z long-lane session (same session as the 29004
   kit xcheck c6693617a6). Self-label 1830z.
@@ -45,3 +45,21 @@
 - Read-only planning context: verdicts NOT consumed, all rows
   adoption-pending scratch, WIN/LOSS adjudication is the chain
   owner's alone. 11x11 empty board UNKNOWN (unchanged).
+
+## Closure addendum (1830z, same session) — CLOSED
+
+- STOP_AT_WIN terminal 3/61 at 18:42:38Z (measured the first 3 keys
+  in published priority order; 58 unmeasured; completeness not
+  claimed).
+- **WIN child 889273 (dual-service 29828+34796, priority 43)**:
+  WIN(1) @15M two-impl, gate 4/4 fresh-cold node-exact 5,755,173,
+  third A/B pair-identical 6,789,250. Adoption-pending scratch,
+  verdict NOT consumed.
+- 886604 LOSS(2) (gate 2,916,921 / third 3,330,528 pair-identical);
+  889588 LOSS(2) (gate 3,794,437 / third 4,368,389) — post-stop
+  in-flight completion launched 18:39:01Z before the marker,
+  disclosed per the 16246 convention.
+- k18cal END PASS 18:44:42Z. WIN-aware closure audit 45/45 PASS
+  (2-run byte-exact), audit script published alongside its output
+  (output/audit_29828_closure.py). Verdict CSV 3 rows 0 mismatches.
+- 11x11 empty board UNKNOWN (unchanged). Verdicts not consumed.
