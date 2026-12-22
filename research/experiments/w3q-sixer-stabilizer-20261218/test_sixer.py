@@ -2374,6 +2374,28 @@ class F32TangentProfileTests(unittest.TestCase):
         self.assertEqual(s["lower_bound_f32_classes_two_point"], 35)
 
 
+class F64BaseChangeTests(unittest.TestCase):
+    """F64 base change: 6 F64-Frobenius classes, F4/F8 closure 21 -> 6..21 (K2960)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f64_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        self.assertEqual(self.d["f64_frobenius_classes"]["n"], 6)
+        self.assertEqual(self.d["f64_frobenius_classes"]["sizes"],
+                         {"C1": 15, "C2": 5, "C3": 4, "C4": 6, "C11": 2, "C15": 4})
+
+    def test_closure_and_counts(self):
+        self.assertEqual(self.d["isomorphism_closure"]["n_components"], 21)
+        self.assertEqual((self.d["bounds_f64_classes"]["lower"],
+                          self.d["bounds_f64_classes"]["upper"]), (6, 21))
+        self.assertEqual(self.d["summary"]["n_orbits_with_27_f64_lines"], 15)
+        self.assertEqual(self.d["summary"]["max_points"], 4545)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

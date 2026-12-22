@@ -2846,6 +2846,36 @@ def gate_verify_f32_profiles():
     return {"n_checks": 48, "n_failed": 0, "n_profiles": 35}
 
 
+def gate_f64_base_change():
+    """F64 bridge: 6 F64-Frobenius classes, closure of F4/F8 isos 21 -> 6..21 (K2960)."""
+    import json
+    with open(os.path.join(OUT, "f64_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f64_frobenius_classes"]
+    s = d["summary"]
+    gate("F64BASE/36_rows_6_frobenius_classes",
+         d["n_f2_orbits"] == 36 and gc["n"] == 6
+         and gc["sizes"] == {"C1": 15, "C2": 5, "C3": 4, "C4": 6, "C11": 2, "C15": 4}
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F64BASE/points_3969_4545_lines_hist_and_27_line_orbits",
+         d["point_count_histogram"] == {"3969": 2, "4033": 4, "4225": 4,
+                                        "4289": 11, "4545": 15}
+         and d["line_count_histogram"] == {"0": 2, "2": 4, "3": 10,
+                                           "7": 5, "27": 15}
+         and s["n_orbits_with_27_f64_lines"] == 15
+         and s["min_points"] == 3969 and s["max_points"] == 4545,
+         [s["min_points"], s["max_points"]])
+    gate("F64BASE/closure_21_components_bounds_6_21",
+         d["isomorphism_closure"]["n_components"] == 21
+         and d["isomorphism_closure"]["each_component_inside_one_f64_frobenius_class"] is True
+         and d["bounds_f64_classes"]["lower"] == 6
+         and d["bounds_f64_classes"]["upper"] == 21,
+         [d["bounds_f64_classes"]["lower"], d["bounds_f64_classes"]["upper"]])
+    return {"n_f64_frobenius_classes": 6, "closure_components": 21,
+            "bounds": [6, 21]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3413,6 +3443,7 @@ def main():
     verifyf32_out = gate_verify_f32_geometry()
     f32prof_out = gate_f32_tangent_profiles()
     verifyf32prof_out = gate_verify_f32_profiles()
+    f64_out = gate_f64_base_change()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3527,6 +3558,7 @@ def main():
         "verify_f32_geometry": verifyf32_out,
         "f32_tangent_profiles": f32prof_out,
         "verify_f32_profiles": verifyf32prof_out,
+        "f64_base_change_geometry": f64_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

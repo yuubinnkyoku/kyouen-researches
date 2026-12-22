@@ -1340,6 +1340,14 @@
   "certificate": "73248 != 73250",
   "n_distinct": 25
  },
+ "f64_base_change_geometry": {
+  "bounds": [
+   6,
+   21
+  ],
+  "closure_components": 21,
+  "n_f64_frobenius_classes": 6
+ },
  "f8_base_change_geometry": {
   "n_collisions": 5,
   "n_f8_classes": 12,
@@ -6889,10 +6897,38 @@
    ],
    "gate": "VERIFYF32PROF/36_rows_35_profiles_unique_collision_bounds",
    "ok": true
+  },
+  {
+   "detail": {
+    "C1": 15,
+    "C11": 2,
+    "C15": 4,
+    "C2": 5,
+    "C3": 4,
+    "C4": 6
+   },
+   "gate": "F64BASE/36_rows_6_frobenius_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    3969,
+    4545
+   ],
+   "gate": "F64BASE/points_3969_4545_lines_hist_and_27_line_orbits",
+   "ok": true
+  },
+  {
+   "detail": [
+    6,
+    21
+   ],
+   "gate": "F64BASE/closure_21_components_bounds_6_21",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 485,
+ "gates_total": 488,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,

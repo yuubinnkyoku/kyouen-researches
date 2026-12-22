@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (485 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (266 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (488 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (268 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -400,3 +400,22 @@ uv run --locked python -m unittest test_sixer   # テスト (266 個, ~35 秒)
   `output/verify_f32_profiles.json`。新ゲート `F32PROF/*` 2 → **483 ゲート / 266 テスト**。
   K2959 追加。
 - 残る問い: {66880,70162} の F32-同型性、F16 の候補 A (未決)、F64 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 11): F2 → F64 底変換 (K2960)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f64-base-change.md`。
+
+- F64 = F_{2^6} = F4 と F8 の合成体。F64-Frobenius = g⁶ → **6 F64-Frobenius 類**
+  (C1:15, C2:5, C3:4, C4:6, C11:2, C15:4); C1 の 15 軌道が 27 F64 直線 (split)。
+- #X(F64)=4097+64t6 を 266305 点の直接評価で全 36 行検証 (3969〜4545;
+  hist {3969:2,4033:4,4225:4,4289:11,4545:15})。#F64 直線 = c1+2c2+3c3+6c6
+  (hist {0:2,2:4,3:10,7:5,27:15})。
+- **F4∪F8 同型の推移閉包 = 21 成分** (各成分は 1 つの F64-Frobenius 類の中)
+  → **6 ≤ #F64-同型類 ≤ 21**。
+- 新規: `f64_base_change_geometry.py`; 出力 `output/f64_base_change_geometry.json`。
+  新ゲート `F64BASE/*` 3 → **488 ゲート / 268 テスト**。K2960 追加。
+- 残る問い: F64 同型類の正確な数、F16 候補 A、F32 候補 {66880,70162}、F64 プロファイル、
+  Aut、twist。
