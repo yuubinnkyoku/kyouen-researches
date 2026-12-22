@@ -1,0 +1,17 @@
+source tokens: 11528   inverted tokens: 11528
+TOKEN-SEQUENCE EXACT MATCH: 11528 tokens
+  feature 'ECc0 * D1'                  (EC'(c0) first alive at d1 (two-char letter WITH a prime, beyond the EB-prime letter)): OK
+  feature 'EBcc0 * (D1 ** 2 / 2'       (EB''(c0) first alive at d1^2/2 (two-char letter with a SECOND derivative, beyond EA)): OK
+  feature 'EAccc0 * (D1 ** 3 / 6'      (EA'''(c0) first alive at d1^3/6 (two-char letter with a THIRD derivative)): OK
+  feature 'Ecccc0 * (D1 ** 4 / 24'     (E(4th)(c0) first alive at d1^4/24 (first QUADRUPLE-prime display)): OK
+  feature 'Jccccc0 * (D1 ** 5 / 120'   (J(5th)(c0) first alive at d1^5/120 (first parenthesized-superscript ^(5) display)): OK
+  feature 'ED0'                        (ED(c0) bare two-char letter (position 23, 4th application)): OK
+  feature 'Uccccccccccc0'              (U 11th derivative (highest alive at n=23; STILL not the top: U deg 12, top U12th arrives at n=24=2p)): OK
+  feature 'Tccccccccccc0'              (T 11th derivative (TRUE top of T, first alive at n=22=2p; 2nd appearance here)): OK
+  feature 'Ucccccccccc0'               (U 10th derivative (2nd appearance)): OK
+  feature 'Tcccccccccc0'               (T 10th derivative (3rd appearance)): OK
+  feature 'D1 ** 11'                   (d1^11 exponent-11 multiset): OK
+  feature 'D21'                        (D-index 21 (d21 = -e22, deepest d in the n=23 equation)): OK
+  feature '39916800'                   (denominator 11! (the U11th highest-alive term)): OK
+DBG-DFORM23: PASS
+dform-e23-final.txt written, 133 lines

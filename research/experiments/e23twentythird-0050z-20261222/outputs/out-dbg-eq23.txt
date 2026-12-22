@@ -1,0 +1,107 @@
+=== rest(j) = j^23*(T_lo(x_trunc21)-1), e23 = rest/G' (Richardson) ===
+-- prec62 (order 23: only j=1e2 is clean; noise ~1.9e-49*(j/1e4)^2*j^23 kills j>=1e3):
+  j=     100: rest=+45679.096983  e23_raw=-614001.112786  [clean: noise ~1.9e-7 abs]
+  j=     200: rest=+46492.827638  e23_raw=-624938.971907  [noise ~6 abs: marginal, informational]
+  rich(1e2,2e2): e23 = -628584.9249  [prec62 window narrowed below order 22; informational only]
+-- prec130 (primary pair (3e4,3e5): noise and truncation floors CROSS at ~1e-5 rel; (1e5,1e6) NOISE-GARBAGE ~1.5e7 rel):
+  j=      10000: rest=+47311.8827026514  e23_raw=-635948.3997332498
+  j=      30000: rest=+47323.1773520213  e23_raw=-636100.2181302786
+  j=     100000: rest=+47327.1314490109  e23_raw=-636153.3676037160
+  j=     300000: rest=+47327.7831289055  e23_raw=-636162.1272379220  [noise ~9.7 abs: the noise floor meets the truncation floor]
+  j=    1000000: rest=-508500000000.0000000000  e23_raw=+6835064317705.4384765625  [NOISE-GARBAGE: noise ~9.7e12 abs vs signal 6.4e5: died at order 22 already]
+  j=    3000000: rest=-47881220751412202307584.0000000000  e23_raw=+643601226049468411936768.0000000000  [NOISE-GARBAGE: excluded]
+  rich(1e4,1e5):  e23 = -636176.14181155  [truncation-scaling witness ~9x the primary truncation]
+  rich(3e4,3e5):  e23 = -636169.00602766  [PRIMARY; noise floor 9.7e0/9.7e-5 rel ~ truncation floor ~1e-5]
+  rich(1e5,1e6):  e23 = +7594515979245.3057  [noise-garbage, informational]
+  closed form e23 = -636176.1480189479
+  (the noise floor 9.7e-126*j^23 and the C24/j^2 truncation floor
+   CROSS at order 23: the primary pair keeps ~1e-5 rel but is now
+   noise-limited too -- 9th one-j-power-per-order confirmation,
+   observed as a floor crossing at the primary pair)
+
+=== C23 extraction and the K2791 relation C_n = G'e_{n+1} + H'(c0)e_n ===
+  C23 = (rest - G'e23)*j at j=1e4/3e4/1e5/3e5:
+    j=      10000: C23 = -169435.133152  [clean: noise ~7.2e-127*j^24 <= 1e-2 here; truncation C23'/j]
+    j=      30000: C23 = -169465.918360  [clean: noise ~7.2e-127*j^24 <= 1e-2 here; truncation C23'/j]
+    j=     100000: C23 = -169476.695566  [clean: noise ~7.2e-127*j^24 <= 1e-2 here; truncation C23'/j]
+    j=     300000: C23 = -312926.118333  [NOISE-DEAD: noise ~7.2e-127*3e5^24 ~ 2e5 vs signal 1.7e5 -- the C23 extraction window ENDS at j~1e5; 10th one-j-power-per-order confirmation, first observed on the C_n-extraction route (at order 22 the C22 extraction at 3e5 was still clean: noise ~0.7 abs)]
+  K2791 relation at n=22 CLOSED: C22 = G'e23 + H'(c0)*e22
+    = +80611.640377684  vs K2802 RAW extraction +80610.430000000
+    raw |diff| = 1.21e+00  (raw extraction carries C22'/j ~ -1.21 at j=3e5;
+    the K2802 extraction sequence +80589.71/+80604.33/+80609.45/+80610.43 converges to the closed value from below)
+  C22 Richardson re-extraction (rest22 route, prec130):
+    raw  C22(3e4)  = +80604.330496   C22(3e5) = +80610.430701
+    rich(3e4,3e5)   = +80611.108501   closed = +80611.640378
+    |diff| = 5.32e-01  rel = 6.60e-06  -> PASS (the K2802 kit PREDICTED e23 from this relation; now verified)
+  H'-route e24 prediction: e24 = (C23(1e5) - H'(c0)*e23)/G' = +1339113.59  [j=1e5: the 3e5 extraction is noise-dead at order 23]
+
+=== Newton e23_j at prec130 (end-to-end; deviation = e24/j) ===
+  j=     100000: e23_j = -636162.756545  (closed -636176.148019, diff +1.339e+01)
+  j=     300000: e23_j = -636165.254563  (closed -636176.148019, diff +1.089e+01)
+  j=    1000000: e23_j = +6834432396255.075195  (closed -636176.148019, diff +6.834e+12)  [GARBAGE: j^21-amplified Newton noise ~2e13: excluded]
+  j=    3000000: e23_j = +644088440826160547364864.000000  (closed -636176.148019, diff +6.441e+23)  [GARBAGE: noise ~2e23: excluded]
+
+=== first sharp e24 estimate (e24_j at prec130) ===
+  j=      10000: e24_j = +1338893.0567
+  j=      30000: e24_j = +1339081.4555
+  j=     100000: e24_j = +1339147.4076
+  j=     300000: e24_j = +3268036.8836  [NOISE-MARGINAL: noise ~5e6 abs vs signal 1.3e6: informational]
+  j=    1000000: e24_j = +6834433032431223808.0000  [GARBAGE: excluded]
+  -> e24 (H'-route)   = +1339113.59
+  -> e24 (Newton 1e5) = +1339147.41   |diff| = 33.82  -> PASS (triple agreement with the drift law: e24 ~ e23*(-2.1048) ~ +1.339e6; the H'-route carries C23'/j ~ -22 abs and Newton e25/j ~ -28 abs)
+  [NOTE: the noise-dead C23(3e5) = -312926 and the noise-marginal e24_j(3e5) = +3268036.9 agree with each OTHER (~+3.267e6 via the same tLoX noise realization) -- independent confirmation that the order-23 3e5 deviation is evaluation noise, not signal]
+  -> ratio e23/e22 = -2.098749  (e19/e18 = -2.067145, e20/e19 = -2.076200, e21/e20 = -2.084415, e22/e21 = -2.091901)
+  -> ratio drift: -0.0075 -> -0.0068 (new)  (drift law ~ x0.89/step predicted ~ -0.0067: confirmed)
+  -> next extrapolation: e24/e23 ~ -2.105 -> e24 ~ +1.34e6
+
+=== route (b): per-letter Decimal convolution of the d-array ===
+  C_H(pos  2) = -53109.16757441
+  C_K(pos  3) = -51725.33929997
+  C_L(pos  4) = -45208.76720914
+  C_M(pos  5) = -35355.90110446
+  C_N(pos  6) = -23716.60677391
+  C_P(pos  7) = -11586.28855910
+  C_Q(pos  8) = -2.87449283
+  C_R(pos  9) = +10250.43496467
+  C_S(pos 10) = +18636.04855465
+  C_T(pos 11) = +24846.23833911
+  C_U(pos 12) = +28780.89509335
+  C_V(pos 13) = +30519.32058562
+  C_W(pos 14) = +30286.99778274
+  C_X(pos 15) = +28418.65987359
+  C_Y(pos 16) = +25319.30747572
+  C_Z(pos 17) = +21425.07427626
+  C_J(pos 18) = +17165.98956378
+  C_E(pos 19) = +12932.70942959
+  C_EA(pos 20) = +9049.16950609
+  C_EB(pos 21) = +5752.84056043
+  C_EC(pos 22) = +3183.84270456
+  C_ED(pos 23) = +1466.24251962
+  sum_p C_p (route b)      = +47328.8262159666
+G'(c0) * e23 (D-form)     = +47328.8262159666
+  |route-b - D-form| = 6.92e-58  (prec62 noise floor ~1e-52)
+
+=== cross-validation vs the e22 kit prec130 published constants ===
+-- my prec130 constants vs K2802 published (prefix-100 match):
+  35 constants cross-validation: PASS  (NMAX=23 extension: identical below ~1e-115)
+-- my prec130 closed-form e23 vs the K2802 estimates + smoke test:
+  2320z smoke-test in-run value: prefix-49 match = PASS  (diff -2.41e-44)
+  H'-route prediction -636159.89: diff = -16.26  (= the C22 raw-extraction truncation -1.21/|G'| = -16.3, now explained)
+  Newton e23_j(3e5) -636165.25: diff = -10.90  (= the e24/j deviation ~ -4.4)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  ED(c0)      : prec130 - prec62 = +2.1789e-56
+  EC'(c0)     : prec130 - prec62 = -2.4338e-54
+  EB"(c0)     : prec130 - prec62 = +8.8682e-54
+  EA'''(c0)   : prec130 - prec62 = -1.9740e-53
+  E4th(c0)    : prec130 - prec62 = +3.0519e-53
+  J5th(c0)    : prec130 - prec62 = -3.2266e-53
+  Z6th(c0)    : prec130 - prec62 = +2.0693e-53
+  Y7th(c0)    : prec130 - prec62 = -4.2671e-54
+  X8th(c0)    : prec130 - prec62 = -4.1603e-54
+  W9th(c0)    : prec130 - prec62 = +3.3039e-54
+  V10th(c0)   : prec130 - prec62 = -7.9646e-55
+  U11th(c0)   : prec130 - prec62 = +4.8640e-56
+  e23         : prec130 - prec62 = -4.3764e-52
+  (in-run prec62 arithmetic noise; extends the K2790..K2802 tables)
+DBG-EQ23: PASS
