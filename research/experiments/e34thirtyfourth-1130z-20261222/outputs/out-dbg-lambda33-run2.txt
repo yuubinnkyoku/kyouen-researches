@@ -1,0 +1,44 @@
+=== dbg_lambda33 (K2827): numerical T_lo_x verification of Lambda_33 ===
+
+-- sanity anchor: in-process machine Lambda_33 vs published K2827
+   string (gen_lambdas33 run1): common prefix = 131 chars  [PASS]
+
+-- controls (extraction vs published machine values):
+   s=31 j1=250   est = 58966827.13204771   machine = 58967976.29939598   rel 1.95e-05  [PASS]  (K2823 published prec130 string)
+   s=31 j1=1000  est = 58967903.87976278   machine = 58967976.29939598   rel 1.23e-06  [PASS]  (K2823 published prec130 string)
+   s=32 j1=250   est = -130941036.89400895   machine = -130943584.11147106   rel 1.95e-05  [PASS]  (K2825 published prec130 string)
+   s=32 j1=1000  est = -130943423.58970538   machine = -130943584.11147106   rel 1.23e-06  [PASS]  (K2825 published prec130 string)
+   controls: ALL PASS
+
+-- target s = 33 (published K2827 machine Lambda_33 = 290481497.09133673):
+   j1=250   est = 290475858.89456594   machine = 290481497.09133673   rel 1.94e-05  [PASS]
+   j1=1000  est = 290481141.59176201   machine = 290481497.09133673   rel 1.22e-06  [PASS]
+   j1=2000  est = 290481408.10279518   machine = 290481497.09133673   rel 3.06e-07  [PASS]  [the 4j member j=8000 carries ~1e2-class realized noise: clean; the j1=4000 pair (4j=16000, ~5e7 abs, the declared-dead K2825 bonus point) is EXCLUDED]
+   Lambda_33 numerical check: PASS
+   [d-array through d33 = -e34 (one order deeper than the K2825
+    verifier); the numerical route uses NO multiset formula and NO
+    new derivatives -- an independent wall against gen_lambdas33:
+    the machine route consumes EN'(c0)..Z17th(c0), this route
+    consumes e34 itself -- and e34 is the PROVED closed form of
+    this kit, so both walls are anchored to proved constants and
+    PIN-INDEPENDENT (no e35+ estimate enters: the K2828 pin
+    revision does not touch this verification)]
+   K2825 numerical prediction was +290481117.94780731 (j1=1000,
+   weak, declared spread rel 2.03e-1): the machine value
+   +290481497.09 lands 379.14 abs = 1.31e-6 rel away -- confirmed
+   at its declared accuracy (the j1=1000 Richardson point is
+   truncation-limited ~Lambda_35/j^2, rel ~1e-6 class), and this
+   verifier re-closes the same constant from the n=34 abscissa]
+
+-- bonus s = 34 (numerical estimate of Lambda_34; machine value
+   needs EO'(c0) = LETDER[34][1] = n=35 grade -- prediction for the
+   e35 kit):
+   j1=1000:  Lambda_34 ~ -643864560.59668386
+   j1=2000:  Lambda_34 ~ -643865051.34558010   [both 4j members (4000/8000) below
+   the kill zone; j1=4000 (4j=16000, ~1e9 abs j^34-amplified noise)
+   excluded]
+   spread rel = 7.62e-07  [COMPUTED-weak, truncation ~Lambda_36/j^2]
+   [sign: -;  |L34/L33| ~ 2.2165 -- extends the decreasing ratio
+    series 2.2266 -> 2.2233 -> 2.2206 -> 2.2184 -> ...]
+
+DBG-LAMBDA33: PASS

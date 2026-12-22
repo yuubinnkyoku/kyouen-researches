@@ -1,0 +1,242 @@
+=== rest(j) = j^34*(T_lo(x_trunc33)-1), e34 = rest/G' (Richardson) ===
+-- ns62 namespace (informational; stored prec62 constants, the small-j channel is CONSTANT-noise, not tLoX noise):
+  j=      10: rest=-137999841.012066  e34_raw=+1854941571.584263  [informational: namespace noise + small-j truncation]
+  j=     100: rest=-14206496158.608740  e34_raw=+190958338197.297882  [informational: the ns62 stored constants carry ~1e-53-class errors, j^(35-k)-amplified through the x-channel; the same constant-noise wall the order-33 kit relabelled (the order-32 kit had understated its own j=1e2 deviation by ~200x)]
+  rich(1e1,1e2): e34 = +211969826711.266052  [informational: namespace-noise-limited at j=1e2]
+-- prec130 (THE PRIMARY DECADE PAIR (1e2,1e3) SURVIVES its first post-move order -- the K2824 ~order-45 next-move prediction stands; the ratio-2 pair (1e3,2e3) is the TIGHTEST 2-point instrument at order 34; the old (1e3,1e4) pair is FULLY noise-dead; (1e4,1e5) noise-garbage):
+  j=        100: rest=-185587653.6546720266  e34_raw=+2494598917.0142064095  [clean: the primary pair's lower member: noise envelope ~7.2e-59 abs: dead; the C34/1e2 truncation keeps e34_raw ~3.6e-2 (rel) off-asymptote: convergence witness]
+  j=       1000: rest=-191680783.5310027003  e34_raw=+2576500459.9854016304  [clean: the primary pair's upper member: noise ~7.2e-25 abs, dead; truncation C34/j dominates]
+  j=       2000: rest=-192028187.3301725686  e34_raw=+2581170130.2145881653  [clean: the ratio-2 pair's upper member: noise ~7.2e-127*(2e3)^34 ~ 1.2e-14 abs: dead]
+  j=      10000: rest=-5268000000.0000000000  e34_raw=+70810459834.1637115479  [NOISE-DEAD -- THE DEAD-PAIR WITNESS: envelope ~7.2e-127*1e136 = 7.2e9 abs ~ 9.7e10 e34-units (rel ~37) vs the truncation floor rel ~1e-4; the REALIZED noise is ~-5.1e9 abs (the order-33 run measured the same j=1e4 rounding path at -5.09e5 abs rest; the j^34 vs j^33 amplification is x1e4) -> rel ~-26: the (1e3,1e4) pair that MOVED at order 33 is now fully dead: 20th quantitative confirmation of the one-j-power-per-order law]
+  j=      30000: rest=-84720083034306161949016064.0000000000  e34_raw=+1138775253767606695186399232.0000000000  [NOISE-DEAD: noise ~7.2e-127*(3e4)^34 ~ 1.2e26 abs ~ 1.6e27 e34-units vs signal 2.6e9: dead]
+  j=     100000: rest=-50779999999999996303140950142521777294671872.0000000000  e34_raw=+682565518295146832621648748359629188070637568.0000000000  [NOISE-GARBAGE: noise ~7.2e-127*1e170 ~ 7.2e43 abs ~ 9.7e44 e34-units vs signal 2.6e9: rel ~ 4e35: dead]
+  j=     300000: rest=-846366971258078328607489698783145813945320829787194131480576.0000000000  e34_raw=+11376544119824023629104742506946071823379703757948466478710784.0000000000  [NOISE-GARBAGE: noise ~7.2e-127*(3e5)^34 ~ 1.2e60 abs: dead]
+  j=    1000000: rest=-508499999999999974597080432416929826947569496716326276931940470717835944919040.0000000000  e34_raw=+6835064317705438627514984515063963992508964469926187336803067181298522114752512.0000000000  [NOISE-GARBAGE: ~7.2e77 abs: excluded]
+  rich(1e2,1e3):  e34 = +2585600631.42664576  [PRIMARY decade pair, first post-move order: truncation-limited: the C34'*1.1e-5 first-neglected term ~2e4 abs -> rel ~1e-4, the same floor as at order 33 (no extra price this order); noise dead-clean at both members]
+  rich(1e3,2e3):  e34 = +2585839800.44377470  [ratio-2 pair: THE TIGHTEST 2-point rest instrument at order 34 (the K2824 prediction CONFIRMED): truncation C34'*5e-7 -> rel ~6e-6; noise dead-clean]
+  rich(1e3,1e4):  e34 = +78392010875.73908997  [NOISE-DEAD: realized noise ~-5.1e9 rest-abs x 10/9 -> ~-7.6e11 e34-units: rel ~-26: the DEAD-PAIR WITNESS -- the pair that moved at order 33 is fully dead at order 34]
+  rich(1e4,1e5):  e34 = +758406131439052036246276387066254653411819520.0000  [NOISE-GARBAGE: the j=1e5 member carries ~9.7e44 e34-units of noise]
+  rich(3e4,3e5):  e34 = +12640604577582248635366124197268955476898111892108866796650496.0000  [noise-garbage, informational]
+  rich(1e5,1e6):  e34 = +7594515908561598475016649461182182213898849411029097040892296868109469016391680.0000  [noise-garbage, informational]
+  closed form e34 = +2585852702.2109680176
+  PRIMARY rel diff = 9.75e-05  [(1e2,1e3): truncation-limited as predicted]
+  ratio-2 rel diff = 4.99e-06  [(1e3,2e3): the sharp 2-point witness, K2824 prediction ON]
+  DEAD PAIR rel diff = 2.93e+01  [(1e3,1e4): noise-dead: fully dead one order after the move -- the law; the next pair move stays predicted at ~order 45]
+  (the order-26 pair move bought a 6-order stay; the order-33 move is the law's 20th quantitative confirmation; the (1e2,1e3) pair is 1 order into its predicted ~12-order stay)
+
+=== C34 extraction: NOISE-FREE small-j multi-fits (order-34 window) ===
+-- raw C34 channel (witnesses):
+  j=       1000: C34 = +695767435.484325  [clean: truncation C34'/j dominates: convergence witness]
+  j=      10000: C34 = -50756234490335.132812  [NOISE-POLLUTED: ~7.2e9 rest-noise x 1e4 ~ 7.2e13 abs rides the x-j amplification: excluded]
+  rich(1e3,1e4)  C34 = -56395893407865.195312  [ARTIFACT WITNESS: the C34-channel crossover ~7e3 kills the decade pair at order 34 -- the C_n-route pairs live at small j, as the order-32/33 refinements already established]
+-- noise-free small-j C34s (j <= 5e3, dead clean):
+  j=  100: C34s = +678889731.181501  [monotone increasing toward the limit: the C34/j tail]
+  j=  200: C34s = +688173798.493724  [monotone increasing toward the limit: the C34/j tail]
+  j=  500: C34s = +693854899.615319  [monotone increasing toward the limit: the C34/j tail]
+  j= 1000: C34s = +695767435.484325  [monotone increasing toward the limit: the C34/j tail]
+  j= 2000: C34s = +696727272.628893  [monotone increasing toward the limit: the C34/j tail]
+  j= 3000: C34s = +697047749.198262  [monotone increasing toward the limit: the C34/j tail]
+  j= 5000: C34s = +697302846.341585  [monotone increasing toward the limit: the C34/j tail]
+-- square C-fits (constant column included; the order-32 lesson -- the first scratch dropped it and produced garbage -- stands):
+  Cfit2(1000,2000): C34 = +6.976871e+08  C34' = -1.919674e+09
+  Cfit2(500,1000): C34 = +6.976800e+08  C34' = -1.912536e+09
+  Cfit3(500,1000,2000): C34 = +6.976895e+08  C34' = -1.926813e+09  C34'' = +4.758947e+09
+  Cfit3(200,500,1000): C34 = +6.976894e+08  C34' = -1.926662e+09  C34'' = +4.708874e+09
+  Cfit3(500,1000,5000): C34 = +6.976874e+08  C34' = -1.923749e+09  C34'' = +3.737613e+09
+  Cfit3(200,1000,2000): C34 = +6.976895e+08  C34' = -1.926763e+09  C34'' = +4.725565e+09
+  Cfit4(500,1000,2000,5000): C34 = +6.976861e+08  C34' = -1.914897e+09  C34'' = -7.156619e+09  C34''' = +3.404447e+12
+  Cfit4(200,500,1000,2000): C34 = +6.976895e+08  C34' = -1.926852e+09  C34'' = +4.797892e+09  C34''' = -1.112733e+10
+  Cfit4(100,200,500,1000): C34 = +6.976895e+08  C34' = -1.926848e+09  C34'' = +4.795994e+09  C34''' = -1.088998e+10
+  Cfit5(500,1000,2000,3000,5000): C34 = +6.976810e+08  C34' = -1.871347e+09  C34'' = -1.147510e+11  C34''' = +9.818995e+13  C34'''' = -2.561770e+16
+  Cfit5(200,500,1000,2000,5000): C34 = +6.976859e+08  C34' = -1.913687e+09  C34'' = -1.014525e+10  C34''' = +6.037286e+12  C34'''' = -7.115781e+14
+  -> C34 (Cfit4(200,500,1e3,2e3))    = +697689500.374165
+     C34 (Cfit5(200,500,1e3,2e3,5e3)) = +697685942.483841  [fit stability |diff| = 3.56e+03 -- the j=5e3 member carries ~2.1e3 abs realized noise at order 34 (vs 0.42 abs at order 33: the j-power price): the prec200 Cfit5 below agrees with Cfit4 to 0.13 abs, so this prec130 offset IS that member noise]
+  -> e35 (H'-route, Cfit4) = (C34 - H'(c0)e34)/G' = -5.56163593e+09
+     e35 (H'-route, Cfit5) = -5.56158811e+09  [route stability |diff| = 4.78e+04 -- the C-channel at j<=2e3 is noise-clean even at prec130: the Cfit4 value is the SHARPEST prec130 e35 estimate (the prec200 verification in the e35 section confirms it to 7 digits)]
+  -> K2789 law C_n ~ -3.5*G'*e_n at n=34: -3.5*G'*e34 = +6.733179e+08  vs C34 = +6.976895e+08  gap = -3.49 percent  [the ~3.4-percent law continues (order-33 closed gap: -3.41 percent on the PROVED pair)]
+-- residual scans (the C-fit tail structure; NO noise at small j):
+  j=  100: obs = +678889731.1815  Cfit3 resid = +85.4431  Cfit5 resid = +169384417.4799
+  j=  200: obs = +688173798.4937  Cfit3 resid = -0.0000  Cfit5 resid = +6455667.5209
+  j=  500: obs = +693854899.6153  Cfit3 resid = -0.0000  Cfit5 resid = +0.0000
+  j= 1000: obs = +695767435.4843  Cfit3 resid = +0.0000  Cfit5 resid = +0.0000
+  j= 2000: obs = +696727272.6289  Cfit3 resid = +0.0000  Cfit5 resid = +0.0000
+  j= 3000: obs = +697047749.1983  Cfit3 resid = +0.0220  Cfit5 resid = +0.0000
+  j= 5000: obs = +697302846.3416  Cfit3 resid = -1475.5283  Cfit5 resid = +0.0000
+  [the small-j C-channel stays TRUNCATION-limited, not noise-limited -- the order-32/33 structure carries to order 34]
+
+=== K2791 relation C_n = G'e_{n+1} + H'(c0)e_n: n=33 closure with the PROVED pair, n=34 the sixth way ===
+  K2791 relation at n=33 CLOSED WITH THE PROVED PAIR:
+    C33 = G'e34 + H'(c0)*e33
+    = -324568194.930407  vs e33-kit Cfit4 -324568194.871194  |diff| = 5.92e-02
+    vs e33-kit Cfit5 -324568195.642377  |diff| = 7.12e-01  (the closed-form pair reproduces the e33-kit fit constants; the e34 main run measured |closed - Cfit4| = 0.06: same wall, now re-derived inside the dbg harness)
+  C33 Richardson re-extraction (rest33 route, prec130, pair (1e2,1e3) -- the C33-channel crossover 1.2e4 keeps (1e3,1e4) dead, exactly as at order 33: the shallower channel buys one j-power, no more):
+    raw  C33(1e2)  = -315829737.204310   C33(1e3) = -323674803.094452
+    rich(1e2,1e3)  = -324546477.082245   closed = -324568194.930407
+    |diff| = 2.17e+04  rel = 6.69e-05  -> PASS (the C33''*1.1e-5 truncation ~1e4 abs: the same pair-floor as the order-33 re-extraction)
+  K2791 relation at n=34 CLOSED THE SIXTH WAY (dual route):
+    e35 = (C34 - H'(c0)e34)/G'  [C-route, noise-free Cfit4]  vs  the Newton multi-j fit  ->  see the e35 section
+
+=== Newton e34_j at prec130 (end-to-end; deviation = e35/j + noise) ===
+  j=        100: e34_j = +2531408805.135802  (closed +2585852702.210968, diff -5.444e+07)  [clean: deviation = e35/1e2 = -5.6e7]
+  j=       1000: e34_j = +2580303017.929590  (closed +2585852702.210968, diff -5.550e+06)  [clean: deviation = e35/1e3 = -5.56e6]
+  j=      10000: e34_j = +70880338955.889999  (closed +2585852702.210968, diff +6.829e+10)  [NOISE-DEAD: realized ~+6.83e10 abs (the order-33 run measured this same channel at +7.088034e10; envelope ~1.9e11, rel ~26) -- the point that was noise-marginal at order 33 DIES completely at order 34 (one j-power per order); EXCLUDED from the fits below]
+  j=      30000: e34_j = +1139197846589041798935478272.000000  (closed +2585852702.210968, diff +1.139e+27)  [NOISE-DEAD: noise ~3e27 abs vs signal 2.6e9: witness]
+  j=     100000: e34_j = +682643014381335971947901702159800924702244864.000000  (closed +2585852702.210968, diff +6.826e+44)  [GARBAGE: noise ~1.9e45 abs: excluded]
+  -> e34 (Newton rich(1e2,1e3) -- THE NEWTON PAIR) = +2585735708.2400  (closed +2585852702.2110, rel 4.52e-05  -> PASS [truncation e36*1.1e-5 ~ +1.3e5 abs: rel ~5e-5; the Newton pair stays at (1e2,1e3) in lockstep with the rest route])
+  -> e34 (Newton rich(1e3,1e4) -- the DEAD OLD PAIR) = +78469231837.8856  (rel 2.93e+01  [noise-dominated witness: the same move, the same law])
+  -> e35 clean single-j route: (e34_j(1e3) - e34)*1e3 = -5.549684e+09  [the j=1e3 member is dead clean: the single-j e35 witness, e35 + e36/1e3 + ... ; the j=1e4 version of this route carries the realized +6.83e10 noise amplified x1e4 = ~6.8e14]
+  -> e35 noise-dead single-j route: (e34_j(1e4) - e34)*1e4 = +6.829449e+14  [ARTIFACT WITNESS: ~1.9e15 envelope rides this single-j estimate; the prec200 multi-j fits below give e35 = -5.561636e9]
+
+=== e35: the realized-noise wall (the K2824 pin revision) ===
+-- raw e35_j = (gj - series through e34)*j^33 (prec130 witnesses):
+  j=       1000: e35_j = -5.549684e+09  [clean: noise ~1.9e-20 abs; e35_j = e35 + e36/1e3 + ...: THE SLEEPING-REFUTATION WITNESS -- the closure gate below discriminates the old and clean pins]
+  j=      10000: e35_j = +6.829449e+14  [NOISE-DEAD: envelope ~1.9e15 abs vs signal 5.6e9: the channel that will carry e36 at order 35 needs j <= 3e3 there: excluded]
+
+-- (1) THE REALIZED-NOISE MEASUREMENT (e34_j: prec130 - prec200,
+   the same deterministic gj path, TOL 1e-124 vs 1e-194):
+  j=    50: prec130 - prec200 = +3.281e-68
+  j=   100: prec130 - prec200 = +6.215e-58
+  j=   200: prec130 - prec200 = +1.120e-47
+  j=   500: prec130 - prec200 = +3.902e-34
+  j=  1000: prec130 - prec200 = +6.771e-24
+  j=  2000: prec130 - prec200 = +1.170e-13
+  j=  3000: prec130 - prec200 = +1.136e-07  [+1.1e-7: below the cliff: clean]
+  j=  5000: prec130 - prec200 = +3.968e+00  [THE FIT-MEMBER POISON: +3.97 abs rides every prec130 fit that uses j=5000 -- the x^1 coefficient amplifies it by 1/x = 5000, the x^5 by 2.4e15 per unit]
+  j=  8000: prec130 - prec200 = +3.458e+07  [above the cliff]
+  j= 10000: prec130 - prec200 = +6.830e+10  [+6.83e10: the SAME deterministic path the order-33 kit printed raw at +7.088034e10 -- the (j/1e4)^2 envelope model was calibrated at THIS point]
+  [the realized noise jumps SEVEN orders between j=3000 and j=5000: the prec130 fit sets -- this kit AND the order-33 kit -- put their largest member exactly on the cliff]
+
+-- (2) the prec130 multi-j fits of d(j) = e35/j + ... (witnesses):
+  Nfit3(1000,2000,5000): e35 = -5.561595e+09  e36 = +1.185339e+10  e37 = +5.693051e+10
+  Nfit4(500,1000,2000,5000): e35 = -5.561590e+09  e36 = +1.181669e+10  e37 = +1.349060e+11  e38 = -4.586796e+13
+  Nfit5(200,500,1000,2000,5000): e35 = -5.561588e+09  e36 = +1.180043e+10  e37 = +1.750884e+11  e38 = -8.126671e+13  e39 = +9.567230e+15
+  Nfit6(100,200,500,1000,2000,5000): e35 = -5.561587e+09  e36 = +1.179194e+10  e37 = +1.972495e+11  e38 = -1.034278e+14  e39 = +1.806069e+16  e40 = -9.762598e+17
+  -> prec130 fit stability: 3fit -5561594599.3596  4fit -5561590012.5632  5fit -5561588099.1172  6fit -5561587122.8574
+  [the fits converge to e35 = -5.561587e9 -- but that limit is NOISE-BIASED: the j=5000 member carries the measured +3.97 abs, and the x^1 coefficient amplifies it by 1/x = 5000 into a ~+2e4..5e4 bias.  The apparent 3fit->6fit convergence is the truncation sequence riding on a common noise offset: NOT a pin.  The order-33 kit's pins fell the same way, one power gentler -- see the injection proof]
+
+-- (3) THE NOISE-INJECTION PROOF (the K2824 pin mechanism):
+   the clean prec200 d33 data + the MEASURED prec130 noise,
+   refit on the order-33 kit's own j-sets:
+   (the K2824 published pins: 4fit e35 -5.561668e9, 5fit -5.561671e9, 6fit -5.561673e9; e36 +1.200934e10 / +1.201760e10 / +1.202204e10; e37 6fit -4.652256e10; e38 5fit +1.968186e12, 6fit +3.667885e12; e39 6fit -1.953677e14)
+  Nfit4 clean: e34 = +2.585853e+09  e35 = -5.561636e+09  e36 = +1.197719e+10  e37 = -2.562077e+10
+  Nfit4 inj  : e34 = +2.585853e+09  e35 = -5.561668e+09  e36 = +1.200934e+10  e37 = -3.480542e+10
+  Nfit5 clean: e34 = +2.585853e+09  e35 = -5.561636e+09  e36 = +1.197742e+10  e37 = -2.582322e+10  e38 = +5.471618e+10
+  Nfit5 inj  : e34 = +2.585853e+09  e35 = -5.561671e+09  e36 = +1.201760e+10  e37 = -4.208771e+10  e38 = +1.968186e+12
+  Nfit6 clean: e34 = +2.585853e+09  e35 = -5.561636e+09  e36 = +1.197742e+10  e37 = -2.582584e+10  e38 = +5.572312e+10  e39 = -1.157402e+11
+  Nfit6 inj  : e34 = +2.585853e+09  e35 = -5.561673e+09  e36 = +1.202204e+10  e37 = -4.652256e+10  e38 = +3.667885e+12  e39 = -1.953677e+14
+  -> injected 5fit e35 = -5561671334.0178  vs the K2824 published -5561671000: |diff| = 334.02  [REPRODUCED: the published pin IS the injected noise -- the 7.9e-4 abs member noise, amplified by the x^2 sensitivity 2.5e7, plus the same amplifications at 2.4e15 per unit into the wild e38/e39 pins (35x/1600x off the clean values)]
+
+-- (4) THE CLEAN PIN (prec200: the j=5000 member noise drops to
+   ~1e-68; THREE INDEPENDENT ROUTES):
+  route 1 -- d34 Newton fits (the x^1 coefficient, prec200):
+  Nfit3200(1000,2000,5000): e35 = -5.561636e+09  e36 = +1.197738e+10  e37 = -2.573138e+10
+  Nfit4200(500,1000,2000,5000): e35 = -5.561636e+09  e36 = +1.197742e+10  e37 = -2.582540e+10  e38 = +5.530740e+10
+  Nfit5200(200,500,1000,2000,5000): e35 = -5.561636e+09  e36 = +1.197742e+10  e37 = -2.582590e+10  e38 = +5.574490e+10  e39 = -1.182439e+11
+  Nfit6200(100,200,500,1000,2000,5000): e35 = -5.561636e+09  e36 = +1.197742e+10  e37 = -2.582591e+10  e38 = +5.575058e+10  e39 = -1.204222e+11  e40 = +2.503748e+11
+  Nfit7200(50,100,200,500,1000,2000,5000): e35 = -5.561636e+09  e36 = +1.197742e+10  e37 = -2.582591e+10  e38 = +5.575071e+10  e39 = -1.204792e+11  e40 = +2.600920e+11  e41 = -5.196359e+11
+  -> route-1 stability: 3fit -5561635930.3038  4fit -5561635935.8345  5fit -5561635935.8582  6fit -5561635935.8584  7fit -5561635935.8584
+  route 2 -- d33 Newton fits (the exact-identity route:
+   d34(j) = j*d33(j) - e34, so both channels are the SAME data):
+  Nfit6-200: e34 = +2.585853e+09  e35 = -5.561636e+09  e36 = +1.197742e+10  e37 = -2.582584e+10  e38 = +5.572312e+10  e39 = -1.157402e+11
+  -> route-2 e35 (5fit/6fit): -5561635934.8295 / -5561635935.8364
+  route 3 -- H'-route C-fits on the prec200 C34s channel:
+  C34 (Cfit4-200) = +697689500.374165  (Cfit5-200) +697689500.501840  [prec200 Cfit4/Cfit5 agree to 0.13 abs: the prec130 Cfit5 offset was pure member noise]
+  -> route-3 e35 (H'-route, Cfit4/Cfit5-200): -5561635934.1415 / -5561635935.8577
+  THE PIN: e35 = -5.561636e+09  (7 digits, three-route prec200 agreement; the 8th digit stays fit-level)
+  K2824 pin revisions (order-33 prec130 pins -> clean):
+    e35: -5.561671e9 -> -5.561636e+09  (the injected-noise artifact)
+    e36: +1.201760e10 -> +1.197742e+10
+    e37: -4.652256e10 -> -2.582591e+10  (the old pin had the right sign by luck of the noise)
+    e38: +3.667885e12 -> +5.575071e+10  (the old pin was 66x off)
+    e39: -1.953677e14 -> -1.204792e+11  (the old pin was 1600x off)
+  [alternation RESTORED through e39: e35<0, e36>0, e37<0, e38>0, e39<0, e40>0, e41<0 -- the clean series grows ~x2.2-4.6 per order, nothing like the polluted x50-200 jumps]
+
+-- the sleeping-refutation closure (raw e35_j(1e3), dead clean):
+  raw e35_j(1e3) = -5549684281.3779
+  clean-pin model = -5549684281.2577  |diff| = 0.12  -> PASS  [the 7-s.f. raw witness rounds at +-500]
+  K2824-pin model = -5549696254.6750  |diff| = 11973.30  [MISS by 11973 = 18x the witness rounding: the order-33 pins were already refuted by their own kit's clean raw e35_j channel -- the witness was printed there as the e34_j deviation route and never checked against the pins]
+
+  DUAL ROUTE (the K2791 relation at n=34, closed the sixth way):
+    e35 (Newton 7-fit, prec200)   = -5.56163594e+09
+    e35 (H'-route Cfit4, prec200) = -5.56163593e+09
+    |diff| = 1.717e+00  -> PASS  [TWO INDEPENDENT ROUTES -- the Newton deviation channel and the rest-side C34 constant channel -- agree on e35; the e36 value stays fit-level (COMPUTED, not closed): the honest epistemic level of this route]
+    route-1 vs route-2 |diff| = 1.029e+00  -> PASS  [the exact-identity cross-check: d34 = j*d33 - e34]
+
+  -> closed-form ratio e34/e33 = -2.147845  (both PROVED; the order-33 fit measured -2.14785: the closed form SHARPENS the fit estimate)
+  (ratio history: e26/e25 = -2.116193, e27/e26 = -2.121161, e28/e27 = -2.125779, e29/e28 = -2.130084, e30/e29 = -2.134104, e31/e30 = -2.137869, e32/e31 = -2.141402, e33/e32 = -2.144720, e34/e33 = -2.147845)
+  -> drift33 (closed) = -0.003126  vs drift32 -0.003318: ratio 0.942  [the x0.94 rule at the 21st measurement, entirely in PROVED constants]
+  -> ratio e35/e34 = -2.150794  drift34 = -0.002948  (the x0.94 rule predicts -0.002938: ON -- the 22nd measurement, now from the CLEAN pin)
+  -> ratio e36/e35 = -2.153579  drift35 = -0.002786  (predicts -0.002772: ON -- the 23rd; the drift law rides through the pin revision untouched: the old pin was only 1.5e-5-rel off e35, so the old-pin drift34 (-0.002950) and the clean drift34 (-0.002948) agree to 2e-6 -- the drift law was ROBUST to the revision, but the ratio VALUE -2.150794 is now the clean-pin value)
+  -> e35 = -5.561636e+09  (alternation maintained: e35/e34 = -2.1508)
+  -> e36 = +1.197742e+10  e37 = -2.582591e+10  e38 = +5.575071e+10  e39 ~ -1.205e+11  (alternation through e39 gated from the clean prec200 7fit)
+
+=== route (b): per-letter Decimal convolution of the d-array ===
+  C_H(pos  2) = +215225821.95716354
+  C_K(pos  3) = +210393051.66171095
+  C_L(pos  4) = +186586305.08334184
+  C_M(pos  5) = +150962280.59488514
+  C_N(pos  6) = +109269351.46720938
+  C_P(pos  7) = +65990481.74499522
+  C_Q(pos  8) = +24485570.09032915
+  C_R(pos  9) = -12867538.41356133
+  C_S(pos 10) = -44534420.43571675
+  C_T(pos 11) = -69689112.79764681
+  C_U(pos 12) = -88084291.31456442
+  C_V(pos 13) = -99928164.91862461
+  C_W(pos 14) = -105769680.41453245
+  C_X(pos 15) = -106393565.39563330
+  C_Y(pos 16) = -102726581.25311728
+  C_Z(pos 17) = -95756120.20637441
+  C_J(pos 18) = -86461969.87518308
+  C_E(pos 19) = -75761700.37853566
+  C_EA(pos 20) = -64469720.23202381
+  C_EB(pos 21) = -53269619.25319717
+  C_EC(pos 22) = -42698991.98035307
+  C_ED(pos 23) = -33145537.19506087
+  C_EE(pos 24) = -24852880.88515688
+  C_EF(pos 25) = -17934292.36330450
+  C_EG(pos 26) = -12392273.99071562
+  C_EH(pos 27) = -8141917.25796231
+  C_EI(pos 28) = -5035939.43732179
+  C_EJ(pos 29) = -2889446.75431139
+  C_EK(pos 30) = -1502706.12284756
+  C_EL(pos 31) = -680534.88926860
+  C_EM(pos 32) = -247316.84995736
+  C_EN(pos 33) = -57097.16189137
+  C_EO(pos 34) = +2006.21074015
+  sum_p C_p (route b)      = -192376550.9664870203
+G'(c0) * e34 (D-form)     = -192376550.9664870203
+  |route-b - D-form| = 1.92e-53  (prec62 arithmetic noise; gate 1e-41)
+
+=== cross-validation vs the e33 kit prec130 published constants ===
+  51 constants cross-validation: PASS  (NMAX=34 extension: all 51 published e33 rows reproduce byte-exact)
+-- my closed-form e34 vs the K2824 (e33-kit dbg_eq33) estimates:
+  Newton 3-fit +2585852707.9040: diff = -5.6930  (= the e36*fit-tail-class residual: the order-33 3-fit was fit-limited, now closed)
+  Newton 4-fit +2585852711.3846: diff = -9.1736  (= the model-truncation floor ~7-10 abs: the multi-j fits sit sharp-side of the closed form, as the e34 main run measured)
+  Newton 5-fit +2585852711.7782: diff = -9.5672  (= sub-fit-spread agreement)
+  Newton 6-fit +2585852711.9736: diff = -9.7626  (= the 6-fit converges to the same floor)
+  H'-route Cfit4 +2585852701.4151: diff = +0.7959  (= the C-fit truncation tail: the H'-route estimate was Cfit-limited, now closed)
+  raw e34_j(1e3) +2.580303e9: diff = +5549702.2110  vs the CLEAN-pin model e35/1e3 + e36/1e6 + e37/1e9 = +5549684.3370  resid = +17.8740  (= the e38/1e12 tail + the 7-s.f. rounding of the raw witness: the raw single-j witness closes quantitatively with the CLEAN pins -- and closed with the old pins too (the e35 sensitivity of THIS witness is only 1/1e3: 32 abs, below its 7-s.f. rounding: that is why the refutation slept in the e35_j witness, not here)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  EO(c0)      : prec130 - prec62 = +2.2385e-52
+  EN'(c0)     : prec130 - prec62 = -5.7736e-52
+  EM''(c0)    : prec130 - prec62 = +1.0559e-51
+  EL3rd(c0)   : prec130 - prec62 = -5.8682e-52
+  EK4th(c0)   : prec130 - prec62 = -4.8822e-51
+  EJ5th(c0)   : prec130 - prec62 = +2.5193e-50
+  EI6th(c0)   : prec130 - prec62 = -7.5786e-50
+  EH7th(c0)   : prec130 - prec62 = +1.6803e-49
+  EG8th(c0)   : prec130 - prec62 = -2.8929e-49
+  EF9th(c0)   : prec130 - prec62 = +3.9079e-49
+  EE10th(c0)  : prec130 - prec62 = -4.1150e-49
+  ED11th(c0)  : prec130 - prec62 = +3.3398e-49
+  EC12th(c0)  : prec130 - prec62 = -2.0566e-49
+  EB13th(c0)  : prec130 - prec62 = +9.4176e-50
+  EA14th(c0)  : prec130 - prec62 = -3.0630e-50
+  E15th(c0)   : prec130 - prec62 = +6.2469e-51
+  J16th(c0)   : prec130 - prec62 = -5.8907e-52
+  Z17th(c0)   : prec130 - prec62 = +1.0330e-53
+  e34         : prec130 - prec62 = +3.2405e-48
+  (in-run prec62 arithmetic noise; extends the K2790/K2798/K2800/K2802/K2804/K2806/K2808/K2810/K2812/K2814/K2818/K2820/K2822/K2824 tables; Z17th(c0) = LETDER[17][17] is the Z^(17) true-top FIRST SURVIVAL at n=34=2p -- the K2802 general rule 7th verification point)
+DBG-EQ34: PASS
