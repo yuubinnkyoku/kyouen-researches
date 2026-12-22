@@ -1,0 +1,83 @@
+n=38 regression: regenerated vs published dform-e38-final.txt: BYTE-EXACT (sha256 baa77f365dbf91f4..., published MANIFEST pin baa77f36...)
+source tokens: 386114   inverted tokens: 386114
+TOKEN-SEQUENCE EXACT MATCH: 386114 tokens
+  feature 'ESc0 * D1'                  (ES'(c0) first alive at d1 (the EIGHTEENTH two-char letter WITH a prime, beyond ER')): OK
+  feature 'ERcc0 * (D1 ** 2 / 2'       (ER''(c0) first alive at d1^2/2 (two-char letter with a SECOND derivative beyond EQ'')): OK
+  feature 'ERc0 * D2'                  (ER'(c0) with the multiset (2) -- the SECOND multiset of ER' (second appearance)): OK
+  feature 'EQccc0 * (D1 ** 3 / 6'      (EQ 3rd derivative first alive (two-char letter with a THIRD derivative beyond EP3rd)): OK
+  feature 'EQcc0 * (D1 * D2'           (EQ''(c0) SECOND appearance with the multiset (1,2)): OK
+  feature 'EQc0 * D3'                  (EQ'(c0) THIRD appearance, multiset (3)): OK
+  feature 'EPcccc0 * (D1 ** 4 / 24'    (EP 4th derivative first alive (two-char letter with a FOURTH derivative beyond EO4th)): OK
+  feature 'EPccc0 * (D1 ** 2 * D2 / 2' (EP 3rd derivative SECOND appearance with the multiset (1,1,2)): OK
+  feature 'EPcc0 * (D1 * D3 + D2 ** 2 / 2' (EP''(c0) THIRD appearance with the multisets (1,3),(2,2)): OK
+  feature 'EPc0 * D4'                  (EP'(c0) FOURTH appearance, multiset (4)): OK
+  feature 'EOccccc0 * (D1 ** 5 / 120'  (EO 5th derivative first alive (two-char letter with a FIFTH derivative beyond EN5th)): OK
+  feature 'EOcccc0 * (D1 ** 3 * D2 / 6' (EO 4th derivative SECOND appearance with the multiset (1,1,1,2)): OK
+  feature 'EOccc0 * (D1 ** 2 * D3 / 2 + D1 * D2 ** 2 / 2' (EO 3rd derivative THIRD appearance with the multisets (1,1,3),(1,2,2)): OK
+  feature 'EOc0 * D5'                  (EO'(c0) FIFTH appearance, multiset (5)): OK
+  feature 'ENcccccc0 * (D1 ** 6 / 720' (EN 6th derivative first alive (two-char letter with a SIXTH derivative beyond EM6th)): OK
+  feature 'ENccccc0 * (D1 ** 4 * D2 / 24' (EN 5th derivative SECOND appearance with the multiset (1,1,1,1,2)): OK
+  feature 'ENcccc0 * (D1 ** 3 * D3 / 6 + D1 ** 2 * D2 ** 2 / 4' (EN 4th derivative THIRD appearance with the multisets (1,1,1,3),(1,1,2,2)): OK
+  feature 'EMccccccc0 * (D1 ** 7 / 5040' (EM 7th derivative first alive (two-char letter with a SEVENTH derivative beyond EL7th)): OK
+  feature 'EMcccccc0 * (D1 ** 5 * D2 / 120' (EM 6th derivative SECOND appearance with the multiset (1,1,1,1,1,2)): OK
+  feature 'ELcccccccc0 * (D1 ** 8 / 40320' (EL 8th derivative first alive (two-char letter with an EIGHTH derivative beyond EK8th)): OK
+  feature 'ELccccccc0 * (D1 ** 6 * D2 / 720' (EL 7th derivative SECOND appearance with the multiset (1,1,1,1,1,1,2)): OK
+  feature 'EKccccccccc0 * (D1 ** 9 / 362880' (EK 9th derivative first alive (two-char letter with a NINTH derivative beyond EJ9th)): OK
+  feature 'EKcccccccc0 * (D1 ** 7 * D2 / 5040' (EK 8th derivative SECOND appearance with the multiset (1,1,1,1,1,1,1,2)): OK
+  feature 'EJcccccccccc0 * (D1 ** 10 / 3628800' (EJ 10th derivative first alive (two-char letter with a TENTH derivative beyond EI10th)): OK
+  feature 'EJccccccccc0 * (D1 ** 8 * D2 / 40320' (EJ 9th derivative SECOND appearance with the multiset (1^8,2)): OK
+  feature 'EIccccccccccc0 * (D1 ** 11 / 39916800' (EI 11th derivative first alive (two-char letter with an ELEVENTH derivative beyond EH11th)): OK
+  feature 'EIcccccccccc0 * (D1 ** 9 * D2 / 362880' (EI 10th derivative SECOND appearance with the multiset (1^9,2)): OK
+  feature 'EHcccccccccccc0 * (D1 ** 12 / 479001600' (EH 12th derivative first alive (the EIGHTH two-char letter with a TWELFTH derivative)): OK
+  feature 'EHccccccccccc0 * (D1 ** 10 * D2 / 3628800' (EH 11th derivative SECOND appearance with the multiset (1^10,2)): OK
+  feature 'EGccccccccccccc0 * (D1 ** 13 / 6227020800' (EG 13th derivative first alive (the SEVENTH two-char letter with a THIRTEENTH derivative)): OK
+  feature 'EGcccccccccccc0 * (D1 ** 11 * D2 / 39916800' (EG 12th derivative SECOND appearance with the multiset (1^11,2)): OK
+  feature 'EFcccccccccccccc0 * (D1 ** 14 / 87178291200' (EF 14th derivative first alive (the SEVENTH two-char letter with a FOURTEENTH derivative)): OK
+  feature 'EFccccccccccccc0 * (D1 ** 12 * D2 / 479001600' (EF 13th derivative SECOND appearance with the multiset (1^12,2)): OK
+  feature 'EEccccccccccccccc0 * (D1 ** 15 / 1307674368000' (EE 15th derivative first alive (the SIXTH two-char letter with a FIFTEENTH derivative)): OK
+  feature 'EEcccccccccccccc0 * (D1 ** 13 * D2 / 6227020800' (EE 14th derivative SECOND appearance with the multiset (1^13,2)): OK
+  feature 'EDcccccccccccccccc0 * (D1 ** 16 / 20922789888000' (ED 16th derivative first alive (the FIFTH two-char letter with a SIXTEENTH derivative)): OK
+  feature 'EDccccccccccccccc0 * (D1 ** 14 * D2 / 87178291200' (ED 15th derivative SECOND appearance with the multiset (1^14,2)): OK
+  feature 'ECccccccccccccccccc0 * (D1 ** 17 / 355687428096000' (EC 17th derivative first alive (the FOURTH two-char letter with a SEVENTEENTH derivative)): OK
+  feature 'ECcccccccccccccccc0 * (D1 ** 15 * D2 / 1307674368000' (EC 16th derivative SECOND appearance with the multiset (1^15,2)): OK
+  feature 'EBcccccccccccccccccc0 * (D1 ** 18 / 6402373705728000' (EB 18th derivative first alive (the THIRD two-char letter with an EIGHTEENTH derivative)): OK
+  feature 'EBccccccccccccccccc0 * (D1 ** 16 * D2 / 20922789888000' (EB 17th derivative SECOND appearance with the multiset (1^16,2)): OK
+  feature 'EAccccccccccccccccccc0 * (D1 ** 19 / 121645100408832000' (EA 19th derivative FIRST ALIVE (superscript-paren display, denominator 19!; the FIRST two-char letter with a NINETEENTH derivative, a new record -- 8th consecutive kit EC12th -> EB13th -> EA14th -> EA15th -> EA16th -> EA17th -> EA18th -> EA19th)): OK
+  feature 'EAcccccccccccccccccc0 * (D1 ** 17 * D2 / 355687428096000' (EA 18th derivative SECOND appearance with the multiset (1^17,2)): OK
+  feature 'Eccccccccccccccccccc0 * (D1 ** 18 * D2 / 6402373705728000' (E 19th derivative SECOND appearance with the multiset (1^18,2) -- the E TRUE TOP (deg 19, first alive at n=38=2p) consumed again; E20th does NOT exist, the 2p rule exact): OK
+  feature 'Ecccccccccccccccccc0 * (D1 ** 17 * D3 / 355687428096000' (E 18th derivative THIRD appearance with the multiset (1^17,3)): OK
+  feature 'D1 ** 16 * D2 ** 2 / 41845579776000' (E 18th derivative SECOND multiset (1^16,2^2)): OK
+  feature 'Eccccccccccccccccc0 * (D1 ** 16 * D4 / 20922789888000' (E 17th derivative FOURTH appearance with the multiset (1^16,4)): OK
+  feature 'D1 ** 15 * D2 * D3 / 1307674368000' (E 17th derivative SECOND multiset (1^15,2,3)): OK
+  feature 'D1 ** 14 * D2 ** 3 / 523069747200' (E 17th derivative THIRD multiset (1^14,2^3)): OK
+  feature 'Jcccccccccccccccccc0 * (D1 ** 17 * D4 / 355687428096000' (J 18th derivative FOURTH appearance with the multiset (1^17,4) -- a non-first-alive consumption of the J TRUE TOP (first alive at n=36=2p)): OK
+  feature 'D1 ** 16 * D2 * D3 / 20922789888000' (J 18th derivative SECOND multiset (1^16,2,3)): OK
+  feature 'D1 ** 15 * D2 ** 3 / 7846046208000' (J 18th derivative THIRD multiset (1^15,2^3)): OK
+  feature 'Zccccccccccccccccc0 * (D1 ** 16 * D6 / 20922789888000' (Z 17th derivative SIXTH appearance with the multiset (1^16,6)): OK
+  feature 'Ycccccccccccccccc0 * (D1 ** 15 * D8 / 1307674368000' (Y 16th derivative EIGHTH appearance with the multiset (1^15,8)): OK
+  feature 'Xccccccccccccccc0 * (D1 ** 14 * D10 / 87178291200' (X 15th derivative TENTH appearance with the multiset (1^14,10)): OK
+  feature 'Wcccccccccccccc0 * (D1 ** 13 * D12 / 6227020800' (W 14th derivative TWELFTH appearance with the multiset (1^13,12)): OK
+  feature 'Ucccccccccccc0'             (U 12th derivative (SIXTEENTH appearance, 172 multisets -- the machine is authoritative; TRUE TOP of U first alive at n=24=2p)): OK
+  feature 'ET0'                        (ET(c0) bare two-char letter (position 39, two-char naming 20th application -- EA..ET)): OK
+  feature 'Tccccccccccc0'              (T 11th derivative (EIGHTEENTH appearance, 278 multisets; TRUE top of T, first alive at n=22=2p)): OK
+  feature 'D1 ** 19'                   (d1^19 exponent-19 multiset (the EA19th first-alive term)): OK
+  feature 'D37'                        (D-index 37 (d37 = -e38, deepest d in the n=39 equation)): OK
+  feature '121645100408832000'         (denominator 19! (the EA19th first-alive term)): OK
+  multiset count Zccccccccccccccccc0: 7 (expect 7, Z17th SIXTH appearance): OK
+  multiset count Ycccccccccccccccc0: 15 (expect 15, Y16th EIGHTH appearance): OK
+  multiset count Xccccccccccccccc0: 30 (expect 30, X15th TENTH appearance): OK
+  multiset count Wcccccccccccccc0: 56 (expect 56, W14th TWELFTH appearance): OK
+  multiset count Vccccccccccccc0: 101 (expect 101, V13th FOURTEENTH appearance): OK
+  multiset count Ucccccccccccc0: 172 (expect 172, U12th SIXTEENTH appearance): OK
+  multiset count Tccccccccccc0: 278 (expect 278, T11th EIGHTEENTH appearance): OK
+  multiset count Scccccccccc0: 423 (expect 423, S10th TWENTIETH appearance): OK
+  multiset count Rccccccccc0: 598 (expect 598, R9th TWENTY-SECOND appearance): OK
+  multiset count Qcccccccc0: 764 (expect 764, Q8th TWENTY-FOURTH appearance): OK
+  multiset count Pccccccc0: 860 (expect 860, P7th TWENTY-SIXTH appearance): OK
+  multiset count Ncccccc0: 811 (expect 811, N6th TWENTY-EIGHTH appearance): OK
+  multiset count Jcccccccccccccccccc0: 3 (expect 3, J18th FOURTH appearance): OK
+  multiset count Ecccccccccccccccccc0: 2 (expect 2, E18th THIRD appearance): OK
+  multiset count Eccccccccccccccccc0: 3 (expect 3, E17th FOURTH appearance): OK
+  multiset count Eccccccccccccccccccc0: 1 (expect 1, E19th SECOND appearance): OK
+DBG-DFORM39: PASS
+dform-e39-final.txt written, 381 lines
