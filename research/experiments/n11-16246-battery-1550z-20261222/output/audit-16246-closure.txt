@@ -1,0 +1,63 @@
+PASS gate-4pass 528105 pp=4
+PASS gate-node-exact 528105 ['6911397']
+PASS gate-uniform 528105 ['1']
+PASS res15-consistent 528105 res15=1 resfin=1
+PASS gate-legal 528105 
+PASS third-AB 528105 rows=2
+PASS third-AB-pair-identical 528105 
+PASS third-legal 528105 
+PASS third-vs-gate 528105 third=1 gate=1
+PASS gate-4pass 546529 pp=4
+PASS gate-node-exact 546529 ['3307940']
+PASS gate-uniform 546529 ['2']
+PASS res15-consistent 546529 res15=2 resfin=2
+PASS gate-legal 546529 
+PASS third-AB 546529 rows=2
+PASS third-AB-pair-identical 546529 
+PASS third-legal 546529 
+PASS third-vs-gate 546529 third=2 gate=2
+PASS gate-4pass 547560 pp=4
+PASS gate-node-exact 547560 ['2839890']
+PASS gate-uniform 547560 ['1']
+PASS res15-consistent 547560 res15=1 resfin=1
+PASS gate-legal 547560 
+PASS third-AB 547560 rows=2
+PASS third-AB-pair-identical 547560 
+PASS third-legal 547560 
+PASS third-vs-gate 547560 third=1 gate=1
+PASS gate-4pass 547566 pp=4
+PASS gate-node-exact 547566 ['13537472']
+PASS gate-uniform 547566 ['1']
+PASS res15-consistent 547566 res15=1 resfin=1
+PASS gate-legal 547566 
+PASS third-AB 547566 rows=2
+PASS third-AB-pair-identical 547566 
+PASS third-legal 547566 
+PASS A30B30-escalation 547566 rows=2
+PASS A30B30-pair-identical 547566 
+PASS A30B30-vs-gate 547566 third=1 gate=1
+PASS A30B30-legal 547566 
+PASS done-keys-subset done=['528105', '546529', '547560', '547566']
+PASS completeness-not-claimed done=4/61
+PASS stop-lines-are-win-keys stop=['547560', '528105', '547566'] win=['528105', '547560', '547566']
+PASS first-win-is-earliest-stop first=['STOP_FIRST_WIN', '547560', '16:06:50Z']
+PASS stop-count n=3
+PASS verdict-csv-rows csv=['528105', '546529', '547560', '547566']
+PASS verdict-cap 528105 15000000 vs 15000000
+PASS verdict-pair 528105 
+PASS verdict-key-legal 528105 
+PASS verdict-cap 546529 15000000 vs 15000000
+PASS verdict-pair 546529 
+PASS verdict-key-legal 546529 
+PASS verdict-cap 547560 15000000 vs 15000000
+PASS verdict-pair 547560 
+PASS verdict-key-legal 547560 
+PASS verdict-cap 547566 15000000 vs 15000000
+PASS verdict-pair 547566 
+PASS verdict-key-legal 547566 
+PASS k18cal-gate-4passes n=4
+PASS k18cal-gate-pin 
+PASS k18cal-third-2brackets n=2
+PASS k18cal-third-pin 
+AUDIT_16246_CLOSURE checks=61 PASS=61 FAIL=0
+TERMINAL: STOP_AT_WIN 4/61, WIN children 528105 547560 547566 (first 547560 @15M two-impl; 528105 in-flight completion WIN @15M two-impl; 547566 stop-marker race-window launch completed post-stop, WIN gate @15M + third @30M), 1 LOSS(2) (546529), 57 keys unmeasured, completeness not claimed
