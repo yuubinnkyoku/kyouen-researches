@@ -2298,6 +2298,34 @@ class F16BaseChangeTests(unittest.TestCase):
         self.assertFalse(self.d["pair_73248_73250"]["same_f16_two_point"])
 
 
+class F16IsomorphismTests(unittest.TestCase):
+    """F16-isomorphism classes after resolving 2 of 3 candidate pairs (K2957)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f16_isomorphism_classes.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_bounds_and_classes(self):
+        d = self.d
+        self.assertEqual(d["n_f16_isomorphism_classes_after_resolved_merges"], 23)
+        self.assertEqual(d["n_f16_two_point_values"], 22)
+        self.assertEqual((d["bounds"]["lower"], d["bounds"]["upper"]), (22, 23))
+        self.assertTrue(d["remaining_candidate_pair"]["open"])
+        self.assertEqual(d["remaining_candidate_pair"]["f4_classes"],
+                         [[66880, 66881], [66882, 66891]])
+
+    def test_merges_and_isos(self):
+        d = self.d
+        self.assertEqual(d["n_merged_groups"], 10)
+        self.assertEqual(d["n_singletons"], 13)
+        self.assertEqual(len(d["isomorphisms"]), 2)
+        self.assertTrue(all(x["found"] and x["verified"] is True
+                            and x["homogeneous_bad"] == 0
+                            for x in d["isomorphisms"]))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

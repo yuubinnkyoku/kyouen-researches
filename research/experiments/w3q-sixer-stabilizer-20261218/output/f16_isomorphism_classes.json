@@ -1,0 +1,1248 @@
+{
+ "bounds": {
+  "current": "22 <= N <= 23",
+  "lower": 22,
+  "upper": 23
+ },
+ "checks": {
+  "all_36_orbits_covered": true,
+  "all_found_isomorphisms_verified_homogeneously": true,
+  "candidate_pair_still_open": true,
+  "n_classes_after_merges_23": true,
+  "profile_constant_inside_each_class": true
+ },
+ "f16_isomorphism_classes": [
+  {
+   "aut_f2": [
+    720,
+    48
+   ],
+   "classes_f2": [
+    "C16",
+    "C17"
+   ],
+   "members": [
+    66880,
+    66881
+   ],
+   "merged": true,
+   "n_eckardt_f16": 45,
+   "n_lines_f16": 27,
+   "n_members": 2,
+   "n_points_f16": 369,
+   "tangent_profile_f16": [
+    [
+     1,
+     33,
+     324
+    ],
+    [
+     3,
+     49,
+     45
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    16,
+    48
+   ],
+   "classes_f2": [
+    "C18",
+    "C19"
+   ],
+   "members": [
+    66882,
+    66891
+   ],
+   "merged": true,
+   "n_eckardt_f16": 45,
+   "n_lines_f16": 27,
+   "n_members": 2,
+   "n_points_f16": 369,
+   "tangent_profile_f16": [
+    [
+     1,
+     33,
+     324
+    ],
+    [
+     3,
+     49,
+     45
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    4
+   ],
+   "classes_f2": [
+    "C20"
+   ],
+   "members": [
+    66904
+   ],
+   "merged": false,
+   "n_eckardt_f16": 1,
+   "n_lines_f16": 3,
+   "n_members": 1,
+   "n_points_f16": 241,
+   "tangent_profile_f16": [
+    [
+     0,
+     17,
+     192
+    ],
+    [
+     1,
+     17,
+     12
+    ],
+    [
+     1,
+     33,
+     36
+    ],
+    [
+     3,
+     49,
+     1
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    12,
+    12,
+    4,
+    4
+   ],
+   "classes_f2": [
+    "C6",
+    "C7",
+    "C7",
+    "C8"
+   ],
+   "members": [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   "merged": true,
+   "n_eckardt_f16": 4,
+   "n_lines_f16": 9,
+   "n_members": 4,
+   "n_points_f16": 321,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     86
+    ],
+    [
+     0,
+     18,
+     96
+    ],
+    [
+     1,
+     32,
+     84
+    ],
+    [
+     1,
+     33,
+     45
+    ],
+    [
+     3,
+     48,
+     6
+    ],
+    [
+     3,
+     49,
+     4
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    18,
+    6
+   ],
+   "classes_f2": [
+    "C22",
+    "C23"
+   ],
+   "members": [
+    67144,
+    67145
+   ],
+   "merged": true,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 0,
+   "n_members": 2,
+   "n_points_f16": 273,
+   "tangent_profile_f16": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     17,
+     270
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    4,
+    24,
+    24
+   ],
+   "classes_f2": [
+    "C13",
+    "C12",
+    "C11"
+   ],
+   "members": [
+    67176,
+    67194,
+    67195
+   ],
+   "merged": true,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 0,
+   "n_members": 3,
+   "n_points_f16": 225,
+   "tangent_profile_f16": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     16,
+     128
+    ],
+    [
+     0,
+     18,
+     96
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    2
+   ],
+   "classes_f2": [
+    "C18"
+   ],
+   "members": [
+    67920
+   ],
+   "merged": false,
+   "n_eckardt_f16": 5,
+   "n_lines_f16": 27,
+   "n_members": 1,
+   "n_points_f16": 369,
+   "tangent_profile_f16": [
+    [
+     0,
+     18,
+     40
+    ],
+    [
+     1,
+     32,
+     176
+    ],
+    [
+     1,
+     33,
+     28
+    ],
+    [
+     3,
+     48,
+     120
+    ],
+    [
+     3,
+     49,
+     5
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    2
+   ],
+   "classes_f2": [
+    "C20"
+   ],
+   "members": [
+    67928
+   ],
+   "merged": false,
+   "n_eckardt_f16": 1,
+   "n_lines_f16": 3,
+   "n_members": 1,
+   "n_points_f16": 241,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     136
+    ],
+    [
+     0,
+     17,
+     16
+    ],
+    [
+     0,
+     18,
+     32
+    ],
+    [
+     1,
+     17,
+     4
+    ],
+    [
+     1,
+     18,
+     8
+    ],
+    [
+     1,
+     32,
+     32
+    ],
+    [
+     1,
+     33,
+     12
+    ],
+    [
+     3,
+     49,
+     1
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C20",
+    "C20"
+   ],
+   "members": [
+    68105,
+    68109
+   ],
+   "merged": true,
+   "n_eckardt_f16": 1,
+   "n_lines_f16": 3,
+   "n_members": 2,
+   "n_points_f16": 241,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     93
+    ],
+    [
+     0,
+     17,
+     15
+    ],
+    [
+     0,
+     18,
+     72
+    ],
+    [
+     1,
+     18,
+     12
+    ],
+    [
+     1,
+     32,
+     48
+    ],
+    [
+     3,
+     49,
+     1
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C7",
+    "C8"
+   ],
+   "members": [
+    68121,
+    68125
+   ],
+   "merged": true,
+   "n_eckardt_f16": 1,
+   "n_lines_f16": 9,
+   "n_members": 2,
+   "n_points_f16": 321,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     68
+    ],
+    [
+     0,
+     17,
+     9
+    ],
+    [
+     0,
+     18,
+     108
+    ],
+    [
+     1,
+     32,
+     114
+    ],
+    [
+     1,
+     33,
+     6
+    ],
+    [
+     3,
+     48,
+     15
+    ],
+    [
+     3,
+     49,
+     1
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C23",
+    "C22"
+   ],
+   "members": [
+    68169,
+    68173
+   ],
+   "merged": true,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 0,
+   "n_members": 2,
+   "n_points_f16": 273,
+   "tangent_profile_f16": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     16,
+     125
+    ],
+    [
+     0,
+     17,
+     15
+    ],
+    [
+     0,
+     18,
+     132
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C13",
+    "C13"
+   ],
+   "members": [
+    68185,
+    68189
+   ],
+   "merged": true,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 0,
+   "n_members": 2,
+   "n_points_f16": 225,
+   "tangent_profile_f16": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     16,
+     125
+    ],
+    [
+     0,
+     17,
+     15
+    ],
+    [
+     0,
+     18,
+     84
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C15"
+   ],
+   "members": [
+    69936
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 2,
+   "n_members": 1,
+   "n_points_f16": 289,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     112
+    ],
+    [
+     0,
+     17,
+     15
+    ],
+    [
+     0,
+     18,
+     128
+    ],
+    [
+     1,
+     32,
+     16
+    ],
+    [
+     1,
+     33,
+     18
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    18,
+    6
+   ],
+   "classes_f2": [
+    "C21",
+    "C24"
+   ],
+   "members": [
+    69968,
+    69969
+   ],
+   "merged": true,
+   "n_eckardt_f16": 6,
+   "n_lines_f16": 9,
+   "n_members": 2,
+   "n_points_f16": 321,
+   "tangent_profile_f16": [
+    [
+     0,
+     17,
+     180
+    ],
+    [
+     1,
+     33,
+     135
+    ],
+    [
+     3,
+     49,
+     6
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    5
+   ],
+   "classes_f2": [
+    "C25"
+   ],
+   "members": [
+    70162
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 2,
+   "n_members": 1,
+   "n_points_f16": 289,
+   "tangent_profile_f16": [
+    [
+     0,
+     17,
+     255
+    ],
+    [
+     1,
+     33,
+     34
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C13"
+   ],
+   "members": [
+    70178
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 0,
+   "n_members": 1,
+   "n_points_f16": 225,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     128
+    ],
+    [
+     0,
+     17,
+     17
+    ],
+    [
+     0,
+     18,
+     80
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C24"
+   ],
+   "members": [
+    70179
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 9,
+   "n_members": 1,
+   "n_points_f16": 321,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     98
+    ],
+    [
+     0,
+     17,
+     8
+    ],
+    [
+     0,
+     18,
+     80
+    ],
+    [
+     1,
+     32,
+     108
+    ],
+    [
+     1,
+     33,
+     9
+    ],
+    [
+     3,
+     48,
+     18
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C20"
+   ],
+   "members": [
+    70192
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 3,
+   "n_members": 1,
+   "n_points_f16": 241,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     99
+    ],
+    [
+     0,
+     17,
+     14
+    ],
+    [
+     0,
+     18,
+     68
+    ],
+    [
+     1,
+     18,
+     12
+    ],
+    [
+     1,
+     32,
+     42
+    ],
+    [
+     1,
+     33,
+     3
+    ],
+    [
+     3,
+     48,
+     3
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C14"
+   ],
+   "members": [
+    70193
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 0,
+   "n_members": 1,
+   "n_points_f16": 273,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     128
+    ],
+    [
+     0,
+     17,
+     17
+    ],
+    [
+     0,
+     18,
+     128
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C14"
+   ],
+   "members": [
+    72226
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 0,
+   "n_members": 1,
+   "n_points_f16": 273,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     133
+    ],
+    [
+     0,
+     17,
+     16
+    ],
+    [
+     0,
+     18,
+     124
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C15"
+   ],
+   "members": [
+    73248
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 2,
+   "n_members": 1,
+   "n_points_f16": 289,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     109
+    ],
+    [
+     0,
+     17,
+     14
+    ],
+    [
+     0,
+     18,
+     132
+    ],
+    [
+     1,
+     32,
+     32
+    ],
+    [
+     1,
+     33,
+     2
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C25"
+   ],
+   "members": [
+    73250
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 2,
+   "n_members": 1,
+   "n_points_f16": 289,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     109
+    ],
+    [
+     0,
+     17,
+     14
+    ],
+    [
+     0,
+     18,
+     132
+    ],
+    [
+     1,
+     32,
+     32
+    ],
+    [
+     1,
+     33,
+     2
+    ]
+   ]
+  },
+  {
+   "aut_f2": [
+    1
+   ],
+   "classes_f2": [
+    "C20"
+   ],
+   "members": [
+    78091
+   ],
+   "merged": false,
+   "n_eckardt_f16": 0,
+   "n_lines_f16": 3,
+   "n_members": 1,
+   "n_points_f16": 241,
+   "tangent_profile_f16": [
+    [
+     0,
+     16,
+     104
+    ],
+    [
+     0,
+     17,
+     13
+    ],
+    [
+     0,
+     18,
+     64
+    ],
+    [
+     1,
+     18,
+     12
+    ],
+    [
+     1,
+     32,
+     42
+    ],
+    [
+     1,
+     33,
+     3
+    ],
+    [
+     3,
+     48,
+     3
+    ]
+   ]
+  }
+ ],
+ "isomorphisms": [
+  {
+   "M": [
+    [
+     1,
+     7,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     6
+    ],
+    [
+     0,
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "found": true,
+   "from": 67176,
+   "homogeneous_bad": 0,
+   "lambda": 1,
+   "mode": "local8",
+   "n_candidates": 6,
+   "n_q_tuples": 6,
+   "seconds": 0.6,
+   "to": 67194,
+   "verified": true
+  },
+  {
+   "M": [
+    [
+     5,
+     2,
+     1,
+     0
+    ],
+    [
+     3,
+     6,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "found": true,
+   "from": 69968,
+   "homogeneous_bad": 0,
+   "lambda": 1,
+   "mode": "local6",
+   "n_candidates": 131,
+   "n_q_tuples": 1,
+   "seconds": 0.3,
+   "to": 69969,
+   "verified": true
+  }
+ ],
+ "merged_groups": [
+  {
+   "aut_f2": [
+    720,
+    48
+   ],
+   "classes_f2": [
+    "C16",
+    "C17"
+   ],
+   "members": [
+    66880,
+    66881
+   ]
+  },
+  {
+   "aut_f2": [
+    16,
+    48
+   ],
+   "classes_f2": [
+    "C18",
+    "C19"
+   ],
+   "members": [
+    66882,
+    66891
+   ]
+  },
+  {
+   "aut_f2": [
+    12,
+    12,
+    4,
+    4
+   ],
+   "classes_f2": [
+    "C6",
+    "C7",
+    "C7",
+    "C8"
+   ],
+   "members": [
+    66912,
+    66913,
+    66920,
+    66921
+   ]
+  },
+  {
+   "aut_f2": [
+    18,
+    6
+   ],
+   "classes_f2": [
+    "C22",
+    "C23"
+   ],
+   "members": [
+    67144,
+    67145
+   ]
+  },
+  {
+   "aut_f2": [
+    4,
+    24,
+    24
+   ],
+   "classes_f2": [
+    "C13",
+    "C12",
+    "C11"
+   ],
+   "members": [
+    67176,
+    67194,
+    67195
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C20",
+    "C20"
+   ],
+   "members": [
+    68105,
+    68109
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C7",
+    "C8"
+   ],
+   "members": [
+    68121,
+    68125
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C23",
+    "C22"
+   ],
+   "members": [
+    68169,
+    68173
+   ]
+  },
+  {
+   "aut_f2": [
+    2,
+    2
+   ],
+   "classes_f2": [
+    "C13",
+    "C13"
+   ],
+   "members": [
+    68185,
+    68189
+   ]
+  },
+  {
+   "aut_f2": [
+    18,
+    6
+   ],
+   "classes_f2": [
+    "C21",
+    "C24"
+   ],
+   "members": [
+    69968,
+    69969
+   ]
+  }
+ ],
+ "n_f16_isomorphism_classes_after_resolved_merges": 23,
+ "n_f16_tangent_profile_values": 21,
+ "n_f16_two_point_values": 22,
+ "n_f2_orbits": 36,
+ "n_merged_groups": 10,
+ "n_singletons": 13,
+ "profile_groups_split_across_classes": [
+  [
+   66880,
+   66881,
+   66882,
+   66891
+  ],
+  [
+   73248,
+   73250
+  ]
+ ],
+ "remaining_candidate_pair": {
+  "f4_classes": [
+   [
+    66880,
+    66881
+   ],
+   [
+    66882,
+    66891
+   ]
+  ],
+  "note": "if this pair is F16-isomorphic then N=22 (= #F16 two-point values) and the two-point invariant is complete; otherwise N=23 and this pair is the unique 2-point collision.",
+  "open": true
+ },
+ "two_point_groups_split_across_classes": [
+  [
+   66880,
+   66881,
+   66882,
+   66891
+  ]
+ ]
+}

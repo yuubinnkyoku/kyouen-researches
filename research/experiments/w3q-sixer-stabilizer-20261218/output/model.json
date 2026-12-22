@@ -1201,6 +1201,23 @@
   "n_f16_profiles": 21,
   "upper_bound_f16_classes": 25
  },
+ "f16_isomorphism_classes": {
+  "bounds": [
+   22,
+   23
+  ],
+  "n_classes_after_merges": 23,
+  "open_pair": [
+   [
+    66880,
+    66881
+   ],
+   [
+    66882,
+    66891
+   ]
+  ]
+ },
  "f2_iso_aut_structures": {
   "aut720_polynomial": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
   "aut_orders": [
@@ -6682,10 +6699,106 @@
    ],
    "gate": "VERIFYF16/all_36_rows_and_partitions_reproduced",
    "ok": true
+  },
+  {
+   "detail": [
+    22,
+    23
+   ],
+   "gate": "F16ISO/23_classes_after_resolved_merges_22_le_N_le_23",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     66880,
+     66881
+    ],
+    [
+     66882,
+     66891
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921
+    ],
+    [
+     67144,
+     67145
+    ],
+    [
+     67176,
+     67194,
+     67195
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     69968,
+     69969
+    ]
+   ],
+   "gate": "F16ISO/merged_groups_10_singletons_13_expected",
+   "ok": true
+  },
+  {
+   "detail": [
+    "local8",
+    "local6"
+   ],
+   "gate": "F16ISO/two_isomorphisms_verified_homogeneous",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     66880,
+     66881
+    ],
+    [
+     66882,
+     66891
+    ]
+   ],
+   "gate": "F16ISO/only_open_pair_is_66880_class_pair",
+   "ok": true
+  },
+  {
+   "detail": [
+    45,
+    0
+   ],
+   "gate": "VERIFYF16ISO/all_45_checks_passed",
+   "ok": true
+  },
+  {
+   "detail": [
+    23,
+    10,
+    13
+   ],
+   "gate": "VERIFYF16ISO/union_find_23_classes_open_pair_22_23",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 471,
+ "gates_total": 477,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -9190,6 +9303,11 @@
    22,
    25
   ]
+ },
+ "verify_f16_iso": {
+  "n_checks": 45,
+  "n_classes": 23,
+  "n_failed": 0
  },
  "verify_f2_iso": {
   "all_passed": true,

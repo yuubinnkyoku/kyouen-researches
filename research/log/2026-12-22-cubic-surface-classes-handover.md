@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (471 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (260 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (475 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (262 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -332,5 +332,30 @@ uv run --locked python -m unittest test_sixer   # テスト (260 個, ~35 秒)
   subagent verifyf16: 57 チェック全通過 (36 行再計算・別 GF(16) モデル・未正規化 8x 再現)。
   新ゲート `F16BASE/*` 4 + `VERIFYF16/*` 2 = 6 → **471 ゲート / 260 テスト**。
 - 残る問い: 3 候補合流対の F16-同型性 (正確な N)、F32 以降、F16 Aut、twist 等。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 8): F16 候補対 B・C を合流 → 23 類 (K2957)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f16-isomorphism-classes.md`。
+
+- **点ごとの local two-point profile** (Q≠P にわたる |X(F16)∩T_P∩T_Q| の多重集合) で
+  点を型分けし、F16 frame search を制限:
+  - `local8` (型サイズ 1,8,24,96,96): 67176 → 67194 を発見 (Q 6 個目, 0.6 s, λ=1)。
+  - `local6` (型サイズ 6,135,180; 6 点型 = Eckardt 6 点): 69968 → 69969 を発見
+    (Q 1 個目, 0.3 s, λ=1)。
+  両方 homogeneous 4369 点で検証。
+- F4-同型 25 類 + この 2 辺 → **23 F16-同型類** (10 合流群 + 13 単独)。
+  3 重 {67176,67194,67195}; 2 重 {69968,69969}; 他は F4 からの合流群。
+- **残る候補は A = {66880,66881} ~ {66882,66891} の 1 対のみ** (未決)。
+  → **22 ≤ N ≤ 23** (N=22 ⟺ A 同型 ⟺ 2 点完全; N=23 ⟺ A 非同型)。
+  A の 4 軌道は 3 点交差ヒスト・local/型別 local プロファイル・直線配置まで一致。
+- 新規: `f16_isom_search.py`, `f16_isom_summary.py`; 出力
+  `output/f16_isom_local8_67176_67194.json`, `output/f16_isom_local6_69968_69969.json`,
+  `output/f16_isomorphism_classes.json`, `output/verify_f16_iso.json`。
+  subagent verifyf16iso: 45 チェック全通過 (2 同型・local 型・F4 遷移・23 類・open 対)。
+  新ゲート `F16ISO/*` 4 + `VERIFYF16ISO/*` 2 = 6 → **477 ゲート / 262 テスト**。
+  K2956 更新、K2957 追加。
+- 残る問い: A の F16-同型性 (N=22 or 23)、F16 Aut、F32 以降、twist。
 - 残る問い: 36 類の幾何的分類 (名前・線配置); q=3 の同型類; 文献値照合;
   特異 106 軌道の分類; Aut=720 の群の同定 (aut_structures 参照)。

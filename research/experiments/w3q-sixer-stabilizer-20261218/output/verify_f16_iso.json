@@ -1,0 +1,2159 @@
+{
+ "basis_and_search_restrictions": [
+  {
+   "Q_tuple_space_size": 336,
+   "T_size1_pool": 1,
+   "T_size8_pool": 8,
+   "allowed_basis_exists_in_S": true,
+   "allowed_basis_exists_in_T": true,
+   "basis_first_point_in_size1_type": true,
+   "basis_k2957_encoding": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     2,
+     14
+    ],
+    [
+     1,
+     2,
+     12,
+     14
+    ],
+    [
+     1,
+     4,
+     4,
+     11
+    ]
+   ],
+   "basis_local_type_sizes": [
+    1,
+    8,
+    8,
+    8
+   ],
+   "basis_on_X": true,
+   "basis_other_points_in_size8_type": true,
+   "basis_rank": 4,
+   "from": 67176,
+   "mode": "local8",
+   "to": 67194,
+   "unique_size1_exists_in_both": true,
+   "unique_size8_exists_in_both": true
+  },
+  {
+   "Q_tuple_space_size": 360,
+   "T_size6_pool": 6,
+   "allowed_basis_exists_in_S": true,
+   "allowed_basis_exists_in_T": true,
+   "basis_all_points_in_size6_type": true,
+   "basis_k2957_encoding": [
+    [
+     0,
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     0,
+     1,
+     7
+    ],
+    [
+     1,
+     6,
+     0,
+     0
+    ],
+    [
+     1,
+     7,
+     0,
+     0
+    ]
+   ],
+   "basis_local_type_sizes": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "basis_on_X": true,
+   "basis_rank": 4,
+   "from": 69968,
+   "mode": "local6",
+   "size6_type_equals_eckardt_in_S": true,
+   "size6_type_equals_eckardt_in_T": true,
+   "to": 69969,
+   "unique_size6_exists_in_both": true
+  }
+ ],
+ "bounds": {
+  "N_eq_22_iff_open_pair_isomorphic": true,
+  "N_eq_23_iff_open_pair_nonisomorphic": true,
+  "claim": "22 <= N <= 23",
+  "lower": 22,
+  "open_pair_decides": "only one 2-point collision remains, on {66880,66881,66882,66891} (two final classes); N=22 iff these two classes are F16-isomorphic (then the 2-point invariant is complete); N=23 otherwise (this pair is the unique 2-point collision).",
+  "reason_lower": "each F16-isomorphism class has one F16 two-point invariant value; 22 distinct values were recomputed",
+  "reason_upper": "23 F16-isomorphism classes are explicitly witnessed (25 F4 classes collapsed by 2 new F16 edges)",
+  "upper": 23
+ },
+ "checks": [
+  {
+   "detail": "commutative, associative, distributive, every nonzero invertible; modulus y^4 + y^3 + 1; order of y = 15",
+   "name": "own_gf16_field_axioms",
+   "ok": true
+  },
+  {
+   "detail": "K2957 GF(16) assumed as F2[x]/(x^4+x+1) base-2 digits; alpha roots of x^4+x+1 in own field = [6, 7, 12, 13]; psi=[0, 1, 6, 7, 13, 12, 11, 10, 5, 4, 3, 2, 8, 9, 14, 15]",
+   "name": "psi_is_field_isomorphism_to_k2957_encoding",
+   "ok": true
+  },
+  {
+   "detail": "normalised first-nonzero=1 representative per point",
+   "name": "pg316_4369_points",
+   "ok": true
+  },
+  {
+   "detail": "mismatches=[]; recomputed in 10.7 s",
+   "name": "all_36_geometry_rows_recomputed_equal_to_reported",
+   "ok": true
+  },
+  {
+   "detail": "distinct profile values=21",
+   "name": "f16_tangent_profile_values_21",
+   "ok": true
+  },
+  {
+   "detail": "distinct 2-point values=22",
+   "name": "f16_two_point_values_22",
+   "ok": true
+  },
+  {
+   "detail": "reported profile=21 two-point=22",
+   "name": "reported_invariant_value_counts_match",
+   "ok": true
+  },
+  {
+   "detail": "profile equal=True, two-point equal=False",
+   "name": "73248_73250_same_profile_separated_by_two_point",
+   "ok": true
+  },
+  {
+   "detail": "rank=4 det=1",
+   "name": "iso_67176_67194_invertible",
+   "ok": true
+  },
+  {
+   "detail": "bad=0 / 4369; lambda=1",
+   "name": "iso_67176_67194_homogeneous_4369",
+   "ok": true
+  },
+  {
+   "detail": "bad monomials=0; nonzero T(Mx) monomials=6",
+   "name": "iso_67176_67194_coefficient_identity",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "iso_67176_67194_inverse_check",
+   "ok": true
+  },
+  {
+   "detail": "bijection=True; local mismatches=0",
+   "name": "iso_67176_67194_bijection_and_local_preservation",
+   "ok": true
+  },
+  {
+   "detail": "rank=4 det=1",
+   "name": "iso_69968_69969_invertible",
+   "ok": true
+  },
+  {
+   "detail": "bad=0 / 4369; lambda=1",
+   "name": "iso_69968_69969_homogeneous_4369",
+   "ok": true
+  },
+  {
+   "detail": "bad monomials=0; nonzero T(Mx) monomials=5",
+   "name": "iso_69968_69969_coefficient_identity",
+   "ok": true
+  },
+  {
+   "detail": "bad=0",
+   "name": "iso_69968_69969_inverse_check",
+   "ok": true
+  },
+  {
+   "detail": "bijection=True; local mismatches=0",
+   "name": "iso_69968_69969_bijection_and_local_preservation",
+   "ok": true
+  },
+  {
+   "detail": "sizes=[96, 96, 24, 8, 1]",
+   "name": "local_types_67176_sizes_1_8_24_96_96",
+   "ok": true
+  },
+  {
+   "detail": "sizes=[96, 96, 24, 8, 1]",
+   "name": "local_types_67194_sizes_1_8_24_96_96",
+   "ok": true
+  },
+  {
+   "detail": "sizes=[96, 96, 24, 8, 1]",
+   "name": "local_types_67195_sizes_1_8_24_96_96",
+   "ok": true
+  },
+  {
+   "detail": "sizes=[180, 135, 6]; type6==Eckardt: True",
+   "name": "local_types_69968_sizes_6_135_180",
+   "ok": true
+  },
+  {
+   "detail": "sizes=[180, 135, 6]; type6==Eckardt: True",
+   "name": "local_types_69969_sizes_6_135_180",
+   "ok": true
+  },
+  {
+   "detail": "69968 and 69969: size-6 local type == F16-Eckardt set ((3,49) in tangent profile)",
+   "name": "type6_is_exactly_the_six_eckardt_points",
+   "ok": true
+  },
+  {
+   "detail": "67176/67194/67195 equal=True; 69968/69969 equal=True",
+   "name": "local_profile_multisets_equal_within_iso_pairs",
+   "ok": true
+  },
+  {
+   "detail": "basis on X=True rank=4; type sizes of basis=[1, 8, 8, 8]; Q tuple space=336",
+   "name": "basis_restriction_local8_67176_67194",
+   "ok": true
+  },
+  {
+   "detail": "basis on X=True rank=4; type sizes of basis=[6, 6, 6, 6]; Q tuple space=360",
+   "name": "basis_restriction_local6_69968_69969",
+   "ok": true
+  },
+  {
+   "detail": "F4 model F2[w]/(w^2+w+1); w -> 6 in K2957 GF(16) encoding (root 6 of x^2+x+1); E4(k2957 GF16 ints)={0: 0, 1: 1, 2: 6, 3: 7}; psi(E4)={0: 0, 1: 1, 2: 11, 3: 10}",
+   "name": "f4_embedding_into_own_gf16",
+   "ok": true
+  },
+  {
+   "detail": "11 certificates; bad=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]",
+   "name": "all_f4_iso_certificates_verified_as_f16_isomorphisms",
+   "ok": true
+  },
+  {
+   "detail": "n_f4_classes=25; members=36",
+   "name": "f4_classes_25_cover_36",
+   "ok": true
+  },
+  {
+   "detail": "all 11 certificates lie inside the declared F4 classes",
+   "name": "f4_cert_endpoints_within_f4_classes",
+   "ok": true
+  },
+  {
+   "detail": "classes=23; merged=10; singletons=13",
+   "name": "union_find_gives_23_f16_classes",
+   "ok": true
+  },
+  {
+   "detail": "match=True; reported n=23",
+   "name": "union_find_partition_matches_reported_summary",
+   "ok": true
+  },
+  {
+   "detail": "merged=10 singletons=13",
+   "name": "ten_merged_groups_thirteen_singletons",
+   "ok": true
+  },
+  {
+   "detail": "merged groups: [[66880, 66881], [66882, 66891], [66912, 66913, 66920, 66921], [67144, 67145], [67176, 67194, 67195], [68105, 68109], [68121, 68125], [68169, 68173], [68185, 68189], [69968, 69969]]",
+   "name": "merged_groups_match_reported",
+   "ok": true
+  },
+  {
+   "detail": "transitivity: 67176~67194 (new F16 iso) and 67194~67195 (F4 iso, re-verified as F16 iso)",
+   "name": "triple_67176_67194_67195_merged",
+   "ok": true
+  },
+  {
+   "detail": "direct F16 iso verified",
+   "name": "pair_69968_69969_merged",
+   "ok": true
+  },
+  {
+   "detail": "two-point groups split across final classes: [[66880, 66881, 66882, 66891]]",
+   "name": "remaining_candidate_pair_is_exactly_the_open_four_set",
+   "ok": true
+  },
+  {
+   "detail": "profile split groups=[[66880, 66881, 66882, 66891], [73248, 73250]]",
+   "name": "profile_split_groups_are_open_pair_and_73248_73250",
+   "ok": true
+  },
+  {
+   "detail": "class roots: 66880/66881 -> 66881; 66882/66891 -> 66891; open=True",
+   "name": "open_pair_classes_still_separate",
+   "ok": true
+  },
+  {
+   "detail": "lower=22 upper=23",
+   "name": "bounds_22_le_N_le_23",
+   "ok": true
+  },
+  {
+   "detail": "equal flags={'tangent_profile_equal': True, 'two_point_profile_equal': True, 'local_profiles_equal': True, 'type_refined_local_profiles_equal': True, 'line_configuration_equal': True}",
+   "name": "open_pair_all_invariants_equal_across_four_reps",
+   "ok": true
+  },
+  {
+   "detail": "27 lines; 45 Eckardt; 5 Eckardt/line; 10 intersections/line; 135 intersecting / 216 skew pairs; 17 tan planes/line; line incidence {1:324,3:45}; 45 star tritangents, 0 triangles",
+   "name": "open_pair_line_configuration_claims",
+   "ok": true
+  },
+  {
+   "detail": "profile={(1,33):324,(3,49):45}; two-point histogram equal across all four",
+   "name": "open_pair_same_reported_profile_and_two_point_values",
+   "ok": true
+  },
+  {
+   "detail": "reported open pair=[[66880, 66881], [66882, 66891]] bounds={'current': '22 <= N <= 23', 'lower': 22, 'upper': 23}",
+   "name": "reported_summary_open_pair_still_open",
+   "ok": true
+  }
+ ],
+ "discrepancies": [],
+ "elapsed_seconds": 12.26,
+ "f4_certificate_checks": {
+  "all_verified_as_f16_isomorphisms": true,
+  "certificates": [
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 67194,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 67195,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 68185,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 68189,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 68105,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 68109,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 68169,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 68173,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 67144,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 67145,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 68121,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 68125,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 66912,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 66913,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 66920,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 66921,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      1,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "from": 66880,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "transvection x0 -> x0 + 2 xj",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 66881,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      2,
+      2,
+      0,
+      0
+     ],
+     [
+      0,
+      3,
+      2,
+      1
+     ],
+     [
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2
+     ]
+    ],
+    "from": 66912,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "frame search (exhaustive)",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 66920,
+    "verified_as_F16_iso": true
+   },
+   {
+    "M_f4_encoding": [
+     [
+      2,
+      2,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      3,
+      1
+     ],
+     [
+      0,
+      0,
+      2,
+      2
+     ],
+     [
+      0,
+      0,
+      2,
+      0
+     ]
+    ],
+    "from": 66882,
+    "homogeneous_bad": 0,
+    "lambda_f4_encoding": 1,
+    "local_profile_mismatches": 0,
+    "method": "frame search (exhaustive)",
+    "missing_images": 0,
+    "rank": 4,
+    "to": 66891,
+    "verified_as_F16_iso": true
+   }
+  ],
+  "n_certificates": 11,
+  "n_f4_classes": 25
+ },
+ "field": {
+  "alpha_roots_of_x4_x_1_in_own_field": [
+   6,
+   7,
+   12,
+   13
+  ],
+  "f4_embedding_into_k2957_gf16": {
+   "0": 0,
+   "1": 1,
+   "2": 6,
+   "3": 7
+  },
+  "f4_embedding_ok": true,
+  "field_axioms_ok": true,
+  "k2957_encoding": "F2[x]/(x^4+x+1), base-2 digit vector (fields.gf(16))",
+  "own_model": "F2[y]/(y^4 + y^3 + 1)",
+  "own_modulus": "y^4 + y^3 + 1",
+  "psi_is_field_isomorphism": true,
+  "psi_k2957_to_own": [
+   0,
+   1,
+   6,
+   7,
+   13,
+   12,
+   11,
+   10,
+   5,
+   4,
+   3,
+   2,
+   8,
+   9,
+   14,
+   15
+  ],
+  "y_order": 15
+ },
+ "generated_by": "subagent verifyf16iso (independent re-implementation)",
+ "independence": "Own GF(16)=F2[y]/(y^4+y^3+1), own PG(3,16), own cubic evaluation, tangent/line/local-profile code; no imports from census/fields/f16_* modules.  Only JSON data files were read.  K2957 elements are transported via the verified field isomorphism psi; F4 elements via the verified embedding F4->{0,1,6,7}.",
+ "isomorphisms": [
+  {
+   "M_k2957_encoding": [
+    [
+     1,
+     7,
+     0,
+     2
+    ],
+    [
+     0,
+     1,
+     0,
+     6
+    ],
+    [
+     0,
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "M_own_field": [
+    [
+     1,
+     10,
+     0,
+     6
+    ],
+    [
+     0,
+     1,
+     0,
+     11
+    ],
+    [
+     0,
+     0,
+     1,
+     11
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "bijection_X_F16": {
+    "bijection": true,
+    "image_size": 225,
+    "missing": 0,
+    "n_source_points": 225,
+    "n_target_points": 225
+   },
+   "coefficient_identity": {
+    "T_of_Mx_equals_lambda_S": true,
+    "bad_monomials": 0,
+    "lambda_nonzero": true,
+    "n_nonzero_monomials_T_after_transform": 6
+   },
+   "det_own": 1,
+   "from": 67176,
+   "homogeneous": {
+    "all_equal": true,
+    "bad": 0,
+    "identity": "Fval(T, M p) = lambda * Fval(S, p) for all p in PG(3,16) (unnormalised homogeneous values)",
+    "n_points_PG316": 4369
+   },
+   "inverse_homogeneous": {
+    "all_equal": true,
+    "bad": 0,
+    "identity": "Fval(S, M^-1 q) = lambda^-1 * Fval(T, q)",
+    "n_points_PG316": 4369
+   },
+   "invertible": true,
+   "lambda_k2957_encoding": 1,
+   "lambda_own_field": 1,
+   "local_profiles_preserved_pointwise": {
+    "all_equal": true,
+    "checked_points": 225,
+    "mismatches": 0
+   },
+   "mode": "local8",
+   "rank": 4,
+   "to": 67194
+  },
+  {
+   "M_k2957_encoding": [
+    [
+     5,
+     2,
+     1,
+     0
+    ],
+    [
+     3,
+     6,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "M_own_field": [
+    [
+     12,
+     6,
+     1,
+     0
+    ],
+    [
+     7,
+     11,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "bijection_X_F16": {
+    "bijection": true,
+    "image_size": 321,
+    "missing": 0,
+    "n_source_points": 321,
+    "n_target_points": 321
+   },
+   "coefficient_identity": {
+    "T_of_Mx_equals_lambda_S": true,
+    "bad_monomials": 0,
+    "lambda_nonzero": true,
+    "n_nonzero_monomials_T_after_transform": 5
+   },
+   "det_own": 1,
+   "from": 69968,
+   "homogeneous": {
+    "all_equal": true,
+    "bad": 0,
+    "identity": "Fval(T, M p) = lambda * Fval(S, p) for all p in PG(3,16) (unnormalised homogeneous values)",
+    "n_points_PG316": 4369
+   },
+   "inverse_homogeneous": {
+    "all_equal": true,
+    "bad": 0,
+    "identity": "Fval(S, M^-1 q) = lambda^-1 * Fval(T, q)",
+    "n_points_PG316": 4369
+   },
+   "invertible": true,
+   "lambda_k2957_encoding": 1,
+   "lambda_own_field": 1,
+   "local_profiles_preserved_pointwise": {
+    "all_equal": true,
+    "checked_points": 321,
+    "mismatches": 0
+   },
+   "mode": "local6",
+   "rank": 4,
+   "to": 69969
+  }
+ ],
+ "local_profile_types": {
+  "definition": "for P in X(F16): multiset over Q != P of |X(F16) cap T_P X cap T_Q X|; types = equal local profiles",
+  "empirical_pointwise_preservation": {
+   "all_f4_certificates_local_profile_mismatches": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "iso_67176_67194": {
+    "all_equal": true,
+    "checked_points": 225,
+    "mismatches": 0
+   },
+   "iso_69968_69969": {
+    "all_equal": true,
+    "checked_points": 321,
+    "mismatches": 0
+   }
+  },
+  "invariance_argument": "For an F16-linear isomorphism phi: X_S -> X_T, T_P X_S is mapped onto T_{phi(P)} X_T and F16-points are mapped bijectively; hence |X_S(F16) cap T_P cap T_Q| = |X_T(F16) cap T_{phi(P)} cap T_{phi(Q)}|. Therefore the local two-point profile at P equals that at phi(P), the point partition into local types is preserved (type size multiset and the multiset of profiles are isomorphism invariants), and any isomorphism maps an ordered basis drawn from prescribed local types to an ordered basis drawn from the same local types.  Thus restricting source bases and target candidate tuples to those types loses no isomorphism.  Empirically both new isomorphisms and all 11 F4-isomorphism certificates (re-verified over F16) preserve the local profile pointwise.",
+  "per_rep": {
+   "67176": {
+    "local_profile_hash": "9a76d832789b45bc43d14371d25ae7e8a3a2bd4c32cc41ff326e048c468a5361",
+    "local_types": [
+     {
+      "profile": [
+       [
+        0,
+        50
+       ],
+       [
+        1,
+        96
+       ],
+       [
+        2,
+        46
+       ],
+       [
+        3,
+        32
+       ]
+      ],
+      "size": 96
+     },
+     {
+      "profile": [
+       [
+        0,
+        66
+       ],
+       [
+        1,
+        84
+       ],
+       [
+        2,
+        46
+       ],
+       [
+        3,
+        28
+       ]
+      ],
+      "size": 96
+     },
+     {
+      "profile": [
+       [
+        0,
+        76
+       ],
+       [
+        1,
+        80
+       ],
+       [
+        2,
+        36
+       ],
+       [
+        3,
+        32
+       ]
+      ],
+      "size": 24
+     },
+     {
+      "profile": [
+       [
+        0,
+        86
+       ],
+       [
+        1,
+        72
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        36
+       ]
+      ],
+      "size": 8
+     },
+     {
+      "profile": [
+       [
+        0,
+        224
+       ]
+      ],
+      "size": 1
+     }
+    ],
+    "n_distinct_local_profiles": 5,
+    "n_eckardt_by_49_and_3lines": 0,
+    "n_points": 225,
+    "type6_equals_eckardt": null,
+    "type_size_histogram": {
+     "1": 1,
+     "24": 1,
+     "8": 1,
+     "96": 2
+    },
+    "type_sizes_sorted": [
+     96,
+     96,
+     24,
+     8,
+     1
+    ]
+   },
+   "67194": {
+    "local_profile_hash": "9a76d832789b45bc43d14371d25ae7e8a3a2bd4c32cc41ff326e048c468a5361",
+    "local_types": [
+     {
+      "profile": [
+       [
+        0,
+        50
+       ],
+       [
+        1,
+        96
+       ],
+       [
+        2,
+        46
+       ],
+       [
+        3,
+        32
+       ]
+      ],
+      "size": 96
+     },
+     {
+      "profile": [
+       [
+        0,
+        66
+       ],
+       [
+        1,
+        84
+       ],
+       [
+        2,
+        46
+       ],
+       [
+        3,
+        28
+       ]
+      ],
+      "size": 96
+     },
+     {
+      "profile": [
+       [
+        0,
+        76
+       ],
+       [
+        1,
+        80
+       ],
+       [
+        2,
+        36
+       ],
+       [
+        3,
+        32
+       ]
+      ],
+      "size": 24
+     },
+     {
+      "profile": [
+       [
+        0,
+        86
+       ],
+       [
+        1,
+        72
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        36
+       ]
+      ],
+      "size": 8
+     },
+     {
+      "profile": [
+       [
+        0,
+        224
+       ]
+      ],
+      "size": 1
+     }
+    ],
+    "n_distinct_local_profiles": 5,
+    "n_eckardt_by_49_and_3lines": 0,
+    "n_points": 225,
+    "type6_equals_eckardt": null,
+    "type_size_histogram": {
+     "1": 1,
+     "24": 1,
+     "8": 1,
+     "96": 2
+    },
+    "type_sizes_sorted": [
+     96,
+     96,
+     24,
+     8,
+     1
+    ]
+   },
+   "67195": {
+    "local_profile_hash": "9a76d832789b45bc43d14371d25ae7e8a3a2bd4c32cc41ff326e048c468a5361",
+    "local_types": [
+     {
+      "profile": [
+       [
+        0,
+        50
+       ],
+       [
+        1,
+        96
+       ],
+       [
+        2,
+        46
+       ],
+       [
+        3,
+        32
+       ]
+      ],
+      "size": 96
+     },
+     {
+      "profile": [
+       [
+        0,
+        66
+       ],
+       [
+        1,
+        84
+       ],
+       [
+        2,
+        46
+       ],
+       [
+        3,
+        28
+       ]
+      ],
+      "size": 96
+     },
+     {
+      "profile": [
+       [
+        0,
+        76
+       ],
+       [
+        1,
+        80
+       ],
+       [
+        2,
+        36
+       ],
+       [
+        3,
+        32
+       ]
+      ],
+      "size": 24
+     },
+     {
+      "profile": [
+       [
+        0,
+        86
+       ],
+       [
+        1,
+        72
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        36
+       ]
+      ],
+      "size": 8
+     },
+     {
+      "profile": [
+       [
+        0,
+        224
+       ]
+      ],
+      "size": 1
+     }
+    ],
+    "n_distinct_local_profiles": 5,
+    "n_eckardt_by_49_and_3lines": 0,
+    "n_points": 225,
+    "type6_equals_eckardt": null,
+    "type_size_histogram": {
+     "1": 1,
+     "24": 1,
+     "8": 1,
+     "96": 2
+    },
+    "type_sizes_sorted": [
+     96,
+     96,
+     24,
+     8,
+     1
+    ]
+   },
+   "69968": {
+    "local_profile_hash": "25747531ef27ac13dd8c131ee75d46b8ffe8f1285611b6f21af24355fabdea82",
+    "local_types": [
+     {
+      "profile": [
+       [
+        0,
+        74
+       ],
+       [
+        1,
+        146
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        70
+       ]
+      ],
+      "size": 180
+     },
+     {
+      "profile": [
+       [
+        1,
+        128
+       ],
+       [
+        2,
+        32
+       ],
+       [
+        3,
+        144
+       ],
+       [
+        17,
+        16
+       ]
+      ],
+      "size": 135
+     },
+     {
+      "profile": [
+       [
+        3,
+        272
+       ],
+       [
+        17,
+        48
+       ]
+      ],
+      "size": 6
+     }
+    ],
+    "n_distinct_local_profiles": 3,
+    "n_eckardt_by_49_and_3lines": 6,
+    "n_points": 321,
+    "type6_equals_eckardt": true,
+    "type_size_histogram": {
+     "135": 1,
+     "180": 1,
+     "6": 1
+    },
+    "type_sizes_sorted": [
+     180,
+     135,
+     6
+    ]
+   },
+   "69969": {
+    "local_profile_hash": "25747531ef27ac13dd8c131ee75d46b8ffe8f1285611b6f21af24355fabdea82",
+    "local_types": [
+     {
+      "profile": [
+       [
+        0,
+        74
+       ],
+       [
+        1,
+        146
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        70
+       ]
+      ],
+      "size": 180
+     },
+     {
+      "profile": [
+       [
+        1,
+        128
+       ],
+       [
+        2,
+        32
+       ],
+       [
+        3,
+        144
+       ],
+       [
+        17,
+        16
+       ]
+      ],
+      "size": 135
+     },
+     {
+      "profile": [
+       [
+        3,
+        272
+       ],
+       [
+        17,
+        48
+       ]
+      ],
+      "size": 6
+     }
+    ],
+    "n_distinct_local_profiles": 3,
+    "n_eckardt_by_49_and_3lines": 6,
+    "n_points": 321,
+    "type6_equals_eckardt": true,
+    "type_size_histogram": {
+     "135": 1,
+     "180": 1,
+     "6": 1
+    },
+    "type_sizes_sorted": [
+     180,
+     135,
+     6
+    ]
+   }
+  }
+ },
+ "open_pair_invariants": {
+  "equal_flags": {
+   "line_configuration_equal": true,
+   "local_profiles_equal": true,
+   "tangent_profile_equal": true,
+   "two_point_profile_equal": true,
+   "type_refined_local_profiles_equal": true
+  },
+  "per_rep": {
+   "66880": {
+    "line_configuration": {
+     "all_45_Eckardt_are_star": true,
+     "eckardt_incidence_profile": {
+      "3": 45
+     },
+     "intersecting_line_pairs": 135,
+     "line_eckardt_counts_all_5": true,
+     "line_eckardt_histogram": {
+      "5": 27
+     },
+     "line_incidence_profile": {
+      "1": 324,
+      "3": 45
+     },
+     "line_intersection_counts_all_10": true,
+     "n_eckardt": 45,
+     "n_lines": 27,
+     "skew_line_pairs": 216,
+     "star_tritangent_planes": 45,
+     "tan_planes_per_line": {
+      "17": 27
+     },
+     "tan_planes_per_line_all_17": true,
+     "total_line_pairs": 351,
+     "triangle_tritangent_planes": 0
+    },
+    "local_profile_hash": "b267bd67315feb02d4f68bd4784c2d196c9287f40e131a8a8e81bf0b186dea99",
+    "local_type_sizes_histogram": {
+     "324": 1,
+     "45": 1
+    },
+    "n_distinct_local_profiles": 2,
+    "n_points": 369,
+    "tangent_profile": [
+     [
+      1,
+      33,
+      324
+     ],
+     [
+      3,
+      49,
+      45
+     ]
+    ],
+    "two_point_profile": {
+     "1": 12960,
+     "17": 3672,
+     "2": 5184,
+     "3": 46080
+    },
+    "type_refined_local_profile_hash": "b6a2ffac1b8db2a459a55cb17ca30216378a02e91b732057b4f1208baad1ecd4"
+   },
+   "66881": {
+    "line_configuration": {
+     "all_45_Eckardt_are_star": true,
+     "eckardt_incidence_profile": {
+      "3": 45
+     },
+     "intersecting_line_pairs": 135,
+     "line_eckardt_counts_all_5": true,
+     "line_eckardt_histogram": {
+      "5": 27
+     },
+     "line_incidence_profile": {
+      "1": 324,
+      "3": 45
+     },
+     "line_intersection_counts_all_10": true,
+     "n_eckardt": 45,
+     "n_lines": 27,
+     "skew_line_pairs": 216,
+     "star_tritangent_planes": 45,
+     "tan_planes_per_line": {
+      "17": 27
+     },
+     "tan_planes_per_line_all_17": true,
+     "total_line_pairs": 351,
+     "triangle_tritangent_planes": 0
+    },
+    "local_profile_hash": "b267bd67315feb02d4f68bd4784c2d196c9287f40e131a8a8e81bf0b186dea99",
+    "local_type_sizes_histogram": {
+     "324": 1,
+     "45": 1
+    },
+    "n_distinct_local_profiles": 2,
+    "n_points": 369,
+    "tangent_profile": [
+     [
+      1,
+      33,
+      324
+     ],
+     [
+      3,
+      49,
+      45
+     ]
+    ],
+    "two_point_profile": {
+     "1": 12960,
+     "17": 3672,
+     "2": 5184,
+     "3": 46080
+    },
+    "type_refined_local_profile_hash": "b6a2ffac1b8db2a459a55cb17ca30216378a02e91b732057b4f1208baad1ecd4"
+   },
+   "66882": {
+    "line_configuration": {
+     "all_45_Eckardt_are_star": true,
+     "eckardt_incidence_profile": {
+      "3": 45
+     },
+     "intersecting_line_pairs": 135,
+     "line_eckardt_counts_all_5": true,
+     "line_eckardt_histogram": {
+      "5": 27
+     },
+     "line_incidence_profile": {
+      "1": 324,
+      "3": 45
+     },
+     "line_intersection_counts_all_10": true,
+     "n_eckardt": 45,
+     "n_lines": 27,
+     "skew_line_pairs": 216,
+     "star_tritangent_planes": 45,
+     "tan_planes_per_line": {
+      "17": 27
+     },
+     "tan_planes_per_line_all_17": true,
+     "total_line_pairs": 351,
+     "triangle_tritangent_planes": 0
+    },
+    "local_profile_hash": "b267bd67315feb02d4f68bd4784c2d196c9287f40e131a8a8e81bf0b186dea99",
+    "local_type_sizes_histogram": {
+     "324": 1,
+     "45": 1
+    },
+    "n_distinct_local_profiles": 2,
+    "n_points": 369,
+    "tangent_profile": [
+     [
+      1,
+      33,
+      324
+     ],
+     [
+      3,
+      49,
+      45
+     ]
+    ],
+    "two_point_profile": {
+     "1": 12960,
+     "17": 3672,
+     "2": 5184,
+     "3": 46080
+    },
+    "type_refined_local_profile_hash": "b6a2ffac1b8db2a459a55cb17ca30216378a02e91b732057b4f1208baad1ecd4"
+   },
+   "66891": {
+    "line_configuration": {
+     "all_45_Eckardt_are_star": true,
+     "eckardt_incidence_profile": {
+      "3": 45
+     },
+     "intersecting_line_pairs": 135,
+     "line_eckardt_counts_all_5": true,
+     "line_eckardt_histogram": {
+      "5": 27
+     },
+     "line_incidence_profile": {
+      "1": 324,
+      "3": 45
+     },
+     "line_intersection_counts_all_10": true,
+     "n_eckardt": 45,
+     "n_lines": 27,
+     "skew_line_pairs": 216,
+     "star_tritangent_planes": 45,
+     "tan_planes_per_line": {
+      "17": 27
+     },
+     "tan_planes_per_line_all_17": true,
+     "total_line_pairs": 351,
+     "triangle_tritangent_planes": 0
+    },
+    "local_profile_hash": "b267bd67315feb02d4f68bd4784c2d196c9287f40e131a8a8e81bf0b186dea99",
+    "local_type_sizes_histogram": {
+     "324": 1,
+     "45": 1
+    },
+    "n_distinct_local_profiles": 2,
+    "n_points": 369,
+    "tangent_profile": [
+     [
+      1,
+      33,
+      324
+     ],
+     [
+      3,
+      49,
+      45
+     ]
+    ],
+    "two_point_profile": {
+     "1": 12960,
+     "17": 3672,
+     "2": 5184,
+     "3": 46080
+    },
+    "type_refined_local_profile_hash": "b6a2ffac1b8db2a459a55cb17ca30216378a02e91b732057b4f1208baad1ecd4"
+   }
+  },
+  "reps": [
+   66880,
+   66881,
+   66882,
+   66891
+  ],
+  "three_point_tangent_histogram": {
+   "computed": false,
+   "note": "optional invariant not recomputed in this time-boxed verification; profile/2-point/local/type-refined/line data recomputed and equal"
+  }
+ },
+ "pg316": {
+  "n_points": 4369,
+  "normalisation": "first nonzero coordinate = 1"
+ },
+ "recomputed_rows": {
+  "all_match_reported_f16_base_change_geometry": true,
+  "geometry_seconds": 10.7,
+  "mismatches": [],
+  "n_rows": 36,
+  "n_tangent_profile_values": 21,
+  "n_two_point_values": 22,
+  "profile_collision_groups_36": [
+   [
+    66880,
+    66881,
+    66882,
+    66891
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67176,
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    69968,
+    69969
+   ],
+   [
+    73248,
+    73250
+   ]
+  ],
+  "two_point_collision_groups_36": [
+   [
+    66880,
+    66881,
+    66882,
+    66891
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67176,
+    67194,
+    67195
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    69968,
+    69969
+   ]
+  ]
+ },
+ "remaining_candidate": {
+  "is_only_remaining_two_point_candidate": true,
+  "open_f4_classes": [
+   [
+    66880,
+    66881
+   ],
+   [
+    66882,
+    66891
+   ]
+  ],
+  "open_rep_set": [
+   66880,
+   66881,
+   66882,
+   66891
+  ],
+  "profile_split_groups": [
+   [
+    66880,
+    66881,
+    66882,
+    66891
+   ],
+   [
+    73248,
+    73250
+   ]
+  ],
+  "two_point_split_groups": [
+   [
+    66880,
+    66881,
+    66882,
+    66891
+   ]
+  ]
+ },
+ "script": "verify_f16_iso.py",
+ "summary": {
+  "all_checks_passed": true,
+  "failed": [],
+  "n_checks": 45,
+  "n_failed": 0,
+  "verdict": "AGREEMENT: all claims independently reproduced; no discrepancy found"
+ },
+ "title": "Independent verification of K2957 round-8 F16-isomorphism claims",
+ "union_find": {
+  "classes": [
+   [
+    66880,
+    66881
+   ],
+   [
+    66882,
+    66891
+   ],
+   [
+    66904
+   ],
+   [
+    66912,
+    66913,
+    66920,
+    66921
+   ],
+   [
+    67144,
+    67145
+   ],
+   [
+    67176,
+    67194,
+    67195
+   ],
+   [
+    67920
+   ],
+   [
+    67928
+   ],
+   [
+    68105,
+    68109
+   ],
+   [
+    68121,
+    68125
+   ],
+   [
+    68169,
+    68173
+   ],
+   [
+    68185,
+    68189
+   ],
+   [
+    69936
+   ],
+   [
+    69968,
+    69969
+   ],
+   [
+    70162
+   ],
+   [
+    70178
+   ],
+   [
+    70179
+   ],
+   [
+    70192
+   ],
+   [
+    70193
+   ],
+   [
+    72226
+   ],
+   [
+    73248
+   ],
+   [
+    73250
+   ],
+   [
+    78091
+   ]
+  ],
+  "merged_groups": [
+   {
+    "aut_f2": [
+     720,
+     48
+    ],
+    "classes_f2": [
+     "C16",
+     "C17"
+    ],
+    "members": [
+     66880,
+     66881
+    ]
+   },
+   {
+    "aut_f2": [
+     16,
+     48
+    ],
+    "classes_f2": [
+     "C18",
+     "C19"
+    ],
+    "members": [
+     66882,
+     66891
+    ]
+   },
+   {
+    "aut_f2": [
+     12,
+     12,
+     4,
+     4
+    ],
+    "classes_f2": [
+     "C6",
+     "C7",
+     "C7",
+     "C8"
+    ],
+    "members": [
+     66912,
+     66913,
+     66920,
+     66921
+    ]
+   },
+   {
+    "aut_f2": [
+     18,
+     6
+    ],
+    "classes_f2": [
+     "C22",
+     "C23"
+    ],
+    "members": [
+     67144,
+     67145
+    ]
+   },
+   {
+    "aut_f2": [
+     4,
+     24,
+     24
+    ],
+    "classes_f2": [
+     "C13",
+     "C12",
+     "C11"
+    ],
+    "members": [
+     67176,
+     67194,
+     67195
+    ]
+   },
+   {
+    "aut_f2": [
+     2,
+     2
+    ],
+    "classes_f2": [
+     "C20",
+     "C20"
+    ],
+    "members": [
+     68105,
+     68109
+    ]
+   },
+   {
+    "aut_f2": [
+     2,
+     2
+    ],
+    "classes_f2": [
+     "C7",
+     "C8"
+    ],
+    "members": [
+     68121,
+     68125
+    ]
+   },
+   {
+    "aut_f2": [
+     2,
+     2
+    ],
+    "classes_f2": [
+     "C23",
+     "C22"
+    ],
+    "members": [
+     68169,
+     68173
+    ]
+   },
+   {
+    "aut_f2": [
+     2,
+     2
+    ],
+    "classes_f2": [
+     "C13",
+     "C13"
+    ],
+    "members": [
+     68185,
+     68189
+    ]
+   },
+   {
+    "aut_f2": [
+     18,
+     6
+    ],
+    "classes_f2": [
+     "C21",
+     "C24"
+    ],
+    "members": [
+     69968,
+     69969
+    ]
+   }
+  ],
+  "n_f16_classes": 23,
+  "n_f2_orbits": 36,
+  "n_f4_classes": 25,
+  "n_merged_groups": 10,
+  "n_singletons": 13,
+  "new_f16_edges_used": [
+   [
+    67176,
+    67194
+   ],
+   [
+    69968,
+    69969
+   ]
+  ],
+  "partition_matches_reported_summary": true,
+  "singletons": [
+   66904,
+   67920,
+   67928,
+   69936,
+   70162,
+   70178,
+   70179,
+   70192,
+   70193,
+   72226,
+   73248,
+   73250,
+   78091
+  ],
+  "transitivity_67176_67194_67195": "67176~67194 by verified F16 iso; 67194~67195 by verified F4 iso (F4 embeds in F16 and certificate checked over all 4369 F16 points); hence the triple is one F16 class"
+ }
+}

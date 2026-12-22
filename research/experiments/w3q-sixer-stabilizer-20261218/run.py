@@ -2674,6 +2674,73 @@ def gate_verify_f16_geometry():
     return {"all_checks_passed": True, "n_checks": 56, "n_classes_bounds": [22, 25]}
 
 
+def gate_f16_isomorphism_classes():
+    """F16-isomorphism classes after resolving 2 of the 3 candidate pairs (K2957)."""
+    import json
+    with open(os.path.join(OUT, "f16_isomorphism_classes.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    merged = sorted(sorted(m["members"]) for m in d["merged_groups"])
+    exp = sorted([[66880, 66881], [66882, 66891], [66912, 66913, 66920, 66921],
+                  [67144, 67145], [67176, 67194, 67195], [68105, 68109],
+                  [68121, 68125], [68169, 68173], [68185, 68189],
+                  [69968, 69969]])
+    gate("F16ISO/23_classes_after_resolved_merges_22_le_N_le_23",
+         d["n_f16_isomorphism_classes_after_resolved_merges"] == 23
+         and d["n_f16_two_point_values"] == 22
+         and d["n_f16_tangent_profile_values"] == 21
+         and d["bounds"]["lower"] == 22 and d["bounds"]["upper"] == 23
+         and all(d["checks"].values()),
+         [d["bounds"]["lower"], d["bounds"]["upper"]])
+    gate("F16ISO/merged_groups_10_singletons_13_expected",
+         d["n_merged_groups"] == 10 and d["n_singletons"] == 13
+         and merged == exp,
+         merged)
+    gate("F16ISO/two_isomorphisms_verified_homogeneous",
+         len(d["isomorphisms"]) == 2
+         and all(x.get("found") and x.get("verified") is True
+                 and x.get("homogeneous_bad") == 0
+                 for x in d["isomorphisms"])
+         and sorted(x["lambda"] for x in d["isomorphisms"]) == [1, 1]
+         and [x["mode"] for x in d["isomorphisms"]] == ["local8", "local6"],
+         [x["mode"] for x in d["isomorphisms"]])
+    gate("F16ISO/only_open_pair_is_66880_class_pair",
+         d["remaining_candidate_pair"]["open"] is True
+         and d["remaining_candidate_pair"]["f4_classes"]
+             == [[66880, 66881], [66882, 66891]]
+         and d["profile_groups_split_across_classes"]
+             == [[66880, 66881, 66882, 66891], [73248, 73250]]
+         and d["two_point_groups_split_across_classes"]
+             == [[66880, 66881, 66882, 66891]],
+         d["remaining_candidate_pair"]["f4_classes"])
+    return {"n_classes_after_merges": 23, "bounds": [22, 23],
+            "open_pair": [[66880, 66881], [66882, 66891]]}
+
+
+def gate_verify_f16_iso():
+    """Independent verification of the F16-isomorphism-class resolution (K2957)."""
+    import json
+    with open(os.path.join(OUT, "verify_f16_iso.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    uf = d["union_find"]
+    gate("VERIFYF16ISO/all_45_checks_passed",
+         s["all_checks_passed"] is True and s["n_checks"] == 45
+         and s["n_failed"] == 0 and len(d["checks"]) == 45
+         and all(x["ok"] for x in d["checks"])
+         and d["discrepancies"] == [],
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYF16ISO/union_find_23_classes_open_pair_22_23",
+         uf["n_f16_classes"] == 23 and uf["n_merged_groups"] == 10
+         and uf["n_singletons"] == 13
+         and uf["partition_matches_reported_summary"] is True
+         and d["remaining_candidate"]["open_f4_classes"]
+             == [[66880, 66881], [66882, 66891]]
+         and d["remaining_candidate"]["is_only_remaining_two_point_candidate"] is True
+         and d["bounds"]["claim"] == "22 <= N <= 23",
+         [uf["n_f16_classes"], uf["n_merged_groups"], uf["n_singletons"]])
+    return {"n_checks": 45, "n_failed": 0, "n_classes": 23}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3235,6 +3302,8 @@ def main():
     verifyf8iso_out = gate_verify_f8_iso()
     f16_out = gate_f16_base_change()
     verifyf16_out = gate_verify_f16_geometry()
+    f16iso_out = gate_f16_isomorphism_classes()
+    verifyf16iso_out = gate_verify_f16_iso()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -3343,6 +3412,8 @@ def main():
         "verify_f8_iso": verifyf8iso_out,
         "f16_base_change_geometry": f16_out,
         "verify_f16_geometry": verifyf16_out,
+        "f16_isomorphism_classes": f16iso_out,
+        "verify_f16_iso": verifyf16iso_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
