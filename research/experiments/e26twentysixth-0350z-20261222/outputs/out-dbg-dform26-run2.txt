@@ -1,0 +1,23 @@
+source tokens: 23925   inverted tokens: 23925
+TOKEN-SEQUENCE EXACT MATCH: 23925 tokens
+  feature 'EFc0 * D1'                  (EF'(c0) first alive at d1 (the FIFTH two-char letter WITH a prime)): OK
+  feature 'EEcc0 * (D1 ** 2 / 2'       (EE''(c0) first alive at d1^2/2 (two-char letter with a SECOND derivative beyond ED'')): OK
+  feature 'EDccc0 * (D1 ** 3 / 6'      (ED 3rd derivative (two-char letter with a THIRD derivative beyond EC3rd)): OK
+  feature 'ECcccc0 * (D1 ** 4 / 24'    (EC 4th derivative (two-char letter with a FOURTH derivative beyond EB4th)): OK
+  feature 'EBccccc0 * (D1 ** 5 / 120'  (EB 5th derivative (two-char letter with a FIFTH derivative beyond EA5th)): OK
+  feature 'EAcccccc0 * (D1 ** 6 / 720' (EA 6th derivative (the FIRST two-char letter with a SIXTH derivative, superscript display EA⁶)): OK
+  feature 'Eccccccc0 * (D1 ** 7 / 5040' (E 7th derivative): OK
+  feature 'Jcccccccc0 * (D1 ** 8 / 40320' (J 8th derivative): OK
+  feature 'Zccccccccc0 * (D1 ** 9 / 362880' (Z 9th derivative): OK
+  feature 'Ycccccccccc0 * (D1 ** 10 / 3628800' (Y 10th derivative): OK
+  feature 'Xccccccccccc0 * (D1 ** 11 / 39916800' (X 11th derivative): OK
+  feature 'Wcccccccccccc0 * (D1 ** 12 / 479001600' (W 12th derivative (W deg 14: TRUE TOP W14th only at n=28=2p; W12th is a pre-top)): OK
+  feature 'Vccccccccccccc0 * (D1 ** 13 / 6227020800' (V 13th derivative (V deg 13: the TRUE TOP of V, first alive at n=26=2p -- second top after U12th, K2802 general law 3rd verification point; K2809 predicts Lambda_25 consumes it)): OK
+  feature 'Ucccccccccccc0'             (U 12th derivative (THIRD appearance; TRUE TOP of U first alive at n=24=2p)): OK
+  feature 'EG0'                        (EG(c0) bare two-char letter (position 26, 7th application)): OK
+  feature 'Tccccccccccc0'              (T 11th derivative (5th appearance; TRUE top of T, first alive at n=22=2p)): OK
+  feature 'D1 ** 13'                   (d1^13 exponent-13 multiset): OK
+  feature 'D24'                        (D-index 24 (d24 = -e25, deepest d in the n=26 equation)): OK
+  feature '6227020800'                 (denominator 13! (the V13th term)): OK
+DBG-DFORM26: PASS
+dform-e26-final.txt written, 170 lines
