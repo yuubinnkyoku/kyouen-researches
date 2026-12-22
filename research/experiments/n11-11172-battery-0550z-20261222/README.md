@@ -63,8 +63,49 @@ claim exists.
 
 ## Status
 
-- **IN PROGRESS (0550z session; k18cal START bracket, measurement launched
-  from priority 1 = 349123).**
-- Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+- **COMPLETE (0550z session; STOP_AT_WIN terminal at 6/60 measured, 0
+  budget stop; SLICE_END 06:25:44Z, slice2 elapsed 660s wall, maxpar=2 on a
+  2-core host, budget 3000s not exhausted).**
+- k18cal START bracket PASS before measurement (commit 94c63918); an RR
+  bracket PASS after the ~06:08-06:11Z env reset recovery (rck0 bf1eae71,
+  gate pp1/pp2 node-exact 2794769, third 3206199/1825665 ttOv=66792) and
+  k18cal END bracket PASS after the terminal (06:31:12Z); all pins match
+  the published calibration on both host instances.
+- WIN children (two, the first battery in this lineage with two WIN
+  terminals):
+  - key 221289 (3530962845346824192:32, legal 78, published priority 5,
+    dual-service also serving class 6271): gate 4/4 fresh-cold passes
+    result=1 node-exact 3625822 @15M, third A/B pair-identical result=1
+    4133560/2388527 at the 15M cap (no escalation needed).
+    STOP_FIRST_WIN 06:18:14Z; raws published immediately at the stop
+    marker (rck1 b4d538f3), before any supplementary measurement.
+  - key 273233 (1152922466679586816:0, legal 92, published priority 3,
+    dual-service also serving class 8316): launched before the stop
+    marker and ran to completion per the lane convention. Gate 4/4
+    fresh-cold passes result=1 node-exact 10236235 @15M, third A/B
+    pair-identical result=1 12041239/6472107 at the 15M cap. The gate
+    node count is a node-exact replication of the same key's lost
+    unpublished pre-reset observation (10236235 on pp1/pp2 before the
+    env reset), a within-battery determinism check across a host
+    reset; the pre-reset partial raws were never published and were
+    re-measured fresh per the no-unpublished-result-trusted rule.
+- Other measured keys: 53753, 349123, 167447 (measured before the env
+  reset, published, re-staged byte-exact) and 392670 (launched
+  pre-stop-marker, ran to completion) - all LOSS(2) two-impl @15M (gate
+  4/4 fresh-cold node-exact, third A/B pair-identical res=2).
+- costchild-verdict-11172.csv: 6 rows, 0 gate-vs-third verdict
+  mismatches, 0 pair mismatches, deterministic rebuild (md5
+  a7bd8e1ec31fde6de1c869a81fb0936a stable across two runs; LF,
+  byte-exact build_verdict output). audit-output.txt: 4 PASS plus two
+  expected terminal signatures (221289 and 273233 WIN-gate-row /
+  WIN-third-row = STOP_AT_WIN terminals, same pattern as 221274 in the
+  13811 closure, 528015 in the 34917 closure, 168462 in the 6532 closure
+  and 199224 in the 9450 closure; both resolved at the 15M third cap
+  with no escalation flag).
+- Dual-service note: no partner battery (13811, 1924, 8316, 5231, 6271)
+  has a published measurement of any shared kid as of closure time, so
+  all measurements here are first cold-start records; cross-battery
+  determinism checks remain open for the partner sides.
+- Verdicts are NOT consumed. Every row is adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
