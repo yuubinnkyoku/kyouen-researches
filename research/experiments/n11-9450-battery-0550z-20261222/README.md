@@ -60,8 +60,41 @@ no 9450 claim exists.
 
 ## Status
 
-- **IN PROGRESS (0550z session; k18cal START bracket, measurement launched
-  from priority 1 = 274269).**
+- **COMPLETE (0550z session; STOP_AT_WIN terminal at 8/60 measured, 0
+  budget stop; SLICE_END 05:50:06Z, slice1 elapsed 2184s wall, maxpar=2 on a
+  2-core host, budget 3000s not exhausted).**
+- k18cal START bracket PASS before measurement (commit 75933fcd) and k18cal
+  END bracket PASS after the terminal (both: gate pp1/pp2 node-exact
+  2794769 @15M; third 3206199/1825665 ttOv=66792; all pins match the
+  published calibration).
+- WIN child: key 199224 (8070450549427798016:16384, legal 102, published
+  priority 5, dual-service also serving class 6490) measured WIN by both
+  engines: gate 4/4 fresh-cold passes result=1 node-exact 14668436 @15M;
+  third A/B at the 15M cap pair-identical INDET (runlimit 15000001 /
+  7782264); A30/B30 @30M escalation pair-identical result=1
+  17377561/9089299. STOP_FIRST_WIN 05:46:24Z; raws published immediately
+  at the stop marker (commit 51cde0c4), before any supplementary
+  measurement.
+- Dual-service note: the 6490 partner battery has no published measurement
+  of 199224 as of closure time (checked against the published 6490 kit
+  raws), so this is the first cold-start record of the key; the
+  cross-battery determinism check remains open for the partner side.
+- Other measured keys (all launched before the stop marker and run to
+  completion per the lane convention where applicable): 274269, 252023,
+  265096, 158663, 323764, 323381, 321830 - all LOSS(2) two-impl @15M
+  (gate 4/4 fresh-cold node-exact, third A/B pair-identical res=2).
+- costchild-verdict-9450.csv: 8 rows, 0 gate-vs-third verdict mismatches,
+  0 pair mismatches, deterministic rebuild (md5
+  cb3bbe75af0cb555d20c275573dde492 stable across two runs; LF,
+  byte-exact build_verdict output). audit-output.txt: 7 PASS plus the one
+  expected terminal signature (199224 WIN-gate-row/WIN-third-row =
+  STOP_AT_WIN terminal, same pattern as 221274 in the 13811 closure,
+  528015 in the 34917 closure and 168462 in the 6532 closure).
+- Staging deviation disclosed and fixed: ck0 published a
+  done-k18cal-START.txt marker into output/raw (the closed-lineage kits keep
+  no k18cal done markers there; build_verdict's done-*.txt glob crashes on
+  the non-numeric name). Removed in commit d8ff02c1 before the closure
+  rebuild; no measurement data affected.
 - Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
