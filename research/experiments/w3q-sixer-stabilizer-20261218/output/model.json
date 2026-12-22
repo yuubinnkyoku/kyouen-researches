@@ -5621,10 +5621,39 @@
    "detail": 17371,
    "gate": "SIXFIX/17371_elements_fix_some_sixer",
    "ok": true
+  },
+  {
+   "detail": [
+    45,
+    51840,
+    51840
+   ],
+   "gate": "TRIT45/45_planes_51840_group_sum_51840",
+   "ok": true
+  },
+  {
+   "detail": 51840,
+   "gate": "TRIT45/sum_n_times_planes_51840",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "TRIT45/identity_45_planes",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "TRIT45/sixer_column_matches_K2945",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "TRIT45/s6_not_characterised_by_planes",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 370,
+ "gates_total": 375,
  "incidence": {
   "collision": [
    {
@@ -8091,6 +8120,10 @@
    "5": 0.019,
    "7": 0.0379
   }
+ },
+ "tritangent_fixed_counts": {
+  "n_planes": 45,
+  "total_fixed_planes": 51840
  },
  "witness_table": {
   "field_counts": {

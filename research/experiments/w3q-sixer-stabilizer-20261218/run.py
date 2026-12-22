@@ -1817,6 +1817,40 @@ def gate_sixer_fixed_counts():
             "n_s6": sum(1 for r in rows if r["is_s6_from_orbits"])}
 
 
+def gate_tritangent_fixed_counts():
+    """Fixed tritangent-plane counts per class (K2946)."""
+    import json
+    with open(os.path.join(OUT, "tritangent_fixed_counts.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "sixer_fixed_counts.json"), encoding="utf-8") as fh:
+        s = json.load(fh)
+    rows = d["rows"]
+    s6 = {(r["order"], tuple(r["cycle_type"]), r["trace"])
+          for r in s["rows"] if r["is_s6_from_orbits"]}
+    gate("TRIT45/45_planes_51840_group_sum_51840",
+         d["n_planes"] == 45 and d["group"] == 51840
+         and d["total_fixed_planes"] == 51840 and d["total_fixed_sixers"] == 51840,
+         [d["n_planes"], d["total_fixed_planes"], d["total_fixed_sixers"]])
+    gate("TRIT45/sum_n_times_planes_51840",
+         sum(r["n"] * r["fixed_planes"] for r in rows) == 51840,
+         sum(r["n"] * r["fixed_planes"] for r in rows))
+    gate("TRIT45/identity_45_planes",
+         any(r["trace"] == 7 and r["n"] == 1 and r["fixed_planes"] == 45 for r in rows),
+         "ok")
+    sb = {(r["order"], tuple(r["cycle_type"]), r["trace"]): int(list(r["fixed_hist"])[0])
+          for r in s["rows"]}
+    gate("TRIT45/sixer_column_matches_K2945",
+         all(r["fixed_sixers"] == sb[(r["order"], tuple(r["cycle_type"]), r["trace"])]
+             for r in rows), "ok")
+    gate("TRIT45/s6_not_characterised_by_planes",
+         any((r["order"], tuple(r["cycle_type"]), r["trace"]) in s6 and r["fixed_planes"] == 0
+             for r in rows)
+         and any((r["order"], tuple(r["cycle_type"]), r["trace"]) not in s6
+                 and r["fixed_planes"] > 0 for r in rows),
+         "ok")
+    return {"n_planes": d["n_planes"], "total_fixed_planes": d["total_fixed_planes"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2358,6 +2392,7 @@ def main():
     witnesstab_out = gate_witness_table()
     joint5_out = gate_joint_lines_trace_q5()
     sixfix_out = gate_sixer_fixed_counts()
+    trit45_out = gate_tritangent_fixed_counts()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2446,6 +2481,7 @@ def main():
         "witness_table": witnesstab_out,
         "joint_lines_trace_q5": joint5_out,
         "sixer_fixed_counts": sixfix_out,
+        "tritangent_fixed_counts": trit45_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -1846,6 +1846,29 @@ class SixerFixedTests(unittest.TestCase):
         self.assertEqual(sum(r["with_fixed_sixer"] for r in rows), 17371)
 
 
+class TritangentFixedTests(unittest.TestCase):
+    """Fixed tritangent-plane counts per class (K2946)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "tritangent_fixed_counts.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_counts(self):
+        self.assertEqual(self.d["n_planes"], 45)
+        self.assertEqual(self.d["group"], 51840)
+        self.assertEqual(self.d["total_fixed_planes"], 51840)
+        rows = self.d["rows"]
+        self.assertEqual(sum(r["n"] * r["fixed_planes"] for r in rows), 51840)
+
+    def test_not_s6_characterised(self):
+        rows = self.d["rows"]
+        self.assertTrue(any(r["trace"] == 7 and r["fixed_planes"] == 45 for r in rows))
+        self.assertTrue(any(r["fixed_planes"] == 13 for r in rows))
+        self.assertTrue(any(r["fixed_planes"] == 0 and r["fixed_sixers"] == 2 for r in rows))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
