@@ -20,6 +20,13 @@
   "q17_N": 96,
   "q19_N": 57
  },
+ "c9_swap_check": {
+  "current_chi2": 17.6,
+  "swap_chi2": [
+   30.0,
+   47.7
+  ]
+ },
  "census": {
   "class": {
    "cycle_type": [
@@ -4818,10 +4825,46 @@
    },
    "gate": "QC4B3/combined3_24_N86_exact_1.63_p_0.219_prop_rejected",
    "ok": true
+  },
+  {
+   "detail": {
+    "bucket_13_expected": 172.45,
+    "bucket_17_expected": 5.27,
+    "chi2": 17.6,
+    "tv": 0.06
+   },
+   "gate": "C9SWAP/current_table_bucket_level_chi2_17.6_tv_0.060",
+   "ok": true
+  },
+  {
+   "detail": [
+    30.0,
+    47.7
+   ],
+   "gate": "C9SWAP/both_swaps_worse_30.0_and_47.7",
+   "ok": true
+  },
+  {
+   "detail": [
+    7,
+    5.27,
+    2.04
+   ],
+   "gate": "C9SWAP/bucket17_obs7_current_5.27_vs_swap_2.04",
+   "ok": true
+  },
+  {
+   "detail": [
+    193,
+    172.45,
+    140.0
+   ],
+   "gate": "C9SWAP/bucket13_obs193_current_172.45_vs_swap_140.0",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 316,
+ "gates_total": 320,
  "incidence": {
   "collision": [
    {

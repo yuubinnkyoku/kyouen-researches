@@ -1541,6 +1541,29 @@ class Q4ThirdSampleTests(unittest.TestCase):
         self.assertEqual(c["2,4"]["prop_p"], 0.0)
 
 
+class C9SwapTests(unittest.TestCase):
+    """Trace-1 P_C swap hypothesis for the C9 anomaly (K2932)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "c9_swap_check.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_current_table_fits_and_swaps_worse(self):
+        self.assertEqual(self.d["current"]["chi2"], 17.6)
+        self.assertEqual(self.d["swapC9_2_540"]["chi2"], 30.0)
+        self.assertEqual(self.d["swapC9_4_3240"]["chi2"], 47.7)
+
+    def test_bucket_17_and_13_predictions(self):
+        self.assertEqual(self.d["obs_17"], 7)
+        self.assertEqual(self.d["current"]["bucket_17_expected"], 5.27)
+        self.assertEqual(self.d["swapC9_2_540"]["bucket_17_expected"], 2.04)
+        self.assertEqual(self.d["obs_13"], 193)
+        self.assertEqual(self.d["current"]["bucket_13_expected"], 172.45)
+        self.assertEqual(self.d["swapC9_4_3240"]["bucket_13_expected"], 140.0)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

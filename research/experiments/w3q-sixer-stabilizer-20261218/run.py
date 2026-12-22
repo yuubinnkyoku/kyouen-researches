@@ -1457,6 +1457,31 @@ def gate_q4_class_level_third():
             "combined3_02_exact_p": c["0,2"]["exact_p"]}
 
 
+def gate_c9_swap_check():
+    """Trace-1 P_C swap hypothesis for the C9 anomaly vs the q=4 bucket census (K2932)."""
+    import json
+    with open(os.path.join(OUT, "c9_swap_check.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("C9SWAP/current_table_bucket_level_chi2_17.6_tv_0.060",
+         d["current"]["chi2"] == 17.6 and d["current"]["tv"] == 0.06,
+         d["current"])
+    gate("C9SWAP/both_swaps_worse_30.0_and_47.7",
+         d["swapC9_2_540"]["chi2"] == 30.0 and d["swapC9_4_3240"]["chi2"] == 47.7,
+         [d["swapC9_2_540"]["chi2"], d["swapC9_4_3240"]["chi2"]])
+    gate("C9SWAP/bucket17_obs7_current_5.27_vs_swap_2.04",
+         d["obs_17"] == 7 and d["current"]["bucket_17_expected"] == 5.27
+         and d["swapC9_2_540"]["bucket_17_expected"] == 2.04,
+         [d["obs_17"], d["current"]["bucket_17_expected"],
+          d["swapC9_2_540"]["bucket_17_expected"]])
+    gate("C9SWAP/bucket13_obs193_current_172.45_vs_swap_140.0",
+         d["obs_13"] == 193 and d["current"]["bucket_13_expected"] == 172.45
+         and d["swapC9_4_3240"]["bucket_13_expected"] == 140.0,
+         [d["obs_13"], d["current"]["bucket_13_expected"],
+          d["swapC9_4_3240"]["bucket_13_expected"]])
+    return {"current_chi2": d["current"]["chi2"],
+            "swap_chi2": [d["swapC9_2_540"]["chi2"], d["swapC9_4_3240"]["chi2"]]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1985,6 +2010,7 @@ def main():
     qc4_out = gate_q4_class_level()
     qc4b2_out = gate_q4_class_level_second()
     qc4b3_out = gate_q4_class_level_third()
+    c9swap_out = gate_c9_swap_check()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2060,6 +2086,7 @@ def main():
         "q4_class_level": qc4_out,
         "q4_class_level_second": qc4b2_out,
         "q4_class_level_third": qc4b3_out,
+        "c9_swap_check": c9swap_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
