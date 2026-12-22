@@ -5,7 +5,7 @@ kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- eighth q=11 trace sample: the tension is resolved at N=2694
+- "eighth q=11 trace sample: the tension is resolved at N=2694"
 relations:
 - type: extends
   target: K2936
