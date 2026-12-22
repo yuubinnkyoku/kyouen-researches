@@ -3590,6 +3590,64 @@ def gate_verify_f2048_geometry():
     return {"n_checks": 2, "n_classes": 18, "bounds": [18, 36]}
 
 
+def gate_f4096_base_change():
+    """F4096 base change: 4 Frobenius classes, F16/F64 closure 19 -> 4<=N<=19 (K2973)."""
+    import json
+    with open(os.path.join(OUT, "f4096_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f4096_frobenius_classes"]
+    b = d["bounds_f4096_classes"]
+    s = d["summary"]
+    gate("F4096BASE/36_rows_4_frobenius_classes",
+         d["n_f2_orbits"] == 36 and gc["n"] == 4
+         and gc["sizes"] == {"C1": 24, "C3": 6, "C11": 2, "C15": 4}
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F4096BASE/points_lines_hist_27_orbits_closure19_bounds_4_19",
+         d["point_count_histogram"] == {"16769025": 2, "16773121": 6,
+                                        "16785409": 4, "16805889": 24}
+         and d["line_count_histogram"] == {"0": 2, "2": 4, "3": 6, "27": 24}
+         and s["t12_values"] == [-2, -1, 2, 7]
+         and s["n_orbits_with_27_f4096_lines"] == 24
+         and s["orbits_with_27_f4096_lines"]
+             == [66880, 66881, 66882, 66891, 66912, 66913, 66920, 66921,
+                 67144, 67145, 67176, 67194, 67195, 67920, 68121, 68125,
+                 68169, 68173, 68185, 68189, 69968, 69969, 70178, 70179]
+         and d["isomorphism_closure"]["n_components"] == 19
+         and d["isomorphism_closure"]
+             ["each_component_inside_one_f4096_frobenius_class"] is True
+         and b["lower"] == 4 and b["upper"] == 19,
+         [s["min_points"], s["max_points"]])
+    return {"n_f4096_classes": 4, "closure": 19, "bounds": [4, 19]}
+
+
+def gate_verify_f4096_geometry():
+    """Independent verification of the F4096 base change (verify_f4096_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f4096_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("VERIFYF4096/all_51_checks_pass_agreement",
+         d["agreement"] is True and d["n_checks"] == 51
+         and d["n_failed"] == 0 and d["failures"] == []
+         and d["verdict"] == "agreement"
+         and isinstance(d["checks"], dict)
+         and all(v is True for v in d["checks"].values()),
+         [d["n_checks"], d["n_failed"]])
+    gate("VERIFYF4096/partition_closure19_bounds_4_19_hists",
+         d["f4096_partition"]["n"] == 4
+         and d["f4096_partition"]["rows_checked"] == 36
+         and d["closure"]["closure_component_sizes"]
+             == [8, 7, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+         and len(d["closure"]["components"]) == 19
+         and d["bounds"]["claimed"] == {"lower": 4, "upper": 19}
+         and d["bounds"]["lower"] == 4 and d["bounds"]["upper"] == 19
+         and d["bounds"]["nesting_consistent_19_components_inside_4_classes"] is True
+         and d["subfields"]["F16_subset_F4096"] is True
+         and d["subfields"]["F64_subset_F4096"] is True,
+         [d["f4096_partition"]["n"], len(d["closure"]["components"])])
+    return {"n_checks": 51, "n_classes": 4, "closure": 19}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -4183,6 +4241,8 @@ def main():
     verifyf64aut_out = gate_verify_f64_aut()
     f2048_out = gate_f2048_base_change()
     verifyf2048_out = gate_verify_f2048_geometry()
+    f4096_out = gate_f4096_base_change()
+    verifyf4096_out = gate_verify_f4096_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -4323,6 +4383,8 @@ def main():
         "verify_f64_aut_count": verifyf64aut_out,
         "f2048_base_change_geometry": f2048_out,
         "verify_f2048_geometry": verifyf2048_out,
+        "f4096_base_change_geometry": f4096_out,
+        "verify_f4096_geometry": verifyf4096_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

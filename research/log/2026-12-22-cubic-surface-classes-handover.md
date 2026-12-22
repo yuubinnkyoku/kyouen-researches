@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (539 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (292 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (543 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (294 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -658,3 +658,21 @@ uv run --locked python -m unittest test_sixer   # テスト (292 個, ~35 秒)
   `output/verify_f2048_geometry.json`。新ゲート `F2048BASE/*` 2 → **537 ゲート / 292 テスト**。
   K2972 追加。
 - 残る問い: F2048 同型類数、F4096 以降、Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 24): F2 → F4096 底変換 (K2973)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f4096-base-change.md`。
+
+- F4096 = F_{2^12} (F4・F8・F16・F64 を含む; F32/F128/F256/F512/F1024/F2048 は含まない)。
+  F4096-Frobenius = g¹²=(g⁶)², cls12=power[2]∘power[6]; t12=trace.
+  #X(F4096)=16777217+4096·t12 (16769025〜16805889); #F4096 直線
+  = c1+2c2+3c3+4c4+6c6+12c12 {0:2,2:4,3:6,27:24}; 27 直線 24 軌道。
+- **F4096-Frobenius 類 4 類** (C1:24, C3:6, C11:2, C15:4);
+  F16∪F64 同型 closure 19 成分 → **4 ≤ N_F4096 ≤ 19**。
+- 新規: `f4096_base_change_geometry.py`; 出力 `output/f4096_base_change_geometry.json` (+log),
+  `output/verify_f4096_geometry.json`。新ゲート `F4096BASE/*` 2 → **541 ゲート / 294 テスト**。
+  K2973 追加。
+- 残る問い: F4096 同型類数・profile、F8192 以降、Aut、twist。

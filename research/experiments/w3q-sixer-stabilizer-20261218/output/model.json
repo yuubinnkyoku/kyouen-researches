@@ -1363,6 +1363,14 @@
   },
   "smooth": true
  },
+ "f4096_base_change_geometry": {
+  "bounds": [
+   4,
+   19
+  ],
+  "closure": 19,
+  "n_f4096_classes": 4
+ },
  "f4_base_change_geometry": {
   "n_profiles_distinct": 24,
   "n_square_classes": 10
@@ -7470,10 +7478,44 @@
    ],
    "gate": "VERIFYF2048/W_E6_g11_all_51840_identity_and_bounds",
    "ok": true
+  },
+  {
+   "detail": {
+    "C1": 24,
+    "C11": 2,
+    "C15": 4,
+    "C3": 6
+   },
+   "gate": "F4096BASE/36_rows_4_frobenius_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    16769025,
+    16805889
+   ],
+   "gate": "F4096BASE/points_lines_hist_27_orbits_closure19_bounds_4_19",
+   "ok": true
+  },
+  {
+   "detail": [
+    51,
+    0
+   ],
+   "gate": "VERIFYF4096/all_51_checks_pass_agreement",
+   "ok": true
+  },
+  {
+   "detail": [
+    4,
+    19
+   ],
+   "gate": "VERIFYF4096/partition_closure19_bounds_4_19_hists",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 539,
+ "gates_total": 543,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -10041,6 +10083,11 @@
   "n_checks": 48,
   "n_failed": 0,
   "n_profiles": 35
+ },
+ "verify_f4096_geometry": {
+  "closure": 19,
+  "n_checks": 51,
+  "n_classes": 4
  },
  "verify_f4_merge": {
   "holes_found": [],

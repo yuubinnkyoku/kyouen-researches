@@ -2698,6 +2698,29 @@ class F2048BaseChangeTests(unittest.TestCase):
         self.assertTrue(d["summary"]["lines_equal_f2_lines"])
 
 
+class F4096BaseChangeTests(unittest.TestCase):
+    """F4096 base change: 4 Frobenius classes, F16/F64 closure 19 (K2973)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f4096_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f4096_frobenius_classes"]["n"], 4)
+        self.assertEqual(d["bounds_f4096_classes"]["lower"], 4)
+        self.assertEqual(d["bounds_f4096_classes"]["upper"], 19)
+        self.assertEqual(d["isomorphism_closure"]["n_components"], 19)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 16769025)
+        self.assertEqual(d["summary"]["max_points"], 16805889)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f4096_lines"], 24)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
