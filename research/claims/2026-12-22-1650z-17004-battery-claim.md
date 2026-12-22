@@ -58,6 +58,23 @@
   17004 is a projection input class under ifadopted_r6, not an adjudicated
   verdict.
 - **11x11 empty board: UNKNOWN (unchanged).**
-- status: OPEN (measurement in flight; checkpoints published as keys
-  complete; takeover by a later session per convention if this session
-  goes silent past the takeover threshold)
+- Closure addendum (1650z, measurement by this session): STOP_AT_WIN
+  terminal 2/61. WIN child 561903 (17004 + 18134, priority 132): gate
+  4/4 fresh-cold node-exact WIN(1) @15M (6,401,251, legal 98), third
+  A/B pair-identical WIN(1) @15M (7,532,681) - adoption-pending
+  scratch, verdict NOT consumed, adjudication is the chain owner's;
+  under the STOP_AT_WIN convention a published WIN child closes every
+  class it serves, so 17004 is closable and 18134 (closed 0650z) gains
+  a second independent WIN witness; both are ifadopted_r6 projection
+  inputs. In-flight completion 561868 (17004 + 17180, priority 131):
+  gate pp1-pp4 INDET(0) @15M full budget node-exact (15,000,000), 30M
+  battery b1-b4 LOSS(2) node-exact (16,117,821), third A/B
+  pair-identical LOSS(2) @30M (19,492,933), legal 96. k18cal END
+  bracket PASS 17:28:01Z (manual per the stop-at-win END-bypass
+  lesson): gate 2794769 2x node-exact, third 3206199 ttOv=66792
+  clean. Determinism: verdict CSV (md5 27202be45005473b555ffd8aa3e3c0a9),
+  merged raws, and audit output all 2-run byte-exact. Closure
+  published ck1 3c7a100a (raws) / ck2 0cf43079 (verdict CSV + audit).
+- status: CLOSED (STOP_AT_WIN terminal 2/61 at 17:12:54Z; WIN child 561903
+  adoption-pending, in-flight completion 561868 LOSS(2) @30M battery disclosed; 59 keys
+  unmeasured, completeness not claimed; verdicts NOT consumed)

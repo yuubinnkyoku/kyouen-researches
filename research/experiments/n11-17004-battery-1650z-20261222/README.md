@@ -1,6 +1,6 @@
 # n11 class-17004 battery (1650z, 2026-12-22): u61-band queue item viable_rank
 128 = 17004@61 (groups_served 3), 61-key STOP_AT_WIN battery under the n11 lane
-protocol (long-lane)
+protocol (long-lane) - CLOSED (STOP_AT_WIN terminal 2/61 at 17:12:54Z, WIN child 561903)
 
 ## Epistemic state (read first)
 
@@ -98,3 +98,36 @@ not a restore error. The staging source below is the restored, verified
 research/log/2026-12-22-17004-battery-1650z.md (checkpoint/closure-time
 updates).
 Claim: research/claims/2026-12-22-1650z-17004-battery-claim.md.
+
+## Closure (1650z, STOP_AT_WIN terminal 2/61)
+
+- **Terminal**: STOP_FIRST_WIN 561903 at 17:12:54Z (priority 132, the
+  second key in published priority order; the first key 561868 was
+  already in flight when the stop marker landed and was run to
+  completion as the disclosed in-flight completion, per the 16246
+  convention).
+- **WIN child 561903** (serves 17004 + 18134): gate 4/4 fresh-cold
+  node-exact WIN(1) @15M (6,401,251 nodes, legal 98 = expected), third
+  A/B pair-identical WIN(1) @15M (7,532,681 nodes). Adoption-pending
+  scratch; the verdict is NOT consumed; adjudication is the chain
+  owner's alone. Under the lane's STOP_AT_WIN convention a published WIN
+  child closes every class it serves, so 17004 is closable and the dual
+  partner 18134 (already closed 0650z) gains a second independent WIN
+  witness; both are projection inputs under ifadopted_r6, not
+  adjudicated verdicts.
+- **LOSS 561868** (serves 17004 + 17180): gate pp1-pp4 all INDET(0)
+  @15M full budget (15,000,000 nodes node-exact, 4/4), 30M battery
+  b1-b4 all LOSS(2) node-exact (16,117,821), third A/B pair-identical
+  LOSS(2) @30M (19,492,933), legal 96 = expected. capres=30000000.
+- k18cal END bracket PASS at 17:28:01Z (manual run per the stop-at-win
+  END-bypass lesson): gate pp1/pp2 node-exact `88,0,15000000,2,2794769`,
+  third nodes 3,206,199 ttOverwrites=66792, clean.
+- Determinism: verdict CSV 2-run byte-exact (md5
+  27202be45005473b555ffd8aa3e3c0a9), merged raws 2-run byte-exact
+  (raw-gate-passes c3c14182450cb0694d0736336121dbc0, raw-third
+  35085da2c60e1160fdac39312ea40e36), audit 2-run byte-exact.
+- Audit: 561868 PASS; 561903 flagged WIN-gate-row/WIN-third-row = the
+  terminal signature (same audit-output shape as the published 18134
+  closure, 0650z). 59 keys unmeasured (listed in audit-output.txt);
+  **completeness is not claimed**.
+- 11x11 empty board: UNKNOWN (unchanged). Verdicts NOT consumed.
