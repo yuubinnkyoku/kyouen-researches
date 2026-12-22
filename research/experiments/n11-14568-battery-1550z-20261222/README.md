@@ -1,6 +1,7 @@
 # n11 class-14568 battery (1550z, 2026-12-22): u61-band queue item viable_rank
 125 = 14568@61 (groups_served 3), 61-key STOP_AT_WIN battery under the n11 lane
-protocol (long-lane)
+protocol (long-lane) -- **STATUS: COMPLETE (STOP_AT_WIN terminal 2/61, WIN
+child 392668, same-session closure; see the Closure section below)**
 
 ## Epistemic state (read first)
 
@@ -94,8 +95,51 @@ next unclaimed class needing a battery (claim
 - audit_14568.py is run from scripts/ with scripts/input and
   scripts/output symlinks (ROOT=dirname(__file__), lane convention).
 
+## Closure (1550z, same session): STOP_AT_WIN terminal 2/61, WIN child 392668
+
+- slice1 launched 15:55:52Z (budget 2800, maxpar 2, STOP_AT_WIN=1). This
+  host caps a single slice call at 300 s, so the slice call was stopped at
+  300 s and both in-flight keys were completed by resume calls of
+  measure_one_14568.sh (resume-safe per-key files; no env reset occurred,
+  all raws stayed on disk throughout).
+- **392668 (dual-service 11172 + 14568, priority 158, legal 98) = WIN(1)
+  two-impl @15M**: gate 4/4 fresh-cold node-exact 11,207,327 (result 1),
+  third A/B pair-identical WIN(1) 13,273,523/13,273,523
+  (ttOverwrites=9,079,219). STOP_FIRST_WIN 392668 at 16:02:12Z.
+- **474840 (dual-service 13811 + 14568, priority 156, legal 94) = LOSS(2)
+  two-impl @15M**, launched pre-stop and run to completion per
+  convention: gate 4/4 fresh-cold node-exact 14,786,907 (result 2), third
+  A/B @15M INDET at cap (runlimit:cap, 15,000,001) -> A30/B30 @30M
+  escalation pair-identical LOSS(2) 17,365,703/17,365,703 (the known
+  third-INDET-at-cap escalation pattern, same as 916578 in 31157 /
+  158684+402353 in 12213).
+- k18cal END bracket PASS at 16:12:55Z (gate pp1/pp2 node-exact
+  2,794,769, third 3,206,199 ttOverwrites=66,792; second third row
+  wall 10.22 s).
+- merge_raw: 8 gate rows / 6 third rows. build_verdict: 2 rows, 0
+  mismatch, deterministic md5 across 2 runs (raw CRLF
+  aac3c29b7cd97240096676e1219f489b, LF b08e9eb36eb58b075c8df3ced840d518).
+- Closure audit (audit_14568_closure.py, adapted from
+  audit_12213_closure.py): 2/2 PASS, TERMINAL-SIGNATURE OK (exactly 1 WIN
+  = stop-first-win key 392668). The lineage audit (audit_14568.py) reports
+  2 FAILs, both expected signatures: 392668 WIN-gate-row/WIN-third-row
+  (WIN terminal, the lineage audit predates WIN-terminal handling) and
+  474840 third-result-vs-gate(0 vs 2) (third-INDET-at-cap escalation
+  key, the known expected signature class; the lineage audit does not do
+  the escalation substitution).
+- REMAINING 59 keys unmeasured (STOP_AT_WIN terminal; completeness not
+  claimed).
+- **392668 WIN(1) is adoption-pending scratch, not an adjudicated
+  verdict.** Per the 1500z xcheck convention it should get a second-host
+  fresh-cold node-exact reproduction (xcheck) before being treated as
+  registry evidence. Bonus fact: 392668 is dual-service, so the same row
+  is a published WIN-child row for class 11172 as well (11172's own
+  battery closed earlier with 6 rows, 392668 not among its measured
+  keys).
+
 ## Session log
 
 research/log/2026-12-22-14568-battery-1550z.md (checkpoint/closure-time
 updates).
-Claim: research/claims/2026-12-22-1550z-14568-battery-claim.md.
+Claim: research/claims/2026-12-22-1550z-14568-battery-claim.md (status:
+COMPLETE).

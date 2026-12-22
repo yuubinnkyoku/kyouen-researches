@@ -66,6 +66,13 @@
   14568 is a projection input class under ifadopted_r6, not an adjudicated
   verdict.
 - **11x11 empty board: UNKNOWN (unchanged).**
-- status: OPEN (measurement in flight; checkpoints published as keys
-  complete; takeover by a later session per convention if this session
-  goes silent past the takeover threshold)
+- status: **COMPLETE (STOP_AT_WIN terminal 2/61)**: WIN child 392668
+  (dual-service 11172 + 14568, priority 158) WIN(1) two-impl @15M, gate 4/4
+  fresh-cold node-exact 11,207,327, third A/B
+  pair-identical 13,273,523; STOP_FIRST_WIN 16:02:12Z. Pre-stop in-flight
+  474840 completed LOSS(2) two-impl @15M (third INDET at cap -> A30/B30 @30M
+  pair-identical). Closure audit 2/2 PASS, TERMINAL-SIGNATURE OK. 59 keys
+  unmeasured (completeness not claimed). WIN child 392668 is adoption-pending
+  scratch; second-host xcheck pending per the 1500z convention. See the
+  closure claim 2026-12-22-1550z-14568-closure.md and the kit README
+  Closure section.
