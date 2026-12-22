@@ -1,0 +1,34 @@
+=== dbg_lambda28 (K2817): numerical T_lo_x verification of Lambda_28 ===
+
+-- sanity anchor: in-process machine Lambda_28 vs published K2817
+   string (gen_lambdas28 run1): common prefix = 132 chars  [PASS]
+
+-- controls (extraction vs published machine values):
+   s=26 j1=250   est = -1065821.77082600   machine = -1065842.89667527   rel 1.98e-05  [PASS]  (K2813 published prec130 string)
+   s=26 j1=1000  est = -1065841.56527130   machine = -1065842.89667527   rel 1.25e-06  [PASS]  (K2813 published prec130 string)
+   s=27 j1=250   est = 2388972.68144108   machine = 2389019.80479893   rel 1.97e-05  [PASS]  (K2815 published prec130 string)
+   s=27 j1=1000  est = 2389016.83503298   machine = 2389019.80479893   rel 1.24e-06  [PASS]  (K2815 published prec130 string)
+   controls: ALL PASS
+
+-- target s = 28 (published K2817 machine Lambda_28 = -5340471.35102922):
+   j1=250   est = -5340366.51572054   machine = -5340471.35102922   rel 1.96e-05  [PASS]
+   j1=1000  est = -5340464.74006939   machine = -5340471.35102922   rel 1.24e-06  [PASS]
+   j1=4000  est = -5340470.93691746   machine = -5340471.35102922   rel 7.75e-08  [PASS]
+   Lambda_28 numerical check: PASS
+   [d-array through d28 = -e29 (one order deeper than the K2815
+    verifier); the numerical route uses NO multiset formula and NO
+    new derivatives -- an independent wall against gen_lambdas28:
+    the machine route consumes EI'(c0)..X14th(c0), this route
+    consumes e29 itself]
+   K2815 numerical prediction was -5340470.90 (weak, spread
+   rel 1.25e-6): the machine value above CONFIRMS it (diff 0.45)]
+
+-- bonus s = 29 (numerical estimate of Lambda_29; machine value
+   needs EJ'(c0) = n=30 grade -- prediction for the e30 kit):
+   j1=1000:  Lambda_29 ~ 11912118.60857153
+   j1=4000:  Lambda_29 ~ 11912133.43695584
+   spread rel = 1.24e-06  [COMPUTED-weak, truncation ~Lambda_31/j^2]
+   [sign: +;  |L29/L28| ~ 2.2305 -- extends the decreasing ratio
+    series 2.2582 -> 2.2489 -> 2.2414 -> 2.2354 -> ...]
+
+DBG-LAMBDA28: PASS
