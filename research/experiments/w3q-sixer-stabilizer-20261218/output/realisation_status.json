@@ -78,28 +78,6 @@
   },
   {
    "cycle_type": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3
-   ],
-   "min_q": 3,
-   "order": 3,
-   "s6_type": [
-    3,
-    3
-   ],
-   "size": 480,
-   "status": "existence-only (general-position six-point configuration, K2593; no explicit cubic)",
-   "trace": 1
-  },
-  {
-   "cycle_type": [
     4,
     4,
     4,
@@ -236,6 +214,23 @@
    "order": 3,
    "size": 80,
    "trace": -2
+  },
+  {
+   "cycle_type": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "how": "F_3 explicit cubic (f3_witness_3_3.json, search_class_33.py)",
+   "order": 3,
+   "size": 480,
+   "trace": 1
   },
   {
    "cycle_type": [
@@ -475,9 +470,9 @@
   }
  ],
  "n_classes": 25,
- "n_existence_only": 4,
- "n_explicit_cubic": 21,
+ "n_existence_only": 3,
+ "n_explicit_cubic": 22,
  "n_explicit_f2": 18,
- "n_explicit_f3": 2,
+ "n_explicit_f3": 3,
  "n_explicit_f9": 1
 }

@@ -435,6 +435,30 @@ def gate_f3_witness2():
     return {"class": w["class"], "counts": counts, "smooth": smooth}
 
 
+def gate_f3_witness3():
+    """The S_6 class (3,3) = C9 (3^9, trace 1) realised explicitly over F_3 (K2921)."""
+    import json
+    import cubic
+    import smooth_on_surface
+    with open(os.path.join(OUT, "f3_witness_3_3.json"), encoding="utf-8") as fh:
+        w = json.load(fh)
+    f = {tuple(e): c for e, c in zip(census.MONO, w["coefficients"]) if c}
+    smooth = smooth_on_surface.is_smooth_on_surface(f, 3)
+    counts = {}
+    for q in (3, 9, 27):
+        F = census.field(q)
+        counts[str(q)] = cubic.count_points(F, {e: F.mul(F.one, c % 3) for e, c in f.items()})
+    gate("K2921/the_33_witness_is_smooth", smooth is True, smooth)
+    gate("K2921/the_33_witness_counts_13_91_919", counts == {"3": 13, "9": 91, "27": 919},
+         counts)
+    gate("K2921/t3_7_means_g_cubed_is_identity_so_class_3_9_trace_1",
+         w["t3"] == 7 and w["t1"] == 1 and w["t2"] == 1
+         and w["class"]["cycle_type"] == "3^9" and w["class"]["trace"] == 1
+         and w["class"]["size"] == 480,
+         w["class"])
+    return {"class": w["class"], "counts": counts, "smooth": smooth}
+
+
 def gate_last_class():
     """The last missing class, by base change: only one class squares to it."""
     import json
@@ -1080,18 +1104,18 @@ def gate_realisation_status():
     import json
     with open(os.path.join(OUT, "realisation_status.json"), encoding="utf-8") as fh:
         d = json.load(fh)
-    gate("REALSTAT/25_classes_21_explicit_4_existence_only",
-         d["n_classes"] == 25 and d["n_explicit_cubic"] == 21
-         and d["n_existence_only"] == 4,
+    gate("REALSTAT/25_classes_22_explicit_3_existence_only",
+         d["n_classes"] == 25 and d["n_explicit_cubic"] == 22
+         and d["n_existence_only"] == 3,
          [d["n_classes"], d["n_explicit_cubic"], d["n_existence_only"]])
-    gate("REALSTAT/explicit_split_18_f2_2_f3_1_f9",
-         d["n_explicit_f2"] == 18 and d["n_explicit_f3"] == 2
+    gate("REALSTAT/explicit_split_18_f2_3_f3_1_f9",
+         d["n_explicit_f2"] == 18 and d["n_explicit_f3"] == 3
          and d["n_explicit_f9"] == 1,
          [d["n_explicit_f2"], d["n_explicit_f3"], d["n_explicit_f9"]])
     got = {(e["order"], tuple(e["s6_type"]), e["min_q"]) for e in d["existence_only"]}
-    gate("REALSTAT/existence_only_are_the_four_S6_types",
+    gate("REALSTAT/existence_only_are_the_three_S6_types",
          got == {(1, (1, 1, 1, 1, 1, 1), 4), (2, (2, 2, 1, 1), 4),
-                 (3, (3, 3), 3), (4, (4, 2), 3)},
+                 (4, (4, 2), 3)},
          sorted(str(x) for x in got))
     return {"n_explicit": d["n_explicit_cubic"],
             "n_existence_only": d["n_existence_only"],
@@ -1597,6 +1621,7 @@ def main():
     char3_out = gate_char3()
     f3wit_out = gate_f3_witness()
     f3wit2_out = gate_f3_witness2()
+    f3wit3_out = gate_f3_witness3()
     last_out = gate_last_class()
     census3_out = gate_census_f3()
     census4_out = gate_census_f4()
@@ -1661,6 +1686,7 @@ def main():
         "char3": char3_out,
         "f3_witness": f3wit_out,
         "f3_witness_6_4_3": f3wit2_out,
+        "f3_witness_3_3": f3wit3_out,
         "last_class": last_out,
         "census_f3": census3_out,
         "census_f4": census4_out,

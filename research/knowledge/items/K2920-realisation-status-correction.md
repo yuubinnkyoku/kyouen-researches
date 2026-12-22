@@ -1,11 +1,11 @@
 ---
 id: K2920
-title: "25 類の実現状況の正確な内訳 — 明示的な三次方程式は 21 類 (F_2 18, F_3 2, F_9 底変換 1)、残る 4 類 (S_6 型 1^6, 2^2 1^2, 3^2, 4·2) は K2593 の一般位置 6 点配置の存在のみ。K2900 追記3 の「25 類すべてに明示的」「24 類が直接」は誤記"
+title: "25 類の実現状況の正確な内訳 — 明示的な三次方程式は 22 類 (F_2 18, F_3 3, F_9 底変換 1)、残る 3 類 (S_6 型 1^6, 2^2 1^2, 4·2) は K2593 の一般位置 6 点配置の存在のみ。K2900 追記3 の「25 類すべてに明示的」「24 類が直接」は誤記"
 kind: verification
 status: verified
-topics: [geometry, correctness]
+topics: [geometry, verification]
 aliases:
-- accurate realisation status: 21 explicit cubic equations, 4 existence-only
+- "accurate realisation status: 22 explicit cubic equations, 3 existence-only"
 - correction of the "25 explicit realisations" overstatement
 relations:
 - type: supersedes
@@ -31,19 +31,18 @@ artifacts:
 | | 数 |
 |---|---|
 | `F_2` の明示的な witness（国勢調査 16 + `K2901` の構成 2） | 18 |
-| `F_3` の明示的な witness（`f3_witness.json`, `f3_witness_6_4_3.json`） | 2 |
+| `F_3` の明示的な witness（`f3_witness.json`, `f3_witness_6_4_3.json`, `f3_witness_3_3.json`） | 3 |
 | `F_9` への底変換（`last_class_by_base_change.json`） | 1 |
-| **明示的な三次方程式がある合計** | **21** |
-| 存在のみ（一般位置 6 点配置, `K2593`） | 4 |
+| **明示的な三次方程式がある合計** | **22** |
+| 存在のみ（一般位置 6 点配置, `K2593`） | 3 |
 | **合計** | **25** |
 
-## 明示式がない 4 類
+## 明示式がない 3 類
 
 | order | cycle type | trace | size | S₆ 型 | 最小の体 |
 |---|---|---|---|---|---|
 | 1 | `1^27` | 7 | 1 | `1^6` | q=4 |
 | 2 | `2^10 1^7` | 3 | 270 | `2^2 1^2` | q=4 |
-| 3 | `3^9` | 1 | 480 | `3^2` | q=3 |
 | 4 | `4^5 2^3 1` | 1 | 3240 | `4·2` | q=3 |
 
 これらは `K2593` の「一般位置の 6 点配置」が q=3 または q=4 に存在することから、
@@ -53,13 +52,18 @@ blow-up / 反標準写像で滑らかな三次曲面が得られる（存在の�
 ## 正しい言い方
 
 - **25 類すべてが実現している**（存在する）: 21 類は明示的な三次方程式、4 類は 6 点配置の存在経由。
-- **明示的な実現は 21 類**（20 類が直接 + 1 類が底変換）。「24 類が直接」は誤記。
+- **明示的な実現は 22 類**（21 類が直接 + 1 類が底変換）。「24 類が直接」は誤記。
 
 ## 検証
 
 - ゲート `REALSTAT/*`、テスト `RealisationStatusTests`。
-- 内訳: explicit 21 = 18 + 2 + 1, existence-only 4 (S₆ 型 `1^6`, `2^2 1^2`, `3^2`, `4·2`)。
+- 内訳: explicit 22 = 18 + 3 + 1, existence-only 3 (S₆ 型 `1^6`, `2^2 1^2`, `4·2`)。
 
 ## 残っている問い
 
-- 4 類の明示的な三次方程式（最小の体 q=3 または q=4）を与えること。
+- 3 類の明示的な三次方程式（最小の体 q=3 または q=4）を与えること。
+
+## 追記 (K2921)
+
+`(3,3)` の F_3 witness が探索で見つかった（`K2921`: #X=13,91,919, t3=7）。
+明示的な三次方程式は **22 類**、existence-only は **3 類**（`1^6`, `2^2 1^2`, `4·2`）になった。

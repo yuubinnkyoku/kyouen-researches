@@ -1210,19 +1210,46 @@ class RealisationStatusTests(unittest.TestCase):
 
     def test_counts(self):
         self.assertEqual(self.d["n_classes"], 25)
-        self.assertEqual(self.d["n_explicit_cubic"], 21)
-        self.assertEqual(self.d["n_existence_only"], 4)
+        self.assertEqual(self.d["n_explicit_cubic"], 22)
+        self.assertEqual(self.d["n_existence_only"], 3)
 
     def test_explicit_split(self):
         self.assertEqual(self.d["n_explicit_f2"], 18)
-        self.assertEqual(self.d["n_explicit_f3"], 2)
+        self.assertEqual(self.d["n_explicit_f3"], 3)
         self.assertEqual(self.d["n_explicit_f9"], 1)
 
-    def test_existence_only_are_the_four_s6_types(self):
+    def test_existence_only_are_the_three_s6_types(self):
         got = {(e["order"], tuple(e["s6_type"]), e["min_q"])
                for e in self.d["existence_only"]}
         self.assertEqual(got, {(1, (1, 1, 1, 1, 1, 1), 4), (2, (2, 2, 1, 1), 4),
-                               (3, (3, 3), 3), (4, (4, 2), 3)})
+                               (4, (4, 2), 3)})
+
+
+class F3Class33Tests(unittest.TestCase):
+    """The S_6 class (3,3) realised explicitly over F_3 (K2921)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f3_witness_3_3.json"),
+                  encoding="utf-8") as fh:
+            cls.w = json.load(fh)
+
+    def test_witness_counts(self):
+        self.assertEqual(self.w["counts"], {"27": 919, "3": 13, "9": 91})
+        self.assertEqual((self.w["t1"], self.w["t2"], self.w["t3"]), (1, 1, 7))
+
+    def test_witness_class(self):
+        self.assertEqual(self.w["class"]["cycle_type"], "3^9")
+        self.assertEqual(self.w["class"]["trace"], 1)
+        self.assertEqual(self.w["class"]["size"], 480)
+
+    def test_search_summary(self):
+        with open(os.path.join(HERE, "output", "search_class_33_summary.json"),
+                  encoding="utf-8") as fh:
+            s = json.load(fh)
+        self.assertTrue(s["found"])
+        self.assertEqual(s["bucket_11_candidates"], 44)
+        self.assertEqual(s["t3hist"], {"-2": 25, "1": 18, "7": 1})
 
 
 class ArtifactTests(unittest.TestCase):

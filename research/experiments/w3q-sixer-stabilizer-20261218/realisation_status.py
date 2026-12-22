@@ -43,9 +43,11 @@ def main():
     f3a = json.load(open(os.path.join(HERE, "output", "f3_witness.json")))
     f3b = json.load(open(os.path.join(HERE, "output", "f3_witness_6_4_3.json")))
     f9 = json.load(open(os.path.join(HERE, "output", "last_class_by_base_change.json")))
+    f3c = json.load(open(os.path.join(HERE, "output", "f3_witness_3_3.json")))
 
     f3a_key = key_of(f3a["class"])
     f3b_key = key_of(f3b["class"])
+    f3c_key = key_of(f3c["class"])
     f9_key = key_of(f9["target"])
 
     explicit = {}
@@ -54,9 +56,10 @@ def main():
     explicit[f3a_key] = "F_3 explicit cubic (f3_witness.json)"
     explicit[f3b_key] = "F_3 explicit cubic (f3_witness_6_4_3.json)"
     explicit[f9_key] = "F_9: base change of the F_3 (4,4^6 1^3) witness (last_class_by_base_change.json)"
+    explicit[f3c_key] = "F_3 explicit cubic (f3_witness_3_3.json, search_class_33.py)"
 
     remaining = sorted(allkeys - set(explicit))
-    assert len(explicit) == 21 and len(remaining) == 4
+    assert len(explicit) == 22 and len(remaining) == 3
 
     # metadata for the remaining 4: six-point configuration existence (K2593)
     meta = {}
@@ -80,7 +83,7 @@ def main():
         "n_explicit_cubic": len(explicit),
         "n_existence_only": len(existence),
         "n_explicit_f2": len(f2),
-        "n_explicit_f3": 2,
+        "n_explicit_f3": 3,
         "n_explicit_f9": 1,
         "explicit": [{"order": k[0], "cycle_type": list(k[1]), "trace": k[2],
                       "size": matched[k]["size"], "how": v}
