@@ -1297,6 +1297,14 @@
   "n_iso_classes": 36,
   "total_orbits_all_forms": 142
  },
+ "f32768_base_change_geometry": {
+  "bounds": [
+   10,
+   29
+  ],
+  "closure": 29,
+  "n_f32768_classes": 10
+ },
  "f32_aut_count": {
   "n_aut_f32_66880": 720
  },
@@ -1436,6 +1444,15 @@
    21
   ],
   "n_f64_classes": 21
+ },
+ "f65536_base_change_geometry": {
+  "bounds": [
+   6,
+   22
+  ],
+  "closure": 22,
+  "n_f65536_classes": 6,
+  "same_partition_as_F256": true
  },
  "f8192_base_change_geometry": {
   "bounds": [
@@ -7601,10 +7618,70 @@
    ],
    "gate": "VERIFYF8192/F8192_and_F16384_partitions_bounds_closure_reproduced",
    "ok": true
+  },
+  {
+   "detail": {
+    "C1": 4,
+    "C11": 2,
+    "C16": 6,
+    "C17": 3,
+    "C18": 2,
+    "C19": 3,
+    "C2": 2,
+    "C20": 6,
+    "C3": 4,
+    "C4": 4
+   },
+   "gate": "F32768BASE/36_rows_10_classes_closure29_bounds_10_29",
+   "ok": true
+  },
+  {
+   "detail": [
+    1073676289,
+    1073971201
+   ],
+   "gate": "F32768BASE/points_lines_hist_27_orbits_t15",
+   "ok": true
+  },
+  {
+   "detail": {
+    "C1": 11,
+    "C11": 6,
+    "C14": 2,
+    "C15": 4,
+    "C6": 9,
+    "C9": 4
+   },
+   "gate": "F65536BASE/36_rows_6_classes_equals_F256_closure22_bounds_6_22",
+   "ok": true
+  },
+  {
+   "detail": [
+    4294836225,
+    4295426049
+   ],
+   "gate": "F65536BASE/points_lines_hist_27_orbits_t16",
+   "ok": true
+  },
+  {
+   "detail": [
+    86,
+    0
+   ],
+   "gate": "VERIFYF32768/agreement_all_86_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    29,
+    22
+   ],
+   "gate": "VERIFYF32768/partitions_bounds_closure_F256_match_reproduced",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 549,
+ "gates_total": 555,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -10152,6 +10229,11 @@
  "verify_f2_iso": {
   "all_passed": true,
   "n_checks": 107
+ },
+ "verify_f32768_f65536_geometry": {
+  "n_checks": 86,
+  "n_f32768": 10,
+  "n_f65536": 6
  },
  "verify_f32_aut_count": {
   "all_hits_are_F2_automorphisms": true,

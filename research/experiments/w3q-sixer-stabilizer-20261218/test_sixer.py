@@ -2768,6 +2768,54 @@ class F16384BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["summary"]["max_points"], 268550145)
 
 
+class F32768BaseChangeTests(unittest.TestCase):
+    """F32768 base change: 10 Frobenius classes, F8/F32 closure 29 (K2975)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f32768_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f32768_frobenius_classes"]["n"], 10)
+        self.assertEqual(d["isomorphism_closure"]["n_components"], 29)
+        self.assertEqual(d["bounds_f32768_classes"]["lower"], 10)
+        self.assertEqual(d["bounds_f32768_classes"]["upper"], 29)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 1073676289)
+        self.assertEqual(d["summary"]["max_points"], 1073971201)
+        self.assertEqual(d["summary"]["orbits_with_27_f32768_lines"],
+                         [66912, 67195, 69936, 73248])
+
+
+class F65536BaseChangeTests(unittest.TestCase):
+    """F65536 base change: 6 Frobenius classes (=F256 partition), F16 closure 22 (K2975)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f65536_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f65536_frobenius_classes"]["n"], 6)
+        self.assertTrue(d["summary"]["partition_equals_f256"])
+        self.assertEqual(d["isomorphism_closure"]["n_components"], 22)
+        self.assertEqual(d["bounds_f65536_classes"]["lower"], 6)
+        self.assertEqual(d["bounds_f65536_classes"]["upper"], 22)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 4294836225)
+        self.assertEqual(d["summary"]["max_points"], 4295426049)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f65536_lines"], 11)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

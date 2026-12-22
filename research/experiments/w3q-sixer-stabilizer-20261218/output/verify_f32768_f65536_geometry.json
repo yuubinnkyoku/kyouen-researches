@@ -1,0 +1,2667 @@
+{
+ "agreement": true,
+ "checks": {
+  "15_mod_order_in_0_1_3_5_6_7_for_all_25": true,
+  "36_f2_orbits_distinct_with_valid_classes": true,
+  "all_elements_are_permutations_of_27_lines": true,
+  "all_power_classes_identified": true,
+  "claim_flags_partition_equals_f256_true": true,
+  "class_orders_are_1_2_3_4_5_6_8_9_10_12": true,
+  "class_sizes_equal_field_spectrum": true,
+  "closure15_components_form_partition_of_36_reps": true,
+  "cycle_lengths_are_1_2_3_4_5_6_8_9_10_12": true,
+  "cycle_type_g15_equals_field_spectrum_cycle_type_of_cls15_all_25": true,
+  "cycle_type_g16_equals_field_spectrum_cycle_type_of_cls16_all_25": true,
+  "each_closure15_component_is_union_of_f8_groups_and_of_f32_groups": true,
+  "each_f16_group_and_component_union_closure_components": true,
+  "each_f32768_frob_class_is_union_of_closure_components": true,
+  "each_f65536_frob_class_is_union_of_f16_closure_components": true,
+  "each_f8_group_and_each_f32_group_is_subset_of_one_closure_component": true,
+  "each_power_class_trace_cycle_type_constant_on_class_all_51840": true,
+  "every_f16_closure_component_inside_one_f65536_frob_class": true,
+  "every_f8_f32_closure_component_inside_one_f32768_frob_class": true,
+  "every_group_element_identified_with_a_class": true,
+  "f16_closure_22_components_equals_claimed_components": true,
+  "f16_groups_each_inside_one_g4_frobenius_class": true,
+  "f16_isomorphism_22_classes_partition_36_reps": true,
+  "f2_rep_coefficients_20_bits_present_all36": true,
+  "f32768_27_line_orbits_expected_and_exactly_C1_reps": true,
+  "f32768_bounds_10_le_N_le_29_match_recomputed_lower_upper": true,
+  "f32768_claim_checks_block_all_true": true,
+  "f32768_frobenius_partition_matches_claim": true,
+  "f32768_line_formula_equals_literal_fixed_points_and_C1_all36": true,
+  "f32768_line_histogram_matches_claim_and_expected": true,
+  "f32768_point_histogram_matches_claim_and_expected": true,
+  "f32768_rows_36_unique_reps_equal_f2_reps": true,
+  "f32768_rows_all_36_rows_exactly_match_recomputed_fields": true,
+  "f32768_subfields_are_F2_F8_F32_F32768_only": true,
+  "f32768_summary_block_exactly_equals_recomputation": true,
+  "f32768_t15_values_expected": true,
+  "f32768_ten_frobenius_classes_with_claimed_sizes": true,
+  "f32_groups_each_inside_one_g5_frobenius_class": true,
+  "f32_isomorphism_35_classes_partition_36_reps": true,
+  "f4_closure_25_refines_f16_22_partition (F4 subset F16)": true,
+  "f65536_27_line_orbits_expected_and_exactly_C1_reps": true,
+  "f65536_and_f256_class_maps_identical_all36_and_equal_literal_g8_g16": true,
+  "f65536_bounds_6_le_N_le_22_match_recomputed_lower_upper": true,
+  "f65536_claim_checks_block_all_true": true,
+  "f65536_frobenius_partition_matches_claim": true,
+  "f65536_line_formula_equals_literal_fixed_points_and_C1_all36": true,
+  "f65536_line_histogram_matches_claim_and_expected": true,
+  "f65536_partition_equals_stored_f256_partition": true,
+  "f65536_point_histogram_matches_claim_and_expected": true,
+  "f65536_rows_36_unique_reps_equal_f2_reps": true,
+  "f65536_rows_all_36_rows_exactly_match_recomputed_fields": true,
+  "f65536_six_frobenius_classes_with_claimed_sizes": true,
+  "f65536_subfields_are_F2_F4_F16_F256_F65536_only": true,
+  "f65536_summary_block_exactly_equals_recomputation": true,
+  "f65536_t16_values_expected": true,
+  "f8_f32_closure_29_components_equals_claimed_components": true,
+  "f8_groups_each_inside_one_g3_frobenius_class": true,
+  "f8_isomorphism_30_classes_partition_36_reps": true,
+  "field_spectrum_25_distinct_class_keys": true,
+  "field_spectrum_class_sizes_sum_51840": true,
+  "field_spectrum_cycle_type_sums_27_and_order_matches_all25": true,
+  "field_spectrum_labels_C1_to_C25": true,
+  "g15_computed_three_ways_agree_all_51840 (g8*g4*g2*g, g12*g3, naive repeated)": true,
+  "g16_computed_three_ways_agree_all_51840 (g8*g8, g4*g12, g15*g)": true,
+  "g7_belongs_to_same_class_all_25_identity_map": true,
+  "group_order_51840_distinct": true,
+  "identity_trace_7": true,
+  "k7_step_class_g7_equals_class_g_for_order8_C20": true,
+  "literal_g15_class_equals_order_power_map_formula_all_25": true,
+  "literal_g16_class_equals_g8_class_all_25": true,
+  "literal_g16_class_equals_power2_of_g8_class_all_25": true,
+  "literal_g8_class_equals_power2_after_power4_all_25": true,
+  "no_15_or_16_cycle_and_no_order_divisible_by_15": true,
+  "q128_stored_direct_points_lines_class_match_literal_g7": true,
+  "q16_stored_direct_points_lines_class_match_literal_g4": true,
+  "q256_stored_direct_points_lines_class_match_literal_g8": true,
+  "q2_direct_15_point_counts_equal_5_plus_2_t1_all36": true,
+  "q32_stored_direct_points_lines_class_match_literal_g5": true,
+  "q4_stored_direct_points_lines_class_match_literal_g2": true,
+  "q64_stored_direct_points_lines_class_match_literal_g6": true,
+  "q8_stored_direct_points_lines_class_match_literal_g3": true,
+  "remainder_7_occurs_only_for_order_8_class_C20": true,
+  "stored_class_power_map_1_to_6_equals_literal_group_powers": true,
+  "trace_g15_equals_field_spectrum_trace_of_cls15_all_25": true,
+  "trace_g15_equals_trace_at_15_mod_order_and_trace_g16_equals_g8": true,
+  "trace_g16_equals_field_spectrum_trace_of_cls16_all_25": true
+ },
+ "claim": "F_32768 (degree 15): literal g^15 class map via 15 mod order (k=7 only C20, g^7~g), 10 Frob classes, 27-line orbits [66912,67195,69936,73248], F8/F32 closure 29, 10<=N<=29. F_65536 (degree 16): literal g^16 = power[2](power[2](power[4](class))), 6 Frob classes equal to F256 partition, F16 closure 22, 6<=N<=22.",
+ "f32768_partition": {
+  "all_rows_match_claim": true,
+  "bounds": {
+   "claimed": {
+    "lower": 10,
+    "statement": "10 <= N_F32768 <= 29 (F32768-Frobenius classes; F8/F32 closure)",
+    "upper": 29
+   },
+   "lower": 10,
+   "upper": 29
+  },
+  "closure": {
+   "component_sizes": [
+    4,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "components": [
+    [
+     66880,
+     67144,
+     69968,
+     70162
+    ],
+    [
+     66881,
+     67145
+    ],
+    [
+     66891,
+     69969
+    ],
+    [
+     66912,
+     67195
+    ],
+    [
+     66913,
+     67194
+    ],
+    [
+     66882
+    ],
+    [
+     66904
+    ],
+    [
+     66920
+    ],
+    [
+     66921
+    ],
+    [
+     67176
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     68105
+    ],
+    [
+     68109
+    ],
+    [
+     68121
+    ],
+    [
+     68125
+    ],
+    [
+     68169
+    ],
+    [
+     68173
+    ],
+    [
+     68185
+    ],
+    [
+     68189
+    ],
+    [
+     69936
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "each_f32768_class_union_of_components": true,
+   "every_component_inside_one_f32768_class": true,
+   "f32_groups": 35,
+   "f32_groups_inside_one_g5_class": true,
+   "f8_groups": 30,
+   "f8_groups_inside_one_g3_class": true,
+   "matches_claim": true,
+   "n_components": 29,
+   "n_components_per_f32768_class": {
+    "C1": 3,
+    "C11": 2,
+    "C16": 3,
+    "C17": 2,
+    "C18": 2,
+    "C19": 2,
+    "C2": 2,
+    "C20": 6,
+    "C3": 3,
+    "C4": 4
+   }
+  },
+  "degree_over_F2": 15,
+  "line_histogram": {
+   "0": 2,
+   "1": 9,
+   "15": 6,
+   "27": 4,
+   "3": 11,
+   "5": 2,
+   "7": 2
+  },
+  "n_classes": 10,
+  "orbits_with_27_lines": [
+   66912,
+   67195,
+   69936,
+   73248
+  ],
+  "partition": {
+   "C1": [
+    66912,
+    67195,
+    69936,
+    73248
+   ],
+   "C11": [
+    70193,
+    72226
+   ],
+   "C16": [
+    66880,
+    67144,
+    68173,
+    69968,
+    70162,
+    73250
+   ],
+   "C17": [
+    66881,
+    67145,
+    68169
+   ],
+   "C18": [
+    66882,
+    67920
+   ],
+   "C19": [
+    66891,
+    69969,
+    70179
+   ],
+   "C2": [
+    66921,
+    68125
+   ],
+   "C20": [
+    66904,
+    67928,
+    68105,
+    68109,
+    70192,
+    78091
+   ],
+   "C3": [
+    66913,
+    66920,
+    67194,
+    68121
+   ],
+   "C4": [
+    67176,
+    68185,
+    68189,
+    70178
+   ]
+  },
+  "point_histogram": {
+   "1073676289": 2,
+   "1073709057": 7,
+   "1073774593": 9,
+   "1073840129": 8,
+   "1073905665": 6,
+   "1073971201": 4
+  },
+  "q": 32768,
+  "q_squared_plus_1": 1073741825,
+  "recomputed_rows": [
+   {
+    "class_f2": "C16",
+    "class_f32768": "C16",
+    "n_lines_f32768": 15,
+    "n_points_f32768": 1073905665,
+    "rep": 66880,
+    "t15": 5
+   },
+   {
+    "class_f2": "C17",
+    "class_f32768": "C17",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073774593,
+    "rep": 66881,
+    "t15": 1
+   },
+   {
+    "class_f2": "C18",
+    "class_f32768": "C18",
+    "n_lines_f32768": 5,
+    "n_points_f32768": 1073840129,
+    "rep": 66882,
+    "t15": 3
+   },
+   {
+    "class_f2": "C19",
+    "class_f32768": "C19",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073709057,
+    "rep": 66891,
+    "t15": -1
+   },
+   {
+    "class_f2": "C20",
+    "class_f32768": "C20",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073774593,
+    "rep": 66904,
+    "t15": 1
+   },
+   {
+    "class_f2": "C6",
+    "class_f32768": "C1",
+    "n_lines_f32768": 27,
+    "n_points_f32768": 1073971201,
+    "rep": 66912,
+    "t15": 7
+   },
+   {
+    "class_f2": "C7",
+    "class_f32768": "C3",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073709057,
+    "rep": 66913,
+    "t15": -1
+   },
+   {
+    "class_f2": "C7",
+    "class_f32768": "C3",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073709057,
+    "rep": 66920,
+    "t15": -1
+   },
+   {
+    "class_f2": "C8",
+    "class_f32768": "C2",
+    "n_lines_f32768": 7,
+    "n_points_f32768": 1073840129,
+    "rep": 66921,
+    "t15": 3
+   },
+   {
+    "class_f2": "C22",
+    "class_f32768": "C16",
+    "n_lines_f32768": 15,
+    "n_points_f32768": 1073905665,
+    "rep": 67144,
+    "t15": 5
+   },
+   {
+    "class_f2": "C23",
+    "class_f32768": "C17",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073774593,
+    "rep": 67145,
+    "t15": 1
+   },
+   {
+    "class_f2": "C13",
+    "class_f32768": "C4",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073840129,
+    "rep": 67176,
+    "t15": 3
+   },
+   {
+    "class_f2": "C12",
+    "class_f32768": "C3",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073709057,
+    "rep": 67194,
+    "t15": -1
+   },
+   {
+    "class_f2": "C11",
+    "class_f32768": "C1",
+    "n_lines_f32768": 27,
+    "n_points_f32768": 1073971201,
+    "rep": 67195,
+    "t15": 7
+   },
+   {
+    "class_f2": "C18",
+    "class_f32768": "C18",
+    "n_lines_f32768": 5,
+    "n_points_f32768": 1073840129,
+    "rep": 67920,
+    "t15": 3
+   },
+   {
+    "class_f2": "C20",
+    "class_f32768": "C20",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073774593,
+    "rep": 67928,
+    "t15": 1
+   },
+   {
+    "class_f2": "C20",
+    "class_f32768": "C20",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073774593,
+    "rep": 68105,
+    "t15": 1
+   },
+   {
+    "class_f2": "C20",
+    "class_f32768": "C20",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073774593,
+    "rep": 68109,
+    "t15": 1
+   },
+   {
+    "class_f2": "C7",
+    "class_f32768": "C3",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073709057,
+    "rep": 68121,
+    "t15": -1
+   },
+   {
+    "class_f2": "C8",
+    "class_f32768": "C2",
+    "n_lines_f32768": 7,
+    "n_points_f32768": 1073840129,
+    "rep": 68125,
+    "t15": 3
+   },
+   {
+    "class_f2": "C23",
+    "class_f32768": "C17",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073774593,
+    "rep": 68169,
+    "t15": 1
+   },
+   {
+    "class_f2": "C22",
+    "class_f32768": "C16",
+    "n_lines_f32768": 15,
+    "n_points_f32768": 1073905665,
+    "rep": 68173,
+    "t15": 5
+   },
+   {
+    "class_f2": "C13",
+    "class_f32768": "C4",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073840129,
+    "rep": 68185,
+    "t15": 3
+   },
+   {
+    "class_f2": "C13",
+    "class_f32768": "C4",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073840129,
+    "rep": 68189,
+    "t15": 3
+   },
+   {
+    "class_f2": "C15",
+    "class_f32768": "C1",
+    "n_lines_f32768": 27,
+    "n_points_f32768": 1073971201,
+    "rep": 69936,
+    "t15": 7
+   },
+   {
+    "class_f2": "C21",
+    "class_f32768": "C16",
+    "n_lines_f32768": 15,
+    "n_points_f32768": 1073905665,
+    "rep": 69968,
+    "t15": 5
+   },
+   {
+    "class_f2": "C24",
+    "class_f32768": "C19",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073709057,
+    "rep": 69969,
+    "t15": -1
+   },
+   {
+    "class_f2": "C25",
+    "class_f32768": "C16",
+    "n_lines_f32768": 15,
+    "n_points_f32768": 1073905665,
+    "rep": 70162,
+    "t15": 5
+   },
+   {
+    "class_f2": "C13",
+    "class_f32768": "C4",
+    "n_lines_f32768": 3,
+    "n_points_f32768": 1073840129,
+    "rep": 70178,
+    "t15": 3
+   },
+   {
+    "class_f2": "C24",
+    "class_f32768": "C19",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073709057,
+    "rep": 70179,
+    "t15": -1
+   },
+   {
+    "class_f2": "C20",
+    "class_f32768": "C20",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073774593,
+    "rep": 70192,
+    "t15": 1
+   },
+   {
+    "class_f2": "C14",
+    "class_f32768": "C11",
+    "n_lines_f32768": 0,
+    "n_points_f32768": 1073676289,
+    "rep": 70193,
+    "t15": -2
+   },
+   {
+    "class_f2": "C14",
+    "class_f32768": "C11",
+    "n_lines_f32768": 0,
+    "n_points_f32768": 1073676289,
+    "rep": 72226,
+    "t15": -2
+   },
+   {
+    "class_f2": "C15",
+    "class_f32768": "C1",
+    "n_lines_f32768": 27,
+    "n_points_f32768": 1073971201,
+    "rep": 73248,
+    "t15": 7
+   },
+   {
+    "class_f2": "C25",
+    "class_f32768": "C16",
+    "n_lines_f32768": 15,
+    "n_points_f32768": 1073905665,
+    "rep": 73250,
+    "t15": 5
+   },
+   {
+    "class_f2": "C20",
+    "class_f32768": "C20",
+    "n_lines_f32768": 1,
+    "n_points_f32768": 1073774593,
+    "rep": 78091,
+    "t15": 1
+   }
+  ],
+  "rows_checked": 36,
+  "sizes": {
+   "C1": 4,
+   "C11": 2,
+   "C16": 6,
+   "C17": 3,
+   "C18": 2,
+   "C19": 3,
+   "C2": 2,
+   "C20": 6,
+   "C3": 4,
+   "C4": 4
+  },
+  "subfields": {
+   "F16_subset": false,
+   "F32_subset": true,
+   "F4_subset": false,
+   "F8_subset": true,
+   "contained_fields": [
+    "F2",
+    "F8",
+    "F32",
+    "F32768"
+   ],
+   "degree": 15,
+   "divisibility_criterion": {
+    "1": true,
+    "10": false,
+    "11": false,
+    "12": false,
+    "13": false,
+    "14": false,
+    "15": true,
+    "2": false,
+    "3": true,
+    "4": false,
+    "5": true,
+    "6": false,
+    "7": false,
+    "8": false,
+    "9": false
+   },
+   "divisors_of_15": [
+    1,
+    3,
+    5,
+    15
+   ]
+  },
+  "t15_values": [
+   -2,
+   -1,
+   1,
+   3,
+   5,
+   7
+  ]
+ },
+ "f65536_partition": {
+  "all_rows_match_claim": true,
+  "bounds": {
+   "claimed": {
+    "lower": 6,
+    "statement": "6 <= N_F65536 <= 22 (F65536-Frobenius classes; F16 closure 22)",
+    "upper": 22
+   },
+   "lower": 6,
+   "upper": 22
+  },
+  "closure": {
+   "component_sizes": [
+    4,
+    4,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "components": [
+    [
+     66880,
+     66881,
+     66882,
+     66891
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921
+    ],
+    [
+     67176,
+     67194,
+     67195
+    ],
+    [
+     67144,
+     67145
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     69968,
+     69969
+    ],
+    [
+     66904
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     69936
+    ],
+    [
+     70162
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "each_f65536_class_union_of_components": true,
+   "every_component_inside_one_f65536_class": true,
+   "f16_groups": 22,
+   "f16_groups_inside_one_g4_class": true,
+   "f4_closure_refines_f16_partition": true,
+   "matches_claim": true,
+   "n_components": 22,
+   "n_components_per_f65536_class": {
+    "C1": 7,
+    "C11": 3,
+    "C14": 2,
+    "C15": 4,
+    "C6": 4,
+    "C9": 2
+   }
+  },
+  "degree_over_F2": 16,
+  "line_histogram": {
+   "0": 12,
+   "2": 4,
+   "27": 11,
+   "9": 9
+  },
+  "n_classes": 6,
+  "orbits_with_27_lines": [
+   66880,
+   66881,
+   66882,
+   66891,
+   66904,
+   67920,
+   67928,
+   68105,
+   68109,
+   70192,
+   78091
+  ],
+  "partition": {
+   "C1": [
+    66880,
+    66881,
+    66882,
+    66891,
+    66904,
+    67920,
+    67928,
+    68105,
+    68109,
+    70192,
+    78091
+   ],
+   "C11": [
+    67176,
+    67194,
+    67195,
+    68185,
+    68189,
+    70178
+   ],
+   "C14": [
+    70193,
+    72226
+   ],
+   "C15": [
+    69936,
+    70162,
+    73248,
+    73250
+   ],
+   "C6": [
+    66912,
+    66913,
+    66920,
+    66921,
+    68121,
+    68125,
+    69968,
+    69969,
+    70179
+   ],
+   "C9": [
+    67144,
+    67145,
+    68169,
+    68173
+   ]
+  },
+  "point_histogram": {
+   "4294836225": 6,
+   "4295032833": 6,
+   "4295098369": 4,
+   "4295229441": 9,
+   "4295426049": 11
+  },
+  "q": 65536,
+  "q_squared_plus_1": 4294967297,
+  "recomputed_rows": [
+   {
+    "class_f2": "C16",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 66880,
+    "t16": 7
+   },
+   {
+    "class_f2": "C17",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 66881,
+    "t16": 7
+   },
+   {
+    "class_f2": "C18",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 66882,
+    "t16": 7
+   },
+   {
+    "class_f2": "C19",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 66891,
+    "t16": 7
+   },
+   {
+    "class_f2": "C20",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 66904,
+    "t16": 7
+   },
+   {
+    "class_f2": "C6",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 66912,
+    "t16": 4
+   },
+   {
+    "class_f2": "C7",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 66913,
+    "t16": 4
+   },
+   {
+    "class_f2": "C7",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 66920,
+    "t16": 4
+   },
+   {
+    "class_f2": "C8",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 66921,
+    "t16": 4
+   },
+   {
+    "class_f2": "C22",
+    "class_f65536": "C9",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4295032833,
+    "rep": 67144,
+    "t16": 1
+   },
+   {
+    "class_f2": "C23",
+    "class_f65536": "C9",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4295032833,
+    "rep": 67145,
+    "t16": 1
+   },
+   {
+    "class_f2": "C13",
+    "class_f65536": "C11",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4294836225,
+    "rep": 67176,
+    "t16": -2
+   },
+   {
+    "class_f2": "C12",
+    "class_f65536": "C11",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4294836225,
+    "rep": 67194,
+    "t16": -2
+   },
+   {
+    "class_f2": "C11",
+    "class_f65536": "C11",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4294836225,
+    "rep": 67195,
+    "t16": -2
+   },
+   {
+    "class_f2": "C18",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 67920,
+    "t16": 7
+   },
+   {
+    "class_f2": "C20",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 67928,
+    "t16": 7
+   },
+   {
+    "class_f2": "C20",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 68105,
+    "t16": 7
+   },
+   {
+    "class_f2": "C20",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 68109,
+    "t16": 7
+   },
+   {
+    "class_f2": "C7",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 68121,
+    "t16": 4
+   },
+   {
+    "class_f2": "C8",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 68125,
+    "t16": 4
+   },
+   {
+    "class_f2": "C23",
+    "class_f65536": "C9",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4295032833,
+    "rep": 68169,
+    "t16": 1
+   },
+   {
+    "class_f2": "C22",
+    "class_f65536": "C9",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4295032833,
+    "rep": 68173,
+    "t16": 1
+   },
+   {
+    "class_f2": "C13",
+    "class_f65536": "C11",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4294836225,
+    "rep": 68185,
+    "t16": -2
+   },
+   {
+    "class_f2": "C13",
+    "class_f65536": "C11",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4294836225,
+    "rep": 68189,
+    "t16": -2
+   },
+   {
+    "class_f2": "C15",
+    "class_f65536": "C15",
+    "n_lines_f65536": 2,
+    "n_points_f65536": 4295098369,
+    "rep": 69936,
+    "t16": 2
+   },
+   {
+    "class_f2": "C21",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 69968,
+    "t16": 4
+   },
+   {
+    "class_f2": "C24",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 69969,
+    "t16": 4
+   },
+   {
+    "class_f2": "C25",
+    "class_f65536": "C15",
+    "n_lines_f65536": 2,
+    "n_points_f65536": 4295098369,
+    "rep": 70162,
+    "t16": 2
+   },
+   {
+    "class_f2": "C13",
+    "class_f65536": "C11",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4294836225,
+    "rep": 70178,
+    "t16": -2
+   },
+   {
+    "class_f2": "C24",
+    "class_f65536": "C6",
+    "n_lines_f65536": 9,
+    "n_points_f65536": 4295229441,
+    "rep": 70179,
+    "t16": 4
+   },
+   {
+    "class_f2": "C20",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 70192,
+    "t16": 7
+   },
+   {
+    "class_f2": "C14",
+    "class_f65536": "C14",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4295032833,
+    "rep": 70193,
+    "t16": 1
+   },
+   {
+    "class_f2": "C14",
+    "class_f65536": "C14",
+    "n_lines_f65536": 0,
+    "n_points_f65536": 4295032833,
+    "rep": 72226,
+    "t16": 1
+   },
+   {
+    "class_f2": "C15",
+    "class_f65536": "C15",
+    "n_lines_f65536": 2,
+    "n_points_f65536": 4295098369,
+    "rep": 73248,
+    "t16": 2
+   },
+   {
+    "class_f2": "C25",
+    "class_f65536": "C15",
+    "n_lines_f65536": 2,
+    "n_points_f65536": 4295098369,
+    "rep": 73250,
+    "t16": 2
+   },
+   {
+    "class_f2": "C20",
+    "class_f65536": "C1",
+    "n_lines_f65536": 27,
+    "n_points_f65536": 4295426049,
+    "rep": 78091,
+    "t16": 7
+   }
+  ],
+  "rows_checked": 36,
+  "sizes": {
+   "C1": 11,
+   "C11": 6,
+   "C14": 2,
+   "C15": 4,
+   "C6": 9,
+   "C9": 4
+  },
+  "subfields": {
+   "F16_subset": true,
+   "F256_subset": true,
+   "F4_subset": true,
+   "F8_subset": false,
+   "contained_fields": [
+    "F2",
+    "F4",
+    "F16",
+    "F256",
+    "F65536"
+   ],
+   "degree": 16,
+   "divisibility_criterion": {
+    "1": true,
+    "10": false,
+    "11": false,
+    "12": false,
+    "13": false,
+    "14": false,
+    "15": false,
+    "16": true,
+    "2": true,
+    "3": false,
+    "4": true,
+    "5": false,
+    "6": false,
+    "7": false,
+    "8": true,
+    "9": false
+   },
+   "divisors_of_16": [
+    1,
+    2,
+    4,
+    8,
+    16
+   ]
+  },
+  "t16_values": [
+   -2,
+   1,
+   2,
+   4,
+   7
+  ]
+ },
+ "failures": [],
+ "fields": {
+  "F32768": {
+   "degree_over_F2": 15,
+   "q": 32768,
+   "q_squared_plus_1": 1073741825
+  },
+  "F65536": {
+   "degree_over_F2": 16,
+   "q": 65536,
+   "q_squared_plus_1": 4294967297
+  }
+ },
+ "flaws_considered": [
+  "SCOPE of N_Fq: the bounds 10 <= N_F32768 <= 29 and 6 <= N_F65536 <= 22 concern the Fq-isomorphism classes among the 36 base-changed F2 forms only (the scope used in K2955/K2956 and earlier rounds), not a census of all smooth cubic surfaces over F32768 or F65536. If N_Fq were read globally, these bounds would not be proved by this data.",
+  "Point counts at F32768 and F65536 are formula-based: #X(Fq)=q^2+1+q*Tr(Frob_q | NS) and #lines(Fq)=#Fix(Frob_q on the 27 lines); no direct ~1.07e9 / ~4.29e9 point enumeration was done. The formula machinery is checked at q=2 by direct evaluation over PG(3,2) and against stored direct counts at q=4,8,16,32,64,128,256.",
+  "The F8 (30 classes), F32 (35 classes) and F16 (22 classes) isomorphism partitions are taken from the stored prior-round JSONs; the individual isomorphisms are not re-proved here. The upper bounds are therefore conditional on those partitions. Consistency checks passed: each F8/F32/F16 group lies in one g^3/g^5/g^4 Frobenius class and the F4 closure refines the F16 partition.",
+  "F32768: the k=7 branch is valid because the only class with 15 mod order = 7 is C20 of order 8, and literal g^7 lies in class C20 (in fact g^7 lies in the same class for all 25 classes, verified for all 51840 elements). It is a special class-map fact, not a generic exponent simplification. The stored power map covers only k=1..6; g^7, g^8, g^15, g^16 were all recomputed literally here.",
+  "F32768 line formula c1+3c3+5c5 omits c15 because no element of W(E6) (class orders {1,2,3,4,5,6,8,9,10,12}; cycle lengths {1,2,3,4,5,6,8,9,10,12}) has order divisible by 15. Note |W(E6)|=51840 IS divisible by 15, so this is an observed class-order fact, not a group-order argument. Verified literally on all 51840 elements' g^15 cycle types and all 36 reps.",
+  "F65536 line formula includes c16 but no 16-cycles occur in W(E6) cycle lengths; verified literally for all 51840 elements' g^16 cycle types. Also c3,c5,c6,c9,c10,c12 terms are absent because those lengths do not divide 16.",
+  "F65536 partition equals F256 not merely at partition level: the class map cls16 equals cls8 (g^16 and g^8 lie in the same class) for all 25 classes and all 36 reps. This is a class-map coincidence specific to the occurring classes, verified literally, not a generic field fact.",
+  "F65536 upper bound 22 uses the F16-isomorphism closure. F256 is also a subfield of F65536 (8|16) and F256-isomorphism classes were not computed; if they were, the upper bound might be tighter than 22. The bound 22 itself remains valid. Similarly F4 closure 25 is weaker and is refined by F16 closure.",
+  "F32768 upper bound 29 is the closure of F8- and F32-isomorphism classes (both subfields; the only proper subfields other than F2). The upper bound is a genuine upper bound if those isomorphisms persist (they do: an isomorphism over a subfield is an isomorphism over the extension) and if transitive closure is taken over isomorphisms over F32768 (it is). New F32768-isomorphisms not defined over F8 or F32 could only lower the true count, so 29 need not be tight. Likewise 10 is only a lower bound from Frobenius classes.",
+  "The lower bounds (10 and 6) use only the number of distinct Frobenius classes among the 36 reps: distinct Frobenius classes cannot be isomorphic over Fq. No claim of equality with the upper bound is made.",
+  "The F2 orbit-to-class assignment (36 reps -> 18 F2 classes) and the F2 isomorphism classes are prior-round inputs (K2950); they are not independently re-derived here. The q=2 direct point counts match the class traces for all 36 reps, a consistency check on that input."
+ ],
+ "frobenius": {
+  "class_orders": {
+   "C1": 1,
+   "C10": 6,
+   "C11": 3,
+   "C12": 6,
+   "C13": 12,
+   "C14": 9,
+   "C15": 5,
+   "C16": 2,
+   "C17": 2,
+   "C18": 4,
+   "C19": 4,
+   "C2": 2,
+   "C20": 8,
+   "C21": 6,
+   "C22": 6,
+   "C23": 6,
+   "C24": 12,
+   "C25": 10,
+   "C3": 2,
+   "C4": 4,
+   "C5": 4,
+   "C6": 3,
+   "C7": 6,
+   "C8": 6,
+   "C9": 3
+  },
+  "classes_with_remainder_7": [
+   "C20"
+  ],
+  "cls15_formula_equals_literal": true,
+  "cls15_from_order_power_map": {
+   "C1": "C1",
+   "C10": "C3",
+   "C11": "C1",
+   "C12": "C3",
+   "C13": "C4",
+   "C14": "C11",
+   "C15": "C1",
+   "C16": "C16",
+   "C17": "C17",
+   "C18": "C18",
+   "C19": "C19",
+   "C2": "C2",
+   "C20": "C20",
+   "C21": "C16",
+   "C22": "C16",
+   "C23": "C17",
+   "C24": "C19",
+   "C25": "C16",
+   "C3": "C3",
+   "C4": "C4",
+   "C5": "C5",
+   "C6": "C1",
+   "C7": "C3",
+   "C8": "C2",
+   "C9": "C1"
+  },
+  "cls16_formula_equals_literal": true,
+  "cls16_from_power2_composition": {
+   "C1": "C1",
+   "C10": "C9",
+   "C11": "C11",
+   "C12": "C11",
+   "C13": "C11",
+   "C14": "C14",
+   "C15": "C15",
+   "C16": "C1",
+   "C17": "C1",
+   "C18": "C1",
+   "C19": "C1",
+   "C2": "C1",
+   "C20": "C1",
+   "C21": "C6",
+   "C22": "C9",
+   "C23": "C9",
+   "C24": "C6",
+   "C25": "C15",
+   "C3": "C1",
+   "C4": "C1",
+   "C5": "C1",
+   "C6": "C6",
+   "C7": "C6",
+   "C8": "C6",
+   "C9": "C9"
+  },
+  "cycle_type_g15_by_class": {
+   "C1": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C10": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "C11": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C12": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "C13": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1
+   ],
+   "C14": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "C15": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C16": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C17": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "C18": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C19": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    1
+   ],
+   "C2": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C20": [
+    8,
+    8,
+    8,
+    2,
+    1
+   ],
+   "C21": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C22": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C23": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "C24": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    1
+   ],
+   "C25": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C3": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "C4": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1
+   ],
+   "C5": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    1
+   ],
+   "C6": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C7": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "C8": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C9": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "cycle_type_g16_by_class": {
+   "C1": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C10": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "C11": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "C12": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "C13": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "C14": [
+    9,
+    9,
+    9
+   ],
+   "C15": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1
+   ],
+   "C16": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C17": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C18": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C19": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C2": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C20": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C21": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C22": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "C23": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "C24": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C25": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1
+   ],
+   "C3": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C4": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C5": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C6": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C7": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C8": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "C9": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "exponents": [
+   15,
+   16
+  ],
+  "g15_class_map": {
+   "C1": "C1",
+   "C10": "C3",
+   "C11": "C1",
+   "C12": "C3",
+   "C13": "C4",
+   "C14": "C11",
+   "C15": "C1",
+   "C16": "C16",
+   "C17": "C17",
+   "C18": "C18",
+   "C19": "C19",
+   "C2": "C2",
+   "C20": "C20",
+   "C21": "C16",
+   "C22": "C16",
+   "C23": "C17",
+   "C24": "C19",
+   "C25": "C16",
+   "C3": "C3",
+   "C4": "C4",
+   "C5": "C5",
+   "C6": "C1",
+   "C7": "C3",
+   "C8": "C2",
+   "C9": "C1"
+  },
+  "g16_class_equals_g8_class_all25": true,
+  "g16_class_map": {
+   "C1": "C1",
+   "C10": "C9",
+   "C11": "C11",
+   "C12": "C11",
+   "C13": "C11",
+   "C14": "C14",
+   "C15": "C15",
+   "C16": "C1",
+   "C17": "C1",
+   "C18": "C1",
+   "C19": "C1",
+   "C2": "C1",
+   "C20": "C1",
+   "C21": "C6",
+   "C22": "C9",
+   "C23": "C9",
+   "C24": "C6",
+   "C25": "C15",
+   "C3": "C1",
+   "C4": "C1",
+   "C5": "C1",
+   "C6": "C6",
+   "C7": "C6",
+   "C8": "C6",
+   "C9": "C9"
+  },
+  "g7_class_identity_map_all25": true,
+  "g8_class_map": {
+   "C1": "C1",
+   "C10": "C9",
+   "C11": "C11",
+   "C12": "C11",
+   "C13": "C11",
+   "C14": "C14",
+   "C15": "C15",
+   "C16": "C1",
+   "C17": "C1",
+   "C18": "C1",
+   "C19": "C1",
+   "C2": "C1",
+   "C20": "C1",
+   "C21": "C6",
+   "C22": "C9",
+   "C23": "C9",
+   "C24": "C6",
+   "C25": "C15",
+   "C3": "C1",
+   "C4": "C1",
+   "C5": "C1",
+   "C6": "C6",
+   "C7": "C6",
+   "C8": "C6",
+   "C9": "C9"
+  },
+  "g8_formula_equals_literal": true,
+  "literal_power_agreement": {
+   "g15_naive_repeated_bad": 0,
+   "g15_via_g12_g3_bad": 0,
+   "g16_via_g15_g_bad": 0,
+   "g16_via_g4_g12_bad": 0
+  },
+  "remainder_15_mod_order": {
+   "C1": 0,
+   "C10": 3,
+   "C11": 0,
+   "C12": 3,
+   "C13": 3,
+   "C14": 6,
+   "C15": 0,
+   "C16": 1,
+   "C17": 1,
+   "C18": 3,
+   "C19": 3,
+   "C2": 1,
+   "C20": 7,
+   "C21": 3,
+   "C22": 3,
+   "C23": 3,
+   "C24": 3,
+   "C25": 5,
+   "C3": 1,
+   "C4": 3,
+   "C5": 3,
+   "C6": 0,
+   "C7": 3,
+   "C8": 3,
+   "C9": 0
+  },
+  "remainder_15_values": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   7
+  ],
+  "stored_power_map_1_to_6_equals_literal": true,
+  "trace_g15_by_class": {
+   "C1": 7,
+   "C10": -1,
+   "C11": 7,
+   "C12": -1,
+   "C13": 3,
+   "C14": -2,
+   "C15": 7,
+   "C16": 5,
+   "C17": 1,
+   "C18": 3,
+   "C19": -1,
+   "C2": 3,
+   "C20": 1,
+   "C21": 5,
+   "C22": 5,
+   "C23": 1,
+   "C24": -1,
+   "C25": 5,
+   "C3": -1,
+   "C4": 3,
+   "C5": 1,
+   "C6": 7,
+   "C7": -1,
+   "C8": 3,
+   "C9": 7
+  },
+  "trace_g16_by_class": {
+   "C1": 7,
+   "C10": 1,
+   "C11": -2,
+   "C12": -2,
+   "C13": -2,
+   "C14": 1,
+   "C15": 2,
+   "C16": 7,
+   "C17": 7,
+   "C18": 7,
+   "C19": 7,
+   "C2": 7,
+   "C20": 7,
+   "C21": 4,
+   "C22": 1,
+   "C23": 1,
+   "C24": 4,
+   "C25": 2,
+   "C3": 7,
+   "C4": 7,
+   "C5": 7,
+   "C6": 4,
+   "C7": 4,
+   "C8": 4,
+   "C9": 1
+  }
+ },
+ "group": {
+  "class_count": 25,
+  "class_orders": {
+   "C1": 1,
+   "C10": 6,
+   "C11": 3,
+   "C12": 6,
+   "C13": 12,
+   "C14": 9,
+   "C15": 5,
+   "C16": 2,
+   "C17": 2,
+   "C18": 4,
+   "C19": 4,
+   "C2": 2,
+   "C20": 8,
+   "C21": 6,
+   "C22": 6,
+   "C23": 6,
+   "C24": 12,
+   "C25": 10,
+   "C3": 2,
+   "C4": 4,
+   "C5": 4,
+   "C6": 3,
+   "C7": 6,
+   "C8": 6,
+   "C9": 3
+  },
+  "class_sizes_match_field_spectrum": true,
+  "cycle_lengths": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12
+  ],
+  "element_class_size_by_label": {
+   "C1": 1,
+   "C10": 1440,
+   "C11": 80,
+   "C12": 720,
+   "C13": 4320,
+   "C14": 5760,
+   "C15": 5184,
+   "C16": 36,
+   "C17": 540,
+   "C18": 1620,
+   "C19": 540,
+   "C2": 270,
+   "C20": 6480,
+   "C21": 1440,
+   "C22": 1440,
+   "C23": 4320,
+   "C24": 4320,
+   "C25": 5184,
+   "C3": 45,
+   "C4": 540,
+   "C5": 3240,
+   "C6": 240,
+   "C7": 1440,
+   "C8": 2160,
+   "C9": 480
+  },
+  "literal_powers_computed_for_all_51840_elements": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   15,
+   16
+  ],
+  "order": 51840,
+  "unmatched_elements": 0
+ },
+ "inputs_sha256": {
+  "class_power_map.json": "774da2673c3b0f098e14819b33a1f35bf41bb5d14155870492e7f74c39be6a5d",
+  "f128_base_change_geometry.json": "9c7082a68aa779242085458ce080775983a1d2235943715171e9d33cb9b83f6c",
+  "f16_base_change_geometry.json": "7f1a919bb606fb79a92c093bdf96aff5276d83b06f3ad82842e6086db146fbd2",
+  "f16_isomorphism_classes_final.json": "1ead826ee9853306ceafcd57d26e74e3da8ec6c5789fe402324efdfdb3a53d90",
+  "f256_base_change_geometry.json": "e9a5379366cf98b1e2a09f662211c482dd331181ee735222e73a7a48ccf64ac4",
+  "f2_isomorphism_classes.json": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac",
+  "f32768_base_change_geometry.json": "2726d3b569ce1b963f4975e8cde3a334c2048824c31fab7053afa64a97e45ced",
+  "f32_base_change_geometry.json": "37acf337023fd7d14ea6e1de7788a81c728098e2c5462d5dd87c21841b04caa5",
+  "f32_isomorphism_classes.json": "f2ebe19b1a47d9c0282b000f4452432151e46314f96cea85eda273fc7dd0e169",
+  "f4_base_change_geometry.json": "15217092d931b742cb98013c96b1a84b9933d557b52f3cc331056337ae205bc5",
+  "f4_isomorphism_classes.json": "ce8f9f55c6327c29f9ef5390c4f798f90c983a85bf8b1da92b4ae607caaff528",
+  "f64_base_change_geometry.json": "d36ff4adbc2bc4392a7813adccaa83754be910beb1a7eace1e6e6a9fa83d3771",
+  "f65536_base_change_geometry.json": "27259f62156f614a4fbd2a5ccaec494863bc2174bdd6610622f53497ee042c4f",
+  "f8_base_change_geometry.json": "aeb19a7b43811ad7fea0e0b5ea2e1ce2ea1b86c3d19386866d00bde2c683e24d",
+  "f8_isomorphism_classes.json": "bdb8dfe697a496974c0f7b8b678927ababfcab83e233d054e624ccfdd2ad666b",
+  "field_spectrum.json": "e9c923c6625d56b6c2169e9aac232743fc024e077ac02059a3fe3b739f7e6bb0"
+ },
+ "n_checks": 86,
+ "n_failed": 0,
+ "partition_equals_f256": {
+  "class_map_equals_literal_g16": true,
+  "class_map_equals_literal_g8": true,
+  "class_maps_identical_all36": true,
+  "f256_sizes": {
+   "C1": 11,
+   "C11": 6,
+   "C14": 2,
+   "C15": 4,
+   "C6": 9,
+   "C9": 4
+  },
+  "partitions_equal": true
+ },
+ "small_q": {
+  "128": {
+   "all_36_match": true,
+   "k": 7,
+   "rows_checked": 36,
+   "source": "stored direct counts in f128_base_change_geometry.json"
+  },
+  "16": {
+   "all_36_match": true,
+   "k": 4,
+   "rows_checked": 36,
+   "source": "stored direct counts in f16_base_change_geometry.json"
+  },
+  "2": {
+   "all_36_match": true,
+   "point_histogram": {
+    "1": 1,
+    "11": 2,
+    "13": 1,
+    "15": 1,
+    "3": 3,
+    "5": 8,
+    "7": 11,
+    "9": 9
+   },
+   "source": "own direct evaluation at all 15 nonzero points of F2^4"
+  },
+  "256": {
+   "all_36_match": true,
+   "k": 8,
+   "rows_checked": 36,
+   "source": "stored direct counts in f256_base_change_geometry.json"
+  },
+  "32": {
+   "all_36_match": true,
+   "k": 5,
+   "rows_checked": 36,
+   "source": "stored direct counts in f32_base_change_geometry.json"
+  },
+  "4": {
+   "all_36_match": true,
+   "k": 2,
+   "rows_checked": 36,
+   "source": "stored direct counts in f4_base_change_geometry.json"
+  },
+  "64": {
+   "all_36_match": true,
+   "k": 6,
+   "rows_checked": 36,
+   "source": "stored direct counts in f64_base_change_geometry.json"
+  },
+  "8": {
+   "all_36_match": true,
+   "k": 3,
+   "rows_checked": 36,
+   "source": "stored direct counts in f8_base_change_geometry.json"
+  }
+ },
+ "targets": [
+  "output/f32768_base_change_geometry.json",
+  "output/f65536_base_change_geometry.json"
+ ],
+ "verdict": "agreement",
+ "verifier": "verify_f32768_f65536_geometry.py"
+}
