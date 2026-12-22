@@ -1250,6 +1250,38 @@ def gate_q3_class_level_remaining():
             "bucket_m11_p": b["-1,1"]["exact_p"]}
 
 
+def gate_q11_engine_and_combined():
+    """q=11: three-engine agreement, fresh sample, combined five-sample test (K2926)."""
+    import json
+    with open(os.path.join(OUT, "q11_engine_agreement.json"), encoding="utf-8") as fh:
+        e = json.load(fh)
+    with open(os.path.join(OUT, "q11_combined_all.json"), encoding="utf-8") as fh:
+        c = json.load(fh)
+    gate("Q11ENG/300_forms_three_engines_agree_zero_disagreements",
+         e["samples"] == 300 and e["tried"] == 300 and e["smooth"] == 260
+         and e["disagreements"] == 0
+         and e["verdict_patterns"] == {"TTT": 260, "FFF": 40},
+         e["verdict_patterns"])
+    gate("Q11ENG/fresh_sample_N260_tv_0.0333_p_tv_0.7753",
+         e["smooth"] == 260 and e["exact"]["tv"] == 0.0333
+         and e["exact"]["p_tv"] == 0.7753 and e["exact"]["chi2"] == 2.2,
+         e["exact"])
+    gate("Q11ENG/combined5_N1346_tv_0.0437_p_tv_0.01_chi2_12.0",
+         c["N"] == 1346 and c["exact"]["tv"] == 0.0437 and c["exact"]["chi2"] == 12.0
+         and c["exact"]["p_tv"] == 0.01 and c["exact"]["p_chi2"] == 0.113,
+         c["exact"])
+    gate("Q11ENG/combined5_homogeneity_27.1_df24",
+         c["homogeneity"]["chi2"] == 27.1 and c["homogeneity"]["df"] == 24,
+         c["homogeneity"])
+    gate("Q11ENG/combined5_proportional_rejected",
+         c["proportional"]["tv"] == 0.0517 and c["proportional"]["p_tv"] == 0.0013,
+         c["proportional"])
+    return {"fresh_N": e["smooth"], "fresh_p_tv": e["exact"]["p_tv"],
+            "combined_N": c["N"], "combined_tv": c["exact"]["tv"],
+            "combined_p_tv": c["exact"]["p_tv"], "combined_p_chi2": c["exact"]["p_chi2"],
+            "engine_disagreements": e["disagreements"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1772,6 +1804,7 @@ def main():
     q3cls_out = gate_q3_class_level()
     q3cls13_out = gate_q3_class_level_bucket13()
     q3clsrem_out = gate_q3_class_level_remaining()
+    q11eng_out = gate_q11_engine_and_combined()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1841,6 +1874,7 @@ def main():
         "q3_class_level": q3cls_out,
         "q3_class_level_bucket13": q3cls13_out,
         "q3_class_level_remaining": q3clsrem_out,
+        "q11_engine_and_combined": q11eng_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -1379,6 +1379,38 @@ class Q3RemainingTests(unittest.TestCase):
         self.assertEqual(b["prop_p"], 0.3901)
 
 
+class Q11EngineTests(unittest.TestCase):
+    """q=11: three-engine agreement, fresh sample, combined five-sample test (K2926)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "q11_engine_agreement.json"),
+                  encoding="utf-8") as fh:
+            cls.e = json.load(fh)
+        with open(os.path.join(HERE, "output", "q11_combined_all.json"),
+                  encoding="utf-8") as fh:
+            cls.c = json.load(fh)
+
+    def test_three_engines_agree(self):
+        self.assertEqual(self.e["disagreements"], 0)
+        self.assertEqual(self.e["verdict_patterns"], {"TTT": 260, "FFF": 40})
+
+    def test_fresh_sample_fits(self):
+        self.assertEqual(self.e["smooth"], 260)
+        self.assertEqual(self.e["exact"]["tv"], 0.0333)
+        self.assertEqual(self.e["exact"]["p_tv"], 0.7753)
+
+    def test_combined_five_samples(self):
+        self.assertEqual(self.c["N"], 1346)
+        self.assertEqual(self.c["exact"]["tv"], 0.0437)
+        self.assertEqual(self.c["exact"]["p_tv"], 0.01)
+        self.assertEqual(self.c["exact"]["p_chi2"], 0.113)
+
+    def test_combined_homogeneity(self):
+        self.assertEqual(self.c["homogeneity"]["chi2"], 27.1)
+        self.assertEqual(self.c["homogeneity"]["df"], 24)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

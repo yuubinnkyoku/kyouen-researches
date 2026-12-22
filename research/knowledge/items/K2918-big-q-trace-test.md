@@ -81,3 +81,8 @@ out-of-sample 検定を行った（`census_trace_big.py`, `census_trace_big_summ
 
 - q=11: 3 標本 N=815、q=13: 1 標本 N=187 のみ。
 - trace (9 値) のみ。class-level ではない。
+
+## 追記 (K2926)
+
+第5標本 (N=260) を追加し、3 エンジン一致 (300 形式, 0 disagreement) も確認した。
+5 標本統合 N=1346 では TV .0437, p_tv .010, p_χ² .113 に緩んだ。新標本自身は p .775 で整合。
