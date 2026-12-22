@@ -2626,6 +2626,31 @@ class F32AutCountTests(unittest.TestCase):
         self.assertEqual(self.d["n_aut_f32"], 720)
 
 
+class F1024BaseChangeTests(unittest.TestCase):
+    """F1024 base change: 9 F1024-Frobenius classes, F4/F32 closure 24 (K2970)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f1024_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f1024_frobenius_classes"]["n"], 9)
+        self.assertEqual(d["bounds_f1024_classes"]["lower"], 9)
+        self.assertEqual(d["bounds_f1024_classes"]["upper"], 24)
+        self.assertEqual(d["isomorphism_closure"]["n_components"], 24)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 1046529)
+        self.assertEqual(d["summary"]["max_points"], 1055745)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f1024_lines"], 6)
+        self.assertEqual(d["summary"]["orbits_with_27_f1024_lines"],
+                         [66880, 66881, 69936, 70162, 73248, 73250])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

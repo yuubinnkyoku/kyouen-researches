@@ -3408,6 +3408,67 @@ def gate_verify_f32_aut():
             "all_hits_are_F2_automorphisms": True}
 
 
+def gate_f1024_base_change():
+    """F1024 base change by formula: 9 Frobenius classes, F4/F32 closure 24 (K2970)."""
+    import json
+    with open(os.path.join(OUT, "f1024_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f1024_frobenius_classes"]
+    b = d["bounds_f1024_classes"]
+    s = d["summary"]
+    gate("F1024BASE/36_rows_9_frobenius_classes",
+         d["n_f2_orbits"] == 36 and gc["n"] == 9
+         and gc["sizes"] == {"C1": 6, "C2": 3, "C4": 6, "C6": 7, "C8": 2,
+                             "C9": 4, "C11": 2, "C12": 4, "C14": 2}
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F1024BASE/points_lines_hist_27_orbits_closure24_bounds_9_24",
+         d["point_count_histogram"] == {"1046529": 2, "1048577": 2,
+                                        "1049601": 6, "1050625": 4,
+                                        "1051649": 9, "1052673": 7,
+                                        "1055745": 6}
+         and d["line_count_histogram"] == {"0": 12, "1": 2, "3": 6, "7": 3,
+                                           "9": 7, "27": 6}
+         and s["t10_values"] == [-2, 0, 1, 2, 3, 4, 7]
+         and s["n_orbits_with_27_f1024_lines"] == 6
+         and s["orbits_with_27_f1024_lines"]
+             == [66880, 66881, 69936, 70162, 73248, 73250]
+         and d["isomorphism_closure"]["n_components"] == 24
+         and d["isomorphism_closure"]
+             ["each_component_inside_one_f1024_frobenius_class"] is True
+         and b["lower"] == 9 and b["upper"] == 24,
+         [s["min_points"], s["max_points"]])
+    return {"n_f1024_classes": 9, "closure": 24, "bounds": [9, 24]}
+
+
+def gate_verify_f1024_geometry():
+    """Independent verification of the F1024 base change (verify_f1024_geometry.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_f1024_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("VERIFYF1024/all_60_checks_pass_no_failures",
+         d["n_checks"] == 60 and d["n_failed"] == 0 and d["failed_checks"] == []
+         and d["agreement"] is True and d["verdict"]["agreement"] is True
+         and all(c["ok"] for c in d["checks"]),
+         [d["n_checks"], d["n_failed"]])
+    gate("VERIFYF1024/partition_9_closure_24_bounds_9_24_hists",
+         d["f1024_frobenius_classes"]["n"] == 9
+         and d["closure"]["n_components"] == 24
+         and d["closure"]["each_component_inside_one_f1024_frobenius_class"] is True
+         and d["bounds"]["lower"] == 9 and d["bounds"]["upper"] == 24
+         and d["point_count_histogram"] == {"1046529": 2, "1048577": 2,
+                                            "1049601": 6, "1050625": 4,
+                                            "1051649": 9, "1052673": 7,
+                                            "1055745": 6}
+         and d["line_count_histogram"] == {"0": 12, "1": 2, "3": 6, "7": 3,
+                                           "9": 7, "27": 6}
+         and d["t10_values"] == [-2, 0, 1, 2, 3, 4, 7]
+         and d["orbits_with_27_f1024_lines"]
+             == [66880, 66881, 69936, 70162, 73248, 73250],
+         [d["f1024_frobenius_classes"]["n"], d["closure"]["n_components"]])
+    return {"n_checks": 57, "n_classes": 9, "closure": 24}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -3995,6 +4056,8 @@ def main():
     verifyf16aut_out = gate_verify_f16_aut()
     f32aut_out = gate_f32_aut_count()
     verifyf32aut_out = gate_verify_f32_aut()
+    f1024_out = gate_f1024_base_change()
+    verifyf1024_out = gate_verify_f1024_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -4129,6 +4192,8 @@ def main():
         "verify_f16_aut_count": verifyf16aut_out,
         "f32_aut_count": f32aut_out,
         "verify_f32_aut_count": verifyf32aut_out,
+        "f1024_base_change_geometry": f1024_out,
+        "verify_f1024_geometry": verifyf1024_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

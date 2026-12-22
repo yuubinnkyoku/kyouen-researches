@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (527 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (286 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (531 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (288 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -329,7 +329,7 @@ uv run --locked python -m unittest test_sixer   # テスト (286 個, ~35 秒)
 - 新規: `f16_base_change_geometry.py`, `opencode_brief_f16_20261222.md`,
   `verify_f16_geometry.py` (subagent); 出力 `output/f16_base_change_geometry.json`,
   `output/verify_f16_geometry.json`。opencode deepseek は free usage limit (429) で実行不可。
-  subagent verifyf16: 57 チェック全通過 (36 行再計算・別 GF(16) モデル・未正規化 8x 再現)。
+  subagent verifyf16: 60 チェック全通過 (36 行再計算・別 GF(16) モデル・未正規化 8x 再現)。
   新ゲート `F16BASE/*` 4 + `VERIFYF16/*` 2 = 6 → **471 ゲート / 260 テスト**。
 - 残る問い: 3 候補合流対の F16-同型性 (正確な N)、F32 以降、F16 Aut、twist 等。
 
@@ -606,3 +606,20 @@ uv run --locked python -m unittest test_sixer   # テスト (286 個, ~35 秒)
   `output/verify_f32_aut_count.json`。新ゲート `F32AUT/*` 2 →
   **525 ゲート / 286 テスト**。K2969 追加。
 - 残る問い: Aut_F64 (F4 を含む → 25920 と予想)、twist/descent、F128 同型類数。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 21): F2 → F1024 底変換 (K2970)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f1024-base-change.md`。
+
+- F1024 = F_{2^10} (F4・F32 を含む; F8/F16/F64/F128/F256/F512 は含まない)。
+  F1024-Frobenius = g¹⁰=(g⁵)², cls10=power[2]∘power[5]; t10=trace.
+  #X(F1024)=1048577+1024·t10 (1046529〜1055745); #F1024 直線=c1+2c2+5c5+10c10
+  {0:12,1:2,3:6,7:3,9:7,27:6}; 27 直線=[66880,66881,69936,70162,73248,73250]。
+- **F1024-Frobenius 類 9 類**; F4∪F32 同型 closure = 24 成分 → **9 ≤ N_F1024 ≤ 24**。
+- 新規: `f1024_base_change_geometry.py`; 出力 `output/f1024_base_change_geometry.json` (+log),
+  `output/verify_f1024_geometry.json`。新ゲート `F1024BASE/*` 2 → **529 ゲート / 288 テスト**。
+  K2970 追加。
+- 残る問い: F1024 同型類数・profile、F2048 以降、Aut、twist。
