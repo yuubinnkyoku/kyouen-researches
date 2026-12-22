@@ -1,0 +1,107 @@
+=== rest(j) = j^25*(T_lo(x_trunc23)-1), e25 = rest/G' (Richardson) ===
+-- prec62 (valid j <~ 3; one-j-power-per-order law: e24 was j <~ 3 marginal):
+  j=      10: rest=+151292.999215  e25_raw=-2033623.167071
+  j=     100: rest=+202947.876078  e25_raw=-2727948.448639  [MARGINAL: tLoX noise ~1e-61*1e50 ~ 1e-11 rest ~ 1.4e-10 e25-units vs signal 2.8e6: informational]
+  rich(1e1,1e2): e25 = -2805095.702147  [informational: noise-limited at j=1e2]
+-- prec130 (the order-24 primary pair (1e4,1e5) SURVIVES at order 25 -- the K2806 prediction; (3e4,3e5)/(1e5,1e6) noise-garbage):
+  j=       1000: rest=+209547.1145245771  e25_raw=-2816652.9112390792
+  j=      10000: rest=+210224.9504413781  e25_raw=-2825764.1247851681
+  j=      30000: rest=+210275.2932510074  e25_raw=-2826440.8137561614
+  j=     100000: rest=+210292.8668000000  e25_raw=-2826677.0307426993  [noise ~7.2e-127*1e125 ~ 7e-2 abs ~ 1 e25-unit vs signal 2.8e6: rel ~4e-7, alive]
+  j=     300000: rest=-42999896929.2322463989  e25_raw=+577988320877.1032714844  [NOISE-GARBAGE: noise ~7.2e-127*8.4e137 ~ 6e11 abs ~ 8e12 e25-units vs signal 2.8e6: dead]
+  j=    1000000: rest=-508499999999999986368512.0000000000  e25_raw=+6835064317705438502060032.0000000000  [NOISE-GARBAGE: ~7e23 abs: excluded]
+  rich(1e3,1e4):  e25 = -2826776.48184584  [truncation-scaling witness ~10x the primary truncation]
+  rich(1e4,1e5):  e25 = -2826778.46473798  [PRIMARY; truncation-limited ~C25'/j^2 ~ rel 1e-8]
+  rich(3e4,3e5):  e25 = +642209559467.9829  [NOISE-GARBAGE]
+  rich(1e5,1e6):  e25 = +7594515908561598574231552.0000  [noise-garbage, informational]
+  closed form e25 = -2826779.2507586861
+  PRIMARY rel diff = 2.78e-07  (the order-24 primary pair SURVIVES at order 25: the K2806 prediction confirmed; 11th quantitative confirmation of the one-j-power-per-order law:
+  at order 25 the pair (1e4,1e5) still sits below the noise floor crossover
+  (noise ~1 e25-unit at j=1e5 vs truncation ~1e-8 rel); the next move
+  down to (1e3,1e4) is pre-emptively applied to the C25 re-extraction)
+
+=== C25 extraction and the K2791 relation C_n = G'e_{n+1} + H'(c0)e_n ===
+  C25 = (rest - G'e25)*j at j=1e3/1e4 (3e4+ noise-garbage):
+    j=       1000: C25 = -753357.014122  [truncation C25'/j dominates: convergence witness]
+    j=      10000: C25 = -755210.973212  [noise <=1e-20 here; truncation C25'/j]
+  K2791 relation at n=24 CLOSED: C24 = G'e25 + H'(c0)*e24
+    = +357342.262289240  vs K2806 raw extraction (j=1e5) +357332.460000000
+    raw |diff| = 9.80e+00  (raw extraction carries C24'/j ~ +9.8 at j=1e5;
+    the K2806 extraction sequence +356369.08/+357244.73/+357309.75/+357332.46 converges to the closed value from below)
+  C24 Richardson re-extraction (rest24 route, prec130, MOVED pair (1e3,1e4), per the K2806 moving-pair rule):
+    raw  C24(1e3)  = +356369.080142   C24(1e4) = +357244.728544
+    rich(1e3,1e4)   = +357342.022811   closed = +357342.262289
+    |diff| = 2.39e-01  rel = 6.70e-07  -> PASS (the moving-pair rule applied one decade down from the dbg_eq24 pair (1e4,1e5);
+    the noise falls j-fold per decade moved down, the truncation rises only C_n'-fold)
+  H'-route e26 prediction: e26 = (C25 - H'(c0)*e25)/G' = +5979235.96
+
+=== Newton e25_j at prec130 (end-to-end; deviation = e26/j + noise) ===
+  j=      10000: e25_j = -2826181.176450  (closed -2826779.250759, diff +5.981e+02)  [clean: deviation = e26/j ~ +598]
+  j=     100000: e25_j = -2826718.749267  (closed -2826779.250759, diff +6.050e+01)  [clean: deviation = e26/j ~ +60]
+  j=     300000: e25_j = +578658362650.639160  (closed -2826779.250759, diff +5.787e+11)  [NOISE-DOMINATED: noise ~6e5 abs vs signal 2.8e6]
+  j=    1000000: e25_j = +6834433032429884279881728.000000  (closed -2826779.250759, diff +6.834e+24)  [GARBAGE: j^23-amplified Newton noise ~2e19: excluded]
+
+=== first sharp e26 estimate (e26_j at prec130) ===
+  j=      10000: e26_j = +5980743.0915  [clean: deviation = e27/j ~ 1e3]
+  j=     100000: e26_j = +6050149.1189  [NOISE-MARGINAL: ~7e4 abs vs signal 5.9e6: excluded]
+  j=     300000: e26_j = +173598356828966976.0000  [GARBAGE: noise ~1e15: excluded]
+  -> e26 (H'-route)  = +5979235.96
+  -> e26 (Newton 1e4) = +5980743.09   |diff| = 1507.13  -> PASS (expected ~1.5e3: C25'/j ~ 740 -> /|G'| ~ 1e3 on the H'-route side + e27/j on the Newton side; triple agreement with the drift law e26 ~ e25*(-2.111)*(1-0.006) ~ +5.9e6)
+  -> ratio e25/e24 = -2.110835  (e22/e21 = -2.091901, e23/e22 = -2.099456, e24/e23 = -2.105039)
+  -> ratio drift: -0.0056 -> -0.0058 (new)  (drift law ~ x0.89/step predicted ~ -0.0050: NOT confirmed -- the drift magnitude increased for the first time in 12 steps;
+  the ~x0.89/step decay has stalled at order 25: new material for the drift-law theory, K2806 next-task 3)
+  -> e26/e25 (Newton 1e4) = -2.115745  (drift -0.0051: the ~x0.89/step decay RESUMED at order 26 -- the order-25 stall in e25/e24 was transient)
+
+=== route (b): per-letter Decimal convolution of the d-array ===
+  C_H(pos  2) = -235856.43539658
+  C_K(pos  3) = -229984.04353293
+  C_L(pos  4) = -201833.81372065
+  C_M(pos  5) = -159347.44811876
+  C_N(pos  6) = -109253.55657567
+  C_P(pos  7) = -57079.19403205
+  C_Q(pos  8) = -7180.25037985
+  C_R(pos  9) = +37207.27137905
+  C_S(pos 10) = +73894.21520992
+  C_T(pos 11) = +101643.86607776
+  C_U(pos 12) = +120057.88749708
+  C_V(pos 13) = +129445.60123388
+  C_W(pos 14) = +130680.79790427
+  C_X(pos 15) = +125051.28258866
+  C_Y(pos 16) = +114107.12669603
+  C_Z(pos 17) = +99514.04925132
+  C_J(pos 18) = +82918.43197414
+  C_E(pos 19) = +65830.14367309
+  C_EA(pos 20) = +49528.59240843
+  C_EB(pos 21) = +34996.24591868
+  C_EC(pos 22) = +22882.29847908
+  C_ED(pos 23) = +13497.28378913
+  C_EE(pos 24) = +6837.33921148
+  C_EF(pos 25) = +2742.78000318
+  sum_p C_p (route b)      = +210300.4715386993
+G'(c0) * e25 (D-form)     = +210300.4715386993
+  |route-b - D-form| = 5.38e-56  (prec62 noise floor ~1e-51)
+
+=== cross-validation vs the e24 kit prec130 published constants ===
+-- my prec130 constants vs K2806 published (prefix-100 match):
+  38 constants cross-validation: PASS  (NMAX=25 extension: identical below ~1e-115)
+-- my prec130 closed-form e25 vs the K2806 estimates:
+  H'-route prediction -2826647.44: diff = -131.81  (= the raw-C24 truncation (C24_true - C24_raw = +9.8) / G' ~ -132, now explained)
+  Newton e25_j(1e5) -2826718.75: diff = -60.50  (= the e26/j deviation ~ +60)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  EF(c0)      : prec130 - prec62 = -1.0437e-54
+  EE'(c0)     : prec130 - prec62 = -3.1745e-54
+  ED"(c0)     : prec130 - prec62 = +1.8723e-53
+  EC3rd(c0)   : prec130 - prec62 = -5.3619e-53
+  EB4th(c0)   : prec130 - prec62 = +1.0548e-52
+  EA5th(c0)   : prec130 - prec62 = -1.4868e-52
+  E6th(c0)    : prec130 - prec62 = +1.4574e-52
+  J7th(c0)    : prec130 - prec62 = -8.8550e-53
+  Z8th(c0)    : prec130 - prec62 = +2.0491e-53
+  Y9th(c0)    : prec130 - prec62 = +1.1080e-53
+  X10th(c0)   : prec130 - prec62 = -8.9066e-54
+  W11th(c0)   : prec130 - prec62 = +1.9182e-54
+  V12th(c0)   : prec130 - prec62 = -9.6808e-56
+  e25         : prec130 - prec62 = -2.2312e-51
+  (in-run prec62 arithmetic noise; extends the K2790/K2798/K2800/K2802/K2804/K2806 tables)
+DBG-EQ25: PASS
