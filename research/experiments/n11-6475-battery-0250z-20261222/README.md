@@ -64,8 +64,13 @@ is measured.
 
 ## Status
 
-- **IN PROGRESS (0250z session; k18cal START bracket, measurement launched
-  from priority 1 = 223656).**
-- Verdicts are NOT consumed. Every row is adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's only.
+- **IN PROGRESS (0250z session; 27/60 keys done at slice2 SLICE_END
+  04:32:51Z, all LOSS(2) two-impl, 0 WIN, 0 legal mismatch, all third
+  A/B pairs identical; slice3 in flight from prio 29 = 40553).**
+- Env reset ~03:31Z (Koyeb remote command failure) lost 5 unpublished
+  keys locally; all 5 re-measured deterministically in slice2 (207744
+  30M-resolved LOSS(2) reproduced). 12 + 15 keys published in
+  ck1..ck16; resume from done markers per the log.
+- Verdicts are NOT consumed. Every row is adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's only.
 - 11x11 empty board: UNKNOWN (unchanged).
