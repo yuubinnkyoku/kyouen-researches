@@ -72,6 +72,25 @@ claim: research/claims/2026-12-22-0050z-e23twentythird-claim.md
   check.py/build.py 未実施（repo checkout なし・慣例開示）。
 - 11×11 空盤 UNKNOWN 不変・verdicts 不消費。
 
+## 独立交叉検証（0100z 並走セッション・2026-12-22 0135Z 確定）
+
+0100z fast-lane セッションが**別実装**（gen_lambdas22.py・
+dbg_lambda22.py・0050z キットとは独立に構築・2 回実行 byte-exact）で
+本 item の全結果を再現した（claim: research/claims/2026-12-22-0100z-
+e23twentythird-claim.md・log: research/log/2026-12-22-e23twentythird-0100z.md）:
+
+- out-gen-lambdas22-run1.txt: 全データ行 byte-exact — L3..L18 機械値・
+  L19/L20 共通接頭辞・L21（131 桁）・L22・**L22 full prec130（Λ₂₂ の
+  130 桁・132 文字 FNV 一致）**・|L| ratios 行（148 文字）・SUMMARY 行。
+  差異は derivative-set コメント欄の prose のみ（EC′(p=22) の
+  スペーシング差を含む・値は同一）。
+- out-dbg-lambda22-run1.txt: 核となる数値行（111 文字×4・84 文字×3）
+  は byte-exact。0050z 側に追加検証行 2 行（109 文字×2）。
+- Λ₂₃ ≈ +92451.74 [COMPUTED-weak] も独立に同一値（j₁=1000/4000・
+  spread 1.32e-6・|Λ₂₃/Λ₂₂| = 2.2853）。
+- 独立 2 壁構造（機械経路は EC′..U⁽¹¹⁾ のみ・数値経路は
+  d₂₂ = −e23 のみ）は両キット共通で、交叉検証の独立性は保持。
+
 ## 次課題
 
 1. **Λ₂₃ の機械生成**（e24 キットの ED′(c₀) 待ち・数値予言
