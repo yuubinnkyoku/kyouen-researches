@@ -1,0 +1,18 @@
+{
+ "q": 7,
+ "m": 4,
+ "fix": "output/dual_q7_m2.json",
+ "fixed_size": 100,
+ "method": "exact-cover-multiplicity (XCC), Algorithm X",
+ "free_lines": 300,
+ "point_columns": 400,
+ "plane_columns": 400,
+ "demand_per_column": 2,
+ "rows": 300,
+ "columns_per_row": 16,
+ "time_limit_s": 180.0,
+ "status": "limit",
+ "nodes": 85666,
+ "chosen": null,
+ "wall_s": 180.0
+}

@@ -120,6 +120,22 @@ search reaches a residual of 48 squared (about 24 violated rows) and then
 stalls.  HiGHS finds no primal in 150 s.  A sample of 1,000 random elements
 of PSp(4,7) gives 0 that stabilise Y0, so Y0 has no usable symmetry to break.
 
+### Exact-cover reformulation (exact_cover_m4.py)
+
+New method: each free line is a row covering 16 columns (8 points + 8 planes),
+each column has demand m-2.  This is exact cover with multiplicity, solved by
+Algorithm X with a min-remaining-rows heuristic and a wall clock.  It reuses
+the plane identity above, so every point and every plane is a column.
+
+| case | demand | columns | rows | nodes | time | outcome |
+|---|---|---|---|---|---|---|
+| q=7 Y0, m=3 | 1 | 800 | 300 | 10,008 | 6.31 s | **UNSAT** (reproduces CDCL) |
+| q=7 Y0, m=4 | 2 | 800 | 300 | 85,666 | 180 s | limit, no solution |
+
+The m=3 case validates the reformulation (UNSAT in 6.31 s).  The m=4 case
+explores 85,666 nodes in 180 s without a solution and without a proof of
+unsatisfiability; XCC has no clause learning, so it cannot certify UNSAT.
+
 Limits: m=4 is still open.  The UNSAT claims for m=3 are verified by
 drat-trim; m=4 has no proof either way.  `interrupt()` works for glucose4
 with `use_timer=True` and `solve_limited`; cadical195 is not interruptible.
