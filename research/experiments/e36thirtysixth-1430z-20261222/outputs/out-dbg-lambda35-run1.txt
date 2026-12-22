@@ -1,0 +1,53 @@
+=== dbg_lambda35 (K2833): numerical T_lo_x verification of Lambda_35 ===
+
+-- sanity anchor: in-process machine Lambda_35 vs published K2833
+   string (gen_lambdas35 run1): common prefix = 131 chars  [PASS]
+
+-- controls (extraction vs published machine values):
+   s=33 j1=250   est = 290475854.89774609   machine = 290481497.09133673   rel 1.94e-05  [PASS]  (K2827 published prec130 string)
+   s=33 j1=1000  est = 290481141.52830189   machine = 290481497.09133673   rel 1.22e-06  [PASS]  (K2827 published prec130 string)
+   s=34 j1=250   est = -643852907.57133925   machine = -643865398.46369588   rel 1.94e-05  [PASS]  (K2830 published prec130 string)
+   s=34 j1=1000  est = -643864611.31297863   machine = -643865398.46369588   rel 1.22e-06  [PASS]  (K2830 published prec130 string)
+   controls: ALL PASS
+
+-- target s = 35 (published K2833 machine Lambda_35 = 1426189634.40304995):
+   j1=250   est = 1426162013.10500622   machine = 1426189634.40304995   rel 1.94e-05  [PASS]
+   j1=1000  est = 1426187892.88501596   machine = 1426189634.40304995   rel 1.22e-06  [PASS]
+   j1=2000  est = 1427288358.60217047   machine = 1426189634.40304995   rel 7.70e-04  [PASS]
+   [the j1=2000 point is DECLARED-WEAK (gate 1e-3): the 4j=8000
+    member carries ~8e5 abs j^35-amplified realized noise; it
+    reproduces the K2830 bonus offset (1098687.6 abs from the
+    n=35 abscissa) to 36.6 abs from this INDEPENDENT n=36
+    abscissa -- the offset is a deterministic function of j,
+    not randomness; the j1=4000 pair (4j=16000) stays EXCLUDED]
+   Lambda_35 numerical check: PASS
+   [d-array through d35 = -e36 (one order deeper than the K2830
+    verifier); the numerical route uses NO multiset formula and NO
+    new derivatives -- an independent wall against gen_lambdas35:
+    the machine route consumes EP'(c0)..J18th(c0), this route
+    consumes e36 itself -- and e36 is the PROVED closed form of
+    this kit, so both walls are anchored to proved constants and
+    PIN-INDEPENDENT (no e37+ estimate enters)]
+   K2830 numerical prediction was +1426187783.36845779 (j1=1000,
+   weak, declared spread rel 7.71e-04): the machine value
+   1426189634.40 lands 1851.03 abs = 1.30e-06 rel away (j1=1000)
+   and -1098687.61 abs = 7.70e-04 rel away (j1=2000) -- confirmed
+   at its declared accuracy (the j1=1000 Richardson point was
+   truncation-limited ~Lambda_37/j^2 and landed remarkably close),
+   and this verifier re-closes the same constant from the n=36
+   abscissa]
+
+-- bonus s = 36 (numerical estimate of Lambda_36; machine value
+   needs EQ'(c0) = LETDER[36][1] = n=37 grade -- prediction for the
+   e37 kit):
+   j1=250:   Lambda_36 ~ -3157249711.71523905   [truncation ~Lambda_38/(4*250^2),
+   ~6e4 abs, rel ~2e-5 class]
+   j1=1000:  Lambda_36 ~ -3157310459.33999920   [truncation ~Lambda_38/(4*10^6),
+   ~4e3 abs, rel ~1e-6 class; both 4j members (1000/4000) clean;
+   j1=2000 (4j=8000, ~3e9 abs = the FULL signal size, the
+   K2825/K2830 realized-noise lesson extended one power) EXCLUDED]
+   spread rel = 1.92e-05  [COMPUTED-weak, truncation ~Lambda_38/j^2]
+   [sign: -;  |L36/L35| ~ 2.2138 -- extends the decreasing ratio
+    series 2.2206 -> 2.2184 -> 2.2165 -> 2.2150 -> ...]
+
+DBG-LAMBDA35: PASS
