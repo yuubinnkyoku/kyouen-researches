@@ -46,3 +46,25 @@
 - status: OPEN (measurement in flight; checkpoints published as keys
   complete; takeover by a later session per convention if this session
   goes silent past the takeover threshold)
+
+## claim update (1450z): env reset #8 disclosure + re-stage + resume
+
+- Execution environment reset at ~15:16-15:19Z (remote host instance
+  loss; /home/user/work wiped). Published-data loss: ZERO -- all 9 keys
+  completed before the reset (339125, 240253, 132559, 339276, 339289,
+  339285, 223875, 339286, 324280, all LOSS(2) two-impl @15M) were
+  published in ck1-ck4 with fetch-back-verified raws before the reset.
+- In-flight at reset: 339297 (gate 4/4 complete locally, third A in
+  progress) and 329157 (gate in progress) -- their unpublished local
+  raws were lost with the instance; both are fresh cold re-measurements
+  in slice2 (no published data affected, no verdict consumed).
+- Re-stage: kit core re-fetched from the published 9809 kit (engine and
+  input sha256 pins re-verified: jsreplay 845856175d3c, third_impl
+  08ea958ff59c, k18.csv ece228430fce, keys-9809 bcffcc86), 9 done
+  markers restored from the published done files. k18cal re-run bracket
+  PASS at 15:19:37Z on the new host instance (gate pp1/pp2 node-exact
+  88,0,15000000,2,2794769; third 3206199/1825665 ttOverwrites=66792 --
+  same pins, engine determinism re-confirmed cross-instance).
+- slice2 resumed at 15:19:40Z (budget 3000s, maxpar 2, STOP_AT_WIN=1)
+  from the first undone key 339297.
+- status: OPEN (9/61 done, all LOSS(2); measurement in flight)
