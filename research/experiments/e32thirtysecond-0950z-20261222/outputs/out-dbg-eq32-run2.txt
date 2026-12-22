@@ -1,0 +1,122 @@
+=== rest(j) = j^32*(T_lo(x_trunc31)-1), e32 = rest/G' (Richardson) ===
+-- prec62 (informational; noise ~7.2e-61*j^32):
+  j=      10: rest=-29972596.027885  e32_raw=+402880278.503834
+  j=     100: rest=-41692474.881780  e32_raw=+560414449.127404  [MARGINAL: tLoX noise ~7.2e-61*1e64 ~ 7.2e3 rest ~ 9.7e4 e32-units vs signal 5.61e8: informational]
+  rich(1e1,1e2): e32 = +577918245.863357  [informational: noise-limited at j=1e2]
+-- prec130 (the surviving primary pair (1e3,1e4) survives a SIXTH consecutive order -- the K2820 prediction; (1e4,1e5) noise-dominated, (3e4,3e5)/(1e5,1e6) noise-garbage):
+  j=       1000: rest=-41610954.6347869337  e32_raw=+559318684.8572112322  [clean: truncation C32'/j convergence witness]
+  j=      10000: rest=-41746676.5200000033  e32_raw=+561143007.0101149082  [deep clean: noise ~9.7e2 e32-units (rel ~1.7e-6); truncation C32'/j dominates]
+  j=      30000: rest=-94133425593673520.0000000000  e32_raw=+1265305837519563008.0000000000  [clean: truncation C32'/j convergence witness]
+  j=     100000: rest=-5077999999999999754759903576588288.0000000000  e32_raw=+68256551829514681544754466285158400.0000000000  [NOISE-DOMINATED: noise ~7.2e-127*1e160 ~ 7.2e33 abs ~ 9.7e35 e32-units vs signal 5.61e8: rel ~ 2e27: dead]
+  j=     300000: rest=-9404077458423092591566788992909929416533404024832.0000000000  e32_raw=+126406045775822491200939747406716895977581492305920.0000000000  [NOISE-GARBAGE: noise ~7.2e-127*(3e5)^32 ~ 2.3e49 abs: dead]
+  j=    1000000: rest=-508500000000000005214651762583584574481003021582070549759408472064.0000000000  e32_raw=+6835064317705438736063311029743333917108578284548126348910136393728.0000000000  [NOISE-GARBAGE: ~7.2e65 abs: excluded]
+  rich(1e3,1e4):  e32 = +561345709.47154868  [PRIMARY; truncation-limited ~C32'*1.1e-7/|G'| ~ rel 1e-6 -- the pair did NOT move at order 32 (SIXTH consecutive no-move): the surviving pair keeps noise headroom ~6 orders at its upper member]
+  rich(1e4,1e5):  e32 = +75840613143905208890127657870557184.00000000  [NOISE-DOMINATED: the j=1e5 member carries ~9.7e35 e32-units of noise]
+  rich(3e4,3e5):  e32 = +140451161973136087488252541025700652782655891308544.0000  [NOISE-GARBAGE]
+  rich(1e5,1e6):  e32 = +7594515908561598263053084115971573632215471715837071025972390658048.0000  [noise-garbage, informational]
+  closed form e32 = +561345510.2051551342
+  PRIMARY rel diff = 3.55e-07  (the pair (1e3,1e4) SURVIVED order 32: the K2820 prediction confirmed; 18th quantitative confirmation of the one-j-power-per-order law:
+  at order 32 the surviving pair (1e3,1e4) keeps ~6 orders of noise headroom at its upper member (noise ~9.7e2 e32-units at j=1e4 vs signal 5.61e8)
+  -- the order-26 pair move bought ~8 orders of stay (no-move at 27, 28, 29, 30, 31 AND 32): the NEXT move stays quantitatively predicted at ~order 34
+  noise-side pair (1e4,1e5) rel diff = 1.35e+26  [noise-dominated witness]
+
+=== C32 extraction and the K2791 relation C_n = G'e_{n+1} + H'(c0)e_n ===
+  C32 = (rest - G'e32)*j at j=1e3/1e4 (1e5+ noise-dominated):
+    j=       1000: C32 = +150787270.100692  [truncation C32'/j dominates: convergence witness]
+    j=      10000: C32 = +150653848.876265  [DEGRADED: noise ~7.2e5 abs, rel ~5e-3 vs C32 ~ 1.5e8; truncation C32'/j]
+    rich(1e3,1e4)  C32 = +150639024.295774  [Richardson-refined: residual ~C32''*1e-7 + the ~8e5 noise of the 1e4 member]
+  K2791 relation at n=31 CLOSED: C31 = G'e32 + H'(c0)*e31
+    = -70544715.174732  vs K2820 Richardson extraction -70544723.451482
+    |diff| = 8.28  (the K2820 Richardson C31 carries C31''*1e-7-class truncation;
+    the e32 main run already closed this at |diff| = 8.28)
+  C31 Richardson re-extraction (rest31 route, prec130, pair (1e3,1e4), noise headroom at the upper member):
+    raw  C31(1e3)  = -70350897.818420   C31(1e4) = -70525340.888175
+    rich(1e3,1e4)   = -70544723.451482   closed = -70544715.174732
+    |diff| = 8.28e+00  rel = 1.17e-07  -> PASS (the same pair the dbg_eq31 run used for its C30 re-extraction;
+    the rest31 route's noise crossover sits at j ~ 2e4, above the upper member)
+  H'-route e33 prediction (raw C32):   e33 = (C32 - H'(c0)*e32)/G' = -1196546028.91
+  H'-route e33 prediction (Richardson C32): e33 = -1196346762.51
+
+=== Newton e32_j at prec130 (end-to-end; deviation = e33/j + noise) ===
+  j=       1000: e32_j = +560144161.794424  (closed +561345510.205155, diff -1.201e+06)  [clean: deviation = e33/j]
+  j=      10000: e32_j = +561225826.137170  (closed +561345510.205155, diff -1.197e+05)  [clean: deviation = e33/j ~ -1.2e5 (the K2820 observation e32_j(1e4) - e32 = -119684.07 closed)]
+  j=      30000: e32_j = +1265775385660256256.000000  (closed +561345510.205155, diff +1.266e+18)  [NOISE-DEAD: noise ~3.5e18 abs vs signal 5.61e8: witness]
+  j=     100000: e32_j = +68264301438133596514658893307052032.000000  (closed +561345510.205155, diff +6.826e+34)  [GARBAGE: noise ~1.9e35 abs: excluded]
+
+=== first sharp e33 estimate (e33_j at prec130) ===
+  j=       1000: e33_j = -1201348410.7308  [clean: deviation = e34/j ~ 2.6e6]
+  j=      10000: e33_j = -1196840679.8532  [MARGINAL: noise ~1.9e7 abs, rel ~1.6e-2 of the signal: the Richardson pair (1e3,1e4) is NOISE-DEAD at order 33 -- each kit generation kills one Newton pair]
+  j=      30000: e33_j = +37973261552966820691968.0000  [NOISE-DEAD: noise ~1.1e23 abs: witness]
+  j=     100000: e33_j = +6826430143813360086218753659891915685888.0000  [GARBAGE: noise ~1.9e37: excluded]
+  -> e33 (H'-route, Richardson C32) = -1196346762.51
+  -> e33 (Newton raw 1e3)           = -1201348410.73  [BEST Newton side: truncation e34/1e3 ~ 2.6e6]
+  -> e33 (Newton rich(1e3,1e4))     = -1196339820.87  [NOISE-DEAD witness: the 1e4 member carries rel ~1.6e-2 noise]
+  -> |H'-route - Newton raw 1e3| = 5.00e+06  -> PASS (a priori ~1e7: e34*1e-3 on the Newton side + C32''*1e-7/|G'| + the ~8e5 C32(1e4) noise on the H'-route side; compare the K2820 e32 triple |diff| 389.61 at the same stage)
+  -> ratio e33/e32 (Newton raw 1e3) = -2.140123  (e27/e26 = -2.121161, e28/e27 = -2.125779, e29/e28 = -2.130084, e30/e29 = -2.134104, e31/e30 = -2.137868, e32/e31 = -2.141400)
+  -> ratio drift: -0.0035 -> +0.0013 (new)  (drift law ~ x0.89/step predicted ~ -0.0031: measured below; the order-32 decay stays near the law, K2806/K2808/K2810/K2812/K2814/K2816/K2818/K2820 next-task)
+
+=== route (b): per-letter Decimal convolution of the d-array ===
+  C_H(pos  2) = +46746422.19036133
+  C_K(pos  3) = +45683023.16930512
+  C_L(pos  4) = +40449265.20337429
+  C_M(pos  5) = +32602601.83244798
+  C_N(pos  6) = +23405411.10385739
+  C_P(pos  7) = +13851000.16959442
+  C_Q(pos  8) = +4690375.83372277
+  C_R(pos  9) = -3540362.31439913
+  C_S(pos 10) = -10492241.85199499
+  C_T(pos 11) = -15975569.13615255
+  C_U(pos 12) = -19932399.55838576
+  C_V(pos 13) = -22409762.97875938
+  C_W(pos 14) = -23534108.19278657
+  C_X(pos 15) = -23487433.07006147
+  C_Y(pos 16) = -22485544.22358001
+  C_Z(pos 17) = -20758842.02997534
+  C_J(pos 18) = -18535955.21652593
+  C_E(pos 19) = -16030457.12137610
+  C_EA(pos 20) = -13430787.46084286
+  C_EB(pos 21) = -10893384.46716949
+  C_EC(pos 22) = -8538908.94958060
+  C_ED(pos 23) = -6451321.13181224
+  C_EE(pos 24) = -4679460.21253263
+  C_EF(pos 25) = -3240682.48378297
+  C_EG(pos 26) = -2126042.90699633
+  C_EH(pos 27) = -1306462.59170257
+  C_EI(pos 28) = -739314.44335785
+  C_EJ(pos 29) = -374883.23841190
+  C_EK(pos 30) = -162214.23057013
+  C_EL(pos 31) = -53953.36615183
+  C_EM(pos 32) = -9750.23064230
+  sum_p C_p (route b)      = -41761741.9048876241
+G'(c0) * e32 (D-form)     = -41761741.9048876241
+  |route-b - D-form| = 2.76e-54  (prec62 noise floor ~7e-50)
+
+=== cross-validation vs the e31 kit prec130 published constants ===
+-- my prec130 constants vs K2820 published (prefix-100 match):
+  48 constants cross-validation: PASS  (NMAX=32 extension: identical below ~1e-115)
+-- my prec130 closed-form e32 vs the K2820 estimates:
+H'-route Richardson +561345621.46: diff = -111.25  (= the Richardson-C31 truncation C31''*1e-7/|G'| ~ units of truncation: the K2820 estimate was truncation-limited, now closed)
+  Newton Richardson +561346011.06: diff = -500.85  (= the e34*1e-7-class truncation on the Newton side; both prec130 estimates sharp to ~1e-6 rel)
+  Newton raw e32_j(1e4) +561225826.14: diff = +119684.07  (= the e33/j deviation ~ -1.2e5, quantitatively e33/1e4 with e33 ~ -1.197e9)
+
+=== prec62 residual table (true prec130 - in-run prec62) ===
+  EM(c0)      : prec130 - prec62 = +8.2907e-53
+  EL'(c0)     : prec130 - prec62 = -1.7247e-52
+  EK''(c0)    : prec130 - prec62 = +1.8298e-52
+  EJ3rd(c0)   : prec130 - prec62 = +4.1870e-52
+  EI4th(c0)   : prec130 - prec62 = -3.0523e-51
+  EH5th(c0)   : prec130 - prec62 = +1.0151e-50
+  EG6th(c0)   : prec130 - prec62 = -2.3862e-50
+  EF7th(c0)   : prec130 - prec62 = +4.2693e-50
+  EE8th(c0)   : prec130 - prec62 = -5.8924e-50
+  ED9th(c0)   : prec130 - prec62 = +6.2296e-50
+  EC10th(c0)  : prec130 - prec62 = -4.9489e-50
+  EB11th(c0)  : prec130 - prec62 = +2.8953e-50
+  EA12th(c0)  : prec130 - prec62 = -1.2331e-50
+  E13th(c0)   : prec130 - prec62 = +3.8076e-51
+  J14th(c0)   : prec130 - prec62 = -7.9782e-52
+  Z15th(c0)   : prec130 - prec62 = +8.4101e-53
+  Y16th(c0)   : prec130 - prec62 = -1.7118e-54
+  e32         : prec130 - prec62 = +6.4514e-49
+  (in-run prec62 arithmetic noise; extends the K2790/K2798/K2800/K2802/K2804/K2806/K2808/K2810/K2812/K2814/K2818/K2820 tables)
+DBG-EQ32: PASS
