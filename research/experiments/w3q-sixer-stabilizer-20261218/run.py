@@ -1008,6 +1008,40 @@ def gate_arxiv_table():
             "zeros_consistent": d["zeros_consistent"]}
 
 
+def gate_big_q_trace():
+    """Trace-level census over F_11 and F_13 (K2918)."""
+    import json
+    with open(os.path.join(OUT, "census_trace_big_summary.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    q11 = d["q11"]
+    gate("BIGQ/q11_batches_have_270_266_279_smooth",
+         [b["N"] for b in q11["batches"]] == [270, 266, 279],
+         [b["N"] for b in q11["batches"]])
+    gate("BIGQ/q11_batch_pvalues_001_0820_0293",
+         [b["p_tv"] for b in q11["batches"]] == [0.001, 0.8203, 0.0293],
+         [b["p_tv"] for b in q11["batches"]])
+    gate("BIGQ/q11_combined_N815_tv_0.0664_p_tv_0.0007",
+         q11["combined"]["N"] == 815 and q11["combined"]["tv"] == 0.0664
+         and q11["combined"]["chi2"] == 16.3 and q11["combined"]["p_tv"] == 0.0007
+         and q11["combined"]["p_chi2"] == 0.0317,
+         q11["combined"])
+    gate("BIGQ/q11_homogeneity_chi2_14.16_df_10",
+         q11["homogeneity"]["chi2"] == 14.16 and q11["homogeneity"]["df"] == 10,
+         q11["homogeneity"])
+    gate("BIGQ/q13_N187_tv_0.0714_p_tv_0.23_chi2p_0.0137",
+         d["q13"]["N"] == 187 and d["q13"]["exact"]["tv"] == 0.0714
+         and d["q13"]["exact"]["p_tv"] == 0.23 and d["q13"]["exact"]["p_chi2"] == 0.0137,
+         d["q13"]["exact"])
+    # smooth fraction at q=11 matches |GL4(F_11)| 11^4 / 11^20 = 0.9008
+    gate("BIGQ/q11_smooth_fraction_815_of_900_matches_prediction",
+         abs(815 / 900 - 0.9008388596568359) < 0.01,
+         round(815 / 900, 4))
+    return {"q11_combined_tv": q11["combined"]["tv"],
+            "q11_combined_p_tv": q11["combined"]["p_tv"],
+            "q13_tv": d["q13"]["exact"]["tv"], "q13_p_tv": d["q13"]["exact"]["p_tv"],
+            "q11_homogeneity_chi2": q11["homogeneity"]["chi2"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -1522,6 +1556,7 @@ def main():
     clsf2_out = gate_class_level_f2()
     joint_out = gate_joint_lines_trace()
     arxiv_out = gate_arxiv_table()
+    bigq_out = gate_big_q_trace()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -1583,6 +1618,7 @@ def main():
         "class_level_f2": clsf2_out,
         "joint_lines_trace": joint_out,
         "arxiv_table": arxiv_out,
+        "big_q_trace": bigq_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

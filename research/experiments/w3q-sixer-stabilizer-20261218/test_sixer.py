@@ -1138,6 +1138,36 @@ class ArxivTableTests(unittest.TestCase):
         self.assertEqual(self.d["zeros_inconsistent"], [])
 
 
+class BigQTraceTests(unittest.TestCase):
+    """Trace-level census over F_11 and F_13 (K2918)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "census_trace_big_summary.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_q11_batches(self):
+        q11 = self.d["q11"]
+        self.assertEqual([b["N"] for b in q11["batches"]], [270, 266, 279])
+        self.assertEqual([b["p_tv"] for b in q11["batches"]], [0.001, 0.8203, 0.0293])
+
+    def test_q11_combined(self):
+        c = self.d["q11"]["combined"]
+        self.assertEqual(c["N"], 815)
+        self.assertEqual(c["tv"], 0.0664)
+        self.assertEqual(c["p_tv"], 0.0007)
+
+    def test_q11_homogeneity(self):
+        self.assertEqual(self.d["q11"]["homogeneity"]["chi2"], 14.16)
+        self.assertEqual(self.d["q11"]["homogeneity"]["df"], 10)
+
+    def test_q13(self):
+        self.assertEqual(self.d["q13"]["N"], 187)
+        self.assertEqual(self.d["q13"]["exact"]["tv"], 0.0714)
+        self.assertEqual(self.d["q13"]["exact"]["p_tv"], 0.23)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
