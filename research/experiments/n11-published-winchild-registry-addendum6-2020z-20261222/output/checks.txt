@@ -1,0 +1,12 @@
+baseline (addendum-5 post-state): 2082 pair-unique rows / 2032 unique kids / 97 WIN rows / 103 distinct kit names of which 101 with a published verdict CSV
+delta: 31 rows = 29828 closure 3 (WIN 889273 gate 5755173 third 6789250; LOSS 886604/889588) + 29004 in-flight raws-derived 21 (25891/345786/433808/509715/696662/786940/842687/844911/847025/848332/849963/851898/853774/855532/860313/861824/863362/864824/866151/867427/871790, all LOSS(2) two-impl @15M) + 34138 in-flight raws-derived 7 (371286/455354/555870/648836/748381/822700/875860, all LOSS(2) two-impl @15M)
+  0 overlapping (kid,kit_class) pairs within the delta, machine-checked
+  29004/34138 raws-derived per the 1450z raws-read convention (16831 precedent): gate pp1-pp4 uniform 4/4 node-exact, third A/B pair-identical, third==gate verdict, legal cross-checked vs legal-<kid>.txt, key lo/hi cross-checked gate vs third
+  29004 21 keys are the done markers at the 20:0xZ snapshot minus the 4 already incorporated in addendum-5 (562437/840450/858742/870734); 509715 is a dual-service key (+15151) with no prior registry row
+  34138 7 keys are all done markers at the 20:0xZ snapshot (all first cold-starts, 0 dual-service)
+  32892 (1830z) has 0 done markers at the snapshot -> no rows (disclosed)
+new WIN rows: 1 (889273 - 29828 closure; verdict-CSV-backed; adoption-pending scratch, verdicts NOT consumed)
+post-state: 2113 pair-unique rows / 2063 unique kids / 98 WIN rows (all adoption-pending, verdicts NOT consumed) / 105 distinct kit names of which 102 with a published verdict CSV (16831, 29004 and 34138 raws-derived only)
+new kids: 31 (all delta kids are new to the registry)
+stage 2 (in-repo full chain): the same assertions (2082 -> 2113/2063/98/105/102, 0 delta dups, 0 baseline overlap, new kids 31) were verified in-session against the published files via the GitHub API (2020z, 2026-12-22) and are re-derivable by running this script inside the repository with the baseline chain present
+in-flight sweep (re-verified 20:2xZ): 14 legacy kits done counts unchanged vs the addendum-5 sweep, 0 stop-first-win markers; 16831 (4 done, incorporated in addendum-3/4); 17180 (0 done); 29004 (25 done, 4 in addendum-5 + 21 incorporated here); 32892 (0 done, staked 19:13:38Z); 34138 (7 done, incorporated here); 23763/28750/29828 closed with stop-first-win markers
