@@ -1,0 +1,3959 @@
+{
+ "title": "Independent verification of the F_2 isomorphism-class census",
+ "q": 2,
+ "script": "verify_f2_iso.py",
+ "inputs": {
+  "smooth_forms": "output/f2_smooth_forms.txt",
+  "scan_stats": "output/f2_iso_scan_stats.txt",
+  "class_keys": "output/f2_class_keys.txt",
+  "field_spectrum": "output/field_spectrum.json",
+  "isomorphism_classes": "output/f2_isomorphism_classes.json",
+  "minimal_field_witnesses": "output/minimal_field_witnesses.json"
+ },
+ "summary": {
+  "all_checks_passed": true,
+  "n_checks": 107,
+  "n_failed": 0,
+  "failed_checks": [],
+  "runtime_seconds": 17.45
+ },
+ "group": {
+  "order": 20160,
+  "description": "GL_4(F_2) = PGL_4(F_2); rows are bit masks, x -> M x",
+  "generators": [
+   [
+    3,
+    2,
+    4,
+    8
+   ],
+   [
+    5,
+    2,
+    4,
+    8
+   ],
+   [
+    9,
+    2,
+    4,
+    8
+   ],
+   [
+    1,
+    3,
+    4,
+    8
+   ],
+   [
+    1,
+    6,
+    4,
+    8
+   ],
+   [
+    1,
+    10,
+    4,
+    8
+   ],
+   [
+    1,
+    2,
+    5,
+    8
+   ],
+   [
+    1,
+    2,
+    6,
+    8
+   ],
+   [
+    1,
+    2,
+    12,
+    8
+   ],
+   [
+    1,
+    2,
+    4,
+    9
+   ],
+   [
+    1,
+    2,
+    4,
+    10
+   ],
+   [
+    1,
+    2,
+    4,
+    12
+   ],
+   [
+    2,
+    4,
+    8,
+    1
+   ]
+  ],
+  "generator_description": "12 elementary transvections E_ij (i != j) plus the 4-cycle permutation (2,4,8,1); deliberately different from the reported random pair",
+  "n_generators": 13,
+  "transvections_only_order": 20160,
+  "my_closure_order": 20160,
+  "bruteforce_gl4_order": 20160,
+  "my_closure_equals_bruteforce_gl4": true,
+  "reported_generators": [
+   [
+    4,
+    5,
+    14,
+    6
+   ],
+   [
+    14,
+    13,
+    5,
+    7
+   ]
+  ],
+  "reported_generators_closure_order": 20160
+ },
+ "orbits": {
+  "n_forms": 322560,
+  "n_orbits": 36,
+  "n_visited": 322560,
+  "closure_violations": 0,
+  "all_orbits_constant_class": true,
+  "multiset_equal_json": true,
+  "json_rep_equals_my_min_count": 36,
+  "my_orbit_size_histogram": {
+   "28": 1,
+   "420": 2,
+   "840": 2,
+   "1120": 2,
+   "1260": 1,
+   "1680": 2,
+   "3360": 2,
+   "4032": 1,
+   "5040": 4,
+   "10080": 10,
+   "20160": 9
+  },
+  "my_aut_order_histogram": {
+   "1": 9,
+   "2": 10,
+   "4": 4,
+   "5": 1,
+   "6": 2,
+   "12": 2,
+   "16": 1,
+   "18": 2,
+   "24": 2,
+   "48": 2,
+   "720": 1
+  },
+  "each_bfs_orbit_equals_full_gl4_orbit": true,
+  "full_orbit_mismatches": [],
+  "orbit_rows": [
+   {
+    "rep": 66880,
+    "size": 28,
+    "aut_order": 720,
+    "class": "C16"
+   },
+   {
+    "rep": 66881,
+    "size": 420,
+    "aut_order": 48,
+    "class": "C17"
+   },
+   {
+    "rep": 66882,
+    "size": 1260,
+    "aut_order": 16,
+    "class": "C18"
+   },
+   {
+    "rep": 66891,
+    "size": 420,
+    "aut_order": 48,
+    "class": "C19"
+   },
+   {
+    "rep": 66904,
+    "size": 5040,
+    "aut_order": 4,
+    "class": "C20"
+   },
+   {
+    "rep": 66912,
+    "size": 1680,
+    "aut_order": 12,
+    "class": "C6"
+   },
+   {
+    "rep": 66913,
+    "size": 1680,
+    "aut_order": 12,
+    "class": "C7"
+   },
+   {
+    "rep": 66920,
+    "size": 5040,
+    "aut_order": 4,
+    "class": "C7"
+   },
+   {
+    "rep": 66921,
+    "size": 5040,
+    "aut_order": 4,
+    "class": "C8"
+   },
+   {
+    "rep": 67144,
+    "size": 1120,
+    "aut_order": 18,
+    "class": "C22"
+   },
+   {
+    "rep": 67145,
+    "size": 3360,
+    "aut_order": 6,
+    "class": "C23"
+   },
+   {
+    "rep": 67176,
+    "size": 5040,
+    "aut_order": 4,
+    "class": "C13"
+   },
+   {
+    "rep": 67194,
+    "size": 840,
+    "aut_order": 24,
+    "class": "C12"
+   },
+   {
+    "rep": 67195,
+    "size": 840,
+    "aut_order": 24,
+    "class": "C11"
+   },
+   {
+    "rep": 67920,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C18"
+   },
+   {
+    "rep": 67928,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C20"
+   },
+   {
+    "rep": 68105,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C20"
+   },
+   {
+    "rep": 68109,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C20"
+   },
+   {
+    "rep": 68121,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C7"
+   },
+   {
+    "rep": 68125,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C8"
+   },
+   {
+    "rep": 68169,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C23"
+   },
+   {
+    "rep": 68173,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C22"
+   },
+   {
+    "rep": 68185,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C13"
+   },
+   {
+    "rep": 68189,
+    "size": 10080,
+    "aut_order": 2,
+    "class": "C13"
+   },
+   {
+    "rep": 69936,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C15"
+   },
+   {
+    "rep": 69968,
+    "size": 1120,
+    "aut_order": 18,
+    "class": "C21"
+   },
+   {
+    "rep": 69969,
+    "size": 3360,
+    "aut_order": 6,
+    "class": "C24"
+   },
+   {
+    "rep": 70162,
+    "size": 4032,
+    "aut_order": 5,
+    "class": "C25"
+   },
+   {
+    "rep": 70178,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C13"
+   },
+   {
+    "rep": 70179,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C24"
+   },
+   {
+    "rep": 70192,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C20"
+   },
+   {
+    "rep": 70193,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C14"
+   },
+   {
+    "rep": 72226,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C14"
+   },
+   {
+    "rep": 73248,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C15"
+   },
+   {
+    "rep": 73250,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C25"
+   },
+   {
+    "rep": 78091,
+    "size": 20160,
+    "aut_order": 1,
+    "class": "C20"
+   }
+  ]
+ },
+ "mass": {
+  "formula": "sum_{orbits in C} 1/|Aut| = |C| P_C(2) / 51840",
+  "total_mass": "16/1",
+  "total_mass_expected": "16",
+  "mass_total_ok": true,
+  "sum_size_times_P_at_2": 829440,
+  "sum_size_times_P_at_2_over_51840": "16/1",
+  "all_classes_mass_ok": true,
+  "all_classes_forms_ok": true,
+  "per_class": [
+   {
+    "class": "C1",
+    "size": 1,
+    "P_at_2": 0,
+    "n_iso": 0,
+    "aut_orders": [],
+    "mass": "0/1",
+    "mass_expected": "0/1",
+    "mass_ok": true,
+    "forms": 0,
+    "forms_predicted": 0,
+    "forms_ok": true
+   },
+   {
+    "class": "C2",
+    "size": 270,
+    "P_at_2": 0,
+    "n_iso": 0,
+    "aut_orders": [],
+    "mass": "0/1",
+    "mass_expected": "0/1",
+    "mass_ok": true,
+    "forms": 0,
+    "forms_predicted": 0,
+    "forms_ok": true
+   },
+   {
+    "class": "C3",
+    "size": 45,
+    "P_at_2": 0,
+    "n_iso": 0,
+    "aut_orders": [],
+    "mass": "0/1",
+    "mass_expected": "0/1",
+    "mass_ok": true,
+    "forms": 0,
+    "forms_predicted": 0,
+    "forms_ok": true
+   },
+   {
+    "class": "C4",
+    "size": 540,
+    "P_at_2": 0,
+    "n_iso": 0,
+    "aut_orders": [],
+    "mass": "0/1",
+    "mass_expected": "0/1",
+    "mass_ok": true,
+    "forms": 0,
+    "forms_predicted": 0,
+    "forms_ok": true
+   },
+   {
+    "class": "C5",
+    "size": 3240,
+    "P_at_2": 0,
+    "n_iso": 0,
+    "aut_orders": [],
+    "mass": "0/1",
+    "mass_expected": "0/1",
+    "mass_ok": true,
+    "forms": 0,
+    "forms_predicted": 0,
+    "forms_ok": true
+   },
+   {
+    "class": "C6",
+    "size": 240,
+    "P_at_2": 18,
+    "n_iso": 1,
+    "aut_orders": [
+     12
+    ],
+    "mass": "1/12",
+    "mass_expected": "1/12",
+    "mass_ok": true,
+    "forms": 1680,
+    "forms_predicted": 1680,
+    "forms_ok": true
+   },
+   {
+    "class": "C7",
+    "size": 1440,
+    "P_at_2": 30,
+    "n_iso": 3,
+    "aut_orders": [
+     2,
+     4,
+     12
+    ],
+    "mass": "5/6",
+    "mass_expected": "5/6",
+    "mass_ok": true,
+    "forms": 16800,
+    "forms_predicted": 16800,
+    "forms_ok": true
+   },
+   {
+    "class": "C8",
+    "size": 2160,
+    "P_at_2": 18,
+    "n_iso": 2,
+    "aut_orders": [
+     2,
+     4
+    ],
+    "mass": "3/4",
+    "mass_expected": "3/4",
+    "mass_ok": true,
+    "forms": 15120,
+    "forms_predicted": 15120,
+    "forms_ok": true
+   },
+   {
+    "class": "C9",
+    "size": 480,
+    "P_at_2": 0,
+    "n_iso": 0,
+    "aut_orders": [],
+    "mass": "0/1",
+    "mass_expected": "0/1",
+    "mass_ok": true,
+    "forms": 0,
+    "forms_predicted": 0,
+    "forms_ok": true
+   },
+   {
+    "class": "C10",
+    "size": 1440,
+    "P_at_2": 0,
+    "n_iso": 0,
+    "aut_orders": [],
+    "mass": "0/1",
+    "mass_expected": "0/1",
+    "mass_ok": true,
+    "forms": 0,
+    "forms_predicted": 0,
+    "forms_ok": true
+   },
+   {
+    "class": "C11",
+    "size": 80,
+    "P_at_2": 27,
+    "n_iso": 1,
+    "aut_orders": [
+     24
+    ],
+    "mass": "1/24",
+    "mass_expected": "1/24",
+    "mass_ok": true,
+    "forms": 840,
+    "forms_predicted": 840,
+    "forms_ok": true
+   },
+   {
+    "class": "C12",
+    "size": 720,
+    "P_at_2": 3,
+    "n_iso": 1,
+    "aut_orders": [
+     24
+    ],
+    "mass": "1/24",
+    "mass_expected": "1/24",
+    "mass_ok": true,
+    "forms": 840,
+    "forms_predicted": 840,
+    "forms_ok": true
+   },
+   {
+    "class": "C13",
+    "size": 4320,
+    "P_at_2": 27,
+    "n_iso": 4,
+    "aut_orders": [
+     1,
+     2,
+     2,
+     4
+    ],
+    "mass": "9/4",
+    "mass_expected": "9/4",
+    "mass_ok": true,
+    "forms": 45360,
+    "forms_predicted": 45360,
+    "forms_ok": true
+   },
+   {
+    "class": "C14",
+    "size": 5760,
+    "P_at_2": 18,
+    "n_iso": 2,
+    "aut_orders": [
+     1,
+     1
+    ],
+    "mass": "2/1",
+    "mass_expected": "2/1",
+    "mass_ok": true,
+    "forms": 40320,
+    "forms_predicted": 40320,
+    "forms_ok": true
+   },
+   {
+    "class": "C15",
+    "size": 5184,
+    "P_at_2": 20,
+    "n_iso": 2,
+    "aut_orders": [
+     1,
+     1
+    ],
+    "mass": "2/1",
+    "mass_expected": "2/1",
+    "mass_ok": true,
+    "forms": 40320,
+    "forms_predicted": 40320,
+    "forms_ok": true
+   },
+   {
+    "class": "C16",
+    "size": 36,
+    "P_at_2": 2,
+    "n_iso": 1,
+    "aut_orders": [
+     720
+    ],
+    "mass": "1/720",
+    "mass_expected": "1/720",
+    "mass_ok": true,
+    "forms": 28,
+    "forms_predicted": 28,
+    "forms_ok": true
+   },
+   {
+    "class": "C17",
+    "size": 540,
+    "P_at_2": 2,
+    "n_iso": 1,
+    "aut_orders": [
+     48
+    ],
+    "mass": "1/48",
+    "mass_expected": "1/48",
+    "mass_ok": true,
+    "forms": 420,
+    "forms_predicted": 420,
+    "forms_ok": true
+   },
+   {
+    "class": "C18",
+    "size": 1620,
+    "P_at_2": 18,
+    "n_iso": 2,
+    "aut_orders": [
+     2,
+     16
+    ],
+    "mass": "9/16",
+    "mass_expected": "9/16",
+    "mass_ok": true,
+    "forms": 11340,
+    "forms_predicted": 11340,
+    "forms_ok": true
+   },
+   {
+    "class": "C19",
+    "size": 540,
+    "P_at_2": 2,
+    "n_iso": 1,
+    "aut_orders": [
+     48
+    ],
+    "mass": "1/48",
+    "mass_expected": "1/48",
+    "mass_ok": true,
+    "forms": 420,
+    "forms_predicted": 420,
+    "forms_ok": true
+   },
+   {
+    "class": "C20",
+    "size": 6480,
+    "P_at_2": 30,
+    "n_iso": 6,
+    "aut_orders": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     4
+    ],
+    "mass": "15/4",
+    "mass_expected": "15/4",
+    "mass_ok": true,
+    "forms": 75600,
+    "forms_predicted": 75600,
+    "forms_ok": true
+   },
+   {
+    "class": "C21",
+    "size": 1440,
+    "P_at_2": 2,
+    "n_iso": 1,
+    "aut_orders": [
+     18
+    ],
+    "mass": "1/18",
+    "mass_expected": "1/18",
+    "mass_ok": true,
+    "forms": 1120,
+    "forms_predicted": 1120,
+    "forms_ok": true
+   },
+   {
+    "class": "C22",
+    "size": 1440,
+    "P_at_2": 20,
+    "n_iso": 2,
+    "aut_orders": [
+     2,
+     18
+    ],
+    "mass": "5/9",
+    "mass_expected": "5/9",
+    "mass_ok": true,
+    "forms": 11200,
+    "forms_predicted": 11200,
+    "forms_ok": true
+   },
+   {
+    "class": "C23",
+    "size": 4320,
+    "P_at_2": 8,
+    "n_iso": 2,
+    "aut_orders": [
+     2,
+     6
+    ],
+    "mass": "2/3",
+    "mass_expected": "2/3",
+    "mass_ok": true,
+    "forms": 13440,
+    "forms_predicted": 13440,
+    "forms_ok": true
+   },
+   {
+    "class": "C24",
+    "size": 4320,
+    "P_at_2": 14,
+    "n_iso": 2,
+    "aut_orders": [
+     1,
+     6
+    ],
+    "mass": "7/6",
+    "mass_expected": "7/6",
+    "mass_ok": true,
+    "forms": 23520,
+    "forms_predicted": 23520,
+    "forms_ok": true
+   },
+   {
+    "class": "C25",
+    "size": 5184,
+    "P_at_2": 12,
+    "n_iso": 2,
+    "aut_orders": [
+     1,
+     5
+    ],
+    "mass": "6/5",
+    "mass_expected": "6/5",
+    "mass_ok": true,
+    "forms": 24192,
+    "forms_predicted": 24192,
+    "forms_ok": true
+   }
+  ],
+  "per_class_json_mismatches": []
+ },
+ "burnside": {
+  "group_order": 20160,
+  "fixed_smooth_total": 725760,
+  "expected_36_times_20160": 725760,
+  "fixed_smooth_total_ok": true,
+  "burnside_orbits": "36/1",
+  "burnside_equals_bfs_orbits": true,
+  "fixed_space_dim_histogram": {
+   "0": 2688,
+   "2": 5760,
+   "4": 3024,
+   "5": 5880,
+   "7": 1260,
+   "8": 1232,
+   "10": 210,
+   "13": 105,
+   "20": 1
+  },
+  "sum_of_2_to_dim": 2862720,
+  "total_orbits_all_forms_burnside": 142,
+  "singular_form_orbits": 106,
+  "direct_stabilizers_match_orbit_sizes": true,
+  "direct_stabilizer_counts": {
+   "66880": 720,
+   "66881": 48,
+   "66882": 16,
+   "66891": 48,
+   "66904": 4,
+   "66912": 12,
+   "66913": 12,
+   "66920": 4,
+   "66921": 4,
+   "67144": 18,
+   "67145": 6,
+   "67176": 4,
+   "67194": 24,
+   "67195": 24,
+   "67920": 2,
+   "67928": 2,
+   "68105": 2,
+   "68109": 2,
+   "68121": 2,
+   "68125": 2,
+   "68169": 2,
+   "68173": 2,
+   "68185": 2,
+   "68189": 2,
+   "69936": 1,
+   "69968": 18,
+   "69969": 6,
+   "70162": 5,
+   "70178": 1,
+   "70179": 1,
+   "70192": 1,
+   "70193": 1,
+   "72226": 1,
+   "73248": 1,
+   "73250": 1,
+   "78091": 1
+  },
+  "all_fixed_basis_vectors_fixed": true
+ },
+ "spot_checks": {
+  "smooth_sample": {
+   "n": 25,
+   "selection": "one minimum form per F2-present class + first/last + random",
+   "all_ok": true,
+   "rows": [
+    {
+     "form": 66912,
+     "label": "C6",
+     "selection": "one_per_class_min:C6",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      4,
+      4,
+      7,
+      4
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 66913,
+     "label": "C7",
+     "selection": "one_per_class_min:C7",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      2,
+      4,
+      -1,
+      4
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 66921,
+     "label": "C8",
+     "selection": "one_per_class_min:C8",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      0,
+      4,
+      3,
+      4
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 67195,
+     "label": "C11",
+     "selection": "one_per_class_min:C11",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      -2,
+      -2,
+      7,
+      -2
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 67194,
+     "label": "C12",
+     "selection": "one_per_class_min:C12",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      2,
+      -2,
+      -1,
+      -2
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 67176,
+     "label": "C13",
+     "selection": "one_per_class_min:C13",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      0,
+      2,
+      3,
+      -2
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 70193,
+     "label": "C14",
+     "selection": "one_per_class_min:C14",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      1,
+      1,
+      -2,
+      1
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 69936,
+     "label": "C15",
+     "selection": "one_per_class_min:C15",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 66880,
+     "label": "C16",
+     "selection": "one_per_class_min:C16",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      5,
+      7,
+      5,
+      7
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 66881,
+     "label": "C17",
+     "selection": "one_per_class_min:C17",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      1,
+      7,
+      1,
+      7
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 66882,
+     "label": "C18",
+     "selection": "one_per_class_min:C18",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      3,
+      3,
+      3,
+      7
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 66891,
+     "label": "C19",
+     "selection": "one_per_class_min:C19",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      -1,
+      3,
+      -1,
+      7
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 66904,
+     "label": "C20",
+     "selection": "one_per_class_min:C20",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      1,
+      3,
+      1,
+      -1
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 69968,
+     "label": "C21",
+     "selection": "one_per_class_min:C21",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      2,
+      4,
+      5,
+      4
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 67144,
+     "label": "C22",
+     "selection": "one_per_class_min:C22",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      -1,
+      1,
+      5,
+      1
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 67145,
+     "label": "C23",
+     "selection": "one_per_class_min:C23",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 69969,
+     "label": "C24",
+     "selection": "one_per_class_min:C24",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      2,
+      0,
+      -1,
+      4
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 70162,
+     "label": "C25",
+     "selection": "one_per_class_min:C25",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 1048568,
+     "label": "C13",
+     "selection": "last_sorted",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      0,
+      2,
+      3,
+      -2
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 854723,
+     "label": "C25",
+     "selection": "random:seed=20261222",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 371726,
+     "label": "C20",
+     "selection": "random:seed=20261222",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      1,
+      3,
+      1,
+      -1
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 213669,
+     "label": "C20",
+     "selection": "random:seed=20261222",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      1,
+      3,
+      1,
+      -1
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 892983,
+     "label": "C8",
+     "selection": "random:seed=20261222",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      0,
+      4,
+      3,
+      4
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 411854,
+     "label": "C20",
+     "selection": "random:seed=20261222",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      1,
+      3,
+      1,
+      -1
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    },
+    {
+     "form": 828826,
+     "label": "C15",
+     "selection": "random:seed=20261222",
+     "exact_smooth_buchberger": true,
+     "exact_smooth_grevlex": true,
+     "exact_smooth_linear": true,
+     "chart_verdicts_buchberger": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "chart_verdicts_linear": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "point_scan_singular_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+     },
+     "t_vector": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "t_vector_matches_label_key": true,
+     "all_ok": true
+    }
+   ]
+  },
+  "smooth_orbit_reps_exact_smooth": {
+   "n": 36,
+   "all_ok": true,
+   "engines": [
+    "buchberger",
+    "linear"
+   ]
+  },
+  "smooth_random_exact_sweep": {
+   "n": 500,
+   "seed": 20261223,
+   "all_ok": true,
+   "failures": [],
+   "engines": [
+    "buchberger",
+    "linear"
+   ]
+  },
+  "nonsmooth_random_candidates": {
+   "n": 12,
+   "search_trials": 72,
+   "seed": 20261222,
+   "all_ok": true,
+   "rows": [
+    {
+     "form": 198915,
+     "coefficients": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "t_vector": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "class_key": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "label": "C15",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       1,
+       1,
+       0,
+       1
+      ],
+      "point_index": 5,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 159487,
+     "coefficients": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "point_index": 2,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 674135,
+     "coefficients": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "t_vector": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "class_key": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "label": "C15",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       0,
+       1,
+       1,
+       1
+      ],
+      "point_index": 11,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 1038278,
+     "coefficients": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       0,
+       1,
+       1,
+       1
+      ],
+      "point_index": 11,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 690115,
+     "coefficients": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       0,
+       1,
+       1,
+       1
+      ],
+      "point_index": 11,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 450076,
+     "coefficients": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       0,
+       1,
+       0,
+       1
+      ],
+      "point_index": 9,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 791360,
+     "coefficients": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "point_index": 2,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 872861,
+     "coefficients": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       0,
+       1,
+       1,
+       0
+      ],
+      "point_index": 10,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 1019795,
+     "coefficients": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "t_vector": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "class_key": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "label": "C15",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "point_index": 4,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 527914,
+     "coefficients": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       1,
+       0,
+       0,
+       1
+      ],
+      "point_index": 1,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 114993,
+     "coefficients": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "t_vector": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "class_key": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "label": "C15",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       0,
+       1,
+       1,
+       1
+      ],
+      "point_index": 11,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    },
+    {
+     "form": 125614,
+     "coefficients": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 1,
+      "field_order": 2,
+      "point": [
+       1,
+       1,
+       1,
+       0
+      ],
+      "point_index": 6,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "random search (seed 20261222), t-vector matches class key"
+    }
+   ]
+  },
+  "nonsmooth_F8_constructed_candidates": {
+   "n": 2,
+   "all_ok": true,
+   "construction": [
+    {
+     "point_F8": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "nullspace_dim": 8,
+     "solutions": 256,
+     "picked": 121043
+    },
+    {
+     "point_F8": [
+      1,
+      3,
+      5,
+      2
+     ],
+     "nullspace_dim": 8,
+     "solutions": 256,
+     "picked": 127182
+    }
+   ],
+   "rows": [
+    {
+     "form": 121043,
+     "coefficients": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 3,
+      "field_order": 8,
+      "point": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "point_index": 156,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "F_2-linear system F(P)=dF(P)=0 at an F_8 point",
+     "construction_point_F8": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "construction_nullspace_dim": 8,
+     "construction_solutions": 256
+    },
+    {
+     "form": 127182,
+     "coefficients": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "label": "C23",
+     "in_smooth_list": false,
+     "witness": {
+      "field_degree": 3,
+      "field_order": 8,
+      "point": [
+       1,
+       3,
+       5,
+       2
+      ],
+      "point_index": 234,
+      "form_value": 0,
+      "partial_values": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "witness_verified": true,
+     "exact_smooth_buchberger": false,
+     "how_found": "F_2-linear system F(P)=dF(P)=0 at an F_8 point",
+     "construction_point_F8": [
+      1,
+      3,
+      5,
+      2
+     ],
+     "construction_nullspace_dim": 8,
+     "construction_solutions": 256
+    }
+   ]
+  },
+  "F2_witnesses": {
+   "n": 18,
+   "all_ok": true,
+   "rows": [
+    {
+     "label": "C6",
+     "form": 764368,
+     "coefficients": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C6",
+     "t_vector": [
+      4,
+      4,
+      7,
+      4
+     ],
+     "class_key": [
+      4,
+      4,
+      7,
+      4
+     ],
+     "ok": true
+    },
+    {
+     "label": "C7",
+     "form": 341837,
+     "coefficients": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C7",
+     "t_vector": [
+      2,
+      4,
+      -1,
+      4
+     ],
+     "class_key": [
+      2,
+      4,
+      -1,
+      4
+     ],
+     "ok": true
+    },
+    {
+     "label": "C8",
+     "form": 473646,
+     "coefficients": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C8",
+     "t_vector": [
+      0,
+      4,
+      3,
+      4
+     ],
+     "class_key": [
+      0,
+      4,
+      3,
+      4
+     ],
+     "ok": true
+    },
+    {
+     "label": "C11",
+     "form": 581197,
+     "coefficients": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C11",
+     "t_vector": [
+      -2,
+      -2,
+      7,
+      -2
+     ],
+     "class_key": [
+      -2,
+      -2,
+      7,
+      -2
+     ],
+     "ok": true
+    },
+    {
+     "label": "C12",
+     "form": 349958,
+     "coefficients": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C12",
+     "t_vector": [
+      2,
+      -2,
+      -1,
+      -2
+     ],
+     "class_key": [
+      2,
+      -2,
+      -1,
+      -2
+     ],
+     "ok": true
+    },
+    {
+     "label": "C13",
+     "form": 742371,
+     "coefficients": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C13",
+     "t_vector": [
+      0,
+      2,
+      3,
+      -2
+     ],
+     "class_key": [
+      0,
+      2,
+      3,
+      -2
+     ],
+     "ok": true
+    },
+    {
+     "label": "C14",
+     "form": 302660,
+     "coefficients": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C14",
+     "t_vector": [
+      1,
+      1,
+      -2,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      -2,
+      1
+     ],
+     "ok": true
+    },
+    {
+     "label": "C15",
+     "form": 824241,
+     "coefficients": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C15",
+     "t_vector": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "class_key": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "ok": true
+    },
+    {
+     "label": "C16",
+     "form": 202048,
+     "coefficients": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C16",
+     "t_vector": [
+      5,
+      7,
+      5,
+      7
+     ],
+     "class_key": [
+      5,
+      7,
+      5,
+      7
+     ],
+     "ok": true
+    },
+    {
+     "label": "C17",
+     "form": 1021248,
+     "coefficients": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C17",
+     "t_vector": [
+      1,
+      7,
+      1,
+      7
+     ],
+     "class_key": [
+      1,
+      7,
+      1,
+      7
+     ],
+     "ok": true
+    },
+    {
+     "label": "C18",
+     "form": 324803,
+     "coefficients": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C18",
+     "t_vector": [
+      3,
+      3,
+      3,
+      7
+     ],
+     "class_key": [
+      3,
+      3,
+      3,
+      7
+     ],
+     "ok": true
+    },
+    {
+     "label": "C19",
+     "form": 788043,
+     "coefficients": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C19",
+     "t_vector": [
+      -1,
+      3,
+      -1,
+      7
+     ],
+     "class_key": [
+      -1,
+      3,
+      -1,
+      7
+     ],
+     "ok": true
+    },
+    {
+     "label": "C20",
+     "form": 335828,
+     "coefficients": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C20",
+     "t_vector": [
+      1,
+      3,
+      1,
+      -1
+     ],
+     "class_key": [
+      1,
+      3,
+      1,
+      -1
+     ],
+     "ok": true
+    },
+    {
+     "label": "C21",
+     "form": 951637,
+     "coefficients": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C21",
+     "t_vector": [
+      2,
+      4,
+      5,
+      4
+     ],
+     "class_key": [
+      2,
+      4,
+      5,
+      4
+     ],
+     "ok": true
+    },
+    {
+     "label": "C22",
+     "form": 693006,
+     "coefficients": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C22",
+     "t_vector": [
+      -1,
+      1,
+      5,
+      1
+     ],
+     "class_key": [
+      -1,
+      1,
+      5,
+      1
+     ],
+     "ok": true
+    },
+    {
+     "label": "C23",
+     "form": 489428,
+     "coefficients": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C23",
+     "t_vector": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "class_key": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "ok": true
+    },
+    {
+     "label": "C24",
+     "form": 678227,
+     "coefficients": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C24",
+     "t_vector": [
+      2,
+      0,
+      -1,
+      4
+     ],
+     "class_key": [
+      2,
+      0,
+      -1,
+      4
+     ],
+     "ok": true
+    },
+    {
+     "label": "C25",
+     "form": 901189,
+     "coefficients": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "in_smooth_list": true,
+     "smooth_file_label": "C25",
+     "t_vector": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "class_key": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "ok": true
+    }
+   ]
+  },
+  "count_identities": {
+   "GL4_order": 20160,
+   "2_to_4": 16,
+   "GL4_times_16": 322560,
+   "smooth_count": 322560,
+   "sum_size_times_P2": 829440,
+   "sum_size_times_P2_over_51840": 16,
+   "seven_eighteenths_sum_size_P2": 322560,
+   "ok": true
+  }
+ },
+ "reported_file_checks": {
+  "orbits_block": {
+   "n_rows": 36,
+   "row_mismatches": [],
+   "reported_generators_closure_order": 20160
+  },
+  "per_class_block": {
+   "n_rows": 25,
+   "mismatches": []
+  },
+  "checks_block": {
+   "all_form_counts_equal_exact_prediction": true,
+   "all_masses_equal_exact_prediction": true,
+   "all_orbits_have_constant_class": true,
+   "burnside_equals_bfs_orbits": true,
+   "burnside_number_of_orbits": "36/1",
+   "fixed_smooth_total": 725760,
+   "fixed_space_dim_histogram": {
+    "0": 2688,
+    "10": 210,
+    "13": 105,
+    "2": 5760,
+    "20": 1,
+    "4": 3024,
+    "5": 5880,
+    "7": 1260,
+    "8": 1232
+   },
+   "singular_form_orbits": 106,
+   "stabilizer_counts_match_20160_over_orbit_size": true,
+   "sum_of_2_to_dim": 2862720,
+   "total_orbits_all_forms_burnside": 142
+  },
+  "form_enumeration_block": {
+   "candidate_counts": {
+    "C1": 0,
+    "C10": 0,
+    "C11": 840,
+    "C12": 840,
+    "C13": 45360,
+    "C14": 40320,
+    "C15": 129360,
+    "C16": 28,
+    "C17": 420,
+    "C18": 11340,
+    "C19": 420,
+    "C2": 0,
+    "C20": 75600,
+    "C21": 1120,
+    "C22": 11200,
+    "C23": 109335,
+    "C24": 23520,
+    "C25": 32592,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 1680,
+    "C7": 16800,
+    "C8": 15120,
+    "C9": 0
+   },
+   "candidates_t_key_match": 515895,
+   "note": "the (t1..t4) key match is NOT a smoothness test: 193335 candidates are singular; all of them are singular over F2 (192375) or F8 (960), none over F4 or F16",
+   "singular_at": {
+    "F16": 0,
+    "F2": 192375,
+    "F4": 0,
+    "F8": 960
+   },
+   "singular_total": 193335,
+   "smooth": 322560,
+   "smooth_count_formula": "(7/18)|C|P_C(2) = |GL4(F2)|/51840 * |C| P_C(2)",
+   "smooth_counts": {
+    "C1": 0,
+    "C10": 0,
+    "C11": 840,
+    "C12": 840,
+    "C13": 45360,
+    "C14": 40320,
+    "C15": 40320,
+    "C16": 28,
+    "C17": 420,
+    "C18": 11340,
+    "C19": 420,
+    "C2": 0,
+    "C20": 75600,
+    "C21": 1120,
+    "C22": 11200,
+    "C23": 13440,
+    "C24": 23520,
+    "C25": 24192,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 1680,
+    "C7": 16800,
+    "C8": 15120,
+    "C9": 0
+   },
+   "smooth_counts_equal_exact_prediction": true,
+   "smooth_total_formula": "|GL4(F2)| * 2^4 = 20160 * 16 = 322560",
+   "total_forms": 1048575
+  },
+  "scan_stats": {
+   "total_forms": 1048575,
+   "candidates": 515895,
+   "smooth": 322560,
+   "singular_at_F2": 192375,
+   "singular_at_F4": 0,
+   "singular_at_F8": 960,
+   "singular_at_F16": 0,
+   "singular_total": 193335,
+   "cand_C1": 0,
+   "smooth_C1": 0,
+   "cand_C2": 0,
+   "smooth_C2": 0,
+   "cand_C3": 0,
+   "smooth_C3": 0,
+   "cand_C4": 0,
+   "smooth_C4": 0,
+   "cand_C5": 0,
+   "smooth_C5": 0,
+   "cand_C6": 1680,
+   "smooth_C6": 1680,
+   "cand_C7": 16800,
+   "smooth_C7": 16800,
+   "cand_C8": 15120,
+   "smooth_C8": 15120,
+   "cand_C9": 0,
+   "smooth_C9": 0,
+   "cand_C10": 0,
+   "smooth_C10": 0,
+   "cand_C11": 840,
+   "smooth_C11": 840,
+   "cand_C12": 840,
+   "smooth_C12": 840,
+   "cand_C13": 45360,
+   "smooth_C13": 45360,
+   "cand_C14": 40320,
+   "smooth_C14": 40320,
+   "cand_C15": 129360,
+   "smooth_C15": 40320,
+   "cand_C16": 28,
+   "smooth_C16": 28,
+   "cand_C17": 420,
+   "smooth_C17": 420,
+   "cand_C18": 11340,
+   "smooth_C18": 11340,
+   "cand_C19": 420,
+   "smooth_C19": 420,
+   "cand_C20": 75600,
+   "smooth_C20": 75600,
+   "cand_C21": 1120,
+   "smooth_C21": 1120,
+   "cand_C22": 11200,
+   "smooth_C22": 11200,
+   "cand_C23": 109335,
+   "smooth_C23": 13440,
+   "cand_C24": 23520,
+   "smooth_C24": 23520,
+   "cand_C25": 32592,
+   "smooth_C25": 24192
+  },
+  "internal_consistency_all_ok": true
+ },
+ "concerns": [
+  "The scan's smooth set is a set of forms that pass a singular-point test only over F_2,F_4,F_8,F_16.  This verification confirms exact smoothness (Buchberger / linear ideal-membership over the algebraic closure) for 25 detailed samples, all 36 orbit reps, and 500 random smooth forms, but does not run the exact oracle on all 322,560 forms. Any accepted form singular only over an extension of degree >= 5 would be missed; the exact match of all per-class counts with (7/18)|C|P_C(2) and the total with |GL4(F2)|*2^4 leaves no room for such forms assuming the field_spectrum formula.",
+  "The t-vector -> Frobenius class key table (f2_class_keys.txt) and P_C(2), |C| from field_spectrum.json are taken as given inputs; the t-vectors of all sampled forms were independently recomputed and matched their labels.",
+  "Candidate counts per class (515,895 key-matching forms) and the split 192,375 F_2-singular / 960 F_8-singular were only checked internally against f2_iso_scan_stats.txt, not re-enumerated for all 2^20-1 forms; sampled candidates were independently shown singular (witnesses over F_2 and F_8)."
+ ],
+ "checks": [
+  {
+   "name": "input.mono_count_20",
+   "ok": true
+  },
+  {
+   "name": "input.mono_first_is_w3",
+   "ok": true
+  },
+  {
+   "name": "input.mono_last_is_x3",
+   "ok": true
+  },
+  {
+   "name": "input.smooth_file_rows_322560",
+   "ok": true
+  },
+  {
+   "name": "input.smooth_forms_all_nonzero_20bit",
+   "ok": true
+  },
+  {
+   "name": "input.smooth_labels_subset_of_25",
+   "ok": true
+  },
+  {
+   "name": "input.class_keys_25",
+   "ok": true
+  },
+  {
+   "name": "input.field_spectrum_25_classes",
+   "ok": true
+  },
+  {
+   "name": "input.field_spectrum_sizes_sum_51840",
+   "ok": true
+  },
+  {
+   "name": "input.class_keys_match_field_spectrum_t_prefix",
+   "ok": true
+  },
+  {
+   "name": "input.scan_smooth_equals_file_rows",
+   "ok": true
+  },
+  {
+   "name": "input.scan_total_forms_is_2pow20_minus_1",
+   "ok": true
+  },
+  {
+   "name": "group.bruteforce_gl4_order_20160",
+   "ok": true
+  },
+  {
+   "name": "group.generators_count_13_distinct",
+   "ok": true
+  },
+  {
+   "name": "group.generators_all_invertible",
+   "ok": true
+  },
+  {
+   "name": "group.transvections_12_distinct",
+   "ok": true
+  },
+  {
+   "name": "group.my_generators_generate_20160",
+   "ok": true
+  },
+  {
+   "name": "group.my_generated_set_equals_all_gl4",
+   "ok": true
+  },
+  {
+   "name": "group.transvections_alone_generate_20160",
+   "ok": true
+  },
+  {
+   "name": "group.reported_generators_shape",
+   "ok": true
+  },
+  {
+   "name": "group.reported_generators_invertible",
+   "ok": true
+  },
+  {
+   "name": "group.reported_generators_generate_20160",
+   "ok": true
+  },
+  {
+   "name": "orbits.generators_preserve_smooth_set",
+   "ok": true
+  },
+  {
+   "name": "orbits.bfs_covers_all_322560_smooth_forms",
+   "ok": true
+  },
+  {
+   "name": "orbits.number_of_orbits_is_36",
+   "ok": true
+  },
+  {
+   "name": "orbits.every_orbit_has_constant_frobenius_class",
+   "ok": true
+  },
+  {
+   "name": "compare.orbit_multiset_class_size_aut_equals_json",
+   "ok": true
+  },
+  {
+   "name": "compare.json_orbit_rows_match_my_orbits_by_rep",
+   "ok": true
+  },
+  {
+   "name": "compare.json_orbit_reps_are_my_minimum_reps",
+   "ok": true
+  },
+  {
+   "name": "compare.json_orbit_covers_each_my_orbit_once",
+   "ok": true
+  },
+  {
+   "name": "compare.reported_n_iso_classes_36",
+   "ok": true
+  },
+  {
+   "name": "compare.reported_n_forms_322560",
+   "ok": true
+  },
+  {
+   "name": "compare.reported_group_order_20160",
+   "ok": true
+  },
+  {
+   "name": "compare.reported_orbit_size_histogram",
+   "ok": true
+  },
+  {
+   "name": "compare.reported_aut_order_histogram",
+   "ok": true
+  },
+  {
+   "name": "mass.every_class_mass_equals_size_times_P2_over_51840",
+   "ok": true
+  },
+  {
+   "name": "mass.every_class_forms_equal_7_over_18_size_P2",
+   "ok": true
+  },
+  {
+   "name": "mass.total_mass_equals_16",
+   "ok": true
+  },
+  {
+   "name": "mass.sum_size_times_P2_is_829440",
+   "ok": true
+  },
+  {
+   "name": "mass.expected_total_mass_from_spectrum_is_16",
+   "ok": true
+  },
+  {
+   "name": "mass.total_forms_equals_sum_class_forms",
+   "ok": true
+  },
+  {
+   "name": "compare.per_class_rows_all_match_recomputed",
+   "ok": true
+  },
+  {
+   "name": "compare.reported_mass_total_16",
+   "ok": true
+  },
+  {
+   "name": "compare.reported_mass_expected_16",
+   "ok": true
+  },
+  {
+   "name": "burnside.fixed_subspace_basis_vectors_are_fixed",
+   "ok": true
+  },
+  {
+   "name": "burnside.dim_histogram_counts_all_20160_elements",
+   "ok": true
+  },
+  {
+   "name": "burnside.only_identity_fixes_all_20_dimensions",
+   "ok": true
+  },
+  {
+   "name": "burnside.fixed_smooth_total_equals_725760",
+   "ok": true
+  },
+  {
+   "name": "burnside.burnside_sum_over_group_equals_36_orbits",
+   "ok": true
+  },
+  {
+   "name": "burnside.fixed_smooth_total_equals_sum_orbit_size_times_aut",
+   "ok": true
+  },
+  {
+   "name": "burnside.sum_2_to_dim_equals_2862720",
+   "ok": true
+  },
+  {
+   "name": "burnside.total_orbits_all_forms_equals_142",
+   "ok": true
+  },
+  {
+   "name": "burnside.singular_form_orbits_equals_106",
+   "ok": true
+  },
+  {
+   "name": "burnside.direct_stabilizer_counts_match_20160_over_orbit_size",
+   "ok": true
+  },
+  {
+   "name": "orbits.each_bfs_orbit_equals_full_gl4_orbit_of_rep",
+   "ok": true
+  },
+  {
+   "name": "spot.smooth_sample_n_25",
+   "ok": true
+  },
+  {
+   "name": "spot.smooth_sample_all_exact_smooth_and_no_F16_singular",
+   "ok": true
+  },
+  {
+   "name": "spot.smooth_sample_all_t_vectors_match_class_key",
+   "ok": true
+  },
+  {
+   "name": "spot.all_36_orbit_reps_exact_smooth",
+   "ok": true
+  },
+  {
+   "name": "spot.random_500_smooth_forms_exact_smooth",
+   "ok": true
+  },
+  {
+   "name": "spot.random_candidate_search_found_12",
+   "ok": true
+  },
+  {
+   "name": "spot.all_random_candidates_key_match_and_not_smooth",
+   "ok": true
+  },
+  {
+   "name": "spot.all_random_candidates_singular_witness_verified",
+   "ok": true
+  },
+  {
+   "name": "spot.all_random_candidates_exact_smooth_false",
+   "ok": true
+  },
+  {
+   "name": "spot.F8_constructed_candidates_found_2",
+   "ok": true
+  },
+  {
+   "name": "spot.F8_candidates_key_match_not_smooth_and_first_singular_at_F8",
+   "ok": true
+  },
+  {
+   "name": "spot.F2_witness_rows_count_18",
+   "ok": true
+  },
+  {
+   "name": "spot.all_18_F2_witnesses_in_smooth_with_matching_label",
+   "ok": true
+  },
+  {
+   "name": "spot.F2_witness_labels_match_classes_by_min_q_2",
+   "ok": true
+  },
+  {
+   "name": "count.322560_equals_GL4_order_times_16",
+   "ok": true
+  },
+  {
+   "name": "json.checks.fixed_space_dim_histogram_matches_mine",
+   "ok": true
+  },
+  {
+   "name": "json.checks.fixed_smooth_total_725760",
+   "ok": true
+  },
+  {
+   "name": "json.checks.fixed_smooth_total_equals_36_times_20160",
+   "ok": true
+  },
+  {
+   "name": "json.checks.sum_of_2_to_dim_2862720",
+   "ok": true
+  },
+  {
+   "name": "json.checks.total_orbits_all_forms_142",
+   "ok": true
+  },
+  {
+   "name": "json.checks.singular_form_orbits_106",
+   "ok": true
+  },
+  {
+   "name": "json.checks.burnside_number_of_orbits_36_over_1",
+   "ok": true
+  },
+  {
+   "name": "json.checks.burnside_equals_bfs_orbits",
+   "ok": true
+  },
+  {
+   "name": "json.checks.all_orbits_have_constant_class",
+   "ok": true
+  },
+  {
+   "name": "json.checks.all_masses_equal_exact_prediction",
+   "ok": true
+  },
+  {
+   "name": "json.checks.all_form_counts_equal_exact_prediction",
+   "ok": true
+  },
+  {
+   "name": "json.checks.stabilizer_counts_match_20160_over_orbit_size",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.total_forms_1048575",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.candidates_515895",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.smooth_322560",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.singular_total_193335",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.singular_at_matches_scan",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.singular_at_F2_192375_F4_0_F8_960_F16_0",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.singular_at_sums_to_singular_total",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.candidate_counts_match_scan",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.smooth_counts_match_scan_and_file",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.smooth_counts_sum_322560",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.candidate_counts_sum_515895",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.candidate_counts_ge_smooth_counts_and_diffs_sum",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.smooth_counts_equal_7_over_18_size_P2",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.smooth_counts_equal_my_orbit_forms",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.smooth_total_formula_string_present",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.smooth_count_formula_string_present",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.candidate_counts_total_matches_candidates",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.smooth_counts_total_matches_smooth",
+   "ok": true
+  },
+  {
+   "name": "json.form_enum.singular_total_equals_candidates_minus_smooth",
+   "ok": true
+  },
+  {
+   "name": "scan.smooth_equals_smooth_count_sum",
+   "ok": true
+  },
+  {
+   "name": "scan.candidates_equals_candidate_count_sum",
+   "ok": true
+  },
+  {
+   "name": "scan.singular_total_equals_candidates_minus_smooth",
+   "ok": true
+  },
+  {
+   "name": "scan.singular_at_sum_equals_singular_total",
+   "ok": true
+  },
+  {
+   "name": "scan.label_counts_equal_smooth_file_counts",
+   "ok": true
+  },
+  {
+   "name": "input.smooth_labels_distinct_count_18",
+   "ok": true
+  }
+ ]
+}

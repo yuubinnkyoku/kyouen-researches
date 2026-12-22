@@ -1,0 +1,37 @@
+{
+ "all_smooth": true,
+ "engine": "buchberger (exact unit-ideal test on the 4 affine charts)",
+ "linear_engine_sample": {
+  "n": 200,
+  "not_smooth": [],
+  "seconds": 0.7
+ },
+ "n_forms": 322560,
+ "n_not_smooth": 0,
+ "negative_controls_inconsistent_forms": [
+  {
+   "exact_smooth": false,
+   "form": 347854
+  },
+  {
+   "exact_smooth": false,
+   "form": 149274
+  },
+  {
+   "exact_smooth": false,
+   "form": 661635
+  },
+  {
+   "exact_smooth": false,
+   "form": 260939
+  },
+  {
+   "exact_smooth": false,
+   "form": 920889
+  }
+ ],
+ "not_smooth_forms": [],
+ "seconds": 167.8,
+ "source_forms": "output/f2_smooth_forms.txt",
+ "workers": 8
+}

@@ -1994,6 +1994,129 @@ class PowerMapTests(unittest.TestCase):
                     self.assertEqual(p[str(b)][p[str(a)][l]], p[str(a * b)][l])
 
 
+class F2IsoClassesTests(unittest.TestCase):
+    """Isomorphism classes of smooth cubic surfaces over F_2 (K2950)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f2_isomorphism_classes.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        cls.pc = {r["class"]: r for r in cls.d["per_class"]}
+
+    def test_counts(self):
+        self.assertEqual(self.d["n_iso_classes"], 36)
+        self.assertEqual(self.d["n_forms"], 322560)
+        self.assertEqual(sum(r["n_iso"] for r in self.d["per_class"]), 36)
+        self.assertEqual(self.d["aut_order_histogram"],
+                         {"1": 9, "2": 10, "4": 4, "5": 1, "6": 2, "12": 2,
+                          "16": 1, "18": 2, "24": 2, "48": 2, "720": 1})
+        self.assertEqual(self.pc["C20"]["n_iso"], 6)
+        self.assertEqual(self.pc["C13"]["n_iso"], 4)
+        self.assertEqual(self.pc["C16"]["aut_orders"], [720])
+
+    def test_mass_and_checks(self):
+        self.assertEqual(self.d["mass_total"], "16")
+        self.assertTrue(self.d["checks"]["all_masses_equal_exact_prediction"])
+        self.assertTrue(self.d["checks"]["all_form_counts_equal_exact_prediction"])
+        self.assertTrue(self.d["checks"]["stabilizer_counts_match_20160_over_orbit_size"])
+        self.assertTrue(self.d["checks"]["burnside_equals_bfs_orbits"])
+        self.assertEqual(self.d["checks"]["burnside_number_of_orbits"], "36/1")
+        self.assertEqual(self.d["checks"]["fixed_smooth_total"], 36 * 20160)
+
+    def test_form_enumeration(self):
+        fe = self.d["form_enumeration"]
+        self.assertEqual(fe["candidates_t_key_match"], 515895)
+        self.assertEqual(fe["smooth"], 322560)
+        self.assertEqual(fe["singular_total"], 193335)
+        self.assertEqual(fe["singular_at"],
+                         {"F2": 192375, "F4": 0, "F8": 960, "F16": 0})
+        self.assertTrue(fe["smooth_counts_equal_exact_prediction"])
+        self.assertEqual(self.d["checks"]["total_orbits_all_forms_burnside"], 142)
+        self.assertEqual(self.d["checks"]["singular_form_orbits"], 106)
+
+
+class ExactSmoothF2Tests(unittest.TestCase):
+    """Exact Buchberger smoothness check of all 322,560 q=2 smooth forms (K2951)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "exact_smooth_f2_all.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_all_smooth(self):
+        self.assertEqual(self.d["n_forms"], 322560)
+        self.assertTrue(self.d["all_smooth"])
+        self.assertEqual(self.d["n_not_smooth"], 0)
+        self.assertEqual(self.d["not_smooth_forms"], [])
+
+    def test_negative_controls(self):
+        neg = self.d["negative_controls_inconsistent_forms"]
+        self.assertEqual(len(neg), 5)
+        self.assertTrue(all(x["exact_smooth"] is False for x in neg))
+        self.assertEqual(self.d["linear_engine_sample"]["not_smooth"], [])
+
+
+class VerifyF2IsoTests(unittest.TestCase):
+    """Independent verification output for the q=2 isomorphism-class census."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "verify_f2_iso.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_checks(self):
+        self.assertTrue(self.d["summary"]["all_checks_passed"])
+        self.assertEqual(self.d["summary"]["n_failed"], 0)
+        self.assertEqual(self.d["orbits"]["n_orbits"], 36)
+        self.assertTrue(self.d["orbits"]["multiset_equal_json"])
+
+    def test_mass_and_burnside(self):
+        self.assertTrue(self.d["mass"]["all_classes_mass_ok"])
+        self.assertTrue(self.d["burnside"]["burnside_equals_bfs_orbits"])
+        self.assertEqual(self.d["burnside"]["burnside_orbits"], "36/1")
+        self.assertTrue(self.d["burnside"]["direct_stabilizers_match_orbit_sizes"])
+
+
+class F2AutStructureTests(unittest.TestCase):
+    """Automorphism-group structures of the 36 q=2 classes (K2950)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f2_iso_aut_structures.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_checks(self):
+        self.assertEqual(self.d["n_orbits"], 36)
+        self.assertTrue(self.d["checks"]["all_36_orbits_processed"])
+        self.assertTrue(self.d["checks"]["all_stabilizer_counts_match_aut_order"])
+        self.assertEqual(self.d["checks"]["mass_sum_inverse_aut_orders"], "16/1")
+
+    def test_aut720(self):
+        r = self.d["rep_720_polynomial"]
+        self.assertEqual(r["rep"], 66880)
+        self.assertEqual(r["class"], "C16")
+        self.assertEqual(r["orbit_size"], 28)
+        self.assertEqual(r["f2_point_count"], 15)
+        self.assertTrue(r["matches_S6_element_order_distribution"])
+        self.assertEqual(r["polynomial"],
+                         "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3")
+        v = r["degree3_forms_vanishing_on_all_15_f2_points"]
+        self.assertEqual(v["dimension"], 6)
+        self.assertEqual(v["nonzero_forms"], 63)
+        self.assertEqual(v["smooth_forms"], 28)
+
+    def test_summary(self):
+        sm = {s["aut_order"]: s for s in self.d["summary_by_aut_order"]}
+        self.assertEqual(sm[720]["tentative_groups"], ["S6"])
+        self.assertEqual(sm[48]["count"], 2)
+        self.assertEqual(sm[24]["count"], 2)
+        self.assertEqual(sm[1]["count"], 9)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

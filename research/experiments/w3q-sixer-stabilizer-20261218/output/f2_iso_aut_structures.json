@@ -1,0 +1,2039 @@
+{
+ "checks": {
+  "all_36_orbits_processed": true,
+  "all_abelianization_factor_products_equal_quotient_order": true,
+  "all_derived_subgroup_orders_divide_aut_order": true,
+  "all_element_order_distributions_sum_to_aut_order": true,
+  "all_stabilizer_counts_match_aut_order": true,
+  "all_stabilizers_defined_as_point_stabilizers": true,
+  "mass_equals_16": true,
+  "mass_sum_inverse_aut_orders": "16/1",
+  "rep720_center_order_equals_1": true,
+  "rep720_class_sizes_equal_S6": true,
+  "rep720_derived_subgroup_distribution_equals_A6": true,
+  "rep720_element_order_distribution_equals_S6": true,
+  "rep720_f2_point_count_is_15": true,
+  "rep720_n_conjugacy_classes_equals_11": true,
+  "rep720_polynomial_equals_expected": true,
+  "sum_of_orbit_sizes": 322560,
+  "sum_of_orbit_sizes_equals_322560": true
+ },
+ "definitions": {
+  "abelianization_structure": "H/H' as a product of cyclic groups (invariant factors ascending divisibility)",
+  "center_order": "|Z(H)|",
+  "cyclic": "H has an element of order |H| (equivalently H is cyclic)",
+  "derived_subgroup_order": "|H'|, H' = [H,H]",
+  "element_order_distribution": "counts of elements of H by matrix order in GL_4(F_2); key = order, includes order 1",
+  "exponent": "lcm of the orders of all elements of H",
+  "identified_tentative": "tentative abstract isomorphism type derived from the computed invariants and matching standard-group element-order distributions; see notes",
+  "is_2_group": "|H| is a power of 2",
+  "n_involutions": "number of elements of order 2"
+ },
+ "group": "GL_4(F_2) = PGL_4(F_2), order 20160",
+ "method": "H = Stab_{GL4(F2)}(rep) computed by testing all 20160 matrices on each representative; invariants computed directly from the matrix group H. Identifications are tentative invariant matches, not formal proofs.",
+ "n_orbits": 36,
+ "q": 2,
+ "reference_distributions": {
+  "A6": {
+   "1": 1,
+   "2": 45,
+   "3": 80,
+   "4": 90,
+   "5": 144
+  },
+  "S6": {
+   "1": 1,
+   "2": 75,
+   "3": 80,
+   "4": 180,
+   "5": 144,
+   "6": 240
+  },
+  "note": "S6 order-4 count is 180 = 90 four-cycles + 90 (4,2)-cycles; the 4:90 figure sometimes quoted counts only 4-cycles."
+ },
+ "rep_720_polynomial": {
+  "aut_order": 720,
+  "class": "C16",
+  "coefficient_vector": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "degree3_forms_vanishing_on_all_15_f2_points": {
+   "dimension": 6,
+   "nonzero_forms": 63,
+   "smooth_forms": 28,
+   "smooth_forms_are_exactly_the_aut720_orbit": true
+  },
+  "f2_point_count": 15,
+  "matches_S6_element_order_distribution": true,
+  "n_terms": 4,
+  "note": "rep 66880 = x0^2 x3 + x0 x3^2 + x1^2 x2 + x1 x2^2 (4 terms); #X(F_2)=15, i.e. it passes through all 15 points of PG(3,2), consistent with class C16 trace t1=5 since #X(F_2)=1+q^2+q*t1. The degree-3 forms vanishing on all 15 F_2-points form a 6-dimensional F_2-space (63 nonzero forms); its 28 smooth elements are exactly this orbit.",
+  "orbit_size": 28,
+  "pg3_f2_point_count": 15,
+  "polynomial": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
+  "rep": 66880,
+  "terms": [
+   "x1 x2^2",
+   "x1^2 x2",
+   "x0 x3^2",
+   "x0^2 x3"
+  ],
+  "vanishes_on_all_15_pg3_f2_points": true,
+  "zero_point_examples": [
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    1
+   ]
+  ]
+ },
+ "rows": [
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    3
+   ],
+   "abelianization_order": 3,
+   "abelianization_structure": "C3",
+   "aut_order": 24,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C11",
+   "conjugacy_class_sizes": [
+    6,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "Q8",
+   "derived_subgroup_order": 8,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "4": 6
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "3": 8,
+    "4": 6,
+    "6": 8
+   },
+   "exponent": 12,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "SL(2,3) = Q8 : C3 (binary tetrahedral group)",
+   "is_2_group": false,
+   "n_conjugacy_classes": 7,
+   "n_involutions": 1,
+   "notes": "dist {1:1,2:1,3:8,4:6,6:8}, center C2, derived Q8, 7 classes; unique order-24 group with derived Q8; derived subgroup order 8 = Q8; center order 2 (orders {1: 1, 2: 1}); abelianization C3; 7 conjugacy classes (sizes [6, 4, 4, 4, 4, 1, 1]); involutions 1.",
+   "orbit_size": 840,
+   "rep": 67195
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    3
+   ],
+   "abelianization_order": 3,
+   "abelianization_structure": "C3",
+   "aut_order": 24,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C12",
+   "conjugacy_class_sizes": [
+    6,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "Q8",
+   "derived_subgroup_order": 8,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "4": 6
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "3": 8,
+    "4": 6,
+    "6": 8
+   },
+   "exponent": 12,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "SL(2,3) = Q8 : C3 (binary tetrahedral group)",
+   "is_2_group": false,
+   "n_conjugacy_classes": 7,
+   "n_involutions": 1,
+   "notes": "dist {1:1,2:1,3:8,4:6,6:8}, center C2, derived Q8, 7 classes; unique order-24 group with derived Q8; derived subgroup order 8 = Q8; center order 2 (orders {1: 1, 2: 1}); abelianization C3; 7 conjugacy classes (sizes [6, 4, 4, 4, 4, 1, 1]); involutions 1.",
+   "orbit_size": 840,
+   "rep": 67194
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C13",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 70178
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C13",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 68185
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C13",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 68189
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    4
+   ],
+   "abelianization_order": 4,
+   "abelianization_structure": "C4",
+   "aut_order": 4,
+   "center_order": 4,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "4": 2
+   },
+   "class": "C13",
+   "conjugacy_class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "4": 2
+   },
+   "exponent": 4,
+   "identification_status": "exact",
+   "identified_tentative": "C4",
+   "is_2_group": true,
+   "n_conjugacy_classes": 4,
+   "n_involutions": 1,
+   "notes": "element of order 4 present; cyclic; derived subgroup order 1 = C1; center order 4 (orders {1: 1, 2: 1, 4: 2}); abelianization C4; 4 conjugacy classes (sizes [1, 1, 1, 1]); involutions 1.",
+   "orbit_size": 5040,
+   "rep": 67176
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C14",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 70193
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C14",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 72226
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C15",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 69936
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C15",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 73248
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 720,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C16",
+   "conjugacy_class_sizes": [
+    144,
+    120,
+    120,
+    90,
+    90,
+    45,
+    40,
+    40,
+    15,
+    15,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "A6",
+   "derived_subgroup_order": 360,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "2": 45,
+    "3": 80,
+    "4": 90,
+    "5": 144
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 75,
+    "3": 80,
+    "4": 180,
+    "5": 144,
+    "6": 240
+   },
+   "exponent": 60,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "S6",
+   "is_2_group": false,
+   "n_conjugacy_classes": 11,
+   "n_involutions": 75,
+   "notes": "element-order distribution equals S6 exactly {1:1,2:75,3:80,4:180,5:144,6:240} (order-4 count 180 = 90 4-cycles + 90 (4,2)-cycles), center 1, derived A6 (order 360, A6 distribution), 11 classes with S6 class sizes; derived subgroup order 360 = A6; center order 1 (orders {1: 1}); abelianization C2; 11 conjugacy classes (sizes [144, 120, 120, 90, 90, 45, 40, 40, 15, 15, 1]); involutions 75.",
+   "orbit_size": 28,
+   "rep": 66880
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    2,
+    2
+   ],
+   "abelianization_order": 4,
+   "abelianization_structure": "C2 x C2",
+   "aut_order": 48,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C17",
+   "conjugacy_class_sizes": [
+    8,
+    8,
+    6,
+    6,
+    6,
+    6,
+    3,
+    3,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "A4",
+   "derived_subgroup_order": 12,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "2": 3,
+    "3": 8
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 19,
+    "3": 8,
+    "4": 12,
+    "6": 8
+   },
+   "exponent": 12,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "C2 x S4",
+   "is_2_group": false,
+   "n_conjugacy_classes": 10,
+   "n_involutions": 19,
+   "notes": "dist {1:1,2:19,3:8,4:12,6:8}, center C2, derived A4, abelianization C2 x C2, 10 classes; equals C2 x S4; derived subgroup order 12 = A4; center order 2 (orders {1: 1, 2: 1}); abelianization C2 x C2; 10 conjugacy classes (sizes [8, 8, 6, 6, 6, 6, 3, 3, 1, 1]); involutions 19.",
+   "orbit_size": 420,
+   "rep": 66881
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C18",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 67920
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    2,
+    4
+   ],
+   "abelianization_order": 8,
+   "abelianization_structure": "C2 x C4",
+   "aut_order": 16,
+   "center_order": 4,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 3
+   },
+   "class": "C18",
+   "conjugacy_class_sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "C2",
+   "derived_subgroup_order": 2,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 7,
+    "4": 8
+   },
+   "exponent": 4,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "(C4 x C2) : C2  [a^4=b^2=c^2=1, c a c = a b, c b c = b]",
+   "is_2_group": true,
+   "n_conjugacy_classes": 10,
+   "n_involutions": 7,
+   "notes": "dist {1:1,2:7,4:8}, center C2^2, derived C2, abelianization C4 x C2, 10 classes; unique group of order 16 with these invariants; derived subgroup order 2 = C2; center order 4 (orders {1: 1, 2: 3}); abelianization C2 x C4; 10 conjugacy classes (sizes [2, 2, 2, 2, 2, 2, 1, 1, 1, 1]); involutions 7.",
+   "orbit_size": 1260,
+   "rep": 66882
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    4
+   ],
+   "abelianization_order": 4,
+   "abelianization_structure": "C4",
+   "aut_order": 48,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C19",
+   "conjugacy_class_sizes": [
+    8,
+    8,
+    6,
+    6,
+    6,
+    6,
+    3,
+    3,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "A4",
+   "derived_subgroup_order": 12,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "2": 3,
+    "3": 8
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 7,
+    "3": 8,
+    "4": 24,
+    "6": 8
+   },
+   "exponent": 12,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "A4 : C4 (outer action of C4 on A4)",
+   "is_2_group": false,
+   "n_conjugacy_classes": 10,
+   "n_involutions": 7,
+   "notes": "dist {1:1,2:7,3:8,4:24,6:8}, center C2, derived A4, abelianization C4, 10 classes; central extension of S4 by C2 with G'=A4, not C2 x S4; derived subgroup order 12 = A4; center order 2 (orders {1: 1, 2: 1}); abelianization C4; 10 conjugacy classes (sizes [8, 8, 6, 6, 6, 6, 3, 3, 1, 1]); involutions 7.",
+   "orbit_size": 420,
+   "rep": 66891
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C20",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 70192
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C20",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 78091
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C20",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 67928
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C20",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 68105
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C20",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 68109
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    4
+   ],
+   "abelianization_order": 4,
+   "abelianization_structure": "C4",
+   "aut_order": 4,
+   "center_order": 4,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "4": 2
+   },
+   "class": "C20",
+   "conjugacy_class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "4": 2
+   },
+   "exponent": 4,
+   "identification_status": "exact",
+   "identified_tentative": "C4",
+   "is_2_group": true,
+   "n_conjugacy_classes": 4,
+   "n_involutions": 1,
+   "notes": "element of order 4 present; cyclic; derived subgroup order 1 = C1; center order 4 (orders {1: 1, 2: 1, 4: 2}); abelianization C4; 4 conjugacy classes (sizes [1, 1, 1, 1]); involutions 1.",
+   "orbit_size": 5040,
+   "rep": 66904
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    6
+   ],
+   "abelianization_order": 6,
+   "abelianization_structure": "C6",
+   "aut_order": 18,
+   "center_order": 3,
+   "center_order_distribution": {
+    "1": 1,
+    "3": 2
+   },
+   "class": "C21",
+   "conjugacy_class_sizes": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "C3",
+   "derived_subgroup_order": 3,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "3": 2
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 3,
+    "3": 8,
+    "6": 6
+   },
+   "exponent": 6,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "C3 x S3 (= S3 x C3)",
+   "is_2_group": false,
+   "n_conjugacy_classes": 9,
+   "n_involutions": 3,
+   "notes": "dist {1:1,2:3,3:8,6:6}, center C3, derived C3, 9 classes; matches C3 x S3 and no other order-18 group; derived subgroup order 3 = C3; center order 3 (orders {1: 1, 3: 2}); abelianization C6; 9 conjugacy classes (sizes [3, 3, 3, 2, 2, 2, 1, 1, 1]); involutions 3.",
+   "orbit_size": 1120,
+   "rep": 69968
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C22",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 68173
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    6
+   ],
+   "abelianization_order": 6,
+   "abelianization_structure": "C6",
+   "aut_order": 18,
+   "center_order": 3,
+   "center_order_distribution": {
+    "1": 1,
+    "3": 2
+   },
+   "class": "C22",
+   "conjugacy_class_sizes": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "C3",
+   "derived_subgroup_order": 3,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "3": 2
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 3,
+    "3": 8,
+    "6": 6
+   },
+   "exponent": 6,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "C3 x S3 (= S3 x C3)",
+   "is_2_group": false,
+   "n_conjugacy_classes": 9,
+   "n_involutions": 3,
+   "notes": "dist {1:1,2:3,3:8,6:6}, center C3, derived C3, 9 classes; matches C3 x S3 and no other order-18 group; derived subgroup order 3 = C3; center order 3 (orders {1: 1, 3: 2}); abelianization C6; 9 conjugacy classes (sizes [3, 3, 3, 2, 2, 2, 1, 1, 1]); involutions 3.",
+   "orbit_size": 1120,
+   "rep": 67144
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C23",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 68169
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    6
+   ],
+   "abelianization_order": 6,
+   "abelianization_structure": "C6",
+   "aut_order": 6,
+   "center_order": 6,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "6": 2
+   },
+   "class": "C23",
+   "conjugacy_class_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "6": 2
+   },
+   "exponent": 6,
+   "identification_status": "exact",
+   "identified_tentative": "C6",
+   "is_2_group": false,
+   "n_conjugacy_classes": 6,
+   "n_involutions": 1,
+   "notes": "abelian, element of order 6; unique cyclic group of order 6; derived subgroup order 1 = C1; center order 6 (orders {1: 1, 2: 1, 3: 2, 6: 2}); abelianization C6; 6 conjugacy classes (sizes [1, 1, 1, 1, 1, 1]); involutions 1.",
+   "orbit_size": 3360,
+   "rep": 67145
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C24",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 70179
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    6
+   ],
+   "abelianization_order": 6,
+   "abelianization_structure": "C6",
+   "aut_order": 6,
+   "center_order": 6,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "6": 2
+   },
+   "class": "C24",
+   "conjugacy_class_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "6": 2
+   },
+   "exponent": 6,
+   "identification_status": "exact",
+   "identified_tentative": "C6",
+   "is_2_group": false,
+   "n_conjugacy_classes": 6,
+   "n_involutions": 1,
+   "notes": "abelian, element of order 6; unique cyclic group of order 6; derived subgroup order 1 = C1; center order 6 (orders {1: 1, 2: 1, 3: 2, 6: 2}); abelianization C6; 6 conjugacy classes (sizes [1, 1, 1, 1, 1, 1]); involutions 1.",
+   "orbit_size": 3360,
+   "rep": 69969
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [],
+   "abelianization_order": 1,
+   "abelianization_structure": "C1",
+   "aut_order": 1,
+   "center_order": 1,
+   "center_order_distribution": {
+    "1": 1
+   },
+   "class": "C25",
+   "conjugacy_class_sizes": [
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1
+   },
+   "exponent": 1,
+   "identification_status": "exact",
+   "identified_tentative": "C1 (trivial group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 1,
+   "n_involutions": 0,
+   "notes": "unique group of order 1; derived subgroup order 1 = C1; center order 1 (orders {1: 1}); abelianization C1; 1 conjugacy classes (sizes [1]); involutions 0.",
+   "orbit_size": 20160,
+   "rep": 73250
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    5
+   ],
+   "abelianization_order": 5,
+   "abelianization_structure": "C5",
+   "aut_order": 5,
+   "center_order": 5,
+   "center_order_distribution": {
+    "1": 1,
+    "5": 4
+   },
+   "class": "C25",
+   "conjugacy_class_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "5": 4
+   },
+   "exponent": 5,
+   "identification_status": "exact",
+   "identified_tentative": "C5",
+   "is_2_group": false,
+   "n_conjugacy_classes": 5,
+   "n_involutions": 0,
+   "notes": "unique group of order 5; derived subgroup order 1 = C1; center order 5 (orders {1: 1, 5: 4}); abelianization C5; 5 conjugacy classes (sizes [1, 1, 1, 1, 1]); involutions 0.",
+   "orbit_size": 4032,
+   "rep": 70162
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    2,
+    2
+   ],
+   "abelianization_order": 4,
+   "abelianization_structure": "C2 x C2",
+   "aut_order": 12,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C6",
+   "conjugacy_class_sizes": [
+    3,
+    3,
+    2,
+    2,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "C3",
+   "derived_subgroup_order": 3,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "3": 2
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 7,
+    "3": 2,
+    "6": 2
+   },
+   "exponent": 6,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "D12 = C2 x S3 (dihedral group of order 12)",
+   "is_2_group": false,
+   "n_conjugacy_classes": 6,
+   "n_involutions": 7,
+   "notes": "dist {1:1,2:7,3:2,6:2}, non-abelian, center 2, derived C3, 6 classes: only D12 among the order-12 groups (C12, C6xC2 abelian; A4 no order-6 elements; Dic3 has order-4 elements); derived subgroup order 3 = C3; center order 2 (orders {1: 1, 2: 1}); abelianization C2 x C2; 6 conjugacy classes (sizes [3, 3, 2, 2, 1, 1]); involutions 7.",
+   "orbit_size": 1680,
+   "rep": 66912
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C7",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 68121
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2,
+    2
+   ],
+   "abelianization_order": 4,
+   "abelianization_structure": "C2 x C2",
+   "aut_order": 4,
+   "center_order": 4,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 3
+   },
+   "class": "C7",
+   "conjugacy_class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 3
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2 x C2 (Klein four-group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 4,
+   "n_involutions": 3,
+   "notes": "3 involutions; exponent 2; derived subgroup order 1 = C1; center order 4 (orders {1: 1, 2: 3}); abelianization C2 x C2; 4 conjugacy classes (sizes [1, 1, 1, 1]); involutions 3.",
+   "orbit_size": 5040,
+   "rep": 66920
+  },
+  {
+   "abelian": false,
+   "abelianization_invariant_factors": [
+    2,
+    2
+   ],
+   "abelianization_order": 4,
+   "abelianization_structure": "C2 x C2",
+   "aut_order": 12,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C7",
+   "conjugacy_class_sizes": [
+    3,
+    3,
+    2,
+    2,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "C3",
+   "derived_subgroup_order": 3,
+   "derived_subgroup_order_distribution": {
+    "1": 1,
+    "3": 2
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 7,
+    "3": 2,
+    "6": 2
+   },
+   "exponent": 6,
+   "identification_status": "tentative_invariant_match",
+   "identified_tentative": "D12 = C2 x S3 (dihedral group of order 12)",
+   "is_2_group": false,
+   "n_conjugacy_classes": 6,
+   "n_involutions": 7,
+   "notes": "dist {1:1,2:7,3:2,6:2}, non-abelian, center 2, derived C3, 6 classes: only D12 among the order-12 groups (C12, C6xC2 abelian; A4 no order-6 elements; Dic3 has order-4 elements); derived subgroup order 3 = C3; center order 2 (orders {1: 1, 2: 1}); abelianization C2 x C2; 6 conjugacy classes (sizes [3, 3, 2, 2, 1, 1]); involutions 7.",
+   "orbit_size": 1680,
+   "rep": 66913
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2
+   ],
+   "abelianization_order": 2,
+   "abelianization_structure": "C2",
+   "aut_order": 2,
+   "center_order": 2,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "class": "C8",
+   "conjugacy_class_sizes": [
+    1,
+    1
+   ],
+   "cyclic": true,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2",
+   "is_2_group": true,
+   "n_conjugacy_classes": 2,
+   "n_involutions": 1,
+   "notes": "unique group of order 2; derived subgroup order 1 = C1; center order 2 (orders {1: 1, 2: 1}); abelianization C2; 2 conjugacy classes (sizes [1, 1]); involutions 1.",
+   "orbit_size": 10080,
+   "rep": 68125
+  },
+  {
+   "abelian": true,
+   "abelianization_invariant_factors": [
+    2,
+    2
+   ],
+   "abelianization_order": 4,
+   "abelianization_structure": "C2 x C2",
+   "aut_order": 4,
+   "center_order": 4,
+   "center_order_distribution": {
+    "1": 1,
+    "2": 3
+   },
+   "class": "C8",
+   "conjugacy_class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "cyclic": false,
+   "derived_subgroup_identified_tentative": "C1",
+   "derived_subgroup_order": 1,
+   "derived_subgroup_order_distribution": {
+    "1": 1
+   },
+   "element_order_distribution": {
+    "1": 1,
+    "2": 3
+   },
+   "exponent": 2,
+   "identification_status": "exact",
+   "identified_tentative": "C2 x C2 (Klein four-group)",
+   "is_2_group": true,
+   "n_conjugacy_classes": 4,
+   "n_involutions": 3,
+   "notes": "3 involutions; exponent 2; derived subgroup order 1 = C1; center order 4 (orders {1: 1, 2: 3}); abelianization C2 x C2; 4 conjugacy classes (sizes [1, 1, 1, 1]); involutions 3.",
+   "orbit_size": 5040,
+   "rep": 66921
+  }
+ ],
+ "runtime_seconds": 8.45,
+ "source": "output/f2_isomorphism_classes.json",
+ "summary_by_aut_order": [
+  {
+   "aut_order": 720,
+   "breakdown": [
+    {
+     "center_order": 1,
+     "classes": [
+      "C16"
+     ],
+     "count": 1,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 75,
+      "3": 80,
+      "4": 180,
+      "5": 144,
+      "6": 240
+     },
+     "identification_status": "tentative_invariant_match",
+     "reps": [
+      66880
+     ],
+     "tentative_group": "S6"
+    }
+   ],
+   "count": 1,
+   "reps": [
+    66880
+   ],
+   "tentative_groups": [
+    "S6"
+   ]
+  },
+  {
+   "aut_order": 48,
+   "breakdown": [
+    {
+     "center_order": 2,
+     "classes": [
+      "C17"
+     ],
+     "count": 1,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 19,
+      "3": 8,
+      "4": 12,
+      "6": 8
+     },
+     "identification_status": "tentative_invariant_match",
+     "reps": [
+      66881
+     ],
+     "tentative_group": "C2 x S4"
+    },
+    {
+     "center_order": 2,
+     "classes": [
+      "C19"
+     ],
+     "count": 1,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 7,
+      "3": 8,
+      "4": 24,
+      "6": 8
+     },
+     "identification_status": "tentative_invariant_match",
+     "reps": [
+      66891
+     ],
+     "tentative_group": "A4 : C4 (outer action of C4 on A4)"
+    }
+   ],
+   "count": 2,
+   "reps": [
+    66881,
+    66891
+   ],
+   "tentative_groups": [
+    "C2 x S4",
+    "A4 : C4 (outer action of C4 on A4)"
+   ]
+  },
+  {
+   "aut_order": 24,
+   "breakdown": [
+    {
+     "center_order": 2,
+     "classes": [
+      "C11",
+      "C12"
+     ],
+     "count": 2,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 1,
+      "3": 8,
+      "4": 6,
+      "6": 8
+     },
+     "identification_status": "tentative_invariant_match",
+     "reps": [
+      67194,
+      67195
+     ],
+     "tentative_group": "SL(2,3) = Q8 : C3 (binary tetrahedral group)"
+    }
+   ],
+   "count": 2,
+   "reps": [
+    67194,
+    67195
+   ],
+   "tentative_groups": [
+    "SL(2,3) = Q8 : C3 (binary tetrahedral group)"
+   ]
+  },
+  {
+   "aut_order": 18,
+   "breakdown": [
+    {
+     "center_order": 3,
+     "classes": [
+      "C21",
+      "C22"
+     ],
+     "count": 2,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 3,
+      "3": 8,
+      "6": 6
+     },
+     "identification_status": "tentative_invariant_match",
+     "reps": [
+      67144,
+      69968
+     ],
+     "tentative_group": "C3 x S3 (= S3 x C3)"
+    }
+   ],
+   "count": 2,
+   "reps": [
+    67144,
+    69968
+   ],
+   "tentative_groups": [
+    "C3 x S3 (= S3 x C3)"
+   ]
+  },
+  {
+   "aut_order": 16,
+   "breakdown": [
+    {
+     "center_order": 4,
+     "classes": [
+      "C18"
+     ],
+     "count": 1,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 7,
+      "4": 8
+     },
+     "identification_status": "tentative_invariant_match",
+     "reps": [
+      66882
+     ],
+     "tentative_group": "(C4 x C2) : C2  [a^4=b^2=c^2=1, c a c = a b, c b c = b]"
+    }
+   ],
+   "count": 1,
+   "reps": [
+    66882
+   ],
+   "tentative_groups": [
+    "(C4 x C2) : C2  [a^4=b^2=c^2=1, c a c = a b, c b c = b]"
+   ]
+  },
+  {
+   "aut_order": 12,
+   "breakdown": [
+    {
+     "center_order": 2,
+     "classes": [
+      "C6",
+      "C7"
+     ],
+     "count": 2,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+     },
+     "identification_status": "tentative_invariant_match",
+     "reps": [
+      66912,
+      66913
+     ],
+     "tentative_group": "D12 = C2 x S3 (dihedral group of order 12)"
+    }
+   ],
+   "count": 2,
+   "reps": [
+    66912,
+    66913
+   ],
+   "tentative_groups": [
+    "D12 = C2 x S3 (dihedral group of order 12)"
+   ]
+  },
+  {
+   "aut_order": 6,
+   "breakdown": [
+    {
+     "center_order": 6,
+     "classes": [
+      "C23",
+      "C24"
+     ],
+     "count": 2,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "6": 2
+     },
+     "identification_status": "exact",
+     "reps": [
+      67145,
+      69969
+     ],
+     "tentative_group": "C6"
+    }
+   ],
+   "count": 2,
+   "reps": [
+    67145,
+    69969
+   ],
+   "tentative_groups": [
+    "C6"
+   ]
+  },
+  {
+   "aut_order": 5,
+   "breakdown": [
+    {
+     "center_order": 5,
+     "classes": [
+      "C25"
+     ],
+     "count": 1,
+     "element_order_distribution": {
+      "1": 1,
+      "5": 4
+     },
+     "identification_status": "exact",
+     "reps": [
+      70162
+     ],
+     "tentative_group": "C5"
+    }
+   ],
+   "count": 1,
+   "reps": [
+    70162
+   ],
+   "tentative_groups": [
+    "C5"
+   ]
+  },
+  {
+   "aut_order": 4,
+   "breakdown": [
+    {
+     "center_order": 4,
+     "classes": [
+      "C13",
+      "C20"
+     ],
+     "count": 2,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 1,
+      "4": 2
+     },
+     "identification_status": "exact",
+     "reps": [
+      66904,
+      67176
+     ],
+     "tentative_group": "C4"
+    },
+    {
+     "center_order": 4,
+     "classes": [
+      "C7",
+      "C8"
+     ],
+     "count": 2,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 3
+     },
+     "identification_status": "exact",
+     "reps": [
+      66920,
+      66921
+     ],
+     "tentative_group": "C2 x C2 (Klein four-group)"
+    }
+   ],
+   "count": 4,
+   "reps": [
+    66904,
+    66920,
+    66921,
+    67176
+   ],
+   "tentative_groups": [
+    "C4",
+    "C2 x C2 (Klein four-group)"
+   ]
+  },
+  {
+   "aut_order": 2,
+   "breakdown": [
+    {
+     "center_order": 2,
+     "classes": [
+      "C13",
+      "C13",
+      "C18",
+      "C20",
+      "C20",
+      "C20",
+      "C22",
+      "C23",
+      "C7",
+      "C8"
+     ],
+     "count": 10,
+     "element_order_distribution": {
+      "1": 1,
+      "2": 1
+     },
+     "identification_status": "exact",
+     "reps": [
+      67920,
+      67928,
+      68105,
+      68109,
+      68121,
+      68125,
+      68169,
+      68173,
+      68185,
+      68189
+     ],
+     "tentative_group": "C2"
+    }
+   ],
+   "count": 10,
+   "reps": [
+    67920,
+    67928,
+    68105,
+    68109,
+    68121,
+    68125,
+    68169,
+    68173,
+    68185,
+    68189
+   ],
+   "tentative_groups": [
+    "C2"
+   ]
+  },
+  {
+   "aut_order": 1,
+   "breakdown": [
+    {
+     "center_order": 1,
+     "classes": [
+      "C13",
+      "C14",
+      "C14",
+      "C15",
+      "C15",
+      "C20",
+      "C20",
+      "C24",
+      "C25"
+     ],
+     "count": 9,
+     "element_order_distribution": {
+      "1": 1
+     },
+     "identification_status": "exact",
+     "reps": [
+      69936,
+      70178,
+      70179,
+      70192,
+      70193,
+      72226,
+      73248,
+      73250,
+      78091
+     ],
+     "tentative_group": "C1 (trivial group)"
+    }
+   ],
+   "count": 9,
+   "reps": [
+    69936,
+    70178,
+    70179,
+    70192,
+    70193,
+    72226,
+    73248,
+    73250,
+    78091
+   ],
+   "tentative_groups": [
+    "C1 (trivial group)"
+   ]
+  }
+ ],
+ "title": "Abstract automorphism groups of smooth cubic surfaces over F_2"
+}

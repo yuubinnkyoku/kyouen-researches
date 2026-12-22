@@ -2038,6 +2038,180 @@ def gate_class_power_map():
             "A2_square_image": bc["2->4"]["image"]}
 
 
+def gate_f2_iso_classes():
+    """Isomorphism classes of smooth cubic surfaces over F_2 (K2950)."""
+    import json
+    with open(os.path.join(OUT, "f2_isomorphism_classes.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    fe = d["form_enumeration"]
+    pcs = {r["class"]: r for r in d["per_class"]}
+    gate("ISO2/36_isomorphism_classes_of_smooth_cubics_over_F2",
+         d["n_iso_classes"] == 36 and d["n_forms"] == 322560
+         and d["group_order"] == 20160,
+         [d["n_iso_classes"], d["n_forms"]])
+    gate("ISO2/aut_order_histogram",
+         d["aut_order_histogram"] == {"1": 9, "2": 10, "4": 4, "5": 1, "6": 2,
+                                       "12": 2, "16": 1, "18": 2, "24": 2,
+                                       "48": 2, "720": 1},
+         d["aut_order_histogram"])
+    gate("ISO2/mass_formula_all_classes_total_16",
+         d["mass_total"] == "16" and ch["all_masses_equal_exact_prediction"] is True
+         and ch["all_form_counts_equal_exact_prediction"] is True,
+         d["mass_total"])
+    gate("ISO2/stabilizer_and_burnside_checks",
+         ch["stabilizer_counts_match_20160_over_orbit_size"] is True
+         and ch["burnside_equals_bfs_orbits"] is True
+         and ch["burnside_number_of_orbits"] == "36/1"
+         and ch["fixed_smooth_total"] == 36 * 20160,
+         [ch["burnside_number_of_orbits"], ch["fixed_smooth_total"]])
+    gate("ISO2/per_class_isomorphism_counts",
+         pcs["C20"]["n_iso"] == 6 and pcs["C13"]["n_iso"] == 4
+         and pcs["C7"]["n_iso"] == 3 and pcs["C16"]["n_iso"] == 1
+         and sum(r["n_iso"] for r in d["per_class"]) == 36,
+         {k: pcs[k]["n_iso"] for k in ("C7", "C13", "C20")})
+    gate("ISO2/unique_aut720_orbit_is_C16",
+         pcs["C16"]["aut_orders"] == [720] and pcs["C16"]["n_iso"] == 1,
+         pcs["C16"]["aut_orders"])
+    gate("ISO2/form_enumeration_candidates_515895_smooth_322560",
+         fe["total_forms"] == 1048575 and fe["candidates_t_key_match"] == 515895
+         and fe["smooth"] == 322560
+         and fe["singular_total"] == 193335
+         and fe["singular_at"] == {"F2": 192375, "F4": 0, "F8": 960, "F16": 0}
+         and fe["smooth_counts_equal_exact_prediction"] is True,
+         [fe["candidates_t_key_match"], fe["smooth"]])
+    gate("ISO2/all_forms_orbits_142_smooth_36_singular_106",
+         ch["total_orbits_all_forms_burnside"] == 142
+         and ch["singular_form_orbits"] == 106
+         and ch["sum_of_2_to_dim"] == 2862720,
+         [ch["total_orbits_all_forms_burnside"], ch["singular_form_orbits"]])
+    with open(os.path.join(OUT, "minimal_field_witnesses.json"), encoding="utf-8") as fh:
+        mw = json.load(fh)["rows"]
+    smooth = {}
+    with open(os.path.join(OUT, "f2_smooth_forms.txt"), encoding="utf-8") as fh:
+        for line in fh:
+            a, b = line.split()
+            smooth[int(a)] = b
+    bad = 0
+    for r in mw:
+        if r["field"] == 2:
+            c = sum(1 << i for i, co in enumerate(r["coefficients"]) if co)
+            if smooth.get(c) != r["label"]:
+                bad += 1
+    gate("ISO2/all_18_F2_witnesses_in_smooth_set_with_label", bad == 0, bad)
+    gate("ISO2/rational_lines_and_forms_consistency",
+         all(r["forms"] == r["forms_predicted"] for r in d["per_class"])
+         and pcs["C16"]["rational_lines"] == 15
+         and pcs["C1"]["rational_lines"] == 27,
+         "ok")
+    return {"n_iso_classes": d["n_iso_classes"],
+            "aut_histogram": d["aut_order_histogram"],
+            "total_orbits_all_forms": ch["total_orbits_all_forms_burnside"]}
+
+
+def gate_exact_smooth_f2():
+    """Exact Buchberger smoothness check of all 322,560 q=2 smooth forms (K2951)."""
+    import json
+    with open(os.path.join(OUT, "exact_smooth_f2_all.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gate("EXSMOOTH2F/all_322560_forms_smooth_by_Buchberger",
+         d["n_forms"] == 322560 and d["all_smooth"] is True
+         and d["n_not_smooth"] == 0 and d["not_smooth_forms"] == [],
+         [d["n_forms"], d["n_not_smooth"]])
+    gate("EXSMOOTH2F/linear_engine_sample_200_all_smooth",
+         d["linear_engine_sample"]["n"] == 200
+         and d["linear_engine_sample"]["not_smooth"] == [],
+         [d["linear_engine_sample"]["n"],
+          len(d["linear_engine_sample"]["not_smooth"])])
+    gate("EXSMOOTH2F/inconsistent_negative_controls_all_not_smooth",
+         len(d["negative_controls_inconsistent_forms"]) == 5
+         and all(x["exact_smooth"] is False
+                 for x in d["negative_controls_inconsistent_forms"]),
+         [x["exact_smooth"] for x in d["negative_controls_inconsistent_forms"]])
+    return {"n_forms": d["n_forms"], "all_smooth": d["all_smooth"],
+            "seconds": d["seconds"]}
+
+
+def gate_verify_f2_iso():
+    """Independent verification of the q=2 isomorphism-class census (K2950)."""
+    import json
+    with open(os.path.join(OUT, "verify_f2_iso.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    gate("VERIFYISO2/107_checks_passed_zero_failed",
+         s["all_checks_passed"] is True and s["n_checks"] == 107
+         and s["n_failed"] == 0 and s["failed_checks"] == [],
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYISO2/independent_generators_and_36_orbits",
+         d["group"]["order"] == 20160
+         and d["group"]["my_closure_order"] == 20160
+         and d["group"]["my_closure_equals_bruteforce_gl4"] is True
+         and d["orbits"]["n_orbits"] == 36
+         and d["orbits"]["n_visited"] == 322560
+         and d["orbits"]["multiset_equal_json"] is True
+         and d["orbits"]["each_bfs_orbit_equals_full_gl4_orbit"] is True
+         and d["orbits"]["full_orbit_mismatches"] == [],
+         [d["orbits"]["n_orbits"], d["group"]["n_generators"]])
+    gate("VERIFYISO2/mass_and_burnside_agree",
+         d["mass"]["mass_total_ok"] is True
+         and d["mass"]["all_classes_mass_ok"] is True
+         and d["mass"]["all_classes_forms_ok"] is True
+         and d["burnside"]["fixed_smooth_total_ok"] is True
+         and d["burnside"]["burnside_orbits"] == "36/1"
+         and d["burnside"]["direct_stabilizers_match_orbit_sizes"] is True,
+         [d["mass"]["total_mass"], d["burnside"]["burnside_orbits"]])
+    gate("VERIFYISO2/spot_checks_exact_smoothness_all_ok",
+         d["spot_checks"]["smooth_sample"]["all_ok"] is True
+         and d["spot_checks"]["smooth_sample"]["n"] >= 25,
+         d["spot_checks"]["smooth_sample"]["n"])
+    return {"n_checks": s["n_checks"], "all_passed": s["all_checks_passed"]}
+
+
+def gate_f2_aut_structures():
+    """Automorphism-group structure data for the 36 q=2 isomorphism classes (K2950)."""
+    import json
+    with open(os.path.join(OUT, "f2_iso_aut_structures.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    chk = d["checks"]
+    gate("AUT2/all_checks_and_36_orbits_mass_16",
+         d["n_orbits"] == 36 and chk["all_36_orbits_processed"] is True
+         and chk["all_stabilizer_counts_match_aut_order"] is True
+         and chk["sum_of_orbit_sizes_equals_322560"] is True
+         and chk["mass_equals_16"] is True,
+         [d["n_orbits"], chk["mass_sum_inverse_aut_orders"]])
+    gate("AUT2/aut720_is_S6_distribution_derived_A6_11_classes",
+         chk["rep720_element_order_distribution_equals_S6"] is True
+         and chk["rep720_derived_subgroup_distribution_equals_A6"] is True
+         and chk["rep720_n_conjugacy_classes_equals_11"] is True
+         and chk["rep720_center_order_equals_1"] is True
+         and d["rep_720_polynomial"]["rep"] == 66880
+         and d["rep_720_polynomial"]["polynomial"]
+             == "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3"
+         and d["rep_720_polynomial"]["class"] == "C16",
+         d["rep_720_polynomial"]["polynomial"])
+    gate("AUT2/aut720_orbit_is_28_smooth_forms_through_15_points",
+         d["rep_720_polynomial"]["orbit_size"] == 28
+         and d["rep_720_polynomial"]["f2_point_count"] == 15
+         and d["rep_720_polynomial"]["degree3_forms_vanishing_on_all_15_f2_points"]
+             == {"dimension": 6, "nonzero_forms": 63, "smooth_forms": 28,
+                 "smooth_forms_are_exactly_the_aut720_orbit": True},
+         d["rep_720_polynomial"]["degree3_forms_vanishing_on_all_15_f2_points"])
+    sm = {s["aut_order"]: s for s in d["summary_by_aut_order"]}
+    gate("AUT2/tentative_identifications_order_counts",
+         sm[48]["count"] == 2 and sm[24]["count"] == 2 and sm[18]["count"] == 2
+         and sm[16]["count"] == 1 and sm[12]["count"] == 2
+         and sm[6]["count"] == 2 and sm[5]["count"] == 1 and sm[4]["count"] == 4
+         and sm[2]["count"] == 10 and sm[1]["count"] == 9,
+         {k: sm[k]["count"] for k in (48, 24, 18, 16, 12, 6, 5, 4, 2, 1)})
+    gate("AUT2/C17_aut48_is_C2xS4_fermat",
+         any(b["classes"] == ["C17"] and b["tentative_group"] == "C2 x S4"
+             for b in sm[48]["breakdown"]),
+         [b["tentative_group"] for b in sm[48]["breakdown"]])
+    return {"n_orbits": d["n_orbits"],
+            "aut720_polynomial": d["rep_720_polynomial"]["polynomial"],
+            "aut_orders": [s["aut_order"] for s in d["summary_by_aut_order"]]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -2583,6 +2757,10 @@ def main():
     fieldspec_out = gate_field_spectrum()
     minwit_out = gate_minimal_field_witnesses()
     powmap_out = gate_class_power_map()
+    iso2_out = gate_f2_iso_classes()
+    exsmooth_out = gate_exact_smooth_f2()
+    verifyiso_out = gate_verify_f2_iso()
+    aut2_out = gate_f2_aut_structures()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -2675,6 +2853,10 @@ def main():
         "field_spectrum": fieldspec_out,
         "minimal_field_witnesses": minwit_out,
         "class_power_map": powmap_out,
+        "f2_isomorphism_classes": iso2_out,
+        "exact_smooth_f2_all": exsmooth_out,
+        "verify_f2_iso": verifyiso_out,
+        "f2_iso_aut_structures": aut2_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

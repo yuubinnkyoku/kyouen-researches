@@ -1190,6 +1190,45 @@
    "order-8 witness": true
   }
  },
+ "exact_smooth_f2_all": {
+  "all_smooth": true,
+  "n_forms": 322560,
+  "seconds": 167.8
+ },
+ "f2_iso_aut_structures": {
+  "aut720_polynomial": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
+  "aut_orders": [
+   720,
+   48,
+   24,
+   18,
+   16,
+   12,
+   6,
+   5,
+   4,
+   2,
+   1
+  ],
+  "n_orbits": 36
+ },
+ "f2_isomorphism_classes": {
+  "aut_histogram": {
+   "1": 9,
+   "12": 2,
+   "16": 1,
+   "18": 2,
+   "2": 10,
+   "24": 2,
+   "4": 4,
+   "48": 2,
+   "5": 1,
+   "6": 2,
+   "720": 1
+  },
+  "n_iso_classes": 36,
+  "total_orbits_all_forms": 142
+ },
  "f3_second_batch": {
   "batch2_smooth": 680,
   "combined_N": 1354,
@@ -5934,10 +5973,193 @@
    "detail": "ok",
    "gate": "POWERMAP/base_change_images_stay_in_A_qn",
    "ok": true
+  },
+  {
+   "detail": [
+    36,
+    322560
+   ],
+   "gate": "ISO2/36_isomorphism_classes_of_smooth_cubics_over_F2",
+   "ok": true
+  },
+  {
+   "detail": {
+    "1": 9,
+    "12": 2,
+    "16": 1,
+    "18": 2,
+    "2": 10,
+    "24": 2,
+    "4": 4,
+    "48": 2,
+    "5": 1,
+    "6": 2,
+    "720": 1
+   },
+   "gate": "ISO2/aut_order_histogram",
+   "ok": true
+  },
+  {
+   "detail": "16",
+   "gate": "ISO2/mass_formula_all_classes_total_16",
+   "ok": true
+  },
+  {
+   "detail": [
+    "36/1",
+    725760
+   ],
+   "gate": "ISO2/stabilizer_and_burnside_checks",
+   "ok": true
+  },
+  {
+   "detail": {
+    "C13": 4,
+    "C20": 6,
+    "C7": 3
+   },
+   "gate": "ISO2/per_class_isomorphism_counts",
+   "ok": true
+  },
+  {
+   "detail": [
+    720
+   ],
+   "gate": "ISO2/unique_aut720_orbit_is_C16",
+   "ok": true
+  },
+  {
+   "detail": [
+    515895,
+    322560
+   ],
+   "gate": "ISO2/form_enumeration_candidates_515895_smooth_322560",
+   "ok": true
+  },
+  {
+   "detail": [
+    142,
+    106
+   ],
+   "gate": "ISO2/all_forms_orbits_142_smooth_36_singular_106",
+   "ok": true
+  },
+  {
+   "detail": 0,
+   "gate": "ISO2/all_18_F2_witnesses_in_smooth_set_with_label",
+   "ok": true
+  },
+  {
+   "detail": "ok",
+   "gate": "ISO2/rational_lines_and_forms_consistency",
+   "ok": true
+  },
+  {
+   "detail": [
+    322560,
+    0
+   ],
+   "gate": "EXSMOOTH2F/all_322560_forms_smooth_by_Buchberger",
+   "ok": true
+  },
+  {
+   "detail": [
+    200,
+    0
+   ],
+   "gate": "EXSMOOTH2F/linear_engine_sample_200_all_smooth",
+   "ok": true
+  },
+  {
+   "detail": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "gate": "EXSMOOTH2F/inconsistent_negative_controls_all_not_smooth",
+   "ok": true
+  },
+  {
+   "detail": [
+    107,
+    0
+   ],
+   "gate": "VERIFYISO2/107_checks_passed_zero_failed",
+   "ok": true
+  },
+  {
+   "detail": [
+    36,
+    13
+   ],
+   "gate": "VERIFYISO2/independent_generators_and_36_orbits",
+   "ok": true
+  },
+  {
+   "detail": [
+    "16/1",
+    "36/1"
+   ],
+   "gate": "VERIFYISO2/mass_and_burnside_agree",
+   "ok": true
+  },
+  {
+   "detail": 25,
+   "gate": "VERIFYISO2/spot_checks_exact_smoothness_all_ok",
+   "ok": true
+  },
+  {
+   "detail": [
+    36,
+    "16/1"
+   ],
+   "gate": "AUT2/all_checks_and_36_orbits_mass_16",
+   "ok": true
+  },
+  {
+   "detail": "x1 x2^2 + x1^2 x2 + x0 x3^2 + x0^2 x3",
+   "gate": "AUT2/aut720_is_S6_distribution_derived_A6_11_classes",
+   "ok": true
+  },
+  {
+   "detail": {
+    "dimension": 6,
+    "nonzero_forms": 63,
+    "smooth_forms": 28,
+    "smooth_forms_are_exactly_the_aut720_orbit": true
+   },
+   "gate": "AUT2/aut720_orbit_is_28_smooth_forms_through_15_points",
+   "ok": true
+  },
+  {
+   "detail": {
+    "1": 9,
+    "2": 10,
+    "4": 4,
+    "5": 1,
+    "6": 2,
+    "12": 2,
+    "16": 1,
+    "18": 2,
+    "24": 2,
+    "48": 2
+   },
+   "gate": "AUT2/tentative_identifications_order_counts",
+   "ok": true
+  },
+  {
+   "detail": [
+    "C2 x S4",
+    "A4 : C4 (outer action of C4 on A4)"
+   ],
+   "gate": "AUT2/C17_aut48_is_C2xS4_fermat",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 400,
+ "gates_total": 422,
  "incidence": {
   "collision": [
    {
@@ -8418,6 +8640,10 @@
  "tritangent_fixed_counts": {
   "n_planes": 45,
   "total_fixed_planes": 51840
+ },
+ "verify_f2_iso": {
+  "all_passed": true,
+  "n_checks": 107
  },
  "witness_table": {
   "field_counts": {

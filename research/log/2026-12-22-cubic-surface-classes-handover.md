@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (400 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (235 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (422 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (245 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -155,3 +155,42 @@ uv run --locked python -m unittest test_sixer   # テスト (235 個, ~35 秒)
 - 残る問い: 非 S6 14 類の一般的構成法 (C3 は探索 witness のまま); mass 公式
   `Σ_{[X]:C} 1/|Aut| = |C|P_C(q)/51840` と同型類の数; q=5 / q≥6 の class-level;
   P_C の因子の幾何的意味。
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 2): q=2 の同型類 census (K2950, K2951)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f2-isomorphism-classes.md`。
+
+- **q=2 の三次形式 2^20−1 を全数走査** (`f2_iso_scan.cpp`, C++, 30 s):
+  滑らかな形式は **322,560 = |GL4(F2)|·2^4** 個で、類別が `(7/18)|C|P_C(2)` に
+  25 類すべてで厳密一致。`output/f2_smooth_forms.txt` (322,560 形式, 3.8MB)。
+- **注意: (t1..t4) キー一致は滑らかさを意味しない**。候補 515,895 のうち 193,335 が
+  特異 (F2: 192,375, F8: 960; F4/F16: 0)。模倣は C15・C23・C25 にだけ現れる。
+  滑らか ⟺ キー一致 かつ F2,F4,F8,F16 で 4 偏微分が共通零点を持たない
+  (完全性: 滑らか ⊆ S_our, |S_smooth|=322,560=|S_our|)。
+- **GL4(F2)=PGL4(F2) の軌道 = 同型類は 36 個** (`iso_classes_f2.py`, 10 s)。
+  Aut 位数分布: 1^9, 2^10, 4^4, 5, 6^2, 12^2, 16, 18^2, 24^2, 48^2, 720
+  (720 は C16 の唯一軌道・28 形式)。類別: C20:6, C13:4, C7:3, C6/C11/C12/C16/C17/C19/C21:1 など。
+  **mass 公式** `Σ_{orbits∈C} 1/|Aut| = |C|P_C(2)/51840` が全 25 類で厳密成立 (総和 16=2^4)。
+  独立検証: stabilizer 直接数え上げ (36/36)、Burnside=36 (固定延べ 725,760)、
+  全形式軌道 142 (滑らか 36 + 特異 106)、固定部分空間次元分布。
+- 新規: `f2_iso_scan.cpp`, `iso_classes_f2.py`, `verify_f2_iso.py`, `f2_iso_aut_structures.py`,
+  `opencode_brief_iso_20261222.md`; 出力 `output/f2_smooth_forms.txt`,
+  `output/f2_class_keys.txt`, `output/f2_iso_scan_stats.txt`,
+  `output/f2_isomorphism_classes.json`, `output/verify_f2_iso.json`,
+  `output/f2_iso_aut_structures.json`, `output/opencode_iso_answers_20261222.md`;
+  `exact_smooth_f2_all.py` + `output/exact_smooth_f2_all.json` (全 322,560 形式を
+  Buchberger で厳密検証 → 全部 smooth; 168 s)。
+  新ゲート `ISO2/*` 10 + `EXSMOOTH2F/*` 3 + `VERIFYISO2/*` 4 + `AUT2/*` 5 = 22 個 →
+  **422 ゲート / 245 テスト**。
+- **Aut 群の構造** (invariant match, tentative): 720 = S6 (位数分布一致, 導来 A6, 11 類, 中心 1;
+  rep 66880 = x0²x3+x0x3²+x1²x2+x1x2² が Vikulova の式 (1.1)); 48 は C2×S4 (C17=Fermat) と
+  A4:C4 (C19); 24 = SL(2,3) ×2; 18 = C3×S3; 16 = (C4×C2):C2; 12 = D12; 6 = C6; 5 = C5;
+  4 = C4×2・V4×2; 2 = C2×10; 1 ×9。PG(3,2) 全 15 点を通る三次形式は 6 次元 (63 個) で、
+  その滑らかな 28 個がちょうど Aut=720 の軌道。
+- 独立検証 `verify_f2_iso.py` は 107/107 チェック通過 (別生成元・全 GL4 軌道一致・mass・
+  Burnside・exact smooth 標本 25+36+500)。文献: Vikulova arXiv:2312.17032 の式・命題を確認;
+  Dickson (1914/15)・Karaoğlu (2021) の「36」は muse の指摘で原典未確認。
+- 残る問い: 36 類の幾何的分類 (名前・線配置); q=3 の同型類; 文献値照合;
+  特異 106 軌道の分類; Aut=720 の群の同定 (aut_structures 参照)。
