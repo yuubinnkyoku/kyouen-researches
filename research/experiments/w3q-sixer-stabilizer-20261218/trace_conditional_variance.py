@@ -1,4 +1,4 @@
-"""Variance of configuration point counts explained by the Frobenius trace (K3108).
+"""Variance of configuration point counts explained by the Frobenius trace (K3109).
 
 Using the 25 W(E6) classes with sizes, trace t and fixed-point counts pi_S, we
 compute for each S (Haar weights |C|/|W| and q=2 weights |C|P_C(2)/(16|W|)):

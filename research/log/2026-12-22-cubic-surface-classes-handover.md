@@ -2322,7 +2322,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-24-trace-conditional-variance.md`。
 
-- K3108: 条件付き平均 E[X_S|t] の相関比 η² を Haar / q=2 で計算:
+- K3109: 条件付き平均 E[X_S|t] の相関比 η² を Haar / q=2 で計算:
   Haar .313–.885, q=2 .412–.967; sixerline/dsline 最大, ds36 最小;
   線形 R² はずっと小さい (ds/tri Haar R²=0) ⇒ trace との関係は強く非線形。
   conditional means を全 trace 値で保存; flags=int, sixerline=dsline。

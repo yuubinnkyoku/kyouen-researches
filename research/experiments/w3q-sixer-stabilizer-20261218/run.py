@@ -9259,7 +9259,7 @@ def gate_isotypic_decomposition_center():
 
 
 def gate_trace_conditional_variance():
-    """Variance of configuration counts explained by trace (K3108)."""
+    """Variance of configuration counts explained by trace (K3109)."""
     import json
     with open(os.path.join(OUT, "trace_conditional_variance.json"),
               encoding="utf-8") as fh:

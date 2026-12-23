@@ -1,9 +1,9 @@
 # trace が説明する configuration counts の分散 (新ゴール round 33 / 丸 386–388, 2026-12-24)
 
 round 33 は 25 類の trace t による条件付き平均 E[X_S|t] と相関比 η² を
-Haar / q=2 で計算した (K3108)。trace は X_S の分散の大きな部分を非線形に説明する。
+Haar / q=2 で計算した (K3109)。trace は X_S の分散の大きな部分を非線形に説明する。
 
-## K3108: trace-conditional variance (trace_conditional_variance.py)
+## K3109: trace-conditional variance (trace_conditional_variance.py)
 
 | S | Haar η² | q=2 η² | Haar R²_lin |
 |---|---:|---:|---:|
@@ -35,11 +35,14 @@ Haar / q=2 で計算した (K3108)。trace は X_S の分散の大きな部分�
 ## 検証・数値
 
 - **908 ゲート 0 失敗** (前回 905 + ETATRACE 3)、**585 テスト OK** (前回 582 + 3)。
-- K3108 validation エラー 0。
-- 新規 K: **K3108**。
+- K3109 validation エラー 0。
+- 新規 K: **K3109**。
 - 新規 script: `trace_conditional_variance.py`;
   出力: `output/trace_conditional_variance.{json,log}`,
   `output/run_round33_checks.log`。
+- 注: 当初 K3108 として push したが、他レーンが
+  `K3108-oddq-zkill-oddcase-universal.md` を追加したため、統合時に
+  **K3109 へ再採番** (自分のファイル・参照のみ更新; 他レーンの K3108 は変更せず)。
 - opencode deepseek/muse は free usage limit 継続。
 
 ## 残る問い・次の方向
@@ -54,4 +57,4 @@ Haar / q=2 で計算した (K3108)。trace は X_S の分散の大きな部分�
 
 - `trace_conditional_variance.py`
 - `output/trace_conditional_variance.{json,log}`, `output/run_round33_checks.log`
-- K: `research/knowledge/items/K3108-trace-conditional-variance-eta2.md`
+- K: `research/knowledge/items/K3109-trace-conditional-variance-eta2.md`

@@ -6465,7 +6465,7 @@ class IsotypicDecCenterTests(unittest.TestCase):
 
 
 class TraceConditionalVarianceTests(unittest.TestCase):
-    """Variance of configuration counts explained by trace (K3108)."""
+    """Variance of configuration counts explained by trace (K3109)."""
 
     @classmethod
     def setUpClass(cls):

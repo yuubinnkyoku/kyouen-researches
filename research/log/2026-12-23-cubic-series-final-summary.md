@@ -537,7 +537,7 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-24-trace-conditional-variance.md`。
 
-- K3108: E[X_S|t] の相関比 η²: Haar .313–.885, q=2 .412–.967;
+- K3109: E[X_S|t] の相関比 η²: Haar .313–.885, q=2 .412–.967;
   sixerline/dsline 最大 (.885/.967), ds36 最小; 線形 R² はずっと小さい
   (ds/tri Haar 0)。trace との関係は強く非線形。
-- 検証: **908 ゲート 0 失敗 / 585 テスト OK**; K3108 validation エラー 0。
+- 検証: **908 ゲート 0 失敗 / 585 テスト OK**; K3109 validation エラー 0。
