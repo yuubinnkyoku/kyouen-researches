@@ -84,7 +84,7 @@ t_1..t_6 → p_k = t_k−1 = χ6(g^k) を経て Newton 恒等式で χ_C(x)=det(
 ## 検証
 
 - ゲート `ZETA/minimal_prefix_...`、`ZETA/chi_from_six_point_counts_...`、
-  テスト `ZetaWeilPolynomialTests` (2 件)。
+  テスト `ZetaWeilPolynomialTests` (4 件)。
 - opencode deepseek 独立計算: k=4 (C5/C20)、18 類 k=3 (k=2 の 3 衝突)、
   Newton 0/36 を独立確認 (31 checks 全 pass)。
 - lead 計算 + 直接検証 (q=2 は PG(3,2) 15 点・35 直線の直接評価)。
