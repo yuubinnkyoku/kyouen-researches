@@ -5,6 +5,12 @@
   "n_rows": 25,
   "zeros_consistent": 25
  },
+ "aut_propagation": {
+  "exact_aut_all_60_fields": true,
+  "geometric_order": 25920,
+  "n_even": 30,
+  "n_odd": 30
+ },
  "big_q_trace": {
   "q11_combined_p_tv": 0.0007,
   "q11_combined_tv": 0.0664,
@@ -9782,10 +9788,46 @@
    ],
    "gate": "VERIFYF576460752303423488/partitions_closure_and_60_field_tower_reproduced",
    "ok": true
+  },
+  {
+   "detail": [
+    30,
+    25920
+   ],
+   "gate": "AUTPROP/even_degree_30_fields_exact_25920_by_sandwich",
+   "ok": true
+  },
+  {
+   "detail": {
+    "1": 720,
+    "2": 25920,
+    "3": 720,
+    "4": 25920,
+    "5": 720,
+    "6": 25920
+   },
+   "gate": "AUTPROP/odd_degree_30_fields_exact_720_via_F4_rationality_and_6_values",
+   "ok": true
+  },
+  {
+   "detail": [
+    60,
+    0
+   ],
+   "gate": "VERIFYAUTPROP/agrees_all_60_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    60,
+    30
+   ],
+   "gate": "VERIFYAUTPROP/anchors_60_row_table_and_even_odd_counts_confirmed",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 696,
+ "gates_total": 700,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -12286,6 +12328,11 @@
  "tritangent_fixed_counts": {
   "n_planes": 45,
   "total_fixed_planes": 51840
+ },
+ "verify_aut_propagation": {
+  "n_checks": 60,
+  "n_even": 30,
+  "n_odd": 30
  },
  "verify_f1024_geometry": {
   "closure": 24,

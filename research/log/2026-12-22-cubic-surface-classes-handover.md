@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (696 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (394 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (700 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (396 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1177,3 +1177,19 @@ uv run --locked python -m unittest test_sixer   # テスト (394 個, ~35 秒)
   F16 (4|60) の部分体リスト記載漏れを指摘 → 修正 (closure 18 のまま)。
   新ゲート 4 個 + VERIFYF576460752303423488 2 = 6 → **696 ゲート / 394 テスト**。K2999 追加。
 - 残る問い: bounds 改善、F2305843009213693952 以降、Aut_F1024、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 51): Aut 伝播 — d 偶数 30 体すべてで |Aut_F(66880)| = 25920 (K3000)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-aut-propagation-60-fields.md`。
+
+- `aut_propagation.py` → `output/aut_propagation.json`: 60 体の Aut 上下界。
+  **d 偶数 (F4 ⊆ F_{2^d}) の 30 体は 25920 で確定** (|Aut_F4|=25920 と
+  |Aut_geom|=25920 の sandwich; K2953・K2968)。
+  d 奇数 30 体も **exact 720** (G の 25920 元はすべて F4 係数、F2 係数は 720 元 = Aut_F2、
+  奇数 d では F4∩F_{2^d}=F2)。→ **全 60 体で |Aut| 確定** (偶数 25920, 奇数 720)。
+- `tower_summary` の aut に F8=720 を追加 (既知 aut は d=1..6 の 6 体: 720,25920,720,25920,720,25920)。
+- 新ゲート AUTPROP/* 2 → **698 ゲート / 396 テスト**。K3000 追加。
+- 残る問い: 奇数 d≥7 (F128 等) の Aut、他クラスの Aut、twist/descent。

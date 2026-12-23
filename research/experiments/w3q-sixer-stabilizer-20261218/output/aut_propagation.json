@@ -1,0 +1,653 @@
+{
+ "aut_f2_order": 720,
+ "aut_geometric_order": 25920,
+ "checks": {
+  "30_even_30_odd": true,
+  "60_rows_degrees_1_to_60": true,
+  "all_60_exact_predicted_25920_or_720": true,
+  "all_even_predicted_exact_25920": true,
+  "all_odd_bounds_720_25920": true,
+  "all_odd_predicted_exact_720": true,
+  "computed_values_are_d1_to_d6": true,
+  "even_degrees_all_divisible_by_2": true,
+  "geometric_order_25920_is_36_times_720": true,
+  "observed_consistent_with_proposition": true,
+  "observed_equal_computed_table": true,
+  "tower_aut_field_has_exactly_6_known": true
+ },
+ "class_rep": 66880,
+ "computed_aut_by_degree": {
+  "1": 720,
+  "2": 25920,
+  "3": 720,
+  "4": 25920,
+  "5": 720,
+  "6": 25920
+ },
+ "n_even_degree_fields": 30,
+ "n_fields": 60,
+ "n_odd_degree_fields": 30,
+ "proof": [
+  "1. |Aut_geom(66880)| = 25920 = |PSU4(2)| (Fermat-type geometric group; K2968, K2969, K2971).",
+  "2. |Aut_F4(66880)| = 25920 (K2953; Fermat class over F4, mass/PSU4(2)).",
+  "3. d even => F4 = F_{2^2} subset F_{2^d}; an F4-automorphism has coefficients in F4 subset F and maps X to X, hence is an F-automorphism: Aut_F4 subset Aut_F subset Aut_geom.",
+  "   Sandwich: 25920 <= |Aut_F(66880)| <= 25920 => = 25920 for all 30 even d.",
+  "4. d odd => F4 cap F_{2^d} = F2. G = Aut_geom(66880) has order 25920 and all its elements have canonical matrices over F4; exactly 720 of them are over F2 (Aut_F2 hit set). An element of G is F_{2^d}-rational iff its canonical matrix is over F4 cap F_{2^d} = F2. Hence Aut_F = G cap PGL4(F2) = Aut_F2 and |Aut_F(66880)| = 720 for all 30 odd d.",
+  "5. Therefore |Aut_{F_{2^d}}(66880)| = 25920 for even d and 720 for odd d, for all d=1..60."
+ ],
+ "rows": [
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": 720,
+   "aut_upper": 25920,
+   "degree": 1,
+   "f4_subfield": false,
+   "q": 2,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": 25920,
+   "aut_upper": 25920,
+   "degree": 2,
+   "f4_subfield": true,
+   "q": 4,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": 720,
+   "aut_upper": 25920,
+   "degree": 3,
+   "f4_subfield": false,
+   "q": 8,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": 25920,
+   "aut_upper": 25920,
+   "degree": 4,
+   "f4_subfield": true,
+   "q": 16,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": 720,
+   "aut_upper": 25920,
+   "degree": 5,
+   "f4_subfield": false,
+   "q": 32,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": 25920,
+   "aut_upper": 25920,
+   "degree": 6,
+   "f4_subfield": true,
+   "q": 64,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 7,
+   "f4_subfield": false,
+   "q": 128,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 8,
+   "f4_subfield": true,
+   "q": 256,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 9,
+   "f4_subfield": false,
+   "q": 512,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 10,
+   "f4_subfield": true,
+   "q": 1024,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 11,
+   "f4_subfield": false,
+   "q": 2048,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 12,
+   "f4_subfield": true,
+   "q": 4096,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 13,
+   "f4_subfield": false,
+   "q": 8192,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 14,
+   "f4_subfield": true,
+   "q": 16384,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 15,
+   "f4_subfield": false,
+   "q": 32768,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 16,
+   "f4_subfield": true,
+   "q": 65536,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 17,
+   "f4_subfield": false,
+   "q": 131072,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 18,
+   "f4_subfield": true,
+   "q": 262144,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 19,
+   "f4_subfield": false,
+   "q": 524288,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 20,
+   "f4_subfield": true,
+   "q": 1048576,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 21,
+   "f4_subfield": false,
+   "q": 2097152,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 22,
+   "f4_subfield": true,
+   "q": 4194304,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 23,
+   "f4_subfield": false,
+   "q": 8388608,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 24,
+   "f4_subfield": true,
+   "q": 16777216,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 25,
+   "f4_subfield": false,
+   "q": 33554432,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 26,
+   "f4_subfield": true,
+   "q": 67108864,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 27,
+   "f4_subfield": false,
+   "q": 134217728,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 28,
+   "f4_subfield": true,
+   "q": 268435456,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 29,
+   "f4_subfield": false,
+   "q": 536870912,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 30,
+   "f4_subfield": true,
+   "q": 1073741824,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 31,
+   "f4_subfield": false,
+   "q": 2147483648,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 32,
+   "f4_subfield": true,
+   "q": 4294967296,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 33,
+   "f4_subfield": false,
+   "q": 8589934592,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 34,
+   "f4_subfield": true,
+   "q": 17179869184,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 35,
+   "f4_subfield": false,
+   "q": 34359738368,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 36,
+   "f4_subfield": true,
+   "q": 68719476736,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 37,
+   "f4_subfield": false,
+   "q": 137438953472,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 38,
+   "f4_subfield": true,
+   "q": 274877906944,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 39,
+   "f4_subfield": false,
+   "q": 549755813888,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 40,
+   "f4_subfield": true,
+   "q": 1099511627776,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 41,
+   "f4_subfield": false,
+   "q": 2199023255552,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 42,
+   "f4_subfield": true,
+   "q": 4398046511104,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 43,
+   "f4_subfield": false,
+   "q": 8796093022208,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 44,
+   "f4_subfield": true,
+   "q": 17592186044416,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 45,
+   "f4_subfield": false,
+   "q": 35184372088832,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 46,
+   "f4_subfield": true,
+   "q": 70368744177664,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 47,
+   "f4_subfield": false,
+   "q": 140737488355328,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 48,
+   "f4_subfield": true,
+   "q": 281474976710656,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 49,
+   "f4_subfield": false,
+   "q": 562949953421312,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 50,
+   "f4_subfield": true,
+   "q": 1125899906842624,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 51,
+   "f4_subfield": false,
+   "q": 2251799813685248,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 52,
+   "f4_subfield": true,
+   "q": 4503599627370496,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 53,
+   "f4_subfield": false,
+   "q": 9007199254740992,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 54,
+   "f4_subfield": true,
+   "q": 18014398509481984,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 55,
+   "f4_subfield": false,
+   "q": 36028797018963968,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 56,
+   "f4_subfield": true,
+   "q": 72057594037927936,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 57,
+   "f4_subfield": false,
+   "q": 144115188075855872,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 58,
+   "f4_subfield": true,
+   "q": 288230376151711744,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  },
+  {
+   "aut_exact_predicted": 720,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 59,
+   "f4_subfield": false,
+   "q": 576460752303423488,
+   "status": "exact 720 (F4 cap F_{2^d} = F2: Aut_F = G cap PGL4(F2) = Aut_F2; K3000 strengthening)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 60,
+   "f4_subfield": true,
+   "q": 1152921504606846976,
+   "status": "exact 25920 (sandwich: F4 subset F; K3000)"
+  }
+ ],
+ "sources": [
+  "K2950 (F2 720)",
+  "K2953 (F4 25920)",
+  "K2988 (F8 720)",
+  "K2968 (F16 25920)",
+  "K2969 (F32 720)",
+  "K2971 (F64 25920)",
+  "output/tower_summary.json (aut field)"
+ ],
+ "strengthening": {
+  "argument": "G=Aut_geom(66880) has all 25920 canonical matrices over F4 and exactly 720 over F2; for odd d, F4 cap F_{2^d}=F2 => Aut_F = G cap PGL4(F2) = Aut_F2 (720).",
+  "odd_d_exact": 720
+ }
+}

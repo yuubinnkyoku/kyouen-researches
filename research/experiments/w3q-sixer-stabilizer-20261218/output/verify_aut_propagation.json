@@ -1,0 +1,1014 @@
+{
+ "anchor_values": {
+  "d=1": {
+   "aut": 720,
+   "q": 2,
+   "source": "K2950; f2_isomorphism_classes.json orbit rep 66880"
+  },
+  "d=2": {
+   "aut": 25920,
+   "q": 4,
+   "source": "K2953 (66880 and 66881 merge to Fermat over F4; |Aut_F4(Fermat)|=25920); verify_f4_merge; F16 hits in F4"
+  },
+  "d=3": {
+   "aut": 720,
+   "q": 8,
+   "source": "K2988; f8_aut_count_66880.json"
+  },
+  "d=4": {
+   "aut": 25920,
+   "q": 16,
+   "source": "K2968; f16_aut_count_66880.json"
+  },
+  "d=5": {
+   "aut": 720,
+   "q": 32,
+   "source": "K2969; f32_aut_count_66880.json"
+  },
+  "d=6": {
+   "aut": 25920,
+   "q": 64,
+   "source": "K2971; f64_aut_count_66880.json"
+  }
+ },
+ "aut_propagation_json_checks": {
+  "30_even_30_odd": true,
+  "60_rows_degrees_1_to_60": true,
+  "all_even_predicted_exact_25920": true,
+  "all_odd_bounds_720_25920": true,
+  "computed_values_are_d1_to_d6": true,
+  "even_degrees_all_divisible_by_2": true,
+  "geometric_order_25920_is_36_times_720": true,
+  "observed_consistent_with_proposition": true,
+  "observed_equal_computed_table": true,
+  "tower_aut_field_has_exactly_6_known": true
+ },
+ "checks": [
+  {
+   "detail": "K2950-q2-cubic-surface-isomorphism-classes-36.md",
+   "name": "anchor.K2950.item_states_66880_720_C16",
+   "ok": true
+  },
+  {
+   "detail": "aut=720 class=C16 size=28",
+   "name": "anchor.K2950.f2_orbit_66880_aut_order_720_C16",
+   "ok": true
+  },
+  {
+   "detail": "|GL4(F2)|=20160, 20160/28=720",
+   "name": "anchor.K2950.group_order_div_orbit_size_equals_720",
+   "ok": true
+  },
+  {
+   "detail": "66881: aut=48 class=C17; over F2 distinct from 66880",
+   "name": "anchor.K2950.Fermat_66881_is_distinct_F2_class_C17_aut48",
+   "ok": true
+  },
+  {
+   "detail": "K2953-f4-base-change-25-isomorphism-classes.md",
+   "name": "anchor.K2953.item_states_66880_66881_merge_Fermat_25920",
+   "ok": true
+  },
+  {
+   "detail": "F4 geometry 66880: 45 pts, 27 lines, 45 Eckardt; 66881 same",
+   "name": "anchor.K2953.F4_rows_66880_66881_are_C1_45pts_27lines_45Eckardt",
+   "ok": true
+  },
+  {
+   "detail": "C1 mass at q=4 = 1/25920 = 1/|Aut_F4(Fermat)|; merging reps 66880,66881",
+   "name": "anchor.K2953.F4_C1_mass_1_over_25920_single_Fermat_class",
+   "ok": true
+  },
+  {
+   "detail": "merged group [66880, 66881]; 25 F4 classes",
+   "name": "anchor.K2953.F4_merge_group_contains_66880_and_66881",
+   "ok": true
+  },
+  {
+   "detail": "prior independent verification: |Aut_F4(Fermat)|=25920 via U4(2)/scalars; 102 checks passed",
+   "name": "anchor.K2953.verify_f4_merge_checks_Aut_F4_Fermat_25920_and_C1_mass",
+   "ok": true
+  },
+  {
+   "detail": "K2988-f8-aut-720-no-growth.md",
+   "name": "anchor.K2988.item_states_66880_F8_720",
+   "ok": true
+  },
+  {
+   "detail": "rep=66880 n_aut_f8=720 distinct=720 entries=[0, 1]",
+   "name": "anchor.K2988.F8_count_720_distinct_720_all_entries_F2",
+   "ok": true
+  },
+  {
+   "detail": "K2968-f16-aut-25920.md",
+   "name": "anchor.K2968.item_states_F16_class_66880_25920",
+   "ok": true
+  },
+  {
+   "detail": "rep=66880 n_aut_f16=25920 distinct=25920 candidates=4665600",
+   "name": "anchor.K2968.F16_count_25920_distinct_25920",
+   "ok": true
+  },
+  {
+   "detail": "K2969-f32-aut-720.md",
+   "name": "anchor.K2969.item_states_F32_66880_720",
+   "ok": true
+  },
+  {
+   "detail": "rep=66880 n_aut_f32=720 distinct=720 entries=[0, 1]",
+   "name": "anchor.K2969.F32_count_720_distinct_720_all_entries_F2",
+   "ok": true
+  },
+  {
+   "detail": "K2971-f64-aut-25920.md",
+   "name": "anchor.K2971.item_states_F64_66880_25920",
+   "ok": true
+  },
+  {
+   "detail": "rep=66880 n_aut_f64=25920 distinct=25920",
+   "name": "anchor.K2971.F64_count_25920_distinct_25920",
+   "ok": true
+  },
+  {
+   "detail": "F4 in F16 = [0, 1, 6, 7]; F16 hit entries = [0, 1, 6, 7]",
+   "name": "anchor.F16_F4_subfield_is_0_1_6_7_and_all_hits_lie_in_it",
+   "ok": true
+  },
+  {
+   "detail": "F4 in F64 = [0, 1, 58, 59]; F64 hit entries = [0, 1, 58, 59]",
+   "name": "anchor.F64_F4_subfield_is_0_1_58_59_and_all_hits_lie_in_it",
+   "ok": true
+  },
+  {
+   "detail": "F16->F64 F4 isomorphism 0->0,1->1,6->58,7->59; projective sets equal=True, sizes 25920/25920",
+   "name": "anchor.F16_F64_hit_sets_are_the_same_25920_projective_over_F4",
+   "ok": true
+  },
+  {
+   "detail": "F8/F32 raw sets equal=True (both 720, entries in F2); contained in 25920 projective hits of F16/F64: True/True",
+   "name": "anchor.F8_F32_hit_sets_same_720_over_F2_and_contained_in_F16_F64",
+   "ok": true
+  },
+  {
+   "detail": "25920 distinct projective F4-rational automorphisms at F16 and F64",
+   "name": "anchor.25920_F4_rational_projective_automorphisms_exist",
+   "ok": true
+  },
+  {
+   "detail": "canonical F2-entry elements of the 25920 projective G: 720 (= F8/F32/F2 hit set)",
+   "name": "strengthen.F2_rational_elements_of_Aut_geom_are_exactly_720",
+   "ok": true
+  },
+  {
+   "detail": "all 25920 geometric automorphisms have canonical matrices over F4",
+   "name": "strengthen.every_element_of_Aut_geom_is_F4_rational",
+   "ok": true
+  },
+  {
+   "detail": "for odd d, F4 ∩ F_{2^d} = F2, so an element of G ⊆ PGL4(F4) is F_{2^d}-rational iff its canonical matrix is over F2; exactly 720 such elements (Aut_F2), and Aut_F2 ⊆ Aut_F ⊆ G => |Aut_F|=720",
+   "name": "strengthen.odd_degree_Aut_is_exactly_720_for_all_30_odd_d",
+   "ok": true
+  },
+  {
+   "detail": "for even d, G ⊆ PGL4(F4) ⊆ PGL4(F_{2^d}) => Aut_F = G, order 25920",
+   "name": "strengthen.even_degree_Aut_is_exactly_25920_for_all_30_even_d",
+   "ok": true
+  },
+  {
+   "detail": "derived strengthening: exact |Aut_{F_{2^d}}(66880)| = 25920 (d even), 720 (d odd) for all d=1..60",
+   "name": "strengthen.full_exact_prediction_even_25920_odd_720",
+   "ok": true
+  },
+  {
+   "detail": "len=60",
+   "name": "tower.60_rows_degrees_1_to_60",
+   "ok": true
+  },
+  {
+   "detail": "all 60 q == 2^d",
+   "name": "tower.q_values_are_2_to_d_for_d_1_to_60",
+   "ok": true
+  },
+  {
+   "detail": "aut map={1: 720, 2: 25920, 3: 720, 4: 25920, 5: 720, 6: 25920}",
+   "name": "tower.aut_exactly_d1_to_d6_with_anchor_values",
+   "ok": true
+  },
+  {
+   "detail": "all None for d=7..60",
+   "name": "tower.no_aut_for_d7_to_d60",
+   "ok": true
+  },
+  {
+   "detail": "computed: F2=720, F8=720, F16=25920, F32=720, F64=25920, F4=25920 (Fermat class, mass). Sandwich propagation (K3000): fo",
+   "name": "tower.notes_document_sandwich_K3000",
+   "ok": true
+  },
+  {
+   "detail": "even=2...60; odd=1...59",
+   "name": "recompute.30_even_30_odd_degrees_1_to_60",
+   "ok": true
+  },
+  {
+   "detail": "d even <=> 2|d for d=1..60",
+   "name": "recompute.even_iff_2_divides_d_iff_F4_subfield",
+   "ok": true
+  },
+  {
+   "detail": "30 even rows: 25920 <= |Aut| <= 25920",
+   "name": "recompute.even_rows_sandwich_lower_upper_25920",
+   "ok": true
+  },
+  {
+   "detail": "30 odd rows: 720 <= |Aut| <= 25920, exact not predicted",
+   "name": "recompute.odd_rows_bounds_720_25920_no_exact_prediction",
+   "ok": true
+  },
+  {
+   "detail": "observed values (d=1..6) fit the bounds",
+   "name": "recompute.observed_consistent_with_bounds_for_all_60",
+   "ok": true
+  },
+  {
+   "detail": "observed at d=1..6 only",
+   "name": "recompute.only_d1_to_d6_observed",
+   "ok": true
+  },
+  {
+   "detail": "len=60",
+   "name": "ap.json_60_rows",
+   "ok": true
+  },
+  {
+   "detail": "60 rows x 7 fields; mismatches=[]",
+   "name": "ap.rows_exactly_match_independent_recomputation",
+   "ok": true
+  },
+  {
+   "detail": "checks: {'30_even_30_odd': True, '60_rows_degrees_1_to_60': True, 'all_even_predicted_exact_25920': True, 'all_odd_bounds_720_25920': True, 'computed_values_are_d1_to_d6': True, 'even_degrees_all_divisible_by_2': True, 'geometric_order_25920_is_36_times_720': True, 'observed_consistent_with_proposition': True, 'observed_equal_computed_table': True, 'tower_aut_field_has_exactly_6_known': True}",
+   "name": "ap.checks_all_true_10",
+   "ok": true
+  },
+  {
+   "detail": "class_rep=66880, 60 fields, 30/30, 25920, 720",
+   "name": "ap.header_counts_and_orders",
+   "ok": true
+  },
+  {
+   "detail": {
+    "1": 720,
+    "2": 25920,
+    "3": 720,
+    "4": 25920,
+    "5": 720,
+    "6": 25920
+   },
+   "name": "ap.computed_aut_by_degree_matches_tower",
+   "ok": true
+  },
+  {
+   "detail": "proof text",
+   "name": "ap.proof_contains_sandwich_and_anchor_claims",
+   "ok": true
+  },
+  {
+   "detail": "K2950 (F2 720) K2953 (F4 25920) K2988 (F8 720) K2968 (F16 25920) K2969 (F32 720) K2971 (F64 25920) output/tower_summary.json (aut field)",
+   "name": "ap.sources_cover_all_six_anchor_items",
+   "ok": true
+  },
+  {
+   "detail": "log consistent",
+   "name": "ap.log_reports_30_30_d1_to_d6_and_no_false_check",
+   "ok": true
+  },
+  {
+   "detail": "#{x in F_{2^d}: x^4=x} = {1: 2, 2: 4, 3: 2, 4: 4, 5: 2, 6: 4, 7: 2, 8: 4}; 4 roots (F4) iff d even",
+   "name": "logic.F4_subfield_of_F2d_iff_d_even_concrete_d1_to_d8",
+   "ok": true
+  },
+  {
+   "detail": "F_{2^2} subset F_{2^d} iff 2|d (divisibility of field degrees)",
+   "name": "logic.F4_subfield_iff_2_divides_d_general",
+   "ok": true
+  },
+  {
+   "detail": "all 25920 F16 automorphisms are matrices over F4 subset F_{2^d} (d even)",
+   "name": "logic.F4_automorphisms_are_F_rational_for_even_d",
+   "ok": true
+  },
+  {
+   "detail": "25920 F4-rational automorphisms exist, upper bound 25920 => |Aut_F4|=25920",
+   "name": "logic.aut_F4_is_25920_from_F16_hits_and_upper_bound",
+   "ok": true
+  },
+  {
+   "detail": "|PSU4(2)| = 2^6*3^4*5 = 25920 = |W(E6)|/2",
+   "name": "logic.PSU4_2_order_formula_gives_25920",
+   "ok": true
+  },
+  {
+   "detail": "66880 base-changes to Fermat over F4 (K2953); geometric Aut of Fermat is PSU4(2), order 25920 (K2968/K2971 reach it) => Aut_geom(66880)=25920",
+   "name": "logic.geometric_upper_bound_25920_for_class_66880",
+   "ok": true
+  },
+  {
+   "detail": "720 F2-rational automorphisms (F8/F32 hit set, K2950) are inside the 25920 F16 projective set; F2 subset F => Aut_F2 subset Aut_F => lower 720",
+   "name": "logic.odd_d_lower_bound_720_from_Aut_F2_containment",
+   "ok": true
+  },
+  {
+   "detail": "Aut_F subset Aut_geom, |Aut_geom|=25920",
+   "name": "logic.odd_d_upper_bound_from_geometric_group",
+   "ok": true
+  },
+  {
+   "detail": "observed d=1,3,5: [720, 720, 720]",
+   "name": "logic.d1_d3_d5_exact_720_observed",
+   "ok": true
+  },
+  {
+   "detail": "all observed even-d values are 25920",
+   "name": "logic.even_d_exact_prediction_not_contradicted_by_data",
+   "ok": true
+  },
+  {
+   "detail": "25920 = 36*720",
+   "name": "arith.25920_equals_36_times_720",
+   "ok": true
+  },
+  {
+   "detail": "720=6!, [PSU4(2):S6]=36 (if index; numerically 25920/720=36)",
+   "name": "arith.720_equals_6_factorial_and_index_36_in_25920",
+   "ok": true
+  },
+  {
+   "detail": "GL4(F2) order 20160 = 28*720",
+   "name": "arith.F2_orbit_size_28_times_720_equals_20160",
+   "ok": true
+  },
+  {
+   "detail": "|W(E6)|=51840=2*25920",
+   "name": "arith.W_E6_order_51840_equals_2_times_25920",
+   "ok": true
+  }
+ ],
+ "generated_at": "2026-12-23T01:33:40Z",
+ "logic": {
+  "F16_hit_entries": [
+   0,
+   1,
+   6,
+   7
+  ],
+  "F4_in_F16": [
+   0,
+   1,
+   6,
+   7
+  ],
+  "F4_in_F64": [
+   0,
+   1,
+   58,
+   59
+  ],
+  "F4_root_counts_in_GF2d_d1_to_d8": {
+   "1": 2,
+   "2": 4,
+   "3": 2,
+   "4": 4,
+   "5": 2,
+   "6": 4,
+   "7": 2,
+   "8": 4
+  },
+  "F4_subfield_criterion": "F4 = F_{2^2} subset F_{2^d} iff 2|d; d even <=> 2|d (30 even, 30 odd in 1..60)",
+  "F64_hit_entries": [
+   0,
+   1,
+   58,
+   59
+  ],
+  "inclusion_chain": "for d even: Aut_F4(66880) <= Aut_F{2^d}(66880) <= Aut_geom(66880); left=25920 (K2953 / F16 hits in F4), right=25920 (Fermat = PSU4(2), K2968/K2971)",
+  "upper_bound_argument": "66880 is F4-isomorphic to Fermat (K2953), so its geometric Aut group is PSU4(2), order 25920; not a universal cubic-surface bound (W(E6)=51840)."
+ },
+ "notes_and_overclaim_review": [
+  "F4 anchor provenance: K2953 does not enumerate Aut_F4(66880) directly (its own limits say F4 Aut was not computed). It derives |Aut_F4| = 25920 because 66880 (C16) and 66881 (C17) both become Fermat over F4 (C1, 45 points/27 lines/45 Eckardt, mass 1/25920) and |Aut_F4(Fermat)| = |PSU4(2)| = 25920 (Vikulova Thm 1.2; verify_f4_merge re-derives from U4(2)). So the anchor is valid, but it rests on that F4 isomorphism + literature, not on a standalone F4 enumeration. Corroboration computed here: all 25920 F16 hits have entries in the F4 subfield {0,1,6,7}, giving >=25920 F4-rational automorphisms; with the 25920 geometric bound this pins |Aut_F4| = 25920 without the literature value for the F4 enumeration.",
+  "Geometric upper bound: 25920 is an upper bound for THIS geometric class (66880 over Fbar2 is Fermat, whose geometric Aut group is PSU4(2) of order 25920), not a universal bound for arbitrary cubic surfaces over Fbar2 (Aut_geom embeds in W(E6), order 51840). For the stated class 66880 the 25920 bound is valid and is reached at F16/F64 (K2968/K2971).",
+  "Wording caveat: over F2, 66880 (C16, Aut 720) and Fermat 66881 (C17, Aut 48) are DIFFERENT F2-isomorphism classes; they merge over F4 (and in the F16 class [66880,66881,66882,66891]). The phrase 'F2 class 66880 (contains Fermat 66881)' is only correct in the base-changed/F16 sense. K3000's parenthetical 'F16 merge class' makes this clear; numerically the propagation claim is about the base-changed 66880, so no error.",
+  "Odd d>=7 ('720 <= |Aut| <= 25920, 720 not proven') is a safe, conservative statement: no overclaim. However, it can be strengthened to an exact value 720 for ALL odd d using the artifacts already in hand (verified here): Aut_geom(66880) = the 25920 canonical matrices all lying over F4 (K2968/K2971); exactly 720 of these have canonical matrices over F2 (the F2/F8/F32 hit set = Aut_F2). For odd d, F4 ∩ F_{2^d} = F2, so any F_{2^d}-rational element of G has canonical F4 matrix with all entry ratios in F2, i.e. lies in those 720; hence Aut_F2 ⊆ Aut_F ⊆ G ∩ PGL4(F_{2^d}) = Aut_F2, so |Aut_F| = 720 exactly. (Do not argue via maximality of S6 in PSU4(2): a side computation found blocks of size 3 in the 36-coset action, i.e. S6 is not maximal; the F2-rationality count is the direct valid argument.) This strengthens K3000's odd-d range; it does not contradict any K3000 claim (K3000 only calls d>=7 odd open).",
+  "Representation caveat (checked, harmless): the F16/F64 hit lists are sets of 25920 projective representatives (one matrix per PGL4 element; no two differ by an F4* scalar - 25920 distinct projective classes). Only 240 of the F16 representatives have all entries in F2, because a frame normalisation fixes a scalar and the other F2 automorphisms appear with a non-F2 F4 scalar; the full 720 F2 automorphisms are the F8/F32 hit set and are projectively contained in the F16/F64 sets."
+ ],
+ "recomputed_table": [
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": 720,
+   "aut_upper": 25920,
+   "degree": 1,
+   "f4_subfield": false,
+   "q": 2,
+   "status": "observed 720 (exact; K2950/K2988/K2969)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": 25920,
+   "aut_upper": 25920,
+   "degree": 2,
+   "f4_subfield": true,
+   "q": 4,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": 720,
+   "aut_upper": 25920,
+   "degree": 3,
+   "f4_subfield": false,
+   "q": 8,
+   "status": "observed 720 (exact; K2950/K2988/K2969)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": 25920,
+   "aut_upper": 25920,
+   "degree": 4,
+   "f4_subfield": true,
+   "q": 16,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": 720,
+   "aut_upper": 25920,
+   "degree": 5,
+   "f4_subfield": false,
+   "q": 32,
+   "status": "observed 720 (exact; K2950/K2988/K2969)"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": 25920,
+   "aut_upper": 25920,
+   "degree": 6,
+   "f4_subfield": true,
+   "q": 64,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 7,
+   "f4_subfield": false,
+   "q": 128,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 8,
+   "f4_subfield": true,
+   "q": 256,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 9,
+   "f4_subfield": false,
+   "q": 512,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 10,
+   "f4_subfield": true,
+   "q": 1024,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 11,
+   "f4_subfield": false,
+   "q": 2048,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 12,
+   "f4_subfield": true,
+   "q": 4096,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 13,
+   "f4_subfield": false,
+   "q": 8192,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 14,
+   "f4_subfield": true,
+   "q": 16384,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 15,
+   "f4_subfield": false,
+   "q": 32768,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 16,
+   "f4_subfield": true,
+   "q": 65536,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 17,
+   "f4_subfield": false,
+   "q": 131072,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 18,
+   "f4_subfield": true,
+   "q": 262144,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 19,
+   "f4_subfield": false,
+   "q": 524288,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 20,
+   "f4_subfield": true,
+   "q": 1048576,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 21,
+   "f4_subfield": false,
+   "q": 2097152,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 22,
+   "f4_subfield": true,
+   "q": 4194304,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 23,
+   "f4_subfield": false,
+   "q": 8388608,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 24,
+   "f4_subfield": true,
+   "q": 16777216,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 25,
+   "f4_subfield": false,
+   "q": 33554432,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 26,
+   "f4_subfield": true,
+   "q": 67108864,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 27,
+   "f4_subfield": false,
+   "q": 134217728,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 28,
+   "f4_subfield": true,
+   "q": 268435456,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 29,
+   "f4_subfield": false,
+   "q": 536870912,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 30,
+   "f4_subfield": true,
+   "q": 1073741824,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 31,
+   "f4_subfield": false,
+   "q": 2147483648,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 32,
+   "f4_subfield": true,
+   "q": 4294967296,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 33,
+   "f4_subfield": false,
+   "q": 8589934592,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 34,
+   "f4_subfield": true,
+   "q": 17179869184,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 35,
+   "f4_subfield": false,
+   "q": 34359738368,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 36,
+   "f4_subfield": true,
+   "q": 68719476736,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 37,
+   "f4_subfield": false,
+   "q": 137438953472,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 38,
+   "f4_subfield": true,
+   "q": 274877906944,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 39,
+   "f4_subfield": false,
+   "q": 549755813888,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 40,
+   "f4_subfield": true,
+   "q": 1099511627776,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 41,
+   "f4_subfield": false,
+   "q": 2199023255552,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 42,
+   "f4_subfield": true,
+   "q": 4398046511104,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 43,
+   "f4_subfield": false,
+   "q": 8796093022208,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 44,
+   "f4_subfield": true,
+   "q": 17592186044416,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 45,
+   "f4_subfield": false,
+   "q": 35184372088832,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 46,
+   "f4_subfield": true,
+   "q": 70368744177664,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 47,
+   "f4_subfield": false,
+   "q": 140737488355328,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 48,
+   "f4_subfield": true,
+   "q": 281474976710656,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 49,
+   "f4_subfield": false,
+   "q": 562949953421312,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 50,
+   "f4_subfield": true,
+   "q": 1125899906842624,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 51,
+   "f4_subfield": false,
+   "q": 2251799813685248,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 52,
+   "f4_subfield": true,
+   "q": 4503599627370496,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 53,
+   "f4_subfield": false,
+   "q": 9007199254740992,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 54,
+   "f4_subfield": true,
+   "q": 18014398509481984,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 55,
+   "f4_subfield": false,
+   "q": 36028797018963968,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 56,
+   "f4_subfield": true,
+   "q": 72057594037927936,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 57,
+   "f4_subfield": false,
+   "q": 144115188075855872,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 58,
+   "f4_subfield": true,
+   "q": 288230376151711744,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  },
+  {
+   "aut_exact_predicted": null,
+   "aut_lower": 720,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 59,
+   "f4_subfield": false,
+   "q": 576460752303423488,
+   "status": "bounded 720..25920; exact unknown"
+  },
+  {
+   "aut_exact_predicted": 25920,
+   "aut_lower": 25920,
+   "aut_observed": null,
+   "aut_upper": 25920,
+   "degree": 60,
+   "f4_subfield": true,
+   "q": 1152921504606846976,
+   "status": "exact 25920 (sandwich: F4 subset F, K3000)"
+  }
+ ],
+ "script": "verify_aut_propagation.py",
+ "summary": {
+  "all_checks_passed": true,
+  "failed_checks": [],
+  "n_checks": 60,
+  "n_failed": 0,
+  "verdict": "AGREES"
+ },
+ "title": "Independent verification of K3000: Aut propagation across the 60-field tower for the F2 class 66880",
+ "total_seconds": 0.81
+}

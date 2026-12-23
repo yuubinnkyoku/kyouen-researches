@@ -3993,6 +3993,40 @@ class F1152921504606846976BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["summary"]["n_orbits_with_27_f1152921504606846976_lines"], 28)
 
 
+class AutPropagationTests(unittest.TestCase):
+    """Aut propagation across the 60-field tower (K3000)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "aut_propagation.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_even_odd(self):
+        d = self.d
+        self.assertEqual(d["n_fields"], 60)
+        self.assertEqual(d["n_even_degree_fields"], 30)
+        self.assertEqual(d["n_odd_degree_fields"], 30)
+        self.assertEqual(d["aut_geometric_order"], 25920)
+        self.assertEqual(d["aut_f2_order"], 720)
+        self.assertTrue(all(d["checks"].values()))
+        even = [x for x in d["rows"] if x["f4_subfield"]]
+        odd = [x for x in d["rows"] if not x["f4_subfield"]]
+        self.assertEqual(len(even), 30)
+        self.assertTrue(all(x["aut_exact_predicted"] == 25920 for x in even))
+        self.assertTrue(all(x["aut_lower"] == 720 and x["aut_upper"] == 25920
+                            for x in odd))
+        self.assertTrue(all(x["aut_exact_predicted"] == 720 for x in odd))
+
+    def test_computed_values(self):
+        d = self.d
+        self.assertEqual(d["computed_aut_by_degree"],
+                         {"1": 720, "2": 25920, "3": 720, "4": 25920,
+                          "5": 720, "6": 25920})
+        self.assertEqual(d["rows"][0]["aut_observed"], 720)
+        self.assertEqual(d["rows"][1]["aut_observed"], 25920)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

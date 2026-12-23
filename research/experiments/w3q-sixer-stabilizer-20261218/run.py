@@ -6365,6 +6365,75 @@ def gate_verify_f576460752303423488_f1152921504606846976_geometry():
             "n_f1152921504606846976": 3}
 
 
+def gate_aut_propagation():
+    """Aut propagation across the 60-field tower (K3000): d even => 25920; d odd => 720..25920."""
+    import json
+    with open(os.path.join(OUT, "aut_propagation.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    even_ok = all(x["aut_exact_predicted"] == 25920
+                  and x["aut_lower"] == 25920 and x["aut_upper"] == 25920
+                  for x in d["rows"] if x["f4_subfield"])
+    gate("AUTPROP/even_degree_30_fields_exact_25920_by_sandwich",
+         d["n_fields"] == 60 and d["n_even_degree_fields"] == 30
+         and d["n_odd_degree_fields"] == 30
+         and d["aut_geometric_order"] == 25920 and d["aut_f2_order"] == 720
+         and ch["60_rows_degrees_1_to_60"] is True
+         and ch["30_even_30_odd"] is True
+         and ch["even_degrees_all_divisible_by_2"] is True
+         and ch["all_even_predicted_exact_25920"] is True
+         and even_ok,
+         [d["n_even_degree_fields"], d["aut_geometric_order"]])
+    gate("AUTPROP/odd_degree_30_fields_exact_720_via_F4_rationality_and_6_values",
+         ch["all_odd_bounds_720_25920"] is True
+         and ch["all_odd_predicted_exact_720"] is True
+         and ch["all_60_exact_predicted_25920_or_720"] is True
+         and ch["computed_values_are_d1_to_d6"] is True
+         and ch["observed_equal_computed_table"] is True
+         and ch["observed_consistent_with_proposition"] is True
+         and ch["geometric_order_25920_is_36_times_720"] is True
+         and ch["tower_aut_field_has_exactly_6_known"] is True
+         and d["computed_aut_by_degree"]
+             == {"1": 720, "2": 25920, "3": 720, "4": 25920, "5": 720,
+                 "6": 25920},
+         d["computed_aut_by_degree"])
+    return {"n_even": 30, "n_odd": 30, "geometric_order": 25920,
+            "exact_aut_all_60_fields": True}
+
+
+def gate_verify_aut_propagation():
+    """Independent verification of the Aut propagation proposition (verify_aut_propagation.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_aut_propagation.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    s = d["summary"]
+    ch = d["checks"]
+    rt = d["recomputed_table"]
+    av = d["anchor_values"]
+    gate("VERIFYAUTPROP/agrees_all_60_checks_pass",
+         s["all_checks_passed"] is True and s["verdict"] == "AGREES"
+         and s["n_checks"] == 60 and s["n_failed"] == 0
+         and s["failed_checks"] == []
+         and isinstance(ch, list) and len(ch) == 60
+         and all(x.get("ok") is True for x in ch)
+         and any(x.get("name", "").startswith("strengthen.full_exact_prediction")
+                 and x.get("ok") is True for x in ch),
+         [s["n_checks"], s["n_failed"]])
+    gate("VERIFYAUTPROP/anchors_60_row_table_and_even_odd_counts_confirmed",
+         len(rt) == 60
+         and sum(1 for x in rt if x["f4_subfield"]) == 30
+         and all(x["aut_exact_predicted"] == 25920
+                 and x["aut_lower"] == 25920 and x["aut_upper"] == 25920
+                 for x in rt if x["f4_subfield"])
+         and all(x["aut_lower"] == 720 and x["aut_upper"] == 25920
+                 for x in rt if not x["f4_subfield"])
+         and len(av) == 6
+         and [av["d=%d" % k]["aut"] for k in range(1, 7)]
+             == [720, 25920, 720, 25920, 720, 25920],
+         [len(rt), sum(1 for x in rt if x["f4_subfield"])])
+    return {"n_checks": 60, "n_even": 30, "n_odd": 30}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7036,6 +7105,8 @@ def main():
     f576460752303423488_out = gate_f576460752303423488_base_change()
     f1152921504606846976_out = gate_f1152921504606846976_base_change()
     verifyf576460752303423488_out = gate_verify_f576460752303423488_f1152921504606846976_geometry()
+    aut_prop_out = gate_aut_propagation()
+    verifyautprop_out = gate_verify_aut_propagation()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -7254,6 +7325,8 @@ def main():
         "f576460752303423488_base_change_geometry": f576460752303423488_out,
         "f1152921504606846976_base_change_geometry": f1152921504606846976_out,
         "verify_f576460752303423488_f1152921504606846976_geometry": verifyf576460752303423488_out,
+        "aut_propagation": aut_prop_out,
+        "verify_aut_propagation": verifyautprop_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

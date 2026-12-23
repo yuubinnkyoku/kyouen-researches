@@ -66,7 +66,7 @@ INVARIANTS = {
     64: "two-point complete (21 values); tangent profile 19 values (incomplete)",
 }
 
-AUT = {2: 720, 4: 25920, 16: 25920, 32: 720, 64: 25920}
+AUT = {2: 720, 4: 25920, 8: 720, 16: 25920, 32: 720, 64: 25920}
 
 
 def load(name):
@@ -172,9 +172,10 @@ def main():
         "notes": {
             "n_iso_classes": "exact for q<=64; otherwise [lower, upper] where lower = "
                              "#Frobenius classes and upper = closure bound.",
-            "aut": "computed: F2=720, F16=F64=25920 (=|PSU4(2)|, geometric group), "
-                   "F32=720; F4=25920 (Fermat class, mass); F1024 predicted 25920 "
-                   "(F4 subset F1024, sandwich) - not enumerated.",
+            "aut": "computed: F2=720, F8=720, F16=25920, F32=720, F64=25920, F4=25920 "
+                   "(Fermat class, mass). Sandwich propagation (K3000): for d even "
+                   "(F4 subset F_{2^d}) |Aut|=25920 exactly; for d odd "
+                   "720 <= |Aut| <= 25920 (exact 720 computed at d=1,3,5 only).",
             "n_27_line_orbits": "reps whose 27 lines are all defined over F_q "
                                 "(= Frob class C1).",
         },
