@@ -1051,6 +1051,22 @@
    "trace": -2
   }
  ],
+ "config_point_distributions": {
+  "max_tv_q2": "ds36 901/5184",
+  "schemes": 10,
+  "support_sizes": {
+   "ds36": 10,
+   "dsline432": 8,
+   "flags135": 12,
+   "int135": 12,
+   "lines27": 9,
+   "pairs351": 11,
+   "sixerline432": 8,
+   "sixers72": 7,
+   "skew216": 9,
+   "tri45": 12
+  }
+ },
  "config_point_statistics": {
   "means": [
    1,
@@ -11940,10 +11956,46 @@
    ],
    "gate": "GCDBC/g45_most_negative_g20_g40_cross_only_g360_zero",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "ds36": 10,
+     "dsline432": 8,
+     "flags135": 12,
+     "int135": 12,
+     "lines27": 9,
+     "pairs351": 11,
+     "sixerline432": 8,
+     "sixers72": 7,
+     "skew216": 9,
+     "tri45": 12
+    },
+    true
+   ],
+   "gate": "CFGDIST/support_sizes_and_distribution_coeff_sums",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true,
+    "901/5184"
+   ],
+   "gate": "CFGDIST/zero_probs_TV_q2_haar_moments_3_4",
+   "ok": true
+  },
+  {
+   "detail": [
+    12,
+    8
+   ],
+   "gate": "CFGDIST/symmetry_flags_int_sixerline_dsline_and_q2_census",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 838,
+ "gates_total": 841,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

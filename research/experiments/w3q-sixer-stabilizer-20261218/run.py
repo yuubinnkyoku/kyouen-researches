@@ -8414,6 +8414,82 @@ def gate_gcd_divisor_base_change():
             "neg_cross": d["neg_g_cross"]}
 
 
+def gate_config_point_distributions():
+    """Exact distributions of configuration point counts (K3077)."""
+    import json
+    from fractions import Fraction
+    with open(os.path.join(OUT, "config_point_distributions.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    per = d["per_scheme"]
+    ch = d["checks"]
+    sizes = {"lines27": 9, "ds36": 10, "tri45": 12, "sixers72": 7,
+             "int135": 12, "skew216": 9, "pairs351": 11, "flags135": 12,
+             "sixerline432": 8, "dsline432": 8}
+    sums_ok = True
+    for S, p in per.items():
+        for co in p["distribution_coeffs"].values():
+            fr = [Fraction(x) for x in co]
+            if fr not in ([Fraction(1)] + [Fraction(0)] * 4,
+                          [Fraction(0)] * 5):
+                pass
+        for j in range(5):
+            tot = sum(Fraction(co[j]) for co in p["distribution_coeffs"].values())
+            if tot != (1 if j == 0 else 0):
+                sums_ok = False
+    gate("CFGDIST/support_sizes_and_distribution_coeff_sums",
+         ch["distributions_sum_to_1_coeffwise"]
+         and ch["q2_distribution_matches_36_orbit_census"]
+         and d["mismatches"] == [] and d["q2_mismatches"] == []
+         and {S: per[S]["support_size"] for S in d["schemes"]} == sizes
+         and sums_ok
+         and sorted(per["sixers72"]["values"]) == [0, 2, 4, 6, 12, 30, 72]
+         and sorted(per["lines27"]["values"]) == [0, 1, 2, 3, 5, 7, 9, 15, 27],
+         [ {S: per[S]["support_size"] for S in d["schemes"]}, sums_ok])
+    zq = {"lines27": "19/45", "ds36": "121/192", "tri45": "289/720",
+          "sixers72": "9079/11520", "int135": "449/720", "skew216": "1631/2304",
+          "pairs351": "121/288", "flags135": "449/720",
+          "sixerline432": "4787/5760", "dsline432": "4787/5760"}
+    zh = {"lines27": "371/810", "ds36": "1183/2592", "tri45": "19/45",
+          "sixers72": "34469/51840", "int135": "271/405",
+          "skew216": "6385/10368", "pairs351": "143/324",
+          "flags135": "271/405", "sixerline432": "43049/51840",
+          "dsline432": "43049/51840"}
+    tv2 = {"lines27": "67/1080", "ds36": "901/5184", "tri45": "229/5184",
+           "sixers72": "6589/51840", "int135": "559/6912",
+           "skew216": "1001/10368", "pairs351": "823/6912",
+           "flags135": "559/6912", "sixerline432": "625/20736",
+           "dsline432": "625/20736"}
+    okz = all(per[S]["q2_probabilities"]["0"] == zq[S]
+              and per[S]["haar_probabilities"]["0"] == zh[S]
+              and per[S]["tv_to_haar"]["2"] == tv2[S] for S in d["schemes"])
+    m34 = {"lines27": ("15", "116"), "ds36": ("16", "152"),
+           "tri45": ("17", "198"), "sixers72": ("55", "1345"),
+           "int135": ("173", "10043"), "skew216": ("474", "56546"),
+           "pairs351": ("2252", "411921"), "flags135": ("173", "10043"),
+           "sixerline432": ("3066", "825516"),
+           "dsline432": ("3066", "825516")}
+    okm = all((per[S]["haar_moments_1_to_4"][2],
+               per[S]["haar_moments_1_to_4"][3]) == m34[S]
+              for S in d["schemes"])
+    gate("CFGDIST/zero_probs_TV_q2_haar_moments_3_4",
+         okz and okm
+         and per["lines27"]["tv_to_haar"]["128"] == "144430777/289910292480",
+         [okz, okm, per["ds36"]["tv_to_haar"]["2"]])
+    gate("CFGDIST/symmetry_flags_int_sixerline_dsline_and_q2_census",
+         per["flags135"]["distribution_coeffs"] == per["int135"]["distribution_coeffs"]
+         and per["sixerline432"]["distribution_coeffs"] == per["dsline432"]["distribution_coeffs"]
+         and per["flags135"]["haar_probabilities"] == per["int135"]["haar_probabilities"]
+         and per["sixerline432"]["q2_probabilities"] == per["dsline432"]["q2_probabilities"]
+         and len(d["q_values"]) == 24
+         and float(Fraction(per["sixerline432"]["tv_to_haar"]["128"])) < 0.001
+         and all(float(Fraction(per[S]["tv_to_haar"]["128"])) < 0.003
+                 for S in d["schemes"]),
+         [per["flags135"]["support_size"], per["sixerline432"]["support_size"]])
+    return {"schemes": 10, "support_sizes": sizes,
+            "max_tv_q2": "ds36 901/5184"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9149,6 +9225,7 @@ def main():
     base_change_cross_correlation_out = gate_base_change_cross_correlation()
     adams_power_map_out = gate_adams_power_map()
     gcd_divisor_base_change_out = gate_gcd_divisor_base_change()
+    config_point_distributions_out = gate_config_point_distributions()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9431,6 +9508,7 @@ def main():
         "base_change_cross_correlation": base_change_cross_correlation_out,
         "adams_power_map": adams_power_map_out,
         "gcd_divisor_base_change": gcd_divisor_base_change_out,
+        "config_point_distributions": config_point_distributions_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

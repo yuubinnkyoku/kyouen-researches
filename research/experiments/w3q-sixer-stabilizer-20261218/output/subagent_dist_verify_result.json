@@ -1,0 +1,1925 @@
+{
+  "atomic_claimed_values_compared": 1212,
+  "claimed_vs_rebuilt_diffs": [],
+  "coeff_sum_failures": [],
+  "direct_class_probability_route_bad": [],
+  "generated_utc": "2026-12-23T18:50:12.707709+00:00",
+  "inputs_sha256": {
+    "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-sixer-stabilizer-20261218\\output\\config_point_distributions.json": "061a7d2bb11091b84ebbf67e1e7d7a158b207d0e978227f26005fd18847d46ab",
+    "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-sixer-stabilizer-20261218\\output\\config_stats_10sets.json": "a6397ca783744e3c712538b4464cd43e279b0851487203c1f9b20c8c04880eff",
+    "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-sixer-stabilizer-20261218\\output\\f2_isomorphism_classes.json": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac",
+    "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-sixer-stabilizer-20261218\\output\\field_spectrum.json": "e9c923c6625d56b6c2169e9aac232743fc024e077ac02059a3fe3b739f7e6bb0",
+    "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-sixer-stabilizer-20261218\\output\\we6_set_census.json": "e0e4f04de1173ed296ae6c3bb2902c43df87be72bc0f41d7a0a8d6c8403bffed"
+  },
+  "k3070_comparison": {
+    "ds36": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "3",
+        "-6",
+        "4",
+        "-1",
+        "1"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "dsline432": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "-1",
+        "1",
+        "-1",
+        "2"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "26",
+        "-113",
+        "371",
+        "-690",
+        "558"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "flags135": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "8",
+        "-13",
+        "37",
+        "-62",
+        "48"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "int135": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "8",
+        "-13",
+        "37",
+        "-62",
+        "48"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "lines27": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "3",
+        "-1",
+        "1",
+        "-2",
+        "3"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "pairs351": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "2",
+        "-1",
+        "0",
+        "0",
+        "1"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "32",
+        "-94",
+        "245",
+        "-434",
+        "377"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "sixerline432": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "-1",
+        "1",
+        "-1",
+        "2"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "26",
+        "-113",
+        "371",
+        "-690",
+        "558"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "sixers72": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "1"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "5",
+        "-10",
+        "11",
+        "-16",
+        "23"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "skew216": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "1"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "10",
+        "-37",
+        "92",
+        "-164",
+        "147"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    },
+    "tri45": {
+      "haar_mean_match_k3070": true,
+      "haar_second_match_k3070": true,
+      "mean_coeffs": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "mean_coeffs_match_k3070": true,
+      "q2_mean_match_k3070_poly": true,
+      "q2_second_match_k3070_poly": true,
+      "second_moment_coeffs": [
+        "3",
+        "-2",
+        "4",
+        "-4",
+        "1"
+      ],
+      "second_moment_coeffs_match_k3070": true
+    }
+  },
+  "meta_checks": {
+    "formula": true,
+    "mismatches_equal_independent": true,
+    "mismatches_present_list_empty": true,
+    "per_scheme_has_all_10": true,
+    "q2_mismatches_equal_independent": true,
+    "q2_mismatches_present_list_empty": true,
+    "q_values_equal_24": true,
+    "schemes_equal": true,
+    "schemes_equal_expected_order": true,
+    "title_present_nonempty": true,
+    "top_level_keys_exact": true
+  },
+  "mismatches": [],
+  "moment_claims_ok": {
+    "ds36": true,
+    "dsline432": true,
+    "flags135": true,
+    "int135": true,
+    "lines27": true,
+    "pairs351": true,
+    "sixerline432": true,
+    "sixers72": true,
+    "skew216": true,
+    "tri45": true
+  },
+  "moments": {
+    "ds36": {
+      "haar": [
+        "1",
+        "3",
+        "16",
+        "152"
+      ],
+      "q2": [
+        "1/2",
+        "15/16",
+        "3",
+        "271/16"
+      ]
+    },
+    "dsline432": {
+      "haar": [
+        "1",
+        "26",
+        "3066",
+        "825516"
+      ],
+      "q2": [
+        "3/4",
+        "87/8",
+        "1651/4",
+        "53797/2"
+      ]
+    },
+    "flags135": {
+      "haar": [
+        "1",
+        "8",
+        "173",
+        "10043"
+      ],
+      "q2": [
+        "1",
+        "6",
+        "1011/16",
+        "4257/4"
+      ]
+    },
+    "int135": {
+      "haar": [
+        "1",
+        "8",
+        "173",
+        "10043"
+      ],
+      "q2": [
+        "1",
+        "6",
+        "1011/16",
+        "4257/4"
+      ]
+    },
+    "lines27": {
+      "haar": [
+        "1",
+        "3",
+        "15",
+        "116"
+      ],
+      "q2": [
+        "1",
+        "43/16",
+        "91/8",
+        "135/2"
+      ]
+    },
+    "pairs351": {
+      "haar": [
+        "2",
+        "32",
+        "2252",
+        "411921"
+      ],
+      "q2": [
+        "25/16",
+        "249/16",
+        "3427/8",
+        "180727/8"
+      ]
+    },
+    "sixerline432": {
+      "haar": [
+        "1",
+        "26",
+        "3066",
+        "825516"
+      ],
+      "q2": [
+        "3/4",
+        "87/8",
+        "1651/4",
+        "53797/2"
+      ]
+    },
+    "sixers72": {
+      "haar": [
+        "1",
+        "5",
+        "55",
+        "1345"
+      ],
+      "q2": [
+        "9/16",
+        "35/16",
+        "251/16",
+        "389/2"
+      ]
+    },
+    "skew216": {
+      "haar": [
+        "1",
+        "10",
+        "474",
+        "56546"
+      ],
+      "q2": [
+        "9/16",
+        "51/16",
+        "947/16",
+        "2210"
+      ]
+    },
+    "tri45": {
+      "haar": [
+        "1",
+        "3",
+        "17",
+        "198"
+      ],
+      "q2": [
+        "1",
+        "41/16",
+        "157/16",
+        "413/8"
+      ]
+    }
+  },
+  "negative_probabilities": [],
+  "per_scheme": {
+    "ds36": {
+      "distribution_coeffs": {
+        "0": [
+          "1183/2592",
+          "229/864",
+          "3/32",
+          "349/2592",
+          "7/432"
+        ],
+        "1": [
+          "14/45",
+          "-1/18",
+          "0",
+          "-1/18",
+          "0"
+        ],
+        "12": [
+          "1/1152",
+          "-7/1152",
+          "1/128",
+          "23/1152",
+          "-7/192"
+        ],
+        "16": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "2": [
+          "13/96",
+          "-1/32",
+          "-3/32",
+          "-5/96",
+          "-1/8"
+        ],
+        "3": [
+          "1/27",
+          "-1/18",
+          "0",
+          "-7/54",
+          "1/9"
+        ],
+        "36": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "4": [
+          "11/288",
+          "-19/288",
+          "-1/32",
+          "17/288",
+          "0"
+        ],
+        "6": [
+          "13/864",
+          "-1/32",
+          "1/32",
+          "-5/864",
+          "0"
+        ],
+        "8": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "3",
+        "16",
+        "152"
+      ],
+      "haar_zero": "1183/2592",
+      "q2_moments": [
+        "1/2",
+        "15/16",
+        "3",
+        "271/16"
+      ],
+      "q2_support_nonzero": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        16
+      ],
+      "q2_zero": "121/192",
+      "support_size": 10,
+      "tv_q128": "722384725/347892350976",
+      "tv_q2": "901/5184",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12,
+        16,
+        36
+      ],
+      "zero_prob_coeffs": [
+        "1183/2592",
+        "229/864",
+        "3/32",
+        "349/2592",
+        "7/432"
+      ]
+    },
+    "dsline432": {
+      "distribution_coeffs": {
+        "0": [
+          "43049/51840",
+          "151/3456",
+          "-39/640",
+          "-317/10368",
+          "-59/1728"
+        ],
+        "120": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "2": [
+          "1/10",
+          "0",
+          "1/10",
+          "0",
+          "0"
+        ],
+        "24": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ],
+        "36": [
+          "1/216",
+          "0",
+          "0",
+          "1/216",
+          "0"
+        ],
+        "432": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "6": [
+          "1/36",
+          "-1/18",
+          "0",
+          "1/36",
+          "0"
+        ],
+        "8": [
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-1/32",
+          "0"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "26",
+        "3066",
+        "825516"
+      ],
+      "haar_zero": "43049/51840",
+      "q2_moments": [
+        "3/4",
+        "87/8",
+        "1651/4",
+        "53797/2"
+      ],
+      "q2_support_nonzero": [
+        0,
+        2,
+        6,
+        8,
+        36,
+        120
+      ],
+      "q2_zero": "4787/5760",
+      "support_size": 8,
+      "tv_q128": "815368975/1391569403904",
+      "tv_q2": "625/20736",
+      "values": [
+        0,
+        2,
+        6,
+        8,
+        24,
+        36,
+        120,
+        432
+      ],
+      "zero_prob_coeffs": [
+        "43049/51840",
+        "151/3456",
+        "-39/640",
+        "-317/10368",
+        "-59/1728"
+      ]
+    },
+    "flags135": {
+      "distribution_coeffs": {
+        "0": [
+          "271/405",
+          "-5/54",
+          "0",
+          "-11/162",
+          "4/27"
+        ],
+        "1": [
+          "3/16",
+          "1/16",
+          "1/16",
+          "1/16",
+          "-1/8"
+        ],
+        "11": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ],
+        "135": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "15": [
+          "1/1152",
+          "-7/1152",
+          "1/128",
+          "23/1152",
+          "-7/192"
+        ],
+        "18": [
+          "1/216",
+          "0",
+          "0",
+          "1/216",
+          "0"
+        ],
+        "2": [
+          "1/24",
+          "0",
+          "0",
+          "1/24",
+          "0"
+        ],
+        "3": [
+          "1/48",
+          "-1/48",
+          "0",
+          "-1/16",
+          "-1/48"
+        ],
+        "45": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "6": [
+          "1/36",
+          "1/18",
+          "0",
+          "-1/36",
+          "0"
+        ],
+        "7": [
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-1/32",
+          "0"
+        ],
+        "9": [
+          "1/96",
+          "-1/96",
+          "-1/32",
+          "1/32",
+          "0"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "8",
+        "173",
+        "10043"
+      ],
+      "haar_zero": "271/405",
+      "q2_moments": [
+        "1",
+        "6",
+        "1011/16",
+        "4257/4"
+      ],
+      "q2_support_nonzero": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        9,
+        18,
+        45
+      ],
+      "q2_zero": "449/720",
+      "support_size": 12,
+      "tv_q128": "67745093/57982058496",
+      "tv_q2": "559/6912",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        9,
+        11,
+        15,
+        18,
+        45,
+        135
+      ],
+      "zero_prob_coeffs": [
+        "271/405",
+        "-5/54",
+        "0",
+        "-11/162",
+        "4/27"
+      ]
+    },
+    "int135": {
+      "distribution_coeffs": {
+        "0": [
+          "271/405",
+          "-5/54",
+          "0",
+          "-11/162",
+          "4/27"
+        ],
+        "1": [
+          "3/16",
+          "1/16",
+          "1/16",
+          "1/16",
+          "-1/8"
+        ],
+        "11": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ],
+        "135": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "15": [
+          "1/1152",
+          "-7/1152",
+          "1/128",
+          "23/1152",
+          "-7/192"
+        ],
+        "18": [
+          "1/216",
+          "0",
+          "0",
+          "1/216",
+          "0"
+        ],
+        "2": [
+          "1/24",
+          "0",
+          "0",
+          "1/24",
+          "0"
+        ],
+        "3": [
+          "1/48",
+          "-1/48",
+          "0",
+          "-1/16",
+          "-1/48"
+        ],
+        "45": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "6": [
+          "1/36",
+          "1/18",
+          "0",
+          "-1/36",
+          "0"
+        ],
+        "7": [
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-1/32",
+          "0"
+        ],
+        "9": [
+          "1/96",
+          "-1/96",
+          "-1/32",
+          "1/32",
+          "0"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "8",
+        "173",
+        "10043"
+      ],
+      "haar_zero": "271/405",
+      "q2_moments": [
+        "1",
+        "6",
+        "1011/16",
+        "4257/4"
+      ],
+      "q2_support_nonzero": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        9,
+        18,
+        45
+      ],
+      "q2_zero": "449/720",
+      "support_size": 12,
+      "tv_q128": "67745093/57982058496",
+      "tv_q2": "559/6912",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        9,
+        11,
+        15,
+        18,
+        45,
+        135
+      ],
+      "zero_prob_coeffs": [
+        "271/405",
+        "-5/54",
+        "0",
+        "-11/162",
+        "4/27"
+      ]
+    },
+    "lines27": {
+      "distribution_coeffs": {
+        "0": [
+          "371/810",
+          "-1/27",
+          "-1/10",
+          "-1/81",
+          "4/27"
+        ],
+        "1": [
+          "31/96",
+          "1/32",
+          "3/32",
+          "1/96",
+          "-1/8"
+        ],
+        "15": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "2": [
+          "1/10",
+          "0",
+          "1/10",
+          "0",
+          "0"
+        ],
+        "27": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "3": [
+          "89/1152",
+          "-7/1152",
+          "-7/128",
+          "-1/1152",
+          "-11/192"
+        ],
+        "5": [
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-1/32",
+          "0"
+        ],
+        "7": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ],
+        "9": [
+          "1/216",
+          "0",
+          "0",
+          "1/216",
+          "0"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "3",
+        "15",
+        "116"
+      ],
+      "haar_zero": "371/810",
+      "q2_moments": [
+        "1",
+        "43/16",
+        "91/8",
+        "135/2"
+      ],
+      "q2_support_nonzero": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        9,
+        15
+      ],
+      "q2_zero": "19/45",
+      "support_size": 9,
+      "tv_q128": "144430777/289910292480",
+      "tv_q2": "67/1080",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        15,
+        27
+      ],
+      "zero_prob_coeffs": [
+        "371/810",
+        "-1/27",
+        "-1/10",
+        "-1/81",
+        "4/27"
+      ]
+    },
+    "pairs351": {
+      "distribution_coeffs": {
+        "0": [
+          "143/324",
+          "-1/27",
+          "0",
+          "-31/324",
+          "4/27"
+        ],
+        "1": [
+          "13/40",
+          "1/8",
+          "1/8",
+          "1/8",
+          "0"
+        ],
+        "11": [
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-1/32",
+          "0"
+        ],
+        "111": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "15": [
+          "13/1152",
+          "-19/1152",
+          "-3/128",
+          "59/1152",
+          "-7/192"
+        ],
+        "3": [
+          "1/12",
+          "-1/12",
+          "-1/16",
+          "-1/8",
+          "-7/48"
+        ],
+        "31": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ],
+        "351": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "36": [
+          "1/216",
+          "0",
+          "0",
+          "1/216",
+          "0"
+        ],
+        "4": [
+          "1/24",
+          "0",
+          "0",
+          "1/24",
+          "0"
+        ],
+        "6": [
+          "1/18",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "haar_moments": [
+        "2",
+        "32",
+        "2252",
+        "411921"
+      ],
+      "haar_zero": "143/324",
+      "q2_moments": [
+        "25/16",
+        "249/16",
+        "3427/8",
+        "180727/8"
+      ],
+      "q2_support_nonzero": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        11,
+        15,
+        36,
+        111
+      ],
+      "q2_zero": "121/288",
+      "support_size": 11,
+      "tv_q128": "2222329/1811939328",
+      "tv_q2": "823/6912",
+      "values": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        11,
+        15,
+        31,
+        36,
+        111,
+        351
+      ],
+      "zero_prob_coeffs": [
+        "143/324",
+        "-1/27",
+        "0",
+        "-31/324",
+        "4/27"
+      ]
+    },
+    "sixerline432": {
+      "distribution_coeffs": {
+        "0": [
+          "43049/51840",
+          "151/3456",
+          "-39/640",
+          "-317/10368",
+          "-59/1728"
+        ],
+        "120": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "2": [
+          "1/10",
+          "0",
+          "1/10",
+          "0",
+          "0"
+        ],
+        "24": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ],
+        "36": [
+          "1/216",
+          "0",
+          "0",
+          "1/216",
+          "0"
+        ],
+        "432": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "6": [
+          "1/36",
+          "-1/18",
+          "0",
+          "1/36",
+          "0"
+        ],
+        "8": [
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-1/32",
+          "0"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "26",
+        "3066",
+        "825516"
+      ],
+      "haar_zero": "43049/51840",
+      "q2_moments": [
+        "3/4",
+        "87/8",
+        "1651/4",
+        "53797/2"
+      ],
+      "q2_support_nonzero": [
+        0,
+        2,
+        6,
+        8,
+        36,
+        120
+      ],
+      "q2_zero": "4787/5760",
+      "support_size": 8,
+      "tv_q128": "815368975/1391569403904",
+      "tv_q2": "625/20736",
+      "values": [
+        0,
+        2,
+        6,
+        8,
+        24,
+        36,
+        120,
+        432
+      ],
+      "zero_prob_coeffs": [
+        "43049/51840",
+        "151/3456",
+        "-39/640",
+        "-317/10368",
+        "-59/1728"
+      ]
+    },
+    "sixers72": {
+      "distribution_coeffs": {
+        "0": [
+          "34469/51840",
+          "787/3456",
+          "21/640",
+          "199/10368",
+          "-35/1728"
+        ],
+        "12": [
+          "17/1728",
+          "-1/64",
+          "-1/64",
+          "71/1728",
+          "1/32"
+        ],
+        "2": [
+          "41/160",
+          "-5/32",
+          "1/160",
+          "-1/32",
+          "-1/8"
+        ],
+        "30": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "4": [
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-1/32",
+          "0"
+        ],
+        "6": [
+          "1/27",
+          "-1/12",
+          "0",
+          "1/108",
+          "1/9"
+        ],
+        "72": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "5",
+        "55",
+        "1345"
+      ],
+      "haar_zero": "34469/51840",
+      "q2_moments": [
+        "9/16",
+        "35/16",
+        "251/16",
+        "389/2"
+      ],
+      "q2_support_nonzero": [
+        0,
+        2,
+        4,
+        6,
+        12,
+        30
+      ],
+      "q2_zero": "9079/11520",
+      "support_size": 7,
+      "tv_q128": "14077755827/6957847019520",
+      "tv_q2": "6589/51840",
+      "values": [
+        0,
+        2,
+        4,
+        6,
+        12,
+        30,
+        72
+      ],
+      "zero_prob_coeffs": [
+        "34469/51840",
+        "787/3456",
+        "21/640",
+        "199/10368",
+        "-35/1728"
+      ]
+    },
+    "skew216": {
+      "distribution_coeffs": {
+        "0": [
+          "6385/10368",
+          "403/3456",
+          "17/128",
+          "-425/10368",
+          "157/1728"
+        ],
+        "1": [
+          "1/5",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "18": [
+          "1/216",
+          "0",
+          "0",
+          "1/216",
+          "0"
+        ],
+        "2": [
+          "5/48",
+          "-1/16",
+          "-1/16",
+          "-1/48",
+          "-1/8"
+        ],
+        "20": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ],
+        "216": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "4": [
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-1/32",
+          "0"
+        ],
+        "6": [
+          "11/288",
+          "-19/288",
+          "-1/32",
+          "17/288",
+          "0"
+        ],
+        "66": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "10",
+        "474",
+        "56546"
+      ],
+      "haar_zero": "6385/10368",
+      "q2_moments": [
+        "9/16",
+        "51/16",
+        "947/16",
+        "2210"
+      ],
+      "q2_support_nonzero": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        18,
+        66
+      ],
+      "q2_zero": "1631/2304",
+      "support_size": 9,
+      "tv_q128": "1616048791/1391569403904",
+      "tv_q2": "1001/10368",
+      "values": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        18,
+        20,
+        66,
+        216
+      ],
+      "zero_prob_coeffs": [
+        "6385/10368",
+        "403/3456",
+        "17/128",
+        "-425/10368",
+        "157/1728"
+      ]
+    },
+    "tri45": {
+      "distribution_coeffs": {
+        "0": [
+          "19/45",
+          "-1/18",
+          "0",
+          "1/18",
+          "0"
+        ],
+        "1": [
+          "13/32",
+          "1/32",
+          "1/32",
+          "-1/32",
+          "-5/48"
+        ],
+        "13": [
+          "1/1152",
+          "-7/1152",
+          "1/128",
+          "23/1152",
+          "-7/192"
+        ],
+        "15": [
+          "1/1440",
+          "-1/288",
+          "1/160",
+          "-1/288",
+          "0"
+        ],
+        "2": [
+          "1/24",
+          "0",
+          "0",
+          "1/24",
+          "0"
+        ],
+        "3": [
+          "17/216",
+          "0",
+          "0",
+          "-25/216",
+          "1/9"
+        ],
+        "4": [
+          "1/36",
+          "1/18",
+          "0",
+          "-1/36",
+          "0"
+        ],
+        "45": [
+          "1/51840",
+          "-1/3456",
+          "1/640",
+          "-37/10368",
+          "5/1728"
+        ],
+        "5": [
+          "1/192",
+          "-1/64",
+          "-1/64",
+          "7/192",
+          "1/32"
+        ],
+        "6": [
+          "1/216",
+          "0",
+          "0",
+          "1/216",
+          "0"
+        ],
+        "7": [
+          "1/96",
+          "-1/96",
+          "-1/32",
+          "1/32",
+          "0"
+        ],
+        "9": [
+          "1/648",
+          "1/216",
+          "0",
+          "-5/648",
+          "-1/216"
+        ]
+      },
+      "haar_moments": [
+        "1",
+        "3",
+        "17",
+        "198"
+      ],
+      "haar_zero": "19/45",
+      "q2_moments": [
+        "1",
+        "41/16",
+        "157/16",
+        "413/8"
+      ],
+      "q2_support_nonzero": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        15
+      ],
+      "q2_zero": "289/720",
+      "support_size": 12,
+      "tv_q128": "249172531/347892350976",
+      "tv_q2": "229/5184",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        13,
+        15,
+        45
+      ],
+      "zero_prob_coeffs": [
+        "19/45",
+        "-1/18",
+        "0",
+        "1/18",
+        "0"
+      ]
+    }
+  },
+  "probability_sum_failures": [],
+  "process_checks": {
+    "independent_mismatches": [],
+    "independent_q2_mismatches": [],
+    "log_reports_mismatches_0_q2_mism_0": true,
+    "output_json_has_mismatches_key": true,
+    "output_json_has_q2_mismatches_key": true,
+    "output_json_mismatches_is_empty_list": true,
+    "output_json_q2_mismatches_is_empty_list": true,
+    "script_asserts_empty_mismatch_lists": true
+  },
+  "q128_lt_0.003": {
+    "ds36": true,
+    "dsline432": true,
+    "flags135": true,
+    "int135": true,
+    "lines27": true,
+    "pairs351": true,
+    "sixerline432": true,
+    "sixers72": true,
+    "skew216": true,
+    "tri45": true
+  },
+  "q128_max": {
+    "exact": "722384725/347892350976",
+    "float": 0.002076460499845353,
+    "scheme": "ds36"
+  },
+  "q128_tv_exact": {
+    "ds36": "722384725/347892350976",
+    "dsline432": "815368975/1391569403904",
+    "flags135": "67745093/57982058496",
+    "int135": "67745093/57982058496",
+    "lines27": "144430777/289910292480",
+    "pairs351": "2222329/1811939328",
+    "sixerline432": "815368975/1391569403904",
+    "sixers72": "14077755827/6957847019520",
+    "skew216": "1616048791/1391569403904",
+    "tri45": "249172531/347892350976"
+  },
+  "q128_tv_float": {
+    "ds36": 0.002076460499845353,
+    "dsline432": 0.0005859348248908825,
+    "flags135": 0.0011683802672282414,
+    "int135": 0.0011683802672282414,
+    "lines27": 0.0004981912707013112,
+    "pairs351": 0.0012264919501763802,
+    "sixerline432": 0.0005859348248908825,
+    "sixers72": 0.0020232919446928543,
+    "skew216": 0.0011613138277302094,
+    "tri45": 0.0007162345774517751
+  },
+  "q2_census_moment_mismatches": [],
+  "q2_mismatches": [],
+  "q2_orbit_matches": {
+    "ds36": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "dsline432": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "flags135": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "int135": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "lines27": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "pairs351": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "sixerline432": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "sixers72": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "skew216": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    },
+    "tri45": {
+      "matched_orbit_weighted": true,
+      "matched_per_class_forms_weighted": true
+    }
+  },
+  "q2_tv_claim_ok": {
+    "ds36": true,
+    "dsline432": true,
+    "flags135": true,
+    "int135": true,
+    "lines27": true,
+    "pairs351": true,
+    "sixerline432": true,
+    "sixers72": true,
+    "skew216": true,
+    "tri45": true
+  },
+  "q2_tv_exact": {
+    "ds36": "901/5184",
+    "dsline432": "625/20736",
+    "flags135": "559/6912",
+    "int135": "559/6912",
+    "lines27": "67/1080",
+    "pairs351": "823/6912",
+    "sixerline432": "625/20736",
+    "sixers72": "6589/51840",
+    "skew216": "1001/10368",
+    "tri45": "229/5184"
+  },
+  "rebuilt_checks_match": true,
+  "rebuilt_per_scheme_match": true,
+  "repo_read_only_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches",
+  "script_sha256": "3527c961bda98116d2056f780f7fea8a08f5c731c940cbd6c13f4a85867e8362",
+  "source_checks": {
+    "census": {
+      "ct_class_keys_all_25": true,
+      "ct_scheme_keys_match": true,
+      "cycle_type_bad": [],
+      "schemes": [
+        "lines27",
+        "ds36",
+        "tri45",
+        "sixers72",
+        "int135",
+        "skew216",
+        "pairs351",
+        "flags135",
+        "sixerline432",
+        "dsline432"
+      ],
+      "schemes_match_expected_order": true
+    },
+    "field_spectrum": {
+      "all_abcd_len4_int": true,
+      "factorisation_matches_abcd_bad": [],
+      "labels_are_C1_to_C25": true,
+      "labels_numeric": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25"
+      ],
+      "labels_unique": true,
+      "n_classes": 25,
+      "negative_PC_bad": [],
+      "sizes_sum": 51840,
+      "sizes_sum_W": true,
+      "sum_size_times_PC_equals_W_q4_bad": []
+    },
+    "iso_q2": {
+      "iso_per_class_classes_match": true,
+      "iso_per_class_n": 25,
+      "mass_total": "16",
+      "mass_total_16": true,
+      "n_forms": 322560,
+      "n_forms_322560": true,
+      "n_orbits": 36,
+      "n_orbits_36": true,
+      "orbit_classes_all_known": true,
+      "orbit_sizes_sum_n_forms": true,
+      "per_class_bad": [],
+      "q_is_2": true,
+      "sum_orbit_sizes": 322560
+    }
+  },
+  "symmetry": {
+    "flags135=int135": {
+      "claimed_distributions_equal": true,
+      "cycle_types_literally_equal": true,
+      "moment_vectors_equal": true,
+      "pi_maps_equal": true,
+      "recomputed_distributions_equal": true,
+      "tv_vectors_equal": true
+    },
+    "sixerline432=dsline432": {
+      "claimed_distributions_equal": true,
+      "cycle_types_literally_equal": true,
+      "moment_vectors_equal": true,
+      "pi_maps_equal": true,
+      "recomputed_distributions_equal": true,
+      "tv_vectors_equal": true
+    }
+  },
+  "verdict": "PASS",
+  "zero_claims_ok": {
+    "ds36": true,
+    "dsline432": true,
+    "flags135": true,
+    "int135": true,
+    "lines27": true,
+    "pairs351": true,
+    "sixerline432": true,
+    "sixers72": true,
+    "skew216": true,
+    "tri45": true
+  },
+  "zero_probs": {
+    "ds36": {
+      "coeffs": [
+        "1183/2592",
+        "229/864",
+        "3/32",
+        "349/2592",
+        "7/432"
+      ],
+      "haar": "1183/2592",
+      "q2": "121/192"
+    },
+    "dsline432": {
+      "coeffs": [
+        "43049/51840",
+        "151/3456",
+        "-39/640",
+        "-317/10368",
+        "-59/1728"
+      ],
+      "haar": "43049/51840",
+      "q2": "4787/5760"
+    },
+    "flags135": {
+      "coeffs": [
+        "271/405",
+        "-5/54",
+        "0",
+        "-11/162",
+        "4/27"
+      ],
+      "haar": "271/405",
+      "q2": "449/720"
+    },
+    "int135": {
+      "coeffs": [
+        "271/405",
+        "-5/54",
+        "0",
+        "-11/162",
+        "4/27"
+      ],
+      "haar": "271/405",
+      "q2": "449/720"
+    },
+    "lines27": {
+      "coeffs": [
+        "371/810",
+        "-1/27",
+        "-1/10",
+        "-1/81",
+        "4/27"
+      ],
+      "haar": "371/810",
+      "q2": "19/45"
+    },
+    "pairs351": {
+      "coeffs": [
+        "143/324",
+        "-1/27",
+        "0",
+        "-31/324",
+        "4/27"
+      ],
+      "haar": "143/324",
+      "q2": "121/288"
+    },
+    "sixerline432": {
+      "coeffs": [
+        "43049/51840",
+        "151/3456",
+        "-39/640",
+        "-317/10368",
+        "-59/1728"
+      ],
+      "haar": "43049/51840",
+      "q2": "4787/5760"
+    },
+    "sixers72": {
+      "coeffs": [
+        "34469/51840",
+        "787/3456",
+        "21/640",
+        "199/10368",
+        "-35/1728"
+      ],
+      "haar": "34469/51840",
+      "q2": "9079/11520"
+    },
+    "skew216": {
+      "coeffs": [
+        "6385/10368",
+        "403/3456",
+        "17/128",
+        "-425/10368",
+        "157/1728"
+      ],
+      "haar": "6385/10368",
+      "q2": "1631/2304"
+    },
+    "tri45": {
+      "coeffs": [
+        "19/45",
+        "-1/18",
+        "0",
+        "1/18",
+        "0"
+      ],
+      "haar": "19/45",
+      "q2": "289/720"
+    }
+  }
+}

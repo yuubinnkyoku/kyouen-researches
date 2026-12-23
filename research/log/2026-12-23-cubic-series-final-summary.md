@@ -255,3 +255,19 @@ trace モーメントの文献照合、twist/H¹。
   g=360 は cross cov 全 0; g=1,2,3,4,6,8,12,24,30,60,120 は全て正。
   K3073/K3074 の d=2..12 と完全整合。
 - 検証: **838 ゲート 0 失敗 / 515 テスト OK**; K3076 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 11 / 丸 338–340): 配置点数の完全分布
+
+詳細: `research/log/2026-12-24-configuration-point-distributions.md`。
+
+- K3077: 10 自然集合の X_S の全値確率 P(X_S=k;q) を u=1/q の 4 次多項式で厳密計算。
+  support 9,10,12,7,12,9,11,12,8,8。**P(X=0)** q=2 vs Haar (例 sixers 9079/11520 vs
+  34469/51840; lines 19/45 vs 371/810; sixerline 4787/5760 vs 43049/51840)。
+  **TV to Haar**: q=2 で .030 (sixerline) 〜 .174 (ds); q=128 で全 < .003
+  (max ds36 .002076)。Haar moments E[X³],E[X⁴] を全 10 集合で算出 (例 sixers
+  55,1345; int 173,10043; sixerline 3066,825516)。
+- DSH dist-verifier: PASS — all eight items; 2352 probs nonnegative; 240/240 sums;
+  240 TV, 40 Haar + 40 q2 moments; 1212/1212 leaf values; symmetry exact。
+- 検証: **841 ゲート 0 失敗 / 518 テスト OK**; K3077 validation エラー 0。

@@ -1962,3 +1962,20 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート GCDBC/* 3 → **838 ゲート / 515 テスト** (0 failed, OK)。
 - 残り: g ごと full matrix・g45 の担い手, g20/40 cross-only の解釈, F3 拡張,
   E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 11 / 丸 338–340): 配置点数の完全分布
+
+詳細ログ: `research/log/2026-12-24-configuration-point-distributions.md`。
+
+- K3077: 10 自然集合の X_S の全分布 P(X_S=k;q) を u=1/q の 4 次多項式で厳密計算。
+  support 9,10,12,7,12,9,11,12,8,8; P(X=0) q=2 vs Haar; TV to Haar 24 q
+  (q=2 .030〜.174; q=128 全 < .003); Haar moments 1..4 (例 sixers [1,5,55,1345],
+  int [1,8,173,10043], sixerline [1,26,3066,825516])。
+- DSH dist-verifier: PASS — all eight items; 2352 probs nonnegative; 240/240 sums;
+  240 TV, 40 Haar + 40 q2 moments; 1212/1212 leaf values; symmetry exact。
+- 新ゲート CFGDIST/* 3 → **841 ゲート / 518 テスト** (0 failed, OK)。
+- 残り: 分布漸近 (TV rate), g45 担い手・g20/40, F3 拡張, E7/E8,
+  Gassmann/分離能, zeta pullback, twist/H¹。

@@ -5663,6 +5663,61 @@ class GcdDivisorBaseChangeTests(unittest.TestCase):
         self.assertTrue(d["checks"]["g360_all_zero_cross"])
 
 
+class ConfigPointDistributionsTests(unittest.TestCase):
+    """Exact distributions of configuration point counts (K3077)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "config_point_distributions.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_supports_and_sums(self):
+        d = self.d
+        sizes = {"lines27": 9, "ds36": 10, "tri45": 12, "sixers72": 7,
+                 "int135": 12, "skew216": 9, "pairs351": 11, "flags135": 12,
+                 "sixerline432": 8, "dsline432": 8}
+        self.assertEqual({S: d["per_scheme"][S]["support_size"]
+                          for S in d["schemes"]}, sizes)
+        self.assertTrue(d["checks"]["distributions_sum_to_1_coeffwise"])
+        self.assertTrue(d["checks"]["q2_distribution_matches_36_orbit_census"])
+        self.assertEqual(d["mismatches"], [])
+        self.assertEqual(d["q2_mismatches"], [])
+        self.assertEqual(sorted(d["per_scheme"]["sixers72"]["values"]),
+                         [0, 2, 4, 6, 12, 30, 72])
+
+    def test_zero_probs_and_tv_and_moments(self):
+        per = self.d["per_scheme"]
+        self.assertEqual(per["lines27"]["q2_probabilities"]["0"], "19/45")
+        self.assertEqual(per["lines27"]["haar_probabilities"]["0"], "371/810")
+        self.assertEqual(per["sixers72"]["haar_probabilities"]["0"],
+                         "34469/51840")
+        self.assertEqual(per["ds36"]["tv_to_haar"]["2"], "901/5184")
+        self.assertEqual(per["sixers72"]["tv_to_haar"]["2"], "6589/51840")
+        self.assertEqual(per["sixerline432"]["tv_to_haar"]["2"], "625/20736")
+        self.assertEqual(per["lines27"]["haar_moments_1_to_4"][2:],
+                         ["15", "116"])
+        self.assertEqual(per["sixers72"]["haar_moments_1_to_4"][2:],
+                         ["55", "1345"])
+        self.assertEqual(per["sixerline432"]["haar_moments_1_to_4"][2:],
+                         ["3066", "825516"])
+
+    def test_symmetry_and_q2(self):
+        per = self.d["per_scheme"]
+        self.assertEqual(per["flags135"]["distribution_coeffs"],
+                         per["int135"]["distribution_coeffs"])
+        self.assertEqual(per["sixerline432"]["distribution_coeffs"],
+                         per["dsline432"]["distribution_coeffs"])
+        self.assertEqual(per["sixerline432"]["q2_probabilities"],
+                         per["dsline432"]["q2_probabilities"])
+        self.assertEqual(len(self.d["q_values"]), 24)
+        for S in self.d["schemes"]:
+            tv = per[S]["tv_to_haar"]["128"]
+            self.assertLess(float(tv.split("/")[0]) / float(tv.split("/")[1]),
+                            0.003)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

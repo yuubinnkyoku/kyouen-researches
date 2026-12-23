@@ -247,3 +247,15 @@ DSH adams-verifier: CONFIRMED (all seven claims, 0 mismatch; 12 A_eA_d pairs; 11
 
 新ゲート `GCDBC/*` (3) → **838 ゲート 0 失敗 / 515 テスト OK**。
 詳細ログ `2026-12-24-gcd-divisor-base-change-classification.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 11 / 丸 338–340): 配置点数の完全分布
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3077](../knowledge/items/K3077-configuration-point-distributions.md) | computation | computed | **配置点数の完全分布**: 全値 k の P(X_S=k;q) 多項式; support 9,10,12,7,12,9,11,12,8,8; P(X=0); TV to Haar (q=2 .. q=128); Haar E[X³],E[X⁴] |
+
+新ゲート `CFGDIST/*` (3) → **841 ゲート 0 失敗 / 518 テスト OK**。
+DSH dist-verifier: PASS (all eight items; 2352 probs nonnegative; 240 TV; 1212/1212 leaves)。
+詳細ログ `2026-12-24-configuration-point-distributions.md`。
