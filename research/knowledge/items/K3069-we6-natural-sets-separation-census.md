@@ -40,7 +40,7 @@ artifacts:
   note: "WE6CENSUS/* ゲート (追加予定)"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_round4_ds_verify_20261224.md
   role: source
-  note: "round 4 deepseek brief (結果追記)"
+  note: "round 4 deepseek brief (free usage limit で回答未完了; 予備 flint が部分確認)"
 ---
 
 ## 設定
@@ -115,9 +115,15 @@ artifacts:
 
 - ゲート `WE6CENSUS/*` (run.py)、テスト `We6SetCensusTests`。
 - 全 action の bijectivity、char 分解の整数性・再構成、distinct/collision 数を check。
-- opencode deepseek-v4.1-flash-free の独立再計算 (brief:
-  `opencode_brief_round4_ds_verify_20261224.md`; 結果追記)。
-- opencode muse-ember-1.1-free の文献・理論レビュー (結果追記)。
+- **round 4 の subagent 状況**: `opencode/deepseek-v4.1-flash-free` と
+  `opencode/muse-ember-1.1-free` は round 4 では **"Free usage limit reached"** で
+  回答未完了 (deepseek は data 読み込み途中、muse は文献検索途中)。
+  予備の `opencode/flint-v1.1-free` に独立検証を依頼したが、時間・Windows パス
+  問題により完全な独立再計算は未完 (集合構成: planes 45, sixers 72, DS partner
+  pairs 36, union sizes 12 と `we6_set_census.py` 出力の再現までは確認)。
+  従って本項目の数値は lead 計算 + script 内自己チェック (bijection・整数性・
+  同変同型・和集合) による; 独立 subagent による完全再計算は次回課題。
+- round 1–3 の deepseek/muse 検証資産 (K3054–K3066) は保持。
 
 ## 限界
 
@@ -125,6 +131,6 @@ artifacts:
   (部分群の coset 等)。「72 sixers のみが単独分離」はこの 10 種に限る。
 - 分離能は 25 類の有限計算; 固定 q では present 制限 (K3062 の 1b) がある。
 - cycle type の計算は W(E6) の 51840 元を直接列挙 (e6.py の group/lines/meet と
-  sixer/tritangent 構成を再利用); 独立再計算を subagent に依頼。
+  sixer/tritangent 構成を再利用); 独立再計算は round4 では未完 (quota/時間)。
 - "分離" は cycle type が異なるという意味 (permutation character の一致だけでは
   分離を意味しない; 例: 135 flags と 135 int pairs は π も cycle type も一致)。

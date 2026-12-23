@@ -59,7 +59,7 @@ round 4 は、立方曲面に付随する自然な有限 W(E6)-集合 10 種の 
 - **opencode 無料枠の状況**: round 4 では deepseek-v4.1-flash-free と
   muse-ember-1.1-free が **"Free usage limit reached"** で途中終了 (deepseek は
   data 読み込み途中、muse は文献検索の途中)。そのため round 4 の独立検証は
-  予備の無料モデル `opencode/flint-v1.1-free` に依頼 (進行中; 結果追記)。
+  予備の無料モデル `opencode/flint-v1.1-free` に依頼したが、時間・Windows パス問題で完全再計算は未完 (集合構成の部分確認のみ)。
   round 1–3 では deepseek/muse が動作しており、それらの検証資産は保持。
 - 並行レーンの K3067/K3068 (pointside) と衝突しないことを確認 (K3069 は空き)。
 
@@ -82,7 +82,7 @@ round 4 は、立方曲面に付随する自然な有限 W(E6)-集合 10 種の 
   `opencode/flint-v1.1-free` など代替または DSH subagent を使う。
 - K 番号は並行レーンと衝突しうる; commit 前に origin を確認 (round 4 は K3069)。
 - `we6_set_census.py` は e6.py の group/lines/meet と sixer/tritangent 定義を再利用;
-  独立再計算は別コードで行う (flint subagent に依頼中)。
+  独立再計算は別コードで行う (round4 は flint の部分確認のみ; 完全再計算は次回)。
 
 ## ファイル
 

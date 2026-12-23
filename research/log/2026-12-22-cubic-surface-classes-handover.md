@@ -1853,6 +1853,6 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   π135=1+6+2·20+24+64; π216=1+6+15'+2·20+30+60+64; π351, π432 の分解も確定。
 - 新ゲート WE6CENSUS/* 3 → **820 ゲート / 497 テスト** (0 failed, OK)。
 - round4 の opencode 無料枠は deepseek/muse が途中で usage limit; 予備の
-  flint-v1.1-free に独立検証を依頼 (結果追記)。
+  flint-v1.1-free に独立検証を依頼したが完全検証は未完 (部分確認のみ)。
 - 残り: F4/G2/E7/E8 の独立計算, Gassmann/分離能の理論, 10 集合の配置点数統計,
   odd q 直接検証, twist/H¹。

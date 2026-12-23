@@ -168,5 +168,5 @@ deepseek (独立検証完了: K3065 全一致, K3066 E6 flag 修正, D4/Carter c
 
 新ゲート `WE6CENSUS/*` (3) → **820 ゲート 0 失敗 / 497 テスト OK**。
 round4 は opencode free 枠の deepseek/muse が "Free usage limit reached" で途中終了;
-予備の `opencode/flint-v1.1-free` に独立検証を依頼 (結果追記)。
+予備の `opencode/flint-v1.1-free` に独立検証を依頼したが完全再計算は未完 (部分確認のみ)。
 詳細ログ `2026-12-24-we6-set-separation-census.md`。

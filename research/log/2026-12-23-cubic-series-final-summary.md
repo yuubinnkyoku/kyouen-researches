@@ -152,4 +152,4 @@ trace モーメントの文献照合、twist/H¹。
   π351, π432 の分解を確定; 有限スキーム zeta も保存。
 - 検証: **820 ゲート 0 失敗 / 497 テスト OK**; K3069 validation エラー 0。
 - opencode free 枠: round4 は deepseek/muse が "Free usage limit reached" で途中終了;
-  代替として `opencode/flint-v1.1-free` に独立検証を依頼 (結果追記)。
+  代替として `opencode/flint-v1.1-free` に独立検証を依頼したが完全再計算は未完 (部分確認のみ)。
