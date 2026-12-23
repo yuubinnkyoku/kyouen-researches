@@ -1,5 +1,5 @@
 ---
-id: K3079
+id: K3085
 title: "**配置点数の完全分布**: 10 自然 W(E6)-集合の X_S=π_S(Frobenius) について、全値 k の確率 P(X_S=k;q)=Σ_{C:π_S(C)=k}|C|P_C(q)/(51840q⁴) を u=1/q の 4 次多項式として厳密計算。support 数 = lines 9, ds 10, tri 12, sixers 7, int 12, skew 9, pairs 11, flags 12, sixerline 8, dsline 8; **P(X=0)**: q=2 vs Haar = 19/45 vs 371/810 (lines), 121/192 vs 1183/2592 (ds), 289/720 vs 19/45 (tri), 9079/11520 vs 34469/51840 (sixers), 449/720 vs 271/405 (int/flags), 1631/2304 vs 6385/10368 (skew), 121/288 vs 143/324 (pairs), 4787/5760 vs 43049/51840 (sixerline/dsline). TV distance q=2: lines .062, sixerline .030, ds .174 等; q=128 では全 < .003。**Haar 3次/4次モーメント**: lines (15,116), ds (16,152), tri (17,198), sixers (55,1345), int (173,10043), skew (474,56546), pairs (2252,411921), sixerline (3066,825516)。"
 kind: computation
 status: computed

@@ -1,14 +1,15 @@
 # 配置点数の完全分布 (新ゴール round 11 / 丸 338–340, 2026-12-24)
 
 round 11 は、10 自然 W(E6)-集合の配置点数 X_S=π_S(Frobenius) の**全分布**を
-u=1/q の確率多項式として厳密計算した (K3079)。K3065/K3070 の平均・2 次モーメントを
+u=1/q の確率多項式として厳密計算した (K3085)。K3065/K3070 の平均・2 次モーメントを
 全次数・全値へ拡張。
 
 ※ 当初 K3077 として作成 → main 上で他レーンの K3077
-(`K3077-oddq-zkill-deck-involution.md`)・K3078 と衝突していたため
-**K3079 に再採番** (他レーンの K3077/K3078 は変更しない)。
+(`K3077-oddq-zkill-deck-involution.md`)・K3078 と衝突 → K3079 へ再採番 →
+さらに他レーンの K3079 (`K3079-line-side-class-collapse.md`) とも衝突したため
+**K3085 に再採番** (他レーンの K3077/K3078/K3079 は変更しない)。
 
-## K3079: exact distributions (config_point_distributions.py)
+## K3085: exact distributions (config_point_distributions.py)
 
 - 各値 k: P(X_S=k;q)=Σ_{C:π_S(C)=k}|C|P_C(q)/(51840q⁴)=Σ_{j=0}^4 c_j(k) u^j。
 - **support 数**: lines 9, ds 10, tri 12, sixers 7, int 12, skew 9, pairs 11,
@@ -41,8 +42,8 @@ u=1/q の確率多項式として厳密計算した (K3079)。K3065/K3070 の平
 ## 検証・数値
 
 - **841 ゲート 0 失敗** (前回 838 + CFGDIST 3)、**518 テスト OK** (前回 515 + 3)。
-- K3079 validation エラー 0。
-- 新規 K: **K3079**。
+- K3085 validation エラー 0。
+- 新規 K: **K3085**。
 - 新規 script: `config_point_distributions.py`,
   `verify_config_point_distributions.py`; 出力:
   `output/config_point_distributions.{json,log}`,
@@ -65,4 +66,4 @@ u=1/q の確率多項式として厳密計算した (K3079)。K3065/K3070 の平
 - `output/config_point_distributions.{json,log}`,
   `output/subagent_dist_verify_report.md`, `output/subagent_dist_verify_result.json`,
   `output/run_round11_checks.log`
-- K: `research/knowledge/items/K3079-configuration-point-distributions.md`
+- K: `research/knowledge/items/K3085-configuration-point-distributions.md`

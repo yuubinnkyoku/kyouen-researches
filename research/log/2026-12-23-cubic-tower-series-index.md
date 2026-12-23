@@ -254,9 +254,10 @@ DSH adams-verifier: CONFIRMED (all seven claims, 0 mismatch; 12 A_eA_d pairs; 11
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3079](../knowledge/items/K3079-configuration-point-distributions.md) | computation | computed | **配置点数の完全分布**: 全値 k の P(X_S=k;q) 多項式; support 9,10,12,7,12,9,11,12,8,8; P(X=0); TV to Haar (q=2 .. q=128); Haar E[X³],E[X⁴] |
+| [K3085](../knowledge/items/K3085-configuration-point-distributions.md) | computation | computed | **配置点数の完全分布**: 全値 k の P(X_S=k;q) 多項式; support 9,10,12,7,12,9,11,12,8,8; P(X=0); TV to Haar (q=2 .. q=128); Haar E[X³],E[X⁴] |
 
-(当初 K3077 → 他レーン K3077/K3078 と衝突し K3079 に再採番。)
+(当初 K3077 → 他レーン K3077/K3078 と衝突し K3079 → さらに他レーン K3079 と
+衝突し K3085 に再採番。)
 
 新ゲート `CFGDIST/*` (3) → **841 ゲート 0 失敗 / 518 テスト OK**。
 DSH dist-verifier: PASS (all eight items; 2352 probs nonnegative; 240 TV; 1212/1212 leaves)。

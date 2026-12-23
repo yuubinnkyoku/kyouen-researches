@@ -5664,7 +5664,7 @@ class GcdDivisorBaseChangeTests(unittest.TestCase):
 
 
 class ConfigPointDistributionsTests(unittest.TestCase):
-    """Exact distributions of configuration point counts (K3079)."""
+    """Exact distributions of configuration point counts (K3085)."""
 
     @classmethod
     def setUpClass(cls):

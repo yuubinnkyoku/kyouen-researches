@@ -1970,8 +1970,9 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-24-configuration-point-distributions.md`。
 
-- K3079: 10 自然集合の X_S の全分布 P(X_S=k;q) を u=1/q の 4 次多項式で厳密計算。
-  (当初 K3077 → 他レーン K3077/K3078 と衝突し K3079 に再採番。)
+- K3085: 10 自然集合の X_S の全分布 P(X_S=k;q) を u=1/q の 4 次多項式で厳密計算。
+  (当初 K3077 → 他レーン K3077/K3078 と衝突し K3079 → さらに他レーン K3079 と
+  衝突し K3085 に再採番。)
   support 9,10,12,7,12,9,11,12,8,8; P(X=0) q=2 vs Haar; TV to Haar 24 q
   (q=2 .030〜.174; q=128 全 < .003); Haar moments 1..4 (例 sixers [1,5,55,1345],
   int [1,8,173,10043], sixerline [1,26,3066,825516])。
