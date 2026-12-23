@@ -382,3 +382,17 @@ trace モーメントの文献照合、twist/H¹。
   全 10 multiplicity vector と直交 (dim18 orth complement)。対照: C3/C4 mod3
   collision は π 差12 (ds,tri,int,pairs,flags)・column gcd4 (not3)。
 - 検証: **866 ゲート 0 失敗 / 543 テスト OK**; K3093 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 20 / 丸 360–362): k-subset schemes
+
+詳細: `research/log/2026-12-24-subset-scheme-separation.md`。
+
+- K3094: k-subset fixed count F_{S,k}(C)=[t^k]∏(1+t^L); k=1=basic π_S (24 distinct)。
+  basic+F_{S,k} が 25 類分離 ⟺ F_k(C12)≠F_k(C13); min k = lines6, ds3, tri2,
+  sixers6, int3, skew6, pairs3, flags3, sixerline6, dsline6 (tri k2:4vs0;
+  sixers k6:12vs0; int k3:5vs1)。全 k union = cycle-type 分離能
+  (20,24,24,25,23,23,20,23,20,20; sixers のみ25)。power set 2^{#cycles} も
+  C12/C13 分離 (distinct 9..23)。
+- 検証: **869 ゲート 0 失敗 / 546 テスト OK**; K3094 validation エラー 0。

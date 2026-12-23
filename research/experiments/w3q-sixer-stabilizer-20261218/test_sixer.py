@@ -6049,6 +6049,45 @@ class C12C13SeparationTests(unittest.TestCase):
         self.assertEqual(d["C3_C4_column_difference_gcd"], 4)
 
 
+class SubsetSchemeSeparationTests(unittest.TestCase):
+    """k-subset schemes and the C12/C13 gap (K3094)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "subset_scheme_separation.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_min_k(self):
+        d = self.d
+        p = d["per_scheme"]
+        self.assertTrue(all(d["checks"].values()))
+        exp = {"lines27": 6, "ds36": 3, "tri45": 2, "sixers72": 6,
+               "int135": 3, "skew216": 6, "pairs351": 3, "flags135": 3,
+               "sixerline432": 6, "dsline432": 6}
+        for S, k in exp.items():
+            self.assertEqual(p[S]["min_k_C12_ne_C13"], k)
+            self.assertEqual(p[S]["min_k_basic_plus_Fk_separates_25"], k)
+        self.assertEqual(p["tri45"]["F_k_C12_C13_at_min"], [4, 0])
+        self.assertEqual(p["sixers72"]["F_k_C12_C13_at_min"], [12, 0])
+
+    def test_all_k_union(self):
+        p = self.d["per_scheme"]
+        self.assertEqual([p[S]["all_k_union_distinct"]
+                          for S in ["lines27", "ds36", "tri45", "sixers72",
+                                    "int135", "skew216", "pairs351", "flags135",
+                                    "sixerline432", "dsline432"]],
+                         [20, 24, 24, 25, 23, 23, 20, 23, 20, 20])
+        self.assertEqual(p["sixers72"]["all_k_union_distinct"], 25)
+
+    def test_single_max_and_power_set(self):
+        p = self.d["per_scheme"]
+        self.assertTrue(all(p[S]["max_distinct"] <= 22 for S in p))
+        for S in p:
+            self.assertNotEqual(p[S]["power_set_C12_C13"][0],
+                                p[S]["power_set_C12_C13"][1])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

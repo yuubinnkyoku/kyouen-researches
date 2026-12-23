@@ -12609,10 +12609,54 @@
    ],
    "gate": "C12C13/C3_C4_mod3_collision_fixedcount_diff_12_column_gcd4",
    "ok": true
+  },
+  {
+   "detail": [
+    24,
+    2,
+    [
+     12,
+     0
+    ]
+   ],
+   "gate": "SUBSET/min_k_C12_C13_and_basic_plus_Fk_25",
+   "ok": true
+  },
+  {
+   "detail": [
+    24,
+    20,
+    23,
+    23,
+    20,
+    20,
+    20,
+    25,
+    23,
+    24
+   ],
+   "gate": "SUBSET/all_k_union_equals_cycle_type_distinct_only_sixers25",
+   "ok": true
+  },
+  {
+   "detail": [
+    19,
+    19,
+    22,
+    22,
+    18,
+    20,
+    19,
+    19,
+    18,
+    22
+   ],
+   "gate": "SUBSET/single_Fk_max_distinct_le22_power_set_C12_C13",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 866,
+ "gates_total": 869,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15267,6 +15311,22 @@
     "trace": -2
    }
   ]
+ },
+ "subset_scheme_separation": {
+  "all_k": "cycle-type distinct",
+  "min_k": {
+   "ds36": 3,
+   "dsline432": 6,
+   "flags135": 3,
+   "int135": 3,
+   "lines27": 6,
+   "pairs351": 3,
+   "sixerline432": 6,
+   "sixers72": 6,
+   "skew216": 6,
+   "tri45": 2
+  },
+  "only_sixers25": true
  },
  "sweep": {
   "hits": [],

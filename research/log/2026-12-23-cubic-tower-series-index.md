@@ -354,3 +354,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `C12C13/*` (3) → **866 ゲート 0 失敗 / 543 テスト OK**。
 詳細ログ `2026-12-24-c12-c13-separation-gap.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 20 / 丸 360–362): k-subset schemes
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3094](../knowledge/items/K3094-subset-scheme-separation.md) | computation | computed | **k-subset schemes**: F_{S,k}(C)=[t^k]∏(1+t^L); min k for C12/C13 = 6,3,2,6,3,6,3,3,6,6; all-k union = cycle-type distinct; power set 2^{#cycles} C12/C13 分離 |
+
+新ゲート `SUBSET/*` (3) → **869 ゲート 0 失敗 / 546 テスト OK**。
+詳細ログ `2026-12-24-subset-scheme-separation.md`。

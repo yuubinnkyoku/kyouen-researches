@@ -8843,6 +8843,45 @@ def gate_c12_c13_separation():
             "delta_gcd": 2, "delta_nonzero": 18, "dim_orth": 18}
 
 
+def gate_subset_scheme_separation():
+    """k-subset schemes and the C12/C13 gap (K3094)."""
+    import json
+    with open(os.path.join(OUT, "subset_scheme_separation.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    p = d["per_scheme"]
+    ch = d["checks"]
+    exp_min = {"lines27": 6, "ds36": 3, "tri45": 2, "sixers72": 6,
+               "int135": 3, "skew216": 6, "pairs351": 3, "flags135": 3,
+               "sixerline432": 6, "dsline432": 6}
+    gate("SUBSET/min_k_C12_C13_and_basic_plus_Fk_25",
+         all(ch.values()) and d["basic_distinct"] == 24
+         and all(p[S]["min_k_C12_ne_C13"] == exp_min[S] for S in exp_min)
+         and all(p[S]["min_k_basic_plus_Fk_separates_25"] == exp_min[S]
+                 for S in exp_min)
+         and p["tri45"]["F_k_C12_C13_at_min"] == [4, 0]
+         and p["sixers72"]["F_k_C12_C13_at_min"] == [12, 0]
+         and p["int135"]["F_k_C12_C13_at_min"] == [5, 1],
+         [d["basic_distinct"], p["tri45"]["min_k_C12_ne_C13"],
+          p["sixers72"]["F_k_C12_C13_at_min"]])
+    gate("SUBSET/all_k_union_equals_cycle_type_distinct_only_sixers25",
+         all(p[S]["all_k_union_distinct"] == v for S, v in {
+             "lines27": 20, "ds36": 24, "tri45": 24, "sixers72": 25,
+             "int135": 23, "skew216": 23, "pairs351": 20, "flags135": 23,
+             "sixerline432": 20, "dsline432": 20}.items())
+         and p["sixers72"]["all_k_union_distinct"] == 25
+         and all(p[S]["power_set_distinct"] in
+                 (9, 12, 18, 21, 23, 17, 19) for S in p),
+         [p[S]["all_k_union_distinct"] for S in d["per_scheme"]])
+    gate("SUBSET/single_Fk_max_distinct_le22_power_set_C12_C13",
+         all(p[S]["max_distinct"] <= 22 for S in p)
+         and all(p[S]["power_set_C12_C13"][0] != p[S]["power_set_C12_C13"][1]
+                 for S in p),
+         [p[S]["max_distinct"] for S in d["per_scheme"]])
+    return {"min_k": exp_min, "all_k": "cycle-type distinct",
+            "only_sixers25": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9587,6 +9626,7 @@ def main():
     char_table_modular_ranks_out = gate_char_table_modular_ranks()
     modp_fixed_point_congruence_out = gate_modp_fixed_point_congruence()
     c12_c13_separation_out = gate_c12_c13_separation()
+    subset_scheme_separation_out = gate_subset_scheme_separation()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9878,6 +9918,7 @@ def main():
         "char_table_modular_ranks": char_table_modular_ranks_out,
         "modp_fixed_point_congruence": modp_fixed_point_congruence_out,
         "c12_c13_separation": c12_c13_separation_out,
+        "subset_scheme_separation": subset_scheme_separation_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

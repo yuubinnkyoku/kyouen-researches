@@ -1,0 +1,318 @@
+{
+ "KMAX": 12,
+ "basic_distinct": 24,
+ "checks": {
+  "all_k_union_equals_cycle_type_distinct": true,
+  "basic_fingerprint_distinct_24": true,
+  "min_k_C12_ne_C13_expected": true,
+  "min_k_combined_equals_min_k": true,
+  "only_sixers72_all_k_union_25": true,
+  "power_set_separates_C12_C13": true,
+  "single_Fk_distinct_at_most_22": true
+ },
+ "cycle_type_distinct_reference": {
+  "ds36": 24,
+  "dsline432": 20,
+  "flags135": 23,
+  "int135": 23,
+  "lines27": 20,
+  "pairs351": 20,
+  "sixerline432": 20,
+  "sixers72": 25,
+  "skew216": 23,
+  "tri45": 24
+ },
+ "per_scheme": {
+  "ds36": {
+   "F_k_C12_C13_at_min": [
+    4,
+    0
+   ],
+   "all_k_union_distinct": 24,
+   "distinct_Fk": {
+    "1": 10,
+    "10": 19,
+    "11": 17,
+    "12": 18,
+    "2": 13,
+    "3": 12,
+    "4": 17,
+    "5": 19,
+    "6": 19,
+    "7": 17,
+    "8": 19,
+    "9": 17
+   },
+   "max_distinct": 19,
+   "min_k_C12_ne_C13": 3,
+   "min_k_basic_plus_Fk_separates_25": 3,
+   "power_set_C12_C13": [
+    256,
+    16
+   ],
+   "power_set_distinct": 12
+  },
+  "dsline432": {
+   "F_k_C12_C13_at_min": [
+    72,
+    0
+   ],
+   "all_k_union_distinct": 20,
+   "distinct_Fk": {
+    "1": 8,
+    "10": 14,
+    "11": 9,
+    "12": 19,
+    "2": 11,
+    "3": 10,
+    "4": 12,
+    "5": 10,
+    "6": 16,
+    "7": 10,
+    "8": 14,
+    "9": 11
+   },
+   "max_distinct": 19,
+   "min_k_C12_ne_C13": 6,
+   "min_k_basic_plus_Fk_separates_25": 6,
+   "power_set_C12_C13": [
+    4722366482869645213696,
+    68719476736
+   ],
+   "power_set_distinct": 19
+  },
+  "flags135": {
+   "F_k_C12_C13_at_min": [
+    5,
+    1
+   ],
+   "all_k_union_distinct": 23,
+   "distinct_Fk": {
+    "1": 12,
+    "10": 18,
+    "11": 16,
+    "12": 21,
+    "2": 13,
+    "3": 16,
+    "4": 16,
+    "5": 18,
+    "6": 21,
+    "7": 16,
+    "8": 16,
+    "9": 22
+   },
+   "max_distinct": 22,
+   "min_k_C12_ne_C13": 3,
+   "min_k_basic_plus_Fk_separates_25": 3,
+   "power_set_C12_C13": [
+    33554432,
+    8192
+   ],
+   "power_set_distinct": 23
+  },
+  "int135": {
+   "F_k_C12_C13_at_min": [
+    5,
+    1
+   ],
+   "all_k_union_distinct": 23,
+   "distinct_Fk": {
+    "1": 12,
+    "10": 18,
+    "11": 16,
+    "12": 21,
+    "2": 13,
+    "3": 16,
+    "4": 16,
+    "5": 18,
+    "6": 21,
+    "7": 16,
+    "8": 16,
+    "9": 22
+   },
+   "max_distinct": 22,
+   "min_k_C12_ne_C13": 3,
+   "min_k_basic_plus_Fk_separates_25": 3,
+   "power_set_C12_C13": [
+    33554432,
+    8192
+   ],
+   "power_set_distinct": 23
+  },
+  "lines27": {
+   "F_k_C12_C13_at_min": [
+    4,
+    0
+   ],
+   "all_k_union_distinct": 20,
+   "distinct_Fk": {
+    "1": 9,
+    "10": 16,
+    "11": 14,
+    "12": 18,
+    "2": 11,
+    "3": 14,
+    "4": 12,
+    "5": 14,
+    "6": 17,
+    "7": 15,
+    "8": 13,
+    "9": 16
+   },
+   "max_distinct": 18,
+   "min_k_C12_ne_C13": 6,
+   "min_k_basic_plus_Fk_separates_25": 6,
+   "power_set_C12_C13": [
+    32,
+    8
+   ],
+   "power_set_distinct": 9
+  },
+  "pairs351": {
+   "F_k_C12_C13_at_min": [
+    5,
+    1
+   ],
+   "all_k_union_distinct": 20,
+   "distinct_Fk": {
+    "1": 11,
+    "10": 16,
+    "11": 16,
+    "12": 18,
+    "2": 13,
+    "3": 16,
+    "4": 14,
+    "5": 16,
+    "6": 20,
+    "7": 14,
+    "8": 14,
+    "9": 19
+   },
+   "max_distinct": 20,
+   "min_k_C12_ne_C13": 3,
+   "min_k_basic_plus_Fk_separates_25": 3,
+   "power_set_C12_C13": [
+    2305843009213693952,
+    2147483648
+   ],
+   "power_set_distinct": 17
+  },
+  "sixerline432": {
+   "F_k_C12_C13_at_min": [
+    72,
+    0
+   ],
+   "all_k_union_distinct": 20,
+   "distinct_Fk": {
+    "1": 8,
+    "10": 14,
+    "11": 9,
+    "12": 19,
+    "2": 11,
+    "3": 10,
+    "4": 12,
+    "5": 10,
+    "6": 16,
+    "7": 10,
+    "8": 14,
+    "9": 11
+   },
+   "max_distinct": 19,
+   "min_k_C12_ne_C13": 6,
+   "min_k_basic_plus_Fk_separates_25": 6,
+   "power_set_C12_C13": [
+    4722366482869645213696,
+    68719476736
+   ],
+   "power_set_distinct": 19
+  },
+  "sixers72": {
+   "F_k_C12_C13_at_min": [
+    12,
+    0
+   ],
+   "all_k_union_distinct": 25,
+   "distinct_Fk": {
+    "1": 7,
+    "10": 17,
+    "11": 14,
+    "12": 19,
+    "2": 12,
+    "3": 12,
+    "4": 13,
+    "5": 15,
+    "6": 17,
+    "7": 15,
+    "8": 16,
+    "9": 15
+   },
+   "max_distinct": 19,
+   "min_k_C12_ne_C13": 6,
+   "min_k_basic_plus_Fk_separates_25": 6,
+   "power_set_C12_C13": [
+    4096,
+    64
+   ],
+   "power_set_distinct": 21
+  },
+  "skew216": {
+   "F_k_C12_C13_at_min": [
+    36,
+    0
+   ],
+   "all_k_union_distinct": 23,
+   "distinct_Fk": {
+    "1": 9,
+    "10": 15,
+    "11": 12,
+    "12": 18,
+    "2": 12,
+    "3": 12,
+    "4": 14,
+    "5": 12,
+    "6": 18,
+    "7": 10,
+    "8": 15,
+    "9": 14
+   },
+   "max_distinct": 18,
+   "min_k_C12_ne_C13": 6,
+   "min_k_basic_plus_Fk_separates_25": 6,
+   "power_set_C12_C13": [
+    68719476736,
+    262144
+   ],
+   "power_set_distinct": 23
+  },
+  "tri45": {
+   "F_k_C12_C13_at_min": [
+    4,
+    0
+   ],
+   "all_k_union_distinct": 24,
+   "distinct_Fk": {
+    "1": 12,
+    "10": 22,
+    "11": 18,
+    "12": 20,
+    "2": 14,
+    "3": 17,
+    "4": 20,
+    "5": 22,
+    "6": 20,
+    "7": 20,
+    "8": 20,
+    "9": 20
+   },
+   "max_distinct": 22,
+   "min_k_C12_ne_C13": 2,
+   "min_k_basic_plus_Fk_separates_25": 2,
+   "power_set_C12_C13": [
+    8192,
+    128
+   ],
+   "power_set_distinct": 18
+  }
+ },
+ "title": "k-subset schemes of natural W(E6)-sets: fixed counts and the C12/C13 gap"
+}

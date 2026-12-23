@@ -2112,3 +2112,20 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート C12C13/* 3 → **866 ゲート / 543 テスト** (0 failed, OK)。
 - 残り: C12/C13 の理由, decomposition matrix, torsion W-加群解釈, Hecke 代数,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 20 / 丸 360–362): k-subset schemes
+
+詳細ログ: `research/log/2026-12-24-subset-scheme-separation.md`。
+
+- K3094: k-subset fixed count F_{S,k}(C)=[t^k]∏(1+t^L); k=1=basic π_S (24 distinct)。
+  basic+F_{S,k} は F_k(C12)≠F_k(C13) のとき全25分離; min k = lines6, ds3, tri2,
+  sixers6, int3, skew6, pairs3, flags3, sixerline6, dsline6。
+  全 k union = cycle-type distinct (20,24,24,25,23,23,20,23,20,20)。
+  power set 2^{#cycles} も C12/C13 分離。
+- 新ゲート SUBSET/* 3 → **869 ゲート / 546 テスト** (0 failed, OK)。
+- 残り: C12/C13 表現論的理由, multi-subset schemes, torsion W-加群解釈,
+  Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。
