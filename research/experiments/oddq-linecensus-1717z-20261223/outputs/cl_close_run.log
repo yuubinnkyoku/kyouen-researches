@@ -1,0 +1,31 @@
+cl_close.py run log (fast lane session 1717z part 2, 2026-12-23).
+Usage: python3 scripts/cl_close.py 3 5 7 11 13   (complete enumeration)
+       python3 scripts/cl_close.py 17 19 23      (GF(q)-signature MITM)
+(run from the kit root; model-free -- only GF(q) appears)
+
+q=3: L_lucas=True, C_charsums=True, U_constants_p23m=True, U_utaus_um=True, E_p23m_only_constants=True, E_um_only_utaus=True  [0.0s]
+q=5: L_lucas=True, C_charsums=True, U_constants_p23m=True, U_utaus_um=True, E_p23m_only_constants=True, E_um_only_utaus=True  [0.0s]
+q=7: L_lucas=True, C_charsums=True, U_constants_p23m=True, U_utaus_um=True, E_p23m_only_constants=True, E_um_only_utaus=True  [0.0s]
+q=11: L_lucas=True, C_charsums=True, U_constants_p23m=True, U_utaus_um=True, E_p23m_only_constants=True, E_um_only_utaus=True  [3.3s]
+q=13: L_lucas=True, C_charsums=True, U_constants_p23m=True, U_utaus_um=True, E_p23m_only_constants=True, E_um_only_utaus=True  [41.3s]
+q=17: L_lucas=True, C_charsums=True, U_constants_p23m=True, U_utaus_um=True, M_p23m_only_constants=True, M_no_bad=True, M_um_only_utaus=True  [0.2s]
+q=19: L_lucas=True, C_charsums=True, U_constants_p23m=True, U_utaus_um=True, M_p23m_only_constants=True, M_no_bad=True, M_um_only_utaus=True  [0.5s]
+q=23: L_lucas=True, C_charsums=True, U_constants_p23m=True, U_utaus_um=True, M_p23m_only_constants=True, M_no_bad=True, M_um_only_utaus=True  [4.7s]
+ALL PASS
+
+E (complete enumeration of {-1,0,1}^q, q <= 13):
+  (P23m) S_j = 0 (mod q) for ALL j <= (q-1)/2  ==> z in {0,+1,-1} constants
+         (exactly 3 solutions at every q);
+  (U'm)  S_j = 0 for j <= (q-3)/2 and S_(q-1)/2 != 0 ==> z = +-u_tau for
+         some tau (exactly 2q solutions at every q).
+M (GF(q)-signature MITM, q in {17,19,23}): the same classification for
+  the vanishing system S_j = 0 (j <= (q-3)/2): total solutions
+  3 + 2q (37/41/49), split exactly into the 3 constants (S_n = 0)
+  and the 2q vectors +-u_tau (S_n != 0); no other box vector satisfies
+  the vanishing conditions.  q = 29 omitted (A-side signature
+  dictionary exceeds sandbox memory; the universal proof of Sec. 7
+  carries the result).
+L  binom((q-1)/2, k) != 0 mod q for all 0 <= k <= (q-1)/2 (Lucas).
+C  sum_{y in GF(q)*} y^m = 0 unless (q-1) | m (then q-1 = -1), m < 2q.
+U  necessary direction: the constants satisfy (P23m), the +-u_tau
+   satisfy (U'm), at every q tested.

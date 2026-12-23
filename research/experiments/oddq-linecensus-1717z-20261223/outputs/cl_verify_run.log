@@ -1,0 +1,19 @@
+cl_verify.py run log (fast lane session 1717z part 2, 2026-12-23).
+Usage: python3 scripts/cl_verify.py 23 29 31 37 41 43
+(run from the kit root; q = 23 rerun standalone after the batch)
+
+q=23: P23 True (3 sols, 0.0s), U' True (11/11 sols, 0.0s), neg-sym True, sums [0] [total 20.8s]
+q=29: P23 True (3 sols, 0.1s), U' True (14/14 sols, 0.0s), neg-sym True, sums [0] [total 63.5s]
+q=31: P23 True (3 sols, 0.1s), U' True (15/15 sols, 0.1s), neg-sym True, sums [0] [total 128.5s]
+q=37: P23 True (3 sols, 0.8s), U' True (18/18 sols, 0.4s), neg-sym True, sums [0] [total 186.6s]
+q=41: P23 True (3 sols, 2.3s), U' True (20/20 sols, 1.1s), neg-sym True, sums [0] [total 273.6s]
+q=43: P23 True (3 sols, 2.9s), U' True (21/21 sols, 2.3s), neg-sym True, sums [0] [total 441.0s]
+ALL PASS
+
+Every q: (P23) exactly 3 solutions = the constants -1,0,1;
+(U') exactly (q-1)/2 solutions = the explicit family {-rho*u_tau},
+all with sum z = 0; the -c coset is the negation (checked).
+q = 47 was attempted and hit the memory limit of the sandbox during
+the model build (no result); the universal proof (notes/cl-explicit.md
+Sec. 7) supersedes finite verification anyway -- these runs are the
+independent integer-level confirmation of Theorem 8.1.
