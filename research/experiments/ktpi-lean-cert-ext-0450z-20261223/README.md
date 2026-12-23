@@ -15,20 +15,31 @@ j = 267..452 へ延伸するチャンク出版のキット。
 ## チャンク 1: j = 267..298 [COMPUTED]
 
 - **32 証明書すべて CERT-NOFAIL** (cert_nofail, tt_valid, T1, T2 成立・
-  fail_conj なし)。無条件 no-resumption 支持の連続範囲は
-  **j ≤ 298** に延伸 (構造 6 点は別途 j ≤ 266 キット所収のまま)。
+  fail_conj なし)。
 - 天井 k = 6534 (j=297)、1 証明書あたり ~23-28s (j=267) → ~28s (j=298)。
 - 出力: outputs/lean-267-298-slim.jsonl (32 レコード)。
-  slim の sha256/digits は生レコードと全件一致を検証済み
-  (検証スニペットは下記)。
+  slim の sha256/digits は生レコードと全件一致を検証済み。
 - 決定性観測: 環境リセットで j=267..278 を 2 回計算したところ
   Xw/m・minTT/m・Xd/m・tt_pair は全メンバーで完全一致
   (lean pipeline の決定性を副次的に再確認)。
 
+## チャンク 2: j = 299..336 [COMPUTED]
+
+- **38 証明書すべて CERT-NOFAIL** (検証条件は chunk 1 と同一)。
+- 天井 k = 7392 (j=336)、~28s (j=299) → ~39s (j=336)。
+- 出力: outputs/lean-299-336-slim.jsonl (38 レコード)。
+  slim の sha256/digits は生レコードと全件一致を検証済み。
+- 観測: j=302..305 は Xw ≈ minTT ≈ Xd (差 ~1e-9 相当) の
+  プラトー体制 (minTT = Xd = 2m 側)、j=317..336 は Xd が
+  Xw に漸近する 1/2-dip 接近帯。いずれも証明書には無関係
+  (CERT-NOFAIL は無条件)。
+
 ## エピステミック状態
 
-- j = 267..298 の無条件証明書: [COMPUTED] (本キット chunk 1)
-- j = 299..452: 未着手 (チャンク 2 以降で継続・天井 k = 9944)
+- j = 267..336 の無条件証明書: [COMPUTED] (本キット chunks 1-2)
+  **無条件 no-resumption 支持の連続範囲は j ≤ 336 に延伸**
+  (構造 6 点は別途 j ≤ 266 キット所収のまま)
+- j = 337..452: 未着手 (チャンク 3 以降で継続・天井 k = 9944)
 - 全 j ≥ 41 の no-resumption: 引き続き [CONJECTURE]
   (無条件証明書は j ≤ 298 + 構造 6 点。厳密スイープ支持 j ≤ 1300 は
   K2858 で真候補集合の下で再成立済み)
@@ -51,3 +62,4 @@ python3 slim_lean.py lean-267-452.jsonl lean-267-298-slim.jsonl
   (shadow-1600z の slim_jsonl.py はフィールド名が sweep 用で
   lean レコードと不一致のため新設)
 - outputs/lean-267-298-slim.jsonl — chunk 1 (32 レコード)
+- outputs/lean-299-336-slim.jsonl — chunk 2 (38 レコード)
