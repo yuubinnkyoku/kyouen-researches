@@ -9291,6 +9291,46 @@ def gate_trace_conditional_variance():
             "eta2_ds_Haar": "8798102/28135107"}
 
 
+def gate_reflection_lambda_ring():
+    """Exterior/symmetric powers of the reflection representation (K3112)."""
+    import json
+    with open(os.path.join(OUT, "reflection_lambda_ring.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("REFLAM/Lambda_powers_all_irreducible_rows_2_6_9_5_3_0",
+         all(ch.values()) and d["lambda_powers"] == {
+             "1": {"2": 1}, "2": {"6": 1}, "3": {"9": 1},
+             "4": {"5": 1}, "5": {"3": 1}, "6": {"0": 1}}
+         and d["lambda_dims"] == [6, 15, 20, 15, 6, 1]
+         and ch["Lambda_powers_expected"]
+         and ch["lambda_powers_all_irreducible"]
+         and ch["lambda_dims_binomial"]
+         and ch["Lambda_6_is_sign_row0"],
+         [d["lambda_powers"], d["lambda_dims"]])
+    gate("REFLAM/Sym_powers_k1_to_6_expected_dims",
+         d["symmetric_powers"]["2"] == {"1": 1, "11": 1}
+         and d["symmetric_powers"]["3"] == {"2": 1, "10": 1, "14": 1}
+         and d["symmetric_powers"]["4"] == {"1": 1, "3": 1, "8": 1,
+                                            "11": 2, "20": 1}
+         and d["symmetric_powers"]["5"] == {"0": 1, "2": 2, "5": 1,
+                                            "10": 2, "14": 2, "16": 1,
+                                            "19": 1}
+         and d["symmetric_powers"]["6"] == {
+             "1": 2, "3": 2, "6": 1, "8": 2, "11": 4, "13": 1,
+             "15": 1, "17": 1, "20": 2, "23": 1}
+         and d["symmetric_dims"] == [6, 21, 56, 126, 252, 462]
+         and ch["Sym_powers_expected"] and ch["sym_dims_multiset"],
+         [d["symmetric_powers"]["2"], d["symmetric_powers"]["3"],
+          d["symmetric_dims"]])
+    gate("REFLAM/27_lines_1_plus_Lambda5_plus_Sym2",
+         d["pi_lines27"] == {"1": 1, "3": 1, "11": 1}
+         and ch["27_lines_1_plus_Lambda5_plus_Sym2"],
+         [d["pi_lines27"]])
+    return {"lambda_rows": [2, 6, 9, 5, 3, 0],
+            "pi_lines27": "1+Lambda5+Sym2"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10049,6 +10089,7 @@ def main():
     hecke_algebra_dimension_out = gate_hecke_algebra_dimension()
     isotypic_decomposition_center_out = gate_isotypic_decomposition_center()
     trace_conditional_variance_out = gate_trace_conditional_variance()
+    reflection_lambda_ring_out = gate_reflection_lambda_ring()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10354,6 +10395,7 @@ def main():
         "hecke_algebra_dimension": hecke_algebra_dimension_out,
         "isotypic_decomposition_center": isotypic_decomposition_center_out,
         "trace_conditional_variance": trace_conditional_variance_out,
+        "reflection_lambda_ring": reflection_lambda_ring_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

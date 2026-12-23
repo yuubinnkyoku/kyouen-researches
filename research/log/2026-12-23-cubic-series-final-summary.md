@@ -541,3 +541,14 @@ trace モーメントの文献照合、twist/H¹。
   sixerline/dsline 最大 (.885/.967), ds36 最小; 線形 R² はずっと小さい
   (ds/tri Haar 0)。trace との関係は強く非線形。
 - 検証: **908 ゲート 0 失敗 / 585 テスト OK**; K3110 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 34 / 丸 388–390): reflection representation の λ-ring
+
+詳細: `research/log/2026-12-24-reflection-lambda-ring.md`。
+
+- K3112: V=χ6(row2) の Λ^k V (k=1..6) は全て既約 (rows [2,6,9,5,3,0] =
+  χ6,χ15,χ20,χ15',χ6',sign); Sym^k V (k=1..6) 分解 (Sym²=1+χ20 等);
+  27 lines = 1+Λ⁵V+Sym²V。
+- 検証: **911 ゲート 0 失敗 / 588 テスト OK**; K3112 validation エラー 0。

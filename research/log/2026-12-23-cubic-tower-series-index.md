@@ -508,3 +508,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `ETATRACE/*` (3) → **908 ゲート 0 失敗 / 585 テスト OK**。
 詳細ログ `2026-12-24-trace-conditional-variance.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 34 / 丸 388–390): reflection representation の λ-ring
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3112](../knowledge/items/K3112-reflection-representation-lambda-ring.md) | computation | computed | **reflection V の Λ/Sym powers**: Λ^k V all irreducible rows [2,6,9,5,3,0]; Sym^k k≤6; 27 lines=1+Λ⁵V+Sym²V |
+
+新ゲート `REFLAM/*` (3) → **911 ゲート 0 失敗 / 588 テスト OK**。
+詳細ログ `2026-12-24-reflection-lambda-ring.md`。

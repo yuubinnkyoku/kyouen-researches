@@ -2332,3 +2332,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, C12/C13,
   torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 34 / 丸 388–390): reflection representation の λ-ring
+
+詳細ログ: `research/log/2026-12-24-reflection-lambda-ring.md`。
+
+- K3112: V=χ6(row2) の Λ^k V (k=1..6) は全て既約 (rows [2,6,9,5,3,0] =
+  χ6, χ15, χ20, χ15', χ6', sign); Sym^k V (k≤6) の分解 (Sym²=1+χ20 等);
+  27 lines = 1+Λ⁵V+Sym²V。
+- 新ゲート REFLAM/* 3 → **911 ゲート / 588 テスト** (0 failed, OK)。
+- 残り: 他の既約の λ-ring/Schur functors, 中心 idempotents 明示行列,
+  11 incidence maps 部分代数, v1/v2 の意味, exterior/symmetric lattice 不変性の
+  理由, g の意味/37 の起源, C12/C13, torsion W-加群解釈, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

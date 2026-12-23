@@ -6495,6 +6495,36 @@ class TraceConditionalVarianceTests(unittest.TestCase):
         self.assertTrue(d["checks"]["sixerline_eq_dsline"])
 
 
+class ReflectionLambdaRingTests(unittest.TestCase):
+    """Exterior/symmetric powers of the reflection representation (K3112)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "reflection_lambda_ring.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_lambda_powers(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["lambda_powers"],
+                         {"1": {"2": 1}, "2": {"6": 1}, "3": {"9": 1},
+                          "4": {"5": 1}, "5": {"3": 1}, "6": {"0": 1}})
+        self.assertEqual(d["lambda_dims"], [6, 15, 20, 15, 6, 1])
+
+    def test_symmetric_powers(self):
+        d = self.d
+        self.assertEqual(d["symmetric_powers"]["2"], {"1": 1, "11": 1})
+        self.assertEqual(d["symmetric_powers"]["3"],
+                         {"2": 1, "10": 1, "14": 1})
+        self.assertEqual(d["symmetric_dims"], [6, 21, 56, 126, 252, 462])
+
+    def test_lines27_identity(self):
+        d = self.d
+        self.assertEqual(d["pi_lines27"], {"1": 1, "3": 1, "11": 1})
+        self.assertTrue(d["checks"]["27_lines_1_plus_Lambda5_plus_Sym2"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

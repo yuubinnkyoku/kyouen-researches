@@ -13383,10 +13383,78 @@
    ],
    "gate": "ETATRACE/flags_int_sixerline_dsline_symmetry",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "1": {
+      "2": 1
+     },
+     "2": {
+      "6": 1
+     },
+     "3": {
+      "9": 1
+     },
+     "4": {
+      "5": 1
+     },
+     "5": {
+      "3": 1
+     },
+     "6": {
+      "0": 1
+     }
+    },
+    [
+     6,
+     15,
+     20,
+     15,
+     6,
+     1
+    ]
+   ],
+   "gate": "REFLAM/Lambda_powers_all_irreducible_rows_2_6_9_5_3_0",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "1": 1,
+     "11": 1
+    },
+    {
+     "10": 1,
+     "14": 1,
+     "2": 1
+    },
+    [
+     6,
+     21,
+     56,
+     126,
+     252,
+     462
+    ]
+   ],
+   "gate": "REFLAM/Sym_powers_k1_to_6_expected_dims",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "1": 1,
+     "11": 1,
+     "3": 1
+    }
+   ],
+   "gate": "REFLAM/27_lines_1_plus_Lambda5_plus_Sym2",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 908,
+ "gates_total": 911,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15773,6 +15841,17 @@
   },
   "n_existence_only": 0,
   "n_explicit": 25
+ },
+ "reflection_lambda_ring": {
+  "lambda_rows": [
+   2,
+   6,
+   9,
+   5,
+   3,
+   0
+  ],
+  "pi_lines27": "1+Lambda5+Sym2"
  },
  "representation_ring": {
   "FS_all_plus1": true,
