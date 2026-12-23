@@ -1781,3 +1781,30 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - K3053 は並行レーンが取得 → 本ラウンドの 8 項目は **K3054–K3061** に再採番 (丸 307)。
 - 並行レーンの untracked clean で 2 度ファイルが消えたが、DSH session log から復元し
   すべて commit 済み (丸 304–309)。次回は小まめな commit を継続する。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 2 / 丸 312–315): W(E6) 置換スキームの zeta 関数
+
+詳細ログ: `research/log/2026-12-24-cubic-scheme-zeta-functions.md`。
+
+- K3062: W(E6) の 27 lines / 72 sixers / 45 tritangent planes への作用の完全 cycle type
+  を全 25 類で計算。有限エタール F_q-スキームの zeta
+  Z=∏_m(1−T^m)^{−c_m}=(−1)^{#orbits}∏_dΦ_d(T)^{−e_d} (標準 Φ1=T−1)。
+  分離能: 27 lines 20 型, 72 sixers **25 型 (全クラス分離)**, 45 planes 24 型
+  (C18/C19 のみ衝突 [4¹⁰,2,1³]); 任意の 2 スキームで 25 型。27-line 4 衝突は 72/45 で分離。
+  固定 q の present 制限 (q=2): 27:17, 72:18, 45:17。固定数は K3015/K3026/K2946 と一致。
+- K3063: π27=1+χ6+χ20, π72=1+χ6+χ15'+χ20+χ30 (K3025/K3026),
+  **π45=1+χ20+χ24** (ATLAS U4(2).2 の index 45 W(F4) 置換キャラクタ 1a+20a+24a と一致;
+  row 13 の χ24)。#S(F_{q^n})=Σ_{m|n} m c_m = π_S(g^n) を 396 チェック 0 不一致。
+- K3064: **72 sixers ≅ 72 E6 roots** (root cycle type = sixer cycle type 25/25);
+  **36 double sixes ≅ 36 ±root pairs** (25/25; partner sixer: 各直線が相手の 5 本と交わる;
+  disjoint profiles 36 (5^6) vs 720 (2,2,2,5,5,5)); π36=1+χ15'+χ20 (ATLAS index36),
+  π72=π36+χ6+χ30; double-six zeta 24 型 (C5/C18), (36,45) で 25 類分離。
+- 新ゲート SCHZETA/* 4 + ROOTDS/* 4 → **811 ゲート / 488 テスト** (0 failed, OK)。
+- subagent: deepseek (独立再計算: 489 field 0 discrepancy, 396 checks 0 mismatch),
+  muse (文献・批判: 符号 (−1)^{#orbits} の指摘, ATLAS index 27/36/45 照合, present 制限,
+  roots/double-six 独立計算)。
+- 残り: odd q の直接幾何検証、135/216 incidence schemes、他 Weyl 群 root 分離、
+  arithmetic statistics (#D,#S,#T の分布)、twist/H¹。

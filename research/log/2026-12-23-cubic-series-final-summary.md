@@ -91,3 +91,23 @@ K 項目 **K3054–K3061 (8 項目)** を追加 (K3053 は並行レーンの cla
 詳細: `research/log/2026-12-24-cubic-zeta-weil-polynomials.md`。
 残る問い: odd q 直接点カウント、sixer/tritangent スキームの zeta、他 Weyl 群の collision、
 trace モーメントの文献照合、twist/H¹。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 2 / 丸 312–315): W(E6) 置換スキームの zeta 関数
+
+有限 W(E6)-集合 (27 lines / 72 sixers / 45 tritangent planes / 36 double sixes /
+72 E6 roots) に zeta 関数を定義し、全 25 類の cycle type と分解を計算した
+(K3062–K3064)。詳細: `research/log/2026-12-24-cubic-scheme-zeta-functions.md`。
+
+- K3062: 27/72/45 の完全 cycle type; 有限スキーム zeta
+  Z=∏(1−T^m)^{−c_m} = (−1)^{#orbits}∏Φ_d^{−e_d}; 分離能 **27:20 / 72:25 / 45:24**
+  (72-sixer が全クラス分離; 27 衝突 4 群, 45 は C18/C19); 固定数は K3015/K3026/K2946 と一致。
+- K3063: π27=1+χ6+χ20, π72=1+χ6+χ15'+χ20+χ30, **π45=1+χ20+χ24** (ATLAS index45 と一致);
+  396 (class,n,scheme) 有理点数チェック 0 不一致; fixed counts 一致。
+- K3064: **72 sixers ≅ 72 E6 roots** (root cycle type = sixer 25/25);
+  **36 double sixes ≅ 36 ±root pairs** (25/25); π36=1+χ15'+χ20,
+  π72=π36+χ6+χ30; double-six zeta は 24 型 (C5/C18), (36,45) で 25 類分離。
+- 検証: **811 ゲート 0 失敗 / 488 テスト OK**; K3062–K3064 validation エラー 0。
+  deepseek 独立再計算 (489 field checks 0 discrepancy) + muse 文献・批判レビュー
+  (ATLAS index 27/36/45 照合, 符号 (−1)^{#orbits} の修正, present 制限 table) を反映。

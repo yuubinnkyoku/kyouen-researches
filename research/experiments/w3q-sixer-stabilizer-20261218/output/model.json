@@ -11208,10 +11208,94 @@
    ],
    "gate": "ZETAMOM/closed_forms_M1_1_M2_2_minus_q3_M3_M4_and_24q_zero_mismatch",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "27": 20,
+     "45": 24,
+     "72": 25
+    },
+    25
+   ],
+   "gate": "SCHZETA/25_classes_distinct_27_20_72_25_45_24_combined_25",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ],
+    [
+     13,
+     24,
+     1
+    ]
+   ],
+   "gate": "SCHZETA/pi45_1_plus_chi20_plus_chi24_and_pi27_pi72_exact_rows",
+   "ok": true
+  },
+  {
+   "detail": [
+    132,
+    51840
+   ],
+   "gate": "SCHZETA/extension_396_point_checks_and_fixed_counts",
+   "ok": true
+  },
+  {
+   "detail": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "gate": "SCHZETA/sixer_zeta_separates_all_and_27_collisions_split_by_72_and_45",
+   "ok": true
+  },
+  {
+   "detail": [
+    25,
+    true
+   ],
+   "gate": "ROOTDS/root_cycle_type_eq_sixer_25_rootpair_eq_doublesix_25",
+   "ok": true
+  },
+  {
+   "detail": [
+    1,
+    15,
+    20
+   ],
+   "gate": "ROOTDS/pi36_1_plus_chi15prime_plus_chi20_pi72_eq_pi36_plus_chi6_plus_chi30",
+   "ok": true
+  },
+  {
+   "detail": [
+    24,
+    25
+   ],
+   "gate": "ROOTDS/doublesix_24_distinct_C18_C5_pair36_45_separates_25",
+   "ok": true
+  },
+  {
+   "detail": {
+    "(2, 2, 2, 5, 5, 5)": 720,
+    "(5, 5, 5, 5, 5, 5)": 36
+   },
+   "gate": "ROOTDS/disjoint_profiles_36_partner_720_generic_weighted_51840",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 803,
+ "gates_total": 811,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13468,6 +13552,22 @@
   },
   "n_existence_only": 0,
   "n_explicit": 25
+ },
+ "root_double_six_zeta": {
+  "doublesix_types": 24,
+  "pair36_45": 25,
+  "pi36": "1+chi15'+chi20",
+  "roots_eq_sixers": true
+ },
+ "scheme_zeta_functions": {
+  "combined": 25,
+  "distinct": {
+   "27": 20,
+   "45": 24,
+   "72": 25
+  },
+  "extension_checks": 396,
+  "pi45": "1+chi20+chi24"
  },
  "search_f3": {
   "note": "at F_3 about 5% of random forms match the target count prefix, so counts cannot discriminate there; smoothness is the decisive test.",

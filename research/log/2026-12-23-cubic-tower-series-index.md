@@ -124,3 +124,22 @@ K3054–K3061 に再採番した。詳細: `2026-12-24-cubic-zeta-weil-polynomia
 新ゲート `ZETA/*` (6) + `ZETABC/*` (2) + `ZETAMOM/*` (2) = 10 → **803 ゲート 0 失敗 / 480 テスト OK**。
 subagent: opencode deepseek-v4.1-flash-free (独立計算 31 checks pass),
 muse-ember-1.1-free (理論・文献 411 行)。両方とも今回動作。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 2 / 丸 312–315): W(E6) 置換スキームの zeta 関数
+
+有限 W(E6)-集合 (27 lines / 72 sixers / 45 tritangent planes / 36 double sixes /
+72 E6 roots) の zeta 関数を追加した 3 項目 (K3062–K3064)。
+詳細: `2026-12-24-cubic-scheme-zeta-functions.md`。
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3062](../knowledge/items/K3062-w-e6-permutation-scheme-zeta-functions.md) | computation | computed | **W(E6) 置換スキームの zeta 関数**: 27/72/45 の完全 cycle type; Z=∏(1−T^m)^{−c_m}=(−1)^{#orbits}∏Φ_d^{−e_d}; 分離能 27:20 / 72:25 / 45:24; 固定数は K3015/K3026/K2946 と一致 |
+| [K3063](../knowledge/items/K3063-tritangent-permutation-character-and-scheme-point-counts.md) | computation | computed | **π45=1+χ20+χ24 (ATLAS index45 と一致) と有理点数拡張**: π27, π72, π45 の分解; 396 (class,n,scheme) checks 0 mismatch |
+| [K3064](../knowledge/items/K3064-e6-roots-double-six-scheme.md) | computation | computed | **E6 roots・double six スキーム**: 72 sixers≅72 roots (25/25), 36 double sixes≅36 ±root pairs (25/25); π36=1+χ15'+χ20, π72=π36+χ6+χ30; double-six zeta 24 型 (C5/C18); (36,45) で 25 類分離 |
+
+新ゲート `SCHZETA/*` (4) + `ROOTDS/*` (4) = 8 → **811 ゲート 0 失敗 / 488 テスト OK**。
+subagent: deepseek (独立再計算 489 field checks 0 discrepancy),
+muse (文献・批判レビュー 619 行; 符号 (−1)^{#orbits} の指摘・ATLAS 照合・present 制限・
+roots/double-six 独立計算)。詳細ログ `2026-12-24-cubic-scheme-zeta-functions.md`。
