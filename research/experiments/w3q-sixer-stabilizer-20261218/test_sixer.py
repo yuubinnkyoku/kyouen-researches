@@ -6286,6 +6286,36 @@ class MultisetSchemeLatticeTests(unittest.TestCase):
                          "e_2 (any e_i with i in R)")
 
 
+class RMod2CharacterRelationTests(unittest.TestCase):
+    """The 17-irrep set R is a mod-2 character-table relation (K3102)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "R_mod2_character_relation.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_sum_zero_mod2(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["sum_R_chi_mod2_per_class"], [0] * 25)
+        self.assertEqual(d["R_degrees"],
+                         [6, 6, 10, 15, 15, 15, 15, 20, 20,
+                          24, 24, 30, 30, 60, 60, 80, 90])
+
+    def test_complement_and_left_nullity(self):
+        d = self.d
+        self.assertEqual(d["complement"], [0, 1, 9, 18, 19, 20, 22, 23])
+        self.assertEqual(d["left_nullity_mod2"], 19)
+        self.assertTrue(d["checks"]["rank_F2_6_left_nullity_19"])
+
+    def test_R_weight(self):
+        d = self.d
+        self.assertEqual(len(d["R"]), 17)
+        self.assertTrue(d["checks"]["sum_R_chi_zero_mod2_all_classes"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

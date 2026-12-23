@@ -2217,3 +2217,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: R の意味, e_2 の幾何的意味, exterior power schemes, g の意味/37 の起源,
   C12/C13, torsion W-加群解釈, Hecke 代数, 分布漸近, g45/g20/40, F3 拡張,
   E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 27 / 丸 374–376): R は character table の mod2 relation
+
+詳細ログ: `research/log/2026-12-24-r-mod2-character-relation.md`。
+
+- K3102: R (17 irreps) は **Σ_{i∈R} χ_i(C)≡0 mod2 が全 25 類で成立**する
+  character table の mod2 left nullspace (dim19) の元。complement 8 irreps
+  {0,1,9,18,19,20,22,23}。よって index2 lattice の parity 条件は既約指標の
+  mod2 関係に由来。
+- 新ゲート RMOD2/* 3 → **890 ゲート / 567 テスト** (0 failed, OK)。
+- 残り: R の 17 項選択の理由, e_2 の幾何的意味, exterior power schemes,
+  g の意味/37 の起源, C12/C13, torsion W-加群解釈, Hecke 代数, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

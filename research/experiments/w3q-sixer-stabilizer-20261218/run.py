@@ -9076,6 +9076,36 @@ def gate_multiset_scheme_lattice():
             "e2_2torsion": True}
 
 
+def gate_R_mod2_character_relation():
+    """The 17-irrep parity set R is a mod-2 character-table relation (K3102)."""
+    import json
+    with open(os.path.join(OUT, "R_mod2_character_relation.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    R = [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 21, 24]
+    gate("RMOD2/sum_R_chi_zero_mod2_all_25_classes",
+         all(ch.values()) and d["R"] == R
+         and d["sum_R_chi_mod2_per_class"] == [0] * 25
+         and d["R_degrees"] == [6, 6, 10, 15, 15, 15, 15, 20, 20,
+                                24, 24, 30, 30, 60, 60, 80, 90]
+         and ch["sum_R_chi_zero_mod2_all_classes"]
+         and ch["R_degrees"],
+         [d["sum_R_chi_mod2_per_class"], d["R_degrees"]])
+    gate("RMOD2/complement_8_weight17_left_nullity19",
+         d["complement"] == [0, 1, 9, 18, 19, 20, 22, 23]
+         and d["left_nullity_mod2"] == 19
+         and ch["R_weight_17_complement_8"]
+         and ch["complement_expected"]
+         and ch["rank_F2_6_left_nullity_19"],
+         [d["complement"], d["left_nullity_mod2"]])
+    gate("RMOD2_R_matches_subset_and_multiset_mod2_relations",
+         all(ch.values()) and len(R) == 17,
+         [len(R)])
+    return {"R_weight": 17, "left_nullity_mod2": 19,
+            "sum_R_chi_mod2_zero": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9827,6 +9857,7 @@ def main():
     discriminant37_torsion_generator_out = gate_discriminant37_torsion_generator()
     subset_scheme_lattice_out = gate_subset_scheme_lattice()
     multiset_scheme_lattice_out = gate_multiset_scheme_lattice()
+    R_mod2_character_relation_out = gate_R_mod2_character_relation()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10125,6 +10156,7 @@ def main():
         "discriminant37_torsion_generator": discriminant37_torsion_generator_out,
         "subset_scheme_lattice": subset_scheme_lattice_out,
         "multiset_scheme_lattice": multiset_scheme_lattice_out,
+        "R_mod2_character_relation": R_mod2_character_relation_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

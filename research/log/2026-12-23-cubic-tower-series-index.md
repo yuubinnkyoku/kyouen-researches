@@ -431,3 +431,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `MSUBLAT/*` (3) → **887 ゲート 0 失敗 / 564 テスト OK**。
 詳細ログ `2026-12-24-multiset-scheme-lattice.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 27 / 丸 374–376): R は character table の mod2 relation
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3102](../knowledge/items/K3102-r-mod2-character-relation.md) | computation | computed | **R is a mod2 character-table relation**: Σ_{i∈R}χ_i(C)≡0 mod2 全25類; R weight17, complement8; left nullspace dim19 |
+
+新ゲート `RMOD2/*` (3) → **890 ゲート 0 失敗 / 567 テスト OK**。
+詳細ログ `2026-12-24-r-mod2-character-relation.md`。

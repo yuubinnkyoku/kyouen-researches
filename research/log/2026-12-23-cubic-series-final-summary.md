@@ -464,3 +464,14 @@ trace モーメントの文献照合、twist/H¹。
   subset schemes と同一の R (17 irreps); basic span 11 個も同一。両者同じ格子
   L={v: Σ_{i∈R}v_i≡0 mod2}; e_2 (6次元既約) が 2-torsion generator。
 - 検証: **887 ゲート 0 失敗 / 564 テスト OK**; K3101 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 27 / 丸 374–376): R は character table の mod2 relation
+
+詳細: `research/log/2026-12-24-r-mod2-character-relation.md`。
+
+- K3102: index2 parity 集合 R (17 irreps) は **Σ_{i∈R} χ_i(C)≡0 mod2 (全25類)**
+  を満たす character table の mod2 left nullspace (dim19) の元。
+  complement 8 irreps {0,1,9,18,19,20,22,23}。
+- 検証: **890 ゲート 0 失敗 / 567 テスト OK**; K3102 validation エラー 0。

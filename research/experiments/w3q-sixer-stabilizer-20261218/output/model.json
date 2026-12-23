@@ -1,4 +1,9 @@
 {
+ "R_mod2_character_relation": {
+  "R_weight": 17,
+  "left_nullity_mod2": 19,
+  "sum_R_chi_mod2_zero": true
+ },
  "abcd_coefficients_characters": {
   "degrees": [
    1,
@@ -13067,10 +13072,86 @@
    ],
    "gate": "MSUBLAT/e2_2torsion_generator_and_parity_lattice_description",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     10,
+     15,
+     15,
+     15,
+     15,
+     20,
+     20,
+     24,
+     24,
+     30,
+     30,
+     60,
+     60,
+     80,
+     90
+    ]
+   ],
+   "gate": "RMOD2/sum_R_chi_zero_mod2_all_25_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     0,
+     1,
+     9,
+     18,
+     19,
+     20,
+     22,
+     23
+    ],
+    19
+   ],
+   "gate": "RMOD2/complement_8_weight17_left_nullity19",
+   "ok": true
+  },
+  {
+   "detail": [
+    17
+   ],
+   "gate": "RMOD2_R_matches_subset_and_multiset_mod2_relations",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 887,
+ "gates_total": 890,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
