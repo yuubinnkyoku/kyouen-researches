@@ -7882,6 +7882,62 @@ def gate_zeta_trace_moments():
     return {"haar_mu1": mu[1], "haar_mu2": mu[2], "n_q_values": 24}
 
 
+def gate_scheme_zeta_functions():
+    """Zeta functions of the 27-line, 72-sixer and 45-tritangent schemes (K3062-K3063)."""
+    import json
+    with open(os.path.join(OUT, "scheme_zeta_functions.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    rows = d["rows"]
+    dec = d["character_decompositions"]
+    gate("SCHZETA/25_classes_distinct_27_20_72_25_45_24_combined_25",
+         all(ch.values()) and len(rows) == 25
+         and d["distinct_zeta_types"] == {"27": 20, "72": 25, "45": 24}
+         and d["combined_distinct"] == 25
+         and d["pair_distinct"] == {"27+72": 25, "27+45": 25, "72+45": 25}
+         and d["collisions"]["72"] == []
+         and d["collisions"]["45"] == [["C18", "C19"]]
+         and d["collisions"]["27"] == [["C10", "C12", "C23"], ["C11", "C9"],
+                                       ["C17", "C3"], ["C19", "C5"]],
+         [d["distinct_zeta_types"], d["combined_distinct"]])
+    gate("SCHZETA/pi45_1_plus_chi20_plus_chi24_and_pi27_pi72_exact_rows",
+         dec["45"] == [{"row": 1, "degree": 1, "multiplicity": 1},
+                       {"row": 11, "degree": 20, "multiplicity": 1},
+                       {"row": 13, "degree": 24, "multiplicity": 1}]
+         and dec["27"] == [{"row": 1, "degree": 1, "multiplicity": 1},
+                           {"row": 3, "degree": 6, "multiplicity": 1},
+                           {"row": 11, "degree": 20, "multiplicity": 1}]
+         and dec["72"] == [{"row": 1, "degree": 1, "multiplicity": 1},
+                           {"row": 3, "degree": 6, "multiplicity": 1},
+                           {"row": 8, "degree": 15, "multiplicity": 1},
+                           {"row": 11, "degree": 20, "multiplicity": 1},
+                           {"row": 15, "degree": 30, "multiplicity": 1}]
+         and ch["char_decompositions_integral"] and ch["pi27_reconstruction"]
+         and ch["pi72_reconstruction"] and ch["pi45_reconstruction"],
+         [[x["row"], x["degree"], x["multiplicity"]] for x in dec["45"]])
+    gate("SCHZETA/extension_396_point_checks_and_fixed_counts",
+         ch["extension_point_counts_match_character_values"]
+         and ch["sixer_fixed_values_match_stored"]
+         and ch["no_mismatch_in_cycle_types"]
+         and d["extension_character_checks"]["n_checked"] == 132
+         and d["extension_character_checks"]["mismatches"] == []
+         and sum(r["fixed_27"] * r["size"] for r in rows.values()) == 51840
+         and sum(r["fixed_72"] * r["size"] for r in rows.values()) == 51840
+         and sum(r["fixed_45"] * r["size"] for r in rows.values()) == 51840,
+         [d["extension_character_checks"]["n_checked"],
+          sum(r["fixed_72"] * r["size"] for r in rows.values())])
+    gate("SCHZETA/sixer_zeta_separates_all_and_27_collisions_split_by_72_and_45",
+         ch["all_three_zeta_functions_together_separate_25"]
+         and [r["ct27_collision"] for r in d["refinement_of_27_collisions"]]
+             == [["C10", "C12", "C23"], ["C11", "C9"], ["C17", "C3"],
+                 ["C19", "C5"]]
+         and all(r["split_by_72"] and r["split_by_45"]
+                 for r in d["refinement_of_27_collisions"]),
+         [r["n_distinct_ct72"] for r in d["refinement_of_27_collisions"]])
+    return {"distinct": d["distinct_zeta_types"], "combined": d["combined_distinct"],
+            "pi45": "1+chi20+chi24", "extension_checks": 396}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8606,6 +8662,7 @@ def main():
     zeta_weil_polynomials_out = gate_zeta_weil_polynomials()
     zeta_base_change_collisions_out = gate_zeta_base_change_collisions()
     zeta_trace_moments_out = gate_zeta_trace_moments()
+    scheme_zeta_functions_out = gate_scheme_zeta_functions()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8877,6 +8934,7 @@ def main():
         "zeta_weil_polynomials": zeta_weil_polynomials_out,
         "zeta_base_change_collisions": zeta_base_change_collisions_out,
         "zeta_trace_moments": zeta_trace_moments_out,
+        "scheme_zeta_functions": scheme_zeta_functions_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

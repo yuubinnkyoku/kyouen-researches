@@ -5141,6 +5141,66 @@ class ZetaTraceMomentTests(unittest.TestCase):
         self.assertTrue(d["checks"]["q2_direct_orbit_weighted_matches"])
 
 
+class SchemeZetaTests(unittest.TestCase):
+    """Zeta functions of the 27-line, 72-sixer and 45-tritangent schemes (K3062-K3063)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "scheme_zeta_functions.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_distinct_and_collisions(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(len(d["rows"]), 25)
+        self.assertEqual(d["distinct_zeta_types"], {"27": 20, "72": 25, "45": 24})
+        self.assertEqual(d["combined_distinct"], 25)
+        self.assertEqual(d["collisions"]["72"], [])
+        self.assertEqual(d["collisions"]["45"], [["C18", "C19"]])
+        self.assertEqual(d["collisions"]["27"],
+                         [["C10", "C12", "C23"], ["C11", "C9"],
+                          ["C17", "C3"], ["C19", "C5"]])
+
+    def test_character_decompositions(self):
+        dec = self.d["character_decompositions"]
+        self.assertEqual(dec["27"], [
+            {"row": 1, "degree": 1, "multiplicity": 1},
+            {"row": 3, "degree": 6, "multiplicity": 1},
+            {"row": 11, "degree": 20, "multiplicity": 1}])
+        self.assertEqual(dec["72"], [
+            {"row": 1, "degree": 1, "multiplicity": 1},
+            {"row": 3, "degree": 6, "multiplicity": 1},
+            {"row": 8, "degree": 15, "multiplicity": 1},
+            {"row": 11, "degree": 20, "multiplicity": 1},
+            {"row": 15, "degree": 30, "multiplicity": 1}])
+        self.assertEqual(dec["45"], [
+            {"row": 1, "degree": 1, "multiplicity": 1},
+            {"row": 11, "degree": 20, "multiplicity": 1},
+            {"row": 13, "degree": 24, "multiplicity": 1}])
+
+    def test_extension_point_counts_and_fixed(self):
+        d = self.d
+        ext = d["extension_character_checks"]
+        self.assertEqual(ext["n_checked"], 132)
+        self.assertEqual(ext["mismatches"], [])
+        rows = d["rows"]
+        self.assertEqual(sum(r["fixed_27"] * r["size"] for r in rows.values()), 51840)
+        self.assertEqual(sum(r["fixed_72"] * r["size"] for r in rows.values()), 51840)
+        self.assertEqual(sum(r["fixed_45"] * r["size"] for r in rows.values()), 51840)
+
+    def test_refinement_and_retained_collisions(self):
+        d = self.d
+        self.assertTrue(all(r["split_by_72"] and r["split_by_45"]
+                            for r in d["refinement_of_27_collisions"]))
+        self.assertEqual(d["pair_distinct"],
+                         {"27+72": 25, "27+45": 25, "72+45": 25})
+        self.assertEqual(d["rows"]["C18"]["cycle_type_45"],
+                         d["rows"]["C19"]["cycle_type_45"])
+        self.assertNotEqual(d["rows"]["C18"]["cycle_type_72"],
+                            d["rows"]["C19"]["cycle_type_72"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
