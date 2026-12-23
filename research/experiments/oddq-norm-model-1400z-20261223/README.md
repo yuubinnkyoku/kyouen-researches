@@ -117,3 +117,23 @@ quadric ペアの全単射。
 - 未証明: 予想 C の q ≥ 19、双璧 ⟺ 列対称の逆方向
   (非接線 ⟹ 全 secant スプリット (1,1))、半分にする双璧対の
   閉形式表示。
+
+## 追補 2: 線側 census のクラス崩壊定理 (K3053)
+
+同じセッションの追補 2。**拡散列はラベルパリティの指示関数**
+(N(wk) = N(w)k²、ラベル = u₀ + 2 dlog(k) で各パリティの全点軌道に
+1 点ずつ)。**双璧対の両メンバーは同一の列** (col(Mj) =
+swap(col(j)) = col(j)) で、メンバー選択は自由 (census 値 2(q−1) の
+×2 因子が全奇数 q で証明に昇格)。**クラス崩壊定理**: M 構造化
+m-被覆の census 方程式 2(q+1) 本は各 quadric 類で 2 本ずつ一致し、
+q+1 本の類方程式 m = [par(i)=par(s)] + h_i + 2F_i + Σ profile_i(a)
+と同値。類体系は (拡散パリティ, 半分双璧対) のみに依存し
+|F|+|FA| = m−1。**予想 C ⟺ 類体系の解の存在と一意性**。
+forced rest (F, FA) の一意性を q = 3,5,7,11,13,17 の完全 census
+列挙で検証 (class_collapse.py、ALL PASS)。
+
+- 証明: notes/class-collapse.md (§10-13)。
+- 検証: scripts/class_collapse.py (CC0-CC3、
+  q = 3,5,7,11,13,17 全 PASS、outputs/class_collapse.log)。
+- 未証明: 類体系の解の存在・一意性の全称証明 (予想 C の
+  q ≥ 19 と同値)、(par(s), t) → (F, FA) の閉形式。
