@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (781 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (461 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (783 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (462 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1646,4 +1646,16 @@ uv run --locked python -m unittest test_sixer   # テスト (461 個, ~35 秒)
 - **f = 1 + χ₆ + χ₁₅' + χ₂₀ + χ₃₀** (1+6+15+20+30=72) — sixers_fixed の完全分解。
 - 13 関数 span の norm-1 探索で 7 既約 (degrees [1,6,15,20,30,81])。
 - 新ゲート COEFCHAR/* 2 → **781 ゲート / 461 テスト**。K3031 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 86): 13 関数 span の {-1,0,1} 全探索 (K3032)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-norm1-full-search.md`。
+
+- 3^13=1,594,323 通り → norm-1 ヒット 38 個 → distinct 7 関数 (degrees 1,6,15,15,20,30,81)。
+  新規既約はなし (K3031 の 7 既約で全部)。
+- 新ゲート NORMSRCH/* 2 → **783 ゲート / 462 テスト**。K3032 追加。
 - lead 計算 (subagent なし)。

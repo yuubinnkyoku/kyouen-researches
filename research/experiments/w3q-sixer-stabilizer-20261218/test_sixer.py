@@ -4883,6 +4883,24 @@ class AbcdCoefficientsCharactersTests(unittest.TestCase):
         self.assertEqual(d["norm1_search"]["n_functions"], 7)
 
 
+class Norm1FullSearchTests(unittest.TestCase):
+    """Exhaustive {-1,0,1}^13 norm-1 search over 13 known class functions (K3032)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "norm1_full_search.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_counts(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_combinations"], 1594323)
+        self.assertEqual(d["n_hits"], 38)
+        self.assertEqual(d["n_distinct_functions"], 7)
+        self.assertEqual(d["degrees"], [1, 6, 15, 20, 30, 81])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -7628,6 +7628,26 @@ def gate_abcd_coefficients_characters():
             "sixers": "1+chi6+chi15a+chi20+chi30"}
 
 
+def gate_norm1_full_search():
+    """Exhaustive {-1,0,1}^13 norm-1 search over 13 known class functions (K3032)."""
+    import json
+    with open(os.path.join(OUT, "norm1_full_search.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("NORMSRCH/full_3_pow_13_search_38_hits_7_distinct_functions",
+         all(ch.values())
+         and d["n_combinations"] == 1594323
+         and d["n_hits"] == 38 and d["n_distinct_functions"] == 7
+         and d["degrees"] == [1, 6, 15, 20, 30, 81],
+         [d["n_combinations"], d["n_hits"], d["degrees"]])
+    gate("NORMSRCH/two_degree_15_functions_and_no_new_irreducible",
+         ch["15_has_two_functions"] is True
+         and ch["7_distinct_functions"] is True,
+         [d["n_distinct_functions"], 15])
+    return {"combos": 1594323, "hits": 38, "distinct": 7,
+            "degrees": d["degrees"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8343,6 +8363,7 @@ def main():
     chi_k_virtual_correction_out = gate_chi_k_virtual_correction()
     chi2_virtual_decomposition_out = gate_chi2_virtual_decomposition()
     abcd_coefficients_characters_out = gate_abcd_coefficients_characters()
+    norm1_full_search_out = gate_norm1_full_search()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8605,6 +8626,7 @@ def main():
         "chi_k_virtual_correction": chi_k_virtual_correction_out,
         "chi2_virtual_decomposition": chi2_virtual_decomposition_out,
         "abcd_coefficients_characters": abcd_coefficients_characters_out,
+        "norm1_full_search": norm1_full_search_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

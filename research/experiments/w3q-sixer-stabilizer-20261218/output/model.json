@@ -10936,10 +10936,34 @@
    ],
    "gate": "COEFCHAR/sixers_full_decomposition_and_7_norm1_degrees",
    "ok": true
+  },
+  {
+   "detail": [
+    1594323,
+    38,
+    [
+     1,
+     6,
+     15,
+     20,
+     30,
+     81
+    ]
+   ],
+   "gate": "NORMSRCH/full_3_pow_13_search_38_hits_7_distinct_functions",
+   "ok": true
+  },
+  {
+   "detail": [
+    7,
+    15
+   ],
+   "gate": "NORMSRCH/two_degree_15_functions_and_no_new_irreducible",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 781,
+ "gates_total": 783,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -12389,6 +12413,19 @@
    "4": 3
   },
   "n": 25
+ },
+ "norm1_full_search": {
+  "combos": 1594323,
+  "degrees": [
+   1,
+   6,
+   15,
+   20,
+   30,
+   81
+  ],
+  "distinct": 7,
+  "hits": 38
  },
  "orbits": [
   {
