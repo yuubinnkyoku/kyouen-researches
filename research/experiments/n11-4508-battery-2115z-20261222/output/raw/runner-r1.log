@@ -4,3 +4,24 @@ registry cross-check (addendum-8 post-state, 2194 unique kids): 62-keys intersec
 k18cal START PASS 11:45:08Z (gate pp1/pp2 node-exact 2794769, third 3206199/1825665 ttOv 66792 clean)
 fixed audit 8/8 PASS (all LOSS(2) @15M)
 runner r1: parallel_slice maxpar=2 STOP_AT_WIN done-marker skip, chunked resume-safe execution
+P4508_SLICE_START 11:47:16Z budget=200 maxpar=2 pid=5318
+P4508_LAUNCH 169209 11:47:16Z elapsed=0 running=1
+P4508_LAUNCH 169238 11:47:16Z elapsed=0 running=2
+P4508_SLICE_START 11:52:13Z budget=200 maxpar=2 pid=5504
+P4508_LAUNCH 169209 11:52:13Z elapsed=0 running=1
+P4508_LAUNCH 169238 11:52:13Z elapsed=0 running=2
+P4508_LAUNCH 169246 11:55:40Z elapsed=207 running=2
+P4508_BUDGET_STOP 11:55:40Z elapsed=207 next=169242
+P4508_SLICE_START 11:57:14Z budget=200 maxpar=2 pid=5713
+P4508_LAUNCH 169209 11:57:14Z elapsed=0 running=1
+P4508_LAUNCH 169246 11:57:14Z elapsed=0 running=2
+P4508_LAUNCH 169242 11:59:43Z elapsed=149 running=2
+P4508_SLICE_START 12:02:08Z budget=200 maxpar=2 pid=5916
+P4508_LAUNCH 169246 12:02:08Z elapsed=0 running=1
+P4508_LAUNCH 169242 12:02:08Z elapsed=0 running=2
+P4508_LAUNCH 169230 12:04:06Z elapsed=118 running=2
+P4508_SLICE_START 11:47:16Z budget=200 maxpar=2 (chunk 1-4 through 12:07Z)
+P4508_KEY_DONE 169238 11:55:40Z LOSS(2) @15M
+P4508_KEY_DONE 169209 11:59:43Z LOSS(2) @15M
+P4508_KEY_DONE 169246 12:04:06Z LOSS(2) @15M
+P4508_CK3_PUBLISH 3 keys (169238/169209/169246) 11/62 done, fixed audit 11/11 PASS
