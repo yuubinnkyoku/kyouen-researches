@@ -12888,10 +12888,102 @@
    ],
    "gate": "TORS37/snf_1_6_37_and_g_respects_relations",
    "ok": true
+  },
+  {
+   "detail": [
+    25,
+    2,
+    {
+     "2": 24,
+     "3": 25,
+     "5": 25,
+     "7": 25
+    }
+   ],
+   "gate": "SSUBLAT/rank25_snf_1_24_2_index2_mod_ranks",
+   "ok": true
+  },
+  {
+   "detail": [
+    17,
+    [
+     6,
+     6,
+     10,
+     15,
+     15,
+     15,
+     15,
+     20,
+     20,
+     24,
+     24,
+     30,
+     30,
+     60,
+     60,
+     80,
+     90
+    ]
+   ],
+   "gate": "SSUBLAT/support_all25_unique_mod2_relation_17_irreps",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      "lines27",
+      1
+     ],
+     [
+      "lines27",
+      2
+     ],
+     [
+      "ds36",
+      1
+     ],
+     [
+      "tri45",
+      1
+     ],
+     [
+      "sixers72",
+      1
+     ],
+     [
+      "int135",
+      1
+     ],
+     [
+      "skew216",
+      1
+     ],
+     [
+      "pairs351",
+      1
+     ],
+     [
+      "flags135",
+      1
+     ],
+     [
+      "sixerline432",
+      1
+     ],
+     [
+      "dsline432",
+      1
+     ]
+    ]
+   ],
+   "gate": "SSUBLAT/in_basic_span_only_11_10_basic_plus_lines_k2",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 881,
+ "gates_total": 884,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15565,6 +15657,12 @@
     "trace": -2
    }
   ]
+ },
+ "subset_scheme_lattice": {
+  "index": 2,
+  "rank": 25,
+  "snf": "1^24,2",
+  "unique_mod2_relation": 17
  },
  "subset_scheme_separation": {
   "all_k": "cycle-type distinct",

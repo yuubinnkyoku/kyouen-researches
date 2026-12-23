@@ -441,3 +441,15 @@ trace モーメントの文献照合、twist/H¹。
   で **H w=37g**; rank_F37(H)=6, rank_F37([H|g])=7 ⇒ g∉im(H);
   SNF [1⁶,37] より [g] が coker(H)_tors=Z/37 を生成。g は scheme 関係を満たす。
 - 検証: **881 ゲート 0 失敗 / 558 テスト OK**; K3098 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 25 / 丸 370–372): 120 k-subset scheme characters の格子
+
+詳細: `research/log/2026-12-24-subset-scheme-lattice.md`。
+
+- K3099: 120 個の F_{S,k} を 25 既約に分解 → **rank25**, **SNF [1²⁴,2]**
+  (Z^25 の index2 部分格子; rank mod2=24); 唯一の mod2 relation は 17 irreps;
+  basic 7-dim span に入るのは 120 中 11 個のみ (k=1 の 10 basic + lines27 k=2
+  = pairs351)。
+- 検証: **884 ゲート 0 失敗 / 561 テスト OK**; K3099 validation エラー 0。

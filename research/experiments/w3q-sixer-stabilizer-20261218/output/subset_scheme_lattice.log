@@ -1,0 +1,4 @@
+rank 25 SNF last 2 ranks mod p {2: 24, 3: 25, 5: 25, 7: 25}
+mod2 relation nz [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 21, 24] degrees [6, 6, 10, 15, 15, 15, 15, 20, 20, 24, 24, 30, 30, 60, 60, 80, 90]
+in basic span [['lines27', 1], ['lines27', 2], ['ds36', 1], ['tri45', 1], ['sixers72', 1], ['int135', 1], ['skew216', 1], ['pairs351', 1], ['flags135', 1], ['sixerline432', 1], ['dsline432', 1]]
+checks: {'rank_25': True, 'snf_1_24_2': True, 'ranks_mod_2_24_others_25': True, 'all_25_irreps_in_support': True, 'unique_mod2_relation_holds': True, 'in_basic_span_11_all_k1_plus_lines_k2': True}
