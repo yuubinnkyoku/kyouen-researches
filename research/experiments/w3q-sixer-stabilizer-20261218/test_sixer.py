@@ -2873,7 +2873,7 @@ class TowerSummaryTests(unittest.TestCase):
 
     def test_rows(self):
         d = self.d
-        self.assertEqual(len(d["rows"]), 58)
+        self.assertEqual(len(d["rows"]), 60)
         rows = {r["q"]: r for r in d["rows"]}
         self.assertEqual(rows[2]["n_frobenius_classes"], 18)
         self.assertEqual(rows[2]["n_iso_classes_lower"], 36)
@@ -2921,6 +2921,8 @@ class TowerSummaryTests(unittest.TestCase):
         self.assertEqual(rows[72057594037927936]["n_frobenius_classes"], 6)
         self.assertEqual(rows[144115188075855872]["n_frobenius_classes"], 12)
         self.assertEqual(rows[288230376151711744]["n_frobenius_classes"], 10)
+        self.assertEqual(rows[576460752303423488]["n_frobenius_classes"], 18)
+        self.assertEqual(rows[1152921504606846976]["n_frobenius_classes"], 3)
         self.assertEqual(rows[16]["n_iso_classes_lower"], 22)
         self.assertTrue(rows[16]["iso_classes_exact"])
 
@@ -2930,7 +2932,7 @@ class TowerSummaryTests(unittest.TestCase):
                            536870912, 2147483648, 137438953472,
                            2199023255552, 8796093022208,
                            140737488355328, 562949953421312,
-                           9007199254740992],
+                           9007199254740992, 576460752303423488],
                           [4, 16384, 4194304, 67108864, 17179869184,
                            274877906944, 70368744177664, 288230376151711744],
                           [8, 2097152, 8589934592, 549755813888,
@@ -3941,6 +3943,54 @@ class F288230376151711744BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["summary"]["max_points"], 83076749736557244074100574329503745)
         self.assertEqual(d["summary"]["orbits_with_27_f288230376151711744_lines"],
                          [66880, 66881])
+
+
+class F576460752303423488BaseChangeTests(unittest.TestCase):
+    """F576460752303423488 base change: 18 Frobenius classes, same as F128 (K2999)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f576460752303423488_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f576460752303423488_frobenius_classes"]["n"], 18)
+        self.assertTrue(d["partition_equals_f128"])
+        self.assertEqual(d["bounds_f576460752303423488_classes"]["lower"], 18)
+        self.assertEqual(d["bounds_f576460752303423488_classes"]["upper"], 36)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 332306998946228967073030260463239169)
+        self.assertEqual(d["summary"]["max_points"], 332306998946228971108255526587203585)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f576460752303423488_lines"], 0)
+
+
+class F1152921504606846976BaseChangeTests(unittest.TestCase):
+    """F1152921504606846976 base change: 3 Frobenius classes, closure 18 (K2999)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f1152921504606846976_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f1152921504606846976_frobenius_classes"]["n"], 3)
+        self.assertEqual(d["f1152921504606846976_frobenius_classes"]["sizes"],
+                         {"C1": 28, "C3": 6, "C11": 2})
+        self.assertEqual(d["isomorphism_closure"]["n_components"], 18)
+        self.assertEqual(d["bounds_f1152921504606846976_classes"]["lower"], 3)
+        self.assertEqual(d["bounds_f1152921504606846976_classes"]["upper"], 18)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 1329227995784915870597964051066650625)
+        self.assertEqual(d["summary"]["max_points"], 1329227995784915880974257592528273409)
+        self.assertEqual(d["summary"]["n_orbits_with_27_f1152921504606846976_lines"], 28)
 
 
 class ArtifactTests(unittest.TestCase):
