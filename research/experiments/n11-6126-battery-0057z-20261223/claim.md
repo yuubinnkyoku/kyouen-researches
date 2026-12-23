@@ -51,8 +51,9 @@
   bf718058, gate 4/4 node-exact 5,370,801 result=2 @15M, third A/B
   pair-identical 6,299,088) and 218829 (13547 battery 1050z kit, gate
   4/4 node-exact 14,001,874 result=2 @15M, third A/B at 15M
-  runlimit:cap -> A30/B30 @30M resolved result=2 pair-identical
-  8,405,431, the 660015-type third-escalation record). Both
+  runlimit:cap -> A30/B30 @30M resolved result=2 pair-identical,
+  expansion 16,736,318 (ttHits 8,405,431), the 660015-type
+  third-escalation record). Both
   pre-measured per-key raws (done/gate/legal/third) are copied into
   this kit's output/raw byte-exact so the runner's skip-grep resumes
   past them and the merge includes them in published priority order.

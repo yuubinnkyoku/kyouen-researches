@@ -67,8 +67,9 @@ viable_rank order and remain adjudication-pending.
     @15M, third A/B pair-identical 6,299,088.
   - 218829 (serves 6126 + 13547): measured by the 13547 battery (1050z
     kit), gate 4/4 node-exact 14,001,874 result=2 @15M, third A/B at
-    15M runlimit:cap -> A30/B30 @30M resolved result=2 pair-identical
-    8,405,431 (the 660015-type third-escalation record).
+    15M runlimit:cap -> A30/B30 @30M resolved result=2 pair-identical,
+    expansion 16,736,318 (ttHits 8,405,431), the 660015-type
+    third-escalation record).
   Both pre-measured raws are copied into this kit's output/raw
   byte-exact (done/gate/legal/third per key, identical per-key row
   format; the runner's skip-grep sees the done markers and the
