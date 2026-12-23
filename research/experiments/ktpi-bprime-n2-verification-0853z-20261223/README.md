@@ -49,6 +49,36 @@
    （0652z補題の s*∈(0,1/4) と s<0 レイを包括）。証明は次回課題。
    σ∈(1/4,1/2] の窓解析も未解決。
 
+## パート2: σレジーム定理（同セッション後半、[PROVED]に格上げ）
+
+9. **[PROVED] σレジーム定理（クリーンドメイン t≥11, k≥230, n*∈[0,6]）**:
+   n* = round(s)、δ = s−n*、σ = |δ|、sign = sign(δ) とすると、
+   辞書内の2最小 |x| は3レジームで完全決定される:
+   - σ∈(0,1/4): r1 = half−n* (a_x=2σφ)、r2 = k−2n* (a_x=4σφ)、
+     **minTT = 2N^k sin(4σφ)**
+   - σ∈(1/4,1/3): r1 = half−n*、r2 = k−2n*−sign (a_x=2(1−2σ)φ)、
+     **minTT = 2N^k sin(2(1−2σ)φ)**
+   - σ∈(1/3,1/2): r1 = k−2n*−sign、r2 = half−n* (a_x=2σφ)、
+     **minTT = 2N^k sin(2σφ)**
+   （σ=1/4, 1/3は同点、minTT公式は連続）。**主結果8の[CONJECTURE]は
+   クリーンドメインで[PROVED]に格上げ**され、0652zレジューム(b)
+   （σ∈(1/4,1/2]の窓解析）も予想外の1/3副遷移つきでクローズ。
+   証明は a_x(r) = dist(2rφ, πℤ) への修正と4ブロック場合分けのみ
+   （ヒューリスティックなし）。0652z Lemma B はレジーム1の特殊ケース。
+10. **[COMPUTED] 604/604 + 21/21**: 60桁精密s*で区分公式604/604 PASS
+    （レジーム1: 583件 rf floor まで、max dev 2.052e-13。レジーム2/3:
+    21件 bit-exact）。tt_pair予測は604/604完全一致。σ>1/4の21件は
+    独立bigint二進累乗でも21/21（2最小rung・minTT bit-exact・
+    k−2n*のtop-2除外すべて確認）。クリーンドメインは584/604件を被覆、
+    残り20件（小k族）は計算検証で被覆。
+11. **[ERRATUM note] 0652z (I3)引用の厳密化**: (I3)の折り返し角
+    a(r) = dist(2rφ, (π/2)ℤ) は {|sin|,|cos|} = {sin a, cos a} を満たすが、
+    2rφ が奇数π/2倍数近傍のrungでは |x| = N^k cos(a(r)) となり
+    「|x| = N^k sin(a(r))」は不成立。|x|に対する正しい折り返し角は
+    a_x = dist(2rφ, πℤ)（このとき |x| = N^k sin a_x・|h| = N^k cos a_x が
+    常に成立）。0652z Lemma B の列挙boundはa_x型なので結論は不変
+    （604/604再検証済み）。書き上げレベルのerratumとして記録。
+
 ## ファイル
 
 - `notes/bprime-n2-analysis.md` — 解析ノート（全Part詳細・エピステミック状態・再現手順）
@@ -60,8 +90,11 @@
 - `scripts/tiny_s_recalc.py` — Part D: 60桁固定小数点s再計算 + P4 rf floor検証
 - `scripts/minTT_direct_verify.py` — 独立bigint二進累乗検証（tiny-s* 4レイ）
 - `scripts/sigma_extension_check.py` — Part F: σ拡張・範囲外Wdiag検証
+- `scripts/sigma_regime_verify.py` — パート2: σレジーム区分公式・tt_pair検証
+- `scripts/regime_direct_check.py` — パート2: σ>1/4の21件独立bigint検証
 - `scripts/slim_jsonl.py` — 0421z慣行のslim化（500文字超10進列→sha256+digits）
-- `outputs/` — 上記の出力8点（監査表・スキャン表・検証表・slim jsonl）
+- `outputs/` — 上記の出力10点（監査表・スキャン表・検証表・slim jsonl・レジーム検証）
+- `notes/sigma-regime-proof.md` — パート2: σレジーム定理の証明ノート
 - `outputs/MANIFEST-sha256.txt` — キット内全ファイルのsha256
 
 ## 依存

@@ -1,0 +1,43 @@
+sigma_regime_verify.py — piecewise sigma-regime minTT theorem
+floor = 2.3e-16 + 2^-64/ratio (published rf quantizer); s precise 60-digit
+
+P1 piecewise minTT formula, all 604 records:
+  regime | clean |   n | pass |  maxdev   | tt_pair match
+  1       | False |   9 |    9 | 0.000e+00 | 9/9
+  1       | True  | 574 |  574 | 2.052e-13 | 574/574
+  2       | False |   5 |    5 | 0.000e+00 | 5/5
+  2       | True  |   3 |    3 | 0.000e+00 | 3/3
+  3       | False |   6 |    6 | 0.000e+00 | 6/6
+  3       | True  |   7 |    7 | 0.000e+00 | 7/7
+  TOTAL: 604/604 pass
+
+P2 minTT formula failures (dev > floor): 0
+
+P3 tt_pair mismatches: 0
+
+P4 sigma in (1/4, 1/2] records (regimes 2/3), regime + predicted minTT:
+  k=    48 t=   15 n*= 0 sigma=0.403189788 reg=3 clean=False rec=1.073068646116e-01 model=1.073068646116e-01 dev=0.00e+00 tt_pair OK
+  k=    64 t=   20 n*= 1 sigma=0.442089044 reg=3 clean=False rec=8.831551126742e-02 model=8.831551126742e-02 dev=0.00e+00 tt_pair OK
+  k=    80 t=   25 n*= 1 sigma=0.290843192 reg=2 clean=False rec=6.688204460270e-02 model=6.688204460270e-02 dev=0.00e+00 tt_pair OK
+  k=   144 t=   45 n*= 1 sigma=0.302531298 reg=2 clean=False rec=3.509796833815e-02 model=3.509796833815e-02 dev=0.00e+00 tt_pair OK
+  k=   160 t=   50 n*= 1 sigma=0.449712802 reg=3 clean=False rec=3.597028886289e-02 model=3.597028886289e-02 dev=0.00e+00 tt_pair OK
+  k=   176 t=   55 n*= 2 sigma=0.403317112 reg=3 clean=False rec=2.932787090642e-02 model=2.932787090642e-02 dev=0.00e+00 tt_pair OK
+  k=   192 t=   60 n*= 2 sigma=0.256505608 reg=2 clean=False rec=3.246148795128e-02 model=3.246148795128e-02 dev=0.00e+00 tt_pair OK
+  k=   256 t=   80 n*= 2 sigma=0.329749144 reg=2 clean=True  rec=1.702399333703e-02 model=1.702399333703e-02 dev=0.00e+00 tt_pair OK
+  k=   272 t=   85 n*= 2 sigma=0.476152464 reg=3 clean=True  rec=2.240567239944e-02 model=2.240567239944e-02 dev=0.00e+00 tt_pair OK
+  k=   288 t=   90 n*= 3 sigma=0.377486984 reg=3 clean=True  rec=1.677631218927e-02 model=1.677631218927e-02 dev=0.00e+00 tt_pair OK
+  k=    76 t=   24 n*= 0 sigma=0.279081632 reg=2 clean=False rec=7.358027600582e-02 model=7.358027600582e-02 dev=0.00e+00 tt_pair OK
+  k=   114 t=   36 n*= 0 sigma=0.436790816 reg=3 clean=False rec=4.851507692043e-02 model=4.851507692043e-02 dev=0.00e+00 tt_pair OK
+  k=   152 t=   48 n*= 1 sigma=0.409130732 reg=3 clean=False rec=3.408764573453e-02 model=3.408764573453e-02 dev=0.00e+00 tt_pair OK
+  k=   190 t=   60 n*= 1 sigma=0.256505608 reg=2 clean=False rec=3.246148795128e-02 model=3.246148795128e-02 dev=0.00e+00 tt_pair OK
+  k=   342 t=  108 n*= 1 sigma=0.349148680 reg=3 clean=True  rec=1.293097297122e-02 model=1.293097297122e-02 dev=0.00e+00 tt_pair OK
+  k=   380 t=  120 n*= 2 sigma=0.499922458 reg=3 clean=True  rec=1.666350339993e-02 model=1.666350339993e-02 dev=0.00e+00 tt_pair OK
+  k=   418 t=  132 n*= 2 sigma=0.349081734 reg=3 clean=True  rec=1.057798267209e-02 model=1.057798267209e-02 dev=0.00e+00 tt_pair OK
+  k=   570 t=  180 n*= 2 sigma=0.253752319 reg=2 clean=True  rec=1.094417417487e-02 model=1.094417417487e-02 dev=0.00e+00 tt_pair OK
+  k=   608 t=  192 n*= 2 sigma=0.404378198 reg=3 clean=True  rec=8.424444706801e-03 model=8.424444706801e-03 dev=0.00e+00 tt_pair OK
+  k=   646 t=  204 n*= 3 sigma=0.445017310 reg=3 clean=True  rec=8.725732042581e-03 model=8.725732042581e-03 dev=0.00e+00 tt_pair OK
+  k=   684 t=  216 n*= 3 sigma=0.294430642 reg=2 clean=True  rec=7.613607132359e-03 model=7.613607132359e-03 dev=0.00e+00 tt_pair OK
+  (21 records with sigma > 1/4)
+
+P5 clean domain (t>=11, k>=230, 0<=n*<=6): 584/604 records; minTT formula 584/584
+   non-clean records are the small-k families (16x5/38x12) and n*=7;

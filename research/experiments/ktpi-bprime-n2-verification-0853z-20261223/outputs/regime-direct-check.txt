@@ -1,0 +1,26 @@
+regime_direct_check.py — direct bigint check of the sigma-regime theorem
+on all records with sigma in (1/4, 1/2] (regimes 2 and 3)
+
+k=   48 t=  15 n*=0 sigma=0.403190 reg=3: two smallest = (47, 24) pred (47, 24) OK; minTT direct 0.10730686461159444 rec 0.10730686461159444 OK; k-2n* excluded OK
+k=   64 t=  20 n*=1 sigma=0.442089 reg=3: two smallest = (63, 31) pred (63, 31) OK; minTT direct 0.088315511267424499 rec 0.088315511267424499 OK; k-2n* excluded OK
+k=   80 t=  25 n*=1 sigma=0.290843 reg=2: two smallest = (39, 79) pred (39, 79) OK; minTT direct 0.066882044602701959 rec 0.066882044602701959 OK; k-2n* excluded OK
+k=  144 t=  45 n*=1 sigma=0.302531 reg=2: two smallest = (71, 141) pred (71, 141) OK; minTT direct 0.03509796833815202 rec 0.03509796833815202 OK; k-2n* excluded OK
+k=  160 t=  50 n*=1 sigma=0.449713 reg=3: two smallest = (157, 79) pred (157, 79) OK; minTT direct 0.03597028886289301 rec 0.03597028886289301 OK; k-2n* excluded OK
+k=  176 t=  55 n*=2 sigma=0.403317 reg=3: two smallest = (173, 86) pred (173, 86) OK; minTT direct 0.029327870906423543 rec 0.029327870906423543 OK; k-2n* excluded OK
+k=  192 t=  60 n*=2 sigma=0.256506 reg=2: two smallest = (94, 189) pred (94, 189) OK; minTT direct 0.032461487951275847 rec 0.032461487951275847 OK; k-2n* excluded OK
+k=  256 t=  80 n*=2 sigma=0.329749 reg=2: two smallest = (126, 251) pred (126, 251) OK; minTT direct 0.017023993337028288 rec 0.017023993337028288 OK; k-2n* excluded OK
+k=  272 t=  85 n*=2 sigma=0.476152 reg=3: two smallest = (267, 134) pred (267, 134) OK; minTT direct 0.02240567239943558 rec 0.02240567239943558 OK; k-2n* excluded OK
+k=  288 t=  90 n*=3 sigma=0.377487 reg=3: two smallest = (283, 141) pred (283, 141) OK; minTT direct 0.016776312189270767 rec 0.016776312189270767 OK; k-2n* excluded OK
+k=   76 t=  24 n*=0 sigma=0.279082 reg=2: two smallest = (38, 75) pred (38, 75) OK; minTT direct 0.073580276005824008 rec 0.073580276005824008 OK; k-2n* excluded OK
+k=  114 t=  36 n*=0 sigma=0.436791 reg=3: two smallest = (113, 57) pred (113, 57) OK; minTT direct 0.048515076920428481 rec 0.048515076920428481 OK; k-2n* excluded OK
+k=  152 t=  48 n*=1 sigma=0.409131 reg=3: two smallest = (151, 75) pred (151, 75) OK; minTT direct 0.03408764573453494 rec 0.03408764573453494 OK; k-2n* excluded OK
+k=  190 t=  60 n*=1 sigma=0.256506 reg=2: two smallest = (94, 189) pred (94, 189) OK; minTT direct 0.032461487951275847 rec 0.032461487951275847 OK; k-2n* excluded OK
+k=  342 t= 108 n*=1 sigma=0.349149 reg=3: two smallest = (339, 170) pred (339, 170) OK; minTT direct 0.012930972971215518 rec 0.012930972971215518 OK; k-2n* excluded OK
+k=  380 t= 120 n*=2 sigma=0.499922 reg=3: two smallest = (377, 188) pred (377, 188) OK; minTT direct 0.01666350339993353 rec 0.01666350339993353 OK; k-2n* excluded OK
+k=  418 t= 132 n*=2 sigma=0.349082 reg=3: two smallest = (415, 207) pred (415, 207) OK; minTT direct 0.010577982672086714 rec 0.010577982672086714 OK; k-2n* excluded OK
+k=  570 t= 180 n*=2 sigma=0.253752 reg=2: two smallest = (283, 565) pred (283, 565) OK; minTT direct 0.010944174174866107 rec 0.010944174174866107 OK; k-2n* excluded OK
+k=  608 t= 192 n*=2 sigma=0.404378 reg=3: two smallest = (603, 302) pred (603, 302) OK; minTT direct 0.0084244447068013463 rec 0.0084244447068013463 OK; k-2n* excluded OK
+k=  646 t= 204 n*=3 sigma=0.445017 reg=3: two smallest = (641, 320) pred (641, 320) OK; minTT direct 0.0087257320425812943 rec 0.0087257320425812943 OK; k-2n* excluded OK
+k=  684 t= 216 n*=3 sigma=0.294431 reg=2: two smallest = (339, 679) pred (339, 679) OK; minTT direct 0.0076136071323585431 rec 0.0076136071323585431 OK; k-2n* excluded OK
+
+PASS 21/21 (regimes 2+3, direct bigint, minTT bit-exact)
