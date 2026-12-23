@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (768 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (447 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (770 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (449 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1552,4 +1552,16 @@ uv run --locked python -m unittest test_sixer   # テスト (447 個, ~35 秒)
 
 - ⟨χ_i,χ_j⟩ = [[1,0,0,1],[0,3,1,2],[0,1,4,0],[1,2,0,8]]; ⟨χ_i,1⟩ = [0,1,0,1] (整数)。
 - 新ゲート TRACEGRAM/* 2 → **768 ゲート / 447 テスト**。K3024 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 78): 27 直線置換キャラクタ π = 1 + χ₆ + χ₂₀ (K3025)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-line-perm-character.md`。
+
+- π (固定直線数) の分解: π = 1 + χ₆ + χ₂₀; ⟨π,π⟩=3, ⟨π,χ₆⟩=⟨π,χ₂₀⟩=1, ⟨χ₆,χ₂₀⟩=0;
+  χ₂₀=π−t は norm 1・degree 20 の既約 (1+6+20=27)。
+- 新ゲート LINECHAR/* 2 → **770 ゲート / 449 テスト**。K3025 追加。
 - lead 計算 (subagent なし)。

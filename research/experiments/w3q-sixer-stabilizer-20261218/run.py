@@ -7472,6 +7472,27 @@ def gate_trace_power_gram():
     return {"gram": d["gram_chi_1_to_4"], "triv": d["inner_chi_i_trivial"]}
 
 
+def gate_line_perm_character_check():
+    """27-line permutation character pi = 1 + chi_6 + chi_20 (K3025)."""
+    import json
+    with open(os.path.join(OUT, "line_perm_character_check.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    ip = d["inner_products"]
+    gate("LINECHAR/pi_decomposes_as_1_plus_chi6_plus_chi20",
+         all(ch.values())
+         and ip == {"pi_1": "1", "pi_pi": "3", "pi_chi6": "1",
+                    "pi_chi20": "1", "chi6_chi20": "0", "chi20_chi20": "1"}
+         and d["chi20_value_set"] == [-2, -1, 0, 1, 2, 4, 5, 10, 20],
+         [d["chi20_value_set"], ip["pi_pi"]])
+    gate("LINECHAR/degrees_sum_27_and_chi20_irreducible",
+         ch["pi_degree_27"] is True and ch["chi6_degree_6"] is True
+         and ch["chi20_degree_20"] is True and ch["sum_degrees_27"] is True
+         and ch["chi20_norm_1_irreducible"] is True,
+         [27, 6, 20])
+    return {"pi_pi": 3, "chi20_degree": 20}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8180,6 +8201,7 @@ def main():
     trace_character_check_out = gate_trace_character_check()
     trace_power_character_check_out = gate_trace_power_character_check()
     trace_power_gram_out = gate_trace_power_gram()
+    line_perm_character_check_out = gate_line_perm_character_check()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8435,6 +8457,7 @@ def main():
         "trace_character_check": trace_character_check_out,
         "trace_power_character_check": trace_power_character_check_out,
         "trace_power_gram": trace_power_gram_out,
+        "line_perm_character_check": line_perm_character_check_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

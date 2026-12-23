@@ -10699,10 +10699,37 @@
    ],
    "gate": "TRACEGRAM/inner_products_with_trivial_0_1_0_1",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     4,
+     5,
+     10,
+     20
+    ],
+    "3"
+   ],
+   "gate": "LINECHAR/pi_decomposes_as_1_plus_chi6_plus_chi20",
+   "ok": true
+  },
+  {
+   "detail": [
+    27,
+    6,
+    20
+   ],
+   "gate": "LINECHAR/degrees_sum_27_and_chi20_irreducible",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 768,
+ "gates_total": 770,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -12119,6 +12146,10 @@
   "q4_tv": 0.0692,
   "q5_tv": 0.0412,
   "witness_fermat_F2": 3
+ },
+ "line_perm_character_check": {
+  "chi20_degree": 20,
+  "pi_pi": 3
  },
  "lines_verification": {
   "signature_total": 19,

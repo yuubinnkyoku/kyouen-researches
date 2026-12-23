@@ -4709,6 +4709,31 @@ class TracePowerGramTests(unittest.TestCase):
         self.assertEqual(d["inner_chi_i_trivial"], [0, 1, 0, 1])
 
 
+class LinePermCharacterTests(unittest.TestCase):
+    """27-line permutation character pi = 1 + chi_6 + chi_20 (K3025)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "line_perm_character_check.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_inner_products(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        ip = d["inner_products"]
+        self.assertEqual(ip["pi_1"], "1")
+        self.assertEqual(ip["pi_pi"], "3")
+        self.assertEqual(ip["pi_chi6"], "1")
+        self.assertEqual(ip["pi_chi20"], "1")
+        self.assertEqual(ip["chi6_chi20"], "0")
+        self.assertEqual(ip["chi20_chi20"], "1")
+
+    def test_degrees(self):
+        d = self.d
+        self.assertEqual(d["chi20_value_set"], [-2, -1, 0, 1, 2, 4, 5, 10, 20])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
