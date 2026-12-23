@@ -80,3 +80,34 @@ publication, adoption-pending scratch.
   convention) -> closure docs (9463 closure d4a9825d01 template).
 - Epistemic state: 11x11 empty board UNKNOWN, verdicts NOT consumed,
   all rows adoption-pending scratch.
+
+## Closure (1936z, STOP_AT_WIN terminal 6/62)
+
+- Terminal state: STOP_FIRST_WIN fired on 414320 at 21:11:27Z
+  (published in ck2). Runner r1 stopped launching after the
+  already-in-flight workers; 268844 and 162819 ran to completion
+  (done 21:13:46Z / 21:14:15Z, published in ck3) -> both are in
+  the closure. No env reset this run; nothing lost.
+- Done set: 6/62 keys. WIN child 414320 (dual-service 12225+13080,
+  first WIN witness for BOTH classes): gate pp1-4 WIN node-exact
+  11,865,777 @15M, third A/B pair-identical WIN 14,033,081 clean,
+  legal 88. 5 LOSS(2) keys, all gate 4/4 node-exact and third A/B
+  pair-identical clean @15M: 274315 (pre-measured reuse, 9463 kit,
+  gate 7,013,142 / third 8,427,191, legal 108), 168563
+  (pre-measured reuse, 6503 kit, gate 4,821,279 / third 5,577,600,
+  legal 106), 350166 (dual-service 12225+14767, gate 7,333,712 /
+  third 8,589,692, legal 108, done 21:06:31Z), 268844 (dual-service
+  7486+12225, gate 6,730,491 / third 7,911,219, legal 106, done
+  21:13:46Z), 162819 (dual-service 4364+12225, gate 3,219,343 /
+  third 3,676,599, legal 104, done 21:14:15Z).
+- Merged raws: 24 gate rows / 12 third rows in published priority
+  order (raw-gate-passes.txt / raw-third.txt).
+- costchild-verdict-12225.csv: 6 rows, 0 gate==third verdict or
+  pair mismatches.
+- Fixed audit: 5 PASS + 414320 WIN-flags only (WIN-gate-row;
+  WIN-third-row - the 8910 closure convention; every structural
+  invariant passes).
+- k18cal END PASS 21:18:10Z (START 20:57:21Z; both START and END
+  gate 2,794,769 node-exact and third 3,206,199 / ttOv 66,792).
+- Epistemic state: 11x11 empty board UNKNOWN (unchanged);
+  verdicts NOT consumed; all rows adoption-pending scratch.

@@ -26,3 +26,14 @@ claim (1936z): class-12225 battery - u62-band viable_rank 165 =
   triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+closure (1936z): STOP_AT_WIN terminal 6/62 - WIN child 414320
+(dual-service 12225+13080, first WIN witness for BOTH classes;
+gate pp1-4 WIN node-exact 11865777 @15M, third A/B pair-identical
+WIN 14033081 clean, legal 88), 5 LOSS(2) (274315 9463-kit reuse,
+168563 6503-kit reuse, 350166/268844/162819 clean @15M);
+costchild-verdict 6 rows 0 mismatches; fixed audit 5 PASS +
+WIN-flags only (8910 convention); k18cal START+END both pins
+matched; in-flight 268844/162819 ran to completion after
+STOP_FIRST_WIN (both in closure). 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch.
