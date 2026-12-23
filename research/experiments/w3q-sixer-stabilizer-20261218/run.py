@@ -6684,6 +6684,72 @@ def gate_verify_f9223372036854775808_f18446744073709551616_geometry():
             "n_f18446744073709551616": 6}
 
 
+def gate_tower_periodicity():
+    """gcd(d,360) controls the tower Frobenius class map (K3003)."""
+    import json
+    with open(os.path.join(OUT, "tower_periodicity.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("PERIODIC/gcd_360_controls_class_map_24_types",
+         ch["orders_lcm_360"] is True
+         and ch["per_class_gcd_d_n_dependence_all18_d0_720"] is True
+         and ch["sig_d_equals_sig_gcd_d_360_for_d1_1000"] is True
+         and ch["24_divisors_24_distinct_class_maps"] is True
+         and d["lcm_orders"] == 360 and d["n_divisors_of_360"] == 24
+         and d["n_distinct_class_maps_over_1_360"] == 24
+         and all(ch.values()),
+         [d["lcm_orders"], d["n_distinct_class_maps_over_1_360"]])
+    gate("PERIODIC/64_fields_19_types_equal_gcd_classes_and_F128_identity_group",
+         d["n_distinct_class_maps_over_1_64"] == 19
+         and d["n_gcd_classes_over_1_64"] == 19
+         and d["n_same_partition_groups"] == 11
+         and d["n_singleton_partition_types"] == 8
+         and d["singleton_degrees"] == [12, 15, 20, 30, 36, 40, 45, 60]
+         and ch["d1_64_19_distinct_signatures"] is True
+         and ch["d1_64_19_distinct_gcds"] is True
+         and ch["d1_64_sig_equal_iff_gcd_equal"] is True
+         and ch["tower_groups_equal_nontrivial_gcd_classes"] is True
+         and ch["8_singleton_gcd_classes"] is True
+         and ch["identity_map_iff_gcd1"] is True
+         and ch["identity_ds_are_F128_group"] is True
+         and len(d["identity_degrees"]) == 17
+         and d["identity_degrees"][0] == 1 and d["identity_degrees"][-1] == 61,
+         [d["n_distinct_class_maps_over_1_64"], d["n_same_partition_groups"]])
+    return {"n_types_64": 19, "n_types_360": 24, "n_groups": 11,
+            "n_singletons": 8}
+
+
+def gate_verify_tower_periodicity():
+    """Independent verification of the gcd(d,360) periodicity analysis (verify_tower_periodicity.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_tower_periodicity.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    verdict = d["verdict"]
+    cc = d["claim_checks"]
+    cmp = d["comparison_with_tower_periodicity_json"]
+    raw = d["raw_field_crosscheck"]
+    we6 = d["independent_w_e6_enumeration"]
+    gate("VERIFYPERIODICITY/agrees_all_7_claims_verified",
+         verdict["agrees_with_tower_periodicity"] is True
+         and verdict["all_claims_1_to_7_verified"] is True
+         and isinstance(cc, dict) and len(cc) == 7
+         and all(v.get("pass") is True for v in cc.values())
+         and raw["pass"] is True
+         and cmp["tower_periodicity_checks_all_true"] is True
+         and cmp["rows_match"] is True and cmp["row_mismatches"] == []
+         and cmp["rows_compared"] == 64,
+         [len(cc), cmp["rows_compared"]])
+    gate("VERIFYPERIODICITY/raw_64_fields_and_W_E6_enumeration_confirmed",
+         raw["n_fields_checked"] == 64 and raw["n_mismatches"] == 0
+         and raw["n_rep_class_assignments_checked"] == 2304
+         and we6["group_order"] == 51840 and we6["n_classes"] == 25
+         and we6["n_composed_vs_raw_all25_mismatches"] == 0
+         and we6["n_reported_power_map_k1_6_mismatches"] == 0,
+         [raw["n_fields_checked"], raw["n_rep_class_assignments_checked"]])
+    return {"n_claims": 7, "n_rows_compared": 64, "group_order": 51840}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7363,6 +7429,8 @@ def main():
     f9223372036854775808_out = gate_f9223372036854775808_base_change()
     f18446744073709551616_out = gate_f18446744073709551616_base_change()
     verifyf9223372036854775808_out = gate_verify_f9223372036854775808_f18446744073709551616_geometry()
+    tower_periodicity_out = gate_tower_periodicity()
+    verifytowerperiodicity_out = gate_verify_tower_periodicity()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -7589,6 +7657,8 @@ def main():
         "f9223372036854775808_base_change_geometry": f9223372036854775808_out,
         "f18446744073709551616_base_change_geometry": f18446744073709551616_out,
         "verify_f9223372036854775808_f18446744073709551616_geometry": verifyf9223372036854775808_out,
+        "tower_periodicity": tower_periodicity_out,
+        "verify_tower_periodicity": verifytowerperiodicity_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

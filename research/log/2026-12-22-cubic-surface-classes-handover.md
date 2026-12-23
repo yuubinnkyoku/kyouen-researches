@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (712 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (404 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (716 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (406 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1230,3 +1230,19 @@ uv run --locked python -m unittest test_sixer   # テスト (404 個, ~35 秒)
   subagent verifyf9223372036854775808: 102 チェック全通過 (W(E6) g⁶³・g⁶⁴, closure 30/22, 64 体タワー)。
   新ゲート 4 個 + VERIFYF9223372036854775808 2 = 6 → **712 ゲート / 404 テスト**。K3002 追加。**64 体タワー完成**。
 - 残る問い: bounds 改善、他クラスの Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 54): 64 体タワーの算術構造 — クラス写像/Frobenius 分割は gcd(d, 360) で決まる (K3003)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-tower-periodicity.md`。
+
+- `tower_periodicity.py` → `output/tower_periodicity.json`: クラス写像 class(g^d) は
+  **gcd(d, 360)** (360 = lcm(クラス位数 {1,2,3,4,5,6,8,9,10,12})) のみに依存。
+  24 約数 → 24 型; d=1..64 では 19 型。
+- **tower の same_partition_groups 11 組 = 非自明 gcd クラス** と完全一致;
+  singleton 8 = d=12,15,20,30,36,40,45,60; 恒等写像 17 d = F128 グループ (gcd=1)。
+- 24 型のうち d=72..360 の 5 型は d≤64 未出現 (未計算のまま; 64 体で打ち切り)。
+- 新ゲート PERIODIC/* 2 → **714 ゲート / 406 テスト**。K3003 追加。
+- 残る問い: d>64 の 5 型、他クラスの Aut、twist/descent。

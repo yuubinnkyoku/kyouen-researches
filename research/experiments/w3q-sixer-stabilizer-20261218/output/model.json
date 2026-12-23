@@ -10009,10 +10009,42 @@
    ],
    "gate": "VERIFYF9223372036854775808/partitions_closure_and_64_field_tower_reproduced",
    "ok": true
+  },
+  {
+   "detail": [
+    360,
+    24
+   ],
+   "gate": "PERIODIC/gcd_360_controls_class_map_24_types",
+   "ok": true
+  },
+  {
+   "detail": [
+    19,
+    11
+   ],
+   "gate": "PERIODIC/64_fields_19_types_equal_gcd_classes_and_F128_identity_group",
+   "ok": true
+  },
+  {
+   "detail": [
+    7,
+    64
+   ],
+   "gate": "VERIFYPERIODICITY/agrees_all_7_claims_verified",
+   "ok": true
+  },
+  {
+   "detail": [
+    64,
+    2304
+   ],
+   "gate": "VERIFYPERIODICITY/raw_64_fields_and_W_E6_enumeration_confirmed",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 712,
+ "gates_total": 716,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -12480,6 +12512,12 @@
   "muse_sum_rule_ok": true,
   "zero_q2_muse_matches": true
  },
+ "tower_periodicity": {
+  "n_groups": 11,
+  "n_singletons": 8,
+  "n_types_360": 24,
+  "n_types_64": 19
+ },
  "tower_summary": {
   "n_groups": 11,
   "n_rows": 64
@@ -12775,6 +12813,11 @@
   "n_checks": 102,
   "n_f18446744073709551616": 6,
   "n_f9223372036854775808": 11
+ },
+ "verify_tower_periodicity": {
+  "group_order": 51840,
+  "n_claims": 7,
+  "n_rows_compared": 64
  },
  "verify_tower_summary": {
   "defects_fixed": 2,

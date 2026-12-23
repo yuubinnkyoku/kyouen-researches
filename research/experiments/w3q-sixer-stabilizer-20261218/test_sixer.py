@@ -4133,6 +4133,34 @@ class F18446744073709551616BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["summary"]["n_orbits_with_27_f18446744073709551616_lines"], 11)
 
 
+class TowerPeriodicityTests(unittest.TestCase):
+    """gcd(d,360) controls the Frobenius class map (K3003)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "tower_periodicity.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_gcd_dependence(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["lcm_orders"], 360)
+        self.assertEqual(d["n_divisors_of_360"], 24)
+        self.assertEqual(d["n_distinct_class_maps_over_1_360"], 24)
+        self.assertEqual(d["n_distinct_class_maps_over_1_64"], 19)
+
+    def test_groups_and_identity(self):
+        d = self.d
+        self.assertEqual(d["n_gcd_classes_over_1_64"], 19)
+        self.assertEqual(d["n_same_partition_groups"], 11)
+        self.assertEqual(d["n_singleton_partition_types"], 8)
+        self.assertEqual(d["singleton_degrees"], [12, 15, 20, 30, 36, 40, 45, 60])
+        self.assertEqual(len(d["identity_degrees"]), 17)
+        self.assertEqual(d["identity_degrees"][0], 1)
+        self.assertEqual(d["identity_degrees"][-1], 61)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
