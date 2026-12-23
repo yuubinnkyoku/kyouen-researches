@@ -1,0 +1,65 @@
+{
+ "checks": {
+  "24_distinct_maps": true,
+  "associative_all_13824_triples": true,
+  "composition_rule_all_576_pairs": true,
+  "generated_by_2_3_5_with_identity": true,
+  "idempotents_8_exact": true,
+  "identity_only_d1": true,
+  "units_only_d1": true,
+  "zero_only_d360": true
+ },
+ "composition_rule": "map_d o map_e = map_{gcd(d*e, 360)}",
+ "generated_set_size": 24,
+ "generators": [
+  2,
+  3,
+  5
+ ],
+ "idempotents": [
+  1,
+  5,
+  8,
+  9,
+  40,
+  45,
+  72,
+  360
+ ],
+ "identity": [
+  1
+ ],
+ "image_sizes_on_25_classes": {
+  "1": 25,
+  "10": 10,
+  "12": 4,
+  "120": 2,
+  "15": 11,
+  "18": 5,
+  "180": 2,
+  "2": 11,
+  "20": 6,
+  "24": 3,
+  "3": 13,
+  "30": 5,
+  "36": 3,
+  "360": 1,
+  "4": 7,
+  "40": 5,
+  "45": 10,
+  "5": 23,
+  "6": 6,
+  "60": 3,
+  "72": 2,
+  "8": 6,
+  "9": 12,
+  "90": 4
+ },
+ "n_maps": 24,
+ "units": [
+  1
+ ],
+ "zero_constant_map": [
+  360
+ ]
+}

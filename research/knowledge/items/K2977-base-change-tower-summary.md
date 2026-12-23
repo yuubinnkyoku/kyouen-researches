@@ -228,3 +228,8 @@ artifacts:
 - 24 gcd 型ごとの n_blocks, n27 (C1 ブロックサイズ), |Aut_F(66880)| の表。
   n27 列は 64 体タワーの n_27_line_orbits 全行と一致。Aut は偶数 gcd 18 型 → 25920,
   奇数 gcd 6 型 → 720 (全 d≥1)。
+
+
+## 参考 (round 58, K3007): クラス写像の合成モノイド
+
+- 24 個の class map は合成で map_d∘map_e = map_{gcd(de,360)} を満たす (360 の約数の乗法モノイド)。

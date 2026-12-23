@@ -6943,6 +6943,57 @@ def gate_verify_gcd_invariants_table():
     return {"n_checks": 36, "verdict": "agree"}
 
 
+def gate_gcd_map_monoid():
+    """Composition monoid of the 24 Frobenius class maps (K3007)."""
+    import json
+    with open(os.path.join(OUT, "gcd_map_monoid.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("MAPMONOID/composition_map_d_after_e_equals_map_gcd_de_360",
+         ch["24_distinct_maps"] is True
+         and ch["composition_rule_all_576_pairs"] is True
+         and ch["associative_all_13824_triples"] is True
+         and d["n_maps"] == 24
+         and d["composition_rule"] == "map_d o map_e = map_{gcd(d*e, 360)}",
+         [d["n_maps"], ch["composition_rule_all_576_pairs"]])
+    gate("MAPMONOID/identity_zero_units_idempotents_generators",
+         ch["identity_only_d1"] is True and d["identity"] == [1]
+         and ch["zero_only_d360"] is True and d["zero_constant_map"] == [360]
+         and ch["units_only_d1"] is True and d["units"] == [1]
+         and ch["idempotents_8_exact"] is True
+         and d["idempotents"] == [1, 5, 8, 9, 40, 45, 72, 360]
+         and ch["generated_by_2_3_5_with_identity"] is True
+         and d["generators"] == [2, 3, 5]
+         and d["generated_set_size"] == 24,
+         [d["idempotents"], d["generators"]])
+    return {"n_maps": 24, "idempotents": 8, "generators": [2, 3, 5]}
+
+
+def gate_verify_gcd_map_monoid():
+    """Independent verification of the class-map composition monoid (verify_gcd_map_monoid.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_gcd_map_monoid.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("VERIFYMONOID/agrees_all_28_checks_pass",
+         d["all_checks_pass"] is True and d["verdict"] == "agree"
+         and d["n_checks"] == 28
+         and isinstance(ch, dict) and len(ch) == 28
+         and all(v is True for v in ch.values()),
+         [d["n_checks"], d["verdict"]])
+    gate("VERIFYMONOID/composition_associativity_idempotents_generators_confirmed",
+         ch["composition_rule_all_576_pairs"] is True
+         and ch["associativity_all_13824_triples"] is True
+         and ch["24_distinct_maps"] is True
+         and ch["closure_generators_2_3_5_with_identity_is_all_24"] is True
+         and ch["closure_generators_2_3_5_without_identity_has_23"] is True
+         and ch["gcd_map_monoid_json_claims_match_recomputation"] is True,
+         [ch["composition_rule_all_576_pairs"],
+          ch["associativity_all_13824_triples"]])
+    return {"n_checks": 28, "verdict": "agree"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7630,6 +7681,8 @@ def main():
     verifyrefinement_out = gate_verify_tower_refinement_poset()
     gcd_invariants_out = gate_gcd_invariants_table()
     verifygcdinvariants_out = gate_verify_gcd_invariants_table()
+    gcd_map_monoid_out = gate_gcd_map_monoid()
+    verifymonoid_out = gate_verify_gcd_map_monoid()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -7864,6 +7917,8 @@ def main():
         "verify_tower_refinement_poset": verifyrefinement_out,
         "gcd_invariants_table": gcd_invariants_out,
         "verify_gcd_invariants_table": verifygcdinvariants_out,
+        "gcd_map_monoid": gcd_map_monoid_out,
+        "verify_gcd_map_monoid": verifymonoid_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

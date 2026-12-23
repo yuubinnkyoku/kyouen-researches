@@ -10197,14 +10197,68 @@
    ],
    "gate": "VERIFYGCDINV/nblocks_n27_aut_and_proof_premises_confirmed",
    "ok": true
+  },
+  {
+   "detail": [
+    24,
+    true
+   ],
+   "gate": "MAPMONOID/composition_map_d_after_e_equals_map_gcd_de_360",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     5,
+     8,
+     9,
+     40,
+     45,
+     72,
+     360
+    ],
+    [
+     2,
+     3,
+     5
+    ]
+   ],
+   "gate": "MAPMONOID/identity_zero_units_idempotents_generators",
+   "ok": true
+  },
+  {
+   "detail": [
+    28,
+    "agree"
+   ],
+   "gate": "VERIFYMONOID/agrees_all_28_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "VERIFYMONOID/composition_associativity_idempotents_generators_confirmed",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 728,
+ "gates_total": 732,
  "gcd_invariants_table": {
   "n_even": 18,
   "n_odd": 6,
   "n_types": 24
+ },
+ "gcd_map_monoid": {
+  "generators": [
+   2,
+   3,
+   5
+  ],
+  "idempotents": 8,
+  "n_maps": 24
  },
  "gcd_missing_types": {
   "bounds": [
@@ -13016,6 +13070,10 @@
  },
  "verify_gcd_invariants_table": {
   "n_checks": 36,
+  "verdict": "agree"
+ },
+ "verify_gcd_map_monoid": {
+  "n_checks": 28,
   "verdict": "agree"
  },
  "verify_gcd_missing_types": {

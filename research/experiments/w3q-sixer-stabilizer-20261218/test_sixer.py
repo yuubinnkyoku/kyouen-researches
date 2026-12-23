@@ -4251,6 +4251,31 @@ class GcdInvariantsTests(unittest.TestCase):
         self.assertEqual(by_g[360]["n27_C1_block_size"], 36)
 
 
+class GcdMapMonoidTests(unittest.TestCase):
+    """Composition monoid of the 24 Frobenius class maps (K3007)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gcd_map_monoid.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_composition(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_maps"], 24)
+        self.assertEqual(d["composition_rule"], "map_d o map_e = map_{gcd(d*e, 360)}")
+
+    def test_structure(self):
+        d = self.d
+        self.assertEqual(d["identity"], [1])
+        self.assertEqual(d["zero_constant_map"], [360])
+        self.assertEqual(d["units"], [1])
+        self.assertEqual(d["idempotents"], [1, 5, 8, 9, 40, 45, 72, 360])
+        self.assertEqual(d["generators"], [2, 3, 5])
+        self.assertEqual(d["generated_set_size"], 24)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

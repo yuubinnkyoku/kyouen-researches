@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (728 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (412 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (732 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (414 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1292,4 +1292,18 @@ uv run --locked python -m unittest test_sixer   # テスト (412 個, ~35 秒)
   2|gcd(d,360) ⇔ 2|d → 18 型→25920, 6 型 (gcd=1,3,5,9,15,45)→720。
   d=72,90,120,180,360 の Aut も 25920。
 - 新ゲート GCDINV/* 2 → **726 ゲート / 412 テスト**。K3006 追加。
+- 残る問い: 他クラスの Aut、twist/descent、bounds 改善。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 58): Frobenius クラス写像の合成モノイド (K3007)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-gcd-map-monoid.md`。
+
+- 24 個の class map (25 クラス上, gcd(d,360) 型) は **map_d ∘ map_e = map_{gcd(de,360)}**
+  (576 ペア全数 + 結合則 13824 三つ組) を満たし、360 の約数の乗法モノイドに同型。
+- 恒等 map_1 のみ、零 map_360 のみ、単元 map_1 のみ、べき等元 8 個
+  {1,5,8,9,40,45,72,360}、map_2,map_3,map_5 (+恒等) が生成。像サイズ 13 種。
+- 新ゲート MAPMONOID/* 2 → **730 ゲート / 414 テスト**。K3007 追加。
 - 残る問い: 他クラスの Aut、twist/descent、bounds 改善。
