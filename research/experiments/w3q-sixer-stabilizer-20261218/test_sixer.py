@@ -5023,6 +5023,124 @@ class ClassMultiplicationCoefficientsTests(unittest.TestCase):
         self.assertTrue(d["checks"]["N_ii_identity_equals_class_size"])
 
 
+class ZetaWeilPolynomialTests(unittest.TestCase):
+    """Zeta functions and cyclotomic Weil polynomials of the 25 classes (K3054-K3057)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "zeta_weil_polynomials.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_all_checks_and_distinct_L(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_distinct_L"], 25)
+        self.assertEqual(d["cyclotomic_lcm_all"], 360)
+        self.assertEqual(d["cyclotomic_indices_used"], [1, 2, 3, 4, 5, 6, 8, 9, 12])
+        self.assertEqual(d["reflection_row_index"], 3)
+        self.assertTrue(all(c["self_reciprocal"] for c in d["class_results"].values()))
+        self.assertTrue(all(len(c["L_coeffs"]) == 8 for c in d["class_results"].values()))
+
+    def test_isospectral_18_groups_and_sextuple(self):
+        iso = d = self.d["isospectral"]
+        self.assertEqual(iso["n_groups"], 18)
+        self.assertEqual(iso["multiplicity_histogram"],
+                         {"1": 7, "2": 8, "3": 1, "4": 1, "6": 1})
+        self.assertEqual(iso["twist_counts_q2"],
+                         {"1": 7, "2": 8, "3": 1, "4": 1, "6": 1})
+        sext = [g for g in iso["groups"] if g["class"] == "C20"]
+        self.assertEqual(len(sext), 1)
+        self.assertEqual(sext[0]["n_forms"], 6)
+        self.assertEqual(sext[0]["reps"], [66904, 67928, 68105, 68109, 70192, 78091])
+
+    def test_minimal_prefix_and_collision(self):
+        mp = self.d["minimal_prefix"]
+        self.assertEqual(mp["first_separating_k_25_classes"], 4)
+        self.assertEqual(mp["first_separating_k_18_f2_classes"], 3)
+        self.assertEqual(mp["collisions_at_k3_on_25"], [["C20", "C5"]])
+        self.assertEqual(self.d["class_results"]["C5"]["trace_word"][:4], [1, 3, 1, 7])
+        self.assertEqual(self.d["class_results"]["C20"]["trace_word"][:4], [1, 3, 1, -1])
+
+    def test_tower_verification_counts(self):
+        tv = self.d["tower_verification"]
+        self.assertEqual((tv["n_fields"], tv["n_rows"]), (69, 2484))
+        self.assertEqual((tv["n_direct_fields"], tv["n_direct_rows"]), (8, 288))
+        self.assertEqual((tv["n_formula_only_fields"], tv["n_formula_only_rows"]),
+                         (61, 2196))
+        self.assertEqual(tv["direct_mismatches"], 0)
+        self.assertEqual(tv["formula_only_mismatches"], 0)
+        self.assertEqual(self.d["point_count_reconstruction"]["mismatches"], [])
+        self.assertEqual(self.d["n27_check"]["mismatches"], [])
+        self.assertEqual(len(self.d["mass_extension"]["rows"]), 9)
+        self.assertEqual(self.d["mass_extension"]["rows"][0]["total_forms"], 322560)
+
+
+class ZetaBaseChangeCollisionTests(unittest.TestCase):
+    """Base-change collision table of zeta types (K3058)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "zeta_base_change_collisions.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_checks_and_images(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_gcd_types"], 24)
+        by = {r["gcd_type"]: r for r in d["rows"]}
+        self.assertEqual(by[1]["n_images_25_classes"], 25)
+        self.assertEqual(by[2]["n_images_25_classes"], 11)
+        self.assertEqual(by[2]["n_images_18_f2_classes"], 10)
+        self.assertEqual(by[4]["n_images_25_classes"], 7)
+        self.assertEqual(by[360]["n_images_25_classes"], 1)
+        self.assertTrue(d["refinement_under_divisibility_ok"])
+        self.assertTrue(d["tower_nfrob_equals_predicted_zeta_types"])
+        self.assertEqual(len(d["tower_fields"]), 69)
+
+    def test_first_merge_histograms(self):
+        d = self.d
+        self.assertEqual(sum(d["first_merge_degree_25_classes"].values()), 300)
+        self.assertEqual(sum(d["first_merge_degree_18_f2_classes"].values()), 153)
+        self.assertEqual(sum(d["first_merge_degree_36_f2_forms"].values()), 630)
+        self.assertEqual(d["first_merge_degree_36_f2_forms"]["1"], 32)
+        self.assertEqual(d["n_pairs_36_already_isospectral_at_q2"], 32)
+        self.assertEqual(d["first_merge_degree_25_classes"]["12"], 69)
+        self.assertEqual(d["first_merge_degree_25_classes"]["90"], 1)
+
+
+class ZetaTraceMomentTests(unittest.TestCase):
+    """Frobenius-trace moments over all smooth cubic surfaces over F_q (K3059)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "zeta_trace_moments.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_haar_moments_and_coefficients(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        mu = [d["haar_moments_mu"][str(k)] for k in range(11)]
+        self.assertEqual(mu, [1, 1, 2, 4, 10, 27, 83, 281, 1059, 4400, 20114])
+        self.assertEqual(d["correction_coefficients"]["2"],
+                         {"c1": 0, "c2": 0, "c3": -1, "c4": 0})
+        self.assertEqual(d["correction_coefficients"]["3"],
+                         {"c1": 0, "c2": 0, "c3": -3, "c4": 1})
+        self.assertEqual(d["correction_coefficients"]["10"],
+                         {"c1": -114115, "c2": 497892, "c3": -1039991,
+                          "c4": 817915})
+
+    def test_closed_forms_and_identity(self):
+        d = self.d
+        self.assertEqual(d["mismatches"], [])
+        self.assertEqual(d["n_q_values"], 24)
+        self.assertEqual(d["closed_forms"]["k1"], "M_1(q) = 1")
+        self.assertEqual(d["closed_forms"]["k2"], "M_2(q) = 2 - q^-3")
+        self.assertTrue(d["checks"]["q2_direct_orbit_weighted_matches"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

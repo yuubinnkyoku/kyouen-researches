@@ -7761,6 +7761,127 @@ def gate_class_multiplication_coefficients():
             "N_C16_C16_C1": 36}
 
 
+def gate_zeta_weil_polynomials():
+    """Zeta functions / cyclotomic Weil polynomials of the 25 W(E6) classes (K3054-K3057)."""
+    import json
+    with open(os.path.join(OUT, "zeta_weil_polynomials.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    cr = d["class_results"]
+    gate("ZETA/25_distinct_cyclotomic_L_degree7_reciprocal_lcm360",
+         all(ch.values()) and d["n_distinct_L"] == 25
+         and d["cyclotomic_lcm_all"] == 360
+         and d["reflection_row_index"] == 3
+         and all(len(cr[c]["L_coeffs"]) == 8 and cr[c]["self_reciprocal"]
+                 and cr[c]["cyclotomic_lcm"] == cr[c]["order"] for c in cr),
+         [d["n_distinct_L"], d["cyclotomic_lcm_all"], d["cyclotomic_indices_used"]])
+    gate("ZETA/minimal_prefix_k4_25_classes_k3_18_f2_C5_C20_collision",
+         d["minimal_prefix"]["first_separating_k_25_classes"] == 4
+         and d["minimal_prefix"]["first_separating_k_18_f2_classes"] == 3
+         and d["minimal_prefix"]["collisions_at_k3_on_25"] == [["C20", "C5"]]
+         and d["class_results"]["C5"]["trace_word"][:4] == [1, 3, 1, 7]
+         and d["class_results"]["C20"]["trace_word"][:4] == [1, 3, 1, -1],
+         d["minimal_prefix"]["collisions_at_k3_on_25"])
+    gate("ZETA/isospectral_18_groups_hist_q2_twist_and_sextuple_C20",
+         d["isospectral"]["n_groups"] == 18
+         and d["isospectral"]["multiplicity_histogram"] == {"1": 7, "2": 8, "3": 1,
+                                                            "4": 1, "6": 1}
+         and d["isospectral"]["twist_counts_q2"] == {"1": 7, "2": 8, "3": 1,
+                                                     "4": 1, "6": 1}
+         and any(g["class"] == "C20" and g["n_forms"] == 6
+                 and g["reps"] == [66904, 67928, 68105, 68109, 70192, 78091]
+                 for g in d["isospectral"]["groups"]),
+         d["isospectral"]["multiplicity_histogram"])
+    gate("ZETA/tower_69_fields_2484_rows_direct_8_288_formula_61_zero_mismatch",
+         ch["all_tower_classes_match_power_map"] and ch["all_tower_point_counts_match_zeta"]
+         and ch["all_tower_line_counts_match_pi"]
+         and d["tower_verification"]["n_fields"] == 69
+         and d["tower_verification"]["n_rows"] == 2484
+         and d["tower_verification"]["n_direct_fields"] == 8
+         and d["tower_verification"]["n_direct_rows"] == 288
+         and d["tower_verification"]["n_formula_only_fields"] == 61
+         and d["tower_verification"]["n_formula_only_rows"] == 2196
+         and d["tower_verification"]["direct_mismatches"] == 0
+         and d["tower_verification"]["formula_only_mismatches"] == 0,
+         [d["tower_verification"]["n_fields"], d["tower_verification"]["n_rows"]])
+    gate("ZETA/q2_direct_points_lines_newton_36_n27_all69",
+         ch["q2_direct_point_and_line_counts_match"]
+         and ch["all_36_reps_chi_recovered_from_point_counts"]
+         and ch["n27_order_prediction_matches_tower"]
+         and ch["all_cyclotomic_indices_divide_360"]
+         and d["point_count_reconstruction"]["mismatches"] == []
+         and d["n27_check"]["mismatches"] == [],
+         len(d["n27_check"]["mismatches"]))
+    me = d["mass_extension"]
+    gate("ZETA/mass_extension_9q_225_form_counts_integer_total_pgl4_q4",
+         ch["mass_extension_ok"] is True
+         and me["checks"]["all_integer_q2_to_q64"] is True
+         and me["checks"]["total_equals_pgl4_times_q4"] is True
+         and me["checks"]["q2_forms_match_f2_per_class"] is True
+         and len(me["rows"]) == 9
+         and [r["q"] for r in me["rows"]] == [2, 3, 4, 5, 7, 8, 16, 32, 64],
+         [len(me["rows"]), me["rows"][0]["total_forms"]])
+    return {"n_distinct_L": 25, "lcm": 360, "n_fields": 69, "n_rows": 2484,
+            "isospectral_groups": 18, "mass_q_values": 9}
+
+
+def gate_zeta_base_change_collisions():
+    """Base-change collision table of zeta types over the 24 gcd types (K3058)."""
+    import json
+    with open(os.path.join(OUT, "zeta_base_change_collisions.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    by = {r["gcd_type"]: r for r in d["rows"]}
+    gate("ZETABC/24_gcd_types_refinement_tower_nfrob_69_fields",
+         all(ch.values()) and d["n_gcd_types"] == 24
+         and d["refinement_under_divisibility_ok"] is True
+         and d["tower_nfrob_equals_predicted_zeta_types"] is True
+         and len(d["tower_fields"]) == 69
+         and by[1]["n_images_25_classes"] == 25
+         and by[2]["n_images_25_classes"] == 11
+         and by[2]["n_images_18_f2_classes"] == 10
+         and by[4]["n_images_25_classes"] == 7
+         and by[360]["n_images_25_classes"] == 1,
+         [len(d["tower_fields"]), by[2]["n_images_25_classes"]])
+    gate("ZETABC/first_merge_hist_300_153_630_pairs_and_32_q2_isospectral",
+         sum(d["first_merge_degree_25_classes"].values()) == 300
+         and sum(d["first_merge_degree_18_f2_classes"].values()) == 153
+         and sum(d["first_merge_degree_36_f2_forms"].values()) == 630
+         and d["first_merge_degree_36_f2_forms"]["1"] == 32
+         and d["n_pairs_36_already_isospectral_at_q2"] == 32
+         and d["first_merge_degree_25_classes"]["12"] == 69
+         and d["first_merge_degree_25_classes"]["90"] == 1,
+         [d["n_pairs_36_already_isospectral_at_q2"],
+          d["first_merge_degree_25_classes"]["90"]])
+    return {"gcd_types": 24, "tower_fields": 69,
+            "images_g2": 11, "images_g360": 1}
+
+
+def gate_zeta_trace_moments():
+    """Frobenius-trace moments over all forms: M_k(q)=mu_k+sum c q^-j (K3059)."""
+    import json
+    with open(os.path.join(OUT, "zeta_trace_moments.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    mu = [d["haar_moments_mu"][str(k)] for k in range(11)]
+    gate("ZETAMOM/haar_moments_k0_to_k10_and_integral_corrections",
+         all(ch.values())
+         and mu == [1, 1, 2, 4, 10, 27, 83, 281, 1059, 4400, 20114]
+         and d["correction_coefficients"]["2"] == {"c1": 0, "c2": 0, "c3": -1, "c4": 0}
+         and d["correction_coefficients"]["3"] == {"c1": 0, "c2": 0, "c3": -3, "c4": 1}
+         and d["correction_coefficients"]["10"] == {"c1": -114115, "c2": 497892,
+                                                     "c3": -1039991, "c4": 817915},
+         mu)
+    gate("ZETAMOM/closed_forms_M1_1_M2_2_minus_q3_M3_M4_and_24q_zero_mismatch",
+         d["mismatches"] == [] and d["n_q_values"] == 24
+         and d["checks"]["closed_forms_k1_to_k4"] is True
+         and d["closed_forms"]["k1"] == "M_1(q) = 1"
+         and d["closed_forms"]["k2"] == "M_2(q) = 2 - q^-3"
+         and d["checks"]["q2_direct_orbit_weighted_matches"] is True,
+         [d["n_q_values"], len(d["mismatches"])])
+    return {"haar_mu1": mu[1], "haar_mu2": mu[2], "n_q_values": 24}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8482,6 +8603,9 @@ def main():
     w_e6_character_table_out = gate_w_e6_character_table()
     character_table_verification_out = gate_character_table_verification()
     class_multiplication_coefficients_out = gate_class_multiplication_coefficients()
+    zeta_weil_polynomials_out = gate_zeta_weil_polynomials()
+    zeta_base_change_collisions_out = gate_zeta_base_change_collisions()
+    zeta_trace_moments_out = gate_zeta_trace_moments()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8750,6 +8874,9 @@ def main():
         "w_e6_character_table": w_e6_character_table_out,
         "character_table_verification": character_table_verification_out,
         "class_multiplication_coefficients": class_multiplication_coefficients_out,
+        "zeta_weil_polynomials": zeta_weil_polynomials_out,
+        "zeta_base_change_collisions": zeta_base_change_collisions_out,
+        "zeta_trace_moments": zeta_trace_moments_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
