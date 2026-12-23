@@ -1,0 +1,27 @@
+== P0: closed-form cross-check (W5 positions vs product formulas) ==
+families() built with cross-checks on every record below; grid check:
+grid: 525 cross-checks (clean-domain only), max rel dev 1.409e-13
+
+== P1: published corpus records with s_frac in [1/4, 1) ==
+loaded 604 published records from 6 files
+checked=29 recon_ok=37 family_id=29 closed_form=29 winner=29 verdict_ok=29 nofam=8
+
+== P2: tscan A (s* in (1/4,1/2), bands 0-2, t in [30,400]) ==
+checked=270 fam_winners=163 (rung_id=270 closed_form=270) diag_winners=107 (subsumption_tie=270) verdict_ok=270
+winner-type distribution: E_n=29, F_n=50, G_n=84, diag=107
+
+== P3: tscan B (crossover brackets, band 0, t in [401,2500]) ==
+checked=84 fam_winners=49 (rung_id=84 closed_form=84) diag_winners=35 (subsumption_tie=84) verdict_ok=84
+winner-type distribution: E_n=21, F_n=18, G_n=10, diag=35
+crossover brackets (adjacent rays with different winner types):
+  diag|F_n in (0.29216, 0.29541)  [t=2496 k=7842 n=0 | t=469 k=1474 n=0]
+  F_n|E_n in (0.33195, 0.33537)  [t=2333 k=7330 n=0 | t=532 k=1672 n=0]
+  E_n|diag in (0.35360, 0.35372)  [t=1012 k=3180 n=0 | t=1238 k=3890 n=0]
+  diag|G_n in (0.42932, 0.43255)  [t=2487 k=7814 n=0 | t=460 k=1446 n=0]
+
+== P4: tscan C (s* in (1/2,1), band 0, t in [30,250]) ==
+checked=111 fam_winners=70 (rung_id=111 closed_form=111) diag_winners=41 (subsumption_tie=111) verdict_ok=111
+winner-type distribution: H_n=5, Hp_n=9, I_n=40, J_n=16, diag=41
+
+== P5: determinism (tscan-b3-ediag vs tscan-b3, bit-identical) ==
+bit-identical 2/2
