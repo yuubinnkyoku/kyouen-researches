@@ -7,7 +7,10 @@ audit-first re-parse):
   pp1..pp4 + b1..b4 after a 30M battery), 2 third rows at the resolving cap
   (A/B, plus A30/B30 iff third INDET at cap), gate 4/4 fresh-cold node-exact
   on the replay fields, third A/B pair-identical excluding tag and wall_s,
-  legal derived == expected on every row, 0 WIN rows.
+  legal derived == expected on every row, 0 WIN rows. Third-escalation
+  records (third INDET runlimit:cap at the resolving cap -> A30/B30 at 30M)
+  are accepted iff the A30/B30 pair is pair-identical with result == the
+  gate result (the 218829/660015/185861 pattern, 2200z ck2 precedent).
 Prints one line per key and a final PASS/FAIL count; exit 1 on any FAIL.
 """
 import os
@@ -102,14 +105,28 @@ for kid in order:
         f1 = a_rows[1][2][:7] + a_rows[1][2][8:]
         if f0 != f1:
             problems.append("third-AB-not-pair-identical")
-        if a_rows[0][2][4] != str(resfin):
-            problems.append("third-result-vs-gate(%s vs %s)" % (a_rows[0][2][4], resfin))
         if a_rows[0][2][2] != expected_legal[kid] or a_rows[0][2][3] != expected_legal[kid]:
             problems.append("third-legal-mismatch")
-    if a_rows and a_rows[0][2][4] == "0":
-        esc = [r for r in third_rows if r[1] in ("A30", "B30")]
-        if len(esc) != 2:
-            problems.append("A30B30-rows=%d" % len(esc))
+        if a_rows[0][2][4] == "0":
+            # third-escalation record (the 218829/660015/185861 pattern,
+            # 2200z ck2 precedent): the third A/B pair at the resolving cap
+            # is legitimately INDET (result=0) with runlimit:cap disclosed
+            # on both rows; the verdict source is the escalated A30/B30 pair
+            # at 30M, which must be pair-identical with result == resfin.
+            if "runlimit:cap" not in a_rows[0][2] or "runlimit:cap" not in a_rows[1][2]:
+                problems.append("third-INDET-without-runlimit")
+            esc = [r for r in third_rows if r[1] in ("A30", "B30")]
+            if len(esc) != 2:
+                problems.append("A30B30-rows=%d" % len(esc))
+            if len(esc) == 2:
+                e0 = esc[0][2][:7] + esc[0][2][8:]
+                e1 = esc[1][2][:7] + esc[1][2][8:]
+                if e0 != e1:
+                    problems.append("A30B30-not-pair-identical")
+                if esc[0][2][4] != str(resfin):
+                    problems.append("A30-result-vs-gate(%s vs %s)" % (esc[0][2][4], resfin))
+        elif a_rows[0][2][4] != str(resfin):
+            problems.append("third-result-vs-gate(%s vs %s)" % (a_rows[0][2][4], resfin))
     if any(r[2][4] == "1" for r in third_rows):
         problems.append("WIN-third-row")
 
