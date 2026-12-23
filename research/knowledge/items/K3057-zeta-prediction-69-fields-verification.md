@@ -1,5 +1,5 @@
 ---
-id: K3056
+id: K3057
 title: "**zeta 予言の全 69 field・2484 行検証** (直接数え上げ d≤8 と整合): 69 field (q=2^d, d=1..64 + d=72,90,120,180,360) × 36 軌道 = 2484 行で、(i) class(g^d) の power map 一致、(ii) #X=q²+1+q·t_d の zeta 予言、(iii) 直線数 π=1+χ₆+χ₂₀ が保存値と全一致 (不一致 0)。**直接数え上げは q=2..256 の 8 field・288 行** (q=2 は本計算で PG(3,2) 15 点・35 直線を直接評価; 直線は F2[t] 制限多項式で判定)。q≥512 と 5 追加 field は formula-only (整合のみ, 独立でない 2196 行)。n27=#{order|d} の予言も全 69 field 一致; q=2..64 の 6 点カウントからの Newton 再構成も 36/36 一致。"
 kind: verification
 status: verified
@@ -11,10 +11,10 @@ aliases:
 - "n27 = number of orbits with order(g) | d matches all 69 fields; six point counts reconstruct chi_C for all 36 reps"
 relations:
 - type: extends
-  target: K3053
+  target: K3054
   note: "L_C の zeta 予言 (N_d=q²+1+q·t_d, 直線数 π, n27) を全 tower データで検証"
 - type: extends
-  target: K3055
+  target: K3056
   note: "6 点カウントからの Newton 再構成 36/36 一致および q=2 direct counts"
 - type: related
   target: K3015
@@ -45,7 +45,7 @@ artifacts:
 
 ## 設定
 
-K3053/K3054 の zeta 予言を、tower の全データと照合する。
+K3054/K3055 の zeta 予言を、tower の全データと照合する。
 データ: q=2..2^64 の 64 field (d=1..64) + gcd 追加 5 field (d=72,90,120,180,360)
 = **69 field**、各 36 F2 軌道 = **2484 行** (q=2 は f2 orbits から構築)。
 
@@ -76,7 +76,7 @@ K3053/K3054 の zeta 予言を、tower の全データと照合する。
   `n_27_line_orbits` 64 件 + 追加 5 field の n_27_line_orbits) と一致
   (mismatches [])。q=2 で 0, d=360 で 36 など。
 - **Newton 再構成**: q=2..64 (d=1..6, 全て直接 field) の 6 点カウントから
-  χ_C を 36 形すべて復元 (K3055); 不一致 0/36。
+  χ_C を 36 形すべて復元 (K3056); 不一致 0/36。
 - **独立計算**: opencode deepseek-v4.1-flash-free が 69 fields×36 reps で
   point/class/zeta 0 mismatch, n27 0, Newton 0/36, 31 checks all pass を報告。
   (deepseek は q=2 の per-rep raw が無いため f2_class_keys の t1 を使用;
@@ -94,4 +94,4 @@ K3053/K3054 の zeta 予言を、tower の全データと照合する。
   で、独立な点カウントではない (muse の批判どおり「69 field 独立実験」ではない)。
 - 直線数は q=2 のみ本計算の直接評価; q=4..256 の line は tower の保存値
   (K3015 の gcd 公式/π と一致)。直線の直接列挙は q=4,8,16 等の一部。
-- odd q の点カウントは本プロジェクトでは未計算 (P_C(q) 公式は K3059)。
+- odd q の点カウントは本プロジェクトでは未計算 (P_C(q) 公式は K3060)。

@@ -1,5 +1,5 @@
 ---
-id: K3054
+id: K3055
 title: "**zeta 関数は Frobenius 類を決定し、36 F2 形は 18 zeta 型 (isospectral 族) に分かれる**: 25 個の L_C が相異なるので Z_X は W(E6)-Frobenius 類 C を一意に決める (F_q-同型類や Aut は決めない)。36 F2 同型類の zeta 型は 18 群、多重度分布 **{1:7, 2:8, 3:1, 4:1, 6:1}** で q=2 twist 数 (K3020) と一致。最大族は C20 の 6 形 (66904,67928,68105,68109,70192,78091; 明示式 6 個) で、いずれも #X(F2)=7・有理直線 1 本・sixer 0。"
 kind: computation
 status: computed
@@ -11,8 +11,8 @@ aliases:
 - "same Frobenius class is not the same Fq-isomorphism class: 6 nonisomorphic F2 forms share one zeta function"
 relations:
 - type: extends
-  target: K3053
-  note: "K3053 の 25 個の相異なる L_C から zeta→Frobenius 類の決定性を導く"
+  target: K3054
+  note: "K3054 の 25 個の相異なる L_C から zeta→Frobenius 類の決定性を導く"
 - type: related
   target: K3020
   note: "q=2 の twist 数 (Frobenius 類ごとの F_q-同型類数) と isospectral 群の多重度が一致"
@@ -23,7 +23,7 @@ relations:
   target: K3036
   note: "完全キャラクタ表・χ6 行を使った L_C の相異性"
 - type: related
-  target: K3057
+  target: K3058
   note: "base change では zeta 型は合流する (36 形の zeta 型数は 18 から減少)"
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/zeta_weil_polynomials.py
@@ -48,7 +48,7 @@ artifacts:
 
 ## 設定
 
-K3053: 25 個の L_C は全て相異なる。F_q を固定すると zeta 関数は
+K3054: 25 個の L_C は全て相異なる。F_q を固定すると zeta 関数は
 Z_X(T)=[(1−T)(1−q²T)L_C(qT)]⁻¹ だから、Z_X から L_C が復元でき、
 相異性により **Frobenius 類 C ∈ W(E6) が一意に決まる**。
 一方、同じ C に属する F_q-同型類は複数ありうる (twist)。q=2 では
@@ -71,7 +71,7 @@ zeta 型は **18 群**、多重度分布:
 - 分布は q=2 twist 数 (K3020): {1:7, 2:8, 3:1, 4:1, 6:1} と完全一致
   (`isospectral_group_sizes_match_twist_counts` check)。
 - `opencode deepseek-v4.1-flash-free` の独立計算も同じ 18 群・reps・分布を再現
-  (K3053 の表と一致、31 checks 全 pass)。
+  (K3054 の表と一致、31 checks 全 pass)。
 - **最大 isospectral 族 C20 の 6 形 (F2 上有理点 7 個・有理直線 1 本・sixer 0 個)**:
   - 66904: `z^3 + y*w^2 + y*z^2 + y^2*z + x*w^2 + x^2*w`
   - 67928: `z^3 + y*w^2 + y*z^2 + y^2*z + x*z*w + x^2*w`
@@ -82,13 +82,13 @@ zeta 型は **18 群**、多重度分布:
   これらは F2 上互いに非同型 (異なる orbit rep) だが、同じ Frobenius 類 C20
   (order 8, χ=Φ1Φ2Φ8) を持ち、zeta 関数が完全に一致する。C20 の 6 形の Aut 位数は
   1,1,2,2,2,4 と異なる (K3027 の aut_order 分布)。
-- q=2 における各 zeta 型の F2-形数 (orbit size の和; mass と整合, K3059):
+- q=2 における各 zeta 型の F2-形数 (orbit size の和; mass と整合, K3060):
   C20: 75600, C13: 45360, C14: 40320, C15: 40320, C25: 24192, C24: 23520,
   C7: 16800, C8: 15120, C23: 13440, C18: 11340, C22: 11200, C6: 1680,
   C21: 1120, C11: 840, C12: 840, C17: 420, C19: 420, C16: 28; 合計 322560。
 - **注意**: "isospectral" は zeta 関数が同じという意味であり、F_q-同型ではない。
   zeta は C を決めるが、F_q-同型類・Aut・トップ変形は決めない。
-  また base change では zeta 型は合流する (K3057): e.g. C20 の 6 形は F4 では
+  また base change では zeta 型は合流する (K3058): e.g. C20 の 6 形は F4 では
   class(g²) でさらに合流する。
 
 ## 検証

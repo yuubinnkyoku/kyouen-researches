@@ -1,5 +1,5 @@
 ---
-id: K3057
+id: K3058
 title: "**base change は zeta 型を合流させるだけ: 24 gcd 型の collision table**: gcd(d,360)=g に対し 25 類は class(g^g) で合流し、像の数は 25→11(g=2)→13(g=3)→7(g=4)→23(g=5)→6(g=6)→…→1(g=360)。18 F2 類 (36 形) の zeta 型数は 18,10,12,7,17,6,6,11,9,4,… で tower の Frobenius 類数 (全 69 field) と一致。**300 類ペアの初合流 d 分布** {2:27,3:19,4:29,5:2,6:67,8:9,9:4,10:8,12:69,15:5,18:11,20:8,24:12,30:15,36:6,40:2,45:1,60:4,72:1,90:1} (最大 90)。36 形 630 ペア中 32 ペアは q=2 で既に isospectral (同 F2 類)、残りは base change で合流。g|h ⇒ partition_h は partition_g より粗い (0 違反)。"
 kind: computation
 status: computed
@@ -11,10 +11,10 @@ aliases:
 - "18 F2 class zeta-type counts over q=2^d match tower n_frobenius_classes for all 69 fields"
 relations:
 - type: extends
-  target: K3053
+  target: K3054
   note: "L_C の zeta 型が base change d で L_{C^d} になることの collision 解析"
 - type: extends
-  target: K3054
+  target: K3055
   note: "36 F2 形の 18 zeta 型が base change でさらに合流; 多重度分布の変化表"
 - type: extends
   target: K3005
@@ -42,7 +42,7 @@ artifacts:
 
 ## 設定
 
-K3053: 25 個の L_C は相異なる。base change F_{2^d}/F_2 でクラスは C → C^d := class(g^d)、
+K3054: 25 個の L_C は相異なる。base change F_{2^d}/F_2 でクラスは C → C^d := class(g^d)、
 zeta 型は L_C → L_{C^d} に変わる。K3003 により C^d は gcd(d,360)=g のみに依存する。
 本項目は g ごとに「どのクラスが同じ zeta 型に合流するか」を全 24 型で計算する。
 
@@ -92,7 +92,7 @@ zeta 型は L_C → L_{C^d} に変わる。K3003 により C^d は gcd(d,360)=g 
     15:4, 18:8, 20:4, 24:10, 30:12, 36:4, 40:2, 45:1, 60:4, 72:1, 90:1}。
   - 36 F2 形 630 ペア: {1:32, 2:29, 3:13, 4:28, 5:2, 6:69, 8:30, 9:4, 10:6,
     12:127, 15:10, 18:26, 20:12, 24:114, 30:42, 36:18, 40:24, 45:4, 60:24,
-    72:12, 90:4}。**32 ペアは q=2 で既に isospectral** (同一 F2 類; K3054 の
+    72:12, 90:4}。**32 ペアは q=2 で既に isospectral** (同一 F2 類; K3055 の
     多重度から Σ C(n_i,2) = 8+3+6+15 = 32)。
   - 初合流は一過的: 例 C1/C2 は d=2 で C1 に合流するが d=3 では C1/C2 に
     分離する (d の倍数上では合流が持続する: (g^d)^m = g^{dm})。

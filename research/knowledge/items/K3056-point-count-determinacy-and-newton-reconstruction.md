@@ -1,5 +1,5 @@
 ---
-id: K3055
+id: K3056
 title: "**点カウントだけから Frobenius 類が決まる (最小 k)**: 25 類の trace word について t₁..t₄ (#X over F_q,F_{q²},F_{q³},F_{q⁴}) が 25 類を分離し、**t₁..t₃ は C5 と C20 を分離できない** (C5: [1,3,1,7]; C20: [1,3,1,−1,1,3,1,7])。F2 に現れる 18 類は t₁..t₃ で分離 (k=3)。また 36 F2 形の χ_C は q=2,4,8,16,32,64 の **6 点カウントのみから Newton 恒等式で復元**でき、キャラクタ表からの χ_C と 36/36 一致 (不一致 0)。"
 kind: computation
 status: computed
@@ -10,10 +10,10 @@ aliases:
 - "chi_C recovered from six point counts q=2..64 via Newton identities for all 36 F2 reps"
 relations:
 - type: extends
-  target: K3053
+  target: K3054
   note: "L_C の trace word t₁..t_order と charpoly を使った点カウント決定性"
 - type: extends
-  target: K3054
+  target: K3055
   note: "18 zeta 型の分離には t₁..t₃ で十分; 25 類全体では k=4 が必要"
 - type: related
   target: K3022
@@ -42,11 +42,11 @@ artifacts:
 ## 設定
 
 K3022: #X(F_q)=q²+1+q·t(C), t(C)=1+χ6(C)。
-K3053: 25 個の L_C が相異なり、zeta 関数は C を決定する。
+K3054: 25 個の L_C が相異なり、zeta 関数は C を決定する。
 ここでは「点カウント N_d = #X(F_{q^d}) から直接 C を復元するには何個必要か」を調べる。
 
 N_d から t_d = (N_d − q^{2d} − 1)/q^d が復元でき、t_d = 1 + χ6(g^d) である。
-各クラスの trace word (t_1,...,t_order) は K3053 の JSON にある。
+各クラスの trace word (t_1,...,t_order) は K3054 の JSON にある。
 
 ## 結果 (zeta_weil_polynomials.py)
 
@@ -63,7 +63,7 @@ N_d から t_d = (N_d − q^{2d} − 1)/q^d が復元でき、t_d = 1 + χ6(g^d)
   - C5: word [1, 3, 1, 7] (order 4)
   - C20: word [1, 3, 1, −1, 1, 3, 1, 7] (order 8)
   つまり #X(F_q), #X(F_{q²}), #X(F_{q³}) が一致しても #X(F_{q⁴}) で分かれる。
-  C5 と C20 は L_C が異なる (K3053) ので isospectral ではない。
+  C5 と C20 は L_C が異なる (K3054) ので isospectral ではない。
 - **18 F2 出現類** (36 F2 形の zeta 型): 最小 k=3。k=2 では衝突が残る:
   [C13,C25], [C14,C23], [C21,C7]。
 - したがって F_q 上の立方曲面の Frobenius 類を点カウントだけで決めるには
@@ -73,7 +73,7 @@ N_d から t_d = (N_d − q^{2d} − 1)/q^d が復元でき、t_d = 1 + χ6(g^d)
 
 ### 2. 6 点カウントからの Newton 再構成 (36 形)
 
-q=2,4,8,16,32,64 の点カウント N_1..N_6 (いずれも直接数え上げ field; K3056) から
+q=2,4,8,16,32,64 の点カウント N_1..N_6 (いずれも直接数え上げ field; K3057) から
 t_1..t_6 → p_k = t_k−1 = χ6(g^k) を経て Newton 恒等式で χ_C(x)=det(x−g|E6) を
 再構成した。36 F2 形すべてで、キャラクタ表・class_power_map から求めた χ_C と
 **完全一致 (mismatches 0/36)**。t_d の割り算も 36×6 回すべて整数 (剰余 0)。
@@ -92,7 +92,7 @@ t_1..t_6 → p_k = t_k−1 = χ6(g^k) を経て Newton 恒等式で χ_C(x)=det(
 ## 限界
 
 - 点カウントは q=2^d の characteristic 2 tower に基づく; 一般 q の点カウントは
-  公式 P_C(q) 依存 (K3059)。
+  公式 P_C(q) 依存 (K3060)。
 - t_1..t_4 が分離するのは 25 類の有限計算。k の意味は「F_q,F_{q²},...」の
   同時点カウント (同一の底面 C に対する base change)。
 - C5/C20 の t₁..t₃ 一致は偶然ではなく両者の trace word の構造 (order 4 vs 8)。

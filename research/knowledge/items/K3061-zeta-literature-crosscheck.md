@@ -1,6 +1,6 @@
 ---
-id: K3060
-title: "**zeta 表の文献照合**: 本プロジェクトの 25 個の L_C (K3053) は Swinnerton-Dyer 1967 / Manin / Carter の 25 Frobenius 型 (Trepalin 2020 Table 3 の E6 eigenvalue multiset) と **class ごとに一致** (opencode muse-ember-1.1-free subagent の web 照合)。25 型が相異なることは Niblo–Plymen–Wright 2023 が W(E6) で確認 (一般 Weyl 群では Carter Lemma 27 の反例); 実現可能性は Loughran–Trepalin 2020: q=2,3,5 で C1 欠, q=2,3 で C2,C3 欠, q=2 で C4,C5,C9,C10 欠 (local field_spectrum の present 数 18,22,25,24 と一致)。5 minimal 型は C10–C14。※ lead は原典未確認 (subagent の web 照合・引用論文ベース)。"
+id: K3061
+title: "**zeta 表の文献照合**: 本プロジェクトの 25 個の L_C (K3054) は Swinnerton-Dyer 1967 / Manin / Carter の 25 Frobenius 型 (Trepalin 2020 Table 3 の E6 eigenvalue multiset) と **class ごとに一致** (opencode muse-ember-1.1-free subagent の web 照合)。25 型が相異なることは Niblo–Plymen–Wright 2023 が W(E6) で確認 (一般 Weyl 群では Carter Lemma 27 の反例); 実現可能性は Loughran–Trepalin 2020: q=2,3,5 で C1 欠, q=2,3 で C2,C3 欠, q=2 で C4,C5,C9,C10 欠 (local field_spectrum の present 数 18,22,25,24 と一致)。5 minimal 型は C10–C14。※ lead は原典未確認 (subagent の web 照合・引用論文ベース)。"
 kind: verification
 status: verified
 topics: [geometry, verification]
@@ -11,16 +11,16 @@ aliases:
 - "literature: Swinnerton-Dyer 1967 pp.55-71 DOI 10.1017/S0305004100040895; Manin IV.5/IV.9; Das 2020; BFL 2019"
 relations:
 - type: verifies
-  target: K3053
+  target: K3054
   note: "L_C 表・25 distinct・cyclotomic profile を Trepalin Table 3・Niblo–Plymen–Wright と照合"
 - type: related
-  target: K3054
+  target: K3055
   note: "zeta 関数は Frobenius 類を決める (25 型相異) の文献的裏付け; F_q-同型類は決めない"
 - type: related
-  target: K3056
+  target: K3057
   note: "Trepalin/Manin/SD の理論と本プロジェクトの直接点カウント検証の関係"
 - type: related
-  target: K3059
+  target: K3060
   note: "Das 2020 Table 1 の P_C(q) 公式が field_spectrum の出典 (muse 照合)"
 - type: related
   target: K3019
@@ -97,9 +97,9 @@ opencode CLI の subagent (muse-ember-1.1-free) に、zeta 公式の第一原理
   (Manin IV.1.1; glide/discriminant 議論)。sign-twist coset は入らない
   (t=1−χ6 は C1 で −5 など既知の trace range 外; muse の検証)。
 - **zeta が決めるのは Frobenius 類 C だけ**: F_q-同型類・Aut・最小定義体は決めない。
-  36 F2 形 / 18 zeta 型、最大 6 形が同 zeta (K3054)。base change では型は合流 (K3057)。
+  36 F2 形 / 18 zeta 型、最大 6 形が同 zeta (K3055)。base change では型は合流 (K3058)。
 - **tower の独立性**: q≥512 と追加 5 field の点カウントは N=q²+1+q·t から生成
-  (formula-only)。69 field の一致は zeta 公式の独立検証ではない (K3056 で明記)。
+  (formula-only)。69 field の一致は zeta 公式の独立検証ではない (K3057 で明記)。
   direct は q=2..256 の 8 field (288 行)。odd q は本プロジェクトで直接計算していない。
 - **用語**: すべての滑らかな立方曲面は幾何的 Picard rank 7=b2 で H² が全代数;
   Frobenius は有限群 W(E6) を通るので H² 固有値は q×1 の根。「supersingular」は
@@ -109,7 +109,7 @@ opencode CLI の subagent (muse-ember-1.1-free) に、zeta 公式の第一原理
 
 - opencode muse が本プロジェクトの 25 profile を独立再計算し、Trepalin Table 3 と
   class ごとに一致、Niblo–Plymen–Wright の分離結果と一致することを確認。
-- opencode muse は本プロジェクトの L_C 表を (K3053 の JSON とは独立に)
+- opencode muse は本プロジェクトの L_C 表を (K3054 の JSON とは独立に)
   character table + power map から再導出 (25 profiles 一致)。
 - lead は文献の原典を読んでいない; 主張は muse の web 照合に依拠。
   **[verified]/[unverified] の区別は muse answer に明記**。

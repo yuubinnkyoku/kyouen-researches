@@ -1,5 +1,5 @@
 ---
-id: K3053
+id: K3054
 title: "**立方曲面の zeta 関数 = cyclotomic Weil 多項式**: 25 Frobenius 類 C に対し χ_C(x)=det(x−g|E6)=∏Φ_n^{m_n}、L_C(u)=(1−u)u⁶χ_C(1/u)=(1−u)^{m₁+1}∏_{n>1}Φ_n(u)^{m_n} (次数 7, 自己相反 L_C(u)=−det(g)u⁷L_C(1/u))、Z_X(T)=[(1−T)(1−q²T)L_C(qT)]⁻¹。使用 cyclotomic 位数は {1,2,3,4,5,6,8,9,12} (lcm 360)、**25 個の L_C は全て相異なる**。det(g)=+1 (C1–C15) / −1 (C16–C25) は sign キャラクタと一致。"
 kind: computation
 status: computed
@@ -42,7 +42,7 @@ artifacts:
   role: verifier
   note: "opencode muse-ember-1.1-free subagent による理論導出・文献照合 (Trepalin Table 3, Niblo–Plymen–Wright, Swinnerton-Dyer 1967 等); 原典は lead 未確認"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_zeta_lit_20261223.md
-  role: method
+  role: source
   note: "文献・理論・批判レビューの brief"
 ---
 
@@ -105,7 +105,7 @@ sign twist で、C16 で −4 (反射は +4); det は同じなので関数方程
 - 使用 cyclotomic 位数: **{1,2,3,4,5,6,8,9,12}**, lcm = **360** (Φ10 は現れない)。
   従って全ての Frobenius 固有値 (H²) は q·ζ (ζ は 360 乗根) の形。位数の lcm が
   各クラスの元の位数 order(g) に一致 (25/25)。
-- **25 個の L_C は全て相異なる** (distinct L = 25)。従って Z_X は C を決定する (K3054)。
+- **25 個の L_C は全て相異なる** (distinct L = 25)。従って Z_X は C を決定する (K3055)。
 - 自己相反: L_C(u)=−det(g)u⁷L_C(1/u) (25/25 全係数一致)。det(g)=+1 が C1–C15,
   −1 が C16–C25 で、K3035 の sign キャラクタ (−1 on C16–C25) と一致。
 - 完全な L_C の係数リスト (u⁰..u⁷, 整数)・χ_C 係数・trace word は JSON の
@@ -113,11 +113,11 @@ sign twist で、C16 で −4 (反射は +4); det は同じなので関数方程
   C20 (χ=Φ1·Φ2·Φ8): L=(1−u)^2·(1+u)·(1+u⁴)、係数 [1,−1,−1,1,1,−1,−1,1];
   C14 (χ=Φ9): L=(1−u)·Φ9(u)。一般に L_C(u)=(1−u)^{m₁+1}∏_{n>1}Φ_n(u)^{m_n}。
 - zeta 検証: 69 field (q=2^d, d=1..64 + d=72,90,120,180,360) × 36 軌道 = 2484 行で
-  点カウント・クラス・直線数の全不一致 0 (詳細 K3056)。うち直接数え上げは d≤8
+  点カウント・クラス・直線数の全不一致 0 (詳細 K3057)。うち直接数え上げは d≤8
   (q=2..256 の 8 field, 288 行)。q≥512 と 5 追加 field は formula-only
   (N=q²+1+q·t から生成) なので整合チェックであり独立性はない。
-- K3055 の点カウント 4 個による類決定、K3057 の base-change collision、
-  K3058 の trace moments、K3059 の一般 q 形数も同じ JSON から導出。
+- K3056 の点カウント 4 個による類決定、K3058 の base-change collision、
+  K3059 の trace moments、K3060 の一般 q 形数も同じ JSON から導出。
 
 ## 先行研究 (opencode muse subagent の web 照合; 原典は lead 未確認)
 
@@ -139,7 +139,7 @@ sign twist で、C16 で −4 (反射は +4); det は同じなので関数方程
 
 ## 検証
 
-- ゲート `ZETA/*` (K3053 分を含む複数)、テスト `ZetaWeilPolynomialTests`。
+- ゲート `ZETA/*` (K3054 分を含む複数)、テスト `ZetaWeilPolynomialTests`。
 - opencode muse-ember-1.1-free subagent が理論・機能方程式・文献・批判を独立レビュー
   (`output/opencode_zeta_lit_muse_answer.md`, 25 類 profile を独立再計算し一致)。
 - opencode deepseek-v4.1-flash-free subagent が独立計算 (別ファイル; 完了後追記)。
@@ -151,4 +151,4 @@ sign twist で、C16 で −4 (反射は +4); det は同じなので関数方程
   引用論文ベース)。「25 型が相異なる」は E6 に固有の事実 (他 Weyl 群では反例あり)。
 - zeta formula は標準定理 (Manin IV.5) であり、本項目の新規部分は 25 類の明示表・
   cyclotomic 分解・本プロジェクトデータとの照合。
-- q は characteristic 2 の tower のみ直接計算; 一般 q の点カウントは文献/公式依存 (K3059)。
+- q は characteristic 2 の tower のみ直接計算; 一般 q の点カウントは文献/公式依存 (K3060)。

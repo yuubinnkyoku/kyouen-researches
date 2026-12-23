@@ -1,5 +1,5 @@
 ---
-id: K3058
+id: K3059
 title: "**全 F_q 形の Frobenius trace モーメント**: M_k(q)=Σ_C|C|P_C(q)t(C)^k/(51840q⁴) は **M_k(q)=μ_k+Σ_{j=1}^4 c_{k,j}q^{-j}** (μ_k は W(E6) の Haar モーメント) で、μ_k = [1,1,2,4,10,27,83,281,1059,4400,20114] (k=0..10)。**M₁(q)=1 (全 q)**、M₂(q)=2−q⁻³、M₃(q)=4−3q⁻³+q⁻⁴、M₄(q)=10−q⁻¹+3q⁻²−15q⁻³+7q⁻⁴。係数表 k≤10 は全整数; q=2 は 36 orbit の重み付き直接計算と一致、q=2..128 の 24 q 値で恒等式検証。"
 kind: computation
 status: computed
@@ -14,7 +14,7 @@ relations:
   target: K3022
   note: "t=1+χ6; Haar モーメント ⟨t⟩=1, ⟨t²⟩=2 (K3022) を高次まで拡張"
 - type: related
-  target: K3059
+  target: K3060
   note: "形数 #forms(C)=|PGL4(q)|·|C|P_C(q)/51840 を用いた重み付き平均 (P_C は Das 公式)"
 - type: related
   target: K3021

@@ -1,5 +1,5 @@
 ---
-id: K3059
+id: K3060
 title: "**一般 q の mass 公式と zeta 型別形数**: #forms(C)=|PGL4(F_q)|·|C|P_C(q)/51840 (|PGL4(q)|=q⁶(q²−1)(q³−1)(q⁴−1)), 全 mass Σ_C|C|P_C(q)/(51840q⁴)=1, 全形数 Σ_C#forms(C)=|PGL4(F_q)|·q⁴。**q=2,3,4,5,7,8,16,32,64 の全 225 類-形数が整数**で総和が |PGL4(q)|q⁴ に一致 (q=2: 322560, q=3: 982575360, q=4: 252680601600, q=5: 18135000000000, q=7: 11129072850201600, q=8: 141551744361431040, q=16: 75243192996725784576000, …)。q=2 は 18 zeta 型で forms_by_class が f2 census と全一致 (C20: 75600, C13: 45360, C14/C15: 40320, …)。"
 kind: computation
 status: computed
@@ -16,13 +16,13 @@ relations:
   target: K3020
   note: "twist 数 (F_q-同型類数) と形数 (#forms) の区別: q=2 で前者 {1:7,...}、後者は class ごとの orbit size 和"
 - type: related
-  target: K3054
+  target: K3055
   note: "q=2 の zeta 型 (isospectral 族) ごとの形数; mass と orbit size の整合"
 - type: related
-  target: K3058
+  target: K3059
   note: "形数重み付き Frobenius trace モーメントの重み"
 - type: related
-  target: K3053
+  target: K3054
   note: "zeta 型 = Frobenius 類 C ごとの形数分布"
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/zeta_weil_polynomials.py
@@ -75,7 +75,7 @@ K3021 は q=2 の 18 類で mass_C(2)=|C|P_C(2)/51840 を Aut_F2 から数値検
   C25: 24192, C24: 23520, C7: 16800, C8: 15120, C23: 13440, C18: 11340,
   C22: 11200, C6: 1680, C21: 1120, C11: 840, C12: 840, C17: 420, C19: 420,
   C16: 28; 合計 322560) が f2_isomorphism_classes.json の `per_class.forms` と
-  18/18 一致し、各 isospectral 族の orbit size 和とも一致 (K3054)。
+  18/18 一致し、各 isospectral 族の orbit size 和とも一致 (K3055)。
 - q=2 合計 322560 = 滑らかな F2 立方形式の総数 (f2 census の 322560 forms)。
 - **twist 数と形数の区別**: q=2 の F2-同型類数は {1:7,2:8,3:1,4:1,6:1}
   (K3020) だが、形数 (orbit size 和) は class ごとに大きく異なる
