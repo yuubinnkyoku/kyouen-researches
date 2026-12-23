@@ -1,0 +1,23 @@
+/home/user/work/scripts/verify_cl_theorem.py:39: SyntaxWarning: invalid escape sequence '\{'
+  P10 CL3 mod-2: S(t) == |M\{t}| mod 2; valid y have mixed support on twins
+--- q=23 ---
+  P1: True
+  P2: True
+  P3_fibers_orbits: True
+  P3_tP_distinct: True
+  P3_tP_trace: True
+  P4_N_in_GFq: True
+  P4_N_nonsquare: True
+  P4_T: True
+  P4_twins: True
+  P5: True
+  P6_rho_constant: True
+  P6_rho_opposite: True
+  P7_formula_solutions: True
+  P8_match: True
+  P9_census: True
+  P10_CL3_mod2: True
+  P11_spot: True
+  P7_eps: {0: 1, 1: -1}  P8: {'trivial': 4, 'formula': 22, 'expected_formula': 22}  census: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+  (157.5s)
+ALL PASS

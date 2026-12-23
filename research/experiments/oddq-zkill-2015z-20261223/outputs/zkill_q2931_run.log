@@ -1,0 +1,33 @@
+--- q=29 ---
+prog q=29 sets=4096 0.3s
+prog q=29 sets=8192 1.9s
+prog q=29 sets=12288 3.8s
+prog q=29 sets=16384 6.0s
+prog q=29 sets=20480 17.7s
+prog q=29 sets=24576 32.1s
+prog q=29 sets=28672 60.9s
+q=29: S1=True S2=True S3=True S4=True(caseB=27) S6=True S8=True
+  C': killed_all=True sets=32767 single=32766 multi=1 fail=None (451.4s)
+  sigma_t: t=0:+, t=1:-T, t=2:-T, t=3:+, t=4:-T, t=5:+, t=6:+, t=7:+, t=8:+, t=9:-T, t=10:-T, t=11:+, t=12:+, t=13:-T, t=14:-T, t=15:-T, t=16:-T, t=17:+, t=18:+, t=19:-T, t=20:-T, t=21:+, t=22:+, t=23:+, t=24:+, t=25:-T, t=26:+, t=27:-T, t=28:-T
+q=29 WRITTEN
+--- q=31 ---
+prog q=31 sets=4096 1.0s
+prog q=31 sets=8192 2.7s
+prog q=31 sets=12288 7.3s
+prog q=31 sets=16384 11.3s
+prog q=31 sets=20480 16.5s
+prog q=31 sets=24576 21.3s
+prog q=31 sets=28672 36.7s
+prog q=31 sets=32768 60.0s
+prog q=31 sets=36864 83.7s
+prog q=31 sets=40960 109.9s
+prog q=31 sets=45056 140.8s
+prog q=31 sets=49152 171.7s
+prog q=31 sets=53248 297.3s
+prog q=31 sets=57344 396.1s
+prog q=31 sets=61440 498.3s
+q=31: S1=True S2=True S3=True S4=True(caseB=29) S6=True S8=True
+  C': killed_all=True sets=65535 single=65534 multi=1 fail=None (1129.9s)
+  sigma_t: t=0:-T, t=1:+, t=2:-T, t=3:+, t=4:+, t=5:+, t=6:-T, t=7:+, t=8:+, t=9:-T, t=10:-T, t=11:-T, t=12:+, t=13:+, t=14:-T, t=15:-T, t=16:-T, t=17:-T, t=18:+, t=19:+, t=20:-T, t=21:-T, t=22:-T, t=23:+, t=24:+, t=25:-T, t=26:+, t=27:+, t=28:+, t=29:-T, t=30:+
+q=31 WRITTEN
+ALL DONE
