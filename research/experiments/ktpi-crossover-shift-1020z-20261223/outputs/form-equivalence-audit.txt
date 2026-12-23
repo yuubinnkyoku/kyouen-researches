@@ -1,0 +1,12 @@
+== corpus: 477 dedup records
+== A. corpus audit by w parity (w=(kappa-n) mod 4):
+   w even:  384 records (384 with geometric arbiter), mu_1020 max dev 5.33e-13, mu_1015 max dev 5.33e-13
+   w odd:   93 records (93 with geometric arbiter), mu_1020 max dev 9.67e-14, mu_1015 max dev 9.67e-14
+   1020z-form failures (>5e-10): 0 ; 1015z-form failures: 0
+   closed-form disagreements (m1 != m2): 0
+== B. grid: kappa in {0,2,4,6}, n in 0..3, 1001 s* points
+   disagreements on k-even grid: 0 / 16016
+== C. corpus w-odd records: 93 (e.g. [(3584, 1140, 1), (766, 243, 1), (3384, 1076, 1), (566, 179, 1), (100, 31, 1)])
+== D. shift-law formula equivalence: 8 families x 4 kmod8 x 4 n
+   max |d1_1020 - d1_K3046| = 0.000e+00
+   max rel |d2_1020 - delta2_K3046| = 1.159e-15
