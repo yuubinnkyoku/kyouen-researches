@@ -1,6 +1,6 @@
 # claim (1330z): class-9463 battery — u62-band viable_rank 154 = 9463@62
-from-scratch 62-key STOP_AT_WIN battery STAKED (adoption unchanged,
-verdicts not consumed)
+from-scratch 62-key STOP_AT_WIN battery CLOSED at terminal 5/62 (WIN child 323909
+dual-service 9463+13080; adoption unchanged, verdicts not consumed)
 
 - **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
 - **Verdicts are NOT consumed.** All measurements are adoption-pending
@@ -39,3 +39,19 @@ verdicts not consumed)
   instances should not duplicate.** In-flight batteries
   4508/4933/6126/6536/6538/7118/7626/7710/7869/9244/9303/9355 were not
   touched.
+
+## Closure addendum (1330z)
+
+- STOP_AT_WIN terminal 5/62 at 14:23:51Z: WIN child 323909 (gate
+  b1-b4 WIN node-exact 15,320,492 @30M after pp1-4 INDET @15M, third
+  A/B pair-identical WIN 18,655,895, legal 92). First WIN witness for
+  both 9463 and 13080.
+- 4 LOSS(2) keys @15M: 274315, 252065, 268836, 162812 (all gate 4/4
+  node-exact, third A/B pair-identical, clean).
+- costchild-verdict-9463.csv 5 rows 0 mismatches; fixed audit 4 PASS +
+  323909 WIN-gate-row/WIN-third-row flags only (8910 closure
+  convention); k18cal START+END brackets pass.
+- In-flight 199265 / 323864 lost to the ~14:31Z env reset without
+  done markers; not in the closure, resume-safe.
+- **11x11 empty board: UNKNOWN. Verdicts NOT consumed.** WIN/LOSS
+  adjudication is the chain owner's alone.

@@ -1,48 +1,81 @@
-# 3×m・q=4 m=52 掃引（列挙閉包・2語エンジン単独）— 2026-12-18 fast lane（進行中）
+# 3×m・q=4 m=52 掃引（列挙閉包・2語エンジン単独）— P(52) established (witness-free)
 
-**STATUS: IN PROGRESS**（本READMEは進捗退避用の中間版である。掃引完了後に最終版で置き換える。）
+**STATUS: COMPLETE**（最終版。2026-12-18 0640z セッション〔第3次 reclaim〕の中間版 README は
+歴史として本 README の「経緯」節に統合保存した。）
 
 単一オーナー宣言: research/log/2026-12-13-three-row-q4-m32plus-takeover-0625z.md（m≥32 掃引レーンの
 継続実行）。本キットは m51plus キットの残課題「不確定幅 52..68」のうち m=52 を完了する。
 意味論は K1183 と同一: P(m) ⟺ 3×m の全極大安全配置がちょうど 9 石（= 満容量 (3,3,3)）。
 
-先行claim chain（すべて出版なし・12-16）: 原claim 0455z（a6a7f26f・05:51:46Z）→
-第1次 reclaim 0738z（8769796・08:34:34Z）→ 第2次 reclaim 1300z（2ae3917f・13:05:49Z）→
-**第3次 reclaim 本セッション**（research/log/2026-12-18-three-row-q4-m52-reclaim3-claim-0640z.md・
-commit 9432bbd7・claim-before-measure・第2次reclaimから沈黙41時間30分超のorphan判定を開示）。
+## 最終判定（agg_m33plus.py 52・agg_52.json）
 
-## インシデントの開示（環境リセット1回・測定やり直し）
+**WITNESS-FREE (P(52) established: family 9/9 zero, fast 13/13 zero via two-word engine,
+lemma 41/41 killed)**
 
-- 第1回の掃引（06:37:36Z起動）は family 24チャンク完了・fast 12/13プロファイル完了
-  （重量3プロファイル含む・すべて count=0）まで進行した時点で、~07:35Z の実行環境リセットにより
-  ローカル作業ディレクトリを全喪失した。出版済みのものは claim commit 9432bbd7 のみ。
-- 治具は出版 m51plus キットから再取得済みであったため、sha256 再照合（8/8 一致）・較正再実施
-  （selftest m=8 defTotal 11,542・fastMismatch 0・m=23 Y=0 陽性対照 witness 石集合一致）の上、
-  07:37:45Z に掃引をやり直した。family 24チャンクの値は第1回実行と完全一致
-  （リセット越え決定性）。fast 段は本進捗pushの時点で実行中。
-- 以後の進捗は本キット output/raw/ に逐次退避する（第2のリセットに対する保険・1600z レーンの
-  「進捗pushは頻繁に」教訓）。
+- family: 3Y × 8チャンク（C(52,3)=22,100・bounds 8×2,762+末尾2,764）。
+  各 (m,Y) configs 総和 488,410,000 = 22,100²（exactly-once 分割完全性機械検査 PASS）・
+  safe 433,118,600（3Y 同一・行鏡映対称性と整合）・deep 全24チャンク 0・a0/a1/a2 全 0。
+- fast: 13プロファイル（profiles13.txt 同一順序で dx52_x.jsonl に組立・機械検査 PASS）・
+  全 count=0。重量3プロファイルの wall ms は (3,2,2)=1,966,482・(2,3,2)=1,489,983・
+  (2,2,3)=1,973,625（本環境は cgroup 1コアクォータ・2ワーカープール併走込みの wall 値）。
+- closure: closure_check.py check 52 → verdict closed・lemma_killed_at_m=41・
+  lemma_not_killed=0（41補題の算術キル・def_profiles 63 = family 9 + fast 13 + lemma 41）。
+- 独立交叉検査（agg とは別経路の xcheck_m52.py）: X1 family（タイリング exactly-once・
+  configs 和・witness 計数・3Y safe 同一性）・X2 fast 13行順序・X4 temp 13点個別検証・
+  X3 closure ledger、**XCHECK ALL PASS**。
 
-## 治具（出版系譜と byte-identical・sha256 は最終MANIFESTでpin予定）
+## 経緯（claim chain 4世代・2セッション・環境リセット2回）
+
+1. **先行claim chain（すべて出版なし）**: 原claim 0455z（a6a7f26f・2026-12-16T05:51:46Z）→
+   第1次 reclaim 0738z（8769796・08:34:34Z）→ 第2次 reclaim 1300z（2ae3917f・13:05:49Z）→
+   第3次 reclaim 0640z（9432bbd7・2026-12-18T06:36Z）。
+2. **第3次セッション（2026-12-18 0640z・本キットの作成者）**: 掃引を2回実行。
+   第1回（06:37:36Z起動）は family 24チャンク完了・fast 12/13完了（全 count=0）の時点で
+   ~07:35Z の実行環境リセットによりローカル全喪失。治具 sha256 再照合（8/8）・較正再実施の上
+   07:37:45Z に再実行し、family 24チャンク（全 a0/a1/a2=0・deep=0）と fast 3プロファイル
+   （3,2,2: count=0 ms=1,926,021・2,2,3: count=0 ms=1,918,434・3,2,1: count=0 ms=113,878）を
+   進捗push（5053f2c3・07:41:18Z / fb037fea・08:15:29Z）した後、沈黙（出版なし・最終判定なし）。
+3. **第4次 reclaim 本セッション（1303z・2026-12-23）**: claim-before-measure
+   （research/log/2026-12-23-three-row-q4-m52-reclaim4-claim-1303z.md・commit 5a92a4d3・
+   13:26Z・第3次の最終進捗pushから沈黙125時間超の orphan 判定を claim 文書で開示）。
+   **第3次の部分結果は採用せず全体を最初から再測定**した:
+   - 治具: m52plus キット scripts/（= m51plus 出版系譜と byte-identical）を GitHub から再取得し
+     sha256 を m51plus MANIFEST と照合（8/8 一致: wsearch34x.js 65b42b61…/dx34x.js f9e37768…/
+     sat.js fcc0cfd8…/closure_check.py 03b35a51…/profiles13.txt 9e595dfe…/agg_m33plus.py 6ee548e4…/
+     calx_m23_Y0.out 203ab999…）。
+   - 較正（測定前）: dx34x selftest m=8（defTotal 11,542・fastMismatch 0・出版値一致）+
+     wsearch34x m=23 Y=0 陽性対照（configs 3,136,441・safe 2,352,504・deep 2,352,504・a2=2・
+     witness 石集合2件が m51plus 出版 control と完全一致）。
+   - 第1回掃引（sweep52.sh・setsid・resumable・13:26:58Z起動）: family 24チャンク完了
+     13:29:05Z（**第3次の退避raw 24点と全計数フィールドが完全一致**・第3の独立実行による
+     決定性確認）・fast 重量2プロファイル完了 14:01:52Z/14:01:59Z（count=0・第3次の値と一致）・
+     軽量7プロファイル完了まで進行した時点で、~14:16Z の実行環境リセットによりローカル喪失。
+     出版済み進捗（family 24 raw・fast 3 temp・driver log: 進捗push 1a690716/f4be329a/bf21e547）
+     から復旧: 治具 sha256 再照合 7/7・較正再実施（selftest・陽性対照とも再PASS）の上
+     14:21:29Z に掃引を再開（resumable: family 24チャンク + fast 3プロファイルは検証済み
+     skip・残り10プロファイルを再測定）。
+   - 第2回掃引完了 14:46:20Z: fast 13/13（全 count=0）・closure 41/41 killed・
+     agg_m33plus.py 52 verdict **WITNESS-FREE (P(52) established)**。
+   - driver_52.log は両セッション・両リセットの全履歴を含む（13:26:58Z start →
+     14:04:00Z まで第1回 → 14:21:29Z 再start（リセット_gap）→ 14:46:20Z done）。
+4. **第3次との計数一致**: family 24チャンク全計数一致（第1回掃引で確認済み）・
+   fast 3プロファイル（3,2,2/2,2,3/3,2,1）count=0 一致。第3次が未実施だった
+   2,3,2（重量）・軽量9プロファイル・closure・agg は本セッションが初めて完走させた。
+   従って P(52) は family 層については第3次第2回と本セッションの2実行一致・
+   fast 層は重量3プロファイルについて2実行一致（残り10プロファイルは単一実行）。
+
+## 治具（出版系譜と byte-identical・sha256 は MANIFEST で pin）
 
 - wsearch34x.js / dx34x.js / sat.js / closure_check.py / profiles13.txt / agg_m33plus.py /
-  sweep51.sh: m51plus 出版キットから GitHub 経由で再取得し sha256 を出版 MANIFEST と照合
-  （8/8 一致）。agg_m33plus.py は引数 52 でそのまま動作。
-- 本キットの scripts/ には sweep51.sh の M=52・ワークディレクトリ適応版 **sweep52.sh**
-  （コマンド列同一）を同梱する。
-
-## 進捗（この中間版READMEの時点）
-
-- family 24チャンク完了 07:37:53Z-07:39:41Z（全チャンク a0/a1/a2=0・deep=0・
-  各 (m,Y) configs 総和 488,410,000 = C(52,3)² = 22,100²・safe 433,118,600 が 3Y 同一）。
-- fast 13プロファイル実行中（重量3プロファイル (3,2,2)/(2,3,2)/(2,2,3) が支配・
-  第1回実行の値は 3,2,2: ms=1,894,330・2,2,3: ms=1,882,101・いずれも count=0）。
+  sweep52.sh（sweep51.sh の M=52 適応版・コマンド列同一・resumable・2ワーカープール）+
+  xcheck_m52.py（本セッションの独立交叉検査器・agg とは別経路）。
+  いずれも m51plus 出版キット系譜（sha256 は m51plus MANIFEST と照合済み）。
 
 ## 規約
 
 - witness-free 判定は列挙閉包による有限機械証明（台帳検査方式・K1183 の解釈規約と同一）。
-- P は単調でないため P(52) は未掃引幅での witness 復活を否定しない。
-- 11×11 空盤は UNKNOWN（不変）。verdicts 不消約。check.py/build.py 未実行（repo checkout なし・
-  慣例開示）。PC 到達不可（scheduled task 実行）。
+- P は単調でないため P(52) は未掃引幅（53..68）での witness 復活を否定しない。
+- 11×11 空盤は UNKNOWN（不変）。verdicts 不消約。check.py/build.py 未実行
+  （repo checkout なし・慣例開示）。PC 到達不可（scheduled task 実行）。
 
 Generated by Mistral Vibe.
