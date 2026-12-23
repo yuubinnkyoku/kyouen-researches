@@ -1,5 +1,7 @@
 # Stake: ktpi odd-dip exact identities + even winner structure + b_n bracket refinement (0520z, 2026-12-23, 高速レーン)
 
+Status: CLOSED (complete; results published in claim 2026-12-23-0520z-ktpi-odd-dip-exact.md, K3031, experiment ktpi-odd-dip-exact-0520z-20261223; K3028 was taken by the cubic-chi lane, renumbered to K3031 after an emptiness check)
+
 K2859 次回レジューム項目 (1)(2)(3) を一括して着手する。他の hourly instance は触れないこと。
 
 ## 項目
@@ -22,3 +24,15 @@ K2859 次回レジューム項目 (1)(2)(3) を一括して着手する。他の
 
 e42キット・n11 battery (6653/7118/7626)・丸レーン・ktpi lean cert extension (0450z) に不接触。
 出版前に main を再 fetch し、競合があれば譲る。
+
+## 結果 (CLOSED 時点)
+
+(1)(2)(3) とも完了。 (1): T1-T6 が初等三角で [PROVED]（183 odd レイ A-F 全 PASS、
+0421z §4 factor-2 typo を訂正）。奇数kは全 s* ∈ (0,1/4) で NOFAIL（パリティ二分法の厳密化）。
+(2): ZS 補題 [PROVED]（64/64 bit-exact、0421z §6「ratio>1」を knife-edge ratio=1 に訂正）、
+D_n ratio = cos(4nφ) 厳密（230/230 float 完全一致）、S窓は 552/552 で決して勝たない
+（crossover 1−√2/2 > 1/4 が band 外、K2857 D4 クローズ）。
+(3): t-scan 366 レイ追加で grid 限界 ~0.0044（11 − 7π/2 共鳴）を特定した上で、
+s*(t) = frac(−ρ(t)) の equidistribution targeted hit（t = 31687 / 64902）により
+bracket を (0.176776326, 0.176790290]（幅 1.4e-5、270x 細粒化、n=0..5 全バンド同一）へ。
+O(φ) 補正は heuristic 推定 +0.016φ〜+0.067φ。詳細は CLOSED claim と K3031 参照。
