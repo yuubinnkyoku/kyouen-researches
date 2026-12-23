@@ -11,4 +11,4 @@ E[tX] coeffs:
 variance coeffs: {'lines27': ['2', '-1', '1', '-2', '3', '0', '0', '0', '0'], 'doublesix36': ['2', '-4', '3', '-1', '1', '0', '0', '0', '0'], 'tritangent45': ['2', '-2', '4', '-4', '1', '0', '0', '0', '0'], 'sixers72': ['4', '-8', '10', '-16', '21', '2', '0', '0', '-1']}
 covariance(t,X): {'lines27': ['1', '0', '0', '-1', '1'], 'doublesix36': ['0', '0', '0', '0', '2'], 'tritangent45': ['0', '0', '0', '-1', '2'], 'sixers72': ['1', '-1', '1', '-1', '2']}
 mismatches: 0 q2: 0 mean_ok: True
-checks: {'coefficient_formula_matches_direct_24q': True, 'q2_orbit_weighted_matches': True, 'closed_forms_for_means': True, 'haar_means_all_1': True, 'haar_second_moments_3_3_5_3': True, 'haar_trace_cross_2_1_2_1': True, 'variance_identity_direct': True}
+checks: {'coefficient_formula_matches_direct_24q': True, 'q2_orbit_weighted_matches': True, 'closed_forms_for_means': True, 'haar_means_all_1': True, 'haar_second_moments_3_3_5_3': True, 'haar_trace_cross_2_1_2_1': True, 'das_coefficients_are_signed_irreducibles': True, 'uniform_over_iso_classes_q2_values': True, 'variance_identity_direct': True}

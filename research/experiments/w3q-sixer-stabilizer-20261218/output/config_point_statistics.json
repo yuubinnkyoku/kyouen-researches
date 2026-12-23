@@ -2,10 +2,12 @@
  "checks": {
   "closed_forms_for_means": true,
   "coefficient_formula_matches_direct_24q": true,
+  "das_coefficients_are_signed_irreducibles": true,
   "haar_means_all_1": true,
   "haar_second_moments_3_3_5_3": true,
   "haar_trace_cross_2_1_2_1": true,
   "q2_orbit_weighted_matches": true,
+  "uniform_over_iso_classes_q2_values": true,
   "variance_identity_direct": true
  },
  "closed_means": {
@@ -42,6 +44,61 @@
    "0",
    "-1",
    "2"
+  ]
+ },
+ "das_coefficient_decompositions": {
+  "a1_q3": [
+   {
+    "degree": 15,
+    "multiplicity": -1,
+    "row": 8
+   }
+  ],
+  "a2_q2": [
+   {
+    "degree": 81,
+    "multiplicity": 1,
+    "row": 23
+   }
+  ],
+  "a3_q1": [
+   {
+    "degree": 15,
+    "multiplicity": -1,
+    "row": 6
+   },
+   {
+    "degree": 80,
+    "multiplicity": -1,
+    "row": 21
+   },
+   {
+    "degree": 90,
+    "multiplicity": -1,
+    "row": 24
+   }
+  ],
+  "a4_q0": [
+   {
+    "degree": 10,
+    "multiplicity": 1,
+    "row": 4
+   },
+   {
+    "degree": 30,
+    "multiplicity": 1,
+    "row": 14
+   },
+   {
+    "degree": 30,
+    "multiplicity": 1,
+    "row": 15
+   },
+   {
+    "degree": 80,
+    "multiplicity": 1,
+    "row": 21
+   }
   ]
  },
  "formula": "E[X_S] = sum_C |C| P_C(q) pi_S(C) / (51840 q^4) = sum_{j=0}^4 c_j q^-j",
@@ -288,6 +345,12 @@
   }
  },
  "title": "Arithmetic statistics of configuration point counts over all F_q cubic surfaces",
+ "uniform_over_iso_class_means_q2": {
+  "doublesix36": "13/9",
+  "lines27": "16/9",
+  "sixers72": "11/6",
+  "tritangent45": "9/4"
+ },
  "variance_coeffs": {
   "doublesix36": [
    "2",

@@ -8019,7 +8019,7 @@ def gate_config_point_statistics():
 
 
 def gate_weyl_root_separation():
-    """Root cycle type vs reflection charpoly across classical Weyl groups (K3066)."""
+    """Signed / root-line cycle type vs reflection charpoly across Weyl groups (K3066)."""
     import json
     with open(os.path.join(OUT, "weyl_root_separation.json"), encoding="utf-8") as fh:
         d = json.load(fh)
@@ -8032,32 +8032,41 @@ def gate_weyl_root_separation():
          and by["B6"]["n_classes"] == 65 and by["D4"]["n_classes"] == 13
          and by["D5"]["n_classes"] == 18 and by["D6"]["n_classes"] == 37
          and all(g["order"] == g["class_sizes_sum"] for g in d["groups"])
-         and d["E6_reference"]["both_separate"] is True,
+         and d["E6_reference"]["both_separate_signed"] is True,
          [by["B4"]["order"], by["D4"]["n_classes"]])
-    gate("WEYLROOT/table_distinct_charpoly_vs_rootct",
-         (by["A4"]["n_distinct_charpoly"], by["A4"]["n_distinct_root_cycle_type"]) == (7, 7)
-         and (by["A5"]["n_distinct_charpoly"], by["A5"]["n_distinct_root_cycle_type"]) == (11, 9)
-         and (by["B4"]["n_distinct_charpoly"], by["B4"]["n_distinct_root_cycle_type"]) == (14, 12)
-         and (by["B5"]["n_distinct_charpoly"], by["B5"]["n_distinct_root_cycle_type"]) == (24, 18)
-         and (by["B6"]["n_distinct_charpoly"], by["B6"]["n_distinct_root_cycle_type"]) == (40, 35)
-         and (by["D4"]["n_distinct_charpoly"], by["D4"]["n_distinct_root_cycle_type"]) == (9, 5)
-         and (by["D5"]["n_distinct_charpoly"], by["D5"]["n_distinct_root_cycle_type"]) == (16, 14)
-         and (by["D6"]["n_distinct_charpoly"], by["D6"]["n_distinct_root_cycle_type"]) == (28, 13),
-         [(g, by[g]["n_distinct_charpoly"], by[g]["n_distinct_root_cycle_type"])
-          for g in ("A5", "D4", "D6")])
-    gate("WEYLROOT/D4_charpoly_refines_rootct_crosscut_B_D_E6_special",
-         by["D4"]["charpoly_refines_rootct"] is True
-         and by["D4"]["rootct_refines_charpoly"] is False
-         and by["A5"]["charpoly_refines_rootct"] is True
-         and by["A4"]["rootct_refines_charpoly"] is True
-         and all(by[g]["rootct_refines_charpoly"] is False
-                 and by[g]["charpoly_refines_rootct"] is False
-                 for g in ("B4", "B5", "B6", "D5", "D6"))
-         and by["D4"]["charpoly_collision_group_sizes"] == [3, 3]
-         and by["D4"]["rootct_collision_group_sizes"] == [5, 3, 2, 2],
-         [by["D4"]["charpoly_collision_group_sizes"],
-          by["D4"]["rootct_collision_group_sizes"]])
-    return {"groups": 8, "E6": "25/25/25", "D4": "13/9/5"}
+    gate("WEYLROOT/signed_and_line_rootct_table_all_8_groups",
+         (by["A4"]["n_distinct_charpoly"], by["A4"]["n_distinct_signed_root_cycle_type"],
+          by["A4"]["n_distinct_line_root_cycle_type"]) == (7, 7, 7)
+         and (by["A5"]["n_distinct_charpoly"], by["A5"]["n_distinct_signed_root_cycle_type"],
+              by["A5"]["n_distinct_line_root_cycle_type"]) == (11, 11, 9)
+         and (by["B4"]["n_distinct_charpoly"], by["B4"]["n_distinct_signed_root_cycle_type"],
+              by["B4"]["n_distinct_line_root_cycle_type"]) == (14, 17, 12)
+         and (by["B5"]["n_distinct_charpoly"], by["B5"]["n_distinct_signed_root_cycle_type"],
+              by["B5"]["n_distinct_line_root_cycle_type"]) == (24, 32, 18)
+         and (by["B6"]["n_distinct_charpoly"], by["B6"]["n_distinct_signed_root_cycle_type"],
+              by["B6"]["n_distinct_line_root_cycle_type"]) == (40, 56, 35)
+         and (by["D4"]["n_distinct_charpoly"], by["D4"]["n_distinct_signed_root_cycle_type"],
+              by["D4"]["n_distinct_line_root_cycle_type"]) == (9, 9, 5)
+         and (by["D5"]["n_distinct_charpoly"], by["D5"]["n_distinct_signed_root_cycle_type"],
+              by["D5"]["n_distinct_line_root_cycle_type"]) == (16, 18, 14)
+         and (by["D6"]["n_distinct_charpoly"], by["D6"]["n_distinct_signed_root_cycle_type"],
+              by["D6"]["n_distinct_line_root_cycle_type"]) == (28, 32, 13),
+         [(g, by[g]["n_distinct_charpoly"],
+           by[g]["n_distinct_signed_root_cycle_type"],
+           by[g]["n_distinct_line_root_cycle_type"])
+          for g in ("B4", "D4", "D6")])
+    gate("WEYLROOT/signed_refines_charpoly_line_coarser_A4_A5_D5_E6_separate",
+         all(g["signed_rootct_refines_charpoly"] for g in d["groups"])
+         and all(by[g]["line_rootct_refines_charpoly"] is False
+                 for g in ("A5", "B4", "B5", "B6", "D4", "D5", "D6"))
+         and by["D4"]["charpoly_refines_signed_rootct"] is True
+         and by["D4"]["n_distinct_signed_root_cycle_type"] == 9
+         and by["B4"]["signed_rootct_collision_group_sizes"] == [2, 2, 2]
+         and by["D5"]["n_distinct_signed_root_cycle_type"] == 18,
+         [by[g]["n_distinct_signed_root_cycle_type"] for g in
+          ("A4", "A5", "B4", "D4", "D5", "E6")] +
+         [d["E6_reference"]["n_distinct_signed_root_cycle_type"]])
+    return {"groups": 8, "E6": "25/25/24 signed/line", "D4": "13/9 signed"}
 
 
 def gate_shapes():

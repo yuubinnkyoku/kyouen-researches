@@ -37,6 +37,9 @@ def main():
     labels = sorted(pc, key=lambda c: int(c[1:]))
     sj = load("scheme_zeta_functions.json")
     rd = load("root_double_six_zeta.json")
+    ct = load("w_e6_character_table.json")
+    cv = ct["character_values"]
+    deg = ct["degrees"]
     iso = load("f2_isomorphism_classes.json")
     orbits = iso["orbits"]
 
@@ -154,6 +157,31 @@ def main():
         c = [Fraction(x) for x in results[name]["trace_cross_coeffs"]]
         cov_coeffs[name] = [str(c[i] - m[i]) for i in range(5)]
 
+    # ---- Das coefficients a_j are (+/-) irreducible characters
+    das_dec = {}
+    das_ok = True
+    for j, name in enumerate(("a1_q3", "a2_q2", "a3_q1", "a4_q0")):
+        f = {c: pc[c]["abcd"][j] for c in labels}
+        mult = []
+        for i in range(len(deg)):
+            s = sum(pc[labels[k]]["size"] * f[labels[k]] * cv[i][k]
+                    for k in range(len(labels)))
+            assert s % W == 0
+            if s // W:
+                mult.append({"row": i, "degree": deg[i], "multiplicity": s // W})
+        das_dec[name] = mult
+        for c in labels:
+            rec = sum(x["multiplicity"] * cv[x["row"]][labels.index(c)]
+                      for x in mult)
+            if rec != f[c]:
+                das_ok = False
+
+    # ---- uniform average over the 36 F2-isomorphism classes (all orbit reps equal)
+    uniform_q2 = {}
+    for name, pi in fields.items():
+        uniform_q2[name] = str(Fraction(
+            sum(pi[o["class"]] for o in orbits), len(orbits)))
+
     checks = {
         "coefficient_formula_matches_direct_24q": mismatches == [],
         "q2_orbit_weighted_matches": q2_mismatch == [],
@@ -169,6 +197,22 @@ def main():
             and results["doublesix36"]["haar_trace_cross"] == "1"
             and results["tritangent45"]["haar_trace_cross"] == "1"
             and results["sixers72"]["haar_trace_cross"] == "2"),
+        "das_coefficients_are_signed_irreducibles": (
+            das_ok
+            and das_dec["a1_q3"] == [{"row": 8, "degree": 15, "multiplicity": -1}]
+            and das_dec["a2_q2"] == [{"row": 23, "degree": 81, "multiplicity": 1}]
+            and das_dec["a3_q1"] == [
+                {"row": 6, "degree": 15, "multiplicity": -1},
+                {"row": 21, "degree": 80, "multiplicity": -1},
+                {"row": 24, "degree": 90, "multiplicity": -1}]
+            and das_dec["a4_q0"] == [
+                {"row": 4, "degree": 10, "multiplicity": 1},
+                {"row": 14, "degree": 30, "multiplicity": 1},
+                {"row": 15, "degree": 30, "multiplicity": 1},
+                {"row": 21, "degree": 80, "multiplicity": 1}]),
+        "uniform_over_iso_classes_q2_values": (
+            uniform_q2 == {"lines27": "16/9", "doublesix36": "13/9",
+                           "tritangent45": "9/4", "sixers72": "11/6"}),
         "variance_identity_direct": all(
             (E_direct({c: pi[c] ** 2 for c in labels}, q)
              - E_direct(pi, q) ** 2)
@@ -182,6 +226,8 @@ def main():
                    "sum_{j=0}^4 c_j q^-j",
         "q_values_checked": QS,
         "schemes": results,
+        "das_coefficient_decompositions": das_dec,
+        "uniform_over_iso_class_means_q2": uniform_q2,
         "variance_coeffs": var_coeffs,
         "covariance_trace_coeffs": cov_coeffs,
         "closed_means": closed_means,

@@ -1,60 +1,71 @@
 {
  "E6_reference": {
-  "both_separate": true,
+  "both_separate_signed": true,
+  "charpoly_refines_line_rootct": false,
+  "charpoly_refines_signed_rootct": true,
+  "line_rootct_refines_charpoly": false,
   "n_classes": 25,
   "n_distinct_charpoly": 25,
-  "n_distinct_root_cycle_type": 25,
+  "n_distinct_line_root_cycle_type": 24,
+  "n_distinct_signed_root_cycle_type": 25,
   "n_roots": 72,
   "name": "E6",
-  "order": 51840
+  "order": 51840,
+  "signed_rootct_refines_charpoly": true
  },
  "checks": {
-  "B4_expected_384_20": true,
-  "B5_expected_3840_36": true,
-  "B6_D6_orders": true,
-  "D4_expected_192_13": true,
-  "D5_expected_1920_18": true,
-  "E6_both_separate": true,
-  "orders_and_classes": true,
-  "root_counts": true
+  "D4_signed_rootct_equals_charpoly_9": true,
+  "E6_both_signed_separate": true,
+  "known_class_numbers": true,
+  "line_rootct_separates_A4_only": true,
+  "orders_and_class_sizes": true,
+  "root_counts": true,
+  "signed_rootct_refines_charpoly_all_8": true,
+  "signed_rootct_separates_A4_A5_D5_only_among_8": true
  },
  "groups": [
   {
    "charpoly_collision_group_sizes": [],
-   "charpoly_collisions_split_by_rootct": false,
-   "charpoly_refines_rootct": true,
+   "charpoly_refines_line_rootct": true,
+   "charpoly_refines_signed_rootct": true,
    "class_sizes_sum": 120,
+   "line_rootct_collision_group_sizes": [],
+   "line_rootct_refines_charpoly": true,
    "n_charpoly_collision_groups": 0,
    "n_classes": 7,
    "n_distinct_charpoly": 7,
-   "n_distinct_root_cycle_type": 7,
-   "n_rootct_collision_groups": 0,
+   "n_distinct_line_root_cycle_type": 7,
+   "n_distinct_signed_root_cycle_type": 7,
+   "n_line_rootct_collision_groups": 0,
    "n_roots": 20,
+   "n_signed_rootct_collision_groups": 0,
    "name": "A4",
    "order": 120,
-   "rootct_collision_group_sizes": [],
-   "rootct_collisions_split_by_charpoly": false,
-   "rootct_refines_charpoly": true
+   "signed_rootct_collision_group_sizes": [],
+   "signed_rootct_refines_charpoly": true
   },
   {
    "charpoly_collision_group_sizes": [],
-   "charpoly_collisions_split_by_rootct": false,
-   "charpoly_refines_rootct": true,
+   "charpoly_refines_line_rootct": true,
+   "charpoly_refines_signed_rootct": true,
    "class_sizes_sum": 720,
+   "line_rootct_collision_group_sizes": [
+    2,
+    2
+   ],
+   "line_rootct_refines_charpoly": false,
    "n_charpoly_collision_groups": 0,
    "n_classes": 11,
    "n_distinct_charpoly": 11,
-   "n_distinct_root_cycle_type": 9,
-   "n_rootct_collision_groups": 2,
+   "n_distinct_line_root_cycle_type": 9,
+   "n_distinct_signed_root_cycle_type": 11,
+   "n_line_rootct_collision_groups": 2,
    "n_roots": 30,
+   "n_signed_rootct_collision_groups": 0,
    "name": "A5",
    "order": 720,
-   "rootct_collision_group_sizes": [
-    2,
-    2
-   ],
-   "rootct_collisions_split_by_charpoly": true,
-   "rootct_refines_charpoly": false
+   "signed_rootct_collision_group_sizes": [],
+   "signed_rootct_refines_charpoly": true
   },
   {
    "charpoly_collision_group_sizes": [
@@ -63,29 +74,36 @@
     2,
     2
    ],
-   "charpoly_collisions_split_by_rootct": true,
-   "charpoly_refines_rootct": false,
+   "charpoly_refines_line_rootct": false,
+   "charpoly_refines_signed_rootct": false,
    "class_sizes_sum": 384,
+   "line_rootct_collision_group_sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "line_rootct_refines_charpoly": false,
    "n_charpoly_collision_groups": 4,
    "n_classes": 20,
    "n_distinct_charpoly": 14,
-   "n_distinct_root_cycle_type": 12,
-   "n_rootct_collision_groups": 8,
+   "n_distinct_line_root_cycle_type": 12,
+   "n_distinct_signed_root_cycle_type": 17,
+   "n_line_rootct_collision_groups": 8,
    "n_roots": 32,
+   "n_signed_rootct_collision_groups": 3,
    "name": "B4",
    "order": 384,
-   "rootct_collision_group_sizes": [
-    2,
-    2,
-    2,
-    2,
-    2,
+   "signed_rootct_collision_group_sizes": [
     2,
     2,
     2
    ],
-   "rootct_collisions_split_by_charpoly": true,
-   "rootct_refines_charpoly": false
+   "signed_rootct_refines_charpoly": true
   },
   {
    "charpoly_collision_group_sizes": [
@@ -98,18 +116,10 @@
     2,
     2
    ],
-   "charpoly_collisions_split_by_rootct": true,
-   "charpoly_refines_rootct": false,
+   "charpoly_refines_line_rootct": false,
+   "charpoly_refines_signed_rootct": false,
    "class_sizes_sum": 3840,
-   "n_charpoly_collision_groups": 8,
-   "n_classes": 36,
-   "n_distinct_charpoly": 24,
-   "n_distinct_root_cycle_type": 18,
-   "n_rootct_collision_groups": 18,
-   "n_roots": 50,
-   "name": "B5",
-   "order": 3840,
-   "rootct_collision_group_sizes": [
+   "line_rootct_collision_group_sizes": [
     2,
     2,
     2,
@@ -129,8 +139,24 @@
     2,
     2
    ],
-   "rootct_collisions_split_by_charpoly": true,
-   "rootct_refines_charpoly": false
+   "line_rootct_refines_charpoly": false,
+   "n_charpoly_collision_groups": 8,
+   "n_classes": 36,
+   "n_distinct_charpoly": 24,
+   "n_distinct_line_root_cycle_type": 18,
+   "n_distinct_signed_root_cycle_type": 32,
+   "n_line_rootct_collision_groups": 18,
+   "n_roots": 50,
+   "n_signed_rootct_collision_groups": 4,
+   "name": "B5",
+   "order": 3840,
+   "signed_rootct_collision_group_sizes": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "signed_rootct_refines_charpoly": true
   },
   {
    "charpoly_collision_group_sizes": [
@@ -150,18 +176,10 @@
     2,
     2
    ],
-   "charpoly_collisions_split_by_rootct": true,
-   "charpoly_refines_rootct": false,
+   "charpoly_refines_line_rootct": false,
+   "charpoly_refines_signed_rootct": false,
    "class_sizes_sum": 46080,
-   "n_charpoly_collision_groups": 15,
-   "n_classes": 65,
-   "n_distinct_charpoly": 40,
-   "n_distinct_root_cycle_type": 35,
-   "n_rootct_collision_groups": 27,
-   "n_roots": 72,
-   "name": "B6",
-   "order": 46080,
-   "rootct_collision_group_sizes": [
+   "line_rootct_collision_group_sizes": [
     4,
     3,
     2,
@@ -190,58 +208,88 @@
     2,
     2
    ],
-   "rootct_collisions_split_by_charpoly": true,
-   "rootct_refines_charpoly": false
+   "line_rootct_refines_charpoly": false,
+   "n_charpoly_collision_groups": 15,
+   "n_classes": 65,
+   "n_distinct_charpoly": 40,
+   "n_distinct_line_root_cycle_type": 35,
+   "n_distinct_signed_root_cycle_type": 56,
+   "n_line_rootct_collision_groups": 27,
+   "n_roots": 72,
+   "n_signed_rootct_collision_groups": 9,
+   "name": "B6",
+   "order": 46080,
+   "signed_rootct_collision_group_sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "signed_rootct_refines_charpoly": true
   },
   {
    "charpoly_collision_group_sizes": [
     3,
     3
    ],
-   "charpoly_collisions_split_by_rootct": false,
-   "charpoly_refines_rootct": true,
+   "charpoly_refines_line_rootct": true,
+   "charpoly_refines_signed_rootct": true,
    "class_sizes_sum": 192,
+   "line_rootct_collision_group_sizes": [
+    5,
+    3,
+    2,
+    2
+   ],
+   "line_rootct_refines_charpoly": false,
    "n_charpoly_collision_groups": 2,
    "n_classes": 13,
    "n_distinct_charpoly": 9,
-   "n_distinct_root_cycle_type": 5,
-   "n_rootct_collision_groups": 4,
+   "n_distinct_line_root_cycle_type": 5,
+   "n_distinct_signed_root_cycle_type": 9,
+   "n_line_rootct_collision_groups": 4,
    "n_roots": 24,
+   "n_signed_rootct_collision_groups": 2,
    "name": "D4",
    "order": 192,
-   "rootct_collision_group_sizes": [
-    5,
+   "signed_rootct_collision_group_sizes": [
     3,
-    2,
-    2
+    3
    ],
-   "rootct_collisions_split_by_charpoly": true,
-   "rootct_refines_charpoly": false
+   "signed_rootct_refines_charpoly": true
   },
   {
    "charpoly_collision_group_sizes": [
     2,
     2
    ],
-   "charpoly_collisions_split_by_rootct": true,
-   "charpoly_refines_rootct": false,
+   "charpoly_refines_line_rootct": false,
+   "charpoly_refines_signed_rootct": false,
    "class_sizes_sum": 1920,
+   "line_rootct_collision_group_sizes": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "line_rootct_refines_charpoly": false,
    "n_charpoly_collision_groups": 2,
    "n_classes": 18,
    "n_distinct_charpoly": 16,
-   "n_distinct_root_cycle_type": 14,
-   "n_rootct_collision_groups": 4,
+   "n_distinct_line_root_cycle_type": 14,
+   "n_distinct_signed_root_cycle_type": 18,
+   "n_line_rootct_collision_groups": 4,
    "n_roots": 40,
+   "n_signed_rootct_collision_groups": 0,
    "name": "D5",
    "order": 1920,
-   "rootct_collision_group_sizes": [
-    2,
-    2,
-    2,
-    2
-   ],
-   "rootct_collisions_split_by_charpoly": true,
-   "rootct_refines_charpoly": false
+   "signed_rootct_collision_group_sizes": [],
+   "signed_rootct_refines_charpoly": true
   },
   {
    "charpoly_collision_group_sizes": [
@@ -253,18 +301,10 @@
     2,
     2
    ],
-   "charpoly_collisions_split_by_rootct": true,
-   "charpoly_refines_rootct": false,
+   "charpoly_refines_line_rootct": false,
+   "charpoly_refines_signed_rootct": false,
    "class_sizes_sum": 23040,
-   "n_charpoly_collision_groups": 7,
-   "n_classes": 37,
-   "n_distinct_charpoly": 28,
-   "n_distinct_root_cycle_type": 13,
-   "n_rootct_collision_groups": 13,
-   "n_roots": 60,
-   "name": "D6",
-   "order": 23040,
-   "rootct_collision_group_sizes": [
+   "line_rootct_collision_group_sizes": [
     5,
     4,
     4,
@@ -279,10 +319,31 @@
     2,
     2
    ],
-   "rootct_collisions_split_by_charpoly": true,
-   "rootct_refines_charpoly": false
+   "line_rootct_refines_charpoly": false,
+   "n_charpoly_collision_groups": 7,
+   "n_classes": 37,
+   "n_distinct_charpoly": 28,
+   "n_distinct_line_root_cycle_type": 13,
+   "n_distinct_signed_root_cycle_type": 32,
+   "n_line_rootct_collision_groups": 13,
+   "n_roots": 60,
+   "n_signed_rootct_collision_groups": 4,
+   "name": "D6",
+   "order": 23040,
+   "signed_rootct_collision_group_sizes": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "signed_rootct_refines_charpoly": true
   }
  ],
- "question": "Is the root cycle type a finer class invariant than the reflection characteristic polynomial? E6: both separate 25 classes. Tests: A4,A5,B4,B5,B6,D4,D5,D6.",
- "title": "Root cycle type vs reflection characteristic polynomial across Weyl groups"
+ "invariants": {
+  "line_root_cycle_type": "cycle type on Phi/{+/-1} (antipodal pairs)",
+  "refines_meaning": "fine partition refines coarse <=> equal fine implies equal coarse",
+  "signed_root_cycle_type": "cycle type on the full root system Phi"
+ },
+ "question": "Does the signed root cycle type refine the reflection charpoly? Does it separate conjugacy classes? Compare with the coarser root-line cycle type.",
+ "title": "Signed root cycle type and root-line cycle type vs reflection characteristic polynomial across Weyl groups"
 }

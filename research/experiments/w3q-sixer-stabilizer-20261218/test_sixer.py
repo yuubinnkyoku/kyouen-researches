@@ -5290,7 +5290,7 @@ class ConfigPointStatisticsTests(unittest.TestCase):
 
 
 class WeylRootSeparationTests(unittest.TestCase):
-    """Root cycle type vs reflection charpoly across classical Weyl groups (K3066)."""
+    """Signed / root-line cycle type vs reflection charpoly across Weyl groups (K3066)."""
 
     @classmethod
     def setUpClass(cls):
@@ -5308,25 +5308,30 @@ class WeylRootSeparationTests(unittest.TestCase):
         self.assertEqual((by["D5"]["order"], by["D5"]["n_classes"]), (1920, 18))
         self.assertEqual((by["B6"]["order"], by["B6"]["n_classes"]), (46080, 65))
         self.assertEqual((by["D6"]["order"], by["D6"]["n_classes"]), (23040, 37))
-        self.assertTrue(d["E6_reference"]["both_separate"])
+        self.assertTrue(d["E6_reference"]["both_separate_signed"])
 
     def test_distinct_counts(self):
         by = {g["name"]: g for g in self.d["groups"]}
-        expected = {"A4": (7, 7), "A5": (11, 9), "B4": (14, 12), "B5": (24, 18),
-                    "B6": (40, 35), "D4": (9, 5), "D5": (16, 14), "D6": (28, 13)}
-        for name, (cp, rt) in expected.items():
+        expected = {"A4": (7, 7, 7), "A5": (11, 11, 9), "B4": (14, 17, 12),
+                    "B5": (24, 32, 18), "B6": (40, 56, 35), "D4": (9, 9, 5),
+                    "D5": (16, 18, 14), "D6": (28, 32, 13)}
+        for name, (cp, sg, ln) in expected.items():
             self.assertEqual(by[name]["n_distinct_charpoly"], cp)
-            self.assertEqual(by[name]["n_distinct_root_cycle_type"], rt)
+            self.assertEqual(by[name]["n_distinct_signed_root_cycle_type"], sg)
+            self.assertEqual(by[name]["n_distinct_line_root_cycle_type"], ln)
 
     def test_refinement_relations(self):
         by = {g["name"]: g for g in self.d["groups"]}
-        self.assertTrue(by["D4"]["charpoly_refines_rootct"])
-        self.assertFalse(by["D4"]["rootct_refines_charpoly"])
-        self.assertTrue(by["A5"]["charpoly_refines_rootct"])
-        self.assertTrue(by["A4"]["rootct_refines_charpoly"])
-        for name in ("B4", "B5", "B6", "D5", "D6"):
-            self.assertFalse(by[name]["rootct_refines_charpoly"])
-            self.assertFalse(by[name]["charpoly_refines_rootct"])
+        for g in self.d["groups"]:
+            self.assertTrue(g["signed_rootct_refines_charpoly"])
+        self.assertTrue(by["D4"]["charpoly_refines_signed_rootct"])
+        self.assertEqual(by["D4"]["n_distinct_signed_root_cycle_type"], 9)
+        self.assertEqual(by["D4"]["n_distinct_line_root_cycle_type"], 5)
+        self.assertEqual(by["D4"]["charpoly_collision_group_sizes"], [3, 3])
+        self.assertEqual(by["D4"]["signed_rootct_collision_group_sizes"], [3, 3])
+        self.assertEqual(by["D4"]["line_rootct_collision_group_sizes"], [5, 3, 2, 2])
+        for name in ("A5", "B4", "B5", "B6", "D4", "D5", "D6"):
+            self.assertFalse(by[name]["line_rootct_refines_charpoly"])
 
 
 class ArtifactTests(unittest.TestCase):

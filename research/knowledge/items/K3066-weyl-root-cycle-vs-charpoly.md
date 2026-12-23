@@ -1,109 +1,145 @@
 ---
 id: K3066
-title: "**E6 の root/sixer 分離性は他 Weyl 群では破綻**: W(A4),W(A5),W(B4),W(B5),W(B6),W(D4),W(D5),W(D6) で reflection charpoly と root cycle type を比較。classes/charpoly/rootct: A4 7/7/7; A5 11/11/9; B4 20/14/12; B5 36/24/18; B6 65/40/35; D4 13/9/5; D5 18/16/14; D6 37/28/13; E6 25/25/25。root cycle type は一般に charpoly より**粗く**、B4/B5/B6/D5/D6 では交差 (cross-cut); D4 は charpoly が rootct を細分; A4 と E6 のみ両方分離。E6 の 25/25 分離 (sixer/root zeta) は特別な有限事実。"
+title: "**signed root cycle type は reflection charpoly を細分するが分離は E6 特権ではない**: W(A4),W(A5),W(B4),W(B5),W(B6),W(D4),W(D5),W(D6) で signed root cycle type (Φ 全体) と root-line cycle type (Φ/{±}) を charpoly と比較。**signed rootct は全 8 群で charpoly を refine** (A4,A5,D4 は一致; B4,B5,B6,D5,D6 は strict)。分離は signed で A4,A5,D5,E6 が全類分離、B4 20→17, B5 36→32, B6 65→56, D4 13→9, D6 37→32 は衝突残留。**root-line ct ははるかに粗く** (A5 9, B4 12, B5 18, B6 35, D4 5, D5 14, D6 13) で charpoly と cross-cut。E6 は signed rootct = 72-sixer ct が 25/25、root-line ct = 36 ±root pair/double-six ct が 24。**訂正**: 初版 (丸 316) は canon で ± を同一視し root-line を計算していた; 丸 318 で signed/line を分離。"
 kind: computation
 status: computed
 topics: [geometry, verification]
 aliases:
-- "root cycle type is not generally finer than the reflection characteristic polynomial: table for A4,A5,B4,B5,B6,D4,D5,D6"
-- "D4: 13 classes, 9 distinct reflection charpolys, 5 distinct root cycle types; charpoly refines root cycle type"
-- "only A4 and E6 among tested groups have both the reflection charpoly and the root cycle type separating all classes"
-- "root fixed-point data does not determine the full reflection eigenvalues; it can be coarser or cross-cut"
+- "signed root cycle type refines the reflection charpoly in A4,A5,B4,B5,B6,D4,D5,D6; separates all classes in A4,A5,D5 (and E6)"
+- "root-line cycle type (Phi/{+-1}) is much coarser than signed root cycle type and cross-cuts charpoly"
+- "E6 sixer cycle type = signed root cycle type (72 roots) separates 25 classes; root-line type = double-six type (36 pairs) has 24 types"
+- "D4: 13 classes, 9 charpoly types, 9 signed root types, 5 line root types"
 relations:
 - type: extends
   target: K3064
-  note: "E6 の sixers≅roots と root cycle type 分離 (25/25) の一般 Weyl 群での位置づけ"
+  note: "E6: sixers ≅ 72 signed roots; ±root pairs ≅ 36 double sixes"
 - type: extends
   target: K3062
-  note: "E6 の 72-sixer zeta が 25 類を分離するのは root cycle type の分離に依る; 他群では破綻"
+  note: "72-sixer zeta の分離性 = signed root cycle type の分離性 (E6)"
 - type: related
   target: K3054
-  note: "E6 reflection charpoly (25 類相異) も 25/25 分離; 他群の charpoly 衝突との比較"
+  note: "E6 reflection charpoly は 25 類分離; 他群では charpoly 衝突 (Carter Lemma 27)"
 - type: related
   target: K3061
-  note: "Carter Lemma 27 の charpoly 衝突 (D4 の A3 型など) と整合; 文献照合 (muse) 参照"
+  note: "Carter Lemma 27 の charpoly 衝突 (D4 の A3 型 3 類など); D4 signed rootct も同じ 9 型"
 - type: related
-  target: K3009
-  note: "W(A_n), W(B_n), W(D_n) の rationality/class 構造 (前シリーズ) と同じ群の別不変量"
+  target: K3059
+  note: "π72(C) = #roots fixed by Frobenius = #sixers fixed; そのモーメントは K3065"
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/weyl_root_separation.py
   role: solver
-  note: "W(A4),W(A5),W(B4),W(B5),W(B6),W(D4),W(D5),W(D6) を列挙; 生成元共役の union-find で類分割; reflection charpoly (Faddeev–LeVerrier) と root cycle type を計算; refinement 判定"
+  note: "A4,A5,B4,B5,B6,D4,D5,D6 を列挙; 生成元共役 union-find; charpoly (Faddeev–LeVerrier); signed root cycle type と root-line cycle type を別々に計算"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/weyl_root_separation.json
   role: data
-  note: "groups 8 (order, n_classes, n_roots, n_distinct_charpoly, n_distinct_root_cycle_type, collision sizes, refinement flags), E6_reference, checks 8 all True"
+  note: "groups 8 (order, classes, roots, distinct charpoly/signed/line, collision sizes, refinement flags), E6_reference, checks 8 all True"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/weyl_root_separation.log
   role: log
-  note: "実行ログ: table of 8 groups + E6; checks all True"
+  note: "実行ログ: corrected table (signed/line); checks all True"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
   role: verifier
-  note: "WEYLROOT/* ゲート (追加予定)"
+  note: "WEYLROOT/* ゲート (signed/line 修正版)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/opencode_scheme_muse_answer.md
+  role: verifier
+  note: "muse round 3 review: canon 欠陥 (signed vs line) の指摘と corrected table; F4 (25/17/18/12), G2 (6/5/5/5) の追加計算"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_ds_verify_20261224.md
   role: source
   note: "deepseek 独立検証 brief (round 3; 結果追記)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/opencode_round3_muse_answer.md
+  role: verifier
+  note: "muse round 3 review: canon 欠陥 (signed vs line) の指摘, corrected table, F4/G2 追加計算, Carter Lemma 27 の D4 解釈"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_muse_round3_20261224.md
+  role: source
+  note: "muse round 3 brief"
 ---
 
 ## 設定
 
 E6 では (i) reflection charpoly χ_C が 25 類を分離 (K3054)、(ii) 72 roots の cycle type
-(= sixer cycle type) も 25 類を分離 (K3062/K3064)。では **root cycle type は一般に
-charpoly より細かい不変量か?** を古典的 Weyl 群で test する。
+は 72-sixer cycle type に一致し 25 類を分離 (K3062/K3064)。では **root cycle type は
+一般に charpoly より細かい不変量か?** を古典的 Weyl 群で test する。
 
-- W(B_n): 符号付き置換 g(e_i)=s_i e_{perm(i)} (全 2^n n! 元); reflection rep は n 次元
+**重要な区別** (muse の批判で判明; 初版の誤り):
+
+- **signed root cycle type**: 全 root 系 Φ 上の cycle type (α と −α を別物として扱う)。
+  E6 の 72 sixers は 72 signed roots に対応 (K3064) ので、E6 sixer との比較はこちら。
+- **root-line cycle type**: Φ/{±1} (反対称ペア) 上の cycle type。符号の情報を忘れるため
+  一般にはるかに粗い。E6 では 36 ±root pairs = 36 double sixes (K3064) に対応。
+
+対象群:
+- W(B_n): 符号付き置換 g(e_i)=s_i e_{perm(i)} (2^n n! 元); reflection rep は n 次元
   signed permutation matrix; roots は ±e_i, ±e_i±e_j (2n² 個)。
-- W(D_n): 符号の積 +1 の部分群 (2^{n−1} n! 元); roots は ±e_i±e_j (2n(n−1) 個)。
+- W(D_n): 符号の積 +1 の部分群 (2^{n−1}n! 元); roots は ±e_i±e_j (2n(n−1) 個)。
 - W(A_{n−1})≅S_n: roots は ±(e_i−e_j) (n(n−1) 個); reflection rep は permutation rep
   から自明を引いたもの。
-- 類分割: 生成元による共役の union-find (群の全元を列挙; 位数・類数は既知の値と一致)。
-- charpoly: signed permutation matrix / permutation matrix ÷(x−1) を Faddeev–LeVerrier
-  で厳密計算。root cycle type: root 集合への作用の cycle 分解 (±v を同一視する正規化)。
+- 類分割: 生成元共役の union-find (全元列挙; 位数・類数は既知の値と一致)。
+- charpoly: Faddeev–LeVerrier で厳密計算。
 
-## 結果 (weyl_root_separation.py)
+## 結果 (weyl_root_separation.py; 修正版)
 
-| group | order | classes | roots | #distinct charpoly | #distinct root cycle type | 関係 |
-|---|---:|---:|---:|---:|---:|---|
-| A4 (=S5) | 120 | 7 | 20 | 7 | 7 | 両方分離 |
-| A5 (=S6) | 720 | 11 | 30 | 11 | 9 | charpoly が分離; rootct は 2+2 衝突 (coarser) |
-| B4 | 384 | 20 | 32 | 14 | 12 | cross-cut |
-| B5 | 3840 | 36 | 50 | 24 | 18 | cross-cut |
-| B6 | 46080 | 65 | 72 | 40 | 35 | cross-cut |
-| D4 | 192 | 13 | 24 | 9 | 5 | charpoly が rootct を細分 (rootct は coarser) |
-| D5 | 1920 | 18 | 40 | 16 | 14 | cross-cut |
-| D6 | 23040 | 37 | 60 | 28 | 13 | cross-cut |
-| **E6** | 51840 | 25 | 72 | **25** | **25** | 両方分離 (K3054/K3062/K3064) |
+| group | order | classes | roots | charpoly | **signed rootct** | root-line ct | 関係 (signed / line) |
+|---|---:|---:|---:|---:|---:|---:|---|
+| A4 (=S5) | 120 | 7 | 20 | 7 | **7** | 7 | equal / equal |
+| A5 (=S6) | 720 | 11 | 30 | 11 | **11** | 9 | equal / line coarser (coll [2,2]) |
+| B4 | 384 | 20 | 32 | 14 | **17** | 12 | signed strict refines cp / line cross-cut |
+| B5 | 3840 | 36 | 50 | 24 | **32** | 18 | signed strict refines cp / line cross-cut |
+| B6 | 46080 | 65 | 72 | 40 | **56** | 35 | signed strict refines cp / line cross-cut |
+| D4 | 192 | 13 | 24 | 9 | **9** | 5 | equal / line coarser |
+| D5 | 1920 | 18 | 40 | 16 | **18** | 14 | signed strict refines cp / line coarser |
+| D6 | 23040 | 37 | 60 | 28 | **32** | 13 | signed strict refines cp / line cross-cut |
+| **E6** | 51840 | 25 | 72 | **25** | **25** | 24 | both separate (signed=sixers; line=double sixes) |
 
-- **root cycle type は charpoly の細分ではない**: `rootct_refines_charpoly` が True なのは
-  A4 のみ (E6 は両方分離)。B4/B5/B6/D5/D6 では 2 つの partition が交差 (cross-cut):
-  すなわち charpoly 衝突の一部は rootct で分かれ、rootct 衝突の一部は charpoly で分かれる。
-- D4: 13 類 → charpoly 9 型 (衝突群サイズ [3,3])、rootct 5 型 (衝突群サイズ [5,3,2,2])。
-  charpoly の 2 つの 3 類衝突は rootct で分離されない (charpoly が rootct を細分)。
-  Carter Lemma 27 の「同じ Carter diagram の複数類が同じ charpoly を持つ」と整合
-  (D4 の A3 型 3 類など; muse レビュー参照)。
-- A5: 11 類すべて charpoly で分離 (S6 の cycle type が permutation rep charpoly に
-  反映される); rootct は 9 型 (2+2 衝突) で coarser。
-- B4: charpoly 衝突群 [3,3,2,2] (4 群), rootct 衝突群 [2×8] (8 群); 両者は交差。
-- B5: charpoly [3,3,3,3,2,2,2,2]; rootct [2×18]。
-- B6: charpoly [5,4,3,3,3,3,3,2,2,2,2,2,2,2,2]; rootct [4,3,2×25]。
-- **結論**: root 固定点数 (の全 power) は eigenvalue-1 の重複度を読むが全固有値は
-  読まないため、一般には charpoly より弱い/独立な情報しか与えない。E6 で
-  root/sixer cycle type が 25 類を完全分離するのは **E6 に固有の特別な有限事実**
-  (reflection charpoly の分離 K3054 と合わせて)。他群へ「root 分離」を一般化できない。
+- **signed rootct は全 8 群で charpoly を refine** (`signed_rootct_refines_charpoly` =
+  True 8/8): signed rootct が等しい ⇒ charpoly が等しい。A4,A5,D4 では partition が一致
+  (signed rootct=charpoly); B4,B5,B6,D5,D6 では strict refinement (signed の方が細かい)。
+- **分離性 (signed rootct)**: A4(7/7), A5(11/11), D5(18/18), E6(25/25) が全類分離。
+  残りは衝突残留: B4 20→17 (signed 衝突 [2,2,2]), B5 36→32 ([2,2,2,2]),
+  B6 65→56 ([2×9]), D4 13→9 ([3,3]), D6 37→32 ([3,2,2,2])。
+  したがって「signed rootct が分離するのは E6 だけ」ではない (A4,A5,D5 も)。
+- **root-line ct は一般に粗い**: A5 11→9 ([2,2]), B4 20→12 ([2×8]), B5 36→18 ([2×18]),
+  B6 65→35, D4 13→5 ([5,3,2,2]), D5 18→14 ([2×4]), D6 37→13 ([5,4,4,4,4,2×8])。
+  B4,B5,B6,D6 では charpoly と cross-cut (どちらも他方を refine しない);
+  A5,D4 では charpoly が line rootct を細分 (逆は false)。
+- **D4**: charpoly 9 型 (衝突群 [3,3])、signed rootct も 9 型 (同じ [3,3])。2 つの
+  charpoly 3 類衝突は signed rootct でも分離されない (Carter Lemma 27 の A3 型
+  3 類は signed root の固定点数でも見えない)。root-line ct は 5 型まで潰れる。
+- **E6 の位置づけ**: signed rootct (=72-sixer cycle type) と charpoly がともに
+  25 類を分離する。signed rootct は charpoly を refine する一般傾向の上で、
+  たまたま 25 類すべてを分離する (A5,D5 でも分離するが E6 の sixer 解釈が特別)。
+  一方 line rootct は 24 型 (double-six zeta) で、これは ±root pair の作用である。
+
+### 文献・追加群 (muse subagent の計算; lead 未再実行)
+
+- **F4** (W(F4), |W|=1152, 48 roots, 25 classes): charpoly 17 型 (衝突 [2×8]),
+  **signed rootct 18 型 ([2×7])**, line rootct 12 型; signed は charpoly を strict refine、
+  分離せず (18<25)。
+- **G2** (D12, 6 classes, 12 roots): charpoly 5 型, signed rootct 5 型, line rootct 5 型;
+  2 つの reflection 類が両方で衝突 (charpoly (x−1)(x+1); signed type 2⁵1²)。
+- Carter (1972) Lemma 27: 同じ Carter diagram が複数類を許す (D4 の A3 型 3 類、
+  E8 の A7 型 2 類) → charpoly 衝突は古典群で generic。E7/E8 は未計算 (位数大)。
+
+## 訂正履歴
+
+- **初版 (丸 316)**: `action_signed` が `canon(gv)` で ± を同一視し、signed root では
+  なく **root-line** cycle type を計算していた (さらに写像が非全単射のまま orb_type に
+  渡る)。出力の distinct 数・refinement は root-line のもの。そのため「rootct は
+  charpoly より粗い/交差」と結論していたが、これは **root-line** についてのみ正しい。
+- **修正版 (丸 318)**: signed (Φ 全体) と line (Φ/{±}) を別実装で計算。signed は
+  charpoly を常に refine することが判明 (上表)。muse の指摘 (canon 欠陥) と
+  独立再計算に基づく。E6 の K3062/K3064 はもともと signed root (canon なし) を
+  使っていたので影響なし。
 
 ## 検証
 
-- ゲート `WEYLROOT/*` (run.py)、テスト `WeylRootSeparationTests`。
-- 位数・類数・root 数・和 = 群位数 を check (B4 384/20, B5 3840/36, D4 192/13,
-  D5 1920/18, B6 46080/65, D6 23040/37, A4 120/7, A5 720/11; 既知の値と一致)。
-- opencode deepseek-v4.1-flash-free の独立再計算 (brief:
-  `opencode_brief_ds_verify_20261224.md`; 結果追記)。
-- opencode muse の文献・理論レビュー (結果追記)。
+- ゲート `WEYLROOT/*` (修正版)、テスト `WeylRootSeparationTests`。
+- 位数・類数・root 数・和 = 群位数; 既知の類数 (B4 20, B5 36, D4 13, D5 18, B6 65,
+  D6 37, A4 7, A5 11) と一致。
+- opencode muse の独立計算 (corrected table; F4/G2 込み) と 8 群すべて一致。
+- opencode deepseek の独立再計算 (結果追記; 初版の bug も検出)。
 
 ## 限界
 
-- 対象は A4,A5,B4,B5,B6,D4,D5,D6 + E6 (参照)。**W(F4), W(G2), W(E7), W(E8) は未計算**
-  (E7/E8 は class 数 60/112; 別途 Carter 表や GAP が必要)。
-- 群の類分割は生成元共役の union-find (全元列挙) による有限計算; charpoly は
-  reflection rep のもので、root cycle type は root 集合 (正負込み) のもの。
-- 文献的既知性は muse のレビュー待ち; Carter Lemma 27 との exact 対応 (どの衝突群が
-  どの diagram か) は本項目では未同定。
-- E6 の C ラベルと charpoly は K3036/K3054 の再構成表に依存。
+- 対象は A4,A5,B4,B5,B6,D4,D5,D6 + E6 (F4,G2 は muse 計算のみ; E7/E8 未計算)。
+- 「signed rootct ⇒ charpoly」は全 8 群 + F4/G2 の有限観測; 一般の Weyl 群での定理は
+  未証明 (muse は conjecture として提示)。
+- 群の類分割は生成元共役 union-find; charpoly/root 作用は有限計算。
+- E7/E8 の Carter 類 (60/112 類) は別途 GAP/表が必要。
