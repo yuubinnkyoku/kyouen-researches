@@ -1,0 +1,4 @@
+rank 25 SNF last 2 ranks mod p {2: 24, 3: 25, 5: 25, 7: 25}
+R same as subset True inspan 11
+e2 parity 1 2e2 parity 0
+checks: {'rank_25_snf_1_24_2': True, 'ranks_mod_2_24_others_25': True, 'same_mod2_relation_R_as_subset': True, 'same_in_basic_span_11': True, 'e2_is_2torsion_generator_with_2e2_in_L': True}

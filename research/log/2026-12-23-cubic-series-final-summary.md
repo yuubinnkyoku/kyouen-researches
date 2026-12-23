@@ -453,3 +453,14 @@ trace モーメントの文献照合、twist/H¹。
   basic 7-dim span に入るのは 120 中 11 個のみ (k=1 の 10 basic + lines27 k=2
   = pairs351)。
 - 検証: **884 ゲート 0 失敗 / 561 テスト OK**; K3100 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 26 / 丸 372–374): multiset schemes と index-2 格子
+
+詳細: `research/log/2026-12-24-multiset-scheme-lattice.md`。
+
+- K3101: 120 multiset characters も **rank25, SNF [1²⁴,2]**; 唯一の mod2 relation は
+  subset schemes と同一の R (17 irreps); basic span 11 個も同一。両者同じ格子
+  L={v: Σ_{i∈R}v_i≡0 mod2}; e_2 (6次元既約) が 2-torsion generator。
+- 検証: **887 ゲート 0 失敗 / 564 テスト OK**; K3101 validation エラー 0。

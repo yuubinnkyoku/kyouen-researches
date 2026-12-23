@@ -1,0 +1,114 @@
+{
+ "checks": {
+  "e2_is_2torsion_generator_with_2e2_in_L": true,
+  "rank_25_snf_1_24_2": true,
+  "ranks_mod_2_24_others_25": true,
+  "same_in_basic_span_11": true,
+  "same_mod2_relation_R_as_subset": true
+ },
+ "in_basic_span": [
+  [
+   "lines27",
+   1
+  ],
+  [
+   "lines27",
+   2
+  ],
+  [
+   "ds36",
+   1
+  ],
+  [
+   "tri45",
+   1
+  ],
+  [
+   "sixers72",
+   1
+  ],
+  [
+   "int135",
+   1
+  ],
+  [
+   "skew216",
+   1
+  ],
+  [
+   "pairs351",
+   1
+  ],
+  [
+   "flags135",
+   1
+  ],
+  [
+   "sixerline432",
+   1
+  ],
+  [
+   "dsline432",
+   1
+  ]
+ ],
+ "index": 2,
+ "lattice_description": "L={v in Z^25: sum_{i in R} v_i ==0 mod 2}",
+ "mod2_relation_indices": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  21,
+  24
+ ],
+ "num_characters": 120,
+ "rank": 25,
+ "ranks_mod_p": {
+  "2": 24,
+  "3": 25,
+  "5": 25,
+  "7": 25
+ },
+ "same_R_as_subset": true,
+ "snf": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2
+ ],
+ "title": "Multiset schemes and the index-2 character lattice (parity description)",
+ "torsion_generator": "e_2 (any e_i with i in R)"
+}

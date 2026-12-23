@@ -12980,10 +12980,97 @@
    ],
    "gate": "SSUBLAT/in_basic_span_only_11_10_basic_plus_lines_k2",
    "ok": true
+  },
+  {
+   "detail": [
+    25,
+    2,
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     21,
+     24
+    ]
+   ],
+   "gate": "MSUBLAT/rank25_snf_1_24_2_same_R_as_subset",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      "lines27",
+      1
+     ],
+     [
+      "lines27",
+      2
+     ],
+     [
+      "ds36",
+      1
+     ],
+     [
+      "tri45",
+      1
+     ],
+     [
+      "sixers72",
+      1
+     ],
+     [
+      "int135",
+      1
+     ],
+     [
+      "skew216",
+      1
+     ],
+     [
+      "pairs351",
+      1
+     ],
+     [
+      "flags135",
+      1
+     ],
+     [
+      "sixerline432",
+      1
+     ],
+     [
+      "dsline432",
+      1
+     ]
+    ]
+   ],
+   "gate": "MSUBLAT/in_basic_span_11_same_as_subset",
+   "ok": true
+  },
+  {
+   "detail": [
+    "L={v in Z^25: sum_{i in R} v_i ==0 mod 2}",
+    "e_2 (any e_i with i in R)"
+   ],
+   "gate": "MSUBLAT/e2_2torsion_generator_and_parity_lattice_description",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 884,
+ "gates_total": 887,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14484,6 +14571,12 @@
   ],
   "over_Z_rows": 24,
   "primes": 6
+ },
+ "multiset_scheme_lattice": {
+  "e2_2torsion": true,
+  "rank": 25,
+  "same_R_as_subset": true,
+  "snf": "1^24,2"
  },
  "norm1_full_search": {
   "combos": 1594323,

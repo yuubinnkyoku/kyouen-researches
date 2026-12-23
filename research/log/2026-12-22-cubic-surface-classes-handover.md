@@ -2201,3 +2201,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: mod2 relation R の意味, index2 torsion generator, multi-subset schemes,
   g の意味/37 の起源, C12/C13, torsion W-加群解釈, Hecke 代数, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 26 / 丸 372–374): multiset schemes と index-2 格子
+
+詳細ログ: `research/log/2026-12-24-multiset-scheme-lattice.md`。
+
+- K3101: 120 multiset characters も rank25, SNF [1²⁴,2]; 唯一の mod2 relation は
+  subset と同じ R (17 irreps); basic span 11 個も同一; 両者同じ格子
+  L={v∈Z²⁵: Σ_{i∈R} v_i≡0 mod2}; e_2 (6次元既約) が 2-torsion generator (e_2∉L,
+  2e_2∈L)。
+- 新ゲート MSUBLAT/* 3 → **887 ゲート / 564 テスト** (0 failed, OK)。
+- 残り: R の意味, e_2 の幾何的意味, exterior power schemes, g の意味/37 の起源,
+  C12/C13, torsion W-加群解釈, Hecke 代数, 分布漸近, g45/g20/40, F3 拡張,
+  E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

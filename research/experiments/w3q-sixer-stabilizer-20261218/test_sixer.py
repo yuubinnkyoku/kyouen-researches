@@ -6252,6 +6252,40 @@ class SubsetSchemeLatticeTests(unittest.TestCase):
         self.assertEqual(sum(1 for S, k in d["in_basic_span"] if k == 1), 10)
 
 
+class MultisetSchemeLatticeTests(unittest.TestCase):
+    """Multiset schemes and the index-2 character lattice (K3101)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "multiset_scheme_lattice.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_rank_snf_same_R(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["rank"], 25)
+        self.assertEqual(d["snf"], [1] * 24 + [2])
+        self.assertEqual(d["mod2_relation_indices"],
+                         [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16,
+                          17, 21, 24])
+        self.assertTrue(d["same_R_as_subset"])
+
+    def test_in_basic_span_same(self):
+        d = self.d
+        self.assertEqual(len(d["in_basic_span"]), 11)
+        self.assertIn(["lines27", 2], d["in_basic_span"])
+        self.assertEqual(sum(1 for S, k in d["in_basic_span"] if k == 1), 10)
+
+    def test_e2_torsion_and_lattice_description(self):
+        d = self.d
+        self.assertTrue(d["checks"]["e2_is_2torsion_generator_with_2e2_in_L"])
+        self.assertEqual(d["lattice_description"],
+                         "L={v in Z^25: sum_{i in R} v_i ==0 mod 2}")
+        self.assertEqual(d["torsion_generator"],
+                         "e_2 (any e_i with i in R)")
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

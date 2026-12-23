@@ -420,3 +420,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `SSUBLAT/*` (3) → **884 ゲート 0 失敗 / 561 テスト OK**。
 詳細ログ `2026-12-24-subset-scheme-lattice.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 26 / 丸 372–374): multiset schemes と index-2 格子
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3101](../knowledge/items/K3101-multiset-scheme-lattice-parity-description.md) | computation | computed | **multiset schemes も同じ index-2 格子**: rank25 SNF[1²⁴,2]; R same 17 irreps; basic span 11; L={Σ_R v_i≡0 mod2}; e_2 2-torsion generator |
+
+新ゲート `MSUBLAT/*` (3) → **887 ゲート 0 失敗 / 564 テスト OK**。
+詳細ログ `2026-12-24-multiset-scheme-lattice.md`。

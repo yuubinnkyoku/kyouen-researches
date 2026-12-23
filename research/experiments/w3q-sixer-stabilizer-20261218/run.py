@@ -9043,6 +9043,39 @@ def gate_subset_scheme_lattice():
             "unique_mod2_relation": 17}
 
 
+def gate_multiset_scheme_lattice():
+    """Multiset schemes and the index-2 character lattice (K3101)."""
+    import json
+    with open(os.path.join(OUT, "multiset_scheme_lattice.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    R = [2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 21, 24]
+    gate("MSUBLAT/rank25_snf_1_24_2_same_R_as_subset",
+         all(ch.values()) and d["rank"] == 25
+         and d["snf"] == [1] * 24 + [2]
+         and d["index"] == 2
+         and d["ranks_mod_p"] == {"2": 24, "3": 25, "5": 25, "7": 25}
+         and d["mod2_relation_indices"] == R and d["same_R_as_subset"]
+         and ch["rank_25_snf_1_24_2"]
+         and ch["same_mod2_relation_R_as_subset"],
+         [d["rank"], d["snf"][-1], d["mod2_relation_indices"]])
+    gate("MSUBLAT/in_basic_span_11_same_as_subset",
+         len(d["in_basic_span"]) == 11
+         and ["lines27", 2] in d["in_basic_span"]
+         and sum(1 for S, k in d["in_basic_span"] if k == 1) == 10
+         and ch["same_in_basic_span_11"],
+         [d["in_basic_span"]])
+    gate("MSUBLAT/e2_2torsion_generator_and_parity_lattice_description",
+         ch["e2_is_2torsion_generator_with_2e2_in_L"]
+         and d["lattice_description"] ==
+             "L={v in Z^25: sum_{i in R} v_i ==0 mod 2}"
+         and d["torsion_generator"] == "e_2 (any e_i with i in R)",
+         [d["lattice_description"], d["torsion_generator"]])
+    return {"rank": 25, "snf": "1^24,2", "same_R_as_subset": True,
+            "e2_2torsion": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9793,6 +9826,7 @@ def main():
     representation_ring_out = gate_representation_ring()
     discriminant37_torsion_generator_out = gate_discriminant37_torsion_generator()
     subset_scheme_lattice_out = gate_subset_scheme_lattice()
+    multiset_scheme_lattice_out = gate_multiset_scheme_lattice()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10090,6 +10124,7 @@ def main():
         "representation_ring": representation_ring_out,
         "discriminant37_torsion_generator": discriminant37_torsion_generator_out,
         "subset_scheme_lattice": subset_scheme_lattice_out,
+        "multiset_scheme_lattice": multiset_scheme_lattice_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
