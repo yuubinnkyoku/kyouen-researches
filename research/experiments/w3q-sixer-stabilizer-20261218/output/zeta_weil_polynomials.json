@@ -1,0 +1,4322 @@
+{
+ "checks": {
+  "25_distinct_L_polynomials": true,
+  "all_18_f2_classes_separated_by_t1_to_t3": true,
+  "all_25_classes_separated_by_t1_to_t4": true,
+  "all_36_reps_chi_recovered_from_point_counts": true,
+  "all_L_self_reciprocal": true,
+  "all_chi_cyclotomic_real_dimension": true,
+  "all_cyclotomic_indices_divide_360": true,
+  "all_cyclotomic_lcm_equals_order": true,
+  "all_tower_classes_match_power_map": true,
+  "all_tower_line_counts_match_pi": true,
+  "all_tower_point_counts_match_zeta": true,
+  "fields_69_rows_2484": true,
+  "isospectral_group_sizes_match_twist_counts": true,
+  "lcm_of_all_cyclotomic_indices_is_360": true,
+  "mass_extension_ok": true,
+  "n27_order_prediction_matches_tower": true,
+  "q2_direct_point_and_line_counts_match": true,
+  "t1_to_t3_does_not_separate_25": true
+ },
+ "class_results": {
+  "C1": {
+   "L_coeffs": [
+    1,
+    -7,
+    21,
+    -35,
+    35,
+    -21,
+    7,
+    -1
+   ],
+   "L_poly": "-u^7+7*u^6-21*u^5+35*u^4-35*u^3+21*u^2-7*u+1",
+   "chi_coeffs": [
+    1,
+    -6,
+    15,
+    -20,
+    15,
+    -6,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -6,
+    15,
+    -20,
+    15,
+    -6,
+    1
+   ],
+   "chi_poly": "x^6-6*x^5+15*x^4-20*x^3+15*x^2-6*x+1",
+   "cyclotomic": [
+    [
+     1,
+     6
+    ]
+   ],
+   "cyclotomic_lcm": 1,
+   "cyclotomic_text": "Phi1^6",
+   "det_g": 1,
+   "minimal_trace_period": 1,
+   "order": 1,
+   "self_reciprocal": true,
+   "size": 1,
+   "trace": 7,
+   "trace_word": [
+    7
+   ]
+  },
+  "C10": {
+   "L_coeffs": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1
+   ],
+   "L_poly": "-u^7-u^6+u+1",
+   "chi_coeffs": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "chi_poly": "x^6+2*x^5+2*x^4+2*x^3+2*x^2+2*x+1",
+   "cyclotomic": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 6,
+   "cyclotomic_text": "Phi2^2*Phi3*Phi6",
+   "det_g": 1,
+   "minimal_trace_period": 6,
+   "order": 6,
+   "self_reciprocal": true,
+   "size": 1440,
+   "trace": -1,
+   "trace_word": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    7
+   ]
+  },
+  "C11": {
+   "L_coeffs": [
+    1,
+    2,
+    3,
+    1,
+    -1,
+    -3,
+    -2,
+    -1
+   ],
+   "L_poly": "-u^7-2*u^6-3*u^5-u^4+u^3+3*u^2+2*u+1",
+   "chi_coeffs": [
+    1,
+    3,
+    6,
+    7,
+    6,
+    3,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    3,
+    6,
+    7,
+    6,
+    3,
+    1
+   ],
+   "chi_poly": "x^6+3*x^5+6*x^4+7*x^3+6*x^2+3*x+1",
+   "cyclotomic": [
+    [
+     3,
+     3
+    ]
+   ],
+   "cyclotomic_lcm": 3,
+   "cyclotomic_text": "Phi3^3",
+   "det_g": 1,
+   "minimal_trace_period": 3,
+   "order": 3,
+   "self_reciprocal": true,
+   "size": 80,
+   "trace": -2,
+   "trace_word": [
+    -2,
+    -2,
+    7
+   ]
+  },
+  "C12": {
+   "L_coeffs": [
+    1,
+    -2,
+    3,
+    -3,
+    3,
+    -3,
+    2,
+    -1
+   ],
+   "L_poly": "-u^7+2*u^6-3*u^5+3*u^4-3*u^3+3*u^2-2*u+1",
+   "chi_coeffs": [
+    1,
+    -1,
+    2,
+    -1,
+    2,
+    -1,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -1,
+    2,
+    -1,
+    2,
+    -1,
+    1
+   ],
+   "chi_poly": "x^6-x^5+2*x^4-x^3+2*x^2-x+1",
+   "cyclotomic": [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "cyclotomic_lcm": 6,
+   "cyclotomic_text": "Phi3*Phi6^2",
+   "det_g": 1,
+   "minimal_trace_period": 6,
+   "order": 6,
+   "self_reciprocal": true,
+   "size": 720,
+   "trace": 2,
+   "trace_word": [
+    2,
+    -2,
+    -1,
+    -2,
+    2,
+    7
+   ]
+  },
+  "C13": {
+   "L_coeffs": [
+    1,
+    0,
+    -1,
+    -1,
+    1,
+    1,
+    0,
+    -1
+   ],
+   "L_poly": "-u^7+u^5+u^4-u^3-u^2+1",
+   "chi_coeffs": [
+    1,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    1
+   ],
+   "chi_poly": "x^6+x^5-x^3+x+1",
+   "cyclotomic": [
+    [
+     3,
+     1
+    ],
+    [
+     12,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 12,
+   "cyclotomic_text": "Phi3*Phi12",
+   "det_g": 1,
+   "minimal_trace_period": 12,
+   "order": 12,
+   "self_reciprocal": true,
+   "size": 4320,
+   "trace": 0,
+   "trace_word": [
+    0,
+    2,
+    3,
+    -2,
+    0,
+    -1,
+    0,
+    -2,
+    3,
+    2,
+    0,
+    7
+   ]
+  },
+  "C14": {
+   "L_coeffs": [
+    1,
+    -1,
+    0,
+    1,
+    -1,
+    0,
+    1,
+    -1
+   ],
+   "L_poly": "-u^7+u^6-u^4+u^3-u+1",
+   "chi_coeffs": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "chi_poly": "x^6+x^3+1",
+   "cyclotomic": [
+    [
+     9,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 9,
+   "cyclotomic_text": "Phi9",
+   "det_g": 1,
+   "minimal_trace_period": 9,
+   "order": 9,
+   "self_reciprocal": true,
+   "size": 5760,
+   "trace": 1,
+   "trace_word": [
+    1,
+    1,
+    -2,
+    1,
+    1,
+    -2,
+    1,
+    1,
+    7
+   ]
+  },
+  "C15": {
+   "L_coeffs": [
+    1,
+    -2,
+    1,
+    0,
+    0,
+    -1,
+    2,
+    -1
+   ],
+   "L_poly": "-u^7+2*u^6-u^5+u^2-2*u+1",
+   "chi_coeffs": [
+    1,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    1
+   ],
+   "chi_poly": "x^6-x^5-x+1",
+   "cyclotomic": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 5,
+   "cyclotomic_text": "Phi1^2*Phi5",
+   "det_g": 1,
+   "minimal_trace_period": 5,
+   "order": 5,
+   "self_reciprocal": true,
+   "size": 5184,
+   "trace": 2,
+   "trace_word": [
+    2,
+    2,
+    2,
+    2,
+    7
+   ]
+  },
+  "C16": {
+   "L_coeffs": [
+    1,
+    -5,
+    9,
+    -5,
+    -5,
+    9,
+    -5,
+    1
+   ],
+   "L_poly": "u^7-5*u^6+9*u^5-5*u^4-5*u^3+9*u^2-5*u+1",
+   "chi_coeffs": [
+    -1,
+    4,
+    -5,
+    0,
+    5,
+    -4,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -4,
+    5,
+    0,
+    -5,
+    4,
+    -1
+   ],
+   "chi_poly": "x^6-4*x^5+5*x^4-5*x^2+4*x-1",
+   "cyclotomic": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 2,
+   "cyclotomic_text": "Phi1^5*Phi2",
+   "det_g": -1,
+   "minimal_trace_period": 2,
+   "order": 2,
+   "self_reciprocal": true,
+   "size": 36,
+   "trace": 5,
+   "trace_word": [
+    5,
+    7
+   ]
+  },
+  "C17": {
+   "L_coeffs": [
+    1,
+    -1,
+    -3,
+    3,
+    3,
+    -3,
+    -1,
+    1
+   ],
+   "L_poly": "u^7-u^6-3*u^5+3*u^4+3*u^3-3*u^2-u+1",
+   "chi_coeffs": [
+    -1,
+    0,
+    3,
+    0,
+    -3,
+    0,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    0,
+    -3,
+    0,
+    3,
+    0,
+    -1
+   ],
+   "chi_poly": "x^6-3*x^4+3*x^2-1",
+   "cyclotomic": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "cyclotomic_lcm": 2,
+   "cyclotomic_text": "Phi1^3*Phi2^3",
+   "det_g": -1,
+   "minimal_trace_period": 2,
+   "order": 2,
+   "self_reciprocal": true,
+   "size": 540,
+   "trace": 1,
+   "trace_word": [
+    1,
+    7
+   ]
+  },
+  "C18": {
+   "L_coeffs": [
+    1,
+    -3,
+    3,
+    -1,
+    -1,
+    3,
+    -3,
+    1
+   ],
+   "L_poly": "u^7-3*u^6+3*u^5-u^4-u^3+3*u^2-3*u+1",
+   "chi_coeffs": [
+    -1,
+    2,
+    -1,
+    0,
+    1,
+    -2,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -2,
+    1,
+    0,
+    -1,
+    2,
+    -1
+   ],
+   "chi_poly": "x^6-2*x^5+x^4-x^2+2*x-1",
+   "cyclotomic": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 4,
+   "cyclotomic_text": "Phi1^3*Phi2*Phi4",
+   "det_g": -1,
+   "minimal_trace_period": 4,
+   "order": 4,
+   "self_reciprocal": true,
+   "size": 1620,
+   "trace": 3,
+   "trace_word": [
+    3,
+    3,
+    3,
+    7
+   ]
+  },
+  "C19": {
+   "L_coeffs": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "L_poly": "u^7+u^6-u^5-u^4-u^3-u^2+u+1",
+   "chi_coeffs": [
+    -1,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    2,
+    1,
+    0,
+    -1,
+    -2,
+    -1
+   ],
+   "chi_poly": "x^6+2*x^5+x^4-x^2-2*x-1",
+   "cyclotomic": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 4,
+   "cyclotomic_text": "Phi1*Phi2^3*Phi4",
+   "det_g": -1,
+   "minimal_trace_period": 4,
+   "order": 4,
+   "self_reciprocal": true,
+   "size": 540,
+   "trace": -1,
+   "trace_word": [
+    -1,
+    3,
+    -1,
+    7
+   ]
+  },
+  "C2": {
+   "L_coeffs": [
+    1,
+    -3,
+    1,
+    5,
+    -5,
+    -1,
+    3,
+    -1
+   ],
+   "L_poly": "-u^7+3*u^6-u^5-5*u^4+5*u^3+u^2-3*u+1",
+   "chi_coeffs": [
+    1,
+    -2,
+    -1,
+    4,
+    -1,
+    -2,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -2,
+    -1,
+    4,
+    -1,
+    -2,
+    1
+   ],
+   "chi_poly": "x^6-2*x^5-x^4+4*x^3-x^2-2*x+1",
+   "cyclotomic": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "cyclotomic_lcm": 2,
+   "cyclotomic_text": "Phi1^4*Phi2^2",
+   "det_g": 1,
+   "minimal_trace_period": 2,
+   "order": 2,
+   "self_reciprocal": true,
+   "size": 270,
+   "trace": 3,
+   "trace_word": [
+    3,
+    7
+   ]
+  },
+  "C20": {
+   "L_coeffs": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "L_poly": "u^7-u^6-u^5+u^4+u^3-u^2-u+1",
+   "chi_coeffs": [
+    -1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1
+   ],
+   "chi_poly": "x^6-x^4+x^2-1",
+   "cyclotomic": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 8,
+   "cyclotomic_text": "Phi1*Phi2*Phi8",
+   "det_g": -1,
+   "minimal_trace_period": 8,
+   "order": 8,
+   "self_reciprocal": true,
+   "size": 6480,
+   "trace": 1,
+   "trace_word": [
+    1,
+    3,
+    1,
+    -1,
+    1,
+    3,
+    1,
+    7
+   ]
+  },
+  "C21": {
+   "L_coeffs": [
+    1,
+    -2,
+    0,
+    1,
+    1,
+    0,
+    -2,
+    1
+   ],
+   "L_poly": "u^7-2*u^6+u^4+u^3-2*u+1",
+   "chi_coeffs": [
+    -1,
+    1,
+    1,
+    0,
+    -1,
+    -1,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -1,
+    -1,
+    0,
+    1,
+    1,
+    -1
+   ],
+   "chi_poly": "x^6-x^5-x^4+x^2+x-1",
+   "cyclotomic": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 6,
+   "cyclotomic_text": "Phi1^3*Phi2*Phi3",
+   "det_g": -1,
+   "minimal_trace_period": 6,
+   "order": 6,
+   "self_reciprocal": true,
+   "size": 1440,
+   "trace": 2,
+   "trace_word": [
+    2,
+    4,
+    5,
+    4,
+    2,
+    7
+   ]
+  },
+  "C22": {
+   "L_coeffs": [
+    1,
+    1,
+    0,
+    -2,
+    -2,
+    0,
+    1,
+    1
+   ],
+   "L_poly": "u^7+u^6-2*u^4-2*u^3+u+1",
+   "chi_coeffs": [
+    -1,
+    -2,
+    -2,
+    0,
+    2,
+    2,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    2,
+    2,
+    0,
+    -2,
+    -2,
+    -1
+   ],
+   "chi_poly": "x^6+2*x^5+2*x^4-2*x^2-2*x-1",
+   "cyclotomic": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "cyclotomic_lcm": 6,
+   "cyclotomic_text": "Phi1*Phi2*Phi3^2",
+   "det_g": -1,
+   "minimal_trace_period": 6,
+   "order": 6,
+   "self_reciprocal": true,
+   "size": 1440,
+   "trace": -1,
+   "trace_word": [
+    -1,
+    1,
+    5,
+    1,
+    -1,
+    7
+   ]
+  },
+  "C23": {
+   "L_coeffs": [
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    1
+   ],
+   "L_poly": "u^7-u^6-u+1",
+   "chi_coeffs": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "chi_poly": "x^6-1",
+   "cyclotomic": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 6,
+   "cyclotomic_text": "Phi1*Phi2*Phi3*Phi6",
+   "det_g": -1,
+   "minimal_trace_period": 6,
+   "order": 6,
+   "self_reciprocal": true,
+   "size": 4320,
+   "trace": 1,
+   "trace_word": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    7
+   ]
+  },
+  "C24": {
+   "L_coeffs": [
+    1,
+    -2,
+    2,
+    -1,
+    -1,
+    2,
+    -2,
+    1
+   ],
+   "L_poly": "u^7-2*u^6+2*u^5-u^4-u^3+2*u^2-2*u+1",
+   "chi_coeffs": [
+    -1,
+    1,
+    -1,
+    0,
+    1,
+    -1,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    1,
+    -1
+   ],
+   "chi_poly": "x^6-x^5+x^4-x^2+x-1",
+   "cyclotomic": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 12,
+   "cyclotomic_text": "Phi1*Phi2*Phi4*Phi6",
+   "det_g": -1,
+   "minimal_trace_period": 12,
+   "order": 12,
+   "self_reciprocal": true,
+   "size": 4320,
+   "trace": 2,
+   "trace_word": [
+    2,
+    0,
+    -1,
+    4,
+    2,
+    3,
+    2,
+    4,
+    -1,
+    0,
+    2,
+    7
+   ]
+  },
+  "C25": {
+   "L_coeffs": [
+    1,
+    0,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    1
+   ],
+   "L_poly": "u^7-u^5-u^2+1",
+   "chi_coeffs": [
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    -1,
+    -1
+   ],
+   "chi_poly": "x^6+x^5-x-1",
+   "cyclotomic": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 10,
+   "cyclotomic_text": "Phi1*Phi2*Phi5",
+   "det_g": -1,
+   "minimal_trace_period": 10,
+   "order": 10,
+   "self_reciprocal": true,
+   "size": 5184,
+   "trace": 0,
+   "trace_word": [
+    0,
+    2,
+    0,
+    2,
+    5,
+    2,
+    0,
+    2,
+    0,
+    7
+   ]
+  },
+  "C3": {
+   "L_coeffs": [
+    1,
+    1,
+    -3,
+    -3,
+    3,
+    3,
+    -1,
+    -1
+   ],
+   "L_poly": "-u^7-u^6+3*u^5+3*u^4-3*u^3-3*u^2+u+1",
+   "chi_coeffs": [
+    1,
+    2,
+    -1,
+    -4,
+    -1,
+    2,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    2,
+    -1,
+    -4,
+    -1,
+    2,
+    1
+   ],
+   "chi_poly": "x^6+2*x^5-x^4-4*x^3-x^2+2*x+1",
+   "cyclotomic": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "cyclotomic_lcm": 2,
+   "cyclotomic_text": "Phi1^2*Phi2^4",
+   "det_g": 1,
+   "minimal_trace_period": 2,
+   "order": 2,
+   "self_reciprocal": true,
+   "size": 45,
+   "trace": -1,
+   "trace_word": [
+    -1,
+    7
+   ]
+  },
+  "C4": {
+   "L_coeffs": [
+    1,
+    -3,
+    5,
+    -7,
+    7,
+    -5,
+    3,
+    -1
+   ],
+   "L_poly": "-u^7+3*u^6-5*u^5+7*u^4-7*u^3+5*u^2-3*u+1",
+   "chi_coeffs": [
+    1,
+    -2,
+    3,
+    -4,
+    3,
+    -2,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -2,
+    3,
+    -4,
+    3,
+    -2,
+    1
+   ],
+   "chi_poly": "x^6-2*x^5+3*x^4-4*x^3+3*x^2-2*x+1",
+   "cyclotomic": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "cyclotomic_lcm": 4,
+   "cyclotomic_text": "Phi1^2*Phi4^2",
+   "det_g": 1,
+   "minimal_trace_period": 4,
+   "order": 4,
+   "self_reciprocal": true,
+   "size": 540,
+   "trace": 3,
+   "trace_word": [
+    3,
+    -1,
+    3,
+    7
+   ]
+  },
+  "C5": {
+   "L_coeffs": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "L_poly": "-u^7+u^6+u^5-u^4+u^3-u^2-u+1",
+   "chi_coeffs": [
+    1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    1
+   ],
+   "chi_poly": "x^6-x^4-x^2+1",
+   "cyclotomic": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 4,
+   "cyclotomic_text": "Phi1^2*Phi2^2*Phi4",
+   "det_g": 1,
+   "minimal_trace_period": 4,
+   "order": 4,
+   "self_reciprocal": true,
+   "size": 3240,
+   "trace": 1,
+   "trace_word": [
+    1,
+    3,
+    1,
+    7
+   ]
+  },
+  "C6": {
+   "L_coeffs": [
+    1,
+    -4,
+    6,
+    -5,
+    5,
+    -6,
+    4,
+    -1
+   ],
+   "L_poly": "-u^7+4*u^6-6*u^5+5*u^4-5*u^3+6*u^2-4*u+1",
+   "chi_coeffs": [
+    1,
+    -3,
+    3,
+    -2,
+    3,
+    -3,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -3,
+    3,
+    -2,
+    3,
+    -3,
+    1
+   ],
+   "chi_poly": "x^6-3*x^5+3*x^4-2*x^3+3*x^2-3*x+1",
+   "cyclotomic": [
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 3,
+   "cyclotomic_text": "Phi1^4*Phi3",
+   "det_g": 1,
+   "minimal_trace_period": 3,
+   "order": 3,
+   "self_reciprocal": true,
+   "size": 240,
+   "trace": 4,
+   "trace_word": [
+    4,
+    4,
+    7
+   ]
+  },
+  "C7": {
+   "L_coeffs": [
+    1,
+    -2,
+    0,
+    3,
+    -3,
+    0,
+    2,
+    -1
+   ],
+   "L_poly": "-u^7+2*u^6-3*u^4+3*u^3-2*u+1",
+   "chi_coeffs": [
+    1,
+    -1,
+    -1,
+    2,
+    -1,
+    -1,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    -1,
+    -1,
+    2,
+    -1,
+    -1,
+    1
+   ],
+   "chi_poly": "x^6-x^5-x^4+2*x^3-x^2-x+1",
+   "cyclotomic": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 6,
+   "cyclotomic_text": "Phi1^2*Phi2^2*Phi6",
+   "det_g": 1,
+   "minimal_trace_period": 6,
+   "order": 6,
+   "self_reciprocal": true,
+   "size": 1440,
+   "trace": 2,
+   "trace_word": [
+    2,
+    4,
+    -1,
+    4,
+    2,
+    7
+   ]
+  },
+  "C8": {
+   "L_coeffs": [
+    1,
+    0,
+    -2,
+    -1,
+    1,
+    2,
+    0,
+    -1
+   ],
+   "L_poly": "-u^7+2*u^5+u^4-u^3-2*u^2+1",
+   "chi_coeffs": [
+    1,
+    1,
+    -1,
+    -2,
+    -1,
+    1,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    1,
+    -1,
+    -2,
+    -1,
+    1,
+    1
+   ],
+   "chi_poly": "x^6+x^5-x^4-2*x^3-x^2+x+1",
+   "cyclotomic": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "cyclotomic_lcm": 6,
+   "cyclotomic_text": "Phi1^2*Phi2^2*Phi3",
+   "det_g": 1,
+   "minimal_trace_period": 6,
+   "order": 6,
+   "self_reciprocal": true,
+   "size": 2160,
+   "trace": 0,
+   "trace_word": [
+    0,
+    4,
+    3,
+    4,
+    0,
+    7
+   ]
+  },
+  "C9": {
+   "L_coeffs": [
+    1,
+    -1,
+    0,
+    -2,
+    2,
+    0,
+    1,
+    -1
+   ],
+   "L_poly": "-u^7+u^6+2*u^4-2*u^3-u+1",
+   "chi_coeffs": [
+    1,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    1
+   ],
+   "chi_coeffs_desc": [
+    1,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    1
+   ],
+   "chi_poly": "x^6-2*x^3+1",
+   "cyclotomic": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "cyclotomic_lcm": 3,
+   "cyclotomic_text": "Phi1^2*Phi3^2",
+   "det_g": 1,
+   "minimal_trace_period": 3,
+   "order": 3,
+   "self_reciprocal": true,
+   "size": 480,
+   "trace": 1,
+   "trace_word": [
+    1,
+    1,
+    7
+   ]
+  }
+ },
+ "cyclotomic_indices_used": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  9,
+  12
+ ],
+ "cyclotomic_lcm_all": 360,
+ "distinct_L_groups": [
+  [
+   "C1"
+  ],
+  [
+   "C2"
+  ],
+  [
+   "C3"
+  ],
+  [
+   "C4"
+  ],
+  [
+   "C5"
+  ],
+  [
+   "C6"
+  ],
+  [
+   "C7"
+  ],
+  [
+   "C8"
+  ],
+  [
+   "C9"
+  ],
+  [
+   "C10"
+  ],
+  [
+   "C11"
+  ],
+  [
+   "C12"
+  ],
+  [
+   "C13"
+  ],
+  [
+   "C14"
+  ],
+  [
+   "C15"
+  ],
+  [
+   "C16"
+  ],
+  [
+   "C17"
+  ],
+  [
+   "C18"
+  ],
+  [
+   "C19"
+  ],
+  [
+   "C20"
+  ],
+  [
+   "C21"
+  ],
+  [
+   "C22"
+  ],
+  [
+   "C23"
+  ],
+  [
+   "C24"
+  ],
+  [
+   "C25"
+  ]
+ ],
+ "formulas": {
+  "L": "L_C(u) = (1-u)*u^6*chi_C(1/u) = det(1-u g | Pic)",
+  "functional_equation": "L_C(u) = -det(g) * u^7 * L_C(1/u); P(T)=L_C(qT), leading coeff -q^7 det(g)",
+  "point_count": "#X(F_q) = q^2 + 1 + q*t(C), t(C)=1+chi6(C)",
+  "zeta": "Z_X(T) = 1 / ((1-T)(1-q^2 T) L_C(q T))"
+ },
+ "isospectral": {
+  "groups": [
+   {
+    "L_coeffs": [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "class": "C20",
+    "cyclotomic_text": "Phi1*Phi2*Phi8",
+    "n_forms": 6,
+    "order": 8,
+    "polynomials": {
+     "66904": "z^3 + y*w^2 + y*z^2 + y^2*z + x*w^2 + x^2*w",
+     "67928": "z^3 + y*w^2 + y*z^2 + y^2*z + x*z*w + x^2*w",
+     "68105": "w^3 + z^3 + y^3 + x*z*w + x^2*w",
+     "68109": "w^3 + z^2*w + z^3 + y^3 + x*z*w + x^2*w",
+     "70192": "y*w^2 + y*z*w + y^3 + x*z^2 + x^2*w",
+     "78091": "w^3 + z*w^2 + z^3 + y^2*z + x*z^2 + x*y*w + x^2*w"
+    },
+    "reps": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     0,
+     -1,
+     -1,
+     1,
+     1,
+     0,
+     -1
+    ],
+    "class": "C13",
+    "cyclotomic_text": "Phi3*Phi12",
+    "n_forms": 4,
+    "order": 12,
+    "polynomials": {
+     "67176": "z^3 + y*z*w + y*z^2 + y^3 + x*w^2 + x^2*w",
+     "68185": "w^3 + z^3 + y*w^2 + y*z^2 + y^3 + x*z*w + x^2*w",
+     "68189": "w^3 + z^2*w + z^3 + y*w^2 + y*z^2 + y^3 + x*z*w + x^2*w",
+     "70178": "z*w^2 + y*z*w + y^3 + x*z^2 + x^2*w"
+    },
+    "reps": [
+     67176,
+     68185,
+     68189,
+     70178
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -2,
+     0,
+     3,
+     -3,
+     0,
+     2,
+     -1
+    ],
+    "class": "C7",
+    "cyclotomic_text": "Phi1^2*Phi2^2*Phi6",
+    "n_forms": 3,
+    "order": 6,
+    "polynomials": {
+     "66913": "w^3 + y*z*w + y*z^2 + y^2*z + x*w^2 + x^2*w",
+     "66920": "z^3 + y*z*w + y*z^2 + y^2*z + x*w^2 + x^2*w",
+     "68121": "w^3 + z^3 + y*w^2 + y^3 + x*z*w + x^2*w"
+    },
+    "reps": [
+     66913,
+     66920,
+     68121
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -1,
+     0,
+     1,
+     -1,
+     0,
+     1,
+     -1
+    ],
+    "class": "C14",
+    "cyclotomic_text": "Phi9",
+    "n_forms": 2,
+    "order": 9,
+    "polynomials": {
+     "70193": "w^3 + y*w^2 + y*z*w + y^3 + x*z^2 + x^2*w",
+     "72226": "z*w^2 + y*z*w + y^3 + x*z*w + x*z^2 + x^2*w"
+    },
+    "reps": [
+     70193,
+     72226
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -2,
+     1,
+     0,
+     0,
+     -1,
+     2,
+     -1
+    ],
+    "class": "C15",
+    "cyclotomic_text": "Phi1^2*Phi5",
+    "n_forms": 2,
+    "order": 5,
+    "polynomials": {
+     "69936": "y*w^2 + y*z*w + y^2*z + x*z^2 + x^2*w",
+     "73248": "y*z*w + y^3 + x*w^2 + x*z*w + x*z^2 + x^2*w"
+    },
+    "reps": [
+     69936,
+     73248
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -3,
+     3,
+     -1,
+     -1,
+     3,
+     -3,
+     1
+    ],
+    "class": "C18",
+    "cyclotomic_text": "Phi1^3*Phi2*Phi4",
+    "n_forms": 2,
+    "order": 4,
+    "polynomials": {
+     "66882": "z*w^2 + y*z^2 + y^2*z + x*w^2 + x^2*w",
+     "67920": "y*w^2 + y*z^2 + y^2*z + x*z*w + x^2*w"
+    },
+    "reps": [
+     66882,
+     67920
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     1,
+     0,
+     -2,
+     -2,
+     0,
+     1,
+     1
+    ],
+    "class": "C22",
+    "cyclotomic_text": "Phi1*Phi2*Phi3^2",
+    "n_forms": 2,
+    "order": 6,
+    "polynomials": {
+     "67144": "z^3 + y*z^2 + y^3 + x*w^2 + x^2*w",
+     "68173": "w^3 + z^2*w + z^3 + y*z^2 + y^3 + x*z*w + x^2*w"
+    },
+    "reps": [
+     67144,
+     68173
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -1,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     1
+    ],
+    "class": "C23",
+    "cyclotomic_text": "Phi1*Phi2*Phi3*Phi6",
+    "n_forms": 2,
+    "order": 6,
+    "polynomials": {
+     "67145": "w^3 + z^3 + y*z^2 + y^3 + x*w^2 + x^2*w",
+     "68169": "w^3 + z^3 + y*z^2 + y^3 + x*z*w + x^2*w"
+    },
+    "reps": [
+     67145,
+     68169
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -2,
+     2,
+     -1,
+     -1,
+     2,
+     -2,
+     1
+    ],
+    "class": "C24",
+    "cyclotomic_text": "Phi1*Phi2*Phi4*Phi6",
+    "n_forms": 2,
+    "order": 12,
+    "polynomials": {
+     "69969": "w^3 + y*w^2 + y*z^2 + y^2*z + x*z^2 + x^2*w",
+     "70179": "w^3 + z*w^2 + y*z*w + y^3 + x*z^2 + x^2*w"
+    },
+    "reps": [
+     69969,
+     70179
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     0,
+     -1,
+     0,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "class": "C25",
+    "cyclotomic_text": "Phi1*Phi2*Phi5",
+    "n_forms": 2,
+    "order": 10,
+    "polynomials": {
+     "70162": "z*w^2 + y*w^2 + y^3 + x*z^2 + x^2*w",
+     "73250": "z*w^2 + y*z*w + y^3 + x*w^2 + x*z*w + x*z^2 + x^2*w"
+    },
+    "reps": [
+     70162,
+     73250
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     0,
+     -2,
+     -1,
+     1,
+     2,
+     0,
+     -1
+    ],
+    "class": "C8",
+    "cyclotomic_text": "Phi1^2*Phi2^2*Phi3",
+    "n_forms": 2,
+    "order": 6,
+    "polynomials": {
+     "66921": "w^3 + z^3 + y*z*w + y*z^2 + y^2*z + x*w^2 + x^2*w",
+     "68125": "w^3 + z^2*w + z^3 + y*w^2 + y^3 + x*z*w + x^2*w"
+    },
+    "reps": [
+     66921,
+     68125
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     2,
+     3,
+     1,
+     -1,
+     -3,
+     -2,
+     -1
+    ],
+    "class": "C11",
+    "cyclotomic_text": "Phi3^3",
+    "n_forms": 1,
+    "order": 3,
+    "polynomials": {
+     "67195": "w^3 + z*w^2 + z^3 + y*w^2 + y*z*w + y*z^2 + y^3 + x*w^2 + x^2*w"
+    },
+    "reps": [
+     67195
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -2,
+     3,
+     -3,
+     3,
+     -3,
+     2,
+     -1
+    ],
+    "class": "C12",
+    "cyclotomic_text": "Phi3*Phi6^2",
+    "n_forms": 1,
+    "order": 6,
+    "polynomials": {
+     "67194": "z*w^2 + z^3 + y*w^2 + y*z*w + y*z^2 + y^3 + x*w^2 + x^2*w"
+    },
+    "reps": [
+     67194
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -5,
+     9,
+     -5,
+     -5,
+     9,
+     -5,
+     1
+    ],
+    "class": "C16",
+    "cyclotomic_text": "Phi1^5*Phi2",
+    "n_forms": 1,
+    "order": 2,
+    "polynomials": {
+     "66880": "y*z^2 + y^2*z + x*w^2 + x^2*w"
+    },
+    "reps": [
+     66880
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -1,
+     -3,
+     3,
+     3,
+     -3,
+     -1,
+     1
+    ],
+    "class": "C17",
+    "cyclotomic_text": "Phi1^3*Phi2^3",
+    "n_forms": 1,
+    "order": 2,
+    "polynomials": {
+     "66881": "w^3 + y*z^2 + y^2*z + x*w^2 + x^2*w"
+    },
+    "reps": [
+     66881
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "class": "C19",
+    "cyclotomic_text": "Phi1*Phi2^3*Phi4",
+    "n_forms": 1,
+    "order": 4,
+    "polynomials": {
+     "66891": "w^3 + z*w^2 + z^3 + y*z^2 + y^2*z + x*w^2 + x^2*w"
+    },
+    "reps": [
+     66891
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -2,
+     0,
+     1,
+     1,
+     0,
+     -2,
+     1
+    ],
+    "class": "C21",
+    "cyclotomic_text": "Phi1^3*Phi2*Phi3",
+    "n_forms": 1,
+    "order": 6,
+    "polynomials": {
+     "69968": "y*w^2 + y*z^2 + y^2*z + x*z^2 + x^2*w"
+    },
+    "reps": [
+     69968
+    ]
+   },
+   {
+    "L_coeffs": [
+     1,
+     -4,
+     6,
+     -5,
+     5,
+     -6,
+     4,
+     -1
+    ],
+    "class": "C6",
+    "cyclotomic_text": "Phi1^4*Phi3",
+    "n_forms": 1,
+    "order": 3,
+    "polynomials": {
+     "66912": "y*z*w + y*z^2 + y^2*z + x*w^2 + x^2*w"
+    },
+    "reps": [
+     66912
+    ]
+   }
+  ],
+  "multiplicity_histogram": {
+   "1": 7,
+   "2": 8,
+   "3": 1,
+   "4": 1,
+   "6": 1
+  },
+  "n_groups": 18,
+  "q2_forms_by_zeta_class": {
+   "C11": 840,
+   "C12": 840,
+   "C13": 45360,
+   "C14": 40320,
+   "C15": 40320,
+   "C16": 28,
+   "C17": 420,
+   "C18": 11340,
+   "C19": 420,
+   "C20": 75600,
+   "C21": 1120,
+   "C22": 11200,
+   "C23": 13440,
+   "C24": 23520,
+   "C25": 24192,
+   "C6": 1680,
+   "C7": 16800,
+   "C8": 15120
+  },
+  "twist_counts_q2": {
+   "1": 7,
+   "2": 8,
+   "3": 1,
+   "4": 1,
+   "6": 1
+  }
+ },
+ "mass_extension": {
+  "checks": {
+   "all_integer_q2_to_q64": true,
+   "q2_forms_match_f2_per_class": true,
+   "total_equals_pgl4_times_q4": true
+  },
+  "rows": [
+   {
+    "forms_by_class": {
+     "C11": 840,
+     "C12": 840,
+     "C13": 45360,
+     "C14": 40320,
+     "C15": 40320,
+     "C16": 28,
+     "C17": 420,
+     "C18": 11340,
+     "C19": 420,
+     "C20": 75600,
+     "C21": 1120,
+     "C22": 11200,
+     "C23": 13440,
+     "C24": 23520,
+     "C25": 24192,
+     "C6": 1680,
+     "C7": 16800,
+     "C8": 15120
+    },
+    "integers_all": true,
+    "q": 2,
+    "total_expected_pgl4_q4": 322560,
+    "total_forms": 322560
+   },
+   {
+    "forms_by_class": {
+     "C1": 38080,
+     "C10": 4825497600,
+     "C11": 647360000,
+     "C12": 2536128000,
+     "C13": 26732160000,
+     "C14": 28514304000,
+     "C15": 26847313920,
+     "C16": 41126400,
+     "C17": 1603929600,
+     "C18": 9253440000,
+     "C19": 1110412800,
+     "C2": 257040000,
+     "C20": 41948928000,
+     "C21": 3619123200,
+     "C22": 8554291200,
+     "C23": 15792537600,
+     "C24": 20727705600,
+     "C25": 23688806400,
+     "C3": 1713600,
+     "C4": 2570400000,
+     "C5": 10487232000,
+     "C6": 1188096000,
+     "C7": 10418688000,
+     "C8": 10692864000,
+     "C9": 621465600
+    },
+    "integers_all": true,
+    "q": 4,
+    "total_expected_pgl4_q4": 252680601600,
+    "total_forms": 252680601600
+   },
+   {
+    "forms_by_class": {
+     "C1": 179992350720,
+     "C10": 3409775092039680,
+     "C11": 298067332792320,
+     "C12": 1714967117660160,
+     "C13": 13296394932387840,
+     "C14": 15758690290237440,
+     "C15": 14376349036707840,
+     "C16": 49725886758912,
+     "C17": 1229707740119040,
+     "C18": 4898671817195520,
+     "C19": 987798020751360,
+     "C2": 437381412249600,
+     "C20": 20216740832870400,
+     "C21": 2956674347827200,
+     "C22": 4408132664033280,
+     "C23": 10321481359687680,
+     "C24": 11772939675893760,
+     "C25": 13933999835578368,
+     "C3": 36898431897600,
+     "C4": 1574573084098560,
+     "C5": 7581277812326400,
+     "C6": 656612095426560,
+     "C7": 4907311450030080,
+     "C8": 5909508858839040,
+     "C9": 817885241671680
+    },
+    "integers_all": true,
+    "q": 8,
+    "total_expected_pgl4_q4": 141551744361431040,
+    "total_forms": 141551744361431040
+   },
+   {
+    "forms_by_class": {
+     "C1": 487729530621132800,
+     "C10": 1957417048715821056000,
+     "C11": 137740737226473472000,
+     "C12": 979426099364364288000,
+     "C13": 6663784216599724032000,
+     "C14": 8362395879654555648000,
+     "C15": 7553711171936924467200,
+     "C16": 37696607005704192000,
+     "C17": 726185906531205120000,
+     "C18": 2488550122381639680000,
+     "C19": 645817505808384000000,
+     "C2": 314525084912123904000,
+     "C20": 10032272650228727808000,
+     "C21": 1829337883119452160000,
+     "C22": 2219698686630297600000,
+     "C23": 5878374452869201920000,
+     "C24": 6268735256380047360000,
+     "C25": 7494927427408232448000,
+     "C3": 39360982367895552000,
+     "C4": 822604068231708672000,
+     "C5": 4389119284475068416000,
+     "C6": 348433161652273152000,
+     "C7": 2350839505587535872000,
+     "C8": 3135898454870458368000,
+     "C9": 565853073237344256000
+    },
+    "integers_all": true,
+    "q": 16,
+    "total_expected_pgl4_q4": 75243192996725784576000,
+    "total_forms": 75243192996725784576000
+   },
+   {
+    "forms_by_class": {
+     "C1": 461735718896545667481600,
+     "C10": 1064795197885837385662464000,
+     "C11": 66787152719472766432051200,
+     "C12": 532446347541593168491315200,
+     "C13": 3401007315406997798309068800,
+     "C14": 4397261983556522405894553600,
+     "C15": 3961279677579069895999488000,
+     "C16": 23425326616374703858647040,
+     "C17": 398178553973117191559577600,
+     "C18": 1274093374956095851934515200,
+     "C19": 374779226609368874719641600,
+     "C2": 186233406621606752550912000,
+     "C20": 5106337084379269787811840000,
+     "C21": 1030610374109981421705625600,
+     "C22": 1133567414510474015801344000,
+     "C23": 3194788162730436859212595200,
+     "C24": 3297745203130929453308313600,
+     "C25": 3953550351378915613275586560,
+     "C3": 27162601241259754389504000,
+     "C4": 423841546104346402357248000,
+     "C5": 2393595508302782713036800000,
+     "C6": 183219249314855100245606400,
+     "C7": 1167953522822792330870784000,
+     "C8": 1648973243833695902210457600,
+     "C9": 332056583745234851069952000
+    },
+    "integers_all": true,
+    "q": 32,
+    "total_expected_pgl4_q4": 39574150144789927546375372800,
+    "total_forms": 39574150144789927546375372800
+   },
+   {
+    "forms_by_class": {
+     "C1": 314305832523820121481302507520,
+     "C10": 567757818964284250761621562982400,
+     "C11": 33544677215096794459888680960000,
+     "C12": 283882158268800851997062332416000,
+     "C13": 1757379574995961051494702120960000,
+     "C14": 2307123954866492457346890989568000,
+     "C15": 2076910573010623619868440112660480,
+     "C16": 13324357016324095453027526246400,
+     "C17": 212756540706688645081566963302400,
+     "C18": 658853934389757775814527549440000,
+     "C19": 206310947975775038438489928499200,
+     "C2": 103000395992975525303015178240000,
+     "C20": 2636702875892393267411105611776000,
+     "C21": 558756651576618244693409189068800,
+     "C22": 585786556577223691906312883404800,
+     "C23": 1703299859730460181293131261542400,
+     "C24": 1730329764731065628506034955878400,
+     "C25": 2075896704046498345951003725004800,
+     "C3": 16094065819651915413224580710400,
+     "C4": 219509040640767512940852019200000,
+     "C5": 1277152955510377988902254280704000,
+     "C6": 96130164786103852389453791232000,
+     "C7": 594800925383693412478658543616000,
+     "C8": 865171483074934671505084121088000,
+     "C9": 183246098280517189565979977318400
+    },
+    "integers_all": true,
+    "q": 64,
+    "total_expected_pgl4_q4": 20764036385285609829097219188326400,
+    "total_forms": 20764036385285609829097219188326400
+   }
+  ]
+ },
+ "minimal_prefix": {
+  "collisions_at_k3_on_25": [
+   [
+    "C20",
+    "C5"
+   ]
+  ],
+  "first_separating_k_18_f2_classes": 3,
+  "first_separating_k_25_classes": 4,
+  "prefix_18": [
+   {
+    "collisions": [
+     [
+      "C12",
+      "C15",
+      "C21",
+      "C24",
+      "C7"
+     ],
+     [
+      "C13",
+      "C25",
+      "C8"
+     ],
+     [
+      "C14",
+      "C17",
+      "C20",
+      "C23"
+     ],
+     [
+      "C19",
+      "C22"
+     ]
+    ],
+    "k": 1,
+    "n_classes": 18,
+    "n_distinct": 8,
+    "separates": false
+   },
+   {
+    "collisions": [
+     [
+      "C13",
+      "C25"
+     ],
+     [
+      "C14",
+      "C23"
+     ],
+     [
+      "C21",
+      "C7"
+     ]
+    ],
+    "k": 2,
+    "n_classes": 18,
+    "n_distinct": 15,
+    "separates": false
+   },
+   {
+    "collisions": [],
+    "k": 3,
+    "n_classes": 18,
+    "n_distinct": 18,
+    "separates": true
+   },
+   {
+    "collisions": [],
+    "k": 4,
+    "n_classes": 18,
+    "n_distinct": 18,
+    "separates": true
+   },
+   {
+    "collisions": [],
+    "k": 5,
+    "n_classes": 18,
+    "n_distinct": 18,
+    "separates": true
+   },
+   {
+    "collisions": [],
+    "k": 6,
+    "n_classes": 18,
+    "n_distinct": 18,
+    "separates": true
+   }
+  ],
+  "prefix_25": [
+   {
+    "collisions": [
+     [
+      "C10",
+      "C19",
+      "C22",
+      "C3"
+     ],
+     [
+      "C12",
+      "C15",
+      "C21",
+      "C24",
+      "C7"
+     ],
+     [
+      "C13",
+      "C25",
+      "C8"
+     ],
+     [
+      "C14",
+      "C17",
+      "C20",
+      "C23",
+      "C5",
+      "C9"
+     ],
+     [
+      "C18",
+      "C2",
+      "C4"
+     ]
+    ],
+    "k": 1,
+    "n_classes": 25,
+    "n_distinct": 9,
+    "separates": false
+   },
+   {
+    "collisions": [
+     [
+      "C10",
+      "C22"
+     ],
+     [
+      "C13",
+      "C25"
+     ],
+     [
+      "C14",
+      "C23",
+      "C9"
+     ],
+     [
+      "C20",
+      "C5"
+     ],
+     [
+      "C21",
+      "C7"
+     ]
+    ],
+    "k": 2,
+    "n_classes": 25,
+    "n_distinct": 19,
+    "separates": false
+   },
+   {
+    "collisions": [
+     [
+      "C20",
+      "C5"
+     ]
+    ],
+    "k": 3,
+    "n_classes": 25,
+    "n_distinct": 24,
+    "separates": false
+   },
+   {
+    "collisions": [],
+    "k": 4,
+    "n_classes": 25,
+    "n_distinct": 25,
+    "separates": true
+   },
+   {
+    "collisions": [],
+    "k": 5,
+    "n_classes": 25,
+    "n_distinct": 25,
+    "separates": true
+   },
+   {
+    "collisions": [],
+    "k": 6,
+    "n_classes": 25,
+    "n_distinct": 25,
+    "separates": true
+   }
+  ]
+ },
+ "n27_check": {
+  "mismatches": [],
+  "n_fields": 69
+ },
+ "n_distinct_L": 25,
+ "point_count_reconstruction": {
+  "input_fields": "q=2,4,8,16,32,64 (d=1..6, all direct enumerations)",
+  "mismatches": [],
+  "n_reps": 36,
+  "rows": [
+   {
+    "chi_from_character": [
+     -1,
+     4,
+     -5,
+     0,
+     5,
+     -4,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     4,
+     -5,
+     0,
+     5,
+     -4,
+     1
+    ],
+    "class": "C16",
+    "match": true,
+    "rep": 66880,
+    "t1_to_t6": [
+     5,
+     7,
+     5,
+     7,
+     5,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     3,
+     0,
+     -3,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     3,
+     0,
+     -3,
+     0,
+     1
+    ],
+    "class": "C17",
+    "match": true,
+    "rep": 66881,
+    "t1_to_t6": [
+     1,
+     7,
+     1,
+     7,
+     1,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     2,
+     -1,
+     0,
+     1,
+     -2,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     2,
+     -1,
+     0,
+     1,
+     -2,
+     1
+    ],
+    "class": "C18",
+    "match": true,
+    "rep": 66882,
+    "t1_to_t6": [
+     3,
+     3,
+     3,
+     7,
+     3,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     1
+    ],
+    "class": "C19",
+    "match": true,
+    "rep": 66891,
+    "t1_to_t6": [
+     -1,
+     3,
+     -1,
+     7,
+     -1,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "class": "C20",
+    "match": true,
+    "rep": 66904,
+    "t1_to_t6": [
+     1,
+     3,
+     1,
+     -1,
+     1,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     -3,
+     3,
+     -2,
+     3,
+     -3,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     -3,
+     3,
+     -2,
+     3,
+     -3,
+     1
+    ],
+    "class": "C6",
+    "match": true,
+    "rep": 66912,
+    "t1_to_t6": [
+     4,
+     4,
+     7,
+     4,
+     4,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     -1,
+     -1,
+     2,
+     -1,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     -1,
+     -1,
+     2,
+     -1,
+     -1,
+     1
+    ],
+    "class": "C7",
+    "match": true,
+    "rep": 66913,
+    "t1_to_t6": [
+     2,
+     4,
+     -1,
+     4,
+     2,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     -1,
+     -1,
+     2,
+     -1,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     -1,
+     -1,
+     2,
+     -1,
+     -1,
+     1
+    ],
+    "class": "C7",
+    "match": true,
+    "rep": 66920,
+    "t1_to_t6": [
+     2,
+     4,
+     -1,
+     4,
+     2,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     1,
+     -1,
+     -2,
+     -1,
+     1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     1,
+     -1,
+     -2,
+     -1,
+     1,
+     1
+    ],
+    "class": "C8",
+    "match": true,
+    "rep": 66921,
+    "t1_to_t6": [
+     0,
+     4,
+     3,
+     4,
+     0,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     -2,
+     -2,
+     0,
+     2,
+     2,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     -2,
+     -2,
+     0,
+     2,
+     2,
+     1
+    ],
+    "class": "C22",
+    "match": true,
+    "rep": 67144,
+    "t1_to_t6": [
+     -1,
+     1,
+     5,
+     1,
+     -1,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "class": "C23",
+    "match": true,
+    "rep": 67145,
+    "t1_to_t6": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    "class": "C13",
+    "match": true,
+    "rep": 67176,
+    "t1_to_t6": [
+     0,
+     2,
+     3,
+     -2,
+     0,
+     -1
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     -1,
+     2,
+     -1,
+     2,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     -1,
+     2,
+     -1,
+     2,
+     -1,
+     1
+    ],
+    "class": "C12",
+    "match": true,
+    "rep": 67194,
+    "t1_to_t6": [
+     2,
+     -2,
+     -1,
+     -2,
+     2,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     3,
+     6,
+     7,
+     6,
+     3,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     3,
+     6,
+     7,
+     6,
+     3,
+     1
+    ],
+    "class": "C11",
+    "match": true,
+    "rep": 67195,
+    "t1_to_t6": [
+     -2,
+     -2,
+     7,
+     -2,
+     -2,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     2,
+     -1,
+     0,
+     1,
+     -2,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     2,
+     -1,
+     0,
+     1,
+     -2,
+     1
+    ],
+    "class": "C18",
+    "match": true,
+    "rep": 67920,
+    "t1_to_t6": [
+     3,
+     3,
+     3,
+     7,
+     3,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "class": "C20",
+    "match": true,
+    "rep": 67928,
+    "t1_to_t6": [
+     1,
+     3,
+     1,
+     -1,
+     1,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "class": "C20",
+    "match": true,
+    "rep": 68105,
+    "t1_to_t6": [
+     1,
+     3,
+     1,
+     -1,
+     1,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "class": "C20",
+    "match": true,
+    "rep": 68109,
+    "t1_to_t6": [
+     1,
+     3,
+     1,
+     -1,
+     1,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     -1,
+     -1,
+     2,
+     -1,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     -1,
+     -1,
+     2,
+     -1,
+     -1,
+     1
+    ],
+    "class": "C7",
+    "match": true,
+    "rep": 68121,
+    "t1_to_t6": [
+     2,
+     4,
+     -1,
+     4,
+     2,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     1,
+     -1,
+     -2,
+     -1,
+     1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     1,
+     -1,
+     -2,
+     -1,
+     1,
+     1
+    ],
+    "class": "C8",
+    "match": true,
+    "rep": 68125,
+    "t1_to_t6": [
+     0,
+     4,
+     3,
+     4,
+     0,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "class": "C23",
+    "match": true,
+    "rep": 68169,
+    "t1_to_t6": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     -2,
+     -2,
+     0,
+     2,
+     2,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     -2,
+     -2,
+     0,
+     2,
+     2,
+     1
+    ],
+    "class": "C22",
+    "match": true,
+    "rep": 68173,
+    "t1_to_t6": [
+     -1,
+     1,
+     5,
+     1,
+     -1,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    "class": "C13",
+    "match": true,
+    "rep": 68185,
+    "t1_to_t6": [
+     0,
+     2,
+     3,
+     -2,
+     0,
+     -1
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    "class": "C13",
+    "match": true,
+    "rep": 68189,
+    "t1_to_t6": [
+     0,
+     2,
+     3,
+     -2,
+     0,
+     -1
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     -1,
+     0,
+     0,
+     0,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     -1,
+     0,
+     0,
+     0,
+     -1,
+     1
+    ],
+    "class": "C15",
+    "match": true,
+    "rep": 69936,
+    "t1_to_t6": [
+     2,
+     2,
+     2,
+     2,
+     7,
+     2
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     1,
+     1,
+     0,
+     -1,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     1,
+     1,
+     0,
+     -1,
+     -1,
+     1
+    ],
+    "class": "C21",
+    "match": true,
+    "rep": 69968,
+    "t1_to_t6": [
+     2,
+     4,
+     5,
+     4,
+     2,
+     7
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     1,
+     -1,
+     0,
+     1,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     1,
+     -1,
+     0,
+     1,
+     -1,
+     1
+    ],
+    "class": "C24",
+    "match": true,
+    "rep": 69969,
+    "t1_to_t6": [
+     2,
+     0,
+     -1,
+     4,
+     2,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     -1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     -1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C25",
+    "match": true,
+    "rep": 70162,
+    "t1_to_t6": [
+     0,
+     2,
+     0,
+     2,
+     5,
+     2
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    "class": "C13",
+    "match": true,
+    "rep": 70178,
+    "t1_to_t6": [
+     0,
+     2,
+     3,
+     -2,
+     0,
+     -1
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     1,
+     -1,
+     0,
+     1,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     1,
+     -1,
+     0,
+     1,
+     -1,
+     1
+    ],
+    "class": "C24",
+    "match": true,
+    "rep": 70179,
+    "t1_to_t6": [
+     2,
+     0,
+     -1,
+     4,
+     2,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "class": "C20",
+    "match": true,
+    "rep": 70192,
+    "t1_to_t6": [
+     1,
+     3,
+     1,
+     -1,
+     1,
+     3
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "class": "C14",
+    "match": true,
+    "rep": 70193,
+    "t1_to_t6": [
+     1,
+     1,
+     -2,
+     1,
+     1,
+     -2
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "class": "C14",
+    "match": true,
+    "rep": 72226,
+    "t1_to_t6": [
+     1,
+     1,
+     -2,
+     1,
+     1,
+     -2
+    ]
+   },
+   {
+    "chi_from_character": [
+     1,
+     -1,
+     0,
+     0,
+     0,
+     -1,
+     1
+    ],
+    "chi_from_points": [
+     1,
+     -1,
+     0,
+     0,
+     0,
+     -1,
+     1
+    ],
+    "class": "C15",
+    "match": true,
+    "rep": 73248,
+    "t1_to_t6": [
+     2,
+     2,
+     2,
+     2,
+     7,
+     2
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     -1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     -1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "class": "C25",
+    "match": true,
+    "rep": 73250,
+    "t1_to_t6": [
+     0,
+     2,
+     0,
+     2,
+     5,
+     2
+    ]
+   },
+   {
+    "chi_from_character": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "chi_from_points": [
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "class": "C20",
+    "match": true,
+    "rep": 78091,
+    "t1_to_t6": [
+     1,
+     3,
+     1,
+     -1,
+     1,
+     3
+    ]
+   }
+  ]
+ },
+ "reflection_chi6": [
+  6,
+  2,
+  -2,
+  2,
+  0,
+  3,
+  1,
+  -1,
+  0,
+  -2,
+  -3,
+  1,
+  -1,
+  0,
+  1,
+  4,
+  0,
+  2,
+  -2,
+  0,
+  1,
+  -2,
+  0,
+  1,
+  -1
+ ],
+ "reflection_row_index": 3,
+ "title": "Zeta functions and unit-root Weil polynomials of the 36 F2 cubic surfaces",
+ "tower_verification": {
+  "class_mismatches": [],
+  "direct_mismatches": 0,
+  "evidence_note": "direct: q=2..256 (d<=8), point counts from actual enumeration (q=2 checked here directly at 15 points / 35 lines; q=4..256 from the tower census scripts); formula_only: q>=512 (d=9..64) and the 5 missing gcd types use N=q^2+1+q*t from the class trace, so their mismatch count 0 is a consistency check, not independent evidence.",
+  "formula_only_mismatches": 0,
+  "line_mismatches": [],
+  "n_direct_fields": 8,
+  "n_direct_rows": 288,
+  "n_fields": 69,
+  "n_formula_only_fields": 61,
+  "n_formula_only_rows": 2196,
+  "n_rows": 2484,
+  "per_field": [
+   {
+    "class_mismatches": 0,
+    "d": 1,
+    "evidence": "direct",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 2,
+    "rows": 36,
+    "source": "f2_isomorphism_classes.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 10,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1024,
+    "rows": 36,
+    "source": "f1024_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 20,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1048576,
+    "rows": 36,
+    "source": "f1048576_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 30,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1073741824,
+    "rows": 36,
+    "source": "f1073741824_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 40,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1099511627776,
+    "rows": 36,
+    "source": "f1099511627776_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 50,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1125899906842624,
+    "rows": 36,
+    "source": "f1125899906842624_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 60,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1152921504606846976,
+    "rows": 36,
+    "source": "f1152921504606846976_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 7,
+    "evidence": "direct",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 128,
+    "rows": 36,
+    "source": "f128_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 17,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 131072,
+    "rows": 36,
+    "source": "f131072_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 27,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 134217728,
+    "rows": 36,
+    "source": "f134217728_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 37,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 137438953472,
+    "rows": 36,
+    "source": "f137438953472_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 47,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 140737488355328,
+    "rows": 36,
+    "source": "f140737488355328_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 57,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 144115188075855872,
+    "rows": 36,
+    "source": "f144115188075855872_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 14,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 16384,
+    "rows": 36,
+    "source": "f16384_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 24,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 16777216,
+    "rows": 36,
+    "source": "f16777216_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 4,
+    "evidence": "direct",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 16,
+    "rows": 36,
+    "source": "f16_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 34,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 17179869184,
+    "rows": 36,
+    "source": "f17179869184_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 44,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 17592186044416,
+    "rows": 36,
+    "source": "f17592186044416_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 54,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 18014398509481984,
+    "rows": 36,
+    "source": "f18014398509481984_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 64,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 18446744073709551616,
+    "rows": 36,
+    "source": "f18446744073709551616_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 11,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 2048,
+    "rows": 36,
+    "source": "f2048_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 21,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 2097152,
+    "rows": 36,
+    "source": "f2097152_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 31,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 2147483648,
+    "rows": 36,
+    "source": "f2147483648_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 41,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 2199023255552,
+    "rows": 36,
+    "source": "f2199023255552_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 51,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 2251799813685248,
+    "rows": 36,
+    "source": "f2251799813685248_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 61,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 2305843009213693952,
+    "rows": 36,
+    "source": "f2305843009213693952_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 8,
+    "evidence": "direct",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 256,
+    "rows": 36,
+    "source": "f256_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 18,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 262144,
+    "rows": 36,
+    "source": "f262144_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 28,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 268435456,
+    "rows": 36,
+    "source": "f268435456_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 38,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 274877906944,
+    "rows": 36,
+    "source": "f274877906944_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 48,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 281474976710656,
+    "rows": 36,
+    "source": "f281474976710656_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 58,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 288230376151711744,
+    "rows": 36,
+    "source": "f288230376151711744_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 15,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 32768,
+    "rows": 36,
+    "source": "f32768_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 5,
+    "evidence": "direct",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 32,
+    "rows": 36,
+    "source": "f32_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 25,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 33554432,
+    "rows": 36,
+    "source": "f33554432_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 35,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 34359738368,
+    "rows": 36,
+    "source": "f34359738368_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 45,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 35184372088832,
+    "rows": 36,
+    "source": "f35184372088832_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 55,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 36028797018963968,
+    "rows": 36,
+    "source": "f36028797018963968_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 12,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 4096,
+    "rows": 36,
+    "source": "f4096_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 22,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 4194304,
+    "rows": 36,
+    "source": "f4194304_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 32,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 4294967296,
+    "rows": 36,
+    "source": "f4294967296_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 42,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 4398046511104,
+    "rows": 36,
+    "source": "f4398046511104_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 52,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 4503599627370496,
+    "rows": 36,
+    "source": "f4503599627370496_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 62,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 4611686018427387904,
+    "rows": 36,
+    "source": "f4611686018427387904_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 2,
+    "evidence": "direct",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 4,
+    "rows": 36,
+    "source": "f4_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 9,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 512,
+    "rows": 36,
+    "source": "f512_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 19,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 524288,
+    "rows": 36,
+    "source": "f524288_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 29,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 536870912,
+    "rows": 36,
+    "source": "f536870912_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 39,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 549755813888,
+    "rows": 36,
+    "source": "f549755813888_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 49,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 562949953421312,
+    "rows": 36,
+    "source": "f562949953421312_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 59,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 576460752303423488,
+    "rows": 36,
+    "source": "f576460752303423488_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 6,
+    "evidence": "direct",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 64,
+    "rows": 36,
+    "source": "f64_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 16,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 65536,
+    "rows": 36,
+    "source": "f65536_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 26,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 67108864,
+    "rows": 36,
+    "source": "f67108864_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 36,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 68719476736,
+    "rows": 36,
+    "source": "f68719476736_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 46,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 70368744177664,
+    "rows": 36,
+    "source": "f70368744177664_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 56,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 72057594037927936,
+    "rows": 36,
+    "source": "f72057594037927936_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 13,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 8192,
+    "rows": 36,
+    "source": "f8192_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 23,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 8388608,
+    "rows": 36,
+    "source": "f8388608_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 33,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 8589934592,
+    "rows": 36,
+    "source": "f8589934592_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 43,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 8796093022208,
+    "rows": 36,
+    "source": "f8796093022208_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 3,
+    "evidence": "direct",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 8,
+    "rows": 36,
+    "source": "f8_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 53,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 9007199254740992,
+    "rows": 36,
+    "source": "f9007199254740992_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 63,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 9223372036854775808,
+    "rows": 36,
+    "source": "f9223372036854775808_base_change_geometry.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 72,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 4722366482869645213696,
+    "rows": 36,
+    "source": "gcd_missing_types.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 90,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1237940039285380274899124224,
+    "rows": 36,
+    "source": "gcd_missing_types.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 120,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1329227995784915872903807060280344576,
+    "rows": 36,
+    "source": "gcd_missing_types.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 180,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 1532495540865888858358347027150309183618739122183602176,
+    "rows": 36,
+    "source": "gcd_missing_types.json"
+   },
+   {
+    "class_mismatches": 0,
+    "d": 360,
+    "evidence": "formula_only",
+    "line_mismatches": 0,
+    "point_mismatches": 0,
+    "q": 2348542582773833227889480596789337027375682548908319870707290971532209025114608443463698998384768703031934976,
+    "rows": 36,
+    "source": "gcd_missing_types.json"
+   }
+  ],
+  "point_mismatches": []
+ }
+}

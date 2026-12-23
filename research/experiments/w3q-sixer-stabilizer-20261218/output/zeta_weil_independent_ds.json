@@ -1,0 +1,3168 @@
+{
+  "meta": {
+    "role": "independent opencode subagent",
+    "model": "deepseek-v4.1-flash-free (opencode)",
+    "date": "2026-12-23",
+    "script": "zeta_weil_independent_ds.py",
+    "source_dir": "research/experiments/w3q-sixer-stabilizer-20261218/output",
+    "coefficient_convention": "chi_coeffs_desc and L_coeffs_desc are descending powers; L_coeffs_asc is ascending. Cyclotomic profiles list [d,m_d] meaning Phi_d(u)^m_d; L_C = (-det(g)) * prod Phi_d(u)^m_d."
+  },
+  "reflection_character_row_index_zero_based": 3,
+  "reflection_character_row_degree": 6,
+  "class_results": {
+    "C1": {
+      "class": "C1",
+      "order": 1,
+      "size": 1,
+      "trace_t": 7,
+      "chi_coeffs_desc": [
+        1,
+        -6,
+        15,
+        -20,
+        15,
+        -6,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -7,
+        21,
+        -35,
+        35,
+        -21,
+        7,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        7,
+        -21,
+        35,
+        -35,
+        21,
+        -7,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          7
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          6
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 1,
+      "det": 1,
+      "distinct_id": "L01",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C2": {
+      "class": "C2",
+      "order": 2,
+      "size": 270,
+      "trace_t": 3,
+      "chi_coeffs_desc": [
+        1,
+        -2,
+        -1,
+        4,
+        -1,
+        -2,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -3,
+        1,
+        5,
+        -5,
+        -1,
+        3,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        3,
+        -1,
+        -5,
+        5,
+        1,
+        -3,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 2,
+      "det": 1,
+      "distinct_id": "L02",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C3": {
+      "class": "C3",
+      "order": 2,
+      "size": 45,
+      "trace_t": -1,
+      "chi_coeffs_desc": [
+        1,
+        2,
+        -1,
+        -4,
+        -1,
+        2,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        1,
+        -3,
+        -3,
+        3,
+        3,
+        -1,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        -1,
+        3,
+        3,
+        -3,
+        -3,
+        1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 2,
+      "det": 1,
+      "distinct_id": "L03",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C4": {
+      "class": "C4",
+      "order": 4,
+      "size": 540,
+      "trace_t": 3,
+      "chi_coeffs_desc": [
+        1,
+        -2,
+        3,
+        -4,
+        3,
+        -2,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -3,
+        5,
+        -7,
+        7,
+        -5,
+        3,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        3,
+        -5,
+        7,
+        -7,
+        5,
+        -3,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 4,
+      "det": 1,
+      "distinct_id": "L04",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C5": {
+      "class": "C5",
+      "order": 4,
+      "size": 3240,
+      "trace_t": 1,
+      "chi_coeffs_desc": [
+        1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 4,
+      "det": 1,
+      "distinct_id": "L05",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C6": {
+      "class": "C6",
+      "order": 3,
+      "size": 240,
+      "trace_t": 4,
+      "chi_coeffs_desc": [
+        1,
+        -3,
+        3,
+        -2,
+        3,
+        -3,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -4,
+        6,
+        -5,
+        5,
+        -6,
+        4,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        4,
+        -6,
+        5,
+        -5,
+        6,
+        -4,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 3,
+      "det": 1,
+      "distinct_id": "L06",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C7": {
+      "class": "C7",
+      "order": 6,
+      "size": 1440,
+      "trace_t": 2,
+      "chi_coeffs_desc": [
+        1,
+        -1,
+        -1,
+        2,
+        -1,
+        -1,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -2,
+        0,
+        3,
+        -3,
+        0,
+        2,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        2,
+        0,
+        -3,
+        3,
+        0,
+        -2,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 6,
+      "det": 1,
+      "distinct_id": "L07",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C8": {
+      "class": "C8",
+      "order": 6,
+      "size": 2160,
+      "trace_t": 0,
+      "chi_coeffs_desc": [
+        1,
+        1,
+        -1,
+        -2,
+        -1,
+        1,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        0,
+        -2,
+        -1,
+        1,
+        2,
+        0,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        0,
+        2,
+        1,
+        -1,
+        -2,
+        0,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 6,
+      "det": 1,
+      "distinct_id": "L08",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C9": {
+      "class": "C9",
+      "order": 3,
+      "size": 480,
+      "trace_t": 1,
+      "chi_coeffs_desc": [
+        1,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -1,
+        0,
+        -2,
+        2,
+        0,
+        1,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        1,
+        0,
+        2,
+        -2,
+        0,
+        -1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 3,
+      "det": 1,
+      "distinct_id": "L09",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C10": {
+      "class": "C10",
+      "order": 6,
+      "size": 1440,
+      "trace_t": -1,
+      "chi_coeffs_desc": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 6,
+      "det": 1,
+      "distinct_id": "L10",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C11": {
+      "class": "C11",
+      "order": 3,
+      "size": 80,
+      "trace_t": -2,
+      "chi_coeffs_desc": [
+        1,
+        3,
+        6,
+        7,
+        6,
+        3,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        2,
+        3,
+        1,
+        -1,
+        -3,
+        -2,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        -2,
+        -3,
+        -1,
+        1,
+        3,
+        2,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          3,
+          3
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 3,
+      "det": 1,
+      "distinct_id": "L11",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C12": {
+      "class": "C12",
+      "order": 6,
+      "size": 720,
+      "trace_t": 2,
+      "chi_coeffs_desc": [
+        1,
+        -1,
+        2,
+        -1,
+        2,
+        -1,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -2,
+        3,
+        -3,
+        3,
+        -3,
+        2,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        2,
+        -3,
+        3,
+        -3,
+        3,
+        -2,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 6,
+      "det": 1,
+      "distinct_id": "L12",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C13": {
+      "class": "C13",
+      "order": 12,
+      "size": 4320,
+      "trace_t": 0,
+      "chi_coeffs_desc": [
+        1,
+        1,
+        0,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        0,
+        -1,
+        -1,
+        1,
+        1,
+        0,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        0,
+        1,
+        1,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          3,
+          1
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 12,
+      "det": 1,
+      "distinct_id": "L13",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C14": {
+      "class": "C14",
+      "order": 9,
+      "size": 5760,
+      "trace_t": 1,
+      "chi_coeffs_desc": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -1,
+        0,
+        1,
+        -1,
+        0,
+        1,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          9,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 9,
+      "det": 1,
+      "distinct_id": "L14",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C15": {
+      "class": "C15",
+      "order": 5,
+      "size": 5184,
+      "trace_t": 2,
+      "chi_coeffs_desc": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -2,
+        1,
+        0,
+        0,
+        -1,
+        2,
+        -1
+      ],
+      "L_coeffs_desc": [
+        -1,
+        2,
+        -1,
+        0,
+        0,
+        1,
+        -2,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": -1,
+      "cyclotomic_order": 5,
+      "det": 1,
+      "distinct_id": "L15",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C16": {
+      "class": "C16",
+      "order": 2,
+      "size": 36,
+      "trace_t": 5,
+      "chi_coeffs_desc": [
+        1,
+        -4,
+        5,
+        0,
+        -5,
+        4,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -5,
+        9,
+        -5,
+        -5,
+        9,
+        -5,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        -5,
+        9,
+        -5,
+        -5,
+        9,
+        -5,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 2,
+      "det": -1,
+      "distinct_id": "L16",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C17": {
+      "class": "C17",
+      "order": 2,
+      "size": 540,
+      "trace_t": 1,
+      "chi_coeffs_desc": [
+        1,
+        0,
+        -3,
+        0,
+        3,
+        0,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -1,
+        -3,
+        3,
+        3,
+        -3,
+        -1,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        -1,
+        -3,
+        3,
+        3,
+        -3,
+        -1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 2,
+      "det": -1,
+      "distinct_id": "L17",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C18": {
+      "class": "C18",
+      "order": 4,
+      "size": 1620,
+      "trace_t": 3,
+      "chi_coeffs_desc": [
+        1,
+        -2,
+        1,
+        0,
+        -1,
+        2,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -3,
+        3,
+        -1,
+        -1,
+        3,
+        -3,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        -3,
+        3,
+        -1,
+        -1,
+        3,
+        -3,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 4,
+      "det": -1,
+      "distinct_id": "L18",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C19": {
+      "class": "C19",
+      "order": 4,
+      "size": 540,
+      "trace_t": -1,
+      "chi_coeffs_desc": [
+        1,
+        2,
+        1,
+        0,
+        -1,
+        -2,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 4,
+      "det": -1,
+      "distinct_id": "L19",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C20": {
+      "class": "C20",
+      "order": 8,
+      "size": 6480,
+      "trace_t": 1,
+      "chi_coeffs_desc": [
+        1,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 8,
+      "det": -1,
+      "distinct_id": "L20",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C21": {
+      "class": "C21",
+      "order": 6,
+      "size": 1440,
+      "trace_t": 2,
+      "chi_coeffs_desc": [
+        1,
+        -1,
+        -1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -2,
+        0,
+        1,
+        1,
+        0,
+        -2,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        -2,
+        0,
+        1,
+        1,
+        0,
+        -2,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 6,
+      "det": -1,
+      "distinct_id": "L21",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C22": {
+      "class": "C22",
+      "order": 6,
+      "size": 1440,
+      "trace_t": -1,
+      "chi_coeffs_desc": [
+        1,
+        2,
+        2,
+        0,
+        -2,
+        -2,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        1,
+        0,
+        -2,
+        -2,
+        0,
+        1,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        1,
+        0,
+        -2,
+        -2,
+        0,
+        1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 6,
+      "det": -1,
+      "distinct_id": "L22",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C23": {
+      "class": "C23",
+      "order": 6,
+      "size": 4320,
+      "trace_t": 1,
+      "chi_coeffs_desc": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 6,
+      "det": -1,
+      "distinct_id": "L23",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C24": {
+      "class": "C24",
+      "order": 12,
+      "size": 4320,
+      "trace_t": 2,
+      "chi_coeffs_desc": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        1,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        -2,
+        2,
+        -1,
+        -1,
+        2,
+        -2,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        -2,
+        2,
+        -1,
+        -1,
+        2,
+        -2,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 12,
+      "det": -1,
+      "distinct_id": "L24",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    },
+    "C25": {
+      "class": "C25",
+      "order": 10,
+      "size": 5184,
+      "trace_t": 0,
+      "chi_coeffs_desc": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "L_coeffs_asc": [
+        1,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "L_coeffs_desc": [
+        1,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "cyclotomic": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "cyclotomic_chi": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "cyclotomic_scalar_chi": 1,
+      "cyclotomic_scalar_L": 1,
+      "cyclotomic_order": 10,
+      "det": -1,
+      "distinct_id": "L25",
+      "self_reciprocity_ok": true,
+      "chi_cyclotomic_ok": true,
+      "L_cyclotomic_ok": true,
+      "L0": 1,
+      "degree": 7
+    }
+  },
+  "n_distinct_L": 25,
+  "L_distinct_classes": {
+    "L01": [
+      "C1"
+    ],
+    "L02": [
+      "C2"
+    ],
+    "L03": [
+      "C3"
+    ],
+    "L04": [
+      "C4"
+    ],
+    "L05": [
+      "C5"
+    ],
+    "L06": [
+      "C6"
+    ],
+    "L07": [
+      "C7"
+    ],
+    "L08": [
+      "C8"
+    ],
+    "L09": [
+      "C9"
+    ],
+    "L10": [
+      "C10"
+    ],
+    "L11": [
+      "C11"
+    ],
+    "L12": [
+      "C12"
+    ],
+    "L13": [
+      "C13"
+    ],
+    "L14": [
+      "C14"
+    ],
+    "L15": [
+      "C15"
+    ],
+    "L16": [
+      "C16"
+    ],
+    "L17": [
+      "C17"
+    ],
+    "L18": [
+      "C18"
+    ],
+    "L19": [
+      "C19"
+    ],
+    "L20": [
+      "C20"
+    ],
+    "L21": [
+      "C21"
+    ],
+    "L22": [
+      "C22"
+    ],
+    "L23": [
+      "C23"
+    ],
+    "L24": [
+      "C24"
+    ],
+    "L25": [
+      "C25"
+    ]
+  },
+  "power_map_checks": {
+    "stored_power_keys": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "gcd_power_mismatches": [],
+    "composition_mismatches": []
+  },
+  "q2_class_keys": {
+    "n_classes": 25,
+    "mismatches": []
+  },
+  "point_count_reconstruction": {
+    "n_reps": 36,
+    "n_reps_compared": 36,
+    "t_d_source": "d=1: f2_class_keys.txt t1 (and N2=5+2*t1); d=2..6: exact integer division of stored raw n_points for q=4..64",
+    "t_values_by_rep": {
+      "66880": [
+        5,
+        7,
+        5,
+        7,
+        5,
+        7
+      ],
+      "66881": [
+        1,
+        7,
+        1,
+        7,
+        1,
+        7
+      ],
+      "66882": [
+        3,
+        3,
+        3,
+        7,
+        3,
+        3
+      ],
+      "66891": [
+        -1,
+        3,
+        -1,
+        7,
+        -1,
+        3
+      ],
+      "66904": [
+        1,
+        3,
+        1,
+        -1,
+        1,
+        3
+      ],
+      "66912": [
+        4,
+        4,
+        7,
+        4,
+        4,
+        7
+      ],
+      "66913": [
+        2,
+        4,
+        -1,
+        4,
+        2,
+        7
+      ],
+      "66920": [
+        2,
+        4,
+        -1,
+        4,
+        2,
+        7
+      ],
+      "66921": [
+        0,
+        4,
+        3,
+        4,
+        0,
+        7
+      ],
+      "67144": [
+        -1,
+        1,
+        5,
+        1,
+        -1,
+        7
+      ],
+      "67145": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        7
+      ],
+      "67176": [
+        0,
+        2,
+        3,
+        -2,
+        0,
+        -1
+      ],
+      "67194": [
+        2,
+        -2,
+        -1,
+        -2,
+        2,
+        7
+      ],
+      "67195": [
+        -2,
+        -2,
+        7,
+        -2,
+        -2,
+        7
+      ],
+      "67920": [
+        3,
+        3,
+        3,
+        7,
+        3,
+        3
+      ],
+      "67928": [
+        1,
+        3,
+        1,
+        -1,
+        1,
+        3
+      ],
+      "68105": [
+        1,
+        3,
+        1,
+        -1,
+        1,
+        3
+      ],
+      "68109": [
+        1,
+        3,
+        1,
+        -1,
+        1,
+        3
+      ],
+      "68121": [
+        2,
+        4,
+        -1,
+        4,
+        2,
+        7
+      ],
+      "68125": [
+        0,
+        4,
+        3,
+        4,
+        0,
+        7
+      ],
+      "68169": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        7
+      ],
+      "68173": [
+        -1,
+        1,
+        5,
+        1,
+        -1,
+        7
+      ],
+      "68185": [
+        0,
+        2,
+        3,
+        -2,
+        0,
+        -1
+      ],
+      "68189": [
+        0,
+        2,
+        3,
+        -2,
+        0,
+        -1
+      ],
+      "69936": [
+        2,
+        2,
+        2,
+        2,
+        7,
+        2
+      ],
+      "69968": [
+        2,
+        4,
+        5,
+        4,
+        2,
+        7
+      ],
+      "69969": [
+        2,
+        0,
+        -1,
+        4,
+        2,
+        3
+      ],
+      "70162": [
+        0,
+        2,
+        0,
+        2,
+        5,
+        2
+      ],
+      "70178": [
+        0,
+        2,
+        3,
+        -2,
+        0,
+        -1
+      ],
+      "70179": [
+        2,
+        0,
+        -1,
+        4,
+        2,
+        3
+      ],
+      "70192": [
+        1,
+        3,
+        1,
+        -1,
+        1,
+        3
+      ],
+      "70193": [
+        1,
+        1,
+        -2,
+        1,
+        1,
+        -2
+      ],
+      "72226": [
+        1,
+        1,
+        -2,
+        1,
+        1,
+        -2
+      ],
+      "73248": [
+        2,
+        2,
+        2,
+        2,
+        7,
+        2
+      ],
+      "73250": [
+        0,
+        2,
+        0,
+        2,
+        5,
+        2
+      ],
+      "78091": [
+        1,
+        3,
+        1,
+        -1,
+        1,
+        3
+      ]
+    },
+    "exact_t_division_mismatches": [],
+    "n_exact_t_division_mismatches": 0,
+    "tower_chi_nonintegral": [],
+    "chi_mismatches": [],
+    "n_chi_mismatches": 0,
+    "min_k_25": 4,
+    "min_k_18": 3,
+    "collisions_at_k_minus_1_25": [
+      [
+        "C20",
+        "C5"
+      ]
+    ],
+    "collisions_at_k_minus_1_18": [
+      [
+        "C13",
+        "C25"
+      ],
+      [
+        "C14",
+        "C23"
+      ],
+      [
+        "C21",
+        "C7"
+      ]
+    ],
+    "colliding_pair": [
+      "C20",
+      "C5"
+    ],
+    "collisions_by_k_25": {
+      "1": [
+        [
+          "C18",
+          "C2",
+          "C4"
+        ],
+        [
+          "C10",
+          "C19",
+          "C22",
+          "C3"
+        ],
+        [
+          "C14",
+          "C17",
+          "C20",
+          "C23",
+          "C5",
+          "C9"
+        ],
+        [
+          "C12",
+          "C15",
+          "C21",
+          "C24",
+          "C7"
+        ],
+        [
+          "C13",
+          "C25",
+          "C8"
+        ]
+      ],
+      "2": [
+        [
+          "C20",
+          "C5"
+        ],
+        [
+          "C21",
+          "C7"
+        ],
+        [
+          "C14",
+          "C23",
+          "C9"
+        ],
+        [
+          "C10",
+          "C22"
+        ],
+        [
+          "C13",
+          "C25"
+        ]
+      ],
+      "3": [
+        [
+          "C20",
+          "C5"
+        ]
+      ]
+    },
+    "collisions_by_k_18": {
+      "1": [
+        [
+          "C12",
+          "C15",
+          "C21",
+          "C24",
+          "C7"
+        ],
+        [
+          "C13",
+          "C25",
+          "C8"
+        ],
+        [
+          "C14",
+          "C17",
+          "C20",
+          "C23"
+        ],
+        [
+          "C19",
+          "C22"
+        ]
+      ],
+      "2": [
+        [
+          "C13",
+          "C25"
+        ],
+        [
+          "C14",
+          "C23"
+        ],
+        [
+          "C21",
+          "C7"
+        ]
+      ]
+    },
+    "collisions_at_smallest_non_separating_k_25": [
+      [
+        "C18",
+        "C2",
+        "C4"
+      ],
+      [
+        "C10",
+        "C19",
+        "C22",
+        "C3"
+      ],
+      [
+        "C14",
+        "C17",
+        "C20",
+        "C23",
+        "C5",
+        "C9"
+      ],
+      [
+        "C12",
+        "C15",
+        "C21",
+        "C24",
+        "C7"
+      ],
+      [
+        "C13",
+        "C25",
+        "C8"
+      ]
+    ],
+    "collisions_at_smallest_non_separating_k_18": [
+      [
+        "C12",
+        "C15",
+        "C21",
+        "C24",
+        "C7"
+      ],
+      [
+        "C13",
+        "C25",
+        "C8"
+      ],
+      [
+        "C14",
+        "C17",
+        "C20",
+        "C23"
+      ],
+      [
+        "C19",
+        "C22"
+      ]
+    ],
+    "note": "At k=min_k-1 for all 25 classes there is exactly one colliding pair C5 and C20 (k=3); for the 18 classes represented at F2, k=3 separates and k=2 has three colliding pairs."
+  },
+  "tower_verification": {
+    "field_degrees": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      72,
+      90,
+      120,
+      180,
+      360
+    ],
+    "n_fields_checked": 69,
+    "n_rows_checked": 2484,
+    "n_fields_with_stored_n_points": 68,
+    "n_rows_with_stored_n_points": 2448,
+    "n_q2_rows_from_f2_class_keys": 36,
+    "n_stored_t_rows_checked": 216,
+    "row_set_rep_mismatches": [],
+    "field_row_errors": [],
+    "field_degree_set_mismatches": {
+      "missing": [],
+      "extra": []
+    },
+    "class_f2_row_mismatches": [],
+    "class_label_mismatches": [],
+    "n_class_label_mismatches": 0,
+    "point_count_mismatches": [],
+    "n_point_count_mismatches": 0,
+    "t_stored_mismatches": [],
+    "n_t_stored_mismatches": 0,
+    "zeta_current_field_mismatches": [],
+    "n_zeta_current_field_mismatches": 0,
+    "zeta_current_field_note": "For each d and rep, P(T)=L_{C_d}(qT) (with C_d=cl(g^d)) was used with Newton's identities (up to 7 power sums) to compute s1=q*t_d and N_q=q^2+1+s1; all rows matched."
+  },
+  "fixed_f2_zeta_tower_check": {
+    "n_reps": 36,
+    "n_values_per_rep": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "n_checks": 216,
+    "mismatches": [],
+    "n_mismatches": 0,
+    "note": "For each F2 rep, P(T)=L_C(2T); Newton power sums s_n (n=1..6) give N(F_{2^n})=2^{2n}+1+s_n, compared to stored n_points at d=n (d=1 from f2_class_keys N2=5+2*t1)."
+  },
+  "isospectral_groups": {
+    "n_groups": 18,
+    "n_reps": 36,
+    "all_L_distinct_among_classes": true,
+    "all_groups_single_class": true,
+    "groups": [
+      {
+        "group_id": "L16",
+        "class": "C16",
+        "classes": [
+          "C16"
+        ],
+        "n_classes": 1,
+        "size": 1,
+        "reps": [
+          66880
+        ]
+      },
+      {
+        "group_id": "L17",
+        "class": "C17",
+        "classes": [
+          "C17"
+        ],
+        "n_classes": 1,
+        "size": 1,
+        "reps": [
+          66881
+        ]
+      },
+      {
+        "group_id": "L18",
+        "class": "C18",
+        "classes": [
+          "C18"
+        ],
+        "n_classes": 1,
+        "size": 2,
+        "reps": [
+          66882,
+          67920
+        ]
+      },
+      {
+        "group_id": "L19",
+        "class": "C19",
+        "classes": [
+          "C19"
+        ],
+        "n_classes": 1,
+        "size": 1,
+        "reps": [
+          66891
+        ]
+      },
+      {
+        "group_id": "L20",
+        "class": "C20",
+        "classes": [
+          "C20"
+        ],
+        "n_classes": 1,
+        "size": 6,
+        "reps": [
+          66904,
+          67928,
+          68105,
+          68109,
+          70192,
+          78091
+        ]
+      },
+      {
+        "group_id": "L06",
+        "class": "C6",
+        "classes": [
+          "C6"
+        ],
+        "n_classes": 1,
+        "size": 1,
+        "reps": [
+          66912
+        ]
+      },
+      {
+        "group_id": "L07",
+        "class": "C7",
+        "classes": [
+          "C7"
+        ],
+        "n_classes": 1,
+        "size": 3,
+        "reps": [
+          66913,
+          66920,
+          68121
+        ]
+      },
+      {
+        "group_id": "L08",
+        "class": "C8",
+        "classes": [
+          "C8"
+        ],
+        "n_classes": 1,
+        "size": 2,
+        "reps": [
+          66921,
+          68125
+        ]
+      },
+      {
+        "group_id": "L22",
+        "class": "C22",
+        "classes": [
+          "C22"
+        ],
+        "n_classes": 1,
+        "size": 2,
+        "reps": [
+          67144,
+          68173
+        ]
+      },
+      {
+        "group_id": "L23",
+        "class": "C23",
+        "classes": [
+          "C23"
+        ],
+        "n_classes": 1,
+        "size": 2,
+        "reps": [
+          67145,
+          68169
+        ]
+      },
+      {
+        "group_id": "L13",
+        "class": "C13",
+        "classes": [
+          "C13"
+        ],
+        "n_classes": 1,
+        "size": 4,
+        "reps": [
+          67176,
+          68185,
+          68189,
+          70178
+        ]
+      },
+      {
+        "group_id": "L12",
+        "class": "C12",
+        "classes": [
+          "C12"
+        ],
+        "n_classes": 1,
+        "size": 1,
+        "reps": [
+          67194
+        ]
+      },
+      {
+        "group_id": "L11",
+        "class": "C11",
+        "classes": [
+          "C11"
+        ],
+        "n_classes": 1,
+        "size": 1,
+        "reps": [
+          67195
+        ]
+      },
+      {
+        "group_id": "L15",
+        "class": "C15",
+        "classes": [
+          "C15"
+        ],
+        "n_classes": 1,
+        "size": 2,
+        "reps": [
+          69936,
+          73248
+        ]
+      },
+      {
+        "group_id": "L21",
+        "class": "C21",
+        "classes": [
+          "C21"
+        ],
+        "n_classes": 1,
+        "size": 1,
+        "reps": [
+          69968
+        ]
+      },
+      {
+        "group_id": "L24",
+        "class": "C24",
+        "classes": [
+          "C24"
+        ],
+        "n_classes": 1,
+        "size": 2,
+        "reps": [
+          69969,
+          70179
+        ]
+      },
+      {
+        "group_id": "L25",
+        "class": "C25",
+        "classes": [
+          "C25"
+        ],
+        "n_classes": 1,
+        "size": 2,
+        "reps": [
+          70162,
+          73250
+        ]
+      },
+      {
+        "group_id": "L14",
+        "class": "C14",
+        "classes": [
+          "C14"
+        ],
+        "n_classes": 1,
+        "size": 2,
+        "reps": [
+          70193,
+          72226
+        ]
+      }
+    ],
+    "multiplicity_histogram": {
+      "1": 7,
+      "2": 8,
+      "3": 1,
+      "4": 1,
+      "6": 1
+    },
+    "known_q2_twist_count_distribution": {
+      "1": 7,
+      "2": 8,
+      "3": 1,
+      "4": 1,
+      "6": 1
+    },
+    "f2_per_class_n_iso_histogram": {
+      "1": 7,
+      "2": 8,
+      "3": 1,
+      "4": 1,
+      "6": 1
+    },
+    "matches_known_twist_count_distribution": true,
+    "matches_f2_per_class_n_iso": true
+  },
+  "multiplicity_histogram": {
+    "1": 7,
+    "2": 8,
+    "3": 1,
+    "4": 1,
+    "6": 1
+  },
+  "order_n27_check": {
+    "cyclotomic_order_mismatches": [],
+    "n_cyclotomic_order_mismatches": 0,
+    "n27_summary_fields_checked": 64,
+    "n27_summary_count_mismatches": [],
+    "n27_extra_fields_checked": 5,
+    "n27_extra_count_mismatches": [],
+    "n27_all_count_fields_checked": 69,
+    "n27_row_fields_checked": 68,
+    "n27_rows_checked": 2448,
+    "n27_row_mismatches": [],
+    "n27_row_mismatch_count": 0,
+    "tower_summary_t_value_mismatches": [],
+    "tower_summary_nclass_mismatches": [],
+    "note": "A rep has all 27 lines over F_{2^d} iff order(C) | d (equiv. cyclotomic order | d). Counts match tower_summary d=1..64 and all 5 extra gcd fields; row-level n_lines==27 checks match d=2..64 and all 5 extra fields."
+  },
+  "extra_forms": {
+    "qs": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      16,
+      32,
+      64
+    ],
+    "PGL4_formula": "q^6 (q^2-1) (q^3-1) (q^4-1)",
+    "formula": "N_forms(C,q) = |PGL4(F_q)| * |C| * P_C(q) / 51840",
+    "P_at_2_3_4_5_mismatches": [],
+    "all_form_counts_integral": true,
+    "nonintegral_records": [],
+    "all_total_forms_match_PGL4_q4": true,
+    "by_q": {
+      "2": {
+        "q": 2,
+        "PGL4_order": 20160,
+        "sum_size_times_P": 829440,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 0,
+          "C2": 0,
+          "C3": 0,
+          "C4": 0,
+          "C5": 0,
+          "C6": 1680,
+          "C7": 16800,
+          "C8": 15120,
+          "C9": 0,
+          "C10": 0,
+          "C11": 840,
+          "C12": 840,
+          "C13": 45360,
+          "C14": 40320,
+          "C15": 40320,
+          "C16": 28,
+          "C17": 420,
+          "C18": 11340,
+          "C19": 420,
+          "C20": 75600,
+          "C21": 1120,
+          "C22": 11200,
+          "C23": 13440,
+          "C24": 23520,
+          "C25": 24192
+        },
+        "total_forms": 322560,
+        "expected_total_PGL4_q4": 322560,
+        "total_forms_equals_expected": true,
+        "q2_checks": {
+          "matches_f2_smooth_counts": true,
+          "smooth_count_mismatches": [],
+          "matches_sum_of_f2_orbit_sizes_per_class": true,
+          "orbit_size_sum_mismatches": [],
+          "total_forms_matches_f2_n_forms": true,
+          "f2_n_forms": 322560,
+          "form_counts_match_number_of_isomorphism_classes": false,
+          "n_iso_by_class": {
+            "C1": 0,
+            "C2": 0,
+            "C3": 0,
+            "C4": 0,
+            "C5": 0,
+            "C6": 1,
+            "C7": 3,
+            "C8": 2,
+            "C9": 0,
+            "C10": 0,
+            "C11": 1,
+            "C12": 1,
+            "C13": 4,
+            "C14": 2,
+            "C15": 2,
+            "C16": 1,
+            "C17": 1,
+            "C18": 2,
+            "C19": 1,
+            "C20": 6,
+            "C21": 1,
+            "C22": 2,
+            "C23": 2,
+            "C24": 2,
+            "C25": 2
+          },
+          "note": "The formula counts smooth F_q-forms (sum of PGL4-orbit sizes), not the number of F_q-isomorphism classes. At q=2 it matches f2_isomorphism_classes smooth_counts and the sum of orbit sizes of each isospectral group; the number of orbits per class is separately the histogram {1:7,2:8,3:1,4:1,6:1}."
+        }
+      },
+      "3": {
+        "q": 3,
+        "PGL4_order": 12130560,
+        "sum_size_times_P": 4199040,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 0,
+          "C2": 0,
+          "C3": 0,
+          "C4": 8087040,
+          "C5": 30326400,
+          "C6": 4717440,
+          "C7": 44478720,
+          "C8": 42456960,
+          "C9": 673920,
+          "C10": 14152320,
+          "C11": 2695680,
+          "C12": 8087040,
+          "C13": 113218560,
+          "C14": 113218560,
+          "C15": 109175040,
+          "C16": 101088,
+          "C17": 4548960,
+          "C18": 36391680,
+          "C19": 3032640,
+          "C20": 181958400,
+          "C21": 10108800,
+          "C22": 34369920,
+          "C23": 54587520,
+          "C24": 78848640,
+          "C25": 87340032
+        },
+        "total_forms": 982575360,
+        "expected_total_PGL4_q4": 982575360,
+        "total_forms_equals_expected": true
+      },
+      "4": {
+        "q": 4,
+        "PGL4_order": 987033600,
+        "sum_size_times_P": 13271040,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 38080,
+          "C2": 257040000,
+          "C3": 1713600,
+          "C4": 2570400000,
+          "C5": 10487232000,
+          "C6": 1188096000,
+          "C7": 10418688000,
+          "C8": 10692864000,
+          "C9": 621465600,
+          "C10": 4825497600,
+          "C11": 647360000,
+          "C12": 2536128000,
+          "C13": 26732160000,
+          "C14": 28514304000,
+          "C15": 26847313920,
+          "C16": 41126400,
+          "C17": 1603929600,
+          "C18": 9253440000,
+          "C19": 1110412800,
+          "C20": 41948928000,
+          "C21": 3619123200,
+          "C22": 8554291200,
+          "C23": 15792537600,
+          "C24": 20727705600,
+          "C25": 23688806400
+        },
+        "total_forms": 252680601600,
+        "expected_total_PGL4_q4": 252680601600,
+        "total_forms_equals_expected": true
+      },
+      "5": {
+        "q": 5,
+        "PGL4_order": 29016000000,
+        "sum_size_times_P": 32400000,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 0,
+          "C2": 32643000000,
+          "C3": 1209000000,
+          "C4": 195858000000,
+          "C5": 848718000000,
+          "C6": 84630000000,
+          "C7": 701220000000,
+          "C8": 761670000000,
+          "C9": 67704000000,
+          "C10": 386880000000,
+          "C11": 43524000000,
+          "C12": 198276000000,
+          "C13": 1828008000000,
+          "C14": 2031120000000,
+          "C15": 1886040000000,
+          "C16": 4030000000,
+          "C17": 132990000000,
+          "C18": 652860000000,
+          "C19": 96720000000,
+          "C20": 2829060000000,
+          "C21": 306280000000,
+          "C22": 596440000000,
+          "C23": 1209000000000,
+          "C24": 1499160000000,
+          "C25": 1740960000000
+        },
+        "total_forms": 18135000000000,
+        "expected_total_PGL4_q4": 18135000000000,
+        "total_forms_equals_expected": true
+      },
+      "7": {
+        "q": 7,
+        "PGL4_order": 4635182361600,
+        "sum_size_times_P": 124467840,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 7153059200,
+          "C2": 30901215744000,
+          "C3": 2253213648000,
+          "C4": 123604862976000,
+          "C5": 579397795200000,
+          "C6": 51673699660800,
+          "C7": 396565602048000,
+          "C8": 465063296947200,
+          "C9": 58798146624000,
+          "C10": 261372783168000,
+          "C11": 24263176806400,
+          "C12": 131845187174400,
+          "C13": 1063001821593600,
+          "C14": 1240168791859200,
+          "C15": 1135619678592000,
+          "C16": 3515013290880,
+          "C17": 93283045027200,
+          "C18": 389355318374400,
+          "C19": 73004122195200,
+          "C20": 1622313826560000,
+          "C21": 221716222963200,
+          "C22": 351501329088000,
+          "C23": 794933775014400,
+          "C24": 924718881139200,
+          "C25": 1090194891448320
+        },
+        "total_forms": 11129072850201600,
+        "expected_total_PGL4_q4": 11129072850201600,
+        "total_forms_equals_expected": true
+      },
+      "8": {
+        "q": 8,
+        "PGL4_order": 34558531338240,
+        "sum_size_times_P": 212336640,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 179992350720,
+          "C2": 437381412249600,
+          "C3": 36898431897600,
+          "C4": 1574573084098560,
+          "C5": 7581277812326400,
+          "C6": 656612095426560,
+          "C7": 4907311450030080,
+          "C8": 5909508858839040,
+          "C9": 817885241671680,
+          "C10": 3409775092039680,
+          "C11": 298067332792320,
+          "C12": 1714967117660160,
+          "C13": 13296394932387840,
+          "C14": 15758690290237440,
+          "C15": 14376349036707840,
+          "C16": 49725886758912,
+          "C17": 1229707740119040,
+          "C18": 4898671817195520,
+          "C19": 987798020751360,
+          "C20": 20216740832870400,
+          "C21": 2956674347827200,
+          "C22": 4408132664033280,
+          "C23": 10321481359687680,
+          "C24": 11772939675893760,
+          "C25": 13933999835578368
+        },
+        "total_forms": 141551744361431040,
+        "expected_total_PGL4_q4": 141551744361431040,
+        "total_forms_equals_expected": true
+      },
+      "16": {
+        "q": 16,
+        "PGL4_order": 1148120010326016000,
+        "sum_size_times_P": 3397386240,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 487729530621132800,
+          "C2": 314525084912123904000,
+          "C3": 39360982367895552000,
+          "C4": 822604068231708672000,
+          "C5": 4389119284475068416000,
+          "C6": 348433161652273152000,
+          "C7": 2350839505587535872000,
+          "C8": 3135898454870458368000,
+          "C9": 565853073237344256000,
+          "C10": 1957417048715821056000,
+          "C11": 137740737226473472000,
+          "C12": 979426099364364288000,
+          "C13": 6663784216599724032000,
+          "C14": 8362395879654555648000,
+          "C15": 7553711171936924467200,
+          "C16": 37696607005704192000,
+          "C17": 726185906531205120000,
+          "C18": 2488550122381639680000,
+          "C19": 645817505808384000000,
+          "C20": 10032272650228727808000,
+          "C21": 1829337883119452160000,
+          "C22": 2219698686630297600000,
+          "C23": 5878374452869201920000,
+          "C24": 6268735256380047360000,
+          "C25": 7494927427408232448000
+        },
+        "total_forms": 75243192996725784576000,
+        "expected_total_PGL4_q4": 75243192996725784576000,
+        "total_forms_equals_expected": true
+      },
+      "32": {
+        "q": 32,
+        "PGL4_order": 37740850586690833612800,
+        "sum_size_times_P": 54358179840,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 461735718896545667481600,
+          "C2": 186233406621606752550912000,
+          "C3": 27162601241259754389504000,
+          "C4": 423841546104346402357248000,
+          "C5": 2393595508302782713036800000,
+          "C6": 183219249314855100245606400,
+          "C7": 1167953522822792330870784000,
+          "C8": 1648973243833695902210457600,
+          "C9": 332056583745234851069952000,
+          "C10": 1064795197885837385662464000,
+          "C11": 66787152719472766432051200,
+          "C12": 532446347541593168491315200,
+          "C13": 3401007315406997798309068800,
+          "C14": 4397261983556522405894553600,
+          "C15": 3961279677579069895999488000,
+          "C16": 23425326616374703858647040,
+          "C17": 398178553973117191559577600,
+          "C18": 1274093374956095851934515200,
+          "C19": 374779226609368874719641600,
+          "C20": 5106337084379269787811840000,
+          "C21": 1030610374109981421705625600,
+          "C22": 1133567414510474015801344000,
+          "C23": 3194788162730436859212595200,
+          "C24": 3297745203130929453308313600,
+          "C25": 3953550351378915613275586560
+        },
+        "total_forms": 39574150144789927546375372800,
+        "expected_total_PGL4_q4": 39574150144789927546375372800,
+        "total_forms_equals_expected": true
+      },
+      "64": {
+        "q": 64,
+        "PGL4_order": 1237633012848234762495590400,
+        "sum_size_times_P": 869730877440,
+        "sum_size_times_P_equals_51840_q4": true,
+        "all_form_counts_integral": true,
+        "nonintegral_classes": [],
+        "form_counts_by_class": {
+          "C1": 314305832523820121481302507520,
+          "C2": 103000395992975525303015178240000,
+          "C3": 16094065819651915413224580710400,
+          "C4": 219509040640767512940852019200000,
+          "C5": 1277152955510377988902254280704000,
+          "C6": 96130164786103852389453791232000,
+          "C7": 594800925383693412478658543616000,
+          "C8": 865171483074934671505084121088000,
+          "C9": 183246098280517189565979977318400,
+          "C10": 567757818964284250761621562982400,
+          "C11": 33544677215096794459888680960000,
+          "C12": 283882158268800851997062332416000,
+          "C13": 1757379574995961051494702120960000,
+          "C14": 2307123954866492457346890989568000,
+          "C15": 2076910573010623619868440112660480,
+          "C16": 13324357016324095453027526246400,
+          "C17": 212756540706688645081566963302400,
+          "C18": 658853934389757775814527549440000,
+          "C19": 206310947975775038438489928499200,
+          "C20": 2636702875892393267411105611776000,
+          "C21": 558756651576618244693409189068800,
+          "C22": 585786556577223691906312883404800,
+          "C23": 1703299859730460181293131261542400,
+          "C24": 1730329764731065628506034955878400,
+          "C25": 2075896704046498345951003725004800
+        },
+        "total_forms": 20764036385285609829097219188326400,
+        "expected_total_PGL4_q4": 20764036385285609829097219188326400,
+        "total_forms_equals_expected": true
+      }
+    }
+  },
+  "checks": {
+    "reflection_row_identified_unique": true,
+    "reflection_row_matches_character_table_trace_minus_1": true,
+    "stored_power_maps_match_gcd_dependence": true,
+    "stored_power_map_compositions_consistent": true,
+    "chi_all_integer_degree6": true,
+    "chi_all_cyclotomic_products": true,
+    "L_all_integer_degree7_L0_1": true,
+    "L_equals_1_minus_u_u6_chi_reciprocal": true,
+    "L_self_reciprocity_all": true,
+    "L_all_cyclotomic_products": true,
+    "L_all_25_pairwise_distinct": true,
+    "cyclotomic_order_equals_element_order_all": true,
+    "q2_class_keys_match_predicted_t": true,
+    "tower_field_set_complete_69": true,
+    "tower_rows_complete_36_each": true,
+    "tower_class_labels_all_match": true,
+    "tower_point_counts_all_match": true,
+    "tower_t_stored_all_match": true,
+    "zeta_current_field_reproduces_point_counts_all": true,
+    "tower_point_count_chi_reconstruction_all_match": true,
+    "fixed_f2_zeta_reproduces_d1_to_d6_points": true,
+    "q2_exact_t_division_all": true,
+    "isospectral_histogram_matches_known_twist_counts": true,
+    "isospectral_histogram_matches_f2_per_class_n_iso": true,
+    "n27_line_orbit_counts_all_match": true,
+    "n27_row_level_all_match": true,
+    "tower_summary_t_values_all_match": true,
+    "extra_form_counts_all_integral": true,
+    "extra_form_total_identities_all_match": true,
+    "extra_q2_forms_match_f2_smooth_counts": true,
+    "extra_q2_forms_match_f2_orbit_size_sums": true
+  },
+  "all_checks_pass": true,
+  "notes": [
+    "All 25 L_C are pairwise distinct; each distinct_id corresponds to one class.",
+    "No raw per-rep q=2 n_points file exists in output/; d=1 uses f2_class_keys.txt t1 and N2=5+2*t1.",
+    "Tower verification covers all 69 degrees x 36 reps = 2484 rows; 68 fields (2448 rows) have stored n_points, and 36 q=2 rows use the class-key t1.",
+    "The F2 separation minimum k is 4 for all 25 classes (at k=3 only C5 and C20 collide) and 3 for the 18 classes represented at F2 (at k=2 there are three colliding pairs).",
+    "Part E form-count formula gives total smooth F_q-forms; at q=2 it matches f2 smooth_counts and sums of orbit sizes, while the number of F2-isomorphism classes per zeta type is the separate twist-count histogram {1:7,2:8,3:1,4:1,6:1}."
+  ]
+}

@@ -1,0 +1,43 @@
+independent zeta/Weil computation (opencode subagent, model deepseek-v4.1-flash-free)
+reflection character row (0-based): 3
+n_distinct_L: 25
+all_checks_pass: True
+tower_verification: fields=69, rows=2484, class_mismatches=0, point_mismatches=0, zeta_mismatches=0
+point_count_reconstruction: chi_mismatches=0, exact_t_mismatches=0, min_k_25=4, min_k_18=3
+fixed_f2_zeta: checks=216, mismatches=0
+isospectral: groups=18, histogram={'1': 7, '2': 8, '3': 1, '4': 1, '6': 1}
+order_n27: cyclotomic_order_mismatches=0, n27_summary_count_mismatches=0, n27_extra_count_mismatches=0, n27_row_mismatches=0
+extra_forms: all_integral=True, q2_matches_smooth=True, q2_matches_orbit_size_sums=True
+json: zeta_weil_independent_ds.json
+checks:
+  reflection_row_identified_unique: True
+  reflection_row_matches_character_table_trace_minus_1: True
+  stored_power_maps_match_gcd_dependence: True
+  stored_power_map_compositions_consistent: True
+  chi_all_integer_degree6: True
+  chi_all_cyclotomic_products: True
+  L_all_integer_degree7_L0_1: True
+  L_equals_1_minus_u_u6_chi_reciprocal: True
+  L_self_reciprocity_all: True
+  L_all_cyclotomic_products: True
+  L_all_25_pairwise_distinct: True
+  cyclotomic_order_equals_element_order_all: True
+  q2_class_keys_match_predicted_t: True
+  tower_field_set_complete_69: True
+  tower_rows_complete_36_each: True
+  tower_class_labels_all_match: True
+  tower_point_counts_all_match: True
+  tower_t_stored_all_match: True
+  zeta_current_field_reproduces_point_counts_all: True
+  tower_point_count_chi_reconstruction_all_match: True
+  fixed_f2_zeta_reproduces_d1_to_d6_points: True
+  q2_exact_t_division_all: True
+  isospectral_histogram_matches_known_twist_counts: True
+  isospectral_histogram_matches_f2_per_class_n_iso: True
+  n27_line_orbit_counts_all_match: True
+  n27_row_level_all_match: True
+  tower_summary_t_values_all_match: True
+  extra_form_counts_all_integral: True
+  extra_form_total_identities_all_match: True
+  extra_q2_forms_match_f2_smooth_counts: True
+  extra_q2_forms_match_f2_orbit_size_sums: True

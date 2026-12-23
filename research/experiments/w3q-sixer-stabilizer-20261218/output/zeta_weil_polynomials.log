@@ -1,0 +1,45 @@
+reflection row 3 deg 6
+class  ord det  L(u)                         cyclotomic
+C1     1   1  -u^7+7*u^6-21*u^5+35*u^4-35*u^3+21*u^2-7*u+1  Phi1^6
+C2     2   1  -u^7+3*u^6-u^5-5*u^4+5*u^3+u^2-3*u+1  Phi1^4*Phi2^2
+C3     2   1  -u^7-u^6+3*u^5+3*u^4-3*u^3-3*u^2+u+1  Phi1^2*Phi2^4
+C4     4   1  -u^7+3*u^6-5*u^5+7*u^4-7*u^3+5*u^2-3*u+1  Phi1^2*Phi4^2
+C5     4   1  -u^7+u^6+u^5-u^4+u^3-u^2-u+1  Phi1^2*Phi2^2*Phi4
+C6     3   1  -u^7+4*u^6-6*u^5+5*u^4-5*u^3+6*u^2-4*u+1  Phi1^4*Phi3
+C7     6   1  -u^7+2*u^6-3*u^4+3*u^3-2*u+1  Phi1^2*Phi2^2*Phi6
+C8     6   1  -u^7+2*u^5+u^4-u^3-2*u^2+1    Phi1^2*Phi2^2*Phi3
+C9     3   1  -u^7+u^6+2*u^4-2*u^3-u+1      Phi1^2*Phi3^2
+C10    6   1  -u^7-u^6+u+1                  Phi2^2*Phi3*Phi6
+C11    3   1  -u^7-2*u^6-3*u^5-u^4+u^3+3*u^2+2*u+1  Phi3^3
+C12    6   1  -u^7+2*u^6-3*u^5+3*u^4-3*u^3+3*u^2-2*u+1  Phi3*Phi6^2
+C13   12   1  -u^7+u^5+u^4-u^3-u^2+1        Phi3*Phi12
+C14    9   1  -u^7+u^6-u^4+u^3-u+1          Phi9
+C15    5   1  -u^7+2*u^6-u^5+u^2-2*u+1      Phi1^2*Phi5
+C16    2  -1  u^7-5*u^6+9*u^5-5*u^4-5*u^3+9*u^2-5*u+1  Phi1^5*Phi2
+C17    2  -1  u^7-u^6-3*u^5+3*u^4+3*u^3-3*u^2-u+1  Phi1^3*Phi2^3
+C18    4  -1  u^7-3*u^6+3*u^5-u^4-u^3+3*u^2-3*u+1  Phi1^3*Phi2*Phi4
+C19    4  -1  u^7+u^6-u^5-u^4-u^3-u^2+u+1   Phi1*Phi2^3*Phi4
+C20    8  -1  u^7-u^6-u^5+u^4+u^3-u^2-u+1   Phi1*Phi2*Phi8
+C21    6  -1  u^7-2*u^6+u^4+u^3-2*u+1       Phi1^3*Phi2*Phi3
+C22    6  -1  u^7+u^6-2*u^4-2*u^3+u+1       Phi1*Phi2*Phi3^2
+C23    6  -1  u^7-u^6-u+1                   Phi1*Phi2*Phi3*Phi6
+C24   12  -1  u^7-2*u^6+2*u^5-u^4-u^3+2*u^2-2*u+1  Phi1*Phi2*Phi4*Phi6
+C25   10  -1  u^7-u^5-u^2+1                 Phi1*Phi2*Phi5
+distinct L: 25 groups: [['C1'], ['C2'], ['C3'], ['C4'], ['C5'], ['C6'], ['C7'], ['C8'], ['C9'], ['C10'], ['C11'], ['C12'], ['C13'], ['C14'], ['C15'], ['C16'], ['C17'], ['C18'], ['C19'], ['C20'], ['C21'], ['C22'], ['C23'], ['C24'], ['C25']]
+cyclotomic indices: [1, 2, 3, 4, 5, 6, 8, 9, 12] lcm: 360
+minimal k (25 classes): 4 collisions at k=3: [['C20', 'C5']]
+minimal k (18 F2 classes): 3
+tower: fields 69 rows 2484 | class mism 0 point mism 0 line mism 0
+  direct 8 fields / 288 rows mism 0; formula_only 61 fields / 2196 rows mism 0
+  q=2 direct point/line mismatches: 0
+point-count Newton reconstruction mismatches: 0
+isospectral groups: 18 hist: {'6': 1, '4': 1, '3': 1, '2': 8, '1': 7}
+n27 prediction mismatches: []
+mass ext: {'q2_forms_match_f2_per_class': True, 'all_integer_q2_to_q64': True, 'total_equals_pgl4_times_q4': True}
+  q=2 total_forms=322560 expected=322560 all_int=True
+  q=4 total_forms=252680601600 expected=252680601600 all_int=True
+  q=8 total_forms=141551744361431040 expected=141551744361431040 all_int=True
+  q=16 total_forms=75243192996725784576000 expected=75243192996725784576000 all_int=True
+  q=32 total_forms=39574150144789927546375372800 expected=39574150144789927546375372800 all_int=True
+  q=64 total_forms=20764036385285609829097219188326400 expected=20764036385285609829097219188326400 all_int=True
+checks: {'25_distinct_L_polynomials': True, 'all_chi_cyclotomic_real_dimension': True, 'all_L_self_reciprocal': True, 'all_cyclotomic_lcm_equals_order': True, 'all_cyclotomic_indices_divide_360': True, 'lcm_of_all_cyclotomic_indices_is_360': True, 'all_tower_classes_match_power_map': True, 'all_tower_point_counts_match_zeta': True, 'all_tower_line_counts_match_pi': True, 'q2_direct_point_and_line_counts_match': True, 'all_36_reps_chi_recovered_from_point_counts': True, 'all_25_classes_separated_by_t1_to_t4': True, 'all_18_f2_classes_separated_by_t1_to_t3': True, 't1_to_t3_does_not_separate_25': True, 'n27_order_prediction_matches_tower': True, 'isospectral_group_sizes_match_twist_counts': True, 'fields_69_rows_2484': True, 'mass_extension_ok': True}
