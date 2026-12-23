@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (758 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (438 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (760 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (440 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1484,3 +1484,16 @@ uv run --locked python -m unittest test_sixer   # テスト (438 個, ~35 秒)
   (e8_literature_resolution.json, checks 4 all True)。
 - 新ゲート E8LIT/* 2 → **758 ゲート / 438 テスト**。K3019 追加。
 - 残る未解決: 他 35 クラスの Aut、bounds 改善、twist/descent。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 72): F_q-twist 数 (Frobenius 類ごとの F_q 同型類数) q=2..64 (K3020)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-twist-counts.md`。
+
+- `twist_counts.py` → `output/twist_counts.json`: q=2..64 の F_q-同型類を Frobenius 類ごとに集計。
+  q=2 {1:7,2:8,3:1,4:1,6:1}, q=4 {1:2,2:4,3:2,4:1,5:1}, q=8 {1:1,2:8,3:1,4:1,6:1},
+  q=16 {2:3,3:1,4:2,5:1}, q=32 {1:6,2:8,3:1,4:1,6:1}, q=64 {2:1,3:2,4:2,5:1}。
+- 新ゲート TWIST/* 2 → **760 ゲート / 440 テスト**。K3020 追加。
+- lead 計算 (subagent なし)。

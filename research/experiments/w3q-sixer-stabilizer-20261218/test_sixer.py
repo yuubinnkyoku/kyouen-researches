@@ -4598,6 +4598,29 @@ class E8LiteratureTests(unittest.TestCase):
         self.assertIn("crystallographic", d["caveat"])
 
 
+class TwistCountsTests(unittest.TestCase):
+    """F_q-isomorphism classes per Frobenius class for q=2..64 (K3020)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "twist_counts.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_sums(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_frobenius_classes"],
+                         {"2": 18, "4": 10, "8": 12, "16": 7, "32": 17, "64": 6})
+        self.assertEqual(d["n_iso_classes_expected"],
+                         {"2": 36, "4": 25, "8": 30, "16": 22, "32": 35, "64": 21})
+
+    def test_distributions(self):
+        dist = self.d["distribution"]
+        self.assertEqual(dist["2"], {"1": 7, "2": 8, "3": 1, "4": 1, "6": 1})
+        self.assertEqual(dist["64"], {"2": 1, "3": 2, "4": 2, "5": 1})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

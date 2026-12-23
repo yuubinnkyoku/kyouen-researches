@@ -7361,6 +7361,33 @@ def gate_e8_literature_resolution():
             "n_noncryst": 3}
 
 
+def gate_twist_counts():
+    """F_q-isomorphism classes per Frobenius class for q=2..64 (K3020)."""
+    import json
+    with open(os.path.join(OUT, "twist_counts.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    dist = d["distribution"]
+    gate("TWIST/forms_per_frobenius_class_q2_q64_sums_and_counts",
+         all(ch.values())
+         and d["n_iso_classes_expected"] == {"2": 36, "4": 25, "8": 30,
+                                             "16": 22, "32": 35, "64": 21}
+         and d["n_frobenius_classes"] == {"2": 18, "4": 10, "8": 12,
+                                          "16": 7, "32": 17, "64": 6},
+         [d["n_frobenius_classes"], d["n_iso_classes_expected"]])
+    gate("TWIST/distributions_q2_q4_q8_q16_q32_q64",
+         dist["2"] == {"1": 7, "2": 8, "3": 1, "4": 1, "6": 1}
+         and dist["4"] == {"1": 2, "2": 4, "3": 2, "4": 1, "5": 1}
+         and dist["8"] == {"1": 1, "2": 8, "3": 1, "4": 1, "6": 1}
+         and dist["16"] == {"2": 3, "3": 1, "4": 2, "5": 1}
+         and dist["32"] == {"1": 6, "2": 8, "3": 1, "4": 1, "6": 1}
+         and dist["64"] == {"2": 1, "3": 2, "4": 2, "5": 1}
+         and ch["q64_has_6_frobenius_classes"] is True,
+         [dist["2"], dist["64"]])
+    return {"q64_forms": 21, "q64_frob_classes": 6,
+            "q64_distribution": dist["64"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8064,6 +8091,7 @@ def main():
     h4_gcd_failure_out = gate_h4_gcd_failure()
     gcd_signature_statistics_out = gate_gcd_signature_statistics()
     e8_literature_resolution_out = gate_e8_literature_resolution()
+    twist_counts_out = gate_twist_counts()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8314,6 +8342,7 @@ def main():
         "h4_gcd_failure": h4_gcd_failure_out,
         "gcd_signature_statistics": gcd_signature_statistics_out,
         "e8_literature_resolution": e8_literature_resolution_out,
+        "twist_counts": twist_counts_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
