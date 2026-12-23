@@ -1,0 +1,110 @@
+== corpus: 477 records, deduplicated by (k,t,band_n) (0920z tscan A/B/C + 0952z hi-rays) ==
+
+== P0: closed-form mu vs geometric mu (per record) ==
+P0: 477/477 match, max |mu_cf - mu_geo| = 4.994e-10
+
+== P1: Theorem A' (all-s* extension): W_best_diag formula ==
+P1: 477/477 within 3e-9, max rel dev 1.166e-15 (worst k=602 t=191 n=0 sf=0.975160)
+
+== P2: family phi^2 coefficient e (Richardson vs closed form) ==
+   grid: t in {400, 1000, 2500} x n in {0,3,6} x 8 families
+   (validity c*phi <= 0.07 everywhere on this grid)
+P2: 72 grid checks, max REL |e_Richardson - e_closed| = 1.672e-08
+
+== PN: d1, d2 vs numeric Richardson extraction (exact root-find) ==
+   per case: solve s_x(phi) from the two closed forms; the fit window
+   is 0.7 x the distance to the nearest mu-piece boundary (the active
+   residue zero-crossings / ties: exact-diagonal resonances at s* =
+   (kappa/2 - n + 2 + 4z)/sigma_m(2m+1), e.g. j/7 near c_1..c_6);
+   extract d1_num (Richardson on delta/phi) and
+   d2_num (double Richardson on (delta/phi - d1)/phi) at phi_e with
+   c*phi_e ~ 6e-4 (deep asymptotic regime). 8 fams x 4 kappa x 4 n.
+PN: 128 cases (0 skipped: window or root unavailable), max rel dev d1 = 2.819e-08 (worst ('c_4', 0, 2)), d2 = 2.744e-05 (worst ('b_0', 2, 0))
+PN: d2 dev normalized by max(|d2|, 0.05) (de-amplified for small-|d2| cases): max = 3.599e-06 (worst ('b_0', 6, 0))
+
+== P6: b_0/ZS row vs K3039 Theorem B (n=0) and B' (n>=1) closed forms ==
+   published: d1_pub = (sqrt2/4) mu0
+             d2_pub = (sqrt2/8)(8n^2 - 1/12 - 2mu0^2 + (sqrt2/2)mu0 mu1)
+P6: 16/16 kappa-band cases match the published closed forms, max dev 1.776e-15
+   (b_0 c-table spot check: kappa=0 d1 = 0.067401695297, published (8sqrt2-7)/64 = 0.067401695297)
+
+== P3/P4: crossover expansion vs exact; winner classification ==
+   near-record window |sf - c_k| <= 0.03, restricted to the family's
+   phase; stratified by c*phi (asymptotic regime c*phi <= 0.15).
+b_0 = 0.176777: no near-records in phase
+c_1 = 0.292893: 77 near-records in phase (adjacency fails 0) | leading misses 2 -> 1st-order 2 -> 2nd-order 0
+   exact vs leading: max 1.824e-02 | vs d1*phi: max 1.460e-02 | vs d1*phi+d2*phi^2: max 4.726e-04 | 1st-order shrinks the gap by up to 1509.2x
+   small-phi: k=7842 t=2496 n=0 kap=2 phi=4.01e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.005385
+   small-phi: k=7154 t=2277 n=0 kap=2 phi=4.39e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.005903
+   small-phi: k=7132 t=2270 n=0 kap=4 phi=4.41e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.002075
+   LEADING MISS: k=100 t=31 n=1 kappa=4 sf=0.28842827 (delta=-4.46e-03) win=fam mu=0.030330 s1=0.29151005 s2=0.28122585 sx=0.28075325
+   LEADING MISS: k=102 t=31 n=2 kappa=6 sf=0.28842827 (delta=-4.46e-03) win=fam mu=0.030330 s1=0.29151005 s2=0.25977620 sx=none
+   1st-ORDER MISS: k=100 t=31 n=1 sf=0.28842827 win=fam s1=0.29151005 s2=0.28122585 sx=0.28075325 c*phi=0.290
+   1st-ORDER MISS: k=102 t=31 n=2 sf=0.28842827 win=fam s1=0.29151005 s2=0.25977620 sx=none c*phi=0.419
+c_2 = 0.353553: 102 near-records in phase (adjacency fails 0) | leading misses 3 -> 1st-order 2 -> 2nd-order 0
+   exact vs leading: max 2.627e-03 | vs d1*phi: max 2.360e-03 | vs d1*phi+d2*phi^2: max 2.825e-05 | 1st-order shrinks the gap by up to 401.6x
+   small-phi: k=7462 t=2375 n=0 kap=6 phi=4.21e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.002496
+   small-phi: k=7440 t=2368 n=0 kap=0 phi=4.22e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.006571
+   small-phi: k=7418 t=2361 n=0 kap=2 phi=4.24e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.026990
+   LEADING MISS: k=3180 t=1012 n=0 kappa=4 sf=0.35359989 (delta=4.65e-05) win=fam mu=0.088388 s1=0.35361515 s2=0.35361582 sx=0.35361582
+   LEADING MISS: k=364 t=115 n=1 kappa=4 sf=0.35386948 (delta=3.16e-04) win=fam mu=0.015165 s1=0.35364663 s2=0.35412601 sx=0.35412891
+   LEADING MISS: k=366 t=115 n=2 kappa=6 sf=0.35386948 (delta=3.16e-04) win=fam mu=0.015165 s1=0.35364663 s2=0.35498144 sx=0.35499226
+   1st-ORDER MISS: k=364 t=115 n=1 sf=0.35386948 win=fam s1=0.35364663 s2=0.35412601 sx=0.35412891 c*phi=0.078
+   1st-ORDER MISS: k=366 t=115 n=2 sf=0.35386948 win=fam s1=0.35364663 s2=0.35498144 sx=0.35499226 c*phi=0.113
+c_3 = 0.430964: 74 near-records in phase (adjacency fails 0) | leading misses 0 -> 1st-order 0 -> 2nd-order 0
+   exact vs leading: max 1.110e-02 | vs d1*phi: max 1.014e-02 | vs d1*phi+d2*phi^2: max 2.739e-04 | 1st-order shrinks the gap by up to 191.4x
+   small-phi: k=7836 t=2494 n=0 kap=4 phi=4.01e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.005253
+   small-phi: k=7814 t=2487 n=0 kap=6 phi=4.02e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.137476
+   small-phi: k=7126 t=2268 n=0 kap=6 phi=4.41e-04 c*phi=0.002 (sx-c0)/(d1 phi) = 1.150746
+c_4 = 0.569036: 15 near-records in phase (adjacency fails 0) | leading misses 1 -> 1st-order 0 -> 2nd-order 0
+   exact vs leading: max 2.797e-03 | vs d1*phi: max 9.168e-04 | vs d1*phi+d2*phi^2: max 1.272e-05 | 1st-order shrinks the gap by up to 19.8x
+   small-phi: k=774 t=246 n=0 kap=6 phi=4.07e-03 c*phi=0.020 (sx-c0)/(d1 phi) = 1.053270
+   small-phi: k=752 t=239 n=0 kap=0 phi=4.18e-03 c*phi=0.021 (sx-c0)/(d1 phi) = 1.080182
+   small-phi: k=730 t=232 n=0 kap=2 phi=4.31e-03 c*phi=0.022 (sx-c0)/(d1 phi) = 1.156833
+   LEADING MISS: k=86 t=27 n=0 kappa=6 sf=0.56911372 (delta=7.81e-05) win=fam mu=0.107741 s1=0.57091583 s2=0.57182769 sx=0.57183266
+c_5 = 0.646447: 12 near-records in phase (adjacency fails 0) | leading misses 1 -> 1st-order 0 -> 2nd-order 0
+   exact vs leading: max 1.246e-03 | vs d1*phi: max 2.758e-04 | vs d1*phi+d2*phi^2: max 2.442e-06 | 1st-order shrinks the gap by up to 8.8x
+   small-phi: k=1104 t=351 n=0 kap=0 phi=2.85e-03 c*phi=0.014 (sx-c0)/(d1 phi) = 1.503701
+   small-phi: k=482 t=153 n=0 kap=2 phi=6.54e-03 c*phi=0.033 (sx-c0)/(d1 phi) = 1.292796
+   small-phi: k=460 t=146 n=0 kap=4 phi=6.85e-03 c*phi=0.034 (sx-c0)/(d1 phi) = 1.128965
+   LEADING MISS: k=394 t=125 n=0 kappa=2 sf=0.64627043 (delta=-1.76e-04) win=fam mu=0.058058 s1=0.64611819 s2=0.64599988 sx=0.64600062
+c_6 = 0.707107: 16 near-records in phase (adjacency fails 0) | leading misses 1 -> 1st-order 0 -> 2nd-order 0
+   exact vs leading: max 6.854e-03 | vs d1*phi: max 3.619e-03 | vs d1*phi+d2*phi^2: max 8.766e-05 | 1st-order shrinks the gap by up to 32.7x
+   small-phi: k=2100 t=668 n=0 kap=4 phi=1.50e-03 c*phi=0.007 (sx-c0)/(d1 phi) = 1.031516
+   small-phi: k=1390 t=442 n=0 kap=6 phi=2.26e-03 c*phi=0.011 (sx-c0)/(d1 phi) = 1.081457
+   small-phi: k=768 t=244 n=0 kap=0 phi=4.10e-03 c*phi=0.020 (sx-c0)/(d1 phi) = 1.366546
+   LEADING MISS: k=2100 t=668 n=0 kappa=4 sf=0.70726987 (delta=1.63e-04) win=fam mu=0.116117 s1=0.70735261 s2=0.70736038 sx=0.70736036
+c_7 = 0.823223: 16 near-records in phase (adjacency fails 0) | leading misses 0 -> 1st-order 0 -> 2nd-order 0
+   exact vs leading: max 4.804e-04 | vs d1*phi: max 1.757e-04 | vs d1*phi+d2*phi^2: max 4.341e-07 | 1st-order shrinks the gap by up to 13.0x
+   small-phi: k=3382 t=1076 n=0 kap=6 phi=9.29e-04 c*phi=0.005 (sx-c0)/(d1 phi) = 1.083296
+   small-phi: k=3384 t=1076 n=1 kap=0 phi=9.29e-04 c*phi=0.008 (sx-c0)/(d1 phi) = 1.335695
+   small-phi: k=696 t=221 n=0 kap=0 phi=4.52e-03 c*phi=0.023 (sx-c0)/(d1 phi) = 1.305329
+TOTAL near-records 312: leading misses 8 -> 1st-order 4 -> 2nd-order 0
+  asymptotic subset (c*phi<=0.15): 300 records: leading 6 -> 1st 2 -> 2nd 0
+
+== P5: winner-flip brackets (per band, adjacent records) ==
+   tight (width<=0.05): attributed to the nearest constant; both
+   endpoints must sit on the correct side of their own predicted
+   crossover s2, and the exact solved crossovers must stay within
+   4*(|d1|*phi + |d2|*phi^2) + 1e-5 of the constant.
+   wide: report the constants whose flip direction matches.
+band 0 diag|fam bracket (0.29216, 0.29434) @ c_1=0.29289 [TIGHT OK]: k=7842 t=2496 sf=0.29216 diag: s2=0.292876 sx=0.292876 | k=764 t=243 sf=0.29434 fam: s2=0.292459 sx=0.292459
+band 0 fam|diag bracket (0.35360, 0.35372) @ c_2=0.35355 [TIGHT OK]: k=3180 t=1012 sf=0.35360 fam: s2=0.353616 sx=0.353616 | k=3890 t=1238 sf=0.35372 diag: s2=0.353562 sx=0.353562
+band 0 diag|fam bracket (0.42932, 0.43142) @ c_3=0.43096 [TIGHT OK]: k=7814 t=2487 sf=0.42932 diag: s2=0.430964 sx=0.430964 | k=736 t=234 sf=0.43142 fam: s2=0.430874 sx=0.430874
+band 0 fam|diag bracket (0.56911, 0.57300) @ c_4=0.56904 [TIGHT OK]: k=86 t=27 sf=0.56911 fam: s2=0.571828 sx=0.571833 | k=730 t=232 sf=0.57300 diag: s2=0.569127 sx=0.569127
+band 0 diag|fam bracket (0.64160, 0.64627) @ c_5=0.64645 [TIGHT OK]: k=372 t=118 sf=0.64160 diag: s2=0.645534 sx=0.645535 | k=394 t=125 sf=0.64627 fam: s2=0.646000 sx=0.646001
+band 0 fam|diag bracket (0.70727, 0.71007) @ c_6=0.70711 [TIGHT OK]: k=2100 t=668 sf=0.70727 fam: s2=0.707360 sx=0.707360 | k=702 t=223 sf=0.71007 diag: s2=0.707646 sx=0.707646
+band 0 diag|fam bracket (0.82267, 0.82453) @ c_7=0.82322 [TIGHT OK]: k=3382 t=1076 sf=0.82267 diag: s2=0.823208 sx=0.823208 | k=564 t=179 sf=0.82453 fam: s2=0.823122 sx=0.823123
+band 1 diag|fam bracket (0.28535, 0.28843) @ c_1=0.29289 [TIGHT OK]: k=722 t=229 sf=0.28535 diag: s2=0.292629 sx=0.292631 | k=100 t=31 sf=0.28843 fam: s2=0.281226 sx=0.280753
+band 1 fam|diag bracket (0.28843, 0.28985) @ c_1=0.29289 [TIGHT OK]: k=100 t=31 sf=0.28843 fam: s2=0.281226 sx=0.280753 | k=744 t=236 sf=0.28985 diag: s2=0.292026 sx=0.292027
+band 1 diag|fam bracket (0.29173, 0.29434) @ c_1=0.29289 [TIGHT OK]: k=3584 t=1140 sf=0.29173 diag: s2=0.292742 sx=0.292742 | k=766 t=243 sf=0.29434 fam: s2=0.292301 sx=0.292301
+band 1 fam|diag bracket (0.35387, 0.35692) @ c_2=0.35355 [TIGHT OK]: k=364 t=115 sf=0.35387 fam: s2=0.354126 sx=0.354129 | k=1074 t=341 sf=0.35692 diag: s2=0.353728 sx=0.353728
+band 1 diag|fam bracket (0.42693, 0.43142) @ c_3=0.43096 [TIGHT OK]: k=716 t=227 sf=0.42693 diag: s2=0.430718 sx=0.430718 | k=738 t=234 sf=0.43142 fam: s2=0.430798 sx=0.430798
+band 1 fam|diag bracket (0.49850, 0.82267) @ c_5=0.64645 [WIDE]: contained, direction mismatch
+band 1 diag|fam bracket (0.82267, 0.82453) @ c_7=0.82322 [TIGHT OK]: k=3384 t=1076 sf=0.82267 diag: s2=0.823204 sx=0.823204 | k=566 t=179 sf=0.82453 fam: s2=0.822990 sx=0.822990
+band 2 diag|fam bracket (0.28535, 0.28843) @ c_1=0.29289 [TIGHT OK]: k=724 t=229 sf=0.28535 diag: s2=0.292235 sx=0.292241 | k=102 t=31 sf=0.28843 fam: s2=0.259776 sx=0.257521
+band 2 fam|diag bracket (0.28843, 0.28985) @ c_1=0.29289 [TIGHT OK]: k=102 t=31 sf=0.28843 fam: s2=0.259776 sx=0.257521 | k=746 t=236 sf=0.28985 diag: s2=0.291656 sx=0.291659
+band 2 diag|fam bracket (0.28985, 0.29434) @ c_1=0.29289 [TIGHT OK]: k=746 t=236 sf=0.28985 diag: s2=0.291656 sx=0.291659 | k=768 t=243 sf=0.29434 fam: s2=0.291952 sx=0.291952
+band 2 fam|diag bracket (0.35387, 0.35692) @ c_2=0.35355 [TIGHT OK]: k=366 t=115 sf=0.35387 fam: s2=0.354981 sx=0.354992 | k=1076 t=341 sf=0.35692 diag: s2=0.353825 sx=0.353825
+band 2 diag|fam bracket (0.42693, 0.43142) @ c_3=0.43096 [TIGHT OK]: k=718 t=227 sf=0.42693 diag: s2=0.430564 sx=0.430564 | k=740 t=234 sf=0.43142 fam: s2=0.430653 sx=0.430653
+P5: 18 tight flip brackets (18 OK, 0 VIOLATION), 1 wide reports
