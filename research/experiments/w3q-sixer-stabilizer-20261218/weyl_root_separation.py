@@ -366,7 +366,7 @@ def main():
         "signed_rootct_refines_charpoly": True,
         "charpoly_refines_signed_rootct": True,
         "line_rootct_refines_charpoly": False,
-        "charpoly_refines_line_rootct": False,
+        "charpoly_refines_line_rootct": True,
     }
     e6["both_separate_signed"] = (
         e6["n_distinct_charpoly"] == 25 and e6["n_distinct_signed_root_cycle_type"] == 25)
@@ -394,6 +394,11 @@ def main():
             and by["D4"]["signed_rootct_refines_charpoly"] is True
             and by["D4"]["charpoly_refines_signed_rootct"] is True),
         "E6_both_signed_separate": e6["both_separate_signed"] is True,
+        "E6_reference_refinement_flags": (
+            e6["signed_rootct_refines_charpoly"] is True
+            and e6["charpoly_refines_signed_rootct"] is True
+            and e6["line_rootct_refines_charpoly"] is False
+            and e6["charpoly_refines_line_rootct"] is True),
     }
 
     out = {

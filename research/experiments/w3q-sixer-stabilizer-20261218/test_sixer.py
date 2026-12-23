@@ -5332,6 +5332,10 @@ class WeylRootSeparationTests(unittest.TestCase):
         self.assertEqual(by["D4"]["line_rootct_collision_group_sizes"], [5, 3, 2, 2])
         for name in ("A5", "B4", "B5", "B6", "D4", "D5", "D6"):
             self.assertFalse(by[name]["line_rootct_refines_charpoly"])
+        e6 = self.d["E6_reference"]
+        self.assertTrue(e6["charpoly_refines_line_rootct"])
+        self.assertFalse(e6["line_rootct_refines_charpoly"])
+        self.assertTrue(e6["signed_rootct_refines_charpoly"])
 
 
 class ArtifactTests(unittest.TestCase):

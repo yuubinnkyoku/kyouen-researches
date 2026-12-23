@@ -1,7 +1,7 @@
 {
  "E6_reference": {
   "both_separate_signed": true,
-  "charpoly_refines_line_rootct": false,
+  "charpoly_refines_line_rootct": true,
   "charpoly_refines_signed_rootct": true,
   "line_rootct_refines_charpoly": false,
   "n_classes": 25,
@@ -16,6 +16,7 @@
  "checks": {
   "D4_signed_rootct_equals_charpoly_9": true,
   "E6_both_signed_separate": true,
+  "E6_reference_refinement_flags": true,
   "known_class_numbers": true,
   "line_rootct_separates_A4_only": true,
   "orders_and_class_sizes": true,

@@ -1,0 +1,13 @@
+A4 120 7 roots 20 cp 7 signed_rt 7 line_rt 7 signed_ref_cp True cp_ref_signed True line_ref_cp True cp_ref_line True
+A5 720 11 roots 30 cp 11 signed_rt 11 line_rt 9 signed_ref_cp True cp_ref_signed True line_ref_cp False cp_ref_line True
+B4 384 20 roots 32 cp 14 signed_rt 17 line_rt 12 signed_ref_cp True cp_ref_signed False line_ref_cp False cp_ref_line False
+B5 3840 36 roots 50 cp 24 signed_rt 32 line_rt 18 signed_ref_cp True cp_ref_signed False line_ref_cp False cp_ref_line False
+B6 46080 65 roots 72 cp 40 signed_rt 56 line_rt 35 signed_ref_cp True cp_ref_signed False line_ref_cp False cp_ref_line False
+D4 192 13 roots 24 cp 9 signed_rt 9 line_rt 5 signed_ref_cp True cp_ref_signed True line_ref_cp False cp_ref_line True
+D5 1920 18 roots 40 cp 16 signed_rt 18 line_rt 14 signed_ref_cp True cp_ref_signed False line_ref_cp False cp_ref_line False
+D6 23040 37 roots 60 cp 28 signed_rt 32 line_rt 13 signed_ref_cp True cp_ref_signed False line_ref_cp False cp_ref_line False
+ALL_NUMERIC_TABLES_MATCH: True
+TASK_B_E6_REFERENCE_EXACT: False
+E6 ref mismatches: [{'field': 'charpoly_refines_line_rootct', 'repository_value': False, 'independent_value': True}]
+ALL_CHECKS_PASS: False
+wrote C:\Users\yuubi\zeta_round3\round3_independent_ds.json

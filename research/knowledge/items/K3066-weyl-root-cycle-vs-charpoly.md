@@ -50,6 +50,15 @@ artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_muse_round3_20261224.md
   role: source
   note: "muse round 3 brief"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/round3_independent_ds.py
+  role: verifier
+  note: "deepseek 独立再計算 script: W(A4),W(A5),W(B4),W(B5),W(B6),W(D4),W(D5),W(D6) の signed/line rootct と charpoly; independent enumeration"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/round3_independent_ds.json
+  role: verifier
+  note: "独立再計算 JSON; 8 群の 17 summary fields が一致; E6 flag discrepancy を記録"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/opencode_round3_ds_answer.md
+  role: verifier
+  note: "deepseek 独立検証: corrected table 一致; E6 charpoly_refines_line_rootct の誤りを指摘; D4/Carter check"
 ---
 
 ## 設定
@@ -86,7 +95,7 @@ E6 では (i) reflection charpoly χ_C が 25 類を分離 (K3054)、(ii) 72 roo
 | D4 | 192 | 13 | 24 | 9 | **9** | 5 | equal / line coarser |
 | D5 | 1920 | 18 | 40 | 16 | **18** | 14 | signed strict refines cp / line coarser |
 | D6 | 23040 | 37 | 60 | 28 | **32** | 13 | signed strict refines cp / line cross-cut |
-| **E6** | 51840 | 25 | 72 | **25** | **25** | 24 | both separate (signed=sixers; line=double sixes) |
+| **E6** | 51840 | 25 | 72 | **25** | **25** | 24 | signed&charpoly separate; line=double sixes (24, C5/C18 collide) |
 
 - **signed rootct は全 8 群で charpoly を refine** (`signed_rootct_refines_charpoly` =
   True 8/8): signed rootct が等しい ⇒ charpoly が等しい。A4,A5,D4 では partition が一致
@@ -106,6 +115,8 @@ E6 では (i) reflection charpoly χ_C が 25 類を分離 (K3054)、(ii) 72 roo
   25 類を分離する。signed rootct は charpoly を refine する一般傾向の上で、
   たまたま 25 類すべてを分離する (A5,D5 でも分離するが E6 の sixer 解釈が特別)。
   一方 line rootct は 24 型 (double-six zeta) で、これは ±root pair の作用である。
+  E6 の `charpoly_refines_line_rootct` は True (charpoly 25 型は全て異なるので
+  定義上 True; line_rootct_refines_charpoly は False: C5/C18 が line で衝突)。
 
 ### 文献・追加群 (muse subagent の計算; lead 未再実行)
 
@@ -127,6 +138,8 @@ E6 では (i) reflection charpoly χ_C が 25 類を分離 (K3054)、(ii) 72 roo
   charpoly を常に refine することが判明 (上表)。muse の指摘 (canon 欠陥) と
   独立再計算に基づく。E6 の K3062/K3064 はもともと signed root (canon なし) を
   使っていたので影響なし。
+- **E6 flag 修正 (丸 320)**: `E6_reference.charpoly_refines_line_rootct` を
+  False → True に修正 (deepseek が指摘; charpoly 25 型全て相異なるため)。
 
 ## 検証
 
@@ -134,7 +147,9 @@ E6 では (i) reflection charpoly χ_C が 25 類を分離 (K3054)、(ii) 72 roo
 - 位数・類数・root 数・和 = 群位数; 既知の類数 (B4 20, B5 36, D4 13, D5 18, B6 65,
   D6 37, A4 7, A5 11) と一致。
 - opencode muse の独立計算 (corrected table; F4/G2 込み) と 8 群すべて一致。
-- opencode deepseek の独立再計算 (結果追記; 初版の bug も検出)。
+- opencode deepseek の独立再計算: 8 群の 17 summary fields 全て一致;
+  E6 flag の上記 discrepancy を検出 → 修正; D4/Carter Lemma 27 の structural
+  check も実施。`output/opencode_round3_ds_answer.md` / `round3_independent_ds.json`。
 
 ## 限界
 

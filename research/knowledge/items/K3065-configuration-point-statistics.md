@@ -46,6 +46,15 @@ artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_muse_round3_20261224.md
   role: source
   note: "muse round 3 brief"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/round3_independent_ds.py
+  role: verifier
+  note: "opencode deepseek-v4.1-flash-free の独立再計算 script (primary cycle-type から pi_S を再計算)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/round3_independent_ds.json
+  role: verifier
+  note: "独立再計算 JSON; 全係数 arrays 一致"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/opencode_round3_ds_answer.md
+  role: verifier
+  note: "deepseek 独立検証: 4 schemes の mean/E[X²]/E[tX]/variance すべて一致; q=2.. 24 q; only flag discrepancy in weyl JSON (K3066) 指摘"
 ---
 
 ## 設定
@@ -131,6 +140,13 @@ Cov(t,X_S)=E[tX_S]−E[X_S] が正当化される。
 - opencode deepseek-v4.1-flash-free の独立検証 (brief: `opencode_brief_ds_verify_20261224.md`)。
 - opencode muse の文献・理論レビュー (結果追記)。
 - P_C(q) は Das 公式 (field_spectrum); q=2 は f2 census (322560 forms) の orbit 重みと一致。
+
+**subagent 検証結果**: deepseek は独立に π_S を cycle type から再計算し、4 schemes の
+mean/E[X²]/E[tX]/variance 係数配列・24 q 値・q=2 orbit 平均を全て一致と確認。
+また `round3_independent_ds.json` に全数値テーブル一致を記録。唯一の不一致は
+K3066 の E6 reference flag (下記) で、本 K3065 の数値ではない。
+muse は Das 係数の既約分解・平均の orthogonality 導出・stack vs uniform の注意・
+文献 status (明示的記載なし) を提供。
 
 ## 限界
 
