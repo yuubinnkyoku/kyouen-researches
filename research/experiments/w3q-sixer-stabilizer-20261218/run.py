@@ -9362,6 +9362,45 @@ def gate_central_idempotents_hecke():
             "e_trivial_C1": "1/51840"}
 
 
+def gate_trace_order_conditional_variance():
+    """Order vs trace as conditioning invariants (K3114)."""
+    import json
+    with open(os.path.join(OUT, "trace_order_conditional_variance.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    p = d["per_scheme"]
+    gate("ETAORD/Haar_order_better_only_ds_tri_trace_better_8",
+         all(ch.values()) and d["order_better_Haar"] == ["ds36", "tri45"]
+         and len(d["trace_better_Haar"]) == 8
+         and p["ds36"]["Haar"]["eta2_order"] == "401/660"
+         and p["tri45"]["Haar"]["eta2_order"] == "179/264"
+         and p["lines27"]["Haar"]["eta2_order"] == "553/1320"
+         and p["sixerline432"]["Haar"]["eta2_order"] == "439/1375"
+         and ch["Haar_order_better_only_ds36_tri45"],
+         [d["order_better_Haar"], d["trace_better_Haar"]])
+    gate("ETAORD/q2_order_better_ds_tri_int_flags",
+         ch["q2_order_better_only_ds_tri_int_flags"]
+         and sorted([S for S in d["per_scheme"]
+                     if __import__("fractions").Fraction(
+                         p[S]["q2"]["eta2_order"])
+                     > __import__("fractions").Fraction(
+                         p[S]["q2"]["eta2_trace"])])
+             == sorted(["ds36", "tri45", "int135", "flags135"]),
+         [p["ds36"]["q2"]["eta2_order"], p["tri45"]["q2"]["eta2_order"],
+          p["int135"]["q2"]["eta2_order"]])
+    gate("ETAORD/joint_21_buckets_joint_ge_both_symmetry",
+         len(d["joint_buckets"]) == 21
+         and ch["joint_ge_both_all"] and ch["21_joint_buckets_collisions"]
+         and ch["flags_eq_int_all"] and ch["sixerline_eq_dsline_all"]
+         and p["lines27"]["Haar"]["eta2_joint"] == "299/320"
+         and p["sixerline432"]["Haar"]["eta2_joint"] == "239/250",
+         [len(d["joint_buckets"]), p["lines27"]["Haar"]["eta2_joint"]])
+    return {"order_better_Haar": ["ds36", "tri45"],
+            "joint_buckets": 21,
+            "joint_lines_Haar": "299/320"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10122,6 +10161,7 @@ def main():
     trace_conditional_variance_out = gate_trace_conditional_variance()
     reflection_lambda_ring_out = gate_reflection_lambda_ring()
     central_idempotents_hecke_out = gate_central_idempotents_hecke()
+    trace_order_conditional_variance_out = gate_trace_order_conditional_variance()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10429,6 +10469,7 @@ def main():
         "trace_conditional_variance": trace_conditional_variance_out,
         "reflection_lambda_ring": reflection_lambda_ring_out,
         "central_idempotents_hecke": central_idempotents_hecke_out,
+        "trace_order_conditional_variance": trace_order_conditional_variance_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

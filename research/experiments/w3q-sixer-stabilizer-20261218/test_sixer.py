@@ -6559,6 +6559,34 @@ class CentralIdempotentsTests(unittest.TestCase):
             Fraction(1, 51840))
 
 
+class TraceOrderConditionalVarianceTests(unittest.TestCase):
+    """Order vs trace as conditioning invariants (K3114)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "trace_order_conditional_variance.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_haar_order_better(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["order_better_Haar"], ["ds36", "tri45"])
+        self.assertEqual(len(d["trace_better_Haar"]), 8)
+
+    def test_q2_and_joint(self):
+        d = self.d
+        self.assertTrue(d["checks"]["q2_order_better_only_ds_tri_int_flags"])
+        self.assertTrue(d["checks"]["joint_ge_both_all"])
+        self.assertEqual(len(d["joint_buckets"]), 21)
+
+    def test_joint_values(self):
+        p = self.d["per_scheme"]
+        self.assertEqual(p["lines27"]["Haar"]["eta2_joint"], "299/320")
+        self.assertEqual(p["sixerline432"]["Haar"]["eta2_joint"], "239/250")
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

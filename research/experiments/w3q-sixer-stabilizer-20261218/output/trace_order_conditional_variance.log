@@ -1,0 +1,12 @@
+lines27        Haar trace 86984375/112540428 order 553/1320 joint 299/320
+ds36           Haar trace 8798102/28135107 order 401/660 joint 2371/2880
+tri45          Haar trace 41123105/112540428 order 179/264 joint 2419/2880
+sixers72       Haar trace 15874/31577 order 317/660 joint 131/160
+int135         Haar trace 130527559/196945749 order 377/770 joint 251/280
+skew216        Haar trace 15509114/23019633 order 437/990 joint 331/360
+pairs351       Haar trace 44816215/60598692 order 28/55 joint 271/280
+flags135       Haar trace 130527559/196945749 order 377/770 joint 251/280
+sixerline432   Haar trace 2014/2275 order 439/1375 joint 239/250
+dsline432      Haar trace 2014/2275 order 439/1375 joint 239/250
+order better Haar ['ds36', 'tri45'] trace better Haar ['lines27', 'sixers72', 'int135', 'skew216', 'pairs351', 'flags135', 'sixerline432', 'dsline432']
+checks: {'joint_ge_both_all': True, '21_joint_buckets_collisions': True, 'Haar_order_better_only_ds36_tri45': True, 'q2_order_better_only_ds_tri_int_flags': True, 'flags_eq_int_all': True, 'sixerline_eq_dsline_all': True}

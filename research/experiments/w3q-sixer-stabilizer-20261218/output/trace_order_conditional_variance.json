@@ -1,0 +1,231 @@
+{
+ "checks": {
+  "21_joint_buckets_collisions": true,
+  "Haar_order_better_only_ds36_tri45": true,
+  "flags_eq_int_all": true,
+  "joint_ge_both_all": true,
+  "q2_order_better_only_ds_tri_int_flags": true,
+  "sixerline_eq_dsline_all": true
+ },
+ "joint_buckets": {
+  "(-1, 2)": [
+   "C3"
+  ],
+  "(-1, 4)": [
+   "C19"
+  ],
+  "(-1, 6)": [
+   "C10",
+   "C22"
+  ],
+  "(-2, 3)": [
+   "C11"
+  ],
+  "(0, 10)": [
+   "C25"
+  ],
+  "(0, 12)": [
+   "C13"
+  ],
+  "(0, 6)": [
+   "C8"
+  ],
+  "(1, 2)": [
+   "C17"
+  ],
+  "(1, 3)": [
+   "C9"
+  ],
+  "(1, 4)": [
+   "C5"
+  ],
+  "(1, 6)": [
+   "C23"
+  ],
+  "(1, 8)": [
+   "C20"
+  ],
+  "(1, 9)": [
+   "C14"
+  ],
+  "(2, 12)": [
+   "C24"
+  ],
+  "(2, 5)": [
+   "C15"
+  ],
+  "(2, 6)": [
+   "C7",
+   "C12",
+   "C21"
+  ],
+  "(3, 2)": [
+   "C2"
+  ],
+  "(3, 4)": [
+   "C4",
+   "C18"
+  ],
+  "(4, 3)": [
+   "C6"
+  ],
+  "(5, 2)": [
+   "C16"
+  ],
+  "(7, 1)": [
+   "C1"
+  ]
+ },
+ "joint_collisions": [
+  [
+   "C10",
+   "C22"
+  ],
+  [
+   "C12",
+   "C21",
+   "C7"
+  ],
+  [
+   "C18",
+   "C4"
+  ]
+ ],
+ "order_better_Haar": [
+  "ds36",
+  "tri45"
+ ],
+ "per_scheme": {
+  "ds36": {
+   "Haar": {
+    "eta2_joint": "2371/2880",
+    "eta2_order": "401/660",
+    "eta2_trace": "8798102/28135107"
+   },
+   "q2": {
+    "eta2_joint": "681/737",
+    "eta2_order": "172439/257488",
+    "eta2_trace": "76793093/155352428"
+   }
+  },
+  "dsline432": {
+   "Haar": {
+    "eta2_joint": "239/250",
+    "eta2_order": "439/1375",
+    "eta2_trace": "2014/2275"
+   },
+   "q2": {
+    "eta2_joint": "3643/3685",
+    "eta2_order": "626179/965580",
+    "eta2_trace": "47077/48675"
+   }
+  },
+  "flags135": {
+   "Haar": {
+    "eta2_joint": "251/280",
+    "eta2_order": "377/770",
+    "eta2_trace": "130527559/196945749"
+   },
+   "q2": {
+    "eta2_joint": "515/536",
+    "eta2_order": "1183183/1872640",
+    "eta2_trace": "712185809/1129835840"
+   }
+  },
+  "int135": {
+   "Haar": {
+    "eta2_joint": "251/280",
+    "eta2_order": "377/770",
+    "eta2_trace": "130527559/196945749"
+   },
+   "q2": {
+    "eta2_joint": "515/536",
+    "eta2_order": "1183183/1872640",
+    "eta2_trace": "712185809/1129835840"
+   }
+  },
+  "lines27": {
+   "Haar": {
+    "eta2_joint": "299/320",
+    "eta2_order": "553/1320",
+    "eta2_trace": "86984375/112540428"
+   },
+   "q2": {
+    "eta2_joint": "595/603",
+    "eta2_order": "17989439/25912656",
+    "eta2_trace": "2117862323/2542130640"
+   }
+  },
+  "pairs351": {
+   "Haar": {
+    "eta2_joint": "271/280",
+    "eta2_order": "28/55",
+    "eta2_trace": "44816215/60598692"
+   },
+   "q2": {
+    "eta2_joint": "223517/225053",
+    "eta2_order": "3290585/4914217",
+    "eta2_trace": "7021462253/8471246845"
+   }
+  },
+  "sixerline432": {
+   "Haar": {
+    "eta2_joint": "239/250",
+    "eta2_order": "439/1375",
+    "eta2_trace": "2014/2275"
+   },
+   "q2": {
+    "eta2_joint": "3643/3685",
+    "eta2_order": "626179/965580",
+    "eta2_trace": "47077/48675"
+   }
+  },
+  "sixers72": {
+   "Haar": {
+    "eta2_joint": "131/160",
+    "eta2_order": "317/660",
+    "eta2_trace": "15874/31577"
+   },
+   "q2": {
+    "eta2_joint": "30077/32093",
+    "eta2_order": "488888/700777",
+    "eta2_trace": "10726751/14554415"
+   }
+  },
+  "skew216": {
+   "Haar": {
+    "eta2_joint": "331/360",
+    "eta2_order": "437/990",
+    "eta2_trace": "15509114/23019633"
+   },
+   "q2": {
+    "eta2_joint": "2249/2345",
+    "eta2_order": "59768/97755",
+    "eta2_trace": "136310117/156330825"
+   }
+  },
+  "tri45": {
+   "Haar": {
+    "eta2_joint": "2419/2880",
+    "eta2_order": "179/264",
+    "eta2_trace": "41123105/112540428"
+   },
+   "q2": {
+    "eta2_joint": "1599/1675",
+    "eta2_order": "135437/171380",
+    "eta2_trace": "35050147/85078000"
+   }
+  }
+ },
+ "title": "Order vs trace as conditioning invariants for configuration counts",
+ "trace_better_Haar": [
+  "lines27",
+  "sixers72",
+  "int135",
+  "skew216",
+  "pairs351",
+  "flags135",
+  "sixerline432",
+  "dsline432"
+ ]
+}

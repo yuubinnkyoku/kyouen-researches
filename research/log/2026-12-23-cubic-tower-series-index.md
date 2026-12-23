@@ -530,3 +530,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `CENTIDEM/*` (3) → **914 ゲート 0 失敗 / 591 テスト OK**。
 詳細ログ `2026-12-24-central-idempotents-hecke.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 36 / 392–394): order vs trace 条件付き分散
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3114](../knowledge/items/K3114-order-vs-trace-conditional-variance.md) | computation | computed | **order vs trace**: Haar order>trace は ds36/tri45 のみ; q=2 は ds/tri/int/flags; joint 21 buckets; η²_joint≥both |
+
+新ゲート `ETAORD/*` (3) → **917 ゲート 0 失敗 / 594 テスト OK**。
+詳細ログ `2026-12-24-order-vs-trace-conditional-variance.md`。

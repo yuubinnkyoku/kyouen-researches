@@ -2364,3 +2364,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   11 incidence maps 部分代数, v1/v2 の意味, exterior/symmetric lattice 不変性の
   理由, g の意味/37 の起源, C12/C13, torsion W-加群解釈, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 36 / 392–394): order vs trace 条件付き分散
+
+詳細ログ: `research/log/2026-12-24-order-vs-trace-conditional-variance.md`。
+
+- K3114: Haar で order>trace は ds36/tri45 のみ; q=2 は ds/tri/int/flags;
+  joint (trace,order) は21 buckets (衝突 C4/C18, C7/C12/C21, C10/C22);
+  η²_joint≥max(all) 全 regime。
+- 新ゲート ETAORD/* 3 → **917 ゲート / 594 テスト** (0 failed, OK)。
+- 残り: 他の class 不変量での分散分解, group algebra center kernel, e_i の V 上行列,
+  11 incidence maps 部分代数, v1/v2 の意味, exterior/symmetric lattice 不変性の
+  理由, g の意味/37 の起源, C12/C13, torsion W-加群解釈, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

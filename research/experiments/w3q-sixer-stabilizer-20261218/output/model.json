@@ -13478,10 +13478,47 @@
    ],
    "gate": "CENTIDEM/coefficients_10x25_exact_C1_trivial_1_over_51840",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     "ds36",
+     "tri45"
+    ],
+    [
+     "lines27",
+     "sixers72",
+     "int135",
+     "skew216",
+     "pairs351",
+     "flags135",
+     "sixerline432",
+     "dsline432"
+    ]
+   ],
+   "gate": "ETAORD/Haar_order_better_only_ds_tri_trace_better_8",
+   "ok": true
+  },
+  {
+   "detail": [
+    "172439/257488",
+    "135437/171380",
+    "1183183/1872640"
+   ],
+   "gate": "ETAORD/q2_order_better_ds_tri_int_flags",
+   "ok": true
+  },
+  {
+   "detail": [
+    21,
+    "299/320"
+   ],
+   "gate": "ETAORD/joint_21_buckets_joint_ge_both_symmetry",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 914,
+ "gates_total": 917,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -16320,6 +16357,14 @@
   "eta2_ds_Haar": "8798102/28135107",
   "eta2_sixerline_Haar": "2014/2275",
   "eta2_sixerline_q2": "47077/48675"
+ },
+ "trace_order_conditional_variance": {
+  "joint_buckets": 21,
+  "joint_lines_Haar": "299/320",
+  "order_better_Haar": [
+   "ds36",
+   "tri45"
+  ]
  },
  "trace_power_character_check": {
   "fs": 1,
