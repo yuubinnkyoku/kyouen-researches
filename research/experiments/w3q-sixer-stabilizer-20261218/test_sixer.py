@@ -6560,7 +6560,7 @@ class CentralIdempotentsTests(unittest.TestCase):
 
 
 class TraceOrderConditionalVarianceTests(unittest.TestCase):
-    """Order vs trace as conditioning invariants (K3114)."""
+    """Order vs trace as conditioning invariants (K3115)."""
 
     @classmethod
     def setUpClass(cls):

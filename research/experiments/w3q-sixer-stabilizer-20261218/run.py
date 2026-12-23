@@ -9363,7 +9363,7 @@ def gate_central_idempotents_hecke():
 
 
 def gate_trace_order_conditional_variance():
-    """Order vs trace as conditioning invariants (K3114)."""
+    """Order vs trace as conditioning invariants (K3115)."""
     import json
     with open(os.path.join(OUT, "trace_order_conditional_variance.json"),
               encoding="utf-8") as fh:

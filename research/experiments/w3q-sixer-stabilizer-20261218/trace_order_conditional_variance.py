@@ -1,4 +1,4 @@
-"""Order vs trace as conditioning invariants for configuration counts (K3114).
+"""Order vs trace as conditioning invariants for configuration counts (K3115).
 
 K3110 computed eta^2(X_S; trace) = Var(E[X_S|trace])/Var(X_S) at Haar and q=2.
 Here we compare with conditioning on the element order, and on the joint

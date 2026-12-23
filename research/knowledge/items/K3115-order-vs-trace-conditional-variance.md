@@ -1,5 +1,5 @@
 ---
-id: K3114
+id: K3115
 title: "**order vs trace を条件付けた分散説明力**: η²_order と η²_trace (K3110) を Haar / q=2 で比較; joint (trace,order) は 21 buckets (25類; 衝突 C4/C18, C7/C12/C21, C10/C22)。Haar では **order が trace を上回るのは ds36 (.6076 vs .3127) と tri45 (.6780 vs .3654) のみ**; 残り8 sets は trace 優位 (lines .7729, sixers .5027, int/flags .6628, skew .6737, pairs .7396, sixerline .8853)。q=2 では order 優位が ds36, tri45, int135, flags135 の4つに増える。η²_joint ≥ max(η²_trace, η²_order) 全て; joint 例 lines 299/320, sixerline 239/250, pairs 271/280。"
 kind: computation
 status: computed

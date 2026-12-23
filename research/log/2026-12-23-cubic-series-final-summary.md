@@ -570,6 +570,6 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-24-order-vs-trace-conditional-variance.md`。
 
-- K3114: Haar で order が trace を上回るのは ds36/tri45 のみ; q=2 では
+- K3115: Haar で order が trace を上回るのは ds36/tri45 のみ; q=2 では
   ds/tri/int/flags の4つ; joint (trace,order) は21 buckets, η²_joint≥both。
-- 検証: **917 ゲート 0 失敗 / 594 テスト OK**; K3114 validation エラー 0。
+- 検証: **917 ゲート 0 失敗 / 594 テスト OK**; K3115 validation エラー 0。
