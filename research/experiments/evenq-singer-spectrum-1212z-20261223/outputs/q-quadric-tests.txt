@@ -1,0 +1,29 @@
+===== q=8: quadric test on the special ovoid orbit =====
+  fit rank on 65 orbit points: 9; free dims: 1
+  Q coefficients: {'x0x0': 1, 'x0x1': 1, 'x0x2': 0, 'x0x3': 3, 'x1x1': 1, 'x1x2': 1, 'x1x3': 0, 'x2x2': 1, 'x2x3': 1, 'x3x3': 1}
+  projective zeros of Q: 65
+  scalars a with a*A == polar form of Q: [1]
+  RESULT: the special orbit is the point set of a quadric whose polar
+  form is proportional to the symplectic form -> symplectic elliptic
+  quadric ovoid Q^-(3,q=8) PASS
+===== q=4 regression for quadric test: q=4, torus order 17 =====
+  irreducible order-17 degree-4 factors: 4
+  g = [1, 1, 2, 1, 1]; companion order 17 OK; invariant form OK
+  geometry: 85 points, 85 lines, all checks OK
+  orbits: 5 point-orbits sizes [17, 17, 17, 17, 17]
+          5 line-orbits  sizes [17, 17, 17, 17, 17]
+  point-side special all-ones orbits: [3]
+  point-side orbit pairs summing to 2*ones: [(0, 2), (1, 4)]
+  line-side special all-ones orbits: [1]
+  line-side orbit pairs summing to 2*ones: [(0, 3), (2, 4)]
+  point-side m-ovoids: counts by m: [1, 1, 2, 2, 1, 1]
+  line-side m-covers: counts by m: [1, 1, 2, 2, 1, 1]
+  exact verification of all 16 solutions: PASS
+===== q=4: quadric test on the special ovoid orbit =====
+  fit rank on 17 orbit points: 9; free dims: 1
+  Q coefficients: {'x0x0': 1, 'x0x1': 2, 'x0x2': 0, 'x0x3': 1, 'x1x1': 1, 'x1x2': 2, 'x1x3': 0, 'x2x2': 1, 'x2x3': 2, 'x3x3': 1}
+  projective zeros of Q: 17
+  scalars a with a*A == polar form of Q: [2]
+  RESULT: the special orbit is the point set of a quadric whose polar
+  form is proportional to the symplectic form -> symplectic elliptic
+  quadric ovoid Q^-(3,q=4) PASS

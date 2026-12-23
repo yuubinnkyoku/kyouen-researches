@@ -1,0 +1,20 @@
+loaded: 4369 points, 4369 lines, 17 orbits x 257
+counts == C(8, floor(m/2)) on both sides for all m=0..17: PASS
+total point-side solutions 512 (= 2*2^8 = 512): PASS
+special point orbit: meets every one of the 4369 lines exactly once (ovoid): PASS
+all 8 orbit pairs are 2-ovoids (every line meets them twice): PASS
+the 8 invariant 2-ovoids are pairwise disjoint, cover 4112 points;
+the remaining 257 points are the special ovoid orbit: PASS
+special line orbit is a spread (257 disjoint lines covering all points): PASS
+all 8 line-orbit pairs are 2-covers (every point covered twice): PASS
+the 8 invariant 2-covers are disjoint, cover 4112 lines; the remaining
+257 lines form the special spread orbit: PASS
+point-side: one full witness per m=0..17 verified over all 4369 lines: PASS
+line-side: one full witness per m=0..17 verified over all 4369 points: PASS
+quadric fit on special orbit: rank 9, free dims 1
+projective zeros of the fitted quadric: 257
+special ovoid orbit IS an elliptic quadric Q^-(3,16): PASS
+scalars a with a*B_std == polar form: [8]
+polar form proportional to the standard symplectic form: the orbit
+is a symplectic elliptic quadric ovoid of W(3,16): PASS
+ALL q=16 CHECKS PASS

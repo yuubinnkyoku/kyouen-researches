@@ -1,0 +1,38 @@
+===== q=8 witness verification (model geometry) =====
+  points 585, lines 585
+  point-side: 32 invariant solutions, all 585 line sums exact: PASS
+  line-side:  32 invariant solutions, all 585 point coverages exact: PASS
+  special all-ones point-orbit: [5]
+  orbit pairs summing to 2*ones: [(0, 7), (1, 2), (3, 4), (6, 8)]
+  4 invariant 2-ovoids are pairwise disjoint and cover 520 points;
+  the remaining 65 points form the invariant ovoid (orbit 5)
+  line-side: special spread-orbit [3], pairs [(0, 5), (1, 7), (2, 8), (4, 6)]
+  line-side special orbit is a spread (65 disjoint lines covering all points)
+===== q=8 transport to geom_even.build_W(8) coordinates =====
+  transport G found; G^T M_kit G == A verified
+  kit build_W(8): 585 points, 585 lines
+  transport: point bijection; line bijection onto kit line set PASS
+  kit-coordinate re-verification of all 64 solutions: PASS
+  transport-q8-kit-coords.json written
+===== q=4 regression: q=4, torus order 17 =====
+  irreducible order-17 degree-4 factors: 4
+  g = [1, 1, 2, 1, 1]; companion order 17 OK; invariant form OK
+  geometry: 85 points, 85 lines, all checks OK
+  orbits: 5 point-orbits sizes [17, 17, 17, 17, 17]
+          5 line-orbits  sizes [17, 17, 17, 17, 17]
+  point-side special all-ones orbits: [3]
+  point-side orbit pairs summing to 2*ones: [(0, 2), (1, 4)]
+  line-side special all-ones orbits: [1]
+  line-side orbit pairs summing to 2*ones: [(0, 3), (2, 4)]
+  point-side m-ovoids: counts by m: [1, 1, 2, 2, 1, 1]
+  line-side m-covers: counts by m: [1, 1, 2, 2, 1, 1]
+  exact verification of all 16 solutions: PASS
+  q=4 expected per K1688: every m feasible on both sides
+  q=4 feasible m point-side: [0, 1, 2, 3, 4, 5]
+  q=4 feasible m line-side:  [0, 1, 2, 3, 4, 5]
+===== q=4 transport to geom_even.build_W(4) coordinates =====
+  transport G found; G^T M_kit G == A verified
+  kit build_W(4): 85 points, 85 lines
+  transport: point bijection; line bijection onto kit line set PASS
+  q=4 point-side solutions re-verified in kit coordinates: PASS
+stage3.json written

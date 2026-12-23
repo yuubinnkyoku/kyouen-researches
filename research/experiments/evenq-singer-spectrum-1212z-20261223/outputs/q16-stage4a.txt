@@ -1,0 +1,16 @@
+GF(16) selftest PASS (x^4+x+1, table-based)
+degree-4 factors of x^257-1 over GF(16): 64; using g = [1, 1, 8, 1, 1]
+companion matrix order 257: PASS
+invariant alternating form A found; C^T A C == A PASS
+sigma = G C G^-1: order 257, preserves standard form: PASS
+points: 4369
+lines: 4369; all points on 17 lines: PASS
+point orbits: 17 x 257
+line orbits: 17 x 257
+P[i][j] = #points of point-orbit i on a line of line-orbit j (constant): PASS
+Lm[i][j] = #lines of line-orbit j through a point of point-orbit i (constant): PASS
+point-side invariant m-ovoid counts by m: {0: 1, 1: 1, 2: 8, 3: 8, 4: 28, 5: 28, 6: 56, 7: 56, 8: 70, 9: 70, 10: 56, 11: 56, 12: 28, 13: 28, 14: 8, 15: 8, 16: 1, 17: 1}
+line-side invariant m-cover counts by m: {0: 1, 1: 1, 2: 8, 3: 8, 4: 28, 5: 28, 6: 56, 7: 56, 8: 70, 9: 70, 10: 56, 11: 56, 12: 28, 13: 28, 14: 8, 15: 8, 16: 1, 17: 1}
+point-side special orbit(s): [1]; pairs: [(0, 6), (2, 13), (3, 14), (4, 7), (5, 10), (8, 16), (9, 15), (11, 12)]
+line-side special orbit(s): [1]; pairs: [(0, 13), (2, 11), (3, 16), (4, 15), (5, 12), (6, 10), (7, 14), (8, 9)]
+stage4a.json written
