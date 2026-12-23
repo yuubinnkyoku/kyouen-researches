@@ -1459,3 +1459,13 @@ uv run --locked python -m unittest test_sixer   # テスト (436 個, ~35 秒)
   非 rational 12 群 → failure>0, #sigs>τ(exp) (A5 12 vs 8; A6 18 vs 12; H3 12 vs 8)。
 - 新ゲート GCDSIG/* 2 → **756 ゲート / 436 テスト**。K3018 追加。
 - lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-23, 新ゴール round 70): シリーズ索引の作成 (K2977–K3018)
+
+- `research/log/2026-12-23-cubic-tower-series-index.md` を作成:
+  K2977–K3018 の 42 項目の kind/status/title 一覧 + 主要成果 + 未解決 + ゲート数 (756/436)。
+- `__pycache__` (1.18 MB) を削除; ディスク空き 7.96GB。
+- コード・ゲート・テストの変更なし (756 ゲート / 436 テストのまま)。

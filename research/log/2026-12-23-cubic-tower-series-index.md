@@ -1,0 +1,83 @@
+# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3018)
+
+round 36〜70 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」と
+「Frobenius クラス写像の gcd(d,360) 型構造」の K 項目索引。詳細は各 K 項目と
+対応する `research/log/2026-12-22-cubic-*.md` を参照。
+
+## K 項目一覧 (kind / status / title)
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K2977](../knowledge/items/K2977-base-change-tower-summary.md) | computation | computed | 底変換タワー総覧 (q=2..18446744073709551616): 64 体・36 F2 軌道の分割/同型類数/不変量/Aut を 1 表に集約。Frobenius 類 (W(E6) クラス class(g^d) |
+| [K2978](../knowledge/items/K2978-f524288-f1048576-base-change.md) | computation | computed | F2 → F524288 と F1048576 の底変換: F524288 (19 素, 部分体 F2 のみ) は 18 F524288-Frobenius 類で **F128 と同じ分割** (g¹⁹ ≡ g が全 2 |
+| [K2979](../knowledge/items/K2979-f2097152-f4194304-base-change.md) | computation | computed | F2 → F2097152 と F4194304 の底変換: F2097152 (21=3·7; F8・F128 を含む) は 12 F2097152-Frobenius 類で **F8 と同じ分割** (g²¹ のクラ |
+| [K2980](../knowledge/items/K2980-f8388608-f16777216-base-change.md) | computation | computed | F2 → F8388608 と F16777216 の底変換: F8388608 (23 素, 部分体 F2 のみ) は 18 F8388608-Frobenius 類で **F128 と同じ分割** (g²³≡g が全 |
+| [K2981](../knowledge/items/K2981-f33554432-f67108864-base-change.md) | computation | computed | F2 → F33554432 と F67108864 の底変換: F33554432 (25=5²; F32 を含む) は 17 F33554432-Frobenius 類で **F32 と同じ分割** (g²⁵ のクラ |
+| [K2982](../knowledge/items/K2982-f134217728-f268435456-base-change.md) | computation | computed | F2 → F134217728 と F268435456 の底変換: F134217728 (27=3³; F8・F512 を含む) は 11 F134217728-Frobenius 類で **F512 と同じ分割** |
+| [K2983](../knowledge/items/K2983-f536870912-f1073741824-base-change.md) | computation | computed | F2 → F536870912 と F1073741824 の底変換: F536870912 (29 素, 部分体 F2 のみ) は 18 F536870912-Frobenius 類で **F128 と同じ分割** ( |
+| [K2984](../knowledge/items/K2984-f2147483648-f4294967296-base-change.md) | computation | computed | F2 → F2147483648 と F4294967296 の底変換: F2147483648 (31 素, 部分体 F2 のみ) は 18 F2147483648-Frobenius 類で **F128 と同じ分割* |
+| [K2985](../knowledge/items/K2985-f8589934592-f17179869184-base-change.md) | computation | computed | F2 → F8589934592 と F17179869184 の底変換: F8589934592 (33=3·11; F8・F2048 を含む) は 12 F8589934592-Frobenius 類で **F209 |
+| [K2986](../knowledge/items/K2986-f34359738368-f68719476736-base-change.md) | computation | computed | F2 → F34359738368 と F68719476736 の底変換: F34359738368 (35=5·7; F32・F128 を含む) は 17 F34359738368-Frobenius 類で **F3 |
+| [K2987](../knowledge/items/K2987-f137438953472-f274877906944-base-change.md) | computation | computed | F2 → F137438953472 と F274877906944 の底変換: F137438953472 (37 素, 部分体 F2 のみ) は 18 F137438953472-Frobenius 類で **F12 |
+| [K2988](../knowledge/items/K2988-f8-aut-720-no-growth.md) | computation | computed | F8 自己同型: /Aut_F8(66880)/ = 720 = /Aut_F2(66880)/ = /Aut_F32(66880)/。F8 は自己同型を増やさない。F8 幾何 (105 点・15 直線・15 Eckar |
+| [K2989](../knowledge/items/K2989-f549755813888-f1099511627776-base-change.md) | computation | computed | F2 → F549755813888 と F1099511627776 の底変換: F549755813888 (39=3·13; F8・F8192 を含む) は 12 F549755813888-Frobenius 類 |
+| [K2990](../knowledge/items/K2990-f2199023255552-f4398046511104-base-change.md) | computation | computed | F2 → F2199023255552 と F4398046511104 の底変換: F2199023255552 (41 素, 部分体 F2 のみ) は 18 F2199023255552-Frobenius 類で * |
+| [K2991](../knowledge/items/K2991-f8796093022208-f17592186044416-base-change.md) | computation | computed | F2 → F8796093022208 と F17592186044416 の底変換: F8796093022208 (43 素, 部分体 F2 のみ) は 18 F8796093022208-Frobenius 類で  |
+| [K2992](../knowledge/items/K2992-f35184372088832-f70368744177664-base-change.md) | computation | computed | F2 → F35184372088832 と F70368744177664 の底変換: F35184372088832 (45=3²·5; F8・F32・F512・F32768 を含む) は **9 F35184372 |
+| [K2993](../knowledge/items/K2993-f140737488355328-f281474976710656-base-change.md) | computation | computed | F2 → F140737488355328 と F281474976710656 の底変換: F140737488355328 (47 素, 部分体 F2 のみ) は 18 F140737488355328-Froben |
+| [K2994](../knowledge/items/K2994-f562949953421312-f1125899906842624-base-change.md) | computation | computed | F2 → F562949953421312 と F1125899906842624 の底変換: F562949953421312 (49=7²; F128 を含む) は 18 F562949953421312-Frobe |
+| [K2995](../knowledge/items/K2995-f2251799813685248-f4503599627370496-base-change.md) | computation | computed | F2 → F2251799813685248 と F4503599627370496 の底変換: F2251799813685248 (51=3·17; F8・F131072 を含む) は 12 F22517998136 |
+| [K2996](../knowledge/items/K2996-f9007199254740992-f18014398509481984-base-change.md) | computation | computed | F2 → F9007199254740992 と F18014398509481984 の底変換: F9007199254740992 (53 素, 部分体 F2 のみ) は 18 F9007199254740992-F |
+| [K2997](../knowledge/items/K2997-f36028797018963968-f72057594037927936-base-change.md) | computation | computed | F2 → F36028797018963968 と F72057594037927936 の底変換: F36028797018963968 (55=5·11; F32・F2048 を含む) は 17 F360287970 |
+| [K2998](../knowledge/items/K2998-f144115188075855872-f288230376151711744-base-change.md) | computation | computed | F2 → F144115188075855872 と F288230376151711744 の底変換: F144115188075855872 (57=3·19; F8・F524288 を含む) は 12 F14411 |
+| [K2999](../knowledge/items/K2999-f576460752303423488-f1152921504606846976-base-change.md) | computation | computed | F2 → F576460752303423488 と F1152921504606846976 の底変換: F576460752303423488 (59 素, 部分体 F2 のみ) は 18 F576460752303 |
+| [K3000](../knowledge/items/K3000-aut-propagation-60-fields.md) | proposition | proved | Aut 完全決定 (60 体タワー): F2 類 66880 (F4 で Fermat に合流) について、**d 偶数 30 体すべてで /Aut_{F_{2^d}}(66880)/ = 25920** (F4 ⊆ F |
+| [K3001](../knowledge/items/K3001-f2305843009213693952-f4611686018427387904-base-change.md) | computation | computed | F2 → F2305843009213693952 と F4611686018427387904 の底変換: F2305843009213693952 (61 素, 部分体 F2 のみ) は 18 F2305843009 |
+| [K3002](../knowledge/items/K3002-f9223372036854775808-f18446744073709551616-base-change.md) | computation | computed | F2 → F9223372036854775808 と F18446744073709551616 の底変換 (64 体タワー完成): F9223372036854775808 (63=3²·7; F8・F128・F51 |
+| [K3003](../knowledge/items/K3003-tower-frobenius-gcd-360-periodicity.md) | computation | computed | 64 体タワーの Frobenius クラス写像の算術構造: 各クラス c (位数 n / 360) で class(g^d) は gcd(d, n) のみに依存し (d=0..720 で確認)、L = lcm(クラス位 |
+| [K3004](../knowledge/items/K3004-gcd-missing-types-24-complete.md) | computation | computed | gcd(d,360) 型の完成: d=1..64 に現れない 5 型 (gcd=72,90,120,180,360; 代表 d=72,90,120,180,360) の底変換 census。d=72 → **2 類**  |
+| [K3005](../knowledge/items/K3005-frobenius-partition-refinement-lattice-360.md) | computation | computed | Frobenius 分割の細分順序 = 360 の約数束: 24 個の gcd(d,360) 型分割 P_e (36 F2 軌道の分割) について、**P_d が P_e を細分する ⇔ d / e** が全 24×24 |
+| [K3006](../knowledge/items/K3006-gcd-type-invariants-aut-all-d.md) | computation | computed | gcd(d,360) 型ごとの不変量表と Aut の全 d への拡張: **27 直線軌道数 n27(d) = C1 ブロックのサイズ** は gcd 型のみに依存し (24 型で 0,2,2,5,2,15,11,4,6 |
+| [K3007](../knowledge/items/K3007-frobenius-class-map-composition-monoid.md) | computation | computed | Frobenius クラス写像の合成モノイド: 24 個の写像 map_d (c ↦ class(g^d), gcd(d,360) 型) は **map_d ∘ map_e = map_{gcd(de,360)}** を |
+| [K3008](../knowledge/items/K3008-tower-open-questions-and-audit.md) | question | open | 64 体タワー / Frobenius gcd 構造の統合監査と未解決問題: K3003–K3007 の 24 型構造 (blocks, n27, Aut, 細分束, 合成モノイド) は 7 つの core JSON ( |
+| [K3009](../knowledge/items/K3009-gcd-dependence-rationality-probe.md) | computation | computed | gcd(d, /g/) 依存性 = 群の rationality: W(E6) で成立する「class(g^d) は gcd(d, /g/) のみに依存」は一般の有限群には自動拡張されない。**criterion**:  |
+| [K3010](../knowledge/items/K3010-crystallographic-weyl-rationality.md) | computation | computed | 結晶的 Weyl 群の rationality (gcd 依存性) の拡張: **W(F4) (1152 元, 25 類) は rational**、**W(B5), W(B6), W(D5), W(D6) も rati |
+| [K3011](../knowledge/items/K3011-h4-non-rational.md) | computation | computed | **W(H4) は非 rational**: 600-cell の 120 根 (Q(φ) で厳密計算) から単純系 (Dynkin 5–3–3–3) を探索し、14400 元・34 共役類・最大位数 30 を構成。位数 |
+| [K3012](../knowledge/items/K3012-weyl-e7-b7-d7-rational.md) | computation | computed | **W(E7) は rational**: 126 根 (E8 根の e7+e8 直交補) 上の置換群として 2,903,040 元を bytes.translate 合成で全数列挙 (14 s) し、生成元共役の un |
+| [K3013](../knowledge/items/K3013-rationality-exponent-correction-e8.md) | computation | computed | rationality 表の用語訂正と W(E8) の現状: 我々が K3010–K3012 の表で『指数 (exponent)』と書いた列は実は **最大位数 (max element order)** であり、群論の |
+| [K3014](../knowledge/items/K3014-e8-charpoly-sampling-vacuous.md) | verification | verified | K3013 の W(E8) 特性多項式サンプリングは **vacuous** (撤回): 有理表現 rho: G→GL_n(Q) では、位数と互いに素な任意の m について **charpoly(rho(g^m)) =  |
+| [K3015](../knowledge/items/K3015-gcd-line-invariant.md) | computation | computed | **F_q 有理直線数も gcd(d,360) 型不変量**: 軌道 c の F_{2^d} 有理直線数は L_d(c) = Σ_{ℓ/d} ℓ·c_ℓ(c) = c₁(target_d(c)) で、**gcd(d,36 |
+| [K3016](../knowledge/items/K3016-all-class-functions-gcd-type.md) | computation | computed | **すべての W(E6) クラス関数は gcd(d,360) 型不変量**: class map target_d(c)=class(g^d) が gcd(d,360) のみに依存する (K3003) ので、任意の W( |
+| [K3017](../knowledge/items/K3017-h4-gcd-type-failure.md) | computation | computed | 非 rational な W(H4) での gcd 型性の定量的失敗: W(H4) (14400 元, 34 類, 指数 60) の class map signature (34 類代表の g^d の類のタプル) を  |
+| [K3018](../knowledge/items/K3018-gcd-signature-statistics-small-groups.md) | computation | computed | **gcd 型 signature 統計 (K3009 の small groups + W(H3))**: 各群で d=1..exp(G) の class-map signature (類代表の g^d の類のタプル) |
+
+## 主要な成果 (まとめ)
+
+- **64 体タワー完成** (K3002): F2 の 36 同型類を q=2..2^64 の 64 体へ底変換;
+  Frobenius 類数・点/直線ヒスト・closure・bounds を全 64 体で確定。
+  `output/tower_summary.json` (64 rows, 11 same-partition groups)。
+- **gcd(d,360) 型構造** (K3003–K3007): クラス写像 class(g^d) は gcd(d,360) のみに依存;
+  24 型 (= 360 の約数)。d=1..64 で 19 型、未出現 5 型を d=72,90,120,180,360 で実現 (K3004)。
+  細分順序は 360 の約数束 (K3005); 合成は map_d∘map_e = map_{gcd(de,360)} のモノイド (K3007)。
+- **不変量表** (K3006): 型ごとの n_blocks, n27 (C1 ブロックサイズ), |Aut|。
+  Aut_{F}(66880) は全 d≥1 で 25920 (d 偶数) / 720 (d 奇数) (K3000, K3006)。
+- **line count** (K3015), **trace 分布** (K3016), **クラス関数一般** (K3016) も gcd 型不変量。
+- **rationality 同値** (K3009): gcd 型性 ⇔ G が rational。
+  rational Weyl: S_n, W(B_n) n≤6, W(D_n) n≤7, F4, E6, E7 (K3010, K3012);
+  非 rational: H2=D5, H3, H4 (K3011), A_n, D5, D7..D12 (K3009, K3018)。
+  H4 は gcd 型性が破れる (18 sigs vs τ(60)=12, d=1 vs 7; K3017)。
+- **訂正** (K3013, K3014): 「指数」列は最大位数だった (真の exponent は lcm; E7=2520 等)。
+  K3013 の E8 char-poly サンプリングは vacuous (有理表現は Galois 安定) → 撤回。
+
+## 未解決 (2026-12-23 時点)
+
+- **W(E8) rationality**: 未判定 (証拠なし; 全数は 6.97e8 元で不可)。
+- **他の 35 クラスの Aut**: 66880 のみ全 d で確定。
+- **bounds 改善**: q≥128 は上下界のみ (例 F63 11..30, F60 3..18, d=90 4..20, d=120/180/360 2..18)。
+- **twist / descent**: 未整備。
+
+## ゲート・テスト
+
+- `uv run --locked python run.py` → **756 ゲート 0 失敗**
+- `uv run --locked python -m unittest test_sixer` → **436 テスト OK**
+- 知識 validation (common.validate) エラー 0。
