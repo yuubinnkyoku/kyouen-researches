@@ -4449,6 +4449,28 @@ class RationalityOrdersAndE8Tests(unittest.TestCase):
         self.assertEqual(d["order"], 696729600)
 
 
+class E8VacuityTests(unittest.TestCase):
+    """Char-poly sampling for W(E8) is vacuous: retract K3013 evidence (K3014)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "e8_invariant_vacuity.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_a5_demo(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["A5_charpoly_check"]["elements"], 60)
+        self.assertEqual(d["A5_charpoly_check"]["coprime_pairs_checked"], 152)
+        self.assertEqual(d["A5_charpoly_check"]["mismatches"], 0)
+
+    def test_retraction(self):
+        d = self.d
+        self.assertIsNone(d["E8_probe"]["witness"])
+        self.assertIn("no evidence", d["retraction"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

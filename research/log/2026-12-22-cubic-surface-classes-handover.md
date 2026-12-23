@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (746 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (426 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (748 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (428 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1391,3 +1391,17 @@ uv run --locked python -m unittest test_sixer   # テスト (426 個, ~35 秒)
 - W(E8) 乱択 100 元 (seed 42): gcd(m,n)=1 の全 m で char poly 一致、反例なし → 未判定のまま。
 - 新ゲート RATORD/* 1 + E8SAMPLE/* 1 → **746 ゲート / 426 テスト**。K3013 追加。
 - 残る問い: W(E8) の rationality、他クラス Aut、bounds、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 65): K3013 の E8 サンプリングは vacuous — 撤回 (K3014)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-e8-sampling-vacuous.md`。
+
+- 有理表現では gcd(m,|g|)=1 の m で char poly(g^m)=char poly(g) が常に成立 (Galois)。
+  → K3013 の E8 char-poly サンプリングは E8 の rationality について無情報。
+  実例: A5 (非 rational) の 5 点置換表現で 60 元・152 組すべて char poly 一致 (不一致 0)。
+- **K3014** (verification, refutes K3013): E8 サンプリングの解釈を撤回。E8 は未判定のまま。
+- 新ゲート E8VAC/* 2 → **748 ゲート / 428 テスト**。
+- 残る問い: W(E8) の rationality (証拠なし)、他クラス Aut、bounds、twist。

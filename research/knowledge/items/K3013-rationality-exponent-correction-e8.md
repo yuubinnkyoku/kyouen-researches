@@ -83,3 +83,13 @@ K3010–K3012 の表の列「指数 / exp」は、実際には JSON の `exponen
 - E8 は未判定 (サンプル 100 元のみ)。
 - 「指数」の誤記は K3010–K3012 の表・本文にあった (本項目で訂正)。JSON の
   `exponent` フィールド名は互換のため残してあり、max_order / exponent_lcm を併記。
+
+
+## 追記 (round 65, K3014): E8 サンプリングは vacuous — 撤回
+
+- 有理表現 (W(E8) の 8 次元反射表現は整数行列 = 有理表現) では、gcd(m,|g|)=1 の任意の m で
+  **char poly(g^m) = char poly(g) が常に成立** (固有値は 1 の冪根、Galois 安定、ζ↦ζ^m)。
+- 実例: **A5 は非 rational** だが 5 点置換表現で 60 元・152 組の coprime 冪の char poly が
+  全て一致 (不一致 0)。
+- よって本項目の E8 サンプリング (char poly 比較) は **E8 の rationality について何の
+  証拠にもならない**。「rational 予想を支持」の記述は撤回。**E8 は未判定のまま**。

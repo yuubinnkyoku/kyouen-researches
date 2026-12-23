@@ -1,0 +1,20 @@
+{
+ "A5_charpoly_check": {
+  "coprime_pairs_checked": 152,
+  "elements": 60,
+  "mismatches": 0
+ },
+ "A5_non_rational": true,
+ "E8_probe": {
+  "n_samples": 100,
+  "witness": null
+ },
+ "checks": {
+  "A5_charpoly_vacuous_all_coprime_powers": true,
+  "A5_non_rational_from_K3009": true,
+  "E8_sampling_zero_witness": true,
+  "conclusion_E8_undetermined_no_evidence": true
+ },
+ "retraction": "K3013's E8 char-poly sampling gives no evidence about rationality; W(E8) remains undetermined. K3009 A5 non-rationality stands.",
+ "theorem": "For any rational representation rho: G -> GL_n(Q), charpoly(rho(g^m)) = charpoly(rho(g)) for every m coprime to |g| (Galois: eigenvalues are roots of unity, multiset Galois-stable, zeta -> zeta^m is Galois)."
+}

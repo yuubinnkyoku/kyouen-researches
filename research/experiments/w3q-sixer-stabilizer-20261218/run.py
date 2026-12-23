@@ -7202,6 +7202,30 @@ def gate_e8_sampling_probe():
     return {"n_samples": 100, "witness": None, "E8_undetermined": True}
 
 
+def gate_e8_invariant_vacuity():
+    """Char-poly sampling for W(E8) is vacuous: retract K3013 evidence (K3014)."""
+    import json
+    with open(os.path.join(OUT, "e8_invariant_vacuity.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    a5 = d["A5_charpoly_check"]
+    gate("E8VAC/charpoly_sampling_vacuous_A5_demo_retracts_E8_evidence",
+         all(ch.values())
+         and ch["A5_non_rational_from_K3009"] is True
+         and ch["A5_charpoly_vacuous_all_coprime_powers"] is True
+         and a5["mismatches"] == 0 and a5["coprime_pairs_checked"] == 152
+         and a5["elements"] == 60
+         and ch["E8_sampling_zero_witness"] is True
+         and d["E8_probe"]["witness"] is None,
+         [a5["elements"], a5["coprime_pairs_checked"], a5["mismatches"]])
+    gate("E8VAC/W_E8_remains_undetermined_after_retraction",
+         d["E8_probe"]["n_samples"] == 100
+         and ch["conclusion_E8_undetermined_no_evidence"] is True
+         and "no evidence" in d["retraction"],
+         [d["E8_probe"]["n_samples"], d["E8_probe"]["witness"]])
+    return {"A5_mismatches": 0, "E8_witness": None, "E8_undetermined": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7899,6 +7923,7 @@ def main():
     weyl_e7_rationality_out = gate_weyl_e7_rationality()
     rationality_orders_check_out = gate_rationality_orders_check()
     e8_sampling_probe_out = gate_e8_sampling_probe()
+    e8_invariant_vacuity_out = gate_e8_invariant_vacuity()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8143,6 +8168,7 @@ def main():
         "weyl_e7_rationality": weyl_e7_rationality_out,
         "rationality_orders_check": rationality_orders_check_out,
         "e8_sampling_probe": e8_sampling_probe_out,
+        "e8_invariant_vacuity": e8_invariant_vacuity_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

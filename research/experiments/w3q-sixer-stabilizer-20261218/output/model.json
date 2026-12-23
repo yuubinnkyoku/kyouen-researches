@@ -1198,6 +1198,11 @@
    }
   ]
  },
+ "e8_invariant_vacuity": {
+  "A5_mismatches": 0,
+  "E8_undetermined": true,
+  "E8_witness": null
+ },
  "e8_sampling_probe": {
   "E8_undetermined": true,
   "n_samples": 100,
@@ -10389,10 +10394,27 @@
    ],
    "gate": "E8SAMPLE/no_charpoly_obstruction_in_100_random_elements",
    "ok": true
+  },
+  {
+   "detail": [
+    60,
+    152,
+    0
+   ],
+   "gate": "E8VAC/charpoly_sampling_vacuous_A5_demo_retracts_E8_evidence",
+   "ok": true
+  },
+  {
+   "detail": [
+    100,
+    null
+   ],
+   "gate": "E8VAC/W_E8_remains_undetermined_after_retraction",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 746,
+ "gates_total": 748,
  "gcd_dependence_probe": {
   "D5_nonrational": true,
   "W_E6_rational": true,
