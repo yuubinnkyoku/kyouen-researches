@@ -1,0 +1,9 @@
+q=   2  PASS  |det|=1  gram=(q/2)I:True  w-struct:True/True  z-lemmas(exhaustive):True  charfac:True
+q=   4  PASS  |det|=-2  gram=(q/2)I:True  w-struct:True/True  z-lemmas(exhaustive):True  charfac:True
+q=   8  PASS  |det|=16  gram=(q/2)I:True  w-struct:True/True  z-lemmas(exhaustive):True  charfac:True
+q=  16  PASS  |det|=4096  gram=(q/2)I:True  w-struct:True/True  z-lemmas(exhaustive):True  charfac:True
+q=  32  PASS  |det|=4294967296  gram=(q/2)I:True  w-struct:True/True  z-lemmas(exhaustive):True  charfac:True
+q=  64  PASS  |det|=120892581961...  gram=(q/2)I:True  w-struct:True/True  z-lemmas(random-4000):True  charfac:True
+q= 128  PASS  |det|=627710173538...  gram=(q/2)I:True  w-struct:True/True  z-lemmas(random-4000):True  charfac:True
+wrote outputs/stage2-sigma-det.json
+ALL PASS

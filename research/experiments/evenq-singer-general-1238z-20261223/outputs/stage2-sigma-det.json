@@ -1,0 +1,163 @@
+[
+ {
+  "m": 1,
+  "q": 2,
+  "n": 1,
+  "sign_well_defined": true,
+  "gram_is_halfq_I": true,
+  "det_exact": "1",
+  "det_nonzero": true,
+  "det_mod": {
+   "65537": 1,
+   "1000003": 1,
+   "1000033": 1
+  },
+  "det_mod_congruent": true,
+  "absdet_predicted": "1",
+  "absdet_matches_prediction": true,
+  "character_factorisation": true,
+  "w_pair_invariant": true,
+  "w_distinct_over_pairs": true,
+  "z_collision_mode": "exhaustive",
+  "z_collision_lemmas": true,
+  "all_pass": true
+ },
+ {
+  "m": 2,
+  "q": 4,
+  "n": 2,
+  "sign_well_defined": true,
+  "gram_is_halfq_I": true,
+  "det_exact": "-2",
+  "det_nonzero": true,
+  "det_mod": {
+   "65537": 65535,
+   "1000003": 1000001,
+   "1000033": 1000031
+  },
+  "det_mod_congruent": true,
+  "absdet_predicted": "2",
+  "absdet_matches_prediction": true,
+  "character_factorisation": true,
+  "w_pair_invariant": true,
+  "w_distinct_over_pairs": true,
+  "z_collision_mode": "exhaustive",
+  "z_collision_lemmas": true,
+  "all_pass": true
+ },
+ {
+  "m": 3,
+  "q": 8,
+  "n": 4,
+  "sign_well_defined": true,
+  "gram_is_halfq_I": true,
+  "det_exact": "16",
+  "det_nonzero": true,
+  "det_mod": {
+   "65537": 16,
+   "1000003": 16,
+   "1000033": 16
+  },
+  "det_mod_congruent": true,
+  "absdet_predicted": "16",
+  "absdet_matches_prediction": true,
+  "character_factorisation": true,
+  "w_pair_invariant": true,
+  "w_distinct_over_pairs": true,
+  "z_collision_mode": "exhaustive",
+  "z_collision_lemmas": true,
+  "all_pass": true
+ },
+ {
+  "m": 4,
+  "q": 16,
+  "n": 8,
+  "sign_well_defined": true,
+  "gram_is_halfq_I": true,
+  "det_exact": "4096",
+  "det_nonzero": true,
+  "det_mod": {
+   "65537": 4096,
+   "1000003": 4096,
+   "1000033": 4096
+  },
+  "det_mod_congruent": true,
+  "absdet_predicted": "4096",
+  "absdet_matches_prediction": true,
+  "character_factorisation": true,
+  "w_pair_invariant": true,
+  "w_distinct_over_pairs": true,
+  "z_collision_mode": "exhaustive",
+  "z_collision_lemmas": true,
+  "all_pass": true
+ },
+ {
+  "m": 5,
+  "q": 32,
+  "n": 16,
+  "sign_well_defined": true,
+  "gram_is_halfq_I": true,
+  "det_exact": "4294967296",
+  "det_nonzero": true,
+  "det_mod": {
+   "65537": 1,
+   "1000003": 954414,
+   "1000033": 825594
+  },
+  "det_mod_congruent": true,
+  "absdet_predicted": "4294967296",
+  "absdet_matches_prediction": true,
+  "character_factorisation": true,
+  "w_pair_invariant": true,
+  "w_distinct_over_pairs": true,
+  "z_collision_mode": "exhaustive",
+  "z_collision_lemmas": true,
+  "all_pass": true
+ },
+ {
+  "m": 6,
+  "q": 64,
+  "n": 32,
+  "sign_well_defined": true,
+  "gram_is_halfq_I": true,
+  "det_exact": "1208925819614629174706176",
+  "det_nonzero": true,
+  "det_mod": {
+   "65537": 65536,
+   "1000003": 554286,
+   "1000033": 770231
+  },
+  "det_mod_congruent": true,
+  "absdet_predicted": "1208925819614629174706176",
+  "absdet_matches_prediction": true,
+  "character_factorisation": true,
+  "w_pair_invariant": true,
+  "w_distinct_over_pairs": true,
+  "z_collision_mode": "random-4000",
+  "z_collision_lemmas": true,
+  "all_pass": true
+ },
+ {
+  "m": 7,
+  "q": 128,
+  "n": 64,
+  "sign_well_defined": true,
+  "gram_is_halfq_I": true,
+  "det_exact": "6277101735386680763835789423207666416102355444464034512896",
+  "det_nonzero": true,
+  "det_mod": {
+   "65537": 1,
+   "1000003": 175679,
+   "1000033": 469127
+  },
+  "det_mod_congruent": true,
+  "absdet_predicted": "6277101735386680763835789423207666416102355444464034512896",
+  "absdet_matches_prediction": true,
+  "character_factorisation": true,
+  "w_pair_invariant": true,
+  "w_distinct_over_pairs": true,
+  "z_collision_mode": "random-4000",
+  "z_collision_lemmas": true,
+  "all_pass": true
+ }
+]

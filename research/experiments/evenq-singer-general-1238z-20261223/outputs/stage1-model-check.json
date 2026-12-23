@@ -1,0 +1,520 @@
+[
+ {
+  "m": 1,
+  "q": 2,
+  "checks": {
+   "n_direct==n_formula": true,
+   "n[0][j]==1 (ovoid)": true,
+   "n[i][0]==1 (spread)": true,
+   "n in {0,2} off-diagonal": true,
+   "pair sums == 2": true,
+   "kappa identity": true,
+   "Tr2(Tr beta)==1": true,
+   "beta not in GF(q)": true,
+   "F involution on cosets": true,
+   "F no fixed coset": true,
+   "F incidence symmetry": true,
+   "alpha-independence (1 alphas)": true
+  },
+  "alpha": 2,
+  "A": 2,
+  "poly": "0x7",
+  "n_first_rows": [
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    0
+   ],
+   [
+    1,
+    0,
+    2
+   ]
+  ],
+  "all_pass": true
+ },
+ {
+  "m": 2,
+  "q": 4,
+  "checks": {
+   "n_direct==n_formula": true,
+   "n[0][j]==1 (ovoid)": true,
+   "n[i][0]==1 (spread)": true,
+   "n in {0,2} off-diagonal": true,
+   "pair sums == 2": true,
+   "kappa identity": true,
+   "Tr2(Tr beta)==1": true,
+   "beta not in GF(q)": true,
+   "F involution on cosets": true,
+   "F no fixed coset": true,
+   "F incidence symmetry": true,
+   "alpha-independence (2 alphas)": true
+  },
+  "alpha": 8,
+  "A": 4,
+  "poly": "0x13",
+  "n_first_rows": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    2,
+    0,
+    2
+   ],
+   [
+    1,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    0
+   ]
+  ],
+  "all_pass": true
+ },
+ {
+  "m": 3,
+  "q": 8,
+  "checks": {
+   "n_direct==n_formula": true,
+   "n[0][j]==1 (ovoid)": true,
+   "n[i][0]==1 (spread)": true,
+   "n in {0,2} off-diagonal": true,
+   "pair sums == 2": true,
+   "kappa identity": true,
+   "Tr2(Tr beta)==1": true,
+   "beta not in GF(q)": true,
+   "F involution on cosets": true,
+   "F no fixed coset": true,
+   "F incidence symmetry": true,
+   "alpha-independence (2 alphas)": true
+  },
+  "alpha": 32,
+  "A": 44,
+  "poly": "0x43",
+  "n_first_rows": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    2
+   ],
+   [
+    1,
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "all_pass": true
+ },
+ {
+  "m": 4,
+  "q": 16,
+  "checks": {
+   "n_direct==n_formula": true,
+   "n[0][j]==1 (ovoid)": true,
+   "n[i][0]==1 (spread)": true,
+   "n in {0,2} off-diagonal": true,
+   "pair sums == 2": true,
+   "kappa identity": true,
+   "Tr2(Tr beta)==1": true,
+   "beta not in GF(q)": true,
+   "F involution on cosets": true,
+   "F no fixed coset": true,
+   "F incidence symmetry": true,
+   "alpha-independence (2 alphas)": true
+  },
+  "alpha": 32,
+  "A": 138,
+  "poly": "0x11d",
+  "n_first_rows": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    2,
+    2,
+    0,
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  ],
+  "all_pass": true
+ },
+ {
+  "m": 5,
+  "q": 32,
+  "checks": {
+   "n_direct==n_formula": true,
+   "n[0][j]==1 (ovoid)": true,
+   "n[i][0]==1 (spread)": true,
+   "n in {0,2} off-diagonal": true,
+   "pair sums == 2": true,
+   "kappa identity": true,
+   "Tr2(Tr beta)==1": true,
+   "beta not in GF(q)": true,
+   "F involution on cosets": true,
+   "F no fixed coset": true,
+   "F incidence symmetry": true,
+   "alpha-independence (2 alphas)": true
+  },
+  "alpha": 128,
+  "A": 182,
+  "poly": "0x409",
+  "n_first_rows": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    2
+   ]
+  ],
+  "all_pass": true
+ },
+ {
+  "m": 6,
+  "q": 64,
+  "checks": {
+   "n_direct==n_formula": true,
+   "n[0][j]==1 (ovoid)": true,
+   "n[i][0]==1 (spread)": true,
+   "n in {0,2} off-diagonal": true,
+   "pair sums == 2": true,
+   "kappa identity": true,
+   "Tr2(Tr beta)==1": true,
+   "beta not in GF(q)": true,
+   "F involution on cosets": true,
+   "F no fixed coset": true,
+   "F incidence symmetry": true,
+   "alpha-independence (2 alphas)": true
+  },
+  "alpha": 2048,
+  "A": 180,
+  "poly": "0x1053",
+  "n_first_rows": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    2,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "all_pass": true
+ },
+ {
+  "m": 7,
+  "q": 128,
+  "checks": {
+   "n_direct==n_formula": true,
+   "n[0][j]==1 (ovoid)": true,
+   "n[i][0]==1 (spread)": true,
+   "n in {0,2} off-diagonal": true,
+   "pair sums == 2": true,
+   "kappa identity": true,
+   "Tr2(Tr beta)==1": true,
+   "beta not in GF(q)": true,
+   "F involution on cosets": true,
+   "F no fixed coset": true,
+   "F incidence symmetry": true,
+   "alpha-independence (2 alphas)": true
+  },
+  "alpha": 512,
+  "A": 3500,
+  "poly": "0x402b",
+  "n_first_rows": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    1,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ]
+  ],
+  "all_pass": true
+ }
+]
