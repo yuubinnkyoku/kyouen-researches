@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (783 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (462 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (785 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (464 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1658,4 +1658,16 @@ uv run --locked python -m unittest test_sixer   # テスト (462 個, ~35 秒)
 - 3^13=1,594,323 通り → norm-1 ヒット 38 個 → distinct 7 関数 (degrees 1,6,15,15,20,30,81)。
   新規既約はなし (K3031 の 7 既約で全部)。
 - 新ゲート NORMSRCH/* 2 → **783 ゲート / 462 テスト**。K3032 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 87): involution 数による残り既約次元の制約 (K3033)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-involution-degree-constraint.md`。
+
+- involution 数 892 = 1+270+45+36+540; Σ_χ d_χ = 892, Σ d_χ² = 51840 (全キャラクタ有理→実)。
+- 既知 7 既約 Σ=168, Σ²=8348 → 残り 18 既約は Σ=724, Σ²=43492。次数表再構成は未完 (DFS 時間切れ)。
+- 新ゲート INVSUM/* 2 → **785 ゲート / 464 テスト**。K3033 追加。
 - lead 計算 (subagent なし)。

@@ -4901,6 +4901,31 @@ class Norm1FullSearchTests(unittest.TestCase):
         self.assertEqual(d["degrees"], [1, 6, 15, 20, 30, 81])
 
 
+class InvolutionDegreeConstraintTests(unittest.TestCase):
+    """Constraints on remaining W(E6) character degrees from the involution count (K3033)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "involution_degree_constraint.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_involutions(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_involutions"], 892)
+        self.assertEqual(d["involution_class_sizes"],
+                         {"C2": 270, "C3": 45, "C16": 36, "C17": 540})
+        self.assertEqual(d["known_sum"], 168)
+        self.assertEqual(d["known_sumsq"], 8348)
+
+    def test_remaining(self):
+        d = self.d
+        self.assertEqual(d["n_remaining_irreducibles"], 18)
+        self.assertEqual(d["remaining_sum"], 724)
+        self.assertEqual(d["remaining_sumsq"], 43492)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

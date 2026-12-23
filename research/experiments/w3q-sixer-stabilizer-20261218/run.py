@@ -7648,6 +7648,28 @@ def gate_norm1_full_search():
             "degrees": d["degrees"]}
 
 
+def gate_involution_degree_constraint():
+    """Constraints on remaining W(E6) character degrees from the involution count (K3033)."""
+    import json
+    with open(os.path.join(OUT, "involution_degree_constraint.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("INVSUM/involutions_892_and_known7_sum_168_sumsq_8348",
+         all(ch.values())
+         and d["n_involutions"] == 892
+         and d["involution_class_sizes"] == {"C2": 270, "C3": 45,
+                                             "C16": 36, "C17": 540}
+         and d["known_sum"] == 168 and d["known_sumsq"] == 8348,
+         [d["n_involutions"], d["known_sum"], d["known_sumsq"]])
+    gate("INVSUM/remaining18_sum_724_sumsq_43492",
+         d["n_remaining_irreducibles"] == 18
+         and d["remaining_sum"] == 724 and d["remaining_sumsq"] == 43492,
+         [d["n_remaining_irreducibles"], d["remaining_sum"],
+          d["remaining_sumsq"]])
+    return {"involutions": 892, "remaining_sum": 724,
+            "remaining_sumsq": 43492}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8364,6 +8386,7 @@ def main():
     chi2_virtual_decomposition_out = gate_chi2_virtual_decomposition()
     abcd_coefficients_characters_out = gate_abcd_coefficients_characters()
     norm1_full_search_out = gate_norm1_full_search()
+    involution_degree_constraint_out = gate_involution_degree_constraint()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8627,6 +8650,7 @@ def main():
         "chi2_virtual_decomposition": chi2_virtual_decomposition_out,
         "abcd_coefficients_characters": abcd_coefficients_characters_out,
         "norm1_full_search": norm1_full_search_out,
+        "involution_degree_constraint": involution_degree_constraint_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -10960,10 +10960,28 @@
    ],
    "gate": "NORMSRCH/two_degree_15_functions_and_no_new_irreducible",
    "ok": true
+  },
+  {
+   "detail": [
+    892,
+    168,
+    8348
+   ],
+   "gate": "INVSUM/involutions_892_and_known7_sum_168_sumsq_8348",
+   "ok": true
+  },
+  {
+   "detail": [
+    18,
+    724,
+    43492
+   ],
+   "gate": "INVSUM/remaining18_sum_724_sumsq_43492",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 783,
+ "gates_total": 785,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -12205,6 +12223,11 @@
    ]
   ],
   "total": 5
+ },
+ "involution_degree_constraint": {
+  "involutions": 892,
+  "remaining_sum": 724,
+  "remaining_sumsq": 43492
  },
  "joint_lines_trace": {
   "q2_p": 0.0877,
