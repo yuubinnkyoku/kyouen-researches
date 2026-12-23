@@ -6994,6 +6994,36 @@ def gate_verify_gcd_map_monoid():
     return {"n_checks": 28, "verdict": "agree"}
 
 
+def gate_tower_audit():
+    """Integrated audit of the tower / gcd-type structure package (K3008)."""
+    import json
+    with open(os.path.join(OUT, "tower_audit.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("AUDIT/core_and_verify_json_cross_consistency",
+         ch["core_json_checks_all_true"] is True
+         and ch["all_six_verify_json_agree"] is True
+         and ch["64_tower_rows"] is True
+         and ch["5_missing_type_fields"] is True
+         and ch["24_gcd_types"] is True
+         and ch["19_types_in_d1_64"] is True
+         and ch["11_groups_8_singletons"] is True
+         and ch["46_covers_levels"] is True
+         and ch["8_idempotents_monoid"] is True
+         and ch["24_distinct_maps"] is True
+         and all(ch.values()),
+         [d["n_types"], d["n_covers"], d["n_idempotents"]])
+    gate("AUDIT/recomputed_block_counts_n27_aut_from_maps",
+         ch["cross_block_counts"] is True
+         and ch["cross_n27"] is True
+         and ch["cross_aut_parity"] is True
+         and ch["tower_rows_blocks_and_n27_recomputed"] is True
+         and ch["18_even_6_odd_types"] is True
+         and ch["aut_60_fields_30_even_30_odd"] is True,
+         [d["n_fields_tower"], d["n_types_in_d1_64"]])
+    return {"n_types": 24, "n_covers": 46, "all_verify_agree": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7683,6 +7713,7 @@ def main():
     verifygcdinvariants_out = gate_verify_gcd_invariants_table()
     gcd_map_monoid_out = gate_gcd_map_monoid()
     verifymonoid_out = gate_verify_gcd_map_monoid()
+    tower_audit_out = gate_tower_audit()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -7919,6 +7950,7 @@ def main():
         "verify_gcd_invariants_table": verifygcdinvariants_out,
         "gcd_map_monoid": gcd_map_monoid_out,
         "verify_gcd_map_monoid": verifymonoid_out,
+        "tower_audit": tower_audit_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

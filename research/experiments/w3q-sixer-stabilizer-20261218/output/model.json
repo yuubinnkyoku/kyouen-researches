@@ -10242,10 +10242,27 @@
    ],
    "gate": "VERIFYMONOID/composition_associativity_idempotents_generators_confirmed",
    "ok": true
+  },
+  {
+   "detail": [
+    24,
+    46,
+    8
+   ],
+   "gate": "AUDIT/core_and_verify_json_cross_consistency",
+   "ok": true
+  },
+  {
+   "detail": [
+    64,
+    19
+   ],
+   "gate": "AUDIT/recomputed_block_counts_n27_aut_from_maps",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 732,
+ "gates_total": 734,
  "gcd_invariants_table": {
   "n_even": 18,
   "n_odd": 6,
@@ -12752,6 +12769,11 @@
   "differences": 3,
   "muse_sum_rule_ok": true,
   "zero_q2_muse_matches": true
+ },
+ "tower_audit": {
+  "all_verify_agree": true,
+  "n_covers": 46,
+  "n_types": 24
  },
  "tower_periodicity": {
   "n_groups": 11,

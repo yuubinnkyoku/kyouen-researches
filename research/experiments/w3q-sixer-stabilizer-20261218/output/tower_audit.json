@@ -1,0 +1,52 @@
+{
+ "checks": {
+  "11_groups_8_singletons": true,
+  "18_even_6_odd_types": true,
+  "19_types_in_d1_64": true,
+  "24_distinct_maps": true,
+  "24_gcd_types": true,
+  "46_covers_levels": true,
+  "5_missing_type_fields": true,
+  "64_tower_rows": true,
+  "8_idempotents_monoid": true,
+  "all_six_verify_json_agree": true,
+  "aut_60_fields_30_even_30_odd": true,
+  "core_json_checks_all_true": true,
+  "cross_aut_parity": true,
+  "cross_block_counts": true,
+  "cross_n27": true,
+  "tower_rows_blocks_and_n27_recomputed": true
+ },
+ "core_checks_counts": {
+  "aut_propagation": 12,
+  "gcd_invariants_table": 9,
+  "gcd_map_monoid": 8,
+  "gcd_missing_types": 6,
+  "tower_periodicity": 11,
+  "tower_refinement_poset": 11
+ },
+ "n_covers": 46,
+ "n_fields_tower": 64,
+ "n_groups": 11,
+ "n_idempotents": 8,
+ "n_missing_fields": 5,
+ "n_singletons": 8,
+ "n_types": 24,
+ "n_types_in_d1_64": 19,
+ "verify_check_counts": {
+  "verify_aut_propagation": 60,
+  "verify_gcd_invariants_table": 36,
+  "verify_gcd_map_monoid": 28,
+  "verify_gcd_missing_types": null,
+  "verify_tower_periodicity": null,
+  "verify_tower_refinement_poset": 49
+ },
+ "verify_flags": {
+  "verify_aut_propagation": true,
+  "verify_gcd_invariants_table": true,
+  "verify_gcd_map_monoid": true,
+  "verify_gcd_missing_types": true,
+  "verify_tower_periodicity": true,
+  "verify_tower_refinement_poset": true
+ }
+}

@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (732 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (414 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (734 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (416 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1307,3 +1307,19 @@ uv run --locked python -m unittest test_sixer   # テスト (414 個, ~35 秒)
   {1,5,8,9,40,45,72,360}、map_2,map_3,map_5 (+恒等) が生成。像サイズ 13 種。
 - 新ゲート MAPMONOID/* 2 → **730 ゲート / 414 テスト**。K3007 追加。
 - 残る問い: 他クラスの Aut、twist/descent、bounds 改善。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 59): 統合監査と未解決問題 (K3008)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-tower-audit-open-questions.md`。
+
+- `tower_audit.py` → `output/tower_audit.json`: K3003–K3007 の core JSON 6 個 (checks 57) と
+  独立検証 JSON 6 個 (all agree) を横断監査。class map から blocks/n27/aut を再計算し
+  refinement・invariants・tower 64 行と全一致 (checks 16 all True)。
+- **K3008** (question, open): 統合監査 + 未解決問題 Q1–Q5
+  (他 35 クラスの Aut / bounds 改善 / twist・descent / d>64 の非同型類 /
+   gcd(d,exp) 依存性の一般化)。
+- `__pycache__` 1.25 MB 削除。新ゲート AUDIT/* 2 → **734 ゲート / 416 テスト**。
+- 今回の新規 subagent なし (既存 verify-* 6 個を監査で再利用)。

@@ -4276,6 +4276,37 @@ class GcdMapMonoidTests(unittest.TestCase):
         self.assertEqual(d["generated_set_size"], 24)
 
 
+class TowerAuditTests(unittest.TestCase):
+    """Integrated audit of the tower / gcd-type structure package (K3008)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "tower_audit.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_cross_consistency(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(all(d["verify_flags"].values()))
+        self.assertEqual(d["n_types"], 24)
+        self.assertEqual(d["n_types_in_d1_64"], 19)
+        self.assertEqual(d["n_covers"], 46)
+        self.assertEqual(d["n_idempotents"], 8)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["n_fields_tower"], 64)
+        self.assertEqual(d["n_missing_fields"], 5)
+        self.assertEqual(d["n_groups"], 11)
+        self.assertEqual(d["n_singletons"], 8)
+        self.assertEqual(d["core_checks_counts"],
+                         {"tower_periodicity": 11, "gcd_missing_types": 6,
+                          "tower_refinement_poset": 11,
+                          "gcd_invariants_table": 9, "gcd_map_monoid": 8,
+                          "aut_propagation": 12})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
