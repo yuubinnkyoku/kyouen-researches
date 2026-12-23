@@ -548,10 +548,13 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-24-reflection-lambda-ring.md`。
 
-- K3112: V=χ6(row2) の Λ^k V (k=1..6) は全て既約 (rows [2,6,9,5,3,0] =
-  χ6,χ15,χ20,χ15',χ6',sign); Sym^k V (k=1..6) 分解 (Sym²=1+χ20 等);
-  27 lines = 1+Λ⁵V+Sym²V。
-- 検証: **911 ゲート 0 失敗 / 588 テスト OK**; K3112 validation エラー 0。
+- K3112: **true reflection V=χ6(row3)** の Λ^k V (k=1..6) は全て既約
+  (rows [3,6,9,5,2,0] = χ6,χ15,χ20,χ15',χ6',sign); Sym^k V (k=1..6) 分解
+  (Sym²=1+χ20 等); 27 lines = V+Sym²V = 1+χ6(row3)+χ20(row11)。
+  (初版は誤って row2=sign⊗row3 を使用; hecke-verifier 指摘で row3 修正。
+  row2 の odd power は sign twist で rows [2,6,9,5,3,0]。)
+- 検証: **911 ゲート 0 失敗 / 588 テスト OK** (row3 修正後も同数; tests OK);
+  K3112 validation エラー 0 + hecke-verifier による独立検証 (下記)。
 
 ---
 
@@ -591,7 +594,9 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-24-reflection-schur-functors.md`。
 
-- K3117: S_λ(V), λ⊢n=2,3,4。S_(2,1)=χ6+χ64 (dim70), S_(2,2)=1+χ20+χ24+χ60
+- K3117: true reflection row3 の S_λ(V), λ⊢n=2,3,4;
+  S_(2,1)=χ6(row3)+χ64(row20) (dim70), S_(2,2)=1+χ20+χ24+χ60
   (dim105), S_(3,1)=χ15+χ20+χ30+χ64+χ81 (dim210), S_(2,1,1)=χ15+χ90 (dim105)。
-  dims は hook-content formula と一致。
+  dims は hook-content formula と一致。K3112 の row3 修正に合わせて n=3 の
+  odd-|λ| Schur functors を再計算 (row2 版は sign twist)。
 - 検証: **923 ゲート 0 失敗 / 600 テスト OK**; K3117 validation エラー 0。

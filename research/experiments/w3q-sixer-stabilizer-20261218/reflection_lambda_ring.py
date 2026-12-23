@@ -1,6 +1,8 @@
 """Exterior and symmetric powers of the reflection representation V of W(E6) (K3112).
 
-Let V = chi_6 (row 2, degree 6) be the 6-dimensional reflection representation.
+Let V = chi_6 (row 3, degree 6) be the true 6-dimensional reflection
+representation (zeta_weil_polynomials.json: reflection_row_index=3).  Row 2 is
+sign tensor V; our earlier row-2 computation was the sign-twisted representation.
 Using Adams power sums p_d(g) = chi_6(g^d) and Newton's identities we compute
 
     Lambda^k V  (k=1..6)   and   Sym^k V (k=1..6)
@@ -9,17 +11,18 @@ and decompose them into the 25 irreducibles.
 
 Result:
   Lambda^1..6 V are ALL irreducible:
-    rows [2,6,9,5,3,0]  (degrees [6,15,20,15,6,1])
+    rows [3,6,9,5,2,0]  (degrees [6,15,20,15,6,1])
     = chi6, chi15, chi20, chi15', chi6', sign.
   Sym^1..6 V decomp (rows,multiplicities):
-    1: {2:1}
+    1: {3:1}
     2: {1:1, 11:1}
-    3: {2:1,10:1,14:1}
+    3: {3:1,11:1,15:1}
     4: {1:1,3:1,8:1,11:2,20:1}
-    5: {0:1,2:2,5:1,10:2,14:2,16:1,19:1}
+    5: {1:1,3:2,6:1,11:2,15:2,17:1,20:1}
     6: {1:2,3:2,6:1,8:2,11:4,13:1,15:1,17:1,20:2,23:1}.
 
-Also 27 lines = 1 + chi6(row3) + chi20(row11) = 1 + Lambda^5 V + Sym^2 V.
+Also 27 lines = 1 + chi6(row3) + chi20(row11) = V + Sym^2 V
+(Lambda^5 V = row2 is the sign twist).
 
 Writes output/reflection_lambda_ring.json.
 """
@@ -73,7 +76,7 @@ def main():
                 out[str(i)] = m
         return out
 
-    i0 = 2  # reflection rep chi6
+    i0 = 3  # reflection rep chi6
     lam = {}
     sym = {}
     for k in range(1, 7):
@@ -101,15 +104,16 @@ def main():
         sym[str(k)] = decomp([int(x) for x in h])
 
     exp_lam = {
-        "1": {"2": 1}, "2": {"6": 1}, "3": {"9": 1},
-        "4": {"5": 1}, "5": {"3": 1}, "6": {"0": 1},
+        "1": {"3": 1}, "2": {"6": 1}, "3": {"9": 1},
+        "4": {"5": 1}, "5": {"2": 1}, "6": {"0": 1},
     }
     exp_sym = {
-        "1": {"2": 1},
+        "1": {"3": 1},
         "2": {"1": 1, "11": 1},
-        "3": {"2": 1, "10": 1, "14": 1},
+        "3": {"3": 1, "11": 1, "15": 1},
         "4": {"1": 1, "3": 1, "8": 1, "11": 2, "20": 1},
-        "5": {"0": 1, "2": 2, "5": 1, "10": 2, "14": 2, "16": 1, "19": 1},
+        "5": {"1": 1, "3": 2, "6": 1, "11": 2, "15": 2, "17": 1,
+              "20": 1},
         "6": {"1": 2, "3": 2, "6": 1, "8": 2, "11": 4, "13": 1,
               "15": 1, "17": 1, "20": 2, "23": 1},
     }
@@ -129,9 +133,9 @@ def main():
         "lambda_powers_all_irreducible": all(len(lam[str(k)]) == 1
                                              for k in range(1, 7)),
         "Lambda_6_is_sign_row0": lam["6"] == {"0": 1},
-        "27_lines_1_plus_Lambda5_plus_Sym2": (
+        "27_lines_V_plus_Sym2": (
             lines == {"1": 1, "3": 1, "11": 1}
-            and lines["3"] == lam["5"]["3"] and lines["11"] == sym["2"]["11"]),
+            and lines["3"] == lam["1"]["3"] and lines["11"] == sym["2"]["11"]),
     }
     out = {
         "title": "Exterior/symmetric powers of the reflection representation of W(E6)",

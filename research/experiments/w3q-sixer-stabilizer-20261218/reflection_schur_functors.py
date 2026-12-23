@@ -1,5 +1,8 @@
 """Schur functors of the reflection representation V=chi6 for partitions of 2,3,4 (K3117).
 
+V is row 3 (the true reflection representation; reflection_row_index=3).  Row 2
+is sign tensor V; odd-|lambda| Schur functors differ by the sign twist.
+
 Using the symmetric-group character formula for Schur functors,
 
     ch S_lambda(V)(g) = sum_{mu partition of n} chi_lambda(mu)/z_mu * p_mu(g),
@@ -9,8 +12,8 @@ for all partitions lambda of n=2,3,4 (V=6-dim reflection representation).
 
 Result (rows of irreducibles, multiplicities):
   n=2: (2)=Sym^2 V = 1+chi20(row11); (1,1)=Lambda^2 V = chi15(row6);
-  n=3: (3)=chi6(row2)+chi20(row10)+chi30(row14)  [dim56];
-       (2,1)=chi6(row2)+chi64(row19)               [dim70];
+  n=3: (3)=chi6(row3)+chi20(row11)+chi30(row15)  [dim56];
+       (2,1)=chi6(row3)+chi64(row20)               [dim70];
        (1,1,1)=chi20(row9)                         [dim20];
   n=4: (4)=chi6... Sym^4 (row set as K3112)        [dim126];
        (3,1)=chi15(row6)+chi20(row11)+chi30(row15)+chi64(row20)+chi81(row23) [dim210];
@@ -126,7 +129,7 @@ def main():
                 out[str(i)] = m
         return out
 
-    i0 = 2
+    i0 = 3
     result = {}
     for n in (2, 3, 4):
         for lam in partitions(n):
@@ -153,8 +156,8 @@ def main():
     exp = {
         "(2,)": {"1": 1, "11": 1},
         "(1, 1)": {"6": 1},
-        "(3,)": {"2": 1, "10": 1, "14": 1},
-        "(2, 1)": {"2": 1, "19": 1},
+        "(3,)": {"3": 1, "11": 1, "15": 1},
+        "(2, 1)": {"3": 1, "20": 1},
         "(1, 1, 1)": {"9": 1},
         "(4,)": {"1": 1, "3": 1, "8": 1, "11": 2, "20": 1},
         "(3, 1)": {"6": 1, "11": 1, "15": 1, "20": 1, "23": 1},
@@ -175,8 +178,8 @@ def main():
             result[k]["dim"] for k in
             ("(4,)", "(3, 1)", "(2, 2)", "(2, 1, 1)", "(1, 1, 1, 1)")]
             == [126, 210, 105, 105, 15],
-        "S21_is_chi6_plus_chi64": result["(2, 1)"]["decomposition"] == {
-            "2": 1, "19": 1},
+        "S21_is_row3_plus_row20": result["(2, 1)"]["decomposition"] == {
+            "3": 1, "20": 1},
     }
     out = {
         "title": "Schur functors of the reflection representation of W(E6), partitions of 2,3,4",

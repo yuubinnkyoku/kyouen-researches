@@ -6508,21 +6508,21 @@ class ReflectionLambdaRingTests(unittest.TestCase):
         d = self.d
         self.assertTrue(all(d["checks"].values()))
         self.assertEqual(d["lambda_powers"],
-                         {"1": {"2": 1}, "2": {"6": 1}, "3": {"9": 1},
-                          "4": {"5": 1}, "5": {"3": 1}, "6": {"0": 1}})
+                         {"1": {"3": 1}, "2": {"6": 1}, "3": {"9": 1},
+                          "4": {"5": 1}, "5": {"2": 1}, "6": {"0": 1}})
         self.assertEqual(d["lambda_dims"], [6, 15, 20, 15, 6, 1])
 
     def test_symmetric_powers(self):
         d = self.d
         self.assertEqual(d["symmetric_powers"]["2"], {"1": 1, "11": 1})
         self.assertEqual(d["symmetric_powers"]["3"],
-                         {"2": 1, "10": 1, "14": 1})
+                         {"3": 1, "11": 1, "15": 1})
         self.assertEqual(d["symmetric_dims"], [6, 21, 56, 126, 252, 462])
 
     def test_lines27_identity(self):
         d = self.d
         self.assertEqual(d["pi_lines27"], {"1": 1, "3": 1, "11": 1})
-        self.assertTrue(d["checks"]["27_lines_1_plus_Lambda5_plus_Sym2"])
+        self.assertTrue(d["checks"]["27_lines_V_plus_Sym2"])
 
 
 class CentralIdempotentsTests(unittest.TestCase):
@@ -6634,9 +6634,9 @@ class ReflectionSchurFunctorsTests(unittest.TestCase):
     def test_n3(self):
         r = self.d["results"]
         self.assertTrue(all(self.d["checks"].values()))
-        self.assertEqual(r["(2, 1)"]["decomposition"], {"2": 1, "19": 1})
+        self.assertEqual(r["(2, 1)"]["decomposition"], {"3": 1, "20": 1})
         self.assertEqual(r["(3,)"]["decomposition"],
-                         {"2": 1, "10": 1, "14": 1})
+                         {"3": 1, "11": 1, "15": 1})
         self.assertEqual(r["(1, 1, 1)"]["decomposition"], {"9": 1})
 
     def test_n4(self):

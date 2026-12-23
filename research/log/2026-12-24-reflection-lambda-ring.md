@@ -1,4 +1,14 @@
-# reflection representation の exterior / symmetric powers (新ゴール round 34 / 丸 388–390, 2026-12-24)
+# reflection representation の exterior / symmetric powers (新ゴール round 34 / 丸 388–390, 2026-12-24; round 38 訂正)
+
+> **訂正 (round 38, hecke-verifier)**: 本ログ初版は row2 を reflection V として
+> 扱っていたが、true reflection representation は **row3** (`reflection_row_index=3`;
+> row2=sign⊗row3)。row3 で再計算した結果は以下の通り:
+> - Λ^k V (k=1..6): rows **[3,6,9,5,2,0]** (初版 [2,6,9,5,3,0] は sign twist)。
+> - Sym^k V (row3): k=3 {3,11,15}; k=5 {1,3²,6,11²,15²,17,20};
+>   偶数 k は初版と同じ (Sym²=1+χ20(row11), Sym⁴, Sym⁶)。
+> - **27 lines = V + Sym²V = 1+χ6(row3)+χ20(row11)**。初版の
+>   「1+Λ⁵V+Sym²V」は dim28 で誤り (Λ⁵V=row2 は sign twist)。
+> 現在の正本は K3112 と `output/reflection_lambda_ring.json` (row3)。
 
 round 34 は 6 次元 reflection representation V=χ6 (row2) の Λ^k V / Sym^k V
 (k=1..6) を Adams power sums と Newton identities で計算し、25 既約に分解した (K3112)。

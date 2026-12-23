@@ -9298,10 +9298,10 @@ def gate_reflection_lambda_ring():
               encoding="utf-8") as fh:
         d = json.load(fh)
     ch = d["checks"]
-    gate("REFLAM/Lambda_powers_all_irreducible_rows_2_6_9_5_3_0",
+    gate("REFLAM/Lambda_powers_all_irreducible_rows_3_6_9_5_2_0",
          all(ch.values()) and d["lambda_powers"] == {
-             "1": {"2": 1}, "2": {"6": 1}, "3": {"9": 1},
-             "4": {"5": 1}, "5": {"3": 1}, "6": {"0": 1}}
+             "1": {"3": 1}, "2": {"6": 1}, "3": {"9": 1},
+             "4": {"5": 1}, "5": {"2": 1}, "6": {"0": 1}}
          and d["lambda_dims"] == [6, 15, 20, 15, 6, 1]
          and ch["Lambda_powers_expected"]
          and ch["lambda_powers_all_irreducible"]
@@ -9310,12 +9310,12 @@ def gate_reflection_lambda_ring():
          [d["lambda_powers"], d["lambda_dims"]])
     gate("REFLAM/Sym_powers_k1_to_6_expected_dims",
          d["symmetric_powers"]["2"] == {"1": 1, "11": 1}
-         and d["symmetric_powers"]["3"] == {"2": 1, "10": 1, "14": 1}
+         and d["symmetric_powers"]["3"] == {"3": 1, "11": 1, "15": 1}
          and d["symmetric_powers"]["4"] == {"1": 1, "3": 1, "8": 1,
                                             "11": 2, "20": 1}
-         and d["symmetric_powers"]["5"] == {"0": 1, "2": 2, "5": 1,
-                                            "10": 2, "14": 2, "16": 1,
-                                            "19": 1}
+         and d["symmetric_powers"]["5"] == {"1": 1, "3": 2, "6": 1,
+                                            "11": 2, "15": 2, "17": 1,
+                                            "20": 1}
          and d["symmetric_powers"]["6"] == {
              "1": 2, "3": 2, "6": 1, "8": 2, "11": 4, "13": 1,
              "15": 1, "17": 1, "20": 2, "23": 1}
@@ -9323,12 +9323,12 @@ def gate_reflection_lambda_ring():
          and ch["Sym_powers_expected"] and ch["sym_dims_multiset"],
          [d["symmetric_powers"]["2"], d["symmetric_powers"]["3"],
           d["symmetric_dims"]])
-    gate("REFLAM/27_lines_1_plus_Lambda5_plus_Sym2",
+    gate("REFLAM/27_lines_V_plus_Sym2_row3_row11",
          d["pi_lines27"] == {"1": 1, "3": 1, "11": 1}
-         and ch["27_lines_1_plus_Lambda5_plus_Sym2"],
+         and ch["27_lines_V_plus_Sym2"],
          [d["pi_lines27"]])
-    return {"lambda_rows": [2, 6, 9, 5, 3, 0],
-           "pi_lines27": "1+Lambda5+Sym2"}
+    return {"lambda_rows": [3, 6, 9, 5, 2, 0],
+            "pi_lines27": "V+Sym2"}
 
 
 def gate_central_idempotents_hecke():
@@ -9449,14 +9449,14 @@ def gate_reflection_schur_functors():
         d = json.load(fh)
     ch = d["checks"]
     r = d["results"]
-    gate("REFSCHUR/n3_S3_56_S21_70_S111_20",
+    gate("REFSCHUR/n3_S3_56_S21_70_S111_20_row3",
          all(ch.values())
-         and r["(3,)"]["decomposition"] == {"2": 1, "10": 1, "14": 1}
-         and r["(2, 1)"]["decomposition"] == {"2": 1, "19": 1}
+         and r["(3,)"]["decomposition"] == {"3": 1, "11": 1, "15": 1}
+         and r["(2, 1)"]["decomposition"] == {"3": 1, "20": 1}
          and r["(1, 1, 1)"]["decomposition"] == {"9": 1}
          and [r[k]["dim"] for k in ("(3,)", "(2, 1)", "(1, 1, 1)")]
              == [56, 70, 20]
-         and ch["dims_n3_56_70_20"] and ch["S21_is_chi6_plus_chi64"],
+         and ch["dims_n3_56_70_20"] and ch["S21_is_row3_plus_row20"],
          [r["(3,)"]["decomposition"], r["(2, 1)"]["decomposition"]])
     gate("REFSCHUR/n4_S4_126_S31_210_S22_105_S211_105_S1111_15",
          r["(4,)"]["decomposition"] == {"1": 1, "3": 1, "8": 1,

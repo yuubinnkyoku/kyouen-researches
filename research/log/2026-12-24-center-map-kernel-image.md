@@ -41,3 +41,7 @@ kernel (dim15) を分けた (K3116)。
 - `center_kernel.py`
 - `output/center_kernel.{json,log}`, `output/run_round37_checks.log`
 - K: `research/knowledge/items/K3116-center-map-kernel-image-25-10-15.md`
+
+> **round 38 補足 (hecke-verifier CONFIRM)**: kernel projector の保存係数は
+> **mass-weighted** `m(C)=|C|·[class-sum K_C coefficient]` (C1=587/864 は同じ)。
+> absent rows/degrees, ranks 25/10/15, trace on V=0, ranks sum1881 を独立確認。

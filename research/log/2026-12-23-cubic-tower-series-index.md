@@ -515,7 +515,7 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3112](../knowledge/items/K3112-reflection-representation-lambda-ring.md) | computation | computed | **reflection V の Λ/Sym powers**: Λ^k V all irreducible rows [2,6,9,5,3,0]; Sym^k k≤6; 27 lines=1+Λ⁵V+Sym²V |
+| [K3112](../knowledge/items/K3112-reflection-representation-lambda-ring.md) | computation | computed | **true reflection V=row3 の Λ/Sym powers**: Λ^k V all irreducible rows [3,6,9,5,2,0]; Sym^k k≤6; 27 lines=V+Sym²V; row2 は sign twist (初版を verifier 指摘で修正) |
 
 新ゲート `REFLAM/*` (3) → **911 ゲート 0 失敗 / 588 テスト OK**。
 詳細ログ `2026-12-24-reflection-lambda-ring.md`。
@@ -559,7 +559,7 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3117](../knowledge/items/K3117-reflection-representation-schur-functors.md) | computation | computed | **Schur functors S_λ(V) (λ⊢2,3,4)**: S_(2,1)=χ6+χ64, S_(2,2)=1+χ20+χ24+χ60, S_(3,1)=χ15+χ20+χ30+χ64+χ81; hook-content dims |
+| [K3117](../knowledge/items/K3117-reflection-representation-schur-functors.md) | computation | computed | **Schur functors S_λ(V) (λ⊢2,3,4, true V=row3)**: S_(2,1)=χ6(row3)+χ64(row20), S_(2,2)=1+χ20+χ24+χ60, S_(3,1)=χ15+χ20+χ30+χ64+χ81; hook-content dims |
 
 新ゲート `REFSCHUR/*` (3) → **923 ゲート 0 失敗 / 600 テスト OK**。
 詳細ログ `2026-12-24-reflection-schur-functors.md`。

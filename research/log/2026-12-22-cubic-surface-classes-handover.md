@@ -2340,9 +2340,10 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-24-reflection-lambda-ring.md`。
 
-- K3112: V=χ6(row2) の Λ^k V (k=1..6) は全て既約 (rows [2,6,9,5,3,0] =
-  χ6, χ15, χ20, χ15', χ6', sign); Sym^k V (k≤6) の分解 (Sym²=1+χ20 等);
-  27 lines = 1+Λ⁵V+Sym²V。
+- K3112: **true reflection V=χ6(row3)** の Λ^k V (k=1..6) は全て既約
+  (rows [3,6,9,5,2,0] = χ6, χ15, χ20, χ15', χ6', sign); Sym^k V (k≤6) の分解
+  (Sym²=1+χ20 等); 27 lines = V+Sym²V = 1+χ6(row3)+χ20(row11)。
+  (初版 row2 は sign⊗row3; hecke-verifier 指摘で row3 修正。)
 - 新ゲート REFLAM/* 3 → **911 ゲート / 588 テスト** (0 failed, OK)。
 - 残り: 他の既約の λ-ring/Schur functors, 中心 idempotents 明示行列,
   11 incidence maps 部分代数, v1/v2 の意味, exterior/symmetric lattice 不変性の
@@ -2405,7 +2406,8 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-24-reflection-schur-functors.md`。
 
-- K3117: S_λ(V) for λ⊢2,3,4; S_(2,1)=χ6+χ64 (dim70), S_(2,2)=1+χ20+χ24+χ60
+- K3117: true row3 の S_λ(V) for λ⊢2,3,4; S_(2,1)=χ6(row3)+χ64(row20) (dim70),
+  S_(2,2)=1+χ20+χ24+χ60
   (dim105), S_(3,1)=χ15+χ20+χ30+χ64+χ81 (dim210), S_(2,1,1)=χ15+χ90 (dim105),
   S_(1^4)=χ15(row5); dims hook-content 一致。
 - 新ゲート REFSCHUR/* 3 → **923 ゲート / 600 テスト** (0 failed, OK)。

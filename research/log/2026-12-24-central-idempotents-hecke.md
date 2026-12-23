@@ -41,3 +41,8 @@ round 35 は K3107 の中心 idempotents を group algebra C[W] の class-sum ba
 - `central_idempotents_hecke.py`
 - `output/central_idempotents_hecke.{json,log}`, `output/run_round35_checks.log`
 - K: `research/knowledge/items/K3113-explicit-central-idempotents-class-sums.md`
+
+> **round 38 補足 (hecke-verifier CONFIRM)**: 保存値は **mass-weighted**
+> `m_i(C)=d_i|C|χ_i(C)/|W|` (=各群元の係数; class-sum K_C の係数は
+> `c_i(C)=m_i(C)/|C|=d_iχ_i(C)/|W|`)。実体は `e_i=(d_i/|W|)Σ_C χ_i(C) K_C`。
+> 全250係数・real classes・orthogonality・ranks を独立確認 (CONFIRM)。

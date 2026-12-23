@@ -1,4 +1,10 @@
-# reflection representation の Schur functors (新ゴール round 38 / 丸 396–398, 2026-12-24)
+# reflection representation の Schur functors (新ゴール round 38 / 丸 396–398, 2026-12-24; 同日 row3 訂正)
+
+> **訂正**: 初版は K3112 と同じく row2 を reflection として使用; hecke-verifier の
+> 指摘で **true reflection row3** に修正。n=3 の odd-|λ| は
+> S_(3)=χ6(row3)+χ20(row11)+χ30(row15), S_(2,1)=χ6(row3)+χ64(row20),
+> S_(1,1,1)=χ20(row9); n=2,4 (even) は初版と同じ。
+> 正本は K3117 と `output/reflection_schur_functors.json` (row3)。
 
 round 38 は reflection V=χ6 の Schur functors S_λ(V) を partitions of 2,3,4 で
 計算し、25 既約に分解した (K3117)。
