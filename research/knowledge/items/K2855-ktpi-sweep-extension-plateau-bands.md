@@ -1,4 +1,4 @@
-id: K2855
+successfully downloaded text file (SHA: 89498ce7ef44e68ad00be33a733f287c9416d826)id: K2855
 title: "ktpi レイ no-resumption 強化: 厳密スイープ j=601..1300 全 700 NOFAIL（j≤1300 の 1260 メンバー化）+ 整数 dip 法則 cos(4nφ) を n=3,4,5 で 15 桁検証（j=678/904/1130）+ プラトー帯の発見（dip 構成窓 {k−4n, k/2−3n, 2n, k/2+n, k} が s_frac ≈ 0.2 まで float 厳密に勝ち続ける・n=1 は √2/8 で終端・n≥3 の境界は 1/5 と 1e-4 以内で整合・b_n → 1/5 予想）+ 構造 6 点の無条件証明書（n=2 整数 dip j=452・族 dip（1/3-frac j=301・2/3-frac j=377・ともに n=1）を含む・本環境天井 k=9944）"
 kind: computation
 status: computed
@@ -105,6 +105,9 @@ aliases:
    完全一致。本環境の証明書天井は k=9944（j=452・86.5 秒）で、
    k=10846（j=493）は OOM（exit 137）。n ≥ 3 の構造点（j=724+）は
    スイープのみ。
+- type: extended-by
+  target: K2856
+  note: K2856 が本項の [CONJECTURE] b_n → 1/5 を n ≥ 3 で条件付き証明（交点方程式 + antecedent [COMPUTED] n=3..6）。さらに K2857 により本項の b_n bracket は「打ち切り候補集合（対角族 (2m+1)k//8 ± 3）の境界」であることが確定: 真の点集合の bracket は全 n で √2/8 を含む（b_2(true) ∈ (0.172872, 0.177298]、真の break j = 226n+40 系列）。n=2 の対角勝ちは j=493,494,495,497（j ≢ 0 mod 4 の covered メンバー全て）、再侵入は j=496 のみ（j ≡ 0 mod 4 で span-1 窓が候補から漏れるアーティファクト、K2857 coverage 法則）。
 5. **桁数上限の回避**: j ≥ 1167 で minTT が 20 万桁を超えるため
    ktpi_sweep_hi.py（16 行目の int 文字列桁上限 200000→600000 の
    1 行改変）を使用。キットスクリプト自体は不改変。
