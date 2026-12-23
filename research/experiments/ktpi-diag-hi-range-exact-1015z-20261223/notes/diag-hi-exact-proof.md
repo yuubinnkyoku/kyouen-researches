@@ -2,10 +2,10 @@
 
 This note proves the exact structure of the best diagonal ("diag") window for
 general resonance rays (k even, band n ≥ 0, s* ∈ (0,1)), verifies it exactly
-against the published 633-record slim corpus, and derives the first- and
-second-order crossover shift laws that quantify the O(φ) shift observed at the
-K3044/K3045 crossover brackets. Epistemic tags: [PROVED] (mathematical proof
-on the stated clean domain), [COMPUTED] (finite exact verification), and
+against the published 633-record slim corpus, and derives the first- through
+fourth-order crossover shift laws that quantify the O(φ) shift observed at
+the K3044/K3045 crossover brackets. Epistemic tags: [PROVED] (mathematical
+proof on the stated clean domain), [COMPUTED] (finite exact verification), and
 [PROVED-1] (proof to first order with explicit O(φ²) remainder control).
 
 ## §1 Setup and conventions
@@ -242,6 +242,76 @@ n-dependence: for the b0 family (a′ = 4, B = 4n) the n² coefficient of δ₂ 
 differences of δ₂ across n = 2√2, confirmed at t ∈ {506,…,1191, 31687,
 64902}).
 
+**Third-order law.** Write d₁c = √2·μ/a′ for the φ-coefficient of the shift
+(equal to d_i·μ), δ₂ as above, and b′ = dB/ds* at c_i (b0/c2/c7: 0, c1/c3:
++1, c4/c6: −1, c5: +2). Then
+
+  s_c = c_i + d₁c·φ + δ₂·φ² + d₃·φ³ + O(φ⁴),
+  d₃ = [ (1/√2)(2μ′δ₂ − 4μμ′d₁c − (4/3)μ³ − μ/3)
+         + d₁c·(a′(B²/2 + 1/4) + B·b′/√2) ] / a′.
+
+*Derivation.* φ⁴ balance. Axis side: with Θ± = (A₀±B₀) + (a′±b′)δ,
+A₀ = 1/√2, the form is ½[sin(Θ₊φ) + sin(Θ₋φ)] and Θφ = Θ₀φ + θ′δφ, so
+the φ⁴ terms are a′d₃ − d₁c·ΣΘ₀²θ′/4 with ΣΘ₀²θ′ = 2a′(A₀²+B₀²) +
+4A₀B₀b′. Diag side: sin(π/4+x) = A₀(1+x−x²/2−x³/6+…) with
+x = 2φ(μ+μ′δ) and sin φ = φ−φ³/6 gives the φ⁴ coefficient
+(1/√2)(2μ′δ₂ − 4μμ′d₁c − (4/3)μ³ − μ/3). Solving a′d₃ = diagφ⁴ +
+d₁c[a′(A₀²+B₀²)/2 + A₀B₀b′] (A₀² = 1/2) gives the formula. Note b′ enters
+at φ⁴ (d₃) but not at φ³ (δ₂): the −A₀B₀b′δφ³ term of the working notes is
+genuinely φ⁴ order. ∎
+
+**Fourth-order law.** With A₀ = 1/√2 and d₁c, δ₂, d₃ as above:
+
+  s_c = c_i + d₁c·φ + δ₂·φ² + d₃·φ³ + d₄·φ⁴ + O(φ⁵),
+  d₄ = { A₀[2μ′d₃ − 4μμ′δ₂ − 2μ′²d₁c² − 4μ²μ′d₁c + (2/3)μ⁴
+             − μ′d₁c/3 + μ²/3 + 1/120]
+       + δ₂[a′(A₀²+B²)/2 + A₀Bb′] + d₁c²[A₀(a′²+b′²)/2 + Ba′b′]
+       − (A₀⁵ + 10A₀³B² + 5A₀B⁴)/120 } / a′.
+
+*Derivation.* φ⁵ balance of the same expansion. Axis φ⁵ = a′d₄ −
+¼Σ(Θ₀²θ′δ₂ + Θ₀θ′²d₁c²) + ΣΘ₀⁵/240 with ΣΘ₀⁵ = 2(A₀⁵+10A₀³B²+5A₀B⁴)
+and the ΣΘ₀²θ′, ΣΘ₀θ′² sums as in the third-order law; diag φ⁵ = A₀ times
+the bracket (from φ·x⁴/24, −φ³x²/12, φ⁵/120 and the x³ cross terms). ∎
+
+For the b0 family (b′ = 0, a′ = 4, B = 4n) the B⁴ part of d₄ is exactly
+5B⁴/(96√2) (μ-independent, from δ₂B²/2 − 5A₀B⁴/(120a′) with
+δ₂ = (B²/2−1/12)/(4√2)): the empirical gap/φ ≈ 0.0369·B⁴ scaling below is
+this term (5/(96√2) = 0.036828).
+
+[COMPUTED] Verification of the third- and fourth-order laws:
+
+(i) On the 86 float64 exact solves (P5, φ ∈ [1.0e-3, 4.0e-2]): resid3/φ³
+matches d₃ (median rel dev 4.8% on the 57 rows with φ < 1.5e-3 and
+|r₃| > 0.02), and the residual gap is exactly ∝ φ: gap/φ = (r₃−d₃)/φ is
+constant per (cx, κ mod 8, n) group to <0.1% across t ∈ [506, 1191]
+(e.g. (b0, κ≡2, n=2): 152.0, 152.1, 152.1 at t = 506, 725, 1191), i.e.
+gap = δ₄φ⁴ + O(φ⁵). This simultaneously extracts empirical δ₄ values
+that obey the σ-symmetry pairings ((κ,n) → (κ+4, n) and (κ,n) → (κ+4, n−1)
+give equal δ₄).
+
+(ii) Sixty-digit decimal re-solves (scripts/diag_hi_hp_check.py,
+outputs/diag-hi-hp-bigt.txt) of all 8 crossovers at the 12 big-t corpus
+records, t ∈ {31687, 64902} (φ ∈ {3.16e-5, 1.54e-5}): 96/96 solved;
+r₃ matches d₃ and gap/φ matches d₄ to ~1e-4 relative, the residual being
+δ₅φ with empirical δ₅ = (gap/φ − d₄)/φ per case, O(10²–10⁵) (e.g.
+(b0, κ≡0, n=2): emp gap/φ = 151.3864 vs d₄ = 151.3851, δ₅ = +43;
+(c6, κ≡2, n=3): 7396.83 vs 7397.70, δ₅ = −27464). Small-t cross-references
+(t ∈ {25, 513, 732, 951, 965, 1191}) agree with the float64 P5 values and
+show emp δ₅ drifting toward the big-t value as φ → 0 (δ₆φ² contamination),
+e.g. (b0, κ≡0, n=2): δ₅ = 50.8, 48.4, 47.2, 43.1 at φ = 2.0e-3, 1.4e-3,
+1.1e-3, 3.2e-5.
+
+(iii) float64 noise floor. At t ≥ 31687 the float64 P5 residuals deviate
+from the laws (e.g. (b0, κ≡0, n=2) at t = 31687: float64 gap/φ = 104.6
+vs 151.4). This is an evaluation-precision floor, not a law failure: the
+window forms are O(φ), so float64 evaluation carries absolute error
+~ε·φ, the bisection root carries ~ε, and r₃ = resid3/φ³ inherits noise
+~ε/φ³ ≈ 3e-3 at t = 31687 and 3e-2 at t = 64902 — the same size as the
+observed deviations. The 60-digit re-solve (ii) confirms the laws hold
+uniformly down to φ = 1.5e-5. Consequence: float64 P5 rows with
+φ < 1e-4 must not be used for third- and higher-order residuals;
+extended-precision evaluation (as in diag_hi_hp_check.py) is required.
+
 **Quantitative explanation of the K3044/K3045 shift observations.** The
 bracket-edge records of the 0920z hi-rays xcheck are exactly the O(φ)-shift
 predicted here, e.g. (exact solves, P5):
@@ -274,7 +344,12 @@ Against the published slim corpus (633 records, 7 files: 6 from the
 - P4: near-crossover audit (|s*−c_i| < 5e-3, 86 records): exact closed-form
   winner prediction vs recorded winner **86/86 AGREE** (both fam-side and
   diag-side, including the K3044 shift observations).
-- P5: 86 exact crossover solves; first- and second-order laws as in §8.
+- P5: 86 exact crossover solves; first-, second-, and third-order laws as
+  in §8 (third-order columns in the output).
+- HP: 96 sixty-digit decimal crossover re-solves at t ∈ {31687, 64902}
+  (all 8 crossovers × 12 big-t records); third- and fourth-order laws
+  verified to ~1e-4 relative with empirical δ₅ extraction
+  (scripts/diag_hi_hp_check.py, outputs/diag-hi-hp-bigt.txt).
 
 ## §10 Limits, 11×11 connection, provenance
 
@@ -284,8 +359,11 @@ Against the published slim corpus (633 records, 7 files: 6 from the
   outside the generator's diag candidate definition and are not claimed
   about.
 - The crossover laws are [PROVED-1]: first order with O(φ²) remainder
-  control by the verified second-order law; the O(φ³) remainder is finite-φ
-  only (largest observed 4.98% at φ = 4e-2).
+  control by the verified second-order law; the second/third/fourth orders
+  are derived by the same order-by-order balance (φ³/φ⁴/φ⁵) and verified
+  on the 86 float64 solves plus the 96 sixty-digit big-t re-solves; the
+  O(φ⁵) remainder is finite-φ only, and the float64 evaluation floor
+  (§8(iii)) bounds which corpus rows can test it.
 - The σ-symmetry μ-equality needs w even (§7); the d-table sign flip is
   unconditional. The erratum of §3 concerns this session lane's unpublished
   working notes only; K3039 Theorem B (b0 row) is reproduced exactly by the

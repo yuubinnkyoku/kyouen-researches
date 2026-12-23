@@ -1,4 +1,4 @@
-# 対角窓のhiレンジ厳密構造: パリティフリー定理A′・span-1補題・交差シフト1次/2次法則 — 1015z 2026-12-23
+# 対角窓のhiレンジ厳密構造: パリティフリー定理A′・span-1補題・交差シフト1次〜4次法則 — 1015z 2026-12-23
 
 高速レーン 1015z セッション。一般レイ（k偶・band n・s*∈(0,1)）の対角窓
 （Wdiag）の厳密構造をパリティフリー形式で証明し、既刊633レコード
@@ -43,7 +43,23 @@ w = (κ−n) mod 4 が偶数のときのみ正しく、w奇数にはA_m交代が
    （μ′ = c_iでの片側μ傾き、A = 1/√2、B = cos引数）。
    B²/2項がn依存を運び、b0族のn²係数は√2（定理B′のn²φ²項、
    2階差分2√2を実測確認）。
-8. **[COMPUTED] 全数検証**: 既刊633レコードで
+8. **[PROVED-1] 交差シフト3次・4次法則**（p2追加）:
+   d₃ = [(1/√2)(2μ′δ₂ − 4μμ′d₁c − (4/3)μ³ − μ/3)
+        + d₁c(a′(B²/2+1/4) + Bb′/√2)]/a′（φ⁴バランス。b′はφ⁴で初めて
+   入る）、d₄ = {A₀[2μ′d₃ − 4μμ′δ₂ − 2μ′²d₁c² − 4μ²μ′d₁c + (2/3)μ⁴
+   − μ′d₁c/3 + μ²/3 + 1/120] + δ₂[a′(A₀²+B²)/2 + A₀Bb′] +
+   d₁c²[A₀(a′²+b′²)/2 + Ba′b′] − (A₀⁵+10A₀³B²+5A₀B⁴)/120}/a′（φ⁵バランス、
+   A₀ = 1/√2）。b0族のB⁴係数は厳密に5/(96√2)（μ非依存）で、
+   経験的gap/φ ≈ 0.0369·B⁴スケーリングの正体。検証: 86 float64厳密解で
+   resid3/φ³がd₃と一致（中央値相対偏差4.8%、残差gapは正確にφ比例:
+   gap/φ はグループごと<0.1%で定数 = δ₄φ⁴）、**96ケースの60桁再solve**
+   （t ∈ {31687, 64902}、全8交差×12レコード）でgap/φがd₄と~1e-4相対で
+   一致（残差 = δ₅φ、経験δ₅抽出、σ対称性を遵守）。
+   **float64精度床の発見**: t ≥ 31687では窓形式がO(φ)のため評価誤差~εφ、
+   r₃ノイズ ~ ε/φ³（3e-3〜3e-2）が観測乖離の正体（60桁再solveで法則は
+   φ = 1.5e-5まで一様成立を確認）。φ < 1e-4のfloat64行は3次以上の残差に
+   使えない。
+9. **[COMPUTED] 全数検証**: 既刊633レコードで
    P1: 窓再構成→bigint W→sha256 が記録Wdiag.sha256と**633/633一致**
    （μ-tie 0・fallback 0）、float model はrf floor（2.177e-15 ≦ 2.488e-15）、
    P2: span偏差正確に0.0・rung集合633/633、P3: verdict整合633/633、
@@ -64,9 +80,13 @@ w = (κ−n) mod 4 が偶数のときのみ正しく、w奇数にはA_m交代が
   6位相表・Q(√2)μ表とσパリティ定理・交差シフト1次/2次法則・検証要約・
   限界と11×11接続）。
 - scripts/diag_hi_verify.py: 検証ドライバ（P0-P6 + tables。Q(√2)算術、
-  bigint W、sha256照合、二分法厳密交差解）。
+  bigint W、sha256照合、二分法厳密交差解、3次法則）。
+- scripts/diag_hi_hp_check.py: 60桁decimal再solve（big-t 12レコード×
+  8交差=96ケース、4次法則d₄予測・経験δ₅抽出・float64精度床の実証）。
 - scripts/ray_sweep_gen.py: 0421z出版版の実コピー（0652z/0853z/0920z慣行）。
-- outputs/diag-hi-verification.txt: P1-P5出力（633/633・86/86・86厳密解）。
+- outputs/diag-hi-verification.txt: P1-P5出力（633/633・86/86・86厳密解、
+  P5は3次列付き）。
+- outputs/diag-hi-hp-bigt.txt: 60桁再solve出力（96ケース+小t交叉参照）。
 - outputs/mu-crossover-tables.txt: 128項μ表+σセンサス+d-table+6位相表。
 - outputs/p0-p6-regression.txt: P0回帰+P6決定性。
 - outputs/MANIFEST-sha256.txt: 収録ファイルのsha256。
@@ -78,6 +98,7 @@ w = (κ−n) mod 4 が偶数のときのみ正しく、w奇数にはA_m交代が
 python3 scripts/diag_hi_verify.py p0 --data <slim-dir> --out p0.txt
 python3 scripts/diag_hi_verify.py tables --out tables.txt
 python3 scripts/diag_hi_verify.py all --data <slim-dir> --out diag-hi
+python3 scripts/diag_hi_hp_check.py
 # <slim-dir>: 既刊slim 7ファイル（sweep-16x5, sweep-38x12, sweep-710x226,
 #   tscan-rays, tscan-901-1400, tscan-big-hits, hi-rays）のあるディレクトリ
 ```
@@ -86,7 +107,9 @@ python3 scripts/diag_hi_verify.py all --data <slim-dir> --out diag-hi
 
 - 定理A′・span-1補題・6位相表・σパリティ定理は明示的クリーンドメイン
   （窓の角度弧が単調分岐内）で[PROVED]。交差シフト法則は[PROVED-1]
-  （1次+検証済み2次+O(φ³)残差）。633レコード検証・86厳密解は[COMPUTED]。
+  （1次+検証済み2次/3次/4次+O(φ⁵)残差。3次・4次は同じorder-by-order
+  バランス導出で、86 float64解+96六十桁解で検証）。633レコード検証・
+  86厳密解・96六十桁再solveは[COMPUTED]。
   検証の窓判定自体は各レコードでbigint厳密（近似ではない）。
 - 残差の完全衝突（μ-tie・位相境界）は縮退ケース。コーパスでは0件。
   非連続5部分集合は生成器のdiag候補定義の外であり、主張しない。

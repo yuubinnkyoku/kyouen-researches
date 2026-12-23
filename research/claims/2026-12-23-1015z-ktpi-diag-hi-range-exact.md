@@ -1,6 +1,6 @@
-# Claim: 対角窓のhiレンジ厳密構造（パリティフリー定理A′）・span-1補題・交差シフト1次/2次法則 — 1015z 2026-12-23
+# Claim: 対角窓のhiレンジ厳密構造（パリティフリー定理A′）・span-1補題・交差シフト1次〜4次法則 — 1015z 2026-12-23
 
-Status: CLOSED (complete; proof note, verifier, outputs and docs published)
+Status: CLOSED (complete; proof note, verifier, outputs and docs published; p2 adds the third/fourth-order laws, 60-digit big-t re-solves, and the float64 noise-floor finding to the same K item)
 
 K item: K3046（push直前にsearch_code+直接パス照会で空番確認）。
 依存データ・交差定数・軸族積形式は既刊（0421z/0520z/0952z K3044/
@@ -23,15 +23,30 @@ K item: K3046（push直前にsearch_code+直接パス照会で空番確認）。
 3. **[PROVED] Q(√2) μ表・σパリティ定理**: μ(c_i; k mod 8, n mod 4) の
    128項厳密表。μ(c;κ,n) = μ(1−c;κ,n−1) ⟺ w偶数（センサス128/128）。
    d-table符号反転（σペア）は無条件。
-4. **[PROVED-1] 交差シフト法則**: s_c = c_i + d_i·μ(c_i)·φ + δ₂φ² +
-   O(φ³)、d_i = √2/a′（d-table: b0:+√2/4, c1:−√2, c2:+√2/2,
-   c3:−√2/3, c4:+√2/3, c5:−√2/2, c6:+√2, c7:−√2/4）、
-   δ₂ = [2d_iμμ′ − 2μ² − 1/6 + A²/6 + B²/2]/(√2a′)。
-   b0行はK3039定理B c(κ)=(√2/4)μ₀φを厳密再現、b0族のn²係数√2は
-   定理B′のn²φ²項（δ₂の2階差分2√2を実測確認）。
+4. **[PROVED-1] 交差シフト法則（1次〜4次）**: s_c = c_i + d₁cφ +
+   δ₂φ² + d₃φ³ + d₄φ⁴ + O(φ⁵)、d₁c = d_iμ = √2μ/a′
+   （d-table: b0:+√2/4, c1:−√2, c2:+√2/2, c3:−√2/3, c4:+√2/3,
+   c5:−√2/2, c6:+√2, c7:−√2/4）、
+   δ₂ = [2d_iμμ′ − 2μ² − 1/6 + A²/6 + B²/2]/(√2a′)、
+   d₃ = [(1/√2)(2μ′δ₂ − 4μμ′d₁c − (4/3)μ³ − μ/3)
+   + d₁c(a′(B²/2+1/4) + Bb′/√2)]/a′（φ⁴バランス、b′はφ⁴で初めて
+   入る）、d₄ = {A₀[2μ′d₃ − 4μμ′δ₂ − 2μ′²d₁c² − 4μ²μ′d₁c +
+   (2/3)μ⁴ − μ′d₁c/3 + μ²/3 + 1/120] + δ₂[a′(A₀²+B²)/2 + A₀Bb′] +
+   d₁c²[A₀(a′²+b′²)/2 + Ba′b′] − (A₀⁵+10A₀³B²+5A₀B⁴)/120}/a′
+   （φ⁵バランス、A₀ = 1/√2）。b0行はK3039定理B c(κ)=(√2/4)μ₀φを厳密
+   再現、b0族のn²係数√2は定理B′のn²φ²項、b0族のB⁴係数は厳密に
+   5/(96√2)（μ非依存）。
 5. **[COMPUTED] 検証**: 633レコードでP1 sha 633/633（bigint W完全
    一致）・P2 span 0.0・P3 verdict 633/633・P4 86/86 AGREE・
-   P5 86厳密交差解（resid/φ² = δ₂予測、φ<5e-3でmax 0.7%）。
+   P5 86厳密交差解（resid/φ² = δ₂、resid3/φ³ = d₃、残差gapは正確に
+   φ比例: gap/φはグループ内<0.1%定数 = δ₄φ⁴）。
+   **60桁decimal再solve 96ケース**（t ∈ {31687, 64902}×全8交差×
+   12レコード、diag_hi_hp_check.py）でgap/φがd₄と~1e-4相対で一致
+   （残差 = δ₅φ、経験δ₅抽出、σ対称性遵守）。
+   **float64精度床**: t ≥ 31687のfloat64行の乖離（gap/φ 104.6 vs
+   151.4）は窓形式O(φ)の評価誤差~εφ→根~ε→r₃ノイズ~ε/φ³（3e-3〜3e-2）
+   が正体（60桁で法則はφ=1.5e-5まで一様成立）。φ<1e-4のfloat64行は
+   3次以上の残差検証に使えない。
    K3044/0920z観測の定量説明: c_6@t=25 VFAM勝利は厳密解+8.12e-3と
    2次項で完全説明、c_2@t=1012 +6.24e-5・c_5@t=125 −4.46e-4・
    c_7@t=1076・c_1@t=1140・c_3@t=1131 は全て観測/ブラケットと整合。
@@ -39,12 +54,15 @@ K item: K3046（push直前にsearch_code+直接パス照会で空番確認）。
 ## エビデンス
 
 - 証明: research/experiments/ktpi-diag-hi-range-exact-1015z-20261223/
-  notes/diag-hi-exact-proof.md（§1-10、英語）。
+  notes/diag-hi-exact-proof.md（§1-10、英語。§8に1次〜4次法則と検証
+  (i)(ii)(iii)・精度床）。
 - 検証器: scripts/diag_hi_verify.py（P0-P6+tables、Q(√2)算術・
-  bigint W・sha256照合・二分法厳密交差解）。出力は
-  outputs/diag-hi-verification.txt・mu-crossover-tables.txt・
-  p0-p6-regression.txt。
-- MANIFEST-sha256.txt（キット7ファイル）で固定。
+  bigint W・sha256照合・二分法厳密交差解・3次法則列）+
+  scripts/diag_hi_hp_check.py（60桁decimal再solve・4次法則・経験δ₅・
+  精度床実証）。出力は
+  outputs/diag-hi-verification.txt・diag-hi-hp-bigt.txt・
+  mu-crossover-tables.txt・p0-p6-regression.txt。
+- MANIFEST-sha256.txt（キット9ファイル）で固定。
   依存データ（slim 7ファイル）は再出版なし
   （0421z/0520z/0952zキット既刊）。ray_sweep_gen.pyは0421z出版版の
   実コピー（sha一致）。
@@ -53,8 +71,8 @@ K item: K3046（push直前にsearch_code+直接パス照会で空番確認）。
 
 - 定理A′・span-1補題・6位相表・σパリティ定理は明示的クリーンドメイン
   （窓角度弧が単調分岐内）で[PROVED]。交差シフト法則は[PROVED-1]
-  （1次法則の証明+2次法則の証明と86厳密解によるO(φ³)残差の裏付け）。
-  633レコード検証・86厳密解は[COMPUTED]。
+  （1次法則の証明+2次/3次/4次法則のorder-by-order導出と86 float64解+
+  96六十桁解による裏付け、O(φ⁵)残差は有限φのみ）。
 - erratum: 本レーンの旧作業ノートの単一band定数形式
   （β_m = κ′/8 − n₄/4 + q_m u）はw偶数のみ正当。未出版主張の修正
   であり、出版済みK3039定理Bのb0行は一般形式で厳密再現（既刊不変）。

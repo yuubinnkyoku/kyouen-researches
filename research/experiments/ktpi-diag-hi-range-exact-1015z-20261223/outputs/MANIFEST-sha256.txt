@@ -1,9 +1,11 @@
-sha256 of kit files (ktpi-diag-hi-range-exact-1015z-20261223, 7 files + this manifest):
-c4b598bba68064350cb08bf236f3e6b13b67cdde72b5f31ba26e9178253864fb  README.md
-7c53e8812b4a85a2e46f90ea593b304d8f53a5d95a83410c01a783b83b0bf517  notes/diag-hi-exact-proof.md
-fb6c9676856d5c440efa738f0a194b57ad33c5760e2e27b0d39b64a66cffd361  scripts/diag_hi_verify.py
+sha256 of kit files (ktpi-diag-hi-range-exact-1015z-20261223, 9 files + this manifest):
+78d200433c67bd4d3b180eaba87f730851b0f609c96dff4e5ac6a64b0cfb196b  README.md
+99e1704c3cdd5a0fa291367ced80a22469a9914da797418d6a55dd75d1a23c2c  notes/diag-hi-exact-proof.md
+b239263ce67d8c1f6dac250482fa7a887fd0c91b6293a14ee0bb6303b813452f  scripts/diag_hi_verify.py
+a2cf2a7a1ae37ef2aac3bf5185045eae2f8cf65a285b45f3ab981937c5f2b9d4  scripts/diag_hi_hp_check.py
 04fcd7da6da4e3c6d68948931b57c8a833987c5ad9231e0628071ea5767d833b  scripts/ray_sweep_gen.py
-360567335a01cef4236946fee7695b435248b2f3b1368e867e25efb98745b250  outputs/diag-hi-verification.txt
+5440ca401b1ba7aa62b73022d910c340fb0e59dc5d85f2a6d288608154f96d75  outputs/diag-hi-verification.txt
+7a983093077c20b18b4a97ea31b0537b99e3486063af05e202c473ba6998b9ed  outputs/diag-hi-hp-bigt.txt
 b3b06a9b52a6092838af1a3f56d39338946464a6b0a466c64ff976599c9295e2  outputs/mu-crossover-tables.txt
 b24df7a179a0cbf41687a683863d4b0e6bae808d5f926c300ef44084a1230a59  outputs/p0-p6-regression.txt
 ray_sweep_gen.py is the verbatim 0421z published copy (sha matches the 0421z kit manifest).

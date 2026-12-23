@@ -18,8 +18,10 @@ Verifies, against the published slim corpus (633 records, 7 files):
       the exact closed-form comparison (diag form vs axis family form)
       predicts the recorded winner (via recorded Wshadow sha vs Wdiag sha).
   P5  exact crossover solve: bisection on the closed forms gives s_c(phi,
-      kappa, n mod 4, crossover); compare with the first-order prediction
-      c_i + d_i*mu*phi (residual = O(phi^2)) and with observed brackets.
+      kappa, n mod 4, crossover); compare with the first-, second-, and
+      third-order predictions (residual = O(phi^4)); see also
+      diag_hi_hp_check.py for 60-digit big-t re-solves and the fourth-order
+      law (float64 rows with phi < 1e-4 hit the evaluation noise floor).
   P6  determinism: two full runs of sweep_ray(544,173) give identical output.
 
 Exact arithmetic: Q(sqrt2) class for the mu(c_i) tables; Fraction for
@@ -397,23 +399,23 @@ def first_order_shift(phi, kmod8, n, cx):
 
 
 def axis_AB(cx, n, c):
-    """(A, B, a') of the axis form sin(A phi) cos(B phi), A linear in s*."""
+    """(A, B, a', b') of the axis form sin(A phi) cos(B phi), A,B linear in s*."""
     if cx == "b0":
-        return (4 * c, 4 * n, 4.0)
+        return (4 * c, 4 * n, 4.0, 0.0)
     if cx == "c1":
-        return (1 - c, 4 * n + 1 + c, -1.0)
+        return (1 - c, 4 * n + 1 + c, -1.0, 1.0)
     if cx == "c2":
-        return (2 * c, 4 * n + 2, 2.0)
+        return (2 * c, 4 * n + 2, 2.0, 0.0)
     if cx == "c3":
-        return (2 - 3 * c, 4 * n + 2 + c, -3.0)
+        return (2 - 3 * c, 4 * n + 2 + c, -3.0, 1.0)
     if cx == "c4":
-        return (3 * c - 1, 4 * n + 3 - c, 3.0)
+        return (3 * c - 1, 4 * n + 3 - c, 3.0, -1.0)
     if cx == "c5":
-        return (2 - 2 * c, 4 * n + 2 + 2 * c, -2.0)
+        return (2 - 2 * c, 4 * n + 2 + 2 * c, -2.0, 2.0)
     if cx == "c6":
-        return (c, 4 * n + 4 - c, 1.0)
+        return (c, 4 * n + 4 - c, 1.0, -1.0)
     if cx == "c7":
-        return (4 - 4 * c, 4 * n + 4, -4.0)
+        return (4 - 4 * c, 4 * n + 4, -4.0, 0.0)
     raise ValueError(cx)
 
 
@@ -435,13 +437,34 @@ def second_order_shift(phi, kmod8, n, cx):
     Returns (d1, delta_2).
     """
     c = C_EXACT[cx].f()
-    A, B, ap = axis_AB(cx, n, c)
+    A, B, ap, _bp = axis_AB(cx, n, c)
     mu = mu_at_constant(cx, kmod8, n).f()
     d1 = SQ2 / ap
     mup = mu_slope(kmod8, n, c, 1.0 if ap > 0 else -1.0)
     d2 = (2 * d1 * mu * mup - 2 * mu * mu - 1.0 / 6.0
           + A * A / 6.0 + B * B / 2.0) / (SQ2 * ap)
     return d1, d2
+
+
+def third_order_shift(phi, kmod8, n, cx):
+    """Third-order coefficient d3 of s_c = c_i + d1c*phi + d2*phi^2 + d3*phi^3 + O(phi^4).
+
+    phi^4 balance of the same expansion (mu piecewise linear, mu''=0):
+      diag phi^4 = (1/sqrt2)(2*mu'*d2 - 4*mu*mu'*d1c - (4/3)*mu^3 - mu/3)
+      axis phi^4 = a'*d3 - a'*d1c*(B^2/2 + 1/4) - A0*B*b'*d1c   (A0 = 1/sqrt2)
+    => d3 = [(1/sqrt2)(2*mu'*d2 - 4*mu*mu'*d1c - (4/3)*mu^3 - mu/3)
+             + d1c*(a'*(B^2/2 + 1/4) + B*b'/sqrt2)] / a'
+    with d1c = sqrt2*mu/a' (coefficient of phi), d2 = second-order delta_2.
+    """
+    c = C_EXACT[cx].f()
+    A, B, ap, bp = axis_AB(cx, n, c)
+    mu = mu_at_constant(cx, kmod8, n).f()
+    d1c = SQ2 * mu / ap
+    _d1, d2 = second_order_shift(phi, kmod8, n, cx)
+    mup = mu_slope(kmod8, n, c, 1.0 if ap > 0 else -1.0)
+    inner = 2 * mup * d2 - 4 * mu * mup * d1c - (4.0 / 3.0) * mu ** 3 - mu / 3.0
+    d3 = (inner / SQ2 + d1c * (ap * (B * B / 2.0 + 0.25) + B * bp / SQ2)) / ap
+    return d1c, d2, d3
 
 
 def mu_at_constant(cx, kmod8, n):
@@ -725,15 +748,18 @@ def cmd_all(out_prefix, kmax=None):
         if sc is None:
             L("  t=%-6d k%%8=%d n=%d %s: NO SIGN CHANGE IN +-0.02" % (t, kmod8, band, cx))
             continue
-        # first- and second-order predictions at this phi
+        # first-, second-, third-order predictions at this phi
         phi = math.atan(1.0 / t)
         d1 = first_order_shift(phi, kmod8, band, cx)
         resid = (sc - c) - d1
-        d1c, d2 = second_order_shift(phi, kmod8, band, cx)
+        d1c, d2, d3 = third_order_shift(phi, kmod8, band, cx)
         r2 = resid / (phi * phi)
+        resid3 = (sc - c) - d1c * phi - d2 * phi * phi
+        r3 = resid3 / (phi ** 3)
         L("  t=%-6d k%%8=%d n=%d %s: s_c=%.12f  shift=%+.6e  1st=%+.6e  "
-          "resid=%+.3e  resid/phi^2=%+.4f  d2_pred=%+.4f  phi=%.3e"
-          % (t, kmod8, band, cx, sc, sc - c, d1, resid, r2, d2, phi))
+          "resid=%+.3e  resid/phi^2=%+.4f  d2_pred=%+.4f  "
+          "resid3/phi^3=%+.4f  d3_pred=%+.4f  phi=%.3e"
+          % (t, kmod8, band, cx, sc, sc - c, d1, resid, r2, d2, r3, d3, phi))
     txt = "\n".join(lines) + "\n"
     if out_prefix:
         with open(out_prefix + "-verification.txt", "w") as f:
