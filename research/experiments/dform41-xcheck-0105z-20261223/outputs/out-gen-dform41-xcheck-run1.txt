@@ -1,0 +1,9 @@
+cross-check 1: multisets_ind == module multisets for all 420 columns
+cross-check 2: all 420 items EXACT (content and order)
+cross-check 3: gen_dform_unicode(40) reproduces published dform-e40-final.txt
+assert block: 129 asserts
+feature list: 71 features
+assert pins: all present in machine items
+feature pins: all present in machine items
+count wall: 18 entries (independent DP == emitted counts)
+WROTE /home/user/xcheck/dform41kit/dbg_dform41.py: 547 lines, py_compile OK
