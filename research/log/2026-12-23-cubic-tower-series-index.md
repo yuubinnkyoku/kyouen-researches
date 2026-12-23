@@ -274,3 +274,14 @@ DSH dist-verifier: PASS (all eight items; 2352 probs nonnegative; 240 TV; 1212/1
 新ゲート `INCID/*` (3) → **844 ゲート 0 失敗 / 521 テスト OK**。
 DSH incidence-verifier: PASS (no discrepancies; exact Bareiss/traces/equivariance)。
 詳細ログ `2026-12-24-incidence-operators-spectra.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 13 / 丸 344–346): incidence operators の SNF と torsion
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3087](../knowledge/items/K3087-incidence-snf-cokernel-torsion.md) | computation | computed | **incidence operators の SNF / cokernel torsion**: L→DS (Z/2)^14⊕Z/4; S→L, S→P (Z/3)^5⊕Z/18; P→DS (Z/2)^15⊕(Z/6)^5⊕Z/36; 他 7 maps torsion-free |
+
+新ゲート `SNF/*` (3) → **847 ゲート 0 失敗 / 524 テスト OK**。
+詳細ログ `2026-12-24-incidence-snf-cokernel-torsion.md`。

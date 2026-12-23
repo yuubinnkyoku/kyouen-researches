@@ -12113,10 +12113,67 @@
    ],
    "gate": "INCID/full_rank_SL_and_scalar_maps",
    "ok": true
+  },
+  {
+   "detail": [
+    11,
+    21,
+    15
+   ],
+   "gate": "SNF/11_invariant_factors_ranks_cokernel_free",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4
+    ],
+    9172942848
+   ],
+   "gate": "SNF/torsion_only_4_maps_LDS_SL_SP_PDS",
+   "ok": true
+  },
+  {
+   "detail": [
+    6,
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4
+    ]
+   ],
+   "gate": "SNF/kernel_ranks_cokernel_free_and_no_torsion_contrast",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 844,
+ "gates_total": 847,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13348,6 +13405,11 @@
   "full_rank": 5,
   "maps": 11,
   "rank21": 6
+ },
+ "incidence_snf": {
+  "LtoDS_torsion": "(Z/2)^14+Z/4",
+  "maps": 11,
+  "torsion_maps": 4
  },
  "inconsistent_levels": {
   "first_level": {

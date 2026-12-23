@@ -289,3 +289,15 @@ trace モーメントの文献照合、twist/H¹。
 - 検証: **844 ゲート 0 失敗 / 521 テスト OK**; K3086 validation エラー 0。
   DSH incidence-verifier: PASS (no discrepancies; exact ranks/traces/equivariance;
   14/14 structural cross-checks)。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 13 / 丸 344–346): incidence operators の Smith normal form と torsion
+
+詳細: `research/log/2026-12-24-incidence-snf-cokernel-torsion.md`。
+
+- K3087: K3086 の 11 maps の整数 SNF。**非自明 torsion は 4 maps のみ**:
+  L→DS `(Z/2)^14⊕Z/4`; S→L `(Z/3)^5⊕Z/18`; S→P 同 torsion (+free Z^24);
+  P→DS `(Z/2)^15⊕(Z/6)^5⊕Z/36`。他 7 maps は invariant factors 1 (torsion-free)。
+  同じ rank21/image 1+χ20 でも L→P torsion-free・L→DS 2-torsion。
+- 検証: **847 ゲート 0 失敗 / 524 テスト OK**; K3087 validation エラー 0。

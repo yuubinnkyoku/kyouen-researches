@@ -1998,3 +1998,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   equivariance all 11 maps, 14/14 structural cross-checks)。
 - 残り: Hecke 代数全体・image 1+χ20 条件, 分布漸近, g45/g20/40, F3 拡張, E7/E8,
   Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 13 / 丸 344–346): incidence operators の SNF と torsion
+
+詳細ログ: `research/log/2026-12-24-incidence-snf-cokernel-torsion.md`。
+
+- K3087: 11 incidence maps の整数 SNF。torsion は 4 maps のみ:
+  L→DS `(Z/2)^14⊕Z/4`; S→L `(Z/3)^5⊕Z/18`; S→P 同 (+free Z^24);
+  P→DS `(Z/2)^15⊕(Z/6)^5⊕Z/36` (order 9172942848)。他 7 maps は torsion-free。
+  coker free rank / kernel rank は K3086 と整合。
+- 新ゲート SNF/* 3 → **847 ゲート / 524 テスト** (0 failed, OK)。
+- 残り: torsion の解釈 (E6 lattice?), torsion-free との差, Hecke 代数, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

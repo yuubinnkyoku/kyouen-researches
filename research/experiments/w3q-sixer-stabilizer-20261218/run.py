@@ -8540,6 +8540,69 @@ def gate_incidence_operators():
     return {"maps": 11, "rank21": 6, "full_rank": 5}
 
 
+def gate_incidence_snf():
+    """Smith normal forms and cokernel torsion of incidence operators (K3087)."""
+    import json
+    with open(os.path.join(OUT, "incidence_snf.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    m = d["maps"]
+    ch = d["checks"]
+    exp = {
+        "L->P": [1] * 21,
+        "L->DS": [1] * 6 + [2] * 14 + [4],
+        "S->L": [1] * 21 + [3] * 5 + [18],
+        "S->P": [1] * 15 + [3] * 5 + [18],
+        "P->DS": [2] * 15 + [6] * 5 + [36],
+        "I135->P": [1] * 45,
+        "F135->P": [1] * 21,
+        "F135->L": [1] * 27,
+        "SF432->P": [1] * 21,
+        "SF432->L": [1] * 27,
+        "SF432->S": [1] * 72,
+    }
+    gate("SNF/11_invariant_factors_ranks_cokernel_free",
+         all(ch.values())
+         and all(m[k]["invariant_factors"] == v and m[k]["rank"] == len(v)
+                 and m[k]["invariants_match_expected"] for k, v in exp.items())
+         and m["L->P"]["cokernel_free_rank"] == 24
+         and m["L->DS"]["cokernel_free_rank"] == 15
+         and m["S->P"]["cokernel_free_rank"] == 24
+         and m["I135->P"]["rank"] == 45 and m["I135->P"]["cokernel_free_rank"] == 0,
+         [len(exp), m["L->P"]["rank"], m["L->DS"]["cokernel_free_rank"]])
+    gate("SNF/torsion_only_4_maps_LDS_SL_SP_PDS",
+         m["L->DS"]["torsion_factors"] == [2] * 14 + [4]
+         and m["L->DS"]["torsion_order"] == 65536
+         and m["S->L"]["torsion_factors"] == [3] * 5 + [18]
+         and m["S->L"]["torsion_order"] == 4374
+         and m["S->P"]["torsion_factors"] == [3] * 5 + [18]
+         and m["P->DS"]["torsion_factors"] == [2] * 15 + [6] * 5 + [36]
+         and m["P->DS"]["torsion_order"] == 9172942848
+         and m["L->DS"]["torsion_primary"] == {"2": {"2": 14, "4": 1}}
+         and m["S->L"]["torsion_primary"] == {"2": {"2": 1}, "3": {"3": 5, "9": 1}}
+         and m["P->DS"]["torsion_primary"] == {"2": {"2": 20, "4": 1},
+                                               "3": {"3": 5, "9": 1}}
+         and all(m[k]["torsion_factors"] == [] for k in
+                 ("L->P", "I135->P", "F135->P", "F135->L",
+                  "SF432->P", "SF432->L", "SF432->S")),
+         [m["L->DS"]["torsion_factors"], m["P->DS"]["torsion_order"]])
+    gate("SNF/kernel_ranks_cokernel_free_and_no_torsion_contrast",
+         m["L->P"]["kernel_rank"] == 6
+         and m["L->DS"]["kernel_rank"] == 6
+         and m["S->L"]["kernel_rank"] == 45
+         and m["S->P"]["kernel_rank"] == 51
+         and m["P->DS"]["kernel_rank"] == 24
+         and m["I135->P"]["kernel_rank"] == 90
+         and m["F135->P"]["kernel_rank"] == 114
+         and m["F135->L"]["kernel_rank"] == 108
+         and m["SF432->P"]["kernel_rank"] == 411
+         and m["SF432->L"]["kernel_rank"] == 405
+         and m["SF432->S"]["kernel_rank"] == 360
+         and m["L->P"]["torsion_factors"] == []
+         and m["L->DS"]["torsion_factors"] != [],
+         [m["L->P"]["kernel_rank"], m["L->DS"]["torsion_factors"]])
+    return {"maps": 11, "torsion_maps": 4, "LtoDS_torsion": "(Z/2)^14+Z/4"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9277,6 +9340,7 @@ def main():
     gcd_divisor_base_change_out = gate_gcd_divisor_base_change()
     config_point_distributions_out = gate_config_point_distributions()
     incidence_operators_out = gate_incidence_operators()
+    incidence_snf_out = gate_incidence_snf()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9561,6 +9625,7 @@ def main():
         "gcd_divisor_base_change": gcd_divisor_base_change_out,
         "config_point_distributions": config_point_distributions_out,
         "incidence_operators": incidence_operators_out,
+        "incidence_snf": incidence_snf_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -5770,6 +5770,52 @@ class IncidenceOperatorsTests(unittest.TestCase):
         self.assertEqual(r["SF432->S"]["spectrum_MtM"], [[6, 72]])
 
 
+class IncidenceSnfTests(unittest.TestCase):
+    """Smith normal forms / cokernel torsion of incidence operators (K3087)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "incidence_snf.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_invariants_and_ranks(self):
+        d = self.d
+        m = d["maps"]
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(m["L->P"]["invariant_factors"], [1] * 21)
+        self.assertEqual(m["L->DS"]["invariant_factors"],
+                         [1] * 6 + [2] * 14 + [4])
+        self.assertEqual(m["S->L"]["invariant_factors"],
+                         [1] * 21 + [3] * 5 + [18])
+        self.assertEqual(m["P->DS"]["invariant_factors"],
+                         [2] * 15 + [6] * 5 + [36])
+        self.assertEqual(m["I135->P"]["rank"], 45)
+        self.assertEqual(m["SF432->S"]["rank"], 72)
+        self.assertEqual(m["L->P"]["cokernel_free_rank"], 24)
+        self.assertEqual(m["L->DS"]["cokernel_free_rank"], 15)
+
+    def test_torsion(self):
+        m = self.d["maps"]
+        self.assertEqual(m["L->DS"]["torsion_order"], 65536)
+        self.assertEqual(m["S->L"]["torsion_order"], 4374)
+        self.assertEqual(m["P->DS"]["torsion_order"], 9172942848)
+        self.assertEqual(m["P->DS"]["torsion_primary"],
+                         {"2": {"2": 20, "4": 1}, "3": {"3": 5, "9": 1}})
+        for k in ("L->P", "I135->P", "F135->P", "F135->L",
+                  "SF432->P", "SF432->L", "SF432->S"):
+            self.assertEqual(m[k]["torsion_factors"], [])
+
+    def test_kernels(self):
+        m = self.d["maps"]
+        self.assertEqual(m["L->P"]["kernel_rank"], 6)
+        self.assertEqual(m["L->DS"]["kernel_rank"], 6)
+        self.assertEqual(m["S->P"]["kernel_rank"], 51)
+        self.assertEqual(m["I135->P"]["kernel_rank"], 90)
+        self.assertEqual(m["SF432->P"]["kernel_rank"], 411)
+        self.assertEqual(m["SF432->S"]["kernel_rank"], 360)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
