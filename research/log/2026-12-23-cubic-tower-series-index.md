@@ -321,3 +321,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `SATUR/*` (3) → **857 ゲート 0 失敗 / 534 テスト OK**。
 詳細ログ `2026-12-24-fingerprint-lattice-parity-saturation.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 17 / 丸 354–356): W(E6) 指標表の mod p rank
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3091](../knowledge/items/K3091-char-table-modular-ranks-brauer.md) | computation | computed | **W(E6) 指標表の mod p rank**: 6,12,23,25,25,25 = p-regular classes 数 (Brauer); nullity 19,13,2,0; p=2 all-even schemes = sixers/sixerline/dsline |
+
+新ゲート `MODRANK/*` (3) → **860 ゲート 0 失敗 / 537 テスト OK**。
+詳細ログ `2026-12-24-char-table-modular-ranks.md`。

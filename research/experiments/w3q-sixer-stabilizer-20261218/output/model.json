@@ -472,6 +472,25 @@
   "counterexample_corrected": true,
   "counterexample_partials_only": false
  },
+ "char_table_modular_ranks": {
+  "all_even_p2": 3,
+  "nullities": {
+   "11": 0,
+   "13": 0,
+   "2": 19,
+   "3": 13,
+   "5": 2,
+   "7": 0
+  },
+  "ranks": {
+   "11": 25,
+   "13": 25,
+   "2": 6,
+   "3": 12,
+   "5": 23,
+   "7": 25
+  }
+ },
  "character_fingerprint_matrix": {
   "rank": 7,
   "relations": 3,
@@ -12414,10 +12433,77 @@
    ],
    "gate": "SATUR/saturated_basis_snf_1_7_and_columns_integer_combos",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "11": 25,
+     "13": 25,
+     "2": 6,
+     "3": 12,
+     "5": 23,
+     "7": 25
+    },
+    {
+     "11": 25,
+     "13": 25,
+     "2": 6,
+     "3": 12,
+     "5": 23,
+     "7": 25
+    }
+   ],
+   "gate": "MODRANK/ranks_6_12_23_25_25_25_equal_p_regular_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "11": 0,
+     "13": 0,
+     "2": 19,
+     "3": 13,
+     "5": 2,
+     "7": 0
+    },
+    {
+     "11": [],
+     "13": [],
+     "2": [
+      "sixers72",
+      "sixerline432",
+      "dsline432"
+     ],
+     "3": [],
+     "5": [],
+     "7": []
+    }
+   ],
+   "gate": "MODRANK/nullities_19_13_2_and_all_even_schemes_p2",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    {
+     "1": 1,
+     "10": 1,
+     "12": 2,
+     "2": 4,
+     "3": 3,
+     "4": 4,
+     "5": 1,
+     "6": 7,
+     "8": 1,
+     "9": 1
+    }
+   ],
+   "gate": "MODRANK/multiplicity_vector_nullspace_equivalence",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 857,
+ "gates_total": 860,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

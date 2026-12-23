@@ -8734,6 +8734,41 @@ def gate_fingerprint_saturation():
             "saturated_basis_snf": "1^7"}
 
 
+def gate_char_table_modular_ranks():
+    """Modular ranks of the W(E6) character table and parity (K3091)."""
+    import json
+    with open(os.path.join(OUT, "char_table_modular_ranks.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("MODRANK/ranks_6_12_23_25_25_25_equal_p_regular_classes",
+         all(ch.values())
+         and d["ranks"] == {"2": 6, "3": 12, "5": 23, "7": 25,
+                            "11": 25, "13": 25}
+         and d["p_regular_counts"] == d["ranks"]
+         and d["checks"]["rank_equals_p_regular_classes"]
+         and d["checks"]["ranks_expected"],
+         [d["ranks"], d["p_regular_counts"]])
+    gate("MODRANK/nullities_19_13_2_and_all_even_schemes_p2",
+         d["left_nullity"] == {"2": 19, "3": 13, "5": 2, "7": 0,
+                               "11": 0, "13": 0}
+         and d["all_divisible_schemes"]["2"] == [
+             "sixers72", "sixerline432", "dsline432"]
+         and all(d["all_divisible_schemes"][str(p)] == []
+                 for p in (3, 5, 7, 11, 13))
+         and d["checks"]["all_divisible_schemes"],
+         [d["left_nullity"], d["all_divisible_schemes"]])
+    gate("MODRANK/multiplicity_vector_nullspace_equivalence",
+         d["checks"]["multiplicity_mod_p_nullspace_equivalence"]
+         and d["order_histogram"] == {"1": 1, "2": 4, "3": 3, "4": 4,
+                                      "5": 1, "6": 7, "8": 1, "9": 1,
+                                      "10": 1, "12": 2},
+         [d["checks"]["multiplicity_mod_p_nullspace_equivalence"],
+          d["order_histogram"]])
+    return {"ranks": d["ranks"], "nullities": d["left_nullity"],
+            "all_even_p2": 3}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9475,6 +9510,7 @@ def main():
     tv_asymptotics_out = gate_tv_asymptotics()
     character_fingerprint_matrix_out = gate_character_fingerprint_matrix()
     fingerprint_saturation_out = gate_fingerprint_saturation()
+    char_table_modular_ranks_out = gate_char_table_modular_ranks()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9763,6 +9799,7 @@ def main():
         "tv_asymptotics": tv_asymptotics_out,
         "character_fingerprint_matrix": character_fingerprint_matrix_out,
         "fingerprint_saturation": fingerprint_saturation_out,
+        "char_table_modular_ranks": char_table_modular_ranks_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

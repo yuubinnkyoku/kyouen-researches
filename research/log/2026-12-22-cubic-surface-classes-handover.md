@@ -2062,3 +2062,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート SATUR/* 3 → **857 ゲート / 534 テスト** (0 failed, OK)。
 - 残り: 偶数性の幾何的理由, torsion の W-加群解釈, Hecke 代数, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 17 / 丸 354–356): W(E6) 指標表の mod p rank
+
+詳細ログ: `research/log/2026-12-24-char-table-modular-ranks.md`。
+
+- K3091: 25×25 character table の rank_Fp: 2→6, 3→12, 5→23, p≥7→25
+  = p-regular classes 数 (Brauer 理論の直接確認); nullity 19,13,2,0,0,0。
+  all-divisible schemes: p=2 のみ sixers72/sixerline432/dsline432; p=3,5 は無し。
+  multiplicity vector mod p ∈ left nullspace ⟺ all fixed counts div p。
+- 新ゲート MODRANK/* 3 → **860 ゲート / 537 テスト** (0 failed, OK)。
+- 残り: mod2 nullspace 明示形/decomposition matrix, torsion W-加群解釈,
+  Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

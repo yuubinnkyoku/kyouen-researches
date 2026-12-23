@@ -342,3 +342,16 @@ trace モーメントの文献照合、twist/H¹。
   (B 座標で 1/2 のみ); saturated basis は (lines,ds,tri,int,skew,
   sixers/2, sixerline/2) で SNF 1⁷、index4。
 - 検証: **857 ゲート 0 失敗 / 534 テスト OK**; K3090 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 17 / 丸 354–356): W(E6) 指標表の mod p rank と parity
+
+詳細: `research/log/2026-12-24-char-table-modular-ranks.md`。
+
+- K3091: 25×25 指標表の rank_Fp: p=2:6, p=3:12, p=5:23, p≥7:25
+  = **p-regular classes 数** (Brauer 理論の直接確認); nullity 19,13,2,0,0,0。
+  全固定点数が p で割れる scheme は p=2 で sixers72/sixerline432/dsline432 のみ
+  (K3090), p=3,5 では無し。multiplicity vector mod p ∈ left nullspace ⟺ all div p
+  を 10 schemes×6 primes で確認。
+- 検証: **860 ゲート 0 失敗 / 537 テスト OK**; K3091 validation エラー 0。

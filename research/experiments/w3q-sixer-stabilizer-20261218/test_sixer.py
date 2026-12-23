@@ -5943,6 +5943,40 @@ class FingerprintSaturationTests(unittest.TestCase):
         self.assertTrue(d["checks"]["columns_integer_combos_of_saturated_basis"])
 
 
+class CharTableModularRanksTests(unittest.TestCase):
+    """Modular ranks of the W(E6) character table (K3091)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "char_table_modular_ranks.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_ranks_equal_p_regular(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["ranks"], {"2": 6, "3": 12, "5": 23, "7": 25,
+                                      "11": 25, "13": 25})
+        self.assertEqual(d["p_regular_counts"], d["ranks"])
+        self.assertTrue(d["checks"]["rank_equals_p_regular_classes"])
+
+    def test_nullities_and_all_even(self):
+        d = self.d
+        self.assertEqual(d["left_nullity"], {"2": 19, "3": 13, "5": 2,
+                                             "7": 0, "11": 0, "13": 0})
+        self.assertEqual(d["all_divisible_schemes"]["2"],
+                         ["sixers72", "sixerline432", "dsline432"])
+        for p in ("3", "5", "7", "11", "13"):
+            self.assertEqual(d["all_divisible_schemes"][p], [])
+
+    def test_multiplicity_nullspace_and_orders(self):
+        d = self.d
+        self.assertTrue(d["checks"]["multiplicity_mod_p_nullspace_equivalence"])
+        self.assertEqual(d["order_histogram"],
+                         {"1": 1, "2": 4, "3": 3, "4": 4, "5": 1, "6": 7,
+                          "8": 1, "9": 1, "10": 1, "12": 2})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
