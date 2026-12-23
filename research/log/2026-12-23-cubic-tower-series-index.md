@@ -1,8 +1,8 @@
-# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3037)
+# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3038)
 
-round 36〜91 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」,
+round 36〜93 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」,
 「Frobenius クラス写像の gcd(d,360) 型構造」「Weyl 群の rationality」「twist 数」
-「W(E6) の trace のキャラクタ理論 → 完全既約キャラクタ表の再構成」の K 項目索引。
+「W(E6) の trace のキャラクタ理論 → 完全既約キャラクタ表の再構成 → 構造定数」の K 項目索引。
 詳細は各 K 項目と対応する `research/log/2026-12-22-cubic-*.md` を参照。
 
 ## K 項目一覧 (kind / status / title)
@@ -70,30 +70,24 @@ round 36〜91 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2
 | [K3035](../knowledge/items/K3035-sign-character-and-twists.md) | computation | computed | **W(E6) の sign キャラクタの完全決定と sign twist による新既約 7 個**: t_prefix (k=1..4) + power map (k=5,6) の p1..p6 から各クラスの n 乗 |
 | [K3036](../knowledge/items/K3036-w-e6-character-table-closure.md) | computation | computed | **W(E6) の完全な既約キャラクタ表の再構成 (キャラクタ環 closure)**: 既知 14 既約 (K3035) から pointwise 積 (テンソル) を分解し、residual norm 1 の新既約を |
 | [K3037](../knowledge/items/K3037-character-table-verification.md) | verification | verified | **W(E6) 完全キャラクタ表の検証**: 行・列直交 (列: Σ_i χ_i(C)² = /W///C/)、全 25 既約で **Frobenius–Schur indicator ν_i = (1//W/)Σ/C/ |
+| [K3038](../knowledge/items/K3038-class-multiplication-coefficients.md) | computation | computed | **完全キャラクタ表からクラス構造定数**: N_{ij}^k = /C_i//C_j///W/ · Σ_ρ χ_ρ(C_i)χ_ρ(C_j)χ_ρ(C_k)/χ_ρ(1) を全 25³ = **15625 組**で計算 |
 
 ## 主要な成果 (まとめ)
 
 - **64 体タワー完成** (K3002): F2 の 36 同型類を q=2..2^64 の 64 体へ底変換。
-  `output/tower_summary.json` (64 rows, 11 same-partition groups)。
 - **gcd(d,360) 型構造** (K3003–K3007): class(g^d) は gcd(d,360) のみに依存し 24 型。
   細分順序は 360 の約数束 (K3005); 合成は map_d∘map_e = map_{gcd(de,360)} (K3007)。
-- **不変量表** (K3006): n_blocks, n27, |Aut|。Aut_{F}(66880) = 25920 (d 偶数) / 720 (d 奇数) 全 d≥1。
+- **不変量表** (K3006): n_blocks, n27, |Aut|。Aut_{F}(66880) = 25920 (d 偶数) / 720 (d 奇数)。
 - **line count** (K3015), **trace 分布** (K3016), **クラス関数一般** (K3016) も gcd 型不変量。
-- **rationality 同値** (K3009): gcd 型性 ⇔ G が rational。
-  rational: S_n, W(B_n) n≤7, W(D_n) n≤7, F4, E6, E7, そして W(E8) は文献定理 (K3019)。
+- **rationality 同値** (K3009): gcd 型性 ⇔ G が rational; W(E8) は文献定理 (K3019)。
   非 rational: H2=D5, H3, H4 (K3011), A_n, D5, D7..D12 (K3009, K3018)。
-  H4 は gcd 型性が破れる (18 sigs vs τ(60)=12; K3017); small groups 統計 (K3018)。
-- **twist 数** (K3020): Frobenius 類ごとの F_q 同型類数 q=2..64。
-- **mass 公式** (K3021): q=2 全 18 類で Σ1/|Aut_F2| = |C|P_C(2)/51840; 全 mass 16=q⁴。
-- **Aut_F2 位数分布** (K3027): rigid 形 181440 (56.25%) など。
-- **W(E6) キャラクタ理論** (K3022–K3037):
-  t = 1 + χ₆ (反射表現, K3022); χ_k (k≥2) は virtual (K3029); χ₂=1+χ₂₀−ψ₁₅ (K3030);
-  27 直線置換キャラクタ π = 1 + χ₆ + χ₂₀ (K3025); sixers_fixed = 1 + χ₆ + χ₁₅' + χ₂₀ + χ₃₀ (K3026, K3031→K3034);
-  abcd 係数から χ₁₅'=−a, χ₈₁=b, χ₃₀=f−π+a (K3034); sign キャラクタ = C16..C25 で −1 (K3035);
+- **twist 数** (K3020), **mass 公式 q=2** (K3021), **Aut_F2 位数分布** (K3027)。
+- **W(E6) キャラクタ理論** (K3022–K3038):
+  t = 1 + χ₆ (K3022); χ_k (k≥2) は virtual (K3029); χ₂=1+χ₂₀−ψ₁₅ (K3030);
+  π = 1 + χ₆ + χ₂₀ (K3025); sixers_fixed = 1 + χ₆ + χ₁₅' + χ₂₀ + χ₃₀ (K3026, K3034);
+  abcd 係数 → χ₁₅'=−a, χ₈₁=b, χ₃₀=f−π+a (K3034); sign = −1 on C16..C25 (K3035);
   **完全既約キャラクタ表 (25 既約, degrees [1,1,6,6,10,15×4,20×3,24×2,30×2,60×3,64×2,80,81×2,90])** (K3036);
-  検証: 直交性・FS indicator 全 1・sign-twist 対合 (K3037)。
-- **訂正**: K3013 (「指数」= 最大位数), K3014 (E8 sampling vacuous), K3029 (χ_k は virtual),
-  K3031→K3034 再採番 (別レーンとの K 番号衝突), K3023 の χ₂ 分解記述の撤回。
+  検証: 直交性・FS indicator 全 1・sign-twist 対合 (K3037); クラス構造定数 15625 個 (K3038)。
 
 ## 未解決 (2026-12-23 時点)
 
@@ -102,8 +96,8 @@ round 36〜91 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2
 - **twist/descent の群論的記述**: K3020 は数え上げのみ。H^1 記述・|Aut| との関係は未整備。
 - **完全キャラクタ表**: 再構成済み (K3036); 教科書表との照合は未。
 
-## ゲート・テスト (round 91 時点)
+## ゲート・テスト (round 93 時点)
 
-- `uv run --locked python run.py` → **791 ゲート 0 失敗**
-- `uv run --locked python -m unittest test_sixer` → **470 テスト OK**
+- `uv run --locked python run.py` → **793 ゲート 0 失敗**
+- `uv run --locked python -m unittest test_sixer` → **472 テスト OK**
 - 知識 validation (common.validate) エラー 0。
