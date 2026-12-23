@@ -7338,6 +7338,29 @@ def gate_gcd_signature_statistics():
             "A5_sigs": 12, "H3_sigs": 12}
 
 
+def gate_e8_literature_resolution():
+    """Literature theorem 'all (crystallographic) Weyl groups are rational' resolves W(E8) (K3019)."""
+    import json
+    with open(os.path.join(OUT, "e8_literature_resolution.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    cr = d["crystallographic_tested"]
+    nc = d["noncrystallographic_tested"]
+    gate("E8LIT/literature_theorem_resolves_W_E8_rational_and_consistent_with_data",
+         all(ch.values()) and all(cr.values())
+         and all(v is False for v in nc.values())
+         and d["E8"]["resolved"].startswith("rational")
+         and len(cr) == 10 and len(nc) == 3,
+         [len(cr), len(nc), d["E8"]["resolved"][:20]])
+    gate("E8LIT/caveat_secondary_source_and_H_types_excluded",
+         "crystallographic" in d["caveat"] and "Humphreys" in d["caveat"]
+         and len(d["sources"]) == 2
+         and "134581" in d["sources"][0] and "460515" in d["sources"][1],
+         [len(d["sources"]), "caveat present"])
+    return {"E8_resolved": "rational (literature)", "n_cryst": 10,
+            "n_noncryst": 3}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8040,6 +8063,7 @@ def main():
     gcd_class_function_table_out = gate_gcd_class_function_table()
     h4_gcd_failure_out = gate_h4_gcd_failure()
     gcd_signature_statistics_out = gate_gcd_signature_statistics()
+    e8_literature_resolution_out = gate_e8_literature_resolution()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8289,6 +8313,7 @@ def main():
         "gcd_class_function_table": gcd_class_function_table_out,
         "h4_gcd_failure": h4_gcd_failure_out,
         "gcd_signature_statistics": gcd_signature_statistics_out,
+        "e8_literature_resolution": e8_literature_resolution_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

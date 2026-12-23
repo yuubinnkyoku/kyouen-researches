@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (756 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (436 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (758 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (438 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1469,3 +1469,18 @@ uv run --locked python -m unittest test_sixer   # テスト (436 個, ~35 秒)
   K2977–K3018 の 42 項目の kind/status/title 一覧 + 主要成果 + 未解決 + ゲート数 (756/436)。
 - `__pycache__` (1.18 MB) を削除; ディスク空き 7.96GB。
 - コード・ゲート・テストの変更なし (756 ゲート / 436 テストのまま)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 71): W(E8) rationality の文献による決着 (K3019)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-e8-literature-resolution.md`。
+
+- 文献 (MO 134581 の Steven Sam 回答「All Weyl groups have this property」; Humphreys §8.10 引用;
+  Serre 判定基準) により **(結晶的) Weyl 群はすべて rational → W(E8) は rational**。
+  2 次情報 (web) 依存・原典未確認と明記。
+- 整合: 結晶的 10 件すべて rational, 非結晶的 3 件 (H3,H4,I2(5)=D5) すべて非 rational
+  (e8_literature_resolution.json, checks 4 all True)。
+- 新ゲート E8LIT/* 2 → **758 ゲート / 438 テスト**。K3019 追加。
+- 残る未解決: 他 35 クラスの Aut、bounds 改善、twist/descent。

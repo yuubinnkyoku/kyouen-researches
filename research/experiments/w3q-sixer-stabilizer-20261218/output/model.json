@@ -1203,6 +1203,11 @@
   "E8_undetermined": true,
   "E8_witness": null
  },
+ "e8_literature_resolution": {
+  "E8_resolved": "rational (literature)",
+  "n_cryst": 10,
+  "n_noncryst": 3
+ },
  "e8_sampling_probe": {
   "E8_undetermined": true,
   "n_samples": 100,
@@ -10536,10 +10541,27 @@
    ],
    "gate": "GCDSIG/nonrational_groups_gcd_type_fails",
    "ok": true
+  },
+  {
+   "detail": [
+    10,
+    3,
+    "rational (by the lit"
+   ],
+   "gate": "E8LIT/literature_theorem_resolves_W_E8_rational_and_consistent_with_data",
+   "ok": true
+  },
+  {
+   "detail": [
+    2,
+    "caveat present"
+   ],
+   "gate": "E8LIT/caveat_secondary_source_and_H_types_excluded",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 756,
+ "gates_total": 758,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

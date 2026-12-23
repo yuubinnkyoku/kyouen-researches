@@ -62,3 +62,10 @@ Galois 安定。gcd(m,|g|)=1 のとき ζ ↦ ζ^m は Q(ζ_{|g|}) の Galois �
 
 - ゲート `E8VAC/*` 2 個、テスト E8VacuityTests 2 個; checks 4 個 all True。
 - lead 計算 (subagent なし)。
+
+
+## 追記 (round 71, K3019): E8 rationality は文献で決着 (rational)
+
+- K3014 で「E8 は未判定・証拠なし」としたが、文献定理「(結晶的) Weyl 群はすべて rational」
+  (MO 134581; Humphreys §8.10) により **W(E8) は rational** と決着 (K3019)。
+  char-poly サンプリングの撤回自体は有効。

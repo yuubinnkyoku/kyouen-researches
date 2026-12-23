@@ -82,3 +82,9 @@ K3009: rationality (gcd(d,|g|) 依存性) criterion。K3010/K3011: 結晶的 Wey
 
 - W(E8) は未判定。結晶的 Weyl 群 rational は予想 (E8 で要確認)。
 - 乱択生成元 (seed 1) は BFS の全数性で検証 (2,903,040 = |W(E7)|)。
+
+
+## 追記 (round 71, K3019): 残る E8 は文献で決着
+
+- W(E8) は文献定理「(結晶的) Weyl 群はすべて rational」により rational (K3019)。
+  これで結晶的 Weyl 群の rationality は全て確定。

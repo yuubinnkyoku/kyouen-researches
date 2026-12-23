@@ -126,3 +126,10 @@ K3003–K3007 の全 core JSON と独立検証 JSON を 1 本のスクリプト�
 ## 追記 (round 69, K3018): gcd 型 signature 統計 (small groups)
 
 - rational 12 群: gcd 型性成立・#sigs=τ(exp); 非 rational 12 群: 失敗。K3009 の対応の統計的裏付け。
+
+
+## 追記 (round 71, K3019): W(E8) rationality は文献で決着
+
+- 文献定理「(結晶的) Weyl 群はすべて rational」(MO 134581 / Humphreys §8.10 引用) により
+  **W(E8) は rational**。我々の全数計算 (結晶的は全て rational, 非結晶的 H2,H3,H4 は非 rational) と整合。
+- 残る未解決: 他 35 クラスの Aut、bounds 改善、twist/descent。

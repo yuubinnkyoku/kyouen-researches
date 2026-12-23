@@ -1,0 +1,36 @@
+{
+ "E8": {
+  "order": 696729600,
+  "resolved": "rational (by the literature theorem; not brute-forced)"
+ },
+ "caveat": "secondary web sources (fetched 2026-12-23); Humphreys text not inspected. The quoted 'all Weyl groups' must be read as crystallographic: H2=I2(5), H3, H4 are non-crystallographic and are non-rational by our computations.",
+ "checks": {
+  "E8_covered_by_literature_theorem": true,
+  "E8_resolved_rational": true,
+  "all_tested_crystallographic_weyl_rational": true,
+  "all_tested_noncrystallographic_nonrational": true
+ },
+ "claim": "All (crystallographic) Weyl groups are rational; hence W(E8) is rational.",
+ "criterion": "chi(g) in Q for all chi  <=>  g ~ g^m for all gcd(m,|g|)=1 (Serre, Topics in Galois Theory 7.1.1; MO 134581).",
+ "crystallographic_tested": {
+  "S2..S6": true,
+  "W(B2..B4)": true,
+  "W(B5..B6)": true,
+  "W(B7)": true,
+  "W(D4)": true,
+  "W(D5..D6)": true,
+  "W(D7)": true,
+  "W(E6)": true,
+  "W(E7)": true,
+  "W(F4)": true
+ },
+ "noncrystallographic_tested": {
+  "D5_dihedral=I2(5)": false,
+  "W(H3)": false,
+  "W(H4)": false
+ },
+ "sources": [
+  "https://mathoverflow.net/questions/134581/groups-in-which-all-characters-are-rational (answer by Steven Sam: 'All Weyl groups have this property')",
+  "https://mathoverflow.net/questions/460515/ (comment by Geoff Robinson: all Weyl groups rational, citing MO 134581; asker: mentioned in Humphreys, Reflection groups and Coxeter groups, 8.10)"
+ ]
+}

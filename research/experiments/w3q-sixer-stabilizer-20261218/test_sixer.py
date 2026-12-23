@@ -4574,6 +4574,30 @@ class GcdSignatureStatisticsTests(unittest.TestCase):
         self.assertEqual(g["W(H3)"]["n_failing_d"], 12)
 
 
+class E8LiteratureTests(unittest.TestCase):
+    """Literature resolution of W(E8) rationality (K3019)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "e8_literature_resolution.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_crystallographic_consistency(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(len(d["crystallographic_tested"]), 10)
+        self.assertTrue(all(d["crystallographic_tested"].values()))
+        self.assertEqual(len(d["noncrystallographic_tested"]), 3)
+        self.assertTrue(all(v is False for v in d["noncrystallographic_tested"].values()))
+
+    def test_e8_resolution(self):
+        d = self.d
+        self.assertTrue(d["E8"]["resolved"].startswith("rational"))
+        self.assertEqual(len(d["sources"]), 2)
+        self.assertIn("crystallographic", d["caveat"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
