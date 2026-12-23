@@ -1,4 +1,4 @@
-# claim (1300z): class-9492 battery from-scratch stake (u62 band rank 155, the tenth u62-band queue item) — STAKED
+# claim (1300z): class-9492 battery from-scratch stake (u62 band rank 155, the tenth u62-band queue item) — CLOSED at STOP_AT_WIN terminal 4/62 (WIN child 199163 dual-service 9492+6532; adoption unchanged, verdicts not consumed)
 
 - Session context: 1300z long-lane instance. Self-label 1300z. This
   session rebuilt the 7869 kit after the ~14:02Z env reset, launched a
@@ -76,3 +76,28 @@
   adjudicated verdict.
 - check.py / build.py not run (no repo checkout; n11-lane
   convention). PC unreachable (scheduled task).
+
+## Closure addendum (1300z)
+
+- STOP_AT_WIN terminal 4/62: WIN child 199163 (gate pp1-pp4 WIN
+  node-exact 6,054,874 @15M — a clean WIN within the 15M cap, no 30M
+  escalation needed; third A/B pair-identical WIN 7,155,224 ttHits
+  3,720,287 clean, legal 102). First WIN witness for both 9492 and
+  6532. STOP_FIRST_WIN 199163 14:40:20Z (stop-first-win.txt published
+  at ck1, commit a013af5da0).
+- 3 LOSS(2) keys @15M: 323946 (3,970,659 / 4,629,134, legal 104,
+  dual 9710), 127145 (5,999,503 / 7,040,689, legal 106, dual 3610),
+  274210 (6,827,617 / 8,106,900, legal 98, dual 12249) — all gate 4/4
+  node-exact, third A/B pair-identical, clean.
+- The two in-flight keys at STOP time (127145, 274210) ran to
+  completion inside the runner (SLICE_END 14:46:11Z done=4/62
+  elapsed=755s); all four closure keys have done markers, no
+  in-flight losses. The remaining 58 keys are unmeasured; the STOP
+  marker makes further measurement moot for this kit.
+- costchild-verdict-9492.csv 4 rows 0 mismatches; fixed audit 3 PASS
+  + 199163 WIN-gate-row/WIN-third-row flags only (8910 closure
+  convention); k18cal START (14:32:09Z) + END (14:47:26Z) brackets
+  pass, all pins matched.
+- **11x11 empty board: UNKNOWN. Verdicts NOT consumed.** WIN/LOSS
+  adjudication is the chain owner's alone. The WIN child is a
+  projection input under ifadopted_r6, not an adjudicated verdict.

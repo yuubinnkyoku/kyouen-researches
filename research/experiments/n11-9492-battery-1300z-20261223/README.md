@@ -1,6 +1,6 @@
 # n11 class-9492 battery (1300z, 2026-12-23): u62-band queue item viable_rank
 155 = 9492@62 (groups_served 3), 62-key STOP_AT_WIN battery under the n11
-lane protocol (long-lane) — STAKED
+lane protocol (long-lane) — CLOSED at STOP_AT_WIN terminal 4/62 (WIN child 199163 dual-service 9492+6532)
 
 ## Epistemic state (read first)
 
@@ -117,3 +117,40 @@ research/experiments/n11-9492-battery-1300z-20261223/
 (MANIFEST-sha256 13 lines, self-line true-empty-hash convention;
 MANIFEST pins the stake-time state, closure additions are
 output-side only per the lane convention).
+
+## Closure (1300z): STOP_AT_WIN terminal 4/62
+
+- WIN child 199163 (dual-service 9492+6532, the first WIN witness
+  for both classes): gate pp1-pp4 WIN node-exact 6,054,874 @15M (a
+  clean WIN within the 15M cap; no 30M escalation), third A/B
+  pair-identical WIN 7,155,224 (ttHits 3,720,287, ttOverwrites
+  2,962,502, clean, memoPower=22), legal derived 102 == expected 102.
+  Verdict CSV row: 199163,1152921504606847236:262272,102,15000000,1,
+  6054874,1,7155224,15000000,identical. STOP_FIRST_WIN 199163
+  14:40:20Z (stop-first-win.txt published at ck1, commit a013af5da0).
+- 3 LOSS keys complete **LOSS(2)** @15M (gate 4/4 node-exact, third
+  A/B pair-identical, all clean): 323946 (3,970,659 / 4,629,134,
+  legal 104, dual 9710), 127145 (5,999,503 / 7,040,689, legal 106,
+  dual 3610), 274210 (6,827,617 / 8,106,900, legal 98, dual 12249).
+- The runner's already-launched keys at STOP time (127145, 274210)
+  ran to completion inside the runner (SLICE_END 14:46:11Z done=4/62
+  elapsed=755s); every closure key has a done marker, there were no
+  in-flight losses. The remaining 58 keys are unmeasured; the STOP
+  marker makes further measurement moot for this kit.
+- Merged raws: raw-gate-passes.txt 16 gate rows, raw-third.txt 8
+  third rows (priority-order full rebuild via merge_raw_9492.sh).
+- costchild-verdict-9492.csv: 4 rows, 0 gate==third verdict
+  mismatches, 0 pair mismatches (build_verdict_9492.py).
+- Fixed audit at closure (audit_9492.py from kit root): 323946 /
+  127145 / 274210 PASS; 199163 flags WIN-gate-row / WIN-third-row
+  only. The fixed-audit lineage's "0 WIN rows" invariant predates
+  STOP_AT_WIN WIN closures, so the closure audit for this kit is
+  the raw-side checks (gate 4/4 node-exact at the resolving cap,
+  third A/B pair-identical with result == gate result, legal match,
+  done-marker parse) + build_verdict (4 rows, 0 mismatches) + k18cal
+  brackets, per the 8910 / 29828 / 3984 / 9463 closure convention.
+- k18cal END bracket: see the updated output/raw/raw-k18cal-*.txt
+  (START 14:32:09Z and END 14:47:26Z brackets both match every pin).
+- Epistemic: the WIN child is a projection input under ifadopted_r6,
+  not an adjudicated verdict. **Verdicts are NOT consumed.** 11x11
+  empty board: UNKNOWN.
