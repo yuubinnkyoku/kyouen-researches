@@ -9482,6 +9482,41 @@ def gate_reflection_schur_functors():
             "n4_dims": [126, 210, 105, 105, 15]}
 
 
+def gate_orthogonal_complement_class_functions():
+    """Fourier image of v1,v2 as class functions on C12,C13,C14 (K3118)."""
+    import json
+    with open(os.path.join(OUT, "orthogonal_complement_class_functions.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    f1 = [0] * 25
+    f1[13] = -9           # C14 index in sorted labels
+    f2 = [0] * 25
+    f2[11] = -36          # C12
+    f2[12] = 6            # C13
+    f2[13] = -9           # C14
+    gate("OTDUAL/f1_minus9_C14_f2_minus36_C12_plus6_C13_minus9_C14",
+         all(ch.values()) and d["f1"] == f1 and d["f2"] == f2
+         and d["f1_support"] == ["C14"]
+         and d["f2_support"] == ["C12", "C13", "C14"]
+         and ch["f1_equals_minus9_delta_C14"]
+         and ch["f2_equals_minus36_C12_plus6_C13_minus9_C14"],
+         [d["f1_support"], d["f2_support"]])
+    gate("OTDUAL/orthogonal_to_all_ordered_tuple_chars_C14_zero_C12C13_same",
+         ch["f1_f2_orthogonal_to_all_ordered_tuple_chars"]
+         and ch["C14_pi_all_zero"]
+         and ch["C12_C13_pi_identical_only_tri45_1"],
+         [ch["C14_pi_all_zero"], ch["C12_C13_pi_identical_only_tri45_1"]])
+    gate("OTDUAL/sizes_720_4320_5760_balance_25920",
+         d["class_sizes"] == {"C12": 720, "C13": 4320, "C14": 5760}
+         and ch["sizes_720_4320_ratio6_balanced"]
+         and ch["C12_C13_balance_720x36_eq_4320x6"],
+         [d["class_sizes"]])
+    return {"f1": "-9 delta_C14",
+            "f2": "-36 delta_C12 + 6 delta_C13 - 9 delta_C14",
+            "support": ["C12", "C13", "C14"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10245,6 +10280,7 @@ def main():
     trace_order_conditional_variance_out = gate_trace_order_conditional_variance()
     center_kernel_out = gate_center_kernel()
     reflection_schur_functors_out = gate_reflection_schur_functors()
+    orthogonal_complement_class_functions_out = gate_orthogonal_complement_class_functions()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10555,6 +10591,7 @@ def main():
         "trace_order_conditional_variance": trace_order_conditional_variance_out,
         "center_kernel": center_kernel_out,
         "reflection_schur_functors": reflection_schur_functors_out,
+        "orthogonal_complement_class_functions": orthogonal_complement_class_functions_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

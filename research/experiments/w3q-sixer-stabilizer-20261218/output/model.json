@@ -13648,10 +13648,43 @@
    ],
    "gate": "REFSCHUR/n2_and_all_dims_hook_content",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     "C14"
+    ],
+    [
+     "C12",
+     "C13",
+     "C14"
+    ]
+   ],
+   "gate": "OTDUAL/f1_minus9_C14_f2_minus36_C12_plus6_C13_minus9_C14",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "OTDUAL/orthogonal_to_all_ordered_tuple_chars_C14_zero_C12C13_same",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "C12": 720,
+     "C13": 4320,
+     "C14": 5760
+    }
+   ],
+   "gate": "OTDUAL/sizes_720_4320_5760_balance_25920",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 923,
+ "gates_total": 926,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15892,6 +15925,15 @@
   "p_ranks": "22,21,22,23,23",
   "rank": 23,
   "snf": "1^21,3,30"
+ },
+ "orthogonal_complement_class_functions": {
+  "f1": "-9 delta_C14",
+  "f2": "-36 delta_C12 + 6 delta_C13 - 9 delta_C14",
+  "support": [
+   "C12",
+   "C13",
+   "C14"
+  ]
  },
  "permutation_character_gram": {
   "bases": 10,

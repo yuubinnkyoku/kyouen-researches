@@ -563,3 +563,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `REFSCHUR/*` (3) → **923 ゲート 0 失敗 / 600 テスト OK**。
 詳細ログ `2026-12-24-reflection-schur-functors.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 39 / 398–400): v1,v2 の Fourier 像
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3118](../knowledge/items/K3118-orthogonal-complement-class-functions-c12-c13-c14.md) | computation | computed | **v1,v2 の Fourier 像**: −9δ_C14; −36δ_C12+6δ_C13−9δ_C14; C14 π=0, C12/C13 同一行, 720·36=4320·6 |
+
+新ゲート `OTDUAL/*` (3) → **926 ゲート 0 失敗 / 603 テスト OK**。
+詳細ログ `2026-12-24-orthogonal-complement-class-functions.md`。

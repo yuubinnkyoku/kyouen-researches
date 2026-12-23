@@ -2414,3 +2414,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: n≥5 Schur functors, v1/v2 の意味, exterior/symmetric lattice 不変性の理由,
   g の意味/37 の起源, C12/C13, torsion W-加群解釈, 分布漸近, g45/g20/40,
   F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 39 / 398–400): v1,v2 の Fourier 像
+
+詳細ログ: `research/log/2026-12-24-orthogonal-complement-class-functions.md`。
+
+- K3118: v1 ↦ −9δ_C14, v2 ↦ −36δ_C12+6δ_C13−9δ_C14; W は {C14} と {C12,C13}
+  の2方向; C14 は全 π=0, C12/C13 は同一 fixed-count 行; |C12|=720, |C13|=4320,
+  720·36=4320·6=25920 (size-balanced)。
+- 新ゲート OTDUAL/* 3 → **926 ゲート / 603 テスト** (0 failed, OK)。
+- 残り: v1,v2 の幾何的意味, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, C12/C13 の理由,
+  torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

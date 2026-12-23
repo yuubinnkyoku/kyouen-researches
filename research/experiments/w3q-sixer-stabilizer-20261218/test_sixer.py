@@ -6658,6 +6658,38 @@ class ReflectionSchurFunctorsTests(unittest.TestCase):
                            "(1, 1, 1, 1)")], [126, 210, 105, 105, 15])
 
 
+class OrthogonalComplementClassFunctionsTests(unittest.TestCase):
+    """Fourier image of v1,v2 as class functions (K3118)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "orthogonal_complement_class_functions.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_fourier_images(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["f1_support"], ["C14"])
+        self.assertEqual(d["f2_support"], ["C12", "C13", "C14"])
+        self.assertEqual(d["f1"][13], -9)
+        self.assertEqual((d["f2"][11], d["f2"][12], d["f2"][13]),
+                         (-36, 6, -9))
+
+    def test_orthogonality_and_rows(self):
+        d = self.d
+        self.assertTrue(d["checks"]["f1_f2_orthogonal_to_all_ordered_tuple_chars"])
+        self.assertTrue(d["checks"]["C14_pi_all_zero"])
+        self.assertTrue(d["checks"]["C12_C13_pi_identical_only_tri45_1"])
+
+    def test_sizes_and_balance(self):
+        d = self.d
+        self.assertEqual(d["class_sizes"],
+                         {"C12": 720, "C13": 4320, "C14": 5760})
+        self.assertTrue(d["checks"]["C12_C13_balance_720x36_eq_4320x6"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

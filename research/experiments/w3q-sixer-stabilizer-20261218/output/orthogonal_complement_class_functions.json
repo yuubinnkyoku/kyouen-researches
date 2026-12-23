@@ -1,0 +1,117 @@
+{
+ "checks": {
+  "C12_C13_balance_720x36_eq_4320x6": true,
+  "C12_C13_pi_identical_only_tri45_1": true,
+  "C14_pi_all_zero": true,
+  "f1_equals_minus9_delta_C14": true,
+  "f1_f2_orthogonal_to_all_ordered_tuple_chars": true,
+  "f2_equals_minus36_C12_plus6_C13_minus9_C14": true,
+  "sizes_720_4320_ratio6_balanced": [
+   true
+  ]
+ },
+ "class_sizes": {
+  "C12": 720,
+  "C13": 4320,
+  "C14": 5760
+ },
+ "f1": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  -9,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "f1_support": [
+  "C14"
+ ],
+ "f2": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  -36,
+  6,
+  -9,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "f2_support": [
+  "C12",
+  "C13",
+  "C14"
+ ],
+ "pi_C12": {
+  "ds36": 0,
+  "dsline432": 0,
+  "flags135": 0,
+  "int135": 0,
+  "lines27": 0,
+  "pairs351": 0,
+  "sixerline432": 0,
+  "sixers72": 0,
+  "skew216": 0,
+  "tri45": 1
+ },
+ "pi_C13": {
+  "ds36": 0,
+  "dsline432": 0,
+  "flags135": 0,
+  "int135": 0,
+  "lines27": 0,
+  "pairs351": 0,
+  "sixerline432": 0,
+  "sixers72": 0,
+  "skew216": 0,
+  "tri45": 1
+ },
+ "pi_C14": {
+  "ds36": 0,
+  "dsline432": 0,
+  "flags135": 0,
+  "int135": 0,
+  "lines27": 0,
+  "pairs351": 0,
+  "sixerline432": 0,
+  "sixers72": 0,
+  "skew216": 0,
+  "tri45": 0
+ },
+ "title": "Orthogonal complement of ordered-tuple lattice as class functions on C12,C13,C14"
+}
