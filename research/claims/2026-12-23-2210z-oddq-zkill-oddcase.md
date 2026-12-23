@@ -1,6 +1,6 @@
 # Claim: C'(z-kill) 奇数サイズ全称証明・単一行 kill 完全特徴付け — 2210z 2026-12-23
 
-Status: CLOSED (K3107 を追加して出版。キット:
+Status: CLOSED (K3108 を追加して出版。キット:
 research/experiments/oddq-zkill-oddcase-2210z-20261223/、
 log: research/log/2026-12-23-oddq-zkill-oddcase-2210z.md)
 
