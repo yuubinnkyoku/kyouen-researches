@@ -1,0 +1,36 @@
+PASS X0_u62_csv_gitblob  git blob 121584c039ce... (published bandscan u62 children CSV, 663,972 B)
+PASS X1_keys_4933_byte_exact  62 rows, crlf=False lf=True
+PASS X1_keys_3984_byte_exact  62 rows, crlf=False lf=True
+PASS X1_keys_4508_byte_exact  62 rows, crlf=False lf=True
+PASS X1_keys_count_62  n=62
+PASS X1_legal_mean  mean=105.7258 min=86 max=113
+PASS X1_legal_minmax
+PASS X1_0_dup_s5_index
+PASS X1_0_dup_key
+PASS X1_0_winchild_keys
+PASS X1_dual_service_2_keys  dual-service kids: 185847 (4933 6126), 143718 (4933 13547)
+PASS X1_dual_partners  185847 serves ['4933', '6126'], 143718 serves ['4933', '13547']
+PASS X2_manifest_13_lines  13 lines
+PASS X2_selfline_true_empty  self-line = true empty sha256 e3b0c442...7852b855
+PASS X2_manifest_pins_12_12  README.md:OK claim.md:OK input/k18.csv:OK input/keys-4933.txt:OK scripts/audit_4933.py:OK scripts/build_verdict_4933.py:OK scripts/jsreplay.js:OK scripts/k18cal_4933.sh:OK scripts/measure_one_4933.sh:OK scripts/merge_raw_4933.sh:OK scripts/parallel_slice_4933.sh:OK scripts/third_impl.js:OK
+PASS X3_sed_equivalence_6_6  audit_4933.py:sed=OK,inv=OK build_verdict_4933.py:sed=OK,inv=OK k18cal_4933.sh:sed=OK,inv=OK measure_one_4933.sh:sed=OK,inv=OK merge_raw_4933.sh:sed=OK,inv=OK parallel_slice_4933.sh:sed=OK,inv=OK
+PASS X3_0_residual_4508_tokens  no 4508 tokens left in staged scripts
+PASS X4_jsreplay_pin
+PASS X4_third_impl_pin
+PASS X4_k18csv_pin
+PASS X5_gate_2_replay_rows  2 rows
+PASS X5_gate_node_exact_2794769  pp1/pp2 both node-exact 2,794,769 @15M result=2
+PASS X5_third_row  third nodes 3,206,199 ttHits 1,825,665
+PASS X5_third_pins  ttOv=66,792 clean quads=95,670 memoPower=22
+PASS X6_gate185847_4rows  tags=['pp1', 'pp2', 'pp3', 'pp4']
+PASS X6_gate185847_all_res2_15M  4/4 LOSS(2) @15M
+PASS X6_gate185847_node_exact  nodes=5370801
+PASS X6_third185847_AB_pair  2 rows
+PASS X6_third185847_pair_identical  A/B pair-identical (wall_s-only diff)
+PASS X6_third185847_res2_cap15  result=2 cap=15000000
+PASS X6_legal185847_102  legal derived 102 == expected 102
+PASS X6_done_marker
+PASS X6_key185847_matches_keys_file  key=1153493259243225088:128
+
+XCHECK-4933-STAKE: 33 PASS 0 FAIL
+ALL PASS
