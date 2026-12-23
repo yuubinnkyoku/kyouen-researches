@@ -106,3 +106,8 @@ K3003–K3007 の全 core JSON と独立検証 JSON を 1 本のスクリプト�
 ## 追記 (round 63, K3012): Q5 残りは E8 のみ
 
 - W(E7) rational, W(B7), W(D7) rational。結晶的 Weyl 群で未判定は W(E8) のみ。
+
+
+## 追記 (round 66, K3015): 直線数も gcd 型不変量
+
+- F_q 有理直線数も gcd(d,360) 型不変量 (n_blocks, n27, Aut に追加)。

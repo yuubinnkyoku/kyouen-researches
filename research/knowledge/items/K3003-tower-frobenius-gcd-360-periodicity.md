@@ -121,3 +121,9 @@ W(E6) の現れるクラス位数は {1,2,3,4,5,6,8,9,10,12} で、**L = lcm = 3
 - `class(g^d)` が gcd(d,|g|) のみに依存 ⇔ G が rational (gcd(m,|g|)=1 ⇒ g^m ~ g)。
 - 小群全数テスト: S_2..S_6, W(B_2..4), W(D_4) は rational; A_3..A_6, D_5, D_7..D_12 は非 rational。
 - D_5 = W(I_2(5)) は Weyl 群でも非 rational → W(E6) の gcd 依存性は一般の Weyl 群には自動拡張されない。
+
+
+## 追記 (round 66, K3015): 直線数も gcd 型のみ
+
+- F_q 有理直線数は L_d(c) = Σ_{ℓ|d} ℓ·c_ℓ(c) で、サイクル長 ℓ|360 より gcd(d,360)
+  のみに依存 (67 fields, 2412 rows で全一致)。

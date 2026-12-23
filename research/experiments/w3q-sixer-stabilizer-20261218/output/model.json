@@ -10411,10 +10411,43 @@
    ],
    "gate": "E8VAC/W_E8_remains_undetermined_after_retraction",
    "ok": true
+  },
+  {
+   "detail": [
+    67,
+    2412,
+    0
+   ],
+   "gate": "GCDLINE/line_count_is_gcd_type_invariant_all_67_fields",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "0": 14,
+     "1": 11,
+     "15": 1,
+     "2": 2,
+     "3": 5,
+     "5": 2,
+     "9": 1
+    },
+    {
+     "0": 12,
+     "1": 2,
+     "2": 4,
+     "27": 2,
+     "3": 6,
+     "7": 3,
+     "9": 7
+    }
+   ],
+   "gate": "GCDLINE/histograms_match_n27_and_examples",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 748,
+ "gates_total": 750,
  "gcd_dependence_probe": {
   "D5_nonrational": true,
   "W_E6_rational": true,
@@ -10424,6 +10457,11 @@
   "n_even": 18,
   "n_odd": 6,
   "n_types": 24
+ },
+ "gcd_line_invariants": {
+  "mismatches": 0,
+  "n_fields": 67,
+  "n_histograms": 24
  },
  "gcd_map_monoid": {
   "generators": [

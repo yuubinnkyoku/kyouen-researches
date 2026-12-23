@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (748 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (428 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (750 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (430 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1405,3 +1405,17 @@ uv run --locked python -m unittest test_sixer   # テスト (428 個, ~35 秒)
 - **K3014** (verification, refutes K3013): E8 サンプリングの解釈を撤回。E8 は未判定のまま。
 - 新ゲート E8VAC/* 2 → **748 ゲート / 428 テスト**。
 - 残る問い: W(E8) の rationality (証拠なし)、他クラス Aut、bounds、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 66): F_q 有理直線数も gcd(d,360) 型不変量 (K3015)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-gcd-line-invariants.md`。
+
+- L_d(c) = Σ_{ℓ|d} ℓ·c_ℓ(c) = c₁(target_d(c)) は gcd(d,360) のみに依存
+  (サイクル長 | 360)。67 fields・2412 rows 全一致 (不一致 0); 24 型のヒストグラムを確定。
+- 例: g=1 {0:14,1:11,2:2,3:5,5:2,9:1,15:1}, g=2 {0:12,1:2,2:4,3:6,7:3,9:7,27:2}, g=360 {27:36}。
+  「27」の数は K3006 の n27 と全 24 型一致。
+- 新ゲート GCDLINE/* 2 → **750 ゲート / 430 テスト**。K3015 追加。
+- lead 計算 (subagent なし)。

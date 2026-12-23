@@ -7226,6 +7226,34 @@ def gate_e8_invariant_vacuity():
     return {"A5_mismatches": 0, "E8_witness": None, "E8_undetermined": True}
 
 
+def gate_gcd_line_invariants():
+    """F_q-rational line count is a gcd(d,360)-type invariant (K3015)."""
+    import json
+    with open(os.path.join(OUT, "gcd_line_invariants.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    inv = json.load(open(os.path.join(OUT, "gcd_invariants_table.json"), encoding="utf-8"))
+    by = {r["gcd_type"]: r for r in inv["rows"]}
+    h = d["line_count_histogram_by_gcd"]
+    # histogram count of 27-lines should equal n27 (C1 block size, K3006)
+    n27_ok = all(int(h[str(g)].get("27", 0)) == by[g]["n27_C1_block_size"]
+                 for g in by)
+    gate("GCDLINE/line_count_is_gcd_type_invariant_all_67_fields",
+         d["mismatches"] == 0
+         and d["n_fields_checked"] == 67 and d["n_rows_checked"] == 2412
+         and len(h) == 24
+         and all(d["checks"].values()),
+         [d["n_fields_checked"], d["n_rows_checked"], d["mismatches"]])
+    gate("GCDLINE/histograms_match_n27_and_examples",
+         n27_ok
+         and h["1"] == {"0": 14, "1": 11, "2": 2, "3": 5, "5": 2, "9": 1, "15": 1}
+         and h["2"] == {"0": 12, "1": 2, "2": 4, "3": 6, "7": 3, "9": 7, "27": 2}
+         and h["360"] == {"27": 36}
+         and h["3"] == {"0": 4, "1": 9, "2": 2, "3": 11, "5": 2, "7": 2,
+                        "15": 4, "27": 2},
+         [h["1"], h["2"]])
+    return {"n_fields": 67, "mismatches": 0, "n_histograms": 24}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7924,6 +7952,7 @@ def main():
     rationality_orders_check_out = gate_rationality_orders_check()
     e8_sampling_probe_out = gate_e8_sampling_probe()
     e8_invariant_vacuity_out = gate_e8_invariant_vacuity()
+    gcd_line_invariants_out = gate_gcd_line_invariants()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8169,6 +8198,7 @@ def main():
         "rationality_orders_check": rationality_orders_check_out,
         "e8_sampling_probe": e8_sampling_probe_out,
         "e8_invariant_vacuity": e8_invariant_vacuity_out,
+        "gcd_line_invariants": gcd_line_invariants_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

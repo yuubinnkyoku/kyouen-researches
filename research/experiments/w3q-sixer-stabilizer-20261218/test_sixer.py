@@ -4471,6 +4471,32 @@ class E8VacuityTests(unittest.TestCase):
         self.assertIn("no evidence", d["retraction"])
 
 
+class GcdLineInvariantsTests(unittest.TestCase):
+    """F_q-rational line count is a gcd(d,360)-type invariant (K3015)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gcd_line_invariants.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_formula(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_fields_checked"], 67)
+        self.assertEqual(d["n_rows_checked"], 2412)
+        self.assertEqual(d["mismatches"], 0)
+
+    def test_histograms(self):
+        h = self.d["line_count_histogram_by_gcd"]
+        self.assertEqual(len(h), 24)
+        self.assertEqual(h["1"], {"0": 14, "1": 11, "2": 2, "3": 5, "5": 2,
+                                  "9": 1, "15": 1})
+        self.assertEqual(h["2"], {"0": 12, "1": 2, "2": 4, "3": 6, "7": 3,
+                                  "9": 7, "27": 2})
+        self.assertEqual(h["360"], {"27": 36})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
