@@ -2043,5 +2043,6 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   7-column basis も SNF 1⁵2²; 重複度行列は rank7, SNF 1⁷。
   rank mod2=5, mod3,5,7,11,13=7。
 - 新ゲート FINGERPRINT/* 3 → **854 ゲート / 531 テスト** (0 failed, OK)。
+- DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 - 残り: torsion (Z/2)² の由来, K3088 独立検証, torsion 解釈, g45/g20/40,
   F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

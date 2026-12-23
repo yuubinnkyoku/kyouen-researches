@@ -36,7 +36,16 @@ artifacts:
   note: "実行ログ: rank/SNF/relations/mult/ranks mod p/checks"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
   role: verifier
-  note: "FINGERPRINT/* ゲート (追加予定)"
+  note: "FINGERPRINT/* 3 ゲート (実装済み)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/verify_character_fingerprint_matrix.py
+  role: verifier
+  note: "DSH subagent fingerprint-verifier の独立再計算 script (sympy SNF/rank/nullspace)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_fingerprint_verify_results.json
+  role: verifier
+  note: "fingerprint-verifier の独立検証: verdict CONFIRM; all five claims & data checks true"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_fingerprint_verify_report.md
+  role: verifier
+  note: "fingerprint-verifier 最終レポート: CONFIRM; relation span=full nullspace; basis/unimodular; extra primes rank7"
 ---
 
 ## 設定
@@ -78,11 +87,19 @@ M の rank, 整数 Smith normal form (SNF), 列の間の整数関係、7-column 
 
 - ゲート `FINGERPRINT/*` (run.py)、テスト `CharacterFingerprintTests`。
 - `invariant_factors` / `rank_mod` は K3087 の pure Python 実装を import。
-- 独立 DSH subagent 再計算は未依頼 (lead の exact integer 計算; K3069/K3087 の
-  検証済みデータと整合)。
+- **独立 DSH subagent fingerprint-verifier が再計算** (`verify_character_fingerprint_matrix.py`,
+  `output/subagent_fingerprint_verify_results.json`,
+  `output/subagent_fingerprint_verify_report.md`): **CONFIRM — all five claims &
+  data checks true**。rank_Q=7 (sympy & Fraction; 7×7 minor det 6718464 witness),
+  SNF [1⁵,2²] (sympy + own SNF), nullity3 で 3 relations が full nullspace を span、
+  basis SNF 一致, nonbasis columns は integer combos, multiplicity matrix rank7 SNF1⁷,
+  distinct columns 8・duplicates {dsline=sixerline, flags=int}, rank mod extra primes
+  (up to 97) も 7; 3 relations は integer kernel の Z-basis (3×3 minors gcd1);
+  all 8 JSON checks recomputed true。
 
 ## 限界
 
 - 10 自然集合 (K3069) の fingerprint matrix のみ; 他の W(E6)-集合は含まない。
 - 3 relations が完全 (relation space dim3) は rank7 と rank(relation)=3 から。
+- 3 relations が integer kernel の Z-basis であることは verifier が 3×3 minors gcd=1 で確認。
 - torsion (Z/2)² の幾何的・表現論的解釈は未着手 (parity of fixed counts?).

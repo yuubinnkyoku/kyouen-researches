@@ -21,7 +21,10 @@ round 15 は 10 自然 W(E6)-集合の固定点数 π_S(C) を並べた **25×10
   p=3,5,7,11,13 で 7。
 - 10 個の既約指標が現れるが、10 個の permutation character の張る空間は 7 次元。
 - 検証: rank/SNF/relations/basis/multiplicity/ranks mod p — checks all True。
-- 独立 DSH subagent fingerprint-verifier に再計算を依頼 (結果追記予定)。
+- **DSH fingerprint-verifier: CONFIRM** (report/script/results を repo に保存):
+  rank7/SNF/nullspace/basis/multiplicity/checks を sympy + independent script で確認;
+  7×7 minor det 6718464; relations が full integer kernel の Z-basis;
+  distinct columns 8; duplicates {dsline=sixerline, flags=int}; extra primes rank7。
 
 ## 検証・数値
 

@@ -328,3 +328,4 @@ trace モーメントの文献照合、twist/H¹。
   dsline=sixerline)。7-column basis も SNF 1⁵2²; 重複度行列は rank7, SNF 1⁷。
   rank mod2=5, mod3/5/7/11/13=7。10 irreps が現れるが span は 7 次元。
 - 検証: **854 ゲート 0 失敗 / 531 テスト OK**; K3089 validation エラー 0。
+  DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。

@@ -308,4 +308,5 @@ K3087 addendum: modular ranks (2,3,5,7,11,13), P→DS all entries even。
 | [K3089](../knowledge/items/K3089-character-fingerprint-matrix-snf.md) | computation | computed | **25×10 fixed-point fingerprint matrix**: rank7, SNF [1⁵,2²], torsion (Z/2)²; 3 relations pairs=int+skew, flags=int, dsline=sixerline; basis SNF same; multiplicity matrix rank7 SNF1⁷ |
 
 新ゲート `FINGERPRINT/*` (3) → **854 ゲート 0 失敗 / 531 テスト OK**。
+DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 詳細ログ `2026-12-24-character-fingerprint-matrix.md`。
