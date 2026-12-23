@@ -83,3 +83,10 @@ K3003–K3007 の全 core JSON と独立検証 JSON を 1 本のスクリプト�
 
 - ゲート `AUDIT/*` 2 個、テスト TowerAuditTests 2 個; checks 16 個 all True。
 - 独立検証は既存の 6 つの verify-* JSON を再利用 (新規 subagent は今回なし)。
+
+
+## 追記 (round 60, K3009): Q5 への部分回答
+
+- gcd(d,exp) 依存性 = rationality。小群テストで S_n, W(B_2..4), W(D_4) は成立、
+  A_n と D_5 (=W(I_2(5)), Weyl 群), D_7..D_12 は不成立 (反例あり)。
+  「Weyl 群だから成り立つ」は偽。残り: W(E7), W(E8), W(F4), W(H_3) 等の判定。

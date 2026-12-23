@@ -7024,6 +7024,63 @@ def gate_tower_audit():
     return {"n_types": 24, "n_covers": 46, "all_verify_agree": True}
 
 
+def gate_gcd_dependence_probe():
+    """Probe of gcd(d, exp)-dependence = rationality for small groups (K3009)."""
+    import json
+    with open(os.path.join(OUT, "gcd_dependence_probe.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    by = {r["name"]: r for r in d["results"]}
+    gate("GCDPROBE/rationality_criterion_and_small_group_results",
+         d["W_E6_rational"] is True
+         and len(d["results"]) == 23
+         and all(ch.values())
+         and by["S6"]["rational"] is True
+         and by["A3"]["rational"] is False
+         and by["A5"]["rational"] is False
+         and by["D3"]["rational"] is True and by["D6"]["rational"] is True
+         and by["D5"]["rational"] is False
+         and by["W(B4)"]["rational"] is True
+         and by["W(D4)"]["rational"] is True,
+         [len(d["results"]), ch["symmetric_2_to_6_rational"]])
+    gate("GCDPROBE/counterexamples_D5_I2_5_weyl_and_alternating_groups",
+         ch["dihedral_rational_3_4_6"] is True
+         and ch["dihedral_nonrational_5_7_to_12"] is True
+         and ch["W_B2_B3_B4_rational"] is True
+         and ch["W_D4_rational"] is True
+         and ch["D5_is_Weyl_I2_5_nonrational"] is True
+         and by["D5"]["rational"] is False,
+         [by["D5"]["rational"], by["W(B4)"]["rational"]])
+    return {"n_groups": 23, "W_E6_rational": True,
+            "D5_nonrational": True}
+
+
+def gate_verify_gcd_dependence_probe():
+    """Lead-agent cross-check of the rationality probe (verify_gcd_dependence_probe.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_gcd_dependence_probe.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("VERIFYGCDPROBE/lead_cross_check_agrees_9_checks",
+         d["verdict"] == "agree" and d["all_checks_pass"] is True
+         and d["n_checks"] == 9 and len(ch) == 9
+         and all(ch.values()),
+         [d["n_checks"], d["verdict"]])
+    gate("VERIFYGCDPROBE/verdicts_and_D5_counterexample_confirmed",
+         ch["all_23_verdicts_match_recomputation"] is True
+         and ch["D5_r_vs_r2_different_classes"] is True
+         and ch["D_n_rational_iff_n_in_3_4_6"] is True
+         and ch["W_B2_B3_B4_rational"] is True
+         and ch["W_D4_rational"] is True
+         and ch["A_n_all_nonrational"] is True
+         and ch["S_n_all_rational"] is True,
+         [ch["all_23_verdicts_match_recomputation"],
+          ch["D5_r_vs_r2_different_classes"]])
+    return {"n_checks": 9, "verdict": "agree",
+            "note": "lead cross-check; subagent verifyprobe* failed with PI_AI_ERROR"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7714,6 +7771,8 @@ def main():
     gcd_map_monoid_out = gate_gcd_map_monoid()
     verifymonoid_out = gate_verify_gcd_map_monoid()
     tower_audit_out = gate_tower_audit()
+    gcd_dependence_probe_out = gate_gcd_dependence_probe()
+    verifyprobe_out = gate_verify_gcd_dependence_probe()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -7951,6 +8010,8 @@ def main():
         "gcd_map_monoid": gcd_map_monoid_out,
         "verify_gcd_map_monoid": verifymonoid_out,
         "tower_audit": tower_audit_out,
+        "gcd_dependence_probe": gcd_dependence_probe_out,
+        "verify_gcd_dependence_probe": verifyprobe_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

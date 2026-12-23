@@ -10259,10 +10259,47 @@
    ],
    "gate": "AUDIT/recomputed_block_counts_n27_aut_from_maps",
    "ok": true
+  },
+  {
+   "detail": [
+    23,
+    true
+   ],
+   "gate": "GCDPROBE/rationality_criterion_and_small_group_results",
+   "ok": true
+  },
+  {
+   "detail": [
+    false,
+    true
+   ],
+   "gate": "GCDPROBE/counterexamples_D5_I2_5_weyl_and_alternating_groups",
+   "ok": true
+  },
+  {
+   "detail": [
+    9,
+    "agree"
+   ],
+   "gate": "VERIFYGCDPROBE/lead_cross_check_agrees_9_checks",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "VERIFYGCDPROBE/verdicts_and_D5_counterexample_confirmed",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 734,
+ "gates_total": 738,
+ "gcd_dependence_probe": {
+  "D5_nonrational": true,
+  "W_E6_rational": true,
+  "n_groups": 23
+ },
  "gcd_invariants_table": {
   "n_even": 18,
   "n_odd": 6,
@@ -13089,6 +13126,11 @@
   "n_checks": 102,
   "n_f18446744073709551616": 6,
   "n_f9223372036854775808": 11
+ },
+ "verify_gcd_dependence_probe": {
+  "n_checks": 9,
+  "note": "lead cross-check; subagent verifyprobe* failed with PI_AI_ERROR",
+  "verdict": "agree"
  },
  "verify_gcd_invariants_table": {
   "n_checks": 36,

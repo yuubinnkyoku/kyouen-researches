@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (734 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (416 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (738 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (418 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1323,3 +1323,17 @@ uv run --locked python -m unittest test_sixer   # テスト (416 個, ~35 秒)
    gcd(d,exp) 依存性の一般化)。
 - `__pycache__` 1.25 MB 削除。新ゲート AUDIT/* 2 → **734 ゲート / 416 テスト**。
 - 今回の新規 subagent なし (既存 verify-* 6 個を監査で再利用)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 60): gcd(d,exp) 依存性 = rationality の小群プローブ (K3009)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-gcd-dependence-probe.md`。
+
+- criterion: class(g^d) が gcd(d,|g|) のみに依存 ⇔ G が rational (gcd(m,|g|)=1 ⇒ g^m~g)。
+- 小群全数テスト (23 群): S_2..S_6, W(B_2..4), W(D_4) rational;
+  A_3..A_6, D_5, D_7..D_12 非 rational; D_3,D_4,D_6 rational。
+  **D_5 = W(I_2(5)) は Weyl 群でも反例** → W(E6) の gcd 依存性は一般 Weyl 群へ自動拡張されない。
+- 新ゲート GCDPROBE/* 2 → **736 ゲート / 418 テスト**。K3009 追加。
+- 残る問い: W(E7), W(E8), W(F4), W(H_3) 等の判定; 他クラス Aut; bounds; twist。

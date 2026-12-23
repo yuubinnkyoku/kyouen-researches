@@ -1,0 +1,255 @@
+{
+ "W_E6_note": "K3003: verified for d=0..720 on all represented classes; K3005 verifier: also all 25 classes from raw enumeration",
+ "W_E6_rational": true,
+ "checks": {
+  "D5_is_Weyl_I2_5_nonrational": true,
+  "W_B2_B3_B4_rational": true,
+  "W_D4_rational": true,
+  "dihedral_nonrational_5_7_to_12": true,
+  "dihedral_rational_3_4_6": true,
+  "symmetric_2_to_6_rational": true
+ },
+ "criterion": "class(g^d) depends only on gcd(d, |g|) for all g iff G is rational (g^m ~ g for all gcd(m,|g|)=1)",
+ "results": [
+  {
+   "counterexample": null,
+   "exponent": 2,
+   "kind": "symmetric",
+   "n_classes": 2,
+   "name": "S2",
+   "order": 2,
+   "rational": true
+  },
+  {
+   "counterexample": null,
+   "exponent": 6,
+   "kind": "symmetric",
+   "n_classes": 3,
+   "name": "S3",
+   "order": 6,
+   "rational": true
+  },
+  {
+   "counterexample": null,
+   "exponent": 12,
+   "kind": "symmetric",
+   "n_classes": 5,
+   "name": "S4",
+   "order": 24,
+   "rational": true
+  },
+  {
+   "counterexample": null,
+   "exponent": 60,
+   "kind": "symmetric",
+   "n_classes": 7,
+   "name": "S5",
+   "order": 120,
+   "rational": true
+  },
+  {
+   "counterexample": null,
+   "exponent": 60,
+   "kind": "symmetric",
+   "n_classes": 11,
+   "name": "S6",
+   "order": 720,
+   "rational": true
+  },
+  {
+   "counterexample": {
+    "m": 2,
+    "order": 3
+   },
+   "exponent": 3,
+   "kind": "alternating",
+   "n_classes": 3,
+   "name": "A3",
+   "order": 3,
+   "rational": false
+  },
+  {
+   "counterexample": {
+    "m": 2,
+    "order": 3
+   },
+   "exponent": 6,
+   "kind": "alternating",
+   "n_classes": 4,
+   "name": "A4",
+   "order": 12,
+   "rational": false
+  },
+  {
+   "counterexample": {
+    "m": 2,
+    "order": 5
+   },
+   "exponent": 30,
+   "kind": "alternating",
+   "n_classes": 5,
+   "name": "A5",
+   "order": 60,
+   "rational": false
+  },
+  {
+   "counterexample": {
+    "m": 2,
+    "order": 5
+   },
+   "exponent": 60,
+   "kind": "alternating",
+   "n_classes": 7,
+   "name": "A6",
+   "order": 360,
+   "rational": false
+  },
+  {
+   "counterexample": null,
+   "exponent": 6,
+   "kind": "dihedral",
+   "n_classes": 3,
+   "name": "D3",
+   "order": 6,
+   "rational": true
+  },
+  {
+   "counterexample": null,
+   "exponent": 4,
+   "kind": "dihedral",
+   "n_classes": 5,
+   "name": "D4",
+   "order": 8,
+   "rational": true
+  },
+  {
+   "counterexample": {
+    "m": 2,
+    "order": 5
+   },
+   "exponent": 10,
+   "kind": "dihedral",
+   "n_classes": 4,
+   "name": "D5",
+   "order": 10,
+   "rational": false
+  },
+  {
+   "counterexample": null,
+   "exponent": 6,
+   "kind": "dihedral",
+   "n_classes": 6,
+   "name": "D6",
+   "order": 12,
+   "rational": true
+  },
+  {
+   "counterexample": {
+    "m": 2,
+    "order": 7
+   },
+   "exponent": 14,
+   "kind": "dihedral",
+   "n_classes": 5,
+   "name": "D7",
+   "order": 14,
+   "rational": false
+  },
+  {
+   "counterexample": {
+    "m": 3,
+    "order": 8
+   },
+   "exponent": 8,
+   "kind": "dihedral",
+   "n_classes": 7,
+   "name": "D8",
+   "order": 16,
+   "rational": false
+  },
+  {
+   "counterexample": {
+    "m": 2,
+    "order": 9
+   },
+   "exponent": 18,
+   "kind": "dihedral",
+   "n_classes": 6,
+   "name": "D9",
+   "order": 18,
+   "rational": false
+  },
+  {
+   "counterexample": {
+    "m": 3,
+    "order": 10
+   },
+   "exponent": 10,
+   "kind": "dihedral",
+   "n_classes": 8,
+   "name": "D10",
+   "order": 20,
+   "rational": false
+  },
+  {
+   "counterexample": {
+    "m": 2,
+    "order": 11
+   },
+   "exponent": 22,
+   "kind": "dihedral",
+   "n_classes": 7,
+   "name": "D11",
+   "order": 22,
+   "rational": false
+  },
+  {
+   "counterexample": {
+    "m": 5,
+    "order": 12
+   },
+   "exponent": 12,
+   "kind": "dihedral",
+   "n_classes": 9,
+   "name": "D12",
+   "order": 24,
+   "rational": false
+  },
+  {
+   "counterexample": null,
+   "exponent": 4,
+   "kind": "hyperoctahedral",
+   "n_classes": 5,
+   "name": "W(B2)",
+   "order": 8,
+   "rational": true
+  },
+  {
+   "counterexample": null,
+   "exponent": 12,
+   "kind": "hyperoctahedral",
+   "n_classes": 10,
+   "name": "W(B3)",
+   "order": 48,
+   "rational": true
+  },
+  {
+   "counterexample": null,
+   "exponent": 24,
+   "kind": "hyperoctahedral",
+   "n_classes": 20,
+   "name": "W(B4)",
+   "order": 384,
+   "rational": true
+  },
+  {
+   "counterexample": null,
+   "exponent": 12,
+   "kind": "even signed",
+   "n_classes": 13,
+   "name": "W(D4)",
+   "order": 192,
+   "rational": true
+  }
+ ]
+}

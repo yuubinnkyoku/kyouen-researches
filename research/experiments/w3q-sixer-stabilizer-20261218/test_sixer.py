@@ -4307,6 +4307,32 @@ class TowerAuditTests(unittest.TestCase):
                           "aut_propagation": 12})
 
 
+class GcdDependenceProbeTests(unittest.TestCase):
+    """Probe: gcd-dependence = rationality for small groups (K3009)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gcd_dependence_probe.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_criterion(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["W_E6_rational"])
+        self.assertEqual(len(d["results"]), 23)
+
+    def test_small_groups(self):
+        by = {r["name"]: r for r in self.d["results"]}
+        self.assertTrue(by["S6"]["rational"])
+        self.assertFalse(by["A5"]["rational"])
+        self.assertTrue(by["D3"]["rational"])
+        self.assertTrue(by["D6"]["rational"])
+        self.assertFalse(by["D5"]["rational"])
+        self.assertTrue(by["W(B4)"]["rational"])
+        self.assertTrue(by["W(D4)"]["rational"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
