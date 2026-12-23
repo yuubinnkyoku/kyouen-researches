@@ -5718,6 +5718,58 @@ class ConfigPointDistributionsTests(unittest.TestCase):
                             0.003)
 
 
+class IncidenceOperatorsTests(unittest.TestCase):
+    """Incidence operator ranks and integer spectra (K3086)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "incidence_operators.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_spectra(self):
+        d = self.d
+        r = d["results"]
+        self.assertTrue(all(d["checks"].values()))
+        exp = {
+            "L->P": [[15, 1], [6, 20]], "L->DS": [[192, 1], [12, 20]],
+            "S->L": [[96, 1], [36, 6], [6, 20]],
+            "S->P": [[1440, 1], [36, 20]],
+            "P->DS": [[2880, 1], [72, 20]],
+            "I135->P": [[3, 45]],
+            "F135->P": [[75, 1], [30, 20]],
+            "F135->L": [[5, 27]],
+            "SF432->P": [[240, 1], [96, 20]],
+            "SF432->L": [[16, 27]],
+            "SF432->S": [[6, 72]],
+        }
+        for k, v in exp.items():
+            self.assertEqual(r[k]["spectrum_MtM"], v)
+            self.assertTrue(r[k]["spectrum_verified"])
+        self.assertEqual(r["L->P"]["rank"], 21)
+        self.assertEqual(r["S->L"]["rank"], 27)
+        self.assertEqual(r["I135->P"]["rank"], 45)
+        self.assertEqual(r["SF432->S"]["rank"], 72)
+
+    def test_image_kernel_interpretation(self):
+        it = self.d["character_interprets"]
+        for k in ("L->P", "L->DS", "S->P", "P->DS", "F135->P", "SF432->P"):
+            self.assertEqual(it[k]["image"], [[1, 1, 1], [11, 20, 1]])
+        self.assertEqual(it["L->P"]["kernel_source"], [[3, 6, 1]])
+        self.assertEqual(it["L->P"]["kernel_target"], [[13, 24, 1]])
+        self.assertTrue(all(v["dims_ok"] for v in it.values()))
+
+    def test_full_rank_and_scalar(self):
+        r = self.d["results"]
+        it = self.d["character_interprets"]
+        self.assertEqual(it["S->L"]["image"],
+                         [[1, 1, 1], [3, 6, 1], [11, 20, 1]])
+        self.assertEqual(r["I135->P"]["verification"], "M^T M = 3 I_45")
+        self.assertEqual(r["F135->L"]["spectrum_MtM"], [[5, 27]])
+        self.assertEqual(r["SF432->L"]["spectrum_MtM"], [[16, 27]])
+        self.assertEqual(r["SF432->S"]["spectrum_MtM"], [[6, 72]])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

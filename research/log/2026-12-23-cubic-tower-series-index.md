@@ -262,3 +262,14 @@ DSH adams-verifier: CONFIRMED (all seven claims, 0 mismatch; 12 A_eA_d pairs; 11
 新ゲート `CFGDIST/*` (3) → **841 ゲート 0 失敗 / 518 テスト OK**。
 DSH dist-verifier: PASS (all eight items; 2352 probs nonnegative; 240 TV; 1212/1212 leaves)。
 詳細ログ `2026-12-24-configuration-point-distributions.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 12 / 丸 342–344): incidence operators の rank と spectrum
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3086](../knowledge/items/K3086-incidence-operators-spectra.md) | computation | computed | **incidence operators の rank と整数 spectrum**: 11 maps; rank21 は image=1⊕χ20 (L→P 15¹,6²⁰; L→DS 192¹,12²⁰; S→P 1440¹,36²⁰; P→DS 2880¹,72²⁰; F135→P 75¹,30²⁰; SF432→P 240¹,96²⁰); S→L 96¹,36⁶,6²⁰; scalar maps 3⁴⁵,5²⁷,16²⁷,6⁷² |
+
+新ゲート `INCID/*` (3) → **844 ゲート 0 失敗 / 521 テスト OK**。
+詳細ログ `2026-12-24-incidence-operators-spectra.md`。

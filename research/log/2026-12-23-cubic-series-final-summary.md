@@ -273,3 +273,17 @@ trace モーメントの文献照合、twist/H¹。
 - DSH dist-verifier: PASS — all eight items; 2352 probs nonnegative; 240/240 sums;
   240 TV, 40 Haar + 40 q2 moments; 1212/1212 leaf values; symmetry exact。
 - 検証: **841 ゲート 0 失敗 / 518 テスト OK**; K3085 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 12 / 丸 342–344): incidence operators の rank と整数 spectrum
+
+詳細: `research/log/2026-12-24-incidence-operators-spectra.md`。
+
+- K3086: 11 個の W-同変 incidence/overlap 演算子について rank と A=M^TM の
+  整数スペクトルを trace powers で検証。
+  **rank21 maps は image = 1 ⊕ χ20**: L→P 15¹,6²⁰; L→DS 192¹,12²⁰;
+  S→P overlap 1440¹,36²⁰; P→DS overlap 2880¹,72²⁰; F135→P 75¹,30²⁰;
+  SF432→P 240¹,96²⁰。S→L 96¹,36⁶,6²⁰ (full27); I135→P 3⁴⁵;
+  F135→L 5²⁷; SF432→L 16²⁷; SF432→S 6⁷²。
+- 検証: **844 ゲート 0 失敗 / 521 テスト OK**; K3086 validation エラー 0。

@@ -8490,6 +8490,56 @@ def gate_config_point_distributions():
             "max_tv_q2": "ds36 901/5184"}
 
 
+def gate_incidence_operators():
+    """Incidence operators between natural W(E6)-sets: ranks and spectra (K3086)."""
+    import json
+    with open(os.path.join(OUT, "incidence_operators.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    r = d["results"]
+    ch = d["checks"]
+    it = d["character_interprets"]
+    exp = {
+        "L->P": [[15, 1], [6, 20]], "L->DS": [[192, 1], [12, 20]],
+        "S->L": [[96, 1], [36, 6], [6, 20]],
+        "S->P": [[1440, 1], [36, 20]],
+        "P->DS": [[2880, 1], [72, 20]],
+        "I135->P": [[3, 45]],
+        "F135->P": [[75, 1], [30, 20]],
+        "F135->L": [[5, 27]],
+        "SF432->P": [[240, 1], [96, 20]],
+        "SF432->L": [[16, 27]],
+        "SF432->S": [[6, 72]],
+    }
+    gate("INCID/11_spectra_rank21_and_scalar_maps",
+         all(ch.values())
+         and all(r[k]["spectrum_MtM"] == v and r[k]["spectrum_verified"]
+                 and r[k]["row_sums_constant"] for k, v in exp.items())
+         and r["L->P"]["rank"] == 21 and r["L->P"]["kernel_dim_domain"] == 6
+         and r["L->P"]["cokernel_dim_target"] == 24
+         and r["S->L"]["rank"] == 27 and r["S->L"]["cokernel_dim_target"] == 0
+         and r["I135->P"]["rank"] == 45 and r["SF432->S"]["rank"] == 72
+         and r["I135->P"]["verification"] == "M^T M = 3 I_45",
+         [len(exp), r["L->P"]["rank"], r["S->L"]["spectrum_MtM"]])
+    gate("INCID/rank21_image_trivial_chi20_kernels",
+         all(it[k]["image"] == [[1, 1, 1], [11, 20, 1]]
+             for k in ("L->P", "L->DS", "S->P", "P->DS", "F135->P", "SF432->P"))
+         and it["L->P"]["kernel_source"] == [[3, 6, 1]]
+         and it["L->P"]["kernel_target"] == [[13, 24, 1]]
+         and it["L->DS"]["kernel_target"] == [[8, 15, 1]]
+         and it["P->DS"]["kernel_source"] == [[13, 24, 1]]
+         and all(v["dims_ok"] for v in it.values()),
+         [it["L->P"], it["L->DS"]])
+    gate("INCID/full_rank_SL_and_scalar_maps",
+         it["S->L"]["image"] == [[1, 1, 1], [3, 6, 1], [11, 20, 1]]
+         and it["I135->P"]["image"] == [[1, 1, 1], [11, 20, 1], [13, 24, 1]]
+         and r["F135->L"]["spectrum_MtM"] == [[5, 27]]
+         and r["SF432->L"]["spectrum_MtM"] == [[16, 27]]
+         and r["SF432->S"]["spectrum_MtM"] == [[6, 72]]
+         and r["I135->P"]["spectrum_MtM"] == [[3, 45]],
+         [it["S->L"]["kernel_source"], it["I135->P"]["kernel_source"]])
+    return {"maps": 11, "rank21": 6, "full_rank": 5}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9226,6 +9276,7 @@ def main():
     adams_power_map_out = gate_adams_power_map()
     gcd_divisor_base_change_out = gate_gcd_divisor_base_change()
     config_point_distributions_out = gate_config_point_distributions()
+    incidence_operators_out = gate_incidence_operators()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9509,6 +9560,7 @@ def main():
         "adams_power_map": adams_power_map_out,
         "gcd_divisor_base_change": gcd_divisor_base_change_out,
         "config_point_distributions": config_point_distributions_out,
+        "incidence_operators": incidence_operators_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -11992,10 +11992,131 @@
    ],
    "gate": "CFGDIST/symmetry_flags_int_sixerline_dsline_and_q2_census",
    "ok": true
+  },
+  {
+   "detail": [
+    11,
+    21,
+    [
+     [
+      96,
+      1
+     ],
+     [
+      36,
+      6
+     ],
+     [
+      6,
+      20
+     ]
+    ]
+   ],
+   "gate": "INCID/11_spectra_rank21_and_scalar_maps",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "dims_ok": true,
+     "image": [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       11,
+       20,
+       1
+      ]
+     ],
+     "kernel_source": [
+      [
+       3,
+       6,
+       1
+      ]
+     ],
+     "kernel_target": [
+      [
+       13,
+       24,
+       1
+      ]
+     ]
+    },
+    {
+     "dims_ok": true,
+     "image": [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       11,
+       20,
+       1
+      ]
+     ],
+     "kernel_source": [
+      [
+       3,
+       6,
+       1
+      ]
+     ],
+     "kernel_target": [
+      [
+       8,
+       15,
+       1
+      ]
+     ]
+    }
+   ],
+   "gate": "INCID/rank21_image_trivial_chi20_kernels",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      8,
+      15,
+      1
+     ],
+     [
+      15,
+      30,
+      1
+     ]
+    ],
+    [
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      20,
+      64,
+      1
+     ]
+    ]
+   ],
+   "gate": "INCID/full_rank_SL_and_scalar_maps",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 841,
+ "gates_total": 844,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13222,6 +13343,11 @@
    "planes": 45,
    "sixers": 72
   }
+ },
+ "incidence_operators": {
+  "full_rank": 5,
+  "maps": 11,
+  "rank21": 6
  },
  "inconsistent_levels": {
   "first_level": {

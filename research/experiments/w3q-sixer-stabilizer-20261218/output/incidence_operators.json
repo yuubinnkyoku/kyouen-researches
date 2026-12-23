@@ -1,0 +1,735 @@
+{
+ "character_interprets": {
+  "F135->L": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     11,
+     20,
+     1
+    ],
+    [
+     13,
+     24,
+     1
+    ],
+    [
+     20,
+     64,
+     1
+    ]
+   ],
+   "kernel_target": []
+  },
+  "F135->P": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ],
+    [
+     13,
+     24,
+     1
+    ],
+    [
+     20,
+     64,
+     1
+    ]
+   ],
+   "kernel_target": [
+    [
+     13,
+     24,
+     1
+    ]
+   ]
+  },
+  "I135->P": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ],
+    [
+     13,
+     24,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ],
+    [
+     20,
+     64,
+     1
+    ]
+   ],
+   "kernel_target": []
+  },
+  "L->DS": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     3,
+     6,
+     1
+    ]
+   ],
+   "kernel_target": [
+    [
+     8,
+     15,
+     1
+    ]
+   ]
+  },
+  "L->P": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     3,
+     6,
+     1
+    ]
+   ],
+   "kernel_target": [
+    [
+     13,
+     24,
+     1
+    ]
+   ]
+  },
+  "P->DS": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     13,
+     24,
+     1
+    ]
+   ],
+   "kernel_target": [
+    [
+     8,
+     15,
+     1
+    ]
+   ]
+  },
+  "S->L": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     8,
+     15,
+     1
+    ],
+    [
+     15,
+     30,
+     1
+    ]
+   ],
+   "kernel_target": []
+  },
+  "S->P": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     8,
+     15,
+     1
+    ],
+    [
+     15,
+     30,
+     1
+    ]
+   ],
+   "kernel_target": [
+    [
+     13,
+     24,
+     1
+    ]
+   ]
+  },
+  "SF432->L": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     6,
+     15,
+     1
+    ],
+    [
+     8,
+     15,
+     1
+    ],
+    [
+     11,
+     20,
+     2
+    ],
+    [
+     15,
+     30,
+     2
+    ],
+    [
+     17,
+     60,
+     1
+    ],
+    [
+     20,
+     64,
+     2
+    ],
+    [
+     23,
+     81,
+     1
+    ]
+   ],
+   "kernel_target": []
+  },
+  "SF432->P": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     3,
+     6,
+     2
+    ],
+    [
+     6,
+     15,
+     1
+    ],
+    [
+     8,
+     15,
+     1
+    ],
+    [
+     11,
+     20,
+     2
+    ],
+    [
+     15,
+     30,
+     2
+    ],
+    [
+     17,
+     60,
+     1
+    ],
+    [
+     20,
+     64,
+     2
+    ],
+    [
+     23,
+     81,
+     1
+    ]
+   ],
+   "kernel_target": [
+    [
+     13,
+     24,
+     1
+    ]
+   ]
+  },
+  "SF432->S": {
+   "dims_ok": true,
+   "image": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     8,
+     15,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ],
+    [
+     15,
+     30,
+     1
+    ]
+   ],
+   "kernel_source": [
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     6,
+     15,
+     1
+    ],
+    [
+     11,
+     20,
+     2
+    ],
+    [
+     15,
+     30,
+     1
+    ],
+    [
+     17,
+     60,
+     1
+    ],
+    [
+     20,
+     64,
+     2
+    ],
+    [
+     23,
+     81,
+     1
+    ]
+   ],
+   "kernel_target": []
+  }
+ },
+ "checks": {
+  "F135->L_image_kernel_dims": true,
+  "F135->L_row_sums_constant": true,
+  "F135->L_spectrum": true,
+  "F135->P_image_kernel_dims": true,
+  "F135->P_row_sums_constant": true,
+  "F135->P_spectrum": true,
+  "I135->P_image_kernel_dims": true,
+  "I135->P_row_sums_constant": true,
+  "I135->P_spectrum": true,
+  "L->DS_image_kernel_dims": true,
+  "L->DS_row_sums_constant": true,
+  "L->DS_spectrum": true,
+  "L->P_image_kernel_dims": true,
+  "L->P_row_sums_constant": true,
+  "L->P_spectrum": true,
+  "P->DS_image_kernel_dims": true,
+  "P->DS_row_sums_constant": true,
+  "P->DS_spectrum": true,
+  "S->L_image_kernel_dims": true,
+  "S->L_row_sums_constant": true,
+  "S->L_spectrum": true,
+  "S->P_image_kernel_dims": true,
+  "S->P_row_sums_constant": true,
+  "S->P_spectrum": true,
+  "SF432->L_image_kernel_dims": true,
+  "SF432->L_row_sums_constant": true,
+  "SF432->L_spectrum": true,
+  "SF432->P_image_kernel_dims": true,
+  "SF432->P_row_sums_constant": true,
+  "SF432->P_spectrum": true,
+  "SF432->S_image_kernel_dims": true,
+  "SF432->S_row_sums_constant": true,
+  "SF432->S_spectrum": true
+ },
+ "results": {
+  "F135->L": {
+   "cokernel_dim_target": 0,
+   "domain": 135,
+   "kernel_dim_domain": 108,
+   "rank": 27,
+   "row_sum": 1,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     5,
+     27
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 27,
+   "verification": "M^T M = 5 I_27"
+  },
+  "F135->P": {
+   "cokernel_dim_target": 24,
+   "domain": 135,
+   "kernel_dim_domain": 114,
+   "rank": 21,
+   "row_sum": 5,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     75,
+     1
+    ],
+    [
+     30,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "tr((M^T M)^k) k=1..45 match spectrum"
+  },
+  "I135->P": {
+   "cokernel_dim_target": 0,
+   "domain": 135,
+   "kernel_dim_domain": 90,
+   "rank": 45,
+   "row_sum": 1,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     3,
+     45
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "M^T M = 3 I_45"
+  },
+  "L->DS": {
+   "cokernel_dim_target": 15,
+   "domain": 27,
+   "kernel_dim_domain": 6,
+   "rank": 21,
+   "row_sum": 16,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     192,
+     1
+    ],
+    [
+     12,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 36,
+   "verification": "tr((M^T M)^k) k=1..36 match spectrum"
+  },
+  "L->P": {
+   "cokernel_dim_target": 24,
+   "domain": 27,
+   "kernel_dim_domain": 6,
+   "rank": 21,
+   "row_sum": 5,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     15,
+     1
+    ],
+    [
+     6,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "tr((M^T M)^k) k=1..45 match spectrum"
+  },
+  "P->DS": {
+   "cokernel_dim_target": 15,
+   "domain": 45,
+   "kernel_dim_domain": 24,
+   "rank": 21,
+   "row_sum": 48,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     2880,
+     1
+    ],
+    [
+     72,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 36,
+   "verification": "tr((M^T M)^k) k=1..36 match spectrum"
+  },
+  "S->L": {
+   "cokernel_dim_target": 0,
+   "domain": 72,
+   "kernel_dim_domain": 45,
+   "rank": 27,
+   "row_sum": 6,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     96,
+     1
+    ],
+    [
+     36,
+     6
+    ],
+    [
+     6,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 27,
+   "verification": "tr((M^T M)^k) k=1..27 match spectrum"
+  },
+  "S->P": {
+   "cokernel_dim_target": 24,
+   "domain": 72,
+   "kernel_dim_domain": 51,
+   "rank": 21,
+   "row_sum": 30,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     1440,
+     1
+    ],
+    [
+     36,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "tr((M^T M)^k) k=1..45 match spectrum"
+  },
+  "SF432->L": {
+   "cokernel_dim_target": 0,
+   "domain": 432,
+   "kernel_dim_domain": 405,
+   "rank": 27,
+   "row_sum": 1,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     16,
+     27
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 27,
+   "verification": "M^T M = 16 I_27"
+  },
+  "SF432->P": {
+   "cokernel_dim_target": 24,
+   "domain": 432,
+   "kernel_dim_domain": 411,
+   "rank": 21,
+   "row_sum": 5,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     240,
+     1
+    ],
+    [
+     96,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "tr((M^T M)^k) k=1..45 match spectrum"
+  },
+  "SF432->S": {
+   "cokernel_dim_target": 0,
+   "domain": 432,
+   "kernel_dim_domain": 360,
+   "rank": 72,
+   "row_sum": 1,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     6,
+     72
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 72,
+   "verification": "M^T M = 6 I_72"
+  }
+ },
+ "title": "Incidence operators between natural W(E6)-sets: ranks and integer singular spectra"
+}

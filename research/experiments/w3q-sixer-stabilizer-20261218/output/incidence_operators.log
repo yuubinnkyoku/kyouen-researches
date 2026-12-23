@@ -1,0 +1,12 @@
+L->P        27-> 45 rank 21 spec [(15, 1), (6, 20)]           rowsum 5
+L->DS       27-> 36 rank 21 spec [(192, 1), (12, 20)]         rowsum 16
+S->L        72-> 27 rank 27 spec [(96, 1), (36, 6), (6, 20)]  rowsum 6
+S->P        72-> 45 rank 21 spec [(1440, 1), (36, 20)]        rowsum 30
+P->DS       45-> 36 rank 21 spec [(2880, 1), (72, 20)]        rowsum 48
+I135->P    135-> 45 rank 45 spec [(3, 45)]                    rowsum 1
+F135->P    135-> 45 rank 21 spec [(75, 1), (30, 20)]          rowsum 5
+F135->L    135-> 27 rank 27 spec [(5, 27)]                    rowsum 1
+SF432->P   432-> 45 rank 21 spec [(240, 1), (96, 20)]         rowsum 5
+SF432->L   432-> 27 rank 27 spec [(16, 27)]                   rowsum 1
+SF432->S   432-> 72 rank 72 spec [(6, 72)]                    rowsum 1
+checks: {'L->P_spectrum': True, 'L->P_row_sums_constant': True, 'L->DS_spectrum': True, 'L->DS_row_sums_constant': True, 'S->L_spectrum': True, 'S->L_row_sums_constant': True, 'S->P_spectrum': True, 'S->P_row_sums_constant': True, 'P->DS_spectrum': True, 'P->DS_row_sums_constant': True, 'I135->P_spectrum': True, 'I135->P_row_sums_constant': True, 'F135->P_spectrum': True, 'F135->P_row_sums_constant': True, 'F135->L_spectrum': True, 'F135->L_row_sums_constant': True, 'SF432->P_spectrum': True, 'SF432->P_row_sums_constant': True, 'SF432->L_spectrum': True, 'SF432->L_row_sums_constant': True, 'SF432->S_spectrum': True, 'SF432->S_row_sums_constant': True, 'L->P_image_kernel_dims': True, 'L->DS_image_kernel_dims': True, 'S->P_image_kernel_dims': True, 'P->DS_image_kernel_dims': True, 'F135->P_image_kernel_dims': True, 'SF432->P_image_kernel_dims': True, 'S->L_image_kernel_dims': True, 'F135->L_image_kernel_dims': True, 'SF432->L_image_kernel_dims': True, 'SF432->S_image_kernel_dims': True, 'I135->P_image_kernel_dims': True}
