@@ -18,7 +18,7 @@ terminal key published by the 9244 battery closure (1219z,
 STOP_AT_WIN terminal 2/62, commits 9a3424f27c / 36ccfd0e47 /
 eb23555cc0):
 
-- **321506** â WIN(1) @15M (gate 13,556,779 / third A30/B30 @30M
+- **321506** — WIN(1) @15M (gate 13,556,779 / third A30/B30 @30M
   16,032,224); dual-service 9244+13811. Per the 1219z closure commit
   this is the first WIN witness for the class 9244 and the second
   cross-battery WIN witness row for the class 13811 (after 221274 in
@@ -52,7 +52,7 @@ exactly):
 - legal probe: field-exact vs the published legal-321506.txt
   (third,321506,5,-1,90,... runlimit:cap), legalDerived 90 ==
   expected 90 (wall_s excluded, lane convention).
-- k18cal brackets: START (13:20:06Z) and END both PASS â gate
+- k18cal brackets: START (13:20:06Z) and END both PASS — gate
   pp1/pp2 node-exact 2,794,769 result=2 on each bracket (4 rows
   total), third 3,206,199 ttHits=1,825,665 ttOverwrites=66,792
   clean on each bracket (2 rows total).

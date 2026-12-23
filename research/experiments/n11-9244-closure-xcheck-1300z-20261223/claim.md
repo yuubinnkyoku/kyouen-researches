@@ -1,4 +1,4 @@
-# claim (1300z): 9244-closure cross-host xcheck â terminal WIN key
+# claim (1300z): 9244-closure cross-host xcheck — terminal WIN key
 321506 reproduced node-exact on a second host, 62/62 checks PASS
 (adoption unchanged, verdicts not consumed)
 
