@@ -504,7 +504,7 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3109](../knowledge/items/K3109-trace-conditional-variance-eta2.md) | computation | computed | **trace が説明する分散**: 相関比 η² Haar .313–.885, q=2 .412–.967; 線形 R² はずっと小さい (ds/tri Haar 0); conditional means 全 trace 値 |
+| [K3110](../knowledge/items/K3110-trace-conditional-variance-eta2.md) | computation | computed | **trace が説明する分散**: 相関比 η² Haar .313–.885, q=2 .412–.967; 線形 R² はずっと小さい (ds/tri Haar 0); conditional means 全 trace 値 |
 
 新ゲート `ETATRACE/*` (3) → **908 ゲート 0 失敗 / 585 テスト OK**。
 詳細ログ `2026-12-24-trace-conditional-variance.md`。

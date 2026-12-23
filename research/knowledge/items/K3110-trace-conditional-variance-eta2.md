@@ -1,5 +1,5 @@
 ---
-id: K3109
+id: K3110
 title: "**trace が説明する configuration counts の分散**: 25 類の trace t ごとに E[X_S|t] を計算し、相関比 **η²=Var(E[X|t])/Var(X)** を Haar と q=2 で評価。Haar η² = lines .7729, ds .3127, tri .3654, sixers .5027, int/flags .6628, skew .6737, pairs .7396, sixerline/dsline .8853; q=2 η² = lines .8331, ds .4943, tri .4120, sixers .7370, int/flags .6303, skew .8719, pairs .8289, sixerline/dsline .9672。線形 R²=Cov²/(VarX Vart) はずっと小さく (ds/tri の Haar は R²=0; lines 1/2; sixers 1/4; sixerline 4/25 等) ⇒ trace との関係は強く非線形。conditional mean E[X_S|t] は全 trace 値で保存; flags135=int135, sixerline432=dsline432。"
 kind: computation
 status: computed
