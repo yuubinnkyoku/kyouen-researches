@@ -8069,6 +8069,57 @@ def gate_weyl_root_separation():
     return {"groups": 8, "E6": "25/25/24 signed/line", "D4": "13/9 signed"}
 
 
+def gate_we6_set_census():
+    """Separation-power census of 10 natural finite W(E6)-sets (K3069)."""
+    import json
+    with open(os.path.join(OUT, "we6_set_census.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    dc = d["distinct_counts"]
+    dec = d["character_decompositions"]
+
+    def dl(items):
+        return [{"row": r, "degree": dg, "multiplicity": m} for r, dg, m in items]
+
+    gate("WE6CENSUS/10_sets_distinct_counts_only_72_sixers_separates_25",
+         all(ch.values())
+         and dc == {"lines27": 20, "ds36": 24, "tri45": 24, "sixers72": 25,
+                    "int135": 23, "skew216": 23, "pairs351": 20,
+                    "flags135": 23, "sixerline432": 20, "dsline432": 20}
+         and d["single_separating_sets"] == ["sixers72"]
+         and len(d["pair_separating"]) == 24
+         and d["sizes"] == {"lines27": 27, "ds36": 36, "tri45": 45,
+                            "sixers72": 72, "int135": 135, "skew216": 216,
+                            "pairs351": 351, "flags135": 135,
+                            "sixerline432": 432, "dsline432": 432},
+         [dc, d["single_separating_sets"], len(d["pair_separating"])])
+    gate("WE6CENSUS/incidence_character_decompositions_135_216_351_flags_432",
+         dec["int135"] == dl([(1, 1, 1), (3, 6, 1), (11, 20, 2), (13, 24, 1),
+                              (20, 64, 1)])
+         and dec["flags135"] == dec["int135"]
+         and dec["skew216"] == dl([(1, 1, 1), (3, 6, 1), (8, 15, 1), (11, 20, 2),
+                                   (15, 30, 1), (17, 60, 1), (20, 64, 1)])
+         and dec["pairs351"] == dl([(1, 1, 2), (3, 6, 2), (8, 15, 1), (11, 20, 4),
+                                   (13, 24, 1), (15, 30, 1), (17, 60, 1),
+                                   (20, 64, 2)])
+         and dec["sixerline432"] == dl([(1, 1, 1), (3, 6, 2), (6, 15, 1),
+                                        (8, 15, 1), (11, 20, 3), (15, 30, 2),
+                                        (17, 60, 1), (20, 64, 2), (23, 81, 1)])
+         and dec["dsline432"] == dec["sixerline432"]
+         and ch["all_decompositions_integral_and_reconstruct"],
+         [len(dec["int135"]), len(dec["skew216"]), len(dec["sixerline432"])])
+    gate("WE6CENSUS/equivariant_isomorphisms_flags_int_sixerline_dsline_union",
+         ch["all_actions_bijective"]
+         and ch["flags135_isomorphic_to_int135_equivariant"]
+         and ch["sixerline432_isomorphic_to_dsline432_equivariant"]
+         and ch["pairs351_is_disjoint_union_int135_skew216"],
+         [ch["flags135_isomorphic_to_int135_equivariant"],
+          ch["sixerline432_isomorphic_to_dsline432_equivariant"],
+          ch["pairs351_is_disjoint_union_int135_skew216"]])
+    return {"sets": 10, "only_separator": "sixers72", "pair_separating": 24,
+            "flags_eq_int_pairs": True, "sixerline_eq_dsline": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8797,6 +8848,7 @@ def main():
     root_double_six_zeta_out = gate_root_double_six_zeta()
     config_point_statistics_out = gate_config_point_statistics()
     weyl_root_separation_out = gate_weyl_root_separation()
+    we6_set_census_out = gate_we6_set_census()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9072,6 +9124,7 @@ def main():
         "root_double_six_zeta": root_double_six_zeta_out,
         "config_point_statistics": config_point_statistics_out,
         "weyl_root_separation": weyl_root_separation_out,
+        "we6_set_census": we6_set_census_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

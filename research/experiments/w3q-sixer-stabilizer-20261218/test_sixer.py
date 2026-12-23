@@ -5338,6 +5338,52 @@ class WeylRootSeparationTests(unittest.TestCase):
         self.assertTrue(e6["signed_rootct_refines_charpoly"])
 
 
+class We6SetCensusTests(unittest.TestCase):
+    """Separation-power census of 10 natural finite W(E6)-sets (K3069)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "we6_set_census.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_distinct_counts_and_single_separator(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["distinct_counts"],
+                         {"lines27": 20, "ds36": 24, "tri45": 24, "sixers72": 25,
+                          "int135": 23, "skew216": 23, "pairs351": 20,
+                          "flags135": 23, "sixerline432": 20, "dsline432": 20})
+        self.assertEqual(d["single_separating_sets"], ["sixers72"])
+        self.assertEqual(len(d["pair_separating"]), 24)
+
+    def test_incidence_decompositions(self):
+        dec = self.d["character_decompositions"]
+        self.assertEqual(dec["int135"], [
+            {"row": 1, "degree": 1, "multiplicity": 1},
+            {"row": 3, "degree": 6, "multiplicity": 1},
+            {"row": 11, "degree": 20, "multiplicity": 2},
+            {"row": 13, "degree": 24, "multiplicity": 1},
+            {"row": 20, "degree": 64, "multiplicity": 1}])
+        self.assertEqual(dec["flags135"], dec["int135"])
+        self.assertEqual(dec["skew216"], [
+            {"row": 1, "degree": 1, "multiplicity": 1},
+            {"row": 3, "degree": 6, "multiplicity": 1},
+            {"row": 8, "degree": 15, "multiplicity": 1},
+            {"row": 11, "degree": 20, "multiplicity": 2},
+            {"row": 15, "degree": 30, "multiplicity": 1},
+            {"row": 17, "degree": 60, "multiplicity": 1},
+            {"row": 20, "degree": 64, "multiplicity": 1}])
+        self.assertEqual(dec["sixerline432"], dec["dsline432"])
+
+    def test_isomorphisms_and_union(self):
+        ch = self.d["checks"]
+        self.assertTrue(ch["flags135_isomorphic_to_int135_equivariant"])
+        self.assertTrue(ch["sixerline432_isomorphic_to_dsline432_equivariant"])
+        self.assertTrue(ch["pairs351_is_disjoint_union_int135_skew216"])
+        self.assertTrue(ch["all_actions_bijective"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
