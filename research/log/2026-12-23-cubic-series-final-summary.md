@@ -301,3 +301,4 @@ trace モーメントの文献照合、twist/H¹。
   P→DS `(Z/2)^15⊕(Z/6)^5⊕Z/36`。他 7 maps は invariant factors 1 (torsion-free)。
   同じ rank21/image 1+χ20 でも L→P torsion-free・L→DS 2-torsion。
 - 検証: **847 ゲート 0 失敗 / 524 テスト OK**; K3087 validation エラー 0。
+  DSH snf-verifier: PASS (206/206; sympy independent; unimodular SMT checks)。

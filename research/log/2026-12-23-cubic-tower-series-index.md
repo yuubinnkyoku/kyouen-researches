@@ -284,4 +284,5 @@ DSH incidence-verifier: PASS (no discrepancies; exact Bareiss/traces/equivarianc
 | [K3087](../knowledge/items/K3087-incidence-snf-cokernel-torsion.md) | computation | computed | **incidence operators の SNF / cokernel torsion**: L→DS (Z/2)^14⊕Z/4; S→L, S→P (Z/3)^5⊕Z/18; P→DS (Z/2)^15⊕(Z/6)^5⊕Z/36; 他 7 maps torsion-free |
 
 新ゲート `SNF/*` (3) → **847 ゲート 0 失敗 / 524 テスト OK**。
+DSH snf-verifier: PASS (206/206 independent checks; sympy invariant_factors)。
 詳細ログ `2026-12-24-incidence-snf-cokernel-torsion.md`。

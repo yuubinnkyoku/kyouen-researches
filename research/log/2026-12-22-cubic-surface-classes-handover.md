@@ -2011,5 +2011,6 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   P→DS `(Z/2)^15⊕(Z/6)^5⊕Z/36` (order 9172942848)。他 7 maps は torsion-free。
   coker free rank / kernel rank は K3086 と整合。
 - 新ゲート SNF/* 3 → **847 ゲート / 524 テスト** (0 failed, OK)。
+- DSH snf-verifier: PASS (206/206 checks; sympy independent; SMT unimodular check)。
 - 残り: torsion の解釈 (E6 lattice?), torsion-free との差, Hecke 代数, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

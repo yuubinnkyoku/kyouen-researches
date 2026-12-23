@@ -25,7 +25,9 @@ cokernel の torsion 構造を明らかにした (K3087)。統計・表現論と
   SF432→S free0/kernel360)。
 - pure Python SNF (pivot/remainder 法; w33-link-spheres の exact.py から adapted) で
   計算; exploratory に sympy の invariant_factors とも一致。
-- 独立 DSH subagent snf-verifier に再計算を依頼 (結果追記予定)。
+- **DSH snf-verifier: PASS — 206/206 independent checks true, no discrepancies**
+  (sympy 1.14 invariant_factors; 8 maps で unimodular S·M·T=D; ranks Q/mod p;
+  equivariance 6 generators; pure Python SNF も一致)。report/script/results を repo に保存。
 
 ## 検証・数値
 

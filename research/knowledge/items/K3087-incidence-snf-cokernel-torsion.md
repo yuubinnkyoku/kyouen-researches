@@ -36,7 +36,16 @@ artifacts:
   note: "実行ログ: 11 maps の rank/coker_free/torsion"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
   role: verifier
-  note: "SNF/* ゲート (追加予定)"
+  note: "SNF/* 3 ゲート (実装済み)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/verify_incidence_snf.py
+  role: verifier
+  note: "DSH subagent snf-verifier の独立再計算 script (sympy invariant_factors; SMT unimodular check)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_snf_verify_results.json
+  role: verifier
+  note: "snf-verifier の独立検証: PASS, 206/206 checks true; all invariant factors/dimensions match"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_snf_verify_report.md
+  role: verifier
+  note: "snf-verifier 最終レポート: PASS; S·M·T=D unimodular for 8 maps; ranks mod p; equivariance"
 ---
 
 ## 設定
@@ -84,7 +93,13 @@ pure Python の pivot/remainder 法 (`exact.py` の実装を adapted) で invari
   SF432→L: free0, kernel405; SF432→S: free0, kernel360)。
 - 検証: 全 11 maps で invariant factors が期待値と一致; divisibility d_i|d_{i+1};
   pure Python SNF (sympy の invariant_factors と exploratory に一致)。
-- 独立 DSH subagent snf-verifier に再計算を依頼 (結果追記予定)。
+- **独立 DSH subagent snf-verifier が再計算** (`verify_incidence_snf.py`,
+  `output/subagent_snf_verify_results.json`,
+  `output/subagent_snf_verify_report.md`): **PASS — 206/206 checks true, no
+  discrepancies**。sympy 1.14 `invariant_factors` で全 11 maps の invariant factors
+  を独立再現; 全 rank/coker free/kernel rank/torsion order/p-primary 一致;
+  8 maps で unimodular S·M·T=D を確認; ranks over Q and mod p (2,3,5,7,1000003);
+  pure Python 実装も一致; W(E6)-equivariance on 6 generators。
 
 ## 検証
 
@@ -96,4 +111,4 @@ pure Python の pivot/remainder 法 (`exact.py` の実装を adapted) で invari
 
 - 11 maps のうち 4 maps にのみ torsion; 全 W-同変 map の SNF ではない。
 - torsion の表現論的・幾何的解釈 (E6 lattice discriminant 3 との関係など) は未着手。
-- invariant factors の検証は pure Python SNF + 期待値; subagent による独立確認待ち。
+- invariant factors は独立 subagent (sympy) が 206/206 checks で確認済み。

@@ -1,0 +1,3572 @@
+{
+ "all_checks_true": true,
+ "checks": {
+  "F135->L_coker_free_expected": true,
+  "F135->L_col_sums": true,
+  "F135->L_dims": true,
+  "F135->L_divisibility": true,
+  "F135->L_full_smith_decomposition": true,
+  "F135->L_invariants": true,
+  "F135->L_json_all_fields_match": true,
+  "F135->L_kernel_rank_expected": true,
+  "F135->L_modp_ranks": true,
+  "F135->L_rank_expected": true,
+  "F135->L_rank_q_eq_snf": true,
+  "F135->L_row_sums": true,
+  "F135->L_snf_divisibility": true,
+  "F135->L_snf_invariants_expected": true,
+  "F135->L_target_pure_python_invariant_factors": true,
+  "F135->L_unit_rows": true,
+  "F135->L_we6_equivariant_generators": true,
+  "F135->P_coker_free_expected": true,
+  "F135->P_col_sums": true,
+  "F135->P_dims": true,
+  "F135->P_divisibility": true,
+  "F135->P_full_smith_decomposition": true,
+  "F135->P_invariants": true,
+  "F135->P_json_all_fields_match": true,
+  "F135->P_kernel_rank_expected": true,
+  "F135->P_modp_ranks": true,
+  "F135->P_rank_expected": true,
+  "F135->P_rank_q_eq_snf": true,
+  "F135->P_row_sums": true,
+  "F135->P_rows_repeat_LP": true,
+  "F135->P_snf_divisibility": true,
+  "F135->P_snf_invariants_expected": true,
+  "F135->P_target_pure_python_invariant_factors": true,
+  "F135->P_we6_equivariant_generators": true,
+  "I135->P_coker_free_expected": true,
+  "I135->P_col_sums": true,
+  "I135->P_dims": true,
+  "I135->P_divisibility": true,
+  "I135->P_full_smith_decomposition": true,
+  "I135->P_invariants": true,
+  "I135->P_json_all_fields_match": true,
+  "I135->P_kernel_rank_expected": true,
+  "I135->P_modp_ranks": true,
+  "I135->P_rank_expected": true,
+  "I135->P_rank_q_eq_snf": true,
+  "I135->P_row_sums": true,
+  "I135->P_snf_divisibility": true,
+  "I135->P_snf_invariants_expected": true,
+  "I135->P_target_pure_python_invariant_factors": true,
+  "I135->P_unit_rows": true,
+  "I135->P_we6_equivariant_generators": true,
+  "L->DS_coker_free_expected": true,
+  "L->DS_col_sums": true,
+  "L->DS_dims": true,
+  "L->DS_divisibility": true,
+  "L->DS_full_smith_decomposition": true,
+  "L->DS_invariants": true,
+  "L->DS_json_all_fields_match": true,
+  "L->DS_kernel_rank_expected": true,
+  "L->DS_modp_ranks": true,
+  "L->DS_rank_expected": true,
+  "L->DS_rank_q_eq_snf": true,
+  "L->DS_row_sums": true,
+  "L->DS_snf_divisibility": true,
+  "L->DS_snf_invariants_expected": true,
+  "L->DS_target_pure_python_invariant_factors": true,
+  "L->DS_we6_equivariant_generators": true,
+  "L->P_coker_free_expected": true,
+  "L->P_col_sums": true,
+  "L->P_dims": true,
+  "L->P_divisibility": true,
+  "L->P_full_smith_decomposition": true,
+  "L->P_invariants": true,
+  "L->P_json_all_fields_match": true,
+  "L->P_kernel_rank_expected": true,
+  "L->P_modp_ranks": true,
+  "L->P_rank_expected": true,
+  "L->P_rank_q_eq_snf": true,
+  "L->P_row_sums": true,
+  "L->P_snf_divisibility": true,
+  "L->P_snf_invariants_expected": true,
+  "L->P_target_pure_python_invariant_factors": true,
+  "L->P_we6_equivariant_generators": true,
+  "P->DS_coker_free_expected": true,
+  "P->DS_col_sums": true,
+  "P->DS_dims": true,
+  "P->DS_divisibility": true,
+  "P->DS_full_smith_decomposition": true,
+  "P->DS_invariants": true,
+  "P->DS_json_all_fields_match": true,
+  "P->DS_kernel_rank_expected": true,
+  "P->DS_modp_ranks": true,
+  "P->DS_rank_expected": true,
+  "P->DS_rank_q_eq_snf": true,
+  "P->DS_row_sums": true,
+  "P->DS_snf_divisibility": true,
+  "P->DS_snf_invariants_expected": true,
+  "P->DS_target_pure_python_invariant_factors": true,
+  "P->DS_we6_equivariant_generators": true,
+  "S->L_coker_free_expected": true,
+  "S->L_col_sums": true,
+  "S->L_dims": true,
+  "S->L_divisibility": true,
+  "S->L_full_smith_decomposition": true,
+  "S->L_invariants": true,
+  "S->L_json_all_fields_match": true,
+  "S->L_kernel_rank_expected": true,
+  "S->L_modp_ranks": true,
+  "S->L_rank_expected": true,
+  "S->L_rank_q_eq_snf": true,
+  "S->L_row_sums": true,
+  "S->L_snf_divisibility": true,
+  "S->L_snf_invariants_expected": true,
+  "S->L_target_pure_python_invariant_factors": true,
+  "S->L_we6_equivariant_generators": true,
+  "S->P_coker_free_expected": true,
+  "S->P_col_sums": true,
+  "S->P_dims": true,
+  "S->P_divisibility": true,
+  "S->P_full_smith_decomposition": true,
+  "S->P_invariants": true,
+  "S->P_json_all_fields_match": true,
+  "S->P_kernel_rank_expected": true,
+  "S->P_modp_ranks": true,
+  "S->P_rank_expected": true,
+  "S->P_rank_q_eq_snf": true,
+  "S->P_row_sums": true,
+  "S->P_snf_divisibility": true,
+  "S->P_snf_invariants_expected": true,
+  "S->P_target_pure_python_invariant_factors": true,
+  "S->P_we6_equivariant_generators": true,
+  "SF432->L_coker_free_expected": true,
+  "SF432->L_col_sums": true,
+  "SF432->L_dims": true,
+  "SF432->L_divisibility": true,
+  "SF432->L_invariants": true,
+  "SF432->L_json_all_fields_match": true,
+  "SF432->L_kernel_rank_expected": true,
+  "SF432->L_modp_ranks": true,
+  "SF432->L_rank_expected": true,
+  "SF432->L_rank_q_eq_snf": true,
+  "SF432->L_row_sums": true,
+  "SF432->L_snf_divisibility": true,
+  "SF432->L_snf_invariants_expected": true,
+  "SF432->L_target_pure_python_invariant_factors": true,
+  "SF432->L_unit_rows": true,
+  "SF432->L_we6_equivariant_generators": true,
+  "SF432->P_coker_free_expected": true,
+  "SF432->P_col_sums": true,
+  "SF432->P_dims": true,
+  "SF432->P_divisibility": true,
+  "SF432->P_invariants": true,
+  "SF432->P_json_all_fields_match": true,
+  "SF432->P_kernel_rank_expected": true,
+  "SF432->P_modp_ranks": true,
+  "SF432->P_rank_expected": true,
+  "SF432->P_rank_q_eq_snf": true,
+  "SF432->P_row_sums": true,
+  "SF432->P_rows_repeat_LP": true,
+  "SF432->P_snf_divisibility": true,
+  "SF432->P_snf_invariants_expected": true,
+  "SF432->P_target_pure_python_invariant_factors": true,
+  "SF432->P_we6_equivariant_generators": true,
+  "SF432->S_coker_free_expected": true,
+  "SF432->S_col_sums": true,
+  "SF432->S_dims": true,
+  "SF432->S_divisibility": true,
+  "SF432->S_invariants": true,
+  "SF432->S_json_all_fields_match": true,
+  "SF432->S_kernel_rank_expected": true,
+  "SF432->S_modp_ranks": true,
+  "SF432->S_rank_expected": true,
+  "SF432->S_rank_q_eq_snf": true,
+  "SF432->S_row_sums": true,
+  "SF432->S_snf_divisibility": true,
+  "SF432->S_snf_invariants_expected": true,
+  "SF432->S_target_pure_python_invariant_factors": true,
+  "SF432->S_unit_rows": true,
+  "SF432->S_we6_equivariant_generators": true,
+  "ds_36": true,
+  "ds_each_line_in_16": true,
+  "ds_each_sixer_in_one": true,
+  "ds_partner_rule_equal_scan": true,
+  "ds_partner_unique": true,
+  "ds_size_12": true,
+  "each_intpair_unique_plane": true,
+  "each_plane_has_3_intpairs": true,
+  "flags_135": true,
+  "intpairs_135": true,
+  "json_checks_all_true": true,
+  "json_map_set_exact": true,
+  "json_torsion_primary_normalised_consistent": true,
+  "lines_27_distinct": true,
+  "meet_diag_minus_one": true,
+  "meet_srg": true,
+  "meet_symmetric": true,
+  "plane_each_line_in_5": true,
+  "planes_45": true,
+  "planes_h_formula_equal": true,
+  "planes_helper_equal": true,
+  "repo_files_unchanged_by_verification": true,
+  "sflags_432": true,
+  "sixers_72": true,
+  "sixers_each_line_in_16": true,
+  "sixers_helper_equal": true,
+  "sixers_pairwise_skew": true
+ },
+ "equivariance": {
+  "F135->L": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "F135->P": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "I135->P": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "L->DS": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "L->P": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "P->DS": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "S->L": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "S->P": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "SF432->L": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "SF432->P": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  },
+  "SF432->S": {
+   "all_ok": true,
+   "mismatches": 0,
+   "n_generators": 6
+  }
+ },
+ "failed_checks": [],
+ "full_smith_decomposition": {
+  "F135->L": {
+   "D_diag_equals_invariant_factors_all": true,
+   "D_offdiagonal_zero": true,
+   "S_M_T_equals_D": true,
+   "abs_det_S": 1,
+   "abs_det_T": 1,
+   "ok": true,
+   "performed": true,
+   "seconds": 2.756,
+   "unimodular": true
+  },
+  "F135->P": {
+   "D_diag_equals_invariant_factors_all": true,
+   "D_offdiagonal_zero": true,
+   "S_M_T_equals_D": true,
+   "abs_det_S": 1,
+   "abs_det_T": 1,
+   "ok": true,
+   "performed": true,
+   "seconds": 3.905,
+   "unimodular": true
+  },
+  "I135->P": {
+   "D_diag_equals_invariant_factors_all": true,
+   "D_offdiagonal_zero": true,
+   "S_M_T_equals_D": true,
+   "abs_det_S": 1,
+   "abs_det_T": 1,
+   "ok": true,
+   "performed": true,
+   "seconds": 4.027,
+   "unimodular": true
+  },
+  "L->DS": {
+   "D_diag_equals_invariant_factors_all": true,
+   "D_offdiagonal_zero": true,
+   "S_M_T_equals_D": true,
+   "abs_det_S": 1,
+   "abs_det_T": 1,
+   "ok": true,
+   "performed": true,
+   "seconds": 0.048,
+   "unimodular": true
+  },
+  "L->P": {
+   "D_diag_equals_invariant_factors_all": true,
+   "D_offdiagonal_zero": true,
+   "S_M_T_equals_D": true,
+   "abs_det_S": 1,
+   "abs_det_T": 1,
+   "ok": true,
+   "performed": true,
+   "seconds": 0.08,
+   "unimodular": true
+  },
+  "P->DS": {
+   "D_diag_equals_invariant_factors_all": true,
+   "D_offdiagonal_zero": true,
+   "S_M_T_equals_D": true,
+   "abs_det_S": 1,
+   "abs_det_T": 1,
+   "ok": true,
+   "performed": true,
+   "seconds": 0.144,
+   "unimodular": true
+  },
+  "S->L": {
+   "D_diag_equals_invariant_factors_all": true,
+   "D_offdiagonal_zero": true,
+   "S_M_T_equals_D": true,
+   "abs_det_S": 1,
+   "abs_det_T": 1,
+   "ok": true,
+   "performed": true,
+   "seconds": 0.488,
+   "unimodular": true
+  },
+  "S->P": {
+   "D_diag_equals_invariant_factors_all": true,
+   "D_offdiagonal_zero": true,
+   "S_M_T_equals_D": true,
+   "abs_det_S": 1,
+   "abs_det_T": 1,
+   "ok": true,
+   "performed": true,
+   "seconds": 0.514,
+   "unimodular": true
+  },
+  "SF432->L": {
+   "ok": null,
+   "performed": false,
+   "reason": "432-row/72-col map: sympy full smith_normal_decomp (432x432 U) is very slow; invariant_factors used directly (<0.05 s) + row-repetition structural reduction checked"
+  },
+  "SF432->P": {
+   "ok": null,
+   "performed": false,
+   "reason": "432-row/72-col map: sympy full smith_normal_decomp (432x432 U) is very slow; invariant_factors used directly (<0.05 s) + row-repetition structural reduction checked"
+  },
+  "SF432->S": {
+   "ok": null,
+   "performed": false,
+   "reason": "432-row/72-col map: sympy full smith_normal_decomp (432x432 U) is very slow; invariant_factors used directly (<0.05 s) + row-repetition structural reduction checked"
+  }
+ },
+ "hashes_after": {
+  "e6.py": "391db4474e1a79f10303b5990b269ab431aaaaefe8d0892fd6e4755b98cfa6c7",
+  "incidence_operators.py": "89736835e1703fe48730f1e687d5fd715335e772c0252f0de26ae297c259d025",
+  "incidence_snf.py": "7e7e25e6bd38de872abff21b83ee4c7d24ce20ac392748741eea5d30c76fc78e",
+  "output/incidence_operators.json": "c9221406cf5d1b6497473c0cd6dd21c870d8dcb3fe5cd1455e52050758775367",
+  "output/incidence_snf.json": "66a1ea32f6713935e5af05de5cabe9e7fe15f07e066f2e08c5a57fec5b69cca5",
+  "output/incidence_snf.log": "8be2aaa6b079a38c9bdbd4a115525056be154915c9c42de3d5a8a46d861c1168",
+  "sixer_fixed_counts.py": "2db36be1fecf285c1cc54910ab564ddd7907fd80e99f8aceb54628b67298b3b8",
+  "tritangent_fixed_counts.py": "8f4d61c9a5356fe485ab4fa2eb108443554bc5ae353ba027f7a743670df64890"
+ },
+ "hashes_before": {
+  "e6.py": "391db4474e1a79f10303b5990b269ab431aaaaefe8d0892fd6e4755b98cfa6c7",
+  "incidence_operators.py": "89736835e1703fe48730f1e687d5fd715335e772c0252f0de26ae297c259d025",
+  "incidence_snf.py": "7e7e25e6bd38de872abff21b83ee4c7d24ce20ac392748741eea5d30c76fc78e",
+  "output/incidence_operators.json": "c9221406cf5d1b6497473c0cd6dd21c870d8dcb3fe5cd1455e52050758775367",
+  "output/incidence_snf.json": "66a1ea32f6713935e5af05de5cabe9e7fe15f07e066f2e08c5a57fec5b69cca5",
+  "output/incidence_snf.log": "8be2aaa6b079a38c9bdbd4a115525056be154915c9c42de3d5a8a46d861c1168",
+  "sixer_fixed_counts.py": "2db36be1fecf285c1cc54910ab564ddd7907fd80e99f8aceb54628b67298b3b8",
+  "tritangent_fixed_counts.py": "8f4d61c9a5356fe485ab4fa2eb108443554bc5ae353ba027f7a743670df64890"
+ },
+ "json_comparison": {
+  "F135->L": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "F135->P": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "I135->P": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "L->DS": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "L->P": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "P->DS": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "S->L": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "S->P": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "SF432->L": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "SF432->P": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  },
+  "SF432->S": {
+   "cokernel_free_rank": true,
+   "computed_matches_task": true,
+   "domain": true,
+   "invariant_factors": true,
+   "invariants_match_expected_field": true,
+   "json_invariants_equal_task": true,
+   "json_torsion_order_from_task": true,
+   "json_torsion_primary_from_task": true,
+   "kernel_rank": true,
+   "rank": true,
+   "target": true,
+   "torsion_factors": true,
+   "torsion_order": true,
+   "torsion_primary": true
+  }
+ },
+ "matrices": {
+  "F135->L": {
+   "col_sum": 5,
+   "col_sum_ok": true,
+   "col_sums": [
+    5
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 3510,
+    "1": 135
+   },
+   "row_sum": 1,
+   "row_sum_ok": true,
+   "row_sums": [
+    1
+   ],
+   "shape": [
+    135,
+    27
+   ]
+  },
+  "F135->P": {
+   "col_sum": 15,
+   "col_sum_ok": true,
+   "col_sums": [
+    15
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 5400,
+    "1": 675
+   },
+   "row_sum": 5,
+   "row_sum_ok": true,
+   "row_sums": [
+    5
+   ],
+   "shape": [
+    135,
+    45
+   ]
+  },
+  "I135->P": {
+   "col_sum": 3,
+   "col_sum_ok": true,
+   "col_sums": [
+    3
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 5940,
+    "1": 135
+   },
+   "row_sum": 1,
+   "row_sum_ok": true,
+   "row_sums": [
+    1
+   ],
+   "shape": [
+    135,
+    45
+   ]
+  },
+  "L->DS": {
+   "col_sum": 12,
+   "col_sum_ok": true,
+   "col_sums": [
+    12
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 540,
+    "1": 432
+   },
+   "row_sum": 16,
+   "row_sum_ok": true,
+   "row_sums": [
+    16
+   ],
+   "shape": [
+    27,
+    36
+   ]
+  },
+  "L->P": {
+   "col_sum": 3,
+   "col_sum_ok": true,
+   "col_sums": [
+    3
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 1080,
+    "1": 135
+   },
+   "row_sum": 5,
+   "row_sum_ok": true,
+   "row_sums": [
+    5
+   ],
+   "shape": [
+    27,
+    45
+   ]
+  },
+  "P->DS": {
+   "col_sum": 60,
+   "col_sum_ok": true,
+   "col_sums": [
+    60
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 540,
+    "2": 1080
+   },
+   "row_sum": 48,
+   "row_sum_ok": true,
+   "row_sums": [
+    48
+   ],
+   "shape": [
+    45,
+    36
+   ]
+  },
+  "S->L": {
+   "col_sum": 16,
+   "col_sum_ok": true,
+   "col_sums": [
+    16
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 1512,
+    "1": 432
+   },
+   "row_sum": 6,
+   "row_sum_ok": true,
+   "row_sums": [
+    6
+   ],
+   "shape": [
+    72,
+    27
+   ]
+  },
+  "S->P": {
+   "col_sum": 48,
+   "col_sum_ok": true,
+   "col_sums": [
+    48
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 1080,
+    "1": 2160
+   },
+   "row_sum": 30,
+   "row_sum_ok": true,
+   "row_sums": [
+    30
+   ],
+   "shape": [
+    72,
+    45
+   ]
+  },
+  "SF432->L": {
+   "col_sum": 16,
+   "col_sum_ok": true,
+   "col_sums": [
+    16
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 11232,
+    "1": 432
+   },
+   "row_sum": 1,
+   "row_sum_ok": true,
+   "row_sums": [
+    1
+   ],
+   "shape": [
+    432,
+    27
+   ]
+  },
+  "SF432->P": {
+   "col_sum": 48,
+   "col_sum_ok": true,
+   "col_sums": [
+    48
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 17280,
+    "1": 2160
+   },
+   "row_sum": 5,
+   "row_sum_ok": true,
+   "row_sums": [
+    5
+   ],
+   "shape": [
+    432,
+    45
+   ]
+  },
+  "SF432->S": {
+   "col_sum": 6,
+   "col_sum_ok": true,
+   "col_sums": [
+    6
+   ],
+   "dims_ok": true,
+   "entry_distribution": {
+    "0": 30672,
+    "1": 432
+   },
+   "row_sum": 1,
+   "row_sum_ok": true,
+   "row_sums": [
+    1
+   ],
+   "shape": [
+    432,
+    72
+   ]
+  }
+ },
+ "meta": {
+  "date_utc": "2026-12-23T19:36:19.116650+00:00",
+  "elapsed_seconds": 16.23,
+  "experiment_dir": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-sixer-stabilizer-20261218",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.13 (main, Mar 24 2026, 14:54:28) [MSC v.1944 64 bit (AMD64)]",
+  "read_only_repo": true,
+  "repo": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches",
+  "report_dir": "C:\\Users\\yuubi\\zeta_round13",
+  "sympy": "1.14.0",
+  "sympy_snf_function": "sympy.polys.matrices.normalforms.invariant_factors"
+ },
+ "modp_ranks": {
+  "F135->L": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   }
+  },
+  "F135->P": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   }
+  },
+  "I135->P": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 45,
+    "rank_mod_p": 45
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 45,
+    "rank_mod_p": 45
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 45,
+    "rank_mod_p": 45
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 45,
+    "rank_mod_p": 45
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 45,
+    "rank_mod_p": 45
+   }
+  },
+  "L->DS": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 6,
+    "rank_mod_p": 6
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   }
+  },
+  "L->P": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   }
+  },
+  "P->DS": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 0,
+    "rank_mod_p": 0
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 15,
+    "rank_mod_p": 15
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   }
+  },
+  "S->L": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 26,
+    "rank_mod_p": 26
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   }
+  },
+  "S->P": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 20,
+    "rank_mod_p": 20
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 15,
+    "rank_mod_p": 15
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   }
+  },
+  "SF432->L": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 27,
+    "rank_mod_p": 27
+   }
+  },
+  "SF432->P": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 21,
+    "rank_mod_p": 21
+   }
+  },
+  "SF432->S": {
+   "1000003": {
+    "ok": true,
+    "predicted_from_snf": 72,
+    "rank_mod_p": 72
+   },
+   "2": {
+    "ok": true,
+    "predicted_from_snf": 72,
+    "rank_mod_p": 72
+   },
+   "3": {
+    "ok": true,
+    "predicted_from_snf": 72,
+    "rank_mod_p": 72
+   },
+   "5": {
+    "ok": true,
+    "predicted_from_snf": 72,
+    "rank_mod_p": 72
+   },
+   "7": {
+    "ok": true,
+    "predicted_from_snf": 72,
+    "rank_mod_p": 72
+   }
+  }
+ },
+ "n_checks": 206,
+ "objects": {
+  "ds": 36,
+  "ds_all_partner_count_1": true,
+  "ds_each_line_in_16": true,
+  "ds_each_sixer_in_one": true,
+  "ds_initial_condition_examples": [
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  ],
+  "ds_pairs": 36,
+  "ds_partner_counts": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "ds_partner_rule_equal": true,
+  "ds_size_12": true,
+  "each_intpair_unique_plane": true,
+  "each_plane_has_3_intpairs": true,
+  "flags": 135,
+  "flags_distinct": true,
+  "intpairs": 135,
+  "intpairs_distinct": true,
+  "lines": 27,
+  "lines_distinct": 27,
+  "planes": 45,
+  "planes_h_formula_equal": true,
+  "planes_helper_equal": true,
+  "sflags": 432,
+  "sflags_distinct": true,
+  "sixers": 72,
+  "sixers_distinct": true,
+  "sixers_each_line_in_16": true,
+  "sixers_helper_equal": true,
+  "skew_pairs": 216,
+  "srg_ok": true,
+  "srg_report": {
+   "degrees": [
+    10
+   ],
+   "diagonal_all_minus_one": true,
+   "lambda_set": [
+    1
+   ],
+   "mu_set": [
+    5
+   ],
+   "size": 27,
+   "skew_entries_zero": true
+  }
+ },
+ "rank_over_Q": {
+  "F135->L": 27,
+  "F135->P": 21,
+  "I135->P": 45,
+  "L->DS": 21,
+  "L->P": 21,
+  "P->DS": 21,
+  "S->L": 27,
+  "S->P": 21,
+  "SF432->L": 27,
+  "SF432->P": 21,
+  "SF432->S": 72
+ },
+ "snf": {
+  "F135->L": {
+   "all_positive": true,
+   "cokernel_free_rank": 0,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 108,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    }
+   },
+   "nilpotent_zero_entries": 0,
+   "nondecreasing": true,
+   "rank": 27,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 27,
+   "shape": [
+    135,
+    27
+   ],
+   "snf_seconds": 0.0037,
+   "torsion_factors": [],
+   "torsion_order": 1,
+   "torsion_primary": {},
+   "torsion_primary_int": {},
+   "zeros_trailing": true
+  },
+  "F135->P": {
+   "all_positive": true,
+   "cokernel_free_rank": 24,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 114,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    }
+   },
+   "nilpotent_zero_entries": 24,
+   "nondecreasing": true,
+   "rank": 21,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 21,
+   "shape": [
+    135,
+    45
+   ],
+   "snf_seconds": 0.0173,
+   "torsion_factors": [],
+   "torsion_order": 1,
+   "torsion_primary": {},
+   "torsion_primary_int": {},
+   "zeros_trailing": true
+  },
+  "I135->P": {
+   "all_positive": true,
+   "cokernel_free_rank": 0,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 90,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 45,
+     "rank_mod_p": 45
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 45,
+     "rank_mod_p": 45
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 45,
+     "rank_mod_p": 45
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 45,
+     "rank_mod_p": 45
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 45,
+     "rank_mod_p": 45
+    }
+   },
+   "nilpotent_zero_entries": 0,
+   "nondecreasing": true,
+   "rank": 45,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 45,
+   "shape": [
+    135,
+    45
+   ],
+   "snf_seconds": 0.0061,
+   "torsion_factors": [],
+   "torsion_order": 1,
+   "torsion_primary": {},
+   "torsion_primary_int": {},
+   "zeros_trailing": true
+  },
+  "L->DS": {
+   "all_positive": true,
+   "cokernel_free_rank": 15,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 6,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 6,
+     "rank_mod_p": 6
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    }
+   },
+   "nilpotent_zero_entries": 6,
+   "nondecreasing": true,
+   "rank": 21,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 21,
+   "shape": [
+    27,
+    36
+   ],
+   "snf_seconds": 0.0032,
+   "torsion_factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "torsion_order": 65536,
+   "torsion_primary": {
+    "2": {
+     "2": 14,
+     "4": 1
+    }
+   },
+   "torsion_primary_int": {
+    "2": {
+     "2": 14,
+     "4": 1
+    }
+   },
+   "zeros_trailing": true
+  },
+  "L->P": {
+   "all_positive": true,
+   "cokernel_free_rank": 24,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 6,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    }
+   },
+   "nilpotent_zero_entries": 6,
+   "nondecreasing": true,
+   "rank": 21,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 21,
+   "shape": [
+    27,
+    45
+   ],
+   "snf_seconds": 0.0036,
+   "torsion_factors": [],
+   "torsion_order": 1,
+   "torsion_primary": {},
+   "torsion_primary_int": {},
+   "zeros_trailing": true
+  },
+  "P->DS": {
+   "all_positive": true,
+   "cokernel_free_rank": 15,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    6,
+    6,
+    6,
+    6,
+    6,
+    36,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "invariant_factors_nonzero": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    6,
+    6,
+    6,
+    6,
+    6,
+    36
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 24,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 0,
+     "rank_mod_p": 0
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 15,
+     "rank_mod_p": 15
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    }
+   },
+   "nilpotent_zero_entries": 15,
+   "nondecreasing": true,
+   "rank": 21,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 21,
+   "shape": [
+    45,
+    36
+   ],
+   "snf_seconds": 0.0086,
+   "torsion_factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    6,
+    6,
+    6,
+    6,
+    6,
+    36
+   ],
+   "torsion_order": 9172942848,
+   "torsion_primary": {
+    "2": {
+     "2": 20,
+     "4": 1
+    },
+    "3": {
+     "3": 5,
+     "9": 1
+    }
+   },
+   "torsion_primary_int": {
+    "2": {
+     "2": 20,
+     "4": 1
+    },
+    "3": {
+     "3": 5,
+     "9": 1
+    }
+   },
+   "zeros_trailing": true
+  },
+  "S->L": {
+   "all_positive": true,
+   "cokernel_free_rank": 0,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 45,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 26,
+     "rank_mod_p": 26
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    }
+   },
+   "nilpotent_zero_entries": 0,
+   "nondecreasing": true,
+   "rank": 27,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 27,
+   "shape": [
+    72,
+    27
+   ],
+   "snf_seconds": 0.0076,
+   "torsion_factors": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "torsion_order": 4374,
+   "torsion_primary": {
+    "2": {
+     "2": 1
+    },
+    "3": {
+     "3": 5,
+     "9": 1
+    }
+   },
+   "torsion_primary_int": {
+    "2": {
+     "2": 1
+    },
+    "3": {
+     "3": 5,
+     "9": 1
+    }
+   },
+   "zeros_trailing": true
+  },
+  "S->P": {
+   "all_positive": true,
+   "cokernel_free_rank": 24,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 51,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 20,
+     "rank_mod_p": 20
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 15,
+     "rank_mod_p": 15
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    }
+   },
+   "nilpotent_zero_entries": 24,
+   "nondecreasing": true,
+   "rank": 21,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 21,
+   "shape": [
+    72,
+    45
+   ],
+   "snf_seconds": 0.0166,
+   "torsion_factors": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "torsion_order": 4374,
+   "torsion_primary": {
+    "2": {
+     "2": 1
+    },
+    "3": {
+     "3": 5,
+     "9": 1
+    }
+   },
+   "torsion_primary_int": {
+    "2": {
+     "2": 1
+    },
+    "3": {
+     "3": 5,
+     "9": 1
+    }
+   },
+   "zeros_trailing": true
+  },
+  "SF432->L": {
+   "all_positive": true,
+   "cokernel_free_rank": 0,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 405,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 27,
+     "rank_mod_p": 27
+    }
+   },
+   "nilpotent_zero_entries": 0,
+   "nondecreasing": true,
+   "rank": 27,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 27,
+   "shape": [
+    432,
+    27
+   ],
+   "snf_seconds": 0.0112,
+   "torsion_factors": [],
+   "torsion_order": 1,
+   "torsion_primary": {},
+   "torsion_primary_int": {},
+   "zeros_trailing": true
+  },
+  "SF432->P": {
+   "all_positive": true,
+   "cokernel_free_rank": 24,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 411,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 21,
+     "rank_mod_p": 21
+    }
+   },
+   "nilpotent_zero_entries": 24,
+   "nondecreasing": true,
+   "rank": 21,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 21,
+   "shape": [
+    432,
+    45
+   ],
+   "snf_seconds": 0.044,
+   "torsion_factors": [],
+   "torsion_order": 1,
+   "torsion_primary": {},
+   "torsion_primary_int": {},
+   "zeros_trailing": true
+  },
+  "SF432->S": {
+   "all_positive": true,
+   "cokernel_free_rank": 0,
+   "divisibility_d_i_divides_d_i_plus_1": true,
+   "invariant_factors_all": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "invariants_match_expected_json_flag": true,
+   "kernel_rank": 360,
+   "matches_expected_coker_free": true,
+   "matches_expected_invariants": true,
+   "matches_expected_rank": true,
+   "modp_ranks": {
+    "1000003": {
+     "ok": true,
+     "predicted_from_snf": 72,
+     "rank_mod_p": 72
+    },
+    "2": {
+     "ok": true,
+     "predicted_from_snf": 72,
+     "rank_mod_p": 72
+    },
+    "3": {
+     "ok": true,
+     "predicted_from_snf": 72,
+     "rank_mod_p": 72
+    },
+    "5": {
+     "ok": true,
+     "predicted_from_snf": 72,
+     "rank_mod_p": 72
+    },
+    "7": {
+     "ok": true,
+     "predicted_from_snf": 72,
+     "rank_mod_p": 72
+    }
+   },
+   "nilpotent_zero_entries": 0,
+   "nondecreasing": true,
+   "rank": 72,
+   "rank_matches_rank_over_Q": true,
+   "rank_over_Q_independent": 72,
+   "shape": [
+    432,
+    72
+   ],
+   "snf_seconds": 0.0851,
+   "torsion_factors": [],
+   "torsion_order": 1,
+   "torsion_primary": {},
+   "torsion_primary_int": {},
+   "zeros_trailing": true
+  }
+ },
+ "structural_checks": {
+  "F135->L": {
+   "multiplicity_per_column": [
+    5
+   ],
+   "unit_rows": true
+  },
+  "F135->P": {
+   "equals_L_to_P_row_for_line": true,
+   "multiplicity_per_line": [
+    5
+   ]
+  },
+  "I135->P": {
+   "multiplicity_per_plane": [
+    3
+   ],
+   "unit_rows": true
+  },
+  "SF432->L": {
+   "multiplicity_per_column": [
+    16
+   ],
+   "unit_rows": true
+  },
+  "SF432->P": {
+   "equals_L_to_P_row_for_line": true,
+   "multiplicity_per_line": [
+    16
+   ]
+  },
+  "SF432->S": {
+   "multiplicity_per_column": [
+    6
+   ],
+   "unit_rows": true
+  }
+ },
+ "summary": {
+  "F135->L": {
+   "cokernel_free_rank": 0,
+   "invariant_factor_exponent_summary": [
+    "1^27"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "kernel_rank": 108,
+   "rank": 27,
+   "shape": [
+    135,
+    27
+   ],
+   "torsion_group": "trivial",
+   "torsion_order": 1
+  },
+  "F135->P": {
+   "cokernel_free_rank": 24,
+   "invariant_factor_exponent_summary": [
+    "1^21"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "kernel_rank": 114,
+   "rank": 21,
+   "shape": [
+    135,
+    45
+   ],
+   "torsion_group": "trivial",
+   "torsion_order": 1
+  },
+  "I135->P": {
+   "cokernel_free_rank": 0,
+   "invariant_factor_exponent_summary": [
+    "1^45"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "kernel_rank": 90,
+   "rank": 45,
+   "shape": [
+    135,
+    45
+   ],
+   "torsion_group": "trivial",
+   "torsion_order": 1
+  },
+  "L->DS": {
+   "cokernel_free_rank": 15,
+   "invariant_factor_exponent_summary": [
+    "1^6",
+    "2^14",
+    "4^1"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "kernel_rank": 6,
+   "rank": 21,
+   "shape": [
+    27,
+    36
+   ],
+   "torsion_group": "Z/4 + (Z/2)^14",
+   "torsion_order": 65536
+  },
+  "L->P": {
+   "cokernel_free_rank": 24,
+   "invariant_factor_exponent_summary": [
+    "1^21"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "kernel_rank": 6,
+   "rank": 21,
+   "shape": [
+    27,
+    45
+   ],
+   "torsion_group": "trivial",
+   "torsion_order": 1
+  },
+  "P->DS": {
+   "cokernel_free_rank": 15,
+   "invariant_factor_exponent_summary": [
+    "2^15",
+    "6^5",
+    "36^1"
+   ],
+   "invariant_factors_nonzero": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    6,
+    6,
+    6,
+    6,
+    6,
+    36
+   ],
+   "kernel_rank": 24,
+   "rank": 21,
+   "shape": [
+    45,
+    36
+   ],
+   "torsion_group": "Z/4 + (Z/2)^20 + Z/9 + (Z/3)^5",
+   "torsion_order": 9172942848
+  },
+  "S->L": {
+   "cokernel_free_rank": 0,
+   "invariant_factor_exponent_summary": [
+    "1^21",
+    "3^5",
+    "18^1"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "kernel_rank": 45,
+   "rank": 27,
+   "shape": [
+    72,
+    27
+   ],
+   "torsion_group": "Z/2 + Z/9 + (Z/3)^5",
+   "torsion_order": 4374
+  },
+  "S->P": {
+   "cokernel_free_rank": 24,
+   "invariant_factor_exponent_summary": [
+    "1^15",
+    "3^5",
+    "18^1"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "kernel_rank": 51,
+   "rank": 21,
+   "shape": [
+    72,
+    45
+   ],
+   "torsion_group": "Z/2 + Z/9 + (Z/3)^5",
+   "torsion_order": 4374
+  },
+  "SF432->L": {
+   "cokernel_free_rank": 0,
+   "invariant_factor_exponent_summary": [
+    "1^27"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "kernel_rank": 405,
+   "rank": 27,
+   "shape": [
+    432,
+    27
+   ],
+   "torsion_group": "trivial",
+   "torsion_order": 1
+  },
+  "SF432->P": {
+   "cokernel_free_rank": 24,
+   "invariant_factor_exponent_summary": [
+    "1^21"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "kernel_rank": 411,
+   "rank": 21,
+   "shape": [
+    432,
+    45
+   ],
+   "torsion_group": "trivial",
+   "torsion_order": 1
+  },
+  "SF432->S": {
+   "cokernel_free_rank": 0,
+   "invariant_factor_exponent_summary": [
+    "1^72"
+   ],
+   "invariant_factors_nonzero": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "kernel_rank": 360,
+   "rank": 72,
+   "shape": [
+    432,
+    72
+   ],
+   "torsion_group": "trivial",
+   "torsion_order": 1
+  }
+ },
+ "target_pure_python_invariant_factors": {
+  "F135->L": {
+   "ok": true,
+   "result": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "seconds": 0.012
+  },
+  "F135->P": {
+   "ok": true,
+   "result": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "seconds": 0.028
+  },
+  "I135->P": {
+   "ok": true,
+   "result": "len=45",
+   "seconds": 0.031
+  },
+  "L->DS": {
+   "ok": true,
+   "result": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "seconds": 0.006
+  },
+  "L->P": {
+   "ok": true,
+   "result": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "seconds": 0.005
+  },
+  "P->DS": {
+   "ok": true,
+   "result": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    6,
+    6,
+    6,
+    6,
+    6,
+    36
+   ],
+   "seconds": 0.01
+  },
+  "S->L": {
+   "ok": true,
+   "result": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "seconds": 0.009
+  },
+  "S->P": {
+   "ok": true,
+   "result": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ],
+   "seconds": 0.019
+  },
+  "SF432->L": {
+   "ok": true,
+   "result": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "seconds": 0.049
+  },
+  "SF432->P": {
+   "ok": true,
+   "result": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "seconds": 0.103
+  },
+  "SF432->S": {
+   "ok": true,
+   "result": "len=72",
+   "seconds": 0.33
+  }
+ },
+ "title": "Independent verification of K3087 incidence SNF / cokernel torsion",
+ "verdict": "CONFIRMED - no discrepancies"
+}
