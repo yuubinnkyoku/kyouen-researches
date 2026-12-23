@@ -387,3 +387,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `PCGRAM/*` (3) → **875 ゲート 0 失敗 / 552 テスト OK**。
 詳細ログ `2026-12-24-permutation-character-lattice-discriminant-37.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 23 / 丸 366–368): W(E6) representation ring
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3097](../knowledge/items/K3097-representation-ring-tensor-sym-alt.md) | computation | computed | **representation ring**: FS all+1; 51 irreducible tensor products (49 tautological + χ6⊗χ10=χ60); χ6²=1+15+20; Sym²6=1+20, Λ²6=15; full tensor/Sym²/Λ² data |
+
+新ゲート `REPRING/*` (3) → **878 ゲート 0 失敗 / 555 テスト OK**。
+詳細ログ `2026-12-24-representation-ring-tensor-sym-alt.md`。

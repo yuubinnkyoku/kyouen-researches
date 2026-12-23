@@ -6156,6 +6156,39 @@ class PermutationCharacterGramTests(unittest.TestCase):
         self.assertTrue(d["checks"]["all_minors_pm1_370"])
 
 
+class RepresentationRingTests(unittest.TestCase):
+    """W(E6) representation ring: tensor products, Sym2/Alt2, FS (K3097)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "representation_ring.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_fs_and_tensor_counts(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["fs_indicators"], [1] * 25)
+        self.assertEqual(d["nonzero_tensor_entries"], 3352)
+        self.assertEqual(len(d["irreducible_tensor_pairs"]), 51)
+        self.assertEqual(d["nontrivial_irreducible_tensor_pairs"],
+                         [[2, 4, 18], [3, 4, 18]])
+
+    def test_six_tensor_six_and_ten(self):
+        d = self.d
+        self.assertEqual(d["tensor_products"]["2,2"],
+                         {"1": 1, "6": 1, "11": 1})
+        self.assertEqual(d["tensor_products"]["2,4"], {"18": 1})
+
+    def test_sym2_alt2(self):
+        d = self.d
+        self.assertEqual(d["sym2"]["2"], {"1": 1, "11": 1})
+        self.assertEqual(d["alt2"]["2"], {"6": 1})
+        self.assertEqual(d["tensor_products"]["5,5"],
+                         {"1": 1, "5": 1, "6": 1, "11": 1,
+                          "13": 1, "17": 1, "24": 1})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

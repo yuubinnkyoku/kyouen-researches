@@ -12784,10 +12784,52 @@
    ],
    "gate": "PCGRAM/370_minors_pm1_sum_squares_370_principal_sum_370",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     1
+    ],
+    3352
+   ],
+   "gate": "REPRING/FS_all_plus1_tensor_dimensions_symmetry_3352_entries",
+   "ok": true
+  },
+  {
+   "detail": [
+    51,
+    [
+     [
+      2,
+      4,
+      18
+     ],
+     [
+      3,
+      4,
+      18
+     ]
+    ]
+   ],
+   "gate": "REPRING/51_irreducible_tensor_pairs_only_2_nontrivial_6x10_60",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "1": 1,
+     "11": 1
+    },
+    {
+     "6": 1
+    }
+   ],
+   "gate": "REPRING/Sym2_Alt2_all_25_and_chi6_1_20_15",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 875,
+ "gates_total": 878,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15125,6 +15167,11 @@
   },
   "n_existence_only": 0,
   "n_explicit": 25
+ },
+ "representation_ring": {
+  "FS_all_plus1": true,
+  "irreducible_pairs": 51,
+  "nontrivial_irreducible": "chi6 x chi10 = chi60"
  },
  "root_double_six_zeta": {
   "doublesix_types": 24,

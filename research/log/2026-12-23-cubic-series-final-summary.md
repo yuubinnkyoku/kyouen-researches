@@ -419,3 +419,14 @@ trace モーメントの文献照合、twist/H¹。
   discriminant **37** (37∤|W(E6)|); basis Gram det37; C(10,7)=120 中 10 bases・
   110 dependent; 7×7 minors 370個 ±1, 二乗和 370=10·37; trace124。
 - 検証: **875 ゲート 0 失敗 / 552 テスト OK**; K3096 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 23 / 丸 366–368): W(E6) representation ring
+
+詳細: `research/log/2026-12-24-representation-ring-tensor-sym-alt.md`。
+
+- K3097: 全 25 既約 **FS=+1**; tensor table 325対 (nonzero3352);
+  **既約 tensor product 51対 = 49 tautological + 2 non-trivial (χ6⊗χ10=χ60)**;
+  χ6²=1+15+20, Sym²6=1+20, Λ²6=15; Sym²/Λ² 全25計算。
+- 検証: **878 ゲート 0 失敗 / 555 テスト OK**; K3097 validation エラー 0。

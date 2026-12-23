@@ -2158,3 +2158,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート PCGRAM/* 3 → **875 ゲート / 552 テスト** (0 failed, OK)。
 - 残り: 37 の起源, C12/C13 の理由, torsion W-加群解釈, Hecke 代数, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 23 / 丸 366–368): W(E6) representation ring
+
+詳細ログ: `research/log/2026-12-24-representation-ring-tensor-sym-alt.md`。
+
+- K3097: FS all +1; 325 tensor pairs, 3352 nonzero entries; 51 irreducible tensor
+  products = 49 tautological + 2 non-trivial (χ6⊗χ10=χ60); χ6²=1+15+20,
+  Sym²6=1+20, Λ²6=15; Sym²/Λ² all 25.
+- 新ゲート REPRING/* 3 → **878 ゲート / 555 テスト** (0 failed, OK)。
+- 残り: 37 の起源, C12/C13 の理由, torsion W-加群解釈, Hecke 代数, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

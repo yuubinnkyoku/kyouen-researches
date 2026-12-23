@@ -8947,6 +8947,41 @@ def gate_permutation_character_gram():
             "bases": 10, "minors": 370}
 
 
+def gate_representation_ring():
+    """W(E6) representation ring: tensor products, Sym2/Alt2, FS (K3097)."""
+    import json
+    with open(os.path.join(OUT, "representation_ring.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("REPRING/FS_all_plus1_tensor_dimensions_symmetry_3352_entries",
+         all(ch.values()) and d["fs_indicators"] == [1] * 25
+         and d["nonzero_tensor_entries"] == 3352
+         and ch["tensor_dimensions_and_symmetry"]
+         and ch["FS_all_plus1"] and ch["nonzero_tensor_entries_3352"],
+         [sorted(set(d["fs_indicators"])), d["nonzero_tensor_entries"]])
+    gate("REPRING/51_irreducible_tensor_pairs_only_2_nontrivial_6x10_60",
+         len(d["irreducible_tensor_pairs"]) == 51
+         and d["nontrivial_irreducible_tensor_pairs"] == [[2, 4, 18], [3, 4, 18]]
+         and d["tensor_products"]["2,4"] == {"18": 1}
+         and d["tensor_products"]["2,2"] == {"1": 1, "6": 1, "11": 1}
+         and ch["irreducible_tensor_products_51"]
+         and ch["nontrivial_irreducible_tensor_pairs_2"]
+         and ch["six_tensor_six_1_15_20"] and ch["six_tensor_ten_60"],
+         [len(d["irreducible_tensor_pairs"]),
+          d["nontrivial_irreducible_tensor_pairs"]])
+    gate("REPRING/Sym2_Alt2_all_25_and_chi6_1_20_15",
+         d["sym2"]["2"] == {"1": 1, "11": 1}
+         and d["alt2"]["2"] == {"6": 1}
+         and d["tensor_products"]["5,5"] == {"1": 1, "5": 1, "6": 1,
+                                             "11": 1, "13": 1, "17": 1,
+                                             "24": 1}
+         and ch["Sym2_6_1_20_Alt2_6_15"] and ch["sym_alt_success"],
+         [d["sym2"]["2"], d["alt2"]["2"]])
+    return {"FS_all_plus1": True, "irreducible_pairs": 51,
+            "nontrivial_irreducible": "chi6 x chi10 = chi60"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9694,6 +9729,7 @@ def main():
     subset_scheme_separation_out = gate_subset_scheme_separation()
     character_table_snf_out = gate_character_table_snf()
     permutation_character_gram_out = gate_permutation_character_gram()
+    representation_ring_out = gate_representation_ring()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9988,6 +10024,7 @@ def main():
         "subset_scheme_separation": subset_scheme_separation_out,
         "character_table_snf": character_table_snf_out,
         "permutation_character_gram": permutation_character_gram_out,
+        "representation_ring": representation_ring_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
