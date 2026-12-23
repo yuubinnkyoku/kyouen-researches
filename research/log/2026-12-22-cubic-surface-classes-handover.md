@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (772 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (451 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (774 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (453 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1587,3 +1587,15 @@ uv run --locked python -m unittest test_sixer   # テスト (451 個, ~35 秒)
   K3022–K3026 (キャラクタ理論: t=1+χ₆, χ_k Gram, π=1+χ₆+χ₂₀, sixers_fixed) を追加;
   ゲート 772 / テスト 451; 未解決に「W(E6) 完全既約キャラクタ表は未」を追記。
 - __pycache__ 1.21 MB を削除 (空き 7.94GB)。コード変更なし。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 81): Aut_F2 位数分布 (K3027)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-aut-order-census.md`。
+
+- 36 F2 軌道の aut 分布 {1:9,2:10,4:4,5:1,6:2,12:2,16:1,18:2,24:2,48:2,720:1};
+  rigid 形 181440 (56.25%); total forms 322560; Σ1/|Aut|=16。
+- 新ゲート AUTDIST/* 2 → **774 ゲート / 453 テスト**。K3027 追加。
+- lead 計算 (subagent なし)。

@@ -4760,6 +4760,31 @@ class SixersPermCharacterTests(unittest.TestCase):
         self.assertEqual(d["inner_products"]["f_chi20"], "1")
 
 
+class AutOrderCensusTests(unittest.TestCase):
+    """Aut_F2 order census of the 36 F2-isomorphism classes (K3027)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "aut_order_census.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_distribution(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["aut_order_distribution_orbits"],
+                         {"1": 9, "2": 10, "4": 4, "5": 1, "6": 2, "12": 2,
+                          "16": 1, "18": 2, "24": 2, "48": 2, "720": 1})
+        self.assertEqual(d["rigid_forms"], 181440)
+        self.assertEqual(d["total_forms"], 322560)
+
+    def test_forms_by_aut(self):
+        d = self.d
+        self.assertEqual(d["forms_by_aut_order"]["720"], 28)
+        self.assertEqual(d["forms_by_aut_order"]["1"], 181440)
+        self.assertEqual(d["total_mass"], "16")
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

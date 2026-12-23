@@ -63,3 +63,9 @@ Aut_F2 の計算値 (36 軌道, f2_isomorphism_classes の aut_order) から mas
 
 - q=2 のみ (Aut_Fq が全 class 分かるのは q=2 だけ)。
 - mass 公式自体は Das の式と orbit-stabilizer の帰結 (本項目は数値整合の確認)。
+
+
+## 追記 (round 81, K3027): Aut_F2 位数分布
+
+- 36 軌道の aut 分布 {1:9,2:10,4:4,5:1,6:2,12:2,16:1,18:2,24:2,48:2,720:1}; rigid 形 181440 (56.25%)。
+  Σ1/|Aut|=16 を個別分布からも確認。

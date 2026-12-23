@@ -5,6 +5,11 @@
   "n_rows": 25,
   "zeros_consistent": 25
  },
+ "aut_order_census": {
+  "mass": 16,
+  "rigid_forms": 181440,
+  "total_forms": 322560
+ },
  "aut_propagation": {
   "exact_aut_all_60_fields": true,
   "geometric_order": 25920,
@@ -10743,10 +10748,28 @@
    ],
    "gate": "SIXERCHAR/f_decomposes_as_1_chi6_chi20_plus_rho_degree45_norm2",
    "ok": true
+  },
+  {
+   "detail": [
+    9,
+    181440,
+    28
+   ],
+   "gate": "AUTDIST/aut_order_distribution_and_forms_by_aut_order",
+   "ok": true
+  },
+  {
+   "detail": [
+    322560,
+    "16",
+    181440
+   ],
+   "gate": "AUTDIST/total_forms_322560_mass_16_rigid_181440",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 772,
+ "gates_total": 774,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

@@ -7513,6 +7513,31 @@ def gate_sixers_perm_character_check():
     return {"degree": 72, "norm": 5, "rho_degree": 45, "rho_norm": 2}
 
 
+def gate_aut_order_census():
+    """Aut_F2 order census of the 36 F2-isomorphism classes (K3027)."""
+    import json
+    with open(os.path.join(OUT, "aut_order_census.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("AUTDIST/aut_order_distribution_and_forms_by_aut_order",
+         all(ch.values())
+         and d["aut_order_distribution_orbits"] == {"1": 9, "2": 10, "4": 4,
+                                                     "5": 1, "6": 2, "12": 2,
+                                                     "16": 1, "18": 2, "24": 2,
+                                                     "48": 2, "720": 1}
+         and d["forms_by_aut_order"] == {"1": 181440, "2": 100800,
+                                         "4": 20160, "5": 4032, "6": 6720,
+                                         "12": 3360, "16": 1260, "18": 2240,
+                                         "24": 1680, "48": 840, "720": 28},
+         [d["rigid_orbits"], d["rigid_forms"], d["forms_by_aut_order"]["720"]])
+    gate("AUTDIST/total_forms_322560_mass_16_rigid_181440",
+         d["total_forms"] == 322560 and d["total_mass"] == "16"
+         and d["rigid_forms"] == 181440 and d["rigid_orbits"] == 9
+         and d["n_orbits"] == 36,
+         [d["total_forms"], d["total_mass"], d["rigid_forms"]])
+    return {"rigid_forms": 181440, "total_forms": 322560, "mass": 16}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8223,6 +8248,7 @@ def main():
     trace_power_gram_out = gate_trace_power_gram()
     line_perm_character_check_out = gate_line_perm_character_check()
     sixers_perm_character_check_out = gate_sixers_perm_character_check()
+    aut_order_census_out = gate_aut_order_census()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8480,6 +8506,7 @@ def main():
         "trace_power_gram": trace_power_gram_out,
         "line_perm_character_check": line_perm_character_check_out,
         "sixers_perm_character_check": sixers_perm_character_check_out,
+        "aut_order_census": aut_order_census_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
