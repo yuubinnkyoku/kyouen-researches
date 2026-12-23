@@ -1,0 +1,50 @@
+=== A. verdict census (true mode, C=20, true diagonal centers) ===
+members: 1260 (j=41..1300)
+missing j in 41..1300: none
+NOFAIL: 1260 / 1260   FAIL-cand: 0
+shadow_beats: 1260  diag_beats: 780
+
+=== B. D-winner census (exact integers, true mode) ===
+shadow winner windows with D <= W (D-winners): 0
+diag winner windows (beating) with D <= W (D-winners): 0
+winner windows with D < minTT: 294
+
+=== C. winner census by window identity (exact integers) ===
+diag-shared: 514
+shadow: 746
+diag winner windows: 514  with family structure: 514  span~1: 514
+span-1 diag-win runs (contiguous): [(41, 66), (81, 97), (129, 146), (160, 186), (266, 292), (306, 323), (355, 372), (386, 412), (492, 518), (532, 549), (581, 597), (612, 637), (718, 744), (758, 775), (807, 823), (838, 863), (944, 970), (984, 1001), (1033, 1049), (1064, 1089), (1170, 1195), (1210, 1227), (1259, 1275), (1290, 1300)]
+first diag-window win per plateau-cycle (first diag winner j after dip j0):
+  n=1: first diag-window win j=266  b_1(true) in (0.172532, 0.176958]
+  n=2: first diag-window win j=492  b_2(true) in (0.172872, 0.177298]
+  n=3: first diag-window win j=718  b_3(true) in (0.173131, 0.177557]
+  n=4: first diag-window win j=944  b_4(true) in (0.173368, 0.177793]
+  n=5: first diag-window win j=1170  b_5(true) in (0.173594, 0.178020]
+  bracket n=1 contains sqrt(2)/8=0.1767767: True
+  bracket n=2 contains sqrt(2)/8=0.1767767: True
+  bracket n=3 contains sqrt(2)/8=0.1767767: True
+  bracket n=4 contains sqrt(2)/8=0.1767767: True
+  bracket n=5 contains sqrt(2)/8=0.1767767: True
+
+=== D. hi (published C=16, k//8 centers) vs true (C=20, true centers) ===
+hi members loaded: 1260
+common members: 1260
+verdict diffs: 0 
+tt_pair diffs: 0 
+members where true best W strictly improves hi best W: 375
+  max improvement factor: 1.131116 at j=1175
+winner kind hi=shadow -> true=diag-shared: 303 members; j-list head: [492, 496, 500, 504, 508, 512, 516, 532, 536, 540, 544, 548, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592]
+tightest member: j=339 best-ratio=0.5003816766 (winner=shadow)
+
+=== E. exact W formula + ratio law on all diag winner windows ===
+diag winner windows with family structure: 514 (without: 0)
+W-formula relW: max=1.777e-15 (j=138 span=1.0000)  median=1.846e-16  min=0.000e+00
+span-1 ratio law (plateau regime, s*<0.25, minTT=2m sin(4s*phi)): n=101
+  exact-form rel: max=9.495e-12 (j=958)  median=1.472e-12
+  first-order vs sqrt(2)/(8s*): max rel=1.051e-03 (j=44)  median=6.718e-06
+note: hump-regime diag winners (s*>=0.25) use other minTT rungs;
+the W formula above is regime-independent and covers them all.
+
+TRUE-FULL-ANALYSIS: END (expect A: 1260 NOFAIL / 0 FAIL-cand;
+B: 0 D-winners; C: brackets contain sqrt(2)/8; D: verdict+tt_pair
+0 diffs; E: relW at float precision)
