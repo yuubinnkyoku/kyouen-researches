@@ -1,0 +1,1285 @@
+{
+ "agreement": true,
+ "checks": {
+  "25_class_signatures_order_trace_cycletype_unique": true,
+  "57_mod_order_by_order_matches_claim": true,
+  "57_mod_order_values_are_0_1_2_3_7_9": true,
+  "58_mod_order_by_order_matches_order_table": true,
+  "58_mod_order_values_are_0_1_2_3_4_8_10": true,
+  "F16384_not_subfield_of_F58_14_divides_not_58": true,
+  "F2097152_not_subfield_of_F57_21_divides_not_57": true,
+  "all_58_stored_per_field_partitions_equal_literal_g_e": true,
+  "all_58_tower_rows_equal_independent_rebuild": true,
+  "all_divisor_pairs_m_divides_n_have_finer_partition_at_m": true,
+  "all_input_files_present_for_hashing": true,
+  "all_non_exact_bounds_consistent_with_literal_frob_and_closures": true,
+  "each_f4_iso_class_inside_one_f58_frobenius_class": true,
+  "each_f8_iso_class_inside_one_f57_frobenius_class": true,
+  "every_51840_element_labeled_by_signature_no_unknown": true,
+  "every_class_has_representative": true,
+  "every_f57_frobenius_class_is_union_of_F8_iso_classes": true,
+  "every_f58_frobenius_class_is_union_of_F4_iso_classes": true,
+  "f16384_stored_partition_equals_literal_g14_partition": true,
+  "f2097152_stored_partition_equals_literal_g21_partition": true,
+  "f2_36_orbits_and_present_classes_match_P_at_2_positive": true,
+  "f2_rep_coefficients_present_for_36_reps_len20": true,
+  "f4_iso_classes_25_cover_36_reps_once": true,
+  "f57_12_frobenius_classes": true,
+  "f57_27_line_orbits_equal_claim": true,
+  "f57_27_line_orbits_equal_reps_of_frobenius_class_C1": true,
+  "f57_bounds_block_equals_claim": true,
+  "f57_bounds_valid_12_le_N_le_30": true,
+  "f57_checks_block_equals_recomputed": true,
+  "f57_closure_30_upper_bound_sound_given_subfield_F8": true,
+  "f57_contains_F8_3_divides_57_and_F524288_19_divides_57": true,
+  "f57_frobenius_class_sizes_equal_claim": true,
+  "f57_header_fields_and_keys_correct": true,
+  "f57_is_2pow57_57_equals_3_times_19": true,
+  "f57_line_counts_between_0_and_27": true,
+  "f57_line_formula_c1_plus_3c3_plus_19c19_equals_literal_lines_all36": true,
+  "f57_line_formula_equals_literal_fixed_lines_all25_classes": true,
+  "f57_line_histogram_equals_claim": true,
+  "f57_min_max_points_equal_claim": true,
+  "f57_no_cycle_length_57_possible_in_27_lines": true,
+  "f57_partition_equals_f2097152_flag_true": true,
+  "f57_partition_equals_f2097152_partition_claim": true,
+  "f57_partition_equals_literal_g21_partition": true,
+  "f57_partition_equals_literal_g3_partition_subfield_F8": true,
+  "f57_partition_equals_subfield_F8_partition_F8_subfield": true,
+  "f57_point_counts_q2_plus_1_plus_q_t_all36": true,
+  "f57_point_hist_sizes_equal_f2097152_point_hist_sizes": true,
+  "f57_point_histogram_equals_claim": true,
+  "f57_proper_subfields_among_tower_exactly_F2_F8_F524288": true,
+  "f57_rebuilt_rows_equal_stored_rows": true,
+  "f57_row_count_36": true,
+  "f57_stored_closure_components_equal_F8_iso_classes": true,
+  "f57_stored_closure_metadata_correct": true,
+  "f57_stored_frobenius_block_equals_recomputed": true,
+  "f57_stored_line_histogram_equals_recomputed": true,
+  "f57_stored_partition_equals_literal_g57_partition": true,
+  "f57_stored_point_histogram_equals_recomputed": true,
+  "f57_stored_rows_have_claimed_class_mapping": true,
+  "f57_subfield_upper_bound_only_trivial_F2_iso36_etc_structure": true,
+  "f57_summary_block_equals_recomputed": true,
+  "f57_t57_values_equal_claim": true,
+  "f58_10_frobenius_classes": true,
+  "f58_27_line_orbits_equal_claim": true,
+  "f58_27_line_orbits_equal_reps_of_frobenius_class_C1": true,
+  "f58_bounds_block_equals_claim": true,
+  "f58_bounds_valid_10_le_N_le_25": true,
+  "f58_checks_block_equals_recomputed": true,
+  "f58_closure_25_upper_bound_sound_given_subfield_F4": true,
+  "f58_contains_F4_2_divides_58_and_F536870912_29_divides_58": true,
+  "f58_frobenius_class_sizes_equal_claim": true,
+  "f58_header_fields_and_keys_correct": true,
+  "f58_is_2pow58_58_equals_2_times_29": true,
+  "f58_line_counts_between_0_and_27": true,
+  "f58_line_formula_c1_plus_2c2_plus_29c29_equals_literal_lines_all36": true,
+  "f58_line_formula_equals_literal_fixed_lines_all25_classes": true,
+  "f58_line_histogram_equals_claim": true,
+  "f58_min_max_points_equal_claim": true,
+  "f58_no_cycle_length_58_possible_in_27_lines": true,
+  "f58_partition_equals_f16384_flag_true": true,
+  "f58_partition_equals_f16384_partition_claim": true,
+  "f58_partition_equals_literal_g14_partition": true,
+  "f58_partition_equals_literal_g2_partition_subfield_F4": true,
+  "f58_partition_equals_subfield_F4_partition_F4_subfield": true,
+  "f58_point_counts_q2_plus_1_plus_q_t_all36": true,
+  "f58_point_histogram_equals_claim": true,
+  "f58_proper_subfields_among_tower_exactly_F2_F4_F536870912": true,
+  "f58_rebuilt_rows_equal_stored_rows": true,
+  "f58_row_count_36": true,
+  "f58_stored_closure_components_equal_F4_iso_classes": true,
+  "f58_stored_closure_metadata_correct": true,
+  "f58_stored_frobenius_block_equals_recomputed": true,
+  "f58_stored_line_histogram_equals_recomputed": true,
+  "f58_stored_partition_equals_literal_g58_partition": true,
+  "f58_stored_point_histogram_equals_recomputed": true,
+  "f58_stored_rows_have_claimed_class_mapping": true,
+  "f58_subfield_upper_bound_only_F4_etc_structure": true,
+  "f58_summary_block_equals_recomputed": true,
+  "f58_t58_values_equal_claim": true,
+  "f8_iso_classes_30_cover_36_reps_once": true,
+  "f8_tangent_collision_closure_equals_F8_iso_classes_30": true,
+  "field_spectrum_25_classes_sizes_sum_51840": true,
+  "g57_class_map_equals_g21_class_map_all25": true,
+  "g57_class_map_equals_g3_class_map_all25": true,
+  "g57_equals_g_k_with_k_57_mod_order_all25": true,
+  "g57_identity_iff_order_divides_57_all25": true,
+  "g57_k1_equals_c_all25": true,
+  "g57_k2_equals_power2_all25": true,
+  "g57_k3_equals_power3_all25": true,
+  "g57_k7_equals_class_g_all25": true,
+  "g57_k9_equals_class_g9_equals_power3_squared_all25": true,
+  "g58_class_map_equals_g14_class_map_all25": true,
+  "g58_class_map_equals_g2_class_map_all25": true,
+  "g58_equals_g_k_with_k_58_mod_order_all25": true,
+  "g58_identity_iff_order_divides_58_all25": true,
+  "g8_class_map_equals_power2_of_power4_all25": true,
+  "g_order_identity_for_all_25_classes": true,
+  "geo_bounds_include_new_fields_57_and_58": true,
+  "literal_class_sizes_equal_field_spectrum_sizes": true,
+  "literal_g29_class_map_is_identity_all25": true,
+  "literal_g2_equals_power2_all25": true,
+  "literal_g3_equals_power3_all25": true,
+  "literal_g57_and_g58_signatures_exact_all25_classes": true,
+  "literal_g57_equals_census_k_rule_formula_all25": true,
+  "literal_g58_equals_census_power2_formula_all25": true,
+  "literal_g58_equals_power2_all25": true,
+  "literal_g7_class_map_is_identity_all25": true,
+  "literal_g9_class_map_equals_power3_of_power3_all25": true,
+  "literal_gk_traces_orders_cycletypes_equal_target_class_all_rep_keys": true,
+  "literal_power_class_map_constant_on_all_51840_elements_k1_58": true,
+  "literal_powers_g1_to_g58_all_51840_stay_in_25_classes": true,
+  "small_q_F2_counts_all_odd": true,
+  "small_q_direct_F2_F4_F8_point_and_line_counts_match_all36": true,
+  "stored_class_power_map_k1_to_6_equals_literal": true,
+  "tower_degrees_1_to_58_in_order": true,
+  "tower_equal_partition_pair_count_matches_groups": true,
+  "tower_f57_joins_claimed_group": true,
+  "tower_f58_joins_claimed_group": true,
+  "tower_n27_C1_reps_equivalent_to_27_fixed_lines_all_58": true,
+  "tower_new_row_f144115188075855872_exact": true,
+  "tower_new_row_f288230376151711744_exact": true,
+  "tower_non_singleton_groups_cover_correct_fields": true,
+  "tower_q_values_58_rows_all_powers_2_to_2pow58": true,
+  "tower_same_partition_groups_equal_claim": true,
+  "tower_same_partition_groups_have_expected_new_entries": true,
+  "tower_stored_same_partition_groups_equal_recomputed": true,
+  "w_e6_group_order_51840_from_6_reflections": true
+ },
+ "concerns": [
+  "F144115188075855872 upper bound 30 is the number of F8-isomorphism classes rebuilt from the prior-round f8_isomorphism_classes artifact (30 classes; identical to the tangent-profile closure components used by the census).  F8 is a subfield (3 | 57), so F8-isomorphic surfaces stay F_{2^57}-isomorphic and 30 is sound. However F524288=F_{2^19} is also a subfield of F_{2^57} (19 | 57) and its isomorphism classes are not stored/enumerated, so the true upper bound could be below 30; 30 is valid, not proved tight.  Also the F8 isomorphism classification itself is a prior-round result, not re-derived from the cubic forms here.",
+  "F288230376151711744 upper bound 25 is the number of F4-isomorphism classes rebuilt from the prior-round f4_isomorphism_classes artifact (25 classes).  F4 is a subfield (2 | 58), hence the bound is sound; but F536870912=F_{2^29} is also a subfield of F_{2^58} (29 | 58) and its isomorphism classes are not stored, so 25 may not be tight.  The F4 classification is a prior-round result.",
+  "Lower bounds 12 and 10 are the literal numbers of F_{2^57}- and F_{2^58}-Frobenius classes (g^57, g^58 acting on the 36 F2 orbits; class maps constant on all 51840 W(E6) elements and unique per signature).  This uses only that F_q-isomorphic surfaces have conjugate Frobenius action on the 27 lines; it is sound.",
+  "F144115188075855872 partition equals F2097152's is a class-map coincidence, NOT a subfield phenomenon: 21 does not divide 57 (F2097152 is not a subfield).  Literal g^57 and g^21 agree on all 25 classes.  More strongly literal g^57 equals literal g^3 (the F8 partition), and since F8 IS a subfield of F57 the equality part57 = F8 Frobenius partition is structurally expected (F8 Frobenius refines F57, both have 12 classes).",
+  "F288230376151711744 partition equals F16384's is likewise a class-map coincidence: 14 does not divide 58.  Literal g^58 = g^2 (F4 partition) and = g^14; F4 IS a subfield of F58 (2 | 58).",
+  "g^57 buckets: 57 mod order in {0,1,2,3,7,9}; k=9 -> class(g^9) = power[3]^2 on the 7 classes of orders 9,12; k=7 -> class(g) is literally the identity on all 25 (order-10 class C25); k=3 -> power[3]; k=2 -> power[2]; k=1 -> c; k=0 -> C1.  All verified by literal powers/traces/orders/cycle types, not inferred.  For 58: g^29 acts as the identity on all 25 classes, so g^58=(g^29)^2 has class map power[2] literally on all 25 classes.",
+  "Line counts: for F57 the formula c1+3c3+19c19+57c57 reduces to c1+3c3+19c19 (57 > 27, no 57-cycles); for F58 it is c1+2c2+29c29 (+58c58=0).  Both were checked against literal fixed-line counts of g^57/g^58 on all 25 classes and all 36 reps. The 27-line orbits are exactly the reps in the C1 Frobenius class ([66912,67195] for F57; [66880,66881] for F58).",
+  "F57/F58 line histograms and point histograms were rebuilt from the traces of g^57/g^58 and the 27-line cycle types; they agree exactly with the census values and with the F2097152 / F16384 point-count histogram shapes (same counts, rescaled q).",
+  "q=2..64 exact isomorphism-class counts, invariants_complete/aut metadata and older closure bounds are prior-round results; this verifier checks them against stored artifacts/row values and checks all stored closure blocks against literal Frobenius partitions, and does direct F2/F4/F8 point counts, but does not redo those classifications."
+ ],
+ "elapsed_seconds": 8.67,
+ "failures": [],
+ "info": {
+  "f144115188075855872": {
+   "bounds": [
+    12,
+    30
+   ],
+   "closure": {
+    "F524288_iso_classes_stored": false,
+    "F8_specific_iso_enumerated_in_prior_round": true,
+    "closure_of": "F8-isomorphism classes (30; persist since F8 subset F144115188075855872); F524288 iso classes not stored",
+    "components": [
+     [
+      66880,
+      67144,
+      69968
+     ],
+     [
+      66881,
+      67145
+     ],
+     [
+      66891,
+      69969
+     ],
+     [
+      66912,
+      67195
+     ],
+     [
+      66913,
+      67194
+     ],
+     [
+      66882
+     ],
+     [
+      66904
+     ],
+     [
+      66920
+     ],
+     [
+      66921
+     ],
+     [
+      67176
+     ],
+     [
+      67920
+     ],
+     [
+      67928
+     ],
+     [
+      68105
+     ],
+     [
+      68109
+     ],
+     [
+      68121
+     ],
+     [
+      68125
+     ],
+     [
+      68169
+     ],
+     [
+      68173
+     ],
+     [
+      68185
+     ],
+     [
+      68189
+     ],
+     [
+      69936
+     ],
+     [
+      70162
+     ],
+     [
+      70178
+     ],
+     [
+      70179
+     ],
+     [
+      70192
+     ],
+     [
+      70193
+     ],
+     [
+      72226
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ],
+     [
+      78091
+     ]
+    ],
+    "each_component_inside_one_f57_frobenius_class": true,
+    "every_f57_frobenius_class_is_union_of_components": true,
+    "n_components": 30,
+    "tangent_collision_closure_equals_F8_iso_classes": true
+   },
+   "degree": 57,
+   "frobenius_class_sizes": {
+    "C1": 2,
+    "C11": 2,
+    "C15": 2,
+    "C16": 4,
+    "C17": 3,
+    "C18": 2,
+    "C19": 3,
+    "C2": 2,
+    "C20": 6,
+    "C25": 2,
+    "C3": 4,
+    "C4": 4
+   },
+   "frobenius_class_to_reps": {
+    "C1": [
+     66912,
+     67195
+    ],
+    "C11": [
+     70193,
+     72226
+    ],
+    "C15": [
+     69936,
+     73248
+    ],
+    "C16": [
+     66880,
+     67144,
+     68173,
+     69968
+    ],
+    "C17": [
+     66881,
+     67145,
+     68169
+    ],
+    "C18": [
+     66882,
+     67920
+    ],
+    "C19": [
+     66891,
+     69969,
+     70179
+    ],
+    "C2": [
+     66921,
+     68125
+    ],
+    "C20": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ],
+    "C25": [
+     70162,
+     73250
+    ],
+    "C3": [
+     66913,
+     66920,
+     67194,
+     68121
+    ],
+    "C4": [
+     67176,
+     68185,
+     68189,
+     70178
+    ]
+   },
+   "g57_class_map_equals_g3_and_g21": true,
+   "line_histogram": {
+    "0": 4,
+    "1": 9,
+    "15": 4,
+    "2": 2,
+    "27": 2,
+    "3": 11,
+    "5": 2,
+    "7": 2
+   },
+   "max_points": 20769187434139311522928301847871489,
+   "min_points": 20769187434139310225891609165168641,
+   "n_frobenius_classes": 12,
+   "orbits_with_27_lines": [
+    66912,
+    67195
+   ],
+   "partition_equals_F8_frobenius_partition": true,
+   "partition_equals_f2097152": true,
+   "partition_equals_literal_g21": true,
+   "partition_equals_literal_g3_F8": true,
+   "point_histogram": {
+    "20769187434139310225891609165168641": 2,
+    "20769187434139310370006797241024513": 7,
+    "20769187434139310514121985316880385": 2,
+    "20769187434139310658237173392736257": 9,
+    "20769187434139310802352361468592129": 2,
+    "20769187434139310946467549544448001": 8,
+    "20769187434139311234697925696159745": 4,
+    "20769187434139311522928301847871489": 2
+   },
+   "q": 144115188075855872,
+   "rows_equal_stored": true,
+   "t57_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  "f288230376151711744": {
+   "bounds": [
+    10,
+    25
+   ],
+   "closure": {
+    "F4_specific_iso_enumerated_in_prior_round": true,
+    "F536870912_iso_classes_stored": false,
+    "closure_of": "F4-isomorphisms (25 classes; persist since F4 subset F288230376151711744); F536870912 iso classes not stored",
+    "components": [
+     [
+      66912,
+      66913,
+      66920,
+      66921
+     ],
+     [
+      66880,
+      66881
+     ],
+     [
+      66882,
+      66891
+     ],
+     [
+      67144,
+      67145
+     ],
+     [
+      67194,
+      67195
+     ],
+     [
+      68105,
+      68109
+     ],
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ],
+     [
+      68185,
+      68189
+     ],
+     [
+      66904
+     ],
+     [
+      67176
+     ],
+     [
+      67920
+     ],
+     [
+      67928
+     ],
+     [
+      69936
+     ],
+     [
+      69968
+     ],
+     [
+      69969
+     ],
+     [
+      70162
+     ],
+     [
+      70178
+     ],
+     [
+      70179
+     ],
+     [
+      70192
+     ],
+     [
+      70193
+     ],
+     [
+      72226
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ],
+     [
+      78091
+     ]
+    ],
+    "each_component_inside_one_f58_frobenius_class": true,
+    "every_f58_frobenius_class_is_union_of_components": true,
+    "n_components": 25
+   },
+   "degree": 58,
+   "frobenius_class_sizes": {
+    "C1": 2,
+    "C11": 2,
+    "C12": 4,
+    "C14": 2,
+    "C15": 4,
+    "C2": 3,
+    "C4": 6,
+    "C6": 7,
+    "C8": 2,
+    "C9": 4
+   },
+   "frobenius_class_to_reps": {
+    "C1": [
+     66880,
+     66881
+    ],
+    "C11": [
+     67194,
+     67195
+    ],
+    "C12": [
+     67176,
+     68185,
+     68189,
+     70178
+    ],
+    "C14": [
+     70193,
+     72226
+    ],
+    "C15": [
+     69936,
+     70162,
+     73248,
+     73250
+    ],
+    "C2": [
+     66882,
+     66891,
+     67920
+    ],
+    "C4": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ],
+    "C6": [
+     66912,
+     66913,
+     66920,
+     66921,
+     68121,
+     68125,
+     69968
+    ],
+    "C8": [
+     69969,
+     70179
+    ],
+    "C9": [
+     67144,
+     67145,
+     68169,
+     68173
+    ]
+   },
+   "g58_class_map_equals_g2_and_g14": true,
+   "line_histogram": {
+    "0": 12,
+    "1": 2,
+    "2": 4,
+    "27": 2,
+    "3": 6,
+    "7": 3,
+    "9": 7
+   },
+   "max_points": 83076749736557244074100574329503745,
+   "min_points": 83076749736557241480027188964098049,
+   "n_frobenius_classes": 10,
+   "orbits_with_27_lines": [
+    66880,
+    66881
+   ],
+   "partition_equals_F4_frobenius_partition": true,
+   "partition_equals_f16384": true,
+   "partition_equals_literal_g14": true,
+   "partition_equals_literal_g2_F4": true,
+   "point_histogram": {
+    "83076749736557241480027188964098049": 2,
+    "83076749736557242056487941267521537": 2,
+    "83076749736557242344718317419233281": 6,
+    "83076749736557242632948693570945025": 8,
+    "83076749736557242921179069722656769": 9,
+    "83076749736557243209409445874368513": 7,
+    "83076749736557244074100574329503745": 2
+   },
+   "q": 288230376151711744,
+   "rows_equal_stored": true,
+   "t58_values": [
+    -2,
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  "inputs_sha256": {
+   "class_power_map.json": "774da2673c3b0f098e14819b33a1f35bf41bb5d14155870492e7f74c39be6a5d",
+   "f1024_base_change_geometry.json": "1d2babd5b3377794f3161550bdc79f94aae171a03de045d483e7b8c73c5ac3cb",
+   "f1048576_base_change_geometry.json": "cfd9ca0385b8475964ad9430f99ee158a4072c499cd32af7742ab9b1520f9128",
+   "f1073741824_base_change_geometry.json": "103327e0f288a0d59ce64f58d2fac37f89f3a00d8c5957734e49dfda9cb4f52e",
+   "f1099511627776_base_change_geometry.json": "d2348d457757d640b3eded55e9fd413a739bcfc668cc690da1a28b07048bea0c",
+   "f1125899906842624_base_change_geometry.json": "bd206bfd01b133cfae56e5e20716daf54fab31cf9387261e9d27a121b0801031",
+   "f128_base_change_geometry.json": "9c7082a68aa779242085458ce080775983a1d2235943715171e9d33cb9b83f6c",
+   "f131072_base_change_geometry.json": "e4c437d2776bc9f41f6356df8054ef04ece5adbcdebd32ad7361f3fa270743fa",
+   "f134217728_base_change_geometry.json": "ac7cab1e1df87b529357c2f47cbfb54e571c5d10845afefc185e80ee557699d6",
+   "f137438953472_base_change_geometry.json": "b62e8bd41c6f43a7b484ec1a377d858f5738e1aa0f013ce99da902ca71d03bdd",
+   "f140737488355328_base_change_geometry.json": "9622c0c5b966a33c695e337e4f0ef4625746ce22ab98c15b5bfee71809397bec",
+   "f144115188075855872_base_change_geometry.json": "ef62837f12b05dbd751b9236d8ea03e47fb04d741560383272cdaa6d39b84f11",
+   "f144115188075855872_f288230376151711744_census.py": "d20fd1b1f6398856c7ce09e0aedf9a924f339c4bd4e68cf8a795c1b4a1177c4c",
+   "f16384_base_change_geometry.json": "59c721e7f5e01ddd96b14b2bfaaeee6dbb6ba6f97a4947beb87543cc6aefaed2",
+   "f16777216_base_change_geometry.json": "09e6496d1ecf517174325726b661d77f2734a5c04faf1828fcac0acd9def10f4",
+   "f16_base_change_geometry.json": "7f1a919bb606fb79a92c093bdf96aff5276d83b06f3ad82842e6086db146fbd2",
+   "f17179869184_base_change_geometry.json": "b6fde9ca4365637abe4a292a7a9278e429704d5861ed6b7abdec81b29c5d0932",
+   "f17592186044416_base_change_geometry.json": "2fa66305f83ccc23fc6642331ea0559583acb09d0ebeade44adf6327936bebce",
+   "f18014398509481984_base_change_geometry.json": "c2cd109fc4f250fccb0912dde0159a1ad1f19b6999538d564cc9668ede5412ae",
+   "f2048_base_change_geometry.json": "841c48d1dc3cb502ea933e82d7901c5678325c5d3f7daf24f9250c2dbc9b27c7",
+   "f2097152_base_change_geometry.json": "c24c51ce7d1ec3a9fe4f4d5316879bfd101cce921d5995ae9886c33a5fe5d7d6",
+   "f2147483648_base_change_geometry.json": "664b8bd176fcd77b3143004f9558a774f7cb0241bcfbd7d6f2da47554efa4e94",
+   "f2199023255552_base_change_geometry.json": "60c6962f255ef18903bb5f3119a1246fa075ff28adec0a3ccebb5c3135455e30",
+   "f2251799813685248_base_change_geometry.json": "17d1785deee26359ddaa29f8461dec7ec2b11562c4dbd25f2f64100194ebaae4",
+   "f256_base_change_geometry.json": "e9a5379366cf98b1e2a09f662211c482dd331181ee735222e73a7a48ccf64ac4",
+   "f262144_base_change_geometry.json": "f431415aad22cb0d62362831fc951388d5a8aef1f856ffcc2946faa910ddeee9",
+   "f268435456_base_change_geometry.json": "1c852432002ffb57d67b9647c89acfa23e167e3237b2449093220702b196ac7b",
+   "f274877906944_base_change_geometry.json": "eb11b09883adf620c2db0295fe74fdc7c6cb151ce915ca903e480a5b30d601b3",
+   "f281474976710656_base_change_geometry.json": "dacaf22d94bbb28ddf0d5c3d14ad10765d2a2695b186bb64df304fca8119e15b",
+   "f288230376151711744_base_change_geometry.json": "a15027047701ee7a795600c0b44ea396046fd92e8ce59e17eec4fb6f854a7aaf",
+   "f2_isomorphism_classes.json": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac",
+   "f32768_base_change_geometry.json": "2726d3b569ce1b963f4975e8cde3a334c2048824c31fab7053afa64a97e45ced",
+   "f32_base_change_geometry.json": "37acf337023fd7d14ea6e1de7788a81c728098e2c5462d5dd87c21841b04caa5",
+   "f33554432_base_change_geometry.json": "9c4d1ed0514fea4d38e8f1fa7c43a8ebc3cb3109f0678023e8b68df1c0815e21",
+   "f34359738368_base_change_geometry.json": "6a1dc7b49c8cf7ef933acb1c18cdcfd0b7ae4800b841ad80d9e49bd10340f8ab",
+   "f35184372088832_base_change_geometry.json": "7dbaee70ffdb099bef5e3a50373001a2341970321f01d5bdbc0d5cd8fbb0d89f",
+   "f36028797018963968_base_change_geometry.json": "600bf09d4176c75d168a1a6b7cbd054037ca895086d1fd7e01fea1db208b08ba",
+   "f4096_base_change_geometry.json": "fa8f387a4d1a0a16ed5b50938afca44560958e20630e1ffdd1024dbb68a5df69",
+   "f4194304_base_change_geometry.json": "5cf63127a1f04fae442ce6a24a39125c28faabd13159a8c99937669b1438e6d6",
+   "f4294967296_base_change_geometry.json": "611b97f3117a83ce78ed85084ec9140211bddc21bf7c06835a5e8aa994280c11",
+   "f4398046511104_base_change_geometry.json": "8101fa7d303dae095b8b35b683805e3931e032748d294399f2bd0e8ef08bf9db",
+   "f4503599627370496_base_change_geometry.json": "f8011d3e04ced8cb31594dc7276062df97ba4ece34fe779fc6fa60c5aa6eae44",
+   "f4_base_change_geometry.json": "15217092d931b742cb98013c96b1a84b9933d557b52f3cc331056337ae205bc5",
+   "f4_isomorphism_classes.json": "ce8f9f55c6327c29f9ef5390c4f798f90c983a85bf8b1da92b4ae607caaff528",
+   "f512_base_change_geometry.json": "ffa23f5c71624005bb26dc84a88cb4a080c87bcea6a4b6326c68dbbbf76a418b",
+   "f524288_base_change_geometry.json": "c14d6d980c6ea49c1001a93bc7cc594fe5f22c5c6926d534ee3f037b78579ddb",
+   "f536870912_base_change_geometry.json": "15b38c0ed5475b337338d53b61dd19ae8a80c2dbe85227d2b899711cef3da6f8",
+   "f549755813888_base_change_geometry.json": "d3f42317feee7d16d2d4409ef354601cef3ba4914848a1736647d4de22ace448",
+   "f562949953421312_base_change_geometry.json": "42d976b417b9a5263ac276eb0879a9dbaf896c092c9ba70d61eeb1328a6e9877",
+   "f64_base_change_geometry.json": "d36ff4adbc2bc4392a7813adccaa83754be910beb1a7eace1e6e6a9fa83d3771",
+   "f65536_base_change_geometry.json": "27259f62156f614a4fbd2a5ccaec494863bc2174bdd6610622f53497ee042c4f",
+   "f67108864_base_change_geometry.json": "f15ac649e5e16471e2a37d5f3344ede20c96803763c7111ed339625cce4490de",
+   "f68719476736_base_change_geometry.json": "a7f3987c2a165dc19f1640db29716dd67987e70180388cb1d764252d988c46bd",
+   "f70368744177664_base_change_geometry.json": "86c73c3f03d8d32f6d80ef08fa200868f96771daf90296f8f91e08e3d317f48e",
+   "f72057594037927936_base_change_geometry.json": "788bf18afa1e407ee522ba5fd50ca15baec08c45e7be271810b0fbe475ef0561",
+   "f8192_base_change_geometry.json": "30ac16901f48a9bb5ca0ac9fcba9385b37c101fa639a1a6397a6ea6c8bbd3daf",
+   "f8388608_base_change_geometry.json": "39c85f8fbdad8fff939159f20e609a38a4f6f835f4851481f1a5b6818d92bde8",
+   "f8589934592_base_change_geometry.json": "2d494fec0aec9bb645d35187aa444a6e7950d0ece2dcd484c0603f2d6036c5da",
+   "f8796093022208_base_change_geometry.json": "7534b0bc21afac5ac45f4e41e39dda20844036151f20f10ce3a4a8632afb48d8",
+   "f8_base_change_geometry.json": "aeb19a7b43811ad7fea0e0b5ea2e1ce2ea1b86c3d19386866d00bde2c683e24d",
+   "f8_isomorphism_classes.json": "bdb8dfe697a496974c0f7b8b678927ababfcab83e233d054e624ccfdd2ad666b",
+   "f9007199254740992_base_change_geometry.json": "5d0bd4abec921ca6ba2488fc9b60f652d41299289e1620786cfb9d9bf219cbe6",
+   "field_spectrum.json": "e9c923c6625d56b6c2169e9aac232743fc024e077ac02059a3fe3b739f7e6bb0",
+   "q2_geometric_fingerprints.json": "6113d7e4d1e8e85241a9dca5d8b9626b97998c6aaddd666a7ab3473d464db740",
+   "tower_summary.json": "ac42b57171bb7c5cbef4a4e677f0574d516252e7ab2887031acabd9c5326176c",
+   "tower_summary.py": "a2f47b896eaea88785afc108e51112a1687aa22a298078302d5d62d8e5a6b143"
+  },
+  "small_q": {
+   "2": {
+    "all_36_equal_q2_plus_1_plus_q_t_and_stored_rows": true,
+    "bad": [],
+    "direct_point_histogram": {
+     "1": 1,
+     "11": 2,
+     "13": 1,
+     "15": 1,
+     "3": 3,
+     "5": 8,
+     "7": 11,
+     "9": 9
+    },
+    "log2_q": 1,
+    "method": "direct evaluation of the 36 stored F2 cubic forms at all projective points of F_q^4",
+    "projective_points_enumerated": 15,
+    "q": 2,
+    "seconds": 0.0
+   },
+   "4": {
+    "all_36_equal_q2_plus_1_plus_q_t_and_stored_rows": true,
+    "bad": [],
+    "direct_point_histogram": {
+     "17": 2,
+     "21": 6,
+     "25": 8,
+     "29": 9,
+     "33": 7,
+     "45": 2,
+     "9": 2
+    },
+    "log2_q": 2,
+    "method": "direct evaluation of the 36 stored F2 cubic forms at all projective points of F_q^4",
+    "projective_points_enumerated": 85,
+    "q": 4,
+    "seconds": 0.001
+   },
+   "8": {
+    "all_36_equal_q2_plus_1_plus_q_t_and_stored_rows": true,
+    "bad": [],
+    "direct_point_histogram": {
+     "105": 4,
+     "121": 2,
+     "49": 2,
+     "57": 7,
+     "65": 2,
+     "73": 9,
+     "81": 2,
+     "89": 8
+    },
+    "log2_q": 3,
+    "method": "direct evaluation of the 36 stored F2 cubic forms at all projective points of F_q^4",
+    "projective_points_enumerated": 585,
+    "q": 8,
+    "seconds": 0.009
+   },
+   "method": "literal g^e partitions checked against every stored per-field partition (all 58 fields); direct F2/F4/F8 point counts from stored cubic forms"
+  },
+  "subfields": {
+   "f57": {
+    "F2097152_subfield": false,
+    "F524288_subfield": true,
+    "F8_subfield": true,
+    "degree": 57,
+    "partition_equals_F2097152": true,
+    "partition_equals_F8": true,
+    "proper_subfields_in_tower": [
+     2,
+     8,
+     524288
+    ]
+   },
+   "f58": {
+    "F16384_subfield": false,
+    "F4_subfield": true,
+    "F536870912_subfield": true,
+    "degree": 58,
+    "partition_equals_F16384": true,
+    "partition_equals_F4": true,
+    "proper_subfields_in_tower": [
+     2,
+     4,
+     536870912
+    ]
+   }
+  },
+  "tower_summary": {
+   "geo_bounds": {
+    "1024": [
+     9,
+     24
+    ],
+    "1048576": [
+     6,
+     21
+    ],
+    "1073741824": [
+     5,
+     20
+    ],
+    "1099511627776": [
+     5,
+     21
+    ],
+    "1125899906842624": [
+     9,
+     24
+    ],
+    "131072": [
+     18,
+     36
+    ],
+    "134217728": [
+     11,
+     30
+    ],
+    "137438953472": [
+     18,
+     36
+    ],
+    "140737488355328": [
+     18,
+     36
+    ],
+    "144115188075855872": [
+     12,
+     30
+    ],
+    "16384": [
+     10,
+     25
+    ],
+    "16777216": [
+     3,
+     19
+    ],
+    "17179869184": [
+     10,
+     25
+    ],
+    "17592186044416": [
+     7,
+     25
+    ],
+    "18014398509481984": [
+     5,
+     21
+    ],
+    "2048": [
+     18,
+     36
+    ],
+    "2097152": [
+     12,
+     30
+    ],
+    "2147483648": [
+     18,
+     36
+    ],
+    "2199023255552": [
+     18,
+     36
+    ],
+    "2251799813685248": [
+     12,
+     30
+    ],
+    "256": [
+     6,
+     22
+    ],
+    "262144": [
+     5,
+     21
+    ],
+    "268435456": [
+     7,
+     22
+    ],
+    "274877906944": [
+     10,
+     25
+    ],
+    "281474976710656": [
+     3,
+     19
+    ],
+    "288230376151711744": [
+     10,
+     25
+    ],
+    "32768": [
+     10,
+     29
+    ],
+    "33554432": [
+     17,
+     35
+    ],
+    "34359738368": [
+     17,
+     35
+    ],
+    "35184372088832": [
+     9,
+     29
+    ],
+    "36028797018963968": [
+     17,
+     35
+    ],
+    "4096": [
+     4,
+     19
+    ],
+    "4194304": [
+     10,
+     25
+    ],
+    "4294967296": [
+     6,
+     22
+    ],
+    "4398046511104": [
+     6,
+     21
+    ],
+    "4503599627370496": [
+     7,
+     25
+    ],
+    "512": [
+     11,
+     30
+    ],
+    "524288": [
+     18,
+     36
+    ],
+    "536870912": [
+     18,
+     36
+    ],
+    "549755813888": [
+     12,
+     30
+    ],
+    "562949953421312": [
+     18,
+     36
+    ],
+    "65536": [
+     6,
+     22
+    ],
+    "67108864": [
+     10,
+     25
+    ],
+    "68719476736": [
+     3,
+     19
+    ],
+    "70368744177664": [
+     10,
+     25
+    ],
+    "72057594037927936": [
+     6,
+     22
+    ],
+    "8192": [
+     18,
+     36
+    ],
+    "8388608": [
+     18,
+     36
+    ],
+    "8589934592": [
+     12,
+     30
+    ],
+    "8796093022208": [
+     18,
+     36
+    ],
+    "9007199254740992": [
+     18,
+     36
+    ]
+   },
+   "n_27_line_orbits": [
+    0,
+    2,
+    2,
+    5,
+    2,
+    15,
+    0,
+    11,
+    4,
+    6,
+    0,
+    24,
+    0,
+    2,
+    4,
+    11,
+    0,
+    17,
+    0,
+    9,
+    2,
+    2,
+    0,
+    30,
+    2,
+    2,
+    4,
+    5,
+    0,
+    19,
+    0,
+    11,
+    2,
+    2,
+    2,
+    26,
+    0,
+    2,
+    2,
+    15,
+    0,
+    15,
+    0,
+    5,
+    6,
+    2,
+    0,
+    30,
+    0,
+    6,
+    2,
+    5,
+    0,
+    17,
+    2,
+    11,
+    2,
+    2
+   ],
+   "n_frobenius_classes": [
+    18,
+    10,
+    12,
+    7,
+    17,
+    6,
+    18,
+    6,
+    11,
+    9,
+    18,
+    4,
+    18,
+    10,
+    10,
+    6,
+    18,
+    5,
+    18,
+    6,
+    12,
+    10,
+    18,
+    3,
+    17,
+    10,
+    11,
+    7,
+    18,
+    5,
+    18,
+    6,
+    12,
+    10,
+    17,
+    3,
+    18,
+    10,
+    12,
+    5,
+    18,
+    6,
+    18,
+    7,
+    9,
+    10,
+    18,
+    3,
+    18,
+    9,
+    12,
+    7,
+    18,
+    5,
+    17,
+    6,
+    12,
+    10
+   ],
+   "n_rows": 58,
+   "new_group_memberships": {
+    "144115188075855872": [
+     [
+      8,
+      2097152,
+      8589934592,
+      549755813888,
+      2251799813685248,
+      144115188075855872
+     ]
+    ],
+    "288230376151711744": [
+     [
+      4,
+      16384,
+      4194304,
+      67108864,
+      17179869184,
+      274877906944,
+      70368744177664,
+      288230376151711744
+     ]
+    ]
+   },
+   "new_rows": {
+    "144115188075855872": {
+     "aut": null,
+     "degree": 57,
+     "invariants_complete": null,
+     "iso_classes_exact": false,
+     "max_points": 20769187434139311522928301847871489,
+     "min_points": 20769187434139310225891609165168641,
+     "n_27_line_orbits": 2,
+     "n_frobenius_classes": 12,
+     "n_iso_classes_lower": 12,
+     "n_iso_classes_upper": 30,
+     "partition_sizes": {
+      "2": 6,
+      "3": 2,
+      "4": 3,
+      "6": 1
+     },
+     "q": 144115188075855872,
+     "t_values": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      5,
+      7
+     ]
+    },
+    "288230376151711744": {
+     "aut": null,
+     "degree": 58,
+     "invariants_complete": null,
+     "iso_classes_exact": false,
+     "max_points": 83076749736557244074100574329503745,
+     "min_points": 83076749736557241480027188964098049,
+     "n_27_line_orbits": 2,
+     "n_frobenius_classes": 10,
+     "n_iso_classes_lower": 10,
+     "n_iso_classes_upper": 25,
+     "partition_sizes": {
+      "2": 4,
+      "3": 1,
+      "4": 3,
+      "6": 1,
+      "7": 1
+     },
+     "q": 288230376151711744,
+     "t_values": [
+      -2,
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    }
+   },
+   "row_mismatches": [],
+   "same_partition_groups": [
+    [
+     2,
+     128,
+     2048,
+     8192,
+     131072,
+     524288,
+     8388608,
+     536870912,
+     2147483648,
+     137438953472,
+     2199023255552,
+     8796093022208,
+     140737488355328,
+     562949953421312,
+     9007199254740992
+    ],
+    [
+     4,
+     16384,
+     4194304,
+     67108864,
+     17179869184,
+     274877906944,
+     70368744177664,
+     288230376151711744
+    ],
+    [
+     8,
+     2097152,
+     8589934592,
+     549755813888,
+     2251799813685248,
+     144115188075855872
+    ],
+    [
+     16,
+     268435456,
+     17592186044416,
+     4503599627370496
+    ],
+    [
+     32,
+     33554432,
+     34359738368,
+     36028797018963968
+    ],
+    [
+     64,
+     4398046511104
+    ],
+    [
+     256,
+     65536,
+     4294967296,
+     72057594037927936
+    ],
+    [
+     512,
+     134217728
+    ],
+    [
+     1024,
+     1125899906842624
+    ],
+    [
+     262144,
+     18014398509481984
+    ],
+    [
+     16777216,
+     281474976710656
+    ]
+   ],
+   "stored_partitions_equal_literal_for_all_q": true,
+   "subfield_divisor_pairs_checked": 189,
+   "t_values_last_two": {
+    "144115188075855872": [
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     5,
+     7
+    ],
+    "288230376151711744": [
+     -2,
+     0,
+     1,
+     2,
+     3,
+     4,
+     7
+    ]
+   }
+  }
+ },
+ "n_checks": 146,
+ "n_checks_passed": 146,
+ "subject": "Round-49 independent verification: F144115188075855872 and F288230376151711744 base changes (K2998), 58-field tower_summary (K2977)",
+ "verifier": "verify_f144115188075855872_f288230376151711744_geometry.py"
+}
