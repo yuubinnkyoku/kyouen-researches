@@ -1,0 +1,25 @@
+cl_explicit.py run log (fast lane session 1717z part 2, 2026-12-23).
+Usage: python3 scripts/cl_explicit.py 3 5 7 --qk=7
+       python3 scripts/cl_explicit.py 11 13 17 19 --qk=13
+(run from the kit root; K-info MITM run for q <= qk)
+
+q=3: A True, B True, E True, C True, D True (2 sols), K-info True (5 sols)  [0.0s]
+q=5: A True, B True, E True, C True, D True (4 sols), K-info False (7 sols)  [0.1s]
+q=7: A True, B True, E True, C True, D True (6 sols), K-info False (11 sols)  [0.4s]
+q=11: A True, B True, E True, C True, D True (10 sols), K-info False (25 sols)  [6.6s]
+q=13: A True, B True, E True, C True, D True (12 sols), K-info False (35 sols)  [20.2s]
+q=17: A True, B True, E True, C True, D True (16 sols)  [18.6s]
+q=19: A True, B True, E True, C True, D True (18 sols)  [31.2s]
+ALL PASS
+
+A  eps closed form chi(2)*(-1)^(i+h)              (Lemma R (i))
+B  rho constant per spread, closed form           (Lemma R (ii))
+C  explicit family satisfies the class-level      (Theorem E, no
+   (Sy_i) for ALL q+1 classes, directly            character reduction)
+   against the geometry
+D  enumerated m=h valid y == explicit family      (CL2 existence)
+E  Jacobi identity for all a, b                    (Lemma J)
+K  {-2..2}^q cap ker C: constants only?           (FALSE for q >= 5:
+                                                    counterexamples, see
+                                                    notes/cl-explicit.md
+                                                    Sec. 6)
