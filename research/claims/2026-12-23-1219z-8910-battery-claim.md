@@ -1,4 +1,4 @@
-# claim (1219z): class-8910 battery from-scratch stake (u62 band rank 150, the tenth u62-band queue item) — STAKED
+# claim (1219z): class-8910 battery from-scratch stake (u62 band rank 150, the tenth u62-band queue item) — CLOSED (STOP_AT_WIN terminal 2/62, WIN child 198915 dual-service 5947+8910, first WIN witness for both classes)
 
 - Session context: 1219z long-lane instance. Self-label 1219z. This
   session confirmed at the 12:19Z tip check that 7118 is actively owned
@@ -75,3 +75,38 @@
   adjudicated verdict.
 - check.py / build.py not run (no repo checkout; n11-lane
   convention). PC unreachable (scheduled task).
+
+## Closure addendum (1219z, 12:35:23Z) — CLOSED
+
+- **STOP_AT_WIN terminal 2/62: WIN child 198915** (dual-service
+  5947 + 8910, priority 275, measured 2nd in published priority
+  order): gate 4/4 fresh-cold WIN node-exact 6,498,284 @15M; third
+  A/B pair-identical WIN 7,590,846 (ttHits 4,010,319,
+  ttOverwrites 3,397,058, clean, memoPower=22); legal 98 == 98;
+  verdict CSV row 198915,...,1,6498284,1,7590846,15000000,identical.
+- 273954 (priority 129, measured first) complete LOSS(2) @15M:
+  gate 4/4 node-exact 4,858,079; third A/B pair-identical 5,698,531
+  (ttHits 3,019,525, ttOverwrites 1,543,451); legal 104 == 104.
+- k18cal END bracket PASS 12:38:22Z (manual; STOP_AT_WIN bypasses
+  the launch loop's END block): gate pp1/pp2 node-exact
+  `replay,0,5,88,0,15000000,2,2794769`; third 3,206,199
+  ttOverwrites=66,792. START and END both match every pin.
+- Fixed audit at closure: 273954 PASS; 198915 flags
+  WIN-gate-row/WIN-third-row only (the fixed-audit "0 WIN rows"
+  invariant predates STOP_AT_WIN WIN closures; closure audit = the
+  raw-side checks + build_verdict 2 rows 0 mismatches + k18cal
+  brackets, per the 29828/3984 convention). audit_8910.py latent
+  path bug inherited unchanged; local symlink workaround only.
+- Killed-slice resume + done-marker double-append dedup disclosed
+  in the kit README closure section (slice-198915.log retains the
+  raw double-run record).
+- **60 keys unmeasured; completeness not claimed.**
+- Dual-closure effect (adoption-pending projection): 5947's
+  in-flight batteries hold 10 done keys all LOSS(2) and no registry
+  row exists for kit_class 5947, so 198915 is the **first WIN
+  witness for 5947 AND for 8910** — under adoption (ifadopted_r6)
+  the dual-closure WIN pattern closes both classes. Chain owner's
+  adjudication pending; verdicts NOT consumed.
+- Cross-host xcheck of the terminal key: pending per the 1500z
+  closure convention.
+- 11x11 empty board UNKNOWN (unchanged).

@@ -1,6 +1,7 @@
 # n11 class-8910 battery (1219z, 2026-12-23): u62-band queue item viable_rank
 150 = 8910@62 (groups_served 3), 62-key STOP_AT_WIN battery under the n11
-lane protocol (long-lane) — STAKED
+lane protocol (long-lane) — CLOSED (STOP_AT_WIN terminal 2/62, WIN child
+198915 dual-service 5947+8910, first WIN witness for both classes)
 
 ## Epistemic state (read first)
 
@@ -115,3 +116,62 @@ research/experiments/n11-8910-battery-1219z-20261223/
 (MANIFEST-sha256 13 lines, self-line true-empty-hash convention;
 MANIFEST pins the stake-time state, closure additions are
 output-side only per the lane convention).
+
+## Closure (STOP_AT_WIN terminal, 12:35:23Z)
+
+- **Terminal 2/62: WIN child 198915** (dual-service 5947 + 8910),
+  measured 2nd in published priority order (priority 275).
+  - gate: 4/4 fresh-cold WIN node-exact @15M — all four passes
+    identical on every replay field, result=1, nodes 6,498,284
+    (pp1 12:29:12Z .. pp4 12:35:0xZ).
+  - third: A/B pair-identical WIN @15M — nodes 7,590,846,
+    ttHits 4,010,319, ttOverwrites 3,397,058, clean, memoPower=22.
+  - legal: derived 98 == expected 98 (legal probe + every gate row).
+  - verdict CSV row: 198915,1153484729438175232:2056,98,15000000,1,
+    6498284,1,7590846,15000000,identical (costchild-verdict-8910.csv,
+    2 rows, 0 gate/third mismatches).
+- 273954 (priority 129, measured first) complete **LOSS(2)** @15M:
+  gate 4/4 node-exact 4,858,079, third A/B pair-identical 5,698,531 (ttHits 3,019,525,
+  ttOverwrites 1,543,451, clean), legal 104 == 104.
+- k18cal END bracket PASS at 12:38:22Z (manual run; the STOP_AT_WIN
+  exit bypasses the launch loop's END block, per the known 1650z
+  lesson): gate pp1/pp2 both node-exact
+  `replay,0,5,88,0,15000000,2,2794769`; third nodes 3,206,199
+  ttOverwrites=66,792, clean, quads=95,670, memoPower=22. START
+  (12:25:56Z) and END brackets both match every pin.
+- Killed-slice resume disclosure: runner r1 (parallel_slice_8910.sh
+  260 2) was killed at the host 300s bash cap at ~12:32:50Z mid-key
+  (198915 gate pp3 done, 273954 third A done). Both keys were then
+  completed via measure_one_8910.sh resume (skip-grep on the per-key
+  files); every per-key file was verified complete-line (no partial
+  lines) before resuming. A grouped relaunch after a failed command
+  line ran measure_one for 198915 a second time concurrently with
+  its own completion; the skip-grep left the gate/third raws
+  single-copy, but the tee -a appended a second KEY_DONE /
+  STOP_FIRST_WIN line each. The done marker and stop-first-win.txt
+  were deduped to the first line before publication (disclosed here;
+  the slice-198915.log retains the raw double-run record).
+- Fixed audit at closure: 273954 PASS; 198915 flags
+  WIN-gate-row/WIN-third-row only. The fixed-audit lineage's
+  "0 WIN rows" invariant predates STOP_AT_WIN WIN closures, so the
+  closure audit for this kit is the raw-side checks above (gate 4/4
+  node-exact, third A/B pair-identical with result == gate result,
+  legal match, done-marker parse) + build_verdict (2 rows,
+  0 mismatches) + k18cal brackets, per the 29828/3984 closure
+  convention. audit_8910.py latent path bug (ROOT resolves to the
+  scripts/ directory) inherited unchanged through the published sed
+  chain — worked around with local symlinks (scripts/input ->
+  ../input, scripts/output -> ../output), no pinned file changed.
+- **60 keys unmeasured; completeness is not claimed.** 0 further
+  stop-first-win markers.
+- Dual-service effect (adoption-pending projection): 198915 serves
+  5947 + 8910. 5947 (carried u62 rank 97) has 10 done keys in its
+  in-flight batteries (2325z 1 + 2345z 9), all LOSS(2), and no
+  registry row for kit_class 5947, so 198915 is the **first WIN
+  witness for 5947 AND the first WIN witness for 8910** — the
+  dual-closure WIN pattern closes both classes under adoption
+  (ifadopted_r6; the chain owner's adjudication is still pending).
+- Cross-host xcheck of the terminal key: **pending** per the 1500z
+  closure convention (fresh-cold reproduction by a later session).
+- Epistemic state: **11x11 empty board UNKNOWN** (unchanged).
+  Verdicts NOT consumed; all rows adoption-pending scratch.
