@@ -1830,6 +1830,10 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   E6: signed=72 sixers 25/25; line=36 double sixes 24。**初版の canon 欠陥
   (± 同一視で root-line を計算) を muse が指摘 → 丸 318 で修正**。
   F4 (25/17/18/12), G2 (6/5/5/5) は muse 計算。
+- deepseek 独立検証: K3065 全数値一致; K3066 8 群の 17 fields 一致、
+  E6 `charpoly_refines_line_rootct=False` の誤りを指摘 → 丸 320 で True に修正
+  (charpoly 25 型全て相異なるため)。D4/Carter Lemma 27 の structural check も実施。
+  muse は canon 欠陥・Das 係数分解・F4/G2・文献を提供。
 - 新ゲート CFGSTAT/* 3 + WEYLROOT/* 3 → **817 ゲート / 494 テスト** (0 failed, OK)。
 - 残り: signed rootct⇒charpoly の一般証明 (E7/E8), uniform-over-iso stats,
   joint moments, odd q 直接検証, incidence schemes (135/216), twist/H¹。

@@ -38,7 +38,7 @@ X_S = #S(F_q) for S = 27 lines, 36 double sixes, 45 tritangent planes, 72 sixers
   (形重みは 1, 1/2, 1, 9/16) で大きく異なる。
 - 検証: 24 q 値 (2..128) で係数公式 = 直接評価 (mismatches 0); q=2 は 36 orbit の
   size 重み (322560 forms) と一致; variance は u⁰..u⁸ で直接 E[X²]−E[X]² と一致。
-- opencode muse の批判・文献レビューを反映; deepseek の独立検証は進行中 (追記)。
+- opencode muse の批判・文献レビューを反映; deepseek の独立検証完了 (下記 追記)。
 
 ## K3066: signed root cycle type vs reflection charpoly (weyl_root_separation.py)
 
@@ -82,7 +82,7 @@ muse が指摘 (canon 欠陥) → 丸 318 で signed と line を別実装で再
   line 12 (signed strict refine; 18<25 で分離せず)。G2: 6 類, charpoly 5,
   signed 5, line 5 (2 reflection 類が衝突)。
 - 検証: 位数・類数・root 数・和=群位数; 既知類数と一致; muse の corrected table と
-  8 群全一致; deepseek の独立再検証は進行中 (追記)。
+  8 群全一致; deepseek の独立再検証完了 (下記 追記)。
 
 ## 検証・数値
 
@@ -92,7 +92,7 @@ muse が指摘 (canon 欠陥) → 丸 318 で signed と line を別実装で再
 - 並行レーンが K3065/K3066 を一時取得したが、向こうが K3067/K3068 に再採番
   (origin で確認)。本シリーズの K3065/K3066 はそのまま。
 - subagent: muse (round 3 review, 21.6KB; Das 係数分解・uniform vs stack・canon 欠陥・
-  F4/G2・Carter 文献) と deepseek (独立検証; 進行中) を利用。
+  F4/G2・Carter 文献) と deepseek (独立検証; 完了) を利用。
 
 ## 残る問い・次の方向
 
@@ -116,3 +116,24 @@ muse が指摘 (canon 欠陥) → 丸 318 で signed と line を別実装で再
   `output/weyl_root_separation.{json,log}`,
   `output/opencode_round3_muse_answer.md`, `output/run_round3_checks.log`
 - K 項目: `research/knowledge/items/K3065-*`, `K3066-*`
+
+## 追記 (2026-12-24, subagent 検証完了 / 丸 320)
+
+- **deepseek-v4.1-flash-free 独立検証** (`output/opencode_round3_ds_answer.md`,
+  `round3_independent_ds.py`, `output/round3_independent_ds.json`):
+  - K3065: 4 schemes の mean/E[X²]/E[tX]/variance 係数、24 q 値、q=2 orbit 平均を
+    独立再計算し全一致。all numeric tables match。
+  - K3066: 8 群の 17 summary fields すべて一致 (corrected signed/line table);
+    E6 参照の **`charpoly_refines_line_rootct` が False は誤り (True が正しい)**
+    と指摘 → 丸 320 で修正 (charpoly 25 型全て異なるため定義上 True)。
+  - D4/Carter Lemma 27 の structural check: x⁴−1 の charpoly 衝突は 3 つの
+    order-4 サイズ 24 類 (signed cycle type (1,+)(1,-)(2,-) と (4,+) の 2 split 類);
+    3 類とも signed rootct [4⁴,2²] / line rootct [4²,2²] で区別不能。
+- **muse-ember-1.1-free レビュー** (`output/opencode_round3_muse_answer.md`):
+  - K3065: Das 係数 a_j の ±既約キャラクタ分解、平均の orthogonality 導出、
+    stack/form 平均 vs 一様-over-iso 平均 (q=2: 16/9,13/9,9/4,11/6)、文献 status。
+  - K3066: 旧 script の canon 欠陥 (signed ではなく root-line を計算) を指摘。
+    corrected table (signed vs line)、F4 (25/17/18/12)・G2 (6/5/5/5)、
+    Carter Lemma 27 の解釈。
+- 丸 320 で E6 flag を修正し、deepseek/muse の成果を repo に統合。
+  最終: **817 ゲート 0 失敗 / 494 テスト OK**; K3065–K3066 validation エラー 0。

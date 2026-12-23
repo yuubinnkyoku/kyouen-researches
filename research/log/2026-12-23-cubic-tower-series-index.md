@@ -155,4 +155,5 @@ roots/double-six 独立計算)。詳細ログ `2026-12-24-cubic-scheme-zeta-func
 
 新ゲート `CFGSTAT/*` (3) + `WEYLROOT/*` (3) = 6 → **817 ゲート 0 失敗 / 494 テスト OK**。
 subagent: muse (round 3 review 21.6KB; Das 係数分解, canon 欠陥指摘, F4/G2, Carter 文献),
-deepseek (独立検証; 結果追記)。詳細ログ `2026-12-24-cubic-stats-and-weyl-root-separation.md`。
+deepseek (独立検証完了: K3065 全一致, K3066 E6 flag 修正, D4/Carter check)。
+詳細ログ `2026-12-24-cubic-stats-and-weyl-root-separation.md`。
