@@ -9258,6 +9258,39 @@ def gate_isotypic_decomposition_center():
     return {"isotypic_dims": iso, "center_dim": 10, "orbits": 11}
 
 
+def gate_trace_conditional_variance():
+    """Variance of configuration counts explained by trace (K3108)."""
+    import json
+    with open(os.path.join(OUT, "trace_conditional_variance.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    p = d["per_scheme"]
+    gate("ETATRACE/eta2_Haar_q2_expected_values",
+         all(ch.values())
+         and p["sixerline432"]["Haar"]["eta2"] == "2014/2275"
+         and p["sixerline432"]["q2"]["eta2"] == "47077/48675"
+         and p["lines27"]["Haar"]["eta2"] == "86984375/112540428"
+         and p["ds36"]["Haar"]["eta2"] == "8798102/28135107"
+         and p["tri45"]["Haar"]["eta2"] == "41123105/112540428"
+         and p["sixers72"]["Haar"]["eta2"] == "15874/31577"
+         and ch["eta2_Haar_expected"] and ch["eta2_q2_expected"],
+         [p["sixerline432"]["Haar"]["eta2"],
+          p["sixerline432"]["q2"]["eta2"]])
+    gate("ETATRACE/eta2_ge_linear_R2_ds_tri_linear_zero",
+         ch["eta2_ge_R2_all"] and ch["ds_tri_Haar_linear_R2_zero"]
+         and p["lines27"]["Haar"]["linear_R2"] == "1/2"
+         and p["sixers72"]["Haar"]["linear_R2"] == "1/4"
+         and p["sixerline432"]["Haar"]["linear_R2"] == "4/25",
+         [p["ds36"]["Haar"]["linear_R2"], p["tri45"]["Haar"]["linear_R2"]])
+    gate("ETATRACE/flags_int_sixerline_dsline_symmetry",
+         ch["flags_eq_int"] and ch["sixerline_eq_dsline"],
+         [p["flags135"]["Haar"]["eta2"], p["int135"]["Haar"]["eta2"]])
+    return {"eta2_sixerline_Haar": "2014/2275",
+            "eta2_sixerline_q2": "47077/48675",
+            "eta2_ds_Haar": "8798102/28135107"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10015,6 +10048,7 @@ def main():
     ordered_tuple_orthogonal_complement_out = gate_ordered_tuple_orthogonal_complement()
     hecke_algebra_dimension_out = gate_hecke_algebra_dimension()
     isotypic_decomposition_center_out = gate_isotypic_decomposition_center()
+    trace_conditional_variance_out = gate_trace_conditional_variance()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10319,6 +10353,7 @@ def main():
         "ordered_tuple_orthogonal_complement": ordered_tuple_orthogonal_complement_out,
         "hecke_algebra_dimension": hecke_algebra_dimension_out,
         "isotypic_decomposition_center": isotypic_decomposition_center_out,
+        "trace_conditional_variance": trace_conditional_variance_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

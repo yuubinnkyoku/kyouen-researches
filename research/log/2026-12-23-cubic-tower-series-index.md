@@ -497,3 +497,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `ISOCTR/*` (3) → **905 ゲート 0 失敗 / 582 テスト OK**。
 詳細ログ `2026-12-24-isotypic-decomposition-center.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 33 / 丸 386–388): trace が説明する分散 (η²)
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3108](../knowledge/items/K3108-trace-conditional-variance-eta2.md) | computation | computed | **trace が説明する分散**: 相関比 η² Haar .313–.885, q=2 .412–.967; 線形 R² はずっと小さい (ds/tri Haar 0); conditional means 全 trace 値 |
+
+新ゲート `ETATRACE/*` (3) → **908 ゲート 0 失敗 / 585 テスト OK**。
+詳細ログ `2026-12-24-trace-conditional-variance.md`。

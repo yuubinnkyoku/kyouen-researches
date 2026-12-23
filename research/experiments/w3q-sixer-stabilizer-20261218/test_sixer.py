@@ -6464,6 +6464,37 @@ class IsotypicDecCenterTests(unittest.TestCase):
                              if v == 1), 9)
 
 
+class TraceConditionalVarianceTests(unittest.TestCase):
+    """Variance of configuration counts explained by trace (K3108)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "trace_conditional_variance.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_eta2_selected(self):
+        d = self.d
+        p = d["per_scheme"]
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(p["sixerline432"]["Haar"]["eta2"], "2014/2275")
+        self.assertEqual(p["sixerline432"]["q2"]["eta2"], "47077/48675")
+        self.assertEqual(p["lines27"]["Haar"]["eta2"],
+                         "86984375/112540428")
+
+    def test_eta2_ge_linear(self):
+        p = self.d["per_scheme"]
+        self.assertTrue(self.d["checks"]["eta2_ge_R2_all"])
+        self.assertEqual(p["ds36"]["Haar"]["linear_R2"], "0")
+        self.assertEqual(p["tri45"]["Haar"]["linear_R2"], "0")
+
+    def test_symmetry(self):
+        d = self.d
+        self.assertTrue(d["checks"]["flags_eq_int"])
+        self.assertTrue(d["checks"]["sixerline_eq_dsline"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

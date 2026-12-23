@@ -530,3 +530,14 @@ trace モーメントの文献照合、twist/H¹。
   center dim10 (idempotent rank = isotypic dim); M_1=11 = V 上の W-orbit 数
   (pairs351 のみ2 orbits, 他9 sets transitive)。
 - 検証: **905 ゲート 0 失敗 / 582 テスト OK**; K3107 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 33 / 丸 386–388): trace が説明する分散 (η²)
+
+詳細: `research/log/2026-12-24-trace-conditional-variance.md`。
+
+- K3108: E[X_S|t] の相関比 η²: Haar .313–.885, q=2 .412–.967;
+  sixerline/dsline 最大 (.885/.967), ds36 最小; 線形 R² はずっと小さい
+  (ds/tri Haar 0)。trace との関係は強く非線形。
+- 検証: **908 ゲート 0 失敗 / 585 テスト OK**; K3108 validation エラー 0。

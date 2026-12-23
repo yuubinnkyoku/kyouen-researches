@@ -13359,10 +13359,34 @@
    ],
    "gate": "ISOCTR/orbits_11_pairs351_2_others_transitive",
    "ok": true
+  },
+  {
+   "detail": [
+    "2014/2275",
+    "47077/48675"
+   ],
+   "gate": "ETATRACE/eta2_Haar_q2_expected_values",
+   "ok": true
+  },
+  {
+   "detail": [
+    "0",
+    "0"
+   ],
+   "gate": "ETATRACE/eta2_ge_linear_R2_ds_tri_linear_zero",
+   "ok": true
+  },
+  {
+   "detail": [
+    "130527559/196945749",
+    "130527559/196945749"
+   ],
+   "gate": "ETATRACE/flags_int_sixerline_dsline_symmetry",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 905,
+ "gates_total": 908,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -16185,6 +16209,11 @@
   "chi_degree": 6,
   "chi_on_reflection": 4,
   "inner_t_t": "2"
+ },
+ "trace_conditional_variance": {
+  "eta2_ds_Haar": "8798102/28135107",
+  "eta2_sixerline_Haar": "2014/2275",
+  "eta2_sixerline_q2": "47077/48675"
  },
  "trace_power_character_check": {
   "fs": 1,
