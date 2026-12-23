@@ -4161,6 +4161,37 @@ class TowerPeriodicityTests(unittest.TestCase):
         self.assertEqual(d["identity_degrees"][-1], 61)
 
 
+class GcdMissingTypesTests(unittest.TestCase):
+    """The five gcd(d,360) types missing from d=1..64 (K3004)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gcd_missing_types.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_completeness(self):
+        d = self.d
+        self.assertEqual(d["gcd_types_completed"], [72, 90, 120, 180, 360])
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["checks"]["gcd64_and_missing_cover_24_divisors"])
+        self.assertEqual([f["classes"]["n"] for f in d["fields"]],
+                         [2, 4, 2, 2, 1])
+
+    def test_fields(self):
+        fs = {f["degree"]: f for f in self.d["fields"]}
+        self.assertEqual(fs[72]["classes"]["sizes"], {"C1": 32, "C15": 4})
+        self.assertEqual(fs[72]["bounds"], {"lower": 2, "upper": 19})
+        self.assertEqual(fs[90]["classes"]["sizes"],
+                         {"C1": 21, "C2": 5, "C3": 4, "C4": 6})
+        self.assertEqual(fs[90]["bounds"], {"lower": 4, "upper": 20})
+        self.assertEqual(fs[120]["classes"]["sizes"], {"C1": 34, "C11": 2})
+        self.assertEqual(fs[180]["classes"]["sizes"], {"C1": 30, "C3": 6})
+        self.assertEqual(fs[360]["classes"]["sizes"], {"C1": 36})
+        self.assertEqual(fs[360]["bounds"], {"lower": 1, "upper": 18})
+        self.assertEqual(fs[360]["n_27_line_orbits"], 36)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

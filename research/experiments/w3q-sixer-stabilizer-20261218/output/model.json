@@ -10041,10 +10041,86 @@
    ],
    "gate": "VERIFYPERIODICITY/raw_64_fields_and_W_E6_enumeration_confirmed",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     72,
+     90,
+     120,
+     180,
+     360
+    ],
+    24
+   ],
+   "gate": "GCDTYPES/five_missing_gcd_types_complete_24_types",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     2,
+     4,
+     2,
+     2,
+     1
+    ],
+    [
+     19,
+     20,
+     18,
+     18,
+     18
+    ]
+   ],
+   "gate": "GCDTYPES/counts_t_values_27orbits_closure_bounds_for_72_90_120_180_360",
+   "ok": true
+  },
+  {
+   "detail": [
+    5,
+    "agree"
+   ],
+   "gate": "VERIFYGCDTYPES/agrees_all_claims_verified_five_fields",
+   "ok": true
+  },
+  {
+   "detail": [
+    24,
+    true
+   ],
+   "gate": "VERIFYGCDTYPES/closure_sources_w_e6_enumeration_and_24_completeness",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 716,
+ "gates_total": 720,
+ "gcd_missing_types": {
+  "bounds": [
+   [
+    2,
+    19
+   ],
+   [
+    4,
+    20
+   ],
+   [
+    2,
+    18
+   ],
+   [
+    2,
+    18
+   ],
+   [
+    1,
+    18
+   ]
+  ],
+  "n_24": 24,
+  "n_missing_types": 5
+ },
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -12813,6 +12889,11 @@
   "n_checks": 102,
   "n_f18446744073709551616": 6,
   "n_f9223372036854775808": 11
+ },
+ "verify_gcd_missing_types": {
+  "n_checks": 5,
+  "n_fields": 5,
+  "verdict": "agree"
  },
  "verify_tower_periodicity": {
   "group_order": 51840,

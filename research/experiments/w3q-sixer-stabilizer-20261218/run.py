@@ -6750,6 +6750,76 @@ def gate_verify_tower_periodicity():
     return {"n_claims": 7, "n_rows_compared": 64, "group_order": 51840}
 
 
+def gate_gcd_missing_types():
+    """The five gcd(d,360) types missing from d=1..64 (d=72,90,120,180,360) (K3004)."""
+    import json
+    with open(os.path.join(OUT, "gcd_missing_types.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    fs = {f["degree"]: f for f in d["fields"]}
+    ch = d["checks"]
+    gate("GCDTYPES/five_missing_gcd_types_complete_24_types",
+         d["gcd_types_completed"] == [72, 90, 120, 180, 360]
+         and all(ch.values())
+         and ch["five_missing_gcd_types"] is True
+         and ch["gcd64_and_missing_cover_24_divisors"] is True
+         and ch["24_types_total"] is True
+         and ch["class_counts_2_4_2_2_1"] is True,
+         [d["gcd_types_completed"], 24])
+    expect = {
+        72: ({"C1": 32, "C15": 4}, [2, 7], 32, 19, [2, 19]),
+        90: ({"C1": 21, "C2": 5, "C3": 4, "C4": 6}, [-1, 3, 7], 21, 20,
+             [4, 20]),
+        120: ({"C1": 34, "C11": 2}, [-2, 7], 34, 18, [2, 18]),
+        180: ({"C1": 30, "C3": 6}, [-1, 7], 30, 18, [2, 18]),
+        360: ({"C1": 36}, [7], 36, 18, [1, 18]),
+    }
+    ok = True
+    for dg, (sizes, tv, n27, ncl, b) in expect.items():
+        f = fs[dg]
+        ok = ok and f["classes"]["sizes"] == sizes and f["t_values"] == tv
+        ok = ok and f["n_27_line_orbits"] == n27
+        ok = ok and f["closure"]["n_components"] == ncl
+        ok = ok and [f["bounds"]["lower"], f["bounds"]["upper"]] == b
+        ok = ok and f["gcd_360"] == dg and f["q"] == (1 << dg)
+    gate("GCDTYPES/counts_t_values_27orbits_closure_bounds_for_72_90_120_180_360",
+         ok,
+         [[fs[k]["classes"]["n"] for k in (72, 90, 120, 180, 360)],
+          [fs[k]["closure"]["n_components"] for k in (72, 90, 120, 180, 360)]])
+    return {"n_missing_types": 5, "n_24": 24,
+            "bounds": [[fs[k]["bounds"]["lower"], fs[k]["bounds"]["upper"]]
+                       for k in (72, 90, 120, 180, 360)]}
+
+
+def gate_verify_gcd_missing_types():
+    """Independent verification of the five missing gcd-type censuses (verify_gcd_missing_types.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_gcd_missing_types.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    fc = d["field_checks"]
+    comp = d["completeness"]
+    gate("VERIFYGCDTYPES/agrees_all_claims_verified_five_fields",
+         d["all_claims_verified"] is True and d["verdict"] == "agree"
+         and d["discrepancies"] == []
+         and isinstance(ch, dict) and len(ch) >= 5
+         and all(v is True for v in ch.values())
+         and isinstance(fc, dict) and len(fc) == 5
+         and all(fc[k]["all_claimed_quantities_match"] is True for k in fc),
+         [len(fc), d["verdict"]])
+    gate("VERIFYGCDTYPES/closure_sources_w_e6_enumeration_and_24_completeness",
+         ch["w_e6_enumeration_and_power_rules"] is True
+         and ch["all_closure_sources_are_valid_subfield_partitions"] is True
+         and ch["closure_unions_and_bounds_valid"] is True
+         and ch["completeness_24_divisors"] is True
+         and comp["all_five_divide_360"] is True
+         and comp["five_missing_maps_equal_gcd_maps"] is True
+         and comp["five_missing_match_claim"] is True
+         and len(comp["divisors_of_360"]) == 24,
+         [len(comp["divisors_of_360"]), comp["five_missing_match_claim"]])
+    return {"n_fields": 5, "n_checks": 5, "verdict": "agree"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7431,6 +7501,8 @@ def main():
     verifyf9223372036854775808_out = gate_verify_f9223372036854775808_f18446744073709551616_geometry()
     tower_periodicity_out = gate_tower_periodicity()
     verifytowerperiodicity_out = gate_verify_tower_periodicity()
+    gcd_missing_out = gate_gcd_missing_types()
+    verifymissingtypes_out = gate_verify_gcd_missing_types()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -7659,6 +7731,8 @@ def main():
         "verify_f9223372036854775808_f18446744073709551616_geometry": verifyf9223372036854775808_out,
         "tower_periodicity": tower_periodicity_out,
         "verify_tower_periodicity": verifytowerperiodicity_out,
+        "gcd_missing_types": gcd_missing_out,
+        "verify_gcd_missing_types": verifymissingtypes_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

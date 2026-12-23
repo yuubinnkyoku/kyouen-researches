@@ -1,0 +1,3821 @@
+{
+ "all_claims_verified": true,
+ "caveats_and_notes": [
+  "All closure sources used for d=72,90,120,180,360 are relations over proper subfields d'|d; BFS union is sound because F_{2^{d'}}-isomorphisms persist over F_{2^d} (d'|d) and isomorphism is transitive. No component crosses a target Frobenius class at any source degree or at the five degrees. Bound direction: the F_{2^d}-Frobenius class is an invariant of F_{2^d}-isomorphism, so distinct target W(E6) classes cannot merge and lower=#target classes; each closure component is a known F_{2^d}-isomorphic group, so every F_{2^d}-isomorphism class is a union of components and upper=#components.",
+  "The upper bounds are valid but not certified sharp: F256 (degree 8) and F512 (degree 9) base-change JSONs carry no isomorphism_closure, and closure at d itself is not available. Thus the proper-subfield closures used are: d=72 misses 8,9; d=90 misses 9; d=120 misses 8; d=180 misses 9; d=360 misses 8,9 (d=1 is trivially the identity relation and is omitted). The d=360 upper bound 18 in particular is far from tight if, as target class C1:36 suggests, more merging occurs over F_{2^360}); it is only a valid upper bound.  d=180 additionally uses the independently recomputed closure at 90, and d=360 uses those at 72,90,120,180 (all divide the target degree); each was verified to sit inside its own target class before use.  The reported upper bounds are valid closure counts, not claims of the exact number of isomorphism classes.",
+  "Closure sources d=3 (F8) and d=5 (F32) rely on the prior profile-completeness claims; here it was checked that F8 tangent collision groups exactly equal f8_isomorphism_classes (30 classes, profile_complete_for_these_classes=True), and F32 isomorphism classes (35) come from the two-point/profile-complete file. d=2 and d=4 use the F4/F16 isomorphism-class files. Every base-change closure_of main clause was parsed: all F_q degrees it invokes divide that source's degree.",
+  "The census assertion each_component_inside_one_target_class is hard-coded True; it was independently recomputed here from the raw W(E6) target maps and holds for all source and target partitions.",
+  "Out-of-scope observation: the stored closure files at degree 44 and 52 do not coarsen the stored F16 (degree 4) closure even though 4 divides both; they remain finer (25 blocks) than the F16 closure (22 blocks).  Neither 44 nor 52 divides any of 72,90,120,180,360, so this does not affect K3004; it only shows that some prior upper bounds are loose.  Also the d=18 closure_of main clause invokes the F512 (degree 9) closure, which is not stored; the census correctly omits degree 9 from its used list.  For the five K3004 fields, every stored base closure used coarsens all stored proper-subfield closures."
+ ],
+ "checks": {
+  "all_closure_sources_are_valid_subfield_partitions": true,
+  "all_five_fields_recomputed_and_match": true,
+  "closure_unions_and_bounds_valid": true,
+  "completeness_24_divisors": true,
+  "direct_isomorphism_source_checks_all_true": true,
+  "used_base_closure_sources_coarsen_stored_subfields": true,
+  "w_e6_enumeration_and_power_rules": true
+ },
+ "claim_checked": "K3004 gcd_missing_types_census.py: d=72,90,120,180,360 class maps, counts, t, point/line histograms, 27-line orbits, closure unions/bounds, 24-type completeness.",
+ "closure_coherence": {
+  "all_stored_closures_coherence": {
+   "10": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     5
+    ],
+    "subfield_closures_stored": [
+     2,
+     5
+    ]
+   },
+   "12": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     6
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     6
+    ]
+   },
+   "14": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "15": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3,
+     5
+    ],
+    "subfield_closures_stored": [
+     3,
+     5
+    ]
+   },
+   "16": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4
+    ],
+    "subfield_closures_stored": [
+     2,
+     4
+    ]
+   },
+   "18": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [
+     9
+    ],
+    "named_subfield_degrees": [
+     2,
+     3,
+     6,
+     9
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     6
+    ]
+   },
+   "2": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [],
+    "subfield_closures_stored": []
+   },
+   "20": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     10
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     5,
+     10
+    ]
+   },
+   "21": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3
+    ],
+    "subfield_closures_stored": [
+     3
+    ]
+   },
+   "22": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "24": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     6,
+     12
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     6,
+     12
+    ]
+   },
+   "25": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     5
+    ],
+    "subfield_closures_stored": [
+     5
+    ]
+   },
+   "28": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     14
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     14
+    ]
+   },
+   "3": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [],
+    "subfield_closures_stored": []
+   },
+   "30": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3,
+     5,
+     6,
+     10
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     5,
+     6,
+     10,
+     15
+    ]
+   },
+   "32": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     16
+    ]
+   },
+   "33": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3
+    ],
+    "subfield_closures_stored": [
+     3
+    ]
+   },
+   "34": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "35": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     5
+    ],
+    "subfield_closures_stored": [
+     5
+    ]
+   },
+   "36": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     6,
+     12
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     6,
+     12,
+     18
+    ]
+   },
+   "38": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "4": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "40": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     5,
+     10,
+     20
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     5,
+     10,
+     20
+    ]
+   },
+   "42": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     6,
+     14,
+     21
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     6,
+     14,
+     21
+    ]
+   },
+   "44": {
+    "does_not_coarsen_degrees": [
+     4
+    ],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     22
+    ]
+   },
+   "45": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3,
+     5,
+     15
+    ],
+    "subfield_closures_stored": [
+     3,
+     5,
+     15
+    ]
+   },
+   "46": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "48": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     6,
+     12,
+     24
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     6,
+     12,
+     16,
+     24
+    ]
+   },
+   "5": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [],
+    "subfield_closures_stored": []
+   },
+   "50": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     5,
+     10
+    ],
+    "subfield_closures_stored": [
+     2,
+     5,
+     10,
+     25
+    ]
+   },
+   "51": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3
+    ],
+    "subfield_closures_stored": [
+     3
+    ]
+   },
+   "52": {
+    "does_not_coarsen_degrees": [
+     4
+    ],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2,
+     4
+    ]
+   },
+   "54": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     3,
+     6,
+     18
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     6,
+     18
+    ]
+   },
+   "55": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     5
+    ],
+    "subfield_closures_stored": [
+     5
+    ]
+   },
+   "56": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     4,
+     14
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     14,
+     28
+    ]
+   },
+   "57": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3
+    ],
+    "subfield_closures_stored": [
+     3
+    ]
+   },
+   "58": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "6": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     3
+    ],
+    "subfield_closures_stored": [
+     2,
+     3
+    ]
+   },
+   "60": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     20,
+     30
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     20,
+     30
+    ]
+   },
+   "62": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2
+    ],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "63": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3,
+     21
+    ],
+    "subfield_closures_stored": [
+     3,
+     21
+    ]
+   },
+   "64": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     4,
+     16,
+     32
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     16,
+     32
+    ]
+   }
+  },
+  "all_used_base_closures_coarsen_stored_subfield_closures": true,
+  "out_of_scope_incoherent_closure_degrees": [
+   44,
+   52
+  ],
+  "used_base_degrees": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   10,
+   12,
+   15,
+   18,
+   20,
+   24,
+   30,
+   36,
+   40,
+   45,
+   60
+  ],
+  "used_base_degrees_detail": {
+   "10": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     5
+    ],
+    "subfield_closures_stored": [
+     2,
+     5
+    ]
+   },
+   "12": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     6
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     6
+    ]
+   },
+   "15": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3,
+     5
+    ],
+    "subfield_closures_stored": [
+     3,
+     5
+    ]
+   },
+   "18": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [
+     9
+    ],
+    "named_subfield_degrees": [
+     2,
+     3,
+     6,
+     9
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     6
+    ]
+   },
+   "2": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [],
+    "subfield_closures_stored": []
+   },
+   "20": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     10
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     5,
+     10
+    ]
+   },
+   "24": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     6,
+     12
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     6,
+     12
+    ]
+   },
+   "3": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [],
+    "subfield_closures_stored": []
+   },
+   "30": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3,
+     5,
+     6,
+     10
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     5,
+     6,
+     10,
+     15
+    ]
+   },
+   "36": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     6,
+     12
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     6,
+     12,
+     18
+    ]
+   },
+   "4": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [],
+    "subfield_closures_stored": [
+     2
+    ]
+   },
+   "40": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     4,
+     5,
+     10,
+     20
+    ],
+    "subfield_closures_stored": [
+     2,
+     4,
+     5,
+     10,
+     20
+    ]
+   },
+   "45": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     3,
+     5,
+     15
+    ],
+    "subfield_closures_stored": [
+     3,
+     5,
+     15
+    ]
+   },
+   "5": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [],
+    "subfield_closures_stored": []
+   },
+   "6": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     3
+    ],
+    "subfield_closures_stored": [
+     2,
+     3
+    ]
+   },
+   "60": {
+    "does_not_coarsen_degrees": [],
+    "named_degrees_without_stored_closure": [],
+    "named_subfield_degrees": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     20,
+     30
+    ],
+    "subfield_closures_stored": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     20,
+     30
+    ]
+   }
+  }
+ },
+ "closure_source_validation": {
+  "10": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    5,
+    10
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 24,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F4- and F32-isomorphisms (both persist over F1024)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f1024_base_change_geometry.json"
+   }
+  },
+  "12": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4,
+    6,
+    12
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 19,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F16- and F64-isomorphisms (both persist over F4096)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f4096_base_change_geometry.json"
+   }
+  },
+  "14": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    14
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (persist since F4 subset F16384); F128 also subset F16384 but F128 iso classes were not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f16384_base_change_geometry.json"
+   }
+  },
+  "15": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    3,
+    5,
+    15
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 29,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F8- and F32-isomorphisms (both persist over F32768)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f32768_base_change_geometry.json"
+   }
+  },
+  "16": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4,
+    16
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 22,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F16-isomorphisms (persist since F16 subset F65536); F256 is a subfield but its iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f65536_base_change_geometry.json"
+   }
+  },
+  "18": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    3,
+    6,
+    9
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 21,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F8- and F64-isomorphisms (F4 subset F64, F512 closure = F8 classes, so this is all)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f262144_base_change_geometry.json"
+   }
+  },
+  "2": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "kind": "F4 isomorphism classes",
+    "source_file": "f4_isomorphism_classes.json"
+   }
+  },
+  "20": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4,
+    10,
+    20
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 21,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F1024- and F16-isomorphisms (both persist over F1048576)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f1048576_base_change_geometry.json"
+   }
+  },
+  "21": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    3,
+    21
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 30,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F8-isomorphisms (persist since F8 subset F2097152); F128 also subset but its iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f2097152_base_change_geometry.json"
+   }
+  },
+  "22": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    22
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (persist since F4 subset F4194304); F2048 also subset but its iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f4194304_base_change_geometry.json"
+   }
+  },
+  "24": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4,
+    6,
+    12
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 19,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F16- and F64-isomorphisms (= F4096 closure, 19 components); F256 also subset but its iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f16777216_base_change_geometry.json"
+   }
+  },
+  "25": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    5,
+    25
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 35,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F32-isomorphism classes (35, persist since F32 subset F33554432; tangent-profile complete)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f33554432_base_change_geometry.json"
+   }
+  },
+  "28": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4,
+    14
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 22,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F16-isomorphisms (22 classes) and F16384-isomorphisms (25 components); F128 also subset but its iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f268435456_base_change_geometry.json"
+   }
+  },
+  "3": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [],
+   "closure_of_subfield_violations": [],
+   "n_components": 30,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "equals_f8_isomorphism_classes": true,
+    "f8_profile_complete_for_these_classes": true,
+    "kind": "F8 tangent-profile collision groups + 25 singletons",
+    "n_singletons_added": 25,
+    "source_file": "f8_base_change_geometry.json"
+   }
+  },
+  "30": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    3,
+    5,
+    6,
+    10
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 20,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F8-, F32-, F1024-, F64-isomorphisms (all persist; F4 also subset)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f1073741824_base_change_geometry.json"
+   }
+  },
+  "32": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 22,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F16-isomorphisms (22 classes; persist since F16 subset F4294967296); F256/F65536 iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f4294967296_base_change_geometry.json"
+   }
+  },
+  "33": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    3
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 30,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F8-isomorphisms (30 classes; persist since F8 subset F8589934592); F2048 iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f8589934592_base_change_geometry.json"
+   }
+  },
+  "34": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (25 classes; persist since F4 subset F17179869184); F131072 iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f17179869184_base_change_geometry.json"
+   }
+  },
+  "35": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    5
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 35,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F32-isomorphism classes (35, tangent-profile complete; persist since F32 subset F34359738368); F128 iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f34359738368_base_change_geometry.json"
+   }
+  },
+  "36": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4,
+    6,
+    12
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 19,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F16/F64 (F4096) isomorphisms (19 components; persist since F16, F64 subset F68719476736); F8/F512/F262144 iso relations give no finer closure",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f68719476736_base_change_geometry.json"
+   }
+  },
+  "38": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (25 classes; persist since F4 subset F274877906944); F524288 iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f274877906944_base_change_geometry.json"
+   }
+  },
+  "4": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [],
+   "closure_of_subfield_violations": [],
+   "n_components": 22,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "kind": "F16 isomorphism classes (two-point complete)",
+    "source_file": "f16_isomorphism_classes_final.json"
+   }
+  },
+  "40": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4,
+    5,
+    10,
+    20
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 21,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F16-, F32-, F1024-, F1048576-isomorphisms (all persist; F4 also subset)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f1099511627776_base_change_geometry.json"
+   }
+  },
+  "42": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    6,
+    14,
+    21
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 21,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F16384-, F2097152-, F64-isomorphisms (all persist; F4/F8/F128 also subset)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f4398046511104_base_change_geometry.json"
+   }
+  },
+  "44": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (25 classes; persist since F4 subset F17592186044416); F2048/F4194304 iso classes not computed (F4194304=F4 partition; closure 25)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f17592186044416_base_change_geometry.json"
+   }
+  },
+  "45": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    3,
+    5,
+    15
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 29,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "union of F8-, F32-, F32768-isomorphism closures (= F32768 closure 29; F8/F32 closures coarser); F512 iso data not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f35184372088832_base_change_geometry.json"
+   }
+  },
+  "46": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (25 classes; persist since F4 subset F70368744177664); F8388608 iso classes not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f70368744177664_base_change_geometry.json"
+   }
+  },
+  "48": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    4,
+    6,
+    12,
+    24
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 19,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "union of F16-, F64-, F4096-, F16777216-isomorphism closures (= F4096 closure 19); F256/F65536 iso not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f281474976710656_base_change_geometry.json"
+   }
+  },
+  "5": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [],
+   "closure_of_subfield_violations": [],
+   "n_components": 35,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "kind": "F32 isomorphism classes (profile complete)",
+    "source_file": "f32_isomorphism_classes.json"
+   }
+  },
+  "50": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    5,
+    10
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 24,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "union of F4-, F32-, F1024-isomorphism closures (= F1024 closure 24); F33554432 iso not stored (F32-like closure)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f1125899906842624_base_change_geometry.json"
+   }
+  },
+  "51": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    3
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 30,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F8-isomorphism classes (30; persist since F8 subset F2251799813685248); F131072 iso classes not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f2251799813685248_base_change_geometry.json"
+   }
+  },
+  "52": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (25 classes; persist since F4 subset F4503599627370496); F8192/F67108864 iso classes not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f4503599627370496_base_change_geometry.json"
+   }
+  },
+  "54": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    3,
+    6,
+    18
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 21,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "union of F4-, F8-, F64-, F262144-isomorphism closures (= F262144 closure 21); F512/F134217728 iso data not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f18014398509481984_base_change_geometry.json"
+   }
+  },
+  "55": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    5
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 35,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F32-isomorphism classes (35, tangent-profile complete; persist since F32 subset F36028797018963968); F2048 iso classes are not computed",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f36028797018963968_base_change_geometry.json"
+   }
+  },
+  "56": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    4,
+    14
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 22,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "union of F4-, F16-, F16384-isomorphism closures (= 22); F8 is NOT a subfield (3 does not divide 56); F128/F268435456 iso classes not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f72057594037927936_base_change_geometry.json"
+   }
+  },
+  "57": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    3
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 30,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F8-isomorphism classes (30; persist since F8 subset F144115188075855872); F524288 iso classes not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f144115188075855872_base_change_geometry.json"
+   }
+  },
+  "58": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (25 classes; persist since F4 subset F288230376151711744); F536870912 iso classes not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f288230376151711744_base_change_geometry.json"
+   }
+  },
+  "6": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    3,
+    6
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 21,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "transitive closure of F4- and F8-isomorphisms (both persist over F64)",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f64_base_change_geometry.json"
+   }
+  },
+  "60": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    15,
+    20,
+    30
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 18,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "union of F4-, F8-, F16-, F32-, F64-, F1024-, F4096-, F32768-, F1048576-, F1073741824-isomorphism closures = 18",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f1152921504606846976_base_change_geometry.json"
+   }
+  },
+  "62": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 25,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "F4-isomorphisms (25 classes; persist since F4 subset F4611686018427387904); F2147483648 iso classes not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f4611686018427387904_base_change_geometry.json"
+   }
+  },
+  "63": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    3,
+    21
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 30,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "union of F8-isomorphism (tangent profile) and F2097152 closure = 30 components; F128/F512 iso data not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f9223372036854775808_base_change_geometry.json"
+   }
+  },
+  "64": {
+   "all_components_inside_one_target_class_at_d": true,
+   "closure_of_main_clause_subfield_degrees": [
+    2,
+    4,
+    16,
+    32
+   ],
+   "closure_of_subfield_violations": [],
+   "n_components": 22,
+   "partition_of_all_36_reps": true,
+   "source": {
+    "closure_of": "union of F4-, F16-, F65536-, F4294967296-isomorphism closures = 22 components; F256 iso data not stored",
+    "kind": "base-change isomorphism_closure",
+    "source_file": "f18446744073709551616_base_change_geometry.json"
+   }
+  }
+ },
+ "completeness": {
+  "all_five_divide_360": true,
+  "divisors_of_360": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12,
+   15,
+   18,
+   20,
+   24,
+   30,
+   36,
+   40,
+   45,
+   60,
+   72,
+   90,
+   120,
+   180,
+   360
+  ],
+  "five_missing_maps_equal_gcd_maps": true,
+  "five_missing_match_claim": true,
+  "gcd_types_d1_64": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12,
+   15,
+   18,
+   20,
+   24,
+   30,
+   36,
+   40,
+   45,
+   60
+  ],
+  "missing_gcd_types": [
+   72,
+   90,
+   120,
+   180,
+   360
+  ],
+  "n_divisors_of_360": 24,
+  "n_gcd_types_d1_64": 19,
+  "n_types_total": 24,
+  "raw_all_24_divisors_attained": true,
+  "raw_distinct_signatures_on_24_divisors": 24,
+  "raw_sig_conflicts_with_gcd": [],
+  "raw_sig_d_equals_sig_gcd_d_360_all_1_360": true,
+  "tower_gcd_class_lists_match": true,
+  "tower_gcd_classes_keys_match_gcd64": true,
+  "union_covers_all_24_divisors": true
+ },
+ "convention": "F_{2^d}-Frobenius class map c -> class(g^d), actual W(E6) powers; t from trace(g^d); fixed lines from fixed points of the 27-line permutation g^d.",
+ "direct_isomorphism_source_checks": {
+  "f16_isomorphism_classes_final.json": {
+   "all_checks_true": true,
+   "checks": {
+    "22_classes_exactly": true,
+    "all_36_orbits_covered": true,
+    "isomorphism_verified": true,
+    "merged_pair_is_f4_class_union": true,
+    "profile_collision_is_73248_73250": true,
+    "tangent_profile_21_not_complete": true,
+    "two_point_values_22_complete": true
+   },
+   "n_checks": 7
+  },
+  "f32_isomorphism_classes.json": {
+   "all_checks_true": true,
+   "checks": {
+    "35_classes_exactly": true,
+    "class_count_equals_profile_count": true,
+    "found_and_verified_isomorphism": true,
+    "one_merged_pair_and_34_singletons": true,
+    "profile_constant_on_classes_and_separates_them": true
+   },
+   "n_checks": 5
+  },
+  "f4_isomorphism_classes.json": {
+   "all_checks_true": true,
+   "checks": {
+    "25_f4_classes_vs_24_profiles": true,
+    "all_36_orbits_covered": true,
+    "all_found_isomorphisms_verified_all_85_points": true,
+    "f2_subclass_within_same_square_class": true,
+    "frame_search_73248_73250_exhaustive": true,
+    "profile_constant_inside_each_f4_class": true,
+    "unique_unmerged_profile_collision_is_73248_73250": true
+   },
+   "n_checks": 7
+  },
+  "f8_isomorphism_classes.json": {
+   "all_checks_true": true,
+   "checks": {
+    "all_36_orbits_covered": true,
+    "all_found_isomorphisms_verified_homogeneously": true,
+    "n_classes_le_36": true,
+    "profile_constant_inside_each_f8_class": true
+   },
+   "n_checks": 4
+  }
+ },
+ "discrepancies": [],
+ "field_checks": {
+  "120": {
+   "all_claimed_quantities_match": true,
+   "bounds_computed": {
+    "claimed": {
+     "lower": 2,
+     "upper": 18
+    },
+    "lower": 2,
+    "lower_le_upper": true,
+    "upper": 18
+   },
+   "claims_checked": {
+    "bounds": true,
+    "class_sizes": true,
+    "closure_n": true,
+    "n27": true,
+    "t_values": true
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C1",
+    "C14": "C11",
+    "C15": "C1",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C20": "C1",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C1",
+    "C25": "C1",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes_match": true,
+   "class_to_reps": {
+    "C1": [
+     66880,
+     66881,
+     66882,
+     66891,
+     66904,
+     66912,
+     66913,
+     66920,
+     66921,
+     67144,
+     67145,
+     67176,
+     67194,
+     67195,
+     67920,
+     67928,
+     68105,
+     68109,
+     68121,
+     68125,
+     68169,
+     68173,
+     68185,
+     68189,
+     69936,
+     69968,
+     69969,
+     70162,
+     70178,
+     70179,
+     70192,
+     73248,
+     73250,
+     78091
+    ],
+    "C11": [
+     70193,
+     72226
+    ]
+   },
+   "class_to_reps_match": true,
+   "closure": {
+    "all_used_degrees_divide_d": true,
+    "claimed_components_inside_one_target_class": true,
+    "claimed_n_components": 18,
+    "claimed_subfield_degrees_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     20,
+     24,
+     30,
+     40,
+     60
+    ],
+    "components": [
+     [
+      66880,
+      66881,
+      66882,
+      66891,
+      67144,
+      67145,
+      69968,
+      69969,
+      70162
+     ],
+     [
+      66912,
+      66913,
+      66920,
+      66921,
+      67176,
+      67194,
+      67195
+     ],
+     [
+      68105,
+      68109
+     ],
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ],
+     [
+      68185,
+      68189
+     ],
+     [
+      66904
+     ],
+     [
+      67920
+     ],
+     [
+      67928
+     ],
+     [
+      69936
+     ],
+     [
+      70178
+     ],
+     [
+      70179
+     ],
+     [
+      70192
+     ],
+     [
+      70193
+     ],
+     [
+      72226
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ],
+     [
+      78091
+     ]
+    ],
+    "components_match_claim": true,
+    "computed_components_inside_one_target_class": true,
+    "extra_closure_degrees_used": [],
+    "n_components": 18,
+    "proper_subfields_without_closure_data": [
+     1,
+     8
+    ],
+    "source_partitions_refine_union": true,
+    "subfield_degrees_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     20,
+     24,
+     30,
+     40,
+     60
+    ],
+    "subfield_degrees_used_match": true
+   },
+   "fixed_points_equal_cycle_formula": true,
+   "formula_mismatch_reps": [],
+   "gcd_360_match": true,
+   "line_histogram_match": true,
+   "max_points_match": true,
+   "min_points_match": true,
+   "n27_computed": 34,
+   "n27_equals_target_C1": true,
+   "n27_match": true,
+   "n_classes_match": true,
+   "orbits27_match": true,
+   "point_histogram_match": true,
+   "q_match": true,
+   "row_count": 36,
+   "row_mismatches": [],
+   "rows_match": true,
+   "t_direct_from_element_power": [
+    -2,
+    7
+   ],
+   "t_target_trace_mismatches": {},
+   "t_values_match": true,
+   "target_agrees_with_gcd_map": true
+  },
+  "180": {
+   "all_claimed_quantities_match": true,
+   "bounds_computed": {
+    "claimed": {
+     "lower": 2,
+     "upper": 18
+    },
+    "lower": 2,
+    "lower_le_upper": true,
+    "upper": 18
+   },
+   "claims_checked": {
+    "bounds": true,
+    "class_sizes": true,
+    "closure_n": true,
+    "n27": true,
+    "t_values": true
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C1",
+    "C14": "C1",
+    "C15": "C1",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C20": "C3",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C1",
+    "C25": "C1",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes_match": true,
+   "class_to_reps": {
+    "C1": [
+     66880,
+     66881,
+     66882,
+     66891,
+     66912,
+     66913,
+     66920,
+     66921,
+     67144,
+     67145,
+     67176,
+     67194,
+     67195,
+     67920,
+     68121,
+     68125,
+     68169,
+     68173,
+     68185,
+     68189,
+     69936,
+     69968,
+     69969,
+     70162,
+     70178,
+     70179,
+     70193,
+     72226,
+     73248,
+     73250
+    ],
+    "C3": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ]
+   },
+   "class_to_reps_match": true,
+   "closure": {
+    "all_used_degrees_divide_d": true,
+    "claimed_components_inside_one_target_class": true,
+    "claimed_n_components": 18,
+    "claimed_subfield_degrees_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     18,
+     20,
+     30,
+     36,
+     45,
+     60,
+     90
+    ],
+    "components": [
+     [
+      66880,
+      66881,
+      66882,
+      66891,
+      67144,
+      67145,
+      69968,
+      69969,
+      70162
+     ],
+     [
+      66912,
+      66913,
+      66920,
+      66921,
+      67176,
+      67194,
+      67195
+     ],
+     [
+      68105,
+      68109
+     ],
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ],
+     [
+      68185,
+      68189
+     ],
+     [
+      66904
+     ],
+     [
+      67920
+     ],
+     [
+      67928
+     ],
+     [
+      69936
+     ],
+     [
+      70178
+     ],
+     [
+      70179
+     ],
+     [
+      70192
+     ],
+     [
+      70193
+     ],
+     [
+      72226
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ],
+     [
+      78091
+     ]
+    ],
+    "components_match_claim": true,
+    "computed_components_inside_one_target_class": true,
+    "extra_closure_degrees_used": [
+     90
+    ],
+    "n_components": 18,
+    "proper_subfields_without_closure_data": [
+     1,
+     9
+    ],
+    "source_partitions_refine_union": true,
+    "subfield_degrees_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     18,
+     20,
+     30,
+     36,
+     45,
+     60,
+     90
+    ],
+    "subfield_degrees_used_match": true
+   },
+   "fixed_points_equal_cycle_formula": true,
+   "formula_mismatch_reps": [],
+   "gcd_360_match": true,
+   "line_histogram_match": true,
+   "max_points_match": true,
+   "min_points_match": true,
+   "n27_computed": 30,
+   "n27_equals_target_C1": true,
+   "n27_match": true,
+   "n_classes_match": true,
+   "orbits27_match": true,
+   "point_histogram_match": true,
+   "q_match": true,
+   "row_count": 36,
+   "row_mismatches": [],
+   "rows_match": true,
+   "t_direct_from_element_power": [
+    -1,
+    7
+   ],
+   "t_target_trace_mismatches": {},
+   "t_values_match": true,
+   "target_agrees_with_gcd_map": true
+  },
+  "360": {
+   "all_claimed_quantities_match": true,
+   "bounds_computed": {
+    "claimed": {
+     "lower": 1,
+     "upper": 18
+    },
+    "lower": 1,
+    "lower_le_upper": true,
+    "upper": 18
+   },
+   "claims_checked": {
+    "bounds": true,
+    "class_sizes": true,
+    "closure_n": true,
+    "n27": true,
+    "t_values": true
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C1",
+    "C14": "C1",
+    "C15": "C1",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C20": "C1",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C1",
+    "C25": "C1",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes_match": true,
+   "class_to_reps": {
+    "C1": [
+     66880,
+     66881,
+     66882,
+     66891,
+     66904,
+     66912,
+     66913,
+     66920,
+     66921,
+     67144,
+     67145,
+     67176,
+     67194,
+     67195,
+     67920,
+     67928,
+     68105,
+     68109,
+     68121,
+     68125,
+     68169,
+     68173,
+     68185,
+     68189,
+     69936,
+     69968,
+     69969,
+     70162,
+     70178,
+     70179,
+     70192,
+     70193,
+     72226,
+     73248,
+     73250,
+     78091
+    ]
+   },
+   "class_to_reps_match": true,
+   "closure": {
+    "all_used_degrees_divide_d": true,
+    "claimed_components_inside_one_target_class": true,
+    "claimed_n_components": 18,
+    "claimed_subfield_degrees_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     18,
+     20,
+     24,
+     30,
+     36,
+     40,
+     45,
+     60,
+     72,
+     90,
+     120,
+     180
+    ],
+    "components": [
+     [
+      66880,
+      66881,
+      66882,
+      66891,
+      67144,
+      67145,
+      69968,
+      69969,
+      70162
+     ],
+     [
+      66912,
+      66913,
+      66920,
+      66921,
+      67176,
+      67194,
+      67195
+     ],
+     [
+      68105,
+      68109
+     ],
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ],
+     [
+      68185,
+      68189
+     ],
+     [
+      66904
+     ],
+     [
+      67920
+     ],
+     [
+      67928
+     ],
+     [
+      69936
+     ],
+     [
+      70178
+     ],
+     [
+      70179
+     ],
+     [
+      70192
+     ],
+     [
+      70193
+     ],
+     [
+      72226
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ],
+     [
+      78091
+     ]
+    ],
+    "components_match_claim": true,
+    "computed_components_inside_one_target_class": true,
+    "extra_closure_degrees_used": [
+     72,
+     90,
+     120,
+     180
+    ],
+    "n_components": 18,
+    "proper_subfields_without_closure_data": [
+     1,
+     8,
+     9
+    ],
+    "source_partitions_refine_union": true,
+    "subfield_degrees_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     15,
+     18,
+     20,
+     24,
+     30,
+     36,
+     40,
+     45,
+     60,
+     72,
+     90,
+     120,
+     180
+    ],
+    "subfield_degrees_used_match": true
+   },
+   "fixed_points_equal_cycle_formula": true,
+   "formula_mismatch_reps": [],
+   "gcd_360_match": true,
+   "line_histogram_match": true,
+   "max_points_match": true,
+   "min_points_match": true,
+   "n27_computed": 36,
+   "n27_equals_target_C1": true,
+   "n27_match": true,
+   "n_classes_match": true,
+   "orbits27_match": true,
+   "point_histogram_match": true,
+   "q_match": true,
+   "row_count": 36,
+   "row_mismatches": [],
+   "rows_match": true,
+   "t_direct_from_element_power": [
+    7
+   ],
+   "t_target_trace_mismatches": {},
+   "t_values_match": true,
+   "target_agrees_with_gcd_map": true
+  },
+  "72": {
+   "all_claimed_quantities_match": true,
+   "bounds_computed": {
+    "claimed": {
+     "lower": 2,
+     "upper": 19
+    },
+    "lower": 2,
+    "lower_le_upper": true,
+    "upper": 19
+   },
+   "claims_checked": {
+    "bounds": true,
+    "class_sizes": true,
+    "closure_n": true,
+    "n27": true,
+    "t_values": true
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C1",
+    "C14": "C1",
+    "C15": "C15",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C20": "C1",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C1",
+    "C25": "C15",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes_match": true,
+   "class_to_reps": {
+    "C1": [
+     66880,
+     66881,
+     66882,
+     66891,
+     66904,
+     66912,
+     66913,
+     66920,
+     66921,
+     67144,
+     67145,
+     67176,
+     67194,
+     67195,
+     67920,
+     67928,
+     68105,
+     68109,
+     68121,
+     68125,
+     68169,
+     68173,
+     68185,
+     68189,
+     69968,
+     69969,
+     70178,
+     70179,
+     70192,
+     70193,
+     72226,
+     78091
+    ],
+    "C15": [
+     69936,
+     70162,
+     73248,
+     73250
+    ]
+   },
+   "class_to_reps_match": true,
+   "closure": {
+    "all_used_degrees_divide_d": true,
+    "claimed_components_inside_one_target_class": true,
+    "claimed_n_components": 19,
+    "claimed_subfield_degrees_used": [
+     2,
+     3,
+     4,
+     6,
+     12,
+     18,
+     24,
+     36
+    ],
+    "components": [
+     [
+      66880,
+      66881,
+      66882,
+      66891,
+      67144,
+      67145,
+      69968,
+      69969
+     ],
+     [
+      66912,
+      66913,
+      66920,
+      66921,
+      67176,
+      67194,
+      67195
+     ],
+     [
+      68105,
+      68109
+     ],
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ],
+     [
+      68185,
+      68189
+     ],
+     [
+      66904
+     ],
+     [
+      67920
+     ],
+     [
+      67928
+     ],
+     [
+      69936
+     ],
+     [
+      70162
+     ],
+     [
+      70178
+     ],
+     [
+      70179
+     ],
+     [
+      70192
+     ],
+     [
+      70193
+     ],
+     [
+      72226
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ],
+     [
+      78091
+     ]
+    ],
+    "components_match_claim": true,
+    "computed_components_inside_one_target_class": true,
+    "extra_closure_degrees_used": [],
+    "n_components": 19,
+    "proper_subfields_without_closure_data": [
+     1,
+     8,
+     9
+    ],
+    "source_partitions_refine_union": true,
+    "subfield_degrees_used": [
+     2,
+     3,
+     4,
+     6,
+     12,
+     18,
+     24,
+     36
+    ],
+    "subfield_degrees_used_match": true
+   },
+   "fixed_points_equal_cycle_formula": true,
+   "formula_mismatch_reps": [],
+   "gcd_360_match": true,
+   "line_histogram_match": true,
+   "max_points_match": true,
+   "min_points_match": true,
+   "n27_computed": 32,
+   "n27_equals_target_C1": true,
+   "n27_match": true,
+   "n_classes_match": true,
+   "orbits27_match": true,
+   "point_histogram_match": true,
+   "q_match": true,
+   "row_count": 36,
+   "row_mismatches": [],
+   "rows_match": true,
+   "t_direct_from_element_power": [
+    2,
+    7
+   ],
+   "t_target_trace_mismatches": {},
+   "t_values_match": true,
+   "target_agrees_with_gcd_map": true
+  },
+  "90": {
+   "all_claimed_quantities_match": true,
+   "bounds_computed": {
+    "claimed": {
+     "lower": 4,
+     "upper": 20
+    },
+    "lower": 4,
+    "lower_le_upper": true,
+    "upper": 20
+   },
+   "claims_checked": {
+    "bounds": true,
+    "class_sizes": true,
+    "closure_n": true,
+    "n27": true,
+    "t_values": true
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C3",
+    "C14": "C1",
+    "C15": "C1",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C2",
+    "C19": "C2",
+    "C20": "C4",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C2",
+    "C25": "C1",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes_match": true,
+   "class_to_reps": {
+    "C1": [
+     66880,
+     66881,
+     66912,
+     66913,
+     66920,
+     66921,
+     67144,
+     67145,
+     67194,
+     67195,
+     68121,
+     68125,
+     68169,
+     68173,
+     69936,
+     69968,
+     70162,
+     70193,
+     72226,
+     73248,
+     73250
+    ],
+    "C2": [
+     66882,
+     66891,
+     67920,
+     69969,
+     70179
+    ],
+    "C3": [
+     67176,
+     68185,
+     68189,
+     70178
+    ],
+    "C4": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ]
+   },
+   "class_to_reps_match": true,
+   "closure": {
+    "all_used_degrees_divide_d": true,
+    "claimed_components_inside_one_target_class": true,
+    "claimed_n_components": 20,
+    "claimed_subfield_degrees_used": [
+     2,
+     3,
+     5,
+     6,
+     10,
+     15,
+     18,
+     30,
+     45
+    ],
+    "components": [
+     [
+      66880,
+      66881,
+      67144,
+      67145,
+      69968,
+      70162
+     ],
+     [
+      66912,
+      66913,
+      66920,
+      66921,
+      67194,
+      67195
+     ],
+     [
+      66882,
+      66891,
+      69969
+     ],
+     [
+      68105,
+      68109
+     ],
+     [
+      68121,
+      68125
+     ],
+     [
+      68169,
+      68173
+     ],
+     [
+      68185,
+      68189
+     ],
+     [
+      66904
+     ],
+     [
+      67176
+     ],
+     [
+      67920
+     ],
+     [
+      67928
+     ],
+     [
+      69936
+     ],
+     [
+      70178
+     ],
+     [
+      70179
+     ],
+     [
+      70192
+     ],
+     [
+      70193
+     ],
+     [
+      72226
+     ],
+     [
+      73248
+     ],
+     [
+      73250
+     ],
+     [
+      78091
+     ]
+    ],
+    "components_match_claim": true,
+    "computed_components_inside_one_target_class": true,
+    "extra_closure_degrees_used": [],
+    "n_components": 20,
+    "proper_subfields_without_closure_data": [
+     1,
+     9
+    ],
+    "source_partitions_refine_union": true,
+    "subfield_degrees_used": [
+     2,
+     3,
+     5,
+     6,
+     10,
+     15,
+     18,
+     30,
+     45
+    ],
+    "subfield_degrees_used_match": true
+   },
+   "fixed_points_equal_cycle_formula": true,
+   "formula_mismatch_reps": [],
+   "gcd_360_match": true,
+   "line_histogram_match": true,
+   "max_points_match": true,
+   "min_points_match": true,
+   "n27_computed": 21,
+   "n27_equals_target_C1": true,
+   "n27_match": true,
+   "n_classes_match": true,
+   "orbits27_match": true,
+   "point_histogram_match": true,
+   "q_match": true,
+   "row_count": 36,
+   "row_mismatches": [],
+   "rows_match": true,
+   "t_direct_from_element_power": [
+    -1,
+    3,
+    7
+   ],
+   "t_target_trace_mismatches": {},
+   "t_values_match": true,
+   "target_agrees_with_gcd_map": true
+  }
+ },
+ "fields": [
+  {
+   "bounds": {
+    "lower": 2,
+    "upper": 19
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C1",
+    "C14": "C1",
+    "C15": "C15",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C20": "C1",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C1",
+    "C25": "C15",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes": {
+    "C1": 32,
+    "C15": 4
+   },
+   "closure_components": [
+    [
+     66880,
+     66881,
+     66882,
+     66891,
+     67144,
+     67145,
+     69968,
+     69969
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921,
+     67176,
+     67194,
+     67195
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     66904
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     69936
+    ],
+    [
+     70162
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "degree": 72,
+   "gcd_360": 72,
+   "n_27_line_orbits": 32,
+   "n_classes": 2,
+   "n_closure_components": 19,
+   "orbits_with_27_lines": [
+    66880,
+    66881,
+    66882,
+    66891,
+    66904,
+    66912,
+    66913,
+    66920,
+    66921,
+    67144,
+    67145,
+    67176,
+    67194,
+    67195,
+    67920,
+    67928,
+    68105,
+    68109,
+    68121,
+    68125,
+    68169,
+    68173,
+    68185,
+    68189,
+    69968,
+    69969,
+    70178,
+    70179,
+    70192,
+    70193,
+    72226,
+    78091
+   ],
+   "proper_subfields_without_closure_data": [
+    1,
+    8,
+    9
+   ],
+   "q": 4722366482869645213696,
+   "subfield_degrees_used": [
+    2,
+    3,
+    4,
+    6,
+    12,
+    18,
+    24,
+    36
+   ],
+   "t_values": [
+    2,
+    7
+   ]
+  },
+  {
+   "bounds": {
+    "lower": 4,
+    "upper": 20
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C3",
+    "C14": "C1",
+    "C15": "C1",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C2",
+    "C19": "C2",
+    "C20": "C4",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C2",
+    "C25": "C1",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes": {
+    "C1": 21,
+    "C2": 5,
+    "C3": 4,
+    "C4": 6
+   },
+   "closure_components": [
+    [
+     66880,
+     66881,
+     67144,
+     67145,
+     69968,
+     70162
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921,
+     67194,
+     67195
+    ],
+    [
+     66882,
+     66891,
+     69969
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     66904
+    ],
+    [
+     67176
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     69936
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "degree": 90,
+   "gcd_360": 90,
+   "n_27_line_orbits": 21,
+   "n_classes": 4,
+   "n_closure_components": 20,
+   "orbits_with_27_lines": [
+    66880,
+    66881,
+    66912,
+    66913,
+    66920,
+    66921,
+    67144,
+    67145,
+    67194,
+    67195,
+    68121,
+    68125,
+    68169,
+    68173,
+    69936,
+    69968,
+    70162,
+    70193,
+    72226,
+    73248,
+    73250
+   ],
+   "proper_subfields_without_closure_data": [
+    1,
+    9
+   ],
+   "q": 1237940039285380274899124224,
+   "subfield_degrees_used": [
+    2,
+    3,
+    5,
+    6,
+    10,
+    15,
+    18,
+    30,
+    45
+   ],
+   "t_values": [
+    -1,
+    3,
+    7
+   ]
+  },
+  {
+   "bounds": {
+    "lower": 2,
+    "upper": 18
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C1",
+    "C14": "C11",
+    "C15": "C1",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C20": "C1",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C1",
+    "C25": "C1",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes": {
+    "C1": 34,
+    "C11": 2
+   },
+   "closure_components": [
+    [
+     66880,
+     66881,
+     66882,
+     66891,
+     67144,
+     67145,
+     69968,
+     69969,
+     70162
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921,
+     67176,
+     67194,
+     67195
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     66904
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     69936
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "degree": 120,
+   "gcd_360": 120,
+   "n_27_line_orbits": 34,
+   "n_classes": 2,
+   "n_closure_components": 18,
+   "orbits_with_27_lines": [
+    66880,
+    66881,
+    66882,
+    66891,
+    66904,
+    66912,
+    66913,
+    66920,
+    66921,
+    67144,
+    67145,
+    67176,
+    67194,
+    67195,
+    67920,
+    67928,
+    68105,
+    68109,
+    68121,
+    68125,
+    68169,
+    68173,
+    68185,
+    68189,
+    69936,
+    69968,
+    69969,
+    70162,
+    70178,
+    70179,
+    70192,
+    73248,
+    73250,
+    78091
+   ],
+   "proper_subfields_without_closure_data": [
+    1,
+    8
+   ],
+   "q": 1329227995784915872903807060280344576,
+   "subfield_degrees_used": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    15,
+    20,
+    24,
+    30,
+    40,
+    60
+   ],
+   "t_values": [
+    -2,
+    7
+   ]
+  },
+  {
+   "bounds": {
+    "lower": 2,
+    "upper": 18
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C1",
+    "C14": "C1",
+    "C15": "C1",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C20": "C3",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C1",
+    "C25": "C1",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes": {
+    "C1": 30,
+    "C3": 6
+   },
+   "closure_components": [
+    [
+     66880,
+     66881,
+     66882,
+     66891,
+     67144,
+     67145,
+     69968,
+     69969,
+     70162
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921,
+     67176,
+     67194,
+     67195
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     66904
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     69936
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "degree": 180,
+   "gcd_360": 180,
+   "n_27_line_orbits": 30,
+   "n_classes": 2,
+   "n_closure_components": 18,
+   "orbits_with_27_lines": [
+    66880,
+    66881,
+    66882,
+    66891,
+    66912,
+    66913,
+    66920,
+    66921,
+    67144,
+    67145,
+    67176,
+    67194,
+    67195,
+    67920,
+    68121,
+    68125,
+    68169,
+    68173,
+    68185,
+    68189,
+    69936,
+    69968,
+    69969,
+    70162,
+    70178,
+    70179,
+    70193,
+    72226,
+    73248,
+    73250
+   ],
+   "proper_subfields_without_closure_data": [
+    1,
+    9
+   ],
+   "q": 1532495540865888858358347027150309183618739122183602176,
+   "subfield_degrees_used": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    15,
+    18,
+    20,
+    30,
+    36,
+    45,
+    60,
+    90
+   ],
+   "t_values": [
+    -1,
+    7
+   ]
+  },
+  {
+   "bounds": {
+    "lower": 1,
+    "upper": 18
+   },
+   "class_map_all_18": {
+    "C11": "C1",
+    "C12": "C1",
+    "C13": "C1",
+    "C14": "C1",
+    "C15": "C1",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C20": "C1",
+    "C21": "C1",
+    "C22": "C1",
+    "C23": "C1",
+    "C24": "C1",
+    "C25": "C1",
+    "C6": "C1",
+    "C7": "C1",
+    "C8": "C1"
+   },
+   "class_sizes": {
+    "C1": 36
+   },
+   "closure_components": [
+    [
+     66880,
+     66881,
+     66882,
+     66891,
+     67144,
+     67145,
+     69968,
+     69969,
+     70162
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921,
+     67176,
+     67194,
+     67195
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     66904
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     69936
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "degree": 360,
+   "gcd_360": 360,
+   "n_27_line_orbits": 36,
+   "n_classes": 1,
+   "n_closure_components": 18,
+   "orbits_with_27_lines": [
+    66880,
+    66881,
+    66882,
+    66891,
+    66904,
+    66912,
+    66913,
+    66920,
+    66921,
+    67144,
+    67145,
+    67176,
+    67194,
+    67195,
+    67920,
+    67928,
+    68105,
+    68109,
+    68121,
+    68125,
+    68169,
+    68173,
+    68185,
+    68189,
+    69936,
+    69968,
+    69969,
+    70162,
+    70178,
+    70179,
+    70192,
+    70193,
+    72226,
+    73248,
+    73250,
+    78091
+   ],
+   "proper_subfields_without_closure_data": [
+    1,
+    8,
+    9
+   ],
+   "q": 2348542582773833227889480596789337027375682548908319870707290971532209025114608443463698998384768703031934976,
+   "subfield_degrees_used": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    15,
+    18,
+    20,
+    24,
+    30,
+    36,
+    40,
+    45,
+    60,
+    72,
+    90,
+    120,
+    180
+   ],
+   "t_values": [
+    7
+   ]
+  }
+ ],
+ "independent_w_e6_enumeration": {
+  "actual_power_rules_k0_k7_k8_k9_k10_k11": {
+   "k0_identity": true,
+   "k10_square_of_fifth": true,
+   "k11_identity": true,
+   "k7_identity": true,
+   "k8_square_of_fourth": true,
+   "k9_cube_of_cube": true
+  },
+  "all_power_rule_checks_pass": true,
+  "class_cycle_type_mismatches": [],
+  "class_order_mismatches": [],
+  "class_sizes_match_field_spectrum": true,
+  "class_trace_mismatches": [],
+  "composed_vs_actual_power_mismatches": [],
+  "expected_group_order": 51840,
+  "group_order": 51840,
+  "n_trace_keys": 25,
+  "raw_power_table_18": {
+   "C11": [
+    "C1",
+    "C11",
+    "C11",
+    "C1",
+    "C11",
+    "C11",
+    "C1",
+    "C11",
+    "C11",
+    "C1",
+    "C11",
+    "C11"
+   ],
+   "C12": [
+    "C1",
+    "C12",
+    "C11",
+    "C3",
+    "C11",
+    "C12",
+    "C1",
+    "C12",
+    "C11",
+    "C3",
+    "C11",
+    "C12"
+   ],
+   "C13": [
+    "C1",
+    "C13",
+    "C12",
+    "C4",
+    "C11",
+    "C13",
+    "C3",
+    "C13",
+    "C11",
+    "C4",
+    "C12",
+    "C13"
+   ],
+   "C14": [
+    "C1",
+    "C14",
+    "C14",
+    "C11",
+    "C14",
+    "C14",
+    "C11",
+    "C14",
+    "C14",
+    "C1",
+    "C14",
+    "C14"
+   ],
+   "C15": [
+    "C1",
+    "C15",
+    "C15",
+    "C15",
+    "C15",
+    "C1",
+    "C15",
+    "C15",
+    "C15",
+    "C15",
+    "C1",
+    "C15"
+   ],
+   "C16": [
+    "C1",
+    "C16",
+    "C1",
+    "C16",
+    "C1",
+    "C16",
+    "C1",
+    "C16",
+    "C1",
+    "C16",
+    "C1",
+    "C16"
+   ],
+   "C17": [
+    "C1",
+    "C17",
+    "C1",
+    "C17",
+    "C1",
+    "C17",
+    "C1",
+    "C17",
+    "C1",
+    "C17",
+    "C1",
+    "C17"
+   ],
+   "C18": [
+    "C1",
+    "C18",
+    "C2",
+    "C18",
+    "C1",
+    "C18",
+    "C2",
+    "C18",
+    "C1",
+    "C18",
+    "C2",
+    "C18"
+   ],
+   "C19": [
+    "C1",
+    "C19",
+    "C2",
+    "C19",
+    "C1",
+    "C19",
+    "C2",
+    "C19",
+    "C1",
+    "C19",
+    "C2",
+    "C19"
+   ],
+   "C20": [
+    "C1",
+    "C20",
+    "C4",
+    "C20",
+    "C3",
+    "C20",
+    "C4",
+    "C20",
+    "C1",
+    "C20",
+    "C4",
+    "C20"
+   ],
+   "C21": [
+    "C1",
+    "C21",
+    "C6",
+    "C16",
+    "C6",
+    "C21",
+    "C1",
+    "C21",
+    "C6",
+    "C16",
+    "C6",
+    "C21"
+   ],
+   "C22": [
+    "C1",
+    "C22",
+    "C9",
+    "C16",
+    "C9",
+    "C22",
+    "C1",
+    "C22",
+    "C9",
+    "C16",
+    "C9",
+    "C22"
+   ],
+   "C23": [
+    "C1",
+    "C23",
+    "C9",
+    "C17",
+    "C9",
+    "C23",
+    "C1",
+    "C23",
+    "C9",
+    "C17",
+    "C9",
+    "C23"
+   ],
+   "C24": [
+    "C1",
+    "C24",
+    "C8",
+    "C19",
+    "C6",
+    "C24",
+    "C2",
+    "C24",
+    "C6",
+    "C19",
+    "C8",
+    "C24"
+   ],
+   "C25": [
+    "C1",
+    "C25",
+    "C15",
+    "C25",
+    "C15",
+    "C16",
+    "C15",
+    "C25",
+    "C15",
+    "C25",
+    "C1",
+    "C25"
+   ],
+   "C6": [
+    "C1",
+    "C6",
+    "C6",
+    "C1",
+    "C6",
+    "C6",
+    "C1",
+    "C6",
+    "C6",
+    "C1",
+    "C6",
+    "C6"
+   ],
+   "C7": [
+    "C1",
+    "C7",
+    "C6",
+    "C3",
+    "C6",
+    "C7",
+    "C1",
+    "C7",
+    "C6",
+    "C3",
+    "C6",
+    "C7"
+   ],
+   "C8": [
+    "C1",
+    "C8",
+    "C6",
+    "C2",
+    "C6",
+    "C8",
+    "C1",
+    "C8",
+    "C6",
+    "C2",
+    "C6",
+    "C8"
+   ]
+  },
+  "reported_k1_6_mismatches": [],
+  "sum_class_sizes": 51840,
+  "trace_key": "(tr(g),tr(g^2),tr(g^3),tr(g^4))",
+  "trace_keys_match_field_spectrum": true
+ },
+ "inputs_sha256": {
+  "class_power_map.json": "774da2673c3b0f098e14819b33a1f35bf41bb5d14155870492e7f74c39be6a5d",
+  "f2_isomorphism_classes.json": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac",
+  "field_spectrum.json": "e9c923c6625d56b6c2169e9aac232743fc024e077ac02059a3fe3b739f7e6bb0",
+  "gcd_missing_types.json": "94bba1573f10c07289ee8fd8ff67ae36962711683422fd6d556679c35eeb3e52",
+  "gcd_missing_types_census.log": "96c3480d38ae8c8855f4daafa5d0ff9bc9d1d78a1a429f6a2c2972af84f2e0bf",
+  "tower_periodicity.json": "8a4cc3900eb79658308d2903df416c76608f971a8f7cb60a2951292bf8684300"
+ },
+ "verdict": "agree"
+}

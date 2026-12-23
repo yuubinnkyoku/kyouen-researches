@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (716 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (406 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (720 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (408 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1246,3 +1246,20 @@ uv run --locked python -m unittest test_sixer   # テスト (406 個, ~35 秒)
 - 24 型のうち d=72..360 の 5 型は d≤64 未出現 (未計算のまま; 64 体で打ち切り)。
 - 新ゲート PERIODIC/* 2 → **714 ゲート / 406 テスト**。K3003 追加。
 - 残る問い: d>64 の 5 型、他クラスの Aut、twist/descent。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 55): gcd(d,360) 型の完成 — d=72,90,120,180,360 (K3004)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-gcd-missing-types.md`。
+
+- K3003 の 24 型のうち d=1..64 に未出現だった 5 型 (gcd=72,90,120,180,360) を
+  d=72,90,120,180,360 で計算 (別ファイル `output/gcd_missing_types.json`):
+  - d=72: 2 類 (C1:32,C15:4), closure 19, 2..19
+  - d=90: 4 類 (C1:21,C2:5,C3:4,C4:6), closure 20, 4..20
+  - d=120: 2 類 (C1:34,C11:2), closure 18, 2..18
+  - d=180: 2 類 (C1:30,C3:6), closure 18, 2..18
+  - d=360: 1 類 (C1:36, g³⁶⁰=1), closure 18, 1..18
+- **24 gcd 型すべて実現**。新ゲート GCDTYPES/* 2 → **718 ゲート / 408 テスト**。K3004 追加。
+- 残る問い: bounds 改善、他クラスの Aut、twist。
