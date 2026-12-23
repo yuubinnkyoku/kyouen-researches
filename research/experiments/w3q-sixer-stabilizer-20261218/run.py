@@ -7112,6 +7112,30 @@ def gate_crystallographic_rationality():
             "W_H3_nonrational": True, "open": ["W(E7)", "W(E8)", "W(H4)"]}
 
 
+def gate_h4_rationality():
+    """Rationality of W(H4): non-rational (K3011)."""
+    import json
+    from math import gcd
+    with open(os.path.join(OUT, "h4_rationality.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    ce = d["counterexample"]
+    gate("H4RAT/order_14400_roots_120_classes_34_exp_30",
+         d["order"] == 14400 and d["n_roots"] == 120
+         and d["n_classes"] == 34 and d["exponent"] == 30
+         and ch["order_14400"] is True and ch["roots_120"] is True
+         and ch["classes_34"] is True and ch["exponent_30"] is True
+         and all(ch.values()),
+         [d["order"], d["n_classes"], d["exponent"]])
+    gate("H4RAT/non_rational_with_coprime_power_witness",
+         d["rational"] is False and ce is not None
+         and ch["non_rational_with_counterexample"] is True
+         and gcd(ce["m"], ce["order"]) == 1,
+         [d["rational"], ce])
+    return {"order": 14400, "n_classes": 34, "rational": False,
+            "counterexample": ce}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7805,6 +7829,7 @@ def main():
     gcd_dependence_probe_out = gate_gcd_dependence_probe()
     verifyprobe_out = gate_verify_gcd_dependence_probe()
     crystallographic_rationality_out = gate_crystallographic_rationality()
+    h4_rationality_out = gate_h4_rationality()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8045,6 +8070,7 @@ def main():
         "gcd_dependence_probe": gcd_dependence_probe_out,
         "verify_gcd_dependence_probe": verifyprobe_out,
         "crystallographic_rationality": crystallographic_rationality_out,
+        "h4_rationality": h4_rationality_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

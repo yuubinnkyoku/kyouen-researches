@@ -96,3 +96,8 @@ K3003–K3007 の全 core JSON と独立検証 JSON を 1 本のスクリプト�
 
 - W(F4), W(B5), W(B6), W(D5), W(D6) は rational; W(H3)≅A5×C2 は非 rational。
 - 結晶的 Weyl 群 rational 予想 (E7,E8,H4 未判定)。
+
+
+## 追記 (round 62, K3011): Q5 は H4 まで
+
+- W(H4) 非 rational → 非結晶的 Weyl 群 H2,H3,H4 すべて非 rational。結晶的は E7,E8 未判定。

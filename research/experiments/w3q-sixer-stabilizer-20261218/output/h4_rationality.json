@@ -1,0 +1,84 @@
+{
+ "checks": {
+  "classes_34": true,
+  "exponent_30": true,
+  "non_rational_with_counterexample": true,
+  "order_14400": true,
+  "roots_120": true
+ },
+ "counterexample": {
+  "m": 7,
+  "order": 30
+ },
+ "exponent": 30,
+ "group": "W(H4)",
+ "n_classes": 34,
+ "n_roots": 120,
+ "order": 14400,
+ "orders": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  10,
+  12,
+  15,
+  20,
+  30
+ ],
+ "rational": false,
+ "simple_root_ip2_matrix": [
+  [
+   "(Fraction(2, 1), Fraction(0, 1))",
+   "(Fraction(0, 1), Fraction(-1, 1))",
+   "(Fraction(0, 1), Fraction(0, 1))",
+   "(Fraction(0, 1), Fraction(0, 1))"
+  ],
+  [
+   "(Fraction(0, 1), Fraction(-1, 1))",
+   "(Fraction(2, 1), Fraction(0, 1))",
+   "(Fraction(-1, 1), Fraction(0, 1))",
+   "(Fraction(0, 1), Fraction(0, 1))"
+  ],
+  [
+   "(Fraction(0, 1), Fraction(0, 1))",
+   "(Fraction(-1, 1), Fraction(0, 1))",
+   "(Fraction(2, 1), Fraction(0, 1))",
+   "(Fraction(-1, 1), Fraction(0, 1))"
+  ],
+  [
+   "(Fraction(0, 1), Fraction(0, 1))",
+   "(Fraction(0, 1), Fraction(0, 1))",
+   "(Fraction(-1, 1), Fraction(0, 1))",
+   "(Fraction(2, 1), Fraction(0, 1))"
+  ]
+ ],
+ "simple_roots": [
+  [
+   "(Fraction(1, 2), Fraction(0, 1))",
+   "(Fraction(1, 2), Fraction(-1, 2))",
+   "(Fraction(0, 1), Fraction(0, 1))",
+   "(Fraction(0, 1), Fraction(1, 2))"
+  ],
+  [
+   "(Fraction(0, 1), Fraction(-1, 2))",
+   "(Fraction(0, 1), Fraction(0, 1))",
+   "(Fraction(-1, 2), Fraction(1, 2))",
+   "(Fraction(-1, 2), Fraction(0, 1))"
+  ],
+  [
+   "(Fraction(-1, 2), Fraction(1, 2))",
+   "(Fraction(1, 2), Fraction(0, 1))",
+   "(Fraction(0, 1), Fraction(-1, 2))",
+   "(Fraction(0, 1), Fraction(0, 1))"
+  ],
+  [
+   "(Fraction(1, 2), Fraction(0, 1))",
+   "(Fraction(0, 1), Fraction(0, 1))",
+   "(Fraction(0, 1), Fraction(1, 2))",
+   "(Fraction(1, 2), Fraction(-1, 2))"
+  ]
+ ]
+}

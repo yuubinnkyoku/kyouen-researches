@@ -4363,6 +4363,32 @@ class CrystallographicRationalityTests(unittest.TestCase):
         self.assertIsNone(r["W(H4)"]["rational"])
 
 
+class H4RationalityTests(unittest.TestCase):
+    """W(H4) is non-rational: 14400 elements, 34 classes, exponent 30 (K3011)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "h4_rationality.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_group(self):
+        d = self.d
+        self.assertEqual(d["order"], 14400)
+        self.assertEqual(d["n_roots"], 120)
+        self.assertEqual(d["n_classes"], 34)
+        self.assertEqual(d["exponent"], 30)
+        self.assertTrue(all(d["checks"].values()))
+
+    def test_non_rational(self):
+        d = self.d
+        self.assertFalse(d["rational"])
+        ce = d["counterexample"]
+        self.assertIsNotNone(ce)
+        from math import gcd
+        self.assertEqual(gcd(ce["m"], ce["order"]), 1)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

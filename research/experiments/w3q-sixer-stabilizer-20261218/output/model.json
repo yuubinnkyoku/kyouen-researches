@@ -10319,10 +10319,30 @@
    ],
    "gate": "GCDRAT/H3_A5xC2_nonrational_and_crystallographic_conjecture_data",
    "ok": true
+  },
+  {
+   "detail": [
+    14400,
+    34,
+    30
+   ],
+   "gate": "H4RAT/order_14400_roots_120_classes_34_exp_30",
+   "ok": true
+  },
+  {
+   "detail": [
+    false,
+    {
+     "m": 7,
+     "order": 30
+    }
+   ],
+   "gate": "H4RAT/non_rational_with_coprime_power_witness",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 740,
+ "gates_total": 742,
  "gcd_dependence_probe": {
   "D5_nonrational": true,
   "W_E6_rational": true,
@@ -10372,6 +10392,15 @@
   "checks_ok": true,
   "count03_with_class_aut": 36,
   "npoints_marginal": 35
+ },
+ "h4_rationality": {
+  "counterexample": {
+   "m": 7,
+   "order": 30
+  },
+  "n_classes": 34,
+  "order": 14400,
+  "rational": false
  },
  "incidence": {
   "collision": [

@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (740 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (420 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (742 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (422 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1350,3 +1350,16 @@ uv run --locked python -m unittest test_sixer   # テスト (420 個, ~35 秒)
 - 予想: 結晶的 Weyl 群はすべて rational; 非結晶的 H2=D5, H3 は非 rational。
   W(E7), W(E8), W(H4) は未判定。
 - 新ゲート GCDRAT/* 2 → **740 ゲート / 420 テスト**。K3010 追加。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 62): W(H4) は非 rational (K3011)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-h4-non-rational.md`。
+
+- W(H4): Q(φ) で 120 根・14400 元・34 類・指数 30 を構成 → **非 rational**
+  (位数 30 の元 g で g^7 が非共役)。非結晶的 H2,H3,H4 すべて非 rational。
+- 結晶的 Weyl 群は判定済みすべて rational (W(E7), W(E8) 未判定)。
+- 新ゲート H4RAT/* 2 → **742 ゲート / 422 テスト**。K3011 追加。
+- subagent は起動せず (直前の連続 PI_AI_ERROR のため)。
