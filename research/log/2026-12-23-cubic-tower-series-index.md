@@ -143,3 +143,16 @@ muse-ember-1.1-free (理論・文献 411 行)。両方とも今回動作。
 subagent: deepseek (独立再計算 489 field checks 0 discrepancy),
 muse (文献・批判レビュー 619 行; 符号 (−1)^{#orbits} の指摘・ATLAS 照合・present 制限・
 roots/double-six 独立計算)。詳細ログ `2026-12-24-cubic-scheme-zeta-functions.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 3 / 丸 316–318): 配置点数統計と Weyl root cycle type
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3065](../knowledge/items/K3065-configuration-point-statistics.md) | computation | computed | **全 F_q 立方曲面上の配置点数統計**: E[X]=1,1−q⁻¹,1,1−q⁻¹+q⁻⁴; E[X²], E[tX], variance, covariance の係数表; Das 係数=±既約キャラクタ; 形重み vs 一様平均 |
+| [K3066](../knowledge/items/K3066-weyl-root-cycle-vs-charpoly.md) | computation | computed | **signed root cycle type は charpoly を refine**: A4,A5,B4,B5,B6,D4,D5,D6 の signed/line rootct vs charpoly; 分離は A4,A5,D5,E6; root-line は粗く cross-cut; canon 欠陥の訂正履歴 |
+
+新ゲート `CFGSTAT/*` (3) + `WEYLROOT/*` (3) = 6 → **817 ゲート 0 失敗 / 494 テスト OK**。
+subagent: muse (round 3 review 21.6KB; Das 係数分解, canon 欠陥指摘, F4/G2, Carter 文献),
+deepseek (独立検証; 結果追記)。詳細ログ `2026-12-24-cubic-stats-and-weyl-root-separation.md`。

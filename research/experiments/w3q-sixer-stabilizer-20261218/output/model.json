@@ -993,6 +993,15 @@
    "trace": -2
   }
  ],
+ "config_point_statistics": {
+  "means": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "q_values": 24
+ },
  "constructed": {
   "(2, 1, 1, 1, 1)": {
    "counts": [
@@ -11292,10 +11301,93 @@
    },
    "gate": "ROOTDS/disjoint_profiles_36_partner_720_generic_weighted_51840",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     "1",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "1",
+     "-1",
+     "0",
+     "0",
+     "1"
+    ]
+   ],
+   "gate": "CFGSTAT/means_lines_1_tri_1_ds_1_minus_qinv_sixers_1_minus_qinv_plus_qinv4",
+   "ok": true
+  },
+  {
+   "detail": [
+    "5",
+    "-10",
+    "11",
+    "-16",
+    "23"
+   ],
+   "gate": "CFGSTAT/second_moment_and_trace_cross_coefficients_4_schemes",
+   "ok": true
+  },
+  {
+   "detail": [
+    24,
+    0
+   ],
+   "gate": "CFGSTAT/24q_direct_q2_orbit_weighted_variance_haar_limits",
+   "ok": true
+  },
+  {
+   "detail": [
+    384,
+    13
+   ],
+   "gate": "WEYLROOT/orders_classes_roots_8_groups_match_known",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "B4",
+     14,
+     17,
+     12
+    ],
+    [
+     "D4",
+     9,
+     9,
+     5
+    ],
+    [
+     "D6",
+     28,
+     32,
+     13
+    ]
+   ],
+   "gate": "WEYLROOT/signed_and_line_rootct_table_all_8_groups",
+   "ok": true
+  },
+  {
+   "detail": [
+    7,
+    11,
+    17,
+    9,
+    18,
+    25
+   ],
+   "gate": "WEYLROOT/signed_refines_charpoly_line_coarser_A4_A5_D5_E6_separate",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 811,
+ "gates_total": 817,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14352,6 +14444,11 @@
   "open": [
    "W(E8)"
   ]
+ },
+ "weyl_root_separation": {
+  "D4": "13/9 signed",
+  "E6": "25/25/24 signed/line",
+  "groups": 8
  },
  "witness_table": {
   "field_counts": {

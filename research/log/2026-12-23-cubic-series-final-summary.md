@@ -111,3 +111,26 @@ trace モーメントの文献照合、twist/H¹。
 - 検証: **811 ゲート 0 失敗 / 488 テスト OK**; K3062–K3064 validation エラー 0。
   deepseek 独立再計算 (489 field checks 0 discrepancy) + muse 文献・批判レビュー
   (ATLAS index 27/36/45 照合, 符号 (−1)^{#orbits} の修正, present 制限 table) を反映。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 3 / 丸 316–318): 配置点数統計と Weyl 群 root cycle type
+
+詳細: `research/log/2026-12-24-cubic-stats-and-weyl-root-separation.md`。
+
+- K3065: 全 F_q 立方曲面の配置点数 X_S (27 lines,36 double sixes,45 tritangents,
+  72 sixers) の形重み平均・2 次モーメント・trace 共分散。**平均 = 1, 1−q⁻¹, 1,
+  1−q⁻¹+q⁻⁴**; E[X²] 各係数 (K3059 の trace moments の配置版)。Das 係数 a_j は
+  ±既約キャラクタ (a1=−χ15(8), a2=χ81(23), a3=−χ15(6)−χ80(21)−χ90(24),
+  a4=χ10(4)+χ30(14)+χ30(15)+χ80(21)) で、共有成分から平均が説明できる。
+  形重み (stack) 平均であり、q=2 の同型類一様平均 (16/9,13/9,9/4,11/6) とは異なる。
+- K3066: signed root cycle type vs reflection charpoly (A4,A5,B4,B5,B6,D4,D5,D6,
+  E6)。**signed rootct は全 8 群で charpoly を refine** (A4,A5,D4 は一致);
+  分離は A4,A5,D5,E6 が全類、B4 20→17, B5 36→32, B6 65→56, D4 13→9, D6 37→32
+  は衝突残留。root-line ct ははるかに粗く cross-cut。E6 は signed (72 sixers) 25/25、
+  line (36 double sixes) 24。**初版 (丸316) は canon で ± を同一視し root-line を
+  計算していた (muse が指摘; 丸318 で修正)**。F4 (25/17/18/12), G2 (6/5/5/5) は
+  muse 計算。
+- 検証: **817 ゲート 0 失敗 / 494 テスト OK**; K3065–K3066 validation エラー 0。
+  subagent: muse round3 review (21.6KB; Das 係数分解, canon 欠陥指摘, F4/G2,
+  Carter 文献), deepseek 独立検証 (進行中/結果追記)。

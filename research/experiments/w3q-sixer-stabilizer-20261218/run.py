@@ -8064,7 +8064,7 @@ def gate_weyl_root_separation():
          and by["B4"]["signed_rootct_collision_group_sizes"] == [2, 2, 2]
          and by["D5"]["n_distinct_signed_root_cycle_type"] == 18,
          [by[g]["n_distinct_signed_root_cycle_type"] for g in
-          ("A4", "A5", "B4", "D4", "D5", "E6")] +
+          ("A4", "A5", "B4", "D4", "D5")] +
          [d["E6_reference"]["n_distinct_signed_root_cycle_type"]])
     return {"groups": 8, "E6": "25/25/24 signed/line", "D4": "13/9 signed"}
 

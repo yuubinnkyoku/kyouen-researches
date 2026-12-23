@@ -1808,3 +1808,28 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   roots/double-six 独立計算)。
 - 残り: odd q の直接幾何検証、135/216 incidence schemes、他 Weyl 群 root 分離、
   arithmetic statistics (#D,#S,#T の分布)、twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 3 / 丸 316–318): 配置点数統計と Weyl root cycle type
+
+詳細ログ: `research/log/2026-12-24-cubic-stats-and-weyl-root-separation.md`。
+
+- K3065: 形重み (stack) 平均 E[X_S] (27 lines,36 DS,45 tri,72 sixers) =
+  **1, 1−q⁻¹, 1, 1−q⁻¹+q⁻⁴** (全 q); E[X²], E[tX], variance, covariance の係数表;
+  q=2..128 の 24 値 & q=2 orbit 重みで検証。Das 係数 a_j は ±既約キャラクタ
+  (a1=−χ15(8), a2=χ81(23), a3=−χ15(6)−χ80(21)−χ90(24),
+  a4=χ10(4)+χ30(14)+χ30(15)+χ80(21)) で、共有成分から平均が導かれる。
+  形重み平均 vs F_q-同型類一様平均 (q=2: 16/9,13/9,9/4,11/6) の区別に注意。
+- K3066: signed root cycle type (Φ 全体) と root-line (Φ/{±}) を区別して
+  W(A4),W(A5),W(B4),W(B5),W(B6),W(D4),W(D5),W(D6) で charpoly と比較。
+  **signed rootct は全 8 群で charpoly を refine** (A4,A5,D4 一致; 他は strict);
+  全類分離は A4,A5,D5,E6; B4 20→17, B5 36→32, B6 65→56, D4 13→9, D6 37→32。
+  line rootct は粗く (A5 9, B4 12, B5 18, B6 35, D4 5, D5 14, D6 13) cross-cut。
+  E6: signed=72 sixers 25/25; line=36 double sixes 24。**初版の canon 欠陥
+  (± 同一視で root-line を計算) を muse が指摘 → 丸 318 で修正**。
+  F4 (25/17/18/12), G2 (6/5/5/5) は muse 計算。
+- 新ゲート CFGSTAT/* 3 + WEYLROOT/* 3 → **817 ゲート / 494 テスト** (0 failed, OK)。
+- 残り: signed rootct⇒charpoly の一般証明 (E7/E8), uniform-over-iso stats,
+  joint moments, odd q 直接検証, incidence schemes (135/216), twist/H¹。
