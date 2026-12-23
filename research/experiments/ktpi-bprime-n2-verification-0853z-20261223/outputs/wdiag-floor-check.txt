@@ -1,0 +1,47 @@
+wdiag_floor_check.py — Theorem A Wdiag residual = rf floor (erratum check)
+model: Wdiag/m = 2 sin(phi) sin(pi/4 + 2 phi mu), precise 60-digit s*
+records loaded: 604
+
+in-range (s* in (0,1/4), t>=13, s>=0): 564 records
+  T1 bound-exceeded (dev > 2.3e-16 + 2^-64/ratio): 0
+  T2 max (dev - 2.3e-16)*ratio = 2.8870e-20   (bound 2^-64 = 5.4210e-20)
+  T3 recorded > model beyond bound: 0
+  max dev = 1.555e-15  (its rf floor = 2.488e-15)
+out-of-range (Part F: s<0 / s*>=1/4 / t<13): 40 records
+  T1 bound-exceeded (dev > 2.3e-16 + 2^-64/ratio): 0
+  T2 max (dev - 2.3e-16)*ratio = -7.1135e-20   (bound 2^-64 = 5.4210e-20)
+  T3 recorded > model beyond bound: 0
+  max dev = 1.732e-16  (its rf floor = 4.330e-17)
+all: 604 records
+  T1 bound-exceeded (dev > 2.3e-16 + 2^-64/ratio): 0
+  T2 max (dev - 2.3e-16)*ratio = 2.8870e-20   (bound 2^-64 = 5.4210e-20)
+  T3 recorded > model beyond bound: 0
+  max dev = 1.555e-15  (its rf floor = 2.488e-15)
+
+T4 window-type pinning: best-to-2nd-best coset value gap
+  min gap over in-range = 1.364e-08 (a wrong-type winner would deviate
+  by >= this, 7 orders above the 1.555e-15 residual)
+
+top 12 deviations (all in-range, tscan-big; the residual carriers):
+  t      k      kap n s*        dev        rf floor   (model-recorded)/2^-64  ratio
+  64902  203896 0  0 0.176790 1.555e-15  2.488e-15  +0.6250  2.1790e-05
+  64902  203898 2  1 0.176790 1.555e-15  2.488e-15  +0.6250  2.1790e-05
+  64902  203900 4  2 0.176790 1.555e-15  2.488e-15  +0.6250  2.1790e-05
+  64902  203902 6  3 0.176790 1.555e-15  2.488e-15  +0.6250  2.1790e-05
+  64902  203904 0  4 0.176790 1.555e-15  2.488e-15  +0.6250  2.1790e-05
+  64902  203906 2  5 0.176790 1.555e-15  2.488e-15  +0.6250  2.1790e-05
+  31687  99548  4  0 0.176776 4.555e-16  1.215e-15  +0.3750  4.4631e-05
+  31687  99550  6  1 0.176776 4.555e-16  1.215e-15  +0.3750  4.4631e-05
+  31687  99552  0  2 0.176776 4.555e-16  1.215e-15  +0.3750  4.4631e-05
+  31687  99554  2  3 0.176776 4.555e-16  1.215e-15  +0.3750  4.4631e-05
+  31687  99556  4  4 0.176776 4.555e-16  1.215e-15  +0.3750  4.4631e-05
+  31687  99558  6  5 0.176776 4.555e-16  1.215e-15  +0.3750  4.4631e-05
+
+Conclusion: the 1.555e-15 'genuine closed-form residual' of the
+published P1' note is BELOW the rf floor of its own records
+(2^-64/ratio = 2.49e-15 at ratio 2.18e-5). Sign, sharp and bound
+tests all pass: the Theorem A value formula holds to the published
+floats' own quantization floor on all records, the same status as
+minTT (Lemma B). No higher-order window structure is present at the
+1e-15 level. The P1' interpretation (and the 0652z 2.177e-15 reading)
+is corrected by this erratum; the numbers themselves are unchanged.

@@ -78,6 +78,17 @@
     a_x = dist(2rφ, πℤ)（このとき |x| = N^k sin a_x・|h| = N^k cos a_x が
     常に成立）。0652z Lemma B の列挙boundはa_x型なので結論は不変
     （604/604再検証済み）。書き上げレベルのerratumとして記録。
+12. **[ERRATUM] パート1 P1′のWdiag残差解釈の訂正（パート3）**: 出版ノートは
+    「1.555e-15残差は rf floor より上の本物の閉形式残差（定理A値公式の高次項）」
+    と記したが、これは誤り。Wdiag/m の比が最大偏差レコード（t=64902・6件）では
+    2.179e-5と小さく、rf floor は 2⁻⁶⁴/2.179e-5 = **2.488e-15** で観測
+    1.555e-15より**上**（残差は自分のfloor以下）。T1 bound試験（超過0件・604/604）・
+    T2 sharp試験（max (dev−2.3e-16)·ratio = 2.887e-20 ≤ 2⁻⁶⁴）・T3 符号試験
+    （0違反・残差担い12件のオフセットは 2⁻⁶⁴ 単位でちょうど +0.6250/+0.3750 の
+    floor切り捨て）・T4 窓タイプ固定（coset間値ギャップ ≥ 1.4e-8 で残差の7桁上）
+    すべてPASS。**定理A値公式は出版float自身の量化floorまで604/604で確認**
+    （minTT/Lemma Bと同status）。「1e-15レベルの高次窓構造」は存在せず、
+    レジューム項目(a)は負の答えでクローズ。数値自体は不変・解釈のみ訂正。
 
 ## ファイル
 
@@ -95,6 +106,9 @@
 - `scripts/slim_jsonl.py` — 0421z慣行のslim化（500文字超10進列→sha256+digits）
 - `outputs/` — 上記の出力10点（監査表・スキャン表・検証表・slim jsonl・レジーム検証）
 - `notes/sigma-regime-proof.md` — パート2: σレジーム定理の証明ノート
+- `scripts/wdiag_floor_check.py` — パート3: Wdiag残差=rf floorのerratum検証（T1-T4）
+- `outputs/wdiag-floor-check.txt` — パート3: 上記の出力（604/604・残差担い12件表）
+- `notes/wdiag-floor-erratum.md` — パート3: erratumノート（P1′解釈の訂正）
 - `outputs/MANIFEST-sha256.txt` — キット内全ファイルのsha256
 
 ## 依存
