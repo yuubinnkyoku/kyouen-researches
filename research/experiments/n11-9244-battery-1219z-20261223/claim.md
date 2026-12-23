@@ -1,4 +1,4 @@
-# claim (1219z): class-9244 battery from-scratch stake (u62 band rank 151, the eleventh u62-band queue item) — STAKED
+# claim (1219z): class-9244 battery from-scratch stake (u62 band rank 151, the eleventh u62-band queue item) — CLOSED (STOP_AT_WIN terminal 2/62, WIN child 321506 dual-service 9244+13811, first WIN witness for 9244, second cross-battery WIN witness row for 13811)
 
 - Session context: 1219z long-lane instance. Self-label 1219z. This
   session first staked and closed the class-8910 battery (rank 150,
@@ -90,3 +90,45 @@
   adjudicated verdict.
 - check.py / build.py not run (no repo checkout; n11-lane
   convention). PC unreachable (scheduled task).
+
+## Closure addendum (1219z, 13:01:51Z) — CLOSED
+
+- **STOP_AT_WIN terminal 2/62: WIN child 321506** (dual-service
+  9244 + 13811, priority 2, measured 2nd in published priority
+  order): gate 4/4 fresh-cold WIN node-exact 13,556,779 @15M; third
+  A/B pair-identical INDET runlimit:cap @15M (15,000,001)
+  escalated A30/B30 @30M pair-identical WIN 16,032,224 (ttHits
+  8,608,611, ttOverwrites 11,837,920, clean, memoPower=22) — the
+  third-escalation WIN type per the 2200z ck2 escalation check;
+  legal 90 == 90; verdict CSV row
+  321506,...,1,13556779,1,16032224,30000000,identical.
+- 252057 (priority 1, measured first) complete LOSS(2) @15M:
+  gate 4/4 node-exact 8,902,390; third A/B pair-identical
+  10,368,686 (ttHits 5,462,051, ttOverwrites 6,174,483); legal
+  100 == 100.
+- k18cal END bracket PASS 13:03:35Z (manual; STOP_AT_WIN bypasses
+  the launch loop's END block): gate pp1/pp2 node-exact
+  `replay,0,5,88,0,15000000,2,2794769`; third 3,206,199
+  ttOverwrites=66,792. START and END both match every pin.
+- Fixed audit at closure: 252057 PASS; 321506 flags
+  WIN-gate-row/WIN-third-row only (the fixed-audit "0 WIN rows"
+  invariant predates STOP_AT_WIN WIN closures; closure audit = the
+  raw-side checks + build_verdict 2 rows 0 mismatches + k18cal
+  brackets, per the 29828/3984 convention). audit_9244.py latent
+  path bug inherited unchanged; local symlink workaround only.
+- Slice-cap resume between stages disclosed in the kit README
+  closure section (per-key files single-append, no partial rows,
+  no double appends).
+- **60 keys unmeasured; completeness not claimed.**
+- Dual-closure effect (adoption-pending projection): the registry
+  (addendum-8 post-state) holds 5 rows for kit_class 13811
+  (29727(2), 144007(2), 221274(1), 251002(2), 474845(2); 221274
+  was the first WIN witness, 2250z battery) and 0 rows for
+  kit_class 9244, so 321506 is the **first WIN witness for 9244
+  AND the second cross-battery WIN witness row for 13811** — under
+  adoption (ifadopted_r6) it closes 9244 and independently
+  re-witnesses 13811. Chain owner's adjudication pending;
+  verdicts NOT consumed.
+- Cross-host xcheck of the terminal key: pending per the 1500z
+  closure convention.
+- 11x11 empty board UNKNOWN (unchanged).
