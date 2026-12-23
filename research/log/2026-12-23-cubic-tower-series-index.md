@@ -1,8 +1,8 @@
-# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3018)
+# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3020)
 
-round 36〜70 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」と
-「Frobenius クラス写像の gcd(d,360) 型構造」の K 項目索引。詳細は各 K 項目と
-対応する `research/log/2026-12-22-cubic-*.md` を参照。
+round 36〜73 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」と
+「Frobenius クラス写像の gcd(d,360) 型構造」「Weyl 群の rationality」「twist 数」の K 項目索引。
+詳細は各 K 項目と対応する `research/log/2026-12-22-cubic-*.md` を参照。
 
 ## K 項目一覧 (kind / status / title)
 
@@ -50,34 +50,35 @@ round 36〜70 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2
 | [K3016](../knowledge/items/K3016-all-class-functions-gcd-type.md) | computation | computed | **すべての W(E6) クラス関数は gcd(d,360) 型不変量**: class map target_d(c)=class(g^d) が gcd(d,360) のみに依存する (K3003) ので、任意の W( |
 | [K3017](../knowledge/items/K3017-h4-gcd-type-failure.md) | computation | computed | 非 rational な W(H4) での gcd 型性の定量的失敗: W(H4) (14400 元, 34 類, 指数 60) の class map signature (34 類代表の g^d の類のタプル) を  |
 | [K3018](../knowledge/items/K3018-gcd-signature-statistics-small-groups.md) | computation | computed | **gcd 型 signature 統計 (K3009 の small groups + W(H3))**: 各群で d=1..exp(G) の class-map signature (類代表の g^d の類のタプル) |
+| [K3019](../knowledge/items/K3019-w-e8-rational-literature.md) | verification | verified | **W(E8) rationality の文献による決着**: 『(結晶的) Weyl 群はすべて rational』— MathOverflow 134581 の Steven Sam 回答 (「All Weyl gr |
+| [K3020](../knowledge/items/K3020-twist-counts-q2-q64.md) | computation | computed | **F_q-twist 数**: q=2,4,8,16,32,64 の F_q-同型類 (exact 36,25,30,22,35,21) を Frobenius 類 C_k ごとに数えた。**F_q 形の数 (=その  |
 
 ## 主要な成果 (まとめ)
 
-- **64 体タワー完成** (K3002): F2 の 36 同型類を q=2..2^64 の 64 体へ底変換;
-  Frobenius 類数・点/直線ヒスト・closure・bounds を全 64 体で確定。
+- **64 体タワー完成** (K3002): F2 の 36 同型類を q=2..2^64 の 64 体へ底変換。
   `output/tower_summary.json` (64 rows, 11 same-partition groups)。
-- **gcd(d,360) 型構造** (K3003–K3007): クラス写像 class(g^d) は gcd(d,360) のみに依存;
-  24 型 (= 360 の約数)。d=1..64 で 19 型、未出現 5 型を d=72,90,120,180,360 で実現 (K3004)。
+- **gcd(d,360) 型構造** (K3003–K3007): class(g^d) は gcd(d,360) のみに依存し 24 型。
+  d=1..64 で 19 型; 未出現 5 型を d=72,90,120,180,360 で実現 (K3004)。
   細分順序は 360 の約数束 (K3005); 合成は map_d∘map_e = map_{gcd(de,360)} のモノイド (K3007)。
-- **不変量表** (K3006): 型ごとの n_blocks, n27 (C1 ブロックサイズ), |Aut|。
-  Aut_{F}(66880) は全 d≥1 で 25920 (d 偶数) / 720 (d 奇数) (K3000, K3006)。
+- **不変量表** (K3006): n_blocks, n27, |Aut|。Aut_{F}(66880) = 25920 (d 偶数) / 720 (d 奇数) 全 d≥1 (K3000, K3006)。
 - **line count** (K3015), **trace 分布** (K3016), **クラス関数一般** (K3016) も gcd 型不変量。
 - **rationality 同値** (K3009): gcd 型性 ⇔ G が rational。
-  rational Weyl: S_n, W(B_n) n≤6, W(D_n) n≤7, F4, E6, E7 (K3010, K3012);
+  rational: S_n, W(B_n) n≤7, W(D_n) n≤7, F4, E6, E7 (K3010, K3012) + W(E8) は文献定理 (K3019)。
   非 rational: H2=D5, H3, H4 (K3011), A_n, D5, D7..D12 (K3009, K3018)。
-  H4 は gcd 型性が破れる (18 sigs vs τ(60)=12, d=1 vs 7; K3017)。
-- **訂正** (K3013, K3014): 「指数」列は最大位数だった (真の exponent は lcm; E7=2520 等)。
-  K3013 の E8 char-poly サンプリングは vacuous (有理表現は Galois 安定) → 撤回。
+  H4 は gcd 型性が破れる (18 sigs vs τ(60)=12, d=1 vs 7; K3017); small groups 統計 (K3018)。
+- **文献決着** (K3019): 結晶的 Weyl 群はすべて rational (MO 134581; Humphreys §8.10 引用) → W(E8) rational。
+- **twist 数** (K3020): Frobenius 類ごとの F_q 同型類数 q=2..64。
+- **訂正** (K3013, K3014): 「指数」列は最大位数だった (真の exponent は lcm)。
+  K3013 の E8 char-poly サンプリングは vacuous → 撤回。
 
 ## 未解決 (2026-12-23 時点)
 
-- **W(E8) rationality**: 未判定 (証拠なし; 全数は 6.97e8 元で不可)。
 - **他の 35 クラスの Aut**: 66880 のみ全 d で確定。
 - **bounds 改善**: q≥128 は上下界のみ (例 F63 11..30, F60 3..18, d=90 4..20, d=120/180/360 2..18)。
-- **twist / descent**: 未整備。
+- **twist/descent の群論的記述**: K3020 は数え上げのみ。H^1 記述・|Aut| との関係は未整備。
 
-## ゲート・テスト
+## ゲート・テスト (round 72 時点)
 
-- `uv run --locked python run.py` → **756 ゲート 0 失敗**
-- `uv run --locked python -m unittest test_sixer` → **436 テスト OK**
+- `uv run --locked python run.py` → **760 ゲート 0 失敗**
+- `uv run --locked python -m unittest test_sixer` → **440 テスト OK**
 - 知識 validation (common.validate) エラー 0。
