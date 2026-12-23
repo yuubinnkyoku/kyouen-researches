@@ -78,8 +78,13 @@ def rational_via_uf(elems, mul, ident, gens, ginv):
                 break
         if bad:
             break
+    e = max(orders)
+    L = 1
+    for o in set(orders):
+        L = L * o // gcd(L, o)
     return {"order": len(elems), "n_classes": len(classes),
-            "exponent": max(orders), "rational": bad is None,
+            "exponent": e, "max_order": e, "exponent_lcm": L,
+            "orders": sorted(set(orders)), "rational": bad is None,
             "counterexample": bad}
 
 

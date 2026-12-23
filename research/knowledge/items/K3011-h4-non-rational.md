@@ -1,6 +1,6 @@
 ---
 id: K3011
-title: "**W(H4) は非 rational**: 600-cell の 120 根 (Q(φ) で厳密計算) から単純系 (Dynkin 5–3–3–3) を探索し、14400 元・34 共役類・指数 30 を構成。位数 30 の元 g と m=7 (gcd(7,30)=1) で **g^7 が g に共役でない**反例を得た。→ **非結晶的 Weyl 群 H2=D5, H3, H4 はすべて非 rational**。結晶的 Weyl 群 (S_n, W(B_n) n≤6, W(D_n) n≤6, W(F4), W(E6)) はすべて rational のまま (予想)。**W(E7), W(E8) は未判定**。"
+title: "**W(H4) は非 rational**: 600-cell の 120 根 (Q(φ) で厳密計算) から単純系 (Dynkin 5–3–3–3) を探索し、14400 元・34 共役類・最大位数 30 を構成。位数 30 の元 g と m=7 (gcd(7,30)=1) で **g^7 が g に共役でない**反例を得た。→ **非結晶的 Weyl 群 H2=D5, H3, H4 はすべて非 rational**。結晶的 Weyl 群 (S_n, W(B_n) n≤6, W(D_n) n≤6, W(F4), W(E6)) はすべて rational のまま (予想)。**W(E7), W(E8) は未判定**。"
 kind: computation
 status: computed
 topics: [geometry, verification]
@@ -47,7 +47,7 @@ K3010: 結晶的 Weyl 群 (S_n, W(B_n) n≤6, W(D_n) n≤6, W(F4), W(E6)) は ra
 - 4 つの単純根での反射から **120 根** のルート系と **14400 元** の群を生成
   (|W(H4)| = 14400 に一致)。
 - 生成元による共役の union-find で **34 共役類**; 位数集合 {1,2,3,4,5,6,10,12,15,20,30},
-  **指数 30**。
+  **最大位数 30**。
 - rationality: 位数 30 の元 g で **g^7 が g に非共役** (gcd(7,30)=1) → **W(H4) は非 rational**。
   (実行ごとに最初に見つかる反例は変わりうるが、常に gcd(m,order)=1 の witness が出る。)
 
@@ -60,8 +60,11 @@ K3010: 結晶的 Weyl 群 (S_n, W(B_n) n≤6, W(D_n) n≤6, W(F4), W(E6)) は ra
 
 ## 検証
 
+※ 用語訂正 (K3013): 本項目の表・本文の「指数」は実は**最大位数** (max element order) のことで、
+群の exponent (= 位数の lcm) ではない (K3013 で max と lcm を再計算)。
+
 - ゲート `H4RAT/*` 2 個、テスト H4RationalityTests 2 個; checks 5 個 all True。
-- 整合: 群の位数 14400 = |W(H4)|, 根 120 = 600-cell 頂点数, 指数 30 は H4 の Coxeter 数の
+- 整合: 群の位数 14400 = |W(H4)|, 根 120 = 600-cell 頂点数, 最大位数 30 は H4 の Coxeter 数の
   h=30 と一致, 類数 34 (H4 の既知の共役類数) と整合。
 - 独立検証: subagent は直前ラウンドで連続 PI_AI_ERROR のため今回は起動せず (lead 計算 + 整合)。
 

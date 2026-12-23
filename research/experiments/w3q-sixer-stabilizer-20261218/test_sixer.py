@@ -4418,6 +4418,37 @@ class WeylE7RationalityTests(unittest.TestCase):
         self.assertIsNone(d["W(E8)"]["rational"])
 
 
+class RationalityOrdersAndE8Tests(unittest.TestCase):
+    """Exponent terminology correction + W(E8) sampling probe (K3013)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "rationality_orders_check.json"),
+                  encoding="utf-8") as fh:
+            cls.oc = json.load(fh)
+        with open(os.path.join(HERE, "output", "e8_sampling_probe.json"),
+                  encoding="utf-8") as fh:
+            cls.e8 = json.load(fh)
+
+    def test_exponent_correction(self):
+        d = self.oc
+        self.assertTrue(all(d["checks"].values()))
+        r = d["rows"]
+        self.assertEqual(r["W(E7)"]["max_order"], 30)
+        self.assertEqual(r["W(E7)"]["exponent_lcm"], 2520)
+        self.assertEqual(r["W(E6)"]["exponent_lcm"], 360)
+        self.assertEqual(r["W(H4)"]["exponent_lcm"], 60)
+        self.assertEqual(r["W(F4)"]["exponent_lcm"], 24)
+        self.assertEqual(r["W(B7)"]["exponent_lcm"], 840)
+
+    def test_e8_sampling(self):
+        d = self.e8
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_samples"], 100)
+        self.assertIsNone(d["witness"])
+        self.assertEqual(d["order"], 696729600)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

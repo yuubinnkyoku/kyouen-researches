@@ -7168,6 +7168,40 @@ def gate_weyl_e7_rationality():
             "open": ["W(E8)"]}
 
 
+def gate_rationality_orders_check():
+    """Terminology check: JSON 'exponent' was max element order, not group exponent (K3013)."""
+    import json
+    with open(os.path.join(OUT, "rationality_orders_check.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    r = d["rows"]
+    gate("RATORD/exponent_field_was_max_order_not_lcm",
+         ch["stored_exponent_field_equals_max_order"] is True
+         and ch["stored_exponent_field_is_not_lcm"] is True
+         and ch["max_order_differs_from_exponent_for_all_rows"] is True
+         and r["W(E7)"]["max_order"] == 30 and r["W(E7)"]["exponent_lcm"] == 2520
+         and r["W(E6)"]["max_order"] == 12 and r["W(E6)"]["exponent_lcm"] == 360
+         and r["W(H4)"]["max_order"] == 30 and r["W(H4)"]["exponent_lcm"] == 60
+         and all(ch.values()),
+         [r["W(E7)"]["max_order"], r["W(E7)"]["exponent_lcm"]])
+    return {"max_order_E7": 30, "exponent_lcm_E7": 2520}
+
+
+def gate_e8_sampling_probe():
+    """W(E8) random-sampling probe: no char-poly obstruction in 100 elements (K3013)."""
+    import json
+    with open(os.path.join(OUT, "e8_sampling_probe.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("E8SAMPLE/no_charpoly_obstruction_in_100_random_elements",
+         d["n_samples"] == 100 and d["seed"] == 42
+         and d["witness"] is None and d["no_obstruction_found"] is True
+         and ch["n_samples_100"] is True and ch["no_witness_found"] is True
+         and d["order"] == 696729600,
+         [d["n_samples"], d["orders_seen"]])
+    return {"n_samples": 100, "witness": None, "E8_undetermined": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7863,6 +7897,8 @@ def main():
     crystallographic_rationality_out = gate_crystallographic_rationality()
     h4_rationality_out = gate_h4_rationality()
     weyl_e7_rationality_out = gate_weyl_e7_rationality()
+    rationality_orders_check_out = gate_rationality_orders_check()
+    e8_sampling_probe_out = gate_e8_sampling_probe()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8105,6 +8141,8 @@ def main():
         "crystallographic_rationality": crystallographic_rationality_out,
         "h4_rationality": h4_rationality_out,
         "weyl_e7_rationality": weyl_e7_rationality_out,
+        "rationality_orders_check": rationality_orders_check_out,
+        "e8_sampling_probe": e8_sampling_probe_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

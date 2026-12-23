@@ -1198,6 +1198,11 @@
    }
   ]
  },
+ "e8_sampling_probe": {
+  "E8_undetermined": true,
+  "n_samples": 100,
+  "witness": null
+ },
  "exact_smooth": {
   "degree5_witnesses": 2,
   "surfaces": {
@@ -10356,10 +10361,38 @@
    ],
    "gate": "E7RAT/W_B7_110_W_D7_55_classes_rational_only_E8_open",
    "ok": true
+  },
+  {
+   "detail": [
+    30,
+    2520
+   ],
+   "gate": "RATORD/exponent_field_was_max_order_not_lcm",
+   "ok": true
+  },
+  {
+   "detail": [
+    100,
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     12,
+     15,
+     30
+    ]
+   ],
+   "gate": "E8SAMPLE/no_charpoly_obstruction_in_100_random_elements",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 744,
+ "gates_total": 746,
  "gcd_dependence_probe": {
   "D5_nonrational": true,
   "W_E6_rational": true,
@@ -12547,6 +12580,10 @@
   "combined2_11_N": 156,
   "combined2_11_p": 0.925,
   "combined2_24_p": 1.0
+ },
+ "rationality_orders_check": {
+  "exponent_lcm_E7": 2520,
+  "max_order_E7": 30
  },
  "realisation_status": {
   "fields": {

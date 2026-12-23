@@ -48,7 +48,7 @@ K3009: 有限群 G について「class(g^d) が gcd(d,|g|) のみに依存」�
 共役類は「生成元による共役」の union-find (Inn(G) は生成元の共役で生成される) で全数計算。
 W(F4) は 48 根 (R^4, Fraction) のルート系から BFS で 1152 元を生成。
 
-| 群 | 位数 | クラス数 | exp | rational |
+| 群 | 位数 | クラス数 | 最大位数 | rational |
 |---|---|---|---|---|
 | W(F4) | 1152 | 25 | 12 | **YES** (新規) |
 | W(B5) | 3840 | 36 | 12 | **YES** |
@@ -70,6 +70,9 @@ W(F4) は 48 根 (R^4, Fraction) のルート系から BFS で 1152 元を生成
 
 ## 検証
 
+※ 用語訂正 (K3013): 本項目の表・本文の「指数」は実は**最大位数** (max element order) のことで、
+群の exponent (= 位数の lcm) ではない (K3013 で max と lcm を再計算)。
+
 - ゲート `GCDRAT/*` 2 個、テスト CrystallographicRationalityTests 2 個; checks 8 個 all True。
 - クラス数の整合: W(B6) 65 = Σ_{k=0..6} p(k)p(6−k) (bipartition 公式) ✓; W(D4)=13, W(D5)=18, W(D6)=37。
 - 独立検証: 直前ラウンドで subagent が 3 回連続 PI_AI_ERROR だったため、今回は新規 subagent を
@@ -84,7 +87,7 @@ W(F4) は 48 根 (R^4, Fraction) のルート系から BFS で 1152 元を生成
 
 ## 追記 (round 62, K3011): W(H4) は非 rational
 
-- W(H4): 120 根 (600-cell), 14400 元, 34 類, 指数 30 を構成 → **非 rational**
+- W(H4): 120 根 (600-cell), 14400 元, 34 類, 最大位数 30 を構成 → **非 rational**
   (位数 30 の元 g で g^7 が非共役; gcd(7,30)=1)。
 - よって非結晶的 Weyl 群 H2=D5, H3, H4 はすべて非 rational。
 - 残る未判定: W(E7), W(E8) のみ。
@@ -92,6 +95,6 @@ W(F4) は 48 根 (R^4, Fraction) のルート系から BFS で 1152 元を生成
 
 ## 追記 (round 63, K3012): W(E7) は rational、残りは W(E8) のみ
 
-- W(E7) (2,903,040 元, 60 類, 指数 30) は rational (全 60 類代表で検査)。
+- W(E7) (2,903,040 元, 60 類, 最大位数 30) は rational (全 60 類代表で検査)。
 - W(B7) (645,120, 110 類), W(D7) (322,560, 55 類) も rational。
 - 結晶的 Weyl 群で未判定は **W(E8) (696,729,600)** のみ。非結晶的 H2,H3,H4 は非 rational。

@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (744 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (424 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (746 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (426 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1377,3 +1377,17 @@ uv run --locked python -m unittest test_sixer   # テスト (424 個, ~35 秒)
 - 結晶的 Weyl 群で未判定は **W(E8) のみ**。非結晶的 H2,H3,H4 は非 rational。
 - 新ゲート E7RAT/* 2 → **744 ゲート / 424 テスト**。K3012 追加。
 - subagent は起動せず (直前の PI_AI_ERROR 連続のため)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 64): 用語訂正 (exponent vs max order) と W(E8) サンプリング (K3013)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-rationality-correction-e8.md`。
+
+- K3010–K3012 の「指数」列は実は**最大位数**だった (JSON の `exponent` = max order)。
+  真の exponent (=lcm): E7 2520, E6 360, H4 60, F4 24, B5..D6 120, B7=D7 840。
+  → K3010–K3012 の本文・表を訂正、crystallographic JSON に orders/max_order/exponent_lcm 追加。
+- W(E8) 乱択 100 元 (seed 42): gcd(m,n)=1 の全 m で char poly 一致、反例なし → 未判定のまま。
+- 新ゲート RATORD/* 1 + E8SAMPLE/* 1 → **746 ゲート / 426 テスト**。K3013 追加。
+- 残る問い: W(E8) の rationality、他クラス Aut、bounds、twist。

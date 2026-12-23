@@ -1,0 +1,187 @@
+{
+ "checks": {
+  "B7_D7_max_order_24_exponent_840": true,
+  "E6_max_order_12_exponent_360": true,
+  "E7_max_order_30_exponent_2520": true,
+  "H4_max_order_30_exponent_60": true,
+  "max_order_differs_from_exponent_for_all_rows": true,
+  "stored_exponent_field_equals_max_order": true,
+  "stored_exponent_field_is_not_lcm": true
+ },
+ "note": "JSON field 'exponent' = max element order; true exponent = lcm(orders).",
+ "rows": {
+  "W(B5)": {
+   "exponent_lcm": 120,
+   "max_order": 12,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+   ],
+   "stored_exponent_field": 12
+  },
+  "W(B6)": {
+   "exponent_lcm": 120,
+   "max_order": 12,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+   ],
+   "stored_exponent_field": 12
+  },
+  "W(B7)": {
+   "exponent_lcm": 840,
+   "max_order": 24,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    14,
+    20,
+    24
+   ],
+   "stored_exponent_field": 24
+  },
+  "W(D5)": {
+   "exponent_lcm": 120,
+   "max_order": 12,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    12
+   ],
+   "stored_exponent_field": 12
+  },
+  "W(D6)": {
+   "exponent_lcm": 120,
+   "max_order": 12,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+   ],
+   "stored_exponent_field": 12
+  },
+  "W(D7)": {
+   "exponent_lcm": 840,
+   "max_order": 24,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    20,
+    24
+   ],
+   "stored_exponent_field": 24
+  },
+  "W(E6)": {
+   "exponent_lcm": 360,
+   "max_order": 12,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+   ],
+   "stored_exponent_field": null
+  },
+  "W(E7)": {
+   "exponent_lcm": 2520,
+   "max_order": 30,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    15,
+    18,
+    30
+   ],
+   "stored_exponent_field": 30
+  },
+  "W(F4)": {
+   "exponent_lcm": 24,
+   "max_order": 12,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+   ],
+   "stored_exponent_field": 12
+  },
+  "W(H4)": {
+   "exponent_lcm": 60,
+   "max_order": 30,
+   "orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    15,
+    20,
+    30
+   ],
+   "stored_exponent_field": 30
+  }
+ }
+}
