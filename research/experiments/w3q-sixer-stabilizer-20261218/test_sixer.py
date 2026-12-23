@@ -6433,6 +6433,37 @@ class HeckeAlgebraDimensionTests(unittest.TestCase):
         self.assertEqual(d["center_dimension"], 10)
 
 
+class IsotypicDecCenterTests(unittest.TestCase):
+    """Isotypic decomposition of V and center of Hecke algebra (K3107)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "isotypic_decomposition_center.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_isotypic_dims(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["isotypic_dims_Mi_di"],
+                         [11, 66, 30, 90, 400, 96, 210, 240, 576, 162])
+        self.assertEqual(d["sum_isotypic_dims"], 1881)
+
+    def test_center(self):
+        d = self.d
+        self.assertEqual(d["center_dimension"], 10)
+        self.assertEqual(d["central_idempotent_ranks"],
+                         d["isotypic_dims_Mi_di"])
+
+    def test_orbits(self):
+        d = self.d
+        self.assertEqual(d["num_W_orbits_on_V"], 11)
+        self.assertEqual(d["orbit_counts_per_scheme"]["pairs351"], 2)
+        self.assertEqual(sum(1 for v in d["orbit_counts_per_scheme"].values()
+                             if v == 1), 9)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

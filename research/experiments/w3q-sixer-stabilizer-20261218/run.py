@@ -9228,6 +9228,36 @@ def gate_hecke_algebra_dimension():
     return {"dim_End_W": 848, "dim_V": 1881, "Mi": d["multiplicities_Mi"]}
 
 
+def gate_isotypic_decomposition_center():
+    """Isotypic decomposition of V and center of Hecke algebra (K3107)."""
+    import json
+    with open(os.path.join(OUT, "isotypic_decomposition_center.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    iso = [11, 66, 30, 90, 400, 96, 210, 240, 576, 162]
+    gate("ISOCTR/isotypic_dims_11_66_30_90_400_96_210_240_576_162_sum1881",
+         all(ch.values()) and d["isotypic_dims_Mi_di"] == iso
+         and d["sum_isotypic_dims"] == 1881
+         and ch["isotypic_dims_expected"]
+         and ch["sum_isotypic_dims_1881"],
+         [d["isotypic_dims_Mi_di"], d["sum_isotypic_dims"]])
+    gate("ISOCTR/center_10_and_idempotent_ranks_equal_isotypic_dims",
+         d["center_dimension"] == 10
+         and d["central_idempotent_ranks"] == iso
+         and ch["center_dim_10"],
+         [d["center_dimension"], d["central_idempotent_ranks"]])
+    gate("ISOCTR/orbits_11_pairs351_2_others_transitive",
+         d["num_W_orbits_on_V"] == 11
+         and d["orbit_counts_per_scheme"]["pairs351"] == 2
+         and sum(1 for S, v in d["orbit_counts_per_scheme"].items()
+                 if v == 1) == 9
+         and ch["orbit_counts_sum_11"]
+         and ch["orbits_pairs351_two_others_one"],
+         [d["num_W_orbits_on_V"], d["orbit_counts_per_scheme"]])
+    return {"isotypic_dims": iso, "center_dim": 10, "orbits": 11}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9984,6 +10014,7 @@ def main():
     full_exterior_symmetric_lattice_out = gate_full_exterior_symmetric_lattice()
     ordered_tuple_orthogonal_complement_out = gate_ordered_tuple_orthogonal_complement()
     hecke_algebra_dimension_out = gate_hecke_algebra_dimension()
+    isotypic_decomposition_center_out = gate_isotypic_decomposition_center()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10287,6 +10318,7 @@ def main():
         "full_exterior_symmetric_lattice": full_exterior_symmetric_lattice_out,
         "ordered_tuple_orthogonal_complement": ordered_tuple_orthogonal_complement_out,
         "hecke_algebra_dimension": hecke_algebra_dimension_out,
+        "isotypic_decomposition_center": isotypic_decomposition_center_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

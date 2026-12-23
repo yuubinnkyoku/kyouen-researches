@@ -519,3 +519,14 @@ trace モーメントの文献照合、twist/H¹。
   M_i=[11,11,2,6,20,4,7,4,9,2] (10 irreps; Σ=76);
   **dim End_W(V)=ΣM_i²=848** = Gram H の全 entries の和; center dim10。
 - 検証: **902 ゲート 0 失敗 / 579 テスト OK**; K3106 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 32 / 丸 384–386): V の isotypic decomposition と center
+
+詳細: `research/log/2026-12-24-isotypic-decomposition-center.md`。
+
+- K3107: isotypic 次元 M_i d_i=[11,66,30,90,400,96,210,240,576,162] (sum1881);
+  center dim10 (idempotent rank = isotypic dim); M_1=11 = V 上の W-orbit 数
+  (pairs351 のみ2 orbits, 他9 sets transitive)。
+- 検証: **905 ゲート 0 失敗 / 582 テスト OK**; K3107 validation エラー 0。

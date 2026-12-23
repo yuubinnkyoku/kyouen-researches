@@ -13302,10 +13302,67 @@
    ],
    "gate": "HECKE/dimV_1881_center_10_blocks",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     11,
+     66,
+     30,
+     90,
+     400,
+     96,
+     210,
+     240,
+     576,
+     162
+    ],
+    1881
+   ],
+   "gate": "ISOCTR/isotypic_dims_11_66_30_90_400_96_210_240_576_162_sum1881",
+   "ok": true
+  },
+  {
+   "detail": [
+    10,
+    [
+     11,
+     66,
+     30,
+     90,
+     400,
+     96,
+     210,
+     240,
+     576,
+     162
+    ]
+   ],
+   "gate": "ISOCTR/center_10_and_idempotent_ranks_equal_isotypic_dims",
+   "ok": true
+  },
+  {
+   "detail": [
+    11,
+    {
+     "ds36": 1,
+     "dsline432": 1,
+     "flags135": 1,
+     "int135": 1,
+     "lines27": 1,
+     "pairs351": 2,
+     "sixerline432": 1,
+     "sixers72": 1,
+     "skew216": 1,
+     "tri45": 1
+    }
+   ],
+   "gate": "ISOCTR/orbits_11_pairs351_2_others_transitive",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 902,
+ "gates_total": 905,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14601,6 +14658,22 @@
   "involutions": 892,
   "remaining_sum": 724,
   "remaining_sumsq": 43492
+ },
+ "isotypic_decomposition_center": {
+  "center_dim": 10,
+  "isotypic_dims": [
+   11,
+   66,
+   30,
+   90,
+   400,
+   96,
+   210,
+   240,
+   576,
+   162
+  ],
+  "orbits": 11
  },
  "joint_lines_trace": {
   "q2_p": 0.0877,

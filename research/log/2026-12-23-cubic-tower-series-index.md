@@ -486,3 +486,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `HECKE/*` (3) → **902 ゲート 0 失敗 / 579 テスト OK**。
 詳細ログ `2026-12-24-hecke-algebra-dimension.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 32 / 丸 384–386): V の isotypic decomposition と center
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3107](../knowledge/items/K3107-isotypic-decomposition-center-of-hecke-algebra.md) | computation | computed | **isotypic decomposition / center**: M_i d_i=[11,66,30,90,400,96,210,240,576,162] sum1881; center dim10; M_1=11 orbits (pairs351=2) |
+
+新ゲート `ISOCTR/*` (3) → **905 ゲート 0 失敗 / 582 テスト OK**。
+詳細ログ `2026-12-24-isotypic-decomposition-center.md`。

@@ -2298,3 +2298,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, C12/C13,
   torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 32 / 丸 384–386): V の isotypic decomposition と center
+
+詳細ログ: `research/log/2026-12-24-isotypic-decomposition-center.md`。
+
+- K3107: isotypic 次元 [11,66,30,90,400,96,210,240,576,162] (sum1881); center dim10;
+  中心 idempotent の rank=trace=isotypic 次元; M_1=11 = V 上の W-orbit 数
+  (pairs351 のみ2 orbits=int135+skew216, 他9 sets transitive)。
+- 新ゲート ISOCTR/* 3 → **905 ゲート / 582 テスト** (0 failed, OK)。
+- 残り: 中心 idempotents 明示行列/class sums, 11 incidence maps が生成する部分代数,
+  v1,v2 の意味, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
+  C12/C13, torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8,
+  Gassmann/分離能, zeta pullback, twist/H¹。
