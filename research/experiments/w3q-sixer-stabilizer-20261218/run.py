@@ -9106,6 +9106,39 @@ def gate_R_mod2_character_relation():
             "sum_R_chi_mod2_zero": True}
 
 
+def gate_ordered_tuple_scheme_lattice():
+    """Ordered-tuple (tensor-power) permutation character lattice (K3103)."""
+    import json
+    with open(os.path.join(OUT, "ordered_tuple_scheme_lattice.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("OTUPLAT/rank23_snf_1_21_3_30_index90_distinct_all_same",
+         all(ch.values()) and d["rank"] == 23
+         and d["snf"]["distinct"] == [1] * 21 + [3, 30]
+         and d["snf"]["all"] == [1] * 21 + [3, 30]
+         and d["index"] == 90
+         and ch["both_snf_1_21_3_30"] and ch["combined_same_lattice"]
+         and ch["index_90"],
+         [d["rank"], d["snf"]["distinct"][-3:], d["index"]])
+    gate("OTUPLAT/ranks_mod_p_22_21_22_23_23_support_all25",
+         d["ranks_mod_p"]["distinct"] == {"2": 22, "3": 21, "5": 22,
+                                           "7": 23, "11": 23}
+         and d["ranks_mod_p"]["all"] == d["ranks_mod_p"]["distinct"]
+         and d["support_union"] == list(range(25))
+         and ch["ranks_mod_p_22_21_22_23_23"]
+         and ch["support_all_25_irreps"],
+         [d["ranks_mod_p"]["distinct"], len(d["support_union"])])
+    gate("OTUPLAT/p_divisible_2_1_3_2_5_1",
+         ch["p_divisible_2_1_3_2_5_1"]
+         and sum(1 for x in d["snf"]["distinct"] if x % 2 == 0) == 1
+         and sum(1 for x in d["snf"]["distinct"] if x % 3 == 0) == 2
+         and sum(1 for x in d["snf"]["distinct"] if x % 5 == 0) == 1,
+         [d["snf"]["distinct"][-2:]])
+    return {"rank": 23, "snf": "1^21,3,30", "index": 90,
+            "p_ranks": "22,21,22,23,23"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9858,6 +9891,7 @@ def main():
     subset_scheme_lattice_out = gate_subset_scheme_lattice()
     multiset_scheme_lattice_out = gate_multiset_scheme_lattice()
     R_mod2_character_relation_out = gate_R_mod2_character_relation()
+    ordered_tuple_scheme_lattice_out = gate_ordered_tuple_scheme_lattice()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10157,6 +10191,7 @@ def main():
         "subset_scheme_lattice": subset_scheme_lattice_out,
         "multiset_scheme_lattice": multiset_scheme_lattice_out,
         "R_mod2_character_relation": R_mod2_character_relation_out,
+        "ordered_tuple_scheme_lattice": ordered_tuple_scheme_lattice_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

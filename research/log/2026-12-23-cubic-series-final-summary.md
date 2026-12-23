@@ -475,3 +475,14 @@ trace モーメントの文献照合、twist/H¹。
   を満たす character table の mod2 left nullspace (dim19) の元。
   complement 8 irreps {0,1,9,18,19,20,22,23}。
 - 検証: **890 ゲート 0 失敗 / 567 テスト OK**; K3102 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 28 / 丸 376–378): ordered-tuple schemes の格子
+
+詳細: `research/log/2026-12-24-ordered-tuple-scheme-lattice.md`。
+
+- K3103: `π^k` (all ordered k-tuples) と `(π)_k` (distinct ordered k-tuples) は
+  同じ **rank23, SNF [1²¹,3,30], index90** の格子を生成; support all25;
+  rank mod p 22,21,22,23,23。subset/multiset の rank25/index2 と対照。
+- 検証: **893 ゲート 0 失敗 / 570 テスト OK**; K3103 validation エラー 0。

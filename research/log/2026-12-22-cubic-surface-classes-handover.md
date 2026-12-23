@@ -2233,3 +2233,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: R の 17 項選択の理由, e_2 の幾何的意味, exterior power schemes,
   g の意味/37 の起源, C12/C13, torsion W-加群解釈, Hecke 代数, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 28 / 丸 376–378): ordered-tuple schemes の格子
+
+詳細ログ: `research/log/2026-12-24-ordered-tuple-scheme-lattice.md`。
+
+- K3103: all ordered tuples π^k と distinct ordered tuples (π)_k (k=1..12) は
+  同じ rank23・SNF [1²¹,3,30]・index90 の格子 (support all25, mod p ranks
+  22,21,22,23,23)。subset/multiset の rank25/index2 と対照。
+- 新ゲート OTUPLAT/* 3 → **893 ゲート / 570 テスト** (0 failed, OK)。
+- 残り: ordered lattice の直交補空間 dim2, R の 17 項選択の理由, e_2 幾何,
+  exterior power schemes, g の意味/37 の起源, C12/C13, torsion W-加群解釈,
+  Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

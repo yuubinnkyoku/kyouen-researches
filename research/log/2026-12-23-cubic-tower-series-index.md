@@ -442,3 +442,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `RMOD2/*` (3) → **890 ゲート 0 失敗 / 567 テスト OK**。
 詳細ログ `2026-12-24-r-mod2-character-relation.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 28 / 丸 376–378): ordered-tuple schemes の格子
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3103](../knowledge/items/K3103-ordered-tuple-scheme-lattice.md) | computation | computed | **ordered-tuple schemes**: rank23 SNF [1²¹,3,30] index90; distinct & all same; support all25; mod p ranks 22,21,22,23,23 |
+
+新ゲート `OTUPLAT/*` (3) → **893 ゲート 0 失敗 / 570 テスト OK**。
+詳細ログ `2026-12-24-ordered-tuple-scheme-lattice.md`。

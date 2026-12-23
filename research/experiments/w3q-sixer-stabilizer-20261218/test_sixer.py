@@ -6316,6 +6316,36 @@ class RMod2CharacterRelationTests(unittest.TestCase):
         self.assertTrue(d["checks"]["sum_R_chi_zero_mod2_all_classes"])
 
 
+class OrderedTupleSchemeLatticeTests(unittest.TestCase):
+    """Ordered-tuple (tensor-power) permutation character lattice (K3103)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ordered_tuple_scheme_lattice.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_rank_snf_index(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["rank"], 23)
+        self.assertEqual(d["snf"]["distinct"], [1] * 21 + [3, 30])
+        self.assertEqual(d["snf"]["all"], [1] * 21 + [3, 30])
+        self.assertEqual(d["index"], 90)
+
+    def test_mod_p_ranks_and_support(self):
+        d = self.d
+        self.assertEqual(d["ranks_mod_p"]["distinct"],
+                         {"2": 22, "3": 21, "5": 22, "7": 23, "11": 23})
+        self.assertEqual(d["support_union"], list(range(25)))
+
+    def test_p_divisible_and_same_lattice(self):
+        d = self.d
+        self.assertTrue(d["checks"]["combined_same_lattice"])
+        self.assertTrue(d["checks"]["p_divisible_2_1_3_2_5_1"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
