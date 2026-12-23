@@ -5384,6 +5384,54 @@ class We6SetCensusTests(unittest.TestCase):
         self.assertTrue(ch["all_actions_bijective"])
 
 
+class ConfigStats10Tests(unittest.TestCase):
+    """Configuration point statistics and covariance structure (K3070)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "config_stats_10sets.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_means_and_second_moments(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        sc = d["single"]
+        self.assertEqual(len(d["schemes"]), 10)
+        for n in d["schemes"]:
+            self.assertEqual(sc[n]["mean_coeffs"], d["closed_means"][n])
+        self.assertEqual(sc["int135"]["second_moment_coeffs"],
+                         ["8", "-13", "37", "-62", "48"])
+        self.assertEqual(sc["sixerline432"]["second_moment_coeffs"],
+                         ["26", "-113", "371", "-690", "558"])
+        self.assertEqual(sc["dsline432"]["trace_cross_coeffs"],
+                         ["3", "-4", "7", "-10", "11"])
+
+    def test_cross_and_haar_correlation(self):
+        d = self.d
+        self.assertEqual(len(d["cross_moments"]), 55)
+        self.assertEqual(len(d["covariance_pairs"]), 55)
+        self.assertTrue(d["checks"]["all_haar_covariances_nonnegative"])
+        self.assertTrue(d["checks"]["all_haar_correlations_positive"])
+        self.assertAlmostEqual(float(d["haar_correlation"]["int135|flags135"]),
+                               1.0, places=12)
+        self.assertAlmostEqual(float(d["haar_correlation"]["sixerline432|dsline432"]),
+                               1.0, places=12)
+        self.assertAlmostEqual(float(d["haar_correlation"]["int135|pairs351"]),
+                               13.0 / 14.0, places=12)
+
+    def test_verification_and_uniform(self):
+        d = self.d
+        self.assertEqual(d["mismatches"], [])
+        self.assertEqual(d["q2_mismatches"], [])
+        self.assertEqual(len(d["q_values_checked"]), 24)
+        u = d["uniform_over_iso_class_means_q2"]
+        self.assertEqual(u["pairs351"], "229/36")
+        self.assertEqual(u["sixerline432"], "91/18")
+        self.assertEqual(u["flags135"], "13/4")
+        self.assertTrue(d["checks"]["uniform_q2_means_known"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

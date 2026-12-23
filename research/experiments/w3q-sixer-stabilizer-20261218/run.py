@@ -8120,6 +8120,44 @@ def gate_we6_set_census():
             "flags_eq_int_pairs": True, "sixerline_eq_dsline": True}
 
 
+def gate_config_stats_10sets():
+    """Configuration point statistics and covariance structure for 10 W(E6)-sets (K3070)."""
+    import json
+    with open(os.path.join(OUT, "config_stats_10sets.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    sc = d["single"]
+    gate("CFGSTAT10/means_second_trace_coeffs_10_sets",
+         all(ch.values())
+         and len(d["schemes"]) == 10
+         and all(sc[n]["mean_coeffs"] == d["closed_means"][n] for n in d["schemes"])
+         and sc["int135"]["second_moment_coeffs"] == ["8", "-13", "37", "-62", "48"]
+         and sc["skew216"]["second_moment_coeffs"] == ["10", "-37", "92", "-164", "147"]
+         and sc["sixerline432"]["second_moment_coeffs"] == ["26", "-113", "371", "-690", "558"]
+         and sc["dsline432"]["trace_cross_coeffs"] == ["3", "-4", "7", "-10", "11"]
+         and sc["pairs351"]["mean_coeffs"] == ["2", "-1", "0", "0", "1"],
+         [sc["int135"]["second_moment_coeffs"], sc["pairs351"]["mean_coeffs"]])
+    gate("CFGSTAT10/cross_moments_55_haar_cov_nonneg_corr_positive_1_for_isomorphic",
+         len(d["cross_moments"]) == 55 and len(d["covariance_pairs"]) == 55
+         and ch["all_haar_covariances_nonnegative"]
+         and ch["all_haar_correlations_positive"]
+         and abs(float(d["haar_correlation"]["int135|flags135"]) - 1.0) < 1e-12
+         and abs(float(d["haar_correlation"]["sixerline432|dsline432"]) - 1.0) < 1e-12
+         and abs(float(d["haar_correlation"]["int135|pairs351"]) - 13.0 / 14.0) < 1e-12
+         and abs(float(ch["haar_min_correlation_positive"]) - 0.35355339059327373) < 1e-12,
+         [len(d["cross_moments"]), ch["haar_min_correlation_positive"]])
+    gate("CFGSTAT10/24q_q2_orbit_uniform_means",
+         ch["coefficient_formula_matches_direct_24q"]
+         and ch["q2_orbit_weighted_matches"]
+         and d["mismatches"] == [] and d["q2_mismatches"] == []
+         and len(d["q_values_checked"]) == 24
+         and ch["uniform_q2_means_known"]
+         and d["uniform_over_iso_class_means_q2"]["pairs351"] == "229/36"
+         and d["uniform_over_iso_class_means_q2"]["sixerline432"] == "91/18",
+         [len(d["q_values_checked"]), len(d["mismatches"]), len(d["q2_mismatches"])])
+    return {"schemes": 10, "cross_pairs": 55, "min_haar_corr": 0.35355339059327373}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8849,6 +8887,7 @@ def main():
     config_point_statistics_out = gate_config_point_statistics()
     weyl_root_separation_out = gate_weyl_root_separation()
     we6_set_census_out = gate_we6_set_census()
+    config_stats_10sets_out = gate_config_stats_10sets()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9125,6 +9164,7 @@ def main():
         "config_point_statistics": config_point_statistics_out,
         "weyl_root_separation": weyl_root_separation_out,
         "we6_set_census": we6_set_census_out,
+        "config_stats_10sets": config_stats_10sets_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

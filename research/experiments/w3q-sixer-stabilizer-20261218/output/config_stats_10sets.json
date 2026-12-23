@@ -1,0 +1,2017 @@
+{
+ "checks": {
+  "all_haar_correlations_positive": true,
+  "all_haar_covariances_nonnegative": true,
+  "closed_means_expected": true,
+  "coefficient_formula_matches_direct_24q": true,
+  "haar_corr_flags135_int135_equals_1": true,
+  "haar_corr_pairs351_int135": 0.9285714285714286,
+  "haar_corr_sixerline_dsline_equals_1": true,
+  "haar_min_correlation_positive": 0.35355339059327373,
+  "q2_orbit_weighted_matches": true,
+  "uniform_q2_means_known": true
+ },
+ "closed_means": {
+  "ds36": [
+   "1",
+   "-1",
+   "0",
+   "0",
+   "0"
+  ],
+  "dsline432": [
+   "1",
+   "-1",
+   "1",
+   "-1",
+   "2"
+  ],
+  "flags135": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "int135": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "lines27": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "pairs351": [
+   "2",
+   "-1",
+   "0",
+   "0",
+   "1"
+  ],
+  "sixerline432": [
+   "1",
+   "-1",
+   "1",
+   "-1",
+   "2"
+  ],
+  "sixers72": [
+   "1",
+   "-1",
+   "0",
+   "0",
+   "1"
+  ],
+  "skew216": [
+   "1",
+   "-1",
+   "0",
+   "0",
+   "1"
+  ],
+  "tri45": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "covariance_pairs": [
+  {
+   "a": "lines27",
+   "b": "lines27",
+   "covariance_coeffs_u0_to_u8": [
+    "2",
+    "-1",
+    "1",
+    "-2",
+    "3",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "ds36",
+   "covariance_coeffs_u0_to_u8": [
+    "1",
+    "-2",
+    "2",
+    "-1",
+    "3",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "tri45",
+   "covariance_coeffs_u0_to_u8": [
+    "1",
+    "-1",
+    "2",
+    "-3",
+    "3",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "sixers72",
+   "covariance_coeffs_u0_to_u8": [
+    "2",
+    "-3",
+    "4",
+    "-5",
+    "7",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "int135",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-3",
+    "7",
+    "-12",
+    "11",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "skew216",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-7",
+    "12",
+    "-18",
+    "20",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "pairs351",
+   "covariance_coeffs_u0_to_u8": [
+    "6",
+    "-10",
+    "19",
+    "-30",
+    "31",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "flags135",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-3",
+    "7",
+    "-12",
+    "11",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "5",
+    "-11",
+    "25",
+    "-40",
+    "37",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "lines27",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "5",
+    "-11",
+    "25",
+    "-40",
+    "37",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "ds36",
+   "covariance_coeffs_u0_to_u8": [
+    "2",
+    "-4",
+    "3",
+    "-1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "tri45",
+   "covariance_coeffs_u0_to_u8": [
+    "1",
+    "-3",
+    "4",
+    "-2",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "sixers72",
+   "covariance_coeffs_u0_to_u8": [
+    "2",
+    "-4",
+    "4",
+    "-7",
+    "11",
+    "1",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "int135",
+   "covariance_coeffs_u0_to_u8": [
+    "2",
+    "-6",
+    "11",
+    "-12",
+    "10",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "skew216",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-8",
+    "14",
+    "-24",
+    "26",
+    "1",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "pairs351",
+   "covariance_coeffs_u0_to_u8": [
+    "5",
+    "-14",
+    "25",
+    "-36",
+    "36",
+    "1",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "flags135",
+   "covariance_coeffs_u0_to_u8": [
+    "2",
+    "-6",
+    "11",
+    "-12",
+    "10",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "4",
+    "-13",
+    "31",
+    "-52",
+    "48",
+    "2",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "ds36",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "4",
+    "-13",
+    "31",
+    "-52",
+    "48",
+    "2",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "tri45",
+   "b": "tri45",
+   "covariance_coeffs_u0_to_u8": [
+    "2",
+    "-2",
+    "4",
+    "-4",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "tri45",
+   "b": "sixers72",
+   "covariance_coeffs_u0_to_u8": [
+    "1",
+    "-3",
+    "6",
+    "-11",
+    "12",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "tri45",
+   "b": "int135",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-5",
+    "12",
+    "-17",
+    "12",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "tri45",
+   "b": "skew216",
+   "covariance_coeffs_u0_to_u8": [
+    "2",
+    "-7",
+    "18",
+    "-33",
+    "30",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "tri45",
+   "b": "pairs351",
+   "covariance_coeffs_u0_to_u8": [
+    "5",
+    "-12",
+    "30",
+    "-50",
+    "42",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "tri45",
+   "b": "flags135",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-5",
+    "12",
+    "-17",
+    "12",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "tri45",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-12",
+    "38",
+    "-70",
+    "58",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "tri45",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-12",
+    "38",
+    "-70",
+    "58",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "sixers72",
+   "b": "sixers72",
+   "covariance_coeffs_u0_to_u8": [
+    "4",
+    "-8",
+    "10",
+    "-16",
+    "21",
+    "2",
+    "0",
+    "0",
+    "-1"
+   ]
+  },
+  {
+   "a": "sixers72",
+   "b": "int135",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-8",
+    "20",
+    "-34",
+    "31",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "sixers72",
+   "b": "skew216",
+   "covariance_coeffs_u0_to_u8": [
+    "5",
+    "-15",
+    "31",
+    "-52",
+    "50",
+    "2",
+    "0",
+    "0",
+    "-1"
+   ]
+  },
+  {
+   "a": "sixers72",
+   "b": "pairs351",
+   "covariance_coeffs_u0_to_u8": [
+    "8",
+    "-23",
+    "51",
+    "-86",
+    "81",
+    "2",
+    "0",
+    "0",
+    "-1"
+   ]
+  },
+  {
+   "a": "sixers72",
+   "b": "flags135",
+   "covariance_coeffs_u0_to_u8": [
+    "3",
+    "-8",
+    "20",
+    "-34",
+    "31",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "sixers72",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "8",
+    "-25",
+    "64",
+    "-109",
+    "95",
+    "3",
+    "-1",
+    "1",
+    "-2"
+   ]
+  },
+  {
+   "a": "sixers72",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "8",
+    "-25",
+    "64",
+    "-109",
+    "95",
+    "3",
+    "-1",
+    "1",
+    "-2"
+   ]
+  },
+  {
+   "a": "int135",
+   "b": "int135",
+   "covariance_coeffs_u0_to_u8": [
+    "7",
+    "-13",
+    "37",
+    "-62",
+    "48",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "int135",
+   "b": "skew216",
+   "covariance_coeffs_u0_to_u8": [
+    "6",
+    "-21",
+    "58",
+    "-104",
+    "90",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "int135",
+   "b": "pairs351",
+   "covariance_coeffs_u0_to_u8": [
+    "13",
+    "-34",
+    "95",
+    "-166",
+    "138",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "int135",
+   "b": "flags135",
+   "covariance_coeffs_u0_to_u8": [
+    "7",
+    "-13",
+    "37",
+    "-62",
+    "48",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "int135",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "10",
+    "-37",
+    "118",
+    "-215",
+    "175",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "int135",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "10",
+    "-37",
+    "118",
+    "-215",
+    "175",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "skew216",
+   "b": "skew216",
+   "covariance_coeffs_u0_to_u8": [
+    "9",
+    "-35",
+    "91",
+    "-164",
+    "145",
+    "2",
+    "0",
+    "0",
+    "-1"
+   ]
+  },
+  {
+   "a": "skew216",
+   "b": "pairs351",
+   "covariance_coeffs_u0_to_u8": [
+    "15",
+    "-56",
+    "149",
+    "-268",
+    "235",
+    "2",
+    "0",
+    "0",
+    "-1"
+   ]
+  },
+  {
+   "a": "skew216",
+   "b": "flags135",
+   "covariance_coeffs_u0_to_u8": [
+    "6",
+    "-21",
+    "58",
+    "-104",
+    "90",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "skew216",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "14",
+    "-61",
+    "185",
+    "-338",
+    "281",
+    "3",
+    "-1",
+    "1",
+    "-2"
+   ]
+  },
+  {
+   "a": "skew216",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "14",
+    "-61",
+    "185",
+    "-338",
+    "281",
+    "3",
+    "-1",
+    "1",
+    "-2"
+   ]
+  },
+  {
+   "a": "pairs351",
+   "b": "pairs351",
+   "covariance_coeffs_u0_to_u8": [
+    "28",
+    "-90",
+    "244",
+    "-434",
+    "373",
+    "2",
+    "0",
+    "0",
+    "-1"
+   ]
+  },
+  {
+   "a": "pairs351",
+   "b": "flags135",
+   "covariance_coeffs_u0_to_u8": [
+    "13",
+    "-34",
+    "95",
+    "-166",
+    "138",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "pairs351",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "24",
+    "-98",
+    "303",
+    "-553",
+    "456",
+    "3",
+    "-1",
+    "1",
+    "-2"
+   ]
+  },
+  {
+   "a": "pairs351",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "24",
+    "-98",
+    "303",
+    "-553",
+    "456",
+    "3",
+    "-1",
+    "1",
+    "-2"
+   ]
+  },
+  {
+   "a": "flags135",
+   "b": "flags135",
+   "covariance_coeffs_u0_to_u8": [
+    "7",
+    "-13",
+    "37",
+    "-62",
+    "48",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "flags135",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "10",
+    "-37",
+    "118",
+    "-215",
+    "175",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "flags135",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "10",
+    "-37",
+    "118",
+    "-215",
+    "175",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "a": "sixerline432",
+   "b": "sixerline432",
+   "covariance_coeffs_u0_to_u8": [
+    "25",
+    "-111",
+    "368",
+    "-686",
+    "551",
+    "6",
+    "-5",
+    "4",
+    "-4"
+   ]
+  },
+  {
+   "a": "sixerline432",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "25",
+    "-111",
+    "368",
+    "-686",
+    "551",
+    "6",
+    "-5",
+    "4",
+    "-4"
+   ]
+  },
+  {
+   "a": "dsline432",
+   "b": "dsline432",
+   "covariance_coeffs_u0_to_u8": [
+    "25",
+    "-111",
+    "368",
+    "-686",
+    "551",
+    "6",
+    "-5",
+    "4",
+    "-4"
+   ]
+  }
+ ],
+ "cross_moments": [
+  {
+   "a": "lines27",
+   "b": "lines27",
+   "cross_moment_coeffs": [
+    "3",
+    "-1",
+    "1",
+    "-2",
+    "3"
+   ],
+   "haar_cross": "3"
+  },
+  {
+   "a": "lines27",
+   "b": "ds36",
+   "cross_moment_coeffs": [
+    "2",
+    "-3",
+    "2",
+    "-1",
+    "3"
+   ],
+   "haar_cross": "2"
+  },
+  {
+   "a": "lines27",
+   "b": "tri45",
+   "cross_moment_coeffs": [
+    "2",
+    "-1",
+    "2",
+    "-3",
+    "3"
+   ],
+   "haar_cross": "2"
+  },
+  {
+   "a": "lines27",
+   "b": "sixers72",
+   "cross_moment_coeffs": [
+    "3",
+    "-4",
+    "4",
+    "-5",
+    "8"
+   ],
+   "haar_cross": "3"
+  },
+  {
+   "a": "lines27",
+   "b": "int135",
+   "cross_moment_coeffs": [
+    "4",
+    "-3",
+    "7",
+    "-12",
+    "11"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "lines27",
+   "b": "skew216",
+   "cross_moment_coeffs": [
+    "4",
+    "-8",
+    "12",
+    "-18",
+    "21"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "lines27",
+   "b": "pairs351",
+   "cross_moment_coeffs": [
+    "8",
+    "-11",
+    "19",
+    "-30",
+    "32"
+   ],
+   "haar_cross": "8"
+  },
+  {
+   "a": "lines27",
+   "b": "flags135",
+   "cross_moment_coeffs": [
+    "4",
+    "-3",
+    "7",
+    "-12",
+    "11"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "lines27",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "6",
+    "-12",
+    "26",
+    "-41",
+    "39"
+   ],
+   "haar_cross": "6"
+  },
+  {
+   "a": "lines27",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "6",
+    "-12",
+    "26",
+    "-41",
+    "39"
+   ],
+   "haar_cross": "6"
+  },
+  {
+   "a": "ds36",
+   "b": "ds36",
+   "cross_moment_coeffs": [
+    "3",
+    "-6",
+    "4",
+    "-1",
+    "1"
+   ],
+   "haar_cross": "3"
+  },
+  {
+   "a": "ds36",
+   "b": "tri45",
+   "cross_moment_coeffs": [
+    "2",
+    "-4",
+    "4",
+    "-2",
+    "1"
+   ],
+   "haar_cross": "2"
+  },
+  {
+   "a": "ds36",
+   "b": "sixers72",
+   "cross_moment_coeffs": [
+    "3",
+    "-6",
+    "5",
+    "-7",
+    "12"
+   ],
+   "haar_cross": "3"
+  },
+  {
+   "a": "ds36",
+   "b": "int135",
+   "cross_moment_coeffs": [
+    "3",
+    "-7",
+    "11",
+    "-12",
+    "10"
+   ],
+   "haar_cross": "3"
+  },
+  {
+   "a": "ds36",
+   "b": "skew216",
+   "cross_moment_coeffs": [
+    "4",
+    "-10",
+    "15",
+    "-24",
+    "27"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "ds36",
+   "b": "pairs351",
+   "cross_moment_coeffs": [
+    "7",
+    "-17",
+    "26",
+    "-36",
+    "37"
+   ],
+   "haar_cross": "7"
+  },
+  {
+   "a": "ds36",
+   "b": "flags135",
+   "cross_moment_coeffs": [
+    "3",
+    "-7",
+    "11",
+    "-12",
+    "10"
+   ],
+   "haar_cross": "3"
+  },
+  {
+   "a": "ds36",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "5",
+    "-15",
+    "33",
+    "-54",
+    "51"
+   ],
+   "haar_cross": "5"
+  },
+  {
+   "a": "ds36",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "5",
+    "-15",
+    "33",
+    "-54",
+    "51"
+   ],
+   "haar_cross": "5"
+  },
+  {
+   "a": "tri45",
+   "b": "tri45",
+   "cross_moment_coeffs": [
+    "3",
+    "-2",
+    "4",
+    "-4",
+    "1"
+   ],
+   "haar_cross": "3"
+  },
+  {
+   "a": "tri45",
+   "b": "sixers72",
+   "cross_moment_coeffs": [
+    "2",
+    "-4",
+    "6",
+    "-11",
+    "13"
+   ],
+   "haar_cross": "2"
+  },
+  {
+   "a": "tri45",
+   "b": "int135",
+   "cross_moment_coeffs": [
+    "4",
+    "-5",
+    "12",
+    "-17",
+    "12"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "tri45",
+   "b": "skew216",
+   "cross_moment_coeffs": [
+    "3",
+    "-8",
+    "18",
+    "-33",
+    "31"
+   ],
+   "haar_cross": "3"
+  },
+  {
+   "a": "tri45",
+   "b": "pairs351",
+   "cross_moment_coeffs": [
+    "7",
+    "-13",
+    "30",
+    "-50",
+    "43"
+   ],
+   "haar_cross": "7"
+  },
+  {
+   "a": "tri45",
+   "b": "flags135",
+   "cross_moment_coeffs": [
+    "4",
+    "-5",
+    "12",
+    "-17",
+    "12"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "tri45",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "4",
+    "-13",
+    "39",
+    "-71",
+    "60"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "tri45",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "4",
+    "-13",
+    "39",
+    "-71",
+    "60"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "sixers72",
+   "b": "sixers72",
+   "cross_moment_coeffs": [
+    "5",
+    "-10",
+    "11",
+    "-16",
+    "23"
+   ],
+   "haar_cross": "5"
+  },
+  {
+   "a": "sixers72",
+   "b": "int135",
+   "cross_moment_coeffs": [
+    "4",
+    "-9",
+    "20",
+    "-34",
+    "32"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "sixers72",
+   "b": "skew216",
+   "cross_moment_coeffs": [
+    "6",
+    "-17",
+    "32",
+    "-52",
+    "52"
+   ],
+   "haar_cross": "6"
+  },
+  {
+   "a": "sixers72",
+   "b": "pairs351",
+   "cross_moment_coeffs": [
+    "10",
+    "-26",
+    "52",
+    "-86",
+    "84"
+   ],
+   "haar_cross": "10"
+  },
+  {
+   "a": "sixers72",
+   "b": "flags135",
+   "cross_moment_coeffs": [
+    "4",
+    "-9",
+    "20",
+    "-34",
+    "32"
+   ],
+   "haar_cross": "4"
+  },
+  {
+   "a": "sixers72",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "9",
+    "-27",
+    "66",
+    "-111",
+    "99"
+   ],
+   "haar_cross": "9"
+  },
+  {
+   "a": "sixers72",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "9",
+    "-27",
+    "66",
+    "-111",
+    "99"
+   ],
+   "haar_cross": "9"
+  },
+  {
+   "a": "int135",
+   "b": "int135",
+   "cross_moment_coeffs": [
+    "8",
+    "-13",
+    "37",
+    "-62",
+    "48"
+   ],
+   "haar_cross": "8"
+  },
+  {
+   "a": "int135",
+   "b": "skew216",
+   "cross_moment_coeffs": [
+    "7",
+    "-22",
+    "58",
+    "-104",
+    "91"
+   ],
+   "haar_cross": "7"
+  },
+  {
+   "a": "int135",
+   "b": "pairs351",
+   "cross_moment_coeffs": [
+    "15",
+    "-35",
+    "95",
+    "-166",
+    "139"
+   ],
+   "haar_cross": "15"
+  },
+  {
+   "a": "int135",
+   "b": "flags135",
+   "cross_moment_coeffs": [
+    "8",
+    "-13",
+    "37",
+    "-62",
+    "48"
+   ],
+   "haar_cross": "8"
+  },
+  {
+   "a": "int135",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "11",
+    "-38",
+    "119",
+    "-216",
+    "177"
+   ],
+   "haar_cross": "11"
+  },
+  {
+   "a": "int135",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "11",
+    "-38",
+    "119",
+    "-216",
+    "177"
+   ],
+   "haar_cross": "11"
+  },
+  {
+   "a": "skew216",
+   "b": "skew216",
+   "cross_moment_coeffs": [
+    "10",
+    "-37",
+    "92",
+    "-164",
+    "147"
+   ],
+   "haar_cross": "10"
+  },
+  {
+   "a": "skew216",
+   "b": "pairs351",
+   "cross_moment_coeffs": [
+    "17",
+    "-59",
+    "150",
+    "-268",
+    "238"
+   ],
+   "haar_cross": "17"
+  },
+  {
+   "a": "skew216",
+   "b": "flags135",
+   "cross_moment_coeffs": [
+    "7",
+    "-22",
+    "58",
+    "-104",
+    "91"
+   ],
+   "haar_cross": "7"
+  },
+  {
+   "a": "skew216",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "15",
+    "-63",
+    "187",
+    "-340",
+    "285"
+   ],
+   "haar_cross": "15"
+  },
+  {
+   "a": "skew216",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "15",
+    "-63",
+    "187",
+    "-340",
+    "285"
+   ],
+   "haar_cross": "15"
+  },
+  {
+   "a": "pairs351",
+   "b": "pairs351",
+   "cross_moment_coeffs": [
+    "32",
+    "-94",
+    "245",
+    "-434",
+    "377"
+   ],
+   "haar_cross": "32"
+  },
+  {
+   "a": "pairs351",
+   "b": "flags135",
+   "cross_moment_coeffs": [
+    "15",
+    "-35",
+    "95",
+    "-166",
+    "139"
+   ],
+   "haar_cross": "15"
+  },
+  {
+   "a": "pairs351",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "26",
+    "-101",
+    "306",
+    "-556",
+    "462"
+   ],
+   "haar_cross": "26"
+  },
+  {
+   "a": "pairs351",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "26",
+    "-101",
+    "306",
+    "-556",
+    "462"
+   ],
+   "haar_cross": "26"
+  },
+  {
+   "a": "flags135",
+   "b": "flags135",
+   "cross_moment_coeffs": [
+    "8",
+    "-13",
+    "37",
+    "-62",
+    "48"
+   ],
+   "haar_cross": "8"
+  },
+  {
+   "a": "flags135",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "11",
+    "-38",
+    "119",
+    "-216",
+    "177"
+   ],
+   "haar_cross": "11"
+  },
+  {
+   "a": "flags135",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "11",
+    "-38",
+    "119",
+    "-216",
+    "177"
+   ],
+   "haar_cross": "11"
+  },
+  {
+   "a": "sixerline432",
+   "b": "sixerline432",
+   "cross_moment_coeffs": [
+    "26",
+    "-113",
+    "371",
+    "-690",
+    "558"
+   ],
+   "haar_cross": "26"
+  },
+  {
+   "a": "sixerline432",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "26",
+    "-113",
+    "371",
+    "-690",
+    "558"
+   ],
+   "haar_cross": "26"
+  },
+  {
+   "a": "dsline432",
+   "b": "dsline432",
+   "cross_moment_coeffs": [
+    "26",
+    "-113",
+    "371",
+    "-690",
+    "558"
+   ],
+   "haar_cross": "26"
+  }
+ ],
+ "formula": "E[X_S X_T] = sum_C |C| P_C(q) pi_S(C) pi_T(C) / (51840 q^4); Cov = E[X_S X_T] - E[X_S]E[X_T]",
+ "haar_correlation": {
+  "ds36|ds36": "1",
+  "ds36|dsline432": "0.565685424949238",
+  "ds36|flags135": "0.5345224838248488",
+  "ds36|int135": "0.5345224838248488",
+  "ds36|pairs351": "0.6681531047810609",
+  "ds36|sixerline432": "0.565685424949238",
+  "ds36|sixers72": "0.7071067811865475",
+  "ds36|skew216": "0.7071067811865476",
+  "ds36|tri45": "0.5",
+  "dsline432|dsline432": "1",
+  "flags135|dsline432": "0.7559289460184545",
+  "flags135|flags135": "1",
+  "flags135|sixerline432": "0.7559289460184545",
+  "int135|dsline432": "0.7559289460184545",
+  "int135|flags135": "1.0",
+  "int135|int135": "1",
+  "int135|pairs351": "0.9285714285714286",
+  "int135|sixerline432": "0.7559289460184545",
+  "int135|skew216": "0.7559289460184544",
+  "lines27|ds36": "0.5",
+  "lines27|dsline432": "0.7071067811865475",
+  "lines27|flags135": "0.8017837257372732",
+  "lines27|int135": "0.8017837257372732",
+  "lines27|lines27": "1",
+  "lines27|pairs351": "0.8017837257372732",
+  "lines27|sixerline432": "0.7071067811865475",
+  "lines27|sixers72": "0.7071067811865475",
+  "lines27|skew216": "0.7071067811865476",
+  "lines27|tri45": "0.5",
+  "pairs351|dsline432": "0.9071147352221454",
+  "pairs351|flags135": "0.9285714285714286",
+  "pairs351|pairs351": "1",
+  "pairs351|sixerline432": "0.9071147352221454",
+  "sixerline432|dsline432": "1.0",
+  "sixerline432|sixerline432": "1",
+  "sixers72|dsline432": "0.8",
+  "sixers72|flags135": "0.5669467095138409",
+  "sixers72|int135": "0.5669467095138409",
+  "sixers72|pairs351": "0.7559289460184544",
+  "sixers72|sixerline432": "0.8",
+  "sixers72|sixers72": "1",
+  "sixers72|skew216": "0.8333333333333334",
+  "skew216|dsline432": "0.9333333333333333",
+  "skew216|flags135": "0.7559289460184544",
+  "skew216|pairs351": "0.944911182523068",
+  "skew216|sixerline432": "0.9333333333333333",
+  "skew216|skew216": "1",
+  "tri45|dsline432": "0.4242640687119285",
+  "tri45|flags135": "0.8017837257372732",
+  "tri45|int135": "0.8017837257372732",
+  "tri45|pairs351": "0.6681531047810609",
+  "tri45|sixerline432": "0.4242640687119285",
+  "tri45|sixers72": "0.35355339059327373",
+  "tri45|skew216": "0.47140452079103173",
+  "tri45|tri45": "1"
+ },
+ "haar_covariance": {
+  "ds36|ds36": "2",
+  "ds36|dsline432": "4",
+  "ds36|flags135": "2",
+  "ds36|int135": "2",
+  "ds36|pairs351": "5",
+  "ds36|sixerline432": "4",
+  "ds36|sixers72": "2",
+  "ds36|skew216": "3",
+  "ds36|tri45": "1",
+  "dsline432|dsline432": "25",
+  "flags135|dsline432": "10",
+  "flags135|flags135": "7",
+  "flags135|sixerline432": "10",
+  "int135|dsline432": "10",
+  "int135|flags135": "7",
+  "int135|int135": "7",
+  "int135|pairs351": "13",
+  "int135|sixerline432": "10",
+  "int135|skew216": "6",
+  "lines27|ds36": "1",
+  "lines27|dsline432": "5",
+  "lines27|flags135": "3",
+  "lines27|int135": "3",
+  "lines27|lines27": "2",
+  "lines27|pairs351": "6",
+  "lines27|sixerline432": "5",
+  "lines27|sixers72": "2",
+  "lines27|skew216": "3",
+  "lines27|tri45": "1",
+  "pairs351|dsline432": "24",
+  "pairs351|flags135": "13",
+  "pairs351|pairs351": "28",
+  "pairs351|sixerline432": "24",
+  "sixerline432|dsline432": "25",
+  "sixerline432|sixerline432": "25",
+  "sixers72|dsline432": "8",
+  "sixers72|flags135": "3",
+  "sixers72|int135": "3",
+  "sixers72|pairs351": "8",
+  "sixers72|sixerline432": "8",
+  "sixers72|sixers72": "4",
+  "sixers72|skew216": "5",
+  "skew216|dsline432": "14",
+  "skew216|flags135": "6",
+  "skew216|pairs351": "15",
+  "skew216|sixerline432": "14",
+  "skew216|skew216": "9",
+  "tri45|dsline432": "3",
+  "tri45|flags135": "3",
+  "tri45|int135": "3",
+  "tri45|pairs351": "5",
+  "tri45|sixerline432": "3",
+  "tri45|sixers72": "1",
+  "tri45|skew216": "2",
+  "tri45|tri45": "2"
+ },
+ "mismatches": [],
+ "q2_mismatches": [],
+ "q_values_checked": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  13,
+  16,
+  17,
+  19,
+  23,
+  25,
+  27,
+  29,
+  31,
+  32,
+  37,
+  41,
+  43,
+  49,
+  64,
+  128
+ ],
+ "schemes": [
+  "lines27",
+  "ds36",
+  "tri45",
+  "sixers72",
+  "int135",
+  "skew216",
+  "pairs351",
+  "flags135",
+  "sixerline432",
+  "dsline432"
+ ],
+ "single": {
+  "ds36": {
+   "haar_mean": "1",
+   "haar_second_moment": "3",
+   "haar_trace_cross": "1",
+   "mean_coeffs": [
+    "1",
+    "-1",
+    "0",
+    "0",
+    "0"
+   ],
+   "second_moment_coeffs": [
+    "3",
+    "-6",
+    "4",
+    "-1",
+    "1"
+   ],
+   "trace_cross_coeffs": [
+    "1",
+    "-1",
+    "0",
+    "0",
+    "2"
+   ]
+  },
+  "dsline432": {
+   "haar_mean": "1",
+   "haar_second_moment": "26",
+   "haar_trace_cross": "3",
+   "mean_coeffs": [
+    "1",
+    "-1",
+    "1",
+    "-1",
+    "2"
+   ],
+   "second_moment_coeffs": [
+    "26",
+    "-113",
+    "371",
+    "-690",
+    "558"
+   ],
+   "trace_cross_coeffs": [
+    "3",
+    "-4",
+    "7",
+    "-10",
+    "11"
+   ]
+  },
+  "flags135": {
+   "haar_mean": "1",
+   "haar_second_moment": "8",
+   "haar_trace_cross": "2",
+   "mean_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "second_moment_coeffs": [
+    "8",
+    "-13",
+    "37",
+    "-62",
+    "48"
+   ],
+   "trace_cross_coeffs": [
+    "2",
+    "0",
+    "1",
+    "-4",
+    "4"
+   ]
+  },
+  "int135": {
+   "haar_mean": "1",
+   "haar_second_moment": "8",
+   "haar_trace_cross": "2",
+   "mean_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "second_moment_coeffs": [
+    "8",
+    "-13",
+    "37",
+    "-62",
+    "48"
+   ],
+   "trace_cross_coeffs": [
+    "2",
+    "0",
+    "1",
+    "-4",
+    "4"
+   ]
+  },
+  "lines27": {
+   "haar_mean": "1",
+   "haar_second_moment": "3",
+   "haar_trace_cross": "2",
+   "mean_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "second_moment_coeffs": [
+    "3",
+    "-1",
+    "1",
+    "-2",
+    "3"
+   ],
+   "trace_cross_coeffs": [
+    "2",
+    "0",
+    "0",
+    "-1",
+    "1"
+   ]
+  },
+  "pairs351": {
+   "haar_mean": "2",
+   "haar_second_moment": "32",
+   "haar_trace_cross": "4",
+   "mean_coeffs": [
+    "2",
+    "-1",
+    "0",
+    "0",
+    "1"
+   ],
+   "second_moment_coeffs": [
+    "32",
+    "-94",
+    "245",
+    "-434",
+    "377"
+   ],
+   "trace_cross_coeffs": [
+    "4",
+    "-3",
+    "4",
+    "-8",
+    "10"
+   ]
+  },
+  "sixerline432": {
+   "haar_mean": "1",
+   "haar_second_moment": "26",
+   "haar_trace_cross": "3",
+   "mean_coeffs": [
+    "1",
+    "-1",
+    "1",
+    "-1",
+    "2"
+   ],
+   "second_moment_coeffs": [
+    "26",
+    "-113",
+    "371",
+    "-690",
+    "558"
+   ],
+   "trace_cross_coeffs": [
+    "3",
+    "-4",
+    "7",
+    "-10",
+    "11"
+   ]
+  },
+  "sixers72": {
+   "haar_mean": "1",
+   "haar_second_moment": "5",
+   "haar_trace_cross": "2",
+   "mean_coeffs": [
+    "1",
+    "-1",
+    "0",
+    "0",
+    "1"
+   ],
+   "second_moment_coeffs": [
+    "5",
+    "-10",
+    "11",
+    "-16",
+    "23"
+   ],
+   "trace_cross_coeffs": [
+    "2",
+    "-2",
+    "1",
+    "-1",
+    "3"
+   ]
+  },
+  "skew216": {
+   "haar_mean": "1",
+   "haar_second_moment": "10",
+   "haar_trace_cross": "2",
+   "mean_coeffs": [
+    "1",
+    "-1",
+    "0",
+    "0",
+    "1"
+   ],
+   "second_moment_coeffs": [
+    "10",
+    "-37",
+    "92",
+    "-164",
+    "147"
+   ],
+   "trace_cross_coeffs": [
+    "2",
+    "-3",
+    "3",
+    "-4",
+    "6"
+   ]
+  },
+  "tri45": {
+   "haar_mean": "1",
+   "haar_second_moment": "3",
+   "haar_trace_cross": "1",
+   "mean_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "second_moment_coeffs": [
+    "3",
+    "-2",
+    "4",
+    "-4",
+    "1"
+   ],
+   "trace_cross_coeffs": [
+    "1",
+    "0",
+    "0",
+    "-1",
+    "2"
+   ]
+  }
+ },
+ "sizes": {
+  "ds36": 36,
+  "dsline432": 432,
+  "flags135": 135,
+  "int135": 135,
+  "lines27": 27,
+  "pairs351": 351,
+  "sixerline432": 432,
+  "sixers72": 72,
+  "skew216": 216,
+  "tri45": 45
+ },
+ "title": "Configuration point statistics and covariance structure for 10 natural W(E6)-sets",
+ "uniform_over_iso_class_means_q2": {
+  "ds36": "13/9",
+  "dsline432": "91/18",
+  "flags135": "13/4",
+  "int135": "13/4",
+  "lines27": "16/9",
+  "pairs351": "229/36",
+  "sixerline432": "91/18",
+  "sixers72": "11/6",
+  "skew216": "28/9",
+  "tri45": "9/4"
+ }
+}

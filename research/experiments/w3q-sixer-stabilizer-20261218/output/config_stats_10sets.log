@@ -1,0 +1,26 @@
+means:
+  lines27        ['1', '0', '0', '0', '0']  (uniform q2 16/9)
+  ds36           ['1', '-1', '0', '0', '0']  (uniform q2 13/9)
+  tri45          ['1', '0', '0', '0', '0']  (uniform q2 9/4)
+  sixers72       ['1', '-1', '0', '0', '1']  (uniform q2 11/6)
+  int135         ['1', '0', '0', '0', '0']  (uniform q2 13/4)
+  skew216        ['1', '-1', '0', '0', '1']  (uniform q2 28/9)
+  pairs351       ['2', '-1', '0', '0', '1']  (uniform q2 229/36)
+  flags135       ['1', '0', '0', '0', '0']  (uniform q2 13/4)
+  sixerline432   ['1', '-1', '1', '-1', '2']  (uniform q2 91/18)
+  dsline432      ['1', '-1', '1', '-1', '2']  (uniform q2 91/18)
+min Haar correlation: 0.35355339059327373
+Haar correlation matrix:
+               lines  ds36 tri45 sixer int13 skew2 pairs flags sixer dslin
+lines27        1.00  0.50  0.50  0.71  0.80  0.71  0.80  0.80  0.71  0.71
+ds36           0.50  1.00  0.50  0.71  0.53  0.71  0.67  0.53  0.57  0.57
+tri45          0.50  0.50  1.00  0.35  0.80  0.47  0.67  0.80  0.42  0.42
+sixers72       0.71  0.71  0.35  1.00  0.57  0.83  0.76  0.57  0.80  0.80
+int135         0.80  0.53  0.80  0.57  1.00  0.76  0.93  1.00  0.76  0.76
+skew216        0.71  0.71  0.47  0.83  0.76  1.00  0.94  0.76  0.93  0.93
+pairs351       0.80  0.67  0.67  0.76  0.93  0.94  1.00  0.93  0.91  0.91
+flags135       0.80  0.53  0.80  0.57  1.00  0.76  0.93  1.00  0.76  0.76
+sixerline432   0.71  0.57  0.42  0.80  0.76  0.93  0.91  0.76  1.00  1.00
+dsline432      0.71  0.57  0.42  0.80  0.76  0.93  0.91  0.76  1.00  1.00
+mismatches: 0 q2: 0
+checks: {'coefficient_formula_matches_direct_24q': True, 'q2_orbit_weighted_matches': True, 'closed_means_expected': True, 'all_haar_covariances_nonnegative': True, 'haar_corr_flags135_int135_equals_1': True, 'haar_corr_sixerline_dsline_equals_1': True, 'uniform_q2_means_known': True, 'all_haar_correlations_positive': True, 'haar_min_correlation_positive': 0.35355339059327373}
