@@ -48,7 +48,7 @@ K item: K3050。
    P = Lm 補題で点側に帰着し Σ^T e = 0 から同じ結論。
    K1732 偶数 q ケースが系として定理化。
 7. **検証の階層化 (stage1-4)**: stage1 は模型恒等式を
-   q = 2..128 で要素検算 (n_direct == n_formula、ペア和、
+   q = 2..256 で要素検算 (n_direct == n_formula、ペア和、
    κ 恒等式、F 作用、α 独立性)。stage2 は Gram = (q/2)I、
    |det| を Bareiss 厳密 + 3 素数合同で照合 (2^0, 2^1, 2^4,
    2^12, 2^32, 2^80, 2^192 と全一致)、全余集合での文字分解、
@@ -61,19 +61,26 @@ K item: K3050。
 8. **α・生成元独立性 (notes §10)**: α の取り替えは
    ζ-余集合の F-同変全単射で吸収 (Σ は列置換を除き不変)、
    生成元の取り替えはラベル置換。stage1 で複数 α による
-   行マルチセット一致を q = 2..128 で検証。
-9. **出版**: K3050 item (kind: theorem, status: proved)、
+   行マルチセット一致を q = 2..256 で検証。
+9. **出版**: K3050 item (kind: proposition, status: proved)、
    キット evenq-singer-general-1238z-20261223 (scripts 6 本、
    notes に完全証明、outputs に 4 JSON + 実行ログ + MANIFEST)、
    claim、本 log を main に直接 push。
+10. **q=256 延長 (出版後の追加検証)**: stage1/2/4 を q = 256
+    (GF(2^18) 表実装) まで延長。stage1 模型恒等式 PASS、stage2 は
+    Gram = (q/2)I = 128I 厳密・|det Σ| = 2⁴⁴⁸ (Bareiss 厳密値が
+    135 桁で (q/2)^{q/4} と一致・3 素数合同も一致)・文字分解・
+    z-補題 (seed 固定 4000 対) 全 PASS、stage4 census 表に
+    C(128, ⌊m/2⌋) を追加。kit scripts/notes/README/K3050 を
+    q ≤ 256 に更新して追加コミットで出版。
 
 ## 限界
 
 - census は σ 不変という制約つき。m-ovoid 全体の分類では
   ない (K3050 scope に明記)。
-- 幾何学的要素列挙検証は q ≤ 16 まで。q = 32, 64, 128 の
+- 幾何学的要素列挙検証は q ≤ 16 まで。q = 32, 64, 128, 256 の
   census 値は定理の帰結であり、模型レベル検証 (stage1/2) は
-  q ≤ 128 で実施済み。
+  q ≤ 256 で実施済み。
 - 奇数 q ≥ 11 の K1732 ケースは未解決のまま (別レーン候補)。
 - 11×11 レーンへの接続: なし (W(3,q) 幾何)。方法論として
   「軌道 census は必ず要素レベル検算」は K3049 §7 と共通。
@@ -90,4 +97,6 @@ K item: K3050。
   (research/knowledge/items/K3050-even-q-singer-torus-general.md
   の 404) で確認。
 - push は 3 commit に分割 (キット前半 / キット後半 / item+claim+log)、
-  push 後に fetch-back で SHA 照合。
+  push 後に fetch-back で SHA 照合。K3050 の kind を初回 theorem から
+  SCHEMA.md 語彙の proposition に訂正 (1 commit)。q=256 延長は
+  さらに 2 commit (kit 更新 + K3050/log 更新)。
