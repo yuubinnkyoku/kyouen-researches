@@ -1,0 +1,43 @@
+census C=16: 63 members j=1356..1418, non-NOFAIL: none
+census C=20: 57 members j=1356..1412, non-NOFAIL: none
+
+[A] m-window identity, m=5 at floor(s)=6 (C=16 winners j=1356..1400):
+    ratio == cos(20*phi)?
+    45 members, max|diff| = 0.00e+00  (expect 0.00e+00)
+    sample j=1356 rungs = [10, 14900, 14920, 29810, 29830]  (m=5 window, NOT the n=6 dip window)
+
+[B] S+ shift-window identity at published post-break members:
+    j=724 n=3 s*=0.204112 rungs=[7, 7954, 7968, 15915, 15928]
+      obs=0.974811297965210 formula=0.974811297960439 |diff|=4.77e-12
+    j=950 n=4 s*=0.204348 rungs=[9, 10437, 10455, 20883, 20900]
+      obs=0.973399337397763 formula=0.973399337396796 |diff|=9.68e-13
+    j=1175 n=5 s*=0.200148 rungs=[11, 12909, 12931, 25829, 25850]
+      obs=0.999069414499232 formula=0.999069414488792 |diff|=1.04e-11
+
+[B'] S- shift-window identity, m=5 at floor(s)=6 (C=16 winners j=1401..1412):
+    12 members, max|diff| = 9.00e-12  (float precision; formula cos((4m+1-3s*)phi)sin((1-s*)phi)/sin(4s*phi))
+
+[C] n=6 integer dip (C=20 run, j=1356):
+    ratio=0.999996803484652 cos(24*phi)=0.999996803484652 |diff|=0.00e+00
+    winner rungs=[12, 14898, 14922, 29808, 29832] == n=6 dip window {12, k/2-18, k/2+6, k-24, k}
+
+[D] n=6 plateau (C=20 run):
+    j=1356..1400 (45 members): ratio == cos(24*phi), max|diff| = 0.00e+00
+    break: j=1400 frac=0.195944 (in) -> j=1401 frac=0.200370 (out)
+    b_6 in (0.195944, 0.200370); contains 1/5: True
+    j=1401 winner rungs=[13, 15392, 15418, 30797, 30822] == S+_6 {13, k/2-19, k/2+7, k-25, k}
+    post-break j=1401..1412: winner == S+_6, formula max|diff| = 9.00e-12
+
+[E] exact crossing equation cos(4n*phi)sin(4x*phi) = cos((4n+1+3x)*phi)sin((1-x)*phi):
+    n=3: b_n(phi at j=724) = 0.199999872  bracket=(0.199687,0.204112) IN
+         phi->0 limit = 0.200000000000
+    n=4: b_n(phi at j=950) = 0.199999903  bracket=(0.199922,0.204348) IN
+         phi->0 limit = 0.200000000000
+    n=5: b_n(phi at j=1175) = 0.199999921  bracket=(0.195723,0.200148) IN
+         phi->0 limit = 0.200000000000
+    n=6: b_n(phi at j=1401) = 0.199999934  bracket=(0.195944,0.200370) IN
+         phi->0 limit = 0.200000000000
+    first-order: b_n = 1/5 - (128/625)(5n+1)*phi^2 + O(phi^4);
+    n=3: implied coefficient 0.20480039 vs 128/625 = 0.20480000
+    n=6: implied coefficient 0.20480041 vs 128/625 = 0.20480000
+    n=20: implied coefficient 0.20480043 vs 128/625 = 0.20480000
