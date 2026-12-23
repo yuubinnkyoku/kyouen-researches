@@ -71,3 +71,33 @@ per-key 5-file immediate publication, adoption-pending scratch.
   convention) -> closure docs (9492 closure f57bd59aee template).
 - Epistemic state: 11x11 empty board UNKNOWN, verdicts NOT consumed,
   all rows adoption-pending scratch.
+
+## Closure (1936z, STOP_AT_WIN terminal 8/62)
+
+- Terminal state: STOP_FIRST_WIN fired on 405812 at 20:38:28Z
+  (published in ck5). Runner r1 stopped launching after the
+  already-in-flight workers; the ~20:40Z env reset then killed the
+  two in-flight workers (406140 30M-battery b-phase, 201646 gate
+  partials) without done markers -> excluded from the closure,
+  resume-safe (9463 closure precedent).
+- Done set: 8/62 keys. WIN child 405812 (single-service 11689,
+  first WIN witness for class 11689): gate pp1-4 INDET
+  runlimit:cap @15M node-exact, b1-b4 WIN node-exact 21,157,387
+  @30M, third A/B pair-identical WIN 25,602,350 / 12,998,670
+  clean, legal 100. 7 LOSS(2) keys: 273954 (pre-measured reuse,
+  8910 kit), 396890 (pre-measured reuse, 11309 kit), 168210,
+  405589, 405741, 405970 (all gate 4/4 node-exact, third A/B
+  pair-identical clean), 404539 (third-escalation type: third A/B
+  runlimit:cap INDET @15M -> A30/B30 @30M pair-identical
+  16,348,141/8,451,240 clean, result == gate).
+- Merged raws: 36 gate rows / 18 third rows in published priority
+  order (raw-gate-passes.txt / raw-third.txt).
+- costchild-verdict-11689.csv: 8 rows, 0 gate==third verdict or
+  pair mismatches (404539 carries the escalated-30M third block).
+- Fixed audit: 7 PASS + 405812 WIN-flags only (WIN-gate-row;
+  WIN-third-row - the 8910 closure convention; every structural
+  invariant passes).
+- k18cal END PASS 20:46:46Z (START 19:47:09Z; both START and END
+  gate 2,794,769 node-exact and third 3,206,199 / ttOv 66,792).
+- Epistemic state: 11x11 empty board UNKNOWN (unchanged);
+  verdicts NOT consumed; all rows adoption-pending scratch.
