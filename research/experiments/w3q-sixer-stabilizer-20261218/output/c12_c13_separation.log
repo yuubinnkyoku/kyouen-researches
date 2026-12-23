@@ -1,0 +1,6 @@
+C12=C13 fixed counts True {'lines27': 0, 'ds36': 0, 'tri45': 1, 'sixers72': 0, 'int135': 0, 'skew216': 0, 'pairs351': 0, 'flags135': 0, 'sixerline432': 0, 'dsline432': 0}
+cycle types differ in ['lines27', 'ds36', 'tri45', 'sixers72', 'int135', 'skew216', 'pairs351', 'flags135', 'sixerline432', 'dsline432']
+delta gcd 2 nonzero 18
+ort {'lines27': 0, 'ds36': 0, 'tri45': 0, 'sixers72': 0, 'int135': 0, 'skew216': 0, 'pairs351': 0, 'flags135': 0, 'sixerline432': 0, 'dsline432': 0}
+C3-C4 diff {'lines27': 0, 'ds36': 12, 'tri45': 12, 'sixers72': 0, 'int135': 12, 'skew216': 0, 'pairs351': 12, 'flags135': 12, 'sixerline432': 0, 'dsline432': 0} column gcd 4
+checks: {'C12_C13_equal_fixed_counts': True, 'C12_C13_cycle_types_differ_all_10': True, 'delta_gcd_2': True, 'delta_orthogonal_to_all_m_S': True, 'delta_nonzero_count_18': True, 'C3_C4_diff_12_on_5_schemes': True, 'C3_C4_column_diff_gcd_4_not_3': True, 'multiplicity_rank_7_dim_orthogonal_18': True}

@@ -369,3 +369,16 @@ trace モーメントの文献照合、twist/H¹。
   **Z 上 fixed-count rows は 24 値 (C12=C13)** だが cycle type は 25 類分離
   (sixers ct が C12/C13 を区別); fingerprint 分離能と cycle-type 分離能の区別。
 - 検証: **863 ゲート 0 失敗 / 540 テスト OK**; K3092 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 19 / 丸 358–360): C12/C13 separation gap
+
+詳細: `research/log/2026-12-24-c12-c13-separation-gap.md`。
+
+- K3093: π_S(C12)=π_S(C13) 全 10 schemes (tri45=1, 他0) だが **全 10 schemes の
+  cycle type は C12≠C13** (sixers [6¹²] vs [12⁶] 等) → cycle-type 分離 25/25 は
+  fixed-count 分離 24/25 より強い。δ_i=χ_i(C12)−χ_i(C13) は gcd2・18/25 非零・
+  全 10 multiplicity vector と直交 (dim18 orth complement)。対照: C3/C4 mod3
+  collision は π 差12 (ds,tri,int,pairs,flags)・column gcd4 (not3)。
+- 検証: **866 ゲート 0 失敗 / 543 テスト OK**; K3093 validation エラー 0。

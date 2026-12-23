@@ -343,3 +343,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `MODCONG/*` (3) → **863 ゲート 0 失敗 / 540 テスト OK**。
 詳細ログ `2026-12-24-modp-fixed-point-congruence.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 19 / 丸 358–360): C12/C13 separation gap
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3093](../knowledge/items/K3093-c12-c13-separation-gap.md) | computation | computed | **C12/C13 separation gap**: π_S 全一致 (tri45=1 他0) だが全 10 cycle types は相違; δ=χ(C12)−χ(C13) は gcd2・18非零・全 m_S と直交; C3/C4 mod3 は π差12・column gcd4 |
+
+新ゲート `C12C13/*` (3) → **866 ゲート 0 失敗 / 543 テスト OK**。
+詳細ログ `2026-12-24-c12-c13-separation-gap.md`。

@@ -1,0 +1,182 @@
+{
+ "C12_C13_common_fixed_counts": {
+  "ds36": 0,
+  "dsline432": 0,
+  "flags135": 0,
+  "int135": 0,
+  "lines27": 0,
+  "pairs351": 0,
+  "sixerline432": 0,
+  "sixers72": 0,
+  "skew216": 0,
+  "tri45": 1
+ },
+ "C12_C13_cycle_types_differ": [
+  "lines27",
+  "ds36",
+  "tri45",
+  "sixers72",
+  "int135",
+  "skew216",
+  "pairs351",
+  "flags135",
+  "sixerline432",
+  "dsline432"
+ ],
+ "C3_C4_column_difference_gcd": 4,
+ "C3_C4_fixed_count_difference": {
+  "ds36": 12,
+  "dsline432": 0,
+  "flags135": 12,
+  "int135": 12,
+  "lines27": 0,
+  "pairs351": 12,
+  "sixerline432": 0,
+  "sixers72": 0,
+  "skew216": 0,
+  "tri45": 12
+ },
+ "checks": {
+  "C12_C13_cycle_types_differ_all_10": true,
+  "C12_C13_equal_fixed_counts": true,
+  "C3_C4_column_diff_gcd_4_not_3": true,
+  "C3_C4_diff_12_on_5_schemes": true,
+  "delta_gcd_2": true,
+  "delta_nonzero_count_18": true,
+  "delta_orthogonal_to_all_m_S": true,
+  "multiplicity_rank_7_dim_orthogonal_18": true
+ },
+ "delta_character_column_difference": [
+  0,
+  0,
+  2,
+  2,
+  -2,
+  2,
+  2,
+  2,
+  2,
+  0,
+  -2,
+  -2,
+  2,
+  2,
+  -2,
+  -2,
+  2,
+  2,
+  -4,
+  0,
+  0,
+  2,
+  0,
+  0,
+  -2
+ ],
+ "delta_gcd": 2,
+ "delta_nonzero_entries": [
+  [
+   2,
+   6,
+   2
+  ],
+  [
+   3,
+   6,
+   2
+  ],
+  [
+   4,
+   10,
+   -2
+  ],
+  [
+   5,
+   15,
+   2
+  ],
+  [
+   6,
+   15,
+   2
+  ],
+  [
+   7,
+   15,
+   2
+  ],
+  [
+   8,
+   15,
+   2
+  ],
+  [
+   10,
+   20,
+   -2
+  ],
+  [
+   11,
+   20,
+   -2
+  ],
+  [
+   12,
+   24,
+   2
+  ],
+  [
+   13,
+   24,
+   2
+  ],
+  [
+   14,
+   30,
+   -2
+  ],
+  [
+   15,
+   30,
+   -2
+  ],
+  [
+   16,
+   60,
+   2
+  ],
+  [
+   17,
+   60,
+   2
+  ],
+  [
+   18,
+   60,
+   -4
+  ],
+  [
+   21,
+   80,
+   2
+  ],
+  [
+   24,
+   90,
+   -2
+  ]
+ ],
+ "multiplicity_orthogonality": {
+  "ds36": 0,
+  "dsline432": 0,
+  "flags135": 0,
+  "int135": 0,
+  "lines27": 0,
+  "pairs351": 0,
+  "sixerline432": 0,
+  "sixers72": 0,
+  "skew216": 0,
+  "tri45": 0
+ },
+ "title": "C12/C13 separation gap: equal fixed counts but different cycle types"
+}

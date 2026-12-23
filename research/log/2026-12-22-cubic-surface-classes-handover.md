@@ -2097,3 +2097,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: C12=C13 の表現論的解釈, decomposition matrix, torsion W-加群解釈,
   Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 19 / 丸 358–360): C12/C13 separation gap
+
+詳細ログ: `research/log/2026-12-24-c12-c13-separation-gap.md`。
+
+- K3093: π_S(C12)=π_S(C13) 全 10 schemes (tri45=1, 他0) だが全 10 schemes の
+  cycle type は C12≠C13 → cycle-type 分離 25/25 は fixed-count 24/25 より強い。
+  δ=χ(C12)−χ(C13) は gcd2・18/25 非零・全 m_S と直交 (dim18 orth complement)。
+  対照 C3/C4 mod3 collision は π差12 (5 schemes)・column gcd4 (not3)。
+- 新ゲート C12C13/* 3 → **866 ゲート / 543 テスト** (0 failed, OK)。
+- 残り: C12/C13 の理由, decomposition matrix, torsion W-加群解釈, Hecke 代数,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

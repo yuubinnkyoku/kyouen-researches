@@ -6016,6 +6016,39 @@ class ModpFixedPointCongruenceTests(unittest.TestCase):
         self.assertEqual(d["sixers_cycle_type_distinct"], 25)
 
 
+class C12C13SeparationTests(unittest.TestCase):
+    """C12/C13 separation gap: equal fixed counts, different cycle types (K3093)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "c12_c13_separation.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_equal_fixed_counts_but_cycle_types_differ(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["C12_C13_common_fixed_counts"]["tri45"], 1)
+        self.assertTrue(all(v == 0 for S, v in
+                            d["C12_C13_common_fixed_counts"].items()
+                            if S != "tri45"))
+        self.assertEqual(len(d["C12_C13_cycle_types_differ"]), 10)
+
+    def test_delta_structure(self):
+        d = self.d
+        self.assertEqual(d["delta_gcd"], 2)
+        self.assertEqual(len(d["delta_nonzero_entries"]), 18)
+        self.assertTrue(all(v == 0 for v in
+                            d["multiplicity_orthogonality"].values()))
+
+    def test_c3_c4_mod3_collision(self):
+        d = self.d
+        for S, v in d["C3_C4_fixed_count_difference"].items():
+            self.assertEqual(v, 12 if S in ("ds36", "tri45", "int135",
+                                            "pairs351", "flags135") else 0)
+        self.assertEqual(d["C3_C4_column_difference_gcd"], 4)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

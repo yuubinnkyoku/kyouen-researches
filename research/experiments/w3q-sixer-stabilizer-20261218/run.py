@@ -8803,6 +8803,46 @@ def gate_modp_fixed_point_congruence():
             "over_Z_rows": 24}
 
 
+def gate_c12_c13_separation():
+    """The C12/C13 separation gap: equal fixed counts, different cycle types (K3093)."""
+    import json
+    with open(os.path.join(OUT, "c12_c13_separation.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("C12C13/equal_fixed_counts_10_but_all_cycle_types_differ",
+         all(ch.values()) and ch["C12_C13_equal_fixed_counts"]
+         and ch["C12_C13_cycle_types_differ_all_10"]
+         and d["C12_C13_common_fixed_counts"] == {
+             "lines27": 0, "ds36": 0, "tri45": 1, "sixers72": 0,
+             "int135": 0, "skew216": 0, "pairs351": 0, "flags135": 0,
+             "sixerline432": 0, "dsline432": 0}
+         and len(d["C12_C13_cycle_types_differ"]) == 10,
+         [d["C12_C13_common_fixed_counts"],
+          len(d["C12_C13_cycle_types_differ"])])
+    gate("C12C13/delta_gcd2_nonzero18_orthogonal_to_all_multiplicities",
+         ch["delta_gcd_2"] and d["delta_gcd"] == 2
+         and ch["delta_nonzero_count_18"]
+         and len(d["delta_nonzero_entries"]) == 18
+         and ch["delta_orthogonal_to_all_m_S"]
+         and all(v == 0 for v in d["multiplicity_orthogonality"].values())
+         and ch["multiplicity_rank_7_dim_orthogonal_18"],
+         [d["delta_gcd"], len(d["delta_nonzero_entries"]),
+          d["multiplicity_orthogonality"]])
+    gate("C12C13/C3_C4_mod3_collision_fixedcount_diff_12_column_gcd4",
+         ch["C3_C4_diff_12_on_5_schemes"]
+         and d["C3_C4_fixed_count_difference"] == {
+             "lines27": 0, "ds36": 12, "tri45": 12, "sixers72": 0,
+             "int135": 12, "skew216": 0, "pairs351": 12, "flags135": 12,
+             "sixerline432": 0, "dsline432": 0}
+         and ch["C3_C4_column_diff_gcd_4_not_3"]
+         and d["C3_C4_column_difference_gcd"] == 4,
+         [d["C3_C4_fixed_count_difference"],
+          d["C3_C4_column_difference_gcd"]])
+    return {"C12_C13": "fixed counts equal, cycle types differ on all 10",
+            "delta_gcd": 2, "delta_nonzero": 18, "dim_orth": 18}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9546,6 +9586,7 @@ def main():
     fingerprint_saturation_out = gate_fingerprint_saturation()
     char_table_modular_ranks_out = gate_char_table_modular_ranks()
     modp_fixed_point_congruence_out = gate_modp_fixed_point_congruence()
+    c12_c13_separation_out = gate_c12_c13_separation()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9836,6 +9877,7 @@ def main():
         "fingerprint_saturation": fingerprint_saturation_out,
         "char_table_modular_ranks": char_table_modular_ranks_out,
         "modp_fixed_point_congruence": modp_fixed_point_congruence_out,
+        "c12_c13_separation": c12_c13_separation_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
