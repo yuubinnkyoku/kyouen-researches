@@ -3,7 +3,7 @@
 This note proves the exact structure of the best diagonal ("diag") window for
 general resonance rays (k even, band n ≥ 0, s* ∈ (0,1)), verifies it exactly
 against the published 633-record slim corpus, and derives the first- through
-fourth-order crossover shift laws that quantify the O(φ) shift observed at
+fifth-order crossover shift laws that quantify the O(φ) shift observed at
 the K3044/K3045 crossover brackets. Epistemic tags: [PROVED] (mathematical
 proof on the stated clean domain), [COMPUTED] (finite exact verification), and
 [PROVED-1] (proof to first order with explicit O(φ²) remainder control).
@@ -278,6 +278,23 @@ For the b0 family (b′ = 0, a′ = 4, B = 4n) the B⁴ part of d₄ is exactly
 δ₂ = (B²/2−1/12)/(4√2)): the empirical gap/φ ≈ 0.0369·B⁴ scaling below is
 this term (5/(96√2) = 0.036828).
 
+**Fifth-order law.** With d₁c, δ₂, d₃, d₄ as above and A₀ = 1/√2:
+
+  s_c = c_i + d₁c·φ + δ₂·φ² + d₃·φ³ + d₄·φ⁴ + d₅·φ⁵ + O(φ⁶),
+  d₅ = { A₀[2μ′d₄ − 4μμ′d₃ − 4μ′²d₁cδ₂ − 4μ²μ′δ₂ − 8μμ′²d₁c²
+             − (8/3)μ³μ′d₁c + (4/15)μ⁵ − μ′δ₂/3 + (2/3)μμ′d₁c
+             + (2/9)μ³ + μ/60]
+       + d₃[a′(A₀²+B²)/2 + A₀Bb′] + d₁cδ₂[A₀(a′²+b′²) + 2Ba′b′]
+       + d₁c³(a′³ + 3a′b′²)/6
+       − d₁c[a′(A₀⁴ + 6A₀²B² + B⁴) + 4A₀B(A₀²+B²)b′]/24 } / a′.
+
+*Derivation.* φ⁶ balance. Axis side: the φ⁶ terms are a′d₅ (from θ′δφ with
+δ = d₅φ⁵) − d₃[a′(A₀²+B²)/2+A₀Bb′] − d₁δ₂[A₀(a′²+b′²)+2Ba′b′] −
+d₁³(a′³+3a′b′²)/6 + d₁[a′(A₀⁴+6A₀²B²+B⁴)+4A₀B(A₀²+B²)b′]/24 (from the
+(Θφ)³ and (Θφ)⁵ expansions; the Θ⁷/5040 term is φ⁷ and does not enter).
+Diag side: sin(π/4+x) = A₀(1+x−x²/2−x³/6+x⁴/24+x⁵/120) with
+x = 2φ(μ+μ′δ) gives the bracket; d₅ does not enter the diag side at φ⁶. ∎
+
 [COMPUTED] Verification of the third- and fourth-order laws:
 
 (i) On the 86 float64 exact solves (P5, φ ∈ [1.0e-3, 4.0e-2]): resid3/φ³
@@ -311,6 +328,13 @@ observed deviations. The 60-digit re-solve (ii) confirms the laws hold
 uniformly down to φ = 1.5e-5. Consequence: float64 P5 rows with
 φ < 1e-4 must not be used for third- and higher-order residuals;
 extended-precision evaluation (as in diag_hi_hp_check.py) is required.
+
+(iv) Fifth-order law. On the same 96 sixty-digit re-solves, the empirical
+δ₅ = (gap/φ − d₄)/φ matches the d₅ closed form: median rel dev 0.09%,
+p90 0.7% over the 92 cases with |d₅| ≥ 0.5 (best 1e-5 at t = 64902); the
+residual is δ₆φ, confirmed by its B-scaling within the c3 family
+(δ₆ ≈ 0.021·B⁶ constant across n = 3,4,5). Small-t cross-references
+show the same drift toward the prediction as φ → 0.
 
 **Quantitative explanation of the K3044/K3045 shift observations.** The
 bracket-edge records of the 0920z hi-rays xcheck are exactly the O(φ)-shift
@@ -348,7 +372,8 @@ Against the published slim corpus (633 records, 7 files: 6 from the
   in §8 (third-order columns in the output).
 - HP: 96 sixty-digit decimal crossover re-solves at t ∈ {31687, 64902}
   (all 8 crossovers × 12 big-t records); third- and fourth-order laws
-  verified to ~1e-4 relative with empirical δ₅ extraction
+  verified to ~1e-4 relative, fifth-order law to ~1e-3 (median), with
+  empirical δ₅/δ₆ extraction
   (scripts/diag_hi_hp_check.py, outputs/diag-hi-hp-bigt.txt).
 
 ## §10 Limits, 11×11 connection, provenance
@@ -359,10 +384,10 @@ Against the published slim corpus (633 records, 7 files: 6 from the
   outside the generator's diag candidate definition and are not claimed
   about.
 - The crossover laws are [PROVED-1]: first order with O(φ²) remainder
-  control by the verified second-order law; the second/third/fourth orders
-  are derived by the same order-by-order balance (φ³/φ⁴/φ⁵) and verified
+  control by the verified second-order law; the second through fifth orders
+  are derived by the same order-by-order balance (φ³/φ⁴/φ⁵/φ⁶) and verified
   on the 86 float64 solves plus the 96 sixty-digit big-t re-solves; the
-  O(φ⁵) remainder is finite-φ only, and the float64 evaluation floor
+  O(φ⁶) remainder is finite-φ only, and the float64 evaluation floor
   (§8(iii)) bounds which corpus rows can test it.
 - The σ-symmetry μ-equality needs w even (§7); the d-table sign flip is
   unconditional. The erratum of §3 concerns this session lane's unpublished

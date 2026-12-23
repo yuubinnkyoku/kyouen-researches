@@ -224,6 +224,41 @@ def fourth_order_shift_dec(kmod8, n, cx):
     return c, d1c, d2, d3, d4
 
 
+def fifth_order_shift_dec(kmod8, n, cx):
+    """(d1c, d2, d3, d4, d5) at high precision.
+
+    Fifth-order coefficient from the phi^6 balance (mu piecewise linear):
+      diag  phi^6 = A0*[2 mu' d4 - 4 mu mu' d3 - 4 mu'^2 d1 d2 - 4 mu^2 mu' d2
+                       - 8 mu mu'^2 d1^2 - (8/3) mu^3 mu' d1 + (4/15) mu^5
+                       - mu' d2/3 + (2/3) mu mu' d1 + (2/9) mu^3 + mu/60]
+      axis  phi^6 = a' d5 - d3[a'(A0^2+B0^2)/2 + A0 B0 b']
+                         - d1 d2[A0(a'^2+b'^2) + 2 B0 a' b']
+                         - d1^3(a'^3 + 3 a' b'^2)/6
+                         + d1[a'(A0^4+6A0^2 B0^2+B0^4)
+                               + 4 A0 B0 (A0^2+B0^2) b']/24
+      balance axis = diag solves for d5 (the Theta^7/5040 term is phi^7).
+    """
+    c, d1c, d2, d3, d4 = fourth_order_shift_dec(kmod8, n, cx)
+    A, B, ap, bp = axis_AB_dec(cx, n, c)
+    A0 = SQ2 / 2
+    mu = qe_dec(DV.mu_at_constant(cx, kmod8, n))
+    side = ONE if ap > 0 else -ONE
+    h = D(10) ** (-20)
+    mup = (mu_hp(kmod8, n, c + side * h) - mu_hp(kmod8, n, c)) / (side * h)
+    inner5 = (2 * mup * d4 - 4 * mu * mup * d3 - 4 * mup * mup * d1c * d2
+              - 4 * mu * mu * mup * d2 - 8 * mu * mup * mup * d1c * d1c
+              - (D(8) / 3) * mu ** 3 * mup * d1c + (D(4) / 15) * mu ** 5
+              - mup * d2 / 3 + (D(2) / 3) * mu * mup * d1c
+              + (D(2) / 9) * mu ** 3 + mu / 60)
+    d5 = (A0 * inner5
+          + d3 * (ap * (A0 * A0 + B * B) / 2 + A0 * B * bp)
+          + d1c * d2 * (A0 * (ap * ap + bp * bp) + 2 * B * ap * bp)
+          + d1c ** 3 * (ap ** 3 + 3 * ap * bp * bp) / 6
+          - d1c * (ap * (A0 ** 4 + 6 * A0 * A0 * B * B + B ** 4)
+                   + 4 * A0 * B * (A0 * A0 + B * B) * bp) / 24) / ap
+    return c, d1c, d2, d3, d4, d5
+
+
 # --------------------------------------------------------------- driver ----
 
 BIG_ROWS = [
@@ -242,7 +277,7 @@ SMALL_ROWS = [
 
 def run_case(t, kmod8, n, cx, hp=True):
     phi = d_atan_inv(t) if hp else None
-    c, d1c, d2, d3, d4 = fourth_order_shift_dec(kmod8, n, cx)
+    c, d1c, d2, d3, d4, d5 = fifth_order_shift_dec(kmod8, n, cx)
     if hp:
         sc = solve_crossover_dec(phi, kmod8, n, cx, c)
         if sc is None:
@@ -254,7 +289,7 @@ def run_case(t, kmod8, n, cx, hp=True):
         d5_emp = (gap_over_phi - d4) / phi
         return dict(t=t, k8=kmod8, n=n, cx=cx, sc=sc, shift=shift,
                     r3=r3, d3=d3, gap_over_phi=gap_over_phi, d4=d4,
-                    d5_emp=d5_emp, phi=phi)
+                    d5_emp=d5_emp, d5=d5, phi=phi)
     # float64 path via the verifier itself
     phf = DV.solve_crossover(__import__("math").atan(1.0 / t), kmod8, n, cx)
     if phf is None:
@@ -273,16 +308,17 @@ def main():
     print("=== big-t rows (float64 deviation vs delta_3 law) ===")
     print("case                     s_c(60d, 30 shown)                    "
           "r3_hp        d3_hp      gap/phi = emp delta4 + delta5*phi"
-          "   d4_pred   emp delta5")
+          "   d4_pred   emp delta5   d5_pred")
     for (t, k8, n) in BIG_ROWS:
         for cx in ["b0", "c1", "c2", "c3", "c4", "c5", "c6", "c7"]:
             res = run_case(t, k8, n, cx)
             if res is None:
                 continue
             print("t=%-6d k%%8=%d n=%d %s  %.30e  %+.6f  %+.6f  %+.4f"
-                  "  %+.4f  %+.1f"
+                  "  %+.4f  %+.2f  %+.2f"
                   % (t, k8, n, cx, res["sc"], res["r3"], res["d3"],
-                     res["gap_over_phi"], res["d4"], res["d5_emp"]))
+                     res["gap_over_phi"], res["d4"], res["d5_emp"],
+                     res["d5"]))
     print()
     print("=== small-t cross-references (60-digit; float64 noise floor < 1e-6) ===")
     for (t, k8, n) in SMALL_ROWS:
@@ -291,9 +327,9 @@ def main():
             if res is None:
                 continue
             print("t=%-6d k%%8=%d n=%d %s  r3_hp=%+.6f  d3_hp=%+.6f  "
-                  "gap/phi=%+.4f  d4_pred=%+.4f  emp delta5=%+.1f"
+                  "gap/phi=%+.4f  d4_pred=%+.4f  emp delta5=%+.2f  d5_pred=%+.2f"
                   % (t, k8, n, cx, res["r3"], res["d3"], res["gap_over_phi"],
-                     res["d4"], res["d5_emp"]))
+                     res["d4"], res["d5_emp"], res["d5"]))
 
 
 if __name__ == "__main__":
