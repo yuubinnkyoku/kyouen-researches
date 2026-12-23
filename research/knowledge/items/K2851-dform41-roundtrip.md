@@ -16,6 +16,18 @@ Unicode 生成（421 行）→ 機械逆変換 → トークン比較 → 特徴
 spot-check 71 → カウント壁 18 → dform-e41-final.txt 書き出し。
 run1/run2 byte-exact・MANIFEST-sha256 9 ピン・fetch-back 全 9
 ファイル git blob SHA 照合済み）。
+xcheck: research/experiments/dform41-xcheck-0105z-20261223/
+（2026-12-23 0105z セッション・2245z とは別 host による fresh-cold
+再現。X0: キット 8 fetch-可能ピン sha256 照合 byte-exact・
+dform-e41-final.txt（1,126,314 B・API fetch 上限超過）は再生
+sha256 342e2e1a… == 公刊 MANIFEST pin の等価証明で代替。X1:
+dbg_dform41.py 再実行 2 回（~3.4 秒/run）が stdout byte-exact
+（b567f952…）・再生 dform-e41-final.txt が公刊 pin と byte-exact
+・DBG-DFORM41: PASS。X2: gen_dbg_dform41.py 再実行（入力
+dbg_dform40.py は dform40 キット公刊・fetch 照合済み）が 3
+クロスチェック PASS から dbg_dform41.py（e6994716…）と
+dform-e41-final.txt（342e2e1a…）を byte-exact 再生。**将来の
+dbg_dform42 回帰ピンが第 2 host で保護された**）。
 prior: K2847（dform40）の order-41 版。e41 キット README 次課題
 「D-form 機械逆変換（dbg_dform41・dform-e41-final.txt 生成）」。
 K2850（dbg_eq41）の次課題 4。

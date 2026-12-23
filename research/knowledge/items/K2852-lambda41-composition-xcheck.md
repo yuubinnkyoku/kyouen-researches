@@ -11,6 +11,16 @@ out-gen-lambdas41-run1.txt（e41 キット公刊・git blob f017970a… と
 byte-identical（sha256 9ff292e7…・~5 秒/run・末行 XCHECK-COMP41:
 ALL PASS・全検査初回 PASS）。MANIFEST-sha256 6 ピン・fetch-back
 全ファイル git blob SHA 照合済み）。
+xcheck: research/experiments/lambda41-comp-xcheck-0105z-20261223/
+（2026-12-23 0105z セッション・2255z とは別 host による fresh-cold
+再実行。X0: キット 6 ピン（README 7e187481…・xcheck_comp41.py
+21d71b8b…・e41fortyfirst.py 3c24c9c1…・
+out-gen-lambdas41-run1.txt 3104bbcf…・run1/run2 9ff292e7…）sha256
+照合 byte-exact。X1: xcheck_comp41.py 再実行 2 回（~3.7 秒/run）
+が公刊 outputs と byte-exact（sha256 9ff292e7…）・
+XCHECK-COMP41: ALL PASS。**合成経路による Λ₄₁・Λ₄₀・380 列・21
+本の e42 キット定量予言列の一致が第 2 独立 host で再現**され、
+e42 キット第 2 定量ゲートの入力が cross-host 保護された）。
 prior: K2849（xcheck_comp40・Λ₄₀ の合成経路独立検証）の order-41
 版。e41 キット（2110z・gen_lambdas41.py）の Λ₄₁ と 21 本の n=42 級
 拡張列の二重検証。K2851（dform41）の次セッション課題。

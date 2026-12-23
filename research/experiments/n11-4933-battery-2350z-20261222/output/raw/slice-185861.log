@@ -1,0 +1,35 @@
+ONE_START 185861 01:00:13Z
+(node:1120) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL 185861 derived=109 expected=109 01:00:13Z
+# forbidden quadruples: 95670
+(node:1140) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 185861 pp1 done 01:02:52Z
+# forbidden quadruples: 95670
+(node:1519) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 185861 pp2 done 01:05:42Z
+# forbidden quadruples: 95670
+(node:2202) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 185861 pp3 done 01:08:42Z
+# forbidden quadruples: 95670
+(node:2295) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 185861 pp4 done 01:11:19Z
+(node:2999) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 185861 A done 01:12:53Z
+(node:3037) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 185861 B done 01:14:30Z
+THIRD_INDET_AT_CAP 185861 escalating A30/B30 @30M 01:14:30Z
+(node:3104) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 185861 A30 done 01:16:06Z
+(node:3157) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 185861 B30 done 01:17:44Z
+KEY_DONE 185861 capres=15000000 res15=2 01:17:44Z
+ONE_END 185861 01:17:44Z

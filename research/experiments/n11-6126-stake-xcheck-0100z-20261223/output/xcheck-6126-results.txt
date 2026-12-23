@@ -1,0 +1,28 @@
+PASS Y0_u62_csv_gitblob  663,972 B, blob 121584c039ce...
+PASS Y1_keys_byte_exact  62 rows
+PASS Y1_count_62
+PASS Y1_legal_mean_1061290  mean=106.1290 min=86 max=113
+PASS Y1_0_dup
+PASS Y1_0_winchild
+PASS Y1_serves_closure  serves universe: ['13547', '4933', '6126']
+PASS Y1_dual_service  [('185847', '4933 6126'), ('218829', '6126 13547')]
+PASS Y2_manifest_13_lines  13
+PASS Y2_selfline_true_empty
+PASS Y2_manifest_pins_12_12  README.md:OK claim.md:OK k18.csv:OK keys-6126.txt:OK audit_6126.py:OK build_verdict_6126.py:OK jsreplay.js:OK k18cal_6126.sh:OK measure_one_6126.sh:OK merge_raw_6126.sh:OK parallel_slice_6126.sh:OK third_impl.js:OK
+PASS Y3_sed_staging_6_6  audit_6126.py:OK,residual4933=no build_verdict_6126.py:OK,residual4933=no k18cal_6126.sh:OK,residual4933=no measure_one_6126.sh:OK,residual4933=no merge_raw_6126.sh:OK,residual4933=no parallel_slice_6126.sh:OK,residual4933=no
+PASS Y4_engine_pins
+PASS Y5_gate_2rows_node_exact
+PASS Y5_third_pins
+PASS Y6_copy_185847_vs_4933kit  gate-185847.txt:OK third-185847.txt:OK legal-185847.txt:OK done-185847.txt:OK
+PASS Y6_copy_218829_vs_13547kit  gate-218829.txt:OK third-218829.txt:OK legal-218829.txt:OK done-218829.txt:OK
+PASS Y6_218829_gate_4rows  nodes=14001874
+PASS Y6_218829_third_escalation  A/B INDET @15M runlimit -> A30/B30 LOSS(2) @30M clean, pairs identical (wall-only)
+PASS Y6_218829_legal  legal 104 == 104
+PASS Y6_218829_done_marker
+PASS Y7_registry_kids_2132
+PASS Y7_0_registry_pre_measured  hits=[]
+PASS Y7_0_winrow_keys  no published WIN rows among the 62
+PASS Y7_pre_measured_exactly_2  pre-measured: ['185847', '218829'] -> 60 first cold-starts
+
+XCHECK-6126-STAKE: 25 PASS 0 FAIL
+ALL PASS

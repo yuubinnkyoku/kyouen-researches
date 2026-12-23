@@ -6,6 +6,16 @@ byte-exact・MANIFEST-sha256 5 ピン・回帰ターゲット
 prec130-e41-values.txt 同梱でキット自己完結。本 run は公刊
 e41fortyfirst.py（git blob 71999169…）と公刊 prec130 表
 （git blob 75b9fd24…）を消費し両 blob SHA を出版前に照合）。
+xcheck: research/experiments/e41-dbg-eq41-xcheck-0105z-20261223/
+（2026-12-23 0105z セッション・2220z とは別 host による fresh-cold
+再現。X0: キット 5 ピン sha256 照合 byte-exact + 依存
+e41fortyfirst.py は dform41 キット同梱コピーと e41 キット公刊
+コピーが byte-identical（sha256 3c24c9c1…）を交叉確認。X1:
+dbg_eq41.py 再実行 2 回（python 3.12.14・~11 秒/run）が公刊
+outputs と byte-exact（sha256 32b986fc…）・DBG-EQ41: PASS。
+**e42 スリールートピン +1223381679048.91（e42 キット閉形式昇格
+ゲートの入力）が第 2 独立 host で再現**され、昇格ゲート入力が
+cross-host 保護された）。
 prior: e41 キット（2110z・仮番号 K2982/K2983・統合時に再採番）
 README 次課題「dbg_eq41・C₄₁ 予言 ~+1.47e11」・K2845 item 次課題
 2/3（境界 j=1000 メンバー監視・C₄₁ 予言 −1.47e11 の検証）。
