@@ -1,7 +1,7 @@
 ---
 id: K3050
 title: "一般偶数 q の Coxeter トーラス不変 census 定理: すべての偶数 q = 2^m (m ≥ 1) とすべての m ∈ {0..q+1} において、W(3,q) の σ 不変 m-ovoid と m-cover は V 族 (点ペア {P_i, P_{−i}} の完全合併 + {P_0} 任意付加 / 直線 F-ペア完全合併 + spread 軌道任意付加) のみで、個数は両側とも C(q/2, ⌊m/2⌋)。証明は GF(q²) ノルム模型内で完結: σ の自由性と ⟨1⟩ 鉛筆の代表系性 (Tr_{E/GF(q)}(σ^{−k}) = 0 ⟹ σ^k = 1)、点軌道 = 楕円 2 次曲面、P_0 = ovoid (β_ζ ∉ GF(q) ⟺ Tr_{K/GF(2)}(α) = 1)、κ 恒等式による 2-ovoid ペア和、Frobenius 対合 F の直線ペア化、t_i のアフィン/文字分解 (w_i = z_i^{1/2}+z_i)、衝突補題 (w_{c_i} = w_{c_j} ⟺ j = ±i)、Gram 行列 ΣΣ^T = (q/2)I (|det Σ| = (q/2)^{q/4} = 2^{(m−1)2^{m−2}})。系として K1732 完成予想 (Q(4,q) は全 m で m-ovoid を持つ) の偶数 q ケースが全て定理化され、census 値は q = 32, 64, 128 (公刊 q ≤ 9 と K3049 の q ≤ 16 を大きく超える) まで確定"
-kind: theorem
+kind: proposition
 status: proved
 topics: [geometry, verification]
 aliases:
