@@ -1,0 +1,24 @@
+negative counts by d: {5: 38, 9: 45, 10: 10}
+top negative cases:
+  d=5 tri45         -> sixers72      corr=-0.2869 cov=-9
+  d=5 tri45         -> sixerline432  corr=-0.2821 cov=-52
+  d=5 tri45         -> dsline432     corr=-0.2821 cov=-52
+  d=5 tri45         -> skew216       corr=-0.2813 cov=-26
+  d=5 tri45         -> pairs351      corr=-0.2730 cov=-41
+  d=5 tri45         -> int135        corr=-0.2594 cov=-15
+  d=5 tri45         -> flags135      corr=-0.2594 cov=-15
+  d=5 tri45         -> ds36          corr=-0.2561 cov=-4
+  d=5 tri45         -> lines27       corr=-0.2483 cov=-3
+  d=5 tri45         -> tri45         corr=-0.2114 cov=-4
+  d=9 lines27       -> skew216       corr=-0.1488 cov=-15
+  d=9 lines27       -> sixerline432  corr=-0.1482 cov=-30
+  d=9 lines27       -> dsline432     corr=-0.1482 cov=-30
+  d=9 lines27       -> pairs351      corr=-0.1475 cov=-24
+  d=9 lines27       -> tri45         corr=-0.1474 cov=-3
+  d=9 lines27       -> int135        corr=-0.1451 cov=-9
+  d=9 lines27       -> flags135      corr=-0.1451 cov=-9
+  d=10 tri45         -> sixerline432  corr=-0.1412 cov=-35
+  d=10 tri45         -> dsline432     corr=-0.1412 cov=-35
+  d=10 tri45         -> skew216       corr=-0.1378 cov=-17
+mismatches 0 q2 0
+checks: {'all_100_ordered_pairs_per_d': True, 'negative_cases_only_d5_d9_d10': True, 'negative_counts_by_d': {5: 38, 9: 45, 10: 10}, 'negative_total_93': True, 'd7_d11_corr_equals_K3070_haar_corr': True, 'all_coeff_formula_direct_24q': True, 'q2_orbit_weighted_matches': True}

@@ -1913,3 +1913,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート BCORR/* 3 → **829 ゲート / 506 テスト** (0 failed, OK)。
 - 残り: base-change cross-scheme moments, 負相関パターン, 有限 q 符号, E7/E8,
   Gassmann/分離能, F3 拡張, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 8 / 丸 332–334): base-change cross-scheme correlations
+
+詳細ログ: `research/log/2026-12-24-base-change-cross-correlations.md`。
+
+- K3074: 100 順序対 (S,T) × d=2..12 の A_d(S,T)=E[π_S(C)π_T(C^d)] (1100 cells)。
+  **993 positive / 14 zero / 93 negative**; 負は d=5 (38), d=9 (45), d=10 (10) のみ。
+  d=5: tri45/int135/flags135 全列負, pairs351 8 列; d=9: lines27 全列, ds36 8 列 等;
+  d=10: tri45 全列。最負 d=5 tri45→sixers72 −0.2869。d=7,11 は K3070 Haar 相関一致。
+- DSH bc-cross-verifier: verdict PASS (all seven facts), failed_checks []。
+- 新ゲート BCROSS/* 3 → **832 ゲート / 509 テスト** (0 failed, OK)。
+- 残り: 負相関の構造的解釈・有限 q 符号・d 一般パターン, F3 拡張, E7/E8,
+  Gassmann/分離能, zeta pullback, twist/H¹。

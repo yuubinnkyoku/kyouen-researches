@@ -208,3 +208,17 @@ trace モーメントの文献照合、twist/H¹。
 - DSH bc-verifier: all_ok True, 47/47 checks, 220 coefficient arrays 一致;
   「非負 101」のうち 2 zero を指摘 → K3073 修正済み。
 - 検証: **829 ゲート 0 失敗 / 506 テスト OK**; K3073 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 8 / 丸 332–334): base-change cross-scheme correlations
+
+詳細: `research/log/2026-12-24-base-change-cross-correlations.md`。
+
+- K3074: K3073 の same-scheme を全 100 順序対 (S,T) に拡張、d=2..12 の
+  A_d(S,T)=E[π_S(C)π_T(C^d)] を計算 (1100 cells)。**993 pos / 14 zero / 93 neg**;
+  負相関は **d=5 (38), d=9 (45), d=10 (10)** のみ。d=5 は tri45/int135/flags135 が
+  全列負・pairs351 が 8 列; d=9 は lines27 全列・ds36 8 列など; d=10 は tri45 全列。
+  最負は d=5 tri45→sixers72 **−0.2869**。d=7,11 は K3070 Haar 相関と一致。
+- DSH bc-cross-verifier: verdict PASS (all seven facts), failed_checks []。
+- 検証: **832 ゲート 0 失敗 / 509 テスト OK**; K3074 validation エラー 0。

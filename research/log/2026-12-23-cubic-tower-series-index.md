@@ -212,3 +212,15 @@ round4 は opencode free 枠の deepseek/muse が "Free usage limit reached" で
 DSH bc-verifier: all_ok True, 47/47 checks, 220 coefficient arrays 一致;
 非負のうち 2 zero を指摘 → 99 pos / 2 zero / 9 neg に修正。
 詳細ログ `2026-12-24-base-change-autocorrelation.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 8 / 丸 332–334): base-change cross-scheme correlations
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3074](../knowledge/items/K3074-base-change-cross-scheme-correlations.md) | computation | computed | **base-change cross-scheme correlations**: 全 100 順序対×d=2..12; 993 pos/14 zero/93 neg; 負は d=5,9,10 のみ; 最負 d=5 tri45→sixers72 −0.2869; d=7,11 は K3070 と一致 |
+
+新ゲート `BCROSS/*` (3) → **832 ゲート 0 失敗 / 509 テスト OK**。
+DSH bc-cross-verifier: verdict PASS (all seven facts), failed_checks []。
+詳細ログ `2026-12-24-base-change-cross-correlations.md`。

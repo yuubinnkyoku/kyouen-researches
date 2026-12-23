@@ -8255,6 +8255,71 @@ def gate_base_change_correlation():
             "d5_fixed": 23, "d7_11_corr": 1}
 
 
+def gate_base_change_cross_correlation():
+    """Base-change cross-scheme correlations E[pi_S(C) pi_T(C^d)] (K3074)."""
+    import json
+    from collections import Counter
+    with open(os.path.join(OUT, "base_change_cross_correlation.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    per = d["per_d"]
+    ch = d["checks"]
+    zero = neg = pos = 0
+    zerod = {}
+    negd = {}
+    negsrc = {}
+    for k, v in per.items():
+        z = n = 0
+        src = Counter()
+        for key, val in v["haar_covariance"].items():
+            f = float(val)
+            if f < 0:
+                n += 1
+                src[key.split("|")[0]] += 1
+            elif f == 0:
+                z += 1
+            else:
+                pos += 1
+        zero += z
+        neg += n
+        if z:
+            zerod[int(k)] = z
+        if n:
+            negd[int(k)] = n
+        if src:
+            negsrc[int(k)] = dict(src)
+    gate("BCROSS/sign_census_993_pos_14_zero_93_neg_only_d5_d9_d10",
+         all(ch.values()) and neg == 93 and zero == 14 and pos == 993
+         and negd == {5: 38, 9: 45, 10: 10}
+         and zerod == {5: 1, 9: 13}
+         and negsrc[5] == {"tri45": 10, "int135": 10, "flags135": 10,
+                           "pairs351": 8}
+         and negsrc[9] == {"lines27": 10, "ds36": 8, "int135": 7,
+                           "flags135": 7, "tri45": 7, "pairs351": 6}
+         and negsrc[10] == {"tri45": 10},
+         [pos, zero, neg, negd, zerod])
+    top = d["top_negative_cases"]
+    gate("BCROSS/top_negative_examples_d5_tri45_to_sixers_minus_0287",
+         top[0][0] == 5 and top[0][1] == "tri45" and top[0][2] == "sixers72"
+         and abs(top[0][3] - (-0.2869)) < 0.001
+         and top[1][:3] == [5, "tri45", "sixerline432"]
+         and top[2][:3] == [5, "tri45", "dsline432"]
+         and abs(top[1][3] - (-0.2821)) < 0.001
+         and len(top) == 30,
+         [top[0], top[1], top[2]])
+    gate("BCROSS/d7_d11_equal_K3070_24q_q2_checks",
+         ch["all_100_ordered_pairs_per_d"]
+         and ch["d7_d11_corr_equals_K3070_haar_corr"]
+         and ch["all_coeff_formula_direct_24q"]
+         and ch["q2_orbit_weighted_matches"]
+         and d["mismatches"] == [] and d["q2_mismatches"] == []
+         and len(d["q_values_checked"]) == 24,
+         [len(d["mismatches"]), len(d["q2_mismatches"]),
+          ch["d7_d11_corr_equals_K3070_haar_corr"]])
+    return {"cells": 1100, "pos": pos, "zero": zero, "neg": neg,
+            "neg_by_d": negd}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8987,6 +9052,7 @@ def main():
     config_stats_10sets_out = gate_config_stats_10sets()
     oddq_zeta_check_out = gate_oddq_zeta_check()
     base_change_correlation_out = gate_base_change_correlation()
+    base_change_cross_correlation_out = gate_base_change_cross_correlation()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9266,6 +9332,7 @@ def main():
         "config_stats_10sets": config_stats_10sets_out,
         "oddq_zeta_check": oddq_zeta_check_out,
         "base_change_correlation": base_change_correlation_out,
+        "base_change_cross_correlation": base_change_cross_correlation_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -46,6 +46,17 @@
   ],
   "negative_cases": 9
  },
+ "base_change_cross_correlation": {
+  "cells": 1100,
+  "neg": 93,
+  "neg_by_d": {
+   "5": 38,
+   "9": 45,
+   "10": 10
+  },
+  "pos": 993,
+  "zero": 14
+ },
  "big_q_trace": {
   "q11_combined_p_tv": 0.0007,
   "q11_combined_tv": 0.0664,
@@ -11619,10 +11630,64 @@
    ],
    "gate": "BCORR/coeffs_24q_q2_orbit_d2_examples",
    "ok": true
+  },
+  {
+   "detail": [
+    993,
+    14,
+    93,
+    {
+     "5": 38,
+     "9": 45,
+     "10": 10
+    },
+    {
+     "5": 1,
+     "9": 13
+    }
+   ],
+   "gate": "BCROSS/sign_census_993_pos_14_zero_93_neg_only_d5_d9_d10",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     5,
+     "tri45",
+     "sixers72",
+     -0.28690952087850224,
+     "-9"
+    ],
+    [
+     5,
+     "tri45",
+     "sixerline432",
+     -0.282075973791785,
+     "-52"
+    ],
+    [
+     5,
+     "tri45",
+     "dsline432",
+     -0.282075973791785,
+     "-52"
+    ]
+   ],
+   "gate": "BCROSS/top_negative_examples_d5_tri45_to_sixers_minus_0287",
+   "ok": true
+  },
+  {
+   "detail": [
+    0,
+    0,
+    true
+   ],
+   "gate": "BCROSS/d7_d11_equal_K3070_24q_q2_checks",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 829,
+ "gates_total": 832,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

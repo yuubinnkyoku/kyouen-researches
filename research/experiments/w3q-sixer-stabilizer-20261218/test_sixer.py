@@ -5532,6 +5532,52 @@ class BaseChangeCorrelationTests(unittest.TestCase):
                          ["7", "-5", "-2", "6", "4"])
 
 
+class BaseChangeCrossCorrelationTests(unittest.TestCase):
+    """Base-change cross-scheme correlations E[pi_S(C) pi_T(C^d)] (K3074)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "base_change_cross_correlation.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_sign_census_and_negative_sources(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        per = d["per_d"]
+        pos = zero = neg = 0
+        for v in per.values():
+            for val in v["haar_covariance"].values():
+                f = float(val)
+                if f < 0:
+                    neg += 1
+                elif f == 0:
+                    zero += 1
+                else:
+                    pos += 1
+        self.assertEqual((pos, zero, neg), (993, 14, 93))
+        self.assertEqual(d["negative_counts_by_d"], {"5": 38, "9": 45, "10": 10})
+
+    def test_top_negative_examples(self):
+        top = self.d["top_negative_cases"]
+        self.assertEqual(top[0][:3], [5, "tri45", "sixers72"])
+        self.assertAlmostEqual(top[0][3], -0.2869, places=3)
+        self.assertEqual(top[1][:3], [5, "tri45", "sixerline432"])
+        self.assertEqual(top[2][:3], [5, "tri45", "dsline432"])
+        self.assertAlmostEqual(top[1][3], -0.2821, places=3)
+
+    def test_d7_d11_and_checks(self):
+        d = self.d
+        self.assertTrue(d["checks"]["d7_d11_corr_equals_K3070_haar_corr"])
+        self.assertTrue(d["checks"]["all_coeff_formula_direct_24q"])
+        self.assertTrue(d["checks"]["q2_orbit_weighted_matches"])
+        self.assertEqual(d["mismatches"], [])
+        self.assertEqual(d["q2_mismatches"], [])
+        self.assertEqual(len(d["q_values_checked"]), 24)
+        self.assertEqual(len(d["per_d"]["2"]["correlation"]), 100)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
