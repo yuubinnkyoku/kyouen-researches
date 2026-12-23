@@ -1946,3 +1946,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート ADAMS/* 3 → **835 ゲート / 512 テスト** (0 failed, OK)。
 - 残り: 負相関の一般特徴づけ (Adams 像の負担い手の理由), F3 拡張, E7/E8,
   Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 10 / 丸 336–338): base-change 相関の gcd-divisor 分類
+
+詳細ログ: `research/log/2026-12-24-gcd-divisor-base-change-classification.md`。
+
+- K3076: C^d=C^{gcd(d,360)} (rational classes, exponent 360) ⇒ 相関は 24 divisors
+  g のみに依存。負 same g={5,9,10,15,18,45,90}; 負 cross g={5,9,10,15,18,20,40,45,90};
+  g=20,40 は cross-only 負; g=45 最負 (same −0.250, cross −0.2949);
+  g=360 all zero; g=1,2,3,4,6,8,12,24,30,60,120 は全て正。
+- K3007 gcd-type monoid と整合; K3073/K3074 d=2..12 と完全一致。
+- 新ゲート GCDBC/* 3 → **838 ゲート / 515 テスト** (0 failed, OK)。
+- 残り: g ごと full matrix・g45 の担い手, g20/40 cross-only の解釈, F3 拡張,
+  E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

@@ -11825,10 +11825,125 @@
    ],
    "gate": "ADAMS/cov_dot_formula_1100_and_worst_case_chi20_chi24",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     5,
+     9,
+     10,
+     15,
+     18,
+     45,
+     90
+    ],
+    [
+     5,
+     9,
+     10,
+     15,
+     18,
+     20,
+     40,
+     45,
+     90
+    ],
+    24
+   ],
+   "gate": "GCDBC/classpow_gcd_dependence_24_divisors_neg_sets",
+   "ok": true
+  },
+  {
+   "detail": {
+    "10": [
+     1,
+     10,
+     0
+    ],
+    "15": [
+     3,
+     30,
+     0
+    ],
+    "18": [
+     1,
+     10,
+     0
+    ],
+    "180": [
+     0,
+     0,
+     40
+    ],
+    "20": [
+     0,
+     6,
+     4
+    ],
+    "36": [
+     0,
+     0,
+     10
+    ],
+    "360": [
+     0,
+     0,
+     100
+    ],
+    "40": [
+     0,
+     6,
+     4
+    ],
+    "45": [
+     4,
+     48,
+     11
+    ],
+    "5": [
+     4,
+     38,
+     1
+    ],
+    "72": [
+     0,
+     0,
+     60
+    ],
+    "9": [
+     4,
+     45,
+     13
+    ],
+    "90": [
+     3,
+     30,
+     10
+    ]
+   },
+   "gate": "GCDBC/sign_table_neg_zero_counts_24divisors",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "tri45",
+     -0.25,
+     "-6"
+    ],
+    [
+     "tri45",
+     "sixerline432",
+     -0.2949067710148919,
+     "-73"
+    ]
+   ],
+   "gate": "GCDBC/g45_most_negative_g20_g40_cross_only_g360_zero",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 835,
+ "gates_total": 838,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -11839,6 +11954,29 @@
   "D5_nonrational": true,
   "W_E6_rational": true,
   "n_groups": 23
+ },
+ "gcd_divisor_base_change": {
+  "divisors": 24,
+  "neg_cross": [
+   5,
+   9,
+   10,
+   15,
+   18,
+   20,
+   40,
+   45,
+   90
+  ],
+  "neg_same": [
+   5,
+   9,
+   10,
+   15,
+   18,
+   45,
+   90
+  ]
  },
  "gcd_invariants_table": {
   "n_even": 18,

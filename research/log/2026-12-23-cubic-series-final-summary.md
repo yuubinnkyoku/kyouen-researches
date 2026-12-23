@@ -240,3 +240,18 @@ trace モーメントの文献照合、twist/H¹。
 - DSH adams-verifier: CONFIRMED (all seven claims, 0 mismatch; 12 A_eA_d pairs;
   1100 cov, 110 means)。最負共分散は −52 (tri45→sixerline/dsline) と追記。
 - 検証: **835 ゲート 0 失敗 / 512 テスト OK**; K3075 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 10 / 丸 336–338): base-change 相関の gcd-divisor 分類
+
+詳細: `research/log/2026-12-24-gcd-divisor-base-change-classification.md`。
+
+- K3076: W(E6) は rational classes / exponent 360 ⇒ C^d=C^{gcd(d,360)}。24 divisors
+  g について same/cross 相関の符号を分類。
+  **負の same は g∈{5,9,10,15,18,45,90} のみ**、**負の cross は
+  g∈{5,9,10,15,18,20,40,45,90} のみ**; **g=20,40 は cross のみ負 (各6 cells)**。
+  **g=45 が最負** (same −0.250, cross −0.2949 at tri45→sixerline432);
+  g=360 は cross cov 全 0; g=1,2,3,4,6,8,12,24,30,60,120 は全て正。
+  K3073/K3074 の d=2..12 と完全整合。
+- 検証: **838 ゲート 0 失敗 / 515 テスト OK**; K3076 validation エラー 0。

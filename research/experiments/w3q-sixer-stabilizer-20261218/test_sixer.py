@@ -5622,6 +5622,47 @@ class AdamsPowerMapTests(unittest.TestCase):
         self.assertEqual(terms.get((1, 1)), 11)
 
 
+class GcdDivisorBaseChangeTests(unittest.TestCase):
+    """GCD-divisor classification of base-change correlations (K3076)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "gcd_divisor_base_change.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_divisors_and_negative_sets(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(len(d["per_g"]), 24)
+        self.assertEqual(d["neg_g_same"], [5, 9, 10, 15, 18, 45, 90])
+        self.assertEqual(d["neg_g_cross"], [5, 9, 10, 15, 18, 20, 40, 45, 90])
+        self.assertTrue(d["checks"]["classpow_depends_only_on_gcd_d_360"])
+        self.assertTrue(d["checks"]["consistency_with_K3073_K3074_d2_to_12"])
+
+    def test_counts_table(self):
+        per = self.d["per_g"]
+        exp = {"5": (4, 38, 1), "9": (4, 45, 13), "10": (1, 10, 0),
+               "15": (3, 30, 0), "18": (1, 10, 0), "20": (0, 6, 4),
+               "40": (0, 6, 4), "45": (4, 48, 11), "90": (3, 30, 10),
+               "36": (0, 0, 10), "72": (0, 0, 60), "180": (0, 0, 40),
+               "360": (0, 0, 100)}
+        for g, v in exp.items():
+            self.assertEqual((per[g]["same_neg_count"],
+                              per[g]["cross_neg_count"],
+                              per[g]["cross_zero_count"]), v)
+
+    def test_g45_and_specials(self):
+        d = self.d
+        per = d["per_g"]
+        self.assertAlmostEqual(per["45"]["min_same"][1], -0.25, places=6)
+        self.assertAlmostEqual(per["45"]["min_cross"][2], -0.2949, places=3)
+        self.assertEqual(per["45"]["min_cross"][:2], ["tri45", "sixerline432"])
+        self.assertTrue(d["checks"]["g20_40_cross_neg_only"])
+        self.assertTrue(d["checks"]["g360_all_zero_cross"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

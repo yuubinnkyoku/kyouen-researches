@@ -25,6 +25,9 @@ relations:
 - type: related
   target: K3054
   note: "W(E6) は rational classes; power map は P_C の trace_word と整合"
+- type: related
+  target: K3007
+  note: "gcd-type class-map monoid map_d∘map_e=map_gcd(de,360); T_d T_e=T_{de} と整合"
 artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/adams_power_map.py
   role: solver

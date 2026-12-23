@@ -8371,6 +8371,49 @@ def gate_adams_power_map():
             "neg_counts_total": sum(negtot.values())}
 
 
+def gate_gcd_divisor_base_change():
+    """GCD-divisor classification of base-change correlations (K3076)."""
+    import json
+    with open(os.path.join(OUT, "gcd_divisor_base_change.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    per = d["per_g"]
+    gate("GCDBC/classpow_gcd_dependence_24_divisors_neg_sets",
+         all(ch.values())
+         and d["divisors_of_360"] == [v for v in range(1, 361) if 360 % v == 0]
+         and len(per) == 24
+         and d["neg_g_same"] == [5, 9, 10, 15, 18, 45, 90]
+         and d["neg_g_cross"] == [5, 9, 10, 15, 18, 20, 40, 45, 90]
+         and ch["classpow_depends_only_on_gcd_d_360"]
+         and ch["consistency_with_K3073_K3074_d2_to_12"],
+         [d["neg_g_same"], d["neg_g_cross"], len(per)])
+    exp = {"5": (4, 38, 1), "9": (4, 45, 13), "10": (1, 10, 0),
+           "15": (3, 30, 0), "18": (1, 10, 0), "20": (0, 6, 4),
+           "40": (0, 6, 4), "45": (4, 48, 11), "90": (3, 30, 10),
+           "36": (0, 0, 10), "72": (0, 0, 60), "180": (0, 0, 40),
+           "360": (0, 0, 100)}
+    ok = all((per[g]["same_neg_count"], per[g]["cross_neg_count"],
+              per[g]["cross_zero_count"]) == v for g, v in exp.items())
+    pos = [1, 2, 3, 4, 6, 8, 12, 24, 30, 60, 120]
+    ok = ok and all(per[str(g)]["same_neg_count"] == 0
+                    and per[str(g)]["cross_neg_count"] == 0
+                    and per[str(g)]["cross_zero_count"] == 0 for g in pos)
+    gate("GCDBC/sign_table_neg_zero_counts_24divisors", ok, exp)
+    gate("GCDBC/g45_most_negative_g20_g40_cross_only_g360_zero",
+         ch["g45_min_same_and_cross"]
+         and abs(per["45"]["min_same"][1] - (-0.25)) < 1e-12
+         and abs(per["45"]["min_cross"][2] - (-0.2949)) < 0.001
+         and per["45"]["min_same"][0] == "tri45"
+         and per["45"]["min_cross"][0] == "tri45"
+         and per["45"]["min_cross"][1] == "sixerline432"
+         and ch["g20_40_cross_neg_only"]
+         and ch["g360_all_zero_cross"],
+         [per["45"]["min_same"], per["45"]["min_cross"]])
+    return {"divisors": 24, "neg_same": d["neg_g_same"],
+            "neg_cross": d["neg_g_cross"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9105,6 +9148,7 @@ def main():
     base_change_correlation_out = gate_base_change_correlation()
     base_change_cross_correlation_out = gate_base_change_cross_correlation()
     adams_power_map_out = gate_adams_power_map()
+    gcd_divisor_base_change_out = gate_gcd_divisor_base_change()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9386,6 +9430,7 @@ def main():
         "base_change_correlation": base_change_correlation_out,
         "base_change_cross_correlation": base_change_cross_correlation_out,
         "adams_power_map": adams_power_map_out,
+        "gcd_divisor_base_change": gcd_divisor_base_change_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

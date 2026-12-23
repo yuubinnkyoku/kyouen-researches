@@ -236,3 +236,14 @@ DSH bc-cross-verifier: verdict PASS (all seven facts), failed_checks []。
 新ゲート `ADAMS/*` (3) → **835 ゲート 0 失敗 / 512 テスト OK**。
 DSH adams-verifier: CONFIRMED (all seven claims, 0 mismatch; 12 A_eA_d pairs; 1100 cov)。
 詳細ログ `2026-12-24-adams-power-map-and-negative-covariance.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 10 / 丸 336–338): base-change 相関の gcd-divisor 分類
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3076](../knowledge/items/K3076-gcd-divisor-base-change-classification.md) | computation | computed | **GCD-divisor classification**: C^d=C^{gcd(d,360)}; 24 divisors; 負 same g={5,9,10,15,18,45,90}, 負 cross は +{20,40}; g=45 最負 (−0.250/−0.2949); g=360 all zero |
+
+新ゲート `GCDBC/*` (3) → **838 ゲート 0 失敗 / 515 テスト OK**。
+詳細ログ `2026-12-24-gcd-divisor-base-change-classification.md`。

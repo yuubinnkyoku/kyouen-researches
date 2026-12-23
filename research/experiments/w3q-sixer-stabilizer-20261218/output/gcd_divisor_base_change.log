@@ -1,0 +1,28 @@
+g  sameNeg crossNeg crossZero minSame minCross
+  1       0        0         0        -        -
+  2       0        0         0        -        -
+  3       0        0         0        -        -
+  4       0        0         0        -        -
+  5       4       38         1  -0.2114  -0.2869
+  6       0        0         0        -        -
+  8       0        0         0        -        -
+  9       4       45        13  -0.0816  -0.1488
+ 10       1       10         0  -0.1211  -0.1412
+ 12       0        0         0        -        -
+ 15       3       30         0  -0.1066  -0.1285
+ 18       1       10         0  -0.0620  -0.1038
+ 20       0        6         4        -  -0.0142
+ 24       0        0         0        -        -
+ 30       0        0         0        -        -
+ 36       0        0        10        -        -
+ 40       0        6         4        -  -0.0135
+ 45       4       48        11  -0.2500  -0.2949
+ 60       0        0         0        -        -
+ 72       0        0        60        -        -
+ 90       3       30        10  -0.0645  -0.1085
+120       0        0         0        -        -
+180       0        0        40        -        -
+360       0        0       100        -        -
+neg g same: [5, 9, 10, 15, 18, 45, 90]
+neg g cross: [5, 9, 10, 15, 18, 20, 40, 45, 90]
+checks: {'classpow_depends_only_on_gcd_d_360': True, 'divisor_count_24': True, 'same_neg_g_set': True, 'cross_neg_g_set': True, 'consistency_with_K3073_K3074_d2_to_12': True, 'g45_min_same_and_cross': True, 'g360_all_zero_cross': True, 'g20_40_cross_neg_only': True}
