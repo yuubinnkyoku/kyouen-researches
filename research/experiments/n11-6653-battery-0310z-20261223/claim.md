@@ -1,5 +1,9 @@
 # Claim: n11 class-6653 battery stake (0310z, 2026-12-23) — u62 band rank 145
 
+**STATUS: CLOSED (62/62 complete 11:25:53Z, all LOSS(2), no WIN child;
+verdict CSV + fixed audit 62/62 PASS + k18cal START/END brackets in the
+kit README Closure section; adoption stays with the chain owner).**
+
 ## Claim
 
 Class 6653 (viable_rank 145 in the published u62 band queue,

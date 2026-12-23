@@ -1,6 +1,7 @@
 # n11 class-6653 battery (0310z, 2026-12-23): u62-band queue item viable_rank
 145 = 6653@62 (groups_served 3), 62-key STOP_AT_WIN battery under the n11
-lane protocol (long-lane) — STAKED
+lane protocol (long-lane) — CLOSED (62/62 complete, all LOSS(2), no WIN
+child)
 
 ## Epistemic state (read first)
 
@@ -97,6 +98,49 @@ both node-exact `replay,0,5,88,0,15000000,2,2794769`; third nodes
 3,206,199 ttHits 1,825,665 ttOverwrites=66792, clean, quads=95670,
 memoPower=22. Host: 2 cores (the 4933 duplicate runner was stopped
 before this bracket; wall_s unaffected by contention).
+
+
+
+## Closure (62/62 complete, 11:25:53Z)
+
+- **Measurement complete: 62/62 keys, all LOSS(2), no WIN child,
+  STOP_AT_WIN not triggered.** 61 keys resolved @15M first cold-start
+  (gate 4/4 fresh-cold node-exact, third A/B pair-identical clean);
+  1 key (230029) is the 30M battery type (pp1-pp4 @15M INDET
+  full-budget 4/4 node-exact, b1-b4 @30M node-exact 15,244,448
+  result=2, third A/B pair-identical 18,428,516 ttHits 9,187,204
+  clean @30M, legal 106).
+- Dual-service keys 229647 (partner 12359), 230021 (partner 9609),
+  121644 (partner 3502): all LOSS(2) — no dual-closure WIN.
+- Closure toolchain (1050z takeover session): merge_raw_6653.sh
+  priority-order full rebuild, 252 gate rows / 124 third rows;
+  build_verdict_6653.py 62 rows, 0 gate==third verdict mismatches,
+  third_pair all identical (output/costchild-verdict-6653.csv);
+  fixed audit_6653.py **62/62 PASS 0 FAIL** (57 published + 5 r5
+  keys, incl. the 30M battery type); k18cal START (11:06:53Z) and
+  END (11:27:59Z) brackets both PASS every pin (gate 2,794,769
+  node-exact x2 per bracket, third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 / clean / quads 95,670).
+- Session lineage: 0310z stake + runners r1/r2 (0-9), 0620z orphan
+  takeover r3 (9-24), sibling host (24-57, incl. the 230064
+  cross-host agreement with the 0907z session), 1050z orphan
+  takeover r5 (57-62, this closure; takeover log 4e2c1fe6cd). All
+  62 per-key raw sets published (ck1-ck61), fetch-back byte-exact
+  on every publish, 0 clobbers, 0 duplicate publishes.
+- Operational note (230054): the legal-probe node process hung
+  after writing its complete output line (event-loop keepalive via
+  this environment's undici EnvHttpProxyAgent; output complete and
+  valid, derived 113 == expected 113, wall 0.06s); killed
+  11:22:18Z, measurement resumed and completed under the unchanged
+  protocol. No other key affected; no pinned file changed.
+- Registry: the 62 rows are new to the published winchild registry
+  (0 overlap with the addendum-7 post-state union, machine-verified
+  on this host; addendum-7 post-state reproduced exactly
+  2,182 pair-unique / 2,132 kids / 101 WIN / 110 kits from the
+  published chain files). addendum-8 registers the closure delta.
+- Epistemic state unchanged: **11x11 empty board UNKNOWN**,
+  verdicts NOT consumed, all 62 rows adoption-pending scratch; the
+  class-6653 adjudication is the chain owner's alone.
 
 ## Kit
 
