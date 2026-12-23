@@ -4734,6 +4734,32 @@ class LinePermCharacterTests(unittest.TestCase):
         self.assertEqual(d["chi20_value_set"], [-2, -1, 0, 1, 2, 4, 5, 10, 20])
 
 
+class SixersPermCharacterTests(unittest.TestCase):
+    """sixers_fixed is a transitive permutation character of degree 72 (K3026)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "sixers_perm_character_check.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_permchar(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        ip = d["inner_products"]
+        self.assertEqual(ip["f_1"], "1")
+        self.assertEqual(ip["f_f"], "5")
+        self.assertEqual(ip["f_pi"], "3")
+        self.assertEqual(d["f_values"][0], 72)
+
+    def test_rho(self):
+        d = self.d
+        self.assertEqual(d["rho_degree"], 45)
+        self.assertEqual(d["inner_products"]["rho_rho"], "2")
+        self.assertEqual(d["inner_products"]["f_chi6"], "1")
+        self.assertEqual(d["inner_products"]["f_chi20"], "1")
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

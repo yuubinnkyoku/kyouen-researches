@@ -7493,6 +7493,26 @@ def gate_line_perm_character_check():
     return {"pi_pi": 3, "chi20_degree": 20}
 
 
+def gate_sixers_perm_character_check():
+    """sixers_fixed is a transitive permutation character of degree 72 (K3026)."""
+    import json
+    with open(os.path.join(OUT, "sixers_perm_character_check.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    ip = d["inner_products"]
+    gate("SIXERCHAR/sixers_fixed_transitive_permchar_degree72_norm5",
+         all(ch.values())
+         and ip["f_1"] == "1" and ip["f_f"] == "5"
+         and ip["f_pi"] == "3" and d["f_values"][0] == 72,
+         [72, ip["f_f"], ip["f_1"]])
+    gate("SIXERCHAR/f_decomposes_as_1_chi6_chi20_plus_rho_degree45_norm2",
+         ip["f_chi6"] == "1" and ip["f_chi20"] == "1"
+         and d["rho_degree"] == 45 and ip["rho_rho"] == "2"
+         and ip["rho_1"] == "0",
+         [45, ip["rho_rho"]])
+    return {"degree": 72, "norm": 5, "rho_degree": 45, "rho_norm": 2}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8202,6 +8222,7 @@ def main():
     trace_power_character_check_out = gate_trace_power_character_check()
     trace_power_gram_out = gate_trace_power_gram()
     line_perm_character_check_out = gate_line_perm_character_check()
+    sixers_perm_character_check_out = gate_sixers_perm_character_check()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8458,6 +8479,7 @@ def main():
         "trace_power_character_check": trace_power_character_check_out,
         "trace_power_gram": trace_power_gram_out,
         "line_perm_character_check": line_perm_character_check_out,
+        "sixers_perm_character_check": sixers_perm_character_check_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

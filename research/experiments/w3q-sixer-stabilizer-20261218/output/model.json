@@ -10726,10 +10726,27 @@
    ],
    "gate": "LINECHAR/degrees_sum_27_and_chi20_irreducible",
    "ok": true
+  },
+  {
+   "detail": [
+    72,
+    "5",
+    "1"
+   ],
+   "gate": "SIXERCHAR/sixers_fixed_transitive_permchar_degree72_norm5",
+   "ok": true
+  },
+  {
+   "detail": [
+    45,
+    "2"
+   ],
+   "gate": "SIXERCHAR/f_decomposes_as_1_chi6_chi20_plus_rho_degree45_norm2",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 770,
+ "gates_total": 772,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13057,6 +13074,12 @@
   "orbit": 72,
   "stabiliser_kind": "S6 acting faithfully on the 6 lines",
   "stabiliser_order": 720
+ },
+ "sixers_perm_character_check": {
+  "degree": 72,
+  "norm": 5,
+  "rho_degree": 45,
+  "rho_norm": 2
  },
  "smooth_through_F16": {
   "lambda (2, 1, 1, 1, 1)": {

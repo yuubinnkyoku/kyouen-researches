@@ -80,3 +80,8 @@ sixers_fixed, t_prefix, t1, t2, abcd。
 
 - 直交関係: Σ|C|t = |W| = 51840, Σ|C|t² = 2|W| = 103680 → χ=t−1 は既約 6 次キャラクタ。
 - 反射類 C16 (size 36) で χ=4 → 反射表現キャラクタ (sign twist でない)。t = 1 + χ_refl。
+
+
+## 追記 (round 79, K3026): sixers_fixed の置換キャラクタ分解
+
+- sixers_fixed は degree 72 の推移置換キャラクタ (norm 5) → f = 1+χ₆+χ₂₀+ρ (ρ degree 45, norm 2)。
