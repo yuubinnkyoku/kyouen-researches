@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (787 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (466 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (789 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (468 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1693,4 +1693,17 @@ uv run --locked python -m unittest test_sixer   # テスト (466 個, ~35 秒)
 - 固有値重複度 (p1..p6) から sign を決定: −1 は C16..C25 の 10 類 (size 和 25920=|W|/2)。
 - 既知 7 既約の sign twist は全て新規 → **14 既約を同定**; 残り 11 既約は Σ=556, Σ²=35144。
 - 新ゲート SIGNTW/* 2 → **787 ゲート / 466 テスト**。K3035 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 90): W(E6) 完全既約キャラクタ表の再構成 (K3036)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-w-e6-character-table.md`。
+
+- 14 既約からテンソル積の residual norm 1 を反復 → 25 既約で閉包。
+- 次数 [1,1,6,6,10,15×4,20×3,24×2,30×2,60×3,64×2,80,81×2,90]; Σd²=51840, Σd=892; 正規直交。
+- 25×25 値表を w_e6_character_table.json に保存。
+- 新ゲート CHARFULL/* 2 → **789 ゲート / 468 テスト**。K3036 追加。
 - lead 計算 (subagent なし)。

@@ -11017,10 +11017,44 @@
    ],
    "gate": "SIGNTW/sign_twists_give_7_new_irreducibles_14_total",
    "ok": true
+  },
+  {
+   "detail": [
+    25,
+    [
+     [
+      60,
+      60,
+      64,
+      64
+     ],
+     [
+      20,
+      24,
+      24,
+      60,
+      80,
+      90
+     ],
+     [
+      10
+     ]
+    ]
+   ],
+   "gate": "CHARFULL/closure_25_orthonormal_irreducibles_expected_degrees",
+   "ok": true
+  },
+  {
+   "detail": [
+    892,
+    51840
+   ],
+   "gate": "CHARFULL/sumsq_51840_sum_892_and_25x25_integer_table",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 787,
+ "gates_total": 789,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14021,6 +14055,38 @@
  "verify_tower_summary": {
   "defects_fixed": 2,
   "n_checks": 81
+ },
+ "w_e6_character_table": {
+  "degrees": [
+   1,
+   1,
+   6,
+   6,
+   10,
+   15,
+   15,
+   15,
+   15,
+   20,
+   20,
+   20,
+   24,
+   24,
+   30,
+   30,
+   60,
+   60,
+   60,
+   64,
+   64,
+   80,
+   81,
+   81,
+   90
+  ],
+  "n": 25,
+  "sum": 892,
+  "sumsq": 51840
  },
  "weyl_e7_rationality": {
   "W_B7_rational": true,

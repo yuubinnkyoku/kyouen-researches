@@ -4950,6 +4950,33 @@ class SignCharacterAndTwistsTests(unittest.TestCase):
         self.assertEqual(d["remaining"], {"count": 11, "sum": 556, "sumsq": 35144})
 
 
+class W_E6CharacterTableTests(unittest.TestCase):
+    """Complete W(E6) character table by character-ring closure (K3036)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "w_e6_character_table.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_degrees(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_irreducibles"], 25)
+        self.assertEqual(d["degrees"],
+                         [1, 1, 6, 6, 10, 15, 15, 15, 15, 20, 20, 20,
+                          24, 24, 30, 30, 60, 60, 60, 64, 64, 80, 81, 81, 90])
+        self.assertEqual(sum(d["degrees"]), 892)
+        self.assertEqual(sum(x * x for x in d["degrees"]), 51840)
+
+    def test_table(self):
+        d = self.d
+        self.assertEqual(len(d["character_values"]), 25)
+        self.assertTrue(all(len(v) == 25 for v in d["character_values"]))
+        self.assertEqual(d["iterations_new_degrees"],
+                         [[60, 60, 64, 64], [20, 24, 24, 60, 80, 90], [10]])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

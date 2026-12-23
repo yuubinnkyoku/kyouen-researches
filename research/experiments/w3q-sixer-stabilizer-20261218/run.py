@@ -7691,6 +7691,31 @@ def gate_sign_character_and_twists():
             "identified": 14, "remaining": 11}
 
 
+def gate_w_e6_character_table():
+    """Complete W(E6) character table recovered by character-ring closure (K3036)."""
+    import json
+    with open(os.path.join(OUT, "w_e6_character_table.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    degs = [1, 1, 6, 6, 10, 15, 15, 15, 15, 20, 20, 20, 24, 24, 30, 30,
+            60, 60, 60, 64, 64, 80, 81, 81, 90]
+    gate("CHARFULL/closure_25_orthonormal_irreducibles_expected_degrees",
+         all(ch.values())
+         and d["n_irreducibles"] == 25 and d["degrees"] == degs
+         and d["iterations_new_degrees"] == [[60, 60, 64, 64],
+                                             [20, 24, 24, 60, 80, 90], [10]],
+         [d["n_irreducibles"], d["iterations_new_degrees"]])
+    gate("CHARFULL/sumsq_51840_sum_892_and_25x25_integer_table",
+         sum(x * x for x in d["degrees"]) == 51840
+         and sum(d["degrees"]) == 892
+         and len(d["character_values"]) == 25
+         and all(len(v) == 25 for v in d["character_values"])
+         and ch["orthonormal"] is True,
+         [sum(d["degrees"]), sum(x * x for x in d["degrees"])])
+    return {"n": 25, "sum": 892, "sumsq": 51840,
+            "degrees": d["degrees"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8409,6 +8434,7 @@ def main():
     norm1_full_search_out = gate_norm1_full_search()
     involution_degree_constraint_out = gate_involution_degree_constraint()
     sign_character_and_twists_out = gate_sign_character_and_twists()
+    w_e6_character_table_out = gate_w_e6_character_table()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8674,6 +8700,7 @@ def main():
         "norm1_full_search": norm1_full_search_out,
         "involution_degree_constraint": involution_degree_constraint_out,
         "sign_character_and_twists": sign_character_and_twists_out,
+        "w_e6_character_table": w_e6_character_table_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
