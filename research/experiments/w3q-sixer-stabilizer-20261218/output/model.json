@@ -10978,10 +10978,49 @@
    ],
    "gate": "INVSUM/remaining18_sum_724_sumsq_43492",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     "C16",
+     "C17",
+     "C18",
+     "C19",
+     "C20",
+     "C21",
+     "C22",
+     "C23",
+     "C24",
+     "C25"
+    ],
+    25920
+   ],
+   "gate": "SIGNTW/sign_character_minus_C16_to_C25_size_25920",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "1": "new",
+     "chi15a": "new",
+     "chi20": "new",
+     "chi30": "new",
+     "chi6": "new",
+     "chi81": "new",
+     "psi15": "new"
+    },
+    {
+     "count": 11,
+     "sum": 556,
+     "sumsq": 35144
+    }
+   ],
+   "gate": "SIGNTW/sign_twists_give_7_new_irreducibles_14_total",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 785,
+ "gates_total": 787,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13303,6 +13342,12 @@
    "method": "random search",
    "q": 9
   }
+ },
+ "sign_character_and_twists": {
+  "identified": 14,
+  "remaining": 11,
+  "sign_minus": 10,
+  "sign_minus_size": 25920
  },
  "singularity": {
   "first_level": {

@@ -4926,6 +4926,30 @@ class InvolutionDegreeConstraintTests(unittest.TestCase):
         self.assertEqual(d["remaining_sumsq"], 43492)
 
 
+class SignCharacterAndTwistsTests(unittest.TestCase):
+    """Sign character from eigenvalue multiplicities; sign twists give 7 new irreducibles (K3035)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "sign_character_and_twists.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_sign(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["sign_minus_classes"],
+                         ["C16", "C17", "C18", "C19", "C20",
+                          "C21", "C22", "C23", "C24", "C25"])
+        self.assertEqual(d["sign_minus_size_sum"], 25920)
+
+    def test_twists(self):
+        d = self.d
+        self.assertTrue(all(v == "new" for v in d["known_twists"].values()))
+        self.assertEqual(d["n_identified_irreducibles"], 14)
+        self.assertEqual(d["remaining"], {"count": 11, "sum": 556, "sumsq": 35144})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -90,3 +90,9 @@ field_spectrum の各 W(E6) クラス C は P_C(q) = q⁴ + a q³ + b q² + c q 
   (`K3031-ktpi-odd-dip-exact-windows.md`) を使用したため、統合時の K 番号衝突を解消すべく
   round 88 に **K3034** へ再採番した (内容は不変)。
 - 参照元 (K3026/K3028/K3030/K3032/K3033, ログ, コード docstring) も K3034 に更新済み。
+
+
+## 追記 (round 89, K3035): sign twist で新既約 7 個
+
+- sign = −1 は C16..C25 (size 和 25920=|W|/2) — 固有値重複度から決定。
+- 既知 7 既約の sign twist は全て新規 → 同定済み 14 既約。残り 11 既約 Σ=556, Σ²=35144。

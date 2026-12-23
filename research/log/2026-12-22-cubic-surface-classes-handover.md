@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (785 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (464 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (787 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (466 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1682,3 +1682,15 @@ uv run --locked python -m unittest test_sixer   # テスト (464 個, ~35 秒)
 - K3034 のファイル名/id、参照 (K3026/K3028/K3030/K3032/K3033, ログ 3 本, handover,
   run.py/test_sixer.py/スクリプト docstring) を更新。コード・ゲート・テストの挙動は不変。
 - 再採番後: 785 ゲート / 464 テスト、知識 validation エラー 0。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 89): sign キャラクタと sign twist で新既約 7 個 (K3035)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-sign-character-twists.md`。
+
+- 固有値重複度 (p1..p6) から sign を決定: −1 は C16..C25 の 10 類 (size 和 25920=|W|/2)。
+- 既知 7 既約の sign twist は全て新規 → **14 既約を同定**; 残り 11 既約は Σ=556, Σ²=35144。
+- 新ゲート SIGNTW/* 2 → **787 ゲート / 466 テスト**。K3035 追加。
+- lead 計算 (subagent なし)。
