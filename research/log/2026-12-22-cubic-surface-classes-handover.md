@@ -1577,3 +1577,13 @@ uv run --locked python -m unittest test_sixer   # テスト (451 個, ~35 秒)
 - ρ=f−π: degree 45, norm 2, ⊥1,χ₆,χ₂₀ → f = 1+χ₆+χ₂₀+ρ。
 - 新ゲート SIXERCHAR/* 2 → **772 ゲート / 451 テスト**。K3026 追加。
 - lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-23, 新ゴール round 80): 索引を K2977–K3026 (50 項目) に更新
+
+- `research/log/2026-12-23-cubic-tower-series-index.md` を 50 項目に更新:
+  K3022–K3026 (キャラクタ理論: t=1+χ₆, χ_k Gram, π=1+χ₆+χ₂₀, sixers_fixed) を追加;
+  ゲート 772 / テスト 451; 未解決に「W(E6) 完全既約キャラクタ表は未」を追記。
+- __pycache__ 1.21 MB を削除 (空き 7.94GB)。コード変更なし。

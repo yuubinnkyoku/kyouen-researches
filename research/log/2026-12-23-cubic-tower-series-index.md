@@ -1,7 +1,8 @@
-# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3020)
+# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3026)
 
-round 36〜73 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」と
-「Frobenius クラス写像の gcd(d,360) 型構造」「Weyl 群の rationality」「twist 数」の K 項目索引。
+round 36〜80 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」,
+「Frobenius クラス写像の gcd(d,360) 型構造」「Weyl 群の rationality」「twist 数」
+「W(E6) の trace のキャラクタ理論 (χ₆, χ₂₀, sixers)」の K 項目索引。
 詳細は各 K 項目と対応する `research/log/2026-12-22-cubic-*.md` を参照。
 
 ## K 項目一覧 (kind / status / title)
@@ -52,33 +53,41 @@ round 36〜73 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2
 | [K3018](../knowledge/items/K3018-gcd-signature-statistics-small-groups.md) | computation | computed | **gcd 型 signature 統計 (K3009 の small groups + W(H3))**: 各群で d=1..exp(G) の class-map signature (類代表の g^d の類のタプル) |
 | [K3019](../knowledge/items/K3019-w-e8-rational-literature.md) | verification | verified | **W(E8) rationality の文献による決着**: 『(結晶的) Weyl 群はすべて rational』— MathOverflow 134581 の Steven Sam 回答 (「All Weyl gr |
 | [K3020](../knowledge/items/K3020-twist-counts-q2-q64.md) | computation | computed | **F_q-twist 数**: q=2,4,8,16,32,64 の F_q-同型類 (exact 36,25,30,22,35,21) を Frobenius 類 C_k ごとに数えた。**F_q 形の数 (=その  |
+| [K3021](../knowledge/items/K3021-mass-formula-q2.md) | verification | verified | **mass 公式の q=2・全 18 類検証**: Σ_{F2 同型類 c ∈ C} 1//Aut_F2(c)/ = /C/·P_C(2)/51840 が **18/18 類で一致** (Aut_F2 位数は auts |
+| [K3022](../knowledge/items/K3022-trace-equals-1-plus-reflection-character.md) | verification | verified | **trace t = 1 + 反射表現キャラクタ (W(E6))**: 直交関係 Σ_C /C/·t(C) = 51840 = /W/, Σ_C /C/·t(C)² = 103680 = 2/W/ → <t,1>=1, |
+| [K3023](../knowledge/items/K3023-trace-power-frobenius-schur.md) | verification | verified | **t_prefix = trace(g^k) の検証と Frobenius–Schur**: t_prefix = [t(g),t(g²),t(g³),t(g⁴)] は class(g^k) の trace と全 25 |
+| [K3024](../knowledge/items/K3024-trace-power-gram-matrix.md) | computation | computed | **χ_k(g)=χ_refl(g^k) (k=1..4) の Gram 行列**: ⟨χ_i,χ_j⟩ = [[1,0,0,1],[0,3,1,2],[0,1,4,0],[1,2,0,8]]、⟨χ_i,1⟩ = [0, |
+| [K3025](../knowledge/items/K3025-line-perm-character-decomposition.md) | verification | verified | **27 直線置換キャラクタの分解**: π(C)=cycle_type_27 の 1-サイクル数 (固定直線数) とすると **π = 1 + χ₆ + χ₂₀** (multiplicity-free)。⟨π,1⟩= |
+| [K3026](../knowledge/items/K3026-sixers-permutation-character.md) | verification | verified | **sixers_fixed は degree 72 の推移置換キャラクタ**: f(C)=sixers_fixed (C1 で 72, 非負整数) は ⟨f,1⟩=1 (transitive), **‖f‖²=5**  |
 
 ## 主要な成果 (まとめ)
 
 - **64 体タワー完成** (K3002): F2 の 36 同型類を q=2..2^64 の 64 体へ底変換。
   `output/tower_summary.json` (64 rows, 11 same-partition groups)。
 - **gcd(d,360) 型構造** (K3003–K3007): class(g^d) は gcd(d,360) のみに依存し 24 型。
-  d=1..64 で 19 型; 未出現 5 型を d=72,90,120,180,360 で実現 (K3004)。
-  細分順序は 360 の約数束 (K3005); 合成は map_d∘map_e = map_{gcd(de,360)} のモノイド (K3007)。
-- **不変量表** (K3006): n_blocks, n27, |Aut|。Aut_{F}(66880) = 25920 (d 偶数) / 720 (d 奇数) 全 d≥1 (K3000, K3006)。
+  細分順序は 360 の約数束 (K3005); 合成は map_d∘map_e = map_{gcd(de,360)} (K3007)。
+- **不変量表** (K3006): n_blocks, n27, |Aut|。Aut_{F}(66880) = 25920 (d 偶数) / 720 (d 奇数) 全 d≥1。
 - **line count** (K3015), **trace 分布** (K3016), **クラス関数一般** (K3016) も gcd 型不変量。
 - **rationality 同値** (K3009): gcd 型性 ⇔ G が rational。
-  rational: S_n, W(B_n) n≤7, W(D_n) n≤7, F4, E6, E7 (K3010, K3012) + W(E8) は文献定理 (K3019)。
+  rational: S_n, W(B_n) n≤7, W(D_n) n≤7, F4, E6, E7, そして W(E8) は文献定理 (K3019)。
   非 rational: H2=D5, H3, H4 (K3011), A_n, D5, D7..D12 (K3009, K3018)。
-  H4 は gcd 型性が破れる (18 sigs vs τ(60)=12, d=1 vs 7; K3017); small groups 統計 (K3018)。
-- **文献決着** (K3019): 結晶的 Weyl 群はすべて rational (MO 134581; Humphreys §8.10 引用) → W(E8) rational。
+  H4 は gcd 型性が破れる (18 sigs vs τ(60)=12; K3017); small groups 統計 (K3018)。
 - **twist 数** (K3020): Frobenius 類ごとの F_q 同型類数 q=2..64。
+- **mass 公式** (K3021): q=2 全 18 類で Σ1/|Aut_F2| = |C|P_C(2)/51840; 全 mass 16=q⁴。
+- **キャラクタ理論** (K3022–K3026): t = 1 + χ₆ (反射表現); χ_k のノルム 1,3,4,8 と Gram 行列;
+  27 直線置換キャラクタ π = 1 + χ₆ + χ₂₀; sixers_fixed = 1 + χ₆ + χ₂₀ + ρ (ρ degree 45, norm 2)。
 - **訂正** (K3013, K3014): 「指数」列は最大位数だった (真の exponent は lcm)。
-  K3013 の E8 char-poly サンプリングは vacuous → 撤回。
+  K3013 の E8 char-poly サンプリングは vacuous → 撤回 (K3019 で文献決着)。
 
 ## 未解決 (2026-12-23 時点)
 
 - **他の 35 クラスの Aut**: 66880 のみ全 d で確定。
 - **bounds 改善**: q≥128 は上下界のみ (例 F63 11..30, F60 3..18, d=90 4..20, d=120/180/360 2..18)。
 - **twist/descent の群論的記述**: K3020 は数え上げのみ。H^1 記述・|Aut| との関係は未整備。
+- **W(E6) の完全な既約キャラクタ表**: χ₂₀, ρ の成分同定は未 (25 既約のうち数個のみ同定)。
 
-## ゲート・テスト (round 72 時点)
+## ゲート・テスト (round 79 時点)
 
-- `uv run --locked python run.py` → **760 ゲート 0 失敗**
-- `uv run --locked python -m unittest test_sixer` → **440 テスト OK**
+- `uv run --locked python run.py` → **772 ゲート 0 失敗**
+- `uv run --locked python -m unittest test_sixer` → **451 テスト OK**
 - 知識 validation (common.validate) エラー 0。
