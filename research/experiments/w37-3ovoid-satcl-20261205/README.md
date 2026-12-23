@@ -111,6 +111,9 @@ puts exactly m isotropic lines in every plane p^perp, so with the fixed
 | glucose4 | point + plane | 26,000 | 51,300 | 120 s | 257,256 | no answer |
 | MILP HiGHS | point + plane | 300 binary | 800 rows | 150 s | no primal | no answer |
 | local search (tabu, point + plane, 27 restarts) | 800 rows | 300 vars | — | 152 s | best residual 48 (squared) | no feasible point |
+| tabu search (steepest sampled swaps, 64 samples) | 800 rows | 300 vars | — | 150 s | best L1 cost 276 | no feasible point (new method) |
+| SA (longer run, seed 1) | 800 rows | 300 vars | — | 280 s | best L1 cost 104 | no feasible point (best so far) |
+| MILP HiGHS (scipy, point + plane) | 300 binary | 800 rows | — | 120 s | no primal | no answer (consistent with CLI HiGHS) |
 | kissat404 | point + plane | — | — | segfault | — | unusable |
 | cadical300 / mergesat3 / maplechrono | point + plane | — | — | 20 s each | — | no answer |
 
