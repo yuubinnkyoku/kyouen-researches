@@ -4671,6 +4671,27 @@ class TraceCharacterTests(unittest.TestCase):
         self.assertEqual(d["chi_on_reflection"], 4)
 
 
+class TracePowerCharacterTests(unittest.TestCase):
+    """t_prefix = trace(g^k); chi_k norms and Frobenius-Schur indicator (K3023)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "trace_power_character_check.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_semantics(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["t_prefix_semantics"], {"2": True, "3": True, "4": True})
+
+    def test_inner_products(self):
+        d = self.d
+        self.assertEqual(d["norms"], {"1": "1", "2": "3", "3": "4", "4": "8"})
+        self.assertEqual(d["inner_chi1_chi2"], "0")
+        self.assertEqual(d["frobenius_schur_nu"], "1")
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

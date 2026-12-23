@@ -1,0 +1,26 @@
+{
+ "checks": {
+  "frobenius_schur_indicator_1": true,
+  "inner_chi1_chi2_0": true,
+  "norm_chi1_1": true,
+  "norm_chi2_3": true,
+  "norm_chi3_4": true,
+  "norm_chi4_8": true,
+  "t_prefix2_equals_trace_of_square": true,
+  "t_prefix3_equals_trace_of_cube": true,
+  "t_prefix4_equals_trace_of_fourth": true
+ },
+ "frobenius_schur_nu": "1",
+ "inner_chi1_chi2": "0",
+ "norms": {
+  "1": "1",
+  "2": "3",
+  "3": "4",
+  "4": "8"
+ },
+ "t_prefix_semantics": {
+  "2": true,
+  "3": true,
+  "4": true
+ }
+}

@@ -7433,6 +7433,27 @@ def gate_trace_character_check():
     return {"inner_t_t": "2", "chi_degree": 6, "chi_on_reflection": 4}
 
 
+def gate_trace_power_character_check():
+    """t_prefix = trace(g^k); chi_k norms and Frobenius-Schur indicator (K3023)."""
+    import json
+    with open(os.path.join(OUT, "trace_power_character_check.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("TRACEPOW/t_prefix_equals_trace_of_power_classes",
+         ch["t_prefix2_equals_trace_of_square"] is True
+         and ch["t_prefix3_equals_trace_of_cube"] is True
+         and ch["t_prefix4_equals_trace_of_fourth"] is True
+         and d["t_prefix_semantics"] == {"2": True, "3": True, "4": True},
+         list(d["t_prefix_semantics"].values()))
+    gate("TRACEPOW/chi_k_norms_1_3_4_8_inner_0_and_fs_indicator_1",
+         all(ch.values())
+         and d["norms"] == {"1": "1", "2": "3", "3": "4", "4": "8"}
+         and d["inner_chi1_chi2"] == "0"
+         and d["frobenius_schur_nu"] == "1",
+         [d["norms"], d["frobenius_schur_nu"]])
+    return {"norms": [1, 3, 4, 8], "fs": 1}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8139,6 +8160,7 @@ def main():
     twist_counts_out = gate_twist_counts()
     mass_formula_q2_out = gate_mass_formula_q2()
     trace_character_check_out = gate_trace_character_check()
+    trace_power_character_check_out = gate_trace_power_character_check()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8392,6 +8414,7 @@ def main():
         "twist_counts": twist_counts_out,
         "mass_formula_q2": mass_formula_q2_out,
         "trace_character_check": trace_character_check_out,
+        "trace_power_character_check": trace_power_character_check_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

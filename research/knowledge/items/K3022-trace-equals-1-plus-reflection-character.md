@@ -59,3 +59,9 @@ t は Frobenius クラス C の trace で #X(F_q) = q²+1+q·t。
 
 - 直交関係の検証であって、t の幾何学的定義 (点カウント) の証明ではない。
 - 「反射類 = size 36 の C16」は size/order からの同定 (クラス表と同じデータ)。
+
+
+## 追記 (round 76, K3023): t_prefix = trace(g^k) と χ_k のノルム・FS indicator
+
+- t_prefix = [t(g),t(g²),t(g³),t(g⁴)] は class(g^k) の trace と全 25 類で一致 (k=2,3,4)。
+- χ_k(g)=χ(g^k) のノルム: 1,3,4,8 (k=1..4); ⟨χ₁,χ₂⟩=0; FS indicator ν(χ)=1 (実表現)。
