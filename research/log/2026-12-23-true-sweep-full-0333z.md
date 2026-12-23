@@ -92,3 +92,23 @@ K2857 の打ち切りアーティファクト発見によって証拠基盤に�
 並走: e42 キット (2250z stake)・n11 battery (4933/6126/6536/6653)・
 丸レーンに触れない。出版コミット: 8fad8e4e (stake) → d891a0ba →
 38b93acb → bc5b2387 → (ck4 kit docs・ck5 K2858+log+claim)。
+
+## Addendum (0500z): coverage 法則の全域クロス集計
+
+- 0333z キットの winner census を入力に、K2857 命題 D5 の spread 判定
+  (span-1 生存 ⟺ spread = 3s − F₂ − F₃ ≤ threshold ∈ (5.68, 6.055)) を
+  break 領域から全 1260 メンバーへ拡張 (coverage_full_check.py を
+  キット scripts/ に追加)。
+- 結果: **必要条件方向 (hi が span-1 勝者窓を取りこぼす ⟹ spread > 6.055)
+  は 303/303 で全域成立** (min spread 6.5319)。**逆方向は hump 帯
+  s* ≈ 0.36–0.43 の 13 メンバー (j=533..549 帯) で拡張しない** —
+  打ち切り族が coset 標準構成 (s*, 1−3s*, s*, s*) でない span-1 窓を
+  spread 6.076–6.289 で含み、それが hi の勝者窓になる (例 j=539:
+  hi 窓 [1481,1482,4445,7408,10372] vs true 窓 [1482,4445,7408,10371,10372]、
+  両方 span-1)。s* > 1/3 で 1−3s* < 0 退化が原因。D5 自体
+  (break 領域 s* ∈ (0.15, 0.26)) は無影響。
+- 同セッション後半: lean 証明書 j=267..452 拡張に着手
+  (stake 08259eb9・j=267..272 の 6 証明書まで CERT-NOFAIL・継続中)。
+- 教訓: detached runner (setsid nohup) はこの環境の bash 呼び出し間で
+  生存しない (途中で kill された) — 2330z 教訓どおり resume-safe
+  フォアグラウンドチャンクで実行すること。

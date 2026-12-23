@@ -1,0 +1,65 @@
+members: 1260
+class hi-has-diag-winner: 211
+class hi-missed (hi=shadow -> true=diag-shared): 303
+class both-shadow: 746
+
+spread stats per class (threshold band from K2857: (5.68, 6.055)):
+  hi-has-diag-winner: n=211 spread min=-0.4611 max=6.2887  <=6.055: 198  >6.055: 13
+  hi-missed: n=303 spread min=6.5319 max=17.2601  <=6.055: 0  >6.055: 303
+  both-shadow: n=746 spread min=-0.1138 max=17.1008  <=6.055: 275  >6.055: 471
+
+threshold refinement: members of hi-has-diag-winner with spread > 5.68
+  j=539 spread=6.1560 (hi winner has the diag window)
+  j=541 spread=6.1825 (hi winner has the diag window)
+  j=542 spread=6.1958 (hi winner has the diag window)
+  j=543 spread=6.2091 (hi winner has the diag window)
+  j=545 spread=6.2356 (hi winner has the diag window)
+  j=546 spread=6.2489 (hi winner has the diag window)
+  j=547 spread=6.2622 (hi winner has the diag window)
+  j=549 spread=6.2887 (hi winner has the diag window)
+threshold refinement: members of hi-missed with spread <= 6.055
+  none
+
+classifier violations (hi-has-diag-winner XOR spread<=6.055): 288
+  j=67 hi=shadow true=diag spread=-0.1138 s*=0.2954
+  j=68 hi=shadow true=diag spread=0.8995 s*=0.2998
+  j=69 hi=shadow true=diag spread=-0.0871 s*=0.3043
+  j=70 hi=shadow true=diag spread=-0.0738 s*=0.3087
+  j=71 hi=shadow true=diag spread=-0.0605 s*=0.3132
+  j=72 hi=shadow true=diag spread=0.9528 s*=0.3176
+  j=73 hi=shadow true=diag spread=-0.0338 s*=0.3221
+  j=74 hi=shadow true=diag spread=-0.0205 s*=0.3265
+  j=75 hi=shadow true=diag spread=-0.0072 s*=0.3309
+  j=76 hi=shadow true=diag spread=1.0061 s*=0.3354
+  j=77 hi=shadow true=diag spread=0.0194 s*=0.3398
+  j=78 hi=shadow true=diag spread=0.0327 s*=0.3442
+both-shadow with spread>6.055 (span-1 missed by hi, shadow wins anyway): 471
+
+=== exception census: hi-has-diag-winner with spread > 6.055 ===
+(D5 spread criterion says span-1 should NOT survive there;
+ check whether hi's winner window is itself span-1)
+  j=533 s*=0.3588 spread=6.0763 hi-window span=1.0000
+  j=534 s*=0.3632 spread=6.0896 hi-window span=1.0000
+  j=535 s*=0.3676 spread=6.1028 hi-window span=1.0000
+  j=537 s*=0.3765 spread=6.1294 hi-window span=1.0000
+  j=538 s*=0.3809 spread=6.1427 hi-window span=1.0000
+  j=539 s*=0.3853 spread=6.1560 hi-window span=1.0000
+  j=541 s*=0.3942 spread=6.1825 hi-window span=1.0000
+  j=542 s*=0.3986 spread=6.1958 hi-window span=1.0000
+  j=543 s*=0.4030 spread=6.2091 hi-window span=1.0000
+  j=545 s*=0.4119 spread=6.2356 hi-window span=1.0000
+  j=546 s*=0.4163 spread=6.2489 hi-window span=1.0000
+  j=547 s*=0.4207 spread=6.2622 hi-window span=1.0000
+  j=549 s*=0.4296 spread=6.2887 hi-window span=1.0000
+exceptions: 13, of which hi winner window is span-1: 13
+
+CONCLUSION: the winner-level necessary condition
+(true span-1 winner absent from hi  =>  spread > 6.055) holds at
+full range (303/303, min spread 6.5319). The converse direction of
+K2857 D5 (span-1 survives => spread <= threshold) does NOT extend
+beyond the break region: at hump s* ~ 0.39-0.43 the truncated
+families contain differently-composed span-1 windows at spread up
+to 6.2887. D5 itself (stated and verified for the break region,
+s* in (0.15,0.26)) is unaffected; its canonical-composition
+assumption breaks at s* > 1/3 where the coset gap structure
+(s*, 1-3s*, s*, s*) degenerates (1-3s* < 0).
