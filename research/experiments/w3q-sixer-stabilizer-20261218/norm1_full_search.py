@@ -9,7 +9,7 @@ Result: 38 combinations, which collapse to exactly 7 distinct functions:
     1 (deg 1), chi_6 (deg 6), psi_15 (deg 15), chi_15a = -coef0 (deg 15),
     chi_20 (deg 20), chi_30 = f - pi + coef0 (deg 30), chi_81 = coef1 (deg 81).
 So no further irreducible character lies in this lattice span with
-coefficients in {-1,0,1} (K3031 found the same 7 with <=4 nonzero terms and
+coefficients in {-1,0,1} (K3034 found the same 7 with <=4 nonzero terms and
 coefficients +-1,+-2).
 
 Search is meet-in-the-middle: split 13 = 7 + 6, enumerate 3^7 x 3^6 pairs.

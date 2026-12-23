@@ -8,7 +8,7 @@ so their Frobenius-Schur indicators are nu_chi = 1.  Therefore
 The involution count is computed from the class sizes (order-2 classes):
     1 + (C2 270 + C3 45 + C16 36 + C17 540) = 892.
 
-We have identified 7 irreducible degrees in K3030/K3031:
+We have identified 7 irreducible degrees in K3030/K3034:
     1, 6, 15, 15, 20, 30, 81   (sum 168, sum of squares 8348).
 So the remaining 18 irreducible degrees (of the 25 classes) must satisfy
     sum = 892 - 168 = 724,      sum of squares = 51840 - 8348 = 43492.

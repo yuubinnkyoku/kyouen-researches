@@ -4860,7 +4860,7 @@ class Chi2VirtualDecompositionTests(unittest.TestCase):
 
 
 class AbcdCoefficientsCharactersTests(unittest.TestCase):
-    """abcd coefficients of P_C(q) give chi_15a, chi_81, chi_30 (K3031)."""
+    """abcd coefficients of P_C(q) give chi_15a, chi_81, chi_30 (K3034)."""
 
     @classmethod
     def setUpClass(cls):

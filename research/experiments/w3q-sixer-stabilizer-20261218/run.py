@@ -7602,7 +7602,7 @@ def gate_chi2_virtual_decomposition():
 
 
 def gate_abcd_coefficients_characters():
-    """abcd coefficients of P_C(q) give irreducible characters chi_15a, chi_81, chi_30 (K3031)."""
+    """abcd coefficients of P_C(q) give irreducible characters chi_15a, chi_81, chi_30 (K3034)."""
     import json
     with open(os.path.join(OUT, "abcd_coefficients_characters.json"), encoding="utf-8") as fh:
         d = json.load(fh)

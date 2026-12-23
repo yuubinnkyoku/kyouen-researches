@@ -1638,14 +1638,14 @@ uv run --locked python -m unittest test_sixer   # テスト (464 個, ~35 秒)
 
 ---
 
-## 追記 (2026-12-22, 新ゴール round 85): abcd 係数から新既約、sixers 完全分解 (K3031)
+## 追記 (2026-12-22, 新ゴール round 85): abcd 係数から新既約、sixers 完全分解 (K3034)
 
 ラウンドの記録: `research/log/2026-12-22-cubic-abcd-coefficients-characters.md`。
 
 - −abcd[0]=χ₁₅' (deg 15), abcd[1]=χ₈₁ (deg 81), f−π+abcd[0]=χ₃₀ (deg 30) — 全て norm 1 の既約。
 - **f = 1 + χ₆ + χ₁₅' + χ₂₀ + χ₃₀** (1+6+15+20+30=72) — sixers_fixed の完全分解。
 - 13 関数 span の norm-1 探索で 7 既約 (degrees [1,6,15,20,30,81])。
-- 新ゲート COEFCHAR/* 2 → **781 ゲート / 461 テスト**。K3031 追加。
+- 新ゲート COEFCHAR/* 2 → **781 ゲート / 461 テスト**。K3034 追加。
 - lead 計算 (subagent なし)。
 
 
@@ -1656,7 +1656,7 @@ uv run --locked python -m unittest test_sixer   # テスト (464 個, ~35 秒)
 ラウンドの記録: `research/log/2026-12-22-cubic-norm1-full-search.md`。
 
 - 3^13=1,594,323 通り → norm-1 ヒット 38 個 → distinct 7 関数 (degrees 1,6,15,15,20,30,81)。
-  新規既約はなし (K3031 の 7 既約で全部)。
+  新規既約はなし (K3034 の 7 既約で全部)。
 - 新ゲート NORMSRCH/* 2 → **783 ゲート / 462 テスト**。K3032 追加。
 - lead 計算 (subagent なし)。
 
@@ -1671,3 +1671,14 @@ uv run --locked python -m unittest test_sixer   # テスト (464 個, ~35 秒)
 - 既知 7 既約 Σ=168, Σ²=8348 → 残り 18 既約は Σ=724, Σ²=43492。次数表再構成は未完 (DFS 時間切れ)。
 - 新ゲート INVSUM/* 2 → **785 ゲート / 464 テスト**。K3033 追加。
 - lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-23, 新ゴール round 88): K番号衝突の解消 (K3031 → K3034)
+
+- 別レーンが K3031 (`K3031-ktpi-odd-dip-exact-windows.md`) を使用していたため、
+  我々の K3031 (abcd 係数キャラクタ) を **K3034** に再採番。
+- K3034 のファイル名/id、参照 (K3026/K3028/K3030/K3032/K3033, ログ 3 本, handover,
+  run.py/test_sixer.py/スクリプト docstring) を更新。コード・ゲート・テストの挙動は不変。
+- 再採番後: 785 ゲート / 464 テスト、知識 validation エラー 0。

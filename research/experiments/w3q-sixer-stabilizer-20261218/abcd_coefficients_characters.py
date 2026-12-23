@@ -1,4 +1,4 @@
-"""The abcd coefficients of P_C(q) give new irreducible characters; f = 1+chi6+chi15a+chi20+chi30 (K3031).
+"""The abcd coefficients of P_C(q) give new irreducible characters; f = 1+chi6+chi15a+chi20+chi30 (K3034).
 
 field_spectrum.json stores for each W(E6) class C the polynomial coefficients
     P_C(q) = q^4 + a q^3 + b q^2 + c q + d

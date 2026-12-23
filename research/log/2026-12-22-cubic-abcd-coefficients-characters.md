@@ -13,7 +13,7 @@
   - **sixers_fixed の完全分解 f = 1 + χ₆ + χ₁₅' + χ₂₀ + χ₃₀** (1+6+15+20+30=72)
   - 13 関数 span の norm-1 整数結合探索 → 7 既約 (degrees [1,6,15,20,30,81])。
   output/abcd_coefficients_characters.json (checks 8 all True)。
-- **K3031** 追加。K3026/K3028/K3030 に追記。
+- **K3034** 追加。K3026/K3028/K3030 に追記。
 
 ## 検証
 
@@ -23,4 +23,4 @@
 
 - 新規: `abcd_coefficients_characters.py`, `output/abcd_coefficients_characters.json`, `output/abcd_coefficients_characters.log`
 - 更新: `run.py`, `test_sixer.py`, K3026, K3028, K3030
-- 知識: `K3031`
+- 知識: `K3034`

@@ -8,7 +8,7 @@
   892 (=1+270+45+36+540) を計算; 全キャラクタ有理 (実) なので Σd = 892, Σd² = 51840。
   既知 7 既約の Σ=168, Σ²=8348 を差し引き、残り 18 既約は Σ=724, Σ²=43492。
 - 次数表の再構成 (|W| の約数のみの DFS) は時間内に終わらず → 制約のみ記録。
-- **K3033** 追加。K3031 に追記。
+- **K3033** 追加。K3034 に追記。
 
 ## 検証
 
@@ -17,5 +17,5 @@
 ## ファイル
 
 - 新規: `involution_degree_constraint.py`, `output/involution_degree_constraint.json`, `output/involution_degree_constraint.log`
-- 更新: `run.py`, `test_sixer.py`, K3031
+- 更新: `run.py`, `test_sixer.py`, K3034
 - 知識: `K3033`

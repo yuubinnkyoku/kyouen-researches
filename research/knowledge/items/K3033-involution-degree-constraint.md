@@ -9,7 +9,7 @@ aliases:
 - "remaining 18 irreducible degrees: sum 724, sum of squares 43492"
 relations:
 - type: extends
-  target: K3031
+  target: K3034
   note: "既知 7 既約 (1,6,15,15,20,30,81) の次数和/平方和を involution 数と |W| の制約に接続"
 - type: related
   target: K3012
@@ -41,7 +41,7 @@ W(E6) の全既約キャラクタは有理 (K3010/K3012) → 実 → Frobenius�
 
 - order 2 のクラス: C2 (size 270), C3 (45), C16 (36), C17 (540)。
   **involution 数 = 1 + 270 + 45 + 36 + 540 = 892**。
-- 既知 7 既約 (K3030, K3031): 1, 6, 15, 15, 20, 30, 81 → **Σ = 168, Σ² = 8348**。
+- 既知 7 既約 (K3030, K3034): 1, 6, 15, 15, 20, 30, 81 → **Σ = 168, Σ² = 8348**。
 - **残り 18 既約** (25 類のうち) の次数は
   **Σ = 892 − 168 = 724, Σ² = 51840 − 8348 = 43492** を満たす。
 - checks 8 個 all True。
