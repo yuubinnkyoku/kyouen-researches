@@ -1,0 +1,29 @@
+sigma_extension_check.py — closed-form behaviour outside s* in (0,1/4)
+sigma = dist(s, Z) = min(frac(s), 1 - frac(s)); floor = 2.3e-16 + 2^-64/ratio
+
+P1 sigma-form minTT = 2 sin(4 sigma phi), all 604 records:
+  PASS (dev <= floor): 583   FAIL: 21
+  max dev among PASS: 2.052e-13; PASS records with sigma > 1/4: 0
+  (all FAIL records have sigma in (1/4, 1/2]: second-smallest |x|
+   migrates to rung half-n*+-1; the k-family rung k-2n* is beaten)
+
+P2 Theorem-A Wdiag value formula on the 40 out-of-range records:
+  max rel dev = 1.732e-16  (i.e. the mu-formula holds verbatim;
+   W depends only on mu, and the coset-residue formula is algebraic
+   in u = s*/4 — the winner WINDOW may differ but the value survives)
+
+P3 s<0 records (710x226 j=1..8), sigma = 1 - s* = |s|:
+     t |     k | sigma    | minTT rec    | minTT sigma-model
+   226 |   710 | 0.002287 | 8.094292e-05 | 8.094292e-05
+   452 |  1420 | 0.001098 | 1.943562e-05 | 1.943562e-05
+   678 |  2130 | 0.000682 | 8.045258e-06 | 8.045258e-06
+   904 |  2840 | 0.000459 | 4.058623e-06 | 4.058623e-06
+  1130 |  3550 | 0.000313 | 2.213379e-06 | 2.213379e-06
+  1356 |  4260 | 0.000205 | 1.211024e-06 | 1.211024e-06
+  1582 |  4970 | 0.000120 | 6.066354e-07 | 6.066354e-07
+  1808 |  5680 | 0.000048 | 2.143639e-07 | 2.143639e-07
+
+Reading: the minTT lemma extends sigma-symmetrically to sigma <= 1/4
+(572 in-range+s<0 records PASS at the rf floor, 8/8 s<0 exact);
+sigma in (1/4, 1/2] is a genuinely different regime (FAIL, as predicted
+by the rung analysis). The Wdiag value formula needs no extension at all.

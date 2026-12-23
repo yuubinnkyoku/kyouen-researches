@@ -1,0 +1,120 @@
+bprime_audit.py — Theorem B/B' expansion audit (session 0853z)
+model: bprime_model.py (float evaluation of PROVED closed forms)
+
+=== A3: band-0 c/C2 table reproduction (0652z note section 6) ===
+kappa | mu0 (model)      | mu0 (note expr) | mu1 mod | mu1 note | c1 model - c1 note   | C2 model - C2 note
+    0 | 0.190640783230885 | 1/2 - 7*sqrt2/32 |  -1.75  |  -1.75 | 2.776e-17 - 2.776e-17 | -0.06928357 vs -0.06928
+    2 | 0.059359216769115 | 7*sqrt2/32 - 1/4 |  +1.75  |  +1.75 | 2.776e-17 - 2.776e-17 | -0.00299231 vs -0.00299
+    4 | 0.044194173824159 | sqrt2/32        |  +0.25  |  +0.25 | 1.041e-17 - 1.041e-17 | -0.01404086 vs -0.01404
+    6 | 0.029029130879204 | 1/4 - 5*sqrt2/32 |  -1.25  |  -1.25 | 8.674e-18 - 8.674e-18 | -0.01956513 vs -0.01957
+A3: PASS (4/4 rows exact)
+
+=== A1/A2: exact-root audit of the B/B' expansions ===
+A1: residual r_n(t) = (s*_n(t) - sqrt2/8 - c1*phi)/phi^2 -> C2 + O(phi).
+     t | n | kappa | s*_n(t)       | r/phi^2      | C2 closed    | (r-C2)/phi  [should -> C3, i.e. bounded]
+     21 |0 |     4 | 0.177488371059 |   -0.0140 |   -0.0140 |    -0.000
+     21 |1 |     6 | 0.180767773904 |   +1.4344 |   +1.4002 |    +0.718
+     21 |2 |     0 | 0.191240814341 |   +6.0599 |   +5.6428 |    +8.766
+     21 |3 |     2 | 0.211137595572 |  +14.8477 |  +12.7139 |   +44.844
+     21 |4 |     4 | 0.245613461663 |  +30.0745 |  +22.6134 |  +156.802
+     50 |0 |     6 | 0.176974187749 |   -0.0194 |   -0.0196 |    +0.010
+     50 |1 |     0 | 0.177536921898 |   +1.3878 |   +1.3946 |    -0.341
+     50 |2 |     2 | 0.179243123414 |   +5.6545 |   +5.6373 |    +0.860
+     50 |3 |     4 | 0.182148211893 |  +12.9191 |  +12.7084 |   +10.540
+     50 |4 |     6 | 0.186349507709 |  +23.4252 |  +22.6079 |   +40.872
+     50 |5 |     0 | 0.191994461941 |  +37.5413 |  +35.3358 |  +110.292
+     50 |6 |     2 | 0.199293983762 |  +55.7950 |  +50.8921 |  +245.176
+    100 |0 |     4 | 0.176931535994 |   -0.0140 |   -0.0140 |    -0.000
+    100 |1 |     6 | 0.177073293851 |   +1.4036 |   +1.4002 |    +0.346
+    100 |2 |     0 | 0.177499705591 |   +5.6680 |   +5.6428 |    +2.522
+    100 |3 |     2 | 0.178214208100 |  +12.8135 |  +12.7139 |    +9.966
+    100 |4 |     4 | 0.179222604913 |  +22.8982 |  +22.6134 |   +28.481
+    100 |5 |     6 | 0.180533182237 |  +36.0048 |  +35.3413 |   +66.355
+    100 |6 |     0 | 0.182156877408 |  +52.2429 |  +50.8976 |  +134.525
+    300 |0 |     0 | 0.177000599287 |   -0.0691 |   -0.0693 |    +0.063
+    300 |1 |     2 | 0.177016301407 |   +1.3441 |   +1.3449 |    -0.241
+    300 |2 |     4 | 0.177063421691 |   +5.5850 |   +5.5876 |    -0.776
+    300 |3 |     6 | 0.177142001951 |  +12.6573 |  +12.6586 |    -0.414
+    300 |4 |     0 | 0.177252111973 |  +22.5672 |  +22.5581 |    +2.730
+    300 |5 |     2 | 0.177393849667 |  +35.3237 |  +35.2861 |   +11.300
+    300 |6 |     4 | 0.177567341284 |  +50.9381 |  +50.8424 |   +28.703
+1000000 |0 |     2 | 0.176776716283 |   -0.0030 |   -0.0030 |   -24.330
+1000000 |1 |     4 | 0.176776716285 |   +1.4112 |   +1.4112 |   +19.708
+1000000 |2 |     6 | 0.176776716289 |   +5.6538 |   +5.6539 |   -14.713
+1000000 |3 |     0 | 0.176776716296 |  +12.7249 |  +12.7249 |   -16.570
+1000000 |4 |     2 | 0.176776716306 |  +22.6244 |  +22.6244 |   +14.137
+1000000 |5 |     4 | 0.176776716319 |  +35.3524 |  +35.3523 |   +21.897
+1000000 |6 |     6 | 0.176776716334 |  +50.9087 |  +50.9087 |    +6.710
+A1: max |(r - C2)/phi| per (kappa, nmod4, hi-band) over the grid:
+     kappa=0 nmod4=0 hi=0: max|r-C2|/phi = 41.200
+     kappa=0 nmod4=0 hi=1: max|r-C2|/phi = 105.583
+     kappa=0 nmod4=1 hi=0: max|r-C2|/phi = 27.848
+     kappa=0 nmod4=1 hi=1: max|r-C2|/phi = 291.226
+     kappa=0 nmod4=2 hi=0: max|r-C2|/phi = 9.492
+     kappa=0 nmod4=2 hi=1: max|r-C2|/phi = 463.912
+     kappa=0 nmod4=3 hi=0: max|r-C2|/phi = 46.616
+     kappa=2 nmod4=0 hi=0: max|r-C2|/phi = 24.330
+     kappa=2 nmod4=0 hi=1: max|r-C2|/phi = 137.861
+     kappa=2 nmod4=1 hi=0: max|r-C2|/phi = 30.481
+     kappa=2 nmod4=1 hi=1: max|r-C2|/phi = 222.642
+     kappa=2 nmod4=2 hi=0: max|r-C2|/phi = 30.854
+     kappa=2 nmod4=2 hi=1: max|r-C2|/phi = 510.917
+     kappa=2 nmod4=3 hi=0: max|r-C2|/phi = 44.844
+     kappa=4 nmod4=0 hi=0: max|r-C2|/phi = 4.022
+     kappa=4 nmod4=0 hi=1: max|r-C2|/phi = 156.802
+     kappa=4 nmod4=1 hi=0: max|r-C2|/phi = 31.510
+     kappa=4 nmod4=1 hi=1: max|r-C2|/phi = 305.451
+     kappa=4 nmod4=2 hi=0: max|r-C2|/phi = 24.147
+     kappa=4 nmod4=2 hi=1: max|r-C2|/phi = 443.270
+     kappa=4 nmod4=3 hi=0: max|r-C2|/phi = 36.392
+     kappa=6 nmod4=0 hi=0: max|r-C2|/phi = 28.952
+     kappa=6 nmod4=0 hi=1: max|r-C2|/phi = 145.709
+     kappa=6 nmod4=1 hi=0: max|r-C2|/phi = 13.912
+     kappa=6 nmod4=1 hi=1: max|r-C2|/phi = 260.949
+     kappa=6 nmod4=2 hi=0: max|r-C2|/phi = 14.713
+     kappa=6 nmod4=2 hi=1: max|r-C2|/phi = 530.957
+     kappa=6 nmod4=3 hi=0: max|r-C2|/phi = 30.160
+
+A2: same-mod-4 pair root differences (kappa and mu0 cancel exactly):
+     (s*_{n+4} - s*_n)/phi^2 -> sqrt2*((n+4)^2 - n^2):
+     t | pair | (diff)/phi^2  | target       | rel dev
+     21 | (0,4) |  +30.0886 |  +22.6274 | 3.297e-01
+     50 | (0,4) |  +23.4445 |  +22.6274 | 3.611e-02
+     50 | (1,5) |  +36.1535 |  +33.9411 | 6.518e-02
+     50 | (2,6) |  +50.1405 |  +45.2548 | 1.080e-01
+    100 | (0,4) |  +22.9122 |  +22.6274 | 1.259e-02
+    100 | (1,5) |  +34.6012 |  +33.9411 | 1.945e-02
+    100 | (2,6) |  +46.5748 |  +45.2548 | 2.917e-02
+    300 | (0,4) |  +22.6363 |  +22.6274 | 3.930e-04
+    300 | (1,5) |  +33.9796 |  +33.9411 | 1.133e-03
+    300 | (2,6) |  +45.3531 |  +45.2548 | 2.171e-03
+1000000 | (0,4) |  +22.6275 |  +22.6274 | 1.700e-06
+1000000 | (1,5) |  +33.9411 |  +33.9411 | 6.450e-08
+1000000 | (2,6) |  +45.2549 |  +45.2548 | 4.734e-07
+     pair (0,4): max rel dev over grid = 3.297e-01 (O(phi^3)-consistent)
+     pair (1,5): max rel dev over grid = 3.443e-01 (O(phi^3)-consistent)
+     pair (2,6): max rel dev over grid = 3.716e-01 (O(phi^3)-consistent)
+
+=== E: equidistribution arithmetic for O(phi^2)-scale tests ===
+
+Window-width sums  E = sum_t w(t)  (expected number of rays whose
+s*(t) lands in a window of width w(t); equidistribution heuristic,
+s*(t) = frac(-rho(t)) is a rotation orbit with step 2 - pi/2).
+
+  C2 test: |s* - b_0(t)| < phi^2 (resume item (a))     sum[13,2e5] = 0.1597   sum[21,2e5] = 0.0975
+  C2 test to +-50%: |s* - b_0| < 0.5*|C2|*phi^2        sum[13,2e5] = 0.0011   sum[21,2e5] = 0.0007
+  n^2 mismatch window pair (0,4): 16*sqrt2*phi^2       sum[13,2e5] = 1.8066   sum[21,2e5] = 1.1029
+  n^2 mismatch window pair (1,5): 24*sqrt2*phi^2       sum[13,2e5] = 2.7098   sum[21,2e5] = 1.6543
+  n^2 mismatch window pair (2,6): 32*sqrt2*phi^2       sum[13,2e5] = 3.6131   sum[21,2e5] = 2.2057
+  b_0 transition O(phi) scale: |s* - b_0| < phi (feasible) sum[13,2e5] = 19.3580   sum[21,2e5] = 18.3703
+
+Reading: the C2-scale sums CONVERGE (sum 1/t^2 < 0.09 beyond t=13):
+the expected number of usable rays over ALL t is < 0.2, and any such
+ray sits at small t where the O(phi^3) remainder pollutes the test.
+=> Theorem B's C2 (and any O(phi^2) coefficient) is verifiable only
+   through the closed-form proof, not by hunting rays. The n^2 mismatch
+   windows have O(1) expected rays concentrated at small t, which is
+   exactly where mismatch_scan.py hunts. The O(phi)-scale test (last
+   row, sum ~ 2*ln) is the only one that grows with the scan bound,
+   consistent with 0520z/0652z bracket practice.
+

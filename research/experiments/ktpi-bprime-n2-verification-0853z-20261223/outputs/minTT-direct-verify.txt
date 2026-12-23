@@ -1,0 +1,18 @@
+minTT_direct_verify.py — exact-integer Lemma B verification,
+tiny-s* 710x226 j=9..12 (n=0, second-smallest rung r2 = k)
+
+  j |     t |     k | 2|B|/N^k exact (40-digit)      | rf == published | model == exact (17 digits)
+  9 |  2034 |  6390 | 0.0000000545762133396... | True | True
+    published=5.45762133396122257e-08  rf(2|B|,N^k)=5.45762133396122257e-08  model=5.45762133396158917e-08
+ 10 |  2260 |  7100 | 0.0000002469474938942... | True | True
+    published=2.46947493894240141e-07  rf(2|B|,N^k)=2.46947493894240141e-07  model=2.46947493894290804e-07
+ 11 |  2486 |  7810 | 0.0000003892804925508... | True | True
+    published=3.89280492550843089e-07  rf(2|B|,N^k)=3.89280492550843089e-07  model=3.89280492550893805e-07
+ 12 |  2712 |  8520 | 0.0000004975364147270... | True | True
+    published=4.97536414727055027e-07  rf(2|B|,N^k)=4.97536414727055027e-07  model=4.97536414727059792e-07
+
+PASS 4/4: the published minTT_over_m equals rf(2|Im((t-i)^(2k)|, N^k)
+bit-for-bit, and the precise-s* model 2 sin(4 s* phi) equals the exact
+ratio 2|sin(2k phi)| to all printed digits. Lemma B is EXACT here;
+the 0853z max rel dev 2.052e-13 (t=2260) is entirely the rf quantizer
+floor 2^-64/ratio = 2.195e-13 of the published float.

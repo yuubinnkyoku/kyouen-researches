@@ -1,0 +1,34 @@
+tiny_s_recalc.py — precise-s* re-verification of the 604-record corpus
+fixed point: 10^60; pi via Machin; atan by series; s = k/2 - rho exact
+records loaded: 604
+
+in-range records (s* in (0,1/4), t >= 13, s >= 0): 564
+excluded: {'s<0': 8, 's*>=1/4': 29, 't<13': 3}
+
+P3' Lemma B  minTT = 2 sin(4 s* phi):
+  max rel dev with recorded s (0652z conditions): 7.895e-09
+  max rel dev with precise s*:                   2.052e-13
+P1' Theorem A Wdiag = 2 sin(phi) sin(pi/4 + 2 phi mu):
+  max rel dev with recorded s:                   2.177e-15
+  max rel dev with precise s*:                   1.555e-15
+verdict, band-0 records only (FAIL-cand iff Wdiag >= minTT): 125/125 match
+
+P4 published-float floor analysis. The published minTT_over_m is
+   rf(a,b) = (a<<64)//b / 2^64: relative error <= 2^-64/ratio (floor),
+   plus float64 rounding (<= ~2 ulp = 2.3e-16) on both sides. If the
+   model is exact, every record must satisfy
+   rel dev <= 2.3e-16 + 2^-64/ratio:
+  minTT: max rel dev = 2.052e-13, bound-exceeded records: 0
+  minTT: max (dev - 2.3e-16)*ratio = 5.063e-20 (bound 2^-64 = 5.421e-20)
+  (tiny-s* records sit at the rf floor: recorded <= model, i.e.
+   floor quantization, verified; large-ratio records sit at ~2 ulp
+   float rounding, e.g. t=816 dev 1.9e-16)
+  Wdiag: max rel dev = 1.555e-15 (ABOVE the floor: genuine closed-form
+        residual of Theorem A, improved from 2.177e-15 with recorded s)
+
+tiny-s* 710x226 records (the 0652z 'explained exclusion'):
+     t |     k | s* recorded   | s* precise    | minTT rec    | minTT model  | rel dev   | rf bound 2^-64/ratio
+  2034 |  6390 | 1.387600e-05 | 1.387600e-05 | 5.457621e-08 | 5.457621e-08 | 6.717e-14 | 9.933e-13
+  2260 |  7100 | 6.976267e-05 | 6.976267e-05 | 2.469475e-07 | 2.469475e-07 | 2.052e-13 | 2.195e-13
+  2486 |  7810 | 1.209689e-04 | 1.209689e-04 | 3.892805e-07 | 3.892805e-07 | 1.303e-13 | 1.393e-13
+  2712 |  8520 | 1.686649e-04 | 1.686649e-04 | 4.975364e-07 | 4.975364e-07 | 9.576e-15 | 1.090e-13
