@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (706 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (400 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (712 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (404 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1211,3 +1211,22 @@ uv run --locked python -m unittest test_sixer   # テスト (400 個, ~35 秒)
   subagent verifyf2305843009213693952: 71 チェック全通過 (W(E6) g⁶¹・g⁶², closure, 62 体タワー)。
   新ゲート 4 個 + VERIFYF2305843009213693952 2 = 6 → **706 ゲート / 400 テスト**。K3001 追加。
 - 残る問い: bounds 改善、F9223372036854775808 以降、他クラスの Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 53): F2 → F9223372036854775808 と F18446744073709551616 (K3002); **64 体タワー完成** (K2977)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-f9223372036854775808-f18446744073709551616-base-change.md`。
+
+- **F9223372036854775808** = F_{2^63} (F8・F128・F512・F2097152 を含む): g⁶³ → **11 Frob 類** (新分割,
+  F512 と同分割 = F512 group に追加); 直線 {0:2,1:9,2:2,3:11,5:2,7:2,15:4,27:4};
+  27 直線 [66912,67195,70193,72226]; closure 30 → **11 ≤ N ≤ 30**。
+- **F18446744073709551616** = F_{2^64} (F4・F16・F256・F65536・F4294967296 を含む): g⁶⁴ →
+  **6 Frob 類 = F4294967296 (=F256 group) と同じ分割** (F256 group に追加);
+  直線 {0:12,2:4,9:9,27:11}; 27 直線 11 軌道; closure 22 → **6 ≤ N ≤ 22**。
+- 新規: `f9223372036854775808_f18446744073709551616_census.py`; 出力 `output/f9223372036854775808_base_change_geometry.json`,
+  `output/f18446744073709551616_base_change_geometry.json` (+log), `output/verify_f9223372036854775808_f18446744073709551616_geometry.json`。
+  subagent verifyf9223372036854775808: 102 チェック全通過 (W(E6) g⁶³・g⁶⁴, closure 30/22, 64 体タワー)。
+  新ゲート 4 個 + VERIFYF9223372036854775808 2 = 6 → **712 ゲート / 404 テスト**。K3002 追加。**64 体タワー完成**。
+- 残る問い: bounds 改善、他クラスの Aut、twist。
