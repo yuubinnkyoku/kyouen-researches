@@ -6877,6 +6877,72 @@ def gate_verify_tower_refinement_poset():
     return {"n_checks": 49, "n_covers": 46, "n_pairs": 180}
 
 
+def gate_gcd_invariants_table():
+    """Invariants by gcd(d,360) type: blocks, n27, |Aut_F(66880)| (K3006)."""
+    import json
+    with open(os.path.join(OUT, "gcd_invariants_table.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    by_g = {r["gcd_type"]: r for r in d["rows"]}
+    gate("GCDINV/24_type_invariants_nblocks_n27_aut_classification",
+         d["n_types"] == 24 and len(by_g) == 24
+         and d["n_even_types"] == 18 and d["n_odd_types"] == 6
+         and d["odd_gcd_types"] == [1, 3, 5, 9, 15, 45]
+         and d["aut_even"] == 25920 and d["aut_odd"] == 720
+         and ch["18_even_gcd_types_25920"] is True
+         and ch["6_odd_gcd_types_720"] is True
+         and ch["parity_d_equals_parity_gcd_d_360"] is True
+         and ch["n_blocks_match_refinement_poset_24_types"] is True
+         and all(ch.values()),
+         [d["n_even_types"], d["n_odd_types"], d["odd_gcd_types"]])
+    spot = {1: (18, 0, 720), 2: (10, 2, 25920), 3: (12, 2, 720),
+            4: (7, 5, 25920), 6: (6, 15, 25920), 9: (11, 4, 720),
+            72: (2, 32, 25920), 90: (4, 21, 25920), 120: (2, 34, 25920),
+            180: (2, 30, 25920), 360: (1, 36, 25920)}
+    spot_ok = all((by_g[g]["n_blocks"], by_g[g]["n27_C1_block_size"],
+                   by_g[g]["aut_66880"]) == v for g, v in spot.items())
+    gate("GCDINV/n27_and_aut_consistent_with_tower_and_anchors",
+         spot_ok
+         and ch["n27_matches_64_field_tower"] is True
+         and ch["n27_matches_missing_five_fields"] is True
+         and ch["aut_matches_six_computed_anchors"] is True
+         and ch["tower_aut_matches_classification"] is True,
+         [[g, by_g[g]["n27_C1_block_size"], by_g[g]["aut_66880"]]
+          for g in (1, 2, 3, 72, 360)])
+    return {"n_types": 24, "n_even": 18, "n_odd": 6}
+
+
+def gate_verify_gcd_invariants_table():
+    """Independent consistency verification of the gcd-type invariants table (verify_gcd_invariants_table.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_gcd_invariants_table.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("VERIFYGCDINV/agrees_all_36_checks_pass",
+         d["all_checks_pass"] is True and d["verdict"] == "agree"
+         and d["n_checks"] == 36
+         and isinstance(ch, dict) and len(ch) == 36
+         and all(v is True for v in ch.values()),
+         [d["n_checks"], d["verdict"]])
+    gate("VERIFYGCDINV/nblocks_n27_aut_and_proof_premises_confirmed",
+         ch["table_n_blocks_matches_refinement_and_recomputed_24"] is True
+         and ch["table_n27_matches_C1_block_24"] is True
+         and ch["table_aut_matches_parity_rule_all_24"] is True
+         and ch["table_odd_gcd_types_exact"] is True
+         and ch["tower_summary_64_n27_matches_table_and_recomputed"] is True
+         and ch["gcd_missing_five_n27_match_table_and_recomputed"] is True
+         and ch["aut_geom_subset_PGL4_F4_premise"] is True
+         and ch["aut_geom_order_25920_premises"] is True
+         and ch["aut_geom_F2_rational_elements_exactly_720_premise"] is True
+         and ch["odd_d_F4_intersection_F2_argument"] is True
+         and ch["parity_d_equals_parity_gcd_d_360"] is True,
+         [ch["table_n_blocks_matches_refinement_and_recomputed_24"],
+          ch["table_n27_matches_C1_block_24"],
+          ch["table_aut_matches_parity_rule_all_24"]])
+    return {"n_checks": 36, "verdict": "agree"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7562,6 +7628,8 @@ def main():
     verifymissingtypes_out = gate_verify_gcd_missing_types()
     refinement_poset_out = gate_tower_refinement_poset()
     verifyrefinement_out = gate_verify_tower_refinement_poset()
+    gcd_invariants_out = gate_gcd_invariants_table()
+    verifygcdinvariants_out = gate_verify_gcd_invariants_table()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -7794,6 +7862,8 @@ def main():
         "verify_gcd_missing_types": verifymissingtypes_out,
         "tower_refinement_poset": refinement_poset_out,
         "verify_tower_refinement_poset": verifyrefinement_out,
+        "gcd_invariants_table": gcd_invariants_out,
+        "verify_gcd_invariants_table": verifygcdinvariants_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (724 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (410 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (728 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (412 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1276,4 +1276,20 @@ uv run --locked python -m unittest test_sixer   # テスト (410 個, ~35 秒)
 - poset は 360 = 2³·3²·5 の約数束に同型: 階数 Ω(d)、階層 1,3,5,6,5,3,1、
   **被覆 46 本** (比 2,3,5)、最細 d=1 (18 ブロック)、最粗 d=360 (1 ブロック)。
 - 新ゲート REFINEMENT/* 2 → **722 ゲート / 410 テスト**。K3005 追加。
+- 残る問い: 他クラスの Aut、twist/descent、bounds 改善。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 57): gcd 型不変量表と Aut の全 d への拡張 (K3006)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-gcd-invariants-aut-all-d.md`。
+
+- `gcd_invariants_table.py` → `output/gcd_invariants_table.json`: 24 gcd 型ごとの
+  n_blocks, **n27 (= C1 ブロックサイズ)**, **|Aut_F(66880)|** の表。
+  n27 列は 64 体タワーの n_27_line_orbits 全行 + K3004 の 5 体と一致。
+- **Aut の全 d≥1 拡張**: |Aut_{F_{2^d}}(66880)| = 25920 (d 偶数) / 720 (d 奇数)。
+  2|gcd(d,360) ⇔ 2|d → 18 型→25920, 6 型 (gcd=1,3,5,9,15,45)→720。
+  d=72,90,120,180,360 の Aut も 25920。
+- 新ゲート GCDINV/* 2 → **726 ゲート / 412 テスト**。K3006 追加。
 - 残る問い: 他クラスの Aut、twist/descent、bounds 改善。

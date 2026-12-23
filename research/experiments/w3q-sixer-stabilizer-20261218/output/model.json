@@ -10133,10 +10133,79 @@
    ],
    "gate": "VERIFYREFINEMENT/576_pairs_180_refinement_46_covers_independent",
    "ok": true
+  },
+  {
+   "detail": [
+    18,
+    6,
+    [
+     1,
+     3,
+     5,
+     9,
+     15,
+     45
+    ]
+   ],
+   "gate": "GCDINV/24_type_invariants_nblocks_n27_aut_classification",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     0,
+     720
+    ],
+    [
+     2,
+     2,
+     25920
+    ],
+    [
+     3,
+     2,
+     720
+    ],
+    [
+     72,
+     32,
+     25920
+    ],
+    [
+     360,
+     36,
+     25920
+    ]
+   ],
+   "gate": "GCDINV/n27_and_aut_consistent_with_tower_and_anchors",
+   "ok": true
+  },
+  {
+   "detail": [
+    36,
+    "agree"
+   ],
+   "gate": "VERIFYGCDINV/agrees_all_36_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true,
+    true
+   ],
+   "gate": "VERIFYGCDINV/nblocks_n27_aut_and_proof_premises_confirmed",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 724,
+ "gates_total": 728,
+ "gcd_invariants_table": {
+  "n_even": 18,
+  "n_odd": 6,
+  "n_types": 24
+ },
  "gcd_missing_types": {
   "bounds": [
    [
@@ -12944,6 +13013,10 @@
   "n_checks": 102,
   "n_f18446744073709551616": 6,
   "n_f9223372036854775808": 11
+ },
+ "verify_gcd_invariants_table": {
+  "n_checks": 36,
+  "verdict": "agree"
  },
  "verify_gcd_missing_types": {
   "n_checks": 5,

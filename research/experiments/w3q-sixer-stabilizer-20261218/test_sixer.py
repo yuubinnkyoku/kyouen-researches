@@ -4221,6 +4221,36 @@ class RefinementPosetTests(unittest.TestCase):
         self.assertEqual(d["rank_by_d"]["360"], 6)
 
 
+class GcdInvariantsTests(unittest.TestCase):
+    """Invariants by gcd(d,360) type: blocks, n27, |Aut| (K3006)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gcd_invariants_table.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_classification(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_types"], 24)
+        self.assertEqual(d["n_even_types"], 18)
+        self.assertEqual(d["n_odd_types"], 6)
+        self.assertEqual(d["odd_gcd_types"], [1, 3, 5, 9, 15, 45])
+
+    def test_rows(self):
+        by_g = {r["gcd_type"]: r for r in self.d["rows"]}
+        self.assertEqual(by_g[1]["n_blocks"], 18)
+        self.assertEqual(by_g[1]["n27_C1_block_size"], 0)
+        self.assertEqual(by_g[1]["aut_66880"], 720)
+        self.assertEqual(by_g[2]["n_blocks"], 10)
+        self.assertEqual(by_g[2]["n27_C1_block_size"], 2)
+        self.assertEqual(by_g[2]["aut_66880"], 25920)
+        self.assertEqual(by_g[72]["n27_C1_block_size"], 32)
+        self.assertEqual(by_g[360]["n_blocks"], 1)
+        self.assertEqual(by_g[360]["n27_C1_block_size"], 36)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
