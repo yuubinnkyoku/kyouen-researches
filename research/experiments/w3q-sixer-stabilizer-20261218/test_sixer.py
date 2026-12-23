@@ -6123,6 +6123,39 @@ class CharTableSnfTests(unittest.TestCase):
         self.assertTrue(d["checks"]["largest_invariant_is_W"])
 
 
+class PermutationCharacterGramTests(unittest.TestCase):
+    """Discriminant 37 of the permutation-character lattice (K3096)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "permutation_character_gram.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_snf_and_discriminant(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["snf"], [1] * 6 + [37])
+        self.assertEqual(d["rank"], 7)
+        self.assertEqual(d["trace"], 124)
+        self.assertTrue(d["checks"]["weighted_gram_equals_mTm"])
+
+    def test_bases(self):
+        d = self.d
+        self.assertEqual(d["basis_gram_det"], 37)
+        self.assertEqual(d["num_bases"], 10)
+        self.assertEqual(d["num_7col_subsets"], 120)
+        self.assertTrue(d["checks"]["10_bases_110_dependent"])
+
+    def test_minors(self):
+        d = self.d
+        self.assertEqual(d["minor_counter"], {"-1": 172, "1": 198})
+        self.assertEqual(d["sum_squares_minors"], 370)
+        self.assertEqual(d["principal_minor_sum"], 370)
+        self.assertTrue(d["checks"]["all_minors_pm1_370"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

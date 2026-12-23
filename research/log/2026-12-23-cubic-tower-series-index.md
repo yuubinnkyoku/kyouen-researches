@@ -376,3 +376,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `CHTSNF/*` (3) → **872 ゲート 0 失敗 / 549 テスト OK**。
 詳細ログ `2026-12-24-character-table-snf.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 22 / 丸 364–366): permutation-character lattice の discriminant 37
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3096](../knowledge/items/K3096-permutation-character-lattice-discriminant-37.md) | computation | computed | **discriminant 37**: H=mᵀm rank7 SNF [1⁶,37]; 10 自然集合の character lattice; basis det37; 370 minors ±1 sum squares370; 37∤|W| |
+
+新ゲート `PCGRAM/*` (3) → **875 ゲート 0 失敗 / 552 テスト OK**。
+詳細ログ `2026-12-24-permutation-character-lattice-discriminant-37.md`。

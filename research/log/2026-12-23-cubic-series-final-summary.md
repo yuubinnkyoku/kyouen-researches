@@ -408,3 +408,14 @@ trace モーメントの文献照合、twist/H¹。
   最大 invariant = |W(E6)|=51840。p-divisible 数 = K3091 の nullity (19,13,2,0)。
   transpose も同じ SNF。
 - 検証: **872 ゲート 0 失敗 / 549 テスト OK**; K3095 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 22 / 丸 364–366): permutation-character lattice の discriminant 37
+
+詳細: `research/log/2026-12-24-permutation-character-lattice-discriminant-37.md`。
+
+- K3096: H=mᵀm (10 π_S の character inner product Gram) は rank7, **SNF [1⁶,37]**,
+  discriminant **37** (37∤|W(E6)|); basis Gram det37; C(10,7)=120 中 10 bases・
+  110 dependent; 7×7 minors 370個 ±1, 二乗和 370=10·37; trace124。
+- 検証: **875 ゲート 0 失敗 / 552 テスト OK**; K3096 validation エラー 0。

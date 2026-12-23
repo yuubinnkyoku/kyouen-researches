@@ -12748,10 +12748,46 @@
    ],
    "gate": "CHTSNF/snf_expected_largest_W_transpose_same",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     37
+    ],
+    7,
+    124
+   ],
+   "gate": "PCGRAM/snf_1_6_37_rank7_trace124_discriminant_37",
+   "ok": true
+  },
+  {
+   "detail": [
+    37,
+    10
+   ],
+   "gate": "PCGRAM/basis_gram_det_37_10_bases_110_dependent",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "-1": 172,
+     "1": 198
+    },
+    370
+   ],
+   "gate": "PCGRAM/370_minors_pm1_sum_squares_370_principal_sum_370",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 872,
+ "gates_total": 875,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14944,6 +14980,20 @@
    "trace": 7
   }
  ],
+ "permutation_character_gram": {
+  "bases": 10,
+  "discriminant": 37,
+  "minors": 370,
+  "snf": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   37
+  ]
+ },
  "q11_eighth_sample": {
   "combined8_N": 2694,
   "combined8_p_chi2": 0.3613,

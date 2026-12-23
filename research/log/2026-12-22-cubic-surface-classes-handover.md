@@ -2143,3 +2143,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート CHTSNF/* 3 → **872 ゲート / 549 テスト** (0 failed, OK)。
 - 残り: SNF の表現論的意味, C12/C13 の理由, torsion W-加群解釈, Hecke 代数,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 22 / 丸 364–366): permutation-character lattice の discriminant 37
+
+詳細ログ: `research/log/2026-12-24-permutation-character-lattice-discriminant-37.md`。
+
+- K3096: 10 π_S の character inner product Gram H=mᵀm は rank7, SNF [1⁶,37],
+  discriminant 37 (37∤|W(E6)|); basis Gram det37; 7-column subsets 120中
+  10 bases・110 dependent; m の 7×7 minors 370個 ±1, 二乗和370=10·37;
+  trace124。
+- 新ゲート PCGRAM/* 3 → **875 ゲート / 552 テスト** (0 failed, OK)。
+- 残り: 37 の起源, C12/C13 の理由, torsion W-加群解釈, Hecke 代数, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

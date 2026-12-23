@@ -8915,6 +8915,38 @@ def gate_character_table_snf():
     return {"invariants": exp, "det": "2^41*3^19*5^2", "largest": 51840}
 
 
+def gate_permutation_character_gram():
+    """Discriminant 37 of the permutation-character lattice (K3096)."""
+    import json
+    with open(os.path.join(OUT, "permutation_character_gram.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("PCGRAM/snf_1_6_37_rank7_trace124_discriminant_37",
+         all(ch.values()) and d["snf"] == [1] * 6 + [37]
+         and d["rank"] == 7 and d["trace"] == 124
+         and ch["weighted_gram_equals_mTm"] and ch["37_does_not_divide_W"]
+         and ch["snf_1_6_37"] and ch["rank_7_trace_124"],
+         [d["snf"], d["rank"], d["trace"]])
+    gate("PCGRAM/basis_gram_det_37_10_bases_110_dependent",
+         d["basis_gram_det"] == 37
+         and d["basis_columns"] == ["lines27", "ds36", "tri45", "sixers72",
+                                    "int135", "skew216", "sixerline432"]
+         and d["num_7col_subsets"] == 120
+         and d["num_bases"] == 10 and len(d["base_column_index_sets"]) == 10
+         and ch["10_bases_110_dependent"] and ch["basis_gram_det_37"],
+         [d["basis_gram_det"], d["num_bases"]])
+    gate("PCGRAM/370_minors_pm1_sum_squares_370_principal_sum_370",
+         d["minor_counter"] == {"-1": 172, "1": 198}
+         and d["sum_squares_minors"] == 370
+         and d["principal_minor_sum"] == 370
+         and ch["all_minors_pm1_370"] and ch["sum_squares_370_10x37"]
+         and ch["principal_minor_sum_370"],
+         [d["minor_counter"], d["sum_squares_minors"]])
+    return {"snf": [1] * 6 + [37], "discriminant": 37,
+            "bases": 10, "minors": 370}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9661,6 +9693,7 @@ def main():
     c12_c13_separation_out = gate_c12_c13_separation()
     subset_scheme_separation_out = gate_subset_scheme_separation()
     character_table_snf_out = gate_character_table_snf()
+    permutation_character_gram_out = gate_permutation_character_gram()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9954,6 +9987,7 @@ def main():
         "c12_c13_separation": c12_c13_separation_out,
         "subset_scheme_separation": subset_scheme_separation_out,
         "character_table_snf": character_table_snf_out,
+        "permutation_character_gram": permutation_character_gram_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
