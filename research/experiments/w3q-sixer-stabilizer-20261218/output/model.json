@@ -478,6 +478,11 @@
   "t2_7_obs": 0,
   "tv": 0.071
  },
+ "central_idempotents_hecke": {
+  "class_sum_terms": 25,
+  "e_trivial_C1": "1/51840",
+  "idempotents": 10
+ },
  "char3": {
   "agree_in_char_not_3": true,
   "counterexample_corrected": true,
@@ -13451,10 +13456,32 @@
    ],
    "gate": "REFLAM/27_lines_1_plus_Lambda5_plus_Sym2",
    "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "CENTIDEM/all_real_orthogonality_support_projector",
+   "ok": true
+  },
+  {
+   "detail": [
+    10
+   ],
+   "gate": "CENTIDEM/10_idempotents_rank_Mi_di",
+   "ok": true
+  },
+  {
+   "detail": [
+    25
+   ],
+   "gate": "CENTIDEM/coefficients_10x25_exact_C1_trivial_1_over_51840",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 911,
+ "gates_total": 914,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

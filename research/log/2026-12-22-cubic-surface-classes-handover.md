@@ -2348,3 +2348,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   11 incidence maps 部分代数, v1/v2 の意味, exterior/symmetric lattice 不変性の
   理由, g の意味/37 の起源, C12/C13, torsion W-加群解釈, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 35 / 390–392): End_W(V) の中心 idempotents
+
+詳細ログ: `research/log/2026-12-24-central-idempotents-hecke.md`。
+
+- K3113: 全25類 real (g^{-1}~g); 10 既約の primitive central idempotents
+  e_i=(d_i/|W|)Σ_C|C|χ_i(C)C の 25 類 class-sum 係数 (10×25 exact rational) を保存;
+  Σ e_i = V-support projector; character orthogonality; rank=M_i d_i を検証。
+- 新ゲート CENTIDEM/* 3 → **914 ゲート / 591 テスト** (0 failed, OK)。
+- 残り: group algebra center dim25 と V-center dim10 の kernel, e_i の V 上行列,
+  11 incidence maps 部分代数, v1/v2 の意味, exterior/symmetric lattice 不変性の
+  理由, g の意味/37 の起源, C12/C13, torsion W-加群解釈, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

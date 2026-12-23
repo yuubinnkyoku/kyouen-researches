@@ -9328,7 +9328,38 @@ def gate_reflection_lambda_ring():
          and ch["27_lines_1_plus_Lambda5_plus_Sym2"],
          [d["pi_lines27"]])
     return {"lambda_rows": [2, 6, 9, 5, 3, 0],
-            "pi_lines27": "1+Lambda5+Sym2"}
+           "pi_lines27": "1+Lambda5+Sym2"}
+
+
+def gate_central_idempotents_hecke():
+    """Explicit central idempotents in the class-sum basis (K3113)."""
+    import json
+    from fractions import Fraction
+    with open(os.path.join(OUT, "central_idempotents_hecke.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    rows = [1, 3, 6, 8, 11, 13, 15, 17, 20, 23]
+    gate("CENTIDEM/all_real_orthogonality_support_projector",
+         all(ch.values()) and d["rows"] == rows
+         and ch["all_classes_real"]
+         and ch["character_orthogonality"]
+         and ch["sum_of_10_idempotents_is_support_projector"],
+         [ch["all_classes_real"], ch["character_orthogonality"]])
+    gate("CENTIDEM/10_idempotents_rank_Mi_di",
+         all(ch.values()) and ch["10_idempotents"]
+         and ch["e_i_ranks_equal_Mi_di"] and len(d["rows"]) == 10,
+         [len(d["rows"])])
+    gate("CENTIDEM/coefficients_10x25_exact_C1_trivial_1_over_51840",
+         len(d["coefficients_class_sum_basis"]) == 10
+         and all(len(v) == 25 for v in
+                 d["coefficients_class_sum_basis"].values())
+         and Fraction(d["coefficients_class_sum_basis"]["1"]["C1"])
+             == Fraction(1, 51840)
+         and len(d["class_order"]) == 25,
+         [len(d["coefficients_class_sum_basis"]["1"])])
+    return {"idempotents": 10, "class_sum_terms": 25,
+            "e_trivial_C1": "1/51840"}
 
 
 def gate_shapes():
@@ -10090,6 +10121,7 @@ def main():
     isotypic_decomposition_center_out = gate_isotypic_decomposition_center()
     trace_conditional_variance_out = gate_trace_conditional_variance()
     reflection_lambda_ring_out = gate_reflection_lambda_ring()
+    central_idempotents_hecke_out = gate_central_idempotents_hecke()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10396,6 +10428,7 @@ def main():
         "isotypic_decomposition_center": isotypic_decomposition_center_out,
         "trace_conditional_variance": trace_conditional_variance_out,
         "reflection_lambda_ring": reflection_lambda_ring_out,
+        "central_idempotents_hecke": central_idempotents_hecke_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

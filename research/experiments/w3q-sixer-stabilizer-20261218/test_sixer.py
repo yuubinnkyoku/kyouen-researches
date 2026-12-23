@@ -6525,6 +6525,40 @@ class ReflectionLambdaRingTests(unittest.TestCase):
         self.assertTrue(d["checks"]["27_lines_1_plus_Lambda5_plus_Sym2"])
 
 
+class CentralIdempotentsTests(unittest.TestCase):
+    """Explicit central idempotents in the class-sum basis (K3113)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "central_idempotents_hecke.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_real_and_orthogonality(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["checks"]["all_classes_real"])
+        self.assertTrue(d["checks"]["character_orthogonality"])
+        self.assertTrue(d["checks"]["sum_of_10_idempotents_is_support_projector"])
+
+    def test_ranks(self):
+        d = self.d
+        self.assertEqual(d["rows"],
+                         [1, 3, 6, 8, 11, 13, 15, 17, 20, 23])
+        self.assertTrue(d["checks"]["e_i_ranks_equal_Mi_di"])
+        self.assertEqual(len(d["coefficients_class_sum_basis"]), 10)
+
+    def test_coefficient_shape_and_C1(self):
+        from fractions import Fraction
+        d = self.d
+        self.assertTrue(all(len(v) == 25 for v in
+                            d["coefficients_class_sum_basis"].values()))
+        self.assertEqual(
+            Fraction(d["coefficients_class_sum_basis"]["1"]["C1"]),
+            Fraction(1, 51840))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

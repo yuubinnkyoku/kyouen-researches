@@ -552,3 +552,14 @@ trace モーメントの文献照合、twist/H¹。
   χ6,χ15,χ20,χ15',χ6',sign); Sym^k V (k=1..6) 分解 (Sym²=1+χ20 等);
   27 lines = 1+Λ⁵V+Sym²V。
 - 検証: **911 ゲート 0 失敗 / 588 テスト OK**; K3112 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 35 / 丸 390–392): End_W(V) の中心 idempotents
+
+詳細: `research/log/2026-12-24-central-idempotents-hecke.md`。
+
+- K3113: 全25類 real; 10 既約の e_i=(d_i/|W|)Σ_C|C|χ_i(C)C の class-sum 係数を
+  exact rational で保存; support projector 和・character orthogonality・
+  rank=M_i d_i を検証。
+- 検証: **914 ゲート 0 失敗 / 591 テスト OK**; K3113 validation エラー 0。

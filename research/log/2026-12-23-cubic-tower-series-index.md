@@ -519,3 +519,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `REFLAM/*` (3) → **911 ゲート 0 失敗 / 588 テスト OK**。
 詳細ログ `2026-12-24-reflection-lambda-ring.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 35 / 390–392): End_W(V) の中心 idempotents
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3113](../knowledge/items/K3113-explicit-central-idempotents-class-sums.md) | computation | computed | **central idempotents**: e_i=(d_i/|W|)Σ_C|C|χ_i(C)C の class-sum 係数 (10×25); ranks M_i d_i; 全25類 real |
+
+新ゲート `CENTIDEM/*` (3) → **914 ゲート 0 失敗 / 591 テスト OK**。
+詳細ログ `2026-12-24-central-idempotents-hecke.md`。
