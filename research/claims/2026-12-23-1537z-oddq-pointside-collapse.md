@@ -1,6 +1,6 @@
 # Claim: 点側クラス崩壊定理と q=19 census 相互検証 (1537z, 2026-12-23, 高速レーン)
 
-Status: CLOSED (K3065/K3066 として出版完了。キット:
+Status: CLOSED (K3067/K3068 として出版完了 (初回は K3065/K3066 で出版したが丸 316 (fec7e40684・15:59:07Z) との K 番号衝突を検知し自レーンを再採番・旧ファイルは削除)。キット:
 research/experiments/oddq19-pointside-1537z-20261223/、log:
 research/log/2026-12-23-oddq-pointside-1537z.md)
 
@@ -43,4 +43,6 @@ K3062-K3064 使用済みを出版直前の commit 一覧で確認)、
 ktpi・e41 レーンに不接触。出版前に main を再 fetch し
 (tip 900e1adaab)、K3065/K3066 の空番を commit メッセージの
 K30xx 言及スキャン (K3054-K3064 が丸レーン使用済み) と
-search_code で確認。
+search_code で確認したが、出版 78 秒後に丸 316 が同じ番号を
+追加 (index lag と丸レーンの並行採番で防げない窓)。
+再採番後の K3067/K3068 は再採番直前の tip 走査で空番確認済み。
