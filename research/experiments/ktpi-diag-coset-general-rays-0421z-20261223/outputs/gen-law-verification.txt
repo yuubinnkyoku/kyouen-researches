@@ -1,0 +1,304 @@
+=== T-SCAN individual rays (even k, not of the form j*(k0,t0)) ===
+A coset base law (kappa = 3(k mod 8)/8 mod 1): 174/174 pass (max dev 2.16e-13)
+B span-1 law: 174/174 pass (max |span-1| 1.11e-16)
+C W formula on diag winners: 174/174 pass (max relW 1.36e-15)
+   k mod 8 coverage: [0, 2, 4, 6]
+D winner classification per band:
+  n=0: 58 rays, winners {'FAIL-cluster': 30, 'diag': 28}
+    k=1326 t=422 r_k=6 s*=0.122709 winner=FAIL-cluster ratio=1.44127167 plateau_rel=- verdict=FAIL-cand
+    k=2036 t=648 r_k=4 s*=0.123172 winner=FAIL-cluster ratio=1.43533542 plateau_rel=- verdict=FAIL-cand
+    k=2746 t=874 r_k=2 s*=0.123411 winner=FAIL-cluster ratio=1.43253036 plateau_rel=- verdict=FAIL-cand
+    k=1348 t=429 r_k=4 s*=0.127155 winner=FAIL-cluster ratio=1.39044757 plateau_rel=- verdict=FAIL-cand
+    k=2058 t=655 r_k=2 s*=0.127607 winner=FAIL-cluster ratio=1.38543854 plateau_rel=- verdict=FAIL-cand
+    k=2768 t=881 r_k=0 s*=0.127842 winner=FAIL-cluster ratio=1.38364405 plateau_rel=- verdict=FAIL-cand
+    k=1370 t=436 r_k=2 s*=0.131601 winner=FAIL-cluster ratio=1.34340231 plateau_rel=- verdict=FAIL-cand
+    k=2080 t=662 r_k=0 s*=0.132041 winner=FAIL-cluster ratio=1.33989124 plateau_rel=- verdict=FAIL-cand
+    k=2790 t=888 r_k=6 s*=0.132272 winner=FAIL-cluster ratio=1.33671637 plateau_rel=- verdict=FAIL-cand
+    k=1392 t=443 r_k=0 s*=0.136045 winner=FAIL-cluster ratio=1.30093072 plateau_rel=- verdict=FAIL-cand
+    k=2102 t=669 r_k=6 s*=0.136475 winner=FAIL-cluster ratio=1.29561441 plateau_rel=- verdict=FAIL-cand
+    k=2812 t=895 r_k=4 s*=0.136702 winner=FAIL-cluster ratio=1.29324760 plateau_rel=- verdict=FAIL-cand
+    k=1414 t=450 r_k=6 s*=0.140489 winner=FAIL-cluster ratio=1.25870736 plateau_rel=- verdict=FAIL-cand
+    k=2124 t=676 r_k=4 s*=0.140909 winner=FAIL-cluster ratio=1.25467969 plateau_rel=- verdict=FAIL-cand
+    k=1436 t=457 r_k=4 s*=0.144933 winner=FAIL-cluster ratio=1.21990659 plateau_rel=- verdict=FAIL-cand
+    k=2146 t=683 r_k=2 s*=0.145342 winner=FAIL-cluster ratio=1.21629454 plateau_rel=- verdict=FAIL-cand
+    k=1458 t=464 r_k=2 s*=0.149376 winner=FAIL-cluster ratio=1.18349260 plateau_rel=- verdict=FAIL-cand
+    k=2168 t=690 r_k=0 s*=0.149776 winner=FAIL-cluster ratio=1.18108973 plateau_rel=- verdict=FAIL-cand
+    k=1480 t=471 r_k=0 s*=0.153818 winner=FAIL-cluster ratio=1.15038111 plateau_rel=- verdict=FAIL-cand
+    k=2190 t=697 r_k=6 s*=0.154209 winner=FAIL-cluster ratio=1.14653284 plateau_rel=- verdict=FAIL-cand
+    k=1502 t=478 r_k=6 s*=0.158260 winner=FAIL-cluster ratio=1.11724226 plateau_rel=- verdict=FAIL-cand
+    k=2212 t=704 r_k=4 s*=0.158642 winner=FAIL-cluster ratio=1.11443607 plateau_rel=- verdict=FAIL-cand
+    k=1524 t=485 r_k=4 s*=0.162702 winner=FAIL-cluster ratio=1.08668829 plateau_rel=- verdict=FAIL-cand
+    k=2234 t=711 r_k=2 s*=0.163075 winner=FAIL-cluster ratio=1.08412701 plateau_rel=- verdict=FAIL-cand
+    k=1546 t=492 r_k=2 s*=0.167143 winner=FAIL-cluster ratio=1.05781979 plateau_rel=- verdict=FAIL-cand
+    k=2256 t=718 r_k=0 s*=0.167508 winner=FAIL-cluster ratio=1.05593986 plateau_rel=- verdict=FAIL-cand
+    k=1568 t=499 r_k=0 s*=0.171584 winner=FAIL-cluster ratio=1.03108953 plateau_rel=- verdict=FAIL-cand
+    k=2278 t=725 r_k=6 s*=0.171941 winner=FAIL-cluster ratio=1.02822424 plateau_rel=- verdict=FAIL-cand
+    k=1590 t=506 r_k=6 s*=0.176024 winner=FAIL-cluster ratio=1.00439551 plateau_rel=- verdict=FAIL-cand
+    k=2300 t=732 r_k=4 s*=0.176373 winner=FAIL-cluster ratio=1.00240669 plateau_rel=- verdict=FAIL-cand
+    k=1612 t=513 r_k=4 s*=0.180464 winner=diag ratio=0.97974128 plateau_rel=- verdict=NOFAIL
+    k=2322 t=739 r_k=2 s*=0.180806 winner=diag ratio=0.97789046 plateau_rel=- verdict=NOFAIL
+    k=1634 t=520 r_k=2 s*=0.184903 winner=diag ratio=0.95632048 plateau_rel=- verdict=NOFAIL
+    k=2344 t=746 r_k=0 s*=0.185238 winner=diag ratio=0.95476988 plateau_rel=- verdict=NOFAIL
+    k=1656 t=527 r_k=0 s*=0.189342 winner=diag ratio=0.93423297 plateau_rel=- verdict=NOFAIL
+    k=2366 t=753 r_k=6 s*=0.189671 winner=diag ratio=0.93205146 plateau_rel=- verdict=NOFAIL
+    k=1678 t=534 r_k=6 s*=0.193781 winner=diag ratio=0.91227637 plateau_rel=- verdict=NOFAIL
+    k=2388 t=760 r_k=4 s*=0.194103 winner=diag ratio=0.91085418 plateau_rel=- verdict=NOFAIL
+    k=1700 t=541 r_k=4 s*=0.198219 winner=diag ratio=0.89198669 plateau_rel=- verdict=NOFAIL
+    k=2410 t=767 r_k=2 s*=0.198535 winner=diag ratio=0.89063319 plateau_rel=- verdict=NOFAIL
+    k=1722 t=548 r_k=2 s*=0.202657 winner=diag ratio=0.87260491 plateau_rel=- verdict=NOFAIL
+    k=2432 t=774 r_k=0 s*=0.202967 winner=diag ratio=0.87129032 plateau_rel=- verdict=NOFAIL
+    k=1744 t=555 r_k=0 s*=0.207095 winner=diag ratio=0.85402405 plateau_rel=- verdict=NOFAIL
+    k=2454 t=781 r_k=6 s*=0.207398 winner=diag ratio=0.85237353 plateau_rel=- verdict=NOFAIL
+    k=1766 t=562 r_k=6 s*=0.211533 winner=diag ratio=0.83573727 plateau_rel=- verdict=NOFAIL
+    k=2476 t=788 r_k=4 s*=0.211830 winner=diag ratio=0.83463354 plateau_rel=- verdict=NOFAIL
+    k=1788 t=569 r_k=4 s*=0.215970 winner=diag ratio=0.81868011 plateau_rel=- verdict=NOFAIL
+    k=2498 t=795 r_k=2 s*=0.216262 winner=diag ratio=0.81760119 plateau_rel=- verdict=NOFAIL
+    k=1810 t=576 r_k=2 s*=0.220407 winner=diag ratio=0.80228333 plateau_rel=- verdict=NOFAIL
+    k=2520 t=802 r_k=0 s*=0.220693 winner=diag ratio=0.80123431 plateau_rel=- verdict=NOFAIL
+    k=1832 t=583 r_k=0 s*=0.224843 winner=diag ratio=0.78650871 plateau_rel=- verdict=NOFAIL
+    k=2542 t=809 r_k=6 s*=0.225124 winner=diag ratio=0.78530096 plateau_rel=- verdict=NOFAIL
+    k=1854 t=590 r_k=6 s*=0.229280 winner=diag ratio=0.77110440 plateau_rel=- verdict=NOFAIL
+    k=2564 t=816 r_k=4 s*=0.229556 winner=diag ratio=0.77019031 plateau_rel=- verdict=NOFAIL
+    k=1876 t=597 r_k=4 s*=0.233716 winner=diag ratio=0.75652242 plateau_rel=- verdict=NOFAIL
+    k=2586 t=823 r_k=2 s*=0.233987 winner=diag ratio=0.75563521 plateau_rel=- verdict=NOFAIL
+    k=1898 t=604 r_k=2 s*=0.238152 winner=diag ratio=0.74246141 plateau_rel=- verdict=NOFAIL
+    k=2608 t=830 r_k=0 s*=0.238418 winner=diag ratio=0.74160510 plateau_rel=- verdict=NOFAIL
+  n=0 b_n bracket: bracket (0.176373, 0.180464]  width 0.004090  contains sqrt(2)/8=0.1767767: True
+  n=1: 58 rays, winners {'D1': 30, 'diag': 28}
+    k=1328 t=422 r_k=0 s*=0.122709 winner=D1 ratio=1.44127167 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2038 t=648 r_k=6 s*=0.123172 winner=D1 ratio=1.43533542 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2748 t=874 r_k=4 s*=0.123411 winner=D1 ratio=1.43253036 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1350 t=429 r_k=6 s*=0.127155 winner=D1 ratio=1.39044757 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2060 t=655 r_k=4 s*=0.127607 winner=D1 ratio=1.38543854 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2770 t=881 r_k=2 s*=0.127842 winner=D1 ratio=1.38364405 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1372 t=436 r_k=4 s*=0.131601 winner=D1 ratio=1.34340231 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2082 t=662 r_k=2 s*=0.132041 winner=D1 ratio=1.33989124 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2792 t=888 r_k=0 s*=0.132272 winner=D1 ratio=1.33671637 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1394 t=443 r_k=2 s*=0.136045 winner=D1 ratio=1.30093072 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2104 t=669 r_k=0 s*=0.136475 winner=D1 ratio=1.29561441 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2814 t=895 r_k=6 s*=0.136702 winner=D1 ratio=1.29324760 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1416 t=450 r_k=0 s*=0.140489 winner=D1 ratio=1.25870736 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2126 t=676 r_k=6 s*=0.140909 winner=D1 ratio=1.25467969 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1438 t=457 r_k=6 s*=0.144933 winner=D1 ratio=1.21990659 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2148 t=683 r_k=4 s*=0.145342 winner=D1 ratio=1.21629454 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1460 t=464 r_k=4 s*=0.149376 winner=D1 ratio=1.18349260 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2170 t=690 r_k=2 s*=0.149776 winner=D1 ratio=1.18108973 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1482 t=471 r_k=2 s*=0.153818 winner=D1 ratio=1.15038111 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2192 t=697 r_k=0 s*=0.154209 winner=D1 ratio=1.14653284 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1504 t=478 r_k=0 s*=0.158260 winner=D1 ratio=1.11724226 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2214 t=704 r_k=6 s*=0.158642 winner=D1 ratio=1.11443607 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1526 t=485 r_k=6 s*=0.162702 winner=D1 ratio=1.08668829 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2236 t=711 r_k=4 s*=0.163075 winner=D1 ratio=1.08412701 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1548 t=492 r_k=4 s*=0.167143 winner=D1 ratio=1.05781979 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2258 t=718 r_k=2 s*=0.167508 winner=D1 ratio=1.05593986 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1570 t=499 r_k=2 s*=0.171584 winner=D1 ratio=1.03108953 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2280 t=725 r_k=0 s*=0.171941 winner=D1 ratio=1.02822424 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1592 t=506 r_k=0 s*=0.176024 winner=D1 ratio=1.00439551 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2302 t=732 r_k=6 s*=0.176373 winner=D1 ratio=1.00240669 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1614 t=513 r_k=6 s*=0.180464 winner=diag ratio=0.97974128 plateau_rel=- verdict=NOFAIL
+    k=2324 t=739 r_k=4 s*=0.180806 winner=diag ratio=0.97789046 plateau_rel=- verdict=NOFAIL
+    k=1636 t=520 r_k=4 s*=0.184903 winner=diag ratio=0.95632048 plateau_rel=- verdict=NOFAIL
+    k=2346 t=746 r_k=2 s*=0.185238 winner=diag ratio=0.95476988 plateau_rel=- verdict=NOFAIL
+    k=1658 t=527 r_k=2 s*=0.189342 winner=diag ratio=0.93423297 plateau_rel=- verdict=NOFAIL
+    k=2368 t=753 r_k=0 s*=0.189671 winner=diag ratio=0.93205146 plateau_rel=- verdict=NOFAIL
+    k=1680 t=534 r_k=0 s*=0.193781 winner=diag ratio=0.91227637 plateau_rel=- verdict=NOFAIL
+    k=2390 t=760 r_k=6 s*=0.194103 winner=diag ratio=0.91085418 plateau_rel=- verdict=NOFAIL
+    k=1702 t=541 r_k=6 s*=0.198219 winner=diag ratio=0.89198669 plateau_rel=- verdict=NOFAIL
+    k=2412 t=767 r_k=4 s*=0.198535 winner=diag ratio=0.89063319 plateau_rel=- verdict=NOFAIL
+    k=1724 t=548 r_k=4 s*=0.202657 winner=diag ratio=0.87260491 plateau_rel=- verdict=NOFAIL
+    k=2434 t=774 r_k=2 s*=0.202967 winner=diag ratio=0.87129032 plateau_rel=- verdict=NOFAIL
+    k=1746 t=555 r_k=2 s*=0.207095 winner=diag ratio=0.85402405 plateau_rel=- verdict=NOFAIL
+    k=2456 t=781 r_k=0 s*=0.207398 winner=diag ratio=0.85237353 plateau_rel=- verdict=NOFAIL
+    k=1768 t=562 r_k=0 s*=0.211533 winner=diag ratio=0.83573727 plateau_rel=- verdict=NOFAIL
+    k=2478 t=788 r_k=6 s*=0.211830 winner=diag ratio=0.83463354 plateau_rel=- verdict=NOFAIL
+    k=1790 t=569 r_k=6 s*=0.215970 winner=diag ratio=0.81868011 plateau_rel=- verdict=NOFAIL
+    k=2500 t=795 r_k=4 s*=0.216262 winner=diag ratio=0.81760119 plateau_rel=- verdict=NOFAIL
+    k=1812 t=576 r_k=4 s*=0.220407 winner=diag ratio=0.80228333 plateau_rel=- verdict=NOFAIL
+    k=2522 t=802 r_k=2 s*=0.220693 winner=diag ratio=0.80123431 plateau_rel=- verdict=NOFAIL
+    k=1834 t=583 r_k=2 s*=0.224843 winner=diag ratio=0.78650871 plateau_rel=- verdict=NOFAIL
+    k=2544 t=809 r_k=0 s*=0.225124 winner=diag ratio=0.78530096 plateau_rel=- verdict=NOFAIL
+    k=1856 t=590 r_k=0 s*=0.229280 winner=diag ratio=0.77110440 plateau_rel=- verdict=NOFAIL
+    k=2566 t=816 r_k=6 s*=0.229556 winner=diag ratio=0.77019031 plateau_rel=- verdict=NOFAIL
+    k=1878 t=597 r_k=6 s*=0.233716 winner=diag ratio=0.75652242 plateau_rel=- verdict=NOFAIL
+    k=2588 t=823 r_k=4 s*=0.233987 winner=diag ratio=0.75563521 plateau_rel=- verdict=NOFAIL
+    k=1900 t=604 r_k=4 s*=0.238152 winner=diag ratio=0.74246141 plateau_rel=- verdict=NOFAIL
+    k=2610 t=830 r_k=2 s*=0.238418 winner=diag ratio=0.74160510 plateau_rel=- verdict=NOFAIL
+  n=1 b_n bracket: bracket (0.176373, 0.180464]  width 0.004090  contains sqrt(2)/8=0.1767767: True
+  n=2: 58 rays, winners {'D2': 30, 'diag': 28}
+    k=1330 t=422 r_k=2 s*=0.122709 winner=D2 ratio=1.44127167 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2040 t=648 r_k=0 s*=0.123172 winner=D2 ratio=1.43533542 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2750 t=874 r_k=6 s*=0.123411 winner=D2 ratio=1.43253036 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1352 t=429 r_k=0 s*=0.127155 winner=D2 ratio=1.39044757 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2062 t=655 r_k=6 s*=0.127607 winner=D2 ratio=1.38543854 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2772 t=881 r_k=4 s*=0.127842 winner=D2 ratio=1.38364405 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1374 t=436 r_k=6 s*=0.131601 winner=D2 ratio=1.34340231 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2084 t=662 r_k=4 s*=0.132041 winner=D2 ratio=1.33989124 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2794 t=888 r_k=2 s*=0.132272 winner=D2 ratio=1.33671637 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1396 t=443 r_k=4 s*=0.136045 winner=D2 ratio=1.30093072 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2106 t=669 r_k=2 s*=0.136475 winner=D2 ratio=1.29561441 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2816 t=895 r_k=0 s*=0.136702 winner=D2 ratio=1.29324760 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1418 t=450 r_k=2 s*=0.140489 winner=D2 ratio=1.25870736 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2128 t=676 r_k=0 s*=0.140909 winner=D2 ratio=1.25467969 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1440 t=457 r_k=0 s*=0.144933 winner=D2 ratio=1.21990659 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2150 t=683 r_k=6 s*=0.145342 winner=D2 ratio=1.21629454 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1462 t=464 r_k=6 s*=0.149376 winner=D2 ratio=1.18349260 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2172 t=690 r_k=4 s*=0.149776 winner=D2 ratio=1.18108973 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1484 t=471 r_k=4 s*=0.153818 winner=D2 ratio=1.15038111 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2194 t=697 r_k=2 s*=0.154209 winner=D2 ratio=1.14653284 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1506 t=478 r_k=2 s*=0.158260 winner=D2 ratio=1.11724226 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2216 t=704 r_k=0 s*=0.158642 winner=D2 ratio=1.11443607 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1528 t=485 r_k=0 s*=0.162702 winner=D2 ratio=1.08668829 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2238 t=711 r_k=6 s*=0.163075 winner=D2 ratio=1.08412701 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1550 t=492 r_k=6 s*=0.167143 winner=D2 ratio=1.05781979 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2260 t=718 r_k=4 s*=0.167508 winner=D2 ratio=1.05593986 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1572 t=499 r_k=4 s*=0.171584 winner=D2 ratio=1.03108953 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2282 t=725 r_k=2 s*=0.171941 winner=D2 ratio=1.02822424 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1594 t=506 r_k=2 s*=0.176024 winner=D2 ratio=1.00439551 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=2304 t=732 r_k=0 s*=0.176373 winner=D2 ratio=1.00240669 plateau_rel=0.00e+00 verdict=NOFAIL
+    k=1616 t=513 r_k=0 s*=0.180464 winner=diag ratio=0.97974128 plateau_rel=- verdict=NOFAIL
+    k=2326 t=739 r_k=6 s*=0.180806 winner=diag ratio=0.97789046 plateau_rel=- verdict=NOFAIL
+    k=1638 t=520 r_k=6 s*=0.184903 winner=diag ratio=0.95632048 plateau_rel=- verdict=NOFAIL
+    k=2348 t=746 r_k=4 s*=0.185238 winner=diag ratio=0.95476988 plateau_rel=- verdict=NOFAIL
+    k=1660 t=527 r_k=4 s*=0.189342 winner=diag ratio=0.93423297 plateau_rel=- verdict=NOFAIL
+    k=2370 t=753 r_k=2 s*=0.189671 winner=diag ratio=0.93205146 plateau_rel=- verdict=NOFAIL
+    k=1682 t=534 r_k=2 s*=0.193781 winner=diag ratio=0.91227637 plateau_rel=- verdict=NOFAIL
+    k=2392 t=760 r_k=0 s*=0.194103 winner=diag ratio=0.91085418 plateau_rel=- verdict=NOFAIL
+    k=1704 t=541 r_k=0 s*=0.198219 winner=diag ratio=0.89198669 plateau_rel=- verdict=NOFAIL
+    k=2414 t=767 r_k=6 s*=0.198535 winner=diag ratio=0.89063319 plateau_rel=- verdict=NOFAIL
+    k=1726 t=548 r_k=6 s*=0.202657 winner=diag ratio=0.87260491 plateau_rel=- verdict=NOFAIL
+    k=2436 t=774 r_k=4 s*=0.202967 winner=diag ratio=0.87129032 plateau_rel=- verdict=NOFAIL
+    k=1748 t=555 r_k=4 s*=0.207095 winner=diag ratio=0.85402405 plateau_rel=- verdict=NOFAIL
+    k=2458 t=781 r_k=2 s*=0.207398 winner=diag ratio=0.85237353 plateau_rel=- verdict=NOFAIL
+    k=1770 t=562 r_k=2 s*=0.211533 winner=diag ratio=0.83573727 plateau_rel=- verdict=NOFAIL
+    k=2480 t=788 r_k=0 s*=0.211830 winner=diag ratio=0.83463354 plateau_rel=- verdict=NOFAIL
+    k=1792 t=569 r_k=0 s*=0.215970 winner=diag ratio=0.81868011 plateau_rel=- verdict=NOFAIL
+    k=2502 t=795 r_k=6 s*=0.216262 winner=diag ratio=0.81760119 plateau_rel=- verdict=NOFAIL
+    k=1814 t=576 r_k=6 s*=0.220407 winner=diag ratio=0.80228333 plateau_rel=- verdict=NOFAIL
+    k=2524 t=802 r_k=4 s*=0.220693 winner=diag ratio=0.80123431 plateau_rel=- verdict=NOFAIL
+    k=1836 t=583 r_k=4 s*=0.224843 winner=diag ratio=0.78650871 plateau_rel=- verdict=NOFAIL
+    k=2546 t=809 r_k=2 s*=0.225124 winner=diag ratio=0.78530096 plateau_rel=- verdict=NOFAIL
+    k=1858 t=590 r_k=2 s*=0.229280 winner=diag ratio=0.77110440 plateau_rel=- verdict=NOFAIL
+    k=2568 t=816 r_k=0 s*=0.229556 winner=diag ratio=0.77019031 plateau_rel=- verdict=NOFAIL
+    k=1880 t=597 r_k=0 s*=0.233716 winner=diag ratio=0.75652242 plateau_rel=- verdict=NOFAIL
+    k=2590 t=823 r_k=6 s*=0.233987 winner=diag ratio=0.75563521 plateau_rel=- verdict=NOFAIL
+    k=1902 t=604 r_k=6 s*=0.238152 winner=diag ratio=0.74246141 plateau_rel=- verdict=NOFAIL
+    k=2612 t=830 r_k=4 s*=0.238418 winner=diag ratio=0.74160510 plateau_rel=- verdict=NOFAIL
+  n=2 b_n bracket: bracket (0.176373, 0.180464]  width 0.004090  contains sqrt(2)/8=0.1767767: True
+
+=== family (16x5) ===
+A: 20/20 pass (max dev 2.44e-14)  B: 20/20 pass (max 1.11e-16)  C: 20/20 pass (max 8.78e-16)
+   k mod 8 coverage: [0]
+  n=0 (2 members, winners {'FAIL-cluster': 1, 'diag': 1})
+  n=0 b_n bracket: bracket (0.042393, 0.239816]  width 0.197423  contains sqrt(2)/8=0.1767767: True
+  n=1 (3 members, winners {'D1': 2, 'shadow-other': 1})
+  n=1 b_n bracket: no switch in range (3 below, 0 above)
+  n=2 (3 members, winners {'D2': 1, 'diag': 1, 'shadow-other': 1})
+  n=2 b_n bracket: bracket (0.329749, 0.183295]  width -0.146455  contains sqrt(2)/8=0.1767767: False
+  plateau ratio = cos(4n phi): 3 windows, max rel dev 0.00e+00
+
+=== family (38x12) ===
+A: 20/20 pass (max dev 5.04e-14)  B: 20/20 pass (max 1.11e-16)  C: 20/20 pass (max 7.04e-16)
+   k mod 8 coverage: [0, 2, 4, 6]
+  n=0 (2 members, winners {'FAIL-cluster': 1, 'diag': 1})
+  n=0 b_n bracket: bracket (0.106891, 0.279082]  width 0.172190  contains sqrt(2)/8=0.1767767: True
+  n=1 (2 members, winners {'D1': 1, 'diag': 1})
+  n=1 b_n bracket: bracket (0.046875, 0.198099]  width 0.151223  contains sqrt(2)/8=0.1767767: True
+  n=2 (2 members, winners {'D2': 1, 'diag': 1})
+  n=2 b_n bracket: bracket (0.103100, 0.253752]  width 0.150652  contains sqrt(2)/8=0.1767767: True
+  plateau ratio = cos(4n phi): 3 windows, max rel dev 0.00e+00
+
+=== family (710x226) ===
+A: 12/12 pass (max dev 4.25e-13)  B: 12/12 pass (max 1.11e-16)  C: 12/12 pass (max 6.92e-16)
+   k mod 8 coverage: [0, 2, 4, 6]
+  n=0 (4 members, winners {'FAIL-cluster': 4})
+  n=0 b_n bracket: no switch in range (4 below, 0 above)
+
+=== odd-k negative control ===
+-- (i) n>=1 band analogues (k=2fl+3, 2fl+5): base split + verdict --
+  k=1259 t=400 r_k=3 s*=0.180160 verdict=NOFAIL split03=0.3603 split12=0.3603 span5_maxdev=0.0000
+  k=1261 t=400 r_k=5 s*=0.180160 verdict=NOFAIL split03=0.3603 split12=0.3603 span5_maxdev=0.0000
+  k=1281 t=407 r_k=1 s*=0.184609 verdict=NOFAIL split03=0.3692 split12=0.3692 span5_maxdev=0.0000
+  k=1283 t=407 r_k=3 s*=0.184609 verdict=NOFAIL split03=0.3692 split12=0.3692 span5_maxdev=0.0000
+  k=1303 t=414 r_k=7 s*=0.189056 verdict=NOFAIL split03=0.3781 split12=0.3781 span5_maxdev=0.0000
+  k=1305 t=414 r_k=1 s*=0.189056 verdict=NOFAIL split03=0.3781 split12=0.3781 span5_maxdev=0.0000
+  split03 = 2*s* exactly: 122/122 (max dev 2.36e-13)
+  all verdicts: {'NOFAIL': 122}
+-- (ii) n=0 analogue (k=2fl+1, s=s*): the clean no-D_n test --
+  predicted winner map (linear-phi theory, notes §5):
+    s* < (2-sqrt(2))/4 = 0.146447 : span-1 diag window, ratio sqrt(2)/(2(1-2s*))
+    (2-sqrt(2))/4 < s* < 1/6 : dip window {1,fl(k/2),ceil(k/2),k-1,k}, ratio 1-O(phi^2)
+    1/6 < s* < (sqrt(2)-1)/2 = 0.207107 : dip window, ratio (1+2s*)/(8s*)
+    s* > (sqrt(2)-1)/2 : span-1 diag window, ratio sqrt(2)/(8s*)
+  k=1681 s*=0.122986 span1 ratio=0.937874 pred=0.937774 reldev=1.07e-04 NOFAIL
+  k=2391 s*=0.123307 span1 ratio=0.938652 pred=0.938572 reldev=8.53e-05 NOFAIL
+  k=1703 s*=0.127425 span1 ratio=0.949048 pred=0.948945 reldev=1.08e-04 NOFAIL
+  k=2413 s*=0.127739 span1 ratio=0.949977 pred=0.949747 reldev=2.42e-04 NOFAIL
+  k=1725 s*=0.131863 span1 ratio=0.960707 pred=0.960385 reldev=3.35e-04 NOFAIL
+  k=2435 s*=0.132171 span1 ratio=0.961453 pred=0.961190 reldev=2.74e-04 NOFAIL
+  k=1747 s*=0.136301 span1 ratio=0.972500 pred=0.972103 reldev=4.08e-04 NOFAIL
+  k=2457 s*=0.136603 span1 ratio=0.973026 pred=0.972912 reldev=1.17e-04 NOFAIL
+  k=1769 s*=0.140738 span1 ratio=0.984288 pred=0.984110 reldev=1.81e-04 NOFAIL
+  k=2479 s*=0.141035 span1 ratio=0.984971 pred=0.984923 reldev=4.86e-05 NOFAIL
+  k=1791 s*=0.145175 span1 ratio=0.996473 pred=0.996417 reldev=5.63e-05 NOFAIL
+  k=2501 s*=0.145466 span1 ratio=0.997456 pred=0.997234 reldev=2.23e-04 NOFAIL
+  k=1813 s*=0.149612 dip ratio=0.999997 pred=1.000000 reldev=2.54e-06 NOFAIL
+  k=2523 s*=0.149898 dip ratio=0.999999 pred=1.000000 reldev=1.31e-06 NOFAIL
+  k=1835 s*=0.154049 dip ratio=0.999997 pred=1.000000 reldev=2.51e-06 NOFAIL
+  k=2545 s*=0.154329 dip ratio=0.999999 pred=1.000000 reldev=1.31e-06 NOFAIL
+  k=1857 s*=0.158485 dip ratio=0.999998 pred=1.000000 reldev=2.48e-06 NOFAIL
+  k=2567 s*=0.158760 dip ratio=0.999999 pred=1.000000 reldev=1.30e-06 NOFAIL
+  k=1879 s*=0.162921 dip ratio=0.999998 pred=1.000000 reldev=2.46e-06 NOFAIL
+  k=2589 s*=0.163191 dip ratio=0.999999 pred=1.000000 reldev=1.30e-06 NOFAIL
+  k=1901 s*=0.167357 dip ratio=0.996905 pred=0.996907 reldev=2.42e-06 NOFAIL
+  k=2611 s*=0.167622 dip ratio=0.995723 pred=0.995724 reldev=1.28e-06 NOFAIL
+  k=1923 s*=0.171792 dip ratio=0.977620 pred=0.977622 reldev=2.35e-06 NOFAIL
+  k=2633 s*=0.172053 dip ratio=0.976518 pred=0.976519 reldev=1.25e-06 NOFAIL
+  k=1945 s*=0.176228 dip ratio=0.959307 pred=0.959309 reldev=2.27e-06 NOFAIL
+  k=2655 s*=0.176484 dip ratio=0.958277 pred=0.958279 reldev=1.22e-06 NOFAIL
+  k=1257 s*=0.180160 dip ratio=0.943822 pred=0.943827 reldev=5.38e-06 NOFAIL
+  k=1967 s*=0.180663 dip ratio=0.941894 pred=0.941896 reldev=2.20e-06 NOFAIL
+  k=2677 s*=0.180915 dip ratio=0.940931 pred=0.940932 reldev=1.18e-06 NOFAIL
+  k=1279 s*=0.184609 dip ratio=0.927104 pred=0.927109 reldev=5.15e-06 NOFAIL
+  k=1989 s*=0.185098 dip ratio=0.925316 pred=0.925318 reldev=2.12e-06 NOFAIL
+  k=2699 s*=0.185346 dip ratio=0.924414 pred=0.924415 reldev=1.15e-06 NOFAIL
+  k=1301 s*=0.189056 dip ratio=0.911175 pred=0.911180 reldev=4.92e-06 NOFAIL
+  k=2011 s*=0.189533 dip ratio=0.909515 pred=0.909517 reldev=2.06e-06 NOFAIL
+  k=2721 s*=0.189776 dip ratio=0.908669 pred=0.908670 reldev=1.12e-06 NOFAIL
+  k=1323 s*=0.193503 dip ratio=0.895982 pred=0.895986 reldev=4.70e-06 NOFAIL
+  k=2033 s*=0.193967 dip ratio=0.894437 pred=0.894439 reldev=1.99e-06 NOFAIL
+  k=2743 s*=0.194207 dip ratio=0.893642 pred=0.893643 reldev=1.09e-06 NOFAIL
+  k=1345 s*=0.197949 dip ratio=0.881473 pred=0.881477 reldev=4.50e-06 NOFAIL
+  k=2055 s*=0.198402 dip ratio=0.880033 pred=0.880035 reldev=1.93e-06 NOFAIL
+  k=2765 s*=0.198637 dip ratio=0.879286 pred=0.879287 reldev=1.06e-06 NOFAIL
+  k=1367 s*=0.202394 dip ratio=0.867603 pred=0.867607 reldev=4.31e-06 NOFAIL
+  k=2077 s*=0.202836 dip ratio=0.866260 pred=0.866262 reldev=1.86e-06 NOFAIL
+  k=2787 s*=0.203068 dip ratio=0.865557 pred=0.865558 reldev=1.03e-06 NOFAIL
+  k=1389 s*=0.206839 dip ratio=0.854331 pred=0.854335 reldev=4.12e-06 NOFAIL
+  k=2099 s*=0.207270 dip ratio=0.853077 pred=0.853078 reldev=1.80e-06 NOFAIL
+  k=2809 s*=0.207498 span1 ratio=0.851966 pred=0.851943 reldev=2.65e-05 NOFAIL
+  k=1411 s*=0.211283 span1 ratio=0.837095 pred=0.836682 reldev=4.94e-04 NOFAIL
+  k=2121 s*=0.211704 span1 ratio=0.835030 pred=0.835019 reldev=1.33e-05 NOFAIL
+  k=1433 s*=0.215727 span1 ratio=0.819456 pred=0.819447 reldev=1.09e-05 NOFAIL
+  k=2143 s*=0.216137 span1 ratio=0.817979 pred=0.817890 reldev=1.09e-04 NOFAIL
+  k=1455 s*=0.220170 span1 ratio=0.803050 pred=0.802911 reldev=1.73e-04 NOFAIL
+  k=2165 s*=0.220571 span1 ratio=0.801613 pred=0.801451 reldev=2.03e-04 NOFAIL
+  k=1477 s*=0.224612 span1 ratio=0.787261 pred=0.787030 reldev=2.93e-04 NOFAIL
+  k=2187 s*=0.225004 span1 ratio=0.785871 pred=0.785659 reldev=2.69e-04 NOFAIL
+  k=1499 s*=0.229054 span1 ratio=0.772054 pred=0.771767 reldev=3.72e-04 NOFAIL
+  k=2209 s*=0.229437 span1 ratio=0.770537 pred=0.770479 reldev=7.54e-05 NOFAIL
+  k=1521 s*=0.233496 span1 ratio=0.757192 pred=0.757087 reldev=1.39e-04 NOFAIL
+  k=2231 s*=0.233871 span1 ratio=0.755982 pred=0.755874 reldev=1.42e-04 NOFAIL
+  k=1543 s*=0.237937 span1 ratio=0.743117 pred=0.742955 reldev=2.18e-04 NOFAIL
+  k=2253 s*=0.238303 span1 ratio=0.741949 pred=0.741813 reldev=1.82e-04 NOFAIL
+  winner map: 34 dip, 27 span-1; max rel dev vs linear theory 4.94e-04 (O(phi) corrections)
+  FAIL-cand count: 0 (even-k n=0 has 30 FAIL-cand in the same s* range)
+
+GEN-LAW-ANALYSIS: done
+== regression ==
+j=41: all fields checked (verdict=NOFAIL ratio=0.98429023)
+j=147: all fields checked (verdict=NOFAIL ratio=0.99999486)
+j=226: all fields checked (verdict=NOFAIL ratio=0.99999680)
+j=266: all fields checked (verdict=NOFAIL ratio=0.99903772)
+j=452: all fields checked (verdict=NOFAIL ratio=0.99999680)
+j=492: all fields checked (verdict=NOFAIL ratio=0.99708265)
+REGRESSION: PASS (0 mismatches over 6 records)
