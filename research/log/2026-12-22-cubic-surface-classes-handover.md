@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (789 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (468 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (791 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (470 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1706,4 +1706,15 @@ uv run --locked python -m unittest test_sixer   # テスト (468 個, ~35 秒)
 - 次数 [1,1,6,6,10,15×4,20×3,24×2,30×2,60×3,64×2,80,81×2,90]; Σd²=51840, Σd=892; 正規直交。
 - 25×25 値表を w_e6_character_table.json に保存。
 - 新ゲート CHARFULL/* 2 → **789 ゲート / 468 テスト**。K3036 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 91): 完全キャラクタ表の検証 (K3037)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-character-table-verification.md`。
+
+- 行・列直交 ✓; FS indicator 全 25 = 1 (実); sign-twist 対合 = 固定 5 (deg 10,20,60,80,90) + 10 対。
+- 新ゲート CTVER/* 2 → **791 ゲート / 470 テスト**。K3037 追加。
 - lead 計算 (subagent なし)。

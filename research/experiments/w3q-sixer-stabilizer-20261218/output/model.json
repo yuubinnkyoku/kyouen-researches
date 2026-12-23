@@ -427,6 +427,11 @@
   "violations": 0,
   "why": "E6 (x) Q = (A5 + A1) (x) Q with index 2; S6 acts on A5 as perm - trivial and trivially on A1 = Q(2l - sum e), so tr(sigma|E6) = (#Fix - 1) + 1 = #Fix, and tr(sigma|NS) = 1 + #Fix"
  },
+ "character_table_verification": {
+  "fixed": 5,
+  "fs_all_1": true,
+  "pairs": 10
+ },
  "chi2_virtual_decomposition": {
   "norm1_degrees": [
    1,
@@ -11051,10 +11056,39 @@
    ],
    "gate": "CHARFULL/sumsq_51840_sum_892_and_25x25_integer_table",
    "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true,
+    25
+   ],
+   "gate": "CTVER/row_column_orthogonality_fs_indicators_all_1",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     4,
+     9,
+     18,
+     21,
+     24
+    ],
+    [
+     10,
+     20,
+     60,
+     80,
+     90
+    ]
+   ],
+   "gate": "CTVER/sign_twist_fixed_degrees_10_20_60_80_90",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 789,
+ "gates_total": 791,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

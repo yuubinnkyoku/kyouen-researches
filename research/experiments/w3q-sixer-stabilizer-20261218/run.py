@@ -7716,6 +7716,29 @@ def gate_w_e6_character_table():
             "degrees": d["degrees"]}
 
 
+def gate_character_table_verification():
+    """Orthogonality, FS indicators and sign-twist pairing of the W(E6) table (K3037)."""
+    import json
+    with open(os.path.join(OUT, "character_table_verification.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("CTVER/row_column_orthogonality_fs_indicators_all_1",
+         all(ch.values())
+         and d["row_orthonormal"] is True and d["column_orthogonality"] is True
+         and d["fs_indicators"] == ["1"] * 25
+         and d["sign_twist_pairs"] == [[1], [0], [3], [2], [4], [6], [5], [8], [7],
+                                       [9], [11], [10], [13], [12], [15], [14],
+                                       [17], [16], [18], [20], [19], [21], [23],
+                                       [22], [24]],
+         [d["row_orthonormal"], d["column_orthogonality"], len(d["fs_indicators"])])
+    gate("CTVER/sign_twist_fixed_degrees_10_20_60_80_90",
+         d["sign_twist_fixed_degrees"] == [10, 20, 60, 80, 90]
+         and d["sign_twist_fixed_indices"] == [4, 9, 18, 21, 24]
+         and ch["five_fixed_points"] is True,
+         [d["sign_twist_fixed_indices"], d["sign_twist_fixed_degrees"]])
+    return {"fs_all_1": True, "fixed": 5, "pairs": 10}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8435,6 +8458,7 @@ def main():
     involution_degree_constraint_out = gate_involution_degree_constraint()
     sign_character_and_twists_out = gate_sign_character_and_twists()
     w_e6_character_table_out = gate_w_e6_character_table()
+    character_table_verification_out = gate_character_table_verification()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8701,6 +8725,7 @@ def main():
         "involution_degree_constraint": involution_degree_constraint_out,
         "sign_character_and_twists": sign_character_and_twists_out,
         "w_e6_character_table": w_e6_character_table_out,
+        "character_table_verification": character_table_verification_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

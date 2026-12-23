@@ -4977,6 +4977,29 @@ class W_E6CharacterTableTests(unittest.TestCase):
                          [[60, 60, 64, 64], [20, 24, 24, 60, 80, 90], [10]])
 
 
+class CharacterTableVerificationTests(unittest.TestCase):
+    """Orthogonality, FS indicators and sign-twist pairing of the W(E6) table (K3037)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "character_table_verification.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_orthogonality_fs(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["row_orthonormal"])
+        self.assertTrue(d["column_orthogonality"])
+        self.assertEqual(d["fs_indicators"], ["1"] * 25)
+
+    def test_sign_twist(self):
+        d = self.d
+        self.assertEqual(d["sign_twist_fixed_degrees"], [10, 20, 60, 80, 90])
+        self.assertEqual(d["sign_twist_fixed_indices"], [4, 9, 18, 21, 24])
+        self.assertEqual(d["sign_twist_pairs"][0], [1])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
