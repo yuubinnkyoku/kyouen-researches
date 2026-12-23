@@ -1,0 +1,345 @@
+{
+  "method": "two independent W(G2)=D12 models: exact Q(sqrt(3)) 2x2 reflection matrices on the 12 G2 roots, and the abstract dihedral permutation action on the same 12 labelled roots; line action on the 6 antipodal pairs without sign canonicalisation",
+  "summary": {
+    "group": "W(G2) = D12",
+    "order": 12,
+    "n_classes": 6,
+    "n_roots": 12,
+    "long_roots": 6,
+    "short_roots": 6,
+    "n_lines": 6,
+    "class_size_multiset": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "class_size_sum": 12,
+    "n_distinct_charpoly": 5,
+    "charpoly_collision_group_sizes": [
+      2
+    ],
+    "charpoly_collision_groups": [
+      {
+        "charpoly": "x^2 + (0)x + (-1)",
+        "multiplicity": 2,
+        "class_ids": [
+          4,
+          5
+        ],
+        "class_sizes": [
+          3,
+          3
+        ]
+      }
+    ],
+    "n_distinct_signed_rootct": 5,
+    "signed_rootct_collision_group_sizes": [
+      2
+    ],
+    "signed_rootct_collision_groups": [
+      {
+        "signed_rootct": "2^5 1^2",
+        "multiplicity": 2,
+        "class_ids": [
+          4,
+          5
+        ],
+        "class_sizes": [
+          3,
+          3
+        ]
+      }
+    ],
+    "n_distinct_line_rootct": 3,
+    "line_rootct_collision_group_sizes": [
+      2,
+      2,
+      2
+    ],
+    "line_rootct_collision_groups": [
+      {
+        "line_rootct": "1^6",
+        "multiplicity": 2,
+        "class_ids": [
+          0,
+          1
+        ],
+        "class_sizes": [
+          1,
+          1
+        ]
+      },
+      {
+        "line_rootct": "2^2 1^2",
+        "multiplicity": 2,
+        "class_ids": [
+          4,
+          5
+        ],
+        "class_sizes": [
+          3,
+          3
+        ]
+      },
+      {
+        "line_rootct": "3^2",
+        "multiplicity": 2,
+        "class_ids": [
+          2,
+          3
+        ],
+        "class_sizes": [
+          2,
+          2
+        ]
+      }
+    ],
+    "line_rootct_type_counts_per_class": {
+      "1^6": 2,
+      "2^2 1^2": 2,
+      "3^2": 2
+    },
+    "line_rootct_type_counts_per_element": {
+      "2^2 1^2": 6,
+      "3^2": 4,
+      "1^6": 2
+    },
+    "signed_refines_charpoly": true,
+    "charpoly_refines_signed": true,
+    "signed_strict_refinement_of_charpoly": false,
+    "line_refines_charpoly": false,
+    "charpoly_refines_line": true,
+    "signed_refines_line": true,
+    "line_refines_signed": false,
+    "element_order_distribution": {
+      "1": 1,
+      "2": 7,
+      "3": 2,
+      "6": 2
+    },
+    "kernel_of_line_action_is_center": true,
+    "line_action_kernel_size": 2,
+    "line_action_image_size": 6,
+    "line_action_image_is_S3": true,
+    "abstract_model_same_permutation_group": true,
+    "abstract_model_signed_type_counts": {
+      "2^5 1^2": 6,
+      "3^4": 2,
+      "6^2": 2,
+      "1^12": 1,
+      "2^6": 1
+    },
+    "abstract_model_line_type_counts": {
+      "2^2 1^2": 6,
+      "3^2": 4,
+      "1^6": 2
+    }
+  },
+  "claim_checks_against_K3066_bullet": {
+    "order_12": true,
+    "classes_6": true,
+    "roots_12": true,
+    "charpoly_distinct_5": true,
+    "signed_rootct_distinct_5": true,
+    "line_rootct_distinct_5_CLAIMED": false,
+    "two_reflections_collide_in_charpoly": true,
+    "two_reflections_collide_in_signed": true,
+    "two_reflections_collide_in_line": true,
+    "reflection_charpoly_x2_minus_1": true,
+    "reflection_signed_type_2^5_1^2": true
+  },
+  "all_claims_holding": true,
+  "class_table": [
+    {
+      "class_id": 0,
+      "class_size": 1,
+      "element_order": 2,
+      "elements": [
+        "r^3"
+      ],
+      "charpoly_high_to_low": [
+        1,
+        2,
+        1
+      ],
+      "charpoly": "x^2 + (2)x + (1)",
+      "signed_root_cycle_type": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "signed_root_cycle_type_str": "2^6",
+      "line_root_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "line_root_cycle_type_str": "1^6"
+    },
+    {
+      "class_id": 1,
+      "class_size": 1,
+      "element_order": 1,
+      "elements": [
+        "r^0"
+      ],
+      "charpoly_high_to_low": [
+        1,
+        -2,
+        1
+      ],
+      "charpoly": "x^2 + (-2)x + (1)",
+      "signed_root_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "signed_root_cycle_type_str": "1^12",
+      "line_root_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "line_root_cycle_type_str": "1^6"
+    },
+    {
+      "class_id": 2,
+      "class_size": 2,
+      "element_order": 3,
+      "elements": [
+        "r^2",
+        "r^4"
+      ],
+      "charpoly_high_to_low": [
+        1,
+        1,
+        1
+      ],
+      "charpoly": "x^2 + (1)x + (1)",
+      "signed_root_cycle_type": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "signed_root_cycle_type_str": "3^4",
+      "line_root_cycle_type": [
+        3,
+        3
+      ],
+      "line_root_cycle_type_str": "3^2"
+    },
+    {
+      "class_id": 3,
+      "class_size": 2,
+      "element_order": 6,
+      "elements": [
+        "r^1",
+        "r^5"
+      ],
+      "charpoly_high_to_low": [
+        1,
+        -1,
+        1
+      ],
+      "charpoly": "x^2 + (-1)x + (1)",
+      "signed_root_cycle_type": [
+        6,
+        6
+      ],
+      "signed_root_cycle_type_str": "6^2",
+      "line_root_cycle_type": [
+        3,
+        3
+      ],
+      "line_root_cycle_type_str": "3^2"
+    },
+    {
+      "class_id": 4,
+      "class_size": 3,
+      "element_order": 2,
+      "elements": [
+        "r^3 s",
+        "r^5 s",
+        "r^1 s"
+      ],
+      "charpoly_high_to_low": [
+        1,
+        0,
+        -1
+      ],
+      "charpoly": "x^2 + (0)x + (-1)",
+      "signed_root_cycle_type": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "signed_root_cycle_type_str": "2^5 1^2",
+      "line_root_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "line_root_cycle_type_str": "2^2 1^2"
+    },
+    {
+      "class_id": 5,
+      "class_size": 3,
+      "element_order": 2,
+      "elements": [
+        "r^4 s",
+        "r^2 s",
+        "r^0 s"
+      ],
+      "charpoly_high_to_low": [
+        1,
+        0,
+        -1
+      ],
+      "charpoly": "x^2 + (0)x + (-1)",
+      "signed_root_cycle_type": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "signed_root_cycle_type_str": "2^5 1^2",
+      "line_root_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "line_root_cycle_type_str": "2^2 1^2"
+    }
+  ]
+}

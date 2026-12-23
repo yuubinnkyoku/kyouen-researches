@@ -114,8 +114,9 @@ JSON が正本)。
 - ゲート `CFGSTAT10/*` (run.py)、テスト `ConfigStats10Tests`。
 - 全 55 対の cross moment 係数式・q=2 orbit 重み・Haar 相関符号・同変同型相関 1 を check。
 - opencode 無料枠は round 5 時点で deepseek/muse とも usage limit; 本項目は
-  lead 計算 + script 内自己チェック。DSH subagent (census-verifier, f4-g2-checker)
-  の結果は K3069/K3066 に追記予定。
+  lead 計算 + script 内自己チェック (24 q 直接評価、q=2 orbit 重み、Haar 相関の
+  同変同型相関 1)。入力の π_S (cycle type) は DSH subagent census-verifier が
+  K3069 で独立確認済み。K3070 のモーメント自体の独立再計算は未実施 (次回課題)。
 
 ## 限界
 

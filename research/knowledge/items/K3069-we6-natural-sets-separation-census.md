@@ -41,6 +41,18 @@ artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_round4_ds_verify_20261224.md
   role: source
   note: "round 4 deepseek brief (free usage limit で回答未完了; 予備 flint が部分確認)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_census_verify_report.md
+  role: verifier
+  note: "DSH subagent census-verifier の独立検証 (全 250 cycle type・distinct・collision・pair separation・char 分解・同変同型すべて confirmed; zeta storage の location caveat あり)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_census_verify_results.json
+  role: verifier
+  note: "独立再計算の 250 cycle types・fixed counts・全比較結果"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/verify_census.py
+  role: verifier
+  note: "DSH subagent の独立 script (conjugacy classes/NS action/sets/actions を独自実装; 参考 script は実行せず)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/verify_companion_zeta.py
+  role: verifier
+  note: "census JSON 外の 4 primary sets の zeta を companion outputs と照合する script"
 ---
 
 ## 設定
@@ -98,8 +110,11 @@ artifacts:
 
 - π135 = πflags135 の一致は下記の W-同変同型から。
 - 351 all pairs の分解は π135+π216 (disjoint union) と一致。
-- 完全な 25×10 cycle type・zeta 文字列は `output/we6_set_census.json` の
-  `cycle_types` / `zeta_functions_of_incidence_schemes` にある。
+- 完全な 25×10 cycle type は `output/we6_set_census.json` の `cycle_types` にある。
+  zeta 文字列は同 JSON の `zeta_functions_of_incidence_schemes` に 6 incidence
+  schemes 分、lines27/ds36/tri45/sixers72 の 4 集合分は companion outputs
+  (`scheme_zeta_functions.json`, `root_double_six_zeta.json`) にある
+  (census JSON に 10 集合すべての zeta 文字列が入っているわけではない; verifier の caveat)。
 
 ### 3. W(E6)-同変同型 (生成元で equivariance を検証)
 
@@ -115,14 +130,20 @@ artifacts:
 
 - ゲート `WE6CENSUS/*` (run.py)、テスト `We6SetCensusTests`。
 - 全 action の bijectivity、char 分解の整数性・再構成、distinct/collision 数を check。
-- **round 4 の subagent 状況**: `opencode/deepseek-v4.1-flash-free` と
-  `opencode/muse-ember-1.1-free` は round 4 では **"Free usage limit reached"** で
-  回答未完了 (deepseek は data 読み込み途中、muse は文献検索途中)。
-  予備の `opencode/flint-v1.1-free` に独立検証を依頼したが、時間・Windows パス
-  問題により完全な独立再計算は未完 (集合構成: planes 45, sixers 72, DS partner
-  pairs 36, union sizes 12 と `we6_set_census.py` 出力の再現までは確認)。
-  従って本項目の数値は lead 計算 + script 内自己チェック (bijection・整数性・
-  同変同型・和集合) による; 独立 subagent による完全再計算は次回課題。
+- **独立検証完了 (DSH subagent census-verifier; `output/subagent_census_verify_report.md`)**:
+  - W(E6) 再列挙、25 類 (独自の共役類分類; サイズ一致)、NS action の trace/det、
+    6-cliques/3-cliques から sixers/planes を再構成、**10 集合×25 類 = 250 cycle types
+    すべて一致**; distinct/collision/pair separation 12 群 (`6/5/5/5` の誤りなし)、
+    char 分解 10 個すべて一致; flags135↔int135・sixerline432↔dsline432 の
+    W-同変同型を **全 51840 元**で確認; pairs351=135⊔216 も一致。
+  - zeta 文字列: census JSON の 6 集合 150/150、companion の 4 集合 125/125 一致。
+  - **location caveat**: census JSON 自体には 6 incidence schemes の zeta しか無く、
+    lines27/ds36/tri45/sixers72 の zeta は companion outputs にある (上記参照)。
+  - よって本項目の主要数値は独立に完全再現された。
+- **round 4 の opencode free 枠**: deepseek-v4.1-flash-free と muse-ember-1.1-free は
+  "Free usage limit reached" で回答未完了。予備 flint-v1.1-free は部分確認
+  (集合構成・script 出力の再現) のみで時間切れ。最終検証は DSH subagent
+  census-verifier が担当し、完全確認した。
 - round 1–3 の deepseek/muse 検証資産 (K3054–K3066) は保持。
 
 ## 限界
@@ -131,6 +152,6 @@ artifacts:
   (部分群の coset 等)。「72 sixers のみが単独分離」はこの 10 種に限る。
 - 分離能は 25 類の有限計算; 固定 q では present 制限 (K3062 の 1b) がある。
 - cycle type の計算は W(E6) の 51840 元を直接列挙 (e6.py の group/lines/meet と
-  sixer/tritangent 構成を再利用); 独立再計算は round4 では未完 (quota/時間)。
+  sixer/tritangent 構成を再利用); DSH census-verifier が独立再計算して完全確認済み。
 - "分離" は cycle type が異なるという意味 (permutation character の一致だけでは
   分離を意味しない; 例: 135 flags と 135 int pairs は π も cycle type も一致)。

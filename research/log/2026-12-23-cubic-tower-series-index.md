@@ -170,3 +170,18 @@ deepseek (独立検証完了: K3065 全一致, K3066 E6 flag 修正, D4/Carter c
 round4 は opencode free 枠の deepseek/muse が "Free usage limit reached" で途中終了;
 予備の `opencode/flint-v1.1-free` に独立検証を依頼したが完全再計算は未完 (部分確認のみ)。
 詳細ログ `2026-12-24-we6-set-separation-census.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 5 / 丸 326–328): 10 集合の配置点数統計・共分散と検証完了
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3070](../knowledge/items/K3070-natural-sets-configuration-stats-covariance.md) | computation | computed | **自然集合 10 種の配置点数統計と共分散**: 全 55 対の E[X_S X_T]; 平均は全閉形式; Haar 共分散全非負・相関全正 (min 1/(2√2)); flags–int・sixerline–dsline 相関 1; q=2 stack vs uniform |
+
+新ゲート `CFGSTAT10/*` (3) → **823 ゲート 0 失敗 / 500 テスト OK**。
+- round4 census の独立検証完了 (DSH census-verifier: 250/250 cycle types・分解・同変同型 confirmed;
+  zeta は census JSON に 6 incidence schemes のみ、4 primary は companion outputs と caveat 修正)。
+- F4/G2 独立検証 (DSH f4-g2-checker): F4 17/18/12 confirmed; **G2 line rootct 5→3 訂正** (K3066)。
+- opencode deepseek/muse は round5 も free usage limit; DSH subagent が検証。
+詳細ログ `2026-12-24-cubic-config-stats10-and-verifications.md`。

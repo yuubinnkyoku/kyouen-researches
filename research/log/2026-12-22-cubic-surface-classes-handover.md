@@ -1829,7 +1829,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   line rootct は粗く (A5 9, B4 12, B5 18, B6 35, D4 5, D5 14, D6 13) cross-cut。
   E6: signed=72 sixers 25/25; line=36 double sixes 24。**初版の canon 欠陥
   (± 同一視で root-line を計算) を muse が指摘 → 丸 318 で修正**。
-  F4 (25/17/18/12), G2 (6/5/5/5) は muse 計算。
+  F4 (25/17/18/12), G2 (6/5/5/3; line は muse 5→f4-g2-checker 訂正) は muse 計算 + DSH subagent f4-g2-checker 独立検証。
 - deepseek 独立検証: K3065 全数値一致; K3066 8 群の 17 fields 一致、
   E6 `charpoly_refines_line_rootct=False` の誤りを指摘 → 丸 320 で True に修正
   (charpoly 25 型全て相異なるため)。D4/Carter Lemma 27 の structural check も実施。
@@ -1856,3 +1856,24 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   flint-v1.1-free に独立検証を依頼したが完全検証は未完 (部分確認のみ)。
 - 残り: F4/G2/E7/E8 の独立計算, Gassmann/分離能の理論, 10 集合の配置点数統計,
   odd q 直接検証, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 5 / 丸 326–328): 10 集合の配置点数統計・共分散と検証完了
+
+詳細ログ: `research/log/2026-12-24-cubic-config-stats10-and-verifications.md`。
+
+- K3070: 10 自然集合の形重み平均/2 次/E[tX]/全 55 対 E[X_S X_T] を計算。
+  平均は全閉形式; Haar 共分散は全対非負、Haar 相関は全正
+  (min 1/(2√2)≈0.354 at tri–sixers; flags–int, sixerline–dsline は 1).
+  q=2 stack vs uniform 平均も算出; 24 q 値 & q=2 orbit 重みで一致。
+- **DSH census-verifier**: census の 250 cycle types・distinct/collision・
+  pair separation 24・char 分解・同変同型 (全 51840 元) を独立確認 (全 confirmed)。
+  caveat: census JSON の zeta は 6 incidence schemes のみ; 4 primary sets は companion。
+- **DSH f4-g2-checker**: F4 17/18/12 confirmed; **G2 line rootct 5→3 訂正**
+  (kernel {±I}, image S3 on 2 blocks)。K3066 修正済み。
+- 新ゲート CFGSTAT10/* 3 → **823 ゲート / 500 テスト** (0 failed, OK)。
+- opencode deepseek/muse は round5 も free usage limit; DSH subagent で検証。
+- 残り: K3070 の独立再計算, E7/E8, Gassmann/分離能の理論, odd q, 高次モーメント,
+  twist/H¹。

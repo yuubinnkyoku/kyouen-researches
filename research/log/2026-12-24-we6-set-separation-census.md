@@ -91,3 +91,23 @@ round 4 は、立方曲面に付随する自然な有限 W(E6)-集合 10 種の 
 - K 項目: `research/knowledge/items/K3069-we6-natural-sets-separation-census.md`
 - brief: `opencode_brief_round4_ds_verify_20261224.md`,
   `opencode_brief_round4_muse_20261224.md`
+
+## 追記 (round 5, DSH subagent 検証完了 / 丸 327)
+
+- **census-verifier** (`output/subagent_census_verify_report.md`,
+  `verify_census.py`, `output/subagent_census_verify_results.json`):
+  W(E6) 再列挙・独自共役類 25 類・NS action 再計算・sixers/planes の graph 再構成の上で、
+  **10 集合×25 類 = 250 cycle types 全一致**; distinct/collision/pair separation
+  (24 対: sixers72 を含む 9 + 含まない 15)、char 分解 10 個、flags135↔int135・
+  sixerline432↔dsline432 の W-同変同型 (全 51840 元で equivariance 検証)、
+  pairs351=int135⊔skew216 をすべて独立確認。**全主張 confirmed; 数値の refute なし**。
+  - **caveat**: `we6_set_census.json` の zeta 文字列は 6 incidence schemes のみ
+    (150/150 一致); lines27/ds36/tri45/sixers72 の zeta は companion outputs
+    (`scheme_zeta_functions.json`, `root_double_six_zeta.json`) にあり 125/125 一致。
+    K3069 の記述をこの位置関係に合わせて修正済み。
+- **f4-g2-checker** (`output/subagent_f4g2_verify_report.md`, `verify_f4.py`,
+  `verify_g2.py`, `output/subagent_f4g2_f4.json`, `subagent_f4g2_g2.json`):
+  F4 (25 類, 48 roots) を 2 通りの生成法で 1152 元・25 類と再構成し
+  17/18/12 を confirmed; G2 は charpoly 5, signed 5 だが **line rootct は 3**
+  (muse の 5 は誤り; kernel {±I}, image S3 on 2 blocks) と訂正。
+  → K3066 の G2 line を 5→3 に修正。

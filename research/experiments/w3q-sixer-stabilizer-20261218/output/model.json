@@ -1002,6 +1002,11 @@
   ],
   "q_values": 24
  },
+ "config_stats_10sets": {
+  "cross_pairs": 55,
+  "min_haar_corr": 0.35355339059327373,
+  "schemes": 10
+ },
  "constructed": {
   "(2, 1, 1, 1, 1)": {
    "counts": [
@@ -11424,10 +11429,47 @@
    ],
    "gate": "WE6CENSUS/equivariant_isomorphisms_flags_int_sixerline_dsline_union",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     "8",
+     "-13",
+     "37",
+     "-62",
+     "48"
+    ],
+    [
+     "2",
+     "-1",
+     "0",
+     "0",
+     "1"
+    ]
+   ],
+   "gate": "CFGSTAT10/means_second_trace_coeffs_10_sets",
+   "ok": true
+  },
+  {
+   "detail": [
+    55,
+    0.35355339059327373
+   ],
+   "gate": "CFGSTAT10/cross_moments_55_haar_cov_nonneg_corr_positive_1_for_isomorphic",
+   "ok": true
+  },
+  {
+   "detail": [
+    24,
+    0,
+    0
+   ],
+   "gate": "CFGSTAT10/24q_q2_orbit_uniform_means",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 820,
+ "gates_total": 823,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

@@ -129,7 +129,7 @@ trace モーメントの文献照合、twist/H¹。
   分離は A4,A5,D5,E6 が全類、B4 20→17, B5 36→32, B6 65→56, D4 13→9, D6 37→32
   は衝突残留。root-line ct ははるかに粗く cross-cut。E6 は signed (72 sixers) 25/25、
   line (36 double sixes) 24。**初版 (丸316) は canon で ± を同一視し root-line を
-  計算していた (muse が指摘; 丸318 で修正)**。F4 (25/17/18/12), G2 (6/5/5/5) は
+  計算していた (muse が指摘; 丸318 で修正)**。F4 (25/17/18/12), G2 (6/5/5/3; line は muse 5→f4-g2-checker 訂正) は
   muse 計算。
 - 検証: **817 ゲート 0 失敗 / 494 テスト OK**; K3065–K3066 validation エラー 0。
   subagent: muse round3 review (21.6KB; Das 係数分解, canon 欠陥指摘, F4/G2,
@@ -153,3 +153,24 @@ trace モーメントの文献照合、twist/H¹。
 - 検証: **820 ゲート 0 失敗 / 497 テスト OK**; K3069 validation エラー 0。
 - opencode free 枠: round4 は deepseek/muse が "Free usage limit reached" で途中終了;
   代替として `opencode/flint-v1.1-free` に独立検証を依頼したが完全再計算は未完 (部分確認のみ)。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 5 / 丸 326–328): 10 集合の配置点数統計・共分散と round4 検証完了
+
+詳細: `research/log/2026-12-24-cubic-config-stats10-and-verifications.md`。
+
+- K3070: 10 自然集合の X_S について、平均・2 次モーメント・E[tX]・全 55 対の
+  E[X_S X_T] を厳密計算。平均は全て閉形式 (lines 1, ds 1−q⁻¹, tri 1,
+  sixers 1−q⁻¹+q⁻⁴, int 1, skew 1−q⁻¹+q⁻⁴, pairs 2−q⁻¹+q⁻⁴, flags 1,
+  sixerline/dsline 1−q⁻¹+q⁻²−q⁻³+2q⁻⁴)。**Haar 共分散は全 55 対で非負、
+  Haar 相関は全て正 (min 1/(2√2) ≈ 0.354 at tri–sixers)**; flags–int と
+  sixerline–dsline は相関 1; int–pairs = 13/14。q=2 の stack vs uniform 平均も。
+- **round4 census 独立検証完了** (DSH subagent census-verifier): 250/250 cycle types、
+  distinct/collision/pair separation、char 分解、同変同型 (全 51840 元) すべて confirmed。
+  caveat: census JSON の zeta 文字列は 6 incidence schemes のみ; 4 primary sets は
+  companion outputs (K3069 修正済み)。
+- **F4/G2 独立検証** (DSH subagent f4-g2-checker): F4 17/18/12 confirmed;
+  **G2 line rootct は 5→3 に訂正** (muse の誤り; K3066 修正済み)。
+- 検証: **823 ゲート 0 失敗 / 500 テスト OK**; K3066/K3069/K3070 validation エラー 0。
+- opencode deepseek/muse は round 5 も free usage limit; DSH subagent が検証を担当。
