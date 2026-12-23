@@ -1,0 +1,14 @@
+group enumerated: 51840
+distinct (27, sixer, tritangent) cycle-type keys: 25
+distinct cycle types: 27:20 72:25 45:24 combined:25
+collisions 27: [['C10', 'C12', 'C23'], ['C11', 'C9'], ['C17', 'C3'], ['C19', 'C5']]
+collisions 72: []
+collisions 45: [['C18', 'C19']]
+combined collisions: []
+char decompositions:
+  27 [(1, 1, 1), (3, 6, 1), (11, 20, 1)]
+  72 [(1, 1, 1), (3, 6, 1), (8, 15, 1), (11, 20, 1), (15, 30, 1)]
+  45 [(1, 1, 1), (11, 20, 1), (13, 24, 1)]
+pi_checks: {'27': True, '72': True, '45': True} ext_mismatch: 0
+refinement: [(['C10', 'C12', 'C23'], 3, 3), (['C11', 'C9'], 2, 2), (['C17', 'C3'], 2, 2), (['C19', 'C5'], 2, 2)]
+checks: {'no_mismatch_in_cycle_types': True, 'all_25_classes_matched': True, 'sixer_fixed_values_match_stored': True, 'char_decompositions_integral': True, 'pi27_reconstruction': True, 'pi72_reconstruction': True, 'pi45_reconstruction': True, 'pi27_is_1_plus_chi6_plus_chi20': True, 'pi72_is_1_plus_chi6_plus_chi15_plus_chi20_plus_chi30': True, 'pi45_is_1_plus_chi20_plus_chi24': True, 'extension_point_counts_match_character_values': True, 'all_three_zeta_functions_together_separate_25': True}
