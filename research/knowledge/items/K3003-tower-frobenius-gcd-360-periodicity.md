@@ -134,3 +134,9 @@ W(E6) の現れるクラス位数は {1,2,3,4,5,6,8,9,10,12} で、**L = lcm = 3
 - target_d(c) が gcd(d,360) のみに依存するので、任意の W(E6) クラス関数 f について
   f(target_d(c)) は gcd 型のみ (trace, order, cycle_type_27, sixers_fixed, ...)。
   trace 分布表 (24 型) と 63 fields の検証は K3016。
+
+
+## 追記 (round 68, K3017): 対照 — 非 rational W(H4) では gcd 型性が壊れる
+
+- W(E6) の 24 型 = τ(360) は rational 性の帰結。W(H4) では d=1..120 で 18 型 (τ(60)=12 超)、
+  d=1 と d=7 (同じ gcd 1) で signature が異なる。

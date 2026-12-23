@@ -104,3 +104,9 @@ G の全ての g について `class(g^d)` が gcd(d, |g|) だけに決まる
 
 - 結晶的 Weyl 群: W(E7) rational, W(B7) rational, W(D7) rational。
   未判定は W(E8) のみ。非結晶的 H2, H3, H4 は非 rational。
+
+
+## 追記 (round 68, K3017): 非 rational 側の具体的失敗 (W(H4))
+
+- W(H4): d=1..120 で class map signature 18 種 (τ(60)=12); sig(d)≠sig(gcd(d,60)) が 48 d;
+  最小反例 d=1 vs d=7。rational な W(E6) は 24 型=τ(360) ちょうど。

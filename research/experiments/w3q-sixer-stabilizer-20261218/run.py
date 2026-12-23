@@ -7283,6 +7283,32 @@ def gate_gcd_class_function_table():
             "n_t_histograms": 24}
 
 
+def gate_h4_gcd_failure():
+    """Non-rational W(H4): gcd-type dependence of the class map fails (K3017)."""
+    import json
+    with open(os.path.join(OUT, "h4_gcd_failure.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("H4FAIL/gcd_dependence_fails_for_H4_18_signatures_vs_tau60_12",
+         d["n_elements"] == 14400 and d["n_classes"] == 34
+         and d["n_distinct_signatures"] == 18 and d["tau_60"] == 12
+         and d["n_failure_d"] == 48
+         and ch["gcd_dependence_fails_for_H4"] is True
+         and ch["signature_count_exceeds_tau60"] is True
+         and ch["group_14400_elements_34_classes"] is True
+         and all(ch.values()),
+         [d["n_distinct_signatures"], d["tau_60"], d["n_failure_d"]])
+    gate("H4FAIL/explicit_pair_1_7_same_gcd_diff_signature",
+         d["first_pair_same_gcd_diff_signature"] == [1, 7, 1]
+         and ch["explicit_pair_same_gcd_different_signature"] is True
+         and 7 in d["d_with_gcd60_dependence_failure"]
+         and 1 not in d["d_with_gcd60_dependence_failure"],
+         [d["first_pair_same_gcd_diff_signature"],
+          d["d_with_gcd60_dependence_failure"][:8]])
+    return {"n_signatures": 18, "tau_60": 12, "n_failure_d": 48,
+            "pair": [1, 7, 1]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7983,6 +8009,7 @@ def main():
     e8_invariant_vacuity_out = gate_e8_invariant_vacuity()
     gcd_line_invariants_out = gate_gcd_line_invariants()
     gcd_class_function_table_out = gate_gcd_class_function_table()
+    h4_gcd_failure_out = gate_h4_gcd_failure()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8230,6 +8257,7 @@ def main():
         "e8_invariant_vacuity": e8_invariant_vacuity_out,
         "gcd_line_invariants": gcd_line_invariants_out,
         "gcd_class_function_table": gcd_class_function_table_out,
+        "h4_gcd_failure": h4_gcd_failure_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

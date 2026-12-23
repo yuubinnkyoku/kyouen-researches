@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (752 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (432 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (754 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (434 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1432,4 +1432,17 @@ uv run --locked python -m unittest test_sixer   # テスト (432 個, ~35 秒)
 - 24 型の trace ヒストグラムを確定; 63 fields (2268 rows) で t と点公式 #X=q²+1+qt が
   全一致 (0 不一致)。d=3..6 は t キーなし、d=1,2 は行なしで未カバーと明記。
 - 新ゲート GCDCLASS/* 2 → **752 ゲート / 432 テスト**。K3016 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 68): 非 rational W(H4) での gcd 型性の失敗の定量化 (K3017)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-h4-gcd-failure.md`。
+
+- W(H4): d=1..120 の class map signature は **18 種** (τ(60)=12 より多い)。
+  sig(d)≠sig(gcd(d,60)) が 48 個の d; 最小明示反例 **d=1 vs d=7** (gcd=1)。
+- 対照: rational W(E6) は d=1..360 で 24 型 = τ(360) ちょうど。
+- 新ゲート H4FAIL/* 2 → **754 ゲート / 434 テスト**。K3017 追加。
 - lead 計算 (subagent なし)。

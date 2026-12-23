@@ -10472,10 +10472,40 @@
    ],
    "gate": "GCDCLASS/trace_hist_examples_by_gcd_type",
    "ok": true
+  },
+  {
+   "detail": [
+    18,
+    12,
+    48
+   ],
+   "gate": "H4FAIL/gcd_dependence_fails_for_H4_18_signatures_vs_tau60_12",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     7,
+     1
+    ],
+    [
+     7,
+     8,
+     9,
+     13,
+     14,
+     17,
+     18,
+     21
+    ]
+   ],
+   "gate": "H4FAIL/explicit_pair_1_7_same_gcd_diff_signature",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 752,
+ "gates_total": 754,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -10536,6 +10566,16 @@
   "checks_ok": true,
   "count03_with_class_aut": 36,
   "npoints_marginal": 35
+ },
+ "h4_gcd_failure": {
+  "n_failure_d": 48,
+  "n_signatures": 18,
+  "pair": [
+   1,
+   7,
+   1
+  ],
+  "tau_60": 12
  },
  "h4_rationality": {
   "counterexample": {

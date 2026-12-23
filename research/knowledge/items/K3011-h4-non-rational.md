@@ -77,3 +77,10 @@ K3010: 結晶的 Weyl 群 (S_n, W(B_n) n≤6, W(D_n) n≤6, W(F4), W(E6)) は ra
 ## 追記 (round 63, K3012): 対照として W(E7) は rational
 
 - W(E7) (2,903,040 元, 60 類) は rational。結晶的で残るは W(E8) のみ。
+
+
+## 追記 (round 68, K3017): gcd 型性の失敗の定量化
+
+- W(H4) の class map signature (34 類代表) を d=1..120 で計算: **18 種** (τ(60)=12 より多い)。
+  sig(d)=sig(gcd(d,60)) が 48 個の d で失敗; 最小反例 d=1 vs d=7 (gcd=1 で異なる)。
+  対照: rational な W(E6) は d=1..360 で 24 型 = τ(360)。

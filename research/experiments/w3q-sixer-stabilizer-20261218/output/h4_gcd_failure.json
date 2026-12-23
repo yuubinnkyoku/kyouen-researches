@@ -1,0 +1,48 @@
+{
+ "checks": {
+  "all_divisor_d_sigs": true,
+  "explicit_pair_same_gcd_different_signature": true,
+  "gcd_dependence_fails_for_H4": true,
+  "group_14400_elements_34_classes": true,
+  "signature_count_exceeds_tau60": true
+ },
+ "d_range": [
+  1,
+  120
+ ],
+ "d_with_gcd60_dependence_failure": [
+  7,
+  8,
+  9,
+  13,
+  14,
+  17,
+  18,
+  21,
+  23,
+  24,
+  26,
+  28,
+  32,
+  34,
+  36,
+  37,
+  39,
+  42,
+  43,
+  46
+ ],
+ "exponent_candidate": 60,
+ "first_pair_same_gcd_diff_signature": [
+  1,
+  7,
+  1
+ ],
+ "group": "W(H4)",
+ "n_classes": 34,
+ "n_distinct_signatures": 18,
+ "n_elements": 14400,
+ "n_failure_d": 48,
+ "signature_equal_for_all_divisors": true,
+ "tau_60": 12
+}

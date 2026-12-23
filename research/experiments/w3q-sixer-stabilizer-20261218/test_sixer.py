@@ -4524,6 +4524,30 @@ class GcdClassFunctionTableTests(unittest.TestCase):
         self.assertEqual(h["360"], {"7": 36})
 
 
+class H4GcdFailureTests(unittest.TestCase):
+    """Non-rational W(H4): gcd-type dependence fails (K3017)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "h4_gcd_failure.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_failure_counts(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_elements"], 14400)
+        self.assertEqual(d["n_classes"], 34)
+        self.assertEqual(d["n_distinct_signatures"], 18)
+        self.assertEqual(d["tau_60"], 12)
+        self.assertEqual(d["n_failure_d"], 48)
+
+    def test_pair_1_7(self):
+        d = self.d
+        self.assertEqual(d["first_pair_same_gcd_diff_signature"], [1, 7, 1])
+        self.assertIn(7, d["d_with_gcd60_dependence_failure"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
