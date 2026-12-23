@@ -7982,6 +7982,84 @@ def gate_root_double_six_zeta():
             "pair36_45": 25, "roots_eq_sixers": True}
 
 
+def gate_config_point_statistics():
+    """Arithmetic statistics of configuration points over all F_q forms (K3065)."""
+    import json
+    with open(os.path.join(OUT, "config_point_statistics.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    sc = d["schemes"]
+    gate("CFGSTAT/means_lines_1_tri_1_ds_1_minus_qinv_sixers_1_minus_qinv_plus_qinv4",
+         all(ch.values()) and len(d["q_values_checked"]) == 24
+         and sc["lines27"]["mean_coeffs"] == ["1", "0", "0", "0", "0"]
+         and sc["tritangent45"]["mean_coeffs"] == ["1", "0", "0", "0", "0"]
+         and sc["doublesix36"]["mean_coeffs"] == ["1", "-1", "0", "0", "0"]
+         and sc["sixers72"]["mean_coeffs"] == ["1", "-1", "0", "0", "1"],
+         [sc["lines27"]["mean_coeffs"], sc["sixers72"]["mean_coeffs"]])
+    gate("CFGSTAT/second_moment_and_trace_cross_coefficients_4_schemes",
+         sc["lines27"]["second_moment_coeffs"] == ["3", "-1", "1", "-2", "3"]
+         and sc["doublesix36"]["second_moment_coeffs"] == ["3", "-6", "4", "-1", "1"]
+         and sc["tritangent45"]["second_moment_coeffs"] == ["3", "-2", "4", "-4", "1"]
+         and sc["sixers72"]["second_moment_coeffs"] == ["5", "-10", "11", "-16", "23"]
+         and sc["lines27"]["trace_cross_coeffs"] == ["2", "0", "0", "-1", "1"]
+         and sc["doublesix36"]["trace_cross_coeffs"] == ["1", "-1", "0", "0", "2"]
+         and sc["tritangent45"]["trace_cross_coeffs"] == ["1", "0", "0", "-1", "2"]
+         and sc["sixers72"]["trace_cross_coeffs"] == ["2", "-2", "1", "-1", "3"],
+         sc["sixers72"]["second_moment_coeffs"])
+    gate("CFGSTAT/24q_direct_q2_orbit_weighted_variance_haar_limits",
+         ch["coefficient_formula_matches_direct_24q"]
+         and ch["q2_orbit_weighted_matches"]
+         and d["mismatches"] == [] and d["q2_mismatches"] == []
+         and ch["variance_identity_direct"]
+         and ch["closed_forms_for_means"] and ch["haar_means_all_1"]
+         and ch["haar_second_moments_3_3_5_3"]
+         and ch["haar_trace_cross_2_1_2_1"],
+         [len(d["q_values_checked"]), len(d["mismatches"])])
+    return {"means": [1, 1, 1, 1], "q_values": 24}
+
+
+def gate_weyl_root_separation():
+    """Root cycle type vs reflection charpoly across classical Weyl groups (K3066)."""
+    import json
+    with open(os.path.join(OUT, "weyl_root_separation.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    by = {g["name"]: g for g in d["groups"]}
+    ch = d["checks"]
+    gate("WEYLROOT/orders_classes_roots_8_groups_match_known",
+         all(ch.values()) and len(d["groups"]) == 8
+         and by["A4"]["n_classes"] == 7 and by["A5"]["n_classes"] == 11
+         and by["B4"]["n_classes"] == 20 and by["B5"]["n_classes"] == 36
+         and by["B6"]["n_classes"] == 65 and by["D4"]["n_classes"] == 13
+         and by["D5"]["n_classes"] == 18 and by["D6"]["n_classes"] == 37
+         and all(g["order"] == g["class_sizes_sum"] for g in d["groups"])
+         and d["E6_reference"]["both_separate"] is True,
+         [by["B4"]["order"], by["D4"]["n_classes"]])
+    gate("WEYLROOT/table_distinct_charpoly_vs_rootct",
+         (by["A4"]["n_distinct_charpoly"], by["A4"]["n_distinct_root_cycle_type"]) == (7, 7)
+         and (by["A5"]["n_distinct_charpoly"], by["A5"]["n_distinct_root_cycle_type"]) == (11, 9)
+         and (by["B4"]["n_distinct_charpoly"], by["B4"]["n_distinct_root_cycle_type"]) == (14, 12)
+         and (by["B5"]["n_distinct_charpoly"], by["B5"]["n_distinct_root_cycle_type"]) == (24, 18)
+         and (by["B6"]["n_distinct_charpoly"], by["B6"]["n_distinct_root_cycle_type"]) == (40, 35)
+         and (by["D4"]["n_distinct_charpoly"], by["D4"]["n_distinct_root_cycle_type"]) == (9, 5)
+         and (by["D5"]["n_distinct_charpoly"], by["D5"]["n_distinct_root_cycle_type"]) == (16, 14)
+         and (by["D6"]["n_distinct_charpoly"], by["D6"]["n_distinct_root_cycle_type"]) == (28, 13),
+         [(g, by[g]["n_distinct_charpoly"], by[g]["n_distinct_root_cycle_type"])
+          for g in ("A5", "D4", "D6")])
+    gate("WEYLROOT/D4_charpoly_refines_rootct_crosscut_B_D_E6_special",
+         by["D4"]["charpoly_refines_rootct"] is True
+         and by["D4"]["rootct_refines_charpoly"] is False
+         and by["A5"]["charpoly_refines_rootct"] is True
+         and by["A4"]["rootct_refines_charpoly"] is True
+         and all(by[g]["rootct_refines_charpoly"] is False
+                 and by[g]["charpoly_refines_rootct"] is False
+                 for g in ("B4", "B5", "B6", "D5", "D6"))
+         and by["D4"]["charpoly_collision_group_sizes"] == [3, 3]
+         and by["D4"]["rootct_collision_group_sizes"] == [5, 3, 2, 2],
+         [by["D4"]["charpoly_collision_group_sizes"],
+          by["D4"]["rootct_collision_group_sizes"]])
+    return {"groups": 8, "E6": "25/25/25", "D4": "13/9/5"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8708,6 +8786,8 @@ def main():
     zeta_trace_moments_out = gate_zeta_trace_moments()
     scheme_zeta_functions_out = gate_scheme_zeta_functions()
     root_double_six_zeta_out = gate_root_double_six_zeta()
+    config_point_statistics_out = gate_config_point_statistics()
+    weyl_root_separation_out = gate_weyl_root_separation()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8981,6 +9061,8 @@ def main():
         "zeta_trace_moments": zeta_trace_moments_out,
         "scheme_zeta_functions": scheme_zeta_functions_out,
         "root_double_six_zeta": root_double_six_zeta_out,
+        "config_point_statistics": config_point_statistics_out,
+        "weyl_root_separation": weyl_root_separation_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

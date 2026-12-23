@@ -5247,6 +5247,88 @@ class RootDoubleSixTests(unittest.TestCase):
         self.assertTrue(d["checks"]["doublesix_fixed_weighted_51840"])
 
 
+class ConfigPointStatisticsTests(unittest.TestCase):
+    """Arithmetic statistics of configuration points over all F_q forms (K3065)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "config_point_statistics.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_means(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        sc = d["schemes"]
+        self.assertEqual(sc["lines27"]["mean_coeffs"], ["1", "0", "0", "0", "0"])
+        self.assertEqual(sc["tritangent45"]["mean_coeffs"], ["1", "0", "0", "0", "0"])
+        self.assertEqual(sc["doublesix36"]["mean_coeffs"], ["1", "-1", "0", "0", "0"])
+        self.assertEqual(sc["sixers72"]["mean_coeffs"], ["1", "-1", "0", "0", "1"])
+        self.assertEqual(len(d["q_values_checked"]), 24)
+
+    def test_second_moments_and_cross(self):
+        sc = self.d["schemes"]
+        self.assertEqual(sc["lines27"]["second_moment_coeffs"],
+                         ["3", "-1", "1", "-2", "3"])
+        self.assertEqual(sc["doublesix36"]["second_moment_coeffs"],
+                         ["3", "-6", "4", "-1", "1"])
+        self.assertEqual(sc["tritangent45"]["second_moment_coeffs"],
+                         ["3", "-2", "4", "-4", "1"])
+        self.assertEqual(sc["sixers72"]["second_moment_coeffs"],
+                         ["5", "-10", "11", "-16", "23"])
+        self.assertEqual(sc["sixers72"]["trace_cross_coeffs"],
+                         ["2", "-2", "1", "-1", "3"])
+
+    def test_verified_and_variance(self):
+        d = self.d
+        self.assertEqual(d["mismatches"], [])
+        self.assertEqual(d["q2_mismatches"], [])
+        self.assertTrue(d["checks"]["coefficient_formula_matches_direct_24q"])
+        self.assertTrue(d["checks"]["variance_identity_direct"])
+        self.assertEqual(d["variance_coeffs"]["sixers72"],
+                         ["4", "-8", "10", "-16", "21", "2", "0", "0", "-1"])
+
+
+class WeylRootSeparationTests(unittest.TestCase):
+    """Root cycle type vs reflection charpoly across classical Weyl groups (K3066)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "weyl_root_separation.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_group_orders_and_counts(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        by = {g["name"]: g for g in d["groups"]}
+        self.assertEqual((by["B4"]["order"], by["B4"]["n_classes"]), (384, 20))
+        self.assertEqual((by["B5"]["order"], by["B5"]["n_classes"]), (3840, 36))
+        self.assertEqual((by["D4"]["order"], by["D4"]["n_classes"]), (192, 13))
+        self.assertEqual((by["D5"]["order"], by["D5"]["n_classes"]), (1920, 18))
+        self.assertEqual((by["B6"]["order"], by["B6"]["n_classes"]), (46080, 65))
+        self.assertEqual((by["D6"]["order"], by["D6"]["n_classes"]), (23040, 37))
+        self.assertTrue(d["E6_reference"]["both_separate"])
+
+    def test_distinct_counts(self):
+        by = {g["name"]: g for g in self.d["groups"]}
+        expected = {"A4": (7, 7), "A5": (11, 9), "B4": (14, 12), "B5": (24, 18),
+                    "B6": (40, 35), "D4": (9, 5), "D5": (16, 14), "D6": (28, 13)}
+        for name, (cp, rt) in expected.items():
+            self.assertEqual(by[name]["n_distinct_charpoly"], cp)
+            self.assertEqual(by[name]["n_distinct_root_cycle_type"], rt)
+
+    def test_refinement_relations(self):
+        by = {g["name"]: g for g in self.d["groups"]}
+        self.assertTrue(by["D4"]["charpoly_refines_rootct"])
+        self.assertFalse(by["D4"]["rootct_refines_charpoly"])
+        self.assertTrue(by["A5"]["charpoly_refines_rootct"])
+        self.assertTrue(by["A4"]["rootct_refines_charpoly"])
+        for name in ("B4", "B5", "B6", "D5", "D6"):
+            self.assertFalse(by[name]["rootct_refines_charpoly"])
+            self.assertFalse(by[name]["charpoly_refines_rootct"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

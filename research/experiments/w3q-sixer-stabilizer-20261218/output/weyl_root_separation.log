@@ -1,0 +1,11 @@
+grp    order   cl  rts   cp  root  rcol  root-refines cp  cp-refines root
+A4       120    7   20    7     7     0  True            True
+A5       720   11   30   11     9     2  False           True
+B4       384   20   32   14    12     8  False           False
+B5      3840   36   50   24    18    18  False           False
+B6     46080   65   72   40    35    27  False           False
+D4       192   13   24    9     5     4  False           True
+D5      1920   18   40   16    14     4  False           False
+D6     23040   37   60   28    13    13  False           False
+E6: {'name': 'E6', 'order': 51840, 'n_classes': 25, 'n_roots': 72, 'n_distinct_charpoly': 25, 'n_distinct_root_cycle_type': 25, 'both_separate': True}
+checks: {'orders_and_classes': True, 'B4_expected_384_20': True, 'B5_expected_3840_36': True, 'D4_expected_192_13': True, 'D5_expected_1920_18': True, 'root_counts': True, 'E6_both_separate': True, 'B6_D6_orders': True}

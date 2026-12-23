@@ -1,0 +1,337 @@
+{
+ "checks": {
+  "closed_forms_for_means": true,
+  "coefficient_formula_matches_direct_24q": true,
+  "haar_means_all_1": true,
+  "haar_second_moments_3_3_5_3": true,
+  "haar_trace_cross_2_1_2_1": true,
+  "q2_orbit_weighted_matches": true,
+  "variance_identity_direct": true
+ },
+ "closed_means": {
+  "doublesix36": "E[#double_sixes] = 1 - q^-1",
+  "lines27": "E[#lines] = 1",
+  "sixers72": "E[#sixers] = 1 - q^-1 + q^-4",
+  "tritangent45": "E[#tritangents] = 1"
+ },
+ "covariance_trace_coeffs": {
+  "doublesix36": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "2"
+  ],
+  "lines27": [
+   "1",
+   "0",
+   "0",
+   "-1",
+   "1"
+  ],
+  "sixers72": [
+   "1",
+   "-1",
+   "1",
+   "-1",
+   "2"
+  ],
+  "tritangent45": [
+   "0",
+   "0",
+   "0",
+   "-1",
+   "2"
+  ]
+ },
+ "formula": "E[X_S] = sum_C |C| P_C(q) pi_S(C) / (51840 q^4) = sum_{j=0}^4 c_j q^-j",
+ "mismatches": [],
+ "q2_mismatches": [],
+ "q_values_checked": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  13,
+  16,
+  17,
+  19,
+  23,
+  25,
+  27,
+  29,
+  31,
+  32,
+  37,
+  41,
+  43,
+  49,
+  64,
+  128
+ ],
+ "schemes": {
+  "doublesix36": {
+   "haar_mean": "1",
+   "haar_second_moment": "3",
+   "haar_trace_cross": "1",
+   "mean_coeffs": [
+    "1",
+    "-1",
+    "0",
+    "0",
+    "0"
+   ],
+   "pi_values": {
+    "C1": 36,
+    "C10": 3,
+    "C11": 0,
+    "C12": 0,
+    "C13": 0,
+    "C14": 0,
+    "C15": 1,
+    "C16": 16,
+    "C17": 4,
+    "C18": 2,
+    "C19": 6,
+    "C2": 8,
+    "C20": 0,
+    "C21": 4,
+    "C22": 1,
+    "C23": 1,
+    "C24": 0,
+    "C25": 1,
+    "C3": 12,
+    "C4": 0,
+    "C5": 2,
+    "C6": 6,
+    "C7": 0,
+    "C8": 2,
+    "C9": 3
+   },
+   "second_moment_coeffs": [
+    "3",
+    "-6",
+    "4",
+    "-1",
+    "1"
+   ],
+   "trace_cross_coeffs": [
+    "1",
+    "-1",
+    "0",
+    "0",
+    "2"
+   ]
+  },
+  "lines27": {
+   "haar_mean": "1",
+   "haar_second_moment": "3",
+   "haar_trace_cross": "2",
+   "mean_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "pi_values": {
+    "C1": 27,
+    "C10": 0,
+    "C11": 0,
+    "C12": 0,
+    "C13": 0,
+    "C14": 0,
+    "C15": 2,
+    "C16": 15,
+    "C17": 3,
+    "C18": 5,
+    "C19": 1,
+    "C2": 7,
+    "C20": 1,
+    "C21": 3,
+    "C22": 0,
+    "C23": 0,
+    "C24": 1,
+    "C25": 0,
+    "C3": 3,
+    "C4": 3,
+    "C5": 1,
+    "C6": 9,
+    "C7": 3,
+    "C8": 1,
+    "C9": 0
+   },
+   "second_moment_coeffs": [
+    "3",
+    "-1",
+    "1",
+    "-2",
+    "3"
+   ],
+   "trace_cross_coeffs": [
+    "2",
+    "0",
+    "0",
+    "-1",
+    "1"
+   ]
+  },
+  "sixers72": {
+   "haar_mean": "1",
+   "haar_second_moment": "5",
+   "haar_trace_cross": "2",
+   "mean_coeffs": [
+    "1",
+    "-1",
+    "0",
+    "0",
+    "1"
+   ],
+   "pi_values": {
+    "C1": 72,
+    "C10": 0,
+    "C11": 0,
+    "C12": 0,
+    "C13": 0,
+    "C14": 0,
+    "C15": 2,
+    "C16": 30,
+    "C17": 2,
+    "C18": 4,
+    "C19": 0,
+    "C2": 12,
+    "C20": 0,
+    "C21": 6,
+    "C22": 0,
+    "C23": 2,
+    "C24": 0,
+    "C25": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 2,
+    "C6": 12,
+    "C7": 0,
+    "C8": 0,
+    "C9": 6
+   },
+   "second_moment_coeffs": [
+    "5",
+    "-10",
+    "11",
+    "-16",
+    "23"
+   ],
+   "trace_cross_coeffs": [
+    "2",
+    "-2",
+    "1",
+    "-1",
+    "3"
+   ]
+  },
+  "tritangent45": {
+   "haar_mean": "1",
+   "haar_second_moment": "3",
+   "haar_trace_cross": "1",
+   "mean_coeffs": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "pi_values": {
+    "C1": 45,
+    "C10": 1,
+    "C11": 9,
+    "C12": 1,
+    "C13": 1,
+    "C14": 0,
+    "C15": 0,
+    "C16": 15,
+    "C17": 7,
+    "C18": 3,
+    "C19": 3,
+    "C2": 5,
+    "C20": 1,
+    "C21": 0,
+    "C22": 3,
+    "C23": 1,
+    "C24": 0,
+    "C25": 0,
+    "C3": 13,
+    "C4": 1,
+    "C5": 1,
+    "C6": 6,
+    "C7": 4,
+    "C8": 2,
+    "C9": 3
+   },
+   "second_moment_coeffs": [
+    "3",
+    "-2",
+    "4",
+    "-4",
+    "1"
+   ],
+   "trace_cross_coeffs": [
+    "1",
+    "0",
+    "0",
+    "-1",
+    "2"
+   ]
+  }
+ },
+ "title": "Arithmetic statistics of configuration point counts over all F_q cubic surfaces",
+ "variance_coeffs": {
+  "doublesix36": [
+   "2",
+   "-4",
+   "3",
+   "-1",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "lines27": [
+   "2",
+   "-1",
+   "1",
+   "-2",
+   "3",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "sixers72": [
+   "4",
+   "-8",
+   "10",
+   "-16",
+   "21",
+   "2",
+   "0",
+   "0",
+   "-1"
+  ],
+  "tritangent45": [
+   "2",
+   "-2",
+   "4",
+   "-4",
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ }
+}
