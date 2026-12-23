@@ -127,3 +127,10 @@ W(E6) の現れるクラス位数は {1,2,3,4,5,6,8,9,10,12} で、**L = lcm = 3
 
 - F_q 有理直線数は L_d(c) = Σ_{ℓ|d} ℓ·c_ℓ(c) で、サイクル長 ℓ|360 より gcd(d,360)
   のみに依存 (67 fields, 2412 rows で全一致)。
+
+
+## 追記 (round 67, K3016): クラス関数すべてが gcd 型不変量
+
+- target_d(c) が gcd(d,360) のみに依存するので、任意の W(E6) クラス関数 f について
+  f(target_d(c)) は gcd 型のみ (trace, order, cycle_type_27, sixers_fixed, ...)。
+  trace 分布表 (24 型) と 63 fields の検証は K3016。

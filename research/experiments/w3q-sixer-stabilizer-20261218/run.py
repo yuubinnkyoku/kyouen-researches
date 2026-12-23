@@ -7254,6 +7254,35 @@ def gate_gcd_line_invariants():
     return {"n_fields": 67, "mismatches": 0, "n_histograms": 24}
 
 
+def gate_gcd_class_function_table():
+    """All W(E6) class functions are gcd-type invariants; trace histograms (K3016)."""
+    import json
+    with open(os.path.join(OUT, "gcd_class_function_table.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    h = d["t_histogram_by_gcd"]
+    gate("GCDCLASS/all_class_functions_gcd_type_principle_and_t_hist_verified",
+         all(ch.values())
+         and d["trace_mismatches"] == 0 and d["point_formula_mismatches"] == 0
+         and d["n_fields_checked"] == 63 and d["n_rows_checked"] == 2268
+         and len(h) == 24
+         and all(k in d["class_function_fields"]
+                 for k in ("trace", "order", "cycle_type_27", "sixers_fixed",
+                           "t_prefix", "t1", "t2", "abcd")),
+         [d["n_fields_checked"], d["n_rows_checked"], d["trace_mismatches"]])
+    gate("GCDCLASS/trace_hist_examples_by_gcd_type",
+         h["1"] == {"-2": 1, "-1": 3, "0": 8, "1": 11, "2": 9, "3": 2,
+                    "4": 1, "5": 1}
+         and h["2"] == {"-2": 2, "0": 2, "1": 6, "2": 8, "3": 9, "4": 7,
+                        "7": 2}
+         and h["6"] == {"-2": 2, "-1": 4, "2": 4, "3": 11, "7": 15}
+         and h["72"] == {"2": 4, "7": 32}
+         and h["360"] == {"7": 36},
+         [h["1"], h["360"]])
+    return {"n_fields": 63, "n_rows": 2268, "t_mismatches": 0,
+            "n_t_histograms": 24}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7953,6 +7982,7 @@ def main():
     e8_sampling_probe_out = gate_e8_sampling_probe()
     e8_invariant_vacuity_out = gate_e8_invariant_vacuity()
     gcd_line_invariants_out = gate_gcd_line_invariants()
+    gcd_class_function_table_out = gate_gcd_class_function_table()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8199,6 +8229,7 @@ def main():
         "e8_sampling_probe": e8_sampling_probe_out,
         "e8_invariant_vacuity": e8_invariant_vacuity_out,
         "gcd_line_invariants": gcd_line_invariants_out,
+        "gcd_class_function_table": gcd_class_function_table_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

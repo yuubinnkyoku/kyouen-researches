@@ -4497,6 +4497,33 @@ class GcdLineInvariantsTests(unittest.TestCase):
         self.assertEqual(h["360"], {"27": 36})
 
 
+class GcdClassFunctionTableTests(unittest.TestCase):
+    """All W(E6) class functions are gcd-type invariants; trace histograms (K3016)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gcd_class_function_table.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_counts(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_fields_checked"], 63)
+        self.assertEqual(d["n_rows_checked"], 2268)
+        self.assertEqual(d["trace_mismatches"], 0)
+        self.assertEqual(d["point_formula_mismatches"], 0)
+
+    def test_trace_histograms(self):
+        h = self.d["t_histogram_by_gcd"]
+        self.assertEqual(len(h), 24)
+        self.assertEqual(h["1"], {"-2": 1, "-1": 3, "0": 8, "1": 11,
+                                  "2": 9, "3": 2, "4": 1, "5": 1})
+        self.assertEqual(h["2"], {"-2": 2, "0": 2, "1": 6, "2": 8, "3": 9,
+                                  "4": 7, "7": 2})
+        self.assertEqual(h["360"], {"7": 36})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
