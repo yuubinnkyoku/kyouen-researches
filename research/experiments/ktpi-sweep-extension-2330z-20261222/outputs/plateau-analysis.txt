@@ -1,0 +1,41 @@
+census: 700 members j=601..1300, non-NOFAIL: none
+
+integer dips (|s - round(s)| < 0.002, n >= 3):
+  j=678 s=3.000523 n=3 ratio=0.999996803484723 cos(4n*phi)=0.999996803484723 |diff|=0.00e+00
+  j=904 s=4.000761 n=4 ratio=0.999996803484681 cos(4n*phi)=0.999996803484681 |diff|=0.00e+00
+  j=1130 s=5.000989 n=5 ratio=0.999996803484662 cos(4n*phi)=0.999996803484662 |diff|=0.00e+00
+
+plateau analysis — n=1 (j=227..275 re-sweep):
+  block n=1: j=227..265 (len 39), frac 0.004307..0.172532
+  break after j=265 (frac=0.172532) -> j=266 (frac=0.176958, diff=-9.600e-04, rungs=[731, 2194, 3656, 5118, 5119], ratio=0.999037720)
+
+plateau analysis — n=2 (j=453..505 re-sweep):
+  block n=2: j=453..492 (len 40), frac 0.004683..0.177298
+  block n=2: j=496..496 (len 1), frac 0.195003..0.195003
+  break after j=492 (frac=0.177298) -> j=493 (frac=0.181725, diff=-2.693e-02, rungs=[1355, 4066, 6775, 6776, 9487], ratio=0.973067717)
+  break after j=496 (frac=0.195003) -> j=497 (frac=0.199429, diff=-1.133e-01, rungs=[1366, 4099, 6830, 6831, 9564], ratio=0.886671178)
+
+plateau analysis — n>=3 (j=601..1300 sweep):
+  block n=3: j=678..723 (len 46), frac 0.000523..0.199687
+  block n=4: j=904..949 (len 46), frac 0.000761..0.199922
+  block n=5: j=1130..1174 (len 45), frac 0.000989..0.195723
+  break after j=723 (frac=0.199687) -> j=724 (frac=0.204112, diff=-2.519e-02, rungs=[7, 7954, 7968, 15915, 15928], ratio=0.974811298)
+  break after j=949 (frac=0.199922) -> j=950 (frac=0.204348, diff=-2.660e-02, rungs=[9, 10437, 10455, 20883, 20900], ratio=0.973399337)
+  break after j=1174 (frac=0.195723) -> j=1175 (frac=0.200148, diff=-9.276e-04, rungs=[11, 12909, 12931, 25829, 25850], ratio=0.999069414)
+
+structural members (dips, plateau ends, first post-break):
+  j=265 s=1.172532 frac=0.172532 ratio=0.999997675113 rungs=[2, 2912, 2916, 5826, 5830] tt=[2914, 5828] verdict=NOFAIL
+  j=266 s=1.176958 frac=0.176958 ratio=0.999037719603 rungs=[731, 2194, 3656, 5118, 5119] tt=[2925, 5850] verdict=NOFAIL
+  j=492 s=2.177298 frac=0.177298 ratio=0.999997302115 rungs=[4, 5406, 5414, 10816, 10824] tt=[5410, 10820] verdict=NOFAIL
+  j=493 s=2.181725 frac=0.181725 ratio=0.973067717002 rungs=[1355, 4066, 6775, 6776, 9487] tt=[5421, 10842] verdict=NOFAIL
+  j=496 s=2.195003 frac=0.195003 ratio=0.999997345454 rungs=[4, 5450, 5458, 10904, 10912] tt=[5454, 10908] verdict=NOFAIL
+  j=497 s=2.199429 frac=0.199429 ratio=0.886671178451 rungs=[1366, 4099, 6830, 6831, 9564] tt=[5465, 10930] verdict=NOFAIL
+  j=678 s=3.000523 frac=0.000523 ratio=0.999996803485 rungs=[6, 7449, 7461, 14904, 14916] tt=[7455, 14910] verdict=NOFAIL
+  j=723 s=3.199687 frac=0.199687 ratio=0.999997189008 rungs=[6, 7944, 7956, 15894, 15906] tt=[7950, 15900] verdict=NOFAIL
+  j=724 s=3.204112 frac=0.204112 ratio=0.974811297965 rungs=[7, 7954, 7968, 15915, 15928] tt=[7961, 15922] verdict=NOFAIL
+  j=904 s=4.000761 frac=0.000761 ratio=0.999996803485 rungs=[8, 9932, 9948, 19872, 19888] tt=[9940, 19880] verdict=NOFAIL
+  j=949 s=4.199922 frac=0.199922 ratio=0.999997099444 rungs=[8, 10427, 10443, 20862, 20878] tt=[10435, 20870] verdict=NOFAIL
+  j=950 s=4.204348 frac=0.204348 ratio=0.973399337398 rungs=[9, 10437, 10455, 20883, 20900] tt=[10446, 20892] verdict=NOFAIL
+  j=1130 s=5.000989 frac=0.000989 ratio=0.999996803485 rungs=[10, 12415, 12435, 24840, 24860] tt=[12425, 24850] verdict=NOFAIL
+  j=1174 s=5.195723 frac=0.195723 ratio=0.999997038597 rungs=[10, 12899, 12919, 25808, 25828] tt=[12909, 25818] verdict=NOFAIL
+  j=1175 s=5.200148 frac=0.200148 ratio=0.999069414499 rungs=[11, 12909, 12931, 25829, 25850] tt=[12920, 25840] verdict=NOFAIL
