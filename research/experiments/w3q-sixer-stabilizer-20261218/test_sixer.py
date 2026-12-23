@@ -4836,6 +4836,29 @@ class ChiVirtualCorrectionTests(unittest.TestCase):
         self.assertLess(min(d["chi4_values"]), 0)
 
 
+class Chi2VirtualDecompositionTests(unittest.TestCase):
+    """chi_2 = 1 + chi_20 - psi_15, psi_15 irreducible degree 15 (K3030)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "chi2_virtual_decomposition.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_psi15(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["psi15_degree"], 15)
+        self.assertEqual(d["psi15_values"][0], 15)
+        self.assertEqual(d["norm1_search"]["degrees"], [1, 6, 15, 20])
+        self.assertEqual(d["norm1_search"]["n_distinct_functions"], 4)
+
+    def test_expression(self):
+        d = self.d
+        self.assertEqual(d["norm1_search"]["by_degree"]["15"]["example"],
+                         {"1": 1, "chi20": 1, "chi2": -1})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

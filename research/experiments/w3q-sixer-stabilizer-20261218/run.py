@@ -7579,6 +7579,28 @@ def gate_chi_k_virtual_correction():
     return {"obstruction": "1+20>6", "chi2_neg_classes": 4}
 
 
+def gate_chi2_virtual_decomposition():
+    """chi_2 = 1 + chi_20 - psi_15 with psi_15 irreducible of degree 15 (K3030)."""
+    import json
+    with open(os.path.join(OUT, "chi2_virtual_decomposition.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    ns = d["norm1_search"]
+    exp = [15, -1, -1, 3, -1, 3, -1, -1, 0, 2, 6, 2, 0, 0, 0, 5,
+           -3, 1, 1, -1, -1, 2, 0, 1, 0]
+    gate("CHI2DEC/chi2_equals_1_plus_chi20_minus_psi15_irreducible",
+         all(ch.values()) and d["psi15_degree"] == 15
+         and ns["degrees"] == [1, 6, 15, 20]
+         and ns["n_distinct_functions"] == 4,
+         [d["psi15_degree"], ns["degrees"]])
+    gate("CHI2DEC/psi15_values_and_norm1_search_examples",
+         d["psi15_values"] == exp
+         and ns["by_degree"]["15"]["example"] == {"1": 1, "chi20": 1, "chi2": -1}
+         and ns["by_degree"]["1"]["n_expressions"] >= 1,
+         [d["psi15_values"][:6], ns["by_degree"]["15"]["example"]])
+    return {"psi15_degree": 15, "norm1_degrees": [1, 6, 15, 20]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8292,6 +8314,7 @@ def main():
     aut_order_census_out = gate_aut_order_census()
     class_function_inner_product_table_out = gate_class_function_inner_product_table()
     chi_k_virtual_correction_out = gate_chi_k_virtual_correction()
+    chi2_virtual_decomposition_out = gate_chi2_virtual_decomposition()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8552,6 +8575,7 @@ def main():
         "aut_order_census": aut_order_census_out,
         "class_function_inner_product_table": class_function_inner_product_table_out,
         "chi_k_virtual_correction": chi_k_virtual_correction_out,
+        "chi2_virtual_decomposition": chi2_virtual_decomposition_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (777 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (457 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (779 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (459 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1621,4 +1621,16 @@ uv run --locked python -m unittest test_sixer   # テスト (457 個, ~35 秒)
 - χ₂(1)=6 だが ⟨χ₂,1⟩=1, ⟨χ₂,χ₂₀⟩=1 → 1+20>6 で実キャラクタは不可能; χ₂ は負値 (C4 −2 等)。
 - χ_k (k≥2) は Adams virtual; K3023 の「χ₂=3 既約の和」は撤回。Gram/内積表はクラス関数の内積として有効。
 - 新ゲート CHIVIRT/* 2 → **777 ゲート / 457 テスト**。K3029 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 84): χ₂ の virtual 分解と ψ₁₅ (K3030)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-chi2-virtual-decomposition.md`。
+
+- ψ₁₅ := 1+χ₂₀−χ₂ は degree 15 の既約キャラクタ; **χ₂ = 1 + χ₂₀ − ψ₁₅**。
+- 9 関数 span の norm-1 整数結合は 1, χ₆, χ₂₀, ψ₁₅ の 4 種のみ (degrees [1,6,15,20])。
+- 新ゲート CHI2DEC/* 2 → **779 ゲート / 459 テスト**。K3030 追加。
 - lead 計算 (subagent なし)。
