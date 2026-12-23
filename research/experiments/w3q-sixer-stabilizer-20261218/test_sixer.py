@@ -6088,6 +6088,41 @@ class SubsetSchemeSeparationTests(unittest.TestCase):
                                 p[S]["power_set_C12_C13"][1])
 
 
+class CharTableSnfTests(unittest.TestCase):
+    """Smith normal form of the W(E6) character table (K3095)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "character_table_snf.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_invariants_and_det(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["invariant_factors"],
+                         [1] * 6 + [2] * 6 + [6] * 4 + [12] * 2
+                         + [24] * 3 + [72, 144, 720, 51840])
+        self.assertEqual(d["det_abs"], "63895999874124585369600")
+        self.assertEqual(d["det_factorization"], {"2": 41, "3": 19, "5": 2})
+        self.assertEqual(d["largest_invariant"], 51840)
+
+    def test_p_divisible_equals_nullity(self):
+        d = self.d
+        self.assertEqual(d["divisible_by_p"], d["nullity"])
+        self.assertEqual(d["nullity"],
+                         {"2": 19, "3": 13, "5": 2, "7": 0, "11": 0, "13": 0})
+        self.assertEqual(d["ranks_mod_p"],
+                         {"2": 6, "3": 12, "5": 23, "7": 25,
+                          "11": 25, "13": 25})
+
+    def test_transpose_and_checks(self):
+        d = self.d
+        self.assertTrue(d["checks"]["snf_transpose_same"])
+        self.assertTrue(d["checks"]["det_abs_equals_product"])
+        self.assertTrue(d["checks"]["largest_invariant_is_W"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

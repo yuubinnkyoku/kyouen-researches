@@ -8882,6 +8882,39 @@ def gate_subset_scheme_separation():
             "only_sixers25": True}
 
 
+def gate_character_table_snf():
+    """Smith normal form of the W(E6) character table (K3095)."""
+    import json
+    with open(os.path.join(OUT, "character_table_snf.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    exp = [1] * 6 + [2] * 6 + [6] * 4 + [12] * 2 + [24] * 3 + [72, 144, 720, 51840]
+    gate("CHTSNF/invariant_factors_and_det_2_41_3_19_5_2",
+         all(ch.values())
+         and d["invariant_factors"] == exp
+         and d["det_abs"] == "63895999874124585369600"
+         and d["det_factorization"] == {"2": 41, "3": 19, "5": 2}
+         and d["det_sign"] == 1
+         and d["largest_invariant"] == 51840
+         and ch["det_abs_equals_product"] and ch["snf_transpose_same"],
+         [d["invariant_factors"], d["det_abs"]])
+    gate("CHTSNF/p_divisible_equals_nullity_and_mod_p_ranks",
+         d["ranks_mod_p"] == {"2": 6, "3": 12, "5": 23, "7": 25,
+                              "11": 25, "13": 25}
+         and d["nullity"] == {"2": 19, "3": 13, "5": 2, "7": 0,
+                              "11": 0, "13": 0}
+         and d["divisible_by_p"] == d["nullity"]
+         and ch["number_divisible_by_p_equals_nullity"]
+         and ch["p_ranks_2_3_5_7_11_13"],
+         [d["ranks_mod_p"], d["divisible_by_p"]])
+    gate("CHTSNF/snf_expected_largest_W_transpose_same",
+         ch["snf_expected"] and ch["largest_invariant_is_W"]
+         and ch["snf_transpose_same"] and ch["det_factorization_2_41_3_19_5_2"],
+         [ch["snf_expected"], ch["largest_invariant_is_W"]])
+    return {"invariants": exp, "det": "2^41*3^19*5^2", "largest": 51840}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9627,6 +9660,7 @@ def main():
     modp_fixed_point_congruence_out = gate_modp_fixed_point_congruence()
     c12_c13_separation_out = gate_c12_c13_separation()
     subset_scheme_separation_out = gate_subset_scheme_separation()
+    character_table_snf_out = gate_character_table_snf()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9919,6 +9953,7 @@ def main():
         "modp_fixed_point_congruence": modp_fixed_point_congruence_out,
         "c12_c13_separation": c12_c13_separation_out,
         "subset_scheme_separation": subset_scheme_separation_out,
+        "character_table_snf": character_table_snf_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -2129,3 +2129,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: C12/C13 表現論的理由, multi-subset schemes, torsion W-加群解釈,
   Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 21 / 丸 362–364): W(E6) 指標表の SNF
+
+詳細ログ: `research/log/2026-12-24-character-table-snf.md`。
+
+- K3095: 25×25 character table の整数 SNF [1⁶,2⁶,6⁴,12²,24³,72,144,720,51840];
+  |det|=2⁴¹3¹⁹5²=63895999874124585369600; 最大 invariant=|W|=51840;
+  p-divisible 数 = nullity (19,13,2,0); transpose も同じ SNF。
+- 新ゲート CHTSNF/* 3 → **872 ゲート / 549 テスト** (0 failed, OK)。
+- 残り: SNF の表現論的意味, C12/C13 の理由, torsion W-加群解釈, Hecke 代数,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

@@ -1,0 +1,83 @@
+{
+ "character_table_size": 25,
+ "checks": {
+  "det_abs_equals_product": true,
+  "det_factorization_2_41_3_19_5_2": true,
+  "largest_invariant_is_W": true,
+  "number_divisible_by_p_equals_nullity": true,
+  "p_ranks_2_3_5_7_11_13": true,
+  "snf_expected": true,
+  "snf_transpose_same": true
+ },
+ "det_abs": "63895999874124585369600",
+ "det_factorization": {
+  "2": 41,
+  "3": 19,
+  "5": 2
+ },
+ "det_sign": 1,
+ "divisible_by_p": {
+  "11": 0,
+  "13": 0,
+  "2": 19,
+  "3": 13,
+  "5": 2,
+  "7": 0
+ },
+ "invariant_factor_multiplicities": {
+  "1": 6,
+  "12": 2,
+  "144": 1,
+  "2": 6,
+  "24": 3,
+  "51840": 1,
+  "6": 4,
+  "72": 1,
+  "720": 1
+ },
+ "invariant_factors": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  6,
+  6,
+  6,
+  6,
+  12,
+  12,
+  24,
+  24,
+  24,
+  72,
+  144,
+  720,
+  51840
+ ],
+ "largest_invariant": 51840,
+ "nullity": {
+  "11": 0,
+  "13": 0,
+  "2": 19,
+  "3": 13,
+  "5": 2,
+  "7": 0
+ },
+ "ranks_mod_p": {
+  "11": 25,
+  "13": 25,
+  "2": 6,
+  "3": 12,
+  "5": 23,
+  "7": 25
+ },
+ "title": "Smith normal form of the W(E6) character table"
+}

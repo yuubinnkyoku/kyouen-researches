@@ -365,3 +365,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `SUBSET/*` (3) → **869 ゲート 0 失敗 / 546 テスト OK**。
 詳細ログ `2026-12-24-subset-scheme-separation.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 21 / 丸 362–364): W(E6) 指標表の SNF
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3095](../knowledge/items/K3095-character-table-smith-normal-form.md) | computation | computed | **W(E6) character table の SNF**: [1⁶,2⁶,6⁴,12²,24³,72,144,720,51840]; |det|=2⁴¹3¹⁹5²; p-divisible=nullity; largest=|W| |
+
+新ゲート `CHTSNF/*` (3) → **872 ゲート 0 失敗 / 549 テスト OK**。
+詳細ログ `2026-12-24-character-table-snf.md`。

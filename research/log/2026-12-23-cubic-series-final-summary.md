@@ -396,3 +396,15 @@ trace モーメントの文献照合、twist/H¹。
   (20,24,24,25,23,23,20,23,20,20; sixers のみ25)。power set 2^{#cycles} も
   C12/C13 分離 (distinct 9..23)。
 - 検証: **869 ゲート 0 失敗 / 546 テスト OK**; K3094 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 21 / 丸 362–364): W(E6) 指標表の SNF
+
+詳細: `research/log/2026-12-24-character-table-snf.md`。
+
+- K3095: 25×25 character table の整数 SNF invariant factors
+  **[1⁶,2⁶,6⁴,12²,24³,72,144,720,51840]**; **|det|=2⁴¹3¹⁹5²**;
+  最大 invariant = |W(E6)|=51840。p-divisible 数 = K3091 の nullity (19,13,2,0)。
+  transpose も同じ SNF。
+- 検証: **872 ゲート 0 失敗 / 549 テスト OK**; K3095 validation エラー 0。

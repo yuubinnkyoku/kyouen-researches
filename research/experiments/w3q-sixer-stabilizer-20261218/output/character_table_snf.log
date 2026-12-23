@@ -1,0 +1,4 @@
+invariant factors: [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 6, 6, 6, 6, 12, 12, 24, 24, 24, 72, 144, 720, 51840]
+det abs: 63895999874124585369600 factor: {2: 41, 3: 19, 5: 2} sign: 1
+ranks mod p: {2: 6, 3: 12, 5: 23, 7: 25, 11: 25, 13: 25} nullity: {2: 19, 3: 13, 5: 2, 7: 0, 11: 0, 13: 0} divisible: {2: 19, 3: 13, 5: 2, 7: 0, 11: 0, 13: 0}
+checks: {'snf_expected': True, 'det_abs_equals_product': True, 'det_factorization_2_41_3_19_5_2': True, 'number_divisible_by_p_equals_nullity': True, 'p_ranks_2_3_5_7_11_13': True, 'largest_invariant_is_W': True, 'snf_transpose_same': True}

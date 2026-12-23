@@ -516,6 +516,37 @@
   "violations": 0,
   "why": "E6 (x) Q = (A5 + A1) (x) Q with index 2; S6 acts on A5 as perm - trivial and trivially on A1 = Q(2l - sum e), so tr(sigma|E6) = (#Fix - 1) + 1 = #Fix, and tr(sigma|NS) = 1 + #Fix"
  },
+ "character_table_snf": {
+  "det": "2^41*3^19*5^2",
+  "invariants": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   6,
+   6,
+   6,
+   6,
+   12,
+   12,
+   24,
+   24,
+   24,
+   72,
+   144,
+   720,
+   51840
+  ],
+  "largest": 51840
+ },
  "character_table_verification": {
   "fixed": 5,
   "fs_all_1": true,
@@ -12653,10 +12684,74 @@
    ],
    "gate": "SUBSET/single_Fk_max_distinct_le22_power_set_C12_C13",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     6,
+     6,
+     6,
+     6,
+     12,
+     12,
+     24,
+     24,
+     24,
+     72,
+     144,
+     720,
+     51840
+    ],
+    "63895999874124585369600"
+   ],
+   "gate": "CHTSNF/invariant_factors_and_det_2_41_3_19_5_2",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "11": 25,
+     "13": 25,
+     "2": 6,
+     "3": 12,
+     "5": 23,
+     "7": 25
+    },
+    {
+     "11": 0,
+     "13": 0,
+     "2": 19,
+     "3": 13,
+     "5": 2,
+     "7": 0
+    }
+   ],
+   "gate": "CHTSNF/p_divisible_equals_nullity_and_mod_p_ranks",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "CHTSNF/snf_expected_largest_W_transpose_same",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 869,
+ "gates_total": 872,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
