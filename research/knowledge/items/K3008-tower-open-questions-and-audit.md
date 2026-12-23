@@ -101,3 +101,8 @@ K3003–K3007 の全 core JSON と独立検証 JSON を 1 本のスクリプト�
 ## 追記 (round 62, K3011): Q5 は H4 まで
 
 - W(H4) 非 rational → 非結晶的 Weyl 群 H2,H3,H4 すべて非 rational。結晶的は E7,E8 未判定。
+
+
+## 追記 (round 63, K3012): Q5 残りは E8 のみ
+
+- W(E7) rational, W(B7), W(D7) rational。結晶的 Weyl 群で未判定は W(E8) のみ。

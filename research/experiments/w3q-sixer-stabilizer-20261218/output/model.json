@@ -10339,10 +10339,27 @@
    ],
    "gate": "H4RAT/non_rational_with_coprime_power_witness",
    "ok": true
+  },
+  {
+   "detail": [
+    2903040,
+    60,
+    30
+   ],
+   "gate": "E7RAT/W_E7_2903040_elements_60_classes_exp30_rational",
+   "ok": true
+  },
+  {
+   "detail": [
+    110,
+    55
+   ],
+   "gate": "E7RAT/W_B7_110_W_D7_55_classes_rational_only_E8_open",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 742,
+ "gates_total": 744,
  "gcd_dependence_probe": {
   "D5_nonrational": true,
   "W_E6_rational": true,
@@ -13215,6 +13232,14 @@
  "verify_tower_summary": {
   "defects_fixed": 2,
   "n_checks": 81
+ },
+ "weyl_e7_rationality": {
+  "W_B7_rational": true,
+  "W_D7_rational": true,
+  "W_E7_rational": true,
+  "open": [
+   "W(E8)"
+  ]
  },
  "witness_table": {
   "field_counts": {

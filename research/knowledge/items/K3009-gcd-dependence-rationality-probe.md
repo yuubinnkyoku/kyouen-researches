@@ -98,3 +98,9 @@ G の全ての g について `class(g^d)` が gcd(d, |g|) だけに決まる
 
 - W(H4) (14400 元, 34 類) は非 rational (位数 30・m=7 の反例)。
   非結晶的 Weyl 群 H2, H3, H4 すべて非 rational; E7, E8 未判定。
+
+
+## 追記 (round 63, K3012): W(E7), W(B7), W(D7) rational
+
+- 結晶的 Weyl 群: W(E7) rational, W(B7) rational, W(D7) rational。
+  未判定は W(E8) のみ。非結晶的 H2, H3, H4 は非 rational。

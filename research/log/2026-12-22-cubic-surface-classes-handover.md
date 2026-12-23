@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (742 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (422 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (744 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (424 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1363,3 +1363,17 @@ uv run --locked python -m unittest test_sixer   # テスト (422 個, ~35 秒)
 - 結晶的 Weyl 群は判定済みすべて rational (W(E7), W(E8) 未判定)。
 - 新ゲート H4RAT/* 2 → **742 ゲート / 422 テスト**。K3011 追加。
 - subagent は起動せず (直前の連続 PI_AI_ERROR のため)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 63): W(E7), W(B7), W(D7) は rational (K3012)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-weyl-e7-rational.md`。
+
+- W(E7): 126 根置換を bytes.translate で全数 BFS (2,903,040 元, 14 s) + union-find 60 類,
+  指数 30 → **rational** (81.6 s)。
+- W(B7) 645120/110 類, W(D7) 322560/55 類 も rational。
+- 結晶的 Weyl 群で未判定は **W(E8) のみ**。非結晶的 H2,H3,H4 は非 rational。
+- 新ゲート E7RAT/* 2 → **744 ゲート / 424 テスト**。K3012 追加。
+- subagent は起動せず (直前の PI_AI_ERROR 連続のため)。

@@ -69,3 +69,8 @@ K3010: 結晶的 Weyl 群 (S_n, W(B_n) n≤6, W(D_n) n≤6, W(F4), W(E6)) は ra
 
 - 反例の witness は実行ごとに異なり得る (最初に見つかったもの)。order 30, m=7 は代表例。
 - W(E7), W(E8) は未判定。結晶的 Weyl 群 rational は予想 (未証明)。
+
+
+## 追記 (round 63, K3012): 対照として W(E7) は rational
+
+- W(E7) (2,903,040 元, 60 類) は rational。結晶的で残るは W(E8) のみ。

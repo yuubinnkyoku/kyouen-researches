@@ -7136,6 +7136,38 @@ def gate_h4_rationality():
             "counterexample": ce}
 
 
+def gate_weyl_e7_rationality():
+    """W(E7), W(B7), W(D7) are rational; only W(E8) untested (K3012)."""
+    import json
+    with open(os.path.join(OUT, "weyl_e7_rationality.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    r = d["W(E7)"]
+    b = d["W(B7)"]
+    dd = d["W(D7)"]
+    ch = d["checks"]
+    gate("E7RAT/W_E7_2903040_elements_60_classes_exp30_rational",
+         r["order"] == 2903040 and r["n_classes"] == 60
+         and r["exponent"] == 30 and r["rational"] is True
+         and r["n_roots"] == 126
+         and r["orders"] == [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 18, 30]
+         and ch["W_E7_order_2903040"] is True
+         and ch["W_E7_60_classes"] is True
+         and ch["W_E7_exponent_30"] is True
+         and ch["W_E7_rational"] is True,
+         [r["order"], r["n_classes"], r["exponent"]])
+    gate("E7RAT/W_B7_110_W_D7_55_classes_rational_only_E8_open",
+         b["order"] == 645120 and b["n_classes"] == 110
+         and b["rational"] is True
+         and dd["order"] == 322560 and dd["n_classes"] == 55
+         and dd["rational"] is True
+         and d["W(E8)"]["rational"] is None
+         and ch["all_tested_crystallographic_rational"] is True
+         and all(ch.values()),
+         [b["n_classes"], dd["n_classes"]])
+    return {"W_E7_rational": True, "W_B7_rational": True, "W_D7_rational": True,
+            "open": ["W(E8)"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7830,6 +7862,7 @@ def main():
     verifyprobe_out = gate_verify_gcd_dependence_probe()
     crystallographic_rationality_out = gate_crystallographic_rationality()
     h4_rationality_out = gate_h4_rationality()
+    weyl_e7_rationality_out = gate_weyl_e7_rationality()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8071,6 +8104,7 @@ def main():
         "verify_gcd_dependence_probe": verifyprobe_out,
         "crystallographic_rationality": crystallographic_rationality_out,
         "h4_rationality": h4_rationality_out,
+        "weyl_e7_rationality": weyl_e7_rationality_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

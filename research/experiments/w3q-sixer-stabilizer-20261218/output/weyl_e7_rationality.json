@@ -1,0 +1,88 @@
+{
+ "W(B7)": {
+  "counterexample": null,
+  "exponent": 24,
+  "n_classes": 110,
+  "order": 645120,
+  "orders": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   12,
+   14,
+   20,
+   24
+  ],
+  "rational": true
+ },
+ "W(D7)": {
+  "counterexample": null,
+  "exponent": 24,
+  "n_classes": 55,
+  "order": 322560,
+  "orders": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   12,
+   20,
+   24
+  ],
+  "rational": true
+ },
+ "W(E7)": {
+  "counterexample": null,
+  "exponent": 30,
+  "n_classes": 60,
+  "n_roots": 126,
+  "order": 2903040,
+  "orders": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   14,
+   15,
+   18,
+   30
+  ],
+  "rational": true,
+  "seconds": 66.5
+ },
+ "W(E8)": {
+  "computed": false,
+  "order": 696729600,
+  "rational": null
+ },
+ "checks": {
+  "W_B7_order_645120_classes_110": true,
+  "W_B7_rational": true,
+  "W_D7_order_322560": true,
+  "W_D7_rational": true,
+  "W_E7_60_classes": true,
+  "W_E7_exponent_30": true,
+  "W_E7_order_2903040": true,
+  "W_E7_rational": true,
+  "all_tested_crystallographic_rational": true
+ },
+ "seconds_total": 81.3
+}

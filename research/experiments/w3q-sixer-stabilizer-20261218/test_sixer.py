@@ -4389,6 +4389,35 @@ class H4RationalityTests(unittest.TestCase):
         self.assertEqual(gcd(ce["m"], ce["order"]), 1)
 
 
+class WeylE7RationalityTests(unittest.TestCase):
+    """W(E7), W(B7), W(D7) rational; only W(E8) untested (K3012)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "weyl_e7_rationality.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_e7(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        e7 = d["W(E7)"]
+        self.assertEqual(e7["order"], 2903040)
+        self.assertEqual(e7["n_classes"], 60)
+        self.assertEqual(e7["exponent"], 30)
+        self.assertTrue(e7["rational"])
+
+    def test_b7_d7_and_e8(self):
+        d = self.d
+        self.assertEqual(d["W(B7)"]["order"], 645120)
+        self.assertEqual(d["W(B7)"]["n_classes"], 110)
+        self.assertTrue(d["W(B7)"]["rational"])
+        self.assertEqual(d["W(D7)"]["order"], 322560)
+        self.assertEqual(d["W(D7)"]["n_classes"], 55)
+        self.assertTrue(d["W(D7)"]["rational"])
+        self.assertIsNone(d["W(E8)"]["rational"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
