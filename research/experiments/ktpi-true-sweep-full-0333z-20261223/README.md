@@ -53,8 +53,9 @@ round((2m+1)ρ/4) ± 3, ρ = k/2 − s) で全域再掃きした。
    （全て hi=shadow → true=diag-shared の一方向）: n=2 break 領域の
    j ≡ 0 (mod 4)（公刊は span-1 を欠損）と n ≥ 2 の hump 帯
    （公刊打ち切り族は hump でも span-1 を取りこぼす）。
-   coverage 法則 (K2857 命題 D5) の hump 帯への拡張は
-   spread = 3s − F_2 − F_3 が s* ≥ 1/3 で大きくなることから従う。
+   （coverage 法則 (K2857 命題 D5) の hump 帯への拡張は addendum §8 で
+   検証した: 必要条件方向は全域で成立するが、逆方向は s* > 1/3 の
+   hump 帯で拡張しない。）
 6. **W 公式の全域検証 [COMPUTED]**。514 個の diag 勝ち窓すべてで
    W = 2N^k sin(π/4+|ᾱ|)sin(span·φ) が relW ≤ 1.777e-15（float 精度・
    0250z の 41 レコード検証の 12.5 倍に拡大）。プラトー体制
@@ -63,6 +64,21 @@ round((2m+1)ρ/4) ± 3, ρ = k/2 − s) で全域再掃きした。
    一次形 √2/(8s*) は rel ≤ 1.05e-3 (j=44, φ 最大)・中央値 6.7e-6。
 7. **決定性 [COMPUTED]**。j=41, 452, 1170 の 2 回実行が非時間フィール
    ドで byte-identical（チャンクレコードとも一致）。
+8. **Addendum (coverage 法則の全域クロス集計) [COMPUTED]**。
+   scripts/coverage_full_check.py が K2857 命題 D5 の spread 判定
+   （span-1 生存 ⟺ spread = 3s − F₂ − F₃ ≤ threshold ∈ (5.68, 6.055)、
+   F_m = frac((2m+1)k/8)）を break 領域から全 1260 メンバーへ拡張した:
+   - **必要条件方向（hi が span-1 勝者窓を取りこぼす ⟹ spread > 6.055）
+     は全域で成立**（hi-missed 303 メンバーすべて、min spread 6.5319）。
+   - **逆方向（span-1 生存 ⟹ spread ≤ threshold) は hump 帯
+     （s* ≈ 0.36–0.43）で拡張しない**: 13 メンバー（j=533..549 帯）で
+     打ち切り族が「coset 標準構成 (s*, 1−3s*, s*, s*) でない span-1 窓」
+     を spread 6.076–6.289 で含み、それが hi の勝者窓になる
+     （例: j=539 hi 窓 rungs=[1481,1482,4445,7408,10372] vs true 窓
+     [1482,4445,7408,10371,10372]、両方 span-1）。
+   - 原因: s* > 1/3 では coset gap 構成 (s*, 1−3s*, s*, s*) の 1−3s* が
+     負に退化し、D5 の標準構成前提が崩れる。D5 自体（break 領域
+     s* ∈ (0.15, 0.26) で命題化・検証済み）は無影響。
 
 ## エピステミック状態
 
@@ -106,4 +122,6 @@ python3 scripts/true_full_analysis.py
 - outputs/true-{041-500,…,1231-1300}-slim.jsonl — 9 チャンク 1260 レコード
 - outputs/det-true-full-slim.jsonl — 決定性検証 6 レコード
 - outputs/true-full-analysis.txt — 全検証出力
+- scripts/coverage_full_check.py — addendum: D5 spread 判定の全域クロス集計
+- outputs/coverage-full-check.txt — addendum 検証出力（クラス別 spread 統計・例外 13 メンバー全列挙）
 - outputs/MANIFEST-sha256.txt — slim/det/analysis/scripts の sha256
