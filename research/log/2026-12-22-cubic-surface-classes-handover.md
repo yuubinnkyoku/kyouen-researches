@@ -1748,3 +1748,36 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 索引を K2977–K3038 (62 項目) に更新; ゲート 793 / テスト 472。
 - これにて現行ゴール (新規発想での研究前進・コミット/push・掃除) の達成とし、goal を complete にする。
   残課題 (他クラス Aut, bounds, twist の H^1) は次回以降の作業として記録。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 1 / 丸 304–309): zeta 関数 / cyclotomic Weil 多項式
+
+新ゴール (2026-12-23 23:32 開始) の最初のラウンド。zeta 関数の方向を追加した。
+詳細ログ: `research/log/2026-12-24-cubic-zeta-weil-polynomials.md`。
+
+- K3054: 25 類の χ_C=det(x−g|E6)=∏Φ_n、L_C(u)=(1−u)u⁶χ_C(1/u)=(1−u)^{m1+1}∏Φ_n^{m_n}
+  (次数 7, 自己相反, 使用位数 {1,2,3,4,5,6,8,9,12}, lcm 360)。**25 L_C は相異なる**。
+  Z_X(T)=[(1−T)(1−q²T)L_C(qT)]⁻¹; det(g)=−1 on C16–C25 = sign キャラクタ。
+- K3055: zeta は Frobenius 類を決定; 36 F2 形は 18 zeta 型 {1:7,2:8,3:1,4:1,6:1}。
+  最大 isospectral 族 C20 の 6 形 (66904,67928,68105,68109,70192,78091; 明示式)。
+- K3056: 点カウント t₁..t₄ が 25 類を分離 (t₁..t₃ は C5/C20 を分離せず); 18 F2 類は t₁..t₃。
+  6 点カウント (q=2..64) から Newton で χ_C 復元 36/36。
+- K3057: 69 field × 36 = 2484 行で class/point/line 不一致 0;
+  直接は q=2..256 の 8 field/288 行、61 field/2196 行は formula-only の整合;
+  q=2 直線は F2[t] 制限多項式で判定 (3 点判定は偽陽性); n27 予言も全 69 field 一致。
+- K3058: 24 gcd 型の base-change collision table (25 類の像数 25,11,13,7,23,6,6,...→1);
+  初合流 d 分布 (max 90); 36 形 630 ペア中 32 ペアは q=2 で既に isospectral。
+- K3059: M_k(q)=μ_k+Σ_{j=1}^4 c_{k,j}q^{-j}; M₁=1, M₂=2−q⁻³, M₃=4−3q⁻³+q⁻⁴;
+  μ_k (k=0..10)=[1,1,2,4,10,27,83,281,1059,4400,20114]。
+- K3060: #forms(C)=|PGL4(q)|·|C|P_C(q)/51840; q=2,3,4,5,7,8,16,32,64 の 225 形数が整数;
+  総和 |PGL4(q)|q⁴ (q=2: 322560)。
+- K3061: 文献照合 (Swinnerton-Dyer 1967 pp.55–71; Manin; Trepalin Table 3;
+  Niblo–Plymen–Wright; Loughran–Trepalin; Das 2020)。原典は lead 未確認。
+- 新ゲート ZETA*/ZETABC*/ZETAMOM* 10 → **803 ゲート / 480 テスト** (0 failed, OK)。
+- subagent: opencode deepseek-v4.1-flash-free (独立計算 31 checks pass) と
+  muse-ember-1.1-free (文献・理論 411 行) が今回は動作。free 枠復活。
+- K3053 は並行レーンが取得 → 本ラウンドの 8 項目は **K3054–K3061** に再採番 (丸 307)。
+- 並行レーンの untracked clean で 2 度ファイルが消えたが、DSH session log から復元し
+  すべて commit 済み (丸 304–309)。次回は小まめな commit を継続する。

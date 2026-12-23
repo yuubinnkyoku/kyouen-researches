@@ -61,3 +61,33 @@ K 項目: K2977–K3038 (62 項目)。索引: `research/log/2026-12-23-cubic-tow
 - サブエージェント (opencode CLI, deepseek v4.1 flash / muse ember) は free usage limit と
   PI_AI_ERROR のため序盤以降は lead 計算のみ。各 K 項目・ログに「subagent なし」を明記。
 - W(E8) の rationality は web の二次情報に基づく (原典 Humphreys は未確認)。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 1 / 丸 304–309): zeta 関数方向への展開
+
+新ゴールの最初のラウンドで、zeta 関数 / cyclotomic Weil 多項式の方向を開拓した。
+K 項目 **K3054–K3061 (8 項目)** を追加 (K3053 は並行レーンの class-collapse 項目)。
+
+- K3054: 25 類の χ_C=∏Φ_n、L_C (次数 7, cyclotomic, 使用位数 {1,2,3,4,5,6,8,9,12},
+  lcm 360)、自己相反 L_C(u)=−det(g)u⁷L_C(1/u)、**25 個の L_C は相異なる**。
+- K3055: zeta は Frobenius 類を決定; 36 F2 形は 18 zeta 型
+  {1:7,2:8,3:1,4:1,6:1}; 最大 isospectral 族 C20 の 6 形 (明示式 6 個)。
+- K3056: 点カウント t₁..t₄ で 25 類を分離 (t₁..t₃ は C5/C20 を分離せず);
+  18 F2 類は t₁..t₃; 6 点カウントから Newton で χ_C 復元 36/36。
+- K3057: 69 field×36 = 2484 行で 0 不一致; 直接数え上げは q=2..256 の 8 field/288 行、
+  他 61 field/2196 行は formula-only の整合; q=2 直線は F2[t] 制限多項式で判定。
+- K3058: 24 gcd 型の base-change collision table; 初合流 d 分布 (最大 90);
+  630 ペア中 32 は q=2 で isospectral。
+- K3059: M_k(q)=μ_k+Σc_{k,j}q^{-j}; M₁=1, M₂=2−q⁻³, M₃=4−3q⁻³+q⁻⁴;
+  μ_k (k=0..10)=[1,1,2,4,10,27,83,281,1059,4400,20114]。
+- K3060: #forms(C)=|PGL4(q)|·|C|P_C(q)/51840; q=2,3,4,5,7,8,16,32,64 で全 225 形数整数;
+  total=|PGL4(q)|q⁴。
+- K3061: 文献照合 (Swinnerton-Dyer 1967; Manin; Trepalin Table 3; Niblo–Plymen–Wright;
+  Loughran–Trepalin; Das 2020; 原典は lead 未確認)。
+
+検証: **803 ゲート 0 失敗 / 480 テスト OK**。opencode CLI の 2 subagent
+(deepseek-v4.1-flash-free 独立計算 31 checks pass; muse-ember-1.1-free 文献・理論 411 行) が復活。
+詳細: `research/log/2026-12-24-cubic-zeta-weil-polynomials.md`。
+残る問い: odd q 直接点カウント、sixer/tritangent スキームの zeta、他 Weyl 群の collision、
+trace モーメントの文献照合、twist/H¹。

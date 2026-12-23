@@ -101,3 +101,26 @@ round 36〜93 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2
 - `uv run --locked python run.py` → **793 ゲート 0 失敗**
 - `uv run --locked python -m unittest test_sixer` → **472 テスト OK**
 - 知識 validation (common.validate) エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 1 / 丸 304–309): zeta 関数 / cyclotomic Weil 多項式
+
+新ゴールの最初のラウンドで追加した 8 項目 (K3054–K3061)。K3053 は並行レーンの
+`K3053-class-collapse.md` (奇数 q ノルム模型) が取得したため、本シリーズの zeta 8 項目は
+K3054–K3061 に再採番した。詳細: `2026-12-24-cubic-zeta-weil-polynomials.md`。
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3054](../knowledge/items/K3054-zeta-weil-cyclotomic-polynomials.md) | computation | computed | **立方曲面の zeta 関数 = cyclotomic Weil 多項式**: 25 類の L_C (次数 7, 自己相反, lcm 360) と cyclotomic profile; 25 L_C は相異なる |
+| [K3055](../knowledge/items/K3055-zeta-determines-class-isospectral-families.md) | computation | computed | **zeta 関数は Frobenius 類を決定し、36 F2 形は 18 zeta 型**: 多重度 {1:7,2:8,3:1,4:1,6:1}; 最大 isospectral 族 C20 の 6 形 (明示式) |
+| [K3056](../knowledge/items/K3056-point-count-determinacy-and-newton-reconstruction.md) | computation | computed | **点カウントだけから Frobenius 類が決まる (最小 k)**: t₁..t₄ で 25 類; t₁..t₃ は C5/C20 衝突; 18 F2 類は t₁..t₃; Newton 復元 36/36 |
+| [K3057](../knowledge/items/K3057-zeta-prediction-69-fields-verification.md) | verification | verified | **zeta 予言の全 69 field・2484 行検証**: 直接 q=2..256 の 8 field/288 行; 61 field/2196 行は formula-only; q=2 直線は F2[t] 制限多項式; n27 全一致 |
+| [K3058](../knowledge/items/K3058-base-change-collision-table.md) | computation | computed | **base change は zeta 型を合流させるだけ**: 24 gcd 型 collision table; 初合流 d 分布 (max 90); 36 形 630 ペア中 32 は q=2 で isospectral |
+| [K3059](../knowledge/items/K3059-frobenius-trace-moments.md) | computation | computed | **全 F_q 形の Frobenius trace モーメント**: M_k(q)=μ_k+Σc_{k,j}q^{-j}; M₁=1, M₂=2−q⁻³; μ_k (k≤10) と係数表 |
+| [K3060](../knowledge/items/K3060-general-q-mass-formula-forms-by-zeta-type.md) | computation | computed | **一般 q の mass 公式と zeta 型別形数**: #forms(C)=|PGL4(q)|·|C|P_C(q)/51840; 9 q 値・225 形数が整数; total=|PGL4(q)|q⁴ |
+| [K3061](../knowledge/items/K3061-zeta-literature-crosscheck.md) | verification | verified | **zeta 表の文献照合**: Trepalin Table 3 (25 eigenvalue 型) と一致; Niblo–Plymen–Wright; Loughran–Trepalin; 原典は lead 未確認 |
+
+新ゲート `ZETA/*` (6) + `ZETABC/*` (2) + `ZETAMOM/*` (2) = 10 → **803 ゲート 0 失敗 / 480 テスト OK**。
+subagent: opencode deepseek-v4.1-flash-free (独立計算 31 checks pass),
+muse-ember-1.1-free (理論・文献 411 行)。両方とも今回動作。
