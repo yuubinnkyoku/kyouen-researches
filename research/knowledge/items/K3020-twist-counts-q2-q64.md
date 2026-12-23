@@ -64,3 +64,8 @@ F_q 上の同型類 c は Frobenius 類 (W(E6) クラス C_k) を持つ (K3003 �
 - 数えているのは「F_q 同型類の Frobenius 類ごとの個数」だけ。
   群論的な twist (H^1) の記述・|Aut| との関係は未整備 (Q3 の入口)。
 - q=64 は closure components (= exact 21) を iso classes として使用。
+
+
+## 追記 (round 74, K3021): twist 数と mass の関係 (q=2)
+
+- #forms(C) = |PGL4(F2)|·mass_C = 20160·(|C|P_C(2)/51840) が 18 類で一致 (K3021)。

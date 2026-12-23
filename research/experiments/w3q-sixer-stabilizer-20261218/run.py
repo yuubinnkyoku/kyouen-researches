@@ -7388,6 +7388,31 @@ def gate_twist_counts():
             "q64_distribution": dist["64"]}
 
 
+def gate_mass_formula_q2():
+    """Mass formula at q=2 verified on all 18 represented W(E6) classes (K3021)."""
+    import json
+    with open(os.path.join(OUT, "mass_formula_q2.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    r = d["rows"]
+    gate("MASSFORMULA/mass_formula_holds_q2_18_classes_and_total_16",
+         all(ch.values())
+         and d["total_mass"] == "16" and d["total_forms"] == 322560
+         and d["sum_size_times_P_at_2"] == 829440
+         and len(r) == 18,
+         [d["total_mass"], d["total_forms"]])
+    gate("MASSFORMULA/examples_C16_C13_C20_C24_C25_C7",
+         r["C16"]["mass"] == "1/720"
+         and r["C16"]["forms_from_mass"] == "28"
+         and r["C16"]["orbit_size_sum"] == 28
+         and r["C13"]["mass"] == "9/4" and r["C20"]["mass"] == "15/4"
+         and r["C24"]["mass"] == "7/6"
+         and r["C24"]["forms_from_mass"] == "23520"
+         and r["C25"]["mass"] == "6/5" and r["C7"]["mass"] == "5/6",
+         [r["C16"]["mass"], r["C24"]["mass"], r["C25"]["mass"]])
+    return {"n_classes": 18, "total_mass": 16, "total_forms": 322560}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8092,6 +8117,7 @@ def main():
     gcd_signature_statistics_out = gate_gcd_signature_statistics()
     e8_literature_resolution_out = gate_e8_literature_resolution()
     twist_counts_out = gate_twist_counts()
+    mass_formula_q2_out = gate_mass_formula_q2()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8343,6 +8369,7 @@ def main():
         "gcd_signature_statistics": gcd_signature_statistics_out,
         "e8_literature_resolution": e8_literature_resolution_out,
         "twist_counts": twist_counts_out,
+        "mass_formula_q2": mass_formula_q2_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

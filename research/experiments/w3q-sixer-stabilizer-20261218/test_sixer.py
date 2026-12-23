@@ -4621,6 +4621,31 @@ class TwistCountsTests(unittest.TestCase):
         self.assertEqual(dist["64"], {"2": 1, "3": 2, "4": 2, "5": 1})
 
 
+class MassFormulaQ2Tests(unittest.TestCase):
+    """Mass formula at q=2 on all 18 represented W(E6) classes (K3021)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "mass_formula_q2.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_formula(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["total_mass"], "16")
+        self.assertEqual(d["total_forms"], 322560)
+        self.assertEqual(d["sum_size_times_P_at_2"], 829440)
+        self.assertEqual(len(d["rows"]), 18)
+
+    def test_examples(self):
+        r = self.d["rows"]
+        self.assertEqual(r["C16"]["mass"], "1/720")
+        self.assertEqual(r["C16"]["forms_from_mass"], "28")
+        self.assertEqual(r["C13"]["mass"], "9/4")
+        self.assertEqual(r["C24"]["mass"], "7/6")
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

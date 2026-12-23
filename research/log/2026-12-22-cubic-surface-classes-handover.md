@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (760 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (440 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (762 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (442 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1506,3 +1506,15 @@ uv run --locked python -m unittest test_sixer   # テスト (440 個, ~35 秒)
 - `research/log/2026-12-23-cubic-tower-series-index.md` を K3019/K3020 を含む 44 項目に更新
   (K3019 文献決着, K3020 twist 数; ゲート 760 / テスト 440; 未解決を更新)。
 - コード変更なし。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 74): mass 公式の q=2・全 18 類検証 (K3021)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-mass-formula-q2.md`。
+
+- Σ_{c∈C(F2)} 1/|Aut_F2(c)| = |C|·P_C(2)/51840 が 18/18 類で一致 (aut_order と field_spectrum の整合)。
+- 全 mass = 16 = q^4; 全 F2 形数 = 20160·16 = 322560; Σ|C|P_C(2)=51840·16。
+- 新ゲート MASSFORMULA/* 2 → **762 ゲート / 442 テスト**。K3021 追加。
+- lead 計算 (subagent なし)。

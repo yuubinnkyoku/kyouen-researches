@@ -10599,10 +10599,27 @@
    ],
    "gate": "TWIST/distributions_q2_q4_q8_q16_q32_q64",
    "ok": true
+  },
+  {
+   "detail": [
+    "16",
+    322560
+   ],
+   "gate": "MASSFORMULA/mass_formula_holds_q2_18_classes_and_total_16",
+   "ok": true
+  },
+  {
+   "detail": [
+    "1/720",
+    "7/6",
+    "6/5"
+   ],
+   "gate": "MASSFORMULA/examples_C16_C13_C20_C24_C25_C7",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 760,
+ "gates_total": 762,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -12033,6 +12050,11 @@
    "3": 0,
    "9": 0
   }
+ },
+ "mass_formula_q2": {
+  "n_classes": 18,
+  "total_forms": 322560,
+  "total_mass": 16
  },
  "minimal_field_witnesses": {
   "c3_samples_tried": 12409,
