@@ -1,0 +1,191 @@
+P1 theory-window reconstruction vs corpus (633 records, kmax=None)
+per record: reconstruct min-mu window -> exact bigint W -> sha256
+compare with recorded Wdiag.sha256 (strong exact-equality check)
+
+  ... 100/633 processed (pass=100 fail=0)
+  ... 200/633 processed (pass=200 fail=0)
+  ... 300/633 processed (pass=300 fail=0)
+  ... 400/633 processed (pass=400 fail=0)
+  ... 500/633 processed (pass=500 fail=0)
+  ... 600/633 processed (pass=600 fail=0)
+P1 exact window sha: PASS=633 FAIL=0 (mu-ties=0, fallback-records=0)
+P2 span==1 max deviation: 0.000e+00 ; rung-set equality 633 / (=633 + ne=0)
+P1 float-model max rel dev: 2.177e-15 at (k=203900,t=64902) [rf floor 2.488e-15]
+P3 verdict consistency: PASS=633 FAIL=0 TIGHT=0
+
+P4 near-crossover audit (|s*-c_i| < 5e-3): 86 records
+  exact-form winner prediction vs recorded winner: AGREE=86 DISAGREE=0
+  k=80     t=25    n=0 c6 s*=0.709156808 (c+2.05e-03) pred_diag=False rec_diag=False AGREE margin=-8.160e-03
+  k=86     t=27    n=0 c4 s*=0.569113718 (c+7.81e-05) pred_diag=False rec_diag=False AGREE margin=-1.146e-02
+  k=342    t=108   n=1 c2 s*=0.349148680 (c-4.40e-03) pred_diag=False rec_diag=False AGREE margin=-1.556e-02
+  k=394    t=125   n=0 c5 s*=0.646270432 (c-1.76e-04) pred_diag=False rec_diag=False AGREE margin=-7.677e-04
+  k=418    t=132   n=1 c5 s*=0.650918266 (c+4.47e-03) pred_diag=False rec_diag=False AGREE margin=-1.433e-02
+  k=564    t=179   n=0 c7 s*=0.824532395 (c+1.31e-03) pred_diag=False rec_diag=False AGREE margin=-7.990e-03
+  k=566    t=179   n=1 c7 s*=0.824532395 (c+1.31e-03) pred_diag=False rec_diag=False AGREE margin=-8.733e-03
+  k=680    t=216   n=0 c6 s*=0.705569358 (c-1.54e-03) pred_diag=False rec_diag=False AGREE margin=-2.558e-03
+  k=684    t=216   n=2 c6 s*=0.705569358 (c-1.54e-03) pred_diag=False rec_diag=False AGREE margin=-3.805e-03
+  k=708    t=225   n=0 c4 s*=0.568499378 (c-5.36e-04) pred_diag=False rec_diag=False AGREE margin=-2.377e-03
+  k=736    t=234   n=0 c3 s*=0.431421939 (c+4.58e-04) pred_diag=False rec_diag=False AGREE margin=-2.328e-03
+  k=764    t=243   n=0 c1 s*=0.294337871 (c+1.44e-03) pred_diag=False rec_diag=False AGREE margin=-2.660e-03
+  k=766    t=243   n=1 c1 s*=0.294337871 (c+1.44e-03) pred_diag=False rec_diag=False AGREE margin=-2.882e-03
+  k=1104   t=351   n=0 c5 s*=0.648997564 (c+2.55e-03) pred_diag=False rec_diag=False AGREE margin=-7.333e-03
+  k=1390   t=442   n=0 c6 s*=0.706838946 (c-2.68e-04) pred_diag=False rec_diag=False AGREE margin=-7.374e-04
+  k=1590   t=506   n=0 b0 s*=0.176023863 (c-7.53e-04) pred_diag=False rec_diag=False AGREE margin=-4.376e-03
+  k=1592   t=506   n=1 b0 s*=0.176023863 (c-7.53e-04) pred_diag=False rec_diag=False AGREE margin=-4.407e-03
+  k=1594   t=506   n=2 b0 s*=0.176023863 (c-7.53e-04) pred_diag=False rec_diag=False AGREE margin=-4.501e-03
+  k=1612   t=513   n=0 b0 s*=0.180463695 (c+3.69e-03) pred_diag=True rec_diag=True AGREE margin=2.026e-02
+  k=1614   t=513   n=1 b0 s*=0.180463695 (c+3.69e-03) pred_diag=True rec_diag=True AGREE margin=2.023e-02
+  k=1616   t=513   n=2 b0 s*=0.180463695 (c+3.69e-03) pred_diag=True rec_diag=True AGREE margin=2.014e-02
+  k=2100   t=668   n=0 c6 s*=0.707269871 (c+1.63e-04) pred_diag=False rec_diag=False AGREE margin=-1.283e-04
+  k=2278   t=725   n=0 b0 s*=0.171940869 (c-4.84e-03) pred_diag=False rec_diag=False AGREE margin=-2.745e-02
+  k=2280   t=725   n=1 b0 s*=0.171940869 (c-4.84e-03) pred_diag=False rec_diag=False AGREE margin=-2.746e-02
+  k=2282   t=725   n=2 b0 s*=0.171940869 (c-4.84e-03) pred_diag=False rec_diag=False AGREE margin=-2.751e-02
+  k=2300   t=732   n=0 b0 s*=0.176373488 (c-4.03e-04) pred_diag=False rec_diag=False AGREE margin=-2.401e-03
+  k=2302   t=732   n=1 b0 s*=0.176373488 (c-4.03e-04) pred_diag=False rec_diag=False AGREE margin=-2.416e-03
+  k=2304   t=732   n=2 b0 s*=0.176373488 (c-4.03e-04) pred_diag=False rec_diag=False AGREE margin=-2.460e-03
+  k=2322   t=739   n=0 b0 s*=0.180805976 (c+4.03e-03) pred_diag=True rec_diag=True AGREE margin=2.211e-02
+  k=2324   t=739   n=1 b0 s*=0.180805976 (c+4.03e-03) pred_diag=True rec_diag=True AGREE margin=2.210e-02
+  k=2326   t=739   n=2 b0 s*=0.180805976 (c+4.03e-03) pred_diag=True rec_diag=True AGREE margin=2.205e-02
+  k=2470   t=786   n=0 c2 s*=0.353420983 (c-1.32e-04) pred_diag=False rec_diag=False AGREE margin=-7.120e-04
+  k=2988   t=951   n=0 b0 s*=0.172142641 (c-4.63e-03) pred_diag=False rec_diag=False AGREE margin=-2.630e-02
+  k=2990   t=951   n=1 b0 s*=0.172142641 (c-4.63e-03) pred_diag=False rec_diag=False AGREE margin=-2.631e-02
+  k=2992   t=951   n=2 b0 s*=0.172142641 (c-4.63e-03) pred_diag=False rec_diag=False AGREE margin=-2.634e-02
+  k=2994   t=951   n=3 b0 s*=0.172142641 (c-4.63e-03) pred_diag=False rec_diag=False AGREE margin=-2.638e-02
+  k=2996   t=951   n=4 b0 s*=0.172142641 (c-4.63e-03) pred_diag=False rec_diag=False AGREE margin=-2.644e-02
+  k=2998   t=951   n=5 b0 s*=0.172142641 (c-4.63e-03) pred_diag=False rec_diag=False AGREE margin=-2.652e-02
+  k=3010   t=958   n=0 b0 s*=0.176572377 (c-2.04e-04) pred_diag=False rec_diag=False AGREE margin=-1.279e-03
+  k=3012   t=958   n=1 b0 s*=0.176572377 (c-2.04e-04) pred_diag=False rec_diag=False AGREE margin=-1.287e-03
+  k=3014   t=958   n=2 b0 s*=0.176572377 (c-2.04e-04) pred_diag=False rec_diag=False AGREE margin=-1.314e-03
+  k=3016   t=958   n=3 b0 s*=0.176572377 (c-2.04e-04) pred_diag=False rec_diag=False AGREE margin=-1.357e-03
+  k=3018   t=958   n=4 b0 s*=0.176572377 (c-2.04e-04) pred_diag=False rec_diag=False AGREE margin=-1.418e-03
+  k=3020   t=958   n=5 b0 s*=0.176572377 (c-2.04e-04) pred_diag=False rec_diag=False AGREE margin=-1.496e-03
+  k=3032   t=965   n=0 b0 s*=0.181002054 (c+4.23e-03) pred_diag=True rec_diag=True AGREE margin=2.297e-02
+  k=3034   t=965   n=1 b0 s*=0.181002054 (c+4.23e-03) pred_diag=True rec_diag=True AGREE margin=2.297e-02
+  k=3036   t=965   n=2 b0 s*=0.181002054 (c+4.23e-03) pred_diag=True rec_diag=True AGREE margin=2.294e-02
+  k=3038   t=965   n=3 b0 s*=0.181002054 (c+4.23e-03) pred_diag=True rec_diag=True AGREE margin=2.290e-02
+  k=3040   t=965   n=4 b0 s*=0.181002054 (c+4.23e-03) pred_diag=True rec_diag=True AGREE margin=2.284e-02
+  k=3042   t=965   n=5 b0 s*=0.181002054 (c+4.23e-03) pred_diag=True rec_diag=True AGREE margin=2.276e-02
+  k=3180   t=1012  n=0 c2 s*=0.353599894 (c+4.65e-05) pred_diag=False rec_diag=False AGREE margin=-4.502e-05
+  k=3382   t=1076  n=0 c7 s*=0.822665753 (c-5.58e-04) pred_diag=True rec_diag=True AGREE margin=3.055e-03
+  k=3384   t=1076  n=1 c7 s*=0.822665753 (c-5.58e-04) pred_diag=True rec_diag=True AGREE margin=3.034e-03
+  k=3554   t=1131  n=0 c3 s*=0.428891443 (c-2.07e-03) pred_diag=True rec_diag=True AGREE margin=8.590e-03
+  k=3582   t=1140  n=0 c1 s*=0.291728157 (c-1.17e-03) pred_diag=True rec_diag=True AGREE margin=1.444e-03
+  k=3584   t=1140  n=1 c1 s*=0.291728157 (c-1.17e-03) pred_diag=True rec_diag=True AGREE margin=1.433e-03
+  k=3698   t=1177  n=0 b0 s*=0.172278504 (c-4.50e-03) pred_diag=False rec_diag=False AGREE margin=-2.553e-02
+  k=3700   t=1177  n=1 b0 s*=0.172278504 (c-4.50e-03) pred_diag=False rec_diag=False AGREE margin=-2.554e-02
+  k=3702   t=1177  n=2 b0 s*=0.172278504 (c-4.50e-03) pred_diag=False rec_diag=False AGREE margin=-2.555e-02
+  k=3704   t=1177  n=3 b0 s*=0.172278504 (c-4.50e-03) pred_diag=False rec_diag=False AGREE margin=-2.558e-02
+  k=3706   t=1177  n=4 b0 s*=0.172278504 (c-4.50e-03) pred_diag=False rec_diag=False AGREE margin=-2.562e-02
+  k=3708   t=1177  n=5 b0 s*=0.172278504 (c-4.50e-03) pred_diag=False rec_diag=False AGREE margin=-2.567e-02
+  k=3720   t=1184  n=0 b0 s*=0.176706846 (c-6.98e-05) pred_diag=False rec_diag=False AGREE margin=-7.170e-04
+  k=3722   t=1184  n=1 b0 s*=0.176706846 (c-6.98e-05) pred_diag=False rec_diag=False AGREE margin=-7.227e-04
+  k=3724   t=1184  n=2 b0 s*=0.176706846 (c-6.98e-05) pred_diag=False rec_diag=False AGREE margin=-7.398e-04
+  k=3726   t=1184  n=3 b0 s*=0.176706846 (c-6.98e-05) pred_diag=False rec_diag=False AGREE margin=-7.683e-04
+  k=3728   t=1184  n=4 b0 s*=0.176706846 (c-6.98e-05) pred_diag=False rec_diag=False AGREE margin=-8.083e-04
+  k=3730   t=1184  n=5 b0 s*=0.176706846 (c-6.98e-05) pred_diag=False rec_diag=False AGREE margin=-8.596e-04
+  k=3742   t=1191  n=0 b0 s*=0.181135158 (c+4.36e-03) pred_diag=True rec_diag=True AGREE margin=2.402e-02
+  k=3744   t=1191  n=1 b0 s*=0.181135158 (c+4.36e-03) pred_diag=True rec_diag=True AGREE margin=2.402e-02
+  k=3746   t=1191  n=2 b0 s*=0.181135158 (c+4.36e-03) pred_diag=True rec_diag=True AGREE margin=2.400e-02
+  k=3748   t=1191  n=3 b0 s*=0.181135158 (c+4.36e-03) pred_diag=True rec_diag=True AGREE margin=2.397e-02
+  k=3750   t=1191  n=4 b0 s*=0.181135158 (c+4.36e-03) pred_diag=True rec_diag=True AGREE margin=2.394e-02
+  k=3752   t=1191  n=5 b0 s*=0.181135158 (c+4.36e-03) pred_diag=True rec_diag=True AGREE margin=2.389e-02
+  k=99548  t=31687 n=0 b0 s*=0.176776326 (c-3.69e-07) pred_diag=False rec_diag=False AGREE margin=-4.878e-06
+  k=99550  t=31687 n=1 b0 s*=0.176776326 (c-3.69e-07) pred_diag=False rec_diag=False AGREE margin=-4.886e-06
+  k=99552  t=31687 n=2 b0 s*=0.176776326 (c-3.69e-07) pred_diag=False rec_diag=False AGREE margin=-4.910e-06
+  k=99554  t=31687 n=3 b0 s*=0.176776326 (c-3.69e-07) pred_diag=False rec_diag=False AGREE margin=-4.950e-06
+  k=99556  t=31687 n=4 b0 s*=0.176776326 (c-3.69e-07) pred_diag=False rec_diag=False AGREE margin=-5.006e-06
+  k=99558  t=31687 n=5 b0 s*=0.176776326 (c-3.69e-07) pred_diag=False rec_diag=False AGREE margin=-5.077e-06
+  k=203896 t=64902 n=0 b0 s*=0.176790290 (c+1.36e-05) pred_diag=True rec_diag=True AGREE margin=7.102e-05
+  k=203898 t=64902 n=1 b0 s*=0.176790290 (c+1.36e-05) pred_diag=True rec_diag=True AGREE margin=7.102e-05
+  k=203900 t=64902 n=2 b0 s*=0.176790290 (c+1.36e-05) pred_diag=True rec_diag=True AGREE margin=7.102e-05
+  k=203902 t=64902 n=3 b0 s*=0.176790290 (c+1.36e-05) pred_diag=True rec_diag=True AGREE margin=7.101e-05
+  k=203904 t=64902 n=4 b0 s*=0.176790290 (c+1.36e-05) pred_diag=True rec_diag=True AGREE margin=7.099e-05
+  k=203906 t=64902 n=5 b0 s*=0.176790290 (c+1.36e-05) pred_diag=True rec_diag=True AGREE margin=7.098e-05
+
+P5 exact crossover solve (per (t, kappa mod 8, band, crossover)):
+  t=506    k%8=6 n=0 b0: s_c=0.176796902226  shift=+2.020693e-05  1st=+2.028327e-05  resid=-7.634e-08  resid/phi^2=-0.0195  d2_pred=-0.0196  phi=1.976e-03
+  t=506    k%8=0 n=1 b0: s_c=0.176802421665  shift=+2.572637e-05  1st=+2.028327e-05  resid=+5.443e-06  resid/phi^2=+1.3936  d2_pred=+1.3946  phi=1.976e-03
+  t=506    k%8=2 n=2 b0: s_c=0.176818981705  shift=+4.228641e-05  1st=+2.028327e-05  resid=+2.200e-05  resid/phi^2=+5.6336  d2_pred=+5.6373  phi=1.976e-03
+  t=513    k%8=4 n=0 b0: s_c=0.176807099994  shift=+3.040470e-05  1st=+3.045805e-05  resid=-5.335e-08  resid/phi^2=-0.0140  d2_pred=-0.0140  phi=1.949e-03
+  t=513    k%8=6 n=1 b0: s_c=0.176812475755  shift=+3.578046e-05  1st=+3.045805e-05  resid=+5.322e-06  resid/phi^2=+1.4007  d2_pred=+1.4002  phi=1.949e-03
+  t=513    k%8=0 n=2 b0: s_c=0.176828604673  shift=+5.190938e-05  1st=+3.045805e-05  resid=+2.145e-05  resid/phi^2=+5.6453  d2_pred=+5.6428  phi=1.949e-03
+  t=725    k%8=6 n=0 b0: s_c=0.176790814432  shift=+1.411914e-05  1st=+1.415633e-05  resid=-3.720e-08  resid/phi^2=-0.0196  d2_pred=-0.0196  phi=1.379e-03
+  t=725    k%8=0 n=1 b0: s_c=0.176793503577  shift=+1.680828e-05  1st=+1.415633e-05  resid=+2.652e-06  resid/phi^2=+1.3939  d2_pred=+1.3946  phi=1.379e-03
+  t=725    k%8=2 n=2 b0: s_c=0.176801571419  shift=+2.487612e-05  1st=+1.415633e-05  resid=+1.072e-05  resid/phi^2=+5.6346  d2_pred=+5.6373  phi=1.379e-03
+  t=732    k%8=4 n=0 b0: s_c=0.176798014707  shift=+2.131941e-05  1st=+2.134562e-05  resid=-2.620e-08  resid/phi^2=-0.0140  d2_pred=-0.0140  phi=1.366e-03
+  t=732    k%8=6 n=1 b0: s_c=0.176800654700  shift=+2.395940e-05  1st=+2.134562e-05  resid=+2.614e-06  resid/phi^2=+1.4005  d2_pred=+1.4002  phi=1.366e-03
+  t=732    k%8=0 n=2 b0: s_c=0.176808575070  shift=+3.187977e-05  1st=+2.134562e-05  resid=+1.053e-05  resid/phi^2=+5.6445  d2_pred=+5.6428  phi=1.366e-03
+  t=739    k%8=2 n=0 b0: s_c=0.176805088514  shift=+2.839322e-05  1st=+2.839870e-05  resid=-5.483e-09  resid/phi^2=-0.0030  d2_pred=-0.0030  phi=1.353e-03
+  t=739    k%8=4 n=1 b0: s_c=0.176807680690  shift=+3.098539e-05  1st=+2.839870e-05  resid=+2.587e-06  resid/phi^2=+1.4126  d2_pred=+1.4112  phi=1.353e-03
+  t=739    k%8=6 n=2 b0: s_c=0.176815457598  shift=+3.876230e-05  1st=+2.839870e-05  resid=+1.036e-05  resid/phi^2=+5.6598  d2_pred=+5.6539  phi=1.353e-03
+  t=951    k%8=4 n=0 b0: s_c=0.176793109839  shift=+1.641454e-05  1st=+1.643007e-05  resid=-1.553e-08  resid/phi^2=-0.0140  d2_pred=-0.0140  phi=1.052e-03
+  t=951    k%8=6 n=1 b0: s_c=0.176794673842  shift=+1.797855e-05  1st=+1.643007e-05  resid=+1.548e-06  resid/phi^2=+1.4004  d2_pred=+1.4002  phi=1.052e-03
+  t=951    k%8=0 n=2 b0: s_c=0.176799365990  shift=+2.267069e-05  1st=+1.643007e-05  resid=+6.241e-06  resid/phi^2=+5.6440  d2_pred=+5.6428  phi=1.052e-03
+  t=951    k%8=2 n=3 b0: s_c=0.176807186697  shift=+3.049140e-05  1st=+1.643007e-05  resid=+1.406e-05  resid/phi^2=+12.7171  d2_pred=+12.7139  phi=1.052e-03
+  t=951    k%8=4 n=4 b0: s_c=0.176818136656  shift=+4.144136e-05  1st=+1.643007e-05  resid=+2.501e-05  resid/phi^2=+22.6203  d2_pred=+22.6134  phi=1.052e-03
+  t=951    k%8=6 n=5 b0: s_c=0.176832216836  shift=+5.552154e-05  1st=+1.643007e-05  resid=+3.909e-05  resid/phi^2=+35.3544  d2_pred=+35.3413  phi=1.052e-03
+  t=958    k%8=2 n=0 b0: s_c=0.176798598762  shift=+2.190346e-05  1st=+2.190673e-05  resid=-3.262e-09  resid/phi^2=-0.0030  d2_pred=-0.0030  phi=1.044e-03
+  t=958    k%8=4 n=1 b0: s_c=0.176800140892  shift=+2.344560e-05  1st=+2.190673e-05  resid=+1.539e-06  resid/phi^2=+1.4123  d2_pred=+1.4112  phi=1.044e-03
+  t=958    k%8=6 n=2 b0: s_c=0.176804767420  shift=+2.807212e-05  1st=+2.190673e-05  resid=+6.165e-06  resid/phi^2=+5.6584  d2_pred=+5.6539  phi=1.044e-03
+  t=958    k%8=0 n=3 b0: s_c=0.176812478747  shift=+3.578345e-05  1st=+2.190673e-05  resid=+1.388e-05  resid/phi^2=+12.7356  d2_pred=+12.7249  phi=1.044e-03
+  t=958    k%8=2 n=4 b0: s_c=0.176823275547  shift=+4.658025e-05  1st=+2.190673e-05  resid=+2.467e-05  resid/phi^2=+22.6445  d2_pred=+22.6244  phi=1.044e-03
+  t=958    k%8=4 n=5 b0: s_c=0.176837158763  shift=+6.046347e-05  1st=+2.190673e-05  resid=+3.856e-05  resid/phi^2=+35.3860  d2_pred=+35.3523  phi=1.044e-03
+  t=965    k%8=0 n=0 b0: s_c=0.176846467257  shift=+6.977196e-05  1st=+6.984629e-05  resid=-7.433e-08  resid/phi^2=-0.0692  d2_pred=-0.0693  phi=1.036e-03
+  t=965    k%8=2 n=1 b0: s_c=0.176847985553  shift=+7.129026e-05  1st=+6.984629e-05  resid=+1.444e-06  resid/phi^2=+1.3447  d2_pred=+1.3449  phi=1.036e-03
+  t=965    k%8=4 n=2 b0: s_c=0.176852540571  shift=+7.584527e-05  1st=+6.984629e-05  resid=+5.999e-06  resid/phi^2=+5.5864  d2_pred=+5.5876  phi=1.036e-03
+  t=965    k%8=6 n=3 b0: s_c=0.176860132701  shift=+8.343740e-05  1st=+6.984629e-05  resid=+1.359e-05  resid/phi^2=+12.6564  d2_pred=+12.6586  phi=1.036e-03
+  t=965    k%8=0 n=4 b0: s_c=0.176870762596  shift=+9.406730e-05  1st=+6.984629e-05  resid=+2.422e-05  resid/phi^2=+22.5552  d2_pred=+22.5581  phi=1.036e-03
+  t=965    k%8=2 n=5 b0: s_c=0.176884431168  shift=+1.077359e-04  1st=+6.984629e-05  resid=+3.789e-05  resid/phi^2=+35.2837  d2_pred=+35.2861  phi=1.036e-03
+  t=1177   k%8=2 n=0 b0: s_c=0.176794523762  shift=+1.782847e-05  1st=+1.783063e-05  resid=-2.161e-09  resid/phi^2=-0.0030  d2_pred=-0.0030  phi=8.496e-04
+  t=1177   k%8=4 n=1 b0: s_c=0.176795545257  shift=+1.884996e-05  1st=+1.783063e-05  resid=+1.019e-06  resid/phi^2=+1.4121  d2_pred=+1.4112  phi=8.496e-04
+  t=1177   k%8=6 n=2 b0: s_c=0.176798609800  shift=+2.191450e-05  1st=+1.783063e-05  resid=+4.084e-06  resid/phi^2=+5.6575  d2_pred=+5.6539  phi=8.496e-04
+  t=1177   k%8=0 n=3 b0: s_c=0.176803717569  shift=+2.702227e-05  1st=+1.783063e-05  resid=+9.192e-06  resid/phi^2=+12.7335  d2_pred=+12.7249  phi=8.496e-04
+  t=1177   k%8=2 n=4 b0: s_c=0.176810868859  shift=+3.417356e-05  1st=+1.783063e-05  resid=+1.634e-05  resid/phi^2=+22.6404  d2_pred=+22.6244  phi=8.496e-04
+  t=1177   k%8=4 n=5 b0: s_c=0.176820064082  shift=+4.336879e-05  1st=+1.783063e-05  resid=+2.554e-05  resid/phi^2=+35.3788  d2_pred=+35.3523  phi=8.496e-04
+  t=1184   k%8=0 n=0 b0: s_c=0.176833573006  shift=+5.687771e-05  1st=+5.692709e-05  resid=-4.938e-08  resid/phi^2=-0.0692  d2_pred=-0.0693  phi=8.446e-04
+  t=1184   k%8=2 n=1 b0: s_c=0.176834581623  shift=+5.788633e-05  1st=+5.692709e-05  resid=+9.592e-07  resid/phi^2=+1.3447  d2_pred=+1.3449  phi=8.446e-04
+  t=1184   k%8=4 n=2 b0: s_c=0.176837607532  shift=+6.091224e-05  1st=+5.692709e-05  resid=+3.985e-06  resid/phi^2=+5.5866  d2_pred=+5.5876  phi=8.446e-04
+  t=1184   k%8=6 n=3 b0: s_c=0.176842650906  shift=+6.595561e-05  1st=+5.692709e-05  resid=+9.029e-06  resid/phi^2=+12.6567  d2_pred=+12.6586  phi=8.446e-04
+  t=1184   k%8=0 n=4 b0: s_c=0.176849712032  shift=+7.301674e-05  1st=+5.692709e-05  resid=+1.609e-05  resid/phi^2=+22.5554  d2_pred=+22.5581  phi=8.446e-04
+  t=1184   k%8=2 n=5 b0: s_c=0.176858791314  shift=+8.209602e-05  1st=+5.692709e-05  resid=+2.517e-05  resid/phi^2=+35.2832  d2_pred=+35.2861  phi=8.446e-04
+  t=1191   k%8=6 n=0 b0: s_c=0.176785298928  shift=+8.603631e-06  1st=+8.617418e-06  resid=-1.379e-08  resid/phi^2=-0.0196  d2_pred=-0.0196  phi=8.396e-04
+  t=1191   k%8=0 n=1 b0: s_c=0.176786295602  shift=+9.600306e-06  1st=+8.617418e-06  resid=+9.829e-07  resid/phi^2=+1.3942  d2_pred=+1.3946  phi=8.396e-04
+  t=1191   k%8=2 n=2 b0: s_c=0.176789285682  shift=+1.259039e-05  1st=+8.617418e-06  resid=+3.973e-06  resid/phi^2=+5.6356  d2_pred=+5.6373  phi=8.396e-04
+  t=1191   k%8=4 n=3 b0: s_c=0.176794269336  shift=+1.757404e-05  1st=+8.617418e-06  resid=+8.957e-06  resid/phi^2=+12.7048  d2_pred=+12.7084  phi=8.396e-04
+  t=1191   k%8=6 n=4 b0: s_c=0.176801246845  shift=+2.455155e-05  1st=+8.617418e-06  resid=+1.593e-05  resid/phi^2=+22.6023  d2_pred=+22.6079  phi=8.396e-04
+  t=1191   k%8=0 n=5 b0: s_c=0.176810218602  shift=+3.352331e-05  1st=+8.617418e-06  resid=+2.491e-05  resid/phi^2=+35.3285  d2_pred=+35.3358  phi=8.396e-04
+  t=31687  k%8=4 n=0 b0: s_c=0.176777188387  shift=+4.930904e-07  1st=+4.931044e-07  resid=-1.398e-11  resid/phi^2=-0.0140  d2_pred=-0.0140  phi=3.156e-05
+  t=31687  k%8=6 n=1 b0: s_c=0.176777189796  shift=+4.944989e-07  1st=+4.931044e-07  resid=+1.395e-09  resid/phi^2=+1.4002  d2_pred=+1.4002  phi=3.156e-05
+  t=31687  k%8=0 n=2 b0: s_c=0.176777194021  shift=+4.987244e-07  1st=+4.931044e-07  resid=+5.620e-09  resid/phi^2=+5.6428  d2_pred=+5.6428  phi=3.156e-05
+  t=31687  k%8=2 n=3 b0: s_c=0.176777201064  shift=+5.057669e-07  1st=+4.931044e-07  resid=+1.266e-08  resid/phi^2=+12.7140  d2_pred=+12.7139  phi=3.156e-05
+  t=31687  k%8=4 n=4 b0: s_c=0.176777210923  shift=+5.156264e-07  1st=+4.931044e-07  resid=+2.252e-08  resid/phi^2=+22.6135  d2_pred=+22.6134  phi=3.156e-05
+  t=31687  k%8=6 n=5 b0: s_c=0.176777223599  shift=+5.283028e-07  1st=+4.931044e-07  resid=+3.520e-08  resid/phi^2=+35.3415  d2_pred=+35.3413  phi=3.156e-05
+  t=64902  k%8=0 n=0 b0: s_c=0.176777733795  shift=+1.038498e-06  1st=+1.038515e-06  resid=-1.645e-11  resid/phi^2=-0.0693  d2_pred=-0.0693  phi=1.541e-05
+  t=64902  k%8=2 n=1 b0: s_c=0.176777734131  shift=+1.038834e-06  1st=+1.038515e-06  resid=+3.193e-10  resid/phi^2=+1.3449  d2_pred=+1.3449  phi=1.541e-05
+  t=64902  k%8=4 n=2 b0: s_c=0.176777735138  shift=+1.039841e-06  1st=+1.038515e-06  resid=+1.326e-09  resid/phi^2=+5.5876  d2_pred=+5.5876  phi=1.541e-05
+  t=64902  k%8=6 n=3 b0: s_c=0.176777736817  shift=+1.041520e-06  1st=+1.038515e-06  resid=+3.005e-09  resid/phi^2=+12.6586  d2_pred=+12.6586  phi=1.541e-05
+  t=64902  k%8=0 n=4 b0: s_c=0.176777739167  shift=+1.043870e-06  1st=+1.038515e-06  resid=+5.355e-09  resid/phi^2=+22.5581  d2_pred=+22.5581  phi=1.541e-05
+  t=64902  k%8=2 n=5 b0: s_c=0.176777742188  shift=+1.046892e-06  1st=+1.038515e-06  resid=+8.377e-09  resid/phi^2=+35.2859  d2_pred=+35.2861  phi=1.541e-05
+  t=243    k%8=4 n=0 c1: s_c=0.292458825168  shift=-4.343936e-04  1st=-4.261432e-04  resid=-8.250e-06  resid/phi^2=-0.4872  d2_pred=-0.4879  phi=4.115e-03
+  t=243    k%8=6 n=1 c1: s_c=0.292301230338  shift=-5.919885e-04  1st=-4.261432e-04  resid=-1.658e-04  resid/phi^2=-9.7931  d2_pred=-9.8016  phi=4.115e-03
+  t=1140   k%8=6 n=0 c1: s_c=0.292749000722  shift=-1.442181e-04  1st=-1.440469e-04  resid=-1.711e-07  resid/phi^2=-0.2224  d2_pred=-0.2227  phi=8.772e-04
+  t=1140   k%8=0 n=1 c1: s_c=0.292741844033  shift=-1.513748e-04  1st=-1.440469e-04  resid=-7.328e-06  resid/phi^2=-9.5233  d2_pred=-9.5364  phi=8.772e-04
+  t=108    k%8=6 n=1 c2: s_c=0.354678098662  shift=+1.124708e-03  1st=+5.786872e-04  resid=+5.460e-04  resid/phi^2=+6.3692  d2_pred=+6.3400  phi=9.259e-03
+  t=786    k%8=6 n=0 c2: s_c=0.353672385233  shift=+1.189946e-04  1st=+1.181044e-04  resid=+8.903e-07  resid/phi^2=+0.5500  d2_pred=+0.5506  phi=1.272e-03
+  t=1012   k%8=4 n=0 c2: s_c=0.353615816770  shift=+6.242618e-05  1st=+6.175887e-05  resid=+6.673e-07  resid/phi^2=+0.6834  d2_pred=+0.6832  phi=9.881e-04
+  t=234    k%8=0 n=0 c3: s_c=0.430874308024  shift=-9.009825e-05  1st=-7.797368e-05  resid=-1.212e-05  resid/phi^2=-0.6639  d2_pred=-0.6654  phi=4.273e-03
+  t=1131   k%8=2 n=0 c3: s_c=0.430933369078  shift=-3.103719e-05  1st=-3.051971e-05  resid=-5.175e-07  resid/phi^2=-0.6619  d2_pred=-0.6621  phi=8.842e-04
+  t=27     k%8=6 n=0 c4: s_c=0.571832659056  shift=+2.797065e-03  1st=+1.880238e-03  resid=+9.168e-04  resid/phi^2=+0.6690  d2_pred=+0.6654  phi=3.702e-02
+  t=225    k%8=4 n=0 c4: s_c=0.569057656291  shift=+2.206256e-05  1st=+8.773746e-06  resid=+1.329e-05  resid/phi^2=+0.6728  d2_pred=+0.6752  phi=4.444e-03
+  t=125    k%8=2 n=0 c5: s_c=0.646000622926  shift=-4.459865e-04  1st=-3.284201e-04  resid=-1.176e-04  resid/phi^2=-1.8371  d2_pred=-1.8487  phi=8.000e-03
+  t=132    k%8=2 n=1 c5: s_c=0.645824355795  shift=-6.222536e-04  1st=-8.123560e-05  resid=-5.410e-04  resid/phi^2=-9.4271  d2_pred=-9.3782  phi=7.576e-03
+  t=351    k%8=0 n=0 c5: s_c=0.646400670386  shift=-4.593902e-05  1st=-3.055064e-05  resid=-1.539e-05  resid/phi^2=-1.8959  d2_pred=-1.8929  phi=2.849e-03
+  t=25     k%8=0 n=0 c6: s_c=0.715228995737  shift=+8.122215e-03  1st=+1.714815e-03  resid=+6.407e-03  resid/phi^2=+4.0089  d2_pred=+3.8189  phi=3.998e-02
+  t=216    k%8=0 n=0 c6: s_c=0.707387631857  shift=+2.808507e-04  1st=+1.985783e-04  resid=+8.227e-05  resid/phi^2=+3.8386  d2_pred=+3.8189  phi=4.630e-03
+  t=216    k%8=4 n=2 c6: s_c=0.708277386263  shift=+1.170605e-03  1st=+1.985783e-04  resid=+9.720e-04  resid/phi^2=+45.3515  d2_pred=+45.0737  phi=4.630e-03
+  t=442    k%8=6 n=0 c6: s_c=0.707360148427  shift=+2.533672e-04  1st=+2.342833e-04  resid=+1.908e-05  resid/phi^2=+3.7283  d2_pred=+3.7305  phi=2.262e-03
+  t=668    k%8=4 n=0 c6: s_c=0.707360357126  shift=+2.535759e-04  1st=+2.458285e-04  resid=+7.747e-06  resid/phi^2=+3.4571  d2_pred=+3.4653  phi=1.497e-03
+  t=179    k%8=4 n=0 c7: s_c=0.823122525550  shift=-1.007792e-04  1st=-5.733654e-05  resid=-4.344e-05  resid/phi^2=-1.3920  d2_pred=-1.3946  phi=5.587e-03
+  t=179    k%8=6 n=1 c7: s_c=0.822990261200  shift=-2.330435e-04  1st=-5.733654e-05  resid=-1.757e-04  resid/phi^2=-5.6299  d2_pred=-5.6373  phi=5.587e-03
+  t=1076   k%8=6 n=0 c7: s_c=0.823207573761  shift=-1.573094e-05  1st=-1.452137e-05  resid=-1.210e-06  resid/phi^2=-1.4004  d2_pred=-1.4002  phi=9.294e-04
+  t=1076   k%8=0 n=1 c7: s_c=0.823203908581  shift=-1.939612e-05  1st=-1.452137e-05  resid=-4.875e-06  resid/phi^2=-5.6439  d2_pred=-5.6428  phi=9.294e-04
