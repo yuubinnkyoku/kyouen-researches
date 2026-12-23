@@ -7413,6 +7413,26 @@ def gate_mass_formula_q2():
     return {"n_classes": 18, "total_mass": 16, "total_forms": 322560}
 
 
+def gate_trace_character_check():
+    """Character orthogonality: trace t = 1 + reflection character of W(E6) (K3022)."""
+    import json
+    with open(os.path.join(OUT, "trace_character_check.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("TRACECHAR/orthogonality_t_equals_1_plus_irreducible_6dim",
+         all(ch.values())
+         and d["sum_absC_t"] == 51840 and d["sum_absC_t2"] == 103680
+         and d["inner_t_1"] == "1" and d["inner_t_t"] == "2"
+         and d["inner_chi_1"] == "0" and d["inner_chi_chi"] == "1"
+         and d["chi_degree"] == 6,
+         [d["sum_absC_t"], d["sum_absC_t2"], d["chi_degree"]])
+    gate("TRACECHAR/chi_on_reflection_class_C16_equals_4",
+         d["reflection_class"] == "C16" and d["chi_on_reflection"] == 4
+         and ch["chi_on_reflection_equals_4"] is True,
+         [d["reflection_class"], d["chi_on_reflection"]])
+    return {"inner_t_t": "2", "chi_degree": 6, "chi_on_reflection": 4}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8118,6 +8138,7 @@ def main():
     e8_literature_resolution_out = gate_e8_literature_resolution()
     twist_counts_out = gate_twist_counts()
     mass_formula_q2_out = gate_mass_formula_q2()
+    trace_character_check_out = gate_trace_character_check()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8370,6 +8391,7 @@ def main():
         "e8_literature_resolution": e8_literature_resolution_out,
         "twist_counts": twist_counts_out,
         "mass_formula_q2": mass_formula_q2_out,
+        "trace_character_check": trace_character_check_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

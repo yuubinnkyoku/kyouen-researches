@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (762 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (442 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (764 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (444 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1517,4 +1517,16 @@ uv run --locked python -m unittest test_sixer   # テスト (442 個, ~35 秒)
 - Σ_{c∈C(F2)} 1/|Aut_F2(c)| = |C|·P_C(2)/51840 が 18/18 類で一致 (aut_order と field_spectrum の整合)。
 - 全 mass = 16 = q^4; 全 F2 形数 = 20160·16 = 322560; Σ|C|P_C(2)=51840·16。
 - 新ゲート MASSFORMULA/* 2 → **762 ゲート / 442 テスト**。K3021 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 75): trace t = 1 + 反射表現キャラクタ (K3022)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-trace-character-check.md`。
+
+- 直交関係 Σ|C|t = |W| = 51840, Σ|C|t² = 2|W| = 103680 → χ=t−1 は既約 6 次キャラクタ;
+  反射類 C16 (size 36) で χ=4 → 反射表現 (sign twist でない)。t = 1 + χ_refl。
+- 新ゲート TRACECHAR/* 2 → **764 ゲート / 444 テスト**。K3022 追加。
 - lead 計算 (subagent なし)。

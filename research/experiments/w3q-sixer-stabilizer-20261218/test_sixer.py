@@ -4646,6 +4646,31 @@ class MassFormulaQ2Tests(unittest.TestCase):
         self.assertEqual(r["C24"]["mass"], "7/6")
 
 
+class TraceCharacterTests(unittest.TestCase):
+    """Character orthogonality: t = 1 + reflection character (K3022)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "trace_character_check.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_orthogonality(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["sum_absC_t"], 51840)
+        self.assertEqual(d["sum_absC_t2"], 103680)
+        self.assertEqual(d["inner_t_1"], "1")
+        self.assertEqual(d["inner_t_t"], "2")
+        self.assertEqual(d["inner_chi_chi"], "1")
+
+    def test_reflection(self):
+        d = self.d
+        self.assertEqual(d["chi_degree"], 6)
+        self.assertEqual(d["reflection_class"], "C16")
+        self.assertEqual(d["chi_on_reflection"], 4)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -10616,10 +10616,27 @@
    ],
    "gate": "MASSFORMULA/examples_C16_C13_C20_C24_C25_C7",
    "ok": true
+  },
+  {
+   "detail": [
+    51840,
+    103680,
+    6
+   ],
+   "gate": "TRACECHAR/orthogonality_t_equals_1_plus_irreducible_6dim",
+   "ok": true
+  },
+  {
+   "detail": [
+    "C16",
+    4
+   ],
+   "gate": "TRACECHAR/chi_on_reflection_class_C16_equals_4",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 762,
+ "gates_total": 764,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13230,6 +13247,11 @@
    "5": 0.019,
    "7": 0.0379
   }
+ },
+ "trace_character_check": {
+  "chi_degree": 6,
+  "chi_on_reflection": 4,
+  "inner_t_t": "2"
  },
  "tritangent_fixed_counts": {
   "n_planes": 45,
