@@ -1,0 +1,18 @@
+q=3: pairs=32 both-zero=8 bad=0
+  ratios Dp/Dc (nonzero cases): [2]
+  D_cp = 2 * D_c * square  with nu=2 works
+q=5: pairs=72 both-zero=12 bad=0
+  ratios Dp/Dc (nonzero cases): [2, 3]
+  D_cp = 2 * D_c * square  with nu=2 works
+q=7: pairs=128 both-zero=16 bad=0
+  ratios Dp/Dc (nonzero cases): [3, 5, 6]
+  D_cp = 3 * D_c * square  with nu=3 works
+q=11: pairs=288 both-zero=24 bad=0
+  ratios Dp/Dc (nonzero cases): [2, 6, 7, 8, 10]
+  D_cp = 2 * D_c * square  with nu=2 works
+q=13: pairs=392 both-zero=28 bad=0
+  ratios Dp/Dc (nonzero cases): [2, 5, 6, 7, 8, 11]
+  D_cp = 2 * D_c * square  with nu=2 works
+q=17: pairs=648 both-zero=36 bad=0
+  ratios Dp/Dc (nonzero cases): [3, 5, 6, 7, 10, 11, 12, 14]
+  D_cp = 3 * D_c * square  with nu=3 works
