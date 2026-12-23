@@ -1,0 +1,1705 @@
+{
+ "agrees": true,
+ "checks": {
+  "25_field_spectrum_classes": true,
+  "25_unique_class_invariant_keys": true,
+  "36_f2_reps": true,
+  "Q51_is_2_pow_51": true,
+  "Q52_is_2_pow_52": true,
+  "all25_g14_eq_g2": true,
+  "all25_g7_eq_g": true,
+  "all25_literal_order_realised": true,
+  "all_25_classes_occur": true,
+  "all_52_field_class_maps_match_literal_group_powers": true,
+  "all_52_tower_rows_recomputed_from_group_powers": true,
+  "all_group_elements_matched_to_a_class": true,
+  "aut_evidence_sources_consistent": true,
+  "class_buckets_closed_under_generator_conjugation": true,
+  "class_power_map_json_matches_literal_powers_k1_6": true,
+  "class_sizes_match_field_spectrum": true,
+  "class_sizes_sum_51840": true,
+  "exact_counts_small_q_from_sources": true,
+  "f17592186044416_partition_reproduced_from_g44": true,
+  "f2097152_partition_reproduced_from_g21": true,
+  "f4_24_distinct_tangent_profiles_x_25_iso_classes": true,
+  "f4_iso_classes_are_a_partition_of_36_reps": true,
+  "f4_iso_resolution_evidence_is_explicit": true,
+  "f4_only_unmerged_profile_collision_is_73248_73250": true,
+  "f4_profile_constant_inside_iso_classes": true,
+  "f4_rows_cover_36": true,
+  "f8_30_distinct_tangent_profiles_from_rows": true,
+  "f8_collision_groups_from_profile_rows": true,
+  "f8_iso_file_says_30_and_profile_complete": true,
+  "f8_merged_groups_match_profile_collisions": true,
+  "f8_rows_cover_36": true,
+  "fixed_line_formula_equals_literal_fixed_points": true,
+  "identity_element_is_C1": true,
+  "invariant_evidence_sources_consistent": true,
+  "literal_g51_g52_cycle_splitting_rule_holds": true,
+  "literal_g51_g52_cycle_types_match_classes": true,
+  "literal_g51_g52_power_rules_hold_all_25": true,
+  "literal_g51_g52_traces_match_classes": true,
+  "order_lcm_C1": true,
+  "order_lcm_C10": true,
+  "order_lcm_C11": true,
+  "order_lcm_C12": true,
+  "order_lcm_C13": true,
+  "order_lcm_C14": true,
+  "order_lcm_C15": true,
+  "order_lcm_C16": true,
+  "order_lcm_C17": true,
+  "order_lcm_C18": true,
+  "order_lcm_C19": true,
+  "order_lcm_C2": true,
+  "order_lcm_C20": true,
+  "order_lcm_C21": true,
+  "order_lcm_C22": true,
+  "order_lcm_C23": true,
+  "order_lcm_C24": true,
+  "order_lcm_C25": true,
+  "order_lcm_C3": true,
+  "order_lcm_C4": true,
+  "order_lcm_C5": true,
+  "order_lcm_C6": true,
+  "order_lcm_C7": true,
+  "order_lcm_C8": true,
+  "order_lcm_C9": true,
+  "order_mod_51_set_is_0_1_3_6": true,
+  "order_mod_52_set_is_0_1_2_4_7": true,
+  "q128_lower_matches_frob_count": true,
+  "q128_source_lower_is_18": true,
+  "q128_upper_36_is_F2_bound": true,
+  "q16_7_frobenius_blocks": true,
+  "q2_18_frobenius_blocks": true,
+  "q2_no_27_line_orbits_and_t_max_5": true,
+  "q32_17_frobenius_blocks": true,
+  "q4_10_frobenius_blocks": true,
+  "q51_36_distinct_rows": true,
+  "q51_F2097152_is_not_a_subfield": true,
+  "q51_F4_is_not_a_subfield": true,
+  "q51_bounds_lower_is_12_and_matches_blocks": true,
+  "q51_bounds_upper_is_30": true,
+  "q51_class_to_reps_matches_group_powers": true,
+  "q51_closure_component_count_is_30": true,
+  "q51_closure_equals_f8_tangent_profile_classes": true,
+  "q51_closure_is_valid_partition_inside_frob_classes": true,
+  "q51_line_histogram": true,
+  "q51_minmax_points": true,
+  "q51_n27_counts_agree": true,
+  "q51_n27_orbit_lists_agree": true,
+  "q51_partition_equals_f2097152": true,
+  "q51_partition_equals_f2097152_flag": true,
+  "q51_partition_size_histogram_is_2x6_3x2_4x3_6x1": true,
+  "q51_point_histogram": true,
+  "q51_rows_match_literal_g51": true,
+  "q51_sizes_match": true,
+  "q51_subfield_F131072": true,
+  "q51_subfield_F8": true,
+  "q51_t_values": true,
+  "q52_36_distinct_rows": true,
+  "q52_F17592186044416_is_not_a_subfield": true,
+  "q52_F8_is_not_a_subfield": true,
+  "q52_bounds_lower_is_7_and_matches_blocks": true,
+  "q52_bounds_upper_is_25": true,
+  "q52_class_to_reps_matches_group_powers": true,
+  "q52_closure_component_count_is_25": true,
+  "q52_closure_equals_f4_isomorphism_classes": true,
+  "q52_closure_is_valid_partition_inside_frob_classes": true,
+  "q52_line_histogram": true,
+  "q52_minmax_points": true,
+  "q52_n27_counts_agree": true,
+  "q52_n27_orbit_lists_agree": true,
+  "q52_partition_equals_f17592186044416": true,
+  "q52_partition_equals_f17592186044416_flag": true,
+  "q52_partition_sizes_match": true,
+  "q52_point_histogram": true,
+  "q52_rows_match_literal_g52": true,
+  "q52_sizes_match": true,
+  "q52_subfield_F4": true,
+  "q52_subfield_F67108864": true,
+  "q52_subfield_F8192": true,
+  "q52_t_values": true,
+  "q64_6_frobenius_blocks": true,
+  "q8_12_frobenius_blocks": true,
+  "tower_all_stored_closures_are_valid_partitions_inside_frob_blocks": true,
+  "tower_aut_none_elsewhere": true,
+  "tower_aut_values_match_sources": true,
+  "tower_bounds_match_source_fields_q_gt_64": true,
+  "tower_closure_upper_counts_match_rows": true,
+  "tower_exact_lower_is_exact_count_not_frob_count": true,
+  "tower_exact_only_for_q_le_64": true,
+  "tower_exact_rows_match_sources": true,
+  "tower_has_52_q_values": true,
+  "tower_has_52_rows": true,
+  "tower_invariants_none_for_q_gt_64": true,
+  "tower_invariants_strings_match_sources": true,
+  "tower_n27_by_C1_equals_by_fixed_27_lines": true,
+  "tower_q_gt_64_lower_is_recomputed_frob_count": true,
+  "tower_same_partition_groups_equal_round46_claim": true,
+  "tower_same_partition_groups_recomputed": true,
+  "tower_stored_closureless_bounds_are_subfield_inherited": true,
+  "unique_invariant_key_C1": true,
+  "unique_invariant_key_C10": true,
+  "unique_invariant_key_C11": true,
+  "unique_invariant_key_C12": true,
+  "unique_invariant_key_C13": true,
+  "unique_invariant_key_C14": true,
+  "unique_invariant_key_C15": true,
+  "unique_invariant_key_C16": true,
+  "unique_invariant_key_C17": true,
+  "unique_invariant_key_C18": true,
+  "unique_invariant_key_C19": true,
+  "unique_invariant_key_C2": true,
+  "unique_invariant_key_C20": true,
+  "unique_invariant_key_C21": true,
+  "unique_invariant_key_C22": true,
+  "unique_invariant_key_C23": true,
+  "unique_invariant_key_C24": true,
+  "unique_invariant_key_C25": true,
+  "unique_invariant_key_C3": true,
+  "unique_invariant_key_C4": true,
+  "unique_invariant_key_C5": true,
+  "unique_invariant_key_C6": true,
+  "unique_invariant_key_C7": true,
+  "unique_invariant_key_C8": true,
+  "unique_invariant_key_C9": true,
+  "w_e6_group_order_51840": true
+ },
+ "closure_source_audit": {
+  "f4": {
+   "iso_classes": [
+    [
+     66880,
+     66881
+    ],
+    [
+     66882,
+     66891
+    ],
+    [
+     66904
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921
+    ],
+    [
+     67144,
+     67145
+    ],
+    [
+     67176
+    ],
+    [
+     67194,
+     67195
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     69936
+    ],
+    [
+     69968
+    ],
+    [
+     69969
+    ],
+    [
+     70162
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "n_distinct_tangent_profiles": 24,
+   "n_iso_classes": 25,
+   "n_rows": 36,
+   "resolution_checks": {
+    "25_f4_classes_vs_24_profiles": true,
+    "all_36_orbits_covered": true,
+    "all_found_isomorphisms_verified_all_85_points": true,
+    "f2_subclass_within_same_square_class": true,
+    "frame_search_73248_73250_exhaustive": true,
+    "profile_constant_inside_each_f4_class": true,
+    "unique_unmerged_profile_collision_is_73248_73250": true
+   },
+   "tangent_profile_collisions": [
+    [
+     66880,
+     66881
+    ],
+    [
+     66882,
+     66891
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921
+    ],
+    [
+     67144,
+     67145
+    ],
+    [
+     67194,
+     67195
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     73248,
+     73250
+    ]
+   ],
+   "unmerged_profile_collisions": [
+    [
+     73248,
+     73250
+    ]
+   ]
+  },
+  "f8": {
+   "collision_groups": [
+    [
+     66880,
+     67144,
+     69968
+    ],
+    [
+     66881,
+     67145
+    ],
+    [
+     66891,
+     69969
+    ],
+    [
+     66912,
+     67195
+    ],
+    [
+     66913,
+     67194
+    ]
+   ],
+   "merged_groups": [
+    [
+     66880,
+     67144,
+     69968
+    ],
+    [
+     66881,
+     67145
+    ],
+    [
+     66891,
+     69969
+    ],
+    [
+     66912,
+     67195
+    ],
+    [
+     66913,
+     67194
+    ]
+   ],
+   "n_distinct_tangent_profiles": 30,
+   "n_iso_classes": 30,
+   "n_rows": 36,
+   "profile_complete_for_these_classes": true
+  }
+ },
+ "concerns": [
+  "The partition equalities are numerical coincidences of the power maps, not consequences of field inclusion: F2097152=F_{2^21} is not a subfield of F_{2^51} (21 does not divide 51), nor is F17592186044416=F_{2^44} a subfield of F_{2^52} (44 does not divide 52).  They were verified literally via g^21, g^44, g^51, g^52.",
+  "For F4 the relevant containment criterion is degree 2 | 52, not 4 | 52 (4 is the field size, its F2-degree is 2).  F4 is indeed a subfield of F_{2^52}; F8 (degree 3) is a subfield of F_{2^51} because 3 | 51.  The other stated subfields are correct: 17 | 51, 13 | 52, 26 | 52.",
+  "N_Fq in this tower is the number of isomorphism classes among the base changes of the 36 F2-forms, not the number of all cubic surfaces over F_q.  The upper bounds 30 and 25 come from the F8 and F4 isomorphism classes of those base changes.",
+  "The F8 upper bound uses F8 (3 | 51); F131072 (17 | 51) is another subfield but its isomorphism classes are not stored.  For F_{2^52}, F8192 (13 | 52) and F67108864 (26 | 52) are also subfields whose closures are not stored; F4 gives the recorded 25.  No stored closure is invalid, and the other upper bounds were checked to be subfield-inherited (or explicit closures)."
+ ],
+ "discrepancies": [],
+ "f2251799813685248": {
+  "bounds": {
+   "lower": 12,
+   "lower_reason": "# nonzero F_{2^51}-Frobenius classes among the 36 F2 orbits",
+   "upper": 30,
+   "upper_reason": "F8-isomorphism classes persist under F8 subset F_{2^51}; 30 F8 classes"
+  },
+  "closure": {
+   "components": [
+    [
+     66880,
+     67144,
+     69968
+    ],
+    [
+     66881,
+     67145
+    ],
+    [
+     66882
+    ],
+    [
+     66891,
+     69969
+    ],
+    [
+     66904
+    ],
+    [
+     66912,
+     67195
+    ],
+    [
+     66913,
+     67194
+    ],
+    [
+     66920
+    ],
+    [
+     66921
+    ],
+    [
+     67176
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     68105
+    ],
+    [
+     68109
+    ],
+    [
+     68121
+    ],
+    [
+     68125
+    ],
+    [
+     68169
+    ],
+    [
+     68173
+    ],
+    [
+     68185
+    ],
+    [
+     68189
+    ],
+    [
+     69936
+    ],
+    [
+     70162
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "equals_f8_tangent_profile_classes": true,
+   "n_components": 30,
+   "source": "F8-isomorphism classes (F8 subset F_{2^51}, 3|51)",
+   "valid_partition_inside_frob_classes": true
+  },
+  "exponent": 51,
+  "f2097152_partition_independently_from_g21": {
+   "C1": [
+    66912,
+    67195
+   ],
+   "C11": [
+    70193,
+    72226
+   ],
+   "C15": [
+    69936,
+    73248
+   ],
+   "C16": [
+    66880,
+    67144,
+    68173,
+    69968
+   ],
+   "C17": [
+    66881,
+    67145,
+    68169
+   ],
+   "C18": [
+    66882,
+    67920
+   ],
+   "C19": [
+    66891,
+    69969,
+    70179
+   ],
+   "C2": [
+    66921,
+    68125
+   ],
+   "C20": [
+    66904,
+    67928,
+    68105,
+    68109,
+    70192,
+    78091
+   ],
+   "C25": [
+    70162,
+    73250
+   ],
+   "C3": [
+    66913,
+    66920,
+    67194,
+    68121
+   ],
+   "C4": [
+    67176,
+    68185,
+    68189,
+    70178
+   ]
+  },
+  "frobenius_classes": {
+   "class_to_reps": {
+    "C1": [
+     66912,
+     67195
+    ],
+    "C11": [
+     70193,
+     72226
+    ],
+    "C15": [
+     69936,
+     73248
+    ],
+    "C16": [
+     66880,
+     67144,
+     68173,
+     69968
+    ],
+    "C17": [
+     66881,
+     67145,
+     68169
+    ],
+    "C18": [
+     66882,
+     67920
+    ],
+    "C19": [
+     66891,
+     69969,
+     70179
+    ],
+    "C2": [
+     66921,
+     68125
+    ],
+    "C20": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ],
+    "C25": [
+     70162,
+     73250
+    ],
+    "C3": [
+     66913,
+     66920,
+     67194,
+     68121
+    ],
+    "C4": [
+     67176,
+     68185,
+     68189,
+     70178
+    ]
+   },
+   "n": 12,
+   "sizes": {
+    "C1": 2,
+    "C11": 2,
+    "C15": 2,
+    "C16": 4,
+    "C17": 3,
+    "C18": 2,
+    "C19": 3,
+    "C2": 2,
+    "C20": 6,
+    "C25": 2,
+    "C3": 4,
+    "C4": 4
+   }
+  },
+  "is_2_pow_51": true,
+  "line_count_histogram": {
+   "0": 4,
+   "1": 9,
+   "15": 4,
+   "2": 2,
+   "27": 2,
+   "3": 11,
+   "5": 2,
+   "7": 2
+  },
+  "n27_orbits": [
+   66912,
+   67195
+  ],
+  "not_subfields": {
+   "F2097152": true,
+   "F4": true
+  },
+  "partition_equals_f2097152": true,
+  "partition_equals_f2097152_flag": true,
+  "point_count_histogram": {
+   "5070602400912913102387185451009": 2,
+   "5070602400912915354186999136257": 7,
+   "5070602400912917605986812821505": 2,
+   "5070602400912919857786626506753": 9,
+   "5070602400912922109586440192001": 2,
+   "5070602400912924361386253877249": 8,
+   "5070602400912928864985881247745": 4,
+   "5070602400912933368585508618241": 2
+  },
+  "point_summary": {
+   "max_points": 5070602400912933368585508618241,
+   "min_points": 5070602400912913102387185451009,
+   "n_27_line_orbits": [
+    66912,
+    67195
+   ],
+   "t_values": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  "q": 2251799813685248,
+  "subfields_present": {
+   "F131072": true,
+   "F2": true,
+   "F8": true
+  }
+ },
+ "f4503599627370496": {
+  "bounds": {
+   "lower": 7,
+   "lower_reason": "# nonzero F_{2^52}-Frobenius classes among the 36 F2 orbits",
+   "upper": 25,
+   "upper_reason": "F4-isomorphism classes persist under F4 subset F_{2^52}; 25 F4 classes"
+  },
+  "closure": {
+   "components": [
+    [
+     66880,
+     66881
+    ],
+    [
+     66882,
+     66891
+    ],
+    [
+     66904
+    ],
+    [
+     66912,
+     66913,
+     66920,
+     66921
+    ],
+    [
+     67144,
+     67145
+    ],
+    [
+     67176
+    ],
+    [
+     67194,
+     67195
+    ],
+    [
+     67920
+    ],
+    [
+     67928
+    ],
+    [
+     68105,
+     68109
+    ],
+    [
+     68121,
+     68125
+    ],
+    [
+     68169,
+     68173
+    ],
+    [
+     68185,
+     68189
+    ],
+    [
+     69936
+    ],
+    [
+     69968
+    ],
+    [
+     69969
+    ],
+    [
+     70162
+    ],
+    [
+     70178
+    ],
+    [
+     70179
+    ],
+    [
+     70192
+    ],
+    [
+     70193
+    ],
+    [
+     72226
+    ],
+    [
+     73248
+    ],
+    [
+     73250
+    ],
+    [
+     78091
+    ]
+   ],
+   "equals_f4_isomorphism_classes": true,
+   "n_components": 25,
+   "source": "F4-isomorphism classes (F4 subset F_{2^52}, 2|52)",
+   "valid_partition_inside_frob_classes": true
+  },
+  "exponent": 52,
+  "f17592186044416_partition_independently_from_g44": {
+   "C1": [
+    66880,
+    66881,
+    66882,
+    66891,
+    67920
+   ],
+   "C11": [
+    67176,
+    67194,
+    67195,
+    68185,
+    68189,
+    70178
+   ],
+   "C14": [
+    70193,
+    72226
+   ],
+   "C15": [
+    69936,
+    70162,
+    73248,
+    73250
+   ],
+   "C3": [
+    66904,
+    67928,
+    68105,
+    68109,
+    70192,
+    78091
+   ],
+   "C6": [
+    66912,
+    66913,
+    66920,
+    66921,
+    68121,
+    68125,
+    69968,
+    69969,
+    70179
+   ],
+   "C9": [
+    67144,
+    67145,
+    68169,
+    68173
+   ]
+  },
+  "frobenius_classes": {
+   "class_to_reps": {
+    "C1": [
+     66880,
+     66881,
+     66882,
+     66891,
+     67920
+    ],
+    "C11": [
+     67176,
+     67194,
+     67195,
+     68185,
+     68189,
+     70178
+    ],
+    "C14": [
+     70193,
+     72226
+    ],
+    "C15": [
+     69936,
+     70162,
+     73248,
+     73250
+    ],
+    "C3": [
+     66904,
+     67928,
+     68105,
+     68109,
+     70192,
+     78091
+    ],
+    "C6": [
+     66912,
+     66913,
+     66920,
+     66921,
+     68121,
+     68125,
+     69968,
+     69969,
+     70179
+    ],
+    "C9": [
+     67144,
+     67145,
+     68169,
+     68173
+    ]
+   },
+   "n": 7,
+   "sizes": {
+    "C1": 5,
+    "C11": 6,
+    "C14": 2,
+    "C15": 4,
+    "C3": 6,
+    "C6": 9,
+    "C9": 4
+   }
+  },
+  "is_2_pow_52": true,
+  "line_count_histogram": {
+   "0": 12,
+   "2": 4,
+   "27": 5,
+   "3": 6,
+   "9": 9
+  },
+  "n27_orbits": [
+   66880,
+   66881,
+   66882,
+   66891,
+   67920
+  ],
+  "not_subfields": {
+   "F17592186044416": true,
+   "F8": true
+  },
+  "partition_equals_f17592186044416": true,
+  "partition_equals_f17592186044416_flag": true,
+  "point_count_histogram": {
+   "20282409603651661416747996545025": 6,
+   "20282409603651665920347623915521": 6,
+   "20282409603651674927546878656513": 6,
+   "20282409603651679431146506027009": 4,
+   "20282409603651688438345760768001": 9,
+   "20282409603651701949144642879489": 5
+  },
+  "point_summary": {
+   "max_points": 20282409603651701949144642879489,
+   "min_points": 20282409603651661416747996545025,
+   "n_27_line_orbits": [
+    66880,
+    66881,
+    66882,
+    66891,
+    67920
+   ],
+   "t_values": [
+    -2,
+    -1,
+    1,
+    2,
+    4,
+    7
+   ]
+  },
+  "q": 4503599627370496,
+  "subfields_present": {
+   "F2": true,
+   "F4": true,
+   "F67108864": true,
+   "F8192": true
+  }
+ },
+ "failed_checks": [],
+ "n_checks": 163,
+ "n_failed_checks": 0,
+ "purpose": "Independent verification of K2995 F_2 -> F_{2^51} and F_{2^52} geometry and the extended K2977 52-row tower summary.",
+ "runtime_seconds": 2.8,
+ "tower_summary": {
+  "all_52_field_maps_match_group_powers": true,
+  "bounds_audit": {
+   "all_stored_closures_valid": true,
+   "closure_counts": {
+    "1024": 24,
+    "1048576": 21,
+    "1073741824": 20,
+    "1099511627776": 21,
+    "1125899906842624": 24,
+    "16384": 25,
+    "16777216": 19,
+    "17179869184": 25,
+    "17592186044416": 25,
+    "2097152": 30,
+    "2251799813685248": 30,
+    "262144": 21,
+    "268435456": 22,
+    "274877906944": 25,
+    "281474976710656": 19,
+    "32768": 29,
+    "33554432": 35,
+    "34359738368": 35,
+    "35184372088832": 29,
+    "4096": 19,
+    "4194304": 25,
+    "4294967296": 22,
+    "4398046511104": 21,
+    "4503599627370496": 25,
+    "65536": 22,
+    "68719476736": 19,
+    "70368744177664": 25,
+    "8589934592": 30
+   },
+   "closure_fields": [
+    1024,
+    4096,
+    16384,
+    32768,
+    65536,
+    262144,
+    1048576,
+    2097152,
+    4194304,
+    16777216,
+    33554432,
+    268435456,
+    1073741824,
+    4294967296,
+    8589934592,
+    17179869184,
+    34359738368,
+    68719476736,
+    274877906944,
+    1099511627776,
+    4398046511104,
+    17592186044416,
+    35184372088832,
+    70368744177664,
+    281474976710656,
+    1125899906842624,
+    2251799813685248,
+    4503599627370496
+   ],
+   "closureless_upper_bounds_are_subfield_inherited": true,
+   "no_closure_fields": [
+    256,
+    512,
+    2048,
+    8192,
+    131072,
+    524288,
+    8388608,
+    67108864,
+    134217728,
+    536870912,
+    2147483648,
+    137438953472,
+    549755813888,
+    2199023255552,
+    8796093022208,
+    140737488355328,
+    562949953421312
+   ]
+  },
+  "n_rows": 52,
+  "q_values": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096,
+   8192,
+   16384,
+   32768,
+   65536,
+   131072,
+   262144,
+   524288,
+   1048576,
+   2097152,
+   4194304,
+   8388608,
+   16777216,
+   33554432,
+   67108864,
+   134217728,
+   268435456,
+   536870912,
+   1073741824,
+   2147483648,
+   4294967296,
+   8589934592,
+   17179869184,
+   34359738368,
+   68719476736,
+   137438953472,
+   274877906944,
+   549755813888,
+   1099511627776,
+   2199023255552,
+   4398046511104,
+   8796093022208,
+   17592186044416,
+   35184372088832,
+   70368744177664,
+   140737488355328,
+   281474976710656,
+   562949953421312,
+   1125899906842624,
+   2251799813685248,
+   4503599627370496
+  ],
+  "row_mismatches": [],
+  "same_partition_groups": [
+   [
+    2,
+    128,
+    2048,
+    8192,
+    131072,
+    524288,
+    8388608,
+    536870912,
+    2147483648,
+    137438953472,
+    2199023255552,
+    8796093022208,
+    140737488355328,
+    562949953421312
+   ],
+   [
+    4,
+    16384,
+    4194304,
+    67108864,
+    17179869184,
+    274877906944,
+    70368744177664
+   ],
+   [
+    8,
+    2097152,
+    8589934592,
+    549755813888,
+    2251799813685248
+   ],
+   [
+    16,
+    268435456,
+    17592186044416,
+    4503599627370496
+   ],
+   [
+    32,
+    33554432,
+    34359738368
+   ],
+   [
+    64,
+    4398046511104
+   ],
+   [
+    256,
+    65536,
+    4294967296
+   ],
+   [
+    512,
+    134217728
+   ],
+   [
+    1024,
+    1125899906842624
+   ],
+   [
+    16777216,
+    281474976710656
+   ]
+  ],
+  "same_partition_groups_equal_round46_claim": true,
+  "same_partition_groups_match": true,
+  "small_q_exact_sources": {
+   "16": 22,
+   "2": 36,
+   "32": 35,
+   "4": 25,
+   "64": 21,
+   "8": 30
+  },
+  "small_q_frobenius_block_counts": {
+   "16": 7,
+   "2": 18,
+   "32": 17,
+   "4": 10,
+   "64": 6,
+   "8": 12
+  }
+ },
+ "verdict": "AGREES: all 163 checks pass; no discrepancies found",
+ "w_e6": {
+  "all25_g14_eq_g2": true,
+  "all25_g7_eq_g": true,
+  "class_power_map_json_matches_literal_k1_6": true,
+  "class_sizes": {
+   "C1": 1,
+   "C10": 1440,
+   "C11": 80,
+   "C12": 720,
+   "C13": 4320,
+   "C14": 5760,
+   "C15": 5184,
+   "C16": 36,
+   "C17": 540,
+   "C18": 1620,
+   "C19": 540,
+   "C2": 270,
+   "C20": 6480,
+   "C21": 1440,
+   "C22": 1440,
+   "C23": 4320,
+   "C24": 4320,
+   "C25": 5184,
+   "C3": 45,
+   "C4": 540,
+   "C5": 3240,
+   "C6": 240,
+   "C7": 1440,
+   "C8": 2160,
+   "C9": 480
+  },
+  "group_order": 51840,
+  "identity_is_C1": true,
+  "n_classes": 25,
+  "order_mod_51_set": [
+   0,
+   1,
+   3,
+   6
+  ],
+  "order_mod_52_set": [
+   0,
+   1,
+   2,
+   4,
+   7
+  ],
+  "power_table_all_25_classes": {
+   "C1": {
+    "51_mod_order": 0,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 27
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 27,
+    "fixed_lines_g52": 27,
+    "g51_class": "C1",
+    "g52_class": "C1",
+    "order": 1,
+    "trace_g51": 7,
+    "trace_g52": 7
+   },
+   "C10": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 3,
+     "2": 12
+    },
+    "cycle_type_g52": {
+     "3": 9
+    },
+    "fixed_lines_g51": 3,
+    "fixed_lines_g52": 0,
+    "g51_class": "C3",
+    "g52_class": "C9",
+    "order": 6,
+    "trace_g51": -1,
+    "trace_g52": 1
+   },
+   "C11": {
+    "51_mod_order": 0,
+    "52_mod_order": 1,
+    "cycle_type_g51": {
+     "1": 27
+    },
+    "cycle_type_g52": {
+     "3": 9
+    },
+    "fixed_lines_g51": 27,
+    "fixed_lines_g52": 0,
+    "g51_class": "C1",
+    "g52_class": "C11",
+    "order": 3,
+    "trace_g51": 7,
+    "trace_g52": -2
+   },
+   "C12": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 3,
+     "2": 12
+    },
+    "cycle_type_g52": {
+     "3": 9
+    },
+    "fixed_lines_g51": 3,
+    "fixed_lines_g52": 0,
+    "g51_class": "C3",
+    "g52_class": "C11",
+    "order": 6,
+    "trace_g51": -1,
+    "trace_g52": -2
+   },
+   "C13": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 3,
+     "4": 6
+    },
+    "cycle_type_g52": {
+     "3": 9
+    },
+    "fixed_lines_g51": 3,
+    "fixed_lines_g52": 0,
+    "g51_class": "C4",
+    "g52_class": "C11",
+    "order": 12,
+    "trace_g51": 3,
+    "trace_g52": -2
+   },
+   "C14": {
+    "51_mod_order": 6,
+    "52_mod_order": 7,
+    "cycle_type_g51": {
+     "3": 9
+    },
+    "cycle_type_g52": {
+     "9": 3
+    },
+    "fixed_lines_g51": 0,
+    "fixed_lines_g52": 0,
+    "g51_class": "C11",
+    "g52_class": "C14",
+    "order": 9,
+    "trace_g51": -2,
+    "trace_g52": 1
+   },
+   "C15": {
+    "51_mod_order": 1,
+    "52_mod_order": 2,
+    "cycle_type_g51": {
+     "1": 2,
+     "5": 5
+    },
+    "cycle_type_g52": {
+     "1": 2,
+     "5": 5
+    },
+    "fixed_lines_g51": 2,
+    "fixed_lines_g52": 2,
+    "g51_class": "C15",
+    "g52_class": "C15",
+    "order": 5,
+    "trace_g51": 2,
+    "trace_g52": 2
+   },
+   "C16": {
+    "51_mod_order": 1,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 15,
+     "2": 6
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 15,
+    "fixed_lines_g52": 27,
+    "g51_class": "C16",
+    "g52_class": "C1",
+    "order": 2,
+    "trace_g51": 5,
+    "trace_g52": 7
+   },
+   "C17": {
+    "51_mod_order": 1,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 3,
+     "2": 12
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 3,
+    "fixed_lines_g52": 27,
+    "g51_class": "C17",
+    "g52_class": "C1",
+    "order": 2,
+    "trace_g51": 1,
+    "trace_g52": 7
+   },
+   "C18": {
+    "51_mod_order": 3,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 5,
+     "2": 1,
+     "4": 5
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 5,
+    "fixed_lines_g52": 27,
+    "g51_class": "C18",
+    "g52_class": "C1",
+    "order": 4,
+    "trace_g51": 3,
+    "trace_g52": 7
+   },
+   "C19": {
+    "51_mod_order": 3,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 1,
+     "2": 3,
+     "4": 5
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 1,
+    "fixed_lines_g52": 27,
+    "g51_class": "C19",
+    "g52_class": "C1",
+    "order": 4,
+    "trace_g51": -1,
+    "trace_g52": 7
+   },
+   "C2": {
+    "51_mod_order": 1,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 7,
+     "2": 10
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 7,
+    "fixed_lines_g52": 27,
+    "g51_class": "C2",
+    "g52_class": "C1",
+    "order": 2,
+    "trace_g51": 3,
+    "trace_g52": 7
+   },
+   "C20": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 1,
+     "2": 1,
+     "8": 3
+    },
+    "cycle_type_g52": {
+     "1": 3,
+     "2": 12
+    },
+    "fixed_lines_g51": 1,
+    "fixed_lines_g52": 3,
+    "g51_class": "C20",
+    "g52_class": "C3",
+    "order": 8,
+    "trace_g51": 1,
+    "trace_g52": -1
+   },
+   "C21": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 15,
+     "2": 6
+    },
+    "cycle_type_g52": {
+     "1": 9,
+     "3": 6
+    },
+    "fixed_lines_g51": 15,
+    "fixed_lines_g52": 9,
+    "g51_class": "C16",
+    "g52_class": "C6",
+    "order": 6,
+    "trace_g51": 5,
+    "trace_g52": 4
+   },
+   "C22": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 15,
+     "2": 6
+    },
+    "cycle_type_g52": {
+     "3": 9
+    },
+    "fixed_lines_g51": 15,
+    "fixed_lines_g52": 0,
+    "g51_class": "C16",
+    "g52_class": "C9",
+    "order": 6,
+    "trace_g51": 5,
+    "trace_g52": 1
+   },
+   "C23": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 3,
+     "2": 12
+    },
+    "cycle_type_g52": {
+     "3": 9
+    },
+    "fixed_lines_g51": 3,
+    "fixed_lines_g52": 0,
+    "g51_class": "C17",
+    "g52_class": "C9",
+    "order": 6,
+    "trace_g51": 1,
+    "trace_g52": 1
+   },
+   "C24": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 1,
+     "2": 3,
+     "4": 5
+    },
+    "cycle_type_g52": {
+     "1": 9,
+     "3": 6
+    },
+    "fixed_lines_g51": 1,
+    "fixed_lines_g52": 9,
+    "g51_class": "C19",
+    "g52_class": "C6",
+    "order": 12,
+    "trace_g51": -1,
+    "trace_g52": 4
+   },
+   "C25": {
+    "51_mod_order": 1,
+    "52_mod_order": 2,
+    "cycle_type_g51": {
+     "10": 1,
+     "2": 1,
+     "5": 3
+    },
+    "cycle_type_g52": {
+     "1": 2,
+     "5": 5
+    },
+    "fixed_lines_g51": 0,
+    "fixed_lines_g52": 2,
+    "g51_class": "C25",
+    "g52_class": "C15",
+    "order": 10,
+    "trace_g51": 0,
+    "trace_g52": 2
+   },
+   "C3": {
+    "51_mod_order": 1,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 3,
+     "2": 12
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 3,
+    "fixed_lines_g52": 27,
+    "g51_class": "C3",
+    "g52_class": "C1",
+    "order": 2,
+    "trace_g51": -1,
+    "trace_g52": 7
+   },
+   "C4": {
+    "51_mod_order": 3,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 3,
+     "4": 6
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 3,
+    "fixed_lines_g52": 27,
+    "g51_class": "C4",
+    "g52_class": "C1",
+    "order": 4,
+    "trace_g51": 3,
+    "trace_g52": 7
+   },
+   "C5": {
+    "51_mod_order": 3,
+    "52_mod_order": 0,
+    "cycle_type_g51": {
+     "1": 1,
+     "2": 3,
+     "4": 5
+    },
+    "cycle_type_g52": {
+     "1": 27
+    },
+    "fixed_lines_g51": 1,
+    "fixed_lines_g52": 27,
+    "g51_class": "C5",
+    "g52_class": "C1",
+    "order": 4,
+    "trace_g51": 1,
+    "trace_g52": 7
+   },
+   "C6": {
+    "51_mod_order": 0,
+    "52_mod_order": 1,
+    "cycle_type_g51": {
+     "1": 27
+    },
+    "cycle_type_g52": {
+     "1": 9,
+     "3": 6
+    },
+    "fixed_lines_g51": 27,
+    "fixed_lines_g52": 9,
+    "g51_class": "C1",
+    "g52_class": "C6",
+    "order": 3,
+    "trace_g51": 7,
+    "trace_g52": 4
+   },
+   "C7": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 3,
+     "2": 12
+    },
+    "cycle_type_g52": {
+     "1": 9,
+     "3": 6
+    },
+    "fixed_lines_g51": 3,
+    "fixed_lines_g52": 9,
+    "g51_class": "C3",
+    "g52_class": "C6",
+    "order": 6,
+    "trace_g51": -1,
+    "trace_g52": 4
+   },
+   "C8": {
+    "51_mod_order": 3,
+    "52_mod_order": 4,
+    "cycle_type_g51": {
+     "1": 7,
+     "2": 10
+    },
+    "cycle_type_g52": {
+     "1": 9,
+     "3": 6
+    },
+    "fixed_lines_g51": 7,
+    "fixed_lines_g52": 9,
+    "g51_class": "C2",
+    "g52_class": "C6",
+    "order": 6,
+    "trace_g51": 3,
+    "trace_g52": 4
+   },
+   "C9": {
+    "51_mod_order": 0,
+    "52_mod_order": 1,
+    "cycle_type_g51": {
+     "1": 27
+    },
+    "cycle_type_g52": {
+     "3": 9
+    },
+    "fixed_lines_g51": 27,
+    "fixed_lines_g52": 0,
+    "g51_class": "C1",
+    "g52_class": "C9",
+    "order": 3,
+    "trace_g51": 7,
+    "trace_g52": 1
+   }
+  }
+ }
+}

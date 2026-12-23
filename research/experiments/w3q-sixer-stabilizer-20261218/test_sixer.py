@@ -2873,7 +2873,7 @@ class TowerSummaryTests(unittest.TestCase):
 
     def test_rows(self):
         d = self.d
-        self.assertEqual(len(d["rows"]), 50)
+        self.assertEqual(len(d["rows"]), 52)
         rows = {r["q"]: r for r in d["rows"]}
         self.assertEqual(rows[2]["n_frobenius_classes"], 18)
         self.assertEqual(rows[2]["n_iso_classes_lower"], 36)
@@ -2913,6 +2913,8 @@ class TowerSummaryTests(unittest.TestCase):
         self.assertEqual(rows[281474976710656]["n_frobenius_classes"], 3)
         self.assertEqual(rows[562949953421312]["n_frobenius_classes"], 18)
         self.assertEqual(rows[1125899906842624]["n_frobenius_classes"], 9)
+        self.assertEqual(rows[2251799813685248]["n_frobenius_classes"], 12)
+        self.assertEqual(rows[4503599627370496]["n_frobenius_classes"], 7)
         self.assertEqual(rows[16]["n_iso_classes_lower"], 22)
         self.assertTrue(rows[16]["iso_classes_exact"])
 
@@ -2924,8 +2926,9 @@ class TowerSummaryTests(unittest.TestCase):
                            140737488355328, 562949953421312],
                           [4, 16384, 4194304, 67108864, 17179869184,
                            274877906944, 70368744177664],
-                          [8, 2097152, 8589934592, 549755813888],
-                          [16, 268435456, 17592186044416],
+                          [8, 2097152, 8589934592, 549755813888,
+                           2251799813685248],
+                          [16, 268435456, 17592186044416, 4503599627370496],
                           [32, 33554432, 34359738368],
                           [64, 4398046511104],
                           [256, 65536, 4294967296], [512, 134217728],
@@ -3731,6 +3734,56 @@ class F1125899906842624BaseChangeTests(unittest.TestCase):
         self.assertEqual(d["summary"]["max_points"], 1267650600228237282796051103745)
         self.assertEqual(d["summary"]["orbits_with_27_f1125899906842624_lines"],
                          [66880, 66881, 69936, 70162, 73248, 73250])
+
+
+class F2251799813685248BaseChangeTests(unittest.TestCase):
+    """F2251799813685248 base change: 12 Frobenius classes = F2097152, F8 closure 30 (K2995)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f2251799813685248_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f2251799813685248_frobenius_classes"]["n"], 12)
+        self.assertTrue(d["partition_equals_f2097152"])
+        self.assertEqual(d["isomorphism_closure"]["n_components"], 30)
+        self.assertEqual(d["bounds_f2251799813685248_classes"]["lower"], 12)
+        self.assertEqual(d["bounds_f2251799813685248_classes"]["upper"], 30)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 5070602400912913102387185451009)
+        self.assertEqual(d["summary"]["max_points"], 5070602400912933368585508618241)
+        self.assertEqual(d["summary"]["orbits_with_27_f2251799813685248_lines"],
+                         [66912, 67195])
+
+
+class F4503599627370496BaseChangeTests(unittest.TestCase):
+    """F4503599627370496 base change: 7 Frobenius classes = F16 group, F4 closure 25 (K2995)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "f4503599627370496_base_change_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_partition(self):
+        d = self.d
+        self.assertEqual(d["f4503599627370496_frobenius_classes"]["n"], 7)
+        self.assertTrue(d["partition_equals_f17592186044416"])
+        self.assertEqual(d["isomorphism_closure"]["n_components"], 25)
+        self.assertEqual(d["bounds_f4503599627370496_classes"]["lower"], 7)
+        self.assertEqual(d["bounds_f4503599627370496_classes"]["upper"], 25)
+
+    def test_counts(self):
+        d = self.d
+        self.assertEqual(d["summary"]["min_points"], 20282409603651661416747996545025)
+        self.assertEqual(d["summary"]["max_points"], 20282409603651701949144642879489)
+        self.assertEqual(d["summary"]["orbits_with_27_f4503599627370496_lines"],
+                         [66880, 66881, 66882, 66891, 67920])
 
 
 class ArtifactTests(unittest.TestCase):

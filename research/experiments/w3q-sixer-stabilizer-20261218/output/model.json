@@ -1370,6 +1370,15 @@
   "n_f2199023255552_classes": 18,
   "same_partition_as_F128": true
  },
+ "f2251799813685248_base_change_geometry": {
+  "bounds": [
+   12,
+   30
+  ],
+  "closure": 30,
+  "n_f2251799813685248_classes": 12,
+  "same_partition_as_F2097152": true
+ },
  "f256_base_change_geometry": {
   "bounds": [
    6,
@@ -1584,6 +1593,14 @@
   ],
   "closure": 21,
   "n_f4398046511104_classes": 6
+ },
+ "f4503599627370496_base_change_geometry": {
+  "bounds": [
+   7,
+   25
+  ],
+  "closure": 25,
+  "n_f4503599627370496_classes": 7
  },
  "f4_base_change_geometry": {
   "n_profiles_distinct": 24,
@@ -8037,7 +8054,7 @@
     4,
     5
    ],
-   "gate": "TOWER/50_fields_frobenius_counts_and_27line_orbits",
+   "gate": "TOWER/52_fields_frobenius_counts_and_27line_orbits",
    "ok": true
   },
   {
@@ -8083,12 +8100,14 @@
      8,
      2097152,
      8589934592,
-     549755813888
+     549755813888,
+     2251799813685248
     ],
     [
      16,
      268435456,
-     17592186044416
+     17592186044416,
+     4503599627370496
     ],
     [
      32,
@@ -9315,10 +9334,84 @@
    ],
    "gate": "VERIFYF562949953421312/partitions_closure_and_50_field_tower_reproduced",
    "ok": true
+  },
+  {
+   "detail": {
+    "C1": 2,
+    "C11": 2,
+    "C15": 2,
+    "C16": 4,
+    "C17": 3,
+    "C18": 2,
+    "C19": 3,
+    "C2": 2,
+    "C20": 6,
+    "C25": 2,
+    "C3": 4,
+    "C4": 4
+   },
+   "gate": "F2251799813685248BASE/36_rows_12_classes_equals_F2097152_closure30",
+   "ok": true
+  },
+  {
+   "detail": [
+    5070602400912913102387185451009,
+    5070602400912933368585508618241
+   ],
+   "gate": "F2251799813685248BASE/points_lines_hist_27_orbits_t51",
+   "ok": true
+  },
+  {
+   "detail": {
+    "C1": 5,
+    "C11": 6,
+    "C14": 2,
+    "C15": 4,
+    "C3": 6,
+    "C6": 9,
+    "C9": 4
+   },
+   "gate": "F4503599627370496BASE/36_rows_7_classes_equals_F17592186044416_closure25",
+   "ok": true
+  },
+  {
+   "detail": [
+    20282409603651661416747996545025,
+    20282409603651701949144642879489
+   ],
+   "gate": "F4503599627370496BASE/points_lines_hist_27_orbits_t52",
+   "ok": true
+  },
+  {
+   "detail": [
+    163,
+    0
+   ],
+   "gate": "VERIFYF2251799813685248/agrees_all_163_checks_pass",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "lower": 12,
+     "lower_reason": "# nonzero F_{2^51}-Frobenius classes among the 36 F2 orbits",
+     "upper": 30,
+     "upper_reason": "F8-isomorphism classes persist under F8 subset F_{2^51}; 30 F8 classes"
+    },
+    {
+     "lower": 7,
+     "lower_reason": "# nonzero F_{2^52}-Frobenius classes among the 36 F2 orbits",
+     "upper": 25,
+     "upper_reason": "F4-isomorphism classes persist under F4 subset F_{2^52}; 25 F4 classes"
+    },
+    52
+   ],
+   "gate": "VERIFYF2251799813685248/partitions_closure_and_52_field_tower_reproduced",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 666,
+ "gates_total": 672,
  "geom_separation_analysis": {
   "checks_ok": true,
   "count03_with_class_aut": 36,
@@ -11788,7 +11881,7 @@
  },
  "tower_summary": {
   "n_groups": 10,
-  "n_rows": 50
+  "n_rows": 52
  },
  "trace_census": {
   "homogeneity_chi2": 5.03,
@@ -11894,6 +11987,11 @@
   "n_checks": 128,
   "n_f2199023255552": 18,
   "n_f4398046511104": 6
+ },
+ "verify_f2251799813685248_f4503599627370496_geometry": {
+  "n_checks": 163,
+  "n_f2251799813685248": 12,
+  "n_f4503599627370496": 7
  },
  "verify_f256_geometry": {
   "bounds": [
