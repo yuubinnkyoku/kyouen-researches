@@ -5201,6 +5201,52 @@ class SchemeZetaTests(unittest.TestCase):
                             d["rows"]["C19"]["cycle_type_72"])
 
 
+class RootDoubleSixTests(unittest.TestCase):
+    """E6 roots, double sixes and W(E6)-set isomorphisms (K3064)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "root_double_six_zeta.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_cycle_type_identifications(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(len(d["rows"]), 25)
+        for c in d["rows"]:
+            self.assertEqual(d["rows"][c]["cycle_type_72_roots"],
+                             d["rows"][c]["cycle_type_72_sixers"])
+            self.assertEqual(d["rows"][c]["cycle_type_36_rootpairs"],
+                             d["rows"][c]["cycle_type_36_doublesix"])
+        self.assertTrue(d["checks"]["roots_72_cycle_type_equals_sixers_25"])
+        self.assertTrue(d["checks"]["rootpairs_36_cycle_type_equals_doublesix_25"])
+
+    def test_character_decompositions(self):
+        d = self.d
+        self.assertEqual(d["character_decompositions"]["pi36_doublesix"], [
+            {"row": 1, "degree": 1, "multiplicity": 1},
+            {"row": 8, "degree": 15, "multiplicity": 1},
+            {"row": 11, "degree": 20, "multiplicity": 1}])
+        self.assertEqual(len(d["character_decompositions"]["pi72_roots"]), 5)
+        self.assertTrue(d["checks"]["pi72_equals_pi36_plus_chi6_plus_chi30"])
+
+    def test_doublesix_collision_and_pair(self):
+        d = self.d
+        self.assertEqual(d["distinct_doublesix_zeta_types"], 24)
+        self.assertEqual(d["doublesix_collisions"], [["C18", "C5"]])
+        self.assertEqual(d["pair_36_45_distinct"], 25)
+        self.assertEqual(d["pair_36_45_collisions"], [])
+
+    def test_disjoint_profiles_and_burnside(self):
+        d = self.d
+        self.assertEqual(d["disjoint_sixer_pair_profiles"],
+                         {"(2, 2, 2, 5, 5, 5)": 720,
+                          "(5, 5, 5, 5, 5, 5)": 36})
+        self.assertTrue(d["checks"]["root_fixed_weighted_51840"])
+        self.assertTrue(d["checks"]["doublesix_fixed_weighted_51840"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

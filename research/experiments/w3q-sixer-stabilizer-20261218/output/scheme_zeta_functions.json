@@ -66,6 +66,7 @@
   "all_25_classes_matched": true,
   "all_three_zeta_functions_together_separate_25": true,
   "char_decompositions_integral": true,
+  "cyclotomic_sign_identity_all_25_classes_x_3_schemes": true,
   "extension_point_counts_match_character_values": true,
   "no_mismatch_in_cycle_types": true,
   "pi27_is_1_plus_chi6_plus_chi20": true,
@@ -115,7 +116,7 @@
   "mismatches": [],
   "n_checked": 132
  },
- "formula": "Z_{S,C}(T)=prod_m (1-T^m)^{-c_m} = prod_d Phi_d(T)^{-e_d}, e_d=sum_{m: d|m} c_m; #S(F_{q^n})=sum_{m|n} m c_m",
+ "formula": "Z_{S,C}(T)=prod_m (1-T^m)^{-c_m} = (-1)^{#orbits} prod_d Phi_d(T)^{-e_d} (standard Phi_1=T-1), e_d=sum_{m: d|m} c_m; #S(F_{q^n})=sum_{m|n} m c_m",
  "pair_distinct": {
   "27+45": 25,
   "27+72": 25,
@@ -395,6 +396,9 @@
    "cyclotomic_exponents_72": {
     "1": 72
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 27,
    "fixed_45": 45,
    "fixed_72": 72,
@@ -472,6 +476,9 @@
     "3": 11,
     "6": 11
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 0,
    "fixed_45": 1,
    "fixed_72": 0,
@@ -572,6 +579,9 @@
     "1": 24,
     "3": 24
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 0,
    "fixed_45": 9,
    "fixed_72": 0,
@@ -650,6 +660,9 @@
     "3": 12,
     "6": 12
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 0,
    "fixed_45": 1,
    "fixed_72": 0,
@@ -723,6 +736,9 @@
     "4": 6,
     "6": 6
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 0,
    "fixed_45": 1,
    "fixed_72": 0,
@@ -789,6 +805,9 @@
     "3": 8,
     "9": 8
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 0,
    "fixed_45": 0,
    "fixed_72": 0,
@@ -863,6 +882,9 @@
     "1": 16,
     "5": 14
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 2,
    "fixed_45": 0,
    "fixed_72": 2,
@@ -1008,6 +1030,9 @@
     "1": 51,
     "2": 21
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 15,
    "fixed_45": 15,
    "fixed_72": 30,
@@ -1130,6 +1155,9 @@
     "1": 37,
     "2": 35
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 3,
    "fixed_45": 7,
    "fixed_72": 2,
@@ -1225,6 +1253,9 @@
     "2": 19,
     "4": 15
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 5,
    "fixed_45": 3,
    "fixed_72": 4,
@@ -1319,6 +1350,9 @@
     "2": 21,
     "4": 15
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 1,
    "fixed_45": 3,
    "fixed_72": 0,
@@ -1449,6 +1483,9 @@
     "1": 42,
     "2": 30
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 7,
    "fixed_45": 5,
    "fixed_72": 12,
@@ -1521,6 +1558,9 @@
     "4": 9,
     "8": 9
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 1,
    "fixed_45": 1,
    "fixed_72": 0,
@@ -1618,6 +1658,9 @@
     "3": 14,
     "6": 6
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 3,
    "fixed_45": 0,
    "fixed_72": 6,
@@ -1711,6 +1754,9 @@
     "3": 16,
     "6": 6
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 0,
    "fixed_45": 3,
    "fixed_72": 0,
@@ -1793,6 +1839,9 @@
     "3": 11,
     "6": 11
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 0,
    "fixed_45": 1,
    "fixed_72": 2,
@@ -1872,6 +1921,9 @@
     "4": 7,
     "6": 6
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 1,
    "fixed_45": 0,
    "fixed_72": 0,
@@ -1949,6 +2001,9 @@
     "2": 5,
     "5": 10
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": 1,
+   "cyclotomic_sign_72": -1,
    "fixed_27": 0,
    "fixed_45": 0,
    "fixed_72": 0,
@@ -2075,6 +2130,9 @@
     "1": 36,
     "2": 36
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 3,
    "fixed_45": 13,
    "fixed_72": 0,
@@ -2163,6 +2221,9 @@
     "2": 18,
     "4": 18
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 3,
    "fixed_45": 1,
    "fixed_72": 0,
@@ -2254,6 +2315,9 @@
     "2": 20,
     "4": 15
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 1,
    "fixed_45": 1,
    "fixed_72": 2,
@@ -2367,6 +2431,9 @@
     "1": 32,
     "3": 20
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 9,
    "fixed_45": 6,
    "fixed_72": 12,
@@ -2455,6 +2522,9 @@
     "3": 10,
     "6": 10
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 3,
    "fixed_45": 4,
    "fixed_72": 0,
@@ -2546,6 +2616,9 @@
     "3": 12,
     "6": 8
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 1,
    "fixed_45": 2,
    "fixed_72": 0,
@@ -2649,6 +2722,9 @@
     "1": 28,
     "3": 22
    },
+   "cyclotomic_sign_27": -1,
+   "cyclotomic_sign_45": -1,
+   "cyclotomic_sign_72": 1,
    "fixed_27": 0,
    "fixed_45": 3,
    "fixed_72": 6,

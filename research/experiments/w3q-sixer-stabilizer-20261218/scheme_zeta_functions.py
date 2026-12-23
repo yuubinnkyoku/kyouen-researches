@@ -47,6 +47,65 @@ def load(name):
         return json.load(fh)
 
 
+def poly_mul(a, b):
+    r = [0] * (len(a) + len(b) - 1)
+    for i, x in enumerate(a):
+        if x:
+            for j, y in enumerate(b):
+                r[i + j] += x * y
+    return r
+
+
+def poly_pow(a, e):
+    r = [1]
+    for _ in range(e):
+        r = poly_mul(r, a)
+    return r
+
+
+def poly_div_exact(a, b):
+    a = list(a)
+    db = len(b) - 1
+    q = [0] * (len(a) - len(b) + 1)
+    for i in range(len(q) - 1, -1, -1):
+        coef = a[i + db]
+        q[i] = coef
+        for j in range(len(b)):
+            a[i + j] -= coef * b[j]
+    return q if not any(a) else None
+
+
+def cyclotomic_polys(maxn=72):
+    """Phi_n(T) as ascending coefficient lists (standard Phi_1 = T-1)."""
+    phis = {}
+    for n in range(1, maxn + 1):
+        p = [-1] + [0] * (n - 1) + [1]  # T^n - 1
+        for d in range(1, n):
+            if n % d == 0:
+                p = poly_div_exact(p, phis[d])
+        phis[n] = p
+    return phis
+
+
+PHIS = cyclotomic_polys(72)
+
+
+def cyclotomic_identity_holds(ct):
+    """Check prod_m (1-T^m)^{c_m} = (-1)^{#orbits} prod_d Phi_d^{e_d}."""
+    cnt = defaultdict(int)
+    for m in ct:
+        cnt[m] += 1
+    lhs = [1]
+    for m, c in cnt.items():
+        one_minus = [1] + [0] * (m - 1) + [-1]  # 1 - T^m
+        lhs = poly_mul(lhs, poly_pow(one_minus, c))
+    e = cyclo_denominator_exponents(ct, max(ct))
+    rhs = [(-1) ** len(ct)]
+    for d, ed in e.items():
+        rhs = poly_mul(rhs, poly_pow(PHIS[int(d)], ed))
+    return lhs == rhs
+
+
 def orbit_type(action):
     """Cycle-type of a permutation given as a list action[i] = image of i."""
     n = len(action)
@@ -224,11 +283,20 @@ def main():
             "zeta_27": zeta_expr(tuple(e["cycle_type_27"])),
             "zeta_72": zeta_expr(ct72),
             "zeta_45": zeta_expr(ct45),
+            "cyclotomic_sign_27": (-1) ** len(e["cycle_type_27"]),
+            "cyclotomic_sign_72": (-1) ** len(ct72),
+            "cyclotomic_sign_45": (-1) ** len(ct45),
             "cyclotomic_exponents_27": cyclo_denominator_exponents(
                 tuple(e["cycle_type_27"]), 27),
             "cyclotomic_exponents_72": cyclo_denominator_exponents(ct72, 72),
             "cyclotomic_exponents_45": cyclo_denominator_exponents(ct45, 45),
         }
+
+    sign_identity_bad = []
+    for c in labels:
+        for field in ("cycle_type_27", "cycle_type_72", "cycle_type_45"):
+            if not cyclotomic_identity_holds(tuple(rows[c][field])):
+                sign_identity_bad.append([c, field])
 
     # ---- character decomposition of the three permutation characters
     def pi_from_ct(ctt):
@@ -346,11 +414,13 @@ def main():
         "extension_point_counts_match_character_values": ext_mismatch == [],
         "all_three_zeta_functions_together_separate_25": (
             combined_distinct == 25 and combined_collisions == []),
+        "cyclotomic_sign_identity_all_25_classes_x_3_schemes": sign_identity_bad == [],
     }
 
     out = {
         "title": "Zeta functions of the 27-line, 72-sixer and 45-tritangent W(E6)-schemes",
-        "formula": "Z_{S,C}(T)=prod_m (1-T^m)^{-c_m} = prod_d Phi_d(T)^{-e_d}, "
+        "formula": "Z_{S,C}(T)=prod_m (1-T^m)^{-c_m} = (-1)^{#orbits} "
+                   "prod_d Phi_d(T)^{-e_d} (standard Phi_1=T-1), "
                    "e_d=sum_{m: d|m} c_m; #S(F_{q^n})=sum_{m|n} m c_m",
         "schemes": {"27": "lines", "72": "sixers (6 pairwise skew lines)",
                     "45": "tritangent planes (3 pairwise intersecting lines)"},

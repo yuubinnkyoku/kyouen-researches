@@ -1,0 +1,22 @@
+Thorough comparison of independent results vs reference
+Reference: C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w3q-sixer-stabilizer-20261218\output\scheme_zeta_functions.json
+Field checks performed: 489
+Issues (0):
+
+Reference top-level claims vs our recomputation:
+  all_25_classes_matched = True
+  all_three_zeta_functions_together_separate_25 = True
+  char_decompositions_integral = True
+  extension_point_counts_match_character_values = True
+  no_mismatch_in_cycle_types = True
+  pi27_is_1_plus_chi6_plus_chi20 = True
+  pi27_reconstruction = True
+  pi45_is_1_plus_chi20_plus_chi24 = True
+  pi45_reconstruction = True
+  pi72_is_1_plus_chi6_plus_chi15_plus_chi20_plus_chi30 = True
+  pi72_reconstruction = True
+  sixer_fixed_values_match_stored = True
+
+Reference extension_character_checks: {'mismatches': [], 'n_checked': 132}
+Our zeta checks: 396 class-n-scheme checks, 0 mismatches; our per-scheme class-n checks: 132 each (n=1..order).
+All row field comparisons (size, order, trace, cycle types, orbit counts, fixed points, n_orbits, cyclotomic exponents) passed: True

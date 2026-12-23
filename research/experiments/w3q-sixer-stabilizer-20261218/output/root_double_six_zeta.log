@@ -1,0 +1,7 @@
+root==sixer True rootpair==doublesix True
+pi36 decomposition [{'row': 1, 'degree': 1, 'multiplicity': 1}, {'row': 8, 'degree': 15, 'multiplicity': 1}, {'row': 11, 'degree': 20, 'multiplicity': 1}]
+pi72 decomposition [{'row': 1, 'degree': 1, 'multiplicity': 1}, {'row': 3, 'degree': 6, 'multiplicity': 1}, {'row': 8, 'degree': 15, 'multiplicity': 1}, {'row': 11, 'degree': 20, 'multiplicity': 1}, {'row': 15, 'degree': 30, 'multiplicity': 1}] pi72=pi36+chi6+chi30 True
+disjoint profiles {'(2, 2, 2, 5, 5, 5)': 720, '(5, 5, 5, 5, 5, 5)': 36}
+doublesix distinct 24 collisions [['C18', 'C5']]
+pair36+45 distinct 25 collisions []
+checks {'roots_72_cycle_type_equals_sixers_25': True, 'rootpairs_36_cycle_type_equals_doublesix_25': True, 'doublesix_count_36_partner_unique': True, 'disjoint_pair_profiles_36_partner_720_generic': True, 'pi36_1_plus_chi15prime_plus_chi20': True, 'pi72_equals_pi36_plus_chi6_plus_chi30': True, 'doublesix_zeta_24_distinct_collision_C5_C18': True, 'pair_36_45_separates_25': True, 'root_fixed_weighted_51840': True, 'doublesix_fixed_weighted_51840': True}

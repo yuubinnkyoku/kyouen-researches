@@ -1,0 +1,44 @@
+=== independent scheme cycle/zeta computation ===
+Loaded field_spectrum: 25 classes, total size 51840
+Independent schemes: sixers = 72 , tritangent planes = 45
+Sixers and tritangent planes match helper modules (as sets).
+Enumerated W(E6): 51840
+Distinct (order,trace,ct27) keys: 25
+Sum_g fixed points: lines = 51840 , sixers = 51840 , tritangents = 51840
+All 25 class sizes and orders match field_spectrum (27/72/45 orders agree).
+Character table row orthogonality check: True
+pi_27 decomposition (zero-based row: degree x mult): [(1, 1, 1), (3, 6, 1), (11, 20, 1)] degree_sum= 27 norm^2= 3
+pi_72 decomposition (zero-based row: degree x mult): [(1, 1, 1), (3, 6, 1), (8, 15, 1), (11, 20, 1), (15, 30, 1)] degree_sum= 72 norm^2= 5
+pi_45 decomposition (zero-based row: degree x mult): [(1, 1, 1), (11, 20, 1), (13, 24, 1)] degree_sum= 45 norm^2= 3
+pi_45 == row1 + row11 + row13 (degrees 1+20+24): True
+Row degrees at claimed indices: {1: 1, 11: 20, 13: 24}
+Row indices by degree: {'1': [0, 1], '6': [2, 3], '10': [4], '15': [5, 6, 7, 8], '20': [9, 10, 11], '24': [12, 13], '30': [14, 15], '60': [16, 17, 18], '64': [19, 20], '80': [21], '81': [22, 23], '90': [24]}
+pi_27 matches brief's expected row decomposition: True degrees: [1, 6, 20]
+pi_72 matches brief's expected row decomposition: True degrees: [1, 6, 15, 20, 30]
+pi_45 matches brief's expected row decomposition: True degrees: [1, 20, 24]
+Distinct cycle types: 27 = 20 , 72 = 25 , 45 = 24 , combined = 25
+Collisions 27: [['C3', 'C17'], ['C5', 'C19'], ['C9', 'C11'], ['C10', 'C12', 'C23']]
+    ['C3', 'C17'] ct = [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1]
+    ['C5', 'C19'] ct = [4, 4, 4, 4, 4, 2, 2, 2, 1]
+    ['C9', 'C11'] ct = [3, 3, 3, 3, 3, 3, 3, 3, 3]
+    ['C10', 'C12', 'C23'] ct = [6, 6, 6, 6, 3]
+Collisions 72: []
+Collisions 45: [['C18', 'C19']]
+    ['C18', 'C19'] ct = [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2, 1, 1, 1]
+27-collision ['C3', 'C17'] split by 72: True (distinct 2 ) split by 45: True (distinct 2 )
+27-collision ['C5', 'C19'] split by 72: True (distinct 2 ) split by 45: True (distinct 2 )
+27-collision ['C9', 'C11'] split by 72: True (distinct 2 ) split by 45: True (distinct 2 )
+27-collision ['C10', 'C12', 'C23'] split by 72: True (distinct 3 ) split by 45: True (distinct 3 )
+Zeta/character checks: total = 396 , mismatches = 0
+Per-scheme checks: {'27': 132, '72': 132, '45': 132} mismatches: {'27': 0, '72': 0, '45': 0}
+Zeta log-derivative series checks: total = 396 , mismatches = 0
+sixer_fixed_counts.json comparison match: True mismatches: []
+tritangent_fixed_counts.json comparison match: True mismatches: []
+Wrote independent results: C:\Users\yuubi\zeta_round2\scheme_independent_ds.json
+Loaded reference scheme_zeta_functions.json; top-level keys: ['character_decompositions', 'checks', 'collisions', 'combined_collisions', 'combined_distinct', 'distinct_zeta_types', 'extension_character_checks', 'formula', 'pair_distinct', 'refinement_of_27_collisions', 'rows', 'schemes', 'title']
+Reference rows container: rows <class 'dict'> 25
+Reference row count: 25 sample keys: ['C1', 'C10', 'C11', 'C12', 'C13']
+Reference C1 row keys: ['cycle_type_27', 'cycle_type_45', 'cycle_type_72', 'cyclotomic_exponents_27', 'cyclotomic_exponents_45', 'cyclotomic_exponents_72', 'fixed_27', 'fixed_45', 'fixed_72', 'n_orbits_27', 'n_orbits_45', 'n_orbits_72', 'orbit_counts_27', 'orbit_counts_45', 'orbit_counts_72', 'order', 'size', 'trace', 'zeta_27', 'zeta_45', 'zeta_72']
+Reference C1 row snippet: {"cycle_type_27": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "cycle_type_45": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "cycle_type_72": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "cyclotomic_exponents_27": {"1": 27}, "cyclotomic_exponents_45": {"1": 45}, "cyclotomic_exponents_72": {"1": 72}, "fixed_27": 27, "fixed_45": 45, "fixed_72": 72, "n_orbits_27": 27, "n_orbits_45": 45, "n_orbits_72": 72, "orbit_counts_27": {"1": 27}, "orbit_counts_45": {"1": 45}, "orbit_counts_72": {"1": 72}, "order": 1, "size": 1, "trace": 7, "zeta_27": "1 / ((1-T^1)^27)", "zeta_45": "1 / ((1-T^1)^45)", "zeta_72": "1 / ((1-T^1)^72)"}
+Reference cycle-type comparison: matched rows = 25 , mismatches = 0
+Updated independent results with reference comparison: C:\Users\yuubi\zeta_round2\scheme_independent_ds.json

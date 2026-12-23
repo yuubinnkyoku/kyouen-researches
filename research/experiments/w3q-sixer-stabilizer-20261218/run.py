@@ -7938,6 +7938,50 @@ def gate_scheme_zeta_functions():
             "pi45": "1+chi20+chi24", "extension_checks": 396}
 
 
+def gate_root_double_six_zeta():
+    """E6 roots, double sixes and the W(E6)-set isomorphisms (K3064)."""
+    import json
+    with open(os.path.join(OUT, "root_double_six_zeta.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    rows = d["rows"]
+    gate("ROOTDS/root_cycle_type_eq_sixer_25_rootpair_eq_doublesix_25",
+         all(ch.values()) and len(rows) == 25
+         and ch["roots_72_cycle_type_equals_sixers_25"]
+         and ch["rootpairs_36_cycle_type_equals_doublesix_25"]
+         and all(rows[c]["cycle_type_72_roots"] == rows[c]["cycle_type_72_sixers"]
+                 for c in rows)
+         and all(rows[c]["cycle_type_36_rootpairs"] == rows[c]["cycle_type_36_doublesix"]
+                 for c in rows),
+         [len(rows), ch["roots_72_cycle_type_equals_sixers_25"]])
+    gate("ROOTDS/pi36_1_plus_chi15prime_plus_chi20_pi72_eq_pi36_plus_chi6_plus_chi30",
+         d["character_decompositions"]["pi36_doublesix"] == [
+             {"row": 1, "degree": 1, "multiplicity": 1},
+             {"row": 8, "degree": 15, "multiplicity": 1},
+             {"row": 11, "degree": 20, "multiplicity": 1}]
+         and len(d["character_decompositions"]["pi72_roots"]) == 5
+         and ch["pi36_1_plus_chi15prime_plus_chi20"]
+         and ch["pi72_equals_pi36_plus_chi6_plus_chi30"],
+         [x["degree"] for x in d["character_decompositions"]["pi36_doublesix"]])
+    gate("ROOTDS/doublesix_24_distinct_C18_C5_pair36_45_separates_25",
+         ch["doublesix_zeta_24_distinct_collision_C5_C18"]
+         and d["distinct_doublesix_zeta_types"] == 24
+         and d["doublesix_collisions"] == [["C18", "C5"]]
+         and d["pair_36_45_distinct"] == 25
+         and d["pair_36_45_collisions"] == [],
+         [d["distinct_doublesix_zeta_types"], d["pair_36_45_distinct"]])
+    gate("ROOTDS/disjoint_profiles_36_partner_720_generic_weighted_51840",
+         d["disjoint_sixer_pair_profiles"] == {"(2, 2, 2, 5, 5, 5)": 720,
+                                               "(5, 5, 5, 5, 5, 5)": 36}
+         and ch["disjoint_pair_profiles_36_partner_720_generic"]
+         and ch["root_fixed_weighted_51840"]
+         and ch["doublesix_fixed_weighted_51840"]
+         and ch["doublesix_count_36_partner_unique"],
+         d["disjoint_sixer_pair_profiles"])
+    return {"doublesix_types": 24, "pi36": "1+chi15'+chi20",
+            "pair36_45": 25, "roots_eq_sixers": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8663,6 +8707,7 @@ def main():
     zeta_base_change_collisions_out = gate_zeta_base_change_collisions()
     zeta_trace_moments_out = gate_zeta_trace_moments()
     scheme_zeta_functions_out = gate_scheme_zeta_functions()
+    root_double_six_zeta_out = gate_root_double_six_zeta()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8935,6 +8980,7 @@ def main():
         "zeta_base_change_collisions": zeta_base_change_collisions_out,
         "zeta_trace_moments": zeta_trace_moments_out,
         "scheme_zeta_functions": scheme_zeta_functions_out,
+        "root_double_six_zeta": root_double_six_zeta_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

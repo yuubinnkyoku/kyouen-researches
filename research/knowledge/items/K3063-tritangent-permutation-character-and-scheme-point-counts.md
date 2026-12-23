@@ -1,6 +1,6 @@
 ---
 id: K3063
-title: "**45 三重接平面置換キャラクタ π45 = 1 + χ20 + χ24 (新分解) とスキーム有理点数の拡張公式**: 27/72/45 の 3 置換キャラクタを内積で分解し全て multiplicity-free: π27 = 1+χ6+χ20 (K3025), π72 = 1+χ6+χ15'+χ20+χ30 (K3026), **π45 = 1+χ20+χ24** (degree 45; χ24 は row 13 の 24 次既約)。#S(F_{q^n}) = Σ_{m|n} m c_m = π_S(g^n) が 132 (class,n) 組 × 3 scheme = **396 チェック不一致 0**。固定数は K3026/tritangent 保存値、直線数は K3015 と全一致。"
+title: "**45 三重接平面置換キャラクタ π45 = 1 + χ20 + χ24 (ATLAS index 45 と一致) とスキーム有理点数の拡張公式**: 27/72/45 の 3 置換キャラクタを内積で分解し全て multiplicity-free: π27 = 1+χ6+χ20 (K3025), π72 = 1+χ6+χ15'+χ20+χ30 (K3026), **π45 = 1+χ20+χ24** (degree 45; χ24 は row 13 の 24 次既約; ATLAS U4(2).2 の index 45 = W(F4) の 1a+20a+24a と一致)。#S(F_{q^n}) = Σ_{m|n} m c_m = π_S(g^n) が 132 (class,n) 組 × 3 scheme = **396 チェック不一致 0**。固定数は K3026/tritangent 保存値、直線数は K3015 と全一致。"
 kind: computation
 status: computed
 topics: [geometry, verification]
@@ -12,7 +12,7 @@ aliases:
 relations:
 - type: extends
   target: K3026
-  note: "sixer 置換キャラクタ 1+χ6+χ15'+χ20+χ30 (K3026) を再確認; 45-plane の新分解を追加"
+  note: "sixer 置換キャラクタ 1+χ6+χ15'+χ20+χ30 (K3026) を再確認; 45-plane 分解 1+χ20+χ24 を追加 (ATLAS index45 と一致)"
 - type: extends
   target: K3025
   note: "27-line 置換キャラクタ 1+χ6+χ20 を再確認"
@@ -38,6 +38,21 @@ artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
   role: verifier
   note: "SCHZETA/* (char 分解・拡張点数) ゲート"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/scheme_independent_ds.py
+  role: verifier
+  note: "deepseek 独立再計算 script (char 分解・396 checks・489 field 比較)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/opencode_scheme_ds_answer.md
+  role: verifier
+  note: "deepseek 独立検証: π45=1+χ20+χ24 を row 1,11,13 で確認; 全 396 checks 0 mismatch"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_scheme_ds_20261224.md
+  role: source
+  note: "独立検証 brief"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/opencode_scheme_muse_answer.md
+  role: verifier
+  note: "muse の文献・表現論レビュー: π45 は ATLAS index45 (W(F4)) の 1a+20a+24a と照合; π36=1+15b+20a, π27=1+6a+20a; π72 は printed line 未発見"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/opencode_brief_scheme_muse_20261224.md
+  role: source
+  note: "muse brief"
 ---
 
 ## 設定
@@ -56,16 +71,23 @@ K3062 の 3 つの有限 W(E6)-集合 (27 lines, 72 sixers, 45 tritangent planes
 |---|---:|---|
 | 27 lines | 27 | row 1 (1) + row 3 (6) + row 11 (20) = **1 + χ6 + χ20** (K3025) |
 | 72 sixers | 72 | row 1 (1) + row 3 (6) + row 8 (15) + row 11 (20) + row 15 (30) = **1 + χ6 + χ15' + χ20 + χ30** (K3026) |
-| 45 tritangent planes | 45 | row 1 (1) + row 11 (20) + row 13 (24) = **1 + χ20 + χ24** (新) |
+| 45 tritangent planes | 45 | row 1 (1) + row 11 (20) + row 13 (24) = **1 + χ20 + χ24** (ATLAS index45 = 1a+20a+24a) |
 
-- **新結果: 45 三重接平面の置換キャラクタ = 1 + χ20 + χ24** (degree 45; χ24 は
+- **45 三重接平面の置換キャラクタ = 1 + χ20 + χ24** (degree 45; χ24 は
   row 13 の 24 次既約の一方; もう一方の 24 次は row 12)。π45 は multiplicity-free。
+  これは **ATLAS of Finite Groups の U4(2).2 (≅W(E6)) の index 45 maximal subgroup
+  W(F4) の置換キャラクタ 1a+20a+24a と一致** (muse が ATLAS / GAP CTblLib の
+  index 45 行と照合)。本プロジェクトでの寄与は **row 13 の χ24 を同定**したこと
+  (ATLAS の 24a/24b と row 12/13 の対応は未確定; muse の注記)。
 - π27, π72 の分解は K3025/K3026 と一致; row index まで特定 (K3025/K3026 は
   degree での記述だったが、本計算で row 1=1, row 3=χ6, row 8=χ15', row 11=χ20,
   row 13=χ24, row 15=χ30 と同定)。
 - 内積は全て整数 (分母 0 なし); 再構成 π_S(C)=Σ m_i χ_i(C) が 25 類で全一致
   (`pi27_reconstruction`, `pi72_reconstruction`, `pi45_reconstruction` = True)。
-- π45 = 1+χ20+χ24 は [S6 double cosets? などの既知表] との照合を muse subagent に依頼。
+- π45 は ATLAS の既知置換キャラクタ。π72 = 1+χ6+χ15'+χ20+χ30 は printed line を
+  muse は発見できなかったが、Frame/Carter 表 + S6 からの誘導で原理的に導出可能
+  (K3026 で既に本プロジェクトにあった)。π36 (double sixes) = 1+χ15'+χ20 は
+  ATLAS index 36 と一致し、π72 = π36 + χ6 + χ30 (K3064)。
 
 ### 有理点数の拡張公式の検証
 
@@ -84,16 +106,25 @@ K3062 の 3 つの有限 W(E6)-集合 (27 lines, 72 sixers, 45 tritangent planes
 
 ## 検証
 
-- ゲート `SCHZETA/*` (run.py)、テスト `SchemeZetaTests`。
-- opencode deepseek-v4.1-flash-free subagent の独立再計算 (brief:
-  `C:/Users/yuubi/zeta_round2/brief_compute_ds.md`; 結果追記)。
-- opencode muse-ember-1.1-free の文献・表現論レビュー (結果追記)。
+- ゲート `SCHZETA/*` 4 個 (全 807 ゲート 0 失敗)、テスト `SchemeZetaTests` (4 テスト;
+  全 484 テスト OK)。
+- **opencode deepseek-v4.1-flash-free 独立再計算**: 25 類すべて・3 分解・396
+  (class,n,scheme) checks 0 mismatch・公開 JSON との 489 field 比較 0 discrepancy を確認。
+  独自に sixer/tritangent 集合と作用・cycle type・内積分解を再実装 (e6.py の群列挙と
+  char 表/class label は既存出力を使用)。
+- **opencode muse-ember-1.1-free の文献・表現論レビュー**:
+  π45=1+20+24 は ATLAS index 45 (W(F4)) の既知キャラクタ; π27, π36 も ATLAS の
+  index 27/36 行 (1a+6a+20a, 1a+15b+20a) と一致; π72 の printed line は未発見だが
+  Frame/Carter 表から導出可能。Sym²/∧²/Sym³ との関係 (π45 の 20,24 は Sym²χ20 に
+  現れるが、単一の plethysm は π45/π72 に一致しない) も計算。
+  45-plane の collision C18/C19 は両者とも order4・g²∈C2・g³∼g のため。
 - lead 計算: W(E6) 51840 元の直接列挙 (e6.enumerate_group) による cycle type。
 
 ## 限界
 
 - キャラクタ表 (K3036) は本プロジェクトの再構成表; 分解はその表に依存する。
-  (muse の文献照合で π45 = 1+χ20+χ24 の既知表との一致を確認予定。)
+  π45=1+20+24 は ATLAS の既知キャラクタと一致 (muse 照合) だが、ATLAS の
+  24a/24b と row 12/13 の対応は未確定。
 - π45 の decomposition は「degree 45 の置換表現」の分解; 離散的な 45 点集合の
   permutation character であり、幾何学的な「45 平面の配置」以上の情報ではない。
 - 拡張 n は n ≤ order(C) まで (周期 order で繰り返す); 全 n は周期性から従う。
