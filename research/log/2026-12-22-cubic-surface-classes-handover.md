@@ -2397,3 +2397,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   v1/v2 の意味, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
   C12/C13, torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8,
   Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 38 / 396–398): reflection V の Schur functors
+
+詳細ログ: `research/log/2026-12-24-reflection-schur-functors.md`。
+
+- K3117: S_λ(V) for λ⊢2,3,4; S_(2,1)=χ6+χ64 (dim70), S_(2,2)=1+χ20+χ24+χ60
+  (dim105), S_(3,1)=χ15+χ20+χ30+χ64+χ81 (dim210), S_(2,1,1)=χ15+χ90 (dim105),
+  S_(1^4)=χ15(row5); dims hook-content 一致。
+- 新ゲート REFSCHUR/* 3 → **923 ゲート / 600 テスト** (0 failed, OK)。
+- 残り: n≥5 Schur functors, v1/v2 の意味, exterior/symmetric lattice 不変性の理由,
+  g の意味/37 の起源, C12/C13, torsion W-加群解釈, 分布漸近, g45/g20/40,
+  F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

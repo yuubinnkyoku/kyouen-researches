@@ -13601,10 +13601,57 @@
    ],
    "gate": "CTRKER/ranks_present_Mi_di_absent_zero_sum1881",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "10": 1,
+     "14": 1,
+     "2": 1
+    },
+    {
+     "19": 1,
+     "2": 1
+    }
+   ],
+   "gate": "REFSCHUR/n3_S3_56_S21_70_S111_20",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "11": 1,
+     "15": 1,
+     "20": 1,
+     "23": 1,
+     "6": 1
+    },
+    {
+     "1": 1,
+     "11": 1,
+     "13": 1,
+     "17": 1
+    }
+   ],
+   "gate": "REFSCHUR/n4_S4_126_S31_210_S22_105_S211_105_S1111_15",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "1": 1,
+     "11": 1
+    },
+    {
+     "6": 1
+    }
+   ],
+   "gate": "REFSCHUR/n2_and_all_dims_hook_content",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 920,
+ "gates_total": 923,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -16002,6 +16049,21 @@
    0
   ],
   "pi_lines27": "1+Lambda5+Sym2"
+ },
+ "reflection_schur_functors": {
+  "n3_dims": [
+   56,
+   70,
+   20
+  ],
+  "n4_dims": [
+   126,
+   210,
+   105,
+   105,
+   15
+  ],
+  "partitions": 10
  },
  "representation_ring": {
   "FS_all_plus1": true,

@@ -9441,6 +9441,47 @@ def gate_center_kernel():
             "absent_irreps": 15}
 
 
+def gate_reflection_schur_functors():
+    """Schur functors of the reflection representation (K3117)."""
+    import json
+    with open(os.path.join(OUT, "reflection_schur_functors.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    r = d["results"]
+    gate("REFSCHUR/n3_S3_56_S21_70_S111_20",
+         all(ch.values())
+         and r["(3,)"]["decomposition"] == {"2": 1, "10": 1, "14": 1}
+         and r["(2, 1)"]["decomposition"] == {"2": 1, "19": 1}
+         and r["(1, 1, 1)"]["decomposition"] == {"9": 1}
+         and [r[k]["dim"] for k in ("(3,)", "(2, 1)", "(1, 1, 1)")]
+             == [56, 70, 20]
+         and ch["dims_n3_56_70_20"] and ch["S21_is_chi6_plus_chi64"],
+         [r["(3,)"]["decomposition"], r["(2, 1)"]["decomposition"]])
+    gate("REFSCHUR/n4_S4_126_S31_210_S22_105_S211_105_S1111_15",
+         r["(4,)"]["decomposition"] == {"1": 1, "3": 1, "8": 1,
+                                        "11": 2, "20": 1}
+         and r["(3, 1)"]["decomposition"] == {
+             "6": 1, "11": 1, "15": 1, "20": 1, "23": 1}
+         and r["(2, 2)"]["decomposition"] == {
+             "1": 1, "11": 1, "13": 1, "17": 1}
+         and r["(2, 1, 1)"]["decomposition"] == {"6": 1, "24": 1}
+         and r["(1, 1, 1, 1)"]["decomposition"] == {"5": 1}
+         and [r[k]["dim"] for k in ("(4,)", "(3, 1)", "(2, 2)",
+                                    "(2, 1, 1)", "(1, 1, 1, 1)")]
+             == [126, 210, 105, 105, 15]
+         and ch["dims_n4_126_210_105_105_15"],
+         [r["(3, 1)"]["decomposition"], r["(2, 2)"]["decomposition"]])
+    gate("REFSCHUR/n2_and_all_dims_hook_content",
+         r["(2,)"]["decomposition"] == {"1": 1, "11": 1}
+         and r["(1, 1)"]["decomposition"] == {"6": 1}
+         and ch["all_decompositions_expected"]
+         and ch["all_dims_match_hook_content"],
+         [r["(2,)"]["decomposition"], r["(1, 1)"]["decomposition"]])
+    return {"partitions": 10, "n3_dims": [56, 70, 20],
+            "n4_dims": [126, 210, 105, 105, 15]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10203,6 +10244,7 @@ def main():
     central_idempotents_hecke_out = gate_central_idempotents_hecke()
     trace_order_conditional_variance_out = gate_trace_order_conditional_variance()
     center_kernel_out = gate_center_kernel()
+    reflection_schur_functors_out = gate_reflection_schur_functors()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10512,6 +10554,7 @@ def main():
         "central_idempotents_hecke": central_idempotents_hecke_out,
         "trace_order_conditional_variance": trace_order_conditional_variance_out,
         "center_kernel": center_kernel_out,
+        "reflection_schur_functors": reflection_schur_functors_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

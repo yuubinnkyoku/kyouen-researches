@@ -6621,6 +6621,43 @@ class CenterKernelTests(unittest.TestCase):
         self.assertEqual(sum(d["ranks_on_V"]), 1881)
 
 
+class ReflectionSchurFunctorsTests(unittest.TestCase):
+    """Schur functors of the reflection representation (K3117)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "reflection_schur_functors.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_n3(self):
+        r = self.d["results"]
+        self.assertTrue(all(self.d["checks"].values()))
+        self.assertEqual(r["(2, 1)"]["decomposition"], {"2": 1, "19": 1})
+        self.assertEqual(r["(3,)"]["decomposition"],
+                         {"2": 1, "10": 1, "14": 1})
+        self.assertEqual(r["(1, 1, 1)"]["decomposition"], {"9": 1})
+
+    def test_n4(self):
+        r = self.d["results"]
+        self.assertEqual(r["(3, 1)"]["decomposition"],
+                         {"6": 1, "11": 1, "15": 1, "20": 1, "23": 1})
+        self.assertEqual(r["(2, 2)"]["decomposition"],
+                         {"1": 1, "11": 1, "13": 1, "17": 1})
+        self.assertEqual(r["(2, 1, 1)"]["decomposition"],
+                         {"6": 1, "24": 1})
+
+    def test_dims_hook_content(self):
+        r = self.d["results"]
+        self.assertTrue(self.d["checks"]["all_dims_match_hook_content"])
+        self.assertEqual([r[k]["dim"] for k in
+                          ("(3,)", "(2, 1)", "(1, 1, 1)")], [56, 70, 20])
+        self.assertEqual([r[k]["dim"] for k in
+                          ("(4,)", "(3, 1)", "(2, 2)", "(2, 1, 1)",
+                           "(1, 1, 1, 1)")], [126, 210, 105, 105, 15])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

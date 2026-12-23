@@ -584,3 +584,14 @@ trace モーメントの文献照合、twist/H¹。
   [0,2,4,5,7,9,10,12,14,16,18,19,21,22,24]; e_ker=1−e_support の class-sum 係数;
   V 上 rank は present M_i d_i, absent0。
 - 検証: **920 ゲート 0 失敗 / 597 テスト OK**; K3116 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 38 / 丸 396–398): reflection V の Schur functors
+
+詳細: `research/log/2026-12-24-reflection-schur-functors.md`。
+
+- K3117: S_λ(V), λ⊢n=2,3,4。S_(2,1)=χ6+χ64 (dim70), S_(2,2)=1+χ20+χ24+χ60
+  (dim105), S_(3,1)=χ15+χ20+χ30+χ64+χ81 (dim210), S_(2,1,1)=χ15+χ90 (dim105)。
+  dims は hook-content formula と一致。
+- 検証: **923 ゲート 0 失敗 / 600 テスト OK**; K3117 validation エラー 0。

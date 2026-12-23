@@ -1,0 +1,81 @@
+---
+id: K3117
+title: "**reflection V=χ6 の Schur functors S_λ(V) (partitions of 2,3,4)**: symmetric group character formula で分解。n=3: **S_(3)=χ6(row2)+χ20(row10)+χ30(row14)** (dim56), **S_(2,1)=χ6(row2)+χ64(row19)** (dim70), **S_(1,1,1)=χ20(row9)** (dim20); n=4: S_(4)=Sym⁴ (dim126), **S_(3,1)=χ15(row6)+χ20(row11)+χ30(row15)+χ64(row20)+χ81(row23)** (dim210), **S_(2,2)=1+χ20(row11)+χ24(row13)+χ60(row17)** (dim105), **S_(2,1,1)=χ15(row6)+χ90(row24)** (dim105), **S_(1,1,1,1)=χ15(row5)** (dim15)。n=2: S_(2)=1+χ20(row11), S_(1,1)=χ15(row6)。dim は hook-content formula と一致。"
+kind: computation
+status: computed
+topics: [geometry, verification]
+aliases:
+- "Schur functors of the 6-dimensional reflection representation of W(E6) for partitions of 2,3,4"
+- "S_(2,1)(V) = chi6 + chi64 (dim 70); S_(2,2)(V) = 1+chi20+chi24+chi60 (dim 105)"
+- "S_(3,1)(V) = chi15+chi20+chi30+chi64+chi81 (dim 210); S_(2,1,1)(V)=chi15+chi90 (dim105)"
+- "hook-content dimensions of Schur functors match decompositions"
+relations:
+- type: extends
+  target: K3112
+  note: "reflection V の Λ^k/Sym^k を一般の Schur functor S_λ に拡張 (n=2,3,4)"
+- type: related
+  target: K3097
+  note: "representation ring / tensor product の枠組み"
+- type: related
+  target: K3069
+  note: "自然集合の char 分解との比較 (χ6,χ20,χ64 等)"
+- type: related
+  target: K3054
+  note: "character table / class power map を使用"
+artifacts:
+- path: research/experiments/w3q-sixer-stabilizer-20261218/reflection_schur_functors.py
+  role: solver
+  note: "S_n character formula + Adams power sums で n=2,3,4 の全 partition の S_λ(V) を分解; hook-content dim と照合"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/reflection_schur_functors.json
+  role: data
+  note: "results (partition, decomposition, dim, hook_content_dim), checks all True"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/reflection_schur_functors.log
+  role: log
+  note: "実行ログ: 10 partitions の dim/decomp/checks"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
+  role: verifier
+  note: "REFSCHUR/* ゲート (追加予定)"
+---
+
+## 設定
+
+6 次元 reflection representation V=χ6(row2) の Schur functor S_λ(V) を、
+partition λ of n=2,3,4 について計算。symmetric group character formula
+
+    ch S_λ(V)(g) = Σ_{μ⊢n} χ_λ(μ)/z_μ · p_μ(g),  p_d(g)=χ6(g^d)
+
+を Adams power sums (classpow) で評価し、25 既約に分解。
+dim は hook-content formula `∏_{cells}(6+j−i)/h(i,j)` と照合。
+
+## 結果 (reflection_schur_functors.py)
+
+| λ | dim | decomposition (rows:mult) |
+|---|---:|---|
+| (2) | 21 | 1+χ20(row11) |
+| (1,1) | 15 | χ15(row6) |
+| (3) | 56 | χ6(row2)+χ20(row10)+χ30(row14) |
+| (2,1) | 70 | **χ6(row2)+χ64(row19)** |
+| (1,1,1) | 20 | χ20(row9) (Λ³V) |
+| (4) | 126 | 1+χ6(row3)+χ15(row8)+2χ20(row11)+χ64(row20) |
+| (3,1) | 210 | χ15(row6)+χ20(row11)+χ30(row15)+χ64(row20)+χ81(row23) |
+| (2,2) | 105 | 1+χ20(row11)+χ24(row13)+χ60(row17) |
+| (2,1,1) | 105 | χ15(row6)+χ90(row24) |
+| (1,1,1,1) | 15 | χ15(row5) (Λ⁴V) |
+
+- **S_(2,1)V = χ6+χ64** (dim70), **S_(2,2)V = 1+χ20+χ24+χ60** (dim105),
+  **S_(3,1)V = χ15+χ20+χ30+χ64+χ81** (dim210),
+  **S_(2,1,1)V = χ15+χ90** (dim105)。
+- dims n=3 [56,70,20], n=4 [126,210,105,105,15] が hook-content dim と一致。
+- 検証: all decompositions expected, all dims hook-content, n3/n4 dims,
+  S_(2,1)=χ6+χ64 — checks all True。
+- 独立 DSH subagent 再計算は未依頼 (lead exact integer; K3112 と整合)。
+
+## 検証
+
+- ゲート `REFSCHUR/*` (run.py)、テスト `ReflectionSchurFunctorsTests`。
+
+## 限界
+
+- V の n≤4 の Schur functor のみ; n≥5 や他の既約表現は未計算。
+- S_n character table は n=2,3,4 を hardcode; 高次は未対応。
+- 独立検証は未依頼。
