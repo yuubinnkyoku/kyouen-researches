@@ -3936,7 +3936,8 @@ def gate_tower_summary():
             274877906944: 10, 549755813888: 12, 1099511627776: 5,
             2199023255552: 18, 4398046511104: 6, 8796093022208: 18,
             17592186044416: 7, 35184372088832: 9, 70368744177664: 10,
-            140737488355328: 18, 281474976710656: 3}
+            140737488355328: 18, 281474976710656: 3,
+            562949953421312: 18, 1125899906842624: 9}
     n27 = {2: 0, 4: 2, 8: 2, 16: 5, 32: 2, 64: 15, 128: 0, 256: 11, 512: 4,
            1024: 6, 2048: 0, 4096: 24, 8192: 0, 16384: 2, 32768: 4,
            65536: 11, 131072: 0, 262144: 17, 524288: 0, 1048576: 9,
@@ -3948,9 +3949,10 @@ def gate_tower_summary():
             549755813888: 2, 1099511627776: 15, 2199023255552: 0,
             4398046511104: 15, 8796093022208: 0, 17592186044416: 5,
             35184372088832: 6, 70368744177664: 2, 140737488355328: 0,
-            281474976710656: 30}
-    gate("TOWER/48_fields_frobenius_counts_and_27line_orbits",
-         len(d["rows"]) == 48
+            281474976710656: 30, 562949953421312: 0,
+            1125899906842624: 6}
+    gate("TOWER/50_fields_frobenius_counts_and_27line_orbits",
+         len(d["rows"]) == 50
          and all(rows[q]["n_frobenius_classes"] == frob[q] for q in frob)
          and all(rows[q]["n_27_line_orbits"] == n27[q] for q in n27),
          [rows[4096]["n_frobenius_classes"], rows[262144]["n_frobenius_classes"]])
@@ -3967,8 +3969,8 @@ def gate_tower_summary():
     gate("TOWER/same_partition_groups",
          d["same_partition_groups"]
              == [[2, 128, 2048, 8192, 131072, 524288, 8388608, 536870912,
-                  2147483648, 137438953472, 2199023255552,
-                  8796093022208, 140737488355328],
+                 2147483648, 137438953472, 2199023255552,
+                  8796093022208, 140737488355328, 562949953421312],
                  [4, 16384, 4194304, 67108864, 17179869184, 274877906944,
                   70368744177664],
                  [8, 2097152, 8589934592, 549755813888],
@@ -3977,9 +3979,10 @@ def gate_tower_summary():
                  [64, 4398046511104],
                  [256, 65536, 4294967296],
                  [512, 134217728],
+                 [1024, 1125899906842624],
                  [16777216, 281474976710656]],
          d["same_partition_groups"])
-    return {"n_rows": 48, "n_groups": len(d["same_partition_groups"])}
+    return {"n_rows": 50, "n_groups": len(d["same_partition_groups"])}
 
 
 def gate_verify_tower_summary():
@@ -5631,6 +5634,126 @@ def gate_verify_f140737488355328_f281474976710656_geometry():
     return {"n_checks": 146, "n_f140737488355328": 18, "n_f281474976710656": 3}
 
 
+def gate_f562949953421312_base_change():
+    """F562949953421312 base change: 18 Frobenius classes, same partition as F128 (K2994)."""
+    import json
+    with open(os.path.join(OUT, "f562949953421312_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f562949953421312_frobenius_classes"]
+    s = d["summary"]
+    gate("F562949953421312BASE/36_rows_18_classes_same_as_F128",
+         d["n_f2_orbits"] == 36 and gc["n"] == 18
+         and d["partition_equals_f128"] is True
+         and gc["sizes"] == {"C6": 1, "C7": 3, "C8": 2, "C11": 1, "C12": 1,
+                             "C13": 4, "C14": 2, "C15": 2, "C16": 1, "C17": 1,
+                             "C18": 2, "C19": 1, "C20": 6, "C21": 1, "C22": 2,
+                             "C23": 2, "C24": 2, "C25": 2}
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F562949953421312BASE/points_lines_hist_no_27_orbits_bounds_18_36",
+         d["point_count_histogram"] == {"316912650057056224474268958721": 1,
+                                        "316912650057056787424222380033": 3,
+                                        "316912650057057350374175801345": 8,
+                                        "316912650057057913324129222657": 11,
+                                        "316912650057058476274082643969": 9,
+                                        "316912650057059039224036065281": 2,
+                                        "316912650057059602173989486593": 1,
+                                        "316912650057060165123942907905": 1}
+         and d["line_count_histogram"] == {"0": 14, "1": 11, "2": 2, "3": 5,
+                                           "5": 2, "9": 1, "15": 1}
+         and s["t49_values"] == [-2, -1, 0, 1, 2, 3, 4, 5]
+         and s["n_orbits_with_27_f562949953421312_lines"] == 0
+         and d["bounds_f562949953421312_classes"]["lower"] == 18
+         and d["bounds_f562949953421312_classes"]["upper"] == 36,
+         [s["min_points"], s["max_points"]])
+    return {"n_f562949953421312_classes": 18, "same_partition_as_F128": True,
+            "bounds": [18, 36]}
+
+
+def gate_f1125899906842624_base_change():
+    """F1125899906842624 base change: 9 Frobenius classes = F1024 partition, closure 24 (K2994)."""
+    import json
+    with open(os.path.join(OUT, "f1125899906842624_base_change_geometry.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    gc = d["f1125899906842624_frobenius_classes"]
+    s = d["summary"]
+    gate("F1125899906842624BASE/36_rows_9_classes_equals_F1024_closure24_bounds_9_24",
+         d["n_f2_orbits"] == 36 and gc["n"] == 9
+         and gc["sizes"] == {"C1": 6, "C2": 3, "C4": 6, "C6": 7, "C8": 2,
+                             "C9": 4, "C11": 2, "C12": 4, "C14": 2}
+         and d["partition_equals_f1024"] is True
+         and d["isomorphism_closure"]["n_components"] == 24
+         and d["isomorphism_closure"]
+             ["each_component_inside_one_f1125899906842624_frobenius_class"] is True
+         and d["bounds_f1125899906842624_classes"]["lower"] == 9
+         and d["bounds_f1125899906842624_classes"]["upper"] == 24
+         and all(d["checks"].values()),
+         gc["sizes"])
+    gate("F1125899906842624BASE/points_lines_hist_27_orbits_t50",
+         d["point_count_histogram"] == {"1267650600228227149696889520129": 2,
+                                        "1267650600228229401496703205377": 2,
+                                        "1267650600228230527396610048001": 6,
+                                        "1267650600228231653296516890625": 4,
+                                        "1267650600228232779196423733249": 9,
+                                        "1267650600228233905096330575873": 7,
+                                        "1267650600228237282796051103745": 6}
+         and d["line_count_histogram"] == {"0": 12, "1": 2, "3": 6, "7": 3,
+                                           "9": 7, "27": 6}
+         and s["t50_values"] == [-2, 0, 1, 2, 3, 4, 7]
+         and s["n_orbits_with_27_f1125899906842624_lines"] == 6
+         and s["orbits_with_27_f1125899906842624_lines"]
+             == [66880, 66881, 69936, 70162, 73248, 73250],
+         [s["min_points"], s["max_points"]])
+    return {"n_f1125899906842624_classes": 9, "closure": 24, "bounds": [9, 24],
+            "same_partition_as_F1024": True}
+
+
+def gate_verify_f562949953421312_f1125899906842624_geometry():
+    """Independent verification of F562949953421312/F1125899906842624 census + 50-field tower."""
+    import json
+    with open(os.path.join(OUT, "verify_f562949953421312_f1125899906842624_geometry.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    i49 = d["f562949953421312"]
+    i50 = d["f1125899906842624"]
+    cl = d["closure_f50"]
+    tw = d["tower_summary"]
+    gate("VERIFYF562949953421312/agrees_all_95_checks_pass",
+         d["agreement"] is True and d["all_checks_pass"] is True
+         and d["verdict"].startswith("AGREES")
+         and d["n_checks"] == 95 and d["n_failed"] == 0
+         and d["failed_checks"] == [] and d["discrepancies"] == []
+         and isinstance(d["checks"], list) and len(d["checks"]) == 95
+         and all(x.get("ok") is True for x in d["checks"]),
+         [d["n_checks"], d["n_failed"]])
+    gate("VERIFYF562949953421312/partitions_closure_and_50_field_tower_reproduced",
+         i49["n_frobenius_classes"] == 18
+         and i49["partition_equals_f128"] is True
+         and i49["bounds"] == {"lower": 18, "upper": 36}
+         and i50["n_frobenius_classes"] == 9
+         and i50["partition_equals_f1024"] is True
+         and i50["bounds"] == {"lower": 9, "upper": 24}
+         and cl["n_union_f4_f32_f1024_components"] == 24
+         and cl["union_equals_f1024_closure"] is True
+         and cl["each_component_inside_one_f50_frobenius_class"] is True
+         and tw["n_rows"] == 50 and tw["row_mismatches"] == []
+         and tw["same_partition_groups_match_expected"] is True
+         and tw["same_partition_groups_recomputed"]
+             == [[2, 128, 2048, 8192, 131072, 524288, 8388608, 536870912,
+                  2147483648, 137438953472, 2199023255552, 8796093022208,
+                  140737488355328, 562949953421312],
+                 [4, 16384, 4194304, 67108864, 17179869184, 274877906944,
+                  70368744177664],
+                 [8, 2097152, 8589934592, 549755813888],
+                 [16, 268435456, 17592186044416],
+                 [32, 33554432, 34359738368], [64, 4398046511104],
+                 [256, 65536, 4294967296], [512, 134217728],
+                 [1024, 1125899906842624], [16777216, 281474976710656]],
+         [i49["bounds"], i50["bounds"], tw["n_rows"]])
+    return {"n_checks": 95, "n_f562949953421312": 18,
+            "n_f1125899906842624": 9}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -6284,6 +6407,9 @@ def main():
     f140737488355328_out = gate_f140737488355328_base_change()
     f281474976710656_out = gate_f281474976710656_base_change()
     verifyf140737488355328_out = gate_verify_f140737488355328_f281474976710656_geometry()
+    f562949953421312_out = gate_f562949953421312_base_change()
+    f1125899906842624_out = gate_f1125899906842624_base_change()
+    verifyf562949953421312_out = gate_verify_f562949953421312_f1125899906842624_geometry()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -6484,6 +6610,9 @@ def main():
         "f140737488355328_base_change_geometry": f140737488355328_out,
         "f281474976710656_base_change_geometry": f281474976710656_out,
         "verify_f140737488355328_f281474976710656_geometry": verifyf140737488355328_out,
+        "f562949953421312_base_change_geometry": f562949953421312_out,
+        "f1125899906842624_base_change_geometry": f1125899906842624_out,
+        "verify_f562949953421312_f1125899906842624_geometry": verifyf562949953421312_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
