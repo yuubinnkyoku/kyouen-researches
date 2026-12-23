@@ -1,0 +1,13 @@
+--- q=17 ---
+q=17: collapse rows = 2 spread + 17 profile + 9 Delta; z-matrix rank = 9
+  y-halves: 15795 + 15795 distinct partial rows (0.1s)
+  collapsed census: [1, 0, 9, 0, 36, 0, 84, 0, 126, 0, 126, 0, 84, 0, 36, 0, 9, 0, 1]
+  direct   census: [1, 0, 9, 0, 36, 0, 84, 0, 126, 0, 126, 0, 84, 0, 36, 0, 9, 0, 1]
+  MATCH; valid y = 19683, mixed y (some y_i=1) = 19171
+--- q=19 ---
+q=19: collapse rows = 2 spread + 19 profile + 10 Delta; z-matrix rank = 10
+  y-halves: 59049 + 59049 distinct partial rows (0.5s)
+  collapsed census: [1, 0, 10, 0, 45, 0, 120, 0, 210, 0, 252, 0, 210, 0, 120, 0, 45, 0, 10, 0, 1]
+  direct   census: [1, 0, 10, 0, 45, 0, 120, 0, 210, 0, 252, 0, 210, 0, 120, 0, 45, 0, 10, 0, 1]
+  MATCH; valid y = 59049, mixed y (some y_i=1) = 58025
+ALL MATCH
