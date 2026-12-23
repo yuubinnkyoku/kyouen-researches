@@ -2030,3 +2030,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート TVASYM/* 3 + SNF modular 1 → **851 ゲート / 528 テスト** (0 failed, OK)。
 - 残り: K3088 独立検証, torsion 解釈, modular geometry, Hecke 代数, g45/g20/40,
   F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 15 / 丸 350–352): 25×10 fingerprint matrix の rank/SNF
+
+詳細ログ: `research/log/2026-12-24-character-fingerprint-matrix.md`。
+
+- K3089: π_S(C) を並べた 25×10 matrix は rank7, SNF [1⁵,2²], cokernel torsion (Z/2)²。
+  独立な整数関係はちょうど 3 本: pairs=int+skew, flags=int, dsline=sixerline。
+  7-column basis も SNF 1⁵2²; 重複度行列は rank7, SNF 1⁷。
+  rank mod2=5, mod3,5,7,11,13=7。
+- 新ゲート FINGERPRINT/* 3 → **854 ゲート / 531 テスト** (0 failed, OK)。
+- 残り: torsion (Z/2)² の由来, K3088 独立検証, torsion 解釈, g45/g20/40,
+  F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

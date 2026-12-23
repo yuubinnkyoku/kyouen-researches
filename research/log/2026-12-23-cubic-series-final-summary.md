@@ -316,3 +316,15 @@ trace モーメントの文献照合、twist/H¹。
 - K3087 addendum: rank mod p (2,3,5,7,11,13) を計算; P→DS overlap は全エントリ偶数
   (mod2 rank0); rank drop = p で割れる invariant factors 数 が全 11 maps で一致。
 - 検証: **851 ゲート 0 失敗 / 528 テスト OK**; K3087/K3088 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 15 / 丸 350–352): 25×10 fingerprint matrix の rank/SNF
+
+詳細: `research/log/2026-12-24-character-fingerprint-matrix.md`。
+
+- K3089: π_S(C) の 25×10 matrix は **rank7**, SNF **[1⁵,2²]**, cokernel torsion
+  **(Z/2)²**。独立な整数関係はちょうど 3 本 (pairs=int+skew, flags=int,
+  dsline=sixerline)。7-column basis も SNF 1⁵2²; 重複度行列は rank7, SNF 1⁷。
+  rank mod2=5, mod3/5/7/11/13=7。10 irreps が現れるが span は 7 次元。
+- 検証: **854 ゲート 0 失敗 / 531 テスト OK**; K3089 validation エラー 0。

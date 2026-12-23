@@ -8665,6 +8665,41 @@ def gate_tv_asymptotics():
     return {"schemes": 10, "D1_lines": "1/16", "D1_ds": "229/864"}
 
 
+def gate_character_fingerprint_matrix():
+    """25x10 fixed-point fingerprint matrix: rank, SNF, relations (K3089)."""
+    import json
+    with open(os.path.join(OUT, "character_fingerprint_matrix.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("FINGERPRINT/rank7_snf_1_5_2_2_torsion_Z2sq_mod_ranks",
+         all(ch.values())
+         and d["rank_Q"] == 7
+         and d["snf_nonzero"] == [1, 1, 1, 1, 1, 2, 2]
+         and d["torsion"] == "(Z/2)^2"
+         and d["ranks_mod_p"] == {"2": 5, "3": 7, "5": 7, "7": 7,
+                                  "11": 7, "13": 7}
+         and len(d["matrix"]) == 25 and len(d["matrix"][0]) == 10,
+         [d["rank_Q"], d["snf_nonzero"], d["ranks_mod_p"]])
+    gate("FINGERPRINT/three_relations_pairs_flags_dsline_basis_snf",
+         d["relations"] == [[0, 0, 0, 0, -1, -1, 1, 0, 0, 0],
+                            [0, 0, 0, 0, -1, 0, 0, 1, 0, 0],
+                            [0, 0, 0, 0, 0, 0, 0, 0, -1, 1]]
+         and d["relation_space_dim"] == 3
+         and d["basis_snf"] == [1, 1, 1, 1, 1, 2, 2]
+         and d["basis_columns"] == ["lines27", "ds36", "tri45", "sixers72",
+                                    "int135", "skew216", "sixerline432"],
+         [d["relations"], d["relation_space_dim"], d["basis_snf"]])
+    gate("FINGERPRINT/multiplicity_matrix_rank7_snf_1_7_union_irreps10",
+         d["multiplicity_rows"] == [1, 3, 6, 8, 11, 13, 15, 17, 20, 23]
+         and d["multiplicity_snf"] == [1] * 7
+         and len(d["multiplicity_matrix"]) == 10
+         and len(d["multiplicity_matrix"][0]) == 10,
+         [d["multiplicity_rows"], d["multiplicity_snf"]])
+    return {"rank": 7, "snf": "1^5,2^2", "relations": 3,
+            "torsion": "(Z/2)^2"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9404,6 +9439,7 @@ def main():
     incidence_operators_out = gate_incidence_operators()
     incidence_snf_out = gate_incidence_snf()
     tv_asymptotics_out = gate_tv_asymptotics()
+    character_fingerprint_matrix_out = gate_character_fingerprint_matrix()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9690,6 +9726,7 @@ def main():
         "incidence_operators": incidence_operators_out,
         "incidence_snf": incidence_snf_out,
         "tv_asymptotics": tv_asymptotics_out,
+        "character_fingerprint_matrix": character_fingerprint_matrix_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -472,6 +472,12 @@
   "counterexample_corrected": true,
   "counterexample_partials_only": false
  },
+ "character_fingerprint_matrix": {
+  "rank": 7,
+  "relations": 3,
+  "snf": "1^5,2^2",
+  "torsion": "(Z/2)^2"
+ },
  "character_identity": {
   "statement": "for every sigma in Stab(sixer) = S6: tr(sigma|NS) = #Fix(sigma|sixer) + 1",
   "trace_multiplicities_on_S6": {
@@ -12230,10 +12236,115 @@
    ],
    "gate": "TVASYM/symmetry_flags_int_sixerline_dsline_and_D4",
    "ok": true
+  },
+  {
+   "detail": [
+    7,
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ],
+    {
+     "11": 7,
+     "13": 7,
+     "2": 5,
+     "3": 7,
+     "5": 7,
+     "7": 7
+    }
+   ],
+   "gate": "FINGERPRINT/rank7_snf_1_5_2_2_torsion_Z2sq_mod_ranks",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1
+     ]
+    ],
+    3,
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   ],
+   "gate": "FINGERPRINT/three_relations_pairs_flags_dsline_basis_snf",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     3,
+     6,
+     8,
+     11,
+     13,
+     15,
+     17,
+     20,
+     23
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "gate": "FINGERPRINT/multiplicity_matrix_rank7_snf_1_7_union_irreps10",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 851,
+ "gates_total": 854,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

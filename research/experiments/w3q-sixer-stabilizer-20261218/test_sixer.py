@@ -5868,6 +5868,45 @@ class TvAsymptoticsTests(unittest.TestCase):
                          ["-125/10368", "-35/1728"])
 
 
+class CharacterFingerprintTests(unittest.TestCase):
+    """25x10 fixed-point fingerprint matrix: rank, SNF, relations (K3089)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "character_fingerprint_matrix.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_rank_snf_mod_ranks(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["rank_Q"], 7)
+        self.assertEqual(d["snf_nonzero"], [1, 1, 1, 1, 1, 2, 2])
+        self.assertEqual(d["torsion"], "(Z/2)^2")
+        self.assertEqual(d["ranks_mod_p"],
+                         {"2": 5, "3": 7, "5": 7, "7": 7, "11": 7, "13": 7})
+
+    def test_relations_and_basis(self):
+        d = self.d
+        self.assertEqual(d["relations"],
+                         [[0, 0, 0, 0, -1, -1, 1, 0, 0, 0],
+                          [0, 0, 0, 0, -1, 0, 0, 1, 0, 0],
+                          [0, 0, 0, 0, 0, 0, 0, 0, -1, 1]])
+        self.assertEqual(d["relation_space_dim"], 3)
+        self.assertEqual(d["basis_snf"], [1, 1, 1, 1, 1, 2, 2])
+        self.assertEqual(d["basis_columns"],
+                         ["lines27", "ds36", "tri45", "sixers72",
+                          "int135", "skew216", "sixerline432"])
+
+    def test_multiplicity_matrix(self):
+        d = self.d
+        self.assertEqual(d["multiplicity_rows"],
+                         [1, 3, 6, 8, 11, 13, 15, 17, 20, 23])
+        self.assertEqual(d["multiplicity_snf"], [1] * 7)
+        self.assertEqual(len(d["multiplicity_matrix"]), 10)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

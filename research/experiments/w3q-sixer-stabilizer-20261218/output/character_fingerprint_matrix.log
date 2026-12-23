@@ -1,0 +1,5 @@
+rank 7 SNF [1, 1, 1, 1, 1, 2, 2] torsion (Z/2)^2
+relations: pairs=int+skew, flags=int, dsline=sixerline; rank 3
+basis SNF [1, 1, 1, 1, 1, 2, 2] mult rank 7 mult SNF [1, 1, 1, 1, 1, 1, 1]
+ranks mod p {2: 5, 3: 7, 5: 7, 7: 7, 11: 7, 13: 7}
+checks: {'rank_7': True, 'snf_1_5_2_2': True, 'three_relations_hold': True, 'relation_space_dim_3': True, 'basis_submatrix_snf_same': True, 'multiplicity_matrix_rank_7_snf_all_1': True, 'union_irreps_10': True, 'rank_mod_p_matches_snf': True}
