@@ -516,5 +516,89 @@
    ]
   ],
   "all_pass": true
+ },
+ {
+  "m": 8,
+  "q": 256,
+  "checks": {
+   "n_direct==n_formula": true,
+   "n[0][j]==1 (ovoid)": true,
+   "n[i][0]==1 (spread)": true,
+   "n in {0,2} off-diagonal": true,
+   "pair sums == 2": true,
+   "kappa identity": true,
+   "Tr2(Tr beta)==1": true,
+   "beta not in GF(q)": true,
+   "F involution on cosets": true,
+   "F no fixed coset": true,
+   "F incidence symmetry": true,
+   "alpha-independence (2 alphas)": true
+  },
+  "alpha": 2048,
+  "A": 4228,
+  "poly": "0x1002d",
+  "n_first_rows": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    1,
+    0,
+    2,
+    2,
+    0,
+    0,
+    2,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "all_pass": true
  }
 ]

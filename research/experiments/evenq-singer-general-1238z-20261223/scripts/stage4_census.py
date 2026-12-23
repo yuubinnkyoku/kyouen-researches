@@ -8,7 +8,7 @@ q <= 16 in stage3 and model-wise at q <= 128 in stages 1-2):
   and they are precisely the V-family
   ({P_0} optional) + (unions of complete point pairs / line F-pairs).
 
-This stage writes the census table for q = 2,4,8,16,32,64,128 and
+This stage writes the census table for q = 2,4,8,16,32,64,128,256 and
 checks the q = 4, 8, 16 columns against the values published in K3049
 (research/knowledge/items/K3049-even-q-singer-torus-spectrum.md).
 """
@@ -36,7 +36,7 @@ K3049_PUBLISHED = {
 def main():
     out = {}
     all_ok = True
-    for m in range(1, 8):
+    for m in range(1, 9):
         q = 1 << m
         census = [C(q // 2, mm // 2) for mm in range(q + 2)]
         entry = {

@@ -1,4 +1,4 @@
-"""Stage 1: verify the norm-model identities for q = 2,4,8,16,32,64,128.
+"""Stage 1: verify the norm-model identities for q = 2,4,8,16,32,64,128,256.
 
 Checks (all must hold for every q):
   (a) n_direct == n_formula  (element-level label census vs kappa formula)
@@ -18,7 +18,7 @@ import sys
 
 from normmodel import NormModel
 
-QS = [2, 4, 8, 16, 32, 64, 128]
+QS = [2, 4, 8, 16, 32, 64, 128, 256]
 
 
 def check_q(m):
@@ -92,7 +92,8 @@ def check_q(m):
 
 def main():
     out = []
-    for m in (1, 2, 3, 4, 5, 6, 7):
+    for q_ in QS:
+        m = q_.bit_length() - 1
         r = check_q(m)
         out.append(r)
         status = "PASS" if r["all_pass"] else "FAIL"

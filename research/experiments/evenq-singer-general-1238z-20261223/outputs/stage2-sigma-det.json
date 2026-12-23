@@ -159,5 +159,28 @@
   "z_collision_mode": "random-4000",
   "z_collision_lemmas": true,
   "all_pass": true
+ },
+ {
+  "m": 8,
+  "q": 256,
+  "n": 128,
+  "sign_well_defined": true,
+  "gram_is_halfq_I": true,
+  "det_exact": "726838724295606890549323807888004534353641360687318060281490199180639288113397923326191050713763565560762521606266177933534601628614656",
+  "det_nonzero": true,
+  "det_mod": {
+   "65537": 1,
+   "1000003": 857114,
+   "1000033": 236453
+  },
+  "det_mod_congruent": true,
+  "absdet_predicted": "726838724295606890549323807888004534353641360687318060281490199180639288113397923326191050713763565560762521606266177933534601628614656",
+  "absdet_matches_prediction": true,
+  "character_factorisation": true,
+  "w_pair_invariant": true,
+  "w_distinct_over_pairs": true,
+  "z_collision_mode": "random-4000",
+  "z_collision_lemmas": true,
+  "all_pass": true
  }
 ]

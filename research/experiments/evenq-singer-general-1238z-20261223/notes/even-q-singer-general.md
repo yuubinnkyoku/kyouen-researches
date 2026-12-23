@@ -6,7 +6,7 @@ Session 1238z, 2026-12-23 (high-speed lane). This note extends the
 which determined the Coxeter-torus-invariant m-ovoid/m-cover census of
 W(3,q) for q = 4, 8, 16 by complete orbit-union enumeration and left
 the general even-q statement as an explicit conjecture. Here the
-conjecture is **proved for every even q**, with the q <= 128 instances
+conjecture is **proved for every even q**, with the q <= 256 instances
 independently machine-verified and the q <= 16 instances verified
 element-wise against the full geometry.
 
@@ -421,7 +421,7 @@ two line orbits covering every point twice).
   commutes with F (a direct computation using Tr_{K/GF(q)}(s) shift
   cancellation), so the F-pairing, Sigma up to column permutation, the
   Gram matrix, and the census are unchanged. Machine-checked in
-  stage1 for two alternative alphas at every q <= 128.
+  stage1 for two alternative alphas at every q <= 256.
 - **generator g_2.** Replacing g_2 by g_2^k (gcd(k,q+1) = 1) permutes
   labels by i -> ik^{-1} mod (q+1), which preserves the pairing
   i <-> -i; by the remark at the end of §8 the rows of Sigma are
@@ -435,15 +435,15 @@ two line orbits covering every point twice).
 | claim | status |
 |---|---|
 | Theorems 1-7, Corollaries (all even q) | proved in this note |
-| model identities (n matrices, pair sums, F-symmetry, kappa identity, alpha-independence) | machine-verified q = 2..128 (stage1) |
-| Sigma Sigma^T = (q/2)I, abs(det) = (q/2)^{q/4} (Bareiss exact + 3 primes), character factorisation on all cosets, w-structure, z-collision lemmas | machine-verified q = 2..128 (stage2; z-lemmas exhaustive q <= 32, 4000 random pairs q = 64,128) |
+| model identities (n matrices, pair sums, F-symmetry, kappa identity, alpha-independence) | machine-verified q = 2..256 (stage1) |
+| Sigma Sigma^T = (q/2)I, abs(det) = (q/2)^{q/4} (Bareiss exact + 3 primes), character factorisation on all cosets, w-structure, z-collision lemmas | machine-verified q = 2..256 (stage2; z-lemmas exhaustive q <= 32, 4000 random pairs q = 64,128,256) |
 | geometry <-> model bridge: model pencil lines equal geometric pencil lines as point-id sets; kappa counts equal direct counts | machine-verified element-wise q = 2,4,8,16 (stage3; lines enumerated by full brute force for q <= 8, pencil+orbit with element-wise isotropy for q = 16) |
 | census incl. element-wise verification of every solution on every line/point | machine-verified q = 2,4,8,16 (stage3), matching C(q/2, floor(m/2)) and the K3049 published values |
-| census values for q = 32, 64, 128 | proved (Theorem 7); the model-level ingredients verified at those q by stages 1-2 |
+| census values for q = 32, 64, 128, 256 | proved (Theorem 7); the model-level ingredients verified at those q by stages 1-2 |
 
 The verification chain is layered so that each theorem step has an
 independent machine check at small q and a model-level check at
-q <= 128: the geometry-level checks (stage3) use no orbit-counting
+q <= 256: the geometry-level checks (stage3) use no orbit-counting
 shortcuts for q <= 8 (all lines are enumerated by brute force over
 point pairs), and every census solution is re-verified element-wise.
 

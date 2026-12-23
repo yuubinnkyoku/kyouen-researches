@@ -18,7 +18,7 @@ Theory (proved in notes.md, verified here):
   (T3) Gram: Sigma Sigma^T = (q/2) I, hence |det Sigma| = (q/2)^(q/4)
        = 2^((m-1)2^(m-2)).
 
-Checks per q in {2,...,128}:
+Checks per q in {2,...,256}:
   - sign well-definedness (row rep flip / column rep flip)
   - Gram == (q/2) I (exact integers)
   - det by Bareiss (exact), cross-checked mod 3 primes, and
@@ -32,6 +32,8 @@ import json
 import random
 
 from normmodel import NormModel
+
+QS = [2, 4, 8, 16, 32, 64, 128, 256]
 
 
 def bareiss_det(mat):
@@ -256,7 +258,8 @@ def check_q(m):
 
 def main():
     out = []
-    for m in range(1, 8):
+    for q_ in QS:
+        m = q_.bit_length() - 1
         res = check_q(m)
         out.append(res)
         print("q=%4d  %s  |det|=%s  gram=(q/2)I:%s  w-struct:%s/%s  z-lemmas(%s):%s  charfac:%s"

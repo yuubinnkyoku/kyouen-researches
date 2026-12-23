@@ -32,7 +32,8 @@ notes/even-q-singer-general.md に完結している。
    z_c + z_d = 1 ⟺ cd ∈ GF(q)*、w_{c_i} = w_{c_j} ⟺ j = ±i。
 8. **Gram 定理 (Thm 6)**: ΣΣ^T = (q/2)I、
    |det Σ| = (q/2)^{q/4} = 2^{(m−1)2^{m−2}} ≠ 0 (全偶数 q)。
-   実測: q=2:1, 4:2, 8:16, 16:4096, 32:2³², 64:2⁸⁰, 128:2¹⁹²。
+   実測: q=2:1, 4:2, 8:16, 16:4096, 32:2³², 64:2⁸⁰, 128:2¹⁹²,
+   256:2⁴⁴⁸。
 9. **Census 定理 (Thm 7、両側・全偶数 q・全 m ∈ {0..q+1})**:
    σ 不変 m-ovoid / m-cover は V 族 (対の完全合併 + {P_0}/
    spread 軌道の任意付加) のみで、個数は両側とも
@@ -40,7 +41,7 @@ notes/even-q-singer-general.md に完結している。
 10. **系 7.1 (K1732 偶数 q ケースの定理化)**: 全偶数 q で
     W(3,q) は全 m で m-cover を持ち (双対辞書で Q(4,q) は全 m で
     m-ovoid を持つ)。従来の検証 q ≤ 9 + K3049 の q=16 を超え、
-    q = 32, 64, 128 … が定理帰結として確定。
+    q = 32, 64, 128, 256 … が定理帰結として確定。
 11. α・生成元独立性も証明済み (§10)。
 
 ## 構成
@@ -52,17 +53,17 @@ notes/even-q-singer-general.md に完結している。
   絶対跡ではない点に注意 (実装中に 1 庤修正済み)。
 - scripts/stage1_model_check.py — 模型の恒等式検証
   (a)-(j): n_direct == n_formula、ペア和、κ 恒等式、F 作用、
-  α 独立性。q = 2..128 全 PASS。
+  α 独立性。q = 2..256 全 PASS。
 - scripts/stage2_sigma_det.py — Gram = (q/2)I 厳密検証、
-  |det| を Bareiss 厳密 + 3 素数合同で照合、全余集合での
-  文字分解一致、w-構造、z-補題 (q ≤ 32 全探索、64/128 は
-  ランダム 4000 対)。全 PASS。
+  |det| を Bareiss 厳密 + 3 素数合同で照合 (q=256 では 2^448 と厳密一致)、全余集合での
+  文字分解一致、w-構造、z-補題 (q ≤ 32 全探索、q ≥ 64 は
+  seed 固定ランダム 4000 対)。全 PASS。
 - scripts/stage3_geometry.py — 幾何・要素レベル検証。
   q ∈ {2,4,8} は点対全列挙で直線構築、q=16 は鉛筆+σ 軌道
   (全直線の要素レベル等方性検査)。模型鉛筆線 = 幾何鉛筆線
   (点 id 集合として一致)、census 全解を全直線/全点で検算、
   K3049 公刊値と完全一致。全 PASS。
-- scripts/stage4_census.py — census 表 q ≤ 128 と K3049 照合。
+- scripts/stage4_census.py — census 表 q ≤ 256 と K3049 照合。
 - notes/even-q-singer-general.md — 完全証明 (§0-12)。
 - outputs/ — 4 JSON + 各 stage の実行ログ + MANIFEST-sha256。
 
@@ -70,14 +71,14 @@ notes/even-q-singer-general.md に完結している。
 
 ```
 cd (キット root)
-PYTHONPATH=scripts python3 scripts/stage1_model_check.py  # ~40 秒
-PYTHONPATH=scripts python3 scripts/stage2_sigma_det.py    # ~90 秒
+PYTHONPATH=scripts python3 scripts/stage1_model_check.py  # ~1 分 (q=256 含む)
+PYTHONPATH=scripts python3 scripts/stage2_sigma_det.py    # ~2 分 (q=256 含む)
 PYTHONPATH=scripts python3 scripts/stage3_geometry.py    # ~5 秒
 PYTHONPATH=scripts python3 scripts/stage4_census.py       # 数秒
 ```
 
 すべて決定的 (原始多項式は辞書式走査の最初の一致、乱数は
-z-補題の q=64/128 サンプリングのみで seed 固定)。
+z-補題の q ≥ 64 サンプリングのみで seed 固定)。
 依存: Python 3 標準ライブラリのみ (外部パッケージ不要)。
 
 ## 検証の階層 (claims と machine-check の対応)
@@ -85,20 +86,20 @@ z-補題の q=64/128 サンプリングのみで seed 固定)。
 | 主張 | 範囲 | 検証 |
 |---|---|---|
 | Thm 1-7 (全偶数 q) | 全称 | notes で証明 |
-| 模型恒等式 | q ≤ 128 | stage1 要素検算 |
-| Gram・文字分解・z-補題 | q ≤ 128 | stage2 (z は q ≤ 32 全探索) |
+| 模型恒等式 | q ≤ 256 | stage1 要素検算 |
+| Gram・文字分解・z-補題 | q ≤ 256 | stage2 (z は q ≤ 32 全探索) |
 | 幾何との橋・census 全解 | q ≤ 16 | stage3 要素レベル (q ≤ 8 は直線全列挙) |
-| census 値 q = 32, 64, 128 | 定理帰結 | stage1-2 の模型検証 + Thm 7 |
+| census 値 q = 32, 64, 128, 256 | 定理帰結 | stage1-2 の模型検証 + Thm 7 |
 
 ## 限界 (scope)
 
 - census は「σ 不変」という制約つき。m-ovoid 全体の分類では
   ない (q ≤ 16 で σ 不変解が全解かどうかは K1688 の MIP が
   q=8 で部分的に支持するのみ)。
-- q = 32, 64, 128 の幾何学的要素列挙検証は行っていない
+- q = 32, 64, 128, 256 の幾何学的要素列挙検証は行っていない
   (stage3 は q ≤ 16)。これらの census 値は定理の帰結。
-- q = 256+ は stage1/2 の延長で検証可能だが本キットでは
-  q ≤ 128 まで。
+- q = 512+ は stage1/2 の延長で検証可能だが本キットでは
+  q ≤ 256 まで (GF(2^18) 表実装)。
 
 ## 関連
 
