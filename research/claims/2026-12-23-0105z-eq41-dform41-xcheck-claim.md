@@ -63,3 +63,15 @@ cross-host xcheck を本セッションの成果として選択した（0050z
 2. K2850・K2851 item に xcheck 行を追加（同一命題の証拠更新・
    AGENTS.md「同じK項目を更新する」規約に従う）
 3. 本 claim + session log（research/log/）
+
+## 追記 (0115z): K2852 (lambda41 合成経路) xcheck — 入力チェーン保護の完結
+
+- lambda41-xcheck-comp-2255z-20261222 キット（K2852・Λ₄₁ 合成経路
+  独立検証）も同様に X0/X1 を実施: X0 6/6 ピン byte-exact・X1 2/2
+  再実行 byte-exact（sha256 9ff292e7…・XCHECK-COMP41: ALL PASS）。
+  xcheck キット: research/experiments/lambda41-comp-xcheck-0105z-20261223/。
+- これにより e42 キットが消費する全入力
+  （e41 閉形式キット〔0050z〕・e42 ピン〔K2850・本セッション〕・
+  dform-e41 回帰ピン〔K2851・本セッション〕・21 列定量予言の
+  合成経路健全性確認〔K2852・本追記〕）が第 2 host で再現済み。
+- K2852 item に xcheck 行を追加（status 不変・CLOSED）。
