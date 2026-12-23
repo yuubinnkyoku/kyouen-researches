@@ -589,7 +589,7 @@ def main():
             return q ** 4 + a * q ** 3 + b * q ** 2 + cc * q + d_
 
         mass_ext = {"rows": [], "checks": {}}
-        for q in (2, 4, 8, 16, 32, 64):
+        for q in (2, 3, 4, 5, 7, 8, 16, 32, 64):
             forms = {}
             all_int = True
             for c in labels:
