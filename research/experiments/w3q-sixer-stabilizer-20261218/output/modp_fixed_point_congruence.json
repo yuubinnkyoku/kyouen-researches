@@ -1,0 +1,262 @@
+{
+ "bad_congruences": [],
+ "checks": {
+  "distinct_fixed_count_rows_over_Z_24_only_C12_C13": true,
+  "distinct_rows_expected": true,
+  "mod_p_fixed_point_congruence_all": true,
+  "p_regular_collisions_expected": true,
+  "rows_constant_on_p_regular_fibers": true,
+  "sixers_cycle_type_separates_all_25": true
+ },
+ "lemma": "pi_S(g) == pi_S(g^{p^a}) mod p (p^a || ord(g)) for any permutation character",
+ "over_Z_fixed_count_rows": {
+  "collision_groups": [
+   [
+    "C12",
+    "C13"
+   ]
+  ],
+  "distinct": 24
+ },
+ "per_p": {
+  "11": {
+   "distinct_mod_p_rows": 24,
+   "nonconstant_fibers": 0,
+   "num_fibers": 25,
+   "p_regular_class_count": 25,
+   "p_regular_collisions": [
+    [
+     "C12",
+     "C13"
+    ]
+   ],
+   "p_regular_part_map": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C25",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   }
+  },
+  "13": {
+   "distinct_mod_p_rows": 24,
+   "nonconstant_fibers": 0,
+   "num_fibers": 25,
+   "p_regular_class_count": 25,
+   "p_regular_collisions": [
+    [
+     "C12",
+     "C13"
+    ]
+   ],
+   "p_regular_part_map": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C25",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   }
+  },
+  "2": {
+   "distinct_mod_p_rows": 6,
+   "nonconstant_fibers": 0,
+   "num_fibers": 6,
+   "p_regular_class_count": 6,
+   "p_regular_collisions": [],
+   "p_regular_part_map": {
+    "C1": "C1",
+    "C10": "C9",
+    "C11": "C11",
+    "C12": "C11",
+    "C13": "C11",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C1",
+    "C17": "C1",
+    "C18": "C1",
+    "C19": "C1",
+    "C2": "C1",
+    "C20": "C1",
+    "C21": "C6",
+    "C22": "C9",
+    "C23": "C9",
+    "C24": "C6",
+    "C25": "C15",
+    "C3": "C1",
+    "C4": "C1",
+    "C5": "C1",
+    "C6": "C6",
+    "C7": "C6",
+    "C8": "C6",
+    "C9": "C9"
+   }
+  },
+  "3": {
+   "distinct_mod_p_rows": 11,
+   "nonconstant_fibers": 0,
+   "num_fibers": 12,
+   "p_regular_class_count": 12,
+   "p_regular_collisions": [
+    [
+     "C3",
+     "C4"
+    ]
+   ],
+   "p_regular_part_map": {
+    "C1": "C1",
+    "C10": "C3",
+    "C11": "C1",
+    "C12": "C3",
+    "C13": "C4",
+    "C14": "C1",
+    "C15": "C15",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C16",
+    "C22": "C16",
+    "C23": "C17",
+    "C24": "C19",
+    "C25": "C25",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C1",
+    "C7": "C3",
+    "C8": "C2",
+    "C9": "C1"
+   }
+  },
+  "5": {
+   "distinct_mod_p_rows": 22,
+   "nonconstant_fibers": 0,
+   "num_fibers": 23,
+   "p_regular_class_count": 23,
+   "p_regular_collisions": [
+    [
+     "C12",
+     "C13"
+    ]
+   ],
+   "p_regular_part_map": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C1",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C16",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   }
+  },
+  "7": {
+   "distinct_mod_p_rows": 24,
+   "nonconstant_fibers": 0,
+   "num_fibers": 25,
+   "p_regular_class_count": 25,
+   "p_regular_collisions": [
+    [
+     "C12",
+     "C13"
+    ]
+   ],
+   "p_regular_part_map": {
+    "C1": "C1",
+    "C10": "C10",
+    "C11": "C11",
+    "C12": "C12",
+    "C13": "C13",
+    "C14": "C14",
+    "C15": "C15",
+    "C16": "C16",
+    "C17": "C17",
+    "C18": "C18",
+    "C19": "C19",
+    "C2": "C2",
+    "C20": "C20",
+    "C21": "C21",
+    "C22": "C22",
+    "C23": "C23",
+    "C24": "C24",
+    "C25": "C25",
+    "C3": "C3",
+    "C4": "C4",
+    "C5": "C5",
+    "C6": "C6",
+    "C7": "C7",
+    "C8": "C8",
+    "C9": "C9"
+   }
+  }
+ },
+ "primes": [
+  2,
+  3,
+  5,
+  7,
+  11,
+  13
+ ],
+ "sixers_cycle_type_distinct": 25,
+ "title": "Mod-p fixed-point congruence and p-regular parts (W(E6)-sets)"
+}

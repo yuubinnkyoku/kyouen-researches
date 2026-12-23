@@ -8769,6 +8769,40 @@ def gate_char_table_modular_ranks():
             "all_even_p2": 3}
 
 
+def gate_modp_fixed_point_congruence():
+    """Mod-p fixed-point congruence and p-regular parts (K3092)."""
+    import json
+    with open(os.path.join(OUT, "modp_fixed_point_congruence.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    per = d["per_p"]
+    ch = d["checks"]
+    gate("MODCONG/congruence_all_10x25x6_zero_exceptions",
+         all(ch.values()) and d["bad_congruences"] == []
+         and all(per[str(p)]["nonconstant_fibers"] == 0
+                 for p in (2, 3, 5, 7, 11, 13)),
+         [len(d["bad_congruences"])])
+    gate("MODCONG/p_regular_fibers_distinct_rows_and_collisions",
+         [per[str(p)]["num_fibers"] for p in (2, 3, 5, 7, 11, 13)]
+             == [6, 12, 23, 25, 25, 25]
+         and [per[str(p)]["distinct_mod_p_rows"] for p in (2, 3, 5, 7, 11, 13)]
+             == [6, 11, 22, 24, 24, 24]
+         and per["2"]["p_regular_collisions"] == []
+         and per["3"]["p_regular_collisions"] == [["C3", "C4"]]
+         and all(per[str(p)]["p_regular_collisions"] == [["C12", "C13"]]
+                 for p in (5, 7, 11, 13)),
+         [[per[str(p)]["num_fibers"] for p in (2, 3, 5, 7, 11, 13)],
+          [per[str(p)]["distinct_mod_p_rows"] for p in (2, 3, 5, 7, 11, 13)]])
+    gate("MODCONG/over_Z_fixed_count_rows_24_only_C12_C13_sixers_ct_25",
+         d["over_Z_fixed_count_rows"]["distinct"] == 24
+         and d["over_Z_fixed_count_rows"]["collision_groups"] == [["C12", "C13"]]
+         and d["sixers_cycle_type_distinct"] == 25,
+         [d["over_Z_fixed_count_rows"], d["sixers_cycle_type_distinct"]])
+    return {"primes": 6, "congruence_exceptions": 0,
+            "distinct_modp_rows": [6, 11, 22, 24, 24, 24],
+            "over_Z_rows": 24}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9511,6 +9545,7 @@ def main():
     character_fingerprint_matrix_out = gate_character_fingerprint_matrix()
     fingerprint_saturation_out = gate_fingerprint_saturation()
     char_table_modular_ranks_out = gate_char_table_modular_ranks()
+    modp_fixed_point_congruence_out = gate_modp_fixed_point_congruence()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9800,6 +9835,7 @@ def main():
         "character_fingerprint_matrix": character_fingerprint_matrix_out,
         "fingerprint_saturation": fingerprint_saturation_out,
         "char_table_modular_ranks": char_table_modular_ranks_out,
+        "modp_fixed_point_congruence": modp_fixed_point_congruence_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

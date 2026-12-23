@@ -5977,6 +5977,45 @@ class CharTableModularRanksTests(unittest.TestCase):
                           "8": 1, "9": 1, "10": 1, "12": 2})
 
 
+class ModpFixedPointCongruenceTests(unittest.TestCase):
+    """Mod-p fixed-point congruence and p-regular parts (K3092)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "modp_fixed_point_congruence.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_congruence_and_fibers(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["bad_congruences"], [])
+        for p in ("2", "3", "5", "7", "11", "13"):
+            self.assertEqual(d["per_p"][p]["nonconstant_fibers"], 0)
+
+    def test_distinct_rows_and_collisions(self):
+        d = self.d
+        per = d["per_p"]
+        self.assertEqual([per[p]["num_fibers"] for p in
+                          ("2", "3", "5", "7", "11", "13")],
+                         [6, 12, 23, 25, 25, 25])
+        self.assertEqual([per[p]["distinct_mod_p_rows"] for p in
+                          ("2", "3", "5", "7", "11", "13")],
+                         [6, 11, 22, 24, 24, 24])
+        self.assertEqual(per["2"]["p_regular_collisions"], [])
+        self.assertEqual(per["3"]["p_regular_collisions"], [["C3", "C4"]])
+        for p in ("5", "7", "11", "13"):
+            self.assertEqual(per[p]["p_regular_collisions"], [["C12", "C13"]])
+
+    def test_over_Z_fixed_counts_and_sixers_cycle_type(self):
+        d = self.d
+        self.assertEqual(d["over_Z_fixed_count_rows"]["distinct"], 24)
+        self.assertEqual(d["over_Z_fixed_count_rows"]["collision_groups"],
+                         [["C12", "C13"]])
+        self.assertEqual(d["sixers_cycle_type_distinct"], 25)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

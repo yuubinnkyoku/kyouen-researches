@@ -355,3 +355,17 @@ trace モーメントの文献照合、twist/H¹。
   (K3090), p=3,5 では無し。multiplicity vector mod p ∈ left nullspace ⟺ all div p
   を 10 schemes×6 primes で確認。
 - 検証: **860 ゲート 0 失敗 / 537 テスト OK**; K3091 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 18 / 丸 356–358): mod-p fixed-point congruence と p-regular part
+
+詳細: `research/log/2026-12-24-modp-fixed-point-congruence.md`。
+
+- K3092: 任意の permutation character で **π_S(g)≡π_S(g_{p'}) mod p** を示し、
+  10 集合×25 類×p=2,3,5,7,11,13 で例外 0。mod-p fingerprint row は p-regular
+  part のみに依存: fibers 6,12,23,25,25,25; distinct rows 6,11,22,24,24,24;
+  p-regular collisions: p3 {C3,C4}, p5/7/11/13 {C12,C13}。
+  **Z 上 fixed-count rows は 24 値 (C12=C13)** だが cycle type は 25 類分離
+  (sixers ct が C12/C13 を区別); fingerprint 分離能と cycle-type 分離能の区別。
+- 検証: **863 ゲート 0 失敗 / 540 テスト OK**; K3092 validation エラー 0。

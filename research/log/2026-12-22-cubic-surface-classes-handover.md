@@ -2078,3 +2078,22 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: mod2 nullspace 明示形/decomposition matrix, torsion W-加群解釈,
   Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 18 / 丸 356–358): mod-p fixed-point congruence と p-regular part
+
+詳細ログ: `research/log/2026-12-24-modp-fixed-point-congruence.md`。
+
+- K3092: any permutation character で π_S(g)≡π_S(g_{p'}) mod p (p-group orbit lemma)、
+  10 集合×25 類×p=2,3,5,7,11,13 で例外0。mod-p rows は p-regular part のみに依存:
+  fibers 6,12,23,25,25,25; distinct rows 6,11,22,24,24,24;
+  p3 {C3,C4}, p5/7/11/13 {C12,C13} collisions。
+  **Z 上 fixed-count rows 24 (C12=C13 のみ衝突)** だが cycle type は 25 類分離
+  (sixers ct が C12=[6^12], C13=[12^6] を区別)。fingerprint 分離能と cycle-type
+  分離能の区別を明記。
+- 新ゲート MODCONG/* 3 → **863 ゲート / 540 テスト** (0 failed, OK)。
+- 残り: C12=C13 の表現論的解釈, decomposition matrix, torsion W-加群解釈,
+  Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

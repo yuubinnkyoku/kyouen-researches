@@ -12500,10 +12500,55 @@
    ],
    "gate": "MODRANK/multiplicity_vector_nullspace_equivalence",
    "ok": true
+  },
+  {
+   "detail": [
+    0
+   ],
+   "gate": "MODCONG/congruence_all_10x25x6_zero_exceptions",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     6,
+     12,
+     23,
+     25,
+     25,
+     25
+    ],
+    [
+     6,
+     11,
+     22,
+     24,
+     24,
+     24
+    ]
+   ],
+   "gate": "MODCONG/p_regular_fibers_distinct_rows_and_collisions",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "collision_groups": [
+      [
+       "C12",
+       "C13"
+      ]
+     ],
+     "distinct": 24
+    },
+    25
+   ],
+   "gate": "MODCONG/over_Z_fixed_count_rows_24_only_C12_C13_sixers_ct_25",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 860,
+ "gates_total": 863,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13991,6 +14036,19 @@
    "4": 3
   },
   "n": 25
+ },
+ "modp_fixed_point_congruence": {
+  "congruence_exceptions": 0,
+  "distinct_modp_rows": [
+   6,
+   11,
+   22,
+   24,
+   24,
+   24
+  ],
+  "over_Z_rows": 24,
+  "primes": 6
  },
  "norm1_full_search": {
   "combos": 1594323,

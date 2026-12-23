@@ -332,3 +332,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `MODRANK/*` (3) → **860 ゲート 0 失敗 / 537 テスト OK**。
 詳細ログ `2026-12-24-char-table-modular-ranks.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 18 / 丸 356–358): mod-p fixed-point congruence
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3092](../knowledge/items/K3092-modp-fixed-point-congruence-p-regular-parts.md) | computation | computed | **mod-p fixed-point congruence**: π_S(g)≡π_S(g_{p'}) mod p; mod-p rows depend only on p-regular part (fibers 6,12,23,25,25,25; distinct rows 6,11,22,24,24,24); p3 {C3,C4}, p5+ {C12,C13}; Z 上 fixed-count rows 24 (C12=C13) vs cycle type 25 |
+
+新ゲート `MODCONG/*` (3) → **863 ゲート 0 失敗 / 540 テスト OK**。
+詳細ログ `2026-12-24-modp-fixed-point-congruence.md`。

@@ -1,0 +1,9 @@
+p= 2 fibers  6 distinct  6 collisions []
+p= 3 fibers 12 distinct 11 collisions [['C3', 'C4']]
+p= 5 fibers 23 distinct 22 collisions [['C12', 'C13']]
+p= 7 fibers 25 distinct 24 collisions [['C12', 'C13']]
+p=11 fibers 25 distinct 24 collisions [['C12', 'C13']]
+p=13 fibers 25 distinct 24 collisions [['C12', 'C13']]
+over Z distinct 24 collisions [['C12', 'C13']] sixers ct distinct 25
+bad congruences 0
+checks: {'mod_p_fixed_point_congruence_all': True, 'rows_constant_on_p_regular_fibers': True, 'distinct_rows_expected': True, 'p_regular_collisions_expected': True, 'distinct_fixed_count_rows_over_Z_24_only_C12_C13': True, 'sixers_cycle_type_separates_all_25': True}
