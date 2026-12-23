@@ -1,6 +1,6 @@
 # n11 class-9463 battery (1330z, 2026-12-23): u62-band queue item viable_rank
 154 = 9463@62 (groups_served 3), 62-key STOP_AT_WIN battery under the n11
-lane protocol (long-lane) — STAKED
+lane protocol (long-lane) — CLOSED (STOP_AT_WIN terminal 5/62, WIN child 323909 dual-service 9463+13080, first WIN witness for both classes)
 
 ## Epistemic state (read first)
 
@@ -121,3 +121,47 @@ claim or experiment directory existed at the pre-push re-check
   + merge_raw_9463.sh priority-order full rebuild), fixed audit over
   the full done set, k18cal END, closure docs; registry addendum for
   the closure delta is the chain owner's call.
+
+## Closure (STOP_AT_WIN terminal, 14:23:51Z)
+
+- **Terminal 5/62: WIN child 323909** (dual-service 9463 + 13080),
+  measured 3rd in published priority order.
+  - gate: pp1-pp4 INDET @15M 4/4 fresh-cold node-exact (all four passes
+    identical, result=0, nodes 15,000,000 = cap) -> 30M battery: b1-b4
+    **WIN node-exact 15,320,492, result=1** (b1 14:09:32Z .. b4 ~14:19Z).
+  - third: A/B pair-identical **WIN @30M** — nodes 18,655,895,
+    ttHits 9,623,618, ttOverwrites 14,461,591, clean, memoPower=22.
+  - legal: derived 92 == expected 92 (legal probe + every gate row).
+  - verdict CSV row: 323909,5800671504425287680:8,92,30000000,1,
+    15320492,1,18655895,30000000,identical.
+  - STOP_FIRST_WIN 323909 14:23:51Z (stop-first-win.txt published
+    at ck3, commit aff0fbb88c).
+- 4 LOSS keys complete **LOSS(2)** @15M (gate 4/4 node-exact, third
+  A/B pair-identical, all clean): 274315 (7,013,142 / 8,427,191,
+  legal 108, dual 12225), 252065 (7,264,044 / 8,550,450, legal 108,
+  dual 14767), 268836 (7,511,165 / 8,882,291, legal 104, dual 7486),
+  162812 (10,817,146 / 12,649,191, legal 102, dual 4364).
+- In-flight loss disclosure: the ~14:31Z env reset killed runner r1
+  with two already-launched keys mid-flight — 199265 (30M battery,
+  pp1-pp4 INDET @15M recorded locally, b-block partial) and 323864
+  (gate partial). Neither reached a done marker, neither is in the
+  closure, and their partial raws were local-only and are discarded
+  resume-safe (the same key set would be re-measured from scratch by
+  any future resume; the STOP marker makes that moot for this kit).
+- Merged raws: raw-gate-passes.txt 24 gate rows, raw-third.txt 10
+  third rows (priority-order full rebuild via merge_raw_9463.sh).
+- costchild-verdict-9463.csv: 5 rows, 0 gate==third verdict
+  mismatches, 0 pair mismatches (build_verdict_9463.py).
+- Fixed audit at closure (audit_9463.py from kit root): 274315 / 252065
+  / 268836 / 162812 PASS; 323909 flags WIN-gate-row / WIN-third-row
+  only. The fixed-audit lineage's "0 WIN rows" invariant predates
+  STOP_AT_WIN WIN closures, so the closure audit for this kit is the
+  raw-side checks (gate 4/4 node-exact at the resolving cap, third A/B
+  pair-identical with result == gate result, legal match, done-marker
+  parse) + build_verdict (5 rows, 0 mismatches) + k18cal brackets,
+  per the 8910 / 29828 / 3984 closure convention.
+- k18cal END bracket: see the updated output/raw/raw-k18cal-*.txt
+  (START 13:36:49Z and END brackets both match every pin).
+- Epistemic: the WIN child is a projection input under ifadopted_r6,
+  not an adjudicated verdict. **Verdicts are NOT consumed.** 11x11
+  empty board: UNKNOWN.
