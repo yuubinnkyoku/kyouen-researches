@@ -47,7 +47,7 @@ added (including the n=2 integer dip and the n=1,2 1/3-family dips).
    0.999069 (j=1175)).
 4. **Structural unconditional certificates [COMPUTED]**: lean pipeline
    (verbatim from the published kit) at j=267 (first post-n=1-break member),
-   j=301 (1/3-family dip, n=1), j=350, j=377 (1/3-family dip, n=2), j=420,
+   j=301 (1/3-frac family dip, n=1), j=350, j=377 (2/3-frac family dip, n=1), j=420,
    j=452 (n=2 integer dip): **all 6 CERT-NOFAIL**. The n=2 integer dip and
    the n=1,2 1/3-family dips are now unconditionally certified (published
    certificates stopped at j=266; K2675's remaining-gap list "1/3, 2/3 dips

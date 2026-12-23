@@ -25,7 +25,7 @@ K item: K2855. Extends K2675 (ktpi-shadow-1600z-20261219).
    contains 1/5. [CONJECTURE] b_n → 1/5. Post-plateau winners:
    odd-eighth diagonal-cluster (n=1,2) vs +1-shifted mixed window (n≥3).
 6. **Structural lean certificates**: j=267/301/350/377/420/452 all
-   CERT-NOFAIL (n=2 integer dip + 1/3-family dips n=1,2 now unconditional).
+   CERT-NOFAIL (n=2 integer dip + family dips n=1 both fracs (301=1/3, 377=2/3) now unconditional).
    Ceiling: k=9944 OK (86.5 s), k=10846 OOM (exit 137).
 7. **Digit-limit variant**: ktpi_sweep_hi.py (1-line diff, 200000→600000)
    for j ≥ 1167 (minTT > 200k digits).
@@ -60,6 +60,6 @@ avoid single-file rebuilds.
   dip identity) — the window is the same family with offsets shifted by
   +1, so a sum-to-product identity with s* → s* − 1/4·(?) should exist;
   derive and verify at j=724/725/950/1175.
-- 2/3-family dips at n=1,2 (j≈377 done for 1/3; 2/3 spots j≈... within
-  the cert ceiling k ≤ 9944) — close the remaining "2/3 dips" half.
+- n=2 family dips (j=527/603, k=11594/13266) need a bigger-memory host
+  (this environment's ceiling is k=9944).
 - Contiguous lean certs j=267..~460 (ceiling-bounded; ~50 s/j average).
