@@ -7538,6 +7538,25 @@ def gate_aut_order_census():
     return {"rigid_forms": 181440, "total_forms": 322560, "mass": 16}
 
 
+def gate_class_function_inner_product_table():
+    """9x9 inner-product table of known W(E6) class functions (K3028)."""
+    import json
+    with open(os.path.join(OUT, "class_function_inner_product_table.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gram = d["gram"]
+    gate("CFTABLE/known_9_class_functions_gram_matrix",
+         all(ch.values())
+         and d["names"] == ["1", "t", "chi6", "pi", "chi20", "f",
+                            "chi2", "chi3", "chi4"]
+         and gram[0] == [1, 1, 0, 1, 0, 1, 1, 0, 1]
+         and gram[4] == [0, 0, 0, 1, 1, 1, 1, 1, 1]
+         and gram[5] == [1, 2, 1, 3, 1, 5, 2, 2, 3]
+         and gram[8] == [1, 2, 1, 3, 1, 3, 2, 0, 8],
+         [gram[0], gram[4], gram[5]])
+    return {"n_functions": 9, "chi20_row": gram[4]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8249,6 +8268,7 @@ def main():
     line_perm_character_check_out = gate_line_perm_character_check()
     sixers_perm_character_check_out = gate_sixers_perm_character_check()
     aut_order_census_out = gate_aut_order_census()
+    class_function_inner_product_table_out = gate_class_function_inner_product_table()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8507,6 +8527,7 @@ def main():
         "line_perm_character_check": line_perm_character_check_out,
         "sixers_perm_character_check": sixers_perm_character_check_out,
         "aut_order_census": aut_order_census_out,
+        "class_function_inner_product_table": class_function_inner_product_table_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

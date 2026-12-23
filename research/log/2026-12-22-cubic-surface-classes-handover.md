@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (774 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (453 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (775 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (455 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1598,4 +1598,15 @@ uv run --locked python -m unittest test_sixer   # テスト (453 個, ~35 秒)
 - 36 F2 軌道の aut 分布 {1:9,2:10,4:4,5:1,6:2,12:2,16:1,18:2,24:2,48:2,720:1};
   rigid 形 181440 (56.25%); total forms 322560; Σ1/|Aut|=16。
 - 新ゲート AUTDIST/* 2 → **774 ゲート / 453 テスト**。K3027 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 82): 既知 W(E6) クラス関数の 9×9 内積表 (K3028)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-class-function-inner-product-table.md`。
+
+- {1,t,χ₆,π,χ₂₀,f,χ₂,χ₃,χ₄} の 9×9 Gram 行列 (全整数)。
+- 新ゲート CFTABLE/* 1 → **775 ゲート / 455 テスト**。K3028 追加。
 - lead 計算 (subagent なし)。

@@ -442,6 +442,20 @@
   "samples": 2200,
   "smooth": 662
  },
+ "class_function_inner_product_table": {
+  "chi20_row": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "n_functions": 9
+ },
  "class_level_f2": {
   "N": 654,
   "exact_p_tv": 0.3752,
@@ -10766,10 +10780,49 @@
    ],
    "gate": "AUTDIST/total_forms_322560_mass_16_rigid_181440",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2,
+     1,
+     3,
+     1,
+     5,
+     2,
+     2,
+     3
+    ]
+   ],
+   "gate": "CFTABLE/known_9_class_functions_gram_matrix",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 774,
+ "gates_total": 775,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

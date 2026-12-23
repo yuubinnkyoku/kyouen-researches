@@ -4785,6 +4785,31 @@ class AutOrderCensusTests(unittest.TestCase):
         self.assertEqual(d["total_mass"], "16")
 
 
+class ClassFunctionInnerProductTableTests(unittest.TestCase):
+    """9x9 inner-product table of known W(E6) class functions (K3028)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_function_inner_product_table.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_table(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(len(d["names"]), 9)
+        self.assertEqual(d["gram"][0], [1, 1, 0, 1, 0, 1, 1, 0, 1])
+        self.assertEqual(d["gram"][4], [0, 0, 0, 1, 1, 1, 1, 1, 1])
+        self.assertEqual(d["gram"][5], [1, 2, 1, 3, 1, 5, 2, 2, 3])
+        self.assertEqual(d["gram"][8], [1, 2, 1, 3, 1, 3, 2, 0, 8])
+
+    def test_symmetric_integer(self):
+        g = self.d["gram"]
+        for i in range(9):
+            for j in range(9):
+                self.assertEqual(g[i][j], g[j][i])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
