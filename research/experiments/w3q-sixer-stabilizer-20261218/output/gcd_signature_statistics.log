@@ -1,0 +1,25 @@
+S2      ord=2     cls=2  exp=2   tau=2  sigs=2  fail=0  holds=True
+S3      ord=6     cls=3  exp=6   tau=4  sigs=4  fail=0  holds=True
+S4      ord=24    cls=5  exp=12  tau=6  sigs=6  fail=0  holds=True
+S5      ord=120   cls=7  exp=60  tau=12 sigs=12 fail=0  holds=True
+S6      ord=720   cls=11 exp=60  tau=12 sigs=12 fail=0  holds=True
+A3      ord=3     cls=3  exp=3   tau=2  sigs=3  fail=1  holds=False
+A4      ord=12    cls=4  exp=6   tau=4  sigs=6  fail=2  holds=False
+A5      ord=60    cls=5  exp=30  tau=8  sigs=12 fail=12 holds=False
+A6      ord=360   cls=7  exp=60  tau=12 sigs=18 fail=24 holds=False
+D3      ord=6     cls=3  exp=6   tau=4  sigs=4  fail=0  holds=True
+D4      ord=8     cls=5  exp=4   tau=3  sigs=3  fail=0  holds=True
+D5      ord=10    cls=4  exp=10  tau=4  sigs=6  fail=4  holds=False
+D6      ord=12    cls=6  exp=6   tau=4  sigs=4  fail=0  holds=True
+D7      ord=14    cls=5  exp=14  tau=4  sigs=8  fail=8  holds=False
+D8      ord=16    cls=7  exp=8   tau=4  sigs=5  fail=2  holds=False
+D9      ord=18    cls=6  exp=18  tau=6  sigs=10 fail=8  holds=False
+D10     ord=20    cls=8  exp=10  tau=4  sigs=6  fail=4  holds=False
+D11     ord=22    cls=7  exp=22  tau=4  sigs=12 fail=16 holds=False
+D12     ord=24    cls=9  exp=12  tau=6  sigs=7  fail=2  holds=False
+W(B2)   ord=8     cls=5  exp=4   tau=3  sigs=3  fail=0  holds=True
+W(B3)   ord=48    cls=10 exp=12  tau=6  sigs=6  fail=0  holds=True
+W(B4)   ord=384   cls=20 exp=24  tau=8  sigs=8  fail=0  holds=True
+W(D4)   ord=192   cls=13 exp=12  tau=6  sigs=6  fail=0  holds=True
+W(H3)   ord=120   cls=10 exp=30  tau=8  sigs=12 fail=12 holds=False
+checks all true: True

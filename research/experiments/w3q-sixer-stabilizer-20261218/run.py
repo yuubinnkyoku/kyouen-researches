@@ -7309,6 +7309,35 @@ def gate_h4_gcd_failure():
             "pair": [1, 7, 1]}
 
 
+def gate_gcd_signature_statistics():
+    """gcd-type signature statistics for the small groups: rational iff no failure (K3018)."""
+    import json
+    with open(os.path.join(OUT, "gcd_signature_statistics.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    g = d["groups"]
+    ch = d["checks"]
+    gate("GCDSIG/rational_groups_gcd_type_holds_and_sigs_equal_tau_exp",
+         ch["rational_groups_gcd_type_holds"] is True
+         and ch["rational_signature_count_equals_tau_exp"] is True
+         and ch["rational_failure_count_zero"] is True
+         and g["S6"]["n_distinct_signatures"] == 12 and g["S6"]["tau_exp"] == 12
+         and g["W(B4)"]["n_distinct_signatures"] == 8 and g["W(B4)"]["tau_exp"] == 8
+         and g["W(D4)"]["n_distinct_signatures"] == 6
+         and g["D6"]["gcd_type_holds"] is True,
+         [len(g), g["S6"]["n_distinct_signatures"]])
+    gate("GCDSIG/nonrational_groups_gcd_type_fails",
+         ch["nonrational_groups_gcd_type_fails"] is True
+         and g["A5"]["n_failing_d"] == 12 and g["A5"]["n_distinct_signatures"] == 12
+         and g["A6"]["n_failing_d"] == 24 and g["A6"]["n_distinct_signatures"] == 18
+         and g["D5"]["n_failing_d"] == 4
+         and g["W(H3)"]["n_failing_d"] == 12 and g["W(H3)"]["n_distinct_signatures"] == 12
+         and all(ch.values()),
+         [[k, g[k]["n_distinct_signatures"], g[k]["tau_exp"]]
+          for k in ("A5", "A6", "D5", "W(H3)")])
+    return {"n_groups": len(g), "rational_holds": True,
+            "A5_sigs": 12, "H3_sigs": 12}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8010,6 +8039,7 @@ def main():
     gcd_line_invariants_out = gate_gcd_line_invariants()
     gcd_class_function_table_out = gate_gcd_class_function_table()
     h4_gcd_failure_out = gate_h4_gcd_failure()
+    gcd_signature_statistics_out = gate_gcd_signature_statistics()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8258,6 +8288,7 @@ def main():
         "gcd_line_invariants": gcd_line_invariants_out,
         "gcd_class_function_table": gcd_class_function_table_out,
         "h4_gcd_failure": h4_gcd_failure_out,
+        "gcd_signature_statistics": gcd_signature_statistics_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

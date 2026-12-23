@@ -4548,6 +4548,32 @@ class H4GcdFailureTests(unittest.TestCase):
         self.assertIn(7, d["d_with_gcd60_dependence_failure"])
 
 
+class GcdSignatureStatisticsTests(unittest.TestCase):
+    """gcd-type signature statistics across small groups (K3018)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gcd_signature_statistics.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_rational(self):
+        g = self.d["groups"]
+        self.assertTrue(all(self.d["checks"].values()))
+        self.assertTrue(g["S6"]["gcd_type_holds"])
+        self.assertEqual(g["S6"]["n_distinct_signatures"], 12)
+        self.assertEqual(g["W(B4)"]["n_distinct_signatures"], 8)
+        self.assertTrue(g["W(D4)"]["gcd_type_holds"])
+
+    def test_nonrational(self):
+        g = self.d["groups"]
+        self.assertFalse(g["A5"]["gcd_type_holds"])
+        self.assertEqual(g["A5"]["n_failing_d"], 12)
+        self.assertEqual(g["A6"]["n_distinct_signatures"], 18)
+        self.assertFalse(g["D5"]["gcd_type_holds"])
+        self.assertEqual(g["W(H3)"]["n_failing_d"], 12)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

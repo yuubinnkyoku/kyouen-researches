@@ -121,3 +121,8 @@ K3003–K3007 の全 core JSON と独立検証 JSON を 1 本のスクリプト�
 ## 追記 (round 68, K3017): 非 rational 側の対照
 
 - W(H4) は gcd 型性が壊れる (18 型 vs τ(60)=12; d=1 vs 7)。rational W(E6) の 24 型=τ(360) と対照。
+
+
+## 追記 (round 69, K3018): gcd 型 signature 統計 (small groups)
+
+- rational 12 群: gcd 型性成立・#sigs=τ(exp); 非 rational 12 群: 失敗。K3009 の対応の統計的裏付け。

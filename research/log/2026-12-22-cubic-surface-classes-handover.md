@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (754 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (434 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (756 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (436 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1445,4 +1445,17 @@ uv run --locked python -m unittest test_sixer   # テスト (434 個, ~35 秒)
   sig(d)≠sig(gcd(d,60)) が 48 個の d; 最小明示反例 **d=1 vs d=7** (gcd=1)。
 - 対照: rational W(E6) は d=1..360 で 24 型 = τ(360) ちょうど。
 - 新ゲート H4FAIL/* 2 → **754 ゲート / 434 テスト**。K3017 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 69): gcd 型 signature 統計 (small groups + W(H3)) (K3018)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-gcd-signature-statistics.md`。
+
+- 24 群 (K3009 の 23 + W(H3)) で d=1..exp の class-map signature 統計:
+  rational 12 群 → failure 0, #sigs=τ(exp) (S6 12=τ(60) 等);
+  非 rational 12 群 → failure>0, #sigs>τ(exp) (A5 12 vs 8; A6 18 vs 12; H3 12 vs 8)。
+- 新ゲート GCDSIG/* 2 → **756 ゲート / 436 テスト**。K3018 追加。
 - lead 計算 (subagent なし)。

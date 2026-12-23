@@ -10502,10 +10502,44 @@
    ],
    "gate": "H4FAIL/explicit_pair_1_7_same_gcd_diff_signature",
    "ok": true
+  },
+  {
+   "detail": [
+    24,
+    12
+   ],
+   "gate": "GCDSIG/rational_groups_gcd_type_holds_and_sigs_equal_tau_exp",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "A5",
+     12,
+     8
+    ],
+    [
+     "A6",
+     18,
+     12
+    ],
+    [
+     "D5",
+     6,
+     4
+    ],
+    [
+     "W(H3)",
+     12,
+     8
+    ]
+   ],
+   "gate": "GCDSIG/nonrational_groups_gcd_type_fails",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 754,
+ "gates_total": 756,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -10561,6 +10595,12 @@
   ],
   "n_24": 24,
   "n_missing_types": 5
+ },
+ "gcd_signature_statistics": {
+  "A5_sigs": 12,
+  "H3_sigs": 12,
+  "n_groups": 24,
+  "rational_holds": true
  },
  "geom_separation_analysis": {
   "checks_ok": true,

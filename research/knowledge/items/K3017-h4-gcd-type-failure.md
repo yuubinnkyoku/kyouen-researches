@@ -59,3 +59,10 @@ W(H4) を再構成 (120 根, 14400 元, 34 共役類)。34 類代表について
 
 - signature の計算は d=1..120 の範囲 (指数 60 の 2 倍)。全 d で確認したわけではない。
 - 「signature」は 34 類代表の行き先類のタプル (class map の完全な情報)。
+
+
+## 追記 (round 69, K3018): small groups での同種の統計
+
+- rational 12 群は failure 0 かつ #sigs=τ(exp)。非 rational 12 群 (A3..A6, D5,D7..D12,
+  W(H3)) は failure>0 (A5: 12 vs 8; A6: 18 vs 12; W(H3): 12 vs 8)。
+  W(H4) の 18 vs 12 (K3017) と同じパターン。

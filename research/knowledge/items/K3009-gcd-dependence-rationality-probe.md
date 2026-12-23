@@ -110,3 +110,11 @@ G の全ての g について `class(g^d)` が gcd(d, |g|) だけに決まる
 
 - W(H4): d=1..120 で class map signature 18 種 (τ(60)=12); sig(d)≠sig(gcd(d,60)) が 48 d;
   最小反例 d=1 vs d=7。rational な W(E6) は 24 型=τ(360) ちょうど。
+
+
+## 追記 (round 69, K3018): gcd 型 signature 統計 (small groups + W(H3))
+
+- rational 12 群 (S2..S6, D3,D4,D6, W(B2..4), W(D4)): d=1..exp で gcd 型性成立 (failure 0),
+  #signature = τ(exp) (S6: 12=τ(60) など)。
+- 非 rational 12 群 (A3..A6, D5,D7..D12, W(H3)): failure > 0, #sigs > τ(exp)
+  (A5: 12 vs 8, failure 12; A6: 18 vs 12; W(H3): 12 vs 8)。
