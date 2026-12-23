@@ -464,3 +464,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `FULLEXT/*` (3) → **896 ゲート 0 失敗 / 573 テスト OK**。
 詳細ログ `2026-12-24-full-exterior-symmetric-lattice.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 30 / 丸 380–382): ordered-tuple lattice の直交補空間
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3105](../knowledge/items/K3105-ordered-tuple-orthogonal-complement.md) | computation | computed | **直交補空間 dim2**: v1(support9), v2(support21) primitive; Gram [[9,9],[9,30]], det=189=3³·7; 全 ordered-tuple chars に直交 |
+
+新ゲート `OTORTH/*` (3) → **899 ゲート 0 失敗 / 576 テスト OK**。
+詳細ログ `2026-12-24-ordered-tuple-orthogonal-complement.md`。

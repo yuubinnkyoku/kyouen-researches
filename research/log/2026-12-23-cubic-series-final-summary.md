@@ -497,3 +497,14 @@ trace モーメントの文献照合、twist/H¹。
   SNF [1²⁴,2]** の同じ index2 格子 (R-parity) のまま; 高次の exterior/symmetric
   power は 2-torsion を消さない。ordered tensor (rank23/index90) と対照。
 - 検証: **896 ゲート 0 失敗 / 573 テスト OK**; K3104 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 30 / 丸 380–382): ordered-tuple lattice の直交補空間
+
+詳細: `research/log/2026-12-24-ordered-tuple-orthogonal-complement.md`。
+
+- K3105: rank23 ordered-tuple lattice L_ord の直交補空間 W は dim2; 整数 basis
+  v1 (support9), v2 (support21) が primitive; **Gram [[9,9],[9,30]], det=189=3³·7**。
+  全 120 π^k・全 120 (π)_k・basic 10 π_S に直交。
+- 検証: **899 ゲート 0 失敗 / 576 テスト OK**; K3105 validation エラー 0。

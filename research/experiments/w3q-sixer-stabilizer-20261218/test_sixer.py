@@ -6376,6 +6376,36 @@ class FullExteriorSymmetricLatticeTests(unittest.TestCase):
         self.assertTrue(d["checks"]["both_rank25_snf_1_24_2"])
 
 
+class OrderedTupleOrthogonalComplementTests(unittest.TestCase):
+    """Orthogonal complement of ordered-tuple character lattice (K3105)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ordered_tuple_orthogonal_complement.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_orthogonality(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["checks"]["orthogonal_to_all_120_pi_k"])
+        self.assertTrue(d["checks"]["orthogonal_to_all_120_falling_factorials"])
+        self.assertTrue(d["checks"]["orthogonal_to_basic_gram_H"])
+
+    def test_gram(self):
+        d = self.d
+        self.assertEqual(d["gram"], [[9, 9], [9, 30]])
+        self.assertEqual(d["gram_det"], 189)
+        self.assertEqual(d["gram_det_factor"], "3^3 * 7")
+        self.assertEqual(d["support_sizes"], [9, 21])
+
+    def test_primitive(self):
+        d = self.d
+        self.assertEqual(d["coord_gcds"], [1, 1])
+        self.assertEqual(d["minor_2x2_gcd"], 1)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

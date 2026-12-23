@@ -1,0 +1,89 @@
+{
+ "checks": {
+  "det_factor_3pow3_7": true,
+  "gram_9_9_9_30_det189": true,
+  "orthogonal_to_all_120_falling_factorials": true,
+  "orthogonal_to_all_120_pi_k": true,
+  "orthogonal_to_basic_gram_H": true,
+  "primitive_2x2_minors_gcd1": true,
+  "primitive_coords_gcd1": true,
+  "support_sizes_9_21": true,
+  "v1_v2_independent": true
+ },
+ "coord_gcds": [
+  1,
+  1
+ ],
+ "gram": [
+  [
+   9,
+   9
+  ],
+  [
+   9,
+   30
+  ]
+ ],
+ "gram_det": 189,
+ "gram_det_factor": "3^3 * 7",
+ "minor_2x2_gcd": 1,
+ "support_sizes": [
+  9,
+  21
+ ],
+ "title": "Orthogonal complement of the ordered-tuple character lattice",
+ "v1": [
+  -1,
+  -1,
+  0,
+  0,
+  -1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  -1,
+  -1,
+  1,
+  0,
+  0,
+  0
+ ],
+ "v2": [
+  -1,
+  -1,
+  -1,
+  -1,
+  0,
+  -1,
+  -1,
+  -1,
+  -1,
+  1,
+  2,
+  2,
+  -1,
+  -1,
+  1,
+  1,
+  -1,
+  -1,
+  2,
+  -1,
+  -1,
+  0,
+  0,
+  0,
+  1
+ ]
+}

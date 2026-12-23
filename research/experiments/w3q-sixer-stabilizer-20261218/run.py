@@ -9168,6 +9168,39 @@ def gate_full_exterior_symmetric_lattice():
             "rank": 25, "snf": "1^24,2"}
 
 
+def gate_ordered_tuple_orthogonal_complement():
+    """Orthogonal complement of ordered-tuple character lattice (K3105)."""
+    import json
+    with open(os.path.join(OUT, "ordered_tuple_orthogonal_complement.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    v1 = [-1, -1, 0, 0, -1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0,
+          -1, -1, 1, 0, 0, 0]
+    v2 = [-1, -1, -1, -1, 0, -1, -1, -1, -1, 1, 2, 2, -1, -1, 1, 1, -1,
+          -1, 2, -1, -1, 0, 0, 0, 1]
+    gate("OTORTH/v1_v2_orthogonal_to_all_ordered_and_basic",
+         all(ch.values()) and d["v1"] == v1 and d["v2"] == v2
+         and ch["orthogonal_to_all_120_pi_k"]
+         and ch["orthogonal_to_all_120_falling_factorials"]
+         and ch["orthogonal_to_basic_gram_H"]
+         and ch["v1_v2_independent"],
+         [ch["orthogonal_to_all_120_pi_k"],
+          ch["orthogonal_to_all_120_falling_factorials"]])
+    gate("OTORTH/primitive_gram_9_9_9_30_det189_3pow3_7",
+         d["gram"] == [[9, 9], [9, 30]] and d["gram_det"] == 189
+         and d["gram_det_factor"] == "3^3 * 7"
+         and d["coord_gcds"] == [1, 1] and d["minor_2x2_gcd"] == 1
+         and ch["gram_9_9_9_30_det189"]
+         and ch["primitive_coords_gcd1"]
+         and ch["primitive_2x2_minors_gcd1"],
+         [d["gram"], d["gram_det"], d["coord_gcds"], d["minor_2x2_gcd"]])
+    gate("OTORTH/support_sizes_9_21",
+         d["support_sizes"] == [9, 21] and ch["support_sizes_9_21"],
+         [d["support_sizes"]])
+    return {"dim": 2, "gram_det": 189, "det_factor": "3^3*7"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9922,6 +9955,7 @@ def main():
     R_mod2_character_relation_out = gate_R_mod2_character_relation()
     ordered_tuple_scheme_lattice_out = gate_ordered_tuple_scheme_lattice()
     full_exterior_symmetric_lattice_out = gate_full_exterior_symmetric_lattice()
+    ordered_tuple_orthogonal_complement_out = gate_ordered_tuple_orthogonal_complement()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10223,6 +10257,7 @@ def main():
         "R_mod2_character_relation": R_mod2_character_relation_out,
         "ordered_tuple_scheme_lattice": ordered_tuple_scheme_lattice_out,
         "full_exterior_symmetric_lattice": full_exterior_symmetric_lattice_out,
+        "ordered_tuple_orthogonal_complement": ordered_tuple_orthogonal_complement_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

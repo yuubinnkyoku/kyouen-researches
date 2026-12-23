@@ -13227,10 +13227,50 @@
    ],
    "gate": "FULLEXT/R_parity_zero_all_higher_powers",
    "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "OTORTH/v1_v2_orthogonal_to_all_ordered_and_basic",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      30
+     ]
+    ],
+    189,
+    [
+     1,
+     1
+    ],
+    1
+   ],
+   "gate": "OTORTH/primitive_gram_9_9_9_30_det189_3pow3_7",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     9,
+     21
+    ]
+   ],
+   "gate": "OTORTH/support_sizes_9_21",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 896,
+ "gates_total": 899,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15429,6 +15469,11 @@
    "trace": 7
   }
  ],
+ "ordered_tuple_orthogonal_complement": {
+  "det_factor": "3^3*7",
+  "dim": 2,
+  "gram_det": 189
+ },
  "ordered_tuple_scheme_lattice": {
   "index": 90,
   "p_ranks": "22,21,22,23,23",
