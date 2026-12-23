@@ -8982,6 +8982,34 @@ def gate_representation_ring():
             "nontrivial_irreducible": "chi6 x chi10 = chi60"}
 
 
+def gate_discriminant37_torsion_generator():
+    """Explicit 37-torsion generator of the permutation-character lattice (K3098)."""
+    import json
+    with open(os.path.join(OUT, "discriminant37_torsion_generator.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    g = [10, 10, 10, 10, 15, 14, 29, 15, 18, 18]
+    w = [94, 79, 55, -42, -16, 1, 0, 0, 1, 0]
+    gate("TORS37/Hw_equals_37g_primitive",
+         all(ch.values()) and d["g_torsion_generator"] == g
+         and d["w_preimage_of_37g"] == w
+         and d["H_times_w"] == [370, 370, 370, 370, 555, 518, 1073, 555,
+                                666, 666]
+         and d["gcd_g"] == 1
+         and ch["Hw_equals_37g"] and ch["g_primitive_gcd1"],
+         [d["g_torsion_generator"], d["H_times_w"]])
+    gate("TORS37/rank_mod37_6_to_7_so_g_not_in_image",
+         d["rank_H_mod37"] == 6 and d["rank_H_plus_g_mod37"] == 7
+         and ch["rank_H_mod37_6_aug7"],
+         [d["rank_H_mod37"], d["rank_H_plus_g_mod37"]])
+    gate("TORS37/snf_1_6_37_and_g_respects_relations",
+         ch["snf_H_1_6_37"] and ch["g_respects_scheme_relations"]
+         and g[6] == g[4] + g[5] and g[7] == g[4] and g[9] == g[8],
+         [ch["snf_H_1_6_37"], ch["g_respects_scheme_relations"]])
+    return {"generator": g, "order": 37, "rank_drop_mod37": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9730,6 +9758,7 @@ def main():
     character_table_snf_out = gate_character_table_snf()
     permutation_character_gram_out = gate_permutation_character_gram()
     representation_ring_out = gate_representation_ring()
+    discriminant37_torsion_generator_out = gate_discriminant37_torsion_generator()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10025,6 +10054,7 @@ def main():
         "character_table_snf": character_table_snf_out,
         "permutation_character_gram": permutation_character_gram_out,
         "representation_ring": representation_ring_out,
+        "discriminant37_torsion_generator": discriminant37_torsion_generator_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -398,3 +398,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `REPRING/*` (3) → **878 ゲート 0 失敗 / 555 テスト OK**。
 詳細ログ `2026-12-24-representation-ring-tensor-sym-alt.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 24 / 丸 368–370): explicit 37-torsion generator
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3098](../knowledge/items/K3098-explicit-37-torsion-generator.md) | computation | computed | **37-torsion generator**: g=[10,10,10,10,15,14,29,15,18,18]; H w=37g; rank_F37(H)=6→[H\|g]=7; primitive; generates coker(H)_tors=Z/37 |
+
+新ゲート `TORS37/*` (3) → **881 ゲート 0 失敗 / 558 テスト OK**。
+詳細ログ `2026-12-24-explicit-37-torsion-generator.md`。

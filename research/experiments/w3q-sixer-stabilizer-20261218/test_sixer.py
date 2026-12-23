@@ -6189,6 +6189,37 @@ class RepresentationRingTests(unittest.TestCase):
                           "13": 1, "17": 1, "24": 1})
 
 
+class Discriminant37TorsionTests(unittest.TestCase):
+    """Explicit 37-torsion generator (K3098)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "discriminant37_torsion_generator.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_hw_37g(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["g_torsion_generator"],
+                         [10, 10, 10, 10, 15, 14, 29, 15, 18, 18])
+        self.assertEqual(d["H_times_w"],
+                         [370, 370, 370, 370, 555, 518, 1073, 555, 666, 666])
+        self.assertEqual(d["gcd_g"], 1)
+
+    def test_rank_mod37(self):
+        d = self.d
+        self.assertEqual(d["rank_H_mod37"], 6)
+        self.assertEqual(d["rank_H_plus_g_mod37"], 7)
+        self.assertTrue(d["checks"]["rank_H_mod37_6_aug7"])
+
+    def test_relations_and_snf(self):
+        d = self.d
+        self.assertTrue(d["checks"]["snf_H_1_6_37"])
+        self.assertTrue(d["checks"]["g_respects_scheme_relations"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

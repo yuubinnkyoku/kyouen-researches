@@ -1402,6 +1402,22 @@
    }
   ]
  },
+ "discriminant37_torsion_generator": {
+  "generator": [
+   10,
+   10,
+   10,
+   10,
+   15,
+   14,
+   29,
+   15,
+   18,
+   18
+  ],
+  "order": 37,
+  "rank_drop_mod37": true
+ },
  "e8_invariant_vacuity": {
   "A5_mismatches": 0,
   "E8_undetermined": true,
@@ -12826,10 +12842,56 @@
    ],
    "gate": "REPRING/Sym2_Alt2_all_25_and_chi6_1_20_15",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     10,
+     10,
+     10,
+     10,
+     15,
+     14,
+     29,
+     15,
+     18,
+     18
+    ],
+    [
+     370,
+     370,
+     370,
+     370,
+     555,
+     518,
+     1073,
+     555,
+     666,
+     666
+    ]
+   ],
+   "gate": "TORS37/Hw_equals_37g_primitive",
+   "ok": true
+  },
+  {
+   "detail": [
+    6,
+    7
+   ],
+   "gate": "TORS37/rank_mod37_6_to_7_so_g_not_in_image",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "TORS37/snf_1_6_37_and_g_respects_relations",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 878,
+ "gates_total": 881,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

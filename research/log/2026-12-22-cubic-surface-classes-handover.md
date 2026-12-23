@@ -2172,3 +2172,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート REPRING/* 3 → **878 ゲート / 555 テスト** (0 failed, OK)。
 - 残り: 37 の起源, C12/C13 の理由, torsion W-加群解釈, Hecke 代数, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 24 / 丸 368–370): explicit 37-torsion generator
+
+詳細ログ: `research/log/2026-12-24-explicit-37-torsion-generator.md`。
+
+- K3098: g=[10,10,10,10,15,14,29,15,18,18] primitive; w=[94,79,55,−42,−16,1,0,0,1,0]
+  with H w=37g; rank_F37(H)=6, rank_F37([H|g])=7 ⇒ g∉im(H);
+  SNF [1⁶,37] ⇒ [g] generates Z/37 torsion; g satisfies scheme relations。
+- 新ゲート TORS37/* 3 → **881 ゲート / 558 テスト** (0 failed, OK)。
+- 残り: g の意味/37 の起源, C12/C13, torsion W-加群解釈, Hecke 代数, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

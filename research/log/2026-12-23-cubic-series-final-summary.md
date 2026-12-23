@@ -430,3 +430,14 @@ trace モーメントの文献照合、twist/H¹。
   **既約 tensor product 51対 = 49 tautological + 2 non-trivial (χ6⊗χ10=χ60)**;
   χ6²=1+15+20, Sym²6=1+20, Λ²6=15; Sym²/Λ² 全25計算。
 - 検証: **878 ゲート 0 失敗 / 555 テスト OK**; K3097 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 24 / 丸 368–370): explicit 37-torsion generator
+
+詳細: `research/log/2026-12-24-explicit-37-torsion-generator.md`。
+
+- K3098: g=[10,10,10,10,15,14,29,15,18,18] (primitive); w=[94,79,55,−42,−16,1,0,0,1,0]
+  で **H w=37g**; rank_F37(H)=6, rank_F37([H|g])=7 ⇒ g∉im(H);
+  SNF [1⁶,37] より [g] が coker(H)_tors=Z/37 を生成。g は scheme 関係を満たす。
+- 検証: **881 ゲート 0 失敗 / 558 テスト OK**; K3098 validation エラー 0。
