@@ -416,7 +416,7 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3099](../knowledge/items/K3099-subset-scheme-character-lattice-index2.md) | computation | computed | **subset scheme lattice**: 120 F_{S,k} → rank25, SNF [1²⁴,2] (index2); unique mod2 relation 17 irreps; basic span に入るのは 11 個 (10 k=1 + lines k=2) |
+| [K3100](../knowledge/items/K3100-subset-scheme-character-lattice-index2.md) | computation | computed | **subset scheme lattice**: 120 F_{S,k} → rank25, SNF [1²⁴,2] (index2); unique mod2 relation 17 irreps; basic span に入るのは 11 個 (10 k=1 + lines k=2) |
 
 新ゲート `SSUBLAT/*` (3) → **884 ゲート 0 失敗 / 561 テスト OK**。
 詳細ログ `2026-12-24-subset-scheme-lattice.md`。

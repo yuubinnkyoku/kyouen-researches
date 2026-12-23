@@ -1,5 +1,5 @@
 ---
-id: K3099
+id: K3100
 title: "**120 個の k-subset scheme characters が生成する格子**: 10 自然集合×k=1..12 の F_{S,k} を 25 既約に分解すると **rank 25** (全 25 既約が support に現れる) で **SNF [1²⁴, 2]** → character lattice Z²⁵ の **index 2** 部分格子 (coker torsion Z/2)。rank mod2=24 (nullity1), mod3,5,7=25。唯一の mod2 relation は **R={2,3,4,5,6,7,8,10,11,12,13,14,15,16,17,21,24}** (17 irreps; degrees 6,6,10,15⁴,20²,24²,30²,60²,80,90) で Σ_{i∈R} m_i(F)≡0 mod2 が全 F で成立。**basic 7-dim span に入る F は 120 中 11 個のみ**: k=1 の 10 basic + **lines27 k=2 (= pairs351 = int135+skew216)**。"
 kind: computation
 status: computed

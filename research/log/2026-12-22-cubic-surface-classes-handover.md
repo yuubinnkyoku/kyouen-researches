@@ -2194,7 +2194,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-24-subset-scheme-lattice.md`。
 
-- K3099: 120 F_{S,k} を 25 既約に分解 → rank25, SNF [1²⁴,2] で Z^25 の
+- K3100: 120 F_{S,k} を 25 既約に分解 → rank25, SNF [1²⁴,2] で Z^25 の
   index2 部分格子; rank mod2=24, mod3,5,7=25; 唯一の mod2 relation は 17 irreps;
   basic 7-dim span に入る F は 120 中 11 個のみ (10 k=1 + lines27 k=2 = pairs351)。
 - 新ゲート SSUBLAT/* 3 → **884 ゲート / 561 テスト** (0 failed, OK)。

@@ -1,9 +1,9 @@
 # 120 個の k-subset scheme characters が生成する格子 (新ゴール round 25 / 丸 370–372, 2026-12-24)
 
 round 25 は K3094 の 120 個の k-subset scheme characters を全 25 既約に分解し、
-それらが Z^25 character lattice の **index 2 部分格子** を張ることを見つけた (K3099)。
+それらが Z^25 character lattice の **index 2 部分格子** を張ることを見つけた (K3100)。
 
-## K3099: subset scheme lattice (subset_scheme_lattice.py)
+## K3100: subset scheme lattice (subset_scheme_lattice.py)
 
 - 10 schemes × k=1..12 = **120 個の F_{S,k}** を 25 既約に分解; 25×120 行列。
 - **rank = 25**; support union = **全 25 既約**。
@@ -25,10 +25,13 @@ round 25 は K3094 の 120 個の k-subset scheme characters を全 25 既約に
 ## 検証・数値
 
 - **884 ゲート 0 失敗** (前回 881 + SSUBLAT 3)、**561 テスト OK** (前回 558 + 3)。
-- K3099 validation エラー 0。
-- 新規 K: **K3099**。
+- K3100 validation エラー 0。
+- 新規 K: **K3100**。
 - 新規 script: `subset_scheme_lattice.py`;
   出力: `output/subset_scheme_lattice.{json,log}`, `output/run_round25_checks.log`。
+- 注: 当初 K3099 として commit/push したが、他レーンが
+  `K3099-twin-quadratic-characterization.md` を追加したため、統合時に
+  **K3100 へ再採番** (自分のファイル・参照のみ更新; 他レーンの K3099 は変更せず)。
 - opencode deepseek/muse は free usage limit 継続。
 
 ## 残る問い・次の方向
@@ -43,4 +46,4 @@ round 25 は K3094 の 120 個の k-subset scheme characters を全 25 既約に
 
 - `subset_scheme_lattice.py`
 - `output/subset_scheme_lattice.{json,log}`, `output/run_round25_checks.log`
-- K: `research/knowledge/items/K3099-subset-scheme-character-lattice-index2.md`
+- K: `research/knowledge/items/K3100-subset-scheme-character-lattice-index2.md`
