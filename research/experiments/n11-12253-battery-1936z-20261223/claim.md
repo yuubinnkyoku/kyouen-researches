@@ -30,3 +30,20 @@ claim (1936z): class-12253 battery - u62-band viable_rank 166 =
   triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+closure (2201z, continuing the 1936z lineage): STOP_AT_WIN terminal
+8/62 - WIN child 414415 (dual-service 12253+12549, first WIN witness
+for BOTH classes; gate pp1-4 INDET @15M -> b1-b4 WIN node-exact
+16274939 @30M, third A/B pair-identical WIN 19193240 clean, legal
+88), 7 LOSS(2) (168531 6536-kit reuse, 274282 9496-kit reuse with
+third escalated A30/B30 @30M, 350133/339266/240251/132557/414350
+clean @15M); costchild-verdict 8 rows 0 mismatches; fixed audit
+7 PASS + WIN-flags only (8910 convention); k18cal START (stake
+21:28:53Z + resume 22:07:05Z) and END (22:45:08Z) all pins matched;
+in-flight 414350 ran to completion after STOP_FIRST_WIN (in
+closure). The 1936z session died in an env reset right after the
+stake (no completions); the 2201z session detected the orphan,
+rebuilt the kit from main (24 files blob sha1 byte-exact), and
+re-measured the lost in-flight pair 350133/414415 cold - 414415
+turned out to be the WIN witness. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch.

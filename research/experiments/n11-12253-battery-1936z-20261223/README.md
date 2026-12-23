@@ -87,3 +87,51 @@ publication, adoption-pending scratch.
   convention) -> closure docs (11689/12225 closure template).
 - Epistemic state: 11x11 empty board UNKNOWN, verdicts NOT consumed,
   all rows adoption-pending scratch.
+
+## Closure (2201z, continuing the 1936z lineage; STOP_AT_WIN terminal 8/62)
+
+- Terminal state: STOP_FIRST_WIN fired on 414415 at 22:39:18Z
+  (published in ck4). Runner r2 stopped launching after the
+  already-in-flight worker; 414350 ran to completion (done
+  22:42:17Z, published in ck5) -> it is in the closure. No env
+  reset during the measurement run; nothing lost.
+- Session history: the 1936z session staked this battery
+  (99af8466bd) and started runner r1 at 21:29:46Z, then died in
+  an env reset with zero completions. The 2201z session detected
+  the orphan (~30 min silence vs the 5-10 min per-key cadence),
+  claimed the resume (eaa8514f), rebuilt the kit from main
+  (24 kit files, git blob sha1 24/24 byte-exact, MANIFEST 12/12),
+  re-ran k18cal START (22:07:05Z, pins identical), fixed audit
+  2/2, and started runner r2 at 22:07:15Z. The lost in-flight
+  pair 350133/414415 was re-measured cold; 414415 became the WIN
+  witness.
+- Done set: 8/62 keys. WIN child 414415 (dual-service 12253+12549,
+  first WIN witness for BOTH classes): gate pp1-pp4 INDET @15M
+  (nodes at cap) -> 30M battery b1-b4 WIN node-exact 16,274,939
+  @30M, third A/B pair-identical WIN 19,193,240 clean, legal 88,
+  done 22:39:18Z. 7 LOSS(2) keys, all gate 4/4 node-exact and
+  third A/B pair-identical clean: 168531 (pre-measured reuse,
+  6536 kit, gate 8,006,748 / third 9,342,615, legal 106), 274282
+  (pre-measured reuse, 9496 kit, gate 13,226,823 / third escalated
+  A30/B30 @30M pair-identical 16,083,602, legal 108), 350133
+  (dual-service 12253+14791, gate 5,120,219 / third 6,029,228,
+  legal 108, done 22:12:51Z), 339266 (dual-service 9809+12253,
+  gate 8,510,887 / third 10,063,484, legal 104, done 22:22:13Z),
+  240251 (dual-service 6860+12253, gate 9,045,941 / third
+  10,802,440, legal 106, done 22:32:36Z), 132557 (dual-service
+  3717+12253, gate 6,374,197 / third 7,508,640, legal 104, done
+  22:39:39Z), 414350 (gate 5,817,452 / third 6,861,248, legal
+  101, done 22:42:17Z).
+- Merged raws: 36 gate rows / 18 third rows in published priority
+  order (raw-gate-passes.txt / raw-third.txt).
+- costchild-verdict-12253.csv: 8 rows, 0 gate==third verdict or
+  pair mismatches (274282 recorded with third_cap=30000000 per
+  the escalation convention).
+- Fixed audit: 7 PASS + 414415 WIN-flags only (WIN-gate-row;
+  WIN-third-row - the 8910 closure convention; every structural
+  invariant passes).
+- k18cal END PASS 22:45:08Z (START 21:28:53Z stake, 22:07:05Z
+  resume; every bracket gate 2,794,769 node-exact and third
+  3,206,199 / ttOv 66,792).
+- Epistemic state: 11x11 empty board UNKNOWN (unchanged);
+  verdicts NOT consumed; all rows adoption-pending scratch.
