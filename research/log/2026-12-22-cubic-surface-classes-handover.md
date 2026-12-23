@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (720 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (408 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (724 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (410 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1263,3 +1263,17 @@ uv run --locked python -m unittest test_sixer   # テスト (408 個, ~35 秒)
   - d=360: 1 類 (C1:36, g³⁶⁰=1), closure 18, 1..18
 - **24 gcd 型すべて実現**。新ゲート GCDTYPES/* 2 → **718 ゲート / 408 テスト**。K3004 追加。
 - 残る問い: bounds 改善、他クラスの Aut、twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 56): Frobenius 分割の細分順序 = 360 の約数束 (K3005)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-refinement-poset.md`。
+
+- 24 個の gcd(d,360) 型分割 P_d (36 F2 軌道を行き先クラスで分割) について
+  **P_d が P_e を細分する ⇔ d | e** (576 ペア全数確認, 不一致 0)。
+- poset は 360 = 2³·3²·5 の約数束に同型: 階数 Ω(d)、階層 1,3,5,6,5,3,1、
+  **被覆 46 本** (比 2,3,5)、最細 d=1 (18 ブロック)、最粗 d=360 (1 ブロック)。
+- 新ゲート REFINEMENT/* 2 → **722 ゲート / 410 テスト**。K3005 追加。
+- 残る問い: 他クラスの Aut、twist/descent、bounds 改善。

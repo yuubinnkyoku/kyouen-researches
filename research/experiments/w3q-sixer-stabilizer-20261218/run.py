@@ -6820,6 +6820,63 @@ def gate_verify_gcd_missing_types():
     return {"n_fields": 5, "n_checks": 5, "verdict": "agree"}
 
 
+def gate_tower_refinement_poset():
+    """Refinement poset of the 24 Frobenius partitions = divisor lattice of 360 (K3005)."""
+    import json
+    with open(os.path.join(OUT, "tower_refinement_poset.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    bc = d["block_count_by_d"]
+    gate("REFINEMENT/refinement_equals_divisibility_partial_order_360_lattice",
+         d["n_types"] == 24 and len(d["divisors_of_360"]) == 24
+         and ch["refinement_equals_divisibility_all_576_pairs"] is True
+         and ch["reflexive"] is True and ch["antisymmetric"] is True
+         and ch["transitive"] is True
+         and ch["rank_by_longest_chain_equals_omega"] is True
+         and ch["level_sizes_1_3_5_6_5_3_1"] is True
+         and d["level_sizes"] == [1, 3, 5, 6, 5, 3, 1],
+         [d["n_types"], d["level_sizes"]])
+    gate("REFINEMENT/46_covers_prime_ratio_and_ends_18_1",
+         ch["46_covers"] is True and d["n_covers"] == 46
+         and ch["covers_all_prime_ratio_2_3_5"] is True
+         and ch["strictly_coarser_above"] is True
+         and ch["unique_finest_d1_18_blocks"] is True
+         and ch["unique_coarsest_d360_1_block"] is True
+         and bc["1"] == 18 and bc["360"] == 1
+         and bc["2"] == 10 and bc["3"] == 12 and bc["6"] == 6
+         and bc["90"] == 4 and bc["72"] == 2 and bc["120"] == 2
+         and bc["180"] == 2,
+         [d["n_covers"], bc["1"], bc["360"]])
+    return {"n_types": 24, "n_covers": 46,
+            "level_sizes": d["level_sizes"]}
+
+
+def gate_verify_tower_refinement_poset():
+    """Independent verification of the refinement poset (verify_tower_refinement_poset.json)."""
+    import json
+    with open(os.path.join(OUT, "verify_tower_refinement_poset.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    cmp = d["K3005_comparison"]
+    gate("VERIFYREFINEMENT/agrees_all_49_checks_pass",
+         d["all_checks_pass"] is True and "agrees" in d["verdict"]
+         and isinstance(ch, dict) and len(ch) == 49
+         and all(v is True for v in ch.values())
+         and cmp["K3005_output_matches_recomputation"] is True
+         and cmp["K3005_checks_all_true"] is True
+         and cmp["differences"] == [],
+         [len(ch), d["verdict"]])
+    gate("VERIFYREFINEMENT/576_pairs_180_refinement_46_covers_independent",
+         d["n_divisors"] == 24 and d["n_distinct_partitions"] == 24
+         and d["n_divisibility_pairs"] == 180 and d["n_refinement_pairs"] == 180
+         and d["n_strict_comparable_pairs"] == 156
+         and d["n_covers"] == 46
+         and d["level_sizes"] == [1, 3, 5, 6, 5, 3, 1],
+         [d["n_refinement_pairs"], d["n_covers"], d["n_strict_comparable_pairs"]])
+    return {"n_checks": 49, "n_covers": 46, "n_pairs": 180}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7503,6 +7560,8 @@ def main():
     verifytowerperiodicity_out = gate_verify_tower_periodicity()
     gcd_missing_out = gate_gcd_missing_types()
     verifymissingtypes_out = gate_verify_gcd_missing_types()
+    refinement_poset_out = gate_tower_refinement_poset()
+    verifyrefinement_out = gate_verify_tower_refinement_poset()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -7733,6 +7792,8 @@ def main():
         "verify_tower_periodicity": verifytowerperiodicity_out,
         "gcd_missing_types": gcd_missing_out,
         "verify_gcd_missing_types": verifymissingtypes_out,
+        "tower_refinement_poset": refinement_poset_out,
+        "verify_tower_refinement_poset": verifyrefinement_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

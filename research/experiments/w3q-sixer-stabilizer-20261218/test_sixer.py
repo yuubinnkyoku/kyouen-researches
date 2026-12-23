@@ -4192,6 +4192,35 @@ class GcdMissingTypesTests(unittest.TestCase):
         self.assertEqual(fs[360]["n_27_line_orbits"], 36)
 
 
+class RefinementPosetTests(unittest.TestCase):
+    """Refinement poset of the 24 Frobenius partitions = divisor lattice of 360 (K3005)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "tower_refinement_poset.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_lattice(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n_types"], 24)
+        self.assertEqual(d["level_sizes"], [1, 3, 5, 6, 5, 3, 1])
+        self.assertEqual(d["n_covers"], 46)
+        self.assertEqual(len(d["refinement_matrix"]), 24)
+
+    def test_blocks(self):
+        d = self.d
+        bc = d["block_count_by_d"]
+        self.assertEqual(bc["1"], 18)
+        self.assertEqual(bc["2"], 10)
+        self.assertEqual(bc["3"], 12)
+        self.assertEqual(bc["6"], 6)
+        self.assertEqual(bc["90"], 4)
+        self.assertEqual(bc["360"], 1)
+        self.assertEqual(d["rank_by_d"]["360"], 6)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
