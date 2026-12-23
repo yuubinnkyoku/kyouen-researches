@@ -1877,3 +1877,20 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - opencode deepseek/muse は round5 も free usage limit; DSH subagent で検証。
 - 残り: K3070 の独立再計算, E7/E8, Gassmann/分離能の理論, odd q, 高次モーメント,
   twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 6 / 丸 328–330): q=3 直接幾何検証と K3070 独立検証
+
+詳細ログ: `research/log/2026-12-24-oddq-direct-check-and-stats10-verification.md`。
+
+- K3072 (当初 K3071 → 他レーンと衝突し再採番): F3 witnesses 4 例
+  (C4,C9,C5,C10) で N3,N9,N27,N81 を直接再計算 (N_d=3^{2d}+1+3^d t_d; trace_word 一致);
+  F3 有理直線数 3,0,1,0 = π27(C)=1+χ6+χ20; F9 有理直線数 3,0,7,0 = π27(C²)。
+  odd characteristic での zeta/L 予言の直接確認。
+- **DSH stats10-verifier**: K3070 を 65/65 checks で独立確認; 有限 q でも全 55
+  共分散・相関が正 (min cov 5/16 q=2 ds–tri; min corr ≈0.218404 q=3 tri–sixers)。
+- 新ゲート ODDQ/* 3 → **826 ゲート / 503 テスト** (0 failed, OK)。
+- 残り: K3072 独立検証・他 18 F3 クラス・45 接平面/72 sixers 直接カウント,
+  E7/E8, Gassmann/分離能, 高次モーメント/base-change 相関, zeta pullback。

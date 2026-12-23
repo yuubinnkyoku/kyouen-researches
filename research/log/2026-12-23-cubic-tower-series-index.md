@@ -185,3 +185,17 @@ round4 は opencode free 枠の deepseek/muse が "Free usage limit reached" で
 - F4/G2 独立検証 (DSH f4-g2-checker): F4 17/18/12 confirmed; **G2 line rootct 5→3 訂正** (K3066)。
 - opencode deepseek/muse は round5 も free usage limit; DSH subagent が検証。
 詳細ログ `2026-12-24-cubic-config-stats10-and-verifications.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 6 / 丸 328–330): q=3 直接幾何検証と K3070 独立検証
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3072](../knowledge/items/K3072-oddq-direct-zeta-line-check.md) | computation | computed | **q=3 の直接幾何検証**: F3 witnesses 4 例 (C4,C9,C5,C10) で N3,N9,N27,N81 が trace_word と一致; F3/F9 有理直線数が π27(C^d) と一致 |
+
+新ゲート `ODDQ/*` (3) → **826 ゲート 0 失敗 / 503 テスト OK**。
+- DSH stats10-verifier: K3070 を 65/65 checks で独立確認; 有限 q でも全 55 共分散・相関が正
+  (min cov 5/16 at q=2 ds–tri; min corr ≈0.218404 at q=3 tri–sixers)。
+- K3071 は他レーンが取得 → 本項目は K3072 に再採番。
+詳細ログ `2026-12-24-oddq-direct-check-and-stats10-verification.md`。

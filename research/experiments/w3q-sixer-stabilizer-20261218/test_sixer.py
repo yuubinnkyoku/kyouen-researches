@@ -5432,6 +5432,54 @@ class ConfigStats10Tests(unittest.TestCase):
         self.assertTrue(d["checks"]["uniform_q2_means_known"])
 
 
+class OddqZetaCheckTests(unittest.TestCase):
+    """Direct q=3 geometric check of zeta/L-polynomial predictions (K3071)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "oddq_zeta_check.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+        with open(os.path.join(HERE, "output", "f9_lines_oddq.json"),
+                  encoding="utf-8") as fh:
+            cls.f9 = json.load(fh)
+
+    def test_point_counts_match_trace_word(self):
+        ws = {w["class"]: w for w in self.d["witnesses"]}
+        self.assertTrue(all(self.d["checks"].values()))
+        self.assertEqual(set(ws), {"C4", "C9", "C5", "C10"})
+        self.assertEqual(
+            [(ws[c]["N3"], ws[c]["N9"], ws[c]["N27"], ws[c]["N81"])
+             for c in ("C4", "C9", "C5", "C10")],
+            [(19, 73, 811, 7129), (13, 91, 919, 6643),
+             (13, 109, 757, 7129), (7, 91, 703, 6643)])
+        self.assertEqual(ws["C4"]["t_d_direct"], [3, -1, 3, 7])
+        self.assertEqual(ws["C9"]["t_d_direct"], [1, 1, 7, 1])
+        self.assertEqual(ws["C5"]["t_d_direct"], [1, 3, 1, 7])
+        self.assertEqual(ws["C10"]["t_d_direct"], [-1, 1, -1, 1])
+        self.assertTrue(all(w["t_d_match"] for w in self.d["witnesses"]))
+
+    def test_line_counts(self):
+        ws = {w["class"]: w for w in self.d["witnesses"]}
+        f9s = {w["class"]: w for w in self.f9["witnesses"]}
+        order = ("C4", "C9", "C5", "C10")
+        self.assertEqual([ws[c]["lines_F3_direct"] for c in order],
+                         [3, 0, 1, 0])
+        self.assertEqual([f9s[c]["lines_F9_direct"] for c in order],
+                         [3, 0, 7, 0])
+        self.assertTrue(all(ws[c]["lines_F3_match"] for c in order))
+        self.assertTrue(all(f9s[c]["match"] for c in order))
+        self.assertTrue(self.f9["checks"]["all_F9_line_counts_match"])
+
+    def test_stored_counts(self):
+        self.assertTrue(all(w["stored_counts_match"]
+                            for w in self.d["witnesses"]))
+        self.assertEqual({w["class"]: w["stored_f9_lines"]
+                          for w in self.d["witnesses"]}["C5"], 7)
+        self.assertTrue(all(w["stored_f9_lines_match"]
+                            for w in self.d["witnesses"]))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

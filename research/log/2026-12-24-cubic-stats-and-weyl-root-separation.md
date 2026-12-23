@@ -78,9 +78,9 @@ muse が指摘 (canon 欠陥) → 丸 318 で signed と line を別実装で再
 - **E6 の位置づけ**: signed rootct は charpoly を refine する一般傾向の上で 25/25
   分離; sixers≅72 signed roots (K3064) なので sixer zeta の分離 (K3062) と整合。
   「signed rootct が分離するのは E6 だけ」ではない (A4,A5,D5 も)。
-- **追加群 (muse 計算; lead 未再実行)**: F4: 25 類, charpoly 17, signed rootct 18,
+- **追加群 (muse 計算; DSH f4-g2-checker が独立検証)**: F4: 25 類, charpoly 17, signed rootct 18,
   line 12 (signed strict refine; 18<25 で分離せず)。G2: 6 類, charpoly 5,
-  signed 5, line 5 (2 reflection 類が衝突)。
+  signed 5, line 3 (muse 当初 5; f4-g2-checker が訂正; 2 reflection 類が衝突)。
 - 検証: 位数・類数・root 数・和=群位数; 既知類数と一致; muse の corrected table と
   8 群全一致; deepseek の独立再検証完了 (下記 追記)。
 
@@ -133,7 +133,7 @@ muse が指摘 (canon 欠陥) → 丸 318 で signed と line を別実装で再
   - K3065: Das 係数 a_j の ±既約キャラクタ分解、平均の orthogonality 導出、
     stack/form 平均 vs 一様-over-iso 平均 (q=2: 16/9,13/9,9/4,11/6)、文献 status。
   - K3066: 旧 script の canon 欠陥 (signed ではなく root-line を計算) を指摘。
-    corrected table (signed vs line)、F4 (25/17/18/12)・G2 (6/5/5/5)、
+    corrected table (signed vs line)、F4 (25/17/18/12)・G2 (6/5/5/3; line は muse 5→f4-g2-checker 訂正)、
     Carter Lemma 27 の解釈。
 - 丸 320 で E6 flag を修正し、deepseek/muse の成果を repo に統合。
   最終: **817 ゲート 0 失敗 / 494 テスト OK**; K3065–K3066 validation エラー 0。

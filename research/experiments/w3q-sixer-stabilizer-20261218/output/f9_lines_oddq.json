@@ -1,0 +1,40 @@
+{
+ "checks": {
+  "all_F9_line_counts_match": true
+ },
+ "title": "Direct F9-rational line counts for F3 witnesses",
+ "witnesses": [
+  {
+   "class": "C4",
+   "lines_F9_direct": 3,
+   "lines_F9_pred_from_cycle": 3,
+   "match": true,
+   "stored_f9_lines": null,
+   "witness": "f3_witness.json"
+  },
+  {
+   "class": "C9",
+   "lines_F9_direct": 0,
+   "lines_F9_pred_from_cycle": 0,
+   "match": true,
+   "stored_f9_lines": null,
+   "witness": "f3_witness_3_3.json"
+  },
+  {
+   "class": "C5",
+   "lines_F9_direct": 7,
+   "lines_F9_pred_from_cycle": 7,
+   "match": true,
+   "stored_f9_lines": 7,
+   "witness": "f3_witness_4_2.json"
+  },
+  {
+   "class": "C10",
+   "lines_F9_direct": 0,
+   "lines_F9_pred_from_cycle": 0,
+   "match": true,
+   "stored_f9_lines": null,
+   "witness": "f3_witness_6_4_3.json"
+  }
+ ]
+}

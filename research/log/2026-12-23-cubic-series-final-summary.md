@@ -174,3 +174,19 @@ trace モーメントの文献照合、twist/H¹。
   **G2 line rootct は 5→3 に訂正** (muse の誤り; K3066 修正済み)。
 - 検証: **823 ゲート 0 失敗 / 500 テスト OK**; K3066/K3069/K3070 validation エラー 0。
 - opencode deepseek/muse は round 5 も free usage limit; DSH subagent が検証を担当。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 6 / 丸 328–330): q=3 直接幾何検証と K3070 独立検証
+
+詳細: `research/log/2026-12-24-oddq-direct-check-and-stats10-verification.md`。
+
+- K3072: F3 上 explicit smooth 立方曲面 4 例 (classes C4,C9,C5,C10) で
+  N_3,N_9,N_27,N_81 を直接再計算し t_d=tr(g^d|NS) と一致; F3 有理直線数
+  (3,0,1,0) が π27(C)=1+χ6+χ20 と一致; F9 有理直線数 (3,0,7,0) が π27(C²) と一致。
+  odd characteristic での zeta/L 予言の具体曲面上の直接確認。
+  (K3071 は他レーンが取得 → 本項目は K3072 に再採番。)
+- DSH stats10-verifier: K3070 を 65/65 checks で独立確認 (24 q・q=2 orbit・Haar 55 対)。
+  **追加**: 有限 q でも全 55 共分散 >0・全相関 >0 (min cov 5/16 at q=2 ds–tri;
+  min corr ≈0.218404 at q=3 tri–sixers)。
+- 検証: **826 ゲート 0 失敗 / 503 テスト OK**; K3070/K3072 validation エラー 0。

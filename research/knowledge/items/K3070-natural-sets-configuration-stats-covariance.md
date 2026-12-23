@@ -31,13 +31,22 @@ artifacts:
   note: "10 集合の mean/second/trace_cross、55 対の cross moment、covariance (u^0..u^8)、Haar 共分散・相関、q=2 uniform mean を Fraction で計算"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/config_stats_10sets.json
   role: data
-  note: "single 10, cross_moments 55, covariance_pairs 55, haar_covariance, haar_correlation, uniform_over_iso_class_means_q2, checks 9 all True"
+  note: "single 10, cross_moments 55, covariance_pairs 55, haar_covariance, haar_correlation, uniform_over_iso_class_means_q2, checks 10 keys (8 bool all True + 2 numeric)"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/config_stats_10sets.log
   role: log
   note: "実行ログ: means, Haar correlation matrix, mismatches 0, checks"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
   role: verifier
-  note: "CFGSTAT10/* ゲート (追加予定)"
+  note: "CFGSTAT10/* 3 ゲート (実装済み)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_stats10_verify_report.md
+  role: verifier
+  note: "DSH subagent stats10-verifier の独立検証: 65/65 checks pass; 24 q direct (3360+3360 eval), q=2 orbit, Haar 55 対, 有限 q 共分散全正 (min 5/16 at q=2 ds–tri), min finite-q corr ≈0.218404 at q=3 tri–sixers"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_stats10_verify_results.json
+  role: verifier
+  note: "stats10-verifier の独立再計算結果 (checks 65, failures [], mismatches [])"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/verify_stats10.py
+  role: verifier
+  note: "stats10-verifier の独立 script 44KB"
 ---
 
 ## 設定
@@ -113,15 +122,20 @@ JSON が正本)。
 
 - ゲート `CFGSTAT10/*` (run.py)、テスト `ConfigStats10Tests`。
 - 全 55 対の cross moment 係数式・q=2 orbit 重み・Haar 相関符号・同変同型相関 1 を check。
-- opencode 無料枠は round 5 時点で deepseek/muse とも usage limit; 本項目は
-  lead 計算 + script 内自己チェック (24 q 直接評価、q=2 orbit 重み、Haar 相関の
-  同変同型相関 1)。入力の π_S (cycle type) は DSH subagent census-verifier が
-  K3069 で独立確認済み。K3070 のモーメント自体の独立再計算は未実施 (次回課題)。
+- opencode 無料枠は round 5–6 時点で deepseek/muse とも usage limit;
+  **K3070 の独立再計算は DSH subagent stats10-verifier が完了**
+  (`output/subagent_stats10_verify_report.md`; `verify_stats10.py`):
+  65/65 checks pass、24 q の 3,360 直接評価 × 2 (再計算多項式 / JSON 多項式) 0 mismatch、
+  q=2 の 36 orbit 重み全対 0 mismatch、Haar 55 対、K3070 の全表・抜粋・q=2 平均一致。
+  **追加知見**: 有限 q でも全 55 共分散が全 24 q で >0 (min 5/16 at q=2, ds–tri);
+  finite-q 相関も全て正で、最小は q=3 の tri–sixers で corr≈0.218404
+  (q=2 では min≈0.219318)。入力 π_S は DSH census-verifier が K3069 で確認済み。
 
 ## 限界
 
 - P_C(q) は Das 公式 (field_spectrum) 前提; q=2 は f2 census と整合。
 - 形重み (stack) 平均であり、同型類一様平均ではない (上記 q=2 比較)。
 - 2 次・cross まで; 3 次以上は未計算。高次は平均が q⁻⁴ を持つため分母が高次になる。
-- 「全相関正」は Haar 極限の主張; 有限 q での相関符号は別途 (stack q=2 でも
-  正と思われるが未検証; JSON cross moments から計算可能)。
+- 「全相関正」は Haar 極限の主張だったが、stats10-verifier が **有限 q (24 q) でも
+  全 55 共分散 >0・全相関 >0** を確認 (min cov 5/16 at q=2 ds–tri;
+  min corr ≈0.218404 at q=3 tri–sixers)。

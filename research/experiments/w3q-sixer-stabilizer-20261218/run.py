@@ -8158,6 +8158,56 @@ def gate_config_stats_10sets():
     return {"schemes": 10, "cross_pairs": 55, "min_haar_corr": 0.35355339059327373}
 
 
+def gate_oddq_zeta_check():
+    """Direct q=3 geometric check of zeta/L-polynomial predictions (K3071)."""
+    import json
+    with open(os.path.join(OUT, "oddq_zeta_check.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    with open(os.path.join(OUT, "f9_lines_oddq.json"), encoding="utf-8") as fh:
+        f9 = json.load(fh)
+    ws = {w["class"]: w for w in d["witnesses"]}
+    f9s = {w["class"]: w for w in f9["witnesses"]}
+    gate("ODDQ/4_witnesses_N3_N9_N27_N81_match_trace_word",
+         all(d["checks"].values())
+         and set(ws) == {"C4", "C9", "C5", "C10"}
+         and [(ws[c]["N3"], ws[c]["N9"], ws[c]["N27"], ws[c]["N81"])
+              for c in ("C4", "C9", "C5", "C10")]
+             == [(19, 73, 811, 7129), (13, 91, 919, 6643),
+                 (13, 109, 757, 7129), (7, 91, 703, 6643)]
+         and ws["C4"]["t_d_direct"] == [3, -1, 3, 7]
+         and ws["C9"]["t_d_direct"] == [1, 1, 7, 1]
+         and ws["C5"]["t_d_direct"] == [1, 3, 1, 7]
+         and ws["C10"]["t_d_direct"] == [-1, 1, -1, 1]
+         and all(w["t_d_match"] for w in d["witnesses"])
+         and all(w["smooth_direct"] for w in d["witnesses"]),
+         [[ws[c]["t_d_direct"] for c in ("C4", "C9", "C5", "C10")]])
+    gate("ODDQ/F3_and_F9_rational_line_counts_match_pi27",
+         [ws[c]["lines_F3_direct"] for c in ("C4", "C9", "C5", "C10")]
+         == [3, 0, 1, 0]
+         and all(ws[c]["lines_F3_match"] for c in ("C4", "C9", "C5", "C10"))
+         and [f9s[c]["lines_F9_direct"] for c in ("C4", "C9", "C5", "C10")]
+         == [3, 0, 7, 0]
+         and all(f9s[c]["match"] for c in ("C4", "C9", "C5", "C10"))
+         and f9["checks"]["all_F9_line_counts_match"]
+         and ws["C5"]["stored_f9_lines"] == 7
+         and ws["C5"]["stored_f9_lines_match"],
+         [[ws[c]["lines_F3_direct"] for c in ("C4", "C9", "C5", "C10")],
+          [f9s[c]["lines_F9_direct"] for c in ("C4", "C9", "C5", "C10")]])
+    gate("ODDQ/stored_counts_and_ALL_checks_true",
+         all(w["stored_counts_match"] for w in d["witnesses"])
+         and all(w["stored_f9_lines_match"] for w in d["witnesses"])
+         and d["checks"] == {
+             "all_F3_line_counts_match": True,
+             "all_point_counts_match_trace_word": True,
+             "all_smooth": True,
+             "all_stored_counts_match": True,
+             "all_stored_f9_lines_match": True}
+         and f9["checks"] == {"all_F9_line_counts_match": True},
+         d["checks"])
+    return {"witnesses": 4, "classes": ["C4", "C9", "C5", "C10"],
+            "F3_lines": [3, 0, 1, 0], "F9_lines": [3, 0, 7, 0]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8888,6 +8938,7 @@ def main():
     weyl_root_separation_out = gate_weyl_root_separation()
     we6_set_census_out = gate_we6_set_census()
     config_stats_10sets_out = gate_config_stats_10sets()
+    oddq_zeta_check_out = gate_oddq_zeta_check()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9165,6 +9216,7 @@ def main():
         "weyl_root_separation": weyl_root_separation_out,
         "we6_set_census": we6_set_census_out,
         "config_stats_10sets": config_stats_10sets_out,
+        "oddq_zeta_check": oddq_zeta_check_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
