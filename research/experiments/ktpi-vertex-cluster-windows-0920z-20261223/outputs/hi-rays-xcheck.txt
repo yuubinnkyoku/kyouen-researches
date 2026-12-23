@@ -1,0 +1,18 @@
+== X: 0952z hi-rays (29 records) vs 0920z exact closed forms ==
+checked=28 fam_winners=20 (rung_id=28 closed_form=28) diag_winners=8 (subsumption_tie=28) verdict_ok=28 nofam/out_of_range=1
+  NOFAM k=544 t=173 sf=0.2492 n=0
+winner-type distribution: E_n=3, F_n=3, G_n=2, H_n=3, Hp_n=4, I_n=2, J_n=3, diag=8, out_of_range(<1/4)=1
+band 0 crossover brackets (adjacent rays, different winner types):
+  diag|F_n in (0.29173, 0.29434)  [t=1140 k=3582 | t=243 k=764]
+  F_n|E_n in (0.33145, 0.33470)  [t=977 k=3070 | t=87 k=274]
+  E_n|diag in (0.35360, 0.42889)  [t=1012 k=3180 | t=1131 k=3554]
+  diag|G_n in (0.42889, 0.43142)  [t=1131 k=3554 | t=234 k=736]
+  G_n|J_n in (0.49962, 0.50008)  [t=1017 k=3196 | t=120 k=378]
+  J_n|H_n in (0.56911, 0.64627)  [t=27 k=86 | t=125 k=394]
+  H_n|Hp_n in (0.66474, 0.66681)  [t=153 k=482 | t=379 k=1192]
+  Hp_n|diag in (0.70727, 0.74883)  [t=668 k=2100 | t=67 k=212]
+  diag|I_n in (0.82267, 0.82453)  [t=1076 k=3382 | t=179 k=564]
+band 1 crossover brackets (adjacent rays, different winner types):
+  diag|F_n in (0.29173, 0.29434)  [t=1140 k=3584 | t=243 k=766]
+  F_n|diag in (0.29434, 0.82267)  [t=243 k=766 | t=1076 k=3384]
+  diag|I_n in (0.82267, 0.82453)  [t=1076 k=3384 | t=179 k=566]
