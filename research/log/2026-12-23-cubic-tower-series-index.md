@@ -1,8 +1,8 @@
-# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3026)
+# 立方曲面 64 体タワー / Frobenius gcd 構造シリーズ 索引 (K2977–K3037)
 
-round 36〜80 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」,
+round 36〜91 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2^64 他)」,
 「Frobenius クラス写像の gcd(d,360) 型構造」「Weyl 群の rationality」「twist 数」
-「W(E6) の trace のキャラクタ理論 (χ₆, χ₂₀, sixers)」の K 項目索引。
+「W(E6) の trace のキャラクタ理論 → 完全既約キャラクタ表の再構成」の K 項目索引。
 詳細は各 K 項目と対応する `research/log/2026-12-22-cubic-*.md` を参照。
 
 ## K 項目一覧 (kind / status / title)
@@ -59,6 +59,17 @@ round 36〜80 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2
 | [K3024](../knowledge/items/K3024-trace-power-gram-matrix.md) | computation | computed | **χ_k(g)=χ_refl(g^k) (k=1..4) の Gram 行列**: ⟨χ_i,χ_j⟩ = [[1,0,0,1],[0,3,1,2],[0,1,4,0],[1,2,0,8]]、⟨χ_i,1⟩ = [0, |
 | [K3025](../knowledge/items/K3025-line-perm-character-decomposition.md) | verification | verified | **27 直線置換キャラクタの分解**: π(C)=cycle_type_27 の 1-サイクル数 (固定直線数) とすると **π = 1 + χ₆ + χ₂₀** (multiplicity-free)。⟨π,1⟩= |
 | [K3026](../knowledge/items/K3026-sixers-permutation-character.md) | verification | verified | **sixers_fixed は degree 72 の推移置換キャラクタ**: f(C)=sixers_fixed (C1 で 72, 非負整数) は ⟨f,1⟩=1 (transitive), **‖f‖²=5**  |
+| [K3027](../knowledge/items/K3027-aut-order-census.md) | computation | computed | **Aut_F2 位数分布 (36 F2 同型類)**: 位数 → 軌道数: {1:9, 2:10, 4:4, 5:1, 6:2, 12:2, 16:1, 18:2, 24:2, 48:2, 720:1}; F2 形数  |
+| [K3028](../knowledge/items/K3028-class-function-inner-product-table.md) | computation | computed | **既知 W(E6) クラス関数の内積表 (9×9)**: 1, t, χ₆, π, χ₂₀, f(sixers_fixed), χ₂, χ₃, χ₄ の Gram 行列は全整数・対称: 行 χ₂₀ = [0,0,0,1 |
+| [K3029](../knowledge/items/K3029-chi-k-virtual-correction.md) | verification | verified | **訂正 (K3023 の χ_k 解釈)**: χ_k(g)=χ_refl(g^k) (k≥2) は一般に **virtual クラス関数 (Adams operation ψ^k χ)** であり実際のキャラクタでは |
+| [K3030](../knowledge/items/K3030-chi2-virtual-decomposition-psi15.md) | computation | computed | **χ₂ の virtual 分解**: χ₂ = 1 + χ₂₀ − ψ₁₅。ここで **ψ₁₅ := 1 + χ₂₀ − χ₂ は degree 15 の既約キャラクタ** (norm 1, 整数値, ψ₁₅(1)= |
+| [K3031](../knowledge/items/K3031-ktpi-odd-dip-exact-windows.md) | computation | computed | ktpi 奇数k dip窓の厳密恒等式 (T1-T6) + 偶数k勝者構造の完成 (ZS補題・D_n・S窓) + b_n bracket 270x細粒化 [PROVED core identities / COMPUTE |
+| [K3032](../knowledge/items/K3032-norm1-full-search.md) | computation | computed | **13 関数 span の {-1,0,1} 全探索**: 3^13 = 1,594,323 通りの整数結合を網羅 (meet-in-the-middle) → norm 1 のヒット **38 個**、distinc |
+| [K3033](../knowledge/items/K3033-involution-degree-constraint.md) | computation | computed | **W(E6) 残り既約次元への制約**: 全キャラクタ有理 (実) → FS indicator 1 → Σ_χ d_χ = #involutions = **892** (=1+270+45+36+540), Σ_χ |
+| [K3034](../knowledge/items/K3034-abcd-coefficients-characters.md) | computation | computed | **P_C(q) の abcd 係数から新たな既約キャラクタ**: a=abcd[0] (norm 1, a(1)=−15) → **χ₁₅' := −a は degree 15 の既約**; b=abcd[1] (no |
+| [K3035](../knowledge/items/K3035-sign-character-and-twists.md) | computation | computed | **W(E6) の sign キャラクタの完全決定と sign twist による新既約 7 個**: t_prefix (k=1..4) + power map (k=5,6) の p1..p6 から各クラスの n 乗 |
+| [K3036](../knowledge/items/K3036-w-e6-character-table-closure.md) | computation | computed | **W(E6) の完全な既約キャラクタ表の再構成 (キャラクタ環 closure)**: 既知 14 既約 (K3035) から pointwise 積 (テンソル) を分解し、residual norm 1 の新既約を |
+| [K3037](../knowledge/items/K3037-character-table-verification.md) | verification | verified | **W(E6) 完全キャラクタ表の検証**: 行・列直交 (列: Σ_i χ_i(C)² = /W///C/)、全 25 既約で **Frobenius–Schur indicator ν_i = (1//W/)Σ/C/ |
 
 ## 主要な成果 (まとめ)
 
@@ -74,20 +85,25 @@ round 36〜80 で進めた「F2 上の 36 同型類の底変換タワー (q=2..2
   H4 は gcd 型性が破れる (18 sigs vs τ(60)=12; K3017); small groups 統計 (K3018)。
 - **twist 数** (K3020): Frobenius 類ごとの F_q 同型類数 q=2..64。
 - **mass 公式** (K3021): q=2 全 18 類で Σ1/|Aut_F2| = |C|P_C(2)/51840; 全 mass 16=q⁴。
-- **キャラクタ理論** (K3022–K3026): t = 1 + χ₆ (反射表現); χ_k のノルム 1,3,4,8 と Gram 行列;
-  27 直線置換キャラクタ π = 1 + χ₆ + χ₂₀; sixers_fixed = 1 + χ₆ + χ₂₀ + ρ (ρ degree 45, norm 2)。
-- **訂正** (K3013, K3014): 「指数」列は最大位数だった (真の exponent は lcm)。
-  K3013 の E8 char-poly サンプリングは vacuous → 撤回 (K3019 で文献決着)。
+- **Aut_F2 位数分布** (K3027): rigid 形 181440 (56.25%) など。
+- **W(E6) キャラクタ理論** (K3022–K3037):
+  t = 1 + χ₆ (反射表現, K3022); χ_k (k≥2) は virtual (K3029); χ₂=1+χ₂₀−ψ₁₅ (K3030);
+  27 直線置換キャラクタ π = 1 + χ₆ + χ₂₀ (K3025); sixers_fixed = 1 + χ₆ + χ₁₅' + χ₂₀ + χ₃₀ (K3026, K3031→K3034);
+  abcd 係数から χ₁₅'=−a, χ₈₁=b, χ₃₀=f−π+a (K3034); sign キャラクタ = C16..C25 で −1 (K3035);
+  **完全既約キャラクタ表 (25 既約, degrees [1,1,6,6,10,15×4,20×3,24×2,30×2,60×3,64×2,80,81×2,90])** (K3036);
+  検証: 直交性・FS indicator 全 1・sign-twist 対合 (K3037)。
+- **訂正**: K3013 (「指数」= 最大位数), K3014 (E8 sampling vacuous), K3029 (χ_k は virtual),
+  K3031→K3034 再採番 (別レーンとの K 番号衝突), K3023 の χ₂ 分解記述の撤回。
 
 ## 未解決 (2026-12-23 時点)
 
 - **他の 35 クラスの Aut**: 66880 のみ全 d で確定。
 - **bounds 改善**: q≥128 は上下界のみ (例 F63 11..30, F60 3..18, d=90 4..20, d=120/180/360 2..18)。
 - **twist/descent の群論的記述**: K3020 は数え上げのみ。H^1 記述・|Aut| との関係は未整備。
-- **W(E6) の完全な既約キャラクタ表**: χ₂₀, ρ の成分同定は未 (25 既約のうち数個のみ同定)。
+- **完全キャラクタ表**: 再構成済み (K3036); 教科書表との照合は未。
 
-## ゲート・テスト (round 79 時点)
+## ゲート・テスト (round 91 時点)
 
-- `uv run --locked python run.py` → **772 ゲート 0 失敗**
-- `uv run --locked python -m unittest test_sixer` → **451 テスト OK**
+- `uv run --locked python run.py` → **791 ゲート 0 失敗**
+- `uv run --locked python -m unittest test_sixer` → **470 テスト OK**
 - 知識 validation (common.validate) エラー 0。

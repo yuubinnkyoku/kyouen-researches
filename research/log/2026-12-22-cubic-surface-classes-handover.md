@@ -1718,3 +1718,12 @@ uv run --locked python -m unittest test_sixer   # テスト (470 個, ~35 秒)
 - 行・列直交 ✓; FS indicator 全 25 = 1 (実); sign-twist 対合 = 固定 5 (deg 10,20,60,80,90) + 10 対。
 - 新ゲート CTVER/* 2 → **791 ゲート / 470 テスト**。K3037 追加。
 - lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-23, 新ゴール round 92): 索引を K2977–K3037 (61 項目) に更新
+
+- `research/log/2026-12-23-cubic-tower-series-index.md` を 61 項目に更新。
+  W(E6) キャラクタ理論 (K3022–K3037: 完全キャラクタ表・検証・sign・twist 等) を反映。
+- __pycache__ 1.24 MB を削除; ゲート 791 / テスト 470。コード変更なし。
