@@ -1,0 +1,98 @@
+diag_ratio_verify.py — diag-ratio identity verification
+data dir: /home/user/work/data
+records loaded: 604
+  sweep-16x5-slim.jsonl        20
+  sweep-38x12-slim.jsonl       20
+  sweep-710x226-slim.jsonl     12
+  tscan-901-1400-slim.jsonl    366
+  tscan-big-hits-slim.jsonl    12
+  tscan-rays-slim.jsonl        174
+
+========================================================================
+PART 1: diag float model vs recorded Wdiag (all records)
+========================================================================
+W match (<1e-8 rel): 604 / 604   max rel dev: 1.032e-11   no-cand records: 0
+window identity: 314 exact, 290 reflection-tie (same rungs, mirrored target, equal W), 0 other equal-W tie, 0 real mismatch
+
+========================================================================
+PART 2: best diag window == min-mu span-1 window (Theorem A)
+scope: s* in (0,0.25), t >= 13, full 4x7 families
+========================================================================
+checked: 564   span==1: 564 ok / 0 bad (max dev 1.296e-11)
+|abar| == 2 phi mu: 564 ok / 0 bad (max abs dev 9.441e-16)
+first-point family == m*: 564 ok / 0 bad
+
+========================================================================
+PART 3: band-0 verdict — FAIL-cand iff Wdiag >= minTT (s* in (0,0.25))
+========================================================================
+checked: 128   verdict match: 128 / 0
+tp-subsumption check: shadow_beats == (verdict == NOFAIL): 128 ok / 0 bad
+minTT = 2 N^k sin(4 s* phi): max rel dev 7.895e-09
+theory ratio sin(pi/4+2 phi mu) sin(phi) / sin(4 s* phi): max rel dev 7.895e-09
+  (top deviations are the tiny-s* 710x226 records, where the recorded s
+   carries ~1e-8 relative float noise; for s* >= 1e-3 the dev is <= ~1e-11)
+   top ratio dev: 7.895e-09  sweep-710x226-slim.jsonl j=9 k=6390 t=2034 s*=0.000014
+   top ratio dev: 1.771e-09  sweep-710x226-slim.jsonl j=12 k=8520 t=2712 s*=0.000169
+   top ratio dev: 1.333e-09  sweep-710x226-slim.jsonl j=10 k=7100 t=2260 s*=0.000070
+   top ratio dev: 6.822e-10  sweep-710x226-slim.jsonl j=11 k=7810 t=2486 s*=0.000121
+   top ratio dev: 3.266e-11  tscan-big-hits-slim.jsonl j=-1 k=203896 t=64902 s*=0.176790
+band-0 shadow structure: ZS exact tie (Wshadow==minTT): 70;  shadow_beats (best tp window < minTT): 58
+  shadow_beats flip bracket (empirical b_0): max s* no-beats 0.176776; min s* beats 0.176790;  beats with s*<0.19: 13
+tight cases (|ratio-1| < 1e-6, k <= 50000): 0
+
+========================================================================
+PART 4: band-n (1<=n<=6) winner — D_n iff cos(4n phi) < ratio_diag
+========================================================================
+checked: 439 (D_n invalid/low-t excluded: 0)
+winner match: 439 / 0
+shadow winner == D_n rungs: 236 ok / 0 bad
+Wshadow/minTT == cos(4n phi): 236 ok / 0 bad (max rel dev 0.000e+00)
+
+========================================================================
+PART 5: b_0 = sqrt(2)/8 + c(k mod 8) phi + C2 phi^2 (band 0)
+========================================================================
+per k mod 8: (records, verdict mismatches vs O(phi) sign, C2 bracket (lo,hi],
+  predicted C2, s* noise level)
+  k=0: n=33 mism=0  C2 in (-3.7903, 5.6696]  pred C2=-0.06928  (mu0=0.19064 m*=3 mu1=-1.750)
+  k=2: n=31 mism=0  C2 in (-207.6217, 2184.9681]  pred C2=-0.00299  (mu0=0.05936 m*=3 mu1=+1.750)
+  k=4: n=32 mism=0  C2 in (-227.4861, 962.2908]  pred C2=-0.01404  (mu0=0.04419 m*=0 mu1=+0.250)
+  k=6: n=32 mism=0  C2 in (-10.2335, 4843.4018]  pred C2=-0.01957  (mu0=0.02903 m*=2 mu1=-1.250)
+note: bracket from verdicts is valid up to O(phi^3) and the recorded-s
+float noise (~3e-16/(2 phi) in s*, i.e. noise/phi^2 in C2 units).
+big ray t=31687 k=99548 (k mod 8 = 4): c*phi = 4.9310e-07  s*-sqrt2/8 = -3.6927e-07
+big ray t=64902 k=203896 (k mod 8 = 0): c*phi = 1.0385e-06  s*-sqrt2/8 = 1.3595e-05
+
+========================================================================
+PART 6: mu0(k mod 8, n mod 4) at s* = sqrt(2)/8 (16 cases, even k)
+========================================================================
+ k mod 8 | n mod 4 |   mu0        m*  |  mu1        c=(sqrt2/4)mu0
+   0     |    0    | 0.190640783   3   | -1.7500   0.067401695
+   0     |    1    | 0.029029131   2   | -1.2500   0.010263348
+   0     |    2    | 0.044194174   0   | +0.2500   0.015625000
+   0     |    3    | 0.059359217   3   | +1.7500   0.020986652
+   2     |    0    | 0.059359217   3   | +1.7500   0.020986652
+   2     |    1    | 0.190640783   3   | -1.7500   0.067401695
+   2     |    2    | 0.029029131   2   | -1.2500   0.010263348
+   2     |    3    | 0.044194174   0   | +0.2500   0.015625000
+   4     |    0    | 0.044194174   0   | +0.2500   0.015625000
+   4     |    1    | 0.059359217   3   | +1.7500   0.020986652
+   4     |    2    | 0.190640783   3   | -1.7500   0.067401695
+   4     |    3    | 0.029029131   2   | -1.2500   0.010263348
+   6     |    0    | 0.029029131   2   | -1.2500   0.010263348
+   6     |    1    | 0.044194174   0   | +0.2500   0.015625000
+   6     |    2    | 0.059359217   3   | +1.7500   0.020986652
+   6     |    3    | 0.190640783   3   | -1.7500   0.067401695
+
+========================================================================
+PART 7: exclusions and scope notes
+========================================================================
+records with s < 0 (s* ~ 1, outside theory range; Part 1 only): 8
+records with s* in [0.25, 1) (Part 1 only): 29
+records with t < 13 (extra sign points possible; Part 1 only): 3
+records with band > 6 (D_n outside dict; Part 1 only): 0
+
+epistemic status: P1/P3/P4 are finite verifications [COMPUTED] over the
+loaded records; P2/P5/P6 check the closed-form Theorems A/B [PROVED in
+notes/diag-ratio-identity-proof.md] against the same records. All
+verdicts remain the sweep's own exact-integer outputs; nothing here
+consumes verdicts or touches the 11x11 search state.
