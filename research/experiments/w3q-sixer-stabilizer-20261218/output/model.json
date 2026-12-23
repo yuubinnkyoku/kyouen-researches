@@ -11106,10 +11106,112 @@
    ],
    "gate": "CLSMULT/symmetric_identity_rule_and_C16_C16_C1_36",
    "ok": true
+  },
+  {
+   "detail": [
+    25,
+    360,
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     12
+    ]
+   ],
+   "gate": "ZETA/25_distinct_cyclotomic_L_degree7_reciprocal_lcm360",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "C20",
+     "C5"
+    ]
+   ],
+   "gate": "ZETA/minimal_prefix_k4_25_classes_k3_18_f2_C5_C20_collision",
+   "ok": true
+  },
+  {
+   "detail": {
+    "1": 7,
+    "2": 8,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   },
+   "gate": "ZETA/isospectral_18_groups_hist_q2_twist_and_sextuple_C20",
+   "ok": true
+  },
+  {
+   "detail": [
+    69,
+    2484
+   ],
+   "gate": "ZETA/tower_69_fields_2484_rows_direct_8_288_formula_61_zero_mismatch",
+   "ok": true
+  },
+  {
+   "detail": 0,
+   "gate": "ZETA/q2_direct_points_lines_newton_36_n27_all69",
+   "ok": true
+  },
+  {
+   "detail": [
+    9,
+    322560
+   ],
+   "gate": "ZETA/mass_extension_9q_225_form_counts_integer_total_pgl4_q4",
+   "ok": true
+  },
+  {
+   "detail": [
+    69,
+    11
+   ],
+   "gate": "ZETABC/24_gcd_types_refinement_tower_nfrob_69_fields",
+   "ok": true
+  },
+  {
+   "detail": [
+    32,
+    1
+   ],
+   "gate": "ZETABC/first_merge_hist_300_153_630_pairs_and_32_q2_isospectral",
+   "ok": true
+  },
+  {
+   "detail": [
+    1,
+    1,
+    2,
+    4,
+    10,
+    27,
+    83,
+    281,
+    1059,
+    4400,
+    20114
+   ],
+   "gate": "ZETAMOM/haar_moments_k0_to_k10_and_integral_corrections",
+   "ok": true
+  },
+  {
+   "detail": [
+    24,
+    0
+   ],
+   "gate": "ZETAMOM/closed_forms_M1_1_M2_2_minus_q3_M3_M4_and_24q_zero_mismatch",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 793,
+ "gates_total": 803,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14194,5 +14296,24 @@
    "source": "K2536/K2537",
    "trace": -2
   }
- ]
+ ],
+ "zeta_base_change_collisions": {
+  "gcd_types": 24,
+  "images_g2": 11,
+  "images_g360": 1,
+  "tower_fields": 69
+ },
+ "zeta_trace_moments": {
+  "haar_mu1": 1,
+  "haar_mu2": 2,
+  "n_q_values": 24
+ },
+ "zeta_weil_polynomials": {
+  "isospectral_groups": 18,
+  "lcm": 360,
+  "mass_q_values": 9,
+  "n_distinct_L": 25,
+  "n_fields": 69,
+  "n_rows": 2484
+ }
 }
