@@ -11384,10 +11384,50 @@
    ],
    "gate": "WEYLROOT/signed_refines_charpoly_line_coarser_A4_A5_D5_E6_separate",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "ds36": 24,
+     "dsline432": 20,
+     "flags135": 23,
+     "int135": 23,
+     "lines27": 20,
+     "pairs351": 20,
+     "sixerline432": 20,
+     "sixers72": 25,
+     "skew216": 23,
+     "tri45": 24
+    },
+    [
+     "sixers72"
+    ],
+    24
+   ],
+   "gate": "WE6CENSUS/10_sets_distinct_counts_only_72_sixers_separates_25",
+   "ok": true
+  },
+  {
+   "detail": [
+    5,
+    7,
+    9
+   ],
+   "gate": "WE6CENSUS/incidence_character_decompositions_135_216_351_flags_432",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true,
+    true
+   ],
+   "gate": "WE6CENSUS/equivariant_isomorphisms_flags_int_sixerline_dsline_union",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 817,
+ "gates_total": 820,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14436,6 +14476,13 @@
   "n": 25,
   "sum": 892,
   "sumsq": 51840
+ },
+ "we6_set_census": {
+  "flags_eq_int_pairs": true,
+  "only_separator": "sixers72",
+  "pair_separating": 24,
+  "sets": 10,
+  "sixerline_eq_dsline": true
  },
  "weyl_e7_rationality": {
   "W_B7_rational": true,

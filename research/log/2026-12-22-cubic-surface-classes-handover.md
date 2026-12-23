@@ -1837,3 +1837,22 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート CFGSTAT/* 3 + WEYLROOT/* 3 → **817 ゲート / 494 テスト** (0 failed, OK)。
 - 残り: signed rootct⇒charpoly の一般証明 (E7/E8), uniform-over-iso stats,
   joint moments, odd q 直接検証, incidence schemes (135/216), twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 4 / 丸 322–324): W(E6) 自然集合 10 種の分離能 census
+
+詳細ログ: `research/log/2026-12-24-we6-set-separation-census.md`。
+
+- K3069: 10 自然 W(E6)-集合 (27 lines, 36 DS, 45 tri, 72 sixers, 135 int pairs,
+  216 skew pairs, 351 pairs, 135 flags, 432 sixer-line, 432 DS-line) の cycle type を
+  全 25 類で計算。distinct: 20,24,24,**25**,23,23,20,23,20,20。
+  **単独で全類分離するのは 72 sixers のみ**; 45 対中 24 対が分離。
+  flags135 ≅ int135; sixerline432 ≅ dsline432; pairs351 = int135 ⊔ skew216。
+  π135=1+6+2·20+24+64; π216=1+6+15'+2·20+30+60+64; π351, π432 の分解も確定。
+- 新ゲート WE6CENSUS/* 3 → **820 ゲート / 497 テスト** (0 failed, OK)。
+- round4 の opencode 無料枠は deepseek/muse が途中で usage limit; 予備の
+  flint-v1.1-free に独立検証を依頼 (結果追記)。
+- 残り: F4/G2/E7/E8 の独立計算, Gassmann/分離能の理論, 10 集合の配置点数統計,
+  odd q 直接検証, twist/H¹。

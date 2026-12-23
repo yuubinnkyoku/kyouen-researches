@@ -157,3 +157,16 @@ roots/double-six 独立計算)。詳細ログ `2026-12-24-cubic-scheme-zeta-func
 subagent: muse (round 3 review 21.6KB; Das 係数分解, canon 欠陥指摘, F4/G2, Carter 文献),
 deepseek (独立検証完了: K3065 全一致, K3066 E6 flag 修正, D4/Carter check)。
 詳細ログ `2026-12-24-cubic-stats-and-weyl-root-separation.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 4 / 丸 322–324): W(E6) 自然集合 10 種の分離能 census
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3069](../knowledge/items/K3069-we6-natural-sets-separation-census.md) | computation | computed | **W(E6) 自然集合 10 種の分離能 census**: distinct 20,24,24,25,23,23,20,23,20,20; 単独分離は 72 sixers のみ; 135 flags≅int pairs, 432 sixerline≅DS-line; π135/π216/π351/π432 の分解 |
+
+新ゲート `WE6CENSUS/*` (3) → **820 ゲート 0 失敗 / 497 テスト OK**。
+round4 は opencode free 枠の deepseek/muse が "Free usage limit reached" で途中終了;
+予備の `opencode/flint-v1.1-free` に独立検証を依頼 (結果追記)。
+詳細ログ `2026-12-24-we6-set-separation-census.md`。

@@ -134,4 +134,22 @@ trace モーメントの文献照合、twist/H¹。
 - 検証: **817 ゲート 0 失敗 / 494 テスト OK**; K3065–K3066 validation エラー 0。
   subagent: muse round3 review (21.6KB; Das 係数分解, canon 欠陥指摘, F4/G2,
   Carter 文献), deepseek 独立検証 (完了: K3065 全一致; K3066 E6 flag の誤りを指摘 →
-  丸 320 で修正; D4/Carter check)。
+ 丸 320 で修正; D4/Carter check)。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 4 / 丸 322–324): W(E6) 自然集合 10 種の分離能 census
+
+詳細: `research/log/2026-12-24-we6-set-separation-census.md`。
+
+- K3069: 27 lines,36 double sixes,45 tritangent planes,72 sixers,135 intersecting pairs,
+  216 skew pairs,351 all pairs,135 line-in-plane flags,432 sixer-line flags,
+  432 DS-line flags の cycle type を全 25 類で計算。
+  distinct 数 = 20,24,24,**25**,23,23,20,23,20,20 → **単独で全類分離するのは 72 sixers のみ**;
+  45 対中 24 対が分離。**135 flags ≅ 135 int pairs** ((l∈P={l,m,n})↦{m,n})、
+  **432 sixer-line ≅ 432 DS-line**、351 pairs=135⊔216。
+  π135=1+6(3)+2·20(11)+24(13)+64(20), π216=1+6(3)+15(8)+2·20(11)+30(15)+60(17)+64(20),
+  π351, π432 の分解を確定; 有限スキーム zeta も保存。
+- 検証: **820 ゲート 0 失敗 / 497 テスト OK**; K3069 validation エラー 0。
+- opencode free 枠: round4 は deepseek/muse が "Free usage limit reached" で途中終了;
+  代替として `opencode/flint-v1.1-free` に独立検証を依頼 (結果追記)。
