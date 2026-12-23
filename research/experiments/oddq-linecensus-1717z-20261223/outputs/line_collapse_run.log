@@ -40,33 +40,33 @@ q=13: 13 non-spread M-pairs (6 twin, 7 asym) + 2 spread; class rows = 14; z-rank
   valid y per m: [1, 1, 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 16)
   B-half assignments: 1458 (0.0s)
   collapse census: [1, 1, 0, 0, 0, 0, 0, 24, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-  mixed y: [0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 12, total sign patterns 24)
+  mixed y: [0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 12, total sign patterns 24)
   classification: {'CL1_counts': True, 'CL2_mh_structure': True, 'CL2_mh_combos_distinct': True, 'CL3_trivial': True}
   direct line census: [1, 1, 0, 0, 0, 0, 0, 24, 0, 0, 0, 0, 0, 1, 1] match=True
 --- q=17 ---
 q=17: 17 non-spread M-pairs (8 twin, 9 asym) + 2 spread; class rows = 18; z-rank = 9 (2.8s)
   y-halves: |A|=39366 |B|=13122 (0.0s)
-  valid y per m: [1, 1, 0, 0, 0, 0, 0, 0, 0, 16, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 20)
+  valid y per m: [1, 1, 0, 0, 0, 0, 0, 0, 0, 16, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 20)
   B-half assignments: 13122 (0.1s)
   collapse census: [1, 1, 0, 0, 0, 0, 0, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-  mixed y: [0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 16, total sign patterns 32)
-  classification: {'CL1_counts': True, 'CL22_mh_structure': True, 'CL22_mh_combos_distinct': True, 'CL33_trivial': True}
+  mixed y: [0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 16, total sign patterns 32)
+  classification: {'CL1_counts': True, 'CL2_mh_structure': True, 'CL2_mh_combos_distinct': True, 'CL3_trivial': True}
   direct line census: [1, 1, 0, 0, 0, 0, 0, 0, 0, 32, 0, 0, 0, 0, 0, 0, 0, 1, 1] match=True
 --- q=19 ---
 q=19: 19 non-spread M-pairs (9 twin, 10 asym) + 2 spread; class rows = 20; z-rank = 10 (4.8s)
   y-halves: |A|=118098 |B|=39366 (0.1s)
   valid y per m: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 22)
   B-half assignments: 39366 (0.2s)
-  collapse census: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-  mixed y: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 18, total sign patterns 36)
+  collapse census: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  mixed y: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 18, total sign patterns 36)
   classification: {'CL1_counts': True, 'CL2_mh_structure': True, 'CL2_mh_combos_distinct': True, 'CL3_trivial': True}
   direct line census: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1] match=True
 --- q=23 ---
 q=23: 23 non-spread M-pairs (11 twin, 12 asym) + 2 spread; class rows = 24; z-rank = 12 (12.4s)
   y-halves: |A|=1062882 |B|=354294 (0.8s)
-  valid y per m: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 26)
+  valid y per m: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 26)
   B-half assignments: 354294 (1.9s)
-  collapse census: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-  mixed y: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 22, total sign patterns 44)
-  classification: {'CL1_counts': True, 'CL22_mh_structure': True, 'CL22_mh_combos_distinct': True, 'CL33_trivial': True}
+  collapse census: [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  mixed y: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] (total 22, total sign patterns 44)
+  classification: {'CL1_counts': True, 'CL2_mh_structure': True, 'CL2_mh_combos_distinct': True, 'CL3_trivial': True}
 ALL PASS
