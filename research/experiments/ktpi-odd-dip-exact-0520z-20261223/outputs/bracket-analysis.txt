@@ -1,0 +1,51 @@
+=== inputs: 174 (0421z t-scan) + 366 (901-1400 t-scan) + 12 (big hits) = 552 even-k rays ===
+
+== G winner classification (band=0?, winner, verdict) ==
+  band0=False winner=Dn    verdict=NOFAIL    : 230
+  band0=False winner=diag  verdict=NOFAIL    : 201
+  band0=True winner=ZS    verdict=FAIL-cand : 64
+  band0=True winner=diag  verdict=NOFAIL    : 57
+  'other' winners: 0
+
+== H ZS windows: 64 total, Wshadow sha == minTT sha (bit-exact): 64 ==
+== I D_n plateau: 230 windows, max |ratio - cos(4n*phi)| = 0.000e+00 ==
+
+== J pooled b_n brackets (below: FAIL-cand (n=0) / D_n winner (n>=1); above: diag winner) ==
+  n=0: rays=121  bracket=(0.176776326, 0.176790290]  width=1.396e-05  contains sqrt2/8=0.176776695: True
+  n=1: rays=121  bracket=(0.176776326, 0.176790290]  width=1.396e-05  contains sqrt2/8=0.176776695: True
+  n=2: rays=121  bracket=(0.176776326, 0.176790290]  width=1.396e-05  contains sqrt2/8=0.176776695: True
+  n=3: rays= 63  bracket=(0.176776326, 0.176790290]  width=1.396e-05  contains sqrt2/8=0.176776695: True
+  n=4: rays= 63  bracket=(0.176776326, 0.176790290]  width=1.396e-05  contains sqrt2/8=0.176776695: True
+  n=5: rays= 63  bracket=(0.176776326, 0.176790290]  width=1.396e-05  contains sqrt2/8=0.176776695: True
+  per-t-decade n=0 brackets:
+    t 400-650: (0.176024, 0.180464] width=0.004440 (t-scan s* grid ~ 0.0044 = 11 - 7*pi/2 phase)
+    t 650-900: (0.176373, 0.180806] width=0.004432 (t-scan s* grid ~ 0.0044 = 11 - 7*pi/2 phase)
+    t 901-1150: (0.176572, 0.181002] width=0.004430 (t-scan s* grid ~ 0.0044 = 11 - 7*pi/2 phase)
+    t 1150-1400: (0.176707, 0.181135] width=0.004428 (t-scan s* grid ~ 0.0044 = 11 - 7*pi/2 phase)
+
+== K S-window (rungs {1, half-n-1, k-2n-1, k-2n, half-n}) ==
+  records: 552   S_ratio <= winner_ratio (S wins/ties): 0
+  min margin: 5.668863e-02 at t=1282 band=4 s*=0.238701 (winner_ratio=0.740648039)
+  S_ratio vs asymptotic (1-s*)/(4s*): max rel dev = 4.034e-06 (O(phi^2))
+  S-diag crossover s* = 1 - sqrt2/2 = 0.292893 > 1/4: outside the fundamental band -> S never wins
+
+== L exact bigint S-window check (3 sample rays, sweep re-run) ==
+  t=902 band=0 k=2834 s*=0.141133: xspan==|x_1|-|x_half-n|: True  xspan>yspan: True  W_S>W_winner: True  W_S/minTT=1.521380626 formula=1.521380626
+  t=958 band=2 k=3014 s*=0.176572: xspan==|x_1|-|x_half-n|: True  xspan>yspan: True  W_S>W_winner: True  W_S/minTT=1.165849086 formula=1.165849086
+  t=1000 band=2 k=3146 s*=0.203150: xspan==|x_1|-|x_half-n|: True  xspan>yspan: True  W_S>W_winner: True  W_S/minTT=0.980619448 formula=0.980619448
+
+== M big-hit summary (targeted s*(t) ~ sqrt2/8) ==
+  t= 31687 band=0 k= 99548 s*=0.176776326 (s*-B=-3.693e-07, phi=3.156e-05): FAIL-cand winner=ZS  diag_ratio=1.000004878  b_est=B+4.931e-07 (heuristic)
+  t= 31687 band=1 k= 99550 s*=0.176776326 (s*-B=-3.693e-07, phi=3.156e-05): NOFAIL    winner=Dn  diag_ratio=1.000004878  b_est=B+4.931e-07 (heuristic)
+  t= 31687 band=2 k= 99552 s*=0.176776326 (s*-B=-3.693e-07, phi=3.156e-05): NOFAIL    winner=Dn  diag_ratio=1.000004878  b_est=B+4.931e-07 (heuristic)
+  t= 64902 band=0 k=203896 s*=0.176790290 (s*-B=+1.359e-05, phi=1.541e-05): NOFAIL    winner=diag  diag_ratio=0.999928976  b_est=B+1.039e-06 (heuristic)
+  t= 64902 band=1 k=203898 s*=0.176790290 (s*-B=+1.359e-05, phi=1.541e-05): NOFAIL    winner=diag  diag_ratio=0.999928976  b_est=B+1.039e-06 (heuristic)
+  t= 31687 band=3 k= 99554 s*=0.176776326 (s*-B=-3.693e-07, phi=3.156e-05): NOFAIL    winner=Dn  diag_ratio=1.000004878  b_est=B+4.931e-07 (heuristic)
+  t= 31687 band=4 k= 99556 s*=0.176776326 (s*-B=-3.693e-07, phi=3.156e-05): NOFAIL    winner=Dn  diag_ratio=1.000004878  b_est=B+4.931e-07 (heuristic)
+  t= 31687 band=5 k= 99558 s*=0.176776326 (s*-B=-3.693e-07, phi=3.156e-05): NOFAIL    winner=Dn  diag_ratio=1.000004878  b_est=B+4.931e-07 (heuristic)
+  t= 64902 band=2 k=203900 s*=0.176790290 (s*-B=+1.359e-05, phi=1.541e-05): NOFAIL    winner=diag  diag_ratio=0.999928976  b_est=B+1.039e-06 (heuristic)
+  t= 64902 band=3 k=203902 s*=0.176790290 (s*-B=+1.359e-05, phi=1.541e-05): NOFAIL    winner=diag  diag_ratio=0.999928976  b_est=B+1.039e-06 (heuristic)
+  t= 64902 band=4 k=203904 s*=0.176790290 (s*-B=+1.359e-05, phi=1.541e-05): NOFAIL    winner=diag  diag_ratio=0.999928976  b_est=B+1.039e-06 (heuristic)
+  t= 64902 band=5 k=203906 s*=0.176790290 (s*-B=+1.359e-05, phi=1.541e-05): NOFAIL    winner=diag  diag_ratio=0.999928976  b_est=B+1.039e-06 (heuristic)
+
+bracket from direct verdicts (all n=0..5): (0.176776326, 0.176790290]  width=1.396e-05  (0421z: width 4.1e-3)
