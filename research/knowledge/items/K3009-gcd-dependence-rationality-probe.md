@@ -85,3 +85,10 @@ G の全ての g について `class(g^d)` が gcd(d, |g|) だけに決まる
 - S_n が全ての n で rational なことは古典的だが、本スクリプトで確認したのは n≤6。
 - W(F_4) 等の大きな Weyl 群は未テスト (全数共役計算が重いため)。
 - rationality criterion は定義の言い換え (標準的な概念)。
+
+
+## 追記 (round 61, K3010): 結晶的 Weyl 群への拡張
+
+- W(F4) (1152, 25 類) rational; W(B5),W(B6),W(D5),W(D6) rational; W(H3) ≅ A5×C2 非 rational。
+- これまでの全テスト: 結晶的 Weyl 群 (S_n, B_n n≤6, D_n n≤6, F4, E6) は全て rational;
+  非結晶的 H2=D5, H3 は非 rational。E7,E8,H4 は未判定。

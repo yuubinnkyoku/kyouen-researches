@@ -1100,6 +1100,16 @@
    ]
   }
  },
+ "crystallographic_rationality": {
+  "W_B6_46080_rational": true,
+  "W_F4_rational": true,
+  "W_H3_nonrational": true,
+  "open": [
+   "W(E7)",
+   "W(E8)",
+   "W(H4)"
+  ]
+ },
  "cycle_type_collisions": {
   "(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1)": [
    1,
@@ -10291,10 +10301,28 @@
    ],
    "gate": "VERIFYGCDPROBE/verdicts_and_D5_counterexample_confirmed",
    "ok": true
+  },
+  {
+   "detail": [
+    1152,
+    25,
+    65,
+    37
+   ],
+   "gate": "GCDRAT/W_F4_1152_25_classes_rational_and_B5_B6_D5_D6_rational",
+   "ok": true
+  },
+  {
+   "detail": [
+    false,
+    true
+   ],
+   "gate": "GCDRAT/H3_A5xC2_nonrational_and_crystallographic_conjecture_data",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 738,
+ "gates_total": 740,
  "gcd_dependence_probe": {
   "D5_nonrational": true,
   "W_E6_rational": true,

@@ -4333,6 +4333,36 @@ class GcdDependenceProbeTests(unittest.TestCase):
         self.assertTrue(by["W(D4)"]["rational"])
 
 
+class CrystallographicRationalityTests(unittest.TestCase):
+    """Rationality of larger Weyl groups F4, B5, B6, D5, D6 (K3010)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "crystallographic_rationality.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_results(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        r = d["results"]
+        self.assertEqual(r["W(F4)"]["order"], 1152)
+        self.assertEqual(r["W(F4)"]["n_classes"], 25)
+        self.assertTrue(r["W(F4)"]["rational"])
+        self.assertEqual(r["W(B6)"]["order"], 46080)
+        self.assertEqual(r["W(D6)"]["order"], 23040)
+        self.assertTrue(r["W(B6)"]["rational"])
+        self.assertTrue(r["W(D6)"]["rational"])
+
+    def test_open_and_h3(self):
+        r = self.d["results"]
+        self.assertFalse(r["W(H3)"]["rational"])
+        self.assertTrue(r["W(E6)"]["rational"])
+        self.assertIsNone(r["W(E7)"]["rational"])
+        self.assertIsNone(r["W(E8)"]["rational"])
+        self.assertIsNone(r["W(H4)"]["rational"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

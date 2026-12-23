@@ -1,0 +1,80 @@
+{
+ "checks": {
+  "H3_nonrational_via_A5": true,
+  "W_B5_B6_rational": true,
+  "W_B5_order_3840_W_B6_46080": true,
+  "W_D5_D6_rational": true,
+  "W_D5_order_1920_W_D6_23040": true,
+  "W_F4_1152_elements_25_classes": true,
+  "W_F4_rational": true,
+  "all_tested_crystallographic_rational": true
+ },
+ "note": "rationality = class(g^d) depends only on gcd(d,|g|) (K3009); union-find conjugacy classes via generators.",
+ "results": {
+  "W(B5)": {
+   "counterexample": null,
+   "exponent": 12,
+   "n_classes": 36,
+   "order": 3840,
+   "rational": true
+  },
+  "W(B6)": {
+   "counterexample": null,
+   "exponent": 12,
+   "n_classes": 65,
+   "order": 46080,
+   "rational": true
+  },
+  "W(D5)": {
+   "counterexample": null,
+   "exponent": 12,
+   "n_classes": 18,
+   "order": 1920,
+   "rational": true
+  },
+  "W(D6)": {
+   "counterexample": null,
+   "exponent": 12,
+   "n_classes": 37,
+   "order": 23040,
+   "rational": true
+  },
+  "W(E6)": {
+   "computed": false,
+   "counterexample": null,
+   "n_classes": 25,
+   "note": "K3003/K3005 (all 25 classes, verified)",
+   "order": 51840,
+   "rational": true
+  },
+  "W(E7)": {
+   "computed": false,
+   "order": 2903040,
+   "rational": null
+  },
+  "W(E8)": {
+   "computed": false,
+   "order": 696729600,
+   "rational": null
+  },
+  "W(F4)": {
+   "counterexample": null,
+   "exponent": 12,
+   "n_classes": 25,
+   "order": 1152,
+   "rational": true
+  },
+  "W(H3)": {
+   "computed": false,
+   "counterexample": "via W(H3) ~= A5 x C2; A5 non-rational (K3009)",
+   "n_classes": 10,
+   "order": 120,
+   "rational": false
+  },
+  "W(H4)": {
+   "computed": false,
+   "order": 14400,
+   "rational": null
+  }
+ }
+}

@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (738 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (418 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (740 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (420 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1337,3 +1337,16 @@ uv run --locked python -m unittest test_sixer   # テスト (418 個, ~35 秒)
   **D_5 = W(I_2(5)) は Weyl 群でも反例** → W(E6) の gcd 依存性は一般 Weyl 群へ自動拡張されない。
 - 新ゲート GCDPROBE/* 2 → **736 ゲート / 418 テスト**。K3009 追加。
 - 残る問い: W(E7), W(E8), W(F4), W(H_3) 等の判定; 他クラス Aut; bounds; twist。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 61): 結晶的 Weyl 群の rationality 拡張 (K3010)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-crystallographic-rationality.md`。
+
+- W(F4) (1152 元, 25 類), W(B5), W(B6), W(D5), W(D6) は rational (union-find 共役類法, 4.2 s)。
+- W(H3) ≅ A5×C2 は非 rational (A5 非 rational より)。
+- 予想: 結晶的 Weyl 群はすべて rational; 非結晶的 H2=D5, H3 は非 rational。
+  W(E7), W(E8), W(H4) は未判定。
+- 新ゲート GCDRAT/* 2 → **740 ゲート / 420 テスト**。K3010 追加。

@@ -90,3 +90,9 @@ K3003–K3007 の全 core JSON と独立検証 JSON を 1 本のスクリプト�
 - gcd(d,exp) 依存性 = rationality。小群テストで S_n, W(B_2..4), W(D_4) は成立、
   A_n と D_5 (=W(I_2(5)), Weyl 群), D_7..D_12 は不成立 (反例あり)。
   「Weyl 群だから成り立つ」は偽。残り: W(E7), W(E8), W(F4), W(H_3) 等の判定。
+
+
+## 追記 (round 61, K3010): Q5 の進展
+
+- W(F4), W(B5), W(B6), W(D5), W(D6) は rational; W(H3)≅A5×C2 は非 rational。
+- 結晶的 Weyl 群 rational 予想 (E7,E8,H4 未判定)。

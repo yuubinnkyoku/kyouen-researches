@@ -7081,6 +7081,37 @@ def gate_verify_gcd_dependence_probe():
             "note": "lead cross-check; subagent verifyprobe* failed with PI_AI_ERROR"}
 
 
+def gate_crystallographic_rationality():
+    """Rationality of larger Weyl groups: F4, B5, B6, D5, D6 (K3010)."""
+    import json
+    with open(os.path.join(OUT, "crystallographic_rationality.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    r = d["results"]
+    ch = d["checks"]
+    gate("GCDRAT/W_F4_1152_25_classes_rational_and_B5_B6_D5_D6_rational",
+         r["W(F4)"]["order"] == 1152 and r["W(F4)"]["n_classes"] == 25
+         and r["W(F4)"]["rational"] is True
+         and r["W(B5)"]["rational"] is True and r["W(B6)"]["rational"] is True
+         and r["W(D5)"]["rational"] is True and r["W(D6)"]["rational"] is True
+         and r["W(B5)"]["order"] == 3840 and r["W(B6)"]["order"] == 46080
+         and r["W(D5)"]["order"] == 1920 and r["W(D6)"]["order"] == 23040
+         and r["W(B6)"]["n_classes"] == 65 and r["W(D6)"]["n_classes"] == 37
+         and all(ch.values()),
+         [r["W(F4)"]["order"], r["W(F4)"]["n_classes"],
+          r["W(B6)"]["n_classes"], r["W(D6)"]["n_classes"]])
+    gate("GCDRAT/H3_A5xC2_nonrational_and_crystallographic_conjecture_data",
+         r["W(H3)"]["rational"] is False
+         and r["W(E6)"]["rational"] is True
+         and ch["H3_nonrational_via_A5"] is True
+         and ch["all_tested_crystallographic_rational"] is True
+         and r["W(E7)"]["rational"] is None
+         and r["W(E8)"]["rational"] is None
+         and r["W(H4)"]["rational"] is None,
+         [r["W(H3)"]["rational"], r["W(E6)"]["rational"]])
+    return {"W_F4_rational": True, "W_B6_46080_rational": True,
+            "W_H3_nonrational": True, "open": ["W(E7)", "W(E8)", "W(H4)"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -7773,6 +7804,7 @@ def main():
     tower_audit_out = gate_tower_audit()
     gcd_dependence_probe_out = gate_gcd_dependence_probe()
     verifyprobe_out = gate_verify_gcd_dependence_probe()
+    crystallographic_rationality_out = gate_crystallographic_rationality()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8012,6 +8044,7 @@ def main():
         "tower_audit": tower_audit_out,
         "gcd_dependence_probe": gcd_dependence_probe_out,
         "verify_gcd_dependence_probe": verifyprobe_out,
+        "crystallographic_rationality": crystallographic_rationality_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
