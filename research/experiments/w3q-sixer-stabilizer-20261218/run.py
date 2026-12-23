@@ -7454,6 +7454,24 @@ def gate_trace_power_character_check():
     return {"norms": [1, 3, 4, 8], "fs": 1}
 
 
+def gate_trace_power_gram():
+    """Gram matrix of chi_k(g)=chi_refl(g^k), k=1..4 (K3024)."""
+    import json
+    with open(os.path.join(OUT, "trace_power_gram.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("TRACEGRAM/gram_matrix_chi_1_to_4",
+         all(ch.values())
+         and d["gram_chi_1_to_4"] == [[1, 0, 0, 1], [0, 3, 1, 2],
+                                       [0, 1, 4, 0], [1, 2, 0, 8]],
+         [d["gram_chi_1_to_4"]])
+    gate("TRACEGRAM/inner_products_with_trivial_0_1_0_1",
+         d["inner_chi_i_trivial"] == [0, 1, 0, 1]
+         and ch["triv_inner_products_0_1_0_1"] is True,
+         [d["inner_chi_i_trivial"]])
+    return {"gram": d["gram_chi_1_to_4"], "triv": d["inner_chi_i_trivial"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8161,6 +8179,7 @@ def main():
     mass_formula_q2_out = gate_mass_formula_q2()
     trace_character_check_out = gate_trace_character_check()
     trace_power_character_check_out = gate_trace_power_character_check()
+    trace_power_gram_out = gate_trace_power_gram()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8415,6 +8434,7 @@ def main():
         "mass_formula_q2": mass_formula_q2_out,
         "trace_character_check": trace_character_check_out,
         "trace_power_character_check": trace_power_character_check_out,
+        "trace_power_gram": trace_power_gram_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -10655,10 +10655,54 @@
    ],
    "gate": "TRACEPOW/chi_k_norms_1_3_4_8_inner_0_and_fs_indicator_1",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      3,
+      1,
+      2
+     ],
+     [
+      0,
+      1,
+      4,
+      0
+     ],
+     [
+      1,
+      2,
+      0,
+      8
+     ]
+    ]
+   ],
+   "gate": "TRACEGRAM/gram_matrix_chi_1_to_4",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     0,
+     1,
+     0,
+     1
+    ]
+   ],
+   "gate": "TRACEGRAM/inner_products_with_trivial_0_1_0_1",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 766,
+ "gates_total": 768,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13282,6 +13326,40 @@
    3,
    4,
    8
+  ]
+ },
+ "trace_power_gram": {
+  "gram": [
+   [
+    1,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    3,
+    1,
+    2
+   ],
+   [
+    0,
+    1,
+    4,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    8
+   ]
+  ],
+  "triv": [
+   0,
+   1,
+   0,
+   1
   ]
  },
  "tritangent_fixed_counts": {

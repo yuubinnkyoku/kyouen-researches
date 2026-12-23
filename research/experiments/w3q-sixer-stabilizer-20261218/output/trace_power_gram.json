@@ -1,0 +1,65 @@
+{
+ "checks": {
+  "all_integer": true,
+  "gram_equals_expected_integer_matrix": true,
+  "triv_inner_products_0_1_0_1": true
+ },
+ "expected": [
+  [
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   3,
+   1,
+   2
+  ],
+  [
+   0,
+   1,
+   4,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   8
+  ]
+ ],
+ "gram_chi_1_to_4": [
+  [
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   3,
+   1,
+   2
+  ],
+  [
+   0,
+   1,
+   4,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   8
+  ]
+ ],
+ "inner_chi_i_trivial": [
+  0,
+  1,
+  0,
+  1
+ ]
+}

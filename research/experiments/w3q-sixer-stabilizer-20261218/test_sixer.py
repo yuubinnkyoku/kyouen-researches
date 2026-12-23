@@ -4692,6 +4692,23 @@ class TracePowerCharacterTests(unittest.TestCase):
         self.assertEqual(d["frobenius_schur_nu"], "1")
 
 
+class TracePowerGramTests(unittest.TestCase):
+    """Gram matrix of chi_k(g)=chi_refl(g^k), k=1..4 (K3024)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "trace_power_gram.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_gram(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["gram_chi_1_to_4"],
+                         [[1, 0, 0, 1], [0, 3, 1, 2], [0, 1, 4, 0], [1, 2, 0, 8]])
+        self.assertEqual(d["inner_chi_i_trivial"], [0, 1, 0, 1])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
