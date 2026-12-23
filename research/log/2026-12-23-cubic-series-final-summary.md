@@ -329,3 +329,16 @@ trace モーメントの文献照合、twist/H¹。
   rank mod2=5, mod3/5/7/11/13=7。10 irreps が現れるが span は 7 次元。
 - 検証: **854 ゲート 0 失敗 / 531 テスト OK**; K3089 validation エラー 0。
   DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 16 / 丸 352–354): fingerprint lattice の parity と saturation
+
+詳細: `research/log/2026-12-24-fingerprint-lattice-parity-saturation.md`。
+
+- K3090: rank_F2(M)=5; all-even columns は sixers72/sixerline432/dsline432;
+  mod2-only 関係 sixers72≡0, sixerline432≡0 が (Z/2)² torsion の源。
+  w1=π_sixers/2, w2=π_sixerline/2 が明示的 torsion generators
+  (B 座標で 1/2 のみ); saturated basis は (lines,ds,tri,int,skew,
+  sixers/2, sixerline/2) で SNF 1⁷、index4。
+- 検証: **857 ゲート 0 失敗 / 534 テスト OK**; K3090 validation エラー 0。

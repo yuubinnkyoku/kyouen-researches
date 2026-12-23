@@ -1,0 +1,5 @@
+rank_F2 5 pivots ['lines27', 'ds36', 'tri45', 'int135', 'skew216']
+all even columns ['sixers72', 'sixerline432', 'dsline432']
+snf_B [1, 1, 1, 1, 1, 2, 2] snf_S [1, 1, 1, 1, 1, 1, 1]
+w1 in B coords ['0', '0', '0', '1/2', '0', '0', '0']
+checks: {'lines27_is_pivot': True, 'ds36_is_pivot': True, 'tri45_is_pivot': True, 'int135_is_pivot': True, 'skew216_is_pivot': True, 'sixers72_zero_mod2': True, 'sixerline432_zero_mod2': True, 'dsline432_zero_mod2': True, 'pairs_eq_int_plus_skew_mod2': True, 'flags_eq_int_mod2': True, 'rank_F2_5': True, 'pivot_columns_expected': True, 'all_even_columns': True, 'w1_w2_integral': True, 'w1_not_in_L': True, 'w2_not_in_L': True, 'w1_w2_independent_torsion': True, 'snf_B_1_5_2_2': True, 'snf_saturated_basis_all_1': True, 'index_L_in_sat_4': True, 'columns_integer_combos_of_saturated_basis': True}

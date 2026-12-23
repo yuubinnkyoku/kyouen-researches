@@ -310,3 +310,14 @@ K3087 addendum: modular ranks (2,3,5,7,11,13), P→DS all entries even。
 新ゲート `FINGERPRINT/*` (3) → **854 ゲート 0 失敗 / 531 テスト OK**。
 DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 詳細ログ `2026-12-24-character-fingerprint-matrix.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 16 / 丸 352–354): fingerprint lattice の parity/saturation
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3090](../knowledge/items/K3090-fingerprint-lattice-parity-saturation.md) | computation | computed | **fingerprint lattice の parity と saturation**: rank_F2=5; sixers/sixerline/dsline は全固定点数偶数; w1=π_sixers/2,w2=π_sixerline/2 が torsion (Z/2)² を生成; saturated basis SNF1⁷, index4 |
+
+新ゲート `SATUR/*` (3) → **857 ゲート 0 失敗 / 534 テスト OK**。
+詳細ログ `2026-12-24-fingerprint-lattice-parity-saturation.md`。

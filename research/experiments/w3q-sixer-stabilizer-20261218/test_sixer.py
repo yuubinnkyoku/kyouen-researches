@@ -5907,6 +5907,42 @@ class CharacterFingerprintTests(unittest.TestCase):
         self.assertEqual(len(d["multiplicity_matrix"]), 10)
 
 
+class FingerprintSaturationTests(unittest.TestCase):
+    """Parity and saturation of the 25x10 fingerprint lattice (K3090)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "fingerprint_saturation.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_mod2_and_even_columns(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["rank_F2"], 5)
+        self.assertEqual(d["pivot_columns"],
+                         ["lines27", "ds36", "tri45", "int135", "skew216"])
+        self.assertEqual(d["all_even_columns"],
+                         ["sixers72", "sixerline432", "dsline432"])
+
+    def test_torsion_generators(self):
+        d = self.d
+        self.assertEqual(d["w1_coord_in_B"], ["0", "0", "0", "1/2", "0", "0", "0"])
+        self.assertEqual(d["w2_coord_in_B"], ["0", "0", "0", "0", "0", "0", "1/2"])
+        self.assertTrue(d["checks"]["w1_not_in_L"])
+        self.assertTrue(d["checks"]["w2_not_in_L"])
+        self.assertTrue(d["checks"]["w1_w2_independent_torsion"])
+        self.assertTrue(d["checks"]["index_L_in_sat_4"])
+
+    def test_saturated_basis(self):
+        d = self.d
+        self.assertEqual(d["snf_saturated_basis"], [1] * 7)
+        self.assertEqual(d["saturated_basis_columns"],
+                         ["lines27", "ds36", "tri45", "int135", "skew216",
+                          "sixers72/2", "sixerline432/2"])
+        self.assertTrue(d["checks"]["columns_integer_combos_of_saturated_basis"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -8700,6 +8700,40 @@ def gate_character_fingerprint_matrix():
             "torsion": "(Z/2)^2"}
 
 
+def gate_fingerprint_saturation():
+    """Parity and saturation of the 25x10 fingerprint lattice (K3090)."""
+    import json
+    with open(os.path.join(OUT, "fingerprint_saturation.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("SATUR/mod2_rank5_pivots_and_all_even_columns",
+         all(ch.values()) and d["rank_F2"] == 5
+         and d["pivot_columns"] == ["lines27", "ds36", "tri45",
+                                    "int135", "skew216"]
+         and d["all_even_columns"] == ["sixers72", "sixerline432", "dsline432"]
+         and ch["sixers72_zero_mod2"] and ch["sixerline432_zero_mod2"]
+         and ch["pairs_eq_int_plus_skew_mod2"] and ch["flags_eq_int_mod2"],
+         [d["rank_F2"], d["pivot_columns"], d["all_even_columns"]])
+    gate("SATUR/w1_w2_half_columns_generate_torsion_Z2sq",
+         d["w1_coord_in_B"] == ["0", "0", "0", "1/2", "0", "0", "0"]
+         and d["w2_coord_in_B"] == ["0", "0", "0", "0", "0", "0", "1/2"]
+         and ch["w1_not_in_L"] and ch["w2_not_in_L"]
+         and ch["w1_w2_independent_torsion"]
+         and ch["snf_B_1_5_2_2"] and ch["index_L_in_sat_4"],
+         [d["w1_coord_in_B"], d["w2_coord_in_B"]])
+    gate("SATUR/saturated_basis_snf_1_7_and_columns_integer_combos",
+         d["snf_saturated_basis"] == [1] * 7
+         and d["saturated_basis_columns"] == [
+             "lines27", "ds36", "tri45", "int135", "skew216",
+             "sixers72/2", "sixerline432/2"]
+         and ch["columns_integer_combos_of_saturated_basis"]
+         and ch["snf_saturated_basis_all_1"],
+         [d["saturated_basis_columns"], d["snf_saturated_basis"]])
+    return {"rank_F2": 5, "torsion_generators": 2, "index": 4,
+            "saturated_basis_snf": "1^7"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9440,6 +9474,7 @@ def main():
     incidence_snf_out = gate_incidence_snf()
     tv_asymptotics_out = gate_tv_asymptotics()
     character_fingerprint_matrix_out = gate_character_fingerprint_matrix()
+    fingerprint_saturation_out = gate_fingerprint_saturation()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9727,6 +9762,7 @@ def main():
         "incidence_snf": incidence_snf_out,
         "tv_asymptotics": tv_asymptotics_out,
         "character_fingerprint_matrix": character_fingerprint_matrix_out,
+        "fingerprint_saturation": fingerprint_saturation_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -2046,3 +2046,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 - 残り: torsion (Z/2)² の由来, K3088 独立検証, torsion 解釈, g45/g20/40,
   F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 16 / 丸 352–354): fingerprint lattice の parity と saturation
+
+詳細ログ: `research/log/2026-12-24-fingerprint-lattice-parity-saturation.md`。
+
+- K3090: rank_F2(M)=5; all-even columns = sixers72, sixerline432, dsline432;
+  mod2-only 関係 sixers72≡0, sixerline432≡0 が (Z/2)² torsion の源。
+  w1=π_sixers/2, w2=π_sixerline/2 が明示的 torsion generators
+  (B 座標 (1/2) のみ); saturated basis (lines,ds,tri,int,skew,sixers/2,
+  sixerline/2) は SNF 1⁷、index [Sat:L]=4。
+- 新ゲート SATUR/* 3 → **857 ゲート / 534 テスト** (0 failed, OK)。
+- 残り: 偶数性の幾何的理由, torsion の W-加群解釈, Hecke 代数, 分布漸近,
+  g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

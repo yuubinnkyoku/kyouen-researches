@@ -2097,6 +2097,12 @@
   },
   "fermat_identity": true
  },
+ "fingerprint_saturation": {
+  "index": 4,
+  "rank_F2": 5,
+  "saturated_basis_snf": "1^7",
+  "torsion_generators": 2
+ },
  "gates": [
   {
    "detail": 51840,
@@ -12341,10 +12347,77 @@
    ],
    "gate": "FINGERPRINT/multiplicity_matrix_rank7_snf_1_7_union_irreps10",
    "ok": true
+  },
+  {
+   "detail": [
+    5,
+    [
+     "lines27",
+     "ds36",
+     "tri45",
+     "int135",
+     "skew216"
+    ],
+    [
+     "sixers72",
+     "sixerline432",
+     "dsline432"
+    ]
+   ],
+   "gate": "SATUR/mod2_rank5_pivots_and_all_even_columns",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "0",
+     "0",
+     "0",
+     "1/2",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "1/2"
+    ]
+   ],
+   "gate": "SATUR/w1_w2_half_columns_generate_torsion_Z2sq",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "lines27",
+     "ds36",
+     "tri45",
+     "int135",
+     "skew216",
+     "sixers72/2",
+     "sixerline432/2"
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "gate": "SATUR/saturated_basis_snf_1_7_and_columns_integer_combos",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 854,
+ "gates_total": 857,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
