@@ -6406,6 +6406,33 @@ class OrderedTupleOrthogonalComplementTests(unittest.TestCase):
         self.assertEqual(d["minor_2x2_gcd"], 1)
 
 
+class HeckeAlgebraDimensionTests(unittest.TestCase):
+    """Hecke algebra dimension of the 10 natural permutation modules (K3106)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "hecke_algebra_dimension.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_mi(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["multiplicities_Mi"],
+                         [11, 11, 2, 6, 20, 4, 7, 4, 9, 2])
+        self.assertEqual(d["sum_Mi"], 76)
+
+    def test_dim_end_and_gram_sum(self):
+        d = self.d
+        self.assertEqual(d["dim_End_W"], 848)
+        self.assertEqual(d["sum_Gram_H_entries"], 848)
+
+    def test_dimV_center(self):
+        d = self.d
+        self.assertEqual(d["dim_V"], 1881)
+        self.assertEqual(d["center_dimension"], 10)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -475,3 +475,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `OTORTH/*` (3) → **899 ゲート 0 失敗 / 576 テスト OK**。
 詳細ログ `2026-12-24-ordered-tuple-orthogonal-complement.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 31 / 丸 382–384): Hecke algebra 次元 848
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3106](../knowledge/items/K3106-hecke-algebra-end-w-dimension-848.md) | computation | computed | **Hecke algebra**: V dim1881, M_i=[11,11,2,6,20,4,7,4,9,2], dim End_W(V)=848=ΣM_i²=sum Gram H; center10 |
+
+新ゲート `HECKE/*` (3) → **902 ゲート 0 失敗 / 579 テスト OK**。
+詳細ログ `2026-12-24-hecke-algebra-dimension.md`。

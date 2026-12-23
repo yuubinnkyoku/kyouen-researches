@@ -9201,6 +9201,33 @@ def gate_ordered_tuple_orthogonal_complement():
     return {"dim": 2, "gram_det": 189, "det_factor": "3^3*7"}
 
 
+def gate_hecke_algebra_dimension():
+    """Hecke algebra dimension of the 10 natural permutation modules (K3106)."""
+    import json
+    with open(os.path.join(OUT, "hecke_algebra_dimension.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("HECKE/Mi_11_11_2_6_20_4_7_4_9_2_on_10_irreps",
+         all(ch.values())
+         and d["irreducible_rows"] == [1, 3, 6, 8, 11, 13, 15, 17, 20, 23]
+         and d["degrees"] == [1, 6, 15, 15, 20, 24, 30, 60, 64, 81]
+         and d["multiplicities_Mi"] == [11, 11, 2, 6, 20, 4, 7, 4, 9, 2]
+         and d["sum_Mi"] == 76
+         and ch["Mi_expected"] and ch["sum_Mi_76"],
+         [d["multiplicities_Mi"], d["sum_Mi"]])
+    gate("HECKE/dim_End_W_848_equals_sum_Gram_H",
+         d["dim_End_W"] == 848 and d["sum_Gram_H_entries"] == 848
+         and ch["dim_End_W_848"] and ch["sum_Gram_H_equals_dim"],
+         [d["dim_End_W"], d["sum_Gram_H_entries"]])
+    gate("HECKE/dimV_1881_center_10_blocks",
+         d["dim_V"] == 1881 and d["center_dimension"] == 10
+         and d["block_sizes"] == d["multiplicities_Mi"]
+         and ch["dim_V_1881"] and ch["center_dimension_10"],
+         [d["dim_V"], d["center_dimension"]])
+    return {"dim_End_W": 848, "dim_V": 1881, "Mi": d["multiplicities_Mi"]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9956,6 +9983,7 @@ def main():
     ordered_tuple_scheme_lattice_out = gate_ordered_tuple_scheme_lattice()
     full_exterior_symmetric_lattice_out = gate_full_exterior_symmetric_lattice()
     ordered_tuple_orthogonal_complement_out = gate_ordered_tuple_orthogonal_complement()
+    hecke_algebra_dimension_out = gate_hecke_algebra_dimension()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10258,6 +10286,7 @@ def main():
         "ordered_tuple_scheme_lattice": ordered_tuple_scheme_lattice_out,
         "full_exterior_symmetric_lattice": full_exterior_symmetric_lattice_out,
         "ordered_tuple_orthogonal_complement": ordered_tuple_orthogonal_complement_out,
+        "hecke_algebra_dimension": hecke_algebra_dimension_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

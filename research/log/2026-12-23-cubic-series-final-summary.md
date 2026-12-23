@@ -508,3 +508,14 @@ trace モーメントの文献照合、twist/H¹。
   v1 (support9), v2 (support21) が primitive; **Gram [[9,9],[9,30]], det=189=3³·7**。
   全 120 π^k・全 120 (π)_k・basic 10 π_S に直交。
 - 検証: **899 ゲート 0 失敗 / 576 テスト OK**; K3105 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 31 / 丸 382–384): Hecke algebra 次元 848
+
+詳細: `research/log/2026-12-24-hecke-algebra-dimension.md`。
+
+- K3106: V=⊕_{10 sets} C[S] (dim1881) の既約分解の重複度
+  M_i=[11,11,2,6,20,4,7,4,9,2] (10 irreps; Σ=76);
+  **dim End_W(V)=ΣM_i²=848** = Gram H の全 entries の和; center dim10。
+- 検証: **902 ゲート 0 失敗 / 579 テスト OK**; K3106 validation エラー 0。

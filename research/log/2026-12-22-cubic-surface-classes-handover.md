@@ -2282,3 +2282,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   R の 17 項選択の理由, e_2 幾何, g の意味/37 の起源, C12/C13, torsion W-加群解釈,
   Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 31 / 丸 382–384): Hecke algebra 次元 848
+
+詳細ログ: `research/log/2026-12-24-hecke-algebra-dimension.md`。
+
+- K3106: V=⊕_{10 sets} C[S] dim1881; 既約重複度 M_i=[11,11,2,6,20,4,7,4,9,2]
+  (10 irreps; Σ=76); dim End_W(V)=ΣM_i²=848 = Gram H の全 entries の和;
+  center dim10; 11 incidence maps はこの Hecke algebra の元。
+- 新ゲート HECKE/* 3 → **902 ゲート / 579 テスト** (0 failed, OK)。
+- 残り: 11 incidence maps が生成する部分代数の次元/積構造, v1,v2 の意味,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, C12/C13,
+  torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

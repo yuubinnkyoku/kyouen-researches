@@ -13267,10 +13267,45 @@
    ],
    "gate": "OTORTH/support_sizes_9_21",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     11,
+     11,
+     2,
+     6,
+     20,
+     4,
+     7,
+     4,
+     9,
+     2
+    ],
+    76
+   ],
+   "gate": "HECKE/Mi_11_11_2_6_20_4_7_4_9_2_on_10_irreps",
+   "ok": true
+  },
+  {
+   "detail": [
+    848,
+    848
+   ],
+   "gate": "HECKE/dim_End_W_848_equals_sum_Gram_H",
+   "ok": true
+  },
+  {
+   "detail": [
+    1881,
+    10
+   ],
+   "gate": "HECKE/dimV_1881_center_10_blocks",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 899,
+ "gates_total": 902,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13379,6 +13414,22 @@
   "n_classes": 34,
   "order": 14400,
   "rational": false
+ },
+ "hecke_algebra_dimension": {
+  "Mi": [
+   11,
+   11,
+   2,
+   6,
+   20,
+   4,
+   7,
+   4,
+   9,
+   2
+  ],
+  "dim_End_W": 848,
+  "dim_V": 1881
  },
  "incidence": {
   "collision": [
