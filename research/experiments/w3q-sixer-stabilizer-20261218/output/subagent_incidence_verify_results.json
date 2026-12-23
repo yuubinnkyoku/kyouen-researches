@@ -1,0 +1,2402 @@
+{
+ "algorithm_selftest": {
+  "all_true": true,
+  "bareiss_vs_fraction_rank_30_random": true,
+  "rank_MTM_equals_rank_M_30_random": true,
+  "trace_charpoly_pipeline": true
+ },
+ "character_checks": {
+  "F135->L_image_kernel_dims": true,
+  "F135->P_image_kernel_dims": true,
+  "I135->P_image_kernel_dims": true,
+  "L->DS_image_kernel_dims": true,
+  "L->P_image_kernel_dims": true,
+  "P->DS_image_kernel_dims": true,
+  "S->L_image_kernel_dims": true,
+  "S->P_image_kernel_dims": true,
+  "SF432->L_image_kernel_dims": true,
+  "SF432->P_image_kernel_dims": true,
+  "SF432->S_image_kernel_dims": true,
+  "character_interprets_match_json": true,
+  "character_table_row_orthonormal_with_class_sizes": true,
+  "class_keys_match_field_spectrum": true,
+  "class_sizes_match_group_enumeration": true,
+  "class_sizes_sum_51840": true,
+  "decomposition_dimensions_match_set_sizes": true,
+  "decompositions_integral_and_nonnegative": true,
+  "decompositions_match_we6_set_census": true,
+  "decompositions_reconstruct_fixed_points": true,
+  "degrees_square_sum_51840": true,
+  "fixed_counts_match_census_cycle_types": true,
+  "group_order_51840": true,
+  "identity_character_equals_degree": true,
+  "image_kernel_dims_all_ok": true,
+  "labels_match_field_spectrum": true,
+  "trivial_character_row_is_1": true
+ },
+ "character_details": {
+  "character_decompositions_recomputed": {
+   "ds36": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     8,
+     15,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "flags135": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     11,
+     20,
+     2
+    ],
+    [
+     13,
+     24,
+     1
+    ],
+    [
+     20,
+     64,
+     1
+    ]
+   ],
+   "int135": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     11,
+     20,
+     2
+    ],
+    [
+     13,
+     24,
+     1
+    ],
+    [
+     20,
+     64,
+     1
+    ]
+   ],
+   "lines27": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ]
+   ],
+   "sixerline432": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     2
+    ],
+    [
+     6,
+     15,
+     1
+    ],
+    [
+     8,
+     15,
+     1
+    ],
+    [
+     11,
+     20,
+     3
+    ],
+    [
+     15,
+     30,
+     2
+    ],
+    [
+     17,
+     60,
+     1
+    ],
+    [
+     20,
+     64,
+     2
+    ],
+    [
+     23,
+     81,
+     1
+    ]
+   ],
+   "sixers72": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     8,
+     15,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ],
+    [
+     15,
+     30,
+     1
+    ]
+   ],
+   "tri45": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     20,
+     1
+    ],
+    [
+     13,
+     24,
+     1
+    ]
+   ]
+  },
+  "character_interprets_recomputed": {
+   "F135->L": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      13,
+      24,
+      1
+     ],
+     [
+      20,
+      64,
+      1
+     ]
+    ],
+    "kernel_target": []
+   },
+   "F135->P": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      13,
+      24,
+      1
+     ],
+     [
+      20,
+      64,
+      1
+     ]
+    ],
+    "kernel_target": [
+     [
+      13,
+      24,
+      1
+     ]
+    ]
+   },
+   "I135->P": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      13,
+      24,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      20,
+      64,
+      1
+     ]
+    ],
+    "kernel_target": []
+   },
+   "L->DS": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      3,
+      6,
+      1
+     ]
+    ],
+    "kernel_target": [
+     [
+      8,
+      15,
+      1
+     ]
+    ]
+   },
+   "L->P": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      3,
+      6,
+      1
+     ]
+    ],
+    "kernel_target": [
+     [
+      13,
+      24,
+      1
+     ]
+    ]
+   },
+   "P->DS": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      13,
+      24,
+      1
+     ]
+    ],
+    "kernel_target": [
+     [
+      8,
+      15,
+      1
+     ]
+    ]
+   },
+   "S->L": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      8,
+      15,
+      1
+     ],
+     [
+      15,
+      30,
+      1
+     ]
+    ],
+    "kernel_target": []
+   },
+   "S->P": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      8,
+      15,
+      1
+     ],
+     [
+      15,
+      30,
+      1
+     ]
+    ],
+    "kernel_target": [
+     [
+      13,
+      24,
+      1
+     ]
+    ]
+   },
+   "SF432->L": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      8,
+      15,
+      1
+     ],
+     [
+      11,
+      20,
+      2
+     ],
+     [
+      15,
+      30,
+      2
+     ],
+     [
+      17,
+      60,
+      1
+     ],
+     [
+      20,
+      64,
+      2
+     ],
+     [
+      23,
+      81,
+      1
+     ]
+    ],
+    "kernel_target": []
+   },
+   "SF432->P": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      3,
+      6,
+      2
+     ],
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      8,
+      15,
+      1
+     ],
+     [
+      11,
+      20,
+      2
+     ],
+     [
+      15,
+      30,
+      2
+     ],
+     [
+      17,
+      60,
+      1
+     ],
+     [
+      20,
+      64,
+      2
+     ],
+     [
+      23,
+      81,
+      1
+     ]
+    ],
+    "kernel_target": [
+     [
+      13,
+      24,
+      1
+     ]
+    ]
+   },
+   "SF432->S": {
+    "dims_ok": true,
+    "image": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      8,
+      15,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      15,
+      30,
+      1
+     ]
+    ],
+    "kernel_source": [
+     [
+      3,
+      6,
+      1
+     ],
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      11,
+      20,
+      2
+     ],
+     [
+      15,
+      30,
+      1
+     ],
+     [
+      17,
+      60,
+      1
+     ],
+     [
+      20,
+      64,
+      2
+     ],
+     [
+      23,
+      81,
+      1
+     ]
+    ],
+    "kernel_target": []
+   }
+  },
+  "class_sizes": {
+   "C1": 1,
+   "C10": 1440,
+   "C11": 80,
+   "C12": 720,
+   "C13": 4320,
+   "C14": 5760,
+   "C15": 5184,
+   "C16": 36,
+   "C17": 540,
+   "C18": 1620,
+   "C19": 540,
+   "C2": 270,
+   "C20": 6480,
+   "C21": 1440,
+   "C22": 1440,
+   "C23": 4320,
+   "C24": 4320,
+   "C25": 5184,
+   "C3": 45,
+   "C4": 540,
+   "C5": 3240,
+   "C6": 240,
+   "C7": 1440,
+   "C8": 2160,
+   "C9": 480
+  },
+  "rank21_image_forcing": {
+   "F135->P": {
+    "all_submodules_of_dim_rank": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       11,
+       20,
+       1
+      ]
+     ]
+    ],
+    "constant_domain_vector_in_image_from_row_sums": true,
+    "image_rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "target_decomposition": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      13,
+      24,
+      1
+     ]
+    ],
+    "target_scheme": "tri45",
+    "unique_submodule_is_trivial_plus_row11": true
+   },
+   "L->DS": {
+    "all_submodules_of_dim_rank": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       11,
+       20,
+       1
+      ]
+     ]
+    ],
+    "constant_domain_vector_in_image_from_row_sums": true,
+    "image_rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "target_decomposition": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      8,
+      15,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "target_scheme": "ds36",
+    "unique_submodule_is_trivial_plus_row11": true
+   },
+   "L->P": {
+    "all_submodules_of_dim_rank": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       11,
+       20,
+       1
+      ]
+     ]
+    ],
+    "constant_domain_vector_in_image_from_row_sums": true,
+    "image_rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "target_decomposition": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      13,
+      24,
+      1
+     ]
+    ],
+    "target_scheme": "tri45",
+    "unique_submodule_is_trivial_plus_row11": true
+   },
+   "P->DS": {
+    "all_submodules_of_dim_rank": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       11,
+       20,
+       1
+      ]
+     ]
+    ],
+    "constant_domain_vector_in_image_from_row_sums": true,
+    "image_rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "target_decomposition": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      8,
+      15,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "target_scheme": "ds36",
+    "unique_submodule_is_trivial_plus_row11": true
+   },
+   "S->P": {
+    "all_submodules_of_dim_rank": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       11,
+       20,
+       1
+      ]
+     ]
+    ],
+    "constant_domain_vector_in_image_from_row_sums": true,
+    "image_rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "target_decomposition": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      13,
+      24,
+      1
+     ]
+    ],
+    "target_scheme": "tri45",
+    "unique_submodule_is_trivial_plus_row11": true
+   },
+   "SF432->P": {
+    "all_submodules_of_dim_rank": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       11,
+       20,
+       1
+      ]
+     ]
+    ],
+    "constant_domain_vector_in_image_from_row_sums": true,
+    "image_rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ]
+    ],
+    "target_decomposition": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      11,
+      20,
+      1
+     ],
+     [
+      13,
+      24,
+      1
+     ]
+    ],
+    "target_scheme": "tri45",
+    "unique_submodule_is_trivial_plus_row11": true
+   }
+  }
+ },
+ "discrepancies": [],
+ "equivariance": {
+  "F135->L": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "F135->P": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "I135->P": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "L->DS": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "L->P": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "P->DS": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "S->L": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "S->P": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "SF432->L": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "SF432->P": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "SF432->S": {
+   "all_true": true,
+   "generators_tested": 6,
+   "per_generator": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "experiment_dir": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w3q-sixer-stabilizer-20261218",
+ "input_sha256": {
+  "e6.py": "391db4474e1a79f10303b5990b269ab431aaaaefe8d0892fd6e4755b98cfa6c7",
+  "incidence_operators.py": "89736835e1703fe48730f1e687d5fd715335e772c0252f0de26ae297c259d025",
+  "output/field_spectrum.json": "e9c923c6625d56b6c2169e9aac232743fc024e077ac02059a3fe3b739f7e6bb0",
+  "output/incidence_operators.json": "c9221406cf5d1b6497473c0cd6dd21c870d8dcb3fe5cd1455e52050758775367",
+  "output/incidence_operators.log": "c1c4c35b886901b0019b7361d89b451ac1751be90500cbefe2e3b6431015428b",
+  "output/w_e6_character_table.json": "bfcaaff2dbb9a5b6ddd71de6a301851edc0dd1c9b99e33ed2742ec2bddc52ee1",
+  "output/we6_set_census.json": "e0e4f04de1173ed296ae6c3bb2902c43df87be72bc0f41d7a0a8d6c8403bffed",
+  "sixer_fixed_counts.py": "2db36be1fecf285c1cc54910ab564ddd7907fd80e99f8aceb54628b67298b3b8",
+  "tritangent_fixed_counts.py": "8f4d61c9a5356fe485ab4fa2eb108443554bc5ae353ba027f7a743670df64890"
+ },
+ "json_character_interprets_match": true,
+ "json_checks_match": true,
+ "json_results_field_matches": {
+  "F135->L": true,
+  "F135->P": true,
+  "I135->P": true,
+  "L->DS": true,
+  "L->P": true,
+  "P->DS": true,
+  "S->L": true,
+  "S->P": true,
+  "SF432->L": true,
+  "SF432->P": true,
+  "SF432->S": true
+ },
+ "json_verification_strings_ok": {
+  "F135->L": true,
+  "F135->P": true,
+  "I135->P": true,
+  "L->DS": true,
+  "L->P": true,
+  "P->DS": true,
+  "S->L": true,
+  "S->P": true,
+  "SF432->L": true,
+  "SF432->P": true,
+  "SF432->S": true
+ },
+ "map_extra": {
+  "F135->L": {
+   "A_is_scalar": true,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -135,
+    8775,
+    -365625,
+    10968750,
+    -252281250
+   ],
+   "charpoly_coeffs_tail": [
+    174343585968017578125,
+    -104606151580810546875,
+    40233135223388671875,
+    -7450580596923828125
+   ],
+   "charpoly_degree": 27,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "5": 27
+   },
+   "col_sum": 5,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "5": 27
+   },
+   "entry_values": {
+    "0": 3510,
+    "1": 135
+   },
+   "matrix_shape": [
+    135,
+    27
+   ],
+   "nullities": {
+    "0": 0,
+    "5": 27
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 27,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": true,
+   "rank_A_by_bareiss": 27,
+   "rank_M_by_bareiss": 27,
+   "rank_expected_matches_claim": true,
+   "row_sum": 1,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": 5,
+   "tr_A": 135,
+   "tr_A_to_n_last": 201165676116943359375,
+   "traces_k1_to_n_match": true
+  },
+  "F135->P": {
+   "A_is_scalar": false,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -675,
+    216000,
+    -43605000,
+    6232950000,
+    -671080950000
+   ],
+   "charpoly_coeffs_tail": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "charpoly_degree": 45,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "30": 20,
+    "75": 1
+   },
+   "col_sum": 15,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "30": 20,
+    "75": 1
+   },
+   "entry_values": {
+    "0": 5400,
+    "1": 675
+   },
+   "matrix_shape": [
+    135,
+    45
+   ],
+   "nullities": {
+    "0": 24,
+    "30": 20,
+    "75": 1
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 45,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": false,
+   "rank_A_by_bareiss": 21,
+   "rank_M_by_bareiss": 21,
+   "rank_expected_matches_claim": true,
+   "row_sum": 5,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": null,
+   "tr_A": 675,
+   "tr_A_to_n_last": 2386474799099523218168877377323792350303410965621506392153605702333152294158935546875,
+   "traces_k1_to_n_match": true
+  },
+  "I135->P": {
+   "A_is_scalar": true,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -135,
+    8910,
+    -383130,
+    12068595,
+    -296887437
+   ],
+   "charpoly_coeffs_tail": [
+    1552655455776160377175710,
+    -324974397720591706850730,
+    44314690598262505479645,
+    -2954312706550833698643
+   ],
+   "charpoly_degree": 45,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "3": 45
+   },
+   "col_sum": 3,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "3": 45
+   },
+   "entry_values": {
+    "0": 5940,
+    "1": 135
+   },
+   "matrix_shape": [
+    135,
+    45
+   ],
+   "nullities": {
+    "0": 0,
+    "3": 45
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 45,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": true,
+   "rank_A_by_bareiss": 45,
+   "rank_M_by_bareiss": 45,
+   "rank_expected_matches_claim": true,
+   "row_sum": 1,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": 3,
+   "tr_A": 135,
+   "tr_A_to_n_last": 132944071794787516438935,
+   "traces_k1_to_n_match": true
+  },
+  "L->DS": {
+   "A_is_scalar": false,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -432,
+    73440,
+    -7223040,
+    478690560,
+    -23147347968
+   ],
+   "charpoly_coeffs_tail": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "charpoly_degree": 36,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "12": 20,
+    "192": 1
+   },
+   "col_sum": 12,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "12": 20,
+    "192": 1
+   },
+   "entry_values": {
+    "0": 540,
+    "1": 432
+   },
+   "matrix_shape": [
+    27,
+    36
+   ],
+   "nullities": {
+    "0": 15,
+    "12": 20,
+    "192": 1
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 36,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": false,
+   "rank_A_by_bareiss": 21,
+   "rank_M_by_bareiss": 21,
+   "rank_expected_matches_claim": true,
+   "row_sum": 16,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": null,
+   "tr_A": 432,
+   "tr_A_to_n_last": 15806810010283289970107969412614955751300561575874932380301334936506827340225970176,
+   "traces_k1_to_n_match": true
+  },
+  "L->P": {
+   "A_is_scalar": false,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -135,
+    8640,
+    -348840,
+    9972720,
+    -214745904
+   ],
+   "charpoly_coeffs_tail": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "charpoly_degree": 45,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "15": 1,
+    "6": 20
+   },
+   "col_sum": 3,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "15": 1,
+    "6": 20
+   },
+   "entry_values": {
+    "0": 1080,
+    "1": 135
+   },
+   "matrix_shape": [
+    27,
+    45
+   ],
+   "nullities": {
+    "0": 24,
+    "15": 1,
+    "6": 20
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 45,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": false,
+   "rank_A_by_bareiss": 21,
+   "rank_M_by_bareiss": 21,
+   "rank_expected_matches_claim": true,
+   "row_sum": 5,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": null,
+   "tr_A": 135,
+   "tr_A_to_n_last": 83966617312138219284299786982522389686256646345458895,
+   "traces_k1_to_n_match": true
+  },
+  "P->DS": {
+   "A_is_scalar": false,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -4320,
+    5132160,
+    -3262187520,
+    1355651665920,
+    -404986000048128
+   ],
+   "charpoly_coeffs_tail": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "charpoly_degree": 36,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "2880": 1,
+    "72": 20
+   },
+   "col_sum": 60,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "2880": 1,
+    "72": 20
+   },
+   "entry_values": {
+    "0": 540,
+    "2": 1080
+   },
+   "matrix_shape": [
+    45,
+    36
+   ],
+   "nullities": {
+    "0": 15,
+    "2880": 1,
+    "72": 20
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 36,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": false,
+   "rank_A_by_bareiss": 21,
+   "rank_M_by_bareiss": 21,
+   "rank_expected_matches_claim": true,
+   "row_sum": 48,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": null,
+   "tr_A": 4320,
+   "tr_A_to_n_last": 34524671845464404520035236225343969558513120964474447854325868362237920550434883054273308544889638419673822443683476060241920,
+   "traces_k1_to_n_match": true
+  },
+  "S->L": {
+   "A_is_scalar": false,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -432,
+    84456,
+    -10000800,
+    808606800,
+    -47674500480
+   ],
+   "charpoly_coeffs_tail": [
+    4780774688479312738045132800,
+    -4493548492243626232670846976,
+    2682068794051937098040082432,
+    -764031466554854484901625856
+   ],
+   "charpoly_degree": 27,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "36": 6,
+    "6": 20,
+    "96": 1
+   },
+   "col_sum": 16,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "36": 6,
+    "6": 20,
+    "96": 1
+   },
+   "entry_values": {
+    "0": 1512,
+    "1": 432
+   },
+   "matrix_shape": [
+    72,
+    27
+   ],
+   "nullities": {
+    "0": 0,
+    "36": 6,
+    "6": 20,
+    "96": 1
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 27,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": true,
+   "rank_A_by_bareiss": 27,
+   "rank_M_by_bareiss": 27,
+   "rank_expected_matches_claim": true,
+   "row_sum": 6,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": null,
+   "tr_A": 432,
+   "tr_A_to_n_last": 332141614262634874580747009626081377738638302182899712,
+   "traces_k1_to_n_match": true
+  },
+  "S->P": {
+   "A_is_scalar": false,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -2160,
+    1283040,
+    -407773440,
+    84728229120,
+    -12655812501504
+   ],
+   "charpoly_coeffs_tail": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "charpoly_degree": 45,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "1440": 1,
+    "36": 20
+   },
+   "col_sum": 48,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "1440": 1,
+    "36": 20
+   },
+   "entry_values": {
+    "0": 1080,
+    "1": 2160
+   },
+   "matrix_shape": [
+    72,
+    45
+   ],
+   "nullities": {
+    "0": 24,
+    "1440": 1,
+    "36": 20
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 45,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": false,
+   "rank_A_by_bareiss": 21,
+   "rank_M_by_bareiss": 21,
+   "rank_expected_matches_claim": true,
+   "row_sum": 30,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": null,
+   "tr_A": 2160,
+   "tr_A_to_n_last": 13375565248934352031245861515653274879560267436972842215671280963977859212143562326055490332576898077982976974480314572217985653027559199211520,
+   "traces_k1_to_n_match": true
+  },
+  "SF432->L": {
+   "A_is_scalar": true,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -432,
+    89856,
+    -11980800,
+    1150156800,
+    -84651540480
+   ],
+   "charpoly_coeffs_tail": [
+    231742375354223187461116054732800,
+    -444945360680108519925342825086976,
+    547625059298595101446575784722432,
+    -324518553658426726783156020576256
+   ],
+   "charpoly_degree": 27,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "16": 27
+   },
+   "col_sum": 16,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "16": 27
+   },
+   "entry_values": {
+    "0": 11232,
+    "1": 432
+   },
+   "matrix_shape": [
+    432,
+    27
+   ],
+   "nullities": {
+    "0": 0,
+    "16": 27
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 27,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": true,
+   "rank_A_by_bareiss": 27,
+   "rank_M_by_bareiss": 27,
+   "rank_expected_matches_claim": true,
+   "row_sum": 1,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": 16,
+   "tr_A": 432,
+   "tr_A_to_n_last": 8762000948777521623145212555558912,
+   "traces_k1_to_n_match": true
+  },
+  "SF432->P": {
+   "A_is_scalar": false,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -2160,
+    2211840,
+    -1428848640,
+    653572177920,
+    -225177401032704
+   ],
+   "charpoly_coeffs_tail": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "charpoly_degree": 45,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "240": 1,
+    "96": 20
+   },
+   "col_sum": 48,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "240": 1,
+    "96": 20
+   },
+   "entry_values": {
+    "0": 17280,
+    "1": 2160
+   },
+   "matrix_shape": [
+    432,
+    45
+   ],
+   "nullities": {
+    "0": 24,
+    "240": 1,
+    "96": 20
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 45,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": false,
+   "rank_A_by_bareiss": 21,
+   "rank_M_by_bareiss": 21,
+   "rank_expected_matches_claim": true,
+   "row_sum": 5,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": null,
+   "tr_A": 2160,
+   "tr_A_to_n_last": 128678466612444367321350995501573955617287367038693802045709050583041919080604904809103207942878890840555520,
+   "traces_k1_to_n_match": true
+  },
+  "SF432->S": {
+   "A_is_scalar": true,
+   "A_symmetric": true,
+   "charpoly_coeffs_head": [
+    1,
+    -432,
+    92016,
+    -12882240,
+    1333311840,
+    -108798246144
+   ],
+   "charpoly_coeffs_tail": [
+    -29374731880603951571907554138317126493813013471133370941440,
+    7553502483583873261347656778424403955551917749720009670656,
+    -1276648307084598297692561709029476724882014267558311493632,
+    106387358923716524807713475752456393740167855629859291136
+   ],
+   "charpoly_degree": 72,
+   "charpoly_matches_claimed": true,
+   "claimed_nonzero_spectrum": {
+    "6": 72
+   },
+   "col_sum": 6,
+   "col_sums_constant": true,
+   "computed_nonzero_spectrum": {
+    "6": 72
+   },
+   "entry_values": {
+    "0": 30672,
+    "1": 432
+   },
+   "matrix_shape": [
+    432,
+    72
+   ],
+   "nullities": {
+    "0": 0,
+    "6": 72
+   },
+   "nullity_proof_ok": true,
+   "nullity_sum": 72,
+   "prompt_dim_matches": true,
+   "prompt_spectrum_matches": true,
+   "rank_A_by_bareiss": 72,
+   "rank_M_by_bareiss": 72,
+   "rank_expected_matches_claim": true,
+   "row_sum": 1,
+   "rowsums_expected_matches_claim": true,
+   "scalar_constant": 6,
+   "tr_A": 432,
+   "tr_A_to_n_last": 7659889842507589786155370254176860349292085605349868961792,
+   "traces_k1_to_n_match": true
+  }
+ },
+ "map_results": {
+  "F135->L": {
+   "cokernel_dim_target": 0,
+   "domain": 135,
+   "kernel_dim_domain": 108,
+   "rank": 27,
+   "row_sum": 1,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     5,
+     27
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 27,
+   "verification": "A == 5 I_27 exactly"
+  },
+  "F135->P": {
+   "cokernel_dim_target": 24,
+   "domain": 135,
+   "kernel_dim_domain": 114,
+   "rank": 21,
+   "row_sum": 5,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     75,
+     1
+    ],
+    [
+     30,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "nullity(A-lambda I) exact for every claimed lambda; direct integer tr(A^k), k=1..45; Newton charpoly"
+  },
+  "I135->P": {
+   "cokernel_dim_target": 0,
+   "domain": 135,
+   "kernel_dim_domain": 90,
+   "rank": 45,
+   "row_sum": 1,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     3,
+     45
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "A == 3 I_45 exactly"
+  },
+  "L->DS": {
+   "cokernel_dim_target": 15,
+   "domain": 27,
+   "kernel_dim_domain": 6,
+   "rank": 21,
+   "row_sum": 16,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     192,
+     1
+    ],
+    [
+     12,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 36,
+   "verification": "nullity(A-lambda I) exact for every claimed lambda; direct integer tr(A^k), k=1..36; Newton charpoly"
+  },
+  "L->P": {
+   "cokernel_dim_target": 24,
+   "domain": 27,
+   "kernel_dim_domain": 6,
+   "rank": 21,
+   "row_sum": 5,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     15,
+     1
+    ],
+    [
+     6,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "nullity(A-lambda I) exact for every claimed lambda; direct integer tr(A^k), k=1..45; Newton charpoly"
+  },
+  "P->DS": {
+   "cokernel_dim_target": 15,
+   "domain": 45,
+   "kernel_dim_domain": 24,
+   "rank": 21,
+   "row_sum": 48,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     2880,
+     1
+    ],
+    [
+     72,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 36,
+   "verification": "nullity(A-lambda I) exact for every claimed lambda; direct integer tr(A^k), k=1..36; Newton charpoly"
+  },
+  "S->L": {
+   "cokernel_dim_target": 0,
+   "domain": 72,
+   "kernel_dim_domain": 45,
+   "rank": 27,
+   "row_sum": 6,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     96,
+     1
+    ],
+    [
+     36,
+     6
+    ],
+    [
+     6,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 27,
+   "verification": "nullity(A-lambda I) exact for every claimed lambda; direct integer tr(A^k), k=1..27; Newton charpoly"
+  },
+  "S->P": {
+   "cokernel_dim_target": 24,
+   "domain": 72,
+   "kernel_dim_domain": 51,
+   "rank": 21,
+   "row_sum": 30,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     1440,
+     1
+    ],
+    [
+     36,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "nullity(A-lambda I) exact for every claimed lambda; direct integer tr(A^k), k=1..45; Newton charpoly"
+  },
+  "SF432->L": {
+   "cokernel_dim_target": 0,
+   "domain": 432,
+   "kernel_dim_domain": 405,
+   "rank": 27,
+   "row_sum": 1,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     16,
+     27
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 27,
+   "verification": "A == 16 I_27 exactly"
+  },
+  "SF432->P": {
+   "cokernel_dim_target": 24,
+   "domain": 432,
+   "kernel_dim_domain": 411,
+   "rank": 21,
+   "row_sum": 5,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     240,
+     1
+    ],
+    [
+     96,
+     20
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 45,
+   "verification": "nullity(A-lambda I) exact for every claimed lambda; direct integer tr(A^k), k=1..45; Newton charpoly"
+  },
+  "SF432->S": {
+   "cokernel_dim_target": 0,
+   "domain": 432,
+   "kernel_dim_domain": 360,
+   "rank": 72,
+   "row_sum": 1,
+   "row_sums_constant": true,
+   "spectrum_MtM": [
+    [
+     6,
+     72
+    ]
+   ],
+   "spectrum_verified": true,
+   "target": 72,
+   "verification": "A == 6 I_72 exactly"
+  }
+ },
+ "negative_controls": {
+  "all_controls_ok": true,
+  "correct_claim_L->P_accepted": true,
+  "mutated_entry_row_sum_not_constant_detected": true,
+  "wrong_claim_L->P_16_1_6_20": {
+   "nullities": {
+    "0": 24,
+    "16": 0,
+    "6": 20
+   },
+   "nullity_sum": 44,
+   "rejected": true,
+   "traces_match_wrong": false
+  }
+ },
+ "object_checks": {
+  "double_sixes_count_36_unique": true,
+  "each_intersecting_pair_in_unique_plane": true,
+  "each_line_in_16_double_sixes": true,
+  "each_line_in_16_sixers": true,
+  "each_line_in_5_planes": true,
+  "flags_count_135": true,
+  "lines_distinct_27": true,
+  "lines_equal_e6_lines": true,
+  "meet_equals_e6_meet_matrix": true,
+  "partner_involution_and_5crossprofile": true,
+  "planes_count_45_exhaustive_3cliques": true,
+  "planes_match_h_class_closure": true,
+  "sixerline_incidences_count_432": true,
+  "sixers_count_72_exhaustive_C27_6": true,
+  "sixers_pairwise_skew_size6": true,
+  "srg_27_10_1_5": true,
+  "unique_partner_sixer_for_all_72": true
+ },
+ "object_details": {
+  "counts": {
+   "double_sixes": 36,
+   "intersecting_pairs": 135,
+   "line_plane_flags": 135,
+   "lines": 27,
+   "sixer_line_incidences": 432,
+   "sixers": 72,
+   "tritangent_planes": 45
+  },
+  "double_sixe_partner_map": {
+   "0": 71,
+   "1": 51,
+   "10": 60,
+   "11": 22,
+   "12": 30,
+   "13": 36,
+   "14": 41,
+   "15": 46,
+   "16": 61,
+   "17": 62,
+   "18": 63,
+   "19": 64,
+   "2": 52,
+   "20": 65,
+   "21": 66,
+   "22": 11,
+   "23": 31,
+   "24": 37,
+   "25": 42,
+   "26": 47,
+   "27": 67,
+   "28": 68,
+   "29": 69,
+   "3": 53,
+   "30": 12,
+   "31": 23,
+   "32": 38,
+   "33": 43,
+   "34": 48,
+   "35": 70,
+   "36": 13,
+   "37": 24,
+   "38": 32,
+   "39": 44,
+   "4": 54,
+   "40": 49,
+   "41": 14,
+   "42": 25,
+   "43": 33,
+   "44": 39,
+   "45": 50,
+   "46": 15,
+   "47": 26,
+   "48": 34,
+   "49": 40,
+   "5": 55,
+   "50": 45,
+   "51": 1,
+   "52": 2,
+   "53": 3,
+   "54": 4,
+   "55": 5,
+   "56": 6,
+   "57": 7,
+   "58": 8,
+   "59": 9,
+   "6": 56,
+   "60": 10,
+   "61": 16,
+   "62": 17,
+   "63": 18,
+   "64": 19,
+   "65": 20,
+   "66": 21,
+   "67": 27,
+   "68": 28,
+   "69": 29,
+   "7": 57,
+   "70": 35,
+   "71": 0,
+   "8": 58,
+   "9": 59
+  },
+  "ds_pairs": [
+   [
+    0,
+    71
+   ],
+   [
+    1,
+    51
+   ],
+   [
+    2,
+    52
+   ],
+   [
+    3,
+    53
+   ],
+   [
+    4,
+    54
+   ],
+   [
+    5,
+    55
+   ],
+   [
+    6,
+    56
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    8,
+    58
+   ],
+   [
+    9,
+    59
+   ],
+   [
+    10,
+    60
+   ],
+   [
+    11,
+    22
+   ],
+   [
+    12,
+    30
+   ],
+   [
+    13,
+    36
+   ],
+   [
+    14,
+    41
+   ],
+   [
+    15,
+    46
+   ],
+   [
+    16,
+    61
+   ],
+   [
+    17,
+    62
+   ],
+   [
+    18,
+    63
+   ],
+   [
+    19,
+    64
+   ],
+   [
+    20,
+    65
+   ],
+   [
+    21,
+    66
+   ],
+   [
+    23,
+    31
+   ],
+   [
+    24,
+    37
+   ],
+   [
+    25,
+    42
+   ],
+   [
+    26,
+    47
+   ],
+   [
+    27,
+    67
+   ],
+   [
+    28,
+    68
+   ],
+   [
+    29,
+    69
+   ],
+   [
+    32,
+    38
+   ],
+   [
+    33,
+    43
+   ],
+   [
+    34,
+    48
+   ],
+   [
+    35,
+    70
+   ],
+   [
+    39,
+    44
+   ],
+   [
+    40,
+    49
+   ],
+   [
+    45,
+    50
+   ]
+  ],
+  "meet_graph": {
+   "degree": 10,
+   "intersecting_pairs": 135,
+   "lambda": 1,
+   "mu": 5,
+   "n": 27,
+   "skew_pairs": 216
+  },
+  "sixer_enumeration": {
+   "count": 72,
+   "method": "exhaustive C(27,6)=296010 subset scan"
+  }
+ },
+ "prompt_table_matches": {
+  "F135->L": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "F135->P": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "I135->P": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "L->DS": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "L->P": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "P->DS": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "S->L": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "S->P": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "SF432->L": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "SF432->P": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  },
+  "SF432->S": {
+   "dim": true,
+   "rank": true,
+   "rowsum": true,
+   "spectrum": true
+  }
+ },
+ "read_only_repo": true,
+ "repo_root": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches",
+ "structural_cross_checks": {
+  "A_F135->L_equals_5_I_27": true,
+  "A_F135->P_equals_5_A_L->P": true,
+  "A_I135->P_equals_3_I_45": true,
+  "A_L->P_diag_3_offdiag_0_or_1": true,
+  "A_S->L_equals_16I_plus_5_skew_adjacency": true,
+  "A_SF432->L_equals_16_I_27": true,
+  "A_SF432->P_equals_16_A_L->P": true,
+  "A_SF432->S_equals_6_I_72": true,
+  "F135->L_rows_are_unit_vectors_at_line": true,
+  "F135->P_rows_are_L->P_rows_of_flag_line": true,
+  "S->P_entries_are_0_or_1": true,
+  "SF432->L_rows_are_unit_vectors_at_line": true,
+  "SF432->P_rows_are_L->P_rows_of_incidence_line": true,
+  "SF432->S_rows_are_unit_vectors_at_sixer": true,
+  "all_true": true
+ },
+ "summary": {
+  "algorithm_selftest_all_true": true,
+  "all_json_checks_true": true,
+  "all_matrix_spectrum_checks_true": true,
+  "all_object_checks_true": true,
+  "all_row_sum_checks_true": true,
+  "equivariance_all_true": true,
+  "json_character_interprets_match": true,
+  "json_checks_match": true,
+  "json_results_fields_match": true,
+  "json_verification_strings_ok": true,
+  "n_discrepancies": 0,
+  "n_maps": 11,
+  "negative_controls_all_ok": true,
+  "prompt_table_all_match": true,
+  "structural_cross_checks_all_true": true
+ },
+ "title": "Independent verification of K3086 incidence_operators.py / incidence_operators.json",
+ "verdict": "PASS (no discrepancies)",
+ "verifier": "incidence-verifier (independent teammate)"
+}

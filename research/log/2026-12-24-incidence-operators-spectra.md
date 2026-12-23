@@ -26,7 +26,11 @@ incidence/overlap 行列 M について A=M^T M の全スペクトルを trace p
   row sums constant; image/kernel 次元一致 — checks all True。
 - 観察: 同じ target 45 でも I135→P は rank45 (full) だが F135→P, SF432→P は
   rank21 (image 1+χ20)。target が planes/DS の rank21 maps は χ24/χ15' を落とす。
-- 独立 DSH subagent incidence-verifier に再計算を依頼 (結果追記予定)。
+- **DSH subagent incidence-verifier: PASS — no discrepancies** (report/script/results
+  を repo に保存): objects 17/17, Bareiss ranks, nullities(A−λI), exact traces,
+  Newton charpoly, equivariance all 11 maps on 6 generators, JSON checks 33/33,
+  image=1+χ20, **14/14 structural cross-checks** (A_F135→P=5·A_L→P,
+  A_SF432→P=16·A_L→P, A_S→L=16I+5·skew adjacency), negative controls。
 
 ## 検証・数値
 

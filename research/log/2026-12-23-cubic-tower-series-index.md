@@ -272,4 +272,5 @@ DSH dist-verifier: PASS (all eight items; 2352 probs nonnegative; 240 TV; 1212/1
 | [K3086](../knowledge/items/K3086-incidence-operators-spectra.md) | computation | computed | **incidence operators の rank と整数 spectrum**: 11 maps; rank21 は image=1⊕χ20 (L→P 15¹,6²⁰; L→DS 192¹,12²⁰; S→P 1440¹,36²⁰; P→DS 2880¹,72²⁰; F135→P 75¹,30²⁰; SF432→P 240¹,96²⁰); S→L 96¹,36⁶,6²⁰; scalar maps 3⁴⁵,5²⁷,16²⁷,6⁷² |
 
 新ゲート `INCID/*` (3) → **844 ゲート 0 失敗 / 521 テスト OK**。
+DSH incidence-verifier: PASS (no discrepancies; exact Bareiss/traces/equivariance)。
 詳細ログ `2026-12-24-incidence-operators-spectra.md`。

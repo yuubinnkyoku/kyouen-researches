@@ -1994,5 +1994,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   F135→P 75¹,30²⁰; SF432→P 240¹,96²⁰ — すべて image=1⊕χ20; kernel は補空間。
   S→L 96¹,36⁶,6²⁰ (full27); I135→P 3⁴⁵; F135→L 5²⁷; SF432→L 16²⁷; SF432→S 6⁷²。
 - 新ゲート INCID/* 3 → **844 ゲート / 521 テスト** (0 failed, OK)。
+- DSH incidence-verifier: PASS (no discrepancies; 17/17 objects, exact Bareiss/traces,
+  equivariance all 11 maps, 14/14 structural cross-checks)。
 - 残り: Hecke 代数全体・image 1+χ20 条件, 分布漸近, g45/g20/40, F3 拡張, E7/E8,
   Gassmann/分離能, zeta pullback, twist/H¹。

@@ -287,3 +287,5 @@ trace モーメントの文献照合、twist/H¹。
   SF432→P 240¹,96²⁰。S→L 96¹,36⁶,6²⁰ (full27); I135→P 3⁴⁵;
   F135→L 5²⁷; SF432→L 16²⁷; SF432→S 6⁷²。
 - 検証: **844 ゲート 0 失敗 / 521 テスト OK**; K3086 validation エラー 0。
+  DSH incidence-verifier: PASS (no discrepancies; exact ranks/traces/equivariance;
+  14/14 structural cross-checks)。

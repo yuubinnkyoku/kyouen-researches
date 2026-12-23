@@ -38,7 +38,16 @@ artifacts:
   note: "実行ログ: 11 行の rank/spectrum と checks"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
   role: verifier
-  note: "INCID/* ゲート (追加予定)"
+  note: "INCID/* 3 ゲート (実装済み)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/verify_incidence_operators.py
+  role: verifier
+  note: "DSH subagent incidence-verifier の独立再計算 script (Bareiss rank, exact nullity, exact traces/Newton)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_incidence_verify_results.json
+  role: verifier
+  note: "incidence-verifier の独立検証: PASS, 0 discrepancies; object 17/17, all 33 JSON checks, equivariance all 11 maps"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_incidence_verify_report.md
+  role: verifier
+  note: "incidence-verifier 最終レポート: PASS; exact integer arithmetic; 14/14 structural cross-checks (A_F135->P=5 A_L->P etc.)"
 ---
 
 ## 設定
@@ -92,7 +101,18 @@ image/kernel の既約分解は K3069 の π_S 分解から計算。
 - ゲート `INCID/*` (run.py)、テスト `IncidenceOperatorsTests`。
 - 全 11 maps で trace powers (非 scalar) / A=cI (scalar) による spectrum 検証;
   row sums constant; image/kernel 次元の一致 — checks all True。
-- 独立 DSH subagent incidence-verifier に再計算を依頼 (結果追記予定)。
+- **独立 DSH subagent incidence-verifier が再計算** (`verify_incidence_operators.py`,
+  `output/subagent_incidence_verify_results.json`,
+  `output/subagent_incidence_verify_report.md`): **PASS — no discrepancies**。
+  - 27 lines, 45 planes (exhaustive C(27,6) scan), 72 sixers, 36 DS, 135 pairs,
+    135 flags, 432 incidences を独立再構成 (17/17 object checks)。
+  - 11 matrices を明示的に構成し、Bareiss rank・nullity(A−λI)・exact traces
+    tr(A^k) k=1..n・Newton charpoly が全一致; scalar maps A=cI を entrywise 確認。
+  - 全 11 maps の W(E6)-equivariance を 6 生成元で確認; JSON checks 33/33。
+  - 6 rank21 maps の image=1+χ20 を target 分解から再確認; **14/14 structural
+    cross-checks** (例 A_F135→P = 5·A_L→P, A_SF432→P = 16·A_L→P,
+    A_S→L = 16I + 5·skew adjacency) と negative controls。
+  - 注意: JSON の spectrum_MtM は非零固有値のみ; 零の重複度は target_dim−rank。
 
 ## 限界
 
