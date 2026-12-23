@@ -4859,6 +4859,30 @@ class Chi2VirtualDecompositionTests(unittest.TestCase):
                          {"1": 1, "chi20": 1, "chi2": -1})
 
 
+class AbcdCoefficientsCharactersTests(unittest.TestCase):
+    """abcd coefficients of P_C(q) give chi_15a, chi_81, chi_30 (K3031)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "abcd_coefficients_characters.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_new_irreducibles(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["chi15a_values"][0], 15)
+        self.assertEqual(d["chi81_values"][0], 81)
+        self.assertEqual(d["chi30_values"][0], 30)
+
+    def test_sixers_and_search(self):
+        d = self.d
+        self.assertEqual(d["sixers_decomposition"],
+                         "f = 1 + chi6 + chi15a + chi20 + chi30")
+        self.assertEqual(d["norm1_search"]["degrees"], [1, 6, 15, 20, 30, 81])
+        self.assertEqual(d["norm1_search"]["n_functions"], 7)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

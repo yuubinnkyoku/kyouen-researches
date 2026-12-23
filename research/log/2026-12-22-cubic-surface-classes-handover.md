@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (779 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (459 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (781 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (461 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1633,4 +1633,17 @@ uv run --locked python -m unittest test_sixer   # テスト (459 個, ~35 秒)
 - ψ₁₅ := 1+χ₂₀−χ₂ は degree 15 の既約キャラクタ; **χ₂ = 1 + χ₂₀ − ψ₁₅**。
 - 9 関数 span の norm-1 整数結合は 1, χ₆, χ₂₀, ψ₁₅ の 4 種のみ (degrees [1,6,15,20])。
 - 新ゲート CHI2DEC/* 2 → **779 ゲート / 459 テスト**。K3030 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 85): abcd 係数から新既約、sixers 完全分解 (K3031)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-abcd-coefficients-characters.md`。
+
+- −abcd[0]=χ₁₅' (deg 15), abcd[1]=χ₈₁ (deg 81), f−π+abcd[0]=χ₃₀ (deg 30) — 全て norm 1 の既約。
+- **f = 1 + χ₆ + χ₁₅' + χ₂₀ + χ₃₀** (1+6+15+20+30=72) — sixers_fixed の完全分解。
+- 13 関数 span の norm-1 探索で 7 既約 (degrees [1,6,15,20,30,81])。
+- 新ゲート COEFCHAR/* 2 → **781 ゲート / 461 テスト**。K3031 追加。
 - lead 計算 (subagent なし)。

@@ -1,0 +1,144 @@
+{
+ "checks": {
+  "all_integer": true,
+  "chi15a_distinct_from_psi15": true,
+  "chi15a_norm1_degree15": true,
+  "chi30_norm1_degree30": true,
+  "chi81_norm1_degree81": true,
+  "norm1_search_7_functions": true,
+  "norm1_search_degrees": true,
+  "sixers_f_decomposes_fully": true
+ },
+ "chi15a_values": [
+  15,
+  3,
+  7,
+  -1,
+  1,
+  0,
+  -2,
+  0,
+  3,
+  1,
+  -3,
+  1,
+  -1,
+  0,
+  0,
+  5,
+  1,
+  -1,
+  3,
+  -1,
+  2,
+  -1,
+  1,
+  0,
+  0
+ ],
+ "chi30_values": [
+  30,
+  2,
+  -10,
+  -2,
+  0,
+  3,
+  -1,
+  -1,
+  3,
+  -1,
+  3,
+  -1,
+  1,
+  0,
+  0,
+  10,
+  -2,
+  0,
+  -4,
+  0,
+  1,
+  1,
+  1,
+  -1,
+  0
+ ],
+ "chi81_values": [
+  81,
+  -3,
+  9,
+  -3,
+  -1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  9,
+  -3,
+  -1,
+  3,
+  1,
+  0,
+  0,
+  0,
+  0,
+  -1
+ ],
+ "norm1_search": {
+  "degrees": [
+   1,
+   6,
+   15,
+   20,
+   30,
+   81
+  ],
+  "expressions": {
+   "1": [
+    {
+     "1": 1
+    }
+   ],
+   "15": [
+    {
+     "coef0": -1
+    },
+    {
+     "1": 1,
+     "chi2": -1,
+     "chi20": 1
+    }
+   ],
+   "20": [
+    {
+     "chi20": 1
+    }
+   ],
+   "30": [
+    {
+     "coef0": 1,
+     "f": 1,
+     "pi": -1
+    }
+   ],
+   "6": [
+    {
+     "chi6": 1
+    }
+   ],
+   "81": [
+    {
+     "coef1": 1
+    }
+   ]
+  },
+  "n_functions": 7
+ },
+ "sixers_decomposition": "f = 1 + chi6 + chi15a + chi20 + chi30"
+}

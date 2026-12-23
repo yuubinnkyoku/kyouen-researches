@@ -1,4 +1,16 @@
 {
+ "abcd_coefficients_characters": {
+  "degrees": [
+   1,
+   6,
+   15,
+   20,
+   30,
+   81
+  ],
+  "n": 7,
+  "sixers": "1+chi6+chi15a+chi20+chi30"
+ },
  "arxiv_table": {
   "deepseek_mismatches": 3,
   "muse_mismatches": 0,
@@ -10900,10 +10912,34 @@
    ],
    "gate": "CHI2DEC/psi15_values_and_norm1_search_examples",
    "ok": true
+  },
+  {
+   "detail": [
+    15,
+    81,
+    30
+   ],
+   "gate": "COEFCHAR/abcd_coefficients_give_irreducibles_chi15a_chi81_chi30",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     6,
+     15,
+     20,
+     30,
+     81
+    ],
+    "f = 1 + chi6 + chi15a + chi20 + chi30"
+   ],
+   "gate": "COEFCHAR/sixers_full_decomposition_and_7_norm1_degrees",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 779,
+ "gates_total": 781,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

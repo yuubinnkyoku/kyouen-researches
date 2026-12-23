@@ -7601,6 +7601,33 @@ def gate_chi2_virtual_decomposition():
     return {"psi15_degree": 15, "norm1_degrees": [1, 6, 15, 20]}
 
 
+def gate_abcd_coefficients_characters():
+    """abcd coefficients of P_C(q) give irreducible characters chi_15a, chi_81, chi_30 (K3031)."""
+    import json
+    with open(os.path.join(OUT, "abcd_coefficients_characters.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    ns = d["norm1_search"]
+    ex = ns["expressions"]
+    gate("COEFCHAR/abcd_coefficients_give_irreducibles_chi15a_chi81_chi30",
+         all(ch.values())
+         and d["chi15a_values"][0] == 15
+         and d["chi81_values"][0] == 81
+         and d["chi30_values"][0] == 30,
+         [d["chi15a_values"][0], d["chi81_values"][0], d["chi30_values"][0]])
+    gate("COEFCHAR/sixers_full_decomposition_and_7_norm1_degrees",
+         d["sixers_decomposition"] == "f = 1 + chi6 + chi15a + chi20 + chi30"
+         and ns["degrees"] == [1, 6, 15, 20, 30, 81]
+         and ns["n_functions"] == 7
+         and {"coef0": -1} in ex["15"]
+         and {"1": 1, "chi2": -1, "chi20": 1} in ex["15"]
+         and {"coef0": 1, "f": 1, "pi": -1} in ex["30"]
+         and {"coef1": 1} in ex["81"],
+         [ns["degrees"], d["sixers_decomposition"]])
+    return {"degrees": [1, 6, 15, 20, 30, 81], "n": 7,
+            "sixers": "1+chi6+chi15a+chi20+chi30"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8315,6 +8342,7 @@ def main():
     class_function_inner_product_table_out = gate_class_function_inner_product_table()
     chi_k_virtual_correction_out = gate_chi_k_virtual_correction()
     chi2_virtual_decomposition_out = gate_chi2_virtual_decomposition()
+    abcd_coefficients_characters_out = gate_abcd_coefficients_characters()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8576,6 +8604,7 @@ def main():
         "class_function_inner_product_table": class_function_inner_product_table_out,
         "chi_k_virtual_correction": chi_k_virtual_correction_out,
         "chi2_virtual_decomposition": chi2_virtual_decomposition_out,
+        "abcd_coefficients_characters": abcd_coefficients_characters_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
