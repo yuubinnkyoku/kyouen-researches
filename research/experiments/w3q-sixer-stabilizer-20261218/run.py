@@ -8415,7 +8415,7 @@ def gate_gcd_divisor_base_change():
 
 
 def gate_config_point_distributions():
-    """Exact distributions of configuration point counts (K3077)."""
+    """Exact distributions of configuration point counts (K3079)."""
     import json
     from fractions import Fraction
     with open(os.path.join(OUT, "config_point_distributions.json"),

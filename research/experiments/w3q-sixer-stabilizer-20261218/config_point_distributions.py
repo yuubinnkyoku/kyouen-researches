@@ -1,4 +1,4 @@
-"""Exact distributions of configuration point counts over all F_q-forms (K3077).
+"""Exact distributions of configuration point counts over all F_q-forms (K3079).
 
 For each natural W(E6)-set S and each possible value k of X_S=pi_S(Frobenius),
 the probability over all smooth cubic surfaces over F_q is a polynomial in u=1/q:
