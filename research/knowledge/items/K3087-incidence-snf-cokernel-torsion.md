@@ -30,13 +30,13 @@ artifacts:
   note: "11 maps の整数 matrix を構成し pure Python Smith normal form (pivot/remainder 法; exact.py から adapted) で invariant factors を計算; torsion/coker free/kernel rank"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/incidence_snf.json
   role: data
-  note: "maps 11 (rank, invariant_factors, torsion_factors, torsion_primary, torsion_order, cokernel_free_rank, kernel_rank), checks all True"
+  note: "maps 11 (rank, invariant_factors, torsion_factors, torsion_primary, torsion_order, cokernel_free_rank, kernel_rank, ranks_mod_p, invariants_divisible_by_p, all_entries_even), checks all True"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/incidence_snf.log
   role: log
   note: "実行ログ: 11 maps の rank/coker_free/torsion"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/run.py
   role: verifier
-  note: "SNF/* 3 ゲート (実装済み)"
+  note: "SNF/* 4 ゲート (実装済み)"
 - path: research/experiments/w3q-sixer-stabilizer-20261218/verify_incidence_snf.py
   role: verifier
   note: "DSH subagent snf-verifier の独立再計算 script (sympy invariant_factors; SMT unimodular check)"
@@ -101,11 +101,37 @@ pure Python の pivot/remainder 法 (`exact.py` の実装を adapted) で invari
   8 maps で unimodular S·M·T=D を確認; ranks over Q and mod p (2,3,5,7,1000003);
   pure Python 実装も一致; W(E6)-equivariance on 6 generators。
 
+### modular ranks (rank mod p, p=2,3,5,7,11,13)
+
+| map | r2 | r3 | r5 | r7 | r11 | r13 |
+|---|---:|---:|---:|---:|---:|---:|
+| L→P | 21 | 21 | 21 | 21 | 21 | 21 |
+| L→DS | **6** | 21 | 21 | 21 | 21 | 21 |
+| S→L | **26** | **21** | 27 | 27 | 27 | 27 |
+| S→P | **20** | **15** | 21 | 21 | 21 | 21 |
+| P→DS | **0** | **15** | 21 | 21 | 21 | 21 |
+| I135→P | 45 | 45 | 45 | 45 | 45 | 45 |
+| F135→P | 21 | 21 | 21 | 21 | 21 | 21 |
+| F135→L | 27 | 27 | 27 | 27 | 27 | 27 |
+| SF432→P | 21 | 21 | 21 | 21 | 21 | 21 |
+| SF432→L | 27 | 27 | 27 | 27 | 27 | 27 |
+| SF432→S | 72 | 72 | 72 | 72 | 72 | 72 |
+
+- **P→DS overlap は全エントリ偶数** (`all_entries_even=True`) なので **rank mod2 = 0**;
+  SNF の非零 invariant factors 21 個すべてが偶数 (2¹⁵,6⁵,36) と整合。
+- rank drop `rank_Q − rank_Fp` は **p で割り切れる invariant factors の個数**と
+  全 11 maps・p=2,3,5,7,11,13 で一致 (`rank_drop_equals_p_divisible`)。
+- p=5,7,11,13 では全 map で rank_Q と同じ (torsion は 2 と 3 のみ)。
+- 例: L→DS は mod2 で rank6 (15 invariant factors が even → drop15);
+  S→L は mod2 rank26・mod3 rank21 (18 が even 1 個、3 で割れるもの6 個);
+  S→P は mod2 20・mod3 15。
+
 ## 検証
 
-- ゲート `SNF/*` (run.py)、テスト `IncidenceSnfTests`。
+- ゲート `SNF/*` (4; run.py)、テスト `IncidenceSnfTests`。
 - 期待 invariant factors・rank・cokernel free rank・kernel rank・torsion primary を check。
-- pure Python SNF は exact integer arithmetic; 独立 subagent が sympy 等で再計算予定。
+- pure Python SNF は exact integer arithmetic; 独立 subagent が sympy で再計算・確認済み。
+- modular ranks (2,3,5,7,11,13) と even-entry check も script 内で検証。
 
 ## 限界
 

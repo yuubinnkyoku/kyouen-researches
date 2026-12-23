@@ -5815,6 +5815,58 @@ class IncidenceSnfTests(unittest.TestCase):
         self.assertEqual(m["SF432->P"]["kernel_rank"], 411)
         self.assertEqual(m["SF432->S"]["kernel_rank"], 360)
 
+    def test_modular_ranks(self):
+        m = self.d["maps"]
+        self.assertTrue(all(m[k]["rank_drop_equals_p_divisible"] for k in m))
+        self.assertEqual(m["P->DS"]["ranks_mod_p"]["2"], 0)
+        self.assertTrue(m["P->DS"]["all_entries_even"])
+        self.assertEqual(m["L->DS"]["ranks_mod_p"]["2"], 6)
+        self.assertEqual(m["S->L"]["ranks_mod_p"]["3"], 21)
+        self.assertEqual(m["S->P"]["ranks_mod_p"]["3"], 15)
+        for k in ("L->P", "I135->P", "F135->P", "F135->L",
+                  "SF432->P", "SF432->L", "SF432->S"):
+            for p in (2, 3, 5, 7, 11, 13):
+                self.assertEqual(m[k]["ranks_mod_p"][str(p)], m[k]["rank"])
+
+
+class TvAsymptoticsTests(unittest.TestCase):
+    """Exact large-q asymptotics of TV to Haar (K3088)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "tv_asymptotics.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_d1_d2_and_24q(self):
+        d = self.d
+        p = d["per_scheme"]
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["mismatches"], [])
+        self.assertEqual(len(d["q_values"]), 24)
+        self.assertEqual(p["lines27"]["D1_to_D4"][0], "1/16")
+        self.assertEqual(p["ds36"]["D1_to_D4"][0], "229/864")
+        self.assertEqual(p["sixers72"]["D1_to_D4"][0], "895/3456")
+        self.assertEqual(p["sixers72"]["D1_to_D4"][1], "1/640")
+        self.assertEqual(p["pairs351"]["D1_to_D4"][0], "5/32")
+
+    def test_constants_and_c1zero(self):
+        p = self.d["per_scheme"]
+        self.assertEqual(p["skew216"]["constant_probability_values"], [1])
+        self.assertEqual(p["pairs351"]["constant_probability_values"], [6])
+        self.assertEqual(p["lines27"]["c1_zero_cases"], [[2, 2], [9, 3]])
+        self.assertEqual(p["tri45"]["c1_zero_cases"],
+                         [[2, 3], [3, 3], [6, 3]])
+        self.assertEqual(p["pairs351"]["D1_to_D4"][2:], ["121/864", "0"])
+
+    def test_symmetry_and_d3_d4(self):
+        p = self.d["per_scheme"]
+        self.assertEqual(p["flags135"], p["int135"])
+        self.assertEqual(p["sixerline432"], p["dsline432"])
+        self.assertEqual(p["lines27"]["D1_to_D4"][2:], ["-7/432", "-1/8"])
+        self.assertEqual(p["sixers72"]["D1_to_D4"][2:],
+                         ["-125/10368", "-35/1728"])
+
 
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):

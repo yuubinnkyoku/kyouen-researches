@@ -1,0 +1,373 @@
+{
+ "checks": {
+  "D1_expected": true,
+  "D2_expected": true,
+  "constant_values_expected": true,
+  "flags135_equals_int135": true,
+  "sixerline432_equals_dsline432": true,
+  "tv_polynomial_matches_24q_all_schemes": true
+ },
+ "formula": "TV_S(q)=D1/q+D2/q^2+D3/q^3+D4/q^4 for all q>=2 (verified at 24 q)",
+ "mismatches": [],
+ "per_scheme": {
+  "ds36": {
+   "D1_float": 0.2650462962962963,
+   "D1_to_D4": [
+    "229/864",
+    "3/32",
+    "349/2592",
+    "7/432"
+   ],
+   "c1_zero_cases": [],
+   "constant_probability_values": [],
+   "leading_sign_negative_values": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    36
+   ],
+   "leading_sign_positive_values": [
+    0
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "dsline432": {
+   "D1_float": 0.07494212962962964,
+   "D1_to_D4": [
+    "259/3456",
+    "1/128",
+    "-593/10368",
+    "-59/1728"
+   ],
+   "c1_zero_cases": [
+    [
+     2,
+     2
+    ],
+    [
+     36,
+     3
+    ]
+   ],
+   "constant_probability_values": [],
+   "leading_sign_negative_values": [
+    6,
+    24,
+    120,
+    432
+   ],
+   "leading_sign_positive_values": [
+    0,
+    2,
+    8,
+    36
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "flags135": {
+   "D1_float": 0.14930555555555555,
+   "D1_to_D4": [
+    "43/288",
+    "1/32",
+    "43/864",
+    "-1/8"
+   ],
+   "c1_zero_cases": [
+    [
+     2,
+     3
+    ],
+    [
+     18,
+     3
+    ]
+   ],
+   "constant_probability_values": [],
+   "leading_sign_negative_values": [
+    0,
+    3,
+    9,
+    11,
+    15,
+    45,
+    135
+   ],
+   "leading_sign_positive_values": [
+    1,
+    2,
+    6,
+    7,
+    18
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "int135": {
+   "D1_float": 0.14930555555555555,
+   "D1_to_D4": [
+    "43/288",
+    "1/32",
+    "43/864",
+    "-1/8"
+   ],
+   "c1_zero_cases": [
+    [
+     2,
+     3
+    ],
+    [
+     18,
+     3
+    ]
+   ],
+   "constant_probability_values": [],
+   "leading_sign_negative_values": [
+    0,
+    3,
+    9,
+    11,
+    15,
+    45,
+    135
+   ],
+   "leading_sign_positive_values": [
+    1,
+    2,
+    6,
+    7,
+    18
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "lines27": {
+   "D1_float": 0.0625,
+   "D1_to_D4": [
+    "1/16",
+    "13/80",
+    "-7/432",
+    "-1/8"
+   ],
+   "c1_zero_cases": [
+    [
+     2,
+     2
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "constant_probability_values": [],
+   "leading_sign_negative_values": [
+    0,
+    3,
+    7,
+    15,
+    27
+   ],
+   "leading_sign_positive_values": [
+    1,
+    2,
+    5,
+    9
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "pairs351": {
+   "D1_float": 0.15625,
+   "D1_to_D4": [
+    "5/32",
+    "3/32",
+    "121/864",
+    "0"
+   ],
+   "c1_zero_cases": [
+    [
+     4,
+     3
+    ],
+    [
+     36,
+     3
+    ]
+   ],
+   "constant_probability_values": [
+    6
+   ],
+   "leading_sign_negative_values": [
+    0,
+    3,
+    15,
+    31,
+    111,
+    351
+   ],
+   "leading_sign_positive_values": [
+    1,
+    4,
+    11,
+    36
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "sixerline432": {
+   "D1_float": 0.07494212962962964,
+   "D1_to_D4": [
+    "259/3456",
+    "1/128",
+    "-593/10368",
+    "-59/1728"
+   ],
+   "c1_zero_cases": [
+    [
+     2,
+     2
+    ],
+    [
+     36,
+     3
+    ]
+   ],
+   "constant_probability_values": [],
+   "leading_sign_negative_values": [
+    6,
+    24,
+    120,
+    432
+   ],
+   "leading_sign_positive_values": [
+    0,
+    2,
+    8,
+    36
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "sixers72": {
+   "D1_float": 0.2589699074074074,
+   "D1_to_D4": [
+    "895/3456",
+    "1/640",
+    "-125/10368",
+    "-35/1728"
+   ],
+   "c1_zero_cases": [],
+   "constant_probability_values": [],
+   "leading_sign_negative_values": [
+    2,
+    6,
+    12,
+    30,
+    72
+   ],
+   "leading_sign_positive_values": [
+    0,
+    4
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "skew216": {
+   "D1_float": 0.1478587962962963,
+   "D1_to_D4": [
+    "511/3456",
+    "13/128",
+    "-701/10368",
+    "157/1728"
+   ],
+   "c1_zero_cases": [
+    [
+     18,
+     3
+    ]
+   ],
+   "constant_probability_values": [
+    1
+   ],
+   "leading_sign_negative_values": [
+    2,
+    6,
+    20,
+    66,
+    216
+   ],
+   "leading_sign_positive_values": [
+    0,
+    4,
+    18
+   ],
+   "tv_polynomial_matches_24q": true
+  },
+  "tri45": {
+   "D1_float": 0.09143518518518519,
+   "D1_to_D4": [
+    "79/864",
+    "1/32",
+    "-53/2592",
+    "-47/432"
+   ],
+   "c1_zero_cases": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "constant_probability_values": [],
+   "leading_sign_negative_values": [
+    0,
+    3,
+    5,
+    7,
+    13,
+    15,
+    45
+   ],
+   "leading_sign_positive_values": [
+    1,
+    2,
+    4,
+    6,
+    9
+   ],
+   "tv_polynomial_matches_24q": true
+  }
+ },
+ "q_values": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  13,
+  16,
+  17,
+  19,
+  23,
+  25,
+  27,
+  29,
+  31,
+  32,
+  37,
+  41,
+  43,
+  49,
+  64,
+  128
+ ],
+ "title": "Exact large-q asymptotics of TV to Haar for configuration point counts"
+}

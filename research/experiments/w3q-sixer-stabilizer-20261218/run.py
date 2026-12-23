@@ -8600,7 +8600,69 @@ def gate_incidence_snf():
          and m["L->P"]["torsion_factors"] == []
          and m["L->DS"]["torsion_factors"] != [],
          [m["L->P"]["kernel_rank"], m["L->DS"]["torsion_factors"]])
+    gate("SNF/modular_ranks_2_3_5_7_11_13_and_even_P_to_DS",
+         all(m[k]["rank_drop_equals_p_divisible"] for k in m)
+         and m["P->DS"]["ranks_mod_p"]["2"] == 0
+         and m["P->DS"]["all_entries_even"] is True
+         and m["L->DS"]["ranks_mod_p"]["2"] == 6
+         and m["L->DS"]["ranks_mod_p"]["3"] == 21
+         and m["S->L"]["ranks_mod_p"]["2"] == 26
+         and m["S->L"]["ranks_mod_p"]["3"] == 21
+         and m["S->P"]["ranks_mod_p"]["2"] == 20
+         and m["S->P"]["ranks_mod_p"]["3"] == 15
+         and m["P->DS"]["ranks_mod_p"]["3"] == 15
+         and all(m[k]["ranks_mod_p"][str(p)] == m[k]["rank"]
+                 for k in ("L->P", "I135->P", "F135->P", "F135->L",
+                           "SF432->P", "SF432->L", "SF432->S")
+                 for p in (2, 3, 5, 7, 11, 13)),
+         [m["P->DS"]["ranks_mod_p"], m["L->DS"]["ranks_mod_p"]])
     return {"maps": 11, "torsion_maps": 4, "LtoDS_torsion": "(Z/2)^14+Z/4"}
+
+
+def gate_tv_asymptotics():
+    """Exact large-q asymptotics of TV to Haar for configuration point counts (K3088)."""
+    import json
+    with open(os.path.join(OUT, "tv_asymptotics.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    p = d["per_scheme"]
+    ch = d["checks"]
+    exp_d1 = {
+        "lines27": "1/16", "ds36": "229/864", "tri45": "79/864",
+        "sixers72": "895/3456", "int135": "43/288", "skew216": "511/3456",
+        "pairs351": "5/32", "flags135": "43/288",
+        "sixerline432": "259/3456", "dsline432": "259/3456",
+    }
+    exp_d2 = {
+        "lines27": "13/80", "ds36": "3/32", "tri45": "1/32",
+        "sixers72": "1/640", "int135": "1/32", "skew216": "13/128",
+        "pairs351": "3/32", "flags135": "1/32",
+        "sixerline432": "1/128", "dsline432": "1/128",
+    }
+    gate("TVASYM/D1_D2_all_schemes_24q_polynomial_exact",
+         all(ch.values()) and d["mismatches"] == []
+         and all(p[S]["D1_to_D4"][0] == exp_d1[S]
+                 and p[S]["D1_to_D4"][1] == exp_d2[S]
+                 and p[S]["tv_polynomial_matches_24q"] for S in d["per_scheme"])
+         and len(d["q_values"]) == 24,
+         [len(d["mismatches"]), len(d["q_values"])])
+    gate("TVASYM/constant_values_c1_zero_cases_D3_D4",
+         p["skew216"]["constant_probability_values"] == [1]
+         and p["pairs351"]["constant_probability_values"] == [6]
+         and p["lines27"]["c1_zero_cases"] == [[2, 2], [9, 3]]
+         and p["tri45"]["c1_zero_cases"] == [[2, 3], [3, 3], [6, 3]]
+         and p["pairs351"]["c1_zero_cases"] == [[4, 3], [36, 3]]
+         and p["sixerline432"]["c1_zero_cases"] == [[2, 2], [36, 3]]
+         and p["lines27"]["D1_to_D4"][2:] == ["-7/432", "-1/8"]
+         and p["sixers72"]["D1_to_D4"][2:] == ["-125/10368", "-35/1728"]
+         and p["pairs351"]["D1_to_D4"][2:] == ["121/864", "0"],
+         [p["skew216"]["constant_probability_values"],
+          p["pairs351"]["constant_probability_values"]])
+    gate("TVASYM/symmetry_flags_int_sixerline_dsline_and_D4",
+         p["flags135"] == p["int135"]
+         and p["sixerline432"] == p["dsline432"]
+         and all(len(p[S]["D1_to_D4"]) == 4 for S in d["per_scheme"]),
+         [p["flags135"]["D1_to_D4"], p["sixerline432"]["D1_to_D4"]])
+    return {"schemes": 10, "D1_lines": "1/16", "D1_ds": "229/864"}
 
 
 def gate_shapes():
@@ -9341,6 +9403,7 @@ def main():
     config_point_distributions_out = gate_config_point_distributions()
     incidence_operators_out = gate_incidence_operators()
     incidence_snf_out = gate_incidence_snf()
+    tv_asymptotics_out = gate_tv_asymptotics()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9626,6 +9689,7 @@ def main():
         "config_point_distributions": config_point_distributions_out,
         "incidence_operators": incidence_operators_out,
         "incidence_snf": incidence_snf_out,
+        "tv_asymptotics": tv_asymptotics_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -12170,10 +12170,70 @@
    ],
    "gate": "SNF/kernel_ranks_cokernel_free_and_no_torsion_contrast",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "11": 21,
+     "13": 21,
+     "2": 0,
+     "3": 15,
+     "5": 21,
+     "7": 21
+    },
+    {
+     "11": 21,
+     "13": 21,
+     "2": 6,
+     "3": 21,
+     "5": 21,
+     "7": 21
+    }
+   ],
+   "gate": "SNF/modular_ranks_2_3_5_7_11_13_and_even_P_to_DS",
+   "ok": true
+  },
+  {
+   "detail": [
+    0,
+    24
+   ],
+   "gate": "TVASYM/D1_D2_all_schemes_24q_polynomial_exact",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1
+    ],
+    [
+     6
+    ]
+   ],
+   "gate": "TVASYM/constant_values_c1_zero_cases_D3_D4",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "43/288",
+     "1/32",
+     "43/864",
+     "-1/8"
+    ],
+    [
+     "259/3456",
+     "1/128",
+     "-593/10368",
+     "-59/1728"
+    ]
+   ],
+   "gate": "TVASYM/symmetry_flags_int_sixerline_dsline_and_D4",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 847,
+ "gates_total": 851,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14940,6 +15000,11 @@
  "tritangent_fixed_counts": {
   "n_planes": 45,
   "total_fixed_planes": 51840
+ },
+ "tv_asymptotics": {
+  "D1_ds": "229/864",
+  "D1_lines": "1/16",
+  "schemes": 10
  },
  "twist_counts": {
   "q64_distribution": {

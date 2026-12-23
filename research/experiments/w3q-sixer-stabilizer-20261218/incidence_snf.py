@@ -125,6 +125,32 @@ def factor_small(d):
     return out
 
 
+def rank_mod(rows, p):
+    """rank of an integer matrix modulo prime p."""
+    A = [[x % p for x in row] for row in rows]
+    m, n = len(A), len(A[0])
+    r = 0
+    for c in range(n):
+        piv = None
+        for i in range(r, m):
+            if A[i][c] % p:
+                piv = i
+                break
+        if piv is None:
+            continue
+        A[r], A[piv] = A[piv], A[r]
+        inv = pow(A[r][c], p - 2, p)
+        A[r] = [(x * inv) % p for x in A[r]]
+        for i in range(m):
+            if i != r and A[i][c] % p:
+                f = A[i][c]
+                A[i] = [(A[i][j] - f * A[r][j]) % p for j in range(n)]
+        r += 1
+        if r == m:
+            break
+    return r
+
+
 def main():
     ls = e6.lines()
     meet = e6.meet_matrix()
@@ -212,6 +238,7 @@ def main():
 
     out_maps = {}
     checks = {}
+    primes = [2, 3, 5, 7, 11, 13]
     for name, (rows, ncols) in maps.items():
         nrows = len(rows)
         assert all(len(r) == ncols for r in rows)
@@ -234,6 +261,8 @@ def main():
             prim_mult[p] = cc
         coker_free = ncols - rank
         kernel_rank = nrows - rank
+        ranks_mod = {p: rank_mod(rows, p) for p in primes}
+        div_by_p = {p: sum(1 for d in inv if d % p == 0) for p in primes}
         out_maps[name] = {
             "domain": nrows, "target": ncols,
             "rank": rank,
@@ -244,9 +273,16 @@ def main():
             "cokernel_free_rank": coker_free,
             "kernel_rank": kernel_rank,
             "invariants_match_expected": ok_exp,
+            "ranks_mod_p": {str(p): ranks_mod[p] for p in primes},
+            "invariants_divisible_by_p": {str(p): div_by_p[p] for p in primes},
+            "rank_drop_equals_p_divisible": all(
+                rank - ranks_mod[p] == div_by_p[p] for p in primes),
+            "all_entries_even": all(x % 2 == 0 for row in rows for x in row),
         }
         checks[name + "_invariants"] = ok_exp
         checks[name + "_divisibility"] = ok_div
+        checks[name + "_modular_rank_consistency"] = all(
+            rank - ranks_mod[p] == div_by_p[p] for p in primes)
         print("%-10s rank %2d coker_free %2d torsion %-28s" % (
             name, rank, coker_free,
             str([(d, tors.count(d)) for d in sorted(set(tors))])), flush=True)
@@ -254,6 +290,7 @@ def main():
     out = {
         "title": "Smith normal forms and cokernel torsion of incidence operators (W(E6))",
         "maps": out_maps,
+        "primes": primes,
         "checks": checks,
     }
     with open(os.path.join(OUT, "incidence_snf.json"), "w",

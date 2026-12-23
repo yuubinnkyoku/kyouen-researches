@@ -302,3 +302,17 @@ trace モーメントの文献照合、twist/H¹。
   同じ rank21/image 1+χ20 でも L→P torsion-free・L→DS 2-torsion。
 - 検証: **847 ゲート 0 失敗 / 524 テスト OK**; K3087 validation エラー 0。
   DSH snf-verifier: PASS (206/206; sympy independent; unimodular SMT checks)。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 14 / 丸 348–350): TV 漸近展開と modular ranks
+
+詳細: `research/log/2026-12-24-tv-asymptotics-and-modular-ranks.md`。
+
+- K3088: K3085 の分布から **TV_S(q)=D1/q+D2/q²+D3/q³+D4/q⁴** が全 24 q (2..128) で
+  厳密一致。D1: lines 1/16, ds 229/864, tri 79/864, sixers 895/3456,
+  int/flags 43/288, skew 511/3456, pairs 5/32, sixerline 259/3456;
+  D2..D4 も表。**q に依らない値** = skew X=1, pairs X=6。
+- K3087 addendum: rank mod p (2,3,5,7,11,13) を計算; P→DS overlap は全エントリ偶数
+  (mod2 rank0); rank drop = p で割れる invariant factors 数 が全 11 maps で一致。
+- 検証: **851 ゲート 0 失敗 / 528 テスト OK**; K3087/K3088 validation エラー 0。

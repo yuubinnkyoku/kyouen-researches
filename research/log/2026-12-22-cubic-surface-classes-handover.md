@@ -2014,3 +2014,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - DSH snf-verifier: PASS (206/206 checks; sympy independent; SMT unimodular check)。
 - 残り: torsion の解釈 (E6 lattice?), torsion-free との差, Hecke 代数, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 14 / 丸 348–350): TV 漸近展開と modular ranks
+
+詳細ログ: `research/log/2026-12-24-tv-asymptotics-and-modular-ranks.md`。
+
+- K3088: 分布 (K3085) から TV_S(q)=D1/q+D2/q²+D3/q³+D4/q⁴ を厳密計算;
+  全 24 q で stored TV と一致。D1 表 (lines 1/16, ds 229/864, sixers 895/3456 等);
+  q に依らない確率値 skew X=1, pairs X=6。
+- K3087 addendum: modular ranks p=2,3,5,7,11,13; P→DS overlap 全エントリ偶数で
+  mod2 rank0; rank drop = p-divisible invariants 数 (全 11 maps 一致)。
+- 新ゲート TVASYM/* 3 + SNF modular 1 → **851 ゲート / 528 テスト** (0 failed, OK)。
+- 残り: K3088 独立検証, torsion 解釈, modular geometry, Hecke 代数, g45/g20/40,
+  F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

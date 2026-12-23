@@ -1,0 +1,13 @@
+scheme        D1        D2       D3        D4       constant vals
+lines27        1/16       13/80    -7/432     -1/8       []
+ds36           229/864    3/32     349/2592   7/432      []
+tri45          79/864     1/32     -53/2592   -47/432    []
+sixers72       895/3456   1/640    -125/10368 -35/1728   []
+int135         43/288     1/32     43/864     -1/8       []
+skew216        511/3456   13/128   -701/10368 157/1728   [1]
+pairs351       5/32       3/32     121/864    0          [6]
+flags135       43/288     1/32     43/864     -1/8       []
+sixerline432   259/3456   1/128    -593/10368 -59/1728   []
+dsline432      259/3456   1/128    -593/10368 -59/1728   []
+mismatches: 0
+checks: {'tv_polynomial_matches_24q_all_schemes': True, 'D1_expected': True, 'D2_expected': True, 'constant_values_expected': True, 'flags135_equals_int135': True, 'sixerline432_equals_dsline432': True}

@@ -286,3 +286,15 @@ DSH incidence-verifier: PASS (no discrepancies; exact Bareiss/traces/equivarianc
 新ゲート `SNF/*` (3) → **847 ゲート 0 失敗 / 524 テスト OK**。
 DSH snf-verifier: PASS (206/206 independent checks; sympy invariant_factors)。
 詳細ログ `2026-12-24-incidence-snf-cokernel-torsion.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 14 / 丸 348–350): TV 漸近展開と modular ranks
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3088](../knowledge/items/K3088-tv-haar-asymptotics.md) | computation | computed | **TV to Haar の厳密漸近展開**: TV_S(q)=D1/q+…+D4/q⁴ が全 24 q で厳密; D1 表; q に依らない値 skew X=1・pairs X=6 |
+
+新ゲート `TVASYM/*` (3) + SNF modular 1 → **851 ゲート 0 失敗 / 528 テスト OK**。
+K3087 addendum: modular ranks (2,3,5,7,11,13), P→DS all entries even。
+詳細ログ `2026-12-24-tv-asymptotics-and-modular-ranks.md`。
