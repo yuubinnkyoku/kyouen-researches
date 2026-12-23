@@ -6587,6 +6587,40 @@ class TraceOrderConditionalVarianceTests(unittest.TestCase):
         self.assertEqual(p["sixerline432"]["Haar"]["eta2_joint"], "239/250")
 
 
+class CenterKernelTests(unittest.TestCase):
+    """Kernel/image decomposition of Z(C[W]) -> End_W(V) (K3116)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "center_kernel.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_dims_and_absent(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual((d["center_dimension"], d["image_dimension"],
+                          d["kernel_dimension"]), (25, 10, 15))
+        self.assertEqual(d["absent_rows"],
+                         [0, 2, 4, 5, 7, 9, 10, 12, 14, 16, 18, 19,
+                          21, 22, 24])
+        self.assertEqual(d["absent_degrees"],
+                         [1, 6, 10, 15, 15, 20, 20, 24, 30, 60, 60,
+                          64, 80, 81, 90])
+
+    def test_kernel_projector(self):
+        d = self.d
+        self.assertTrue(d["checks"]["kernel_projector_1_minus_support"])
+        self.assertEqual(len(d["kernel_projector_coefficients"]), 25)
+
+    def test_ranks(self):
+        d = self.d
+        self.assertEqual([d["ranks_on_V"][r] for r in
+                          [1, 3, 6, 8, 11, 13, 15, 17, 20, 23]],
+                         [11, 66, 30, 90, 400, 96, 210, 240, 576, 162])
+        self.assertEqual(sum(d["ranks_on_V"]), 1881)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

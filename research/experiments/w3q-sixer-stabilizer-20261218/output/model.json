@@ -478,6 +478,12 @@
   "t2_7_obs": 0,
   "tv": 0.071
  },
+ "center_kernel": {
+  "absent_irreps": 15,
+  "center": 25,
+  "image": 10,
+  "kernel": 15
+ },
  "central_idempotents_hecke": {
   "class_sum_terms": 25,
   "e_trivial_C1": "1/51840",
@@ -13515,10 +13521,90 @@
    ],
    "gate": "ETAORD/joint_21_buckets_joint_ge_both_symmetry",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     14,
+     16,
+     18,
+     19,
+     21,
+     22,
+     24
+    ],
+    [
+     1,
+     6,
+     10,
+     15,
+     15,
+     20,
+     20,
+     24,
+     30,
+     60,
+     60,
+     64,
+     80,
+     81,
+     90
+    ]
+   ],
+   "gate": "CTRKER/dim25_image10_kernel15_absent_rows_degrees",
+   "ok": true
+  },
+  {
+   "detail": [
+    "587/864"
+   ],
+   "gate": "CTRKER/kernel_projector_1_minus_support",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     0,
+     11,
+     0,
+     66,
+     0,
+     0,
+     30,
+     0,
+     90,
+     0,
+     0,
+     400,
+     0,
+     96,
+     0,
+     210,
+     0,
+     240,
+     0,
+     0,
+     576,
+     0,
+     0,
+     162,
+     0
+    ]
+   ],
+   "gate": "CTRKER/ranks_present_Mi_di_absent_zero_sum1881",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 917,
+ "gates_total": 920,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

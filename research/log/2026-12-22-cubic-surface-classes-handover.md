@@ -2380,3 +2380,20 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   11 incidence maps 部分代数, v1/v2 の意味, exterior/symmetric lattice 不変性の
   理由, g の意味/37 の起源, C12/C13, torsion W-加群解釈, 分布漸近,
   g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 37 / 394–396): Z(C[W]) → End_W(V) の kernel/image
+
+詳細ログ: `research/log/2026-12-24-center-map-kernel-image.md`。
+
+- K3116: center dim25 = image10 + kernel15; absent 15 irreps rows
+  [0,2,4,5,7,9,10,12,14,16,18,19,21,22,24] (degrees [1,6,10,15,15,20,20,24,
+  30,60,60,64,80,81,90]); kernel projector e_ker=1−e_support の class-sum 係数
+  (C1=587/864); e_i の V 上 rank present M_i d_i/absent0。
+- 新ゲート CTRKER/* 3 → **920 ゲート / 597 テスト** (0 failed, OK)。
+- 残り: absent 個別 e_j 係数, e_i の V 上行列, 11 incidence maps 部分代数,
+  v1/v2 の意味, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
+  C12/C13, torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8,
+  Gassmann/分離能, zeta pullback, twist/H¹。

@@ -573,3 +573,14 @@ trace モーメントの文献照合、twist/H¹。
 - K3115: Haar で order が trace を上回るのは ds36/tri45 のみ; q=2 では
   ds/tri/int/flags の4つ; joint (trace,order) は21 buckets, η²_joint≥both。
 - 検証: **917 ゲート 0 失敗 / 594 テスト OK**; K3115 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 37 / 丸 394–396): Z(C[W]) → End_W(V) の kernel/image
+
+詳細: `research/log/2026-12-24-center-map-kernel-image.md`。
+
+- K3116: center dim25 = image10 + kernel15; absent 15 irreps rows
+  [0,2,4,5,7,9,10,12,14,16,18,19,21,22,24]; e_ker=1−e_support の class-sum 係数;
+  V 上 rank は present M_i d_i, absent0。
+- 検証: **920 ゲート 0 失敗 / 597 テスト OK**; K3116 validation エラー 0。

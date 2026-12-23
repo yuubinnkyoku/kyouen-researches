@@ -541,3 +541,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `ETAORD/*` (3) → **917 ゲート 0 失敗 / 594 テスト OK**。
 詳細ログ `2026-12-24-order-vs-trace-conditional-variance.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 37 / 394–396): Z(C[W]) → End_W(V) の kernel/image
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3116](../knowledge/items/K3116-center-map-kernel-image-25-10-15.md) | computation | computed | **center kernel**: dim25=image10+kernel15; absent 15 irreps; e_ker=1−e_support; ranks present M_i d_i/absent0 |
+
+新ゲート `CTRKER/*` (3) → **920 ゲート 0 失敗 / 597 テスト OK**。
+詳細ログ `2026-12-24-center-map-kernel-image.md`。

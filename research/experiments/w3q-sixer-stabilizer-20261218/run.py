@@ -9401,6 +9401,46 @@ def gate_trace_order_conditional_variance():
             "joint_lines_Haar": "299/320"}
 
 
+def gate_center_kernel():
+    """Kernel/image decomposition of Z(C[W]) -> End_W(V) (K3116)."""
+    import json
+    with open(os.path.join(OUT, "center_kernel.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    absent = [0, 2, 4, 5, 7, 9, 10, 12, 14, 16, 18, 19, 21, 22, 24]
+    gate("CTRKER/dim25_image10_kernel15_absent_rows_degrees",
+         all(ch.values()) and d["center_dimension"] == 25
+         and d["image_dimension"] == 10 and d["kernel_dimension"] == 15
+         and d["absent_rows"] == absent
+         and d["absent_degrees"] == [1, 6, 10, 15, 15, 20, 20, 24,
+                                     30, 60, 60, 64, 80, 81, 90]
+         and ch["center_dim25_image10_kernel15"]
+         and ch["absent_rows_expected"]
+         and ch["absent_degrees_expected"],
+         [d["absent_rows"], d["absent_degrees"]])
+    gate("CTRKER/kernel_projector_1_minus_support",
+         ch["kernel_projector_1_minus_support"]
+         and len(d["kernel_projector_coefficients"]) == 25
+         and __import__("fractions").Fraction(
+             d["kernel_projector_coefficients"]["C1"])
+         == __import__("fractions").Fraction(1)
+             - __import__("fractions").Fraction(
+                 sum(x * x for x in [1, 6, 15, 15, 20, 24, 30, 60, 64, 81]),
+                 51840),
+         [d["kernel_projector_coefficients"]["C1"]])
+    gate("CTRKER/ranks_present_Mi_di_absent_zero_sum1881",
+         [d["ranks_on_V"][r] for r in
+          [1, 3, 6, 8, 11, 13, 15, 17, 20, 23]]
+             == [11, 66, 30, 90, 400, 96, 210, 240, 576, 162]
+         and all(d["ranks_on_V"][j] == 0 for j in absent)
+         and sum(d["ranks_on_V"]) == 1881
+         and ch["ranks_present_nonzero_absent_zero"],
+         [d["ranks_on_V"]])
+    return {"center": 25, "image": 10, "kernel": 15,
+            "absent_irreps": 15}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10162,6 +10202,7 @@ def main():
     reflection_lambda_ring_out = gate_reflection_lambda_ring()
     central_idempotents_hecke_out = gate_central_idempotents_hecke()
     trace_order_conditional_variance_out = gate_trace_order_conditional_variance()
+    center_kernel_out = gate_center_kernel()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10470,6 +10511,7 @@ def main():
         "reflection_lambda_ring": reflection_lambda_ring_out,
         "central_idempotents_hecke": central_idempotents_hecke_out,
         "trace_order_conditional_variance": trace_order_conditional_variance_out,
+        "center_kernel": center_kernel_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

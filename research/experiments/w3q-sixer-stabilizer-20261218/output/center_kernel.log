@@ -1,0 +1,3 @@
+absent [0, 2, 4, 5, 7, 9, 10, 12, 14, 16, 18, 19, 21, 22, 24] degrees [1, 6, 10, 15, 15, 20, 20, 24, 30, 60, 60, 64, 80, 81, 90]
+support_ok True ranks sum 1881
+checks: {'center_dim25_image10_kernel15': True, 'absent_rows_expected': True, 'absent_degrees_expected': True, 'kernel_projector_1_minus_support': True, 'ranks_present_nonzero_absent_zero': True}
