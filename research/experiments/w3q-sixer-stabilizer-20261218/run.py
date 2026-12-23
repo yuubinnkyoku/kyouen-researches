@@ -7557,6 +7557,28 @@ def gate_class_function_inner_product_table():
     return {"n_functions": 9, "chi20_row": gram[4]}
 
 
+def gate_chi_k_virtual_correction():
+    """chi_k (k>=2) are virtual class functions, not characters (K3029)."""
+    import json
+    with open(os.path.join(OUT, "chi_k_virtual_correction.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    neg = d["chi2_negative_classes"]
+    gate("CHIVIRT/chi2_degree_obstruction_1_plus_20_gt_6",
+         all(ch.values())
+         and d["chi2_degree"] == 6
+         and d["inner_chi2_1"] == "1" and d["inner_chi2_chi20"] == "1"
+         and d["obstruction"] == "1 + 20 = 21 > 6"
+         and neg == [["C4", -2], ["C11", -3], ["C12", -3], ["C24", -1]],
+         [d["chi2_degree"], d["inner_chi2_1"], d["inner_chi2_chi20"], neg])
+    gate("CHIVIRT/chi2_chi3_chi4_have_negative_values",
+         ch["chi2_has_negative_values"] is True
+         and ch["chi3_degree_6_and_has_negative_values"] is True
+         and ch["chi4_degree_6_and_has_negative_values"] is True,
+         [min(d["chi2_values"]), min(d["chi3_values"]), min(d["chi4_values"])])
+    return {"obstruction": "1+20>6", "chi2_neg_classes": 4}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8269,6 +8291,7 @@ def main():
     sixers_perm_character_check_out = gate_sixers_perm_character_check()
     aut_order_census_out = gate_aut_order_census()
     class_function_inner_product_table_out = gate_class_function_inner_product_table()
+    chi_k_virtual_correction_out = gate_chi_k_virtual_correction()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8528,6 +8551,7 @@ def main():
         "sixers_perm_character_check": sixers_perm_character_check_out,
         "aut_order_census": aut_order_census_out,
         "class_function_inner_product_table": class_function_inner_product_table_out,
+        "chi_k_virtual_correction": chi_k_virtual_correction_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

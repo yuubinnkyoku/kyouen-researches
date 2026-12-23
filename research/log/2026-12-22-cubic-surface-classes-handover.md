@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (775 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (455 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (777 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (457 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1609,4 +1609,16 @@ uv run --locked python -m unittest test_sixer   # テスト (455 個, ~35 秒)
 
 - {1,t,χ₆,π,χ₂₀,f,χ₂,χ₃,χ₄} の 9×9 Gram 行列 (全整数)。
 - 新ゲート CFTABLE/* 1 → **775 ゲート / 455 テスト**。K3028 追加。
+- lead 計算 (subagent なし)。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 83): 訂正 — χ_k (k≥2) は virtual クラス関数 (K3029)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-chi-k-virtual-correction.md`。
+
+- χ₂(1)=6 だが ⟨χ₂,1⟩=1, ⟨χ₂,χ₂₀⟩=1 → 1+20>6 で実キャラクタは不可能; χ₂ は負値 (C4 −2 等)。
+- χ_k (k≥2) は Adams virtual; K3023 の「χ₂=3 既約の和」は撤回。Gram/内積表はクラス関数の内積として有効。
+- 新ゲート CHIVIRT/* 2 → **777 ゲート / 457 テスト**。K3029 追加。
 - lead 計算 (subagent なし)。

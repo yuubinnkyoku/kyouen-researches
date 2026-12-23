@@ -4810,6 +4810,32 @@ class ClassFunctionInnerProductTableTests(unittest.TestCase):
                 self.assertEqual(g[i][j], g[j][i])
 
 
+class ChiVirtualCorrectionTests(unittest.TestCase):
+    """chi_k (k>=2) are virtual class functions, not characters (K3029)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "chi_k_virtual_correction.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_obstruction(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["chi2_degree"], 6)
+        self.assertEqual(d["inner_chi2_1"], "1")
+        self.assertEqual(d["inner_chi2_chi20"], "1")
+        self.assertEqual(d["obstruction"], "1 + 20 = 21 > 6")
+        self.assertEqual(d["chi2_negative_classes"],
+                         [["C4", -2], ["C11", -3], ["C12", -3], ["C24", -1]])
+
+    def test_negative_values(self):
+        d = self.d
+        self.assertLess(min(d["chi2_values"]), 0)
+        self.assertLess(min(d["chi3_values"]), 0)
+        self.assertLess(min(d["chi4_values"]), 0)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
