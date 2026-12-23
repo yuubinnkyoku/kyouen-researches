@@ -1,6 +1,6 @@
 # Claim: ktpi 対角 coset 法則の一般レイ拡張 (stake) — 0421z 2026-12-23
 
-Status: STAKED (in progress; per-chunk publication follows)
+Status: CLOSED (complete; results published in claim 2026-12-23-0421z-ktpi-diag-coset-general-rays.md, K2859, experiment ktpi-diag-coset-general-rays-0421z-20261223)
 
 高速レーン 0250z セッション次回レジューム項目 (3)（K2857・K2858 の未着手残項目）:
 対角クラスタ窓法則 (K2857 補題 D0〜D3) の (22,7) 系以外のレイへの拡張。
@@ -25,3 +25,11 @@ Status: STAKED (in progress; per-chunk publication follows)
 
 並走: e42 キット (2250z stake)・n11 battery・丸レーン・ktpi lean cert
 extension (0450z stake) に触れない。
+
+## 結果 (CLOSED 時点)
+
+(a)〜(d) はすべて成立・検証済み。(e) は (710,226) の slope ≈ 3.0e-5 により
+break 帯が j ≈ 5900 以降で検証不適と判明（負 s 側バンド1確認に代替）。
+奇数k負制御は当初予測を修正: span-1 は任意 4-coset 和集合で自明、
+基底は 2s* 離れた2対、奇数k n=0 は全範囲 NOFAIL（パリティ二分法）。
+詳細は CLOSED claim と K2859 参照。
