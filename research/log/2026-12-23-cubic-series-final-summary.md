@@ -222,3 +222,21 @@ trace モーメントの文献照合、twist/H¹。
   最負は d=5 tri45→sixers72 **−0.2869**。d=7,11 は K3070 Haar 相関と一致。
 - DSH bc-cross-verifier: verdict PASS (all seven facts), failed_checks []。
 - 検証: **832 ゲート 0 失敗 / 509 テスト OK**; K3074 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 9 / 丸 334–336): Adams power-map operators と負相関の起源
+
+詳細: `research/log/2026-12-24-adams-power-map-and-negative-covariance.md`。
+
+- K3075: T_d f(C)=f(C^d) の類関数作用素 (d=2..12)。image/rank
+  {2:11,3:13,4:7,5:23,6:6,7:25,8:6,9:12,10:10,11:25,12:4}; 既約基底の
+  整数行列 A_d は A_eA_d=A_{de} (de≤12), rank A_d=image。
+  **T_d π_S の既約分解 n_d(S) は負係数を持つ**: d=5 は全 10 集合で 4 個ずつ、
+  担い手は row12,13 (χ24×2), row19,20 (χ64×2)、最小 −31,−55,−55,−29。
+  **Cov_d(S,T)=Σ_{j≠triv} m_1(S)_j n_d(T)_j** が全 1100 対で厳密成立;
+  最負相関 d=5 tri45→sixers72 は χ20(+1)+χ24(−10)=−9。
+  d=2 は負係数 74 個でも全 100 対正相関 (min 0.3288) → dot product の符号が本質。
+- DSH adams-verifier: CONFIRMED (all seven claims, 0 mismatch; 12 A_eA_d pairs;
+  1100 cov, 110 means)。最負共分散は −52 (tri45→sixerline/dsline) と追記。
+- 検証: **835 ゲート 0 失敗 / 512 テスト OK**; K3075 validation エラー 0。

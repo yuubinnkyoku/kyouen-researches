@@ -5578,6 +5578,50 @@ class BaseChangeCrossCorrelationTests(unittest.TestCase):
         self.assertEqual(len(d["per_d"]["2"]["correlation"]), 100)
 
 
+class AdamsPowerMapTests(unittest.TestCase):
+    """Adams/power-map operators on W(E6) class functions (K3075)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "adams_power_map.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_image_rank_fixed(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["image_size"], {
+            "2": 11, "3": 13, "4": 7, "5": 23, "6": 6, "7": 25,
+            "8": 6, "9": 12, "10": 10, "11": 25, "12": 4})
+        self.assertEqual(d["rank_A"], d["image_size"])
+        self.assertTrue(d["checks"]["composition_Ae_Ad_eq_A_de"])
+
+    def test_negative_counts_and_carriers(self):
+        d = self.d
+        negtot = {k: sum(v.values())
+                  for k, v in d["negative_counts_n_d"].items()}
+        self.assertEqual(negtot, {
+            "2": 74, "3": 43, "4": 109, "5": 40, "6": 93, "7": 0,
+            "8": 108, "9": 67, "10": 90, "11": 0, "12": 71})
+        d5 = d["negative_carriers"]["5"]
+        self.assertEqual([x["row"] for x in d5], [12, 13, 19, 20])
+        self.assertEqual([x["degree"] for x in d5], [24, 24, 64, 64])
+        self.assertEqual([x["min"] for x in d5], [-31, -55, -55, -29])
+        self.assertTrue(d["checks"]["d7_d11_A_identity_neg0"])
+
+    def test_cov_dot_and_worst_case(self):
+        d = self.d
+        self.assertTrue(d["checks"]["cov_dot_formula_all_1100"])
+        self.assertTrue(d["checks"]["trivial_mult_equals_K3073_mean"])
+        case = d["top_case_contributions"][0]
+        self.assertEqual((case["d"], case["S"], case["T"]), (5, "tri45", "sixers72"))
+        self.assertEqual(case["cov"], "-9")
+        terms = {(t["row"], t["degree"]): t["product"] for t in case["terms"]}
+        self.assertEqual(terms.get((11, 20)), 1)
+        self.assertEqual(terms.get((13, 24)), -10)
+        self.assertEqual(terms.get((1, 1)), 11)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

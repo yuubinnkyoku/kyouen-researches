@@ -1929,3 +1929,20 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート BCROSS/* 3 → **832 ゲート / 509 テスト** (0 failed, OK)。
 - 残り: 負相関の構造的解釈・有限 q 符号・d 一般パターン, F3 拡張, E7/E8,
   Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 9 / 丸 334–336): Adams power-map operators と負相関の起源
+
+詳細ログ: `research/log/2026-12-24-adams-power-map-and-negative-covariance.md`。
+
+- K3075: T_d f(C)=f(C^d) (d=2..12) の像サイズ/rank, A_d 整数行列
+  (A_eA_d=A_{de}, rank=image), T_d π_S の既約分解 n_d(S) が負係数を持つこと
+  (d=5: 全 10 集合で 4 個; χ24×2, χ64×2; min −31,−55,−55,−29) を計算。
+  **Cov_d(S,T)=Σ_{j≠triv} m_1(S)_j n_d(T)_j** 全 1100 対で厳密; 最負相関
+  d=5 tri45→sixers72 は χ20(+1)+χ24(−10)=−9。d=2 は負係数 74 でも全正相関。
+- DSH adams-verifier: CONFIRMED (all seven claims, 0 mismatch; 12 pairs; 1100 cov)。
+- 新ゲート ADAMS/* 3 → **835 ゲート / 512 テスト** (0 failed, OK)。
+- 残り: 負相関の一般特徴づけ (Adams 像の負担い手の理由), F3 拡張, E7/E8,
+  Gassmann/分離能, zeta pullback, twist/H¹。

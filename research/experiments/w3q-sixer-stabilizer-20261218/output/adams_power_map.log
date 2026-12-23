@@ -1,0 +1,9 @@
+image_size {2: 11, 3: 13, 4: 7, 5: 23, 6: 6, 7: 25, 8: 6, 9: 12, 10: 10, 11: 25, 12: 4}
+rank_A {2: 11, 3: 13, 4: 7, 5: 23, 6: 6, 7: 25, 8: 6, 9: 12, 10: 10, 11: 25, 12: 4} fixed {2: 6, 3: 12, 4: 6, 5: 23, 6: 2, 7: 25, 8: 6, 9: 12, 10: 5, 11: 25, 12: 2}
+negative entries in A_d: {2: 123, 3: 89, 4: 209, 5: 88, 6: 181, 7: 0, 8: 215, 9: 136, 10: 162, 11: 0, 12: 162}
+negative counts n_d (sum over schemes): {2: 74, 3: 43, 4: 109, 5: 40, 6: 93, 7: 0, 8: 108, 9: 67, 10: 90, 11: 0, 12: 71}
+case 5 tri45 -> sixers72 cov -9 terms [(1, 1, 11), (11, 20, 1), (13, 24, -10)]
+case 5 tri45 -> skew216 cov -26 terms [(1, 1, 29), (11, 20, 2), (13, 24, -28)]
+case 5 int135 -> sixers72 cov -7 terms [(1, 1, 11), (3, 6, 5), (11, 20, 2), (13, 24, -10), (20, 64, -4)]
+dot_bad 0 mean_bad 0
+checks: {'image_sizes': True, 'rank_A_equals_image_size': True, 'composition_Ae_Ad_eq_A_de': True, 'cov_dot_formula_all_1100': True, 'trivial_mult_equals_K3073_mean': True, 'd7_d11_A_identity_neg0': True, 'worst_case_contrib_tri_sixers_d5': True}

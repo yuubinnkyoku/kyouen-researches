@@ -224,3 +224,15 @@ DSH bc-verifier: all_ok True, 47/47 checks, 220 coefficient arrays 一致;
 新ゲート `BCROSS/*` (3) → **832 ゲート 0 失敗 / 509 テスト OK**。
 DSH bc-cross-verifier: verdict PASS (all seven facts), failed_checks []。
 詳細ログ `2026-12-24-base-change-cross-correlations.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 9 / 丸 334–336): Adams power-map operators
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3075](../knowledge/items/K3075-adams-power-map-decomposition.md) | computation | computed | **Adams / power-map operators**: T_d f(C)=f(C^d) の image/rank, A_d の A_eA_d=A_{de}, T_d π_S の負係数 (d=5 は χ24×2・χ64×2 が担い手), Cov_d(S,T)=Σ m_1(S)_j n_d(T)_j 全 1100 対 |
+
+新ゲート `ADAMS/*` (3) → **835 ゲート 0 失敗 / 512 テスト OK**。
+DSH adams-verifier: CONFIRMED (all seven claims, 0 mismatch; 12 A_eA_d pairs; 1100 cov)。
+詳細ログ `2026-12-24-adams-power-map-and-negative-covariance.md`。

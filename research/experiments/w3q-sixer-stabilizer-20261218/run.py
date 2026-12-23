@@ -8320,6 +8320,57 @@ def gate_base_change_cross_correlation():
             "neg_by_d": negd}
 
 
+def gate_adams_power_map():
+    """Adams/power-map operators on W(E6) class functions and negative base-change
+    correlations (K3075)."""
+    import json
+    with open(os.path.join(OUT, "adams_power_map.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("ADAMS/image_size_rank_fixed_composition_12pairs",
+         all(ch.values())
+         and d["image_size"] == {str(k): v for k, v in
+                                 {2: 11, 3: 13, 4: 7, 5: 23, 6: 6, 7: 25,
+                                  8: 6, 9: 12, 10: 10, 11: 25, 12: 4}.items()}
+         and d["rank_A"] == d["image_size"]
+         and d["fixed_classes"] == {str(k): v for k, v in
+                                    {2: 6, 3: 12, 4: 6, 5: 23, 6: 2, 7: 25,
+                                     8: 6, 9: 12, 10: 5, 11: 25, 12: 2}.items()}
+         and ch["composition_Ae_Ad_eq_A_de"]
+         and ch["rank_A_equals_image_size"],
+         [d["image_size"], d["rank_A"], d["fixed_classes"]])
+    negtot = {k: sum(v.values()) for k, v in d["negative_counts_n_d"].items()}
+    d5car = d["negative_carriers"]["5"]
+    gate("ADAMS/negative_coeff_census_d5_carriers_24_24_64_64",
+         negtot == {"2": 74, "3": 43, "4": 109, "5": 40, "6": 93, "7": 0,
+                    "8": 108, "9": 67, "10": 90, "11": 0, "12": 71}
+         and d["negative_entries_A"] == {"2": 123, "3": 89, "4": 209,
+                                         "5": 88, "6": 181, "7": 0,
+                                         "8": 215, "9": 136, "10": 162,
+                                         "11": 0, "12": 162}
+         and [x["row"] for x in d5car] == [12, 13, 19, 20]
+         and [x["degree"] for x in d5car] == [24, 24, 64, 64]
+         and [x["min"] for x in d5car] == [-31, -55, -55, -29]
+         and all(x["n_negative"] == 10 for x in d5car)
+         and ch["d7_d11_A_identity_neg0"]
+         and all(ch["d7_d11_A_identity_neg0"] for _ in [0]),
+         [negtot, [(x["row"], x["min"]) for x in d5car]])
+    case = d["top_case_contributions"][0]
+    terms = {(t["row"], t["degree"]): t["product"] for t in case["terms"]}
+    gate("ADAMS/cov_dot_formula_1100_and_worst_case_chi20_chi24",
+         ch["cov_dot_formula_all_1100"]
+         and ch["trivial_mult_equals_K3073_mean"]
+         and ch["worst_case_contrib_tri_sixers_d5"]
+         and case["d"] == 5 and case["S"] == "tri45" and case["T"] == "sixers72"
+         and case["cov"] == "-9"
+         and terms.get((11, 20)) == 1 and terms.get((13, 24)) == -10
+         and terms.get((1, 1)) == 11
+         and len(d["top_case_contributions"]) == 5,
+         [case["cov"], sorted(terms.items())])
+    return {"d_values": d["d_values"], "image_sizes": d["image_size"],
+            "neg_counts_total": sum(negtot.values())}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9053,6 +9104,7 @@ def main():
     oddq_zeta_check_out = gate_oddq_zeta_check()
     base_change_correlation_out = gate_base_change_correlation()
     base_change_cross_correlation_out = gate_base_change_cross_correlation()
+    adams_power_map_out = gate_adams_power_map()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9333,6 +9385,7 @@ def main():
         "oddq_zeta_check": oddq_zeta_check_out,
         "base_change_correlation": base_change_correlation_out,
         "base_change_cross_correlation": base_change_cross_correlation_out,
+        "adams_power_map": adams_power_map_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
