@@ -199,3 +199,16 @@ round4 は opencode free 枠の deepseek/muse が "Free usage limit reached" で
   (min cov 5/16 at q=2 ds–tri; min corr ≈0.218404 at q=3 tri–sixers)。
 - K3071 は他レーンが取得 → 本項目は K3072 に再採番。
 詳細ログ `2026-12-24-oddq-direct-check-and-stats10-verification.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 7 / 丸 330–332): base-change autocorrelation
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3073](../knowledge/items/K3073-base-change-autocorrelation.md) | computation | computed | **base-change autocorrelation**: 10 集合 × d=2..12 の M_d,A_d; W(E6) rational classes/exponent 360; gcd(d,30)=1 で corr=1; d=5,9,10 に負相関 9 ケース; d=9 ds36・tri45 は corr=0 |
+
+新ゲート `BCORR/*` (3) → **829 ゲート 0 失敗 / 506 テスト OK**。
+DSH bc-verifier: all_ok True, 47/47 checks, 220 coefficient arrays 一致;
+非負のうち 2 zero を指摘 → 99 pos / 2 zero / 9 neg に修正。
+詳細ログ `2026-12-24-base-change-autocorrelation.md`。

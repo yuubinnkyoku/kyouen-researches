@@ -1894,3 +1894,22 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 新ゲート ODDQ/* 3 → **826 ゲート / 503 テスト** (0 failed, OK)。
 - 残り: K3072 独立検証・他 18 F3 クラス・45 接平面/72 sixers 直接カウント,
   E7/E8, Gassmann/分離能, 高次モーメント/base-change 相関, zeta pullback。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 7 / 丸 330–332): base-change autocorrelation と rational classes
+
+詳細ログ: `research/log/2026-12-24-base-change-autocorrelation.md`。
+
+- K3073: 10 自然集合 × d=2..12 の M_d=E[π_S(C^d)], A_d=E[π_S(C)π_S(C^d)] を計算。
+  W(E6) の 25 類は rational (character table 全整数), exponent 360;
+  **gcd(d,30)=1 (d=7,11) では power map が全 25 類を固定** → corr=1, A_d=E[X²]。
+  **負相関 9 ケース** (d=5: tri45/int135/flags/pairs; d=9: lines27/int/pairs/flags;
+  d=10: tri45)。d=9 ds36・tri45 は corr=0。符号 census: 99 pos / 2 zero / 9 neg。
+  d=5 の非固定類は C15,C25; tri45/int135/flags はそこで π=0 ⇒ A_5=E[X²] だが
+  M_5>1 のため Cov<0。q=2 でも負符号確認。
+- DSH bc-verifier: all_ok True, 47/47 checks, 220 arrays 一致; 2 zero を指摘 → 修正。
+- 新ゲート BCORR/* 3 → **829 ゲート / 506 テスト** (0 failed, OK)。
+- 残り: base-change cross-scheme moments, 負相関パターン, 有限 q 符号, E7/E8,
+  Gassmann/分離能, F3 拡張, zeta pullback, twist/H¹。

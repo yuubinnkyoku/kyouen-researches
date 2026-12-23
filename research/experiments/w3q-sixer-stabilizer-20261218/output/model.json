@@ -28,6 +28,24 @@
   "n_even": 30,
   "n_odd": 30
  },
+ "base_change_correlation": {
+  "d5_fixed": 23,
+  "d7_11_corr": 1,
+  "d_values": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "negative_cases": 9
+ },
  "big_q_trace": {
   "q11_combined_p_tv": 0.0007,
   "q11_combined_tv": 0.0664,
@@ -11527,10 +11545,84 @@
    },
    "gate": "ODDQ/stored_counts_and_ALL_checks_true",
    "ok": true
+  },
+  {
+   "detail": [
+    true,
+    360,
+    23
+   ],
+   "gate": "BCORR/power_map_invariance_rationality_exponent_360",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      5,
+      "flags135"
+     ],
+     [
+      5,
+      "int135"
+     ],
+     [
+      5,
+      "pairs351"
+     ],
+     [
+      5,
+      "tri45"
+     ],
+     [
+      9,
+      "flags135"
+     ],
+     [
+      9,
+      "int135"
+     ],
+     [
+      9,
+      "lines27"
+     ],
+     [
+      9,
+      "pairs351"
+     ],
+     [
+      10,
+      "tri45"
+     ]
+    ],
+    9
+   ],
+   "gate": "BCORR/negative_base_change_corr_d5_d9_d10_and_q2",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "5",
+     "-4",
+     "-3",
+     "4",
+     "-1"
+    ],
+    [
+     "37",
+     "-67",
+     "18",
+     "41",
+     "23"
+    ]
+   ],
+   "gate": "BCORR/coeffs_24q_q2_orbit_d2_examples",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 826,
+ "gates_total": 829,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

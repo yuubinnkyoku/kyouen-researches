@@ -190,3 +190,21 @@ trace モーメントの文献照合、twist/H¹。
   **追加**: 有限 q でも全 55 共分散 >0・全相関 >0 (min cov 5/16 at q=2 ds–tri;
   min corr ≈0.218404 at q=3 tri–sixers)。
 - 検証: **826 ゲート 0 失敗 / 503 テスト OK**; K3070/K3072 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 7 / 丸 330–332): base-change autocorrelation と rational classes
+
+詳細: `research/log/2026-12-24-base-change-autocorrelation.md`。
+
+- K3073: 10 自然集合 × d=2..12 の M_d(S)=E[π_S(C^d)] と
+  A_d(S)=E[π_S(C)π_S(C^d)] を厳密計算。W(E6) は全既約指標が整数 (rational classes),
+  exponent 360; **gcd(d,30)=1 (d=7,11) で power map が全 25 類を固定** → corr=1。
+  **負相関 9 ケース**: d=5 の tri45/int135/flags135/pairs351、d=9 の
+  lines27/int135/flags135/pairs351、d=10 の tri45; d=9 ds36・tri45 は corr=0
+  (110 cases: 99 pos, 2 zero, 9 neg)。d=5 非固定類は C15,C25 のみ;
+  tri45/int135/flags はそこでの π=0 のため A_5=E[X²] だが Cov<0 (M_5>1)。
+  q=2 でも負符号を確認。
+- DSH bc-verifier: all_ok True, 47/47 checks, 220 coefficient arrays 一致;
+  「非負 101」のうち 2 zero を指摘 → K3073 修正済み。
+- 検証: **829 ゲート 0 失敗 / 506 テスト OK**; K3073 validation エラー 0。

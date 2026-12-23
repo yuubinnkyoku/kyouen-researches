@@ -1,0 +1,15 @@
+class orders [1, 2, 3, 4, 5, 6, 8, 9, 10, 12] exponent 360 integer chars True
+fixed classes by d: {2: 6, 3: 12, 4: 6, 5: 23, 6: 2, 7: 25, 8: 6, 9: 12, 10: 5, 11: 25, 12: 2}
+negative correlation cases:
+  d=5 tri45         corr=-0.2114
+  d=5 int135        corr=-0.1017
+  d=5 pairs351      corr=-0.0320
+  d=5 flags135      corr=-0.1017
+  d=9 lines27       corr=-0.0816
+  d=9 int135        corr=-0.0259
+  d=9 pairs351      corr=-0.0066
+  d=9 flags135      corr=-0.0259
+  d=10 tri45         corr=-0.1211
+d=5 A==second: ['tri45', 'int135', 'flags135']
+mismatches 0 q2 0
+checks: {'all_character_values_integers': True, 'exponent_is_360': True, 'gcd_d_30_1_iff_all_classes_fixed': True, 'd7_d11_all_fixed_corr_1': True, 'negative_covariance_cases': True, 'A5_equals_second_tri_int_flags': True, 'd5_nonfixed_classes_are_C15_C25': True, 'all_coeff_formula_direct_24q': True, 'q2_orbit_weighted_matches': True, 'q2_covariance_negative_for_all_Haar_negative_cases': True}

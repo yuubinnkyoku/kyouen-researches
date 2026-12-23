@@ -8208,6 +8208,53 @@ def gate_oddq_zeta_check():
             "F3_lines": [3, 0, 1, 0], "F9_lines": [3, 0, 7, 0]}
 
 
+def gate_base_change_correlation():
+    """Base-change autocorrelation E[X_S(C) X_S(C^d)] for 10 W(E6)-sets (K3073)."""
+    import json
+    with open(os.path.join(OUT, "base_change_correlation.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    per = d["per_d"]
+    negs = sorted((r[0], r[1]) for r in d["negative_correlations"])
+    gate("BCORR/power_map_invariance_rationality_exponent_360",
+         all(ch.values())
+         and d["character_values_all_integers"] is True
+         and d["exponent"] == 360
+         and d["class_orders"] == [1, 2, 3, 4, 5, 6, 8, 9, 10, 12]
+         and {int(k): v["power_map_fixed_classes"] for k, v in per.items()}
+             == {2: 6, 3: 12, 4: 6, 5: 23, 6: 2, 7: 25, 8: 6,
+                 9: 12, 10: 5, 11: 25, 12: 2}
+         and per["7"]["all_classes_fixed"] and per["11"]["all_classes_fixed"],
+         [d["character_values_all_integers"], d["exponent"],
+          per["5"]["power_map_fixed_classes"]])
+    gate("BCORR/negative_base_change_corr_d5_d9_d10_and_q2",
+         negs == [(5, "flags135"), (5, "int135"), (5, "pairs351"),
+                  (5, "tri45"), (9, "flags135"), (9, "int135"),
+                  (9, "lines27"), (9, "pairs351"), (10, "tri45")]
+         and all(v["q2_cov_negative"] for v in d["q2_negative_cases"].values())
+         and per["5"]["schemes"]["tri45"]["cross_equals_second_moment"]
+         and per["5"]["schemes"]["int135"]["cross_equals_second_moment"]
+         and per["5"]["schemes"]["flags135"]["cross_equals_second_moment"]
+         and not per["5"]["schemes"]["pairs351"]["cross_equals_second_moment"],
+         [negs, len(d["q2_negative_cases"])])
+    gate("BCORR/coeffs_24q_q2_orbit_d2_examples",
+         ch["all_coeff_formula_direct_24q"]
+         and ch["q2_orbit_weighted_matches"]
+         and d["mismatches"] == [] and d["q2_mismatches"] == []
+         and per["2"]["schemes"]["lines27"]["mean_d_coeffs"]
+             == ["3", "-1", "-1", "2", "-1"]
+         and per["2"]["schemes"]["sixers72"]["mean_d_coeffs"]
+             == ["5", "-4", "-3", "4", "-1"]
+         and per["2"]["schemes"]["int135"]["mean_d_coeffs"]
+             == ["6", "-5", "-5", "10", "-2"]
+         and per["2"]["schemes"]["lines27"]["cross_coeffs"]
+             == ["7", "-5", "-2", "6", "4"],
+         [per["2"]["schemes"]["sixers72"]["mean_d_coeffs"],
+          per["2"]["schemes"]["int135"]["cross_coeffs"]])
+    return {"d_values": d["d_values"], "negative_cases": len(negs),
+            "d5_fixed": 23, "d7_11_corr": 1}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8939,6 +8986,7 @@ def main():
     we6_set_census_out = gate_we6_set_census()
     config_stats_10sets_out = gate_config_stats_10sets()
     oddq_zeta_check_out = gate_oddq_zeta_check()
+    base_change_correlation_out = gate_base_change_correlation()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -9217,6 +9265,7 @@ def main():
         "we6_set_census": we6_set_census_out,
         "config_stats_10sets": config_stats_10sets_out,
         "oddq_zeta_check": oddq_zeta_check_out,
+        "base_change_correlation": base_change_correlation_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

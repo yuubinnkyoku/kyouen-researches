@@ -1,0 +1,2576 @@
+{
+  "all_ok": true,
+  "character_integers": true,
+  "checks": {
+    "JSON_negative_correlations_list_matches": {
+      "detail": {
+        "pairs": [
+          [
+            5,
+            "flags135"
+          ],
+          [
+            5,
+            "int135"
+          ],
+          [
+            5,
+            "pairs351"
+          ],
+          [
+            5,
+            "tri45"
+          ],
+          [
+            9,
+            "flags135"
+          ],
+          [
+            9,
+            "int135"
+          ],
+          [
+            9,
+            "lines27"
+          ],
+          [
+            9,
+            "pairs351"
+          ],
+          [
+            10,
+            "tri45"
+          ]
+        ],
+        "values_ok": true
+      },
+      "ok": true
+    },
+    "all_220_coefficient_arrays_match_JSON_exactly": {
+      "detail": {
+        "mismatches": [],
+        "n_arrays": 220
+      },
+      "ok": true
+    },
+    "all_character_values_are_python_ints": {
+      "detail": {
+        "n_values": 625
+      },
+      "ok": true
+    },
+    "all_variances_positive": {
+      "detail": {
+        "min_v1": "2",
+        "min_vd": "2"
+      },
+      "ok": true
+    },
+    "census_pi_matches_character_table_decompositions": {
+      "detail": {
+        "violations": []
+      },
+      "ok": true
+    },
+    "census_pi_of_lines27_equals_one_cycles_of_ct27": {
+      "detail": null,
+      "ok": true
+    },
+    "character_degrees_square_sum_W": {
+      "detail": {
+        "W": 51840,
+        "sum_sq": 51840
+      },
+      "ok": true
+    },
+    "character_table_labels_match_C1_to_C25": {
+      "detail": {
+        "labels": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C9",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25"
+        ]
+      },
+      "ok": true
+    },
+    "character_table_row_orthogonality_with_field_sizes": {
+      "detail": {
+        "n_pairs_checked": 625,
+        "violations": []
+      },
+      "ok": true
+    },
+    "claim4_d5_A5_equals_second_moment_for_tri45_int135_flags135": {
+      "detail": {
+        "flags135": {
+          "A_Haar": "8",
+          "corr": -0.10167765666389865,
+          "cov": "-11",
+          "cross_eq_second_coeffs": true,
+          "m1": "1",
+          "md": "19",
+          "md_gt_1": true,
+          "md_gt_E2_1": true,
+          "pi_C15": 0,
+          "pi_C25": 0,
+          "second_Haar": "8"
+        },
+        "int135": {
+          "A_Haar": "8",
+          "corr": -0.10167765666389865,
+          "cov": "-11",
+          "cross_eq_second_coeffs": true,
+          "m1": "1",
+          "md": "19",
+          "md_gt_1": true,
+          "md_gt_E2_1": true,
+          "pi_C15": 0,
+          "pi_C25": 0,
+          "second_Haar": "8"
+        },
+        "tri45": {
+          "A_Haar": "3",
+          "corr": -0.211406569032676,
+          "cov": "-4",
+          "cross_eq_second_coeffs": true,
+          "m1": "1",
+          "md": "7",
+          "md_gt_1": true,
+          "md_gt_E2_1": true,
+          "pi_C15": 0,
+          "pi_C25": 0,
+          "second_Haar": "3"
+        }
+      },
+      "ok": true
+    },
+    "claim4_d5_cov_negative_because_md_gt_1_and_gt_second_moment": {
+      "detail": {
+        "flags135": {
+          "A_Haar": "8",
+          "corr": -0.10167765666389865,
+          "cov": "-11",
+          "cross_eq_second_coeffs": true,
+          "m1": "1",
+          "md": "19",
+          "md_gt_1": true,
+          "md_gt_E2_1": true,
+          "pi_C15": 0,
+          "pi_C25": 0,
+          "second_Haar": "8"
+        },
+        "int135": {
+          "A_Haar": "8",
+          "corr": -0.10167765666389865,
+          "cov": "-11",
+          "cross_eq_second_coeffs": true,
+          "m1": "1",
+          "md": "19",
+          "md_gt_1": true,
+          "md_gt_E2_1": true,
+          "pi_C15": 0,
+          "pi_C25": 0,
+          "second_Haar": "8"
+        },
+        "tri45": {
+          "A_Haar": "3",
+          "corr": -0.211406569032676,
+          "cov": "-4",
+          "cross_eq_second_coeffs": true,
+          "m1": "1",
+          "md": "7",
+          "md_gt_1": true,
+          "md_gt_E2_1": true,
+          "pi_C15": 0,
+          "pi_C25": 0,
+          "second_Haar": "3"
+        }
+      },
+      "ok": true
+    },
+    "claim4_d5_nonfixed_C15_C25_and_pi_zero_for_three_schemes": {
+      "detail": {
+        "ds36": {
+          "C15": 1,
+          "C25": 1
+        },
+        "dsline432": {
+          "C15": 2,
+          "C25": 0
+        },
+        "flags135": {
+          "C15": 0,
+          "C25": 0
+        },
+        "int135": {
+          "C15": 0,
+          "C25": 0
+        },
+        "lines27": {
+          "C15": 2,
+          "C25": 0
+        },
+        "pairs351": {
+          "C15": 1,
+          "C25": 1
+        },
+        "sixerline432": {
+          "C15": 2,
+          "C25": 0
+        },
+        "sixers72": {
+          "C15": 2,
+          "C25": 0
+        },
+        "skew216": {
+          "C15": 1,
+          "C25": 1
+        },
+        "tri45": {
+          "C15": 0,
+          "C25": 0
+        }
+      },
+      "ok": true
+    },
+    "claim6_d2_mean_arrays_match": {
+      "detail": {
+        "int135": [
+          "6",
+          "-5",
+          "-5",
+          "10",
+          "-2"
+        ],
+        "lines27": [
+          "3",
+          "-1",
+          "-1",
+          "2",
+          "-1"
+        ],
+        "sixers72": [
+          "5",
+          "-4",
+          "-3",
+          "4",
+          "-1"
+        ],
+        "tri45": [
+          "3",
+          "-2",
+          "-2",
+          "2",
+          "-1"
+        ]
+      },
+      "ok": true
+    },
+    "class_orders_equal_lcm_of_cycle_type_27": {
+      "detail": {
+        "from_ct27": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12
+        ],
+        "from_field": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12
+        ]
+      },
+      "ok": true
+    },
+    "class_orders_exactly_expected_set": {
+      "detail": {
+        "orders": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12
+        ]
+      },
+      "ok": true
+    },
+    "class_sizes_independently_recovered_from_character_table": {
+      "detail": {
+        "recovered_sizes": {
+          "C1": 1,
+          "C10": 1440,
+          "C11": 80,
+          "C12": 720,
+          "C13": 4320,
+          "C14": 5760,
+          "C15": 5184,
+          "C16": 36,
+          "C17": 540,
+          "C18": 1620,
+          "C19": 540,
+          "C2": 270,
+          "C20": 6480,
+          "C21": 1440,
+          "C22": 1440,
+          "C23": 4320,
+          "C24": 4320,
+          "C25": 5184,
+          "C3": 45,
+          "C4": 540,
+          "C5": 3240,
+          "C6": 240,
+          "C7": 1440,
+          "C8": 2160,
+          "C9": 480
+        },
+        "violations": []
+      },
+      "ok": true
+    },
+    "class_sizes_sum_W": {
+      "detail": {
+        "W": 51840,
+        "sum": 51840
+      },
+      "ok": true
+    },
+    "cross_equals_second_moment_only_expected_cases": {
+      "detail": {
+        "cases": [
+          [
+            5,
+            "tri45"
+          ],
+          [
+            5,
+            "int135"
+          ],
+          [
+            5,
+            "flags135"
+          ],
+          [
+            7,
+            "lines27"
+          ],
+          [
+            7,
+            "ds36"
+          ],
+          [
+            7,
+            "tri45"
+          ],
+          [
+            7,
+            "sixers72"
+          ],
+          [
+            7,
+            "int135"
+          ],
+          [
+            7,
+            "skew216"
+          ],
+          [
+            7,
+            "pairs351"
+          ],
+          [
+            7,
+            "flags135"
+          ],
+          [
+            7,
+            "sixerline432"
+          ],
+          [
+            7,
+            "dsline432"
+          ],
+          [
+            11,
+            "lines27"
+          ],
+          [
+            11,
+            "ds36"
+          ],
+          [
+            11,
+            "tri45"
+          ],
+          [
+            11,
+            "sixers72"
+          ],
+          [
+            11,
+            "int135"
+          ],
+          [
+            11,
+            "skew216"
+          ],
+          [
+            11,
+            "pairs351"
+          ],
+          [
+            11,
+            "flags135"
+          ],
+          [
+            11,
+            "sixerline432"
+          ],
+          [
+            11,
+            "dsline432"
+          ]
+        ]
+      },
+      "ok": true
+    },
+    "ct27_lengths_27_and_census_lengths_equal_scheme_sizes": {
+      "detail": {
+        "census": true,
+        "ct27": true
+      },
+      "ok": true
+    },
+    "d5_nonfixed_classes_are_exactly_C15_C25": {
+      "detail": {
+        "nonfixed_d5": [
+          "C15",
+          "C25"
+        ],
+        "order_C15": 5,
+        "order_C25": 10
+      },
+      "ok": true
+    },
+    "d7_d11_exact_corr_1_and_A_equals_second_moment": {
+      "detail": {
+        "11|ds36": {
+          "A": "3",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "2",
+          "m1": "1",
+          "md": "1",
+          "v1": "2",
+          "vd": "2"
+        },
+        "11|dsline432": {
+          "A": "26",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "25",
+          "m1": "1",
+          "md": "1",
+          "v1": "25",
+          "vd": "25"
+        },
+        "11|flags135": {
+          "A": "8",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "7",
+          "m1": "1",
+          "md": "1",
+          "v1": "7",
+          "vd": "7"
+        },
+        "11|int135": {
+          "A": "8",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "7",
+          "m1": "1",
+          "md": "1",
+          "v1": "7",
+          "vd": "7"
+        },
+        "11|lines27": {
+          "A": "3",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "2",
+          "m1": "1",
+          "md": "1",
+          "v1": "2",
+          "vd": "2"
+        },
+        "11|pairs351": {
+          "A": "32",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "28",
+          "m1": "2",
+          "md": "2",
+          "v1": "28",
+          "vd": "28"
+        },
+        "11|sixerline432": {
+          "A": "26",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "25",
+          "m1": "1",
+          "md": "1",
+          "v1": "25",
+          "vd": "25"
+        },
+        "11|sixers72": {
+          "A": "5",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "4",
+          "m1": "1",
+          "md": "1",
+          "v1": "4",
+          "vd": "4"
+        },
+        "11|skew216": {
+          "A": "10",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "9",
+          "m1": "1",
+          "md": "1",
+          "v1": "9",
+          "vd": "9"
+        },
+        "11|tri45": {
+          "A": "3",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "2",
+          "m1": "1",
+          "md": "1",
+          "v1": "2",
+          "vd": "2"
+        },
+        "7|ds36": {
+          "A": "3",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "2",
+          "m1": "1",
+          "md": "1",
+          "v1": "2",
+          "vd": "2"
+        },
+        "7|dsline432": {
+          "A": "26",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "25",
+          "m1": "1",
+          "md": "1",
+          "v1": "25",
+          "vd": "25"
+        },
+        "7|flags135": {
+          "A": "8",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "7",
+          "m1": "1",
+          "md": "1",
+          "v1": "7",
+          "vd": "7"
+        },
+        "7|int135": {
+          "A": "8",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "7",
+          "m1": "1",
+          "md": "1",
+          "v1": "7",
+          "vd": "7"
+        },
+        "7|lines27": {
+          "A": "3",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "2",
+          "m1": "1",
+          "md": "1",
+          "v1": "2",
+          "vd": "2"
+        },
+        "7|pairs351": {
+          "A": "32",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "28",
+          "m1": "2",
+          "md": "2",
+          "v1": "28",
+          "vd": "28"
+        },
+        "7|sixerline432": {
+          "A": "26",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "25",
+          "m1": "1",
+          "md": "1",
+          "v1": "25",
+          "vd": "25"
+        },
+        "7|sixers72": {
+          "A": "5",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "4",
+          "m1": "1",
+          "md": "1",
+          "v1": "4",
+          "vd": "4"
+        },
+        "7|skew216": {
+          "A": "10",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "9",
+          "m1": "1",
+          "md": "1",
+          "v1": "9",
+          "vd": "9"
+        },
+        "7|tri45": {
+          "A": "3",
+          "corr_float": 1.0,
+          "corr_sq": "1",
+          "cov": "2",
+          "m1": "1",
+          "md": "1",
+          "v1": "2",
+          "vd": "2"
+        }
+      },
+      "ok": true
+    },
+    "denominator_sum_size_P_equals_W_q4_for_all_24q": {
+      "detail": {
+        "mismatches": [],
+        "n_checks": 2640
+      },
+      "ok": true
+    },
+    "direct_evaluation_matches_JSON_coefficients_at_24q": {
+      "detail": {
+        "mismatches": []
+      },
+      "ok": true
+    },
+    "direct_evaluation_matches_coefficients_at_24q": {
+      "detail": {
+        "mismatches": [],
+        "n_comparisons": 5280
+      },
+      "ok": true
+    },
+    "each_JSON_check_semantically_true_independently": {
+      "detail": {
+        "JSON_keys": [
+          "A5_equals_second_tri_int_flags",
+          "all_character_values_integers",
+          "all_coeff_formula_direct_24q",
+          "d5_nonfixed_classes_are_C15_C25",
+          "d7_d11_all_fixed_corr_1",
+          "exponent_is_360",
+          "gcd_d_30_1_iff_all_classes_fixed",
+          "negative_covariance_cases",
+          "q2_covariance_negative_for_all_Haar_negative_cases",
+          "q2_orbit_weighted_matches"
+        ],
+        "independent_truth": {
+          "A5_equals_second_tri_int_flags": true,
+          "all_character_values_integers": true,
+          "all_coeff_formula_direct_24q": true,
+          "d5_nonfixed_classes_are_C15_C25": true,
+          "d7_d11_all_fixed_corr_1": true,
+          "exponent_is_360": true,
+          "gcd_d_30_1_iff_all_classes_fixed": true,
+          "negative_covariance_cases": true,
+          "q2_covariance_negative_for_all_Haar_negative_cases": true,
+          "q2_orbit_weighted_matches": true
+        }
+      },
+      "ok": true
+    },
+    "exponent_is_360": {
+      "detail": {
+        "from_ct27": 360,
+        "from_field": 360
+      },
+      "ok": true
+    },
+    "field_spectrum_P_at_2_equals_abcd_evaluation": {
+      "detail": {
+        "violations": []
+      },
+      "ok": true
+    },
+    "fixed_class_counts_from_gcd_order_criterion_match_claim": {
+      "detail": {
+        "10": 5,
+        "11": 25,
+        "12": 2,
+        "2": 6,
+        "3": 12,
+        "4": 6,
+        "5": 23,
+        "6": 2,
+        "7": 25,
+        "8": 6,
+        "9": 12
+      },
+      "ok": true
+    },
+    "gcd_d_30_1_iff_all_classes_fixed": {
+      "detail": {
+        "10": {
+          "fixed": 5,
+          "gcd_d_30": 10
+        },
+        "11": {
+          "fixed": 25,
+          "gcd_d_30": 1
+        },
+        "12": {
+          "fixed": 2,
+          "gcd_d_30": 6
+        },
+        "2": {
+          "fixed": 6,
+          "gcd_d_30": 2
+        },
+        "3": {
+          "fixed": 12,
+          "gcd_d_30": 3
+        },
+        "4": {
+          "fixed": 6,
+          "gcd_d_30": 2
+        },
+        "5": {
+          "fixed": 23,
+          "gcd_d_30": 5
+        },
+        "6": {
+          "fixed": 2,
+          "gcd_d_30": 6
+        },
+        "7": {
+          "fixed": 25,
+          "gcd_d_30": 1
+        },
+        "8": {
+          "fixed": 6,
+          "gcd_d_30": 2
+        },
+        "9": {
+          "fixed": 12,
+          "gcd_d_30": 3
+        }
+      },
+      "ok": true
+    },
+    "haar_mean_is_1_for_tri45_int135_flags135": {
+      "detail": {
+        "ds36": "1",
+        "dsline432": "1",
+        "flags135": "1",
+        "int135": "1",
+        "lines27": "1",
+        "pairs351": "2",
+        "sixerline432": "1",
+        "sixers72": "1",
+        "skew216": "1",
+        "tri45": "1"
+      },
+      "ok": true
+    },
+    "haar_mean_matches_q4_coefficient_of_mean_reference": {
+      "detail": {
+        "m1": {
+          "ds36": "1",
+          "dsline432": "1",
+          "flags135": "1",
+          "int135": "1",
+          "lines27": "1",
+          "pairs351": "2",
+          "sixerline432": "1",
+          "sixers72": "1",
+          "skew216": "1",
+          "tri45": "1"
+        }
+      },
+      "ok": true
+    },
+    "haar_moments_variances_covariances_and_signs_match_JSON": {
+      "detail": {
+        "max_abs_haar_corr_float_diff": 5.551115123125783e-17,
+        "mismatches": [],
+        "n_cases": 110,
+        "n_float_corr_compared": 110
+      },
+      "ok": true
+    },
+    "mean_reference_matches": {
+      "detail": {
+        "ds36": [
+          "1",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        "dsline432": [
+          "1",
+          "-1",
+          "1",
+          "-1",
+          "2"
+        ],
+        "flags135": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "int135": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "lines27": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "pairs351": [
+          "2",
+          "-1",
+          "0",
+          "0",
+          "1"
+        ],
+        "sixerline432": [
+          "1",
+          "-1",
+          "1",
+          "-1",
+          "2"
+        ],
+        "sixers72": [
+          "1",
+          "-1",
+          "0",
+          "0",
+          "1"
+        ],
+        "skew216": [
+          "1",
+          "-1",
+          "0",
+          "0",
+          "1"
+        ],
+        "tri45": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "ok": true
+    },
+    "negative_pairs_exactly_as_claimed": {
+      "detail": {
+        "ours": [
+          [
+            5,
+            "tri45"
+          ],
+          [
+            5,
+            "int135"
+          ],
+          [
+            5,
+            "pairs351"
+          ],
+          [
+            5,
+            "flags135"
+          ],
+          [
+            9,
+            "lines27"
+          ],
+          [
+            9,
+            "int135"
+          ],
+          [
+            9,
+            "pairs351"
+          ],
+          [
+            9,
+            "flags135"
+          ],
+          [
+            10,
+            "tri45"
+          ]
+        ]
+      },
+      "ok": true
+    },
+    "per_d_fixed_data_and_scheme_key_sets_match": {
+      "detail": {
+        "mismatches": []
+      },
+      "ok": true
+    },
+    "pi_S(C^d)_direct_cycle_power_equals_divisor_sum_formula": {
+      "detail": {
+        "direct_cycle_power": 2750,
+        "divisor_sum": 2750,
+        "total": 2750
+      },
+      "ok": true
+    },
+    "power_map_fixed_class_counts": {
+      "detail": {
+        "counts": {
+          "2": 6,
+          "3": 12,
+          "4": 6,
+          "5": 23,
+          "6": 2,
+          "7": 25,
+          "8": 6,
+          "9": 12,
+          "10": 5,
+          "11": 25,
+          "12": 2
+        },
+        "nonfixed": {
+          "2": [
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C7",
+            "C8",
+            "C10",
+            "C12",
+            "C13",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25"
+          ],
+          "3": [
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C21",
+            "C22",
+            "C23",
+            "C24"
+          ],
+          "4": [
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C7",
+            "C8",
+            "C10",
+            "C12",
+            "C13",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25"
+          ],
+          "5": [
+            "C15",
+            "C25"
+          ],
+          "6": [
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25"
+          ],
+          "7": [],
+          "8": [
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C7",
+            "C8",
+            "C10",
+            "C12",
+            "C13",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25"
+          ],
+          "9": [
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C21",
+            "C22",
+            "C23",
+            "C24"
+          ],
+          "10": [
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C7",
+            "C8",
+            "C10",
+            "C12",
+            "C13",
+            "C15",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25"
+          ],
+          "11": [],
+          "12": [
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25"
+          ]
+        }
+      },
+      "ok": true
+    },
+    "power_map_fixed_set_equals_gcd_order_criterion": {
+      "detail": {
+        "fixed_sets": {
+          "10": [
+            "C1",
+            "C6",
+            "C9",
+            "C11",
+            "C14"
+          ],
+          "11": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25"
+          ],
+          "12": [
+            "C1",
+            "C15"
+          ],
+          "2": [
+            "C1",
+            "C6",
+            "C9",
+            "C11",
+            "C14",
+            "C15"
+          ],
+          "3": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C15",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C25"
+          ],
+          "4": [
+            "C1",
+            "C6",
+            "C9",
+            "C11",
+            "C14",
+            "C15"
+          ],
+          "5": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24"
+          ],
+          "6": [
+            "C1",
+            "C15"
+          ],
+          "7": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C21",
+            "C22",
+            "C23",
+            "C24",
+            "C25"
+          ],
+          "8": [
+            "C1",
+            "C6",
+            "C9",
+            "C11",
+            "C14",
+            "C15"
+          ],
+          "9": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C15",
+            "C16",
+            "C17",
+            "C18",
+            "C19",
+            "C20",
+            "C25"
+          ]
+        },
+        "violations": []
+      },
+      "ok": true
+    },
+    "q2_negative_cases_match_and_all_negative": {
+      "detail": {
+        "cases": {
+          "10|tri45": {
+            "q2_corr": -0.30591797804240517,
+            "q2_cov": "-53/8",
+            "q2_cov_negative": true,
+            "q2_cross": "65/16",
+            "q2_mean_1": "1",
+            "q2_mean_d": "171/16"
+          },
+          "5|flags135": {
+            "q2_corr": -0.15309680549937948,
+            "q2_cov": "-61/4",
+            "q2_cov_negative": true,
+            "q2_cross": "6",
+            "q2_mean_1": "1",
+            "q2_mean_d": "85/4"
+          },
+          "5|int135": {
+            "q2_corr": -0.15309680549937948,
+            "q2_cov": "-61/4",
+            "q2_cov_negative": true,
+            "q2_cross": "6",
+            "q2_mean_1": "1",
+            "q2_mean_d": "85/4"
+          },
+          "5|pairs351": {
+            "q2_corr": -0.038364194854358075,
+            "q2_cov": "-4129/256",
+            "q2_cov_negative": true,
+            "q2_cross": "1081/16",
+            "q2_mean_1": "25/16",
+            "q2_mean_d": "857/16"
+          },
+          "5|tri45": {
+            "q2_corr": -0.2846876513365647,
+            "q2_cov": "-83/16",
+            "q2_cov_negative": true,
+            "q2_cross": "41/16",
+            "q2_mean_1": "1",
+            "q2_mean_d": "31/4"
+          },
+          "9|flags135": {
+            "q2_corr": -0.01867023841747964,
+            "q2_cov": "-15/8",
+            "q2_cov_negative": true,
+            "q2_cross": "165/8",
+            "q2_mean_1": "1",
+            "q2_mean_d": "45/2"
+          },
+          "9|int135": {
+            "q2_corr": -0.01867023841747964,
+            "q2_cov": "-15/8",
+            "q2_cov_negative": true,
+            "q2_cross": "165/8",
+            "q2_mean_1": "1",
+            "q2_mean_d": "45/2"
+          },
+          "9|lines27": {
+            "q2_corr": -0.17624685651457084,
+            "q2_cov": "-2",
+            "q2_cov_negative": true,
+            "q2_cross": "63/16",
+            "q2_mean_1": "1",
+            "q2_mean_d": "95/16"
+          },
+          "9|pairs351": {
+            "q2_corr": -0.0038478236845398083,
+            "q2_cov": "-105/64",
+            "q2_cov_negative": true,
+            "q2_cross": "1355/16",
+            "q2_mean_1": "25/16",
+            "q2_mean_d": "221/4"
+          }
+        },
+        "diffs": []
+      },
+      "ok": true
+    },
+    "q2_orbit_class_distribution_equals_field_spectrum_weights": {
+      "detail": {
+        "n_forms": 322560,
+        "sum_orbit_sizes": 322560,
+        "violations": []
+      },
+      "ok": true
+    },
+    "q2_orbit_weighted_matches_JSON_coefficients": {
+      "detail": {
+        "mismatches": []
+      },
+      "ok": true
+    },
+    "q2_orbit_weighted_matches_direct_and_coefficients": {
+      "detail": {
+        "mismatches": [],
+        "n_comparisons": 220
+      },
+      "ok": true
+    },
+    "recovered_sizes_match_field_spectrum": {
+      "detail": null,
+      "ok": true
+    },
+    "second_moment_reference_matches": {
+      "detail": {
+        "ds36": [
+          "3",
+          "-6",
+          "4",
+          "-1",
+          "1"
+        ],
+        "dsline432": [
+          "26",
+          "-113",
+          "371",
+          "-690",
+          "558"
+        ],
+        "flags135": [
+          "8",
+          "-13",
+          "37",
+          "-62",
+          "48"
+        ],
+        "int135": [
+          "8",
+          "-13",
+          "37",
+          "-62",
+          "48"
+        ],
+        "lines27": [
+          "3",
+          "-1",
+          "1",
+          "-2",
+          "3"
+        ],
+        "pairs351": [
+          "32",
+          "-94",
+          "245",
+          "-434",
+          "377"
+        ],
+        "sixerline432": [
+          "26",
+          "-113",
+          "371",
+          "-690",
+          "558"
+        ],
+        "sixers72": [
+          "5",
+          "-10",
+          "11",
+          "-16",
+          "23"
+        ],
+        "skew216": [
+          "10",
+          "-37",
+          "92",
+          "-164",
+          "147"
+        ],
+        "tri45": [
+          "3",
+          "-2",
+          "4",
+          "-4",
+          "1"
+        ]
+      },
+      "ok": true
+    },
+    "sign_census_9_negative_2_zero_99_positive": {
+      "detail": {
+        "n_positive": 99,
+        "negative": [
+          [
+            5,
+            "tri45"
+          ],
+          [
+            5,
+            "int135"
+          ],
+          [
+            5,
+            "pairs351"
+          ],
+          [
+            5,
+            "flags135"
+          ],
+          [
+            9,
+            "lines27"
+          ],
+          [
+            9,
+            "int135"
+          ],
+          [
+            9,
+            "pairs351"
+          ],
+          [
+            9,
+            "flags135"
+          ],
+          [
+            10,
+            "tri45"
+          ]
+        ],
+        "zero": [
+          [
+            9,
+            "ds36"
+          ],
+          [
+            9,
+            "tri45"
+          ]
+        ]
+      },
+      "ok": true
+    },
+    "sum_over_classes_size_times_abcd_equals_0_0_0_0": {
+      "detail": {
+        "sum_size_times_a_b_c_d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "ok": true
+    },
+    "top_level_structural_JSON_fields_match_and_all_checks_true": {
+      "detail": {
+        "checks_keys": [
+          "A5_equals_second_tri_int_flags",
+          "all_character_values_integers",
+          "all_coeff_formula_direct_24q",
+          "d5_nonfixed_classes_are_C15_C25",
+          "d7_d11_all_fixed_corr_1",
+          "exponent_is_360",
+          "gcd_d_30_1_iff_all_classes_fixed",
+          "negative_covariance_cases",
+          "q2_covariance_negative_for_all_Haar_negative_cases",
+          "q2_orbit_weighted_matches"
+        ],
+        "checks_values": {
+          "A5_equals_second_tri_int_flags": true,
+          "all_character_values_integers": true,
+          "all_coeff_formula_direct_24q": true,
+          "d5_nonfixed_classes_are_C15_C25": true,
+          "d7_d11_all_fixed_corr_1": true,
+          "exponent_is_360": true,
+          "gcd_d_30_1_iff_all_classes_fixed": true,
+          "negative_covariance_cases": true,
+          "q2_covariance_negative_for_all_Haar_negative_cases": true,
+          "q2_orbit_weighted_matches": true
+        },
+        "class_orders": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12
+        ],
+        "d_values_ok": true,
+        "exponent": 360,
+        "mismatches": [],
+        "q2_mismatches": [],
+        "q_values_checked": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11,
+          13,
+          16,
+          17,
+          19,
+          23,
+          25,
+          27,
+          29,
+          31,
+          32,
+          37,
+          41,
+          43,
+          49,
+          64,
+          128
+        ],
+        "schemes_ok": true
+      },
+      "ok": true
+    }
+  },
+  "claim6_d2_mean_arrays": {
+    "int135": [
+      "6",
+      "-5",
+      "-5",
+      "10",
+      "-2"
+    ],
+    "lines27": [
+      "3",
+      "-1",
+      "-1",
+      "2",
+      "-1"
+    ],
+    "sixers72": [
+      "5",
+      "-4",
+      "-3",
+      "4",
+      "-1"
+    ],
+    "tri45": [
+      "3",
+      "-2",
+      "-2",
+      "2",
+      "-1"
+    ]
+  },
+  "class_orders": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+  ],
+  "counts": {
+    "coefficient_arrays_compared": 220,
+    "direct_comparisons": 5280,
+    "haar_cases": 110,
+    "negative_cases": 9,
+    "positive_cases": 99,
+    "q2_comparisons": 220,
+    "zero_cases": 2
+  },
+  "cross_equals_second_moment_cases": [
+    [
+      5,
+      "tri45"
+    ],
+    [
+      5,
+      "int135"
+    ],
+    [
+      5,
+      "flags135"
+    ],
+    [
+      7,
+      "lines27"
+    ],
+    [
+      7,
+      "ds36"
+    ],
+    [
+      7,
+      "tri45"
+    ],
+    [
+      7,
+      "sixers72"
+    ],
+    [
+      7,
+      "int135"
+    ],
+    [
+      7,
+      "skew216"
+    ],
+    [
+      7,
+      "pairs351"
+    ],
+    [
+      7,
+      "flags135"
+    ],
+    [
+      7,
+      "sixerline432"
+    ],
+    [
+      7,
+      "dsline432"
+    ],
+    [
+      11,
+      "lines27"
+    ],
+    [
+      11,
+      "ds36"
+    ],
+    [
+      11,
+      "tri45"
+    ],
+    [
+      11,
+      "sixers72"
+    ],
+    [
+      11,
+      "int135"
+    ],
+    [
+      11,
+      "skew216"
+    ],
+    [
+      11,
+      "pairs351"
+    ],
+    [
+      11,
+      "flags135"
+    ],
+    [
+      11,
+      "sixerline432"
+    ],
+    [
+      11,
+      "dsline432"
+    ]
+  ],
+  "d5_detail": {
+    "flags135": {
+      "A_Haar": "8",
+      "corr": -0.10167765666389865,
+      "cov": "-11",
+      "cross_eq_second_coeffs": true,
+      "m1": "1",
+      "md": "19",
+      "md_gt_1": true,
+      "md_gt_E2_1": true,
+      "pi_C15": 0,
+      "pi_C25": 0,
+      "second_Haar": "8"
+    },
+    "int135": {
+      "A_Haar": "8",
+      "corr": -0.10167765666389865,
+      "cov": "-11",
+      "cross_eq_second_coeffs": true,
+      "m1": "1",
+      "md": "19",
+      "md_gt_1": true,
+      "md_gt_E2_1": true,
+      "pi_C15": 0,
+      "pi_C25": 0,
+      "second_Haar": "8"
+    },
+    "tri45": {
+      "A_Haar": "3",
+      "corr": -0.211406569032676,
+      "cov": "-4",
+      "cross_eq_second_coeffs": true,
+      "m1": "1",
+      "md": "7",
+      "md_gt_1": true,
+      "md_gt_E2_1": true,
+      "pi_C15": 0,
+      "pi_C25": 0,
+      "second_Haar": "3"
+    }
+  },
+  "exponent": 360,
+  "failures": [],
+  "haar_correlation_table": {
+    "10": {
+      "ds36": 0.25318484177091666,
+      "dsline432": 0.1118121309004802,
+      "flags135": 0.02798297753567953,
+      "int135": 0.02798297753567953,
+      "lines27": 0.27091418459143857,
+      "pairs351": 0.12044534696292973,
+      "sixerline432": 0.1118121309004802,
+      "sixers72": 0.1767766952966369,
+      "skew216": 0.19107923665752302,
+      "tri45": -0.12107014684068926
+    },
+    "11": {
+      "ds36": 1.0,
+      "dsline432": 1.0,
+      "flags135": 1.0,
+      "int135": 1.0,
+      "lines27": 1.0,
+      "pairs351": 1.0,
+      "sixerline432": 1.0,
+      "sixers72": 1.0,
+      "skew216": 1.0,
+      "tri45": 1.0
+    },
+    "12": {
+      "ds36": 0.30406056993414854,
+      "dsline432": 0.09542717502389754,
+      "flags135": 0.24433888871261045,
+      "int135": 0.24433888871261045,
+      "lines27": 0.1692997943949301,
+      "pairs351": 0.20905645286443922,
+      "sixerline432": 0.09542717502389754,
+      "sixers72": 0.24109231181389484,
+      "skew216": 0.15904529170649592,
+      "tri45": 0.46667280310152975
+    },
+    "2": {
+      "ds36": 0.6804138174397717,
+      "dsline432": 0.3460500302577599,
+      "flags135": 0.6479459766379664,
+      "int135": 0.6479459766379664,
+      "lines27": 0.6488856845230502,
+      "pairs351": 0.6504494990413934,
+      "sixerline432": 0.3460500302577599,
+      "sixers72": 0.5,
+      "skew216": 0.5841663643606513,
+      "tri45": 0.6974858324629157
+    },
+    "3": {
+      "ds36": 0.46499055497527714,
+      "dsline432": 0.32463199906955736,
+      "flags135": 0.2377286555250982,
+      "int135": 0.2377286555250982,
+      "lines27": 0.3086066999241838,
+      "pairs351": 0.2856993795300724,
+      "sixerline432": 0.32463199906955736,
+      "sixers72": 0.5410017808004594,
+      "skew216": 0.32079960060665313,
+      "tri45": 0.41256849850351734
+    },
+    "4": {
+      "ds36": 0.42919753763947605,
+      "dsline432": 0.20831324236136575,
+      "flags135": 0.49503986857582066,
+      "int135": 0.49503986857582066,
+      "lines27": 0.5640760748177662,
+      "pairs351": 0.4394806947424345,
+      "sixerline432": 0.20831324236136575,
+      "sixers72": 0.3634337560876609,
+      "skew216": 0.34718873726894295,
+      "tri45": 0.44556639433950346
+    },
+    "5": {
+      "ds36": 0.12803687993289598,
+      "dsline432": 0.08592029767051018,
+      "flags135": -0.10167765666389865,
+      "int135": -0.10167765666389865,
+      "lines27": 0.24828176658071038,
+      "pairs351": -0.032028672564772306,
+      "sixerline432": 0.08592029767051018,
+      "sixers72": 0.18033392693348646,
+      "skew216": 0.04591000258371299,
+      "tri45": -0.211406569032676
+    },
+    "6": {
+      "ds36": 0.42616235142934056,
+      "dsline432": 0.12210209904423977,
+      "flags135": 0.2193594039893164,
+      "int135": 0.2193594039893164,
+      "lines27": 0.13018891098082386,
+      "pairs351": 0.22647118714368894,
+      "sixerline432": 0.12210209904423977,
+      "sixers72": 0.3220783132004154,
+      "skew216": 0.20688005156385786,
+      "tri45": 0.4941858488253086
+    },
+    "7": {
+      "ds36": 1.0,
+      "dsline432": 1.0,
+      "flags135": 1.0,
+      "int135": 1.0,
+      "lines27": 1.0,
+      "pairs351": 1.0,
+      "sixerline432": 1.0,
+      "sixers72": 1.0,
+      "skew216": 1.0,
+      "tri45": 1.0
+    },
+    "8": {
+      "ds36": 0.19069251784911848,
+      "dsline432": 0.10376104828010806,
+      "flags135": 0.3818434735335494,
+      "int135": 0.3818434735335494,
+      "lines27": 0.4481290797651359,
+      "pairs351": 0.2874574864319254,
+      "sixerline432": 0.10376104828010806,
+      "sixers72": 0.13483997249264842,
+      "skew216": 0.17293508046684677,
+      "tri45": 0.3451342449813167
+    },
+    "9": {
+      "ds36": 0.0,
+      "dsline432": 0.06706566786914891,
+      "flags135": -0.025850544834696777,
+      "int135": -0.025850544834696777,
+      "lines27": -0.08164965809277261,
+      "pairs351": -0.006570066831552475,
+      "sixerline432": 0.06706566786914891,
+      "sixers72": 0.08369739506373744,
+      "skew216": 0.023374696393883933,
+      "tri45": 0.0
+    }
+  },
+  "negative_cases_detail": [
+    {
+      "A": "8",
+      "corr": -0.10167765666389865,
+      "cov": "-11",
+      "d": 5,
+      "m1": "1",
+      "md": "19",
+      "q2_corr": -0.15309680549937948,
+      "q2_cov": "-61/4",
+      "scheme": "flags135",
+      "var1": "7",
+      "var_d": "1672"
+    },
+    {
+      "A": "8",
+      "corr": -0.10167765666389865,
+      "cov": "-11",
+      "d": 5,
+      "m1": "1",
+      "md": "19",
+      "q2_corr": -0.15309680549937948,
+      "q2_cov": "-61/4",
+      "scheme": "int135",
+      "var1": "7",
+      "var_d": "1672"
+    },
+    {
+      "A": "78",
+      "corr": -0.032028672564772306,
+      "cov": "-18",
+      "d": 5,
+      "m1": "2",
+      "md": "48",
+      "q2_corr": -0.038364194854358075,
+      "q2_cov": "-4129/256",
+      "scheme": "pairs351",
+      "var1": "28",
+      "var_d": "11280"
+    },
+    {
+      "A": "3",
+      "corr": -0.211406569032676,
+      "cov": "-4",
+      "d": 5,
+      "m1": "1",
+      "md": "7",
+      "q2_corr": -0.2846876513365647,
+      "q2_cov": "-83/16",
+      "scheme": "tri45",
+      "var1": "2",
+      "var_d": "179"
+    },
+    {
+      "A": "20",
+      "corr": -0.025850544834696777,
+      "cov": "-3",
+      "d": 9,
+      "m1": "1",
+      "md": "23",
+      "q2_corr": -0.01867023841747964,
+      "q2_cov": "-15/8",
+      "scheme": "flags135",
+      "var1": "7",
+      "var_d": "1924"
+    },
+    {
+      "A": "20",
+      "corr": -0.025850544834696777,
+      "cov": "-3",
+      "d": 9,
+      "m1": "1",
+      "md": "23",
+      "q2_corr": -0.01867023841747964,
+      "q2_cov": "-15/8",
+      "scheme": "int135",
+      "var1": "7",
+      "var_d": "1924"
+    },
+    {
+      "A": "5",
+      "corr": -0.08164965809277261,
+      "cov": "-1",
+      "d": 9,
+      "m1": "1",
+      "md": "6",
+      "q2_corr": -0.17624685651457084,
+      "q2_cov": "-2",
+      "scheme": "lines27",
+      "var1": "2",
+      "var_d": "75"
+    },
+    {
+      "A": "108",
+      "corr": -0.006570066831552475,
+      "cov": "-4",
+      "d": 9,
+      "m1": "2",
+      "md": "56",
+      "q2_corr": -0.0038478236845398083,
+      "q2_cov": "-105/64",
+      "scheme": "pairs351",
+      "var1": "28",
+      "var_d": "13238"
+    },
+    {
+      "A": "9",
+      "corr": -0.12107014684068926,
+      "cov": "-3",
+      "d": 10,
+      "m1": "1",
+      "md": "12",
+      "q2_corr": -0.30591797804240517,
+      "q2_cov": "-53/8",
+      "scheme": "tri45",
+      "var1": "2",
+      "var_d": "307"
+    }
+  ],
+  "negative_cases_json": [
+    [
+      5,
+      "tri45",
+      -0.21140656903267596
+    ],
+    [
+      5,
+      "int135",
+      -0.10167765666389865
+    ],
+    [
+      5,
+      "pairs351",
+      -0.032028672564772306
+    ],
+    [
+      5,
+      "flags135",
+      -0.10167765666389865
+    ],
+    [
+      9,
+      "lines27",
+      -0.08164965809277261
+    ],
+    [
+      9,
+      "int135",
+      -0.02585054483469678
+    ],
+    [
+      9,
+      "pairs351",
+      -0.006570066831552475
+    ],
+    [
+      9,
+      "flags135",
+      -0.02585054483469678
+    ],
+    [
+      10,
+      "tri45",
+      -0.12107014684068926
+    ]
+  ],
+  "nonfixed_classes": {
+    "10": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C7",
+      "C8",
+      "C10",
+      "C12",
+      "C13",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "11": [],
+    "12": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "2": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C7",
+      "C8",
+      "C10",
+      "C12",
+      "C13",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "3": [
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C21",
+      "C22",
+      "C23",
+      "C24"
+    ],
+    "4": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C7",
+      "C8",
+      "C10",
+      "C12",
+      "C13",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "5": [
+      "C15",
+      "C25"
+    ],
+    "6": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "7": [],
+    "8": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C7",
+      "C8",
+      "C10",
+      "C12",
+      "C13",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25"
+    ],
+    "9": [
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C21",
+      "C22",
+      "C23",
+      "C24"
+    ]
+  },
+  "notes": {
+    "claim3_correction": "All other correlations are nonnegative, not all strictly positive: d=9 ds36 and d=9 tri45 have Cov=A-m1*md=0 exactly (A=md=8 and 9, m1=1), hence corr=0.0. Sign census: 99 positive, 2 zero, 9 negative. The JSON itself stores cov '0' / haar_corr 0.0 correctly.",
+    "cycle_type_27_duplicate_groups": [
+      [
+        "C3",
+        "C17"
+      ],
+      [
+        "C5",
+        "C19"
+      ],
+      [
+        "C9",
+        "C11"
+      ],
+      [
+        "C10",
+        "C12",
+        "C23"
+      ]
+    ],
+    "haar_mean_of_pi_values": {
+      "ds36": "1",
+      "dsline432": "1",
+      "flags135": "1",
+      "int135": "1",
+      "lines27": "1",
+      "pairs351": "2",
+      "sixerline432": "1",
+      "sixers72": "1",
+      "skew216": "1",
+      "tri45": "1"
+    },
+    "zero_covariance_cases": [
+      {
+        "A": "8",
+        "corr": 0.0,
+        "cov": "0",
+        "d": 9,
+        "json_haar_corr": 0.0,
+        "json_haar_cov": "0",
+        "m1": "1",
+        "md": "8",
+        "scheme": "ds36",
+        "var1": "2",
+        "var_d": "133"
+      },
+      {
+        "A": "9",
+        "corr": 0.0,
+        "cov": "0",
+        "d": 9,
+        "json_haar_corr": 0.0,
+        "json_haar_cov": "0",
+        "m1": "1",
+        "md": "9",
+        "scheme": "tri45",
+        "var1": "2",
+        "var_d": "207"
+      }
+    ]
+  },
+  "pi_at_C15_C25": {
+    "ds36": {
+      "C15": 1,
+      "C25": 1
+    },
+    "dsline432": {
+      "C15": 2,
+      "C25": 0
+    },
+    "flags135": {
+      "C15": 0,
+      "C25": 0
+    },
+    "int135": {
+      "C15": 0,
+      "C25": 0
+    },
+    "lines27": {
+      "C15": 2,
+      "C25": 0
+    },
+    "pairs351": {
+      "C15": 1,
+      "C25": 1
+    },
+    "sixerline432": {
+      "C15": 2,
+      "C25": 0
+    },
+    "sixers72": {
+      "C15": 2,
+      "C25": 0
+    },
+    "skew216": {
+      "C15": 1,
+      "C25": 1
+    },
+    "tri45": {
+      "C15": 0,
+      "C25": 0
+    }
+  },
+  "power_map_fixed_counts": {
+    "10": 5,
+    "11": 25,
+    "12": 2,
+    "2": 6,
+    "3": 12,
+    "4": 6,
+    "5": 23,
+    "6": 2,
+    "7": 25,
+    "8": 6,
+    "9": 12
+  },
+  "q2_negative_cases": {
+    "10|tri45": {
+      "q2_corr": -0.30591797804240517,
+      "q2_cov": "-53/8",
+      "q2_cov_negative": true,
+      "q2_cross": "65/16",
+      "q2_mean_1": "1",
+      "q2_mean_d": "171/16"
+    },
+    "5|flags135": {
+      "q2_corr": -0.15309680549937948,
+      "q2_cov": "-61/4",
+      "q2_cov_negative": true,
+      "q2_cross": "6",
+      "q2_mean_1": "1",
+      "q2_mean_d": "85/4"
+    },
+    "5|int135": {
+      "q2_corr": -0.15309680549937948,
+      "q2_cov": "-61/4",
+      "q2_cov_negative": true,
+      "q2_cross": "6",
+      "q2_mean_1": "1",
+      "q2_mean_d": "85/4"
+    },
+    "5|pairs351": {
+      "q2_corr": -0.038364194854358075,
+      "q2_cov": "-4129/256",
+      "q2_cov_negative": true,
+      "q2_cross": "1081/16",
+      "q2_mean_1": "25/16",
+      "q2_mean_d": "857/16"
+    },
+    "5|tri45": {
+      "q2_corr": -0.2846876513365647,
+      "q2_cov": "-83/16",
+      "q2_cov_negative": true,
+      "q2_cross": "41/16",
+      "q2_mean_1": "1",
+      "q2_mean_d": "31/4"
+    },
+    "9|flags135": {
+      "q2_corr": -0.01867023841747964,
+      "q2_cov": "-15/8",
+      "q2_cov_negative": true,
+      "q2_cross": "165/8",
+      "q2_mean_1": "1",
+      "q2_mean_d": "45/2"
+    },
+    "9|int135": {
+      "q2_corr": -0.01867023841747964,
+      "q2_cov": "-15/8",
+      "q2_cov_negative": true,
+      "q2_cross": "165/8",
+      "q2_mean_1": "1",
+      "q2_mean_d": "45/2"
+    },
+    "9|lines27": {
+      "q2_corr": -0.17624685651457084,
+      "q2_cov": "-2",
+      "q2_cov_negative": true,
+      "q2_cross": "63/16",
+      "q2_mean_1": "1",
+      "q2_mean_d": "95/16"
+    },
+    "9|pairs351": {
+      "q2_corr": -0.0038478236845398083,
+      "q2_cov": "-105/64",
+      "q2_cov_negative": true,
+      "q2_cross": "1355/16",
+      "q2_mean_1": "25/16",
+      "q2_mean_d": "221/4"
+    }
+  },
+  "q_values": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    13,
+    16,
+    17,
+    19,
+    23,
+    25,
+    27,
+    29,
+    31,
+    32,
+    37,
+    41,
+    43,
+    49,
+    64,
+    128
+  ],
+  "target_hashes_at_end": {
+    "base_change_correlation.py": "95ea606c240c5c08042aa2dc2bdfb4755f5fb05faf5590bf69ddcd082f55c961",
+    "output/base_change_correlation.json": "78476db0dbbd14acce2e410cd98a8e1657af433b4be2f9a11caeabfbff62a281",
+    "output/f2_isomorphism_classes.json": "47bdc328fa150dc18368fc81b23c55a7df37da1eccc33dd7937c6611ab4d34ac",
+    "output/field_spectrum.json": "e9c923c6625d56b6c2169e9aac232743fc024e077ac02059a3fe3b739f7e6bb0",
+    "output/w_e6_character_table.json": "bfcaaff2dbb9a5b6ddd71de6a301851edc0dd1c9b99e33ed2742ec2bddc52ee1",
+    "output/we6_set_census.json": "e0e4f04de1173ed296ae6c3bb2902c43df87be72bc0f41d7a0a8d6c8403bffed"
+  },
+  "zero_correlation_cases_detail": [
+    {
+      "A": "8",
+      "corr": 0.0,
+      "cov": "0",
+      "d": 9,
+      "json_haar_corr": 0.0,
+      "json_haar_cov": "0",
+      "m1": "1",
+      "md": "8",
+      "scheme": "ds36",
+      "var1": "2",
+      "var_d": "133"
+    },
+    {
+      "A": "9",
+      "corr": 0.0,
+      "cov": "0",
+      "d": 9,
+      "json_haar_corr": 0.0,
+      "json_haar_cov": "0",
+      "m1": "1",
+      "md": "9",
+      "scheme": "tri45",
+      "var1": "2",
+      "var_d": "207"
+    }
+  ]
+}

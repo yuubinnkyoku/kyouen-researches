@@ -1,0 +1,2847 @@
+{
+ "character_values_all_integers": true,
+ "checks": {
+  "A5_equals_second_tri_int_flags": true,
+  "all_character_values_integers": true,
+  "all_coeff_formula_direct_24q": true,
+  "d5_nonfixed_classes_are_C15_C25": true,
+  "d7_d11_all_fixed_corr_1": true,
+  "exponent_is_360": true,
+  "gcd_d_30_1_iff_all_classes_fixed": true,
+  "negative_covariance_cases": true,
+  "q2_covariance_negative_for_all_Haar_negative_cases": true,
+  "q2_orbit_weighted_matches": true
+ },
+ "class_orders": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  9,
+  10,
+  12
+ ],
+ "d_values": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "exponent": 360,
+ "formula": "M_d=E[pi_S(C^d)], A_d=E[pi_S(C)pi_S(C^d)], pi_S(C^d)=sum_{m|d} m c_m",
+ "mean_reference": {
+  "ds36": [
+   "1",
+   "-1",
+   "0",
+   "0",
+   "0"
+  ],
+  "dsline432": [
+   "1",
+   "-1",
+   "1",
+   "-1",
+   "2"
+  ],
+  "flags135": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "int135": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "lines27": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "pairs351": [
+   "2",
+   "-1",
+   "0",
+   "0",
+   "1"
+  ],
+  "sixerline432": [
+   "1",
+   "-1",
+   "1",
+   "-1",
+   "2"
+  ],
+  "sixers72": [
+   "1",
+   "-1",
+   "0",
+   "0",
+   "1"
+  ],
+  "skew216": [
+   "1",
+   "-1",
+   "0",
+   "0",
+   "1"
+  ],
+  "tri45": [
+   "1",
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "mismatches": [],
+ "negative_correlations": [
+  [
+   5,
+   "tri45",
+   -0.21140656903267596
+  ],
+  [
+   5,
+   "int135",
+   -0.10167765666389865
+  ],
+  [
+   5,
+   "pairs351",
+   -0.032028672564772306
+  ],
+  [
+   5,
+   "flags135",
+   -0.10167765666389865
+  ],
+  [
+   9,
+   "lines27",
+   -0.08164965809277261
+  ],
+  [
+   9,
+   "int135",
+   -0.02585054483469678
+  ],
+  [
+   9,
+   "pairs351",
+   -0.006570066831552475
+  ],
+  [
+   9,
+   "flags135",
+   -0.02585054483469678
+  ],
+  [
+   10,
+   "tri45",
+   -0.12107014684068926
+  ]
+ ],
+ "per_d": {
+  "10": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 10,
+   "power_map_fixed_classes": 5,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "15",
+      "-15",
+      "0",
+      "15",
+      "-4"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.25318484177091666,
+     "haar_cov": "5",
+     "haar_cross": "15",
+     "haar_mean_d": "10",
+     "mean_d_coeffs": [
+      "10",
+      "-2",
+      "-2",
+      "1",
+      "-1"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "198",
+      "-402",
+      "534",
+      "-462",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.1118121309004802,
+     "haar_cov": "98",
+     "haar_cross": "198",
+     "haar_mean_d": "100",
+     "mean_d_coeffs": [
+      "100",
+      "-17",
+      "-15",
+      "34",
+      "-4"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "37",
+      "-67",
+      "18",
+      "41",
+      "23"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.027982977535679528,
+     "haar_cov": "4",
+     "haar_cross": "37",
+     "haar_mean_d": "33",
+     "mean_d_coeffs": [
+      "33",
+      "-5",
+      "-5",
+      "10",
+      "-2"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "37",
+      "-67",
+      "18",
+      "41",
+      "23"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.027982977535679528,
+     "haar_cov": "4",
+     "haar_cross": "37",
+     "haar_mean_d": "33",
+     "mean_d_coeffs": [
+      "33",
+      "-5",
+      "-5",
+      "10",
+      "-2"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "12",
+      "-5",
+      "3",
+      "6",
+      "4"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.27091418459143857,
+     "haar_cov": "4",
+     "haar_cross": "12",
+     "haar_mean_d": "8",
+     "mean_d_coeffs": [
+      "8",
+      "-1",
+      "-1",
+      "2",
+      "-1"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "258",
+      "-425",
+      "128",
+      "84",
+      "492"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.12044534696292972,
+     "haar_cov": "90",
+     "haar_cross": "258",
+     "haar_mean_d": "84",
+     "mean_d_coeffs": [
+      "84",
+      "-14",
+      "-13",
+      "26",
+      "-5"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "198",
+      "-402",
+      "534",
+      "-462",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.1118121309004802,
+     "haar_cov": "98",
+     "haar_cross": "198",
+     "haar_mean_d": "100",
+     "mean_d_coeffs": [
+      "100",
+      "-17",
+      "-15",
+      "34",
+      "-4"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "29",
+      "-30",
+      "15",
+      "9",
+      "43"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.17677669529663687,
+     "haar_cov": "10",
+     "haar_cross": "29",
+     "haar_mean_d": "19",
+     "mean_d_coeffs": [
+      "19",
+      "-4",
+      "-3",
+      "4",
+      "-1"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "101",
+      "-150",
+      "49",
+      "-17",
+      "265"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.19107923665752302,
+     "haar_cov": "50",
+     "haar_cross": "101",
+     "haar_mean_d": "51",
+     "mean_d_coeffs": [
+      "51",
+      "-9",
+      "-8",
+      "16",
+      "-3"
+     ]
+    },
+    "tri45": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "9",
+      "-12",
+      "-2",
+      "17",
+      "-9"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": -0.12107014684068926,
+     "haar_cov": "-3",
+     "haar_cross": "9",
+     "haar_mean_d": "12",
+     "mean_d_coeffs": [
+      "12",
+      "-2",
+      "-2",
+      "2",
+      "-1"
+     ]
+    }
+   }
+  },
+  "11": {
+   "all_classes_fixed": true,
+   "gcd_d_30": 1,
+   "power_map_fixed_classes": 25,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "3",
+      "-6",
+      "4",
+      "-1",
+      "1"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "2",
+     "haar_cross": "3",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "26",
+      "-113",
+      "371",
+      "-690",
+      "558"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "25",
+     "haar_cross": "26",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "2"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-13",
+      "37",
+      "-62",
+      "48"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "7",
+     "haar_cross": "8",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-13",
+      "37",
+      "-62",
+      "48"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "7",
+     "haar_cross": "8",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "3",
+      "-1",
+      "1",
+      "-2",
+      "3"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "2",
+     "haar_cross": "3",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "32",
+      "-94",
+      "245",
+      "-434",
+      "377"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "28",
+     "haar_cross": "32",
+     "haar_mean_d": "2",
+     "mean_d_coeffs": [
+      "2",
+      "-1",
+      "0",
+      "0",
+      "1"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "26",
+      "-113",
+      "371",
+      "-690",
+      "558"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "25",
+     "haar_cross": "26",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "2"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "5",
+      "-10",
+      "11",
+      "-16",
+      "23"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "4",
+     "haar_cross": "5",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "1"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "10",
+      "-37",
+      "92",
+      "-164",
+      "147"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "9",
+     "haar_cross": "10",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "1"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "3",
+      "-2",
+      "4",
+      "-4",
+      "1"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "2",
+     "haar_cross": "3",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    }
+   }
+  },
+  "12": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 6,
+   "power_map_fixed_classes": 2,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "29",
+      "-36",
+      "0",
+      "0",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3040605699341486,
+     "haar_cov": "7",
+     "haar_cross": "29",
+     "haar_mean_d": "22",
+     "mean_d_coeffs": [
+      "22",
+      "-3",
+      "-3",
+      "-7",
+      "0"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "346",
+      "-432",
+      "346",
+      "-432",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.09542717502389755,
+     "haar_cov": "102",
+     "haar_cross": "346",
+     "haar_mean_d": "244",
+     "mean_d_coeffs": [
+      "244",
+      "-54",
+      "-54",
+      "-102",
+      "0"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "120",
+      "-15",
+      "-15",
+      "-15",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.24433888871261045,
+     "haar_cov": "42",
+     "haar_cross": "120",
+     "haar_mean_d": "78",
+     "mean_d_coeffs": [
+      "78",
+      "-15",
+      "-15",
+      "-30",
+      "0"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "120",
+      "-15",
+      "-15",
+      "-15",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.24433888871261045,
+     "haar_cov": "42",
+     "haar_cross": "120",
+     "haar_mean_d": "78",
+     "mean_d_coeffs": [
+      "78",
+      "-15",
+      "-15",
+      "-30",
+      "0"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "19",
+      "-3",
+      "-8",
+      "-3",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.16929979439493012,
+     "haar_cov": "3",
+     "haar_cross": "19",
+     "haar_mean_d": "16",
+     "mean_d_coeffs": [
+      "16",
+      "-3",
+      "-3",
+      "-6",
+      "0"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "590",
+      "-393",
+      "-42",
+      "-42",
+      "351"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.20905645286443925,
+     "haar_cov": "190",
+     "haar_cross": "590",
+     "haar_mean_d": "200",
+     "mean_d_coeffs": [
+      "200",
+      "-42",
+      "-42",
+      "-81",
+      "0"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "346",
+      "-432",
+      "346",
+      "-432",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.09542717502389755,
+     "haar_cov": "102",
+     "haar_cross": "346",
+     "haar_mean_d": "244",
+     "mean_d_coeffs": [
+      "244",
+      "-54",
+      "-54",
+      "-102",
+      "0"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "58",
+      "-72",
+      "-14",
+      "0",
+      "72"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.24109231181389484,
+     "haar_cov": "17",
+     "haar_cross": "58",
+     "haar_mean_d": "41",
+     "mean_d_coeffs": [
+      "41",
+      "-9",
+      "-9",
+      "-17",
+      "0"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "173",
+      "-216",
+      "0",
+      "0",
+      "216"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.15904529170649592,
+     "haar_cov": "51",
+     "haar_cross": "173",
+     "haar_mean_d": "122",
+     "mean_d_coeffs": [
+      "122",
+      "-27",
+      "-27",
+      "-51",
+      "0"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "41",
+      "-4",
+      "-4",
+      "-4",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.46667280310152975,
+     "haar_cov": "13",
+     "haar_cross": "41",
+     "haar_mean_d": "28",
+     "mean_d_coeffs": [
+      "28",
+      "-4",
+      "-4",
+      "-8",
+      "0"
+     ]
+    }
+   }
+  },
+  "2": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 2,
+   "power_map_fixed_classes": 6,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-15",
+      "0",
+      "15",
+      "-4"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.6804138174397717,
+     "haar_cov": "5",
+     "haar_cross": "8",
+     "haar_mean_d": "3",
+     "mean_d_coeffs": [
+      "3",
+      "-2",
+      "-2",
+      "1",
+      "-1"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "112",
+      "-402",
+      "448",
+      "-462",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3460500302577599,
+     "haar_cov": "98",
+     "haar_cross": "112",
+     "haar_mean_d": "14",
+     "mean_d_coeffs": [
+      "14",
+      "-17",
+      "-15",
+      "34",
+      "-4"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "37",
+      "-67",
+      "18",
+      "41",
+      "23"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.6479459766379664,
+     "haar_cov": "31",
+     "haar_cross": "37",
+     "haar_mean_d": "6",
+     "mean_d_coeffs": [
+      "6",
+      "-5",
+      "-5",
+      "10",
+      "-2"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "37",
+      "-67",
+      "18",
+      "41",
+      "23"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.6479459766379664,
+     "haar_cov": "31",
+     "haar_cross": "37",
+     "haar_mean_d": "6",
+     "mean_d_coeffs": [
+      "6",
+      "-5",
+      "-5",
+      "10",
+      "-2"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "7",
+      "-5",
+      "-2",
+      "6",
+      "4"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.6488856845230502,
+     "haar_cov": "4",
+     "haar_cross": "7",
+     "haar_mean_d": "3",
+     "mean_d_coeffs": [
+      "3",
+      "-1",
+      "-1",
+      "2",
+      "-1"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "188",
+      "-425",
+      "128",
+      "84",
+      "492"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.6504494990413934,
+     "haar_cov": "160",
+     "haar_cross": "188",
+     "haar_mean_d": "14",
+     "mean_d_coeffs": [
+      "14",
+      "-14",
+      "-13",
+      "26",
+      "-5"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "112",
+      "-402",
+      "448",
+      "-462",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3460500302577599,
+     "haar_cov": "98",
+     "haar_cross": "112",
+     "haar_mean_d": "14",
+     "mean_d_coeffs": [
+      "14",
+      "-17",
+      "-15",
+      "34",
+      "-4"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "15",
+      "-30",
+      "1",
+      "9",
+      "43"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.5,
+     "haar_cov": "10",
+     "haar_cross": "15",
+     "haar_mean_d": "5",
+     "mean_d_coeffs": [
+      "5",
+      "-4",
+      "-3",
+      "4",
+      "-1"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "58",
+      "-150",
+      "49",
+      "-17",
+      "265"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.5841663643606513,
+     "haar_cov": "50",
+     "haar_cross": "58",
+     "haar_mean_d": "8",
+     "mean_d_coeffs": [
+      "8",
+      "-9",
+      "-8",
+      "16",
+      "-3"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "9",
+      "-12",
+      "-2",
+      "17",
+      "-9"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.6974858324629157,
+     "haar_cov": "6",
+     "haar_cross": "9",
+     "haar_mean_d": "3",
+     "mean_d_coeffs": [
+      "3",
+      "-2",
+      "-2",
+      "2",
+      "-1"
+     ]
+    }
+   }
+  },
+  "3": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 3,
+   "power_map_fixed_classes": 12,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-12",
+      "4",
+      "-4",
+      "12"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.46499055497527714,
+     "haar_cov": "4",
+     "haar_cross": "8",
+     "haar_mean_d": "4",
+     "mean_d_coeffs": [
+      "4",
+      "-2",
+      "0",
+      "-3",
+      "3"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "111",
+      "-151",
+      "371",
+      "-605",
+      "558"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3246319990695573,
+     "haar_cov": "96",
+     "haar_cross": "111",
+     "haar_mean_d": "15",
+     "mean_d_coeffs": [
+      "15",
+      "-14",
+      "1",
+      "-13",
+      "48"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "20",
+      "-10",
+      "37",
+      "-53",
+      "48"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.2377286555250982,
+     "haar_cov": "12",
+     "haar_cross": "20",
+     "haar_mean_d": "8",
+     "mean_d_coeffs": [
+      "8",
+      "-5",
+      "0",
+      "-6",
+      "14"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "20",
+      "-10",
+      "37",
+      "-53",
+      "48"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.2377286555250982,
+     "haar_cov": "12",
+     "haar_cross": "20",
+     "haar_mean_d": "8",
+     "mean_d_coeffs": [
+      "8",
+      "-5",
+      "0",
+      "-6",
+      "14"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "5",
+      "-3",
+      "1",
+      "0",
+      "3"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3086066999241838,
+     "haar_cov": "2",
+     "haar_cross": "5",
+     "haar_mean_d": "3",
+     "mean_d_coeffs": [
+      "3",
+      "-1",
+      "0",
+      "-1",
+      "3"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "108",
+      "-126",
+      "245",
+      "-361",
+      "377"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.28569937953007235,
+     "haar_cov": "74",
+     "haar_cross": "108",
+     "haar_mean_d": "17",
+     "mean_d_coeffs": [
+      "17",
+      "-13",
+      "0",
+      "-12",
+      "38"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "111",
+      "-151",
+      "371",
+      "-605",
+      "558"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3246319990695573,
+     "haar_cov": "96",
+     "haar_cross": "111",
+     "haar_mean_d": "15",
+     "mean_d_coeffs": [
+      "15",
+      "-14",
+      "1",
+      "-13",
+      "48"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "16",
+      "-29",
+      "11",
+      "-16",
+      "67"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.5410017808004594,
+     "haar_cov": "12",
+     "haar_cross": "16",
+     "haar_mean_d": "4",
+     "mean_d_coeffs": [
+      "4",
+      "-3",
+      "0",
+      "-2",
+      "8"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "38",
+      "-57",
+      "92",
+      "-136",
+      "147"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.32079960060665313,
+     "haar_cov": "29",
+     "haar_cross": "38",
+     "haar_mean_d": "9",
+     "mean_d_coeffs": [
+      "9",
+      "-8",
+      "0",
+      "-6",
+      "24"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "9",
+      "-2",
+      "4",
+      "-12",
+      "13"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.41256849850351734,
+     "haar_cov": "4",
+     "haar_cross": "9",
+     "haar_mean_d": "5",
+     "mean_d_coeffs": [
+      "5",
+      "-2",
+      "0",
+      "-2",
+      "4"
+     ]
+    }
+   }
+  },
+  "4": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 2,
+   "power_map_fixed_classes": 6,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "15",
+      "-22",
+      "0",
+      "8",
+      "-11"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.4291975376394761,
+     "haar_cov": "7",
+     "haar_cross": "15",
+     "haar_mean_d": "8",
+     "mean_d_coeffs": [
+      "8",
+      "-2",
+      "-3",
+      "-2",
+      "-5"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "214",
+      "-300",
+      "346",
+      "-564",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.20831324236136578,
+     "haar_cov": "150",
+     "haar_cross": "214",
+     "haar_mean_d": "64",
+     "mean_d_coeffs": [
+      "64",
+      "-38",
+      "-54",
+      "-34",
+      "-64"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "81",
+      "-54",
+      "-15",
+      "-15",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.4950398685758207,
+     "haar_cov": "58",
+     "haar_cross": "81",
+     "haar_mean_d": "23",
+     "mean_d_coeffs": [
+      "23",
+      "-10",
+      "-15",
+      "-9",
+      "-20"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "81",
+      "-54",
+      "-15",
+      "-15",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.4950398685758207,
+     "haar_cov": "58",
+     "haar_cross": "81",
+     "haar_mean_d": "23",
+     "mean_d_coeffs": [
+      "23",
+      "-10",
+      "-15",
+      "-9",
+      "-20"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "13",
+      "-3",
+      "-8",
+      "-3",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.5640760748177662,
+     "haar_cov": "7",
+     "haar_cross": "13",
+     "haar_mean_d": "6",
+     "mean_d_coeffs": [
+      "6",
+      "-2",
+      "-3",
+      "-2",
+      "-4"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "380",
+      "-393",
+      "-42",
+      "-147",
+      "351"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.4394806947424345,
+     "haar_cov": "270",
+     "haar_cross": "380",
+     "haar_mean_d": "55",
+     "mean_d_coeffs": [
+      "55",
+      "-29",
+      "-42",
+      "-26",
+      "-52"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "214",
+      "-300",
+      "346",
+      "-564",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.20831324236136578,
+     "haar_cov": "150",
+     "haar_cross": "214",
+     "haar_mean_d": "64",
+     "mean_d_coeffs": [
+      "64",
+      "-38",
+      "-54",
+      "-34",
+      "-64"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "30",
+      "-30",
+      "-14",
+      "-6",
+      "28"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3634337560876609,
+     "haar_cov": "17",
+     "haar_cross": "30",
+     "haar_mean_d": "13",
+     "mean_d_coeffs": [
+      "13",
+      "-7",
+      "-9",
+      "-7",
+      "-10"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "107",
+      "-150",
+      "0",
+      "-66",
+      "216"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.34718873726894295,
+     "haar_cov": "75",
+     "haar_cross": "107",
+     "haar_mean_d": "32",
+     "mean_d_coeffs": [
+      "32",
+      "-19",
+      "-27",
+      "-17",
+      "-32"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "19",
+      "-12",
+      "-4",
+      "10",
+      "-14"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.44556639433950346,
+     "haar_cov": "9",
+     "haar_cross": "19",
+     "haar_mean_d": "10",
+     "mean_d_coeffs": [
+      "10",
+      "-2",
+      "-4",
+      "-2",
+      "-6"
+     ]
+    }
+   }
+  },
+  "5": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 5,
+   "power_map_fixed_classes": 23,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-6",
+      "6",
+      "-1",
+      "1"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.12803687993289598,
+     "haar_cov": "2",
+     "haar_cross": "8",
+     "haar_mean_d": "6",
+     "mean_d_coeffs": [
+      "6",
+      "-1",
+      "2",
+      "0",
+      "0"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "112",
+      "-113",
+      "457",
+      "-690",
+      "558"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.08592029767051018,
+     "haar_cov": "56",
+     "haar_cross": "112",
+     "haar_mean_d": "56",
+     "mean_d_coeffs": [
+      "56",
+      "-1",
+      "32",
+      "-1",
+      "2"
+     ]
+    },
+    "flags135": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "8",
+      "-13",
+      "37",
+      "-62",
+      "48"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": -0.10167765666389865,
+     "haar_cov": "-11",
+     "haar_cross": "8",
+     "haar_mean_d": "19",
+     "mean_d_coeffs": [
+      "19",
+      "0",
+      "9",
+      "0",
+      "0"
+     ]
+    },
+    "int135": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "8",
+      "-13",
+      "37",
+      "-62",
+      "48"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": -0.10167765666389865,
+     "haar_cov": "-11",
+     "haar_cross": "8",
+     "haar_mean_d": "19",
+     "mean_d_coeffs": [
+      "19",
+      "0",
+      "9",
+      "0",
+      "0"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-1",
+      "6",
+      "-2",
+      "3"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.24828176658071038,
+     "haar_cov": "3",
+     "haar_cross": "8",
+     "haar_mean_d": "5",
+     "mean_d_coeffs": [
+      "5",
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "78",
+      "-94",
+      "269",
+      "-434",
+      "377"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": -0.032028672564772306,
+     "haar_cov": "-18",
+     "haar_cross": "78",
+     "haar_mean_d": "48",
+     "mean_d_coeffs": [
+      "48",
+      "-1",
+      "24",
+      "0",
+      "1"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "112",
+      "-113",
+      "457",
+      "-690",
+      "558"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.08592029767051018,
+     "haar_cov": "56",
+     "haar_cross": "112",
+     "haar_mean_d": "56",
+     "mean_d_coeffs": [
+      "56",
+      "-1",
+      "32",
+      "-1",
+      "2"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "19",
+      "-10",
+      "25",
+      "-16",
+      "23"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.18033392693348646,
+     "haar_cov": "8",
+     "haar_cross": "19",
+     "haar_mean_d": "11",
+     "mean_d_coeffs": [
+      "11",
+      "-1",
+      "4",
+      "0",
+      "1"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "38",
+      "-37",
+      "107",
+      "-164",
+      "147"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.045910002583713,
+     "haar_cov": "9",
+     "haar_cross": "38",
+     "haar_mean_d": "29",
+     "mean_d_coeffs": [
+      "29",
+      "-1",
+      "15",
+      "0",
+      "1"
+     ]
+    },
+    "tri45": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "3",
+      "-2",
+      "4",
+      "-4",
+      "1"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": -0.21140656903267596,
+     "haar_cov": "-4",
+     "haar_cross": "3",
+     "haar_mean_d": "7",
+     "mean_d_coeffs": [
+      "7",
+      "0",
+      "3",
+      "0",
+      "0"
+     ]
+    }
+   }
+  },
+  "6": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 6,
+   "power_map_fixed_classes": 2,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "22",
+      "-29",
+      "0",
+      "7",
+      "7"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.42616235142934056,
+     "haar_cov": "9",
+     "haar_cross": "22",
+     "haar_mean_d": "13",
+     "mean_d_coeffs": [
+      "13",
+      "-5",
+      "-2",
+      "-4",
+      "2"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "244",
+      "-534",
+      "448",
+      "-330",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.12210209904423977,
+     "haar_cov": "117",
+     "haar_cross": "244",
+     "haar_mean_d": "127",
+     "mean_d_coeffs": [
+      "127",
+      "-69",
+      "-15",
+      "-39",
+      "24"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "76",
+      "-28",
+      "18",
+      "41",
+      "23"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.2193594039893164,
+     "haar_cov": "34",
+     "haar_cross": "76",
+     "haar_mean_d": "42",
+     "mean_d_coeffs": [
+      "42",
+      "-20",
+      "-5",
+      "-12",
+      "8"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "76",
+      "-28",
+      "18",
+      "41",
+      "23"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.2193594039893164,
+     "haar_cov": "34",
+     "haar_cross": "76",
+     "haar_mean_d": "42",
+     "mean_d_coeffs": [
+      "42",
+      "-20",
+      "-5",
+      "-12",
+      "8"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "12",
+      "-5",
+      "-2",
+      "7",
+      "4"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.13018891098082389,
+     "haar_cov": "2",
+     "haar_cross": "12",
+     "haar_mean_d": "10",
+     "mean_d_coeffs": [
+      "10",
+      "-4",
+      "-1",
+      "-3",
+      "1"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "398",
+      "-425",
+      "128",
+      "189",
+      "492"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.22647118714368894,
+     "haar_cov": "184",
+     "haar_cross": "398",
+     "haar_mean_d": "107",
+     "mean_d_coeffs": [
+      "107",
+      "-55",
+      "-13",
+      "-33",
+      "19"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "244",
+      "-534",
+      "448",
+      "-330",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.12210209904423977,
+     "haar_cov": "117",
+     "haar_cross": "244",
+     "haar_mean_d": "127",
+     "mean_d_coeffs": [
+      "127",
+      "-69",
+      "-15",
+      "-39",
+      "24"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "43",
+      "-72",
+      "1",
+      "15",
+      "87"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3220783132004154,
+     "haar_cov": "20",
+     "haar_cross": "43",
+     "haar_mean_d": "23",
+     "mean_d_coeffs": [
+      "23",
+      "-12",
+      "-3",
+      "-8",
+      "3"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "124",
+      "-216",
+      "49",
+      "49",
+      "265"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.20688005156385786,
+     "haar_cov": "59",
+     "haar_cross": "124",
+     "haar_mean_d": "65",
+     "mean_d_coeffs": [
+      "65",
+      "-35",
+      "-8",
+      "-21",
+      "11"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "29",
+      "-6",
+      "-2",
+      "1",
+      "3"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.4941858488253086,
+     "haar_cov": "13",
+     "haar_cross": "29",
+     "haar_mean_d": "16",
+     "mean_d_coeffs": [
+      "16",
+      "-6",
+      "-2",
+      "-3",
+      "3"
+     ]
+    }
+   }
+  },
+  "7": {
+   "all_classes_fixed": true,
+   "gcd_d_30": 1,
+   "power_map_fixed_classes": 25,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "3",
+      "-6",
+      "4",
+      "-1",
+      "1"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "2",
+     "haar_cross": "3",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "26",
+      "-113",
+      "371",
+      "-690",
+      "558"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "25",
+     "haar_cross": "26",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "2"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-13",
+      "37",
+      "-62",
+      "48"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "7",
+     "haar_cross": "8",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-13",
+      "37",
+      "-62",
+      "48"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "7",
+     "haar_cross": "8",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "3",
+      "-1",
+      "1",
+      "-2",
+      "3"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "2",
+     "haar_cross": "3",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "32",
+      "-94",
+      "245",
+      "-434",
+      "377"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "28",
+     "haar_cross": "32",
+     "haar_mean_d": "2",
+     "mean_d_coeffs": [
+      "2",
+      "-1",
+      "0",
+      "0",
+      "1"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "26",
+      "-113",
+      "371",
+      "-690",
+      "558"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "25",
+     "haar_cross": "26",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "2"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "5",
+      "-10",
+      "11",
+      "-16",
+      "23"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "4",
+     "haar_cross": "5",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "1"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "10",
+      "-37",
+      "92",
+      "-164",
+      "147"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "9",
+     "haar_cross": "10",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "1"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "3",
+      "-2",
+      "4",
+      "-4",
+      "1"
+     ],
+     "cross_equals_second_moment": true,
+     "haar_corr": 1.0,
+     "haar_cov": "2",
+     "haar_cross": "3",
+     "haar_mean_d": "1",
+     "mean_d_coeffs": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    }
+   }
+  },
+  "8": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 2,
+   "power_map_fixed_classes": 6,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "15",
+      "-22",
+      "0",
+      "8",
+      "-11"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.19069251784911848,
+     "haar_cov": "4",
+     "haar_cross": "15",
+     "haar_mean_d": "11",
+     "mean_d_coeffs": [
+      "11",
+      "1",
+      "0",
+      "1",
+      "-5"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "214",
+      "-300",
+      "346",
+      "-564",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.10376104828010806,
+     "haar_cov": "96",
+     "haar_cross": "214",
+     "haar_mean_d": "118",
+     "mean_d_coeffs": [
+      "118",
+      "16",
+      "0",
+      "20",
+      "-64"
+     ]
+    },
+    "flags135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "96",
+      "-39",
+      "0",
+      "0",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3818434735335494,
+     "haar_cov": "58",
+     "haar_cross": "96",
+     "haar_mean_d": "38",
+     "mean_d_coeffs": [
+      "38",
+      "5",
+      "0",
+      "6",
+      "-20"
+     ]
+    },
+    "int135": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "96",
+      "-39",
+      "0",
+      "0",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3818434735335494,
+     "haar_cov": "58",
+     "haar_cross": "96",
+     "haar_mean_d": "38",
+     "mean_d_coeffs": [
+      "38",
+      "5",
+      "0",
+      "6",
+      "-20"
+     ]
+    },
+    "lines27": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "16",
+      "0",
+      "-5",
+      "0",
+      "0"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.44812907976513594,
+     "haar_cov": "7",
+     "haar_cross": "16",
+     "haar_mean_d": "9",
+     "mean_d_coeffs": [
+      "9",
+      "1",
+      "0",
+      "1",
+      "-4"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "422",
+      "-351",
+      "0",
+      "-105",
+      "351"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.28745748643192537,
+     "haar_cov": "228",
+     "haar_cross": "422",
+     "haar_mean_d": "97",
+     "mean_d_coeffs": [
+      "97",
+      "13",
+      "0",
+      "16",
+      "-52"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "214",
+      "-300",
+      "346",
+      "-564",
+      "864"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.10376104828010806,
+     "haar_cov": "96",
+     "haar_cross": "214",
+     "haar_mean_d": "118",
+     "mean_d_coeffs": [
+      "118",
+      "16",
+      "0",
+      "20",
+      "-64"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "30",
+      "-30",
+      "-14",
+      "-6",
+      "28"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.13483997249264842,
+     "haar_cov": "8",
+     "haar_cross": "30",
+     "haar_mean_d": "22",
+     "mean_d_coeffs": [
+      "22",
+      "2",
+      "0",
+      "2",
+      "-10"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "107",
+      "-150",
+      "0",
+      "-66",
+      "216"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.17293508046684675,
+     "haar_cov": "48",
+     "haar_cross": "107",
+     "haar_mean_d": "59",
+     "mean_d_coeffs": [
+      "59",
+      "8",
+      "0",
+      "10",
+      "-32"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "23",
+      "-8",
+      "0",
+      "14",
+      "-14"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.3451342449813167,
+     "haar_cov": "9",
+     "haar_cross": "23",
+     "haar_mean_d": "14",
+     "mean_d_coeffs": [
+      "14",
+      "2",
+      "0",
+      "2",
+      "-6"
+     ]
+    }
+   }
+  },
+  "9": {
+   "all_classes_fixed": false,
+   "gcd_d_30": 3,
+   "power_map_fixed_classes": 12,
+   "schemes": {
+    "ds36": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "8",
+      "-12",
+      "4",
+      "-4",
+      "12"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.0,
+     "haar_cov": "0",
+     "haar_cross": "8",
+     "haar_mean_d": "8",
+     "mean_d_coeffs": [
+      "8",
+      "-2",
+      "0",
+      "1",
+      "3"
+     ]
+    },
+    "dsline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "111",
+      "-151",
+      "371",
+      "-605",
+      "558"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.06706566786914891,
+     "haar_cov": "48",
+     "haar_cross": "111",
+     "haar_mean_d": "63",
+     "mean_d_coeffs": [
+      "63",
+      "-14",
+      "1",
+      "35",
+      "48"
+     ]
+    },
+    "flags135": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "20",
+      "-10",
+      "37",
+      "-53",
+      "48"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": -0.02585054483469678,
+     "haar_cov": "-3",
+     "haar_cross": "20",
+     "haar_mean_d": "23",
+     "mean_d_coeffs": [
+      "23",
+      "-5",
+      "0",
+      "9",
+      "14"
+     ]
+    },
+    "int135": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "20",
+      "-10",
+      "37",
+      "-53",
+      "48"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": -0.02585054483469678,
+     "haar_cov": "-3",
+     "haar_cross": "20",
+     "haar_mean_d": "23",
+     "mean_d_coeffs": [
+      "23",
+      "-5",
+      "0",
+      "9",
+      "14"
+     ]
+    },
+    "lines27": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "5",
+      "-3",
+      "1",
+      "0",
+      "3"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": -0.08164965809277261,
+     "haar_cov": "-1",
+     "haar_cross": "5",
+     "haar_mean_d": "6",
+     "mean_d_coeffs": [
+      "6",
+      "-1",
+      "0",
+      "2",
+      "3"
+     ]
+    },
+    "pairs351": {
+     "cov_negative": true,
+     "cross_coeffs": [
+      "108",
+      "-126",
+      "245",
+      "-361",
+      "377"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": -0.006570066831552475,
+     "haar_cov": "-4",
+     "haar_cross": "108",
+     "haar_mean_d": "56",
+     "mean_d_coeffs": [
+      "56",
+      "-13",
+      "0",
+      "27",
+      "38"
+     ]
+    },
+    "sixerline432": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "111",
+      "-151",
+      "371",
+      "-605",
+      "558"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.06706566786914891,
+     "haar_cov": "48",
+     "haar_cross": "111",
+     "haar_mean_d": "63",
+     "mean_d_coeffs": [
+      "63",
+      "-14",
+      "1",
+      "35",
+      "48"
+     ]
+    },
+    "sixers72": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "16",
+      "-29",
+      "11",
+      "-16",
+      "67"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.08369739506373744,
+     "haar_cov": "4",
+     "haar_cross": "16",
+     "haar_mean_d": "12",
+     "mean_d_coeffs": [
+      "12",
+      "-3",
+      "0",
+      "6",
+      "8"
+     ]
+    },
+    "skew216": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "38",
+      "-57",
+      "92",
+      "-136",
+      "147"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.023374696393883933,
+     "haar_cov": "5",
+     "haar_cross": "38",
+     "haar_mean_d": "33",
+     "mean_d_coeffs": [
+      "33",
+      "-8",
+      "0",
+      "18",
+      "24"
+     ]
+    },
+    "tri45": {
+     "cov_negative": false,
+     "cross_coeffs": [
+      "9",
+      "-2",
+      "4",
+      "-12",
+      "13"
+     ],
+     "cross_equals_second_moment": false,
+     "haar_corr": 0.0,
+     "haar_cov": "0",
+     "haar_cross": "9",
+     "haar_mean_d": "9",
+     "mean_d_coeffs": [
+      "9",
+      "-2",
+      "0",
+      "2",
+      "4"
+     ]
+    }
+   }
+  }
+ },
+ "q2_mismatches": [],
+ "q2_negative_cases": {
+  "10|tri45": {
+   "q2_corr": -0.30591797804240517,
+   "q2_cov": "-53/8",
+   "q2_cov_negative": true,
+   "q2_cross": "65/16",
+   "q2_mean_1": "1",
+   "q2_mean_d": "171/16"
+  },
+  "5|flags135": {
+   "q2_corr": -0.15309680549937948,
+   "q2_cov": "-61/4",
+   "q2_cov_negative": true,
+   "q2_cross": "6",
+   "q2_mean_1": "1",
+   "q2_mean_d": "85/4"
+  },
+  "5|int135": {
+   "q2_corr": -0.15309680549937948,
+   "q2_cov": "-61/4",
+   "q2_cov_negative": true,
+   "q2_cross": "6",
+   "q2_mean_1": "1",
+   "q2_mean_d": "85/4"
+  },
+  "5|pairs351": {
+   "q2_corr": -0.038364194854358075,
+   "q2_cov": "-4129/256",
+   "q2_cov_negative": true,
+   "q2_cross": "1081/16",
+   "q2_mean_1": "25/16",
+   "q2_mean_d": "857/16"
+  },
+  "5|tri45": {
+   "q2_corr": -0.2846876513365647,
+   "q2_cov": "-83/16",
+   "q2_cov_negative": true,
+   "q2_cross": "41/16",
+   "q2_mean_1": "1",
+   "q2_mean_d": "31/4"
+  },
+  "9|flags135": {
+   "q2_corr": -0.01867023841747964,
+   "q2_cov": "-15/8",
+   "q2_cov_negative": true,
+   "q2_cross": "165/8",
+   "q2_mean_1": "1",
+   "q2_mean_d": "45/2"
+  },
+  "9|int135": {
+   "q2_corr": -0.01867023841747964,
+   "q2_cov": "-15/8",
+   "q2_cov_negative": true,
+   "q2_cross": "165/8",
+   "q2_mean_1": "1",
+   "q2_mean_d": "45/2"
+  },
+  "9|lines27": {
+   "q2_corr": -0.17624685651457084,
+   "q2_cov": "-2",
+   "q2_cov_negative": true,
+   "q2_cross": "63/16",
+   "q2_mean_1": "1",
+   "q2_mean_d": "95/16"
+  },
+  "9|pairs351": {
+   "q2_corr": -0.0038478236845398083,
+   "q2_cov": "-105/64",
+   "q2_cov_negative": true,
+   "q2_cross": "1355/16",
+   "q2_mean_1": "25/16",
+   "q2_mean_d": "221/4"
+  }
+ },
+ "q_values_checked": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  13,
+  16,
+  17,
+  19,
+  23,
+  25,
+  27,
+  29,
+  31,
+  32,
+  37,
+  41,
+  43,
+  49,
+  64,
+  128
+ ],
+ "schemes": [
+  "lines27",
+  "ds36",
+  "tri45",
+  "sixers72",
+  "int135",
+  "skew216",
+  "pairs351",
+  "flags135",
+  "sixerline432",
+  "dsline432"
+ ],
+ "second_moment_reference": {
+  "ds36": [
+   "3",
+   "-6",
+   "4",
+   "-1",
+   "1"
+  ],
+  "dsline432": [
+   "26",
+   "-113",
+   "371",
+   "-690",
+   "558"
+  ],
+  "flags135": [
+   "8",
+   "-13",
+   "37",
+   "-62",
+   "48"
+  ],
+  "int135": [
+   "8",
+   "-13",
+   "37",
+   "-62",
+   "48"
+  ],
+  "lines27": [
+   "3",
+   "-1",
+   "1",
+   "-2",
+   "3"
+  ],
+  "pairs351": [
+   "32",
+   "-94",
+   "245",
+   "-434",
+   "377"
+  ],
+  "sixerline432": [
+   "26",
+   "-113",
+   "371",
+   "-690",
+   "558"
+  ],
+  "sixers72": [
+   "5",
+   "-10",
+   "11",
+   "-16",
+   "23"
+  ],
+  "skew216": [
+   "10",
+   "-37",
+   "92",
+   "-164",
+   "147"
+  ],
+  "tri45": [
+   "3",
+   "-2",
+   "4",
+   "-4",
+   "1"
+  ]
+ },
+ "title": "Base-change autocorrelation E[X_S(C) X_S(C^d)] for 10 natural W(E6)-sets"
+}

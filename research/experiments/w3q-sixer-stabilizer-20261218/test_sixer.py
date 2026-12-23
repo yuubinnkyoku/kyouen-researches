@@ -5480,6 +5480,58 @@ class OddqZetaCheckTests(unittest.TestCase):
                             for w in self.d["witnesses"]))
 
 
+class BaseChangeCorrelationTests(unittest.TestCase):
+    """Base-change autocorrelation E[X_S(C) X_S(C^d)] (K3073)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "base_change_correlation.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_power_map_and_rationality(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["character_values_all_integers"])
+        self.assertEqual(d["exponent"], 360)
+        self.assertEqual(d["class_orders"], [1, 2, 3, 4, 5, 6, 8, 9, 10, 12])
+        got = {int(k): v["power_map_fixed_classes"] for k, v in d["per_d"].items()}
+        self.assertEqual(got, {2: 6, 3: 12, 4: 6, 5: 23, 6: 2, 7: 25,
+                               8: 6, 9: 12, 10: 5, 11: 25, 12: 2})
+        self.assertTrue(d["per_d"]["7"]["all_classes_fixed"])
+        self.assertTrue(d["per_d"]["11"]["all_classes_fixed"])
+
+    def test_negative_correlations(self):
+        d = self.d
+        negs = sorted((r[0], r[1]) for r in d["negative_correlations"])
+        self.assertEqual(negs, [
+            (5, "flags135"), (5, "int135"), (5, "pairs351"), (5, "tri45"),
+            (9, "flags135"), (9, "int135"), (9, "lines27"), (9, "pairs351"),
+            (10, "tri45")])
+        self.assertTrue(all(v["q2_cov_negative"]
+                            for v in d["q2_negative_cases"].values()))
+        per5 = d["per_d"]["5"]["schemes"]
+        self.assertTrue(per5["tri45"]["cross_equals_second_moment"])
+        self.assertTrue(per5["int135"]["cross_equals_second_moment"])
+        self.assertTrue(per5["flags135"]["cross_equals_second_moment"])
+        self.assertFalse(per5["pairs351"]["cross_equals_second_moment"])
+
+    def test_coeffs_and_q2(self):
+        d = self.d
+        self.assertEqual(d["mismatches"], [])
+        self.assertEqual(d["q2_mismatches"], [])
+        self.assertEqual(len(d["q_values_checked"]), 24)
+        p2 = d["per_d"]["2"]["schemes"]
+        self.assertEqual(p2["lines27"]["mean_d_coeffs"],
+                         ["3", "-1", "-1", "2", "-1"])
+        self.assertEqual(p2["sixers72"]["mean_d_coeffs"],
+                         ["5", "-4", "-3", "4", "-1"])
+        self.assertEqual(p2["int135"]["mean_d_coeffs"],
+                         ["6", "-5", "-5", "10", "-2"])
+        self.assertEqual(p2["lines27"]["cross_coeffs"],
+                         ["7", "-5", "-2", "6", "4"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
