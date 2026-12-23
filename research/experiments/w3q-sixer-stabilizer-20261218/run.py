@@ -7739,6 +7739,28 @@ def gate_character_table_verification():
     return {"fs_all_1": True, "fixed": 5, "pairs": 10}
 
 
+def gate_class_multiplication_coefficients():
+    """Class multiplication coefficients from the full character table (K3038)."""
+    import json
+    with open(os.path.join(OUT, "class_multiplication_coefficients.json"), encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("CLSMULT/all_15625_nonnegative_integers_and_sum_rule",
+         all(ch.values())
+         and len(d["N_flat_ijk"]) == 15625
+         and ch["all_15625_nonnegative_integers"] is True
+         and ch["sum_rule"] is True,
+         [len(d["N_flat_ijk"]), max(d["N_flat_ijk"])])
+    gate("CLSMULT/symmetric_identity_rule_and_C16_C16_C1_36",
+         ch["symmetric_in_i_j"] is True
+         and ch["N_ii_identity_equals_class_size"] is True
+         and d["selected"]["N_C16_C16_C1"] == 36
+         and d["selected"]["N_C16_C16_C1_size"] == 36,
+         [d["selected"]["N_C16_C16_C1"], d["selected"]["N_C16_C16_C1_size"]])
+    return {"n_triples": 15625, "max": max(d["N_flat_ijk"]),
+            "N_C16_C16_C1": 36}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -8459,6 +8481,7 @@ def main():
     sign_character_and_twists_out = gate_sign_character_and_twists()
     w_e6_character_table_out = gate_w_e6_character_table()
     character_table_verification_out = gate_character_table_verification()
+    class_multiplication_coefficients_out = gate_class_multiplication_coefficients()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -8726,6 +8749,7 @@ def main():
         "sign_character_and_twists": sign_character_and_twists_out,
         "w_e6_character_table": w_e6_character_table_out,
         "character_table_verification": character_table_verification_out,
+        "class_multiplication_coefficients": class_multiplication_coefficients_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

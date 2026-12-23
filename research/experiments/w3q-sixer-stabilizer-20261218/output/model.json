@@ -493,6 +493,11 @@
   "n_observed_classes": 16,
   "prop_tv": 0.272
  },
+ "class_multiplication_coefficients": {
+  "N_C16_C16_C1": 36,
+  "max": 6480,
+  "n_triples": 15625
+ },
  "class_power_map": {
   "A2_square_image": [
    "C1",
@@ -11085,10 +11090,26 @@
    ],
    "gate": "CTVER/sign_twist_fixed_degrees_10_20_60_80_90",
    "ok": true
+  },
+  {
+   "detail": [
+    15625,
+    6480
+   ],
+   "gate": "CLSMULT/all_15625_nonnegative_integers_and_sum_rule",
+   "ok": true
+  },
+  {
+   "detail": [
+    36,
+    36
+   ],
+   "gate": "CLSMULT/symmetric_identity_rule_and_C16_C16_C1_36",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 791,
+ "gates_total": 793,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

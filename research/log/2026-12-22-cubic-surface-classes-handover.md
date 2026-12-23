@@ -107,8 +107,8 @@
 ## 走らせ方
 
 ```
-uv run --locked python run.py                  # ゲート (791 個, ~2 分)
-uv run --locked python -m unittest test_sixer   # テスト (470 個, ~35 秒)
+uv run --locked python run.py                  # ゲート (793 個, ~2 分)
+uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 ```
 `run.py` が全ゲートを回し `output/model.json` を書く。モデルは `e6.py`
 （`w3q-e6-trace-set-20261217/`）と `census.py`/`cubic.py`（`w3q-arithmetic-defect-20261217/`）に依存。
@@ -1727,3 +1727,14 @@ uv run --locked python -m unittest test_sixer   # テスト (470 個, ~35 秒)
 - `research/log/2026-12-23-cubic-tower-series-index.md` を 61 項目に更新。
   W(E6) キャラクタ理論 (K3022–K3037: 完全キャラクタ表・検証・sign・twist 等) を反映。
 - __pycache__ 1.24 MB を削除; ゲート 791 / テスト 470。コード変更なし。
+
+
+---
+
+## 追記 (2026-12-22, 新ゴール round 93): 完全キャラクタ表からクラス構造定数 (K3038)
+
+ラウンドの記録: `research/log/2026-12-22-cubic-class-multiplication-coefficients.md`。
+
+- 完全キャラクタ表から N_{ij}^k (25³=15625) を計算 → 全て非負整数; 和規則・対称性・単位元規則; N_{C16,C16}^{C1}=36。
+- 新ゲート CLSMULT/* 2 → **793 ゲート / 472 テスト**。K3038 追加。
+- lead 計算 (subagent なし)。

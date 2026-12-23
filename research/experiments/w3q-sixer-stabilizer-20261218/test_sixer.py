@@ -5000,6 +5000,29 @@ class CharacterTableVerificationTests(unittest.TestCase):
         self.assertEqual(d["sign_twist_pairs"][0], [1])
 
 
+class ClassMultiplicationCoefficientsTests(unittest.TestCase):
+    """Class multiplication coefficients from the full character table (K3038)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "class_multiplication_coefficients.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_counts(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(len(d["N_flat_ijk"]), 15625)
+        self.assertTrue(d["checks"]["sum_rule"])
+        self.assertTrue(d["checks"]["symmetric_in_i_j"])
+
+    def test_examples(self):
+        d = self.d
+        self.assertEqual(d["selected"]["N_C16_C16_C1"], 36)
+        self.assertEqual(d["selected"]["N_C16_C16_C1_size"], 36)
+        self.assertTrue(d["checks"]["N_ii_identity_equals_class_size"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
