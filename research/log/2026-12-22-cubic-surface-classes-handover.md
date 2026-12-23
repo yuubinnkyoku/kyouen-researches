@@ -2249,3 +2249,20 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   exterior power schemes, g の意味/37 の起源, C12/C13, torsion W-加群解釈,
   Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 29 / 丸 378–380): 全 exterior/symmetric power schemes
+
+詳細ログ: `research/log/2026-12-24-full-exterior-symmetric-lattice.md`。
+
+- K3104: 全 k=1..|S| の exterior powers (subset counts) と symmetric powers
+  (multiset counts) は各1881 chars; どちらも rank25, SNF [1²⁴,2] の同じ index2
+  R-parity 格子のまま (高次でも 2-torsion は消えない)。ordered tensor powers
+  (K3103) の rank23/index90 と対照。
+- 新ゲート FULLEXT/* 3 → **896 ゲート / 573 テスト** (0 failed, OK)。
+- 残り: exterior/symmetric lattice 不変性の理由, Schur functors, ordered lattice の
+  直交補空間 dim2, R の 17 項選択の理由, e_2 幾何, g の意味/37 の起源, C12/C13,
+  torsion W-加群解釈, Hecke 代数, 分布漸近, g45/g20/40, F3 拡張, E7/E8,
+  Gassmann/分離能, zeta pullback, twist/H¹。

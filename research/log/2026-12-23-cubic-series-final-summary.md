@@ -486,3 +486,14 @@ trace モーメントの文献照合、twist/H¹。
   同じ **rank23, SNF [1²¹,3,30], index90** の格子を生成; support all25;
   rank mod p 22,21,22,23,23。subset/multiset の rank25/index2 と対照。
 - 検証: **893 ゲート 0 失敗 / 570 テスト OK**; K3103 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 29 / 丸 378–380): 全 exterior/symmetric power schemes
+
+詳細: `research/log/2026-12-24-full-exterior-symmetric-lattice.md`。
+
+- K3104: 全 k=1..|S| (各1881 chars) の exterior/ symmetric powers も **rank25,
+  SNF [1²⁴,2]** の同じ index2 格子 (R-parity) のまま; 高次の exterior/symmetric
+  power は 2-torsion を消さない。ordered tensor (rank23/index90) と対照。
+- 検証: **896 ゲート 0 失敗 / 573 テスト OK**; K3104 validation エラー 0。

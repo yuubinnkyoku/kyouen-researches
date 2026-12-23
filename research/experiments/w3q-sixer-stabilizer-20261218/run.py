@@ -9139,6 +9139,35 @@ def gate_ordered_tuple_scheme_lattice():
             "p_ranks": "22,21,22,23,23"}
 
 
+def gate_full_exterior_symmetric_lattice():
+    """Full exterior/symmetric power schemes (all k=1..|S|) (K3104)."""
+    import json
+    with open(os.path.join(OUT, "full_exterior_symmetric_lattice.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    ext = d["exterior"]
+    sym = d["symmetric"]
+    gate("FULLEXT/1881_chars_each_rank25_snf_1_24_2",
+         all(ch.values())
+         and ext["num_characters"] == 1881 and sym["num_characters"] == 1881
+         and ext["rank"] == 25 and ext["snf"] == [1] * 24 + [2]
+         and sym["rank"] == 25 and sym["snf"] == [1] * 24 + [2]
+         and ch["num_1881_each"] and ch["both_rank25_snf_1_24_2"],
+         [ext["num_characters"], ext["rank"], ext["snf"][-2:]])
+    gate("FULLEXT/ranks_mod_2_24_mod_3_5_25_both",
+         ext["rank_mod_2_3_5"] == [24, 25, 25]
+         and sym["rank_mod_2_3_5"] == [24, 25, 25]
+         and ch["both_ranks_mod_2_24_mod_3_5_25"],
+         [ext["rank_mod_2_3_5"], sym["rank_mod_2_3_5"]])
+    gate("FULLEXT/R_parity_zero_all_higher_powers",
+         ext["R_parity_zero_all"] and sym["R_parity_zero_all"]
+         and ch["both_satisfy_R_parity"],
+         [ext["R_parity_zero_all"], sym["R_parity_zero_all"]])
+    return {"exterior_chars": 1881, "symmetric_chars": 1881,
+            "rank": 25, "snf": "1^24,2"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -9892,6 +9921,7 @@ def main():
     multiset_scheme_lattice_out = gate_multiset_scheme_lattice()
     R_mod2_character_relation_out = gate_R_mod2_character_relation()
     ordered_tuple_scheme_lattice_out = gate_ordered_tuple_scheme_lattice()
+    full_exterior_symmetric_lattice_out = gate_full_exterior_symmetric_lattice()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10192,6 +10222,7 @@ def main():
         "multiset_scheme_lattice": multiset_scheme_lattice_out,
         "R_mod2_character_relation": R_mod2_character_relation_out,
         "ordered_tuple_scheme_lattice": ordered_tuple_scheme_lattice_out,
+        "full_exterior_symmetric_lattice": full_exterior_symmetric_lattice_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

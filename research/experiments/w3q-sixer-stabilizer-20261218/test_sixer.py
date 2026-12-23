@@ -6346,6 +6346,36 @@ class OrderedTupleSchemeLatticeTests(unittest.TestCase):
         self.assertTrue(d["checks"]["p_divisible_2_1_3_2_5_1"])
 
 
+class FullExteriorSymmetricLatticeTests(unittest.TestCase):
+    """Full exterior/symmetric power schemes (all k=1..|S|) (K3104)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "full_exterior_symmetric_lattice.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_both_rank25_snf(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        for key in ("exterior", "symmetric"):
+            self.assertEqual(d[key]["num_characters"], 1881)
+            self.assertEqual(d[key]["rank"], 25)
+            self.assertEqual(d[key]["snf"], [1] * 24 + [2])
+
+    def test_ranks_and_R_parity(self):
+        d = self.d
+        for key in ("exterior", "symmetric"):
+            self.assertEqual(d[key]["rank_mod_2_3_5"], [24, 25, 25])
+            self.assertTrue(d[key]["R_parity_zero_all"])
+
+    def test_checks(self):
+        d = self.d
+        self.assertTrue(d["checks"]["both_satisfy_R_parity"])
+        self.assertTrue(d["checks"]["both_rank25_snf_1_24_2"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

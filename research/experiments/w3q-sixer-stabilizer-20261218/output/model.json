@@ -2180,6 +2180,12 @@
   "saturated_basis_snf": "1^7",
   "torsion_generators": 2
  },
+ "full_exterior_symmetric_lattice": {
+  "exterior_chars": 1881,
+  "rank": 25,
+  "snf": "1^24,2",
+  "symmetric_chars": 1881
+ },
  "gates": [
   {
    "detail": 51840,
@@ -13185,10 +13191,46 @@
    ],
    "gate": "OTUPLAT/p_divisible_2_1_3_2_5_1",
    "ok": true
+  },
+  {
+   "detail": [
+    1881,
+    25,
+    [
+     1,
+     2
+    ]
+   ],
+   "gate": "FULLEXT/1881_chars_each_rank25_snf_1_24_2",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     24,
+     25,
+     25
+    ],
+    [
+     24,
+     25,
+     25
+    ]
+   ],
+   "gate": "FULLEXT/ranks_mod_2_24_mod_3_5_25_both",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "FULLEXT/R_parity_zero_all_higher_powers",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 893,
+ "gates_total": 896,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

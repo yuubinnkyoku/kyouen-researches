@@ -453,3 +453,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `OTUPLAT/*` (3) → **893 ゲート 0 失敗 / 570 テスト OK**。
 詳細ログ `2026-12-24-ordered-tuple-scheme-lattice.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 29 / 丸 378–380): 全 exterior/symmetric power schemes
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3104](../knowledge/items/K3104-full-exterior-symmetric-power-lattice.md) | computation | computed | **full exterior/symmetric powers**: 1881 chars each, rank25, SNF [1²⁴,2]; same index2 R-parity lattice; higher powers don't kill 2-torsion |
+
+新ゲート `FULLEXT/*` (3) → **896 ゲート 0 失敗 / 573 テスト OK**。
+詳細ログ `2026-12-24-full-exterior-symmetric-lattice.md`。
