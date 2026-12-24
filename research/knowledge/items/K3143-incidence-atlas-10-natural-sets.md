@@ -1,6 +1,6 @@
 ---
 id: K3143
-title: "**10自然集合の line-incidence matrix atlas**: B_S (27×|S|, columns=objects, rows=lines) の rank/SNF/mod-p rank。**ds36: rank21, SNF [1⁶,2¹⁴,4]** (index2¹⁶, mod2 rank6); **tri45: rank21 [1²¹]** (K3142); **sixers72: rank27, SNF [1²¹,3⁵,18]** (coker order2·3⁷=4374; mod2 rank26, mod3 rank21); **int135/skew216/pairs351: rank27, SNF [1²⁶,2]**; **flags135/sixerline432/dsline432: rank27, SNF [1²⁷]** (unimodular); lines27 identity [1²⁷]。"
+title: "**10自然集合の line-incidence matrix atlas**: B_S (27×|S|) の rank/SNF/mod-p rank の統一表。**ds36: rank21, SNF [1⁶,2¹⁴,4]**; **tri45: rank21 [1²¹]**; **sixers72: rank27, SNF [1²¹,3⁵,18]**; **int135/skew216/pairs351: rank27, SNF [1²⁶,2]**; **flags135/sixerline432/dsline432: rank27, SNF [1²⁷]**; lines27 identity。K3087 の L→P, L→DS, S→L, F135→L, SF432→L と一致する部分を含み、新規は **int135/skew216/pairs351 の line-incidence SNF [1²⁶,2]** と統一表。"
 kind: computation
 status: computed
 topics: [geometry, verification]
@@ -9,6 +9,12 @@ aliases:
 - "ds36 incidence rank21 with 2-primary torsion (index 2^16); sixers72 rank27 with cokernel order 4374"
 - "rank mod 2 of sixers72 incidence is 26 (mod3 21); ds36 mod2 rank6; int/skew/pairs mod2 rank26"
 relations:
+- type: related
+  target: K3087
+  note: "L→P, L→DS, S→L, F135→L, SF432→L の SNF は K3087 と一致 (独立再計算); 新規は int135/skew216/pairs351 の line-incidence SNF と統一表"
+- type: related
+  target: K3086
+  note: "同じ incidence maps の rank/spectrum/character interpret (K3086) と整合"
 - type: extends
   target: K3142
   note: "tri45 incidence (rank21 SNF1^21) を含む10集合の incidence atlas に拡張"
@@ -68,6 +74,11 @@ line のみを見る etc.)。rank_Q, mod2,3,5 rank, SNF, kernel dims を計算�
 - **flags135/sixerline432/dsline432**: unimodular surjection (SNF1²⁷).
 - 検証: sizes, ranks, mod2/3/5 ranks, SNF all 10 — checks all True。
 - 独立 DSH subagent 再計算は未依頼 (lead exact; K3142/K3069 と整合)。
+- **既存結果との関係**: K3086/K3087 は 11 incidence maps (L→P, L→DS, S→L,
+  F135→L, SF432→L 等) の rank/SNF を既に計算済み。本 atlas の該当行
+  (ds36/tri45/sixers72/flags135/sixerline432) はそれらと一致する独立再計算。
+  **新規部分**は int135/skew216/pairs351 の line-incidence SNF [1²⁶,2] および
+  10集合を line-incidence で統一した表。
 
 ## 検証
 

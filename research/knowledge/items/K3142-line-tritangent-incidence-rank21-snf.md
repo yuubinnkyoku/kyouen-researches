@@ -10,6 +10,12 @@ aliases:
 - "kernel of line-tritangent incidence is chi24(row13) (dim24); cokernel is chi6(row3) (dim6); image is 1+chi20 (dim21)"
 - "each of the 27 lines lies in 5 tritangent planes; each plane has 3 lines; incidence rank 21"
 relations:
+- type: related
+  target: K3086
+  note: "L→P incidence の rank/image/kernel character (image1+χ20, kernel χ24, coker χ6) は K3086 の character_interprets と一致 (独立再計算)"
+- type: related
+  target: K3087
+  note: "L→P の SNF [1²¹] は K3087 の SNF 表と一致; 本項目は BBᵀ=5I+Schläfli と kernel/coker の明示を追加"
 - type: extends
   target: K3131
   note: "45 tritangent planes の incidence 行列; graph SRG(45,12,3,3) の双対側の 27x45 行列"
@@ -63,6 +69,10 @@ B を 27 lines ×45 tritangent planes の incidence 行列とする:
 - 検証: row/col sums, rank21, SNF, mod-p ranks, kernel dims, BBt=5I+Schlafli,
   Schläfli parameters, traces, decompositions, kernel-irrep match — checks all True。
 - 独立 DSH subagent 再計算は未依頼 (lead exact; K3069/K3131/K3141 と整合)。
+- 既存 K3086/K3087 は 11 incidence maps の rank/SNF/character interpret を既に
+  含む; L→P の rank21, SNF1²¹, image1+χ20, kernelχ24, cokerχ6 はそれらと一致
+  (本項目の新規部分は BBᵀ=5I+Schläfli、traces 135/945、line-incidence 行列としての
+  明示と atlas への接続)。
 
 ## 検証
 

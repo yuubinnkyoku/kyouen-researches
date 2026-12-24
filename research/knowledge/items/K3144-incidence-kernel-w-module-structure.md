@@ -9,6 +9,9 @@ aliases:
 - "incidence images: rank21 sets have image 1+chi20 and cokernel chi6(row3); rank27 sets have image pi_lines and rational cokernel 0"
 - "kernel dimensions and irreducible decompositions for int135, skew216, pairs351, flags135, sixerline432, dsline432"
 relations:
+- type: related
+  target: K3086
+  note: "11 incidence maps の character_interprets と整合; L→P, L→DS, S→L, F135→L, SF432→L は K3086 の既存分解と一致。新規は L→int135, L→skew216, L→pairs351 (line-incidence) の kernel 分解"
 - type: extends
   target: K3143
   note: "incidence atlas の rank/SNF に W(E6)-加群としての kernel/cokernel 分解を追加"
@@ -68,6 +71,11 @@ kernel は π_S − image。
 - 検証: all rank/kernel dims, ds36/tri45/sixers/int/skew/pairs kernel, flags=int,
   sixerline=dsline — checks all True。
 - 独立 DSH subagent 再計算は未依頼 (lead exact; K3069/K3142/K3143 と整合)。
+- **既存結果との関係**: K3086 が 11 maps (L→P, L→DS, S→L, F135→L,
+  SF432→L 等) の image/kernel character を既に与えている。本表の
+  ds36/tri45/sixers72/flags135/sixerline432/dsline432 はそれらと一致する。
+  **新規部分**は line-incidence の **int135**, **skew216**, **pairs351**
+  (K3086 の map 集合には無い) の kernel 分解。
 
 ## 検証
 
