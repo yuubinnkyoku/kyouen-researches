@@ -2922,3 +2922,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: parallel classes のさらなる幾何, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 72 / 466–468): parallel class SRG40 の GQ(3,3) line system
+
+詳細ログ: `research/log/2026-12-25-parallel-class-lines.md`。
+
+- K3167: K3=160,K4=40,K5=0; maximal cliques 40 K4 only; each vertex4 lines,
+  each edge unique K4, 240 edges covered。
+- 新ゲート GQ40PARLINES/* 3 → **1028 ゲート / 705 テスト** (0 failed, OK)。
+- 残り: line system の個別同定, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

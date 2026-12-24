@@ -938,3 +938,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40PARGRAPH/*` (3) → **1025 ゲート 0 失敗 / 702 テスト OK**。
 詳細ログ `2026-12-25-parallel-class-graph-srg40.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 72 / 466–468): parallel class SRG40 の GQ(3,3) line system
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3167](../knowledge/items/K3167-parallel-class-srg40-gq33-line-system.md) | computation | computed | **GQ(3,3) line system**: 40 maximal K4s; K3=160,K4=40,K5=0; each point4 lines, each edge unique K4 |
+
+新ゲート `GQ40PARLINES/*` (3) → **1028 ゲート 0 失敗 / 705 テスト OK**。
+詳細ログ `2026-12-25-parallel-class-lines.md`。

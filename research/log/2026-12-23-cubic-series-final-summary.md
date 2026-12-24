@@ -955,3 +955,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3166: class間 5×5 pattern typeA 540/typeB 240; typeB graph degree12 λ2 μ4;
   class→40-orbit ovoid の自然 bijection で typeB⇔intersection3。
 - 検証: **1025 ゲート 0 失敗 / 702 テスト OK**; K3166 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 72 / 丸 466–468): parallel class SRG40 の GQ(3,3) line system
+
+詳細: `research/log/2026-12-25-parallel-class-lines.md`。
+
+- K3167: K3=160,K4=40,K5=0; maximal cliques 40 K4 only; each vertex4 lines,
+  each edge unique K4, 240 edges covered。
+- 検証: **1028 ゲート 0 失敗 / 705 テスト OK**; K3167 validation エラー 0。

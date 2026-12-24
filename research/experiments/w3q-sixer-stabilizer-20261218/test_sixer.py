@@ -7699,6 +7699,36 @@ class ParallelClassGraphTests(unittest.TestCase):
             ch["natural_bijection_class_to_40orbit_is_SRG_isomorphism"])
 
 
+class ParallelClassLineTests(unittest.TestCase):
+    """GQ(3,3) line system on the 40 parallel classes: 40 maximal K4s (K3167)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid_parallel_class_lines.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_cliques(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["clique_counts"], {"3": 160, "4": 40, "5": 0})
+        self.assertEqual(d["maximal_clique_size_distribution"], {"4": 40})
+        self.assertEqual(d["num_maximal_cliques"], 40)
+
+    def test_line_incidence(self):
+        d = self.d
+        self.assertEqual(d["vertex_k4_counts"], [4])
+        self.assertEqual(d["edge_K4_counts"], [1])
+        self.assertEqual(len(d["K4s"]), 40)
+
+    def test_edge_cover(self):
+        ch = self.d["checks"]
+        self.assertTrue(ch["each_vertex_in_4_K4"])
+        self.assertTrue(ch["each_edge_in_unique_K4"])
+        self.assertTrue(ch["40_K4s_cover_all_240_edges"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

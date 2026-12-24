@@ -15354,10 +15354,43 @@
    ],
    "gate": "GQ40PARGRAPH/natural_bijection_typeB_iff_intersection3",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "3": 160,
+     "4": 40,
+     "5": 0
+    }
+   ],
+   "gate": "GQ40PARLINES/clique_counts_K3_160_K4_40_K5_0",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "4": 40
+    },
+    40
+   ],
+   "gate": "GQ40PARLINES/maximal_cliques_40_K4_only",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     4
+    ],
+    [
+     1
+    ]
+   ],
+   "gate": "GQ40PARLINES/each_vertex_4lines_edge_unique_240_edges_covered",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1025,
+ "gates_total": 1028,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17706,6 +17739,11 @@
    "typeA": 540,
    "typeB": 240
   }
+ },
+ "ovoid_parallel_class_lines": {
+  "K4s": 40,
+  "edge_unique": true,
+  "vertex_lines": 4
  },
  "ovoid_parallel_classes": {
   "class_size": 5,

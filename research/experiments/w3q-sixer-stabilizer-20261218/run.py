@@ -10670,6 +10670,33 @@ def gate_ovoid_parallel_class_graph():
             "patterns": {"typeA": 540, "typeB": 240}}
 
 
+def gate_ovoid_parallel_class_lines():
+    """GQ(3,3) line system on the 40 parallel classes: 40 maximal K4s (K3167)."""
+    import json
+    with open(os.path.join(OUT, "ovoid_parallel_class_lines.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ40PARLINES/clique_counts_K3_160_K4_40_K5_0",
+         all(ch.values()) and d["clique_counts"] == {"3": 160, "4": 40,
+                                                     "5": 0}
+         and ch["clique_counts_K3_160_K4_40_K5_0"],
+         [d["clique_counts"]])
+    gate("GQ40PARLINES/maximal_cliques_40_K4_only",
+         d["maximal_clique_size_distribution"] == {"4": 40}
+         and d["num_maximal_cliques"] == 40
+         and ch["maximal_cliques_only_40_K4"],
+         [d["maximal_clique_size_distribution"],
+          d["num_maximal_cliques"]])
+    gate("GQ40PARLINES/each_vertex_4lines_edge_unique_240_edges_covered",
+         d["vertex_k4_counts"] == [4] and d["edge_K4_counts"] == [1]
+         and len(d["K4s"]) == 40
+         and ch["each_vertex_in_4_K4"] and ch["each_edge_in_unique_K4"]
+         and ch["40_K4s_cover_all_240_edges"],
+         [d["vertex_k4_counts"], d["edge_K4_counts"]])
+    return {"K4s": 40, "vertex_lines": 4, "edge_unique": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11467,6 +11494,7 @@ def main():
     ovoid_stabilizer_orbits_out = gate_ovoid_stabilizer_orbits()
     ovoid_parallel_classes_out = gate_ovoid_parallel_classes()
     ovoid_parallel_class_graph_out = gate_ovoid_parallel_class_graph()
+    ovoid_parallel_class_lines_out = gate_ovoid_parallel_class_lines()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11811,6 +11839,7 @@ def main():
         "ovoid_stabilizer_orbits": ovoid_stabilizer_orbits_out,
         "ovoid_parallel_classes": ovoid_parallel_classes_out,
         "ovoid_parallel_class_graph": ovoid_parallel_class_graph_out,
+        "ovoid_parallel_class_lines": ovoid_parallel_class_lines_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
