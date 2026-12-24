@@ -1,0 +1,36 @@
+# n11 cross-battery raw audit (2030z, 2026-12-24)
+
+Independent re-verification of all published n11 battery raws on main,
+run by the 2030z long-lane session. No new measurements; audit only.
+
+## What was verified
+
+- All 8 n11 batteries' done keys (276 total at audit time):
+  6126=11, 7118=27, 9496=26, 9498=32, 11038=19, 12146=61, 12255=56,
+  7626=44.
+- Per key: done/gate/third/legal/slice fetched from
+  raw.githubusercontent.com (main), byte-verified against git blob sha1
+  from a fresh GitHub directory listing (pure-JS SHA-1 implementation,
+  self-tested; open_url 2000-byte boundary artifacts auto-corrected
+  with sha confirmation).
+- Invariants: gate pp1-pp4 (and b1-b4 for capres=30M keys) node-exact
+  with pinned flags (stones=5, is_or=0, budget=cap); third A/B
+  pair-identical, clean, result==finalRes, or A30/B30 @30M escalation
+  clean, or runlimit:cap INDET (274934); legal count and key_lo/hi
+  consistent across gate/third/legal/slice; slice LEGAL
+  derived==expected; slice KEY_DONE line == done marker.
+- k18cal brackets: 8/8 kits, 156 gate + 75 third rows, all pin-exact.
+
+## Results
+
+- 275/276 resolved LOSS(2), 0 FAIL. 274934 (7626) INDET-at-30M
+  (battery-exhausted marker, 60M lane candidate, NOT a resolution).
+- Findings: gate-323395.txt pp4 budget typo (1500000); slice logs
+  absent for 5 keys; legal-file 7th field is probe status not verdict.
+- 11x11 empty board remains UNKNOWN. Nothing here consumes verdicts.
+
+## Files
+
+- audit-results.json: per-key compact records (gate/third node counts,
+  cap, result, legal, flags) per kit, plus method and findings.
+- Log entry: research/log/2026-12-24-n11-cross-battery-raw-audit-2030z.md
