@@ -10614,6 +10614,33 @@ def gate_ovoid_stabilizer_orbits():
             "intersection0": [4, 36]}
 
 
+def gate_ovoid_parallel_classes():
+    """The 200 ovoids form 40 parallel classes of 5 disjoint ovoids (K3165)."""
+    import json
+    with open(os.path.join(OUT, "ovoid_parallel_classes.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ40PAR/base_class_5_disjoint_ovoids_partition45_40_classes",
+         all(ch.values()) and d["num_classes"] == 40
+         and len(d["base_class"]) == 5
+         and ch["base_partition_O_plus_4_disjoint_ovoids_45"]
+         and ch["40_distinct_parallel_classes"]
+         and ch["each_class_5_disjoint_ovoids_union45"],
+         [d["num_classes"], len(d["base_class"])])
+    gate("GQ40PAR/each_class_1x40orbit_4x160orbit",
+         d["class_orbit_type"] == "1 x 40-orbit + 4 x 160-orbit"
+         and ch["each_class_1_from40_and_4_from160"],
+         [d["class_orbit_type"]])
+    gate("GQ40PAR/each_200_ovoid_in_exactly_one_class_incidences200",
+         d["occurs_once_each"]
+         and ch["each_of_200_ovoids_in_exactly_one_class"]
+         and ch["total_incidences_200"],
+         [d["occurs_once_each"]])
+    return {"parallel_classes": 40, "class_size": 5,
+            "orbit_type": "1+4"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11409,6 +11436,7 @@ def main():
     ovoid40_canonical_iso_torsor_out = gate_ovoid40_canonical_iso_torsor()
     ovoid40_automorphisms_out = gate_ovoid40_automorphisms()
     ovoid_stabilizer_orbits_out = gate_ovoid_stabilizer_orbits()
+    ovoid_parallel_classes_out = gate_ovoid_parallel_classes()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11751,6 +11779,7 @@ def main():
         "ovoid40_canonical_iso_torsor": ovoid40_canonical_iso_torsor_out,
         "ovoid40_automorphisms": ovoid40_automorphisms_out,
         "ovoid_stabilizer_orbits": ovoid_stabilizer_orbits_out,
+        "ovoid_parallel_classes": ovoid_parallel_classes_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

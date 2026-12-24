@@ -916,3 +916,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40S40ORB/*` (3) → **1019 ゲート 0 失敗 / 696 テスト OK**。
 詳細ログ `2026-12-25-s40-orbits-200-ovoids.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 70 / 462–464): 200 ovoids は40個の parallel classes に分解
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3165](../knowledge/items/K3165-ovoid-parallel-classes-40-of-5.md) | computation | computed | **40 parallel classes**: O+disjoint4 = 5 disjoint ovoids partition45; 40 classes; each 1×40+4×160 orbit; each ovoid once |
+
+新ゲート `GQ40PAR/*` (3) → **1022 ゲート 0 失敗 / 699 テスト OK**。
+詳細ログ `2026-12-25-ovoid-parallel-classes.md`。

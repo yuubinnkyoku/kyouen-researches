@@ -15228,10 +15228,32 @@
    ],
    "gate": "GQ40S40ORB/stabilizer_orders_1296_over_size",
    "ok": true
+  },
+  {
+   "detail": [
+    40,
+    5
+   ],
+   "gate": "GQ40PAR/base_class_5_disjoint_ovoids_partition45_40_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    "1 x 40-orbit + 4 x 160-orbit"
+   ],
+   "gate": "GQ40PAR/each_class_1x40orbit_4x160orbit",
+   "ok": true
+  },
+  {
+   "detail": [
+    true
+   ],
+   "gate": "GQ40PAR/each_200_ovoid_in_exactly_one_class_incidences200",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1019,
+ "gates_total": 1022,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17573,6 +17595,11 @@
    4,
    6
   ]
+ },
+ "ovoid_parallel_classes": {
+  "class_size": 5,
+  "orbit_type": "1+4",
+  "parallel_classes": 40
  },
  "ovoid_stabilizer_invariants": {
   "S160": "derived81, C2xC2, 17 classes, exp9",

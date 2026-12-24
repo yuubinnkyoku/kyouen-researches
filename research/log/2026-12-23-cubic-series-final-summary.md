@@ -935,3 +935,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3161: 7 orbits; (intersection,size)=(9,1),(3,12),(1,27),(2,108),
   (6,12),(0,4),(0,36); intersection0 のみ4+36 split。
 - 検証: **1019 ゲート 0 失敗 / 696 テスト OK**; K3161 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 70 / 丸 462–464): 200 ovoids は40個の parallel classes に分解
+
+詳細: `research/log/2026-12-25-ovoid-parallel-classes.md`。
+
+- K3165: 40-orbit O + S40 disjoint 4-orbit = 5 disjoint ovoids (45 planes分割);
+  W-orbit で40 classes; 各 class 1×40-orbit+4×160-orbit; 各 ovoid が1 class。
+- 検証: **1022 ゲート 0 失敗 / 699 テスト OK**; K3165 validation エラー 0。

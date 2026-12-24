@@ -7641,6 +7641,34 @@ class S40OrbitTests(unittest.TestCase):
             self.assertEqual(r["stabilizer_order"] * r["size"], 1296)
 
 
+class OvoidParallelClassesTests(unittest.TestCase):
+    """The 200 ovoids form 40 parallel classes of 5 disjoint ovoids (K3165)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid_parallel_classes.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_40_classes(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["num_classes"], 40)
+        self.assertEqual(len(d["base_class"]), 5)
+
+    def test_orbit_type(self):
+        self.assertEqual(self.d["class_orbit_type"],
+                         "1 x 40-orbit + 4 x 160-orbit")
+
+    def test_partition(self):
+        d = self.d
+        self.assertTrue(d["occurs_once_each"])
+        self.assertTrue(
+            d["checks"]["each_of_200_ovoids_in_exactly_one_class"])
+        self.assertTrue(d["checks"]["each_class_5_disjoint_ovoids_union45"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
