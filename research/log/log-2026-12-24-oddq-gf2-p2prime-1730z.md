@@ -86,3 +86,24 @@ do0_sanity + sweep を 0630z 出版データに直接適用 (再抽出なし)。
 (oddq_norm_model 等) を要求するが、sweep 自体はペアデータのみ
 使用。ドライバで再抽出を回避した (出版データ byte-exact の方が
 検証として強い)。
+
+### Addendum 2 (Commit 5): CRT k-structure 補題 (K3209)
+
+前回レジュームの「k=4 は q=107」を検算したところ二重の誤りを
+発見 (12 ∤ 54・k=4 は q ≡ 23 mod 24 を強制)。これを機に E3K
+(6k | q+1) と mod-24 ヒューリスティックの CRT 交差を系統化:
+補題 A (k ≡ 0 mod 4 は両クラスで不可能 → dim=8 は mod-24 の下で
+不存在)・B (q≡17 は k 奇数)・C (q≡11 は k 奇数または k≡2 mod 4)。
+既知 6 例外 6/6 整合。標的精緻化: q=107 (許容 k={1,2,3,6,9,18}・
+k=6/9 の最初の候補)・q=179 (k=5 の最初の候補)・q=113/137 (k=19/23)。
+q=149 は mod-24 陰性で、K3207 の P2′ 判別実験予測 (f(S)=1) と
+dim 経由でも整合。
+
+検証: crt_k_structure.py (自己完結・純算術・データ依存なし) で
+ALL CHECKS PASS・決定的。キット Addendum 2 + K3209 item + claim/log
+追記で出版 (Commit 5)。K3209 は push 直前の commit 走査で空き確認
+済み (search_code 0 件)。head 8474fc1e (n11 1940z・log 1 ファイル
+のみ・無関係) の上に push。
+
+技術lesson: なし (単一の自己完結スクリプト・外部データ不使用で
+heredoc trap も fetch 修復も不要だった)。

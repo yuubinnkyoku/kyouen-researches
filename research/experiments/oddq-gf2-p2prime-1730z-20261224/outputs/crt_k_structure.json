@@ -1,0 +1,485 @@
+{
+ "checks": [
+  {
+   "crt_allowed": true,
+   "k": 1,
+   "q": 11,
+   "q_mod24": 11
+  },
+  {
+   "crt_allowed": true,
+   "k": 1,
+   "q": 17,
+   "q_mod24": 17
+  },
+  {
+   "crt_allowed": true,
+   "k": 1,
+   "q": 41,
+   "q_mod24": 17
+  },
+  {
+   "crt_allowed": true,
+   "k": 2,
+   "q": 59,
+   "q_mod24": 11
+  },
+  {
+   "crt_allowed": true,
+   "k": 1,
+   "q": 83,
+   "q_mod24": 11
+  },
+  {
+   "crt_allowed": true,
+   "k": 3,
+   "q": 89,
+   "q_mod24": 17
+  }
+ ],
+ "correction_k4_q107": {
+  "k4_divides": false,
+  "q107_allowed_k": [
+   1,
+   2,
+   3,
+   6,
+   9,
+   18
+  ],
+  "q107_h": 54,
+  "q107_mod24": 11
+ },
+ "first_candidates_per_new_k": {
+  "10": [
+   59,
+   179,
+   419,
+   659,
+   1019,
+   1259
+  ],
+  "11": [
+   131,
+   593,
+   659,
+   857,
+   1187,
+   1451
+  ],
+  "12": [],
+  "4": [],
+  "5": [
+   59,
+   89,
+   179,
+   419,
+   449,
+   569
+  ],
+  "6": [
+   107,
+   179,
+   251,
+   467,
+   683,
+   827
+  ],
+  "7": [
+   41,
+   83,
+   251,
+   419,
+   587,
+   881
+  ],
+  "8": [],
+  "9": [
+   107,
+   593,
+   809,
+   971,
+   1187,
+   1619
+  ]
+ },
+ "k_allowed_classes": {
+  "1": [
+   11,
+   17
+  ],
+  "10": [
+   11
+  ],
+  "11": [
+   11,
+   17
+  ],
+  "12": [],
+  "13": [
+   11,
+   17
+  ],
+  "14": [
+   11
+  ],
+  "15": [
+   11,
+   17
+  ],
+  "16": [],
+  "17": [
+   11,
+   17
+  ],
+  "18": [
+   11
+  ],
+  "19": [
+   11,
+   17
+  ],
+  "2": [
+   11
+  ],
+  "20": [],
+  "21": [
+   11,
+   17
+  ],
+  "22": [
+   11
+  ],
+  "23": [
+   11,
+   17
+  ],
+  "24": [],
+  "25": [
+   11,
+   17
+  ],
+  "26": [
+   11
+  ],
+  "27": [
+   11,
+   17
+  ],
+  "28": [],
+  "29": [
+   11,
+   17
+  ],
+  "3": [
+   11,
+   17
+  ],
+  "30": [
+   11
+  ],
+  "4": [],
+  "5": [
+   11,
+   17
+  ],
+  "6": [
+   11
+  ],
+  "7": [
+   11,
+   17
+  ],
+  "8": [],
+  "9": [
+   11,
+   17
+  ]
+ },
+ "lemmas": {
+  "A": {
+   "all_impossible": true,
+   "k_checked": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40
+   ],
+   "statement": "k % 4 == 0 => q = 23 (mod 24), excluded by mod-24 heuristic"
+  },
+  "B": {
+   "pass": true,
+   "statement": "q % 24 == 17 => k odd (even k only at q % 24 == 11)"
+  },
+  "C": {
+   "pass": true,
+   "statement": "q % 24 == 11 => k odd or k % 4 == 2"
+  }
+ },
+ "next_3h_primes_refinement": [
+  {
+   "h": 51,
+   "k_allowed_by_3k_h": [
+    1,
+    17
+   ],
+   "k_crt_allowed": [],
+   "mod24_positive": false,
+   "q": 101,
+   "q_mod24": 5
+  },
+  {
+   "h": 54,
+   "k_allowed_by_3k_h": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    18
+   ],
+   "k_crt_allowed": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    18
+   ],
+   "mod24_positive": true,
+   "q": 107,
+   "q_mod24": 11
+  },
+  {
+   "h": 57,
+   "k_allowed_by_3k_h": [
+    1,
+    19
+   ],
+   "k_crt_allowed": [
+    1,
+    19
+   ],
+   "mod24_positive": true,
+   "q": 113,
+   "q_mod24": 17
+  },
+  {
+   "h": 66,
+   "k_allowed_by_3k_h": [
+    1,
+    2,
+    11,
+    22
+   ],
+   "k_crt_allowed": [
+    1,
+    2,
+    11,
+    22
+   ],
+   "mod24_positive": true,
+   "q": 131,
+   "q_mod24": 11
+  },
+  {
+   "h": 69,
+   "k_allowed_by_3k_h": [
+    1,
+    23
+   ],
+   "k_crt_allowed": [
+    1,
+    23
+   ],
+   "mod24_positive": true,
+   "q": 137,
+   "q_mod24": 17
+  },
+  {
+   "h": 75,
+   "k_allowed_by_3k_h": [
+    1,
+    5,
+    25
+   ],
+   "k_crt_allowed": [],
+   "mod24_positive": false,
+   "q": 149,
+   "q_mod24": 5
+  },
+  {
+   "h": 84,
+   "k_allowed_by_3k_h": [
+    1,
+    2,
+    4,
+    7,
+    14,
+    28
+   ],
+   "k_crt_allowed": [],
+   "mod24_positive": false,
+   "q": 167,
+   "q_mod24": 23
+  },
+  {
+   "h": 87,
+   "k_allowed_by_3k_h": [
+    1,
+    29
+   ],
+   "k_crt_allowed": [],
+   "mod24_positive": false,
+   "q": 173,
+   "q_mod24": 5
+  },
+  {
+   "h": 90,
+   "k_allowed_by_3k_h": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    10,
+    15,
+    30
+   ],
+   "k_crt_allowed": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    10,
+    15,
+    30
+   ],
+   "mod24_positive": true,
+   "q": 179,
+   "q_mod24": 11
+  },
+  {
+   "h": 96,
+   "k_allowed_by_3k_h": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "k_crt_allowed": [],
+   "mod24_positive": false,
+   "q": 191,
+   "q_mod24": 23
+  },
+  {
+   "h": 114,
+   "k_allowed_by_3k_h": [
+    1,
+    2,
+    19,
+    38
+   ],
+   "k_crt_allowed": [
+    1,
+    2,
+    19
+   ],
+   "mod24_positive": true,
+   "q": 227,
+   "q_mod24": 11
+  },
+  {
+   "h": 117,
+   "k_allowed_by_3k_h": [
+    1,
+    3,
+    13,
+    39
+   ],
+   "k_crt_allowed": [
+    1,
+    3,
+    13
+   ],
+   "mod24_positive": true,
+   "q": 233,
+   "q_mod24": 17
+  },
+  {
+   "h": 126,
+   "k_allowed_by_3k_h": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    14,
+    21,
+    42
+   ],
+   "k_crt_allowed": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    14,
+    21
+   ],
+   "mod24_positive": true,
+   "q": 251,
+   "q_mod24": 11
+  },
+  {
+   "h": 129,
+   "k_allowed_by_3k_h": [
+    1,
+    43
+   ],
+   "k_crt_allowed": [
+    1
+   ],
+   "mod24_positive": true,
+   "q": 257,
+   "q_mod24": 17
+  },
+  {
+   "h": 132,
+   "k_allowed_by_3k_h": [
+    1,
+    2,
+    4,
+    11,
+    22,
+    44
+   ],
+   "k_crt_allowed": [],
+   "mod24_positive": false,
+   "q": 263,
+   "q_mod24": 23
+  },
+  {
+   "h": 141,
+   "k_allowed_by_3k_h": [
+    1,
+    47
+   ],
+   "k_crt_allowed": [
+    1
+   ],
+   "mod24_positive": true,
+   "q": 281,
+   "q_mod24": 17
+  }
+ ]
+}

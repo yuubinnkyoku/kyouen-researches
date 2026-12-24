@@ -32,3 +32,6 @@ f233d5e076529e3510e6ad014b0a86b81973b862536d8adc7e83aad2b35cbd3c  ext_seq.json [
 #   cprime_data.py  (sha256 as in the 0400z MANIFEST; the sweep itself
 #   performs NO re-extraction - it loads data/cprime_data_q47.json and
 #   data/cprime_data_q53.json, the byte-exact published 0630z copies).
+
+# scripts/crt_k_structure.py (Addendum 2): self-contained, no imports
+# from other kit scripts and no data dependencies (pure arithmetic).
