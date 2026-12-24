@@ -26,6 +26,9 @@ rho anchor-swap (crossed/parallel), and the rho-transfer of the E matrix
   C5 (T3 rank-1 rectangle test), C6 (eps-xor), C8 (T3-UW:
   T3(a,P)T3(a,sP) = w_a w_{rho a} = chi(-1), the K3179 UW statement),
   C7 (disc law zero-set + chi level + gamma_q).
+- `scripts/check_xi_closed_form.py` — addendum: checks the xi(P) closed form
+  xi(P) = [(P+h) mod ncls < (d-P-h) mod ncls] against the xi table in
+  outputs/anchor_transfer.json (no geometry rebuild needed).
 - `outputs/anchor_transfer.json` — full verification output, q in
   {5,7,11,13,17,19,23}, ALL PASS (0 failures on every claim; totals in the
   notes §7; 435 rho-transfer entries).
@@ -45,8 +48,12 @@ research/experiments/oddq-cprime-core-0400z-20261224).
 
 - UNIF-HALFBIT: secant = K3176 SEC-CHAR (proved, 0800z kit); tangent C!=0
   proved here (algebra level, notes §1); tangent C=0 verified only.
-- ANCHOR-SWAP, T3-RANK1, EPS-XOR, disc-law chi level with gamma_q = -chi(-2):
+- ANCHOR-SWAP, T3-RANK1, disc-law chi level with gamma_q = -chi(-2):
   verified q <= 23, not proved.
+- EPS-XOR: derived from T1c with the closed form
+  xi(P) = [(P+h) mod ncls < (d-P-h) mod ncls] (notes section 6.1, QED;
+  addendum checker scripts/check_xi_closed_form.py, 51 pairs 0 mismatch);
+  the P-only property itself is also verified by the main verifier's C6.
 - T1c: derived (disc law + t-identities, 0830z session) + verified q <= 23.
 - RHO-TRANSFER: derived (elementary given UNIF-HALFBIT + ANCHOR-SWAP +
   T1c; notes §4), per-entry verified q <= 23.
