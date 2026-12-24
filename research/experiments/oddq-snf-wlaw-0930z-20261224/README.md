@@ -23,6 +23,11 @@
    `outputs/cprime_core_q61.json`・`outputs/extract_q61.log`
    (extract_q59.py 61 — 0830z キットの GF4Lite2 3-fix スタックを
    argv q=61 で再利用)。
+4. **det F kernel 構造 (追記・K3164)**: `scripts/detf_kernel.py` →
+   `outputs/detf_kernel.json`。q≡1 mod 4 の全 8 素数 (5..61) で
+   dim ker2 F = 1・核は全 1 ベクトル、v2(det F) = 1 (q≡5 mod 8) /
+   2 (q≡1 mod 8) ⟹ SNF(F) の 2-部は [2] / [4]、
+   det F の平方自由核は {2,3} のみ (m ∈ {1,3}・3 は q=37,61)。
 
 ## 実行方法
 
@@ -33,13 +38,16 @@
     python3 xlaw.py                     # outputs/xlaw.json
     python3 phi_toolkit.py              # outputs/phi_toolkit.json
     python3 lambda_probe.py             # outputs/lambda_probe.json (q<=19 模型)
+    python3 detf_kernel.py              # outputs/detf_kernel.json (追記)
     python3 scripts/extract_q59.py 61   # q=61 抽出 (0830z キット)
 
 snf_table.py・analyze_wlaw.py は抽出データ JSON
 (cprime_small/big/q37.json・ext_seq.json・cprime_data_q47/53/59/61.json)
 を outputs/ に要求する。xlaw.py は chars_small/big.json、
 phi_toolkit.py は cprime_small/big/q37.json、lambda_probe.py は
-模型構築 (oddq_norm_model_fast) を要求する。
+模型構築 (oddq_norm_model_fast) を要求する。detf_kernel.py は
+cprime_full (build_F)・cprime_shadow_kernel (gf2_kernel) と
+q≡1 mod 4 の全抽出データ JSON を要求する。
 
 ## 検証状態
 
@@ -48,5 +56,7 @@ phi_toolkit.py は cprime_small/big/q37.json、lambda_probe.py は
   全敗 (= +1 分岐確認)。S1/S1b/D1 は診断として失敗数を記録
   (負の結果)。λ 再構成 E は模型 E と全点一致 (q≤19)。
 - q=61: 抽出ログ・det E/det C/dim ker B/det F は notes §3。
+- det F kernel: 8/8 素数で dim ker2 F = 1 (全 1 ベクトル)・
+  v2 パターン・{2,3} 核。計算観察 (全称主張ではない) は notes §5。
 
 詳細は notes/notes-0930z.md。

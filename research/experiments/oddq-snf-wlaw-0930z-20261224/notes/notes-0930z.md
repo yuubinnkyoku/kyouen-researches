@@ -196,3 +196,37 @@ Results (h = 31, 3 does NOT divide h):
   via CHART-FORM.
 - CR3-K: test k=0 prediction at q=61 (3 does not divide h=31 -> dim ker B = 0,
   v2(det C) = 0 expected); next k>=1 test is q=71 (3 | h=36).
+
+## §5 det F kernel structure (addendum, same session)
+
+Run: `python3 scripts/detf_kernel.py` (uses the saved extraction data for all
+q = 1 mod 4 in range). Output: `outputs/detf_kernel.json`.
+
+F = E with the tangent diagonal zeroed. Computed observations, 8/8 primes
+q = 5, 13, 17, 29, 37, 41, 53, 61 (all q = 1 mod 4 with saved data):
+
+- **dim ker2 F = 1 for every q, and the kernel is spanned by the all-ones
+  vector 1**: every row of F has an even number of odd entries
+  (`ker2_F_is_all_ones: true` 8/8). Zeroing the tangent diagonal *creates*
+  this kernel: at primes with dim ker2 B(E) = 0 (e.g. q = 61) the all-ones
+  vector is NOT in ker2 E, so the row sums of E reduce mod 2 to the tangent
+  diagonal entries. Proof lead: a row-parity argument on the dl/w factor
+  structure of E entries.
+- **v2(det F_q) = 1 if q = 5 mod 8, = 2 if q = 1 mod 8** (8/8). Together with
+  dim ker2 F = 1 this pins the 2-part of SNF(F_q) to **[2]** (q = 5 mod 8)
+  resp. **[4]** (q = 1 mod 8): exactly one even invariant factor, of
+  2-valuation 1 resp. 2. Conjecture (only 2 data points, q = 17, 41, on the
+  q = 1 mod 8 side): the even invariant factor is 2 if chi(2) = -1 and 4 if
+  chi(2) = +1, i.e. v2(det F_q) = 1 + [chi(2) = +1].
+- **The squarefree kernel of det F is supported on {2, 3} only** (8/8):
+  det F_q = ±2^v · m · s² with m ∈ {1, 3}. Contrast: the det C kernels in
+  range are {1, 3, 5, 7} (q = 13: 3, q = 29: 5, q = 41: 5, q = 53: 7,
+  q = 61: 5). So F is arithmetically much "closer to a square" than C.
+- m = 3 exactly at q = 37, 61 so far. All of q = 13, 37, 61 have 3 | h, so
+  3 | h is necessary but NOT sufficient (q = 13 has m = 1) in current data.
+  No relation between the det F kernel and the det C kernel is apparent
+  (q = 13: detC kernel 3 / detF kernel 1; q = 37: 1 / 3; q = 61: 5 / 3).
+
+Status: computed observations on 8 primes; no universal claim. Next data
+point for the q = 1 mod 8 branch and the m = 3 branch: q = 73 (1 mod 8,
+3 | h = 36) — requires the q >= 71 memory route of §4.
