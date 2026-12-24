@@ -14311,10 +14311,50 @@
    ],
    "gate": "GQLOCAL/common_distribution_0_16_2_288_3_192",
    "ok": true
+  },
+  {
+   "detail": [
+    51840,
+    1152,
+    [
+     1,
+     12,
+     32
+    ]
+   ],
+   "gate": "TRIDIST/group51840_stab1152_orbits_1_12_32",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     12
+    ],
+    [
+     32
+    ],
+    3
+   ],
+   "gate": "TRIDIST/transitive_on_12_neighbours_and_32_distance2_rank3",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "a1": 3,
+     "a2": 9,
+     "b0": 12,
+     "b1": 8,
+     "c1": 1,
+     "c2": 3
+    }
+   ],
+   "gate": "TRIDIST/intersection_array_12_8_1_3_a1_3_a2_9",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 962,
+ "gates_total": 965,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17252,6 +17292,11 @@
    0,
    1
   ]
+ },
+ "tritangent_distance_transitive": {
+  "array": "{12,8;1,3}",
+  "rank": 3,
+  "stab": 1152
  },
  "tritangent_fixed_counts": {
   "n_planes": 45,

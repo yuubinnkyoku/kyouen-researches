@@ -742,3 +742,13 @@ trace モーメントの文献照合、twist/H¹。
   9-regular, 144 edges, 288 triangles, common dist {0:16,2:288,3:192}。
   K3131 の GQ 表記を GQ(4,2) に訂正。
 - 検証: **962 ゲート 0 失敗 / 639 テスト OK**; K3132 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 51 / 丸 424–426): tritangent graph は distance-transitive (rank 3)
+
+詳細: `research/log/2026-12-24-tritangent-distance-transitive.md`。
+
+- K3133: W(E6) 51840 を列挙、plane41 stabilizer 1152; orbits {1,12,32};
+  N=12, distance2=32 に推移的; rank3; intersection array {12,8;1,3}。
+- 検証: **965 ゲート 0 失敗 / 642 テスト OK**; K3133 validation エラー 0。

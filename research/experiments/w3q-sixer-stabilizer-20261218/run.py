@@ -9937,6 +9937,38 @@ def gate_gq_local_subconstituent():
     return {"local": "3K4", "distance2": "32,9-reg,144 edges,288 triangles"}
 
 
+def gate_tritangent_distance_transitive():
+    """The tritangent-plane graph is distance-transitive rank 3 (K3133)."""
+    import json
+    with open(os.path.join(OUT, "tritangent_distance_transitive.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("TRIDIST/group51840_stab1152_orbits_1_12_32",
+         all(ch.values()) and d["group_order"] == 51840
+         and d["stabilizer_order"] == 1152
+         and d["orbit_sizes_on_45"] == [1, 12, 32]
+         and ch["group_order_51840_stab_1152"]
+         and ch["orbits_on_45_sizes_1_12_32"],
+         [d["group_order"], d["stabilizer_order"],
+          d["orbit_sizes_on_45"]])
+    gate("TRIDIST/transitive_on_12_neighbours_and_32_distance2_rank3",
+         d["orbit_sizes_on_neighbours_12"] == [12]
+         and d["orbit_sizes_on_distance2_32"] == [32]
+         and d["rank"] == 3
+         and ch["stabilizer_transitive_on_12_neighbours"]
+         and ch["stabilizer_transitive_on_32_distance2"]
+         and ch["rank_3_distance_transitive"],
+         [d["orbit_sizes_on_neighbours_12"],
+          d["orbit_sizes_on_distance2_32"], d["rank"]])
+    gate("TRIDIST/intersection_array_12_8_1_3_a1_3_a2_9",
+         d["intersection_array"] == {"b0": 12, "b1": 8, "c1": 1,
+                                     "c2": 3, "a1": 3, "a2": 9}
+         and ch["intersection_array_12_8_1_3"],
+         [d["intersection_array"]])
+    return {"rank": 3, "stab": 1152, "array": "{12,8;1,3}"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10713,6 +10745,7 @@ def main():
     tritangent_plane_incidence_out = gate_tritangent_plane_incidence()
     tritangent_plane_graph_out = gate_tritangent_plane_graph()
     gq_local_subconstituent_out = gate_gq_local_subconstituent()
+    tritangent_distance_transitive_out = gate_tritangent_distance_transitive()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11036,6 +11069,7 @@ def main():
         "tritangent_plane_incidence": tritangent_plane_incidence_out,
         "tritangent_plane_graph": tritangent_plane_graph_out,
         "gq_local_subconstituent": gq_local_subconstituent_out,
+        "tritangent_distance_transitive": tritangent_distance_transitive_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -7054,6 +7054,36 @@ class GQLocalSubconstituentTests(unittest.TestCase):
                          {"0": 16, "2": 288, "3": 192})
 
 
+class TritangentDistanceTransitiveTests(unittest.TestCase):
+    """Tritangent-plane graph is distance-transitive rank 3 (K3133)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "tritangent_distance_transitive.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_orbits(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["group_order"], 51840)
+        self.assertEqual(d["stabilizer_order"], 1152)
+        self.assertEqual(d["orbit_sizes_on_45"], [1, 12, 32])
+        self.assertEqual(d["rank"], 3)
+
+    def test_transitive_layers(self):
+        d = self.d
+        self.assertEqual(d["orbit_sizes_on_neighbours_12"], [12])
+        self.assertEqual(d["orbit_sizes_on_distance2_32"], [32])
+        self.assertTrue(d["checks"]["rank_3_distance_transitive"])
+
+    def test_intersection_array(self):
+        self.assertEqual(self.d["intersection_array"],
+                         {"b0": 12, "b1": 8, "c1": 1, "c2": 3,
+                          "a1": 3, "a2": 9})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
