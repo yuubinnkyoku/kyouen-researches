@@ -2,7 +2,7 @@
 id: K3181
 title: "ANCHOR-TRANSFER バンドル (奇数qノルム模型・asym行): Y-アンカー統一半ビット公式（secant+tangent、tangent C≠0 は proved）・ρ-アンカースワップ Y_i^{ρa} = κ_i·τ_K·Y_{σ(i)}^a（σ ∈ {id,swap}、不変積 χ(κ₁κ₂) = −1、parallel 変種は q=17 で初出現）・RHO-TRANSFER E[ρa][P] = χ(−1)(−1)^{m+isB+flip}χ(κ₁(a))v̂_a(ê)u[P]^{ε₂}（E の ρ 行を行 a のチャート関数から再構成、導出+全件検証）・T3-RANK1（T3 = E[a][sP]·E[ρa][P] が rank-1、q≤23）と UW (K3179) への含意ルート・ディスク法則 γ_q = −χ(−2)・EPS-XOR。検証は7素数 q=5..23 全主張 0 失敗"
 kind: proposition
-status: proved (UNIF-HALFBIT tangent C≠0 = VIETA退化極限+TANSEC、secant = K3176) + derived (RHO-TRANSFER = UNIF-HALFBIT+ANCHOR-SWAP+T1c からの初等帰結、T1c = ディスク法則+t恒等式から導出、EPS-XOR閉形式 ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls] も T1c から初等導出) + computed (ANCHOR-SWAP・T3-RANK1・ディスク法則χレベル・γ_q閉形式の検証 q=5..23)
+status: proved (UNIF-HALFBIT tangent C≠0 = VIETA退化極限+TANSEC、secant = K3176; T1c = K3183 として全称証明閉鎖(1130z、PN+NEG の初等合成); EPS-XOR閉形式 ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls] も T1c から初等導出ゆえ proved; ディスク法則 γ_q = −χ(−2) は K3174 PN/PN-eps により proved——1100z 時点の「not proved」残課題は K3174 の見落としで、1130z に訂正) + derived (RHO-TRANSFER = UNIF-HALFBIT+ANCHOR-SWAP+T1c からの初等帰結; 残る未証明原料は ANCHOR-SWAP・tangent C=0 半ビット(K3182 に昇格ルート)・導出本体の書き下ろし) + computed (ANCHOR-SWAP・T3-RANK1の検証 q=5..23)
 topics: oddq, cprime, quadratic-character, involution, half-bit, anchor, chart, rank-one
 aliases: [UNIF-HALFBIT, ANCHOR-SWAP, RHO-TRANSFER, T3-RANK1, T3-UW, EPS-XOR, DISC-LAW-GAMMA, parallel-variant]
 relations:
@@ -11,7 +11,10 @@ relations:
     note: "secant 半ビット = SEC-CHAR（proved）。Y-アンカーは C≠0 行では Z₁,Z₂ と同一、C=0 行では kit の退化錨に A スケーリング（Y₁ = A·Nu, Y₂ = A·(λ²Nu−4Nv)）——C=0 secant で χ(A) のズレを吸収し全行統一"
   - type: derived_from
     target: K3174
-    note: "T1c（c_P(ρa) = ext_{sP}(a)+h mod ncls）は PN/t-恒等式+ディスク法則から導出済み。TRANSFER の ê 整列は T1c そのもの"
+    note: "ディスク法則 γ_q = −χ(−2) は PN/PN-eps により proved（定数 γ_q = −2/(ηδ²) = −2/Dg2²、τ_K = g2^h ⟹ τ_K² = η。1100z 残課題#2 の「not proved」は K3174 の見落としで 1130z に訂正）。T1c（c_P(ρa) = ext_{sP}(a)+h mod ncls）は PN+NEG から全称証明閉鎖（K3183）。TRANSFER の ê 整列は T1c そのもの"
+  - type: derived_from
+    target: K3183
+    note: "T1c の全称証明（1130z、K3174+K3177+K3099 の初等合成）。本バンドルの T1c と EPS-XOR 閉形式の status は K3183 により proved に昇格。RHO-TRANSFER の T1c 脚は proved になった"
   - type: related
     target: K3179
     note: "T3(a,P)·T3(a,sP) = w_a(P)w_{ρa}(P) = χ(−1)（検証）。T3-RANK1 + μ(sP) = χ(−1)μ(P) ⟹ UW が初等帰結なので、本バンドルは UW の証明ルートを「単一行チャートの組合せ論」に帰着させる。残る証明負担: ANCHOR-SWAP・T1c・チャート rank-1 恒等式"
@@ -34,6 +37,15 @@ artifacts:
   - path: research/experiments/oddq-anchor-transfer-1100z-20261224/notes/notes-1100z.md
     role: proof-notes
     note: "UNIF-HALFBIT tangent 証明（VIETA 退化極限 y₀ = ∓s/α）、TRANSFER 導出（随伴恒等式+extフリップ+χ(κ₂) = −χ(κ₁)）、γ_q = −χ(−2)、残課題"
+  - path: research/experiments/oddq-t1c-proof-1130z-20261224/notes/notes-1130z.md
+    role: proof-notes-addendum
+    note: "1130z: T1c 全称証明（§3、K3183 として分冊）、ディスク法則 status 訂正（§2/§5）、行不変量 T0、模型規約での値レベル全軌道横断検査"
+  - path: research/experiments/oddq-t1c-proof-1130z-20261224/scripts/verify_disc_exact.py
+    role: verifier-addendum
+    note: "ディスク法則の値レベル全軌道検査（asym+twin、q=5..23、0 失敗）+ T0 行不変量検査"
+  - path: research/experiments/oddq-t1c-proof-1130z-20261224/outputs/at_repro_q23.json
+    role: data-addendum
+    note: "本キット（vendored probe_t3proof.py 含む）の q=23 再現が出版済み anchor_transfer.json と byte-exact であることの証明書"
 date: 2026-12-24
 ---
 
@@ -64,9 +76,12 @@ Y_i^{ρa} = κ_i·τ_K·Y_{σ(i)}^a。crossed（swap）が多数派、
 不変積 κ₁κ₂ = (Y₁^{ρa}Y₂^{ρa})/(η·Y₁^aY₂^a) はラベリングに依存せず
 **χ(κ₁κ₂) = −1 が全行で成立**（両変種）。ρ 不動行は必ず crossed。
 
-### T1c（derived + verified）
+### T1c（proved; K3183）
 
-c_P(ρa) ≡ ext_{sP}(a) + h (mod ncls)（sec 型全 (a,P)、q≤23 で 0 失敗）。
+c_P(ρa) ≡ ext_{sP}(a) + h (mod ncls)。1130z に全称証明閉鎖
+（K3183: PN/PN-eps + NEG-class/NEG-row + MU + d-odd/h二分法の
+初等合成、証明は oddq-t1c-proof-1130z キット notes §3）。
+sec 型全 (a,P)、q≤23 で 0 失敗（C3 による検証は出版時のまま）。
 
 ### RHO-TRANSFER（derived; 主結果）
 
@@ -83,15 +98,22 @@ det(μx,y) = det(x,μ^q y)、ext フリップ χ(det Y₁) = −χ(det Y₂)、
 T3(a,P) := E[a][sP]·E[ρa][P] は rank-1（q≤23 長方形条件 0 失敗）。
 T3(a,P)·T3(a,sP) = w_a(P)·w_{ρa}(P) = χ(−1)（0 失敗）。
 T3-RANK1 + μ∘s = χ(−1)μ ⟹ UW (K3179) は初等帰結。
-TRANSFER により証明負担は (i) ANCHOR-SWAP、(ii) T1c、
+TRANSFER により証明負担は (i) ANCHOR-SWAP、(ii) T1c【proved 済: K3183】、
 (iii) 単一行チャート対積+u 因子の rank-1 分解、に分解。
 
-### ディスク法則 γ_q（computed + 部分導出）
+### ディスク法則 γ_q（proved; K3174 PN/PN-eps、1130z 訂正）
 
 Δ_c(a) = 0 ⟺ t_a + t(c) = 0、χ(Δ_c(a)) = γ_q·(−1)^c·χ(t_a+t(c))、
-**γ_q = −χ(−2)**（7素数全一致: 5,7,13,23 で +1、11,17,19 で −1）。
+**γ_q = −χ(−2)**（5,7,13,23 で +1、11,17,19 で −1）。
+**1130z 訂正**: 1100z では「verified のみ」と残課題#2 に置いていたが、
+これは K3174 Theorem PN（0540z 出版、1100z より前）の見落としで、
+定数込みの厳密恒等式（模型規約では Δ_c = −2η^c(t_a+t(c))/Dg2²、
+κ_q = −2/Dg2² = γ_q は τ_K = g2^h から厳密）として既に proved。
+1130z キットが値レベル・全軌道（asym+twin）の横断検査を追加
+（q=5..23、3276 検査 0 失敗）と、行不変量 T0
+（n²−4NuNv = m2、Lemma Z+正規化で proved）を記録。
 
-### EPS-XOR（derived from T1c + computed 検証）
+### EPS-XOR（proved; T1c (K3183) からの初等導出 + computed 検証）
 
 ε₁(a,sP) ⊕ ε₂(ρa,P) = ξ(P)（P のみの関数、q≤23 で 0 失敗）。
 **閉形式（addendum）**: ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls]

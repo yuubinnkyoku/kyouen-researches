@@ -65,3 +65,12 @@ min-root for q = 1 mod 4).
   T1c; notes §4), per-entry verified q <= 23.
 - T3-RANK1 + mu(sP) = chi(-1)mu(P) => UW (K3179): implication elementary,
   both ingredients verified (UW itself verified to q=61 in the 0930z kit).
+
+Addendum 3 (1130z, separate kit oddq-t1c-proof-1130z-20261224): the disc
+law listed below was already PROVED (K3174 Theorem PN / PN-eps, published
+0540z, before this kit) — the 'not proved' residual was a miss on our
+side; T1c is now PROVED (K3183, elementary composition of K3174+K3177+
+K3099) and the EPS-XOR closed form with it. Current statuses live in
+K3181/K3183; the claims-status list below is the original 1100z record.
+The q=23 reproduction of this kit (byte-exact, with the vendored
+probe_t3proof.py) is certified in the 1130z kit outputs/at_repro_q23.json.

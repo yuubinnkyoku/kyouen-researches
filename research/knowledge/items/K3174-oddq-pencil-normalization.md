@@ -43,6 +43,9 @@ relations:
 - type: related
   target: K3077
   note: "デッキ係数 (A,B,C)・Thm SZ。PN-deck により deck → t(ℓ) が完全に明示化(s = √(A²+BC) は K3077/K3111 で存在)"
+- type: related
+  target: K3183
+  note: "PN/PN-eps を主原料とする T1c 転移定理(c_P(ρa) = ext_{sP}(a)+h mod ncls、K3177 NEG との初等合成)が 1130z に全称証明閉鎖。1130z キット(oddq-t1c-proof-1130z)は本項目の追加証拠として、模型 kdet チャート規約での値レベル・全軌道(asym+twin)横断検査(q=5..23、verify_pn.py B4 とは別実装・別チャート、恒等式 Δ_c = −2η^c(t_a+t(c))/Dg2²、定数一致 γ_q = −2/(ηδ²) = −2/Dg2² は τ_K = g2^h ⟹ τ_K² = η で厳密)と、行不変量 T0(n²−4NuNv = m2、Lemma Z「n²−4NN = m²」+キット正規化、PN の行レベルの影として新規明示・全非スプレッド線で検査 0 失敗)を記録"
 artifacts:
   - path: research/experiments/oddq-pencil-normalization-0540z-20261224/scripts/verify_pn.py
     role: verifier
@@ -56,6 +59,9 @@ artifacts:
   - path: research/experiments/oddq-pencil-normalization-0540z-20261224/notes/notes-0540z.md
     role: proof-note
     note: "§1 Lemma TP/(TP')、§2 Theorem PN と §2a 規約注記、§3 系(PN-eps/TDF/recon/deck)、§4 U1 リード、§5 検証"
+  - path: research/experiments/oddq-t1c-proof-1130z-20261224/scripts/verify_disc_exact.py
+    role: verifier-addendum
+    note: "1130z 追加証拠: 模型規約での値レベル全軌道検査(asym+twin、q=5..23 ALL PASS 0 失敗、exact 3276 検査)+行不変量 T0 検査+κ_q = −2/Dg2² 閉形式・χ(Dg2²) = −1。verify_pn.py とは別実装・別チャート(kdet)による相互確認"
 date: 2026-12-24
 ---
 

@@ -1,0 +1,13 @@
+# Dependencies (NOT duplicated in this kit; copy byte-exact from the
+# referenced kit scripts/ directories):
+#
+# needed by verify_disc_exact.py (imports):
+#   oddq_norm_model.py, oddq_norm_model_fast.py, oddq_census_q19.py
+#     from research/experiments/oddq-cprime-core-0400z-20261224/scripts/
+#   probe_t3proof.py (chi only)
+#     from research/experiments/oddq-anchor-transfer-1100z-20261224/scripts/
+#     (vendored there in the 1130z addendum 2; the original 1030z-session
+#     file was never published. This kit's at_repro_q23.json is the
+#     q=23 reproducibility certificate of that vendored copy.)
+# (sha256 values as published in the cprime-core / anchor-transfer kit
+# MANIFESTs)
