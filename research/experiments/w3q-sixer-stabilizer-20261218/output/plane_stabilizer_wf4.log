@@ -1,0 +1,8 @@
+H,K,image 1152 192 6
+H orders {1: 1, 2: 139, 3: 80, 4: 228, 6: 464, 8: 144, 12: 96}
+WF4 orders {1: 1, 2: 139, 3: 80, 4: 228, 6: 464, 8: 144, 12: 96}
+K orders {1: 1, 2: 43, 3: 32, 4: 84, 6: 32}
+WD4 orders {1: 1, 2: 43, 3: 32, 4: 84, 6: 32}
+classes H/WF4 25 25 K/WD4 13 13
+center 2 2
+checks: {'H_order_1152_K_192_image_S3_order6': True, 'H_orbits_on27_3_24': True, 'K_orbits_on27_8_8_8_1_1_1': True, 'H_order_distribution_equals_WF4': True, 'K_order_distribution_equals_WD4': True, 'H_classes_25_eq_WF4_classes_25': True, 'K_classes_eq_WD4_classes_and_sizes': True, 'center_orders_2_both_H_WF4': True}

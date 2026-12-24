@@ -752,3 +752,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3137: W(E6) 51840 を列挙、plane41 stabilizer 1152; orbits {1,12,32};
   N=12, distance2=32 に推移的; rank3; intersection array {12,8;1,3}。
 - 検証: **965 ゲート 0 失敗 / 642 テスト OK**; K3137 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 52 / 丸 426–428): plane41 stabilizer H≅W(F4), K≅W(D4)
+
+詳細: `research/log/2026-12-24-plane-stabilizer-wf4.md`。
+
+- K3138: H order1152, K order192, image S3 order6; H orbits [24,3], K [8,8,8,1,1,1];
+  H order dist = W(F4), K dist = W(D4); classes H25/WF4 25, K13/WD4 13; center2。
+- 検証: **968 ゲート 0 失敗 / 645 テスト OK**; K3138 validation エラー 0。

@@ -14351,10 +14351,55 @@
    ],
    "gate": "TRIDIST/intersection_array_12_8_1_3_a1_3_a2_9",
    "ok": true
+  },
+  {
+   "detail": [
+    1152,
+    192,
+    6,
+    [
+     24,
+     3
+    ]
+   ],
+   "gate": "WF4STAB/H1152_K192_imageS3_order6_orbits_3_24",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "1": 1,
+     "2": 139,
+     "3": 80,
+     "4": 228,
+     "6": 464,
+     "8": 144,
+     "12": 96
+    },
+    {
+     "1": 1,
+     "2": 43,
+     "3": 32,
+     "4": 84,
+     "6": 32
+    }
+   ],
+   "gate": "WF4STAB/order_distributions_H_eq_WF4_K_eq_WD4",
+   "ok": true
+  },
+  {
+   "detail": [
+    25,
+    13,
+    2,
+    2
+   ],
+   "gate": "WF4STAB/classes_H25_K13_centers2",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 965,
+ "gates_total": 968,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -16641,6 +16686,22 @@
    1,
    1,
    37
+  ]
+ },
+ "plane_stabilizer_wf4": {
+  "H": "W(F4) (1152)",
+  "H_orbits": [
+   3,
+   24
+  ],
+  "K": "W(D4) (192)",
+  "K_orbits": [
+   8,
+   8,
+   8,
+   1,
+   1,
+   1
   ]
  },
  "q11_eighth_sample": {

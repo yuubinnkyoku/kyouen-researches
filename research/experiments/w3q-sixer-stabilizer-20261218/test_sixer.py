@@ -7084,6 +7084,45 @@ class TritangentDistanceTransitiveTests(unittest.TestCase):
                           "a1": 3, "a2": 9})
 
 
+class PlaneStabilizerWF4Tests(unittest.TestCase):
+    """Plane41 stabilizer H is W(F4), kernel K is W(D4) (K3138)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "plane_stabilizer_wf4.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_orders_and_orbits(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual((d["H_order"], d["K_order"], d["image_order"]),
+                         (1152, 192, 6))
+        self.assertEqual(d["H_orbits_on_27_lines"], [24, 3])
+        self.assertEqual(sorted(len(o) for o in d["K_orbits_on_27_lines"]),
+                         [1, 1, 1, 8, 8, 8])
+
+    def test_order_distributions(self):
+        d = self.d
+        self.assertEqual(d["H_order_distribution"],
+                         {"1": 1, "2": 139, "3": 80, "4": 228,
+                          "6": 464, "8": 144, "12": 96})
+        self.assertEqual(d["K_order_distribution"],
+                         {"1": 1, "2": 43, "3": 32, "4": 84, "6": 32})
+        self.assertEqual(d["H_order_distribution"],
+                         d["WF4_order_distribution"])
+        self.assertEqual(d["K_order_distribution"],
+                         d["WD4_order_distribution"])
+
+    def test_classes_center(self):
+        d = self.d
+        self.assertEqual(d["H_classes"], 25)
+        self.assertEqual(d["WF4_classes"], 25)
+        self.assertEqual(d["K_classes"], 13)
+        self.assertEqual(d["center_H_order"], 2)
+        self.assertEqual(d["center_WF4_order"], 2)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -9969,6 +9969,52 @@ def gate_tritangent_distance_transitive():
     return {"rank": 3, "stab": 1152, "array": "{12,8;1,3}"}
 
 
+def gate_plane_stabilizer_wf4():
+    """Plane41 stabilizer H is W(F4), line kernel K is W(D4) (K3138)."""
+    import json
+    with open(os.path.join(OUT, "plane_stabilizer_wf4.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("WF4STAB/H1152_K192_imageS3_order6_orbits_3_24",
+         all(ch.values()) and d["H_order"] == 1152 and d["K_order"] == 192
+         and d["image_order"] == 6
+         and d["H_orbits_on_27_lines"] == [24, 3]
+         and d["K_orbits_on_27_lines"] == [
+             [0, 4, 11, 12, 17, 19, 21, 25],
+             [1, 5, 7, 8, 16, 18, 22, 26],
+             [2, 3, 6, 10, 13, 20, 23, 24], [9], [14], [15]]
+         and ch["H_order_1152_K_192_image_S3_order6"]
+         and ch["H_orbits_on27_3_24"]
+         and ch["K_orbits_on27_8_8_8_1_1_1"],
+         [d["H_order"], d["K_order"], d["image_order"],
+          d["H_orbits_on_27_lines"]])
+    hord = {int(k): v for k, v in d["H_order_distribution"].items()}
+    kord = {int(k): v for k, v in d["K_order_distribution"].items()}
+    wf4 = {int(k): v for k, v in d["WF4_order_distribution"].items()}
+    wd4 = {int(k): v for k, v in d["WD4_order_distribution"].items()}
+    exp_h = {1: 1, 2: 139, 3: 80, 4: 228, 6: 464, 8: 144, 12: 96}
+    exp_k = {1: 1, 2: 43, 3: 32, 4: 84, 6: 32}
+    gate("WF4STAB/order_distributions_H_eq_WF4_K_eq_WD4",
+         hord == wf4 == exp_h and kord == wd4 == exp_k
+         and ch["H_order_distribution_equals_WF4"]
+         and ch["K_order_distribution_equals_WD4"],
+         [hord, kord])
+    gate("WF4STAB/classes_H25_K13_centers2",
+         d["H_classes"] == 25 and d["WF4_classes"] == 25
+         and d["K_classes"] == 13 and d["WD4_classes"] == 13
+         and d["H_class_sizes"] == d["WF4_class_sizes"]
+         and d["K_class_sizes"] == d["WD4_class_sizes"]
+         and d["center_H_order"] == 2 and d["center_WF4_order"] == 2
+         and ch["H_classes_25_eq_WF4_classes_25"]
+         and ch["K_classes_eq_WD4_classes_and_sizes"]
+         and ch["center_orders_2_both_H_WF4"],
+         [d["H_classes"], d["K_classes"],
+          d["center_H_order"], d["center_WF4_order"]])
+    return {"H": "W(F4) (1152)", "K": "W(D4) (192)",
+            "H_orbits": [3, 24], "K_orbits": [8, 8, 8, 1, 1, 1]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10746,6 +10792,7 @@ def main():
     tritangent_plane_graph_out = gate_tritangent_plane_graph()
     gq_local_subconstituent_out = gate_gq_local_subconstituent()
     tritangent_distance_transitive_out = gate_tritangent_distance_transitive()
+    plane_stabilizer_wf4_out = gate_plane_stabilizer_wf4()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11070,6 +11117,7 @@ def main():
         "tritangent_plane_graph": tritangent_plane_graph_out,
         "gq_local_subconstituent": gq_local_subconstituent_out,
         "tritangent_distance_transitive": tritangent_distance_transitive_out,
+        "plane_stabilizer_wf4": plane_stabilizer_wf4_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

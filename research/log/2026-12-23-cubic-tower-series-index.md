@@ -718,3 +718,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `TRIDIST/*` (3) → **965 ゲート 0 失敗 / 642 テスト OK**。
 詳細ログ `2026-12-24-tritangent-distance-transitive.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 52 / 426–428): plane41 stabilizer H≅W(F4), K≅W(D4)
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3138](../knowledge/items/K3138-plane-stabilizer-wf4-kernel-wd4.md) | computation | computed | **H≅W(F4) (1152), K≅W(D4) (192)**: order distributions, classes25/13, centers2; H orbits [24,3], K [8,8,8,1,1,1] |
+
+新ゲート `WF4STAB/*` (3) → **968 ゲート 0 失敗 / 645 テスト OK**。
+詳細ログ `2026-12-24-plane-stabilizer-wf4.md`。
