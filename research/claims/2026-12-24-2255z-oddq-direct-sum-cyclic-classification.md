@@ -1,6 +1,6 @@
 # Claim: 2026-12-24 2255z — 直和の cyclic 分類定理 (E_{n1}⊕…⊕E_{nj} が cyclic 同値 ⟺ 全ブロック同サイズ) proved + 異サイズ 4 例・同サイズ 2 例の computed 完全検証 (K3224)
 
-## Status: OPEN
+## Status: CLOSE (2026-12-24 fetch-back 検証済み: 出版 9 ファイルすべて remote main と byte-exact 一致・commit 77053ae8)
 
 ## セッション
 
