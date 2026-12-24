@@ -905,3 +905,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3158: 各 group p→同じ plane p の3 lines に写す distance2≅Schläfli−9K3 の
   graph isomorphism がちょうど3個 (backtracking); 3個とも bijection/edge iso/group。
 - 検証: **1010 ゲート 0 失敗 / 687 テスト OK**; K3158 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 67 / 丸 456–458): 3 iso は order3 W(E6) 要素 (C11) の torsor
+
+詳細: `research/log/2026-12-25-srg40-torsor-order3-c11.md`。
+
+- K3159: pair 合成 s=iso_j∘iso_i^{-1} は order3; {s,s²}; s line 3⁹=O planes,
+  9 planes 固定, 45 planes 9fixed+12×3; s∈W(E6), class C11。
+- 検証: **1013 ゲート 0 失敗 / 690 テスト OK**; K3159 validation エラー 0。

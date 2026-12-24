@@ -2849,3 +2849,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: 3 iso の関係/全 iso 数, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 67 / 456–458): 3 iso は order3 W(E6) 要素 (C11) の torsor
+
+詳細ログ: `research/log/2026-12-25-srg40-torsor-order3-c11.md`。
+
+- K3159: pair 合成 s=iso_j∘iso_i^{-1} は order3; {s,s²}; s line 3⁹=O planes,
+  9 planes 固定, 45 planes 9fixed+12×3; s∈W(E6), class C11。
+- 新ゲート GQ40TORSOR/* 3 → **1013 ゲート / 690 テスト** (0 failed, OK)。
+- 残り: s の共役位置/幾何的意味, 全 iso 数, 11 incidence maps 部分代数,
+  e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
+  torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

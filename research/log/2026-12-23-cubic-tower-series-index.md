@@ -883,3 +883,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40CANON/*` (3) → **1010 ゲート 0 失敗 / 687 テスト OK**。
 詳細ログ `2026-12-25-srg40-canonical-isomorphism.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 67 / 456–458): 3 iso は order3 W(E6) 要素 (C11) の torsor
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3159](../knowledge/items/K3159-srg40-canonical-isos-torsor-order3-c11.md) | computation | computed | **torsor under C11**: pair 合成 s order3, {s,s²}; s line 3⁹=O planes; fixes O's9 planes; 45 planes 9fixed+12×3; class C11 |
+
+新ゲート `GQ40TORSOR/*` (3) → **1013 ゲート 0 失敗 / 690 テスト OK**。
+詳細ログ `2026-12-25-srg40-torsor-order3-c11.md`。

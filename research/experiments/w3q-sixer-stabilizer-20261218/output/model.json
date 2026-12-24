@@ -15053,10 +15053,71 @@
    ],
    "gate": "GQ40CANON/nine_groups_nine_planes",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     3,
+     3,
+     3
+    ]
+   ],
+   "gate": "GQ40TORSOR/pair_compositions_order3_and_set_s_s2",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    9
+   ],
+   "gate": "GQ40TORSOR/s_line_cycles_9x3_equal_O_plane_triangles_fixes_O",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    [
+     "C11"
+    ]
+   ],
+   "gate": "GQ40TORSOR/s_in_W_class_C11_plane_cycles_9fixed_12x3",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1010,
+ "gates_total": 1013,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17360,6 +17421,11 @@
    "C13",
    "C14"
   ]
+ },
+ "ovoid40_canonical_iso_torsor": {
+  "class": "C11",
+  "s_order": 3,
+  "torsor": 3
  },
  "ovoid40_canonical_isomorphism": {
   "all_bijective": true,

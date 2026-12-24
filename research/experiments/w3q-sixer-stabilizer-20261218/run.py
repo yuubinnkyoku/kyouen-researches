@@ -10526,6 +10526,35 @@ def gate_ovoid40_canonical_isomorphism():
     return {"group_preserving_isos": 3, "all_bijective": True}
 
 
+def gate_ovoid40_canonical_iso_torsor():
+    """The 3 group-preserving isos are a torsor under order-3 C11 (K3159)."""
+    import json
+    with open(os.path.join(OUT, "ovoid40_canonical_iso_torsor.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ40TORSOR/pair_compositions_order3_and_set_s_s2",
+         all(ch.values()) and d["pair_orders"] == [3, 3, 3]
+         and ch["all_pairwise_compositions_same_order3"]
+         and ch["pair_compositions_are_s_and_s2"],
+         [d["pair_orders"]])
+    gate("GQ40TORSOR/s_line_cycles_9x3_equal_O_plane_triangles_fixes_O",
+         d["line_cycle_type"] == [3] * 9
+         and d["fixed_plane_count"] == 9
+         and d["fixed_planes_equal_O_planes"]
+         and ch["line_cycles_9_3cycles"]
+         and ch["line_cycles_equal_9_plane_triangles_of_O"]
+         and ch["s_fixes_all_9_planes_of_O"],
+         [d["line_cycle_type"], d["fixed_plane_count"]])
+    gate("GQ40TORSOR/s_in_W_class_C11_plane_cycles_9fixed_12x3",
+         d["plane_cycle_type"] == [1] * 9 + [3] * 12
+         and d["class_matches"] == ["C11"]
+         and ch["s_in_W_E6"] and ch["plane_cycle_type_meaning_12_threes_9_ones"]
+         and ch["class_C11"],
+         [d["plane_cycle_type"], d["class_matches"]])
+    return {"s_order": 3, "class": "C11", "torsor": 3}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11318,6 +11347,7 @@ def main():
     ovoid40_subconstituents_out = gate_ovoid40_subconstituents()
     ovoid40_distance2_schlafli_out = gate_ovoid40_distance2_schlafli()
     ovoid40_canonical_isomorphism_out = gate_ovoid40_canonical_isomorphism()
+    ovoid40_canonical_iso_torsor_out = gate_ovoid40_canonical_iso_torsor()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11657,6 +11687,7 @@ def main():
         "ovoid40_subconstituents": ovoid40_subconstituents_out,
         "ovoid40_distance2_schlafli": ovoid40_distance2_schlafli_out,
         "ovoid40_canonical_isomorphism": ovoid40_canonical_isomorphism_out,
+        "ovoid40_canonical_iso_torsor": ovoid40_canonical_iso_torsor_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

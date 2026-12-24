@@ -7560,6 +7560,34 @@ class Ovoid40CanonicalIsomorphismTests(unittest.TestCase):
         self.assertTrue(all(len(v) == 3 for v in d["plane_lines"].values()))
 
 
+class Ovoid40TorsorTests(unittest.TestCase):
+    """The 3 group-preserving isos are a torsor under order-3 C11 (K3159)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid40_canonical_iso_torsor.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_pair_orders(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["pair_orders"], [3, 3, 3])
+
+    def test_line_cycles_and_O_planes(self):
+        d = self.d
+        self.assertEqual(d["line_cycle_type"], [3] * 9)
+        self.assertEqual(d["fixed_plane_count"], 9)
+        self.assertTrue(d["fixed_planes_equal_O_planes"])
+
+    def test_class_C11(self):
+        d = self.d
+        self.assertEqual(d["plane_cycle_type"], [1] * 9 + [3] * 12)
+        self.assertEqual(d["class_matches"], ["C11"])
+        self.assertTrue(d["checks"]["s_in_W_E6"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
