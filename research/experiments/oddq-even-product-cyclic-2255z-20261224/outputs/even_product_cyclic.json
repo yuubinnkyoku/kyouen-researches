@@ -1,0 +1,140 @@
+{
+ "theorem": "E_m x E_n with gcd(m,n)=1 is cyclic-equivalent for ANY parity (CRT diagonal shift is an N-cycle preserving the code). Odd-odd: K3222 defining set. Even N: repeated-root cyclic; generator computed directly.",
+ "E2xE2": {
+  "case": "E2xE2",
+  "N": 4,
+  "n_words": 2,
+  "dim": 1,
+  "dim_pred": 1,
+  "image_equals_prediction": true,
+  "shift_invariant": true,
+  "generator_hex": "0xf",
+  "generator_degree": 3,
+  "generator_matches_prediction": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true
+ },
+ "E2xE3": {
+  "case": "E2xE3",
+  "N": 6,
+  "n_words": 8,
+  "dim": 3,
+  "dim_pred": 3,
+  "image_equals_prediction": true,
+  "shift_invariant": true,
+  "generator_hex": "0x9",
+  "generator_degree": 3,
+  "generator_matches_prediction": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true
+ },
+ "E2xE4": {
+  "case": "E2xE4",
+  "N": 8,
+  "n_words": 8,
+  "dim": 3,
+  "dim_pred": 3,
+  "image_equals_prediction": true,
+  "shift_invariant": true,
+  "generator_hex": "0x33",
+  "generator_degree": 5,
+  "generator_matches_prediction": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true
+ },
+ "E2xE5": {
+  "case": "E2xE5",
+  "N": 10,
+  "n_words": 32,
+  "dim": 5,
+  "dim_pred": 5,
+  "image_equals_prediction": true,
+  "shift_invariant": true,
+  "generator_hex": "0x21",
+  "generator_degree": 5,
+  "generator_matches_prediction": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true
+ },
+ "E2xE6": {
+  "case": "E2xE6",
+  "N": 12,
+  "n_words": 32,
+  "dim": 5,
+  "dim_pred": 5,
+  "image_equals_prediction": true,
+  "shift_invariant": true,
+  "generator_hex": "0xc3",
+  "generator_degree": 7,
+  "generator_matches_prediction": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true
+ },
+ "E2xE7": {
+  "case": "E2xE7",
+  "N": 14,
+  "n_words": 128,
+  "dim": 7,
+  "dim_pred": 7,
+  "image_equals_prediction": true,
+  "shift_invariant": true,
+  "generator_hex": "0x81",
+  "generator_degree": 7,
+  "generator_matches_prediction": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true
+ },
+ "E4xE3": {
+  "case": "E4xE3",
+  "N": 12,
+  "dim": 5,
+  "n_words": 32,
+  "injective": true,
+  "shift_invariant": true,
+  "generator_hex": "0xbd",
+  "generator_degree": 7,
+  "degree_matches_N_minus_dim": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true,
+  "g_factor_multiplicities": {
+   "x+1": 1,
+   "x2+x+1": 3
+  }
+ },
+ "E4xE5": {
+  "case": "E4xE5",
+  "N": 20,
+  "dim": 7,
+  "n_words": 128,
+  "injective": true,
+  "shift_invariant": true,
+  "generator_hex": "0x2bf5",
+  "generator_degree": 13,
+  "degree_matches_N_minus_dim": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true,
+  "g_factor_multiplicities": {
+   "x+1": 1,
+   "x4+x3+x2+x+1": 3
+  }
+ },
+ "E6xE5": {
+  "case": "E6xE5",
+  "N": 30,
+  "dim": 9,
+  "n_words": 512,
+  "injective": true,
+  "shift_invariant": true,
+  "generator_hex": "0x29ede5",
+  "generator_degree": 21,
+  "degree_matches_N_minus_dim": true,
+  "all_words_multiples_of_g": true,
+  "g_divides_xNp1": true,
+  "g_factor_multiplicities": {
+   "x+1": 1,
+   "x2+x+1": 0,
+   "x4+x3+x2+x+1": 1
+  }
+ },
+ "all_ok": true
+}
