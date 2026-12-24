@@ -1,0 +1,34 @@
+{
+ "q": 11,
+ "h": 6,
+ "core_order": 5,
+ "CR1_normalization": true,
+ "detE": "128",
+ "detC": "-4",
+ "CR2_det_ratio_2pow": true,
+ "v2_detC": 2,
+ "dim_ker_B": 2,
+ "CR3_dimker_eq_v2detC": true,
+ "CR4_odd_parts_match": true,
+ "odd_detC": 1,
+ "factorization_detC": {
+  "2": 2
+ },
+ "corank_mod_p": {},
+ "ker_supports_P": [
+  [
+   0,
+   1,
+   6,
+   7
+  ],
+  [
+   0,
+   2,
+   6,
+   8
+  ]
+ ],
+ "extract_time_s": 0.2,
+ "peak_rss_mb": 13
+}
