@@ -55,3 +55,22 @@
 - Epistemic state: 8 batteries, 276 done keys measured (275 LOSS(2),
   1 INDET-at-30M); 11x11 empty board **UNKNOWN** (unchanged); verdicts
   NOT consumed; all rows adoption-pending scratch; WIN child 0.
+
+## Addendum (21:05Z): 9498 ck22+ck23 keys audited 4/4 PASS
+
+- 2025z session published 9498 ck22 (316446, 87514) and ck23 (307069,
+  296838) at 20:49:17Z / 20:54:34Z. All 4 keys' 5-file raws fetched from
+  main and blob-sha verified; all invariants PASS (gate pp1-pp4
+  node-exact, third A/B pair-identical clean, legal/lo/hi consistent,
+  slice LEGAL and KEY_DONE match). All LOSS(2) @15M first cold-start.
+  Values cross-checked against the ck22/ck23 commit messages: 307069
+  gate 4,198,177 / third 4,874,009 / legal 106; 296838 gate 4,032,011 /
+  third 4,647,967 / legal 110. 316446: gate 4,491,351 / third 5,199,437 /
+  legal 95. 87514: gate 3,618,776 / third 4,161,380 / legal 112.
+- Cumulative audited: 280 done keys, 0 FAIL (279 LOSS(2), 1 INDET-at-30M).
+- Tooling note: open_url stripped one trailing newline from
+  legal-296838.txt (108 bytes on main, 107 fetched); the +\n variant
+  matched the listing blob sha. When a blob sha mismatches by exactly
+  one byte, retry with content+\n before declaring unverified.
+- 9498 battery remains in progress by the 2025z session (36/62 done at
+  audit time); later keys are not covered here.

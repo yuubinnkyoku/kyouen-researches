@@ -34,3 +34,10 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - audit-results.json: per-key compact records (gate/third node counts,
   cap, result, legal, flags) per kit, plus method and findings.
 - Log entry: research/log/2026-12-24-n11-cross-battery-raw-audit-2030z.md
+
+## Addendum (21:05Z)
+
+- 9498 ck22+ck23 keys (316446, 87514, 307069, 296838) audited 4/4 PASS
+  (all LOSS(2) @15M). Cumulative: 280 done keys, 0 FAIL.
+- audit-results.json updated: 9498 kit now carries 36 audited keys with
+  per-key addendum flags.

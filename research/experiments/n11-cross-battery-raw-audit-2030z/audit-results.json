@@ -4,8 +4,8 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 276,
-  "resolvedLoss2": 275,
+  "doneKeysAudited": 280,
+  "resolvedLoss2": 279,
   "indetAt30M": 1,
   "fail": 0,
   "k18calKitsPass": 8,
@@ -18,7 +18,9 @@
   "274316 measured in both 9498 and 12255 with identical values (gate 6420032, third 7514023, legal 108, doneTs 16:30:10Z); all 5 git blob sha1 identical across both kits (confirmed 2030z session).",
   "Identical node-count pairs inside 12146: 377456/413183 (2220749/2504049) and 399488/408933 (1771432/1992963); different keys, different legal counts, both independently verified. Recorded as observation.",
   "legal-*.txt 7th field is the legal-probe status (constant 2), not the search verdict; audit invariant corrected accordingly.",
-  "Slice logs absent at audit time: 6126: 185847, 218829; 9496: 199231; 12255: 168564, 343776."
+  "Slice logs absent at audit time: 6126: 185847, 218829; 9496: 199231; 12255: 168564, 343776.",
+  "Addendum (21:05Z): 9498 ck22+ck23 keys 316446/87514/307069/296838 audited 4/4 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, slice KEY_DONE==done marker, values match the ck22/ck23 commit messages). 9498 cumulative audited: 36/36.",
+  "Tooling: open_url can strip a single trailing newline from fetched raw content (observed on legal-296838.txt, 108 bytes on main vs 107 fetched); when blob sha mismatches by exactly 1 byte, retry verification with content+\\n before treating the file as unverifiable."
  ],
  "kits": {
   "n11-6126-battery-0057z-20261223": {
@@ -687,8 +689,9 @@
    ]
   },
   "n11-9498-battery-1400z-20261223": {
-   "done": 32,
-   "pass": 32,
+   "done": 36,
+   "pass": 36,
+   "note": "32 keys audited in the initial 2030z pass; 4 ck22/ck23 keys (316446/87514/307069/296838) audited in the 21:05Z addendum, all PASS",
    "keys": [
     {
      "k": "137762",
@@ -1009,6 +1012,46 @@
      "ta": 15000000,
      "l": 104,
      "f": ""
+    },
+    {
+     "k": "316446",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4491351,
+     "tn": 5199437,
+     "ta": 15000000,
+     "l": 95,
+     "f": "ck22-addendum"
+    },
+    {
+     "k": "87514",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3618776,
+     "tn": 4161380,
+     "ta": 15000000,
+     "l": 112,
+     "f": "ck22-addendum"
+    },
+    {
+     "k": "307069",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4198177,
+     "tn": 4874009,
+     "ta": 15000000,
+     "l": 106,
+     "f": "ck23-addendum"
+    },
+    {
+     "k": "296838",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4032011,
+     "tn": 4647967,
+     "ta": 15000000,
+     "l": 110,
+     "f": "ck23-addendum"
     }
    ]
   },
