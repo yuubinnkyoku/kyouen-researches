@@ -1,0 +1,11 @@
+lines27 image {'1': 1, '3': 1, '11': 1} ker {} coker {} dims 27 0 0
+ds36 image {'1': 1, '11': 1} ker {'8': 1} coker {'3': 1} dims 21 15 6
+tri45 image {'1': 1, '11': 1} ker {'13': 1} coker {'3': 1} dims 21 24 6
+sixers72 image {'1': 1, '3': 1, '11': 1} ker {'8': 1, '15': 1} coker {} dims 27 45 0
+int135 image {'1': 1, '3': 1, '11': 1} ker {'11': 1, '13': 1, '20': 1} coker {} dims 27 108 0
+skew216 image {'1': 1, '3': 1, '11': 1} ker {'17': 1, '11': 1, '8': 1, '20': 1, '15': 1} coker {} dims 27 189 0
+pairs351 image {'1': 1, '3': 1, '11': 1} ker {'17': 1, '11': 3, '8': 1, '13': 1, '1': 1, '3': 1, '20': 2, '15': 1} coker {} dims 27 324 0
+flags135 image {'1': 1, '3': 1, '11': 1} ker {'11': 1, '13': 1, '20': 1} coker {} dims 27 108 0
+sixerline432 image {'1': 1, '3': 1, '11': 1} ker {'17': 1, '6': 1, '11': 2, '8': 1, '3': 1, '20': 2, '15': 2, '23': 1} coker {} dims 27 405 0
+dsline432 image {'1': 1, '3': 1, '11': 1} ker {'17': 1, '6': 1, '11': 2, '8': 1, '3': 1, '20': 2, '15': 2, '23': 1} coker {} dims 27 405 0
+checks: {'all_rank_kernel_dims': True, 'ds36_kernel_chi15_row8_coker_chi6_row3': True, 'tri45_kernel_chi24_row13_coker_chi6_row3': True, 'sixers72_kernel_row8_row15': True, 'int135_ker_row11_row13_row20': True, 'skew216_ker_row8_11_15_17_20': True, 'pairs351_ker_mult': True, 'flags_same_as_int135': True, 'sixerline_dsline_same_kernel': True}

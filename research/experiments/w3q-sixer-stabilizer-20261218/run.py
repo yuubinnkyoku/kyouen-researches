@@ -10131,6 +10131,57 @@ def gate_incidence_atlas():
             "int/skew/pairs": "rank27, Z/2", "flags_lines": "unimodular"}
 
 
+def gate_incidence_kernel_modules():
+    """W(E6)-module structure of incidence kernels/cokernels (K3144)."""
+    import json
+    with open(os.path.join(OUT, "incidence_kernel_modules.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    s = d["sets"]
+    line_image = {"1": 1, "3": 1, "11": 1}
+    gate("KERMOD/image_coker_rule_all10",
+         all(ch.values())
+         and s["ds36"]["image"] == {"1": 1, "11": 1}
+         and s["ds36"]["coker_Q"] == {"3": 1}
+         and s["tri45"]["image"] == {"1": 1, "11": 1}
+         and s["tri45"]["coker_Q"] == {"3": 1}
+         and all(s[n]["image"] == line_image and s[n]["coker_Q"] == {}
+                 for n in ("lines27", "sixers72", "int135", "skew216",
+                           "pairs351", "flags135", "sixerline432",
+                           "dsline432")),
+         [s["ds36"]["image"], s["ds36"]["coker_Q"],
+          s["tri45"]["coker_Q"]])
+    gate("KERMOD/kernels_ds36_tri45_sixers72_int135",
+         s["ds36"]["kernel"] == {"8": 1}
+         and s["tri45"]["kernel"] == {"13": 1}
+         and s["sixers72"]["kernel"] == {"8": 1, "15": 1}
+         and s["int135"]["kernel"] == {"11": 1, "13": 1, "20": 1}
+         and ch["ds36_kernel_chi15_row8_coker_chi6_row3"]
+         and ch["tri45_kernel_chi24_row13_coker_chi6_row3"]
+         and ch["sixers72_kernel_row8_row15"]
+         and ch["int135_ker_row11_row13_row20"],
+         [s["ds36"]["kernel"], s["tri45"]["kernel"],
+          s["sixers72"]["kernel"], s["int135"]["kernel"]])
+    gate("KERMOD/kernels_skew216_pairs351_flags135_sixerline432",
+         s["skew216"]["kernel"] == {"8": 1, "11": 1, "15": 1, "17": 1,
+                                    "20": 1}
+         and s["pairs351"]["kernel"] == {"1": 1, "3": 1, "8": 1, "11": 3,
+                                         "13": 1, "15": 1, "17": 1,
+                                         "20": 2}
+         and s["flags135"]["kernel"] == s["int135"]["kernel"]
+         and s["sixerline432"]["kernel"] == s["dsline432"]["kernel"]
+         and ch["skew216_ker_row8_11_15_17_20"]
+         and ch["pairs351_ker_mult"]
+         and ch["flags_same_as_int135"]
+         and ch["sixerline_dsline_same_kernel"],
+         [s["skew216"]["kernel"], s["pairs351"]["kernel"],
+          s["sixerline432"]["kernel"]])
+    return {"ds36": "ker row8, coker row3",
+            "tri45": "ker row13, coker row3",
+            "sixers72": "ker row8+row15"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10912,6 +10963,7 @@ def main():
     wf4_short_root_identification_out = gate_wf4_short_root_identification()
     line_plane_incidence_out = gate_line_plane_incidence()
     incidence_atlas_out = gate_incidence_atlas()
+    incidence_kernel_modules_out = gate_incidence_kernel_modules()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11240,6 +11292,7 @@ def main():
         "wf4_short_root_identification": wf4_short_root_identification_out,
         "line_plane_incidence": line_plane_incidence_out,
         "incidence_atlas": incidence_atlas_out,
+        "incidence_kernel_modules": incidence_kernel_modules_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

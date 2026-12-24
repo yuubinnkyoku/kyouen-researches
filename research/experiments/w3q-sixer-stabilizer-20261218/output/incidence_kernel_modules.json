@@ -1,0 +1,313 @@
+{
+ "checks": {
+  "all_rank_kernel_dims": true,
+  "ds36_kernel_chi15_row8_coker_chi6_row3": true,
+  "flags_same_as_int135": true,
+  "int135_ker_row11_row13_row20": true,
+  "pairs351_ker_mult": true,
+  "sixerline_dsline_same_kernel": true,
+  "sixers72_kernel_row8_row15": true,
+  "skew216_ker_row8_11_15_17_20": true,
+  "tri45_kernel_chi24_row13_coker_chi6_row3": true
+ },
+ "image_cokernel_rule": "rank21 -> image 1+11, coker 3; rank27 -> image 1+3+11, coker 0",
+ "sets": {
+  "ds36": {
+   "coker_Q": {
+    "3": 1
+   },
+   "coker_dim": 6,
+   "image": {
+    "1": 1,
+    "11": 1
+   },
+   "image_dim": 21,
+   "kernel": {
+    "8": 1
+   },
+   "kernel_dim": 15,
+   "pi": {
+    "1": 1,
+    "11": 1,
+    "8": 1
+   },
+   "size": 36,
+   "torsion_invariant_factors": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+   ]
+  },
+  "dsline432": {
+   "coker_Q": {},
+   "coker_dim": 0,
+   "image": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "image_dim": 27,
+   "kernel": {
+    "11": 2,
+    "15": 2,
+    "17": 1,
+    "20": 2,
+    "23": 1,
+    "3": 1,
+    "6": 1,
+    "8": 1
+   },
+   "kernel_dim": 405,
+   "pi": {
+    "1": 1,
+    "11": 3,
+    "15": 2,
+    "17": 1,
+    "20": 2,
+    "23": 1,
+    "3": 2,
+    "6": 1,
+    "8": 1
+   },
+   "size": 432,
+   "torsion_invariant_factors": []
+  },
+  "flags135": {
+   "coker_Q": {},
+   "coker_dim": 0,
+   "image": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "image_dim": 27,
+   "kernel": {
+    "11": 1,
+    "13": 1,
+    "20": 1
+   },
+   "kernel_dim": 108,
+   "pi": {
+    "1": 1,
+    "11": 2,
+    "13": 1,
+    "20": 1,
+    "3": 1
+   },
+   "size": 135,
+   "torsion_invariant_factors": []
+  },
+  "int135": {
+   "coker_Q": {},
+   "coker_dim": 0,
+   "image": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "image_dim": 27,
+   "kernel": {
+    "11": 1,
+    "13": 1,
+    "20": 1
+   },
+   "kernel_dim": 108,
+   "pi": {
+    "1": 1,
+    "11": 2,
+    "13": 1,
+    "20": 1,
+    "3": 1
+   },
+   "size": 135,
+   "torsion_invariant_factors": [
+    2
+   ]
+  },
+  "lines27": {
+   "coker_Q": {},
+   "coker_dim": 0,
+   "image": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "image_dim": 27,
+   "kernel": {},
+   "kernel_dim": 0,
+   "pi": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "size": 27,
+   "torsion_invariant_factors": []
+  },
+  "pairs351": {
+   "coker_Q": {},
+   "coker_dim": 0,
+   "image": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "image_dim": 27,
+   "kernel": {
+    "1": 1,
+    "11": 3,
+    "13": 1,
+    "15": 1,
+    "17": 1,
+    "20": 2,
+    "3": 1,
+    "8": 1
+   },
+   "kernel_dim": 324,
+   "pi": {
+    "1": 2,
+    "11": 4,
+    "13": 1,
+    "15": 1,
+    "17": 1,
+    "20": 2,
+    "3": 2,
+    "8": 1
+   },
+   "size": 351,
+   "torsion_invariant_factors": [
+    2
+   ]
+  },
+  "sixerline432": {
+   "coker_Q": {},
+   "coker_dim": 0,
+   "image": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "image_dim": 27,
+   "kernel": {
+    "11": 2,
+    "15": 2,
+    "17": 1,
+    "20": 2,
+    "23": 1,
+    "3": 1,
+    "6": 1,
+    "8": 1
+   },
+   "kernel_dim": 405,
+   "pi": {
+    "1": 1,
+    "11": 3,
+    "15": 2,
+    "17": 1,
+    "20": 2,
+    "23": 1,
+    "3": 2,
+    "6": 1,
+    "8": 1
+   },
+   "size": 432,
+   "torsion_invariant_factors": []
+  },
+  "sixers72": {
+   "coker_Q": {},
+   "coker_dim": 0,
+   "image": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "image_dim": 27,
+   "kernel": {
+    "15": 1,
+    "8": 1
+   },
+   "kernel_dim": 45,
+   "pi": {
+    "1": 1,
+    "11": 1,
+    "15": 1,
+    "3": 1,
+    "8": 1
+   },
+   "size": 72,
+   "torsion_invariant_factors": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    18
+   ]
+  },
+  "skew216": {
+   "coker_Q": {},
+   "coker_dim": 0,
+   "image": {
+    "1": 1,
+    "11": 1,
+    "3": 1
+   },
+   "image_dim": 27,
+   "kernel": {
+    "11": 1,
+    "15": 1,
+    "17": 1,
+    "20": 1,
+    "8": 1
+   },
+   "kernel_dim": 189,
+   "pi": {
+    "1": 1,
+    "11": 2,
+    "15": 1,
+    "17": 1,
+    "20": 1,
+    "3": 1,
+    "8": 1
+   },
+   "size": 216,
+   "torsion_invariant_factors": [
+    2
+   ]
+  },
+  "tri45": {
+   "coker_Q": {
+    "3": 1
+   },
+   "coker_dim": 6,
+   "image": {
+    "1": 1,
+    "11": 1
+   },
+   "image_dim": 21,
+   "kernel": {
+    "13": 1
+   },
+   "kernel_dim": 24,
+   "pi": {
+    "1": 1,
+    "11": 1,
+    "13": 1
+   },
+   "size": 45,
+   "torsion_invariant_factors": []
+  }
+ },
+ "title": "W(E6)-module structure of incidence kernels/cokernels"
+}

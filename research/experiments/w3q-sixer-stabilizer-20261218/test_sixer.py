@@ -7216,6 +7216,42 @@ class IncidenceAtlasTests(unittest.TestCase):
         self.assertEqual(r["flags135"]["snf"], [1] * 27)
 
 
+class IncidenceKernelModulesTests(unittest.TestCase):
+    """W(E6)-module structure of incidence kernels/cokernels (K3144)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "incidence_kernel_modules.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_images_cokernels(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        s = d["sets"]
+        self.assertEqual(s["ds36"]["image"], {"1": 1, "11": 1})
+        self.assertEqual(s["tri45"]["coker_Q"], {"3": 1})
+        self.assertEqual(s["sixers72"]["coker_Q"], {})
+
+    def test_kernels_small(self):
+        s = self.d["sets"]
+        self.assertEqual(s["ds36"]["kernel"], {"8": 1})
+        self.assertEqual(s["tri45"]["kernel"], {"13": 1})
+        self.assertEqual(s["sixers72"]["kernel"], {"8": 1, "15": 1})
+        self.assertEqual(s["int135"]["kernel"],
+                         {"11": 1, "13": 1, "20": 1})
+
+    def test_kernels_large(self):
+        s = self.d["sets"]
+        self.assertEqual(s["pairs351"]["kernel"],
+                         {"1": 1, "3": 1, "8": 1, "11": 3, "13": 1,
+                          "15": 1, "17": 1, "20": 2})
+        self.assertEqual(s["sixerline432"]["kernel"],
+                         s["dsline432"]["kernel"])
+        self.assertEqual(s["flags135"]["kernel"], s["int135"]["kernel"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

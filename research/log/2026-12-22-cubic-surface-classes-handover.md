@@ -2688,3 +2688,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
   torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 56 / 434–436): incidence kernel/cokernel の W(E6)-加群構造
+
+詳細ログ: `research/log/2026-12-25-incidence-kernel-modules.md`。
+
+- K3144: ds36 ker=row8 coker=row3; tri45 ker=row13 coker=row3;
+  sixers72 ker=row8+row15; int135/flags ker=row11+row13+row20;
+  skew216 ker=row8+11+15+17+20; pairs351/sixerline kernels。
+- 新ゲート KERMOD/* 3 → **980 ゲート / 657 テスト** (0 failed, OK)。
+- 残り: integral torsion の W-加群構造, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

@@ -762,3 +762,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `INCATLAS/*` (3) → **977 ゲート 0 失敗 / 654 テスト OK**。
 詳細ログ `2026-12-25-incidence-atlas.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 56 / 434–436): incidence kernel/cokernel の W(E6)-加群構造
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3144](../knowledge/items/K3144-incidence-kernel-w-module-structure.md) | computation | computed | **incidence kernel modules**: ds36 ker=row8 coker=row3; tri45 ker=row13 coker=row3; sixers ker=row8+row15; int/flags ker=row11+13+20; skew/pairs/sixerline kernels |
+
+新ゲート `KERMOD/*` (3) → **980 ゲート 0 失敗 / 657 テスト OK**。
+詳細ログ `2026-12-25-incidence-kernel-modules.md`。

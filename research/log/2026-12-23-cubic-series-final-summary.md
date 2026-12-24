@@ -792,3 +792,14 @@ trace モーメントの文献照合、twist/H¹。
 - K3143: ds36 rank21 SNF[1⁶,2¹⁴,4] index2¹⁶; sixers72 rank27 SNF[1²¹,3⁵,18]
   order4374; int/skew/pairs [1²⁶,2]; flags/sixerline/dsline 1²⁷; tri45 1²¹。
 - 検証: **977 ゲート 0 失敗 / 654 テスト OK**; K3143 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 56 / 丸 434–436): incidence kernel/cokernel の W(E6)-加群構造
+
+詳細: `research/log/2026-12-25-incidence-kernel-modules.md`。
+
+- K3144: ds36 ker=row8 coker=row3; tri45 ker=row13 coker=row3;
+  sixers72 ker=row8+row15; int135/flags ker=row11+row13+row20;
+  skew216 ker=row8+11+15+17+20; pairs351/pairs; sixerline=dsline ker。
+- 検証: **980 ゲート 0 失敗 / 657 テスト OK**; K3144 validation エラー 0。
