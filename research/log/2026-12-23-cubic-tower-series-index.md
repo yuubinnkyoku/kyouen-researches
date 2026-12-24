@@ -663,3 +663,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `COXGEO/*` (3) → **950 ゲート 0 失敗 / 627 テスト OK**。
 詳細ログ `2026-12-24-coxeter-fixed-plane-geometry.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 48 / 416–418): explicit Coxeter element と固定 plane
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3129](../knowledge/items/K3129-explicit-coxeter-element-fixed-plane.md) | computation | computed | **explicit Coxeter**: p order12 [12,12,3] fixes unique plane index41 lines [9,14,15]; p² same; q order9 fixed0, q³ fixes 9=3-cycle planes |
+
+新ゲート `EXCOX/*` (3) → **953 ゲート 0 失敗 / 630 テスト OK**。
+詳細ログ `2026-12-24-explicit-coxeter-element-fixed-plane.md`。

@@ -1492,6 +1492,15 @@
   "n_forms": 322560,
   "seconds": 167.8
  },
+ "explicit_coxeter_action": {
+  "fixed_lines": [
+   9,
+   14,
+   15
+  ],
+  "fixed_plane": 41,
+  "q3_fixed_planes": 9
+ },
  "f1024_base_change_geometry": {
   "bounds": [
    9,
@@ -14088,10 +14097,73 @@
    ],
    "gate": "COXGEO/C12_same_unique_plane_lines_6x4_3",
    "ok": true
+  },
+  {
+   "detail": [
+    41,
+    [
+     9,
+     14,
+     15
+    ],
+    [
+     [
+      9,
+      14,
+      15
+     ]
+    ]
+   ],
+   "gate": "EXCOX/p_Coxeter_fixed_plane_index41_lines_9_14_15",
+   "ok": true
+  },
+  {
+   "detail": [
+    41,
+    [
+     9,
+     9,
+     9,
+     9,
+     3,
+     3,
+     3
+    ]
+   ],
+   "gate": "EXCOX/p2_same_plane_regular9_no_fixed_plane",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     4,
+     6,
+     13,
+     15,
+     21,
+     28,
+     30,
+     35,
+     40
+    ],
+    [
+     4,
+     40,
+     35,
+     6,
+     13,
+     30,
+     15,
+     21,
+     28
+    ]
+   ],
+   "gate": "EXCOX/q3_fixed_9_planes_equal_3cycle_planes",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 950,
+ "gates_total": 953,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

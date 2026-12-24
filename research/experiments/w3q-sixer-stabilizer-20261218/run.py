@@ -9797,6 +9797,45 @@ def gate_coxeter_fixed_plane_geometry():
             "C12_same_plane": True}
 
 
+def gate_explicit_coxeter_action():
+    """Explicit Coxeter element, fixed tritangent plane, regular9 (K3129)."""
+    import json
+    with open(os.path.join(OUT, "explicit_coxeter_action.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("EXCOX/p_Coxeter_fixed_plane_index41_lines_9_14_15",
+         all(ch.values()) and d["coxeter_fixed_plane_index"] == 41
+         and d["coxeter_fixed_plane_lines"] == [9, 14, 15]
+         and d["coxeter_line_3cycles"] == [[9, 14, 15]]
+         and d["coxeter_planes_cycle_type"] == [12, 12, 6, 6, 4, 4, 1]
+         and ch["p_order12_line_ct_12_12_3"]
+         and ch["p_fixes_unique_plane_tri_cycle_type"]
+         and ch["fixed_plane_lines_equal_unique_3cycle"],
+         [d["coxeter_fixed_plane_index"],
+          d["coxeter_fixed_plane_lines"],
+          d["coxeter_line_3cycles"]])
+    gate("EXCOX/p2_same_plane_regular9_no_fixed_plane",
+         d["coxeter2_fixed_plane_index"] == 41
+         and d["coxeter2_line_3cycles"] == [[9, 14, 15]]
+         and d["regular9_fixed_planes"] == []
+         and d["regular9_planes_cycle_type"] == [9, 9, 9, 9, 3, 3, 3]
+         and ch["p2_order6_same_plane_lines_6x4_3"]
+         and ch["q_order9_line_ct_9_9_9_no_fixed_plane"]
+         and ch["q_tri_ct_9x4_3x3_and_q3_fixes_9"],
+         [d["coxeter2_fixed_plane_index"],
+          d["regular9_planes_cycle_type"]])
+    gate("EXCOX/q3_fixed_9_planes_equal_3cycle_planes",
+         len(d["regular9_cube_fixed_planes"]) == 9
+         and sorted(d["regular9_3cycle_planes"])
+             == sorted(d["regular9_cube_fixed_planes"])
+         and ch["q3_fixed_planes_are_exact_3cycle_planes"],
+         [d["regular9_cube_fixed_planes"],
+          d["regular9_3cycle_planes"]])
+    return {"fixed_plane": 41, "fixed_lines": [9, 14, 15],
+            "q3_fixed_planes": 9}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10569,6 +10608,7 @@ def main():
     coxeter_action_profiles_out = gate_coxeter_action_profiles()
     coxeter_burnside_checks_out = gate_coxeter_burnside_checks()
     coxeter_fixed_plane_geometry_out = gate_coxeter_fixed_plane_geometry()
+    explicit_coxeter_action_out = gate_explicit_coxeter_action()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10888,6 +10928,7 @@ def main():
         "coxeter_action_profiles": coxeter_action_profiles_out,
         "coxeter_burnside_checks": coxeter_burnside_checks_out,
         "coxeter_fixed_plane_geometry": coxeter_fixed_plane_geometry_out,
+        "explicit_coxeter_action": explicit_coxeter_action_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

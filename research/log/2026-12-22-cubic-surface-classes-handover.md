@@ -2553,3 +2553,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: 固定平面の明示同定, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 48 / 416–418): explicit Coxeter element と固定 plane
+
+詳細ログ: `research/log/2026-12-24-explicit-coxeter-element-fixed-plane.md`。
+
+- K3129: e6 generators random product p (order12, lines [12,12,3]) は唯一の
+  固定 plane index41 (lines [9,14,15]) を持ち、その3線=唯一の3-cycle;
+  p² (C12) も同じ plane; q (order9 regular) fixed plane0, planes [9⁴,3³],
+  q³ が固定する9 planes=3-cycle planes。
+- 新ゲート EXCOX/* 3 → **953 ゲート / 630 テスト** (0 failed, OK)。
+- 残り: plane41 の幾何的特徴, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

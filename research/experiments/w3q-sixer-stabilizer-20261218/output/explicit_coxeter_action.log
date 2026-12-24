@@ -1,0 +1,4 @@
+p fixed plane [41] lines [9, 14, 15] 3cycles [[9, 14, 15]]
+p tri ct [12, 12, 6, 6, 4, 4, 1]
+q tri ct [9, 9, 9, 9, 3, 3, 3] q3 fixed 9
+checks: {'p_order12_line_ct_12_12_3': True, 'p_fixes_unique_plane_tri_cycle_type': True, 'fixed_plane_lines_equal_unique_3cycle': True, 'p2_order6_same_plane_lines_6x4_3': True, 'q_order9_line_ct_9_9_9_no_fixed_plane': True, 'q_tri_ct_9x4_3x3_and_q3_fixes_9': True, 'q3_fixed_planes_are_exact_3cycle_planes': True}

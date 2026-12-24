@@ -699,3 +699,14 @@ trace モーメントの文献照合、twist/H¹。
   lines [12,12,3] の唯一の3-cycle がその平面の3線。C12 も同じ平面。
   C14 は平面/line 固定せず; tri45 [9⁴,3³] の9点は C14³=C11 (tri45=9) の固定点。
 - 検証: **950 ゲート 0 失敗 / 627 テスト OK**; K3128 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 48 / 丸 416–418): explicit Coxeter element と固定 plane
+
+詳細: `research/log/2026-12-24-explicit-coxeter-element-fixed-plane.md`。
+
+- K3129: e6 generators の random product p (order12, lines [12,12,3]) が
+  **唯一の固定 plane index41 (lines [9,14,15])** を持ち、その3線=唯一の3-cycle;
+  p² (C12) も同じ plane; q (order9 regular) は fixed plane 0, q³ が9 planes 固定。
+- 検証: **953 ゲート 0 失敗 / 630 テスト OK**; K3129 validation エラー 0。

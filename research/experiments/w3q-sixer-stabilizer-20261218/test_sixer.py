@@ -6932,6 +6932,37 @@ class CoxeterFixedPlaneGeometryTests(unittest.TestCase):
                          [6, 6, 6, 6, 3])
 
 
+class ExplicitCoxeterActionTests(unittest.TestCase):
+    """Explicit Coxeter element, fixed tritangent plane, regular9 (K3129)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "explicit_coxeter_action.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_p_fixed_plane(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["coxeter_fixed_plane_index"], 41)
+        self.assertEqual(d["coxeter_fixed_plane_lines"], [9, 14, 15])
+        self.assertEqual(d["coxeter_line_3cycles"], [[9, 14, 15]])
+
+    def test_p2_and_regular9(self):
+        d = self.d
+        self.assertEqual(d["coxeter2_fixed_plane_index"], 41)
+        self.assertEqual(d["regular9_fixed_planes"], [])
+        self.assertEqual(d["regular9_planes_cycle_type"],
+                         [9, 9, 9, 9, 3, 3, 3])
+
+    def test_q3_fixed_planes(self):
+        d = self.d
+        self.assertEqual(len(d["regular9_cube_fixed_planes"]), 9)
+        self.assertEqual(sorted(d["regular9_3cycle_planes"]),
+                         sorted(d["regular9_cube_fixed_planes"]))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
