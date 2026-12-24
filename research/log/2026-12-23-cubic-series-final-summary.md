@@ -844,3 +844,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3149: 40-orbit stabilizer order1296 (plane orbits 9+36), 160-orbit
   order324 (9+9+27); 両方 9 points / 27 lines に推移的; order distributions も記録。
 - 検証: **992 ゲート 0 失敗 / 669 テスト OK**; K3149 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 61 / 丸 444–446): GQ(4,2) ovoid stabilizer 2群の group invariants
+
+詳細: `research/log/2026-12-25-ovoid-stabilizer-invariants.md`。
+
+- K3150: S_40 (1296): center1, derived648, C2, 18 classes, exponent12;
+  S_160 (324): center1, derived81, C2×C2, 17 classes, exponent9; class sizes も記録。
+- 検証: **995 ゲート 0 失敗 / 672 テスト OK**; K3150 validation エラー 0。

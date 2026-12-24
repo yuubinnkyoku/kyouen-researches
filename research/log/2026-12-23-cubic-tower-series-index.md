@@ -817,3 +817,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQOVSTAB/*` (3) → **992 ゲート 0 失敗 / 669 テスト OK**。
 詳細ログ `2026-12-25-ovoid-stabilizers.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 61 / 444–446): GQ(4,2) ovoid stabilizer 2群の group invariants
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3150](../knowledge/items/K3150-ovoid-stabilizer-group-invariants.md) | computation | computed | **ovoid stabilizer invariants**: 1296 center1 derived648 C2 classes18 exp12; 324 center1 derived81 C2xC2 classes17 exp9 |
+
+新ゲート `GQOVINV/*` (3) → **995 ゲート 0 失敗 / 672 テスト OK**。
+詳細ログ `2026-12-25-ovoid-stabilizer-invariants.md`。

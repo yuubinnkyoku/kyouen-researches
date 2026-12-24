@@ -14773,10 +14773,75 @@
    ],
    "gate": "GQOVSTAB/transitive_on_9_ovoid_points_and_27_lines",
    "ok": true
+  },
+  {
+   "detail": [
+    1296,
+    648,
+    324,
+    81
+   ],
+   "gate": "GQOVINV/orders1296_324_centers1_derived648_81",
+   "ok": true
+  },
+  {
+   "detail": [
+    2,
+    4,
+    18,
+    17
+   ],
+   "gate": "GQOVINV/abelianization_C2_C2xC2_classes_18_17_exp12_9",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     2,
+     9,
+     18,
+     24,
+     24,
+     24,
+     24,
+     54,
+     72,
+     72,
+     72,
+     108,
+     108,
+     144,
+     162,
+     162,
+     216
+    ],
+    [
+     1,
+     2,
+     6,
+     6,
+     6,
+     6,
+     9,
+     18,
+     18,
+     18,
+     18,
+     18,
+     27,
+     27,
+     36,
+     54,
+     54
+    ]
+   ],
+   "gate": "GQOVINV/class_size_multisets",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 992,
+ "gates_total": 995,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17080,6 +17145,10 @@
    "C13",
    "C14"
   ]
+ },
+ "ovoid_stabilizer_invariants": {
+  "S160": "derived81, C2xC2, 17 classes, exp9",
+  "S40": "derived648, C2, 18 classes, exp12"
  },
  "ovoid_stabilizers": {
   "plane_orbits": [

@@ -7375,6 +7375,43 @@ class OvoidStabilizerTests(unittest.TestCase):
         self.assertEqual(d["reps"]["160"]["orbits_on_27_lines_sizes"], [27])
 
 
+class OvoidStabilizerInvariantTests(unittest.TestCase):
+    """Group invariants of the two GQ(4,2) ovoid stabilizers (K3150)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid_stabilizer_invariants.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_orders_derived(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        s = d["stabilizers"]
+        self.assertEqual(s["40"]["order"], 1296)
+        self.assertEqual(s["40"]["derived_order"], 648)
+        self.assertEqual(s["160"]["order"], 324)
+        self.assertEqual(s["160"]["derived_order"], 81)
+        self.assertEqual(s["40"]["center_order"], 1)
+
+    def test_classes_exponents(self):
+        s = self.d["stabilizers"]
+        self.assertEqual(s["40"]["num_conjugacy_classes"], 18)
+        self.assertEqual(s["160"]["num_conjugacy_classes"], 17)
+        self.assertEqual(s["40"]["exponent"], 12)
+        self.assertEqual(s["160"]["exponent"], 9)
+        self.assertEqual(s["160"]["abelianization_order"], 4)
+        self.assertEqual(s["160"]["abelianization_exponent"], 2)
+
+    def test_class_sizes(self):
+        s = self.d["stabilizers"]
+        self.assertEqual(s["40"]["class_sizes"][:5], [1, 2, 9, 18, 24])
+        self.assertEqual(s["160"]["class_sizes"][:5], [1, 2, 6, 6, 6])
+        self.assertEqual(sum(s["40"]["class_sizes"]), 1296)
+        self.assertEqual(sum(s["160"]["class_sizes"]), 324)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

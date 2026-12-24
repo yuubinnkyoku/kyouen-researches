@@ -2761,3 +2761,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   部分代数, e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の
   起源, torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 61 / 444–446): GQ(4,2) ovoid stabilizer 2群の group invariants
+
+詳細ログ: `research/log/2026-12-25-ovoid-stabilizer-invariants.md`。
+
+- K3150: S_40 (1296): center1, derived648, C2, 18 classes, exp12;
+  S_160 (324): center1, derived81, C2×C2, 17 classes, exp9; class sizes も記録。
+- 新ゲート GQOVINV/* 3 → **995 ゲート / 672 テスト** (0 failed, OK)。
+- 残り: stabilizer 1296/324 の同型 type, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

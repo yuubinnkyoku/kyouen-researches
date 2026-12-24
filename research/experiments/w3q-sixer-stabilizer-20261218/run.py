@@ -10329,6 +10329,50 @@ def gate_ovoid_stabilizers():
             "plane_orbits": [[9, 36], [9, 9, 27]]}
 
 
+def gate_ovoid_stabilizer_invariants():
+    """Group invariants of the two GQ(4,2) ovoid stabilizers (K3150)."""
+    import json
+    with open(os.path.join(OUT, "ovoid_stabilizer_invariants.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    s = d["stabilizers"]
+    gate("GQOVINV/orders1296_324_centers1_derived648_81",
+         all(ch.values()) and s["40"]["order"] == 1296
+         and s["160"]["order"] == 324
+         and s["40"]["center_order"] == 1
+         and s["160"]["center_order"] == 1
+         and s["40"]["derived_order"] == 648
+         and s["160"]["derived_order"] == 81
+         and ch["orders_1296_324"] and ch["centers_trivial"]
+         and ch["derived_648_81"],
+         [s["40"]["order"], s["40"]["derived_order"],
+          s["160"]["order"], s["160"]["derived_order"]])
+    gate("GQOVINV/abelianization_C2_C2xC2_classes_18_17_exp12_9",
+         s["40"]["abelianization_order"] == 2
+         and s["160"]["abelianization_order"] == 4
+         and s["160"]["abelianization_exponent"] == 2
+         and s["40"]["num_conjugacy_classes"] == 18
+         and s["160"]["num_conjugacy_classes"] == 17
+         and s["40"]["exponent"] == 12 and s["160"]["exponent"] == 9
+         and ch["abelianizations_C2_C2xC2"] and ch["classes_18_17"]
+         and ch["exponents_12_9"],
+         [s["40"]["abelianization_order"],
+          s["160"]["abelianization_order"],
+          s["40"]["num_conjugacy_classes"],
+          s["160"]["num_conjugacy_classes"]])
+    gate("GQOVINV/class_size_multisets",
+         s["40"]["class_sizes"] == [1, 2, 9, 18, 24, 24, 24, 24, 54,
+                                    72, 72, 72, 108, 108, 144, 162,
+                                    162, 216]
+         and s["160"]["class_sizes"] == [1, 2, 6, 6, 6, 6, 9, 18, 18,
+                                         18, 18, 18, 27, 27, 36, 54,
+                                         54],
+         [s["40"]["class_sizes"], s["160"]["class_sizes"]])
+    return {"S40": "derived648, C2, 18 classes, exp12",
+            "S160": "derived81, C2xC2, 17 classes, exp9"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11115,6 +11159,7 @@ def main():
     tritangent_cliques_out = gate_tritangent_cliques()
     gq_ovoids_spreads_out = gate_gq_ovoids_spreads()
     ovoid_stabilizers_out = gate_ovoid_stabilizers()
+    ovoid_stabilizer_invariants_out = gate_ovoid_stabilizer_invariants()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11448,6 +11493,7 @@ def main():
         "tritangent_cliques": tritangent_cliques_out,
         "gq_ovoids_spreads": gq_ovoids_spreads_out,
         "ovoid_stabilizers": ovoid_stabilizers_out,
+        "ovoid_stabilizer_invariants": ovoid_stabilizer_invariants_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
