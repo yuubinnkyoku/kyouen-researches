@@ -7813,7 +7813,7 @@ class ExplicitSpreadDoubleSixBijectionTests(unittest.TestCase):
 
 
 class G0ReflectionTests(unittest.TestCase):
-    """The explicit bijection g0 is a reflection (class C16) (K3171)."""
+    """The explicit bijection g0 is a reflection (class C16) (K3172)."""
 
     @classmethod
     def setUpClass(cls):

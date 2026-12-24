@@ -1,9 +1,9 @@
 # explicit bijection を実装する g0 は reflection (class C16) (新ゴール round 76 / 丸 474–476, 2026-12-24)
 
 round 76 は K3170 の g0 の正体を同定し、**W(E6) の reflection (class C16)** で
-あることを示した (K3171)。
+あることを示した (K3172)。
 
-## K3171: g0 reflection (g0_reflection.py)
+## K3172: g0 reflection (g0_reflection.py)
 
 - **g0 order=2**; lines cycle type **2⁶1¹⁵**, tri45 **2¹⁵1¹⁵** → **class C16**
   (reflection class)。
@@ -17,11 +17,13 @@ round 76 は K3170 の g0 の正体を同定し、**W(E6) の reflection (class 
 ## 検証・数値
 
 - **1039 ゲート 0 失敗** (前回 1037 + G0REFL 2)、**716 テスト OK** (前回 714 + 2)。
-- K3171 validation エラー 0。
-- 新規 K: **K3171**。
+- K3172 validation エラー 0。
+- 新規 K: **K3172**。
 - 新規 script: `g0_reflection.py`;
   出力: `output/g0_reflection.{json,log}`,
   `output/run_round76_checks.log`。
+- 注: 当初 K3171 として push したが、他レーンが K3171-oddq-class-pencil-structure を
+  追加したため **K3172 へ再採番** (自分のファイル・参照のみ更新)。
 - opencode deepseek/muse は free usage limit 継続。
 
 ## 残る問い・次の方向
@@ -36,4 +38,4 @@ round 76 は K3170 の g0 の正体を同定し、**W(E6) の reflection (class 
 
 - `g0_reflection.py`
 - `output/g0_reflection.{json,log}`, `output/run_round76_checks.log`
-- K: `research/knowledge/items/K3171-bijection-implemented-by-reflection-c16.md`
+- K: `research/knowledge/items/K3172-bijection-implemented-by-reflection-c16.md`

@@ -1,4 +1,4 @@
-"""The explicit spread<->double-six bijection is implemented by a reflection g0 (K3171).
+"""The explicit spread<->double-six bijection is implemented by a reflection g0 (K3172).
 
 K3170 found g0 in W(E6) with g0 H_D g0^{-1}=H_S and phi(xS0)=x g0 D0.
 Here we identify g0: it has order 2, line cycle type 2^6 1^15 and plane cycle

@@ -989,7 +989,7 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3171](../knowledge/items/K3171-bijection-implemented-by-reflection-c16.md) | computation | computed | **g0 reflection C16**: order2, lines 2⁶1¹⁵, tri45 2¹⁵1¹⁵; V charpoly (t−1)⁵(t+1), rank(g0−I)=1 |
+| [K3172](../knowledge/items/K3172-bijection-implemented-by-reflection-c16.md) | computation | computed | **g0 reflection C16**: order2, lines 2⁶1¹⁵, tri45 2¹⁵1¹⁵; V charpoly (t−1)⁵(t+1), rank(g0−I)=1 |
 
 新ゲート `G0REFL/*` (2) → **1039 ゲート 0 失敗 / 716 テスト OK**。
 詳細ログ `2026-12-25-g0-reflection.md`。

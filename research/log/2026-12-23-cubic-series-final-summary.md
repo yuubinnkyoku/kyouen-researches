@@ -1002,6 +1002,6 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-25-g0-reflection.md`。
 
-- K3171: g0 order2; lines 2⁶1¹⁵, tri45 2¹⁵1¹⁵ → class C16; V=row3 charpoly
+- K3172: g0 order2; lines 2⁶1¹⁵, tri45 2¹⁵1¹⁵ → class C16; V=row3 charpoly
   (t−1)⁵(t+1), rank(g0−I)=1。explicit bijection は reflection で実装。
-- 検証: **1039 ゲート 0 失敗 / 716 テスト OK**; K3171 validation エラー 0。
+- 検証: **1039 ゲート 0 失敗 / 716 テスト OK**; K3172 validation エラー 0。

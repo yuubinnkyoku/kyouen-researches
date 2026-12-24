@@ -1,5 +1,5 @@
 ---
-id: K3171
+id: K3172
 title: "**K3170 の equivariant bijection を実装する g0 は reflection (class C16)**: g0 は order2、lines cycle type **2⁶1¹⁵**、tri45 cycle type **2¹⁵1¹⁵** で W(E6) の reflection class **C16** に一致。V=χ6(row3) 上の charpoly は **(t−1)⁵(t+1)** = [1,−4,5,0,−5,4,−1] (p1=4,p2=6) → **rank(g0−I)=1**; よって spreads↔double sixes の explicit bijection は **reflection g0** で実装される。"
 kind: computation
 status: computed

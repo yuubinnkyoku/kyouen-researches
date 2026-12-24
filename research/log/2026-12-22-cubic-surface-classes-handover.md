@@ -2986,7 +2986,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-25-g0-reflection.md`。
 
-- K3171: g0 order2; lines 2⁶1¹⁵, tri45 2¹⁵1¹⁵ → class C16; V=row3 charpoly
+- K3172: g0 order2; lines 2⁶1¹⁵, tri45 2¹⁵1¹⁵ → class C16; V=row3 charpoly
   (t−1)⁵(t+1), rank(g0−I)=1。explicit bijection は reflection で実装。
 - 新ゲート G0REFL/* 2 → **1039 ゲート / 716 テスト** (0 failed, OK)。
 - 残り: この reflection の幾何的意味, 11 incidence maps 部分代数, e_i の V 上行列,

@@ -10778,7 +10778,7 @@ def gate_gq33_spreads_double_sixes_bijection():
 
 
 def gate_g0_reflection():
-    """The explicit bijection g0 is a reflection (class C16) (K3171)."""
+    """The explicit bijection g0 is a reflection (class C16) (K3172)."""
     import json
     with open(os.path.join(OUT, "g0_reflection.json"),
               encoding="utf-8") as fh:
