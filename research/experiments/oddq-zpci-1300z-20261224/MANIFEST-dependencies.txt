@@ -1,0 +1,15 @@
+# Dependencies (NOT duplicated in this kit; copy byte-exact from the
+# published kits' scripts/ directories):
+#
+# needed by zpci_verify3.py (imports):
+#   oddq_norm_model.py, oddq_norm_model_fast.py, oddq_census_q19.py
+#     <- research/experiments/oddq-cprime-core-0400z-20261224/scripts/
+#   oddq_census_lowmem.py, build_geometry_fast2.py, gf4_lite2.py
+#     <- research/experiments/oddq-neginv-q59-0830z-20261224/scripts/
+# (sha256 values as published in those kits' MANIFEST-sha256)
+#
+# needed by alt_probe.py (data only, from published extraction outputs):
+#   outputs/cprime_small.json, cprime_big.json, cprime_q37.json,
+#   ext_seq.json, cprime_data_q47.json, cprime_data_q53.json,
+#   cprime_data_q59.json, cprime_data_q61.json
+#     <- oddq-cprime-core-0400z / oddq-neginv-q59-0830z / 0930z kits
