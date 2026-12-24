@@ -1,6 +1,6 @@
 # Claim: 2026-12-24 2200z — q=373 の K_atom = QR_17^⊥ が構成的同型で確定 (17-cycle 自己同型の発見と cyclic 化・QR_17 との集合一致)
 
-## Status: OPEN (fetch-back 検証で CLOSE)
+## Status: CLOSE (2026-12-24 22:00Z fetch-back 検証済み: 出版 7 ファイルすべて remote main と byte-exact 一致・commit 214b5efe)
 
 ## セッション
 
