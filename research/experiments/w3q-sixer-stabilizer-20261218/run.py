@@ -10777,6 +10777,31 @@ def gate_gq33_spreads_double_sixes_bijection():
             "H_S": 1440, "H_D": 1440}
 
 
+def gate_g0_reflection():
+    """The explicit bijection g0 is a reflection (class C16) (K3171)."""
+    import json
+    with open(os.path.join(OUT, "g0_reflection.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("G0REFL/order2_lines_2x6_1x15_tri_2x15_1x15_class_C16",
+         all(ch.values()) and d["g0_order"] == 2
+         and d["g0_lines_cycle_type"] == [2] * 6 + [1] * 15
+         and d["g0_tri_cycle_type"] == [2] * 15 + [1] * 15
+         and d["class_matches"] == ["C16"]
+         and ch["g0_order2"] and ch["lines_ct_2x6_1x15"]
+         and ch["tri_ct_2x15_1x15"] and ch["class_C16_reflection"],
+         [d["g0_order"], d["g0_lines_cycle_type"][:8],
+          d["class_matches"]])
+    gate("G0REFL/V_charpoly_t_minus1_pow5_t_plus1_rank1",
+         d["V_charpoly_coeffs"] == [1, -4, 5, 0, -5, 4, -1]
+         and d["p1_p2"] == [4, 6]
+         and ch["V_charpoly_t_minus1_pow5_t_plus1"]
+         and ch["p1_p2_4_6"],
+         [d["V_charpoly_coeffs"], d["p1_p2"]])
+    return {"g0": "reflection class C16", "charpoly": "(t-1)^5(t+1)"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11578,6 +11603,7 @@ def main():
     gq33_spreads_ovoids_out = gate_gq33_spreads_ovoids()
     gq33_spreads_double_sixes_out = gate_gq33_spreads_double_sixes()
     gq33_spreads_double_sixes_bijection_out = gate_gq33_spreads_double_sixes_bijection()
+    g0_reflection_out = gate_g0_reflection()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11926,6 +11952,7 @@ def main():
         "gq33_spreads_ovoids": gq33_spreads_ovoids_out,
         "gq33_spreads_double_sixes": gq33_spreads_double_sixes_out,
         "gq33_spreads_double_sixes_bijection": gq33_spreads_double_sixes_bijection_out,
+        "g0_reflection": g0_reflection_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

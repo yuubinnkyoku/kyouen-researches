@@ -2241,6 +2241,10 @@
   "snf": "1^24,2",
   "symmetric_chars": 1881
  },
+ "g0_reflection": {
+  "charpoly": "(t-1)^5(t+1)",
+  "g0": "reflection class C16"
+ },
  "gates": [
   {
    "detail": 51840,
@@ -15519,10 +15523,49 @@
    ],
    "gate": "GQ33DSBIJ/phi_equivariant_under_6_generators",
    "ok": true
+  },
+  {
+   "detail": [
+    2,
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     "C16"
+    ]
+   ],
+   "gate": "G0REFL/order2_lines_2x6_1x15_tri_2x15_1x15_class_C16",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     -4,
+     5,
+     0,
+     -5,
+     4,
+     -1
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "gate": "G0REFL/V_charpoly_t_minus1_pow5_t_plus1_rank1",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1037,
+ "gates_total": 1039,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

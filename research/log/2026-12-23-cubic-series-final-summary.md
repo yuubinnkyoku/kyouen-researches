@@ -995,3 +995,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3170: |H_S|=|H_D|=1440; g0 H_D g0^-1=H_S を探索; φ(xS0)=x g0 D0;
   bijection36, 6 generators equivariance 検証; g0/φ 保存。
 - 検証: **1037 ゲート 0 失敗 / 714 テスト OK**; K3170 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 76 / 丸 474–476): explicit bijection の g0 は reflection (C16)
+
+詳細: `research/log/2026-12-25-g0-reflection.md`。
+
+- K3171: g0 order2; lines 2⁶1¹⁵, tri45 2¹⁵1¹⁵ → class C16; V=row3 charpoly
+  (t−1)⁵(t+1), rank(g0−I)=1。explicit bijection は reflection で実装。
+- 検証: **1039 ゲート 0 失敗 / 716 テスト OK**; K3171 validation エラー 0。

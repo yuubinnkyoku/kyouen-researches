@@ -7812,6 +7812,29 @@ class ExplicitSpreadDoubleSixBijectionTests(unittest.TestCase):
             self.d["checks"]["phi_equivariant_under_6_generators"])
 
 
+class G0ReflectionTests(unittest.TestCase):
+    """The explicit bijection g0 is a reflection (class C16) (K3171)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "g0_reflection.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_cycles_class(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["g0_order"], 2)
+        self.assertEqual(d["g0_lines_cycle_type"], [2] * 6 + [1] * 15)
+        self.assertEqual(d["g0_tri_cycle_type"], [2] * 15 + [1] * 15)
+        self.assertEqual(d["class_matches"], ["C16"])
+
+    def test_charpoly_reflection(self):
+        d = self.d
+        self.assertEqual(d["V_charpoly_coeffs"], [1, -4, 5, 0, -5, 4, -1])
+        self.assertEqual(d["p1_p2"], [4, 6])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
