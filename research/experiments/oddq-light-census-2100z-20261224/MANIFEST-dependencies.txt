@@ -1,0 +1,20 @@
+# Dependencies: published extraction JSONs used by validate_light.py
+# (byte-exact copies; the session verified sha256 against each source
+# kit's MANIFEST-sha256).  Repo paths are relative to the repo root.
+
+8e630defd378a9ddc912b4343c54b77115d2b9e227524016059a4834322a9ba7  deps/cprime_small.json  <- research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_small.json (q=3,5,7,11,13,17,19)
+6eee2b0e3032bd3cb477cb5fb6e45a8d3195715e2286119075afced312502451  deps/cprime_data_q59.json  <- research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_data_q59.json
+8bd72357624550f7340045f7427e48fb647b700ed6ed687bfa801025446f5d76  deps/cprime_data_q67.json  <- research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_data_q67.json
+026619bde213f64e3cecf72c4e5c9e6bec58694485af679feef9b851d7495942  deps/cprime_data_q71.json  <- research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_data_q71.json
+ce99ec35f6d4fc5c2a48d48d6c19924435a59d82a590e73a4ce32d7adfbbb6ef  deps/cprime_data_q73.json  <- research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_data_q73.json
+a3becaaea6138e29ab1913fe5eb1f407632d45003af359f49cc5a05e0667013e  deps/cprime_data_q79.json  <- research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_data_q79.json
+4350b09c39c78d3618ac283e6986695cb01d3a34c4431e6e011841092a553270  deps/cprime_data_q83.json  <- research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_data_q83.json
+22f301717245bbb768495fc5297b0b646b7c24cdc87542db6b8cc249065010c3  deps/cprime_data_q89.json  <- research/experiments/oddq-q89-fast5-1730z-20261224/outputs/cprime_data_q89.json
+
+# Model-constant replication references (search order of f / gen / tau):
+#   research/experiments/oddq-q83-stack4-1730z-20261224/scripts/ (stack4)
+#   research/experiments/oddq-q89-fast5-1730z-20261224/scripts/ (fast5)
+#   research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_core.py (E-rebuild spec)
+# The light extractor re-derives these constants independently; agreement
+# is asserted per-extraction against the published d / tP / epsP formulas.
+# No byte dependency (the extractor is self-contained).
