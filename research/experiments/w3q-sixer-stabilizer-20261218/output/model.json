@@ -15114,10 +15114,37 @@
    ],
    "gate": "GQ40TORSOR/s_in_W_class_C11_plane_cycles_9fixed_12x3",
    "ok": true
+  },
+  {
+   "detail": [
+    1296,
+    1296,
+    1296
+   ],
+   "gate": "GQ40AUT/autB1296_autS1296_S40order1296",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     27
+    ],
+    1
+   ],
+   "gate": "GQ40AUT/S40_transitive27_faithful",
+   "ok": true
+  },
+  {
+   "detail": [
+    1296,
+    3
+   ],
+   "gate": "GQ40AUT/total_isos1296_group_preserving3",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1013,
+ "gates_total": 1016,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17421,6 +17448,12 @@
    "C13",
    "C14"
   ]
+ },
+ "ovoid40_automorphisms": {
+  "AutB": 1296,
+  "AutS": 1296,
+  "group_preserving": 3,
+  "total_isos": 1296
  },
  "ovoid40_canonical_iso_torsor": {
   "class": "C11",

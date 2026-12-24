@@ -915,3 +915,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3159: pair 合成 s=iso_j∘iso_i^{-1} は order3; {s,s²}; s line 3⁹=O planes,
   9 planes 固定, 45 planes 9fixed+12×3; s∈W(E6), class C11。
 - 検証: **1013 ゲート 0 失敗 / 690 テスト OK**; K3159 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 68 / 丸 458–460): Aut(distance2)=Aut(S)=S_40 order1296; 全 isos1296
+
+詳細: `research/log/2026-12-25-srg40-automorphisms.md`。
+
+- K3160: |Aut(B)|=|Aut(S)|=1296=S40; S40 transitive/faitful on 27; total isos
+  1296, group-preserving3。
+- 検証: **1016 ゲート 0 失敗 / 693 テスト OK**; K3160 validation エラー 0。

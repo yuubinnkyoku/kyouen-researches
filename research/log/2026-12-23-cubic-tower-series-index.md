@@ -894,3 +894,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40TORSOR/*` (3) → **1013 ゲート 0 失敗 / 690 テスト OK**。
 詳細ログ `2026-12-25-srg40-torsor-order3-c11.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 68 / 458–460): Aut(distance2)=Aut(S)=S_40 order1296; 全 isos1296
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3160](../knowledge/items/K3160-srg40-automorphism-groups-s40-total-isos-1296.md) | computation | computed | **Aut(B)=Aut(S)=S_40 (1296)**: S40 transitive27 faithful; total isos1296, group-preserving3 |
+
+新ゲート `GQ40AUT/*` (3) → **1016 ゲート 0 失敗 / 693 テスト OK**。
+詳細ログ `2026-12-25-srg40-automorphisms.md`。

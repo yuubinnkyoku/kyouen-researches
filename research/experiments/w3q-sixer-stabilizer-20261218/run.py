@@ -10555,6 +10555,33 @@ def gate_ovoid40_canonical_iso_torsor():
     return {"s_order": 3, "class": "C11", "torsor": 3}
 
 
+def gate_ovoid40_automorphisms():
+    """Aut(B)=Aut(S)=S_40 order1296; total isos 1296 (K3160)."""
+    import json
+    with open(os.path.join(OUT, "ovoid40_automorphisms.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ40AUT/autB1296_autS1296_S40order1296",
+         all(ch.values()) and d["aut_B"] == 1296 and d["aut_S"] == 1296
+         and d["S40_order"] == 1296
+         and ch["AutB_1296"] and ch["AutS_1296"]
+         and ch["AutB_equals_S40_image_by_order"],
+         [d["aut_B"], d["aut_S"], d["S40_order"]])
+    gate("GQ40AUT/S40_transitive27_faithful",
+         d["S40_orbits_on_B"] == [27] and d["S40_kernel_on_B"] == 1
+         and ch["S40_order_1296_transitive27_faithful"],
+         [d["S40_orbits_on_B"], d["S40_kernel_on_B"]])
+    gate("GQ40AUT/total_isos1296_group_preserving3",
+         d["total_isomorphisms_B_to_S"] == 1296
+         and d["group_preserving_isomorphisms"] == 3
+         and ch["total_isos_1296_and_group_preserving_3"],
+         [d["total_isomorphisms_B_to_S"],
+          d["group_preserving_isomorphisms"]])
+    return {"AutB": 1296, "AutS": 1296, "total_isos": 1296,
+            "group_preserving": 3}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11348,6 +11375,7 @@ def main():
     ovoid40_distance2_schlafli_out = gate_ovoid40_distance2_schlafli()
     ovoid40_canonical_isomorphism_out = gate_ovoid40_canonical_isomorphism()
     ovoid40_canonical_iso_torsor_out = gate_ovoid40_canonical_iso_torsor()
+    ovoid40_automorphisms_out = gate_ovoid40_automorphisms()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11688,6 +11716,7 @@ def main():
         "ovoid40_distance2_schlafli": ovoid40_distance2_schlafli_out,
         "ovoid40_canonical_isomorphism": ovoid40_canonical_isomorphism_out,
         "ovoid40_canonical_iso_torsor": ovoid40_canonical_iso_torsor_out,
+        "ovoid40_automorphisms": ovoid40_automorphisms_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

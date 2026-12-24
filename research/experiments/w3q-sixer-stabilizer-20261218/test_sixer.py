@@ -7588,6 +7588,33 @@ class Ovoid40TorsorTests(unittest.TestCase):
         self.assertTrue(d["checks"]["s_in_W_E6"])
 
 
+class Ovoid40AutomorphismTests(unittest.TestCase):
+    """Aut(B)=Aut(S)=S_40 order1296; total isos 1296 (K3160)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "ovoid40_automorphisms.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_aut_orders(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["aut_B"], 1296)
+        self.assertEqual(d["aut_S"], 1296)
+        self.assertEqual(d["S40_order"], 1296)
+
+    def test_S40_action(self):
+        d = self.d
+        self.assertEqual(d["S40_orbits_on_B"], [27])
+        self.assertEqual(d["S40_kernel_on_B"], 1)
+
+    def test_total_isomorphisms(self):
+        d = self.d
+        self.assertEqual(d["total_isomorphisms_B_to_S"], 1296)
+        self.assertEqual(d["group_preserving_isomorphisms"], 3)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
