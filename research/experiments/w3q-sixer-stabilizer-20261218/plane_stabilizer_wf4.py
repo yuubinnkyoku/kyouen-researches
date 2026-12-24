@@ -1,4 +1,4 @@
-"""Plane41 stabilizer H is W(F4); its line kernel K is W(D4) (K3138).
+"""Plane41 stabilizer H is W(F4); its line kernel K is W(D4) (K3140).
 
 We enumerate W(E6) from e6.generators() and take H = stabilizer of plane 41
 (order 1152).  Its action on the 3 lines of plane41 gives a map H -> S3

@@ -9970,7 +9970,7 @@ def gate_tritangent_distance_transitive():
 
 
 def gate_plane_stabilizer_wf4():
-    """Plane41 stabilizer H is W(F4), line kernel K is W(D4) (K3138)."""
+    """Plane41 stabilizer H is W(F4), line kernel K is W(D4) (K3140)."""
     import json
     with open(os.path.join(OUT, "plane_stabilizer_wf4.json"),
               encoding="utf-8") as fh:

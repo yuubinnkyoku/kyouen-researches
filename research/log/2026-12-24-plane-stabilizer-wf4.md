@@ -1,9 +1,9 @@
 # plane41 stabilizer H ≅ W(F4), line kernel K ≅ W(D4) (新ゴール round 52 / 丸 426–428, 2026-12-24)
 
 round 52 は K3137 の plane41 stabilizer (order1152) の内部構造を解析し、
-**H ≅ W(F4)**、**K ≅ W(D4)** の強い同定証拠を得た (K3138)。
+**H ≅ W(F4)**、**K ≅ W(D4)** の強い同定証拠を得た (K3140)。
 
-## K3138: plane stabilizer (plane_stabilizer_wf4.py)
+## K3140: plane stabilizer (plane_stabilizer_wf4.py)
 
 - W(E6) 51840 を列挙; plane41 stabilizer **H order=1152**。
 - H は plane の3線 [9,14,15] を置換 → H→S3 全射 (image order6);
@@ -26,11 +26,13 @@ round 52 は K3137 の plane41 stabilizer (order1152) の内部構造を解析�
 ## 検証・数値
 
 - **968 ゲート 0 失敗** (前回 965 + WF4STAB 3)、**645 テスト OK** (前回 642 + 3)。
-- K3138 validation エラー 0。
-- 新規 K: **K3138**。
+- K3140 validation エラー 0。
+- 新規 K: **K3140**。
 - 新規 script: `plane_stabilizer_wf4.py`;
   出力: `output/plane_stabilizer_wf4.{json,log}`,
   `output/run_round52_checks.log`。
+- 注: 当初 K3138 として push したが、他レーンが K3138-oddq-shadow-kernel-identity と
+  K3139 を使用したため **K3140 へ再採番** (自分のファイル・参照のみ更新)。
 - opencode deepseek/muse は free usage limit 継続。
 
 ## 残る問い・次の方向
@@ -45,4 +47,4 @@ round 52 は K3137 の plane41 stabilizer (order1152) の内部構造を解析�
 
 - `plane_stabilizer_wf4.py`
 - `output/plane_stabilizer_wf4.{json,log}`, `output/run_round52_checks.log`
-- K: `research/knowledge/items/K3138-plane-stabilizer-wf4-kernel-wd4.md`
+- K: `research/knowledge/items/K3140-plane-stabilizer-wf4-kernel-wd4.md`

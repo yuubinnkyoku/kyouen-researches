@@ -7085,7 +7085,7 @@ class TritangentDistanceTransitiveTests(unittest.TestCase):
 
 
 class PlaneStabilizerWF4Tests(unittest.TestCase):
-    """Plane41 stabilizer H is W(F4), kernel K is W(D4) (K3138)."""
+    """Plane41 stabilizer H is W(F4), kernel K is W(D4) (K3140)."""
 
     @classmethod
     def setUpClass(cls):

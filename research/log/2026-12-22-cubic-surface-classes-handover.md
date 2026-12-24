@@ -2636,7 +2636,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-24-plane-stabilizer-wf4.md`。
 
-- K3138: H order1152 ≅ W(F4) (order distribution/classes25/center2 一致),
+- K3140: H order1152 ≅ W(F4) (order distribution/classes25/center2 一致),
   K order192 ≅ W(D4) (distribution/classes13 一致); H orbits [24,3],
   K orbits [8,8,8,1,1,1]; H→S3 全射, kernel K。
 - 新ゲート WF4STAB/* 3 → **968 ゲート / 645 テスト** (0 failed, OK)。

@@ -1,5 +1,5 @@
 ---
-id: K3138
+id: K3140
 title: "**plane41 stabilizer H ≅ W(F4) (order1152), plane-line kernel K ≅ W(D4) (order192)**: H の 27 lines への作用は orbits **3+24**、3 plane lines への作用で H→S3 全射 (image order6)、kernel K が3線を個別固定。**H の element-order distribution は W(F4) と完全一致** {1:1,2:139,3:80,4:228,6:464,8:144,12:96}; **K は W(D4) と一致** {1:1,2:43,3:32,4:84,6:32}; class 数 H/W(F4)=**25** (class sizes も一致), K/W(D4)=**13** (sizes 一致), center 2 対2。K の 27 lines orbits は **8,8,8,1,1,1** (plane の3線 [9,14,15] は固定、他24は3つの8-orbit)。"
 kind: computation
 status: computed

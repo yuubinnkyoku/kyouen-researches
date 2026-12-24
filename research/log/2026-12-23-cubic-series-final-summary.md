@@ -759,6 +759,6 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-24-plane-stabilizer-wf4.md`。
 
-- K3138: H order1152, K order192, image S3 order6; H orbits [24,3], K [8,8,8,1,1,1];
+- K3140: H order1152, K order192, image S3 order6; H orbits [24,3], K [8,8,8,1,1,1];
   H order dist = W(F4), K dist = W(D4); classes H25/WF4 25, K13/WD4 13; center2。
-- 検証: **968 ゲート 0 失敗 / 645 テスト OK**; K3138 validation エラー 0。
+- 検証: **968 ゲート 0 失敗 / 645 テスト OK**; K3140 validation エラー 0。
