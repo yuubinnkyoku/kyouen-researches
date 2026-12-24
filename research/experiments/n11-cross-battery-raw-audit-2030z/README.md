@@ -48,3 +48,9 @@ run by the 2030z long-lane session. No new measurements; audit only.
   key (274599) audited 5/5 PASS (all LOSS(2) @15M). Cumulative:
   285 done keys, 0 FAIL.
 - audit-results.json updated: 9498 kit 40 audited keys, 7626 kit 45.
+
+## Addendum-3 (21:3xZ)
+
+- 9498 ck26 keys (323823, 322957, 320971) audited 3/3 PASS
+  (all LOSS(2) @15M). Cumulative: 288 done keys, 0 FAIL.
+- audit-results.json updated: 9498 kit 43 audited keys.

@@ -4,8 +4,8 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 285,
-  "resolvedLoss2": 284,
+  "doneKeysAudited": 288,
+  "resolvedLoss2": 287,
   "indetAt30M": 1,
   "fail": 0,
   "k18calKitsPass": 8,
@@ -21,7 +21,8 @@
   "Slice logs absent at audit time: 6126: 185847, 218829; 9496: 199231; 12255: 168564, 343776.",
   "Addendum (21:05Z): 9498 ck22+ck23 keys 316446/87514/307069/296838 audited 4/4 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, slice KEY_DONE==done marker, values match the ck22/ck23 commit messages). 9498 cumulative audited: 36/36.",
   "Tooling: open_url can strip a single trailing newline from fetched raw content (observed on legal-296838.txt, 108 bytes on main vs 107 fetched); when blob sha mismatches by exactly 1 byte, retry verification with content+\\n before treating the file as unverifiable.",
-  "Addendum-2 (21:2xZ): 9498 ck24/ck25 keys (283617/264457/239555/324031) and 7626 ck29 key (274599) audited 5/5 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, legal/slice consistent, values match the ck24/ck25/ck29 commit messages; 274599 third ttOverwrites=4622927 matches ck29). Cumulative: 285 done keys, 0 FAIL. Raw fetch note: raw.githubusercontent.com rate-limits 25 parallel open_url calls (15/25 returned a notice page); sequential retry with per-call spacing recovered all files byte-exact."
+  "Addendum-2 (21:2xZ): 9498 ck24/ck25 keys (283617/264457/239555/324031) and 7626 ck29 key (274599) audited 5/5 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, legal/slice consistent, values match the ck24/ck25/ck29 commit messages; 274599 third ttOverwrites=4622927 matches ck29). Cumulative: 285 done keys, 0 FAIL. Raw fetch note: raw.githubusercontent.com rate-limits 25 parallel open_url calls (15/25 returned a notice page); sequential retry with per-call spacing recovered all files byte-exact.",
+  "Addendum-3 (21:3xZ): 9498 ck26 keys (323823/322957/320971) audited 3/3 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, values match the ck26 commit message). Cumulative: 288 done keys, 0 FAIL."
  ],
  "kits": {
   "n11-6126-battery-0057z-20261223": {
@@ -690,9 +691,9 @@
    ]
   },
   "n11-9498-battery-1400z-20261223": {
-   "done": 40,
-   "pass": 40,
-   "note": "32 keys audited in the initial 2030z pass; 4 ck22/ck23 keys (316446/87514/307069/296838) audited in the 21:05Z addendum; 4 ck24/ck25 keys (283617/264457/239555/324031) audited in the 21:2xZ addendum-2, all PASS",
+   "done": 43,
+   "pass": 43,
+   "note": "32 keys in the initial 2030z pass; ck22/ck23 keys (21:05Z addendum), ck24/ck25 keys (21:2xZ addendum-2), ck26 keys 323823/322957/320971 (21:3xZ addendum-3), all PASS",
    "keys": [
     {
      "k": "137762",
@@ -1093,6 +1094,36 @@
      "ta": 15000000,
      "l": 104,
      "f": "ck25-addendum-2"
+    },
+    {
+     "k": "323823",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3887933,
+     "tn": 4498843,
+     "ta": 15000000,
+     "l": 100,
+     "f": "ck26-addendum-3"
+    },
+    {
+     "k": "322957",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4394565,
+     "tn": 5070415,
+     "ta": 15000000,
+     "l": 109,
+     "f": "ck26-addendum-3"
+    },
+    {
+     "k": "320971",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3599519,
+     "tn": 4134071,
+     "ta": 15000000,
+     "l": 99,
+     "f": "ck26-addendum-3"
     }
    ]
   },

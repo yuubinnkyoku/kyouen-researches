@@ -90,3 +90,13 @@
   parallel fetch (15/25 notice pages); sequential retry recovered
   every file byte-exact against the fresh listing's git blob sha1.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-3 (2030z, 2026-12-24 ~21:35Z)
+
+- 9498 ck26 keys (323823, 322957, 320971) audited 3/3 PASS, 0 FAIL:
+  all LOSS(2) @15M, gate pp1-pp4 node-exact with pinned flags,
+  third A/B pair-identical clean, legal/slice consistent, values
+  match the ck26 commit message.
+- Cumulative audit: 288 done keys across 8 kits, 0 FAIL
+  (274934 remains the single INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
