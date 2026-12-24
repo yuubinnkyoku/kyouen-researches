@@ -1,6 +1,6 @@
 ---
 id: K3162
-title: C'行列E_qの0/1コア還元 (Lemma CR) — det E = ±2^(h-1) det C と dim ker B = v2(det C)
+title: C'行列E_qの0/1コア還元 (Lemma CR) — det E = ±2^(h-1) det C (proved)、dim ker B ≤ v2(det C) (等号は q≤43 で計算)
 kind: proposition
 status: proved
 topics: oddq, cprime, z-kill, linear-algebra, determinant
@@ -23,13 +23,13 @@ artifacts:
     role: verifier
     note: "コア構成・det E = ±2^(h-1) det C 厳密検証・ker B 突合せ (CR1–CR4)"
   - path: research/experiments/oddq-cprime-core-0400z-20261224/outputs/core_all.json
-    role: output
-    note: "q<=37 全検証データ: det C, v2(det C), dim ker B 突合せ, 奇素数 corank"
+    role: data
+    note: "q<=43 全検証データ: det C, v2(det C), dim ker B 突合せ, 奇素数 corank"
   - path: research/experiments/oddq-cprime-core-0400z-20261224/outputs/snf_core.json
-    role: output
-    note: "SNF(C_q) (q<=37、整数 SNF と Fraction SNF の 2 実装突合せ)"
+    role: data
+    note: "SNF(C_q) (q<=43、整数 SNF と Fraction SNF の 2 実装突合せ)"
   - path: research/experiments/oddq-cprime-core-0400z-20261224/notes/notes-0400z.md
-    role: notes
+    role: log
     note: "証明とデータの詳細"
 date: 2026-12-24
 ---
@@ -53,36 +53,63 @@ R_i ← R_i − R_0 (i≥1) で第1列は (1,0,...,0)^T、右下ブロックは
 Enorm[i][j] − 1 ∈ {0,−2}。第1列で展開して 2^(h-1) をくくり出すと
 det C が出る。∎
 
-## 帰結 (proved)
+## 帰結
 
-- Lemma SNF (K3138) との比較で **dim ker2 B(E) = v2(det C)**、
-  odd(det E) = ±odd(det C)。
-- U1 (全奇素数 q で det E_q ≠ 0) ⟺ 次数 (q−1)/2 の 0/1 行列 C_q が
-  全ての q で非特異。
-- 影例外 (q=11,17) ⟺ 4 | det C_q。
+- (proved) odd(det E) = ±odd(det C)。det M' = det M / 2^(h−1)
+  (M' = [m_1; (m_i−m_1)/2]) と Lemma SNF (K3138: v2(det M) ≥
+  (h−1) + dim ker2 B(M)) から **dim ker2 B(E) ≤ v2(det C)**。
+- (computed、q ≤ 43 で等号) **dim ker2 B(E) = v2(det C)**
+  (core_all.json の CR3。一般の ±1 行列では偽になりうる
+  (例: M' = diag(4,1) 相当で v2 > dim ker) ので、E_q に関する
+  等号は有限検証であり全称主張ではない)。
+- (proved) U1 (全奇素数 q で det E_q ≠ 0) ⟺ 各 q で det C_q ≠ 0。
+- (computed) 影例外 (q=11,17,41) ⟺ 4 | det C_q (観測では
+  v2(det C) ∈ {0, 2} のみ)。proved な方向は影例外 ⟹ 2 | det C。
 
-## 有限データ (computed, q ≤ 37)
+## 有限データ (computed, q ≤ 43)
 
-det C_q = 1, 1, 1, −4, −3, 4, −9, 49, −125, 9409(=97²), 326041(=571²)
-(q = 3,5,7,11,13,17,19,23,29,31,37)。全 q で dim ker B = v2(det C) が
-成立、det E = ±2^(h-1) det C も厳密に成立 (core_all.json)。
+det C_q = 1, 1, 1, −4, −3, 4, −9, 49, −125, 9409(=97²), 326041(=571²),
+322580 (=2²·5·127²), −1121481 (=−1059² = −(3·353)²)
+(q = 3,5,7,11,13,17,19,23,29,31,37,41,43)。
+全 q で dim ker B = v2(det C) が成立 (q=43 は v2=0, dim ker B=0)、
+det E = ±2^(h-1) det C も厳密に成立 (core_all.json)。
 
 SNF(C_q) = [1^(n-2), γ, δ] (n = h-1) で最後の 2 因数以外は全て 1
 (2 種の独立 SNF 実装で一致、snf_core.json)。γ = δ は
-q = 5,7,11,17,19,23,31,37、例外は q=13 ([1^5, 3])、
-q=29 ([1^12, 5, 25])、q=41 (奇数部 5·127² が非平方)。
-coker(C_q) ≅ (Z/γ)²。
+q = 5,7,11,17,19,23,31,37,43 (q=43 は [1^19, 1059, 1059])、
+例外は q=13 ([1^5, 3])、q=29 ([1^12, 5, 25])、
+q=41 ([1^18, 254, 1270] = 2·127 と 2·5·127、非ペア)。
+γ = δ のとき coker(C_q) ≅ (Z/γ)²。
 
-## 重要な負の結果 (heuristic、過大主張の防止)
+## 重要な負の結果とその限界 (heuristic、過大主張の防止)
 
-SNF 奇数因数のペア (det の奇数部が平方) は E_q に特有ではない:
-ランダム ±1 行列でも n=6: 97.5%、n=8: 88.1%、n=10: 65.2% で起こる
-(300 サンプル、blocks_all.json の MC 基準線)。
-E_q に特殊なのは 2 進側 (dim ker B = 0 が 9/11、基準線 ≈30%) と
-det C_q の極端な小ささ (q=37 で 0/1 Hadamard 型上界より 13.3 桁小)。
+「det の奇数部が平方」は小サイズのランダム ±1 行列でも高頻度で起こる:
+n=6: 110/117 (94.0%)、n=8: 126/143 (88.1%)、n=10: 132/177 (74.6%)
+(300 サンプル中の非特異サンプルが分母、seed=20261224、blocks_all.json)。
+ただしこの高率は **maxdet アーティファクト** である: m=n−1 が小さいとき
+|det C| ≤ maxdet(m) (m=4: 3, m=5: 5) しか取れず、奇数部はほぼ 1 に限られる。
+m=4 では完全列挙で厳密に確定する: 65536 個中非特異 22560、
+det 分布 {±1: 10020, ±2: 1200, ±3: 60}、奇数部 {1: 22440, 3: 120}、
+P(奇数部平方 | 非特異) = 22440/22560 = 0.994681 (exact)。
+したがってこの基準線は E_q の実際のサイズ (n≈20、|det C_q| は高々 10^6 台
+だがランダム行列の |det| は桁違いに大きい) には外挿できず、
+E_q サイズでランダム行列の奇数部が平方になる確率は heuristic に ≈0
+(大きさ N のランダム整数が平方である確率 ~1/(2√N))。
+結論: 97², 571², 1059² のような E_q の平方奇数部は小サイズ基準線では
+説明できず、サイズ相当の比較は未測定というのが正しい状態。
+
+E_q に確実に特殊なのは 2 進側: dim ker B = 0 は q=3..43 の 13 素数中 10
+(例外 q=11,17,41 は全て dim 2)。ランダム 0/1 行列の基準線は
+P(det C 奇数) = P(F_2 非特異) = ∏_{i=1..m}(1−2^{−i})
+(m=19 で ≈0.289) と厳密に与えられ、m=4 の完全列挙で
+20160 = ∏(2^4−2^{i−1}) と検証済み。約 29% 基準線に対し E_q は 77%。
+det C_q の極端な小ささ (q=37 で 0/1 Hadamard 型上界より 13.3 桁小) も
+特殊構造のままである。
 
 ## 限界・未解決
 
 - det C_q の一般公式は未確定 (97, 571 などの素数平方パターン)。
-- dim ker B の一般則 (q=11,17 以外で 0 かどうか) は未解決。
-  q=41,43,47,53 のデータは K3164。
+- dim ker B の一般則は未解決。q=41 も dim 2 (4 | det C_q) と判明し、
+  影例外は {11, 17, 41}、q=43 は 0。q=47,53 は環境制約で未抽出 (K3164)。
+- E_q サイズ (n≈20) のランダム ±1 行列に対する「奇数部平方」の
+  サイズ相当基準線は未測定 (小サイズ基準線は maxdet アーティファクト)。

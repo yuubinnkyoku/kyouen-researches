@@ -1,0 +1,138 @@
+{
+ "results": [
+  {
+   "q": 3,
+   "core_order": 1,
+   "snf_nonone": [],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": false
+  },
+  {
+   "q": 5,
+   "core_order": 2,
+   "snf_nonone": [],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": false
+  },
+  {
+   "q": 7,
+   "core_order": 3,
+   "snf_nonone": [],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": false
+  },
+  {
+   "q": 11,
+   "core_order": 5,
+   "snf_nonone": [
+    2,
+    2
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": true
+  },
+  {
+   "q": 13,
+   "core_order": 6,
+   "snf_nonone": [
+    3
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": false
+  },
+  {
+   "q": 17,
+   "core_order": 8,
+   "snf_nonone": [
+    2,
+    2
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": true
+  },
+  {
+   "q": 19,
+   "core_order": 9,
+   "snf_nonone": [
+    3,
+    3
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": true
+  },
+  {
+   "q": 23,
+   "core_order": 11,
+   "snf_nonone": [
+    7,
+    7
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": true
+  },
+  {
+   "q": 29,
+   "core_order": 14,
+   "snf_nonone": [
+    5,
+    25
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": false
+  },
+  {
+   "q": 31,
+   "core_order": 15,
+   "snf_nonone": [
+    97,
+    97
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": true
+  },
+  {
+   "q": 37,
+   "core_order": 18,
+   "snf_nonone": [
+    571,
+    571
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": true
+  },
+  {
+   "q": 41,
+   "core_order": 20,
+   "snf_nonone": [
+    254,
+    1270
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": false
+  },
+  {
+   "q": 43,
+   "core_order": 21,
+   "snf_nonone": [
+    1059,
+    1059
+   ],
+   "agree_two_impls": true,
+   "product_eq_absdet": true,
+   "paired_last_two": true
+  }
+ ],
+ "implementations": "snf_int (integer min-|piv|) vs snf_fraction (Fraction)"
+}

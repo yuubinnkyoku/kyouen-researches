@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/user/kit0400z/scripts/cprime_extend.py", line 25, in <module>
+    from cprime_data import extract
+  File "/home/user/kit0400z/scripts/cprime_data.py", line 19, in <module>
+    from oddq_census_q19 import apply_patch, structure
+ModuleNotFoundError: No module named 'oddq_census_q19'
+[05:00:45] q=41: extracting model data ...
+q=41: h=21 pairs, 21 asym rows, 420 sec entries (413.6s)
+[05:07:39] q=41: h=21 detE=338249646080 v2=22 (h-1+kerB=22, eq=True) dim_kerB=2 detF=-271368064900 (414.1s)
+[05:07:39] q=43: extracting model data ...
+q=43: h=22 pairs, 22 asym rows, 462 sec entries (267.2s)
+[05:12:07] q=43: h=22 detE=2351916122112 v2=21 (h-1+kerB=21, eq=True) dim_kerB=0 detF=- (268.0s)
+[05:12:07] q=47: extracting model data ...
