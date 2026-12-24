@@ -100,3 +100,23 @@ cprime_data_q59/q67/q71 [1550z 系]・cprime_data_q83 [1730z stack4]・
 cprime_data_q89 [1730z fast5・本セッション出版]。
 
 2 回実行で outputs は byte-identical (決定性確認済み)。
+
+## Addendum 1 (同セッション・Commit 4): DIVISOR-ORBIT (K3204) の抽出データ検証を q=47/53 に拡張 — 抽出済み全素数で完結
+
+K3207 と同じ「出版済みデータの検定カバレッジ」視点で、K3204
+(DIVISOR-ORBIT-ZEROSUM・定理自体は全称 proved) の抽出データ検証
+(1630z light スイープ q=3..43 + 1850z 追補 59,67,71,73,79,83 +
+K3206 post 解析の 89) に **q=47/53 (0630z 出版データ) が抜けて
+いる**ことを発見し、`scripts/divisor_orbits_published_data.py`
+(1630z 出版 `divisor_orbits.py` の do0_sanity + sweep を出版済み
+抽出データに直接適用・再抽出なし) で埋めた:
+
+- q=47 (ncls=48・d=41): pass = {1,2,3,4,6,8,12,16,24} = 真因数集合・
+  converse OK
+- q=53 (ncls=54・d=45): pass = {1,2,3,6,9,18,27} = 真因数集合・
+  converse OK
+
+**これで抽出データ検証は抽出済み全素数で完結** (q ≤ 89)。
+定理は全称 proved なのでこれは確認 (corroboration) であり新数学
+ではないが、カバレッジの穴は埋めた。K3204 item に追補 2 として
+記録済み。

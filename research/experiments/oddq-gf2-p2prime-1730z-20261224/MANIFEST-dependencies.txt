@@ -22,3 +22,13 @@ f233d5e076529e3510e6ad014b0a86b81973b862536d8adc7e83aad2b35cbd3c  ext_seq.json [
 # q53 data files) and QS = [5,11,17,23,29,41,47,53,59,71,83,89].
 # All 8 previously published primes reproduce their published values
 # exactly (gf2_functionals.json 1550z vs this kit's regenerated copy).
+#
+# Addendum 1 (divisor-orbit sweep on published q47/q53 data):
+# scripts/divisor_orbits_published_data.py imports do0_sanity + sweep from
+# the published 1630z kit script (byte-exact):
+69b9b3eb062f8c323639c33c9b787decb2eaaf1273d596ca5c0586d22fab0ff1  divisor_orbits.py [oddq-divisor-orbits-1630z-20261224]
+# which in turn needs the 0400z core scripts (byte-exact, verified):
+#   oddq_norm_model.py / oddq_norm_model_fast.py / oddq_census_q19.py /
+#   cprime_data.py  (sha256 as in the 0400z MANIFEST; the sweep itself
+#   performs NO re-extraction - it loads data/cprime_data_q47.json and
+#   data/cprime_data_q53.json, the byte-exact published 0630z copies).
