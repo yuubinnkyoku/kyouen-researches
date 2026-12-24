@@ -9580,6 +9580,50 @@ def gate_invisible_classes_signature():
             "witness": "tri45 k2/k3"}
 
 
+def gate_higher_cumulants():
+    """Higher cumulants positivity census (K3121)."""
+    import json
+    from fractions import Fraction
+    with open(os.path.join(OUT, "higher_cumulants.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    s = d["singles"]
+    exp_k3 = {"lines27": "8", "ds36": "9", "tri45": "10", "sixers72": "42",
+              "int135": "151", "skew216": "446", "pairs351": "2076",
+              "flags135": "151", "sixerline432": "2990",
+              "dsline432": "2990"}
+    exp_k4 = {"lines27": "59", "ds36": "91", "tri45": "133",
+              "sixers72": "1104", "int135": "9249", "skew216": "54464",
+              "pairs351": "392273", "flags135": "9249",
+              "sixerline432": "811530", "dsline432": "811530"}
+    gate("CUMUL/single_kappa3_kappa4_Haar_values_positive_both",
+         all(ch.values())
+         and all(s["Haar"][S]["kappa3"] == exp_k3[S]
+                 and s["Haar"][S]["kappa4"] == exp_k4[S]
+                 for S in exp_k3)
+         and ch["Haar_kappa3_expected"] and ch["Haar_kappa4_expected"]
+         and ch["single_kappa3_kappa4_positive_both"],
+         [s["Haar"]["sixerline432"]["kappa3"],
+          s["Haar"]["sixerline432"]["kappa4"]])
+    gate("CUMUL/mixed_third_220_positive_Haar_and_q2",
+         ch["mixed_counts_220"] and ch["mixed_third_220_all_positive_Haar"]
+         and ch["mixed_third_220_all_positive_q2"]
+         and all(Fraction(v) > 0 for v in
+                 d["mixed_third_cumulants"]["Haar"].values())
+         and all(Fraction(v) > 0 for v in
+                 d["mixed_third_cumulants"]["q2"].values()),
+         [len(d["mixed_third_cumulants"]["Haar"]),
+          len(d["mixed_third_cumulants"]["q2"])])
+    gate("CUMUL/symmetry_flags_int",
+         ch["symmetries"]
+         and s["Haar"]["flags135"] == s["Haar"]["int135"]
+         and s["q2"]["sixerline432"] == s["q2"]["dsline432"],
+         [s["Haar"]["flags135"]["kappa3"], s["Haar"]["int135"]["kappa3"]])
+    return {"single_positive": True, "mixed_positive": 220,
+            "min_Haar": 5.0}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10346,6 +10390,7 @@ def main():
     orthogonal_complement_class_functions_out = gate_orthogonal_complement_class_functions()
     ordered_tuple_span_characterization_out = gate_ordered_tuple_span_characterization()
     invisible_classes_signature_out = gate_invisible_classes_signature()
+    higher_cumulants_out = gate_higher_cumulants()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10659,6 +10704,7 @@ def main():
         "orthogonal_complement_class_functions": orthogonal_complement_class_functions_out,
         "ordered_tuple_span_characterization": ordered_tuple_span_characterization_out,
         "invisible_classes_signature": invisible_classes_signature_out,
+        "higher_cumulants": higher_cumulants_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

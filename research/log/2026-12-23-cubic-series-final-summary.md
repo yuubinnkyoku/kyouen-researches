@@ -633,3 +633,13 @@ trace モーメントの文献照合、twist/H¹。
   ordered-tuple chars は row のみの関数なので C14 無視・C12/C13 不区別;
   subset は tri45 k=2 (4 vs0)・k=3 (C14=3) で分離。
 - 検証: **932 ゲート 0 失敗 / 609 テスト OK**; K3120 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 42 / 丸 404–406): 高次 cumulants の正値性
+
+詳細: `research/log/2026-12-24-higher-cumulants-positivity.md`。
+
+- K3121: single κ3,κ4 (Haar/q2) 全て正; 全220 mixed third cumulants が
+  Haar・q2 両方で厳密に正 (zeros/negatives 0)。
+- 検証: **935 ゲート 0 失敗 / 612 テスト OK**; K3121 validation エラー 0。

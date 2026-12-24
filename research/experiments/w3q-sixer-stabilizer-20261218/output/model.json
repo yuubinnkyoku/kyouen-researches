@@ -13777,10 +13777,34 @@
    ],
    "gate": "INVCLASS/all_checks",
    "ok": true
+  },
+  {
+   "detail": [
+    "2990",
+    "811530"
+   ],
+   "gate": "CUMUL/single_kappa3_kappa4_Haar_values_positive_both",
+   "ok": true
+  },
+  {
+   "detail": [
+    220,
+    220
+   ],
+   "gate": "CUMUL/mixed_third_220_positive_Haar_and_q2",
+   "ok": true
+  },
+  {
+   "detail": [
+    "151",
+    "151"
+   ],
+   "gate": "CUMUL/symmetry_flags_int",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 932,
+ "gates_total": 935,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -13905,6 +13929,11 @@
   ],
   "dim_End_W": 848,
   "dim_V": 1881
+ },
+ "higher_cumulants": {
+  "min_Haar": 5.0,
+  "mixed_positive": 220,
+  "single_positive": true
  },
  "incidence": {
   "collision": [

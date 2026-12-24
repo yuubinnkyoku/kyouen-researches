@@ -6749,6 +6749,38 @@ class InvisibleClassesSignatureTests(unittest.TestCase):
         self.assertEqual(self.d["C14_row"], [0] * 10)
 
 
+class HigherCumulantsTests(unittest.TestCase):
+    """Higher cumulants positivity census (K3121)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "higher_cumulants.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_single_kappa(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["singles"]["Haar"]["sixerline432"]["kappa3"],
+                         "2990")
+        self.assertEqual(d["singles"]["Haar"]["sixerline432"]["kappa4"],
+                         "811530")
+        self.assertTrue(d["checks"]["single_kappa3_kappa4_positive_both"])
+
+    def test_mixed_220(self):
+        d = self.d
+        self.assertEqual(len(d["mixed_third_cumulants"]["Haar"]), 220)
+        self.assertEqual(len(d["mixed_third_cumulants"]["q2"]), 220)
+        self.assertTrue(d["checks"]["mixed_third_220_all_positive_Haar"])
+        self.assertTrue(d["checks"]["mixed_third_220_all_positive_q2"])
+
+    def test_symmetry(self):
+        d = self.d
+        self.assertTrue(d["checks"]["symmetries"])
+        self.assertEqual(d["singles"]["Haar"]["flags135"],
+                         d["singles"]["Haar"]["int135"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

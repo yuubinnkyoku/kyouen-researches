@@ -596,3 +596,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `INVCLASS/*` (3) → **932 ゲート 0 失敗 / 609 テスト OK**。
 詳細ログ `2026-12-24-invisible-classes-signature.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 42 / 404–406): 高次 cumulants の正値性
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3121](../knowledge/items/K3121-higher-cumulants-positivity.md) | computation | computed | **higher cumulants**: single κ3,κ4 positive; all 220 mixed third cumulants strictly positive at Haar and q=2 |
+
+新ゲート `CUMUL/*` (3) → **935 ゲート 0 失敗 / 612 テスト OK**。
+詳細ログ `2026-12-24-higher-cumulants-positivity.md`。
