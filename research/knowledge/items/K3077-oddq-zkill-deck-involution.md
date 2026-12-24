@@ -10,7 +10,7 @@ aliases:
 - Theorem S (split uniformity, universal proof): G(r) = N_u(X−rho1Y)(X−rho2Y) at (X,Y)=(Ar+B,Cr−A) factors as N_u(A−rho1C)(A−rho2C)(r−rho2)(r−rho1) by SWAP, so N/G ≡ kappa' = N_u/Lambda = (A²+BC)^{−1} (second use of SWAP in Lambda = N_uA²+nAC+N_vC² = N_u(A²+BC)); since N(x_r)/N(x_iota(r)) = kappa'·(Cr−A)² and same point orbit ⟺ norm ratio in (GF(q)*)² (g2^{2(q+1)} = squares of GF(q)*), every class of L has split character chi_q(kappa') = chi_q(A²+BC), independent of the class
 - Theorem SZ (sigma dichotomy, universal proof): fixed points of iota solve Cr²−2Ar−B=0 with discriminant 4(A²+BC); size-1 fibers = fixed points = tangent classes; tangent count is even (sum_c |L∩Z_c| = q+1) and at most 2, so {0,2}; parabolic case A²+BC=0 (one fixed point) is excluded by parity; hence sigma(L)=+1 iff hyperbolic iff 2 tangent classes iff asymmetric M-pair, sigma(L)=−1 iff elliptic iff 0 tangent classes iff twin M-pair
 - consequence for C': with SZ the asymmetric z-rows all have sigma_j=+1 (every non-tangent pair contributes exactly ±2 at one secant class, no external pairs), twin rows vanish (CC2/K3067), so C' reduces to the pure combinatorial impossibility of the rigid sign system; delta_{P,j} (orbit half-bit) is NOT determined by the product N1N2 (needs mod 4(q+1) data)
-scope: 全奇素数 q、W(3,q) ノルム模型の全非拡散線。接線クラス数と M-対型(非対称/双璧)の一致は模型の双璧判定(structure() の col(j)=col(Mj) ⟺ profile 1 なし)による模型事実で、q≤31 の全走行で検証済み(CC2 と同源)。A²+BC≠0(放物型排除)も同じ検証に含まれる。
+scope: 全奇素数 q、W(3,q) ノルム模型の全非拡散線。接線クラス数と M-対型(非対称/双璧)の一致は、2026-12-24 の K3126 Lemma TWIN-Δ により直接証明に格上げされた(旧: structure() 判定による模型事実、q≤31 全走行検証)。A²+BC≠0(放物型排除)も同じ検証に含まれる。
 evidence: 証明は research/experiments/oddq-zkill-2015z-20261223/notes/zkill-structure.md §1–4(成分展開・因数分解のみ、有限計算に依存しない)。機械検証 deck_analysis.py: D1(SWAP 恒等式)・D2(kappa'=(A²+BC)^{−1} の GF(q) 元としての一致)・T1(N/G∈GF(q))・T2(psi=chi_q(N/G) は不動点で+1・他で一定)・T3(不動点=接線クラス、非対称2/双璧0)・T4(sigma と M-対型の一致)が q∈{5,7,11,13,17,19,23,29,31} の全 M-対代表で ALL PASS、全ケース SWAP。
 relations:
 - type: depends_on
@@ -19,6 +19,9 @@ relations:
 - type: related
   target: K3071
   note: t-パラメータ化・Gram 行列の文脈。SZ により K3071 系の解析で非対称行 sigma=+1 を仮定不要にできる
+- type: related
+  target: K3126
+  note: "K3126 Lemma TWIN-Δ(双璧ブリッジ)は本項の Theorem S・SZ が本体。K3126 は本項が模型事実として残した「接線クラス数 ⟺ M-対型」の直接証明を与え、Thm S/SZ を Δ≡0 (CC2 幾何学的方向) に接続した"
 artifacts:
 - path: research/experiments/oddq-zkill-2015z-20261223/notes/zkill-structure.md
   role: proof-note
@@ -26,6 +29,9 @@ artifacts:
 - path: research/experiments/oddq-zkill-2015z-20261223/scripts/deck_analysis.py
   role: verifier
   note: D1,D2,T1-T4 の機械検証(q≤31)
+- path: research/experiments/oddq-twin-bridge-0100z-20261224/notes/twin-bridge.md
+  role: proof
+  note: "Thm S/SZ からの Lemma TWIN-Δ の導出(2026-12-24 0100z)。本項の模型事実の直接証明と K3053/K3067/K3079 への CC2 接続"
 ---
 
 # デッキ対合定理(Theorem S・SZ)
@@ -67,6 +73,7 @@ K3067 の z-体系で非対称行は全て σ_j=+1(全ペア ±2 寄与・外部
 ## 限界・未解決
 
 - C' 自体の全称証明は未解決(K3078 が q≤23 の厳密 DFS 検証)。
-- 接線クラス数 ⟺ M-対型 の一致は模型事実(q≤31 検証・CC2 と同源の
-  structure() 判定)。直接証明は今後課題。
+- 接線クラス数 ⟺ M-対型 の一致は **K3126 Lemma TWIN-Δ (2026-12-24)
+  で直接証明された**(旧: 模型事実・q≤31 検証)。Thm S/SZ から
+  Δ≡0 (CC2 幾何学的方向) への接続も同時に閉じた。
 - δ_{P,j} の閉形式(半ビット)は未解決。
