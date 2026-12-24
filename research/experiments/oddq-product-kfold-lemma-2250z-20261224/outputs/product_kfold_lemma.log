@@ -1,0 +1,10 @@
+RREF unit tests: PASS
+(5,3) k=2 regression: N=15 dim=6 shift=True |S|=9 zeroset==S: True all_words_vanish=True witness_outside=True dual_char=True dim_cnt=True
+(3,5,7) k=3: N=105 dim=12 shift=True |S|=93 zeroset==S: True all_words_vanish=True witness_outside=True dual_char=True dim_cnt=True gf=L=12 eval=2.6s
+(3,5,11) k=3: N=165 dim=16 shift(basis)=True |S|=149 zeroset==S: True dual_char=True dim_cnt=True gf=L=20 eval=0.4s
+(3,) k=1: N=3 dim=2 |S|=1 zeroset==S: True shift=True dual_char=True
+E3xE3 (gcd=3): words=16 Aut=72 full 9-cycles=0 cyclic_equiv=False wd={'0': 1, '4': 9, '6': 6} cyc9 g1 wd_match=True cyc9 g2 wd_match=False
+E2xE3: words=8 equals_antipodal=True dim=3 shift=True
+E2xE5: words=32 equals_antipodal=True dim=5 shift=True
+E2xE2: equals_repetition=True
+ALL OK

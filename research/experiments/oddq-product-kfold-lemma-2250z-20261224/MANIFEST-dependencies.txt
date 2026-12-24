@@ -1,0 +1,9 @@
+Dependencies of oddq-product-kfold-lemma-2250z-20261224 (sha256 verified):
+
+None. product_kfold_lemma.py is deterministic pure Python 3 (standard
+library only: itertools, json, time). GF(2^L) is built from first
+principles (irreducible polynomial found by Frobenius testing, primitive
+element by order checking). All product codes are constructed from
+even-weight words; the dual is computed by an independent GF(2) RREF
+implementation (unit-tested on three known small examples). No imports
+from previously published kits and no external data.
