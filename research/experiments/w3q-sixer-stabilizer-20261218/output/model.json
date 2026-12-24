@@ -106,6 +106,11 @@
   "q17_N": 96,
   "q19_N": 57
  },
+ "c12_c13_c14_coxeter_regular": {
+  "C12": "Coxeter^2",
+  "C13": "Coxeter",
+  "C14": "regular order9"
+ },
  "c12_c13_separation": {
   "C12_C13": "fixed counts equal, cycle types differ on all 10",
   "delta_gcd": 2,
@@ -13801,10 +13806,62 @@
    ],
    "gate": "CUMUL/symmetry_flags_int",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     1,
+     -1,
+     2,
+     -1,
+     2,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ]
+   ],
+   "gate": "COXREG/charpolys_Phi3Phi12_Phi3Phi6sq_Phi9",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "COXREG/C13_sq_C12_C14_order9_Coxeter_pattern",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "C12": "(Coxeter)^2: C13^2=C12; charpoly Phi3*Phi6^2",
+     "C13": "Coxeter element: eigenvalues Coxeter exponents {1,4,5,7,8,11}; charpoly Phi3*Phi12",
+     "C14": "regular element of order 9: charpoly Phi9=t^6+t^3+1"
+    }
+   ],
+   "gate": "COXREG/orders_traces",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 935,
+ "gates_total": 938,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

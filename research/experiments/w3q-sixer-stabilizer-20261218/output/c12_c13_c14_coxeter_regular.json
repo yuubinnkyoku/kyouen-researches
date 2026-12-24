@@ -1,0 +1,75 @@
+{
+ "characteristic_polynomials_descending": {
+  "C12": [
+   1,
+   -1,
+   2,
+   -1,
+   2,
+   -1,
+   1
+  ],
+  "C13": [
+   1,
+   1,
+   0,
+   -1,
+   0,
+   1,
+   1
+  ],
+  "C14": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ]
+ },
+ "checks": {
+  "C12_charpoly_Phi3_Phi6sq": true,
+  "C13_charpoly_Phi3_Phi12": true,
+  "C13_powers_Coxeter_pattern": true,
+  "C13_squared_equals_C12": true,
+  "C14_charpoly_Phi9_t6_plus_t3_plus_1": true,
+  "C14_order9_powers_3_C11_9_C1": true,
+  "traces_orders": true
+ },
+ "expected": {
+  "C12": [
+   1,
+   -1,
+   2,
+   -1,
+   2,
+   -1,
+   1
+  ],
+  "C13": [
+   1,
+   1,
+   0,
+   -1,
+   0,
+   1,
+   1
+  ],
+  "C14": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ]
+ },
+ "interpretation": {
+  "C12": "(Coxeter)^2: C13^2=C12; charpoly Phi3*Phi6^2",
+  "C13": "Coxeter element: eigenvalues Coxeter exponents {1,4,5,7,8,11}; charpoly Phi3*Phi12",
+  "C14": "regular element of order 9: charpoly Phi9=t^6+t^3+1"
+ },
+ "title": "C12, C13, C14 as Coxeter powers / regular order-9 element"
+}

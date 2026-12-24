@@ -9624,6 +9624,35 @@ def gate_higher_cumulants():
             "min_Haar": 5.0}
 
 
+def gate_c12_c13_c14_coxeter_regular():
+    """C12,C13,C14 as Coxeter powers / regular order-9 element (K3122)."""
+    import json
+    with open(os.path.join(OUT, "c12_c13_c14_coxeter_regular.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    p = d["characteristic_polynomials_descending"]
+    gate("COXREG/charpolys_Phi3Phi12_Phi3Phi6sq_Phi9",
+         all(ch.values())
+         and p["C12"] == [1, -1, 2, -1, 2, -1, 1]
+         and p["C13"] == [1, 1, 0, -1, 0, 1, 1]
+         and p["C14"] == [1, 0, 0, 1, 0, 0, 1]
+         and ch["C12_charpoly_Phi3_Phi6sq"]
+         and ch["C13_charpoly_Phi3_Phi12"]
+         and ch["C14_charpoly_Phi9_t6_plus_t3_plus_1"],
+         [p["C12"], p["C13"], p["C14"]])
+    gate("COXREG/C13_sq_C12_C14_order9_Coxeter_pattern",
+         ch["C13_squared_equals_C12"]
+         and ch["C14_order9_powers_3_C11_9_C1"]
+         and ch["C13_powers_Coxeter_pattern"],
+         [ch["C13_squared_equals_C12"],
+          ch["C14_order9_powers_3_C11_9_C1"]])
+    gate("COXREG/orders_traces",
+         ch["traces_orders"],
+         [d["interpretation"]])
+    return {"C13": "Coxeter", "C12": "Coxeter^2", "C14": "regular order9"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10391,6 +10420,7 @@ def main():
     ordered_tuple_span_characterization_out = gate_ordered_tuple_span_characterization()
     invisible_classes_signature_out = gate_invisible_classes_signature()
     higher_cumulants_out = gate_higher_cumulants()
+    c12_c13_c14_coxeter_regular_out = gate_c12_c13_c14_coxeter_regular()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10705,6 +10735,7 @@ def main():
         "ordered_tuple_span_characterization": ordered_tuple_span_characterization_out,
         "invisible_classes_signature": invisible_classes_signature_out,
         "higher_cumulants": higher_cumulants_out,
+        "c12_c13_c14_coxeter_regular": c12_c13_c14_coxeter_regular_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

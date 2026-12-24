@@ -607,3 +607,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `CUMUL/*` (3) → **935 ゲート 0 失敗 / 612 テスト OK**。
 詳細ログ `2026-12-24-higher-cumulants-positivity.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 43 / 406–408): C12,C13,C14 の幾何的意味
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3122](../knowledge/items/K3122-c12-c13-c14-coxeter-regular-element.md) | computation | computed | **C12,C13,C14**: C13=Coxeter (Φ3Φ12, order12); C12=C13² (Φ3Φ6², order6); C14=regular order9 (Φ9=t⁶+t³+1) |
+
+新ゲート `COXREG/*` (3) → **938 ゲート 0 失敗 / 615 テスト OK**。
+詳細ログ `2026-12-24-c12-c13-c14-coxeter-regular.md`。

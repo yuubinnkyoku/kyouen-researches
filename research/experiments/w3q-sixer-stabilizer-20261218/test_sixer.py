@@ -6781,6 +6781,34 @@ class HigherCumulantsTests(unittest.TestCase):
                          d["singles"]["Haar"]["int135"])
 
 
+class CoxeterRegularElementTests(unittest.TestCase):
+    """C12,C13,C14 as Coxeter powers / regular order-9 element (K3122)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "c12_c13_c14_coxeter_regular.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_charpolys(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        p = d["characteristic_polynomials_descending"]
+        self.assertEqual(p["C13"], [1, 1, 0, -1, 0, 1, 1])
+        self.assertEqual(p["C12"], [1, -1, 2, -1, 2, -1, 1])
+        self.assertEqual(p["C14"], [1, 0, 0, 1, 0, 0, 1])
+
+    def test_coxeter_powers(self):
+        d = self.d
+        self.assertTrue(d["checks"]["C13_squared_equals_C12"])
+        self.assertTrue(d["checks"]["C14_order9_powers_3_C11_9_C1"])
+        self.assertTrue(d["checks"]["C13_powers_Coxeter_pattern"])
+
+    def test_orders_traces(self):
+        self.assertTrue(self.d["checks"]["traces_orders"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

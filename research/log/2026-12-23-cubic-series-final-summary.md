@@ -643,3 +643,14 @@ trace モーメントの文献照合、twist/H¹。
 - K3121: single κ3,κ4 (Haar/q2) 全て正; 全220 mixed third cumulants が
   Haar・q2 両方で厳密に正 (zeros/negatives 0)。
 - 検証: **935 ゲート 0 失敗 / 612 テスト OK**; K3121 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 43 / 丸 406–408): C12,C13,C14 = Coxeter / Coxeter² / regular order9
+
+詳細: `research/log/2026-12-24-c12-c13-c14-coxeter-regular.md`。
+
+- K3122: true reflection V=row3 の charpoly: C13=Φ3Φ12 (Coxeter; order12),
+  C12=Φ3Φ6² (C13²=C12; Coxeter²; order6), C14=Φ9=t⁶+t³+1 (regular order9;
+  C14³=C11, C14⁹=1)。
+- 検証: **938 ゲート 0 失敗 / 615 テスト OK**; K3122 validation エラー 0。
