@@ -219,3 +219,26 @@ q=5 の G4/G5 退化: |S_r| = 1 で 1_Sr が単列になり接線エントリ
   単一行だけで dim を主張する場合はこの依存を明示すること。
 - 整数レベルのクラス値 (A_j の整数そのもの) には構造主張しない
   (mod 4 のみ)。エントリは ±1 (q ≤ 71 の抽出データで確認)。
+
+## 追補 (1730z fastlane・Commit 6): q=47/53 の整数レベル (mod-4) 判定 — q=53 の TS1/TS3 反例が mod-4 でも確認
+
+Commit 3 (K3207) は GF(2) probe で q=53 の TS1/TS3 反例を確定
+したが、出版済み check_tau_split.py の整数レベル検定
+(TS0-TS4 + tangcorr) は q=47/53 未実施だった。同 checker
+(1550z・byte-exact) を q=47/53 に適用 (キット
+research/experiments/oddq-gf2-p2prime-1730z-20261224 Addendum 3):
+
+- **q=47 (h=24・dim 0)**: g(S)=2・g(M)=0・Δ=2 —
+  **TS0/TS1/TS2/TS3/TS4/tangcorr すべて True** (TAU-SPLIT 全検定
+  合格のまま)。h/3=8 (偶数) → P2′ 分類 (K3207) どおり g(S)=2。
+- **q=53 (h=27・dim 0)**: **g(S)=0・g(M)=2・Δ=2 — TS1=False・
+  TS3=False** (TS0/TS2/TS4/tangcorr は True)。h/3=9 (奇非素数) →
+  P2′ 分類どおり g(S)=0。g(M)=2 は単一行検定で dim>0 と誤予測
+  (false positive) — **Commit 3 の GF(2) 反例の整数レベル確認**。
+- SZ6 (s のセクター型保存・K3177 系 proved) も両素数で PASS
+  (corroboration)。
+
+これで TAU-SPLIT 検定族も抽出済み 3|h 全素数で実施済み
+(q=89 は K3206・q=47/53 は本追補・他は 1550z/1850z)。
+TS1/TS3 の反例状況 (K3207 で確定) に変更なし・q=47 は全検定
+生存のまま 9 素数目 (3|h では 11 素数目) の支持データ点。

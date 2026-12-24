@@ -162,3 +162,31 @@ E3K (K3163): 既知 6 影例外すべてで dim ker B = 2k かつ 3k | h
 有限確認)。dim = 8 等の排除は **mod-24 ヒューリスティックに条件
 付き** (mod-24 自体は conjectured・6 例外 + q ≤ 89 の陰性データ)。
 標的リストは computed (q < 2000)。全称主張なし。
+
+## Addendum 3 (同セッション・Commit 6): 1550z sector-probe family の q=47/53 適用で SECTOR-IND 抽出データ検証が完結・q=53 の TS1/TS3 反例が整数レベルでも確認
+
+同じカバレッジ視点で 1550z キットの probe family を監査した
+ところ、**check_sector_ind.py (SI0/SI1/SI1b/SI2) と
+check_tau_split.py (TS0-TS4+tangcorr) が q=47/53 (0630z 抽出
+データ) に未実施**だった (1550z は {5,…,71}+67・1850z v2 は
+{5,…,83}・q=89 は K3206)。出版済み 3 checker を load_q 拡張
+ドライバ (scripts/sector_probe_family_published_data.py) で
+q=47/53 に適用 (再抽出なし・依存は byte-exact):
+
+- **SECTOR-IND (K3201)**: q=47/53 とも dim 0 で SI0=False・
+  SI1=False・SI1b=False (行和 {0,2} で非定数) — dim-0 証明書
+  どおり・**dim>0 ⟺ SI0 は抽出済み 3|h 全 12 素数で判定済みに**
+  (反例なし)。
+- **TAU-SPLIT (K3202)**: **q=47 は TS0-TS4+tangcorr 全て True**
+  (g(S)=2・g(M)=0・Δ=2・h/3=8 偶数で P2′ 分類どおり)。
+  **q=53 は TS1=False・TS3=False** (g(S)=0・g(M)=2・Δ=2・
+  h/3=9 奇非素数で P2′ 分類どおり) — **Commit 3 の GF(2) 反例
+  (TS1「無条件に2」・TS3 単一行検定) の整数レベル (mod-4) 確認**。
+  TS0/TS2/TS4/tangcorr は両素数で True。
+- **SZ6 (verify_s_sector.py・K3177 系 proved)**: 両素数で
+  s involution・NEG-pair・sector 型保存すべて PASS
+  (corroboration)。
+
+ドライバは出版 checker 自身のループも再実行し、1550z 出版
+ALL_PASS 値 (SI: dim0=[5,23,29,71,67]・TS: 全 true) を完全再現
+(cross-check)。K3201/K3202 に追補として記録。

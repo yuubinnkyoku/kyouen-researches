@@ -176,3 +176,22 @@ sel/u 分岐込み) なので、T3-CF チェーン (K3195/K3196/K3197・
 縮小される (ただし TAU-SPLIT の分解を仮定)。
 詳細・検証 (TS0-TS4) は K3202 と
 check_tau_split.py → tau_split_check.json。
+
+## 追補 (1730z fastlane・Commit 6): q=47/53 判定で SECTOR-IND の抽出データ検証が完結
+
+1550z sector_ind_check.json ({5,11,17,23,29,41,59,71}+67) にも
+1850z v2 ({5,…,83}) にも **q=47/53 (0630z 抽出データ) が未実施**
+だった (q=89 は K3206 で実施済み)。出版済み check_sector_ind.py
+(1550z・byte-exact) を load_q 拡張ドライバで q=47/53 に適用
+(再抽出なし・キット research/experiments/oddq-gf2-p2prime-1730z-20261224
+Addendum 3・scripts/sector_probe_family_published_data.py):
+
+- q=47 (h=24・dim 0): **SI0=False・SI1=False・SI1b=False**
+  (M 制限行和 mod 4 は {0,2} で非定数) — dim-0 証明書どおり。
+- q=53 (h=27・dim 0): **SI0=False・SI1=False・SI1b=False**
+  (行和 {0,2}) — 同上。
+
+**dim > 0 ⟺ SI0 は抽出済み 3|h 全 12 素数で判定済みになった**
+(dim>0 側 6 例はすべて SI0=True・dim-0 側 6 例はすべて False・
+反例なし)。ドライバは出版スクリプト自身の 8/9 素数ループも
+再実行し出版 ALL_PASS 値を完全再現 (cross-check)。

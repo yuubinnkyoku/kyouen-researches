@@ -1,0 +1,29 @@
+q=5: h=3 dim=0 |M|=2 SI0=False SI1=False SI1b=False SI2=None types=[]
+q=11: h=6 dim=2 |M|=4 SI0=True SI1=True SI1b=True SI2=True types=['M', 'S', 'M']
+q=17: h=9 dim=2 |M|=6 SI0=True SI1=True SI1b=True SI2=True types=['M', 'S', 'M']
+q=23: h=12 dim=0 |M|=8 SI0=False SI1=False SI1b=False SI2=None types=[]
+q=29: h=15 dim=0 |M|=10 SI0=False SI1=False SI1b=False SI2=None types=[]
+q=41: h=21 dim=2 |M|=14 SI0=True SI1=True SI1b=True SI2=True types=['M', 'S', 'M']
+q=59: h=30 dim=4 |M|=20 SI0=True SI1=True SI1b=True SI2=True types=['S', 'M', 'M', 'M', 'S', 'M']
+q=71: h=36 dim=0 |M|=24 SI0=False SI1=False SI1b=False SI2=None types=[]
+q=67: h=34 dim=0 |M|=23 SI0=False SI1=False SI1b=False SI2=None types=[]
+ALL_PASS: {"SI_at_exceptions": true, "SI_absent_at_dim0": true, "SI2_purity_at_exceptions": true, "dim0_primes": [5, 23, 29, 71, 67]}
+-> outputs/sector_ind_check.json
+q=5: h=3 dim=0 gS=0 gM=2 delta=2 TS0=True TS1=None TS2=True TS3=None TS4=True tangcorr=True
+q=11: h=6 dim=2 gS=2 gM=2 delta=0 TS0=True TS1=True TS2=True TS3=True TS4=True tangcorr=True
+q=17: h=9 dim=2 gS=2 gM=2 delta=0 TS0=True TS1=True TS2=True TS3=True TS4=True tangcorr=True
+q=23: h=12 dim=0 gS=2 gM=0 delta=2 TS0=True TS1=True TS2=True TS3=True TS4=True tangcorr=True
+q=29: h=15 dim=0 gS=2 gM=0 delta=2 TS0=True TS1=True TS2=True TS3=True TS4=True tangcorr=True
+q=41: h=21 dim=2 gS=2 gM=2 delta=0 TS0=True TS1=True TS2=True TS3=True TS4=True tangcorr=True
+q=59: h=30 dim=4 gS=2 gM=2 delta=0 TS0=True TS1=True TS2=True TS3=True TS4=True tangcorr=True
+q=71: h=36 dim=0 gS=2 gM=0 delta=2 TS0=True TS1=True TS2=True TS3=True TS4=True tangcorr=True
+ALL_PASS: {"TS0_all_primes": true, "TS1_S_eq2_q_ge11": true, "TS2_delta2_iff_dim0": true, "TS3_single_row_matches_dim": true, "TS4_subsector_nonfactoring": true, "tangent_corr_all": true, "dim0_primes": [5, 23, 29, 71], "exceptions": [11, 17, 41, 59], "q5_anomaly": {"g_S": 0, "g_M": 2, "note": "q=5 is the sole prime with g(S)=0; delta=2 still holds (dim 0)"}}
+-> outputs/tau_split_check.json
+SI q=47: h=24 dim=0 |M|=16 SI0=False SI1=False SI1b=False SI1b_sums=[0, 2] SI2=None
+SI q=53: h=27 dim=0 |M|=18 SI0=False SI1=False SI1b=False SI1b_sums=[0, 2] SI2=None
+TS q=47: h=24 dim=0 gS=2 gM=0 delta=2 TS0=True TS1=True TS2=True TS3=True TS4=True tangcorr=True
+TS q=53: h=27 dim=0 gS=0 gM=2 delta=2 TS0=True TS1=False TS2=True TS3=False TS4=True tangcorr=True
+SZ6 q=47: inv=True closed=True NEG-pair=True sector-preserving=True |S_r|=8 |M|=16
+SZ6 q=53: inv=True closed=True NEG-pair=True sector-preserving=True |S_r|=9 |M|=18
+Q47_Q53_VERDICT: {"SI_iff_dim_holds": true, "TS0_factorization": true, "TS2_delta2_iff_dim0": true, "TS4_nonfactoring": true, "tangent_corr": true, "SZ6_all": true, "gS_values": {"47": 2, "53": 0}, "TS1_note": "TS1 constant g(S) matches the P2prime classification (K3207): q=47 h/3=8 even -> g(S)=2; q=53 h/3=9 odd non-prime -> g(S)=0. Integer-level (mod-4) confirmation of the Commit 3 GF(2) falsification of \"unconditional 2\"", "TS3_note": "TS3 was falsified at q=53 (false positive: g(M)=2 predicts dim>0, actual dim 0) and q=89 (false negative) - Commit 3; this run confirms the q=53 false positive at the integer level. Recorded, not asserted"}
+-> outputs/sector_probe_family_q47_q53.json

@@ -107,3 +107,28 @@ ALL CHECKS PASS・決定的。キット Addendum 2 + K3209 item + claim/log
 
 技術lesson: なし (単一の自己完結スクリプト・外部データ不使用で
 heredoc trap も fetch 修復も不要だった)。
+
+### Addendum 3 (Commit 6): 1550z probe family の q=47/53 適用
+
+Commit 3/4 と同じ「出版済みデータの検定カバレッジ」視点を
+1550z キットに拡大したところ、check_sector_ind.py と
+check_tau_split.py が q=47/53 に未実施だったことを発見
+(1550z は {5,…,71}+67・1850z v2 は {5,…,83}・q=89 は K3206)。
+3 checker (SI・TS・SZ6) を load_q 拡張ドライバで q=47/53 に適用。
+
+結果: (1) SECTOR-IND は両素数で dim-0 証明書どおり (SI0=False)
+で、**dim>0⟺SI0 が抽出済み 3|h 全 12 素数で判定済みに**。
+(2) TAU-SPLIT は q=47 が全検定 True・**q=53 が TS1/TS3 False
+(g(S)=0・g(M)=2) で Commit 3 の GF(2) 反例が整数レベルでも
+確認** (TS0/TS2/TS4/tangcorr は両素数 True・P2′ 分類どおり)。
+(3) SZ6 は両素数 PASS。ドライバは出版 checker の 8/9 素数ループ
+も再実行して出版 ALL_PASS 値を完全再現。
+
+技術lesson: (a) get_file_contents は content が [{text: notice},
+{resource: {text: 本文}}] 形式で返る — 本文は resource.text・
+notice 内の SHA は git blob sha1 なので fetch-back 検証に使える
+(0235z lesson の再用・今回の byte-exact 検証は全てこの SHA 照合)。
+(b) btoa は非 ASCII で落ちるので TextEncoder→binary string 変換
+が必要 (fetch→base64 保存ルート)。 (c) 出版 checker の module
+import は module-level QS ループも走るので「再現 cross-check」
+がタダで付いてくる。

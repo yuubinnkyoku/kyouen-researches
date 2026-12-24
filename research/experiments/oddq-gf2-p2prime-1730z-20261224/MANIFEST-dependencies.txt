@@ -35,3 +35,9 @@ f233d5e076529e3510e6ad014b0a86b81973b862536d8adc7e83aad2b35cbd3c  ext_seq.json [
 
 # scripts/crt_k_structure.py (Addendum 2): self-contained, no imports
 # from other kit scripts and no data dependencies (pure arithmetic).
+
+# scripts/sector_probe_family_published_data.py (Addendum 3) imports
+# (byte-exact copies verified by sha256 against the published kit):
+994b4fea57d3717fa17539001f9ea5a1253d1c9676ed4256f3a2d6a09c340084  check_sector_ind.py [oddq-q71-sectors-1550z-20261224]
+0bc6f0beabf0b569bc62b35c0a14bddcfde7b885990ca73a573cce62fea4f029  check_tau_split.py [oddq-q71-sectors-1550z-20261224]
+e90bae3a087e0c21c993afda96f1e50be50ce501ce0cd2b51f0b7345825e29e2  verify_s_sector.py [oddq-q71-sectors-1550z-20261224]

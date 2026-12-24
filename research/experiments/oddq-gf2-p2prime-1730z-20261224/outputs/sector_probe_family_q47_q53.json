@@ -1,0 +1,203 @@
+{
+ "sector_ind": {
+  "47": {
+   "h": 24,
+   "dim_ker_B": 0,
+   "|M|": 16,
+   "|S_r|": 8,
+   "SI0_Bmatvec": false,
+   "SI1_span": false,
+   "SI1b_rowsums2mod4": false,
+   "SI1b_sums": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2
+   ],
+   "SI2_atoms_pure": null,
+   "atom_types": [],
+   "n_atoms": 0
+  },
+  "53": {
+   "h": 27,
+   "dim_ker_B": 0,
+   "|M|": 18,
+   "|S_r|": 9,
+   "SI0_Bmatvec": false,
+   "SI1_span": false,
+   "SI1b_rowsums2mod4": false,
+   "SI1b_sums": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    2,
+    0,
+    2,
+    2,
+    2,
+    0,
+    0,
+    2,
+    2,
+    2,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "SI2_atoms_pure": null,
+   "atom_types": [],
+   "n_atoms": 0
+  }
+ },
+ "tau_split": {
+  "47": {
+   "h": 24,
+   "dim_ker_B": 0,
+   "g_S": 2,
+   "g_M": 0,
+   "delta_mod4": 2,
+   "TS0_factorization": true,
+   "TS1_S_unconditional2": true,
+   "TS2_delta_dichotomy": true,
+   "TS3_single_Mrow_test": true,
+   "TS4_subsectors_dont_factor": true,
+   "tangent_bulk_correlation": true,
+   "M1_vals_S": [
+    0,
+    2
+   ],
+   "M1_vals_M": [
+    0,
+    2
+   ],
+   "M2_vals_S": [
+    0,
+    2
+   ],
+   "M2_vals_M": [
+    0,
+    2
+   ],
+   "int_class_S": [
+    -2,
+    2
+   ],
+   "int_class_M": [
+    -8,
+    -4,
+    0,
+    4,
+    8
+   ],
+   "n_rows_S": 8,
+   "n_rows_M": 16
+  },
+  "53": {
+   "h": 27,
+   "dim_ker_B": 0,
+   "g_S": 0,
+   "g_M": 2,
+   "delta_mod4": 2,
+   "TS0_factorization": true,
+   "TS1_S_unconditional2": false,
+   "TS2_delta_dichotomy": true,
+   "TS3_single_Mrow_test": false,
+   "TS4_subsectors_dont_factor": true,
+   "tangent_bulk_correlation": true,
+   "M1_vals_S": [
+    0,
+    2
+   ],
+   "M1_vals_M": [
+    0,
+    2
+   ],
+   "M2_vals_S": [
+    0,
+    2
+   ],
+   "M2_vals_M": [
+    0,
+    2
+   ],
+   "int_class_S": [
+    -4,
+    0,
+    4
+   ],
+   "int_class_M": [
+    -6,
+    -2,
+    2,
+    6
+   ],
+   "n_rows_S": 9,
+   "n_rows_M": 18
+  }
+ },
+ "sz6": {
+  "47": {
+   "r": 1,
+   "s_involution": true,
+   "s_label_closed": true,
+   "NEG_pair_tP": true,
+   "sector_type_preserved": true,
+   "|S_r|": 8,
+   "|M|": 16
+  },
+  "53": {
+   "r": 0,
+   "s_involution": true,
+   "s_label_closed": true,
+   "NEG_pair_tP": true,
+   "sector_type_preserved": true,
+   "|S_r|": 9,
+   "|M|": 18
+  }
+ },
+ "Q47_Q53_VERDICT": {
+  "SI_iff_dim_holds": true,
+  "TS0_factorization": true,
+  "TS2_delta2_iff_dim0": true,
+  "TS4_nonfactoring": true,
+  "tangent_corr": true,
+  "SZ6_all": true,
+  "gS_values": {
+   "47": 2,
+   "53": 0
+  },
+  "TS1_note": "TS1 constant g(S) matches the P2prime classification (K3207): q=47 h/3=8 even -> g(S)=2; q=53 h/3=9 odd non-prime -> g(S)=0. Integer-level (mod-4) confirmation of the Commit 3 GF(2) falsification of \"unconditional 2\"",
+  "TS3_note": "TS3 was falsified at q=53 (false positive: g(M)=2 predicts dim>0, actual dim 0) and q=89 (false negative) - Commit 3; this run confirms the q=53 false positive at the integer level. Recorded, not asserted"
+ }
+}
