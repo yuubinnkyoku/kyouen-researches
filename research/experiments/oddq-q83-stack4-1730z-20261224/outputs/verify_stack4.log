@@ -1,0 +1,14 @@
+V0 Packed26: PASS
+V1 q=7: PASS
+V1 q=11: PASS
+V1 q=13: PASS
+V1 q=19: PASS
+V1 singleton identity: PASS
+V2 geometry: build_geometry_fast3 used UNCHANGED (published 1550z stack, verify_stack3 V2 covers it) - not re-run
+V3 lite3 pipeline run: done
+V3 lite4 pipeline run: done
+V3 q=11: data+core JSON equal (times 0.2s vs 0.2s)
+V3 q=13: data+core JSON equal (times 0.5s vs 0.4s)
+V3 q=19: data+core JSON equal (times 1.5s vs 1.6s)
+V3 full-pipeline: PASS
+verify_stack4: ALL PASS

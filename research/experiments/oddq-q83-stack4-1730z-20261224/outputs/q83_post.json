@@ -1,0 +1,180 @@
+{
+ "q": 83,
+ "h": 42,
+ "d": 59,
+ "ncls": 84,
+ "detC": "4622783804356",
+ "detC_factorization": {
+  "2": 2,
+  "251": 2,
+  "4283": 2
+ },
+ "detC_is_square": true,
+ "snf_C": {
+  "det": "4622783804356",
+  "factorization": {
+   "2": 2,
+   "251": 2,
+   "4283": 2
+  },
+  "coranks": {
+   "2": 2,
+   "251": 2,
+   "4283": 2
+  },
+  "snf_nonunit": [
+   2150066,
+   2150066
+  ],
+  "snf_vectors": [
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ],
+  "e2": [
+   1,
+   1
+  ],
+  "method": "corank-profile (rigorous)"
+ },
+ "detMp": "4622783804356",
+ "detMp_eq_pm_detC": true,
+ "snf_Mp": {
+  "det": "4622783804356",
+  "factorization": {
+   "2": 2,
+   "251": 2,
+   "4283": 2
+  },
+  "coranks": {
+   "2": 2,
+   "251": 2,
+   "4283": 2
+  },
+  "snf_nonunit": [
+   2150066,
+   2150066
+  ],
+  "snf_vectors": [
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ]
+  ],
+  "e2": [
+   1,
+   1
+  ],
+  "method": "corank-profile (rigorous)"
+ },
+ "dim_ker_B": 2,
+ "v2_detC": 2,
+ "CR3": true,
+ "CR3K_k": 1,
+ "CR3K_v2_pred": 2,
+ "CR3K_gap": 0,
+ "CR3K_gap_pred": 0,
+ "ker": {
+  "q": 83,
+  "h": 42,
+  "dim_ker_B": 2,
+  "support_sizes": [
+   28,
+   28,
+   28
+  ],
+  "all_nonzero_zero_sum": true,
+  "n_minimal_supports": 3,
+  "atom_size": 14,
+  "atoms_partition_T": true,
+  "atom_tsums": [
+   0,
+   0,
+   0
+  ],
+  "sector_r": 1,
+  "atom_sector_types": [
+   "M",
+   "S",
+   "M"
+  ],
+  "triple_composition_1S_2M": true,
+  "s_action_on_atoms": [
+   0,
+   1,
+   2
+  ],
+  "s_is_atom_permutation": true,
+  "atoms": [
+   [
+    2,
+    3,
+    8,
+    9,
+    14,
+    15,
+    20,
+    21,
+    26,
+    27,
+    62,
+    63,
+    68,
+    69
+   ],
+   [
+    1,
+    4,
+    7,
+    10,
+    13,
+    16,
+    19,
+    22,
+    25,
+    28,
+    61,
+    64,
+    67,
+    70
+   ],
+   [
+    0,
+    5,
+    6,
+    11,
+    12,
+    17,
+    18,
+    23,
+    24,
+    29,
+    60,
+    65,
+    66,
+    71
+   ]
+  ]
+ },
+ "SZ4_q83": {
+  "r_preserved": 1,
+  "S_size": 14,
+  "M_size": 28,
+  "S_sum": 0,
+  "M_sum": 0,
+  "sizes_h_over_3": true
+ }
+}
