@@ -10182,6 +10182,58 @@ def gate_incidence_kernel_modules():
             "sixers72": "ker row8+row15"}
 
 
+def gate_incidence_gram_polynomials():
+    """Gram matrices B_S B_S^T are polynomials in I,J,A_Schlafli (K3145)."""
+    import json
+    with open(os.path.join(OUT, "incidence_gram_polynomials.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    r = d["results"]
+    exp_form = {
+        "lines27": {"cI": 1, "dJ": 0, "eA": 0},
+        "ds36": {"cI": 10, "dJ": 6, "eA": 2},
+        "tri45": {"cI": 5, "dJ": 0, "eA": 1},
+        "sixers72": {"cI": 11, "dJ": 5, "eA": -5},
+        "int135": {"cI": 10, "dJ": 0, "eA": 1},
+        "skew216": {"cI": 15, "dJ": 1, "eA": -1},
+        "pairs351": {"cI": 25, "dJ": 1, "eA": 0},
+        "flags135": {"cI": 5, "dJ": 0, "eA": 0},
+        "sixerline432": {"cI": 16, "dJ": 0, "eA": 0},
+        "dsline432": {"cI": 16, "dJ": 0, "eA": 0},
+    }
+    gate("GRAMPOLY/all10_gram_formulas_exact_ranks_match",
+         all(ch.values()) and ch["all_10_gram_formulas_exact"]
+         and ch["all_ranks_match_atlas"]
+         and ch["ranks_27_21_21_27_27_27_27_27_27_27"]
+         and all(r[n]["formula"] == exp_form[n] for n in exp_form)
+         and all(r[n]["rank"] == [27, 21, 21, 27, 27, 27, 27, 27, 27, 27][i]
+                 for i, n in enumerate(exp_form)),
+         [r["ds36"]["formula"], r["tri45"]["formula"],
+          r["sixers72"]["formula"]])
+    gate("GRAMPOLY/spectra_ds192_tri15_sixers96_int20_skew32_pairs52",
+         r["ds36"]["eigenvalues"] == {"192": 1, "12": 20, "0": 6}
+         and r["tri45"]["eigenvalues"] == {"15": 1, "6": 20, "0": 6}
+         and r["sixers72"]["eigenvalues"] == {"96": 1, "36": 6, "6": 20}
+         and r["int135"]["eigenvalues"] == {"20": 1, "11": 20, "5": 6}
+         and r["skew216"]["eigenvalues"] == {"32": 1, "14": 20, "20": 6}
+         and r["pairs351"]["eigenvalues"] == {"52": 1, "25": 26}
+         and ch["ds36_spec_192_12_0_tri_spec_15_6_0"]
+         and ch["sixers_spec_96_36_6_int_20_11_5_skew_32_14_20"]
+         and ch["pairs_spec_52_25_flags_5_sixerline_16"],
+         [r["ds36"]["eigenvalues"], r["sixers72"]["eigenvalues"],
+          r["pairs351"]["eigenvalues"]])
+    gate("GRAMPOLY/scalar_flags5_sixerline16_dsline16_lines1",
+         r["flags135"]["eigenvalues"] == {"5": 27}
+         and r["sixerline432"]["eigenvalues"] == {"16": 27}
+         and r["dsline432"]["eigenvalues"] == {"16": 27}
+         and r["lines27"]["eigenvalues"] == {"1": 27},
+         [r["flags135"]["eigenvalues"],
+          r["sixerline432"]["eigenvalues"]])
+    return {"ds36": "10I+6J+2A", "tri45": "5I+A",
+            "sixers72": "11I+5J-5A"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10964,6 +11016,7 @@ def main():
     line_plane_incidence_out = gate_line_plane_incidence()
     incidence_atlas_out = gate_incidence_atlas()
     incidence_kernel_modules_out = gate_incidence_kernel_modules()
+    incidence_gram_polynomials_out = gate_incidence_gram_polynomials()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11293,6 +11346,7 @@ def main():
         "line_plane_incidence": line_plane_incidence_out,
         "incidence_atlas": incidence_atlas_out,
         "incidence_kernel_modules": incidence_kernel_modules_out,
+        "incidence_gram_polynomials": incidence_gram_polynomials_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

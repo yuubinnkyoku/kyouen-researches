@@ -1,0 +1,169 @@
+{
+ "checks": {
+  "all_10_gram_formulas_exact": true,
+  "all_ranks_match_atlas": true,
+  "ds36_spec_192_12_0_tri_spec_15_6_0": true,
+  "pairs_spec_52_25_flags_5_sixerline_16": true,
+  "ranks_27_21_21_27_27_27_27_27_27_27": true,
+  "sixers_spec_96_36_6_int_20_11_5_skew_32_14_20": true
+ },
+ "results": {
+  "ds36": {
+   "eigenvalues": {
+    "0": 6,
+    "12": 20,
+    "192": 1
+   },
+   "formula": {
+    "cI": 10,
+    "dJ": 6,
+    "eA": 2
+   },
+   "gram_formula_ok": true,
+   "rank": 21,
+   "rank_matches_atlas": true,
+   "trace": 432
+  },
+  "dsline432": {
+   "eigenvalues": {
+    "16": 27
+   },
+   "formula": {
+    "cI": 16,
+    "dJ": 0,
+    "eA": 0
+   },
+   "gram_formula_ok": true,
+   "rank": 27,
+   "rank_matches_atlas": true,
+   "trace": 432
+  },
+  "flags135": {
+   "eigenvalues": {
+    "5": 27
+   },
+   "formula": {
+    "cI": 5,
+    "dJ": 0,
+    "eA": 0
+   },
+   "gram_formula_ok": true,
+   "rank": 27,
+   "rank_matches_atlas": true,
+   "trace": 135
+  },
+  "int135": {
+   "eigenvalues": {
+    "11": 20,
+    "20": 1,
+    "5": 6
+   },
+   "formula": {
+    "cI": 10,
+    "dJ": 0,
+    "eA": 1
+   },
+   "gram_formula_ok": true,
+   "rank": 27,
+   "rank_matches_atlas": true,
+   "trace": 270
+  },
+  "lines27": {
+   "eigenvalues": {
+    "1": 27
+   },
+   "formula": {
+    "cI": 1,
+    "dJ": 0,
+    "eA": 0
+   },
+   "gram_formula_ok": true,
+   "rank": 27,
+   "rank_matches_atlas": true,
+   "trace": 27
+  },
+  "pairs351": {
+   "eigenvalues": {
+    "25": 26,
+    "52": 1
+   },
+   "formula": {
+    "cI": 25,
+    "dJ": 1,
+    "eA": 0
+   },
+   "gram_formula_ok": true,
+   "rank": 27,
+   "rank_matches_atlas": true,
+   "trace": 702
+  },
+  "sixerline432": {
+   "eigenvalues": {
+    "16": 27
+   },
+   "formula": {
+    "cI": 16,
+    "dJ": 0,
+    "eA": 0
+   },
+   "gram_formula_ok": true,
+   "rank": 27,
+   "rank_matches_atlas": true,
+   "trace": 432
+  },
+  "sixers72": {
+   "eigenvalues": {
+    "36": 6,
+    "6": 20,
+    "96": 1
+   },
+   "formula": {
+    "cI": 11,
+    "dJ": 5,
+    "eA": -5
+   },
+   "gram_formula_ok": true,
+   "rank": 27,
+   "rank_matches_atlas": true,
+   "trace": 432
+  },
+  "skew216": {
+   "eigenvalues": {
+    "14": 20,
+    "20": 6,
+    "32": 1
+   },
+   "formula": {
+    "cI": 15,
+    "dJ": 1,
+    "eA": -1
+   },
+   "gram_formula_ok": true,
+   "rank": 27,
+   "rank_matches_atlas": true,
+   "trace": 432
+  },
+  "tri45": {
+   "eigenvalues": {
+    "0": 6,
+    "15": 1,
+    "6": 20
+   },
+   "formula": {
+    "cI": 5,
+    "dJ": 0,
+    "eA": 1
+   },
+   "gram_formula_ok": true,
+   "rank": 21,
+   "rank_matches_atlas": true,
+   "trace": 135
+  }
+ },
+ "schlafli_spectrum": {
+  "-5": 6,
+  "1": 20,
+  "10": 1
+ },
+ "title": "Gram matrices of line-incidence maps are polynomials in I,J,A_Schlafli"
+}

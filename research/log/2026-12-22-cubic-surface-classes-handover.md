@@ -2703,3 +2703,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: integral torsion の W-加群構造, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 57 / 436–438): line-incidence の Gram 行列は I,J,A_Schläfli の多项式
+
+詳細ログ: `research/log/2026-12-25-incidence-gram-polynomials.md`。
+
+- K3145: ds36 10I+6J+2A; tri45 5I+A; sixers72 11I+5J−5A; int135 10I+A;
+  skew216 15I+J−A; pairs351 25I+J; flags 5I; sixerline/dsline 16I;
+  spectra 192/12/0, 15/6/0, 96/36/6, 20/11/5, 32/14/20, 52/25 等。
+- 新ゲート GRAMPOLY/* 3 → **983 ゲート / 660 テスト** (0 failed, OK)。
+- 残り: integral torsion の W-加群構造, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

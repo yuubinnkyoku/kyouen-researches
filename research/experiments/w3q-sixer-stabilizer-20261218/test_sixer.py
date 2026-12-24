@@ -7252,6 +7252,45 @@ class IncidenceKernelModulesTests(unittest.TestCase):
         self.assertEqual(s["flags135"]["kernel"], s["int135"]["kernel"])
 
 
+class IncidenceGramPolynomialsTests(unittest.TestCase):
+    """Gram matrices B_S B_S^T are polynomials in I,J,A_Schlafli (K3145)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "incidence_gram_polynomials.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_formulas(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        r = d["results"]
+        self.assertEqual(r["ds36"]["formula"],
+                         {"cI": 10, "dJ": 6, "eA": 2})
+        self.assertEqual(r["tri45"]["formula"],
+                         {"cI": 5, "dJ": 0, "eA": 1})
+        self.assertEqual(r["sixers72"]["formula"],
+                         {"cI": 11, "dJ": 5, "eA": -5})
+
+    def test_spectra(self):
+        r = self.d["results"]
+        self.assertEqual(r["ds36"]["eigenvalues"],
+                         {"192": 1, "12": 20, "0": 6})
+        self.assertEqual(r["sixers72"]["eigenvalues"],
+                         {"96": 1, "36": 6, "6": 20})
+        self.assertEqual(r["int135"]["eigenvalues"],
+                         {"20": 1, "11": 20, "5": 6})
+        self.assertEqual(r["skew216"]["eigenvalues"],
+                         {"32": 1, "14": 20, "20": 6})
+
+    def test_scalar(self):
+        r = self.d["results"]
+        self.assertEqual(r["pairs351"]["eigenvalues"], {"52": 1, "25": 26})
+        self.assertEqual(r["flags135"]["eigenvalues"], {"5": 27})
+        self.assertEqual(r["sixerline432"]["eigenvalues"], {"16": 27})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

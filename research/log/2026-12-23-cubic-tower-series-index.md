@@ -773,3 +773,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `KERMOD/*` (3) → **980 ゲート 0 失敗 / 657 テスト OK**。
 詳細ログ `2026-12-25-incidence-kernel-modules.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 57 / 436–438): line-incidence の Gram 行列は I,J,A_Schläfli の多项式
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3145](../knowledge/items/K3145-incidence-gram-polynomials-schlafli.md) | computation | computed | **Gram polynomials**: ds36 10I+6J+2A; tri45 5I+A; sixers72 11I+5J−5A; int135 10I+A; skew216 15I+J−A; pairs351 25I+J; spectra/ranks |
+
+新ゲート `GRAMPOLY/*` (3) → **983 ゲート 0 失敗 / 660 テスト OK**。
+詳細ログ `2026-12-25-incidence-gram-polynomials.md`。

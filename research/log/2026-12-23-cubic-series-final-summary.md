@@ -803,3 +803,14 @@ trace モーメントの文献照合、twist/H¹。
   sixers72 ker=row8+row15; int135/flags ker=row11+row13+row20;
   skew216 ker=row8+11+15+17+20; pairs351/pairs; sixerline=dsline ker。
 - 検証: **980 ゲート 0 失敗 / 657 テスト OK**; K3144 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 57 / 丸 436–438): line-incidence の Gram 行列は I,J,A_Schläfli の多项式
+
+詳細: `research/log/2026-12-25-incidence-gram-polynomials.md`。
+
+- K3145: ds36 10I+6J+2A (192¹12²⁰0⁶); tri45 5I+A (15¹6²⁰0⁶);
+  sixers72 11I+5J−5A (96¹36⁶6²⁰); int135 10I+A; skew216 15I+J−A;
+  pairs351 25I+J; flags 5I; sixerline/dsline 16I; lines I。
+- 検証: **983 ゲート 0 失敗 / 660 テスト OK**; K3145 validation エラー 0。

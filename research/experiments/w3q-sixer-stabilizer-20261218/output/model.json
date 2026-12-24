@@ -14602,10 +14602,63 @@
    ],
    "gate": "KERMOD/kernels_skew216_pairs351_flags135_sixerline432",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "cI": 10,
+     "dJ": 6,
+     "eA": 2
+    },
+    {
+     "cI": 5,
+     "dJ": 0,
+     "eA": 1
+    },
+    {
+     "cI": 11,
+     "dJ": 5,
+     "eA": -5
+    }
+   ],
+   "gate": "GRAMPOLY/all10_gram_formulas_exact_ranks_match",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "0": 6,
+     "12": 20,
+     "192": 1
+    },
+    {
+     "36": 6,
+     "6": 20,
+     "96": 1
+    },
+    {
+     "25": 26,
+     "52": 1
+    }
+   ],
+   "gate": "GRAMPOLY/spectra_ds192_tri15_sixers96_int20_skew32_pairs52",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "5": 27
+    },
+    {
+     "16": 27
+    }
+   ],
+   "gate": "GRAMPOLY/scalar_flags5_sixerline16_dsline16_lines1",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 980,
+ "gates_total": 983,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15863,6 +15916,11 @@
   "flags_lines": "unimodular",
   "int/skew/pairs": "rank27, Z/2",
   "sixers72": "rank27, order4374"
+ },
+ "incidence_gram_polynomials": {
+  "ds36": "10I+6J+2A",
+  "sixers72": "11I+5J-5A",
+  "tri45": "5I+A"
  },
  "incidence_kernel_modules": {
   "ds36": "ker row8, coker row3",
