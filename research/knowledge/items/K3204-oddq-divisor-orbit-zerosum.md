@@ -17,7 +17,7 @@ relations:
     note: "NEG-pair の明示形 s(pair(c)) = pair(c+h) (proved 全奇素数 q) が s-ブロック公式の証明そのもの"
   - type: related
     target: K3163
-    note: "ATOM-ORBIT 予想: 影例外 (dim ker2 B = 2k > 0 ⇒ q ≡ 5 mod 6 ⇒ 6 | ncls 真因数) の E3K 正準原子 (3k 個・サイズ h/(3k)) と M=6 ブロック (サイズ h/3) の関係。k=1 では原子 = ブロック (q=11,17,41 で再検証・q=83 は 1630z 実測で一致・アーティファクト喪失で再抽出待ち)、k=2 では各ブロック = 原子 2 個の和 (q=59)。ATOM-ORBIT (k=1) から E3K-S (1) セクター純度・(2) トリプル 1S+2M が機械的に従う"
+    note: "ATOM-ORBIT 予想: 影例外 (dim ker2 B = 2k > 0 ⇒ q ≡ 5 mod 6 ⇒ 6 | ncls 真因数) の E3K 正準原子 (3k 個・サイズ h/(3k)) と M=6 ブロック (サイズ h/3) の関係。k=1 では原子 = ブロック (q=11,17,41 で再検証・q=83 は軽量再検証 q83_light.py で一致確定)、k=2 では各ブロック = 原子 2 個の和 (q=59)。ATOM-ORBIT (k=1) から E3K-S (1) セクター純度・(2) トリプル 1S+2M が機械的に従う"
   - type: related
     target: K3201
     note: "SECTOR-IND (1_M ∈ ker2 B ⟺ 影例外) との接続: k=1 では M=6 ブロック = 原子なので、ATOM-ORBIT が成立すれば混合セクター指示 1_M のサポート構造が mod-6 ブロック代数の言葉で書ける。q=83 (k=1・dim 2) では SECTOR-IND が成立すれば 1_M ∈ ker2 B と M=6 ブロック分割がカーネル構造の両側の描写になる"
@@ -34,6 +34,15 @@ artifacts:
   - path: research/experiments/oddq-divisor-orbits-1630z-20261224/outputs/mod6_orbits.json
     role: data
     note: "M=6 ブロック (ペアリストつき)・零和・ATOM-ORBIT・s-ブロック検証・MO6 (SZ4 再現) の出力"
+  - path: research/experiments/oddq-divisor-orbits-1630z-20261224/scripts/q83_light.py
+    role: verifier
+    note: "q=83 の軽量再検証: d = Klog(τ²) mod ncls と tP を GF(q^4) 演算のみ (幾何不要) で再計算し、全真因数 M の零和・converse・M=6 ブロックを確定。d=59・全 M PASS・ブロック = 1630z 原子 B1/B2/B3 と完全一致"
+  - path: research/experiments/oddq-divisor-orbits-1630z-20261224/scripts/verify_q83_light.py
+    role: verifier
+    note: "軽量パスの等価検証: 同一計算を q=5,11,13,19 でフル抽出 (divisor_orbits.py) と全件比較し ALL PASS"
+  - path: research/experiments/oddq-divisor-orbits-1630z-20261224/outputs/divisor_orbits_q83_light.json
+    role: data
+    note: "q=83 軽量再検証の完全出力 (d・h・全 M スイープ・M=6 ブロック・tP 先頭)"
 date: 2026-12-24
 ---
 
@@ -154,9 +163,15 @@ M=6 ブロック {r, d−r} 内のペアの mod-3 残差対は r のみで決ま
   再現 (独立実装による SZ4 の再導出)。
 - q=83 (k=1): 1630z セッションの stack4 抽出 (456s) で
   原子 = mod-6 ブロック ({0,5},{1,4},{2,3} 型) であることを
-  実測済みだが、**sandbox reset でアーティファクトを喪失**
-  (再抽出・再検証は次回実行。実測値の記録は
-  knowledge/kyouen-research と claim を参照)。
+  実測し、さらに本セッションで**軽量再検証 (q83_light.py)**
+  により確定: d = Klog(τ²) mod ncls と tP は GF(q^4) 演算のみ
+  で計算できる (幾何不要・cprime_data と同一の公式)ので、
+  GF4Lite3(83) 単一インスタンスで再計算したところ
+  **d=59・全真因数 M ∈ {1,2,3,4,6,7,12,14,21,28,42} PASS・
+  converse OK・M=6 ブロックが 1630z 記録の原子 B1/B2/B3 と
+  完全一致** (verify_q83_light.py で軽量パスのフル抽出との
+  等価を q=5,11,13,19 で検証)。dim ker B・det・SNF・E3K
+  カーネル構造は幾何が必要で K3203 (全再抽出) 待ち。
 - ATOM-ORBIT 5/5 (q=11,17,41,59,83)・k=3+ の例は未観測。
   全称主張しない。
 
@@ -179,8 +194,8 @@ M=6 ブロック {r, d−r} 内のペアの mod-3 残差対は r のみで決ま
 | 43 | 44 | 1, 2, 4, 11, 22 | OK |
 
 (q=83 の全真因数
-M ∈ {1,2,3,4,6,7,12,14,21,28,42} も 1630z に ALL PASS 実測済み・
-アーティファクト喪失で再検証待ち。)
+M ∈ {1,2,3,4,6,7,12,14,21,28,42} も軽量再検証
+q83_light.py で ALL PASS・converse OK・d=59。)
 
 ## 意義と未解決
 
@@ -200,8 +215,14 @@ M ∈ {1,2,3,4,6,7,12,14,21,28,42} も 1630z に ALL PASS 実測済み・
 
 - 定理・系は全称証明 (K3099・K3177 は proved 依存)。
 - ATOM-ORBIT は conjectured (5/5・k=3 以上は未観測)。
-- DO2/DO3 の有限検証は q ≤ 43 (q=83 は 1630z 実測・再検証待ち)。
-- q=83 の 1630z 実測値 (dim ker B = 2・5 番目の影例外・
+- DO2/DO3 のフル抽出による有限検証は q ≤ 43。
+  q=83 の divisor-orbit 部分 (d・tP・全真因数 M の零和・
+  converse・M=6 ブロック) は**軽量再検証 (q83_light.py・
+  GF(q^4) 演算のみ・幾何不要) で確定済み** (computed):
+  d=59・全真因数 M ∈ {1,2,3,4,6,7,12,14,21,28,42} PASS・
+  converse OK・M=6 ブロック 3 個が 1630z 記録の原子
+  B1/B2/B3 と完全一致。
+- q=83 の幾何依存の実測値 (dim ker B = 2・5 番目の影例外・
   det C = 2150066² 完全平方・SNF(C)=[1^39,2150066,2150066]・
-  h=42・d=59) はアーティファクト喪失のため再抽出で確定させる
+  h=42) はアーティファクト喪失のため再抽出で確定させる
   まで参照値として扱う (K3203 として次回出版予定)。

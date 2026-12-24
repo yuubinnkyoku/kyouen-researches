@@ -1,0 +1,11 @@
+field built (113.6s)
+d=59 h=42 ncls=84 (expected d=59)
+pairs written (113.6s)
+q=83 light: d=59 proper=[1, 2, 3, 4, 6, 7, 12, 14, 21, 28, 42] pass=[1, 2, 3, 4, 6, 7, 12, 14, 21, 28, 42] converse=OK (113.6s)
+M=6 orbits: [(0, 5), (1, 4), (2, 3)]
+  block (size 14, sum 0): [0, 5, 6, 11, 12, 17, 18, 23, 24, 29, 60, 65, 66, 71]
+  block (size 14, sum 0): [1, 4, 7, 10, 13, 16, 19, 22, 25, 28, 61, 64, 67, 70]
+  block (size 14, sum 0): [2, 3, 8, 9, 14, 15, 20, 21, 26, 27, 62, 63, 68, 69]
+s-block predicted (h=42 mod 6 = 0): {0: 0, 1: 1, 2: 2}
+M=6 all zero-sum: True
+ALL DONE
