@@ -7729,6 +7729,31 @@ class ParallelClassLineTests(unittest.TestCase):
         self.assertTrue(ch["40_K4s_cover_all_240_edges"])
 
 
+class GQ33SpreadTests(unittest.TestCase):
+    """GQ(3,3) on 40 parallel classes: alpha7, 36 spreads, W transitive (K3168)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gq33_spreads_ovoids.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_alpha(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["alpha"], 7)
+        self.assertTrue(d["checks"]["alpha_7_no_ovoid"])
+
+    def test_spreads(self):
+        d = self.d
+        self.assertEqual(d["num_spreads"], 36)
+        self.assertEqual(d["num_spreads_by_orbit"], [36])
+        self.assertEqual(d["checks"]["W_orbits_on_spreads"], [36])
+
+    def test_stabilizer(self):
+        self.assertEqual(51840 // self.d["num_spreads_by_orbit"][0], 1440)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

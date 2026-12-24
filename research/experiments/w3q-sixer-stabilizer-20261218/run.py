@@ -10697,6 +10697,31 @@ def gate_ovoid_parallel_class_lines():
     return {"K4s": 40, "vertex_lines": 4, "edge_unique": True}
 
 
+def gate_gq33_spreads_ovoids():
+    """GQ(3,3) on the 40 parallel classes: alpha7, 36 spreads, W transitive (K3168)."""
+    import json
+    with open(os.path.join(OUT, "gq33_spreads_ovoids.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ33SPREAD/alpha7_no_ovoid",
+         all(ch.values()) and d["alpha"] == 7
+         and ch["alpha_7_no_ovoid"],
+         [d["alpha"]])
+    gate("GQ33SPREAD/36_spreads_size10_partition40_W_orbit36",
+         d["num_spreads"] == 36
+         and d["num_spreads_by_orbit"] == [36]
+         and ch["36_spreads"] and ch["spread_size_10_partition_40"]
+         and ch["W_orbits_on_spreads"] == [36],
+         [d["num_spreads"], d["num_spreads_by_orbit"]])
+    gate("GQ33SPREAD/stabilizer_order_1440",
+         d["num_spreads_by_orbit"] == [36]
+         and 51840 // 36 == 1440,
+         [51840 // 36])
+    return {"alpha": 7, "spreads": 36, "W_orbit": [36],
+            "stabilizer": 1440}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11495,6 +11520,7 @@ def main():
     ovoid_parallel_classes_out = gate_ovoid_parallel_classes()
     ovoid_parallel_class_graph_out = gate_ovoid_parallel_class_graph()
     ovoid_parallel_class_lines_out = gate_ovoid_parallel_class_lines()
+    gq33_spreads_ovoids_out = gate_gq33_spreads_ovoids()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11840,6 +11866,7 @@ def main():
         "ovoid_parallel_classes": ovoid_parallel_classes_out,
         "ovoid_parallel_class_graph": ovoid_parallel_class_graph_out,
         "ovoid_parallel_class_lines": ovoid_parallel_class_lines_out,
+        "gq33_spreads_ovoids": gq33_spreads_ovoids_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

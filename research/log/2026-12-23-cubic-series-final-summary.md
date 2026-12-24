@@ -965,3 +965,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3167: K3=160,K4=40,K5=0; maximal cliques 40 K4 only; each vertex4 lines,
   each edge unique K4, 240 edges covered。
 - 検証: **1028 ゲート 0 失敗 / 705 テスト OK**; K3167 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 73 / 丸 468–470): GQ(3,3) の alpha7, spread36, W transitive
+
+詳細: `research/log/2026-12-25-gq33-spreads-ovoids.md`。
+
+- K3168: alpha=7 (no ovoid size10); 36 spreads; W orbit [36], stabilizer1440;
+  36=double sixes 数と一致。
+- 検証: **1031 ゲート 0 失敗 / 708 テスト OK**; K3168 validation エラー 0。

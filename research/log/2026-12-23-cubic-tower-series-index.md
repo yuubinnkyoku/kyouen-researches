@@ -949,3 +949,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40PARLINES/*` (3) → **1028 ゲート 0 失敗 / 705 テスト OK**。
 詳細ログ `2026-12-25-parallel-class-lines.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 73 / 468–470): GQ(3,3) の alpha7, spread36, W transitive
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3168](../knowledge/items/K3168-gq33-spreads-36-no-ovoids-alpha7.md) | computation | computed | **GQ(3,3) spreads**: alpha7 no ovoid; 36 spreads; W orbit [36], stabilizer1440 (=double six) |
+
+新ゲート `GQ33SPREAD/*` (3) → **1031 ゲート 0 失敗 / 708 テスト OK**。
+詳細ログ `2026-12-25-gq33-spreads-ovoids.md`。

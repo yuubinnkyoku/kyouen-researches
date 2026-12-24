@@ -2936,3 +2936,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: line system の個別同定, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 73 / 468–470): GQ(3,3) の alpha7, spread36, W transitive
+
+詳細ログ: `research/log/2026-12-25-gq33-spreads-ovoids.md`。
+
+- K3168: alpha=7 (no ovoid size10); 36 spreads; W orbit [36], stabilizer1440;
+  36=double sixes 数と一致。
+- 新ゲート GQ33SPREAD/* 3 → **1031 ゲート / 708 テスト** (0 failed, OK)。
+- 残り: 36 spreads↔36 double sixes, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

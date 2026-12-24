@@ -15387,10 +15387,34 @@
    ],
    "gate": "GQ40PARLINES/each_vertex_4lines_edge_unique_240_edges_covered",
    "ok": true
+  },
+  {
+   "detail": [
+    7
+   ],
+   "gate": "GQ33SPREAD/alpha7_no_ovoid",
+   "ok": true
+  },
+  {
+   "detail": [
+    36,
+    [
+     36
+    ]
+   ],
+   "gate": "GQ33SPREAD/36_spreads_size10_partition40_W_orbit36",
+   "ok": true
+  },
+  {
+   "detail": [
+    1440
+   ],
+   "gate": "GQ33SPREAD/stabilizer_order_1440",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1028,
+ "gates_total": 1031,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15480,6 +15504,14 @@
   "checks_ok": true,
   "count03_with_class_aut": 36,
   "npoints_marginal": 35
+ },
+ "gq33_spreads_ovoids": {
+  "W_orbit": [
+   36
+  ],
+  "alpha": 7,
+  "spreads": 36,
+  "stabilizer": 1440
  },
  "gq_local_subconstituent": {
   "distance2": "32,9-reg,144 edges,288 triangles",
