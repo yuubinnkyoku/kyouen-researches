@@ -1,0 +1,19 @@
+# oddq-s2phase-1308z dependencies (not vendored in this kit)
+# Source kit: research/experiments/oddq-anchor-transfer-1100z-20261224/
+# (lineage: oddq-cprime-core-0400z-20261224)
+scripts/oddq_norm_model.py        <- oddq-cprime-core-0400z-20261224/scripts/oddq_norm_model.py
+  git blob sha 499ad35736b010c3d1ec0797b21911c766353cb6 (main, verified at publish time)
+  local run copy sha256 64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e
+  (place it in scripts/ or on PYTHONPATH; the run copy may differ from the
+   blob by trailing-newline bytes only, no semantic difference)
+# Data dependency (row records for the 51-row census checks):
+outputs/anchor_invariants.json    <- oddq-anchorinv-1330z-20261224
+  sha256 a0285a16e51d9a4ad00aad0f53d75f29b1d29c8ace8a29138ec257f69773e1d8
+  (matches the 1330z kit MANIFEST-sha256 entry; scripts resolve it via the
+   relative default path
+   ../oddq-anchorinv-1330z-20261224/outputs/anchor_invariants.json,
+   overridable with the ANCHORINV environment variable)
+# Conventions and definitions: notes-1100z.md section 0 (chart det kdet,
+# split coordinates, tau_K = g2^h, eta = tau_K^2, chN = chi(-1)).
+# K3187/K3181 items referenced: PHI-EQV, C2-EXIST (mod F1/F2), D-FORM,
+# T-NEG, UNIF-HALFBIT.
