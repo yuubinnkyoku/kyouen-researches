@@ -33,6 +33,9 @@ relations:
   - type: related
     target: K3192
     note: "K3192 が特定した UW critical path の最終ピース CPP の本体が CORE として閉じた（sec-sector）"
+  - type: related
+    target: K3196
+    note: "本項目の残課題1（u-因子の ε₁(a,sP) 依存）は K3196 で COMP-CF として computed 閉包（行因子 (−1)^{[crossed_a]}）、残課題2（接線列）は TAN-CF で computed 閉包。ZT-CHAR（χ(Z̃) の閉形式、proved）が DISC-CHAR を経て ε₁-matrix を明示化。COMP-CF/TAN-CF の証明が残る"
 artifacts:
   - path: research/experiments/oddq-cpp-core-1445z-20261224/scripts/verify_all.py
     role: verifier
@@ -125,6 +128,10 @@ verify_all.py（独立検証器、anchor_full.py の extract から全再計算�
 検証は証明の一部ではない。
 
 ## 残課題（T3-CF 組立の残余、両方とも有限で軽い）
+
+※ 残課題1・2は K3196 (CPP-ASSEMBLY) で computed 閉包済み
+（COMP-CF・TAN-CF。T3-CF の残る証明負担は RHO-TRANSFER
+書き下ろし + EPS-XOR + COMP-CF + TAN-CF の証明に分解）。
 
 1. **u-因子の ε₁(a,sP) 依存処理**: CPP-SEC を R := sP で代入すると
    残るのは (chN·(−1)^{P+sP})^{ε₁(a,sP)} のみ。対のみに依存する底の

@@ -1,0 +1,25 @@
+# Dependencies (VENDORED byte-exact from the published repo blobs):
+#
+# needed by scripts/verify_assembly.py and the probe chain (they import
+# extract from):
+#   anchor_full.py
+#     = the 1100z verify_anchor_transfer.py
+#       (research/experiments/oddq-anchor-transfer-1100z-20261224/scripts/)
+#     EXTENDED in the 1445z session with Zt/eps/epsp/cstar_gfq/detY1/detY2/
+#     NY1/NY2/ta exports (byte-identical to the anchor_full.py blob of the
+#     oddq-cpp-core-1445z-20261224 kit, published at commit f94377b4).
+# which in turn needs:
+#   oddq_norm_model.py, oddq_norm_model_fast.py, oddq_census_q19.py
+#     from research/experiments/oddq-cprime-core-0400z-20261224/scripts/
+#   probe_t3proof.py
+#     from research/experiments/oddq-anchor-transfer-1100z-20261224/scripts/
+#
+# sha256 (as published in the respective kit MANIFESTs):
+#   oddq_norm_model.py         64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e
+#   oddq_norm_model_fast.py   e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65
+#   oddq_census_q19.py         d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61
+#   probe_t3proof.py          0e832b95f1a5a8e54a07b8a00b950e766850e0a70508917ff8a4381466b81942
+#
+# The vendored copies of these four files here are byte-identical to the
+# published blobs. anchor_full.py is byte-identical to the cpp-core kit's
+# anchor_full.py (extended 1100z verifier).
