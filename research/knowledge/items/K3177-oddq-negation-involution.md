@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: ae37d7004199c0839cc6e5ef0802ac954d68d140)
+successfully downloaded text file (SHA: aa75f2b9086dc18c6ae733f331cec3740ca62ccd)successfully downloaded text file (SHA: ae37d7004199c0839cc6e5ef0802ac954d68d140)
 ---
 id: K3177
 title: "半周期シフト対合(奇数qノルム模型・全奇素数qでproved): ζ=g2^(q−1)は位数q+1でζ^h=−1(Lemma ZETA・h=(q+1)/2)。類シフトc↦c+hは対合を誘導し、閉形式T(c)=−Tr(m²·ζ^(c+h))/2(K3099 MUと同型の模型規約)からT(c+h)=−T(c)(NEG-class)。ペアへの降下s(pair(c))=pair(c+h)はwell-definedな対合でtP(s(P))=−tP(P)(NEG-pair・K3099 MUの軌道定数トレースからT(c)=T(d−c)で降下)。行側ではτ_{ρ(j)}=s(τ_j)なる行ρ(j)がt_{ρ(j)}=−t_jを満たす(NEG-row・K3109 t_P(τ_j)=t_jとNEG-pairの合成)。系SUM: 全ペアのtPの総和≡0 (mod q)(0400z出力のsum_t_mod_q=0の説明)。補題V-SQ: V={x∈GF(q⁴)*: x^(q²)=−x}はK*上1次元で、x∈Vならx²∈K*は非平方(x²=w²⟹x=±w∈K⟹x=0で矛盾)。系d奇数: 模型定数τ=y^(q²)−y∈VよりKlog(τ²)は奇数、q+1の偶性からdは奇数(全奇素数q)。系tP=0二分法: sの不動ペア⟺2c≡d−h可解⟺h奇数⟺q≡1 (mod 4)で、不動⟺tP=0(K3099 R4のtP相異なる性から)。よってtP=0ペアが存在するのはq≡1 (mod 4)のとき、かつそのときちょうど1個。q≡3 (mod 4)ではどのペアもtP≠0"
@@ -15,7 +15,7 @@ aliases:
 - Corollary RHO-FIX (proved): the row involution rho(j) (tau_{rho(j)} = s(tau_j), an involution since tau is a bijection rows -> pairs, K3109) has exactly ONE fixed row iff q = 1 (mod 4) (the row whose tangent pair is the tP = 0 pair) and NONE iff q = 3 (mod 4) (h even, h/2 row orbits); a fixed row would force t_j = tP(tau_j) = 0
 - Computed N9 (q = 3 mod 4, 7 primes): the per-pair E-column equal count is EXACTLY h/2 for EVERY pair P (uniform, stronger than the h^2/2 aggregate): the E columns at P and s(P) agree on exactly h/2 rows and are negated on exactly h/2 rows (q = 3, 7, 11, 19, 23, 31, 43); non-uniform for q = 1 (mod 4)
 - Computed N10 (w-law dichotomy): w_j(P) := E[j][P]*E[j][s(P)] satisfies w_{rho(j)}(P) = -w_j(P) for EVERY row j and pair P when q = 3 (mod 4) (0 violations, q = 3..43); N9 follows by summing w over rows. For q = 1 (mod 4) the law fails on ALL non-fixed row orbits (violations = total). Bare Delta-level laws (Delta(rho(j), i) = +-Delta(j, i+h) etc., L1-L4) are FALSE (probe_delta_rho.py, q = 5..19), so the law lives at the u-normalized E level
-- Computed observation (NOT proved, 4 cases q = 11, 17, 41, 59): the canonical zero-sum block structure of K3163 is s-compatible: q = 11 all three blocks s-closed (each a single s-orbit {t, -t}); q = 17, 41 s exchanges two blocks and fixes the third, the s-closed block containing the unique tP = 0 pair; q = 59 (dim ker B = 4, first dim-4 case) s exchanges the two atom triples block-by-block (s(B_i) = B_{7-i} on the 6 zero-sum atoms of size h/6). In all 4 cases s permutes the nonzero vectors of ker2 B(E), i.e. s(ker2 B(E)) = ker2 B(E) (the unproved step for a universal statement). Zero-sum is s-invariant (NEG-pair)
+- Computed observation (NOT proved, 4 cases q = 11, 17, 41, 59): the canonical zero-sum block structure of K3163 is s-compatible: q = 11 all three blocks s-closed (each a single s-orbit {t, -t}); q = 17, 41 s exchanges two blocks and fixes the third, the s-closed block containing the unique tP = 0 pair; q = 59 (dim ker B = 4, first dim-4 case) s exchanges the two atom triples block-by-block (s(B_i) = B_{7-i} on the 6 zero-sum atoms of size h/6). In all 4 cases s permutes the nonzero vectors of ker2 B(E), i.e. s(ker2 B(E)) = ker2 B(E) (the unproved step for a universal statement; 1200z: this step is now a PROVED implication from T3-RANK1, K3184 T3-INV, with T3-RANK1 verified 0 fails at all 15 saved primes q <= 61). Zero-sum is s-invariant (NEG-pair)
 - Negative results (computed, recorded to prevent re-search): epsP, u_P and the (sel, dl) secant data have NO uniform entrywise law under s; the E-column relation E[j][s(P)] = +-E[j][P] is vacuous as stated (E entries are +-1); only the aggregate counts carry content: for q = 3 (mod 4) the E columns at P and s(P) are entrywise equal on exactly h^2/2 rows and negated on exactly h^2/2 rows (q = 3, 7, 11, 19, 23, 31, 43), residual lead
 relations:
   - type: refines
@@ -38,7 +38,10 @@ relations:
     note: "0800z残課題(c) q=59抽出・(d) ker B零和3分割t空間構造のうち(d)に着手し、(c)も同時実施"
   - type: related
     target: K3179
-    note: "N10 (w_{rho(j)}=−w_j iff q≡3 mod 4) は普遍 w-法則 UW (w_{rho(j)}=χ(−1)·w_j・全素数) の q≡3 mod 4 影だった (0930z・K3179)。N9 は UW の証明済み帰結として導出可能。s(ker2 B(E))=ker2 B(E) の証明ルートは UW 全称証明が最有力"
+    note: "N10 (w_{rho(j)}=−w_j iff q≡3 mod 4) は普遍 w-法則 UW (w_{rho(j)}=χ(−1)·w_j・全素数) の q≡3 mod 4 影だった (0930z・K3179)。N9 は UW の証明済み帰結として導出可能。s(ker2 B(E))=ker2 B(E) の証明ルートは UW 単独では不十分 (1200z・K3184: h=4 完全列挙で UW 類 4096 中 1024 が s 非不変カーネルの抽象反例)、正しいレバーは T3-RANK1 (T3-INV・proved 含意・T3-RANK1+μ-law から UW も従う)"
+  - type: related
+    target: K3184
+    note: "残課題 (a) s(ker2 B(E))=ker2 B(E) の全称化が T3-INV (T3-RANK1 ⟹ s(ker)=ker・proved 含意) で解消。T3-RANK1 は q<=61 全保存素数で 0 失敗 (1100z C5 の q<=23 から拡大・q=59 dim-4 を含む)。負の結果: 行内チャート w の rank-1 (Case B) は 12/15 素数で反例"
 artifacts:
   - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/verify_neginv.py
     role: verifier
@@ -150,7 +153,9 @@ s(ker2 B(E)) = ker2 B(E) の全称化 (notes §8(a))。
 
 ## 限界
 
-- 正準分割適合性は 4 例 (q=11,17,41,59) の計算観測で全称主張ではない。
+- 正準分割適合性は 4 例 (q=11,17,41,59) の計算観測だったが、1200z に
+  T3-INV (K3184) により s(ker2 B(E))=ker2 B(E) は T3-RANK1 への
+  proved 含意になった (T3-RANK1 検証 q<=61・conjectured のまま)。
 - N9/N10 は有限確認だったが、0930z に N10 は普遍 w-法則 UW
   (K3179: w_{ρ(j)} = χ(−1)·w_j・q=3..61 の全 17 素数で 0 失敗)
   に鋭化され、N9 は UW の証明済み帰結になった。UW 全称証明は

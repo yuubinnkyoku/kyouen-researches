@@ -1,4 +1,4 @@
----
+successfully downloaded text file (SHA: 5d50ca7f05840dcad8a3b3c321cedacc08381e31)---
 id: K3163
 title: ker Bと零和ブロック構造: full-liftは正準分割ただ1個 (q=41で39824分割)、q=59はdim 4でE_3⊕E_3・6原子分割 (s適合・4例)
 kind: proposition
@@ -24,6 +24,9 @@ relations:
   - type: related
     target: K3177
     note: "正準分割の s 適合性 (computed・3例・0830z): q=11 は3ブロックとも s-閉、q=17,41 は2ブロック交換+1固定 (s-閉ブロックが tP=0 ペアを含む)。s は ker2 B(E) の3非零ベクトルを置換。全称化の未証明ステップは s(ker2 B(E))=ker2 B(E)"
+  - type: related
+    target: K3184
+    note: "全称化の未証明ステップ s(ker2 B(E))=ker2 B(E) は T3-INV で T3-RANK1 への proved 含意に確定 (1200z・T3-RANK1 は q<=61 全15保存素数で 0 失敗検証・UW 単独では不十分は h=4 完全列挙の抽象反例で確定)。full-lift 一意性 (q=41 exact) と合わせ正準分割の s 適合性は T3-RANK1 の条件付き系"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_blocks.py
     role: verifier
@@ -137,8 +140,9 @@ ker B ≠ 0 のとき、基底 2 ベクトルのサポートはいずれもサ�
   特性ベクトル) を置換する。零和は s-不変 (K3177 NEG-pair) なので
   s は零和ブロックを零和ブロックに写す。**q=59 (dim 4) でも
   s(ker2 B(E)) = ker2 B(E) が成立** (上の q=59 節)。
-  全称化には **s(ker2 B(E)) = ker2 B(E)** が残る (未証明・
-  K3177 §8(a))。
+  全称化の未証明ステップ **s(ker2 B(E)) = ker2 B(E)** は
+  **K3184 T3-INV で T3-RANK1 への proved 含意**に確定した
+  (T3-RANK1 は q<=61 の全保存素数で 0 失敗・UW 単独では不十分)。
 
 ## q=59 の ker 構造 (computed・0830z・analyze_ker_q59.py)
 
