@@ -1,6 +1,6 @@
 # Claim: 2026-12-24 2150z — dim ker B センサス 251 ≤ q ≤ 401 拡大: 新影例外 9 個 (q=269 が初の dim 12)・U1 78/78・ANOMALY-EQUIVALENCE・K_atom 分類完成 ((E_5)^3 と QR_17^⊥ の 2 新型・m|h 25/25)
 
-## Status: OPEN (fetch-back 検証で CLOSE)
+## Status: CLOSE (2026-12-24 21:55Z fetch-back 検証済み: 出版 20 ファイルすべて remote main と byte-exact 一致・3 commit 158e63b1/73993247/c35bc01a)
 
 ## セッション
 
