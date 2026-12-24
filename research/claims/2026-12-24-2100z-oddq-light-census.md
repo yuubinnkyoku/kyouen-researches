@@ -1,6 +1,6 @@
 # Claim: 2026-12-24 2100z — O(q²) 軽量抽出器 (出版 14 素数と完全一致) と dim ker B センサス q ≤ 250: 新影例外 10 個・U1 q≤250・経験則の集中反証 (mod-24 逆方向・P2′・P3・E3K 整除・gap・SECTOR-IND)・UNIFORM-ATOM LAW
 
-## Status: OPEN (fetch-back 検証で CLOSE)
+## Status: CLOSE (2026-12-24 21:44Z fetch-back 検証済み: 出版 20 ファイルすべて remote main と byte-exact 一致・3 commit 8ca715f2/dfd86b65/5935cf64)
 
 ## セッション
 
