@@ -674,3 +674,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `EXCOX/*` (3) → **953 ゲート 0 失敗 / 630 テスト OK**。
 詳細ログ `2026-12-24-explicit-coxeter-element-fixed-plane.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 49 / 418–420): tritangent plane 固定点の二重数え上げ
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3130](../knowledge/items/K3130-tritangent-plane-fixed-incidence-double-counting.md) | computation | computed | **tritangent incidence**: W transitive on45; C13=96/plane, C12=16, C11=16, C14=0; Burnside51840; 20 classes fix planes |
+
+新ゲート `TRIPLANE/*` (3) → **956 ゲート 0 失敗 / 633 テスト OK**。
+詳細ログ `2026-12-24-tritangent-plane-incidence.md`。

@@ -14160,10 +14160,56 @@
    ],
    "gate": "EXCOX/q3_fixed_9_planes_equal_3cycle_planes",
    "ok": true
+  },
+  {
+   "detail": [
+    true,
+    51840
+   ],
+   "gate": "TRIPLANE/transitive_45_Burnside_51840_all_divisible",
+   "ok": true
+  },
+  {
+   "detail": [
+    96,
+    16,
+    16
+   ],
+   "gate": "TRIPLANE/C13_96_C12_16_C11_16_C14_0_per_plane",
+   "ok": true
+  },
+  {
+   "detail": [
+    20,
+    [
+     "C1",
+     "C10",
+     "C11",
+     "C12",
+     "C13",
+     "C16",
+     "C17",
+     "C18",
+     "C19",
+     "C2",
+     "C20",
+     "C22",
+     "C23",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "C7",
+     "C8",
+     "C9"
+    ]
+   ],
+   "gate": "TRIPLANE/20_classes_fix_planes",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 953,
+ "gates_total": 956,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17101,6 +17147,12 @@
  "tritangent_fixed_counts": {
   "n_planes": 45,
   "total_fixed_planes": 51840
+ },
+ "tritangent_plane_incidence": {
+  "C11_per_plane": 16,
+  "C12_per_plane": 16,
+  "C13_per_plane": 96,
+  "classes": 20
  },
  "tv_asymptotics": {
   "D1_ds": "229/864",

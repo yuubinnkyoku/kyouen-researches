@@ -9836,6 +9836,43 @@ def gate_explicit_coxeter_action():
             "q3_fixed_planes": 9}
 
 
+def gate_tritangent_plane_incidence():
+    """Tritangent-plane fixed-point incidence double counting (K3130)."""
+    import json
+    with open(os.path.join(OUT, "tritangent_plane_incidence.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    r = d["rows_classes_fixing_planes"]
+    gate("TRIPLANE/transitive_45_Burnside_51840_all_divisible",
+         all(ch.values()) and d["transitive"] and d["total_pairs"] == 51840
+         and ch["W_transitive_on_45_planes"]
+         and ch["burnside_sum_51840"]
+         and ch["all_pairs_divisible_by_45"]
+         and all(x["divisible"] for x in r.values()),
+         [d["transitive"], d["total_pairs"]])
+    gate("TRIPLANE/C13_96_C12_16_C11_16_C14_0_per_plane",
+         r["C13"]["per_plane"] == 96
+         and r["C12"]["per_plane"] == 16
+         and r["C11"]["per_plane"] == 16
+         and "C14" not in r
+         and ch["C13_4320_pairs_per_plane_96"]
+         and ch["C12_720_pairs_per_plane_16"]
+         and ch["C11_80x9_pairs_per_plane_16"]
+         and ch["C14_absent"],
+         [r["C13"]["per_plane"], r["C12"]["per_plane"],
+          r["C11"]["per_plane"]])
+    gate("TRIPLANE/20_classes_fix_planes",
+         len(r) == 20
+         and sorted(r, key=lambda c: int(c[1:])) == [
+             "C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10",
+             "C11", "C12", "C13", "C16", "C17", "C18", "C19", "C20",
+             "C22", "C23"],
+         [len(r), sorted(r)])
+    return {"C13_per_plane": 96, "C12_per_plane": 16,
+            "C11_per_plane": 16, "classes": 20}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10609,6 +10646,7 @@ def main():
     coxeter_burnside_checks_out = gate_coxeter_burnside_checks()
     coxeter_fixed_plane_geometry_out = gate_coxeter_fixed_plane_geometry()
     explicit_coxeter_action_out = gate_explicit_coxeter_action()
+    tritangent_plane_incidence_out = gate_tritangent_plane_incidence()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10929,6 +10967,7 @@ def main():
         "coxeter_burnside_checks": coxeter_burnside_checks_out,
         "coxeter_fixed_plane_geometry": coxeter_fixed_plane_geometry_out,
         "explicit_coxeter_action": explicit_coxeter_action_out,
+        "tritangent_plane_incidence": tritangent_plane_incidence_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

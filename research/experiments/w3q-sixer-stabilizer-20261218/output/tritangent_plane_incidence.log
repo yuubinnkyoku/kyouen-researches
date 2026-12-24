@@ -1,0 +1,8 @@
+transitive True total pairs 51840
+C1 {'fixed_planes': 45, 'class_size': 1, 'pairs': 45, 'per_plane': 1, 'divisible': True}
+C11 {'fixed_planes': 9, 'class_size': 80, 'pairs': 720, 'per_plane': 16, 'divisible': True}
+C12 {'fixed_planes': 1, 'class_size': 720, 'pairs': 720, 'per_plane': 16, 'divisible': True}
+C13 {'fixed_planes': 1, 'class_size': 4320, 'pairs': 4320, 'per_plane': 96, 'divisible': True}
+C14 None
+classes fixing planes: 20 ['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'C8', 'C9', 'C10', 'C11', 'C12', 'C13', 'C16', 'C17', 'C18', 'C19', 'C20', 'C22', 'C23']
+checks: {'W_transitive_on_45_planes': True, 'burnside_sum_51840': True, 'all_pairs_divisible_by_45': True, 'C13_4320_pairs_per_plane_96': True, 'C12_720_pairs_per_plane_16': True, 'C11_80x9_pairs_per_plane_16': True, 'C14_absent': True}

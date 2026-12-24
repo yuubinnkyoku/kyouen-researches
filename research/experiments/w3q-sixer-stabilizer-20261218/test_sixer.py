@@ -6963,6 +6963,38 @@ class ExplicitCoxeterActionTests(unittest.TestCase):
                          sorted(d["regular9_cube_fixed_planes"]))
 
 
+class TritangentPlaneIncidenceTests(unittest.TestCase):
+    """Tritangent-plane fixed-point incidence double counting (K3130)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "tritangent_plane_incidence.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_transitive_burnside(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["transitive"])
+        self.assertEqual(d["total_pairs"], 51840)
+
+    def test_per_plane_counts(self):
+        r = self.d["rows_classes_fixing_planes"]
+        self.assertEqual(r["C13"]["per_plane"], 96)
+        self.assertEqual(r["C12"]["per_plane"], 16)
+        self.assertEqual(r["C11"]["per_plane"], 16)
+        self.assertNotIn("C14", r)
+
+    def test_classes(self):
+        r = self.d["rows_classes_fixing_planes"]
+        self.assertEqual(len(r), 20)
+        self.assertEqual(sorted(r, key=lambda c: int(c[1:])), [
+            "C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10",
+            "C11", "C12", "C13", "C16", "C17", "C18", "C19", "C20",
+            "C22", "C23"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

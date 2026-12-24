@@ -1,0 +1,156 @@
+{
+ "checks": {
+  "C11_80x9_pairs_per_plane_16": true,
+  "C12_720_pairs_per_plane_16": true,
+  "C13_4320_pairs_per_plane_96": true,
+  "C14_absent": true,
+  "W_transitive_on_45_planes": true,
+  "all_pairs_divisible_by_45": true,
+  "burnside_sum_51840": true
+ },
+ "rows_classes_fixing_planes": {
+  "C1": {
+   "class_size": 1,
+   "divisible": true,
+   "fixed_planes": 45,
+   "pairs": 45,
+   "per_plane": 1
+  },
+  "C10": {
+   "class_size": 1440,
+   "divisible": true,
+   "fixed_planes": 1,
+   "pairs": 1440,
+   "per_plane": 32
+  },
+  "C11": {
+   "class_size": 80,
+   "divisible": true,
+   "fixed_planes": 9,
+   "pairs": 720,
+   "per_plane": 16
+  },
+  "C12": {
+   "class_size": 720,
+   "divisible": true,
+   "fixed_planes": 1,
+   "pairs": 720,
+   "per_plane": 16
+  },
+  "C13": {
+   "class_size": 4320,
+   "divisible": true,
+   "fixed_planes": 1,
+   "pairs": 4320,
+   "per_plane": 96
+  },
+  "C16": {
+   "class_size": 36,
+   "divisible": true,
+   "fixed_planes": 15,
+   "pairs": 540,
+   "per_plane": 12
+  },
+  "C17": {
+   "class_size": 540,
+   "divisible": true,
+   "fixed_planes": 7,
+   "pairs": 3780,
+   "per_plane": 84
+  },
+  "C18": {
+   "class_size": 1620,
+   "divisible": true,
+   "fixed_planes": 3,
+   "pairs": 4860,
+   "per_plane": 108
+  },
+  "C19": {
+   "class_size": 540,
+   "divisible": true,
+   "fixed_planes": 3,
+   "pairs": 1620,
+   "per_plane": 36
+  },
+  "C2": {
+   "class_size": 270,
+   "divisible": true,
+   "fixed_planes": 5,
+   "pairs": 1350,
+   "per_plane": 30
+  },
+  "C20": {
+   "class_size": 6480,
+   "divisible": true,
+   "fixed_planes": 1,
+   "pairs": 6480,
+   "per_plane": 144
+  },
+  "C22": {
+   "class_size": 1440,
+   "divisible": true,
+   "fixed_planes": 3,
+   "pairs": 4320,
+   "per_plane": 96
+  },
+  "C23": {
+   "class_size": 4320,
+   "divisible": true,
+   "fixed_planes": 1,
+   "pairs": 4320,
+   "per_plane": 96
+  },
+  "C3": {
+   "class_size": 45,
+   "divisible": true,
+   "fixed_planes": 13,
+   "pairs": 585,
+   "per_plane": 13
+  },
+  "C4": {
+   "class_size": 540,
+   "divisible": true,
+   "fixed_planes": 1,
+   "pairs": 540,
+   "per_plane": 12
+  },
+  "C5": {
+   "class_size": 3240,
+   "divisible": true,
+   "fixed_planes": 1,
+   "pairs": 3240,
+   "per_plane": 72
+  },
+  "C6": {
+   "class_size": 240,
+   "divisible": true,
+   "fixed_planes": 6,
+   "pairs": 1440,
+   "per_plane": 32
+  },
+  "C7": {
+   "class_size": 1440,
+   "divisible": true,
+   "fixed_planes": 4,
+   "pairs": 5760,
+   "per_plane": 128
+  },
+  "C8": {
+   "class_size": 2160,
+   "divisible": true,
+   "fixed_planes": 2,
+   "pairs": 4320,
+   "per_plane": 96
+  },
+  "C9": {
+   "class_size": 480,
+   "divisible": true,
+   "fixed_planes": 3,
+   "pairs": 1440,
+   "per_plane": 32
+  }
+ },
+ "title": "Tritangent-plane fixed-point incidence and double counting",
+ "total_pairs": 51840,
+ "transitive": true
+}

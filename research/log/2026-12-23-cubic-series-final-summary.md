@@ -710,3 +710,13 @@ trace モーメントの文献照合、twist/H¹。
   **唯一の固定 plane index41 (lines [9,14,15])** を持ち、その3線=唯一の3-cycle;
   p² (C12) も同じ plane; q (order9 regular) は fixed plane 0, q³ が9 planes 固定。
 - 検証: **953 ゲート 0 失敗 / 630 テスト OK**; K3129 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 49 / 丸 418–420): tritangent plane 固定点の二重数え上げ
+
+詳細: `research/log/2026-12-24-tritangent-plane-incidence.md`。
+
+- K3130: W は45 planes に推移的; pairs |C|f_C は45で割れ、C13=96/plane, C12=16,
+  C11=16, C14=0; Burnside Σ=51840; 固定 plane を持つ類20。
+- 検証: **956 ゲート 0 失敗 / 633 テスト OK**; K3130 validation エラー 0。

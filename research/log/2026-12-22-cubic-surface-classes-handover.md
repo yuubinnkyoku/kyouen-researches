@@ -2569,3 +2569,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: plane41 の幾何的特徴, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 49 / 418–420): tritangent plane 固定点の二重数え上げ
+
+詳細ログ: `research/log/2026-12-24-tritangent-plane-incidence.md`。
+
+- K3130: W は45 planes に推移的; pairs |C|f_C は45で割れ、C13=96/plane, C12=16,
+  C11=16, C14=0; Burnside Σ=51840; 固定 plane を持つ類20。
+- 新ゲート TRIPLANE/* 3 → **956 ゲート / 633 テスト** (0 failed, OK)。
+- 残り: 固定 plane incidence の個別対応, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
