@@ -149,7 +149,9 @@ evidence: |
       {-1,2} null vector の非存在が唯一の obstruction であり、これは元問題と同値。
       よってこの reduction からは新規の exact certificate は得られず、m=4 は未解決。
       追加試行: CP-SAT 600s (UNKNOWN) と Glucose4 580s+ (timeout, 26000 vars/51300 clauses)
-      でも 4-cover も UNSAT proof も得られず。m=4 は計算的に未解決。位数 56 の元の
+      でも 4-cover も UNSAT proof も得られず。m=4 は計算的に未解決。
+      Kernel CP-SAT: 75 変数/300 制約の {-1,2} インスタンスでも CP-SAT 280s UNKNOWN。
+      したがってこの reduction からも exact certificate は得られず、m=4 は未解決。位数 56 の元の
       直線軌道は 10 個 (サイズ 4/28/56); Y0 と自由直線集合のいずれも軌道の和集合
       ではないため、この対称性では m=4 問題は縮約できない。代数的構成の試行: W(3,7) の
       対角自己同型 diag(a,b,a^{-1},b^{-1}) (a,b in F_7^*) と自明な座標置換の
