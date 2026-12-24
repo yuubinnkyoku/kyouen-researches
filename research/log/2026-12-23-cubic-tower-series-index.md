@@ -651,3 +651,4 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `COXBURN/*` (3) → **947 ゲート 0 失敗 / 624 テスト OK**。
 詳細ログ `2026-12-24-coxeter-burnside-checks.md`。
+row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent failed)。

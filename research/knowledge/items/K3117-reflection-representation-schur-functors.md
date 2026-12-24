@@ -39,6 +39,12 @@ artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_hecke_verify_report.md
   role: verifier
   note: "hecke-verifier が K3112 の row2/row3 混同を指摘; 本項目も row3 で再計算"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_row3_k3117_result.json
+  role: verifier
+  note: "row3-verifier (round46, partial): all 10 Schur decompositions & hook-content dims match; all_json_matches=true"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_row3_verify_NOTE.md
+  role: verifier
+  note: "row3-verifier partial record: K3117 CONFIRM; report incomplete (subagent failed)"
 ---
 
 ## 設定
@@ -80,6 +86,9 @@ dim は hook-content formula `∏_{cells}(6+j−i)/h(i,j)` と照合。
   S_(2,1)=row3+row20 — checks all True。
 - 独立 DSH subagent `hecke-verifier` が K3112 row2/row3 混同を指摘; 本項目も
   row3 で再計算済み (K3112/K3113/K3116 の検証レポート参照)。
+- **row3-verifier (round46, partial)** が row3 の全10 Schur 分解と hook-content
+  dim を独立再計算: **K3117 CONFIRM** (`all_json_matches=true`)。その後 subagent は
+  slow step で失敗 (PI_AI_ERROR) し、完全 report 未完了。
 
 ## 検証
 

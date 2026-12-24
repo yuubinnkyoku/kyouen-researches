@@ -2533,6 +2533,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - K3125: C13/C12/C14 の全 power の固定点数表を計算し、Burnside 平均が
   K3124 orbit 数と全 30 cases で一致; C13 lines powers [27,0,0,3,0,0,3,0,0,3,0,0].
 - 新ゲート COXBURN/* 3 → **947 ゲート / 624 テスト** (0 failed, OK)。
+- row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent failed, PI_AI_ERROR)。
 - 残り: Coxeter/regular の幾何応用, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

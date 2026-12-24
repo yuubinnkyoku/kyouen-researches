@@ -686,3 +686,5 @@ trace モーメントの文献照合、twist/H¹。
   K3124 orbit 数と全 30 cases で一致。C13 lines fixed powers [27,0,0,3,0,0,3,0,0,3,0,0]。
   row3-verifier に K3112 他再検証を依頼中。
 - 検証: **947 ゲート 0 失敗 / 624 テスト OK**; K3125 validation エラー 0。
+  row3-verifier partial: K3112/K3117 CONFIRM; then failed before K3118-K3124
+  (partial results `subagent_row3_*`; note 参照)。

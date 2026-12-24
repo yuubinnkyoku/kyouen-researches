@@ -50,6 +50,12 @@ artifacts:
 - path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_hecke_verify_results.json
   role: verifier
   note: "43 checks: 41 pass; 2 failures were the initial row2-based 27-lines equalities (now fixed)"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_row3_k3112_result.json
+  role: verifier
+  note: "row3-verifier (round46, partial): independent group from Cartan lattice + Lambda/Sym recompute -> json matches row3, old row2 = sign twist"
+- path: research/experiments/w3q-sixer-stabilizer-20261218/output/subagent_row3_verify_NOTE.md
+  role: verifier
+  note: "row3-verifier partial record: K3112/K3117 CONFIRM; then stuck/failed before K3118-K3124"
 ---
 
 ## 設定
@@ -106,6 +112,9 @@ Newton identities で exterior power Λ^k V と symmetric power Sym^k V の char
 - 真の reflection row3 では Λ rows [3,6,9,5,2,0]; odd Sym は sign twist
   (例 Sym³ row3={3,11,15})。π_lines=1+row3+row11=V+Sym²V。
 - 本項目は row3 に修正済み; verifier の指摘は解消。
+- **row3-verifier (round46, partial)** が Cartan lattice から W(E6) を再構成し、
+  Λ/Sym (row3) を独立再計算: **K3112 CONFIRM** (odd row2 = sign twist も確認)。
+  その後 K3118 以降の計算で slow/failed (PI_AI_ERROR); 完全 report は未完了。
 
 ## 検証
 

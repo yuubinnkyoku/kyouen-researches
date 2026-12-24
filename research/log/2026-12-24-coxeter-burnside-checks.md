@@ -17,7 +17,11 @@ round 46 は K3124 の Coxeter/Coxeter²/regular9 の orbit 数を Burnside の�
 - C12 power classes: order6。
 - 検証: Burnside matches (30), power class lists, lines averages — checks all True。
 - 独立 DSH subagent `row3-verifier` に K3112/K3117/K3118/K3119/K3120/K3122/K3124
-  の再検証を依頼中 (K3125 は lead; 結果受領後追記予定)。
+  の再検証を依頼。**partial**: W(E6) を Cartan lattice から再構成 (51840, 25 classes,
+  census 25×10 zero mismatch, character table 一致)、**K3112/K3117 は CONFIRM**;
+  その後 K3118 以降の exact rank 計算で slow→subagent は PI_AI_ERROR で失敗し、
+  完全 report は未完了。partial result/note を repo に保存。
+  (K3125 は lead exact integer。)
 
 ## 検証・数値
 
