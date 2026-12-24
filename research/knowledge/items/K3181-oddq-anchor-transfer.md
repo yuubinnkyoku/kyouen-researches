@@ -1,8 +1,8 @@
 ---
 id: K3181
-title: "ANCHOR-TRANSFER バンドル (奇数qノルム模型・asym行): Y-アンカー統一半ビット公式（secant+tangent 全ケース proved）・ρ-アンカースワップ Y_i^{ρa} = κ_i·τ_K·Y_{σ(i)}^a（σ ∈ {id,swap}、不変積 χ(κ₁κ₂) = −1、parallel 変種は q=17 で初出現）・RHO-TRANSFER E[ρa][P] = χ(−1)(−1)^{m+isB+flip}χ(κ₁(a))v̂_a(ê)u[P]^{ε₂}（E の ρ 行を行 a のチャート関数から再構成、導出+全件検証）・T3-RANK1（T3 = E[a][sP]·E[ρa][P] が rank-1、q≤23）と UW (K3179) への含意ルート・ディスク法則 γ_q = −χ(−2)・EPS-XOR。検証は7素数 q=5..23 全主張 0 失敗"
+title: "ANCHOR-TRANSFER バンドル (奇数qノルム模型・asym行): Y-アンカー統一半ビット公式（secant+tangent 全ケース proved）・ρ-アンカースワップ Y_i^{ρa} = κ_i·τ_K·Y_{σ(i)}^a（σ ∈ {id,swap}、存在部 proved・不変積 κ₁κ₂ = −(−1)^{flip}·det^{ρa}/(η·det^a)、parallel 変種は q=17 で初出現）・RHO-TRANSFER E[ρa][P] = χ(−1)(−1)^{m+isB+flip}χ(κ₁(a))v̂_a(ê)u[P]^{ε₂}（E の ρ 行を行 a のチャート関数から再構成、導出+全件検証）・T3-RANK1（T3 = E[a][sP]·E[ρa][P] が rank-1、q≤23）と UW (K3179) への含意ルート・ディスク法則 γ_q = −χ(−2)・EPS-XOR。検証は7素数 q=5..23 全主張 0 失敗"
 kind: proposition
-status: proved (UNIF-HALFBIT 全ケース: secant = K3176、tangent C≠0 = VIETA退化極限+TANSEC、tangent C=0 = K3185 TAN-C0 (c₀、1330z、厳密等式 y₀ = A/γ_{c₀}) + K3186 TAN-C1 (第2接線類 c₁、1400z、厳密等式 y₁ = −A/α); T1c = K3183 として全称証明閉鎖(1130z、PN+NEG の初等合成); EPS-XOR閉形式 ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls] も T1c から初等導出ゆえ proved; ディスク法則 γ_q = −χ(−2) は K3174 PN/PN-eps により proved——1100z 時点の「not proved」残課題は K3174 の見落としで、1130z に訂正) + derived (RHO-TRANSFER = UNIF-HALFBIT+ANCHOR-SWAP+T1c からの初等帰結; 残る未証明原料は ANCHOR-SWAP・導出本体の書き下ろし——tangent C=0 半ビットは K3185 で proved 化) + computed (ANCHOR-SWAP・T3-RANK1の検証 q=5..23)
+status: proved (UNIF-HALFBIT 全ケース: secant = K3176、tangent C≠0 = VIETA退化極限+TANSEC、tangent C=0 = K3185 TAN-C0 (c₀、1330z、厳密等式 y₀ = A/γ_{c₀}) + K3186 TAN-C1 (第2接線類 c₁、1400z、厳密等式 y₁ = −A/α); T1c = K3183 として全称証明閉鎖(1130z、PN+NEG の初等合成); EPS-XOR閉形式 ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls] も T1c から初等導出ゆえ proved; ディスク法則 γ_q = −χ(−2) は K3174 PN/PN-eps により proved——1100z 時点の「not proved」残課題は K3174 の見落としで、1130z に訂正) + derived (RHO-TRANSFER = UNIF-HALFBIT+ANCHOR-SWAP+T1c からの初等帰結; 残る未証明原料は C2b の χ-恒等式（混合ペア）・κ₁ 値公式・導出本体の書き下ろし——ANCHOR-SWAP 存在部は K3187 で proved 化、tangent C=0 半ビットは K3185/K3186 で proved 化) + computed (T3-RANK1の検証 q=5..23; ANCHOR-SWAP は存在部が K3187 で proved 化、C2b は行不変量の χ-恒等式 χ(s_a·s_{ρa}) に簡約)
 topics: oddq, cprime, quadratic-character, involution, half-bit, anchor, chart, rank-one
 aliases: [UNIF-HALFBIT, ANCHOR-SWAP, RHO-TRANSFER, T3-RANK1, T3-UW, EPS-XOR, DISC-LAW-GAMMA, parallel-variant]
 relations:
@@ -21,6 +21,9 @@ relations:
   - type: related
     target: K3186
     note: "tangent C=0 の第2接線類 c₁ = cls(Y₂)（接線点 −(λ/2)u0+v2）が K3186 TAN-C1 で proved 化（1400z、厳密等式 y₁ = −A/α、生存錨 Y₁、モデル橋も proved）。UNIF-HALFBIT は全類・両接線類で完全 proved"
+  - type: derived_from
+    target: K3187
+    note: "ANCHOR-SWAP の存在部が K3187 で proved 化（1330z、PHI-EQV + ρ のペアレベル定義 + census 事実 F1/F2）。C2b は KAP-PROD/S-CHI により行不変量の χ-恒等式 χ(det^a·det^{ρa}) に簡約され、K3187 S2-LAW（verified）により C≠0–C≠0 ペアでは自動成立。残る未証明: 混合ペアの C2b、κ₁ の値公式、S2-LAW の形式的証明（α_q, β_q の閉形式）"
   - type: related
     target: K3179
     note: "T3(a,P)·T3(a,sP) = w_a(P)w_{ρa}(P) = χ(−1)（検証）。T3-RANK1 + μ(sP) = χ(−1)μ(P) ⟹ UW が初等帰結なので、本バンドルは UW の証明ルートを「単一行チャートの組合せ論」に帰着させる。残る証明負担: ANCHOR-SWAP・T1c・チャート rank-1 恒等式"
@@ -61,6 +64,15 @@ artifacts:
   - path: research/experiments/oddq-tanc1-1400z-20261224/notes/notes-1400z.md
     role: proof-notes-addendum
     note: "1400z: TAN-C1 — 第2接線類 c₁ = cls(Y₂) の組み立て（厳密等式 y₁ = −A/α の直接証明・錨公式・モデル橋 proved 化・K3185 記述訂正）、K3186 として分冊"
+  - path: research/experiments/oddq-anchorinv-1330z-20261224/notes/notes-1330z.md
+    role: proof-notes-addendum
+    note: "1330z: ANCHOR-SWAP 存在部の証明（PHI-EQV + C2-EXIST）、D-FORM/KAP-PROD/S-CHI/T-NEG/FIXED-CHAR の証明、S2-LAW（s² = α_q t² + β_q、51 行 + 416 乱数対で verified、普遍）、構造観察（tau=0 行は C=0、parallel は混合ペアのみ）"
+  - path: research/experiments/oddq-anchorinv-1330z-20261224/scripts/check_anchor_invariants.py
+    role: verifier-addendum
+    note: "新恒等式群の per-row 検証器（D-FORM, KAP-PROD, S-CHI, PHI クラスシフト, T-NEG, FIXED, F1/F2）。51 行全 0 失敗"
+  - path: research/experiments/oddq-anchorinv-1330z-20261224/scripts/probe_s2_law.py
+    role: probe
+    note: "S2-LAW の普遍性プローブ（乱数正規化対、seed 固定）。416/416 PASS、0 失敗"
 date: 2026-12-24
 ---
 
@@ -88,13 +100,24 @@ C≠0: (Z₁, Z₂)、C=0: (A·Nu, A·(λ²Nu−4Nv))。接線類の組は
   **proved（K3186 TAN-C1、1400z）**: 厳密等式 y₁ = −A/α（生存錨 Y₁）。
   両類で tangent C=0 が完全 closed。
 
-### ANCHOR-SWAP（computed; 証明は未解決）
+### ANCHOR-SWAP（存在部 proved; K3187、C2b は χ-恒等式に簡約）
 
 各行 a に σ(a) ∈ {id, swap}・κ₁, κ₂ ∈ GF(q)* があり
 Y_i^{ρa} = κ_i·τ_K·Y_{σ(i)}^a。crossed（swap）が多数派、
-**parallel（id）は q=17（行13↔17）・q=23（行6↔16）で初出現**。
-不変積 κ₁κ₂ = (Y₁^{ρa}Y₂^{ρa})/(η·Y₁^aY₂^a) はラベリングに依存せず
-**χ(κ₁κ₂) = −1 が全行で成立**（両変種）。ρ 不動行は必ず crossed。
+**parallel（id）は q=17（行13↔17）・q=23（行6↔16）で初出現**
+（parallel は混合ペア（C=0, C≠0）のみに出現、C≠0–C≠0 ペア 43/43 は crossed）。
+**存在部は K3187 で proved**: φ(y) = y^q/y ∈ μ_{q+1} により
+GF(q)* 倍の比例はクラスシフト cls(Y_i^{ρa}) = cls(Y_{σ(i)}^a)+h と
+同値（PHI-EQV）であり、シフトは ρ のペアレベル定義 + census 全単射
+（F1: 行↔接線ペア、F2: 接線類 = ペアの2類）から従う。
+**不変量積の明示公式（K3187 KAP-PROD, proved）**:
+κ₁κ₂ = −(−1)^{flip}·det^{ρa}/(η·det^a)、det^a = kdet(Y₁,Y₂) =
+−4sC²（C≠0）/ 4A³（C=0）。**C2b χ(κ₁κ₂) = −1 ⟺ χ(det^a·det^{ρa}) =
++1（crossed）/ chN（parallel）**（S-CHI、C≠0 行では χ(s_a·s_{ρa})）。
+K3187 S2-LAW（s² = α_q t_a² + β_q、普遍・verified）+ T-NEG（t_{ρa} = −t_a、
+proved）により s_{ρa} = s_a（S-SIGN）となり、C2b は C≠0–C≠0 ペアでは
+自動成立（q≡3 mod 4 では crossed も強制）。ρ 不動行は必ず crossed で
+κ₁κ₂ = η^{-1}、t_a = 0、2τ_a ≡ d−h (mod ncls)。
 
 ### T1c（proved; K3183）
 
@@ -118,7 +141,7 @@ det(μx,y) = det(x,μ^q y)、ext フリップ χ(det Y₁) = −χ(det Y₂)、
 T3(a,P) := E[a][sP]·E[ρa][P] は rank-1（q≤23 長方形条件 0 失敗）。
 T3(a,P)·T3(a,sP) = w_a(P)·w_{ρa}(P) = χ(−1)（0 失敗）。
 T3-RANK1 + μ∘s = χ(−1)μ ⟹ UW (K3179) は初等帰結。
-TRANSFER により証明負担は (i) ANCHOR-SWAP、(ii) T1c【proved 済: K3183】、
+TRANSFER により証明負担は (i) ANCHOR-SWAP【存在部 proved 済: K3187、残りは混合ペアの C2b χ-恒等式】、(ii) T1c【proved 済: K3183】、
 (iii) 単一行チャート対積+u 因子の rank-1 分解、に分解。
 
 ### ディスク法則 γ_q（proved; K3174 PN/PN-eps、1130z 訂正）

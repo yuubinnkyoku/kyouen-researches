@@ -1,0 +1,10 @@
+# oddq-anchorinv-1330z dependencies (not vendored in this kit)
+# Source kit: research/experiments/oddq-anchor-transfer-1100z-20261224/
+# (all vendored there as of the 1130z addendum 2)
+scripts/oddq_norm_model.py        <- oddq-anchor-transfer-1100z (via 0800z sec-char kit lineage)
+scripts/oddq_norm_model_fast.py   <- oddq-anchor-transfer-1100z
+scripts/oddq_census_q19.py         <- oddq-anchor-transfer-1100z
+scripts/probe_t3proof.py           <- oddq-anchor-transfer-1100z (vendored 1130z addendum 2)
+# Conventions and definitions: notes-1100z.md section 0 (chart det kdet,
+# split coordinates, tau_K = g2^h, eta = tau_K^2 in GF(q)*, chN = chi(-1)).
+# K3181/K3185 items referenced: UNIF-HALFBIT (all cases proved), RHO-TRANSFER.
