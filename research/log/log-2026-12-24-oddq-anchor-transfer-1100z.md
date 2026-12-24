@@ -51,6 +51,21 @@
 - knowledge: K3181（ANCHOR-TRANSFER バンドル）
 - claims: research/claims/2026-12-24-1100z-oddq-anchor-transfer.md
 
+## step 5: ξ(P) の閉形式（addendum、sandbox リセット後）
+
+- サンドボックスリセットでローカル作業ディレクトリ喪失。出版済み
+  outputs/anchor_transfer.json を使って ξ 表の構造を調査。
+- **ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls]** が7素数51ペア
+  全てで一致（js の負の % 符号に一度ハマった後、mod 正規化で確認）。
+- 導出: T1c を (ρa, sP) にも適用すると c_{sP}(a) = ext_P(ρa)+h。
+  ε₂ の場合分けで ε₁(a,sP) は [(d−P−h)<(P+h)] またはその逆になるが、
+  ε₂ との XOR は両ケースとも [(P+h)<(d−P−h)] に帰着（QED、
+  notes §6.1）。ξ(P) の意味: ペア P の代表類の s-像がペア sP の
+  代表類であるかどうか。
+- アドエンダム: scripts/check_xi_closed_form.py（outputs の ξ 表と
+  閉形式の照合、geometry 再構築不要）、K3181 の EPS-XOR を
+  derived に昇格。
+
 ## 残課題（次回）
 
 1. ANCHOR-SWAP の証明（ρ の幾何的正体、parallel 出現条件の特徴づけ）
