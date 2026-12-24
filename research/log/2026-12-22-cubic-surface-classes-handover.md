@@ -2545,7 +2545,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-24-coxeter-fixed-plane-geometry.md`。
 
-- K3126: C13 は唯一の tritangent plane を固定・line 0; lines [12,12,3] の唯一の
+- K3128: C13 は唯一の tritangent plane を固定・line 0; lines [12,12,3] の唯一の
   3-cycle がその平面の3線。C12 も同じ平面を固定 (lines [6⁴,3])。
   C14 は平面/line 固定せず; tri45 [9⁴,3³] の9点は C14³=C11 の固定点 (C11 は
   tri45=9, lines0); lines [9³]。

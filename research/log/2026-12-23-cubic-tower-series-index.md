@@ -659,7 +659,7 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3126](../knowledge/items/K3126-coxeter-fixed-plane-geometry.md) | computation | computed | **Coxeter 固定平面**: C13 tri45=1, lines [12,12,3] の3-cycle=固定平面の3線; C12 same; C14 tri [9⁴,3³] 9点=C11 固定、lines [9³] |
+| [K3128](../knowledge/items/K3128-coxeter-fixed-plane-geometry.md) | computation | computed | **Coxeter 固定平面**: C13 tri45=1, lines [12,12,3] の3-cycle=固定平面の3線; C12 same; C14 tri [9⁴,3³] 9点=C11 固定、lines [9³] |
 
 新ゲート `COXGEO/*` (3) → **950 ゲート 0 失敗 / 627 テスト OK**。
 詳細ログ `2026-12-24-coxeter-fixed-plane-geometry.md`。

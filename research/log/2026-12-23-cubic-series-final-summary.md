@@ -695,7 +695,7 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-24-coxeter-fixed-plane-geometry.md`。
 
-- K3126: C13 は唯一の tritangent plane を固定し line は固定せず;
+- K3128: C13 は唯一の tritangent plane を固定し line は固定せず;
   lines [12,12,3] の唯一の3-cycle がその平面の3線。C12 も同じ平面。
   C14 は平面/line 固定せず; tri45 [9⁴,3³] の9点は C14³=C11 (tri45=9) の固定点。
-- 検証: **950 ゲート 0 失敗 / 627 テスト OK**; K3126 validation エラー 0。
+- 検証: **950 ゲート 0 失敗 / 627 テスト OK**; K3128 validation エラー 0。

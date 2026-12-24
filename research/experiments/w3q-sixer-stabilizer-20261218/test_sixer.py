@@ -6903,7 +6903,7 @@ class CoxeterBurnsideTests(unittest.TestCase):
 
 
 class CoxeterFixedPlaneGeometryTests(unittest.TestCase):
-    """Fixed tritangent plane / 3-cycle geometry (K3126)."""
+    """Fixed tritangent plane / 3-cycle geometry (K3128)."""
 
     @classmethod
     def setUpClass(cls):

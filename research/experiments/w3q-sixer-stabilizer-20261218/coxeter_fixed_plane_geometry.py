@@ -1,4 +1,4 @@
-"""Geometric fixed-plane / cycle structure of Coxeter and regular order-9 (K3126).
+"""Geometric fixed-plane / cycle structure of Coxeter and regular order-9 (K3128).
 
 From the census cycle types:
 

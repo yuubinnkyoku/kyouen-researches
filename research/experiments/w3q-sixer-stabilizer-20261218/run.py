@@ -9758,7 +9758,7 @@ def gate_coxeter_burnside_checks():
 
 
 def gate_coxeter_fixed_plane_geometry():
-    """Fixed tritangent plane / 3-cycle geometry of Coxeter, regular9 (K3126)."""
+    """Fixed tritangent plane / 3-cycle geometry of Coxeter, regular9 (K3128)."""
     import json
     with open(os.path.join(OUT, "coxeter_fixed_plane_geometry.json"),
               encoding="utf-8") as fh:

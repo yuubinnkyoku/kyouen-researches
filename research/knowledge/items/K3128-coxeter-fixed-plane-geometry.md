@@ -1,5 +1,5 @@
 ---
-id: K3126
+id: K3128
 title: "**Coxeter 固定 tritangent plane と regular9 の cycle 幾何**: **C13 (Coxeter) は唯一の tritangent plane を固定**し line は固定しない; 27 lines の cycle type [12,12,3] の **唯一の3-cycle がその固定平面の3本の line** (固定平面の3線は permute され、固定 line なし→3-cycle、他は12-cycle)。**C12=C13² も同じ唯一の平面を固定**し lines [6⁴,3] の3-cycle が同じ平面。**C14 (regular order9) は平面も line も固定せず**、tri45 は [9⁴,3³] の **9 tritangent が3つの3-cycle** をなす = C14³=C11 の固定点 (C11 は tri45 に9点固定, line 0); lines は [9³] で free。"
 kind: computation
 status: computed
@@ -61,7 +61,7 @@ fixed counts と cycle type から固定 tritangent plane・3-cycle の幾何を
 - 検証: fixed tri/line, cycle type, C14 3-cycles count9=C11 fixed9,
   C13/C12 unique plane — checks all True。
 - 独立 DSH subagent 再計算は未依頼 (row3-verifier は partial で failure;
-  K3126 は lead exact integer; K3092/K3124/K3125 と整合)。
+  K3128 は lead exact integer; K3092/K3124/K3125 と整合)。
 
 ## 検証
 
