@@ -21,6 +21,9 @@ relations:
   - type: related
     target: K3184
     note: "T3-INV（1200z）と合わせると、T3-RANK1証明に必要なUNIF-HALFBIT側の原料は本項目で全てprovedになった。残るはANCHOR-SWAP（K3181 §2）と単一行チャートrank-1恒等式（K3181 §8の4）"
+  - type: completed_by
+    target: K3186
+    note: "C=0行の接線類は2個（K3171 P5b: {cls(Nu), cls(λ²Nu−4Nv)}）で、本項目が証明したのは c₀ = cls(Nu) 側のみ。第2接線類 c₁ = cls(Y₂)（接線点 −(λ/2)u0+v2、厳密等式 y₁ = −A/α）は K3186 TAN-C1 で proved 化され、UNIF-HALFBIT は全類で（記録上も）完全 proved になった。本項目の定理記述「接線類は c₀」は部分特徴づけ（c₀ 側の証明・検証はそのまま有効）"
 artifacts:
   - path: research/experiments/oddq-tanc0-1330z-20261224/notes/notes-1330z.md
     role: proof
@@ -84,3 +87,8 @@ T5（モデル橋）・T6（K3182 交叉 y₀²γ² = A²）ALL PASS、失敗 0�
   行列式」δ = χ(−1)χ(det(Y_i,g_c)) で読めることが全ケース proved になった。
 - RHO-TRANSFER（K3181 主結果）の未証明原料は ANCHOR-SWAP と
   チャート rank-1 恒等式のみに減った。
+- **訂正 (1400z)**: C=0 行の接線類は2個（K3171 P5b:
+  {cls(Nu), cls(λ²Nu−4Nv)} = {cls(Y₁), cls(Y₂)}）で、本項目の定理は
+  c₀ 側の部分特徴づけだった。第2接線類 c₁ の半ビットは
+  K3186 TAN-C1（厳密等式 y₁ = −A/α、生存錨 Y₁）で proved 化され、
+  UNIF-HALFBIT の tangent C=0 は両接線類で完全 closed になった。
