@@ -1,6 +1,6 @@
 ---
 id: K3163
-title: ker Bと零和3分割: full-liftは正準分割ただ1個 (q=41で39824分割・120 lifting・完全列挙)
+title: ker Bと零和ブロック構造: full-liftは正準分割ただ1個 (q=41で39824分割)、q=59はdim 4でE_3⊕E_3・6原子分割 (s適合・4例)
 kind: proposition
 status: computed
 topics: oddq, cprime, shadow, kernel, zero-sum
@@ -21,6 +21,9 @@ relations:
   - type: related
     target: K3175
     note: "q=47 (h=24) と q=53 (h=27) はともに 3|h だが dim ker B = 0 と判明 (0630z・GF4Lite抽出)。3|h 不十分性の 4・5 例目"
+  - type: related
+    target: K3177
+    note: "正準分割の s 適合性 (computed・3例・0830z): q=11 は3ブロックとも s-閉、q=17,41 は2ブロック交換+1固定 (s-閉ブロックが tP=0 ペアを含む)。s は ker2 B(E) の3非零ベクトルを置換。全称化の未証明ステップは s(ker2 B(E))=ker2 B(E)"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_blocks.py
     role: verifier
@@ -45,6 +48,18 @@ artifacts:
   - path: research/experiments/oddq-deck-tclosed-0630z-20261224/outputs/cprime_core_q53.json
     role: data
     note: "q=53 (h=27, 3|h) の dim ker B = 0 の確認データ (0630z・GF4Lite抽出)"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/outputs/neginv_analysis.json
+    role: data
+    note: "N6 正準ブロックの s 作用データ (q=11,17,41・0830z)"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/outputs/cprime_core_q59.json
+    role: data
+    note: "q=59 (h=30, 3|h) の dim ker B = 4 (影例外4例目・0830z抽出)"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/outputs/ker_structure_q59.json
+    role: data
+    note: "q=59 の ker 構造: 15非零ベクトル全て零和・6原子分割 (サイズh/6=5・各々零和)・ker=E_3⊕E_3・s(B_i)=B_{7-i}"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/analyze_ker_q59.py
+    role: verifier
+    note: "q=59 ker 構造の全検証 (原子分割・E_3⊕E_3一致・s作用)"
 date: 2026-12-24
 ---
 
@@ -60,8 +75,10 @@ mod 4 で互いに合同。
 
 ## 観測 (computed、3 | h の q ≤ 53、すなわち q ≡ 5 mod 6)
 
-dim ker2 B(E_q) = 2 となるのは q ∈ {11, 17, 41}
+dim ker2 B(E_q) = 2 となるのは q ∈ {11, 17, 41}、
+**dim 4 は q = 59 (0830z 抽出・最初の dim-4 例)**
 (q=23,29,47,53 は 0 — q=47,53 は 0630z GF4Lite 抽出)。
+影例外素数は q ≤ 59 で {11, 17, 41, 59}。
 ker B ≠ 0 のとき、基底 2 ベクトルのサポートはいずれもサイズ 2h/3、
 共通部分は h/3 で、T を 3 つの零和ブロック (和 ≡ 0 mod q、サイズ h/3)
 に分割する:
@@ -107,21 +124,67 @@ ker B ≠ 0 のとき、基底 2 ベクトルのサポートはいずれもサ�
   張られる) は 3/3 で確認。どの分割が lift するかは mod 4 行和
   合同性が選ぶ (上の補題)。
 
+## s 適合性 (computed、q=11,17,41・0830z・K3177)
+
+半周期シフト対合 s (K3177 NEG-pair・tP(s(P))=−tP(P)) は正準分割と
+適合する:
+- **q=11**: 3 ブロックすべて s-閉 (各ブロックが単一 s-軌道
+  {t, −t})。
+- **q=17, 41**: s は 2 ブロックを交換し残り 1 ブロックを固定する。
+  s-閉ブロックは tP=0 ペア (q≡1 mod 4 で存在・一意、K3177 二分法)
+  を含む。
+- 相当して s は ker2 B(E) の 3 つの非零ベクトル (2 ブロック和の
+  特性ベクトル) を置換する。零和は s-不変 (K3177 NEG-pair) なので
+  s は零和ブロックを零和ブロックに写す。**q=59 (dim 4) でも
+  s(ker2 B(E)) = ker2 B(E) が成立** (上の q=59 節)。
+  全称化には **s(ker2 B(E)) = ker2 B(E)** が残る (未証明・
+  K3177 §8(a))。
+
+## q=59 の ker 構造 (computed・0830z・analyze_ker_q59.py)
+
+dim ker B = 4 (h=30・3|h かつ 6|h)。構造:
+
+- 15 非零ベクトルのサポートは 6 個がサイズ h/3=10、9 個が
+  サイズ 20。**全 15 個が零和** (t 値の和 ≡ 0 mod 59)。
+- 6 個の極小サポートから T は 6 個の**原子** B1..B6
+  (互いに素・T の分割・サイズ h/6=5) に分解され、
+  **各原子が個別に零和**。2 つのトリプル {B1,B2,B3},
+  {B4,B5,B6} にグループ化され
+  **ker2 B(E_59) = E_3 ⊕ E_3** (各トリプル上の偶数重み選択
+  16 ベクトル・dim 4) が厳密に成立。
+- dim-2 の 3 例は同じ記法で ker = E_3 (正準 3 ブロックの
+  偶数重み選択 = 2 ブロック和)。
+- s (K3177) は 2 トリプルをブロックごとに交換:
+  **s(B_i) = B_{7−i}**。よって s(ker2 B(E)) = ker2 B(E)
+  (s 適合性の 4 例目・dim 4 は初)。
+
+**予想 E3K (未証明・q ≤ 59 の全データと無矛盾)**:
+ker2 B(E_q) ≅ (E_3)^k (dim ker B = 2k は常に偶数)、T は
+3k 個の零和ブロック (サイズ h/(3k)) の k トリプル分割。
+必要条件 3k | h。データ: 非例外は k=0、q=11,17,41 は k=1
+(ブロック h/3)、q=59 は k=2 (ブロック h/6=5)。
+予測: q=71 (h=36) は k=0、q=83 (h=42) は k∈{1,2}、
+q=89 (h=45) は k∈{1,3}。
+heuristic 備考 (9 データ点): 影例外 {11,59} ≡ 11 (mod 24)、
+{17,41} ≡ 17 (mod 24)、3|h 非例外 {5,23,29,47,53} は全て
+≡ 5 or 23 (mod 24)。
+
 ## 補助データ (computed)
 
-- 3|h (⟺ q ≡ 5 mod 6) は ker B ≠ 0 の必要条件 (q ≤ 53 の全データ
+- 3|h (⟺ q ≡ 5 mod 6) は ker B ≠ 0 の必要条件 (q ≤ 59 の全データ
   で矛盾なし)。十分ではない (q=23,29,47,53 — **q=47 (h=24) と
   q=53 (h=27) は 0630z の GF4Lite 抽出で dim ker B = 0 と判明し
-  4・5 例目**)。
-- 次の 3|h テストは q=59 (h=30), q=71 (h=36) (K3164)。
+  4・5 例目**)。**q=59 (h=30) は 3|h で影例外 (dim 4)** —
+  23/29/47/53 の連続は q=59 で終了。
+- 次の 3|h テストは q=71 (h=36) (K3164・E3K 予想では k=0)。
 - 予想 (未証明、q=11,17,41 で確認): dim ker B = 2 かつ正準分割が
   T の分割 (A⊔B⊔C=T、サイズ h/3) をなすとき、正準分割の各ブロック
   は零和。
 
 ## 限界
 
-- q ≤ 41 の有限計算 (dim ker B のデータは q ≤ 53)。一般 q への
-  外挿はしない。
+- q ≤ 41 の有限計算 (dim ker B のデータは q ≤ 59)。一般 q への
+  外挿はしない (E3K は予想として明示)。
 - 方向 (i) (ker B ≠ 0 ⟹ 零和 3 分割構造) は 3 例のみ。証明課題:
   dim ker B = 2 のとき非零ベクトルのサポートが 2h/3 になる理由。
 - 0400z 以前の blocks 出力の ker_from_3part=False は pair ラベルと

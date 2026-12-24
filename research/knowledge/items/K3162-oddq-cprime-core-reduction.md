@@ -1,6 +1,6 @@
 ---
 id: K3162
-title: C'行列E_qの0/1コア還元 (Lemma CR) — det E = ±2^(h-1) det C (proved)、dim ker B ≤ v2(det C) (等号は q≤53 で計算)
+title: C'行列E_qの0/1コア還元 (Lemma CR) — det E = ±2^(h-1) det C (proved)、dim ker B ≤ v2(det C) (等号は q≤53 で計算・q=59 で最初の反例 4≠6)
 kind: proposition
 status: proved
 topics: oddq, cprime, z-kill, linear-algebra, determinant
@@ -11,16 +11,19 @@ relations:
     note: "Lemma SNF v2(det M) >= h-1+dim ker2 B(M) と組み合わせて dim ker B(E)=v2(det C) を得る"
   - type: related
     target: K3134
-    note: "U1 (det E_q != 0 の全称証明) は det C_q != 0 と同値。det C_q の値 q<=37 を計算"
+    note: "U1 (det E_q != 0 の全称証明) は det C_q != 0 と同値。det C_q の値 q<=59 を計算"
   - type: related
     target: K3139
     note: "E の成分は chi_q(明示的 GF(q)* 元) なので C も 0/1 ながら文字論的に定義される"
   - type: related
     target: K3114
-    note: "影例外 q=11,17 ⟺ 4 | det C_q (det C = -4, +4)"
+    note: "影例外 q=11,17,41,59 ⟺ ker B ≠ 0 (q=59 は 0830z・dim 4)"
   - type: related
     target: K3175
     note: "q=47/53 の抽出 (0630z キット・GF4Lite低メモリfield) は本項目の残課題を解消。det C_47 = 1649², det C_53 = 7·17²·1297²、dim ker B = 0 (両方)"
+  - type: related
+    target: K3177
+    note: "q=59 の抽出 (0830z キット・GF4Lite2 3点低メモリスタック)。det C_59 = 35800² (完全平方)、dim ker B = 4 ≠ v2(det C) = 6 — CR3 等式の E_q 族での最初の反例。不等式 dim ker B ≤ v2(det C) は q=59 でも成立"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_core.py
     role: verifier
@@ -46,6 +49,12 @@ artifacts:
   - path: research/experiments/oddq-deck-tclosed-0630z-20261224/scripts/extract_lowmem.py
     role: verifier
     note: "低メモリ抽出ドライバ (GF4Lite・0400zパイプラインを変更なしで実行・RSSモニタ付き)"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/outputs/cprime_core_q59.json
+    role: data
+    note: "q=59 抽出結果 (0830z・GF4Lite2): det E = 2^35·5^4·179², det C = 2^6·5^4·179² = 35800² (完全平方), dim ker B = 4, CR3 = False (4 ≠ 6), corank mod 5/179 各 2"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/extract_q59.py
+    role: verifier
+    note: "q=59 抽出ドライバ (GF4Lite2・tuple化line_set・pt2lines参照共有の3点低メモリスタック・0400zパイプラインを変更なしで実行)"
 date: 2026-12-24
 ---
 
@@ -72,26 +81,34 @@ det C が出る。∎
 
 - (proved) odd(det E) = ±odd(det C)。det M' = det M / 2^(h−1)
   (M' = [m_1; (m_i−m_1)/2]) と Lemma SNF (K3138: v2(det M) ≥
-  (h−1) + dim ker2 B(M)) から **dim ker2 B(E) ≤ v2(det C)**。
-- (computed、q ≤ 53 で等号) **dim ker2 B(E) = v2(det C)**
-  (core_all.json の CR3、q=47/53 は 0630z キットの
-  cprime_core_q47.json・cprime_core_q53.json で v2=0, dim ker B=0)。一般の ±1 行列では偽になりうる
-  (例: M' = diag(4,1) 相当で v2 > dim ker) ので、E_q に関する
-  等号は有限検証であり全称主張ではない)。
+  (h−1) + dim ker2 B(M)) から **dim ker2 B(E) ≤ v2(det C)**
+  (q=59 でも 4 ≤ 6 で成立)。
+- (computed、q ≤ 53 で等号・**q=59 で最初の反例**) 
+  **dim ker2 B(E) = v2(det C)** は q ≤ 53 の全 15 素数で成立したが
+  q=59 で dim ker B = 4 ≠ v2(det C) = 6 と崩れた
+  (cprime_core_q59.json・CR3=False)。一般の ±1 行列では偽に
+  なりうる (例: M' = diag(4,1) 相当で v2 > dim ker) ため、
+  E_q 族の等号も有限検証であり全称主張ではない (この記述は
+  q=59 以前から正しかった)。差 v2(det C) − dim ker B は
+  q ≤ 53 で 0、q=59 で 2。
 - (proved) U1 (全奇素数 q で det E_q ≠ 0) ⟺ 各 q で det C_q ≠ 0。
-- (computed) 影例外 (q=11,17,41) ⟺ 4 | det C_q (観測では
-  v2(det C) ∈ {0, 2} のみ・q=47 も v2=0 で継続)。proved な方向は
-  影例外 ⟹ 2 | det C。
+- (computed) 影例外 (q=11,17,41,59) ⟺ ker B ≠ 0 (観測では
+  v2(det C) ∈ {0, 2, 6} で dim ker B ∈ {0, 2, 4} — v2(det C) は
+  dim ker B と同じ偶数性を持つが等しくはない)。
 
-## 有限データ (computed, q ≤ 53)
+## 有限データ (computed, q ≤ 59)
 
 det C_q = 1, 1, 1, −4, −3, 4, −9, 49, −125, 9409(=97²), 326041(=571²),
 322580 (=2²·5·127²), −1121481 (=−1059² = −(3·353)²),
-2719201 (=1649² = 17²·97²), 3403108807 (=7·17²·1297² = 7·22049²)
-(q = 3,5,7,11,13,17,19,23,29,31,37,41,43,47,53)。
-全 q で dim ker B = v2(det C) が成立 (q=43,47,53 は v2=0, dim ker B=0)、
-det E = ±2^(h-1) det C も厳密に成立
-(core_all.json・cprime_core_q47.json・cprime_core_q53.json)。
+2719201 (=1649² = 17²·97²), 3403108807 (=7·17²·1297² = 7·22049²),
+1281640000 (=2^6·5^4·179² = **35800²・完全平方**)
+(q = 3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59)。
+dim ker B = v2(det C) は q ≤ 53 で成立、**q=59 で反例 (4 ≠ 6)**
+(core_all.json・cprime_core_q47/53/59.json)。
+det E = ±2^(h-1) det C も全 q ≤ 59 で厳密に成立 (CR2)。
+v2(det E) = (h−1) + v2(det C) (q ≤ 59)、Lemma SNF 不等式
+v2(det E) ≥ (h−1) + dim ker B は q=59 で初めて厳密不等号
+(35 ≥ 33)。
 
 SNF(C_q) = [1^(n-2), γ, δ] (n = h-1) で最後の 2 因数以外は全て 1
 (2 種の独立 SNF 実装で一致、snf_core.json)。γ = δ は
@@ -104,6 +121,11 @@ q=47 は SNF 計算未実施だが corank mod 17 = corank mod 97 = 2 で
 q=53 も SNF 計算未実施だが corank mod 7 = 1, mod 17 = 2,
 mod 1297 = 2 で [1^25, 22049, 7·22049] 型 (γ ≠ δ・q=29/41 と同じ
 非ペア型) と整合 (cprime_core_q53.json)。
+q=59 も SNF 計算未実施だが corank mod 5 = corank mod 179 = 2 で
+γ = δ = 4475 (=5²·179) 型 (q=47 と同型) と整合
+(cprime_core_q59.json)。2進側は v2(det C)=6 に対し dim ker B=4
+で、SNF の 2進部分 [2^a, 2^b] (a+b=6) と mod 2 kernel の次元 4
+(= 30−1−25... rank 側) の関係は次の検証課題。
 
 ## 重要な負の結果とその限界 (heuristic、過大主張の防止)
 
@@ -129,27 +151,32 @@ q=43 (h=22, 1059²): 基準線 2.7%、かつ 1059² ≈ 2^20.1 はランダム
 300 サンプルの奇数部最大 (2^16 未満) を超える。
 q=47 (h=24, 1649² ≈ 2^21.6): 基準線 2.7% (n=22) 以下で、奇数部は
 ランダム最大をさらに超える (0630z 追加分)。
-→ q≥31 の平方ヒットはサイズ相当基準線に対して濃度が高く、特に q=43,47 は
+q=59 (h=30, 4475² ≈ 2^25.2): 基準線 2.7% (n=22) 以下・奇数部は
+さらに大きい (0830z 追加分。ここでは det C 全体が完全平方 35800²)。
+→ q≥31 の平方ヒットはサイズ相当基準線に対して濃度が高く、特に q=43,47,59 は
 構造の強い証拠。ただし E_q 族は決定論的でサンプルではないため、
 MC 基準線との比較は heuristic であり有意性検定は適用しない。
 
-E_q に確実に特殊なのは 2 進側: dim ker B = 0 は q=3..53 の 15 素数中 12
-(例外 q=11,17,41 は全て dim 2・q=47,53 は 3|h にもかかわらず 0)。
+E_q に確実に特殊なのは 2 進側: dim ker B = 0 は q=3..59 の 16 素数中 12
+(例外 q=11,17,41 は dim 2、q=59 は dim 4・q=47,53 は 3|h にもかかわらず 0)。
 ランダム 0/1 行列の基準線は
 P(det C 奇数) = P(F_2 非特異) = ∏_{i=1..m}(1−2^{−i})
 (m=19 で ≈0.289) と厳密に与えられ、m=4 の完全列挙で
-20160 = ∏(2^4−2^{i−1}) と検証済み。約 29% 基準線に対し E_q は 80%。
+20160 = ∏(2^4−2^{i−1}) と検証済み。約 29% 基準線に対し E_q は 75%。
 det C_q の極端な小ささ (q=37 で 0/1 Hadamard 型上界より 13.3 桁小) も
 特殊構造のままである。
 
 ## 限界・未解決
 
-- det C_q の一般公式は未確定 (97, 571, 1649 = 17·97, 22049 = 17·1297
-  などのパターン。97 は q=29,47 に、17 は q=47,53 に現れる。
-  q=13,29,41,53 は「単一小素数因子 × 平方」形 (3, 5, 5, 7))。
-- dim ker B の一般則は未解決。影例外は {11, 17, 41} (q ≤ 53)。
-  q=47 (h=24), q=53 (h=27) は 3|h だが dim ker B = 0
-  (3|h 不十分性は 5 例: 23, 29, 47, 53 + q=23,29 で既知)。
-  次の 3|h テストは q=59 (h=30), q=71 (h=36)。
+- det C_q の一般公式は未確定 (97, 571, 1649 = 17·97, 22049 = 17·1297,
+  4475 = 5²·179 などのパターン。97 は q=29,47 に、17 は q=47,53 に、
+  179 は q=59 に現れる。q=13,29,41,53 は「単一小素数因子 × 平方」形
+  (3, 5, 5, 7)、q=59 は完全平方)。
+- dim ker B の一般則は未解決。影例外は {11, 17, 41, 59} (q ≤ 59)。
+  **CR3 等式 dim ker B = v2(det C) は q=59 で反例** — 正しい一般関係は
+  未確定 (v2(det C) − dim ker B ∈ {0, 2})。E3K 予想 (K3163) では
+  dim ker B = 2k。
+- q=59 の SNF 直接計算 (γ=δ=4475 検証) と 2進 SNF 部分の次元解析が
+  次の検証。q=71 (h=36, 3|h) が次の抽出ターゲット (E3K 予想 k=0)。
 - サイズ相当基準線との比較は heuristic。基準線自体の有限サンプル
-  (300/点) を増やすこと、q=47/53 の SNF 直接計算が次の検証。
+  (300/点) を増やすこと。

@@ -1,26 +1,29 @@
 ---
 id: K3164
-title: det E・det F 証明書の q<=53 拡大と ker B 次元データ (q=41,43,47,53 達成・q=47/53はGF4LiteでOOM障害を解消)
+title: det E・det F 証明書の q<=59 拡大と ker B 次元データ (q=41,43,47,53,59 達成・q=59はdim ker B=4の影例外4例目・CR3等式はq=59で最初の反例)
 kind: computation
 status: computed
 topics: oddq, cprime, z-kill, determinant, certificate
-aliases: [oddq certificate q53, det E q41-53]
+aliases: [oddq certificate q59, det E q41-59]
 relations:
   - type: extends
     target: K3134
-    note: "det(E) != 0 の有限証明書を q<=37 から q<=53 へ拡大"
+    note: "det(E) != 0 の有限証明書を q<=37 から q<=59 へ拡大"
   - type: extends
     target: K3135
-    note: "det(F) != 0 (q=1 mod 4) を q=41,53 で追加 (U2 の有限証明書を q<=53 に拡大)"
+    note: "det(F) != 0 (q=1 mod 4) を q=41,53 で追加 (U2 の有限証明書を q<=53 に拡大。q=59 は 3 mod 4 で F 不適用)"
   - type: related
     target: K3138
-    note: "dim ker2 B(E_q) の再発テスト (q=43,47,53 は 3∤h/3|h に関わらず 0 を確認)"
+    note: "dim ker2 B(E_q) の再発テスト (q=43,47,53 は 3∤h/3|h に関わらず 0、q=59 は 3|h で dim 4・影例外4例目)"
   - type: depends_on
     target: K3162
-    note: "dim ker B = v2(det C) の検証データとしても使用"
+    note: "dim ker B = v2(det C) の検証データとしても使用 (q=59 で最初の反例: dim 4 ≠ v2(det C)=6)"
   - type: related
     target: K3175
     note: "q=47/53 の抽出は 0630z キット (GF4Lite低メモリfield・extract_lowmem.py) による。0400z の memcg OOM 障害を解消"
+  - type: related
+    target: K3177
+    note: "q=59 の抽出は 0830z キット (GF4Lite2・tuple化line_set・pt2lines参照共有の3点低メモリスタック・extract_q59.py) による。dim ker B=4 の構造解析は K3163・K3177"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_extend.py
     role: verifier
@@ -43,6 +46,18 @@ artifacts:
   - path: research/experiments/oddq-deck-tclosed-0630z-20261224/scripts/detF_from_data.py
     role: verifier
     note: "保存済み抽出データから det F をオフライン計算 (抽出の再実行不要)"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/outputs/cprime_core_q59.json
+    role: data
+    note: "q=59 の全データ (0830z・GF4Lite2 3点低メモリスタック): det E = 2^35·5^4·179², det C = 35800², dim ker B = 4 (影例外4例目), CR3 = False, 抽出時間 1359s・peak RSS 811MB"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/outputs/cprime_data_q59.json
+    role: data
+    note: "q=59 の抽出データ (0400z 形式・pairs/rows/sec 完全)"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/extract_q59.py
+    role: verifier
+    note: "q=59 抽出ドライバ (GF4Lite2 + tuple化line_set + pt2lines参照共有をインストール後 0400z パイプラインを変更なしで実行)"
+  - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/check_q59prep.py
+    role: verifier
+    note: "低メモリスタックの等価性検証 (C1 テーブル q=5,7,11,13・C3 geometry q=7,11・C4 structure q=7,11,13・C2 全パイプラインJSON一致 q=11,13,19) ALL PASS"
 date: 2026-12-24
 ---
 
@@ -50,16 +65,18 @@ date: 2026-12-24
 
 ## 主張 (有限範囲)
 
-q ∈ {41, 43, 47, 53} (と既存の q ≤ 37) について達成:
-- det(E_q) ≠ 0 (U1 の有限証明書を q ≤ 53 に拡大)。
+q ∈ {41, 43, 47, 53, 59} (と既存の q ≤ 37) について達成:
+- det(E_q) ≠ 0 (U1 の有限証明書を q ≤ 59 に拡大)。
 - q ≡ 1 mod 4 の q=41, 53: det(F_q) ≠ 0 (U2 の有限証明書を q ≤ 53 に拡大)。
-- v2(det E_q) = (h−1) + dim ker2 B(E_q) (Lemma SNF の等号、41/43/47/53 で確認)。
+- v2(det E_q) = (h−1) + v2(det C_q) (CR2・det E = ±2^(h−1) det C、41..59 で確認)。
 - dim ker2 B(E_q) の値と ker サポート (影例外の有無)。
   q=43 (h=22) は 3 ∤ h で ker B = 0 (予想どおり)。
   **q=47 (h=24) と q=53 (h=27) は 3 | h だが ker B = 0**
   (3|h 不十分性の 4・5 例目)。
+  **q=59 (h=30) は 3 | h で dim ker B = 4 — 影例外 4 例目**
+  (最初の dim-4 例。23/29/47/53 の 3|h dim-0 連続は q=59 で終了)。
 
-## 結果 (実測、ext_seq.json・cprime_core_q47.json)
+## 結果 (実測、ext_seq.json・cprime_core_q47/53/59.json)
 
 | q | h | det E (v2) | dim ker2 B | det F | 影例外 |
 |---|---|---|---|---|---|
@@ -67,6 +84,7 @@ q ∈ {41, 43, 47, 53} (と既存の q ≤ 37) について達成:
 | 43 | 22 | 2351916122112 = 2^21·1059² (v2=21) | **0** | — (q≡3 mod 4) | いいえ |
 | 47 | 24 | 22810311262208 = 2^23·1649² (v2=23) | **0** | — (q≡3 mod 4) | いいえ (**3\|h なのに**) |
 | 53 | 27 | −228378766106165248 = −2^26·7·17²·1297² (v2=26) | **0** | 5866165579982498 ≠ 0 | いいえ (**3\|h なのに**) |
+| 59 | 30 | 688075235655680000 = 2^35·5^4·179² (v2=35) | **4** | — (q≡3 mod 4) | **はい (4例目・dim 4)** |
 
 - q=41: v2(det E)=22=(h−1)+dim ker B=20+2 ✓ (Lemma SNF 等式)。
   det C = det E / 2^20 = 2²·5·127² = 322580、v2(det C)=2=dim ker B ✓
@@ -92,14 +110,33 @@ q ∈ {41, 43, 47, 53} (と既存の q ≤ 37) について達成:
   **3 | h (h=27) にもかかわらず影例外でない** (5 例目: 23, 29, 47, 53)。
   det F = 5866165579982498 ≠ 0 (q≡1 mod 4・保存抽出データから
   cprime_full.build_F で計算、detF_from_data.py) で U2 を q=53 に拡大。
-  抽出は 734s・peak RSS 817MB。影例外は q ≤ 53 で {11, 17, 41} のまま。
+  抽出は 734s・peak RSS 817MB。
+- **q=59 (0830z・GF4Lite2 3点低メモリスタック)**: v2(det E)=35=
+  (h−1)+v2(det C)=29+6 ✓ (CR2)。**dim ker B = 4 ≠ v2(det C) = 6 —
+  CR3 等式 (dim ker B = v2(det C)) の E_q 族での最初の反例**
+  (q ≤ 53 の 15 素数では成立していた)。Lemma SNF の不等式
+  v2(det E) ≥ (h−1)+dim ker B = 33 は 35 ≥ 33 で厳密不等号になり
+  なお整合 (K3162)。
+  det C = det E / 2^29 = 1281640000 = 2^6·5^4·179² = **35800²
+  (完全平方・偶数部 2^6 も平方)**。奇数部 5^4·179² = 4475² は
+  平方奇数部パターン (q=19,31,37,43,47) の継続。
+  corank mod 5 = 2, mod 179 = 2 (γ=δ=4475 型・q=47 と同型)。
+  **3 | h (h=30) で影例外 (dim 4)** — 影例外は q ≤ 59 で
+  {11, 17, 41, 59}。ker の構造 (6 原子分割・E_3⊕E_3・s 適合) は K3163。
+  抽出は 1359s・peak RSS 811MB (memcg 1.09GB に対し余裕 ~280MB。
+  0630z スタックのままでは q=59 はスケール的に ~1.5GB で不可能。
+  3 点修正: GF4Lite2 の log/alog array('i') 直接構築 (~440MB削減)・
+  line_set tuple化 (~118MB削減)・pt2lines 参照共有 (~112MB削減)。
+  等価性は check_q59prep.py で全確認)。
+- 次の 3|h テストは q=71 (h=36)。E3K 予想 (K3163) は k=0 を予測。
 
 ## 運用上の注意
 
 - 0400z の「extract 中は他の計算を一切走らせない」規則はオリジナル
   GF4 (~1GB) 向け。GF4Lite では peak RSS が約半分 (536MB) になり、
   軽量プローブ (数MB) との並行は実測で問題なかったが、重い解析との
-  並行は引き続き避けること。
+  並行は引き続き避けること。q=59 抽出中も本セッションの軽量解析
+  (数MB・モデル q≤23) は問題なく並走した (peak 811MB は抽出側)。
 - 04:58Z にサンドボックスがリセットされローカルデータを失ったが、
   main push 済みの K 項目・log と旧キットから完全復旧し、q=41 は
   同一結果 (det E = 338249646080 等) を再計算で確認した。

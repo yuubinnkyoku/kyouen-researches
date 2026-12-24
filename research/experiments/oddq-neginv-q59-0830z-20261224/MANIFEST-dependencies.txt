@@ -1,0 +1,31 @@
+# Dependencies (NOT duplicated in this kit; copy byte-exact from
+# research/experiments/oddq-cprime-core-0400z-20261224/ unless noted):
+#
+# needed by extract_q59.py / verify_neginv.py / probe_delta_rho.py
+# (scripts/ of the 0400z kit):
+64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e  oddq_norm_model.py
+e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65  oddq_norm_model_fast.py
+d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61  oddq_census_q19.py
+7fe7e995b5caa43adc99c2d1c0b69f668355f8868c5fb6afeee2c0b397e69d7c  cprime_data.py
+8e562ba1200b8468f1e62c3860dd622d6e2716d2c0274f3e58cdf00e95f99aa7  cprime_core.py
+#
+# needed by analyze_neginv.py (E matrix / kernel):
+c9173fddb34ed32a28722e20b50849c50b301a5ade1466d3dc5955d0bfa53ac5  cprime_gram.py
+101fde80317f3cccd5482524708e6b951f5fa548a407ff3a0e6caab4e646c53d  cprime_shadow_kernel.py
+#
+# needed by check_q59prep.py C2 (full-pipeline equality, separate
+# processes; gf4_lite.py is from the 0630z kit
+# research/experiments/oddq-deck-tclosed-0630z-20261224/scripts/):
+b0e187cf10dadb29dbb75fc925529c99ac6ef8e964ff0f89b95c813602ec641b  gf4_lite.py
+5fbbe688dbf53ff59261822e08e18098b02d448c60571b26dbdd74dc6406ad6a  extract_lowmem.py
+c82fa695e5b21766aae5af7ee7eb30cf7a2d9c432094a6d170531b479ce516e2  cprime_full.py
+211184fbe1e76c20d44527cd681ff254c07380d3a18a247298e38ba0e3a6df5f  detF_from_data.py
+12253afe95e31680aae9d8356843c3b5687c199eee0510613a54c951c738e0b5  q_zerosum_partitions.py
+#
+# extraction data needed by analyze_neginv.py (outputs/ of the 0400z
+# kit; sha256 as published in its MANIFEST-sha256):
+8e630defd378a9ddc912b4343c54b77115d2b9e227524016059a4834322a9ba7  cprime_small.json
+c34adfb8da9ac630e87e6a180d9142f14e341f94b2603c9fce328dd0da2df5d4  cprime_big.json
+5644f6b0fc6564e89f36d93beb6b5ea9bcdb420bebefa989a8f44c552d483e21  cprime_q37.json
+f233d5e076529e3510e6ad014b0a86b81973b862536d8adc7e83aad2b35cbd3c  ext_seq.json
+ab6aa6cb2141bc370ac4aaa0a8adf205d2cc22a83f8cb85b5148dbb2a92e6da1  zerosum_partitions.json
