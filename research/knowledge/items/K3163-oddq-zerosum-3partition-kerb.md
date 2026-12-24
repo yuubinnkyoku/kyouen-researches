@@ -18,6 +18,9 @@ relations:
   - type: related
     target: K3164
     note: "q=41 の全データ (det E, ker B, T) は K3164 のキット出力"
+  - type: related
+    target: K3175
+    note: "q=47 (h=24) と q=53 (h=27) はともに 3|h だが dim ker B = 0 と判明 (0630z・GF4Lite抽出)。3|h 不十分性の 4・5 例目"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_blocks.py
     role: verifier
@@ -36,6 +39,12 @@ artifacts:
     note: "q=41 の ker サポート・T (3 分割構造の検証データ)"
   - path: research/experiments/oddq-cprime-core-0400z-20261224/notes/notes-0400z.md
     role: log
+  - path: research/experiments/oddq-deck-tclosed-0630z-20261224/outputs/cprime_core_q47.json
+    role: data
+    note: "q=47 (h=24, 3|h) の dim ker B = 0 の確認データ (0630z・GF4Lite抽出)"
+  - path: research/experiments/oddq-deck-tclosed-0630z-20261224/outputs/cprime_core_q53.json
+    role: data
+    note: "q=53 (h=27, 3|h) の dim ker B = 0 の確認データ (0630z・GF4Lite抽出)"
 date: 2026-12-24
 ---
 
@@ -49,9 +58,10 @@ mod 4 で互いに合同。
 Σv_c(E[i][c]−E[0][c]) = 2·Σ v_c ε_c [E[i][c]≠E[0][c]] の mod 4
 での消滅は Σ v_c [≠] の偶奇と同値。∎)
 
-## 観測 (computed、3 | h の q ≤ 41、すなわち q ≡ 5 mod 6)
+## 観測 (computed、3 | h の q ≤ 53、すなわち q ≡ 5 mod 6)
 
-dim ker2 B(E_q) = 2 となるのは q ∈ {11, 17, 41} (q=23,29 は 0)。
+dim ker2 B(E_q) = 2 となるのは q ∈ {11, 17, 41}
+(q=23,29,47,53 は 0 — q=47,53 は 0630z GF4Lite 抽出)。
 ker B ≠ 0 のとき、基底 2 ベクトルのサポートはいずれもサイズ 2h/3、
 共通部分は h/3 で、T を 3 つの零和ブロック (和 ≡ 0 mod q、サイズ h/3)
 に分割する:
@@ -99,16 +109,19 @@ ker B ≠ 0 のとき、基底 2 ベクトルのサポートはいずれもサ�
 
 ## 補助データ (computed)
 
-- 3|h (⟺ q ≡ 5 mod 6) は ker B ≠ 0 の必要条件 (q ≤ 41 の全データ
-  で矛盾なし)。十分ではない (q=23,29)。
-- q=47 (h=24), q=53 (h=27) が次の 3|h テスト (K3164)。
+- 3|h (⟺ q ≡ 5 mod 6) は ker B ≠ 0 の必要条件 (q ≤ 53 の全データ
+  で矛盾なし)。十分ではない (q=23,29,47,53 — **q=47 (h=24) と
+  q=53 (h=27) は 0630z の GF4Lite 抽出で dim ker B = 0 と判明し
+  4・5 例目**)。
+- 次の 3|h テストは q=59 (h=30), q=71 (h=36) (K3164)。
 - 予想 (未証明、q=11,17,41 で確認): dim ker B = 2 かつ正準分割が
   T の分割 (A⊔B⊔C=T、サイズ h/3) をなすとき、正準分割の各ブロック
   は零和。
 
 ## 限界
 
-- q ≤ 41 の有限計算。一般 q への外挿はしない。
+- q ≤ 41 の有限計算 (dim ker B のデータは q ≤ 53)。一般 q への
+  外挿はしない。
 - 方向 (i) (ker B ≠ 0 ⟹ 零和 3 分割構造) は 3 例のみ。証明課題:
   dim ker B = 2 のとき非零ベクトルのサポートが 2h/3 になる理由。
 - 0400z 以前の blocks 出力の ker_from_3part=False は pair ラベルと

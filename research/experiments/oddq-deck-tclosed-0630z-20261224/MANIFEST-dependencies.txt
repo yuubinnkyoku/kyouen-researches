@@ -1,0 +1,11 @@
+# Dependencies (NOT duplicated in this kit; copy byte-exact from
+# research/experiments/oddq-cprime-core-0400z-20261224/scripts/):
+#
+# needed by extract_lowmem.py:
+7fe7e995b5caa43adc99c2d1c0b69f668355f8868c5fb6afeee2c0b397e69d7c  cprime_data.py
+8e562ba1200b8468f1e62c3860dd622d6e2716d2c0274f3e58cdf00e95f99aa7  cprime_core.py
+c9173fddb34ed32a28722e20b50849c50b301a5ade1466d3dc5955d0bfa53ac5  cprime_gram.py
+101fde80317f3cccd5482524708e6b951f5fa548a407ff3a0e6caab4e646c53d  cprime_shadow_kernel.py
+#
+# needed by detF_from_data.py (q = 1 mod 4 det F computation):
+c82fa695e5b21766aae5af7ee7eb30cf7a2d9c432094a6d170531b479ce516e2  cprime_full.py
