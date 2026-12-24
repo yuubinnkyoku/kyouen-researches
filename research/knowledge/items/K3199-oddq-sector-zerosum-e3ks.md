@@ -1,20 +1,20 @@
 ---
 id: K3199
-title: "SECTOR-ZEROSUM 定理 (proved、q ≡ 5 mod 6 全称): 類円 Z_{q+1} の mod-3 セクター分解はペア対合 c ↦ d−c と内在的に整合し、保存ペア集合 S_r (|S_r| = h/3) と混合ペア集合 M (|M| = 2h/3) の各々で tP の総和が ≡ 0 (mod q)。証明 = K3099 Lemma MU (トレース写像のファイバー = 類ペア) + 等比級数 (ζ³ ≠ 1)。さらに E3K-S 予想 (conjectured、4/4): 影例外の正準原子分割はセクター純 (各原子 ⊂ S_r または M)、各トリプルは 1S+2M、s は型を保存"
+title: "SECTOR-ZEROSUM 定理 (proved、q ≡ 5 mod 6 全称): 類円 Z_{q+1} の mod-3 セクター分解はペア対合 c ↦ d−c と内在的に整合し、保存ペア集合 S_r (|S_r| = h/3) と混合ペア集合 M (|M| = 2h/3) の各々で tP の総和が ≡ 0 (mod q)。証明 = K3099 Lemma MU (トレース写像のファイバー = 類ペア) + 等比級数 (ζ³ ≠ 1)。さらに E3K-S: (3) s 型保存は K3177 NEG-pair (s(pair(c)) = pair(c+h)) + 3|h の系として proved (SZ6・全 7 保存素数で数値確認)、(1) セクター純度・(2) トリプル 1S+2M は conjectured (4/4 検証)"
 kind: proposition
-status: proved (SECTOR-ZEROSUM) + conjectured (E3K-S)
+status: proved (SECTOR-ZEROSUM + E3K-S (3)) + conjectured (E3K-S (1)(2))
 topics: oddq, cprime, shadow, kernel, zero-sum, class-circle, trace-map
 aliases: [sector zero-sum, mod-3 sector decomposition, E3K-S]
 relations:
   - type: depends_on
     target: K3099
     note: "Lemma MU (トレース写像 c ↦ Tr(m²ζ^c)/2 のファイバーは類ペア {c, d−c} ちょうど・非退化円錐と直線の交点 ≤ 2 による・proved) が SECTOR-ZEROSUM のステップ 1"
+  - type: depends_on
+    target: K3177
+    note: "NEG-pair の明示形 s(pair(c)) = pair(c+h) (well-defined 対合・tP(s(P)) = −tP(P)・proved 全奇素数 q) が E3K-S (3) の証明そのもの: 3|h により類残差 (c mod 3, d−c mod 3) は s 不変でセクター型が保存される (系・SZ6 で全 7 保存素数 q=5..59 を数値確認)"
   - type: related
     target: K3163
     note: "E3K の正準原子分割 (3k 原子・k トリプル) にセクター構造の制約を与える細化が E3K-S。q=11,17,41,59 で 4/4 検証。サイズ強制: |S_r| = h/3 = k 原子分・|M| = 2h/3 = 2k 原子分なので、セクター純度は全原子の (k, 2k) 分割を強制する"
-  - type: related
-    target: K3177
-    note: "ペア対合 c ↦ d−c と半周期対合 s (NEG-pair) は別の写像。E3K-S の s 型保存 (3) は有限検証 (4 例)"
   - type: related
     target: K3162
     note: "SECTOR-ZEROSUM は kernel 不要 (dim ker B = 0 の保存素数でも成立・SZ4 で q=5,23,29 を含む全 7 保存素数で確認)。影例外の零和構造の「背景定理」として E3K の原子零和の下位構造を成す"
@@ -25,19 +25,25 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/analyze_atoms.py
     role: verifier
     note: "4 影例外 (q=11,17,41,59) の原子構造復元 (dim 2 はカーネルサポート 2h/3 の補集合、dim 4 は 6 原子分割)"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/verify_s_sector.py
+    role: verifier
+    note: "SZ6 (E3K-S (3) の数値確認: s 対合性・NEG-pair tP(s(P)) = −tP(P)・ラベル集合閉性・セクター型保存、全 7 保存素数 ALL PASS)"
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/sector_analysis.json
     role: data
     note: "SZ1–SZ5 全出力 (ALL PASS。q=19 の SZ3 は 3 ∤ 20 でセクター構造自体が存在しないため対象外)"
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/atoms_all.json
     role: data
     note: "q=11,17,41,59 の原子リスト・s 作用"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/s_sector_check.json
+    role: data
+    note: "SZ6 出力 (全 7 保存素数)"
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/notes/notes-1550z.md
     role: log
-    note: "SECTOR-ZEROSUM の証明 (§3) と E3K-S の詳細 (§4)"
+    note: "SECTOR-ZEROSUM の証明 (§3)・E3K-S の詳細 (§4)・(3) 昇格の追記 (§4)"
 date: 2026-12-24
 ---
 
-# SECTOR-ZEROSUM 定理と E3K-S 予想
+# SECTOR-ZEROSUM 定理と E3K-S
 
 ## 設定 (q ≡ 5 mod 6、すなわち 3 | h)
 
@@ -82,21 +88,39 @@ q=11,17,19)・SZ3 (セクター類和、q=11,17) は証明の各ステップの
 数値確認。**SZ4 は独立検証: 全 7 保存素数 q = 5, 11, 17, 23, 29,
 41, 59 で S_r・M の tP 零和が成立** (dim ker B と無関係)。
 
-## E3K-S 予想 (conjectured、4/4 検証)
+## E3K-S: (1)(2) 予想 (conjectured、4/4) と (3) 定理 (proved)
 
 dim ker2 B(E_q) = 2k > 0 (影例外) のとき:
 
-1. **セクター純度**: E3K の正準原子分割 (3k 個の零和原子・
-   サイズ h/(3k)) の各原子は S_r または M の内部にある。
-2. **トリプル構成**: 各トリプル (3 原子) はちょうど 1 個の S_r
-   原子と 2 個の M 原子からなる。
-3. **s 型保存**: s (K3177 NEG-pair 対合) は原子のセクター型を
-   保存する。
+1. **セクター純度** (conjectured): E3K の正準原子分割 (3k 個の
+   零和原子・サイズ h/(3k)) の各原子は S_r または M の内部にある。
+2. **トリプル構成** (conjectured): 各トリプル (3 原子) はちょうど
+   1 個の S_r 原子と 2 個の M 原子からなる。
+3. **s 型保存** (proved、下記系): s (K3177 NEG-pair 対合) は
+   ペアのセクター型を保存する (S_r → S_r、M → M)。
 
 サイズ強制: |S_r| = h/3 = k·h/(3k)、|M| = 2h/3 = 2k·h/(3k) なので、
 セクター純度 (1) が成立すれば S_r 原子はちょうど k 個・M 原子は
 2k 個であり、全 3k 原子の (k, 2k) 分割は自動的に整合する。
 (2) はこの大域的計数より強い (トリプルごとの配分)。
+
+### (3) の証明 (proved、q ≡ 5 mod 6 全称・kernel 不要)
+
+K3177 NEG-pair (proved、全奇素数 q) は s の類円上の明示形を
+与える: **s(pair(c)) = pair(c+h)** (well-defined 対合・
+tP(s(P)) = −tP(P))。q ≡ 5 mod 6 では h ≡ 0 (mod 3) なので、
+ペアの類残差 (c mod 3, d−c mod 3) は c ↦ c+h の下で不変
+(c+h ≡ c、d−c−h ≡ d−c mod 3)。セクター型 (S_r ⟺ 両類 ≡ r、
+M ⟺ 類が {r+1, r+2} に跨る) はこの残差対のみで決まるので、
+s は S_r ペアを S_r へ・M ペアを M へ写す。∎
+
+これは kernel 仮定を一切使わない全称主張であり、dim ker B = 0 の
+保存素数でもペア集合上でそのまま成立する。
+
+数値検証 SZ6 (verify_s_sector.py → s_sector_check.json):
+s 対合性・NEG-pair tP(s(P)) = −tP(P)・ラベル集合閉性・
+セクター型保存を全 7 保存素数 q = 5,11,17,23,29,41,59 で確認
+(ALL PASS)。
 
 ### 検証データ (SZ5、ALL PASS)
 
@@ -117,14 +141,16 @@ q = 71 は dim ker B = 0 (K3198) で原子構造なし (自明に無矛盾)。
 - E3K-S が証明されれば、E3K の原子分割にセクター代数
   (Z/3 の作用との整合) が入り、k の上限・原子サイズの
   割当に新しい制約が入る可能性がある。
-- s 型保存 (3) は s の類円上の作用 (c ↦ c + 移動量) と
-  セクターの兼ね合いで説明される可能性があるが、s はペア
-  ラベル上の対合であり類円上の写像としての明示形が未整理。
+- s 型保存 (3) は proved に昇格済み (K3177 の明示形
+  s(pair(c)) = pair(c+h) + 3|h の系)。残る未解決は
+  (1) セクター純度 (= ker2 B のサポートがセクターを切らない
+  こと) と (2) トリプルごとの 1S+2M 配分。
 
 ## 限界
 
-- E3K-S は 4 例の有限検証 (conjectured)。全称主張しない。
+- E3K-S (1)(2) は 4 例の有限検証 (conjectured)。全称主張しない。
+  (3) は proved (K3177 NEG-pair + 3|h の系)。
 - SZ1–SZ3 の数値確認は q ≤ 19 (T(c) の直接計算は模型構築が
-  q ≤ 19 向け)。SZ4 は抽出データベースで q ≤ 59。
+  q ≤ 19 向け)。SZ4・SZ6 は抽出データベースで q ≤ 59。
 - q=83 以降の保存素数での追加検証は今後の抽出に依存
   (K3198 の lite3/fast3 スタックで q=83 はメモリ上限付近)。

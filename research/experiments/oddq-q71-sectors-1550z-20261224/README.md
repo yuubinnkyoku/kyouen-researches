@@ -28,10 +28,15 @@
    (notes §3)。数値検証 `scripts/verify_sectors.py` →
    `outputs/sector_analysis.json` (SZ1–SZ3 規約/ファイバー/類和、
    SZ4 全 7 保存素数 q = 5..59 で零和)。
-5. **E3K-S 予想 (conjectured、4/4)**: 影例外の正準原子分割は
-   セクター純 (各原子 ⊂ S_r または M)、各トリプルは 1S+2M、
-   s は型を保存。`scripts/analyze_atoms.py` →
+5. **E3K-S 予想 (conjectured 4/4 + proved (3))**: 影例外の正準
+   原子分割はセクター純 (各原子 ⊂ S_r または M)、各トリプルは
+   1S+2M、s は型を保存。`scripts/analyze_atoms.py` →
    `outputs/atoms_all.json`、SZ5 (q = 11, 17, 41, 59)。
+   **(3) s 型保存は proved に昇格**: K3177 NEG-pair
+   (s(pair(c)) = pair(c+h)、全奇素数 q) + 3|h により類残差
+   (c mod 3, d−c mod 3) が s 不変となる系。SZ6
+   (`scripts/verify_s_sector.py` → `outputs/s_sector_check.json`、
+   全 7 保存素数 ALL PASS)。(1)(2) は conjectured のまま。
 6. **q=83 抽出試行 (OOM・記録)**: `outputs/extract_q83.log`
    (mod-24 最初の陽性予測 83 ≡ 11、E3K は dim ∈ {2,4} を予測)。
    **結果: 線構築フェーズで memcg 1040MB に到達し OOM kill**
@@ -49,6 +54,7 @@
     python3 scripts/analyze_q71_post.py    # det F 適否・SNF・ker 構造
     python3 scripts/analyze_atoms.py       # 4 影例外の原子構造
     python3 scripts/verify_sectors.py       # SZ1-SZ5 (SECTOR-ZEROSUM 検証)
+    python3 scripts/verify_s_sector.py      # SZ6 (E3K-S (3) s 型保存)
 
 verify_stack3.py・extract_q71.py は抽出データ JSON
 (cprime_small/big.json・ext_seq.json・cprime_data_q59.json) を
@@ -66,7 +72,8 @@ verify_sectors.py は全保存素数の抽出データと oddq_norm_model.py を
 - SECTOR-ZEROSUM: 証明は notes §3 (K3099 MU は既 proved)。
   SZ1/SZ2/SZ3 は証明で使う規約・ファイバー・等比級数ステップの数値
   確認、SZ4 は独立数値検証 (7 素数)。
-- E3K-S: 有限検証 4/4 (conjectured のまま、全称主張しない)。
+- E3K-S: (1)(2) は有限検証 4/4 (conjectured のまま、全称主張しない)。
+  (3) s 型保存は proved (K3177 NEG-pair + 3|h の系・SZ6 数値確認)。
 - q=83: 結果は outputs/extract_q83.log と (成功時) cprime_*_q83.json。
 
 詳細は notes/notes-1550z.md。
