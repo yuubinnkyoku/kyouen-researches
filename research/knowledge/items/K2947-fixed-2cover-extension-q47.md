@@ -134,7 +134,12 @@ evidence: |
       決定的構成: 既約 degree-4 多項式の companion 行列 588 個と、それらの 20 個の
       ランダム共役を標準 symplectic form J に対して検査したが、いずれも symplectic で
       なかった (candidates 0)。block-diagonal 族は位数 <= 48 で 56 を超えない。
-      したがって標準 form に対する Singer cycle はこの構成族では得られない。位数 56 の元の
+      したがって標準 form に対する Singer cycle はこの構成族では得られない。
+      数え上げ/parity bound: mod-2 係数行列 (800×300) の階数 225・nullity 75 を再確認。
+      自由直線ハイパーグラフは 1 連結成分; 各成分で E_free >= V/4 を満たし、
+      点部分集合 (random 2000 個) の deficiency 比は最小 3.0 (>=1) で不足なし。
+      order 56 元の軌道サイズ gcd は 4。これらの数え上げ/parity 検査では新規 obstruction は
+      見つからず、m=4 は未解決のまま。位数 56 の元の
       直線軌道は 10 個 (サイズ 4/28/56); Y0 と自由直線集合のいずれも軌道の和集合
       ではないため、この対称性では m=4 問題は縮約できない。代数的構成の試行: W(3,7) の
       対角自己同型 diag(a,b,a^{-1},b^{-1}) (a,b in F_7^*) と自明な座標置換の
