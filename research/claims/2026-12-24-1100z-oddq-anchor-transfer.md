@@ -47,7 +47,9 @@ log: research/log/log-2026-12-24-oddq-anchor-transfer-1100z.md）
 - χ(Δ_c(a)) = γ_q·(−1)^c·χ(t_a+t(c)) の行非依存定数が
   **γ_q = −χ(−2)**（7素数: 5,7,13,23 で +1、11,17,19 で −1、全一致）。
 
-**EPS-XOR（computed）**: ε₁(a,sP) ⊕ ε₂(ρa,P) = ξ(P)（P のみ、0 失敗）。
+**EPS-XOR（derived + computed）**: ε₁(a,sP) ⊕ ε₂(ρa,P) = ξ(P)（P のみ、0 失敗）。
+**ξ(P) の閉形式（addendum）**: ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls]
+——T1c から初等導出（QED、notes §6.1）、7素数51ペアで ξ 表と一致。
 
 **検証規模**: q ∈ {5,7,11,13,17,19,23}、全主張 0 失敗
 （verify_anchor_transfer.py、anchor_transfer.json）。
