@@ -105,3 +105,21 @@ output/raw/ carries THIS host's fresh measurement raws and k18cal START
 bracket; output/ carries the audit transcripts and the field-level
 comparisons; pubraw/ is not republished here, it is the published 7626
 kit itself.)
+
+## Addendum (2140z, same session): 274934 60M supplement - INDET at 60M
+
+- The battery's only INDET key 274934 (gate 15M INDET, 30M battery
+  INDET, third A/B and A30/B30 all runlimit:cap at 30,000,001 nodes)
+  was run at the 60M supplementary cap as an A60/B60 pair
+  (scripts/supp60_274934.sh, the disclosed addendum escalation that
+  build_verdict_7626.py supports): **pair-identical INDET,
+  runlimit:cap at 60,000,001 nodes** (ttHits 29,155,412,
+  ttOverwrites 55,805,686, engine sha pins enforced, wall 173.6 /
+  173.9 s, output/supp/third-274934-60m.txt).
+- The 60M lane does NOT resolve 274934: the key remains INDET at the
+  60M supplementary cap (adoption-pending scratch; the published
+  costchild-verdict CSV row INDET@30M stands unchanged - this is a
+  supplement, not a verdict). Resolving this key needs either a much
+  deeper budget or a different technique; it is the deepest INDET
+  observed in the u62-band batteries so far (30M gate + 30M third +
+  60M third all cap-limited).
